@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Alcalde.- Fernando Castillo Velasco, Intendente y Presidente Consejo Regional Metropolitano.- José Arévalo Medina, Secretario Ejecutivo, Consejo Regional.- Francisco Kellendonk Durán.
