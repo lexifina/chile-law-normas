@@ -6,7 +6,7 @@ El pliego de cálculos deberá contener las indicaciones siguientes:
 3. Tensiones admitidas en los materiales y en el terreno y justificación de estas últimas.
 4. Indicación de las condiciones de medianería, y, asimismo, previsiones hechas para resguardar la seguridad de los terrenos y edificaciones vecinas.
 Los planos de estructura que se acompañarán al pliego de cálculos contendrán los siguientes dibujos:
-1. Plantas de fundaciones y de cada piso o grupo de pisos iguales, a escala 1:100 ó 1:50.
+1. Plantas de fundaciones y de cada piso o grupo de pisos iguales, a escala 1:100 ó 1:50. En estos planos se indicará la ubicación de los distintos conductos colectivos, tales como de ventilación ambiental, de evacuación de gases de la combustión y de basura, cuando corresponda.
 2. Secciones generales indispensables para definir las diversas partes de la estructura a escala 1:100 ó 1:50.
 3. Detalles de construcción de fundaciones, losas, vigas, ensambles, perfiles y otros que sean necesarios para la buena ejecución de la obra, a escala 1:10, 1:20 ó 1:50, según sea conveniente para la claridad de los planos.
 4. Detalles de juntas de dilatación o separación entre cuerpos. En el caso de adición de elementos que impliquen aumento de carga, se justificará por el cálculo la estabilidad de las partes afectadas. Lo mismo se hará en el caso de modificación de la estructura resistente, o de su rigidez, debiendo, además, justificarse la estabilidad del conjunto.
