@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Addendum al Convenio entre los Gobiernos de las Repúblicas de Chile y del Perú para Intensificar la Lucha Contra las Moscas de las Frutas en las Zonas Fronterizas de Ambos Países, suscrito el 9 de diciembre de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
