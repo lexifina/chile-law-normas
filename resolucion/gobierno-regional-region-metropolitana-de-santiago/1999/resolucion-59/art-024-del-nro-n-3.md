@@ -1,0 +1,2 @@
+Artículo 24.- Para aquellos proyectos de densificación que se desarrollen en las distintas áreas de edificación; a partir de 2º piso y sobre el terreno correspondiente a los antejardines iguales o superiores a 7 mts. a lo menos, podrán sobresalir hasta 2 mts. del plano de fachada, volados abiertos por tres lados, los cuales no podrán cerrarse parcial y/o totalmente.
+Las zonas verticales de seguridad, definidas en la Ordenanza General de Urbanismo y Construcciones, no podrán sobresalir del plano de fachada sobre el antejardín.
