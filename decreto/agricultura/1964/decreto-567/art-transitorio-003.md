@@ -1,0 +1,1 @@
+Artículo 3.o- Las empresas que se dediquen a la aplicación de pesticidas deberán, igualmente, inscribirse en el correspondiente Registro, dentro del plazo de 120 días, contados desde la publicación de este decreto en el "Diario Oficial", cuando se encontraran operando con anterioridad a la vigencia del presente Reglamento.
