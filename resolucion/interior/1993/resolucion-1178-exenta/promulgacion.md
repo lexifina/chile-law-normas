@@ -1,0 +1,1 @@
+Anótese, Comuníquese y Publíquese en el Diario Oficial. Por orden del Presidente de la República.- Rabindranath Quinteros Lara, Intendente Regional, X Región "Los Lagos".- Jorge Frites López, Secretario Abogado (S), Intendencia X Región.
