@@ -1,0 +1,1 @@
+Artículo 3°.- La norma contemplada en el artículo 495 bis del Código Orgánico de Tribunales no se aplicará a los auxiliares de la Administración de Justicia que se encuentren en servicio a la fecha de vigencia de esta ley.
