@@ -1,0 +1,1 @@
+Artículo Transitorio: En todo caso, los letreros instalados a la fecha que se promulgue la presente Ordenanza, deberán adecuarse a las normas de está, dentro de un plazo de un año contado desde la fecha de su publicación en un diario de circulación provincial, que será la fecha de su entrada en vigencia.

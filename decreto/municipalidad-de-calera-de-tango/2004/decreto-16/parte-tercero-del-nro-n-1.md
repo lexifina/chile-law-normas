@@ -1,0 +1,1 @@
+Artículo Tercero: La propaganda a que se refiere el artículo 1º, requerirá de permiso municipal, que se otorgará con arreglo a los requisitos y procedimientos establecidos en esta Ordenanza y estará afecta al pago de los derechos que fije la Ordenanza sobre Derechos Municipales, por Permisos, Concesiones o Servicios Municipales.

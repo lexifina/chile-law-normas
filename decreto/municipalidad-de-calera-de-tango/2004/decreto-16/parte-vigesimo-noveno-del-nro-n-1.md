@@ -1,0 +1,1 @@
+Artículo Vigésimo Noveno: Las solicitudes para esta clase de permiso deberán estar acompañadas de un croquis a escala no inferior a 1:100, junto con los antecedentes gráficos y técnicos que permitan apreciar claramente el elemento que se pretenda instalar, así como el contenido del aviso. Del mismo modo, deberá explicarse las ubicaciones solicitadas.
