@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese.- Fernando Chuecas Muñoz, Intendente IX Región de la Araucanía y Ejecutivo del Gobierno Regional de la Araucanía.- Adelmo Bórquez Macías, Secretario Ejecutivo Consejo Regional del Gobierno Regional de la Araucanía.
