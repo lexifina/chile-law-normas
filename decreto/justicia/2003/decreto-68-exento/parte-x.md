@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Masacadelcanal", la que también podrá usar el nombre, "O.N.G. Masacadelcanal", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.153-2002, con fecha 7 de mayo de 2002, ante el Notario Público de Castro, don Arcadio Pérez Bórquez.
