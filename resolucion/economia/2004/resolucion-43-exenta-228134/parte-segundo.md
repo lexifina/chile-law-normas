@@ -1,0 +1,1 @@
+Segundo: Nómbrase, a contar de la fecha de esta resolución, como secretario abogado del Panel de Expertos, a don José Manuel Ojeda Rosas, cédula nacional de identidad número 4.103.025-9, abogado, por un período de 6 años.
