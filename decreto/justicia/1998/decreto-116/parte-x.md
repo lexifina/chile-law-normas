@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Iglesia del Evangelio Pentecostal'', con domicilio en la + provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada + entidad, en los términos de que dan testimonio las escrituras públicas de + fechas 15 de diciembre de 1995 y 4 de septiembre de 1997, otorgadas ante el + Notario Público de Los Angeles, don Axel Rolando Montero Burgueño.
