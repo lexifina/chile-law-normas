@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese en la Contraloría Regional de Atacama, publíquese en el Diario Oficial y "Atacama", y archívese.- Raúl Porcile Calderón, Coronel (R), Intendente subrogante de la Región de Atacama.- Luisa López Troncoso, Ministro I. Corte de Apelaciones de Copiapó.- Carlos Salgado Vergara, Contralor Regional de Atacama.
+Lo que transcribo a US. (Ud.) para su conocimiento.- Saluda atentamente a US. (Ud.).- Raúl Porcile Calderón, Coronel (R), Intendente Subgte. de la Región de Atacama.
