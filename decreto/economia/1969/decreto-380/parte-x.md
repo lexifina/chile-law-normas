@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Villa Los Eucaliptus Limitada, de San Bernardo.
+2º.- Apruébanse los estatutos de la citada cooperativa, en los términos en que da testimonio el documento privado protocolizado en el Registro del notario de San Bernardo doña Graciela Cebailos, suplente del titular don Hugo Guerra Baeza, con fecha 5 de Noviembre de 1968, modificado por documento privado protocolizado ante el mismo notario con fecha 4 de Marzo de 1969, y
+3º.- La cooperativa de la referencia deberá iniciar sus operaciones sociales dentro del plazo de 90 días, contado desde la fecha del presente decreto.
