@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la cantidad de siete mil quinientos veinte pesos setenta i nueve centavos en pagar a los empleados inferiores i a los reos del Presidio de Santiago sus respectivos depósitos.
