@@ -1,1 +1,0 @@
-Artículo Transitorio: Los plazos de postulación y de comunicación de resultados para aquellos establecimientos que sean seleccionados para el año 1996 serán de 30 y 60 días respectivamente, contados desde la entrada en vigencia del presente decreto.
