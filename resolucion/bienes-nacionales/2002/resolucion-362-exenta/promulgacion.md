@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, publíquese en el Diario Oficial, comuníquese y archívese.- Por orden del Presidente de la República, Ramón Esteban Galaz Navarro, Secretario Regional Ministerial Subrogante de Bienes Nacionales VI Región del Libertador Bernardo O'Higgins.
