@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, a don Luis Alfredo Cauvi Toledo, los cuatro años que sirvió el cargo de Oficial del Archivo Judicial de Iquique, entre el 1.o de Enero de 1913 y el 31 de Diciembre de 1916.
