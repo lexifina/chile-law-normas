@@ -1,6 +1,6 @@
 # Decreto 195 de 1998, Ministerio de Justicia: NOMBRA E INCLUYE A PERSONA QUE INDICA EN LA TERCERA NOMINA NACIONAL DE SINDICOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=97681&idVersion=1998-04-02>
-- Date: 1998-04-02 (LeyChile (BCN), versión «Texto Original» vigente desde el 2 de abril de 1998 (1998-04-02); publicada en el Diario Oficial el 2 de abril de 1998, promulgada el 27 de febrero de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=97681&idVersion=2005-03-05>
+- Date: 2005-03-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de marzo de 2005 (2005-03-05))
 - Text layer: html
 - Units: full text (no article headings found)
