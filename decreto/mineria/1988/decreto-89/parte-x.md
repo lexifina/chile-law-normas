@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde el 03 de Agosto de 1988, la renuncia presentada por el Brigadier General don Alejandro González Samohod, al cargo de Consejero de la Comisión Chilena del Cobre. en el que fue designado por decreto supremo No. 30 de 1987.
+2.- Desígnase, a contar desde el 03 de Agosto de 1988, por un período de dos años, al Mayor General don Washington García Escobar, en el cargo de Consejero de la Comisión Chilena del Cobre.
