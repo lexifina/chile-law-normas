@@ -1,0 +1,2 @@
+Artículo único.- Concédese los siguientes suplementos a los ítem de las partidas que se indican, del Presupuesto del Interior, vijente:
+Treinta mil pesos ($ 30,000) al ítem 85, de la partida 2.a, "Para gastos menores de la Secretaría de la Presidencia de la República, impresiones y viáticos", y Treinta y cinco mil pesos ($ 35,000) al ítem 5632, de la partida 12, "Para conservacion de los caminos, reparacion de los deterioros del cerro San Cristóbal y ampliacion de las plantaciones del mismo".
