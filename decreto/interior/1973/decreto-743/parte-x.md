@@ -1,0 +1,1 @@
+A contar de la fecha de publicación del presente decreto, auméntase en un 200% el monto de los gravámenes de cuantía fija, expresada en escudos y no en porcentajes, establecidos en el reglamento aprobado por decreto del Ministerio del Interior Nº 1.014, de fecha 5 de Julio de 1972.
