@@ -1,0 +1,1 @@
+Artículo a).- Antes del 30 de Noviembre de 1972, la Comisión, a propuesta de la Junta, aprobará las normas que regirán la fusión de empresas para la constitución y funcionamiento de empresas multinacionales.
