@@ -1,0 +1,3 @@
+Artículo Unico.- Los nacionales japoneses en la ejecución del Complejo Pesquero Artesanal de Puerto Montt, financiado con una donación del Gobierno de la República del Japón, estarán exentos del Impuesto establecido en el Título II del decreto ley No. 825, de 1974, por la adquisición de bienes y utilización de servicios destinados a la construcción, equipamiento y alhajamiento del complejo pesquero indicado.
+Con todo, los nacionales japoneses podrán solicitar la devolución del impuesto referido en aquellos casos en que no hagan valer la exención concedida en este decreto.
+El gasto fiscal que represente la devolución señalada precedentemente se imputará al ítem 50.01.01.03.92.003 de la Ley de Presupuestos vigente.
