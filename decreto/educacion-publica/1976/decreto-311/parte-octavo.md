@@ -1,0 +1,1 @@
+Octavo: La Supervisión del presente Convenio se realizará por el Ministerio de Educación Pública mediante las acciones que considere necesarias para su adecuado cumplimiento y para el mejoramiento del Programa.
