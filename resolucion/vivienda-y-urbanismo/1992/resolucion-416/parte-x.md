@@ -1,0 +1,1 @@
+Fíjase en la X Región la siguiente distribución para 59 vivienda básicas, construidas en la comuna que se señala: Comuna de Puerto Montt Para atender a postulación individual: 47 Unidades Para atender a postulación colectiva: 12 Unidades Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
