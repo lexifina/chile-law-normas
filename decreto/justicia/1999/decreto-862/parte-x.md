@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Instituto Iberoamericano de Información en Ciencia y Tecnología'', con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1997, 26 de junio y 6 de octubre de 1998 y 12 de marzo de 1999, otorgadas ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
