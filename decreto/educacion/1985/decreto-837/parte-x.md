@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años el nombramiento de doña Blanca Torres Barnett y don Ricardo Martín Díaz como representantes del Poder Judicial ante el Consejo de Calificación Cinematográfica.
