@@ -1,0 +1,1 @@
+Artículo tercero: Para el ejercicio de la facultad que se delega por el presente acto, las Municipalidades expedirán un certificado que deberá conformarse al formulario anexo que se acompaña y que se entiende formar parte de este decreto.
