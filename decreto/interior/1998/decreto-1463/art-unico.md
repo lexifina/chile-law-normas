@@ -1,0 +1,3 @@
+Artículo único: Concédese, por gracia, a cada una de las siguientes personas: Manuel Jesús Azúa Pérez, R.U.T.
+1.897.646-3, Filidor Enrique Urra Urra, R.U.T. 2.875.428-0, Manuel Agustín González Catalán, R.U.T. 3.308.966-K, una pensión equivalente a 1,25 ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º, del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al ítem ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
