@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia, para todos los efectos legales y abónase en la hoja de servicios del señor Daniel Herrera San Cristóbal, notario y Conservador de Bienes Raíces, Comercio y Minas del departamento de Yungay, 18 años, 4 meses y 26 días que sirvió como Secretario Abogado de la Municipalidad de Yungay, desde el 12 de Mayo de 1918 y el 8 de Octubre de 1936.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
