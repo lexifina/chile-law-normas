@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION PROFAMILIA", DE SANTIAGO
+Santiago, 5 de Mayo de 1995.- Hoy se decretó lo que sigue:
+Núm. 419.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979 y lo informado por el Sr. Intendente de la Región Metropolitana, y
+Considerando: Que la entidad denominada "Fundación Profamilia", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus fines destinados a fortalecer íntegramente la institución de la familia, mediante acciones culturales, educativas y asistenciales, de tipo preventivo y remediador, que beneficien a personas y familias de cualquier condición social, en especial de escasos recursos, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inc. 3° del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
