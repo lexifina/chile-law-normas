@@ -1,1 +1,0 @@
-artículo, el Rector deberá designar a dos Directores por un año, dos Directores por dos años, dos Directores por tres años. En cada caso nombrará a los que se refiere la letra (b) del número 4 del artículo 4°.
