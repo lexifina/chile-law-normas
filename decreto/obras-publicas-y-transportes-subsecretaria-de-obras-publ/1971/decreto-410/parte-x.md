@@ -1,0 +1,3 @@
+1°- Establécese como área de racionalización del uso del agua de las comunas de Santiago, Quinta Normal y Las Barrancas, comprendidas entre el río Mapocho por el Norte, la Avenida Bernardo O'Higgins y el camino al Aeropuerto de Pudahuel, por el Sur y el Poniente, y la calle Libertad por el Oriente.
+2°- Decláranse extinguidos todos los derechos de aprovechamiento existentes en dicha área, a contar desde la publicación del presente decreto en el Diario Oficial.
+3°- La Dirección General de Aguas se abstendrá de conceder nuevos derechos de aprovechamiento sobre las aguas conducidas por los canales Yungay-Zapata, dentro del sector urbano del área de racionalización fijada en el N° 1 de este decreto.
