@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Sergio de Castro Spikula, Ministro de Hacienda.- Rolando Ramos Muñoz, General de Brigada de Ejército, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Ricardo Navarro Beltrán, Subsecretario de Justicia subrogante.
