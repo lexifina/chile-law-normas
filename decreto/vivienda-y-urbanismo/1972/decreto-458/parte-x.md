@@ -1,0 +1,1 @@
+Intercálase en el inciso final del artículo 10º del Reglamento Especial de Viviendas Económicas contenido en el D. S. Nº 1.608, del Ministerio de Obras Públicas de 1959 , modificado por el D. S. Nº 322, de Vivienda y Urbanismo, de 1967, la expresión "Chiloé" seguida del signo (,) entre la preposición "de" y el sustantivo propio "Aysen".
