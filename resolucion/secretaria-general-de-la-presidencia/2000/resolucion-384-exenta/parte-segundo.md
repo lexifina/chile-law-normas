@@ -1,0 +1,1 @@
+Segundo: Fíjase como zona geográfica del territorio en la cual se aplicará el Plan de Descontaminación aquella establecida en el decreto supremo Nº 1.162/93 del Ministerio de Salud, mediante el cual se declaró zona saturada por material particulado respirable, las localidades de María Elena y Pedro de Valdivia.
