@@ -1,0 +1,1 @@
+Artículo 1.o Dentro de los tres meses siguientes a la dictación del decreto reglamentario, los patrones a que se refiere esta ley, deberán enviar a la Administración de la Caja una nómina de su personal con todos los datos que indique el Reglamento.
