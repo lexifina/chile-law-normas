@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Ajedrez Arais Metropolitana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 1.443, con fecha 21 de marzo de 1989, ante el Notario Público de Santiago, don Mario Baros González y la escritura pública de fecha 11 de julio de 1990, otorgada ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
