@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Templo El Cristo de la Biblia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 05 de agosto de 1985 y 13 de mayo y 23 de junio de 1986, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Arellano.
