@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de la República, publíquese, comuníquese por carta certificada a la I. Municipalidad de Malloa y archívese.- Pedro Enrique Avilés Jasse, Intendente Regional y Presidente Corede VI Región.- Juan Carlos Bahamonde Lizasoaín, Secretario Ejecutivo (S) Corede VI Región.-
