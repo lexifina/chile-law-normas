@@ -1,0 +1,1 @@
+Artículo 20°. Recepcionadas las obras e instalaciones, Subtel efectuará el traspaso de fondos correspondiente a la Tesorería General de la República, la que girará el monto del subsidio a nombre de la empresa concesionaria beneficiada.
