@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Llanquihue, comuna de Llanquihue, provincia de Llanquihue, en conformidad a lo indicado en el plano PRC-MOD-LLA-01-97, denominado ''Modificación Plan Regulador Comunal de Llanquihue, Sector Sur - Oriente'', a escala 1:1000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Llanquihue.
