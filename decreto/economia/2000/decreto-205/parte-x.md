@@ -1,0 +1,1 @@
+Acéptase, a contar del 10 de mayo de 2000, la renuncia no voluntaria presentada al cargo de Gerente de la Empresa de Abastecimiento de Zonas Aisladas, grado 4º, de la Escala de Sueldos de la Empresa, a don Víctor Santana Acuña (RUT Nº5.519.787-3), dispuesto por decreto Nº126, de 1998, de Economía.
