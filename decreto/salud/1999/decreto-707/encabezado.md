@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE LABORATORIOS BROMATOLOGICOS DE SALUD PUBLICA
+Núm. 707.- Santiago, 5 de noviembre de 1999.- Visto: Lo dispuesto en los artículos 2°, 42, 43, 45, 46 y en el Libro Décimo del Código Sanitario, aprobado por decreto con fuerza de ley N° 725 de 1967, del Ministerio de Salud; en los artículos 4°, 6°, 16, 35 y 37 del decreto ley N° 2.763 de 1979; en el artículo 70 del decreto N° 977 de 1996, del Ministerio de Salud y teniendo presente las facultades que me confiere el artículo 32 N° 8 de la Constitución Política de la República, y
+Considerando: La necesidad de contar con laboratorios bromatológicos que efectúen análisis de alimentos que se consumen en el país, que resulten confiables para la autoridad sanitaria encargada de su fiscalización y control en ejercicio de su función de resguardar la salud de la población, como asimismo de los análisis de esos productos destinados a la exportación,
+D e c r e t o:
+Apruébase el siguiente Reglamento de Laboratorios Bromatológicos Privados de Salud Pública.
