@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los méritos contraidos por don Víctor Fabio Zañartu en el desempeño de su cargo de juez de letras de Taltal, durante mas de treinta años continuos, se concede a su viuda e hijos menores, una pension anual de tres mil seiscientos pesos ($ 3,600) de que gozarán con arreglo a la Lei de Montepío Militar".
