@@ -1,0 +1,6 @@
+# Decreto 1952 de 1968, Ministerio de Hacienda: DECLARA QUE NO AFECTA A LAS PERSONAS QUE SEÑALA, EL PAGO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=181304&idVersion=1968-10-30>
+- Date: 1968-10-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de octubre de 1968 (1968-10-30); publicada en el Diario Oficial el 30 de octubre de 1968, promulgada el 15 de octubre de 1968)
+- Text layer: html
+- Units: full text (no article headings found)
