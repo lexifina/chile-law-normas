@@ -1,0 +1,1 @@
+Modifícase el numeral 1º del decreto exento Nº 608 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de indicar que la veda biológica para el recurso Caracol Trophon Trophon geversianus en el área marítima de la XII Región regirá entre el 1 de octubre y el 31 de diciembre de cada año calendario, ambas fechas inclusive.
