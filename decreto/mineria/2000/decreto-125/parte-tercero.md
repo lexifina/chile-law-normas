@@ -1,0 +1,1 @@
+Artículo tercero: Las demás disposiciones contenidas en el decreto supremo Nº 296 de 1993, de Minería, no modificadas en virtud de lo dispuesto en el artículo segundo de este decreto, permanecen plenamente vigentes, en todas y cada una de sus partes, para todos los efectos legales y procedentes.
