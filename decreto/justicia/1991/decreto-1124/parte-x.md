@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Formación Social", que podrá usar la sigla "CENFOSO", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 08 de noviembre de 1990 y 18 de junio de 1991, otorgadas ante el Notario Público de Talca, don Ignacio Domínguez Vidal.
