@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JORGE ROSENBLUT RATINOFF EN CARGO QUE INDICA
+Núm. 246.- Santiago, 18 de Noviembre de 1996.- Vistos: la renuncia voluntaria presentada por D. Jorge Rosenblut Ratinoff al cargo de Subsecretario General de la Presidencia de la República; las atribuciones que me confiere la Constitución Política de la República, en su artículo 32 N° 9; y lo dispuesto en la ley/N° 18.993, D e c r e t o:
