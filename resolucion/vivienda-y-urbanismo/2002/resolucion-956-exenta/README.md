@@ -1,6 +1,6 @@
 # Resolución 956 EXENTA de 2002, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACION AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (PRIMER LLAMADO TITULO I 2002; PRIMER LLAMADO TITULO II 2002 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES PRIMER LLAMADO TITULO III 2002 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA O EN ZONAS DE DESARROLLO PRIORITARIO Y PRIMER LLAMADO TITULO II/III 2002 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA O EN ZONAS DE DESARROLLO PRIORITARIO). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=196118&idVersion=2002-03-28>
-- Date: 2002-03-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de marzo de 2002 (2002-03-28); publicada en el Diario Oficial el 28 de marzo de 2002, promulgada el 28 de marzo de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=196118&idVersion=2002-06-22>
+- Date: 2002-06-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de junio de 2002 (2002-06-22))
 - Text layer: html
 - Units: full text (no article headings found)
