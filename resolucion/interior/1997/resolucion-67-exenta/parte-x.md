@@ -1,0 +1,3 @@
+1.- Desígnase a don Fernando Bonifacio Sepúlveda Contreras, Jefe Administrativo de la Gobernación Provincial de Ultima Esperanza, Grado 10 E.U.S., Cédula Nacional de Identidad Nº 4.556.068-6, como Delegado del Gobernador en la localidad de Puerto Edén, Comuna de Natales, Provincia de Ultima Esperanza;
+2.- El delegado ejercerá sus funciones a partir del 22 de abril y hasta el 31 de diciembre de 1997, ambas fechas inclusive;
+3.- Serán funciones del Delegado las de coordinar la acción de los Servicios Públicos para Puerto Edén, canalizar las ayudas destinadas a superar la situación de emergencia de los pobladores y de toda función específica que se le señale.
