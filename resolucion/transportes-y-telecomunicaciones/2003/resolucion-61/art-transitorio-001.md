@@ -1,0 +1,1 @@
+Artículo 1º transitorio: La presente resolución entrará en vigencia en un plazo de treinta días, contados a partir de la publicación de la resolución de la Secretaría Regional que dé cuenta de la Nómina de Talleres o Entidades de certificación autorizados de acuerdo a las presentes modificaciones. A partir de la misma fecha se entenderá derogada la Nómina anterior.
