@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.280, de 16 de noviembre de 2004, de esta Subsecretaría, autorízase a SOCIEDAD DE INVERSIONES LANGEVELD S.A. para continuar desarrollando las actividades pesqueras autorizadas a Sociedad Pesquera Langeveld Limitada con las naves "Isla Orcas'' y "Cocha'', en virtud de la escritura pública y disposiciones legales citadas en Visto.
