@@ -1,0 +1,1 @@
+Artículo 11: Todos los locales comerciales, negocios y/o ferias deberán tener los depósitos necesarios para la basura, de acuerdo con el artículo 6º, y mantener barridos y limpios los alrededores de los mismos.
