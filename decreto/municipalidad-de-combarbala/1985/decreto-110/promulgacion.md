@@ -1,0 +1,1 @@
+Anótese, infórmese al Señor Intendente de la IV Región, a la Contraloría Regional, publíquese en el Diario Oficial de la República de Chile, téngase presente en lugares visibles del Municipio para conocimiento del público.- Juan Rodríguez Araya, Alcalde I. Municipalidad, Combarbal .- Osmán I. Cortés Gómez, Secretario Municipal, Combarbal .
