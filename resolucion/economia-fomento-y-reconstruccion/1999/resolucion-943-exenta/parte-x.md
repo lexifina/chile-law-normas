@@ -1,0 +1,3 @@
+1º.- Reemplázase el punto 1º de la resolución exenta Nº 102, de fecha 16.02.86, de SEC, por lo siguiente:
+1.- Apruébase el Programa de Estudios de la carrera ''Técnico Industrial con mención en la especialidad de Electromecánica'', impartida por la Escuela Industrial La Gratitud Nacional, de la comuna de Santiago, para los efectos de obtener la licencia de Instalador Eléctrico y de Electricista de Recintos Espectáculos Públicos, Clase D, sin rendir el examen de competencia correspondiente ante esta Superintendencia.
+2º.- La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
