@@ -1,0 +1,1 @@
+Modifícase el decreto N.o 1,243, del Ministerio de Economía y Comercio, de 22 de Septiembre de 1949, en el sentido de que las disposiciones del decreto N.o 811, de la misma Secretaría de Estado, de 3 de Septiembre de 1946, no serán aplicables para los efectos de las autorizaciones que conceden las autoridades competentes para que se ejerza el comercio en ferias libres.
