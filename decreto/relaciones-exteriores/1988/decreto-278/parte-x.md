@@ -1,0 +1,2 @@
+1. Modifícase el artículo No. 78 del Reglamento de Ceremonial Público, aprobado por Decreto Supremo No. 178 de 1978 del Ministerio de Relaciones Exteriores y modificado por los Decretos Supremos N°s. 680 de 1979 y 749 de 1981 de esta Secretaría de Estado, en la forma siguiente:
+Intercálese, entre la mención de "Subsecretarios de Estado" y la de "Sub Contralor General de la República", la frase "Presidente del Consejo Económico Social".
