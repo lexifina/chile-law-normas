@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la Población Caja Seguro Obrero, ubicada en la calle Valenzuela Castillo, de la comuna de Providencia, provincia de Santiago, Región Metropolitana, demarcada por el polígono A, B, C, D, A, según consta del plano que se adjunta y que forma parte del presente decreto.
