@@ -1,0 +1,3 @@
+DESIGNA COMISION ENCARGADA DE ESTUDIAR Y PROPONER AL GOBIERNO LAS MODIFICACIONES QUE DEBAN INTRODUCIRSE A LA ORDENANZA GENERAL DE CONSTRUCCIONES Y URBANIZACION
+Núm. 942. - Santiago, 23 de Mayo de 1945. - Teniendo presente que se mantienen las razones invocadas en el decreto del Ministerio del Interior N.o 3,821, de 25 de Julio de 1941, y que se refieren a la necesidad de resolver los distintos problemas que ha suscitado la aplicación de la Ordenanza General de Construcciones y Urbanización, y teniendo presente lo dispuesto en el artículo 22 del decreto con fuerza de ley N.o 6/4,817, de 26 de Agosto de 1942,
+Decreto:
