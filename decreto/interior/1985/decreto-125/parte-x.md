@@ -1,0 +1,4 @@
+Modifícase el Decreto Supremo (Interior) N° 11, de fecha 09 de Enero de 1985, en lo que respecta a la designación de Jefe Suplente de Zona en Estado de Emergencia de la IXa. Región, de la siguiente forma:
+1.- Déjase sin efecto, la designación del Teniente Coronel de Ejército Prado Lazo, Sergio Osvaldo (RUN. N° 4.559.2804), como Jefe Suplente de Zona en Estado de Emergencia de la IXa. Región.
+2.- Desígnase, a parir del 18 de Enero de 1985, Jefe Suplente de Zona en Estado de Emergencia de la IXa. Región al Teniente Coronel de Ejército Izurieta Caffarena, Ricardo Edmundo (RUN N° 2.633.035-1), en reemplazo del Coronel Cortés Alvarez, Hernán Julio (RUN. N° 4.200.934-2).
+Todas las Fuerzas de Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile que se encuentren o lleguen al territorio jurisdiccional de esta Zona en Estado de Emergencia, se pondrán bajo la autoridad del Jefe aludido.
