@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LA
+FISCALIA NACIONAL DE QUIEBRAS
+Núm. 38.- Santiago, mayo 9 de 1997.- Vistos: Lo dispuesto en las Leyes N°s 11.764, artículo 134, 16.395, artículo 24, y 17.538, artículo único; y 18.469; y D.S. N° 28, de 1994, del Ministerio del Trabajo y Previsión Social, y la facultad que me confiere el artículo 32, N° 8, de la Constitución Política de la República de Chile.
+D e c r e t o :
