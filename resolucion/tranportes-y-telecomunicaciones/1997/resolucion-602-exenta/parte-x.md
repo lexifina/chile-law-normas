@@ -1,0 +1,13 @@
+Incorpóranse en la ciudad de Cauquenes, las siguientes vías por las cuales podrán circular los vehículos que prestan servicios de locomoción colectiva urbana:
+- Calle Nueva 1 desde calle 1 hasta calle Nueva 2.
+- Calle Nueva 2 desde calle Nueva 1 hasta Los Aromos.
+- Los Aromos desde Los Castaños hasta calle Nueva 2.
+- 18 de Septiembre desde Camino nuevo hasta Avda. Dr. Meza.
+- Chacabuco desde Bulnes hasta Montt.
+- Comandante Suárez desde Montero hasta Avda. Dr. Meza.
+- Calle 1 en toda su extensión.
+- Avda. Luis Manríquez desde Camino Porongo hasta Los Adobes.
+- Los Adobes desde Las Tejas hasta Avda. Luis Manríquez.
+- Gabriela Mistral desde María Tapihue hasta Pablo Neruda.
+- Pablo Neruda desde Camino Porongo hasta María Tapihue.
+- María Tapihue desde Pablo Neruda hasta Gabriela Mistral.
