@@ -27,7 +27,7 @@ II. ORGANISMOS DEL SECTOR PUBLICO, excluidas las Municipalidades.
 2.10 Creación de programas especiales, dentro de una misma partida o capítulo, con transferencia de recursos; incorporación de mayores ingresos y/o con reducciones de otro programa.
 2.11 Incrementos o reducciones de transferencias del ítem 25.32 o 33.86, según corresponda, aprobadas en la Ley de Presupuestos, con las modificaciones de ingresos y de gastos, que procedan, tanto en la entidad otorgante como en el organismo receptor.
 Las modificaciones a que se refieren las normas 2.1 al 2.11 precedentes, podrán incluir lo dispuesto en la norma 3.10 de este decreto, con excepción de las creaciones de asignaciones identificatorias de estudios y proyectos, de inversión.
-3. Por decretos del Ministerio de Hacienda, que deberá también suscribir el Ministro del ramo correspondiente, se efectuarán:
+3. Sólo por decretos del Ministerio de Hacienda, se efectuarán:
 a) TRASPASOS, en Gastos:
 3.1 De subtítulos a subtítulos, o a sus ítem cuando corresponda.
 3.2 Desde ítem de los diferentes subtítulos a otros subtítulos o a sus ítem, según corresponda. En todo caso no se podrán efectuar traspasos desde los ítem del subtítulo 50 cuando las disponibilidades provengan del Aporte Fiscal para el Servicio de la Deuda Pública.
@@ -44,10 +44,11 @@ b) OTRAS MODIFICACIONES:
 3.13 Modificaciones de la distribución del aporte fiscal libre entre los diferentes programas del mismo capítulo.
 No obstante, por aplicación de las normas señaladas en las letras a) y b) precedentes, el subtítulo 21 no podrá ser incrementado ni disminuido, debiendo éste regirse en materia de traspasos por la norma 2.7 de este decreto.
 Asimismo, las disposiciones a que se refieren las letras a) y b) tampoco se aplicarán al subtítulo 90 el cual se regirá por las normas 2.2 y 2.3 señaladas en el presente título.
+No obstante lo dispuesto precedentemente, los decretos que contengan creaciones de asignaciones identificatorias de estudios y proyectos de inversión, a que se refiere la norma 3.10, deberán ser suscritos, además, por el Ministro del ramo correspondiente
 III. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES
 4. Por Resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
-4.1 Creaciones o supresiones, e incrementos o
-reducciones de asignaciones identificatorias de estudios del ítem 53 y de proyectos de inversión de los ítem 58, 59, 61 al 73, 79 y 81, de los Programas respectivos. 4.2 Traspasos entre ítem del Subtítulo 31
+4.1 Creaciones o supresiones, e incrementos o reducciones de asignaciones identificatorias de estudios del ítem 53 y de proyectos de inversión de los ítem 58, 59, 61 al 73, 79 y 81, de los Programas respectivos.
+4.2 Traspasos entre ítem del Subtítulo 31
 5. Por Resolución del Intendente, con comunicación a la Dirección de Presupuestos, dentro del plazo de 10 días de la dictación de la Resolución y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 A: Normativa general :
 5.1 Traspasos entre asignaciones de un mismo ítem de inversión del respectivo Programa. Por aplicación de esta norma, cada asignación no podrá ser incrementada en una cantidad superior al 25% del monto inicial aprobado para el año 2004.
@@ -79,7 +80,7 @@ VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL
 8.1 Incrementos, reducciones y ajustes, de ingresos y gastos.
 VII. DETERMINASE que:
 a) Las normas del presente decreto que se refieren a los ítem comprenden, también, a las asignaciones en que están subdivididos o puedan subdividirse.
-b) Los decretos a que se refieren los N°s. 1 y 2, de los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
+b) Los decretos a que se refieren los N°s. 1 2 y 3 de los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
 c) Los decretos Ministeriales, a que se refieren las disposiciones precedentes, serán firmados con la fórmula "Por orden del Presidente de la República" y necesitarán la visación de la Dirección de Presupuestos.
 d) Los montos a que den lugar las modificaciones presupuestarias deberán incluirse con números enteros, en miles de $ y/o miles de US$, según corresponda.
 e) Las normas sobre traspasos a que se refiere el presente decreto podrán efectuarse, asimismo, por incrementos o reducciones presupuestarias.
