@@ -1,0 +1,4 @@
+ENCOMIENDA A MINISTRO DEL INTERIOR FUNCION DE COORDINACION QUE INDICA
+Santiago, 23 de Mayo de 1995.- Hoy se decretó lo que sigue:
+Núm. 1407.- Visto: Lo dispuesto en los Artículos 19° N° 1, 32 N° 8 y 33 inciso 3° de la Constitución Política de la República de Chile; en el D.S. N° 683, del Ministerio del Interior, de 21 de Septiembre de 1990, publicado en el Diario Oficial de 22 de Octubre de dicho año; en el Artículo 10 inciso 7° de la Ley N° 10.336, Orgánica de la Contraloría General de la República, y considerando la necesidad de asegurar la unidad de acción y perfeccionar la eficiencia y eficacia de las medidas destinadas a combatir en forma global e integral el problema de narcotráfico y de la drogadicción que con una tendencia creciente amenaza a nuestro país y a su población,
+Decreto:
