@@ -1,2 +1,0 @@
-FIJA PORCENTAJE DE COINCIDENCIA ENTRE UN TRAZADO TRONCAL Y EL CONJUNTO DE TRAZADOS DENOMINADOS VARIANTES Núm. 037 exenta.- Antofagasta, 21 de Noviembre de 1991.- Vistos: El Decreto Supremo N° 148 de 1991, Párrafo 5;
-Resuelvo:
