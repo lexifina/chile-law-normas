@@ -1,0 +1,1 @@
+1.- Apruébese la fijación del límite urbano de la localidad Villa Pajaritos, comuna de Puyehue, provincia de Osorno, en conformidad a lo indicado en el plano Nº PA-01, denominado "Fijación Límite Urbano Villa Pajaritos Comuna de Puyehue", a escala 1:750, documento elaborado por la Dirección de Obras de la I. Municipalidad de Puyehue.
