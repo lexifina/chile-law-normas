@@ -1,0 +1,2 @@
+Artículo único: Reemplázase el artículo único del decreto supremo de Educación No. 396 de 24 de Junio de 1985 que declaró Monumento Histórico los restos del Acorazado alemán DRESDEN, ubicados frente a la Isla Robinson Crusoe del Archipiélago de Juan Fernández, V Región de Valparaíso, por el siguiente:
+Artículo único: Decláranse Monumento Histórico los restos del Crucero alemán DRESDEN que yacen hundidos en la Bahía Cumberland de la Isla Robinson Crusoe del Archipiélago de Juan Fernández, provincia de Valparaíso, V Región de Valparaíso.
