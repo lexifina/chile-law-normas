@@ -1,0 +1,3 @@
+1º Nómbrase, a contar del 1º de abril de 2000, a don Carlos Alberto Capurro Dupré, RUT Nº 8.895.888-8, en el cargo de Secretario Regional Ministerial, grado 4º de la EUS, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, VIII Región del Bío Bío (Concepción).
+2º El funcionario mencionado asumirá en la fecha señalada sus funciones por razones impostergables de buen servicio.
+3º Impútese el gasto que demande el presente decreto al Item 21-01-01 Subtítulos 21-01 y 21-02k, del Presupuesto del Ministerio de Planificación y Cooperación (Serplac 8 Región).
