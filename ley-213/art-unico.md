@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para vender el crucero Esmeralda, de la Marina de Guerra Nacional, por la suma de doscientas veinte mil libras esterlinas (l 220,000), que invertirá en la adquisicion de otra nave para la misma Marina.
