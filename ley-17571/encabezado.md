@@ -1,0 +1,3 @@
+DISPONE TRANSFERENCIA GRATUITA DE UNA VIVIENDA EN FAVOR DE DOÑA IRIS CID PARDO Y DE DON VICTOR QUEIROLO REYES, EN LA CIUDAD DE TALCA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
