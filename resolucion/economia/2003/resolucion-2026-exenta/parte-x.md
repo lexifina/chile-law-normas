@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.026, de 21 de agosto de 2003, de esta Subsecretaría, autorízase a PESQUERA EL GOLFO S.A. para ampliar actividades pesqueras extractivas con la nave "Cristóbal Colón", entre la VII a IX regiones, por fuera del área de reserva artesanal, con arrastre, donde podrá capturar el recurso Besugo.
