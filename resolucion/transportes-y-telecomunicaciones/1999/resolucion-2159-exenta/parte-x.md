@@ -48,3 +48,11 @@ Comuna : Estación Central
 Teléfono : 3109757
 Marca del Taxímetro : Carca
 Modelo : G-2000
+Fabricante o prove
+edor : Electrónica SAM Ltda.
+Rut. : 77.437.280-6
+Dirección : Fermín Vivaceta 467
+Comuna : Santiago
+Teléfono : 7322422
+Marca del taxímetro : SAM
+Modelo : SC-122
