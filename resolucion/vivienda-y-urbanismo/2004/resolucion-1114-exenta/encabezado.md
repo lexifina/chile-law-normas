@@ -1,0 +1,2 @@
+EXTRACTO DE RESOLUCION Nº 1.114 EXENTA DE 2004
+Resolución exenta Nº 1.114 de 09.11.2004 dispuso:
