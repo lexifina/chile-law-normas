@@ -1,9 +1,0 @@
-SUSPENDE POR PERIODO QUE INDICA LA RECEPCION DE SOLICITUDES Y EL OTORGAMIENTO DE AUTORIZACIONES DE PESCA PARA LA UNIDAD DE PESQUERIA DE LA ESPECIE JUREL
-Núm. 547.- Santiago, 5 de octubre de 1998.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca, en Memorándum Técnico (R. Pesq.) Nº 42, de 11 de agosto de 1998; el oficio Ord. Nº 50, de 14 de septiembre de 1998, remitido por el Consejo Zonal de Pesca de la III y IV Regiones; lo informado por el Consejo Nacional de Pesca mediante Carta Nº 22, de 29 de septiembre de 1998; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L.
-Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; los D.S. Nº 608 y Nº 622, ambos de 1997 del Ministerio de Economía, Fomento y Reconstrucción.
-Considerando:
-Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos;
-Que la pesquería de la especie Jurel (Trachurus murphyi), ha sido declarada en estado y régimen de plena explotación en todo el litoral comprendido entre la III y IV Regiones, encontrándose asimismo suspendida la recepción de solicitudes y el otorgamiento de las autorizaciones de pesca relativas a dicha unidad de pesquería.
-Que el informe técnico de la Subsecretaría de Pesca, recomienda renovar por un año la medida contemplada en el D.S. Nº 622, de 1997, citado en Visto, en virtud de lo dispuesto en el artículo 24 de la Ley General de Pesca y Acuicultura.
-Que el Consejo Nacional de Pesca y el Consejo Zonal de Pesca correspondiente a la III y IV Regiones, han aprobado la medida de administración antes señalada.
-D e c r e t o:
