@@ -1,0 +1,1 @@
+Artículo Nº 26: Los terrenos destinados a las actividades de las estaciones de servicio no podrán ocupar los antejardines determinados por la línea oficial de edificación, lo que deberá ser demarcada en toda su extensión con excepción de los accesos. En el caso de terrenos en esquinas se deberán respetar los ochavos establecidos en la Ordenanza del Seccional.
