@@ -1,0 +1,2 @@
+FIJA ESTABLECIMIENTOS DE DESEMPEÑO DIFICIL PARA EFECTOS DEL ESTATUTO DE ATENCION PRIMARIA DE SALUD MUNICIPAL
+Núm. 1.225.- Santiago, 31 de diciembre de 1996.- Visto: lo dispuesto en los artículos 28, 29 y 30 de la Ley Nº 19.378; en los artículos 77 a 81 del Reglamento de la Carrera Funcionaria del personal regido por el Estatuto de Atención Primaria de Salud Municipal, contenido en el Decreto Nº 1.889 de 1995, del Ministerio de Salud; en el Decreto Ley Nº 2.763, de 1979 y teniendo presente lo dispuesto en el artículo 32 Nº 8 de la Constitución Política, D e c r e t o:
