@@ -1,0 +1,1 @@
+Artículo transitorio.- No podrá contratarse nuevo personal hasta dentro de dos años, contados desde la fecha de vigencia de esta ley, salvo que se trate de creación de nuevas sucursales o provisión de vacantes".
