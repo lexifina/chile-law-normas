@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Gastón Viveros Viveros, RUT: 3.117.187-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la II Región, grado 4º de la E.U.S., a contar del 1 de abril de 2000.
