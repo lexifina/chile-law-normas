@@ -19,8 +19,7 @@ Nº de Chassis : 8GGTFRC112A112989
 Nº de Motor : C22NE25059317
 I.R.V.M. : VA-2006-3
 Placa Fiscal : VA-2006-3
-- Vehículo asignado al Director Regional de la Cuarta Región, César Barra Rosas.
-Vehículo : Camioneta
+- Vehículo asignado a la Dirección Regional de la Quinta Región. Vehículo : Camioneta
 Marca : Chevrolet
 Modelo : Luv
 Año : 2002
