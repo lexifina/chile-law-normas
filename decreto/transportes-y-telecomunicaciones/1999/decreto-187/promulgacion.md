@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón, comuníquese, y publíquese en el Diario Oficial.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.- Jorge Leiva Lavalle, Ministro de Economía, Fomento y Reconstrucción.
