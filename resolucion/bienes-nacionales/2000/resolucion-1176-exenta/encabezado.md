@@ -1,0 +1,10 @@
+CONCEDE A CORPORACION NACIONAL FORESTAL USO GRATUITO DE TERRENO FISCAL UBICADO EN CHACRA SANTA CLARA, ESCUELA GRANJA, COMUNA DE CAÑETE
+Núm. 1.176 exenta.- Concepción, 13 de noviembre de 2000.- Vistos: estos antecedentes; lo solicitado por el Director de la Corporación Nacional Forestal, Región del Bío Bío, con fecha 13 de septiembre de 2000, lo informado por el Jefe de la Unidad de Administración de la Secretaría Regional Ministerial de Bienes Nacionales de la Región del Bío Bío;
+Teniendo presente: El DS. Nº 53, de 1978; las disposiciones contenidas en los Art. 57 y ss. del DL.
+1.939, de 1977, Orden Ministerial Nº 2, de fecha 26 de junio de 1995; la resolución Nº 520, de fecha 15 de noviembre de 1996 de la Contraloría General de la República, publicada en el Diario Oficial el 14 de diciembre de 1996, decreto supremo Nº 511 de fecha 20 de agosto de 1999, publicado en Diario Oficial el 5 de octubre de 1999 y decreto supremo Nº 98 del 29 de marzo de 2000,
+Considerando:
+1.- Que, la institución recurrente es una entidad que no persigue fines de lucro y que en su presentación ha manifestado la necesidad de mantener el funcionamiento del campamento de la Brigada 601 de Incendios Forestales y postular al FNDR 2002, para construir una base de Brigada de 390 m2.
+2.- El certificado Nº 334 de fecha 04 de octubre de 2000, de la Secretaría Regional Ministerial de Bienes Nacionales de la Región del Bío Bío, que certifica la tramitación de la concesión de uso gratuito en favor de la Corporación Nacional Forestal, Región del Bío Bío.
+3.- El oficio Ordinario Nº 5.426 de fecha 18 de octubre de 2000 de la Secretaría Regional Ministerial, que remite al Sr. Intendente Regional de la Región del Bío Bío, informe de solicitud de concesión de uso gratuito del inmueble fiscal con propuesta de adjudicación, y;
+4.- El Ord. Jur. Nº 2.172 de fecha 30 de octubre de 2000, del Sr. Intendente Regional de la Región del Bío Bío que aprueba el otorgamiento de la concesión de uso gratuito.
+R e s u e l v o:
