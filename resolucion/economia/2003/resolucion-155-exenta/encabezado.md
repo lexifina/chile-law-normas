@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 155 exenta.- Santiago, 2 de mayo de 2003.- Visto: Estos antecedentes; los oficios Nº 3000-0170-03; 3000-0194-03; 3000-0203-03, de fecha 14, 24 y 27 de marzo de 2003, respectivamente, y 3000-0220-03 y 3000-0259-03, de fecha 11 y 29 de abril de 2003, respectivamente, todos del Instituto Nacional de Normalización; el D.F.L. Nº 88, de 1953, del Ministerio de Hacienda y lo previsto en el párrafo VI del artículo 1º de la ley Nº 16.436 y en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+R e s u e l v o:
