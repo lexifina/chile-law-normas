@@ -1,0 +1,2 @@
+1.o- Apruébase el Plano Seccional Cotacotani, correspondiente al Plano N.o 102, de la Delegación Zonal de Tarapacá del Ministerio de la Vivienda y Urbanismo, que detalla las disposiciones generales del Plano Regulador aprobado por decreto (V. y U.), N.o 455, de 23 de Julio de 1971, para el sector que se individualiza en el Plano N.o 102.
+2.o- Apruébase asimismo la Ordenanza Local correspondiente, cuyo texto se transcribe en el Acuerdo Municipal N.o 164-A.
