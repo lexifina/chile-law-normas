@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Campo Llanquihue'', con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de diciembre de 1998 y 10 de agosto de 1999, otorgadas ante los Notarios Públicos de Puerto Montt, don Hernán Tike Carrasco y de Valparaíso doña María Ester Astorga Lagos, respectivamente.
