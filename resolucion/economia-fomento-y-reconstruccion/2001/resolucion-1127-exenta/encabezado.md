@@ -1,8 +1,0 @@
-IMPARTE INSTRUCCIONES A LOS FABRICANTES, IMPORTADORES Y ORGANISMOS DE CERTIFICACION DEL PRODUCTO A GAS DENOMINADO "ESTUFAS DE LLAMA ABIERTA, NO CONECTADAS, TIPO MOVIL, PARA CILINDROS DE GLP INCORPORADOS"
-Núm. 1.127 exenta.- Santiago, 24 de agosto de 2001.- Vistos: Lo dispuesto en la ley 18.410, orgánica del Servicio; la resolución exenta Nº 527/85 y sus modificaciones; el oficio circular 1.414/95, ambos de la Superintendencia de Electricidad y Combustibles, y la resolución exenta Nº 520/96, de la Contraloría General de la República;
-Considerando:
-1º Las facultades que le son propias a este Servicio y la necesidad de mejorar los niveles de seguridad en los cuales son comercializadas en el país las "estufas de llama abierta, no conectadas, tipo móvil, para cilindros de GLP incorporados".
-2º La frecuente ocurrencia de accidentes derivados de conexiones incorrectas, efectuadas por los propios usuarios, del tubo flexible con el regulador de gas que debe instalarse en el cilindro de GLP, situación que ciertamente compromete la seguridad de las personas y las cosas y que es necesario corregir.
-3º Que la norma de fabricación de la estufa en cuestión obliga a que la comercialización de dicho artefacto se efectúe con el tubo flexible ya incorporado a aquella, pero sin extender esa exigencia al regulador de gas, medida esta última que resulta imprescindible implementar.
-4º Que atendido lo anterior, esta Superintendencia concluye que es necesario disponer de medidas de seguridad adicionales para la comercialización de la estufa referida, disminuyendo con ello los riesgos asociados a la incorrecta conexión de los accesorios necesarios para su adecuado funcionamiento, de manera tal que su uso sea seguro para las personas y sus bienes.
-R e s u e l v o:
