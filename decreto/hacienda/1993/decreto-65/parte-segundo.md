@@ -1,0 +1,1 @@
+Artículo Segundo: El presente decreto entrará en vigencia a contar del día en que se publique en el Diario Oficial la resolución por la cual el Director Nacional del Servicio de Aduanas comunique la instalación y puesta en funcionamiento de la Aduana de Isla de Pascua.
