@@ -1,0 +1,1 @@
+Cuarto: Lo dispuesto en la letra h) del artículo 7º de la presente ley sólo entrará en vigencia cuando se produzca la vacancia del cargo por promoción u otra causa de la persona que actualmente lo sirve.
