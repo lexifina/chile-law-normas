@@ -1,0 +1,2 @@
+EXTRACTO DE DECRETO DE EXPROPIACION
+Decreto Registro No. 089 del 20 de Julio de 1987.
