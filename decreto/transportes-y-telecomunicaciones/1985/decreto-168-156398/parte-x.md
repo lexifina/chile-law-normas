@@ -1,0 +1,1 @@
+Modifícase el decreto N° 112, de 02 de Agosto de 1985, del Ministerio de Transportes y Telecomunicaciones, Subsecretaria de Transportes, que comisiona al señor Carlos Orlando Osbén Muñoz, a la provincia de San Antonio, en el sentido que tal comisión se desarrollará sólo los días Lunes y Martes de cada semana durante el período consultado en el decreto que se modifica.
