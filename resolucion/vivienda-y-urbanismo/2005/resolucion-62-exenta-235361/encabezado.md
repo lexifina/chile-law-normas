@@ -1,0 +1,3 @@
+CONVOCA POSTULACION EN LA II REGION, PARA LA ASISTENCIA FINANCIERA, EN EL AÑO 2006, A CONDOMINIOS DE VIVIENDAS SOCIALES QUE INDICA
+Núm. 62 exenta.- Antofagasta, 31 de enero de 2005.- Vistos: El D.S. Nº 127 (V. y U.) de 1998 y sus modificaciones posteriores que Reglamenta Programa Participativo de Asistencia Financiera en Condominios de Viviendas Sociales; la resolución Nº 89 (V. y U.) de 1999; lo solicitado por el Jefe Subrogante del Departamento de Planes y Programas de esta Secretaría; lo establecido en el decreto Nº 397 (V. y U.) de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región.
+Resuelvo:
