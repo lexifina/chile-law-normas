@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Padres y Amigos de Personas con Déficit", que podrá usar la sigla "ASPADE", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de noviembre de 1984 y 22 de mayo de 1986, otorgadas ante los Notarios Públicos de Viña del Mar, don Gilberto Harris Dazarola, y de Santiago, don Humberto Quezada Moreno, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
