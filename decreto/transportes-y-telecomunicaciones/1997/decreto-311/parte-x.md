@@ -1,0 +1,4 @@
+1.- Modifícase la concesión de Servicio Público de Repetidora Comunitaria del tipo URC-Convencional, otorgada mediante decreto supremo Nº 109 de 1992, del Ministerio de Transportes y Telecomunicaciones, a la sociedad Inversiones Next Limitada, RUT. Nº
+79.875.520-K, con domicilio en calle Vía Roja Nº 9905, comuna de Vitacura, Región Metropolitana, en el sentido que su nuevo titular es la sociedad Gallyas S.A., RUT Nº 88.179.500-0, con domicilio en Avda. Salvador Nº 1318, comuna de Providencia, Región Metropolitana.
+2.- La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+3.- Será obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, reglamentos, normas técnicas y sus modificaciones, en le sean aplicables.
