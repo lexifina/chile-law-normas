@@ -1,0 +1,2 @@
+I.- Derógase a contar del 1º de Agosto de 1972 el Nº 2 del D.S. (V. y U.) Nº 222, de 8 de Abril de 1970, que aprobó el Reglamento para el pago de la Asignación de Responsabilidad, reemplazándolo por el siguiente nuevo número segundo: Nº 2.- Apruébase el siguiente Reglamento para el pago de Asignación de Responsabilidad, establecido en la letra i) del artículo 13º del D.S. (V. y U.) Nº 456, de 1967.
+ARTICULOS TRANSITORIOS
