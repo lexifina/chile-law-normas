@@ -1,0 +1,1 @@
+Artículo 30°: La coordinación y supervigilancia municipal de la administración del Hangar Comercial por parte del concesionario corresponderá al Departamento de Rentas Municipales y al Departamento de Inspección Comunal.
