@@ -17,6 +17,20 @@ edificación.
 Area V-8 : Areas con condiciones generales de alturas,
 correspondientes a la totalidad del sector
 graficado en el plano ESPV-01.
+Area V-9 : Paseo Costanera y Bodega Simón Bolívar La altura máxima para la edificación será de 9 m.
+Area V-10 : Protección de Vistas desde Rambla Bicentenario y Ventana Francia
+La altura máxima será de 15 m.
+Area V-11 : Protección de Vistas desde Miradores oriente y sur.
+La altura máxima para la edificación aislada será de 21 m.
+La altura máxima para el agrupamiento en continuidad será de 12 m.
+Area V-12 : Ventana Urbana Francia La altura máxima para la edificación aislada será de 24 m.
+La altura máxima para el agrupamiento en continuidad será de 15 m.
+Area V-13 : Sector que permite mayores alturas por estar en ubicaciones que ya no permiten vistas desde Miradores: entre los ejes de calles Morris y San Ignacio La altura máxima para la edificación aislada será de 34 m.
+La altura máxima para el agrupamiento en continuidad será de 24 m.
+Area V-14 : Protección de Vistas desde Mirador Barón La altura máxima para la edificación aislada será la dada, en cada caso, por la rasante de menos 2 grados trazada desde el nivel de vereda del Mirador Barón hasta el mar, en el punto que ella lo enfrente, no pudiendo, sin embargo, en ningún caso, sobrepasar los 37,5 m. de altura.
+La altura del Mirador se determinará para cada caso con la intersección de la perpendicular trazada desde el eje del edificio proyectado con la horizontal de la vereda del Mirador (o del nivel del Mirador si éste no está aún constituido). Los puntos singulares están definidos en el plano por las coordenadas UTM correspondientes.
+La altura máxima para el agrupamiento en continuidad será de 24 m.
+Las alturas máximas que se indican para cada Area incluyen elementos como ascensores, estanques, antenas de cualquier tipo, u otros y las techumbres tendrán la calidad de Quinta fachada y de Miradores, sean públicos o sólo para sus usuarios.
 Para las Zonas B1, B2, C1, C2 e I se aplicarán las normas de agrupamiento y altura que a continuación se describen para cada área graficada en el E.S.P.V-01 en reemplazo de las que indica en cada zona el art. 25, inciso b.3 referido a esa materia.
 AREA V-1: Sector de la Plaza Echaurren.
 Sistema de Agrupamiento: Continuo. Sobre la edificación continua no se permitirán edificaciones aisladas.
