@@ -1,0 +1,6 @@
+# Ley 3.204: CONCEDE FONDOS PARA CREACION DE ESCUELAS I AYUDANTIAS, PAGO DE GRATIFICACIONES, ADQUISICION DE MATERIAL DE ENSEÑANZA I MOBILIARIO ESCOLAR PARA CONSTRUCCIONES EN LA ESCUELA DE MEDICINA, INTERNADO BARROS ARANA, UNIVERSIDAD I LICEO DE HOMBRES DE VALPARAISO I ADQUISICION DE DOS PROPIEDADES DESTINADAS AL LICEO DE NIÑAS Nº 3 I LICEO JOSE VICTORINO LASTARRIA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23810&idVersion=1917-01-27>
+- Date: 1917-01-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de enero de 1917 (1917-01-27); publicada en el Diario Oficial el 27 de enero de 1917, promulgada el 26 de enero de 1917)
+- Text layer: html
+- Units: 3
