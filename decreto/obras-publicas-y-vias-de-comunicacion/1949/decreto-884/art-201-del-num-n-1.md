@@ -1,0 +1,1 @@
+Artículo 201.- Los establecimientos a que se refiere el artículo anterior sólo podrán establecerse en los barrios o calles que determine la Ordenanza local, y, a falta de ésta, en los que determine la autoridad municipal.

@@ -1,0 +1,1 @@
+Artículo 144.- El ancho de los pasillos, puertas interiores, corredores, escaleras, puertas de calle y demás pasos y salidas, ubicados en el trayecto que deben seguir las personas al desalojar un teatro o sala de reuniones, se determinará a razón de 1m. por cada 125 personas que por ellos deban pasar, de acuerdo con la cabida correspondiente.

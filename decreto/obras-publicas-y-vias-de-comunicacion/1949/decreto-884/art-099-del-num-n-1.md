@@ -1,0 +1,1 @@
+Artículo 99.- No se podrá emplear madera ni otro material de análoga combustibilidad como cubierta de los edificios, a menos que se trate de construcciones aisladas por espacios libres no menores de 6 m. de ancho.

@@ -1,0 +1,1 @@
+Artículo 317.- La instalación interna de desagües debe tener capacidad suficiente para evacuar el gasto máximo probable originado por la descarga de los artefactos sanitarios y deberá ser recibida por la Dirección de Alcantarillado respectiva.

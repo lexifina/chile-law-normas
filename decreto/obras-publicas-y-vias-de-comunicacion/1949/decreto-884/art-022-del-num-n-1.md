@@ -1,0 +1,2 @@
+Artículo 22.- 1.- Los interesados podrán someter a la Dirección de Obras Municipales los planos arquitectónicos de la construcción con prioridad a la solicitud de permiso. La presentación se acompañará con las piezas que se indican en las letras a, b, c y d del N.o 1 del artículo 20.
+2.- La solicitud de permiso se presentará una vez que sean aprobados dichos planos y se acompañará con los demás documentos que se exigen en el presente capítulo.

@@ -1,0 +1,4 @@
+Artículo 64.- Todo local habitable tendrá por lo menos una ventana que reciba luz y aire directamente del exterior. Estas ventanas no podrán tener una superficie útil de luz inferior a 1/12, 1/10 o 1/8 de área del piso de la pieza o local, según se trate de las zonas Norte, Central o Sur del país, respectivamente.
+Los locales habitables se dispondrán de tal manera que los rayos solares puedan penetrar al interior de dormitorios y salas de estar a lo menos durante dos horas el día más corto del año, siempre que lo permita la latitud del lugar.
+2.- Si las ventanas están colocadas con interposición de pórticos, o arquerías abiertas, la superficie mínima no será menor de 1/10, 1/8 y 1/6 del área del piso, según la zona.
+3.- Las ventanas deberán abrir en más de las tres cuartas partes de la superficie mínima exigida y en todo caso en su parte superior.

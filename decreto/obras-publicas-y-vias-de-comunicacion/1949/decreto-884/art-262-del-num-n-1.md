@@ -1,0 +1,1 @@
+Artículo 262.- Si la distancia entre vanos es inferior a 1/3 de la altura del piso, los machones intermedios de albañilería de ladrillo tendrán un espesor superior a 1/5 de su altura libre o se reforzarán con pilares de hormigón armado.

@@ -1,0 +1,4 @@
+Artículo 24.- 1.- No se podrá autorizar en las partes que estén fuera de la línea de edificación:
+a) Reconstruir todo o parte del cuerpo de edificio comprendido entre el muro de fachada y la primera estructura resistente interior paralela a la fachada o entre aquel muro de fachada y la línea oficial de edificación.
+b) Ejecutar alteraciones en el muro de fachada que impliquen la renovación de dicha pared en más de la mitad de su superficie, o de sus cimientos en más de la mitad de su longitud, y
+c) Construir un nuevo piso sobre un edificio existente en cualquier extensión de la parte comprendida entre la línea de edificación existente y la línea oficial de edificación; si el edificio estuviere ubicado de acuerdo con esta última línea, podrá autorizarse la edificación de un nuevo piso, conjuntamente con la ejecución de las obras de refuerzo que fueren necesarias en el edificio existente.

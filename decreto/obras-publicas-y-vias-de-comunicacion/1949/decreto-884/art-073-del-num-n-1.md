@@ -1,0 +1,1 @@
+Artículo 73.- En los locales habitables en que se vicie el aire por causas distintas de la respiración se consultará un volumen de aire no inferior a 10 m3. por persona, a menos que se provea medios especiales de renovación del aire.

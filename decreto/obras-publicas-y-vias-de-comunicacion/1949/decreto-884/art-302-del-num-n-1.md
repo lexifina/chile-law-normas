@@ -1,0 +1,1 @@
+Artículo 302.- El sitio de toda construcción nueva o que haya de repararse, alterarse o demolerse se aislará de la vía pública por un cierro provisional de una altura no inferior a 2 m., si fuera necesario.

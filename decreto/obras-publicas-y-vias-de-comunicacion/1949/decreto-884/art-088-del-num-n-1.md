@@ -1,0 +1,1 @@
+Artículo 88.- Podrán constuirse pozas de luz o de ventilación de dimensiones inferiores a las fijadas en el artículo precedente con el propósito de producir una ventilación o iluminación auxiliar de cualquier local; pero no se tomarán en cuenta al efectuar el cómputo de la superficie mínima de patios a que se refieren los artículos 81 al 87.
