@@ -1,0 +1,2 @@
+Por Resolución N° 960 de 18 de Octubre de 1994 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 3° de la Resolución N° 150, de 1992, de esta Subsecretaría, por la cual se autorizó a SOCIEDAD PESCA MARINA LTDA., R.U.T. N° 89.389.200-1, para operar la nave "Gringo", en el sentido de agregar el siguiente inciso:
+"Además la interesada podrá capturar en el litoral de la IV Región, con red de arrastre, los siguientes recursos hidrobiológicos: Camarón nailon y Langostino amarillo.
