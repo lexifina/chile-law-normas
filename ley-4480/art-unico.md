@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados por el ex-buzo mayor de la Armada Nacional, Francisco Santibáñez Herrera, auméntasele la pensión de retiro de que actualmente disfruta a la suma de ciento cincuenta pesos mensuales ($ 150).
