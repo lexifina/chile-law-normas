@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION EXENTA N° 63, DE 1992, QUE COMPLEMENTA EL SISTEMA TARIFARIO DE LA EMPRESA DE CORREOS DE CHILE
+Núm. 1735 Exenta.- Santiago, diciembre 10 de 1992.- Vistos: El D.F.L. N° 10, de 1981 y el artículo N° 5 del Decreto N° 356, de 1991, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; y la necesidad de fijar tarifas a las prestaciones postales complementarias; la Resolución Exenta N° 63, de 1992 y su modificación posterior, ambas de la Empresa; el Acuerdo de Directorio N° 65/92 del 08 de octubre de 1992, la Resolución N° 55, de 1992, de la Contraloría General de la República y, en uso de las atribuciones que me confiere la Resolución N° 453, de 1985, de esta Empresa, vengo en dictar la siguiente:
+Resolución:
