@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada, "Instituto de Investigaciones Geológicas", con domicilio en Santiago, y
+2.o Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos de que dan constancia las escrituras públicas adjuntas, otorgadas ante el notario de Santiago don Herman Chadwick Valdés, con fechas veintinueve de Julio y veintiuno de Noviembre del presente año.
