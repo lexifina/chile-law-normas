@@ -1,0 +1,6 @@
+# Decreto 62 de 1999, Ministerio de Educación: APRUEBA REGLAMENTO DEL FONDO CONCURSABLE PARA ESCUELAS ARTISTICAS 1999
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=139106&idVersion=1999-07-17>
+- Date: 1999-07-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de julio de 1999 (1999-07-17); publicada en el Diario Oficial el 17 de julio de 1999, promulgada el 16 de febrero de 1999)
+- Text layer: html
+- Units: 9
