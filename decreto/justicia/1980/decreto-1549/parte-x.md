@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica a la entidad denominada "Hogar Infantil", concedida por decreto supremo de Justicia N° 117, de 11 de Enero de 1935 , y domicilio en la ciudad de Temuco, provincia de Cautín, IX Región.
+2.- Los bienes de la mencionada entidad pasarán al Estado, a fin de que los destine al Servicio Nacional de Menores, para emplearlos en objetos análogos a los de la institución que se disuelve.
+3.- El Ministerio de Bienes Nacionales se hará cargo de los bienes existentes a esta fecha bajo inventario valorado, quedando bajo su custodia hasta que se destinen en conformidad al párrafo anterior.
