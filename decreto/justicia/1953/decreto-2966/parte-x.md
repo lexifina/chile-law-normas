@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la "Federación Chilena de Yachting Amateur Fedeyate", con domicilio en la ciudad de Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada Federación, en los términos de que dan constancia las escrituras públicas otorgadas ante los notarios de Valparaíso don Jorge Alemparte y don Mario Farren Sanguinetti, con fechas veinticinco de Noviembre de mil novecientos cincuenta y veinticinco de Marzo de mil novecientos cincuenta y tres, respectivamente.
