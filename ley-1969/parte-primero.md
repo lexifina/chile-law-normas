@@ -1,0 +1,2 @@
+ARTICULO PRIMERO. Autorízase al Consejo Superior de Habitaciones, creado por lei número 1,838, de 20 de febrero de 1906, para contratar un empréstito hasta de seis millones de pesos, por medio de bonos de seis por ciento de interes i dos por ciento anual de amortizacion acumulativa.
+Estos bonos tendrán la garantía del Estado, se emitirán con la intervencion del Director del Tesoro i se venderán en licitacion pública a medida que lo requiera el objeto a que está destinado su producto.
