@@ -1,0 +1,1 @@
+Artículo Segundo: A fin de dar cumplimiento a lo establecido en el artículo anterior, todas las Autoridades y Organos Públicos velarán para que, en la esfera de sus atribuciones, se cumpla con lo dispuesto en la nombrada Resolución N° 787, de 1992.
