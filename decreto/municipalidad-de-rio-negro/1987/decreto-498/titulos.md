@@ -1,0 +1,10 @@
+TITULO I Generalidades
+TITULO II "De la Limpieza de las Vías Públicas"
+TITULO III "De la Recolección y Almacenamiento de Basuras"
+TITULO IV "De la Evacuación de Basuras Domiciliarias"
+TITULO V "De la Mantención de Areas Verdes y Especies Vegetales en la Vía Pública"
+TITULO VI "De las Plantaciones de Especies Vegetales en la Vía Pública"
+TITULO VII "Del Regadío de Arboles y Prados"
+TITULO VIII "De las Plazas y Areas Verdes"
+TITULO IX "De la Fiscalización y las Sanciones"
+TITULO X "Disposiciones Varias"
