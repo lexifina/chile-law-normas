@@ -27,22 +27,22 @@ e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 278 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 56 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
-3) Pesquería artesanal de Jurel
-a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510-8: 8.839 toneladas anuales, fraccionadas de la siguiente manera:
+3) Pesquería artesanal de Jurel:
+a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510: 12.359 toneladas anuales, fraccionadas de la siguiente manera:
 - 2.737 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
 - 3.367 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
-- 1.367 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
+- 4.887 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
 - 1.368 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
-b) Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso, Registro Sindical Unico: 05.01.37: 9 toneladas anuales, fraccionadas de la siguiente manera:
+b) Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso, Registro Sindical Unico: 05.01.37: 14 toneladas anuales, fraccionadas de la siguiente manera:
 - 3 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
 - 2 toneladas a ser capturadas en el período comprendido entre el 1º abril y el 30 de junio de 2004.
-- 2 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
+- 7 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
 - 2 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
-c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 924 toneladas anuales, fraccionadas de la siguiente manera:
+c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 1.399 toneladas anuales, fraccionadas de la siguiente manera:
 - 369 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
 - 185 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
-- 185 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
-- 185 toneladas a ser capturadas en el período comprendida entre el 1º de octubre y el 31 de diciembre de 2004.
+- 660 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
+- 185 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004."
 2.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 3.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 4º.- Las fracciones artesanales asignadas de conformidad con el numeral 1º de la presente resolución se regirán por las siguientes reglas:
