@@ -1,0 +1,2 @@
+Artículo único: Agrégase al artículo 59 del decreto Nº 773, de 26 de Octubre de 1970, y sus modificaciones posteriores, Reglamento de Farmacias, Droguerías y Botiquines Autorizados, el siguiente nuevo inciso:
+"Con todo, el Servicio Nacional de Salud podrá autorizar el funcionamiento de farmacias de urgencia, las que deberán permanecer abiertas y atender al público las 24 horas del día, durante todo el año".
