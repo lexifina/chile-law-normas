@@ -1,0 +1,1 @@
+Artículo único.- Fíjase las cero horas del 01 de Mayo de 1994 para el inicio de la puesta en marcha de los servicios que corresponden a los procesos de Licitación de Vías denominados Licitación Periférica y Licitación Céntrica II.
