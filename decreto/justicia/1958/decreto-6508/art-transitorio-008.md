@@ -1,0 +1,1 @@
+Artículo 8°. Los plazos para reclamar de las resoluciones del Comité Organizador del Colegio de Periodistas sobre aceptación o rechazo de inscripciones en el Registro Provisorio de Periodistas se contarán desde el día siguiente a aquel en que se constituya el Consejo Nacional.

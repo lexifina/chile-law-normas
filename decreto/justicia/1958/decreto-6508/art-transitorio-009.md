@@ -1,0 +1,1 @@
+Artículo 9° La mitad de los Consejeros Nacionales elegidos de acuerdo a estas disposiciones transitorias y Justicia, designados por sorteo por el Comité Organizador ejercerán sus funciones por dos años y los restantes, por esta única vez, desempeñarán sus cargos durante un año.
