@@ -1,0 +1,1 @@
+Artículo 3°.- Los actos y contratos a que se refiere el artículo 30, celebrados con anterioridad a la fecha de vigencia del presente decreto con fuerza de ley, se regirán por las disposiciones anteriores al mismo, con las modificaciones señaladas para los contratos de arrendamiento de predios rústicos en el artículo 2° transitorio.
