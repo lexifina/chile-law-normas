@@ -1,0 +1,3 @@
+METODO DE PAGOS EN LAS ADUANAS.
+Santiago, Junio 21 de 1825.
+Siendo tan notoria la escasez asombrosa de las entradas nacionales, como el recargo de sus deudas, y no siendo posible al jenio mas feliz presentar entradas que sean efectivas desde que se aprueban, a no recurrirse a contribuciones directas contra las que estan de acuerdo la opinion del pais, y su conveniencia, y el dictamen de los economistas, que desengañados en la práctica de las grandes naciones, han abjurado solemnemente este sistema de contribuciones; está el Supremo Gobierno en la necesidad de conciliar las urjencias de los acreedores, y gastos diarios con el pago de los valistas, y demas acreedores por papel; y para conseguirlo decreto.
