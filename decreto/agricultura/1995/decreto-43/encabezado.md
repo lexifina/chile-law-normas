@@ -1,0 +1,10 @@
+PONE TERMINO Y FIJA NUEVA VEDA DE CONSERVACION DEL ZORRO GRIS EN LA ISLA GRANDE DE TIERRA DEL FUEGO Santiago, 27 de septiembre de 1995.- Hoy se decretó lo que sigue:
+Núm. 43 exento.- Visto: lo informado por el Director Nacional del Servicio Agrícola y Ganadero en Tierra del Fuego, XII Región; lo dispuesto en la Ley de Caza N° 4.601, en el DFL. N° 294, de 1960; en el decreto supremo N° 133, de 1992, y en el artículo 1° N° 5 del decreto N° 186, de 1994, ambos del Ministerio de Agricultura; en la Ley N° 18.755, modificada por la Ley N° 19.283; el artículo 32, N° 8 de la Constitución Política de la República,
+Considerando:
+Que es deber del Estado velar por la conservación, protección, manejo y acrecentamiento de los recursos naturales,
+Que la especie conocida como zorro gris, chilla, zorro chico o zorro pampero (Pseudalopex griseus) fue introducida en el área de Onaisin, Isla de Tierra del Fuego en 1951, con el objeto de controlar la plaga de conejos que existía en esa fecha; debido al fracaso de este intento fue necesario inocular el virus del myxoma a la población cunícola, erradicándola definitivamente en 1954.
+Que la mencionada especie se encuentra en veda en virtud de lo dispuesto en el artículo 2° del decreto N° 133, de 1992, del Ministerio de Agricultura.
+Que la población de la especie zorro gris o chilla ha experimentado un apreciable incremento en la Isla Grande de Tierra del Fuego, XII Región, de acuerdo a los cinco censos poblacionales realizados por el Servicio Agrícola y Ganadero en los últimos cuatro años.
+Que debido a este aumento se ha apreciado un paulatino decrecimiento en las densidades poblacionales de la avifauna nativa de la provincia de Tierra del Fuego. Además, el aumento del zorro gris ha producido una drástica disminución de la subespecie de zorro culpeo de Tierra del Fuego (Pseudalopex culpaeus lycoides), tazón considerado como uno de los más amenazados de extinción en Chile.
+Que dicho aumento poblacional, unido a las malas condiciones climáticas ha ocasionado un marcado incremento en la predación sobre el ganado ovino, situación que puede ser especialmente grave en la época de parición,
+Decreto:
