@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA VI EXPOSICION NACIONAL DE EMPRESAS CAMPESINAS "EXPO MUNDO RURAL 2003"
+Núm. 621 exento.- Santiago, 10 de noviembre de 2003.- Vistos: La solicitud del Presidente de la Corporación Movimiento Unitario Campesino y Etnias de Chile, de 4 de noviembre de 2003 y sus antecedentes, y lo dispuesto en la ley Nº11.534; en el decreto de Hacienda Nº 159 de 1979; en el decreto Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia de la República, y en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+D e c r e t o:
