@@ -103,7 +103,7 @@ Párrafo IV De los alimentos para uso infantil procesados a base de cereales
 Párrafo V De los alimentos para regímenes de bajo contenido en sodio
 Párrafo VI De los alimentos para regímenes exentos de gluten
 Párrafo VII De los alimentos para regímenes de control de peso
-Párrafo VIII De los alimentos con bajo contenido de grasas y calorías
+Párrafo VIII De los alimentos con bajo contenido de grasas y/o calorías
 TÍTULO XXIX DE LOS SUPLEMENTOS ALIMENTARIOS Y DE LOS ALIMENTOS PARA DEPORTISTAS
 Párrafo I De los Suplementos Alimentarios
 Párrafo II, De los Alimentos para Deportistas
