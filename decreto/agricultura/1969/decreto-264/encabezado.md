@@ -1,0 +1,8 @@
+CREA PARQUE NACIONAL 'BERNARDO O'HIGGINS', EN LA PROVINCIA DE MAGALLANES Y DEROGA EL DECRETO QUE INDICA
+Santiago, 22 de Julio de 1969.- Hoy se decretó lo que sigue:
+Núm. 264.- Vistos: Lo informado por el Servicio Agrícola y Ganadero en sus oficios N.os 5.090 y 4.422, de 11 de Noviembre de 1968 y 11 de Julio del año en curso respectivamente; y los informes técnicos emitidos por el Departamento de Patrimonio Forestal, de la División Forestal de dicho Servicio; lo dispuesto en los artículos 10º y 11º del decreto supremo Nº 4.363, de 30 de Junio de 1931, del Ministerio de Tierras y Colonización, que contiene el texto refundido y definitivo de la Ley de Bosques; el D.F.L. Nº 294, de 5 de Abril de 1960, orgánico del Ministerio de Agricultura; la ley Nº 16.640, de 28 de Julio de 1967; los decretos supremos N.os 44 y 548, de 1968, ambos de este Ministerio, el último sin estar totalmente tramitado, y los demás antecedentes adjuntos,
+Considerando:
+Que, de acuerdo a la facultad que le confiere el artículo 10º del decreto supremo Nº 4.363, ya citado, el Presidente de la República puede crear Parques Nacionales con el objeto de preservar el Patrimonio Forestal de la Nación y conservar las bellezas naturales;
+Que, en el sector continental norte de la provincia de Magallanes se extiende una zona de extraordinaria belleza y de gran interés científico que es necesario proteger y conservar para bien de toda la comunidad; y
+Que, por encontrarse dichos terrenos expuestos a la ocupación, a los incendios de bosques, y por estar su flora y su fauna amenazadas de extinción, es de suma urgencia poner dichos terrenos bajos el amparo del artículo 11º de la Ley de Bosques,
+Decreto:
