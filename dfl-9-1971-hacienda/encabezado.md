@@ -1,8 +1,0 @@
-ESTABLECE IMPUESTOS UNICOS A LOS PRODUCTOS QUE SE INDICAN
-Santiago, 2 de Septiembre de 1971.- Hoy se decretó lo que sigue:
-Núm. 9.- Vistos: lo dispuesto en el artículo 77° de la ley N.o 17.416, de 9 de Marzo de 1971, y las facultades que me confiere el artículo 72.o de la Constitución del Estado, y
-Considerando:
-1.- Que el artículo 77.o de la ley N.o 17.416, publicada en el Diario Oficial de fecha 9 de Marzo de 1971, faculta al Presidente de la República para que, dentro del plazo de 180 días, refunda los diferentes impuestos o tasas que afecten a uno o más productos determinados, en sus sucesivas etapas de producción o comercialización, sin más limitaciones que la de no aumentar el gravamen total que afecte al o los productos respectivos ni de modificar la distribución del rendimiento de los impuestos que se refundan, conforme se hallaba establecida en las leyes vigentes al 9 de Marzo de 1971;
-2.o- Que de conformidad con la disposición legal ante citada, el tributo refundido en uso de la facultad en referencia puede ser incorporado a cualquiera de las leyes que resulten afectadas, pudiéndose, además, introducir en ellas las modificaciones que sean necesarias para armonizar sus disposiciones;
-3.o- Que en la comercialización del café soluble y de los helados se producen situaciones que entorpecen la normal percepción de los impuestos de compraventa de la ley número 12.120, que gravan sus sucesivas transferencias, especialmente al nivel de su venta al consumidor, circunstancia que hace aconsejable su consolidación en un tributo único aplicable a la primera venta de cada producto,
-Decreto con fuerza de ley:
