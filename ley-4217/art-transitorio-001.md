@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo 21, las concesiones a los peticionarios que se hayan presentado al Ministerio de Industria antes de la promulgación de la presente ley, serán otorgadas por el Presidente de la República, en la forma como mejor se consulte el interés nacional.
