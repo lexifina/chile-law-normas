@@ -1,0 +1,2 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION Núm. 592 exenta.- Santiago, 31 de Agosto de 1993.- Vistos: estos antecedentes; el oficio N° 100265-400 del Instituto Nacional de Normalización, de fecha 26.07.93; lo dispuesto en el D.F.L. N° 88 de 1953, del Ministerio de Hacienda, así como lo previsto en el N° 3 del Párrafo VI del artículo 1° de la Ley N° 16.436 y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Resuelvo:
