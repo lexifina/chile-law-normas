@@ -1,0 +1,1 @@
+Artículo 1°: Las empresas de muellaje que a la fecha de entrada en vigencia de estas modificaciones se desempeñaren como tales, podrán continuar haciéndolo, pero deberán acreditar ante la Autoridad Marítima el cumplimiento de los nuevos requisitos que establece el presente reglamento, hasta el día 31 de marzo del año 2000.
