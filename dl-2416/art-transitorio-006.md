@@ -1,0 +1,1 @@
+Artículo 6°.- Las ternas para el nombramiento de los funcionarios y personal de Secretaría de los tribunales que se crean por este decreto ley, no serán formadas ni propuestas al Ministerio de Justicia mientras esta Secretaría de Estado no ponga a disposición de la Corte de Apelaciones respectiva los locales en que esos tribunales deban funcionar.

@@ -1,0 +1,1 @@
+Artículo 13°.- El mayor gasto que origine el presente decreto ley, se imputará a la provisión de fondos para elevación de categoría y creación de tribunales contenida en el Presupuesto del Poder Judicial.
