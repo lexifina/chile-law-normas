@@ -1,0 +1,1 @@
+Desígnase abogado provincial de las provincias de Chañaral, Copiapó y Huasco al abogado don Jesús Elías Rojas Patiño, Rut. 8.426.817-8 profesional grado 10° EU., en caso de ausencia o impedimento de la Titular.
