@@ -1,0 +1,1 @@
+Artículo Vigésimo Segundo: Las faltas a la presente Resolución serán sancionadas de acuerdo a lo dispuesto por el Decreto Ley 1.764 y su Reglamento del Ministerio de Agricultura y Decreto Ley 3.557 de Protección Agrícola.

@@ -1,0 +1,1 @@
+Artículo Séptimo: El control oficial de contención de Brevipalpus phoenicis, Dysmicoccus brevipes, Pseudococcus elisae, Diabrotica viridula, Sternochetus mangiferae, Aspidiotus destructor, Aceria hibisci y Eutetranychus banksii, todas plagas presentes sólo en la Isla de Pascua, genera a Chile continental como área libre de las mismas.
