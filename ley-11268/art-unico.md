@@ -1,0 +1,1 @@
+"Artículo único. Concédese amnistía a los ciudadanos que hayan sido condenados o que estuvieren actualmente procesados o que pudieren serlo, por infracciones a la Ley de Elecciones cometidas con anterioridad a la presente ley".
