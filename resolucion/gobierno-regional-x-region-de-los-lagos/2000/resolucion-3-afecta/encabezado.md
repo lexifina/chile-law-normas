@@ -1,0 +1,9 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE VALDIVIA
+(Resolución)
+Núm. 3 afecta.- Puerto Montt, 11 de enero de 2000.- Vistos:
+a) El decreto exento Nº5.641, de 28/10/1999, de la I. Municipalidad de Valdivia, por el cual se aprueba la Modificación al Plan Regulador Comunal y Ordenanza Local de esta comuna, según el Plano Código PR - VAL 15/M 99-1, 99-2 y 99-3, denominado ''Plan Regulador Comunal de Valdivia, Modificación 99-1, 99-2 y 99-3, Tres Espinos - Agua del Obispo - Cutipay'', elaborado a escala 1:5.000, por la Dirección de Obras de la I. Municipalidad de Valdivia;
+b) La res. Ex. Nº817, de 09/11/99, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 08/11/99, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de la ciudad de Valdivia denominada Modificación 99-1, 99-2 y 99-3;
+c) El oficio Nº1.514, de 12/11/99, del Seremi de Vivienda y Urbanismo de esta Región, por el que remite el Informe Técnico indicado en el vistos b) de esta resolución;
+d) El certificado Nº0120, de 20/12/99 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria de 17/12/99, el Core aprobó la modificación al Plan Regulador de la ciudad de Valdivia;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº47 (V. y U.) de 1992; lo establecido en los arts. 24 letra ''o'' y 36 letra ''c'' de la ley Nº19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nºs 55 y 456 de 1992, de la Contraloría General de la República y el D.S. 219 del 11 de marzo de 1990 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
