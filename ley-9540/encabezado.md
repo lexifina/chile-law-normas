@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA EMITIR Y COLOCAR BONOS DE LA DEUDA INTERNA EN LAS CONDICIONES Y HASTA POR LA SUMA QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
