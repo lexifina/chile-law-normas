@@ -1,0 +1,5 @@
+Ministerio de Salud Pública CERTIFICACION DE CALIDAD DE ELEMENTOS DE PROTECCION PERSONAL CONTRA RIESGOS OCUPACIONALES
+(Publicado en el "Diario Oficial" N° 31.223, de 23 de marzo de 1982).
+Santiago, 25 de Enero de 1982.- Hoy se decretó lo que sigue:
+Núm. 18.- Visto: estos antecedentes; la resolución N° 3188, de 17 de Julio de 1974, de la Dirección General del ex Servicio Nacional de Salud; la necesidad de revisar las normas aprobadas por esa resolución en materias de certificación de calidad de los aparatos, equipos y elementos de protección personal contra riesgos ocupacionales, habida consideración a que el artículo 85° de la ley N° 16.744 en que se fundieron sus disposiciones, fue derogado por el decreto con fuerza de ley N° 1, de 5 de mayo de 1979, del Ministerio de Hacienda; y teniendo presente lo establecido en los artículos 4° letra b), 7°, 35°, 36°, 39° letra b), 42° y 62° del decreto ley N° 2763, de 1979, y las facultades que me confiere el artículo 32° N° 8 de la Constitución Política de la República.
+Decreto:
