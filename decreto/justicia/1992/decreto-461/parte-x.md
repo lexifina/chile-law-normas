@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Criadores de Caballares Chilenos Décima Región", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fecha 29 de Diciembre de 1989, 08 de Noviembre de 1990 y 07 de Octubre de 1991, otorgadas ante los Notarios Públicos de Osorno, don Oscar Aníbal Henríquez Marino, la primera y de Santiago don René Benavente Cash las restantes.
