@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION DEL PLAN REGULADOR Y DEL PLANO OFICIAL DE URBANIZACION DE LA COMUNA DE PROVIDENCIA, EN LA ESQUINA DE AVENIDA PROVIDENCIA Y AVENIDA LOS LEONES
+Santiago, 6 de Noviembre de 1978.- Hoy se decretó lo que sigue:
+Núm. 706.- Visto: lo dispuesto en los artículos 2° y 9° de la ley N° 16.391, y 12°, letra i), del decreto ley N° 1.305, de 1976, artículos 44° y 45° del decreto supremo N° 458, de Vivienda y Urbanismo, Ley General de Urbanismo y Construcciones; artículo 55° de la Ordenanza General de Construcciones y Urbanización, modificado por el D. S. N° 562 (V. y U.), de 1974; decreto alcaldicio N° 253, de 28 de Abril de 1978, de la I. Municipalidad de Providencia; oficio ordinario número 1.185, de 31 de Julio de 1978, del Secretario Ministerial Metropolitano; oficio ordinario N° 424, de 30 de Agosto de 1978, del Jefe de la División de Desarrollo Urbano, y demás antecedentes acompañados.
+Decreto:
