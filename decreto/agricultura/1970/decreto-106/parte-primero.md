@@ -1,0 +1,1 @@
+Primero.- Prohíbese la corta de los árboles situados en quebradas u otras áreas no susceptibles de aprovechamiento agrícola y ganadero, existentes dentro del predio denominado "El Principal", ubicado en la comuna de Pirque, departamento de Puente Alto, provincia de Santiago, de propiedad de la Corporación de la Reforma Agraria.
