@@ -1,0 +1,1 @@
+Nómbrase, como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don René Horacio Peralta Gac, con domicilio comercial en calle La Bolsa Nº 81, piso 9º, de la ciudad de Santiago.
