@@ -1,0 +1,1 @@
+Se acepta la renuncia que hace D. José María Vivar de su empleo de Teniente-Gobernador de San Fernando, por las justas razones que espone. El Gobierno satisfecho de su buen desempeño propio del patriotismo i amor por el bien público que lo anima, le da por él las gracias a nombre de la Patria.
