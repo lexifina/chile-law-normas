@@ -1,0 +1,2 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA SEGUNDA EXPOSICION INTERNACIONAL PARA LA INDUSTRIA GRAFICA, DEL ENVASE Y DEL EMBALAJE, PRINTPACK '97
+Núm. 174 exento.- Santiago, 21 de Septiembre de 1995.- Vistos: la solicitud de la Sociedad Nacional de Agricultura, de fecha 4 de Septiembre de 1995, y sus antecedentes, y lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, Decreto:
