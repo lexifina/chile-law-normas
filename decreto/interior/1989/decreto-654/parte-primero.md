@@ -1,0 +1,1 @@
+Artículo primero: Acéptanse, a contar de esta fecha, las renuncias presentadas por los Sres. Juan Antonio Guzmán Molinari y Pablo Baraona Urzúa, a sus cargos de Ministro de Educación Pública y Ministro de Minería, respectivamente.
