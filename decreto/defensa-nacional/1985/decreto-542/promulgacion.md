@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese en el Boletín oficia de la Fuerza Aérea y en el Diario Oficial. AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República. Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional. Enrique Escobar Rodríguez, General de Brigada Aérea (A), Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento. Carlos Infante Araneda Coronel de Aviación (A) Subsecretario de Aviación.
