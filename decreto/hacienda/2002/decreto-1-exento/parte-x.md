@@ -1,0 +1,3 @@
+1.- Declárase Internacional la Octava versión de la Feria Internacional del Salmón, Acuicultura y Alimentos del Mar "Fisal 2002", organizada por la Empresa Comunicaciones, Eventos y Negocios S.A., "Censa S.A.", RUT Nº 96.677.610-2, que se llevará a efecto entre los días 20 y 23 de marzo de 2002, ambas fechas inclusive.
+2.- Habilítase como Recinto Ferial en Puerto Varas el recinto Ferial denominado Fisal Aqua Trade Center, ubicado en el sector La Fábrica, kilómetro 3,5 de la Ruta 225 que une Puerto Varas con Ensenada, cuyos deslindes particulares son:
+Al Norte : Lago Llanquihue Al Sur : Ruta 225 Al Este : Predio de don Mario Ernes Vyhmeister Al Oeste : Predio de don Rubén Dropelmann Hansdorf.
