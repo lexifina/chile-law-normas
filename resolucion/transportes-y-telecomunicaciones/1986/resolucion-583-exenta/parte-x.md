@@ -1,0 +1,1 @@
+Por resolución exenta No. 583, de 26 de Agosto de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región se autoriza a don Jaime Antonio Crespo Méndez, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.-
