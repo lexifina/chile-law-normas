@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Renato Rogelio Guzmán Jara, a su cargo de Síndico Privado de Quiebras, a contar desde el 15 de Septiembre de 1984.
+2.- Exclúyese de la segunda nómina nacional de Síndicos, fijada por decreto supremo N° 262, de 11 de Marzo de 1983, a don Renato Rogelio Guzmán Jara, por haber renunciado voluntariamente, a partir desde el 15 de Septiembre de 1984.
