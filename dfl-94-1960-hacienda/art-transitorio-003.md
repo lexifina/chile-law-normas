@@ -1,0 +1,1 @@
+Artículo tercero. Las disposiciones de la Ley General de Ferrocarriles no se aplicarán a la Empresa de los Ferrocarriles del Estado en cuanto fueren contrarias a las del presente decreto con fuerza de ley.
