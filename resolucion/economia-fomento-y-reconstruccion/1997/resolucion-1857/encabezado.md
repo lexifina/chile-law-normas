@@ -1,0 +1,3 @@
+NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA REALIZAR ACTIVIDADES PESQUERAS EN LA UNIDAD DE PESQUERIA DE MERLUZA COMUN, DEL ARTICULO 1º LETRA E) DEL DECRETO Nº 354, DE 1993, Y DEJA SIN EFECTO RESOLUCIONES QUE INDICA
+Núm. 1.857.- Valparaíso, 31 de diciembre de 1997.- Visto: Lo informado por la División de Desarrollo Pesquero, de esta Subsecretaría en Memorándum Nº 631 de fecha 31 de diciembre de 1997; el D.F.L. Nº 5 de 1983; la resolución Nº 936, de 1997, de esta Subsecretaría; la Ley Nº 18.892 sobre Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+R e s u e l v o:
