@@ -1,0 +1,9 @@
+DECLARA QUE EL GOBIERNO DE CHILE DARA ESTRICTO Y FIEL CUMPLIMIENTO A LA RESOLUCION N° 733, DEL CONSEJO DE SEGURIDAD DE LAS NACIONES UNIDAS, POR LA QUE SE IMPONE UN EMBARGO GENERAL Y COMPLETO DE LOS SUMINISTROS DE ARMAS Y EQUIPO MILITAR A SOMALIA
+Núm. 117.- Santiago, 29 de Enero de 1992.- Vistos: Lo dispuesto en los artículos 32 N°s. 8 y 17 de la Constitución Política de la República, el Decreto con Fuerza de Ley N° 161 del año 1978 del Ministerio de Relaciones Exteriores y los artículos 25, 39, 41 y 48 de la Carta de la Organización de las Naciones Unidas.
+Considerando:
+Que el Consejo de Seguridad de la Organización de las Naciones Unidas, en su Sesión N° 3.039, de 23 de Enero de 1992, aprobó por la unanimidad de sus miembros, la Resolución 733 del año 1992, relativa a la situación que afecta a Somalía;
+Que dicho Consejo señaló en la referida Resolución que se encuentra gravemente alarmado por el rápido deterioro de la situación en Somalía y por las enormes pérdidas de vidas humanas y los daños materiales generalizados resultantes del conflicto en el país, y consciente de sus consecuencias en la estabilidad y la paz en la región;
+Que, igualmente, está preocupado porque la persistencia de esta situación constituye, como se afirma en el informe del Secretario General, una amenaza a la paz y la seguridad internacionales;
+Que, asimismo, decidió en la citada Resolución, en virtud de lo dispuesto en el Capítulo VII de la Carta de la Organización de Naciones Unidas, que todos los Estados, con objeto de establecer la paz y la estabilidad en Somalía, apliquen inmediatamente un embargo general y completo de todos los suministros de armas y equipo militar a Somalía hasta que el Consejo de Seguridad decida lo contrario;
+Que, el Gobierno de Chile continúa con su política de dar pleno cumplimiento a los Tratados;
+Decreto:
