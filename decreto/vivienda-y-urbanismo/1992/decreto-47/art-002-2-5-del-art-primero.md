@@ -1,6 +1,17 @@
-Artículo 2.2.5. Para satisfacer las necesidades de áreas verdes, equipamiento y circulación, en los loteos se deberá ceder gratuitamente las superficies de terreno que resulten de la aplicación de la siguiente tabla:
+Artículo 2.2.5. Para satisfacer las necesidades de áreas verdes, equipamiento, actividades deportivas y recreacionales y circulación, a que se refiere el artículo 70º de la Ley General de Urbanismo y Construcciones, en los loteos se deberá ceder gratuitamente las superficies de terreno que resulten de la aplicación de la siguiente tabla:
 TABLA 1. CALCULO DEL PORCENTAJE A CEDER
+Densidad % A Ceder
+(Hab/há) Areas Verdes, Equipamiento Circulaciones
+Deporte y
+Recreación
+hasta 70 0,1 x densidad 0,03 x Hasta 30%
+densidad - 0,1 en todos
+sobre 70 0,003 x 0,002 x
+densidad + densidad + los tramos de
+6,79 con un 1,86 con un densidad
+máximo de 10% máximo de 4%
 TABLA 2. SUPRIMIDO.
+De la superficie resultante de la aplicación del porcentaje a ceder para Areas Verdes, se destinará al interior de estas áreas verdes un 20% de dicha superficie, para actividades deportivas y recreacionales que se desarrollen en espacios abiertos y descubiertos, en los cuales deberá contemplarse como mínimo la construcción de multicanchas, canchas o espacios habilitados con circuitos de acondicionamiento físico, o semejantes.
 La densidad a que se refiere el presente artículo corresponde a densidad bruta, en los términos definidos en el artículo 1.1.2. de esta Ordenanza.
 Para el cálculo de la densidad de los proyectos de loteo se procederá según se establece a continuación:
 - Vivienda con construcción sumultánea: se aplicará la densidad del proyecto, considerando 4 habitantes por vivienda.
