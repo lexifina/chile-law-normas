@@ -1,0 +1,4 @@
+LEY NUM. 15.741
+CONCEDE, POR GRACIA, A DON HORACIO SMART FABRES EL DERECHO A REAJUSTAR SU JUBILACION EN LAS CONDICIONES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
