@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Dominga O'Ryan, viuda del sarjento segundo del Rejimiento de Granaderos a Caballo, Juan de Dios Riquelme, una pension vitalicia de diez pesos mensuales, la que percibirá con arreglo a la lei de montepío militar.
