@@ -1,0 +1,1 @@
+Artículo 3°: Los laboratorios se sujetarán en todo lo que dice relación con su actividad a las disposiciones del presente reglamento, y respecto de los procedimientos y metodologías de medición a las normas técnicas que establezca al efecto el Ministerio de Salud a proposición del Instituto de Salud Pública de Chile.

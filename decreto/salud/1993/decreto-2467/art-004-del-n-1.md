@@ -1,0 +1,1 @@
+Artículo 4°: Laboratorio de medición y análisis de emisiones atmosféricas de fuentes estacionarias, es el establecimiento autorizado por un Servicio de Salud para medir y analizar emisiones de dichas fuentes.
