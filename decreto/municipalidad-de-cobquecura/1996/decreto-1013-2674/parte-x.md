@@ -1,0 +1,1 @@
+1.- Apruébase el adelanto de la vigencia del Reavalúo de los Bienes Raíces No Agrícolas de la comuna de Cobquecura, a partir del Primer Semestre del año 1997, de conformidad a lo dispuesto en el Art. 2° de la Ley 19.380.
