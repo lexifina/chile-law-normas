@@ -1,0 +1,1 @@
+Artículo décimo 6°: Se prohíbe depositar en los recipientes de basuras materiales peligrosos, sean estos explosivos, tóxicos, infecciosos, contaminados, corrosivos o cortantes, incurriendo en la máxima sanción a quien se sorprenda infringiendo esta disposición.

@@ -1,0 +1,1 @@
+Artículo décimo 7°: Ningún particular podrá dedicarse al transporte o aprovechamiento de basura domiciliaria sin previa autorización municipal, de acuerdo con el Servicio de Salud, imponiéndose en dicho permiso las condiciones que deberán cumplirse para asegurar que tal labor se efectúe en forma limpia y cumpliendo las normas sanitarias correspondienes.

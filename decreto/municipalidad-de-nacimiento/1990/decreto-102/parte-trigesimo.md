@@ -1,0 +1,1 @@
+Artículo trigésimo: Se prohíbe lanzar, dejar caer, depositar, o abandonar en la vía pública cualquier tipo de desperdicios o residuos desde vehículos, ya sea que éstos se encuentren detenidos o en marcha. Esta misma prohibición rige para las personas que transiten por la vía pública.

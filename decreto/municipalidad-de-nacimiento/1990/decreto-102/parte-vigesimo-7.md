@@ -1,0 +1,1 @@
+Artículo vigésimo 7°: Se prohíbe botar basura domiciliaria en los recipientes para papeles que se ubiquen en la vía pública, asimismo se prohíbe entregarla a los funcionarios encargados del barrido de las vías públicas.

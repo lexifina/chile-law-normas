@@ -1,0 +1,1 @@
+Artículo vigésimo 3°: El personal encargado de la extracción de las basuras procederá a retirar junto con las mismas, todos los recipientes para desechos que no cumplan con las exigencias de la presente ordenanza, sin derecho a reclamo o indemnización por parte del usuario infractor.
