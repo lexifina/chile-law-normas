@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza a la Empresa de los Ferrocarriles del Estado para abonar, por una sola vez, a doña Irene Zelada, viuda de Estivil, una cantidad igual al sueldo anual de que disfrutaba su esposo, don Miguel Estivil.
