@@ -66,8 +66,7 @@ Thuja spp. Tuja 12
 Tsuga spp. Abeto 12
 4. En la importación de especies vegetales contempladas en esta resolución, el importador deberá declarar al Servicio, en la solicitud de internación, además de lo dispuesto en el número 9 de la resolución N° 3.280 de 1999, la siguiente información: nombre de la variedad y clon a importar, compatibilidad patrón- injerto cuando se interne material de injertación, requerimientos de horas de frío y cualquier otro antecedente necesario para el buen manejo del material durante la cuarentena.
 5. Los portainjertos nacionales que se requieran utilizar para la injertación del material de importación que ingrese a Cuarentena Absoluta y de Filtro, serán proporcionados por la Estación Cuarentenaria, siempre que esta disponga de los portainjertos compatibles informados en la solicitud de internación.
-El importador podrá proporcionar a la Estación Cuarentenaria los portainjertos que desea utilizar en la injertación de su material, en este caso deberán ser entregados a la Estación Cuarentenaria en un plazo de a lo menos 30 días previos al ingreso del material.
-Los costos de los análisis que el Servicio requiera efectuar a estos portainjertos, serán de cargo del importador. Del mismo modo el importador podrá solicitar que la injertación de su material sea realizada por su personal.
+El importador podrá proporcionar a la Estación Cuarentenaria los portainjertos que desea utilizar en la injertación de su material, en este caso deberán ser entregados a la Estación Cuarentenaria en un plazo de a lo menos 30 días previos al ingreso del material. Los costos de los análisis que el Servicio requiera efectuar a estos portainjertos, serán de cargo del importador. Del mismo modo el importador podrá solicitar que la injertación de su material sea realizada por su personal.
 Los portainjertos deberán cumplir con la normativa vigente establecida para los criaderos, viveros y depósitos de plantas. Las especies de Prunus deberán cumplir además, con la normativa vigente para el Control Obligatorio de Plum Pox Virus.
 6. En el puerto de ingreso se realizará la inspección documental y física del 100% del material y se resolverá sobre el material que ingresa a la Estación Cuarentenaria, de acuerdo a lo establecido en los números 15 y 27 de esta Resolución.
 7. En caso de ingresos parcializados se destinará cada envío a Cuarentena Absoluta o de Filtro, en función de la cantidad de material ingresado en cada uno de ellos, antecedente que se encontrará amparado por el Certificado de Destinación Aduanera.
@@ -78,8 +77,7 @@ La información sobre el nombre y características de las variedades será manej
 11. La detección de plagas cuarentenarias en el material mantenido en cualquier tipo de cuarentena, implicará la destrucción de todo el material cuarentenado. Además cuando la plaga detectada contamine el substrato, éste deberá ser esterilizado con costo al importador.
 Cuando el material se encuentre en la Estación Cuarentenaria, la destrucción será ordenada por resolución del Departamento de Protección Agrícola, previo informe del Departamento de Laboratorios y Estaciones Cuarentenarias.
 12. Una vez finalizado el período de cuarentena se deberá proceder a desinfectar la estructura de confinamiento. Esta medida será obligatoria para todas las cuarentenas, habiéndose detectado o no problemas cuarentenarios.
-13. A solicitud del importador se podrá conducir la Cuarentena de Post-Entrada en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas. En este caso, el sistema de certificación deberá atenerse en todo a las normas dispuestas para Cuarentena de Post-Entrada.
-Esta situación de cuarentena y certificación conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
+13. A solicitud del importador se podrá conducir la Cuarentena de Post-Entrada en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas. En este caso, el sistema de certificación deberá atenerse en todo a las normas dispuestas para Cuarentena de Post-Entrada. Esta situación de cuarentena y certificación conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
 14. Si por causas fortuitas o fuerza mayor, ajenas al funcionamiento o manejo de la Estación Cuarentenaria, los materiales mantenidos en ella resultaran deteriorados, el Servicio no asumirá responsabilidades de ningún tipo.
 II. De la Cuarentena Absoluta:
 15. Cumplirán Cuarentena Absoluta aquellos envíos correspondientes a las especies establecidas en el número 3 que se internen en cantidades iguales o inferiores a 6 unidades (plantas, estacas o ramillas), por especie y variedad/clon.
@@ -97,8 +95,7 @@ c) Contar con un informe fitosanitario oficial, que califique al suelo nematoló
 d) Mantener el control de las malezas, tanto en el interior del recinto como en el perímetro externo, considerando para esto último un perímetro de 30 metros.
 e) Contar con herramientas de corte, como tijeras de podar, serruchos, palas, etc., de uso exclusivo y debidamente identificadas e inventariadas. Estas deberán someterse a desinfecciones permanentes con alcohol e hipoclorito de sodio al 2 ó 3%.
 f) Contar con un sistema de riego tecnificado que asegure que el agua no escurra fuera del lugar de cuarentena.
-22. A solicitud del importador, se podrá también mantener el material en invernadero, para lo cual se debe cumplir con los procedimientos y condiciones establecidas en los números 19 y 21 de esta resolución.
-Del mismo modo, el Servicio podrá autorizar la multiplicación del material mantenido en Cuarentena Predial Nivel 2.
+22. A solicitud del importador, se podrá también mantener el material en invernadero, para lo cual se debe cumplir con los procedimientos y condiciones establecidas en los números 19 y 21 de esta resolución. Del mismo modo, el Servicio podrá autorizar la multiplicación del material mantenido en Cuarentena Predial Nivel 2.
 23. El importador deberá realizar durante el período de Cuarentena Predial Nivel 2 tratamientos químicos tendientes al control preventivo de insectos vectores, como áfidos, cicadélidos etc., los que deben ser comunicados previamente al Servicio y registrados en un libro para tal efecto.
 24. En esta instancia se deberá dar cumplimiento a lo establecido en la resolución N° 3.280 de 1999, con excepción de los puntos que dicen relación a los períodos vegetativos y su equivalencia en tiempo con respecto a la duración de la cuarentena, establecidos en el número 1, y con las condiciones de aislamiento artificial, establecidos en el número 5 de dicha resolución.
 25. Se pondrá término a la Cuarentena Predial Nivel 2 mediante resolución del Departamento de Protección Agrícola, previa información de la Estación Cuarentenaria sobre el resultado negativo de los análisis pendientes respecto a plagas de transmisión lenta y de la Oficina correspondiente del Servicio.
@@ -117,15 +114,15 @@ del envío a captar
 20 a 23 8
 24 a 27 9
 28 a 31 10
-32 a 36 1
-37 a 42 2
-43 a 48 3
-49 a 56 4
-57 a 64 5
-65 a 74 6
-75 a 84 7
-85 a 98 8
-99 a 114 9
+32 a 36 11
+37 a 42 12
+43 a 48 13
+49 a 56 14
+57 a 64 15
+65 a 74 16
+75 a 84 17
+85 a 98 18
+99 a 114 19
 115 a 134 20
 135 a 159 21
 160 a 190 22
