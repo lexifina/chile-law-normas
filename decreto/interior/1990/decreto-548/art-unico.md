@@ -1,0 +1,1 @@
+Artículo único: Déjase constancia, que S.E. el Presidente de la República don Patricio Aylwin Azócar, se ausentará del territorio nacional entre los días 25 al 29 de Julio de 1990.- Mientras dure la ausencia del Jefe del Estado, le subrogará con el título de Vicepresidente de la República, el Ministro titular de la Cartera de Interior, don Enrique Krauss Rusque.
