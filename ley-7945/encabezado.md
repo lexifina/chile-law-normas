@@ -1,0 +1,3 @@
+DISPONE QUE LA PENSION DE QUE DISFRUTA DOÑA JUANA ROSA VIAL VIUDA DE GUZMAN SERA PERCIBIDA POR IGUALES PARTES CON SU HIJA DOÑA ELENA GUZMAN V.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
