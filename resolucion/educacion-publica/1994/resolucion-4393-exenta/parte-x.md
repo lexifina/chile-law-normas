@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 4.393 de fecha 2 de septiembre de 1994 del Ministerio de Educación, se eliminó del Libro de Registro de Institutos Profesionales al Instituto Profesional de Artes y Oficios S.A. (en formación), que estaba inscrito bajo el N° 91 del 8 de abril de 1992.
