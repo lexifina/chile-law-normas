@@ -41,7 +41,8 @@ d) Transferir al MOP, si procediere, el 70% del excedente de ingresos, según el
 Derechos del Concesionario
 a) Explotar las obras a contar de la autorización de puesta en Servicio Provisorio y hasta el término del período de concesión.
 b) Cobrar las tarifas ofrecidas a todos los usuarios de la obra.
-c) Percibir un ingreso mínimo garantizado ofrecido por el Estado, cuando procediere de acuerdo a lo expresado en el artículo I.6.58 de las bases de licitación, a partir de la puesta en servicio definitiva de las obras, cuyo monto para cada año de explotación de la concesión se indica en el siguiente cuadro: INGRESO MINIMO GARANTIZADO PARA CADA AÑO
+c) Percibir un ingreso mínimo garantizado ofrecido por el Estado, cuando procediere de acuerdo a lo expresado en el artículo I.6.58 de las bases de licitación, a partir de la puesta en servicio definitiva de las obras, cuyo monto para cada año de explotación de la concesión se indica en el siguiente cuadro:
+INGRESO MINIMO GARANTIZADO PARA CADA AÑO
 Año de Ingreso
 Explotación Mínimo/Año
 (U.F.)
@@ -75,3 +76,4 @@ Las boletas de garantía de explotación antes indicadas serán devueltas una ve
 Las multas que procedan se aplicarán conforme a lo estipulado en las bases de licitación, en el Reglamento y en la Ley de Concesiones.
 12. La Dirección General de Obras Públicas a través de la Coordinación General de Concesiones y la Dirección de Vialidad, serán los servicios del MOP que fiscalizarán el Contrato de Concesión en sus diversos aspectos.
 13. Se deja constancia que no se incluyeron en las bases de licitación ni en la oferta presentada otros beneficios como compensación por los servicios prestados, salvo los indicados precedentemente.
+NOTA: El DTO 480,de Obras Públicas de 1997, otorga un aumento en el plazo de la concesión de 200 días respecto del previsto en este número.
