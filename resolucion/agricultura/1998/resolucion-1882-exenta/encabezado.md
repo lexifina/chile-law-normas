@@ -1,5 +1,4 @@
 COMPLEMENTA NORMAS DE CONTROL ENFERMEDAD DE SHARKA (PPV)
-(Resolución)
 Santiago, 22 de junio de 1998.- Hoy resolvió lo que sigue:
 Núm. 1.882 exenta.- Vistos: Lo dispuesto en el decreto ley Nº 3.557 de 1980 sobre Protección Agrícola y en la ley Nº 18.755 orgánica del Servicio Agrícola y Ganadero, la resolución Nº796 de 1994 y, la resolución Nº 1.018 de 1997, de este origen, y
 Considerando:
