@@ -1,0 +1,4 @@
+Artículo 7º bis: Para efectos de determinar los lugares prioritarios dentro del país, en que se deberá instalar redes de monitoreo a fin de evaluar el cumplimiento de la presente norma, deberán considerarse los siguientes antecedentes, en el siguiente orden de importancia:
+a) Composición química del Material Particulado Respirable MP10, en términos de su toxicidad, a la que está expuesta la población y la cantidad de población urbana expuesta en la zona en estudio;
+b) Valores absolutos de concentraciones de Material Particulado Respirable MP10 medido, y tendencias históricas, positivas o negativas, de dichos valores;
+c) Presencia de desarrollos industriales significativos que produzcan un impacto por emisiones de material particulado respirable sobre la zona en estudio y volumen del parque automotor existente en la zona en estudio.
