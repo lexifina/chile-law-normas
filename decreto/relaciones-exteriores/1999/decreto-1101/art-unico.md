@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el tratado de libre comercio, sus anexos y apéndices, suscrito entre la República de Chile y los Estados Unidos Mexicanos el 17 de abril de 1998; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la ley 18.158.
