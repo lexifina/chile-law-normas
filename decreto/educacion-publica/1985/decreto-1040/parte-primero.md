@@ -1,0 +1,1 @@
+Artículo Primero: Déjese sin efecto el Convenio de fecha 21 de Junio de 1982 por el cual la Junta Nacional de Jardines Infantiles traspasó a la Ilustre Municipalidad de Pudahuel la administración de 18 Jardines Infantiles ubicados en su territorio jurisdiccional, aprobado por Decreto Supremo No. 2.178 de 22 de Junio de 1982 del Ministerio de Educación Pública.
