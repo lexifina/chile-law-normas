@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese el nombre del "Instituto Hidrográfico de la Armada de Chile" por el de "Servicio Hidrográfico y Oceanográfico de la Armada de Chile". Las menciones contenidas en la legislación al referido Instituto, deberán entenderse hechas al aludido Servicio.".
