@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Bienestar de los trabajadores de la CC A.F. 18 de Septiembre", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 20 de Noviembre de 1991, otorgada ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
