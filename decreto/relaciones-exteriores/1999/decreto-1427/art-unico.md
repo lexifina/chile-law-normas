@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de Australia sobre Empleo Remunerado de Personas Dependientes del Personal Diplomático y Consular, suscrito el 12 de marzo de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
