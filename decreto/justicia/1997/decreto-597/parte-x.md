@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Damas de Oncología, Voluntariado Provincial Damas de Oncología", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas otorgadas con fechas 13 de marzo de 1996 y 7 de marzo de 1997, ambas ante el Notario Público de Iquique, don Néstor Juan Araya Blazina.
