@@ -1,0 +1,1 @@
+Artículo 1º.- La presente ordenanza reglamenta el uso de sueldo y fija las condiciones de edificación, subdivisión y urbanización del área urbana de la ciudad de Lebu y se complementa con el Plano PR-06, con el cual conforma un solo instrumento de planificación urbana. Sus disposiciones prevalecen sobre la información gráfica contenida en el plano.

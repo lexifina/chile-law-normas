@@ -1,0 +1,1 @@
+Artículo 14º.- Las disposiciones sobre rasantes, distanciamientos, adosamientos y estacionamientos, serán las señaladas por las normas contenidas en la Ordenanza General de Construcciones y Urbanización.

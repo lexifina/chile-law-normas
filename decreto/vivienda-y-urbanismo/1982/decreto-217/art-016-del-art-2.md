@@ -1,0 +1,2 @@
+Artículo 16º.- La construcciones destinadas a uso industrial y/o equipamiento, deberán consultar dentro de sus predios los estacionamientos necesarios para los usuarios. Para tal objeto los estándares serán determinados, en cada caso, por el Director de Obras Municipales, previo informe favorable de la Secretaría Ministerial de Vivienda y Urbanismo VIII Región.
+Asimismo en los casos de construcciones industriales y/o bodegas, las labores de carga y descarga deberán efectuarse dentro de sus respectivos predios.

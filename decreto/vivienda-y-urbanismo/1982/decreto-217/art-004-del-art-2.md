@@ -1,0 +1,1 @@
+Artículo 4º.- Corresponderá a la Dirección de Obras Municipales de Lebu la responsabilidad de la aplicación del presente cuerpo normativo y a la Secretaría Regional Ministerial de Vivienda y Urbanismo VIII Región del Bío Bío, la supervigilancia del cumplimiento de las presentes normas y la interpretación técnica de las mismas.
