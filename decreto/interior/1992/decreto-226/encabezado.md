@@ -1,0 +1,2 @@
+AUTORIZA USO PRIVATIVO DE VEHICULO QUE INDICA Santiago, 18 de febrero de 1992.- Hoy se decretó lo que sigue:
+Núm. 226.- Visto: Lo solicitado por el Sr. Alcalde de la I. Municipalidad de Las Condes, en Ordinario Alc. No. 10/77, de 15.01.92, lo previsto en el artículo 2° del Decreto Ley No. 799, de 1974, modificado por el DFL No. 12-2345, de 1979, y lo instruido en oficio Circular No. 9.277, de 06 de Febrero de 1975, de la Contraloría General de la República, Decreto:
