@@ -1,0 +1,2 @@
+Acéptase la renuncia no voluntaria a contar desde el 21 de junio de 2003, presentada por D. Antonio Alejandro Colomes González (RUT Nº 6.046.733-1), al cargo de Secretario Regional Ministerial de Economía en la XI Región, grado 5° E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Colomes González no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
