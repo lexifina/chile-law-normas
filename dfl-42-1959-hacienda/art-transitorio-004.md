@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- La primera diferencia de remuneraciones que resulte de la aplicación del presente decreto con fuerza de ley se enterará a la Caja Nacional de Empleados Públicos y Periodistas, en cinco cuotas iguales, que se descontarán mensualmente al personal.
