@@ -1,0 +1,1 @@
+Artículo 2°.- Los Administradores Públicos que resultaren elegidos miembros del primer Consejo General del Colegio, y que hubieren obtenido las seis primeras mayorías, durarán en sus cargos hasta abril de 1972 y los cinco Consejeros restantes durarán hasta abril de 1971.
