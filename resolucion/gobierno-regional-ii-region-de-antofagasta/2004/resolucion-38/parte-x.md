@@ -1,0 +1,3 @@
+1. Promúlguese el "Plan Regulador Comunal de Calama".
+2. Publíquese en el Diario Oficial la presente resolución, con cargo este Gobierno Regional, conjuntamente con el texto íntegro de la Ordenanza Local.
+3. Archívense los originales de los Planos, Memoria Explicativa, Estudio de Factibilidad y Ordenanza Local correspondientes en el Gobierno Regional, una copia autorizada en el Conservador de Bienes Raíces de Calama, y una copia autorizada con Planos aptos para ser reproducidos, en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en la Dirección de Obras Municipales de Calama, sin perjuicio de la venta de todos los antecedentes a cualquier interesado.
