@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO {ART. 1} Artículo 1°: Las normas de la presente ordenanza se aplicarán en lo que corresponda, a los terminales de locomoción colectiva no urbana de administración particular, sin perjuicio de que al efecto se dicten ordenanzas especiales complementarias.
