@@ -1,0 +1,1 @@
+Artículo único: Modifícase el D.S. Nº 217, de Hacienda, de 1999, en el sentido de sustituir en su artículo primero la cifra ''US$744.000.000 (setecientos cuarenta y cuatro millones de dólares de los Estados Unidos de América)'', por la cifra ''US$737.000.000 (setecientos treinta y siete millones de dólares de los Estados Unidos de América)''.
