@@ -1,0 +1,1 @@
+Art. 52. Toda persona que tenga empleados u obreros a su servicio, está obligada a velar porque los niños de este personal aprendan a leer, escribir y contar correctamente, cooperando a la acción educacional del Estado en la forma que establecen los artículos 15 y 23 del Reglamento respectivo.

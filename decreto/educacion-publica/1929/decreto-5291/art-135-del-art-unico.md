@@ -1,0 +1,1 @@
+Art. 135. El personal de directores y profesores de educación primaria que preste sus servicios en el Territorio de Aysen disfrutará además de la asignación indicada en el artículo anterior de un aumento del 60% sobre su sueldo base.

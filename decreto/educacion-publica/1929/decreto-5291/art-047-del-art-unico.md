@@ -1,0 +1,1 @@
+Art. 47. Las Municipalidades darán cumplimiento a lo dispuesto en el N.o 3.o del art. 105, de la Constitución Política del Estado y en el art. 47, del Decreto-Ley 740, sobre Organización y Atribuciones de las Municipalidades.
