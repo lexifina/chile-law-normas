@@ -1,0 +1,1 @@
+Artículo único.- Derógase el artículo 1° del decreto supremo de Educación No. 556 de 1976 que declaró Monumento Histórico al edificio de la Ex-Fundición Orchard, ubicado en calle 21 de Mayo No. 630 al 652, de la ciudad de Antofagasta.
