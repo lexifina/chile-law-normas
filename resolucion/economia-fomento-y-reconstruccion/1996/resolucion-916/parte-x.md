@@ -1,0 +1,2 @@
+1.- Modifícase la Resolución N° 1.831, de 1995, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones habilitados para operar en la unidad de pesquería en plena explotación de Jurel (Trachurus murphyi) señalada en el artículo primero del D.S. N° 354, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de incorporar en el numeral 1° lo siguiente: "Pesquera Catalina S.A.";
+"Cavancha".
