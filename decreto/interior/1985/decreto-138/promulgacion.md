@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, publíquese en el Diario Oficial y en los Boletines Oficiales de Ejercito, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- AUGUSTO PINOCHET UGARTE, General del Ejército, Presidente de la República.- Sergio O. Jarpa, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
