@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cuarenta mil pesos ($ 40,000) al ítem 2 de la partida 34 del presupuesto de Hacienda vijente, para pago de sueldo a los empleados supernumerarios i a los que subroguen a los propietarios lejítima o temporalmente impedidos para ejercer sus funciones.
