@@ -1,0 +1,2 @@
+1º.- Autorízase el funcionamiento del Terminal de Buses no urbano, ubicado en Baquedano Nº 999 de la ciudad de Santa Bárbara, de propiedad de Inmobiliaria Terminal de Buses Aránguiz Ltda.
+2º.- El propietario del terminal antes individualizado deberá dar cumplimiento a lo establecido en la Ordenanza publicada en el diario "La Tribuna" de Los Angeles, del 21 de noviembre de 2003, de la I. Municipalidad de Santa Bárbara.
