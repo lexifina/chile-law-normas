@@ -1,3 +1,3 @@
 Artículo 13°: El reintegro de los préstamos señalados en el artículo 11° deberá hacerse en cuotas mensuales, iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
 La tasa de interés que devengarán estos préstamos será determinada por el Consejo Administrativo, anualmente, antes del inicio de cada ejercicio financiero, y consistirá en un porcentaje del interés corriente para operaciones no reajustables fijado por la Superintendencia de Bancos e Instituciones Financieras, vigente al día primero del mes en que se otorga el préstamo.
-Para solicitar un nuevo préstamo de aquellos señalados en las letras a), b), c) del artículo 11°, será necesario haber servido como mínimo el 75% de la deuda por el mismo concepto.
+INCISO ELIMINADO
