@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de Graneros, grado 6 de la Escala Unica Municipal, a doña Sylvia Cristina Aravena Derpich. La persona designada por razones de buen servicio deberá asumir sus funciones el día 25 de Octubre de 1989.
