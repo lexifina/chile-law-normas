@@ -1,0 +1,1 @@
+ARTICULO UNICO. Prorrógase hastra el 30 de Setiembre de 1899 la ampliacion del plazo, concedida por la lei número 950, fecha 7 de Setiembre de 1897, para la terminacion del ferrocarril entre el puerto de Huanillos i Salar Grande de Tarapacá, entendiéndose que queda vijente la declaracion contenida en el inciso 2.° de dicha lei.
