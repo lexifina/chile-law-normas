@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuyacas de Iquique", con domicilio en la provincia de Iquique, Primera Región de Tarapaca.
+2.- Apruébanse los estatutos, por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de septiembre de 1989 y 25 de marzo de 1992, otorgadas ante los Notarios Públicos de Iquique, don Manuel Schepeler Raveau y don Raúl Arancibia Cerda, suplente del anterior, respectivamente.
