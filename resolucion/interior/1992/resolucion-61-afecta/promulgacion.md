@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial.- Por orden del Presidente de la República.- Dr. Rabindranath Quinteros Lara, Intendente Regional Xa. Región "Los Lagos".- Marcia Yurgens Raimann, Secretario Abogado, Intendencia Xa. Región.
