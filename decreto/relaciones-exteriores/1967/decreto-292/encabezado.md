@@ -1,0 +1,2 @@
+CONVENIO CULTURAL ENTRE CHILE Y ESPAÑA
+Santiago, 18 de Diciembre de 1967.
