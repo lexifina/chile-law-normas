@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que irrogue durante el año 1995 la aplicación de esta ley se imputará al Item 50-01-03-25-36 de la Partida Tesoro Público del Presupuesto de la Nación, vigente.".
