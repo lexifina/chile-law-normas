@@ -1,1 +1,0 @@
-1.- Derógase el Reglamento del Servicio de Bienestar del Ministerio de Transportes y Telecomunicaciones y Junta de Aeronáutica Civil, aprobado por el D.S. N° 197, de 1974, del Ministerio del Trabajo y Previsión Social.
