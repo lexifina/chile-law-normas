@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. Erico Vyhmeister Tzschabran, RUN 3.526.771-9, Director del Servicio de Salud Metropolitano Central, como Secretario Ministerial de Salud de la Región Metropolitana, en segundo orden de subrogancia, a contar del 09 de Febrero de 1987.
+2.- El Secretario Regional subrogante asumirá sus funciones en caso de ausencia o impedimento del titular o del primer subrogante, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
