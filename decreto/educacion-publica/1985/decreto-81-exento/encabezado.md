@@ -1,0 +1,3 @@
+DENOMINA CON LOS NOMBRES QUE SEÑALA A LOS ESTABLECIMIENTOS EDUCACIONALES DE LA COMUNA QUE INDICA DE LA REGION METROPOLITANA
+Num. 81 exento.- Santiago, 14 de Mayo de 1985.- Considerando: El interés del Supremo Gobierno por honrar la memoria de aquellas personas chilenas o extranjeras que hayan prestado valiosos servicios al país, y Visto: Lo dispuesto en el decreto ley Nº 736 de 1974; decretos supremos de Educación Nº s 1.673 de 1979, 10.274 de 1981 y 632 de 1983; resolución Nº 1.050 de 1980 de la Contraloría General de la República; acuerdo de sesión del 22 de Abril de 1985 de la Comisión a que se refiere el decreto ley Nº 736 de 1974 y en los artículos 32, Nº 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
