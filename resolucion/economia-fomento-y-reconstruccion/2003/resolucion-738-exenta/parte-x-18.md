@@ -1,0 +1,1 @@
+Décimo octavo.- Una vez completado los FORM y practicada la certificación conforme a la normativa vigente, el Usuario los distribuirá de la siguiente manera: formato original para el Servicio, la primera copia para el Usuario y la segunda copia para la Entidad Auditora.

@@ -1,0 +1,2 @@
+Quinto.- Si el Usuario requiriera atención antes de las dos horas ya señaladas, deberá solicitarlo en su fax de activación y la Entidad Auditora podrá acceder a esta solicitud, siempre que cuente con personal disponible en el momento del requerimiento.
+En caso que el desembarque esté compuesto por más de una nave perteneciente a un mismo armador, y que se desee descargar en forma continua y en conjunto no superen las 300 tons, deberá comunicar esta circunstancia en el fax de activación, para determinar el número de certificadores que se activarán.
