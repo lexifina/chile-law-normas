@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cicart'', con domicilio en la provincia de Arauco, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de septiembre de 1998, 28 de julio de 2000 y 7 de septiembre de 2001, otorgadas en las Notarías Públicas de Cañete, de don Pedro Aruta Cunaza, la primera y de Viña del Mar, de don Raúl Tavolari Vásquez, la segunda y tercera.
