@@ -1,0 +1,1 @@
+Artículo 10º: En lo no previsto por la presente Ordenanza de Registro de Personas Jurídicas Receptoras de Fondos Públicos, la entrega y recepción de fondos se regirá por lo dispuesto en la ley Nº 19.862 y los reglamentos que la Subsecretaría de Desarrollo Regional y el Ministerio de Hacienda dicten al efecto, los que en caso de contraposición, primarán sobre ésta.
