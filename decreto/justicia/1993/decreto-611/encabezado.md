@@ -1,0 +1,3 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "SERVICIO DE BIENESTAR DEL PERSONAL DE PESQUERA MARES AUSTRALES LTDA.", DE LLANQUIHUE
+Santiago, 3 de Junio de 1993.- Hoy se decretó lo que sigue:
+Núm. 611.- Vistos: Estos antecedentes, lo dispuesto en el artículo 29 del decreto supremo N°110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y en el decreto supremo de Justicia N°610, de 1° de Agosto de 1984, y lo informado por el Sr. Gobernador Provincial de Llanquihue, por el Sr. Superintendente de Seguridad Social y por el Sr. Subsecretario del Trabajo, Decreto:
