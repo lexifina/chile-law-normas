@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA LOCAL DE DERECHOS MUNICIPALES Núm. 564 exento.- Rancagua, 19 de Abril de 1993.
+Decreto:
