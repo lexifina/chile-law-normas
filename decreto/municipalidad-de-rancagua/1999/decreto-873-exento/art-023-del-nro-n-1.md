@@ -1,0 +1,1 @@
+Artículo 23º Se consideran tipos especiales de elementos de publicidad y/o propaganda los volumétricos, en volado, de altura que abarque uno o más pisos, y otros. Estos elementos serán motivo de estudio especial de las unidades municipales competentes y sólo podrán ser autorizados previo informe técnico favorable y fundamentado.

@@ -1,0 +1,1 @@
+Artículo 42º La Municipalidad podrá ordenar el retiro y/o demolición de todo elemento de propaganda y/o publicidad que se haya instalado en contravención a las normas de esta ordenanza, a costa del propietario del elemento, todo sin perjuicio del pago de la multa correspondiente por la infracción cometida.

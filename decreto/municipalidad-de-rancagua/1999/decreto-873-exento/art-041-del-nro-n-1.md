@@ -1,0 +1,1 @@
+Artículo 41º Los Inspectores Municipales deberán denunciar dichas infracciones al Juzgado de Policía Local competente. También corresponderá a Carabineros denunciar las infracciones de esta ordenanza.
