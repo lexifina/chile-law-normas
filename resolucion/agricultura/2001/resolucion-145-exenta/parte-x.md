@@ -1,0 +1,2 @@
+1. Derógase la resolución Nº 1.848 de 1999 y modifícase la resolución Nº 3.280 de 1999, número 1 Sección Ornamentales, las especies de los géneros Dracaena, Yucca y Strelitzia, en el sentido de eliminar, como requisito de internación, la cuarentena de post entrada.
+2. Para el ingreso al país de especímenes de los géneros Dracaena, Yucca y Strelitzia, el interesado deberá solicitar al Departamento de Protección Agrícola del Servicio un permiso de importación que establecerá los requisitos fitosanitarios y las condiciones de ingreso del material.
