@@ -1,0 +1,4 @@
+DESTINA INMUEBLE FISCAL A EMPRESA DE ABASTECIMIENTOS DE ZONAS AISLADAS EMAZA, EN SANTIAGO
+Núm. 358 exenta.- Santiago, 2 de noviembre de 2000.- Vistos: Estos antecedentes, lo solicitado por el Sr. Vicepresidente Ejecutivo de la Empresa de Abastecimiento de Zonas Aisladas, mediante VP/Nº 189/2000, del 25 de septiembre de 2000, lo informado por el área de Administración de Bienes de la Secretaría Regional Ministerial de Bienes Nacionales de la Región Metropolitana.
+En virtud a lo dispuesto en el DL Nº 1.939, de 1977; en la resolución Nº 55, de 1992 de la Contraloría General de la República, refundida, coordinada y sistematizada por la resolución Nº 520, publicada en el Diario Oficial el 14 de diciembre de 1996; la facultad que se me confiere por DS Nº 53, de 1978, del Ministerio de Tierras y Colonización, modificado y complementado por el DS Nº 91, de 1983 del Ministerio de Bienes Nacionales,
+R e s u e l v o:
