@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso, a doña Marina del Carmen Huerta Rosales, R.U.T. N° 3.680.081-K.
