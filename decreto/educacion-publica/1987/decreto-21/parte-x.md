@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar desde el 03 de Febrero de 1987, la renuncia voluntaria presentada por don Guillermo Clericus Etchegoyen, al cargo de Rector de la Universidad de Concepción, nombrado según Decreto N° 374 de 1980.
+2º.- Desígnase, a contar desde el 03 de Febrero de 1987, a don Carlos Von Plessing Baentsch, como rector de la Universidad de Concepción, cargo vacante según lo dispuesto en el párrafo 1° del presente decreto.
