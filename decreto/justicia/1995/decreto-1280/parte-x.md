@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Red de Salud de las Mujeres Latinoamericanas y del Caribe", la que también podrá usar el nombre de "Fundación RSMLAC", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 2 de marzo, 28 de septiembre y 5 de diciembre de 1995, otorgadas en la Notaría Pública de Santiago, de don Patricio Raby Benavente.
