@@ -1,0 +1,1 @@
+Acéptase, a contar del 4 de marzo de 2001, la renuncia presentada por don Mario Verdugo Marinkovic, a su designación como representante del Presidente de la República ante el Consejo de la Editorial Jurídica de Chile.
