@@ -1,0 +1,2 @@
+1º.- Fíjase para las ciudades de Temuco y Victoria la obligatoriedad que los servicios de transporte público rural deben iniciarse o terminarse desde terminales, debidamente autorizados por esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la IX Región.
+2º.- La presente resolución entrará en vigencia a partir de la fecha de su publicación y se hará exigible la obligación que en ella dispone.
