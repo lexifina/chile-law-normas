@@ -1,0 +1,3 @@
+INSTRUYE A LAS ADUANAS PARA QUE DEN APLICACION A LOS NIVELES ARANCELARIOS A QUE SE REFIEREN LOS PROTOCOLOS ADICIONALES A LOS ACUERDOS COMERCIALES QUE INDICA
+Núm. 547 exenta.- 04.02.87.- Vistos: La comunicación recibida del Ministerio de Relaciones Exteriores, a través de la Providencia N° 545, del 15.01.87, y Ord. N° 375, del 20.01.87, por la que se informa la aprobación del Sexto Protocolo Adicional del Acuerdo Comercial N° 5; el Decimotercer Protocolo Adicional del Acuerdo Comercial N° 16; Séptimo Protocolo Adicional del Acuerdo Comercial N° 21, y Quinto Protocolo Adicional del Acuerdo de Alcance Parcial N° 26, suscrito por Chile, Argentina, Paraguay y Uruguay,
+Resuelvo:
