@@ -1,0 +1,1 @@
+Suprímese la referencia a la Norma NCh 1207. Of 76, Madera aserrada de pino insigne (pinus radiata D.Don) - Clasificación por resistencia. contenida en el número 1 del decreto supremo No. 224, de 1978, del Ministerio de Agricultura.
