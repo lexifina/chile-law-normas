@@ -1,0 +1,2 @@
+Artículo 5°.- En los establecimentos destinados a este tipo de actividades, queda estrictamente prohibido el expendio y consumo de bebidas alcohólicas, cigarrillos y otros afines, por lo tanto no se podrá otorgar patente de esa naturaleza.
+La infracción a esta prohibición será sancionada de acuerdo a las normas de esta Ordenanza, sin perjuicio de las penas contempladas en la Ley N° 17.105 sobre alcoholes, bebidas alcohólicas y vinagres.

@@ -1,0 +1,3 @@
+Artículo 3°.- Por sus condiciones acústicas, estos establecimientos se clasifican como locales ruidosos y por lo tanto, no podrán instalarse nuevos negocios de este tipo a una distancia inferior de 100 metros del eje medio de las entradas de los establecimientos educacionales de enseñanza prebásica, básica, media, técnica y universitaria, de los establecimientos de salud, de los templos e iglesias.
+Asimismo, este tipo de negocios no podrá instalarse en viviendas económicas, acogidas a las franquicias del D.F.L. N° 2 de 1959, del Ministerio de Hacienda.
+Esto sin perjuicio de que la Municipalidad autorice este tipo de actividad, cuando la ubicación del local corresponda a centros exclusivamente comerciales y/o complejos comerciales.
