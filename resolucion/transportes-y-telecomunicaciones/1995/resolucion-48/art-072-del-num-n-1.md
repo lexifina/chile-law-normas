@@ -1,0 +1,1 @@
+Art. 72° Con todo, el Director de la Empresa podrá autorizar la transferencia de las instalaciones, aun cuando no se cumplan algunos de los requisitos exigidos para ello, si así lo justifica el interés de la Empresa.

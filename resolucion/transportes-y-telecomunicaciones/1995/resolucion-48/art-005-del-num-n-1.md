@@ -1,0 +1,1 @@
+Art. 5° Las concesiones cuyo plazo no exceda de 15 años serán tramitadas directamente por la Administración de Puerto ante el Ministerio de Transportes y Telecomunicaciones. Las de plazo superior, serán tramitadas por la Dirección de la Empresa.

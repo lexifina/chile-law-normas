@@ -1,0 +1,1 @@
+Art. 56° Cuando se compruebe una contravención de cualquiera de las obligaciones señaladas, el Administrador de Puerto notificará de esa circunstancia al concesionario, concediéndole un plazo para que corrija la infracción, bajo apercibimiento de la caducidad de la concesión.

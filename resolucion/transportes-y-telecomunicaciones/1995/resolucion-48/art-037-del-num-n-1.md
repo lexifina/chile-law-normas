@@ -1,0 +1,1 @@
+Art. 37° La Administración de Puerto entregará al interesado 2 ejemplares de esta resolución, quien devolverá uno de ellos debidamente firmado dentro del plazo de 10 días, en señal de aceptación de las condiciones que ella contiene.

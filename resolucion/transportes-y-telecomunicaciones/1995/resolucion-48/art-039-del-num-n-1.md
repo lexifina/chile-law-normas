@@ -1,0 +1,1 @@
+Art. 39° Al momento de la entrega deberá levantarse un Acta en duplicado en la que se consignará el número y fecha de la Resolución de otorgamiento, superficie y deslindes, instalaciones y obras que la constituyen, plazos y objeto de la concesión. Se deberá dejar constancia, además, de las condiciones y estado del bien y cuando proceda se confeccionará un inventario valorizado.
