@@ -1,0 +1,3 @@
+1.- Fíjase en 6,5% anual la tasa de interés efectiva que devengarán los créditos hipotecarios que se otorguen en conformidad a lo dispuesto en la letra c) del artículo 21 del D.S. Nº 62 (V. y U.), de 1984.
+2.- La tasa de interés fijada por resolución Nº 184 (V. y U.), de 1984, se mantendrá vigente hasta el día anterior a la fecha de publicación de esta resolución en el Diario Oficial.
+3.- Estos créditos se otorgarán en Unidades de Fomento, a un plazo de 12, 15 o 20 años, determinando el Serviu respectivo el plazo aplicable a cada caso en particular, atendiendo a las condiciones de renta mensual del postulante incluida la de su cónyuge, a la fecha de la asignación y al dividendo mínimo que se estipula en el señalado artículo 21 del D.S. Nº 62 (V. y U.), de 1984.
