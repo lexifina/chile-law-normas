@@ -1,0 +1,3 @@
+NOMBRA A DON ALEJANDRO BELL JARA COMO SECRETARIO REGIONAL MINISTERIAL EN REGION DE TARAPACA
+Núm. 372.- Santiago, 31 de marzo de 2000.- Vistos: el artículo 32° número 12 de la Constitución Política de la República; el inciso segundo del artículo 62° del decreto supremo del Ministerio del Interior N°291 de 1993, que fija el texto refundido, coordinado sistemático de la ley N°19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en la letra b) del artículo 7° y el inciso segundo del artículo 14° de la ley N°18.834, que aprueba el Estatuto Administrativo.
+D e c r e t o:
