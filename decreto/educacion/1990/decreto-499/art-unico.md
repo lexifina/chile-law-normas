@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse a contar del 11 de marzo de 1990, las renuncias voluntarias presentadas por los señores Giansandro Cominetti Palini, Guillermo Donoso Vergara y Abel Bravo Bravo, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Talca.
