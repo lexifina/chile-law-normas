@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto exento Nº 239 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que establece una veda biológica para las especies de Salmónidas en el Lago Parrillar, XII Región, en el sentido de reemplazar la expresión "25 de marzo de 2003", por la frase "25 de marzo de 2004".
