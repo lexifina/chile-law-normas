@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Programas Interculturales AFS Chile", que podrá usar el nombre abreviado "Fundación AFS Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 04 de septiembre de 1991 y 10 de agosto de 1992, otorgadas ante el Notario Publico de Santiago, doña Ximena Raquel Estay Penna, suplente de don Eduardo Pinto Peralta.
