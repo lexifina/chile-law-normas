@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el siguiente "Reglamento para la Construcción, Reparaciones y Conservación de las Naves Mercantes y Especiales Mayores y de Artefactos Navales, sus inspecciones y su Reconocimiento".
