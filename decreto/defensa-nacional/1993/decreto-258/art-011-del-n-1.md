@@ -1,0 +1,1 @@
+Artículo 11°.- La Dirección General no dará curso en caso alguno a las denuncias que, a lo menos, no cumplan con los requisitos señalados en las letras a) y b) del artículo anterior. Ello sin perjuicio de que, en atención a la gravedad de los hechos denunciados, se decida actuar de oficio.
