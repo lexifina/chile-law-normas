@@ -1,0 +1,2 @@
+ARTICULO I
+Las Altas Partes Contratantes se comprometen a desarrollar y a facilitar las relaciones culturales entre ambos países, y para tal fin ellas adoptarán las medidas necesarias para este efecto, estimulando todas las actividades que puedan contribuir a alcanzar un mejor conocimiento de sus respectivas culturas, de su pasado histórico, de sus costumbres, así como de sus principales actividades intelectuales, artísticas y científicas.
