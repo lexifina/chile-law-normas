@@ -1,0 +1,4 @@
+Ley núm. 9.736
+LIBERA DE PAGO DE CONTRIBUCIONES A LOS TERRENOS Y EDIFICIOS DE LA FUNDACION DE BENEFICENCIA "HOSPITAL PARA NIÑOS, JOSEFINA MARTINEZ DE FERRARI"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
