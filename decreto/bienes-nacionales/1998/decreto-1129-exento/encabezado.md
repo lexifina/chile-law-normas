@@ -1,0 +1,4 @@
+FIJA DESLINDES DEL CAUCE DEL RIO BIO BIO, CERRO CHEPE - PLANTA LA MOCHITA DE ESSBIO S.A., VIII REGION DEL BIO BIO
+Núm. 1.129 exento.- Santiago, 30 de diciembre de 1998.- Vistos estos antecedentes; lo informado por la Dirección de Vialidad del Ministerio de Obras Públicas, en Oficio Nº 6619, de fecha 17 de julio; por la Secretaría Regional Ministerial de Bienes Nacionales de la VIII Región del Bío Bío, en Oficios Nºs. 9099 y 9958, de fechas 4 y 23 de septiembre, respectivamente; por la División de Bienes Nacionales, en Oficio Nº 4061, de fecha 7 de diciembre; y, por la Jefa de Gabinete de la señora Ministra de Bienes Nacionales, en Resolución Ministerial de fecha 7 de diciembre, todos de 1998;
+Teniendo presente: lo dispuesto en el D.S. Nº 609, de 1978, del Ministerio de Tierras y Colonización; en el decreto de Interior Nº 654, de 1994 y sus modificaciones; en la resolución Nº 520, de 1996 y sus modificaciones (C.G.R.),
+D e c r e t o:
