@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Kamar", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 27 de octubre de 2003, otorgada ante el Notario Público de Talca, doña Lidia María Ferrada Valdebenito, suplente del titular don Héctor Manuel Ferrada Escobar.
