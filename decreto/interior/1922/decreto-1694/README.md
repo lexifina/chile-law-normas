@@ -1,0 +1,6 @@
+# Decreto 1694 de 1922, Ministerio del Interior, publicado el 22 de septiembre de 1922
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1040922&idVersion=1922-09-22>
+- Date: 1922-09-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de septiembre de 1922 (1922-09-22); publicada en el Diario Oficial el 22 de septiembre de 1922, promulgada el 13 de julio de 1922)
+- Text layer: html
+- Units: 50
