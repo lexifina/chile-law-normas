@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a Moisés Cristián Caamaño Soto, Rut. 8.990.865-5; Eliana del Carmen González Avendaño, Rut. 5.523.494-9; Oscar Enrique Inostroza Arancibia, Rut. 2.122.201-1; una pensión equivalente a un ingreso mínimo mensual.
