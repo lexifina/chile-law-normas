@@ -52,7 +52,8 @@ Profesionales III 14 9
 Bibliotecarios I 16 4
 ____
 TOTAL 54
-ESCALAFON DE CONTADORES, PROGRAMADORES, PROFESIONALES Y TECNICOS UNIVERSITARIOS
+ESCALAFON DE CONTADORES, PROGRAMADORES, PROFESIONALES
+Y TECNICOS UNIVERSITARIOS
 Contadores I 10 2
 Programador "B" 11 1
 Contadores I 12 2
@@ -142,6 +143,9 @@ TOTAL 5
 Para todos los efectos legales los cargos de Directores Generales y Directores tienen la calidad de Jefes de División conforme lo establece el artículo 7° de la Ley N° 18.834.
 PLANTA DE DIRECTIVOS
 CARGOS DE EXCLUSIVA CONFIANZA
+Subdirector de Asuntos Jurídicos 4 1
+Jefe de Gabinete del Ministro 5 1
+Jefe de Gabinete del Subsecretario 5 1
 Jefes de Departamentos 5 5
 Jefes de Departamentos 6 5
 Jefes de Departamentos 7 3
@@ -153,7 +157,7 @@ Jefes de Sección 11 2
 Jefes de Sección 12 4
 Jefes de Sección 13 22
 ____
-TOTAL 55
+TOTAL 58
 PLANTA DE PROFESIONALES
 Profesionales 4 3
 Profesionales 5 10
@@ -187,7 +191,7 @@ Administrativo 25 1
 _____
 TOTAL 180
 PLANTA DE AUXILIARES
-Auxiliares 19 3
+Auxiliares 19 4
 Auxiliares 20 7
 Auxiliares 21 17
 Auxiliares 22 14
@@ -197,7 +201,7 @@ Auxiliares 25 11
 Auxiliares 26 4
 Auxiliares 27 8
 ____
-TOTAL 82
+TOTAL 83
 Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indica:
 PLANTA DE PROFESIONALES:
 1.- Los cargos requerirán alternativamente:
