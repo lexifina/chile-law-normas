@@ -1,0 +1,3 @@
+DEROGA EL DECRETO N.o 113, DE 1954, Y MODIFICA EL DECRETO N.o 1,584, DE 1934, DEL MINISTERIO DE FOMENTO
+Núm. 767.- Santiago, 31 de Julio de 1958.- Vistos estos antecedentes: lo informado por la Dirección General de Producción Agraria y Pesquera en su oficio número 2,145, de 22 del mes en curso; las atribuciones que me confiere el DFL. N.o 34, de 12 de Marzo de 1931; el decreto reglamentario N.o 1,584, de 30 de Abril de 1934, del Ministerio de Fomento; el decreto N.o 113, de 8 de Febrero de 1954, del Ministerio de Agricultura; lo dispuesto en el DFL. 185, de 5 de Agosto de 1953; lo establecido en el DFL. N.o 14/909, de 14 de Diciembre de 1956, y lo expresado en el decreto N.o 398, de 18 de Mayo de 1957, expedido por este Ministerio,
+Decreto:
