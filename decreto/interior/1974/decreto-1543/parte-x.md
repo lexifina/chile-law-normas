@@ -1,0 +1,3 @@
+Modifícase el decreto número 1.816, del 10 de Diciembre de 1973 , de este Ministerio, en el sentido de que las remuneraciones que pueden percibir los carteros por conducción de correspondencia a domicilio, serán las siguientes:
+a) E° 50,- por carta ordinaria o recomendada que se reparta en días hábiles o festivos, en plano o cerro. Igual valor por cada impreso y demás objetos de correspondencia.
+b) E° 1.500,- como mínimo y E° 10.000.- como máximo, para los convenios mensuales que los carteros acuerden con los particulares, por la entrega de correspondencia a domicilio, teniendo en cuenta el promedio de correspondencia mensual que reciba el destinatario.
