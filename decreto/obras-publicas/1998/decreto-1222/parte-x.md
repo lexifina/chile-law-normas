@@ -1,0 +1,8 @@
+1.- Establécese un Régimen de Jornada Continua de Trabajo para los funcionarios de los Servicios del Ministerio de Obras Públicas con desempeño en la ciudad de Puerto Montt, capital de la X Región de Los Lagos, cuyo horario de lunes a viernes será el que a continuación se indica:
+Hora de inicio : 8:15 horas Hora de término : 17:33 horas.
+2.- El personal afecto al Código del Trabajo con sede en la misma ciudad de Puerto Montt y que labora en faenas, en los términos señalados en el actual Art. 70º del D.F.L. MOP Nº 850, de 1997 y en el Art. 2º de la ley Nº 19.020, de 1990, le será aplicable la misma jornada laboral indicada en el punto precedente.
+3.- Aquellos trabajadores cuya relación laboral se regula por el Código del Trabajo, con desempeño en la mencionada ciudad de Puerto Montt, y cuyas labores no las cumplen en faenas de obras propiamente tales, tendrán el siguiente horario, de lunes a viernes:
+Hora de inicio : 8:15 horas Hora de término : 18:21 horas
+4.- Los horarios precedentemente señalados incluyen el lapso de 30 minutos para la colación del respectivo personal, intervalo cuya ubicación cronológica será determinada por el Secretario Regional Ministerial de Obras Públicas, considerando para ello las características laborales de la región.
+5.- En las unidades que atienden público habitualmente, el horario mínimo para cumplir este cometido se extenderá desde las 9:00 horas hasta las 14:00 horas, sin perjuicio que el Secretario Regional Ministerial en referencia pueda ampliarlo si las necesidades del Ministerio lo requieran.
+6.- Las Jornadas de Trabajo dispuestas en el presente decreto supremo se aplicarán a contar del día primero del mes subsiguiente a la fecha de su publicación en el Diario Oficial.
