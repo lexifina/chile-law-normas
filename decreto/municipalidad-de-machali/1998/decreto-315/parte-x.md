@@ -1,0 +1,1 @@
+1.- Fíjase la Ordenanza sobre ''Mantención de Areas Verdes y Especies Vegetales en la Vía Pública'', la que regirá a contar del 1º día del mes siguiente al de su publicación y por tiempo indefinido, la cual pasa a ser parte integrante del presente decreto alcaldicio.
