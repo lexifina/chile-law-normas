@@ -1,0 +1,2 @@
+Modifícase el artículo 58° del decreto supremo N° 2, de 5 de Enero de 1935, del ex Ministerio de Salubridad, que aprobó el "Reglamento de Farmacias, Droguerías y Establecimientos Similares", modificado por los decretos supremos N°s. 316, de 1965, 476, de 1966, y 461, de 1967, todos de este Ministerio en la siguiente forma:
+Intercálase en el inciso 2°, después de la palabra "Concepción", la siguiente ciudad "Talcahuano".
