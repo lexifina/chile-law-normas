@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el "Plan Nacional de Protección Civil", que se adjunta al presente decreto; y derógase el decreto supremo de Interior Nº 155, de 1977, que aprobó el Plan Nacional de Emergencia, y el título X del decreto supremo Nº 509, de 1983, del mismo Ministerio.
