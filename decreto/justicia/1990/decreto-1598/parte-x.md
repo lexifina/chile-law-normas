@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Socorros Mutuos Abraham Lincoln", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio el instrumento protocolizado bajo el No. 42, con fecha 14 de mayo de 1990, y las escrituras públicas otorgadas con fecha 18 de octubre y 11 de diciembre de 1990, todos ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
