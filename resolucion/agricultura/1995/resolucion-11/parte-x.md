@@ -8,7 +8,7 @@ IX Región
 - Salustio Rubén Ñancufil Loncón
 - José Tomás Pizarro Ramírez
 - Flavio Monsalve Schwerter
-- Hugo Róbinson Vine Villagrán
+- Hugo Robinson Vine Villagrán
 - Rolando Ulises Gutiérrez Parra
 - Luis Hernán Fuentes Senn
 - Nemías Acuña Salinas
@@ -26,7 +26,7 @@ IX Región
 - Ricardo Boris Carrasco Contreras
 - Guillermo Ricardo Poblete Leiva
 - Víctor Hugo Fuentes Fuentes
-- Hernán Fuentes Hernández
+- Hernán Fuentes Fernández
 - Roberto Quintín Redel Silva
 - Héctor Edgardo González Moraga
 - Milton Edgardo Jara Isla
@@ -55,7 +55,7 @@ X Región
 - Hayde Teresa Soto Mellado
 - Juan Eladio Ulloa Contreras
 - Juan Antonio Alarcón
-- Octavio Arcides Díaz Alvarado
+- Octavio Arcides Barría Alvarado
 - Manuel Raúl Balboa Barra
 - Patricio Alberto Solís Solís
 XI Región
