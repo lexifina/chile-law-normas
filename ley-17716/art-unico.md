@@ -1,0 +1,4 @@
+Artículo único.- El imponente a quien se hubiese seleccionado para adquirir una vivienda que, por causa de cesantía, dejare de serlo, tendrá derecho a continuar la tramitación de su operación como si mantuviere tal calidad. En este caso, se suscribirá con él una escritura de promesa que, aparte de las estipulaciones señaladas en la ley N° 17.227 y en su Reglamento, deberá contener:
+a) La condición de otorgarse el contrato prometido al momento en que el prometiente comprador recupere la calidad de imponente, si se hubiere cumplido el plazo fijado al efecto, con arreglo a las demás cláusulas del contrato de promesa, y
+b) La obligación de pagar, en tanto subsista la cesantía, sólo el 50% de los dividendos definitivos o provisorios que correspondan.
+La parte de los dividendos que el prometiente comprador no pagare en conformidad a la rebaja establecida en la letra b), se entenderá prorrogada, sin intereses, hasta el vencimiento de la deuda.
