@@ -1,0 +1,1 @@
+Artículo cuarto: A las donaciones provenientes del sector privado, les será aplicable lo dispuesto por el Artículo 7° de la Ley N° 16.282, correspondiendo emitir la certificación allí prevista al Ministerio del Interior.
