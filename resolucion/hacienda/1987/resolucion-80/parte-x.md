@@ -1,0 +1,3 @@
+1°.- Desígnase primer subrogante del Director Regional de la VII Dirección Regional Talca al señor José Ignacio Carrasco Cruces, Rut No. 2.782.591-5, Directivo grado 10°, Jefe de la División de Fiscalización de la expresada Dirección Regional.
+2°.- La presente resolución será habilitante respecto del cargo en el que se subroga y, por razones impostergables de buen servicio, producirá sus efectos antes de su total tramitación.
+3°.- Déjase sin efecto la resolución No. 23, de 18 de Enero de 1984, en la parte que se refiere a la designación del señor Manuel Domingo Campos Leiva como primer subrogante del Director Regional de la VII Dirección Regional de Talca.
