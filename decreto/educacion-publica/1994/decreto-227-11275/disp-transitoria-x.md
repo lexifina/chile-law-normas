@@ -1,0 +1,1 @@
+Artículo transitorio: Autorízase, por única vez y hasta el año escolar 1995, a los deficientes mentales mayores de 26 años, que estén cursando la Etapa o Nivel de Orientación o Capacitación Laboral de su educación general básica, para terminar dicha Etapa o Nivel.
