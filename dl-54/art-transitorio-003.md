@@ -1,0 +1,1 @@
+Artículo 3 transitorio.- La primera diferencia que derive de la aplicación de los beneficios imponibles que contemple esta ley se integrará en la respectiva Caja de Previsión, dividida en cuatro cuotas mensuales iguales".
