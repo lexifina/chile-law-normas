@@ -1,0 +1,1 @@
+Anótese, comuníquese al Juzgado de Policía Local, Carabineros de Chile, Oficina de Inspección Municipal, Dirección de Tránsito y en su oportunidad archívese.- Jose Manuel Ramírez Rojas, Alcalde.- Jorge Chamorro Rodríguez, Secretario Municipal.
