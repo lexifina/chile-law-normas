@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DE SEGURIDAD PARA LA PROTECCION DE LA AVIACION CIVIL CONTRA LOS ACTOS DE INTERFERENCIA ILICITA
+Santiago, 26 de Diciembre de 1985.- S. E. decretó hoy lo que sigue:
+Núm. 959.- Vistos: lo propuesto por la Dirección General de Aeronáutica Civil en oficios N°s.
+05/0/29-e/9, de 26 Jul. 985 y 05/0/838-y, de 17 Dic. 985; lo informado por la Auditoria de la Subsecretaria de Aviación en oficios N°s. 513/R y 560/R, de 31. Oct. y 21. Nov. 985 y lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República, y Considerando: Que la Organización de Aviación Civil Internacional (OACI), de la cual Chile es miembro, ha establecido las normas y métodos recomendados internacionales en materia de seguridad para la aviación civil, estableciendo las normas básicas para que los Estados signatarios elaboren y promulguen leyes, reglamentos y disposiciones para brindar una seguridad efectiva a los pasajeros, aeronaves, tripulaciones de vuelo, público en general, personal de tierra y a la infraestructura aeroportuaria;
+Que lo propuesto por la Dirección General de Aeronáutica Civil, en conformidad al artículo 3°, letra t) de la ley N° 16.752, se encuadra dentro de las normas y métodos recomendados por la OACI y, al mismo tiempo se ajusta a la realidad aeronáutica nacional,
+Decreto:
