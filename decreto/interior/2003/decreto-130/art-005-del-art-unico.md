@@ -1,0 +1,1 @@
+Artículo 5º.- Los indicadores de cada variable deberán ser aplicados de modo tal que sean directamente proporcionales a la situación o carencia que con cada uno de ellos se persigue corregir o compensar.

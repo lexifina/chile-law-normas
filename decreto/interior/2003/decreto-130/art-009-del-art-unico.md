@@ -1,0 +1,1 @@
+Artículo 9º.- El indicador tasa de desempleo, por región, se refiere al número total de desocupados en relación a la fuerza total de trabajo, de la población igual o mayor a 15 años, medida como el promedio de los últimos cuatro trimestres móviles, aplicando el índice respectivo del Instituto Nacional de Estadísticas.
