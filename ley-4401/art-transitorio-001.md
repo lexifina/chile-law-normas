@@ -1,0 +1,1 @@
+Artículos transitorios {Arts. 1-4} Art. 1.o Refúndese en un solo ítem el 11|07|01 de la Ley de Presupuestos vigentes, para atender al pago de los sueldos del personal del Departamento de Contabilidad y Control del Ministerio de Fomento.
