@@ -1,0 +1,1 @@
+Artículo 5.o Las selecciones de imponentes de la ley 10,383, practicadas por el Servicio de Seguro Social con anterioridad al 12 de Agosto de 1958, sin sujeción a sus disposiciones, quedarán a firme por esta vez exclusivamente. Será aplicable a estas operaciones lo dispuesto por los artículos 14.o, 20.o, 32.o y 6.o transitorio del presente Reglamento.

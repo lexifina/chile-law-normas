@@ -1,0 +1,3 @@
+Artículo 30.o La Asistente Social comprobará la veracidad de los datos declarados, y procederá a efectuar la encuesta correspondiente y hará los informes necesarios.
+En los lugares en que no exista asistenta social, el Administrador Local designará un funcionario del Servicio en la localidad, para cumplir estos fines, y si no existiera otro funcionario que el Administrador Local, éste cumplirá personalmente esta obligación.
+La Asistente Social, o el funcionario, en su caso, dispondrá de un plazo de 30 días, contado desde la fecha de la recepción de la solicitud, para evacuar su informe. La infracción por parte de los funcionarios a esta obligación será considerada como falta grave y anotada en su hoja de servicio.
