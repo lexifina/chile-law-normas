@@ -1,6 +1,6 @@
 # Decreto 122 de 1991, Ministerio de Transportes y Telecomunicaciones: FIJA REQUISITOS DIMENSIONALES Y FUNCIONALES A VEHICULOS QUE PRESTEN SERVICIOS DE LOCOMOCION COLECTIVA URBANA QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=9612&idVersion=1993-10-08>
-- Date: 1993-10-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de octubre de 1993 (1993-10-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=9612&idVersion=1995-01-10>
+- Date: 1995-01-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de enero de 1995 (1995-01-10))
 - Text layer: html
 - Units: 8
