@@ -1,0 +1,3 @@
+1.- Pónese término a contar del 01 de Agosto de 1992, a la subrogancia de Secretario Regional de Ministerial de Salud de la XII Región, dispuesta por Decreto No. 126 de 1990.
+2.- Desígnase al Dr. Juan Aguilar Pérez, Director del Servicio de Salud Magallanes, como Secretario Regional Ministerial de Salud de la XII Región, a contar del 24 de Agosto de 1992, en primer orden de subrogancia en ausencia o impedimento del titular.
+3.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de esta resolución.
