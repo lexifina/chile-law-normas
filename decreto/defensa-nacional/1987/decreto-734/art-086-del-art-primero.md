@@ -1,0 +1,1 @@
+Artículo 86°.- Las frecuencias del sistema SARSAT/COSPAS para efectos de radiolocalización de socorro son las asignadas para el SMSSM por la Unión Internacional de Telecomunicaciones y aprobadas por la Organización Marítima Internacional y que se indican en el artículo 87° con denominación B C y E.
