@@ -1,0 +1,1 @@
+Prohíbese la circulación de todo tipo de vehículos en sentido de circulación oriente poniente por el denominado Camino Tercera Entrada de Parcelación Cora Lo Arcaya, ubicado en la provincia de Chacabuco. La salida a la Ruta G-15 deberá efectuarse por el Camino Lo Arcaya Rol G-157, Km. 24.0 de la Ruta G-15.
