@@ -1,0 +1,1 @@
+Artículo 12°: Las señalizaciones se ejecutarán de acuerdo a lo establecido en el Decreto Supremo N° 63, del Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial de fecha 21 de Julio de 1986.

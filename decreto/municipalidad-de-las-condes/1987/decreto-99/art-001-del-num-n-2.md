@@ -1,0 +1,1 @@
+Artículo: La presente Ordenanza regirá en todo territorio comunal. administrado por la I. Municipalidad de Las Condes y quedará sujeto a ella todo trabalo en los Bienes Nacionales de Uso Público que ejercuten servicios o empresas de utilidad pública, empresas privadas y/o particulares.
