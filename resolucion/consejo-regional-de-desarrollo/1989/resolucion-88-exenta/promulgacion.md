@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de la República, publíquese, comuníquese por carta certificada a la I. Municipalidad de Paredones y archívese.- Pedro Enrique Avilés Jasse. Intendente Regional y Presidente del COREDE VI Región.- Carlos Rojas Labra, Secretario Ejecutivo COREDE VI Región.- Juan Carlos Bahamonde Lizasoain, Secretario Ejecutivo (S) COREDE VI Región.
