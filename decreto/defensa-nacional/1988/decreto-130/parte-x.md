@@ -1,0 +1,2 @@
+Nómbrase a contar del 15 de Diciembre de 1988, como integrante de libre designación del Presidente de la República, Ministro integrante de la I. Sala de la Ilustrísima Corte Marcial, en representación del Ejército, al Coronel de Justicia ROMERO Riquelme, Juan Fernando (RUN No. 5.281.210-0), en reemplazo del Coronel de Justicia ERLBAUM Thomas, Joaquín (RUN. No.
+3.649.004-7), nombrado por Decreto Supremo No. 1265, de 26 de Diciembre de 1984, del Ministerio de Defensa Nacional (Guerra).
