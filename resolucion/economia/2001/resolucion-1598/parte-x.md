@@ -1,0 +1,6 @@
+Por resolución Nº 1.598, de 27 de julio de 2001, de esta Subsecretaría, autorízase a PESQUERA CONCEPCION LTDA., para ampliar las actividades pesqueras extractivas con la nave "Hecht", autorizada por resoluciones Nº 187 de 1984 y Nº 269 de 1990, ambas de esta Subsecretaría, en orden a realizar actividades pesqueras con el arte de pesca y en el área marítima que se indica, por fuera del área de reserva artesanal, sobre los siguientes recursos hidrobiológicos: a) En el área marítima de la IV Región al paralelo 41°28,6' L.S., con arte de arrastre sobre: Besugo, Cojinoba del Sur, Cojinoba del Norte, Congrio dorado, Merluza del Sur, Jibia y Gamba; b) En el área marítima de la V a la VII Regiones, con arte de arrastre: Raya; c) En el área marítima de la IV Región, con arte de arrastre: Merluza de cola; d) En el área marítima de la I a la XI Regiones, con arte de trampas, sobre las centollas: Lithodes wiracocha, Neolithodes diomedae, Lithodes panamensis, Lithodes santolla y Paralomis spinosissima; y los centollones Paralomis granulosa, Paralomis papillata, Paralomis longipes, Glyptolithodes cristatipes y Langosta enana Projasus bahamondei.
+Por la presente resolución se actualizan las características náuticas de la nave "Hecht", en los términos que se indican:
+Matrícula SNO-1042
+Eslora de arqueo 17,20 m.
+TRG Nacional 42,70
+Potencia motor principal 310.00 hp.
