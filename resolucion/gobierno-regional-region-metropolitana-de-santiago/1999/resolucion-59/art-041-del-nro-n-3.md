@@ -171,7 +171,7 @@ En el territorio comunal se establecen las siguientes:
 - Av. Vespucio
 - Estadio Colegio Santa Ursula Nva. Costanera 4190
 - Club de Oficiales del Ejército Gran Vía 9006
-- Club de Campo Av. Las Condes 12160
+DTO
 Los proyectos que se emplacen en estos Equipamientos Recreacionales Deportivos deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.4.1. Sin perjuicio de lo señalado se establecen las siguientes normas complementarias:
 VER DIARIO OFICIAL DE 30.12.1999
 De acuerdo a lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, el 20% de la superficie del predio podrá destinarse a otros usos, por lo que podrá contar con otras normas de edificación, las cuales se definirán para cada uno de estos equipamientos a través de un proyecto seccional específico en el cual se fijarán las condiciones de edificación de acuerdo a su localización, las que se ajustarán a las Areas de Edificación definidas en esta Ordenanza.
@@ -206,10 +206,8 @@ Sport Francés Lo Beltrán Nº 2500
 - Casa de la Viña
 Manquehue Vía Blanca Nº 7000
 - Restaurant Baltazar Av. Las Condes Nº 10690
-q.- Area E e6, Edificación Especial Nº 6, calle El
-Mañío.
-El Area E-e6 comprende el entorno de calle El
-Mañío, la cual constituye un espacio público predominantemente peatonal con características de plazoleta, vinculado al sector comercial de Plaza Lo Castillo. Dentro del área E-e6 las normas de edificación serán las siguientes:
+q.- Area E e6, Edificación Especial Nº 6, calle El Mañío.
+El Area E-e6 comprende el entorno de calle El Mañío, la cual constituye un espacio público predominantemente peatonal con características de plazoleta, vinculado al sector comercial de Plaza Lo Castillo. Dentro del área E-e6 las normas de edificación serán las siguientes:
 En proyectos sin densificación:
 En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5.
 En proyectos de densificación:
