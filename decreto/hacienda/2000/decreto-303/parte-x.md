@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2000, a don Sergio Cristián Palma Arancibia, RUT Nº7.016.527-9, como Director del Servicio Nacional de Aduanas, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
