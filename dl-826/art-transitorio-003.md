@@ -1,1 +1,0 @@
-Artículo 3°- El Servicio de Impuestos Internos abrirá los registros permanentes a que se refiere el número 16 de este texto legal, con las inscripciones actualmente vigentes, correspondientes a los contribuyentes del ramo.
