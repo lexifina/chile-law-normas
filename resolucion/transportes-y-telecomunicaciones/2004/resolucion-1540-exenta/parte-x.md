@@ -1,0 +1,2 @@
+1º Modifícase la resolución exenta Nº 1.124, de 9 de septiembre de 2004, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de reemplazar en su numeral 4º, párrafo primero, las expresiones: "tercer" por "quinto"; "30%" por "20%" y, "sexto" por "séptimo".
+2º La presente resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficial.
