@@ -1,6 +1,6 @@
 # Decreto 545 de 1997, Ministerio de Economía, Fomento y Reconstrucción: MODIFICA NOMINACION DE MIEMBROS TITULARES Y SUPLENTES DEL CONSEJO ZONAL DE PESCA DE LAS I Y II REGIONES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=76755&idVersion=1997-11-06>
-- Date: 1997-11-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de noviembre de 1997 (1997-11-06); publicada en el Diario Oficial el 6 de noviembre de 1997, promulgada el 26 de septiembre de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=76755&idVersion=2001-05-12>
+- Date: 2001-05-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de mayo de 2001 (2001-05-12))
 - Text layer: html
 - Units: 1
