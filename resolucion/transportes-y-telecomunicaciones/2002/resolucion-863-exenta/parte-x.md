@@ -1,0 +1,1 @@
+Apruébase el Reglamento de Uso de Frentes de Atraque propuesto por la Empresa Portuaria Antofagasta, el que se adjunta a la presente resolución, para los efectos que se disponga su publicación en el Diario Oficial.
