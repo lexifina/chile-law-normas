@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del día 09 de Marzo de 1990, a Don Luis Belisario Velasco Baraona en el cargo de Subsecretario del Interior quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
