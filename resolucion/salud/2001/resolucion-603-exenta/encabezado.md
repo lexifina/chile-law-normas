@@ -1,0 +1,4 @@
+APRUEBA ARSENAL FARMACOLOGICO BASICO DE LOS CONSULTORIOS GENERALES DE ATENCION PRIMARIA UBICADOS EN EL TERRITORIO DE COMPETENCIA DEL SERVICIO DE SALUD DE ÑUBLE
+Núm. 603 exenta.- Concepción, 23 de noviembre de 2001.- Vistos: Lo dispuesto en el art. 43 de ley 18.575, Orgánica Constitucional sobre Bases Generales de la Administración Regional, en los arts. 4, 6 y 14 letra j) del DL 2.763 de 1979, en el art. 27 del decreto 395 de 1979, en la resolución exenta Nº 757 del Ministerio de Salud, en el decreto supremo 736 del Ministerio de Salud de 1997 y en la resolución Nº 520 de 1996 de la Contraloría General de la República; y
+Considerando: La necesidad de determinar los productos farmacéuticos que deben ser incluidos en los Arsenales de los Consultorios de Atención Primaria ubicados en el territorio de competencia del Servicio de Salud Ñuble, mediante oficio ordinario Nº 1.092 del 11 de octubre de 2001, dicto lo siguiente:
+R e s o l u c i ó n:
