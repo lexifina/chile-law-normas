@@ -1,0 +1,1 @@
+Artículo 2.o Producida la primera vacancia de alguno de los cargos de Notario de Valparaíso, éste no será llenado y la Notaría respectiva se anexará al Archivo Judicial de la misma ciudad y será servida por el funcionario que desempeñe este último cargo.
