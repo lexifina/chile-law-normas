@@ -1,0 +1,2 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos: 1% 3°, 45°, 46° y 50° del Estatuto de la Junta de Vecinos "Bernardo O'Higgins (ex-Universidad Técnica), Unidad Vecinal No. 5, (ex-1), Comuna de Estación Central, Central, Santiago, 4ta. Agrupación), aprobados por Decreto Supremo de Interior No. 528 de 1970, y publicarlos en el Diario Oficial No.
+27.635 de 1970. Expediente 267/70, Región Metropolitana.-
