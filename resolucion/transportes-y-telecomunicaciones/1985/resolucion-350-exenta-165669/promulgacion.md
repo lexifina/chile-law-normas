@@ -1,0 +1,1 @@
+- Juan Flaquer Hernández, Secretario Regional Ministerial, Transportes y Telecomunicaciones, la Región Tarapacá.
