@@ -1,0 +1,1 @@
+Artículo 5.- Elimínase el trazado proyectado de la Ruta 7 Austral, entre calle Sargento Silva y tramo H-I, J-K sector Oriente del Polígono de Estudio y vía Volcán Hornopirén entre calle Sargento Silva y borde superior Zona Zr-3 "Protección de Quebradas Naturales".
