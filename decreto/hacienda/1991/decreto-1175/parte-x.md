@@ -1,0 +1,1 @@
+Desígnase, a contar del 07 de Diciembre de 1991, a don Roberto Zahler Mayanz, en el cargo de Presidente del Consejo del Banco Central de Chile, por el término legal de cinco años, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha señalada.
