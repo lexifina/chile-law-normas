@@ -1,0 +1,2 @@
+Artículo Segundo.- La covadera individualizada en el artículo anterior abarca completamente el peñón denominado Pabellón de Pica que se interna en el mar y corresponde a un depósito de guano rojo fósil, sin presencia de aves guaníferas, con excepción de varios islotes que las rodean, en los cuales existen pelicanos y gaviotas.
+La autorización para ejecutar labores mineras a que se refiere este decreto, queda sujeta a las condiciones de que no se usen explosivos y a que se excluyan los islotes con presencia de aves guaníferas.
