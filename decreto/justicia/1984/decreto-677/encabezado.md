@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION DE SEÑORAS DE OFICIALES DEL EJERCITO DE CHILE", DE SANTIAGO
+Santiago, 31 de Agosto de 1984.- Hoy se decretó lo que sigue:
+Núm. 677.- Vistos: Estos antecedentes y lo dispuesto en el decreto reglamentario N° 110, publicado en el Diario Oficial de 20 de Marzo de 1979, y
+Considerando: Que la entidad denominada "Fundación de Señoras de Oficiales del Ejército de Chile", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas a unir a las señoras de Oficiales del Ejército en servicio activo o en retiro proporcionándoles apoyo espiritual y material, capacitación y compañía; tomar a su cargo la administración, atención y/o ayuda de hogares y Centros Abiertos y organizar un cuerpo de voluntarias para la atención de enfermos en los Hospitales Militares, lo que constituye un fundamento suficiente, y calificado para concedérsela en los términos previstos en el inciso 3° del artículo 23 del reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
