@@ -1,1 +1,0 @@
-Artículo 2.o Mientras no se hayan amortizado íntegramente las rebajas a que se refiere el artículo anterior, las instituciones mencionadas harán efectivo el gravamen preceptuado en el inciso 2.o del artículo 10, de la presente ley y lo destinarán en forma exclusiva a la amortización de dichas rebajas.
