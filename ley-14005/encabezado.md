@@ -1,0 +1,3 @@
+AUTORIZA LA ERECCION DE MONUMENTOS A LA MEMORIA DEL GENERAL JOSE VELASQUEZ Y BORQUEZ Y DEL DOCTOR EXEQUIEL GONZALEZ CORTES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
