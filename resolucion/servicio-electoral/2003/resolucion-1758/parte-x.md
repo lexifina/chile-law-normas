@@ -1,0 +1,1 @@
+1.- Créase en la comuna de Calama una Junta Inscriptora temporal, con sede en la localidad de Chiu Chiu, la que funcionará en los períodos extraordinarios de inscripción electoral que precedan a las elecciones de Alcaldes y Concejales del año 2004, y de Presidente de la República y Parlamentarias del año 2005, cuyo territorio jurisdiccional será el comunal.
