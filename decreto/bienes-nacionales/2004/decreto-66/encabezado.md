@@ -1,0 +1,4 @@
+OTORGA CALIDAD DE POSEEDORES REGULARES DE INMUEBLES FISCALES UBICADOS EN ISLA DE PASCUA A DON JULIO MARIANO ARAKI TEPANO Y OTROS
+Núm. 66.- Santiago, 24 de mayo de 2004.- Vistos: estos antecedentes y teniendo presente, lo informado por la Comisión de Desarrollo de Isla de Pascua (Codeipa), por la Secretaría Regional Ministerial de Bienes Nacionales de la V Región de Valparaíso mediante oficio Nº3266 de fecha 26 de junio de 2003 y por la Dirección Nacional de Fronteras y Límites del Estado mediante oficio Nº0299 de fecha 24 de febrero de 2003, y oficio de la División Constitución Propiedad Raíz, que se adjunta;
+Teniendo presente lo dispuesto en el D.L. Nº2.885 de 1979 y sus modificaciones, en el D.R. Nº269 de 1980, del Ministerio de Bienes Nacionales, en el D.L. Nº1.939 de 1977; en la ley Nº17.288, y en la ley Nº19.253,
+D e c r e t o:
