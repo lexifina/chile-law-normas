@@ -1,5 +1,0 @@
-Por Resolución No. 631 de 13 de julio de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a FRIOEXPORT S.A., R.U.T. No.
-96.528 690-k, domiciliada en Concepción, domicilio postal casilla 97-C, Concepción, para ampliar actividades pesqueras de transformación que tiene autorizadas por Resolución No.
-1.053, de 1990, de esta Subsecretaría, en orden a elaborar en la línea de proceso de congelado, en la planta ubicada en Parque Industrial Escuadrón Sur, Lote 10, Manzana A, Coronel, VIII Región, autorizada por la Resolución citada precedentemente, los siguientes recursos hidrobiológicos: Congelado: Langostino colorado, Jibia y Piure; Fresco - enfriado: Jibia y Piure.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
-Deniégase la autorización para procesar el recurso hidrobiológico Loco, en virtud de lo dispuesto en el DS No. 614, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
