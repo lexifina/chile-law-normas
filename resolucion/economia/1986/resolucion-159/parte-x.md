@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Villa Miami Ltda., de Santiago, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 03 de julio de 1986, bajo el repertorio número 5720 del respectivo registro de don Félix Jara Cadot. Notario Público de Santiago.
