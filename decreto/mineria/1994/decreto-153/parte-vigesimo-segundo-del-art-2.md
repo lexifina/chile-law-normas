@@ -1,0 +1,1 @@
+Artículo Vigésimo Segundo: Los accionistas podrán concurrir personalmente a las juntas generales o por intermedio de representantes legales o mandatarios. Los mandatarios podrán o no ser accionistas de la Sociedad. El mandato deberá otorgarse por escrito.

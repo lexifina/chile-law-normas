@@ -1,0 +1,1 @@
+Artículo Octavo: La Sociedad no reconoce ni admite fracciones de acciones. En caso que una o más acciones pertenezcan en común a dos o más personas, sus dueños deberán designar un apoderado común para que los represente en la Sociedad.

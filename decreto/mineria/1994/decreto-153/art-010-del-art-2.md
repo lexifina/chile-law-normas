@@ -1,0 +1,10 @@
+ARTICULO IX Terminación
+9.1. Término por Acuerdo o Vencimiento. Este Contrato terminará por acuerdo escrito entre las partes. Además terminará por las causales siguientes:
+A. Cuando se retire Santa Fe de acuerdo a lo regulado en el artículo V;
+B. Cuando se forme la sociedad referida en el Artículo VIII;
+C. En caso de quiebra o insolvencia de cualquiera de los Participantes;
+D. Si en el plazo señalado en 5.1. Santa Fe no ha adquirido al menos un Interés Contractual de 51%.
+F. Por la resolución del Contrato, en caso de incumplimiento grave de una de las Partes de las obligaciones que impone el Contrato, sin perjuicio del derecho de la otra Parte a demandar el cumplimiento de la obligación, y en ambos casos con indemnización de perjuicios.
+9.2. Obligaciones que continúan. Al término de este Contrato de acuerdo a la Sección 9.1., los Participantes serán responsables por las obligaciones que continúen bajo este contrato hasta la liquidación final de todas las cuentas y por cualquiera responsabilidad ya sea que se devengue antes o después del término, si se origina de Operaciones realizadas durante la vigencia del Contrato.
+9.3. Competencia de negocios. En el evento que Santa Fe o quien lo suceda o reemplace se retire según la Sección 9.1., no podrá adquirir directa o indirectamente interés en propiedades dentro del Area de Interés durante 12 meses después de la fecha efectiva de retiro. Si un Participante que se retira, o la Filial de un Participante que se retira, infringe esta Sección 9.3., dicho Participante o Filial estará obligado a ofrecer traspasar al Participante que no se retira, sin costo, cualquiera propiedad o interés así adquirido. Dicha oferta se hará por escrito y podrá ser aceptada por el Participante que no se retira en cualquiera oportunidad dentro de 45 días después de la fecha en que la reciba el Participante que no se retira.
+9.4. Derecho a Información después del Término. Después que termine este Contrato según la Sección 9.1., cada Participante tendrá derecho, por su propia cuenta y gasto, a copias de toda la información que se adquirió bajo este contrato antes de la fecha en que se haga efectivo el término.
