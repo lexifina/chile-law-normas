@@ -1,0 +1,3 @@
+AUMENTA, POR GRACIA, LA PENSION DE QUE DISFRUTAN DOÑA DINA PINTO VIUDA DE MORALES Y SUS HIJOS SILVIA, IVE Y SANTIAGO MORALES PINTO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
