@@ -1,0 +1,1 @@
+Dado en la sala de mi despacho, y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, a tres días del mes de Marzo de mil novecientos treinta y seis. - ARTURO ALESSANDRI. - Miguel Cruchaga"
