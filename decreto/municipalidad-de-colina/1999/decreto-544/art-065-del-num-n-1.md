@@ -1,0 +1,1 @@
+Artículo 65: Según lo dispuesto en el artículo 45 de la ley Nº19.418 de Juntas de Vecinos y Organizaciones Comunitarias, existe un fondo municipal que debe destinarse a brindar apoyo financiero a proyectos específicos de desarrollo comunitario presentados por las juntas de vecinos a la municipalidad, denominado Fondo de Desarrollo Vecinal (Fondeve).
