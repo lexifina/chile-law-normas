@@ -1,0 +1,1 @@
+ARTÍCULO 35º.- Para la instalación de establecimientos de venta minorista de combustibles líquidos y centros de servicio automotriz, se deberá dar cumplimiento a lo señalado en los artículos 7.1.3 del Plan Regulador Metropolitano de Santiago.
