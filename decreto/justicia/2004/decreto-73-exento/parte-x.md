@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo y Arte Tradicional Aukinko", que podrá usar también el nombre "O.N.G. Aukinko", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 22, con fecha 2 de julio de 2003, en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
