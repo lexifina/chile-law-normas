@@ -1,1 +1,1 @@
-Artículo 2.o Durante el año 1956 la disposición del artículo 6.o, incisos primero y segundo, se aplicará desde que entre en vigencia la presente ley."
+Artículo 2.o La Comisión de Cambios Internacionales fijará la cuota de divisas para importación de artículos suntuarios en las provincias de Chiloé, Aysen y Magallanes, para el año 1956 en la proporción correspondiente."
