@@ -1,0 +1,1 @@
+Modifícase el numeral 2 del D.S. Nº75 de 1999, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a reemplazar la frase ''en el plazo de 90 días contado desde la fecha de publicación del presente decreto'' por ''el 31 de marzo de 2000''.
