@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la "Corporación Educacional Osorno Collegue", con domicilio en Osorno.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas veinticinco de Mayo y dieciocho de Octubre de mil novecientos sesenta y tres, otorgadas ante el notario de Osorno, don Mario Villalobos Navarro.
