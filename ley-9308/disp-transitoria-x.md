@@ -1,0 +1,1 @@
+Artículo transitorio.- El actual personal del Juzgado de Letras de Menor Cuantía de Quillota pasará a desempeñar los cargos respectivos de la planta fijada por el artículo 1°, sin necesidad de nuevo nombramiento. El receptor del mismo Juzgado pasará a ser receptor de mayor cuantía del departamento de Quillota".
