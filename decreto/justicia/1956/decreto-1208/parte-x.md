@@ -1,0 +1,3 @@
+1º Concédese personalidad jurídica al "Centro de Padres y Apoderados del Liceo Número Uno de Niñas "Javiera Carrera", con domicilio en la ciudad de Santiago.
+2º Apruébanse los estatutos por los cuales se ha de regir el citado Centro, en los términos de que dan testimonio las escrituras públicas adjuntas, otorgadas ante el notario de Santiago don Herman Chadwick Valdés, con fecha doce de Mayo de mil novecientos cincuenta y cinco, y ante el notario del mismo departamento don Paulino Campbell Carvallo, suplente del titular antes mencionado, con fecha veintiocho de Febrero de mil novecientos cincuenta y seis.
+3º Declárase que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
