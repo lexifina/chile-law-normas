@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo Social y Recreativo de la FF.AA. - R - Canal Beagle de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de mayo de 1986 y 05 de febrero de 1987, otorgadas ante los Notarios Públicos de Viña del Mar, doña Irma Naranjo Quaglia, y de Valparaíso, don Alfonso Díaz Sangüeza, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
