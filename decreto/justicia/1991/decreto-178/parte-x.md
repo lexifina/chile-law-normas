@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Colegio Southern Cross", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 12.715, con fecha 6 de diciembre de 1989, y la escritura pública, otorgada, el 21 de diciembre de 1990, ante los Notarios Públicos de Santiago, don Aliro Veloso Muñoz y doña María Gloria Acharán Toledo, respectivamente.
