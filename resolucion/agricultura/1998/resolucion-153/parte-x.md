@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 27 de 6 de marzo de 1984 en orden a eliminar al señor José Sepúlveda Mardones de la nómina de Receptores Judiciales, y la resolución Nº 193 de 27 de junio de 1992 en cuanto se excluye como Receptor Judicial al señor Juan B. Lavín Zúñiga.
