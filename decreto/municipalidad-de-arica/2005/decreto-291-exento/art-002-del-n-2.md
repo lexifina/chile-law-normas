@@ -1,0 +1,1 @@
+Artículo 2º: Las subvenciones se otorgarán para financiar actividades tales como el arte y la cultura, la educación, la capacitación, la salud, el deporte y recreación, el turismo, labores específicas en situaciones de emergencia de carácter social o de beneficencia, entre otras.
