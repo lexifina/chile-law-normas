@@ -1,0 +1,1 @@
+Décimo segundo El Servicio entregará a cada armador un talonario formularios por cada nave inscrita, debidamente foliados y de uso exclusivo para esa nave. El talonario de formularios, así como su uso y abastecimiento son de exclusiva responsabilidad del Usuario.
