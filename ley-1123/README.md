@@ -1,6 +1,6 @@
 # Ley 1.123: LEI DE CASAS DE PRESTAMOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=22421&idVersion=1920-02-27>
-- Date: 1920-02-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de febrero de 1920 (1920-02-27))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=22421&idVersion=1925-12-22>
+- Date: 1925-12-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de diciembre de 1925 (1925-12-22))
 - Text layer: html
 - Units: 30
