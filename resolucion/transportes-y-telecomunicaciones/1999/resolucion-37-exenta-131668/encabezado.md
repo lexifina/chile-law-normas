@@ -1,3 +1,0 @@
-COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
-Núm. 37 exenta.- Santiago, 4 de febrero de 1999.- Vistos el D.F.L. Nº 10 de 1981 y el artículo 5º del decreto Nº 91 de 1998 ambos del Ministerio de Transportes y Telecomunicaciones, la necesidad de fijar las nuevas tarifas de los Productos Intrarregionales, la resolución exenta Nº 1.437 de 1998, el acuerdo Nº 013/99 del Directorio de la Empresa de Correos de Chile, adoptado en la sesión Segunda Extraordinaria del 12 de enero de 1999, la resolución Nº 520, de 1996, de la Contraloría General de la República y en uso de las atribuciones que me confieren las resoluciones Nº 233 de 1994 y Nº 11 de 1996, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-R e s o l u c i ó n:
