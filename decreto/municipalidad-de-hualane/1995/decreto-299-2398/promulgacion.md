@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, destínese copia al Servicio de Impuestos Internos y archívese.- Octavio Fredes Serrano, Alcalde.- Luis Arturo Flores Cabrera, Secretario Municipal.
