@@ -1,0 +1,1 @@
+Artículo 10.- La aplicación simplificada de multas procederá conforme al artículo 210 de la Ordenanza de Aduanas en todas aquellas denuncias cuya liquidación de multa máxima sea inferior a 6 UTM, con excepción de las emitidas conforme al artículo 173 de la Ordenanza de Aduanas.
