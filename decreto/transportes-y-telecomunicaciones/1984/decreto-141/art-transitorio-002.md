@@ -1,0 +1,1 @@
+Artículo 2°.- Decláranse caducadas, a contar de la fecha de vigencia de este decreto, todas las autorizaciones para servir el tráfico del Convenio concedidas a armadores o empresas navieras chilenas que no hayan prestado servicio durante el año 1984, sin perjuicio del derecho de los afectados de solicitar nueva autorización de acuerdo a las disposiciones de este Reglamento.
