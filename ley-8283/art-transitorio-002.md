@@ -1,0 +1,1 @@
+Artículo 2°- Los Empleados de la Sindicatura General de Quiebras serán considerados empleados públicos para todos los efectos legales y, en consecuencia, quedarán afectos a las disposiciones del Estatuto Orgánico de los Funcionarios de la Administración Civil del Estado.
