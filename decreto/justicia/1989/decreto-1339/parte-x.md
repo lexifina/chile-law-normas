@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denomina da "Corporación Evangelista Pentecostal", con domicilio en la provincia de Chachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 09 de diciembre de 1987 y 18 de octubre de 1989, otorgadas ante los Notarios Públicos de Santiago, don Gustavo Bopp Blu y don Kamel Saguel Zaror, respectivamente.
