@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese liberacion de derechos de internacion hasta por un valor que no exceda de cincuenta i dos mil doscientos treinta pesos oro, para los materiales que se internen en el pais para la edificacion del templo que construye en la ciudad de Santiago la Comunidad de los Padres Redentoristas.
