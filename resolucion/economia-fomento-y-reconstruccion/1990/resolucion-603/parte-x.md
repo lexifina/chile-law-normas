@@ -1,6 +1,0 @@
-Por resolución No. 603 de 9 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Jorge Francisco García Gómez, R.U.T. No. 5.723.574-8, domiciliado en Coyhaique No. 796, Población Lintz, Puerto Montt, X Región, para iniciar actividades pesqueras en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en Bancos de Coihuín, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 11.700 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2196 y la Carta del Instituto Hidrográfico de la Armada No.704:
-Vértice A Latitud 41° 30' 57,10" S Longitud 72° 52' 23,30" W
-Vértice B Latitud 41° 30' 59,00" S Longitud 72° 52' 19,60" W
-Vértice C Latitud 41° 30' 59,40" S Longitud 72° 52' 24,70" W
-Vértice D Latitud 41° 31' 01,30" S Longitud 72° 52' 21,00" W
-El alga provendrá de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
