@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Argentina, por el cual se eleva a la Categoría de Comité de Frontera "El Pehuenche" al actual Subcomité de Frontera del mismo nombre, adoptado por cambio de notas de 6 de septiembre de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
