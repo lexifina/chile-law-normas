@@ -1,0 +1,6 @@
+TERCERO:
+Según la información determinada de acuerdo al resuelvo anterior, el Comité deberá verificar que el gas natural disponible para el día siguiente por cada cargador distribuidor o comercializador de gas natural y por los cargadores generadores eléctricos representados por el Director de Operaciones respectivo, sea suficiente para cumplir los siguientes requerimientos mínimos en el orden de prioridad que se indica:
+I. El abastecimiento de gas natural a los
+consumidores residenciales, comerciales y a los centros hospitalarios, siempre que la distribuidora que los abastece no disponga de respaldo útil y suficiente para ellos en condiciones técnicas y operativas;
+II. El abastecimiento de gas natural mínimo a las centrales de generación eléctrica que permita operar el respectivo sistema eléctrico sin racionamientos y en condiciones seguras.
+Si con el gas natural disponible por cada cargador no es posible satisfacer los respectivos requerimientos mínimos anteriores para el día siguiente, el Comité deberá efectuar las reasignaciones de gas natural que sean estrictamente necesarias para que se cumplan los mencionados requerimientos, siguiendo el orden de prioridades anteriormente definido.
