@@ -1,0 +1,7 @@
+Apruébase la modificación del Plan Regulador Comunal de Temuco, aprobado por DS No. 100 (V. y U.), de 14.07.83, publicado en el Diario Oficial el 08.09.83, y sus modificaciones aprobadas por DS No. 77 de 07.05.86, publicada en el Diario Oficial de 03.06.86, y Resolución No. 10 del 06.09.91, publicada en el DO de fecha 10.10.91, en el sentido de modificar su Ordenanza Local en la forma que se indica a continuación:
+1° Reemplácese en el Artículo 7° del Capítulo III. letra A, Zonas Urbanas, subtítulo Zona-B, Los "Usos permitidos" y "Usos prohibidos", por los siguientes:
+Usos permitidos:
+Vivienda, comercio, oficinas, equipamiento con excepción de los prohibidos, talleres artesanales inofensivos y áreas verdes.
+Usos prohibidos:
+Equipamiento de cementerio, cárceles, estadios, terminales de buses, estaciones de servicio y venta de combustibles, centros de servicio automotriz, industrias y bodegas de todo tipo y talleres artesanales molestos, peligrosos y/u contaminantes.
+2° Agrégase el siguiente inciso al Artículo 10° del Capítulo IV "Disposiciones Generales para las Zonas Urbanas; Se entenderá por "Centro de Servicio Automotriz" el local destinado al expendio de bencinas, petróleos Diesel, parafina, lubricantes y otros productos de similar naturaleza para vehículos motorizados y que preste servicio de lavado, lubricación, revisión o mantención de vehículos; o bien, local que sólo presta estos últimos servicios descritos.
