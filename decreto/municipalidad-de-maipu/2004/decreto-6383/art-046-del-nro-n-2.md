@@ -1,0 +1,2 @@
+ARTÍCULO 46º
+Usos de Suelo en Área Restringida o Excluida del Desarrollo Urbano: Corresponde al territorio comunal que se encuentra fuera del límite urbano, y los usos de suelo permitidos serán los indicados en Titulo 8 de la Ordenanza del Plan Regulador Metropolitano de Santiago, inclusive en lo que respecta a áreas de restricción, y se regirán por las disposiciones contenidas en su Ordenanza y por la Ley y Ordenanza General de Urbanismo y Construcciones.
