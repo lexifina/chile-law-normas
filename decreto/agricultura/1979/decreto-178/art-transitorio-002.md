@@ -1,0 +1,1 @@
+Artículo 2º.- El factor densidad, a que se refiere el artículo 10, no será considerado en la clasificación de la leche que reciban las Plantas durante el primer año de vigencia del presente Reglamento. En dicho período las Plantas deberán remitir, a la Oficina de Planificación Agrícola, informes trimestrales sobre la densidad promedio de la leche recibida.
