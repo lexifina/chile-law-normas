@@ -1,0 +1,1 @@
+2.- Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial y en el Periódico Local El Labrador, comuníquese y archívese.- Andrés Vicuña Videla, Alcalde I. Municipalidad de Melipilla.- Marianella Salas Valdenegro, Secretario Municipal subrogante.
