@@ -1,0 +1,3 @@
+Artículo 1º.- Los recursos de apelación que estuvieran pendientes ante el Tribunal Arbitral de Propiedad Industrial al momento de entrar en vigencia la presente ley, pasarán al conocimiento y resolución del Tribunal de Propiedad Industrial a que se refiere el numeral 20) del artículo único de esta ley.
+En el tiempo que medie entre la publicación de esta ley y su entrada en vigencia, el Presidente de la República deberá nombrar a los miembros del Tribunal de Propiedad Industrial, de acuerdo a lo señalado en el artículo 17 bis C, incorporado por el numeral 20) del artículo único de esta ley.
+Al entrar en vigencia esta ley, y por su solo ministerio, los miembros del Tribunal Arbitral de Propiedad Industrial cesarán en sus funciones.
