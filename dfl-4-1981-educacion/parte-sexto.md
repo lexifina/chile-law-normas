@@ -1,0 +1,1 @@
+Artículo sexto.- DEROGADO
