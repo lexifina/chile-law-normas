@@ -1,0 +1,1 @@
+1.- Rectíficase el Decreto No. 453 de 1986, en la parte que indica la nómina del personal docente a traspasar en el sentido que se debe excluir a doña Norma Cecilia Granado Julio, RUT: 4.335.512-0; docente grado 13° EUS, del Escalafón de Educación Media, conbienios, jornada 30 hrs. cronológicas semanales, con 30% de asignación docente.
