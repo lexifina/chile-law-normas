@@ -1,0 +1,2 @@
+Agrégase al final del artículo 13.o del decreto supremo N.o 265, de 26 de Abril de 1943, reglamentario del Libro II de la Ley de Alcoholes y Bebidas Alcohólicas, el siguiente inciso:
+"Los negocios de restaurante y fuente de soda, con expendio de cerveza, que corresponden a giros similares, podrán coexistir en un mismo establecimiento, pero en locales o secciones separadas. Su separación deberá hacerse de modo que cada sección pueda funcionar en forma independiente y ajustada a las disposiciones legales específicas que la afectan."
