@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Luis A. Orlandini Molina, Ministro del Trabajo y Previsión Social Subrogante.- Alejandro Hales Jamarne, Ministro de Minería.
+Lo que transcribo a U., para su conocimiento.- Saluda U.- Luis A. Orlandini Molina, Subsecretario de Previsión Social.
