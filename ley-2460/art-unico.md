@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la cantidad de ocho mil cuatrocientos pesos ($ 8,400) en el pago de los funerales hechos al Vice-Presidente de la República señor don Elías Fernández Albano.
