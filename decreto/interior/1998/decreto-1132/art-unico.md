@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, a don José Aedo Lagos, Rut. 3.022.497-3, domiciliado en la comuna de Parral, una pensión equivalente al 75% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º, del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al ítem ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
