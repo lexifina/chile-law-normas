@@ -1,0 +1,1 @@
+Artículo cuarto.- Las transferencias o cambios en el dominio de los establecimientos, instalaciones y demás medios objeto de registro, como, asimismo, el aumento o disminución de éstos, deberán también registrarse en el Rol previsto en los artículos precedentes.
