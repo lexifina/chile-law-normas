@@ -1,0 +1,4 @@
+Modifícase la Resolución Exenta No. 780, de 26 de diciembre de 1978, en la forma que se señala:
+1.- Sustitúyese el No. 2 de la parte resolutiva por el siguiente: "No 2.- El objeto principal de la Corporación es, según lo expresado en sus estatutos, la capacitación ocupacional, profesional y técnica de los trabajadores de las industrias del sector metalúrgico, metalmecánico, minero, manufacturero, comercio, construcción y servicios y su colocación y el desarrollo de la educación, la cultura y el fomento del deporte de dichos sectores de trabajadores y sus familiares".
+2.- Reemplázase el No. 3° de la parte resolutiva por el siguiente:
+"3.- Las empresas afiliadas a esta Corporación pertenecen a los sectores industriales metalúrgico, metalmecánico, minero, manufacturero, comercio, construcción y servicios".
