@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA A DESIGNACION DE REPRESENTANTE DEL PRESIDENTE DE LA REPUBLICA ANTE EL CONSEJO UNIVERSITARIO DE LA UNIVERSIDAD DE CHILE Y NOMBRA A PERSONA QUE INDICA Núm. 307.- Santiago, 21 de Junio de 1994.- Visto: Lo dispuesto en los D.F.L. N°s. 153 de 1981 y 3 de 1989; Ley N° 18.852; Decreto Supremo de Educación N° 520, de 1990; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
