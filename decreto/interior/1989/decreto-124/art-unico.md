@@ -1,0 +1,1 @@
+Artículo único.- Desígnase, a contar del 23 de Noviembre de 1988, como Vice Director Nacional de la Central Nacional de Informaciones, al Coronel de Ejército, don Marcos Derpich Miranda, quien por razones impostergables de buen servido, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
