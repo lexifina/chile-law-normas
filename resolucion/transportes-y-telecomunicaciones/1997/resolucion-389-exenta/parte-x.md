@@ -13,7 +13,8 @@ Convenido Franqueadora
 250.001-300.000 40 42
 300.001-500.000 43 45
 500.001 y más 46 46
-sobre 2.100.000 envíos 50 _
+Sobre 2.000.000 envíos 51 _
+TRANSPORTES
 con preclasificación
 2.- Se exigirá como preclasificación que el cliente cumpla los siguientes requisitos en la admisión:
 a) Los envíos con destino Santiago-Metropolitano, ciudades cabeceras de región y provincias de todo el país, deberán estar agrupados por cuartel de carteros.
