@@ -1,0 +1,4 @@
+MODIFICA MONTOS DE DERECHOS MUNICIPALES QUE INDICA
+Quilicura, 19 de enero de 1989.- La alcaldía municipal decretó hoy lo que sigue:
+Núm. 40/89 exento.- Vistos y teniendo presente: Lo dispuesto en los art. 41°, 42°, 43° y 60° del Decreto Ley No. 3.063, Ley de Rentas Municipales; el Decreto Exento No. 007/86, publicado en el Diario Oficial de 24 de enero de 1986, que dicta Ordenanza Local sobre Derechos Municipales por concesiones, permisos y servicios y sus modificaciones posteriores; lo informado por D.O.M., en Oficio No. 194 del 21 de noviembre de 1988; el Oficio No. 026 de fecha 06 de enero de 1989, de Director de Tránsito y Transportes Públicos de Quilicura; el Oficio No. 2 de fecha 11 de enero de 1989, de Departamento Rentas e Inspección de Quilicura; y en uso de las facultades y atribuciones que me otorga la Ley 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
