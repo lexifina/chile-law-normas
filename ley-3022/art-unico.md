@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Gonzalo Gómez, derecho a jubilar con arreglo al sueldo de que disfrutaba como empleado de los Ferrocarriles del Estado, i debiendo computársele, para este efecto, el tiempo que ha servido en este ramo i en los demas empleos públicos que ha desempeñado.
