@@ -11,5 +11,6 @@ k) Adquisición de Anteojos, Lentes de Contacto, Audífonos y Aparatos Ortopédi
 l) Toma de muestras de Exámenes a domicilio;
 m) Atención de Urgencia, Primeros Auxilios y Enfermería;
 n) Atención Obstétrica;
-ñ) Traslado de Enfermos, y
-o) Insumos necesarios para el otorgamiento de las prestaciones de las letras b), d), g), h), i), j) y m) precedentes.
+ñ) Traslado de Enfermos;
+o) Insumos necesarios para el otorgamiento de las prestaciones de las letras b), d), g), h), i), j) y m) precedentes, y
+p) Adquisición de aparatos de medición de índices, que ayuden a tratamientos prescritos por médicos para el control de enfermedades tales como hipertensión arterial, diabetes, etc.;
