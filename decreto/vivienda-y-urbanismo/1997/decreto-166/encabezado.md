@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 63, DE 1997
+Santiago, 4 de diciembre de 1997.- Hoy se decretó lo que sigue:
+Núm. 166.- Visto: El artículo 25 del D.F.L. Nº 458 (V. y U.), de 1975, en su texto sustituido por el número 9) del artículo único de la Ley Nº 19.472; el D.S. Nº 127 (V. y U.), de 1977, que aprobó el Reglamento del Registro Nacional de Constratistas del Ministerio de Vivienda y Urbanismo; el D.S. Nº 63 (V. y U.), de 1997, que aprobó el Reglamento del Registro Nacional de Constructores de Viviendas Sociales, Modalidad Privada; el artículo 2º de la Ley Nº 16.391; el artículo 16º, letra h), del D.L. Nº 1.305, de 1975, en su texto fijado por el artículo 13º, número 10, de la Ley Nº 19.179 y la facultad que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile,
+D e c r e t o :
