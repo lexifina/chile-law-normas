@@ -1,0 +1,4 @@
+REGLAMENTA PROCEDIMIENTOS SOBRE COBROS Y DEVOLUCIONES PROVENIENTES DE LA APLICACION DE LAS TARIFAS Y REGLAMENTOS DE LOS SERVICIOS QUE PRESTA LA EMPRESA PORTUARIA DE CHILE
+(Resolución)
+Núm. 191.- Valparaíso, 13 de Junio de 1988.- Vistos: Que resulta necesario actualizar los procedimientos vigentes por Resolución No. 158 de 04.11.83 que sin perjuicio de lo anterior es necesario además establecer un procedimiento uniforme para las devoluciones de Oficio que pueda realizar la Empresa cuando detecte errores manifiestos en la aplicación de Tarifas y Reglamentos de los Servicios que presta la Empresa Portuaria de Chile y las facultades que me confiere el No. 20 del Art. No. 13 del DFL No. 290 de 1960, cuyo texto refundido fue fijado por DS (TT. y TT.) No. 91, de 1978, y la Resolución No. 130, de 31.05.84, que establece el orden de subrogancia del Director, dicto la siguiente
+Resolución:
