@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Parral", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de diciembre de 1983 y 13 de enero de 1987, otorgadas ante los Notarios Públicos de Parral, don Roberto Santos Riquelme, ad-hoc en la notaría de don Mario Ruiz González y don Orasmín Gillies Gil, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
