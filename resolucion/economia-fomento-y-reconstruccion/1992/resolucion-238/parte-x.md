@@ -1,2 +1,0 @@
-Por Resolución No. 238, de 10 de Marzo de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 3° de la Resolución No. 813, de 1988, de esta Subsecretaría que autorizó a PESQUERA AURO S.A, R.U.T. No.
-95.268.000-5, domiciliada en Avda. Aníbal Pinto No. 222, Of. 16 Talcahuano, para ampliar actividades pesqueras, en el sentido de incluir entre los recursos que puede capturar en el litoral de la V, VI, VII y IX Región, con el arte de pesca Cerco, el denominado Merluza de cola, Macruronus magellanicus.
