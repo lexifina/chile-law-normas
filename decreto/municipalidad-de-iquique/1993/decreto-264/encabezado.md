@@ -1,0 +1,12 @@
+APRUEBA PROYECTO DE MODIFICACION DEL PLAN REGULADOR DE LA COMUNA DE IQUIQUE
+Núm. 264.- Iquique, 12 de Julio de 1993.- Vistos:
+1.- La necesidad de modificar la actual normativa jurídica que rige las condiciones de subdivisión, loteo, urbanización y construcción para la ciudad de Iquique, en razón al explosivo e inorgánico crecimiento poblacional y urbano;
+2.- El Decreto Alcaldicio N° 459, de fecha 25 de septiembre de 1992, que posterga o congela los permisos de subdivisión, loteo, urbanización y de construcción en los subsectores D3; F2; y, F3, individualizados en el Plan Regulador de la Comuna de Iquique,
+3.- El Decreto Alcaldicio N° 002, de fecha 14 de enero de 1993, que prorroga la vigencia del Decreto Alcaldicio N° 459, de 25 septiembre de 1992, y amplía el congelamiento o postergación de los permisos de subdivisión, loteo, urbanización y de construcción en las áreas allí señaladas;
+4.- La Resolución afecta N° 001, del Ministerio de Vivienda y Urbanismo, Secretaría Regional Ministerial Primera Región de Tarapacá, de fecha 12 de marzo de 1993, que autoriza la prórroga por un plazo de 90 días, a contar del 30 de marzo de 1993, la postergación de los permisos municipales de subdivisión, loteo, urbanización y de construcción, en los sectores del Plan Regulador de la Comuna de Iquique, individualizados en los Decretos Alcaldicios N° 459 y 002, de fecha 25 de septiembre de 1992 y 14 de enero de 1993, respectivamente;
+5.- El acuerdo N° 2/92 del Concejo Municipal, de fecha catorce de octubre de mil novecientos noventa y dos, que autoriza al Sr. Alcalde de la Comuna para ordenar estudiar y confeccionar las propuestas de modificación del Plan Regulador Comunal y Seccional del Borde Costero de la ciudad de Iquique a la Dirección de Obras Municipales, de la I. Municipalidad de Iquique;
+6.- El acuerdo N° 90/93 del Concejo Municipal, de fecha 16 de Junio de 1993, que aprueba el Proyecto del Plan Seccional Borde Costero de la ciudad de Iquique y modificación del plan regulador comunal;
+7.- El Plan Regulador de la Comuna de Iquique, aprobado por Decreto Supremo N° 233, del Ministerio de Vivienda y Urbanismo, de fecha 29 de octubre de 1981;
+8.- Lo dispuesto en los artículos 2.1.7 y 2.1.9. de la Ordenanza General de Urbanismo y Construcciones;
+9.- Lo dispuesto en el artículo 43 de la Ley General de Urbanismo y Construcciones; y,
+10.- Las facultades que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades, D e c r e t o
