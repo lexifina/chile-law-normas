@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de la Educación Superior de Calama", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de junio y 04.07.84 y 20 de junio de 1985, otorgadas ante los Notarios Públicos de Calama, don Sergio Y ber Simon, las dos primeras y de San Antonio, doña Ximena Ricci Díaz, la última, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
