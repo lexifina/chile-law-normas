@@ -1,0 +1,3 @@
+APRUEBA CONVENIO MODIFICATORIO DE ADMINISTRACION DE LOS LICEOS INDUSTRIALES DE TEMUCO (EX A Nº27), DE ANGOL (EX B Nº5), DE NUEVA IMPERIAL (EX C Nº 16) Y POLITECNICO DE CURACAUTIN (EX C Nº 12)
+Núm. 389.- Santiago, 23 de septiembre de 1999.- Visto: Lo dispuesto en el decreto ley Nº 3.166, de 1980; ley Nº 18.956; artículo 10, inciso 3º, de la ley Nº 19.278; artículo 14 de la ley Nº 19.410; artículos 10 y 11 de la ley Nº 19.464; artículo 6º ley Nº 19.504; artículos 3º y 17 ley Nº 19.532; decretos supremos de Educación Nºs 5.077 de 1980; 632 de 1983, artículo 1º letra j); y 13 de 1991; y en los artículos 32 Nº8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
