@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión total comprometida para el tramo es de: US$33,53 millones, desglosados en US$12,26 millones para el ducto y sus instalaciones básicas, y US$21,27 millones en una estación compresora.
