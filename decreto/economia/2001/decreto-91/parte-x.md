@@ -1,0 +1,4 @@
+1.- Acéptase a contar del 21 de febrero de 2001, la renuncia no voluntaria presentada al cargo de gerente, de la Empresa de Abastecimiento de Zonas Aisladas, grado 4º, del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa, a doña Liliana Silva Aranibar (RUT Nº 3.917.144-9), dispuesto por decreto Nº 740, de 2000, de Economía.
+La señora Silva no se encuentra sometida a sumario administrativo.
+2.- Acéptase a contar del 1º de febrero de 2001, la renuncia no voluntaria presentada al cargo de gerente, de la Empresa de Abastecimiento de Zonas Aisladas, grado 4º, del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa, a don Carlos Ponce Bruna (RUT Nº 6.155.389-4), dispuesto por decreto Nº 741, de 2000, de Economía.
+El señor Ponce no se encuentra sometido a sumario administrativo.
