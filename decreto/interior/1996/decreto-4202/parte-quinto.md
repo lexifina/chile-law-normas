@@ -1,0 +1,2 @@
+Artículo quinto: El transporte aéreo necesario para el traslado de ida y retorno de los funcionarios y recursos materiales a que se refieren los artículos que anteceden será proporcionado por la Fuerza Aérea de Chile.
+El gasto que origine este transporte, ascendente aproximadamente a $9.204.720.-, será de cargo del Ministerio del Interior y se imputará al Item 05-01-01-25-33-030 "Transferencias a entidades y organismos del Sector Público" de su presupuesto vigente, recursos que se transferirán a la Fuerza Aérea de Chile.
