@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar el más estricto y fiel cumplimiento a la resolución Nº 1.127, de 28 de agosto de 1997, del Consejo de Seguridad de la Organización de las Naciones Unidas, que impone sanciones a la Unión Nacional para la Independencia Total de Angola (UNITA).
