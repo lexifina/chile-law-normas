@@ -1,0 +1,1 @@
+Autorízase a la corporación denominada "International Executive Service Corps. (Centro Internacional de Servicios Ejecutivos)", "I.E.S.C.", con domicilio en la provincia de Santiago, Región Metropolitana, para que continúe desarrollando actividades en el país por un nuevo periodo de 99 años, en los mismos términos señalados en el Decreto Supremo de Justicia No. 2.395, de 1968.
