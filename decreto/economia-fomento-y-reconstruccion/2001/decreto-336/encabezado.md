@@ -1,0 +1,3 @@
+OTORGA A ABASTECEDORA DE COMBUSTIBLES S.A. (ABASTIBLE S.A.) CONCESION DEFINITIVA DE DISTRIBUCION DE GAS DE RED EN LA COMUNA DE SAN PEDRO DE LA PAZ, EN LA OCTAVA REGION
+Núm. 336.- Santiago, 6 de septiembre de 2001.- Vistos: Lo dispuesto en el decreto con fuerza de ley Nº 323, de 1931, de Ministerio del Interior; en los decretos supremos Nº 263 y Nº 254, ambos de 1995, en el decreto supremo Nº 29, de 1986, en el decreto supremo Nº 222 de 1995, todos del Ministerio de Economía, Fomento y Reconstrucción; en la resolución Nº 520, de 1996, de la Contraloría General de la República, y los oficios Nº 5.391 y 5.392, ambos de 2001, de la Superintendencia de Electricidad y Combustibles;
+D e c r e t o:
