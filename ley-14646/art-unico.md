@@ -1,0 +1,1 @@
+"Artículo único. La población construida por la Corporación de la Vivienda en los terrenos de Hualpencillo, en la comuna de Talcahuano, provincia de Concepción, se denominará "Armando Alarcón del Canto"."
