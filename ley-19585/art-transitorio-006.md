@@ -1,0 +1,1 @@
+Artículo 6º.- La presente ley no alterará el efecto de cosa juzgada de las sentencias ejecutoriadas con anterioridad a su entrada en vigencia, aunque resolvieren sobre acciones de estado civil, de desconocimiento, impugnación o reclamación de la filiación, paternidad o maternidad, atribución y suspensión de la patria potestad o emancipación del hijo.''.
