@@ -1,0 +1,1 @@
+1. Recházase la candidatura a Diputado por el Distrito Electoral 22º del señor Leonardo David Díaz Fuentes, por no figurar en el duplicado del Registro General de Afiliados del Partido Humanista que se encuentra en poder del Director del Servicio Electoral, situación que vulnera la norma del artículo noveno de la Ley Nº 18.700.
