@@ -1,0 +1,1 @@
+Artículo único: Declara Monumento Histórico la Casa de Salud de Mujeres Carolina Deursther, ubicada en la comuna de San José de Maipo, provincia Cordillera, Región Metropolitana. El área protegida se delimita por el polígono indicado con las letras A-B-C-D-E-F-A, como se indica en plano adjunto, que forma parte del presente decreto.
