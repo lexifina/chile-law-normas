@@ -1,0 +1,1 @@
+Rectifícase el DS de Justicia No. 1.210, de 15 de diciembre de 1987, en el sentido de que la denominación de la entidad cuya personalidad jurídica, se concede por dicho decreto es "Fundación Dictuc de la Escuela de Ingeniería de la Pontificia Universidad Católica de Chile", y no como allí se indica.
