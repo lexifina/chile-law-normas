@@ -1,0 +1,1 @@
+Extíngase de acuerdo a la letra g) del artículo 23°, de la Ley No. 18.168, de 1982, la concesión de Servicio Público de Radiobúsqueda otorgada a don James Guillermo Conrads Meylan, por decreto supremo No. 78, de 1981, modificada por decreto supremo No. 10, de 1984, ambos del Ministerio de Transportes y Telecomunicaciones.
