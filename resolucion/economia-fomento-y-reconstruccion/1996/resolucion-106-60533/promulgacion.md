@@ -1,0 +1,1 @@
+Anótese, notifíquese por carta certificada a la interesada, publíquese en el Diario Oficial y elévese al Ministro de Economía, Fomento y Reconstrucción.- Juan Manuel Cruz Sánchez, Subsecretario de Pesca.
