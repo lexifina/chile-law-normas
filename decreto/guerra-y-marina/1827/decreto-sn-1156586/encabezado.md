@@ -1,0 +1,3 @@
+LICENCIAS TEMPORALES A LOS OFICIALES DEL EJERCITO PARA PASAR A LA CAPITAL DE LA REPÚBLICA.
+Santiago, 18 de Junio de 1827.
+Habiendo notado el Gobierno el abuso que hacen hasta ahora los oficiales del ejército, cuyos cuerpos se hallan estacionados en los distintos puntos de la República, de las licencias temporales que obtienen para pasar a la capital excediéndose del término prefijado en ellas con notable perjuicio del servicio y gravámen de los que se mantienen prestándole en sus banderas, y deseoso de cortar de raiz un mal tan opuesto de la justicia como perjudicial a la disciplina de militar, ha venido en acordar y decreta:
