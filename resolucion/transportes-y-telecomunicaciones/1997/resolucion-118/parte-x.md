@@ -1,0 +1,2 @@
+1) Prorróguese, por única vez, la concesión de la Empresa de Transportes Central Santiago S.A., para gestionar el servicio Nº 234, por el plazo de seis (6) meses a contar de la fecha de término de la concesión original que es para estos efectos el día 20 de septiembre de 1997, dado que la fecha de Toma de Razón del acto administrativo que aprobó el contrato Ad Referéndum que se prorroga fue el día 20 de septiembre de 1994.
+2) La referida prórroga se entiende incorporada a la presente Resolución y al Contrato Ad Referéndum celebrado entre las partes.
