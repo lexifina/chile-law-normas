@@ -1,0 +1,1 @@
+Artículo 5°.- La División El Teniente de Codelco-Chile deberá instalar una red permanente de monitoreo de calidad del aire en la zona circundante a la fundición Caletones, 30 días después de la publicación de este Decreto.
