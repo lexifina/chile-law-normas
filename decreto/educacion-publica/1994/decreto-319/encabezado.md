@@ -1,0 +1,2 @@
+NOMBRA A DON BENITO JESUS GONZALEZ LOPEZ COMO RECTOR DE LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION
+Núm. 319.- Santiago, 28 de Junio de 1994.- Visto: Lo dispuesto en el D.F.L. N° 1, de 1986, de Educación; Decreto Supremo de Educación N° 583, de 1990; Oficio N° 2 de 1° de Junio de 1994 del Presidente de la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación; y en los artículos 32 N° 12 y 35 de la Constitución Política de la República de Chile, Decreto:
