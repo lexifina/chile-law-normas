@@ -1,0 +1,3 @@
+REORGANIZA EL INSTITUTO DE SEGUROS DEL ESTADO Y AUTORIZA LA ACTIVIDAD EMPRESARIAL DEL ESTADO EN MATERIA DE SEGUROS Y REASEGUROS
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
