@@ -1,0 +1,1 @@
+"Artículo único.- En el artículo 39 del decreto con fuerza de ley N.o 209, de fecha 5 de Agosto de 1953, y a contar desde su vigencia, colóquese una coma (,) a continuación de la palabra "Ejército" y, agréguese la palabra "Armada".
