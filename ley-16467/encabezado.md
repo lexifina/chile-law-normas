@@ -1,0 +1,3 @@
+MODIFICA LA LEY N° 4.174, SOBRE IMPUESTO TERRITORIAL Y DECLARA EXENTOS DE CONTRIBUCION FISCAL A LOS BIENES RAICES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
