@@ -1,0 +1,3 @@
+FIJA DISPOSICIONES RELACIONADAS CON LAS EMPRESAS PRODUCTORAS DE COBRE DE LA GRAN MINERIA Y CREA EL DEPARTAMENTO DEL COBRE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
