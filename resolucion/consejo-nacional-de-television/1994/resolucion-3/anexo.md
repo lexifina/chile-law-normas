@@ -1,0 +1,1 @@
+Certifico que la presente norma fue acordada por el H. Consejo Nacional de Televisión en Sesión de fecha 10 de enero de 1994. Santiago de Chile, 11 de enero de 1994.- Mario Mauricio Morales Díaz, Secretario General del Consejo Nacional de Televisión.
