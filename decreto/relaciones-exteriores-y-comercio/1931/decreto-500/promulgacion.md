@@ -1,0 +1,1 @@
+En fe de lo cual, los infrascritos firman y sellan, en doble ejemplar, el presente Tratado, en la ciudad de Santiago de Chile, a 15 de Diciembre de 1910.- (Fdo.)- Luis Izquierdo. (L. S.)- (Fdo.) A. Gutiérrez. (L. S.)
