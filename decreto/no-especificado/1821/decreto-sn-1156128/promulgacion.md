@@ -1,0 +1,1 @@
+Santiago, Diciembre 4 de 1821.- Este rasgo de patriotismo tan poco comun, hágase público en la Ministerial para que sirva de ejemplo i satisfaccion del teniente coronel don Agustin López i sus hijos, cuyos ardientes votos reconoce altamente el Gobierno. - O'Higgins. - Vial.
