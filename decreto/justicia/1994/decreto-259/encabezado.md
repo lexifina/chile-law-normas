@@ -1,0 +1,2 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "HOGAR DE ANCIANOS DE LA SANTA CRUZ" DE SANTIAGO Santiago, 11 de Febrero de 1994.- Hoy se decretó lo que sigue:
+Núm. 259.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 2O de Marzo de 1979, y lo informado por el Sr. Intendente de la Región Metropolitana, por el Ministerio de Salud y por el Consejo de Defensa del Estado, D e c r e t o:
