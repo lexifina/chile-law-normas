@@ -1,0 +1,3 @@
+Pension Lei núm. 66.- Santiago, a 8 de Agosto de 1893.-
+Por cuanto el Congreso Nacional ha aprobado el siguiente
+PROYECTO DE LEI:
