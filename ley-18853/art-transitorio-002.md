@@ -1,0 +1,1 @@
+Artículo 2°.- Los agentes de aduanas designados a la fecha de publicación de esta ley, que no cumplieren con los requisitos establecidos en el artículo 228 de la Ordenanza de Aduanas, continuarán en el desempeño de sus funciones sin necesidad de nuevo nombramiento.
