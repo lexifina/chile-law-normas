@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Fomento de la Producción Compatible con el Medio Ambiente" adoptado por Cambio de Notas de fechas de 26 de febrero y 18 de junio de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
