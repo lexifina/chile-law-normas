@@ -1,0 +1,1 @@
+"Artículo único.- Apruébase la reforma al artículo 61 de la Carta de las Naciones Unidas , contenida en la resolución Nº 2.847, adoptada el 20 de Diciembre de 1971, por la Vigésima Sexta Asamblea General de las Naciones Unidas.".
