@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES AL DECRETO Nº 659, DE 1990
+Núm. 611.- Santiago, 5 de junio de 1997.- Vistos: Lo dispuesto en la ley Nº 18.568, que facultó a la Universidad de Concepción para mantener, realizar y administrar un sistema de sorteos; el artículo 90 de la ley Nº 18.768, modificado por el artículo 1º de la ley Nº 19.135; el decreto supremo Nº 659, de Hacienda, de 1990; lo solicitado por Lotería de Concepción, mediante comunicación de 7 de mayo de 1997, y las facultades que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile, dicto el siguiente:
+D e c r e t o:
