@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo No. 529, de 15 de abril de 1992, que concedió personalidad jurídica a la entidad denominada "Asamblea Autónoma de Dios de Talca", en el sentido que en lo sucesivo el nombre de dicha corporación será "Asamblea de Dios Autónoma de Talca", y no como en dicho decreto se señala.
