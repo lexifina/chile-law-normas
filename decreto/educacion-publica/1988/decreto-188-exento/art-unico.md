@@ -1,0 +1,1 @@
+Artículo único.- Denomínase "Agustín Edwards Mac Clure" a la Escuela Básica D No. 109, dependiente de la Corporación Municipal de Conchalí de Educación, Salud y Atención de Menores, de la comuna de Conchalí, provincia de Santiago, Región Metropolitana.
