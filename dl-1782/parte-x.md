@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, doña Ana Ester Fuenzalida Valdivia, para todos los efectos legales, y, en especial para obtener jubilación, el período de tiempo comprendido entre el 29 de Septiembre de 1966 al 30 de Abril de 1976.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a otorgarle la calidad de imponente y recibirá las imposiciones correspondientes a dicho período, las que serán de cargo de la interesada.
