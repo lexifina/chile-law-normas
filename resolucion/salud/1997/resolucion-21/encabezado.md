@@ -1,0 +1,7 @@
+APRUEBA CONVENIO ENTRE EL EJERCITO DE CHILE Y LOS SERVICIOS DE SALUD QUE INDICA
+Núm. 21.- Santiago, 21 de enero de 1997.- Visto: Lo dispuesto en los artículos 8º, letra c), 16 y 20 del decreto ley Nº 2.763, de 1979, en los artículos 16 y 36 de la ley Nº 18.469;
+Considerando la determinación adoptada por el Ministerio de Salud en su memorándum Nº 2C/45, de 13 de enero de 1997;
+Teniendo Presente lo establecido en la resolución Nº 55, de 1992, de la Contraloría General de la República, dicto la siguiente
+R e s o l u c i ó n:
+1º.- Apruébase el convenio suscrito entre los Servicios de Salud que se indican, representados por el Subsecretario de Salud y el Ejército de Chile, instrumento del siguiente tenor:
+En Santiago de Chile, a 2 días del mes de enero de 1997, entre los Servicios de Salud Arica, Valparaíso-San Antonio, Viña del Mar-Quillota, Metropolitano Norte, Metropolitano Central, Metropolitano Oriente, Libertador General Bernardo O'Higgins, del Maule, Concepción-Arauco, Bío-Bío, Araucanía, Osorno y Llanquihue-Chiloé-Palena, representados en este acto por el Señor Subsecretario del Ministerio de Salud don Fernando Muñoz Porras, en virtud de lo dispuesto en el artículo 8º, letra c), del Decreto Ley Nº 2.763, de 1979, en adelante "los Servicios", por una parte; y por la otra el Fisco Ejército de Chile, en adelante "el Ejército", representado por el Jefe de Sanidad Brigadier General don Manuel Vitis Engelsberg, se ha celebrado el siguiente Convenio de Atención de Salud:
