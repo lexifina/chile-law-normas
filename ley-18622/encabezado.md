@@ -1,0 +1,3 @@
+MODIFICA PORCENTAJES PARA EL PAGO DE LAS ASIGNACIONES QUE CONCEDE EL ARTICULO 36 DEL DECRETO LEY N° 3.551, DE 1981, RESPECTO DEL PERSONAL DEL SECTOR SALUD
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
