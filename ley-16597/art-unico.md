@@ -1,0 +1,1 @@
+Artículo Unico: Concédese amnistía a don ELIDIO SOTO SOTO por los delitos a que fue condenado en el proceso N° 19.847, seguido ante el Juzgado de Letras de San Antonio, por sentencia de primera instancia de fecha 20 de Febrero de 1963, modificada por sentencia de segunda instancia pronunciada por la Corte de Apelaciones de Santiago, de 2 de Diciembre de 1964.
