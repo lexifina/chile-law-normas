@@ -1,0 +1,1 @@
+Artículo 2°: El Fondo Social tendrá por objetivo el financiamiento de programas y proyectos que tengan carácter social, preferentemente orientados a superar la extrema pobreza; elaborados y presentados por los distintos Ministerios, Entidades y Organismos o Instituciones Públicas y Privadas.
