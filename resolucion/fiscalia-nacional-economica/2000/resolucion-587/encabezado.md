@@ -1,0 +1,4 @@
+DISPONE MEDIDAS PRECAUTORIAS SOBRE TARIFAS A EMPRESAS QUE INDICA
+(Resolución)
+Núm. 587.- Santiago, 13 de diciembre de 2000.- Vistos: El informe de la Fiscalía Nacional Económica emitido con esta fecha y atendidos los graves antecedentes proporcionados a raíz de la investigación llevada a cabo por ella, en especial, la información de que la empresa Aero Continente Chile S.A. ha mantenido durante un período que esta Comisión Resolutiva califica de considerable, precios notoriamente bajo los costos que ella misma ha informado a la Fiscalía Nacional Económica; que la información proporcionada por esa misma empresa, hasta esta fecha, ha sido notoriamente parcial y contradictoria con las que han entregado los demás competidores en el mercado aéreo del transporte nacional; y lo dispuesto en el artículo 18, letra O, del decreto ley Nº 211, de 1973, y artículo 302 del Código de Procedimiento Civil,
+Se resuelve:
