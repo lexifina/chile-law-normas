@@ -1,0 +1,1 @@
+Artículo 44º.- Es condición esencial para que el Vicepresidente Ejecutivo, considere una apelación, que sus fundamentos y redacción estén concebidos en términos mesurados y respetuosos. En caso contrario será desestimada.

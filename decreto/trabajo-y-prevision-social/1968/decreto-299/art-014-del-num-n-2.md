@@ -1,0 +1,2 @@
+Artículo 14º.- La Junta Calificadora iniciará sus reuniones a más tardar el día 20 de Enero de cada año y pondrá término a sus funciones antes del 28 de Febrero de cada año.
+La Junta conocerá las precalificaciones y entrará a calificar, considerando las diferentes secciones o unidades en que se divide la Institución, de modo tal que se decidan conjuntamente las calificaciones que corresponden a los funcionarios que trabajan en una misma unidad y que estas calificaciones reflejen el trabajo general de la sección o unidad.
