@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las Unidades Municipales y Juzgado de Policía Local. Archívese.- Carlos Fernando Espejo Zúñiga, Alcalde.- Ricardo Véjar Cortés, Secretario Municipal.
