@@ -1,0 +1,6 @@
+RECTIFICA DECRETO ALCALDICIO Nº 552, DE 2004
+Secc. 1ra. Núm. 791.- Macul, 31 de mayo de 2004.- Vistos:
+1) El decreto Nº 552 de fecha 22.05.2004 de este Municipio que Promulga la Aprobación del Plan Regulador Comunal de Macul, conforme a lo indicado en la memoria explicativa, el Estudio de Factibilidad Sanitaria, la Ordenanza Local y los planos denominados PRMAC-1 de Zonificación y PRMAC-2 de Vialidad Estructurante, confeccionados por la Municipalidad de Macul;
+2) La publicación en el Diario Oficial de fecha 08.05.2004 del texto íntegro del decreto Nº 552 del 22.04.2004 que Promulga la Aprobación del "Plan Regulador Comunal de Macul" con lo cual este Instrumento de Planificación entra en vigencia;
+3) Que en la Ordenanza Local del Plan Regulador Comunal de Macul se incurrió en errores de transcripción en el texto y en la gráfica de ella, en el artículo 25º del Capítulo V en "Zonificación, Usos de Suelo y Normas Específicas", respecto a la "Zona Industrial Exclusiva ZI e" e "Inmuebles de Conservación Histórica" y en el artículo 38º del Capítulo VII "Vialidad Estructurante" respecto a "Cuadro de Vialidad", en "Sentido de Norte a Sur" y "Sentido de Oriente a Poniente"; y Considerando: Las facultades que me confieren la ley Nº 18.695, Orgánica Constitucional de Municipalidades del año 1988 y sus modificaciones,
+Decreto:
