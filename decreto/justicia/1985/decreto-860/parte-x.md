@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Trabajadores Municipales de Talagante", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada asociación, en los términos de que dan testimonio las escrituras públicas de fechas 10 de octubre de 1984 y 25 de julio de 1985, otorgadas ante el Notario Público de Talagante, don Ramón Peña Jensen.
+3.- La asociación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
