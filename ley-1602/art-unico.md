@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a la Sociedad de Instructiva "El Porvenir", establecida en Santiago, el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar, hasta por treinta años, la posesion del bien raiz que tiene adquirido en la Avenida del Rosario de esta ciudad, signado con el núm. 1,112.
