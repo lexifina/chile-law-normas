@@ -35,7 +35,7 @@ c) Muebles y Enseres
 a parafina 113.278,22
 310 Percheros paragüeros 207.257,18
 934 Cajas de fondos 10.986.424,13
-3.212 Electrodomésticos 2.433.390,40
+3.212 Electrodomésticos 2.438.390,40
 3.305 Utiles de escritorio 1.197.630,22
 578 Extinguidores 1.213.672,51
 589 Archivadores metálicos
@@ -64,13 +64,15 @@ d) Otros Muebles y Enseres
 409 Varios 420.165,06
 Sub-total: $ 79.870.142,46
 e) Equipos e Instalaciones
-17 Acondicionadores de aire 989.103,20
+17 Acondicionadores de aire 988.103,20
 1 Bóveda de Seguridad 81.876,25
 575 Herramientas menores
 (Anexo 1/3 Nº 1) 1.042.402,09
 Sub-total: $ 2.112.381,54
 f) Vehículos
-NOTA: Ver Diario Oficial Nº 31.373, del día miércoles 22 de septiembre de 1982, páginas cinco y seis.
+NOTA: Ver Diario Oficial Nº 31.373, del día
+miércoles 22 de septiembre de 1982, páginas
+cinco y seis.
 Sub-total: $ 17.625.000,00
 Bienes y Derechos
 g) Derechos que corresponden como suscriptor de teléfonos
