@@ -1,2 +1,5 @@
-Artículo 4.1.14. Las fachadas de un mismo edificio colectivo con vanos de recintos habitables de distintas unidades independientes deberán contemplar entre ellas una distancia mínima libre horizontal de 6 m, y las fachadas o sectores de ellas sin dichos vanos deberán conservar una distancia mínima libre horizontal de 3 m, en ambos casos medida en forma perpendicular a los vanos o la fachada respectiva.
-Se exceptúan de la distancia mínima indicada en el inciso anterior las fachadas sin vanos y las fachadas con vanos de recintos no habitables cuyos vanos estén ubicados a más de 1,80 m de altura con respecto al piso del recinto.
+Artículo 4.1.14. En un mismo edificio colectivo las fachadas de unidades independientes deberán cumplir las siguientes distancias mínimas:
+1. Entre las fachadas con vano de recintos habitables y las fachadas con vano, deberá contemplarse una distancia mínima libre horizontal de 6 metros.
+2. Entre las fachadas con vano de recintos habitables y las fachadas sin vano, deberá contemplarse una distancia mínima libre horizontal de 3 metros.
+3. Entre las fachadas con vano de recintos no habitables deberá contemplarse una distancia mínima libre horizontal de 3 metros.
+Se exceptúan de cumplir con las distancias mínimas establecidas en el inciso anterior, las fachadas con vano de recintos no habitables que se enfrenten a fachadas sin vano y las fachadas sin vano que se enfrenten entre sí.
