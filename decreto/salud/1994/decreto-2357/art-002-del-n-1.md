@@ -1,0 +1,3 @@
+Artículo 2°: Corresponderá al Servicio de Salud en cuyo territorio se encuentre ubicado el establecimiento, autorizar la instalación, ampliación, modificación o traslado de los centros de diálisis, como asimismo, realizar la inspección y fiscalización periódica de su funcionamiento.
+Aquellos establecimientos de asistencia médica que hayan obtenido autorización de instalación y funcionamiento de acuerdo al artículo 129 del Código Sanitario y que, posteriormente, instalen unidades de diálisis o amplíen la capacidad de las existentes, deberán, también, cumplir las exigencias establecidas en este reglamento.
+La autorización se otorgará previa comprobación del cumplimiento de los requisitos y condiciones que señala este decreto.
