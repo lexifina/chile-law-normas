@@ -1,0 +1,3 @@
+1.o- Autorízase la existencia legal de la "Cooperativa de Vivienda y Servicios Habitacionales Elvira Werner de Grob Limitada", de La Unión;
+2.o- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en el documento privado protocolizado en el Registro del notario de La Unión, don Gastón Barrientos Soto, suplente del titular don Oscar Zagal Anabalón, con fecha 27 de Junio de 1966, modificada por escritura pública de 25 de Octubre de 1966, suscrita ante el mismo notario;
+3.o- Concédese un plazo de tres meses, contados desde la publicación del presente decreto para que la "Cooperativa de Viviendas y Servicios Habitacionales Elvira Werner de Grob Limitada", de La Unión, inicie sus operaciones sociales.
