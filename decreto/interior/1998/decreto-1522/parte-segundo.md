@@ -1,0 +1,1 @@
+Artículo segundo: Facúltase a doña María Bernardita Alvear Pinochet, Rut 8.447.561-0, madre de las menores, para cobrar las pensiones en su representación, hasta que las beneficiarias cumplan 18 años.
