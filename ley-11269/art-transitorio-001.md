@@ -1,0 +1,1 @@
+Artículo transitorio. La Dirección General del Registro Civil e Identificación procederá a devolver inmediatamente a los respectivos juzgados los expedientes que se encuentren en la situación prevista en el artículo anterior.
