@@ -1,0 +1,1 @@
+Artículo único. Concédese un suplemento de ochenta i un mil setecientos pesos al ítem 193 del presupuesto del Ministerio de Guerra, para compra de materiales, pago de jornales i gastos jenerales de la Direccion del Material de Guerra.
