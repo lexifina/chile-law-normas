@@ -1,0 +1,1 @@
+Apruébanse los estatutos de la ARQUIDIOCESIS CATOLICA APOSTOLICA ORTODOXA DE CHILE, contenidos en documento privado, depositado en este Ministerio e incluido en los antecedentes que se acompañen al presente Decreto.
