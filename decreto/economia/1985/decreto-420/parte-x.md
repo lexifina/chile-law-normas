@@ -1,0 +1,3 @@
+1.- Asígnase a la Empresa Minera de Aysén Ltda., EMA, para el cumplimiento de las actividades propias, los vehículos que se indican a continuación:
+VER DIARIO OFICIAL DE 27.03.1986, PÁGINA DOS.
+2.- Autorízase a los vehículos detallados en el punto 1 del presente decreto, para que puedan circular en días Sábados en la tarde, Domingos y festivos, con el correspondiente disco distintivo, con excepción del vehículo destinado a la faena de Coyhaique, el que estar asignado al uso permanente del Gerente General, Jeep Nissan, Modelo Patrol, año 1983, Nº de motor 544 371, autorizado para circular durante los días indicados anteriormente, exento de la obligación de usar disco distintivo a que se refiere el Art. 3º del DL Nº 799 de 1974.
