@@ -1,0 +1,1 @@
+Artículo transitorio.- El actual servicio de bienestar de la Dirección General de Obras Públicas y sus servicios dependientes pasarán a depender de la Subsecretaría de Obras Públicas de acuerdo con lo establecido en el artículo 2º del presente decreto ley.
