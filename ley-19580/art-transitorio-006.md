@@ -1,0 +1,1 @@
+Artículo 6º.- El mayor gasto que origine la aplicación de esta ley durante el año 1998 se financiará con cargo al ítem 50-01-03-25-33.104 de la Partida del Tesoro Público del Presupuesto de la Nación para dicho año.''.
