@@ -84,7 +84,7 @@ al 2.11 precedentes, podrán incluir lo dispuesto en
 la norma 3.10 de este decreto, con excepción de las
 creaciones de asignaciones identificatorias de
 estudios y proyectos, de inversión.
-3. Por decretos del Ministerio de Hacienda, que deberá también suscribir el Ministro del ramo correspondiente, se efectuarán:
+3. Sólo por decretos del Ministerio de Hacienda, se efectuarán:
 a) Traspasos, en Gastos:
 3.1 De subtítulos a subtítulos, o a sus ítem cuando
 corresponda.
@@ -134,6 +134,9 @@ este decreto. Asimismo, las disposiciones a que se
 refieren las letras a) y b) tampoco se aplicarán al
 subtítulo 90 el cual se regirá por las normas 2.2 y
 2.3 señaladas en el presente título.
+No obstante lo dispuesto precedentemente, los decretos que contengan creaciones de asignaciones identificatorias de estudios y proyectos de inversión, a que se refiere la
+norma 3.10, deberán ser suscritos, además, por
+el Ministro del ramo correspondiente.
 III. NORMAS ESPECIALES PARA SERVICIOS DE SALUD Y SERVICIOS REGIONALES DE VIVIENDA Y URBANIZACION
 4. Por Resolución del Ministerio de Salud, o del Ministerio de la Vivienda y Urbanismo, según corresponda:
 a) Por Resolución del Ministerio de Salud, con visación de la Dirección de Presupuestos, se efectuarán:
@@ -192,9 +195,9 @@ requiriéndose visación de esta última para
 incrementar la línea de "Emergencia" del ítem 31.95 y
 para modificar el monto consignado en el capítulo, en
 la asignación 31.93.003 - Asistencia Técnica.
-Las modificaciones a que se refieren las
-normas precedentes, podrán, cuando corresponda, incluir lo dispuesto en la norma 3.10 de este decreto, con excepción de las creaciones de asignaciones identificatorias de estudios y proyectos de inversión.
-IV. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES 5 Por Resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
+Las modificaciones a que se refieren las normas precedentes, podrán, cuando corresponda, incluir lo dispuesto en la norma 3.10 de este decreto, con excepción de las creaciones de asignaciones identificatorias de estudios y proyectos de inversión.
+IV. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES
+5 Por Resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 5.1 Incorporación de disponibilidades financieras reales
 al 1º de enero de 1998 y su distribución
 presupuestaria.
@@ -224,7 +227,8 @@ aprobado para 1998.
 identificatorias de proyectos de inversión del ítem
 77 cuyo costo total por proyecto no sea superior a
 veinticinco millones de pesos.
-V. TRIBUNALES REGIDOS POR LAS LEYES Nº 18.460 Y 18.593 7 Por Resolución de la Dirección de Presupuestos se efectuarán:
+V. TRIBUNALES REGIDOS POR LAS LEYES Nº 18.460 Y 18.593
+7 Por Resolución de la Dirección de Presupuestos se efectuarán:
 7.1 Creaciones, incrementos, reducciones y ajustes, de
 ingresos y gastos.
 VI. MUNICIPALIDADES
@@ -263,12 +267,14 @@ correspondiente.
 identificatorias de estudios del ítem 53, e
 incrementos o reducciones, en los casos en que éstas
 tengan asignadas cantidades.
-VII. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL 9 Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
+VII. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL
+9 Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
 9.1 Incrementos, reducciones y ajustes, de ingresos y
 gastos.
 VIII. DETERMINASE que:
 a) Las normas del presente decreto que se refieren a los ítem comprenden, también, a las asignaciones en que están subdivididos o puedan subdividirse.
-b) Los decretos a que se refieren los Nºs. 1 y 2, de los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
+b) Los decretos a que se refieren los Nºs. 1, 2 y 3, de los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda.
+En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
 c) Los decretos Ministeriales, a que se refieren las disposiciones precedentes, serán firmados con la fórmula "Por Orden del Presidente de la República" y necesitarán la visación de la Dirección de Presupuestos.
 d) Los montos a que den lugar las modificaciones presupuestarias deberán incluirse con números enteros, en miles de $ y/o miles de US$, según corresponda.
 e) Las normas sobre traspasos a que se refiere el presente decreto podrán efectuarse, asimismo, por incrementos o reducciones presupuestarias.
