@@ -1,1 +1,1 @@
-Artículo 3.o No se aplicará a los encasillamientos a que diere origen la presente ley, la exigencia prevista en el artículo 8.o, en relación con la aprobación de exámenes en la Escuela Técnica. Tampoco se aplicará dicha norma a los ascensos que procedieren durante los tres primeros años de vigencia de esta ley.
+Artículo 3.o DEROGADO
