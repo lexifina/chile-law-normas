@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de Chile y la Comunidad Europea de Financiación Específico del Proyecto denominado "Apoyo a la Creación y Desarrollo de Empresas Innovadoras", suscrito el 5 y 8 de diciembre de 2003; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
