@@ -1,0 +1,1 @@
+Artículo 49º.- Todas las naves existentes a la fecha de entrada en vigencia del presente Reglamento, deberán cumplir en un plazo máximo de tres años con las normas establecidas en él, con excepción de aquellas que involucren modificaciones estructurales.

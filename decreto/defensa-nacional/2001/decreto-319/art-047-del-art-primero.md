@@ -1,0 +1,2 @@
+Artículo 47º.- No obstante, cuando las deficiencias observadas no afectan la seguridad de la nave, se podrá otorgar o refrendar el certificado de seguridad respectivo y autorizar su zarpe, debiendo corregirse las deficiencias, en el o en los plazos que establezca la Autoridad Marítima competente.
+Transcurrido el o los plazos establecidos, si las deficiencias no son corregidas, la nave quedará con su zarpe suspendido hasta que las deficiencias sean solucionadas.

@@ -1,0 +1,1 @@
+Artículo 13º.- Durante las entradas periódicas obligatorias a dique, las naves deberán recorrer sus anclas y cadenas, debiéndose marcar los paños y cambiar aquellos que presenten un desgaste superior al 12%.

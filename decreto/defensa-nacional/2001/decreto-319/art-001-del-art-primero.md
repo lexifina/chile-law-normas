@@ -1,0 +1,1 @@
+Artículo 1º.- El presente Reglamento regula el equipamiento de los cargos de cubierta de las naves y artefactos navales nacionales, mayores y menores, con excepción de las naves deportivas que deben cumplir las exigencias establecidas en el "Reglamento General de Deportes Náuticos", y de las naves de guerra y buques de Estado no dedicados al tráfico comercial.

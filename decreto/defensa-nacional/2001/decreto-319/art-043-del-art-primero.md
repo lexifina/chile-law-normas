@@ -1,0 +1,1 @@
+Artículo 43º.- Toda nave mayor de 300 toneladas de registro grueso y las naves pesqueras de eslora igual o mayor de 24 metros, deberán contar con una camilla, la que tendrá un largo máximo de 2 metros y un ancho máximo de 0,43 metros, construida de manera que permita transferir a un accidentado en forma segura desde la nave a otra nave o aeronave, para rescate de emergencia.

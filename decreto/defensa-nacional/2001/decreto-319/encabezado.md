@@ -1,0 +1,4 @@
+APRUEBA EL REGLAMENTO PARA EL EQUIPAMIENTO DE LOS CARGOS DE CUBIERTA DE LAS NAVES Y ARTEFACTOS NAVALES
+Santiago, 10 de octubre de 2001.- Hoy se decretó lo que sigue:
+Núm. 319.- Visto: lo manifestado por la Comandancia en Jefe de la Armada en su oficio ordinario Nº 12.6000/69 de fecha 28 de septiembre de 2001; el decreto supremo Nº 102, del Ministerio de Defensa Nacional, Subsecretaría de Marina, de 1991; lo dispuesto en el artículo 29 del decreto ley Nº 2.222, de 1978, Ley de Navegación; el artículo 3º letra c) del decreto con fuerza de ley Nº 292, de 1953; el artículo I del Convenio Internacional para la Seguridad de la Vida Humana en el Mar, de 1974, aprobado por el decreto ley Nº 3.175, del Ministerio de Relaciones Exteriores, de 1980, y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
