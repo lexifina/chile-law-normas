@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la IX Región de la Araucanía, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- Walter Jacobi Baumann, Alcalde (S).- Jaime Carrasco Lewin, Secretario Municipal (S).
