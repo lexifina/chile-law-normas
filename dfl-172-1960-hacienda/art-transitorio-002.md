@@ -1,0 +1,1 @@
+Artículo 2.o Los cargos de "Jefe Oficina Control y Presupuesto" y de "Jefe de Finanzas y Contabilidad", deberán ser desempeñados por Contadores, una vez que cesen en sus funciones los empleados en actual servicio que fueren encasillados en dichos cargos.
