@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada CONFEDERACION NACIONAL DE EMPLEADOS PARTICULARES DE CHILE, CEPCH, con domicilio en esta ciudad de Santiago, del departamento del mismo nombre.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas treinta y uno de agosto de mil novecientos setenta y uno, veintiocho de enero y diecisiete de abril de mil novecientos setenta y dos, otorgadas ante el Notario de este departamento, don Eduardo González Abbott.
