@@ -1,1 +1,0 @@
-Artículo 2º.- Las concentraciones ambientales máximas permisibles de las substancias precedidas por la expresión "A" no podrán excederse en ningún momento y en consecuencia no se admitirán concentraciones ponderadas, por tratarse de substancias capaces de causar efectos agudos graves o mortales. ("A" = valor absoluto).
