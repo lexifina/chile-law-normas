@@ -1,0 +1,1 @@
+Apruébanse las Respuestas a las Segundas Consultas sobre las Bases de Licitación Pública de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses, Licitación Transantiago 2003, Volúmenes 1, 2 y Anexos, presentadas respecto de la versión de Bases aprobada por resolución Nº 59, citada en los Vistos.
