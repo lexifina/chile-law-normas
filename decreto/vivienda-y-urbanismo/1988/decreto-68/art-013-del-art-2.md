@@ -1,0 +1,1 @@
+Artículo 13°.- Los porcentajes de ocupación del suelo que se fijan para cada sector son los máximos, sin perjuicio del cumplimiento de las disposiciones relativas a capacidad e higiene de los locales habitables que establece la Ordenanza General de Construcciones y Urbanización u otras disposiciones legales o reglamentarias.

@@ -1,0 +1,1 @@
+Artículo 18°.- Los perfiles geométricos viales, el ancho de sus calzadas, el diseño de los empalmes, cruces, etc., serán definidos en los respectivos proyectos de loteos, en estudios o proyectos de vialidad, según corresponda.
