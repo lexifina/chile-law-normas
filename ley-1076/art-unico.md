@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Filomena i doña Rosa Fierro Beitía, hijas del teniente-coronel de la Independencia, don Francisco J. Fierro, el goce de la pension de montepío correspondiente al empleo de coronel, en vez de la de teniente-coronel que actualmente perciben.
