@@ -1,0 +1,1 @@
+Artículo transitorio.- El derecho de explotación devengado a la fecha de publicación de este decreto, se declarará y pagará de acuerdo a lo que se dispone en el artículo 2° del decreto N° 239, de 1986, del Ministerio de Economía, Fomento y Reconstrucción.
