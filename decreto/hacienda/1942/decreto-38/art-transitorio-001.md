@@ -1,0 +1,1 @@
+Artículo transitorio. Continuarán en funciones en el Consejo de la Corporación las personas designadas por el Senado, la Cámara de Diputados, y las instituciones indicadas en las letras a), c), d) y e) del artículo 2° del presente decreto. Continuarán asimismo en funciones los actuales representantes de las provincias de Maule, Ñuble y Concepción.
