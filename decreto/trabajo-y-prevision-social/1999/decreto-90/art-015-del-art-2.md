@@ -1,0 +1,1 @@
+Artículo 15°: No podrá solicitarse la devolución de las garantías constituidas a favor de la Inspección del Trabajo, a que aluden los artículos 10° y 13° precedentes, sino hasta transcurridos seis meses desde la última actuación de la empresa de muellaje.

@@ -1,0 +1,3 @@
+Artículo 8°: La empresa de muellaje que dejare de cumplir con los requisitos exigidos respecto de el o de sus representantes por el artículo 3°, será suspendida sin más trámite del Registro. Durante el período de suspensión, y mientras éste dure, el agente estará inhabilitado para el ejercicio de sus actividades como tal.
+Si la suspensión se extendiere por más de seis meses, la empresa de muellaje será eliminada del Registro.
+El afectado que considere que la suspensión o eliminación no se ajusta a derecho, podrá solicitar reconsideración ante el Director General dentro de los cinco días hábiles siguientes a la notificación. Este deberá pronunciarse dentro de los diez días hábiles siguientes.
