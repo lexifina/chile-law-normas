@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club Deportivo Algarrobo'', con domicilio en la provincia de Huasco, Tercera Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio la escrituras públicas de fechas 14 de agosto de 1998, 15 de octubre y 15 de diciembre de 1999, y 19 de mayo de 2000, todas otorgadas ante el Notario Público de Vallenar, don Hernán Zúñiga Acevedo.
