@@ -1,0 +1,1 @@
+Artículo 14. No se permiten adosamientos en ninguna de las zonas establecidas en el artículo 8º; y todas las construcciones, tanto para fachadas con vanos como sin vanos, deberán respetar los distanciamientos mínimos a medianeros establecidos para la respectiva zona.
