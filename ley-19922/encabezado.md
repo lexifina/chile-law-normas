@@ -1,0 +1,4 @@
+LEY NUM. 19.922
+SUSPENDE LA APLICACION DEL MECANISMO DE REEMPLAZO DE INSCRIPCIONES EN EL REGISTRO PESQUERO ARTESANAL POR EL PERIODO QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
