@@ -1,0 +1,1 @@
+1. Pónese término a contar del 1 de abril de 2000, a la suplencia servida por don Andrés Cuneo Macchiavello, RUT N°5.361.864-2, como Superintendente de Administradoras de Fondos de Pensiones, Grado 1° E.F.
