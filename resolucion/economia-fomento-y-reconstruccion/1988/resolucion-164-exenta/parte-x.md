@@ -1,0 +1,2 @@
+1.- Desígnase como integrantes de la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Villa Alicia Limitada, de San Fernando, a los Srs. Francisco Javier González Iturria, Carlos López Regonesi y Waldo López Farías.
+2.- Concede un nuevo plazo a la Comisión Liquidadora, a contar de la fecha de publicación en el Diario Oficial y hasta el 31 de Diciembre del presente año, para el cumplimiento del cometido que se encarga.
