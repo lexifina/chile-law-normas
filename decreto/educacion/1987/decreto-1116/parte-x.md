@@ -1,0 +1,1 @@
+Por Decreto N° 1.116, de 1986, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-28, de Arica, aprobado por Decreto N° 3,826, de 1981, que inCide en la cláusula sexta, relativa al bien raiz.
