@@ -17,6 +17,7 @@ MATERIA
 14.- Decretos de fondos, de autorización de gastos ordinarios, de pagos directos, de traspasos o de reducciones, sin perjuicio de la firma del Ministro de Hacienda y de la visación de la Dirección de Presupuestos, cuando proceda.
 15.- Cumplimiento de sentencias ejecutoriadas que afecten al interés fiscal.
 16.- Aprobación del planes y programas de estudio.
+17.- Aprobación de reglamentos de evaluación, promoción y titulación de alumnos, de las diferentes modalidades de la enseñanza.
 SUBSECRETARIO DE EDUCACION
 MATERIA
 1.- Nombramientos en cualquier calidad, reincorporaciones o contrataciones de funcionarios en empleos que tengan asignados o se encuentren asimilados a los grados de la Planta Directiva, Profesional y Técnica y de todo el personal de la Planta Administrativa, de la Secretaría y Administración General.
