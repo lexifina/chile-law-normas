@@ -1,0 +1,1 @@
+Segundo.- Las resoluciones que se dicten en uso de las facultades que se autorizan delegar en el dispositivo precedente, deberán citar la resolución delegatoria del Director Regional, con su número y fecha.
