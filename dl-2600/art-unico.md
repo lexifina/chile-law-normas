@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña María Elena Suárez Flores, para todos los efectos legales, el tiempo servido entre el 15 de Febrero de 1953 y el 30 de Junio de 1954 y desde el 1º de Diciembre de 1955 y el 31 de Marzo de 1956.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
