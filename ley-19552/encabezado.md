@@ -1,0 +1,3 @@
+MODIFICA LAS LEYES Nºs 18.290 Y 19.495, EN MATERIA DE DESEMPEÑO SIMULTANEO DE FUNCIONES DE CONDUCTOR Y DE COBRADOR DE BOLETOS EN EL TRANSPORTE PUBLICO DE PASAJEROS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e L e y:
