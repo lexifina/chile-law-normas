@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario de Cooperación para Promover la Equidad de Género, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica el 9 de octubre de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
