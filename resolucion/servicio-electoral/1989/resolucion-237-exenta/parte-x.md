@@ -1,0 +1,3 @@
+1. Declárase caducado el derecho a inscripción en el Registro de los Partidos, Políticos de la entidad denominada "Partido Democrático de Chile" en formación, cuya sigla es "Padech".
+2. Requiérase al Notario Sr. Mario Baros González, de la Trigésima Novena Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de las escrituras públicas de constitución del "Partido Democrático de Chile" en formación, otorgadas ante aquel Ministro de Fe con fechas 16 de Junio y 15 de Julio de 1988.
+3. Anótese la presente resolución al margen del registro de la directiva provisional del "Partido Democrático de Chile" en formación, de fs. 17 No. 16 del Registro de Directivas Centrales de Partidos Políticos.
