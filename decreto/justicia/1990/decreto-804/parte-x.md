@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Fertilidad", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 27 de marzo de 1989, 02 de febrero y 04 de abril, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera y la última y don Roberto Bennett Urzúa, suplente del anterior, la segunda.
