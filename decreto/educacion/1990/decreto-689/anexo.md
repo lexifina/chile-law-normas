@@ -1,0 +1,3 @@
+Cursa con alcance decreto No. 689 de 1990, del Ministerio de Educación.
+N° 29.115.- Santiago, 17 de Octubre de 1990. El infrascrito ha dado curso al documento del rubro, en el entendido de que don Jaime del Carmen Pozo Cisternas, mientras desempeñe el cargo de Rector de la Universidad de La Serena, por el período legal de cuatro años, mantendrá la propiedad del cargo de Secretario General, que sirve en la citada Casa de Estudios Superiores, ello de acuerdo con lo dispuesto en el artículo 81° letra e) de la Ley No. 18.834. Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Educación Presente
