@@ -1,0 +1,1 @@
+Artículo 2.o Por el plazo de cinco años, a contar desde la fecha de la promulgación de la presente ley, el presupuesto anual de divisas de la provincia de Chiloé será como mínimo el equivalente al que corresponda anualmente a la provincia de Aysen."
