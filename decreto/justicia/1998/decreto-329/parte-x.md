@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Fundación denominada ''Educar'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 15 de julio de 1997, otorgada ante el Notario Público de Santiago, doña Sonia Carmen Gloria Correa Valenzuela, suplente de la titular doña María Gloria Acharán Toledo.
