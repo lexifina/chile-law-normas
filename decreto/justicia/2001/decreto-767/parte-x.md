@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Crecimiento Humano", que podrá también usar la sigla "Fucrehu", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 16 de mayo de 2000, 23 de marzo y 15 de junio de 2001, otorgadas ante el Notario Público de Talcahuano, don Juan Roberto Arias Garrido.
