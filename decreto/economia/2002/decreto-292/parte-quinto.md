@@ -1,0 +1,1 @@
+Artículo quinto.- Las inversiones comprometidas por GasValpo S.A. para desarrollar el proyecto total de distribución de gas en el área señalada y que se materializará durante los años 2003 a 2022 ascienden a un total de MUS$28,494.
