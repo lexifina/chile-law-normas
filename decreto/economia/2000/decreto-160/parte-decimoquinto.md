@@ -1,0 +1,1 @@
+Artículo decimoquinto.- El concesionario deberá operar bajo el sistema de ''acceso abierto'', en los términos en que está definido en el artículo 11 del decreto supremo Nº 263, de 1995, del Ministerio de Economía, Fomento y Reconstrucción.
