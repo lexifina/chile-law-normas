@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Instituto Nacional de Capacitación Profesional - INACAP", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+2.541 de fecha 21 de octubre de 1966, en los términos de que dan testimonio las escrituras públicas de fechas 25 de agosto y 30 de octubre de 1989, otorgadas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
