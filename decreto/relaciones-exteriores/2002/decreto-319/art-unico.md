@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las Medidas de Conservación adoptadas por la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos en su XXI Reunión celebrada en Hobart, Australia, el 1 de noviembre de 2001, Nºs. 42-01 (2002) [F02/XXI] y su Anexo 42-01/A [F02/A] y 42-02 (2002) [F03/XXI] y sus Anexos 42-02/A [F03/A] y 42-02/B [F03/B].
+El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Medidas de Conservación señaladas en este artículo.
