@@ -1,0 +1,1 @@
+Anótese, tómese de razón, regístrese y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Abad Cid, Brigadier General, Ministro de Obras Públicas.- Carlos Cáceres Contreras, Ministro del Interior.
