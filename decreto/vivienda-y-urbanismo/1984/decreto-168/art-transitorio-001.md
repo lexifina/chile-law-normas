@@ -1,0 +1,1 @@
+Artículo 1°.- De acuerdo con lo dispuesto en el D.F.L. N° 2, de 1959, el presente Reglamento sustituye a la "Ordenanza de Urbanización y Construcciones Económicas", dictada por decreto N° 2.307, del Ministerio de Obras Públicas, publicado en el Diario Oficial del 11 de Febrero de 1955.
