@@ -1,0 +1,3 @@
+B.- CLASIFICACION DE LOS PROFESORES
+Artículo 3º.- Para los efectos de la constitución de los organismos de poder definidos en el presente Estatuto, se hará una clasificación provisoria de los profesores universitarios. Esta clasificación se efectuará dentro de las categorías enumeradas en los Estatutos de acuerdo con definiciones aprobadas por la Comisión Redactora de Estatutos, agregando a ella la dependencia del profesor de una determinada Facultad en el caso que corresponda.
+Para los efectos de la constitución de los organismos de poder definidos en el presente Estatuto, provisoriamente tendrán derecho a participar, en igualdad de condiciones, todos los profesores e instructores del área técnico-profesional.
