@@ -1,6 +1,6 @@
-Certifico: Que por escritura pública de 28 de abril de 1997, otorgada ante el Notario de Santiago don Kamel Saquel Zaror, la sociedad Empresas Juan Yarur S.A.C., del giro inversiones, domiciliada en Isidora Goyenechea Nº 2934 Oficina 801, comuna de Las Condes, y la sociedad Administraciones e Inversiones Petrohué S.A., del giro de su denominación, domiciliada en Alberto Pepper Nº 1792, comuna de Renca, ambas representadas por don Luis Enrique Yarur Rey, abogado, domiciliado en Isidora Goyenechea Nº 2934 oficina 801, comuna de Las Condes, constituyeron sociedad anónima denominada "BCI Seguros de Vida S.A.".
-Que por Resolución exenta Nº 126, de 22 de mayo de 1997, se autorizó su existencia y se aprobaron sus estatutos.
-Nombre : "BCI Seguros de Vida S.A.".
+Certifico: Que por escritura pública de 28 de abril de 1997, otorgada ante el Notario de Santiago don Kamel Saquel Zaror, la sociedad Empresas Juan Yarur S.A.C., del giro inversiones, domiciliada en Isidora Goyenechea Nº 2934 Oficina 801, comuna de Las Condes, y la sociedad Administraciones e Inversiones Petrohué S.A., del giro de su denominación, domiciliada en Alberto Pepper Nº 1792, comuna de Renca, ambas representadas por don Luis Enrique Yarur Rey, abogado, domiciliado en Isidora Goyenechea Nº 2934 oficina 801, comuna de Las Condes, constituyeron sociedad anónima denominada "BCI SEGUROS DE VIDA S.A.".
+Que por Resolución Exenta Nº 126, de 22 mayo 1997, se autorizó su existencia y se aprobaron sus estatutos.
+Nombre : "BCI SEGUROS DE VIDA S.A.".
 Objeto : Desarrollar el giro de las compañías de seguros
 del segundo grupo establecidas en el artículo 8º
 del Decreto con Fuerza de Ley Nº 251, de 1931,
