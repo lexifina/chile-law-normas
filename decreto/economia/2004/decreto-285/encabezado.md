@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº181 DE 2004, QUE APRUEBA EL REGLAMENTO DEL PANEL DE EXPERTOS ESTABLECIDO EN EL TITULO VI DE LA LEY GENERAL DE SERVICIOS ELECTRICOS
+Núm. 285.- Santiago, 29 de noviembre de 2004.- Vistos:
+1. Lo dispuesto en el Título VI del decreto con fuerza de ley Nº1 del Ministerio de Minería, de 1982, que establece la Ley General de Servicios Eléctricos, y sus modificaciones introducidas por la ley Nº19.940, de 13 de marzo de 2004;
+2. Lo dispuesto en el decreto supremo Nº181, del Ministerio de Economía, Fomento y Reconstrucción, de 7 de julio de 2004, que aprueba el Reglamento del Panel de Expertos establecido en el Título VI de la Ley General de Servicios Eléctricos; y 3. Lo dispuesto en los artículos 32 número 8, y 35 de la Constitución Política de la República.
+Considerando:
+1. Que el artículo 134 de la Ley General de Servicios Eléctricos dispone que un Reglamento, dictado mediante decreto supremo del Ministerio de Economía, Fomento y Reconstrucción, en adelante, indistintamente, el "Ministerio", desarrollará los procedimientos y materias que sean necesarios para ejecutar las disposiciones contenidas en el título indicado; y
+2. Que la disposición transitoria del decreto supremo Nº181 del Ministerio, de 7 de julio de 2004, que aprobó el Reglamento del Panel de Expertos establecido en el Título VI de la Ley General de Servicios Eléctricos, no desarrolla completamente el procedimiento aplicable para la elaboración, definición y aprobación del presupuesto anual para el financiamiento de los costos de funcionamiento del Panel de Expertos para el año 2005, por lo que es necesario su complemento;
+Decreto:
