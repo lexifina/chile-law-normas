@@ -1,0 +1,204 @@
+ARTICULO 24.
+La vialidad estructurante identificada en el Plano está constituida por las vías indicadas en el siguiente cuadro:
+CUADRO VIALIDAD ESTRUCTURANTE
+_______________________________________________________
+Ancho mínimo
+Nombre de E=Existente Entre líneas
+la vía Tramo P=Proyectado Oficiales Mts.
+_______________________________________________________
+Avda.
+Nueva 1 Avda. Nueva 3
+y camino a
+Angol P 25
+_______________________________________________________
+Avda.
+Centenario Avda. Nueva 3
+y Los Alerces P 15
+_______________________________________________________
+Los Alerces y
+Avda.
+Eberhard E 15
+_______________________________________________________
+La Feria O`Carrol y
+Avda.
+Eberhard E 15
+_______________________________________________________
+Lynch Avda. Nueva 3
+y Rodríguez P 15
+___________________________________________
+Rodríguez y
+Freire E 15
+_______________________________________________________
+Cruz Avda. Nueva 3
+y Freire E 15
+_______________________________________________________
+Bulnes Avda. Nueva 3
+y Freire E 15
+_______________________________________________________
+Cerro Avda. Nueva 3
+y 11 de
+Septiembre P 15
+___________________________________________
+11 de Septiembre
+y Alcázar E 15
+_______________________________________________________
+Nueva 2 Avda. Nueva
+3 y Rodríguez
+(acceso norte) P 20
+_______________________________________________________
+Avda
+Nueva 3 Avda. Nueva 1
+y Vía de servicio P 25
+_______________________________________________________
+Carrera Avda. Nueva 3
+y Los Robles E 15
+___________________________________________
+Los Robles y
+final sur-oriente
+loteo municipal E 15
+___________________________________________
+final sur-oriente
+loteo municipal
+y lagunillas P P15
+_______________________________________________________
+Lagunillas y
+Cerro E 15
+_______________________________________________________
+Cerro y
+Rodríguez
+(acceso norte) P 15
+_______________________________________________________
+Rodríguez Avda. Centenario
+y Los Canelos P 15
+_______________________________________________________
+Los Canelos
+y vía de acceso E 15
+_______________________________________________________
+Camino a
+San Andrés Vía de servicio
+y Límite urbano
+oriente E 20
+_______________________________________________________
+Bombero
+Iturra Nueva 1 y Límite
+poniente Población
+Santa Cruz P 15
+_______________________________________________________
+Límite poniente
+Población Santa
+Cruz y Centenario E 15
+_______________________________________________________
+Saavedra
+Sur Centenario y
+O`Carrol
+(acceso norte) E 15
+_______________________________________________________
+O`Carrol La Feria y
+Ruta 5 Sur E 15
+_______________________________________________________
+Camino a
+Curaco Ruta 5 sur y
+Límite urbano
+Oriente E 20
+_______________________________________________________
+Freire Extremo
+nor-poniente
+de Alcázar
+empalmado con
+Avda. Eberhard
+y Argomedo E 15
+_______________________________________________________
+Argomedo y
+extremo
+sur-oriente
+empalmado con
+Cerro P 15
+_______________________________________________________
+Camino a
+Angol Límite urbano
+Nor-poniente y
+puente Balmaceda E 20
+_______________________________________________________
+Vía servicio
+Nor-poniente
+Ruta 5 Sur Extremo nor-oriente
+(letra A en plano
+PR-5) y Cerro P 15
+_______________________________________________________
+Vía
+servicios
+suroriente
+Ruta 5 Sur Extremo nor-oriente
+(letra A en plano
+PR-5) y camino
+Cementerio P 15
+_______________________________________________________
+E= Existente
+P=Proyectado Observaciones
+____________________________________________
+P Requiere construcción
+puente a desnivel
+con FF.CC.
+____________________________________________
+P Apertura
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+P Apertura
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+P Apertura
+____________________________________________
+E
+____________________________________________
+P
+____________________________________________
+P
+____________________________________________
+E Requiere apertura
+hacia Avda. Nueva 3
+____________________________________________
+P Ensanche hacia el
+nor-oriente
+____________________________________________
+P Apertura
+____________________________________________
+E
+____________________________________________
+P Apertura
+____________________________________________
+E Requiere empalme de
+ejes en encuentro
+con los Robles
+____________________________________________
+E
+____________________________________________
+P Apertura
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+E
+____________________________________________
+P Requiere obras de
+contención
+____________________________________________
+E Requiere reposición
+del puente
+____________________________________________
+P Apertura
+____________________________________________
+P Apertura
+____________________________________________
