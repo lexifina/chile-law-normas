@@ -1,0 +1,1 @@
+Por resolución exenta No. 737 de 05 de Agosto de 1987 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región, se autoriza a don Patricio Alberto Baeza Villalobos, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.-
