@@ -1,0 +1,5 @@
+1°- Declárase obligatoria la pasteurización de la leche y sus productos derivados destinados al consumo humano, en las comunas y/o subdelegaciones de San Felipe, Los Andes, Calle Larga, Curimón, San Rafael y Almendral, de las provincias de San Felipe y Los Andes, V Región.
+2°- La producción de leche destinada a las plantas de pasteurización de las localidades mencionadas deberá regirse por las normas pertinentes contenidas en el Reglamento Sanitario de Alimentos, cuando el lugar de producción no se encuentre ubicado en los territorios de las comunas y/o subdelegaciones referidas.
+3°- La leche pasteurizada y productos lácteos que se expenda en los territorios señalados en el artículo 1° precedente, deberá cumplir con todas las disposiciones que establece el Reglamento Sanitario de Alimentos.
+4°- Las infracciones al presente decreto y al Reglamento Sanitario de Alimentos serán sancionadas en conformidad al Código Sanitario.
+5°- Déjese sin efecto el decreto N° 3, de fecha 2 de Enero de 1976, de este Ministerio, sin tramitar.
