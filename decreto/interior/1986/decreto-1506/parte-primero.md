@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 48° y 50° del Estatuto de la Junta de Vecinos "Panamá" Unidad Vecinal No. 14, Comuna de Santa Cruz, aprobado por Decreto Supremo de Interior 923 de 16 de Julio de 1973, Diario Oficial 28.664, de 1973, Expediente 9.483, VI Región.
