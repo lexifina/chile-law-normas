@@ -1,0 +1,2 @@
+1.- Pónese término a la suplencia en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, ejercida por el señor Oscar Guarda Elgart.
+2.- Desiguales a contar de la fecha del presente Decreto, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, al señor Angel Maulén Ríos, RUT. No. 6.617.400-K, quien deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
