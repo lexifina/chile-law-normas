@@ -1,0 +1,1 @@
+Artículo 10º: Las subvenciones aprobadas se otorgarán luego de cumplir con los trámites indicados en los títulos anteriores, la dictación del correspondiente decreto alcaldicio que así lo disponga y sólo una vez que se encuentre firmado el convenio a que se refiere el Título IV de la presente ordenanza.
