@@ -1,0 +1,3 @@
+Artículo transitorio.- La modificación al D.S.
+Nº 235 (V. y U.), de 1985, contenida en el presente decreto, regirá a partir de la fecha de su publicación en el Diario Oficial, pudiendo aplicarse, a partir de esa fecha, incluso a beneficiarios de llamados, selecciones o convenios efectuados o celebrados con anterioridad a esa fecha, por ser más favorable para ellos, pero en este caso se aplicará sólo a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
