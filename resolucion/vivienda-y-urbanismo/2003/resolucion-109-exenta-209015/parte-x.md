@@ -10,5 +10,5 @@ NOTA PARA LOS POSTULANTES DE LOS PROGRAMAS SUBSIDIO NUEVA BASICA:
 * La acreditación de encuesta CAS II es optativa.
 Si no se acredita, los postulantes no obtendrán puntaje por este concepto.
 * Las personas que resulten seleccionadas deberán tramitar en la Banca Privada los créditos hipotecarios correspondientes, para completar el valor de las viviendas que adquieran, por cuanto el Serviu no otorgará créditos.
-NOTA PARA LOS POSTULANTES DE LOS PROGRAMAS SUBSIDIO NUEVA BASICA Y PROGRESIVO 2ª ETAPA:
+NOTA PARA LOS POSTULANTES DE LOS PROGRAMAS SUBSIDIO NUEVA BASICA:
 * Podrán postular las personas que acrediten una permanencia o antigüedad de la cuenta de ahorro de al menos 12 meses.
