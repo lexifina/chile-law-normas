@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional, publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las reparticiones municipales.- Patricio E. Muñoz Vargas, Alcalde de Cochamó.- Pedro A. Rute Rute, Secretario Municipal.
