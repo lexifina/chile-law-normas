@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, Dirección de Administración y Finanzas, Unidad de Control, Asesoría Jurídica y archívese.- Sergio Peralta Morales, Alcalde.- Claudio Rentería Larrondo, Secretario Municipal.
