@@ -1,0 +1,1 @@
+Artículo 62°.- El consultor deberá permitir el libre acceso a las oficinas al inspector fiscal, o las personas a quienes éste autorice por escrito para la inspección de los trabajos de ejecución. Esta inspección podrá abarcar todos los aspectos que el inspector estime convenientes para evaluar el avance de los trabajos o la calidad de su ejecución.

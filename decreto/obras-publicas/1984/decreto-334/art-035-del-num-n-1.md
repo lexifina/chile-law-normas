@@ -1,0 +1,3 @@
+Artículo 35°.- En todos los concursos de consultoría se presentarán dos sobres cerrados, caratulados "Propuesta Técnica" y "Propuesta Económica". El primero de ellos contendrá los antecedentes de tipo técnico que se soliciten en las bases del concurso. El segundo incluirá la propuesta económica propiamente tal, también presentada, conforme a las bases respectivas.
+En ambos sobres se indicará el nombre y firma del consultor.
+Las propuestas y antecedentes solicitados deberán presentarse en idioma castellano, y los valores en moneda nacional, salvo estipulación especial de las bases del concurso.

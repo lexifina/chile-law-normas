@@ -1,0 +1,1 @@
+Artículo 23°.- Las solicitudes de cambio de categoría de los consultores previamente inscritos seguirán el mismo trámite que el señalado en el artículo 22°, exigiéndose venir acompañadas sólo de los antecedentes que justifiquen el cambio de categoría.
