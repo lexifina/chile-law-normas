@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica División de Toma de Razón y Registro Cursa con alcance DFL. N° 7/18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción N° 12.971.- Santiago, 30 de Abril de 1990.
+Mediante el decreto con fuerza de ley del epígrafe, documento que ha sido dictado por el Presidente de la República en virtud de la facultad que le otorga el artículo 1° transitorio de la Ley N° 18.834, se adecuan la planta y escalafones del Servicio Nacional de Turismo a las plantas establecidas en el artículo 5° permanente de la ley citada.
+Esta Contraloría General ha tomado razón de dicho cuerpo legal, pero cumple con hacer presente que el texto en estudio debe entenderse complementado con el cargo de Director Nacional de Turismo y con las normas sobre transformaciones de cargos que contempla el artículo 14 de la Ley N° 18.827.
+Cabe manifestar, además, que al efectuarse la adecuación de los cargos de Subdirectores, Fiscal, Jefes de Departamento y Jefes de Sección se ha omitido indicar la denominación de la planta a que pertenecen esas plazas y que es la de Directivos.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Economía, Fomento y Reconstrucción Presente
