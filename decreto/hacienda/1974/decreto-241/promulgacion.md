@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidenta de la Junta de Gobierno. - Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda. - Ismael Huerta Díaz, Vicealmirante, Ministro de Relaciones Exteriores.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud. - Victoria Arellano S., Subsecretario de Hacienda.
