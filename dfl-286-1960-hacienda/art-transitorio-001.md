@@ -1,0 +1,2 @@
+Artículo transitorio. Mientras se dicta el nueva Reglamento Orgánico del Servicio Médico Nacional de Empleados, se mantendrá vigen te el decreto supremo N° 1,155, de 17 de Noviembre de 1954, del Mi nisterio de Salud Pública (447), en todo lo que fuere compatible con las disposiciones del presente decreto con fuerza de ley.
+El Servicio Médico Nacional de Empleados deberá someter a consideración del Presidente de la República un proyecto de reglamento Orgánico, en el plazo de seis meses contados desde la vigencia de este decreto con fuerza de ley.
