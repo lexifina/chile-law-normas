@@ -1,0 +1,4 @@
+Por Resolución Nº 2.173, de 27 de diciembre de 1996, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA OCEANICA 1 S.A., para ampliar actividades pesqueras extractivas, autorizadas por la Resolución Nº 1927, de 1995, de esta Subsecretaría, en la forma y bajo las condiciones que a continuación se expresan.
+La nave ya individualizada podrá operar en el litoral de la V a VII y X Regiones, donde podrá extraer con cerco, el siguiente recurso hidrobiológico: Merluza de cola.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
+Deniégase la autorización solicitada por la peticionaria respecto de las áreas de pesca y recursos hidrobiológicos no mencionados en la presente Resolución.
