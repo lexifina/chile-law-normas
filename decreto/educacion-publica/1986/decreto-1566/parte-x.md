@@ -1,0 +1,1 @@
+Designase por un período de dos años, a contar de esta fecha, como representante de Carabineros de Chile ante el H. Consejo del Calificación Cinematográfica, al Teniente Coronel de Carabineros señor Julio Escobar Quezada.
