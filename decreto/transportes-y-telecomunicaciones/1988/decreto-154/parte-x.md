@@ -1,0 +1,3 @@
+1.- Autorízase a don Domingo Montecinos Osses, para transferir en favor de don Sergio Jiménez Rojas, la concesión de Radiodifusión Sonora en Frecuencia Modulada, para la ciudad de Temuco, que disfruta en virtud al Decreto Supremo N° 6, de 24 de Enero de 1983, del Ministerio de Transportes y Telecomunicaciones.
+2.- El nuevo concesionario gozará de los mismos derechos y estará afecto a las mismas obligaciones que el concesionario primitivo.
+3.- Es obligación del nuevo concesionario el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que le sean aplicables, atendida la calidad que adquiere en virtud de la concesión que se le transfiere.
