@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Primera Iglesia Presbiteriana de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de agosto de 2000, y 4 de julio de 2001, ambas otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
