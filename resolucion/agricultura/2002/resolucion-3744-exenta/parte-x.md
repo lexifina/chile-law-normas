@@ -1,0 +1,1 @@
+1. Modificar la resolución Nº 3.436 de 2002, que suspende en forma transitoria el ingreso al territorio nacional de carnes bovinas procedentes del Estado de Mato Grosso do Sul, República Federativa de Brasil, reduciendo la interdicción a una franja fronteriza, que incluye los Municipios de Japora, Sete Quedas, Paranhos y Coronel Sapucaia.
