@@ -1,0 +1,1 @@
+Artículo 7º El Jefe del Servicio de Bienestar deberá comunicar a los afiliados las normas e instrucciones que se impartan y todas las demás materias de interés general que señale el Consejo Administrativo del Servicio de Bienestar.
