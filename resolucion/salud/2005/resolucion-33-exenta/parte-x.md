@@ -1,0 +1,6 @@
+1. Deléguese en la encargada de la Oficina Provincial Malleco, D. Loreto Uribe Boisier, para la provincia de Malleco, la facultad de suscribir bajo la fórmula "Por orden del Secretario Ministerial de Salud de la IX Región" los documentos relativos a las materias señaladas en el Nº 3 de los considerandos.
+2. La responsabilidad por las decisiones administrativas que se adopten o por las actuaciones que se ejecuten recaerá en el delegado, sin perjuicio de la responsabilidad del delegante por negligencia en el cumplimiento de sus obligaciones de dirección o fiscalización.
+3.- Exceptúanse de esta delegación de firma, todas aquellas materias, resoluciones, documentos y actos administrativos, que por su naturaleza y el monto inciden en materias sometidas a toma de razón por la Contraloría General de la República.
+4.- Señálese que la autoridad delegante conserva la responsabilidad en las actuaciones sometidas a la delegación de firma conforme al artículo 41 inciso final de la ley Nº 18.575 en su texto refundido, coordinado y sistematizado aprobado por el DFL 1/19.653 de 2002.
+5.- Notifíquese la presente resolución a la encargada de la Oficina Provincial Malleco, remitiéndole copia íntegra de la misma.
+6.- Publíquese esta resolución en el Diario Oficial, en cumplimiento de lo dispuesto en el artículo 48 de la ley 19.880.
