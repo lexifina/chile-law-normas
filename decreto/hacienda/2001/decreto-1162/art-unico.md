@@ -1,0 +1,1 @@
+Artículo único.- Suprímese en el inciso final del artículo 3º del decreto supremo Nº 255, de Hacienda, publicado en el Diario Oficial de 7 de abril de 1979, en su texto sustituido por el decreto supremo Nº 668, de Hacienda, de 1981, la expresión "y con su firma".
