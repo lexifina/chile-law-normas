@@ -1,0 +1,7 @@
+MODIFICA RESOLUCION Nº316, de 2004
+Núm. 2.529 exenta.- Valparaíso, 7 de septiembre de 2004.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante Memorándum Nº 641, de fecha 7 de septiembre de 2004; lo dispuesto en el D.F.L. Nº 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 316, Nº 414 y Nº 910, todas de 2004, todas de esta Subsecretaría.
+Considerando:
+Que la resolución Nº 316 de 2004, de esta Subsecretaría, que estableció la distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta y Sardina común de la VIII Región, dispuso en su numeral 5º letra e) regla I que los remanentes no capturados por las organizaciones que allí se indican serían distribuidos por resolución de la Subsecretaría, previo informe del Servicio Nacional de Pesca.
+Que con fecha 12 de agosto de 2004, el Servicio Nacional de Pesca remitió la información de capturas de los recursos Anchoveta y Sardina común en la VIII Región para los períodos febrero - abril y mayo - agosto del 2004 correspondientes a las organizaciones sometidas al Régimen Artesanal de Extracción.
+Que conforme lo anterior, corresponde redistribuir los remanentes no capturados de Anchoveta y Sardina común, entre las organizaciones de pescadores artesanales de la VIII Región sometidas al Régimen Artesanal de Extracción en las respectivas especies.
+Resuelvo:
