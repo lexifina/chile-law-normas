@@ -1,0 +1,1 @@
+Renuévase, a contar desde la extinción de su mandato, por un período de tres (3) años, el nombramiento de don Juan Antonio Colonia Correa, designado por decreto supremo de Justicia N° 915 , de 29 de Julio de 1977, para integrar el Consejo de Estado en representación de la juventud.
