@@ -1,0 +1,3 @@
+1.- Desígnase en el cargo de Director Nacional del Servicio Nacional de Geología y Minería, a contar desde el 11 de Marzo de 1990. al Ingeniero Civil de Minas, don Hernán Danús Vásquez, Cédula de Identidad No. 2.550.722-3.-
+2.- El Director Nacional tendrá derecho a percibir el sueldo y las asignaciones que le correspondan. de acuerdo a lo establecido en la Resolución Conjunta No. 2 de 1981 de los. Ministerios de Minería, de Economía, Fomento y Reconstrucción y de Hacienda y sus modificaciones posteriores. Para el desempeño de su cargo deberá rendir la fianza correspondiente.
+3.- El señor Danús Vásquez, asumirá el cargo en la fecha indicada, sin esperar la total tramitación del presente Decreto.
