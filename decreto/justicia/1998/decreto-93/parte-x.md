@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Científica de Laboratorio Clínico y Banco de Sangre de Tecnólogos Médicos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 31 de enero, 4 de septiembre y 26 de diciembre de 1997, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
