@@ -1,0 +1,1 @@
+Téngase por designado, a contar desde el 29 de Octubre de 1985 y por un nuevo período de tres años, a D. Manuel José Errázuriz Rozas, como Presidente de la Sociedad Constructora de Establecimientos Educacionales S.A.
