@@ -1,0 +1,2 @@
+Artículo único.- Las plantillas facsímiles tendrán, para facilitar su uso legal, bordes salientes.
+En las elecciones pluripersonales, cada lista que figure en la cédula electoral estará enmarcada en la plantilla, en su lado exterior, por líneas en relieve que sigan los respectivos dobleces materiales de la cédula. Dentro de estos espacios, figurará, también en relieve, la letra de la lista correspondiente en alfabeto corriente y en Braille.
