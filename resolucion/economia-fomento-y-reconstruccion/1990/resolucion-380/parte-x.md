@@ -1,0 +1,3 @@
+Por resolución No. 380 de 28 de Febrero de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Frigo Oceanía S.A., RUT No.
+95.751.000-0, domiciliado en la ciudad de Iquique, para ampliar las actividades pesqueras, que tiene autorizadas por Resolución No. 618, de 1984, de esta Subsecretaría de Pesca, en orden a incorporar en la línea de congelado, además de las especies señaladas en la citada Resolución, el recurso hidrobiológico: Chocha.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
