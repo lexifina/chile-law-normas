@@ -1,0 +1,2 @@
+1.- Derógase la Resolución 1.377, de 1980, de la Contraloría General, cuya entrada en vigencia se encontraba suspendida.
+2.- Se entenderán plenamente válidos para los efectos de la Contabilidad General de la Nación, los sistemas contables de los servicios e instituciones del Sector Público que hayan sido diseñados teniendo como referencia la normativa contenida en la resolución a que se refiere el número anterior.
