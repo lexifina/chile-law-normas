@@ -1,0 +1,1 @@
+Elimínese la letra c) del numeral 1º de la Resolución Nº 2, de 1997, de esta Subsecretaría, que autorizó transitoriamente la actividad pesquera industrial en el área de reserva artesanal que indica de las VI y VII Regiones, en virtud de los informes técnicos y normas legales citadas en Visto.
