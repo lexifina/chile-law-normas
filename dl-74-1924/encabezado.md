@@ -1,0 +1,2 @@
+Núm. 74.- Santiago, 31 de octubre de 1924.-Teniendo presente que por decreto-lei número 43, de fecha 14 del actual, se creó el Ministerio de Vias y Obras Públicas, del cual pasarán a depender los servicios de agua potable,
+Que los fondos necesarios para atender las necesidades de este servicio, se consignan en las partidas 12 y 13 de la Lei de Presupuestos del Interior, La Junta de Gobierno ha acordado y dicta el siguiente DECRETO-LEI:
