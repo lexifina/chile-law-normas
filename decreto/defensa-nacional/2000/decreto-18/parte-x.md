@@ -1,0 +1,4 @@
+1º) Acéptase, a contar del 13 de marzo del año 2000, la renuncia voluntaria al cargo de Director General grado 3 E.U.S., de la Dirección General de Deportes y Recreación, presentada por el Sr. Riutort Barrenechea, Julio César Alfredo (R.U.N. Nº 6.061.203-K).
+2º) Nómbrase, a contar del 13 de marzo del año 2000, Director General grado 3º E.U.S., de la Dirección General de Deportes y Recreación, al Sr. Dollenz Briceño, José Emilio (R.U.N. Nº 5.436.710-4), renunciando voluntariamente al cargo de jefe de Departamento grado 5 E.U.S., de la Planta de Directivos de Exclusiva Confianza.
+3º) Por razones impostergables de buen servicio, el Sr. Dollenz Briceño asumirá de inmediato sus funciones de Director General de Digeder.
+4º) El gasto que demande el presente decreto se imputará al subtítulo 21, ítem 01, asignación 001 (Personal de Planta) del Presupuesto vigente de la Dirección General de Deportes y Recreación.
