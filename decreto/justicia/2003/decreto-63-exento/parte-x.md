@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Chamspa Ling, de la Escuela Drikung Kagyu de Chile", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 4 de junio de 2001 y 12 de julio de 2002, otorgadas en las Notarías Públicas de Temuco de don Humberto Toro Martínez-Conde y de Santiago de don Gonzalo Hurtado Morales.
