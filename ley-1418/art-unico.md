@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de $ 70,176 en el pago de los trabajos de reconstruccion del cuartel del Batallon de Infantería "Pudeto", en Chillan, i ejecucion de las obras complementarias del mismo edificio.
