@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- René Salamé Martin, Ministro de Educación Pública.- Carlos Cáceres Contreras, Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud.- Georgina Bustamante Ortiz, Subsecretaria Educación Pública subrogante.
