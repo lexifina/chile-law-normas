@@ -1,0 +1,5 @@
+CANCELA DEL SERVICIO PUBLICO DE LOCOMOCIÓN COLECTIVA AL VEHÍCULO QUE INDICA Y AUTORIZA INCORPORACIÓN DEL MISMO AL SERVICIO PRIVADO DE DE TRANSPORTE DE PERSONAS
+(Resolución)
+Santiago, 28 de Diciembre de 1976.- Hoy se resolvió lo que sigue:
+Núm. 1.573.- Vistos: las leyes números 16.426, 16.894 y 17.203; el decreto ley N° 557, de 1974,
+Resuelvo:
