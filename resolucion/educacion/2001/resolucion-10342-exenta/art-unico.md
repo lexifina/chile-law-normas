@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a los intelectuales mexicanos señora Trinidad Martínez Tarragó y señor Carlos Monsiváis Aceves.
