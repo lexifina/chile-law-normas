@@ -1,0 +1,1 @@
+1. Nómbrase Ministro de Relaciones Exteriores Subrogante, a don Francisco Huenchumilla Jaramillo, Ministro Secretario General de la Presidencia, por el término de 03 días, a contar del 01 al 03 de julio del año 2003.
