@@ -1,0 +1,1 @@
+Artículo tercero: La declaración de Secretos o reservados de los actos y documentos efectuada precedentemente, producirá los efectos señalados en el artículo 10 del DS 26 de 28 de enero de 2001, del Ministerio Secretaría General de la Presidencia, desde la fecha de publicación en el Diario Oficial.
