@@ -1,0 +1,1 @@
+Artículo transitorio.- Facúltase a la Corporación de Mejoramiento Urbano, hasta por el plazo de seis meses, para administrar y explotar el parque, sus servicios y dependencias en la forma y condiciones establecidas en el artículo 3º.
