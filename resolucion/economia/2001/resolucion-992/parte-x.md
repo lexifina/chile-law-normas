@@ -1,3 +1,0 @@
-Por resolución Nº 992, de 28 de mayo de 2001, de esta Subsecretaría, modifícase la resolución Nº 145 de 2001, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en las unidades de pesquería de Sardina española Sardinops sagax y Anchoveta Engraulis ringens, declaradas en estado de plena explotación y sometidas a dicho régimen de administración, en el litoral de la I y II Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2000, en el sentido de incluir en el numeral 1º lo siguiente:
-Armador Nave
-MOYA GARCIA, GERMAN Lobera 84
