@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a la suma de cuatro mil pesos ($ 4,000), la pension que actualmente perciben la viuda e hijos del ex - juez letrado de Osorno, don Abelardo Contreras, de la cual gozarán con arreglo a la lei de montepío militar.
