@@ -1,0 +1,3 @@
+CONCEDE BONIFICACIONES COMPENSATORIAS A LOS TRABAJADORES DEL SECTOR PUBLICO Y ESTABLECE NORMAS DE CARACTER FINANCIERO
+La Junta de Gobierno de la República de Chile ha dado su aproación al siguiente
+Proyecto de ley:
