@@ -1,0 +1,1 @@
+Artículo quinto: El Ministro de Educación, el Subsecretario de Educación y el Presidente de la Asociación Nacional de Funcionarios del Ministerio de Educación, o quienes los representen, designarán por mayoría de votos al funcionario que será premiado con este reconocimiento.
