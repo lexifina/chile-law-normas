@@ -1,0 +1,12 @@
+Por resolución exenta Nº 723, de 18 de marzo de 2005, de esta Subsecretaría, autorízase a PESQUERA ITATA S.A., para sustituir la nave "Atacama IV", autorizada mediante resoluciones citadas en Visto, por una nave en construcción, cuyas características náuticas serán las siguientes:
+Eslora de arqueo 32,74 m.
+T.R.G. (Internacional) 293,96
+Manga 8,60 m.
+Bodega 366,09 m3
+Potencia motor principal 1.410,00 Hp.
+Potencia motor auxiliar 251,00 Hp.
+Arte de pesca Cerco y Arrastre de media
+Agua
+Fíjase como zona de operación de la nave reemplazante individualizada precedentemente las áreas marítimas que a continuación se indican, donde podrá capturar los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre la III y IV Regiones, por fuera del área de reserva artesanal, con cerco: Jurel, Anchoveta o Anchoa y Sardina española; b) En el área marítima comprendida entre la VI a IX Regiones, por fuera del área de reserva artesanal, con cerco: Jurel;
+c) En el área marítima correspondiente a la X Región, por fuera del área de reserva artesanal, con cerco: Jurel; d) En el área marítima comprendida entre la VI a X Regiones, por fuera del área de reserva artesanal, con cerco: Anchoveta o Anchoa, Sardina común, Merluza de cola; e) En el área marítima correspondiente a la III Región, por fuera del área de reserva artesanal, con arrastre de media agua: Jurel, Anchoveta o Anchoa y Sardina española; f) En el área marítima correspondiente a la IV Región, por fuera de la línea imaginaria trazada a una distancia de 60 millas náuticas medidas desde las líneas de base normales, con arrastre de media agua: Jurel, Anchoveta o Anchoa y Sardina española; g) En el área marítima comprendida entre la VI a IX Regiones, por fuera de la línea imaginaria trazada a una distancia de 60 millas náuticas medidas desde las líneas de base normales, con arrastre de media agua: Jurel; h) En el área marítima de la X Región, por fuera de la línea imaginaria trazada a una distancia de 60 millas náuticas medidas desde las líneas de base normales o rectas, según corresponda, con arrastre de media agua: Jurel, Sardina común y Merluza de cola; i) En el área marítima comprendida entre la VI a X Regiones, por fuera de la línea imaginaria trazada a una distancia de 60 millas náuticas medidas desde las líneas de base normales o rectas, según corresponda, con arrastre de media agua: Anchoveta o Anchoa.
+Déjase sin efecto las resoluciones Nº 1.709 de 2001, Nº 445 y Nº 446, ambas de 2003, todas de esta Subsecretaría, en virtud de lo dispuesto en la presente resolución.
