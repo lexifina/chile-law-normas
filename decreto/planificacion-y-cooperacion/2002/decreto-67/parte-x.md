@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 21 de enero del 2002, la renuncia voluntaria presentada por don Claudio Enrique Velásquez Oyarzo (RUT. Nº 8.619.108-3), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Aysén del General Carlos Ibáñez Del Campo (Coyhaique).
+2º.- Déjase constancia que el señor Velásquez Oyarzo, reasumirá su cargo grado 7º de la E.U.S., Planta de Profesionales de este Ministerio, a contar del 21 de enero del 2002.
+3º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
