@@ -1,0 +1,1 @@
+Artículo 11º: A efectos de evitar diferencias en las condiciones que se otorgan a los clientes del Servicio de Franqueo Convenido, la Empresa de Correos de Chile sólo podrá celebrar contratos de Franqueo Convenido en los términos señalados en este Reglamento y siguiendo el modelo de contrato aprobado.

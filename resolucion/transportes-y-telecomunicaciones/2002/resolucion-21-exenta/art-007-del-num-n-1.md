@@ -1,0 +1,1 @@
+Artículo 7º: La Empresa de Correos de Chile podrá hacer efectiva la garantía después de 30 días corridos contados desde la fecha en que debió efectuarse el pago de los valores tarifarios adeudados, sin perjuicio del ejercicio de las acciones legales que procedan.
