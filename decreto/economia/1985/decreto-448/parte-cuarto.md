@@ -1,0 +1,2 @@
+Artículo cuarto: La Ley 18.400 y el presente decreto supremo, servirán de título suficiente para la tradición del dominio de los inmuebles y de los otros bienes señalados en el artículo primero, afectos al sistema de inscripción de Registros Públicos.
+Los conservadores o las instituciones tenedoras de los Registros proceder n a inscribir los bienes que se transfieren a nombre de la Corporación de Fomento de la Producción, con la primera exhibición de este decreto.
