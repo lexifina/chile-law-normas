@@ -1,0 +1,1 @@
+Artículo 2º: La información que se genere de los registros establecidos en la presente ordenanza, correspondiente al año 2003 y al primer trimestre 2004, deberá ser remitida a la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior, dentro del mes de abril del año 2004.
