@@ -1,0 +1,3 @@
+Por Decreto Exento N° 596 de fecha 5 de diciembre de 1994, se declaró aprobada al Instituto Profesional La Araucana, inscrito en el Registro de Institutos Profesionales bajo el Folio N° 32 de 1988, la siguiente carrera y título profesional, para impartirse en su sede de Santiago, de conformidad al acuerdo adoptado por el Consejo Superior de Educación:
+Carrera: Ingeniería de Ejecución en Marketing, conducente al título profesional de Ingeniero de Ejecución en Marketing.
+La aprobación de la carrera y título profesional señalado, rige a contar de la total tramitación del presente decreto y corresponderá al Consejo Superior de Educación la verificación progresiva de su desarrollo.
