@@ -1,0 +1,1 @@
+Prorróguese por el año 1990 la vigencia de la Ordenanza Local sobre Derechos Municipales por Permisos, Concesiones y Servicios, aprobada por decreto exento municipal No. 5 de 1986 y modificada por decreto exento municipal No. 6 de 1988, publícada en el Diario Oficial No. 33.319 de fecha 10 de Marzo de 1989.
