@@ -1,0 +1,1 @@
+Por resolución Nº 2.133, de 10 de octubre de 2001, de esta Subsecretaría, autorízase a PESQUERA RADES LTDA., para ampliar las actividades pesqueras extractivas con la nave "Tahiti", matrícula 1709, en el área marítima comprendida entre la I y III Regiones, por fuera del área de reserva artesanal, con espinel, sobre el recurso Reineta brama australis.
