@@ -1,0 +1,2 @@
+Artículo 41°.- La entrega de antecedentes clínicos falsos o la simulación de enfermedad por parte del trabajador, debidamente comprobada, será causal de rechazo o invalidación de la licencia, y obligará a éste a la devolución de la remuneración o subsidio percibido durante el tiempo de reposo.
+El Servicio de Salud dará cuenta de estos hechos al empleador y si procediere, efectuará la denuncia a la Justicia Ordinaria.

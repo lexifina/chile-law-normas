@@ -1,0 +1,1 @@
+Artículo 19°.- Una vez recepcionado el formulario de licencia, procederá a examinar si se consignan los antecedentes requeridos para su resolución. En caso de faltar alguno, procederá a devolverlo de inmediato al empleador, para que se complete dentro del plazo de veinticuatro horas.

@@ -1,0 +1,3 @@
+Artículo 9°.- Los Servicios de Salud entregarán formularios de licencias a profesionales facultados para expedir certificación de esta índole, que lo requieran para su utilización en el ejercicio libre de su profesión, previo pago de su costo.
+Los Servicios de Salud llevarán un registro de los formularios de licencias entregados a cada profesional. Para el otorgamiento de nuevos formularios, el profesional deberá hacer entrega previa del talonario correspondiente a los ya utilizados.
+En caso de extravío de formularios de licencia, el profesional deberá dar cuenta a la brevedad de este hecho, por escrito, al Servicio de Salud donde lo obtuvo.
