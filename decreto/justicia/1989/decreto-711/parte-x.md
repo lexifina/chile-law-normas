@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Municipalidad de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio el instrumento protocolizado bajo el No. 153, con fecha 22 de julio de 1988 y la escritura pública otorgada el 12 de junio de 1989, ante los Notarios Públicos de Osorno, doña Patricia Arndt Herrera, suplente de don Oscar Aníbal Henríquez Marino y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
