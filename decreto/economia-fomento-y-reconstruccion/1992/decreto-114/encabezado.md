@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A SERVICIO NACIONAL DE TURISMO
+Núm. 144 exento.- Santiago, 18 de Diciembre de 1992.- Visto: Artículos N°s 1° y 3° del DL. N° 799 de 1974, modificado por el DFL. N° 12-2.345 de 1979 Decreto N° 1.407 de 1991, modificado por el Decreto N° 45 de 1992, todos del Interior; Circular N° 9.277 de 1975, Resolución N° 55 de 1992 de la Contraloría General de la República; Ord. N° 618/2 de 1992 de Sernatur, y antecedentes que se acompañan.
+Considerando:
+Que, el Servicio Nacional de Turismo debe cumplir acciones de coordinación con organismos Públicos y cuidar las mejores condiciones para el turismo, tanto nacional como a extranjeros, durante la época de verano; que, para llevar estas tareas requiere en forma especial agilizar se presencia el las áreas de alta densidad turística, los días Sábados, Domingos y Festivos; Que éstas labores deben cumplirse fundamentalmente desde el 15 de marzo del año siguiente, por lo que, se hace necesario autorizar la circulación de sus vehículos entre ambas fechas en forma permanente, con el correspondiente disco fiscal.-
+Decreto:
