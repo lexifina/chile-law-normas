@@ -1,0 +1,1 @@
+Artículo 28º: Los gastos que se hagan con cargo a la subvención deberán efectuarse a partir de la fecha de aprobación de los fondos, correspondiente al año calendario aprobado, no se aceptarán gastos efectuados con anterioridad a la fecha de aprobación, ni después del 31 de diciembre.
