@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIONES Nos 248/2001 Y 282/2000 EXENTAS, QUE FIJAN FECHAS DE CUMPLIMIENTO DE ARTICULO 45 DEL DECRETO Nº 212/92, PARA LAS COMUNAS DE VALLENAR Y COPIAPO, RESPECTIVAMENTE
+Núm. 185 exenta.- Copiapó, 18 de julio de 2002.- Visto: El artículo 45º del decreto supremo Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y las resoluciones exentas Nos. 248/2001 y 282/2000, esta última modificada por la resolución exenta Nº 310/2001, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama,
+R e s u e l v o:
