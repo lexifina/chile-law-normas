@@ -1,0 +1,1 @@
+Cuarto.- Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Tomé, toda variación o modificación que se produzca en alguno de los datos contenidos en el Registro.

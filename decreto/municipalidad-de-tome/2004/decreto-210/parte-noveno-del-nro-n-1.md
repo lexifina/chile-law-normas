@@ -1,0 +1,2 @@
+Noveno.- La Dirección de Administración y Finanzas podrá solicitar en cualquier momento a las instituciones u organizaciones inscritas en el Registro, alguna información relacionada con éste, siendo obligación de la institución entregarla en un plazo no superior a diez días hábiles.
+La negativa de una organización o institución de entregar la información requerida la inhabilitará para recibir fondos de la Municipalidad de Tomé.
