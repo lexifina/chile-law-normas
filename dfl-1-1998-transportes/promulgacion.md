@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.- Raúl Troncoso Castillo, Ministro de Defensa Nacional.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Patricia Muñoz Villela, Jefe Depto. Administrativo.
