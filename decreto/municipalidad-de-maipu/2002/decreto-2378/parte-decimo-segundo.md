@@ -1,0 +1,2 @@
+Artículo décimo segundo.- La fiscalización del cumplimiento de las disposiciones de esta ordenanza estará a cargo de la Dirección de Obras Municipales y/o de la Dirección de Tránsito y Transporte, quienes coordinarán su acción con las unidades que corresponda.
+Los infractores a la presente ordenanza serán denunciados a comparecer ante cualesquiera de los Juzgados de Policía Local de Maipú, quienes podrán aplicar multas de hasta 5 UTM en conformidad a la ley.
