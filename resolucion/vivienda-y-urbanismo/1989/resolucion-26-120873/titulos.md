@@ -1,9 +1,6 @@
 Artículo 2°.- El texto de la Ordenanza Local de Edificaciones del Plan Regulador Comunal de Santiago, que por la presente resolución se aprueba, es el siguiente:
-CAPITULO I
-Disposiciones generales
 CAPITULO I Disposiciones generales
-CAPITULO II
-Descripción del límite área territorial
+CAPITULO II Descripción del límite área territorial
 CAPITULO III
 Definiciones y normas generales sobre usos, subdivisión y ocupación del suelo y sobre edificación
 PARRAFO 1°
