@@ -1,0 +1,2 @@
+SESIONES PREPARATORIAS DEL CONGRESO.
+Valparaiso, Noviembre 1.° de 1824.
