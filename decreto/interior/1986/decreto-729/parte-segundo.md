@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos lo y 3° de los estatutos de las juntas de vecinos "Villa El Porvenir", Unidad Vecinal a-22 (ex-a-36), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 1540, de 17 de noviembre de 1982, Diario Oficial 31.467, de 1983, expediente 4678/82, Región Metropolitana.
