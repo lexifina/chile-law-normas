@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Suspéndense los efectos de la lei de 12 de Setiembre de 1887 para que la Municipalidad de Melipilla pueda comprar una vertiente que existe en el fundo del Cármen con el objeto de proveer de agua potable a la ciudad.
