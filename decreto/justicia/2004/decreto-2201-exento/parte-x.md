@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Universidad de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de octubre de 2001, 27 de octubre de 2003 y 7 de mayo de 2004, otorgadas ante el Notario Público de Concepción, don Juan Espinosa Bancalari.
