@@ -1,0 +1,2 @@
+1.- Desígnase al abogado del Servicio de Tesorerías don Carlos Eduardo Gianini Molina, RUT 8.262.421-K, Profesional grado 8º EU, a contrata, para que se desempeñe como Jefe de la Unidad de Cheques Protestados de la Tesorería Regional Santiago Oriente, con jurisdicción en las comunas de Las Condes, Providencia, Lo Barnechea, Vitacura, Ñuñoa, Macul, La Florida, Peñalolén y La Reina.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional Santiago Oriente.
