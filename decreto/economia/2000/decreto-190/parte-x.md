@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 18 de abril de 2000 presentada por D. Jorge Guevara Castro (RUT N°8.895.753-9), al cargo de Secretario Regional Ministerial de Economía en la VI Región, grado 5° E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Guevara Castro no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
