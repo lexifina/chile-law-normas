@@ -1,0 +1,2 @@
+Modíficase la letra j) del Art. 39-III-C del Reglamento General sobre Concesiones Marítimas, aprobado por D.S. (M). 156, de 1961, cuyo texto fue agregado por D.S. (M). 1.179, de 25 de Noviembre de 1964, en la siguiente forma;
+Intercálase entre los puertos de Mejillones y Caldera allí señalados y cuya tarifa por metro lineal de cañería es de tres pesos oro, los puertos de "Antofagasta, Taltal y Chañaral".
