@@ -1,3 +1,0 @@
-Sexto: Toda acción de corta o explotación hecha en contravención a las normas del presente decreto se sancionará con una multa de hasta 10 sueldos vitales anuales de la provincia de Santiago.
-En caso de reincidencia se duplicará la multa antes señalada. Asimismo, el Servicio Agrícola y Ganadero podrá disponer que los pies o individuos de la especie ilegalmente explotada, o de sus productos, y de los medios o elementos que hubieren servido para efectuar la corta o explotación sean trasladados a sus depósitos o al lugar que el Director Ejecutivo designe.
-Las sanciones señaladas en el presente decreto se impondrán en conformidad al procedimiento establecido en los artículos 236 y siguientes de la ley 16.640.

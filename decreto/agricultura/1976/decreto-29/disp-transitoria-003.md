@@ -1,4 +1,0 @@
-Tercero: Las personas que a la fecha de publicación del presente decreto en el Diario Oficial se encuentren en posesión de una autorización de corta de Araucaria Araucana vigente podrán seguir esta explotación hasta el 30 de Mayo de 1976.
-El volumen a explotar hasta la fecha límite señalada en el inciso precedente será el que indique la autorización respectiva para la temporada 1975-1976 o el que proporcionalmente corresponda a dicha temporada, conforme al total autorizado en los casos en que no se indique los montos por temporada anual.
-En todo caso, el volteo de los árboles se hará previa marcación de los mismos por la Corporación Nacional Forestal.
-Las maderas que al 30 de Mayo de 1976 se encuentren volteadas o trozadas, pero sin procesar, deberán ser registradas en la Corporación Nacional Forestal, quien otorgará la autorización para aserrarla y comercializarla.
