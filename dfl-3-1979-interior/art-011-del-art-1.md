@@ -1,0 +1,1 @@
+Artículo 11°.- Para los efecto del presente párrafo se entenderá por "Recinto de Depósito Aduanero", el lugar habilitado por la ley o por el Servicio de Aduanas donde se depositan las mercancías bajo su potestad.
