@@ -1,0 +1,4 @@
+Ley núm. 11,563
+LIBERA DE DERECHOS DE INTERNACION Y, EN GENERAL, DE TODO DERECHO O CONTRIBUCION AL MATERIAL QUE INDICA, DESTINADO A LA CAMARA DE DIPUTADOS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
