@@ -1,0 +1,3 @@
+FIJA VALOR DE DOCUMENTOS QUE INDICA
+Núm. 1.070 exenta.- Santiago, 29 de octubre de 2003.- Visto: lo dispuesto en los artículos 4º y 6º del decreto ley Nº 2.763 de 1979; en el decreto supremo Nº 395, de 1979, del Ministerio de Salud, en el artículo 83 de la ley Nº 18.768; en el artículo 1º, párrafo I, número 10 del decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 520 de 1996, de la Contraloría General de la República, y Considerando: La necesidad de regular la entrega de documentos a particulares con el objeto de evitar la pérdida de recursos que supone el financiamiento por parte del Ministerio de Salud del costo de los mismos, dicto la siguiente:
+R e s o l u c i ó n:
