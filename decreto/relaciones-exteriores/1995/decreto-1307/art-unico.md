@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas a los artículos 24 y 25 de la Constitución de la Organización Mundial de la Salud, adoptadas por la Trigésima Novena Asamblea Mundial de la Salud mediante la Resolución WHA.6, de fecha 12 de mayo de 1986; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
