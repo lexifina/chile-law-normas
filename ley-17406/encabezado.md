@@ -1,0 +1,2 @@
+AUTORIZA A LA MUNICIPALIDAD DE PAILLACO PARA CONTRATAR PRESTAMOS
+Por cuanto el H. Congreso Nacional ha dado su
