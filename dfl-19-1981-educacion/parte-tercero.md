@@ -1,0 +1,1 @@
+Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de la sede de Osorno de la Universidad de Chile y la Sede de Puerto Montt de la Universidad Técnica del Estado, continuarán siéndolo del Instituto Profesional de Osorno.
