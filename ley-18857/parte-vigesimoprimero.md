@@ -1,0 +1,1 @@
+Artículo vigesimoprimero.- Facúltase al Presidente de la República para dictar un texto definitivo, actualizado y refundido del Código de Procedimiento Penal, sistematizado, coordinado y dando una nueva correlativa numeración a su articulado, en conformidad con las reformas introducidas por esta ley y con las que anteriormente se le hubieren hecho.
