@@ -1,0 +1,1 @@
+Artículo 1º.- Mientras se dicten los Reglamentos Complementarios del presente Estatuto o los demás Reglamentos que sea necesario para aplicarlo, se mantendrá vigente, en lo que no se contraponga a las normas del referido Estatuto, la reglamentación en actual uso.

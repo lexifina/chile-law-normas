@@ -1,0 +1,2 @@
+Artículo 30º.- El personal en retiro de las Fuerzas Armadas que con posterioridad a su retiro hubiere prestado o preste servicios actualmente en calidad de empleado a contrata o contratado, como obrero o asistente mozo, tendrá derecho a obtener una nueva pensión de retiro, añadiéndosele a sus anteriores servicios los prestados hasta la dictación de la presente ley en las calidades ya indicadas.
+En todo caso, este personal abonará las imposiciones correspondientes.

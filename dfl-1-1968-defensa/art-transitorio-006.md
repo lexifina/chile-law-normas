@@ -1,0 +1,1 @@
+Artículo 6º.- Uno de los dos cargos de Guarda-Almacén, (Grado 8º), Nº 4. "Personal que no forma Escalafón", letra c). Administrativos, será llenado por el actual Mayordomo (Grado 8º), que figura en el Nº 7 "Personal que no forma Escalafón", c). Administrativos, del DFL. Nº 6, de 1966.

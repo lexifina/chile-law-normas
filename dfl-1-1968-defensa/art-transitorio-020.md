@@ -1,0 +1,1 @@
+Artículo 20º.- Las vacantes que se produzcan en el Escalafón de Secretarias de la Fuerza Aérea no se llenarán. Este Escalafón continuará hasta su total extinción, y las plazas que queden vacantes, una vez efectuados los ascensos correspondientes, no se proveerán y pasarán a incrementar el Escalafón de Empleados Administrativos en los grados equivalentes.

@@ -1,0 +1,1 @@
+Artículo 10º.- El cargo de Bibliotecario Escuela Militar (VII Categoría), establecido en la letra b) del Nº 4, de la letra C. del artículo 220º, será llenado por el Suboficial Mayor que tiene a su cargo la Biblioteca de la Escuela Militar.
