@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Rotaria de Graneros", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de mayo de 2000, 31 de julio de 2001 y 9 de agosto de 2002, otorgadas en las Notarías Públicas de Rancagua, de don Luis Gerardo Carvallo Salazar, la primera, y de don Renato Astrosa Sotomayor, la segunda y la tercera.
