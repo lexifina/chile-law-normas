@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se autoriza al Presidente de la República, por el término de un año, para emitir Vales de Tesorería al portador, a un año plazo, sin interes, de los tipos de cinco mil, i de quinientos pesos, con los cuales se podrá solucionar toda clase de obligaciones en moneda corriente.
