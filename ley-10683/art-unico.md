@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, al Capitán de Ejército (R)don Guillermo Mira Ortiz el derecho a reliquidar su actual pensión por la que le correspondería si hubiere obtenido su retiro por inutilidad a consecuencia de un accidente en un acto determinado del servicio, causándole una incapacidad de segunda clase en cuarto grado.
