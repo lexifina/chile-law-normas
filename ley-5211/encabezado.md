@@ -1,0 +1,2 @@
+SUSTITUYE EN EL ART. 415, DEL DECRETO CON FUERZA DE LEY N.o 178, DE 31 DE MAYO DE 1931, LA PALABRA "TITULO". QUE APARECE EN DICHO ARTICULO POR LA PALABRA "LIBRO" Por cuanto el Congraso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
