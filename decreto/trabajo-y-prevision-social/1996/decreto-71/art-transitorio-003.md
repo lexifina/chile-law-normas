@@ -1,0 +1,2 @@
+Artículo 3°: En el plazo de 15 días hábiles siguientes a la recepción de la propuesta formulada por el Superintendente de Seguridad Social, el Ministro del Trabajo y Previsión Social procederá a efectuar la designación de los integrantes de las comisiones a que se refiere el presente Reglamento.
+Dentro del plazo señalado en el inciso anterior, la central sindical y la organización empresarial más representativas del país comunicarán al citado Ministerio, a requerimiento de éste, el nombre del representante que han designado para integrar la Comisión Ergonómica Nacional.
