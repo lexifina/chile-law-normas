@@ -1,0 +1,2 @@
+Por resolución Nº 154, de 10 de Mayo de 1983, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Vicente Saavedra Alcayaga, pescador artesanal, cédula de identidad 3.651.461-2 de Iquique, domiciliado en Arica, Población "Ampliación Pacífico", pasaje Valdivia 1285, departamento 44, para operar la embarcación
+"Camanchaca", en la zona del litoral comprendida entre la Ia. y la IIIa. Región, en labores extractivas de anchoa, sardina española, machete, caballa, roncacho, jurel, lisa, cojinova, corvina y marrajo.
