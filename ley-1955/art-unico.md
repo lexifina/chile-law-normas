@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el sarjento-mayor graduado, don José Agustin Campos, concédese a su viuda doña Octavia Potts v. de Campos, el goce de la pension de sarjento-mayor en vez de la de capitan que actualmente disfruta.
