@@ -1,6 +1,6 @@
 # DFL 1385: ESTABLECE REGIMEN DE SUBVENCIONES PARA LAS INSTITUCIONES COLABORADORAS DEL SERVICIO NACIONAL DE MENORES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5613&idVersion=1998-12-02>
-- Date: 1998-12-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de diciembre de 1998 (1998-12-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5613&idVersion=2000-12-04>
+- Date: 2000-12-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de diciembre de 2000 (2000-12-04))
 - Text layer: html
 - Units: 14
