@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Colegio Patrona Nuestra Señora de Lourdes de La Florida", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 126, con fecha 9 de enero de 2001, ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
