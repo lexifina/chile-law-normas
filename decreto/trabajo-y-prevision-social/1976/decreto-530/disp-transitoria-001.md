@@ -1,0 +1,2 @@
+Artículo único.- Mientras se mantenga la vigencia del decreto ley N.o 49, de 1973, no tendrá aplicación lo dispuesto en los artículos 4.o, 5.o, 6.o, 7.o, 8.o, 9.o, 10.o, 11.o y 15.o del presente Reglamento.
+Durante dicho lapso, las atribuciones y obligaciones que los artículos 12º, 13º, 17º, inciso 2º, 19º, inciso 2º y 22º confieren al Consejo del Servicio de Bienestar, serán ejercidas por el Director de la Empresa de Transportes Colectivos del Estado.
