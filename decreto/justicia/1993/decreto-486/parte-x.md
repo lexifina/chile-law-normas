@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo N° 253, de 9 de marzo de 1993, que concedió personalidad jurídica a la entidad denominada "Corporación Provincial para el Desarrollo de Aysén", la que podrá también denominarse "Coproday", en el sentido que la provincia de su domicilio es "Aysén" y no como en dicho decreto se señala.
