@@ -1,0 +1,1 @@
+Artículos transitorios (1-2) Artículo 1.° Autorízase al Presidente de la República para que invierta con cargo a la cuota de 1945 del presente plan, hasta la cantidad de cien millones de pesos para continuar las obras actualmente en construcción incluídas en él.
