@@ -1,0 +1,3 @@
+Artículo único: Modifícase la letra b), del artículo 2°, del Decreto N° 514, de 1994, de Economía, referente al lugar de estacionamiento para el vehículo asignado a la Secretaría Regional Ministerial de Economía de la II Región, debiendo quedar establecido que la nueva dirección es: Eduardo Ordchard 1027, Antofagasta, y no como allí se indica.
+Déjase establecido que la nueva dirección corresponde al domicilio particular D. Antonio Sánchez Espinoza, Secretario Regional Ministerial de Economía de la II Región, nombrado por Decreto de Economía N° 209, de fecha 16 de abril de 1996.
+Las demás condiciones establecidas en el Decreto N° 514, de 1994, de Economía, permanecen inalterables.
