@@ -1,0 +1,3 @@
+DICTA ORDENANZA SOBRE REGISTRO MUNICIPAL DE ENTIDADES RECEPTORAS DE TRANSFERENCIAS
+Núm. 1.- Coyhaique, 2 de marzo de 2004.- Vistos y considerando: Lo dispuesto en la ley Nº 19.862, que establece el Registro de las Personas Jurídicas Receptoras de Fondos Públicos; el decreto supremo Nº 375 de 2003 del Ministerio de Hacienda que aprueba el reglamento de la ley Nº 19.862; el acuerdo del Concejo Municipal adoptado en su sesión ordinaria Nº 124, de fecha 2 de marzo de dos mil cuatro, y de acuerdo a las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades:
+Díctase la siguiente Ordenanza sobre Registro Municipal de Entidades Receptoras de Transferencias.
