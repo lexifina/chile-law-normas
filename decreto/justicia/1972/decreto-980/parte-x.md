@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la corporación denominada "Sociedad de Criadores de Aves Finas Manuel Rodríguez", con domicilio en la ciudad de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 31 de mayo de 1971, 28 de abril y 30 de mayo de 1972, otorgadas ante el Notario de Santiago don José Valdivieso Muñoz.
