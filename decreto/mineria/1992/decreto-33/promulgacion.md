@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Iván Valenzuela Rabi, Ministro de Minería subrogante.- Eduardo Loyola Osorio, Ministro del Trabajo y Previsión Social Subrogante.- Jaime Tohá González, Ministro Presidente Comisión Nacional de Energía.-
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- César Díaz-Muñoz Cormatches, Subsecretario de Minería Subrogante.
