@@ -1,1 +1,0 @@
-Art. 2º transitorio.- El primer reajuste de las tasas y derechos a que se refiere el inciso primero del artículo 4º se hará el 1º de Julio de 1971. El porcentaje de alza que hubiere experimentado el índice de precios al consumidor, entre el primero de Junio de 1970 y el 31 de Mayo de 1971.
