@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE.- Alfonso Márquez de la Plata, Ministro del Trabajo y Previsión Social.
