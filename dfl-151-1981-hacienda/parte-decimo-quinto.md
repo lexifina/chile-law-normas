@@ -1,0 +1,1 @@
+Artículo Décimo Quinto: Las acciones para perseguir el pago de las indemnizaciones que el asegurador estuviere obligado a pagar, prescribirán en el plazo de un año contado desde la fecha del hecho que las origina.

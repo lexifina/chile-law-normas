@@ -1,0 +1,1 @@
+Artículo Cuarto: El seguro a que se refiere el presente decreto con fuerza de ley podrá contratarse con cualquier entidad aseguradora autorizada para cubrir en Chile los riesgos comprendidos en el primer grupo a que se refiere el artículo 8° del D.F.L. N° 251, de 1931, incluso las inscritas en conformidad al artículo 46 del referido cuerpo legal.
