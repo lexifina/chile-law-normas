@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha a las señoras Ana Rosa Romo, Gladys Pinto Celedón y señor Carlos Ossa Coo, como representante del Colegio de Periodistas de Chile A.G., ante el H. Consejo de Calificación Cinematográfica.
