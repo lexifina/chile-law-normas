@@ -1,0 +1,1 @@
+Apruébanse las Bases Técnicas y Administrativas y sus Anexos, que forman parte integrante de esta resolución, sobre Licitación Pública para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros, Mediante Buses en Vías de la Ciudad de Concepción (Licitación de Vías Concepción 2001), convocada por resolución Nº 46 de 2001.
