@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Nicanor Díaz Estrada, General de Brigada Aérea, Ministro del Trabajo y Previsión Social.- Arturo Troncoso Daroch, Contralmirante, Ministro de la Vivienda y Urbanismo.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Humberto Pizarro Birón, Subsecretario de Previsión Social.
