@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese, en el Boletín Oficial del Ejército, e insértese en el Boletín de Leyes y Decretos del Gobierno.- C. IBAÑEZ C.- Bme. Blanche E.-C. O. Froedden.-E. v. Schroeders.- Julio Philippi.
