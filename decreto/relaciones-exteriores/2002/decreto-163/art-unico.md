@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Internacional para la Represión de la Financiación del Terrorismo, adoptado en Nueva York, el 9 de diciembre de 1999; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
