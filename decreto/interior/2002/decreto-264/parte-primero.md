@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe, derivada del fuerte movimiento telúrico ocurrido en la zona norte del país, a las comunas de Copiapó y Tierra Amarilla de la Provincia de Copiapó, III Región de Atacama.
