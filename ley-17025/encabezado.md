@@ -1,0 +1,3 @@
+REAJUSTABILIDAD DE LOS CREDITOS OTORGADOS POR CORPORACION DE FOMENTO DE LA PRODUCCION PARA COMPRA DE MAQUINARIA AGRICOLA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
