@@ -1,0 +1,2 @@
+1) Pónese término, a contar del 18 de enero de 1988, a la designación del Capitán de Navio seriar Raúl Zamorano Triviño, como Miembro de la Primera Comisión Legislativa, hecha mediante resolución exenta Nº 6, de 04.03.86, a fin de que cumpla la destinación dispuesta por la Dirección General del Personal de la Armada.
+2) Nómbrase, a contar del 22 de febrero de 1988, Miembro de la Primera Comisión Legislativa al Capitán de Navío don Rodolfo Camacho Olivares.
