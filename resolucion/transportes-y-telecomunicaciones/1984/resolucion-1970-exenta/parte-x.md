@@ -1,0 +1,1 @@
+Por resolución exenta N° 1.970, de Diciembre 31 de 1984, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región Metropolitana, se autoriza a don Héctor B. Jerez Pastenes, Adriana Sandoval Cruz, Eduardo Barraza Cornejo, Luis A. Ruz Morales y don Miguel L. Riquelme González para efectuar servicio colectivo no urbano dentro del territorio nacional.
