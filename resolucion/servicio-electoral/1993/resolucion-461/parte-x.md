@@ -1,0 +1,2 @@
+1. Créase a contar del Sábado 15 de Mayo de 1993 en la comuna de Río Ibáñez, una Junta Inscriptora de carácter permanente con sede en Bahía Murta, la cual tendrá idéntico territorio jurisdiccional a las existentes.
+2. La Junta aludida funcionará en los períodos ordinarios de los meses de Junio, Julio y Agosto de cada año, como asimismo en los períodos extraordinarios que contempla la letra b) del inciso primero del artículo 35 de la Ley N° 18.556.
