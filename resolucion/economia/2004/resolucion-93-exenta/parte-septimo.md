@@ -1,0 +1,1 @@
+Artículo séptimo: El cumplimiento de las disposiciones señaladas en esta resolución no exime a la cooperativa de las obligaciones contenidas en otros cuerpos legales aplicables a las Cooperativas de Ahorro y Crédito, relativas a la remisión de antecedentes contables y administrativos.
