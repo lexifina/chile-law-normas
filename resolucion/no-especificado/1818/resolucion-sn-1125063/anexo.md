@@ -1,0 +1,2 @@
+Santiago, Noviembre 12 de 1818.
+Conformado: con declaracion que los Gobernadores i Tenientes Gobernadores de todos los partidos del Estado deben dar cuenta en cada correo del resultado de las visitas a la Cámara de Justicia, a quien se comunicará esta resolucion, esperando de su acreditado celo que cuidará que dichas dilijencias se actúen con la actividad i justificacion que exije la humanidad.- O'Higgins.- Echeverría.
