@@ -1,4 +1,0 @@
-Artículo 61. Los Jefes Zonales tendrán las siguientes obligaciones en relación al funcionamiento de los establecimientos crenoterápicos y fábricas de envases o elaboración de las aguas minerales o no minerales o de sus subproductos:
-a) Llevar un rol en el cual se consignarán los nombres y ubicación de los establecimientos a que se refiere el inciso anterior; los nombres y apellidos de sus propietarios y médicos-directores;
-b) Confeccionar cada año, en el mes de Junio, una memoria sobre el estado sanitario de los establecimientos referidos y un informe estadístico de la labor de cada uno de ellos, que elevará a la consideración del Servicio Nacional de Salud;
-c) Comunicar al Servicio Nacional de Salud toda adquisición, cambio de la firma o razón social de cualquiera de estos establecimientos, enviando los comprobantes respectivos.

@@ -1,1 +1,0 @@
-Artículo 24. Las secciones destinadas a los tratamientos por medio de los gases o vapores de las fuentes termales serán de material adecuado, compatible con la naturaleza misma de tales elementos, y se dispondrá, en forma conveniente, de los medios de reposo necesario.

@@ -1,1 +1,0 @@
-Artículo 53. Las tapas o cápsulas contarán con medios de protección que impidan la modificación química del agua mineral, por el contacto del agua envasada con el metal de la tapa y llevarán el nombre respectivo de dichas aguas o del establecimiento de donde provienen.

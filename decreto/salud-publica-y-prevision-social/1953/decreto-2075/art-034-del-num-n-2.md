@@ -1,1 +1,0 @@
-Artículo 34. La dirección técnica de los establecimientos crenoterápicos estará a cargo de un médico cirujano, pudiendo éste requerir la colaboración de otros médicos cirujanos y ayudarse en sus funciones por personal paramédico autorizado.
