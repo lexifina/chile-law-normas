@@ -1,0 +1,1 @@
+Artículo decimosexto.- Copia de los planos señalados en este Decreto, de la memoria explicativa y los demás antecedentes técnicos, que pasan a formar parte del presente decreto, quedarán archivados en la Superintendencia de Electricidad y Combustibles.
