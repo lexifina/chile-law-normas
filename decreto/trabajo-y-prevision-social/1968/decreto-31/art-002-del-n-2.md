@@ -1,0 +1,6 @@
+Artículo 2.o- Para tener derecho a inscribirse, el imponente deberá cumplir los siguientes requisitos mínimos a la fecha de apertura de las inscripciones:
+a) Ser imponente del Servicio de Seguro Social con una afiliación como tal no inferior a cinco años;
+b) Estar al día en el pago de sus imposiciones, lo que deberá ser aprobado con la libreta de seguro o el certificado que establece el artículo 218 de la ley N.o 13.305. El pensionado cumplirá con este requisito por el solo hecho de estar en goce de pensión;
+c) No ser el postulante ni su cónyuge dueños de una vivienda, cualquiera que fuese el título de su adquisición; ni haberlo sido de alguna adquirida por intermedio de una Caja de Previsión, de la Corporación de la Vivienda o de la Corporación de Servicios Habitacionales;
+d) Gozar, en conjunto con su grupo familiar, del salario mínimo imponible establecido en la publicación correspondiente, lo que se certificará mediante declaración jurada del imponente o pensionado. A los asegurados independientes y voluntarios se les exigirá un certificado visado por el Servicio;
+e) Tener su lugar de trabajo y residencia dentro del territorio que en cada llamado a inscripción, fijará el H. Consejo.

@@ -1,0 +1,2 @@
+Artículo 9°- Para los efectos del presente Reglamento se entiende por rentas y salarios imponibles del postulante y de su grupo familiar el promedio de las remuneraciones sobre las cuales se hayan hecho imposiciones en cualquiera Institución de Previsión, durante las 26 semanas anteriores a la fecha de entrega material de las viviendas para las cuales postuló.
+Se computarán las remuneraciones percibidas por el postulante, su cónyuge y sus hijos legítimos, naturales y adoptivos que vivan con él y que cooperen al mantenimiento de la familia.

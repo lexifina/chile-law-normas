@@ -1,0 +1,2 @@
+Artículo 3.o- El precio de venta de las viviendas entregadas a los imponentes con anterioridad al 12 de Agosto de 1958, sin que el H. Consejo le hubiere señalado precio, será fijado por éste en su valor de reposición a la fecha de la entrega material, según lo establezca la Corporación de la Vivienda en informe técnico.
+El interés y la tasa de amortización de las deudas, se regirán por las normas contenidas en el artículo 51.o de la ley N.o 10.383.
