@@ -1,0 +1,1 @@
+1º.- Desígnese a Dña. Adriana Maturana Schulze, RUT. Nº 4.779.445-5, como miembro de la Comisión Nacional de Trasplante de Organos, cargo en que se desempeñará ad honorem, por el período de cuatro años a partir de la publicación del presente decreto.
