@@ -1,0 +1,10 @@
+CREA COMITE INTERMINISTERIAL DE RELACIONES ECONOMICAS INTERNACIONALES
+Núm. 1.153.- Santiago, 02 de octubre de 1992.- Vistos: Lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política del Estado.
+Considerando:
+1. Que sin perjuicio del éxito obtenido por el actual Gobierno en materia de Relaciones Económicas Internacionales, existe consenso en el ámbito gubernamental, político y empresarial de mejorar y ampliar los logros alcanzados y readecuar los programas y estilos de acción necesarios para conseguir dicho resultado.
+2. Que en abono de una mejor aplicación de la política económica exterior, es imprescindible coordinar los esfuerzos de los diferentes agentes, públicos y privados, que intervienen en su diseño, desarrollo y aplicación.
+3. Que empero, también es evidente que siendo el rol básico del Ministerio de Relaciones Exteriores el de conducir y ejecutar, bajo la dirección superior del Presidente de la República, las relaciones exteriores del Estado, debe en tal esquema corresponder a la Cancillería un rol central en la Política Económica Internacional.
+4. Que dada la centralidad creciente de las materias económicas en la definición de los objetivos y prioridades de la política exterior y en el desarrollo de las relaciones internacionales, resulta también indispensable la participación de los ministerios económicos en el diseño, coordinación e implementación de las políticas, planes y programas en el campo de las Relaciones Económicas Internacionales.
+5. Que la estrecha interrelación entre las dimensiones política y económica de las Relaciones Internacionales y su repercusión sobre diversos aspectos de la política interna hacen aconsejable que los ministerios políticos también participen en la formulación y coordinación de tales políticas.
+6. Que para conseguir los propósitos anteriores, es conveniente crear una instancia de nivel ministerial, cuya función sea la de asesorar en la formulación y coordinación de las políticas que caen en la esfera de las relaciones económicas externas.
+Decreto:
