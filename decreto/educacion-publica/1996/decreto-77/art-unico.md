@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Iglesia del Tránsito de la Santísima Virgen María, ubicada en la ex-Hacienda El Tránsito, Alto Jahuel, comuna de Paine, provincia de Maipo, Región Metropolitana.
