@@ -1,0 +1,3 @@
+1°.- Créase, a contar del 27 de Abril de 1990, un cargo Directivo grado 4-EUR., en extinción, adscrito a la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, sus Secretarías Ministeriales y los Servicios de Vivienda y Urbanización, el que será provisto con don David Millie Robinson, con desempeño en el SERVIU Metropolitano.
+2°.- Dicho cargo constituirá dotación adicional a la fijada para el Ministerio de Vivienda y Urbanismo y se extinguirá de pleno derecho al momento de cesar en funciones don David Millie Robinson, por cualquier causa.
+3°.- El gasto que demande el cumplimiento de lo dispuesto en el presente decreto con fuerza de ley, será de cargo del presupuesto vigente de la Subsecretaría de Vivienda y Urbanismo.
