@@ -1,0 +1,7 @@
+ASIGNA VEHICULOS A SECRETARIOS REGIONALES MINISTERIALES DEL TRABAJO Y PREVISION SOCIAL QUE INDICA
+Núm. 40 exento.- Santiago, 12 de junio de 2001.- Visto: Lo dispuesto en el decreto ley Nº 799, de 1974, modificado por el decreto con fuerza de ley Nº 12-2.345, de 1979, del Ministerio del Interior; lo establecido en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y lo previsto en la resolución Nº 520 de 1996, que fijó el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992, sobre exención de Toma de Razón, y sus modificaciones, ambas de la Contraloría General de la República, y
+Considerando:
+1.- Que, los Secretarios Regionales Ministeriales del Trabajo y Previsión Social de la V, X y XI regiones requieren utilizar vehículos motorizados para la realización de las actuaciones inherentes al ejercicio de sus cargos, debiendo en consecuencia proceder a asignárseles los móviles necesarios a estos efectos.
+2.- Que, los Secretarios Regionales Ministeriales, en atención a la naturaleza propia de sus funciones, deben cumplir normalmente sus cometidos institucionales durante todos los días de la semana, incluidos el sábado en la tarde, domingo y festivos.
+3.- Que, en virtud de lo anterior, resulta aconsejable autorizar la circulación de dichos vehículos en tales días, sin perjuicio de la obligación de usar el disco distintivo estatal a que se refiere el decreto ley Nº 799, de 1974.
+D e c r e t o:
