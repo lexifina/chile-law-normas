@@ -1,0 +1,3 @@
+FIJA PORCENTAJE EN QUE DEBERAN REAJUSTARSE A CONTAR DEL 1° DE DICIEMBRE DE 1994, LAS PENSIONES DE REGIMENES PREVISIONALES
+Núm. 1.314.- Santiago, 5 de Diciembre de 1994.- Vistos: lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República de Chile, en los artículos 14 del decreto ley N° 2.448 y 2° del decreto ley N° 2.547, ambos de 1979, y en la Ley N° 18.694, y Teniendo presente: Que el Indice de Precios al Consumidor determinado por el Instituto Nacional de Estadísticas alcanzó, al 30 de Noviembre de 1993, a 222.13 y, al 30 de Noviembre de 1994, llegó a la cantidad de 241.80, lo que representa una variación de 8,9 entre las fechas señaladas.
+Decreto:
