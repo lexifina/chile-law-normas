@@ -1,0 +1,8 @@
+SUPRIME LA OFICINA DE REGISTRO CIVIL E IDENTIFICACION DE POTRERILLOS Y ANEXA SU TERRITORIO JURISDICCIONAL A LA CIRCUNSCRIPCION DE DIEGO DE ALMAGRO, COMUNA DEL MISMO NOMBRE, PROVINCIA DE CHAÑARAL, III REGION DE ATACAMA
+(Resolución)
+Santiago, 28 de abril de 1999.- Hoy se resolvió lo que sigue:
+Núm. 1.041 exenta.- Vistos: Lo dispuesto en los artículos 21, 22 y 7º letra t) de la ley Nº 19.477, Orgánica del Servicio de Registro Civil e Identificación; lo informado por el Director Regional de la III Región de Atacama en su oficio Ord. Nº 289, de 04.03.99; por el Director Nacional del Instituto Nacional de Estadísticas en su oficio Ord. Nº 864, de 13.04.99; por la Corporación Nacional del Cobre en su oficio DSAL-SDI-PP-AD-42/99, de 25.02.99; y por el Alcalde de la comuna de Diego de Almagro en su oficio Ord. Nº 315, de 22.03.99; lo establecido en la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+1.- Que la Corporación Nacional del Cobre ha determinado el cierre del Campamento de Potrerillos a fines del mes de mayo del presente año, relocalizando a su población en las ciudades de Diego de Almagro y Copiapó, y en el Campamento de El Salvador, por lo que ha solicitado el cierre de la Oficina de Registro Civil de Potrerillos, en razón de que dicha localidad solamente mantendrá funciones de carácter netamente industrial.
+2.- Que la circunscripción de Potrerillos se encuentra comprendida dentro de la comuna de Diego de Almagro, correspondiendo anexar su territorio jurisdiccional al de la Oficina de Registro Civil e Identificación con sede en esa ciudad, por lo que en virtud de las facultades que me otorga la ley Nº 19.477, antes citada, dicto la siguiente
+R e s o l u c i ó n:
