@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- ''Por O. de S.E. el Presidente de la República'', Isaac Vergara Torres, Intendente Región de la Araucanía (S).- Elizabeth V. Brevis Silva, Jefe Departamento Jurídico.
