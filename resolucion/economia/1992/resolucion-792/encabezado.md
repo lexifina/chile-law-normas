@@ -1,0 +1,4 @@
+DECLARA AREAS APTAS PARA LA ACUICULTURA EN LA X REGION
+Núm. 792.- Valparaíso, 21 de Agosto de 1992.-
+Vistos: Lo dispuesto en el Artículo 67 del DS No. 430 de 1991, del Ministerio de Economía Fomento y Reconstrucción que fijó el texto refundido, coordinado y sistematizado de la Ley 18.892 y sus modificaciones contenidas en la leyes 19.079 y 19.080, lo informado por la Subsecretaría de Marina del Ministerio de Defensa Nacional, la Intendencia de la X Región de Los Lagos, la Dirección General del Territorio Marítimo y Marina Mercante, el Servicio Nacional de Pesca y la Dirección Regional de Pesca de la X Región, el Servicio Nacional de Turismo y la Dirección Regional de Turismo de la X Región, las Municipalidades de: Ranco; Futrono; Maullín y Puerto Octay, la Corporación Nacional Forestal, la Administración del Puerto de Puerto Montt, la Asociación de Productores de Salmón y Trucha de Chile, (AG) y los Pescadores Artesanales de la X Región.
+Resuelvo:
