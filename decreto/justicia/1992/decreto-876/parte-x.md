@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Cachapoal de Rancagua", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 05 de septiembre de 1991, 15 de mayo y 24 de junio de 1992, otorgadas ante el Notario Público de Rancagua, don René Ernesto Pica Pemjean.
