@@ -1,0 +1,1 @@
+Acéptase la renuncia no voluntaria de don Patricio José Cannobbio Opazo, RUT: 8.999.967-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la V Región, grado 4º de la E.U.S., a contar del 30 de marzo de 2000.
