@@ -1,0 +1,1 @@
+Artículo primero.- La Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción y el Servicio Nacional de Pesca, dependiente del mencionado Ministerio, funcionarán en la ciudad de Valparaíso a partir del día 01 de Julio de 1985.
