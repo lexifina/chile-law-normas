@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, y para todos los efectos legales, nueve años y doce días servidos por la actual funcionaria de la Biblioteca del Congreso Nacional, doña Alicia Rojas Estibill, en la Subsecretaría del Ministerio del Trabajo desde el 19 de Agosto de 1953 hasta el 31 de Agosto de 1962.
+Del tiempo que se reconoce en el inciso anterior, sólo cinco años servirán para el computo de trienios a que se refiere la ley número 5.489 y sus modificaciones, sin que rija para este tiempo la limitación establecida en el artículo 69.o de la ley N.o 9.629.
