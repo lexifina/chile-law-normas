@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase en la lei número 2,295, de 30 de marzo de 1910, el inciso que dice: "A doña Leonor Rebolledo de Fernández Niño, por los servicios del teniente segundo don Felipe Fernández Niño", por el siguiente: "A doña Leonor, doña Corina y doña Matilde Fernández Niño, por los servicios del capitan don Felipe Fernández Niño".
