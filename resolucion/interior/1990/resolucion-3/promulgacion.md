@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- "Por orden del Presidente de la República", Ximena Peñaloza Herrero, Intendente de la Región de Atacama (S).- Julio Fernández Betancourt, Ministro de Fe.
