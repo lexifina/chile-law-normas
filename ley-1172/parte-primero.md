@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se autoriza al Presidente de la República, por el término de dos años para que haga acuñar hasta cinco millones de pesos en moneda de veinte, diez i cinco centavos, de cinco décimos de fino.
