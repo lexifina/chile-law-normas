@@ -1,0 +1,4 @@
+Introdúcense las siguientes modificaciones al decreto Nº 576, del ex Ministerio de Salud Pública y Previsión Social, publicado en el Diario Oficial del 28 de Julio de 1955, que aprobó el Reglamento para las Operaciones de Crédito de la Sección Comercial de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado:
+"1.- Agrégase al final del inciso 1º de la letra c) del artículo 10º reemplazando el punto aparte (.) por una coma (,), la siguiente frase: "o de su cónyuge que cause asignación familiar".
+"2.- Intercálase en el inciso 3º del mismo artículo y letra, después de la palabra "hijos" y antes de la preposición "en", la siguiente frase: "o la de la cónyuge".
+"3.- Agrégase el siguiente artículo 12 bis: "Los préstamos señalados en las letras b), c), d) y e) del artículo 10º sólo podrán solicitarse dentro del plazo de 90 días contado desde el hecho que los origina".
