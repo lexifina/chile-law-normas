@@ -1,0 +1,1 @@
+Lo que transcribe para su conocimiento.- Sr. Servando Jordán L., Sr. Eduardo Jara M., Sr. Marcos Libedinsky T., Sr. Ricardo Gálvez B., Sr. Haroldo Brito C., Sr. Sergio Urrejola M., Sra. Andrea Muñoz S., Sr. Enrique Barros B.
