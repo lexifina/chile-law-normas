@@ -1,0 +1,1 @@
+Art. 4°.- Las oficinas de hipotecas en que según los artículos precedentes han de inscribirse las hipotecas jenerales convencionales i las escrituras públicas de que en ellos se trata, son determinadas por la situacion de los bienes raices de los respectivos deudores i careciendo éstos de bienes raices, por el lugar del contrato.
