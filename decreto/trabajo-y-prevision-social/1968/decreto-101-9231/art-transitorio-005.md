@@ -1,0 +1,1 @@
+Artículo 5° Todos los beneficios acordados o establecidos con anterioridad a la ley, y que no se encuentren en las situaciones previstas en los artículos 1° y 6° transitorios de ella, subsistirán en igual forma.
