@@ -1,0 +1,1 @@
+Artículo único . Autorízase al Presidente de la República para que invierta en lo que resta del presente año hasta la suma quince mil libras esterlinas (L 15,000) en el pago del valor de los billetes fiscales contratados con el ajente de la Compañía Americana de Billetes de Banco.
