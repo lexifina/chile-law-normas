@@ -1,0 +1,1 @@
+Artículo 11 bis.- Las industrias terminales tendrán derecho a un crédito fiscal equivalente al valor que resulte de considerar los mismos porcentajes indicados en el artículo 11 sobre la integración de componentes nacionales en el valor FOB de los SKD o CBU que ellos exporten.
