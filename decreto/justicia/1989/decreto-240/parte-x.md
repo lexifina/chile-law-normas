@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Colegio del Sagrado Corazón de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio el instrumento protocolizado bajo el No. 345, con fecha 17 de febrero de 1988, ante el Notario Público de Concepción, don Jorge Christoph Stange.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349 de 1974, y sus modificaciones.
