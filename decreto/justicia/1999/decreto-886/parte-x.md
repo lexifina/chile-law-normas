@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación para el Desarrollo Humano Orienta'', con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de marzo y 2 de septiembre de 1999, otorgadas ante los Notarios Públicos de Osorno, don Cristián Sanhueza Pimentel, y de Valdivia, don Rafael Tejeda Naranjo, respectivamente.
