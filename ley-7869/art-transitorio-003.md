@@ -1,0 +1,1 @@
+Art. 3.o (Ley 7,824). El plazo de tres años a que se refiere la disposición del artículo 10 no se aplicará a las acciones subscritas con anterioridad a la fecha en que comience a regir la presente ley.
