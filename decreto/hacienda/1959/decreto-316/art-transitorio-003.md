@@ -1,0 +1,2 @@
+Artículo 3°. Para gozar de los beneficios de declaración de producción nacional a que se refiere el artículo 4° transitorio de la ley 13.039, los industriales deberán acreditar haber dado cumplimiento a las exigencias del artículo 13° del decreto de Economía 556, de 1955, durante un ejercicio financiero de seis meses a lo menos.
+En todo caso, la solicitud respectiva deberá ser presentada al Ministerio de Hacienda antes del 1° de enero de 1959, quien resolverá con certificados e informes de Impuestos Internos y del Departamento de Comercio Interno del Ministerio de Economía.
