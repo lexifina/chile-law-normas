@@ -1,1 +1,0 @@
-2º.- Las Calificaciones del Personal de la Dirección General de Obras Públicas y Servicios Dependientes, se regirán por las normas contenidas en el DFL. Nº 338, de 1960 y sus modificaciones y por las del siguiente REGLAMENTO:
