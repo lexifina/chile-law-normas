@@ -1,0 +1,1 @@
+3º Derógase el DS No. 187 del 02 de noviembre de 1982, que aprobó el anterior Plan Regulador de Villarrica, y la Resolución No. 008 del 05 de agosto de 1991, que aprobó la modificación del Plan Regulador Comunal de Villarrica denominada "Plan Seccional S-100 Villarrica".
