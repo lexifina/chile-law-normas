@@ -1,0 +1,1 @@
+Formará parte del Excmo. Tribunal Constitucional el Abogado señor Ricardo García Rodríguez, quien ha sido designado Miembro del él, por el Consejo de Seguridad Nacional a contar desde el 07 de noviembre de 1989.
