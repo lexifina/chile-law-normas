@@ -1,1 +1,0 @@
-Artículo transitorio.- Mientras se mantenga la vigencia del decreto ley Nº 49, de 1973, no tendrá aplicación lo dispuesto en los artículos 10º, 11º, 12º y 14º del presente Reglamento. Durante dicho lapso, las atribuciones y obligaciones que el artículo 15º confiere a la Junta de Bienestar serán ejercidas por el Subsecretario de Relaciones Exteriores.
