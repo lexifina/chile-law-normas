@@ -68,6 +68,7 @@ Las naves chilenas a cargo de capitanes con más de cinco años de mando, no est
 Los transportes y petroleros de la Armada estarán obligados a utilizar los servicios de Prácticos, cuando efectúen viajes comerciales por cuenta de empresas particulares, en los casos detallados en el presente artículo
 Artículo 27.- Estarán obligados a utilizar los servicios de Práctico Oficial, todas las naves extranjeras y las naves mercantes nacionales que no están dedicadas al Comercio de Cabotaje, aun cuando se encuentren al mando de Capitanes de Alta Mar, cuando ejecuten las siguientes maniobras en aguas interiores de la Nación:
 a) Durante toda la navegación por los Canales Australes;
+No obstante lo anterior, normalmente no se exigirá el empleo de Prácticos Oficiales a las naves mercantes que naveguen el Estrecho de Magallanes, con el sólo propósito de cruzar los Océanos Pacífico y Atlántico, siempre que no naveguen ni antes ni después, algún otro estrecho o canal de las aguas territoriales chilenas. Cuando alguna circunstancia determina suspender la presente excepción temporal, la Dirección del Litoral y de Marina Mercante dispondrá las medidas convenientes para permitir que las naves mercantes puedan recibir o desembarcar Prácticos tanto en la entrada oriental como en la occidental del Estrecho de Magallanes.
 a-1) Durante toda la navegación por el Estrecho de Magallanes, con las siguientes excepciones transitorias:
 1.o Naves que utilicen el Estrecho de Magallanes con el único propósito de cruzarlo directamente de un océano a otro, sin recalar antes o después en algún puerto nacional y siempre que no naveguen otros estrechos o canales de las aguas jurisdiccionales chilenas.
 2.o Naves procedentes del Atlántico con destino exclusivo a Punta Arenas u otros puertos de la parte oriental del Estrecho, tanto en las navegaciones hacia esos puertos, como en las de regreso al Atlántico
@@ -262,10 +263,8 @@ CALDERA:
 La zona comprendida por una línea que une Punta Caleta con Punta Fuerte por el W. y una línea orientada al 330° verdadero que pasa por Punta Peligrosa por el este.
 CALDERILLA
 La zona interior comprendida entre el Islote Centinela Negro y la parte Oeste de los Islotes Jorge.
-HUASCO:
-La zona comprendida entre el paralelo que pasa por la desembocadura del Río Huasco y el meridiano que pasa por Punta Panulcillo.
-SANTA BARBARA
-La zona interior comprendida entre el Islote Cayo por el Este y el Islote Blanco por el Oeste.
+HUASCO:(comprende los Terminales Marítimos de Guacolda y Santa Bárbara):
+La zona interior comprendida entre la desembocadura del Río Huasco y el Islote Blanco.
 CRUZ GRANDE:
 La zona que queda dentro de una línea que une Punta Medanitos con Punta Mostacilla.
 GUAYACAN:
@@ -330,7 +329,7 @@ A los 289° y a 2.025 metros del P. de R., dos y medio cables.
 CALDERA:
 A los 354° y a 1.740 metros del P. de O., dos cables.
 HUASCO:
-A los 051° y a 3.320 metros del Faro Isla Guacolda, dos y medio cables.
+Al 050° y a 1.600 mts. del Faro Isla Guacolda, 2 cables.
 COQUIMBO:
 A los 101° y a 1.215 metros del Faro Punta Tortuga, dos y medio cables.
 QUINTERO:
