@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Julia Irene Pérez Cisternas, RUT: 6.197.224-2, grado 9º EU., Nivel II, del Escalafón de Abogados, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la III Región.
