@@ -1,0 +1,2 @@
+DENOMINA "AVENIDA FRANCISCO MORA VARGAS" A LA AVENIDA CAYUMANQUI, DE LA LOCALIDAD DE QUILLON Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
