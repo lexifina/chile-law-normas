@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Educacional de Capacitación y Desarrollo Cristo Obrero'', con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 1997, 28 de agosto y 22 de octubre de 1998. Todas otorgadas en la Notaría Pública de Talagante, de doña María Eugenia Le-Bert Acheritogaray.
