@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1TRANS-5TRANS} Artículo 1°: Derógase todo decreto alcaldicio que contenga autorizaciones de permisos o concesiones para la extracción, explotación y/o comercialización de áridos en cualquiera de sus formas, dictado con anterioridad a la aprobación de la presente Ordenanza.
