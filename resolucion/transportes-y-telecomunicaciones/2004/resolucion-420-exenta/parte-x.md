@@ -1,0 +1,4 @@
+1.- Apruébase el procedimiento de modificación de trazados de servicios urbanos concesionados prestados mediante taxis colectivos, de conformidad con las Bases de Licitación citadas en el Visto, el que se encuentra contenido en el Anexo denominado:
+"Forma y condiciones para la autorización de modificaciones de trazados de servicios concesionados en licitación complementaria de taxis colectivos en vías de la provincia de Santiago y las comunas de Puente Alto y San Bernardo", documento que se entiende formar parte integrante de la presente resolución.
+2.- El referido Anexo se encontrará a disposición de los interesados a contar de la fecha de entrada en vigencia de la presente resolución, en las dependencias de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, calle Serrano Nº 89, primer piso, Santiago.
+3.- La presente resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficial.
