@@ -1,0 +1,3 @@
+DETERMINA QUE EL PERSONAL DE LA CAJA DE COLONIZACION AGRICOLA GOZARA DE LOS BENEFICIOS CONTENIDOS EN EL ARTICULO 20 DE LA LEY N.o 7,295
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
