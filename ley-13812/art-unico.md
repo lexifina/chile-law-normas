@@ -1,0 +1,2 @@
+"Artículo único.- Auméntase por gracia, a setenta mil pesos mensuales la pensión de que actualmente disfrutan doña Carmela Contreras Agurzo viuda del ex diputado don Héctor Montero Soto y sus hijas menores doña Sara del Carmen y doña María Teresa Montero Contreras, con derecho de acrecer entre ellas.
+El mayor gasto que significa la aplicación de esta ley, se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda."
