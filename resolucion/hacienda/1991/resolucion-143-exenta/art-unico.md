@@ -1,0 +1,2 @@
+Artículo único.- Introdúcese la siguiente modificación a la resolución N° 108, de 1990, de Hacienda, que nombra miembros titulares y alternos del Comité Asesor de Créditos Externos (CASE).
+1. En el número 1°, letra e), en lo referente a los representantes de la Dirección de Presupuestos ante el Comité Asesor de Créditos Externos, desígnase en calidad de miembro titular a don Hernán Vega Molina, en reemplazo de don Ramón Figueroa González.
