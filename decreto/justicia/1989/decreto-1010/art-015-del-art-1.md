@@ -1,1 +1,1 @@
-ARTICULO 15 Los pasaportes que otorguen las oficinas del Servicio de Registro Civil e Identificación serán firmados por el Jefe de la Oficina respectiva o por el funcionario especialmente facultado para ello.
+ARTICULO 15 DEROGADO
