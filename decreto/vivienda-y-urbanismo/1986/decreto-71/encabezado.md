@@ -1,0 +1,4 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO EN SENTIDO QUE INDICA
+Santiago, 21 de Abril de 1986.- Hoy se decretó lo que sigue:
+Núm. 71.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 120 letra i) del DL No. 1.305, de 1976; los artículos 36° y 37° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 557 de la Ordenanza General de Construcciones y Urbanización; la Resolución No. 1, de 20 de Octubre de 1980, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; los Ordinarios No. 1.894, No. 1.895, ambos de 01 de Octubre de 1985 y No. 579, de 20 de Marzo de 1986, todos del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el Ordinario No. 152, de 14 de Abril de 1986, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
