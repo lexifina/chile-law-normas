@@ -1,0 +1,1 @@
+Artículo único. Autorízase la inversion de veinte mil trescientos veintisiete pesos ochenta i seis centavos ($ 20,327.86) en el pago de trasportes i fletes, sueldos atrasados, conservacion i reparacion de edificios, consumo de gas i agua potable i de libros i publicaciones, gastos todos orijinados ántes del año de 1901 i correspondiente al Ministerio de Justicia.
