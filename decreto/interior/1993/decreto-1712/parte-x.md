@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiada mediante decreto supremo N° 1.241, de fecha 28 de Julio de 1993, de Interior, en el sentido de dejar establecido que su verdadero nombre es Juana Nora Valderrama López y no como erróneamente se consignó en el citado documento.
