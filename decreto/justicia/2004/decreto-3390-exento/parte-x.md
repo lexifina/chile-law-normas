@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Microscopía Odontológica de Chile", que podrá usar el nombre "SMO", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de marzo y 8 de septiembre de 2004, ambas otorgadas ante el Notario Público de La Cisterna, don Andrés Rodríguez Cruchaga.
