@@ -1,0 +1,1 @@
+Artículo 9º- La Junta Directiva podrá delegar total o parcialmente sus atribuciones y/o facultades en el Vicepresidente Ejecutivo, Fiscal, Jefes de Departamentos, Subdepartamentos y Secciones, Delegados Zonales o Regionales y Jefes de Oficinas Locales.

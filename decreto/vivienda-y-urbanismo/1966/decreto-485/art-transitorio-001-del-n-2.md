@@ -1,0 +1,3 @@
+Artículo 1º- Los bienes muebles e inmuebles de la Fundación de Viviendas y Asistencia Social, ex Instituto de la Vivienda Rural, pasarán a integrar el patrimonio de la Corporación de Servicios Habitacionales.
+Igualmente ingresarán al patrimonio de la Corporación, los créditos, garantías, valores de todo género y las obligaciones a cualquier título de la Institución mencionada.
+Integrarán, además, el patrimonio de la Corporación de Servicios Habitacionales, las acciones, derechos personales, intereses y amortizaciones, emanadas de los contratos de mutuos celebrados por la Corporación de la Vivienda con anterioridad a la fecha de publicación del presente decreto.
