@@ -1,0 +1,4 @@
+COMPLEMENTA RESOLUCION Nº140, DE 1997
+Núm. 5.- Concepción, 23 de enero de 1998.- Vistos: Resolución Nº140 de fecha 31.10.97 del Sr. Intendente Regional del Bío Bío, mediante la cual se promulgó el Plan Regulador de Yumbel, Toma de Razón de la mencionada resolución por la Contraloría Regional del Bío Bío con fecha 21.11.97, ordinario Nº2.621 de fecha 23.12.97 de la Seremi del Minvu, mediante la cual se solicita complementar la referida resolución, en forma previa a las publicaciones legales, ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, ley 18.575 sobre Bases Generales de la Administración del Estado, resolución Nº520 de fecha 04.12.96 de la Contraloría General de la República, que fija el texto refundido y sistematizado de la resolución Nº55 del mismo organismo.
+Considerando: La necesidad de complementar la resolución antes mencionada, señalándose el contenido completo del Plan Regulador de Yumbel.
+R e s u e l v o:
