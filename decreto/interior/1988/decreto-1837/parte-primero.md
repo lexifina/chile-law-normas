@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1º y 4º de los Estatutos del Centro de Madres "Margarita Riofrío de Merino", Unidad Vecinal 10, comuna de Lo Prado, (ex Unidad Vecinal 15, comuna de Pudahuel), aprobado por Decreto Supremo de Interior 545 de 1984, Diario Oficial 31996 de 1984, Exp. 5082, Región Metropolita.
