@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todas las unidades municipales y a Carabineros de Chile, publíquese y archívese.- Luis Armando González Aguilar, Alcalde.- Luis E. Navarro Reyes, Secretario Municipal.
