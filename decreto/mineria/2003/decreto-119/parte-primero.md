@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a contar del 22 de diciembre de 2003, por un período de tres años, al señor Carlos López Cortes (RUT Nº6.032.898-6), como miembro integrante, en representación de S.E. el Presidente de la República, en el Directorio de la Empresa Nacional de Minería.
