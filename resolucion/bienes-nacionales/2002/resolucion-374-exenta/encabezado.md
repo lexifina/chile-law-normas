@@ -1,0 +1,10 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL EN LA COMUNA DE TIL TIL, PROVINCIA DE CHACABUCO, REGION METROPOLITANA, A LA ILUSTRE MUNICIPALIDAD DE TIL TIL
+Núm. 374 exenta.- Santiago, 20 de septiembre de 2002.- Vistos: estos antecedentes; la solicitud presentada por el señor Alcalde de la I. Municipalidad de Til Til; lo manifestado por el Alcalde señalado mediante ord. Nº 1184 de fecha 25 de octubre de 2001; la opinión favorable del Gobierno Regional manifestada mediante oficio ord. Nº 2099 de fecha 29 de noviembre de 2001, de acuerdo a lo dispuesto en el art. 58 del D.L.
+1.939, y lo informado por el Area de Administración de Bienes de este servicio.
+Teniendo presente lo dispuesto en el decreto ley Nº 1.939 de 1977, especialmente en sus artículos 57 al 63; la resolución Nº 520 de 1996, y sus modificaciones, de la Contraloría General de la República; los oficios circulares GABS Nº 289 de 11 de mayo de 2000 y Nº 1030 de 26 de septiembre de 2000, de la Subsecretaría de Bienes Nacionales; y, las facultades que se me han delegado mediante D.S. Nº 511 de 1999, complementado por el D.S. Nº 798 de 1999 y por el D.S. Nº 98 de 2000, todos del Ministerio de Bienes Nacionales.
+Considerando
+Que, la Ilustre Municipalidad de Til Til ha solicitado se le otorgue una concesión de uso sobre el inmueble, con el objeto de destinarlo a la construcción de una sede social para la atención del adulto mayor y de una sede para el desarrollo de talleres laborales.
+Que, la posibilidad de contar con un inmueble donde poder desarrollar sus actividades, representa un importante beneficio para la comunidad de Til Til, especialmente para los grupos sociales a los que se destinarán las señaladas sedes.
+Que, el inmueble fiscal en cuestión se encuentra dividido en dos lotes, pudiendo destinarse cada uno de ellos a las construcciones de ambas sedes proyectadas.
+Que, la naturaleza de la entidad solicitante, las actividades que se proyectan desarrollar en el inmueble y el beneficio que ello generará para la comunidad, constituyen fundadas razones para otorgar la presente Concesión de Uso en forma Directa y Gratuita.
+R e s u e l v o:
