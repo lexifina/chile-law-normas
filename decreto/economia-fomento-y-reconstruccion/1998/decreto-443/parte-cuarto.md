@@ -1,0 +1,1 @@
+Artículo cuarto.- Las zonas de servicio de la concesión solicitada para la distribución de gas de red (gas natural) en las comunas de Buin y Paine, están indicadas en color azul en los siguientes planos de Metrogas S.A.: plano comuna de Buin Jul-86 Rev. 0 de fecha 23.07.98 y plano comuna de Paine, Rev. 0 de fecha 23.07.98.
