@@ -1,0 +1,1 @@
+Artículo 2°.- Las causas de menores que estuviesen sometidas al conocimiento del Primer Juzgado de Letras de San Antonio, serán remitidas al Juzgado de Letras de Menores de San Antonio, una vez instalado.
