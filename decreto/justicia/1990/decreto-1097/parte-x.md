@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Pro-Ayuda al Colegio San Lorenzo de Conchalí", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de abril y 20 de noviembre de 1989 y 19 de julio de 1990, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
