@@ -1,0 +1,3 @@
+Dado en la Sala de mi despacho y refrendado por el Ministerio de Estado en el Departamento de Ralaciones Exteriores, a los siete días del mes de octubre de mil novecientos ochenta y ocho.
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Ricardo García Rodríguez, Ministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento.- Luis Winter Igualt, Embajador, Director General Administrativo.
