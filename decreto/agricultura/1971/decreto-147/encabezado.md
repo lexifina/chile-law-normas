@@ -1,0 +1,9 @@
+DECLARA QUE LOS TERRENOS QUE INDICA SITUADOS EN LA HOYA HIDROGRAFICA DE LA LAGUNA DEL PARRILLAR, PENINSULA DE BRUNSWICK, DEBEN SER CONSIDERADOS COMO FORESTALES Y PROHIBE LA CORTA DE ARBOLES EN LOS LUGARES DE ESOS TERRENOS QUE SEÑALA, SUJETANDO SU EXPLOTACION A LAS NORMAS QUE EXPRESA
+Santiago, 19 de Abril de 1971.- Hoy se decretó lo que sigue:
+Núm. 147.- Vistos: lo manifestado por la Dirección de Turismo y por el Servicio Agrícola y Ganadero, en sus oficios Nºs. 30 y 3.438, respectivamente, ambos del año en curso; los demás antecedentes adjuntos a dichos oficios; el decreto supremo del Ministerio de Tierras y Colonización Nº 4.362, Ley de Bosques, publicado en el Diario Oficial de 31 de Julio de 1931, modificado por las leyes números 15.066 y 17.286; lo dispuesto en el artículo 56º, de la ley número 15.020, de 27 de Noviembre de 1962; la ley Nº 16.640, de 28 de Julio de 1967; el DFL Nº 294, de 5 de Abril de 1960, y
+Considerando:
+Que, la Hoya Hidrográfica de la Laguna del Parrillar, de la Península de Brunswick, constituye la única fuente segura de abastecimiento de agua para las necesidades presentes y futuras de la ciudad de punta Arenas y sus alrededores;
+Que, es necesario asegurar el normal abastecimiento de agua potable para las ciudades y poblaciones;
+Que, por otra parte, los bosques existentes en los terrenos adyacentes a dicha Hoya Hidrográfica, además de la contribución natural que prestan al mantenimiento de agua en la citada laguna, constituyen un hermoso lugar de atracción turística, y
+Que, en consecuencia, no solo se hace indispensable proteger los recursos naturales de ese lugar, sino que también, es necesario prohibir la corta irracional e indiscriminada de los árboles existentes en esos terrenos, sujetando, su explotación, a la fiscalización y control de los Servicios Técnicos del Estado correspondientes.
+Decreto:
