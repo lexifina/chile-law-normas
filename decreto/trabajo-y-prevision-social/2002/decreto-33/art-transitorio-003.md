@@ -1,0 +1,1 @@
+Artículo 3º: Mientras no se contemple en la planta de la Defensoría Penal Pública el cargo de Jefe del Servicio de Bienestar, las referencias que el Reglamento hace a éste se deberán entender efectuadas a quienes se asigne dicha función, en conformidad a las normas vigentes.
