@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Andrés Chadwick Piñera, con fecha 01 de septiembre de 1989, al cargo de Miembro de la Tercera Comisión Legislativa, para el cual fue designado mediante Resolución No. 82 exenta, de 04 de marzo de 1986.
