@@ -1,0 +1,3 @@
+1º.- Nómbrase a contar del 20 de mayo de 2003, a don Danilo Núñez Izquierdo (RUT Nº 11.638.426-4), profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana (Santiago).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación y Cooperación (Serplac Metropolitana).
