@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "FEDERACION DE JUBILADOS Y MONTEPIADAS DE LOS FERROCARRILES DEL ESTADO", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fecha treinta de Agosto de mil novecientos sesenta y ocho otorgada ante el notario de Santiago don Jaime García Palazuelos, y veintitrés de Septiembre de mil novecientos sesenta y nueve otorgada ante el Notario de esta misma ciudad don Sergio Rodríguez Garcés.
