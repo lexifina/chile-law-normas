@@ -1,0 +1,1 @@
+Artículo 9º: Las organizaciones comunitarias deberán postular sus proyectos utilizando el formulario tipo FONDEVE Anexo Nº 1, que forma parte, del presente Reglamento, entregando un original y una fotocopia.

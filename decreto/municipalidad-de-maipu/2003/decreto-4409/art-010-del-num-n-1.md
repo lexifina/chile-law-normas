@@ -1,0 +1,1 @@
+Artículo 10º: Los proyectos deberán presentarse en el formulario FONDEVE correspondiente que se entregará en el Departamento de Organizaciones Comunitarias, dentro del o los plazos que el municipio fije anualmente y se inscribirá en un registro que existirá para este efecto. Una copia del formulario quedará en poder del interesado.

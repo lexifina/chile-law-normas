@@ -1,0 +1,1 @@
+Artículo 21º: Las organizaciones comunitarias territoriales favorecidas procederán a firmar un convenio con la Municipalidad que considere en especial las características del proyecto y su ejecución. Sólo a partir de la fecha del decreto de pago, se aceptarán boletas y facturas de rendición.
