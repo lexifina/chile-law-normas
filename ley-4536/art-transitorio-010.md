@@ -1,0 +1,1 @@
+Art. 10. Se faculta al Presidente de la República para que invierta hasta la suma de 100,000 pesos, en los gastos que demande el cumplimiento de esta ley, entendiéndose que esta autorización rige desde la publicación de la ley en el Diario Oficial."
