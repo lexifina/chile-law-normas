@@ -1,0 +1,1 @@
+Artículo transitorio: Facúltase al Presidente de la República para que por una sola vez y mediante decreto del Ministerio de Hacienda, fije la Planta del personal de la Junta de Administración y Vigilancia de la Zona Franca de Iquique.
