@@ -1,0 +1,2 @@
+Por resolución No. 233, de 26 de Febrero de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica la resolución No.
+1.792 de 1989, de esta Subsecretaría, que autorizó a SOCIEDAD PESQUERA QURBOSA, RUT No. 81.342.600-5, domiciliada en la ciudad de Talcahuano, para desarrollar actividades pesqueras extractivas, en orden a sustituir en el numeral 12 la expresión "resolución 261" por "resolución 621".
