@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Eduardo Adolfo Mordojovic Soto, RUN. 6.165.960-9, en el cargo de Director del Servicio de Salud Llanquihue - Chiloé - Palena, grado 4° E.U., 40% deasignación de responsabilidad superior y 80% de asignación profesional, en calidad de titular a contar del 01 de Noviembre de 1985.
+2.- Declarase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Mordojovie Soto sirvió el cargo de Secretario Ministerial de Salud de la Región de Los Lagos, en calidad de suplente desde el 17 de Junio y hasta el 15 de Octubre de 1985.
+4.- Cárguese el gasto correspondiente a los Items 21-01001, y 21-02-006 y 21-02-002 del Presupuesto del Servicio de Salud Llanquihue - Chiloé - Palena.
