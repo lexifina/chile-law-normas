@@ -1,0 +1,1 @@
+Artículo 10º: Las solicitudes de subvención una vez evaluadas serán presentadas para los efectos contemplados en el artículo 65º, letra g), de la ley Nº 18.695 por el Alcalde al Concejo a más tardar la última sesión ordinaria del mes de diciembre del año calendario.

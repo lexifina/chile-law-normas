@@ -1,0 +1,1 @@
+Artículo 11º: Las subvenciones aprobadas se entregarán a partir del mes de enero del año siguiente, de acuerdo a la disponibilidad financiera, debiendo elaborar el flujo de pago de éstas la Secretaría Comunal de Planificación en conjunto con la Dirección de Administración y Finanzas.
