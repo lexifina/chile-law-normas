@@ -1,0 +1,1 @@
+Artículo 2.o Se declara que el beneficio contemplado en el artículo 10 de la ley N.o 11.987 favorece también a los funcionarios que se encontraban retirados a la fecha de la vigencia del D.F.L. N.o 299, del año 1953, siempre que cumplieren con los demás requisitos legales.

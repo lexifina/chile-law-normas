@@ -1,0 +1,1 @@
+Artículo 7.o Para el cumplimiento de las nuevas destinaciones originadas por el encasillamiento del personal de las plantas fijadas en el artículo 1.o, otórgase la suma de E° 10.000 con cargo a los recursos de la presente ley.

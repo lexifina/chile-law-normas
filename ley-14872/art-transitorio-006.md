@@ -1,0 +1,1 @@
+Artículo 6.o Los aumentos de remuneraciones que experimenten los funcionarios como resultado de su encasillamiento en las Plantas fijadas en los artículos 1.o y 11.o, son sin perjuicios de las asignaciones y bonificaciones que les corresponden por leyes anteriores que rigen para toda la Administración Pública.
