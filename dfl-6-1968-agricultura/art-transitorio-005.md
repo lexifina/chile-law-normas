@@ -1,1 +1,0 @@
-Artículo 5° Los procedimientos judiciales de saneamiento iniciados a la fecha de publicación de este texto legal, y en los cuales ya se hubiere solicitado la recepción de la causa a prueba, continuarán su tramitación en conformidad a las normas del cuerpo legal que regía a la fecha de su iniciación.
