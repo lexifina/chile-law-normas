@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro Secretario General de Gobierno don José Joaquín Brunner Ried, por el período comprendido entre el 24 y el 28 de febrero de 1997, ambas fechas inclusive.
