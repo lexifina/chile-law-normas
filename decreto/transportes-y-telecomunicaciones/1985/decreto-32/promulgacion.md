@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese. AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones, Ricardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Italo Seccatore Gómez, Coronel, Subsecretario de Telecomunicaciones.
