@@ -1,0 +1,2 @@
+Por resolución No. 1.352 de 26 de Noviembre de 1987 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Compañía Pesquera y Naviera Proaustral Limitada, domiciliada en Puerto Aysén, para ampliar las actividades pesqueras autorizadas por la Resolución No. 527, de 1987, de esta Subsecretaría, en orden a procesar en la planta industrial ubicada en calle Los Mañíos No.
+38, Puerto Montt, en las líneas de elaboración de congelado y fresco, además de los recursos hidrobiológicos autorizados por la citada Resolución, el Erizo.
