@@ -1,0 +1,1 @@
+"Artículo único. Del mayor rendimiento de las Cuentas C-11 y D-2-a del Cálculo de Entradas del Presupuesto de 1959, destínase la suma de $ 20.000.000 para el Cuerpo de Bomberos de Vallenar y de $ 4.000.000 para el Cuerpo de Bomberos de Chañaral."
