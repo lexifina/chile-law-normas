@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA A DON BENITO JESUS GONZALEZ LOPEZ, COMO RECTOR DE LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION
+Núm. 583.- Santiago, 16 de octubre de 2000.- Visto: Lo dispuesto en el D.F.L. Nº1, de 1986, de Educación; leyes Nºs 18.834 y 19.305; decreto supremo de Educación Nº 298 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; Ord. Nº 1.028 de 12 de octubre de 2000 de Jefe División Jurídica del Ministerio Secretaría General de la Presidencia, y oficio reservado Nº 64 de 29 de septiembre de 2000 de Rector de la citada Universidad,
+D e c r e t o:
