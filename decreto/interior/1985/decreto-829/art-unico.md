@@ -1,0 +1,1 @@
+Artículo único.- Concédese el auspicio del Supremo Gobierno a la "VII Bienal Internacional de Arte Valparaíso 1985", organizada por la I. Municipalidad de Valparaíso y que será inaugurada el 31 de Octubre del año en curso.
