@@ -1,2 +1,2 @@
-Tómese razón, comuníquese, publíquese e insértese en la recopilación correspondiente de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel Schweitzer Speisky, Ministro de Justicia.- Jorge Cauas Lama, Ministro de Hacienda.
+Tómese razón, comuníquese, publíquese e insértese en la recopilación correspondiente de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel Schweitzer Speisky, Ministro de Justicia.- Jorge Cauas Lamas, Ministro de Hacienda.
 Lo que transcribo para su conocimiento.- Le saluda atentamente.- Mario Duvauchelle Rodríguez, Capitán de Navío, JT, Subsecretario de Justicia.
