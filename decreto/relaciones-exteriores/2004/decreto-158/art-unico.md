@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Modificatorio del Acuerdo con Japón sobre una Donación para el suministro de equipos fotográficos y de análisis científico al Centro Nacional de Conservación y Restauración, que prorroga el período para hacer la donación hasta el 31 de marzo de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
