@@ -1,0 +1,1 @@
+Artículo 5° Declárase para los efectos del anticipo de $30.000 que concedió el artículo 2° de la ley N° 12,405, que los funcionarios de las instituciones semifiscales han percibido legalmente dicho anticipo.

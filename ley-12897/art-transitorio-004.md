@@ -1,0 +1,2 @@
+Artículo 4° Facúltase al Consejo de la Caja de Previsión de Empleados Particulares para vender a sus actuales ocupantes las casas construídas en la Población "José Santos Ossa" de la ciudad de Santiago, actualmente dadas en arriendo al personal secundario de esta Institución.
+Estas casas se venderán por el valor comercial de cada una de ellas, que será determinado por el Departamento Técnico de la Caja, y su pago se ajustará a las mismas normas que rigen los pagos de los préstamos hipotecarios.
