@@ -1,0 +1,7 @@
+REGULA APLICACIONES AEREAS DE AGROQUIMICOS EN LA
+SEPTIMA REGION
+(Resolución)
+Núm. 568.- Talca, 14 de septiembre de 1999.- Vistos: Estos antecedentes; lo informado por el Departamento Programas sobre el Ambiente del Servicio de Salud del Maule; D.F.L. Nº 725/68 que aprobó el Código Sanitario, Arts. 3º, 7º, 29º, 82º, 90º, 91º, 92º y 93º y demás pertinentes del Código Sanitario; ley Nº 16.744 sobre Accidentes del Trabajo y Enfermedades Profesionales, decreto supremo Nº 745/92 sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo; decreto supremo Nº 105/98 del Ministerio de Salud.
+Considerando: El planteamiento de la Sociedad Nacional de Agricultura, en reunión sostenida con los señores Ministro de Salud y Agricultura, el Ord. Nº 02140 del 19 de marzo de 1999 del Servicio Agrícola y Ganadero y carta de fecha 6 de mayo de 1999 de la Empresa Helicópteros del Pacífico que remiten observaciones a la resolución Nº 4.270 de fecha 20 octubre de 1999 del Servicio de Salud O'Higgins, en orden a contar con una resolución que regule las aplicaciones aéreas de agroquímicos en la Séptima Región, y así cautelar la reducción de los riesgos inherentes al procedimiento y su impacto en salud humana, animal y al medio ambiente.
+Teniendo presente: Las facultades que me confieren el decreto ley Nº 2.763/79, decretos supremos Nº 42/86 y 169/98 del Ministerio de Salud.
+R e s u e l v o:
