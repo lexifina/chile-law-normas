@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por el término de diez años, y a contar desde el 1.o de Enero de 1929, a la viuda e hijos del ex-Inspector de Tesorerías Municipales, don Luis Dell'Orto, una pensión de gracia igual a la pensión de montepío que les habría correspondido en conformidad a las disposiciones del decreto-ley número 767, de 17 de Diciembre de 1925.
