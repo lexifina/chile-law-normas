@@ -1,7 +1,6 @@
 1º Fíjanse al interior de las zonas urbanas de las comunas de Concepción, Chiguayante y San Pedro, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar y salir de los terminales de buses y recintos especialmente habilitados que se señalan:
 1. DESDE Y HACIA RUTA 160
-a) Terminal Ardea y Recintos Habilitados de los
-sectores de Collao y Nonguén
+a) Terminal Ardea y Recintos Habilitados de los sectores de Collao y Nonguén
 Salida => Terminal/Recinto Habilitado-Collao-Los
 Carrera-Tucapel-M. Rodríguez-Serrano-
 Cruz-A. Prat-21 Mayo-J. Alessandri-Ruta
@@ -36,11 +35,19 @@ Mayo-J. Alessandri-Ruta 160.
 Acceso => Ruta 160-J. Alessandri-21 Mayo-A. Prat-
 Rotonda M. Rodríguez-M. Rodríguez-
 Lincoyán-Terminal.
-e) Recinto Habilitado de Vega Monumental.
-Salida => Recinto Habilitado-21 Mayo-J.
-Alessandri-Ruta 160.
-Acceso => Ruta 160-J. Alessandri-21 Mayo-
-Recinto Habilitado.
+e. Recinto Habilitado de Vega Monumental
+Salida = Recinto Habilitado - J. Alessandri -
+Autopista - Av. Alonso de Ribera -
+J.M. García - Rotonda Bonilla -
+Irarrázabal - Los Carrera - Colo
+Colo - Bulnes - C. Henríquez - J.M.
+García - Rotonda Bonilla - Bonilla -
+Ruta 148 y Ruta O 50.
+Acceso = Ruta 148 y O50 - Bonilla - Rotonda
+Bonilla - Irarrázabal - Los Carrera
+- Colo Colo - Bulnes - C. Henríquez
+- Av. Alonso de Ribera - Autopista -
+J. Alessandri - Recinto Habilitado.
 2. DESDE Y HACIA RUTA 148 Y O 50
 a) Terminal Ardea y Recintos Habilitados de los
 sectores de Collao y Nonguén
