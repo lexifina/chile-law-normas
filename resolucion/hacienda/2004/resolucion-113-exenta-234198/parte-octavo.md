@@ -1,0 +1,1 @@
+Artículo octavo: En todo lo no previsto por la presente resolución será plenamente aplicable lo dispuesto en la ley 18.575 y el decreto supremo 26, de 2001, del Ministerio Secretaría General de la Presidencia y en las demás leyes o reglamentos especiales aplicables en la materia.
