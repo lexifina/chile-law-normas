@@ -1,0 +1,3 @@
+DEROGA RESOLUCION No. 156, DE 1986, Y DISPONE MERCANCIAS QUE DEBEN SER EMBARCADAS O DESEMBARCADAS EN FORMA DIRECTA
+Núm. 422.- Valparaíso, 18 de Abril de 1988.- Vistos: La necesidad de actualizar y racionalizar el uso de las áreas descubiertas de almacenamiento para aquellas mercancías, que en atención a su naturaleza crean problemas de almacenamiento debido al gran incremento en los flujos de transferencia, en las áreas de depósito de los recintos portuarios de la Administración del Puerto de Valparaíso, lo dispuesto en el Art. No. 54 del DS (TT y TT) No. 198 de fecha 10.09.81 publicado en el Diario Oficial de fecha 23.11.81, dicto la siguiente:
+Resolución:
