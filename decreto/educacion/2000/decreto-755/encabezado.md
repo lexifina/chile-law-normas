@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL A LA MUSICA CHILENA ''PRESIDENTE DE LA REPUBLICA - 2000'', GENERO MUSICA FOLCLORICA, A DON AMADOR HUMBERTO CARDENAS PAREDES
+Núm. 755.- Santiago, 20 de diciembre de 2000.- Visto: Lo dispuesto en la ley Nº19.651, de Presupuesto del Sector Público para el año 2000; decreto supremo de Educación Nº395 de 12 de julio de 2000; Acta de Sesión de Jurado para discernir el Premio a la Música Chilena ''Presidente de la República'' género Música Folclórica, de 18 de diciembre de 2000; resolución Nº520, de 1996, de la Contraloría General de la República, y en los artículos 32 Nº8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
