@@ -1,0 +1,1 @@
+Apruébase la reforma de los estatutos de la Cooperativa de Energía Eléctrica Talca Ltda., cuya existencia fue autorizada por Decreto Nº 616, de 1956, del Ministerio de Economía; en los términos que da testimonio la escritura pública suscrita con fecha 14 de Agosto de 1996, ante el Notario Público de la ciudad de Talca, don Ignacio Vidal Domínguez.
