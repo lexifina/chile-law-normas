@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Avina-Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de marzo de 2003, 12 de marzo de 2004 y el instrumento protocolizado bajo el Nº 4.534/2003, con fecha 25 de marzo de 2003, otorgados en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
