@@ -1,0 +1,3 @@
+MODIFICA LEY N° 18.575, ORGANICA CONSTITUCIONAL DE BASES GENERALES DE LA ADMINISTRACION DEL ESTADO Y LA LEY N° 18.834 ESTATUTO ADMINISTRATIVO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley

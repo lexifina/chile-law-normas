@@ -1,0 +1,4 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica Ley N° 18.575, Orgánica Constitucional de bases Generales de la Administración del Estado y la Ley N° 18.834, Estatuto Administrativo.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que este Tribunal ejerciera el control de su constitucionalidad y que por sentencia de 8 de marzo de 1990 declaró:
+1.- Que las disposiciones contenidas en el número 1 del Artículo 1° del proyecto remitido, son constitucionales.
+2. Que no corresponde a este Tribunal pronunciarse sobre las disposiciones contenidas en el número 2 del Artículo 1°, Artículo 2° y Artículo 1° y 2° transitorios del proyecto remitido por versar sobre materias que no son propias de ley orgánica constitucional, sino de ley común.- Rafael Larraín Cruz, Secretario.
