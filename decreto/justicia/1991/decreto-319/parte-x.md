@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de las Ciencias Vegetales en América Latina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 28 de septiembre de 1990, otorgada ante el Notario Público de Santiago, don Sebastián Aninat Salas, suplente de don Alvaro Bianchi Rosas.
