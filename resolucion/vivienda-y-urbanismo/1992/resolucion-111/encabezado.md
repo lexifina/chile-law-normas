@@ -1,0 +1,3 @@
+FIJA PARA LA REGION METROPOLITANA DISTRIBUCION DE VIVIENDAS QUE SEÑALA SEGUN ALTERNATIVAS DE POSTULACION Y LIMITA PARTICIPACION EN PROCESO DE SELECCION EN COMUNAS QUE INDICA (CORRESPONDIENTES A LA 18a SELECCION) Santiago, 9 de Marzo de 1992.- Hoy se resolvió lo siguiente:
+Núm. 111.- Visto: Lo dispuesto en el inciso 2° del Art. 9° y en el inciso cuarto del Art. 10° del D.S. N° 62 (V. y U.) de 1984, que reglamenta el sistema de postulación, asignación y venta de viviendas destinadas a la atención de situaciones de marginalidad habitacional, y el Art. 21, inciso 4° de la ley N° 16.391, dicto la siguiente:
+Resolución:
