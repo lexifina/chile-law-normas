@@ -1,0 +1,2 @@
+II. LLEGADA A CHILE DE UN DIPLOMATICO ESTRANJERO
+5.º Al tener noticia de la próxima llegada de un Ministro Diplomático acreditado en Chile, el Ministerio de Relaciones Esteriores impartirá las órdenes necesarias para que las autoridades respectivas -de Valparaíso, si el arribo tiene lugar por esa vía, o de los Andes, si ocurre par la vía andina- le den la bienvenida en nombre del Gobierno i pongan a su disposicion un departamento especial en el tren en que el diplomático desee seguir viaje a Santiago.
