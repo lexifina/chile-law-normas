@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº 615, de 26 de enero del 2001, se ha aprobado al Colegio ''La Maisonnette'' de Vitacura, Santiago, Plan de Estudio para los cursos de la Enseñanza Media, el que se aplicará a partir del año escolar 2001.
