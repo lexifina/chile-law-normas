@@ -1,1 +1,0 @@
-Art. 2.o La presentación de Listas, ternas o propuestas que hubiere necesidad de hacer antes del 1.o de Marzo de 1928, se conformarán a las disposiciones legales vigentes a la fecha de este Reglamento.
