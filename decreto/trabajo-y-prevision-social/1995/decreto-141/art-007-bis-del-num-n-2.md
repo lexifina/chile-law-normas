@@ -1,3 +1,4 @@
 Artículo 7º bis. La adquisición de cristales ópticos DTO 19, TRABAJO lentes de contacto para el afiliado será financiada en su totalidad por el Servicio de Bienestar; para los demás beneficiarios el beneficio alcanzará a un 50% de su valor. La adquisición de marcos de anteojos para el afiliado y los demás beneficiarios, se bonificará en el monto que anualmente determine el Servicio de Bienestar.
 La adquisición de audífonos y aparatos ortopédicos para el afiliado y resto de los beneficiarios, será bonificada en un 50% de su valor.
 Los beneficios antes indicados se otorgarán una vez al año, conforme al monto máximo que anualmente determine el Servicio de Bienestar, de acuerdo a las disponibilidades presupuestarias.
+Para hacer uso de la bonificación de cristales ópticos o lentes de contacto, deberán haber transcurrido, a lo menos, 12 meses desde la última bonificación.
