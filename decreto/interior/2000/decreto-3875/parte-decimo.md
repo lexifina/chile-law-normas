@@ -1,1 +1,1 @@
-Artículo Décimo: No podrán postular a este fondo nacional concursable las personas jurídicas de derecho privado que al momento de presentar el proyecto se encuentren declaradas en quiebra.
+Artículo Décimo: No podrán postular a este fondo nacional concursable las personas jurídicas de derecho privado que al momento de presentar el proyecto se encuentren declaradas en quiebra o bien se encuentren en mora en el cumplimiento de sus obligaciones con terceros, en cesación de pagos o manifiesta insolvencia.
