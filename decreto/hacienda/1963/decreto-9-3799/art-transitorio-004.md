@@ -1,0 +1,1 @@
+Artículo 4.o- Las primeras designaciones a que se refieren los artículos 26 y 27 del presente decreto deberán hacerse dentro de los sesenta días hábiles siguientes a la fecha en que éste entre en vigor.
