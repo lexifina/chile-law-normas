@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al cineasta griego Konstantinos Gavras, conocido artísticamente como Constantin Costa-Gavras, por su valiosa y galardonada trayectoria en el ámbito cinematográfico, reconocida mundialmente.
