@@ -1,0 +1,1 @@
+Artículo 2°- Una vez cumplido lo dispuesto en los incisos primero y segundo del artículo anterior, el remanente de los fondos que se encuentren depositados en la cuenta señalada en el artículo 7° del decreto ley N° 1.014, de 1975, pasará a incrementar los fondos generales de la Nación.
