@@ -1,0 +1,1 @@
+Artículo segundo.- A contar de la fecha de vigencia de esta ley, la mujer que fue incapaz por estar casada en sociedad conyugal, dejará de serlo para todos los efectos del Código Civil y demás Códigos y leyes especiales y responderá de sus actos con los bienes que administre de acuerdo con los artículos 150, 166 y 167.
