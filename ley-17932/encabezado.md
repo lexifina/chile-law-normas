@@ -1,0 +1,2 @@
+INSTITUYE EN FAVOR DE LA FUNDACION "NIÑO Y PATRIA" REUNIONES HIPICAS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su
