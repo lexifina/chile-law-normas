@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 55, DE 1994
+Núm. 75.- Santiago, 2 de agosto de 2004.- Visto: lo dispuesto en el artículo 56 de la Ley Nº 18.290; en el artículo 3º de la Ley Nº 18.696; lo prescrito en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; lo señalado en el Decreto Supremo Nº 1.111, de 1984, del Ministerio de Justicia; lo establecido en el Decreto Supremo Nº 55, de 1994, del Ministerio de Transportes y Telecomunicaciones, y en la demás normativa pertinente.
+Considerando:
+1. Que según lo establecido en el artículo 4º del Decreto Supremo 1.111, de 1984, del Ministerio de Justicia, cuando se trate de camiones y tractocamiones cuyo peso bruto vehicular sea igual o superior a 3.860 kilogramos, deberá certificarse si se trata de un vehículo armado utilizando sólo piezas nuevas o han sido utilizadas piezas usadas, de acuerdo a las normas que establezca el Ministerio de Transportes y Telecomunicaciones, y
+2. Que es necesario reforzar la capacidad de control del cumplimiento de las normas de emisión establecidas en el Decreto Supremo Nº 55, de 1994, del Ministerio de Transportes y Telecomunicaciones, que establece normas de emisión a vehículos motorizados pesados que indica,
+Decreto:
