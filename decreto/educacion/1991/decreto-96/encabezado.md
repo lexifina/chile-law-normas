@@ -1,0 +1,11 @@
+APRUEBA CONVENIO ENTRE EL MINISTERIO DE EDUCACION Y LA DIRECCION GENERAL DE CARABINEROS PARA DESARROLLAR EN CONJUNTO CURSOS DE FORMACION DE PROFESORES MONITORES EN TRANSITO
+Núm. 96.- Santiago, 03 de Abril de 1991.- Considerando:
+1°.- Que en el desplazamiento diario de personas y vehículos, tanto en los centros urbanos como en las carreteras del país, se advierte claramente un elevado número de accidentes de tránsito, que causan graves daños en las personas y en los bienes, afectando con ello seriamente a la economía nacional;
+2°.- Que esta situación obliga a las autoridades del Estado a adoptar medidas eficaces que permitan reducir, al menos, el elevado número de accidentes y su repercusión negativa en las distintas actividades nacionales;
+3°.- Que, entre estas medidas, ocupa un lugar preferente lo relacionado con las normas que, tanto los peatones como los conductores de vehículos deben observar en la circulación, y el conocimiento de una técnica que la experiencia en la materia ha permitido elaborar en lo que se refiere a la prevención de riesgos en estos accidentes;
+4°.- Que en la enseñanza de estas normas cuyo conocimiento permita formar hábitos desde la edad escolar corresponde un rol fundamental al Ministerio de Educación, por el carácter educativo que ellas tienen;
+y, por la naturaleza de sus funciones y por la función directiva y orientadora en lo que a materias de tránsito se refiere, la acción que desarrolle el Ministerio de Educación está íntimamente relacionada con aquella que corresponde a Carabineros de Chile;
+5°.- Que, por lo tanto, la ejecución de un programa coordinado y conjunto orientado a formar personal especializado en accidentes del tránsito y prevención de los riesgos que esta actividad involucra, entre el Ministerio de Educación y la Dirección General de Carabineros de Chile, debe producir resultados positivos y, por consiguiente, una disminución de estos accidentes; y
+Visto:
+Lo dispuesto en los Artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile de 1980; Artículos 2° y 4° de la Ley N° 18.962, de 1990; Artículos 1° y 4° de la Ley N° 18.956, de 1990 y la Resolución N° 1050, de 1980, de la Contraloría General de la República.
+Decreto:
