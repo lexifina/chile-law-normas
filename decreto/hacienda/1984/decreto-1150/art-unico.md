@@ -1,0 +1,1 @@
+Artículo único: Suspéndese por un año, contado desde la fecha de publicación en el Diario Oficial del presente decreto, la preferencia arancelaria otorgada por Chile a Perú en el Acuerdo de Alcance Parcial N° 28, para la Partida NABALALC 17.01.1.03.
