@@ -1,0 +1,2 @@
+Desígnase a las personas que se indica, como integrantes del Consejo de la Empresa de Abastecimiento de Zonas Aisladas en representación del Presidente de la República:
+1.- Jorge Arancibia Muñoz, RUT No. 490.868-6 2.- José Mamerto Contreras, RUT No. 2.985.702-4 3.- Luis Guillermo Vásquez Ubeda, RUT No. 4.843.682-K 4.- José Antonio Abalos Konig, RUT No. 6.224.353-8 5.- Sergio Barría Pérez, RUT No. 3.975.621-8.
