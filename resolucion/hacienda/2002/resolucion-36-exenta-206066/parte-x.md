@@ -1,0 +1,2 @@
+1.- Reemplázase en el Anexo Nº 1, de la resolución exenta Nº 7.211, de 1998 el Modelo de Certificado Nº 7, Sobre Intereses u Otras Rentas por Operaciones de Captación de Cualquier Naturaleza, por el Modelo de Certificado Nº 7, que se adjunta como Anexo Nº 1, a la presente resolución.
+2.- La presente resolución regirá a contar del Año Tributario 2003, respecto de los Certificados que deben emitirse por intereses u otras rentas pagadas o abonadas en cuenta durante el año comercial 2002 y siguientes.
