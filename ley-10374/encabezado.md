@@ -1,0 +1,3 @@
+AUTORIZA A LAS CAJAS QUE DETALLA PARA OTORGAR PRESTAMOS AL SERVICIO MEDICO NACIONAL DE EMPLEADOS POR LA CANTIDAD QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
