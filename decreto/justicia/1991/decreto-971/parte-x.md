@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Evangélica el Amor de Cristo la Verdad", Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de noviembre de 1989 y 10 de julio de 1991, otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
