@@ -1,0 +1,9 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE PUERTO MONTT, SECTOR POBLACION FRESIA
+(Resolución)
+Núm. 73 afecta.- Puerto Montt, 15 de noviembre de 2000.- Vistos:
+a) El decreto exento Nº 3.021, de 12/06/2000, de la I. Municipalidad de Puerto Montt, por el cual se aprueba la modificación al plan regulador comunal de esta comuna, según el plano código PMO-M-03-97, denominado ''Modificación Plan Regulador Comunal de Puerto Montt-Sector Población Fresia'', elaborado a escala 1:5.000, por la I. Municipalidad de Puerto Montt;
+b) La Res. Ex. Nº 710, de 28/09/99, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el informe técnico del 23/09/99, del Jefe del DDUI, de esa Seremi y el Informe Técnico Complementario de fecha 25/07/00, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Puerto Montt, en el Sector Población Fresia;
+c) El oficio Nº 954, de 01/08/00, del Seremi de Vivienda y Urbanismo de esta Región, por el que se remiten los antecedentes antes indicados;
+d) El certificado Nº 78, de 30/10/00 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 100, de 26/10/00, el Core aprobó la modificación al Plan Regulador Comunal de Puerto Montt-Sector Población Fresia;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por DS Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra ''o'' y 36 letra ''c'' de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en las Res. 55 y 456 de 1992, de la Contraloría General de la República y el DS 1.573 del 11 de marzo de 2000 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
