@@ -1,0 +1,1 @@
+Art. 4º El Director del Servicio de Salud, cuando corresponda, mediante Resolución Exenta, dispondrá el llamado a concurso utilizando el sistema de oposición de antecedentes y, señalará los cargos a proveer, las bases del proceso de selección, los integrantes del Comité de Selección y de apelación de dicho concurso y sus suplentes.
