@@ -1,0 +1,1 @@
+Artículo 1°- Las personas actualmente acreedoras a la pensión vitalicia derivada del otorgamiento de un premio nacional la continuarán percibiendo sin la limitación a que se refería el artículo 8° de la ley N° 17.595.
