@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de ciento cincuenta mil pesos al ítem 1 de la partida 7.a del presupuesto de Marina vijente para atender a las reparaciones e instalaciones en los buques de la Armada, Arsenales i demas departamentos de Marina, embarcaciones menores i adquisiciones de éstas.
