@@ -1,0 +1,1 @@
+Artículo 5°- Facúltase al Presidente de la República para fijar el texto definitivo y refundido del Código Orgánico de Tribunales, de sus modificaciones posteriores y de las que se le introducen por la presente ley.".
