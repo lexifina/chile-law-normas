@@ -1,0 +1,3 @@
+Artículo cinco: Las tasas que deberán pagar los usuarios por estacionamientos en las calles y accesos de las playas permitidos, será la suma de $500.-
+(Quinientos pesos) por cada media hora, hasta un máximo de $2.500.- (Dos mil quinientos pesos) de lunes a viernes; y de $500.- (Quinientos pesos) la media hora, hasta un máximo de $5.000.- (Cinco mil pesos), los días sábados, domingos y festivos.
+El pago deberá efectuarse al inspector o funcionario municipal habilitado por el Municipio, o al empleado designado por el concesionario o titular del permiso, quienes otorgarán el correspondiente recibo o boleta.
