@@ -1,0 +1,1 @@
+Anótese, tómese razón y comuníquese.- "Por orden del Director", Alejandro Barría Naumann, Director Regional. Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Wilna Guaita Chiappa, Secretaria Regional.
