@@ -1,0 +1,9 @@
+Modifícase el Reglamento de Farmacias, Droguerías, Almacenes Farmacéuticos y Botiquines Autorizados, aprobado por el decreto supremo Nº 428, de 26 de Septiembre de 1975, del Ministerio de Salud, en la siguiente forma:
+a) Substitúyese el epígrafe "Artículo transitorio" por "Disposiciones Transitorias";
+b) Substitúyese al artículo único transitorio por el siguiente:
+"Artículo 1º.- Los Aprendices y Auxiliares de Farmacia que no reemplazaron sus carnets por los correspondientes a Auxiliares de Farmacia de Segundo y de Primer Grado, respectivamente, en el plazo que señalaba el artículo único transitorio del decreto supremo Nº 428, de 1975, podrán realizar los trámites pertinentes dentro de los ciento ochenta días siguientes a la publicación del presente decreto".
+c) Agrégase el siguiente artículo transitorio:
+Artículo 2º.- Autorízase, por única vez, durante el lapso señalado en el artículo anterior, para que los requisitos de las letras c) y d) del artículo 97º, necesarios para obtener la calidad de "Práctico en Farmacia", se entiendan cumplidos por los siguientes:
+"c) Haber rendido satisfactoriamente el Segundo Año de Enseñanza Media o estudios equivalentes, calificados por el Ministerio de Educación";
+"d) Tener la calidad de Auxiliar de Farmacia de Segundo y de Primer Grado y haberse desempeñado entre ambas calidades durante diez años como mínimo, uno de los cuales, a lo menos, debe ser como Auxiliar de Farmacia de Primer Grado.
+"Sin embargo, aquellos que hubieren rendido satisfactoriamente el Cuarto Año de Enseñanza Media o estudios equivalentes, calificados por el Ministerio de Educación, sólo se les exigirá haberse desempeñado entre ambas calidades durante cinco años como mínimo, debiendo, en todo caso, tener, a lo menos, un año como Auxiliar de Farmacia de Primer Grado".
