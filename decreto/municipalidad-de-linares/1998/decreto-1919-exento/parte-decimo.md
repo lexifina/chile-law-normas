@@ -1,0 +1,7 @@
+Décimo: ''Los permisionarios de ocupación de estos espacios públicos, estarán afectos al pago que por tal ocupación se establece en este artículo, pago que deberán enterar en arcas municipales anualmente, dentro de los treinta días siguientes a la fecha de notificación del decreto alcaldicio que conceda la autorización, a través del administrador o representante que designen en la respectiva solicitud de cierro.
+''El no pago de este derecho, pondrá término al permiso concedido.''
+Los derechos municipales a pagar se calcularán según el avalúo fiscal promedio de las viviendas que se ubiquen en la calle o pasaje cuyo cierro se solicita, de acuerdo a la siguiente tabla:
+a.- Los solicitantes cuyas viviendas tengan como promedio un avalúo fiscal inferior a cien unidades tributarias mensuales, pagarán en conjunto un derecho equivalente a una unidad tributaria mensual.
+b.- Los solicitantes cuyas viviendas tengan como promedio un avalúo fiscal superior a cien U.T.M. e inferior a doscientas U.T.M., pagarán en conjunto un derecho equivalente a dos U.T.M.
+c.- Los solicitantes cuyas viviendas tengan como promedio un avalúo fiscal superior a doscientas U.T.M. e inferior a trescientas pagarán en conjunto un derecho equivalente a tres U.T.M.
+d.- Los solicitantes cuyas viviendas tengan como promedio un avalúo superior a trescientas U.T.M pagarán en conjunto un derecho equivalente a cuatro U.T.M.

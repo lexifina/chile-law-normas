@@ -1,0 +1,2 @@
+Octavo: ''Los permisionarios deberán permitir libre acceso a los funcionarios de servicios domiciliarios como por ejemplo, de electricidad, de agua potable y alcantarillado, de teléfonos, de correos, de TV cable, etc., que efectúen labores propias de sus respectivos servicios''.
+''Sin perjuicio de lo anterior, el cierro autorizado deberá permanecer abierto durante el día, esto es, desde las 07:00 y hasta las 20:00 horas, y durante la noche permanecerá cerrado, teniendo especial cuidado de asegurar, aun en estas condiciones, el libre acceso de las personas por estas calles.''
