@@ -1,1 +1,0 @@
-Artículo 3.o Las Municipalidades del país otorgarán patente a las industrias nuevas solamente cuando sus representantes legales presenten, aprobados por el Servicio Nacional de Salud, los planos referentes a las materias que contempla el presente Reglamento. Esta exigencia también se aplicará a la autorización de ampliación o modificación de industrias ya instaladas.
