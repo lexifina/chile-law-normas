@@ -1,0 +1,1 @@
+ARTICULO 25 .- Las avenidas, calles, pasajes y, en general todas las vías públicas que conforman la red vial del presente Plan Regulador, son las existentes y mantendrán sus actuales anchos entre líneas oficiales, a excepción de aquellas vías que, en calidad de vías estructurantes deban cumplir con las condiciones que se les asigne en los artículos 26 y 27 de esta Ordenanza.
