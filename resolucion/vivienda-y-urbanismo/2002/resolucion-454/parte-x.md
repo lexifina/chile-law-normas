@@ -1,0 +1,1 @@
+Derógase la resolución Nº 229 del 20 de marzo de 2002, que declara la Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción, a la sociedad "Rojas y Compañía Limitada" o "Laboratorio Tekno Vía Ltda.", con domicilio en calle Balmaceda Nº 11, comuna de Lo Espejo, de la ciudad de Santiago.
