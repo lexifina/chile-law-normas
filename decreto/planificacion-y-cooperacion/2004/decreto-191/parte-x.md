@@ -1,0 +1,1 @@
+Acéptase, a contar del 7 de octubre de 2004, la renuncia voluntaria presentada por don Marcelo Carvallo Ceroni (RUT Nº 9.698.611-4), al cargo de Subsecretario del Ministerio de Planificación y Cooperación.
