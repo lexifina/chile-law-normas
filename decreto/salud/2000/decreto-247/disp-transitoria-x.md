@@ -1,0 +1,1 @@
+Artículo transitorio.- Las prestaciones que a la fecha de publicación de la ley Nº19.650 se hubieren otorgado pero no han sido valorizadas o cobradas, serán bonificadas en el porcentaje que se encontraba vigente a la fecha del otorgamiento de la prestación.
