@@ -1,0 +1,2 @@
+Autorízase el enriquecimiento de los productos alimenticios Sulactín 16%, Sulactín 28%, Arroz con Leche B, Arroz con Leche A, Sémola con Leche A, Sémola con Leche B, Bavarois A, Flan B, Leche Cereal Arroz, Leche Sabor, Bebida Láctea 27%, Sulactín 27%, Budín B, Bavarois B, Gelly's, Mousse B, Batido y Flan A en la forma que a continuación se indica:
+NOTA: Ver cuadro en Diario Oficial N°35.934, pag.6, del viernes 5 de diciembre de 1997.-
