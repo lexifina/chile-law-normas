@@ -1,0 +1,1 @@
+Artículo tercero: El Ministerio de Transportes y Telecomunicaciones, previo informe del Secretario Regional respectivo, determinará las zonas a que se refiere el artículo 21 bis C inciso final, para efectos de hacer aplicable dicha norma a las concesiones vigentes.
