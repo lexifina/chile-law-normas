@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION EN DIAS QUE INDICA Y EXCEPTUA DE USO DISTINTIVO ESTATAL A VEHICULOS QUE SEÑALA DEL SERVICIO DE IMPUESTOS INTERNOS
+Núm. 308 exento.- Santiago, 11 de junio de 2003.- Vistos: El decreto ley Nº 799, de 1974; el decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 22 de enero de 2001; la resolución Nº 520, de 1996, de la Contraloría General de la República; los oficios Ords. Nº 818 de 11 de marzo y 2 de junio ambos de 2003, y la resolución exenta Nº 4.736, de 10 de diciembre de 2002, ambas del Servicio de Impuestos Internos.
+Considerando: Que, atendida la naturaleza de las funciones propias del Servicio de Impuestos Internos, se hace necesario que algunos de sus vehículos puedan mantenerse en circulación los días sábados en la tarde, domingos y festivos, como asimismo puedan circular sin el disco distintivo a que se refiere el artículo 3º del DL 799, de 1974.
+D e c r e t o:
