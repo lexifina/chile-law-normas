@@ -1,0 +1,1 @@
+Art. 1.° Las sociedades anónimas existentes en la actualidad i que no hayan sido aprobadas por especial acuerdo de la Lejislatura, solicitarán la autorizacion necesaria conforme a esta lei dentro de seis meses contados desde la fecha de su promulgacion.
