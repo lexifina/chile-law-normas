@@ -1,0 +1,1 @@
+1.- Prorrógase, a contar del 01 de Enero y hasta el 31 de Diciembre de 1990, la vigencia del Decreto Exento No. 725 de fecha 30.12.88, sobre Ordenanza Local de Derechos Municipales por Concesiones, Permisos y Servicios para la Comuna de Parral, publicado en el Diario Oficial del 20.01.89.
