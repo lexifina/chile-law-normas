@@ -1,0 +1,4 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO EN SUBSECTORES GEOGRAFICOS 15ª LA FLORIDA - TOBALABA Y 15 FLORIDA ALTA
+Santiago, 16 de Enero de 1991.- Hoy se decretó lo que sigue:
+Núm. 22.- Visto: Lo dispuesto en los artículos 2° y 9° de la ley No. 16.391 y 12 letra i) del DL No. 1.305 de 1976; los artículos 36 y 37 del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y construcciones; el artículo 557, de la Ordenanza General de construcciones y Urbanización ; el DS No. 143 (V. y U.), de 1990; el oficio No. 026837 de fecha 21 de Septiembre de 1990, de la Contraloría General de la República; los oficios Ord. N°s. 345 y 365, de 10 y 28 de Diciembre de 1990, respectivamente, ambos de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y los antecedentes que se acompañan,
+Decreto:
