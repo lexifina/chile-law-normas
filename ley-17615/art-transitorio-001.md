@@ -1,0 +1,1 @@
+Artículo transitorio.- Las nuevas autoridades nacionales, provinciales y locales, del Sindicato Unico de Trabajadores de la Educación, se elegirán dentro del plazo de un año contado desde la publicación de la presente ley.
