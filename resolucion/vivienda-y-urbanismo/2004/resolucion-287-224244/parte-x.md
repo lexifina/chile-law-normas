@@ -1,0 +1,1 @@
+Limítase a los postulantes residentes en la comuna de Chiguayante de la VIII Región del Bío-Bío, la participación en el proceso de selección para la asignación de 100 Viviendas Sociales Dinámicas sin Deuda ubicadas en la comuna de Chiguayante.
