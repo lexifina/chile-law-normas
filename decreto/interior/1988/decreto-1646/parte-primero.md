@@ -1,0 +1,7 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los Estatutos de los Centros de Madres que indica:
+- "Villa México", Unidad Vecinal N° 17 (ex-14), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior N° 1308 de 1970, y publicado en el Diario Oficial N° 27760 de 1970, Exp. 1334/70, Región Metropolitana.
+- "Javiera Carrera", Unidad Vecinal N° 23 (ex-16), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior N° 831 de 1971, y publicado en el Diario Oficial N° 27986 de 1971, Exp. 3625/71, Región Metropolitana.
+- "Las Hortencias", (ex Yugoslavia), Unidad Vecinal 17, (Ex-14), Comuna de Nuñoa, aprobado por Decreto Supremo de Interior N° 840 de 1971, y publicado en el Diario Oficial N° 27986 de 1971, cambió de nombre por Resolución N° 51 de 1975, Diario Oficial N° 29116 de 1975, Exp. 3759/71, Región Metropolitana.
+- "Villa Lo Plaza", Unidad Vecinal 25, (ex-28), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior N° 944 de 1971, y publicado en el Diario Oficial N° 28013 de 1971, Exp. 3988/71, Región Metropolitana.
+- "Las Violetas", (ex-República de México), Unidad Vecinal 17, (ex-14), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior N° 1384 de 1971, y publicado en el Diario Oficial N° 28064 de 1971, cambió de nombre por Resolución N° 82, de 1976, Diario Oficial N° 29548 de 1976, Expediente N° 4766/71, Región Metropolitana.
+Inscríbase en los registros correspondientes.
