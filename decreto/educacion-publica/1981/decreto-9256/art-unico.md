@@ -1,0 +1,1 @@
+Artículo Unico: Declárase Monumento Histórico el inmueble denominado "Palacio Sara Braun" hoy sede del Club de la Unión de la ciudad de Punta Arenas, incluyendo sus terrenos, el inmueble y su ornato interior, ubicado en la XII Región de Magallanes y de la Antártica Chilena.
