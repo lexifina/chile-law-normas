@@ -1,0 +1,5 @@
+1º.- Agrégase el siguiente párrafo a la letra d) del artículo 73 del decreto supremo Nº212 de 1992 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes:
+''La sustitución del motor original de fábrica del vehículo por otro que no sea idéntico al modelo y tipo del original, le hacen perder su calidad de modelo estándar de fabricación''.
+2º.- Respecto de los taxis que, a la fecha de publicación del presente decreto, estén dotados de un motor que no corresponda al modelo original de fábrica, deberá acreditarse dicha situación dentro del plazo de 30 días en la Secretaría Regional Ministerial de Transportes y Telecomunicaciones competente, a fin de que se incluyan en una nómina especial.
+Los vehículos incluidos en la nómina antes aludida, deberán cumplir con la exigencia del artículo 73º letra d) dentro de un plazo de dos años contados desde la referida fecha de publicación.
+Sin embargo, no podrán acogerse al beneficio que se establece en este numeral los taxis inscritos que estén amparados por el rótulo y certificado de emisiones del D.S. Nº211 de 1991, de este Ministerio.
