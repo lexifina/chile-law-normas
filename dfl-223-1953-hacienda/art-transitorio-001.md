@@ -1,0 +1,1 @@
+Artículo transitorio. El Presidente de la República hará avaluar los bienes que le transfiere a las Fábricas y Maestranzas del Ejército de acuerdo con esta ley, y designará a la persona encargada de otorgar los instrumentos relativos a esa transferencia de dominio y de solicitar las inscripciones correspondientes.
