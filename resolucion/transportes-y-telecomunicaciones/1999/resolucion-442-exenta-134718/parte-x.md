@@ -1,0 +1,1 @@
+Apruébase el Reglamento de Uso de Frentes de Atraque propuesto por la Empresa Portuaria San Antonio, con las modificaciones que se han introducido en este Ministerio, las que se incorporan a su texto, el que se adjunta a la presente resolución, para los efectos que se disponga su publicación en el Diario Oficial.
