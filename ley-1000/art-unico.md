@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase la inversion de veinte mil pesos para atender a diversos gastos jenerales de la Secretaría de la Cámara de Diputados ocurridos en el año 1897, i la de cuatro mil pesos para fomento de la Biblioteca del Congreso.
