@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el inciso segundo del artículo 47 del decreto supremo No. 369, de 1985, del Ministerio de Salud, que aprobó el Reglamento del Régimen de Prestaciones de Salud, sustituyéndose la frase "el día 1° del mes subsiguiente" por la expresión "al día siguiente".
