@@ -1,0 +1,3 @@
+EXTRACTO DE LA REFORMA DE ESTATUTOS DEL BANCO DEL DESARROLLO
+Certifico que por resolución N° 78 de 4 de julio de 1991, se aprobaron las reformas introducidas a los estatutos del Banco del Desarrollo, en las Juntas Extraordinarias de Accionistas celebradas en Santiago el día 19 de abril de 1990 y 27 de marzo de 1991, cuyas actas se redujeron a escrituras públicas el 6 de junio de 1990 y el 19 de junio de 1991, respectivamente, siendo la primera de ellas modificada por la escritura pública de fecha 23 de abril de 1991, todas otorgadas en la Notaría de Santiago de don Raúl Undurraga Laso.
+Extracto de las reformas:
