@@ -1,0 +1,1 @@
+Desígnase, a contar del 7 de octubre de 2004, a doña Teresa Rey Carrasco, RUN. 8.134.500-7, Abogado, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
