@@ -1,0 +1,1 @@
+Artículo 3.o- Las Mutualidades de Empleadores podrán llamarse también de Seguridad, entendiéndose, en ambos casos e indistintamente, que se refieren a las Corporaciones reglamentadas por el presente Estatuto Orgánico.
