@@ -1,0 +1,4 @@
+Reemplázase el inciso tercero y el cuarto del
+artículo 89, del decreto supremo N° 110 de 1963, del Ministerio de Salud, por los siguientes:
+"La Comisión será presidida por el Ministro de Salud; en su ausencia por el Subsecretario de Salud y a falta de este último, por el Secretario Ejecutivo de la Comisión."
+"Actuará como Secretario Ejecutivo de la Comisión el profesional designado por el Subsecretario de Salud, mediante encomendación de funciones para que se haga cargo de la Unidad formada para colaborar con esa autoridad en la administración del Ciclo de Destinación. Al Secretario le corresponderá velar por la ejecución y aplicación de los acuerdos de la Comisión. En caso de que le toque ejercer la presidencia subrogante, será reemplazado en estas labores por el funcionario que éste designe".
