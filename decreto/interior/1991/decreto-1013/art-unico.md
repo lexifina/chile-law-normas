@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo Nº1218, de 01 de Agosto de 1989, de Interior, en el sentido de dejar sin efecto la autorización concedida a la camioneta marca Peugeot 504, año 1989, Placa fiscal NºFN.7778-2, para circular sin el disco distintivo estatal, indicado en el artículo 3º del D.F.L. 799, de 1974.
