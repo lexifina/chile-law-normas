@@ -1,0 +1,1 @@
+Artículo 13. El personal que trabaja en uno o más de los servicios que se incorporan al Servicio Nacional de Salud y en el Servicio de Seguro Social, continuará recibiendo las mismas remuneraciones compatibles que hoy goza, de manera que el Servicio les abonará el total de dichas remuneraciones.
