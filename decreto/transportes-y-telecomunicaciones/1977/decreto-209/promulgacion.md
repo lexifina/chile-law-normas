@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Raúl Vargas Miquel, General de Brigada Aérea (A), Ministro de Transportes y Telecomunicaciones.- Pedro Larrondo Jara, Capitán de Navío (AB), Ministro de Hacienda subrogante.- Sergio Pérez Hormazábal, Ministro de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Hugo Moya Vásquez, Coronel (R). Jefe Depto. Administrativo.
