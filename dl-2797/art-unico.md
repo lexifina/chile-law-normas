@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a don Roberto Hernán Fuentes Vergara, para todos los efectos legales, el tiempo servido entre el 2 de Enero y el 31 de Diciembre de 1956; 17 de Agosto y el 8 de Diciembre de 1959; 11 de Abril y el 11 de Junio de 1960, y el 1º de Octubre y el 31 de Diciembre de 1960.
+Las imposiciones correspondientes a dichos períodos serán de cargo del interesado y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
