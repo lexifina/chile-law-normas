@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Nexo Vivienda, Corporación para el Desarrollo de la Vivienda'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de diciembre de 1999 y 9 de mayo de 2000, ambas otorgadas ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
