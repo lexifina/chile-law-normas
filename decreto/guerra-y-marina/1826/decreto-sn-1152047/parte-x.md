@@ -1,0 +1,3 @@
+1.° Quedan suprimidas las plazas de escribientes de los Comandantes de los buques de guerra.
+2.° Dichas plazas serán desempeñadas en comision por los contadores respectivos, o por otros individuos de la dotacion del buque, que a su juicio nombrará el Comandante de él para expedirse en los negocios relativas a su incumbencia, esto es en aquello que diga puramente relacion con el servicio, sin gratificacion alguna, ni mas sueldo que el que gozaren por su empleo efectivo.
+3.° El Ministro de Marina queda encargado del cumplimiento de este decreto, de que se tomará razon, trascribirá a quienes corresponda e imprimirá.
