@@ -1,0 +1,7 @@
+APRUEBA DOCUMENTO "PLAN NACIONAL DE RECOPILACION ESTADISTICA" DEL AÑO 2003
+Núm. 92.- Santiago, 30 de mayo de 2003.- Visto: Estos antecedentes; Oficio Nº810, de 5 de mayo de 2003, del Instituto Nacional de Estadísticas (INE), la ley Nº17.374 , especialmente la letra n) de su artículo 2º y la facultad que me conceden los artículos 24º y 32º de la Constitución Política,
+Considerando:
+Que, al Instituto Nacional de Estadísticas le corresponde, en conformidad con su ley Orgánica, someter anualmente a la aprobación del Presidente de la República el Plan Nacional de Recopilación Estadística, el que debe contener las obligaciones de las entidades públicas y privadas relativas a la información que deberán proporcionar y estadísticas a compilar;
+Que, la elaboración del referido plan tiene por objeto establecer las orientaciones básicas del proceso de recopilación, clasificación y publicación de las estadísticas que se precisan para la formulación de planes y programas de desarrollo económico y social del país, destinadas a obtener un funcionamiento coordinado en las labores que en este campo realizan los diversos organismos del sector público con las del INE;
+Que, por otra parte, la formulación del plan de recopilación Estadística permite evitar la duplicidad de esfuerzos y recursos; a la vez que simplifica y agiliza los procedimientos utilizados en la obtención de datos estadísticos; mejorando la calidad de la información.
+D e c r e t o:
