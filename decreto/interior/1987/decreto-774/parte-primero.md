@@ -1,0 +1,1 @@
+Artículo primero.- Concédese, por gracia, a cada uno de los menores, doña Viviana Aracely y don Tomás Arturo Medina Chapiro, una pensión equivalente a un 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago.
