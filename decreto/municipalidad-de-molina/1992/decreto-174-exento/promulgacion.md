@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor Intendente, publíquese en el Diario Oficial de la República, transcríbase a las Unidades Municipales, a quienes corresponda y archívese.- Jaime Villouta Cardemil, Alcalde.- Orlando López Sánchez, Secretario Municipal.
