@@ -1,0 +1,1 @@
+Artículo 2°.- Sustitúyese en la Partida 08, Caplítulo 30, Programa 01, de la ley N° 19.259, de Presupuestos, correspondiente al Consejo de Defensa del Estado, la dotación máxima de personal fijada en 298 por 311.".
