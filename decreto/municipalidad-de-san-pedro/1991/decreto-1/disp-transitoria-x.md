@@ -1,0 +1,1 @@
+Artículo Transsitorio.- Los Directores de cada Departamento Municipal dispondrán desde la vigencia de la presente Ordenanza, un plazo de 10 días para notificar al personal del texto de ella como asimismo de las sanciones que serán objeto aquellos que no respeten su texto.
