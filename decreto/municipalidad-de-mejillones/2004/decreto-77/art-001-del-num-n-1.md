@@ -1,0 +1,4 @@
+- Artículo 1º: Existirá en la Municipalidad de Mejillones un Registro Público de Personas Jurídicas Receptora de Fondos Públicos, a cargo de la Dirección de Administración y Finanzas.
+Para tal efecto, se entenderá por transferencias de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca en bienes o servicios y todo subsidios que por cualquier motivo otorgue la Municipalidad de Mejillones para financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos.
+Las personas jurídicas que postulen a obtener fondos o subvenciones municipales deberán estar inscritas en el citado Registro con anterioridad a su solicitud, de conformidad con lo dispuesto en la ley Nº 19.682 y su reglamento.
+Asimismo, deberán incorporarse al Registro aquellas personas jurídicas que efectúen donaciones a la Municipalidad de Mejillones, sujetas a algún beneficio tributario.
