@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Laica San Carlos", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de abril de 2000 y 2 de mayo de 2001, otorgadas ante los Notarios Públicos de San Carlos, don Manuel Carrasco Contreras, suplente del titular doña Blanca Cristina Aqueveque Castro, la primera, y don Gilberto Eduardo Villablanca Ormazábal, la segunda.
