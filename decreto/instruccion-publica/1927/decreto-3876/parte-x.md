@@ -1,0 +1,3 @@
+1.o Adóptase como ortografía oficial, la de la Real Academia Española para todos los documentos de la administración pública de Chile. Esta empezará a regir, para todos los servicios públicos, el 12 de Octubre próximo, en homenaje al Día de la Raza.
+2.o Adóptase, igualmente, como obligatoria dicha ortografía para todos los establecimientos de la instrucción pública.
+Corresponderá a la Superintendencia de Educación Nacional y a los Consejos, en conformidad a su régimen orgánico, y a las demás autoridades docentes que determina la ley fijar los plazos y modo de llevar a la práctica la pronta aplicación del presente decreto, en lo que se refiere a los establecimientos de su dependencia.
