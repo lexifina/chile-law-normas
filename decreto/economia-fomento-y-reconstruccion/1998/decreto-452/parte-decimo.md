@@ -1,0 +1,1 @@
+Artículo décimo.- La Superintendencia de Electricidad y Combustibles archivará una copia de los planos señalados en los artículos precedentes de este decreto, de la memoria explicativa y demás antecedentes técnicos que pasan a formar parte del presente decreto.
