@@ -1,0 +1,3 @@
+Artículo 27.o Los laboratorios independientes de farmacias que fabriquen preparados farmacéuticos, no comprendidos entre los estupefacientes propiamente tales, pero que contengan uno o más de éstos, anotarán también las partidas fabricadas y los egresos de las mismas, en la forma prescrita en los números 1.o, 2.o y 4.o del artículo 26.o de este reglamento.
+Las farmacias que fabriquen en sus laboratorios los preparados a que se refiere el inciso anterior anotarán, también, las partidas fabricadas.
+El Director General del Servicio Nacional de Salud podrá exigir, cuando las circunstancias lo requieran, que se deje constancia en la farmacia del nombre y domicilio de la persona a quien se le expenda el preparado.

@@ -1,0 +1,2 @@
+Artículo 39.o Sin perjuicio de lo dispuesto en el presente reglamento, el Director General del Servicio Nacional de Salud podrá dictar, mediante resolución interna, instrucciones especiales para la adquisición y despacho de los estupefacientes en los establecimientos de la institución y en otros de funciones delegadas.
+Facúltase al Director General del Servicio Nacional de Salud para dictar el "Petitorio Especial de Estupefacientes", a que se han referido los artículos 18.o y 28.o del presente reglamento.

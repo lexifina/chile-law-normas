@@ -1,0 +1,2 @@
+Artículo 6.o Se establece que la Tebaína, la Codeína, la Dionina, la Dihidrocodeína y la acetildihidrocodeína, y sus respectivas sales, sólo quedarán sujetas a las disposiciones relativas a la importación, producción y tránsito consultadas en el presente Reglamento.
+Pero los importadores que expendieran estas sustancias a los establecimientos indicados en el artículo 11.o deberán cumplir las disposiciones que rigen para la expedición de estupefacientes entre dichos establecimientos.

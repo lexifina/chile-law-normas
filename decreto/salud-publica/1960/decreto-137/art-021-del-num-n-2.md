@@ -1,0 +1,4 @@
+Artículo 21.o Los estupefacientes sólo podrán ser prescritos por los médicos-cirujanos inscritos en el Colegio Médico de Chile y mediante recetario oficial. Este será confeccionado y distribuido por el Servicio Nacional de Salud. La entrega de este recetario se hará en forma controlada y conforme a las normas que al respecto imparta el Director General del Servicio mencionado.
+En las recetas deberán indicarse claramente el nombre completo, domicilio y número de inscripción en el Colegio Médico del profesional que prescribe, así como su firma, la localidad y fecha.
+En cada receta se prescribirá los estupefacientes necesarios para un solo enfermo, indicando en letras sus cantidades.
+Cuando estas cantidades sean superiores a las equivalentes a seis dosis máximas diarias, el médico deberá señalarlo con doble firma y anotará el nombre y domicilio del paciente.
