@@ -1,0 +1,7 @@
+DEJA SIN EFECTO SOLICITUDES DE POSTULACION PARA EL TITULO I, SUBSIDIO GENERAL; TITULO II, SUBSIDIO DE INTERES TERRITORIAL; TITULO III, SUBSIDIO DE REHABILITACION PATRIMONIAL, CORRESPONDIENTES AL PRIMER LLAMADO NACIONAL 2004 A POSTULACION AL SISTEMA DE SUBSIDIO HABITACIONAL, POR LAS RAZONES QUE SEÑALA
+Santiago, 28 de julio de 2004.- Hoy se resolvió lo que sigue:
+Núm. 3.096 exenta.- Visto: El D.S. Nº 40 (V. y U.), de 2004 y sus modificaciones, que regula el Sistema de Subsidio Habitacional, Títulos I, II y III; la resolución exenta Nº 811, de este Ministerio, de fecha 19 de marzo de 2004, publicada en el Diario Oficial del 20 de marzo de 2004, modificada por resolución exenta Nº 1.843, también de este Ministerio, de fecha 14 de mayo de 2004, publicada en el Diario Oficial del 19 de mayo de 2004 y,
+Considerando:
+a) Que mediante resolución exenta Nº 811, de este Ministerio, de 2004, modificada por resolución exenta Nº 1.843, también de este Ministerio, de 2004, se llamó a postulación al primer llamado 2004, del Sistema de Subsidio Habitacional regulado por el DS Nº 40 (V. y U.), de 2004, en sus clases reguladas por el Título I, Subsidio General; Título II, Subsidio de Interés Territorial y Título III, Subsidio de Rehabilitación Patrimonial.
+b) Que el D.S. Nº 40 (V. y U.), de 2004, establece algunas inhabilidades para postular al Sistema de Subsidio Habitacional, así como las causales por las cuales este Ministerio podrá dejar sin efecto las solicitudes para postular a dicho beneficio, dicto la siguiente,
+Resolución:
