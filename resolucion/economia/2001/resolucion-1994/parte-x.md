@@ -1,0 +1,12 @@
+Por resolución Nº 1.994, de 21 de septiembre de 2001, de esta Subsecretaría, autorízase a SOCIEDAD INMOBILIARIA COMERCIAL E INDUSTRIAL BREMEN LTDA., para ampliar actividades pesqueras extractivas con la nave "Isla Orcas", en las áreas marítimas que se indican, sobre los siguientes recursos:
+a) En el área marítima de la III Región, por fuera del área de reserva artesanal, con arrastre de media agua, sobre: Alfonsino, Besugo, Bonito, Caballa, Cojinoba del norte, Cojinoba del sur, Cojinoba moteada, Dorado, Jurel, Machuelo, Merluza de cola, Merluza común, Palometa, Sardina común, Sardina española.
+b) En el área marítima de la IV Región, por fuera de las 60 millas náuticas, medidas desde las líneas de base rectas, con arrastre de media agua, sobre: Besugo, Bonito, Caballa, Cojinoba del norte, Cojinoba del sur, Cojinoba moteada, Dorado, Machuelo, Merluza de cola, Palometa.
+c) En el área marítima de la X Región, por fuera de las 60 millas náuticas, medidas desde las líneas de base rectas, con arrastre de media agua, sobre: Besugo, Bonito, Caballa, Cojinoba del norte, Cojinoba del sur, Cojinoba moteada, Dorado, Jurel, Machuelo, Palometa.
+d) En el área marítima de la I a la III Regiones, por fuera del área de reserva artesanal, con espinel: Alfonsino, Besugo, Jibia, Raya, Vidriola.
+e) En el área marítima de la III Región, por fuera del área de reserva artesanal, con espinel, sobre: Alfonsino, Anguila, Besugo, Brótula, Caballa, Cabrilla, Chancharro, Cojinoba del norte, Cojinoba del sur, Cojinoba moteada, Congrio colorado, Congrio negro, Corvina, Dorado, Merluza común, Merluza de cola, Merluza de tres aletas, Palometa, Pejegallo, Pejerrata Coelorhynchus chilensis, Pejerrata Ventrifossa nigromaculata, Pejerrata Mahia matamua, Pejerrata Coryphaenoides subserralatus, Pejerrey de mar, Raya, Reineta, Rubio, Tollo.
+f) En el área marítima de la IV Región, por fuera del área de reserva artesanal, con espinel, sobre: Pejerrey de mar, Rubio, Vidriola.
+g) En el área marítima de la I a la IV Regiones, por fuera del área de reserva artesanal, con línea de mano: Jibia.
+h) En el área marítima de la I a la IV Regiones, por fuera del área de reserva artesanal, con trampas, sobre: Alfonsino, Anguila, Calamar, Langosta enana, Pulpo.
+Por la presente resolución se actualizan las características náuticas de la nave "Isla Orcas", en el sentido de agregar las siguientes características:
+Potencia motor principal 425 HP
+Potencia motor auxiliar 15 HP
