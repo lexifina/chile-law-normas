@@ -1,0 +1,1 @@
+Artículo 2°.- En todo lo que no sea contrario o incompatible con las disposiciones de esta ley, se continuará aplicando el decreto supremo N° 626, de 1931, del Ministerio de Bienestar Social, hasta la dictación del nuevo reglamento.
