@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada por Gracia, mediante Decreto Supremo de Interior Nº 2.125 de 14 de mayo de 1996, en el sentido de dejar establecido que su verdadero nombre es Gisselle Alejandra Retamales Campos y no Giselle Alejandra Ratamales Campos, como se consignó en el citado documento.
