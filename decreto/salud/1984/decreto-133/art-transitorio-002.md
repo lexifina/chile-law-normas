@@ -1,0 +1,1 @@
+Artículo 2°.- Las personas que actualmente se encuentren desempeñandose en instalaciones radiactivas u operen equipos generadores de radiaciones ionizantes sin la correspondiente autorización sanitaria, deberán obtenerla dentro del mismo plazo señalado en el artículo precedente.
