@@ -1,0 +1,2 @@
+Artículo único.- Elévase, por gracia, a la suma de Eº 75 la pensión mensual de que actualmente disfruta doña Raquel Bascuñán, viuda del Inspector 1.o de la Superintendencia de Bancos, don Arturo Morandé Franzoy y que le fue concedida por ley N.o 7.023, de 1.o de Septiembre de 1941.
+El mayor gasto que demande la aplicación de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
