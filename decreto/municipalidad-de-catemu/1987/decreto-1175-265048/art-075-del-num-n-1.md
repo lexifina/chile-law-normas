@@ -1,0 +1,2 @@
+Artículo 75º.- Las patentes para destinar inmuebles al estacionamiento de vehículos se otorgarán sólo en aquellos lugares en que a juicio de la Municipalidad, tal uso no interfiera el tránsito de vehículos o entorpezca el paso de peatones y que no se encuentren prohibidos en el plan regulador comunal.
+Las zonas de antejardín establecidas en el plan regulador, no podran ser destinadas a estacionamientos.

@@ -1,0 +1,1 @@
+Artículo 40º.- La distribución de los puestos en las ferias libres la hará el subdepartamento de rentas municipales, tomando en consideración los productos en venta y la antigüedad de los comerciantes.

@@ -1,0 +1,1 @@
+Artículo 90º.- En el caso de patentes municipales correspondientes a actividades ejercidas en bienes nacionales de uso público o municipales, la reincidencia de infracciones a esta ordenanza será causal suficiente para la cancelación o permiso, en conformidad a las normas de la ordenanza sobre servicios, permiso y concesiones de bienes nacionales de uso público y municipales.
