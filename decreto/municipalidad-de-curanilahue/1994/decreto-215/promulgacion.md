@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, transcríbase a Intendencia Región del Bío Bío, dése copia al Juzgado de Policía Local, 4a Comisaría de Carabineros y Departamentos Municipales.- Fermín Fierro Luengo, Alcalde.- Iván E. Campos Sepúlveda, Secretario Municipal (S).
