@@ -1,0 +1,1 @@
+Artículo único: Nómbrase como Ministro de Estado en la Cartera de Economía, Fomento y Reconstrucción a contar del 15 de Diciembre de 1993, a don Jaime Tohá González, sin perjuicio de su actual cargo de Ministro Presidente de la Comisión Nacional de Energía.
