@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación Fitosanitaria entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito el 23 de octubre del año 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
