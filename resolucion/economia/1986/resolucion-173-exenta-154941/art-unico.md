@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º Nº 3 de la Resolución Ministerial Exenta Nº 159, de 22 de Septiembre de 1986, en el sentido de sustituir a don Sergio Eugenio Carter Fuentealba, Ingeniero Civil Electricista, por don Sergio Enrique Castro Lobos, Ingeniero Civil.
