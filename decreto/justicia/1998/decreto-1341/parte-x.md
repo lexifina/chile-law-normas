@@ -1,0 +1,1 @@
+1.- Modifícase el decreto supremo de Justicia Nº 1.071, de 10 de noviembre de 1983, tomado razón por la Contraloría General de la República el 25 de noviembre del mismo año, en el sentido de establecer que don Arturo Urzúa Jensen, Síndico Privado de Quiebras, podrá ejercer sus funciones en todo el territorio nacional.
