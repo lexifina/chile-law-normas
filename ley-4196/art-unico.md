@@ -1,0 +1,1 @@
+"Artículo único.- Autorízase al Presidente de la República para traspasar al ítem número 2050, del Capítulo VII del Presupuesto de Justicia de 1927, destinado al pago de obligaciones pendientes de años anteriores, la suma de cuarenta mil pesos ($ 40,000), que se deducirá del ítem número 2027 del Capítulo VII del mismo presupuesto."
