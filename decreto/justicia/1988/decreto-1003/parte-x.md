@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la I. Municipalidad de San Felipe", con domicilio en la provincia de San Felipe, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 207, con fecha 23 de abril de 1987 y la escritura pública otorgada el 05 de mayo de 1988, ambas ante el Notario Público de San Felipe, don Jaime Polloni Contardo.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 19,74, y sus modificaciones.
