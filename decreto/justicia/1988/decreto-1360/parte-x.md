@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Talleres Macul Chile, Corporación de Desarrollo Artesanal", que también podrá usar el nombre "Talleres Macul", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 09 de septiembre de 1987 y 29 de septiembre y 21 de noviembre de 1988, otorgadas ante el Notario público de Santiago, don Patricio Raby Benavente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349 de 1974, y sus modificaciones.
