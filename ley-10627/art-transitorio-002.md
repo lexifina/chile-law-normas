@@ -1,0 +1,1 @@
+Artículo 2.° Los derechos conferidos por las leyes 7.124 y 7.871, no serán menoscabados por la presente ley y, los abogados que se encuentren incorporados al régimen de la Caja, continuarán en él y quedarán sometidos a las disposiciones de esta ley.
