@@ -1,0 +1,1 @@
+Artículo único: Derógase a contar de la publicación de la presente resolución en el Diario Oficial la resolución exenta Nº 1.321, de 8 de noviembre de 2001, del Ministerio de Hacienda, publicada en el Diario Oficial de 10 de noviembre de 2001.
