@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha, a don José Andrés Wallis Garcés, Rut.: 10.395.911-K, en el cargo de Subsecretario de Transportes, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
