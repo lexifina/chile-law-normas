@@ -1,0 +1,4 @@
+1. Institúyese el Reconocimiento de Aplicadores de Plaguicidas por el Servicio Agrícola y Ganadero para las personas que aprueben los cursos de capacitación en el buen uso y aplicación de plaguicidas que se dicten, orientados a este efecto, y que cuenten con la aprobación del SAG.
+2. La temática y los programas de estos cursos de capacitación serán los definidos por el SAG en el Marco Referencial que se adjunta, y pasa a formar parte integrante de esta resolución, considerándose como único válido para el reconocimiento.
+3. El reconocimiento tendrá una vigencia de cinco años y se renovará mediante un curso de actualización de conocimientos que será definido por el SAG de acuerdo con los avances que se hayan experimentado en el ámbito de los plaguicidas durante el período de vigencia del reconocimiento.
+Esta resolución entrará en vigencia a contar del 6 de agosto de 2002.
