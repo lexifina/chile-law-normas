@@ -1,0 +1,1 @@
+Fíjase en la X Región la siguiente distribución para 36 vivienda básicas, construidas en la comuna que se señala: Comuna de Dalcahue Para atender a postulación individual: 21 Unidades. Para atender a postulación colectiva: 15 Unidades. Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
