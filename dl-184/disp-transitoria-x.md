@@ -1,0 +1,1 @@
+Artículo transitorio.- Las disposiciones de este decreto ley serán aplicables a las mercancías llegadas al país antes de su vigencia y que se encuentren bajo potestad aduanera, régimen de admisión temporal o con tramitación pendiente ante el Servicio de Aduanas.
