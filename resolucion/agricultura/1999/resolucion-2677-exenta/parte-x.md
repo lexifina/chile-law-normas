@@ -1,0 +1,242 @@
+1. Para los propósitos de la presente resolución se entenderá por grano toda semilla destinada exclusivamente al consumo o industrialización y no para la siembra, y que no ha sido sometida a ningún procesamiento industrial.
+2. Para la importación de los granos y otros productos que se identifican en la presente resolución, se deberá dar cumplimiento a los siguientes requisitos generales:
+Que la partida venga amparada por un Certificado Fitosanitario Oficial original del país de origen, en el que conste el cumplimiento de los requisitos fitosanitarios que se establecen en esta resolución.
+Que vengan libres de suelo.
+Que, cuando se utilicen envases, éstos sean nuevos.
+3. Establécense las siguientes condiciones para la importación de los granos y de las procedencias que se señalan:
+Grano Origen Requisitos
+Algodón (Pepitas) Argentina, Libres de Anthonomus
+(Gossypium spp) Bolivia, grandis
+Paraguay (Col. Curculionidae).
+Alpiste Cualquier
+(Phalaris origen Sin declaraciones
+canariensis) adicionales
+Anís Cualquier
+(Pimpinella origen Sin declaraciones
+anisum) adicionales
+Arroz (paddy) Argentina, Sin declaraciones
+Oryza sativa Uruguay adicionales
+Arveja Argentina, Sin declaraciones
+(Pisum Canadá adicionales
+sativum)
+Países con Fumigación contra
+Trogoderma Trogoderma granarium
+granarium y contra insectos
+de la Familia
+Bruchidae con los
+productos, dosis
+y tiempo de exposición
+establecidos en el punto
+6 de esta resolución.
+Países
+libres de Fumigación contra
+Trogoderma insectos de la Familia
+granarium Bruchidae con producto,
+dosis y tiempo
+de exposición
+establecidos en el punto
+6 de esta resolución.
+Avena Argentina, Sin declaraciones
+(Avena Canadá adicionales
+sativa)
+Cacao Cualquier
+(Theobroma origen Sin declaraciones
+cacao) adicionales
+Café sin tostar Cualquier
+(Coffea origen Sin declaraciones
+arabica) adicionales
+Libre de todo
+resto de pulpa.
+Cardamomo Cualquier
+(Elettaria origen Sin declaraciones
+cardamomum) adicionales
+Cebada Argentina, Sin declaraciones
+(Hordeum Canadá, adicionales
+vulgare) Uruguay
+Francia,
+Australia Los granos deben provenir
+de áreas dondeno haya
+ocurrencia de los
+caracoles Cernuella
+virgata, Cernuella
+neglecta, Theba pisana y
+Cochlicella acuta,
+debiendo la partida venir
+libres de los mismos.
+Comino Cualquier origen Sin declaraciones
+(Cuminum adicionales
+cyminum)
+Frejol Argentina, Canadá Sin declaraciones
+(Phaseolus adicionales
+vulgaris)
+Frejol Países con Fumigación contra
+Mungo Trogoderma Trogoderma granarium
+(Vigna granarium y contra insectos de
+radiata) la Familia Bruchidae
+con los productos,
+dosis y tiempo
+de exposición
+establecidos en el punto
+6 de esta resolución.
+Garbanzo Países libres Fumigados contra insectos
+(Cicerde T.granarium de la Familia
+arietinum) Bruchidae con producto,
+dosis y tiempo
+de exposición
+establecidos en el punto
+6 de esta
+resolución.
+Haba
+(Vicia faba)
+Lenteja
+(Lens culinaris)
+Linaza Cualquier origen Sin declaraciones
+(Linum adicionales
+usitati-
+ssimum)
+Maíz Argentina, Canadá Sin declaraciones
+(Zea adicionales
+mays)
+Brasil, Estados Fumigación contra
+Unidos, México Prostephanus trun-
+catus con producto,
+dosis y tiempo de
+exposición
+establecidos en punto
+6 de esta resolución.
+Maní Argentina Sin declaraciones
+(Arachis adicionales
+hypogaea)
+Países con Fumigación contra
+Trogoderma Trogoderma grana-
+granarium rium y contra
+insectos de
+la Familia
+Bruchidae con los
+productos, dosis y
+tiempo de exposición
+establecidos en el
+punto 6 de esta
+resolución.
+Países libres de Fumigación contra
+Trogoderma insectos de la Familia
+granarium Bruchidae con producto,
+dosis y tiempo
+de exposición
+establecidos en el punto
+6 de esta resolución.
+Maravilla Argentina, Canadá, Sin declaraciones
+(Helianthus Estados Unidos. adicionales
+annuus)
+Mijo Cualquier origen Sin declaraciones
+(Pennisetum adicionales
+glaucum =
+P.
+americanum = P.
+typhoides,
+Panicum
+miliaceum = P.
+americanum,
+Setaria
+italica)
+Mostaza Cualquier origen Sin declaraciones
+(Sinapis adicionales
+alba,
+Brassica
+juncea,
+Brassica nigra)
+Nuez
+Moscada Cualquier origen Sin declaraciones
+(Myristica adicionales
+fragans)
+Pimienta Cualquier origen Sin declaraciones
+(Piper adicionales
+nigrum)
+Quinoa Bolivia, Perú Sin declaraciones
+(Chenopodium adicionales
+quinoa)
+Sésamo Cualquier origen Sin declaraciones
+(Sesamun adicionales
+indicum)
+Sorgo Países con Fumigación contra
+(Sorghum Trogoderma. Trogoderma grana-
+bicolor granarium rium con producto,
+= S. dosis y tiempo de
+vulgare) exposición
+establecido en
+el punto 6 de esta
+resolución.
+Países libres de Sin declaraciones
+Trogoderma adicionales
+granarium
+Soya Argentina, Canadá Sin declaraciones
+(Glycine adicionales
+max)
+Países con Fumigación contra
+Trogoderma Trogoderma grana-
+granarium rium y contra insectos
+de la Familia
+Bruchidae con los
+productos, dosis y
+tiempo de exposición
+establecidos en el
+punto 6 de esta
+resolución.
+Países libres de Fumigación contra
+Trogoderma. insectos de la Familia
+granarium Bruchidae con producto,
+dosis y tiempo
+de exposición
+establecidos en el punto
+6 de esta resolución.
+Trigo Argentina, Canadá, Sin declaraciones
+(Triticum Paraguay, Uruguay adicionales
+aestivum
+y
+Triticum
+durum)
+y Triticale
+(Tritico-
+secale
+spp) Estados Unidos Provenir de un área que
+ha sido prospectada
+y encontrada libre de
+Tilletia indica (Karnal
+Bunt).
+4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor
+(Syzygium aromaticum), hojas prensadas de tabaco
+(Nicotiana tabacum), fibras prensada de algodón
+(Gossypium spp) y vainilla (Vanilla planifolia).
+5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
+6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
+6.1 Para Trogoderma granarium (Coleoptera: Dermestidae)
+Producto: Bromuro de Metilo (presión atmosférica normal)
+Dosis Tiempo de Temperatura del
+Exposición Producto
+(gr/m3) (horas) (°C)
+40 12 32,0 o más
+56 12 26,5 - 31,5
+72 12 21,0 - 26,0
+96 12 15,5 - 20,5
+120 12 10,0 - 15,0
+144 12 4,5 - 9,5
+6.2 Para insectos de la Familia Bruchidae y Prostephanus truncatus (Coleoptera Bostrichidae).
+Producto: Fosfamina
+Dosis Tiempo de Temperatura del
+(gr/m3) Exposición Producto
+(días) (°C)
+2.5 7 12-15
+2.5 6 16-20
+2.5 5 21-25
+2.5 4 26 o más
+6.3 En aquellos casos en que se soliciten tratamientos contra Trogoderma granarium e insectos de la Fam. Bruchidae, será válido el tratamiento que se exige contra Trogoderma granarium.
+7. Para el ingreso de granos provenientes de orígenes distintos a los señalados expresamente o no regulados en la presente resolución, el servicio, a petición del interesado, fijará los requisitos fitosanitarios de importación, de acuerdo al resultado del Análisis del Riesgo de Plagas.
+8. A su arribo al país las partidas deberán ser inspeccionadas por funcionarios del Servicio Agrícola y Ganadero destacados en el puerto de ingreso, quienes, después de la inspección documental y física, resolverán su internación. El incumplimiento de las normas y procedimientos dispuestos en la presente resolución y la detección de alguna plaga cuarentenaria para Chile, que no corresponda a semillas de malezas, determinará la retención de la partida para evaluar las medidas fitosanitarias que se adoptarán en cada caso, entre las que se incluyen el tratamiento cuarentenario, la destrucción o la reexportación, si la evaluación del riesgo así lo amerita. Dichas medidas dependerán de la plaga cuarentenaria detectada, del grano o producto a importar, el procesamiento al que será sometido y su destino final.
+En caso que se detecten en el envío la presencia de semillas de malezas cuarentenarias para Chile, el Servicio autorizará el traslado desde el puerto de ingreso hasta el lugar de depósito, siempre que se adopten las normas de resguardo señaladas en el numeral 11 de la presente resolución.
+9. Previo al arribo de la partida de granos, el importador o su representante, deberá informar por escrito al Jefe de Oficina del Servicio Agrícola y Ganadero bajo cuya jurisdicción se encuentre el puerto de ingreso, sobre el o los depósitos particulares a los que se destinará la partida, indicando claramente el nombre y ubicación de la totalidad de los lugares de acopio, de industrialización o de venta de los granos importados.
+10. Los granos de importación destinados a consumo animal deberán cumplir con las condiciones establecidas para tal efecto por el Departamento de Protección Pecuaria del Servicio Agrícola y Ganadero.
+11. El transporte de granos de importación en los que se haya detectado la presencia de plagas cuarentenarias para las cuales, una vez realizado el análisis de riesgo, se determine que pueden eliminarse a través de un tratamiento cuarentenario o medida fitosanitaria dentro del territorio nacional, deberá efectuarse en medios de transportes que aseguren que la carga no escurra al exterior durante todo el trayecto.
+12. Las muestras de granos sin valor comercial deberán cumplir con todas las disposiciones estipuladas en este cuerpo legal.
+13. La presente resolución entrará en vigencia desde su publicación en el Diario Oficial.
+14. Elimínase de la resolución Nº 1.289 de 1991, punto B - b2, los requisitos establecidos para Pimpinella anisum.
+15. Deróganse las resoluciones Nº 106 de 1985, Nº 138 de 1985, Nº 981 de 1985, Nº2.784 de 1987, Nº 1.296 de 1987, Nº 2.033 de 1989 y Nº 1.165 de 1990.
