@@ -1,0 +1,3 @@
+Artículo único.- Autorízase a la Corporación de Fomento de la Producción para donar la suma de $ 2.557.396,72 a la Municipalidad de Quilicura para pagar la construcción y equipamiento de un Centro Abierto, ubicado en la población El Mañío de dicha comuna, que deberá destinarse al desarrollo de cursos de perfeccionamiento y capacitación laboral, y a la atención de los hijos de los trabajadores de la Comuna.
+La donación a que se refiere el inciso anterior no requerirá del trámite de insinuación y estará exenta de toda clase de impuestos o derechos.
+El gasto que demande el cumplimiento de este decreto ley se imputará al ítem 22.17.000 "Servicios Generales" (Imprevistos), del presupuesto vigente en moneda nacional de la citada Corporación.
