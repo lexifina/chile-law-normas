@@ -1,6 +1,6 @@
 1.- Declárase identificadas y delimitadas las zonas que corresponden a los acuíferos que alimentan áreas de vegas y de los llamados bofedales en las regiones de Tarapacá y de Antofagasta, para los efectos a que se refieren los artículos 58 y 63 del Código de Aguas, las que corresponden a aquellas que se individualizan en este acto administrativo.
 2.- Las zonas acuíferas identificadas y delimitadas a que se refiere el número precedente, son aquellas que alimentan las vegas y bofedales que a continuación se individualizan, en base a su nombre y coordenadas UTM de un punto representativo, entendiéndose que la ubicación y deslindes precisos de cada una de las zonas corresponden a aquellos que efectivamente se representan en los mapas indicados en cada caso y que forman parte integrante del estudio que fue aprobado mediante la Resolución Exenta DGA Nº 2.180, de 29 de agosto de 1996.
-I Región TarapacA
+I Región Tarapacá
 Nombre de la Mapa de Ubi Coordenada Coordenada
 Vega o Bofedal cación y de Este (Km) Norte (Km)
 limitación
