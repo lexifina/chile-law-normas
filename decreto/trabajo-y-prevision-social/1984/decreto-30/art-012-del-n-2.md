@@ -1,1 +1,0 @@
-Artículo 12°.- Los afiliados que pierdan dicha calidad deberán cancelar las deudas pendientes que tuvieren con el Servicio de Bienestar, en la forma y condiciones que determine la Comisión Administrativa. En caso de incumplimiento responderán sus codeudores solidarios.

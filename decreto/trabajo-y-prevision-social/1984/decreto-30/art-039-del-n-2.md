@@ -1,2 +1,0 @@
-Artículo 39°.- El Servicio de Bienestar podrá celebrar convenios con Empresas Industriales y/o Comerciales, destinadas a obtener ventas al contado o a crédito de toda clase de mercaderías y/o servicios para satisfacer las necesidades personales de sus afiliados y cargas familiares.
-Asimismo, el Servicio de Bienestar podrá celebrar convenios con Instituciones de Salud y Compañías de Seguro con el propósito de mejorar el nivel de atención y servicios que entregue a sus afiliados.

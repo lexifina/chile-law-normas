@@ -1,2 +1,0 @@
-Artículo 36°.- Los fondos del Servicio de Bienestar podrán ser depositados en Cuentas Corrientes del Banco del Estado de Chile, las cuales deberán ser subsidiarias de la Cuenta Unica Fiscal y contra ella podrá girar conjuntamente el Jefe del Servicio de Bienestar y el funcionario designado como Contador del mismo.
-En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, serán reemplazados por los funcionarios que los subroguen en sus cargos, y a falta de éstos, por los funcionarios que la propia Comisión Administrativa designe.

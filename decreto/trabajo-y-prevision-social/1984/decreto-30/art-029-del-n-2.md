@@ -1,2 +1,0 @@
-Artículo 29°.- Los préstamos a que se refieren las letras a), b) y c) del artículo anterior, deberán ser depositados por el Servicio de Bienestar directamente en la Institución a que se hace referencia en el convenio y en la cuenta correspondiente a petición expresa del afiliado.
-La correcta inversión de los préstamos relativos a las letras d), e) y f) de ese mismo artículo será controlada por el Servicio de Bienestar en la forma que la Comisión Administrativa estime conveniente.
