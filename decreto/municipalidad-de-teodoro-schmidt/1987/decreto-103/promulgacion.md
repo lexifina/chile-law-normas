@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Novena Región de la Araucanía, publíquese en el Diario Oficial de la República, transcríbase a las Oficinas Municipales y Archívese.- Guido Delgado Alvarez, Alcalde (S).- Francisca Queupumil Burgos, Secretaria Municipal (S).
