@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a las oficinas municipales, dése difusión y dése cumplimiento.- Gladis Henríquez Pérez, Alcalde de la Comuna, Río Negro.- Amador Ojeda Sánchez, Secretario Municipal.
