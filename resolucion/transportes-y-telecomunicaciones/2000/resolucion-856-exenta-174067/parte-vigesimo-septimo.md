@@ -1,0 +1,1 @@
+Artículo vigésimo séptimo: Será de responsabilidad de cada interesado, el cumplimiento de los requisitos previstos en la presente norma y en el Reglamento. La Subsecretaría anulará el examen particular, cuando compruebe el no cumplimiento de dichos requisitos. Los postulantes que reprueben podrán presentarse a examen, en nuevos períodos, cuantas veces sea necesario.

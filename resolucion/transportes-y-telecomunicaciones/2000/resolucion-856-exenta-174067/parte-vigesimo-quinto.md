@@ -1,0 +1,1 @@
+Artículo vigésimo quinto: Sin perjuicio de lo anterior, cuando lo estime necesario, la Subsecretaría podrá determinar que la toma de exámenes para las diferentes clases, se practique en sus dependencias o en las correspondientes a las Secretarías Regionales respectivas.

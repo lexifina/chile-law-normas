@@ -1,0 +1,1 @@
+Artículo vigésimo tercero: La Subsecretaría y las Secretarías Regionales nombrarán uno o más funcionarios de su dotación o de otro organismo público, con el objeto que actúe como Ministro de Fe durante el proceso de rendición y evaluación de los exámenes.
