@@ -1,0 +1,6 @@
+1.- Declárase disuelta a contar de la fecha de publicación de la presente resolución en el Diario Oficial a la Sociedad Cooperativa de Consumo El Tofo Limitada.
+2.- Desígnase una comisión liquidadora, la que se desempeñará en calidad de mandataria, integrada por la señora Mónica del Carmen Guerra Henríquez y los señores Ismael Segundo Urzúa Acosta y Germán Otto Frez Mayer, la que deberá cumplir su cometido desde la fecha señalada en el número uno y hasta el 30 de junio de 1986.
+3.- La liquidación deber practicarse de conformidad a las normas establecidas en la resolución exenta N° 1-767, de 1982, del Departamento de Cooperativas de esta Subsecretaría, publicada en el Diario Oficial de fecha 08 de octubre de 1982.
+4.- Los honorarios de la comisión liquidadora se someterán a lo dispuesto en el decreto supremo N° 232, de 1982, de este Ministerio, publicado en el Diario Oficial de fecha 24 de septiembre de 1982.
+5.- Todas las autoridades de la cooperativa cesarán en sus funciones en la fecha señalada en el número uno, debiendo poner a disposición de la comisión liquidadora toda la documentación, bienes, útiles y enseres que se encuentren a su cargo, mediante Inventario ante Ministro de Fe.
+6.- Los integrantes de la comisión estarán afectos a las responsabilidades civiles y penales que correspondan, en conformidad a las disposiciones legales vigentes.
