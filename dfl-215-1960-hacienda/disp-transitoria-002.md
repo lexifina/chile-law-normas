@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Mientras continúe en funciones el actual Jefe del Departamento Jurídico, mantendrá la denominación, facultades y deberes del Subdirector establecidos en el decreto con fuerza de ley N° 275, de 3 de Agosto de 1953.
