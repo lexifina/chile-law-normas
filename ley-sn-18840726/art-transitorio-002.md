@@ -1,1 +1,0 @@
-Art. 2.º Todas las personas que no estuvieren inscritas en los registros actuales hasta el 1.º de enero de 1885, estarán obligadas a hacer la inscripcion con arreglo a las prescripciones de esta lei, contándose para ellas los plazos desde la fecha ántes indicada.
