@@ -1,0 +1,2 @@
+Artículo 2º transitorio. Las entidades señaladas en el artículo 1º que cuenten con la información respectiva antes señalada, serán responsables de remitir dicha información a la Secretaría y Administración General del Ministerio de Hacienda o a la Subsecretaría de Desarrollo Regional y Administrativo según corresponda, dentro del primer trimestre del año 2004.
+Los registros centrales a que se refiere esta ley deberán encontrarse consolidados el 1º de julio de 2004.
