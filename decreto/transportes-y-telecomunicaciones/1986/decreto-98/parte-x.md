@@ -1,0 +1,1 @@
+Autorízase a la Empresa de los Ferrocarriles del Estado para que levante el ramal Cajón Cherquenco, ubicado en el km. 689 de la línea Central Sur, que tiene una longitud aproximada de 52 km. en trocha 1.676 m. y se extiende de Poniente a Oriente.
