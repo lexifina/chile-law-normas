@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de la República Italiana de Cooperación en la Lucha contra el Terrorismo, la Criminalidad Organizada y el Tráfico de Droga, suscrito en Roma el 16 de octubre de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
