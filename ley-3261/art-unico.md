@@ -1,0 +1,1 @@
+Artículo único.- En homenaje a las Embajadas Estraordinarias del Brasil, Uruguai y Paraguai, ante el Gobierno de Bolivia, de paso por nuestra República, declárase dia feriado en Santiago el viernes 31 del presente mes.
