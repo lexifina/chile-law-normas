@@ -1,0 +1,1 @@
+"Artículo único.- Deróganse los incisos tercero y cuarto del artículo 7° de la ley N.o 15.334 y autorízase a la Línea Aérea Nacional (LAN-CHILE) para hacer uso de los fondos acumulados en virtud de dicho precepto, quedando facultada, por consiguiente, para modificar su presupuesto."
