@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la viuda e hijos menores del contra-almirante de la Armada Nacional don Manuel Señoret, una pension anual de tres mil pesos ($ 3,000) de la que gozarán con arreglo a la lei de montepío militar.
