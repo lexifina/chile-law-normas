@@ -1,0 +1,1 @@
+Artículo 14.- Proyectos de Urbanización: La aprobación, ejecución y recepción de los Proyectos de Agua Potable, Alcantarillado, Luz Eléctrica y Pavimentación, se regirán por las disposiciones vigentes de los servicios técnicos que corresponda.
