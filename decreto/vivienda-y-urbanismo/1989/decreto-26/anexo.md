@@ -1,0 +1,10 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con alcance el Decreto N° 26, de 1989, del Ministerio de Vivienda y Urbanismo
+N° 8.819.- Santiago, 5 de Abril de 1989.
+La Contraloría General ha tomado razón del decreto de la suma, que aprueba el Reglamento del Registro Nacional de Agentes de Servicios Habitacionales del Ministerio de Vivienda y Urbanismo, sus Secretarías Regionales Ministeriales y de los Servicios de Vivienda y Urbanización, por cuanto entiende que la obligación que impone a estos últimos servicios el artículo 2°, inciso segundo, de dicho texto tiene su fundamento en que sus disposiciones formarán parte de las cláusulas de los contratos que al efecto celebren como manera de asegurar en cada uno de ellos el cumplimiento de las exigencias y condiciones previstas en la materia por las leyes N°s. 18.721 y 18.575, artículo 34°, conforme el artículo único del primero de los textos legales mencionados.
+En otro orden de cosas resulta oportuno precisar, asimismo, que a fin de que las entidades públicas aludidas en el citado artículo 2°., inciso primero, puedan hacer uso del referido Registro será menester que se encuentren dotadas de facultades legales para encomendar la ejecución de los "servicios habitacionales" definidos en el artículo 1°, inciso segundo, del reglamento, a entidades de derecho privado.
+Del mismo modo, cabe hacer presente la necesidad de que las medidas indicadas tanto en el artículo 5° como en el artículo 6°, número 7, se adopten en su oportunidad mediante la dictación de los correspondientes actos complementarios sujetos a la toma de razón.
+Por último, debe precisarse que lo previsto en el artículo 2° del reglamento en análisis debe entenderse sin perjuicio de la facultad de los particulares para actuar personalmente o emplear los servicios de agentes no inscritos en el Registro.
+Con el alcance que antecede se da curso legal al decreto N° 26, de 1989, del Ministerio de Vivienda y Urbanismo.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Vivienda y Urbanismo, Presente
