@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 24 de Julio de 1985, inclusive, la postergación de permisos de subdivisión, loteo, urbanización predial y construcción en el sector correspondiente a las Unidades Vecinales números 17, 25, 26, 32 y 33 de la Comuna de Maipú.
