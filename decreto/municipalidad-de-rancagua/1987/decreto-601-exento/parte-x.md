@@ -1,0 +1,1 @@
+Núm. 601 exento.- Elimínase el derecho municipal por suministro de agua potable para los sectores rurales de la Comuna previsto en el No. 6 del Artículo 12 del Decreto Exento No. 890, de 1985, Ordenanza Local de Derechos Municipales por Servicios, Concesiones y Permisos de la Municipalidad de Rancagua.
