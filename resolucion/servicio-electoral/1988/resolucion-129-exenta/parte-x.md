@@ -1,0 +1,1 @@
+Créase en la Circunscripción de Rancagua, a partir del 15 de Marzo de 1988 una Junta Inscriptora de carácter transitorio y Mixta y hasta el día 31 de Diciembre de 1988, denominada Rancagua-Oriente, que tendrá idéntica jurisdicción a las Juntas ya existentes.
