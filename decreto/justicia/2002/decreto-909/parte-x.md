@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Profesionales en Esterilización de Chile", que podrá usar la sigla "Spech", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de septiembre de 2001 y 4 de julio de 2002, ambas otorgadas en la Notaría Pública de Santiago de don Humberto Quezada Moreno.
