@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Acuarismo", que también puede usar la sigla "ACDA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de enero de 2002 y 15 de abril de 2003, otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín.
