@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a Su Eminencia Reverendísima el señor Cardenal Arzobispo de Santiago, don Carlos Oviedo Cavada, la Condecoración ''Servicios Meritorios a la República'' en el grado de Gran Oficial, Gran Estrella de Oro.
