@@ -1,0 +1,1 @@
+Artículo 3º.- Los requisitos de afiliación y la pérdida de la calidad de afiliado, así como las obligaciones a que debe someterse éste, se regularán por las normas del Título III del Reglamento General citado en el artículo 2º precedente.
