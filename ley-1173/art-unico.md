@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Domitila Silva, madre-viuda del teniente coronel don Pedro Nolasco del Canto, el goce de la pensión de montepío correspondiente al empleo de coronel, en vez de la de teniente coronel que actualmente percibe.
