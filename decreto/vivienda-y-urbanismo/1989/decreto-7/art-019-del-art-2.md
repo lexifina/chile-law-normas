@@ -1,0 +1,4 @@
+ART. 19. Las obras de urbanización que se ejecuten en las Zonas Intercomunales deberán respetar los siguientes estándares mínimos, sin perjuicio de las mayores exigencias que corresponda aplicar a los Organismos competentes.
+a) Agua Potable y Alcantarillado. Solución individual a lo menos, aprobada por los Servicios correspondientes.
+b) Electrificación. Solución individual a lo menos, pero si se trata de conjuntos de más de diez viviendas se exigirá red pública. En caso de no existir esta red pública de electricidad, se instalarán generadores eléctricos aprobados por el Servicio correspondiente.
+c) Pavimentación. Formación de calzada en estabilizado y además un sistema de escurrimiento de aguas lluvias tal que evite la erosión y transporte de materiales sólidos a los cursos de agua o Embalses, aprobados por el Servicio correspondiente, sin perjuicio de lo establecido en los artículos 501 y 538 de la Ordenanza General de Construcciones y Urbanización.

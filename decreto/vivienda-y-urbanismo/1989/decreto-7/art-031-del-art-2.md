@@ -1,0 +1,4 @@
+ART. 31 Zona ZR3.
+Terrenos integrados al sistema intercomunal en los que se prohibe el uso con fines urbanos para regular el desarrollo físico, armónico y eficiente de las Zonas Intercomunales urbanas - turísticas que conforman los territorios de mejor habitabilidad de dicho sistema; atendidos su accesibilidad y relaciones viales, factibilidad de dotación de infraestructura y de equipamiento urbanos y rol funcional asignado a sus centros urbanos.
+En esta Zona sólo se permitirá al uso agrícola o forestal, admitiéndose la vivienda del propietario y sus trabajadores en las condiciones establecidas en el artículo 16 de esta Ordenanza. Además, se permitirá el Equipamiento de Areas Verdes de Parques y Santuarios de la Naturaleza, Jardines botánicos, zoológicos; de nivel Regional.
+Los equipamientos en esta Zona deberán consultar dentro de su predio, 1 unidad de estacionamiento cada 30 m2 de terreno habilitado para dichos usos.
