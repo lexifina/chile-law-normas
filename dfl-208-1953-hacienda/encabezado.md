@@ -1,0 +1,7 @@
+CREA CONSEJO CONSULTIVO DE PESCA Y CAZA Y DICTA DISPOSICIONES EN FOMENTO DE LAS ACTIVIDADES PESQUERAS NACIONALES
+Núm. 208.- Santiago, 21 de Julio de 1953.- Teniendo presente:
+Que la industria pesquera por la extensión de nuestro litoral y la riqueza y variedad de la fauna marítima constituye una de las industrias de mayor importancia para nuestra economía, no sólo porque contribuye eficazmente a la alimentación de la población sino porque el desarrollo de sus industrias derivadas pueden constituir apreciables fuentes de ingresos para el Erario Nacional;
+Que el decreto con fuerza de ley N.o 34, de 12 de marzo d 1931, sobre pesca, cumplió en su oportunidad una finalidad importante, pero sus disposiciones dictadas cuando el desarrollo de la industria pesquera en nuestro país era muy incipiente, hacen necesario la dictación de normas administrativas y tributarias tendientes a proteger y fomentar, tanto la industria pesquera extractiva, como las industrias subsidiarias de ella;
+Que, por otra parte, además de la dictación de una legislación adecuada, se hace necesario crear un organismo directivo que impulse el desarrollo de estas industrias y colabore con el Gobierno en la aplicación de las normas administrativas y tributarias; organismo en el cual deben estar representados todos los sectores interesados, y
+En uso de la facultad que me confieren los artículos 4.o y 12, letra a) de la ley N.o 11.151, de 5 de Febrero de 1953, vengo en dictar el siguiente
+Decreto con fuerza de ley:
