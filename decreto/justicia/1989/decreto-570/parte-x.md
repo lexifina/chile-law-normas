@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Pumanque" con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 7 de noviembre de 1988 y 27 de abril de 1989, otorgadas ante el Notario Público de Santa Cruz, don René Ernesto Pica Pemjean.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
