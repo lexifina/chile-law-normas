@@ -1,0 +1,3 @@
+ESTABLECE NORMAS TRIBUTARIAS PARA QUE EMPRESAS CON CAPITAL DEL EXTERIOR PUEDAN EFECTUAR INVERSIONES DESDE CHILE EN EL EXTRANJERO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
