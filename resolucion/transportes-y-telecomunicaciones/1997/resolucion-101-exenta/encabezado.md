@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE INDICA
+Núm. 101 exenta.- Santiago, enero 15 de 1997.-Vistos y Considerando: el DFL. Nº 10, de 1981, de Telecomunicaciones; el Decreto de Interior Nº 1.082, de 1971, la Resolución Exenta Nº 586, de 1990, de esta entidad, el Acuerdo de Directorio Nº 093/96, que aprobó el programa de emisiones postales para el año 1997, en que se incluye la emisión postal "50 Años Base Naval Antártica Arturo Prat", y en uso de las atribuciones que me confieren las Resoluciones Nº 233, de 1994 y Nº 1.861, de 1995, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
