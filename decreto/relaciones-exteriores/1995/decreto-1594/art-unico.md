@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de Canadá para Evitar la Doble Tributación de Ingresos Provenientes de la Operación de Naves y Aeronaves, suscrito el 30 de julio de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
