@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para invertir hasta la cantidad de sesenta mil pesos en la adquisicion del material de enseñanza, mobiliario i menaje de la Escuela Normal de Preceptoras de Santiago, i en el arreglo de la casa en que funciona por ahora el establecimiento.
