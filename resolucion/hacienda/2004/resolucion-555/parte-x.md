@@ -1,0 +1,2 @@
+1.- Desígnase al Abogado don Francisco José Miguez Benavente, RUT. 13.049.954-6, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 1 de abril de 2004, con jurisdicción en todas las comunas de la provincia de Cachapoal.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la VI Región.
