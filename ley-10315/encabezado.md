@@ -1,0 +1,3 @@
+AUTORIZA A LAS SUPERINTENDENCIA DE ADUANAS PARA ADOPTAR LAS MEDIDAS QUE SEÑALA, EN RELACION CON LA INTERNACION DEL PAPEL QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
