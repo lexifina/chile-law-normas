@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese al Departamento de Obras, Tesorería Municipal y Juzgado de Policía Local. Cúmplase y archivese.- Ricardo Veas Pizarro, Alcalde (S).- Miguel Angel Olivares I., Secretario Municipal y Alcaldía (S).
