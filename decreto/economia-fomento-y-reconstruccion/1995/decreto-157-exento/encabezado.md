@@ -1,0 +1,8 @@
+DEROGA ARTICULO 2° DEL DECRETO NUMERO 61, DE 1991,
+ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA A
+FISCALIA NACIONAL ECONOMICA
+Núm. 157 exento.- Santiago, 18 de Agosto de 1995.- Visto: Artículos Nºs 1º, 2º y 3º del DL. Nº 799 de 1974, modificado por el DFL. Nº 12-2.345 de 1979; artículo lº número 7 del Decreto Supremo Nº 654 de 1994, modificado por el Decreto Nº 976 de 1995, ambos del Interior, Circular Nº 9.277 de 1975; Oficio Segpres (D: Ejes.) Nº 225 de 1994; Resolución Nº 55 de 1992, de la Contraloría General de la República, Decreto Nº 61 de 1991, de Economía; Oficios Nºs 289 y 322 de 1995, de la Fiscalía Nacional Económica y antecedentes que se acompañan.
+Considerando:
+Que, la Fiscalía Nacional Económica ha solicitado derogar el Artículo 2 del Decreto Nº 61 de 1991, de Economía, mediante el cual se autorizaba la circulación en días inhábiles, exento de la obligación de usar el disco fiscal por razones de representatividad, al vehículo Station Wagon, Marca Subaru, Modelo Loyale Station Wagon 1.6 DLX, Año 1991, Placa Unica DH 5582-4, por haber sido dado de baja.
+Que, por otra parte, esta Fiscalía solicite una nueva asignación, para uso privativo, y autorización para circular en días Sábados, Domingos y Festivos, exento de usar el disco fiscal, a un nuevo vehículo adquirido recientemente, en reemplazo del que fuera dado de baja, en atención a la naturaleza de las funciones propias del cargo de Fiscal Nacional Económico, el cual se encuentra obligado a asistir con frecuencia a reuniones tales como Seminarios y otros eventos que se llevan a cabo en días Sábados o Domingos, en horarios inhábiles y que en ocasiones también puede desarrollar funciones de carácter fiscalizador en las materias que le competen al organismo a su cargo.
+Decreto:
