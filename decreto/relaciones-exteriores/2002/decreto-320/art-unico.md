@@ -1,0 +1,1 @@
+Artículo único: Promulga el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Helénica sobre la Promoción y Protección Recíprocas de las Inversiones y su Protocolo, suscritos el 10 de julio de 1996; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
