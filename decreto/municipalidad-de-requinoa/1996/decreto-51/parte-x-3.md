@@ -1,0 +1,1 @@
+Artículo tercero: Para los efectos de la presente ordenanza, se entenderá sin necesidad de mención expresa, que toda referencia a la Ley o a número de artículos corresponde al D.L. 3.063, de 1979, y sus disposiciones permanentes o transitoria, según el caso y por la expresión "servicio" se entenderá el servicio de aseo domiciliario.

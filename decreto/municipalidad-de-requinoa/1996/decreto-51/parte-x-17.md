@@ -1,0 +1,1 @@
+Artículo décimo séptimo: La Dirección de Administración y Finanzas, en conjunto con las demás unidades municipales que correspondan, podrá efectuar la emisión y distribución de las boletas de pago, y deberá mantener actualizado el control de pago, mediante una cartola de registro por cada usuario.
