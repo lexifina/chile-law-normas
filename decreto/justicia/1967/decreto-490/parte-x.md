@@ -1,3 +1,0 @@
-1°- Concédese personalidad jurídica a la fundación denominada "INSTITUTO DE CAPACITACION E INVESTIGACION EN REFORMA AGRARIA", con domicilio en Santiago.
-2°- Apruébanse los estatutos por los cuales se ha de regir dicha fundación en los términos en que da testimonio la escritura pública de fecha treinta y uno de Diciembre de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago don Luis Azócar Alvarez.
-3°- Se declara que la fundación aludida deberá remitir anualmente al Ministerio de Justicia la memoria balance a que se refiere la letra f) del artículo 31 del Decreto-Reglamentario N° 1540, antes mencionado.
