@@ -1,0 +1,4 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+(Resolución)
+Núm. 480 exenta.- Santiago, 24 de noviembre de 2000.- Visto: Estos antecedentes; los oficios Nº 15.639, de fecha 8.2.00; 16.060, de fecha 4.7.00; 16.105, de fecha 25.7.00; 16.157, de fecha 25.7.00 y 16.411, de fecha 12.10.00, todos del Instituto Nacional de Normalización; el oficio Nº 6.487, de fecha 27.10.99, de la Superintendencia de Electricidad y Combustibles; Nº 876, de fecha 10.11.99; Nº 231, de fecha 30.6.00; Nº 321, de fecha 24.8.00; Nº 407, de fecha 10.11.00 y Nº 416, de fecha 15.11.00, todos del Departamento de Comercio Exterior; el DFL Nº 88 de 1953, del Ministerio de Hacienda, y lo previsto en el párrafo VI del artículo 1º de la ley Nº 16.436 y en la resolución Nº 55, de 1992, de la Contraloría General de la República.
+R e s u e l v o:
