@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL CONVENIO SUSCRITO ENTRE EL MINISTERIO DEL INTERIOR Y LA COOPERATIVA AMERICANA DE REMESAS AL EXTERIOR, CARE
+Santiago, 03 de Mayo de 1985.- Hoy se decretó lo que sigue:
+Num. 592.- Considerando:
+Que con fecha 06 de Noviembre de 1984, el Ministerio del Interior y la Cooperativa Americana de Remesas al Exterior, CARE, convinieron un Programa de Asistencia Alimenticia y Nutricional destinado a asistir, durante un plazo de 6 meses a contar del mes de Noviembre de dicho año, a las victimas de los temporales e inundaciones que afectaron a la zona central del país desde la III hasta la VIII Regiones, incluyendo la Región Metropolitana de Santiago.
+Que encontrándose vigente el plazo acordado para la ejecución del referido Programa, ocurrió el sismo del 03 de Marzo último, situación que determinó la necesidad de acudir en ayuda de los damnificados por este fenómeno telúrico, conviniéndose entre las partes contratantes, introducir las modificaciones pertinentes al convenio de fecha 06 de Noviembre de 1984 para cambiar el destino de los alimentos donados;
+Que las modificaciones acordadas requieren de la dictación del correspondiente decreto supremo para su perfeccionamiento, y
+Visto: Lo dispuesto en el decreto supremo Nº 1.315, del Ministerio del Interior, de 1984, publicado en el Diario Oficial de 29 de Diciembre del mismo año, en el decreto supremo Nº 476, del mismo Ministerio, de 17 de Abril de 1985, en el artículo 32, Nº 8 de la Constitución de la República de Chile y en el artículo 10 de la Ley Nº 10.336, Org nica de la Contraloría General de la República,
+Decreto:
