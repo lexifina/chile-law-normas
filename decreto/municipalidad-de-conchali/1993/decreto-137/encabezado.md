@@ -1,0 +1,2 @@
+APRUEBA MODIFICACION ORDENANZA COMUNAL SOBRE LA ACTIVIDAD COMERCIAL, INDUSTRIAL Y DE SERVICIOS Conchalí, Marzo 24 de 1993.- La alcaldía decretó hoy: Núm. 137 exento.- Vistos: la necesidad de adecuar la Ordenanza Comunal sobre la actividad comercial, industrial y de servicios en lo relativo a Ferias Libres; el Acuerdo adptado por el Concejo Comunal de Conchalí en su 3a Sesión Extraordinaria efectuada el 05 de febrero de 1993; y en uso de las facultades y atribuciones que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
