@@ -1,0 +1,7 @@
+Artículo 1: Apruébase la Modificación al Plan Regulador Comunal de Osorno, aprobado por resolución Nº 1 del 14 de febrero de 1992, del Secretario Regional Ministerial de Vivienda y Urbanismo Décima Región, que afecta al Plano y su Ordenanza en el sentido de:
+i.- Desafectar de su calidad de Zona E3, los terrenos comprendidos al interior del polígono cerrado 1-2-3-4-
+5-1, conforme a lo graficado en el plano código PRC-OSO-M 01/2000, denominado "Modificación al Plan Regulador Comunal de Osorno-Sector Instituto Profesional Agrario Adolfo Matthei", confeccionado a esacala 1:5.000 por la Municipalidad de Osorno, estableciéndose nuevos usos de suelo y normas específicas.
+ii.- Incorporar al listado de vías estructurantes definida en el artículo 28 de la Ordenanza Local del Plan Regulador Comunal de Osorno tres nuevas vías y la prolongación de tres vías estructurantes al interior del polígono cerrado 1-2-3-4-5-1, conforme a lo graficado en el plano código PRC-OSO-M 01/2000.
+iii.- Modificar el texto de los puntos Nº 1 y 3 de las Zonas "E3", "H2" y "C3", pertenecientes al artículo 25 de la Ordenanza Local del Plan Regulador Comunal de Osorno vigente, en el sentido de incorporar a ellas nuevos usos de suelo y normas específicas.
+iv.- Incorporar las nuevas Zonas "E5" y "E6", al texto de los artículos 24 y 25 de la Ordenanza Local del Plan Regulador Comunal de Osorno vigente.
+Modificaciones todas que por el presente decreto se aprueban y explicitan más adelante.
