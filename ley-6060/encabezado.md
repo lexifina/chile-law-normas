@@ -1,0 +1,3 @@
+MODIFICA LA LEY N.o 5,445, QUE DISPONE QUE EL PERSONAL DE PRISIONES QUEDA AFECTO AL REGIMEN DE LA CAJA DE PREVISION DE CARABINEROS DE CHILE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
