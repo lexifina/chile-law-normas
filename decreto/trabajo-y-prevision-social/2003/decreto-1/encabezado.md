@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR PARA LOS FUNCIONARIOS DE LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION Y DEROGA EL DECRETO QUE INDICA
+Núm. 1.- Santiago, 3 de enero de 2003.- Vistos: los antecedentes adjuntos y lo dispuesto en el artículo 134, de la ley Nº 11.764, en el artículo 24, de la ley Nº 16.395, en el artículo único de la ley Nº 17.538, en el D.S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia, y la facultad que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile,
+Decreto:
