@@ -1,0 +1,1 @@
+Sustitúyese, en la letra b) del artículo 1º de la resolución Nº 1 de 1995, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, el alto máximo, que se especifica en el primer párrafo, de 4,12 m. por ''4,20 m''.
