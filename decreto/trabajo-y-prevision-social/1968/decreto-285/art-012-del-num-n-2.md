@@ -1,0 +1,1 @@
+Artículo 12°.- Los directores representantes de los adherentes serán designados en la forma que determinen los estatutos; los que establecerán, además, las calidades que deberán reunir para desempeñar los cargos.
