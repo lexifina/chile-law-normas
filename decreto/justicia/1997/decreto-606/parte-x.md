@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación La Semilla Inspirada en la Obra de Don Bosco", la que podrá usar también los nombres "Fundación La Semilla I.D.B." y "La Semilla", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de enero y 3 de junio de 1997, ambas otorgadas en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
