@@ -1,0 +1,1 @@
+Deléganse en el Jefe del Departamento de Arriendos; en los Directores Regionales; en los Jefes Regionales y en los Jefes Provinciales de esta Dirección todas las facultades que el decreto Nº 695, ya individualizado, confiere al Director Nacional de este Servicio.
