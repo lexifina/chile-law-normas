@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Entre Valles", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 22 de noviembre de 2000 y 14 de junio de 2001, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
