@@ -1,0 +1,1 @@
+Artículo 3°.- Las vacantes que se produzcan en el Escalafón de Secretarias no se llenarán. Este Escalafón continuará hasta su total extinción y las plazas que queden vacantes una vez efectuados los ascensos que corresponda, pasarán a incrementar el último grado del Escalafón Administrativo.
