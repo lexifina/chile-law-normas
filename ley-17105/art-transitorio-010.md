@@ -1,0 +1,2 @@
+Artículo 10°.- Primarán las disposiciones de la presente Ley en todo lo concerniente a los Tribunales, Servicios y a su competencia como también a la sustanciación y ritualidad de los juicios, denuncias y reclamos pendientes de cualquier especie al 15 de Abril de 1968.
+Con todo, los términos que hubieren empezado a correr, y las actuaciones o diligencias que ya estuviesen iniciadas se regirán por la Ley vigente al tiempo de su iniciación.

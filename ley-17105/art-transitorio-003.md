@@ -1,0 +1,1 @@
+Artículo 3°.- Los propietarios o tenedores de viñas para vinificar que al 3 de Octubre de 1967 tengan concedidas autorizaciones de replante, podrán hacerlas valer hasta el 31 de Diciembre de 1969 como trasplante aunque la viña objeto de su solicitud haya sido arrancada, dando aviso al Servicio Agrícola y Ganadero.
