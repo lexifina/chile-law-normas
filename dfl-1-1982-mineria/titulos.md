@@ -12,6 +12,6 @@ CAPITULO II De los precios máximos en sistemas eléctricos cuyo tamaño es supe
 CAPITULO III De los precios máximos en sistemas eléctricos cuyo tamaño es igual o inferior a 1.500 kilowatts en capacidad instalada de generación
 CAPITULO III De los precios máximos en sistemas eléctricos cuyo tamaño es igual o inferior a 1.500 kilowatts en capacidad instalada de generación.
 TITULO V De la Superintendencia de Servicios Eléctricos y de Gas
-TITULO VI Disposiciones Penales
+TITULO VII Disposiciones Penales
 TITULO VII Disposiciones Varias
 TITULO VIII Disposiciones Transitorias
