@@ -1,0 +1,1 @@
+1. Desígnase, en calidad de Subrogante por 7 días, a contar del 9 y hasta el 15 de junio de 1999, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas a don Jorge Sievert Heine Lorenzen, Ministro de Bienes Nacionales.
