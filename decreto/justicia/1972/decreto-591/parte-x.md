@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada ASOCIACION DE PENSIONADOS DE LA LEY N° DIEZ MIL TRESCIENTOS OCHENTA Y TRES DEL SERVICIO DE SEGURO SOCIAL DE LA PROVINCIA DE O'HIGGINS, con domicilio en la ciudad de Rancagua.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas tres de octubre de mil novecientos sesenta y nueve, y diecisiete de marzo de mil novecientos setenta y uno, otorgadas ante el Notario de Santiago, don Demetrio Gutiérrez.
