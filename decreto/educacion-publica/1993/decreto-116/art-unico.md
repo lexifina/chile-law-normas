@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Colegio Alonso de Ercilla", a la Escuela Básica D N° 21 (Ex-Escuela N° 34) y "Colegio Bernarda Morín", a la Escuela Básica E N° 41 (Ex-Escuela N° 39), ambas de La Serena, comuna de La Serena, provincia de Elqui, IV Región de Coquimbo.
