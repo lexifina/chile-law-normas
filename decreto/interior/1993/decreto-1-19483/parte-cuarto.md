@@ -1,0 +1,1 @@
+Artículo cuarto: La referida Institución deberá remitir al Ministerio del Interior dentro del plazo de sesenta días, contados desde la fecha de la realización de la Colecta, un informe detallado de los ingresos obtenidos.
