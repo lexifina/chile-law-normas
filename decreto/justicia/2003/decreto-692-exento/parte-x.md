@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de los Trabajadores de Educación de San Carlos", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 343, de fecha 24 de julio de 2002, y las escrituras públicas de fechas 24 de marzo y 23 de mayo de 2003, otorgadas en la Notaría Pública de San Carlos de don Gilberto Eduardo Villablanca Ormazabal.
