@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Gran Oficial" a don Claudio Véliz Soza, chileno, residente en Australia y Estados Unidos de Norteamérica, por su brillante y destacada trayectoria en las principales instituciones de altos estudios en Chile, Australia, Estados Unidos de Norteamérica y Europa.
