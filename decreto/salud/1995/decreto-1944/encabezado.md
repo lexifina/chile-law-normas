@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA VI REGION
+Núm. 1.944.- Santiago, 31 de Julio de 1995.- Visto: Los antecedentes adjuntos, las Resoluciones N° 351 de 1990 y N° 41 de 1993 del Ministerio de Salud, lo dispuesto en el artículo 75 de la Ley N° 18.834, lo establecido en el artículo 18 del Decreto Supremo N° 42, de 1986, del Ministerio de Salud, y lo señalado en el N° 108 del artículo 1 del Decreto Supremo N° 654 de 1994 del Ministerio del Interior y teniendo presente las facultades que me confieren los artículos 24, 32 N° 8 y N° 12 y 35 de la Constitución Política de la República de Chile,
+Decreto:
