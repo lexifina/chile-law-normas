@@ -1,0 +1,2 @@
+Artículo Segundo.- Todos los funcionarios, de la Institución, cualquiera que sea su jerarquía o cargo, deberán ajustar su acción a lo dispuesto en el referido documento, el que seguirá orientando todas las labores de la Entidad.
+Los jefes, tanto en el Nivel Nacional como en el Regional, deberán preocuparse de la adecuada difusión y cumplimiento de las disposiciones contenidas en el documento referido.
