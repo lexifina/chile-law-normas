@@ -1,0 +1,2 @@
+1.- Nómbrase a contar del 21 de julio de 1997, a D. Rodrigo Egaña Baraona, R.U.T. Nº 4.895.827-3, en el cargo de Director Ejecutivo de la Comisión Nacional del Medio Ambiente, grado 1C de la E.U.S., quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
+2.- Impútese el gasto que origina este nombramiento, a la partida 22, capítulo 02, programa 01, subtítulo 21, gastos en personal del presupuesto de la Comisión Nacional del Medio Ambiente, correspondiente al año 1997.
