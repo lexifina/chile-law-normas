@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación de Servicios de la Provincia de Choapa'', que podrá usar también la sigla ''FUSE Choapa'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de diciembre de 1998, 27 de abril de 1999, otorgadas ante el Notario Público de Salamanca, don Cosme Fernando Gomilla Gatica, y de Santiago, don Eduardo Avello Concha.
