@@ -1,0 +1,2 @@
+Agrégase en Art. No. 10 de la Ordenanza Urbano por Servicios que se prestan en los Cementerios Municipales, el Texto que se señala a continuación:
+"Todo Terreno que no haya sido regularizado de acuerdo al Decreto No. 7, de los Vistos, podrá ser regularizado siempre que no haya sido ocupado por el Municipio, previa la cancelación de un derecho de 0,5 UTM. Esta franquicia se otorgará sólo a los deudos poseedores de terrenos construidos. La relación de parentesco, para acceder a esta franquicia, entre deudos y occisos, será del tercer grado de consanguinidad".
