@@ -1,0 +1,1 @@
+Artículo 24º: Los casos expresamente autorizados en que proceda el pago de remuneraciones con cargo a la subvención, deberán acompañarse los documentos que respalden el íntegro pago de remuneraciones y el cumplimiento de las leyes sociales.
