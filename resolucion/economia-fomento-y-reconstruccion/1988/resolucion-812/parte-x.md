@@ -1,3 +1,0 @@
-Por resolución No. 812, de 05 de Agosto de 1988, de esta Subsecretaria de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Sociedad Agrícola Macul Limitada, domiciliada en Santiago, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de producción de ovas y de cultivo del recurso Trucha arco iris, en el Fundo Quebrada de Macul, a la altura del No. 8500 de calle Quilín, Comuna de Peñalolén, Región Metropolitana.
-Los ejemplares provendrán de la piscicultura de la Sociedad Agrícola Aguas Claras Limitada.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
