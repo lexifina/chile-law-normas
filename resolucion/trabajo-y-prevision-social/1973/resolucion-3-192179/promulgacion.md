@@ -1,0 +1,2 @@
+Acordada en Santiago, a veintitrés de Mayo de 1973, por la unanimidad de los miembros de la Comisión, señores: Marcial González del Valle, César González Samohod y Eduardo López Mezquita, por los empleadores; Guillermo Gutiérrez Zamorano, Celso Fabres P., Jorge Orellana Orellana, Fernando Zamorano Neira y Guido Carvajal A., por los trabajadores, y Duhamel Aravena Astudillo, Rafael Venegas Cortés y Salvador Hasard Caudrón, por el Gobierno.
+Comuníquese, publíquese y archívese.- Lucy Montriou Munita, secretaria.
