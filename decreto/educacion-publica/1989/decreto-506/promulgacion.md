@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE. General de Ejército, Presidente de la República. René Salamé Martín, Ministro de Educación Pública. Enrique Seguel Morel, Brigadier General, Ministro de Hacienda. Lo que transcribo a Ud. para su concomiento. Saluda a Ud. María Sixtina Barriga Guzmán, Subsecrtaria de Educación Pública.
