@@ -1,0 +1,2 @@
+Artículo I
+Deseosos los dos Gobiernos de cooperar con empeño a la humanitaria nación que realiza la Sociedad de las Naciones por órgano de su Comité competente, para reprimir el tráfico del opio y otras drogas nocivas, consideran útil concertar con tal fin entre los dos Gobiernos, medidas especiales que les permitan realizar tal acción con la eficacia deseable y en condiciones adecuadas a la contigüidad de los dos países y con la facilidad de las comunicaciones a través de su extensa frontera común.
