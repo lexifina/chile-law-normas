@@ -103,7 +103,8 @@ Diámetro
 300 535
 400 945
 c) IN1, IN2, IN3, IN4 IN5, IN6, IN7, IN8, IN9, IN10 e IN11: Polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
-INi = ai x IPECEM + bi x IPEFIE + ci x IPPET + di x IISS + ci x IPMI + fi x IIPM + gi x IPEI
+INi = ai x IPECEM + bi x IPEFIE + ci x IPPET + di x
+IISS + ci x IPMI + fi x IIPM + gi x IPEI
 donde:
 IPECEM : Indice del Precio del Cemento, calculado como
 PCEM PCEMo, en que PCEM es el precio del
@@ -185,29 +186,57 @@ i ai bi ci di ei fi gi
 11 O 00 0,00 0,02 0,60 0,00 0,38 0,00
 2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
 2. 1. Cargo fijo mensual por agua potable:
-Se cobrar CFAP pesos mensualmente por el servicio de agua potable, independientemente del consumo, incluso si no hubiere.
+Se cobrará CFAP pesos mensualmente por el servicio de agua potable, independientemente del consumo, incluso si no hubiere.
 2.2. Cargo fijo mensual por alcantarillado:
-Se cobrar CFAL pesos mensualmente por el servicio de alcantarillado de aguas servidas, independientemente del consumo, incluso si no hubiere.
+Se cobrará CFAL pesos mensualmente por el servicio de alcantarillado de aguas servidas, independientemente del consumo, incluso si no hubiere.
 2.3. Cargo fijo mensual por clientela:
-Se cobrar CFCL pesos mensualmente por cliente.
+Se cobrará CFCL pesos mensualmente por cliente.
 2.4. Cargo variable por consumo de agua potable en período no punta:
 Se cobrará CVAP pesos por metro cúbico consumido o facturado, durante el período comprendido entre el 1° de abril y 30 de noviembre de cada año.
 En las zonas de distribución de agua potable correspondientes al Grupo 1, ubicadas sobre el Tercer Acueducto, el término CV4 se incrementará en 7,60 pesos, por concepto de reelevación del agua potable.
 En las zonas abastecidas por sistemas de producción que incorporen la fluoruración del agua potable, el cargo CVI se incrementará en 1,05 pesos.
 2.5. Cargo variable por consumo de agua potable en período punta:
-Se cobrará CVAPP pesos por metro cúbico consumido o facturado durante el período comprendido entre el 01 de diciembre y el 31 de marzo de cada año.
-El sobreconsumo, entendiéndose como tal, el exceso de consumo sobre 40 metros cúbicos mensuales o sobre el promedio de los consumos mensuales facturados en el período comprendido entre el 01 de abril y el 31 de noviembre, en caso que dicho promedio sea superior, se facturará a CVAPP2 pesos por metro cúbico.
-En las zonas de distribución de agua potable del Grupo 1, ubicadas sobre el Tercer Acueducto los términos CV5 y CV6 se incrementar n en 7,60 y 9,70 pesos, respectivamente, por concepto de reelevación del aguas potable.
-En las zonas abastecidas por sistemas de producción que incorporen la fluoruración del agua potable, los cargos CV2 y CV3 se incrementarán en 1,05 pesos.
+Se cobrará CVAPP pesos por metro cúbico consumido
+o facturado durante el período comprendido entre
+el 01 de diciembre y el 31 de marzo de cada año.
+El sobreconsumo, entendiéndose como tal, el exceso
+de consumo sobre 40 metros cúbicos mensuales o
+sobre el promedio de los consumos mensuales
+facturados en el período comprendido entre el 01
+de abril y el 30 de noviembre, en caso que dicho
+promedio sea superior, se facturará a CVAPP2 pesos
+por metro cúbico.
+En las zonas de distribución de agua potable del
+Grupo 1, ubicadas sobre el Tercer Acueducto los
+términos CV5 y CV6 se incrementarán en 7,60 y 9,70
+pesos, respectivamente, por concepto de
+reelevación del aguas potable.
+En las zonas abastecidas por sistemas de
+producción que incorporen la fluoruración del agua
+potable, los cargos CV2 y CV3 se incrementarán en
+1,05 pesos.
 2.6. Cargo variable por servicio de alcantarillado de aguas servidas.
-Se cobrará CVAL pesos por metro cúbico consumido o facturado de agua potable, a los usuarios del servicio de alcantarillado de aguas servidas. En los sectores que requieran la reelevación de las aguas servidas, el término CV7 se incrementará en 2,40 pesos.
-En los sistemas correspondientes a los Grupos 2 y 3, en que se realice el tratamiento de las aguas servidas, el cargo CV8 se increrrientará en 22,00 pesos.
-Cuando entren en operación los interceptores en ejecución, el cargo CV8 se incrementara para todos los usuarios correspondientes a los sistemas del Grupo 1 y en forma acumulativa, de la siguiente forma:
+Se cobrará CVAL pesos por metro cúbico consumido o
+facturado de agua potable, a los usuarios del
+servicio de alcantarillado de aguas servidas. En
+los sectores que requieran la reelevación de las
+aguas servidas, el término CV7 se incrementará en
+2,40 pesos.
+En los sistemas correspondientes a los Grupos 2 y
+3, en que se realice el tratamiento de las aguas
+servidas, el cargo CV8 se increrrientará en 22,00
+pesos.
+Cuando entren en operación los interceptores en
+ejecución, el cargo CV8 se incrementara para todos
+los usuarios correspondientes a los sistemas del
+Grupo 1 y en forma acumulativa, de la siguiente
+forma:
 Interceptor del Zanjón de la Aguada 1,30 pesos
 Interceptor del Río Mapocho 1,00 pesos
 2.7. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1, de este decreto, en la forma que considera el artículo 53° del decreto supremo No. 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.8. La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua potable, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1, de este decreto, en la forma que considera el artículo 54° del decreto supremo No. 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
-2.9. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1, de este decreto, en la forma que considera el artículo 55° del decreto supremo No. 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
+2.9. La facturación a edificios y conjuntos
+residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1, de este decreto, en la forma que considera el artículo 55° del decreto supremo No. 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.10 Los grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo, pagarán un cargo fijo correspondiente a CFAP pesos, considerando un arranque de agua potable igual a 100 mm de diámetro.
 Los grifos contra incendio, ubicados en la vía pública, de cargo de las municipalidades pagarán 450 x IN10 pesos por grifo.
 El índice IN10 corresponde al definido en el punto 1, de este decreto.
@@ -236,12 +265,28 @@ la disposición de aguas servidas 3,80
 Los índices IN4, IN6 e IN9, corresponden a los definidos en el punto 1, de este decreto.
 4. Las tarifas a cobrar a prestadores intermediarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior. Dichos cargos son los siguientes:
 4.1. Cargo variable por entrega de agua potable.
-Se cobrar CAPI1 pesos por metro cúbico entregado al intermediario o concesionario de distribución de agua potable.
-En el período comprendido entre el 01 de diciembre y el 31 de marzo, período punta, el sobreconsumo, entendiéndose como tal, el exceso de consumo por sobre el consumo promedio del período no punta, se facturará a CAPI2 pesos por metro cúbico entregado al intermediario o concesionario de distribución de agua potable.
-En caso que los sistemas de producción incorporen la fluoruración del agua potable, los cargos CI1 y CI2 se incrementarán en 1.05 pesos.
+Se cobrará CAPI1 pesos por metro cúbico
+entregado al intermediario o concesionario de
+distribución de agua potable.
+En el período comprendido entre el 01 de
+diciembre y el 31 de marzo, período punta, el
+sobreconsumo, entendiéndose como tal, el exceso
+de consumo por sobre el consumo promedio del
+período no punta, se facturará a CAPI2 pesos
+por metro cúbico entregado al intermediario o
+concesionario de distribución de agua potable.
+En caso que los sistemas de producción
+incorporen la fluoruración del agua potable,
+los cargos CI1 y CI2 se incrementarán en 1.05
+pesos.
 4.2. Cargo por servicio de disposición de aguas servidas.
-Se cobrar CALI pesos por metro cubico descargado a las redes de EMOS S.A. para su disposición.
-Cuando entren en operación los interceptores en ejecución, el cargo CI3 se incrementará acumulativamente, de la siguiente forma para las interconexiones efectuadas en los sistemas correspondientes al Grupo 1:
+Se cobrará CALI pesos por metro cubico descargado
+a las redes de EMOS S.A. para su disposición.
+Cuando entren en operación los interceptores en
+ejecución, el cargo CI3 se incrementará
+acumulativamente, de la siguiente forma para las
+interconexiones efectuadas en los sistemas
+correspondientes al Grupo 1:
 Interceptor del Zanjón de la Aguada 1,30 pesos
 Interceptor del Río Mapocho 1,00 pesos
 5. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsable por capacidad serán los siguientes:
@@ -294,7 +339,7 @@ b) Los Indices IN6, IN7, IN8, IN9, corresponden a los definidos en el punto 1, d
 6.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable. Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 6.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas. Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
 6.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas. Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas. En los sistemas correspondientes a los Grupos 2 y 3, en que se efectúe el tratamiento de las aguas servidas, el costo de capacidad del sistema de disposición (CCT) se incrementará en 376 pesos.
-6.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5. Para determinar dichos metros cúbicos se considerar el proyecto presentado por el interesado y aprobado por la Empresa Metropolitana de Obras Sanitarias S.A., en la forma que establece el decreto supremo No. 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario del proyecto del interesado.
+6.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5. Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Metropolitana de Obras Sanitarias S.A., en la forma que establece el decreto supremo No. 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario del proyecto del interesado.
 7. El valor resultante de la aplicación de las fórmulas tarifarias, así como, los otros Cargos mencionados en este decreto, se incrementarán en función de la tasa de tributación que grava las utilidades de las sociedades anónimas abiertas, ponderada sobre el total de las utilidades de la empresa, considerando los siguientes factores para los rangos de tasas de tributación que se indican:
 Factores
 Tasa de impuesto ponderada Grupo 1 Grupo 2 Grupo 3
