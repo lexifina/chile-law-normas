@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO CON LOS ESTADOS UNIDOS DE AMERICA Y SUS NOTAS COMPLEMENTARIAS, PARA ESTABLECER Y APOYAR UN PROYECTO DE CAPACITACION DESTINADO A PREPARAR A ESPECIALISTAS EN SALUD PARA LA PREVENCION DEL USO DE DROGAS ILICITAS Y EN LA REHABILITACION DE ADICTOS DENTRO DE CHILE
+Núm. 711.- Santiago, 27 de mayo de 1996.- Vistos: Los artículos 32, N° 17, y 50, N° 1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que con fecha 6 de noviembre de 1995 se suscribió entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América el Acuerdo de Cooperación para Establecer y Apoyar un Proyecto de Capacitación Destinado a Preparar a Especialistas en Salud para la Prevención del Uso de Drogas Ilícitas y en la Rehabilitación de Adictos dentro de Chile, y con fechas 25 de abril y 10 de mayo de 1996 se intercambiaron entre ambos Gobiernos Notas Complementarias del Acuerdo.
+Que dicho Acuerdo y las Notas Complementarias se suscribieron en el marco de la Convención de las Naciones Unidas Contra el Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, de 20 de diciembre de 1988, publicada en el Diario Oficial de 20 de agosto de 1990 .
+D e c r e t o:
