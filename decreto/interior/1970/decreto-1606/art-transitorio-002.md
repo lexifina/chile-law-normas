@@ -1,0 +1,1 @@
+Artículo 2º.- Al personal que actualmente presta servicios en las Unidades de Orden y Seguridad Especializadas, ya calificadas como tales por decreto supremo, no le será aplicable lo dispuesto en los artículos 20º, 21º y 22º, sin perjuicio de que, en caso de reincorporación, cumpla en su oportunidad con los requisitos establecidos en el artículo 29º del presente Reglamento.
