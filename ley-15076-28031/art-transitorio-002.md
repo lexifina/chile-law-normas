@@ -1,0 +1,1 @@
+Artículo 2º.- Los médicos becados que se hubieren desempeñados como tales desde la vigencia del Reglamento que consultó la creación de las becas en el Servicio Nacional de Salud y en la Universidad de Chile, podrán impetrar para los beneficio legales y previsionales el reconocimiento de estos períodos, desde la fecha de sus respectivas designaciones y nombramientos.
