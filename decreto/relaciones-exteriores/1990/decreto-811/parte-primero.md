@@ -1,0 +1,1 @@
+Primero: Créase la Comisión Especial para la Exposición Universal de Sevilla (EXPO 92), a objeto que organice y coordine la participación de Chile en dicho evento, el cual se desarrollará en la ciudad de Sevilla, España, entre los días 20 de abril y 12 de octubre 1992.
