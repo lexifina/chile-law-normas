@@ -1,1 +1,0 @@
-Artículo cuarto. La autorización otorgada en el artículo segundo quedará sujeta a todas las normas de protección ambiental indicadas precedentemente, excepto los puntos 16 y 19 del artículo tercero, los que se refieren a la exploración mediante perforaciones y eventual explotación en la Reserva Nacional Las Vicuñas.
