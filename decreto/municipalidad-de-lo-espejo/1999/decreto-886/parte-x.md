@@ -1,0 +1,2 @@
+1º Apruébase el Acuerdo individualizado en el Vistos Nº3, a través del cual el Honorable Concejo Municipal concurre con su acuerdo a aprobar el "Reglamento de Funcionamiento del Consejo Económico y Social de la comuna de Lo Espejo.
+2º Déjese establecido que el reglamento mencionado en el número precedente, entrará en vigencia el primer día hábil del mes siguiente al que fuese aprobado por el Concejo Municipal.
