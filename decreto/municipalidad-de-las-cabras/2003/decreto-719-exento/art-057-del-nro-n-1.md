@@ -1,0 +1,1 @@
+Artículo 57.- El incumplimiento de las pautas técnicas exigidas por el Departamento de Obras Fluviales de la Dirección Regional de Vialidad será causal suficiente para la caducidad del permiso o concesión, por parte de la Municipalidad.

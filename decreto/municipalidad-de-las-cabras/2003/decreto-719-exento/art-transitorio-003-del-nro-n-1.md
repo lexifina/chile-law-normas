@@ -1,0 +1,1 @@
+Artículo 3.- En el caso de los areneros artesanales que actualmente se encuentran desarrollando actividades en el Río Cachapoal, afiliados o no a un Sindicato, tendrán un plazo de 60 días corridos, a contar de la publicación de esta ordenanza, para proceder a obtener el permiso municipal, conforme a las normas de la presente ordenanza.

@@ -1,0 +1,1 @@
+Artículo 37.- Una vez aprobado el proyecto de ingeniería de explotación de áridos por el Departamento de Obras Fluviales, se dictará un Decreto Alcaldicio autorizando el permiso, indicando el período y el lugar de explotación.

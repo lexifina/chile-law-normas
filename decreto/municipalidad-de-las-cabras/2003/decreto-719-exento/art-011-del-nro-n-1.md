@@ -1,0 +1,1 @@
+Artículo 11.- Una vez evacuado el informe favorable por el Departamento de Obras Fluviales, la Dirección de Obras Municipales procederá a su revisión y posterior envío a la Alcaldía para su resolución.

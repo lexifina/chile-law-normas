@@ -1,0 +1,3 @@
+Artículo 19.- La Municipalidad de conformidad a la normativa legal vigente, podrá otorgar concesiones para operar en el río Cachapoal a personas naturales o jurídicas, exclusivamente para operar en forma mecanizada.
+El otorgamiento de las concesiones se hará previa licitación pública, estableciéndose las características y condiciones de las mismas en las bases administrativas y bases técnicas que se aprueben para tales efectos.
+Si no se presentaren interesados o cuando concurran circunstancias debidamente calificadas por el Concejo, en sesión especialmente convocada al efecto y con el voto favorable de la mayoría absoluta de los Concejales en ejercicio, se podrá llamar a propuesta privada o proceder mediante contratación directa.

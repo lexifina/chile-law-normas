@@ -1,0 +1,1 @@
+Artículo 34.- El concesionario al restituir el bien entregado en concesión deberá adjuntar certificado del Departamento de Obras Fluviales, en que se indique la correcta ejecución del proyecto y certificado de la Inspección del Trabajo, que indique el cumplimiento de las leyes laborales.
