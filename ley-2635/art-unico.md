@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al capitán retirado absolutamente, don Cárlos Villarreal del Canto, para los efectos de su retiro, el abono del tiempo comprendido entre el 1.º de enero de 1891 i el 14 de junio de 1893".
