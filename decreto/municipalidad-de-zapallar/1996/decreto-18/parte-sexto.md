@@ -1,0 +1,1 @@
+Artículo Sexto: Los establecimientos cuyas faenas o funcionamiento produzcan ruidos perceptibles al exterior de sus recintos deberán, en el plazo de un mes, contado desde la fecha de su notificación por la Municipalidad, manifestar por escrito esta condición a la Dirección de Obras Municipales, para los efectos de su inspección y de la calificación de dichos ruidos.

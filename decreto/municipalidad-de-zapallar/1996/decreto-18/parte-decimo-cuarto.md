@@ -1,0 +1,2 @@
+Artículo Decimocuarto: Los establecimientos y recintos que no cumplan satisfactoriamente con las normas y estándares se considerarán fuera de norma y no podrán localizarse ni instalarse en la comuna.
+Los establecimientos que con posterioridad a su instalación y al otorgamiento del permiso y de la patente municipal no cumplan con las normas y estándares, se les fijará un plazo prudencial para abandonar el lugar en conformidad a las disposiciones del artículo 160 de la Ley General de Urbanismo y Construcciones.
