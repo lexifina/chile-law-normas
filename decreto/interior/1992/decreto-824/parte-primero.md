@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase el Decreto Supremo No. 540, de 15 de Mayo de 1992, del Ministerio del Interior, en el sentido de que la individualización correcta del último de los Consejeros allí nombrados es Carlos Reymond Aldunate.
