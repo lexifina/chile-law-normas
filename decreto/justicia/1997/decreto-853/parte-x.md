@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Caleta de Quintay", que podrá usar también el nombre "Fundación Quintay", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 11 de abril de 1997, otorgada ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
