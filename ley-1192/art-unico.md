@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República, por el término de un año, para invertir hasta la suma de veinticinco mil libras esterlinas en subvencionar a una Compañía de Vapores que haga el servicio de navegacion entre los puertos de Chile i los del Brasil e intermedios.
