@@ -1,0 +1,2 @@
+Artículo único.- Introdúcese a la resolución exenta Nº 575, de 1993, de la Subsecretaría de Telecomunicaciones, que establece la norma para la instalación, operación y explotación de redes del servicio público de repetidoras comunitarias Multi-RTA que opera en la banda de frecuencias de 410,3500 MHz a 422,3375 MHz, la siguiente modificación:
+Elimínase en el punto 5.1, Especificaciones de la red, el punto 5.1.7.
