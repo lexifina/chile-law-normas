@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Federación de Cooperativas Federación Comunal de Cooperativas de Vivienda y Servicios Habitacionales La Florida Ltda., Fecocovif Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Gastón Iván Santibáñez Soto, Notario Titular de la Trigésima Notaría de Santiago, bajo el No. 6, con fecha 2 de Abril de 1992.
