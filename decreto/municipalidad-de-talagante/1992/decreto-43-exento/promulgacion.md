@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial, comuníquese y transcríbase a las unidades municipales y archívese.- Adela Moya Lemus, Alcalde Subrogante.- Guillermo Fuentes Paris, Secretario Municipal Subrogante.
