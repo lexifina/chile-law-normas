@@ -1,0 +1,2 @@
+Tómese razón, notifíquese y publíquese. AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República. Samuel Lira Ovalle, Ministro de Minería.
+Lo que transcribo a Ud., para su conocimiento. Saluda atentamente a Ud. Alvaro Larenas Letelier, Capital de Navío, Subsecretario de Minería.
