@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada para la ciudad de Villa Alemana, señal distintiva XQB-75, individualizada en los actos administrativos señalados en la letra e) de los Vistos, cuyo titular es Radio Litoral S.A.
