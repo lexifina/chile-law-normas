@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 637 exenta.- Santiago, 20 de diciembre de 1995.- Visto: Estos antecedentes; el Oficio N° 11456-400 de septiembre 6 de 1995 del Instituto Nacional de Normalización; lo informado por el señor Subsecretario de Transportes mediante Ordinario N° DT 2368 de diciembre 7 de 1995; lo dispuesto en el D.F.L. N° 88 de Hacienda de 1953; lo previsto en el N° 3 del párrafo VI del artículo 1° de la Ley N° 16.436 y en la Resolución N° 55 de 1992 de la Contraloría General de la República.
+R e s u e l v o:
