@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el artículo único del decreto supremo Nº 1.317, de 22 de Noviembre de 1984, de Interior, en el sentido de dejar establecido que el nombre correcto de la beneficiaria es Amelia Elvira Mirella Peña Osorio.
