@@ -1,0 +1,2 @@
+1º.- Acéptase a contar del 14 de julio de 2003 la renuncia voluntaria presentada por la Sra. Vivianne Blanlot Soza, RUT Nº 6.964.638-7, al cargo de Secretaria Ejecutiva de la Comisión Nacional de Energía.
+2º.- Nómbrase a contar del 14 de julio de 2003, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, al señor Luis Aurelio Sánchez Castellón, RUT: 6.579.043-2, quien por impostergables razones de buen servicio, asumirá el cargo a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
