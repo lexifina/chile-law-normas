@@ -1,0 +1,2 @@
+1. Prorróguese hasta el 6 de Junio de 1990 inclusive, la postergación de permisos de Subdivisión, Loteo o Urbanización Predial y de Construcción en el área urbana de la ciudad de Talcahuano en los términos señalados en el Decreto Alcaldicio Nº 1.170 de fecha 7 de Noviembre de 1989, de la Ilustre Municipalidad de Talcahuano.
+2. La presente Resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la Comuna.
