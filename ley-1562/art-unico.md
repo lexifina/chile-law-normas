@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede al Cuerpo de Bomberos de Santiago el permiso especial requerido por el artículo 556 del Código Civil, para conservar, durante treinta años, los sitios i edificios que posee en esta ciudad ubicados en la Avenida norte del Mapocho, en la calle de la Compañía i de la Avenida Cumming.
