@@ -1,0 +1,1 @@
+Artículo Transitorio.- El Vicepresidente de dicha Institución podrá autorizar los mismos pagos por el sobretiempo trabajado a contar del 1.° de Enero de 1971 hasta la fecha de vigencia de la presente ley.".
