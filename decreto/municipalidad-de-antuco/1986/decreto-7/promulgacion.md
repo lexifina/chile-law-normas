@@ -1,0 +1,1 @@
+Infórmese al Señor Intendente Regional, Publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones Municipales.- Eugenio Muñoz Bustos, Alcalde.- Reinaldo Barrientos Gómez, Secretario Municipal.
