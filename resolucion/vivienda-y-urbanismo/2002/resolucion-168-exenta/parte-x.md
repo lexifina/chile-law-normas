@@ -1,0 +1,2 @@
+1.- Modifícase en el resuelvo 3 de la resolución exenta Nº124/2002 Seremi Minvu Región de Atacama, llamado a postulación Nº03/2002, publicada en el Diario Oficial con fecha 13 de mayo de 2002, en el sentido de eliminar en el cuadro de ofertas, la oferta Nº4.
+2.- La presente resolución, para todos los efectos legales se entiende formar parte integrante de la resolución Ex. Nº 124/2002, Seremi Minvu Atacama, la que permanece inalterada en todas sus demás disposiciones.
