@@ -90,7 +90,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
 "Local": recinto cubierto, parcial o totalmente cerrado.
 "Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más sitios o lotes.
-"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de predios resultantes, cuyo proyecto contempla la apertura de nuevas vías públicas, y su correspondiente urbanización.
+"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de sitios resultantes, que requiere la ejecución de obras de urbanización.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
 "Mansarda": espacio habitable bajo los planos inclinados de la techumbre de una edificación.
 "Manzana": predio o conjunto de predios rodeados de bienes nacionales de uso público.
@@ -133,6 +133,8 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Propietario primer vendedor": titular del dominio del inmueble en que se ejecutó una obra y que realiza, a cualquier título, después de su recepción definitiva, la primera enajenación de la totalidad o de cada una de las unidades vendibles.
 "Proyectista": profesional competente que tiene a su cargo la confección del proyecto de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones.
 "Proyecto": conjunto de antecedentes de una obra que incluye planos, memorias, especificaciones técnicas y, si correspondiere, presupuestos.
+"Proyecto no residencial": aquel en que el destino de infraestructura, de equipamiento y/o de actividades productivas es superior al 30% de la superficie total edificada y aquel en el cual el destino de vivienda es inferior al 70% de la superficie total edificada.
+"Proyecto residencial": aquel en que el destino habitacional es superior al 70% de la superficie total edificada.
 "Publicidad": acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
 "Puerta de escape": puerta de salida que forma parte de un sistema de evacuación.
 "Rasante": recta imaginaria que, mediante un determinado ángulo de inclinación, define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación.
@@ -146,8 +148,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
 "Restauración de un inmueble": trabajo destinado a restituir o devolver una edificación, generalmente de carácter patrimonial cultural, a su estado original, o a la conformación que tenía en una época determinada.
 "Retranqueo": escalonamiento vertical que adopta la fachada de un edificio hacia el interior del predio.
-"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes.
-Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
+"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
 "Saldo predial": sitio cuya superficie o frente, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión o frente predial mínimos establecidos en el Instrumento de Planificación Territorial respectivo.
 "Sector": DEROGADO.
 "Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.
