@@ -1,0 +1,2 @@
+Artículo único.- La Corporación de Fomento de la Producción publicará en el Diario Oficial en extracto las resoluciones de su Vicepresidente Ejecutivo, que pongan en vigencia Acuerdos del Consejo que creen o modifiquen programas de fomento de cualquier naturaleza. El señalado extracto deberá especificar la materia de que se tratan y el número y fecha de la resolución respectiva.
+El texto completo de la resolución estará a disposición de los usuarios en la oficina central de dicha Corporación y en las Direcciones Regionales.
