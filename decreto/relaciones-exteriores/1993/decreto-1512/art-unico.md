@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio Básico de Cooperación Económica, Industrial y Tecnológica suscrito entre los Gobiernos de las Repúblicas de Chile y de Finlandia el 22 de noviembre de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
