@@ -1,0 +1,1 @@
+Sustitúyese la letra b. del numeral 2º de la resolución exenta Nº 85 de 1994, citada en Visto, por la siguiente: ''b. Deberá estar timbrado por el responsable del servicio; la muestra del timbre a utilizar deberá ser previamente informada a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la XII Región.''.
