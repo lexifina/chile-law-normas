@@ -1,0 +1,1 @@
+Artículo segundo: Dicha medición se hará en forma lineal o por la línea oficial de edificación, incluyendo cuando correspondiere, el ancho de la o las calles que deba atravesarse para hacer tal medición.
