@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden S.E. el Presidente de la República, Mario Norman Merchak Apse, Intendente Región del Maule.- María Cecilia Aguilera Santelices, Abogado Intendencia Regional.
