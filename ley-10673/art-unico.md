@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, los cuatro años, dos meses y veintisiete días que sirvió don Jorge Souper Maturana como ex Oficial de Reclutamiento del Ejército.
