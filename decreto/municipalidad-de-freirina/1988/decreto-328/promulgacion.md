@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese la presente modificación a todos los Departamentos Municipales y archívese.- Manuel Abraham Noman Elías, Alcalde de la comuna de Freirina.- Sergio Cubillos Cuello, Secretario Municipal.
