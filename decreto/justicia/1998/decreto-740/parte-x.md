@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación San Francisco de Caldera'', con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 1996, 2 de abril y 13 de octubre de 1997 y 13 de febrero de 1998, otorgadas ante los Notarios Públicos de Copiapó, don Eduardo Cabrera Cortés, las tres primeras y don James Richards Garay, suplente del anterior, la última.
