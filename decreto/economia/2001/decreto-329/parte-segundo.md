@@ -1,0 +1,1 @@
+Artículo segundo: Practíquese por el Conservador de Bienes Raíces de La Serena, con la sola presentación de este decreto, la inscripción y anotaciones que correspoda a nombre de la Empresa de Servicios Sanitarios de Coquimbo S.A. sobre los bienes inmuebles individualizados en el artículo precedente.
