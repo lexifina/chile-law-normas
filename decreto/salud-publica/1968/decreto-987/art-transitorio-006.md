@@ -1,0 +1,1 @@
+Artículo 6°. Lo dispuesto en el inciso 2° del artículo 83° de este reglamento, no regirá para el año 1969, en lo que respecta a la determinación de los préstamos que deberán regir para el año siguiente.
