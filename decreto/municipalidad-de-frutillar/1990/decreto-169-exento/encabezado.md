@@ -1,0 +1,4 @@
+ESTABLECE ORDENANZA SOBRE CONSERVACION DEL MEDIO AMBIENTE
+Núm. 169 exento.- Frutillar, 10 de Julio de 1990.- Vistos y teniendo presente: La resolución exenta No. 822 de 11.10.89 del COREDE X Región, que nombra Alcalde de la Comuna de Frutillar; artículo 19 No. 8 de la Constitución Política de la República de Chile, que establece el derecho de todas las personas a vivir en un medio ambiente libre de contaminación; artículo 4° letra c) de la Ley No. 18.695 Orgánica Constitucional de Municipalidades que dice relación al desarrollo de funciones Municipales que propendan a la protección del medio ambiente. Acuerdo No. 23 del Consejo de Desarrollo Comunal Frutillar del 09.07.90, que aprueba Ordenanza sobre Conservación del Medio Ambiente.
+Decreto:
+Establézcase la siguiente Ordenanza sobre Conservación del Medio Ambiente de la Comuna de Frutillar:
