@@ -1,0 +1,2 @@
+Artículo 31º. Los centros de experimentación deberán mantener, en un registro escrito, los procedimientos y actividades rutinarias que se realizan, los que deben encontrarse estandarizados, autorizados y archivados históricamente. El centro deberá mantener una copia escrita de dichos procedimientos.
+Los procedimientos estandarizados de trabajo deben ser revisados y actualizados regularmente, y cualquier modificación de los mismos deberá ser autorizada y fechada por el responsable del centro.

@@ -1,0 +1,2 @@
+Artículo 67º. Los laboratorios de diagnóstico deberán disponer de procedimientos estandarizados de trabajo en forma de manuales, fichas o protocolos referidos a las actividades que se realicen en los mismos, conforme a la resolución que el Servicio dictará para tales efectos.
+Los procedimientos estandarizados de trabajo deberán ser revisados y actualizados regularmente, y cualquier modificación de los mismos deberá ser autorizada y fechada por el responsable del laboratorio o del área.

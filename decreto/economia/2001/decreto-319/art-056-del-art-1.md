@@ -1,0 +1,1 @@
+Artículo 56º. El Servicio fiscalizará el uso, en especies hidrobiológicas, de productos farmacéuticos, de conformidad con las disposiciones de los programas sanitarios generales y específicos correspondientes.

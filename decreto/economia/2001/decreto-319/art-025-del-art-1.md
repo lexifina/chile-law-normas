@@ -1,0 +1,1 @@
+Artículo 25º. Las especies hidrobiológicas utilizadas por los centros de experimentación sólo podrán provenir de centros de cultivo autorizados o registrados o haber sido importados de conformidad con la normativa vigente. Excepcionalmente y previa autorización de la Subsecretaría, podrán utilizarse ejemplares silvestres.
