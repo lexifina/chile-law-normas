@@ -1,0 +1,6 @@
+# Decreto 43 de 2004, Ministerio de Relaciones Exteriores: PROMULGA EL TRIGESIMO OCTAVO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35, SUSCRITO CON LOS ESTADOS PARTES DEL MERCOSUR Y EL GOBIERNO DE LA REPUBLICA DE CHILE, POR EL CUAL SE MODIFICAN LOS TERMINOS EN QUE ESTA EXPRESADO EL CUPO DE LA PREFERENCIA OTORGADA POR BRASIL A CHILE EN EL ANEXO II DEL TRIGESIMO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35 PARA EL ITEM NALADISA 2008.70.10
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=226943&idVersion=2004-06-30>
+- Date: 2004-06-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de junio de 2004 (2004-06-30); publicada en el Diario Oficial el 30 de junio de 2004, promulgada el 24 de febrero de 2004)
+- Text layer: html
+- Units: 1
