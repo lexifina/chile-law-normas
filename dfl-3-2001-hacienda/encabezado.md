@@ -1,0 +1,4 @@
+APRUEBA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DEL DECRETO CON FUERZA DE LEY Nº 15, DE 1981, QUE ESTABLECE EL ESTATUTO DEL FONDO DE FOMENTO Y DESARROLLO CREADO POR EL ARTICULO 38 DEL DECRETO LEY Nº 3.529, DE 1980 (1)
+D.F.L. Nº 3.- Santiago, 18 de abril de 2001.- Vistos: lo dispuesto en el artículo 5º transitorio de la ley Nº 19.669 y las facultades que me confiere el artículo 32, Nº 3, de la Constitución Política de la República de Chile, dicto el siguiente,
+Decreto con fuerza de ley:
+Apruébase el siguiente texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 15, de 1981, del Ministerio de Hacienda, que establece el Estatuto del Fondo de Fomento y Desarrollo de las regiones extremas de Tarapacá, Aysén del Presidente Carlos Ibáñez del Campo y Magallanes y Antártica Chilena y provincias de Chiloé y de Palena, creado por el artículo 38º del decreto 3.529, de 1980: (Nota 1) (Nota 2) (Nota 3).
