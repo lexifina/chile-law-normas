@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones Concepción - Hualpén", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de septiembre de 1987 y 13 de febrero de 1990, otorgadas ante los Notarios Públicos de Concepción, doña María Eugenia Rivera González y don Manuel Córdova Navarrete, suplente de don Mario Patricio Aburto Contardo, respectivamente.
