@@ -1,0 +1,1 @@
+Artículo transitorio.- En aquellas localidades donde no exista una sección de tratamiento en el medio libre de Gendarmería de Chile, asumirá las funciones que señalan las letras a), b) y c) del artículo 5° de este reglamento, el Patronato de Reos respectivo.
