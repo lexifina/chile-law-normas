@@ -1,0 +1,8 @@
+ESTABLECE CUOTA GLOBAL ANUAL DE CAPTURA DE LA ESPECIE LANGOSTINO AMARILLO
+Núm. 357 exento.- Santiago, 30 de Diciembre de 1996.- Visto: Lo informado por la Subsecretaría de Pesca en Memorándum Técnico (R. PESQ.) N° 46, de 31 de octubre de 1996, del Departamento de Pesquerías; el Oficio N° 1435, de la Subsecretaría de Pesca al Consejo Zonal de Pesca de la III y IV Regiones y su respuesta mediante Oficio N° 148, ambos de 1996; la carta del Consejo Nacional de Pesca N° 30, de fecha 28 de diciembre de 1996; los D.S. N° 377, de 1995 y N° 446, de 1996, ambos del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. N° 5, de 1983; la Ley N° 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el Artículo 32 N° 8, de la Constitución Política del Estado; los D.S.
+N° 654 y N° 2012, ambos de 1994, del Ministerio del Interior; la Resolución N° 520, de 1996, de la Contraloría General de la República y sus modificaciones.
+Considerando:
+Que el artículo 1° del D.S. N° 377, de 1995, del Ministerio de Economía, Fomento y Reconstrucción declaró a la unidad de pesquería de la especie Langostino amarillo (Cervimunida johni), en estado y régimen de plena explotación en todo el litoral de la III y IV Regiones.
+Que el artículo 26 del D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, establece la facultad y el procedimiento para fijar cuotas globales anuales de captura para las especies que se encuentren sujetas al régimen de plena explotación.
+Que se ha consultado previamente esta medida de conservación al Consejo Zonal de Pesca de la III y IV Regiones y se ha obtenido la aprobación del Consejo Nacional de Pesca.
+D e c r e t o:
