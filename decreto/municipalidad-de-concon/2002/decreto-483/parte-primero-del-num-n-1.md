@@ -1,0 +1,1 @@
+ARTICULO PRIMERO: Elimínense los términos "Instalación", "Operación" y "Explotación" utilizados en el Título que encabeza la ordenanza y en los artículos primero, segundo, tercero, cuarto, quinto, sexto y noveno reemplazándose por los términos y en el sentido que se expresa en el numeral dos de la presente resolución.

@@ -1,0 +1,1 @@
+ARTICULO TERCERO: Modifíquese y reemplácese la expresión "La Municipalidad quedará facultada, a través de sus direcciones o departamentos técnicos..." utilizada en el inciso primero del Artículo Segundo, por la expresión "La Dirección de Obras de la Municipalidad, otorgará los permisos correspondientes..."
