@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo Relativo a la Aplicación del Convenio sobre Seguridad Social, suscrito entre la República de Chile y la República Portuguesa, el 25 de marzo de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
