@@ -1,0 +1,4 @@
+Artículo Primero: Durante la vigencia del Estado de Emergencia dispuesto por el Decreto Supremo 300, de 24 de Febrero de 1988, del Ministerio del Interior, las libertades garantizadas en el número 12 del articulo 19 de la Constitución Política de la República, se ejercerán, tratándose de los medios de difusión señalados en el art. 16 de la Ley Nº 16.643, con sujeción a las restricciones siguientes:
+Deberán abstenerse de difundir en cualquier forma y en cualquier medio informaciones u opiniones relacionadas con:
+a) Las actividades de las personas, organizaciones, movimientos o grupos a que se refiere el articulo 8º de la Constitución Política de la República.
+b) Las conductas delictuales descritas y sancionadas por la letra i) del artículo 6º de la Ley Nº 12.927, sobre Seguridad del Estado.
