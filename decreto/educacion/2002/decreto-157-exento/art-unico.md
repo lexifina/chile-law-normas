@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Templo Parroquial San José de Pelarco, comuna de Pelarco, provincia de Talca, VII Región del Maule, incluyendo el sector ubicado en la calle Domingo Leal s/n, entre las calles Camino de Cintura y San Pedro, delimitado por el polígono A, B, C, D, E, F, A, según se indica en plano adjunto, que forma parte del presente decreto.
