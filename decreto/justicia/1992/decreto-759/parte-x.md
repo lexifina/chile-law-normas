@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Ex-Becarios en Japón", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de octubre de 1991 y 30 de abril de 1992, otorgadas ante los Notarios Público de Santiago, doña María Soledad Torres Fernández, suplente de don Víctor Manuel Correa Valenzuela y ante este último, respectivamente.
