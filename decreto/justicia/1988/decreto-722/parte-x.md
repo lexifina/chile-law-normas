@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo de Pesca y Caza Cerro Sombrero", con domicilio en la provincia de Tierra del Fuego, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio el instrumento protocolizado bajo el No. 32, con fecha 08 de julio de 1986, ante el Notario Público de Tierra del Fuego (Porvenir), don Juan Azolas Díaz.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar estricto cumplimiento a las normas que regulan el ejercicio de la pesca y caza deportiva y la protección de la flora y fauna silvestre y del medio ambiente en general, como asimismo a las disposiciones de la Ley No. 17.798, sobre Control de Armas.-
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
