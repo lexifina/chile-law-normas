@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Centro Italiano de Concepción", con domicilio en Concepción.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas doce de Junio y cuatro de Noviembre de mil novecientos sesenta y tres y doce de Junio de 1964, otorgadas ante el notario de de Concepción, don José Mateo Silva G.
