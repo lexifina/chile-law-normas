@@ -1,0 +1,1 @@
+Artículo 4°: Son cuerpos legales supletorios en esta materia, la Ley de Pavimentación Comunal N° 8.946 y su "Reglamento"; el Decreto Supremo N° 63/86 del Ministerio de Transportes y Telecomunicaciones sobre "Señalizaciones y Medidas de Seguridad cuando se efectúan trabajos en la vía pública".

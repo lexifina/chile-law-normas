@@ -1,0 +1,3 @@
+DEJA SIN EFECTO ORDENANZA QUE INDICA Y APRUEBA ORDENANZA LOCAL PARA OCUPACION TRANSITORIA DE ESPACIO PUBLICO POR TRABAJOS, RUPTURAS Y/O REPOSICION DE PAVIMENTOS
+Núm. 99. Las Condes, 28 de Enero de 1987.- Vistos y teniendo presente: El Decreto Alcaldicio Seco. la. N° 1.807, de 31 de Diciembre de 1981, que aprueba la Ordenanza Local para ocupación transitoria da espacio público por trabajos, rupturas y/o resoluciones; el Decreto Alcaldicio Secc. 1a. N° 206, de 12 de Febrero de 1982., que lo modifica; la necesidad de una reglamentación más acorde a la realidad que en esta materia presenta esta Comuna; y en uso de las facultades que me confiere el artículo 12 del Decreto Ley 1.289, Ley Orgánica de Municipios y Administración Comunal,
+Decreto:
