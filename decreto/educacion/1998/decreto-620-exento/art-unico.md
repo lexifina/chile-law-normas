@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Mercado Central Municipal de Talca, de la comuna y provincia de Talca, VII Región del Maule, según polígono A, B, C, D, A, del plano que se adjunta y que forma parte del presente decreto.
