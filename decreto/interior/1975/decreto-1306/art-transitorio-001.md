@@ -1,0 +1,6 @@
+TITULO XI
+Disposiciones transitorias
+Artículo 1º.- Los extranjeros que hubieren ingresado al país antes del 1º de Enero de 1970 y que se encontraren en situación irregular y hayan permanecido ininterrumpidamente en el territorio nacional desde esa fecha, deberán solicitar permanencia definitiva.
+Los extranjeros que hubieren ingresado después del 1º de Enero de 1970, que se encuentren en situación irregular en el país y que hayan permanecido ininterrumpidamente en él, a lo menos durante un año a la fecha de vigencia del D.L. Nº 1.094, tendrán derecho a solicitar visación.
+Los extranjeros que se encuentren en las situaciones previstas en este artículo deberán presentar sus solicitudes dentro del plazo de 6 meses, contados desde la publicación del D.L. Nº 1.094, de 1975. Si no lo hicieren se les aplicará el procedimiento indicado en el Título VIII de este Reglamento.
+El Ministerio del Interior determinará, en casos calificados, la suficiencia de los documentos que presenten los extranjeros que se acojan a las disposiciones de este artículo y aprobará o rechazará las solicitudes, apreciando los antecedentes en conciencia. En caso de rechazarlas, podrá ordenar el abandono o expulsión del territorio nacional del peticionario dentro del plazo prudencial que el afectado determine.
