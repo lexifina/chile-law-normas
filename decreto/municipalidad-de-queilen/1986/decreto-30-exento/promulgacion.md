@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional Xa. Región, Gobernación Provincial de Chiloé, publíquese en el Diario Oficial y archívese.- Rafael Sanhueza Castro, Alcalde Subrogante.- Gabriela Millar Soto, Secretaria Municipal Subgte.
