@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa de Vivienda y Servicios Habitacionales Villa Lo Espinoza Sur Ltda., de Santiago, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesar n en sus funciones, a contar de la fecha señalada en el número uno y deber n entregar mediante inventario ante ministro de fe, toda la documentación, bienes, útiles y enseres que se encuentren bajo su responsabilidad a la comisión liquidadora nominada en la escritura pública aludida en el considerando segundo.
