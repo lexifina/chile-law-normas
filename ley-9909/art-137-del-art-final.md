@@ -1,0 +1,1 @@
+Artículo 137. Cualquiera de los interesados podrá reclamar de los procedimientos de los Repartidores o Delegados. El Directorio resolverá, previa audiencia de los interesados a quienes afecte directamente la resolución, y será aplicable lo dispuesto en los artículos 138 al 141.

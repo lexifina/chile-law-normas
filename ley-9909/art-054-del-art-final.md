@@ -1,0 +1,1 @@
+Artículo 54. Corresponde a los dueños de pertenencias mineras, carboníferas, salitreras o petrolíferas, dentro de ellas, el aprovechamiento de las aguas halladas en sus labores, mientras conserven el dominio de sus pertenencias y en la medida necesaria para la respectiva explotación.

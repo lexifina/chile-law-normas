@@ -1,0 +1,1 @@
+Artículo 268. La concesión confiere título provisional para practicar en el terreno mismo los estudios de las obras de aprovechamiento según los croquis presentados y para obtener la concesión definitiva una vez cumplidos los demás requisitos legales.
