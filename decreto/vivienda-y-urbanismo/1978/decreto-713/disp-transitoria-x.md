@@ -1,0 +1,3 @@
+Artículo transitorio: Los anteproyectos de nuevas edificaciones, ya aprobados oficialmente por las Direcciones de Obras Municipales a la fecha de publicación del presente decreto, tendrán un plazo de seis meses para su aprobación definitiva con las mismas características. Transcurrido dicho plazo, deberán cumplir totalmente con las normas dispuestas por el presente decreto.
+6°- Déjase sin efecto el D. S. N° 682, de Vivienda y Urbanismo, de 25 de Octubre de 1978, no tramitado.
+Por razones de urgencia, la Contraloría General de la República tramitará el presente decreto en el plazo de cinco días.
