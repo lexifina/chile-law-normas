@@ -1,0 +1,10 @@
+APRUEBA MEDIDAS DE CONSERVACION ADOPTADAS POR LA COMISION PARA LA CONSERVACION DE LOS RECURSOS VIVOS MARINOS ANTARTICOS
+Núm. 1.826.- Santiago, 20 de diciembre de 1995.- Vistos: Lo dispuesto en los artículos 32, números 8° y 17°, y 50 N° 1) inciso segundo de la Constitución Política de la República y el Decreto con Fuerza de Ley N° 161, de 1978, del Ministerio de Relaciones Exteriores.
+Considerando:
+1°. Que la Convención sobre la Conservación de los Recursos Vivos Marinos Antárticos de fecha 20 de mayo de 1980, ratificada por Chile el 22 de julio de 1981 y promulgada por Decreto Supremo N° 662, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial del 13 de octubre de 1981, tiene por objeto la conservación de los recursos vivos marinos antárticos.
+2°. Que dicho Tratado, en su artículo VII establece una Comisión para la Conservación de los Recursos Vivos Marinos Antárticos cuya función es llevar a efecto el objetivo antes indicado.
+3°. Que el artículo IX, N° 1., letra f), de la referida Convención dispone que para el cumplimiento de ese objetivo, la Comisión deberá formular, adoptar y revisar medidas de conservación sobre la base de los datos científicos más exactos disponibles.
+4°. Que la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos en su Décimo Cuarta Reunión ha aprobado las Medidas de Conservación N°s. 29/XIV; 45/XIV; 78/XIV; 88/XIV; 89/XIV; 90/XIV; 91/XIV; 92/XIV; 93/XIV; 94/XIV; 95/XIV; 96/XIV; 97/XIV y 98/XIV las cuales son obligatorias para los miembros de la Comisión, de conformidad con el artículo IX, N° 6., letra b), de la Convención.
+5°. Que, de conformidad con el artículo VII N° 2. de la indicada Convención, Chile es miembro de la antedicha Comisión.
+6°. Que el artículo XXI N° 1., de este Tratado establece que cada una de las Partes Contratantes adoptará las medidas adecuadas, dentro de su competencia, para asegurar el cumplimiento de la Convención y de las medidas de conservación adoptadas por la Comisión y que sean obligatorias para las Partes.
+Decreto:
