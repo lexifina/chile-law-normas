@@ -1,2 +1,0 @@
-Artículo 3°.- Mientras se mantenga la vigencia del decreto ley No. 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 12°, 13°, 14°, 15°, 16°, 17°, 18°, 19° y 20° del presente Reglamento.
-Durante dicho lapso, las atribuciones y obligaciones que el artículo 20° u otras disposiciones del presente Reglamento otorgan a la Directiva del Servicio serán ejercidas por el Vicepresidente Ejecutivo de la Caja Nacional de Empleados Públicos y Periodistas, quien podrá delegar esas funciones en conformidad a la ley.
