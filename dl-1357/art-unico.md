@@ -1,0 +1,2 @@
+Artículo único.- Facúltase al Ministro de Transportes para asignar a doña Olga Canessa un chassis marca Mercedes Benz, modelo 1114, que será destinado a la locomoción colectiva particular, sin necesidad que la interesada cumpla los requisitos establecidos en el decreto supremo Nº 159, ya indicado.
+El beneficio quedará sujeto a lo dispuesto en los artículos 9º, 12º y 13º del citado decreto supremo Nº 159.
