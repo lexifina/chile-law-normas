@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad de Epileptología de Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de abril de 1999 y 9 de enero de 2001, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Pinto Peralta, y don Eduardo Javier Diez Morello, respectivamente.
