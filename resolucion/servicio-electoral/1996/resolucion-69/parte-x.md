@@ -1,0 +1,1 @@
+Establécese que el número de Consejeros Regionales a elegir en la Región Metropolitana de Santiago será de veintiséis Consejeros Regionales, correspondiéndoles dos a la Provincia de Chacabuco; dieciséis a la Provincia de Santiago; dos a la Provincia de Cordillera; dos a la Provincia de Maipo; dos a la Provincia de Melipilla, y dos a la Provincia de Talagante.
