@@ -1,0 +1,3 @@
+1º Amplíase la autorización a Ingcer Ltda., para realizar las funciones de ensayo y otorgar los certificados que procedan, de acuerdo a los sistemas de certificación definidos en el punto 58.3 (sistema C) y 58.4 (sistema D), del artículo 58 del D.S. Nº 399 de 1985, y sus modificaciones, del Ministerio de Economía, Fomento y Reconstrucción para el producto indicado en el considerando Nº1 de la presente resolución exenta.
+2º Esta autorización es válida para ejercer las funciones de certificación precitada con la infraestructura y los recursos declarados por el solicitante y evaluados por esta Superintendencia.
+3º La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
