@@ -1,3 +1,4 @@
+LEY N° 8.403
 APRUEBA LOS CONVENIOS ACORDADOS EN LA CONFERENCIA MONETARIA Y FINANCIERA DE LAS NACIONES UNIDAS, CELEBRADA EN BRETTON WOODS, ESTADOS UNIDOS, EN JULIO DE 1944, QUE CREAN EL "FONDO MONETARIO INTERNACIONAL" Y EL "BANCO INTERNACIONAL DE RECONSTRUCCION Y FOMENTO"
-Por cuanto el H Congreso Nacional ha tenido a bien prestar su aprobación al siguente
+Por cuanto el H. Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
 Proyecto de ley:
