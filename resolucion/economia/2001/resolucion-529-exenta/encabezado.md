@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION, Y MODIFICA RESOLUCION QUE SEÑALA
+Núm. 529 exenta.- Santiago, 28 de diciembre de 2001.- Visto: Estos antecedentes; los oficios Nº 17.348-300 y 17.349-300, de fecha 22.09.01; 17.437-300, de fecha 24.09.01 y 17.628-300, de fecha 11.12.01, todos del Instituto Nacional de Normalización; lo informado por el Departamento de Comercio Exterior en su memorándum Nº 452, de fecha 21.11.01; el D.F.L. Nº 88, de 1953, del Ministerio de Hacienda, y lo previsto en el Nº 3 del párrafo VI del artículo 1º de la ley Nº 16.436, y en la resolución Nº 55, de 1992, de la Contraloría General de la República,
+R e s u e l v o:
