@@ -1,0 +1,4 @@
+TRANSFIERE ACCIONES Y DERECHOS EN INMUEBLE FISCAL A CONSEJO NACIONAL DE MENORES
+Núm. 932.- Santiago, 17 de Marzo de 1975.- Visto: Que el Fisco es dueño de acciones y derechos sobre un inmueble situado en calle Rengo Nº 761, de la comuna de Ñuñoa de la ciudad de Santiago, adquiridos en calidad de heredero en conformidad al artículo 995 del Código Civil; que actualmente ocupa esta propiedad el Consejo Nacional de Menores que ha destinado la propiedad a un Hogar de Menores en Situación Irregular. Que es de evidente interés para la sociedad otorgar la ayuda necesaria a esta clase de instituciones para el logro de sus importantes labores, y teniendo presente lo dispuesto en los D.L. Nº 1, de 1973, y D.L. 574, de 1974,
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente:
+Decreto ley:
