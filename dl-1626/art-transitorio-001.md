@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras no se hayan dictado las normas legales a que se refiere el artículo 3°, las funciones y atribuciones relacionadas con el sector pesquero continuarán siendo ejercidas por las autoridades y servicios públicos competentes, de acuerdo con la legislación en vigencia.
