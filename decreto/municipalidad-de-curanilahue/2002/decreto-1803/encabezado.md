@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA LOCAL SOBRE FUNCIONAMIENTO DE LOCALES DE EXPENDIO DE LICORES
+Mediante decreto alcaldicio Nº 1.803 de fecha 29 abril de 2002, se modifica la ordenanza local sobre el otorgamiento, traslado, transferencia y fija horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas, aprobado por decreto Nº 442 de fecha 31 enero de 2000, como se señala a continuacion:
