@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse las enmiendas al Anexo del Convenio para Facilitar el Tráfico Marítimo Internaciónal, de 1965, en su texto modificado en 1969, acordadas por los Gobiernos Contratantes de la Organización Consultiva Marítima Intergubernamental en 1977.
