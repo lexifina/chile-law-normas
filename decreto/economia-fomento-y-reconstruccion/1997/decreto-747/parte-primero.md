@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto GasAndes S.A., Rut 96.721.360-8, concesión definitiva para transporte de gas natural entre los puntos definidos en el artículo segundo, en la comuna de San Bernardo, Región Metropolitana.
