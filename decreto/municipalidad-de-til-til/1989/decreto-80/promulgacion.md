@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial y transcríbase a todas las reparticiones municipales.- Pedro Bozzo Verri, Alcalde.- Patricio Miranda Zúñiga, Secretario. Lo que transcribo a Ud. para su conocimiento y fines consiguientes.- Patricio Miranda Zúñiga, Secretario Municipal.
