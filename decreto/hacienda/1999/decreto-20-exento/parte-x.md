@@ -1,0 +1,1 @@
+Confiérese el Patrocinio del Gobierno a la feria ''Expovalle Limarí'', organizada por la Asociación de Productores Caprinos A.G. Cuarta Región, Rut Nº 73.383.300-9, que se llevará a efecto en la ciudad de Ovalle, entre los días 2 y 7 de febrero de 1999, ambas fechas inclusive.
