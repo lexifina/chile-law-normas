@@ -1,0 +1,2 @@
+1. Prohíbese la circulación de vehículos de más de dos ejes y/o peso bruto total igual o superior a tres mil quinientos (3.500) kilos, en la Ruta O-60, en el tramo comprendido entre el km. 5.000 y el km. 10.000, denominado Cuesta Quilacoya.
+2. Exceptúanse de lo dispuesto en el numeral anterior los vehículos de emergencia y aquellos que por causa justificada autorice la Dirección Regional de Vialidad.
