@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de doña Elisa Vargas Rojas, seis años, tres días, que sirvió como matrona practicante en la Municipalidad de Nogales.
