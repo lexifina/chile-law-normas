@@ -1,0 +1,2 @@
+Artículo 23°.- Se entiende por servicios adicionales los que se prestan a la carga con anterioridad a su embarque o con posterioridad a su desembarque, y que no están considerados dentro de las operaciones normales de embarque, desembarque o almacenamiento.
+Esta operaciones pueden producirse a solicitud expresa del usuario o cuando las condiciones operacionales así lo exijan, debiendo pagar los usuarios las tarifas que se señalan.

@@ -1,0 +1,1 @@
+Artículo 28°.- Las facturas no contendrán centésimos de peso: para estos efectos, las fracciones iguales o superiores a $ 0,50 se elevarán al entero inmediatamente superior, y aquellas fracciones iguales o inferiores a $ 0,49 se desestimarán.

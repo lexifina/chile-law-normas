@@ -1,0 +1,3 @@
+Artículo 3°.- Las mercancías o cosas que se embarquen o desembarquen en forma indirecta y sean objeto de traslado entre sitios, devengarán además la tarifa de traslado correspondiente.
+Se entenderá que el embarque o desembarque es directo, cuando el porteo se efectúa en una secuencia continuada, es decir, en el desembarque, desde el gancho de la grúa hasta el vehículo de transporte terrestre, y en el embarque, desde el vehículo de transporte terrestre hasta el gancho de la grúa.
+En los casos de embarques o desembarques directos, la desestiba/estiba en los medios de transporte terrestre deberán ser ejecutada con recursos del usuario.

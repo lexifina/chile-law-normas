@@ -1,0 +1,1 @@
+Artículo 17°.- Las mercancías o cosas calificadas como peligrosas por los Organismos Internacionales competentes se considerarán como de retiro o embarque inmediato y sólo podrán depositarse excepcionalmente en los recintos portuarios, devengando las tarifas establecidas para este tipo de carga.
