@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación YendeGaia", con domicilio en la provincia de Punta Arenas, Duodécima Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de octubre de 2000 y 17 de julio de 2001, otorgadas por los Notarios Públicos de Punta Arenas, don Luis Enrique Tavolari Oliveros, la primera, y de Valparaíso, don Eduardo Bravo Ubilla, la segunda.
