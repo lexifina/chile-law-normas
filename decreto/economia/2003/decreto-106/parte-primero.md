@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del día 25 de marzo del año en curso, la renuncia voluntaria presentada por don Ricardo Pulgar Paredes, RUT. 6.576.407-5, a sus funciones de integrante del Consejo de la Empresa de Abastecimiento de Zonas Aisladas, en representación del Presidente de la República.
