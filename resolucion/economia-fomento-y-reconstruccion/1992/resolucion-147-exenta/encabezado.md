@@ -1,0 +1,2 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION Núm. 147 exenta.- Santiago, 2 de Diciembre de 1992.- Visto: Los antecedentes que se acompaña, el oficio N° 9994-400, de 24 de noviembre de 1992, del señor Director Ejecutivo del Instituto Nacional de Normalización; lo dispuesto en el número 3 del párrafo VI del artículo 4° del decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda.
+Resuelvo
