@@ -1,0 +1,2 @@
+Autorízase al Obispado de Arica para realizar una Colecta Pública en dicha ciudad, el 29 de octubre de 1997, pro labor Pastoral Penitenciaría "San Francisco de Asís".
+Las erogaciones se recibirán en alcancías numeradas y controladas por la Gobernación Provincial de Arica. El Obispado de Arica informará a esta Intendencia el monto recaudado y su inversión, en el plazo de 60 días, a contar de la fecha de realización de la Colecta.
