@@ -1,6 +1,6 @@
 # Ley 15.709: MODIFICA EL ARTICULO 5° DE LA LEY 9.976, DE 20 DE SEPTIEMBRE DE 1951, SOBRE LAS PRESCRIPCIONES A QUE DEBERA SOMETERSE LA FUNDACION DE VIVIENDAS DE EMERGENCIA PARA LA ADQUISICION DE MATERIALES Y DE PROPIEDADES Y LA CELEBRACION DE CONTRATOS DE CONSTRUCCION DE OBRAS, MODIFICA LOS INCISOS 3° Y 4° DEL ARTICULO 2° Y AGREGA ARTICULOS 5° AL 12°, AMBOS INCLUIDOS, A LA LEY 14.843, DE 12 DE FEBRERO DE 1962, EN RELACION CON LA FUNDACION DE VIVIENDAS Y ASISTENCIA SOCIAL, REEMPLAZA EL INCISO 1° DEL ARTICULO 68° DE LA LEY 15.020, DE 27 DE NOVIEMBRE DE 1962, SOBRE REFORMA AGRARIA, AGREGA LETRA G) AL ARTICULO 5° DEL DECRETO CON FUERZA DE LEY 1.119, ORGANICO DEL INSTITUTO DE LA VIVIENDA RURAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28270&idVersion=1964-10-06>
-- Date: 1964-10-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de octubre de 1964 (1964-10-06); publicada en el Diario Oficial el 6 de octubre de 1964, promulgada el 24 de septiembre de 1964)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28270&idVersion=1966-02-22>
+- Date: 1966-02-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de febrero de 1966 (1966-02-22))
 - Text layer: html
 - Units: 14
