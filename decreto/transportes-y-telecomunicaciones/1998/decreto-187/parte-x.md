@@ -1,0 +1,3 @@
+1.- Modifícase la concesión de Servicio Público Telefónico, otorgada a la empresa Complejo Manufacturero de Equipos Telefónicos S.A.C.I., Rut. Nº85.783.800-9, con domicilio en Avenida Los Leones Nº1412, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido de eliminar el Centro Local Talcahuano en la VIII Región, autorizado por decreto supremo Nº10 de 1996.
+2.- Apruébase la solicitud, presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
