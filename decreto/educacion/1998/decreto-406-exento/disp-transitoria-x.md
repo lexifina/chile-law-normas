@@ -1,0 +1,1 @@
+Artículo transitorio: A contar de la publicación del presente decreto, los propietarios de colecciones que actualmente se encuentren en el Archivo del Escritor, en virtud de un contrato de depósito, tendrán un plazo de 60 días para pronunciarse respecto de esta declaratoria, circunstancia que les será informada por el Conservador del Archivo del Escritor.
