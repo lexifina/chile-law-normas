@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 1.455, DE 1971, REGLAMENTARIO DE LA LEY Nº 17.383, QUE CREO EL COLEGIO DE LABORATORISTAS DENTALES DE CHILE
+Santiago, 20 de Mayo de 1974.- Hoy se decretó lo que sigue:
+Núm. 598.- Vistos: estos antecedentes; lo dispuesto en el decreto ley Nº 1, de 11 de Septiembre de 1973, publicado en el Diario Oficial del 18 de Septiembre de 1973; el número 2º del artículo 72 de la Constitución Política del Estado; la ley Nº 17.383, de 30 de Octubre de 1970, publicada en el Diario Oficial del 6 de Noviembre de 1970; el decreto supremo Nº 1.455, del Ministerio de Justicia, de 21 de Octubre de 1971, publicado en el Diario Oficial del 11 de Julio de 1972, y teniendo presente la necesidad urgente de introducir modificaciones al Reglamento del Colegio de Laboratoristas Dentales de Chile para facilitar el cumplimiento de los fines que le son propios.
+Decreto:
