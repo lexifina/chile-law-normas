@@ -1,6 +1,0 @@
-Por Resolución No. 88 de 22 de Enero de 1991 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don EDUARDO ALFREDO FRENE HAUSDORF, R.U.T. No. 6.035.989-K, domiciliado en calle Eduardo Lobos No. 62, Población Manuel Montt, Puerto Montt, Dirección Postal Ada. Los Héroes No. 216, Calbuco, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el sector San José, ubicado en el Canal Quihua, Comuna de Calbuco, Provincia de Llanquihue, X Región, en un área de 32.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2374 y la Carta del Instituto Hidrográfico de la Armada No. 706:
-Vértice A Latitud 41° 46' 18,00" S Longitud 73° 12' 32,00" W
-Vértice B Latitud 41° 46' 18,00" S Longitud 73° 12' 29,00" W
-Vértice C Latitud 41° 46' 30,00" S Longitud 73° 12' 30,00" W
-Vértice D Latitud 41° 46' 30,00" S Longitud 73° 12' 27,00" W
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
