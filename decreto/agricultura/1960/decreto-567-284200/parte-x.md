@@ -1,0 +1,3 @@
+l.o Autorízase a la Empresa Pesquera Eperva S. A. para instalar una fábrica de harina y aceite de pescado en el puerto de Iquique, comuna y departamento del mismo nombre, provincia de Tarapacá, con capacidad para elaborar 600 toneladas de pescado cada 24 horas.
+2.o La Empresa antes señalada deberá dar cumplimiento a la reglamentación existente sobre pesca y estará especialmente obligada a proporcionar los datos e informaciones que le sean requeridos por la Dirección de Agricultura y Pesca.
+3.o La citada Empresa deberá, además, inscribir esta industria en el Registro que lleva el Departamento de Pesca y Caza para todos los establecimientos fabriles e industriales pesqueros del país.
