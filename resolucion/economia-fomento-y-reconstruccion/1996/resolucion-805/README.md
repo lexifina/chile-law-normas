@@ -1,6 +1,6 @@
 # Resolución 805 de 1996, Ministerio de Economía, Fomento y Reconstrucción, publicado el 18 de mayo de 1996
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=35617&idVersion=1996-05-18>
-- Date: 1996-05-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de mayo de 1996 (1996-05-18); publicada en el Diario Oficial el 18 de mayo de 1996, promulgada el 6 de mayo de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=35617&idVersion=2002-02-07>
+- Date: 2002-02-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de febrero de 2002 (2002-02-07))
 - Text layer: html
 - Units: full text (no article headings found)
