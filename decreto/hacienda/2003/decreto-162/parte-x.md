@@ -139,6 +139,7 @@ Valparaíso - Viña del Mar".
 ii) intereses devengados durante
 la etapa de fabricación de
 los equipos.
+Otros gastos: Asimismo, podrán convenirse otras obligaciones pecuniarias usuales para este tipo de operaciones en los mercados internacionales, incluidos intereses penales y el pago de los demás gastos que irroguen.
 III.- En virtud de lo dispuesto en los artículos 45 y 46 del D.L. Nº 1.263, de 1975, la documentación correspondiente a la garantía indicada en los Vistos deberá ser suscrita por el Tesorero General de la República de Chile y refrendada por el Contralor General de la República de Chile.
 IV.- La empresa "Metro Regional de Valparaíso S.A." deberá pagar al Fisco de Chile, por concepto de comisión de garantía estatal, la suma en moneda nacional que resulte de la aplicación de un 0,1%, sobre el monto de capital garantizado conforme a este decreto, pagadero a seis meses después de la firma del respectivo contrato o contratos y hasta un 0,1% anual, pagadero semestralmente en la misma fecha de pago de intereses del crédito con los bancos BNP Paribas y Société Generale, sobre la deuda insoluta correspondiente a dicho capital.
 Las sumas en moneda nacional a pagarse de acuerdo al párrafo anterior se determinarán conforme a lo establecido en el artículo 20 de la ley Nº 18.010, e ingresarán a Rentas Generales de la Nación.
