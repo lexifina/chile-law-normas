@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la VI Región, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- María Estrella Montero Carrasco, Alcalde de la I. Municipalidad de Olivar.- Guido Oyarzún Oyarzún, Secretario Municipal.
