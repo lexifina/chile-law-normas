@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en el Boletín Oficial del Ejército y en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe, Presidente de la Junta de Gobierno.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director de Carabineros de Chile.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.-
+Aníbal F. Labarca Ricci, Coronel, Subsecretario de Guerra.
