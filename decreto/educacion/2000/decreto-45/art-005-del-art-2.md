@@ -1,0 +1,2 @@
+Artículo 5º: Los interesados deberán presentar su postulación en el Formulario expresamente elaborado para esos fines, con todos los antecedentes adicionales solicitados, en los respectivos Departamentos Provinciales de Educación, los que en un plazo de tres días hábiles remitirán todos los antecedentes a la respectiva Secretaría Regional Ministerial.
+Estas últimas efectuarán una priorización de conformidad con las necesidades regionales de perfeccionamiento y enviarán todas las postulaciones al nivel central en el plazo de diez días.
