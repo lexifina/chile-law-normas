@@ -1,0 +1,1 @@
+1.- Rectifícase el Decreto Alcaldicio No. 804 de fecha 29 de Diciembre de 1989, en el sentido de que el valor del derecho indicado en el No. 21, letra a) "Sepultación en nicho" es 25% UTM y no el valor que ahí se indica.

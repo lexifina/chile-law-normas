@@ -1,0 +1,1 @@
+Anótese, comuníquese a Dirección de Obras Municipales, Tesorería Municipal, a quienes corresponda, regístrese y archívese.- Miriam Urzúa Cortés, Alcaldesa.- Manuel Araya Castillo, Secretario Municipal.
