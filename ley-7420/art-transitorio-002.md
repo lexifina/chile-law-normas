@@ -1,0 +1,2 @@
+Artículo 2.o Los enfermeros y auxiliares de grado 22° y los auxiliares de grado 24° de la Dirección General de Protección a la Infancia y Adolescencia tendrán la renta asignada al grado 19° de la presente ley.
+Al personal de la Dirección General de Pretección a la Infancia y Adolescencia. que en la Ley General de Presupuestos del presente año aparece sin grado, se le aplicarán los aumentos consultados en el artículo 1.o de esta ley, según la renta que tengan asignadas.
