@@ -1,0 +1,9 @@
+1. Concédese a la Corporación de Estudios y Actualización Tecnológica "Fundación Ceatec", el uso gratuito del inmueble fiscal de calle Exposición Nº 718, comuna y provincia de Santiago, Región Metropolitana; inscrito a favor del Fisco a fs. 5200 Nº 6200, del Registro de Propiedad del año 1978, del Conservador de Bienes Raíces de Santiago.
+El inmueble se individualiza en el plano oficial Nº XIII-1-12.370-CU.
+2. La presente concesión se otorga bajo las siguientes condiciones:
+a) Por un plazo de 5 años, contados desde la fecha de la total tramitación de la presente resolución.
+b) La Institución deberá destinar el inmueble única y exclusivamente para los fines señalados en los considerandos de la presente resolución.
+c) La presente concesión se extinguirá en los casos y en la forma previstos en los artículos 61 inciso final y 62 C del decreto ley Nº 1.939 de 1977. Para los efectos de la primera de las normas citadas, se entenderá, entre otras, que existen fundadas razones para extinguir la concesión por la sola voluntad del Ministerio, si la Institución beneficiaria no utilizare el inmueble en los fines señalados, o incurriere en cualquier infracción a las normas señaladas en el D.L. Nº 1.939 bastando para ello el solo informe de la Secretaría Regional Ministerial, que acredite cualquiera de las circunstancias antes señaladas, previa audiencia del afectado o concesionario.
+d) Los gastos necesarios para el perfeccionamiento de la presente concesión serán de cargo exclusivo de la beneficiaria.
+e) En todo lo demás, regirán las disposiciones del D.L. Nº 1.939 de 1977.
+f) En la escritura pública que al efecto se otorgue, deberá estipularse que las disposiciones del D.L. Nº 1.939 de 1977 y de la presente resolución, se entenderán formar parte del contrato para todos los efectos legales.
