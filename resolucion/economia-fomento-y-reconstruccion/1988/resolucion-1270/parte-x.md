@@ -1,2 +1,0 @@
-Por resolución No. 1.270, de 23 de Noviembre de 1988, de esta Subsecretaria de Pesca del Ministerio Economía, Fomento y Reconstrucción, se modifica el numeral 2° de la Resolución No. 332, de 1988, de esta Subsecretaría, que autorizó a Pesquera San Sebastián Limitada RUT No.
-79.731.090-5, domiciliada en Santiago, para desarrollar actividades pesqueras de transformación, en orden a reemplazar la expresión "Playa Lota. Coronel VIII Región" por "Caleta Lota, Comuna de Lota, Lota. Provincia de Concepción, Octava Región''.
