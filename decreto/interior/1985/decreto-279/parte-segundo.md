@@ -1,0 +1,1 @@
+Artículo segundo.- El Ministro del Interior tendrá a su cargo la planificación y coordinación de las actividades relativas a la atención y asistencia de los damnificados, de las acciones de normalización de los servicios públicos y de las tareas de reconstrucción ocasionadas por los sismos indicados; en los términos y con las atribuciones y deberes señalados en la Ley N° 16.282.
