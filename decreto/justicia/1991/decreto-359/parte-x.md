@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Sociedad Niño Agredido", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 5 de noviembre de 1990 y 21 de marzo de 1991, otorgadas ante los Notarios Públicos de Santiago, don Sergio Carmona Barrales y don Osvaldo Pereira González, respectivamente.
