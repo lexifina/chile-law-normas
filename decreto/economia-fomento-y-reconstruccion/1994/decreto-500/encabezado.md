@@ -1,0 +1,7 @@
+MODIFICA REGLAMENTO SUSTITUCION DE NAVES QUE INDICA Núm. 500.- Valparaíso, 27 de Septiembre de 1994.- Visto: Lo informado por la División de Desarrollo Pesquero de la Subsecretaría de Pesca en Memorándum N° 189, de 20 de Septiembre de 1994; la comunicación del Consejo Nacional de Pesca de fecha 21 de Septiembre de 1994; el D.S. N° 64, de 1992, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el artículo 32 N° 8 de la Constitución Política del Estado; el Decreto Supremo N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido de la Ley General de Pesca y Acuicultura; la Ley 10.336; la Resolución N° 55 y sus modificaciones de la Contraloría General de la República. Considerando:
+Que es un deber del Estado el velar por la expedita aplicación de las normas que regulan el sector pesquero nacional.
+Que, la aplicación genérica del artículo 3° del D.S.
+N° 64, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, que regula los requisitos que deben reunir las naves objeto de una sustitución, impide autorizar con la debida celeridad a las naves reemplazantes que se encuentran en construcción o que se adquieran en el extranjero.
+Que es necesario reconocer el interés demostrado por el sector industrial pesquero en lo que se refiere a la sustitución de las naves que permitan la modernización y mejor aprovechamiento de la flota pesquera.
+Que se ha consultado al Consejo Nacional de Pesca el cual ha manifestado su interés en la modificación propuesta.
+Decreto:
