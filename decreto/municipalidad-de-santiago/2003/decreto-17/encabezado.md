@@ -1,0 +1,3 @@
+POSTERGA PERMISOS DE CONSTRUCCION DE CENTROS COMERCIALES ABIERTOS PARA MERCADOS PERSA Y SIMILARES EN SECTOR QUE INDICA
+Núm. 17.- Santiago, 12 de febrero de 2003.- Vistos: antecedentes Nº584/03; lo dispuesto en el artículo 117º de la Ley General de Urbanismo y Construcciones; oficio Nº11, de 10 de enero de 2003, de la Asesoría Urbana; resolución Nº2, de igual fecha, del Alcalde de Santiago; oficio Nº78, de 20 de enero del año en curso, de la Alcaldía de Santiago; oficio Nº314, de 27 de enero de 2003, de la Secretaría Ministerial Metropolitana de la Vivienda y Urbanismo; oficio Nº67, de 3 de febrero en curso, de la Asesoría Urbana, y en ejercicio de las atribuciones que me confiere la ley Nº18.695, de 1988, Orgánica Constitucional de Municipalidades,
+D e c r e t o:
