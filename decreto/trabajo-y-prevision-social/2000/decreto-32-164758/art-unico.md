@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar del 11 de marzo de 2000 a don Yerko Antonio Ljubetic Godoy (RUT 8.077.485-0), abogado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
