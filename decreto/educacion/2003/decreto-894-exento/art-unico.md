@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar de esta fecha, por el período legal de tres años, la designación del abogado don Juan Manuel Valle Gutiérrez, como representante del Ministerio del Interior ante el Consejo de Monumentos Nacionales.
