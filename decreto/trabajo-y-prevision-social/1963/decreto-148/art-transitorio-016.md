@@ -1,0 +1,1 @@
+Artículo 16° transitorio Se entiende que cumplen y han cumplido con los requisitos de la Causal N° 8 del artículo 14° de este reglamento, los imponentes de la Caja de Previsión de Empleados Particulares que optaren a préstamos hipotecarios en el mes de abril de 1970 y que fueron seleccionados por acuerdo 1943-3-70 del H. Consejo de dicha institución.
