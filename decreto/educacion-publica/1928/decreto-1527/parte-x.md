@@ -1,0 +1,1 @@
+Se declara que las escuelas carcelarias establecidas en conformidad a lo dispuesto en el artículo 12 del Reglamento de la Ley de Libertad Condicional, deben ser consideradas escuelas complementarias para los efectos de lo dispuesto en el artículo 102 del Reglamento de Educación Primaria, aprobado por decreto núm. 394 de 22 de Febrero último.
