@@ -1,0 +1,1 @@
+Artículo único. Reconócese y abónase, por gracia, para todos los efectos legales, un año, ocho meses y veinticinco días de servicios que sirvió en la Municipalidad de Coquimbo a don Juvenal Toro Narbona.
