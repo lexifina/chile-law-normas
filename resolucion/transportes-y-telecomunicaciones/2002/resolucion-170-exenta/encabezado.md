@@ -1,0 +1,3 @@
+SEÑALA TARIFAS DE SERVICIOS QUE INDICA
+Núm. 170 exenta.- Santiago 18 de diciembre de 2002.- Vistos: El D.F.L. Nº 10, de 1981 y el decreto Nº 615, de 2001 ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones y en especial lo dispuesto en el Nº 2 del mencionado decreto Nº 615; el acuerdo Nº 151/2002, del Directorio de la Empresa de Correos de Chile adoptado en la Sesión Duodécima Ordinaria de 26 de septiembre de 2002; la resolución Nº 520, de 1996, de la Contraloría General de la República; y en uso de las atribuciones que me confieren la resolución Nº 1, de 2002 y la resolución exenta Nº 20 de 2001, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
