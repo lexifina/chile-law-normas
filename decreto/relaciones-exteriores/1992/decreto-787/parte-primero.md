@@ -1,0 +1,1 @@
+Artículo Primero: Dése cumplimiento a la Resolución No. 760, del Consejo de Seguridad de la Organización de las Naciones Unidas, aprobada en la sesión del día 18 de junio de 1992, a través de la cual se modifican las sanciones impuestas a la República Federativa de Yugolasvia (Serbia y Montenegro) por la Resolución No. 757 del año 1992, de ese mismo Organismo.
