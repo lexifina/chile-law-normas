@@ -1,0 +1,1 @@
+Artículo 22º.- Salvo casos expresamente calificados por el Consejo Administrativo, el Bienestar no podrá conceder préstamos en que el monto de los descuentos mensuales que se originen exceda del 40% de la remuneración mensual del solicitante, exceptuando los descuentos legales.
