@@ -1,0 +1,2 @@
+Artículo 81.°- El profesional funcionario que deba cambiar de residencia para asumir un cargo obtenido en el mismo Servicio, que deba ejercerse en una localidad diferente de aquella en que se desempeñaba el cargo anterior, tendrá derecho a los beneficios establecidos en el artículo 78.° del DFL. N.° 338, de 1960.
+Del mismo derecho gozará el profesional que ingrese al Servicio y deba cambiar de residencia para asumir el cargo, en la forma que dicho artículo determina.

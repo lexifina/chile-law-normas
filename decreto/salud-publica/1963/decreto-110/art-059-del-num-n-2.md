@@ -1,0 +1,1 @@
+Artículo 59.°- El Jefe que proponga las notas 1 ó 2 para calificar cualquier factor, deberá fundamentar esta propuesta y, en lo posible, hacer referencia a hechos concretos que sirvan de base a su apreciación.

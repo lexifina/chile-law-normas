@@ -1,0 +1,5 @@
+Artículo 17.°- Los profesionales funcionarios ascenderán en el escalafón contemplado en el artículo 7.° de la ley. cinco por mérito y uno por antigüedad.
+Los Servicios Públicos, para los efectos de los ascensos, deberán agrupar a sus funcionarios, por grado, en un escalafón de mérito y en otro de antigüedad.
+En el escalafón de mérito los profesionales funcionarios figurarán ordenados según el puntaje total que hayan obtenido en sus calificaciones anuales, las que serán obligatorias.
+En el escalafón de antigüedad figurarán los médico-cirujanos, farmacéuticos o químico-farmacéuticos, bío-químicos o cirujanos dentistas según sus años servidos en calidad de profesionales funcionarios en cualquier Servicio Público, en las Universidades del Estado o reconocidas por éste y en las instituciones particulares con funciones delegadas. Los servicios prestados se expresarán en años, meses y días al 31 de Diciembre de cada año.
+Si se produjera empate entre dos o más profesionales funcionarios que les corresponda ascender, se dirimirá atendiendo, en primer lugar, a la antigüedad en los Servicios Públicos, luego a la fecha del título profesional y, finalmente, por sorteo.
