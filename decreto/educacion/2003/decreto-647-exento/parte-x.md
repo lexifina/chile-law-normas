@@ -1,0 +1,1 @@
+Por decreto exento Nº 647 de fecha 22 de agosto de 2003 del Ministerio de Educación, se reemplazan a contar de agosto del año 2003, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Cefonor, que fueran aprobadas por decreto exento Nº 445 del 10 de julio de 2001.
