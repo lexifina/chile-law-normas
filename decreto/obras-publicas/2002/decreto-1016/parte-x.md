@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Junta de Vigilancia del Río Achibueno, Primera Sección, domiciliada en la ciudad de Linares, provincia de Linares, Séptima Región, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Santiago, don Rubén Galecio Gómez, de fecha 5 de junio de 2002.
