@@ -1,0 +1,2 @@
+Artículo único.- Compleméntase el D.S. Nº 52 (V. y U.), de 1999, en el sentido de agregar la comuna de Santa Bárbara, de la VIII Región del Bío Bío, a la nómina de comunas que se mencionan en dicho decreto, para los efectos del llamado extraordinario a Subsidio Habitacional para la Atención del Sector Rural que dispone ese mismo decreto.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
