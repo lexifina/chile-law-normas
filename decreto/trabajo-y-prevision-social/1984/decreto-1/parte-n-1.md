@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de la Caja de Previsión de Empleados Particulares, aprobado por decreto supremo Nº 104, de 24 de Junio de 1981, del Ministerio del Trabajo y Previsión Social.
