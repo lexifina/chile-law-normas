@@ -1,0 +1,1 @@
+ARTICULO 2°.- La exigencia de nacionalidad chilena establecida en los artículos 917 y 1041 del Código de Comercio, no serán aplicables a las empresas extranjeras que estén establecidas en el país a la fecha de publicación de esta ley.
