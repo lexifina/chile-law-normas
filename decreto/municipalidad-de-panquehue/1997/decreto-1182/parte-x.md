@@ -4,15 +4,26 @@ TITULO I
 Los siguientes serán los montos que se cobren por los permisos, derechos y concesiones que se indican por el Departamento de Rentas:
 Toda Patente de Alcoholes sólo podrá otorgarse por Decreto alcaldicio, previo cumplimiento de los requisitos establecidos en la Ley de Alcoholes y la presente Ordenanza.
 La Patente de Alcohol se girará por el valor determinado en el artículo 140 de la Ley Nº 17.105 y el artículo 24 del D.L. Nº 3.063, además se hará la rebaja establecida en el art. Nº 133 de la ley 11.256, sin perjuicio de la Patente Comercial cuando proceda, la que se girará por el valor que resulte de aplicar el artículo 24 del D.L. 3.063.
-Requisitos para otorgar una patente de alcoholes 1.- Será solicitada por medio de un formulario que para tales efectos proporcionará el Departamento de Rentas de la Municipalidad.
-2.- Adjuntar certificado de Antecedentes personales para fines especiales.
-3.- Declaración Jurada Notarial que no está afecto al Artículo Nº 166 de la Ley 17.105.
+Requisitos para otorgar una patente de alcoholes 1.- Será solicitada por medio de un formulario que
+para tales efectos proporcionará el Departamento
+de Rentas de la Municipalidad.
+2.- Adjuntar certificado de Antecedentes personales
+para fines especiales.
+3.- Declaración Jurada Notarial que no está afecto
+al Artículo Nº 166 de la Ley 17.105.
 4.- Declaración Jurada simple sobre capital propio.
 5.- Resolución favorable del Servicio de Salud.
-6.- Presentar Iniciación de actividades ante el Servicio de Impuestos Internos.
-7.- Resolución favorable de la Dirección de Obras Municipales.
-8.- En los casos que se estime necesario, el Departamento de Rentas solicitará un informe a Carabineros de la comuna.
-9.- La categoría de la Patente de Alcoholes será dada por el Alcalde previo informe del Departamento de Rentas en base al capital, presentación estética y capacidad del local.
+6.- Presentar Iniciación de actividades ante el
+Servicio de Impuestos Internos.
+7.- Resolución favorable de la Dirección de Obras
+Municipales.
+8.- En los casos que se estime necesario, el
+Departamento de Rentas solicitará un informe a
+Carabineros de la comuna.
+9.- La categoría de la Patente de Alcoholes será dada
+por el Alcalde previo informe del Departamento de
+Rentas en base al capital, presentación estética
+y capacidad del local.
 Derechos municipales relacionados con las patentes enroladas por el ejercicio de actividades lucrativas - Cambio de domicilio 50% UTM
 - Cambio de dueño 50% UTM
 - Cambio de actividad 50% UTM
@@ -36,34 +47,23 @@ automotriz, 10% UTM diario, 25% semanal y
 - Promotores comerciales ambulantes, diario 10% UTM.
 TITULO III
 Derechos municipales relacionados con las patentes por ejercicio transitorio de actividades lucrativas
-1.- Funcionamiento de circos, sin considerar su
-propaganda
+1.- Funcionamiento de circos, sin considerar su propaganda
 1º Clase, diario 25% UTM, semanal 50% UTM, mensual 3 UTM.
 2º Clase, diario 20% UTM, semanal 25% UTM, mensual 2 UTM.
 3º Clase, diario 10% UTM, semanal 20% UTM, mensual 1,5 UTM.
-La clase o categoría del circo la determinará
-inspectores municipales sobre la base de capacidad y tipo de carga.
-2.- Funcionamiento de Parque de entretenciones,
-diario 15% UTM, mensual 50% UTM.
+La clase o categoría del circo la determinará inspectores municipales sobre la base de capacidad y tipo de carga.
+2.- Funcionamiento de Parque de entretenciones, diario 15% UTM, mensual 50% UTM.
 3.- Puestos de expendio de frutas y verduras de
 temporada, venta directa del productor 20% UTM
 mensual, no productor 35% UTM mensual.
-4.- Ferias artesanales de juguetes, de libros, de
-vestuario, diario 2,5%, semanal 10% UTM, mensual
-50% UTM.
-5.- Autorización especial transitoria para expendio
-de bebidas alcohólicas en fuentes de soda, clubes
-sociales o deportivos, juntas de vecinos y otras
-particulares, según el artículo 159 de la ley
-17.105 por día de funcionamiento 25% UTM.
-6.- Fondas y ramadas por día de funcionamiento a
-instituciones sin fines de lucro 15% UTM, a
+4.- Ferias artesanales de juguetes, de libros, de vestuario, diario 2,5%, semanal 10% UTM, mensual 50% UTM.
+5.- Autorización especial transitoria para expendio de bebidas alcohólicas en fuentes de soda, clubes sociales o deportivos, juntas de vecinos y otras particulares, según el artículo 159 de la ley 17.105 por día de funcionamiento 25% UTM.
+6.- Fondas y ramadas por día de funcionamiento a instituciones sin fines de lucro 15% UTM, a
 particulares un 30% UTM.
 7.- Puestos de venta de flores, árboles de pascua,
 naturales o artificiales diario 5% UTM, semanal
 8% UTM, mensual 12% UTM.
-8.- Ventas de volantines, banderas, figuras plásticas,
-diario 5% UTM, semanal 7% UTM, mensual 12% UTM.
+8.- Ventas de volantines, banderas, figuras plásticas, diario 5% UTM, semanal 7% UTM, mensual 12% UTM.
 9.- Certificados relacionados con el Dpto. de Tránsito
 o Rentas Municipales solicitados por particulares
 5% de la UTM.
@@ -71,27 +71,18 @@ TITULO IV
 Derechos relativos a instalaciones en bienes nacionales de uso público
 El permiso para instalarse en bienes nacionales de uso público pagará los derechos municipales que se señalarán, sin perjuicio de la contribución que por Patente Municipal o Permiso corresponda:
 TITULO V
-Derechos por permisos relativos a uso del suelo
-1.- Funcionamiento de circo.
+Derechos por permisos relativos a uso del suelo 1.- Funcionamiento de circo.
 1º Clase, diario 4% UTM, semanal 5,5% UTM, mensual 7% UTM.
 2º Clase, diario 3% UTM, semanal 5% UTM, mensual 6% UTM.
 3º Clase, diario 2,5% UTM, semanal 4% UTM, mensual 5% UTM.
-2.- Funcionamiento Parque de entretenciones, diario 2%
-UTM, mensual 3% UTM.
-3.- puesto expendio de frutas y verduras temporada,
-mensual 4% UTM.
-4.- Ferias artesanales, de juguetes, de libros, de
-ropas, diario 2% UTM, semanal 3% UTM, mensual
-4% UTM.
+2.- Funcionamiento Parque de entretenciones, diario 2% UTM, mensual 3% UTM.
+3.- puesto expendio de frutas y verduras temporada, mensual 4% UTM.
+4.- Ferias artesanales, de juguetes, de libros, de ropas, diario 2% UTM, semanal 3% UTM, mensual 4% UTM.
 5.- Fondas y ramadas por día de funcionamiento.
 Particulares 3% UTM.
 Instituciones sin fines de lucro 1% UTM.
-6.- Puesto de venta de flores, árboles de pascua,
-naturales o artificiales, diario 2% UTM, semanal
-2,5% UTM, mensual 3,5% UTM.
-7.- Venta de volantines, banderas, emblemas, figuras
-plásticas, diario 1% UTM, semanal 2,5% UTM,
-mensual 3,5% UTM.
+6.- Puesto de venta de flores, árboles de pascua, naturales o artificiales, diario 2% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
+7.- Venta de volantines, banderas, emblemas, figuras plásticas, diario 1% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
 8.- Ambulante a pie estacionado para venta de seguro
 automotriz, 2,5% UTM por mt2, 10% UTM semanal por
 mt2 y 20% UTM mensual por mt2.
@@ -102,20 +93,12 @@ mensual por mt2.
 TITULO VI
 Derechos relativos a propaganda
 Toda propaganda que se realice en la vía pública, o que sea vista u oída desde la misma, pagará los siguientes derechos municipales:
-1.- Letreros, carteles o avisos luminosos, por metro
-cuadrado o fracción, anual 50% UTM para
-Contribuyentes fuera de la comuna, un 25% UTM por
-mts2 para Contribuyentes de la comuna.
-2.- Letreros, carteles o avisos no luminosos, por
-metro cuadrado o fracción anual, 40% UTM para
-Contribuyentes fuera de la comuna, un 20% UTM
-para Contribuyentes de la comuna.
-3.- Parlantes, radiodifusión o cualquier elemento
-reproductor o difusor de sonido al exterior.
+1.- Letreros, carteles o avisos luminosos, por metro cuadrado o fracción, anual 50% UTM para Contribuyentes fuera de la comuna, un 25% UTM por mts2 para Contribuyentes de la comuna.
+2.- Letreros, carteles o avisos no luminosos, por metro cuadrado o fracción anual, 40% UTM para Contribuyentes fuera de la comuna, un 20% UTM para Contribuyentes de la comuna.
+3.- Parlantes, radiodifusión o cualquier elemento reproductor o difusor de sonido al exterior.
 Estacionado, diario 15% UTM.
 Móvil, diario 20% UTM.
-4.- Propaganda por lienzo, diario 5%, excepto
-Instituciones sin fines de lucro.
+4.- Propaganda por lienzo, diario 5%, excepto Instituciones sin fines de lucro.
 No estará afecta al pago de Derecho de Propaganda aquella de carácter religioso, ni la que realiza la autoridad pública, ni los rótulos de los establecimientos de salud, educación y profesionales, tampoco estarán los avisos interiores de los establecimientos comerciales.
 TITULO VII (SUELO)
 Derechos por ocupación de bienes nacionales de uso público con propaganda
@@ -133,27 +116,17 @@ valor del árbol 1 a 5 UTM.
 basuras o escombros en sitios eriazos o públicos
 de la comuna: 0,2% a 10% de UTM.
 TITULO VIII
-Derechos departamento de Dirección del Tránsito
-1.- Distintivo para vehículos con convertidor
-catalítico, sello verde de acuerdo al Decreto
-Nº 211-91 Ministratel 10% UTM.
+Derechos departamento de Dirección del Tránsito 1.- Distintivo para vehículos con convertidor catalítico, sello verde de acuerdo al Decreto Nº 211-91 Ministratel 10% UTM.
 2.- Duplicado de sello verde, decreto Nº 211-91 16% UTM.
-3.- Placa provisoria REMUCAR incluyendo duplicado de
-placa 16% UTM.
-4.- Permisos provisorios para conducir otorgados por
-el Juzgado de Policía Local $2.500.
+3.- Placa provisoria REMUCAR incluyendo duplicado de placa 16% UTM.
+4.- Permisos provisorios para conducir otorgados por el Juzgado de Policía Local $2.500.
 5.- Placa de prueba 16% UTM.
-6.- Permiso provisorio por traslado de vehículos art.
-14º Ley 3.063 letra c), diario 5% UTM.
-7.- Permiso especial señalado en el art. 14 letra b)
-Ley Nº 3.063 diario 2% UTM.
+6.- Permiso provisorio por traslado de vehículos art. 14º Ley 3.063 letra c), diario 5% UTM.
+7.- Permiso especial señalado en el art. 14 letra b) Ley Nº 3.063 diario 2% UTM.
 8.- Padrones (duplicado y por transferencias) 8% UTM.
-9.- Certificado Verificación motor y especificaciones
-técnicas 10% UTM.
-10.- Permiso transporte de personas en vehículos a
-tracción humana y animal anual 8% UTM.
-11.- Empadronamiento de vehículos y especies abandonados
-o retenidos por cualquier causa diario:
+9.- Certificado Verificación motor y especificaciones técnicas 10% UTM.
+10.- Permiso transporte de personas en vehículos a tracción humana y animal anual 8% UTM.
+11.- Empadronamiento de vehículos y especies abandonados o retenidos por cualquier causa diario:
 - Motos, motocicletas, motonetas, bicicletas 2% UTM.
 - Automóviles 8% UTM.
 - Vehículos tracción humana y animal 2% UTM.
@@ -161,42 +134,33 @@ o retenidos por cualquier causa diario:
 9% UTM.
 - Otros no clasificados 10% UTM.
 TITULO IX
-Derechos de Dirección de Obras Municipales
-Estarán exentos totalmente de pago de derechos
-municipales por construcción de las siguientes obras:
-1.- Las construcciones cuyos propietarios acrediten un
-ingreso inferior a cuatro unidades tributarias
-mensuales, previo informe del Departamento social
-comuna.
-2.- Aquellas construcciones para la cual se ha otorgado
-un subsidio en forma independiente o en forma
-grupal, previo informe social, atendiéndose a su
-condición socioeconómica.
-3.- Las edificaciones destinadas al desarrollo de
-actividades comunitarias o de beneficio social,
-culturales, religiosas y deportivas siempre y
-cuando sean instituciones sin fines de lucro.
-4.- Construcciones afectadas por siniestros, sólo
-respecto de la parte siniestrada y siempre que
-éste fuere fortuito.
-Estarán exentas hasta en un 50% del pago de derechos
-municipales aquellas construcciones destinadas a
-equipamiento turístico, previa calificación del
-Servicio Nacional de Turismo y de la Dirección de
-Obras Municipales.
+Derechos de Dirección de Obras Municipales Estarán exentos totalmente de pago de derechos municipales por construcción de las siguientes obras:
+1.- Las construcciones cuyos propietarios acrediten un ingreso inferior a cuatro unidades tributarias mensuales, previo informe del Departamento social comuna.
+2.- Aquellas construcciones para la cual se ha otorgado un subsidio en forma independiente o en forma grupal, previo informe social, atendiéndose a su condición socioeconómica.
+3.- Las edificaciones destinadas al desarrollo de actividades comunitarias o de beneficio social, culturales, religiosas y deportivas siempre y cuando sean instituciones sin fines de lucro.
+4.- Construcciones afectadas por siniestros, sólo respecto de la parte siniestrada y siempre que éste fuere fortuito.
+Estarán exentas hasta en un 50% del pago de derechos municipales aquellas construcciones destinadas a equipamiento turístico, previa calificación del Servicio Nacional de Turismo y de la Dirección de Obras Municipales.
 Los otros derechos que se deban cobrar por la Dirección de Obras Municipales relativas a urbanización y construcción, se regirán por la Ley General de Urbanismo y Construcción, su Ordenanza local y Ordenanza Municipal, sin perjuicio de lo dispuesto en las disposiciones siguientes:
 Los montos que se indican a continuación serán los que se cobren por los servicios y derechos que se señalan por la Dirección de Obras Municipales.
-1. Mantención de escombros o materiales de construcción en la vía pública diario por metro cuadrado
+1. Mantención de escombros o materiales de
+construcción en la vía pública diario por metro cuadrado
 0.05 UTM
 2. Extracción de arena, ripio y otros materiales de pozos lastreros de bienes nacionales de uso público, por metro cúbico
-0,025 UTM
-3.- Derechos de inspección de locales. Kioscos y similares. Por metro cuadrado
+0,01 UTM x M3
+3.- Derechos de inspección de locales. Kioscos y
+similares. Por metro cuadrado
 0,015 UTM
-4.- Rotura de pavimentos por metro cuadrado 0,025 UTM.
-5.- Rebaje de soleras por metro lineal 0,1 UTM
-6.- Derechos de inspección y verificación a terreno por otros conceptos y solicitadas por particulares 0,3 UTM
-7.- Informes técnicos solicitados por particulares 0,1 UTM
-8.- Cambio de destino de propiedades ya clasificadas 0,5 UTM
+4.- Rotura de pavimentos por metro cuadrado
+0,025 UTM.
+5.- Rebaje de soleras por metro lineal
+0,1 UTM
+6.- Derechos de inspección y verificación a terreno
+por otros conceptos y solicitadas por particulares
+0,3 UTM
+7.- Informes técnicos solicitados por particulares
+0,1 UTM
+8.- Cambio de destino de propiedades ya clasificadas
+0,5 UTM
 9.- Inscripción registro de contratista anual
 1 UTM
 10.- Copia de planos de la comuna
@@ -220,7 +184,8 @@ OBRAS MAYORES:
 8º Certificado de número, línea, recepción, venta de piso
 0,05 UTM
 Alteraciones, reparaciones, obras menores y provisorias:
-- Pandereta cierro exterior y medianero (180 mts. al.) Por Metro Lineal
+- Pandereta cierro exterior y medianero (180 mts. al.)
+Por Metro Lineal
 0.005 UTM
 - Reja Cierre Calle
 0.005 UTM
@@ -228,14 +193,17 @@ Alteraciones, reparaciones, obras menores y provisorias:
 0.003 UTM
 - Modificación de Proyecto
 1% del presupuesto".
-T I T U L O X Derechos del Cementerio Municipal DE LAS INHUMACIONES:
+T I T U L O X
+Derechos del Cementerio Municipal
+DE LAS INHUMACIONES:
 Párvulos 0,21 UTM
 Adulto a tierra 0,3 UTM
 Bóveda familiar 0,4 UTM
 Adulto s/derecho con autorización 0,45 UTM
 Párvulo s/derecho con autorización 0,3 UTM
 Cobro fuera de horario 0,09 UTM
-DE LOS ARRIENDOS: Nichos sencillos cada 5 años adulto 1,98 UTM
+DE LOS ARRIENDOS:
+Nichos sencillos cada 5 años adulto 1,98 UTM
 Nichos sencillos cada 5 años párvulos 0,5 UTM
 Nicho transitorio de 1 a 6 meses 0,9 UTM
 Depósito en tránsito por plazo
@@ -287,5 +255,6 @@ valor tasación
 Regularización por tenencia de terreno,
 bóveda y mausoleo 50% del valor
 fijado para cada uno
-Mantención (riego, aseo del entorno) 0,10 UTM anual La Municipalidad podrá rebajar o dejar exento de pago la regularización o adquisición de nuevos terrenos ya sea bóveda y mausoleo, a todas aquellas personas cuya situación socioeconómica lo amerite. Para los efectos señalados en el párrafo anterior, el Alcalde resolverá previo informe socioeconómico del solicitante extendido por la Asistente Social del Municipio.
+Mantención (riego, aseo del entorno) 0,10 UTM anual La Municipalidad podrá rebajar o dejar exento de pago la regularización o adquisición de nuevos terrenos ya sea bóveda y mausoleo, a todas aquellas personas cuya situación socioeconómica lo amerite.
+Para los efectos señalados en el párrafo anterior, el Alcalde resolverá previo informe socioeconómico del solicitante extendido por la Asistente Social del Municipio.
 2º.- Déjese sin efecto todas las Ordenanzas anteriores correspondientes a derecho de Rentas y Obras Municipales, entre otras, el Decreto Exento Nº 2 de fecha 17.01.1983 y Decreto Exento Nº 6 de fecha 26.01.1984.
