@@ -1,0 +1,1 @@
+1.- Pónese término, a contar del 01 de Febrero de 1989, a la subrogancia de Secretario Ministerial de Salud de la II Región Antofagasta, del Dr. José Mario Goycolea Chaparro, Run, 2.795.465-0, dispuesta por Decreto Supremo N° 647 de 1987.
