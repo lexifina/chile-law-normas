@@ -1,0 +1,3 @@
+1º: Sustitúyanse los textos de salida de las letras a) y b) del numeral 1º de la resolución citada en Visto por los siguientes:
+"Salida: Av. España (límite comunal)-Alvares-Quinta-Errázuriz-Montaña-Alcalde Prieto Nieto-Alvares-Plaza Sucre-Av. Valparaíso-Plaza J. Fco. Vergara-Arlegui-Latorre-Puente Libertad-Av. Libertad-Av. Benidorm-Av. Alessandri-Camino Internacional-Rotonda Santa Julia-Ruta 60 Ch (límite comunal)".
+2º La presente resolución regirá a partir de su publicación en el Diario Oficial y hasta que se implemente el Proyecto Definitivo del Par Vial Viana-Alvares, oportunidad que se efectuarán las modificaciones necesarias.
