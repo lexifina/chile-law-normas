@@ -1,0 +1,1 @@
+Artículo 4.o Se faculta al Presidente de la República para refundir en un solo texto las disposiciones de la presente ley con las de la Ley N.o 4,808, y con el decreto con fuerza de ley N.o 2,128, expedido por el Ministerio de Justicia con fecha 10 de Agosto de 1930, y que no hubieren sido derogadas o modificadas por esta ley".

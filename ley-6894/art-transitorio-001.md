@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-4} Artículo 1.o. No estarán sujetas a los impuestos establecidos en esta ley las anotaciones o subinscripciones en los registros originales que a la fecha de la vigencia de esta ley estuvieren practicadas sólo en el Registro Copiador.
