@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Laetitia", que podrá usar el nombre de "O.N.G. Laetitia", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 316, con fecha 15 de septiembre de 2000, en la Notaría Pública de Calera, de don Moisés Corvalán Vera.
