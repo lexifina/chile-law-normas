@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Massad Abud, Ministro de Salud.- Luis Maira Aguirre, Ministro de Planificación y Cooperación.- Ernesto Schiefelbein Fuenzalida, Ministro de Educación.- Jorge Arrate MacNiven, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Dr. Fernando Muñoz Porras, Subsecretario de Salud.
