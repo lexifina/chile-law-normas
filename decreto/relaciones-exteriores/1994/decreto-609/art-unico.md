@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo Complementario del Acuerdo Básico de Cooperación Científica, Técnica y Tecnológica, Relativo al Programa de Acción 1993-1994 en Materias de Cooperación, suscrito con el Gobierno de la República Federativa del Brasil el 26 de marzo de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
