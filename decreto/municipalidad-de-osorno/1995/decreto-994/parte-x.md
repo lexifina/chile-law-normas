@@ -1,0 +1,2 @@
+Adelántase en la Comuna de Osorno la vigencia del reavalúo de los bienes raíces no agrícolas practicado por el Servicio de Impuestos Internos conforme a lo dispuesto en el artículo 3° de la Ley N° 19.000, a contar del Segundo Semestre de 1995, y en ejercicio de la facultad conferida por el artículo 2° de la Ley N° 19.380.
+Publíquese esta resolución en el Diario Oficial a más tardar con treinta días de anticipación al Segundo Semestre del presente año.
