@@ -1,0 +1,1 @@
+Artículo 5°- En tanto el Presidente de la República no haga uso de la facultad a que se refiere el N° 26 del artículo 1° de este decreto ley, el actual Fiscal de la Defensa de la Libre Competencia ejercerá las funciones de Fiscal Nacional.
