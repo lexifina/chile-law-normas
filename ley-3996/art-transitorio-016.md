@@ -1,0 +1,1 @@
+Art. 16. Los empleados de la Direccion de Impuestos Internos que prestan sus servicios desde Taltal, inclusive, al norte y en el Territorio de Magallanes, gozarán de una gratificacion anual equivalente al 25 por ciento de sus sueldos.
