@@ -1,0 +1,1 @@
+Art. 9.o Los inspectores municipales visitarán los establecimientos sujetos al pago de impuesto y, a medida que practiquen estas visitas, pasarán a la Junta un informe explicativo, sobre la exactitud de la declaración hecha por el contribuyente o sobre la clasificación que le corresponda conforme al giro o importancia del negocio.

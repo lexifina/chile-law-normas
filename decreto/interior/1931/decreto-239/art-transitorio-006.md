@@ -1,0 +1,1 @@
+Art. 6.o Los contribuyentes de alcoholes deberán hacer por escrito en la Municipalidad respectiva, en el mes de Junio del año en que se termina el quinquenio, una declaración sobre el giro o giros de su negocio, en conformidad a la nomenclatura establecida en el artículo 5.o
