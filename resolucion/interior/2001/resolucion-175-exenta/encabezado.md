@@ -1,0 +1,3 @@
+AUTORIZA A SOCIEDAD CONFERENCIAS SAN VICENTE DE PAUL DE IQUIQUE, PARA REALIZAR COLECTA
+Núm. 175 exenta.- Iquique, 20 de marzo de 2001.- Vistos: Lo solicitado por la Sociedad Conferencias San Vicente de Paul de Iquique, mediante carta fechada 5 de marzo de 2001, en uso de las facultades que me concede el decreto supremo de Interior Nº955 de 3 de junio de 1974, en relación con el DS Nº969 de 1975, ambos del Ministerio del Interior; el decreto con fuerza de ley Nº22 de 1959, Ley de Régimen Interior; la ley Nº19.175; lo informado mediante oficio NºG-000124 de 22 de enero de 2001 del Sr. Jefe de División de Gobierno Interior y lo establecido en la resolución Nº520 de 1996, de la Contraloría General de la República.
+R e s u e l v o:
