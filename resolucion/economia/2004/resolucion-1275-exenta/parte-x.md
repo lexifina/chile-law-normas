@@ -1,0 +1,10 @@
+Por resolución exenta Nº 1.275, de 6 de mayo de 2004, autorízase a ALIMENTOS MARINOS S.A. "Alimar", para desarrollar actividades pesqueras con una nave en construcción, cuyas características náuticas son las siguientes:
+Eslora total 19,48 m
+Manga 5,94
+TRG (Nacional) 59,67
+Potencia principal 380,00 Hp
+Potencia auxiliar 10,00 Hp
+Arte de pesca Arrastre, trampas, espinel
+La peticionaria podrá desarrollar actividades extractivas con la embarcación individualizada precedentemente, en el área marítima correspondiente a las Regiones IV, V, VI, VII y VIII, por fuera del área de reserva artesanal, donde podrá capturar con red de arrastre el recurso hidrobiológico Merluza común.
+Autorízase también a Alimentos Marinos S.A. "Alimar", para ampliar actividades extractivas con la nave en construcción individualizada precedentemente, en las áreas marítimas que se indica, donde podrá capturar los siguientes recursos hidrobiológicos: a) En el área marítima comprendida desde la I hasta la IX Regiones, ambas inclusive, por fuera del área de reserva artesanal, con trampas: Centolla Lithodes wiracocha, Centolla Lithodes panamensis, Centollón del norte Paralomis papillata, Centollón del norte Paralomis longipes, Langosta enana; b) en el área marítima de la IX Región, por fuera del área de reserva artesanal, con trampas: Gamba Haliporoides diomedeae, Gamba Hymenopenaeus diomedae, Camarón nailon, Langostino amarillo; c) En el área marítima correspondiente a las Regiones IV, V, VI, VII, VIII, por fuera del área de reserva artesanal, con arrastre: Camarón de profundidad, Gamba Haliporoides diomedae, Gamba Hymenopenaeus diomedae, Calamar; d) En el área marítima comprendida desde la I hasta la VIII Regiones, ambas inclusive, por fuera del área de reserva artesanal, con espinel: Calamar.
+Déjase sin efecto las resoluciones Nº 2.808 de 2003, Nº3.325 de 2003 y Nº 428 de 2004, todas de esta Subsecretaría, que autorizaron a Inversiones Delfines S.A. para operar la nave en construcción individualizada precedentemente, en virtud de lo dispuesto en la presente resolución.
