@@ -1,0 +1,2 @@
+l.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional San Francisco de Sales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de octubre de 1989 y 27 de febrero de 1990, otorgadas ante los Notarios públicos de Santiago, don Enrique Morgan Torres y don Alberto Morgan Lavín, suplente del anterior, respectivamente.
