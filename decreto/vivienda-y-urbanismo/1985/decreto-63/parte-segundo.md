@@ -1,0 +1,2 @@
+Artículo segundo.- Si los cupos disponibles para el llamado extraordinario a que se refiere el presente decreto, excedieren el número de Subsidios otorgados, el remanente se destinará a la atención de los postulantes del undécimo llamado, para los efectos previstos en los incisos segundo y tercero del artículo 18 del Título I del DS Nº 92, (V. y U.), de 1984, en su texto sustituido por DS Nº 9, (V. y U.), de 1985.
+Por razones de urgencia, la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
