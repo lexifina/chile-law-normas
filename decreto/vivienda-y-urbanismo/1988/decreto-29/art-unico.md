@@ -1,0 +1,1 @@
+Artículo inicio.- Prorrógase hasta el 18 de Agosto de 1988, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en las áreas territoriales definidas en el Decreto Alcaldicio Nº 1.394/87, de 19 de Noviembre de 1987, de la 1. Municipalidad de Arica, en los términos en él establecidos.
