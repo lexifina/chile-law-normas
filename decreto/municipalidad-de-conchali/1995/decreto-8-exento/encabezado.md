@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Conchalí, 13 de Enero de 1995.- La Alcaldía decretó hoy:
+Núm. 8 exento.- Vistos: El Decreto Exento N° 575, de 20.12.89, y sus modificaciones que contiene la Ordenanza Comunal sobre Derechos Municipales por Permisos, Concesiones y Servicios; el Ord. N° 165/94 de la Dirección del Tránsito y Transporte Público; el Ord. N° 156/94 de la Dirección de Desarrollo Comunitario y el Memo N° 1096/94 de la Dirección de Obras Municipales; el Acuerdo adoptado por el Concejo Municipal en Sesión Ordinaria celebrada el 15 de Diciembre de 1994; y Teniendo Presente el D.L. N° 3.063, de 1979, Ley de Rentas Municipales; y en uso de las facultades y atribuciones que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
