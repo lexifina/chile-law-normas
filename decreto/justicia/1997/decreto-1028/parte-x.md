@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Centro de Investigación y Promoción de la Salud", que también podrá usar el nombre de "O.N.G. Irineus", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 6, con fecha 3 de septiembre de 1997, ante el Notario Público de Santiago, doña Olimpia Schneider Moenne-Loccoz.
