@@ -1,0 +1,1 @@
+ARTICULO 12° EL plazo dentro del cual deberán elevarse las propuestas de nombramiento de los profesores civiles y militares de las Fuerzas Armadas, en cumplimiento de lo dispuesto en el artículo 38° de la ley 17.654, será de 45 días.
