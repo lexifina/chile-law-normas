@@ -1,0 +1,2 @@
+Artículo 6º.- El personal señalado en el artículo 1º del presente Reglamento y sus beneficiarios del montepío deberán presentar ante la Oficina de Pensiones de Carabineros una solicitud para el reconocimiento de los derechos que confiere el artículo 4º de la ley Nº 17.700.
+La Oficina de Pensiones, para el mejor logro de su cometido, podrá pedir del Departamento del Personal de la Dirección General de Carabineros u otras reparticiones, la certificación de aquellos antecedentes que estime conveniente.
