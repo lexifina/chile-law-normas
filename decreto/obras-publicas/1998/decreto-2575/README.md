@@ -1,6 +1,6 @@
 # Decreto 2575 de 1998, Ministerio de Obras Públicas: MODIFICA TARIFAS DE PEAJE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=130635&idVersion=1999-01-22>
-- Date: 1999-01-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de enero de 1999 (1999-01-22); publicada en el Diario Oficial el 22 de enero de 1999, promulgada el 18 de diciembre de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=130635&idVersion=2000-03-06>
+- Date: 2000-03-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de marzo de 2000 (2000-03-06))
 - Text layer: html
 - Units: 10
