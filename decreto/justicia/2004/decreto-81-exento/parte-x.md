@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Sociedad Punta del Cobre S.A.", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.-Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de octubre de 2002, 21 de marzo y 17 de noviembre de 2003, otorgadas en la Notaría Pública de Copiapó, de don Luis Alberto Contreras Fuentes.
