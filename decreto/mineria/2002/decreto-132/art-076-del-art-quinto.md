@@ -1,0 +1,1 @@
+Artículo 76.- Es obligación de la Empresa Minera investigar todos los accidentes con lesiones o muerte a los trabajadores, analizar sus causas e implementar las acciones correctivas para evitar su repetición, sin perjuicio de lo establecido en la letra b) del artículo 13 del presente reglamento.

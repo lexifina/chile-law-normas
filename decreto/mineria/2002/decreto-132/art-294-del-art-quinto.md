@@ -1,0 +1,1 @@
+Artículo 294.- El apilamiento de carbón, no deberá exceder los cuatro (4) metros de altura; a menos que se disponga de un sistema de compactación y de prevención de incendios diseñado para tal efecto.

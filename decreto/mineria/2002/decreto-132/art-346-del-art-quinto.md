@@ -1,0 +1,1 @@
+Artículo 346.- En una mina subterránea, en caso de existir dos o más accesos principales paralelos comunicados a superficie, éstas deben quedar separadas por un macizo rocoso de no menos de veinte metros (20 m.) de espesor y de acuerdo con lo que determinen los cálculos de resistencia del material. Estos accesos no podrán salir al mismo recinto o construcción exterior.

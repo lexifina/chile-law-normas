@@ -1,0 +1,1 @@
+Artículo 214.- Los recintos destinados a talleres, bodegas y otros en que operen equipos y maquinaria estacionaria, deben ser dotados de la iluminación reglamentaria, poseer sistemas de ventilación y/o extracción de contaminantes, si allí se generasen.

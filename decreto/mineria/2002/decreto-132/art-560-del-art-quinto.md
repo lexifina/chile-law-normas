@@ -1,0 +1,2 @@
+Artículo 560.- El circuito de potencia usado para disparar, deberá ser controlado por un interruptor localizado a una distancia determinada por el Supervisor. Tales interruptores, cuando se hallen en servicio, deberán permanecer en una caja hermética, cerrada todo el tiempo, excepto cuando se enciendan, y sólo el Supervisor tendrá acceso al interruptor. Este deberá estar en cortocircuito en la posición
+"desconectado" y dispuesto de modo que la tapa de la caja pueda ser cerrada solamente cuando esté en dicha posición.

@@ -1,0 +1,1 @@
+Artículo 46.- Por motivo alguno deberá permitirse el tránsito de personal debajo de lugares con riesgo de caídas de cargas, herramientas, materiales o líquidos que puedan causar daños a la integridad física de las personas.

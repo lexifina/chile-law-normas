@@ -1,0 +1,1 @@
+Artículo 514.- Se podrán transportar detonadores eléctricos sólo en cajones originales completos o en receptáculos aislantes cerrados que eviten toda posibilidad de contacto con elementos ferrosos e inducción de corrientes extrañas.

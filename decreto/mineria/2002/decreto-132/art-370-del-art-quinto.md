@@ -1,0 +1,2 @@
+Artículo 370.- Las locomotoras y carros de servicio estarán equipados con pisaderas, ganchos, pasamanos y peldaños de construcción antideslizante. Cada locomotora estará equipada con un dispositivo capaz de producir fuertes y claras señales de alarma y deberá contar con elementos de iluminación adecuados.
+Toda locomotora que se use en interior mina deberá tener techo resistente, para proteger al operador de caídas de piedras u otros objetos.

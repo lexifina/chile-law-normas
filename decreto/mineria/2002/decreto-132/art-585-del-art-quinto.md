@@ -1,0 +1,1 @@
+Artículo 585.- Cuando se utilice guía corriente para iniciar un disparo en labores subterráneas, el ingreso del personal a la frente no deberá ser antes de treinta minutos (30 min) después de la tronada, siempre que las condiciones ambientales lo permitan.

@@ -1,0 +1,1 @@
+Artículo 112.- Al final de cada tramo de línea férrea con pendiente superior al cinco por ciento (5%), deberán existir bloques mecánicos (topes) de detención o dispositivos de desrielamiento (botadero).
