@@ -1,0 +1,1 @@
+Artículo Quinto: Las reuniones a que se refiere el artículo 1° deberán ser autorizadas por el Ministro del Interior siempre que, en razón de su naturaleza, objetivos o participantes, tengan relevancia nacional o excedan el ámbito de una sola región.
