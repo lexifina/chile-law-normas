@@ -1,0 +1,1 @@
+Artículo 2°- Ratifícase todo lo obrado por el Director General del Metropolitano de Santiago y de Vialidad Urbana de la Región Metropolitana y de Transporte Urbano, designado por resolución MOPT 123, de 19 de Septiembre de 1973, desde el 17 de Septiembre hasta la fecha de entrada en vigencia del presente decreto ley.
