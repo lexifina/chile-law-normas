@@ -18,6 +18,39 @@ Son destinatarios del presente texto:
 2 PRESENTACION Y PROCEDIMIENTO DE LOS EISTU
 2.1 Procedimiento de los Estudios
 Se solicitará un Estudio de Impacto sobre el Sistema de Transporte Urbano, cuando el proyecto contemple alguna de las exigencias que figuran en el Cuadro Nº 2.1.
+Cuadro N° 2.1. Condiciones que determinan la necesidad de un EISTU
+N° Instru- Artículo Proyectos Unidad Requiere
+mento EISTU
+Legal
+1 Art. Uso Estaciona- ≤250
+2.4.3 Residen- miento Estac.
+cial
+2 Ordenanza Uso No Estaciona- ≤150
+General de Residen- miento Estac.
+Urbanismo y cial
+Construccio-
+nes
+3 Art. Locales Capacidad ≤720
+4.5.4(*) Escolares Alumno Alumnos
+4 Art. Estableci- Ocupación 1.000
+4.8.3(*) mientos Máxima personas
+Deportivos
+y Recreativos
+Art.
+4.13.7(*) Terminales Vehículos Todos las
+Usuarios Categorías
+excepto
+la A
+5 DFL 850/97 - Colindantes No hay Según
+del MOP con Caminos crite-
+Públicos (CP) rios
+ante-
+riores
+6 DS 83/85 - Colindantes No hay Según
+Mintratel con Red Vial crite-
+Básicas (RVB) rios
+ante-
+riores
 * : En lo que corresponde al estudio de tránsito y/o accesibilidad deberán ceñirse a esta Metodología.
 Todos los proyectos que requieran de un Estudio de Impacto sobre el Sistema de Transporte Urbano deberán ser presentados a la Ventanilla Unica que será representada por la Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
 La Ventanilla Unica se pronunciará en un plazo no mayor a 60 días corridos a contar de la fecha de recepción en la Seremitt. Dentro de este plazo, la Seremitt solicitará el pronunciamiento de los organismos públicos que corresponda, de conformidad con la legislación vigente.
@@ -34,8 +67,7 @@ Proyecto colindante con camino público: corresponde al proyecto emplazado en un
 Proyecto colindante con alguna vía de la Red Vial Básica: corresponde al proyecto emplazado en un predio que cuente con acceso frente a una vía de la Red Vial Básica definida de acuerdo al DS Nº 83 de 1985, del Ministerio de Transportes y Telecomunicaciones, en cuyo caso la exigencia de un EISTU será identificada a partir del cumplimiento de alguno de los criterios mencionados anteriormente.
 2.3 Identificación del Tipo de Estudio
 Una vez identificada la necesidad de realizar un EISTU, según Cuadro Nº 2.1, el tipo de estudio que se requerirá será determinado por los criterios que se señalan en el Cuadro Nº 2.2.
-Cuadro Nº2.2
-Identificación del Tipo de Estudio
+Cuadro N°2.2. Identificación del Tipo de Estudio
 Se distinguen básicamente tres categorías de EISTU: Estudio Táctico sin Reasignación, Estudio Táctico con Reasignación y Estudio Estratégico.
 2.4 Formulario de Presentación
 En la Figura Nº 2.2 se muestra el Formulario de Presentación que se deberá entregar en la Ventanilla Unica cuando se requiera la realización de un EISTU según el Cuadro Nº 2.1.
@@ -61,15 +93,17 @@ Se deberá adjuntar un esquema de localización que permita identificar el proye
 6. Características Físicas y Operacionales del Proyecto de Edificación
 En este cuadro se deberá detallar cada uno de los usos contemplados en el proyecto, para lo cual se deberá escoger el o los tipo(s) que mejor representan al proyecto. Para cada uno de ellos, se especificará la superficie construida (m2) y el número de estacionamientos, la capacidad de alumnos, la carga de ocupación o los vehículos usuarios, según corresponda.
 Los usos generales contemplados para caracterizar al proyecto son los siguientes:
+.
 Superficie Terreno: Se deberá indicar la superficie total del predio en m2.
 7. Accesibilidad del Proyecto de Edificación Se deberá especificar si el proyecto colinda con un Camino Público, colinda con la Red Vial Básica (DS 83/85 del Ministerio de Transportes y Telecomunicaciones y sus modificaciones) o con vías del Plan Regulador Comunal (PRC) o Intercomunal.
 Figura Nº 2.2
 Formulario de Presentación para Proyectos de Edificación sometidos a Estudios de Impacto sobre el Sistema de Transporte Urbano (EISTU)
+.
 6. CARACTERISTICAS FISICAS Y OPERACIONALES DEL PROYECTO DE
 EDIFICACION
+.
 7. ACCESIBILIDAD DEL PROYECTO DE EDIFICACION
-Colinda con Camino Público S/N Colinda Red Vial Básica
-Colinda Vialidad PRC o Intercom.
+Colinda con Camino Público □ Colinda Red Vial Básica □ Colinda Vialidad PRC o Intercom □ (S/N)
 3 Estudio Táctico sin Reasignación
 Este tipo de estudio se clasifica en dos categorías: Menor y Mayor. Los estudios de ámbito Menor estarán destinados al análisis de proyectos en los que principalmente se requiere estudiar aspectos relacionados con la seguridad de tránsito (materializada a través de una adecuada señalización y demarcación), accesibilidad al transporte público y diseño de accesos.
 3.1 Estudio Táctico sin Reasignación: Menor
@@ -222,6 +256,7 @@ Esta etapa del estudio tiene por objetivo, en primer lugar, la identificación d
 Transporte Privado
 En el caso del impacto generado por el flujo vehicular, la comparación de los indicadores se realiza para los accesos de cada intersección del área de influencia por las cuales circularán vehículos asociados al proyecto, de acuerdo a las rutas identificadas previamente. En cada acceso se analizarán los movimientos existentes, las pistas que lo conforman o las líneas de detención (LD) definidas, según corresponda al tipo de modelación realizada. Para cada movimiento, pista o LD se deberá calcular la capacidad de reserva, la cual se define en este caso, como el flujo vehicular (veq/hr) equivalente a la diferencia entre el 90% de la capacidad y el flujo obtenido en la simulación del Escenario Base.
 De esta forma, si qo y Qoson el flujo y la capacidad en el Escenario Base expresados en veq/hr, respectivamente, entonces la capacidad de reserva Qr está dada por la siguiente expresión:
+.
 Se entenderá que el proyecto no genera impacto y que, por lo tanto, no se requieren medidas de mitigación, si para todos los movimientos, pistas o LD del área de influencia se cumple alguna de las siguientes condiciones, según corresponda:
 a) El incremento de flujo entre el Escenario con Proyecto y el Escenario Base es inferior a un 20 % de la capacidad de reserva;
 b) El grado de saturación en el Escenario con Proyecto se mantiene en el nivel del Escenario Base si la capacidad de reserva es nula;
@@ -323,7 +358,7 @@ El Escenario con Proyecto será analizado en dos etapas consecutivas: sin incorp
 4.5 Modelación y Simulación
 a) Escenario Base
 La modelación y posterior simulación del Escenario Base considerarán los siguientes aspectos:
-? Como primera tarea será necesario realizar una simulación de la situación actual con el propósito de calibrar y ajustar los modelos a utilizar. Esta tarea es fundamental para asegurar una correcta estimación y análisis del impacto del proyecto.
+Como primera tarea será necesario realizar una simulación de la situación actual con el propósito de calibrar y ajustar los modelos a utilizar. Esta tarea es fundamental para asegurar una correcta estimación y análisis del impacto del proyecto.
 Para simular la operación de la red se utilizará una red codificada a nivel agregado (buffer) en las zonas más lejanas a la zona donde se localiza el proyecto y otra red codificada en detalle (inner) en el área inmediata del proyecto. La red agregada conectará la red detallada con el resto de la región en la que se encuentra inserta.
 Se recomienda una densificación de la red vial al interior de las nuevas zonas generadas a partir de la desagregación de la zonificación existente, con su respectiva categorización vial.
 La alimentación de los modelos a utilizar en el Escenario Base se realizará teniendo presente lo estipulado en los puntos anteriores en materia de demanda (matrices de viaje) y oferta vial (redes de modelación).
@@ -356,6 +391,7 @@ Para identificar los puntos del área de influencia que se verán más afectados
 Transporte Privado
 La comparación de los indicadores se realizará para los accesos de cada intersección del área de influencia. En este sentido, en cada acceso se analizarán los movimientos existentes, las pistas que lo conforman o las líneas de detención (LD) definidas, según corresponda al tipo de modelación realizada. Para cada movimiento, pista o LD se deberá calcular la capacidad de reserva, la cual se define en este caso, como el flujo vehicular (veq/hr) equivalente a la diferencia entre el 90 % de la capacidad y el flujo obtenido en la simulación del Escenario Base.
 De esta forma, si qo y Qoson el flujo y la capacidad en el Escenario Base, expresados en veq/hr, respectivamente, entonces la capacidad de reserva Qr está dada por la siguiente expresión:
+.
 Se entenderá que el proyecto no genera impacto y que, por lo tanto, no se requieren medidas de mitigación, si para todos los movimientos, pistas o LD del área de influencia se cumple alguna de las siguientes condiciones, según corresponda:
 a) El incremento de flujo entre el Escenario con Proyecto y el Escenario Base es inferior a un 20 % de la capacidad de reserva;
 b) El grado de saturación en el Escenario con Proyecto se mantiene en el nivel del Escenario Base si la capacidad de reserva es nula;
@@ -482,7 +518,7 @@ b) El grado de saturación en el Escenario con Proyecto se mantiene en el nivel 
 Por el contrario, si ninguna de estas condiciones se cumple, se dirá que el proyecto genera un impacto al Sistema de Transporte Urbano, para lo cual se propondrán alternativas de solución que permitan mitigar estos impactos.
 Transporte Público
 Para identificar el impacto del proyecto en el sistema de transporte público, se deberá analizar entre otros elementos, la variación de la demanda (factor de carga) y del nivel de servicio de este modo entre el Escenario Base y el Escenario con Proyecto. En general se deberá buscar aumentar la demanda del transporte público y mejorar su nivel de servicio. En el caso del nivel de servicio es particularmente importante el análisis de la operación de los paraderos, ya que es allí donde se generan las demoras más importantes. Una disminución de la demanda o un empeoramiento del nivel de servicio serán indicadores de un impacto negativo del proyecto sobre este modo de transporte, para el cual el estudio propondrá alternativas de solución.
-El resultado de las alternativas de transporte que se propongan para mitigar los impactos detectados se verificará mediante la simulación del Escenario con Proyecto Mejorado, cuyos indicadores operativos deberán cumplir las condiciones a) y b) y los alcances relativos al transporte público definidos anteriormente.
+El resultado de las alternativas de transporte que se propongan para mitigar los impactos detectados se verificará mediante la simulación del Escenario con Proyecto Mejorado,cuyos indicadores operativos deberán cumplir las condiciones a) y b) y los alcances relativos al transporte público definidos anteriormente.
 Se debe tener presente que los proyectos analizados en este caso tienen un alto impacto en el sistema de transporte urbano, razón por la cual, se deberán analizar propuestas de mejoramiento de carácter multimodal.
 5.7 Evaluación de Alternativas
 En caso de existir más de una alternativa, se deberá presentar un cuadro comparativo de los indicadores operacionales, justificando la recomendación de alguna de ellas. Sin embargo, si esto no es posible, se deberá considerar una evaluación social que justifique la alternativa más adecuada. Para este efecto, se podrá recurrir a los módulos de evaluación que poseen los Modelos Estratégicos.
