@@ -1,0 +1,1 @@
+Artículo transitorio: Para los efectos del otorgamiento del beneficio de la beca Municipal correspondiente al año 2000, esta Ordenanza se aplicará con efecto retroactivo a contar del mes de marzo del presente año para los becarios de la educación superior.

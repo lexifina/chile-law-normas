@@ -1,0 +1,1 @@
+Artículo 7º.- Las postulaciones y renovaciones deberán ser solicitadas hasta el último día hábil del mes de febrero del año respectivo. La entrega de documentos de los postulantes y renovantes de Enseñanza Básica y Media tendrá un plazo final hasta el 15 de marzo y para los postulantes y renovantes de educación superior será hasta el 31 de marzo, del respectivo período.
