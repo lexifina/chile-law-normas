@@ -1,0 +1,1 @@
+Tómese razon en el tribunal de cuentas, tesorería jeneral i en el de minería, i se ponga en la Gazeta el indicado informe, i este decreto para satisfaccion i ocurrencia de los referidos mineros.-Pérez.-Cruz.-Astorga.-Dr. Villégas.-Es copia, Dr. Villégas.
