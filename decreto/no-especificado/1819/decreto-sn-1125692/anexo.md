@@ -1,0 +1,3 @@
+Excmo. Señor:
+A esta Intendencia es notoria la verdad de la esposicion que hace el suplicante, en cuanto al destino del esclavo que obla a favor del Estado; pues por mi conducto se incorporó al cuerpo de la guardia de honor: i esto es cuanto tengo que informar en cumplimiento del supremo decreto que antecede.- Santiago, Abril 30 de 1819.- Excmo. Señor.- José María de Guzman.
+Santiago, i Mayo 2 de 1819.- Se acepta, la oblacion del esclavo, dándose las gracias al oblante a nombre de la Patria; i para su satisfaccion se insertará lo actuado en la Gaceta Ministerial, por cuyo medio se harán públicos la adhesion i buenos sentimientos i protesta por la justa causa de América.- O'Higgins.- Echeverría.
