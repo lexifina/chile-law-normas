@@ -1,0 +1,1 @@
+3°.- Anótese y transcríbase a Alcaldía, Secretaría Municipal, Secplac, Control, Asesoría Jurídica, Administración y Finanzas, Obras Municipales Desarrollo Comunitario, Tránsito, Inspección General, Aseo, Juzgado, Concejo y Relaciones Públicas para conocimiento y publicación correspondiente.- Alcalde.- Secretario Municipal (S).
