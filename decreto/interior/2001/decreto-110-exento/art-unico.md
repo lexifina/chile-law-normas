@@ -1,0 +1,1 @@
+Artículo único: Decláranse lugares de turismo, para los efectos que procedan, a las siguientes localidades de la comuna de Pichilemu: Playa Hermosa, Punta de Lobos, Pañul, El Copao, Barrancas, El Bronce, Alto Ramírez, Ciruelos y Rodeillo.
