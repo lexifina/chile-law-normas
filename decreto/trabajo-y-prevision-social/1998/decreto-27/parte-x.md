@@ -1,0 +1,1 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar Javiera Carrera, acordada en Sesión Extraordinaria de su Directorio celebrada el 19 de enero de 1998, reducida a escritura pública con fecha 21 de enero de 1998, ante el Notario Público de Valparaíso don Ricardo Maure Gallardo.
