@@ -1,0 +1,1 @@
+Art. 20. La presente ley regirá desde su publicación en el Diario Oficial, para las mercaderías o productos que les fije un derecho de internación menor al establecido en el Arancel actualmente en vigencia, y para aquellos que esta ley grava y que actualmente son libres, exceptuando Magallanes.
