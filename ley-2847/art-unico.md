@@ -1,0 +1,1 @@
+Artículo único.-Autorízase a las Municipalidades elejidas con arreglo a la lei N.° 2,747, de fecha 1.° de Febrero de 1913, para que puedan discutir i aprobar sus respectivos presupuestos de entradas i gastos para el presente año, hasta el 1.° de Marzo de 1914.
