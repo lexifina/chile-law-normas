@@ -1,0 +1,1 @@
+Artículo 1°.- Establécese un plazo de cinco años, para los efectos de constituir Comunidades Agrícolas regidas por las normas del decreto con fuerza de ley N° 5, de 1968, del Ministerio de Agricultura.
