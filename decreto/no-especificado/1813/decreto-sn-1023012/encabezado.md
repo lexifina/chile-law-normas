@@ -1,0 +1,2 @@
+JUNTA CÍVICA AUSILATORIA SE CREA UNA EN CADA PROVINCIA CON EL OBJETO DE SECUNDAR O COOPERAR A LA ACCION DEL GOBIERNO CENTRAL.
+Siendo tantas las atenciones del Gobierno en las circunstancias del dia i recreciendo éstas a medida de que avanza el Ejército, i se aumenten las tropas que deben reforzar la capital, las costas i todos los puntos interesantes, cree la Junta de absoluta necesidad descansar en el ausilio que pueden prestarles las provincias por medio de los ciudadanos mas activos, beneméritos i patriotas. A este fin decreta:
