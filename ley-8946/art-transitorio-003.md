@@ -1,0 +1,2 @@
+Artículo 3.° Se faculta al Presidente de la República para que pueda modificar por una sola vez, a partir desde la vigencia de esta ley y respecto a las futuras obras que se construyan, la parte de calzada que para cada comuna se ha considerado de cargo del vecindario al declararse en ella la vigencia de la presente ley, no pudiendo ser en ningún caso esta parte inferior a los dos tercios (2/3) de los porcentajes señalados en las letras a) y b) del artículo 18.
+La disposición anterior regirá sólo para aquellas comunas que no sirven de asiento a capitales de provincia.
