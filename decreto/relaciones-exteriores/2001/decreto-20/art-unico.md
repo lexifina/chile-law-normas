@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Fomento de Tecnologías Medioambientales", adoptado por Cambio de Notas de fechas 17 de noviembre de 2000 y 5 de enero de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
