@@ -25,7 +25,7 @@ b) Autorización de Operador de Vehículo Ultraliviano.
 1.- Operador de Vehículo Ultraliviano Ala Delta.
 2.- Operador de Vehículo Ultraliviano Parapente.
 3.- Operador de Vehículo Ultraliviano Motorizado Terrestre.
-4.- Operador de Vehículo Ultraliviano Anfibio.
+4.- Operador de Vehículo Ultraliviano Motorizado Anfibio.
 5.- Operador de Vehículo Ultraliviano Motorizado Helicóptero.
 6.- Operador de Vehículo Ultraliviano Motorizado Paramotor
 1.1.4 Autorización de alumno Operador de Ve-hículo Ultraliviano de Tipo.
