@@ -1,0 +1,2 @@
+1º.- Elimínase el Nº 3, de la letra B del Art. 5º, del Decreto Supremo Nº 97/84, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, publicado en el Diario Oficial de fecha 12 de septiembre de 1984.
+2º.- Elimínase el Nº 3, de la letra B del Art. 4º, del Decreto Nº 170/85, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, publicado en el Diario Oficial de fecha 2 de enero de 1986.
