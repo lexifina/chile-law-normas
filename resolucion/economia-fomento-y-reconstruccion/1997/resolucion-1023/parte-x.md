@@ -1,0 +1,2 @@
+Por resolución Nº 1.023, de 17 de julio de 1997, de esta Subsecretaría del Ministerio de Economía, Fomento y Reconstrucción, amplíase por un año, a contar del 30 de junio de 1997, el plazo otorgado a PESQUERA CAZADOR S.A.
+(ex Pacific Fisheries S.A.), para continuar operaciones pesqueras con la nave "Vestliner", autorizada por las Resoluciones Nº 80 de 1994, Nº 173 de 1995 y Nº 877 de 1997, todas de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una situación de fuerza mayor.
