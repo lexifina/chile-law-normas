@@ -1,0 +1,5 @@
+MODIFICA DECRETO N° 219, DE 1986
+Núm. 1.601.- Santiago, diciembre 23 de 1991.
+Vistos: El artículo 32, N° 8 de la Constitución Política de la República de Chile; el artículo 97 del decreto con fuerza de Ley N° 33 de 1979, del Ministerio de Relaciones Exteriores y el Decreto N° 219 del 18 de marzo de 1986, de la misma Secretaría de Estado, Considerando, que se ha dejado sentir cada día con mayor intensidad, que las tarifas fijadas para las traducciones oficiales hechas al público han ido quedando rezagadas, en especial, respecto de los aranceles que aplican los traductores particulares, Que lo anterior ha causado el retiro de varios traductores auxiliares del Ministerio de Relaciones Exteriores, ya que las tarifas oficiales son muy inferiores a las que se perciben por las agencias privadas,
+Que cada vez se hace más difícil, con las actuales tarifas, contar con el personal más calificado, Que es necesario entregar un servicio público que combine el interés de los usuarios con el del personal que proporciona dicho servicio,
+Decreto:
