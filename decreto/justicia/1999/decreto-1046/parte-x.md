@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Mutual de Honorarios'' con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de enero y 26 de noviembre de 1999, otorgadas ante el Notario Público de Santiago, don Camilo Valenzuela Riveros.
