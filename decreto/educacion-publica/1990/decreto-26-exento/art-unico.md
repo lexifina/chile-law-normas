@@ -1,0 +1,14 @@
+Artículo único: Denomínase como se indica los establecimientos educacionales que se señalan, ubicados en la VIII Región del Bío Bío:
+-Comuna de Coronel, Provincia de Concepción:
+-Escuela Básica E No. 678 (Ex-Escuela No. 2) como "Adelaida Miquieles Soto"
+-Escuela Básica F No. 680 (Ex-Escuela No. 4) como "Francisco Coloane".
+-Comuna de San Ignacio" Provincia de Ñuble:
+-Liceo C No. 15 (Ex-Escuela Consolidada) como "Manuel Jesús Ortiz".
+-Escuela Básica F No. 1 194 como "María Luisa Espinoza Ruiz".
+-Comuna de Coihueco. Provincia de Ñuble:
+-Escuela Básica F No. 299 (Ex-Escuela No. 29) como "Guardiamarina Ernesto Riquelme Venegas".
+-Escuela Básica G No. 281 (Ex-Escuela No. 83) como "Subteniente Arturo Pérez Canto
+-Escuela Básica G No. 285 (Ex-Escuela No. 74) como "Teniente de Carabineros Hernán Merino Correa"
+-Escuela Básica G No. 291 (Ex-Escuela No. 56) como "General Pedro Lagos Marchant".
+-Escuela Básica G No. 294 (Ex-Escuela No. 40) como "Benjamín Vicuña Mackenna".
+-Escuela Básica G No. 297 (Ex-Escuela No. 32) como "Eleuterio Ramírez Molina
