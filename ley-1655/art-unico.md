@@ -1,0 +1,1 @@
+Artículo único.- Se declaran de utilidad pública los terrenos necesarios para la via, estaciones i demas dependencias del ferrocarril de Ovalle a Trapiche, en conformidad a los planos aprobados por el Consejo de Obras Públicas i por el Ministerio del ramo.
