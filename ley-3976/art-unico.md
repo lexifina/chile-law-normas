@@ -1,1 +1,0 @@
-"Artículo único.- Concédese, por gracia, a la viuda e hijas solteras del vice-almirante don Jorje Montt, ex Presidente de la República, una pension anual de treinta mil pesos ($ 30,000), de que disfrutarán con arreglo a las leyes de montepío militar."
