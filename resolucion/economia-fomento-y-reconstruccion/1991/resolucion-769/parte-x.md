@@ -1,0 +1,6 @@
+Por Resolución N° 769, de 27 de Junio de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don YURE VUKIC VUKIC, R.U.T. N° 3.638.775-0, domiciliado en calle Juan Todesco N° 117, Chaitén, dirección postal en Casilla N° 89, de Chaitén, para ampliar actividades pesqueras que tiene autorizadas por Resolución N° 1.241, de 1988, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo, de los recursos Salmón plateado, y Salmón del Atlántico, en Isla Rosario, Grupo Ahuchemó, Comuna de Chaitén, Provincia de Palena, X Región, en un área de 42.000 m2, y una profundidad entre 19 a 25 m. con baja marea. Las coordenadas geográficas son las siguientes de acuerdo con el plano que acompaña a la solicitud signado por el Servicio nacional de Pesca con el Ordinal N° 2429 y la Carta del Instituto Hidrográfico de la Armada N° 717:
+Vértice: A Latitud: 43° 00' 34,40" S Longitud: 72° 48' 54,40" W
+Vértice: B Latitud: 43° 00' 38,00" S Longitud: 72° 48' 50,00" W
+Vértice: C Latitud: 43° 00' 40,80" S Longitud: 72° 49' 03,20" W
+Vértice: D Latitud: 43° 00' 44,40" S Longitud: 72° 48' 59,20" W
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
