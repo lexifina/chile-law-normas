@@ -19,20 +19,26 @@ Derechos municipales relacionados con las patentes enroladas por el ejercicio de
 - Cambio de dueño 50% UTM
 - Cambio de actividad 50% UTM
 - Certificado por término de giro solicitado por el contribuyente 5% UTM.
-Ocupación del Estadio Municipal, máximo tres partidos jugados en el día:
-- Particulares 50% UTM.
-- Clubes e instituciones con personalidad jurídica de la comuna 5% UTM.
+Ocupación del Estadio Municipal, uso por hora, más el costo de la iluminación en horario nocturno el que se deberá cancelar el 100% de la energía eléctrica:
+- Particulares 10% UTM. por hora
+- Clubes e instituciones con personalidad jurídica
+de la comuna 3% UTM. por hora
 Guías de libre tránsito 0,001 UTM
 estampillas $50. por cabeza de animal.
 TITULO II
 Derechos por permisos para el ejercicio del comercio ambulante
 El permiso para el ejercicio del comercio ambulante pagará los siguientes derechos:
-- Ambulante a pie, diario 2,5% UTM, mensual 10% UTM.
-- Ambulante vehículo, diario 5% UTM, mensual 50% UTM.
-Ambulante vehículo tracción humana y animal, diario 5%, mensual 20% UTM.
-- Ambulante estacionado a pie, diario 2,5% UTM.
-- Ambulantes o estacionado para venta de seguro automotriz, diario 10% UTM, mensual 50% UTM.
-- Promotores comerciales, diario 10% UTM.
+- Ambulante a pie, 2,5% UTM diario, 10% UTM semanal y
+20% UTM mensual.
+- Ambulante vehículo, diario 5% UTM, 20% UTM semanal,
+mensual 50% UTM.
+- Ambulante vehículo tracción humana y animal,
+diario 5%, 10% UTM semana, mensual 20% UTM.
+- ELIMINADO
+- Ambulantes o estacionado para venta de seguro
+automotriz, 10% UTM diario, 25% semanal y
+50% UTM mensual
+- Promotores comerciales ambulantes, diario 10% UTM.
 TITULO III
 Derechos municipales relacionados con las patentes por ejercicio transitorio de actividades lucrativas
 1.- Funcionamiento de circos, sin considerar su propaganda
@@ -40,13 +46,30 @@ Derechos municipales relacionados con las patentes por ejercicio transitorio de 
 2º Clase, diario 20% UTM, semanal 25% UTM, mensual 2 UTM.
 3º Clase, diario 10% UTM, semanal 20% UTM, mensual 1,5 UTM.
 La clase o categoría del circo la determinará inspectores municipales sobre la base de capacidad y tipo de carga.
-2.- Funcionamiento de Parque de entretenciones, diario 15% UTM, mensual 50% UTM.
-3.- Puestos de expendio de frutas y verduras de temporada, venta directa del producto 20% UTM mensual, no productor 35% UTM mensual.
-4.- Ferias artesanales de juguetes, de libros, de vestuario, diario 2,5%, semanal 10% UTM, mensual 50% UTM.
-5.- Autorización especial transitoria para expendio de bebidas alcohólicas en fuentes de soda, clubes sociales o deportivos, juntas de vecinos y otras particulares, según el artículo 159 de la ley 17.105 por día de funcionamiento 25% UTM.
-6.- Fondas y ramadas por día de funcionamiento a instituciones sin fines de lucro 15% UTM, a particulares un 30% UTM.
-7.- Puestos de venta de flores, árboles de pascua, naturales o artificiales diario 5% UTM, a particulares un 5% UTM, semanal 8% UTM, mensual 12% UTM.
-8.- Ventas de volantines, banderas, figuras plásticas, diario 5% UTM, semanal 7% UTM, mensual 12% UTM.
+2.- Funcionamiento de Parque de entretenciones,
+diario 15% UTM, mensual 50% UTM.
+3.- Puestos de expendio de frutas y verduras de
+temporada, venta directa del productor 20% UTM
+mensual, no productor 35% UTM mensual.
+4.- Ferias artesanales de juguetes, de libros, de
+vestuario, diario 2,5%, semanal 10% UTM, mensual
+50% UTM.
+5.- Autorización especial transitoria para expendio
+de bebidas alcohólicas en fuentes de soda, clubes
+sociales o deportivos, juntas de vecinos y otras
+particulares, según el artículo 159 de la ley 17.105
+por día de funcionamiento 25% UTM.
+6.- Fondas y ramadas por día de funcionamiento a
+instituciones sin fines de lucro 15% UTM, a
+particulares un 30% UTM.
+7.- Puestos de venta de flores, árboles de pascua,
+naturales o artificiales diario 5% UTM, semanal
+8% UTM, mensual 12% UTM.
+8.- Ventas de volantines, banderas, figuras plásticas,
+diario 5% UTM, semanal 7% UTM, mensual 12% UTM.
+9.- Certificados relacionados con el Dpto. de Tránsito
+o Rentas Municipales solicitados por particulares
+5% de la UTM.
 TITULO IV
 Derechos relativos a instalaciones en bienes nacionales de uso público
 El permiso para instalarse en bienes nacionales de uso público pagará los derechos municipales que se señalarán, sin perjuicio de la contribución que por Patente Municipal o Permiso corresponda:
@@ -56,14 +79,27 @@ Derechos por permisos relativos a uso del suelo
 1º Clase, diario 4% UTM, semanal 5,5% UTM, mensual 7% UTM.
 2º Clase, diario 3% UTM, semanal 5% UTM, mensual 6% UTM.
 3º Clase, diario 2,5% UTM, semanal 4% UTM, mensual 5% UTM.
-2.- Funcionamiento Parque de entretenciones, diario 2% UTM, mensual 3% UTM.
-3.- uesto expendio de frutas y verduras temporada, mensual 4% UTM.
-4.- Ferias artesanales, de juguetes, de libros, de ropas, diario 2% UTM, semanal 3% UTM, mensual 4% UTM.
+2.- Funcionamiento Parque de entretenciones, diario 2% UTM,
+mensual 3% UTM.
+3.- uesto expendio de frutas y verduras temporada, mensual
+4% UTM.
+4.- Ferias artesanales, de juguetes, de libros, de ropas,
+diario 2% UTM, semanal 3% UTM, mensual 4% UTM.
 5.- Fondas y ramadas por día de funcionamiento.
 Particulares 3% UTM.
 Instituciones sin fines de lucro 1% UTM.
-6.- Puesto de venta de flores, árboles de pascua, naturales o artificiales, diario 2% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
-7.- Venta de volantines, banderas, emblemas, figuras plásticas, diario 1% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
+6.- Puesto de venta de flores, árboles de pascua, naturales o
+artificiales, diario 2% UTM, semanal 2,5% UTM, mensual 3,5%
+UTM.
+7.- Venta de volantines, banderas, emblemas, figuras plásticas,
+diario 1% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
+8.- Ambulante a pie estacionado para venta de seguro
+automotriz, 2,5% UTM por mt2, 10% UTM semanal por
+mt2 y 20% UTM mensual por mt2.
+9.- Por permisos de ocupación en Bienes Nacionales de
+Uso Público, para el funcionamiento de actividades
+gravadas con Patente Municipal, el 1% de la UTM
+mensual por mt2.
 TITULO VI
 Derechos relativos a propaganda
 Toda propaganda que se realice en la vía pública, o que sea vista u oída desde la misma, pagará los siguientes derechos municipales:
@@ -113,28 +149,35 @@ Estarán exentos totalmente de pago de derechos municipales por construcción de
 Estarán exentas hasta en un 50% del pago de derechos municipales aquellas construcciones destinadas a equipamiento turístico, previa calificación del Servicio Nacional de Turismo y de la Dirección de Obras Municipales.
 Los otros derechos que se deban cobrar por la Dirección de Obras Municipales relativas a urbanización y construcción, se regirán por la Ley General de Urbanismo y Construcción, su Ordenanza local y Ordenanza Municipal, sin perjuicio de lo dispuesto en las disposiciones siguientes:
 Los montos que se indican a continuación serán los que se cobren por los servicios y derechos que se señalan por la Dirección de Obras Municipales.
-1. Mantención de escombros o materiales de construcción en la vía pública diario por metro cuadrado
+1. Mantención de escombros o materiales de construcción en la
+vía pública diario por metro cuadrado
 0.05 UTM
-2. Extracción de arena, ripio y otros materiales de pozos lastreros de bienes nacionales de uso público, por metro cúbico
+2. Extracción de arena, ripio y otros materiales de pozos
+lastreros de bienes nacionales de uso público, por metro
+cúbico
 0,025 UTM
-3.- Derechos de inspección de locales. Kioscos y similares. Por metro cuadrado 0,015 UTM
+3.- Derechos de inspección de locales. Kioscos y similares. Por
+metro cuadrado 0,015 UTM
 4.- Rotura de pavimentos por metro cuadrado
 0,025 UTM.
 5.- Rebaje de soleras por metro lineal
 0,1 UTM
-6.- Derechos de inspección y verificación a terreno por otros conceptos y solicitadas por particulares
+6.- Derechos de inspección y verificación a terreno por otros
+conceptos y solicitadas por particulares
 0,3 UTM
 7.- Informes técnicos solicitados por particulares
 0,1 UTM
 8.- Cambio de destino de propiedades ya clasificadas
 0,5 UTM
 9.- Inscripción registro de contratista anual
-0,5 UTM
+1 UTM
 10.- Copia de planos de la comuna
-0,082 UTM
-11.- Ocupación de la vía pública por andamios y cierros para construcción por cada 15 días
+0,5 UTM por sector
+11.- Ocupación de la vía pública por andamios y cierros para
+construcción por cada 15 días
 0,15 UTM
-12.- Certificados y certificaciones de cualquier naturaleza que la presente Ordenanza no consulte expresamente.
+12.- Certificados y certificaciones de cualquier naturaleza que
+la presente Ordenanza no consulte expresamente.
 0,05 UTM
 OBRAS MAYORES:
 1º Subdivisiones y loteo
