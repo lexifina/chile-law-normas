@@ -1,1 +1,0 @@
-Artículo final.- Deróganse las leyes Nºs. 11.860, de 14 de Septiembre de 1955, sobre Organización y Atribuciones de las Municipalidades; 11.469, de 22 de Enero de 1954, sobre Estatuto de los Empleados Municipales de la República, y demás disposiciones contrarias a la presente ley.
