@@ -1,0 +1,1 @@
+Artículo octavo: La Secretaría Ejecutiva estará radicada administrativamente en el Ministerio de Transportes y Telecomunicaciones y funcionará con recursos que con tal propósito serán asignados al presupuesto de dicho Ministerio.
