@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-2} Artículo 1.o Autorízase al Presidente de la República para refundir en un solo texto las disposiciones de la ley número 4,310, de 11 de Febrero de 1928, y las de la presente.
