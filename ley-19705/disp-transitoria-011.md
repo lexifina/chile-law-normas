@@ -1,0 +1,1 @@
+Artículo undécimo transitorio.- La Superintendencia de Valores y Seguros deberá dictar la norma de carácter general a que se refiere el artículo 199 de la ley N° 18.045, dentro del plazo de 60 días a contar de la fecha de vigencia de la presente ley.''.
