@@ -1,7 +1,6 @@
 CAPITULO II
 Límite Urbano
-ARTICULO 6º.- El Area Urbana de Concepción se define por las poligonales señaladas en el artículo 2º de esta ordenanza, cuyos puntos y tramos se describen a
-continuación:
+ARTICULO 6º.- El Area Urbana de Concepción se define por las poligonales señaladas en el artículo 2º de esta ordenanza, cuyos puntos y tramos se describen a continuación:
 POLIGONAL 1-41.
 Pto. Definición Tramo Definición
 Punto del Tramo.
@@ -9,93 +8,50 @@ Punto del Tramo.
 Comunal Concepción-Tal-
 cahuano con la ribera
 norte del río Bío-Bío
-2 Intersección del Límite
-Comunal Concepción-Tal-
-cahuano con línea ofi-
-cial norte de Autopista
-Concepción-Talcahuano. 1-2 Límite Comunal
-Concepción-Tal-
-cahuano.
-3 Intersección de línea
-oficial norte Autopista
-Concepción-Talcahuano,
-con línea recta levanta-
-da a 300 m. al oriente
-del eje de Autopista
-Puente Bío-Bío Nº 2 y
-que une las costas de
-las cumbres 55,00 m. y
-66,00 m. 2-3 Línea oficial nor-
-te de Autopista
-Concepción-Tal-
-cahuano.
-4 Intersección de línea
-recta levantada a 300
-m. al oriente del eje
-de Autopista Puente Bío-
-Bío Nº 2 y que une las
-cotas de las cumbres
-55,00 m. y 66,00 m. con
-línea recta que une las
-cotas de cumbres 55,00 m.
-con la 62,70 m. 3-4 Línea recta le-
-vantada a 300 m.
-al oriente del
-eje de Autopista
-Puente Bío-Bío Nº
-2 y que une las
-cotas de las cum-
-bres 55,00 m. y
-66,00 m.
-5 Intersección de la línea
-recta que une las cotas
-de cumbres 55,00 m. y
-62,70 m. con la línea rec-
-ta que une las cotas de
-cumbres 62,70 m. y 43 m. 4-5 Línea recta que
-une las cotas de
-cumbres 55,00 m.
-y 62,70 m.
-6 Intersección de línea
-recta que une las cotas
-de cumbres 62,70 m. y 43
-m. con línea recta que une
-las cotas de cumbre 43 y
-32,50 m. 5-6 Línea recta que
-une las cotas de
-cumbres 62,70 m.
-y 43 m.
-7 Intersección de línea rec-
-ta que une las cotas de
-cumbres 43 m. y 32,50 m.
-con línea recta de cumbres
-32,50 m. y 26,70 m. 6-7 Línea recta que
-une las cotas de
-cumbre 43 m. y
-32,50 m.
-8 Intersección de línea rec-
-ta que une las cotas de cum-
-bre 32,50 m. y 26,70 m. con
-perpendicular bajada al eje
-del río Andalién desde la co-
-ta de cumbre 26,70 m. 7-8 Línea recta que
-une las cotas
-de cumbre 32,50
-m. y 26,70 m.
-9 Intersección entre perpen-
-dicular bajada al eje del
-río Andalién desde la cota
-de cumbre 26,70 m. con eje
-río Andalién. 8-9 Perpendicular
-bajada al eje
-del río Anda-
-lién desde la
-cota de cumbre
-26,70 m.
+2 Intersección de la
+línea oficial poniente
+de la Avda. Jorge
+Alessandri con la
+prolongación del eje
+del camino al río
+Andalién proyectado. 1-2 Línea oficial
+poniente de la
+Avda. Jorge
+Alessandri,
+Correspondiente
+al límite comunal
+entre Concepción y
+Talcahuano en el
+Tramo respectivo.
+3 Intersección de la
+prolongación del eje
+del camino proyectado
+al río Andalién con el
+eje río Andalién. 2-3 Eje del camino
+proyectado al río
+Andalién y sus
+prolongaciones en
+ambos extremos,
+correspondiente al
+límite comunal entre
+Concepción y Talcahuano
+en el tramo respectivo.
+3-10 Eje del río Andalién.
+4
+3-4
+5
+4-5
+6
+5-6
+7
+6-7
+8
+7-8
+9
+. 8-9
 10 Intersección de eje río
 Andalién con línea fé-
-rrea Concepción-Penco. 9-10 Eje río Anda-
-lién.
+rrea Concepción-Penco. 9-10 Eje río Andalién.
 11 Intersección de línea fé-
 rrea Concepción-Penco con
 Límite Comunal Concepción-
