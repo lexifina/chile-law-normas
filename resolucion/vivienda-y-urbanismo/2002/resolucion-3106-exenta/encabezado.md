@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº514 EXENTA, DE 2002, EN RELACION MONTO DE SUBSIDIO DISTRIBUIDO A CADA REGION EN EL LLAMADO FONDO CONCURSABLE PARA PROYECTOS HABITACIONALES SOLIDARIOS
+Santiago, 13 de agosto de 2002.- Hoy se resolvió lo que sigue:
+Núm. 3.106 exenta.- Visto: El D.S. Nº155 (V.y U.), de 2001 que reglamenta el otorgamiento de Subsidios Habitacionales modalidad Fondo Concursable para Proyectos Habitacionales Solidarios; la letra c) de la glosa 05 asociada al Subtítulo 33 Item 85, de la partida 18 de la ley 19.774 de Presupuestos del Sector Público para el año 2002, la resolución exenta Nº 3.687 de los Ministerios de Hacienda y de Vivienda y Urbanismo, de fecha 26 de diciembre de 2001; la resolución exenta Nº514, de este Ministerio de fecha 18 de febrero de 2002, publicada en el Diario Oficial el 22 de febrero de 2002; y,
+Considerando: El proceso de selección efectuado conforme a lo dispuesto en la resolución exenta Nº514, de fecha 18 de febrero de 2002, que determina una nueva distribución regional de recursos, dicto la siguiente:
+R e s o l u c i ó n:
