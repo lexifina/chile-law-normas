@@ -1,0 +1,1 @@
+Artículo transitorio.- A las organizaciones de pescadores artesanales que tengan el convenio de uso firmado a la entrada en vigencia de esta ley, la exigencia del pago de la patente entrará a regir al cuarto año de la celebración de dicho convenio.".
