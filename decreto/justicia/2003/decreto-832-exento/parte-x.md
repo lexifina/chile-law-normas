@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva del Rodeo Chileno Maipo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº755, con fecha 6 de agosto de 2002, ante el Notario Público Interino de Buin, don Hernán Rodrigo Cárdenas Sepúlveda.
