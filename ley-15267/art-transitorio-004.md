@@ -1,0 +1,1 @@
+Artículo 4º.- Facúltase al Presidente de la República para fijar en texto aparte, que llevará número de ley, las disposiciones sobre impuestos de timbres, estampillas y papel sellado, contenidas en esta ley.
