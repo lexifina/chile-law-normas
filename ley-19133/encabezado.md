@@ -1,0 +1,3 @@
+INTERPRETA ARTICULO 7° DEL DECRETO LEY N° 3.058, DE 1979, Y MODIFICA OTRAS DISPOSICIONES DEL MISMO Y DE LA LEY N° 18.863, SOBRE REMUNERACIONES DEL PODER JUDICIAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
