@@ -1,0 +1,3 @@
+Certificado
+Certifico que por Resolución Nº E-139-97, de fecha 8 de mayo de 1997, se autorizó la reforma introducida a los estatutos de la Sociedad Inversiones Internacionales Bansander S.A., Filial de la Administradora de Fondos de Pensiones Bansander S.A., acordada en la Segunda Junta General Extraordinaria de Accionistas, celebrada en la ciudad de Santiago, el día 11 de abril de 1997, cuya acta se redujo a escritura pública con fecha 18 de abril de 1997, ante el Notario Público de Santiago, don Patricio Raby Benavente.
+Santiago, 12 de mayo de 1997.- Julio Bustamante Jeraldo, Superintendente.
