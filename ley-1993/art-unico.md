@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta hasta la cantidad de cincuenta i seis mil doscientos pesos para terminar la construccion de un almacen en los Arsenales de Guerra.
