@@ -1,0 +1,6 @@
+1.- Otórgase el "Premio Subteniente Luis Cruz Martínez", correspondiente al año 1987, a las siguientes personas:
+- A don Roberto Silva Valenzuela, en su calidad de estudiante. egresado de educación media de la promoción 198B, por haber obtenido el más alto promedio de notas en los tres últimos años escolares, y - A don Osvaldo Ovalle Toledo, por haber alcanzado el puntaje más alto en la Prueba de aptitud Acad‚mica, correspondiente al Proceso de Admisión de Alumnos para el año acad‚mico 1987.
+2.- La Secretaria y Administración General del Ministerio de Educación Pública, a trav‚s de la Oficina de Presupuesto, pagará por una sola vez el galardón, equivalente a seis ingresos mínimos mensuales, a las personas enunciadas en el numeral anterior.
+3.- El gasto que demande el pago de este galardón, deberá imputarse al Presupuesto de la Secretaria y Administración General de la siguiente forma:
+09-01-01-25-31-010 "Premios Nacionales - Premio Luis Cruz Martínez".
+4.- Tienen derecho, además, a una Pensión de Gracia mensual, de acuerdo a lo dispuesto en los Decretos Leyes Nºs. 1.093/75, del Ministerio del Interior y No. 2.064/77. del Ministerio de Educación Pública, que se pagar por intermedio del Servicio de Tesorería
