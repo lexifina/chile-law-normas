@@ -1,0 +1,2 @@
+Artículo 30.- Las naves que naveguen en las zonas marítimas A3 y A4, utilizarán una combinación de dos métodos, como mínimo, de las opciones indicadas en el artículo anterior, que apruebe la Autoridad Marítima.
+No obstante, la Dirección General podrá eximir a un buque pesquero de la obligación de utilizar dos métodos, permitiendo que se utilice uno solo, teniendo en cuenta el tipo de buque y su modalidad operativa.

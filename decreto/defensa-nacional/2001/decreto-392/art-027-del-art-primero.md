@@ -1,0 +1,1 @@
+Artículo 27.- La programación, instalación, reparación y mantenimiento de radiobalizas de localización de siniestros (RLS), u otros equipos que formen parte del SMSSM, será atendido por Entidades Técnicas reconocidas por la Dirección General.

@@ -1,0 +1,1 @@
+Artículo 70º.- Las interferencias producidas por estaciones internacionales que afecten a estaciones costeras o naves nacionales, serán puestas en conocimiento de la Dirección General, a fin de seguir el procedimiento contemplado en caso de interferencia perjudicial en el Reglamento de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones.

@@ -1,0 +1,6 @@
+Artículo 4º.- Toda nave deberá estar provista de instalaciones radioeléctricas suficientes para satisfacer las prescripciones funcionales establecidas en el artículo precedente durante el viaje proyectado, las que deberán cumplir los siguientes requisitos:
+1.- Situada de modo que se garantice el mayor grado posible de seguridad y disponibilidad operacional.
+2.- Situada de modo que no sea perjudicado su funcionamiento por ninguna interferencia de origen mecánico, eléctrico o de otra índole; se garantice la compatibilidad electromagnética; y no se produzcan interacciones perjudiciales con otros equipos y sistemas.
+3.- Protegida contra los efectos perjudiciales del agua, las temperaturas extremas y otras condiciones ambientales desfavorables.
+4.- Provista de alumbrado eléctrico de funcionamiento seguro, permanentemente dispuesto e independiente de las fuentes de energía eléctrica principal y de emergencia, que sea suficiente para iluminar adecuadamente los mandos necesarios para la operación de los equipos radioeléctricos.
+5.- Marcada con el distintivo de llamada, la identidad de la estación del buque u otros códigos apropiados para la utilización de la estación radioeléctrica, claramente visibles desde la posición de operar los equipos.

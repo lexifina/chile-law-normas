@@ -1,0 +1,2 @@
+Artículo 52º.- El Capitán y todas las personas que puedan tener conocimiento del texto, o simplemente de la existencia de radiotelegramas o de cualquier otro informe obtenido por medio del servicio de radiocomunicaciones, tienen la obligación de guardar y garantizar el secreto de la correspondencia.
+Queda prohibida la interceptación, sin autorización, de radiocomunicaciones no destinadas al uso público general.

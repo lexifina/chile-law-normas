@@ -1,0 +1,1 @@
+Artículo 12º.- La alimentación de los equipos radioeléctricos que no sean parte del equipamiento reglamentario del buque, no podrá afectar en ningún caso la capacidad de la o las fuentes de energía de reserva indicadas en el artículo 18º del presente Reglamento. Estos equipos se conectarán a una antena distinta.
