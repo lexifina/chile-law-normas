@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Turístico Frutillar", con domicilio en la provincia de Llanquihue Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de marzo y 22 de octubre de 1985, ambas otorgadas ante el Notario Público de Llanquihue (Puerto Montt), don Heriberto Barrientos Bahamonde.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
