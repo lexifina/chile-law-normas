@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese en el Diario Oficial e insértese en el Boletín Oficial de Carabineros de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- René Salamé Martin, Ministro de Educación Pública.
+Lo que se transcribe para su conocimiento.- Miguel E. Moore Barrera, Coronel de Carabineros, Subsecretario de Carabineros.
