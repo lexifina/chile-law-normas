@@ -1,5 +1,4 @@
-ARTICULO 21°.- Una vez establecidos los resultados de los eventos deportivos, se procederá por el Sistema de Computación a seleccionar las apuestas ganadoras.
-Para tal efecto se asignará un punto a cada pronóstico correcto y se considerarán ganadoras de primera puntuación aquellas apuestas que reúnan trece puntos; en su defecto a las que obtengan doce puntos y en defecto de éstas, a las que obtengan once. Lo dispuesto en este inciso se entenderá sin perjuicio de las facultades conferidas a Polla por el artículo 35° del presente Reglamento.
-Se declarará desierto el concurso si no hubiere en él apuestas que reúnan el mínimo de once aciertos.
-No se pagarán premios cuyos montos sea inferiores al valor de la apuesta máxima.
-En los eventos de haber sido declarado desierto el concurso o no proceder el pago conforme al inciso anterior, los montos destinados a premios incrementarán el fondo a que se refiere el inciso segundo del artículo 29°
+ARTICULO 21°.- Una vez establecidos los resultados de los eventos deportivos, se procederá por el sistema de computación a seleccionar las apuestas ganadoras.
+Para tal efecto, se asignará un punto a cada pronóstico correcto y se considerarán ganadoras de primera puntuación aquellas apuestas que acierten la totalidad de los resultados de los eventos establecidos en cada concurso. Lo dispuesto en este inciso se entenderá sin perjuicio de las facultades conferidas a Polla Chilena de Beneficencia S.A. por el artículo 35° del presente Reglamento.
+En caso de no existir ganadores que acierten la totalidad de los resultados el monto de premios correspondiente se acumulará para el concurso siguiente, y, así sucesivamente, hasta que hubiese ganadores.
+No se pagarán premios cuyos montos sean inferiores al valor de la apuesta máxima.
