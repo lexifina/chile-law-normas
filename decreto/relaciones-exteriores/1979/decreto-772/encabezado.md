@@ -1,0 +1,4 @@
+APRUEBA LA CONVESION SOBRE MISIONES ESPECIALES, SUSCRITA EN LA CIUDAD DE NUEVA YORK, DURANTE EL XXIV PERÍODO DE SESIONES DE LA ASAMBLEA GENERAL DE LAS NACIONES UNIDAS
+NUM. 772.- Santiago, 15 de noviembre de 1979. - AUGUSTO PINOCHET UGARTE, Presidente de la República de Chile.
+Por cuanto, con fecha 16 de diciembre de 1969, se suscribió en la ciudad de Nueva York, durante el XXIV período de sesiones de la Asamblea General de las Naciones Unidas, la Convención sobre las Misiones Especiales, cuyo testo íntegro y exacto se acompaña,
+Y por cuanto, dicha Convención ha sido aceptada por mí, previa aprobación de la Honorable Junta de Gobierno de la República, según consta en el decreto ley 2.828, de 24 de julio de 1979 , y que con fecha 19 de octubre de 1979, el Gobierno de la República de Chile depositó ante el Secretario General de la Organización de Naciones Unidas el Instrumento de Adhesión de dicha Convención.
