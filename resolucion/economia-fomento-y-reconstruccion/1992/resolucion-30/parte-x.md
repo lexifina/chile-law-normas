@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios de Salud de los Educadores de Chile y Afines Limitada, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad que se contiene en el acta constitutiva protocolizada el día 22 de Enero de 1992, ante don Eduardo Pinto Peralta, Abogado, Notario Público de la 4a. Notaría de Santiago y agregada al final del respectivo registro bajo el número 732.
