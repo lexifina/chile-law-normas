@@ -1,0 +1,1 @@
+Artículo 18º: Corresponderá al Consejo Administrativo, determinar los procedimientos y documentos que los afiliados deberán presentar para la obtención de cualquier beneficio establecido en este reglamento.
