@@ -1,0 +1,1 @@
+Artículo 2°- El personal actualmente en servicio en el Departamento del Empleo y de la Mano de Obra, podrá ocupar en propiedad cargos en el Servicio Nacional del Empleo aún cuando no reúna los requisitos establecidos por este decreto.
