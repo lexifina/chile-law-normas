@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese en el Diario Oficial e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Nicanor Díaz Estrada, General de Brigada Aérea, Ministro del Trabajo y Previsión Social.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Humberto Pizarro Biron, Subsecretario de Previsión Social.
