@@ -1,0 +1,1 @@
+Artículo único. Concédese a la Sociedad "Club Union" de Talca el permiso requerido por el artículo 556 del Código Civil para conservar, durante treinta años, la propiedad del bien raiz que posee en el costado poniente de la plaza principal de Talca.
