@@ -1,0 +1,1 @@
+Suspéndese la aplicación del requisito de antigüedad a que se hace referencia en el artículo 35° del DS No. 163/84, modificado por DS N°s. 114/85 y 27/87, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, hasta el 31 de marzo de 1991.
