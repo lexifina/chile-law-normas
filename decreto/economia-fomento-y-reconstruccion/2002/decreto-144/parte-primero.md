@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a GasAustral S.A., R.U.T. Nº 96.867.540-0, concesión definitiva, para establecer, operar y explotar el servicio público de distribución de gas de red en las ciudades de Coihaique, Puerto Aisén y Puerto Chacabuco, en la XI Región, en la zona definida en el artículo cuarto de este decreto.
