@@ -1,0 +1,3 @@
+ADELANTA PAGO DE REAVALUOS DE BIENES RAICES NO AGRICOLAS
+Núm. 062/D/018.- Puerto Melinka, 14 de mayo de 1996.- Vistos: El acta de reunión extraordinaria N° 189 del H. Concejo Municipal de Guaitecas, de fecha 03-04-96, la Ley N° 19.380 de Reavalúos de Bienes Raíces no Agrícolas, publicada en el Diario Oficial de fecha 31.03.95; La sesión extraordinaria de fecha 14 de mayo de 1996, del H. Concejo Municipal, en que se acuerda por unanimidad adelantar la fecha de vigencia del reavalúo; y las facultades que me confiere la Ley N° 18.695/88, Orgánica Constitucional de Municipalidades de la República;
+Decreto:
