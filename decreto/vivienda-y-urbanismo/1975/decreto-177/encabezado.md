@@ -1,0 +1,4 @@
+APRUEBA LA MODIFICACION AL PLAN REGULADOR Y ORDENANZA LOCAL VIGENTES DE LA COMUNA DE QUILPUE
+Santiago, 30 de Abril de 1975.- Hoy se decretó lo que sigue:
+Núm. 177.- Vistos: lo dispuesto en los artículos 2 y 3 de la ley Nº 16.391; artículo 1º, párrafo XI, Nº 2, de la ley Nº 16.436; artículos 92 y 97 del decreto supremo de 1963, Ley General de Construcciones y Urbanización; 550 de la Ordenanza General de Construcciones y Urbanización, modificado por el decreto supremo Nº 562, de 28 de Octubre de 1974; resolución municipal Nº 358, de 19 de Noviembre de 1974, de la I. Municipalidad de Quilpué; oficio Ord. Nº 37, de 11 de Marzo de 1975, del señor Arquitecto Jefe de Planificación del Desarrollo Urbano Regional de Valparaíso; oficio Or. Nº 386, de 15 de Abril de 1975, del señor Director de Planificación del Desarrollo Urbano, y demás antecedentes que se acompañan.
+Decreto:
