@@ -1,0 +1,9 @@
+APRUEBA PLAN REGULADOR COMUNAL DE LAJA
+Núm. 41.- Concepción, 25 de Octubre de 1989.- Vistos:
+a) El Oficio Ordinario (SRP) No. 626 de fecha 03.03.87, del Sr. Intendente de la Región del Bío Bío que autoriza a la I. Municipalidad de Laja para contratar el Estudio "Plan Regulador Comunal de Laja".
+b) El Convenio de Asistencia Técnica suscrito entre la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío y la I. Municipalidad de Laja para los efectos de asesorar técnicamente a esa Municipalidad en el Estudio Plan Regulador Comunal de Laja.
+c) La aprobación por Acuerdo del Consejo de Desarrollo Comunal (CODECO) de Laja el que consta en el Acta de la Decimoprimera Sesión del citado organismo con fecha 08 de Agosto de 1989, que se acompaña. d) El Decreto Alcaldicio No. 677 de fecha 09.08.89, de la I. Municipalidad de Laja que aprueba el Estudio Plan Regulador Comunal de la citada ciudad.
+e) El Ordinario No. 833 de fecha 29 de Agosto de 1989 de Alcalde de la I. Municipalidad de Laja, mediante el cual remite a esta Secretaría Regional Ministerial de Vivienda y Urbanismo los demás antecedentes relativos al Plan Regulador Comunal de Laja.
+f) El Memorándum No. 079 de fecha 29 de Septiembre de 1989 del Departamento de Desarrollo Urbano e Infraestructura de esta Secretaría Regional Ministerial por el que se adjunta el Informe Técnico del 28.09.89 que informa favorablemente el Proyecto Plan Regulador Comunal de Laja.
+g) Lo dispuesto en los artículos 4° 41° 42° 43° y 44° del DFL No. 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones, en el Decreto Ley No. 1.305 de 1976, en los Decretos Supremos No. 397 de 1976 y No. 16 de 1989, ambos de Vivienda y Urbanismo y en la resolución No. 1.050 de fecha 31.07.80 de Contraloría General de la República.
+Resolución
