@@ -26,10 +26,10 @@ Sello b): ''$450''; ''SIR
 ROBERT BADEN POWELL''.
 2.- Autorízase la emisión y confección de las siguientes especies filatélicas alusivas a la emisión postal contemplada en el punto Nº 1 precedente.
 Hojita block souvenir:
-Valor :$1.500 cada uno (exento de IVA).
+Valor :$2.500 (exento de IVA).
 Tirada :7.500 ejemplares.
-Dimensiones del block :120 mm de ancho por 100 mm de
-alto.
+Dimensiones del block :120 mm de ancho por 100 mm
+de alto.
 Impresión :Offset.
 Colores :Cuatricromía.
 Diseño :Emilio Martín Schneider.
