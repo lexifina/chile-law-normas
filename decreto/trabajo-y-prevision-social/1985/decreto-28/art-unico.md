@@ -1,0 +1,3 @@
+Artículo único.- Introdúcese la siguiente modificación al decreto supremo Nº 187, de 30 de Julio de 1971, de la Subsecretaría de Previsión Social del Ministerio del Trabajo y Previsión Social, que aprobó el reglamento para el otorgamiento de préstamos de asistencia social a las montepiadas de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado:
+Reemplázase el artículo 3º por el siguiente:
+"Artículo 3º.- El H. Consejo de la Caja fijará el monto de los préstamos de acuerdo con las disponibilidades presupuestarias, el que no podrá exceder de un ingreso mínimo. De igual manera, podrá restringir a determinadas épocas la admisión de solicitudes de acuerdo con dichas disponibilidades."
