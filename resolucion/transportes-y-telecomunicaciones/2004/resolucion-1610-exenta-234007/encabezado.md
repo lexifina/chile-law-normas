@@ -1,0 +1,4 @@
+DETERMINA PERIODO PARA LA RECEPCION DE SOLICITUDES DE AUTORIZACION DE TALLERES Y ENTIDADES CERTIFICADORAS DE BOMBAS INYECTORAS DE BUSES
+Núm. 1.610 exenta.- Santiago, 24 de diciembre de 2004.- Visto: La ley Nº 18.059; el artículo 3º de la ley 18.696, el decreto supremo Nº 24, de 1989, del Ministerio de Transportes y Telecomunicaciones, la resolución Nº 15, de 1992, modificada por la resolución Nº 61/2003, ambas del citado Ministerio y las demás normas que resulten aplicables.
+Considerando: Que corresponde a esta Secretaría Regional Metropolitana, de conformidad con la resolución Nº 61/2003, citada en el Visto, publicar las fechas correspondientes al período de recepción de solicitudes de autorización de talleres y entidades encargados de la certificación de bombas inyectoras de los buses con motor diesel.
+Resuelvo:
