@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena, a don Raúl Federico Hidalgo Guerrero, RUT No. 2.943.780-7.
