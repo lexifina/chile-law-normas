@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 31 de diciembre de 2001, a la Dra. Meylin Kong García, RUN. 7.224.441-9, Subdirectora Médica del Servicio de Salud Atacama, 33 horas titular, como Secretario Regional Ministerial de Salud de la III Región, en calidad de subrogante, en ausencia o impedimento del titular.
+2.- Declárase que el Secretario Regional Ministerial de Salud Subrogante, asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
