@@ -1,0 +1,3 @@
+DEROGA EL INCISO 3.o DEL ARTICULO 114 del CODIGO DE MINERIA, Y ESTABLECE DISPOSICIONES RELACIONADAS CON PERTENENCIAS MINERAS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
