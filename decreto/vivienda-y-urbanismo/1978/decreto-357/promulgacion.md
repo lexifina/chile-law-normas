@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Edmundo Ruiz Undurraga, Ministro de Vivienda y Urbanismo.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.- Mónica Madariaga Gutiérrez, Ministro de Justicia.
-Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Bernardo Garrido Valenzuela, Ministro de Fe.
