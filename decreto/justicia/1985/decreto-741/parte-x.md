@@ -1,0 +1,2 @@
+Acéptase la renuncia presentada a sus funciones como miembro del Consejo de Estado, a doña Adriana Olguín Buche, designada en su calidad de representante de las actividades profesionales colegiadas del país, por decreto N° 368, de 2 de Mayo de 1984.
+Desígnase en reemplazo de doña Adriana Olguín Buche, a don Modesto Collados Núñez, en su calidad de representante de las actividades profesionales colegiadas del país.
