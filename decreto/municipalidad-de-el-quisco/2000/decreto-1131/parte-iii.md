@@ -1,0 +1,1 @@
+III. Publíquese en un diario de reconocida circulación en la provincia; transcríbase a todas las unidades municipales, juzgados de Policía Local, Jefatura Zonal de Carabineros, Prefectura de San Antonio, Comisaría de Algarrobo y Tenencia de El Quisco.
