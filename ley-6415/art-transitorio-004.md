@@ -1,0 +1,1 @@
+Artículo 4.o En los puertos donde existan obras portuarias de carga y descarga de propiedad fiscal con capacidad suficiente para atender cumplidamente al movimiento marítimo comercial de la respectiva zona de atracción, no podrán hacerse concesiones de muelles y no se renovarán a su expiración las que están actualmente vigentes.
