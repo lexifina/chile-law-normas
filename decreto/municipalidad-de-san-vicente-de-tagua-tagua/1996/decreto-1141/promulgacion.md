@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, transcríbase al Juzgado de Policía Local, a la Sexta Comisaría de Carabineros de San Vicente de Tagua Tagua y a los Departamentos Municipales.- René Leyton Leyton, Alcalde.- Omar Ramírez Véliz, Secretario.
