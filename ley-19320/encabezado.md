@@ -1,0 +1,2 @@
+SUSTITUYE ARTICULO 26 DE LA LEY N° 16.466 Y MODIFICA DECRETO CON FUERZA DE LEY N° 2, DE 1990, DEL MINISTERIO DE DEFENSA NACIONAL, SUBSECRETARIA DE CARABINEROS Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
