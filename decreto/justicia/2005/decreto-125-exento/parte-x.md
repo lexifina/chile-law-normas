@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Amistad Chileno Tailandesa", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de diciembre de 2003, 16 y 17 de noviembre de 2004, otorgadas en la Notaría Pública de Santiago, de don Alberto Mozó Aguilar.
