@@ -1,0 +1,2 @@
+Tercero.- Establécese para el año agrícola 1979-1980, como derecho anual para mantener la vigencia de la inscripción en el Registro de Propiedad de Variedades o Cultivares, el equivalente a 1,5 Unidades Tributarias.
+Estos derechos serán recaudados por la Tesorería del Servicio Agrícola y Ganadero para ser ingresados en el Presupuesto Anual del mismo Servicio y sólo podrán ser utilizados en beneficio del Registro de Propiedad de Variedades o Cultivares.
