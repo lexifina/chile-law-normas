@@ -1,0 +1,3 @@
+ACLARA DISPOSICIONES LEY N° 17.272 Y RECONOCE TIEMPO A ASISTENTES SOCIALES DE JUZGADOS DE MENORES
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
