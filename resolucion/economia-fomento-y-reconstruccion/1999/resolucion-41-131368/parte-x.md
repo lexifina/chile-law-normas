@@ -1,1 +1,0 @@
-Por resolución Nº41, de 20 de enero de 1999, de esta Subsecretaría, modifícase la resolución Nº1.216, de 1998, de esta Subsecretaría, que autorizó a PESQUERA CORONEL S.A., para ampliar actividades pesqueras extractivas con la nave ''Don Fernando'', en el sentido de incluir en su numeral 3º letra c) lo siguiente: Anchoveta.
