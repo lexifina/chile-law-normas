@@ -1,0 +1,7 @@
+ESTABLECE CUOTA DE CAPTURA DE CONGRIO DORADO EN EL AREA DE AGUAS INTERIORES NORTE
+Núm. 588 exento.- Santiago, 13 de agosto de 1997.- Visto: Lo informado por la Subsecretaría de Pesca en Memorándum Técnico (R. Pesq.) Nº 33 de 12 de agosto de 1997, del Departamento de Pesquerías; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; la Ley Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. Nº 5 de 1983; los Decretos Supremos Nº 654 y Nº 2.012, ambos de 1994, del Ministerio del Interior; el D.S. Nº 445 de 1989 y el Decreto exento Nº 364 de 1996, ambos del Ministerio de Economía, Fomento y Reconstrucción; la Resolución Nº 520, de 1996, de la Contraloría General de la República; la comunicación previa al Consejo Zonal de Pesca de la X y XI Regiones.
+Considerando:
+Que el Decreto exento Nº 364 de 1996, del Ministerio de Economía, Fomento y Reconstrucción estableció para 1997, una cuota global anual de captura de Congrio dorado Genypterus blacodes, de 260 toneladas para el área de pesca denominada Aguas Interiores Norte, la que se encuentra copada.
+Que el artículo 3º letra c) del D.S. Nº 430, de 1991, citado en Visto establece la facultad y el procedimiento para fijar cuotas globales anuales de captura en un área determinada.
+Que se ha comunicado previamente esta medida de administración al Consejo Zonal de Pesca de la X y XI Regiones.
+D e c r e t o:
