@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios y Capacitación Mar Chile Siglo XXI", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 16 de noviembre de 1989 y 26 de julio de 1990, otorgadas ante el Notario Público de Concepción, don Francisco Molina Valdés.
