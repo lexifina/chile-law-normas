@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 93, de 26 de enero de 2001, en el sentido de dejar establecido que don Gonzalo Torre Griggs (RUN Nº 10.719.818-0), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
