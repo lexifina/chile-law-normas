@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Promoción de la Educación y Desarrollo Sindical CEDUC", que también podrá usar la sigla "CEDUC", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de Diciembre de 1990 y 30 de Julio de 1991, otorgadas ante el Notario Público de Santiago, don Enrique Morgan Torres.
