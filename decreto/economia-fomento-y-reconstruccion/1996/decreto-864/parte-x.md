@@ -1,0 +1,1 @@
+Derógase los Decretos Supremos Nº 112, de 1984, Nº 6, de 1985 y Nº 243, de 1986, todos del Ministerio de Economía, Fomento y Reconstrucción, en virtud de los informes técnicos y normas legales y reglamentarias citadas en Visto.
