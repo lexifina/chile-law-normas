@@ -1,0 +1,1 @@
+Y por cuanto, he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévase a efecto como ley de la República a diecisiete de Enero de mil novecientos treinta y cuatro. - ARTURO ALESSANDRI. - Matias Silva.
