@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Diego de Almagro", con domicilio en la provincia de Chañaral, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 7, con fecha 13 de octubre de 2003, ante el Notario Público de El Salvador don Felipe Villarino Krumm.
