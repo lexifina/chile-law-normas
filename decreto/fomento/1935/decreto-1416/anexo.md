@@ -2,10 +2,10 @@ REGLAMENTO ORGANICO DE LA CAJA DE RETIROS Y DE PREVISION SOCIAL DE LOS FERROCARR
 TITULO I
 De la organización de la Caja
 Párrafo I.- Disposiciones Generales
-Art. 1º De acuerdo con lo dispuesto en el decreto N° 205, de fecha 21 de Enero de 1927, se reorganiza la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado, en conformidad a las leyes de su creación y a las disposiciones del presente Reglamento.
+Artículo 1º De acuerdo con lo dispuesto en el decreto N° 205, de fecha 21 de Enero de 1927, se reorganiza la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado, en conformidad a las leyes de su creación y a las disposiciones del presente Reglamento.
 Art. 2º La Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado es persona jurídica, pudiendo por lo tanto, ejercer derechos y contraer obligaciones civiles y ser representada judicial y extra judicialmente, conforme a lo dispuesto en el artículo 545 del Código Civil.
-Sin embargo, la Caja no podrá adquirir para sí y a títulos oneroso, otros bienes inmuebles que los necesarios para el funcionamiento de sus distintos servicios, debiendo en todo caso, autorizarse la adquisición o la venta por el Supremo Gobierno.
-El Consejo de Administración podrá, no obstante, autorizar la adjudicación a la Caja de inmuebles pertenecientes a sus deudores morosos en las cobranzas judiciales seguidas contra éstos cuando razones de manifiesta conveniencia así lo aconsejaren. (1).
+Sin embargo la Caja no podrá adquirir para sí y a títulos onerosos otros bienes inmuebles que los necesarios para el funcionamiento de sus distintos servicios, debiendo autorizarse la adquisición por el Supremo Gobierno.
+El Consejo de Administración podrá no obstante, autorizar la adquisición a la Caja de inmuebles pertenecientes a sus deudores morosos en las cobranzas judiciales seguidos contra éstos, cuando razones de manifiesta conveniencia así lo aconsejaren, y la enajenación de los mismos inmuebles en las condiciones que en cada caso se establezcan por dicho Consejo.
 Art. 3º La Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado está exenta de pago de derechos judiciales y de todo impuesto fiscal y municipal. (2).
 Art. 4º El domicilio legal de la Caja de Retiro y de Previsión Social de los Ferrocarriles del Estado es la ciudad de Santiago.
 La administración de la Caja tiene su asiento principal en la ciudad de Santiago, pudiendo en casos calificados y previa aprobación del Supremo Gobierno, establecer oficinas sucursales en otras ciudades de la República.
@@ -28,8 +28,7 @@ El monto total de cada una de estas inversiones será fijado por el Consejo de A
 No obstante, las inversiones en adquisición y edificación de propiedades no podrán exceder del 70 por ciento del total de los ingresos líquidos anuales.
 Art. 10. Cada tres meses, o antes si la Administración de la Caja así lo acordare, se hará la colocación de fondos en los títulos o letras a que se refiere el segundo inciso del artículo precedente.
 Para este efecto, la administración de la Caja podrá adquirir los valores directamente en plaza.
-Art. 11. Los valores mobiliarios adquiridos por la Caja quedarán en custodia en la propia Caja, en un Banco de primera clase o en la Caja de Crédito Hipotecario.
-(5).
+Art. 11. Los valores mobiliarios adquiridos por la Caja, quedarán en custodia en la propia Caja, en un Banco de 1.a clase, en la Caja de Crédito Hipotecario o en la Caja de Amortización.
 Art. 12. Los fondos de la Caja que estén disponibles, mientras se procede a su inversión o colocación, se mantendrán depositados en los Bancos que al efecto designe la Dirección de la Caja.
 Art. 13. Las Empresas de los Ferrocarriles del Estado estarán obligadas a suministrar los documentos, datos o informaciones que requiera el desarrollo de las operaciones de la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado.
 Art. 14. Es obligación de las Empresas dar a los empleados de la Caja de Retiros todas las facilidades necesarias para el mejor desempeño de las comisiones de servicio que se les confieran por la Dirección de la institución y principalmente, las que tengan por objeto controlar la recaudación de las entradas, la atención de los juicios y, de las operaciones sobre compraventa de propiedades raíces y la propaganda del ahorro y de la previsión voluntaria.
@@ -49,8 +48,7 @@ Art. 17. Tendrán derecho a hacer imposiciones voluntarias en las diversas secci
 4º Los empleados de la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado, conforme a lo dispuesto en el inciso 2º del artículo 21 de la ley N° 3,379.
 Los empleados, obreros y trabajadores que siendo imponentes obligatorios se hubieren hecho a la vez imponentes voluntarios, en conformidad al N° 1, tendrán derecho a conservar esta calidad mientras mantengan vigentes sus cuentas de ahorro en el Departamento de Previsión Social, aún cuando dejen de pertenecer al servicio de la Empresa.
 De igual derecho gozarán los egresados de los FF.CC. que hubieren adquirido la calidad de imponentes voluntarios al liquidar sus fondos de retiro en la forma establecida en el artículo 35 del este Reglamento.
-Todo lo cual se entiende sin perjuicio del derecho de la Caja para cancelar con motivos fundados, la cuenta del imponente voluntario, previo acuerdo del Consejo.
-(7).
+Todo lo cual se entiende sin perjuicio del derecho de la Caja para cancelar con motivos fundados, la cuenta del imponente voluntario, previo acuerdo del Consejo. (7).
 Párrafo III
 De la formación y aplicación de los fondos generales de retiros y de previsión social de la Caja
 Art. 18. El fondo general de retiros se formará con los siguientes recursos y arbitrios:
@@ -80,14 +78,17 @@ Art. 21. El fondo general de previsión social se constituirá con los siguiente
 Art. 22. De los ingresos anuales del fondo general de previsión social se deducirán, en primer término, las siguientes partidas:
 1º El 10% para la constitución de un fondo de reserva, hasta completar la cantidad que fije el Presidente de la República, a propuesta de la administración de la Caja. Este fondo de reserva se destinará a responder de las pérdidas que pudieran producirse en las inversiones o colocaciones de los depósitos voluntarios que se hagan en el Departamento de Previsión Social.
 Dicho fondo se invertirá exclusivamente en valores mobiliarios, en la misma forma señalada en el artículo 9º y sus intereses acrecerán al mismo, aún después de completada la suma fijada por el Supremo Gobierno.
-2º La tercera parte de los sueldos del personal y demás gastos de administración de la Caja; y 3º La contribución para fondos de retiros de los empleados de la Caja, a que se refiere el inciso 2º del número 4º del artículo 18 de este Reglamento.
+2º La tercera parte de los sueldos del personal y demás gastos de administración de la Caja; y
+3º La contribución para fondos de retiros de los empleados de la Caja, a que se refiere el inciso 2º del número 4º del artículo 18 de este Reglamento.
 Art. 23. Hechas las deducciones e inversiones indicadas en los artículos anteriores, el sobrante del fondo general de previsión se aplicará en el orden de preferencia que se señala, a los siguientes objetos:
 1º Al pago de asignaciones mortuorias a las familias de los imponentes fallecidos estando al servicio de la Empresa o jubilados;
-2º Al abono de intereses sobre las cuentas de ahorro voluntario, a la tasa mínima legal del 5%, y 3º A los demás objetos atribuidos especialmente por la ley al fondo general de previsión, los que se especifican en seguida:
+2º Al abono de intereses sobre las cuentas de ahorro voluntario, a la tasa mínima legal del 5%, y
+3º A los demás objetos atribuidos especialmente por la ley al fondo general de previsión, los que se especifican en seguida:
 a) A bonificar el interés de las cuentas de ahorro voluntario;
 b) A bonificar el interés de las cuentas de jubilados;
 c) A bonificar las pensiones voluntarias de retiros;
-d) A los subsidios extraordinarios, suplementos de renta, subvenciones y auxilios a que se refieren los números 3 al 7 del artículos 13 de la ley respectiva; y e) A efectuar amortizaciones extraordinarias en las deudas hipotecarias contraídas por sus imponentes, en caso de que éstos hubieren fallecido, o se encontraren cesantes o imposibilitados para el trabajo, y, lo acuerde así el Consejo en razón de la aflictiva situación económica de los mismos. (8).
+d) A los subsidios extraordinarios, suplementos de renta, subvenciones y auxilios a que se refieren los números 3 al 7 del artículos 13 de la ley respectiva; y
+e) A efectuar amortizaciones extraordinarias en las deudas hipotecarias contraídas por sus imponentes, en caso de que éstos hubieren fallecido, o se encontraren cesantes o imposibilitados para el trabajo, y, lo acuerde así el Consejo en razón de la aflictiva situación económica de los mismos. (8).
 Los fondos disponibles para atender a los distintos objetos señalados en este artículo se distribuirán prudencialmente en el presupuesto anual, asignando a cada partida la cuota correspondiente.
 Art. 24. Las cantidades que no se inviertan dentro del año en los objetos señalados en el artículo anterior, se aplicarán a la organización y atención de los demás servicios de previsión social que se establezcan por la administración de la Caja, de acuerdo con los reglamentos respectivos.
 TITULO II
@@ -96,7 +97,8 @@ Párrafo I
 De la formación del fondo de retiro individual
 Art. 25. El Haber de la cuenta de fondo de retiro de cada imponente obligatorio, en el Departamento de Retiros de la Caja, se formará con las siguientes partidas:
 1º Con las cantidades descontadas durante el año de los sueldos, jornales y gratificaciones, con arreglo a lo dispuesto en los números 1, 2 y 3 del artículo 18 de este Reglamento.
-2º Con los intereses que devenguen durante el año las cantidades señaladas en el número anterior; y 3º Con los intereses producidos durante el año por las cantidades acumuladas, los que se calcularán a base de la capitalización anual y a la tasa que anualmente se fije por la administración de la Caja.
+2º Con los intereses que devenguen durante el año las cantidades señaladas en el número anterior; y
+3º Con los intereses producidos durante el año por las cantidades acumuladas, los que se calcularán a base de la capitalización anual y a la tasa que anualmente se fije por la administración de la Caja.
 Art. 26. La acumulación de la cuenta de fondo de retiro de cada imponente obligatorio, en el Departamento de Retiros de la Caja, se formará con las siguientes partidas:
 1º Con las cantidades que cada año se asignen a la cuenta del imponente conforme a la distribución indicada en el inciso 2º del artículo 19 del presente Reglamento; y
 2º Con los intereses producidos durante el año por las cantidades acumuladas, los que se calcularán en la misma forma y condición que los señalados en el N° 3º del artículo anterior.
@@ -107,22 +109,20 @@ Art. 28. En el Departamento de Retiros de la Caja se llevará a cada imponente o
 Art. 29. La Dirección de la Caja, con fecha 1º de Julio de cada año, hará practicar una liquidación general de las cuentas de fondo de retiros, y dará a conocer, por medio de una circular detallada, el último estado de la cuenta individual de fondo de retiro que arroja la liquidación a cada uno de los imponentes obligatorios. (9).
 Párrafo II
 De la devolución del fondo de retiro individual
-Art. 30. El imponente no podrá ser privado en ningún caso de las sumas descontadas de sus sueldos, jornales y gratificaciones a que se refieren los Nºs.
-1º, 2º y 3º del artículo 18 de este Reglamento, y el derecho a disponer de ellas no tendrá otras limitaciones que las que la ley establece.
+Art. 30. El imponente no podrá ser privado en ningún caso de las sumas descontadas de sus sueldos, jornales y gratificaciones a que se refieren los Nºs. 1º, 2º y 3º del artículo 18 de este Reglamento, y el derecho a disponer de ellas no tendrá otras limitaciones que las que la ley establece.
 Art. 31. 1º) Cuando el imponente dejare de pertenecer a la Empresa, con 20 o más años de servicios, por cualquiera causa que no sea la separación con cargos de los señalados en el N° 4 de este artículo, tendrá derecho a recibir su fondo de retiro íntegro.
-2º) En el mismo caso, si el imponente tuviere menos de 20 años de servicios, y la causal de su salida no estuviere comprendida entre las que establecen los Nºs.
-3º y 4º, la liquidación de su cuenta de fondo de retiro se hará conforme a las reglas que siguen: (10).
+2º) En el mismo caso, si el imponente tuviere menos de 20 años de servicios, y la causal de su salida no estuviere comprendida entre las que establecen los Nºs. 3º y 4º, la liquidación de su cuenta de fondo de retiro se hará conforme a las reglas que siguen: (10).
 a) Si el imponente tuviere 5 o más años de servicios, pero menos de 20 años, recibirá todos sus haberes, y además el 5 por ciento de sus acumulaciones, multiplicado por el número de años completos de servicios que tuviere a la fecha de su retiro.
 b) Si el imponente tuviere un año o más de servicios, pero menos de 5 años, recibirá únicamente sus haberes; pero los intereses a que se refiere el número 3º del art. 25 se computarán en cambio a la tasa de intereses que rija para los depósitos a plazo en la Caja Nacional de Ahorros, aumentada en 2 por ciento a base de la capitalización anual.
 La diferencia resultante del cambio de tasa en los intereses, será de cargo a las acumulaciones de la misma cuenta de fondo de retiro.
 c) Si el imponente tuviere menos de un año de servicios recibirá únicamente su haber o sólo las cantidades señaladas en el número 1º del art. 25, si es que las solicitare antes de la liquidación general del año.
-3º Cuando el imponente deje de pertenecer al personal de los Ferrocarriles por jubilación, retiro obligatorio por razón de edad, supresión de empleo, renuncia exigida, enfermedad o invalidez que lo imposibilite absolutamente para el desempeño de sus funciones, o por otra causa ajena a su responsabilidad, tendrá derecho a recibir su fondo de retiro íntegro, cualquiera que sea el número de sus años de servicios.
-(11).
+3º Cuando el imponente deje de pertenecer al personal de los Ferrocarriles por jubilación, retiro obligatorio por razón de edad, supresión de empleo, renuncia exigida, enfermedad o invalidez que lo imposibilite absolutamente para el desempeño de sus funciones, o por otra causa ajena a su responsabilidad, tendrá derecho a recibir su fondo de retiro íntegro, cualquiera que sea el número de sus años de servicios. (11).
 4º Cuando el imponente deje de pertenecer al personal de los Ferrocarriles por separación o destitución motivada por causas que afecten a su honradez, o por haber ocasionado perjuicios a la Empresa, tendrá derecho a recibir solamente las sumas que se le hayan descontado de sus sueldos, jornales y gratificaciones, sin abono alguno de intereses.
 Para los efectos señalados en este número, la Dirección de la Caja, calificará, en cada caso en que la Empresa no lo declare explícitamente a la vista de los antecedentes proporcionados por la Empresa, si las causales de la separación o destitución del imponente, están afectas a lo dispuesto en este número.
-Art. 32. En caso de fallecimiento de un imponente, en servicio, su fondo de retiro se entregará íntegro a sus ligitimarios y al cónyuge sobreviviente, en conformidad a las leyes que reglan la sucesión intestada.
-Si el imponente fallecido no dejare cónyuge ni legitimario sus demás herederos abintestatos o testamentarios, con exclusión del Fisco, tendrán derecho solamente a los haberes de su fondo de retiro.
+Art. 32. En caso de fallecimiento de un imponente, en servicio, su fondo de retiro se entregará íntegro a sus ligitimarios y al cónyuge sobreviviente, y, a falta de éstos, a la sucesión ilegitima en conformidad a las leyes que reglan la sucesión intestada.
+Si el imponente fallecido no dejare cónyuge ni legitimario ni sucesión ilegítima sus demás herederos abintestatos o testamentarios, con exclusión del Fisco, tendrán derecho solamente a los haberes de su fondo de retiro.
 A falta de los herederos señalados en los incisos anteriores, su fondo de retiro íntegro, acrecerá por mitades a los fondos generales de retiros y de previsión social.
+La cuota de dicho fondo de retiro que ingrese a fondos generales de Previsión Social en virtud de lo dispuesto en el inciso anterior, podrá destinarse al pago de subsidios a las personas señaladas en el segundo inciso del artículo 78, siempre que se cumplan las condiciones que esta última disposición establece. Cuando la suma que se destine a estos subsidios no exceda de un mil pesos ($ 1,000), podrá pagarse de una sola vez; en caso de ser mayor, se pagará en forma de pensiones periódicas, cuyo monto determinará en cada caso el Consejo.
 Art. 33. En las liquidaciones practicadas conforme a los artículos 31 y 32, la parte del fondo de retiro que no le corresponda al imponente acrecerá también por mitades a los fondos generales de retiros y de previsión social.
 Art. 34. Si entre los herederos del imponente fallecido hubiere menores de dieciocho años de edad, la administración de la caja podrá reembolsar el fondo de retiro, comprendida la cuota del cónyuge, distribuyendo todo o parte de su valor, en forma de renta temporal pagadera hasta que todos los menores hayan cumplido la edad expresada.
 La distribución a que se refiere el inciso anterior, podrá declararse obligatoria en caso de que falte el cónyuge sobreviviente.
@@ -140,17 +140,18 @@ b) Ocupación o empleo que desempeñe o haya desempeñado en los Ferrocarriles d
 c) Años de servicios; y
 d) Fecha de ingreso, ascensos o promociones, retiro del servicio o fallecimiento.
 Art. 40. Cuando a un imponente se le hubiere liquidado su fondo de retiro por cualquiera de las causas señaladas en el artículo 31, y con posterioridad al decreto de la Empresa que sirvió de base a dicha liquidación, se dictare por la misma Empresa otro decreto, modificando la causal de su cesantía, la Caja practicará la reliquidación de sus fondos de retiro, ciñéndose al nuevo decreto.
+En caso de que el imponente cuya cuenta se hubiere liquidado en conformidad al N.o 4.o del artículo 31 de este Reglamento, obtuviere sentencia absolutoria, o sobreseimiento definitivo en juicio seguido por la Empresa o en que ésta se hubiese hecho parte y que se refiere a los cargos que motivaron su separación, podrá procederse, asimismo, a la reliquidación de su cuenta de fondos de retiro en conformidad a los números 1.o y 2.o del precitado artículo, previo acuerdo del Consejo de Administración de la Caja.
 Igualmente procederá la reliquidación en caso de que se compruebe que el número de años de servicios del imponente en la Empresa sea distinto del que sirvió de base a la primitiva liquidación.
 Art. 41. Los saldos que a virtud de la reliquidación resulten a favor de la Caja o del imponente no devengarán intereses entre las fechas de una y otra liquidación. (13).
-Art. 42. Podrá destinarse todo o parte del fondo individual de retiro de un imponente en actual servicio, únicamente para completar el pago de las cuotas al contado de sus operaciones de adquisición o edificación de un bien raíz, por intermedio de la Caja, conforme a las disposiciones del Reglamento del Servicio de Propiedades. (14)
+Artículo 42. Podrá destinarse todo o parte del fondo de retiro individual de un imponente en actual servicio para completar las cuotas al contado en las operaciones de adquisición o edificación de un bien raíz por intermedio de la Caja, y para hacer amortizaciones extraordinarias a las deudas provenientes de estas operaciones.
+Las amortizaciones que se hagan con fondos de retiro no podrán ser inferiores a $ 5,000 y se podrá solicitar la rebaja del dividendo hasta por el 50% del valor de dichos aportes. El resto se destinará a acortar el plazo de cancelación.
 Art. 43. Corresponderá al Departamento de Retiros llevar la contabilidad especial de las deudas hipotecarias, originadas por la adquisición o edificación de propiedades raíces de los imponentes, conforme a lo dispuesto en el Reglamento especial del ramo.
 Art. 44. Después de practicado el balance general de 30 de Junio, de cada año, el Departamento de Retiros enviará una circular detallada a cada deudor hipotecario, en la cual conste el saldo a que esté reducida su deuda, la suma de dividendos pagados en el curso del año, los intereses y amortizaciones devengados por estos mismos dividendos y demás datos concernientes al servicio o liquidación de su deuda. (15).
 Párrafo III
 Del reintegro del Fondo de Retiro individual
-Art. 45. Cuando un imponente destine todo o parte de su fondo de retiro, para la adquisición o edificación de un bien raíz por intermedio de la Caja, el Departamento de Retiros procederá a abrirle una cuenta especial de reintegro, desde el momento en que gire, todo o parte de su fondo de retiro vigente.
-El desarrollo de la cuenta de reintegro se hará computándose a ella los mismos intereses que el Consejo de Administración acuerde distribuir en cada año entre las cuentas vigentes de fondo de retiro y sobre la base de su capitalización anual, en forma de que en todo momento el saldo de la deuda de reintegro agregado al fondo de retiro vigente del interesado, sean equivalentes al monto a que alcanzaría el fondo de retiro si no se hubiere hecho giro alguno sobre la cuenta respectiva. (16).
-Art. 46. El imponente que estando al servicio de la Empresa venda la propiedad adquirida por intermedio de la Caja tendrá la obligación de efectuar el reintegro total de su fondo de retiro, de una sola vez, en el momento de la venta o con anterioridad a ella.
-Igual obligación tendrá si cancela o extingue su deuda hipotecaria, pero, en tal caso, el reintegro podrá hacerlo con dividendos mensuales de monto igual a los que pagaba durante el servicio de dicha deuda o en las condiciones que fije el Consejo a petición del interesado. La hipoteca que grava la propiedad en favor de la Caja se mantendrá vigente hasta una vez efectuado el reintegro total, sin perjuicio de lo establecido en el artículo siguiente. (17).
+Artículo 45. Cuando un imponente destine o haya destinado todo o parte de su fondo de retiro para la adquisición o edificación de un bien raíz por intermedio de la Caja, el Departamento de Retiros procederá a girar de su cuenta de fondo de retiro la suma correspondiente".
+Artículo 46. El imponente que estando al servicio de la Empresa venda la propiedad adquirida por intermedio de la Caja tendrá la obligación de efectuar el reintegro de su fondo de retiro empleado, sin intereses, de una sola vez, en el momento de la venta o con anterioridad a ella.
+La hipoteca que grava la propiedad en favor de la Caja se mantendrá vigente hasta una vez efectuado el reintegro total, sin perjuicio de lo establecido en el artículo siguiente.
 Art. 47. Los deudores que hubieren dejado de pertenecer a la Empresa en las condiciones señaladas en los incisos 1º y 3º del artículo 31, no tendrán obligación de efectuar el reintegro de su fondo de retiro. (18).
 Igualmente no tendrán obligación de reintegro los herederos de los imponentes deudores-hipotecarios que hayan fallecido estando al servicio de la Empresa y cuya sucesión esté constituida conforme a lo dispuesto en el inciso 1º del art. 32.
 En estos casos los interesados podrán solicitar de la dirección de la Caja, el alzamiento de la hipoteca correspondiente.
@@ -166,8 +167,7 @@ De los servicios de previsión social
 Art. 50. El Departamento de Previsión Social de la Caja se dividirá en tres secciones, a saber:
 1º La Sección Previsión, propiamente tal, a cuyo cargo estarán los depósitos de ahorro voluntario, las cuentas de los empleados jubilados, los subsidios, socorros, suplementos de renta en favor de los imponentes y sus familias, las pensiones voluntarias de retiro, subvenciones a sociedades o instituciones de empleados ferroviarios, las asignaciones mortuorias y la formación y fomento de sociedades cooperativas entre el personal de la Empresa;
 2º La Sección Seguros, en la que se comprenderán los riesgos de vida en sus diversos planes, los de liberación hipotecaria, de montepíos, de fianzas, contra incendios, etc.
-3º La Sección Comercial, que tendrá por objeto atender las operaciones que los imponentes efectúen con la Caja y que revistan carácter comercial, tales como:
-préstamos, cuentas corrientes, depósitos a plazo y a la vista, etc.
+3º La Sección Comercial, que tendrá por objeto atender las operaciones que los imponentes efectúen con la Caja y que revistan carácter comercial, tales como: préstamos, cuentas corrientes, depósitos a plazo y a la vista, etc.
 SECCION PREVISION
 Párrafo 1
 Del ahorro voluntario
@@ -179,6 +179,7 @@ Sin perjuicio de las bonificaciones de interés, podrán establecerse premios es
 Art. 55. A cada depositante se le entregará una libreta, en la que se anotarán sus depósitos y giros, y los intereses y bonificaciones que le correspondieren.
 Art. 56. El saldo de cualesquiera de las cuentas de ahorro será personal y se devolverá al imponente o a quien represente sus derechos. Deberá también presentar la libreta respectiva.
 En caso de fallecimiento del imponente, sus depósitos pasarán a los legitimarios y al cónyuge sobreviviente, a falta de éstos, a sus demás herederos testamentarios o abintestatos, con exclusión del Fisco; a falta de estos últimos, acrecerán a la Caja, distribuyéndose por mitades entre los fondos generales de retiros y de previsión social.
+La cuota de estos depósitos y de los fondos de jubilados que ingrese a fondos generales de previsión, en virtud de lo dispuesto en el inciso anterior, podrá destinarse al pago de subsidio en los mismos términos y condiciones establecidos en el último inciso del artículo 32.
 Art. 57. Los depósitos a la vista podrán retirarse en cualquier tiempo a voluntad del imponente. Los depósitos a plazo sólo podrán retirarse al vencimiento del plazo y los condicionales, una vez verificada la condición.
 Cuando el imponente voluntario hiciere valer motivos que califiquen de suficientes la dirección de la Caja, se le podrá autorizar el retiro anticipado de sus fondos, pero sin abono alguno de intereses o en las condiciones generales que el Consejo determine. (21).
 Art. 58. Podrán efectuarse depósitos de ahorro a los siguientes plazos: a noventa días y a 180 días. Estos depósitos se ceñirán en todo a lo estipulado para los depósitos a la vista, salvo lo referente a su reembolso, que no podrá hacerse sino al término de su vencimiento.
@@ -205,25 +206,32 @@ Art. 70. Sin perjuicio de lo dispuesto en los dos artículos precedentes, el jub
 Párrafo III
 De los subsidios, asignaciones mortuorias y suplementos de renta en favor de los imponentes y de sus familias
 Art. 71. La administración de la Caja acordará, en cada caso, subsidios extraordinarios a los imponentes que en el servicio de los Ferrocarriles del Estado, se inutilicen para el trabajo a consecuencia de enfermedades o accidentes profesionales.
-Estos subsidios serán calificados por la administración de la Caja y se pagarán en forma de rentas mensuales y con un máximo de $ 360 anuales.
-Los subsidios a que se refiere este artículo podrán ser también otorgados a las viudas de los imponentes fallecidos que los necesiten indispensablemente para su subsistencia y que se encuentren incapacitados para el trabajo. (25).
-Art. 72. La administración de la Caja fijará anualmente la suma que para gastos de funerales entregará a la familia de los imponentes fallecidos estando al servicio de la Empresa o jubilados. (26).
-La asignación a que se refiere el inciso precedente será uniforme, no pudiendo bajar de ciento cincuenta pesos ni exceder de $ 300.
-El derecho a recibir la asignación mortuoria se entenderá caducado después de transcurrido el plazo de un año desde la fecha del fallecimiento del imponente.
-Art. 73. La asignación para gastos de funerales se entregará por la Caja sin retardo alguno a la familia y a falta de ésta, al hospital, institución o sociedad que a título de beneficencia o mutualidad, se haga cargo del entierro del imponente fallecido. En este último caso la asignación se reducirá a los gastos de funerales hechos efectivamente por el hospital, sociedad o institución.
-En caso necesario, también podrá entregarse la asignación mortuoria por intermedio del respectivo jefe de estación. Para este efecto, y previa verificación del fallecimiento del imponente, el jefe de la estación pedirá por telégrafo a la Dirección de la Caja la autorización necesaria para efectuar la entrega de la asignación.
-Los comprobantes de pago y el correspondiente certificado de defunción se remitirán a la Tesorería respectiva de la Empresa, la cual enviará a su vez estos documentos a la Caja para los efectos del reembolso a que haya lugar.
-Art. 74. La administración de la Caja concederá suplementos sobre las rentas inferiores en conjunto a $ 360 anuales a que tengan derecho el cónyuge y los legitimarios menores de dieciocho años, en los casos en que la administración hiciere uso de la facultad establecida en el artículo 34 de este Reglamento.
-El suplemento no excederá del 25% de la renta suplementada ni de la suma necesaria para completar una renta de $ 360 anuales, calculándose el suplemento sobre la base del acrecimiento a que haya lugar por cumplir cada menor la edad expresada o por la muerte de alguno de los beneficiarios.
-Art. 75. La administración de la Caja podrá también acordar subsidios extraordinarios por el curso del año en favor de las familias de los imponentes fallecidos o jubilados, para atender a la subsistencia de los hijos menores de dieciocho años de edad.
-Los interesados deberán comprobar, por los medios que la Dirección de la Caja les exija, que necesitan estos subsidios indispensablemente. Cuando se trate de imponentes jubilados, no se les podrán acordar estos subsidios si la pensión de jubilación es mayor de $ 300 mensuales.
-Estos subsidios no serán mayores de diez pesos mensuales por cada hijo y no podrán exceder, en conjunto, de $ 600 anuales, los cuales se pagarán por mensualidades iguales, en las oficinas de la Caja.
-Será motivo de preferencia para la concesión de estos subsidios, que el número de hijos menores sea superior a seis, sin perjuicio de lo dispuesto en el inciso 2º de este artículo.
+Estos subsidios serán calificados por la Administración de la Caja y se pagarán en forma de rentas mensuales y con un mínimo de $ 720 anuales. Los subsidios a que se refiere este artículo podrán ser también otorgados a las viudas de los imponentes fallecidos que los necesiten indispensablemente para su subsistencia y que se encuentren incapacitados para el trabajo. (25).
+Artículo 72.o- La Caja concederá a los familiares de los imponentes en servicio activo y jubilados que fallecen, que más adelante se indican, una cuota mortuoria de acuerdo con las siguientes normas:
+El personal en servicio activo, para causar este beneficio, deberá contar con un mínimo de cinco años de imposiciones, a menos que fallezcan en "actos del servicio", en cuyo caso se concederá cualquiera que sea el tiempo que haya sido imponente. Esta circunstancia deberá acreditarse con el respectivo decreto de la Dirección General o de la Caja, en su caso.
+Esta cuota mortuoria la pagará la Caja, previo informe de la Fiscalía, sin tramitación alguna, tan pronto como se acredite; el hecho del fallecimiento, la calidad del imponente jubilado o en servicio activo, con los requisitos indicados más arriba, a los familiares que a continuación se indican y en el siguiente orden:
+1.o- Cónyuge;
+2.o- Hijo legítimo o natural. Si fueren varios los hijos que cancelaren los gastos de funerales, el pago se hará en conjunto;
+3.o- Padres legítimos o naturales que hayan reconocido al imponente fallecido;
+4.o- Hermanos legítimos o naturales.
+Si fueren varios los hermanos que cancelaren los gastos de funerales, el pago se hará en conjunto.
+Artículo 73.o- La Caja concederá una asignación de funerales a los imponentes en servicio activo, con no menos de cinco años de imposiciones, o jubilados, por la mujer legítima o por cada uno de sus deudos que causen asignación familiar y que fallezcan.
+Este pago se hará, previo informe de la Fiscalía, debiendo acreditarse:
+a) el hecho del fallecimiento;
+b) que el fallecido ha causado asignación familiar en favor del imponente o de su cónyuge;
+c) el parentesco que liga al solicitante con el fallecido.
+Artículo 74.o- El derecho a percibir los beneficios a que se refieren los dos artículos anteriores, caducará en el plazo de un año, contado desde el día del fallecimiento del causante.
+Fíjase en un sueldo vital del departamento de Santiago el monto de la cuota mortuoria y de la asignación de funerales a que se refieren los artículos 72 y 73.
+Art. 75. La Administración de la Caja podrá acordar subsidios extraordinarios en favor de las familias de los imponentes fallecidos o jubilados que se encuentren en análogas condiciones a las señaladas en el artículo anterior, para atender la educación de los hijos menores.
+Estos subsidios no serán mayores de $ 20 mensuales por cada hijo que tenga como mínimo siete años de edad y no podrán exceder en conjunto de $ 500, los cuales se pagarán por mensualidades iguales en las Oficinas de la Caja.
+Estos subsidios no serán mayores de 20 pesos mensuales por cada hijo y no podrán exceder en conjunto de $ 1,200 anuales, los cuales se pagarán por mensualidades iguales en las Oficinas de la Caja".
+Será motivo de preferencia para la concesión de estos subsidios que el número de hijos sea superior a dos, sin perjuicio de lo dispuesto en el inciso 2.o de este artículo.
 Al Departamento de Previsión Social le corresponderá la vigilancia estricta de los beneficiarios en orden a comprobar en cualquier momento la supervivencia de los menores y que no se hayan modificado las condiciones primordiales existentes a la fecha de la concesión de estos subsidios.
 Art. 76. La administración de la Caja podrá acordar subsidios extraordinarios en favor de las familias de los imponentes fallecidos o jubilados que se encuentren en análogas condiciones a las señaladas en el artículo anterior, para atender a la educación de los hijos menores.
 Estos subsidios no serán mayores de diez pesos mensuales por cada hijo que tenga como mínimum siete años de edad y no podrán exceder en conjunto de $ 300 anuales los cuales se pagarán por mensualidades iguales en las oficinas de la Caja.
-El Departamento de Previsión Social deberá comprobar, dentro del segundo mes, por medio del certificado de matrícula, el cumplimiento de estos subsidios, como asimismo, la asistencia media mensual del alumno o alumnos. Si la asistencia fuere inferior al 70% sin motivos justificados, deberá suspender el pago del subsidio total o parcial según los casos, dando cuenta a la administración de la Caja.
-Art. 77. No tendrán derecho a estos subsidios las familias de los imponentes fallecidos o jubilados que a cualquier título reciban de la Caja o de las Empresas de los Ferrocarriles, pensiones o rentas superiores en total a la suma de $ 8.600.
+El Departamento de Previsión Social deberá
+comprobar, dentro del segundo mes, por medio del certificado de matrícula, el cumplimiento de estos subsidios, como asimismo, la asistencia media mensual del alumno o alumnos. Si la asistencia fuere inferior al 70% sin motivos justificados, deberá suspender el pago del subsidio total o parcial según los casos, dando cuenta a la administración de la Caja.
+Art. 77. DEROGADO
 Art. 78. Los subsidios para subsistencia y educación se concederán por una sola vez y dentro del año, sin perjuicio de que puedan renovarse mientras a juicio de la administración de la Caja subsistan las circunstancias que los justifican.
 Estos subsidios podrán ser concedidos en casos calificados y con acuerdo del Consejo a los hijos ilegítimos menores de 18 años de los imponentes fallecidos o a las madres ilegítimas de los mismos que se encuentren invalidadas y los necesiten indispensablemente para su subsistencia. (27).
 Párrafo IV
@@ -254,6 +262,7 @@ Art. 86. No se concederán subsidios o subvenciones sino a las instituciones o s
 1º Personalidad jurídica;
 2º Aceptación de los estatutos por la administración de la Caja; y
 3º Declaración expresa de que las sociedades e instituciones solicitantes se someterán a las medidas de inspección y vigilancia que establezca la Dirección de la Caja, entendiéndose que ésta tendrá la facultad de examinar la contabilidad social de acuerdo con los reglamentos especiales que se dicten al efecto.
+La documentación exigida en los incisos anteriores debe ser entregada a la Caja hasta el 1.o de Marzo de cada año.
 Art. 87. Respecto de las sociedades de socorros mutuos y en general contra riesgos personales, se considerarán además, requisitos de carácter esencial, los siguientes:
 1º Que sus tarifas de cuotas o primas estén calculados conforme a las reglas técnicas del seguro o prometan ajustarse en el plazo máximo de un año;
 2º Que las sociedades ofrezcan a todos los socios participantes los mismos beneficios, sin otra distinción que la que resulte de las cuotas pagadas y de los riesgos que la sociedad tome a su cargo; y
@@ -273,7 +282,8 @@ Art. 92. La administración de la Caja establecerá en esta Sección los Seguros
 Dotales, puros o mixtos;
 Limitados;
 Temporales;
-Colectivos; y Ordinarios de Vida.
+Colectivos; y
+Ordinarios de Vida.
 Y fijará los períodos de pago en los diversos planes.
 Art. 93. También se establecerá en esta Sección de Seguro de Liberación Hipotecaria el cual servirá para cancelar total o parcialmente la deuda hipotecaria que haya contraído un imponente con la Caja.
 El valor de este seguro se destinará exclusivamente al pago a que se refiere el inciso anterior, pago que la misma Caja dará por automáticamente efectuado, otorgando a la sucesión del imponente asegurado la correspondiente escritura de cancelación o amortización extraordinaria, según los casos.
@@ -385,7 +395,8 @@ Art. 141. El Consejo de Administración de la Caja se compondrá de once miembro
 El Subsecretario del Ministerio de Fomento;
 El Director General de los Ferrocarriles del Estado, o la persona que él designe en su representación;
 El Director de la Caja;
-Cinco representantes de los obreros de la Empresa; y
+Cinco representantes de los obreros de la Empresa;
+y
 Tres representantes de los empleados de la misma.
 El Director de la Caja será Presidente del Consejo de Administración y actuará como Secretario de éste, el que lo sea de la Dirección de la Caja.
 Si en las votaciones se produjere empate, decidirá el voto del Presidente del Consejo.
@@ -427,7 +438,8 @@ Art. 145. Serán atribuciones y deberes del Consejo:
 25. Autorizar a la Dirección para celebrar transacciones y someter a compromisos aquellos negocios debidamente calificadas;
 26. Eximir, por motivos fundados, del pago de intereses penales a aquellos deudores que se encuentren atrasados en el servicio de sus dividendos hipotecarios por causas graves y ajenas a su voluntad;
 27. Rebajar a una tasa inferior a la normal el interés de las deudas hipotecarias contraídas por imponentes, en caso de que éstos hubieren fallecido o se encontraren cesantes, o imposibilitados por el trabajo, y se acuerde así en atención a la aflictiva situación económica de sus hogares. Con acuerdo de los dos tercios de los miembros del Consejo en ejercicio, podrá hacerse extensiva esta rebaja a los deudores hipotecarios reincorporados al servicio de la Empresa, siempre que la situación aflictiva de sus hogares sea consecuencia de un período de cesantía del imponente, debidamente comprobado, no inferior a dos años. Las rebajas de intereses a que se alude en este número podrán referirse al todo o a una parte de la deuda hipotecaria, y deberán otorgarse por períodos determinados no superiores a un año, renovables, con iguales formalidades, indefinidamente;
-28. Autorizar la contratación de préstamos o la apertura de cuentas bancarias de créditos y determinar las garantías que se otorguen en uno u otro caso; y 29. Determinar las ciudades del país en las que deban establecerse delegaciones o sucursales de la Caja y fijar sus atribuciones. (46).
+28. Autorizar la contratación de préstamos o la apertura de cuentas bancarias de créditos y determinar las garantías que se otorguen en uno u otro caso; y
+29. Determinar las ciudades del país en las que deban establecerse delegaciones o sucursales de la Caja y fijar sus atribuciones. (46).
 Párrafo II
 De la Dirección
 Art. 146. El Director será el jefe superior de la Caja, tendrá la representación judicial y extrajudicial de la institución; celebrará los contratos y ejecutará los acuerdos del Consejo, dictará los decretos, órdenes de servicio y demás medidas necesarias para el correcto funcionamiento de la Caja, en conformidad a las leyes y decretos-leyes vigentes, al Reglamento orgánico y reglamentos especiales complementarios.
@@ -458,12 +470,13 @@ Para conceder feriados o licencias por un tiempo mayor, deberá elevar las solic
 18. Dar cuenta al Consejo de la cuenta de inversión de los presupuestos de gastos e inversiones;
 19. Proponer al Consejo para su resolución, un estado de entradas y salidas probables de la Caja para el próximo ejercicio financiero;
 20. Cuidar que las fianzas que deba rendir el personal de la Caja se mantengan en vigor y exigir su renovación cuando lo estime conveniente;
-21. Firmar conjuntamente con el jefe del Departamento de Contabilidad y los cajeros los cheques de las cuentas corrientes bancarias de la Caja;
+21. Autorizar a los funcionarios de la Caja que deberán firmar los cheques de las Cuentas Corrientes bancarias de la Institución. Todo cheque deberá llevar dos firmas autorizadas;
 22. Firmar la correspondencia diaria de la oficina, salvo aquella que autorice expresamente para ser firmada por los jefes de Departamentos y Servicios; (50).
 23. Aceptar en general y darle curso a la tramitación de las solicitudes de adquisición de propiedad de los imponentes;
 24. Designar los tasadores para las propiedades cuya adquisición soliciten los imponentes, de entre la lista formada por el Consejo;
 25. Resolver las propuestas para la provisión de muebles, impresos y útiles de escritorio consultados en el presupuesto, ordenando al efecto su adquisición en el comercio;
-26. Dictar los reglamentos de servicio complementarios del Reglamento General y de los especiales y modificarlos cuando lo estime conveniente; y
+26. Dictar los reglamentos de servicio complementarios del Reglamento General y de los especiales y modificarlos cuando lo estime conveniente;
+y
 27. En general, proponer a la resolución del Consejo los asuntos cuyo conocimiento se atribuye a la administración de la Caja por las disposiciones de este Reglamento y de los reglamentos especiales de la institución. (51).
 Art. 151. En caso de enfermedad, licencia o ausencia temporal del Director, lo reemplazará con las atribuciones que a éste corresponden en conformidad a la ley y a los Reglamentos de la Caja, uno de los empleados del grado inmediatamente inferior, designado por el mismo Director, y a falta de esta designación, el Fiscal de la Caja.
 Si el llamado a reemplazar al Director en conformidad al inciso precedente se encontrare ausente o imposibilitado, lo reemplazará el empleado más antiguo no imposibilitado, en el mismo grado; a falta de éste, el más antiguo no imposibilitado del grado siguiente, y a falta de éste el más antiguo no imposibilitado del grado subsiguiente. (52).
@@ -471,17 +484,16 @@ Párrafo III
 Del personal de la Caja
 Art. 152. El nombramiento y la remoción de los empleados de la Caja se hará por el Presidente de la República, a propuesta del Director.
 Art. 153. Los empleados de la Caja que el Consejo determine deberán rendir una fianza calificada por el Consejo y no inferior a la suma equivalente al sueldo de dos años. (53).
-Art. 154. Sólo podrán ascender los empleados que tengan buena calificación, y de acuerdo con las siguientes reglas:
-Desde el grado inferior hasta el 14 inclusive tres por antigüedad y dos por méritos;
-Desde el grado 14 al grado 10 inclusive, uno por antigüedad y uno por mérito;
-Desde el grado 10º al grado 8º, inclusive, dos por mérito y uno por antigüedad; y
-Para los grados superiores al 8º, sólo se ascenderá por mérito.
-Al proveerse los ascensos por antigüedad se considerará de preferencia la que corresponda al grado, y en seguida la de permanencia en la Caja. (54).
+Art. 154. En los grados inferiores hasta el 14.o inclusive, los ascensos se harán: uno por antigüedad y uno por mérito;
+Desde el grado 13.o hasta el 9.o inclusive, dos por mérito y uno por antigüedad, y
+Para ascender a los grados superiores al 9.o, sólo se atenderá al mérito.
 Art. 155. Todo empleado de la Caja que obtuviere calificación mala, no podrá continuar al servicio de la institución. En la misma forma se procederá respecto del empleado que obtuviere calificación menos que regular durante dos años consecutivos.
 Art. 156. Los empleados de la Caja tendrán derecho a desahucio, en caso de cesación de sus funciones, en la forma establecida por la ley para los empleados de los Ferrocarriles del Estado.
-Art. 157. La administración de la Caja podrá consultar en los Presupuestos Generales una suma equivalente al 10 por ciento de los sueldos totales consultados en el mismo presupuesto, para remunerar la ejecución de trabajos que contrate la Dirección con personas extrañas a la Caja.
+Art. 157. La Administración de la Caja podrá consultar en los Presupuestos Generales, una suma equivalente al 30% de los sueldos totales consultados en el mismo presupuesto, para remunerar la ejecución de trabajos que contrate la Dirección con personas extrañas a la Caja.
 También podrá consultar hasta un 5 por ciento de los sueldos totales consultados, para remunerar la ejecución de trabajos extraordinarios y urgentes, efectuados por el personal de las diversas reparticiones de la Caja. (55).
 Art. 158. La administración de la Caja podrá conceder fondos para el pago de viáticos, suplencias, asignaciones para pérdidas de los cajeros y asignaciones de residencia para los delegados de la Caja en provincias. (56).
+Artículo transitorio.- Para los efectos del pago durante 1963 de los beneficios a que se refieren los artículos 71.o y 72.o, el H. Consejo de Administración de la Caja fijará su monto, dentro del plazo de 30 días, contados desde la publicación del presente decreto en el "Diario Oficial".
+Artículo transitorio.- El monto de la asignación de funerales a que se refiere el artículo 74 será para el curso del año 1974 de un sueldo vital del departamento de Santiago.
 (1) El tercer inciso de este artículo fue agregado por decreto supremo N° 2,087, de 10 de Diciembre de 1931.
 (2) Los incisos 2º y 3º de este artículo, en su texto primitivo aprobado por decreto supremo N° 1,695, de 23 de Mayo de 1927 fueron suprimidos por el presente decreto.
 (3) La redacción actual de este artículo la estableció el presente decreto.
@@ -496,8 +508,7 @@ Art. 158. La administración de la Caja podrá conceder fondos para el pago de v
 (12) La redacción actual de este inciso emana del decreto supremo N° 2,299, de 12 de Septiembre de 1930.
 (13) La redacción actual de los artículos 40 y 41 emana del presente decreto.
 (14) Este artículo tenía en el primitivo Reglamento un segundo inciso que fue suprimido por el presente decreto.
-(15) La fecha 30 de Junio en vez de 31 de Diciembre, se estableció en el Decreto citado en la nota precedente como consecuencia de la modificación del art.
-29.
+(15) La fecha 30 de Junio en vez de 31 de Diciembre, se estableció en el Decreto citado en la nota precedente como consecuencia de la modificación del art. 29.
 (16) El inciso 12º actual substituyó, en virtud del mismo decreto supremo citado, a los incisos 2º y 3º del texto primitivo del Reglamento.
 (17) El actual texto de este artículo substituyó totalmente al establecido en el antiguo Reglamento, en virtud del presente decreto supremo.
 (18) La redacción de este inciso 1º emana del presente decreto supremo.
