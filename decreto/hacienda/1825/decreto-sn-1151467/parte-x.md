@@ -1,0 +1,1 @@
+Que en adelante por los tres primeros meses del recluta solo se abone a los cuerpos dos tercios del prest mensual. El Secretario de Estado en el Departamento de la Guerra es encargado del cumplimiento de este decreto.
