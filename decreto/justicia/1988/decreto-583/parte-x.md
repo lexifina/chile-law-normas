@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada y Corporación de Desarrollo Médico Social de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 01 de diciembre de 1986 y 21 de marzo de 1988, otorgadas ante el Notario Público de Osorno, don Gonzalo Alejandro Martín Iglesias.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349 de 1974, y sus modificaciones.
