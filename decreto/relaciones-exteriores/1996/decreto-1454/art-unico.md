@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre Cooperación Financiera 1995, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania el 15 de marzo de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
