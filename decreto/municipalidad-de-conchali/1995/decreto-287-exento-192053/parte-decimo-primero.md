@@ -1,0 +1,2 @@
+Décimo Primero: La fiscalización del cumplimiento de las disposiciones de esta Ordenanza estará a cargo de la Dirección del Tránsito y Transporte Público la que deberá llevar un registro de las autorizaciones y coordinará su acción con las unidades que corresponda.
+Los infractores a la presente Ordenanza, serán denunciados al Juzgado de Policía Local de Conchalí, quien podrá aplicar multas de hasta 3 U.T.M., en conformidad a la Ley.
