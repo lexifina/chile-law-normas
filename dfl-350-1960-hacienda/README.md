@@ -1,0 +1,6 @@
+# DFL 350: SUPRIME EL CONSEJO DE FINANZAS Y CREDITO PUBLICO DEL MINISTERIO DE HACIENDA DEROGA EL ARTICULO 13° DE LA LEY 7.200, DE 21 DE JULIO DE 1942, QUE CREO LA COMISION DE CREDITO PUBLICO, DEPENDIENTE DEL MINISTERIO DE HACIENDA DEROGA EL DECRETO CON FUERZA DE LEY 364, DE 1953, QUE CREO EL CONSEJO DE FINANZAS Y CREDITO PUBLICO DEROGA EL DECRETO CON FUERZA DE LEY 4/2.702, DE 1942, QUE APROBO EL REGLAMENTO PARA LA COMISION DE CREDITO PUBLICO.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5491&idVersion=1988-12-30>
+- Date: 1988-12-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de diciembre de 1988 (1988-12-30); publicada en el Diario Oficial el 6 de abril de 1960)
+- Text layer: html
+- Units: full text (no article headings found)
