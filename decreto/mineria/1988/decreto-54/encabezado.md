@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA A CARGO QUE INDICA Y DESIGNA SECRETARIO REGIONAL MINISTERIAL DE MINERIA EN LA TERCERA REGION A DON ERNESTO MOISES AGUIRRE OLIVARES
+Santiago, 19 de Mayo de 1988.- Hoy se decret¢ lo que sigue:
+Núm. 54.- Visto: La renuncia voluntaria que se acompaña, el oficio reservado No. 224 de 10 de mayo de 1988, del señor Intendente de la Tercera Región de Atacama; lo dispuesto en los artículos 9º y siguientes y 139ø del DFL No 338, de 1960; el decreto ley No. 575, de 1974; el decreto No 55 de 31 de julio de 1987 el decreto supremo No. 305, de 1980, del Ministerio de Hacienda, la resolución No. 1.050, de 1980, de la Contraloría General de la República, y Teniendo presente: Que la persona que se designa por el presente decreto, ex-funcionario de SERPLAC, XII Regi¢n, y ex-Académico de la Universidad de La Serena, se reincorpora a la Administración Pública,
+Decreto:
