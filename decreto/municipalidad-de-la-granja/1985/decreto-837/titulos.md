@@ -1,0 +1,11 @@
+TITULO I Liquidación y Giro de los Derechos
+TITULO II Devolución de Derechos Municipales
+TITULO III Derechos Municipales por Servicios de Aseo y Ornato
+TITULO IV Derechos Municipales sobre Transporte, Tránsito y Vehículos
+TITULO V Derechos Municipales Relacionados con las Patentes por Ejercicio Transitorio de Actividades Lucrativas
+TITULO VI DERECHOS RELATIVOS A LAS CONCESIONES Y PERMISOS POR CONSTRUCCIONES O INSTALACIONES EN BIENES NACIONALES DE USO PUBLICO
+TITULO VII DERECHOS RELATIVOS A LA PROPAGANDA
+TITULO VIII DERECHOS POR COMERCIO AMBULANTE
+TITULO IX DERECHOS RELATIVOS A URBANIZACION Y CONSTRUCCION
+TITULO X DERECHOS VARIOS
+SANCIONES
