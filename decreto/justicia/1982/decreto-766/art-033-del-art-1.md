@@ -1,0 +1,1 @@
+Artículo 33.- El directorio deberá sesionar por lo menos una vez al mes. El directorio sesionará con la mayoría absoluta de los miembros asistentes decidiendo en caso de empate el voto del que preside.
