@@ -1,0 +1,1 @@
+Artículo 31°.- Las normas para interponer, substanciar y fallar los reclamos que presenten los usuarios con motivo de la aplicación de la tarifa y sus reglamentos, como asimismo, las reglas para impugnar los fallos que se expidan, están contenidas en los reglamentos vigentes o en los que establezca el Director del Servicio.

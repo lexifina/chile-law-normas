@@ -1,0 +1,1 @@
+Artículo 1°.- Este servicio consiste en transferir la carga desde a bordo de la nave hasta el delantal del muelle, balcón de almacén o vehículo de transporte terrestre ubicado al costado de la nave, en las operaciones de descargue de la nave; y a la inversa, en las operaciones de cargue de la nave.
