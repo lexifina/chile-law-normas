@@ -1,0 +1,1 @@
+Artículo Nº 18: Todo perro vago o extraviado que haya mordido a una persona en la vía pública deberá tratarse de capturar y ser trasladado al Canil Municipal para ser puesto a disposición de la autoridad sanitaria para su observación y exámenes correspondientes.
