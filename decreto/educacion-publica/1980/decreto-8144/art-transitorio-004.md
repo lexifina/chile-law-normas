@@ -1,0 +1,1 @@
+Artículo 4º.- Las disposiciones del presente reglamento comenzarán a regir a partir del día 1º de Noviembre de 1980, a excepción de las indicadas en el artículo anterior, 9º inc. 2º y artículo 16 del presente reglamento las que regirán a contar del 1º de Enero de 1981.
