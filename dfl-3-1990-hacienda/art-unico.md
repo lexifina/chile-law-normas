@@ -1,6 +1,5 @@
 Artículo único.- Adécuanse las plantas y escalafones del personal de la Dirección de Presupuestos a lo dispuesto en el artículo 5° de la ley N° 18.834, en la forma que se señala:
-_____________________________________________
-SITUACION ACTUAL
+_____________________________________________ SITUACION ACTUAL
 _____________________________________________
 ESCALAFON CARGOS NIVEL GRADO N° DE
 E.U.S. CARGOS
