@@ -1,6 +1,0 @@
-Por resolución No. 936 de 31 de Julio de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Asociación Gremial de Mujeres Algueros y Pescadores Artesanales de "Calle", R.U.T.
-No. 71.598.900-k, domiciliada en Ancud, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Golfete Quetalmahue, Comuna de Ancud, Provincia de Chiloé, X Región, en un área de 131.164 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2245 y la Carta del Instituto Hidrográfico de la Armada No. 703:
-Vértice A Latitud 41° 50' 26,57" S Longitud 73° 59' 56,67" W
-Vértice B Latitud 41° 50' 26,57" S Longitud 73° 59' 46,52" W
-Vértice C Latitud 41° 50' 44,07" S Longitud 73° 59' 46,52" W
-Vértice D Latitud 41° 50' 44,07" S Longitud 73° 59' 56,67" W El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
