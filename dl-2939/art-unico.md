@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el "Acuerdo sobre Cooperación en el Campo de los Usos Pacíficos de la Energía Nuclear", suscrito entre la República de Chile y la República Oriental del Uruguay, en Santiago de Chile, el 19 de Julio de 1979.
