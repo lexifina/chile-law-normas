@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de ex Alumnos y ex Funcionarios de la Casa de Menores de Valparaíso'', con domicilio en la provincia de Valparaíso, Quinta Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de octubre de 1998 y 4 de enero de 2000, otorgadas ante el Notario Público de Viña del Mar, doña Carmen Elsa Naranjo Quaglia, Suplente de la titular doña Irma Naranjo Quaglia.
