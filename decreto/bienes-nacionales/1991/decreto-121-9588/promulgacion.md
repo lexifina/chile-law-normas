@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese en el "Diario Oficial".- ENRIQUE KRAUSS RUSQUE, Vicepresidente de la República, Luis Alvarado Constenla, Ministro de Bienes Nacionales.- Enrique Correa Ríos, Ministro del Interior, Subrogante.- Pía Figueroa E., Subsecretaría de Bienes Nacionales.
