@@ -1,0 +1,1 @@
+- Héctor Zambrano Opazo, Alcalde.- Juan Carmona Flores, Secretario Municipal Suplente.
