@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio Básico de Cooperación para el Desarrollo de las Telecomunicaciones, suscrito el 10 de octubre de 1990 entre los Gobiernos de las Repúblicas de Chile y Venezuela; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
