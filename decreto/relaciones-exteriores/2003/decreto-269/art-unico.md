@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo en el Area de la Coproducción Cinematográfica y su Anexo I entre el Gobierno de la República de Chile y el Gobierno de la República Argentina, suscrito el 16 de diciembre de 1994; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
