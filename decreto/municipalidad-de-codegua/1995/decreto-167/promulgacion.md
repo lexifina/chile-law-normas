@@ -1,0 +1,1 @@
+Anótese, comuníquese a Impuestos Internos y Direcciones Municipales, publíquese en el Diario Oficial de la República, llévese a efecto y archívese.- Juana Ahumada Herrera, Alcalde.- María Gioconda Aranis Rodríguez, Secretaria Municipal.
