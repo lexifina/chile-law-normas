@@ -1,0 +1,1 @@
+Artículo 7º.- Los requisitos establecidos en la letra b) del artículo 18 para los cargos directivos de Jefes de Sección grado 7º E.U.S., no serán exigibles a los funcionarios que actualmente ocupan dichos cargos.
