@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia y a contar desde el día 1.o de Enero de 1930, al ex-ayudante del Senado, don Ricardo San Martín, una pensión de jubilación de ciento cincuenta pesos mensuales".
