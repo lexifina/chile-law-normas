@@ -1,3 +1,5 @@
 DEJA SIN EFECTO RESOLUCIONES Nºs. 112 DE 1999, 116 Y 253 DE 1998, Y 1 DE 1999
 Núm. 131.- Coyhaique, 25 de mayo de 1999.- Vistos: Resoluciones Nºs. 125 0168 (21/03/95), 112 (26/05/98), 116 (04/06/98), 253 (23/09/98) y 1 (08/01/99), todas del Director Servicio Salud Aysén; protocolos análisis toxicológicos Nº: 200, 201, 215, 217, 218, 228, 229, 243, 244, 258, 259 y 260, emitidos entre 19/04/99 y 20/05/99, todos del Laboratorio Marea Roja Servicio Salud Aysén; informe del Departamento Programas del Ambiente; teniendo presente: Código Sanitario; Reglamento Sanitario de Alimentos, D.S. Nº42/86 del Minsal; resoluciones Nº520/96 y 488/97 de Contraloría General de la República y facultades que me confiere D.L. Nº2.763/79, dicto:
 R e s o l u c i ó n:
+Nota:
+El N° 1 de la RES 271, Salud, publicada el 21.03.2002, ratificó para la jurisdicción territorial de este Servicio la RES 12, promulgada el 24.01.2002, la que dispone la derogación de la presente norma. Dicha RES 12 no ha sido publicada en el Diario Oficial.
