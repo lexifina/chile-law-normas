@@ -1,0 +1,1 @@
+Artículo 3°.- En mérito a lo señalado en el inciso séptimo del artículo 10° de la Ley Orgánica de la Contraloría General de la República se dispone que este decreto tenga trámite extraordinario de urgencia por tratarse de una materia que perdería su oportunidad si no se aplicara inmediatamente.-
