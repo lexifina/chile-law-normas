@@ -1,0 +1,4 @@
+ACTUALIZA PROCEDIMIENTO DE DECLARACION DE INSTALACIONES INTERIORES DE GAS EN SERVICIO CON REEMPLAZO DE CILINDROS DE GLP TIPO 33/45 POR TANQUES DE HASTA 1 M3
+Núm. 1.973 exenta.- Santiago, 6 de noviembre de 2002.- Vistos: La ley Nº 18.410; el D.F.L. Nº 323, de 1931, del Ministerio del Interior; el decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el "Reglamento de Instalaciones Interiores de Gas", y la resolución Nº 520/96, de la Contraloría General de la República.
+Considerando: La necesidad de perfeccionar el procedimiento para el reemplazo de cilindros de GLP tipo 33/45, en las instalaciones de gas en servicio que los empleen, por tanques de hasta 1 m3, contemplando los requisitos, obligaciones y responsabilidades que deben cumplir las Empresas Distribuidoras de Gas e Instaladores de Gas, incorporando la experiencia obtenida de la aplicación del oficio circular de SEC Nº4147/98, sobre esta materia,
+R e s u e l v o:
