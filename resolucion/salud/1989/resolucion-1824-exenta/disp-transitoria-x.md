@@ -1,0 +1,2 @@
+Artículo Transitorio.- El Fondo Nacional de Salud continuará dando curso a los programas médicos a que haya lugar, respecto de los pacientes que al 01 de enero de 1986 se encontraban en las casas de reposo inscritas y registradas como tales en dicho Servicio, a esa fecha.
+Para determinar el valor del día - cama de estos pacientes en dichos establecimientos, se estará al valor de la prestación señalada en el Código 02-02-006, reducido en un 50%.
