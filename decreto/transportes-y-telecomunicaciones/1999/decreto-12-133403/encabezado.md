@@ -1,0 +1,3 @@
+FIJA ANTIGUEDAD MAXIMA A LOS MINIBUSES QUE REALIZAN SERVICIOS DE TRANSPORTE PUBLICO DE PASAJEROS Y OTORGA FACULTAD QUE INDICA
+Núm. 12.- Santiago, 25 de enero de 1999.- Visto: Lo dispuesto en los artículos 1º y 19 Nº 8, 21 y 24 de la Constitución Política de la República de Chile; los artículos 56, 88, 89 y 98 de la ley Nº 18.290; el artículo 3º de la ley Nº 18.696; el artículo 7º del decreto supremo Nº 212 de 1992; la resolución Nº 157 de 1990, complementada por resoluciones Nº 48 de 1991 y 132 de 1994, los decretos supremos Nº 168 de 1993 y 1 de 1994, todos de este Ministerio, Subsecretaría de Transportes; el artículo 43 de la ley Nº 18.575,
+D e c r e t o:
