@@ -1,0 +1,1 @@
+Artículo 2.° Durante el período comprendido entre el 1.° de julio de 1950 y la fecha en que la Corporación de Fomento de la Producción sea notificada por la empresa de su constitución definitiva, continuará la Corporación realizando inversiones por cuenta de la empresa, las que se cargarán al saldo a que se refiere la letra b) del artículo 6.° de estos Estatutos.
