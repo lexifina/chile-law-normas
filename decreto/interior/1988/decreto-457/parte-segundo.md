@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de la Junta de Vecinos "18 de Septiembre", Unidad Vecinal 10, Comuna de Limache (ex "Población 18 de Septiembre" Unidad Vecinal 8, de la misma comuna) aprobado por Decreto Supremo de Interior 1.701 de 1972, Diario Oficial 28.441 de 1973, Exp. 8.230, V Región.
