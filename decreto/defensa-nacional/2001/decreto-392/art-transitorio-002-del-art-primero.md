@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Mientras no se disponga del Manual para uso en el Servicio Móvil Marítimo, contemplado en el artículo 61º, inciso 2, número 4 del presente Reglamento, se aceptará en su reemplazo la Cartilla Radiotelefónica del Servicio Móvil Marítimo publicada por la Dirección General.

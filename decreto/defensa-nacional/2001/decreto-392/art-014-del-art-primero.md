@@ -1,0 +1,2 @@
+Artículo 14º.- Los equipos o dispositivos radioeléctricos, incluidos los accesorios necesarios para su funcionamiento, que deban ser empleados a bordo de las naves nacionales, en cumplimiento al presente reglamento, deberán ser de un tipo aprobado por la Dirección General.
+La condición de "equipo aprobado" se acreditará mediante un "Certificado de Aprobación del Equipo", extendido por la Dirección General, conforme a las normas de procedimiento establecidas para esos fines.
