@@ -1,0 +1,1 @@
+Artículo octavo: Derógase las resoluciones N° 985 de 1985, N° 139 de 1986, N° 1.007 de 1986, N° 2.783 de 1988, N° 727 de 1990, N° 1.569 de 1990, N° 1.508 de 1992, N° 49 de 1993, N° 995 de 1993, N° 1.246 de 1994 y N° 1.368 de 1994, todas de este origen.
