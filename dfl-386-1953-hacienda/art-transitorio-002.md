@@ -1,0 +1,1 @@
+Artículo 2.o A contar desde la fecha de publicación del presente Decreto con Fuerza de Ley en el Diario Oficial, quedan derogadas todas las disposiciones legales y reglamentarias contrarias a su texto.
