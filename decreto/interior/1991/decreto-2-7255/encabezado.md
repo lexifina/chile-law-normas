@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA EN DIAS QUE SEÑALA
+Núm. 2.- La Serena, 2 de Mayo de 1991.- Visto: Lo dispuesto en los D.L. 573 y 575 de 1974, D.L. 799 de 1974, modificado por el DFL. 12-2.345 de 1979, D.S. 81 de 18 de Enero de 1984, del Ministerio del Interior, Res. Ex. 1.050 de la Contraloría General de la República, el Ord. N° 414 de 26 de Abril de 1991, del señor Alcalde de la I. Municipalidad de Coquimbo, estos antecedentes, y las atribuciones inherentes a mi cargos;
+Teniendo presente: Que la naturaleza de las funciones fiscalizadoras de variada índole que debe desempeñar la Municipalidad de Coquimbo, y la labor social y comunitaria que debe cumplir dentro del territorio de su jurisdicción, hacen necesario que el vehículo que a continuación se indica, asignado a esa Corporación, pueda circular los días Sábados en la tarde, Domingos y festivos, sin disco distintivo.
+Decreto:
