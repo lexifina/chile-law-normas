@@ -1,0 +1,6 @@
+# Ley 7.455: DISPONE QUE LA ESCUELA N.o 6 DE VILLA ALEGRE SE DENOMINARA "TIMOTEO ARAYA ALEGRIA"
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1156534&idVersion=1943-10-15>
+- Date: 1943-10-15 (LeyChile (BCN), versión «Única» vigente desde el 15 de octubre de 1943 (1943-10-15))
+- Text layer: html
+- Units: 1
