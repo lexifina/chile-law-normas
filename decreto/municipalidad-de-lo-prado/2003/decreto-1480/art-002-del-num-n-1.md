@@ -1,0 +1,1 @@
+Artículo 2º: La función municipal se ejercerá con transparencia, de manera que permita y promueva el conocimiento de los procedimientos, contenidos y fundamentos de las decisiones que se adopten en ejercicio de ella.
