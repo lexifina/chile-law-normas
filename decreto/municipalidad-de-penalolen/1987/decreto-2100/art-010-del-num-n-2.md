@@ -1,0 +1,1 @@
+Artículo 10°.- Todas las formas propagandísticas o sistemas publicitarios incluidos en esta Ordenanza podrán ser autorizadas mediante Decreto Alcaldicio, previo visto bueno de la Dirección de Obras y de Dirección de Tránsito cuando corresponda.
