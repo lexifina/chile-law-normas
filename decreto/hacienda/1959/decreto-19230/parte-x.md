@@ -1,0 +1,1 @@
+Fíjase en un 20% (veinte por ciento) el reajuste de los avalúos de los bienes raíces urbanos y rurales no agrícolas, y de líneas, postaciones y cañerías, para el año 1960, para todas las comunas del país.
