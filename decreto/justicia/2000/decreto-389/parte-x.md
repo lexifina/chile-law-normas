@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Empresa Esucomex Sociedad Anónima'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº11, con fecha 6 de septiembre de 1994 y la escritura pública otorgada con fecha 9 de marzo de 1995, ambos ante el Notario Público de Santiago, doña Olimpia Schneider Moenne-Loccoz.
