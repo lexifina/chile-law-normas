@@ -1,0 +1,1 @@
+Artículo 7°.- El crédito contra el impuesto Global Complementario que se establece en esta ley respecto de las rentas obtenidas por dueños o socios de empresas constructoras acogidas al D.F.L. N° 2, de 1959, regirá a contar del año tributario 1969."
