@@ -1,0 +1,2 @@
+Reemplázase el articulo número 11, del decreto supremo N° 158, de 4 de Mayo de 1977, del ex Ministerio de Transportes, por el siguiente: "Los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones, en caso de ausencia o impedimento para ejercer las labores inherentes a sus cargos, serán subrogados por los Jefes de Servicios o empresas dependientes del Ministerio de Transportes y Telecomunicaciones.
+La designación del subrogante se hará por resolución del Ministro de Transportes y Telecomunicaciones.
