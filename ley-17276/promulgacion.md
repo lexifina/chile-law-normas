@@ -1,3 +1,2 @@
-Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
-Santiago, siete de Enero de mil novecientos setenta.- EDUARDO FREI MONTALVA.- Sergio Ossa Pretot.- Andrés Zaldívar Larraín.- Máximo Pacheco Gómez.
-Lo que se transcribe para su conocimiento.- Carlos Gardeweg Costa, Sub-secretario de Guerra.
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlgese y llévese a efecto como ley de la República .
+Santiago, siete de enero de mil novecientos setenta.- Eduardo Frei Montalva.- Sergio Ossa.- Andres Zaldívar.- Máximo Pacheco.
