@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Iglesia Bíblica Cristiana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de julio de 1988 y 06 de marzo, 22 de abril y 05 de julio de 1989, otorgadas ante el Notario Público de Santiago, don Patricio Raby Benavente.
