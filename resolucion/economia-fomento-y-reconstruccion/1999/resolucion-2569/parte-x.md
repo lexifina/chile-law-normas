@@ -1,0 +1,2 @@
+Suspéndase transitoriamente, a contar del 1 de enero del año 2000 y hasta el 31 de diciembre del año 2004, ambas fechas inclusive, la inscripción en el Registro Artesanal de la XII Región, en todas sus categorías, en la sección pesquería del recurso Centolla Lithodes antarcticus, por mantenerse esta pesquería en el estado de plena explotación en dicha región.
+Asimismo, suspéndanse por igual período las inscripciones en el Registro Artesanal de la XII Región, de todas las especies que constituyan fauna acompañante del recurso Centolla, con trampas.
