@@ -1,0 +1,2 @@
+1.- Pónese término a la designación de doña Mabel Cabezas Bullemore como subrogante del integrante titular de la Comisión Asesora del Ministro de Hacienda en la Administración del Fondo de Garantía para Exportadores No Tradicionales.
+2.- Desígnase a don Julio Aninat Paul, RUT No. 8.454.354-3 como subrogante del integrante titular de la Comisión Asesora del Ministro de Hacienda, en la Administración del Fondo de Garantía para Exportadores No Tradicionales, en representación del Ministerio de Hacienda.
