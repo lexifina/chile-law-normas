@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y archívese el original de esta resolución con los antecedentes que corresponden para su control posterior.- Aliro Bascuñan Pacheco, Administrador del Puerto Arica.
