@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Héctor Peña Véliz, Secretario Regional Ministerial Transportes y Telecomunicaciones Región Metropolitana. Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia muñoz Villela, Jefe Depto. Administrativo.
