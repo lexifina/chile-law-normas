@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Húsares" con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 7, con fecha 12 de diciembre de 1985 y la escritura pública otorgada el 01.10.86, ante los Notarios Públicos de Angol, don Waldo L. Méndez Espinoza, suplente de don Carlos Paluz Rivas, y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club. Tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República,
