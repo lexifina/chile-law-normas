@@ -1,0 +1,1 @@
+Apruébanse las reformas que ha acordado introducir en sus estatutos la corporación denominada "CORPORACION DE SEGURIDAD Y PREVENCION DE ACCIDENTES DEL TRABAJO" con domicilio en Santiago y personalidad jurídica concedida según Decreto Nº 3026, de 18 de Octubre de 1963 .
