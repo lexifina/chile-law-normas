@@ -1,0 +1,13 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL AFECTO AL ESTATUTO ADMINISTRATIVO DEL INSTITUTO DE NORMALIZACION PREVISIONAL
+Núm. 85.- Santiago, 15 de septiembre de 1998.- Visto: La necesidad del Instituto de Normalización Previsional de contar con un Reglamento Especial de Calificaciones de su personal afecto al Estatuto Administrativo; lo dispuesto en el art. 49 de la ley Nº 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado, y
+Considerando
+1. El art. 49 de la ley Nº 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado, que dispone que los servicios públicos pueden establecer procedimientos especiales para calificación de sus funcionarios, que permita asegurar su objetividad e imparcialidad en el citado proceso.
+2. La necesidad del Instituto de Normalización Previsional de contar con un Reglamento Especial de Calificaciones del personal del Instituto afecto al Estatuto Administrativo, destinado a perfeccionar el sistema general de calificaciones aplicado, como un instrumento que permite adecuar las particularidades del Servicio a dicho sistema.
+3. Lo establecido en la ley Nº 19.553, publicada en el Diario Oficial de 4 de febrero de 1998, que concede asignación de modernización y otros beneficios que indica, a los personales de planta y de contrata que señala, entre los que se encuentran los funcionarios del Instituto de Normalización Previsional.
+4. El Instructivo Presidencial sobre calificaciones contenido en el oficio Gab. Pres. Nº 006, de 2 de junio de 1998, que establece un conjunto de instrucciones y recomendaciones para la adecuada implementación del sistema calificatorio para el período 1998/1999 y la circular Min. Int. Nº R 061, del 4 septiembre de 1998, que fija procedimientos para la elaboración de reglamentos especiales de calificación.
+5. El decreto supremo Nº 1.825, del Ministerio del Interior, publicado en el Diario Oficial de 10 de septiembre de 1998.
+6. Lo dispuesto en el DFL Nº 278, de 1960; DL Nº 3.502, de 1980; el art. 49 de la ley Nº 18.575; la ley Nº 18.689; la ley Nº 18.834, de 1989; las facultades que me otorga el DFL Nº 17, de 1989, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; y lo establecido en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55, de 1992, de la Contraloría General de la República.
+D e c r e t o
+Apruébase el Reglamento Especial de Calificaciones del personal afecto al Estatuto Administrativo del Instituto de Normalización Previsional, que es del siguiente tenor:
+REGLAMENTO DE CALIFICACIONES DEL PERSONAL AFECTO AL ESTATUTO
+ADMINISTRATIVO DEL INSTITUTO DE NORMALIZACION PREVISIONAL
