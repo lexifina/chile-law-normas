@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre Seguridad Social entre la República de Chile y el Reino de los Países Bajos, suscrito el 10 de enero de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
