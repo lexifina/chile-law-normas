@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 1º de abril de 2000 presentada por D. Omar Hernández Alcayaga (RUT Nº 9.725.131-2), al cargo de Secretario Regional Ministerial de Economía en la IV Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Hernández Alcayaga no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
