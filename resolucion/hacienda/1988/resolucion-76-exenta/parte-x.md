@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a la Sociedad Alfa Ltda., domiciliada en San Diego No. 737, de la ciudad de Santiago, Región Metropolitana.
