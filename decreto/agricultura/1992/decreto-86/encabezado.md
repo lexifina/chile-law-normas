@@ -1,0 +1,7 @@
+REGULA CIRCULACION DE VEHICULOS QUE INDICA DE LA CORPORACION NACIONAL FORESTAL
+Santiago, 14 de Abril de 1992.- Hoy se decretó lo que sigue: Núm. 86.- Visto: La solicitud de la Corporación Nacional Forestal contenida en el oficio Nº267, de 1992; lo dispuesto en el decreto ley Nº799, de 1974 y sus modificaciones; los decretos supremos Nºs. 1.407, de 1991 y 45, de 1992, ambos del Ministerio del Interior; los decretos supremos Nºs. 61 y 232, de 1981 y Nº20 de 1983, todos del Ministerio de Agricultura; el D.F.L. Nº294, de 1960; los artículos 32, Nº8 y 35 de la Constitución Política de la República, y
+Considerando:
+Que, para el cumplimiento eficiente de sus funciones, el personal de la Corporación Nacional Forestal debe efectuar controles técnicos de quemas y combates de incendios forestales, en lugares apartados de los centros urbanos y esas tareas exceden frecuentemente la jornada ordinaria de trabajo y deben desarrollarse inclusive en días inhábiles.
+Que la Corporación debe coordinar los programas de asistencia técnica internacional en materia silvoagropecuaria, labor que implica proporcionar los medios para el desplazamiento de los funcionarios de los gobiernos extranjeros o de los organismos internacionales que participan en la realización de esos trabajos.
+Que por razones de conveniencia técnica, algunos de los vehículos autorizados deben ser sustituidos por otros, que puedan circular en Sábados en la tarde, Domingos y festivos, sin restricción de horario y con el disco distintivo ordenado por la ley.
+Decreto:
