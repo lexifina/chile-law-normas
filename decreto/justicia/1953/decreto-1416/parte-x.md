@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Las Asambleas de Dios", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da constancia la escritura pública otorgada ante el notario de este departamento don Mario Costa Prado, suplente del titular don José María Bórquez, con fecha ocho de Abril de mil novecientos cincuenta y dos.
