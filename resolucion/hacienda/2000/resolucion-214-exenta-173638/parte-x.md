@@ -1,0 +1,3 @@
+1.- Revócase la autorización de existencia de la sociedad anónima especial denominada ''Administradora de Fondos de Terceros Santa Lucía Sociedad Anónima'' que le fue conferida por resolución exenta Nº 195 de 9 de julio de 1997, en conformidad a las disposiciones de la ley Nº 19.491.
+2.- Desígnase liquidador de la sociedad antes individualizada, a la funcionaria de esta Superintendencia de Valores y Seguros, abogado, doña Carmen Undurraga Martínez, Rol Unico Tributario Nº 2.823.170-9, quien estará investida de las facultades que la ley confiere al liquidador de una sociedad anónima.
+3.- Cúmplase con lo dispuesto en el inciso final del artículo 44 del D.F.L. Nº 251, de 1931.
