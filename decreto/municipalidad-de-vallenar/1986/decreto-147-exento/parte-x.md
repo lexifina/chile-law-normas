@@ -1,0 +1,1 @@
+1°.- Efectúense las modificaciones y agregados que más adelante se indican en el Art. 29 de la Ordenanza Municipal por derechos varios de fecha 04 de Enero de 1982, publicada en el Diario Oficial del 30 de Enero de 1982.
