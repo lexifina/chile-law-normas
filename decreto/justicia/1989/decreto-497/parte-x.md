@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Centro Melchor Concha y Toro de Puente Alto", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 08 de octubre de 1986, 31 de agosto de 1987 y 14 de marzo de 1988, otorgados ante los Notarios Públicos de Puente Alto, don René Antonio Santelices Gamboa, la primera y don Hugo Franzani Jara, las restantes.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
