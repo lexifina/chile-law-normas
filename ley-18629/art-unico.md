@@ -1,0 +1,1 @@
+Artículo único: Reemplázase el artículo 13 del decreto con fuerza de ley N° 292, de 1953, por el siguiente: "Las Gobernaciones Marítimas serán 16, a saber: Arica, Iquique, Antofagasta, Caldera, Coquimbo, Valparaíso, Hanga Roa, San Antonio, Talcahuano, Valdivia, Puerto Montt, Castro, Aysén, Punta Arenas, Puerto Williams y Antártica Chilena".
