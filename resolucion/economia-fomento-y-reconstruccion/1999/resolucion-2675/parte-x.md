@@ -1,0 +1,1 @@
+Por resolución Nº 2.675, de 30 de diciembre de 1999, de esta Subsecretaría, se rechaza la solicitud de concesión de acuicultura Nº 97110107, presentada por HUMBERTO JOSE FISCHER LLOP, para operar un centro de cultivo ubicado en Canal Bynon, Sector Sur de la Isla Benjamín-3, comuna de Cisnes, provincia de Aysén, XI Región.
