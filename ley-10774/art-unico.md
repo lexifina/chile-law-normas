@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todo los efectos legales, en la hoja de servicios del señor Miguel Chijani Cárdenas, 1 año, 8 meses y 28 días, servidos como personal de reserva en la Fuerza Aérea de Chile, desde el 2 de Mayo de 1944 y el 31 de Enero de 1946.
