@@ -1,0 +1,2 @@
+Artículo 7: En el evento de producirse una variación en la información incorporada al Registro, la Institución afectada tendrá un plazo de 10 días hábiles para informarlo a la municipalidad.
+La Secretaria de Planificación Comunal, por su parte, tendrá un plazo de 5 días hábiles para actualizar la información en el Registro y otorgar a la Institución respectiva el comprobante de haberse efectuado tal actualización.
