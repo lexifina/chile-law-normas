@@ -1,0 +1,2 @@
+Artículo único: Agrégase el siguiente inciso final al artículo 8º del decreto supremo de Educación Nº 8.144, de 1980:
+''Asimismo, podrán combinar cursos de 7º y 8º año, las escuelas básicas rurales con cursos multigrados, en razón de aislamiento geográfico, inexistencia de otras alternativas accesibles para la continuación de estudios o vulnerabilidad socioeconómica de la población, previa autorización del Jefe Departamento Provincial de Educación respectivo''.
