@@ -1,0 +1,1 @@
+Artículo 27º.- El título de "Oficial Graduado", a que se refiere el inciso 2º del artículo 42º, no se exigirá a los actuales Tenientes Coroneles de Intendencia ni a los Mayores de Intendencia que al 1º de Marzo de 1967, tenían cuatro o más años en su grado.

@@ -1,0 +1,1 @@
+Artículo 16º.- Al personal en actual retiro le serán computables para todos los efectos legales, incluso quinquenios, los servicios prestados en las ex Policías Fiscales. De igual derecho disfrutarán sus asignatarios de montepío.
