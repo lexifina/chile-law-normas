@@ -1,5 +1,5 @@
 Artículo único: Rectificase el decreto supremo exento de Educación Nº 1.031 de 18 de octubre de 2002, en el siguiente sentido:
-1.- En el artículo 1º letra m) última línea, donde dice "7-y más", debe decir "11-y más".
+1.- En el artículo 1º letra m) última línea, donde dice "7-y más", debe decir "11-y más" por cada sede adicional
 2.- En el artículo 2º agrégase una letra k) nueva:
 k) Solicitudes de planes y programas de estudios de carreras de instituciones de educación superior que han perdido su reconocimiento oficial.
 * Por el programa completo de
