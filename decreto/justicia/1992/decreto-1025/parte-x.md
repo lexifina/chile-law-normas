@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo No. 883, de 13 de julio de 1992, en el sentido que el nombre de dicha entidad es "Fundación para la Promoción y Desarrollo de la Mujer", que podrá usar el nombre "PRODEMU".
