@@ -1,0 +1,1 @@
+Artículo transitoris: Los auspicios que se soliciten dentro de de treinta (30) días siguientes a la publicación del presente decreto, no estarán afectos al plazo señalado en el inciso 2° del artículo 4° precedente.
