@@ -1,0 +1,5 @@
+Artículo Unico: Modifícase en la forma que se indica los Decretos Supremos de Hacienda N°s 898 y 899 de 1995:
+a) Agrégase al número 1 de ambos decretos, después de la frase: "... Banque Nationale de París", y antes de la coma que la sigue, la frase: "... y con el Banque Paribas...".
+b) Asimismo, agrégase en el número 4 de ambos decretos, después de la frase: "... Banque Nationale de París", y antes de la palabra "sobre" que la sigue, la frase: "... y con el banco Banque Paribas...".
+c) Además, agrégase al número 6 de ambos decretos, después de la frase: "... Banque Nationale de París..." y antes de la coma que la sigue, la frase "y el banco Banque Paribas".
+d) Finalmente, sustitúyese en los números 1 y 2 del Decreto Supremo N° 899, el guarismo "7.880.092,65" por el guarismo "7.888.092,65"; y en el número 1 del citado decreto, la expresión "(Siete millones ochocientos ochenta mil noventa y dos coma sesenta y cinco...)", por la expresión "(Siete millones ochocientos ochenta y ocho mil noventa y dos...)".
