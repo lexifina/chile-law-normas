@@ -1,0 +1,1 @@
+Prevéngase a la Junta de almonedas que no publique las propuestas hasta despues de apercibir de remate, y que las que queden abiertas por no haber alguna ventajosa se guarden bajo de llave. Trascribase a la Junta para su cumplimiento, y tómese razon en la Contaduría mayor.
