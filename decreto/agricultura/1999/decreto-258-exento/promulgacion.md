@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden del Presidente de la República, Angel Sartori Arellano, Ministro de Agricultura.- Juan Gabriel Valdés Soublette, Ministro de Relaciones Exteriores.- Manuel Marfán Lewis, Ministro de Hacienda.- Sergio Jiménez Moraga, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Jean Jacques Duhart Saurel, Subsecretario de Agricultura.
