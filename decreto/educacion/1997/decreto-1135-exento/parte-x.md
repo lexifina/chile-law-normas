@@ -1,0 +1,1 @@
+Por decreto exento Nº 1.135 de fecha 11 de noviembre de 1997 del Ministerio de Educación, se reemplazaron a contar de agosto de 1997 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Juan Bohon, que fueran aprobadas por resolución exenta de Educación Nº 3.356 del 13 de diciembre de 1988.
