@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio sobre el Reglamento Internacional para Prevenir los Abordajes, 1972, acordado por la Conferencia de la Organización Consultiva Marítima Intergubernamental, celebrada en Londres entre los días 4 y 20 de Octubre de 1972.
