@@ -1,6 +1,6 @@
 # Resolución 1106 EXENTA de 2000, Ministerio de Vivienda y Urbanismo: FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA LLAMADOS A POSTULACION DEL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (TITULO I), PARA LLAMADOS A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES (TITULO II) Y PARA LLAMADOS A POSTULACION COLECTIVA CON PROYECTOS DE SANEAMIENTO SANITARIO PARA PREDIOS RURALES (TITULO III), DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE Y SU FORMA DE PRESENTACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=168134&idVersion=2000-05-06>
-- Date: 2000-05-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de mayo de 2000 (2000-05-06); publicada en el Diario Oficial el 6 de mayo de 2000, promulgada el 27 de abril de 2000)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=168134&idVersion=2001-02-20>
+- Date: 2001-02-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de febrero de 2001 (2001-02-20))
 - Text layer: html
 - Units: full text (no article headings found)
