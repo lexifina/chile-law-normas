@@ -1,3 +1,0 @@
-DECLARA COMO MERCANCIAS DE DEPOSITO CONDICIONADO A CARGAS QUE INDICA
-Núm. 182.- Valparaíso, 28 de Abril de 1987.- Vistos: la resolución Nº 478 de 1986, de la Empresa Portuaria de Chile, sobre cargas peligrosas, publicada en el Diario Oficial el 14-01-87; la circunstancia que los vehículos de combustión interna contienen normalmente productos catalogados por IMO como cargas peligrosas, entre otros, el combustible; el artículo Nº 54 del D.S. (TT y TT) Nº 198 de 1981, que califica las cargas recepcionadas en los Puertos y en uso de las facultades que me confiere el artículo 5º, 12º y 13º Nº 20 del D.F.L. Nº 290, de 1960, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. (TT y TT) Nº 91 de 1978, dicto la siguiente:
-Resolución:
