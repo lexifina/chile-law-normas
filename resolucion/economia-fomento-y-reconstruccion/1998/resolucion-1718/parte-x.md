@@ -1,1 +1,0 @@
-Por resolución Nº 1.718 de 30 de noviembre de 1998 de esta Subsecretaría, déjase sin efecto las resoluciones Nº 1.323 de 1989 y Nº 1.477 de 1995, de esta Subsecretaría, que autorizaron a la ASOCIACION GREMIAL DE BUZOS MARISCADORES DE NEHUENTUE, para instalar y operar el centro de cultivo ubicado en Río Imperial, Caleta Nehuentué, comuna de Carahue, provincia de Cautín, IX Región.
