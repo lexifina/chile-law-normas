@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 26 de abril de 2002 a don Mario Sandro Valenzuela Vásquez, RUT 6.232.623-9, Planta de Directivos, Director Regional Tesorero grado 6º EU, para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la VI Región-Rancagua.
