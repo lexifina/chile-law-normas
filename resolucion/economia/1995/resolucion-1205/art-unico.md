@@ -1,1 +1,0 @@
-Artículo único.- Suspéndase transitoriamente, a contar de la fecha de publicación de la presente Resolución y por el lapso de dos años, la inscripción en el Registro Artesanal de la I a la XI Regiones, en todas sus categorías, en la sección pesquería de la especie Lapa (Fissurella spp.), por haber alcanzado el estado de plena explotación en dichas Regiones.
