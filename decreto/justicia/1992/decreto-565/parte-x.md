@@ -1,0 +1,1 @@
+No ha lugar a la solicitud de aprobación de fusión de las entidades denominadas "Escuadrilla Simbólica de Aviación" y "Centro de Ex Cadetes y Oficiales de la Fuerza Aérea de Chile", para crear el "Centro de Ex - Cadetes y Oficiales de la Fuerza Aérea de Chile Aguilas Blancas" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
