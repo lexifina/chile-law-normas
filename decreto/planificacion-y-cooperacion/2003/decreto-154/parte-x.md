@@ -1,0 +1,1 @@
+Acéptase, a contar del 18 de agosto del año 2003, la renuncia voluntaria presentada por don Jaime Andrade Guenchocoy, a su cargo de Subsecretario de Planificación y Cooperación y al de Coordinador de Políticas y Programas Indígenas de Gobierno.
