@@ -1,0 +1,2 @@
+1.- Declárase oficial e internacional la "V Exposición Mundial para la Minería Latinoamericana, EXPOMIN '98", organizada por la Sociedad Nacional de Agricultura, en su recinto "Parque Ferial Fisa Maipú" de Santiago, entre los días 12 y 16 de mayo de 1998, ambas fechas inclusive.
+2.- La exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley Nº 11.534.
