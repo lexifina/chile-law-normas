@@ -1,0 +1,3 @@
+DISPONE EL INGRESO EN SEIS CUOTAS EN LAS CAJAS DE PREVISION DE LAS PRIMERAS DIFERENCIAS DE LAS REMUNERACIONES QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
