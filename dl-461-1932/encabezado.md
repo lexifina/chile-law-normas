@@ -1,0 +1,3 @@
+Traspasa fondos
+Núm. 461.- Santiago, 22 de Agosto de 1932.- Teniendo presente: que en 07-02-04-m del Presupuesto vigente se destinan fondos para mantenimiento de un automóvil al servicio del jefe de la Sección Administrativa de la Dirección General de Educación Primaria, cargo que no ha sido consultado en la reorganización del servicio aprobada por decreto número 220 de Julio último, y que las disposiciones en vigencia autorizan a la Sección Locales del Ministerio de Educación para usar automóvil, por cuanto le es indispensable para efectuar las visitas de inspección, se dicta el siguiente
+Decreto-ley:
