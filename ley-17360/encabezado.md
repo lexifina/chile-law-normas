@@ -1,0 +1,4 @@
+LEY NUM. 17.360
+DECLARA MUERTE PRESUNTA. CONCEDE PENSIONES DE GRACIA A DEUDOS QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
