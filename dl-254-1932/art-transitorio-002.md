@@ -1,0 +1,1 @@
+2.o) Los gastos variables del Servicio se harán, asímismo, con cargo al ítem global 09/04, indicado en el mencionado artículo 3.o, mientras se efectúa la distribución de dichos fondos, conforme a las normas presupuestarias y a la nueva organización.
