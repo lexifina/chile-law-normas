@@ -1,0 +1,1 @@
+Desígnase, a contar desde el 01 de agosto del presente año, en calidad de interino, a don Raúl Norambuena Martínez, como Rector del Instituto Profesional de Santiago. El Sr. Norambuena Martínez, conservará su cargo actual de Prorrector del citado Instituto mientras sirva el presente interinato.
