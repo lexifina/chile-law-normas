@@ -1,0 +1,1 @@
+Artículo 3°.- La aplicación de este Reglamento corresponderá a la Dirección General, debiendo imponer la sanción o declarar la no existencia de la infracción mediante Resolución del Director General, una vez terminada la investigación de los hechos.

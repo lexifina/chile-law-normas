@@ -1,0 +1,2 @@
+Artículo 20°.- El afectado por una Resolución que aplique sanciones menores que las señaladas en el art. anterior, suspensión del permiso o licencia o amonestación podrá solicitar al Director General la reconsideración de su decisión.
+El recurso deberá interponerse, por escrito, dentro del plazo de diez hábiles desde la fecha de notificación, entendiéndose practicada la notificación al 3er. día de recepcionada la carta certificada por el servicio de correo respectivo.
