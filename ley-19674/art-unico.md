@@ -1,0 +1,11 @@
+''Artículo único.- Introdúcense las siguientes modificaciones en el decreto con fuerza de ley Nº 1, de 1982, de Minería, Ley General de Servicios Eléctricos:
+1) Agrégase en el número 5 del artículo 2º, a continuación del punto (.) que se sustituye por la conjunción ''y'', la expresión ''demás servicios asociados al suministro de electricidad o que se presten en mérito de la calidad de concesionario de servicio público.''.
+2) Modifícase el artículo 90, del Capítulo I, Título IV, de la siguiente forma:
+a) Sustitúyese su encabezamiento por el siguiente texto:
+''Artículo 90.- Están sujetos a fijación de precios los suministros de energía eléctrica y los servicios que a continuación se indican:''.
+b) Agrégase a continuación de su numeral 3, el siguiente número 4, nuevo:
+''4.- Los servicios no consistentes en suministros de energía, prestados por las empresas sean o no concesionarias de servicio público que, mediante resolución de la Comisión Resolutiva, creada por el decreto ley Nº 211, de 1973, dictada a solicitud de la Superintendencia de Electricidad y Combustibles o de cualquier interesado, sean expresamente calificados como sujetos a fijación de precios, en consideración a que las condiciones existentes en el mercado no son suficientes para garantizar un régimen de libertad tarifaria.''.
+3) Agrégase a continuación del artículo 107, el siguiente artículo 107 bis, nuevo:
+''Artículo 107 bis.- Los precios de los servicios a que se refiere el número 4 del artículo 90 se calcularán sobre la base de los estudios de costos y los criterios de eficiencia a que se refiere el artículo anterior.
+Los valores resultantes no formarán parte del valor agregado de distribución, se actualizarán mensualmente de acuerdo a la variación de los índices de precios u otros que se establezcan en el decreto que los fije.
+Los precios así determinados serán sometidos a revisión y determinación de nuevos valores con ocasión del proceso de fijación de tarifas de suministros de distribución sin perjuicio de que, en cualquier momento, cuando la Comisión Resolutiva así lo determine, el Ministerio de Economía, Fomento y Reconstrucción, mediante decreto, formalice su descalificación como servicio sujeto a fijación de precios.''.
