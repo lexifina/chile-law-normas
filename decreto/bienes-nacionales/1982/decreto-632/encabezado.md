@@ -1,0 +1,6 @@
+DESAFECTA DE SU CALIDAD DE TAL A PARQUE NACIONAL "LAGO LAS TORRES", DE LA XI REGION Y LO DECLARA RESERVA FORESTAL
+Núm. 632.- Santiago, 29 de Septiembre de 1982.- Vistos: Estos antecedentes y lo informado por la División de Bienes Nacionales, en oficio Nº 1.618, de 10 de Septiembre de 1982; por el Ministerio de Agricultura, en oficio Nº 416, de 19 de Agosto de 1982; por el Asesor Ecológico del Ministerio de Bienes Nacionales en oficio Nº 23, de 28 de Agosto de 1982 y por el Departamento Jurídico, en oficio Nº 256, de 2 de Septiembre de 1982;
+Considerando:
+- Que la baja diversidad vegetacional presente en el Parque Nacional Lago Las Torres y la ausencia en él de rasgos naturales o científicos sobresalientes, unidas al alto grado de alteración de sus recursos, impiden cumplir en dicha área los objetivos que se persiguen a través de la señalada categoría de manejo;
+- Que no obstante, la extrema susceptibilidad de los recursos existentes a sufrir degradación, hace imprescindible proteger el área en resguardo del bienestar de la comunidad, objetivo factible de lograr mediante el manejo del área en calidad de Reserva Forestal; y, en virtud de lo dispuesto en el artículo 21º del D.L. Nº 1.939, de 1977.
+Decreto:
