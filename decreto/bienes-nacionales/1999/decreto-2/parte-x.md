@@ -1,0 +1,2 @@
+1º.- Compleméntase el D.S. Nº 626, de fecha 10 de septiembre de 1997, en el sentido que el segundo lugar en orden de subrogancia, lo ocupará don Héctor Soto Aravena, Jefe de la Oficina Provincial de Bienes Nacionales de Osorno, Grado 6º E.U.R., de la Planta de Directivos, del Ministerio de Bienes Nacionales.
+2º.- Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar de la fecha de nombramiento de subrogación.
