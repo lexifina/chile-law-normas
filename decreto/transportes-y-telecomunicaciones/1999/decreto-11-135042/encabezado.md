@@ -1,0 +1,3 @@
+COMPLEMENTA VALOR PATRIMONIAL DE LA EMPRESA PORTUARIA VALPARAISO
+Núm. 11.- Santiago, 22 de enero de 1999.- Visto: La ley 19.542, de 19 de diciembre de 1997, que moderniza el Sector Portuario Estatal, en particular en sus artículos 3º, 6º y 7º transitorios; el D.S. Nº 225, de 14 de septiembre de 1998, del Ministerio de Transportes y Telecomunicaciones, que establece valor patrimonial y determina pasivo con el Fisco para la Empresa Portuaria Valparaíso; el acuerdo adoptado por el Directorio de la Empresa Portuaria de Chile en la Sesión Ordinaria Vigésima Segunda celebrada el 9 de diciembre de 1998 y, lo dispuesto en el artículo 32º Nº 8 de la Constitución Política del Estado.
+D e c r e t o:
