@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Judith Elena Caro Valdés, para todos los efectos legales, el tiempo servido entre el 24 de Diciembre de 1956 y el 27 de Abril de 1957; y entre el 7 de Mayo de 1957 y el 31 de Diciembre de 1957.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
