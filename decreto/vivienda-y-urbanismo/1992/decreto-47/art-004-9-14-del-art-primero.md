@@ -1,1 +1,1 @@
-Artículo 4.9.14. Todo edificio destinado a hotel con capacidad para más de 50 camas deberá consultar al menos una habitación con acceso a un baño habilitado para el uso de personas con discapacidad en sillas de ruedas.
+Artículo 4.9.14. Todo edificio destinado a hotel con capacidad para más de 50 camas deberá consultar al menos una habitación con acceso a un baño privado habilitado para el uso de personas con discapacidad en sillas de ruedas.
