@@ -1,0 +1,1 @@
+Artículo cuarto.- Los cargos del artículo 1º del presente decreto con fuerza de ley tendrán las remuneraciones establecidas en las categorías y grados de la respectiva escala, contemplada en el DFL. Nº 40, de 1959, con sus modificaciones posteriores.
