@@ -1,0 +1,2 @@
+Modifícase el decreto Nº 442, de 1975, del Ministerio de Economía, Fomento y Reconstrucción, que delega atribuciones en sus Secretarios Regionales Ministeriales, en el sentido de agregar en el artículo 1º, Nº 3, la siguiente letra:
+d) Atribuciones de los números 3 y 4 del artículo 131º y 148º del D.F.L. Nº 1, de Minería, de 1982. Por resolución del Ministerio de Economía, Fomento y Reconstrucción se señalará la oportunidad y forma de ejercitar, específicamente, cada una de las atribuciones.
