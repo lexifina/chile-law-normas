@@ -1,0 +1,3 @@
+ARTICULO XVI
+En los asuntos concernientes al control de los medios de pago internacionales, de importaciones y de exportaciones, que no se hayan estipulado expresamente en el presente Convenio, ambo Gobiernos se concederán recíprocamente en tratamiento no menos favorable que el que conceden, en igualdad de condiciones y circunstancias a cualquier otro país.
+En materia de concesión de divisas extranjeras para la conversión de los valores provenientes de las recaudaciones consulares que un país hace en el otro, ambos Gobiernos se conceden la debida reciprocidad del tratamiento de la Nación más favorecida. Dichas conversiones se harán de acuerdo con el tipo oficial de cambio vigente en el país respectivo, sin recargo alguno para la moneda de que se trate.
