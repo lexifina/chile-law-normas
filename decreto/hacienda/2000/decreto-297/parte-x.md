@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2000, a doña María Eugenia Wagner Brizzi, RUT Nº 7.107.202-9, como Subsecretario de Hacienda, grado C de la Escala Unica de Sueldos, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
