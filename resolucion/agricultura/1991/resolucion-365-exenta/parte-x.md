@@ -1,0 +1,2 @@
+1.- Los tenedores a cualquier título de vinos y chichas a granel, deberán declarar al Servicio Agrícola y Ganadero sus existencias al 28 de Febrero de cada año, antes del 30 de Marzo de ese mismo año.
+2.- Los productores de vinos y chichas a granel deberán efectuar, igualmente al Servicio Agrícola y Ganadero una declaración jurada anual de su cosecha correspondiente a cada viña, antes del 30 de Mayo de cada año.
