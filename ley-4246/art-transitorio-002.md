@@ -1,0 +1,1 @@
+Art. 2º Reemplázase la fecha "31 de Diciembre de 1926", por "31 de Diciembre de 1927", en el artículo 12 de la ley número 4,113, referido a la percepción de contribuciones y cumplimiento de deudas atrasadas en favor del Fisco.
