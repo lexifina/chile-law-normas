@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS LA INTERNACION DEL EQUIPO Y MATERIAL QUE DETALLA, DESTINADOS A LA SOCIEDAD HOSPITAL PURRANQUE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
