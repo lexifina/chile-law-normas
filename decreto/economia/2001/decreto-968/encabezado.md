@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA
+Núm. 968.- Santiago, 28 de diciembre de 2001.- Visto: Estos antecedentes, los oficios Nº 16644-300, de fecha 29.12.00 y 16806-300, de fecha 5.2.01, ambos del Instituto Nacional de Normalización; los memorándum del Departamento de Comercio Exterior Nº 56, 67, 156 y 276, de fecha 12.2.01, 21.2.01, 21.5.01 y 18.7.01, respectivamente; lo dispuesto en el Nº 16 del artículo 4º del decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; el decreto con fuerza de ley Nº 1, de 1982, del Ministerio de Minería; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+D e c r e t o:
