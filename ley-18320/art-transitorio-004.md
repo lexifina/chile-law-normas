@@ -1,0 +1,1 @@
+Artículo 4°.- El Servicio no podrá proceder a notificar a contribuyentes para los efectos de las revisiones previstas en el N° 1° del artículo único permanente, o en el artículo 3° transitorio de la presente ley, sino después de transcurridos 30 días de su vigencia.
