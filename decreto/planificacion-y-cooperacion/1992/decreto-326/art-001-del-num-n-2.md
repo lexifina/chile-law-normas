@@ -1,0 +1,1 @@
+Artículo 1°.- El presente Reglamento contiene las normas que regirán al Registro de Consultores del Ministerio de Planificación y Cooperación, en materias relativas a estudios sobre planificación de inversiones en infraestructura de transporte.
