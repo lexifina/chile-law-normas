@@ -1,0 +1,1 @@
+Artículo segundo: Durante su permanencia en el extranjero, el funcionario público antes individualizado conservará la propiedad de su cargo, percibiendo su renta en moneda nacional. El pago del viático que proceda será de cargo de la Oficina Nacional de Emergencia del Ministerio del Interior y se imputará al ítem 21-05-002 del Presupuesto de ese Servicio.
