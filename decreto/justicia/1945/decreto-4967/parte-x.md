@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sindicato Profesional de Empleados Particulares de la Fábrica de Cemento "El Melón" S. A. de Calera y Navío", con domicilio en La Calera, del departamento de Quillota, y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicho Sindicato, en los términos de que dan testimonio la escritura pública adjunta otorgada ante el notario público de Valparaíso don Leoncio Rivera Cruzat, con fecha 22 de Septiembre de 1945.
