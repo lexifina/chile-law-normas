@@ -1,0 +1,2 @@
+1° Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Villa Lo Miranda Limitada, de sigla Lomicoop Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébase el estatuto de la mencionada entidad, que se contiene en el Acta Constitutiva celebrada el día 11 de Noviembre de 1984 y protocolizada ante don Ramón Briones Toledo, Notario Público de Santiago, con fecha 08 de Enero de 1985, bajo el N° 1380 del Repertorio.
