@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese la letra a) del artículo 11° del Decreto Supremo No. 123 de 1984, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, por el siguiente:
+"a) Un cuadro de 45 mm. de alto y 172, mm. de ancho, demarcado y que contendrá las inscripciones "Examen Médico", "Examen Teórico", "Examen Práctico" y espacios para las anotaciones de resultado, fecha y firma del funcionario responsable del examen, y".
