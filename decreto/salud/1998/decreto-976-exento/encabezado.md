@@ -1,6 +1,0 @@
-AUTORIZA CIRCULACION DE VEHICULO EN TERMINOS QUE SEÑALA Y SU USO PRIVATIVO
-Núm. 976 exento.- Santiago, 17 de septiembre de 1998.- Visto: El oficio Ord. Nº 2.164, de 1998, del señor Director del Servicio de Salud San Felipe-Los Andes; lo dispuesto en los artículos 1º, 2º, 3º y 6º del decreto ley Nº799, de 1974, y sus modificaciones; el artículo 1º, Nºs. 5 y 107, del decreto Nº 654, de 1994, modificado por decreto Nº 976, de 1995, ambos del Ministerio del Interior; el dictamen Nº 33.955, de 1993, y el oficio circular Nº35.593, de 1995, ambos de la Contraloría General de la República; la resolución Nº 520, de 1996, de la misma procedencia, y los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile, y
-Considerando:
-Que por las funciones propias de su cargo las labores del señor Director del Servicio de Salud San Felipe-Los Andes se extienden frecuentemente a días y horas inhábiles y comprenden la supervisión, coordinación y control de los establecimientos asistenciales que posee el Servicio en el territorio de su competencia, y
-Que el referido Servicio ha adquirido por resolución exenta Nº 68, del presente año, un nuevo vehículo para contribuir al mejor desempeño de las tareas que debe cumplir el citado señor Director, dándose de baja el anterior vehículo destinado al efecto,
-D e c r e t o:
