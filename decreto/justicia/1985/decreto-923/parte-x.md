@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Caza, Pesca y Lanzamiento Los Pumas", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 1, con fecha 01 de marzo de 1985, ante el Notario Público de Angol, don Carlos Paluz Rivas.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar estricto cumplimiento a las normas que regulan el ejercicio de la pesca y de la caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
