@@ -1,0 +1,1 @@
+Por resolución exenta No. 326 del 05 de Octubre de 1987 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la I Región, se autoriza a José Dolores Cordero Pavez para efectuar el servicio de taxi colectivo urbano de pasajeros Línea No. 11 de Iquique, cuyo trazado fue autorizado por resolución No. 113 del 24 de Julio de 1984, de esta Secretaría Regional.
