@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA EN DIAS SABADOS EN LA TARDE, DOMINGOS Y FESTIVOS DE LA COMPAÑIA CHILENA DE GENERACION ELECTRICA S.A. CHILECTRA GENERACION S.A.
+Núm. 68.- Santiago, 18 de Marzo de 1985.- Visto: El decreto ley Nº 799 de 1974; modificado por el DFL Nº 12-2.345 de 22 de Junio de 1979; la circular Nº 9.277 de 1975 de la Contraloría General de la República; lo solicitado por Ord. Nº 01345/85 de la Corporación de Fomento de la Producción y antecedentes que se acompañan:
+Considerando: Que con el fin de prestar los servicios públicos que realiza la Compañía Chilena de Generación Eléctrica S.A. Chilectra Generación S.A. ha solicitado autorización para que dos de sus vehículos puedan circular los días Sábados en la tarde, Domingos y festivos provistos con el correspondiente disco distintivo,
+Decreto:
