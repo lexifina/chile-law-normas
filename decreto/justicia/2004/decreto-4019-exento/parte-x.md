@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia Apostólica Cristiana del Séptimo Día", con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de diciembre de 2003 y 8 de noviembre de 2004, ambas otorgadas en la Notaría Pública de Talcahuano, de don Juan Roberto Arias Garrido.
