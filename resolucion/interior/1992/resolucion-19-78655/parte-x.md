@@ -1,0 +1,1 @@
+Autorízase la circulación en los días sábados en la tarde, domingos y festivos, además se faculta la exención del Disco Distintivo del vehículo Patente Unica DB-6819-2, Modelo Chevy 500, marca Chevrolet, año 1992, camioneta de dominio de la I. Municipalidad de Caldera.
