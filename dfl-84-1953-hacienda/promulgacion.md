@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese en el 'Diario Oficial' y en la recopilación que corresponda de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Eugenio Suárez Herreros.- Juan B. Rossetti.
