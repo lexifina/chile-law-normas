@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia de Jesucristo Voz del que Clama en el Desierto", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 16 de Mayo y 22 de Noviembre de 1990, y 18 de Diciembre de 1991, otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
