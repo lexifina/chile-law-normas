@@ -1,0 +1,1 @@
+Art. 1: El Consejo Económico y Social Comunal es un órgano asesor de la municipalidad compuesto por representantes de la comunidad local organizada, cuyo objeto es asegurar la participación de las organizaciones comunitarias de carácter territorial y funcional, y de actividades relevantes en el progreso económico, social y cultural de la comuna.
