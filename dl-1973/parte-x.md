@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase, por el plazo de noventa días, y a contar del 30 de Octubre de 1977, la vigencia de la tasa adicional a que se refiere el artículo primero del decreto ley número 1.227, de 1975, modificado por el decreto ley número 1.646, y renovado por el decreto ley Nº 1.868, de 1977, y sustitúyese su porcentaje de "1,5%" por "0,5%".
