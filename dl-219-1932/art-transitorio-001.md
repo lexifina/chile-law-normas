@@ -1,0 +1,1 @@
+Artículo transitorio. El personal docente, administrativo y de servicio de la Escuela de Educación Física y sus anexos, continuará pagándose con los ítem respectivos que figuran en la Ley de Presupuestos del presente año.
