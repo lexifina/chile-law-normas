@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de julio de 2000, la renuncia voluntaria presentada por don Manuel Inostroza Palma (RUT 9.231.042-6), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región Metropolitana (Santiago).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
