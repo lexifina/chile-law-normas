@@ -1,0 +1,1 @@
+Artículo 6.o- Facúltase al Presidente de la República para fijar el texto definitivo y refundido, que llevará número de ley, de las disposiciones de la ley N.o 6.827, sobre Organización y Atribuciones de los Juzgados de Policía Local, y de las modificaciones que se le introducen por esta ley".
