@@ -1,0 +1,3 @@
+1º.- Modifícase, a contar del 1º de Octubre del presente año, el monto del viático a que tienen derecho los trabajadores del Sector Público a quienes se aplica el decreto reglamentario Nº 867 de 1972, antes señalado, con las excepciones que en él se consignan, en la siguiente forma:
+El monto del viático para gastos de alojamiento y comida, será de Eº 360.- (trescientos sesenta escudos) por cada día de ausencia;
+El subsidio para gastos de alimentación, en las situaciones previstas en el inciso cuarto del artículo tercero del Reglamento citado, será de Eº 145.- (ciento cuarenta y cinco escudos) diarios.
