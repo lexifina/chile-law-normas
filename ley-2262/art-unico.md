@@ -1,0 +1,1 @@
+Artículo único.- Concédese a doña Delfina Valdivieso, viuda de Cortés Monroy, i a su hija soltera doña Elvira Cortés Monroy, una pension anual de ochocientos cincuenta pesos ($ 850), de que gozarán en conformidad a la lei de montepío militar.
