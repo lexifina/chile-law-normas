@@ -1,0 +1,1 @@
+Para que llegue a noticias de todos, publíquese por Bando e imprímase. Dado en Santiago de Chile i Julio 26 de 1813.- Francisco Antonio Pérez. - José Miguel Infante. - Agustin de Eyzaguirre. - Mariano Egaña, secretario.
