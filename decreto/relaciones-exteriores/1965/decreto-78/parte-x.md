@@ -1,0 +1,1 @@
+Pónese en vigor, el Acuerdo celebrado entre la República de Chile y la República Federal de Alemania sobre Agencias de Ayuda y Rehabilitación en otras Instituciones sin fines de lucro, concertado por cambios de notas efectuados el 10 de Noviembre de 1961.
