@@ -1,4 +1,0 @@
-DECLARA APLICABLE SISTEMA DE CONTRATACION POR OBRA VENDIDA A LA EJECUCION DE LAS OBRAS QUE SEÑALA
-Santiago, 11 de Diciembre de 1978.- Hoy se decretó lo que sigue:
-Núm. 815.- Visto: El D.S. Nº 306 (V. y U.), de 1978, que aprobó las Bases Generales Reglamentarias para contratación de Obras por el Sistema de Obra Vendida, a aplicarse por los Servicios de Vivienda y Urbanización; el D.L. Nº 1.305, de 1976, y en especial lo dispuesto en su artículo 30º; la ley Nº 16.391, modificada por la ley Nº 16.742; el artículo 3º, Nº 8, del D.S. Nº 323 (V. y U), de 1968, en relación con el artículo 1º, inciso 3º, del D.S. Nº 355 (V. y U.), de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización; el artículo 21, inciso 4º, de la ley Nº 16.391; el oficio Nº 61.984, de 13 de Noviembre de 1978, de la Contraloría General de la República, y las facultades que me otorga el Nº 1 del artículo 10º del D.L. Nº 527, de 1974,
-Decreto:
