@@ -1,1 +1,1 @@
-Artículo 1°- En la provincia de Arauco, en tanto se logre la implementación necesaria para establecer en Curanilahue su capital, antes del año 1981, continuará como capital de dicha provincia la ciudad de Lebu.
+Artículo 1°.- En la provincia de Arauco, en tanto se logre la implementación necesaria para establecer en Curanilahue su capital, antes del año 1981, continuará como capital de dicha provincia la ciudad de Lebu.
