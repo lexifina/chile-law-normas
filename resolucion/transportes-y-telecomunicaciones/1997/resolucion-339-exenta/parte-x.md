@@ -1,0 +1,1 @@
+Autorízase a la Línea de Radiotaxis "San Lorenzo", representada por el Sr. Jorge Pokluda Márquez, para usar en los costados exteriores de los vehículos adscritos al servicio, un logotipo con el nombre y número telefónico que los identifique.
