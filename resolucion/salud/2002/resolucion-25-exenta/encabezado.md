@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION EXENTA Nº 176 DE 1999, DEL MINISTERIO DE SALUD, QUE APRUEBA EL ARANCEL DE PRESTACIONES DE SALUD DE LA LEY Nº 18.469
+Núm. 25 exenta.- Santiago, 21 de enero de 2002.- Visto: Lo propuesto por el Director del Fondo Nacional de Salud, en Oficio Reservado Nº 01 del 18 de enero de 2002, lo establecido en el artículo Nº 28 de la Ley Nº 18.469 y, lo dispuesto por dicha normativa para la determinación del valor de las prestaciones del Régimen de Salud que se otorguen por la Modalidad de Atención Institucional y de Libre Elección que ella regula; lo dispuesto en los artículos 4º letra b), 6º y 27, letra b), todos del Decreto Ley Nº 2.763, de 1979, dicto la siguiente,
+R e s o l u c i ó n :
