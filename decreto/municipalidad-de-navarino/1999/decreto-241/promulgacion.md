@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la presente Ordenanza a todos los Departamentos Municipales. Publíquese en el Diario Oficial, infórmese a toda la Comunidad y archívese.- Francisco Chávez Calderón, Alcalde Subrogante.- Erika Soto Passek, Secretaria Municipal.
