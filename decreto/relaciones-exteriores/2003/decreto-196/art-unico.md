@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Creación de una Red de Metrología" adoptado por Cambio de Notas de fechas de 4 de junio y 18 de julio de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
