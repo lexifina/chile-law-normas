@@ -1,3 +1,0 @@
-Por Resolución N° 1.082, de 22 de Agosto de 1995, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, déjase sin efecto la Resolución N° 473, de 1994, de esta Subsecretaría, relativa a la autorización de Inversiones Delfines S.A. Cerrada, R.U.T. N° 94.964.000-0, en virtud de haberse acreditado la ocurrencia de una fuerza mayor.
-Asimismo, déjase sin efecto la Resolución N° 923, de 1994, de esta Subsecretaría, en virtud de lo dispuesto en la presente Resolución.
-Amplíase por un año contado desde el 7 de octubre de 1994, el plazo otorgado a Inversiones Delfines S.A. Cerrada, en el numeral 5° de la Resolución N° 275, de 1989, de esta Subsecretaría, en virtud de lo señalado en el numeral precedente.-
