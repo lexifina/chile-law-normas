@@ -1,0 +1,2 @@
+Reemplázase el artículo 9° del Reglamento de Pasaportes, decreto supremo N° 428 de 1978, de este Ministerio, por el siguiente:
+"Están autorizados para otorgar los pasaportes a que se refiere el presente decreto, el Subsecretario de Relaciones Exteriores, y el Director y Subdirector de Protocolo; y en el exterior los jefes de las misiones diplomáticas de la República previa consulta al Ministerio de Relaciones Exteriores".
