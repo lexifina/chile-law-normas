@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Juan Aníbal Mendoza Gómez, RUN 4.988.429-K, en el cargo de Director del Servicio de Salud Atacama, grado 6° E.U. 80% de asignación profesional, en calidad de titular a contar del lo de Diciembre de 1985.
+2.- Déjase establecido que con la presente designación el citado profesional cesa en el cargo de Jefe Departamento Programas de las Personas grado 7° E.U., número correlativo 1369-15, que sirve en calidad de titular en el Servicio de Salud en referencia.
+3.- Declárase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio, el Dr. Mendoza Gómez asumir en la fecha indicada, sin esperar la total tramitación de este decreto.
+4.- Cárguese el gasto correspondiente a los Item 9-1-01-001 y 21-09-009- del Presupuesto del Servicio de Salud Atacama.
