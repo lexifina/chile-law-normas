@@ -1,0 +1,2 @@
+1º.- Inclúyase en la nómina de cruces públicos a nivel de la Red Sur (Puerto a Puerto Montt y Ramales), establecida en el Nº 2 del decreto Nº 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, el cruce ubicado en el Km. 19.180, del Ramal de Renaico a Traiguén a Púa.
+2º.- Elimínase el citado cruce de la nómina de cruces públicos a nivel, establecida en el N° 1 del mencionado decreto Nº 500.
