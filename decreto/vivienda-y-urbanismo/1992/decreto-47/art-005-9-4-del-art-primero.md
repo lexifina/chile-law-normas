@@ -3,7 +3,7 @@ Artículo 5.9.4. Los edificios con calefacción central y/o central de agua cali
 2. Los estanques de petróleo deberán instalarse en local cuya resistencia al fuego sea a lo menos del tipo c y separados de la sala de caldera.
 Las cañerías para cargar petróleo podrán llegar hasta la calle con sus uniones de grifos para el almacenamiento de petróleo y tener un dispositivo de cierre de seguridad.
 En las salas de calderas a petróleo se colocarán aparatos extinguidores de incendio o un sistema de agua atomizada contra inflamación de petróleo.
-3. El conducto de humo de un edificio podrá ser ejecutado de materiales tales como, concreto armado, ladrillo, fierro, pizarreño, cerámica.
+3. El conducto de humo de un edificio podrá ser ejecutado de materiales tales como hormigón armado, albañilería, acero, asbesto cemento, cerámica.
 Deberá ser construido en tal forma que no ocasione molestias en el edificio ni a los predios vecinos.
 Cuando se unan varias calderas a un mismo conducto de humo, cada una deberá estar provista de registros especiales para independizarla.
 Los conductos de humo deberán tener en su base una puerta de registro de ajuste hermético, para efectuar la limpieza.

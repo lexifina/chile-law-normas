@@ -1,1 +1,1 @@
-Artículo 2.2.1. El crecimiento urbano por extensión y/o densificación requerirá previamente de la dotación o incremento de la respectiva urbanización, en relación; la densidad que establezca el instrumento de planificación territorial respectivo.
+Artículo 2.2.1. El proceso de subdivisión y urbanización del suelo se origina del crecimiento urbano por extención y del crecimiento urbano por densificación y comprende las gestiones descritas en los artículos 2.2.2. y 2.2.3.

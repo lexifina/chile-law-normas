@@ -1,0 +1,1 @@
+Artículo 2.1.18. Los Seccionales correspondientes a "Zonas de Remodelación" y a "Zonas de Construcción Obligatoria" podrán establecer superficies distintas de cesión a las indicadas en los artículos 2.2.5. y 7.2.2. de la presente Ordenanza.

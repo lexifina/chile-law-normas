@@ -1,1 +1,1 @@
-Artículo 2.2.7. Las superficies de cesión que no se puedan materializar en el mismo predio, se podrán emplazar en terrenos consultados para áreas verdes y equipamiento en el instrumento de planificación territorial correspondiente, en la misma comuna y previo acuerdo con la Municipalidad respectiva.
+Artículo 2.2.7. Los terrenos cedidos para equipamiento deberán inscribirse en el Conservador de Bienes Raíces respectivo a nombre de la Municipalidad correspondiente.

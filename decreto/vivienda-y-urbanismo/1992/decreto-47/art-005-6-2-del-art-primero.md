@@ -2,14 +2,14 @@ Artículo 5.6.2. Los muros de albañilería de ladrillo se construirán entre pi
 Los espesores mínimos de los muros de albañilería, de arriba hacia abajo, serán los siguientes:
 PISO ESPESOR DE LOS MUROS PARA LADRILLOS
 HECHOS A MANO
-1 (Superior) 20 cms (exteriores)
-15 cms (interiores)
-2 (Inferior) 20 cms (exteriores) con losa de
+1 (Superior) 20 cm (exteriores)
+14 cms (interiores)
+2 (Inferior) 20 cm (exteriores) con losa de
 entrepiso
-15 cms (interiores)
-20 cms sin losa de
+14 cm (interiores)
+20 cm sin losa de
 entrepiso
-El espesor de los muros fabricados con ladrillos hechos a máquina será determinado, entre otros factores, por la capacidad resistente de aquéllos al esfuerzo vertical y horizontal, su poder de aislación térmica y acústica. La capacidad resistente y el espesor mínimo deberán ser determinados por un laboratorio de ensaye autorizado. Dicho espesor mínimo no podrá ser inferior a 0,15 m, a menos que el proyecto estructural firmado por un ingeniero o arquitecto, demuestre que bastan espesores inferiores, proyecto que deberá someterse en cada caso a la aprobación de la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva.
+El espesor de los muros fabricados con ladrillos hechos a máquina será determinado, entre otros factores, por la capacidad resistente de aquéllos al esfuerzo vertical y horizontal, su poder de aislación térmica y acústica. La capacidad resistente y el espesor mínimo deberán ser determinados por un laboratorio de ensaye autorizado. Dicho espesor mínimo no podrá ser inferior a 14 cm, a menos que el proyecto estructural firmado por un ingeniero o arquitecto, demuestre que bastan espesores inferiores, proyecto que deberá someterse en cada caso a la aprobación de la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva.
 Los espesores fijados en el número anterior se aumentarán en el ancho de 1/2 ladrillo cuando la altura libre de los pisos exceda de 4 m.
 Los vanos no podrán ocupar más del 50% de la longitud del muro si se adoptan los espesores mínimos indicados.
 Para mayores proporciones de vanos, se aumentará el espesor de los muros en el ancho de medio ladrillo.

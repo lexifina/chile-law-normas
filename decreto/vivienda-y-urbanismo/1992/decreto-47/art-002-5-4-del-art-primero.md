@@ -1,1 +1,1 @@
-Artículo 2.5.4. La longitud de los ochavos será fijada en cada caso por el instrumento de planificación territorial, según sean la intensidad del tránsito y el ángulo y el ancho de las calles en el crucero.
+Artículo 2.5.4. La longitud de los ochavos será fijada en cada caso por el instrumento de planificación territorial, según sean la intensidad del tránsito y el ángulo y el ancho de las calles en el crucero. A falta de esta determinación, el Director de Obras Municipales fijará la longitud del ochavo respectivo, que podrá variar entre 4m y 8m.
