@@ -1,0 +1,5 @@
+EXPROPIA TERRENO Y EDIFICIO ANTIGUO DE LA ESTACION DE FERROCARRILES DEL ESTADO
+Núm. 619.- Osorno, 10 de Noviembre de 1986.- Vistos;
+Que, la Municipalidad de Osorno desde hace largo tiempo. se encuentra interesada en adquirir el antiguo edificio de la estación de Ferrocarriles de Osorno, por constituir éste un patrimonio de valor arquitectónico, histórico y cultural de la ciudad;
+El Ord. Nº 2397 de fecha 09.10.84, de la Municipalidad de Osorno solicitando la venta del inmueble; el Ord. Nº 578 de fecha 08.05.86 del Sr. Director de la Empresa de Ferrocarriles del Estado; la Resolución Nº 1603 del Servicio de Impuestos Internos del 21.03.86 de la X Dirección Regional y plano de expropiación s/n ejecutado por la D.O.M, de Osorno; el Ord. Nº 2353 de fecha 24 de Julio de 1986, de la Intendencia X Región que autoriza la adquisición mediante el sistema de expropiación pactada; y Lo dispuesto en el DL 2.186 y las facultades que me confiere el DL 1.289 Org nico de Municipalidades y Administración Comunal, del año 1976,
+Decreto:
