@@ -1,0 +1,1 @@
+Artículo 4.- Manténganse las exigencias de estacionamientos para las diversas actividades permitidas en los sectores individualizados consultados en el territorio de la presente modificación y se estará a lo establecido en la Ordenanza Local del Plan Regulador Comunal Vigente.
