@@ -1,0 +1,4 @@
+Ley núm. 9,983
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR LA SUMA QUE INDICA, DESTINADA A LA PAVIMENTACION DEL CAMINO DE CONCEPCION A LOTA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
