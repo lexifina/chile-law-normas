@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DE CONCURSOS PARA PROVEER EN PROPIEDAD, CARGOS DE PROFESIONALES FUNCIONARIOS DEL SERVICIO DE SALUD TALCAHUANO
+(Resolucion)
+Núm. 174.- Talcahuano, 17 de Septiembre de 1990.- Vistos: El art. 3° de la Ley 15.076 y artículos 4° y 6° del D.S. 110/63 reglamentario de la Ley 15.076; la resolución N° 1.050/80 de la Contraloría General de la República; las facultades que confiere el D.L. 2.763/79; la resolución exenta N° 302/90, el Ord. N° 1671/90 del Hospital Las Higueras de Talcahuano, el acuerdo de la Comisión de fecha 1° de Mayo de 1990, el Reservado N° 110/28-08-90 del Sr. Director de Hospital Las Higueras y el Decreto Supremo de Salud N° 88/90, dicto la siguiente:
+Resolución Apruébase el siguiente Reglamento de Concursos para proveer en propiedad, Cargos de Profesionales funcionarios del Servicio de Salud Talcahuano.
