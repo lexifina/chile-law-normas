@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de La Reina, Social, Deportivo y Recreacional'', la que podrá usar también el nombre de ''Club de La Reina'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de abril, 22 de octubre de 1998 y 23 de marzo de 1999, otorgadas ante los Notarios Públicos de Santiago, don René J.T. Martínez Miranda, la primera y la segunda, y don Sergio Jara Catalán, la última, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada entidad.
