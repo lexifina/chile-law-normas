@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Escuela Espiritual Paz y Armonía", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de mayo de 1988 y 20 de abril de 1989, otorgadas ante los Notarios Públicos de Santiago, don Sergio Fernando Novoa Calán, suplente de doña María Gloria Acharán Toledo, y don Aliro Veloso Muñoz, respectivamente.
