@@ -1,0 +1,1 @@
+Fíjase un plazo de doce meses contados a partir de la fecha de publicación del decreto supremo Nº 747 de 1999, del Ministerio de Transportes y Telecomunicaciones en el Diario Oficial, esto es, el 5 de agosto de 2000, para que las compañías telefónicas adecuen los servicios mencionados en el artículo 22 del decreto referido a lo dispuesto en dicho artículo.
