@@ -1,0 +1,9 @@
+ESTABLECE COORDINACION EN MATERIA DE SEGURIDAD CIUDADANA Y DESIGNA MINISTRO COORDINADOR
+Santiago, 4 de septiembre de 2003.- Hoy se decretó lo que sigue:
+Núm. 954.- Visto: Lo dispuesto en los artículos 24º inciso 2º, 33 inciso 3º de la Constitución Política de la República de Chile y lo prevenido en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 13 de diciembre de 2000, publicado en el D.O. de 17 de noviembre de 2001 y, Considerando:
+Que el mejoramiento de la acción concertada de los servicios públicos y policías, destinada a prevenir la comisión de delitos que alteren la convivencia social y afecten la seguridad ciudadana, ha sido preocupación fundamental del Gobierno;
+Que la delincuencia, la violencia y la inseguridad son fenómenos complejos y multicausales que requieren necesariamente respuestas multidimensionales desde el sector público y desde la sociedad civil;
+Que la existencia de fenómenos delictuales más complejos ha generado una natural tendencia a la especialización de servicios públicos, muchas veces en detrimento de los niveles de coordinación en su actuar, que limitan los resultados de las políticas públicas existentes;
+Que se hace imperioso establecer una coordinación centralizada al más alto nivel político y administrativo, que permita enfrentar de manera eficaz y eficiente la delincuencia, y
+Que, conforme a lo dispuesto por la Constitución Política de la República, la autoridad presidencial "se extiende a todo cuanto tiene por objeto la conservación del orden público en el interior" del país, lo cual implica que posee potestades para dictar políticas y encomendar acciones a los servicios públicos que forman parte de la Administración del Estado.
+D e c r e t o:
