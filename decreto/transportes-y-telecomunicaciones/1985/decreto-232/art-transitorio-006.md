@@ -1,0 +1,1 @@
+Artículo 6°.. Teniendo en cuenta que en la actualidad se utilizan el código .102. (Acceso Manual a PABX), el código .109. (Acceso Directo PABX) y el código .105. (Operadora Suburbana), se permite transitoriamente su utilización, debiendo en todo caso, los concesionarios planificar la suspensión de uso de estos códigos en el futuro próximo.
