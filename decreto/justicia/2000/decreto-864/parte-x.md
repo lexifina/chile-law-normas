@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación María Educa'', con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de agosto de 1999, 7 de abril y 7 de julio de 2000, otorgadas ante el Notario Público de Santiago, don Alberto Mozó Aguilar, la primera, y de Coquimbo, don Oscar Suárez Alvarez, las restantes.
