@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Benéfica Cristiana Promotora de Desarrollo Integral", que podrá usar la sigla "A, B, C, PRODEIN", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de agosto de 1988 y 20 de junio de 1989, otorgadas ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto y don Aliro Veloso Muñoz, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No.349, de 1974, y sus modificaciones.
