@@ -70,6 +70,7 @@ Nelson Abner Padilla Axt.
 XII REGION:
 Graciela del Carmen Soto Reyes.
 Wladimir Alejandro Zúñiga Moscoso.
-REGION METROPOLITANA:
+REGION
+METROPOLITANA:
 Ramón Catalán Labbé.
 Ramiro Patricio Rojas Martínez.
