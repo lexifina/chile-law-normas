@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Educacional Innovar", que podrá usar también el nombre de "O.N.G. Innovar", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 183, con fecha 21 de octubre de 1996, ante el Notario Público de Temuco, don Alfredo Ismael Salas Altamirano, suplente del titular, don Raúl González Bécar.
