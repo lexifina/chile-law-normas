@@ -1,0 +1,1 @@
+1.- Apruébase, el adelanto de la vigencia del reavalúo de los Bienes Raíces No Agrícolas de la Comuna de Parral, a partir del Primer Semestre de 1996, de conformidad con lo establecido en el Artículo 2° de la Ley N° 19.380, de 1995.
