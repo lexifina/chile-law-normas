@@ -1,6 +1,6 @@
 # Decreto 209 de 1995, Ministerio de Educación Pública: REGLAMENTA EL PROGRAMA DE INFORMATICA EDUCACIONAL EN LAS ESCUELAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=11003&idVersion=1995-07-28>
-- Date: 1995-07-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de julio de 1995 (1995-07-28); publicada en el Diario Oficial el 28 de julio de 1995, promulgada el 31 de marzo de 1995)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=11003&idVersion=1996-08-06>
+- Date: 1996-08-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de agosto de 1996 (1996-08-06))
 - Text layer: html
 - Units: 9
