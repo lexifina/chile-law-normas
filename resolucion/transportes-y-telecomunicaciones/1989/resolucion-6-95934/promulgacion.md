@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Dirección General del Territorio Marítimo y de Marina Mercante y publíquese.- Carlos Silva Echiburu, Miistro de Transportes y Telecomunicaciones, Presidente de la Comisión Art. 4° DL 3.059 - 79. Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Administrativo.
