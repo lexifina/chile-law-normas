@@ -1,0 +1,5 @@
+Artículo único: Modifícase el Reglamento del Servicio de Bienestar del Personal de la Universidad de Playa Ancha de Ciencias de la Educación de Valparaíso, aprobado por decreto supremo Nº 126, de fecha 21 de septiembre de 1994, del Ministerio del Trabajo y Previsión Social, en la forma que se indica:
+Agréganse al artículo 5º, entre el texto de la letra e) y el inciso final de este mismo artículo, las siguientes letras:
+''f) Ayudas Médicas: En caso de enfermedad grave o tratamiento médico prolongado de alto costo, calificados como tales por el Consejo Administrativo, se podrá otorgar al afiliado una ayuda económica no sujeta a restitución, complementaria de las prestaciones contempladas en el artículo 4º''.
+''g) Ayudas de Catástrofe: Se podrá otorgar una ayuda económica no sujeta a restitución, al afiliado que sufra daños graves a consecuencia de incendios, terremotos, inundaciones u otro tipo de situaciones catastróficas, calificadas como tales para el Consejo Administrativo.
+Se considerará como requisito la comprobación de los hechos por parte del jefe del Servicio de Bienestar del Personal.''.
