@@ -1,0 +1,1 @@
+Artículo 902.- En caso de producirse accidente en faenas de buceo el Contratista y/o Supervisor de buceo deberán dar cuenta inmediata a la Autoridad Marítima Local, independientemente de que tomen las acciones necesarias para brindar atención al o los accidentados.

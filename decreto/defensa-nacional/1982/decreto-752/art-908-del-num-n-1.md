@@ -1,0 +1,1 @@
+Artículo 908.- Los Buzos Mariscadores deberán llevar un registro diario en que se indique lugar, profundidad y tiempo de buceo. La Autoridad Marítima Local está facultada para suspender la faena de buceo en caso que el buzo no tenga al día este registro.

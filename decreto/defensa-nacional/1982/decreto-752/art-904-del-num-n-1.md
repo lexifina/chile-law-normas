@@ -1,0 +1,1 @@
+Artículo 904.- Cuando se bucee con equipo autónomo siempre se trabajará en parejas de buzos. La Autoridad Marítima no cursará las autorizaciones para ejecutar faenas de buceo en que se trabaje con equipos autónomos y se indique el nombre de un solo buzo.
