@@ -1,0 +1,7 @@
+DETERMINA CARACTER SECRETO O RESERVADO DE ACTOS Y DOCUMENTOS QUE INDICA
+Núm. 760 exenta.- Santiago, 29 de septiembre de 2003.- Visto: Lo dispuesto en los artículos 11º y 13º del D.F.L. 1/19.653, art. 93º, letra i); art. 98º de la ley Nº 18.556; art. 19º de la ley Nº 19.884; el D.S. Nº 26, de 2001, del Ministerio Secretaría General de la Presidencia que contiene Reglamento sobre el Secreto o Reserva de los Actos y Documentos de la Administración del Estado y la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+A) Que si bien el espíritu de la legislación promueve la publicidad y transparencia de los actos de la Administración, deben exceptuarse de tal publicidad los actos, documentos y antecedentes declarados secretos o reservados, en conformidad a las normas del Reglamento que regula la materia, sin perjuicio de lo establecido en leyes o reglamentos especiales;
+B) Que la Constitución Política en el número 15 de su artículo 19º impone reserva al Servicio Electoral sobre las nóminas de afiliados a partidos políticos y la ley orgánica del Servicio en su artículo 98º obliga a su personal a mantener absoluta reserva acerca de los antecedentes o documentos que conozca en el cumplimiento de sus funciones;
+C) Que el artículo 9º del citado Reglamento dispone que al Jefe Superior de cada servicio corresponde, mediante resolución fundada, determinar los actos, documentos y antecedentes de la institución que estarán afectos al secreto o reserva.
+R e s u e l v o:
