@@ -1,0 +1,2 @@
+Desígnase segundo subrogante en el cargo de Director Regional de la VII Dirección Regional Talca al señor Paulino René Vargas Serey, R.U.T. No. 4.025.584-2, Directivo grado 10°, Jefe de la División de Resoluciones de la expresada Dirección Regional.
+La presente resolución modifica en la parte pertinente la resolución No. 2, de 09 de Enero de 1981, y, por razones impostergables de buen servicio producirá sus efectos antes de su total tramitación.
