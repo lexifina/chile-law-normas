@@ -1,0 +1,1 @@
+Elimínase del artículo 1º del DS Nº 222/98 del Ministerio de Transportes y Telecomunicaciones, la máquina asignada con el Nº 9 individualizada, por la marca Hyster modelo H620B, año de fabricación: año 1981, Nº de motor GDO200835 de Chasis B8P-2067B, color amarillo, inscripción GY 3462-0.
