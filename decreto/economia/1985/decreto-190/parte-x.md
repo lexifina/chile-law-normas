@@ -1,0 +1,2 @@
+Acéptase la renuncia del señor Coronel don Gerson Echavarría Mendoza al cargo señalado y nómbrase miembro de la Comisión Automotriz, en calidad de Suplente del Representante Titular de S.E. el Presidente de la República, al Teniente Coronel don Dante Santoni Compiano, en reemplazo del señor Coronel don Gerson Echavarría Mendoza.
+La persona designada deberá asumir sus funciones, por razones impostergables de buen servicio, a contar de la fecha del presente decreto.
