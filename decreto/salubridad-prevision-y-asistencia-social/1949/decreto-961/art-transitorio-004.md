@@ -1,0 +1,1 @@
+Artículo 4.o La Dirección General de Sanidad entregará al Consejo General del Colegio de Dentistas una nómina de las personas a quienes haya otorgado el permiso legal para ejercer la Mecánica para Dentistas, con indicación del número y fecha de las resoluciones respectivas.
