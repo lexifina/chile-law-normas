@@ -1,0 +1,6 @@
+Fíjanse como deslindes del cauce del río "Illapel", en el sector denominado "El Maitén", de la comuna de Illapel, provincia de Choapa, IV Región de Coquimbo, los que a continuación se señalan y que están formados por las coordenadas geográficas y sus puntos altimétricos, y que se individualizan en el plano No. IV-31046 C.R., como polígono "A-B-C-D-A" con una superficie de 1,64 Hás. (una hectárea sesenta y cuatro áreas), de la siguiente manera:
+Este: Quebrada "El Peral", en línea B-C de 22 metros aproximadamente;
+Sureste: Río "Illapel", en línea curva C-D de 450 metros aproximadamente;
+Suroeste: Terrenos cauce del río "Illapel", en línea D-A de 17 metros aproximadamente; y,
+Noroeste: Parcela No. 8 del "Proyecto de Parcelación El Maitén", de propiedad de Nelson Romero Gallardo, en línea quebrada A-B de 480 metros aproximadamente.
+Cualquier interesado al respecto tendrá, administrativamente, un plazo de sesenta (60) días, contado desde la fecha de publicación del presente decreto en el "Diario Oficial", para pedir la modificación del mismo, formulando el correspondiente reclamo al Ministerio de Bienes Nacionales o a la Secretaría Regional Ministerial de Bienes Nacionales de la IV Región de Coquimbo.
