@@ -1,0 +1,2 @@
+Artículo cuarto: Concédese por gracia, a cada una de las siguientes personas: Domingo Antonio Aburto Norambuena, RUT. 4.637.346-4; Juana Rosa Albornoz Guevara, RUT. 4.552.355-1; Luz Marina Araya Pinilla, RUT. 5.386.545-3; Miguel Fernando Araya Venegas, RUT.
+5.670.521-K; María Lidia Muñoz Urzúa, RUT. 6.495.907-7; Marlén Edith Ortega Díaz, RUT. 17.816.604-2; Hernán del Carmen Villalobos Villalobos, RUT. 5.067.368-5, una pensión equivalente al 75% de un ingreso mínimo mensual.
