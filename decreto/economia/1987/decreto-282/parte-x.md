@@ -1,3 +1,0 @@
-Art. 1º.- Autorízase la circulación del vehículo de la Sociedad Agrícola SACOR Ltda., empresa filial de la Corporación de Fomento de la Producción, durante días Sábados en la tarde, Domingos y festivos, sin restricción de horario, provisto del correspondiente disco distintivo, a que se refiere el Art. 3º del DL 799 de 1974, en cumplimiento de las labores que corresponden a las operaciones de manejo y explotación en los predios de Pirihueico, Huilo-Huilo y parte del fundo Pilmaiquén, en la X Región del país:
-Clase Vehículo: Jeep Marca: Toyota Modelo: Land Cruisser FJ 40 LV-KC
-Año: 1983 Motor: 2F639665 Chassis: FJ40355967 Placa Unica: HC.7987-6
