@@ -1,0 +1,1 @@
+Artículo 3º.- Las asociaciones con emplazamiento autorizado en vigencia, tendrán un plazo de 2 meses para ajustarse a las especificaciones técnicas definidas por la Dirección de Obras Municipales para la construcción de garitas o casetas-terminales.
