@@ -1,0 +1,5 @@
+MODIFICA ARTS. 2.o y 4.o DEL DECRETO LEY 650, DE 1974
+Núm. 1.339.- Santiago, 20 de Enero de 1976.- Teniendo presente: Que el decreto ley N.o 650, de fecha 16 de Septiembre de 1974, en su artículo 2.o inciso segundo, dispuso que las rentas que se obtengan del arrendamiento autorizado en el inciso primero del mismo artículo podrán destinarse al arrendamiento de bienes raíces que sirvan a las diversas dependencias de la Embajada, así como a la adquisición y reparación de muebles y, en general, al alhajamiento de sus recintos;
+Que según lo ha hecho presente la Embajada y ha podido apreciarlo el Ministerio de Relaciones Exteriores, además del destino señalado a dichas rentas de arrendamiento, es necesario contemplar "la cancelación de gastos de oficina y servicios que origina el intenso movimiento de nuestra Embajada en Brasilia", y
+Visto: Los decretos leyes N.os 1, 128, de 1973; 527, 650 y 806, de 1974, la Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
