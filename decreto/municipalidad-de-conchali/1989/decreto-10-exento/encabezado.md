@@ -1,0 +1,2 @@
+COMPLEMENTA DECRETO ALCALDICIO EXENTO No. 368, DE 1988
+Núm. 10 exento.- Conchalí, 09 de Enero de 1989.
