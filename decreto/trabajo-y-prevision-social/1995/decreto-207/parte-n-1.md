@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar del Servicio Nacional de Capacitación y Empleo, aprobado por el D.S. N° 18, de 1979, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
