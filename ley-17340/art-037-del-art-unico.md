@@ -1,0 +1,1 @@
+Artículo 37°.- Las facultades que se conceden a los Consejos por los artículos 30° y siguientes, no podrán ser ejercitadas después de transcurridos tres años contados desde que se ejecutaron los actos que se trata de juzgar.
