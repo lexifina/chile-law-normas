@@ -1,0 +1,5 @@
+EXTRACTO DE REFORMA DE ESTATUTOS:
+1.- Se sustituye el Artículo Quinto, disponiendo el nuevo texto que el capital social es de $ 2.582.181.799.- dividido en 6.600.000 acciones sin valor nominal, de la misma serie, sin perjuicio de lo dispuesto en el artículo 10 de la Ley 18.046.
+2.- Se sustituye el Artículo Prinero Transitorio, disponiendo el nuevo texto que el capital social de $ 2.582.181.799.- dividido 6.600.000 acciones se enterar de la siguiente forma:
+a) Con $ 2.086.674.000.- dividido en 6.000.000 de acciones sin valor nominal, totalmente suscrito y pagado, correspondiente al capital estatutario de $ 708.255.511.- m s las sucesivas revalorizaciones de capital propio que han operado de pleno derecho conforme al artículo 10 de la Ley 18.046.
+b) Con un aumento de $ 495.507.799.- mediante la emisión de 600.000 acciones sin valor nominal, a un precio de $ 825,846332 por acción, que ser n pagadas en dinero efectivo. La emisión, suscripción y pago de las acciones se efectuar dentro de 90 días desde que se le comunique a los accionistas la opción preferente que les corresponde.
