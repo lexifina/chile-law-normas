@@ -2,7 +2,7 @@
 CAPITULO I Definiciones
 CAPITULO II Concesiones, permisos y destinaciones: de su otorgamiento
 CAPITULO III Del concesionario, derechos y obligaciones
-CAPITULO IV Transferencias de las concesiones
+CAPITULO IV Transferencia y arriendo de las concesiones
 CAPITULO V Impuestos, rentas, tarifas y regalías I.-IMPUESTOS.
 CAPITULO VI Caducidad y término de las concesiones, sanciones y multas
 I.-Caducidad de las concesiones
