@@ -1,0 +1,2 @@
+ESTABLECE QUE EL PERSONAL QUE INDICA CUMPLIRA CON EL HORARIO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su
