@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese. - AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Raúl Benavides Escobar, General de División, Ministro del interior. - Pedro Larrondo Jara, Capitán de Navío (AB), Ministro de Hacienda, subrogante.- Arturo Troncoso Daroch, Contralmirante, Ministro de Educación Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, Subsecretario del Interior.
