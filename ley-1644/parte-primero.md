@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Los tesoreros fiscales i los administradores de Aduana que retarden el envío de sus cuentas mas de veinte dias despues de terminado el mes o período por el cual deben presentarlas, incurrirán en una multa de cien pesos por cada atraso.
