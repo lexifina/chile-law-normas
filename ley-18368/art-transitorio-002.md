@@ -1,0 +1,1 @@
+Artículo 2°.- Los alumnos del Instituto Profesional de Iquique conservarán igual calidad respecto de la Universidad Arturo Prat, sin perjuicio de quedar sometidos a las normas que establezcan sus estatutos y reglamentos.
