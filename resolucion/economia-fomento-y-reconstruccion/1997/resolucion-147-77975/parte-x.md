@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Punta Chilen, de sigla Chilencoop, de la comuna de Ancud, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en los documentos privados protocolizados al final de los registros de don Roberto Arias Garrido, Notario Público de la ciudad de Ancud, bajo los Nros. 181, 205 y 649, de fechas 28 de febrero, 10 de marzo y 7 de agosto de 1997, respectivamente.
