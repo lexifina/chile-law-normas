@@ -1,0 +1,1 @@
+Modifícase el numerando 2 de la Resolución Exenta No. 1115, de 14 de julio de 1989, del Ministerio de Salud, que aprueba el formulario de licencias médicas, en el sentido de que se posterga la fecha de utilización del formulario de licencias médicas al día 01 de diciembre de 1989, debiendo continuar el empleo del formulario actualmente en uso hasta el 30 de noviembre de 1989.
