@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras se dictan las modificaciones correspondientes de acuerdo con el presente decreto ley, todas las leyes y reglamentos atingentes a Carabineros de Chile, en que se mencionen el Ministro o Ministerio del Interior, se entenderán referidas al Ministro o Ministerio de Defensa Nacional, respectivamente.
