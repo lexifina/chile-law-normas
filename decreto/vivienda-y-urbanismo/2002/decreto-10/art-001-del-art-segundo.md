@@ -1,0 +1,2 @@
+Artículo 1º.- El Registro Oficial de Laboratorios de Control Técnico de Calidad de Construcción del Ministerio de Vivienda y Urbanismo estará a cargo de la División Técnica de Estudio y Fomento Habitacional del Ministerio de Vivienda y Urbanismo, en adelante, el Registro y la Ditec, respectivamente.
+El Registro funcionará en forma centralizada y le corresponderá al Jefe de la Ditec su dirección, gestión, administración, mantención, coordinación y fiscalización.

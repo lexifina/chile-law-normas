@@ -1,0 +1,2 @@
+Artículo 5º.- La inscripción se requerirá ingresando, directamente a la Ditec o a ésta a través de las Seremi, la solicitud de inscripción, en formulario proporcionado al efecto a los interesados que lo requieran.
+Al momento de presentar la solicitud de inscripción en el Registro, el solicitante deberá indicar con precisión la o las áreas en que el laboratorio efectuará ensayos de materiales y elementos industriales para la construcción y su aplicación en obras y la o las especialidades dentro de las respectivas áreas en que se efectuarán los ensayos.
