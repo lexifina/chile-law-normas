@@ -1,0 +1,1 @@
+Artículo 3º: Cuando por algún motivo correspondiere devolución del todo o parte de algún Derecho Municipal, ello deberá hacerse por decreto alcaldicio que autoriza el pago, previo informe fundamentado del Departamento Municipal correspondiente.

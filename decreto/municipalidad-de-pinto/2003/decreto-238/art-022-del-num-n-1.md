@@ -1,0 +1,1 @@
+Artículo 22: Para los establecimientos que entreguen los servicios de comida, deberán contar con la carta expuesta en el interior del local en dos idiomas, en pesos y en dólares, con iluminación, basándose en la normativa y diseño de los letreros.

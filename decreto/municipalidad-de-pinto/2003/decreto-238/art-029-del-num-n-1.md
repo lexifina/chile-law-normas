@@ -1,0 +1,1 @@
+Artículo 29: Los frontis y fachadas garitas, kioscos, ubicados en el radio urbano, serán regulados y autorizados por la Dirección de Obras Municipales de acuerdo a patrones arquitectónicos de identidad de imagen turística de nuestra comuna.
