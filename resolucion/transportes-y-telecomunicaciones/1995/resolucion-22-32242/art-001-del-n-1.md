@@ -1,1 +1,0 @@
-Artículo 1°.- Las Gerencias de Areas, Asesorías del Nivel Central y las Administraciones Regionales formularán, a través de programas, sus necesidades de bienes muebles y servicios no personales para los períodos que la Gerencia General o el funcionario competente determine.
