@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº175/01 en el sentido de incorporar, para la prestación de servicios rurales e interurbanos con minibuses, los siguientes tramos: Coyhaique-Villa Ortega, Coyhaique-Ñirehuao, Coyhaique - Emperador Guillermo.
