@@ -1,0 +1,4 @@
+REGLAMENTO DEL FONDO DE FOMENTO PARA LA PESCA ARTESANAL
+Núm. 456.- Valparaíso, 3 de Septiembre de 1992.- Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República la Ley General de Pesca y Acuicultura N° 18.892, y sus modificaciones contenidas en las leyes N° 19.079 y 19.080, cuyo texto refundido, coordinado y sistematizado es el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley N° 10.336.
+Considerando: Que es necesario reglamentar el funcionamiento interno del Consejo, los requisitos y formas de designación de los Consejeros señalados en la letra e) del Artículo 59 del D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, así como también el procedimiento de los proyectos y que contenga el programa anual del Fondo de Fomento para la Pesca Artesanal.
+Decreto:
