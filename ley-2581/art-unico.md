@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que invierta hasta la suma de ciento veintisiete mil ochenta pesos treinta i cuatro centavos ($ 127,080.34) en cancelar las cuentas de años anteriores que hai pendientes en el Ministerio de Justicia.
