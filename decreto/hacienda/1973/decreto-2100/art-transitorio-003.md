@@ -1,0 +1,1 @@
+3° Actuará como Secretario de la Comisión Examinadora a que se refiere el artículo 27° el miembro de ella que el presidente designe, mientras no se haya nombrado el Jefe de la Sección Instrucción del Personal.
