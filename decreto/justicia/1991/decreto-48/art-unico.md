@@ -1,0 +1,1 @@
+Artículo único.- Reajústanse a contar del 01 de Febrero de 1991 en 27,3% las multas expresadas en pesos que corresponde aplicar a los Juzgados de Policía Local debiendo aproximarse su monto a la centena.
