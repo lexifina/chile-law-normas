@@ -1,0 +1,4 @@
+FIJA PORCENTAJE EN QUE DEBERAN REAJUSTARSE, A CONTAR DEL 1º DE DICIEMBRE DE 1999, LAS PENSIONES DE REGIMENES PREVISIONALES
+Núm. 1.643.- Santiago, 7 de diciembre de 1999.- Vistos: Lo dispuesto en el artículo 32, Nº 8, de la Constitución Política de la República de Chile, en los artículos 14 del decreto ley Nº 2.448 y 2º del decreto ley Nº 2.547, ambos de 1979, y en la ley Nº 18.694, y
+Teniendo presente: Que el Indice de Precios al Consumidor determinado por el Instituto Nacional de Estadísticas alcanzó, al 30 de noviembre de 1998, a 99.49 y, al 30 de noviembre de 1999, llegó a la cantidad de 102.04, lo que representa una variación de 2.56 entre las fechas señaladas.
+D e c r e t o:
