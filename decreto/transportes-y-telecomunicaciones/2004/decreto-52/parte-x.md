@@ -1,0 +1,1 @@
+Certíficase, por vencimiento del plazo de conformidad con lo dispuesto en el artículo 23º, de la Ley General de Telecomunicaciones, la extinción de la Concesión de Radiodifusión Sonora de Mínima Cobertura, señal distintiva XQB-217, otorgada a la Iglesia Evangélica de las Sendas Antiguas, para la comuna de Pedro Aguirre Cerda.
