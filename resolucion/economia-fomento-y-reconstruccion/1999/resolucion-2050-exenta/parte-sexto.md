@@ -1,0 +1,1 @@
+Sexto Los postulantes al sistema deberán presentar su solicitud en la Dirección Regional de Pesca de la región donde desarrolla la actividad que postula. Si el postulante desarrolla una o más de las actividades incorporadas al sistema, deberá efectuar la postulación y trámite en la región donde desarrolla cada una de las actividades, en forma independiente.
