@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-3} Artículo 1° Este decreto ley no afectará a las operaciones de crédito en dinero celebradas con anterioridad a su vigencia, las que se regirán por la ley aplicable a la época de su celebración.
