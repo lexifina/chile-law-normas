@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de dos millones doce mil quinientos trece pesos sesenta centavos (2.012,513.60), con el objeto de atender a la provision de vestuario i equipo a la 1.a Division.
