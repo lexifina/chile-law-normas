@@ -1,0 +1,1 @@
+Nómbrase en calidad de Subrogante, en la Cartera de Bienes Nacionales, al Ministro de Justicia don Francisco Cumplido Cereceda, quien subrogará dicha Secretaría de Estado a contar del 18 y hasta el 24 de Mayo de 1992, ambas fechas inclusive.
