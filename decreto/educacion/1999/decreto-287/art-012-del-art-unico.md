@@ -1,0 +1,4 @@
+Artículo 12º: Los proyectos de perfeccionamiento se desarrollarán según el programa de cursos y actividades de perfeccionamiento que defina el Ministerio de Educación los que se entregarán a las instituciones individualizadas en el presente decreto, que participen en los concursos, las que deberán considerar, entre otras:
+a) Acciones o cursos intensivos presenciales, interactivos o a distancia ejecutados por las instituciones adjudicatarias, en particular en las unidades de especialidad académica y en vinculación con las unidades de formación pedagógica, cuando corresponda;
+b) Acciones de carácter presencial, alternadas con aplicaciones en el aula;
+c) Acciones o cursos a nivel local que involucren a un número significativo de docentes de un determinado nivel o asignatura y pertenecientes a establecimientos educacionales de la misma localidad o territorialmente próximos, en los casos en que la realidad geográfica y educacional así lo justifiquen.

@@ -1,0 +1,1 @@
+Artículo 35º: Los Secretarios Regionales Ministeriales de Educación y los Departamentos Provinciales de Educación difundirán la realización del programa de que trata este reglamento, en sus territorios jurisdiccionales e invitarán a inscribirse previamente a los profesionales de la educación interesados en participar en las acciones de perfeccionamiento.
