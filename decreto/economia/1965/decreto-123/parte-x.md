@@ -1,0 +1,1 @@
+Elimínase del decreto Nº 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, del inciso primero, el paso a nivel ubicado en el kilómetro 1.040 L.C.S. lado sur de la Estación Llanquihue.
