@@ -1,0 +1,1 @@
+1.- Apruébase el adelanto de la vigencia del reavalúo de los Bienes Raíces no Agrícolas de la Comuna de Coihueco, a partir del 2° semestre de 1995, de conformidad con lo establecido en el Art. 2° de la Ley N° 19.380.
