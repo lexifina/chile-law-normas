@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Los gastos de descarga, despacho, reconocimiento i movilizacion de bultos que se internen por las aduanas de la República en que se haga este servicio, serán de cargo de los importadores.
