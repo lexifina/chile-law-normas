@@ -1,0 +1,1 @@
+Artículo único.- En atencion a que el capitan de Ejército, don Manuel Jarpa Jiménez, murió en accion de guerra, concédese, por gracia, a su hermana doña Rosa Elcira Jarpa Jiménez, el goce de una pension mensual de sesenta pesos ($ 60).
