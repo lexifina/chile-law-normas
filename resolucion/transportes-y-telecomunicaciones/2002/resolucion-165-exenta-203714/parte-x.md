@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada "Mangal Ltda.", representada legalmente por el Sr. Luis Octavio Galdames Hidalgo, para impartir los cursos y clases de mecánica conducentes a la obtención de licencias profesionales clase A1, A2, A3, A4 y A5, en la sede ubicada en calle Aníbal Pinto Nº1925, comuna de Valdivia.
