@@ -1,0 +1,8 @@
+COMPLEMENTA NORMAS PARA LA COMERCIALIZACION DE SEMILLAS CORRIENTES DE PAPA
+Santiago, 11 de Noviembre de 1988.- Hoy se resolvió lo que sigue:
+Núm. 1.911 exenta.- Vistos: El Decreto Ley No.
+1.764 de 1977 que fija Normas para la Investigación, Producción y Comercio de Semillas; el Decreto de Agricultura No. 188 de 1978, Reglamento General del citado Decreto Ley; el Decreto Ley No. 3557 de 1980 que establece disposiciones sobre Protección Agrícola; la Resolución No. 1260 de 1988 del Servicio Agrícola y Ganadero, que establece requisitos para la comercialización de semillas corrientes de papa; y
+Considerando:
+1.- Que en la zona de producción de semilla de papa se ha detectado la presencia de sarna polvorienta (Spongospora subterránea).
+2.- Que el considerando anterior indica que es necesario limitar la presencia de esta enfermedad en la semilla corriente de papa.
+Resuelvo:
