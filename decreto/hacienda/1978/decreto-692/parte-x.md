@@ -90,6 +90,17 @@ Gonzalo García Sanhueza
 Jorge Burgueño Burgueño
 Pedro Huerta Gutiérrez
 Cecilia Valdés Soto
+ARQUITECTOS:
+Ximena Eliana Peñaloza Herrero
+Eliana Odilia Jirón Vargas
+Marcelo Diego Manuel Molina Ross
+Alberto Ramón Calvo Montes
+Aldo Alberto Crisosto Necco
+Rocío de Triana Carrera Gamonal
+Jorge Lionel Figueroa Edwards
+María Iris Marcich Moller
+Francisco Javier Broquedis Marcich
+Manuel Cristián Pino Acevedo
 V REGION
 ARQUITECTOS:
 Jorge Moreau Lazo
