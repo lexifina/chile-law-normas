@@ -1,0 +1,1 @@
+Artículo 7.- La Administración Delegada de los recursos tendrá un plazo de duración de cinco años a contar de la fecha de adjudicación, el que incluirá tanto el período de colocación, como de recuperación de los créditos otorgados.
