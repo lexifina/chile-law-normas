@@ -1,6 +1,1 @@
-Artículo 9°.- Corresponderá al Departamento de Supervisión Aduanera entre otras funciones:
-a) Verificar el fiel cumplimiento de las normas legales, reglamentarias, operativas y administrativas dentro del Servicio.
-b) Inspeccionar sin previo aviso, con autorización del Director Nacional, cualquier dependencia del Servicio.
-e) Dar cuenta al Director, mediante informes fundamentados del resultado de las visitas.
-d) Intervenir en la entrega de las unidades del Servicio, cuando se produzcan cambios de Jefaturas.
-e) Verificar si las declaraciones efectuadas en los despachos de mercancías están conformes a las disposiciones legales y reglamentarias vigentes, como asimismo estén confeccionadas de acuerdo a los antecedentes que les deben servir de base.
+ARTICULO 9° Corresponderá a la Subdirección Administrativa, por sí o a través de los Departamentos de su dependencia, planificar y coordinar funcionalmente las labores administrativas del Servicio, de finanzas, bienes y servicios; proponer los proyectos de presupuesto anual para el Servicio, supervigilar su ejecución y las demás funciones que le encomiende el Director.

@@ -1,0 +1,1 @@
+Artículo 21 B.- Son autoridades aduaneras para todos los efectos legales: el Director Nacional, los Directores Regionales, los Administradores de Aduanas y los Jefes de Aduanas, en su correspondiente jurisdicción.

@@ -1,1 +1,1 @@
-Artículo 21°.- Las personas que trabajen en el Servicio Nacional de Aduanas no podrán atender directa ni indirectamente negocios particulares ni de terceros, cuando aquéllos tengan relación con las funciones encomendadas al Servicio.
+ARTICULO 21° Las personas que trabajen en el Servicio Nacional de Aduanas no podrán atender directa ni indirectamente negocios particulares ni de terceros, cuando aquéllos tengan relación con las funciones encomendadas al Servicio.
