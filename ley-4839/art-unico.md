@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia, y para los efectos de su jubilación, a don Carlos Muñoz Freire, el tiempo de nueve años y treinta días que sirvió el cargo de Defensor de Menores, Ausentes y Obras Pías del departamento de Cauquenes.
