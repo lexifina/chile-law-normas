@@ -1,0 +1,5 @@
+Tribunal Constitucional PROYECTO DE LEY SOBRE PLANTAS DE PERSONAL DE LAS MUNICIPALIDADES
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad de las siguientes disposiciones: artículo 1°; artículo 2° -incisos sexto y séptimo-; artículo 3° -inciso segundo; artículo 4°; artículo 6° -inciso primero-, y artículo 13; y que por sentencia de 30 de noviembre de 1993, declaro:
+1.- Que las disposiciones contenidas en los artículos 1°, letras a), c), d), e) y f); artículo 2° -incisos sexto y séptimo-; artículo 3° -inciso segundo-; artículo 4°, artículo 6° -inciso primero-, y artículo 13, del proyecto de ley remitido son constitucionales.
+2.- Que la disposición contenida en la letra b) del artículo 1° del proyecto remitido es inconstitucional y debe eliminarse de su texto.
+Santiago, diciembre 6 de 1993.- Rafael Larraín Cruz, Secretario.
