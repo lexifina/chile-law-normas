@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Filomena Almarza viuda de Barrios, el derecho a gozar de una pensión de montepío equivalente al 75% de la renta imponible que actualmente corresponda al cargo de Presidente del Banco del Estado de Chile.
+Esta pensión estará regida por las normas vigentes en la actualidad, para los montepíos causados por los funcionarios de la categoría indicada en el inciso anterior.
