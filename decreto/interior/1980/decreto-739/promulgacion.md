@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcrito a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx. Coronel de Aviación (J), Subsecretario del Interior.
