@@ -1,0 +1,1 @@
+Artículo segundo.- Déjase sin efecto el decreto supremo Nº 1.652, de 1996, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 8 de enero de 1997 , por el cual se dispuso el cumplimiento de la mencionada resolución 1054, de 1996, del Consejo de Seguridad de la Organización de las Naciones Unidas.
