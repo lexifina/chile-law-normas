@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 16 de julio de 2003 y por el plazo de dos años a don José Antonio Gómez Urrutia (cédula nacional de identidad Nº 6.923.053-9), como representante del Gobierno ante el Consejo de la Editorial Jurídica de Chile o Editorial "Andrés Bello".
