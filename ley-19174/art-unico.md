@@ -1,0 +1,1 @@
+"Artículo único.- El plazo contemplado en la segunda parte del inciso segundo de la disposición Trigesimatercera transitoria de la Constitución Política de la República se contará desde que se hayan instalado todos los concejos."
