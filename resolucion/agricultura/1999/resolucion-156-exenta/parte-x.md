@@ -1,0 +1,2 @@
+1.- Desígnase como representante alterno del titular del Ministerio de Agricultura en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, creada por el artículo 11 de la ley Nº 18.525, a don Hernán Burgos Mujica, profesional de grado 5º EUR. de la Oficina de Estudios y Políticas Agrarias.
+2.- Derógase la resolución exenta Nº 491, de 1996, de este Ministerio.
