@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE NACIMIENTO PARA QUE TRANFIERA A TITULO GRATUITO AL FISCO EL DOMINIO TERRENO QUE SEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
