@@ -1,0 +1,1 @@
+Artículo 25.°- Para la fijación de la asignación de estímulo a que se refiere el artículo 41.° de esta ley durante el año 1965 valdrán las calificaciones que se efectúen durante el último trimestre del año en curso, de acuerdo con las normas reglamentarias que dicte el Presidente de la República.

@@ -1,0 +1,1 @@
+Artículo 19.°- Los actuales funcionarios que desempeñan empleos de radiotécnicos y que pertenezcan a su respectivo Colegio creado por la ley N.° 12.851, serán encasillados en la Planta de Técnicos Universitarios.
