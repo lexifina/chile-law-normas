@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Fondo para Estudios y Expertos", adoptado por Cambio de Notas de fechas 7 de junio y 26 de agosto de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
