@@ -1,0 +1,1 @@
+Pónese término a la designación de las siguientes personas como integrantes de la Comisión Automotriz, en representación del Ministerio de Hacienda, dispuesta en el Decreto Supremo de Hacienda No. 546, de 1988. - Sr. Andrés Concha Rodríguez, Representante titular. - Sr. Ignacio Bordali Salamanca, Representante suplente.
