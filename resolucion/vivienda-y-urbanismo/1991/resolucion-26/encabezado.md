@@ -1,0 +1,3 @@
+APRUEBA PLAN REGULADOR COMUNAL DE SAN ESTEBAN Valparaíso, 27 de Agosto de 1991.- Con esta fecha se ha dictado la siguiente:
+Núm. 26.- Vistos: Lo dispuesto en los Artículos 2° de la Ley N° 16.391 y 12° del D.L. N° 1.305 de 1976, el D.S. N° 397 (V. y U.) de 1977, los Artículos 4°, 43° y 44° del D.F.L. N° 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones, Resolución N° 221 (V. y U.) de 10.07.90 firmada por el Sr. Ministro de Vivienda y Urbanismo que nombra Secretario Regional Ministerial de Vivienda y Urbanismo V Región, el Decreto Alcaldicio N° 342 de fecha 10.06.91 y el Ord. N° N-006 de fecha 30.07.91 de la Unidad de Desarrollo Urbano e Infraestructura; y los demás antecedentes que se acompañan.
+Resuelvo:
