@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Pueblo de Dios Pentecostal", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 18 de octubre de 1988, 20 de julio de 1990 y 04 de agosto de 1992, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
