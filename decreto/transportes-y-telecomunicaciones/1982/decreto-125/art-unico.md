@@ -1,0 +1,1 @@
+Artículo único.- Declárase que el Servicio de Correos y Telégrafos se extinguió legalmente y para todos los efectos el 7 de Febrero de 1982 y que, la Empresa de Correos de Chile, su sucesora en las materias relativas a la actividad postal, inició su existencia legal, el 8 de Febrero de 1982.
