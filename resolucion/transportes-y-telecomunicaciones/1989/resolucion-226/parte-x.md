@@ -1,0 +1,2 @@
+1.- Suspéndese durante el período comprendido entre el 17 de mayo y el 17 de julio de 1989, ambas fechas inclusive de lunes a jueves, a partir de las 22:00 horas y hasta las 07:00 A.M., la prohibición establecida en el numeral 2° de la resolución No. 1540/78. del Ministerio de Transportes y Telecomunicaciones, para la circulación de camiones transportando cargas definidas como peligrosas por el Túnel Lo Prado.
+2.- Carabineros de Chile e Inspectores de la Dirección de Vialidad fiscalizarán su estricto cumplimiento.
