@@ -1,0 +1,1 @@
+1.- Modifso, que le fuera otorgada a Radio Nacional de Chile, por Decreto Supremo No. 20, de 19.02.85 y transferida a Sociedad Negocios y Asesora de Telecomunicaciones, en adelante la Subsecretarsticas tcnico, de inter
