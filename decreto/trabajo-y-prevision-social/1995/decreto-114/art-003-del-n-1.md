@@ -1,1 +1,1 @@
-Artículo 3°.- Para ser elegido representante de los afiliados se requiere, además de los requisitos indicados en el artículo 20 del Reglamento General, no ser integrante de la planta de directivos del Instituto Nacional de la Juventud.
+Artículo 3º.- Sólo podrá ser elegido para ser representante de los afiliados ante el Consejo Administrativo, a lo más un miembro de la planta directiva del Instituto Nacional de la Juventud.
