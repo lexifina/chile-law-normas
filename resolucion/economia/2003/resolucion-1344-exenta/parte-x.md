@@ -1,0 +1,2 @@
+1º Déjase sin efecto la resolución exenta SEC Nº 1.616 de fecha 06.12.94, mediante la cual se autorizó a la Empresa Nacional del Petróleo - Magallanes (ENAP - Magallanes), RUT Nº 92.604.000-6, representada legalmente por el Sr. Raúl León Leiva, en las direcciones acreditadas ante esta Superintendencia, para ejercer como Laboratorio o Entidad de Certificación de productos de gas, combustibles líquidos y actividades relacionadas.
+2º La presente resolución exenta entrará en vigencia una vez notificada, sin perjuicio de su publicación en el Diario Oficial.
