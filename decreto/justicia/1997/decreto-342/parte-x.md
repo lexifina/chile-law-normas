@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Trabajadores Mensuales de la Sociedad Hipódromo Chile S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 1, con fecha 6 de diciembre de 1996, y la escritura pública otorgada con fecha 27 de marzo de 1997, ambos ante el Notario Público de Santiago, don Gonzalo de la Cuadra Fabres.
