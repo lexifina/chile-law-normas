@@ -1,0 +1,1 @@
+Por resolución No. 294, de 06 de Abril de 1992, de esta Subsecretaría, del Ministerio de Economía, Fomento y Reconstrucción, rectifícase la Resolución No. 929, de 1991, de esta Subsecretaría, en su numeral primero, inciso segundo, en el sentido que donde dice "... Parcelas No. 16 y 25,..." debe decir "...Parcelas 25 y 26,...".-
