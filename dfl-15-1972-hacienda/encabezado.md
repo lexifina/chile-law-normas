@@ -1,0 +1,8 @@
+REFUNDE IMPUESTOS QUE AFECTAN A LAS PELICULAS Y PLACAS SENSIBILIZADAS SIN EXPOSICION
+Santiago, 31 de Octubre de 1972.- Hoy se decretó lo que sigue:
+DFL. Nº 15.- Vistos: lo dispuesto en el Art. 97 de la ley N.o 17.654, de 12 de Mayo de 1972, y las facultades que me confieren el artículo 72.o, de la Constitución Política del Estado y el artículo 36.o, del Código Tributario, y
+Considerando:
+1.o- Que el artículo 97, de la ley N.o 17.654, de 12 de Mayo de 1972, faculta al Presidente de la República para que, dentro del plazo de 180 días, refunda los diferentes impuestos o tasas que afectan a uno o más productos determinados, en sus sucesivas etapas de producción o comercialización, sin más limitaciones que las de no aumentar el gravamen total que afecta a un producto determinado ni distribuir el rendimiento del tributo de un modo diferente al establecido por las leyes en actual vigencia;
+2.o- Que la estructura del sistema de comercialización de las películas y placas sensibilizadas sin exposición, consistente en un reducido número de importadores o productores y una cantidad considerable de vendedores de estos productos, hace aconsejable refundir en un gravamen único, aplicable al nivel del importador o productor, las tasas que, de conformidad con la ley N.o 12.120, afectan a las ventas de estas especies en sus diversas etapas de comercialización;
+3.o- Que la ley N.o 12.120, en actual vigencia, excluye de la tasa del 30% aplicable a las películas y placas sensibilizadas sin exposición, a las destinadas a usos científicos, clínicos y técnicos industriales, dejándolas afectas a la tasa general del impuesto,
+Decreto con fuerza de ley:
