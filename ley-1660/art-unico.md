@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para invertir hasta la suma de dos mil cuatrocientos pesos en el pago de los sueldos que, en conformidad a su contrato, debe percibir el capitan asimilado del Ejército don Cárlos Gibbs, durante el presente año.
