@@ -1,3 +1,0 @@
-FIJA TARIFA ARRIENDO EQUIPO
-Núm. 1.278.- Valparaíso, 19 de Diciembre de 1991.- Vistos: el DS (TT y TT) No. 125 de fecha 31.08.90, publicado en el Diario Oficial de fecha 11.01.91; los Artículos No. s. 3, 4, 5, 6 y 12 del Decreto citado en el primer Visto; la Resolución No. 21 de fecha 18.01.91, que establece el Reglamento para los servicios que presta la Empresa; las facultades delegadas por Resolución No. 250 del 21.12.81, de la Dirección de la Empresa; y en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador de Puerto de Valparaíso, dicto la siguiente:
-Resolución:
