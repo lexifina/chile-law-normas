@@ -1,0 +1,2 @@
+Intercálase el siguiente inciso nuevo entre los incisos 1.o y 2.o del artículo 25º del Decreto Nº 2.442, de fecha 30 de Octubre de 1926, por el cual se fijó texto refundido del Reglamento de la Ley de Libertad Condicional, contenida en el Decreto-Ley N.o 321, de 12 de Marzo de 1925:
+"Si por empate de votos no se obtuviere la mayoría exigida por el inciso anterior, dirimirá esa igualdad el voto del Presidente de la Visita".
