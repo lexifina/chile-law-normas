@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION DE BELLAS ARTES", DE SANTIAGO
+Santiago, 14 de Junio de 1988.- Hoy se decretó lo que sigue:
+Núm. 685.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Intendente de la Región Metropolitana de Santiago, y
+Considerando: Que la entidad denominada "Fundación de Bellas Artes", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas a contribuir económicamente a la restauración, habilitación y conservación del "Museo Nacional de Bellas Artes" de Santiago, edificio que tiene el carácter de Monumento Histórico y contribuir también a la conservación de sus colecciones, a la presentación de conferencias, exhibiciones, impresión de catálogos y demás actividades propias del Museo, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
