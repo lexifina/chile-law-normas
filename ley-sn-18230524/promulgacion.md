@@ -1,0 +1,1 @@
+Por tanto, ordeno que se publique por lei insertándose en el "Boletin".- Dado en el Palacio Directorial de Santiago, a 24 de mayo de 1823.- Freire.-Mariano de Egaña.- (Boletin, libro I, año 1823, pájina 73).
