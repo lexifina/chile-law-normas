@@ -1,0 +1,1 @@
+Artículo 4° transitorio.- Las prestaciones que se reemplazan por este decreto y que hayan sido causadas antes de su fecha de vigencia, se regirán por las normas que hayan estado vigentes a la fecha del fallecimiento del causante.
