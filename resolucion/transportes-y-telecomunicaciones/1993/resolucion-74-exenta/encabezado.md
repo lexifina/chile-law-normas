@@ -1,0 +1,4 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 74 exenta.- Santiago, enero 20 de 1993.
+Vistos: El D.F.L. N° 10, de 1981, y el artículo N° 5 del Decreto N° 7 de 1993, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias; la Resolución exenta N° 63 de 1992 y sus modificaciones posteriores, todas de la Empresa; el Acuerdo N° 82/92 del 16 de diciembre de 1992; modificado por Acuerdo N° 14/93 de 20 de enero de 1993, del Directorio de la Empresa; la Resolución N° 55 de 1992, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las Resoluciones N° 453 de 1985 y la 231 de 1990, ambas de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+Resolución:
