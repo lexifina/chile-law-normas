@@ -1,0 +1,2 @@
+Anótese, publíquense las modificaciones en extracto en el Diario Oficial de la República, transcríbase un ejemplar en texto completo, refundido y modificado a todos los departamentos municipales, exhíbase un ejemplar en texto completo refundido y modificado durante 30 días hábiles en el hall del Edificio Consistorial.-
+José García Ruminot, Alcalde de Lautaro.- Carlos Wenzel Melo, Secretario Municipal.
