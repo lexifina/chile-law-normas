@@ -1,1 +1,0 @@
-Artículo 2º.- Mientras no se aprueben los Reglamentos referidos en el artículo 43º, el Departamento de Bienestar del Servicio Agrícola y Ganadero continuará aplicando el Reglamento de la Oficina de Bienestar del Ministerio de Agricultura, contenido en el decreto supremo Nº 12, de 1967, del Ministerio del Trabajo y Previsión Social.
