@@ -1,4 +1,0 @@
-Artículo segundo: Desígnase como miembros del Consejo de Política Exterior, en las calidades que en cada caso se indican, a las siguientes personas:
-- Señores Julio Philippi Izquierdo, Gabriel Valdés Subercaseaux, Clodomiro Almeyda Medina, Hernán Cubillos Sallato, Ricardo García Rodríguez, Hernán Felipe Errázuriz Correa, Enrique Silva Cimma y Carlos Figueroa Serrano, ex Ministros de Relaciones Exteriores;
-- Señorita María Teresa Infante Caffi y señor Santiago Benadava Catán, Profesores de Derecho Internacional, y
-- Señora Pilar Armanet Armanet, señores Edgardo Boeninger Kausel, Enrique Correa Ríos, Alejandro Foxley Rioseco, Carlos Cáceres Contreras, Hernán Somerville Senn, Ricardo Ffrench-Davis Muñoz y Pedro Daza Valenzuela, personas de reconocida versación en materias de política internacional.
