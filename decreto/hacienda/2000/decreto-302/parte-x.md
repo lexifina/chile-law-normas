@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2000, a don Gianni Lambertini Maldonado, RUT N°7.711.916-7, como Tesorero General del Servicio de Tesorerías, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
