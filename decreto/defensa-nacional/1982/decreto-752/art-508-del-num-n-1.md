@@ -1,0 +1,1 @@
+Artículo 508.- Los Certificados de inspección y vigencia del material tendrán una vigencia de un año. Sin embargo, cada vez que exista una falla en los equipos debido a falta de mantención, operación, o por accidente el Certificado perderá su vigencia, debiendo solicitar una nueva inspección una vez reparado.

@@ -1,0 +1,1 @@
+Artículo 602.- Para la ejecución de trabajos submarinos, el interesado solicitará a la Autoridad Marítima Local el permiso correspondiente. Este se confeccionará de acuerdo al formato de Autorización indicado en el Anexo "D" del presente Reglamento.

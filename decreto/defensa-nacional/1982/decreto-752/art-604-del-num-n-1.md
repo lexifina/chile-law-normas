@@ -1,0 +1,1 @@
+Artículo 604.- En trabajos de buceo comercial deberá existir un Supervisor de Buceo, el que quedará registrado como tal en la autorización que concederá la Autoridad Marítima. Este Supervisor será responsable de las faenas del buceo.

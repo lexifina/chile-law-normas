@@ -1,0 +1,1 @@
+Artículo 702.- Las Comisiones revisoras del material de Buceo están facultadas para solicitar a la Autoridad Marítima Local la aplicación de sanciones a los buzos o contratistas cuyos materiales estén siendo operados en mala forma o se encuentran en evidente mal estado de conservación.
