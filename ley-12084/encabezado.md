@@ -1,0 +1,3 @@
+FIJA EL TEXTO DE LA LEY SOBRE IMPUESTOS A LAS COMPRAVENTAS, PERMUTAS E INTRODUCE MODIFICACIONES A LAS LEYES DE IMPUESTOS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:

@@ -1,0 +1,1 @@
+ARTICULO 2.o Exímese al Banco del Estado de Chile del pago de intereses penales respecto de los impuestos de cifra de negocios retenidos con posterioridad al 14 de Agosto de 1954, tributos que se encuentran actualmente depositados en arcas fiscales.

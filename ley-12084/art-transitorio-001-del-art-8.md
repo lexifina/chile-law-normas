@@ -1,0 +1,1 @@
+Artículo 1.o. Mientras no se indique por decreto supremo y conforme al procedimiento establecido por el artículo 3.o las mercaderías de importación permitidas, se entenderá que pueden importarse libremente las que estén autorizadas a la fecha de la publicación en el Diario Oficial de la presente ley.
