@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Enriqueta Berta Valenzuela Escalup para todos los efectos legales, el tiempo servido entre el 2 de Enero y el 17 de Marzo de 1964; 7 de Junio y el 24 de Junio de 1964; 7 de Septiembre y el 13 de Octubre de 1964, y 1º de Noviembre de 1966 al 30 de Septiembre de 1967.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
