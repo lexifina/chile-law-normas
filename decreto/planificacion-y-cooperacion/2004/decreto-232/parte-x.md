@@ -1,0 +1,1 @@
+Nómbrase Ministro de Planificación y Cooperación en calidad de Subrogante al Ministro Secretario General de la Presidencia, don Eduardo Dockendorff Vallejos, por los días 22 y 23 de noviembre de 2004.
