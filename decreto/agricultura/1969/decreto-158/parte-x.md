@@ -1,0 +1,4 @@
+1º.- Prohíbese la pesca de merluza, mediante red de cerco, a una distancia menor de dos millas de la costa en las bahías de Concepción y Arauco.
+2º.- La merluza que se pesque con red de cerco a más de dos millas de la costa en las bahías mencionadas anteriormente deberá ser dedicada íntegramente al consumo humano.
+3º.- Dentro de la zona de las dos millas señaladas en el número primero, se permitirán los embarques mixtos de captura para una pesca de cerco hasta con un máximo de 15% de merluza. Para los efectos de la comprobación de dicho porcentaje, el Inspector Zonal de la Dirección de Pesca y Caza del Servicio Agrícola y Ganadero tendrá el carácter de ministro de fe.
+4º.- En aquellos casos en que goletas de empresas industriales, al realizar faenas de pesca de cerco, dañaren las embarcaciones o artes de pesca de los pescadores artesanales, las empresas industriales a cuyas órdenes trabajan esas goletas deberán pagar todos los daños a los afectados.
