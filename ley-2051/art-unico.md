@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados, durante la guerra contra el Perú i Bolivia por el sarjento mayor graduado don Antonio A. Cervantes, concédese, por gracia, a su viuda doña Filomena Ramírez, derecho a disfrutar de la pension de montepío militar que corresponde al empleo de sarjento mayor en vez de la pension de capitan, que actualmente percibe.
