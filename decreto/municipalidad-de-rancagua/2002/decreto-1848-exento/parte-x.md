@@ -1,0 +1,3 @@
+1.- Declárese el congelamiento del área de Estudio, correspondiente al polígono A-B-C-D-E-F-G-H-I-J-K-L-A, descrito según plano que forma parte del presente decreto exento, por un período de tres meses y bajo las condiciones que establece el artículo Nº 117 de la Ley General de Urbanismo y Construcciones.
+2.- Instrúyase a la Dirección de Relaciones Públicas y Comunicaciones, la publicación en el Diario Oficial y en el diario "El Rancagüino" del texto íntegro del presente decreto exento.
+3.- Considérese el inicio del período de congelamiento la fecha en que se publique en el Diario Oficial el presente decreto.
