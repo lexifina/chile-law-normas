@@ -1,0 +1,2 @@
+Artículo 3º.- Las personas que bajo la legislación que esta ley modifica tengan determinado por sentencia judicial o transacción aprobada por la justicia, el derecho a percibir alimentos necesarios, podrán solicitar la adecuación de la pensión alimenticia determinada, de acuerdo con el nuevo artículo 323 del Código Civil que esta ley establece.
+Pero no se alterarán en caso alguno las pensiones devengadas con anterioridad a la entrada en vigencia de la presente ley.
