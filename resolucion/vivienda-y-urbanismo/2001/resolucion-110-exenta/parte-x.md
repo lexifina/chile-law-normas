@@ -72,22 +72,22 @@ Población Cardenal Raúl
 Silva Henríquez.
 Tipo de Vivienda Pareada simple un piso
 Superficie 42,73 m2
-Oferta 4
-Nº de Viviendas 06
+OFERTA 4
+Nº de viviendas 06
 Modalidad Serviu
-Alternativa de Postulación Individual
-Valor de la Vivienda 495,20 U.F.
-Monto de Subsidio Habitacional 321,88 U.F.
-Ahorro Mínimo de Postulación 10 U.F.
-Ahorro para Asignar 20 U.F.
-Crédito Hipotecario Serviu 153,32 U.F.
-Dividendo Mínimo 1,7325 U.F.
-Forma de Acreditar Ahorro Libreta de Ahorro para
+Alternativa de postulación Individual
+Valor de la vivienda 518,20 UF
+MONTO DE SUBSIDIO HABITACIONAL 336,83 UF
+Ahorro mínimo de postulación 10 UF
+Ahorro para asignar 21 UF
+Crédito hipotecario Serviu 160,37 UF
+Dividendo mínimo 1,8122 UF
+Forma de acreditar ahorro Libreta de Ahorro para
 la Vivienda
-Fecha de Acreditación del Ahorro 31 de mayo de 2001
+Fecha de acreditación del ahorro 31 de mayo del 2001
 Localización Puerto Natales Sector
-Sur-Poniente, junto a
-Población Cardenal Raúl
-Silva Henríquez.
+Sur Poniente, junto a
+Población Cardenal
+Raúl Silva H.
 Tipo de Vivienda Pareada simple un piso
 Superficie 50,75 m2
