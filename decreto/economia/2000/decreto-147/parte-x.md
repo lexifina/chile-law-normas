@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 12 de abril de 2000, presentada por D. Antonio Sánchez Espinoza (RUT N°8.395.619-4), al cargo de Secretario Regional Ministerial de Economía en la II Región, grado 5° E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Sánchez Espinoza no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
