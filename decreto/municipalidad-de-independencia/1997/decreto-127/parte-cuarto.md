@@ -1,0 +1,1 @@
+Artículo cuarto: Todo espectáculo público masivo que se realice en la Comuna deberá requerir del Alcalde el respectivo permiso, el cual se basará en los informes técnicos que al efecto deberán entregar la Dirección de Obras Municipales y Carabineros de Chile.
