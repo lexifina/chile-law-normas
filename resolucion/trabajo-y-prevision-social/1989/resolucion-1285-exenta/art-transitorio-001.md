@@ -1,1 +1,0 @@
-Artículo 1°.- Sin perjuicio de lo dispuesto en el artículo 4° las solicitudes de autorización de sistemas especiales de control de asistencia que, a la fecha de publicación de la presente Resolución, hayan sido requeridas a la Dirección del Trabajo, serán resueltas directamente por su Departamento Jurídico.
