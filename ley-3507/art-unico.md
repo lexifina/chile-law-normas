@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de ciento diez mil quinientos ochenta i dos pesos ($110,582) en atender a los trabajos complementarios e instalaciones en la Casa de Salud de San José de Maipo.
