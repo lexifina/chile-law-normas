@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 1 de noviembre de 2004 a don Manuel Jesús Rey Acosta, RUT 5.757.191-8, suplente Planta de Directivos, Tesorero Provincial grado 8º EU, para que desempeñe la función de Tesorero Provincial en la Tesorería Provincial de Linares.
