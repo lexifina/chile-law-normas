@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial del Ejército.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional. Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción, Hernán Büchi Buc, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Renato Fuenzalida Maechel, Brigadier, Subsecretario de Guerra.
