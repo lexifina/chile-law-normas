@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grupo de Transferencia Tecnológica de Quechereguas" que podrá usar, la sigla "GTT - Quechereguas", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de octubre de 1988 y 03 de agosto de 1989, otorgadas ante los Notarios Públicos de Traiguén, don Marcelo Gay Pasche y de Santiago, don Juan Ricardo San Martín Urrejola, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
