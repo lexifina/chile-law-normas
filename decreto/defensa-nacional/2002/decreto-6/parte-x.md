@@ -1,0 +1,6 @@
+1. Suprímase, a contar del 2 de enero de 2002, la Fiscalía Militar Letrada de San Felipe, dependiente del II Juzgado Militar con jurisdicción sobre las provincias de Petorca, Los Andes y San Felipe de Aconcagua, establecida en el DS citado en la letra c) de Visto.
+2. Créase, a partir del 2 de enero de 2002, la Fiscalía Militar Letrada de Los Andes, dependiente del II Juzgado Militar con jurisdicción sobre las provincias de Petorca, Los Andes y San Felipe de Aconcagua.
+3. A contar de la vigencia del presente decreto, la denominación que se hace de "Fiscalía Militar Letrada de Ejército y Carabineros de San Felipe", se entenderá por la de "Fiscalía Militar Letrada de Ejército y Carabineros de Los Andes".
+4. De los asuntos radicados en la Fiscalía Militar Letrada de San Felipe, que se suprime, será competente para proseguir su conocimiento y tramitación la Fiscalía Militar Letrada de Los Andes.
+5. Facúltase al Comandante en Jefe del Ejército para que mediante documentos ejecutivos internos proceda a redistribuir y fijar nuevas dependencias del personal y material de la Fiscalía Militar Letrada que se suprime respecto de la que se crea.
+6. La presente modificación no afectará las plantas autorizadas del Ejército.
