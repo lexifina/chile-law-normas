@@ -1,6 +1,6 @@
-Artículo único: Para los efectos previstos en el artículo 3° letra c) de la Ley No. 18.602, de 1987, sobre normas especiales para personal docente que indica, establécese que el contenido de las actividades de colaboración o complementarias de la docencia de aula, es el que se señala en cada caso:
+Artículo 1º: Para los efectos previstos en el artículo 3° letra c) de la Ley No. 18.602, de 1987, sobre normas especiales para personal docente que indica, establécese que el contenido de las actividades de colaboración o complementarias de la docencia de aula, es el que se señala en cada caso:
 1.- Actividades técnico - pedagógicas relacionadas con planes y programas de estudio:
-a)Clases de reforzamiento a las asignaturas del plan de estudio;
+a) Clases de reforzamiento a las asignaturas del plan de estudio;
 b) Funcionamiento de academias, talleres y clubes;
 c) Investigación, estudio y elaboración de planes y programas de estudio;
 d) Vinculadas con el Consejo de Curso;
@@ -8,13 +8,13 @@ e) Relacionadas con el proceso de titulación en educación media técnico - pro
 f) Relacionadas con los procesos de validación, correlación y convalidación de estudios;
 g) Relacionados con charlas u otras acciones en terreno sobre temas o aspectos específicos.
 2.- Actividades relacionadas con la administración de la educación, tales como:
-a)Actividades complementarias a las funciones de dirección, planificación, orientación y evaluación educacional;
+a) Actividades complementarias a las funciones de dirección, planificación, orientación y evaluación educacional;
 b) Matrícula de los alumnos;
 c) Anotación de datos y constancia en formularios oficiales, tales como, libro de vida o libro de clases, registro diario de asistencia, registro de recepción y distribución de material recibido ficha escolar, certificados, actas de exámenes, registros diversos, informes;
 d) Secretarías de los diversos Consejos;
 e) Supervisión del mantenimiento y conservación de máquinas, equipos, herramientas e instalaciones de los talleres, laboratorios, terrenos, oficinas de práctica y gabinete, cuando corresponda.
 3.- Actividades anexas o adicionales a la función docente propiamente tal, tales como:
-a)Elaboración y corrección de instrumentos evaluativos del proceso enseñanza - aprendizaje;
+a) Elaboración y corrección de instrumentos evaluativos del proceso enseñanza - aprendizaje;
 b) Preparación, selección y confección de material didáctico;
 c) Régimen escolar y comportamiento de los alumnos;
 d) Planificación de clases;
@@ -33,7 +33,7 @@ o) Preparación de modelos simulados de rendimiento en procesos de aprendizaje t
 p) Coordinación técnica con funcionarios del Ministerio de Educación Pública;
 q) Acciones directas con la comunidad: capacitación, diagnósticos, investigaciones, etc.
 4.- Actividades relacionadas con la Jefatura de Curso, tales como:
-a)Reuniones periódicas con padres y apoderados;
+a) Reuniones periódicas con padres y apoderados;
 b) Atención individual de padres y apoderados;
 c) Consejo de Profesores de Curso;
 d) Consejos de Cursos;
@@ -43,22 +43,21 @@ g) Transcripción y entrega de calificaciones periódicas a los alumnos;
 h) Elaboración del Informe Educacional;
 i) Charlas de orientación educacional y vocacional.
 5.- Actividades coprogramáticas y culturales, tales como:
-a)Coordinación de actividades culturales y recreativas;
+a) Coordinación de actividades culturales y recreativas;
 b) Participación en actos oficiales de carácter cultural, cívico y educativo del colegio y de la comunidad, cuando ésta lo solicite;
 c) Realización de actos cívicos y culturales;
 d) Giras de estudio o excursiones escolares;
 e) Recreativas.
 6.- Actividades extraescolares, tales como:
-a)Actividades referidas al área científico - tecnológica (academias, concursos, etc.);
-b) Actividades referidas al área artística (grupos de teatro, musicales, de pintura, concurso, etc.)
-c) Actividades referidas al área cívico - social (brigadas, etc.);
+a) Actividades referidas al área científico - tecnológica (academias, concursos, etc.);
+b) Actividades referidas al área artística (grupos de teatro, musicales, de pintura, concurso, etc.) c) Actividades referidas al área cívico - social (brigadas, etc.);
 d) Actividades referidas al área deportiva (clubes deportivos, etc.).
 7.- Actividades vinculadas con organismos o acciones propias del quehacer escolar, tales como:
-a)Asesoramiento a:
+a) Asesoramiento a:
 * Centros de alumnos;
 * Centros de ex - alumnos;
 * Centros de padres y apoderados.
-b)Desarrollar acciones de:
+b) Desarrollar acciones de:
 * Bienestar;
 * Cruz Roja y/o primeros auxilios;
 * Escuela para Padres.
@@ -69,9 +68,10 @@ c)Organizar y asesorar:
 * Brigada de Seguridad en el Tránsito;
 * Brigada de Boy Scouts o Girl Guides.
 8.- Actividades vinculadas con organismos o instituciones del sector, que incidan directa o indirectamente en la educación, tales como:
-a)De asistencialidad escolar;
+a) De asistencialidad escolar;
 b) De Biblioteca;
 c) De educación superior;
 d) Comisión de Senescencia;
 e) Comisión Mixta de Salud y Educación;
 f) Colaboración con instituciones de la comunidad.
+g) Asociaciones gremiales de profesores legalmente constituidas.
