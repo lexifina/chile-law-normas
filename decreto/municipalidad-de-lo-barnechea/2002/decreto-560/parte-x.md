@@ -1,0 +1,5 @@
+1.- Modifícase la ordenanza local sobre horario de funcionamiento de establecimientos de expendio de bebidas alcohólicas en la comuna de Lo Barnechea aprobada por decreto Sección 1ª Nº 650 de fecha 25 de junio de 1999, reemplazando su artículo 1º letras a) y b) por el siguiente:
+- Artículo 1º: Los establecimientos de expendio de bebidas alcohólicas clasificados en el art. 140 de la ley Nº 17.105 categoría A) Depósito de bebidas alcohólicas y categoría H) Supermercados de bebidas alcohólicas, podrán funcionar de lunes a domingo desde las 8:00 horas hasta las 24:00 horas.
+2.- En todo lo no modificado por el presente decreto rige la actual ordenanza.
+3.- La Dirección Jurídica redactará el texto refundido de la "Ordenanza Local sobre horario de funcionamiento de establecimientos de expendio de bebidas alcohólicas en la comuna de Lo Barnechea".
+4.- Publíquese en el Diario Oficial y en un diario de reconocida circulación en la comuna.- Transcríbase a todas las unidades municipales, Juzgado de Policía Local y Carabineros de la Subcomisaría de Lo Barnechea.
