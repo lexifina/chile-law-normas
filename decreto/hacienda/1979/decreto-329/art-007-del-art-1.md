@@ -1,6 +1,1 @@
-Artículo 7°.- Corresponderá al Departamento Administrativo, entre otras funciones:
-a) Coordinar funcionalmente la labor administrativa que desarrollan las Direcciones Regionales y las Administraciones de Aduanas.
-b) Proponer las instrucciones para el desarrollo de las funciones administrativas en las distintas Aduanas del país.
-c) Proponer los proyectos de presupuesto anual para el Servicio y los programas relativos a administración de personal.
-d) Velar por el cumplimiento de las políticas, programas y procedimientos establecidos en materia de Administración de Personal, de Finanzas, de Bienes y Servicios y de Bienestar del Personal.
-e) Mantener al día el compendio de normas Administrativas.
+ARTICULO 7° Corresponderá a la Subdirección Técnica, por sí o a través de los Departamentos de su dependencia, proponer al Director Nacional normas e instrucciones para la aplicación de las leyes que el Servicio debe controlar; analizar las estadísticas del comercio exterior; efectuar los estudios relacionados con las técnicas aduaneras, velando por la simplificación, uniformidad, coordinación y agilización de los métodos y procedimientos y ejecutar las demás funciones que le encomiende el Director.
