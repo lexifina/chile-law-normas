@@ -1,0 +1,2 @@
+1.º).- Concédese personalidad jurídica a la corporación denominada "COMITE DE PEQUEÑOS CAMPESINOS CALLE DAVILA", con domicilio en la Comuna de El Carmen del Departamento de Yungay;
+2.º).- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en qua da testimonio el instrumento privado protocolizado con el número veintiuno, el día diecisiete de Octubre de mil novecientos sesenta y ocho, ante el Notario de Chillán don Carlos Barrientos Díaz.
