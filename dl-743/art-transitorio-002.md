@@ -1,0 +1,1 @@
+Artículo 2°- Los Agentes Generales y los Agentes Especiales designados a la fecha de promulgación de este decreto ley, continuarán en el desempeño de sus funciones sin necesidad de nuevo nombramiento con la denominación de agentes de aduana los primeros y de apoderados especiales los segundos.
