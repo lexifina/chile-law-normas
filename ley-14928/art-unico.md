@@ -1,0 +1,1 @@
+"Artículo único. La Corporación de la Vivienda transferirá a la "Sociedad Cultural y de Socorros Mutuos de la Población Chorrillos", de la comuna de Conchalí, la propiedad ubicada en la calle Nueva de Matte y que corresponde al lote N° 205 y la mitad del lote N° 206 del plano respectivo, archivado bajo el N° 546 en el Conservador de Bienes Raíces de Santiago".
