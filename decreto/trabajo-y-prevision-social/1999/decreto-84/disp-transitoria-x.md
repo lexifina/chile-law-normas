@@ -1,0 +1,1 @@
+Artículo transitorio: El Fondo de Becas operará con efecto retroactivo a contar del 1 de marzo de 1999, respecto de aquellos postulantes que adquieran la calidad de becarios durante el proceso de selección.
