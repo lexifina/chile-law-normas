@@ -1,0 +1,1 @@
+Artículo único. Se declara, por gracia, que la falta de permiso para contraer matrimonio, del capitán retirado de Ejército, don Alberto Gutiérrez, no obsta para que su familia pueda gozar del montepío militar con arreglo a la ley.
