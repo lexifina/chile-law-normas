@@ -3,18 +3,10 @@ Por Res. Ex. Nº 334 de 12.04.2004, dióse curso Llamado Postulación 2004 Progr
 2.- Período de postulación: 17 a 28.05.2004.
 3.- Ahorro mínimo puede enterarse hasta 30.04.2004.
 4.- Registro estará cerrado 31.05.2004.
-5.- Subsidios Habitacionales considerados:
-Ofer-
-Ta Localización Recursos Requisitos de
-disponibles postulación
-Nº 1 Provincias de
-Valdivia, Osorno
-y Llanquihue 41.360 UF Acreditar
-disponibilidad
-de Terreno
-Nº 2 Provincias de
-Chiloé y Palena 76.904 UF Acreditar
-disponibilidad de
-Terreno
-6.- Monto máximo subsidio: 170 U.F. provincias Valdivia, Osorno y Llanquihue; 218 U.F. provincias Chiloé y Palena.
-Demás estipulaciones resolución extractada.-
+5.- Las ofertas para optar a los Subsidios Habitacionales correspondientes a Programas Privados-Vivienda Progresiva Primera Etapa, previa acreditación de la disponibilidad de terreno y el cumplimiento de los demás requisitos de postulación, son las siguientes:
+Oferta Localización Recursos disponibles
+Nº 1 Provincias de Valdivia, 22.810 UF
+Osorno y Llanquihue
+Nº 2 Provincia de Chiloé 66.408 UF
+Nº 3 Provincia de Palena 10.496 UF
+Demás estipulaciones resolución extractada.
