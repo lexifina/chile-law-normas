@@ -1,0 +1,3 @@
+Modifícase el Decreto Supremo N° 236 del 11/08/89 de la siguiente forma:
+Agrégase al primer acápite del punto primero el nuevo Camino Rodelillo - El Salto - Villa Dulce, desde el trébol de Villa Dulce hasta la Ruta 68. A través de la Gran Vía Las Palmas hasta el Paso Superior Agua Santa y renombrando el tramo de la Ruta F-66 que une este punto con la Ruta 68, en la Bifurcación Agua Santa con Santos Ossa.
+Elimínase el séptimo acápite del punto primero referente a la Ruta F-66. El primer tramo que va desde la Ruta 68 hasta el Paso Superior Agua Santa cambiará de nombre, pasando a formar parte de la Ruta 60-CH. El tramo restante se desafectará de su calidad de camino público, pasando a ser una calle o avenida urbana ordinaria.
