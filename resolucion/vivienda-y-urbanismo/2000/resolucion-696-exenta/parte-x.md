@@ -1,0 +1,1 @@
+1.- Compleméntase la resolución exenta Nº 190, consignada en el visto b) de la presente resolución, en el sentido de agregar en el Llamado 1/2000, en la oferta Nº 3 Vivienda Progresiva II Etapa, modalidad Privada, la siguiente frase: ''Podrán participar los inscritos en el Programa, con un monto de Subsidio Habitacional de 18 hasta 35 UF.''.
