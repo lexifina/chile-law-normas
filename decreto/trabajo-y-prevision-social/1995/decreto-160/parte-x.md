@@ -1,1 +1,0 @@
-1. Derógase el Decreto Supremo N° 95 de 22 de Noviembre de 1985, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento para el Servicio de Bienestar del Personal de la Universidad Metropolitana de Ciencias de la Educación.
