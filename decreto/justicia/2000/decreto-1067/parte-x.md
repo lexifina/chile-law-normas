@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo La Casa de Lo Espejo'', la cual podrá usar indistintamente el nombre de ''O.N.G. La Casa de Lo Espejo'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 17.066/99, con fecha 7 de diciembre de 1999, otorgado en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
