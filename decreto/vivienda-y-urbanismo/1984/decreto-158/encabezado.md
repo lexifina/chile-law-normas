@@ -1,0 +1,5 @@
+MODIFICA PLANO OFICIAL DE URBANIZACION DE LA COMUNA DE LAS CONDES, SECTOR EX FUNDO SAN LUIS
+Santiago, 28 de Septiembre de 1984.- Hoy se decretó lo siguiente:
+Núm. 158.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del D.L. Nº 1.305 de 1976; los artículos 44º, 45º y 46º del D.F.L.
+Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550, de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio sección 1ª. Nº 190, de 1º de Marzo de 1984, de la I. Municipalidad de Las Condes; el ordinario Nº 1900/455, de 11 de Junio de 1984, del Sr. Intendente Región Metropolitana; el ordinario Nº 1303, de 16 de Agosto de 1984, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el ordinario Nº 286, de 12 de Septiembre de 1984, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
