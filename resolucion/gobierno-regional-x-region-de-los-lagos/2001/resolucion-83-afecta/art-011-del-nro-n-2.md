@@ -1,0 +1,1 @@
+Artículo 11º.- Los terrenos o edificios en que se desarrollen actividades complementarias a la vialidad y al transporte, tales como centros de reparación automotor, centros de servicio automotor, áreas o edificios de estacionamientos, depósito de vehículos, terminales de transporte, sólo pueden localizarse en las zonas en que se permitan dichos usos de suelo.

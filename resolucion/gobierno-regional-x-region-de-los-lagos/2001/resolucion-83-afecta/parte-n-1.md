@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Puerto Montt, Comuna de Puerto Montt, Provincia de Llanquihue, en conformidad a lo indicado en el plano PRC-PMO-MOD-01-2000, denominado "Plan Regulador Comunal de Puerto Montt, Modificación - Sector Alerce", a escala 1:5000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Puerto Montt.

@@ -1,0 +1,2 @@
+Artículo 7º. Aplíquense dentro del área territorial definida en el artículo 1 precedente, las Definiciones y Normas Generales correspondientes al Capítulo I de la Ordenanza General de Urbanismo y Construcciones, D.S. Nº 47 de 1992 MINVU, en lo referente a:
+Coeficiente de Ocupación de Suelo Coeficiente de Constructibilidad Densidad Edificación aislada Edificación pareada Edificación continua Altura de Edificación Antejardines
