@@ -1,0 +1,1 @@
+Artículo segundo: Los propietarios de las Azudas declaradas Monumento Histórico, podrán seguir realizando las labores normales y habituales de mantención y reparación, sin necesidad de autorización expresa del Consejo de Monumentos Nacionales.
