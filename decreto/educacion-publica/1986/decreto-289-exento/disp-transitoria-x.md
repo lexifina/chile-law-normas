@@ -1,1 +1,0 @@
-Artículo transitorio.- Facúltase, a los Jefes de establecimientos de educación que lo hubieren solicitado oportunamente para aplicar el decreto supremo exento de Educación Nº 76, de 1985, en las condiciones antes señaladas, a contar desde el año escolar 1986.
