@@ -1,0 +1,1 @@
+Artículo único: Invalídase el Decreto Supremo de Educación No. 60 de 12 de febrero de 1986, que designó a la persona que señala como representante del Presidente de la República en la Junta Directiva de la Universidad de la Frontera.
