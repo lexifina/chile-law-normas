@@ -1,0 +1,1 @@
+Artículo único.- La supervigilancia de los Servicios de Agua Potable y Alcantarillado de propiedad de las municipalidades, de otras entidades o de particulares que ejerce la Empresa Metropolitana de Obras Sanitarias en la Región Metropolitana, las ejercerá, a contar de la fecha de publicación legal del presente decreto supremo, el Servicio Nacional de Obras Sanitarias.
