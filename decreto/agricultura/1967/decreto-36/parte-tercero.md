@@ -1,0 +1,1 @@
+Tercero.- La reserva Forestal a que se refiere el presente decreto, quedará bajo la tuición y administración de la Dirección de Agricultura y Pesca, dependiente del Ministerio de Agricultura, facultades que ejercerá a través del Departamento Forestal.
