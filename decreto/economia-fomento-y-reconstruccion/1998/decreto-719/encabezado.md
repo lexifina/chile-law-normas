@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº210, DE 1998
+Núm. 719.- Santiago, 22 de diciembre de 1998.- Visto: Lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5, de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº19.492; los D.S. Nº355 de 1995 y Nº210 de 1998, ambos del Ministerio de Economía, Fomento y Reconstrucción; lo informado por el Departamento de Coordinación Pesquera de la Subsecretaría de Pesca en Memorándum Nº664 de 10 de noviembre de 1998; por el Consejo Zonal de Pesca de la I y II Regiones mediante Oficio Nº025, de 23 de mayo de 1996; por la Subsecretaría de Marina mediante Oficio S.S.M.
+Nº12210/1951 S.S.P., de 9 de julio de 1997; por el Servicio Hidrográfico y Oceanográfico de la Armada mediante Oficio SHOA Ordinario Nº13000/161, de 1997.
+D e c r e t o:
