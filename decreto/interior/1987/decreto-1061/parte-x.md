@@ -1,0 +1,4 @@
+1. Delégase en la Municipalidad de Puerto Montt, para su ejercicio dentro de esa comuna las atribuciones de la ex Dirección de Asistencia Social, radicadas por imperio de la Ley No. 18.035 en la Secretaría y Administración General del Ministerio del Interior.
+2. Las funciones de asistencia social materia de esta delegación tendrán por objeto la atención de personas o grupos familiares en estado de indigencia o de necesidad manifiesta, provocados por calamidades como incendios, inundaciones u otras de similares consecuencias; y al efecto, la Municipalidad podrá entregar ayuda en alimentos, vivienda u hospedaje de emergencia, vestuario, menaje o materiales de construcción.
+3. El ejercicio de las facultades comprendidas en esta delegación requerirá la autorización del Gobernador Provincial respectivo.
+4. La presente delegación tendrá efecto por el presente año presupuestario.
