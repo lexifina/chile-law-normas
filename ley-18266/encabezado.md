@@ -1,0 +1,3 @@
+DISPONE VENDER EN PUBLICA SUBASTA LAS COSAS CORPORALES MUEBLES PUESTAS A DISPOSICION DE LOS JUZGADOS DE MENORES Y QUE NO HAYAN CAIDO EN COMISO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
