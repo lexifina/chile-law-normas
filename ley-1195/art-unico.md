@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, durante el año en curso, hasta la suma de quinientos mil pesos en los trabajos de provision de agua potable en las diversas poblaciones de la República.
