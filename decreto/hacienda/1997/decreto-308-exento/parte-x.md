@@ -1,0 +1,4 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para la Región Metropolitana del país, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio, aprobada por Decreto Supremo de Hacienda Nº 540, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+Arquitectos
+Jorge Salvador Garnham Yáñez Patricia Elizabeth Bermedo Barbagelatta María Angélica Urbina Herlitz Claudia Andrea Saavedra Meza Ximena Carvajal Escudero Leonardo Marcelo Triviño Pereda
+Constructores Civiles Jorge Enrique Santibáñez Sandoval Atilio Angel Castelli Díaz Andrés Sergio Espinosa Daza Jorge Luis Rivas Gallardo Carlos Armando Trujillo Gutiérrez Lucio Hernán Alvarez Canales
