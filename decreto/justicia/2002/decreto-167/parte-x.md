@@ -1,0 +1,1 @@
+Modifícase el decreto supremo de Justicia Nº1.071, de 10 de noviembre de 1983, en el sentido de dejar establecido que don Jorge Luis Mislej Musalem (RUN Nº5.035.143-2), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
