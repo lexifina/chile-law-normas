@@ -1,0 +1,1 @@
+Artículo 8º.- El Servicio podrá administrar colonias, refugios, casa de veraneo, estadios o campos deportivos o de recreación u otras instalaciones que le sean asignadas para el uso de sus beneficiarios.
