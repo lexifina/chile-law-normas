@@ -1,0 +1,7 @@
+PROHIBE LA CIRCULACION DE VEHICULOS DE CUATRO O MAS RUEDAS DENTRO DEL PERIMETRO Y EN LAS CONDICIONES QUE INDICA
+Núm. 724 exenta.- Santiago, 24 de febrero de 2005.- Visto: Lo dispuesto por los artículos 1º y 19 Nº8 de la Constitución Política de la República de Chile; la Ley 18.059, los artículos 113º y 118º de la Ley Nº18.290; el D.S. Nº58, de 4 de abril de 2003, del Ministerio Secretaría General de la Presidencia, que Reformula y Actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana (PPDA); y la resolución Nº59, de 1985, del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+1º Lo informado por el Secretario Regional Ministerial de Salud (S), de la Región Metropolitana, mediante el Ord. Nº000855 de fecha 24 de febrero de 2005.
+2º Que del informe referido se concluye la necesidad, de tomar medidas que propendan a la atenuación de las emisiones de contaminantes atmosféricos de origen vehicular (fuentes móviles), contribuyendo de este modo a atenuar los eventos de empeoramiento de la calidad del aire en la Región Metropolitana.
+3º Que, sin perjuicio de que los más altos índices de contaminación se vienen produciendo en el período de otoño-invierno, resulta necesario mantener la medida de restricción de la circulación durante gran parte del año, debido a que el impacto de obras de infraestructura en actual ejecución en la ciudad de Santiago incidirá en mayores problemas de congestión, los que a su vez provocan conocidamente un aumento real de los índices de contaminación.
+Resuelvo:
