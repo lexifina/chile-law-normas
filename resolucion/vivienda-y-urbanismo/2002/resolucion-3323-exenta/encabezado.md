@@ -1,0 +1,8 @@
+INCLUYE FACTOR DE PUNTAJE QUE INDICA, PARA PROCESOS DE SELECCION QUE SEÑALA
+Santiago, 2 de septiembre de 2002.- Hoy se resolvió lo que sigue:
+Núm. 3.323 exenta.- Visto: El DS Nº62 (V. y U.), de 1984 y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas destinadas a atender Situaciones de Marginalidad Habitacional; y
+Considerando:
+a) Que el inciso primero del artículo 27 del DS Nº62 (V. y U.), de 1984, faculta al Ministro de Vivienda y Urbanismo para modificar, mediante resoluciones fundadas, las ponderaciones de puntaje, para las selecciones que se efectúen conforme al Título VI del DS Nº62 (V. y U.), de 1984;
+b) Que se ha estimado conveniente que en las selecciones que se efectúen destinadas al Programa de Atención Especial a los Adultos Mayores a desarrollarse en la comuna de San Pedro de la Paz, se incluya un factor que pondere, dentro del puntaje total correspondiente, la circunstancia de que el adulto mayor postulante resida en la citada comuna;
+c) Que, de acuerdo a lo expuesto por el Secretario Regional Ministerial de Vivienda y Urbanismo de la VIII Región del Bío Bío, mediante su oficio Nº1.544, de fecha 9 de agosto de 2002, que en fotocopia se acompaña, existen razones calificadas que fundamentan y justifican ejercer la facultad contenida en el inciso primero del artículo 27 del DS Nº62 (V. y U.), de 1984, y disponer que se otorgue puntaje adicional por residir en la misma comuna, a los interesados en participar en el llamado a postulación en que se ofrezcan 20 viviendas especiales para adultos mayores dispuestas en condominio en la comuna de San Pedro de la Paz, dicto la siguiente,
+R e s o l u c i ó n:
