@@ -1,0 +1,1 @@
+Artículo 3°.- Las entidades administradoras depositarán en la cuenta corriente bancaria del Fondo Común, dentro del plazo que determine la Superintendencia, los saldos que tengan a favor de dicho Fondo. Este se hará cargo del pago de los saldos en su contra.
