@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Mutualista Capataces Unidos", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 7 de diciembre de 1985, 9 de marzo y 11 de junio de 1987, otorgadas ante los Notarios Públicos de El Loa (Calama), don Sergio Yáber Simon, las dos primeras y ante don Hugo Franzani Jara, la última.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
