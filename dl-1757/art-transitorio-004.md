@@ -1,0 +1,1 @@
+Artículo 4° transitorio Declárase que continuarán vigentes todas aquellas pensiones que para casos particulares se han concedido en sucesivos cuerpos legales que han modificado la ley N° 6.935, con la salvedad de que su nuevo monto se calculará a contar del 1° de Enero de 1977, conforme a las disposiciones del presente decreto ley.
