@@ -1,0 +1,3 @@
+PROMULGA EL SEXTO PROTOCOLO DE CONCESIONES SUPLEMENTARIAS DEL ACUERDO GENERAL DE ARANCELES ADUANEROS Y COMERCIO (GATT)
+Núm. 399.- Santiago 18 Julio de 1958.- Por cuanto, la República de Chile suscribió "ad referendum", con fecha veintitrés de Mayo de mil novecientos cincuenta y seis, el Sexto Protocolo de Concesiones Suplementarias del Acuerdo General de Aranceles Aduaneros y Comercie (GATT), concertado en la ciudad de Ginebra (Suiza) en la fecha ante i indicada.
+Y por cuanto el mencionado Protocolo ha sido aprobado por el Congreso Nacional, según consta en el oficio N.o 3,920, de 17 Julio de 1958, de la H. Cámara de Diputados.
