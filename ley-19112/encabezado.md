@@ -1,0 +1,3 @@
+MODIFICA SISTEMA DE REMUNERACIONES DE LOS PROFESIONALES REGIDOS POR LA LEY N° 15.076 Y DICTA OTRAS NORMAS RELATIVAS AL PERSONAL DEL SECTOR SALUD
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
