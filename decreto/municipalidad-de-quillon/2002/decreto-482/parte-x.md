@@ -1,0 +1,1 @@
+1. Apruébase en todas sus partes la Ordenanza Medioambiental de la Comuna de Quillón, la que entrará en vigencia desde la fecha del presente decreto, y estará a disposición en la Oficina de Secretaría Municipal de la I. Municipalidad de Quillón.
