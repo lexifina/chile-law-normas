@@ -1,6 +1,6 @@
 # DFL 124: FIJA PLANTA DE PERSONAL PARA LA MUNICIPALIDAD DE LOS ANGELES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4698&idVersion=1981-10-07>
-- Date: 1981-10-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de octubre de 1981 (1981-10-07); publicada en el Diario Oficial el 7 de octubre de 1981, promulgada el 28 de agosto de 1981)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4698&idVersion=1993-08-21>
+- Date: 1993-08-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de agosto de 1993 (1993-08-21))
 - Text layer: html
 - Units: 2
