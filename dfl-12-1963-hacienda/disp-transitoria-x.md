@@ -1,1 +1,0 @@
-Artículo 1°- Dentro de los cuarenta y cinco días, contados desde la publicación del presente decreto, las instituciones a que se refieren las letras i) y j) del artículo 5° deberán enviar las ternas para las designaciones pertinentes.
