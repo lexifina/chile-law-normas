@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y comuníquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- César Díaz-Muñoz Cormatches, Ministro de Minería (S).- Raúl Troncoso Castillo, Ministro del Interior.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., César Díaz-Muñoz Cormatches, Subsecretario de Minería.
