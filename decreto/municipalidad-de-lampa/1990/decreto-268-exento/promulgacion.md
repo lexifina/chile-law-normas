@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase a: Ministerio de Transporte Público, Tenencia de Lampa y Departamentos Municipales que corresponda, hecho Archívese.- Mario José Aguilera Valenzuela, Alcalde.- Guillermo Silva Cuadra, Secretario Municipal.
