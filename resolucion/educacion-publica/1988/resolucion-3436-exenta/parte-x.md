@@ -1,1 +1,0 @@
-Por resolución exenta No. 3.436 de fecha 21 de diciembre de 1988, de la SUBSECRETARIA de Educación Pública, se reemplazaron las normas de evaluación, promoción y titulación del Centro de Formación Técnica Iquique English College de Iquique, aprobadas por resolución exenta de Educación No. 677 de 1987, las que podrán aplicarse a contar del año 1989.
