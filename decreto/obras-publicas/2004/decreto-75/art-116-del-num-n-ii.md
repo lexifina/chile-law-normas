@@ -1,0 +1,1 @@
+Artículo 116. Todo reclamo o solicitud del contratista que se relacione con los trabajos, deberá presentarse por escrito al inspector fiscal. Si fuere necesario, éste lo enviará con informe a la Dirección para su resolución o para que se someta a la consideración del Director General.

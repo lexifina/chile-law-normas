@@ -1,0 +1,1 @@
+Artículo 50. El Registro de Obras Menores mantendrá la misma información relativa a las personas naturales y jurídicas inscritas como contratistas, solicitada en el artículo 7º - a excepción de la letra j) -, y en el artículo 8º - a excepción de la letra f) -.
