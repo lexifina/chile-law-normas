@@ -1,0 +1,1 @@
+Por decreto exento Nº 793, de fecha 12 de octubre de 2001, del Ministerio de Educación, se reemplazan a contar de agosto de 2001, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Instituto Intec, que fueran aprobadas por resolución exenta Nº 744, del 12 de abril de 1983.
