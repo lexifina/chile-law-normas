@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza a las Municipalidades de la República para hacer donacion al Fisco de terrenos de propiedad municipal, destinados a la construccion de escuelas, sin mas requisitos que el acuerdo celebrado en sesion ordinaria por mayoría de votos de la Municipalidad respectiva.
