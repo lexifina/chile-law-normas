@@ -1,0 +1,2 @@
+Artículo 8º: El Secretario del Tribunal notificará por escrito al Director de Administración y Finanzas, la resolución que otorga la conmutación de la multa por trabajos comunitarios, el nombre, cédula de identidad, profesión u oficio y domicilio del infractor condenado, la duración del trabajo y rol de la causa correspondiente.
+Dicha información deberá ser entregada con a lo menos 2 días de anticipación a la fecha de inicio del trabajo.

@@ -1,0 +1,1 @@
+Artículo 3º: Los trabajos se efectuarán preferentemente los días sábado de 9:00 a 13:00 horas, sin perjuicio del establecimiento de otros horarios a convenir, atendidas las disponibilidades del infractor y del Municipio.

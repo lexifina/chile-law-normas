@@ -1,0 +1,1 @@
+Artículo 5º: La Unidad Municipal encargada de supervisar el cumplimiento de las resoluciones adoptadas por el Juez de Policía Local, respecto de la realización de trabajos comunitarios por los infractores que dicha autoridad señale, será la Dirección de Administración y Finanzas, a través de la unidad que determine.
