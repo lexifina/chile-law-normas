@@ -1,0 +1,1 @@
+Acéptase a contar de la fecha del presente decreto, la renuncia voluntaria presentada por el señor Carlos Pistelli Basterrica, como Secretario Regional Ministerial de Minería de la VIa. Región, Del Libertador General don Bernardo O'Higgins, cargo para el que fue designado por el decreto No. 57 de 07 de septiembre de 1984, del Ministerio de Minería.
