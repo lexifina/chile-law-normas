@@ -1,0 +1,1 @@
+Artículo 4°.- Hasta que entren en vigencia los reglamentos a que se refiere el Artículo anterior, el Rector conservará sus facultades y atribuciones legales y reglamentarias y este Instituto se regirá, en lo que proceda, por las normas que le son aplicables.
