@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica CURSA CON ALCANCE DECRETO N° 634, DE 1991, DEL MINISTERIO DE ECONOMIA, FOMENTO Y RECONSTRUCCION Santiago, 30 de Enero de 1992.- N° 2.810.-
+La Contraloría General ha dado curso regular al documento del rubro, mediante el cual se aprueba el Reglamento del XVI Censo Nacional de Población y V de Vivienda, pero cumple con hacer presente, respecto de su artículo 48, que la designación y destinación de empadronadores que disponga el Jefe Ejecutivo Comunal sólo resulta obligatoria para los funcionarios de servicios u organismos fiscales, semifiscales, empresas del Estado, Municipalidades, Fuerzas Armadas y Carabineros, de conformidad con lo previsto sobre la materia en los artículos 18 y 19 de la Ley N° 17.374.
+Con el alcance que precede se ha tomado razón del acto administrativo individualizado en el epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Economía, Fomento y Reconstrucción Presente.
