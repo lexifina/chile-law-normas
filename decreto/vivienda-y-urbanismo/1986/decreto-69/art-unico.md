@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 23 de Septiembre de 1986, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en el sector a que se refiere el Decreto Alcaldicio No. 5.160, de 23 de Septiembre de 1985, de la I. Municipalidad de Valparaíso.
