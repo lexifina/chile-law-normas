@@ -1,0 +1,4 @@
+LEI NUM. 2,002 QUE TRASLADA A PUERTO VARAS LA CABECERA DE LA COMUNA DE FRUTILLAR DEL DEPARTAMENTO DE LLANQUIHUE.
+Lei núm. 2,002.-
+Por cuanto el Congreso Nacional ha dado su aprobacion al siguiente
+PROYECTO DE LEI:
