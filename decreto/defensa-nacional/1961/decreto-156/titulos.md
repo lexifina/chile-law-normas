@@ -10,7 +10,7 @@ II.- Término de las concesiones
 III.- Sanciones y multas
 CAPITULO VII Ocupación ilegal
 CAPITULO VIII Informes y tramitaciones
-CAPITULO VIII Entrega de las concesiones y su legalización
+CAPITULO IX Legalización y entrega de las concesiones
 CAPITULO X Obligaciones de las autoridades marítimas
 CAPITULO XI De la Dirección del Litoral y de Marina Mercante
 CAPITULO XII Extracción de restos y de especies náufragas y de arena, ripio, piedra, conchuela, etc.
