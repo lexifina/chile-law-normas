@@ -1,0 +1,1 @@
+Dado en la sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los 16 días del mes de Octubre del año mil novecientos cincuenta. - GABRIEL GONZALEZ VIDELA. - Horacio Walker
