@@ -1,0 +1,1 @@
+Nómbrase a contar del 1 de diciembre de 1999, Ministro integrante de la Ilustrísima Corte Marcial, en representación del Ejército, al Coronel de Justicia Rodríguez Etcheverry, Juan Miguel (RUN Nº 5.264.942-0) en reemplazo del Brigadier General de Justicia Romero Riquelme, Juan Fernando (RUN Nº 5.281.210-0).
