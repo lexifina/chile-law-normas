@@ -1,0 +1,1 @@
+Por resolución exenta No. 698, de Julio de 7 de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región Metropolitana, se autoriza a don Juan Arnaldo Quinteros Baumgartner, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
