@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el Decreto Supremo de Justicia N°.
+1.394, de 19 de noviembre de 1991, aún no publicado en el Diario Oficial.
+2.- Rectifícase el Decreto Supremo de Justicia N°. 1.086, de 09 de septiembre de 1991, publicado en el Diario Oficial, de fecha 17 de octubre de 1991, que aprobó las reformas introducidas a los estatutos por la entidad denominada "Fundación Adolfo Ibáñez", en el sentido que la escritura fechada como 12 de abril de 1990, otorgada ante el Notario Público de Santiago, don Roberto Bennet Urzúa, suplente de don René Benavente Cash, debe entenderse que es de fecha 12 de septiembre de 1990 y no como en dicho numeral se señala.
