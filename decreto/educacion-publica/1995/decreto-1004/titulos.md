@@ -1,0 +1,1 @@
+Apruébase las normas sobre criterios y procedimientos de los concursos para financiar proyectos de desarrollo institucional, con cargo al Fondo de Desarrollo Institucional constituido en la Ley N° 19.430 de Presupuestos del Sector Público para el año 1996. 1.- Normas comunes al sistema de concursos.
