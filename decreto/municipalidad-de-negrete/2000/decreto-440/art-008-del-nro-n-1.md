@@ -1,0 +1,1 @@
+Artículo 8: La venta de alcohol a menores de edad, por parte de cualquier establecimiento comercial que cuente con patente municipal de alcoholes, será sancionada con la caducidad de dicha patente, previo acuerdo del Concejo Municipal.

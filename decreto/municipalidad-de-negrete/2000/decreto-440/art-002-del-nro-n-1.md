@@ -1,0 +1,1 @@
+Artículo 2: El interesado en obtener patente municipal de alcoholes deberá cumplir, además, con las normas sanitarias que para caso en particular determine el Servicio de Salud del Bío Bío, Programa sobre el Ambiente y de las normas que fije el Plan Regulador Comunal y su Ordenanza.
