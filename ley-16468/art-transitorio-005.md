@@ -1,2 +1,2 @@
-Artículo 5°.- Las horas de clases señaladas en la Planta de la Escuela Técnica corresponden a los cursos de funcionamiento normal y ordinario.
+Artículo 5° Las horas de clases señaladas en la Planta de la Escuela Técnica corresponden a los cursos de funcionamiento normal y ordinario.
 Para los cursos acelerados podrá designarse profesores a contrata o funcionarios idóneos del Servicio que puedan efectuarlos y cuyas remuneraciones se cancelarán con cargo al ítem "Honorarios, Contratos y otras Remuneraciones" o el que la Ley de Presupuestos cada año determine.
