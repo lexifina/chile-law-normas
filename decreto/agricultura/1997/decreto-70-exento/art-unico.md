@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al artículo 2º del decreto supremo Nº 66, de 1992, del Ministerio de Agricultura, el siguiente inciso segundo nuevo, pasando el actual a ser inciso tercero:
+"Sin perjuicio de lo anterior, cuando se trate de programas de corta insertos en un plan de manejo de ejecución a largo plazo, los pagos que procedan podrán diferirse hasta antes de la correspondiente intervención o corta, condicionada a que tales pagos sean garantizados a satisfacción de CONAF, con anterioridad a la aprobación del plan respectivo".
