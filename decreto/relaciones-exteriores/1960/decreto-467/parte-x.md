@@ -1,0 +1,3 @@
+1.o Apruébase, desde la fecha de su firma, el Convenio sobre el Parque de Vitacura, entre el Gobierno de Chile y la Organización de las Naciones Unidas, concertado por Cambio de Notas de fechas 6 de Julio y 5 de Agosto de 1960.
+2.o Copia autenticada de este Convenio, que se acompaña al presente decreto, se publicará en el "Diario Oficial".
+3.o Las obligaciones que contrae el Gobierno de Chile en el mencionado Convenio se cumplirán por intermedio de las reparticiones públicas competentes, de acuerdo con las leyes y reglamentos respectivos, especialmente por la Comisión ad honorem Consultiva, creada por el artículo 7.o de la ley N.o 12,437.
