@@ -1,0 +1,3 @@
+1.- Declárase en situación irregular el loteo denominado "Santa Alicia'', ubicado en el distrito de Dichato, comuna y departamento de Tomé, provincia de Concepción, formado por don Eduardo Heimpell Valdés, en terrenos de su propiedad, declaración que se hace por la causal establecida en el N° 1 del Art. 2° de la ley N° 16.741, modificada por la ley N° 17,645.
+2.- La inscripción de dominio del terreno a que se refiere el número precedente se encuentra a fs. 186, N° 268, del Registro de Propiedades del Conservador de Bienes Raíces de Tomé, correspondiente al año 1955.
+3.- El presente decreto deberá tramitarse en el plazo de cinco días, de acuerdo a lo previsto en el Art. N° 3°, de la ley N° 16.741.
