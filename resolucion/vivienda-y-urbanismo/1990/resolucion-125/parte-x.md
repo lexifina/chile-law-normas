@@ -1,0 +1,1 @@
+Limítase a los postulantes clasificados en los niveles socio económicos definidos por las fichas CAS - 1 y CAS - 2, la participación en el proceso de selección para la asignación y venta de 90 viviendas sociales en construcción en la ciudad de Castro, en la X Región de Los Lagos.
