@@ -1,0 +1,2 @@
+Reemplázase en la Resolución N° 13, de 11.01.88, T.R.C. el 18.01.88, publicada en el Diario Oficial del 21.01.88, que fija las tarifas para los servicos que presta la Empresa a las mercancías en tránsito internacional hacia y desde Bolivia, el artículo 6°, por el siguiente:
+"Las mercancías en tránsito hacia o desde Bolivia que se desembarquen o embarquen en forma directa pagarán el 50% de las tarifas de porteo. La desestiba/estiba en los medios de transporte terrestre deberá ser ejecutada en su totalidad con recursos del usuario".
