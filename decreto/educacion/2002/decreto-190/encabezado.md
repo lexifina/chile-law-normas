@@ -1,0 +1,3 @@
+NOMBRA A DON OSCAR HERNAN QUIROZ MEJIAS COMO RECTOR DE LA UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION
+Núm. 190.- Santiago, 6 de agosto de 2002.- Visto: Lo dispuesto en el DFL Nº 2, de 1986, de Educación; ley Nº19.305; decreto supremo de Educación Nº 485 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; oficio Nº 219/2002 de 26 de julio de 2002 del Secretario General de la Universidad de Playa Ancha de Ciencias de la Educación; certificados de 10 de junio, 18 y 26 de julio, todos de 2002, del Secretario General de la misma Universidad,
+D e c r e t o:
