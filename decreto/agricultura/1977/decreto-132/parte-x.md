@@ -1,0 +1,2 @@
+Modifícase el decreto supremo de Agricultura Nº 55, de 22 de Marzo de 1976, en el sentido de sustituir el artículo 3º por el siguiente:
+"Artículo 3º: No obstante lo dispuesto en el artículo anterior, la Corporación Nacional Forestal podrá autorizar el aprovechamiento de árboles y arbustos dentro de los límites fijados en el artículo 1º, cuando razones de orden técnico así la aconsejen; debiéndose impartir normas precisas de la forma y condiciones en que deberá realizarse el aprovechamiento".
