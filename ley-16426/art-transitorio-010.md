@@ -1,0 +1,1 @@
+Artículo 10°- El primer cuadro de valores de vehículos a que se refiere el artículo 7°, deberá ser publicado por la Dirección de Impuestos Internos dentro de los quince días siguientes a la publicación de la presente ley."
