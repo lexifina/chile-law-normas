@@ -1,0 +1,1 @@
+1.o Derógase el decreto número 1,604, de 7 de Octubre de 1943, de este Ministerio, que aprueba los estatutos para la Caja de Previsión de Empleados de la Empresa de Agua Potable, y sus modificaciones posteriores, hechas por decretos números 265, de 17 de Febrero de 044; 771, de 25 de Mayo de 1945, y 1,310, de 31 de Julio de 1946;

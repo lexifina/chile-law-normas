@@ -1,0 +1,1 @@
+Art. 5.o La imposición a que se refiere la letra c) del artículo 16 será optativa para los empleados jubilados entre el 7 de Octubre de 1943 y la fecha de publicación de estas reformas en el Diario Oficial, y será obligatoria desde el momento que empiecen a cotizarla, adquiriendo con ello todos los derechos establecidos en estos estatutos a favor de los pensionados.
