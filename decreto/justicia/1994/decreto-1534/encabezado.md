@@ -1,0 +1,7 @@
+DECLARA DISUELTA Y CANCELA PERSONALIDAD JURIDICA A "CENTRAL DE COMUNIDADES DE COPROPIETARIOS DE EDIFICIOS ACOGIDOS A LA LEY NUMERO SEIS MIL SETENTA Y UNO", DE SANTIAGO
+Núm. 1.534.- Santiago, 16 de Noviembre de 1994.- Hoy se decretó lo que sigue:
+Vistos: estos antecedentes, lo dispuesto en los artículos 545 y siguientes del Título XXXIII del Libro I del Código Civil, en el artículo 25° del Decreto Reglamentario N° 110, y en los artículos 4° y 7° letra d) del Decreto Ley N° 1.183 de 1975, y lo informado por el Sr. Intendente de la Región Metropolitana, por el Ministerio de Economía, Fomento y Reconstrucción y por el Consejo de Defensa del Estado, y
+Considerando:
+1.- Que la entidad denominada "Central de Comunidades de Copropietarios de Edificios Acogidos a la Ley número seis mil setenta y uno" no ha desarrollado actividades desde hace más de dos años, de acuerdo a lo informado por el Sr. Intendente de la Región Metropolitana, por Ord. N° 1100/746, de fecha 28 de Abril de 1994, lo que conforme al artículo 25° del Decreto Supremo de Justicia N° 110, de 1979, faculta al Presidente de la República para cancelarle la personalidad jurídica por no cumplir con los fines para las cuales fue constituida.
+2.- De acuerdo a lo informado por el Sr. Jefe del Departamento de Personas Jurídicas, la entidad no ha remitido memorias y balances al Ministerio de Justicia desde el año 1986, lo que conforme a los artículos 4° y 7° letra d) del Decreto Ley N° 1.183, de 1985, es causal suficiente para cancelarle la personalidad jurídica.
+Decreto:
