@@ -1,0 +1,2 @@
+Modifícase, a contar del 20 de marzo de 2000, la tasa de interés corriente para operaciones no reajustables en moneda nacional a menos de 90 días determinada en el certificado Nº2000/3, de esta Superintendencia, publicado en el Diario Oficial de 7 de marzo de 2000, en cuanto dichas tasas quedan reemplazadas por la de 13,56% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones no reajustables en moneda nacional, a menos de 90 días, es de 20,34% anual.
