@@ -1,0 +1,1 @@
+Artículo 6º: Todos los gastos que se originen con motivo de la construcción e instalación del cierro, serán de cargo de los beneficiarios, sin perjuicio de los aportes que organismos públicos puedan otorgar en conformidad con la legislación vigente.
