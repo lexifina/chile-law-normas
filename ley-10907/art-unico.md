@@ -1,0 +1,1 @@
+Artículo único. Declárase que los 10 años, 11 meses y 13 días de servicios prestados al país, como Oficial del Reclutamiento en la ciudad de Valdivia, por don Ramón Valenzuela Salas, deberán ser abonados en su hoja de servicios y le servirán para todos los efectos legales.
