@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para que invierta hasta la cantida de doscientos setenta mil pesos ($ 270,000) en los trabajos que demande la reconstrucción del cuartel del Rejimiento Llanquihue, en Puerto Montt.
