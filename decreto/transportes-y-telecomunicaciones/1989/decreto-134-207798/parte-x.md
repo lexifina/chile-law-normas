@@ -1,0 +1,2 @@
+Agrégase al DS No. 69, de 27 de marzo de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, el siguiente "Artículo Transitorio 3º":
+"Durante el año 1989, el Ministerio de Transportes y Telecomunicaciones podrá diferir la aplicación de algunos de los ensayos referidos en el artículo 3º del presente Decreto Supremo, como asimismo variar los índices a que se refiere el artículo 2º".
