@@ -1,0 +1,2 @@
+Décimo Cuarto: La presente Ordenanza entrará en vigencia desde su publicación en el Diario Oficial. Los derechos que se devenguen por el cierro de calles y pasajes ciegos, aludidos en el Art 1 de la presente Ordenanza, serán los establecidos en el Nº 12, Título VI, de la Ordenanza sobre Derechos Municipales, de 002% UTM por m2 al año.
+Estos derechos se entienden establecidos, sin perjuicio de aquellos derivados del correspondiente permiso de obra menor.
