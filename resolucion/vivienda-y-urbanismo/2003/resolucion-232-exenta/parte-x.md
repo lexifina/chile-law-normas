@@ -4,15 +4,15 @@
 Primer Llamado Hasta el 30.05.2003, con los Proyectos
 ingresados hasta el 04.04.2003
 4) La ponderación de los criterios de selección asignados es la siguiente:
-EVALUACION SERVIU VI REGION 80%
-Factor Porcentaje de Ponderación
-Condición de Pobreza 35%
-Características del Proyecto 30%
-Menor Subsidio Solicitado y
-Aporte Terceros 20%
-Vulnerabilidad del Grupo 10%
-Habilitación Social y Capacitación 05%
-EVALUACION JURADO REGIONAL 20%
+EVALUACION SERVIU VI REGION 100 PUNTOS
+Factor Puntaje de
+Ponderación
+Vulnerabilidad del grupo 20 puntos
+Habilitación social y plan acción social 20 puntos
+Condición de pobreza (Ficha CAS) 30 puntos
+Menor monto promedio subsidio solicitado 15 puntos
+Mayor monto promedio aporte terceros 15 puntos
+EVALUACION JURADO REGIONAL 20 PUNTOS
 5) Los recursos disponibles para el Concurso Regional del Programa Fondo Concursable para Proyectos Habitacionales Solidarios del año 2003, Primer Llamado de la VI Región, son los siguientes:
 250 Unidades de Subsidios y 65.000 U.F.
 6) El puntaje de corte regional de la encuesta C.A.S. es de 532 puntos.
