@@ -1,5 +1,0 @@
-Por decreto exento Nº 216, de fecha 7 de mayo de 2001, del Ministerio de Educación, se reconoce oficialmente al Centro de Formación Técnica Intecap, inscrito en el Registro correspondiente bajo el Nº 294 de fecha 21 de marzo de 2000, con domicilio en calle Almagro Nº 1350 de la ciudad de Los Angeles, organizado por la Sociedad Urrutia Aleu Limitada o Intecap C.F.T. Ltda., representada legalmente por don Wilfredo Marcelino Urrutia Aleu, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media.
-Asimismo, se aprueba el proyecto institucional y las normas de evaluación, promoción y titulación del Centro de Formación Técnica Intecap, según lo dispuesto en el artículo 65º de la ley Nº 18.962, con la carrera y título técnico de nivel superior que se indica, la que podrá impartirse a contar del año 2001 en la ciudad de Los Angeles.
-Carrera : Topografía
-Título : Técnico de Nivel Superior en Topografía
-El Ministerio de Educación hará seguimiento de su proyecto institucional y de su desarrollo progresivo, mediante el sistema de acreditación y el proceso de verificación de dicho proyecto.
