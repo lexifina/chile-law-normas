@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Santiago Watt Coquimbo", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de agosto y 8 de noviembre de 2001, ambas otorgadas en la Notaría Pública de Coquimbo, de don Oscar Suárez Alvarez.
