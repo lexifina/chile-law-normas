@@ -1,6 +1,0 @@
-2.- PROGRAMAS DE ATENCION INSTITUCIONAL (PAS)
-a) Deberá confeccionarse un Programa de Atención de Salud, en todos los casos de Atención Cerrada que impliquen copagos y cuando el beneficiario solicite un préstamo médico, el que incluirá la totalidad de las prestaciones que de acuerdo al Arancel y a esta Normativa, se otorguen en dicha hospitalización.
-b) Los Programas de Atención Institucional podrán ser revisados por el Fondo Nacional de Salud, estando facultada esta Institución para solicitar al establecimiento asistencial, copia de Historia Clínica, protocolo de intervención quirúrgica y otros antecedentes técnicos necesarios. Además podrá efectuar visitas inspectivas y otros procedimientos de fiscalización que se establezcan por el Fondo Nacional de Salud.
-En la revisión de los antecedentes, el Fondo considerará fundamentalmente criterios técnicos, de acuerdo a lo dispuesto en el Art. 54 del D.S. 369/ 85 del Ministerio de Salud.
-c) El cobro de las prestaciones al beneficiario, procede únicamente una vez que éstas hayan sido efectuadas.
-d) Los valores consignados para las prestaciones en el Arancel, incluyen los honorarios profesionales, la totalidad de los insumos que se utilicen y los medicamentos establecidos por el Servicio de Salud y validados por Res. Exenta del Ministerio de Salud.
