@@ -1,0 +1,1 @@
+Artículo vigesimoprimero.- Facúltase al Presidente de la República para que, dentro del plazo de un año contado desde la publicación de la presente ley, mediante un decreto con fuerza de ley expedido por intermedio del Ministerio de Salud, fije el texto refundido, coordinado y sistematizado del decreto ley N° 2.763, del año 1979.

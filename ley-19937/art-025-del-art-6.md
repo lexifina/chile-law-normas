@@ -1,0 +1,1 @@
+Artículo 25.- Deróganse, a contar de la fecha de creación de la Superintendencia de Salud, las siguientes normas legales: el artículo 1°, el numeral 5 del artículo 3° y los artículos 8°, 9°, 10, 15, 15 bis y 16 de la ley N° 18.933.".
