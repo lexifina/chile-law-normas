@@ -1,0 +1,2 @@
+Artículo VIII
+Las disposiciones del presente Acuerdo no se aplicarán a las ventajas acordadas o que puedan ser acordadas en el futuro por el Canadá exclusivamente a otros territorios colocados bajo la soberanía de Su Majestad el Rey de Gran Bretaña, Irlanda y de los Dominios Británicos de Allende los mares, Emperador de la India, o bajo el dominio, protección o mandato de Su Majestad. Del mismo modo, las disposiciones del presente Acuerdo no se aplicarán a las ventajas acordadas o que puedan ser acordadas en lo futuro por Chile exclusivamente a Argentina, Bolivia o Perú.
