@@ -1,0 +1,1 @@
+Artículo 9° Prorrógase por un año, para el personal del Servicio Nacional de Salud, el plazo para acogerse a los beneficios de la ley de continuidad de la previsión. Este plazo comenzará a regir desde el momento en que se hagan efectivas las disposiciones de la presente ley.
