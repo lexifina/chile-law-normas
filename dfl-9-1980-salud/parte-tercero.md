@@ -1,19 +1,24 @@
-ARTICULO TERCERO.- Fíjase la siguiente planta de personal afecto a la ley número 15.076, del Servicio de Salud: Atacama.
+ARTICULO TERCERO.- Fíjase la siguiente planta de personal afecto a la ley número 15076, del Servicio de Salud: Atacama.
 -------------------------------------------------------
-Denominación Horas Semanales Número de Cargos
+Escalafones/Cargos Horas Semanales N° Cargos
 -------------------------------------------------------
-A Médicos Cirujanos
-Médico Cirujano____ -- 28 4
-Médico Cirujano____ 22 -- 7
-Médico Cirujano____ 22 -- 28 2
-Médico Cirujano____ 33 -- 3
-----
-16
-B Odontólogos
-Odontólogo________ 22 -- 4
-Odontólogo________ 33 -- 3
-Odontólogo________ 44 -- 7
-----
+A. Médicos Cirujanos
+Médico Cirujano 22 5
+Médico Cirujano 28 5
+Médico Cirujano 33 3
+Médico Cirujano 22-28 1
+------
 14
-----
-TOTAL CARGOS 30
+B. Cirujanos Dentistas u
+Odontólogos
+Cirujano Dentista u
+Odontólogo 22 1
+Cirujano Dentista u
+Odontólogo 33 2
+Cirujano Dentista u
+Odontólogo 44 5
+------
+8
+------
+Total Cargos 22
+-------------------------------------------------------
