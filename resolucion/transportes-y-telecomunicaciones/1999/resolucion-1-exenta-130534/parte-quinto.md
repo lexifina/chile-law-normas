@@ -1,0 +1,1 @@
+Quinto. Delégase en el Jefe del Departamento de Ingeniería y Administración del Espectro Radioeléctrico, las facultades de transcribir las resoluciones dictadas por el Jefe de la respectiva División y de suscribir, bajo la fórmula ''Por Orden de la Subsecretaria de Telecomunicaciones'', los oficios conductores que las notifiquen por carta certificada.
