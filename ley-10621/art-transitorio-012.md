@@ -1,0 +1,1 @@
+Artículo 12. No se otorgará ninguna pensión de jubilación al personal a que se refiere el Párrafo II de esta ley, sino después de transcurridos dos años, a contar del 16 de Enero de 1949, salvo que se trate de imponentes que se incapaciten física o intelectualmente en forma absoluta y permanente para las actividades que contempla esta ley.
