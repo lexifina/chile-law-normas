@@ -1,0 +1,1 @@
+Artículo 3°.- La calificación a que se refiere el inciso final del artículo 160 de la ley N°19.069, podrá ser efectuada, respecto de las empresas o establecimientos afectos a esta ley, por única vez, dentro de los treinta días siguientes a la fecha de su vigencia. Dicha calificación cubrirá hasta el mes de junio siguiente a la fecha en que ésta se efectúe.".
