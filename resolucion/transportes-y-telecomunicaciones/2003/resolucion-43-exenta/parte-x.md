@@ -1,0 +1,1 @@
+Revócase la resolución exenta Nº 119, de fecha 6 de agosto de 2001, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule, que otorgó reconocimiento oficial a la Escuela de Conductores Profesionales Melipilla Ltda. para impartir cursos conducentes a la obtención de licencias de conductor profesional en la comuna de Linares.
