@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Protocolo al Tratado Antártico sobre Protección del Medio Ambiente, adoptado en Madrid, España, el 4 de octubre de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
