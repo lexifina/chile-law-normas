@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial e insértese en la recopilación oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Francisco Cáceres C, Ministro de Hacienda.
+Lo que transcribe a Ud. para su conocimiento.- Saluda atentamente a Ud.- Enrique Seguel Morel, Coronel, Subsecretario de Hacienda .
