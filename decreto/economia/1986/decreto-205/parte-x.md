@@ -1,0 +1,3 @@
+1.- Acéptase a contar desde el 05 de Marzo de 1986, la renuncia voluntaria presentada por don Gunther Ortloff Duncker (RUT 4.502.854-2), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción en la X Región, dispuesto por Decreto de Economía No. 225, de 1977.
+2.- Nómbrase, a contar desde la fecha del presente decreto, a D. Eugenio Larraín Hernández (RUT 6.924.173-5), actual Director Regional del Servicio Nacional de Pesca, X Región, como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la X Región.
+Por razones impostergables de buen servicio, el Sr. Larraín H., asumirá sus funciones en la fecha antes citada.
