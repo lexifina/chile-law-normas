@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial, transcríbase a las Unidades Municipales, a quienes corresponda y archívese.- Orlando López Sánchez, Alcalde (S), Patricio Ponce Alvarez, Secretario Municipal (S).
