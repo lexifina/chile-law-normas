@@ -1,0 +1,1 @@
+Quintuagésimo tercero.- Para efectos de traslados dentro del territorio nacional, todo producto pesquero internado, provenientes de naves de pabellón extranjero, deberá acreditar origen por medio de la visación de los documentos tributarios correspondientes

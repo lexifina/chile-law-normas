@@ -1,0 +1,1 @@
+Quintuagésimo quinto.- Sin perjuicio de la aplicación de las sanciones administrativas que se establecen en esta resolución y en las Bases de Licitación, el incumplimiento a lo establecido en la presente resolución será sancionado de acuerdo a lo dispuesto en la Ley General de Pesca y Acuicultura y en la ley Nº 19.713.
