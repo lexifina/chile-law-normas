@@ -13,7 +13,8 @@ Le corresponderá el territorio que comprende la IV, V, y VI Regiones y Región 
 - Fiscal Letrado de La Serena; con jurisdicción sobre las provincias de Elqui, Limarí y Choapa.
 - Fiscal Letrado de San Felipe; con jurisdicción sobre las provincias de Petorca. Los Andes y San Felipe de Aconcagua.
 - Fiscal Letrado de Valparaíso; con jurisdicción sobre las provincias de Valparaíso, Quillota y San Antonio.
-- Fiscales Letrados de Santiago; Existirán tres Fiscales Letrados en la Región Metropolitana del país, con jurisdicción común sobre las provincias de Chacabuco, Talagante, Melipilla, Cordillera, Maipo y Area Metropolitana.
+- Fiscales Letrados de Santiago; Existirán seis
+Fiscales Letrados en la Región Metropolitana del país, con jurisdicción común sobre las provincias de Chacabuco, Talagante, Melipilla, Cordillera, Maipo y Area Metropolitana.
 - Fiscal Letrado de Rancagua; con jurisdicción sobre la provincia de Cachapoal.
 - Fiscal Letrado de San Fernando; con jurisdicción sobre las provincias de Colchagua y Cardenal Caro, d) Tercer Juzgado Militar, con asiento en la Capital Regional Concepción;
 Le corresponderá el territorio que comprende la VII y VIII Regiones del país, y dependerán de él los siguientes Fiscales Letrados:
