@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago de Chile a los veinte y seis días del mes de Octubre de mil novecientos setenta y ocho.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Valdés Puga, Ministro de Relaciones Exteriores subrogante.
+Lo que transcribo a US. para su conocimiento.- Jaime Rojas Brugues Capitán de Fragata, Director General Administrativo.
