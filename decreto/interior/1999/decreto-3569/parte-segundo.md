@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a: Julio Barrientos Leal, RUT. 3.225.467-5; Sandra Soledad Calderón Jeraldo, RUT. 8.102.851-6; Pablo Antonio Díaz Manquez, RUT. 17.191.375-6; Alejandra Inés Pérez Castro, RUT. 15.391.621-7; Pascual del Carmen Pizarro Aguirre, RUT. 4.524.878-K, una pensión equivalente al 75% de un ingreso mínimo mensual.
