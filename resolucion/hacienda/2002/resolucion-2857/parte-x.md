@@ -1,0 +1,1 @@
+1.- Desígnase a la Abogado doña Margarita Olga Pardo Armijo, RUT 12.266.280-2, Profesional grado 11° EU, a contrata, dependiente de la Tesorería Regional Metropolitana, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 16 de octubre de 2002.
