@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo para un Turismo Sustentable con Educación Ambiental y Participación Ciudadana, Nexo'', que podrá usar el nombre de ''O.N.G. Nexo'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 288a, con fecha 29 de mayo de 2000, otorgado en la Notaría de Santiago, de don Raúl Iván Perry Pefaur.
