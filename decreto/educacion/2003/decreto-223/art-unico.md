@@ -1,0 +1,1 @@
+Artículo único: Desígnase por el período legal de tres años, a contar de la total tramitación de presente decreto, en el Consejo Nacional de Desarrollo Tecnológico a don Miguel Nussbaum Voehl y a don Andrés Stutzin Schottlander en las vacantes dejadas por expiración del plazo de nombramiento de don Juan Asenjo de Leuze y de don Fernando Cassorla Goluboff, respectivamente.
