@@ -1,0 +1,1 @@
+2.- Derógase el decreto N° 310, de 18 de Diciembre de 1972, de la Subsecretaría de Previsión Social de este Ministerio, que aprobó el Reglamento del Servicio de Bienestar de los funcionarios y ex funcionarios jubilados de la Superintendencia de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio.
