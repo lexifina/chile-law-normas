@@ -1,0 +1,1 @@
+Artículo 17º.- La asamblea de las juntas de vecinos deberá pronunciarse por los quórum que se señalan en la ley Nº 19.418, sobre Juntas de Vecinos y demás Organizaciones Comunitarias respecto al otorgamiento de patentes alcohólicas en su sector.

@@ -1,0 +1,1 @@
+Artículo 15º.- Se fortalecerán mecanismos de consulta a través de encuestas y reuniones con los interesados, para extender e incorporar prácticas y técnicas participativas en el diseño, ejecución y evaluación de programas y proyectos. También tendrán como objeto explorar las percepciones, sentimientos y proposiciones evaluativas de la comunidad hacia la gestión municipal.

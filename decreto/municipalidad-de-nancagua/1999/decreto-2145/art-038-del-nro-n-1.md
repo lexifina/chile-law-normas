@@ -1,0 +1,1 @@
+Artículo 38º.- El Concejo Municipal de Nancagua otorgará audiencias a los dirigentes, y a las personas que en un número no inferior a 20 vecinos de la comuna lo soliciten; esta atención será durante la sesión de Concejo los días martes primeros, terceros y cuartos de cada mes de 16:00 a 18:00 horas.

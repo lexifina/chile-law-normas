@@ -1,0 +1,1 @@
+Artículo 1º.- La Municipalidad de Nancagua es una corporación de derecho público con personalidad jurídica y patrimonio propio, cuya finalidad es satisfacer las necesidades de la comunidad de Nancagua y asegurar su participación en el progreso económico, social y cultural de la comuna.

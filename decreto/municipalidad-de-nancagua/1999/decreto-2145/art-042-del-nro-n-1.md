@@ -1,0 +1,1 @@
+Artículo 42º.- Los miembros del Concejo Municipal de Nancagua, individualmente, atenderán las audiencias públicas en una oficina en el edificio municipal destinada para este efecto, los horarios y días de atención serán dados a conocer por los propios concejales.
