@@ -17,8 +17,7 @@ VII 109.100
 VIII 211.180
 IX 39.890
 X 42.900
-XI 3.360
-XII 3.720
+XI 3.660 VIVIENDA XII 3.720
 R.M. 680.375
 Total 1.456.125
 Dichos recursos regionales se distribuirán por tramo de valor de vivienda, en forma proporcional al monto total de recursos solicitados para el subsidio directo en cada tramo de cada región.
@@ -58,7 +57,9 @@ XII 600
 R.M. 73.270
 Total 157.540
 Dichos recursos regionales se distribuirán por tramo de valor de vivienda, en forma proporcional al monto total de recursos solicitados para el subsidio directo en cada tramo de cada región.
-d) Postulación colectiva con proyectos habitacionales emplazados en zonas de renovación urbana (llamado A-97):
+d) Postulación colectiva con proyectos
+habitacionales emplazados en zonas de renovación
+urbana (llamado A-97):
 Región Monto de recursos presupuestarios
 que se destinarán a la Región (U.F.)
 I 2.950
@@ -80,4 +81,5 @@ Dichos recursos regionales se distribuirán por tramo de valor de vivienda del p
 7º.- Durante el período que se extenderá desde el 7 al 25 de abril de 1997, ambas fechas inclusive, los SERVIU entregarán los formularios y demás antecedentes necesarios a los interesados, y les proporcionarán toda la información que éstos requieran sobre la materia.
 En virtud de lo dispuesto en el inciso tercero del artículo 8º del D.S. Nº 44 (V. y U.), de 1988, en relación a los llamados dispuestos en los números 1º y 3º de esta resolución, sólo durante este período podrá acreditarse ante el SERVIU respectivo la disponibilidad de sitio en las condiciones que señalan los artículos 8º y 35 del D.S. Nº 44 (V. y U.), de 1988.
 8º.- Los SERVIU mantendrán abiertas las inscripciones para postular a los llamados a subsidio habitacional dispuestos en los números 1º, 2º, 3º y 4º de la presente resolución, entre el 7 al 25 de abril de 1997, ambas fechas inclusive, período durante el cual procederán a la recepción de solicitudes de postulación y documentos que deben acompañarla.
-En virtud de lo dispuesto en el Título II del D.S. Nº 44 (V. y U.), de 1988, en relación a los llamados dispuestos en los números 2º y 4º de esta resolución, durante este período deberá acreditarse ante el SERVIU respectivo la disponibilidad de terreno en los términos que señala el inciso primero del artículo 39 y la letra d) del artículo 40 del D.S. Nº 44 (V. y U.), de 1988.
+En virtud de lo dispuesto en el Título II del D.S.
+Nº 44 (V. y U.), de 1988, en relación a los llamados dispuestos en los números 2º y 4º de esta resolución, durante este período deberá acreditarse ante el SERVIU respectivo la disponibilidad de terreno en los términos que señala el inciso primero del artículo 39 y la letra d) del artículo 40 del D.S. Nº 44 (V. y U.), de 1988.
