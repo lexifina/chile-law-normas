@@ -1,0 +1,1 @@
+2º.- Los ensayos que el Registro inicie en la temporada 1977/1978 serán únicamente sobre cereales; trigo, avena, cebada y centeno. El Comité Técnico Calificador podrá aceptar la realización de ensayos sobre otras especies de acuerdo a la urgencia y a las facilidades que pueda proporcionar el solicitante.
