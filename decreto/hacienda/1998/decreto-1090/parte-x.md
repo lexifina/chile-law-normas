@@ -1,0 +1,3 @@
+Déjanse sin efecto las designaciones como Presidente, titular, de doña María Isabel San Martín Morales y como suplente de don Hugo Faúndez López, designados en tales calidades por decreto supremo de Hacienda Nº 408, de 22 de abril de 1997, en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Punta Arenas, designándose en su reemplazo, en las calidades que se señalan, a los Sres. Ministros de la mencionada Corte que a continuación se indican:
+Presidente Titular : Don Hugo Faúndez López.
+Suplente : Doña María Isabel San Martín Morales.
