@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones Millapel", con domicilio en la provincia de Choapa, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 19 de junio de 1996 y 4 de julio de 1997, ambas otorgadas ante el Notario Público de Illapel, doña María Antonieta Niño de Zepeda Parra.
