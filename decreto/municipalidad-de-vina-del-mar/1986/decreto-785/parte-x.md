@@ -1,0 +1,2 @@
+Modifícase el Decreto Alcaldicio No. 203, de 28 de enero de 1985, relativo a Ordenanza Local de Derechos Municipales por servicios, concesiones o permisos, en el sentido de agregar el siguiente inciso final a la letra D), del Artículo Primero:
+"Facúltase al Alcalde para rebajar hasta en un 99,9% los derechos establecidos en esta letra, cuando ellos sean aplicables a obras de insfraestructura financiadas por el Estado".
