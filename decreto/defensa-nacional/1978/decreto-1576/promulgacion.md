@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Forestier Haensgen, Teniente General, Ministro de Defensa Nacional subrogante.- Sergio Fernández Fernández, Ministro del Interior.- Mónica Madariaga Gutiérrez, Ministro de Justicia,
+Lo que se transcribe para su conocimiento.- Julio Bravo Valdés, Coronel, Subsecretario de Guerra.
