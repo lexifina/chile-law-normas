@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Logia Akhetaton de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 03 de noviembre de 1988 y 11 de mayo de 1989, otorgadas ante los Notarios Públicos de Viña del Mar, doña Eliana Gervasio Zamudio y doña Alicia María Le Roy Barría, suplente de la anterior, respectivamente.
