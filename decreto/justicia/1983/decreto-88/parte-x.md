@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia N° 1.588, de 5 de Marzo de 1952, publicado en el Diario Oficial de 23 de Abril de 1952, que concedió personalidad jurídica a la entidad denominada "Club de Jazz de Santiago", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, en el sentido de que se suprime el N° 3 o del mencionado decreto.
