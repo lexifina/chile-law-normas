@@ -1,0 +1,1 @@
+Artículo Vigésimo Quinto: La Dirección de Obras Municipalidades autorizará como instaladores a quienes posean los títulos de arquitecto, ingenieros o constructores civiles, debiendo acreditar lo anterior mediante fotocopia de diploma o título universitario y de la patente profesional al día, antecedentes que se adjuntarán al expediente.

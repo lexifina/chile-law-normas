@@ -1,0 +1,1 @@
+Artículo Trigésimo Octavo: El material retirado quedará a beneficio de la Municipalidad, la que podrá darle el destino que estime conveniente, sin indemnización alguna al propietario, o concesionario, entendiéndose ello aceptado por el solo hecho de la presentación de la solicitud de permiso y por el solo hecho de instalar el aviso, si no hubiere solicitado permiso.
