@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de ciento cincuenta mil pesos ($ 150,000) al ítem 2 de la partida 48 del presupuesto del Ministerio del Interior para la continuacion de los trabajos del edificio del Congreso Nacional.
