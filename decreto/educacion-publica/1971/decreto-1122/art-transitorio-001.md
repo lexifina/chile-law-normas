@@ -1,0 +1,2 @@
+ARTICULO 1° Hasta la dictación del Reglamento a que se refiere el artículo 92° de la ley y mientras la Comisión Permanente del Pequeño Derecho de Autor establece las normas, aranceles y demás materias que señala el Título V de la ley, regirán las disposiciones que actualmente regulan el funcionamiento y atribuciones del Departamento del Pequeño Derecho de Autor de la Universidad de Chile.
+Esta disposición transitoria tendrá una vigencia máxima de 90 días, contados desde la publicación de este Reglamento en el Diario Oficial.
