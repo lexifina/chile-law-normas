@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Deportes Victoria", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 25 de Noviembre de 1981 y 03 de Mayo de 1984, otorgadas ante los Notarios Públicos de Victoria, don Federico Antonio Oyarce Birchmeier y don Jorge Federico González Corbalán, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
