@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA NO VOLUNTARIA AL CARGO DE SUBSECRETARIO DE OBRAS PUBLICAS
+Núm. 45.- Santiago, 28 de Febrero de 1994.- Visto: La renuncia no voluntaria adjunta; lo establecido en el Art. 32°, Número 9, de la Constitución Política de la República, en el Art. 42° de la Ley N° 18.575, lo previsto en los Arts. 141°, inciso segundo y 142°, de la Ley N° 18.834, y en el Decreto MOP N° 294, de 1984, que fijó el texto actualizado de la Ley N° 15.840, Decreto:
