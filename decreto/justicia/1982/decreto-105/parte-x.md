@@ -1,0 +1,5 @@
+1.- Créanse quince nuevas Notarías en el Departamento Presidente Aguirre Cerda, de las cuales cuatro deberán establecer su oficio en la comuna de San Miguel, seis en la comuna de La Cisterna y cinco en la comuna de La Granja. Los cargos que se crean tendrán asignada la Segunda Categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
+2.- Créase una Tercera Notaría en el Departamento de Puente Alto. El cargo que se crea tendrá asignada la Cuarta Categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
+3.- Créase una Segunda Notaría en el Departamento de Maipo (Buin). El cargo que se crea tendrá asignada la Cuarta Categoría de la Primera Serie del Escalafón Secundario el Poder Judicial.
+El notario que sirva el oficio de la segunda Notaría llevará los registros de comercio, de minas y de accionistas de sociedades propiamente mineras. El resto de los registros conservatorios los seguirá llevando el notario que sirva el cargo actualmente existente en el Departamento de Maipo (Buin).
+4.- Créase el cargo de Archivero en el Departamento Presidente Aguirre Cerda.
