@@ -1,0 +1,1 @@
+Artículo segundo: Determínase que el presente decreto tendrá trámite extraordinario de urgencia, atendida la inmediata necesidad de disponer las medidas que sean necesarias para acudir en auxilio de los damnificados.
