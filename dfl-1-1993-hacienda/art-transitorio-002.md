@@ -1,0 +1,1 @@
+Art. 2°.- Dentro del plazo de seis meses a contar de la fecha de la publicación en el Diario Oficial del decreto a que se refiere el artículo anterior, el Presidente de la República mediante decreto supremo expedido a través del Ministerio de Justicia encasillará al personal, sea éste de planta o contratado.
