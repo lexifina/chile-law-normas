@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a Ramón Orlando Jacquez Badilla, Rut. 5.937.414-1; Pascual Freddy Modinger Ojeda, Rut. 10.163.482-5; Jonathan Alejandro Paillaguín Troncoso, Rut. 19.572.494-6; Patricia Victoria Tamara Tagle Díaz, Rut. 5.664.656-6; una pensión equivalente a uno y medio ingreso mínimo mensual.
