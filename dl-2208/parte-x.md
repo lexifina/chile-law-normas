@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Elvira Rozas Vásquez, para todos los efectos legales, el tiempo servido entre el 1º de Enero de 1950 al 6 de Junio de 1951 y desde el 11 de Enero al 30 de Agosto de 1952; dichos lapsos de tiempo tendrán efecto retroactivo para los efectos de su jubilación.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones respectivas y serán de cargo de la interesada.
