@@ -1,1 +1,2 @@
-Art. 161. Las copias de sumarios sólo se podrán dar a los interesados, una vez que la Dirección del Litoral y de Marina Mercante, haya expedido su veredicto final y los gastos serán de cuenta de aquellos.
+Art. 161. El Presidente de la Corte Marítima notificará el fallo por escrito, enviando carta certificada al inculpado o inculpados o a sus mandatarios, según corresponda, dirigida al domicilio indicado en el escrito de descargos.
+Del Fallo de la Corte Marítima se podrá apelar en el plazo de cinco días. La apelación deberá presentarse por escrito ante el Director del Litoral y Marina Mercante. En caso que el fallo de la Corte Marítima no fuere apelado, deberá elevarse en consulta al Director.

@@ -1,0 +1,1 @@
+Art. 156 bis.- La Investigación Sumaria Administrativa que procediere con motivo de un siniestro será substanciada por el Fiscal que la Autoridad Marítima competente designe o el Oficial que el Director del Litoral y de Marina Mercante designe especialmente al efecto.

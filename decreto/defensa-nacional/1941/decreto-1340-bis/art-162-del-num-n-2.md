@@ -1,1 +1,2 @@
-Art. 162. Los capitanes de la Marina Mercante que fueren designados para integrar la Corte Marítima estarán obligados a aceptar el cargo, salvo el caso de imposibilidad debidamente comprobada.
+Art. 162. El Director del Litoral y de Marina Mercante podrá ordenar que se practiquen nuevas diligencias para mejor resolver, una vez recibido el Sumario conforme a lo dispuesto en el artículo 161.
+Cumplidas dichas diligencias, el Director dictará fallo definitivo imponiendo las sanciones que correspondan en su caso. Dicho fallo no será susceptible de recurso alguno.

@@ -17,7 +17,12 @@ CAPITULO XV Entredicho y recalada forzosa
 CAPITULO XVI Conducción de enfermos de males epidémicos
 CAPITULO XVII Disparo y lanzamiento de materias explosivas
 CAPITULO XVIII Mal tiempo
-CAPITULO XIX SINIESTROS MARITIMOS
+CAPITULO XIX INTERVENCION DE LAS AUTORIDADES MARITIMAS EN LOS SINIESTROS. INVESTIGACIONES SUMARIAS. CONSTITUCION DE CORTES MARITIMAS.
+I.- NORMAS DE COMPETENCIA
+II.- NORMAS DE PROCEDIMIENTO.
+III.- CORTES MARITIMAS
+IV.- FALLO DEFINITIVO POR EL DIRECTOR DEL LITORAL Y DE MARINA MERCANTE.
+V.- NORMAS SOBRE AUXILIOS.
 CAPITULO XX Uso de banderas y silbatos
 CAPITULO XXI Prohibición de arrojar o derramar en las aguas jurisdiccionales de la República, petróleo y sus derivados, lastre, escombros, basura, etc.
 CAPITULO XXII Embarco y desembarco de navegantes
