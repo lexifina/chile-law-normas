@@ -3,8 +3,8 @@ Area Especialidad
 Mecánica de Suelos Pavimentos
 Sondajes
 Aridos
-Hormigón Para Obras de Edificación y
-Pavimentación.
+Hormigón Para Obras de Edificación
+y Pavimentación.
 Prefabricados:
 Soleras y Bloques.
 Asfalto y mezclas
