@@ -28,18 +28,18 @@ Luis Alberto Ramos Canto.
 Clodomiro Espejo Muñoz.
 IX REGION:
 Sergio Reyes Tatin.
-José Pizarro Ramírez.
+ELIMINADO.
 René Ledermann Mayeur.
 Enrique Vidal Zbinden.
 Juan Gatica Balboa.
 Rolando Urrea Faúndez.
 Roberto Zenteno Ramírez.
-Luis Orias Contreras.
-José Barrientos Llauquén.
+ELIMINADO.
+ELIMINADO.
 Juan C. Toloza Villagrán.
-Víctor Fuentes Fuentes.
+ELIMINADO.
 Marcos Reyes Garcés.
-Juan Morales Venegas.
+ELIMINADO.
 Luis Figueroa Zavala.
 Miguel Parra Villagra.
 X REGION:
@@ -70,7 +70,6 @@ Nelson Abner Padilla Axt.
 XII REGION:
 Graciela del Carmen Soto Reyes.
 Wladimir Alejandro Zúñiga Moscoso.
-REGION
-METROPOLITANA:
+REGION METROPOLITANA:
 Ramón Catalán Labbé.
 Ramiro Patricio Rojas Martínez.
