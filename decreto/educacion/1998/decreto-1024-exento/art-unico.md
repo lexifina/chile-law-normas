@@ -1,0 +1,1 @@
+Artículo único: Renuévase la designación, a contar del 26 de octubre de 1998, por un período legal de tres años, a don Gastón Fernández Montero, como miembro del Consejo de Monumentos Nacionales, en representación de la Sociedad Chilena de Historia y Geografía.
