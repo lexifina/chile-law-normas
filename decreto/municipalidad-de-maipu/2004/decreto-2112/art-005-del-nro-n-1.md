@@ -1,0 +1,1 @@
+Artículo 5: Si se sorprendiera a un lector ocasionando cualquier daño a las instalaciones y material de biblioteca, será denunciado al Juzgado de Policía Local correspondiente, sin perjuicio de la denuncia a Carabineros.
