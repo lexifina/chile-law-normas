@@ -1,0 +1,1 @@
+Desígnase al Abogado don Julio del Carmen Covarrubias Vásquez, Rut. 7.919.467-0 grado 11° EU. Nivel II del Escalafón de Jefaturas A, para que se desempeñe como Abogado Provincial en la provincia de Cachapoal-Rancagua, de la VI Región.
