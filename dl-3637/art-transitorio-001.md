@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Se mantendrán las normas que regulan la concesión del privilegio de pobreza por el solo ministerio de la ley, mientras se establece el sistema nacional de asistencia jurídica y judicial gratuita.
