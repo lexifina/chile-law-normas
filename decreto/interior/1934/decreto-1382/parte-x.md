@@ -1,0 +1,1 @@
+Ratifícase el acuerdo adoptado por el Consejo Técnico de la Empresa Periodística "La Nación", con fecha 17 de Marzo último, para vender a la Caja de Seguro Obligatorio, por la suma de seis millones de pesos ($ 6.000,000), el inmueble perteneciente a dicha Empresa Periodística y ubicado en calle Agustinas, números 1253/1269, de esta ciudad.
