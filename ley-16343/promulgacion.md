@@ -1,0 +1,2 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
+Santiago, cuatro de Octubre de mil novecientos sesenta y cinco.- EDUARDO FREI MONTALVA.- Pedro J. Rodríguez G.- Domingo Santa María S. C. (Subrog. Hac.) Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Oscar Pinochet de la Barra, Subsecretario de Relaciones Exteriores.
