@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Rehabilitación ''Rayito de Sol'' de Illapel'', la cual podrá usar también el nombre de ''Corerasi'', con domicilio en la provincia de Choapa, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 27 de junio y 24 de noviembre de 1997, ambas otorgadas ante el Notario Público de Illapel, doña María Antonieta Niño de Zepeda Parra.
