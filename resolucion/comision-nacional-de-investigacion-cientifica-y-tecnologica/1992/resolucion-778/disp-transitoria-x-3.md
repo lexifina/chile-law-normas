@@ -1,0 +1,1 @@
+Tercera.- Expirado el plazo de designación de los miembros del Consejo del Fondo, que señala la disposición precedente, para efectos de su renovación o reemplazo el Presidente de CONICYT, se estará a lo dispuesto en el Art. 7°.
