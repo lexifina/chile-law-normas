@@ -1,0 +1,1 @@
+Artículo segundo.- Una copia íntegra y autorizada de la resolución 1.448, de 9 de diciembre de 2002, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
