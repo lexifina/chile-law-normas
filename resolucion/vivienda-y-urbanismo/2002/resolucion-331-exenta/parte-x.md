@@ -12,10 +12,7 @@ REQUISITOS PARA POSTULAR:
 - Fotocopia de Certificado CAS II.
 - Si el postulante se inscribió con posterioridad al 31/12/2001, debe presentar su documentación en original (certificados de matrimonio, nacimiento, soltería, fotocopia del RUT tanto del postulante como del cónyuge).
 LUGARES DE POSTULACION:
-Serviu V Región Unidad de Difusión e Informaciones,
-Bellavista Nº 120, Valparaíso
-Delegaciones Provinciales de Serviu
-Oficina local de La Ligua
+Serviu V Región Unidad de Difusión e Informaciones, Bellavista Nº 120, Valparaíso Delegaciones Provinciales de Serviu Oficina local de La Ligua
 DISPONIBILIDADES
 Programa Viviendas Básicas Serviu
 OFERTA Nº 1
