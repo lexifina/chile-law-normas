@@ -1,0 +1,3 @@
+Artículo único.- Segrégase de la subdelegacion 5.a del departamento de Chillan, que forma parte del territorio de la Municipalidad de Chillan Viejo, la parte de territorio comprendida entre la línea férrea i el camino de Chillan a Tomé i agrégase como 5.° distrito de la subdelegacion tercera de la Municipalidad de Chillan.
+Segrégase de la subdelegacion 15 de Reloca, que forma parte del territorio de la Municipalidad de Coihueco, los distritos 4.° i 1.°, i agréganse estos distritos con los números 4.° i 5.°, respectivamente, a la subdelegacion 1.a del Municipio de Chillan.
+Segrégase la subdelegacion 6.a del Huape, que forma parte del territorio de la Municipalidad de Chillan Viejo i anéxase a la Municipalidad de Chillan.
