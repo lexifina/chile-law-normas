@@ -6,5 +6,5 @@ TITULO IV De las Comisiones Examinadoras
 TITULO V De las Comisiones Revisoras del Material de Buceo
 TITULO VI Ejecución de Trabajos Submarinos
 TITULO VII Sanciones
-TITULO VIII Renovación de Matrículas
+TITULO VIII Vigencia de Matrículas
 TITULO IX Disposiciones Especiales
