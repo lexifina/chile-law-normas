@@ -13,7 +13,7 @@ máxima. NCh2024/2
 - Medidor de energía reactiva
 trifásico clase 3 NCh2022
 - Interruptor automático (disyuntor)
-dermomagnético para uso doméstico y
+termomagnético para uso doméstico y
 similar, para corriente convencional
 de no desconexión de hasta 82A,
 10.000A de cortocircuito, unipolar
