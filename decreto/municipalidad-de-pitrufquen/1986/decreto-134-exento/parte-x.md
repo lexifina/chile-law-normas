@@ -1,0 +1,3 @@
+1.- Díctase la siguiente Ordenanza Local sobre derechos municipales por ocupación de un Bien Nacional de Uso Público, donde funcionar n seis (06) "Módulos para exposición de Artesanos y comercialización de productos" ubicado en calle B. O'Higgins, Plaza Los Héroes y, sus derechos relacionados con las patentes por ejercicio transitorio de actividad lucrativa. - Derecho por ocupación de un (01) Módulo Artesanal, diario 0,0074 U.T.M.
+- Derecho por comercio estacionado en un (01) Módulo Artesanal, diario 0,0060 U.T.M.
+Sin perjuicio de los derechos de ocupación, en caso de instalación definitiva, se encontrarán afectos a las normas contenidas en el DL 3.063 de 1979, Art. 23, 24 y 42 cuando proceda.
