@@ -1,0 +1,3 @@
+AUTORIZA AL DIRECTOR DE LA EMPRESA PORTUARIA DE CHILE PARA TRANSFERIR A LA ILUSTRE MUNICIPALIDAD DE TALCAHUANO TERRENOS QUE SE SEÑALAN
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
