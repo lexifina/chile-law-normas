@@ -1,0 +1,1 @@
+Artículo único.- Modificase, a contar desde la fecha de su vigencia, el artículo 118º del decreto ley 626, de 1974 en el sentido de intercalar antes de la expresión "el interesado", la siguiente frase, entre comas (,): "exceptuados los de la confianza exclusiva del Presidente de la República".
