@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación para la Asistencia y Atención de Ostomizados'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de enero de 1996, 16 de julio de 1997 y 30 de enero de 1998, otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
