@@ -56,7 +56,7 @@ Art. 27º.- Suprímese en el inciso primero, la conjunción "o" entre las palabr
 Art. 28º.- Agrégase como inciso tercero el siguiente:
 "Su formato sólo incluirá los conceptos de los rubros "Condiciones Personales" y "Condiciones Profesionales", del respectivo formulario de calificación".
 Art. 30º.- En la letra c), reemplázase el inciso segundo por el siguiente:
-"La nota de mérito obtenida en examen de promoción por los Capitanes que habiendo ingresado al Instituto Superior hubieren sido aprobados o eliminados, sólo les servirá hasta su ascenso a Mayor".
+"La nota de mérito obtenida en examen de promoción por los Capitanes que habiendo ingresado al Instituto Superior hubieren sido reprobados o eliminados, sólo les servirá hasta su ascenso a Mayor".
 Suprímese en la letra d), después de la última coma (,) la conjunción "y"; agrégase en la letra e) después del punto (.), cambiando éste por una coma (,) la conjunción "y".
 Agrégase una letra f), que diga:
 "Tener nota no inferior a 6 en los conceptos de su calificación, que se indican:"
@@ -65,7 +65,7 @@ Agrégase una letra f), que diga:
 "Eficiencia Profesional: Profesionales y Asimilados de Nombramiento Supremo con Título Universitario; Personal de Secretaría de Nombramiento Supremo y Personal Civil de Nombramiento Supremo."
 Art. 31º.- Reemplázase su texto por el siguiente:
 "No podrán optar a la Lista Nº 1, de méritos:
-1) Los Tenientes Coroneles y Mayores que no posean el título de "Oficial Graduado".
+1) Los Tenientes Coroneles y Mayores que no posean el título de "Oficial Graduado";
 2) Los que hagan uso de permiso sin goce de remuneraciones por más de tres meses;
 3) Los que a pesar de cumplir con todos los requisitos exigidos, se encuentren prestando servicios por más de un año en reparticiones u organismos que no dependan de la Dirección General de Carabineros y aquellos que, por cualquier medio que no sea una petición expresa hecha por conducto regular, obtengan modificar resoluciones referentes a su traslado o destinación.
 No obstante, quedarán exceptuados de esta limitación de permanencia o prestación de servicios en reparticiones u organismos que no dependan de la Dirección General, los Oficiales que sean designados Intendentes o Gobernadores o que desempeñen comisiones de servicio en la Presidencia de la República, Ministerio del Interior o en el extranjero. Tampoco se aplicará hasta el plazo de dos años, a los Oficiales que sirvan como Ayudantes en las Intendencias o Gobernaciones.
@@ -92,7 +92,7 @@ Art. 48º.- Agrégase en el inciso segundo, a continuación del punto seguido (.
 Art. 52º.- Reemplázase al inciso primero por el siguiente:
 "Cuatro días después de terminada la última reunión de la H. Junta Superior de Apelaciones, dispondrá que se notifique personalmente a los funcionarios que hubieren sido incluidos en listas que signifiquen la eliminación, con el fin de que si tienen derecho, puedan iniciar sus expedientes de retiro. En caso de negativa o impedimento del afectado para firmar la notificación, se aplicará la regla señalada en el inciso tercero del artículo 22 y en tal caso la diligencia será cumplida por el calificador o por quien lo reemplace. En este mismo plazo, notificará a los Jefes respectivos para que se deje sin servicio a los afectados".
 Art. 58º.- Agréganse como incisos segundo y tercero, los siguientes:
-"Además, los Tenientes y Subtenientes de Orden y Seguridad, para ascender al grado inmediatamente superior, tendrán que haber servido durante dos años como mínimo en comisarías, salvo que les correspondiere ascenso por aumento de la planta, antes de cumplir dichos dos años.
+"Además, los Tenientes y Subtenientes de Orden y Seguridad, para ascender al grado inmediatamente superior, tendrán que haber servido durante dos años como mínimo en Comisarías, salvo que les correspondiere ascenso por aumento de la planta, antes de cumplir dichos dos años.
 Para los efectos del tiempo mínimo, que señala el inciso anterior, se computará la duración de las comisiones a que se refiere el Nº 3) inciso segundo, del artículo 31º.".
 Art. 60º.- Modifícase en la forma siguiente:
 "b) Coroneles y Tenientes Coroneles: sólo por mérito;"
@@ -169,7 +169,7 @@ Agrégansele como inciso segundo, tercero y cuarto, los siguientes:
 Art. 118º.- Agrégasele como penúltimo inciso, el siguiente:
 "Sin embargo, el personal que permaneciere durante más de dos años seguidos impedido de reincorporarse a los roles, por haber sufrido nuevas sanciones en los plazos respectivos, y sus antecedentes le fueren desfavorables, deberá ser eliminado de la Institución, de acuerdo con lo dispuesto en el N.o 3, del artículo 127.o".
 Art. 119.o- Reemplázase su texto por el siguiente:
-"Los Ascensos de los Cabos y Carabineros de Orden y Seguridad, serán dispuestos por las Jefaturas de Zonas de Inspección y por la Prefectura General de Santiago, en la proporción de cuatro por mérito y uno por antigüedad".
+"Los Ascensos de los Cabos y Carabineros de Orden y Seguridad, serán dispuestos por las Jefaturas de Zona de Inspección y por la Prefectura General de Santiago, en la proporción de cuatro por mérito y uno por antigüedad".
 Art. 120º.- En el inciso primero, substitúyese el punto aparte (.) por una coma (,), y agrégase la siguiente frase: "debiendo permanecer en el rol primitivo hasta la fecha de dicha presentación, circunstancia que la Unidad de destino comunicará por el medio más rápido a la Zona de Inspección o Prefectura General, en cuyo rol ha estado figurando".
 Agrégasele como inciso tercero, el siguiente:
 "Para los efectos de los incisos anteriores, tratándose de Cabos y Carabineros que deban integrar el Curso en el Grupo de Aspirantes a Suboficiales o que sean trasladados entre Reparticiones o Unidades dependientes de distintas Zonas de Inspección, los datos del rol de ascensos deberán consignarse en sus respectivos pasaportes, de manera que tan pronto se presenten dichos funcionarios, se comuniquen de inmediato a la Jefatura respectiva para el ingreso a los roles correspondientes".
