@@ -1,0 +1,2 @@
+1.- Concédese Personalidad jurídica a la entidad denominada "Centro para el Desarrollo Democrático Libre", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de septiembre, 20 de Octubre y 20 de Noviembre de 1989, otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
