@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de los Jubilados y Montepiados de la Municipalidad de Pudahuel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 27, con fecha 11 de Febrero de 1991, y la escritura pública otorgada con fecha 20 de Noviembre de 1991, ambos ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
