@@ -212,9 +212,9 @@ grupo familiar de
 4 o más integrantes.
 OFERTA Nº 13 Comuna : Puente Alto
 Población : Rubén Darío Nº 1 y 2
-Nº de subsidios : 129
+Nº de subsidios : 254
 Total de recursos
-disponibles : 18.060 UF
+disponibles : 35.560 UF
 Modalidad de
 postulación : Individual y
 colectivo.
