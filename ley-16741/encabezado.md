@@ -1,0 +1,3 @@
+ESTABLECE NORMAS PARA SANEAMIENTO DE LOS TITULOS DE DOMINIO Y URBANIZACION DE POBLACIONES EN SITUACION IRREGULAR
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
