@@ -1,0 +1,2 @@
+ARTÍCULO III
+Cada una de las Partes Contratantes se reserva, sin embargo el derecho de exijir a los ciudadanos de las otras, que presenten diplomas o títulos de médico o de cualquiera otra profesion relacionada con la cirujía i la medicina, incluyéndose también la de farmacéutico que se sometan a un previo exámen jeneral sobre los ramos de la profesion que acredita el título o diploma respectivo, en la forma que cada Gobierno determine.
