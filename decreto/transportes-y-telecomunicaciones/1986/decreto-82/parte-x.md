@@ -1,0 +1,1 @@
+Autorízase a la Empresa de los Ferrocarriles del Estado para que suprima y levante el ramal Corte Alto - Los Muermos ubicado en el Km. 1009 de la Línea Central Sur, que tiene una longitud aproximada de 76 Km. en trocha 1,676 m. y se extiende de oriente a surponiente.
