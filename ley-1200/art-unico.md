@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, por el presente año, la suma necesaria para el mantenimiento de la Legacion en Uruguai i Paraguai, con el personal autorizado por la lei de presupuestos de 1898.
