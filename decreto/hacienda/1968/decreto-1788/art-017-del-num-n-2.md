@@ -1,0 +1,1 @@
+Artículo 17.- Cuando haya de oírse la opinión de los miembros de la Junta, sea a petición de ellos o a requerimiento del Presidente, y cuando sea necesario efectuar votación, las opiniones o votos serán emitidos de menor a mayor grado, de menor a mayor antigüedad. El Presidente emitirá su opinión o voto en último término.

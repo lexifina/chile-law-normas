@@ -1,0 +1,1 @@
+Artículo 3º.- Los juicios del proceso calificatorio deben ser claros y precisos, contener un alto concepto de responsabilidad y ser completamente ajenos a toda inclinación personal, favorable o adversa al calificado, que no respondan al verdadero concepto de eficiencia.
