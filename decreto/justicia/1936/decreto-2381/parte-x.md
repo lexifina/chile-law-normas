@@ -1,0 +1,1 @@
+Apruébanse las reformas que ha acordado introducir en sus estatutos la corporación denominada "Mutualidad de Carabineros de Chile", con personalidad jurídica y domicilio en este departamento, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el Notario Público de Santiago, don Jorge Gaete Rojas, con fecha de 29 de Febrero del año en curso.
