@@ -1,0 +1,1 @@
+CREA COMISION ASESORA DE ESPECIALISTAS EN MATERIAS QUE SE RELACIONAN CON RECONOCIMIENTO DE TITULOS Y EJERCICIO PROFESIONAL, EN LOS CASOS QUE INDICA Núm. 235.- Santiago, 4 de abril de 1996.- Visto: Lo dispuesto en la Ley N° 18.956, Decreto Supremo de Educación N° 13.057 de 1969; y en la Resolución N° 55 de 1992 de la Contraloría General de la República, Decreto:
