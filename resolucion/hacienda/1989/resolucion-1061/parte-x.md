@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Guillermo Edelmiro Varas Arancibia, con domicilio comercial en calle Tomás Bonilla No. 1618, de la ciudad de Iquique, 1ra. Región.
