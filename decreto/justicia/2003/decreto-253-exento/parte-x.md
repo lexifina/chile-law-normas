@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Scuola Italiana Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 825, con fecha 18 de junio de 2002, y la escritura pública de fecha 2 de septiembre de 2002, otorgados en la Notaría Pública de Valparaíso, de doña Sonia Ravanal Toro.
