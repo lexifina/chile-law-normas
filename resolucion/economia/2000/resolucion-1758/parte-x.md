@@ -1,0 +1,2 @@
+1.- Suspéndese transitoriamente, por el período de un año, a contar del 17 de agosto de 2000, la inscripción en el Registro Artesanal de la III y IV regiones, en todas sus categorías, en las secciones pesquería de las especies Anchoveta Engraulis ringens y Sardina española Sardinops sagax.
+2.- Asimismo, suspéndese por igual período, las inscripciones en el Registro Artesanal de la III y IV regiones, de todas las especies que constituyan fauna acompañante de los recursos Anchoveta Engraulis ringens y Sardina española Sardinops sagax, con red de cerco.
