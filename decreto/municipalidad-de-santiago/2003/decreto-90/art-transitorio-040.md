@@ -1,0 +1,1 @@
+Artículo 40º.- (Transitorio) En agosto de 2003, se proveerán los cupos vacantes de los Pintores de la Plaza de Armas; estableciéndose como base la selección ratificada mediante decreto sección 2da. Nº 326, de fecha 22 de mayo de 2000.
