@@ -1,0 +1,1 @@
+Tercero.- Aquellos contribuyentes que se inscriban ante las Municipalidades como microempresarios familiares y deseen acceder a los beneficios de la tributación simplificada de IVA y/o ser considerado pequeño contribuyente de Renta, deberán cumplir con los requisitos propios que exige cada sistema de tributación.

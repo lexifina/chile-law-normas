@@ -1,0 +1,1 @@
+Segundo.- El microempresario que efectúe ventas para terceros intermediarios y necesita emitir documentos que den derecho a crédito fiscal de IVA (facturas, notas de crédito o notas de débito) o guías de despacho, deberá someterse al procedimiento normal de verificación de actividades, para la autorización del timbraje de dichos documentos.
