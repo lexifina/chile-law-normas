@@ -1,0 +1,2 @@
+Artículo segundo: La conexión de sistemas de de alarmas en su diseño, características técnicas, explotación y desarrollo, obedecerá a la normativa técnica que establezca la Dirección General de Carabineros.
+La transferencia de información hacia y desde estas centrales y bases de datos, podrá efectuarse con canales de voz, audio, imagen u otra forma, a través de tecnología digital, satelital, radial o de similares características.
