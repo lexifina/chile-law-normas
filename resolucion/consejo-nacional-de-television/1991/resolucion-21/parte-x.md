@@ -1,0 +1,1 @@
+Modifícase la Resolución No. 18 de este Consejo, de fecha 11 de Junio de 1990, en el sentido de que el plazo de iniciación de servicio de la estación de servicio limitado de televisión de que es concesionaria la solicitante, se aumenta en ocho meses no pudiendo éste exceder, en consecuencia, del día 16 de Diciembre de 1991.
