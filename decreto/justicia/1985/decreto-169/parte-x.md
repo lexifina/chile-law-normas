@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo" de bomberos de Quinta de Tilcoco", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fecha 23 de Febrero de 1984, y 11 de Enero de 1985, otorgadas ante el Notario Público de Rengo, don Carlos Fernández Richard.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
