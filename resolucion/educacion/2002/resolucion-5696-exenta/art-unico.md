@@ -1,0 +1,1 @@
+Artículo único: Otórgase la orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a la académica y educadora doña Marianne Peronard Thierry, por su significativo y trascendente aporte a la educación y contribución en el ámbito académico, en nuestro país y en el extranjero.
