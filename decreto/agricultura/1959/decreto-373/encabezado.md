@@ -1,4 +1,0 @@
-APRUEBA EL REGLAMENTO DE EXPLOTACIONES MADERERAS EN BOSQUES FISCALES
-Núm. 373.- Santiago, 13 de Mayo de 1959.- Vistos estos antecedentes: lo informado por la Dirección General de Producción Agraria y Pesquera en el oficio N.o 3,536, de 9 de Diciembre de 1958, y por su Asesoría Jurídica, en el oficio N.o 250, de 21 de Noviembre de 1958; el decreto con fuerza de ley 185, de 5 de Agosto de 1953; el decreto con fuerza de ley 14/909, de 14 de Diciembre de 1956; el decreto supremo N.o 398, de 18 de Mayo de 1957, de este Ministerio; el artículo 14 del decreto supremo N.o 4,363, de 30 de Junio de 1931, texto definitivo de la Ley de Bosques; la ley N.o 6,152 y su reglamento, y demás antecedentes acompañados,
-Decreto:
-Apruébase el siguiente Reglamento de Explotaciones Madereras en los Bosques Fiscales:
