@@ -1,0 +1,3 @@
+NOMBRA POR PERIODO DE TRES AÑOS A PERSONAS QUE INDICA EN LOS CARGOS DE CONSEJEROS TITULARES Y SUPLENTES DE LA JUNTA GENERAL DE ADUANAS
+Núm. 1.363.- Santiago, 6 de octubre de 1999.- Vistos: lo dispuesto en los artículos 27 y 29 de la Ordenanza de Aduanas, cuyo texto fue fijado mediante el artículo único del DFL de Hacienda Nº 2, de 1997, y Considerando, las proposiciones para Consejeros de la Junta General de Aduanas, presentadas en quina por la Confederación de la Producción y el Comercio de Chile, mediante comunicaciones de fechas 18 de junio y 2 de septiembre, ambas de 1999, dicto el siguiente,
+D e c r e t o :
