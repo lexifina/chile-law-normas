@@ -1,0 +1,1 @@
+Artículo XIV. Las exportaciones con destino al territorio de una de las Partes, de productos de la Otra, no estarán sujetas en el país de origen a derechos diferentes de los que se apliquen a los mismos productos cuando sean exportados a cualquier otro país.

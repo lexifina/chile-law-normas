@@ -1,0 +1,1 @@
+Artículo XXIII. Este Convenio será sometido a la aprobación legislativa tanto en Chile como en el Perú; y dentro de los treinta días después de aprobado, se verificará el canje de ratificaciones en Santiago o en Lima.

@@ -1,0 +1,1 @@
+Artículo XIX. El carácter compensatorio de las concesiones que Chile y el Perú se otorgan por el presente Convenio, con el propósito de intensificar el comercio entre ambos países vecinos, excluye dichas concesiones de los efectos de la cláusula general de la nación más favorecida que uno y otro país pudiera pactar con otros Estados.

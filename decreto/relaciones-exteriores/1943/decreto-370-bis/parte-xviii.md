@@ -1,0 +1,1 @@
+Artículo XVIII. Los productos y mercancías, tanto chilenos como peruanos, mencionados en los artículos precedentes, serán considerados como nacionales en el otro país para los efectos de las respectivas leyes internas.
