@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por el año 1920, una asignacion estraordinaria del treinta por ciento (30%) sobre su sueldo anual a los empleados diplomáticos enumerados en la partida 3.a del Presupuesto de Relaciones Exteriores.
