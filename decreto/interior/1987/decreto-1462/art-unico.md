@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "Población Paz del Cerro El Litre", Unidad Vecinal No. 63-a, Comuna de Valparaíso, aprobado por Decreto Supremo de Interior 901 de 21 de Junio de 1972, Diario Oficial 28.317 de 01 de Agosto de 1972, Expediente 7.201, V Región.
+Inscríbase en los registros correspondientes.
