@@ -1,0 +1,2 @@
+Artículo 4.3.15. Todo ducto de humo deberá salir verticalmente al exterior y sobrepasar el nivel de cubierta, en el punto de perforación, a lo menos 1,50 m; estos ductos se construirán en toda su altura con elementos cuya resistencia mínima a la acción del fuego corresponda a la clase F-60.
+No se permitirá la colocación de vigas o tirantes de madera a una distancia menor de 0,20 m de la superficie interior de los caños de chimenea o conductos de humo y a menos de 0,60 m de cualquier hogar.

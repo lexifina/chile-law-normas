@@ -1,0 +1,1 @@
+Artículo 4.8.3. Las calderas de calefacción, de provisión de agua caliente, carboneras, motores, u otros, se ubicarán en recintos que cumplan con las disposiciones establecidas en la presente Ordenanza, bien ventilados y separados de las salas destinadas al público.

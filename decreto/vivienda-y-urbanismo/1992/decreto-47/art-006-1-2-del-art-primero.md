@@ -1,0 +1,4 @@
+Artículo 6.1.2. Los muros divisorios entre departamentos, oficinas, locales comerciales, bodegas y estacionamientos, así como los que separan éstos de los espacios comunes, deberán tener la resistencia al fuego indicada en el artículo 4.3.3., con las siguientes excepciones:
+1. Las divisiones entre bodegas podrán consistir, a lo menos, en tabiquerías que aseguren la resistencia al fuego correspondiente a la clase F-15, según la norma NCh 935/1, o la que la reemplace.
+2. Las divisiones entre estacionamientos de automóviles no requerirán de elemento alguno, bastando que se señalice en el suelo la superficie correspondiente a cada propietario.
+3. En centros comerciales construidos hasta la altura de un piso, la división entre el local y el respectivo espacio común de circulación podrá consistir en cualquier elemento.

@@ -1,0 +1,1 @@
+Artículo 4.13.2. Los proyectos de terminales de locomoción colectiva y recintos de dominio público privado, destinados al transporte público de pasajeros, deberán tomar en cuenta el impacto que genere su localización, la tipología de los mismos, y las normas técnicas propias para su adecuación y funcionamiento.

@@ -1,0 +1,1 @@
+Artículo 4.7.25. Ningún teatro, sala de baile o de reunión podrá abrirse al uso público sin la inspección y aprobación previas de la construcción del edificio como de sus instalaciones eléctricas, de calefacción, de higiene y otras, por la Dirección de Obras Municipales.

@@ -1,0 +1,1 @@
+Artículo 4.13.1. Los edificios que se construyan o destinen, total o parcialmente, a terminales de locomoción colectiva, deberán satisfacer, en cuanto les sean aplicables, las condiciones relativas a edificios públicos y las normas generales y especiales de la presentes Ordenanza referidas a habitabilidad, higiene y seguridad.

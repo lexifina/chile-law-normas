@@ -1,0 +1,1 @@
+Artículo 4.9.3. Los establecimientos con más de 50 dormitorios deberán tener a lo menos un acceso y una escalera cuando corresponda, ambos de servicio, independientes del acceso y de la escalera principal correspondientes a los huéspedes.
