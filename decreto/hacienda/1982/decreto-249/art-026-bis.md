@@ -1,0 +1,1 @@
+ARTÍCULO 26 BIS.- Tratándose de fondos que contemplen en su reglamento interno la contabilización en una determinada moneda extranjera, el valor de los activos y pasivos señalados en los artículos 25 y 26 anteriores, así como el valor de la cuota, deberán expresarse en esa moneda, al momento de determinar el valor del patrimonio del fondo.
