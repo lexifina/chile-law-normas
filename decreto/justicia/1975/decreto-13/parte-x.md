@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Voluntarias de Postas Infantiles Damas de Rosado"; con domicilio en la ciudad de Santiago, departamento de Santiago.
+2. Apruébanse los estatutos por los cuáles se ha de regir la citada corporación, en los términos que da testimonio la escritura pública de fecha 1° de Julio de 1974, otorgada ante el notario de Santiago, don Juan Watkins 0'Neill.
