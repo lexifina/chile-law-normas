@@ -1,0 +1,1 @@
+Artículo 11º.- La Municipalidad dispondrá de un programa radial y un periódico, para la comunicación con la sociedad civil, para el intercambio de información pertinente sobre gestión y políticas de desarrollo comunal.
