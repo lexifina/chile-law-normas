@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a los capitanes señores Juan P. Bennett i Francisco Lagrézze, i al teniente don Julio Salinas, permiso para que puedan prestar sus servicios a las órdenes del Gobierno de la República del Salvador, conservando sus puestos en el Ejército de Chile.
