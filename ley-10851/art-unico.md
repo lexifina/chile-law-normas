@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, en la hoja de servicios del ex-sargento 1.o del Ejército don Juan Bautista Vilugrón Loyola los 12 años, 11 meses y 26 días de servicios efectivos prestados en dicha institución.
+El mayor gasto que demande el cumplimiento de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
