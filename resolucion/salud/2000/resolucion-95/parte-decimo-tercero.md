@@ -1,0 +1,1 @@
+Artículo décimo tercero: La calificación de las postulaciones será efectuada en cada Servicio de Salud por una comisión ad-hoc, compuesta por no menos de tres ni más de cinco funcionarios designados anualmente por resolución de su Director, cuya nómina de integrantes deberá ser publicitada suficientemente en sus diversas dependencias.

@@ -1,0 +1,1 @@
+Artículo décimo quinto: Si por razones atinentes a la optimización del programa, resultare conveniente prolongar la extensión del perfeccionamiento del becario, el Ministro de Salud - escuchando al Comité Asesor integrado extraordinariamente - podrá así resolverlo, hasta por un lapso equivalente al inicialmente dispuesto en la resolución que concediera la beca.
