@@ -1,0 +1,1 @@
+Tercero.- El tributo que grava los Tabacos Manufacturados en cualquier forma, se calculará, sobre el precio de venta que cobre el importador a sus clientes consumidores entendiéndose incluido en éste el impuesto que le afecta.

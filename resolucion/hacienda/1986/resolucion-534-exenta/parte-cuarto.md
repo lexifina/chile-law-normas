@@ -1,0 +1,1 @@
+Cuarto.- Teniendo el adquirente el carácter de importador, deberá dar estricto cumplimiento a las exigencias legales, reglamentarias y administrativas existentes al respecto, antes de que tales productos, sean retirados del recinto de esa Zona Franca Primaria.
