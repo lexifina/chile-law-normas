@@ -1,0 +1,1 @@
+Décimo segundo.- Las Entidades designadas deberán publicar esta resolución en el Diario Oficial, en un plazo no superior a 30 días, contados desde la fecha de la presente resolución, en caso contrario ésta quedará sin efecto, quedando la Entidad Auditora fuera del Programa, pudiendo el Servicio cobrar las Boletas de Garantía de fiel cumplimiento de la licitación.

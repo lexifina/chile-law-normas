@@ -1,0 +1,1 @@
+Octavo.- Las Entidades Auditoras podrán aplicar sobre el valor base el recargo tarifario señalado en las tablas del artículo 4º por desembarques efectuados en días domingos y festivos, sólo respecto del tonelaje efectivamente desembarcado entre las 00:00 y las 24:00 hrs. de dichos días.

@@ -1,0 +1,1 @@
+Séptimo.- Se entenderá por horario nocturno el comprendido entre las 22:00 y las 08:00 hrs. del día siguiente. Las Entidades Auditoras podrán aplicar sobre el valor base, el recargo tarifario señalado en las tablas del artículo 4º por este concepto, sólo respecto el tonelaje efectivamente desembarcado en dicho lapso de tiempo.
