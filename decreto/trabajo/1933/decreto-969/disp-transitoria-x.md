@@ -1,0 +1,1 @@
+Artículo transitorio. Las empresas o establecimientos comerciales en funcionamiento a la fecha de la publicación del presente Reglamento, deberán enviar a la Inspección del Trabajo respectiva, en el plazo de dos meses, los reglamentos internos a que se refiere el artículo 154 del Código del Trabajo.
