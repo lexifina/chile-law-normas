@@ -1,0 +1,2 @@
+1º Prorrógase nuevamente por un plazo de noventa días a contar del 8 de agosto de 2000 y hasta el 6 de noviembre de 2000, inclusive, la postergación de los permisos de subdivisión, loteo o urbanización predial y de construcción en los sectores individualizados en la letra a) de la presente resolución.
+2º La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna.
