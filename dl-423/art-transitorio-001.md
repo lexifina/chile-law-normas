@@ -1,1 +1,0 @@
-ARTICULOS TRANSITORIO {arts. 1-2} Artículo primero: Concédese a la Empresa Portuaria de Chile un plazo de 30 días, contados desde la publicación del presente decreto ley, para dar cumplimiento a lo dispuesto en el inciso primero del artículo 19° del D.L. N° 233, de 1973.
