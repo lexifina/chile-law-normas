@@ -1,0 +1,3 @@
+APRUEBA TERMINOS DE REFERENCIA PARA LA POSTULACION Y ADJUDICACION DE PROYECTOS SOBRE PLANES DE ORIENTACION VOCACIONAL Y LABORAL, PROGRAMA DE EDUCACION Y CAPACITACION PERMANENTE "CHILE CALIFICA"
+Núm. 8.658 exenta.- Santiago, 8 de julio de 2003.- Visto: Lo dispuesto en la ley Nº 18.962 Orgánica Constitucional de Enseñanza; artículo 4º ley Nº 18.956 que Reestructura el Ministerio de Educación; ley Nº 19.842; Acuerdo de Préstamo Nº 7106-CH de fecha 20 de junio de 2002 suscrito entre la República de Chile y el Banco Interamericano de Reconstrucción y Fomento (BIRF), y la resolución Nº 520 de 1996 y sus modificaciones, de Contraloría General de la República, dicto la presente,
+R e s o l u c i ó n:
