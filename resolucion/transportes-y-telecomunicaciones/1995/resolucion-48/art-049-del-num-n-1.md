@@ -1,0 +1,1 @@
+Art. 49° Mantener las construcciones y/o instalaciones en buen estado de conservación, pintura e higiene y preocuparse de la limpieza cotidiana del bien concesionado, debiendo además cumplir con las indicaciones u observaciones que al respecto le formule la Empresa.

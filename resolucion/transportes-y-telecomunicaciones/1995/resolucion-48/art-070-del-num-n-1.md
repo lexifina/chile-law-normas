@@ -1,0 +1,1 @@
+Art. 70° De igual forma, los interesados deberán comunicar por escrito a la Administración de Puerto su conformidad a las condiciones fijadas dentro de un plazo máximo establecido por la Administración de Puerto.

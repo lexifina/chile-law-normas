@@ -1,0 +1,2 @@
+Art. 74° Para los bienes inmuebles propiedad de Emporchi, entregados en concesión, será Emporchi quien tome el seguro a través de la Póliza de Incendio con los adicionales que estime conveniente, traspasando dicho costo al valor de la renta de concesión.
+De introducirse mejoras por cuenta del concesionario al bien entregado en concesión, Emporchi exigirá asegurarlas con las mismas coberturas y condiciones del bien principal, siendo este seguro de cargo directo del concesionario quien deberá tomarlo por todo el período de vigencia de la citada concesión.

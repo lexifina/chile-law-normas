@@ -1,0 +1,1 @@
+Art. 15° El atraso en el pago de los precios de concesión se sancionará con el recargo de intereses que establece la Ley, a contar del primer día hábil del mes en que el concesionario se constituya en mora.

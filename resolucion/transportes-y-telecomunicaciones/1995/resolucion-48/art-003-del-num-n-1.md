@@ -1,0 +1,1 @@
+Art. 3° Para el otorgamiento de concesiones se dará preferencia a aquellas que se soliciten para el desarrollo de actividades directamente relacionadas con la operación del puerto o funciones marítimo-portuarias, como asimismo a los organismos de la Administración del Estado que cumplan tareas de fiscalización de conformidad al art. 4° de la Ley N° 18.482.
