@@ -1,0 +1,1 @@
+Art. 40: La Municipalidad para asegurar un buen flujo de tránsito vehicular y estacionamiento podrá determinar la entrega en concesión de sectores de la ciudad para el estacionamiento de vehículos particulares.

@@ -1,0 +1,1 @@
+Art. 8: Será responsabilidad de los vecinos el cuidado permanente de los árboles y plantas de ornamentación plantados por la Municipalidad en las veredas que correspondan al frontis de sus propiedades.

@@ -1,0 +1,1 @@
+Art. 16: La Municipalidad dispondrá de un sistema calendarizado de recolección de desecho de podas, pastos, malezas y escombros, al que podrán acceder los particulares previo pago de los derechos de recolección correspondiente.

@@ -1,0 +1,1 @@
+Art. 37: La responsabilidad de los hechos indicados en el presente capítulo, se extiende a los ocupantes cualquiera sea el título que detenten. Siendo solidariamente responsables los propietarios de los inmuebles en que se hallan cometido las infracciones a la presente ordenanza.

@@ -1,0 +1,1 @@
+Art. 15: Prohíbese el transporte de basura en vehículos particulares sin la correspondiente autorización Municipal, la que estará sujeta a verificar características de los desechos y condiciones del medio de transporte para el traslado.

@@ -1,0 +1,1 @@
+Art. 17: Ningún particular podrá dedicarse al aprovechamiento de las basuras de cualquier tipo sin autorización previa de la Municipalidad de acuerdo con el Servicio de Salud, imponiéndose en la autorización las condiciones que deberán cumplirse para realizar dichas operaciones.
