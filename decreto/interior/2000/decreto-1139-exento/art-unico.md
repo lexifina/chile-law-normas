@@ -1,0 +1,1 @@
+Artículo único: Introdúcese la siguiente modificación al decreto exento de Interior Nº 21 de fecha 7 de enero de 2000, en el entendido que donde dice ''Intendencia de la IV Región'', debe decir ''Gobierno Regional Región de Coquimbo''.
