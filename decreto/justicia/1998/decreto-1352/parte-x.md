@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad Médica de Cautín'', con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de abril de 1996 y 6 de octubre de 1997, otorgadas ante el notario público de Temuco, don Claudio González Rosas.
