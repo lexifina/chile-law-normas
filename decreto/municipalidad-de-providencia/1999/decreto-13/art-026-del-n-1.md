@@ -1,0 +1,1 @@
+Artículo 26: Los consejeros serán elegidos en votación directa y secreta. Cada uno de los electores tendrá derecho a votar por el número de personas igual al número de miembros a elegir en el respectivo estamento.

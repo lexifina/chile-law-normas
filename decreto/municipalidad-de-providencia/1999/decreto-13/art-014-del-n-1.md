@@ -1,0 +1,1 @@
+Artículo 14: Para los efectos de realizar la elección de los consejeros en los estamentos respectivos, se abrirá un registro público que estará a cargo del Secretario Municipal. En dicho registro se inscribirán separadamente en el estamento correspondiente, las organizaciones y actividades interesadas en participar en el Consejo.
