@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, publíquese en el Diario Oficial, comuníquese y archívese.- Por orden del Presidente de la República, Germán Venegas Rodríguez, Secretario Regional Ministerial de Bienes Nacionales de la Región Metropolitana.
