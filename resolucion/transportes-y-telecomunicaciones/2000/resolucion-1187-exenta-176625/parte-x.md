@@ -1,0 +1,3 @@
+Se excluyen del concurso público correspondiente al 3º cuatrimestre del presente año, de conformidad a lo dispuesto en el inciso segundo del artículo 13º de la ley Nº 18.168, las frecuencias correspondientes a las concesiones de radiodifusión sonora para las localidades o comunas que a continuación se indican:
+9ª Temuco.
+13ª Cerrillos, Cerro Navia, Conchalí, El Bosque, Estación Central, Huechuraba, La Cisterna, La Florida, La Granja, La Pintana, La Reina, Lo Prado, Maipú, Melipilla, Ñuñoa, Pedro Aguirre Cerda, Peñalolén, Providencia, Puente Alto, Quilicura, Quinta Normal, Recoleta, San Joaquín, San Miguel, San Ramón, Santiago.
