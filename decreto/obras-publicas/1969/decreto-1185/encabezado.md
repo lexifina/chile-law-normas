@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO SOBRE ASISTENCIA JURIDICA PARA EMPLEADOS DE LA SECRETARIA Y ADMINISTRACION GENERAL Y SERVICIOS DEPENDIENTES QUE INDICA
+Santiago, 26 de Noviembre de 1969.- S.E. decretó hoy lo que sigue:
+Núm. 1.185.- Vistos lo dispuesto en el Art. 70 de la ley 15.840,
+Decreto:
