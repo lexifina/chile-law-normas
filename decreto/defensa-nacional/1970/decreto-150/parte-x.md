@@ -1,0 +1,2 @@
+Agregar como letra d) del artículo 286 del Reglamento Complementario del DFL. 1, de 1968, lo siguiente:
+Los Empleados Civiles del Escalafón de Reclutamiento, para ascender del grado 1º a VI. Categoría, deberán haber permanecido 2 años, desde la fecha de su nombramiento como Oficial de Reclutamiento, prestando servicios en las zonas del territorio nacional al N. del paralelo 29º Sur y/o al sur del paralelo 36º Sur.
