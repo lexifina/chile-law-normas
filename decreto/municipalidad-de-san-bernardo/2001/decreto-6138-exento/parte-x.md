@@ -2,32 +2,21 @@
 a) Artículo 7º:
 - Reemplácese el párrafo 2º del Nº 6 del citado
 artículo, por uno del siguiente tenor:
-"Nº 6 Para árboles vivos, por cada tramitación
-autorizada 0,05 UTM"
-- Reemplácese la letra A1 del Nº 8 del citado
-artículo, por una del siguiente tenor:
-"A1 Por cada tramitación que sea autorizada
-(máximo 5 árboles) 0,025 U.T.M."
-- Reemplácese el Nº 12 del citado artículo, por
-uno del siguiente tenor:
-"Nº12 Visita a terreno para certificación del
-paisajismo de nuevos loteos, por cada vivienda
-que sea parte del loteo o de la etapa del mismo
-que se esté certificando 0,01 U.T.M."
+"Nº 6 Para árboles vivos, por cada tramitación autorizada 0,05 UTM"
+- Reemplácese la letra A1 del Nº 8 del citado artículo, por una del siguiente tenor:
+"A1 Por cada tramitación que sea autorizada (máximo 5 árboles) 0,025 U.T.M."
+- Reemplácese el Nº 12 del citado artículo, por uno del siguiente tenor:
+"Nº12 Visita a terreno para certificación del paisajismo de nuevos loteos, por cada vivienda que sea parte del loteo o de la etapa del mismo que se esté certificando 0,01 U.T.M."
 - Agréguese un Nº16, nuevo, del siguiente tenor:
-"Nº16 Certificación de superficie mínima de
-arborización a que alude el Cuadro de Normas
-del artículo 6.1.3.1 del Plan Regulador
-Metropolitano de Santiago 0,2 U.T.M."
+"Nº16 Certificación de superficie mínima de arborización a que alude el Cuadro de Normas del artículo 6.1.3.1 del Plan Regulador Metropolitano de Santiago 0,2 U.T.M."
 b) Artículo 8º:
-- Agréguese un Nº16, nuevo, del siguiente tenor:
+- Agréguese un Nº5, nuevo, del siguiente tenor:
 "Nº16 Limpieza de fosas a sectores escasos
 recursos pudiendo establecerse exenciones
 con informe social 0,20 U.T.M."
 c) Artículo 12º:
 - Agréguese un Nº40, nuevo, del siguiente tenor:
-"Nº40 Fotografía para obtención y renovación
-de Licencia de Conducir, cualquier clase
+"Nº40 Fotografía para obtención y renovación de Licencia de Conducir, cualquier clase
 0,11 U.T.M."
 d) Artículo 15º:
 - Reemplácese el texto del citado artículo por el siguiente:
@@ -65,29 +54,23 @@ e) Artículo 16º:
 8.6 Juegos electrónicos y/o
 parque de entretenciones 0,50 U.T.M.
 8.7 Baños químicos por unidad 0,03 U.T.M."
-- Agréguese en el Punto Nº9, un numerando 9.3,
-nuevo, del siguiente tenor:
-"9.3 Particulares y destinados a ir en ayuda
-de personas afectadas por enfermedades
+- Agréguese en el Punto Nº9, un numerando 9.3, nuevo, del siguiente tenor:
+"9.3 Particulares y destinados a ir en ayuda de personas afectadas por enfermedades
 catastróficas 0,50 U.T.M."
-- Intercálese en el Punto Nº5 de dicho artículo,
-entre las palabras "chacareros" y "por", la
-expresión "que nos sean cónyuges, padres o
-hijos del titular del puesto"
-- Modifícase, en el Punto Nº8 de dicho artículo,
-el numerando 8.1 en el siguiente sentido:
+- Intercálese en el Punto Nº5 de dicho artículo, entre las palabras "chacareros" y "por", la expresión "que nos sean cónyuges, padres o hijos del titular del puesto"
+- Modifícase, en el Punto Nº8 de dicho artículo, el numerando 8.1 en el siguiente sentido:
 "8.1 Venta de artículos de fantasía, artesanía
 y similares de 0,05 a 0,10 U.T.M."
-- Modifícase, en el Punto Nº8 de dicho artículo,
-el numerando 8.4, en el siguiente sentido:
-"8.4 Venta de pescados y mariscos de 0,15 a
-0,20 U.T.M."
+- Modifícase, en el Punto Nº8 de dicho artículo, el numerando 8.4, en el siguiente sentido:
+"8.4 Venta de pescados y mariscos de 0,15 a 0,20 U.T.M."
 f) Artículo 17º:
 - Intercálese, en el Punto Nº12 de dicho artículo, entre las palabras "basureros, etc." y "sin perjuicio" la expresión "vallas, señaléticas,".
 - Reemplácese el Punto Nº18 del citado artículo, por uno del siguiente tenor:
-"Nº18 Instalación de faenas, obras anexas y máquinas para extracción mecanizada y procesamiento de áridos por m2 a ocupar, semestralmente, en el lecho del río. Se aplicará al emplazamiento de talleres, oficinas, servicios higiénicos, casino, caseta vigilancia, etc. y base de planta procesadora (equipo) 0,05 U.T.M."
+"Nº18 Instalación de faenas, obras anexas y máquinas para extracción mecanizada y procesamiento de áridos por m2 a ocupar, semestralmente, en el lecho del río. Se aplicará al emplazamiento de talleres, oficinas, servicios higiénicos, casino, caseta vigilancia, etc. y base de planta procesadora (equipo)
+0,05 U.T.M."
 g) Artículo 19º:
-- Agréguese un Nº19, nuevo, del siguiente tenor: "Nº 19 Pizarras móviles o carteles tipo A, anual por m2 o fracción
+- Agréguese un Nº19, nuevo, del siguiente tenor:
+"Nº 19 Pizarras móviles o carteles tipo A, anual por m2 o fracción
 Sector centro 2 U.T.M.
 Sector periferia 1 U.T.M.
 Sector industrial 2 U.T.M."
@@ -96,8 +79,7 @@ Sector industrial 2 U.T.M."
 Sector centro 1,0 U.T.M.
 Sector periferia 0,5 U.T.M.
 Sector industrial 1,0 U.T.M.
-- Agréguese un número 21, nuevo, del siguiente tenor:
-"Nº21 Letreros publicitarios en vehículos de locomoción colectiva, anual por letrero
+- Agréguese un número 21, nuevo, del siguiente tenor: "Nº21 Letreros publicitarios en vehículos de locomoción colectiva, anual por letrero
 Recorrido local 0,5 U.T.M.
 Recorrido intercomunal 0,25 U.T.M."
 - Agréguese un número 22, nuevo, del siguiente tenor:
@@ -123,7 +105,6 @@ mts.) 00,5 a 5 U.T.M."
 5 U.T.M."
 j) Artículo Nº 27º:
 - Agréguese un Nº14, nuevo, del siguiente tenor:
-"Nº14 Inspección técnica referida a los reclamos
-y denuncios solicitados por particulares
+"Nº14 Inspección técnica referida a los reclamos y denuncios solicitados por particulares
 0,04 U.T.M."
 2º Publíquese el presente decreto alcaldicio exento en el Diario Oficial.
