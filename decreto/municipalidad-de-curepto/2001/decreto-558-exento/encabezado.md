@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA SOBRE DERECHOS POR PERMISOS, CONCESIONES Y SERVICIOS
+Núm. 558 exento.- Curepto, 22 de agosto de 2001.- Vistos: Estos antecedentes; La Sentencia del Tribunal Electoral VII Región del Maule, de fecha 04.12.96; El decreto alcaldicio Nº 98, del 06.12.96, que establece la asunción al cargo; lo dispuesto en los Arts. Nºs.
+42º y 43º del D.L. Nº 3.063, Ley de Rentas Municipales; El D.E. Nº 615 del 23.11.98, que aprueba Ordenanza Municipal; El acuerdo Nº 01/07 del Concejo Municipal, adoptado en sesión extraordinaria Nº 07/01 del 24.07.01, y en ejercicio de las facultades que me confiere la ley 18.695, de 1988, Orgánica Constitucional de Municipalidades; Y teniendo presente la necesidad de efectuar algunas modificaciones urgentes a la ordenanza municipal, a fin de adaptarla a los requerimientos que la realidad actual exige:
+D e c r e t o:
