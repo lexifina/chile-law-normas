@@ -1,0 +1,2 @@
+1.- Prorrógase para el día 14 de abril de 1997, el inicio de las operaciones de las Plantas de Revisión Técnica concesionadas a la sociedad Revisiones Santiago S.A., en virtud de la Resolución Nº 1/96, de esta Secretaría Regional Ministerial.
+2.- Prorrógase para el día 20 de marzo de 1997, el inicio de las operaciones de las Plantas de Revisión Técnica concesionadas a las sociedades Autotest S.A. y A. Denham y Cía. Ltda., en virtud de las Resoluciones Nºs 2/96 y 3/96, ambas de esta Secretaría Regional Ministerial, respectivamente.
