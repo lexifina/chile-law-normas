@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Fernando Antonio Guerrero Suárez, RUT. 6.156.471-3, grado 9° EU. Nivel I del Escalafón de Jefaturas "A", para que se desempeñe como Abogado Provincial en las provincias que comprende la Jurisdicción de la XII Región.
