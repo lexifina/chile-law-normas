@@ -1,0 +1,2 @@
+Artículo I
+Las Partes Contratantes se comprometen a proteger y desarrollar la colaboración cultural entre ambos países, procurando allanar cuantas dificultades pudieran entorpecer este cometido. En aplicación del presente Convenio, las Partes Contratantes otorgarán, bajo reserva de reciprocidad, todas las facilidades compatibles con sus respectivas legislaciones. Las Comisiones Mixtas Permanentes, a que se refiere el Artículo VIII, estudiarán las condiciones y circunstancias que permitan poner en práctica el principio enunciado en el presente artículo.
