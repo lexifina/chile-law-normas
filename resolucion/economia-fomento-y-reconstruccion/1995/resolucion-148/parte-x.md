@@ -1,0 +1,4 @@
+Por Resolución N° 148, de 16 de Febrero de 1995, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a don MARIO KOTESKY LEAL, R.U.T. N° 3.573.832-0, para iniciar actividades pesqueras en orden a operar la nave "Pablo".
+Previo al inicio de las operaciones el interesado deberá inscribir la nave en el Registro Nacional Pesquero Industrial y acreditar la obtención de su matrícula con el certificado de la autoridad marítima correspondiente.
+Fíjase con zona de operación de la nave individualizada en el numeral precedente, el litoral de las Regiones III y IV, donde podrá extraer los siguientes recursos hidrobiológicos: Anchoveta, Bonito, Caballa, Cojinoba del norte, Jurel, Palometa, Sardina común y Sardina española.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
