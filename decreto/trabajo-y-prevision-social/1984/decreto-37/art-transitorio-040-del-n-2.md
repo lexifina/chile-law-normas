@@ -1,0 +1,1 @@
+Artículo 4°.- El requisito de dos años de afiliación establecidos en el artículo 29 para la constitución de codeudores solidarios, no será aplicable durante dos años contados desde la fecha de aprobación del presente Reglamento para los afiliados del Servicio Médico Legal y del Servicio Nacional de Menores.

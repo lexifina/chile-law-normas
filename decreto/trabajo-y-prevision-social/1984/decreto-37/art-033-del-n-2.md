@@ -1,0 +1,1 @@
+Artículo 33°.- El Bienestar podrá patrocinar, asesorar y financiar, en beneficio de los afiliados y de sus cargas familiares: cursos de perfeccionamiento, actividades culturales tales con grupos folklóricos, formación de coros, organización de bibliotecas y actividades deportivas en general.

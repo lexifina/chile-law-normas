@@ -1,0 +1,1 @@
+Artículo 2°.- La afiliación al Bienestar del Servicio de Registro Civil e Identificación, del Servicio Médico Legal y del Servicio Nacional de Menores, será voluntaria y se hará efectiva una vez que la solicitud de ingreso sea aprobada por la Junta de Bienestar.

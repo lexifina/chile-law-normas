@@ -1,0 +1,1 @@
+Artículo 40°.- El derecho a impetrar los beneficios que concede el Bienestar caducará en el plazo de 3 meses contados desde la fecha en que ocurrió el hecho por el cual se solicita el respectivo beneficio.
