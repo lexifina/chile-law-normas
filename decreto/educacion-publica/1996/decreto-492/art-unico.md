@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por el período legal de tres años, a don Gaspar Galaz Capecchiacci, en representación de la Sociedad Nacional de Bellas Artes y de la Asociación de Pintores y Escultores de Chile, como miembro del Consejo de Monumentos Nacionales.
