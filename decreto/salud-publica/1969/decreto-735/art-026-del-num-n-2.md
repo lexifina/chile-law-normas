@@ -1,0 +1,1 @@
+Artículo 26º.- Será de responsabilidad de los administradores de servicios de agua potable velar por las condiciones de salud e higiene de los operadores. En caso de que exista duda respecto al estado de determinado operador, deberá recurrirse a la autoridad sanitaria correspondiente, a fin de que tome las medidas pertinentes.

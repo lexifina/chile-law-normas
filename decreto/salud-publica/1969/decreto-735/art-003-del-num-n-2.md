@@ -1,0 +1,1 @@
+Artículo 3º.- La obra de un servicio de agua potable que no se encuentre prestando funciones, total o parcialmente, durante algún tiempo, deberá ser convenientemente desinfectada antes de ser puesta nuevamente en explotación, de acuerdo con el método de desinfección que determine la autoridad sanitaria.

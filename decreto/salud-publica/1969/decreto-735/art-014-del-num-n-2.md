@@ -1,0 +1,1 @@
+Artículo 14º.- El agua que ha sido sometida a todas las etapas de tratamiento, excepto la cloración final o la yodación en su caso, no deberá subir su contenido de bacilos coliformes como término medio mensual de 50 coli por 100 centímetros cúbicos.

@@ -1,0 +1,1 @@
+Artículo 5º.- El Presidente de la República, mediante decreto supremo, podrá autorizar al Servicio Nacional de Salud para que intervenga directamente la explotación de un servicio de agua potable, cuando se compruebe que su funcionamiento constituye un peligro para la salud de la población que sirve.
