@@ -1,0 +1,2 @@
+Artículo 2°.- La colocación de avisos en las fajas adyacentes a los caminos públicos, sólo podrá tener por objeto dar información a los usuarios de los servicios que se ofrecen en la carretera respectiva, sin publicidad anexa, y deberán ser autorizados por el Director de Vialidad en conformidad al presente Reglamento.
+Por fajas adyacentes se entenderán las fajas exteriores del terreno que se extiendan paralelamente a ambos lados del camino, colindando con él en toda su longitud en un ancho de 300 metros cada una, medidas desde el cerco.

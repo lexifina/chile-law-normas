@@ -1,0 +1,1 @@
+Artículo 11°.- Si fuera necesario por construcción, ensanche o rectificación de un camino, expropiar o adquirir por otro medio alguna faja adyacente a un camino en que hubiere avisos, los avisadores o propietarios de los terrenos estarán obligados a retirar sin derecho a indemnización de ninguna especie, quedando de hecho caducada la autorización que se hubiere otorgado.

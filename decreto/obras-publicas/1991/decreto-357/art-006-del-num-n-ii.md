@@ -1,0 +1,5 @@
+Artículo 6°.- La construcción para la colocación de avisos a que se refiere este decreto, sólo podrá ser de tipo provisorio y de la dimensión qie indique la Dirección de Vialidad.
+Los avisos deben colocarse fuera de la faja del camino, a lo menos a 5 metros de distancia del cierro. No podrán complementar o interferir la señalización que instale la Dirección de Vialidad, deberán mantenerse en óptimo estado de conservación, llevar el número y la fecha del oficio que autorizó su instalación e identificar la empresa publicitaria.
+La distancia mínima entre cada aviso será de 1.000 metros, contados a lo largo del camino, independientemente del otro costado, con excepción de aquellos a que se refiere el artículo 7°. Para este efecto, el punto de ubicación del letrero se proyectará al eje del camino, cualquiera que sea su ubicación, y en ese eje se medirá la distancia correspondiente.
+La distancia mínima de los letreros a los cruces, empalmes de caminos y otros puntos peligrosos a que se refiere el artículo 8°, será de 500 metros.
+Será aplicable también este Reglamento a cualquier punto o lugar en que se instalen avisos de propaganda que sean visibles desde el camino.
