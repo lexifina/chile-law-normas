@@ -1,0 +1,1 @@
+1º Apruébase el Plan Regulador Comunal de Vitacura constituido por la memoria explicativa, los estudios de factibilidad, la ordenanza local y los planos que expresan gráficamente las disposiciones sobre edificación, usos de suelo y vialidad, instrumentos que forman parte integrante de la presente resolución.

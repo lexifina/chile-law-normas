@@ -1,0 +1,1 @@
+Artículo 34.- Toda expresión espacial y publicitaria de las actividades permitidas, quedará condicionada al cumplimiento de la ordenanza que sobre la materia dicte la Municipalidad de Vitacura, en uso de las facultades otorgadas por la Ordenanza General de Urbanismo y Construcciones.
