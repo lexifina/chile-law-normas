@@ -5,7 +5,7 @@ Artículo 5.1.17. Si después de concedido un permiso y antes de la recepción d
 4. Lista de modificaciones, referidas a cada plano, firmada por el arquitecto.
 5. Planos con las modificaciones, indicando en ellos o en esquema adjunto los cambios con respecto al proyecto original, firmados por el arquitecto y el propietario.
 6. Cuadro de superficies individualizando las áreas que se modifican, las que se amplían o disminuyen en su caso.
-7. Especificaciones técnicas de las modificaciones, firmadas por el arquitecto y el propietario.
+7. Especificaciones técnicas de las modificaciones, si correspondiere, firmadas por el arquitecto y el propietario.
 8. Presupuesto de obras complementarias, si las hubiere.
-9. Fotocopia de los permisos anteriores.
+9. Fotocopia del permiso anterior.
 Una vez aprobados y para todos los efectos legales, los nuevos antecedentes reemplazarán a los documentos originales.

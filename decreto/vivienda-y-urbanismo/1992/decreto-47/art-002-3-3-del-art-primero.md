@@ -7,7 +7,7 @@ La longitud de los pasajes se medirá en su eje, a partir de la línea oficial d
 La distancia desde el acceso a cualquier predio hasta la vía de circulación vehicular más próxima, no podrá ser superior a 100 m.
 Los pasajes peatonales exclusivos no deben constituirse como único acceso a las viviendas, salvo casos excepcionales.
 También como excepción, en los casos de construcciones interiores, los pasajes deben tener un ancho de hasta 3 m, o de hasta 2,5 m cuando sirven sólo a una vivienda interior.
-En estos casos, deberán contemplarse las servidumbres o servicios necesarios, según definición del arquitecto autor del proyecto o de las autoridades correspondientes, en su caso.
+También como excepción, los pasajes podrán tener un ancho de hasta 3 m en los casos que sirvan hasta 3 viviendas interiores, y de hasta 2,5 m, cuando sirven sólo a una vivienda interior.
 2. Pasajes en pendiente elevada: Son vías de uso público exclusivamente para la circulación peatonal ejecutadas en terrenos de pendiente promedio superior a 20%. Deben tener un ancho entre líneas oficiales no inferior a 4 m, con una faja pavimentada de un ancho no menor a 1,2 m dispuesta como escala, rampa o combinación de ambas.
 Deben tener pendientes no superiores a 60% para el caso de escaleras y de hasta 15% para las rampas.
 Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudinales para su encauzamiento.

@@ -7,8 +7,9 @@ Vía troncal 14 m 2 m
 Vehicular Vía colectora 14 m 2 m
 Vía de servicio 7 m 2 m
 Vía local 7 m 1,2 m
-Pasajes 3 m
-Peatonal Pasajes en pendiente 1,2 m
+Pasajes de 50 m o más 3,5 m
+Peatonal Pasajes de menos de 50 m 3,0 m
+Pasajes en pendiente 1,2 m
 elevada
 El pavimento de las calzadas de las vías vehiculares y de los pasajes será de carácter definitivo y se ejecutará como mínimo de hormigón de cemento vibrado de 0,12 m de espesor o de concreto asfáltico en caliente de características tales que aseguren una vida útil equivalente a la solución en hormigón antes señalada.
 El perfil longitudinal de las soleras será por lo general paralelo al de la línea de edificación. La pendiente transversal de la vereda no será menor de 2%.

@@ -16,9 +16,9 @@ b) Cuando se trate de obras de
 repavimentación posteriores al plazo de
 duración del pavimento, en lo que
 corresponda a la carpeta de rodado
-inscrita en el área señalada en el número
-1. anterior.
+inscrita en el área señalada en
+la letra a) anterior.
 c) Cuando se trate de ensanches de calles, en
 las áreas que faltaren hasta completar los
-anchos indicados en el número 1. anterior.
+anchos indicados en la letra a) anterior.
 En todos los casos señalados en las letras anteriores, la elaboración del proyecto, su aprobación y la ejecución de las obras corresponderán al municipio u organismo público competente.

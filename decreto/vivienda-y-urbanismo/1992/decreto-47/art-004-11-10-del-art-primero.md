@@ -1,1 +1,0 @@
-Artículo 4.11.10. Las estaciones de servicio automotor que consultan atención de restaurantes, deberán considerar espacios e instalaciones para personas con discapacidad en los estacionamientos, circulaciones y servicios higiénicos.
