@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Mar de Chile'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de abril y 17 de agosto de 2000, otorgadas en las Notarías Públicas de Valparaíso, de don Luis Enrique Fischer Yávar y de Santiago, de don Iván Torrealba Acevedo.
