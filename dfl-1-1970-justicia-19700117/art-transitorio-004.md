@@ -1,0 +1,1 @@
+Artículo 4°.- Durante el lapso de dos años, a contar de la vigencia de estos estatutos, no regirán las exigencias contempladas en la letra a) del artículo 8° relativo a la antigüedad como miembro del Colegio para ser designado Consejero General o Consejero Regional, en su caso.
