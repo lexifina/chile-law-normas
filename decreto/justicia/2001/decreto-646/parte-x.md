@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Educación El Quijote", que podrá usar el nombre de "O.N.G. El Quijote", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 347, con fecha 30 de noviembre de 2000, ante el Notario Público de Santiago, don Jaime Romero Ordenes.
