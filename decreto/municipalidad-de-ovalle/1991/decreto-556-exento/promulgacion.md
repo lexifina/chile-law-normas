@@ -1,0 +1,1 @@
+Anótese, comuníquese, señalícese por la Dirección de Tránsito, publíquese en extracto en el Diario Oficial de la República de Chile y Diario de circulación local y archívese.- Eugenio Darrigrande Pizarro, Alcalde.- Ester Gutiérrez Zepeda, Secretaria Municipal.
