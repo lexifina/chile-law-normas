@@ -1,0 +1,3 @@
+1°.- Suspéndese transitoriamente, mientras se tramita la resolución a que alude el número 5 del artículo 15 del DS No. 167, (V. y U.), de 1986, la inscripción para postular al Sistema de Subsidio Habitacional para la atención del Sector Rural, cuyo llamado se efectuó por resolución exenta No.
+3.869, de este Ministerio, de 1990.
+2°.- Lo dispuesto en el número anterior no afectará a las solicitudes de postulación válidamente presentadas durante el período de postulación fijado en la letra d) del número 2° de la resolución a que alude el punto anterior, las cuales mantendrán su plena vigencia una vez que, mediante resolución, se disponga la reapertura del período de postulación que por este acto se suspende.
