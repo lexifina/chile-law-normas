@@ -1,0 +1,1 @@
+Art. 40. Toda empresa industrial, minera, salitrera, boratera, fábricas, etc., en cuyos establecimientos se ocupen mas de doscientos obreros y que tenga una poblacion escolar de veinte alumnos, a lo ménos, estará obligada a fundar y sostener una escuela elemental.
