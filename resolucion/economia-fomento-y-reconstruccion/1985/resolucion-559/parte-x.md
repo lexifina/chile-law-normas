@@ -1,0 +1,1 @@
+Por Resolución No. 559 5 Set.1985 de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Comercial de Exportaciones Dichato Ltda., domiciliada en Concepción, para instalar y operar un establecimiento de cultivo de alga Gracilaria spp, en un sector de 30.000 m2. ubicado en la Bahía Coliumo, VIII Región,
