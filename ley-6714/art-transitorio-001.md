@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-3} Artículo 1° Para los efectos de lo dispuesto en el artículo 5°, letra a) de la ley N° 6,425, de 20 de Octubre de 1939, que modifica el artículo 267 del Código de Procedimiento Penal, se declara que sólo serán de cargo del Fisco los honorarios correspondientes a los peritajes ordenados con posterioridad al 1° de Enero de 1940.
