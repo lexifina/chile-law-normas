@@ -1,5 +1,0 @@
-CREA COMISION TRIPATITA CONSULTIVA PARA LA ACTIVIDAD MARITIMA DEL SECTOR PRIVADO DEL PAIS
-Santiago, 5 de Agosto de 1975.- Hoy se decretó lo que sigue:
-Núm 397.- Vistos: lo dispuesto en el artículo 74 del decreto ley Nº 670, de 1º de Octubre de 1974; la facultad que me confiere el Nº1 del artículo 10º del decreto ley Nº 527, de 17 de Junio de 1974, y lo dispuesto en los decretos supremos Nos. 826 y 39, de 26 de Noviembre de 1974 y 21 de Enero de 1975, respectivamente, del Ministerio del Trabajo y Previsión Social;
-Teniendo presente la utilidad y conveniencia de crear una Comisión Tripartita Consultiva que se encargue de estudiar las condiciones económicas, características y situación de la relación laboral de las empresas, áreas o ramas de la Actividad Marítima del Sector Privado del País, y proponer a los Ministerios del Trabajo y Previsión Social y de Economía, Fomento y Reconstrucción las condiciones de trabajo mínimas o máximas para los trabajadores de esta área de la economía, respecto de remuneraciones, tratos, incentivos y beneficios.
-Decreto:
