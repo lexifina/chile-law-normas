@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Lealtad Social", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de septiembre de 2000, 14 de marzo de 2001, 16 de abril y 29 de julio de 2002, otorgadas en las Notarías Públicas de Santiago de don René Martínez Miranda la primera, la segunda y la tercera, y de don Fernando Opazo Larraín, la cuarta.
