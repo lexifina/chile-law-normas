@@ -1,0 +1,3 @@
+OTORGA AUTORIZACION QUE INDICA Y FACULTA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFORMAR EL SERVICIO DE CORREOS Y TELEGRAFOS EN LA FORMA QUE SEñALA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
