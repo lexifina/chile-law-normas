@@ -1,0 +1,1 @@
+Artículo 4º: Sólo se permitirá la exhibición de publicidad en aquellos elementos publicitarios definidos en el artículo 6º. Cualquier otro elemento publicitario no contemplado en dicho artículo se entenderá prohibido.
