@@ -1,0 +1,1 @@
+Artículo 33º.- El personal acogido al artículo 9º transitorio del D.F.L. Nº 209 y en actual servicio en las Fuerzas Armadas conservarán el derecho, aún cuando no haya cumplido el pago adicional dispuesto en ese artículo.
