@@ -1,0 +1,1 @@
+Desígnase a don Hugo Ruben Standen Schell, Rut. 3.071.948-4, Tesorero Director Regional grado 7° EU., Planta de Directivos, para que se desempeñe como Tesorero Director Regional de la Tesorería Regional de Tarapacá.
