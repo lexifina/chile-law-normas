@@ -1,4 +1,0 @@
-MODIFICA REGLAMENTO DE LA LEY DE PESCA APROBADO POR DECRETO SUPREMO 1.584, DE 1934, DEL EX MINISTERIO DE FOMENTO Y DECRETO SUPREMO 524, DE 1964, DE AGRICULTURA, EN LA FORMA QUE INDICA
-Núm. 223.- Santiago, 8 de Mayo de 1979.- Visto: Lo solicitado por la Dirección Nacional de Pesca en su oficio Nº 252, de 20 de Abril de 1979; lo dispuesto en el D.F.L. Nº 34, de 1931, Ley de Pesca; decreto supremo Nº 1.584, expedido a través del ex Ministerio de Fomento, que aprobó el reglamento de la referida ley, publicado en el Diario Oficial, de 12 de Septiembre de 1934, y sus modificaciones posteriores; decreto supremo Nº 524, de 1964, y lo preceptuado por los decretos leyes 1, de 1973; 527 y 806, de 1974; 1.626, de 1976, y 2.442, de 1978,y
-Considerando: Lo informado por el Jefe del Departamento de Recursos Naturales de la citada Dirección Nacional de Pesca.
-Decreto:
