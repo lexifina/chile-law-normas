@@ -1,0 +1,4 @@
+1° Apruébase el Plan Regulador Urbano de Pichidangui de la comuna de Los Vilos, en conformidad a lo indicado en la Memoria explicativa, el Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano P.R.P.1 denominado "Plan Regulador Urbano de Pichidangui" confeccionado a escala 1:5.000 por la I. Municipalidad de Los Vilos, documentos que por la presente Resolución se aprueban.
+2° Establécese que de acuerdo a lo dispuesto en el punto 10) del Artículo único de la Ley No. 18.738 (V. y U.), de 1988, el Límite Urbano fijado por DS No. 55 (V. y U.) del 29.01.74, publicado en el Diario Oficial del 20.03.74, es modificado por este nuevo instrumento de planificación.
+3° Publíquense el texto íntegro de esta Resolución y la Ordenanza Local ya referida en el Diario Oficial y en extracto en un diario de mayor circulación en la comuna.
+4° Archívese en el Conservador de Bienes Raíces de Illapel, el Plano P.R.P.1 anteriormente identificado.
