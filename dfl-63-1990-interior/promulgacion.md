@@ -1,0 +1,2 @@
+Tómese razón, anótese, comuníquese, publíquese y regístrese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Martita Worner Tapia, Ministro de Justicia subrogante.- René Cortazar Sanz, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud.- Belisario Velasco Baraona, Subsecretario del Interior.
