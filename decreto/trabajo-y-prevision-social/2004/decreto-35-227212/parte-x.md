@@ -1,0 +1,6 @@
+Introdúcense en el decreto reglamentario Nº 84 del Ministerio del Trabajo y Previsión Social de 2000, modificado por el decreto Nº 71 de 4 de abril de 2002, las siguientes modificaciones:
+1.- Introdúcese al artículo 9º la modificación siguiente:
+a) Sustitúyase la letra "b" por la siguiente:
+"Mantener la calidad de funcionario público y encontrarse en lista Nº 1, de Distinción, de conformidad al inciso 1º del artículo 28 de la ley Nº 18.834."
+2.- Modifícase el número 3 del artículo 13 por el siguiente: "Recepcionar los antecedentes y convocar a un Comité de Adjudicación compuesto por el Subsecretario del Trabajo, el Subdirector de Racionalización y Función Pública de la Dirección de Presupuestos, el Subsecretario de la Secretaría General de la Presidencia, el Jefe de la División de Educación Superior del Ministerio de Educación y el Director Nacional del Servicio Civil, el que podrá contar con el apoyo de profesionales expertos de cada una de las instituciones a que pertenecen los miembros de este comité.".
+3.- Reemplázase el número 4 del artículo 17º por el siguiente: "Cuando deje de tener la calidad de funcionario público, o deje de encontrarse en lista Nº 1, de Distinción, de conformidad al inciso 1º del artículo 28 de la ley Nº 18.834."
