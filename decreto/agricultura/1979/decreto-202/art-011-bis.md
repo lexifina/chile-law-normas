@@ -1,0 +1,1 @@
+Artículo 11° bis Todo envase que contenga productos a granel afectos a la ley que pasen por el territorio nacional provenientes de y con destino a otro país, será sellado por funcionarios del Servicio en el lugar de ingreso, los que a su vez procederán a retirar los sellos en el lugar de salida.
