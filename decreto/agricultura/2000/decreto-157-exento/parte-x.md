@@ -1,0 +1,2 @@
+1.- Declárase enfermedad infecto - contagiosa de denuncia obligatoria y por consiguiente objeto de medidas sanitarias, el Maedi-Visna, producida por el virus del mismo nombre que afecta a los ovinos y caprinos.
+2.- Serán aplicables en la prevención, control y erradicación de esta enfermedad, las normas contenidas en el DFL RRA 16, de 1963, y las que para el efecto emita el Servicio Agrícola y Ganadero.
