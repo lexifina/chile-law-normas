@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al sarjento-mayor de Ejército don Rudecindo Palacios, los seis meses i tres dias que permaneció licenciado, desde el 11 de agosto de 1869 hasta el 14 de febrero de 1870.
