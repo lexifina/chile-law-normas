@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS (Arts. 1-8) Artículo 1° transitorio.- Las Asociaciones presentarán a la Caja Central estados de situación al 31 de Diciembre de 1973 por el período comprendido desde el 1° de Julio precedente.

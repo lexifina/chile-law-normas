@@ -1,0 +1,1 @@
+Artículo 5° transitorio.- Las normas sobre reajuste y determinación de índice establecidas en los artículos 2° a 4° precedentes, se aplicarán, en lo pertinente, durante el período comprendido entre el 1° de Enero de 1974 y el 31 de Diciembre del mismo año.
