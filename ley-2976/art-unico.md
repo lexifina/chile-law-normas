@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don José del Tránsito Luna, ex-jefe de la Estacion de San Diego, derecho a jubilar con goce de una pension anual de tres mil novecientos pesos ($ 3,900), equivalente al sueldo íntegro i aumentos bienales por sus años de servicios de que disfrutaba en el desempeño de su empleo.
