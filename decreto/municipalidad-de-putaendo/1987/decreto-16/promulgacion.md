@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional de Valparaíso, remítase al señor Gobernador Provincial de San Felipe de Aconcagua, publíquese en el Diario Oficial de la República, transcríbase a las oficinas municipales y archívese.- Manuel H. Rivera Rojas, Alcalde.- Eduardo Muñoz Miranda, Secretario.
