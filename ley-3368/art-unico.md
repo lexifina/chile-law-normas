@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia al piloto 1.o de la Armada Nacional, don Luis A. Pardo, para los efectos de su retiro, un abono de diez años de servicios, y se le computará la pensión de retiro, tomando como base el sueldo íntegro asignado a su empleo".
