@@ -1,0 +1,1 @@
+Artículo segundo: El primer vehículo señalado, podrá guardarse en el estacionamiento de servicios públicos de la Intendencia Regional de Coquimbo, como también en el domicilio particular de la Autoridad Regional, adoptándose por su responsable los resguardos correspondientes.
