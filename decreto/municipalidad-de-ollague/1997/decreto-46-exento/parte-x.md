@@ -1,0 +1,1 @@
+1. Apruébese el adelanto de la vigencia del Reavalúo de los Bienes Raíces No Agrícolas de la comuna de Ollagüe, a partir del Segundo Semestre de 1997, de conformidad con lo establecido en el Art. 2º de la Ley Nº 19.380.
