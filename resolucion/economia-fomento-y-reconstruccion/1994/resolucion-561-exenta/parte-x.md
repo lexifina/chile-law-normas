@@ -1,0 +1,3 @@
+Reemplázase el punto 1° de la Resolución Exenta N° 1.205 del 06.08.93, por el siguiente:
+1°.- Apruébase el Plan y Programa de Estudios de la carrera "Instalaciones Eléctricas", impartida por el "Liceo Fernando Binvignat Marín" de Tierras Blancas, comuna de Coquimbo, para los efectos de obtener la licencia de Instalador Eléctrico y de Electricista de Recintos de Espectáculos Públicos, clase D, sin rendir el examen de competencia correspondiente ante esta Superintendencia.
+2°.- La presente Resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
