@@ -34,6 +34,6 @@ c. Solicitud de Cambio de Escalafón en la Reserva 2.320.-
 d. Solicitud de Llamado al Servicio Activo 2.320.-
 e. Título de Grado de Cuadro Permanente 2.320.-
 f. Certificado de título de Cuadro Permanente 2.320.-
-2. Las Tasas de los Derechos indicadas precedentemente, regirán desde la publicación del presente Decreto Supremo. Su vigencia expirará con la publicación del Decreto Supremo correspondiente al Segundo Semestre de 1997.
+2. Las Tasas de los Derechos indicadas precedentemente, regirán desde la publicación del presente Decreto Supremo. Su vigencia expirará con la publicación del Decreto Supremo correspondiente al Primer Semestre de 1998.
 3. Los Derechos que afectan a las Solicitudes antes citadas, se pagarán de acuerdo con los procedimientos administrativos que establezca la Dirección General de Movilización Nacional, la que también emitirá instrucciones a los Jefes Cantonales de Reclutamiento respecto a las rendiciones de cuentas de los valores recaudados.
 La Dirección General de Movilización Nacional podrá exonerar el pago de todo o parte de los Derechos que establece la presente Tabla a los ciudadanos residentes en el extranjero o en casos de pobreza comprobada, ambos en casos calificados.
