@@ -1,0 +1,4 @@
+1°) El Banco "Republic National Bank of New York", queda autorizado para actuar como delegado del Servicio de Tesorerías en la recaudación de toda clase de obligaciones tributarias fiscales internas.
+2°) El Banco "Republic National Bank of New York", deberá ajustarse a las normas contenidas en el DS de Hacienda N° 668, y a las condiciones generales, obligaciones o instrucciones de operación establecidas en las Circulares del Servicio de Impuestos Internos N°s. 48 y 54, del 1° y 29 de Octubre de 1981, respectivamente, y en el Oficio con que el Director que suscribe dio respuesta a la solicitud de autorización.
+3°) La presente Resolución regirá a contar del día 1° del mes siguiente al de su publicación en el Diario Oficial.
+4°) Publíquese el texto completo de esta Resolución, en el Diario Oficial, de cuenta y costo del solicitante.
