@@ -1,0 +1,3 @@
+1.- Créase una Cuarta Notaría en Ovalle, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras de esa ciudad, la que deberá establecer su oficio en la comuna de Monte Patria.
+2.- Créase un Conservador con asiento en Monte Patria, para el servicio de la comuna del mismo nombre, el cual tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales.
+3.- Fusiónase el Conservador que se crea por el Nº 2 anterior, con la Cuarta Notaría en Ovalle con asiento en Monte Patria, entendiéndose el cargo de Notario Conservador como un solo oficio judicial para todos los efectos legales.
