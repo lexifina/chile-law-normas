@@ -1,0 +1,1 @@
+TESORERIA REGIONAL VALPARAISO Desígnase a don Marcelo Elizardo Chamorro Challat, Rut. 5.724.712-6, Jefe de Sección grado 7° EU. de la Planta de Directivos, para que se desempeñe como Tesorero Provincial de San Felipe.
