@@ -1,0 +1,1 @@
+ARTICULO 26°.- Las actuales beneficiarias de montepío que se encuentren percibibiéndolo por ser hermanas solteras huérfanas del personal de las Fuerzas Armadas y dependiente del Ministerio de Defensa Nacional, continuarán gozando de él hasta su muerte.
