@@ -7,6 +7,7 @@ Artículo 1.3.2. De conformidad con lo dispuesto en la Ley General de Urbanismo 
 6. Cambiar el destino de una edificación sin el correspondiente permiso.
 7. La falta de profesionales competentes responsables de la supervisión, construcción o inspección de la obra.
 8. La falta de revisor independiente o de inspector técnico, tratándose de edificios de uso público.
-9. La inexistencia de Libro de Obras, las adulteraciones de éste, la omisión de las firmas correspondientes en las instrucciones y observaciones, o el incumplimiento de tales instrucciones sin justificación.
-10. Emplear materiales o elementos industriales defectuosos que contravengan las disposiciones de esta Ordenanza.
+9. La falta de Revisor de Proyecto de Cálculo Estructural, cuando corresponda su contratación.
+10. La inexistencia de Libro de Obras, las adulteraciones de éste, la omisión de las firmas correspondientes en las instrucciones y observaciones, o el incumplimiento de tales instrucciones sin justificación.
+11. Emplear materiales o elementos industriales defectuosos que contravengan las disposiciones de esta Ordenanza.
 Las multas se aplicarán a quienes resulten responsables de la infracción, de acuerdo a la sentencia dictada al efecto por el Juez de Policía Local correspondiente.
