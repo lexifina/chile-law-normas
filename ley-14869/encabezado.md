@@ -1,0 +1,4 @@
+LEY NUM. 14.869
+CONCEDE PENSION, POR GRACIA, Y EXIME DE LOS IMPUESTOS QUE INDICA, A DOÑA JUANA BARROS VIUDA DE DITTBORN Y A SUS HIJOS MENORES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
