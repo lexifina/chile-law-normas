@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- Julio Phillipi Izquierdo.- Sótero del Río G.- Enrique Ortúzar E.- Roberto Vergara H.- Francisco Cereceda C.- Carlos Vial I.- Pablo Pérez Z.- Jorge Saelzer B.- Eduardo Gomien D.
