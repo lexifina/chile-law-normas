@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa Pesquera Pescalmar Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Oscar Suárez Alvarez, Notario Público de la comuna de Coquimbo, bajo el No. 488, con fecha 29 de Febrero de 1992.
