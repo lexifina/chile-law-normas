@@ -1,1 +1,0 @@
-1.- Déjese sin efecto el decreto alcaldicio Nº 744 de 1994, Nº 524 de 1995, Nº 1.388 de 1996, Nº 1.824 de 1997 y Nº 227 de 1999 sobre Derechos Municipales, por concesiones, permisos o servicios y otros;
