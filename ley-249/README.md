@@ -1,0 +1,6 @@
+# Ley 249: FISCAL DE LA CORTE DE APELACIONES DE CONCEPCION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=22103&idVersion=1895-01-10>
+- Date: 1895-01-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de enero de 1895 (1895-01-10); publicada en el Diario Oficial el 10 de enero de 1895, promulgada el 10 de enero de 1895)
+- Text layer: html
+- Units: 1
