@@ -1,0 +1,1 @@
+Artículo Cuarto.- El gasto que represente la aplicación del presente Decreto con Fuerza de Ley será financiado con los recursos contemplados en el presupuesto vigente del Servicio Agrícola y Ganadero.
