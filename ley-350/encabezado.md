@@ -1,0 +1,3 @@
+FIJACION I DESTINO DE LA CUOTA DE LOS DERECHOS DE ESPORTACION QUE DEBE PAGARSE EN LETRAS SOBRE LONDRES Lei núm. 350.-
+Por cuanto el Congreso Nacional ha prestado su aprobacion al siguiente
+PROYECTO DE LEI:
