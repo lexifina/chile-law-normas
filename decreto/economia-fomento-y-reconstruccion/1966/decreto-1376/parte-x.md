@@ -1,0 +1,3 @@
+1.o- Autorízase la existencia legal de la "Cooperativa Agrícola Remolachera Ñuble C.A.R. Limitada", de Chillán;
+2.o- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en la escritura pública, suscrita ante el notario de Santiago don Javier Echeverría Vial, con fecha 26 de Julio de 1966; modificada por el documento protocolizado ante el mismo notario, con fecha 3 de Agosto del mismo año; y
+3.o- Concédese un plazo de tres meses, contados desde la publicación del presente decreto, para que la "Cooperativa Agrícola Remolachera Ñuble C.A.R. Limitada", de Chillán, inicie sus operaciones sociales.
