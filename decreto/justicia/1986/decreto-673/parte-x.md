@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Unión de Marionetistas de Chile", la que podrá también usar el nombre de "Unima Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de noviembre de 1983 y 11 de noviembre de 1985, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Varas Videla, suplente de don Eduardo Quezada Roldán, y don Humberto Quezada Moreno, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
