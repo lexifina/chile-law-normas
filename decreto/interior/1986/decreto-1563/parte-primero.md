@@ -1,0 +1,1 @@
+Artículo primero: Disminúyase en tres (3) cupos la dotación máxima de vehículos fijada al Servicio de Gobierno Interior que asciende a la cantidad de ciento veinticuatro (124) y auméntase, en igual número de cupos la dotación máxima de vehículos fijada al servicio Secretaría y Administración General que asciende a la cantidad de trece (13) vehículos.
