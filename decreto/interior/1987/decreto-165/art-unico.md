@@ -1,0 +1,1 @@
+Artículo único: Concédese el auspicio Oficial del Supremo Gobierno a la VI Reunión de las Jornadas Latinoamericanas de Seguridad e Higiene en el Trabajo, a realizarse en la ciudad de Santiago entre los días 23 y 27 de Noviembre de 1987.
