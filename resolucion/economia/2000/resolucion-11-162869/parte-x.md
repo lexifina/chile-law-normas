@@ -1,0 +1,1 @@
+Mediante resolución ministerial Nº 11, de fecha 20 de enero del 2000, se aprobó la reforma integral al estatuto de la Cooperativa de Ahorro y Crédito Unión y Patria Limitada, en los términos que da testimonio la escritura pública suscrita con fecha 29 de diciembre de 1999, ante el Notario de Santiago don Eduardo Pinto Peralta.
