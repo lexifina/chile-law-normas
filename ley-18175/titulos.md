@@ -1,5 +1,5 @@
 TITULO I DISPOSICIONES GENERALES
-TITULO II DE LA FISCALIA NACIONAL DE QUIEBRAS
+TITULO II De la Superintendencia de Quiebras
 TITULO III DE LOS SINDICOS
 1.- De la nómina nacional de síndicos.
 2.- De la designación de síndico y la asunción al cargo.
