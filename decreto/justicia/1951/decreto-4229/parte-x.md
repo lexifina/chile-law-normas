@@ -1,0 +1,2 @@
+l.o Concédese personalidad jurídica a la corporación denominada "Cámara Chilena de la Construcción", con domicilio en la ciudad de Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da constancia la escritura pública otorgada ante el notario del departamento de Santiago don Herman Chadwick Valdés, con fecha veinticinco de Junio de mil novecientos cincuenta y uno.
