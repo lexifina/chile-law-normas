@@ -1,0 +1,1 @@
+Artículo 2º. Quien haya presentado solicitud que contemple el uso de la banda 1.910-1.930 MHz, con anterioridad a la fecha de publicación de esta norma en el Diario Oficial y mantenga su interés, deberá reingresarla si no está adecuada a esta norma, para su tramitación en conformidad a lo dispuesto en su artículo 6º.
