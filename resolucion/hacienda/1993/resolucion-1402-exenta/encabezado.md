@@ -1,0 +1,3 @@
+DEJA SIN EFECTO RESOLUCIONES QUE INDICA Y RATIFICA DESIGNACION DE FUNCIONARIO COMO ABOGADO PROVINCIAL EN TODAS LAS PROVINCIAS DE LA VIII REGION
+Santiago, 30 de Noviembre de 1993.- Hoy se resolvió lo que sigue:
+Núm. 1.402 exenta.- Vistos: Lo dispuesto en el artículo 5 letras d) y g) del D.F.L. de Hacienda N° 5, de 1993, sobre Estatuto Orgánico del Servicio de Tesorerías, el Título V del Libro III del Código Tributario, las Resoluciones de Tesorerias 64, de 1983, 25 y 663, de 1984 y 767, de 1985 y la Resolución 55, de 1992, de la Contraloría General de la República, dicto la siguiente Resolución:
