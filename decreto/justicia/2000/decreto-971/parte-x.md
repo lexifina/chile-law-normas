@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Bienestar del Personal de Industria de Conjuntos Mecánicos Aconcagua S.A.'', con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de abril de 1999 y 6 de julio de 2000, otorgadas ante los Notarios Públicos de Los Andes, doña Marta Rivas Schulz y de Santiago, don Raúl Iván Perry Pefaur, respectivamente.
