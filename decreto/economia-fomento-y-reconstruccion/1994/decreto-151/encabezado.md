@@ -1,0 +1,2 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION Núm. 151 exento.- Santiago, 29 de Agosto de 1994.- Visto: Estos antecedentes: El oficio N° 10761-400, de fecha 8.7.94 del Instituto Nacional de Normalización; lo informado por el Sr. Superintendente de Electricidad y Combustibles mediante el Ord. N° 3085 de fecha 09.08.94; el DFL N° 88, de Hacienda, de 1953, y lo previsto en el Decreto N° 654, de 1994, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Decreto:
