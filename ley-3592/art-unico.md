@@ -1,0 +1,1 @@
+"Artículo único.- Se concede, por gracia, una pensión anual de cinco mil pesos ($ 5,000) a las hijas solteras del ex - fiscal de la Corte de Apelaciones de Santiago, don Juan Bianchi Tupper, de que gozarán con arreglo a la lei de montepío militar".
