@@ -1,0 +1,1 @@
+ARTICULO 4° Facúltase al Presidente de la República para modificar la ley de Presupuestos y contemplar los suplementos de fondos necesarios para el funcionamiento del nuevo Servicio Nacional de Geología y Minería.
