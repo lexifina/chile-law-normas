@@ -1,0 +1,1 @@
+Primero Establécese el sistema de visado de documentos para la acreditación del origen de los recursos y sus productos derivados, que no provienen de acuicultura, y que se encuentren sometidos a las medidas de administración pesquera que se señalan en esta resolución, en adelante Sistema SADO.
