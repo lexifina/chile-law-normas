@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO PARA EL CONTROL DE LA EMISION DE CONTAMINANTES DE VEHICULOS MOTORIZADOS DE COMBUSTION INTERNA
+Santiago, 15 de Julio de 1983.- Hoy se decretó lo que sigue:
+Núm. 279.- Visto: Lo establecido en los artículos 9°, letra c), 67 y 89 del Código Sanitario; en los artículos 6° y 62 del decreto ley N° 2.763, de 1979; en el decreto supremo N° 144, de 2 de Mayo de 1961, del Ministerio de Salud; en el título VI, del capítulo II de la Ordenanza General de Tránsito, aprobada por decreto con fuerza de ley N° 3.068, de 1964, del Ministerio de Justicia; en el decreto supremo N° 100, de 29 de Septiembre de 1982, del Ministerio de Transportes y Telecomunicaciones, lo dispuesto en las diversas ordenanzas municipales, respecto a la emisión de contaminantes y teniendo presente las facultades que me otorga el artículo 32, N° 8, de la Constitución Política del Estado, y
+Considerando:
+- El incremento que ha experimentado el parque automotriz del país, especialmente en la ciudad de Santiago, y
+- La necesidad de mejorar los niveles de monóxido de carbono y material particulado detectados, y la incidencia que la presencia de estas sustancias tiene en la contaminación del aire, dicto el siguiente, Decreto:
