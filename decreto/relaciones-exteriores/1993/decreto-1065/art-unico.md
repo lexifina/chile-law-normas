@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico de Cooperación Técnica y Científica, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de El Salvador el 30 de agosto de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
