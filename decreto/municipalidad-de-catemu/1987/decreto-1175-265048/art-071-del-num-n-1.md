@@ -1,0 +1,1 @@
+Artículo 71º.- La presentación exterior arquitectónica de los locales de venta y exhibiciones de vehículos, deberá reunir condiciones que a juicio de la dirección de obras municipales, sean adecuadas y su localización cumpla con el plan regulador comunal.

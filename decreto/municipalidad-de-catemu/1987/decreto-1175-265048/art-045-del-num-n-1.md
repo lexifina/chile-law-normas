@@ -1,0 +1,1 @@
+Artículo 45º.- Los feriantes tendrán la obligación de dejar aseado su respectivo lugar de venta, acumular la basura en bolsas desechables, en espera de ser retiradas, todo ello de acuerdo a la ordenanza de aseo y a lo que disponga en el terreno la inspección municipal.

@@ -1,0 +1,1 @@
+Artículo 3º.- Corresponderá al departamento de Finanzas de la Municipalidad, coordinar todo lo relacionado con las patentes o autorizaciones de funcionamiento para las actividades objeto de esta ordenanza.

@@ -1,0 +1,1 @@
+Artículo 46º.- El departamento de finanzas individualizará a todos los feriantes y mantendrá el rol respectivo. Asimismo, anotará las modificaciones que sean procedentes y las sanciones que se les hubiera aplicado.

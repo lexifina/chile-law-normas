@@ -1,0 +1,1 @@
+Artículo 2º.- Los interesados en establecer un comercio, industria o actividad de servicio deberán efectuar las declaraciones y trámites pertinentes para la obtención de la patente antes de instalarse y en todo caso, previamente a la iniciación de su funcionamiento.

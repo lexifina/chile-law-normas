@@ -1,0 +1,1 @@
+Artículo 47º.- Todo feriante, que se encuentre en estado de ebriedad o con manifestaciones claras de haber ingerido alcohol, será retirado del recinto de la feria y denunciado al juzgado de policía local. La reincidencia de esta falta, se castigará con la privación definitiva del permiso, sin perjuicio del respectivo denuncio al juzgado de policía local.

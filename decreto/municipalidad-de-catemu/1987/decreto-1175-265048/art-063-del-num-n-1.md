@@ -1,0 +1,1 @@
+Artículo 63º.- Los establecimientos de entretenciones electrónicas, salas de billares y pool y los establecimientos de masajes, saunas, baños turcos y similares, sólo podrán funcionar en locales ubicados en las zonas comerciales de la comuna que, cumplan con las exigencias establecidas en las normas generales vigentes, según determine el plan regulador comunal.
