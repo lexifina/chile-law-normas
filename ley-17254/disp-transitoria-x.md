@@ -1,0 +1,1 @@
+Artículo transitorio.- Ingresará al Fondo Especial de Revalorización a que se refiere el artículo 11 bis de la ley N° 15.386, la totalidad de los recursos percibidos hasta la fecha de publicación de esta ley por aplicación de lo dispuesto en el artículo 26 de la ley N° 17.073.".
