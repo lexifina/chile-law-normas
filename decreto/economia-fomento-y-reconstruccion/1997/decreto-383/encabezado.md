@@ -1,0 +1,3 @@
+FIJA PRECIOS PARA SUMINISTROS DE ELECTRICIDAD QUE SE INDICAN
+Núm. 383.- Santiago, 10 de julio de 1997.- Visto: Lo establecido en el Contrato de Suministro suscrito con fecha 8 de mayo de 1997 entre la Empresa Eléctrica de Aisén S.A. (Edelaysen S.A.) y la I. Municipalidad de Palena y conforme a la comunicación de la Comisión Nacional de Energía, en su Oficio CNE (O) - 539/97, de fecha 2 de junio de 1997, de acuerdo al artículo Nº 123 del D.F.L. Nº 1, de 1982, del Ministerio de Minería, respecto a los suministros eléctricos en sistemas de menos de 1.500 kW y a lo establecido en la Ley 18.410.
+D e c r e t o:
