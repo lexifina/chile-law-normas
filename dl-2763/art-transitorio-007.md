@@ -1,0 +1,1 @@
+Artículo 7°- La Sociedad Constructora de Establecimientos Hospitalarios S.A. o el organismo que pueda cumplir en el futuro funciones de similar naturaleza que las que actualmente le competen, deberá ajustarse a las políticas, planes, programas, normas y directivas que imparta el Ministerio de Salud.
