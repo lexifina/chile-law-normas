@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que invierta hasta la suma de veinticinco mil pesos ($25,000) en los gastos que demanden los estudios relativos a la mejor organización de la industria salitrera i a la solución de los problemas que con ellas se relacionan.
