@@ -1,0 +1,1 @@
+ARTICULO 8.o- Concédese amnistía a todas aquellas personas que están siendo procesadas o hayan sido condenadas por delitos contemplados en el Título III de la ley N.o 12.927, de 6 de Agosto de 1958, siempre que hayan sido cometidos con anterioridad al 1.o de Enero de 1964.
