@@ -1,0 +1,2 @@
+Modifícase en el numeral 1º de la resolución exenta Nº 26, de 28 de enero de 2000, citada en Visto, en el sentido de sustituir las letras a) y b), por las siguientes:
+"a) Para los servicios inscritos en el Registro Nacional de Servicio de Transporte de Pasajeros de la I Región con anterioridad al 11 de febrero de 2000, fecha de publicación de la resolución Nº 26/2000, el 31 de diciembre de 2002," y"b) Para los servicios que se inscriban en el referido Registro a contar de la fecha de publicación de esta resolución, al momento de inscribirse.".
