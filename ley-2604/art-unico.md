@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Zoila María Carvallo, nieta del teniente-coronel graduado, servidor de la Independencia don Narciso Carvallo, una pension mensual de cincuenta i tres pesos doce centavos ($ 53.12), de la que disfrutará con arreglo a la lei de montepío militar.
