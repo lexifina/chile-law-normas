@@ -1,0 +1,1 @@
+Artículo 32.- Prohíbese la fabricación o la internación al país de toda bebida alcohólica que contenga ajenjo, substancias aromáticas, materias colorantes minerales y demás que sean nocivas para la salud.

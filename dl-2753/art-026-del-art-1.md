@@ -1,0 +1,1 @@
+Artículo 26.- El reglamento establecerá las substancias que podrán emplearse en la desnaturalización del ácido acético, los casos que se exceptuarán de dicha desnaturalización, las características de los vinagres en general, y las normas de control de su potabilidad.
