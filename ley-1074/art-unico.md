@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Adelaida Martínez, viuda del capitan don Diego Gárfias, muerto en la batalla de Tarapacá, la pension correspondiente al empleo de sarjento-mayor, fallecido en accion de guerra.
