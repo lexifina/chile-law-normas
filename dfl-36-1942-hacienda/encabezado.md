@@ -1,0 +1,2 @@
+MODIFICA INCISO 2.o ART. 6.o DE LA LEY N.o 5,786, SOBRE IMPUESTO A LA BASE; COMPLEMENTA EL ART. 82 DE LA LEY N.o 6,457, SOBRE IMPUESTO A LA RENTA, Y MODIFICA EL INCISO 2.o, ART. 164 DE LA LEY VIGENTE SOBRE ALCOHOLES Y BEBIDAS ALCOHOLICAS
+Núm. 36|4,205.- Santiago, 1.o de Diciembre de 1942.- Visto el informe adjunto, y en uso de la facultad que me confiere el artículo 14 de la ley número 7,200, Decreto:
