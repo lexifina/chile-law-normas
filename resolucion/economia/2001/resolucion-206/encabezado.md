@@ -1,0 +1,9 @@
+MODIFICA RESOLUCION 153 DEL 2001, DE LA SUBSECRETARIA DE PESCA QUE ESTABLECE LIMITES MAXIMOS DE CAPTURA PROVISIONALES POR ARMADOR EN UNIDAD DE PESQUERIA DE MERLUZA DE COLA LETRA F V-X REGIONES ARTICULO 2º DE LA LEY 19.713
+(Resolución)
+Núm. 206.- Valparaíso, 2 de febrero de 2001.- Visto: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría mediante memorándum Nº 117 de 02 de febrero del 2001; lo dispuesto en el D.F.L.
+Nº 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción, la Ley Nº 19.713, el decreto supremo Nº 683 del 2000 y el decreto exento Nº 433 del 2000, ambos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 153 del 2001, de la Subsecretaría de Pesca.
+Considerando:
+1. Que mediante resolución Nº 153 del 2001, de esta Subsecretaría de Pesca, se establecieron los límites máximos de captura provisionales por armador para la unidad de pesquería de merluza de cola, individualizada en la letra f) del artículo 2º de la ley Nº 19.713.
+2. Que el considerando 6º de la mencionada resolución estableció que el decreto exento Nº 433 del 2000, fraccionó la cuota global anual de captura para el sector industrial en 68.000 toneladas para el período enero a junio, de las cuales se han capturado durante el mes de enero 47.547,972 toneladas, las que deberán ser descontadas quedando para dicho período una cuota remanente estimada ascendente a 20.452,028 toneladas.
+3. Que por un error de hecho, el numeral 1º de la Resolución Nº 153 del 2001, consideró una cuota remanente para el período enero-junio distinta de la antes señalada, por lo que corresponde rectificar los límites máximos de captura provisionales conforme la cuota estimada en el considerando 6º de dicha resolución.
+R e s u e l v o:
