@@ -1,0 +1,3 @@
+Derógase la facultad de representar judicialmente al Fisco o a las Direcciones Generales de Obras Públicas, de Aguas y de Metro, conferida, respectivamente, al Director General de Obras Públicas, al Director General de Aguas y al Director General de Metro, por las leyes 15.840, 16.640 y por el decreto ley número 257, de 1974, y su reglamento contenido en el decreto supremo de Obras Públicas N° 509, del mismo año.
+Derógase, asimismo, la facultad de representar judicialmente al Fisco o a la Dirección General de Metro, conferida al Director de este Servicio por el artículo 1° del decreto ley número 1.129, de 1975.
+Derógase el artículo 8.5 del decreto supremo de Obras Públicas N° 870, de 18 de Agosto de 1975.

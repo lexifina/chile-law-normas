@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hugo León Puelma, Ministro de Obras Públicas.- Sergio de Castro Spikula, Ministro de Economía, Fomento y Reconstrucción.- Jorge Cauas Lama, Ministro de Hacienda.- Miguel Schwitzer Speisky, Ministro de Justicia.- Sergio Fernández Fernández, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. Para su conocimiento.- Saluda Atte. A Ud.- Simón Figueroa Martínez, Subsecretario de Obras Públicas.
