@@ -1,0 +1,1 @@
+Artículo 2°.- Lo dispuesto en la letra n) del artículo 46° del DFL. N° 2, de 1968, del Ministerio del Interior, se aplicará en todas sus partes al personal de Orden y Seguridad en actual servicio y a aquel que se incorpore a la Institución con posterioridad.
