@@ -1,0 +1,5 @@
+Modifícase el decreto supremo Nº 466 de 1984, del Ministerio de Salud, publicado en el Diario Oficial del 12 de marzo de 1985, que aprueba el Reglamento de Farmacias, Droguerías, Almacenes Farmacéuticos y Depósitos Autorizados, en la forma que, a continuación, se indica:
+1º.- Sustitúyese la letra c) de su artículo 24, por la siguiente:
+"c) La adquisición, tenencia, custodia y expendio de estupefacientes, productos psicotrópicos, otros asimila dos a estas disposiciones y los productos de venta bajo receta retenida".
+2º.- Agréguese a su artículo 46 el siguiente inciso:
+"Las droguerías estarán facultadas para la distribución de muestras médicas de productos farmacéuticos que contienen benzodiazepinas contenidas en la lista IV del Reglamento de Productos Psicotrópicos, cuyo registro sanitario hayan requerido, con el fin de entregarlos exclusivamente a los profesionales facultados para prescribirlos y sujetándose a los controles establecidos en el decreto supremo Nº 923 de 1995, del Ministerio de Salud".
