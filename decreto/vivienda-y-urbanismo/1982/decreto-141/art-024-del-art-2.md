@@ -1,0 +1,1 @@
+Artículo 24º.- Para las vías que conforman la estructura vial definida en el artículo 21º precedente, la Dirección de Obras Municipales de Concepción precisará en un plano seccional, el trazado de las líneas oficiales y de edificación.
