@@ -1,0 +1,3 @@
+Artículo 19.o Los profesionales dentistas podrán adquirir en las farmacias comerciales cocaína en polvo, para emplearla personalmente en el ejercicio de su profesión, mediante órdenes autorizadas por la Dirección Zonal correspondiente del Servicio Nacional de Salud. Deberán anotar en un libro especial el detalle de su uso.
+Los médicos-veterinarios podrán adquirir estupefacientes para su utilización en el tratamiento de animales, mediante órdenes autorizadas por la Dirección Zonal correspondiente del Servicio Nacional de Salud y en los establecimientos señalados en el artículo 11.o.
+Para el Control de su uso deberán llevar un registro en el que anotarán las dosis suministradas en cada caso, la fecha, especie animal y nombre de su dueño.
