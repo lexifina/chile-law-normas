@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia y para todos los efectos legales, en la hoja de servicios de doña Mary Díaz León, 6 años, 2 meses y 21 días que sirvió ad-honorem en el Juzgado de Letras de Mayor Cuantía de Magallanes, desde el 15 de Mayo de 1937 hasta el 4 de Agosto de 1943.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
