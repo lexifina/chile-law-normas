@@ -1,0 +1,3 @@
+AUTORIZA FUNCIONAMIENTO DE TERMINAL DE BUSES NO URBANO EN LA CIUDAD DE ANCUD
+Núm. 146 exenta.- Puerto Montt, 8 de noviembre de 1995.- Visto: Lo dispuesto en el D.S.: N° 94/84 y por Resolución N° 12/87, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes;
+R e s u e l v o:
