@@ -1,0 +1,1 @@
+Artículo 2.o Los representantes del Congreso Nacional en los organismos a que esta ley se refiere, que reúnan los requisitos que ella exige y hubieren sido designados de acuerdo con sus disposiciones, continuarán en funciones hasta el término del actual período parlamentario. Los demás serán reemplazados en conformidad al artículo anterior".
