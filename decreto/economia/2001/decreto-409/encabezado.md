@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 452, DE 1998, QUE OTORGO A DISTRIBUIDORA DE GAS ENAGAS S.A. CONCESION DEFINITIVA DE DISTRIBUCION DE GAS EN LA COMUNA DE TEMUCO, EN LA NOVENA REGION
+Núm. 409.- Santiago, 26 de noviembre de 2001.- Vistos: Lo dispuesto en el decreto con fuerza de ley Nº 323, de 1931, de Ministerio de Interior; en los decretos supremos Nºs. 263 y 254, ambos de 1995, del Ministerio de Economía, Fomento y Reconstrucción; en la resolución Nº 520, de 1996, de la Contraloría General de la República; el oficio Nº , del 2001, de la Superintendencia de Electricidad y Combustibles, y en el D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República,
+D e c r e t o:
