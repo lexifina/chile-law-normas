@@ -1,0 +1,3 @@
+NOMBRA EN CARGO QUE INDICA A DON JOSE LUIS QUEIPUL VIDAL
+Núm. 20.- Santiago, 20 de Abril de 1990.- Vistos: Estos antecedentes; las necesidades del Servicio; el DS No. 195 de 12 de Marzo del presente año, que acepta a don Roberto Hube Barra, la renuncia voluntaria al cargo de Secretario Regional Ministerial de Bienes Nacionales de la X Región, Grado 5° EUR., a contar del 12 de Marzo del año en curso; el DFL No. 71 de 1990, del Ministerio de Bienes Nacionales; en y virtud de lo dispuesto en la Ley No. 18.834 de 1989, que aprueba el Estatuto Administrativo y en los D.L. No. 575 de 1974 y 937 de 1975,
+Resuelvo:
