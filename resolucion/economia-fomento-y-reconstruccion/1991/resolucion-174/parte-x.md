@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Renacer Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, en los términos de que da testimonio el instrumento que se encuentra protocolizado en los registros del Notario Público de Santiago don Aliro Veloso Muñoz, con fecha 08 de Octubre de 1991, bajo el número 10476.
