@@ -1,0 +1,1 @@
+Anótese, notifíquese y públiquese en extracto.Rigoberto Sánchez Fuentes, Secretario Regional Ministerial de Transportes y Telecomunicaciones de la I Región de Tarapacá. Lo que transcribo para su conocimiento, Patricia Muñoz Villela, Jefe Administrativo.
