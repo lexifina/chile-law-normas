@@ -1,1 +1,0 @@
-- María Sixtina Barriga Guzmán, Subsceretaria de Educación Pública.
