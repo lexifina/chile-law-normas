@@ -1,0 +1,2 @@
+Artículo 48.o- Tiro de funcionamiento se realizará disparando una cantidad variable de cartuchos según sea el caso, en las armas destinadas a emplearlos. Si en el B.P.Ch. no se dispusiera de las armas adecuadas será obligación del fabricante proporcionarlas.
+Esta prueba tendrá por objeto verificar que los cartuchos no produzcan funcionamientos irregulares del arma, que puedan dar origen a lesiones en el tirador.

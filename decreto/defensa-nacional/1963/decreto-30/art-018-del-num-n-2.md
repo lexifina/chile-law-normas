@@ -1,0 +1,1 @@
+Artículo 18.o- Los fabricantes nacionales deberán presentar, junto con sus armas, los planos de fabricación, especificaciones de los materiales utilizados, calibres y plantillas destinadas a las verificación de sus dimensiones, y cualquier otro antecedente que les sean requeridos.

@@ -1,0 +1,1 @@
+Artículo 3.o- El B.P.Ch. será la única entidad en el país que podrá efectuar el control técnico de los productos nacionales y extranjeros detallados en el artículos anterior y será obligación de fabricantes e importadores someter estas especies a control.

@@ -1,0 +1,1 @@
+Artículo 55.o- La cantidad de unidades por muestra, el número de series que se disparará en las pruebas de presión y funcionamiento, serán determinados por el B.P.Ch. en particular para cada fábrica o importación, de acuerdo con la cantidad de cartuchos que deben revisarse.
