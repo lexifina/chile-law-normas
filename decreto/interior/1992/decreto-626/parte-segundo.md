@@ -1,0 +1,3 @@
+Artículo Segundo: La pensión de Gracia que se concede al menor Cristián Alejandro Herrera Contreras, se pagará hasta que el beneficiario cumpla 18 ó 23 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo, acredite ser alumno regular de un plantel educacional.
+Facúltase a doña Marina Machuca González, abuela del menor, para cobrar la pensión en su representación, hasta que el beneficiario cumpla 18 años de edad.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
