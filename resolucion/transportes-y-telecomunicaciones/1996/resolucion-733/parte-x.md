@@ -1,0 +1,7 @@
+1) Establécese un sistema de paradas diferidas para los vehículos que forman parte de flotas de servicios de transporte público concesionados, que utilizan la calle San Diego, en el tramo comprendido entre Avenida Manuel Antonio Matta y Avenida Libertador Bernardo O'Higgins, de la comuna de Santiago, los que deberán efectuar sus paradas en la forma que a continuación se indica:
+a) En las paradas ubicadas en la acera, entre las calles Coquimbo y Copiapó, Avenida Diez de Julio Huamachuco y Eyzaguirre, Santa Isabel y Cóndor, y entre Tarapacá y Alonso Ovalle, corresponderá detenerse para tomar o dejar pasajeros, frente a la señal del grupo "A", a los vehículos de los servicios identificados con los números siguientes:
+123 - 127 - 131 - 132 - 133 - 134- 136 - 138 - 140 - 142 - 144 - 152 - 154 - 158 - 165 - 168 - 169 - 170 - 174 - 175 y 177.
+b) En las paradas ubicadas en la acera, entre las calles Coquimbo y Copiapó, Avenida Diez de Julio Huamachuco y Eyzaguirre, Santa Isabel y Cóndor, y entre Eleuterio Ramírez y Tarapacá, corresponderá detenerse para tomar o dejar pasajeros, frente a la señal del grupo "B", a los vehículos de los servicios identificados con los números siguientes:
+102 - 106 - 107 - 110 - 112 - 113 - 114 - 115 - 117 - 118 - 119 - 120 - 121 - 122 - 139 - 143 - 178 - 180 - 186 - 301 - 303 y 318.
+2) La presente Resolución regirá a contar de su publicación en el Diario Oficial.
+3) Carabineros de Chile, Inspectores del Ministerio de Transportes y Telecomunicaciones e Inspectores Municipales, fiscalizarán su estricto cumplimiento.
