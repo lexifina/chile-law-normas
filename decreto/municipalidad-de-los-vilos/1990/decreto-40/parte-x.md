@@ -1,0 +1,1 @@
+1.- Amplíase, la ordenanza local aprobada por Decreto Alcaldicio No. 047 de fecha 26.01.81, modificada por Decreto Alcaldicio No. 427 de fecha 21.10.86; y que viene a reglamentar la "tarifa aseo domiciliario" conforme a lo dispuesto en la Ordenanza No. 02 de fecha 18.01.90. desglosándose entre el Art. 1° y 4° de dicho reglamento.
