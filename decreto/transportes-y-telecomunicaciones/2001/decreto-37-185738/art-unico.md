@@ -1,0 +1,1 @@
+Artículo único: Reemplázase en el artículo 2º transitorio del decreto supremo Nº151/2000 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la fecha "31 de marzo de 2001" por "30 de septiembre de 2001".
