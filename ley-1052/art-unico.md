@@ -1,0 +1,1 @@
+Artículo único. Concédese un suplemento de doscientos mil pesos al ítem 6, partida 65 del presupuesto del Ministerio del Interior, destinado a la prosecucion de los trabajos del edificio del Congreso Nacional.
