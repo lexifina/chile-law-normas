@@ -1,0 +1,1 @@
+Solicítese a la Casa de Moneda de Chile, un aumento de tirada de 1.000.000 de sellos postales ordinarios "Navidad 87 DS 20", de $ 15, conforme a las características señaladas en el punto b.1) de la resolución exenta No. 1.521, de 1987, de la Empresa de Correos de Chile.
