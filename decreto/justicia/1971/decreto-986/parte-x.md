@@ -1,0 +1,2 @@
+1º- Concédese personalidad jurídica a la corporación denominada 'AGRUPACION DE OBREROS MUNICIPALES JUBILADOS Y MONTEPIADAS DE SANTIAGO', con domicilio en Santiago.
+2º- Apruébanse los estatutos por los cuales se ha de regir la mencionada corporación, en los términos de que dan testimonio las escrituras públicas de fechas veintinueve de julio de mil novecientos setenta y catorce de junio de mil novecientos setenta y uno, otorgadas ante los Notarios de Santiago, don Eliseo Peña Abos-Padilla y don Osvaldo Pereira González, respectivamente.
