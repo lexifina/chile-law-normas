@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, a don Oscar Ernesto Guarda Elgart, R.U.T. N° 2.107.112-9, como representante del Presidente de la República ante el Consejo Superior de la Universidad Técnica "Federico Santa María", en reemplazo de don Raúl Sáez Sáez (Q.E.P.D.).
