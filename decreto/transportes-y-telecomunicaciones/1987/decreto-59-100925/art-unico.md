@@ -1,0 +1,1 @@
+Artículo único.- Prohíbese, para todo tipo de vehículo, el uso de neumáticos redibujados. Se entenderá por redibujado el proceso mediante el cual se profundizan los surcos y/o se conforman nuevos surcos en la banda de rodamiento de un neumático, cuyos resaltes se han desgastado por el uso.
