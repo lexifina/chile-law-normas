@@ -1,6 +1,6 @@
 # Resolución 1828 de 1995, Ministerio de Economía: NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA REALIZAR ACTIVIDADES PESQUERAS EN LA UNIDAD DE PESQUERIA DEL ARTICULO 1° LETRA E) DEL D.S. N° 354, DE 1993. DEJA SIN EFECTO RESOLUCIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=37464&idVersion=1995-12-28>
-- Date: 1995-12-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de diciembre de 1995 (1995-12-28); publicada en el Diario Oficial el 28 de diciembre de 1995, promulgada el 30 de noviembre de 1995)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=37464&idVersion=1996-06-18>
+- Date: 1996-06-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de junio de 1996 (1996-06-18))
 - Text layer: html
 - Units: 1
