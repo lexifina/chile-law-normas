@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a la Municipalidad de los Anjeles para que pueda conceder, hasta por treinta años, el uso del canal de Cholguahue, de su propiedad; i de las calles, caminos i plazas, para el establecimiento de alumbrado i traccion eléctricos de ferrocarriles urbanos.
