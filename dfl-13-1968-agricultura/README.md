@@ -1,6 +1,6 @@
 # DFL 13: ESTABLECE NORMAS SOBRE COOPERATIVAS CAMPESINAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3894&idVersion=1968-02-07>
-- Date: 1968-02-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de febrero de 1968 (1968-02-07); publicada en el Diario Oficial el 7 de febrero de 1968, promulgada el 18 de enero de 1968)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3894&idVersion=1978-11-09>
+- Date: 1978-11-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de noviembre de 1978 (1978-11-09))
 - Text layer: html
 - Units: 54
