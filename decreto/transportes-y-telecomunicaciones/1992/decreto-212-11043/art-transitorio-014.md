@@ -1,0 +1,1 @@
+Artículo 14º.- Para cambiar de modalidad, los taxis inscritos en el Registro Nacional deberán ser nuevos y cumplir con los requisitos técnicos dispuestos para la modalidad respectiva por el Ministerio de Transportes y Telecomunicaciones.
