@@ -1,0 +1,3 @@
+1.- Declárase disuelta la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de San Ramón", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y cancélase su personalidad jurídica concedida por Decreto N° 260, de 20 de febrero de 1987.
+2.- Los bienes y el patrimonio de la entidad, de acuerdo a lo establecido en sus estatutos, pasarán a la Ilustre Municipalidad de San Ramón.
+3.- La entrega de los bienes se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado en acta triplicada, debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
