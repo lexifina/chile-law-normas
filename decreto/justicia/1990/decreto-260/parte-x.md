@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hermandad de la Montaña V Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de enero de 1989 y 04 de enero de 1990, otorgadas ante los Notarios Públicos de Valparaíso, don José Catalán González suplente de don Rafael L. Barahona Stahr y don Jorge Alemparte Jiménez, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas, en el recinto de la mencionada entidad.
