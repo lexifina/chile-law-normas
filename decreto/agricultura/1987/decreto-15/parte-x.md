@@ -1,0 +1,1 @@
+Modifícase el decreto No. 58 de 1986 del Ministerio de Agricultura, que declara Oficial la XXIII Feria Exposición Internacional de la Región del Maule, FITAL 1987, en el sentido de que este evento se efectuará entre el 9 y el 19 de Abril de 1987 ambos días inclusive y no en la fecha señalada en el referido decreto.
