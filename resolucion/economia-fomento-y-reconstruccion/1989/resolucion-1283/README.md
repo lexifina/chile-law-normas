@@ -1,6 +1,6 @@
 # Resolución 1283 de 1989, Ministerio de Economía, Fomento y Reconstrucción: AUTORIZA A DON LEONEL EDUARDO ALVARADO DIAZ PARA INICIAR ACTIVIDADES PESQUERAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=92078&idVersion=1989-10-07>
-- Date: 1989-10-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de octubre de 1989 (1989-10-07); publicada en el Diario Oficial el 7 de octubre de 1989, promulgada el 7 de septiembre de 1989)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=92078&idVersion=1995-03-10>
+- Date: 1995-03-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de marzo de 1995 (1995-03-10))
 - Text layer: html
 - Units: full text (no article headings found)
