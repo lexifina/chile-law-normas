@@ -1,0 +1,3 @@
+PROMULGA EL CONVENIO CON ESTADOS UNIDOS SOBRE UNA DONACION QUE SERA EMPLEADA EN EL PROGRAMA DE MEJORAMIENTO INMEDIATO DE LA ATENCION PRIMARIA DE SALUD EN CHILE
+Núm. 941.- Santiago, 23 de Junio de 1991.- Visto: Lo dispuesto en los artículos 8 y 17 y 50 N° 1), inciso segundo, de la Constitución Política de la República; el artículo 4° del decreto ley N° 2.763, de 1979; el Acuerdo Básico para Cooperación Técnica suscrito entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América el 16 de enero de 1951, publicado en el Diario Oficial de 27 de julio de 1951 , y el decreto supremo N° 3, del Ministerio de Hacienda, publicado en el Diario Oficial de 16 de enero de 1991 , y las facultades de que me encuentro investido, dicto el siguiente
+Decreto:
