@@ -1,0 +1,3 @@
+1. Autorízase la circulación en días sábados en la tarde, domingos y festivos, de la camioneta asignada a la Oficina de Seguridad de la Empresa Metropolitana de Obras Sanitarias, marca Toyota, modelo Hi Lux doble cabina del año 1986, motor No. 1Y0137532 y chassis No. YN550049443, inscrita en el R.N.V.M. No. FS.2947-K y registrada en el D.A.E. No. FS.2947-K, color blanco.
+2.- Exímese al vehículo individualizado anteriormente de la obligación de llevar el disco y sello a que se refieren los Art. 3° y 4° del Decreto Ley No. 799 de 1974.
+3. Déjese sin efecto, a contar de la fecha del presente decreto, el DS No. 535/82 del M.O.P.
