@@ -1,0 +1,2 @@
+1.- Modifícase el Artículo 4, de la Resolución N° 1.179 de 1981 del Servicio Agrícola y Ganadero, en el sentido de suprimir los controles sobre mosca del Mediterráneo en las Barreras de Caldera y Teresita, III Región.
+2.- Mantiénese vigente la prohibición de transportar productos agrícolas susceptibles de ser afectados por esta plaga al sur de la Provincia de Arica, sea por vía aérea, marítima o terrestre; a menos que ellos hayan sido sometidos a las regulaciones establecidas por el Servicio.
