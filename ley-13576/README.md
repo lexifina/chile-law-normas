@@ -1,0 +1,6 @@
+# Ley 13.576: AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR GRATUITAMENTE A LA FUNDACION DOCTOR I. MARCIAL RIVERA ALCAYAGA, LOS TERRENOS FISCALES QUE INDICA Y CUYOS DESLINDES SEÑALA, UBICADOS EN LA CALETA PELANCURA Y EN EL CAMINO DE SAN ANTONIO A CARTAGENA, RESPECTIVAMENTE, DE LA COMUNA Y DEPARTAMENTO DE SAN ANTONIO, LOS QUE SE DESTINARAN A LA INSTALACION DE UN PREVENTORIO O CASA DE SALUD
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27509&idVersion=1959-10-24>
+- Date: 1959-10-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de octubre de 1959 (1959-10-24); publicada en el Diario Oficial el 24 de octubre de 1959, promulgada el 7 de octubre de 1959)
+- Text layer: html
+- Units: 2
