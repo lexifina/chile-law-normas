@@ -27,8 +27,9 @@ Dice: Vehículos de transporte de pasajeros, carga
 y otros, cada uno
 Debe decir: Estacionamientos reservados de taxis, taxi-
 colectivos y carga en la vía pública, Valor
-por cada cupo anual
-En el Nº 9 modifícase el nombre del ítem y fíjase los valores que se indican:
+por cada cupo anual 3 U.T.M.
+En el Nº 9 modifícase el nombre del ítem y fíjase los
+valores que se indican:
 Dice: Señalización solicitada por particulares,
 sin perjuicio del valor de la señal, Valor
 semestral 3 U.T.M.
@@ -54,8 +55,7 @@ Nacionales de Uso Público en forma
 excepcional y transitoria, pagarán por
 máquina, Mensual 1 U.T.M.
 T I T U L O VII
-Derechos por Propaganda con Fines de Lucro
-Artículo Decimocuarto
+Derechos por Propaganda con Fines de Lucro Artículo Decimocuarto
 Modifícase el nombre del ítem Nº 1 y fíjase los valores que se indican:
 Dice: Letreros, carteles o avisos no luminosos,
 por m² o fracción ocupado, anual. Este
@@ -80,9 +80,7 @@ espacios públicos o municipales, valor
 m² por espacios para publicidad. Anual,
 excepto refugios peatonales 7,2 U.T.M.
 Se agrega los siguientes Nºs. a continuación del Nº 8:
-9. Elementos publicitarios (con más de una cara),
-en espacios públicos o privados, valor m² por
-espacio para publicidad (hasta tres caras)
+9. Elementos publicitarios (con más de una cara), en espacios públicos o privados, valor m² por espacio para publicidad (hasta tres caras)
 Anual 10,8 U.T.M.
 10. Propaganda móvil en las vías públicas,
 sin soporte, sin altavoz, por día 0,1 U.T.M.
@@ -93,10 +91,13 @@ Derechos por Concesiones o Permisos relativos a la Urbanización y Construcción
 Artículo Decimoquinto
 1. Subdivisiones, loteos y fusiones
 Dice: 2% del avalúo fiscal terreno
-Debe decir: 1 U.T.M.
-8. Aprobación de planos para la ley sobre copropiedad inmobiliaria, por unidad a vender
+Debe decir:
+Item 1.1 Subdivisiones y loteos 2% avalúo fiscal
+Item 1.2 Fusiones 1 cuota ahorro Corvi
+8. Aprobación de planos para la ley sobre copropiedad
+inmobiliaria, por unidad a vender
 Dice: 0,5 U.T.M. por unidad a vender
-Debe decir: 1 U.T.M.
+Debe decir: 1 U.T.M. por unidad a vender
 9. Certificado de número
 Dice: 1 cuota ahorro vivienda
 Debe decir: 0,05 U.T.M.
@@ -107,8 +108,7 @@ previos 0,2 U.T.M.
 13. Certificado de Urbanización:
 Dice: 0,1 U.T.M.
 Debe decir: 0,2 U.T.M.
-15. Zonificación de servicio salud del ambiente
-Dice: 0,2 U.T.M.
+15. Zonificación de servicio salud del ambiente Dice: 0,2 U.T.M.
 Debe decir: 0,3 U.T.M.
 Se agrega un Nº 17:
 "Certificado perfil de calle" 0,1 U.T.M.
@@ -117,15 +117,20 @@ Se agrega un Nº 18:
 Artículo Decimoséptimo
 Modifícase el nombre del ítem Nº 2.1 y fíjase los valores que se indican:
 Dice: Estudio de anteproyectos 3 U.T.M.
-Debe decir: Estudio de anteproyecto hasta
-500 m² 4 U.T.M.
-Modifícase el nombre del ítem Nº 2.2 y fíjase los valores que se indican:
+Debe decir: 2.1 :Estudio de anteproyecto de
+construcción y loteo hasta
+500 m² 4 UTM
+Modifícase el nombre del ítem Nº 2.2 y fíjase los
+valores que se indican:
 Dice: De construcción y loteo 8 U.T.M.
-Debe decir: Construcción y loteo sobre 500 m²
-hasta 3.000 m² 9 U.T.M.
+Debe decir: 2.2 : Estudio de anteproyecto de
+construcción y loteo sobre
+500 m² hasta 3.000 m² 9 UTM
 2.3 Estudio de anteproyecto sobre 3.000 m²
 Dice: 10 U.T.M.
-Debe decir: 12 U.T.M.
+Debe decir: 2.3 : Estudio de anteproyecto de
+construcción y loteo sobre
+3.000 m² 12 UTM
 2. Aprobación conjunto armónico
 Dice: 10 U.T.M.
 Debe decir: 12 U.T.M.
@@ -133,7 +138,7 @@ Modifícase el nombre del ítem 7.a
 Dice: Ordenanza local, plano regulador comunal,
 por ejemplar
 Debe decir: Ordenanza, memoria, plano regulador comunal
-en blanco y negro
+en blanco y negro 1 U.T.M.
 Se agrega un Nº 7.b
 "Ordenanza, memoria plano regulador comunal
 en color" 2 U.T.M.
