@@ -1,1 +1,1 @@
-Artículo 15 bis.- El personal de la Superintendencia se regirá por el Estatuto Administrativo aprobado por la ley N° 18.834 y, en especial, el que cumple funciones lfiscalizadoras, quedará afecto al artículo 156 de dicho texto legal.
+Artículo 15° bis.- DEROGADO
