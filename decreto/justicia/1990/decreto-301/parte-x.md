@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Immanuel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 06 de abril de 1987 y 23 de enero de 1990, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot y don Kamel Saquel Zaror, respectivamente.
