@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República de Chile, transcríbase a los diferentes Departamentos Municipales, dese difusión, aplíquese y archívese.- Gonzalo Augusto Pinto Flores, Alcalde de María Elena.- David M. Zapata Figueroa, Secretario Municipal.
