@@ -1,0 +1,3 @@
+1°. Dispónese la incorporación al N° 1 de la Resolución N° Ex. 2828, de 1988, como adquirentes, de los contribuyentes que en virtud de la citada Resolución se encuentren excepcionados u obtengan la excepción al régimen establecido en ella, de acuerdo a lo señalado en el numeral N° 10 de la parte dispositiva de la misma.
+2°. Como consecuencia de lo anterior, los contribuyentes señalados en el número precedente deberán emitir "facturas de compras", retener, declarar y pagar el Impuesto al Valor Agregado en los términos establecidos en la Resolución N° Ex. 2828, de 1988, por las adquisiciones que realicen.
+3°. La presente Resolución regirá únicamente en el período comprendido entre el día 1º de Febrero y hasta el 15 de Junio de 1989.
