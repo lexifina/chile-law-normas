@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada CORPORACION EDUCACIONAL COLEGIO SAN JUAN EVANGELISTA DE SANTIAGO, con domicilio en Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de veinticinco de octubre de mil novecientos setenta y uno, otorgada ante el Notario de Santiago don Luis Azócar Alvarez.
