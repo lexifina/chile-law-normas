@@ -1,6 +1,6 @@
 # DFL 33: FIJA ESTATUTO DEL PERSONAL DEL MINISTERIO DE RELACIONES EXTERIORES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4168&idVersion=1979-03-22>
-- Date: 1979-03-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de marzo de 1979 (1979-03-22))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4168&idVersion=1979-12-06>
+- Date: 1979-12-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de diciembre de 1979 (1979-12-06))
 - Text layer: html
-- Units: 104
+- Units: 110
