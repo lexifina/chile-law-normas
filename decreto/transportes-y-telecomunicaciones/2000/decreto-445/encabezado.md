@@ -1,4 +1,4 @@
-MODIFICA SERVICIO DE RADIODIFUSION SONORA EN FRECUENCIA MODULADA A MEGANORTE S.A.
+MODIFICA CONCESION DE SERVICIO DE RADIODIFUSION SONORA EN FRECUENCIA MODULADA A MEGANORTE S.A.
 Santiago, 17 de agosto de 2000.- Con esta fecha se ha decretado lo que sigue:
 Núm. 445.- Vistos:
 a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones.
