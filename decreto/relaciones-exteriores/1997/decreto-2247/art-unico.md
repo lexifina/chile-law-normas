@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo sobre Conservación de Hitos en la Frontera Común, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República del Perú el 6 de marzo de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
