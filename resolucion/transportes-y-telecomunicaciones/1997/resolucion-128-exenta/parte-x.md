@@ -1,0 +1,2 @@
+1) Prorróguese, la concesión de la empresa Transportes Tobalaba - Maipú Ltda., para gestionar el servicio Nº 210, por el plazo de 24 meses contados a contar de la fecha de término de la concesión original otorgada por 36 meses que es para estos efectos el día 4 de agosto de 1997, dado que la fecha de toma de razón del acto administrativo aprobatorio del respectivo Contrato Ad Referendúm fue el 4 de agosto de 1994.
+2) La referida prórroga se entiende incorporada a la presente resolución y al Contrato Ad Referéndum celebrado entre las partes.
