@@ -1,0 +1,1 @@
+Art. 3.o Autorízase al Presidente de la República para refundir en un solo texto las disposiciones de las leyes números 4,310 y 4,510, de 11 de Febrero y 28 de Diciembre de 1928, respectivamente, y las de la presente y para dictar el Reglamento correspondiente.
