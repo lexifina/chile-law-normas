@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el DS No. 168 (V. y U.), de 1984, en el sentido de agregar a la letra b) del inciso primero del artículo 28, la siguiente expresión, reemplazando previamente por una coma el punto con que finaliza dicha letra: "la que no podrá ser instalada sobre acequias o cauces de agua.".
