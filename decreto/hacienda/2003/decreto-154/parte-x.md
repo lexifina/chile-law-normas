@@ -1,0 +1,1 @@
+Modifícase el artículo 1º del D.S. (H) Nº 177 de 1997, modificado por D.S. (H) Nº 227, de 2000, en el sentido de sustituir el guarismo "US$40.000.000" por el guarismo "US$100.000.000" y agrégase al final del párrafo primero del artículo 2º "y Centros de Formación Técnica".
