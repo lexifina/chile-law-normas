@@ -1,0 +1,4 @@
+PROYECTO DE LEY QUE MODIFICA DIVERSAS DISPOSICIONES DE LA LEY N°18.933, SOBRE INSTITUCIONES DE SALUD PREVISIONAL El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del artículo 1°, N° 1°, y que por sentencia de 21 de marzo de 1995, declaró:
+1. Que los incisos primero, tercero y quinto del artículo 7°, de la Ley N° 18.933, reemplazado por el N° 1° del artículo 1°, del proyecto remitido, son constitucionales.
+2. Que no corresponde al Tribunal pronunciarse sobre las disposiciones contempladas en los incisos segundo, cuarto, sexto y séptimo de dicho artículo 7°, por versar sobre materias que no son propias de ley orgánica constitucional.
+Santiago, marzo 23 de 1995.- Rafael Larraín Cruz, Secretario.
