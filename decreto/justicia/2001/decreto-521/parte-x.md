@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Filadelfia", que podrá usar el nombre de "O.N.G. Filadelfia", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 151, de fecha 13 de noviembre de 2000, y la escritura pública de fecha 20 de marzo de 2001, otorgados ante el Notario Público de Temuco, don Claudio González Rosas.
