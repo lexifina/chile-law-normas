@@ -1,0 +1,2 @@
+Artículo 22°.- Los afiliados tendrán derecho a percibir la totalidad de los beneficios de orden médico y dental que otorgue el Servicio a contar de la fecha de su ingreso. Asimismo la posibilidad de efectuar compras por intermedio de Bienestar, mediante créditos y descuentos, podrá efectuarse desde la afiliación.
+Los demás beneficios podrán solicitarse sólo tres meses después que el afiliado se incorpore al Servicio.

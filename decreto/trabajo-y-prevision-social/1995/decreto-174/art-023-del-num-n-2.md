@@ -1,0 +1,2 @@
+Artículo 23°.- El derecho a impetrar los beneficios que conceda Bienestar a sus afiliados, caducará luego de transcurrido el plazo de seis meses contados desde la fecha en que ocurrió el hecho constitutivo de la causal que se invoque para solicitarlos.
+En el caso de los funcionarios que se acogen a pensión de retiro, dicho plazo comenzará a regir desde la fecha en que se declare su calidad de pensionado, para los beneficios causados en el período comprendido entre esa época y la de cese de sus funciones.
