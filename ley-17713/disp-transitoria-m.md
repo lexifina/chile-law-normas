@@ -1,0 +1,1 @@
+Artículo M.- Auméntase, a contar del 1.o de Octubre de 1972, en el mismo porcentaje fijado en el artículo A de esta ley, la remuneración máxima establecida en el artículo l.o del DFL. N.o 68, de 1960, y sus modificaciones posteriores.
