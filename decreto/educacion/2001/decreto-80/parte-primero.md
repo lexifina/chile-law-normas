@@ -1,0 +1,1 @@
+Artículo primero: Fíjase el monto de los recursos para pagar el bono docente de $20.000.- de carácter no imponible ni tributable para los profesionales de la educación que cumplen con los requisitos establecidos en el artículo 2º transitorio de la ley Nº 19.715, en la suma de $2.800.000.- miles.
