@@ -1,0 +1,2 @@
+Déjase sin efecto, el Decreto Supremo No. 556, de 27 de Junio de 1991, de Interior, mediante el cual se autorizó al Sr. Sergio Trucco Palacios, ex Alcalde de la I. Municipalidad de Las Condes, para usar privativamente, en el desempeño de sus funciones inherentes a su cargo, el vehículo que ahí se señala.
+Anótese, tómese razón, comuníquese a la I. Municipalidad de Las Condes, a la División de Gobierno Interior y publíquese en el Diario Oficial.
