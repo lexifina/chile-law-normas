@@ -1,6 +1,6 @@
 # Decreto 186 de 1999, Ministerio de Minería: NOMBRA EN EL CARGO DE VICEPRESIDENTE EJECUTIVO SUPLENTE DE LA COMISION CHILENA DEL COBRE A DON PATRICIO ALBERTO CARTAGENA DIAZ
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=139846&idVersion=1999-07-31>
-- Date: 1999-07-31 (LeyChile (BCN), versión «Texto Original» vigente desde el 31 de julio de 1999 (1999-07-31); publicada en el Diario Oficial el 31 de julio de 1999, promulgada el 20 de julio de 1999)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=139846&idVersion=1999-10-18>
+- Date: 1999-10-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de octubre de 1999 (1999-10-18))
 - Text layer: html
 - Units: full text (no article headings found)
