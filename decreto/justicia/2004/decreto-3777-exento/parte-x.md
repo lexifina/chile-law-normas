@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hacienda Chicureo Club", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de diciembre de 2003, 6 de abril, 25 de junio, 1 de julio y 29 de octubre de 2004, todas otorgadas en la Notaría Pública de Santiago, de don Eduardo Avello Concha.
