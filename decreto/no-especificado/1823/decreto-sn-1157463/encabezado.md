@@ -1,0 +1,2 @@
+NOMBRAMIENTO DE INTENDENTE
+Santiago, Febrero 14 de 1823.
