@@ -1,0 +1,3 @@
+Artículo 17: Las nuevas edificaciones que se emplacen en el área urbana deberán contemplar antejardines mínimos de acuerdo a lo especificado para cada zona en la presente ordenanza, pudiendo el propietario optar por una mayor dimensión.
+Los antejardines deberán quedar libres de estacionamientos y obras que cubran el suelo natural, salvo las necesarias para construir, contener o aterrazar el terreno para su propia finalidad.
+Se permitirán construcciones de carácter ligero en el antejardín, de acuerdo al artículo 2.5.8 de la Ordenanza General de Urbanismo y Construcciones, con una altura máxima de 1 piso y coeficiente de ocupación de suelo de un 2% de la superficie del antejardín.

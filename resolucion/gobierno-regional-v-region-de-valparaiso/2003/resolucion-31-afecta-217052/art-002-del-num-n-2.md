@@ -1,0 +1,1 @@
+Artículo 2: El área de aplicación del Plan Regulador Comunal de Santo Domingo corresponde al área urbana comprendida y delimitada por la poligonal cerrada cuya descripción se encuentra en el artículo Nº 6 de esta ordenanza y que constituye el límite urbano.

@@ -1,0 +1,1 @@
+Artículo 32: La normativa de estacionamientos que contempla el presente Plan Regulador Comunal se considera concordante con la reglamentación establecida por el Art. 2.4.1. de la Ordenanza General de Urbanismo y Construcciones.

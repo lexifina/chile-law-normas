@@ -1,0 +1,1 @@
+Artículo 1: Las disposiciones de la siguiente ordenanza contienen las normas referentes a límite urbano, zonificación usos de suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad, las que regirán dentro del área territorial del Plan Regulador graficada en los planos PRCSD-01 Zonificación, PRCSD-02 Vialidad, PRCSD-03 Restricción Aeródromo.

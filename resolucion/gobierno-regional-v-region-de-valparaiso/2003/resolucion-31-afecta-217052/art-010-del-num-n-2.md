@@ -1,0 +1,1 @@
+Artículo 10: Las obras de urbanización destinadas al servicio de un determinado proyecto deberán contar, además de las aprobaciones de los organismos competentes, con la aprobación del Director de Obras Municipales, de acuerdo con lo señalado en el artículo 3.2.1 Capítulo 2, Título III, de la Ordenanza General de Urbanismo y Construcciones.
