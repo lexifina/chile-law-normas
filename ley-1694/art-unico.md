@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta hasta la suma de ciento ochenta mil pesos ($ 180 000) en adquirir para el Estado el sitio i casa ubicados en la Alameda de las Delicias de la ciudad de Santiago, número 175 antiguo.
