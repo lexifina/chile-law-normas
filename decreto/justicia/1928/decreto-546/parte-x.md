@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sección de Retiro de los Empleados de la Sociedad Mauricio Hochschild y Compañía Limitada", con domicilio en Valparaíso; y
+2.o Apruébase los estatutos porque ha de regirse dicha corporación, en los términos de que dan testimonio las escrituras públicas adjuntas, otorgadas ante el Notario de ese departamento, don Francisco Javier Hurtado, el 23 de Junio de 1927 y el 25 de Enero último, respectivamente.
