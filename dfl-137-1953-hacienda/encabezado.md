@@ -1,4 +1,5 @@
-MODIFICA LA LEY N.o 10,343, EN RELACION CON EL PERSONAL DE LOS SERVICIOS DE PRISIONES
+MODIFICA LA LEY N.o 10,343, EN RELACION CON EL PERSONAL
+DE LOS SERVICIOS DE PRISIONES
 Núm. 137.- Santiago, 19 de Junio de 1953.- Teniendo presente la naturaleza especial de los Servicios de Prisiones, que no permite la aplicación de las disposiciones sobre reducción de funcionarios a que se refieren las leyes N.os 9,629 y 10,343, sin grave perjuicio para la buena marcha de la institución;
 Que para la debida marcha de los Servicios es indispensable restituir al Director General de Prisiones la facultad de nombrar y ascender al personal de grado 12.o o inferior, reemplazando la disposición respectiva que se refiere al grado, ya que aquélla es variable;
 Que el actual personal a contrata que se contempla en la Ley de Presupuestos es necesario por cuanto está destinado a atender servicios de carácter permanente, siendo indispensable contemplarlo en la planta de los Servicios;
