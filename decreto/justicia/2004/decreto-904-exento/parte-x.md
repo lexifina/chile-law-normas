@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Estudios e Investigación "Latinoamérica"", que podrá usar también el nombre "O.N.G. Corporación Latinoamérica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimono el instrumento protocolizado bajo el Nº 143, con fecha 30 de octubre de 2003, y las escrituras públicas de fechas 12 y 26 de diciembre de 2003, otorgadas en la Notaría Pública de Santiago, de doña Gladys Pizarro Pizarro.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
