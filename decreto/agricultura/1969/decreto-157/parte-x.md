@@ -1,0 +1,3 @@
+Modifica el decreto supremo N.o 94, ya citado, que aprobó el reglamento para la explotación de maderas de araucaria araucana, en el sentido de que en el artículo 9.o, en su parte resolutiva, se le agrega el siguiente inciso segundo:
+"Las empresas a que se refiere el inciso anterior no podrán continuar explotando araucaria araucana, mientras no presenten y se les apruebe el plan de trabajo a que se refiere el mismo inciso, salvo que sea autorizado expresamente por el Servicio Agrícola y Ganadero, a través de su División Forestal".
+El presente decreto tendrá trámite extraordinario de urgencia, de acuerdo con lo que dispone el artículo 7.o, inciso 10 de la ley N.o 10.336.
