@@ -1,1 +1,0 @@
-Reemplázase en el cuadro contenido en el numeral 2.1 de la resolución exenta Nº 258, citada en el visto, correspondiente al eje Independencia-Gran Avenida, la expresión "Santa María" por la siguiente: "Av. Santos Dumont".
