@@ -1,0 +1,2 @@
+Modifícase el artículo 1º del decreto de Interior Nº 1.507, de 12 de Noviembre de 1968, que dictó el Reglamento de Indemnizaciones para el Servicio de Encomiendas y Certificados, quedando con el siguiente texto:
+"1º.- Cuando se extravíe una pieza recomendada, salvo casos de fuerza mayor, el Servicio pagará al remitente una indemnización igual a la que otorgue el Convenio de la Unión Postal Universal".
