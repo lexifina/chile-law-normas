@@ -1,0 +1,1 @@
+ARTICULO 9° La dirección, supervigilancia y conducción superiores de la Empresa corresponderán a su Directorio, en la forma que señalan los artículos siguientes, en relación con las normas del Párrafo II del presente Título.
