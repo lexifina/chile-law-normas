@@ -1,0 +1,9 @@
+INSTITUYE "PREMIO RAUL SAEZ" Santiago, 14 de noviembre de 1996.- Hoy se decretó lo que sigue:
+Núm. 315.- Vistos: Lo dispuesto en el Decreto Exento N° 1 del Ministerio de Minería, de 1993; el Decreto con Fuerza de Ley N° 302, de 1960, del Ministerio de Hacienda y sus modificaciones posteriores, el artículo 32 N° 8 de la Constitución Política de la República, y Considerando:
+1.- Que al Ministerio de Minería le corresponde la planificación y ejecución de la política de fomento minero, de acuerdo a lo dispuesto en el Decreto con Fuerza de Ley N° 302, del Ministerio de Hacienda, de 1960.
+2.- Que la ingeniería -interfase entre la investigación tecnológica y su materialización práctica- participa como actor fundamental en todas las etapas de los procesos productivos, desde la concepción de los mismos, su diseño global y construcción, hasta su operación, gestión y mantención.
+3.- Que esta disciplina constituye la instancia clave de cada proyecto, que posibilita que la industria local pueda acceder al proceso competitivo, para abastecer dichos proyectos.
+4.- Que dentro de este contexto, y con el fin de dar un justo estímulo y legítimo incentivo a todos aquellos proyectos de inversión minera que durante su desarrollo, ejecución y mantención, promuevan y se abastezcan de la industria e ingeniería nacional, el Ministerio de Minería, por Decreto Exento N° 1, de 1993, estableció las bases para el otorgamiento del galardón denominado "Premio Raúl Sáez", en honra al pensamiento del ingeniero don Raúl Sáez.
+5.- Que dicho premio se instituye con el fin de fomentar la utilización y suministro de bienes y servicios de la industria nacional en proyectos de inversión minera, como una forma de impulsar su crecimiento y desarrollar su potencial exportador.
+6.- Que atendido lo anterior, para estos efectos se ha estimado conveniente aprobar y actualizar la normativa existente.
+D e c r e t o:
