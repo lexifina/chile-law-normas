@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 83 de 2001, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a incorporarle el siguiente numeral 4.-:
+4. Con respecto a la señal reglamentaria (RO-13) y las señales informativas (IO-7a), (IO-7b) y (IO-7c) en las cuales se utilice la palabra Vía, en su reemplazo se podrá usar la palabra Calzada según sea el caso, de acuerdo a las definiciones del artículo 2º de la ley Nº 18.290.
