@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente IX Región, al Sr. Gobernador Provincial de Malleco, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Departamentos Municipales y archívese.- Nelly Gallegos Pereira, Alcalde.- Gastón Mella Arzola, Secretario.
