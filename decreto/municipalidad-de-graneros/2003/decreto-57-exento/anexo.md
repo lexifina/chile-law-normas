@@ -1,0 +1,3 @@
+ACUERDO
+El Concejo de la I. Municipalidad de Graneros, acordó en sesión extraordinaria de fecha 30 de diciembre del 2002, por unanimidad de los Concejales Sres. Juan Pablo Díaz Burgos, Alcalde; Iñaki Busto Berasaluce, Nelson Osorio Carvajal, Claudio Segovia Cofré, Joaquín Fuenzalida Sánchez y Alfredo Carboni Moreno, la aprobación del Catastro de Polígonos Urbanos correspondientes a los Villorrios de: Nuevos Campos, Santa Margarita, El Maitén, Hijuela Larga, La Cabaña, Los Romeros, La Soledad, Las Higueras, Los Graneros de Santa Julia, Santa Julia Poniente-La Ballica, Las Mercedes, Cuarta Hijuela, El Arrozal, Callejón Las Rosas-Tuniche y Tuniche.-
+Secretario Municipal (S).
