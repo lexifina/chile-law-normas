@@ -1,0 +1,10 @@
+FIJA LA OBLIGACION DE EMITIR BOLETAS POR LAS VENTAS Y SERVICIOS MENORES NO DOCUMENTADAS
+Santiago, 07 de Enero de 1988.- Hoy se ha resuelto lo que sigue:
+Núm. 22 Ex.- Visto: La facultad que confiere a esta Dirección Nacional el inciso segundo del artículo 53º, del Decreto Ley Nº 825, de 1974, sobre Impuesto a las Ventas y Servicios, introducido por el Nº 3, del artículo 4º, de la Ley Nº 18.682, publicada en el Diario Oficial de 31 de diciembre de 1987, y
+Considerando
+1º.- Que de acuerdo con lo dispuesto en los artículos 52º y 53º del Decreto Ley Nº 825, sobre Impuesto a las Ventas y Servicios, las personas que celebren cualquier contrato o convención de los mencionados en los Títulos II y III, de dicho cuerpo legal, están obligadas a emitir boletas, "aun cuando en la venta de los productos o prestación de los servicios no se apliquen los impuestos de esta ley, incluso cuando se trate de convenciones que versen sobre bienes o servicios exentos de dichos impuestos";
+2º.- Que el inciso cuarto del artículo 88", del Código Tributario, Decreto Ley Nº 830, de 1974, faculta también a esta Dirección Nacional, para fijar un monto mínimo por el cual deben emitirse las boletas de ventas y servicios, facultad que se encuentra en aplicación;
+3º.- Que el inciso segundo del artículo 53º, citado en el considerando 1º, permite a esta Dirección, exigir a los contribuyentes del Impuesto a las Ventas y Servicios, "que emitan diariamente una boleta con la última numeración del día, por el valor total de las ventas o servicios realizados por montos inferiores al mínimo por el cual deben emitirse las boletas";
+4º.- Que la misma disposición referida anteriormente, dispone que tanto el original como el duplicado del documento a emitir diariamente deberán mantenerse en el negocio o establecimiento para los efectos del control que disponga este Servicio y su anotación en el libro de Ventas diarias;
+5º.- Considerando además, las facultades dispuestas en la letra A), del artículo 6º, del Código Tributario,
+Se resuelve:
