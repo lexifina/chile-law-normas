@@ -1,0 +1,2 @@
+1.- Desígnase a don Luis Gonzalo Navarrete Muñoz, RUN 7.058.431-K, como Subsecretario de Salud, en calidad de titular, en el Ministerio de Salud, a contar del 14 de enero del 2002.
+2.- El Sr. Navarrete Muñoz, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto, se desempeñó como Director del Instituto de Salud Pública hasta el 31 de julio del 2001.
