@@ -1,0 +1,2 @@
+Artículo trece
+Las Altas Partes Contratantes, se comprometen a facilitar los trabajos de la Comisión de Conciliación y, en particular, a asegurar a ésta la asistencia de sus miembros competentes, a proporcionarle, en cuanto sea posible, todos los documentos e informaciones útiles y a tomar las medidas necesarias que permitan a la Comisión a proceder en su territorio a la citación y audiencia de testigos o de peritos y a los transportes en los lugares de ésa.
