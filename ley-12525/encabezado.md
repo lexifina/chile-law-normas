@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPÚBLICA PARA QUE OTORGUE A LA EMPRESA DE FERROCARRILES DEL ESTADO EL APORTE EXTRAORDINARIO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
