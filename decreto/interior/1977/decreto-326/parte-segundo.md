@@ -1,0 +1,1 @@
+Artículo segundo: Decláranse zona seca los distritos Nºs 10, Queuco; 11, Trapa Trapa, y 12, Los Notros, de la comuna de Santa Bárbara, provincia de Bío-Bío, por el período de un año, a contar de la vigencia del presente decreto.
