@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de veinticinco mil pesos al ítem 1 de la partida 15 del presupuesto de Relaciones Exteriores, que consulta fondos para espensas de establecimiento, gastos de viaje, comisiones i promociones de empleados diplomáticos i consulares durante el año.
