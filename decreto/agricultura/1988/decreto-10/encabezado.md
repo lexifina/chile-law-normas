@@ -1,0 +1,8 @@
+DESIGNA NUEVA COMISION LIQUIDADORA DE LA COOPERATIVA DE REFORMA AGRARIA MIXTA "TAHUINCO LIMITADA", DE COQUIMBO, Y LE OTORGA PLAZO QUE INDICA
+Santiago, 12 de Enero de 1988.- Hoy se decretó lo que sigue:
+Núm. 10.- Visto: El oficio No. 8.008, de 1987, del Servicio Agrícola y Ganadero, el artículo 87 de la ley No. 16.640, modificado por el artículo 3° del decreto ley No. 1.272, de 1975; los artículos 32, No. 8, y 35 de la Constitución Política del Estado, y
+Considerando:
+Que por decreto No. 335, de 1980, de este Ministerio, se disolvió la Cooperativa de Reforma Agraria Mixta "Tahuinco Limitada", de la Región de Coquimbo, se aprobaron los proyectos de parcelación y de liquidación y se designó la Comisión Liquidadora encargada de proceder a la liquidación en conformidad con los proyectos aprobados.
+Que los socios de la cooperativa, con la aprobación de los organismos técnicos de esta Secretaría de Estado, han acordado modificar el proyecto de parcelación, con el propósito de distribuir cuarenta terrenos denominados complementos de parcelas" entre cien socios.
+Que, en tanto se concluye el nuevo proyecto de parcelación, es necesario que esté en funciones una Comisión Liquidadora habilitada para representar a la cooperativa en actos propios del proceso de liquidación, en especial ante el Servicio de Impuestos Internos y ante la Tesorería General de la República en relación con deudas que la cooperativa mantiene con el Fisco. Asimismo, procede que esta Comisión regularice o perfeccione ventas y donaciones de terrenos aprobadas por la Asamblea de Socios, que no serán afectadas por la modificación del proyecto de parcelación,
+Decreto:
