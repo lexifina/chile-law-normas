@@ -1,0 +1,6 @@
+DECLARA MONUMENTOS NACIONALES AL PALACIO PEREIRA Y AL PALACIO DE LA EX NUNCIATURA APOSTÓLICA
+Núm. 1.185.- Santiago, 26 de Noviembre de 1974.- Vistos y teniendo presente:
+a) El acuerdo de 8 de Noviembre de 1972, ratificado por acuerdo de 6 de Noviembre de 1974, del Consejo de Monumentos Nacionales, en el sentido de declarar monumentos nacionales al edificio del Palacio Pereira y al edificio de la ex Nunciatura Apostólica;
+b) Los méritos artísticos y arquitectónicos de ambos edificios, y
+c) Lo dispuesto en la Ley N.o 17.288, dicto el siguiente:
+Decreto:
