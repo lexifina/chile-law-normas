@@ -1,0 +1,1 @@
+Segundo: El Monumento Natural Lahuen Ñadi quedará bajo tuición y administración de la Corporación Nacional Forestal, la que, además, deberá proceder a archivar el plano correspondiente que en este acto se aprueba.
