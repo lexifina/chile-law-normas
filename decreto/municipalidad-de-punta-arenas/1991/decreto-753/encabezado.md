@@ -1,0 +1,4 @@
+MODIFICA DECRETO ALCALDICIO No. 84, DE 1990
+Núm. 753.- Punta Arenas, 3 septiembre de 1991.- (Sección "B"). Vistos: El Decreto Alcaldicio 084 de fecha 29 de enero de 1990, que establece Ordenanza Local de Derechos por Concesiones de Permisos o Servicios Municipales; el Oficio Ordinario No. 141 de fecha 26 de abril de 1991, del Señor Administrador del Cementerio Municipal de Punta Arenas; el Certificado No. 186 de fecha 15 de mayo de 1991, de la Sesión Ordinaria No. 58 del Consejo de Desarrollo Comunal, Acuerdo No. 260; lo dispuesto en el Dictamen de la Contraloría General de la República No. 007858 de fecha 27 de marzo de 1991, la creación de nuevos servicios en el Cementerio Municipal de Punta Arenas; las atribuciones que me confiere la Ley No.
+18.096 de 1982, sobre Traspaso de los Cementerios a las Municipalidades; la Ley No. 18.695 de fecha 31 de marzo de 1988 y el Decreto Supremo No. 230 de fecha 11 de marzo de 1990, del Ministerio del Interior;
+Decreto:
