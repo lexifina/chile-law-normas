@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Reglas Modelo de Procedimiento para el Capítulo N del Tratado de Libre Comercio con Canadá, a los efectos de resolver las controversias contempladas en dicho Capítulo, adoptadas por la Comisión de Libre Comercio mediante la Decisión Nº 1, de 4 de noviembre de 1999; cúmplanse y publíquese copia autorizada de su texto en el Diario Oficial.
