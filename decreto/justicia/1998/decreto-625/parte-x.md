@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Congregación del Reino de Dios de Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas, 11 de noviembre de 1997, 26 de febrero, 17 de abril, y 13 de mayo de 1998, otorgadas ante el Notario Público de Santiago, don Roberto Bennett Urzúa, Suplente del titular don René Benavente Cash, la primera y ante este último las restantes.
