@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DE LA LEY Nº 19.532, QUE CREA EL REGIMEN DE JORNADA ESCOLAR COMPLETA DIURNA Y DICTA NORMAS PARA SU APLICACION
+Núm. 755.- Santiago, 23 de diciembre de 1997.- Visto: Lo dispuesto en la ley Nº 18.956; ley Nº 18.962, Orgánica Constitucional de Enseñanza; ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; ley Nº 19.532, que Crea el Régimen de Jornada Escolar Completa Diurna y Dicta Normas para su Aplicación; y los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile; y,
+Considerando: Que la ley Nº 19.532 ha legislado sobre el régimen de jornada escolar completa diurna y ha establecido normas de carácter general, por lo que resulta necesario reglamentarla con normas afines a su espíritu para su acertada aplicación,
+D e c r e t o:
