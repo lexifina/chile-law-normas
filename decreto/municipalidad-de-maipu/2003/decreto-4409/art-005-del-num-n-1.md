@@ -1,0 +1,1 @@
+Artículo 5º: Para postular al FONDEVE la organización comunitaria deberá comprometer un aporte al proyecto, en dinero efectivo o en otras prestaciones, cuyo monto no sea inferior al 10% del costo del proyecto.

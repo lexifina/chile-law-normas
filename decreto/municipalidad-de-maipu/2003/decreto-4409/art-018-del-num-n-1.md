@@ -1,0 +1,1 @@
+Artículo 18º: La Municipalidad a través de la Dirección de Desarrollo Comunitario, supervisará la adecuada ejecución del proyecto social, el estado de avance de los mismos y la correcta utilización de los fondos.

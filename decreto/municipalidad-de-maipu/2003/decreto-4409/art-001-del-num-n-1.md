@@ -1,0 +1,1 @@
+Artículo 1º: Este reglamento tiene por objeto, en conformidad a lo dispuesto en el artículo 45º de la ley Nº 19.418, establecer normas para la implementación y funcionamiento del "Fondo de Desarrollo Vecinal".

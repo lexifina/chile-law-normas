@@ -1,0 +1,1 @@
+Artículo 8º: Si el proyecto considera la ejecución de construcciones, mejoramientos o ampliaciones de infraestructura comunitaria, la organización postulante deberá acreditar el título por el cual tiene la posesión del inmueble, sea ésta en dominio, comodato o permiso de uso.
