@@ -1,0 +1,1 @@
+Nómbrase Ministro de Relaciones Exteriores Subrogante a don Francisco Vidal Salinas, Ministro Secretario General de Gobierno, por el término de 5 días, a contar del 20 al 24 de septiembre del año 2004.
