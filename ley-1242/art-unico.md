@@ -1,0 +1,1 @@
+Artículo único. Fíjase en tres mil pesos anuales, a contar desde el 1.° de junio del presente año, el sueldo del tesorero fiscal de Magallanes, el cual tendrá a su cargo la contabilidad especial de los terrenos de colonizacion.
