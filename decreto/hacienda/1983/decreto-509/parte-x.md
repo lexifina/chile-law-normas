@@ -1,0 +1,3 @@
+La base imponible para calcular los pagos provisionales mensuales que con arreglo a la letra b) del artículo 84° de la Ley sobre Impuesto a la Renta corresponde efectuar a los Notarios, se determinará deduciendo del total de los derechos que obtienen del público el monto de las remuneraciones brutas que en el mes respectivo deban destinar al pago de su personal.
+Esta disposición regirá a contar de los ingresos y remuneraciones correspondientes al mes de Enero del presente año.
+Las cantidades que por aplicación de lo dispuesto en este decreto resulten pagadas en exceso, tendrán el carácter de pagos provisionales conforme a lo establecido en el artículo 88 de la Ley sobre Impuesto a la Renta.
