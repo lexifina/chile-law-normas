@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Asociación Científica y Técnica de Chile", que podrá usar la sigla "ACYT", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de septiembre de 2000 y 17 de julio de 2002, otorgadas en las Notarías Públicas de La Cisterna, de don Juan Luis Saiz del Campo, la primera, y de Santiago, de doña Elena Torres Seguel, la segunda.
