@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los Estatutos del Centro de Madres "EMPART", Unidad Vecinal 32 (ex 25), Comuna de Ñuñoa, aprobados por Decreto Supremo de Interior 1638 de 1971, Diario Oficial 28,114 de 1971, Exp. 5287, Región Metropolitana.

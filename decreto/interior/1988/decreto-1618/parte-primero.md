@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los Estatutos del Centro de Madres "Los Jardines", Unidad Vecinal N° 23 (ex 16), comuna de Ñuñoa, aprobados por Decreto Supremo de Interior 1101 de 1982, Diario Oficial 31.381 de 1982, Región Metropolitana.
