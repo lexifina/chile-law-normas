@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese a don Luis Nordenflycht, Pro-Secretario de Comisiones de la Cámara de Diputados, derecho a jubilar con una pension equivalente a las veintidos cuarentavas partes del sueldo i gratificacion percibidos por él en el año 1910.
