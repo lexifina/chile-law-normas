@@ -1,0 +1,1 @@
+Artículo 2º.- Mientras se completa la aplicación del presente Reglamento, señalada en el artículo 1º transitorio, el resto de los establecimientos de Educación General Básica y Media Humanístico Científica y Técnico Profesional continuarán rigiéndose por las disposiciones del decreto 164/74 y sus modificaciones, y Nº 440/75, respectivamente.
