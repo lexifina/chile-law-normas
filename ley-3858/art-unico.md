@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República, pora invertir hasta la suma de doscientos mil pesos ($ 200,000) oro de dieciocho peniques, en los gastos que demande la concurrencia de Chile a las próximas Conferencias Chileno-Peruanas de Washington.
