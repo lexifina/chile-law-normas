@@ -1,0 +1,3 @@
+1.- Promúlgase la aprobación de la Modificación del Plan Regulador Comunal de Santa Cruz, según consta en Ordenanza Local, Memoria Explicativa y Plano.
+2.- Remítase copia autorizada de la presente resolución, a la Municipalidad de Santa Cruz, para que junto a la ordenanza Local correspondiente, sea íntegramente publicada por una vez en el "Diario Oficial" de la República de Chile y publicada en extracto, en algún diario de mayor circulación de la comuna.
+3.- Remítase el Plano correspondiente a la Municipalidad de Santa Cruz, a fin de que ésta proceda a archivarlo en el Conservador de Bienes Raíces correspondiente. Asimismo, remítase copia de resolución y de Plano respectivo a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Sexta Región.
