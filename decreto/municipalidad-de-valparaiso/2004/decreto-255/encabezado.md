@@ -1,0 +1,3 @@
+POSTERGA PERMISOS DE CONSTRUCCION DE EDIFICIOS O AMPLIACIONES QUE EXCEDAN ALTURA QUE SEÑALA
+Núm. 255.- Valparaíso, 10 de marzo de 2004.- Vistos: Los Acuerdos Nº 5 y 6 del Concejo Municipal de Valparaíso adoptado en su Tercera Sesión Extraordinaria celebrada el 26 de enero de 2004; el Ordinario Nº 0379 de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso de 4 de marzo de 2004; el artículo 117 de la Ley General de Urbanismo y Construcciones; la ley Nº 18.695; la resolución Nº 55, de 31 de enero de 1992 de la Contraloría General de la República; el decreto alcaldicio Nº 1.313 de 6 de diciembre de 2000 y en mi calidad de Alcalde de Valparaíso,
+Decreto:
