@@ -1,0 +1,1 @@
+Por tanto, y en uso de las facultades que me confiere la parte 16 del artículo 72, de la Constitución Política del Estado, dispongo y mando que dichos instrumentos se cumplan y lleven a cabo como leyes de la República, a partir de las fechas de vigencia que en los mismos se establecen.
