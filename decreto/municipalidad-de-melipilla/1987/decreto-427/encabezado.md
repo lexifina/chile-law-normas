@@ -1,0 +1,4 @@
+MODIFICA DECRETO ALCALDICIO No. 163, DE 1986
+Melipilla, 19 de Diciembre de 1986.- La Alcaldía decretó hoy lo siguiente:
+Núm. 427.- Vistos: Lo dispuesto en los artículos 42°, No. l y 43° del DL No. 3.063 de 1979; artículo 116° del DFL No. 458 de 1976, Ley General de Urbanismo y Construcciones; artículo 16° y siguientes de la Ordenanza General de Construcciones y Urbanismo; el Decreto Alcaldicio No. 318 del 30.12.85 Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos o Servicios; la necesidad de propender a la reconstrucción de las viviendas de la Comuna de Melipilla, por los daños ocasionados por el sismo del 03.03.85; las peticiones de diversos organismos de la comunidad; el Decreto Alcaldicio No. 163 del 11.06.86; y las atribuciones que me otorga el DL No. 1.289 de 1976, Orgánico de Municipios y Administración Comunal, se dicta el siguiente:
+Decreto:
