@@ -1,1 +1,11 @@
-Artículo 11°.- El Servicio podrá celebrar y financiar la fiesta de Navidad, para los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan.
+Artículo 11°.- Beneficios Facultativos:
+El Servicio de Bienestar propenderá al progreso social, psicológico, cultural, habitacional, recreativo y educacional de sus beneficiarios. Con este objeto, siempre que sus recursos lo permitan, podrá:
+. Financiar o ayudar a financiar eventos culturales, deportivos, recreativos, inmuebles y actividades vacacionales y cualquier otra actividad que propenda a los fines señalados;
+. Asesorar, otorgar ayuda y firma, a través de la autoridad superior de la institución, convenios de cooperación con las organizaciones que con tales fines se formen en la institución, y que sean de carácter social, deportivo, recreativos, educacional y/o cultural, que beneficien directamente a sus afiliados y en general utilizar el máximo de los recursos y facilidades que otras entidades o la comunidad puedan proporcionarle;
+. El Servicio de Bienestar podrá, además, administrar colonias, refugios, casas de huésped u otros inmuebles para el uso de sus beneficiarios, quedando expresamente excluidas de dicha facultad la de contratar personal, la que le corresponderá a la Institución.
+Asimismo podrá celebrar convenios con otros Servicios de Bienestar con el objeto de que sus afiliados puedan hacer uso de los inmuebles que administren;
+. Becas de estudios: El Servicio de Bienestar podrá otorgar, en caso de extrema necesidad económica calificada como tal por el Consejo Administrativo, becas de estudio destinadas a complementar los gastos derivados de la educación de un afiliado o sus hijos causantes de asignación familiar;
+. Participar en la organización y/o financiamiento de la celebración de las festividades aniversarias del Servicio, Año Nuevo, Fiestas Patrias, Día de la Secretaria, Día de la Mujer y otros que el Consejo Administrativo del Servicio de Bienestar determine;
+. Celebración de Navidad, colaborando tanto en la organización propia como en el financiamiento total o parcial de la misma y de los obsequios para los afiliados y/o sus hijos legalmente reconocidos.
+El Consejo Administrativo, mediante acuerdo, será quien fijará los rangos de edad para el otorgamiento del beneficio de Navidad.
+El Consejo Administrativo, mediante acuerdo, podrá establecer las exigencias relativas a certificados, comprobantes, antecedentes y/o fijar montos que estime necesarios para el otorgamiento de los beneficios que se indican precedentemente.
