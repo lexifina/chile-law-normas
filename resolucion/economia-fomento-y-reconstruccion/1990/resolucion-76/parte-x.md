@@ -1,0 +1,1 @@
+Apruébase la reforma de los estatutos de la Cooperativa Agrícola Lechera Santiago Limitada, cuya existencia fue autorizada por el decreto supremo No. 1795, de 1935, del Ministerio de Agricultura, en los términos de que da testimonio la escritura pública suscrita con fecha 26 de febrero de 1990, ante el Notario Público de Santiago don Andrés Rubio Flores.
