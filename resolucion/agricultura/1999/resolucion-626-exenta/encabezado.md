@@ -1,0 +1,4 @@
+ACTUALIZA EXIGENCIAS SANITARIAS PARA LA INTERNACION DE BOVINOS Y DE PRODUCTOS DE ORIGEN BOVINO DESDE PAISES AFECTADOS POR ENCEFALOPATIA ESPONGIFORME BOVINA
+Núm. 626 exenta.- Santiago, 3 de marzo de 1999.- Vistos: Las facultades conferidas por la ley Nº 18.755; el artículo 3º del DFL. RRA. Nº 16 de 1963 que, para la internación de animales y productos pecuarios, dispone cumplir las exigencias de orden sanitario que se especifique en cada caso, y la ley Nº 18.164;
+Considerando: Que la Encefalopatía Espongiforme Bovina (BSE) es una enfermedad que tiene gran impacto en las prácticas de producción y en el comercio de animales, productos y subproductos. Que Chile se encuentra libre de esta enfermedad, y que el S.A.G. tiene establecido un plan de prevención del ingreso de esta enfermedad desde 1990, el que, a la luz de la información actual, es necesario actualizar.
+R e s u e l v o:
