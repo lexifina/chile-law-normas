@@ -1,0 +1,1 @@
+Artículo transitorio.- Decláranse ajustadas a derecho las legitimaciones efectuadas por instrumento público con arreglo al artículo 208 del Código Civil, en el período comprendido entre el 3 de junio de 1981 y la entrada en vigencia de esta ley, cualquiera que sea la fecha de su otorgamiento.".
