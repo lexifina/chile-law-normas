@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION Nº 1.557 EXENTA, DE 1997, Y FIJA VALORES QUE INDICA
+(Resolución)
+Núm. 2.477 exenta.- Santiago, noviembre 24 de 1997.- Vistos y Considerando: El D.F.L. Nº 10, de 1981, y el artículo 5º del Decreto Nº 21, de 1997, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias; la resolución exenta Nº 1.557, de 1997, de la Empresa de Correos de Chile, que fijó las tarifas del Servicio de Encomienda Expresa Nacional denominado Ultracom; el Acuerdo Nº 101/97 de 20 de octubre de 1997, del Directorio de esta Empresa de Correos; la Resolución Nº 520, de 1996, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las Resoluciones Nºs. 233, de 1994 y 1.861 de 1995, ambas de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+R e s o l u c i ó n:
