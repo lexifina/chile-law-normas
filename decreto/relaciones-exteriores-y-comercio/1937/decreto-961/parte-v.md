@@ -1,0 +1,2 @@
+ARTICULO V
+Llenadas estas formalidades se concederá al interesado los derechos y privilegios inherentes a los exámenes o grados que se trata de hacer valer; o bien se le concederá la autorización para el ejercicio de su profesión por las corporaciones, funcionarios o Tribunales a quienes las leyes de cada país asignan la facultad de expedir los títulos respectivos caso de que se trate de algunos de los títulos profesionales enumerados en el Artículo III de la presente Convención
