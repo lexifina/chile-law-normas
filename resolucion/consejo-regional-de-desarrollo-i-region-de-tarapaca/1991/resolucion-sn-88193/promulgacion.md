@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese en su oportunidad.- Máximo Cayo Villarroel, Intendente Regional de Tarapacá (S), Presidente Comisión (S).- Hernán Sánchez Marre, Ministro, I. Corte de Apelaciones de Iquique.- Hugo Carmona Romo, Contralor Regional de Tarapacá, Contraloría General de la República.
