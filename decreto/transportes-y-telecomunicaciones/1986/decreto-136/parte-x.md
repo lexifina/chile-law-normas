@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo, hasta el 11 de Julio de 1987, para que Servicios Integrados de Comunicaciones Limitada, inicie el Servicio Público Móvil a través de Repetidora Comunitaria en la Región Metropolitana, que le fuera concedido por Decreto Supremo No. 76 de fecha 29 de Mayo de 1985, del Ministerio de Transportes y Telecomunicaciones.
