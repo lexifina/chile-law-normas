@@ -1,0 +1,3 @@
+1º.- Desígnase en Comisión de Servicio al Director General de Aguas, Jefe Superior de Servicio, Grado 2º de la Escala Unica de Sueldos, con residencia en Santiago para desempeñarse en la Subsecretaría de Obras Públicas cada vez que el Subsecretario titular de ese Servicio y los subrogantes de ese cargo, estén impedidos para ejercer, por cualquier causa dicha plaza.
+2º.- Desígnase, tercer Subrogante del Subsecretario de Obras Públicas, al Director General de aguas, en los casos en que se refiere el numeral anterior.
+3º.- Por razones de buen servicio, el presente Decreto regirá a contar de esta fecha.
