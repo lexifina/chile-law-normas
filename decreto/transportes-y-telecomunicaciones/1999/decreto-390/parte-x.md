@@ -1,0 +1,1 @@
+Certifícase, por vencimiento del plazo, la extinción de la concesión de Radiodifusión Sonora en Mínima Cobertura para la comuna de San Antonio, señal distintiva XQB-157, otorgada al Centro Cultural y de Comunicación Radiofónica Solidaridad de San Antonio, por decreto supremo Nº 80, de 21.03.96, del Ministerio de Transportes y Telecomunicaciones.
