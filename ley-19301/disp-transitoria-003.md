@@ -1,0 +1,1 @@
+Artículo tercero.- Las Cámaras de Compensación en actual funcionamiento, dispondrán de un plazo de seis meses a contar de la fecha de publicación de esta ley, para adecuar sus estatutos y reglamentos a las disposiciones del Título XIX.
