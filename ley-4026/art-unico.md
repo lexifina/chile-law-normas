@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cien mil pesos ($ 100,000) en moneda corriente en los gastos que demande la próxima visita al pais de la Embajada Especial Italiana que viaja a bordo de la nave "Italia".
