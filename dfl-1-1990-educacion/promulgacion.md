@@ -1,0 +1,2 @@
+Tómese razón publíquese en el Diario Oficial e insértese en la recopilación oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Martín Costabal Llona, Ministro de Hacienda.- Carlos Francisco Cáceres C., Ministro del Interior.- René Salamé Martin, Ministro de Educación Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- René Allard Neumann, Subsecretario de Educación.
