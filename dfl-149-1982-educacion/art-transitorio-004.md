@@ -1,0 +1,1 @@
+Artículo 4°.- Los reglamentos que se dicten y los acuerdos que adopten los cuerpos colegiados, en conformidad a las normas eatablecidas en este Estatuto, regirán desde la fecha que los mismos reglamentos o acuerdos señalen.
