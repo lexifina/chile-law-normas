@@ -1,0 +1,1 @@
+Artículo único.- Autorízase el desembarque de la especie Merluza común (Merluccius gayi) como fauna acompañante en la pesca dirigida al recurso Raya (Raja spp.), en el litoral comprendido entre el límite norte de la VIII Región y el paralelo 41°28,6' L.S., en un porcentaje máximo de un 1,0% de la captura total, medida en peso, por viaje de pesca.
