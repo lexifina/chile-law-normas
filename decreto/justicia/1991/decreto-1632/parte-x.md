@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Empleados Municipales de Vallenar" con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 06 de Diciembre de 1990 y 06 de Agosto de 1991, otorgadas ante el Notario Público de Vallenar, don Hernán Zúñiga Acevedo.
