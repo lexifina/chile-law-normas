@@ -1,1 +1,0 @@
-- José Alamo Tuma, Alcalde.- Víctor Carvajal Villarroel, Secretario Municipal.
