@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de la República Federal de Alemania sobre el proyecto "Gestión Ambiental Regional en la IX Región", adoptado por Cambio de Notas de fechas 6 de enero y 13 de marzo de 1998; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
