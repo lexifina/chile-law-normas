@@ -1,0 +1,3 @@
+1º Concédese personalidad jurídica a la corporación denominada "Cuerpo de Bomberos de Quilpué", con domicilio en dicha localidad, del departamento de Valparaíso;
+2º Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos de que dan constancia las escrituras públicas otorgadas ante el notario de Limache, don Manuel Ponce de León Gotterbarm, con fecha doce de Noviembre de mil novecientos cincuenta y seis, y ante el notario de Valparaíso, don Atilio Ramírez Alvarado, con fecha treinta y uno de Marzo del presente año, y
+3º Queda prohibido en el local social el expendio de bebidas alcohólicas.
