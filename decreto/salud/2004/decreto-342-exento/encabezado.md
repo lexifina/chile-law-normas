@@ -1,0 +1,3 @@
+INCORPORA LOS PRODUCTOS QUE INDICA AL REGIMEN DE CONTROL SANITARIO
+Núm. 342 exento.- Santiago, 12 de mayo de 2004.- Visto: lo solicitado por el Instituto de Salud Pública de Chile por Ord. Nº 5.600 de 2002, lo dispuesto en los artículos 1º, 2º, 3º, 101 y en el Libro Décimo del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en el decreto Nº 825 de 1998, del Ministerio de Salud, que aprueba el Reglamento de Control de Productos y Elementos de Uso Médico; en el decreto Nº 602 de 1999 del Ministerio de Salud; en la resolución Nº 520 de 1996, de la Contraloría General de la República y en los artículos 1º, 4º y 6º del decreto ley Nº 2.763 de 1979,
+D e c r e t o:
