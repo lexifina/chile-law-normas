@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre la República de Chile y la República de Panamá para la Promoción y Protección Recíproca de las Inversiones, suscrito el 8 de noviembre de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
