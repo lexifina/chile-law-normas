@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo de la Educación Ernesto Livacic", que podrá usar la sigla "Fundel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de marzo de 2002 y 6 de febrero de 2003, otorgadas ante el Notario Público de Santiago, don Sergio Carmona Barrales.
