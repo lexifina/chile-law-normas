@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese.- Por ordel del Presidente de la República.- Jorge Marshall Rivera, Ministro de Economía, Fomento y Reconstrucción.- Belisario Velasco Barahona, Ministro del Interior (S). Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Alvaro Briones Ramírez, Subsecretario de Economía, Fomento y Reconstrucción.
