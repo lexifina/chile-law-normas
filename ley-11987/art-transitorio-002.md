@@ -1,0 +1,1 @@
+Artículo 2. Una vez producidas las cinco vacantes en conformidad con el artículo anterior, la planta definitiva quedará compuesta de cuatro Inspectores Visitadores que continuarán en funciones con las remuneraciones asignadas en la 5a. categoría.

@@ -1,0 +1,1 @@
+Artículo 4. Los Oficiales Civiles Adjuntos que a la fecha de la promulgación de la presente ley hubieren cumplido más de dos años de subrogaciones podrán ser nombrados en propiedad, sin que necesiten acreditar otro requisito.

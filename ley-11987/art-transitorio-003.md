@@ -1,0 +1,1 @@
+Artículo 3. Los cargos de Subdirector General- Abogado y de Jefe del Departamento Jurídico reemplazan a los de Secretario General-Abogado y Fiscal, respectivamente, y continuarán siendo desempeñados por los titulares de estos últimos.
