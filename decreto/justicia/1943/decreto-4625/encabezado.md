@@ -1,0 +1,3 @@
+FIJA REQUISITOS QUE DEBERAN CUMPLIR LOS CUERPOS DE BOMBEROS QUE SE ORGANICEN EN EL PAIS
+Núm. 4,625.- Santiago, 22 de Diciembre de 1943.- Vistos estos antecedentes,
+Decreto:
