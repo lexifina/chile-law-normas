@@ -1,0 +1,1 @@
+Artículo 55: La boleta o factura sólo podrá incluir cargos por el servicio de gas y servicios afines. Las demás prestaciones que realice la empresa deberán ser cobradas por medios distintos de la boleta o factura asociada al servicio de gas, salvo autorización escrita del cliente o consumidor.

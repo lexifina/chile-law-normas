@@ -1,0 +1,1 @@
+Artículo 74: Una concesionaria no podrá suspender el suministro de gas a los hospitales y cárceles por falta de pago, sin perjuicio de la acción ejecutiva que podrá ejercer invocando como título una declaración jurada ante notario, en la cual se indique que existen dos o más boletas o facturas impagas.

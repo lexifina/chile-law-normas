@@ -1,0 +1,5 @@
+Artículo 8º: Sin perjuicio de lo indicado en el artículo 6º, las empresas deberán regirse por la clasificación básica general que a continuación se indica:
+a) Servicio de Gas General: Servicio de gas prestado a consumidores con consumo promedio mensual menor a 100 Gigajoule o su equivalente en m3S; o
+b) Servicio de Gas a Gran Cliente: Servicio de gas prestado a consumidores con consumo promedio mensual mayor o igual a 100 Gigajoule o su equivalente en m3S.
+El consumo promedio mensual se determinará inicialmente con información proporcionada por el interesado en el servicio. Al final de cada año, la empresa deberá revisar el promedio real del año anterior e informar al cliente o consumidor en caso que haya cambiado de categoría. Cuando exista algún acuerdo contractual expreso, dicha revisión se hará al finalizar el plazo contractual.
+Las empresas podrán establecer distintos tipos de servicios dentro de cada categoría indicada; pero para cada uno de éstos las condiciones de precio y prestación del servicio deberán ser homogéneas y no discriminatorias dentro de cada uno de los sectores de distribución que la empresa defina.
