@@ -1,0 +1,3 @@
+1.° Se elevará en medio de la Plaza Mayor una majestuosa Pirámide, en cuya cúspide se vea una estatua que represente la Fama en varios jénios al pié i sosteniendo en las manos una lámina con la siguiente inscripcion: A LOS DEFENSORES DE LA PATRIA. AÑO TERCERO DE SU LIBERTAD. Abajo se leerá otra inscripcion: A LOS VENCEDORES DE LOS PIRATAS. AÑO DE 1813.
+2.° El valor del escudo de armas que habia en el solio de la Junta i en los demas tribunales, servirá para parte del costo de la Pirámide.
+3.° Se grabarán en láminas de bronce colocadas en dicha Pirámide los nombres de todas las personas, que desde la época de nuestra rejeneracion i en especial desde la invasion de Concepcion, han muerto i murieron en obsequio i defensa de la Patria.
