@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo Educacional y Social", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de noviembre de 1995 y 11 de julio de 1996, ambas otorgadas ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
