@@ -1,0 +1,2 @@
+Reglamento del Congreso
+Porque a la mejor importancia de los negocios públicos, constituyentes de la felicidad comun, constituye en gran parte el órden metódico de las sesiones, que haga sensibles sus importantes resultados i corresponder a los grandes fines con que se celebran, reduciéndolos a un punto de facilidad espedibles, ha venido el Congreso en establecerse las siguientes reglas, bajo las que se tengan en lo sucesivo:
