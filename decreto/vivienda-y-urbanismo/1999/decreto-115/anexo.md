@@ -1,0 +1,3 @@
+Cursa con alcance decreto Nº 115, de 1999, del Ministerio de Vivienda y Urbanismo
+Nº 31.373.- Santiago, 25 de agosto de 1999.- La Contraloría General ha tomado razón del instrumento de la suma, a través del cual se modifica el decreto supremo Nº 47 de 1992, del Ministerio de Vivienda y Urbanismo, Ordenanza General de Urbanismo y Construcciones, por cuanto entiende que se adoptarán las medidas tendientes a aprobar oportunamente los planos que delimitan las zonas geográficas de las comunas del país, en la forma establecida en el punto Nº 1 del artículo 4.1.10 que se incorpora a su texto. Saluda atentamente a US. Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Ministro de la Vivienda y Urbanismo, Presente.

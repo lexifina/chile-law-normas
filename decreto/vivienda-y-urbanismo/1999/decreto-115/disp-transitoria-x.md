@@ -1,0 +1,1 @@
+Artículo transitorio: Lo dispuesto en el artículo 4.1.10. incorporado a la Ordenanza General de Urbanismo y Construcciones por el artículo único del presente decreto, comenzará a regir una vez transcurridos 180 días corridos desde la fecha de publicación de este decreto en el Diario Oficial.
