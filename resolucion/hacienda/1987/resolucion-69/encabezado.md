@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIONES N°s. 93 Y 179, DE 1986 (Resolución)
+Núm. 69.- Santiago, 18 de Marzo de 1987.- Visto: La facultad que me confiere la letra a) del artículo 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo 1° del decreto con fuerza de ley No. 7, de 1980, del Ministerio de Hacienda y lo establecido en la Resolución No. 93, de 1986, de este Servicio, que contiene el Reglamento del Sistema de Sorteo y Concurso Semanal de Boletas de Ventas y Servicios, modificado por la Resolución No. 139, de 1986. Teniendo presente, además, lo establecido en la Resolución No. 179, del mismo año, y
+Considerando:
+1°) Que se juzga conveniente modificar el Reglamento contenido en la Resolución No. 93, de 1986, ya citada, a fin de establecer la entrega de un pasaje de retorno a aquellos concursantes que provengan de localidades ubicadas fuera de la Región Metropolitana, y de permitir que el ganador del "Gran Premio" de una casa, tenga la posibilidad de que esta vivienda se encuentre ubicada en el lugar del territorio nacional donde dicha persona tenga su domicilio o residencia habitual, y
+2°) Que, asimismo, es necesario modificar la Resolución No. 179, de 1986, también ya citada, con el objeto de hacer más flexible la fecha de término del sistema transitorio de premios del mencionado sorteo, previsto en la Resolución recién aludida,
+Resuelvo:
