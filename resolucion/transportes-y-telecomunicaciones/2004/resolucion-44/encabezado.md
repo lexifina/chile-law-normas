@@ -1,0 +1,4 @@
+REGLAMENTA PUBLICIDAD EXTERIOR Y AVISOS EN VEHICULOS QUE INDICA
+Núm. 44.- Santiago, 8 de julio de 2004.- Visto: Lo dispuesto en los artículos 56 y 87 de la ley Nº18.290, de Tránsito, en el artículo 3º de la ley Nº18.696, en el decreto supremo Nº212, de 1992, del Ministerio de Transportes y Telecomunicaciones; en la resolución exenta Nº624, de 2004, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, y en las demás normas pertinentes.
+Considerando: Que, de acuerdo con sus atribuciones legales, el Ministerio de Transportes y Telecomunicaciones se encuentra facultado para establecer las condiciones de operación y utilización de vías de los servicios de transporte público de pasajeros, en particular las características de presentación de los vehículos con que se prestan dichos servicios.
+Resuelvo:
