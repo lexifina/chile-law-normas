@@ -1,0 +1,1 @@
+Artículo 3.o Sin perjuicio de lo establecido en la escala de sueldos del artículo 1.o, los Defensores Públicos de Santiago que se encuentren desempeñando estos cargos a la fecha de la presente ley, continuarán gozando del sueldo que corresponda a los Jueces de Asiento de Corte de Apelaciones."
