@@ -1,0 +1,1 @@
+Artículo 3°.- Sólo a los contratos que se celebren, adecuen o renueven a partir de la vigencia de esta ley, les será aplicable la presunción de otorgamiento del préstamo a que se refiere el artículo 3º de esta ley.''.
