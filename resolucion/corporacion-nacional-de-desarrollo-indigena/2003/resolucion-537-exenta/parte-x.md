@@ -1,0 +1,1 @@
+Proclámense a los señores Marcelo Icka Paoa, Jorge Emilio Santa Cruz Pont Chávez, Alfonso Rapu Haoa, Luis Tomás Pate Riroroko y Rafael Hernán Tuki Tepano como miembros representantes de la Comunidad Rapa Nui o Pascuense en la Comisión de Desarrollo de Isla de Pascua por un período de cuatro años.
