@@ -1,0 +1,24 @@
+1.- Llámase a las personas mayores de 65 años, inscritas en Registros de Serviu IX Región, regulados por el D.S. Nº 62 (V. y U.), de 1984, o que se inscriban en dicho Registro para estos efectos, para optar a la asignación de viviendas del Programa de Atención Especial al Adulto Mayor, en las comunas que más adelante se indican.
+2.- El período para postular a este llamado y proporcionar a Serviu IX Región los antecedentes señalados en los artículos 10 y 27 del D.S. Nº 62 (V. y U.), de 1984, y su solicitud escrita en formulario que proporcionará gratuitamente dicho Servicio, se extenderá entre los días 16 y 30 de noviembre de 1998, ambas fecha inclusive.
+3.- Las soluciones habitacionales ofertadas son las siguientes:
+Oferta: Comuna Nº de Viviendas: Observaciones:
+1.- Angol 2.- Pob. Nueva (1)
+Pob. Los
+Coquistadores (1)
+2.- Collipulli 1.- Pob. P. Neruda
+3.- Cunco 1.- Pob. Escritores
+de Chile
+4.- Curacautín 1.- Pob. Nueva
+5.- Freire 1.- Pob. Nueva
+6.- Lautaro - Lautaro 1.- Pob. Nueva
+7.- Lautaro - Pillanlelbum 1.- Pob. Nueva
+8.- Loncoche 1.- Pob. Nueva
+9.- Los Sauces 2.- Pob. M. Champion
+(1)
+Pob. Berta Mella
+(1)
+10.- Pitrufquén 1.- Pob. Nueva
+11.- Pucón 1.- Pob. Nueva
+12.- Purén 2.- Pob. El Fortín
+13.- Renaico 1.- Pob. Nueva
+14.- Traiguén 1.- Pob. Los Héroes
