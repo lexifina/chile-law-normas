@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de cinco mil pesos ($ 5,000) al ítem 18 del presupuesto del Ministerio de Industria i Obras Públicas, con el objeto de atender al pago de las publicaciones del Ministerio i demas servicios de su dependencia.
