@@ -1,1 +1,0 @@
-Artículo trigésimo: Las sanciones podrán consistir en amonestaciones, suspensiones, eliminación de una delegación deportiva, sea que se encuentre en el país o en el extranjero y la expulsión del afectado del ámbito del deporte federado.
