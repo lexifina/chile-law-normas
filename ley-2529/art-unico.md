@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el sarjento mayor de Ejército don José Fidel Riquelme, se le concede, por gracia, el abono de los cuatro dias que le faltan para enterar dieciocho años de servicios.
