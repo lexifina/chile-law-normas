@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que atendido el nombramiento precedente, cesa de producir sus efectos la suplencia dispuesta por decreto supremo No. 1.340, de 30 de Octubre de 1992, del Ministerio del Interior.
