@@ -1,7 +1,0 @@
-Por resolución No.981, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Santa Ana S.A.;
-R.U.T. No.96.546.690-8, domiciliada en Santiago para iniciar actividades pesqueras, en orden a operar las naves "Brisca", "Area Milla" y "Canadelo".
-Se fija como área de operación de las naves "Area Milla" y "Canadelo", individualizadas precedentemente, el litoral de las Regiones VIII, IX y X hasta el paralelo 43º L.S. excluidas las aguas interiores de la X Región.
-Se fija como área de operación de la nave "Brisca", individualizada precedentemente, las aguas interiores de la XII Región y el litoral de las Regiones VIII, IX y X hasta el paralelo 43º L.S. excluidas las aguas interiores de la X Región.
-Las naves "Area Milla", "Canadelo" y "Brisca" en las áreas de pesca autorizadas, podrán extraer los siguientes recursos hidrobiológicos: Cojinoba del sur, Congrio colorado, Congrio dorado, Congrio negro, Merluza del sur, Merluza de cola, Merluza de tres aletas y Raya.
-Deniégase la autorización solicitada por el peticionario para operar en la zona de mar exterior al sur del paralelo 43º L.S. y en aguas interiores de la X y XI Región, atendido el estado de plena explotación que se encuentra la pesquería demersal sur austral.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
