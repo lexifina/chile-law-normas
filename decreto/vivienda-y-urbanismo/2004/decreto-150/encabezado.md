@@ -1,0 +1,4 @@
+MODIFICA DECRETOS Nº62, DE 1984, Nº140, DE 1990, Nº117, DE 2002, Nº40 DE 2004, EN EL SENTIDO DE INCORPORAR INCENTIVOS A QUIENES HAN CUMPLIDO CON EL SERVICIO MILITAR
+Santiago, 22 de octubre de 2004.- Hoy se decretó lo que sigue:
+Núm.150.- Visto: El DS Nº62 (V. y U.), de 1984, y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas Destinadas a Atender Situaciones de Marginalidad Habitacional; el DS Nº140 (V. y U.), de 1990, y sus modificaciones, que reglamenta el Programa de Viviendas Progresivas; el DS Nº117 (V. y U.), de 2002, y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional Rural; el DS Nº40 (V. y U.), de 2004, que reglamenta Sistema de Subsidio Habitacional; el DL Nº1.305, de 1975; la ley Nº16.391 y las facultades que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile,
+D e c r e t o:
