@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE ARICA EN CONFORMIDAD SECCIONAL SANTA ROSA
+Santiago, 18 de Julio de 1985.- Hoy se decretó lo siguiente:
+Núm. 113.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391, y 12°, letra i), del DL N° 1.305, de 1976; el artículo 50 del DFL N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el ordinario N° 596, de 13 de Marzo de 1985, del Sr. Director SERVIU I Región de Tarapacá; el ordinario N° 570,de 10 de Abril de 1985, de la I. Municipalidad de Arica; el ordinario N° 444, de 18 de Junio de 1985, de la Secretaría Ministerial de Vivienda y Urbanismo I Región de Tarapacá; el ordinario N° 229, de 03 de Julio de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+Decreto:
