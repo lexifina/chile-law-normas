@@ -1,0 +1,1 @@
+Ratifícase el Convenio Internacional concerniente a fijar la edad mínima de admisión de los niños en establecimientos industriales; Convenio que fué aprobado en la I Conferencia Internacional del Trabajo, celebrada en Washington el 28 de noviembre ele 1919.
