@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación del Personal de Señalización Marítima (R)", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 261 del Repertorio, con fecha 22 de septiembre de 1988 y las escrituras públicas otorgadas el 21 de octubre de 1988 y el 16 de agosto de 1989, todos ante el Notario Público de Valparaíso, don Manuel Jordán López.
