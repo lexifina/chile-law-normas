@@ -1,0 +1,2 @@
+Artículo Tercero: No será necesaria la autorización a que se refiere el artículo 1°, para la celebración de reuniones de entidades con personalidad jurídica, siempre que ellas se efectúen en sus respectivos locales o sedes sociales y tengan por exclusivo objeto tratar materias que la ley señala como propias de las finalidades de dichas entidades.
+Sin perjuicio de lo señalado en el inciso anterior, de tales reuniones deberá darse aviso con 5 días de anticipación a la respectiva Gobernación Provincial.
