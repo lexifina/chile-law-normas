@@ -1,0 +1,2 @@
+1.- Déjanse sin efecto las resoluciones Nº 72, de fecha 31 de julio de 2003, y Nº 118, de 31 de diciembre de 2003. Esta última en cuanto formula llamado a nueva propuesta pública.
+2.- Apruébanse las bases de licitación denominadas "Bases de Licitación Pública Internacional. Adquisición e Instalación de Equipamiento para Pruebas de Emisiones de Vehículos Pesados", las que se adjuntan y forman parte integrante de la presente resolución.
