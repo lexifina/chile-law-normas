@@ -1,0 +1,1 @@
+Por resolución Nº 2.172, de 2 de octubre de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95101222, presentada por HUGO HUMBERTO MARTINEZ REYES, para instalar y operar el centro de cultivo ubicado en lote N, parcela Nº 2, ribera norte del río Maullín, comuna de Maullín, provincia de Llanquihue, X Región.
