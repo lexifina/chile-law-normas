@@ -1,0 +1,1 @@
+Refréndese, tómese razón, comuniquese, publíquese y regístrese en el Departamento de Bienes Nacionales del Ministerio de Tierras y Colonización.- J. ALESSANDRI R.- Orlando Sandoval Vargas.- Julio Philippi I.- Enrique Serrano Viale-Rigo, Ministro de Hacienda interino.
