@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Bienestar Faenadora San Vicente", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de octubre de 1998, 17 de abril de 2000 y 16 de marzo de 2001, otorgadas en las Notarías Públicas de Rengo de don Jorge Zapata Medina, la primera, y de Rancagua de don Ernesto Paul Montoya Peredo, las restantes.
