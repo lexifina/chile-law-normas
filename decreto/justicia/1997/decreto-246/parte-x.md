@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Centro de San Francisco de Sales" concedida por Decreto Supremo Nº 1.573, de 20 de julio de 1926, la que tiene domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad, de acuerdo a lo establecido en los estatutos de la entidad disuelta pasarán al Ordinario Eclesiástico de Santiago, para que éste los destine a las necesidades de la Iglesia en Tarapacá.
+3.- La entrega de los bienes se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado en acta triplicada, debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
