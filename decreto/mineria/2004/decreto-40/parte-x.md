@@ -6,5 +6,5 @@ US$/m3 US$/m3 US$/m3 US$/m3
 Gaso-
 lina
 Auto-
-motriz 247.10 282.50 317.80 387.87
+motriz 247.10 282.50 317.80 409.96
 2.- Los precios establecidos en el numeral precedente entrarán en vigencia el día lunes 31 de mayo de 2004.
