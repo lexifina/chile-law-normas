@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Futuro Verde", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de julio y 14 de noviembre de 1990, otorgadas ante los Notarios Públicos de Santiago, don René J.T. Martínez Miranda y doña Norma López González, suplente del anterior, respectivamente.
