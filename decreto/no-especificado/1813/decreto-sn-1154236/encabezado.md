@@ -1,0 +1,2 @@
+Alistamiento militar
+La necesidad de que todos los ciudadanos defiendan a la Patria en las actuales circunstancias, i se presenten en estado de que sus valientes brazos i ardientes deseos de salvar al estado no queden inútiles por falta de armas i disciplina, obligó al Gobierno a determinar que todos los individuos existentes en el territorio de Chile se alistasen i reconociesen cuerpos militares, a fin de estar prontos cuando les llamen las autoridades. Para que tenga efecto lo mandado, ha venido en decretar lo siguiente:
