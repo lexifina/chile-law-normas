@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Espacio para el Arte, Artequin", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fecha 09 de octubre de 1991 y 18 de febrero de 1992, otorgadas ante los Notarios Públicos de Santiago, don Martín Vásquez Cordero, suplente de don Andrés Rubio Flores y ante este último, respectivamente.
