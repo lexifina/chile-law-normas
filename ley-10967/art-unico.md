@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para todos los efectos legales, en la hoja de servicios de doña Elvira Honorato de Rivera, el tiempo comprendido entre el 13 de Noviembre de 1929 y el 11 de Octubre de 1937, que sirvió en el Caja Nacional de Ahorros.
