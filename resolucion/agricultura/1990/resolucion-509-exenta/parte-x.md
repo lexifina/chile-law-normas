@@ -1,0 +1,1 @@
+Inclúyese a la forrajera gramínea Festuca arundinacea Schreb en la nómina de las especies a las cuales se aplica el Registro de Propiedades de Variedades o Cultivares establecido en el artículo sexto del decreto No. 188, de 1978, del Ministerio de Agricultura.
