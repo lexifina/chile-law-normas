@@ -1,0 +1,3 @@
+CREA CARGOS ADSCRITOS EN EL INSTITUTO DE DESARROLLO AGROPECUARIO
+D.F.L. Núm 9.- Santiago, 17 de Agosto de 1990.- Visto: Las renuncias no voluntarias de las personas indicadas en el artículo 1° de este decreto con fuerza de ley, a los cargos de exclusiva confianza que ejercían en el Instituto de Desarrollo Agropecuario y su opción por continuar desempeñándose en un cargo adscrito de igual grado y remuneración en el mismo Servicio; las resoluciones números 23, 30, 32, 38, 40, 42, 48, 55, 65, 78 y 79, de 1990, de 1990, de esa repartición; lo dispuesto en el artículo 7°. de la Ley N° 18.834; el artículo 2° transitorio de la Ley N° 18.575 y la facultad que me confiere el artículo 2°. transitorio de la Ley N° 18.972,
+dicto el siguiente Decreto con fuerza de ley
