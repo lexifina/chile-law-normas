@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº1.543, de fecha 04.11.2003, que llamaba a postulación para el 3º llamado del año 2003, correspondiente al Programa Fondo Concursable para Proyectos Habitacionales Solidarios, en el sentido de disminuir los recursos disponibles de 608.000 UF a 586.560 UF.
