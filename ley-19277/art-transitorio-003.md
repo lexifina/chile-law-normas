@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- Las concesiones y permisos otorgados con anterioridad a la fecha de publicación de la presente ley se mantendrán vigentes por el plazo por el cual fueron otorgadas o en forma indefinida, si se otorgaron con este carácter.
