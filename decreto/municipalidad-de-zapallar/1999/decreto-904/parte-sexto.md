@@ -1,0 +1,1 @@
+Artículo sexto: La denuncia se efectuará al titular de la patente de alcoholes respectiva o al arrendatario de la misma, aun cuando no se encuentre presente y haya sido otra persona que haya infringido esta ordenanza.
