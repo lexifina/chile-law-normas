@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Compartamos Nuestro Pan", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de agosto de 1998, 16 de octubre de 2000, 7 de febrero y 28 de mayo de 2001, otorgadas en la Notaría Pública de Iquique, de don Néstor Araya Blazina.
