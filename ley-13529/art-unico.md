@@ -1,0 +1,2 @@
+"Artículo único. Reconócese, por gracia, para todos los efectos legales, en la hoja de servicios de don Manuel Santelices Herrera 8 años, 7 meses y 24 días en que desempeñó funciones en la Secretaría del Juzgado de Letras de Curepto desde el 1.o de Mayo de 1933 hasta el 24 de Diciembre de 1942.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
