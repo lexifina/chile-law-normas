@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Fundación Arturo López Pérez", con domicilio en la ciudad de Valparaíso.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario del departamento de Valparaíso don Jorge Alemparte, con fecha veinte de Mayo de mil novecientos cincuenta y cuatro.
