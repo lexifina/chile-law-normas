@@ -1,14 +1,14 @@
 1°.- Fijanse al interior de la zona urbana de la Comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de Locomoción colectiva interurbana, para ingresar y salir del Terminal Rodoviario, ubicado en Avda. Valparaíso s/n° de esta comuna:
 a) Servicios desde y hacia Ruta 68:
-a.1) Primer Grupo de trazados:
+a.1) Primer grupo de trazados:
 Acceso:
-Vía Las Palmas-Trébol Villa Dulce-Camino Troncal-1 Norte-Puente Alonso de Riberos-Marina-Arlegui-Puente Mercado-Marina-Quilpué-Terminal Rodoviario.
-Salida:
-Terminal Rodoviario-Av. Valparaíso-Cancha-Puente Alonso de Riberos-1 Norte-Camino Troncal-Trébol Villa Dulce-Vía Las Palmas, o bien Terminal Rodoviario-Av. Valparaíso-Cancha-Limache-Vía Las Palmas.
+Vía Las Palmas - Trébol Villa Dulce - Camino Troncal - 1 Norte -Puente Alonso de Riberos - Marina - Arlegui - Quilpué - Terminal Rodoviario.
 a.2) Segundo grupo de trazados:
-Acceso: Ruta 66-Agua Santa-Alvares-Quinta-Errázuriz-Eduardo Grove-Bhon-Quillota-Av. Valparaíso-Batuco-Arlegui-Puente Mercado-Marina-Quilpué-Terminal Rodoviario.
-Salida: Terminal Rodoviario-Valparaíso-Batuco-Arlegui-Puente Mercado-Marina-Quillota-Arlegui-Plaza Vergara-Sucre-Alvares-Agua Santa-Ruta 66.''
-El segundo grupo de trazado no podrá ser utilizado de 07:30 a 09:00 hrs., de 12:00 a 14:00 hrs. y de 18:00 a 20:00 hrs.
+Acceso:
+Ruta 66 - Agua Santa - Alvares - Quinta - Errázuriz - Eduardo Grove - Bhon - Quillota - Av. Valparaíso - Crucero - Arlegui - Quilpué - Terminal Rodoviario.
+Salida:
+Terminal Rodoviario - Valparaíso - Crucero - Arlegui - José Francisco Vergara - Sucre - Alvares - Agua Santa - Ruta 66.
+El segundo grupo de trazado podrá ser utilizado entre las 22:00 horas y las 7:15 horas.
 b) Servicios desde y hacia Ruta 68 por Valparaíso:
 Acceso:
 Av. Escuadra Libertadora- Av. España- Av. Marina- Puente Ecuador-1 Norte-Puente Alonso de Riberos-Marina-Arlegui-Quilpué-Pasaje San Luis-Terminal Rodoviario.
