@@ -1,0 +1,1 @@
+Artículo 20: Las rendiciones de cuentas deberán presentarse al municipio dentro del plazo establecido en el decreto alcaldicio que otorgó la subvención, debiendo reintegrarse los saldos no utilizados a más tardar el último día hábil del año de otorgamiento de la subvención.

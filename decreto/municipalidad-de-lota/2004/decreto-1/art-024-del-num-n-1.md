@@ -1,0 +1,1 @@
+Artículo 24: Las boletas que por su falta de espacio no identifiquen el detalle del gasto, deberán ser complementadas con el desglose de los artículos adquiridos por ella, en la hoja de rendición correspondiente.
