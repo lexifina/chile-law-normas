@@ -1,0 +1,3 @@
+1º- A partir del año 1965, todos los alumnos del 1er. Año primario de enseñanza fiscal y particular, serán promovidos automáticamente al 2º año, siempre que acrediten un 65% de asistencia a clases, o alcancen un promedio mínimo de 4 (cuatro) en la asignatura de Castellano y en la de Matemáticas.
+2º- A partir del año 1965 todos los alumnos de 2º año primario de enseñanza fiscal y particular que alcancen un mínimo de promedio anual de 4 en las asignaturas de Castellano y Matemáticas serán promovidos automáticamente al 3er. año.
+3º- Los establecimientos respectivos otorgarán a los alumnos a que se refieren los números anteriores un certificado que acredite la realización regular del curso y su promoción.
