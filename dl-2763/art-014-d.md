@@ -1,0 +1,1 @@
+Artículo 14 D.- Los recursos financieros que recauden las secretarías regionales ministeriales de salud por concepto de tarifas que cobren por los servicios que presten, cuando corresponda, y por las multas que les corresponda percibir, ingresarán al presupuesto de la Subsecretaría de Salud Pública, la que lo distribuirá entre las referidas secretarías regionales.
