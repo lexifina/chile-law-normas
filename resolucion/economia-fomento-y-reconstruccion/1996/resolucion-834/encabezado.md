@@ -1,1 +1,1 @@
-Autoriza a Sociedad Maestranza Olvol Limitada para iniciar actividades pesqueras. Caduca resolución que indica.
+AUTORIZA A SOCIEDAD MAESTRANZA OLVOL LIMITADA PARA INICIAR ACTIVIDADES PESQUERAS. CADUCA RESOLUCIÓN QUE INDICA.
