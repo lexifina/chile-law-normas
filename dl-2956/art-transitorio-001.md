@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Ningún Oficial podrá percibir como consecuencia de la aplicación de este decreto ley, un grado de renta inferior a aquel que estuviere percibiendo a la fecha de vigencia del presente cuerpo legal por aplicación del artículo 131 del D.F.L. (G) No. 1 de 1968, debiendo mantenérsele dicho grado si así ocurriere.
