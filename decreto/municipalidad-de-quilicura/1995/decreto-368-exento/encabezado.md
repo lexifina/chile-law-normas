@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Quilicura, 26 de Junio de 1995.- La Alcaldía Municipal decretó hoy lo que sigue:
+Núm. 368 exento.- Vistos y teniendo presente: La Ordenanza Local sobre Derechos Municipales por concesiones, permisos y servicios, contenida en el Decreto Alcaldicio N° 50/93 del 25.01.93; lo dispuesto por los artículos 130 de la Ley de Urbanismo y Construcciones; artículos 42 N° 1 y 43 del D.L.
+3.063/79, sobre Rentas Municipales; el acuerdo N° 35 de fecha 21.06.95 del Concejo Municipal de Quilicura; el Art. 1° y 58 letra j) de la Ley N° 18.695, Orgánica Constitucional de Municipalidades, texto refundido, Decreto:
