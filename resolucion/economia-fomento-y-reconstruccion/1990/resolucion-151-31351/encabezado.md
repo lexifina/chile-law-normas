@@ -1,0 +1,6 @@
+APRUEBA DISOLUCION DE COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES LAGO PEÑUELAS LIMITADA, DE CASABLANCA
+Núm. 151.- Santiago, 6 de Septiembre de 1990.- Visto: Lo dispuesto en los artículos 50 y 132, del decreto supremo N° 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción; en el artículo 413, del Código de Comercio; en la Ley N° 16.436; en el Decreto Supremo N° 505, de 1966, de este Ministerio; en la resolución N° 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía, Fomento y Reconstrucción y en la resolución N° 600, de 1977, de la Contraloría General de la República.
+Considerando:
+Que la Cooperativa de Vivienda y Servicios Habitacionales lago Peñuelas Limitada, de Casablanca, fue autorizada por Decreto N° 76 de 19 de Enero de 1970 del Ministerio de Economía, Fomento y Reconstrucción, publicado en el Diario Oficial de 11 de Febrero de 1970.
+Que la mencionada entidad acordó su disolución en Junta General Extraordinaria de Socios Celebrada el 30 de Diciembre de 1988, según consta del acta reducida a escritura pública con fecha 26 de Abril de 1989 ante el Notario Público de Casablanca don Patricio Ramírez Oyarzún, la que se entiende formar parte de la presente resolución.
+Resuelvo:
