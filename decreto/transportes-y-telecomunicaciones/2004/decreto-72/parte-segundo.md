@@ -1,0 +1,5 @@
+Artículo segundo:
+1) Apruébense las modificaciones del Plan Trienal de Desarrollo 2003-2005 de la Empresa de los Ferrocarriles del Estado, que se fijan en un texto refundido, coordinado y sistematizado del Plan Trienal, que se adjunta al presente decreto formando parte integrante del mismo.
+2) La ejecución del Plan Trienal 2003-2005, se efectuará con sujeción a las obligaciones que contraen el Gobierno y la Empresa de los Ferrocarriles del Estado en los términos que se expresan en el decreto supremo Nº 99 de 14 de agosto de 2003 del Ministerio de Transportes y Telecomunicaciones.
+3) Agréguese a los compromisos asumidos por el Gobierno en la letra b) del artículo único del referido decreto supremo Nº 99, lo siguiente:
+Proyecto Sistema Integrado de Transporte Para el Gran Concepción: Primera Etapa 2003-2005 (Biovías). El Gobierno se compromete a otorgar el aporte fiscal destinado a financiar obras en este proyecto. El monto a transferir para cada año se establecerá en las correspondientes Leyes de Presupuestos.

@@ -1,0 +1,1 @@
+Artículo primero: Déjese sin efecto el decreto Nº 46 de 12 de mayo de 2004, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, no tramitado por Contraloría General de la República.
