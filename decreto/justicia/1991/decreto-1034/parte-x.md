@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Pro Medio Ambiente del Sur de Chile", que podrá usar la sigla "Corporación Promas", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de agosto de 1989 y 14 de mayo de 1991, otorgadas ante los Notarios Públicos de Río Negro y Purranque, doña María Lidia Díaz Díaz, y de Osorno, don Gonzalo Alejandro Martin Iglesias.
