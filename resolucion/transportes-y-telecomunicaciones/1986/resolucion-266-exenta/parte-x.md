@@ -1,0 +1,2 @@
+l° Elimínanse, de la nómina de Municipalidades individualizadas en el número 1° de la Resolución No. 963/85 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, a las Municipalidades de La Cisterna, San Bernardo, La Florida, La Granja y Puente Alto, de la Región Metropolitana.
+2° La presente Resolución comenzar a regir después de los 30 días siguientes de su publicación.
