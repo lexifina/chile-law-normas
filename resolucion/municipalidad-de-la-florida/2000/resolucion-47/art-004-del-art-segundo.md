@@ -1,0 +1,1 @@
+Artículo 4. De conformidad a la Ley General de Urbanismo y Construcciones, corresponderá a la Dirección de Obras Municipales de La Florida, la aplicación de las normas de la presente Ordenanza y a la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo la supervigilancia de su cumplimiento y la interpretación técnica de ella.

@@ -1,0 +1,1 @@
+Artículo 42. Las avenidas, calles, pasajes y, en general, todas las vías públicas del Plan Regulador de la Florida, son las que actualmente existen, las cuales mantienen sus anchos entre líneas oficiales, salvo aquellas que expresamente se indican como afectas a ensanches o aperturas de nuevas vías.

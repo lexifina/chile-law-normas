@@ -1,0 +1,4 @@
+Artículo 21. Bienes Nacionales de Uso Público. En las áreas de uso público, como son las vías y áreas verdes, existentes o que se formen a futuro, no podrán ejecutarse proyectos de construcciones de ningún tipo, salvo de aquellas necesarias y complementarias a su uso específico, tales como: quioscos, baños públicos, pérgolas, fuentes de agua, juegos infantiles y otros similares, según corresponda.
+Las construcciones indicadas en el inciso precedente no podrán sobrepasar el 5% de la superficie total del predio.
+Las normas de edificación para las construcciones complementarias serán determinadas en cada proyecto específico, las cuales serán aprobadas por el Director de Obras Municipales.
+Las áreas verdes señaladas en los títulos 5 y 8 del Plan Regulador Metropolitano de Santiago, se regirán por las normas establecidas en dicho instrumento.
