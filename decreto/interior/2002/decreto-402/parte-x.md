@@ -1,0 +1,2 @@
+1.- Déjase sin efecto, la facultad conferida a doña Ortencia Oyarzo Paredes, para cobrar la Pensión de Gracia de las menores Marilyn Andrea Vargas Oyarzo y Denis Elcira Vargas Oyarzo.
+2.- Facúltase a don Marcelo Antonio Vargas Oyarzo, RUT. 12.309.384-4, hermano de las beneficiarias, para cobrar la Pensión de Gracia de las menores Marilyn Andrea Vargas Oyarzo, RUT. 16.194.494-7 y Denis Elcira Vargas Oyarzo, RUT. 17.034.734-K.
