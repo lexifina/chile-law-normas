@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la VIII Región del Bío Bío, publíquese en el Diario Oficial de la República, transcríbase a las Direcciones Municipales y Carabineros de Chile y archívese.- Aldo Bernucci Díaz, Alcalde de Chillán.- Carlos Bustamante Muñoz, Secretario Municipal (S).
