@@ -1,0 +1,1 @@
+Artículo 39°.- Para solicitar los beneficios comprendidos en en presente Reglamento, los afiliados deberán presentar los antecedentes de acuerdo con las normas que para cada caso imparta la Junta, los que tendrán el carácter de estrictamente confidenciales.
