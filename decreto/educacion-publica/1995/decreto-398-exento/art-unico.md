@@ -1,0 +1,1 @@
+Artículo único: Prorrógase indefinidamente, la vigencia del Decreto Supremo Exento de Educación N° 127 de 1988, modificado por el Decreto Supremo Exento de Educación N° 369 de 1990, que aprobó plan y programas experimentales de estudio de educación básica para jóvenes y adultos con retraso pedagógico, a la Fundación de Beneficencia Padre Alvaro Lavín (Hogar de Cristo).
