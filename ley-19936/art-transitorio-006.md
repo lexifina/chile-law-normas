@@ -1,0 +1,1 @@
+Artículo 6º transitorio.- Lo dispuesto en la presente ley, se entiende sin perjuicio de las normas sobre instalación de nuevas municipalidades, establecidas en la ley N° 18.695, Orgánica Constitucional de Municipalidades.".
