@@ -1,0 +1,1 @@
+Artículo 20: El retraso en la devolución de material bibliográfico hará incurrir al socio moroso además en la obligación de pagar la multa diaria que a continuación se indica según la calidad de socio: estudiantes equivalente a 0,0025 UTM; socios vecinos equivalente a 0,005 UTM. La multa por atraso en la devolución de un material audiovisual será el equivalente de 0,0101 UTM.
