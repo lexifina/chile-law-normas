@@ -1,0 +1,1 @@
+El Ministerio de Transportes y Telecomunicaciones llama a un proceso de licitación público complementario para disponer el uso de las vías de la ciudad de Santiago, que se precisarán en las bases técnicas a que deberá sujetarse esta licitación, para la prestación de transporte público, urbano y remunerado de pasajeros.
