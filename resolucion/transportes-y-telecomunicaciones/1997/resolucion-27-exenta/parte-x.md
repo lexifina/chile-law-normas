@@ -1,0 +1,1 @@
+Determínase que el contenido y diseño de la Guía de Seguridad para Trabajos en las Vías Públicas de las Ciudades a que se refiere el D.S. Nº 63 de 1986, ya citado, es el que se contiene en documento adjunto que forma parte de la presente resolución.
