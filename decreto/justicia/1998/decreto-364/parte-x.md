@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica Misionera de Cristo'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de abril de 1996, 17 de abril de 1997 y 26 de febrero de 1998, otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
