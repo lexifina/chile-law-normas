@@ -1,0 +1,1 @@
+Desígnase a don Eduardo Arriagada Moreno, RUN 2.351.125-8, en calidad de miembro del Consejo Directivo del "Comité Sistema Administrador de Empresas", creado por Resolución Corfo Nº 18, de fecha 3 de febrero de 1997, quien presidirá el referido Consejo Directivo, según se dispone en el punto 2A de la Resolución Nº 18, citada.
