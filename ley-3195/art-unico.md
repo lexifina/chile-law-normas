@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para pagar a la Imprenta i Litografía Universo la cantidad de veintitres mil cien pesos ($ 23,100) que se le adeuda por la impresion de tres mil trescientos cuadernos de rejistros electorales destinados a las inscripciones del año en curso.
