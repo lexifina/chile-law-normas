@@ -1,0 +1,1 @@
+Artículo 24º.- Se motivará a los actores involucrados en políticas, proyectos o programas de desarrollo, para que compartan los costos, a fin de demostrar un compromiso compartido con la participación pública en la toma de decisiones y en el desarrollo comunal.

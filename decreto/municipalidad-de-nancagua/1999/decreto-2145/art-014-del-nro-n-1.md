@@ -1,0 +1,1 @@
+Artículo 14º.- La Municipalidad promoverá la participación responsable de las partes interesadas, aclarando su capacidad en la toma de decisiones, y los roles y obligaciones de la Municipalidad y de la sociedad civil en la ejecución de programas y proyectos.

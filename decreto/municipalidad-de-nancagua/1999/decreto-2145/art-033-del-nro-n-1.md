@@ -1,0 +1,1 @@
+Artículo 33º.- La Municipalidad de Nancagua a través de la secretaría o unidad competente a la materia planteada, deberá dar respuesta a la presentación en un plazo de 20 días hábiles, por escrito personalmente al solicitante, firmando éste un libro de respuestas resueltas.

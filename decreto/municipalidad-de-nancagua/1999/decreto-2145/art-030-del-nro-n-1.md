@@ -1,0 +1,1 @@
+Artículo 30º.- Todos los funcionarios y Concejales de la Municipalidad de Nancagua están obligados a informar respecto de las materias de su competencia y funciones sobre las cuales versen las presentaciones.
