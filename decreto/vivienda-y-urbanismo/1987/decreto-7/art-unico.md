@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS N° 156, (V. y U.), de 1986, en el sentido de reemplazar en su artículo 1° la expresión "con 12% de interés anual", por la locución "con un interés mínimo del 12% anual", y de intercalar en su artículo 12, entre la palabra "interés" y la contracción "del", el adjetivo "mínimo".
+Por razones de urgencia, atendido el plazo previsto para acogerse a las disposiciones del DS N° 156, (V. y U.), de 1986, la Gontraloría General de la República se servirá tomar razón del present,e decreto en el plazo de cinco días.
