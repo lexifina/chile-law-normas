@@ -1,0 +1,3 @@
+1°.- Apruébase la modificación de la Ordenanza Local del Plan Regulador de La Reina, aprobada por DS No. 92 (V. y U.), de 1981, en el sentido de agregar a la letra d) de la Zona A de Altura Baja, del artículo 18, el siguiente nuevo inciso:
+"La altura máxima de edificación permitida para los gimnasios, capillas y similares, pertenecientes a Equipamientos Educacionales, será hasta de 14 mts., medidos desde el nivel natural del terreno hasta el punto más alto de la edificación".
+2°.- La I. Municipalidad de La Reina publicará en el Diario Oficial el texto íntegro de la presente Resolución y un extracto de la misma, en un diario de los de mayor circulación en la comuna.
