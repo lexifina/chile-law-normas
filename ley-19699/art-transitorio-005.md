@@ -1,0 +1,1 @@
+Artículo 5º.- Otórgase por única vez a los funcionarios que estén percibiendo al 31 de enero del año 2001 la asignación especial establecida por el inciso segundo del artículo 2º de esta ley, un bono no imponible equivalente a 25,5 unidades de fomento.
