@@ -1,0 +1,1 @@
+Artículo 2°.- El próximo reavalúo de los bienes raíces no agrícolas, no podrá efectuarse antes del 1° de enero del año 2000, y comprenderá todas las comunas del país, sin considerar el lapso en que hubiere regido el reavalúo que dispone la presente ley.
