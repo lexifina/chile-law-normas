@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a Departamentos Municipales que corresponda, publíquese en el Diario Oficial, hecho archívese.- Carlos Escobar Paredes, Alcalde.- José Yáñez Soto, Secretario Municipal (S).
