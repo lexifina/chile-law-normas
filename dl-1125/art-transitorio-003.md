@@ -1,0 +1,1 @@
+Artículo 3°- Las normas establecidas en los artículos 1° y 2° del presente decreto ley serán también aplicables a los titulares de los derechos de adquisición señalados en los artículos 17 y 18 de la ley número 16.640 que, a la fecha de su promulgación, no hubieren suscrito aún la correspondiente escritura de compraventa.".
