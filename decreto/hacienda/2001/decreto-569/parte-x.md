@@ -1,0 +1,2 @@
+Desígnase, a contar desde la fecha del presente decreto, a don José Fernando de Gregorio Rebeco, RUT Nº 7.040.498-2, en el cargo de Consejero del Consejo del Banco Central de Chile, en reemplazo de don Pablo Piñera Echenique, por el tiempo que falte para completar el período del consejero que reemplaza.
+La persona designada, por razones de buen servicio, asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.

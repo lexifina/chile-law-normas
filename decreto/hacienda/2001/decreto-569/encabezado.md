@@ -1,0 +1,3 @@
+DESIGNA CONSEJERO DEL BANCO CENTRAL DE CHILE A DON JOSE FERNANDO DE GREGORIO REBECO
+Núm. 569.- Santiago, 25 de junio de 2001.- Vistos: Lo dispuesto en los artículos 7 y 8 de la Ley Orgánica Constitucional del Banco Central de Chile, contenida en el artículo primero de la ley Nº 18.840; los decretos supremos de Hacienda Nºs. 1.110 de 1991 y 292 de 2001; la aprobación previa del H. Senado que ha comunicado por oficio Nº 18.395, de 20 de junio de 2001; el artículo 32 Nº 8 de la Constitución Política de la República de Chile; y, la resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente
+D e c r e t o:
