@@ -1,0 +1,4 @@
+ESTABLECE DERECHO ESPECIFICO Y REBAJA QUE INDICA A LA IMPORTACION DE ACEITES VEGETALES COMESTIBLES Núm. 56 exento.- Santiago, 19 de Abril de 1995.- Vistos: lo dispuesto en el artículo 12 de la Ley N° 18.525, y lo dispuesto en el Decreto de Interior N° 654, de 1994, y la Resolución N° 55, de 1992, de la Contraloría General de la República que fija normas sobre exención del trámite de toma de razón.
+C o n s i d e r a n d o:
+1.- Que la política del Supremo Gobierno en materia de productos agrícolas básicos, tiene por objeto establecer un margen razonable de fluctuación de los precios internos, en relación a los precios internacionales de tales productos.
+2.- Que para cumplir con dicho objetivo, es indispensable establecer derechos específicos y rebajas a la importación de aceites vegetales comestibles, en forma permanente hasta el 31 de Octubre de 1996, D e c r e t o:
