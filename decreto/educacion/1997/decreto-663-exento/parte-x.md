@@ -1,0 +1,1 @@
+Por Decreto exento Nº 663 de fecha 16 de junio de 1997 del Ministerio de Educación, se reemplazaron las normas de evaluación, promoción y titulación del Instituto Profesional Hogar Catequístico, que fueran aprobadas por Decreto exento de Educación Nº 188 de fecha 27 de noviembre de 1989.
