@@ -1,0 +1,1 @@
+1.- Prorrógase la exigencia de frecuencia mínima en vehículo/hora en los servicios de locomoción colectiva urbana, señaladas en las resoluciones exentas Nºs. 78 y 127 de 10 de agosto y 26 de octubre de 1999, respectivamente, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la II Región de Antofagasta, en seis (6) meses adicionales.
