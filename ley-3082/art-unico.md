@@ -1,0 +1,2 @@
+Artículo único.- Se sustituye en el artículo 69 de la Lei de Organización i Atribuciones de las Municipalidades la frase que dice "en la segunda quincena de abril" por esta otra: "En la segunda quincena de noviembre".
+Las asambleas de contribuyentes votarán los presupuestos para el año siguiente, en cumplimiento de lo dispuesto en el artículo 89 de la citada lei, en el mes de diciembre, en vez de en el mes de mayo.
