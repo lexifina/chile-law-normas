@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Fernando Aníbal Pinto Miranda, Rut. 8.386.170-2, grado 11° EU. Nivel II del Escalafón de Jefaturas A, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la I Región, durante el período comprendido entre el 20 de Abril y 12 de Mayo de 1987.
