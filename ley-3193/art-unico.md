@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir durante el año 1917 la suma de cuarenta mil pesos en reorganizar el servicio de Correos de las Administraciones Locales i Ajencias Postales, debiendo restablecerse de preferencia las de cabeceras de Comunas.
+El gasto que importa este proyecto, se deducirá de la mayor entrada que produzca durante el presente año el servicio de telégrafos.
