@@ -1,0 +1,3 @@
+1º. Modifícase la resolución exenta Nº 103 de fecha 10/11/1986, en el sentido que en la comuna de Talcahuano funcionará sólo la Junta Inscriptora de Talcahuano, cuyo territorio jurisdiccional será comunal.
+2º. Declárase que la Junta Inscriptora permanente de la comuna de Hualpén funcionará desde el día 1 de abril de 2004, en la localidad del mismo nombre, su circunscripción electoral se denominará "Hualpén", y su territorio jurisdiccional será comunal.
+La Junta Inscriptora de Hualpén será la sucesora de la Junta Inscriptora Hualpencillo, y sus inscripciones electorales se continuarán practicando en los registros en actual uso en la Junta antecesora.
