@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Valdivia, Comuna de Valdivia, Provincia de Valdivia, en conformidad a lo indicado en el plano PR VAL 16/M, denominado ''Plan Regulador de Valdivia - Modificación 99-04'', a escala 1:5000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Valdivia.

@@ -1,0 +1,1 @@
+Artículo 2.- Reemplázase la zona ZE-3B del polígono A-1-2-3-A graficado en el Plano Modificatorio PR-VAL 16/M, en el sector Las Mulatas - Angachilla, por una nueva zona ZR-6, cuyos usos de suelo permitidos, prohibidos, normas específicas y especiales se detallan en el artículo 4 del presente decreto.
