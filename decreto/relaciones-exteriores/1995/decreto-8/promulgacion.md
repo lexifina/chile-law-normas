@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, José Miguel Insulza Salinas, Ministro de Relaciones Exteriores.- Carlos Figueroa Serrano, Ministro del Interior.
+Lo que transcribo a Us., para su conocimiento.- José Tomás Letelier Vial, Embajador, Director General Administrativo.
