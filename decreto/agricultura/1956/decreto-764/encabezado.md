@@ -1,0 +1,3 @@
+DEROGA EL DECRETO SUPREMO Nº 495 Y APRUEBA REGLAMENTO DE CALIFICACIONES PARA EL PERSONAL DEL CONSEJO DE FOMENTO E INVESTIGACIÓN AGRÍCOLAS
+Núm.764.- Santiago, 23 Octubre 1956. Vistos estos antecedentes: Lo informado por el Consejo de Fomento e Investigación Agrícola en sus oficios números 1.082, de 10 de Julio último, y 2.398, de 15 de mes en curso; el Oficio Nº 32.787, de 1º de Agosto del presente año, de la Contraloría General de la República; el Decreto Supremo Nº 495, de 17 de Julio de 1956, expedido por este Ministerio, y lo establecido en el Decreto con Fuerza de Ley Nº 185, de 15 de Julio de 1953,
+Decreto:
