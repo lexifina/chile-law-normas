@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese.- Claudio López Silva, Mayor General, Intendente XII Región "Magallanes y Antártica Chilena".- Mario López Briones, Contralor Regional.- Adalis Oyarzún Miranda, Ministro I. Corte de Apelaciones Punta Arenas.
