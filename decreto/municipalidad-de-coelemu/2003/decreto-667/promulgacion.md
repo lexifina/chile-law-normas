@@ -1,0 +1,1 @@
+Anótese, publíquese, en el Diario Oficial, remítase copia a Contraloría Regional, Intendencia Regional del Bío Bío y Gobernación Provincial de Ñuble, Subcomisaría de Carabineros Coelemu, transcríbase y archívese.- Juan Eduardo Riquelme Venegas, Alcalde.- Patricia I. Vergara Gómez, Secretario Municipal.
