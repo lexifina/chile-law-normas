@@ -1,0 +1,2 @@
+1.o.- Concédese personalidad jurídica a la corporación denominada "Instituto de Investigaciones Agropecuarias", con domicilio en la ciudad de Santiago;
+2.o.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que da testimonio la escritura pública de fecha seis de Marzo de mil novecientos sesenta y cuatro, otorgada ante el notario público de Santiago, don Roberto Arriagada Bruce.
