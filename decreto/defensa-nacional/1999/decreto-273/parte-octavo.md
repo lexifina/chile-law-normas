@@ -1,1 +1,0 @@
-Octavo.- Todo propietario riberano tendrá derecho a pedir que se fije administrativamente el deslinde de su predio con el bien nacional de uso público que constituye la playa de mar o el terreno de playa fiscal en su caso, depositando en arcas fiscales la suma que la Dirección indique por concepto de los gastos correspondientes a la fijación de dicho deslinde.
