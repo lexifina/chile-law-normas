@@ -1,0 +1,2 @@
+ARTICULO UNICO. Se declaran de utilidad pública los terrenos necesarios para el ensanchamiento del cementerio de la ciudad de Concepcion.
+La espropiacion se limitará a una superficie de cincuenta i cinco mil setecientos once metros cuadrados en los contornos del actual cementerio i el ensanche de éste se hará con arreglo a las indicaciones señaladas en el plano levantado en el mes de Agosto de 1892, por el injeniero de Gobierno don J. A. Becerra.
