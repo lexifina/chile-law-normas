@@ -1,0 +1,1 @@
+Artículo único.- Modíficase los artículos 15 y 19, del decreto supremo N° 307, de 1979, del Ministerio de Agricultura, que aprueba el Reglamento de Alimentos para Animales, en el sentido de reemplazar los guarismos "20" por "40".
