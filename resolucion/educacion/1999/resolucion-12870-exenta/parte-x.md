@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº 12.870, de 29 de diciembre de 1999, se ha aprobado al Colegio Calazans, comuna Ñuñoa, de Santiago, el Plan y Programas Especiales de Estudio para segundo año de enseñanza media, el que se aplicará a partir del año escolar 2000.
