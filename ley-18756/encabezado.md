@@ -1,0 +1,3 @@
+SUSPENDE FUNCIONAMIENTO DE LA JUNTA DIRECTIVA DE LA UNIVERSIDAD DE CHILE Y RADICA EN SU RECTOR FUNCIONES Y ATRIBUCIONES DE DICHO ORGANISMO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
