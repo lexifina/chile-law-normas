@@ -1,0 +1,1 @@
+Asígnase el número 10 a la Línea de Buses Urbanos, de la ciudad de Puerto Montt, denominada como "Lagunitas-Bellavista" inscrita con el folio Nº1.157 en el Registro Nacional de Servicios de Transporte de Pasajeros, a cargo de esta Secretaría Regional, por la Sociedad de Transportes Lagunitas S.A.
