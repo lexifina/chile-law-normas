@@ -1,0 +1,2 @@
+Artículo único.- Miéntras se fija por una lei especial la remuneracion que corresponda a los funcionarios i empleados que figuran en las partidas 4.a i 22.a del Presupuesto del Interior, se les pagará durante el resto del presente año, a contar desde el 1.° de Agosto, la gratificacion establecida en la lei núm.
+2,276 de 5 de Marzo de 1910, con cargo al item 4,280, partida 33 del indicado Presupuesto.
