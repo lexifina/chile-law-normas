@@ -1,0 +1,1 @@
+Artículo segundo: Quedan excluidas de esta delegación aquellas comisiones de servicio al extranjero o beneficios de becas que se refieren a funcionarios de la exclusiva confianza del Presidente de la República, así como los decretos del Ministerio de Relaciones Exteriores que dispongan comisiones de servicio al extranjero.
