@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidada denominada "Corporación Educacional Teresiana Los Angeles", la que podrá usar también el nombre de "Colegio Teresiano Los Angeles", con domicilio en la provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 10 de febrero y 16 de octubre de 1997, otorgadas ante los Notarios Públicos de Los Angeles, don Juan Azolas Díaz y don Raúl Hernán Morales Adriasola, respectivamente.
