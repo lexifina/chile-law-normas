@@ -101,15 +101,16 @@ a. Primer y Segundo Año de la Educación Media
 . En los establecimientos de la modalidad Técnico-Profesional, el tiempo de Libre Disposición podrá destinarse a actividades orientadas a una formación técnica-vocacional, procurando en todos los casos que ésta sea de carácter general.
 b. Tercer y Cuarto Año de Educación Media en la modalidad Humanístico-Científica
 . En el caso de los establecimientos no adscritos al régimen de jornada completa diurna, el tiempo mínimo semanal de clases debe ser de 36 horas.
-. La Formación General abarcará obligatoriamente los sectores de Matemática, de Historia y Ciencias Sociales, de Filosofía y Psicología, de Educación Física; asimismo, los subsectores de Lengua Castellana y Comunicación, de Idioma Extranjero, dos de los tres subsectores de Ciencias Naturales, y un subsector de Educación Artística. Tendrá un mínimo de 26 horas a la semana, el que podrá ser aumentado con tiempos del ámbito de Libre Disposición.
-. La Formación Diferenciada tendrá un mínimo de 10 horas semanales, que podrá ser incrementado con tiempos del ámbito de Libre Disposición.
+. La Formación General abarcará obligatoriamente los sectores de Matemática, de Historia y Ciencias Sociales, de Filosofía y Psicología, de Educación Física; asimismo, los subsectores de Lengua Castellana y Comunicación, de Idioma Extranjero, dos de los tres subsectores de Ciencias Naturales, y un subsector de Educación Artística. Tendrá un mínimo de 27 horas a la semana, el que podrá ser aumentado con tiempos del ámbito de Libre Disposición.
+. La Formación Diferenciada tendrá un mínimo de 9 horas semanales, que podrá ser incrementado con tiempos del ámbito de Libre Disposición.
 Sobre un mínimo obligatorio de dos, es opcional el número de planes de diferenciación (o especialización) que puede fijar un establecimiento. La composición interna de cada plan de diferenciación debe considerar un mínimo de dos y un máximo de cuatro subsectores.
 . El tiempo de Libre Disposición se podrá destinar a suplementar subsectores de la Formación Diferenciada, de la Formación General, o a otras actividades curriculares definidas por el establecimiento.
 c. Tercer y Cuarto Año de Educación Media en la modalidad Técnico Profesional
 . En el caso de los establecimientos no adscritos al régimen de jornada completa diurna, el tiempo mínimo semanal de clases debe ser de 38 horas.
 . Se debe destinar al menos 12 horas semanales para desarrollar la Formación General, de acuerdo a los OF y CMO de este ámbito, siendo obligatorio en este caso considerar al menos los siguientes sectores y subsectores: Lengua Castellana y Comunicación, Idioma Extranjero, Matemática, e Historia y Ciencias Sociales.
 . La Formación Diferenciada tendrá un mínimo de 26 horas semanales.
-. El tiempo de Libre Disposición se podrá destinar a suplementar la Formación Diferenciada, la Formación General o a otras actividades curriculares definidas por el establecimiento.
+. El tiempo de Libre Disposición se podrá destinar
+a suplementar la Formación Diferenciada, la Formación General o a otras actividades curriculares definidas por el establecimiento.
 En los Cuadros Nº 1 y 2 se describen los tiempos semanales, aproximados anuales2 y totales para los cuatro años de la Educación Media, asignados a los tres ámbitos del marco curricular. El Cuadro Nº1 contiene los correspondientes a la formación Humanístico-Científica, y el Cuadro Nº 2 los de la formación Técnico-Profesional.
 Cuadro Nº1
 Marco temporal de la Formación Humanístico - Científica
