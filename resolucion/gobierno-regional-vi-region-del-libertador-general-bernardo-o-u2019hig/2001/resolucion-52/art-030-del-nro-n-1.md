@@ -1,0 +1,1 @@
+Artículo 30. En las áreas de extensión urbana y rurales, todos los proyectos de construcción y cambio de destino, deberán cumplir con las exigencias de estacionamientos, que se indican en el Capítulo 4 del Título 2 de la Ordenanza Gral. de Urbanismo y Construcciones, y las del presente Plan.

@@ -1,0 +1,1 @@
+Artículo 17. Los proyectos de subdivisión, loteo y edificación que enfrenten vías estructurantes definidas en este Plan, ubicadas en las áreas de Extensión Urbana y Rural, deberá considerar fajas de arborización que determine la municipalidad respectiva.

@@ -1,0 +1,1 @@
+Artículo 10. La explotación agrícola y/o forestal, en las Zonas de Extensión Urbana o en las Zonas de Riesgo y Protección, cuando proceda, se entenderá permitida, mientras los correspondientes terrenos no se destinen a algunos de los usos señalados en el Título IV de la presente Ordenanza.
