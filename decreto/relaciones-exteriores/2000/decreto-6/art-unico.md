@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Cooperación Turística, suscrito entre los Gobiernos de la República de Chile y la República de Colombia el 9 de mayo de 1995; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
