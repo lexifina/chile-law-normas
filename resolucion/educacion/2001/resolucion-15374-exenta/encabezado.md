@@ -1,4 +1,0 @@
-ESTABLECE ACTOS Y DOCUMENTOS DEL MINISTERIO DE EDUCACION QUE TENDRAN CARACTER DE SECRETOS O RESERVADOS, CONFORME ARTICULO 13 DEL D.F.L. NUM. 1/19.653 DE 2001 - MINISTERIO SECRETARIA GENERAL DE LA PRESIDENCIA
-Núm. 15.374 exenta.- Santiago, 19 de diciembre de 2001.- Visto: Lo dispuesto en el artículo 13 del DFL Núm. 1/19.653 de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Núm.
-18.575-Orgánica Constitucional de Bases Generales de la Administración del Estado; decreto supremo Nº26 de 2001, del Ministerio Secretaría General de la Presidencia; artículo 4º de la ley Núm. 18.956 - Reestructura del Ministerio de Educación Pública; minuta sin número y documento acompañado, ambos de fecha 5 de diciembre de 2001, de Gabinete Subsecretario de Educación, y la resolución Nº520 de 1996 de la Contraloría General de la República,
-R e s u e l v o:
