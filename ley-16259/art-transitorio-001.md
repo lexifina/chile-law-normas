@@ -1,0 +1,1 @@
+Artículo transitorio.- Las actuales pensiones de vejez e invalidez y de viudez y de orfandad que no alcancen al monto mínimo fijado por la ley para las pensiones que por estas mismas causas perciban los pensionados del Servicio de Seguro Social, serán alzadas a dicho monto.".
