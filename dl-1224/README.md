@@ -1,6 +1,6 @@
 # Decreto Ley 1.224: CREA EL SERVICIO NACIONAL DE TURISMO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6519&idVersion=1975-11-09>
-- Date: 1975-11-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de noviembre de 1975 (1975-11-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6519&idVersion=1993-11-03>
+- Date: 1993-11-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de noviembre de 1993 (1993-11-03))
 - Text layer: html
 - Units: 37
