@@ -1,0 +1,1 @@
+Nómbrase Vicepresidente Ejecutivo de la Empresa de Abastecimiento de Zonas Aisladas, Grado 2º de la Escala de Sueldos de la Empresa, a contar del 1º de abril de 2000, a don Rodrigo Ketterer Yávar (RUN Nº7.627.240-9). El Sr. Ketterer Yávar asumirá sus funciones en la fecha indicada, sin que sea necesario esperar la total tramitación de este decreto.
