@@ -1,0 +1,1 @@
+Artículo 4: Las líneas de taxis colectivos que presten servicios en la comuna de Peñaflor, deberán normalizar sus letreros, de acuerdo a la legislación vigente y en éstos deberán identificarse el número de la línea y la variante en la cual estén cumpliendo servicios, los que deberán ubicarse en el costado derecho del letrero (en el sentido de circulación del vehículo).
