@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 113 EXENTO, DE 1998
+Núm. 154 exento.- Santiago, 24 de febrero de 1998.- Visto: Lo informado por la Subsecretaría de Pesca; la comunicación previa al Consejo Zonal de Pesca de la X y XI Regiones; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política del Estado; el D.F.L. Nº 5, de 1983; la Ley Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 654 y Nº 2012, ambos de 1994, del Ministerio del Interior; el decreto exento Nº 113, de 1998, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520, de 1996, de la Contraloría General de la República.
+D e c r e t o:
