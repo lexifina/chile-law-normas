@@ -1,0 +1,1 @@
+1.- Rectifícase el Decreto Supremo N° 421, de 23 de abril de 1996, que concedió personalidad jurídica a la entidad denominada "Centro de Padres del Colegio Alianza Austral de Coyhaique", en el sentido de que el nombre de la Undécima Región citada en el decreto es "del General Carlos Ibáñez del Campo" y no "de Los Lagos".
