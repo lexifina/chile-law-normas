@@ -1,0 +1,1 @@
+Artículo único.- Compleméntase el DL. Nº 1.746, de 17 de Marzo de 1977, que reconoce, por gracia, tiempo servido por doña Elsa del Carmen Reyes Cavagnero, en el sentido que dicho reconocimiento es para todos los efectos legales.
