@@ -1,0 +1,2 @@
+1.- Pónese término a contar de esta fecha a los efectos del Decreto MOP N°. 280 del 08.07.83. en la parte concerniente al vehículo asignado al Gabinete Subsecretario de Obras Públicas.
+2.- Pónese término a las condiciones de uso excepcional de acuerdo a los Art. 1° v 3° del Decreto Ley No. 799/74; la Camioneta Datsun, Modelo 1.800 Doble Cabina, año 1983, motor N°. L18524893W, Rol DAE N°. 18735, Patente GL.2150, autorizado por Decreto MOP N°. 280 del 08.07.83.
