@@ -23,5 +23,13 @@ h) Anemia nutricional y hierro
 Marco del Mensaje Una ingesta adecuada de hierro de buena biodisponibilidad es el principal factor de prevención de la anemia nutricional por déficit de hierro.
 Condición requerida Que el alimento sea alto en hierro de buena biodisponibilidad.
 i) Acido fólico y defectos del tubo neural Marco del Mensaje Un consumo adecuado de ácido fólico en la mujer durante el período preconcepcional y durante el primer mes de gestación se ha asociado con un menor riesgo de defectos del tubo neural y otras malformaciones congénitas.
-Condición Requerida Que el alimento cumpla con el descriptor alto en ácido fólico.
+Condición Requerida Que el alimento cumpla con el descriptor alto en ácido
+fólico.
+j) LACTOBACILLUS Spp., BIFIDOBACTERIUM Spp. Y OTROS
+BACILLUS ESPECIFICOS Y FLORA INTESTINAL.
+Marco del mensaje
+El consumo diario de alimentos, leche o derivados lácteos que contengan estos bacillus vivos, contribuye a mantener el equilibrio de la flora intestinal.
+Condición requerida Los alimentos a los que se les ha adicionado estas cepas de bacillus vivos deberán contener el 100% de la cantidad de bacillus vivos declarados en el rótulo al final de la vida útil del alimento.
+Estos bacillus deberán ser resistentes al ácido clorhídrico del estómago y otras secreciones del aparato digestivo.
+El alimento no deberá estar contaminado con organismos patógenos.
 2º.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
