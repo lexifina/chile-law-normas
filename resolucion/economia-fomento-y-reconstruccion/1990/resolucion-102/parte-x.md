@@ -1,0 +1,1 @@
+1.- Acéptase, a contar desde el 27 de Abril de 1990, la renuncia voluntaria presentada por D. Jaime Saldías Rojas (RUT No. 8.081.518-2), a la designación como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción - Subrogante - en la XIa. Región, dispuesto por Decreto No.250 de 1989, de Economía.
