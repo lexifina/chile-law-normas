@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en los artículos anteriores, las pensiones otorgadas en virtud de lo dispuesto en esta ley gozarán del beneficio de revalorización de pensiones a contar del 1° de Enero siguiente a la fecha de publicación de la presente ley en el Diario Oficial.".
