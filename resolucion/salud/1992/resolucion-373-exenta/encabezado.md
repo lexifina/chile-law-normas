@@ -1,0 +1,5 @@
+PROHIBE A CONTAR DE FECHA QUE INDICA EN ESTABLECIMIENTO QUE SEÑALA LA ELABORACION Y EXPENDIO DE HORTALIZAS Y FRUTAS CRUDAS QUE CRECEN A RAS DE SUELO
+(Resolución)
+Núm. 373 exenta.- Osorno, 01 de Junio de 1992.- Vistos estos antecedentes: Que con fecha 16 de abril de 1991 se detectó un caso de un enfermo de Cólera aparentemente contagiado en la Provincia de Osorno, lo que todavia constituye un peligro de epidemia; Que epidemiológicamente existe el riesgo cierto de aparición de nuevos casos en nuestra Provincia, considerando el rebrote actual observado en el territorio nacional; Las facultades extraordinarias de orden sanitario establecidas en el Decreto Supremo No. 256 del 17 de abril de 1991 del Ministerio de Salud, publicado en el Diario Oficial del 20 de abril de 1991, otorgadas a los Servicios de Salud.
+Teniendo presente: lo prescrito en el Art. 3, Libro X, Títulos I, II Y III del Código Sanitario, las facultades concedidas por el Decreto Ley No. 2.763 de 1979, Art. 11, 14 letra N y O del Decreto Supremo No. 42 de 1986 del Ministerio de Salud, Decreto Supremo No. 91 de 1990 del Ministerio de Salud, dicto lo siguiente:
+Resolución:
