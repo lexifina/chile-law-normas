@@ -1,0 +1,2 @@
+Artículo único: Concédase, por gracia, a doña Margarita Aguilar, una Pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
+EL gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
