@@ -1,0 +1,6 @@
+ELIMINA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A CORPORACION DE FOMENTO DE LA PRODUCCION Núm. 149 exento.- Santiago, 01 de Septiembre de 1993.- Visto: Artículos N°s.1° y 3° DL. N°799 de 1974; Decreto N°1.407 de 1991 del Interior; Circular N°9.277 de 1975; Decretos N°s.39 y 65 de 1991, de Economía; Resolución N°55 de 1992 de la Contraloría General de la República; Oficio N°06223 de 1993, de la Corporación de Fomento de la Producción y antecedentes que se acompañan.
+Considerando:
+Que, la Corporación de Fomento de la Producción ha renovado parte de su parque automotriz, lo que ha dado origen a una nueva reasignación de vehículos y a dar de baja a otros.
+Que, por lo anteriormente expuesto, se hace necesario conceder autorización para circular en días Sábados, Domingos y Festivos a los vehículos recién adquiridos, para uso de algunos ejecutivos de esa Corporación; eliminar de los Decretos N°s. 39 y 65, ambos de 1993, las asignaciones y autorizaciones de la circulación concedidas a varios vehículos mediante los Decretos citados.
+Que se requiere que determinados vehículos queden exentos de la obligación de usar disco fiscal, por la naturaleza de las funciones que deben cumplir, entre otras, concurrir a actos oficiales, realizar cometidos impostergables, seguimientos y control de las inversiones que hace esa Institución.
+Decreto:
