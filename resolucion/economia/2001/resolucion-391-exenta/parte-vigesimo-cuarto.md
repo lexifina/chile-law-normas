@@ -1,0 +1,1 @@
+Vigésimo Cuarto. El retiro definitivo del Sistema por cualquiera de las causales antes señaladas, facultará al Servicio para hacer efectivo el cobro de los documentos en garantía entregados por la Entidad Auditora para el fiel cumplimiento de la tarea encomendada, quedando al margen de futuras licitaciones.

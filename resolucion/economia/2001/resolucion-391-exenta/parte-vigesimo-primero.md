@@ -1,0 +1,3 @@
+Vigésimo Primero. Los certificadores de las Entidades Auditoras que participan en el Programa C.C.D., que incurran en algunas de las situaciones que a continuación se señalan, serán retirados del Programa por el Director Regional de Pesca y no podrán continuar participando mientras no se resuelva completamente su situación y su continuidad en él. Lo anterior se producirá cuando el certificador incurra en las siguientes causales:
+a) No acudir en los días y horarios establecidos y asignados a efectuar el servicio de certificación.
+b) No acatar los procedimientos de certificación e información establecidos en el Título II de esta resolución.
