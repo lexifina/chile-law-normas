@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones que el presente decreto introduce al DS No. 127, (V. y U.), de 1977, no afectarán a las inscripciones actualmente vigentes hasta la expiración de las mismas, sea por el transcurso del tiempo o por cualquier otra causal.
