@@ -1,0 +1,1 @@
+Artículo 3°- Las normas establecidas en la ley N° 10.959, continuarán vigentes mientras no se dicte el reglamento de la Junta de Bienestar de Fábricas y Maestranzas del Ejército a que se refiere la letra b) del artículo 1° de este decreto ley.
