@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que, con la cantidad de veinte mil pesos, cancele el saldo de los honorarios a los abogados que defendieron al Fisco en el juicio con la "Compañía de Salitres de Antofagasta."
