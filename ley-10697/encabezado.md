@@ -1,0 +1,4 @@
+Ley núm. 10,697
+ABONA LOS TIEMPOS QUE INDICA A LAS PERSONAS QUE DETALLA, SERVIDOS EN LA EMPRESA NACIONAL DE TRANSPORTES COLECTIVOS DE VALPARAISO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
