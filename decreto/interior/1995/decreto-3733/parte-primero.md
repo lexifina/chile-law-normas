@@ -1,0 +1,2 @@
+Artículo Primero: Declárase Duelo Oficial en todo el territorio de la República, el día 6 de Noviembre del presente año, con motivo del fallecimiento del Sr. Yitzhak Rabin.
+En este día se izará el Pabellón Nacional a media asta en la sede de Gobierno, en las Oficinas y Reparticiones Públicas y en las Unidades de las Fuerzas Armadas y Carabineros, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
