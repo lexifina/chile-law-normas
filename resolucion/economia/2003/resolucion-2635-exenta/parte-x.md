@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.635, de 28 de octubre de 2003, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200104064 presentada por SOCIEDAD CONSERVERA SACRAMENTO LIMITADA, para instalar y operar un centro de cultivo ubicado en canal Caicaen, isla Calbuco, X Región.
