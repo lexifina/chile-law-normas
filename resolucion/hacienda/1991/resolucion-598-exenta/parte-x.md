@@ -1,0 +1,1 @@
+Desígnase a don Oscar Omar Toledo Herrera, RUT: 3.707.442-K, Jefe de Sección, grado 10º EU., de la planta de Directivos, para que se desempeñe como Director Regional Tesorero en la Tesorería Regional del Maule Talca.
