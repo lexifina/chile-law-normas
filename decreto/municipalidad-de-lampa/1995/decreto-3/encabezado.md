@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL PARA LA EXTRACCION DE ARIDOS DESDE POZOS LASTREROS DE PROPIEDAD PARTICULAR Núm. 3.- Lampa, 3 de Febrero de 1995.- Vistos y Teniendo Presente: La Ordenanza Municipal N° 01 de 02.01.95 sobre Extracción de Aridos desde Pozos Lastreros de Propiedad Particular en la Comuna de Lampa; el Acuerdo N° 210 del H. Concejo Municipal celebrado en la 2a Sesión Extraordinaria realizada con fecha 01.02.95; el oficio Ord. N° 50 de fecha 01.02.95 de la Dirección de Obras Municipales; y las facultades y atribuciones que me confiere la Ley N° 18.625, Orgánica Constitucional de Municipalidades, y
+Considerando: El oficio Ord. N° 066 de fecha 23.01.95 del Sr. Secretario Regional Ministerial de Obras Públicas
+vengo en dictar la siguiente:

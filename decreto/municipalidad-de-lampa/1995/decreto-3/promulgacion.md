@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente Decreto a los departamentos municipales que corresponda, Tesorería Municipal, Juzgado de Policía Local y Tenencia de Carabineros de Lampa. Publíquese en el Diario Oficial. Hecho archívese.- Carlos Escobar Paredes, Alcalde.- Eduardo Araneda Muñoz, Secretario Municipal.
