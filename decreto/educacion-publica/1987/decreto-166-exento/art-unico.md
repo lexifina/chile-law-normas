@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Marta Avaria Salvatierra" a la Escuela Básica G No. 490 de la localidad de La Chimba, comuna de Rengo, provincia de Cachapoal, VI Región del Libertador General Bernardo O'Higgins.
