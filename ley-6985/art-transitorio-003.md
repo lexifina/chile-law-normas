@@ -1,0 +1,1 @@
+Art. 3.° Tampoco se aplicará lo dispuesto en el artículo 3.° modificatorio del artículo 1.324, del Código Civil a las designaciones de partidores hechas en instrumentos públicos o testamentos otorgados con anterioridad a la vigencia de la presente ley. Podrán también prorrogarse sus funciones.
