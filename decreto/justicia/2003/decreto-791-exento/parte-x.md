@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Nacional Chilena de los Amigos de la Infancia", teniendo como nombre de fantasía "Amade - Chile" con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de enero y 06 de agosto de 2003, otorgadas en la Notaría Pública de Santiago, de don Iván Torrealba Acevedo.
