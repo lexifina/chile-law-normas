@@ -1,0 +1,2 @@
+1º.- Créase en la comuna de San Bernardo una Junta Inscriptora de carácter transitorio por el período de dos años contados desde la fecha en que se inicie la recepción de inscritos, la que tendrá como Circunscripción Electoral el territorio comunal.
+Durante dicho período esta Junta atenderá las inscripciones en los Registros Electorales para mujeres, mientras que las de varones serán efectuadas por la Junta Inscriptora Permanente de la comuna referida.
