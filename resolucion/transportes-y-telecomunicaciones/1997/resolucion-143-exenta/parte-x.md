@@ -1,0 +1,2 @@
+Modifícase la Resolución Nº 83/97 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el siguiente sentido:
+Fíjase para el día 1º de abril el inicio de las operaciones de las Plantas de Revisión Técnica de vehículos la sociedad, Autotest S.A. y A. Denham y Cía. Ltda., concesionadas en virtud de las Resoluciones 2/96 y 3/96, respectivamente, ambas de esta Secretaría Regional Ministerial.
