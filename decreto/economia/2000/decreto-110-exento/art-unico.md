@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 4º del decreto exento Nº 105 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, que estableció la cuota de captura de Merluza del sur (Merluccius australis), en la zona de aguas interiores y períodos que indica, en el sentido de intercalar el siguiente inciso segundo:
+''En el caso de que las cuotas establecidas en el artículo 1º no sean extraídas totalmente dentro del plazo autorizado, acrecerán para las que se establezcan en el período siguiente.''
