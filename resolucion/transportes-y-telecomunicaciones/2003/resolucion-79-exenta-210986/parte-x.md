@@ -1,0 +1,4 @@
+1.- Modifícase la resolución exenta Nº207 publicada en el D.O. el 18 de noviembre de 2000, que establece las fechas en que los servicios de locomoción colectiva urbana inscritos en el Registro de Servicios de Transporte de Pasajeros de la IV Región, deberán contar a lo menos con un terminal según las exigencias del art.
+45º del D.S. 212 de 1992, estableciéndose las fechas que a continuación se indica para las ciudades que en cada caso se señala:
+a) Conglomerado La Serena-Coquimbo: 1º de enero de 2005, y
+b) Ciudades de Ovalle e Illapel: 1º de marzo de 2005.
