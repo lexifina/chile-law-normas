@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones y en la Recopilación Oficial de dicha Contraloría.
+JUNTA DE GOBIERNO DE LA REPUBLICA DE CHILE.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director General de Carabineros.
+Lo que se transcribe para su conocimiento.- René C. Vidal Basauri, Teniente Coronel, Jefe Depto. Asuntos Especiales, Subsecretario de Guerra subrogante.
