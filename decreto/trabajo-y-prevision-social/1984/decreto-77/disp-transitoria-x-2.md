@@ -1,0 +1,1 @@
+Artículo Segundo.- Mientras no existan en la planta de la Empresa Metropolitana de Obras Sanitarias los cargos de Jefe del Departamento de Administración, de Jefe del Departamento de Finanzas y de Jefe del Servicio de Bienestar, las referencias que el presente Reglamento hace respecto de ellos deben entenderse realizadas a quienes desempeñen esas funciones.
