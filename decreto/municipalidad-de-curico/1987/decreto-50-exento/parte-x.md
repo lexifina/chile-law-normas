@@ -1,0 +1,1 @@
+Elimínase la siguiente frase ubicada al pié marginal del artículo 1° del Decreto Exento No. 1.245 del 17.11.86 de la I. Municipalidad de Curicó, relativo a modificación de la Ordenanza Local sobre Derechos Municipales por Concesiones, Servicios y Permisos, por no corresponder al texto definitivo del mencionado Decreto Exento: "Derógase en el Art. 17, el inciso 1°".
