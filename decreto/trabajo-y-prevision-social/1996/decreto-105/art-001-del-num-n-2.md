@@ -1,0 +1,1 @@
+Artículo 1°.- El Departamento de Bienestar del Poder Judicial, en adelante "el Departamento" es una entidad sin personalidad jurídica que constituye una dependencia del Poder Judicial. Su objetivo será proporcionar a los afiliados y a sus cargas familiares, atención médica, social, y económica, en la medida que sus recursos lo permitan.
