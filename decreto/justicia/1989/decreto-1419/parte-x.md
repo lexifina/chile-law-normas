@@ -1,0 +1,1 @@
+Rectificase el Decreto No. 1.115, de 05 de octubre de 1989, que concedió personalidad jurídica a la entidad denominada "Escuela Espiritual Paz y Armonía", en el sentido que el nombre correcto de dicha corporación es "Escuela Espiritual Luz y Armonía", y no como en dicho decreto se indica.
