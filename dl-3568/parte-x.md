@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Cooperación en Turismo, entre el Gobierno de la República de Chile y el Gobierno de la República Arabe de Egipto, suscrito en Santiago el 16 de Octubre de 1979
