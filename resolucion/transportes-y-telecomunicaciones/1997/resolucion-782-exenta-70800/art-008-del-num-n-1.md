@@ -1,9 +1,2 @@
-Artículo 8º Servicios adicionales
-Al producto Ultracom se le podrán adicionar los siguientes servicios:
-· Retiro en domicilio.
-· Entrega en domicilio.
-· Pago en destino.
-· Acuse de Recibo.
-· Entrega en Propia Mano.
-· Servicio de embalaje y sellado.
-· Reexpediciones.
+Artículo 8, Pago en Destino.
+Al producto Ultracom Operaciones Especiales se le podrá incorporar el Servicio de Pago en Destino, sin perjuicio de los servicios postales adicionales vigentes a la fecha de imposición del envío.
