@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FONDO DE SOLIDARIDAD E INVERSION SOCIAL", DE SANTIAGO
+Santiago, 15 de Marzo de 1990.Hoy se decretó lo que sigue:
+Núm. 531.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por la Intendencia Región Metropolitana,
+Considerando: Que la entidad denominada "Fondo de Solidaridad e Inversión Social", debe contar a la brevedad con el beneficio de personalidad jurídica, a fin de dar cumplimiento a sus objetivos destinados principalmente a contribuir a la erradicación de la extrema pobreza y el desempleo: la incorporación del principio de solidaridad en todo el quehacer de la sociedad chilena y del Estado, lo que constituye un fundamento suficiente y calificado para concedérsela de conformidad con lo previsto en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
