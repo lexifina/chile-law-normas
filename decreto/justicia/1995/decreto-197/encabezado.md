@@ -1,0 +1,3 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CLUB DEPORTIVO BCI PUNTA ARENAS"
+Santiago, 7 de Febrero de 1995.- Hoy se decretó lo que sigue:
+Núm. 197.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979 y el Decreto Supremo de Justicia N° 1448, de 5 de noviembre de 1981, y lo informado por el Sr. Alcalde de la Ilustre Municipalidad de Punta Arenas, por el Sr. Gobernador Provincial de Magallanes, y por la Dirección General de Deportes y Recreación, D e c r e t o:
