@@ -13,3 +13,11 @@ k) Listado de funciones operacionales que no son requisitos pero que son de util
 l) Tipo y capacidad de los fusibles del taxímetro y su ubicación.
 m) Informe técnico emitido por un organismo de certificación a que se refiere el numeral 2° siguiente que indique las pruebas realizadas para verificar que el taxímetro cumple con los requisitos establecidos en el artículo 1° de la Resolución N° 46/93, citada y la descripción del equipamiento utilizado para la realización de las correspondientes pruebas.
 2°.- la entidad técnica a que se refiere la letra m) del numeral anterior, deberá estar reconocida por la Superintendencia de Electricidad y combustibles para actuar como organismo de certificación, de conformidad con lo dispuesto en el artículo 131 del DFL 1/82 del Ministerio de Minería.
+3.- Las personas jurídicas incluidas en la nómina a que se refiere el artículo 3° de la resolución N° 46/93 del Ministerio de Transportes y Telecomunicaciones, también deberán acompañar los antecedentes señalados en el numeral 1°, sustituyendo los datos de las letras a), b) y c) por los siguientes:
+a) Nombre de la persona jurídica y su domicilio
+b) Individualización del representante legal y su
+dirección
+c) Denominación del modelo del taxímetro que acredita
+como prototipo, en los términos del citado
+artículo 3° y principales características técnicas
+del mismo.
