@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo entre los Gobiernos de las Repúblicas de Chile y de Venezuela, sobre Prevención, Control, Fiscalización y Represión del Consumo Indebido y Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito el 2 de Abril de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
