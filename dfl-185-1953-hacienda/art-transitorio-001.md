@@ -1,0 +1,1 @@
+Artículo transitorio l°.- Para los efectos de nombramiento de personal del Ministerio de Agricultura a que se refiere el artículo 9° de este decreto con fuerza de ley, no regirán las disposiciones del artículo 149 de la ley N° 8.282 y sus modificaciones posteriores.
