@@ -1,0 +1,3 @@
+lº Créase a partir del 1º de Agosto de 1987 en la comuna de Doñihue, localidad de Lo Miranda, una Junta Inscriptora, que tendrá como territorio jurisdiccional el que se establece en el número segundo.
+2° En mérito a lo resuelto, en la Comuna de Doñihue funcionarán dos Juntas Inscriptoras, con las jurisdicciones que se indican:
+Una en Doñihue con jurisdicción en todo el territorio comunal excepto sobre el sector correspondiente a la Junta de Lo Miranda; y una en Lo Miranda con jurisdicción sobre el sector de la comuna situado al oriente de la línea recta imaginaria trazada entre la cumbre del monte del Chivato en el deslinde con la Región Metropolitana y la del cerro Trenton prolongada en línea recta hasta el límite con la comuna de Coínco, en el río Cachapoal.
