@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR GRATUITAMENTE A LA CAJA DE LA HABITACION EL DOMINIO DE LOS TERRENOS QUE INDICA
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
