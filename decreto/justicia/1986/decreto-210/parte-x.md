@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Pro Visita de S.S. el Papa, Mil Novecientos Ochenta y Siete", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 21 de febrero de 1986, otorgada ante el Notario Público de Santiago, don Guillermo Le-Fort Campos, suplente de don Enrique Morgan Torres.
+3.- La Corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto No. 349, de 1974, y sus modificaciones.
