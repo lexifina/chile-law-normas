@@ -1,0 +1,1 @@
+Art. 7.o Mientras se forma el fondo especial para pequeños créditos controlados a que se refiere la letra e) del artículo 5.o, el Directorio podrá destinar hasta la suma de $ 1.000,000 para iniciar este servicio.
