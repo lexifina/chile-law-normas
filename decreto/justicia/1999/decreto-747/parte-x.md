@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Padres y Amigos de los Autistas'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero, 16 de septiembre de 1998 y 26 de mayo de 1999, otorgadas en la Notaría Pública de Santiago, de don Enrique Tornero Figueroa.
