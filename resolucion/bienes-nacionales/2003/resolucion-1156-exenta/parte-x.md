@@ -1,0 +1,2 @@
+Rectifícase la parte dispositiva del decreto (exento) Nº 601, de fecha 29 de septiembre de 2003, del Ministerio de Bienes Nacionales, en el sentido que el Lote C se encuentra enrolado en el Servicio de Impuestos Internos con el Nº 10001-5.
+La presente resolución debe entenderse parte integrante del decreto que parcialmente se rectifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
