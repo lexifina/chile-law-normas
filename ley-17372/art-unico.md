@@ -1,0 +1,2 @@
+"Artículo único.- Abónanse, por gracia y para todos los efectos legales, ocho años, tres meses y diecinueve días en la hoja de servicios de don Abraham Poblete Azolas, servidos en el Comisariato General de Subsistencias y Precios, dependiente del Ministerio de Economía y Comercio.
+El mayor gasto que importe el cumplimiento de la presente ley, se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
