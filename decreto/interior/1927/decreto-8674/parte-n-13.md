@@ -1,0 +1,1 @@
+13. El Presidente de la República; podrá cuando lo estime conveniente, proveer cualquier empleo de la administración, trasladando a dicho cargo a un empleado de otro servicio, especialmente apto para el cargo vacante.

@@ -1,0 +1,2 @@
+22. Todos los empleados deben obediencia a los jefes de servicios a que pertenezcan y a sus superiores dentro de la oficina en que presten sus servicios. Les deben asimismo, respeto y consideración en los actos de la vida privada.
+La determinación de las funciones y la repartición del trabajo en las diversas oficinas, serán hechas por el jefe del servicio o por el respectivo jefe de la oficina, con la venia del primero, sin otra limitación que la de respetar lo que dispongan las leyes o reglamentos especiales de cada repartición.
