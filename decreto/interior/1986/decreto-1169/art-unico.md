@@ -1,0 +1,4 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos: 1º, 3º, 45º, 46º y 50º de los Estatutos de las siguientes Juntas de Vecinos:
+- "Maitenes Alto", Unidad Vecinal Nº 14, (ex-22), de la Comuna de Limache, aprobado por Decreto Supremo de Interior Nº 1.207 de 1970, y publicado en el Diario Oficial Nº 27.760 de 1970, Expediente 1210/70, V Región.
+- "Isla Lennox" (ex-"Abate Molina"), Unidad Vecinal Nº 5, (ex-30), de la Comuna de Limache, aprobado por Decreto Supremo de Interior Nº 1391 de 1976, y publicado en el Diario Oficial Nº 29.673 de 1977, Expediente 923/76, V Región.
+- "Antiguo Motódromo", Unidad Vecinal Nº 8, (ex-22), de la Comuna de Limache, aprobado por Decreto Supremo de Interior Nº 390, de 1972, y publicado en el Diario Oficial Nº 28.239 de 1972, Expediente 6507/72, V Región.
