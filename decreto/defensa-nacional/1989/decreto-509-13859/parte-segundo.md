@@ -1,0 +1,1 @@
+Artículo segundo.- Para el otorgamiento de los beneficios que se contemplan en este Reglamento, la Dirección de Previsión destinará, a lo menos un 30% del total del descuento obligatorio a que se refiere la letra a) del artículo 20° del D.L. N° 844, de 1975.
