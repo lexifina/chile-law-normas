@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Bridge Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 05 de agosto de 1987 y 18 y 19 de agosto de 1988, otorgadas ante los Notarios Públicos de Concepción, don Humberto Faundes Rivera la primera, y don Gonzalo Rioseco Martínez, suplente del anterior, las dos últimas.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
