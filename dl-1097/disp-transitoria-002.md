@@ -1,4 +1,1 @@
-Artículo segundo transitorio.- Transfiérense a la Superintendencia de Bancos e Instituciones Financieras los bienes raíces que actualmente ocupa la Superintendencia de Bancos, los bienes muebles que figuran en su inventario y los saldos disponibles de sus cuentas corrientes.
-Dentro de los sesenta días siguientes a la publicación del presente decreto ley, la Superintendencia de Bancos e Instituciones Financieras enviará al Departamento de Bienes Nacionales del Ministerio de Tierras y Colonización y a la Contraloría General de la República, un inventario de los bienes inmuebles y muebles que, en razón de lo dispuesto en el inciso anterior, pasarán al dominio de la Superintendencia de Bancos e Instituciones Financieras.
-Los bienes raíces se encuentran inscritos a fs.
-2.365, N° 3.426, del Registro de Propiedades del Conservador de Bienes Raíces de Santiago de 1971, y el Conservador practicará las inscripciones que procedan con el solo mérito de esta disposición.
+Artículo segundo transitorio.- DEROGADO
