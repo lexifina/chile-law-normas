@@ -1,0 +1,1 @@
+Art. 1.° El Presidente de la República determinará el dia en que ha de abrirse el Archivo Nacional con arreglo al tiempo que se invierta en preparar el local en que ha de establecerse i los útiles necesarios.
