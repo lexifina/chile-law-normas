@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Cooperación para Combatir el Narcotráfico y la Farmacodependencia, suscrito en Ciudad de México, México, el 2 de Octubre de 1990, entre el Gobierno de la República de Chile y los Estados Unidos Mexicanos.
