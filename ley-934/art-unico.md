@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de sesenta i dos mil pesos al ítem 5 de la partida 7.a del presupuesto del Ministerio de Relaciones Exteriores que consulta fondos para gastos de las subcomisiones demarcadoras de límites i adquisicion de material para las mismas.
