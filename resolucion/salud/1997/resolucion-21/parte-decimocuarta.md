@@ -1,0 +1,1 @@
+Decimocuarta.- En los casos que sea necesario, y previa disposición del médico tratante, los beneficiarios convencionales podrán ser trasladados a un establecimiento del Servicio de mayor complejidad, conforme a las normas vigentes, con cargo al Ejército.
