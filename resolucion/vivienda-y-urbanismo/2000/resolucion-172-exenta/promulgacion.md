@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y un diario de circulación regional y transcríbase.- Miguel Angel García Caro, Secretario Regional Ministerial Vivienda y Urbanismo Región de Magallanes y Antártica Chilena.
