@@ -1,0 +1,1 @@
+Artículo 11°. La Empresa de Correos de Chile se reserva el derecho de denegar las solicitudes de autorización así cuando las necesidades e intereses de la Empresa lo aconsejen, sin expresión de causa.

@@ -1,0 +1,1 @@
+Artículo 10°. En caso de incumplimiento por parte del usuario de las condiciones pactadas, la Empresa de Correos de Chile se reserva el derecho de suspender de inmediato el servicio y poner término al respectivo contrato sin expresión de causa ni aviso previo.
