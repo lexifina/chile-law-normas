@@ -1,0 +1,1 @@
+Que aprueba las Convenciones sobre reconocimiento recíproco de títulos de profesiones liberales suscrito por los representantes de Chile i el Ecuador el 9 de Abril de 1897, i por los representantes de Chile i el Brasil, el 4 de Mayo del mismo año.
