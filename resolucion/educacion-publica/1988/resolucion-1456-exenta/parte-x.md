@@ -1,1 +1,0 @@
-Por resolución exenta No. 1.456 de fecha 03 de junio de 1988, del Subsecretario de Educación Pública, se aprobaron las modificaciones introducidas a las normas de evaluación, promoción y titulación del Centro de Formación Instituto Chileno Británico de Cultura de Viña del Mar, las que podrán aplicarse a contar del primer semestre académico 1988.
