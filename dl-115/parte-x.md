@@ -1,0 +1,2 @@
+Reconócese, para todos los efectos legales y previsionales, a don Jorge Eduardo Valenzuela Almarza, los años comprendidos entre 1937 y 1948, ambos inclusive, que trabajó como profesor de Biología y Francés en los Colegios de los Sagrados Corazones de Valparaíso, Viña del Mar y Santiago.
+Las imposiciones que debiera integrar don Jorge Eduardo Valenzuela Almarza, en la respectiva Caja de Previsión, se imputarán al ítem Pensiones del Presupuesto del Ministerio de Hacienda.
