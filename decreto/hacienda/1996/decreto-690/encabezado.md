@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES AL DECRETO N° 846 DE 1989 MODIFICADO POR LOS DECRETOS QUE SEÑALA
+Núm. 690.- Santiago, 5 de Junio de 1996.- Vistos: Lo dispuesto en el artículo 90 de la Ley N° 18.768; el decreto con fuerza de Ley N° 120, de Hacienda, de 1960 y ley N° 18.851; el decreto supremo N° 846, de Hacienda, de 1989, en su texto reemplazado por el decreto supremo N° 1.074, de Hacienda, de 1991, y modificado por los decretos supremos N° 496, de Hacienda, de 1992, y N° 188, de Hacienda, de 1993; lo propuesto por Polla Chilena de Beneficencia S.A., mediante oficio Ord. N° 676, de 23 de Abril de 1996, y las facultades que me confiere el artículo 32 N° 8 de la Constitución Política de la República de Chile.
+D e c r e t o:
