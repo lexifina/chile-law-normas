@@ -1,0 +1,2 @@
+Aprueba convenio celebrado entre el Servicio de Salud que se indica y la I. Municipalidad que se señala, que modifica el convenio de traspaso de establecimientos asistenciales celebrado entre las partes, sustituyendo las cláusulas pertinentes, con el objeto de actualizar los Programas de Salud y reemplazar el sistema de transferencia de recursos financieros, a la Municipalidad: Sistema de Facturación por Atenciones Prestadas por el Sistema Per Cápita.
+Otras estipulaciones constan en convenio y decreto que se extracta.-
