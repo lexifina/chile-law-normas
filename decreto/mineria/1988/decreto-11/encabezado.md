@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES MINERAS EN LAS COVADERAS QUE SEÑALA
+Santiago, 08 de Febrero de 1988.- Hoy se decretó lo que sigue:
+Núm. 11.- Visto: La solicitud presentada por don Fernando Carvajal Maldonado para que se le permita ejecutar labores mineras en la covadera denominada Punta Barranco donde ha manifestado las pertenencias Patricia 1 al 25 ubicada en la Ia. Región, Provincia de Iquique, Comuna de Iquique; lo informado por el Ministerio de Agricultura mediante oficio No. 25, de 19 de enero de 1988 lo dispuesto en el No. 6 del artículo 17 del Código de Minería y en el artículo 6° del Reglamento del mismo Código en la letra e) del artículo 3° del Decreto con Fuerza de Ley No. RRA. No. 25 de 1963, modificado por el Decreto Ley No. 3.557 y la facultad que me concede el No. 8° del artículo 32 de la Constitución Política de la República,
+Decreto:
