@@ -1,6 +1,0 @@
-Por Resolución No. 738 de 30 de Junio de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don René Javier Cárcamo Andrade R.U.T. No. 7.727.783-8, domiciliado en la ciudad de Queilén, calle Pedro Aguirre Cerda No. 71, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo de los recursos Cholga, Chorito y Choro, en Canal Queilén, Sector Yategua, Comuna de Quellón, Provincia de Chiloé, X Región, en un área de 20.000 m2. Las coordenadas geográficas son las siguientes de acuerdo con el Plano que acompaña a su solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1325 y la Carta del Instituto Hidrográfico de la Armada No. 716:
-Vértice A Latitud 42° 55' 37,00" S Longitud 73° 37' 17,00" W
-Vértice B Latitud 42° 55' 39,00" S Longitud 73° 36' 56,00" W
-Vértice C Latitud 42° 55' 44,00" S Longitud 73° 36' 57,00" W
-Vértice D Latitud 42° 55' 42,00" S Longitud 73° 37' 18,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
