@@ -1,0 +1,1 @@
+1°.- Acéptase, a contar del 11 de Marzo de 1990, la renuncia presentada por don Roberto Darrigrandi Chadwick, RUN 4.481.707-1, al cargo de Director General de la Empresa de los Ferrocarriles del Estado.
