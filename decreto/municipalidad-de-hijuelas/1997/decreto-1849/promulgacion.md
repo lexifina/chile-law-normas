@@ -1,0 +1,1 @@
+Anótese y comuníquese, transcríbase a todos los departamentos municipales, publíquese en el Diario Oficial, cúmplase y archívese.- Rolando Pacheco Suárez, Alcalde.- Carlos Campos Vicencio, Secretario Municipal.
