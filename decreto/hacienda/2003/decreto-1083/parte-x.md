@@ -1,0 +1,1 @@
+Nómbrase, a contar de la total tramitación del presente decreto, a doña María Catalina Bau Aedo, RUT Nº 5.169.397-3, en el cargo de Director Nacional de la Dirección Nacional del Servicio Civil, grado 1º C, de la Escala Unica de Sueldos.
