@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la "Cooperativa de Servicio de Abastecimiento de Agua Potable y Saneamiento Ambiental de la Comunidad de Sarmiento Limitada", de Sarmiento; provincia de Curicó;
+2º.- Apruébase el estatuto por el cual ha de regirse dicha Cooperativa, en conformidad a los términos contenidos en el documento privado, protocolizado con fecha 26 de Junio de 1965, ante el notario de Santiago don Pedro Avalos Ballivián;
+3º.- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la "Cooperativa de Servicio de Abastecimiento de Agua Potable y Saneamiento Ambiental de la Comunidad de Sarmiento Limitada", de Sarmiento provincia de Curicó, inicie sus operaciones sociales.
