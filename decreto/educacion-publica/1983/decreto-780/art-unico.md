@@ -1,0 +1,1 @@
+Articulo único.- Declárase Monumento Histórico la Colección Etnográfica de Isluga, de propiedad del Instituto Profesional de Iquique y actualmente depositada en bodegas del Museo Municipal de la misma ciudad.
