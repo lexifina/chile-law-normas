@@ -1,0 +1,1 @@
+"Artículo único.- Prorrógase por un año la autorizacion otorgada a la Empresa de los Ferrocarriles del Estado, por la lei número 3,237, de 5 de Febrero último, para cobrar en moneda corriente las tarifas de la Red Central, siempre que el cambio internacional exceda de diez peniques por peso."
