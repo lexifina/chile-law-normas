@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de mayo de 2003, la renuncia voluntaria que don Alejandro Ferreiro Yazigi, RUT Nº 6.362.223-0, Grado 1º E. F., formula a su cargo de Superintendente de Administradoras de Fondos de Pensiones.
