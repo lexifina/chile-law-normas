@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hogar de la Madre Campesina Cristina Rivera de Lizana", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 08 de noviembre de 1990 y 27 de enero y 12 de marzo de 1992, otorgadas ante el Notario Público de Valdivia, doña Carmen Podlech Michaud.
