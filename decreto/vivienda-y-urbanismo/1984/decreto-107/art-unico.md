@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº 62 (V. y U.), de 1984, en el sentido de agregar el siguiente inciso a su artículo 9º:
+"No obstante lo dispuesto en el inciso anterior, el Ministro de Vivienda y Urbanismo, oyendo al Intendente Regional respectivo, podrá, mediante resoluciones, limitar la participación de postulantes en el proceso de selección a efectuarse en una o más comunas, o en una agrupación de comunas, a alguno o algunos de los niveles socio-económicos definidos por la "Ficha CAS", o fijar cuotas de viviendas en uno o más conjuntos habitacionales, para la atención de los postulantes por niveles".
+Por razones de urgencia, la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
