@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Padres y Amigos de los Autistas, V Región", que podrá usar el nombre "ASPAUT V Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 01 de febrero de 1988 y 07 de abril de 1989, otorgadas ante el Notario Público de Viña del Mar, doña Irma Naranjo Quaglia.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
