@@ -1,0 +1,1 @@
+III Reglamento de ejecucion Los infrascritos, visto el artículo 19 de la Convencion principal i el artículo 21 de la Convencion concerniente al cambio de encomiendas postales, en nombre de sus respectivas Administraciones, han arreglado, de comun acuerdo, las siguientes medidas para asegurar la ejecucion de la mencionada Convencion.

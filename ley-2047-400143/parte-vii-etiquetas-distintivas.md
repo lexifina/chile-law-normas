@@ -1,0 +1,7 @@
+VII
+Etiquetas distintivas
+1.- Cada encomienda, así como en el boletin de espedicion relativo a ella, deberá llevar una etiqueta conforme al modelo "D" adjunto, e indicar en ella el número de rejistro i el nombre de la Oficina de depósito. La misma Oficina de oríjen no podrá emplear, al mismo tiempo, dos o varias series de etiquetas, salvo el caso en que las series se hagan distinguir por una anotacion complementaria.
+2.- El boletin de espedicion deberá, ademas, llevar la impresion por la Administracion de oríjen, en el lado de la direccion, del sello que indique el lugar i la fecha del depósito.
+3.- Cada encomienda con valor declarado o reembolso, así como el boletin de espedicion relativo, deberán llevar una etiqueta roja con la indicacion del "Valor declarado" o "Reembolso" en caractéres latinos.
+4.- Las encomiendas que se enviaren por espreso llevarán, así como los boletines de espedicion respectivos, la impresion de un sello o una etiqueta que tenga en caractéres gruesos la palabra "Express".
+5.-Cuando las encomiendas contengan especies amonedadas, materias de oro o de plata u otros objetos preciosos, las etiquetas prescritas por los párrafos 1, 3 i 4 que anteceden i estampillas que hubiere colocadas en las encomiendas, deberán ir separadas unas de otras a fin de que no puedan servir para ocultar las lesiones de la envoltura. No deben tampoco abarcar dos caras de la envoltura, a fin de que no cubran el borde.
