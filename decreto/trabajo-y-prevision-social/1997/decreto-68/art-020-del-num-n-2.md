@@ -1,0 +1,1 @@
+Art. 20º.- Para gozar de los beneficios que se contemplan en el presente Reglamento, salvo los establecidos en el artículo 9º, será necesario que el afiliado tenga una antigüedad de, a lo menos, 4 meses al momento en que se produce la causal del beneficio.

@@ -1,0 +1,1 @@
+Art. 14º.- Las solicitudes de préstamos deberán señalar dos codeudores solidarios, quienes deberán ser socios del Bienestar, y tener una renta igual o superior a la renta del solicitante. En ningún caso podrá ser aval el afiliado que haya copado su capacidad de endeudamiento, a que se refiere el artículo precedente.
