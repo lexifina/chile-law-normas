@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- En predios actualmente destinados por el Plan Regulador correspondiente a alguna clase o escala de equipamiento, se entenderán admitidas las clases o escalas de equipamiento que correspondan conforme al artículo 2.1.36. de la Ordenanza General de Urbanismo y Construcciones.

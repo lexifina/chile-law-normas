@@ -1,0 +1,2 @@
+Artículo 2º transitorio.- Cuando los Instrumentos de Planificación Territorial vigentes a la fecha de entrada en vigencia del presente decreto se refieran a densidad bruta, o a densidad neta, las superficies se considerarán de acuerdo a las definiciones del artículo 1.1.2.
+Cuando los Instrumentos de Planificación Territorial mencionados precedentemente no contengan normas sobre tipo de densidad, ésta se calculará conforme a la densidad neta.
