@@ -1,0 +1,2 @@
+Anótese, tómese razón y comuníquese a la I. Municipalidad de Copiapó, a la Gobernación Provincial del mismo nombre y a la Intendencia de la III Región de Atacama y publiquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
