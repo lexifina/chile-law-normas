@@ -1,0 +1,6 @@
+Por decreto exento Nº 404 de fecha 3 de junio de 2003 del Ministerio de Educación, se reconoce oficialmente al Centro de Formación Técnica Instituto Eurochileno de Turismo o C.F.T. ITUR, inscrito en el Registro correspondiente con el Nº 312 de fecha 30 de julio de 2002, con domicilio en calle Lincoyán Nº 77 de la ciudad de Pucón, organizado por la sociedad "Sociedad Centro de Formación Técnica Instituto Eurochileno de Turismo Limitada" o "C.F.T. ITUR LTDA.", representada legalmente por don Oscar Enrique Corvalán Vásquez, cuyo fin es la docencia como técnico para egresados de enseñanza media.
+Se aprueba el proyecto institucional del Centro de Formación Técnica Instituto Eurochileno de Turismo o C.F.T. ITUR, según lo dispuesto en los artículos 65º y 67º de la ley Nº 18.962, con la carrera y título técnico de nivel superior que se indica, la que podrá impartirse a contar del año 2003, en la Sede Central de Pucón:
+Carrera : Turismo
+Título : Técnico de Nivel Superior en Turismo
+Asimismo, se aprueban las siguientes normas de evaluación, promoción y titulación para el Centro de Formación Técnica Instituto Eurochileno de Turismo o C.F.T. ITUR.
+El Ministerio de Educación hará seguimiento de su proyecto institucional y de su desarrollo progresivo, mediante el sistema de acreditación y el proceso de verificación de dicho proyecto.
