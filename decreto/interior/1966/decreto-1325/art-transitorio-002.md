@@ -1,0 +1,1 @@
+Art. 2.o- El nuevo sistema que se establece en el artículo 114, regirá a contar del 1.o de Enero de 1967, y no producirá alteración en las incorporaciones producidas con anterioridad a dicha fecha, sin perjuicio de que se rectifiquen las que se hubieren dispuesto u omitido por error.
