@@ -1,6 +1,6 @@
 # Decreto Ley 249: FIJA ESCALA UNICA DE SUELDOS PARA EL PERSONAL QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5904&idVersion=1974-01-06>
-- Date: 1974-01-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de enero de 1974 (1974-01-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5904&idVersion=1974-03-16>
+- Date: 1974-03-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de marzo de 1974 (1974-03-16))
 - Text layer: html
 - Units: 33
