@@ -1,0 +1,1 @@
+Tesorería Regional de los Lagos - Puerto Montt. Amplíase Resolución Exenta N° 181/89, en el sentido que la designación del Abogado señor Sergio René Rivera Segovia, RUT 7.496.735-1, grado 8° EU Nivel III del Escalafón de Directivos, como Abogado Provincial incluve la Provincia de Palena, además de las Provincias de Llanquihue y Chiloé.
