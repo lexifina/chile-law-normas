@@ -1,0 +1,1 @@
+Artículo segundo: Fíjase el siguiente texto refundido del decreto supremo Nº 53, de Educación, de 1995, que reglamenta el Programa de Becas para alumnos de enseñanza media, cuyo texto es el siguiente:
