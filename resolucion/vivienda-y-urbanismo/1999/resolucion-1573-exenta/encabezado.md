@@ -1,0 +1,5 @@
+LLAMA A INSCRIPCION DE POSTULANTES PARA EL LLAMADO EXTRAORDINARIO 1999, A POSTULACION AL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (TITULO I Y TITULO II) DESTINADO A LA ATENCION DE DAMNIFICADOS DE LA IV REGION DE COQUIMBO
+Santiago, 11 de junio de 1999.- Hoy se resolvió lo que sigue:
+Núm. 1.573 exenta.- Visto: El D.S. Nº167 (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. Nº53 (V. y U.), de 1999, que modifica el D.S.
+Nº8 (V. y U.), de 1998 y dispone llamado extraordinario a postulación para atender a los damnificados por la catástrofe derivada del terremoto acaecido en la IV Región de Coquimbo al Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. Nº2.456, de Interior, de 1997, prorrogado por el D.S. Nº2.089, también de Interior, de 1998; la resolución exenta Nº507, de los Ministerios de Hacienda y de Vivienda y Urbanismo, de fecha 18 de febrero de 1999; la resolución exenta Nº818, de fecha 25 de marzo de 1999, publicada en el Diario Oficial del 29 de marzo de 1999, dicto la siguiente
+R e s o l u c i ó n:
