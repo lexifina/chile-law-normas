@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA QUE CONCEDA EL USO DE LOS TERRENOS QUE INDICA A LA COMPAÑIA HUANCHACA, DE BOLIVIA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
