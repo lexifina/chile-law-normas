@@ -1,0 +1,3 @@
+Artículo único.- Suspéndese para el año escolar 1995, el uso del uniforme escolar establecido en el Decreto Supremo de Educación N° 161 de 1979, sin perjuicio que aquellos alumnos que dispongan de uniforme deban usarlo de preferencia.
+No obstante, los Directores de establecimientos educacionales, con acuerdo del respectivo Centro de Padres y Apoderados podrán aplicar las disposiciones pertinentes de conformidad con su propia realidad. El acuerdo respectivo deberá comunicarse a los padres y apoderados antes del inicio del año lectivo correspondiente.
+Los Secretarios Regionales Ministeriales de Educación deberán cautelar el cumplimiento de estas disposiciones.
