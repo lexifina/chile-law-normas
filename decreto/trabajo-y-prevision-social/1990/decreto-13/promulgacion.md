@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de 18 República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- María Teresa Infante Barros, Ministro del Trabajo y Previsión Social.- Martin Costabal Llona, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Saluda a U., Ramiro de Stefani Torres, Subsecretario de Previsión Social, Subrogante.
