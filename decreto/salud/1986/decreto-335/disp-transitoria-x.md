@@ -1,0 +1,2 @@
+Artículo transitorio.- El porcentaje mínimo dispuesto en este decreto no afectará a los contratos de los profesionales funcionarios generales de zona cursados antes de la fecha de su toma de razón, ni a sus renovaciones en el mismo carácter.
+Tampoco será aplicable a los profesionales funcionarios generales de zona, actualmente contratados, que sean designados para cumplir becas de retorno ni a quienes a esta fecha tengan la calidad de becarios de retorno.
