@@ -6,15 +6,18 @@ Fíjase las siguientes exigencias sanitarias específicas para la internación a
 5.- El plantel de procedencia está libre de Brucella mellitensis, Brucella ovis, Salmonella abortus ovis y Aborto enzoótico de las ovejas y Maedi Visna.
 6.- En el plantel de procedencia y en los predios colindantes, no e han presentado evidencias clínicas de las siguientes enfermedades: Ectima contagioso, Campilobacteriosis (C. fetus), Leptospirosis y Sarna, durante los 90 días previos al embarque.
 7.- Los ovinos son nacidos y criados en la región de procedencia; o permanecieron en ella, a lo menos durante los 6 meses anteriores a la exportación. Durante los 45 días que precedieron al embarque, estuvieron en aislamiento bajo control oficial, período en el cual no presentaron signos de enfermedades transmisibles y fueron sometidos, con resultados negativos, a las pruebas diagnósticas, tratamientos y vacunaciones que a continuación se señala:
-7.1 Lengua azul: Inmunodifusión en agar gel; o Prueba ELISA 7.2 Leptospirosis: Tratamiento antimicrobiano efectivo. 7.3 Paratuberculosis: Prueba ELISA
+7.1 Lengua azul: Inmunodifusión en agar gel; o Prueba ELISA
+7.2 Leptospirosis: Tratamiento antimicrobiano efectivo.
+7.3 Paratuberculosis: Prueba ELISA
 7.4 Agalaxia Contagiosa: Prueba ELISA
-7.5 Brucelosis: Br. melitensis y Br. ovis: Fijación del complemento.
+7.5 Brucelosis: Br. melitensis y Br. ovis: Fijación del
+complemento.
 7.6 Salmonella abortus ovis: Prueba de Fijación del
 Complemento.
 7.7 Aborto enzoótico ovino: Fijación de complemento.
 7.8 Maedi visna: Prueba ELISA
 7.9 Fiebre Q: Fijación de Complemento o Prueba ELISA
-7.10 Toxoplasmosis: Prueba ELISA o Prueba de Aglutinación látex
+7.10 SUPRIMIDA
 7.11 Parasitismo: Tratamiento de endo y ecto parásitos con productos de probada eficacia.
 8.- Las pruebas diagnósticas señaladas deberán efectuarse en laboratorios oficiales o reconocidos oficialmente y ellas no se exigirán si el país de procedencia está libre de la enfermedad correspondiente, debiendo acreditarse dicha condición.
 9.- Los animales no deben ser inmunizados con vacunas a gérmenes vivos.
