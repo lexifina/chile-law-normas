@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1° y 3° del Estatuto de la Junta de Vecinos "Villa Montijo Norte", Unidad Vecinal N° 25 (ex 45), de la Comuna de Cerro Navia (ex Pudahuel), aprobado por Decreto Supremo de Interior N° 879 de 1982, y publicados en el Diario Oficial N° 31.343 de 1982, Expediente 3842/82, Región Metropolitana.
