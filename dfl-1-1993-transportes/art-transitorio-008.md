@@ -1,0 +1,1 @@
+Artículo 8°. El primer plan de desarrollo a que se refiere el artículo 47° de este Decreto con Fuerza de Ley, lo deberá presentar la Empresa dentro del plazo de 180 días contados desde el 3 de octubre de 1992, fecha de publicación de la Ley N° 19.170.
