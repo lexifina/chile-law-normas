@@ -1,0 +1,2 @@
+Anótese, tómese razón publíquese e insertese en la recopilación oficial de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Raúl Allard Neumann, Ministro de Educación Subrogante.- Jorge Rodríguez Grossi, Ministro de Hacienda Subrogante.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted., Gastón Gilbert Baettig, Subsecretario de Educación Subrogante.
