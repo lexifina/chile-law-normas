@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Panamá Referente a la Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Consulares, Oficiales y Especiales, suscrito el 21 de octubre de 1997;
