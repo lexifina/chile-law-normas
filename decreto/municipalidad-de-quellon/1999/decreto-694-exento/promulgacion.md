@@ -1,0 +1,1 @@
+Regístrese, anótese, comuníquese a través de los medios de comunicación radial, publíquese en el Diario Oficial y uno de circulación regional y hecho, archívese.- Osvaldo Iván Haro Uribe, Alcalde.- Arnoldo Gutiérrez Cortez, Secretario Municipal.
