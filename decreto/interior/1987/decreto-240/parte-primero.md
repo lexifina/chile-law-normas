@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Club Deportivo "Unión Porvenir", Unidad Vecinal No. 18, Comuna de Macul (ex-Unidad Vecinal No. 42, Comuna de Ñuñoa), aprobado por Decreto Supremo de Interior 721 de 24 de Julio de 1984, Diario Oficial 31.963 de 1984, Expediente 5300, Región Metropolitana.
