@@ -1,0 +1,1 @@
+Por Decreto Supremo Exento de Educación Nº 248 de 03 de marzo de 1997, que aprobó Planes y Programas de Estudio para el Colegio "International Country School", de la Comuna de Puente Alto, para la Educación Básica, los que serán aplicados a partir del año escolar 1997.
