@@ -1,0 +1,1 @@
+ARTICULO 46°.- Al personal del Cuadro Permanente y de Gente de Mar, que a la fecha de entrada en vigencia de la Ley N° 18.531, formaba parte de un escalafón especial, no le será exigible para ascender al grado máximo de su respectivo escalafón, el total de años a que se refiere el inciso segundo del artículo 51, si no tan solo los tiempos mínimos de permanencia en cada grado.
