@@ -1,1 +1,0 @@
-Artículo 3º.- El Ministerio del Interior dictará las normas e instrucciones necesarias para la administración de los recursos de las nuevas municipalidades de las comunas creadas por el decreto con fuerza de ley Nº 1-3260, de 1981.
