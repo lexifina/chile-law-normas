@@ -1,0 +1,1 @@
+Déjase sin efecto la designación del señor Salvador Valdés Prieto como Consultor de la Tercera Comisión Legislativa, efectuada mediante Resolución Exenta No. 116, de 07 de octubre de 1987, de esta entidad.
