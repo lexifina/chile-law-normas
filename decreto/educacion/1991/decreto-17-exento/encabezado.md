@@ -1,0 +1,4 @@
+FIJA MONTO UNITARIO REGIONAL DE ALIMENTACION E INTERNADO PARA EL AÑO 1991, A LOS ESTABLECIMIENTOS PARTICULARES SUBVENCIONADOS
+Núm. 17 exento .- Santiago, 4 de febrero de 1991.- Considerando que los montos de alimentación e internado difieren dependiendo de la ubicación del establecimiento educacional que tiene servicio de internado, por efecto de zona y costo de alimentación, se ha determinado fijar el monto unitario por alumno diario de subvención a nivel de región, de tal manera de asegurar el financiamiento de alimentación e internado en cada localidad, y
+Visto: Lo dispuesto en el D.F.L. N° 2, de 1989, de Educación; Decreto Supremo de Educación N° 8.144, de 1980 y N° 632, de 1983; Resolución N° 1.050 de 1980, de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile.
+Decreto:
