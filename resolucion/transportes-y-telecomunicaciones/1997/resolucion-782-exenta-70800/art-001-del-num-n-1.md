@@ -1,0 +1,1 @@
+Artículo 1º Ultracom es un servicio postal que consiste en la admisión, encaminamiento y distribución de envíos con mercaderías o documentos con estándares de distribución preestablecidos, con control computacional en todas sus etapas, que permite a personas naturales o jurídicas intercambiar este tipo de envíos, con o sin valor comercial.
