@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al sub-director de la Dirección Jeneral de Impuestos Internos, don Urbano Vergara, el derecho a jubilar con una pension anual equivalente al sueldo de que goza en el ejercicio de su cargo.
