@@ -1,0 +1,2 @@
+Artículo 1.- Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, conforme a lo dispuesto en el artículo 3, serán elegidos dentro del plazo de 60 días contado desde la fecha de publicación del presente Reglamento y asumirán a contar del 1º del mes siguiente a aquel en que se realice la votación.
+La Asociación de funcionarios deberá designar los representantes titulares y suplentes dentro del mismo plazo indicado precedente, cuando proceda, conforme al inciso 3º del artículo 18 del Reglamento General.
