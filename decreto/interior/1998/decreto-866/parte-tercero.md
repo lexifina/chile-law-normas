@@ -1,0 +1,2 @@
+Artículo tercero: Las Pensiones de Gracia que se conceden a los menores, se pagarán hasta que éstos cumplan 18 o 24 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acrediten ser alumno regular de un plantel educacional.
+El gasto que demande el presente decreto supremo, se imputará al Item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
