@@ -1,0 +1,1 @@
+1.- Acéptase a contar desde el 11 de Marzo de 1990, la renuncia presentada por el Capitán de Navío, señor Nelson Ferrada Aroca, al cargo de Subsecretario de Minería, en el que fue designado por Decreto Supremo No. 3 de 06 de Enero de 1986.
