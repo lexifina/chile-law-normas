@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 193, de Mayo 22 de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región, se autoriza al señor Víctor Manuel Paz Tapia para efectuar servicio de Taxi Colectivo no urbano dentro del Territorio Nacional.
