@@ -1,0 +1,3 @@
+Artículo segundo.- La pensión de gracia, que se concede, se pagará hasta que el beneficiario cumpla 24 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada lectivo acredite ser alumno regular de un plantel educacional.
+Facúltase a doña Sonia del Carmen Llorente Jara, madre del menor para cobrar la pensión en su representación, hasta que el beneficiario cumpla 18 años de edad.
+El gasto que demande el presente decreto supremo, se imputará al ítem "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
