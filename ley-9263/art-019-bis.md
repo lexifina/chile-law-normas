@@ -1,0 +1,1 @@
+"Artículo 19° bis. El Consejo General podrá convocar a los Consejos Regionales a Convención con el objeto de considerar los temas incluidos en la Tabla de la citación; estas Convenciones se regirán por las normas que determine el Reglamento.";
