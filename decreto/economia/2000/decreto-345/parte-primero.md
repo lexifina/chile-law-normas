@@ -1,0 +1,18 @@
+Artículo primero.- Modifícanse los decretos supremos Nº 95 y Nº 454 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, que otorgó y modificó respectivamente a Gasoducto Nor Andino S.A., RUT Nº 78.974.730-K, la concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Paso de Jama-Tocopilla, Mejillones y Coloso, en la Segunda Región, en los términos que se indican a continuación:
+1.- Modifícase la ubicación de los puntos de destino establecidos en el artículo segundo letra a), sub-letra b) número 2) del decreto supremo Nº 95, de 1998, del Ministerio de Economía y en el artículo cuarto letra b) punto de destino de la modificación denominado CE-CC del decreto supremo Nº 454, de 1998, del Ministerio de Economía, por los que se establecen a continuación:
+- Mejillones, coordenadas UTM 7.446.352,55 metros Norte y 355.980,66 metros Este, comuna de Mejillones, provincia de Antofagasta, II Región.
+- Coloso, coordenadas UTM 7.370.159,39 metros Norte y 349.118,52 metros Este, comuna y provincia de Antofagasta, II Región.
+Nota: Datum Provisorio Sudamericano 1956.
+2.- Producto de variaciones en la construcción de las obras y los afinamientos debido al microrruteo, se modifica la ruta concesionada en los decretos supremos Nº 95 y 454, de 1998, de Economía, Fomento y Reconstrucción, en los sectores señalados en la letra a), y se modifican los puntos de cruce con Gasoducto Atacama Ltda., indicados originalmente en el artículo séptimo, número uno, del decreto supremo Nº 95, de 1998, de Economía, como se describe en la letra b). Dichas modificaciones son las siguientes:
+a) Sectores modificados respecto a lo señalado en los decretos supremos Nºs 95 y 454, de 1998, de Economía.
+Sectores ''La Pacana'', ''Barros Arana'', ''Calama'', ''San Pedro de Atacama'', ''Coloso'' y ''Mejillones'', provincia de Antofagasta, II Región de Antofagasta.
+Nota: Los cambios se indican en detalle en los planos indicados en el artículo cuarto.
+b) Puntos de cruce con Gasoducto Atacama Ltda. modificados respecto al decreto supremo Nº 95, de 1998, de Economía.
+Se eliminan las coordenadas de los nueve cruces con Gasoducto Atacama Compañía Limitada, señaladas en el artículo séptimo, número uno, del decreto supremo Nº 95 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, y se reemplazan por catorce cruces cuyas coordenadas U.T.M. se indican a continuación:
+Nuevos puntos de cruce con Gasoducto Atacama Ltda.
+Sector Paso de Jama a Crucero:
+Nº 01 Norte 7.439.432,28 Este 656.154,67 Nº 02 Norte 7.434.017,19 Este 672.688,97 Nº 03 Norte 7.443.345,14 Este 649.633,91 Nº 04 Norte 7.448.002,62 Este 643.176,13 Nº 05 Norte 7.465.253,23 Este 592.475,07 Nº 06 Norte 7.510.360,66 Este 514.518,57
+Sector Crucero a Mejillones:
+Nº 07 Norte 7.487.229,01 Este 434.216,47 Nº 08 Norte 7.447.408,22 Este 385.747,14 Nº 09 Norte 7.442.201,45 Este 375.054,49 Nº 10 Norte 7.441.376,62 Este 372.512,37 Nº 11 Norte 7.440.158,46 Este 370.808,08 Nº 12 Norte 7.440.403,18 Este 370.065,58 Nº 13 Norte 7.440.247,84 Este 369.152,61 Nº 14 Norte 7.440.730,66 Este 367.875,92
+Nota: Según los planos del artículo cuarto.
+3.- En los restantes sectores se mantiene la ruta descrita en los decretos Nº 95 y Nº 454, de 1998, ambos de Economía, sufriendo ésta sólo variaciones producto del microrruteo. Por tal motivo y a efectos de mayor claridad, la ruta total del gasoducto se ha refundido con las modificaciones antes señaladas en los planos que se indican en el artículo cuarto del presente decreto, donde se grafica el trazado en su totalidad y se señala la coordenada U.T.M. de cada uno de los vértices de la ruta.
