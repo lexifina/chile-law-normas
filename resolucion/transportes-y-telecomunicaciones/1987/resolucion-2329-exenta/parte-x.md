@@ -1,0 +1,1 @@
+Por resolución exenta No. 2.329, de fecha 09 de Diciembre de 1987, de la Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la V Región, se autoriza a Manuel Fortunato Carreño Zamora para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
