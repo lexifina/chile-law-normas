@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de ciento ochenta días, contado desde la publicación de esta ley, se deberá modificar la Ordenanza General de Urbanismo y Construcciones con el objeto de adecuarla a lo dispuesto en el número 1. del artículo único de esta ley.".
