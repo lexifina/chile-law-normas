@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Seguridad Social entre la República de Chile y el Gran Ducado de Luxemburgo, suscrito el 3 de junio de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
