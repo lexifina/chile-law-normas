@@ -1,0 +1,4 @@
+SEÑALA DENOMINACION Y AMBITO JURISDICCIONAL DE LAS DIRECCIONES REGIONALES DE LAS ZONAS CENTRAL Y SUR
+Santiago, 28 de mayo de 2002.- Hoy se resolvió lo que sigue:
+Núm. 1.463.-
+R e s o l u c i ó n:
