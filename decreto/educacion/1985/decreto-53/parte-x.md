@@ -1,0 +1,1 @@
+Prorrógase a contar desde esta fecha por un nuevo período de dos años, el nombramiento de doña Lucía Carvajal Berland, como representante de los Centros de Padres y Apoderados de los Colegios Particulares ante el Consejo de Calificación Cinematográfica.
