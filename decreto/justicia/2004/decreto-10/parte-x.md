@@ -1,0 +1,3 @@
+1.- Dispónese la cancelación de la personalidad jurídica concedida a la institución denominada "Agrupación de Atletas Seniors de Chile", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 354, de 7 de abril de 1983, con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán a la Federación Atlética de Chile.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana y al Intendente de la Región Metropolitana, en conformidad a lo dispuesto en el artículo 28º del decreto supremo de Justicia Nº110, de 1979.
