@@ -27,7 +27,7 @@ SKG-004010-0104 Mapa de ruta km Plano de
 22+200 a 29+800 Servidumbre
 Escala 1:5000
 aprox.:
-SKG-004010-0105 Mapa de ruta km Plano de
-29+800 a 36+200 Servidumbre
+SKG-004010-0105 Mapa de ruta Km. Plano de
+29+800 a 31+600 Servidumbre
 Escala 1:5000
-aprox.:
+aprox.
