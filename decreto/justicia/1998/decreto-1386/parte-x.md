@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Hermandad de la Costa - Nao de Arica'', con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 5 de agosto de 1996 y 21 de septiembre de 1998, otorgadas ante los Notarios Públicos de Arica, don Armando Sánchez Risi, y de Concepción, don Mario Patricio Aburto Contardo, respectivamente.
