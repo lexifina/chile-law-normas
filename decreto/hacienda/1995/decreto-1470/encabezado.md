@@ -1,0 +1,3 @@
+REGLAMENTA OPERACION DE LA MODALIDAD DE PREMIACION INSTANTANEA, QUE FORMA PARTE INTEGRANTE DE LOS SORTEOS DE LOTERIA TRADICIONAL, POR POLLA CHILENA DE BENEFICENCIA S.A.
+Núm. 1.470.- Santiago, 15 de Diciembre de 1995.- Visto: El oficio N° 1.336, de 13 de junio de 1995, del señor Gerente General de Polla Chilena de Beneficencia S.A.; lo dispuesto en el artículo 2° del D.F.L. N° 120, de Hacienda, de 1960, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo N° 152, de Hacienda, de 1980; la ley N° 18.851 y el artículo 32, N° 8, de la Constitución Política de la República de Chile,
+Decreto:
