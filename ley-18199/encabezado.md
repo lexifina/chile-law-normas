@@ -1,0 +1,3 @@
+PRORROGA LOS PLAZOS QUE INDICA; MODIFICA EL ARTICULO 3° TRANSITORIO DEL DECRETO LEY N° 818, DE 1974, Y ESTABLECE NORMAS PARA LA ENAJENACION DE BIENES QUE SEÑALA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
