@@ -1,0 +1,4 @@
+1.- Desígnase al Sr. Carlos Osvaldo Duhalde Hernández, RUN. 7.537.221-3, en el cargo de Director del Servicio de Salud Arauco, grado 2º EUS., 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente de acuerdo al Art. 19º de la Ley Nº 19.185, en calidad de suplente, a contar del 10 y hasta el 31 de enero de 1997.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con esta designación el Sr. Duhalde Hernández conserva el cargo de Subdirector Administrativo, grado 3º EUS. que sirve en calidad de titular, en el Servicio de Salud Concepción.
+3.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Servicio de Salud Arauco.
