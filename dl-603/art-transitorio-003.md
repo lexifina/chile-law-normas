@@ -1,0 +1,1 @@
+Artículo 3º.- Mientras no se dicte el reglamento de este decreto ley, continuarán operando los sistemas y medios de prueba para la concesión del subsidio, su mantención y demás procedimientos contemplados en la legislación actualmente vigente.
