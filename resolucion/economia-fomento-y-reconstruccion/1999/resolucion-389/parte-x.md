@@ -1,6 +1,0 @@
-Por resolución Nº389 de 11 de marzo de 1999 de esta Subsecretaría, otórgase a PESQUERA FRANCIS DRAKE S.A., un permiso extraordinario de pesca para la unidad de pesquería del recurso hidrobiológico langostino amarillo Cervimunida johni, fijada en el artículo 1º del D.S.
-Nº787, de 1996, del Ministerio de Economía, Fomento y Reconstrucción.
-Este permiso extraordinario tendrá vigencia para las temporadas de pesca de la especie Langostino amarillo, que se fijen en los años 1999 a 2008, ambos inclusive, y faculta a su titular para pescar anualmente el 1% de la cuota global anual de captura, de conformidad a lo dispuesto en el artículo 39 de la Ley General de Pesca y Acuicultura.
-Pesquera Francis Drake S.A. deberá pagar en las fechas que a continuación se indican, los montos en dinero expresados en UTM que se señalan y que corresponden a las cuotas anuales individualizadas en el numeral anterior:
-Diciembre 1999 430 UTM Diciembre 2000 430 UTM Diciembre 2001 430 UTM Diciembre 2002 430 UTM Diciembre 2003 430 UTM Diciembre 2004 430 UTM Diciembre 2005 430 UTM Diciembre 2006 430 UTM Diciembre 2007 430 UTM
-Déjase sin efecto la resolución Nº1.887 de 1998, de esta Subsecretaría, que otorgó a Pesquera Isladamas S.A., un permiso extraordinario de pesca para la unidad de pesquería del recurso Langostino amarillo, en virtud de la transferencia citada en Visto.
