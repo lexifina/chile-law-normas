@@ -1,1 +1,0 @@
-Artículo 2°.- El derecho a impetrar los beneficios que concede Bienestar, caducarán luego de transcurrir 6 meses desde la fecha en que ocurrió el hecho constitutivo de la causal que se invoque para solicitarlo.
