@@ -1,0 +1,1 @@
+Desígnase, al señor Enrique D'Etigny Lyon, como representante de Chile ante el Comité Científico de Investigaciones Antárticas (SCAR), quien además en tal calidad presidirá el Comité Nacional de Investigaciones Antárticas, desempeñando sus funciones ad - honorem.
