@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Servicio Nacional de Geología y Minería (Sernageomin)" adoptado por Cambio de Notas de fechas de 9 de diciembre de 2002 y 6 de marzo de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
