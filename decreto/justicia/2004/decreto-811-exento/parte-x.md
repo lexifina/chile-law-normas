@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Transtornos Temporomandibulares y Dolor Orofacial", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de septiembre de 2002, 3 de septiembre y 20 de noviembre de 2003, otorgadas ante los Notarios Públicos de Santiago, doña Andrea Díaz-Muñoz Bagolini, la primera y don Gabriel Ogalde Rodríguez, la segunda y tercera.
