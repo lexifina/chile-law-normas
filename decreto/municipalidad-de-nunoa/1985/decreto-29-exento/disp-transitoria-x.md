@@ -1,0 +1,1 @@
+Artículo Transitorio.- Derógase el inciso 6° del artículo N° 6 de la ordenanza N° 7 de fecha 03 de Octubre de 1983, dictada por esta Municipalidad y publicada en el Diario Oficial del 18 de Octubre de 1983.
