@@ -1,0 +1,1 @@
+Artículo 1° Transitorio.- La lista de mercancías excluidas del sistema simplificado de reintegro de exportaciones menores no tradicionales a que se refiere la ley N° 18.480 que deba fijarse antes del 31 de marzo de 1990, se confeccionará en base al arancel aduanero aprobado por el decreto de Hacienda N° 679, de 1981.
