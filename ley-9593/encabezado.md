@@ -1,0 +1,3 @@
+FIJA CONDICIONES EN QUE PODRA IMPORTARSE LA PASTA MECANICA O QUIMICA DESTINADA A LA FABRICACION DE HILADOS DE SEDA ARTIFICIAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
