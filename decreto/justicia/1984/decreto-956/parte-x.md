@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Empleados Particulares Jubilados y Montepiados de la Comuna de Tomé", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 30 de Mayo y 08 de Octubre de 1984, otorgadas ante el Notario Público de Tomé, doña Marianne Hauser Soto.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974.
