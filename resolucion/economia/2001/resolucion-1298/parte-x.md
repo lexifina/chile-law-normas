@@ -1,0 +1,1 @@
+Por resolución Nº 1.298, de 20 de junio de 2001, de esta Subsecretaría, autorízase a PESQUERA PLAYA BLANCA S.A. para ampliar actividades con la nave "Hoddevick", en el área marítima de la I a la IV Regiones, por fuera del área de reserva artesanal, donde podrá capturar con trampas el recurso Langosta enana.
