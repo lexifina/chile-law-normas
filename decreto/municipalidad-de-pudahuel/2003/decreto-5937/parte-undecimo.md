@@ -1,0 +1,1 @@
+Artículo undécimo: Las subvenciones o aportes una vez aprobadas por el Concejo Municipal, se otorgarán a partir del mes de Enero de cada año, de acuerdo al flujo de caja que elabore la Secretaría Comunal de Planificación en conjunto con la Dirección de Desarrollo Comunitario

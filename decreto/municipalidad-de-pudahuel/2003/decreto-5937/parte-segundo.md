@@ -1,0 +1,1 @@
+Artículo segundo: La Municipalidad otorgará subvenciones y aportes para fines específicos a personas jurídicas de carácter público o privado, sin fines de lucro, que colaboren directamente en el cumplimiento de sus funciones y en general que soliciten transferencia de fondos.
