@@ -1,0 +1,7 @@
+APRUEBA NORMAS PARA LA PLANTA FISICA DE LOS LOCALES EDUCACIONALES QUE ESTABLECEN LAS EXIGENCIAS MINIMAS QUE DEBEN CUMPLIR LOS ESTABLECIMIENTOS RECONOCIDOS COMO COOPERADORES DE LA FUNCION EDUCACIONAL DEL ESTADO, SEGUN EL NIVEL Y MODALIDAD DE LA ENSEÑANZA QUE IMPARTAN Núm. 548.- Santiago, 9 de Noviembre de 1988.- Considerando:
+Que, los locales educacionales deben reunir ciertas características que permitan que la labor educativa se desenvuelva en un marco físico adecuado;
+Que, las características propiamente constructivas están contenidas en la legislación general vigente que es aplicable a las edificaciones:
+Que, corresponde al Ministerio de Educación Pública fijar las normas que determinen las exigencias mínimas que, según el nivel y modalidad de enseñanza que impartan, deben cumplir los locales educacionales declarados cooperadores de la función educacional del Estado; y
+Visto: Lo dispuesto en el Decreto Ley N° 3.476, de 1980; Decretos Supremos de Educación N°s. 8.143 y 8.144, ambos de 1980; Decreto Supremo de Vivienda y Urbanismo N° 212, de 1984; Decreto Supremo de Salud N° 462, de 1983; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
+Apruébanse las normas para la planta física de los locales educacionales que establecen las exigencias mínimas que deben cumplir los establecimientos reconocidos como cooperadores de la función educacional del Estado, según el nivel y modalidad de la enseñanza que impartan.
