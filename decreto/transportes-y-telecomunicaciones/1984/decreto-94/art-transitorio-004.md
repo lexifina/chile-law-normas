@@ -1,1 +1,1 @@
-Artículo 4°.- El Ministerio de Transportes y Telecomunicaciones deberá definir en el plazo de 180 días, contados de la puesta en vigor de la presente política, la metodología de cálculo de las capacidades máximas para los Terminales de Buses No Urbanos.
+Artículo 4°.- DEROGADO
