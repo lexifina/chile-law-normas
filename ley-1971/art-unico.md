@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para ceder a la municipalidad de Rancagua el terreno que el Fisco posee en la calle de Bueras esquina de Cuevas de esta ciudad, para hacer en él una plaza que se denominará O"Higgins, debiendo volver este terreno a poder del Fisco si la mencionada plaza no fuere hecha por la municipalidad dentro del plazo de tres años.
