@@ -1,0 +1,1 @@
+Artículo único.- Concédese a don Máximo R. Lira el derecho a jubilacion que le correspondería como Enviado Estraordinario i Ministro Plenipotenciario, i se le declara de abono el tiempo que le falta para cumplir cuarenta años de servicios.
