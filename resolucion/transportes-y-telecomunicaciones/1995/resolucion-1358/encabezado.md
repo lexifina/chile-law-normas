@@ -1,0 +1,3 @@
+APRUEBA GABINETE TECNICO Y AUTORIZA A MUNICIPALIDAD DE LITUECHE PARA OTORGAR LICENCIAS DE CONDUCTOR Núm. 1.358 exenta.- Santiago, 25 de Agosto de 1995.- Visto: Estos antecedentes; lo dispuesto en el Art. 9° de la Ley de Tránsito, Ley N° 18.290; el Decreto Supremo N° 97/84 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y la Resolución N° 55, de 1992, de la Contraloría General de la República; y
+Teniendo presente: Lo informado por el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la VI Región, en el sentido de que la Municipalidad de Litueche cuenta con Gabinete Técnico provisto de los elementos requeridos para el otorgamiento de licencias;
+R e s u e l v o:
