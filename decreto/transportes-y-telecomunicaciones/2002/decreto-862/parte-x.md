@@ -1,0 +1,26 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, otorgada a la empresa Entel Telefonía Móvil S.A., R.U.T. Nº 96.679.680-4, con domicilio en Avenida Andrés Bello Nº 2711, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para cambiar la dirección y denominación de la Estación Base denominada Sausalito, autorizada por decreto supremo Nº 93 de 2000, del Ministerio de Transportes y Telecomunicaciones:
+NUEVA DIRECCION DE LA ESTACION BASE
+C. Geográficas
+Base Dirección, Reg. G. Dependencia Lat. Long.
+comuna Antena CCM Sur Oeste
+(dBi)
+Reñaca Calle 5 18,5 VAMSC01 32°58'04" 71°32'31"
+Segunda
+entre
+Avenida
+Borgoño y
+Avenida
+Central,
+Viña del Mar.
+2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Los plazos, serán los que se indican a continuación:
+Inicio Término Inicio Observación
+Obras Obras Servicio
+1 mes 3 meses 7 meses Todos estos plazos están
+referidos a la fecha de
+publicación en el Diario
+Oficial del presente decreto.
+4. La autorización provisoria otorgada por resolución exenta indicada en la letra f) de los vistos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+5. La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la referida fecha de publicación, la Subsecretaría hubiere recibido conforme las instalaciones y obras.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
