@@ -1,0 +1,1 @@
+Artículo Segundo: Dicho beneficio que tendrá la duración de 10 meses, regirá a contar desde el 01 de Marzo de 1992 y será compatible con no más de dos auxilios económicos adicionales, ya sea que se trate de subvención, préstamo, beca o beneficio en General.
