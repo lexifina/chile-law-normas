@@ -1,0 +1,3 @@
+LEY NUM. 17.666 ASIGNA EL 10% LOS INGRESOS GENERALES DEL PRESUPUESTO DE LA CORPORACION DE MAGALLANES A LOS MUNICIPIOS QUE SENALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
