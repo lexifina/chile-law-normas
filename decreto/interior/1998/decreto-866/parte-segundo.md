@@ -1,0 +1,1 @@
+Artículo segundo: Facúltase a doña Ximena de las Mercedes León Osorio, Rut. 6.747.866-5, madre de los menores, para cobrar las pensiones en su representación, hasta que los beneficiarios cumplan 18 años.
