@@ -1,0 +1,4 @@
+FIJA TEXTO DEFINITIVO DE LA LEY GENERAL DE BANCOS
+Núm. 3,154.- Santiago, 23 de Julio de 1947.- Vista la facultad que me confiere el artículo 2.o de la ley número 6,672, de 27 de Septiembre de 1940, para refundir en un solo texto el de la Ley General de Bancos, fijado por decreto supremo número 2.115, de 23 de Julio de 1935, con las modificaciones de la ley citada,
+Decreto:
+El texto definitivo de la Ley General de Bancos, según decreto-ley número 559, de 26 de Septiembre de 1925, modificado por el decreto-ley número 782, de 21 de Diciembre de 1925, por la ley número 4,070, de 19 de Junio de 1926, por los decretos con fuerza de ley número 65 y número 192, de 26 de Marzo y 15 de Mayo de 1931, y por las leyes número 4,997, de 30 de Septiembre de 1931, número 5,086, de 10 de Marzo de 1932, número 5,581, de 31 de Enero de 1935, y número 6,672, de 27 de Septiembre de 1940, será el siguiente:
