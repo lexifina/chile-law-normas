@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº 663, de 30 de junio de 1998, publicado en el Diario Oficial con fecha 25 de septiembre de 1998, que aprueba el texto del Estatuto Tipo al cual pueden ceñirse los Cuerpos de Bomberos; en el sentido de que en el artículo 6º, donde dice ''i)'', debe decir ''f''.
