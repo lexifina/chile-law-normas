@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE.- Alfonso Serrano, Ministro del Trabajo y Previsión Social subrogante.- Patricio Carvajal, Ministro de Defensa Nacional.
