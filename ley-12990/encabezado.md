@@ -1,0 +1,3 @@
+AUMENTA, POR GRACIA, LA PENSION DE QUE ACTUALMENTE DISFRUTAN DOÑA AMELIA JIMENEZ VIUDA DE SAEZ Y SU HIJA SOLTERA DOÑA ROSA AMELIA SAEZ JIMENEZ
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
