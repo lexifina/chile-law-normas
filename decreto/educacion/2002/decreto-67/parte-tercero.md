@@ -1,0 +1,1 @@
+Artículo tercero: Los alumnos deberán completar la ficha mencionada, a más tardar el día 30 de abril del año 2002, momento a partir del cual, los directores de los establecimientos educacionales deberán entregar las fichas de los postulantes en los Departamentos Provinciales de Educación en el plazo máximo de tres días.
