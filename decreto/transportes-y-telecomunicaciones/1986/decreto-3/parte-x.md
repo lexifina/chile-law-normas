@@ -1,0 +1,2 @@
+Cadúcase, de acuerdo a lo dispuesto en los
+artículos 14 y 23 letra c), de la Ley No. 18.168 de 1982, la concesión de radiodifusión sonora en frecuencia modulada, otorgada para la ciudad de Angol, a don Hugo Rodolfo Gallegos Bravo, por Decreto Supremo No. 155 de fecha 02 de Septiembre de 1980, del Ministerio de Transportes y Telecomunicaciones, por haber alterado, sin permiso previo, las características técnicas de las instalaciones, elemento esencial de la concesión.
