@@ -1,0 +1,3 @@
+Artículo 3.4.3.- Inmuebles o zonas de conservación histórica.
+Los Inmuebles o Zonas de Conservación Histórica graficados en el Plano PRR-04 y detallados en el listado correspondiente a la Zona Z-S4, se declaran como tales de acuerdo a lo prescrito en el artículo 60 de la Ley General de Urbanismo y Construcciones.
+Los permisos para su rehabilitación, reconstrucción o modificación de cualquier índole sólo podrán ser otorgados por la Dirección de Obras Municipales con la autorización previa de la Secretaría Ministerial de Vivienda y Urbanismo de la Región Metropolitana y de acuerdo a las condiciones especiales fijadas en la presente Ordenanza.

@@ -1,0 +1,1 @@
+Artículo 1.3.- El área territorial de aplicación del Plan corresponde al área urbana comprendida y delimitada por la poligonal cerrada cuya descripción se encuentra en el artículo 2.1 de la presente Ordenanza y que constituye el límite urbano de Recoleta.
