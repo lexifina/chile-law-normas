@@ -1,0 +1,1 @@
+Art. 2.o El personal que fuere designado para desempeñar empleos con sueldo menor que el que actualmente disfruta, continuará gozando de la diferencia de sueldo como gratificacion. El reemplazante gozará del sueldo consultado para la planta en los artículos 5.o y 6.o
