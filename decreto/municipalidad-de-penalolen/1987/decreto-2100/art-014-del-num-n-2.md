@@ -1,0 +1,1 @@
+Artículo 14°.- Los avisos o formas propagandísticas del tipo adosado, cuando estén colocados en edificios, no deberán sobrepasar el nivel del entrepiso salvo cuando los pisos en cuestión sean del mismo propietario o cuando tengan permiso notarial del propietario respectivo. En ningún caso el aviso sobrepasará el nivel inferior del vano del segundo piso o su equivalente.

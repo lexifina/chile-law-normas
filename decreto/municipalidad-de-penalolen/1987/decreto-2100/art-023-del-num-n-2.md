@@ -1,0 +1,1 @@
+Artículo 23°.- El retiro voluntario de cualquier aviso deberá comunicarse a la Dirección de Operaciones (Depto. Inspección) quien informará a la Dirección de Finanzas la efectividad del retiro, mientras ello no ocurra, el aviso retirado se considerará existente para los efectos de la presente Ordenanza.
