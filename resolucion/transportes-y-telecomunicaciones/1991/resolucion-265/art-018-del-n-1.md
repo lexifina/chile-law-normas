@@ -1,0 +1,1 @@
+Artículo 18°.- Las mercancías o cosas destinadas a embarcarse que requieran el depósito en los recintos portuarios deberán ser entregadas al Jefe del Almacenamiento Portuario por sus dueños, consignatarios o sus representantes debidamente autorizados, dentro del término de 24 horas contado desde la fecha de su depósito, en los horarios que determine el Administrador del Puerto.

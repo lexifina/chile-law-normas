@@ -1,0 +1,2 @@
+Artículo 20°.- Como norma general, el horario en días hábiles para el retiro o acumulación de carga será de 08:00 a 18:00 horas en los Puertos de Arica y Antofagasta, sin perjuicio que pueda ser ampliado por las Administraciones de Puerto, conforme a las necesidades operativas y a las disponibilidades de recursos al efecto.
+En el evento que se solicite el retiro o acumulación de carga fuera de los horarios indicadas, estas faenas deberán ser programadas anticipadamente ante la respectiva Administración de Puerto.
