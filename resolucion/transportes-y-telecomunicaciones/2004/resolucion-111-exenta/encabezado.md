@@ -1,0 +1,4 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 111 exenta.- Santiago, 21 de diciembre de 2004.
+Vistos: El D.F.L. Nº10, de 1981 y el artículo 5º del decreto Nº615, del 2001, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales no señaladas en el citado decreto de Telecomunicaciones Nº615, de 2001; el acuerdo Nº149/2004, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Novena Extraordinaria, de 14 de septiembre de 2004; la resolución Nº520, de 1996, de la Contraloría General de la República; y en uso de las facultades que me confieren la resolución Nº1, de 2002 y la resolución exenta Nº20, de 2001, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución
