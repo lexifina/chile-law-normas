@@ -1,0 +1,2 @@
+Artículo 4°.- Reemplazase en la glosa 08-03-02-004 del presupuesto por programa 02 (Operación) del Servicio de Impuestos Internos, aprobado por la ley N.o 16.735, de 2 de Enero de 1968, el guarismo "230" por "336".
+El aumento de 106 personas contratadas que representa la modificación contenida en el inciso anterior se destinará a: 24 personas para efectuar labores de supervisión, programación y operación de computadores electrónicos; 75 personas para labores de perforación y verificación de tarjetas, y 7 personas para labores relacionadas con sistemas mecanizados."
