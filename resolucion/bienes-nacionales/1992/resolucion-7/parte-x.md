@@ -1,0 +1,4 @@
+1°.- Derógase la Resolución No. 121, de 12 de septiembre de 1991, del Ministerio de Bienes Nacionales, publicada en el "Diario Oficial" de fecha 08 de octubre de 1991.
+2°.- Establécese que doña María Angélica Palacios Martínez, Jefa del Departamento de Enajenación de Bienes, Grado 7° E.U.R. de la Planta Directiva del Ministerio de Bienes Nacionales, a contar de esta fecha, subrogará el cargo de Jefe de la División de Bienes Nacionales durante la ausencia de dicho titular.
+3°.- Establécese que doña Carmen Cáceres Valenzuela, Profesional, Grado 10° E.U.R. de la Planta Profesional de este Ministerio, a contar de esta fecha, subrogará el cargo de Jefe del Departamento de Enajenación de Bienes durante la ausencia de dicho titular.
+4°.- Por razones impostergables de buen servicio, las citadas funcionarias, asumirán de inmediato sus funciones.
