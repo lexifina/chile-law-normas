@@ -1,4 +1,4 @@
-Artículo 3.4.1. Terminadas todas las obras que contempla un proyecto aprobado o parte de él que pueda habilitarse independientemente, se solicitará la recepción definitiva total o parcial a la Dirección de Obras Municipales. Para estos efectos, el urbanizador deberá presentar los siguientes antecedentes, según sea el caso:
+Artículo 3.4.1. Terminadas todas las obras que contempla un proyecto aprobado o parte de él que pueda habilitarse independientemente, se solicitará la recepción definitiva total o parcial al Director de Obras Municipales. Para estos efectos, el urbanizador deberá presentar los planos aprobados por los Servicios competentes, y los siguientes antecedentes, según sea el caso:
 1. Solicitud de recepción definitiva total o parcial de las obras de urbanización, firmada por el urbanizador de los terrenos y el profesional competente.
 2. Certificado de ejecución de la pavimentación y sus obras complementarias, emitido por el Servicio Regional de Vivienda y Urbanización (SERVIU) o por el Departamento de Pavimentación de la Municipalidad de Santiago, según corresponda.
 3. Certificado de ejecución de las redes y obras complementarias de agua potable y alcantarillado, emitido por la Empresa de Servicios Sanitarios regional que corresponda.
@@ -6,3 +6,4 @@ Artículo 3.4.1. Terminadas todas las obras que contempla un proyecto aprobado o
 5. Certificado de ejecución de las redes de gas y sus obras complementarias, emitido por la empresa concesionaria de servicio público de gas, cuando proceda.
 6. Certificado de ejecución de las redes de telecomunicaciones y sus obras complementarias, emitido por la empresa concesionaria de servicio público de telecomunicaciones que corresponda, cuando proceda.
 7. Certificado de ejecución de las plantaciones y obras de ornato, emitido por la municipalidad respectiva.
+8. Planos y certificados de ejecución de las obras complementarias de urbanización, emitidos por las instituciones competentes, cuando se trate de modificaciones de los cursos de agua o de las redes de alta tensión, entre otras.

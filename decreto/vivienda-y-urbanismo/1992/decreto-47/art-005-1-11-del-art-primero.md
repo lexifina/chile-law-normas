@@ -1,4 +1,7 @@
-Artículo 5.1.11. El proyecto deberá ser firmado por las siguientes personas, indicándose en cada caso la calidad en que actúan:
-1. El propietario.
-2. El o los proyectistas.
-3. El constructor, si se contare con él a la fecha de presentación del proyecto. En caso contrario, el constructor deberá concurrir a suscribir el proyecto antes de dar inicio a la ejecución de la obra.
+Artículo 5.1.11. la aplicación del coeficiente de constructibilidad determina la superficie máxima posible de construir, incluidos en ella todos los recintos de cualquier edificio, vivienda, oficina, local, entre otros, y será el resultado de sumar las siguientes superficies parciales:
+1. El 100% de la superficie interior cubierta y lateralmente cerrada en forma total, medida en obra gruesa por el perímetro exterior de la edificación.
+En el caso de edificaciones pareadas o continuas, acogidas o no a la Ley de Propiedad Horizontal, se medirá por el eje de los muros medianeros, inclusive los que deslindan con los espacios comunes.
+En el caso de muros inclinados, la superficie será el área cerrada por una altura de 1,60 m, medida en forma perpendicular al respectivo piso terminado. En el caso de escaleras, se descontará la superficie correspondiente a la escotilla por una sola vez.
+2. El 50% de la superficie cubierta y lateralmente abierta por 1 lado; o abierta por 2 lados convergentes a un pilar; o lateralmente abierta por 2 o más lados con uno o más pilares.
+3. El 100% de la parte que proporcionalmente corresponde al respectivo departamento, oficina o local de un edificio, en el prorrateo de la superficie edificada que es bien común, según el artículo 111 de la Ley General de Urbanismo y Construcciones.
+No se computará la superficie cubierta y lateralmente abierta por 2 o más lados contiguos y sin ningún pilar en esta superficie ni en el perímetro de los lados abiertos; o descubierta en más de un 50% de la superficie y lateralmente abierta por uno o más lados.

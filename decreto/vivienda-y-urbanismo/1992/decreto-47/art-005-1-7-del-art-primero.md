@@ -1,7 +1,14 @@
-Artículo 5.1.7. Podrán someterse a la aprobación de la Dirección de Obras Municipales, anteproyectos de obras de construcción, en cuyo caso deberán acompañarse a la solicitud respectiva los siguientes planos a escala, suscritos por el propietario:
-1. Plano de ubicación, que señale la posición relativa de la obra respecto de los terrenos colindantes, y/o de calles y/o de plazas.
-2. Plano de planta, en que aparezca la silueta del edificio en sus partes más salientes, debidamente acotada y con indicación de sus distancias hacia los deslindes respectivos.
-3. Siluetas de todas las elevaciones del edificio que sean necesarias para definirlo adecuadamente, donde se visualicen los puntos más salientes de la construcción, los deslindes prediales, los ángulos de rasantes aplicables y el acotamiento de alturas y distancias a los deslindes.
-La Dirección de Obras Municipales deberá emitir su pronunciamiento dentro del plazo máximo de 15 días contados desde el requerimiento, el que deberá recaer sobre la normativa urbanística establecida para las zonas respectivas en los instrumentos de planificación territorial, sin perjuicio de lo señalado en la presente Ordenanza respecto de estas mismas materias.
-Los anteproyectos aprobados tendrán una vigencia de 180 días contados desde la fecha que se certifique su aprobación y las normas relativas a los aspectos a que se refiere el inciso anterior, vigentes al momento de aprobarse un anteproyecto serán válidas para los proyectos definitivos, siempre que se otorgue el permiso respectivo dentro de los 90 días siguientes al término del plazo de vigencia del respectivo anteproyecto.
-Las postergaciones de permisos de construcción a que se refiere el artículo 117 de la Ley General de Urbanismo y Construcciones, no afectarán a los anteproyectos aprobados con anterioridad a la postergación, siempre que se cumplan las condiciones señaladas en el inciso anterior.
+Artículo 5.1.7. En los casos en que deban presentarse cálculos de estabilidad, el Director de Obras Municipales deberá exigir que se acompañen pliego de cálculos y planos de estructura, ambos firmados por el proyectista, y verificar que tanto el pliego como los planos contengan las indicaciones y dibujos que para cada caso se indican en el presente artículo.
+No corresponderá al Director de Obras Municipales revisar los cálculos que contengan dichos pliegos.
+El piego de cálculos deberá contener las indicaciones siguientes:
+1. Cargas y sobrecargas verticales por metro cuadrado (fija y móvil).
+2. Fuerzas horizontales (tales como solicitaciones sísmicas, viento, empujes laterales, y sus totales por pisos).
+3. Tensiones admitidas en los materiales y en el terreno y justificación de estas últimas.
+4. Indicación de las condiciones de medianería y de las previsiones hechas.
+los planos de estructuras que se acompañarán al pliego de cálculos contendrán los siguientes dibujos:
+1. Plantas de fundaciones y de cada piso o grupo de pisos iguales, a escala 1:100 ó 1:50.
+2. Secciones generales indispensables para definir las diversas partes de la estructura a escala 1:100 ó 1:50.
+3. Detalles de construcción de fundaciones, losas, vigas, ensambles, perfiles y otros que sean necesarios para la buena ejecución de la obra, a escala 1:10, 1:20 ó 1:50, según sea conveniente para la claridad de los planos, siempre que el Director de Obras Municipales los exija.
+4. Detalles de juntas de dilatación o separación entre cuerpos.
+En el caso de adición de elementos que impliquen aumento de carga, se justificará por el cálculo la estabilidad de las partes afectadas. Lo mismo se hará en el caso de modificación de la estructura resistente, o de su rigidez, debiendo, además, justificarse la estabilidad del conjunto.
+No será necesario presentar cálculos de estabilidad de los edificios de las clases C, D, E y F, siempre que se cumpla con lo dispuesto en el Título 5 Capítulo 6 de la presente Ordenanza. Sin embargo, cuando se trate de edificios en que se reúna público, como ser escuelas, hospitales, salas de espectáculos, lugares de culto, será obligatoria la presentación de los cálculos correspondientes.
