@@ -1,0 +1,1 @@
+Modifícase el párrafo segundo del numeral 4.- de la resolución exenta Nº 1.864, de 1999, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a suprimir el punto final (.) y agregar la siguiente frase: ''y cada vez que acceda al bus o descienda de éste una persona discapacitada''.
