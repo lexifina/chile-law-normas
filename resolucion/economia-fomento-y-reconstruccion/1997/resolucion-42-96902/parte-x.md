@@ -1,8 +1,0 @@
-1º.- Otórgase a la Empresa Eléctrica Colbún Machicura S.A., Colbún S.A., concesión provisional para efectuar los estudios de aprovechamiento hidroeléctrico para la instalación de una central hidráulica productora de energía eléctrica de 64 MW, correspondientes al proyecto Central Tucapel, en la VIII Región, Provincia de Bío Bío, comuna de Quilleco.
-2º.- La presente concesión provisional se otorga en conformidad con el D.F.L. Nº 1, de 1982, del Ministerio de Minería, y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
-3º.- El plazo de la concesión provisional será de dos años a contar de la fecha de reducción a escritura pública de la presente resolución.
-4º.- Durante el período de la concesión provisional se ejecutarán los siguientes trabajos relacionados con los estudios que se autorizan:
-- Levantamientos topográficos, mediciones en terreno con instrumentación óptica y similar, emplazamiento de monolitos y referencias. Plazo: 24 meses a partir de la fecha de reducción a escritura pública de la presente resolución.
-- Prospecciones geológicas, geotécnicas y similares, calicatas, prospecciones de napas y agotamiento; ensayos de refracción en rocas, perfiles sísmicos y toma de muestras en suelos. Plazo: 24 meses a partir de la fecha de reducción a escritura pública de la presente resolución.
-- Catastros del hábitat humano, de flora y fauna del sector. Plazo: 12 meses a partir de la fecha de reducción a escritura pública de la presente resolución.
-5º.- La presente resolución deberá ser reducida a escritura pública, por el interesado, antes de treinta días contados desde su publicación en el Diario Oficial.
