@@ -1,0 +1,2 @@
+Anótese, publíquese y notifíquese al Presidente del Directorio del CDEC-SIC, al Presidente del Directorio del CDEC-SING, a la Comisión Nacional de Energía y a la Superintendencia de Electricidad y Combustibles.- José de Gregorio Rebeco, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Enrique Sepúlveda Rodríguez, Subsecretario de Economía, Fomento y Reconstrucción (S).
