@@ -1,0 +1,1 @@
+Art. 4°.- Todo comerciante ambulante, previo a la otorgación del Permiso Municipal, deberá cumplir estrictamente con la Tributación y Reglamentación del Servicio de Impuestos Internos y del Servicio de Higiene Ambiental cuando corresponda.
