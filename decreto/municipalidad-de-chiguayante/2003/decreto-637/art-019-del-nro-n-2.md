@@ -1,0 +1,2 @@
+Artículo 19. Terminales de locomoción colectiva: Los terminales de locomoción colectiva urbana e interurbana constituyen uso de suelo de tipo infraestructura y su localización deberá cumplir con las normas establecidas en la Ordenanza General de Urbanismo y Construcciones y con las normas contenidas en el Capítulo VIII.7 de la Ordenanza del Plan Regulador Metropolitano de Concepción, y sólo se podrán emplazar en las zonas en que expresamente lo permita la presente Ordenanza.
+La superficie predial mínima para los terminales de locomoción colectiva será de 1000 m².
