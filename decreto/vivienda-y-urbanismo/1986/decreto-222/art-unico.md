@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el Plan Regulador Comunal de Punta Arenas, aprobado por DS No. 218, (V. y U.), de 06 de Abril de 1971, publicado en el Diario Oficial de 28 de Abril de 1971, en el área comprendida entre calle General del Canto, Avda. José Martínez de Aldunate, calle Manuel Aguilar García y el limito urbano poniente, graficada en el plano No. 180486, aprobado por DS No. 122 (V. y U.), de 1986, en el sentido de establecer las siguientes condiciones al sistema de agrupamiento continuo permitido en dicha área:
+- Altura máxima: 7 m. Sobre esta altura se permitirá edificación aislada.
+- Profundidad máxima: 70% de cada deslindo común.
