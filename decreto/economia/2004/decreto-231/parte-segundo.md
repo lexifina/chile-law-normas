@@ -37,8 +37,7 @@ Los contenidos generales de cada Oferta de la Propuesta, son los que se indican 
 La Oferta Administrativa estará conformada por aquellos antecedentes legales, comerciales, financieros y tributarios que sirvan para identificar al proponente, comprobar su existencia legal, establecer las condiciones para cumplir con los requisitos establecidos en el artículo 7º de la ley para ser prestador de servicio público de transmisión troncal, acreditar la experticia en el rubro y su solvencia financiera.
 Las Bases detallarán los documentos que al efecto deban acompañar los proponentes en su Oferta Administrativa y asimismo, podrán establecer que la omisión de uno o más de esos documentos habilitará a la Dirección de Peajes para declarar fuera de Bases a la Propuesta de que se trate.
 6.2 De la Oferta Técnica
-a) Descripción técnica del Proyecto
-Las Bases establecerán los antecedentes, características e información del Proyecto que el proponente deberá entregar en su Oferta Técnica, dentro del marco general a que se refiere el Artículo Uno letra A.3 del presente decreto.
+a) Las Bases establecerán los antecedentes, características e información del Proyecto que el proponente deberá entregar en su Oferta Técnica, dentro del marco general a que se refiere el Artículo Primero, numerales I-3 y II-3 del presente decreto.
 b) Compromiso de Plazos
 Las Bases deberán requerir que el Proponente presente un programa de ejecución del Proyecto, identificando hitos relevantes, para efectos de la Auditoría de la Ejecución del Proyecto por parte de la Dirección de Peajes, desde el decreto de adjudicación y hasta su entrada en operación.
 6.3 De la Oferta Económica
