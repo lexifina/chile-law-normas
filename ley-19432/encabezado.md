@@ -1,0 +1,3 @@
+CONCEDE BENEFICIOS QUE INDICA A PROFESIONALES FUNCIONARIOS Y BENEFICIARIOS DE BECAS DE PERFECCIONAMIENTO QUE SEÑALA, REGIDOS POR LA LEY N° 15.076
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
