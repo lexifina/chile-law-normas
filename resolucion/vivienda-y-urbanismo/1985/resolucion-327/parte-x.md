@@ -1,0 +1,1 @@
+Limítase a los postulantes estratificados en el nivel socio económico definido por la ficha CAS-1 la participación en el proceso de selección para la asignación y venta de 48 viviendas de la población "La Aguada", de la comuna de Illapel, IV Región de Coquimbo.
