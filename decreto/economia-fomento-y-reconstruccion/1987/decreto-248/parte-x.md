@@ -1,0 +1,5 @@
+1.- Acéptase, a contar desde el 17 de Agosto de 1987, la renuncia voluntaria, presentada por D. Arturo Lillo Díaz, (RUT 5.334.072-5), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XII Región, Punta Arenas, dispuesto por Decreto de Economía No. 46 de 1986.
+2.- Nómbrase, a contar desde el 17 de Agosto de 1987, a D. Germán Enrique Lobos Andrade, (RUT 7.901.566-0), Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XII Región, Punta Arenas, grado 5° eus., del Escalafón Directivos de Secretarios Regionales Ministeriales, con derecho a un 80% de Asignación Profesional y la Asignación de zona correspondiente.
+Déjase constancia que el Sr. Lobos A., asumirá sus funciones en la fecha señalada, por razones de servicio.
+El Sr. Lobos A., deberá rendir la póliza de fianza pertinente.
+Impútese el gasto que demande este decreto, al Item 07.01.01.21.01.001, del Presupuesto de la Subsecretaría de Economía.
