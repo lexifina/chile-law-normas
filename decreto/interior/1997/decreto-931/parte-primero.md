@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por Gracia, a la menor María Angélica Miranda Aguilera, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
