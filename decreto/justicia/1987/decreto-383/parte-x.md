@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal del Centro de Información de Recursos Naturales CIREN", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 3.477 del Repertorio, con fecha 25 de agosto de 1986, y la escritura pública otorgada el 11 de marzo de 1987, ante los Notarios Públicos de Santiago, don Alvaro Bianchi Rosas y don Eduardo Pinto Peralta, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1074, y sus modificaciones.
