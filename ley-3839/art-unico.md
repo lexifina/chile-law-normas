@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al doctor don Amable Caballero, para los efectos de su jubilacion, un abono del tiempo que le falta para completar su derecho a jubilar con el sueldo íntegro de que actualmente goza, como jefe de la Oficina Central de Vacuna.
