@@ -1,0 +1,4 @@
+LEY NUM. 19.567
+MODIFICA EL CODIGO DE PROCEDIMIENTO PENAL Y EL CODIGO PENAL EN LO RELATIVO A LA DETENCION, Y DICTA NORMAS DE PROTECCION A LOS DERECHOS DEL CIUDADANO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
