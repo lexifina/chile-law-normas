@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional V Región Valparaíso, Gobernación Provincial de San Felipe de Aconcagua, publíquese, trancríbase a los Departamentos Municipales y archívese.- Jorge Derderian Flehan, Alcalde.- Carlos Cordero Calderón, Secretario Municipal.
