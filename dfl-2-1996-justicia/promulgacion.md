@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- M. Soledad Alvear Valenzuela, Ministra de Justicia. Lo que transcribo para su conocimiento.- Le saluda atentamente, Eduardo Jara Miranda, Subsecretario de Justicia.
