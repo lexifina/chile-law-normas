@@ -1,0 +1,11 @@
+APENDICE
+CARACTERISTICAS DE DISPOSITIVOS DE LLAMADA SELECTIVA
+Este apéndice es parte integrante de la Norma Técnica para el Servicio de Banda Local.
+1. Para efectos de la presente norma se entenderá por dispositivo de llamada selectiva el aparato que mediante la emisión de un código y asociado a un equipo de banda local que opera en la banda de 26,960 - 27,410 MHz, permite activar en forma remota el circuito silenciador (squelch) de los equipos que obedecen a dicho código.
+2. El dispositivo de llamada selectiva que se utilice en el servicio de banda local deberá cumplir con los siguientes requisitos:
+a) Emplear señales de tonos audibles o subaudibles, considerándose como tonos subaudibles aquellos cuyas frecuencias o combinaciones de ellas son inferiores a 150 Hz.
+b) El control que active la emisión del código del dispositivo de llamada, deberá tener una posición intermedia, entre la posición de reposo y la posición de operación, de manera tal que el operador pueda percatarse que el canal de banda local esté despejado antes de emitir la llamada.
+c) El tiempo total de operación del dispositivo de llamada selectiva durante un ciclo completo, es decir, para la activación del circuito silenciador de un equipo y para recibir la confirmación de que el llamado fue recibido por la otra estación del sistema, no podrá exceder de 15 segundos.
+d) El control, mencionado en la letra b) anterior, activará la emisión del código de llamada por el sólo hecho de ser llevado a la posición de operación, sin necesidad de tener que seguir en esa posición mientras dure la emisión y volviendo automáticamente a la posición intermedia al dejar de presionarlo.
+e) Una vez activado el dispositivo de llamada selectiva instalado en una estación con la cual se desea establecer la comunicación, éste deberá señalizar a la estación que efectuó la llamada que recibió el código y que su circuito silenciador fue activado y, además, señalizará que se ha registrado tal llamada. Esta última señalización o aviso perdurará por tiempo indefinido hasta que el operador requerido responda el llamado.
+f) No se permitirá el uso de dispositivos que emitan señales con la intención de llamar la atención del corresponsal buscado o cualquier otro dispositivo que no cumpla con las características señaladas anteriormente.
