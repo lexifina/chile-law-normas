@@ -1,0 +1,2 @@
+1.o. Concédese personalidad jurídica a la corporación denominada "Club Radical de Andacollo "Eugenio Medina Fernández", con domicilio en dicha localidad del departamento de Coquimbo; y
+2.o. Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de La Serena, don Elíseo Peña Abos-Padilla, de fecha 12 de Abril de 1948, modificada por la escritura pública de 26 de Octubre del mismo año, otorgada ante el notario, público de Santiago don Pedro Avalos Ballivián.
