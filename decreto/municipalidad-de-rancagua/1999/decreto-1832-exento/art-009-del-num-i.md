@@ -1,0 +1,1 @@
+Artículo 9º: Si el conductor desea dejar estacionado en el lugar hasta cinco horas seguidas su vehículo, podrá colocar de una sola vez y en un mismo acto, el número de fichas necesarias en el parquímetro, para cubrir ese espacio de tiempo o uno menor, proporcionalmente.
