@@ -1,0 +1,1 @@
+Que aprueba la convencion suscrita entre los representantes de Chile i Bolivia en 12 de Julio de 1897, destinada a establecer las condiciones en que debe efectuarse el servicio de encomiendas postales entre ámbos paises.
