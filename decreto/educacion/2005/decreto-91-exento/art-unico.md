@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por un nuevo período legal de cuatro años, en calidad de consejera en el Consejo de Calificación Cinematográfica a doña Paulina del Carmen María León Manfredini, cédula nacional de identidad Nº 2.635.488-9, profesora de educación básica y consejera educacional y vocacional.
