@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región Metropolitana; publíquese en el Diario Oficial de la República; transcríbase a las reparticiones Municipales y archívese.- Andrés Venegas Véliz, Secretario Municipal, Alcalde Subrogante.- Diego Castro Ugarte, Director de Control, Secretario Municipal Subrogante.
