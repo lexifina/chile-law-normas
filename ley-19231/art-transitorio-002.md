@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- El encasillamiento a que se refiere el artículo 2° operará con efecto retroactivo al 1° de Enero de 1993 y deberá ser ingresado en la Contraloría General de la República por la Empresa dentro de los treinta días siguientes a la fecha de la publicación de esta ley.
