@@ -1,0 +1,1 @@
+Artículo 57.- Los depósitos o lugares de expendio que no cumplan con los requisitos señalados en el artículo anterior, podrán ser clausurados por el Servicio hasta que subsanen las deficiencias observadas.
