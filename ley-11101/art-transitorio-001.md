@@ -1,0 +1,1 @@
+Artículo transitorio Para las designaciones de los actuales funcionarios en los nuevos grados modificados de acuerdo con el artículo 1.o de la presente ley, se considerará la situación que dichos funcionarios tenían en la planta de la Secretaría y Administración General el 1.o de Marzo de 1952, y dentro de un mismo grado, se considerarán los años de servicio".
