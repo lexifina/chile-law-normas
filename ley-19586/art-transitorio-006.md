@@ -1,0 +1,1 @@
+Artículo 6º.- Facúltase al Presidente de la República para nombrar en forma directa y previo concurso público de antecedentes, dos Subprefectos y cuatro Comisarios que integrarán el Escalafón de Finanzas, perteneciente a la Planta de Oficiales, Oficiales de los Servicios, que se crea mediante esta ley, conforme a los requisitos de ingreso.
