@@ -1,0 +1,1 @@
+Artículo décimo séptimo: Todos los organismos y entidades del sector público y privado que reciban recursos del Ministerio del Interior, deberán rendir cuenta documentada de la inversión de los mismos, en los términos señalados en la Circular N° 70.490, de 06 de Octubre de 1976, de la Contraloría General de la República.
