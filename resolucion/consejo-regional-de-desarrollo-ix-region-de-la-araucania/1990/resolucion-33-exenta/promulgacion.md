@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Curarrehue y archívese.- Alejandro González Samdhod, Brigadier General, Intendente Regional, Presidente COREDE IX Región de La Araucanía.- Eduardo Portilla Rodríguez, Secretario Ejecutivo, COREDE IX Región.
