@@ -1,0 +1,4 @@
+1º.- Declárase Norma Oficial de la República de Chile, la siguiente:
+NCh 204, Of. 77: Acero Barras laminadas en caliente para hormigón armado.
+2º.- Por el presente decreto supremo se dejan sin efecto las normas NCh 204, Of. 67 y NCh 519, Of. 69, ambas declaradas oficiales de la República de Chile, por decretos supremos números 237 y 602, de fechas 8 de Marzo de 1968 y 25 de Junio de 1970, respectivamente, del Ministerio de Obras Públicas y Transportes.
+3º.- La norma aprobada en el número 1º de este decreto deberá ser publicada íntegramente en la revista u órgano de difusión del Instituto Nacional de Normalización, el que deberá enviar tres ejemplares de dichas normas debidamente certificada su conformidad con el texto oficial a la Contraloría General de la República y, además, proporcionará gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que se trata.
