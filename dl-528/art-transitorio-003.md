@@ -1,0 +1,1 @@
+Artículo 3°- El encasillamiento a que se refiere el artículo 1° transitorio del presente decreto ley, se efectuará a contar del 1° de Enero de 1974, debiendo consultarse los fondos correspondientes en la Ley de Presupuesto de la Nación.
