@@ -1,0 +1,1 @@
+Artículo 21.- Será condición indispensable para participar en una propuesta, acreditar una capacidad económica disponible de un 15% del valor del presupuesto estimativo de las obras, salvo que, en casos muy justificados, dada la naturaleza de aquella sea conveniente fijar en las Bases Especiales un porcentaje diferente.

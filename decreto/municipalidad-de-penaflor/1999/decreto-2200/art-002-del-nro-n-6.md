@@ -1,0 +1,1 @@
+Artículo 2.- Sólo las personas naturales o jurídicas con inscripción vigente en el registro podrán optar a los llamados que se hagan para proveer, construir y en general ejecutar obras, estudios, diseños de proyectos, consultorías o servicios de responsabilidad y/o financiamiento dependiente de la I. Municipalidad de Peñaflor.
