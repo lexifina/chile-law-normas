@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Apoyo Integral para el Adulto Mayor", la que también podrá llamarse, "Corporación Laureles", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 03 de febrero y 03 de noviembre de 2003, otorgadas en la Notaría Pública de Antofagasta, de don Vicente E. Castillo Fernández.
