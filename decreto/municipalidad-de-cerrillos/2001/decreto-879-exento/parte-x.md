@@ -1,0 +1,4 @@
+1. Derógase el artículo 7º del Título II, de la ordenanza Nº15 que Establece Normas Sobre Otorgamiento de Patentes de Alcoholes y Fija Horario de Funcionamiento de Establecimientos de Expendio de Bebidas Alcohólicas, en atención al acuerdo de la 14ª Sesión Ordinaria del Concejo Municipal.
+2. Publíquese la presente modificación en el Diario Oficial y procédase de conformidad al artículo 2º de la ordenanza Nº1, sobre notificaciones y publicaciones de resoluciones alcaldicias.
+3. En virtud de lo anterior, el Departamento de Abastecimiento deberá publicar el presente decreto en el Diario Oficial y el Secretario Municipal deberá dar la publicidad que corresponda a la modificación que se aprueba por este acto.
+4. El gasto que irrogue la ejecución del presente decreto deberá imputarse a la cuenta 22.17.002 Publicidad y Difusión del Presupuesto Municipal
