@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO:
+Artículo único.- No obstante lo señalado en la letra b) del artículo 1° de la presente resolución, los vehículos podrán circular con una altura máxima de 4.20 m y; los semirremolques construidos y diseñados para el transporte de automóviles podrán hacerlo, transportando éstos con una altura máxima de 4.30 m. Esta disposición regirá desde la fecha de publicación de la presente resolución y hasta el 31 de diciembre de 1994.
