@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Protocolo a la Convención Internacional para la Regulación de la Caza de Ballenas, de 1946, adoptado en Washington, Estados Unidos de América, el 19 de Noviembre de 1956; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
