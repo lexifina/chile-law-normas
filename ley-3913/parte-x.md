@@ -1,0 +1,1 @@
+Por tanto, en uso de la facultad que me confiere el artículo 73, parte 19, de la Constitucion Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como lei de la República.
