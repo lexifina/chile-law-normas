@@ -1,0 +1,4 @@
+MODIFICA DECRETOS Nºs. 342 Y 360, DE 1982 SOBRE CIRCULACION DE VEHICULOS DE LA INDUSTRIA AZUCARERA NACIONAL S.A. IANSA
+Núm. 93.- Santiago, 10 de Abril de 1085.- Visto: Artículos lo y 3º del decreto ley Nº 799, de 1974, modificado por el DFL Nº 12-2.345, de 1979; circular Nº 9.277, de 1975, de la Contraloría General de la República; decretos de Economía Nºs. 342 y 360, de 1982; lo solicitado por la Industria Azucarera Nacional S.A., IANSA, en su oficio Ord. 001018, de 29 de Marzo de 1985.
+Considerando: Que la Gerencia General de la Industria Azucarera Nacional S.A. ha solicitado modificación de los decretos de Economía Nºs. 342 y 360, de 1982; en el sentido de reemplazar, por un automóvil nuevo, el vehículo destinado para uso de la Gerencia General, el que a su vez reemplazará el vehículo de la Gerencia General de la Planta de Linares, el cual será enajenado,
+Decreto:
