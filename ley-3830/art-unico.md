@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Empresa de los Ferrocarriles del Estado para contratar en las instituciones de crédito nacional una cuenta corriente por la suma de veinte millones de pesos ($ 20,000,000) moneda corriente, que destinará a cancelar las cuentas pendientes del ejercicio financiero del año 1921.
