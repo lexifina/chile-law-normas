@@ -1,0 +1,1 @@
+Rectifícase el artículo 2º del decreto Nº 48 de 2000 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido de sustituir la referencia que se hace a la Norma Chilena Oficial ''NCh21139.Of89'' por ''NCh2139.Of89''.
