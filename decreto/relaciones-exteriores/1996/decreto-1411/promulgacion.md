@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República de Chile.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores Subrogante.- Manuel Marfán Lewis, Ministro de Hacienda Subrogante.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Carlos Mladinic Alonso, Ministro de Agricultura.
+Lo que transcribo a US. para su conocimiento.- Cristián Barros Melet, Embajador, Director General Administrativo.
