@@ -1,0 +1,1 @@
+Artículo 280.- En todo lo concerniente serán aplicables a la minería del carbón las disposiciones del Título XI "Explosivos en la Minería", del presente Reglamento, en tanto ellas sean complementarias y no se contrapongan a las normas de este capítulo.

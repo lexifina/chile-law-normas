@@ -1,0 +1,1 @@
+Artículo 63.- En lo que no está expresamente normado en este Reglamento, la Empresa Minera deberá cumplir con las normas Sanitarias vigentes, según lo estipula el "Reglamento sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo", y el Código Sanitario.

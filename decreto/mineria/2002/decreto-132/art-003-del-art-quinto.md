@@ -1,0 +1,1 @@
+Artículo 3.- Sin perjuicio de las disposiciones contenidas en este Reglamento, serán igualmente aplicables a la Industria Extractiva Minera aquellas normas de seguridad contenidas en la reglamentación nacional, en tanto sean compatibles con éstas.

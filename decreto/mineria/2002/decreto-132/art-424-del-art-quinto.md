@@ -1,0 +1,1 @@
+Artículo 424.- Las líneas y "mallas de tierra" deberán inspeccionarse a lo menos una (1) vez al año, revisando conductores, conexiones y efectuando las mediciones eléctricas correspondientes de cuyos resultados se deberá llevar un registro.

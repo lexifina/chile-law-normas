@@ -1,0 +1,1 @@
+Artículo 580.- Cuando se inicie un disparo con cordón detonante, el detonador o detonadores requeridos para el encendido del disparo no deberán ser unidos al cordón hasta que todas las personas, excepto el disparador y ayudante, se hayan alejado a una distancia segura.

@@ -1,0 +1,1 @@
+Artículo 385.- Las defensas y elementos de protección de las máquinas no deben ser retirados de ellas, excepto para realizar reparación, mantención o lubricación. Una vez cumplidas estas labores, las defensas y elementos de protección deben reponerse inmediatamente.

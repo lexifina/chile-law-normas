@@ -1,0 +1,1 @@
+Artículo 382.- Se prohíbe introducir petróleo, gasolina u otro solvente volátil en el interior de un cilindro, recipiente o tubería de aire, o usar esos solventes para lavar el cárter de un compresor.

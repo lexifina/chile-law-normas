@@ -1,0 +1,1 @@
+Artículo 549.- En el caso de usar detonadores eléctricos y explosivos en base a nitroglicerina deberá evitarse el golpe excesivo en el taqueo y se deberán usar para este efecto solamente taqueadores de madera o de plástico especial endurecido, sin partes metálicas ferrosas.

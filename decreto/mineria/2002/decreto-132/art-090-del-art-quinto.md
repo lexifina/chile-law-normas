@@ -1,0 +1,1 @@
+Artículo 90.- Antes de ingresar a una chimenea en construcción se debe chequear que no existan rocas sueltas en las cajas, escaleras o patas mineras con riesgo de desprenderse en el momento de ascender. Deberá chequearse además la presencia de gases nocivos y de oxígeno.

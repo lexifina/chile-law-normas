@@ -1,0 +1,1 @@
+Artículo 519.- El transporte peatonal de explosivos y accesorios deberá efectuarse en distintos tiempos y no conjuntamente. Si se necesitare realizarlo al mismo tiempo por dos personas, éstas deberán mantener entre sí una distancia de seguridad mínima de quince (15) metros.

@@ -1,0 +1,1 @@
+Artículo 54.- Si la reparación de un equipo requiere pruebas o ajustes para los cuales sea necesario energizar y mover la máquina, habiendo personal expuesto, se deberá contar con un análisis de riesgo y procedimiento específico de la tarea y todo el personal participante deberá estar instruido al respecto.

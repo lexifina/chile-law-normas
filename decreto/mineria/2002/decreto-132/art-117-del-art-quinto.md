@@ -1,0 +1,2 @@
+Artículo 117.- La extracción de mineral o de estéril por medio de "apires", queda limitado a diez metros (10m) verticales y a veinte metros (20m) de recorrido inclinado.
+Para una mayor profundidad o recorrido, el Administrador debe proveer de los dispositivos o equipos tales como tornos, poleas, huinches o similares, los que se instalarán de acuerdo a estudios y diseños realizados por profesionales técnicos sobre la materia.

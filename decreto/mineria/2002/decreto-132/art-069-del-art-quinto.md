@@ -1,0 +1,1 @@
+Artículo 69.- Será obligación de toda Empresa Minera establecer planes y programas que den satisfacción a los compromisos ambientales adquiridos, haciendo extensivas tales obligaciones a sus Empresas Contratistas y Subcontratistas

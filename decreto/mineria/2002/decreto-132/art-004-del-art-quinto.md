@@ -1,0 +1,1 @@
+Artículo 4.- De acuerdo a lo dispuesto en el artículo 2º, Título I del Decreto Ley Nº 3.525 de 1980, corresponderá al Servicio Nacional de Geología y Minería, la competencia general y exclusiva en la aplicación y fiscalización del cumplimiento del presente Reglamento.

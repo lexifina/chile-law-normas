@@ -1,0 +1,1 @@
+Artículo 415.- Se deben inscribir en los respectivos registros indicados en el articulo 397 todos los desperfectos notables detectados, y también las medidas adoptadas, al realizar las tareas de mantención.

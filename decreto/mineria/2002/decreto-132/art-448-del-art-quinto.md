@@ -1,0 +1,1 @@
+Artículo 448.- Las operaciones de reparación, conexión o desconexión, o cualquier intervención que se efectúe en los cables portátiles, como los utilizados en perforadoras, palas y equipos de levante, deben hacerse con la energía desconectada y los sistemas de bloqueo colocados.
