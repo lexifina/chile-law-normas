@@ -1,0 +1,5 @@
+Artículo undécimo
+Salvo acuerdo en contrario de las Partes, la Comisión de Conciliación reglamentará su procedimiento, que, en todo caso, deberá ser contradictorio. En materia de información, la Comisión si no decide por unanimidad otra cosa sobre el particular, procederá de acuerdo con las disposiciones del Título III de la Convención de La Haya, de 19 de Octubre de 1907, para la reglamentación pacífica de los conflictos internacionales.
+Las deliberaciones de la Comisión serán secretas, a menos que ella, de acuerdo con las Partes, decida otra cosa sobre el particular.
+Las Partes estarán representadas en la Comisión por agentes que tengan la misión de servir de intermediarios entre ellas y la Comisión; ellas podrán, además, hacerse asesorar por consejeros y peritos nombrados por ellas para este efecto y pedir la audiencia de todas las personas cuyo testimonio les parezca útil.
+La Comisión tendrá, por su parte, la facultad de pedir explicaciones verbales a los agentes, consejeros y peritos de las dos Partes, así como de toda otra persona que juzgue útil hacer comparecer con el asentimiento de su Gobierno.

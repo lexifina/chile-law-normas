@@ -1,0 +1,4 @@
+Artículo primero
+Las Altas Partes Contratantes se comprometen en someter al procedimiento de conciliación todas las dificultades que lleguen a suscitarse entre ellas y que no hayan podido ser resueltas por la vía diplomática dentro de un plazo razonable.
+No obstante, el compromiso del inciso precedente no se aplicará ni a las cuestiones que el Derecho Internacional deja entregadas a la competencia exclusiva de una Parte ni a las diferencias para cuya solución esto sea prescrito un procedimiento especial por otras Convenciones entre las Altas Partes Contratantes, ni a las diferencias relativas al Estatuto territorial de las Partes.
+En caso que el informe elaborado por la Comisión Permanente o especial de Conciliación prevista por el presente Tratado no haya sido aceptada por ninguna de las dos partes, continuará en vigencia y será aplicable, si hay lugar a ello, el Artículo 15 del Pacto de la Sociedad de las Naciones.
