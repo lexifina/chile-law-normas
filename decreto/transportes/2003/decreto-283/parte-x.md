@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Bellsouth Comunicaciones S.A., R.U.T. Nº87.845.500-2, con domicilio en Avenida El Bosque Sur Nº90, piso 12, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Eliminar el radioenlace denominado Cañete- Contulmo, autorizado por decreto supremo Nº28 de 2003, del Ministerio de Transportes y Telecomunicaciones.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+3. La autorización provisoria indicada en la letra f) de los Vistos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
