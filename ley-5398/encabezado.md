@@ -1,0 +1,3 @@
+AUTORIZA AL BANCO CENTRAL DE CHILE PARA OTORGAR CREDITOS DIRECTOS O INDIRECTOS, EN LA FORMA QUE SE INDICA, A LA CAJA DE CREDITO POPULAR
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
