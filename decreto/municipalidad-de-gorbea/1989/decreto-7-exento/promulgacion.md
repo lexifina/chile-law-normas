@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, Transcríbase a la Intendencia de la IX Región de La Araucanía y Departamentos Municipales y Archívese.- Mario Navarrete Riquelme, Alcalde (S).- Leslie P. Noack Gómez, Secretario Municipal (S).
