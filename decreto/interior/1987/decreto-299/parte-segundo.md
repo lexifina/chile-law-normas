@@ -1,0 +1,3 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los estatutos de las organizaciones funcionales que indica:
+- Club Deportivo de Pesca y Caza "Pudahuel Unido", Unidad Vecinal No. 10, Comuna de Cerro Navia (ex-Unidad Vecinal No. 30, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 083 de 18 de Enero de 1985, Diario Oficial 32.110, de 1985, Expediente 5.702, Región Metropolitana.
+- Centro de Madres "Anexa Lautaro", Unidad Vecinal No. 12, Comuna de Lo Prado (ex-Unidad Vecinal 6, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 323 de 27 de Marzo de 1984, Diario Oficial 31.911 de 1984, Expediente 4.938, Región Metropolitana.
