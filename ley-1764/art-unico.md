@@ -1,0 +1,1 @@
+"Artículo único.- Se declaran de utilidad pública los terrenos necesarios para la construccion del ferrocarril de Melipilla a San Antonio en la seccion comprendida entre Puangue i El Sauce i para la formacion de un pozo de lastre entre los kilómetros 73,5 y 74".
