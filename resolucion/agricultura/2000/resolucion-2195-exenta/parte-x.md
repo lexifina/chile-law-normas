@@ -21,7 +21,8 @@ A.10.- Contenido en volumen para productos líquidos y en peso neto para product
 Cuando sea necesario se podrán autorizar otras indicaciones para expresar el contenido.
 A.11.- Indicación de si el producto es inflamable, corrosivo o explosivo.
 A.12.- Leyenda de Advertencia (en mayúscula):
-''LEA ATENTAMENTE LA ETIQUETA (Y EL FOLLETO ADJUNTO) ANTES DE USAR EL PRODUCTO''.
+"LEA ATENTAMENTE LA ETIQUETA (Y EL FOLLETO ADJUNTO)
+ANTES DE USAR EL PRODUCTO".
 B.- Area de Recomendaciones de Uso.
 B.1.- Breve descripción de las características y forma de acción del producto.
 B.2.- Instrucciones de uso.
@@ -122,8 +123,4 @@ Para la sección C, Precauciones y Advertencias, el tamaño mínimo de impresió
 El tipo de letra deberá ser claro y sin decoraciones. Todos los títulos serán impresos en negrita.
 Todos los textos deberán estar en español y dispuestos horizontalmente cuando el envase se encuentre en su posición normal.
 G.- Folleto o Etiqueta complementaria.
-1.- Cuando el tamaño del envase no permita colocar toda la información en la etiqueta, ésta deberá ser complementada con un folleto que contenga la totalidad de la información prescrita en esta resolución. El envase debe llevar, no obstante, una etiqueta con las informaciones sobre la identificación y las precauciones de mayor relevancia.
-2.- En las etiquetas de los plaguicidas deberá indicarse los países o áreas económicas que son mercado de exportación de productos vegetales chilenos, en que está permitido el uso o que tengan tolerancias establecidas del plaguicida para las especies agrícolas en las cuales se recomienda su utilización. Deberá indicarse, cuando existan, las tolerancias de residuos que para estos casos establecen dichos países o áreas económicas. Esta información podrá incorporarse a la etiqueta en el sector correspondiente a las instrucciones de uso, ir en una etiqueta complementaria adherida a cada envase en la proximidad de la etiqueta, o en una separata agregada a la unidad de comercialización.
-3.- Esta resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficial. Los Plaguicidas de Uso Agrícola Formulados que a esa fecha tengan su autorización vigente deberán adecuar su etiquetado a esta resolución en un plazo de 180 días a contar de esa fecha.
-4.- Derógase la resolución Nº 1.179 de 1984 del Servicio Agrícola y Ganadero.
-5.- Las infracciones a esta resolución se sancionarán en la forma prevista en el decreto ley Nº 3.557 mencionado en los Vistos.
+Cuando el tamaño del envase no permita colocar toda la información en la etiqueta, ésta deberá ser complementada con un folleto que contenga la totalidad de la información prescrita en esta resolución. El envase debe llevar, no obstante, una etiqueta con las informaciones sobre la identificación y las precauciones de mayor relevancia.
