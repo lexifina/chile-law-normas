@@ -1,0 +1,6 @@
+MODIFICA EL ARTICULO 51 DEL CODIGO DE JUSTICIA MILITAR,
+EN LO RELATIVO A LA DURACION EN EL CARGO DE MINISTROS DE
+LAS CORTES MARCIALES DE LOS MINISTROS DE CORTE DE
+APELACIONES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
