@@ -1,0 +1,1 @@
+Anótese, regístrese comuníquese y publíquese.- Carlos Carvallo Yáñez, Brigadier General, Intendente Regional, Presidente del Corede Metropolitano.- María Magdalena Palumbo Ossa, Secretaria Ejecutiva, Consejo Regional de Desarollo.
