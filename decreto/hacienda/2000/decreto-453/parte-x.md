@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1° de abril de 2000, a don Adrián Darío Torres Canales, RUT N°6.088.428-5, como Director de la Casa de Moneda de Chile, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
