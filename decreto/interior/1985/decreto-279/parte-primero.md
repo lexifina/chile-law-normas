@@ -1,0 +1,1 @@
+Artículo primero.- Señálanse como afectadas por la catástrofe derivada de los sismos acaecidos en los últimos días, la totalidad de las comunas de las regiones y de Valparaíso, Metropolitana de Santiago y VI del Libertador Bernardo O'Higgins.
