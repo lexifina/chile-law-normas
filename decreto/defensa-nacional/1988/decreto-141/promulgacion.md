@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- Dante Santoni Compiano, Teniente Coronel, Ministro de Hacienda subrogante. Lo que se transcribe para su conocimiento.- Sergio Moreno Saravia, Coronel, Subsecretario de Guerra.
