@@ -1,0 +1,1 @@
+Artículo 27º: Todas las notificaciones que deban efectuarse en el procedimiento, se harán por carta certificada y se entenderán practicadas una vez transcurridos 5 días hábiles contados desde la recepción de la carta en la Oficina de Correos correspondiente.

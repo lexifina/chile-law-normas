@@ -1,0 +1,1 @@
+Artículo 29º: Sin perjuicio de la normativa contenida en el presente reglamento, las infracciones a la ley, sus reglamentos, planes técnicos fundamentales y normas técnicas, serán sancionadas de acuerdo a las disposiciones del Título VII de la ley.
