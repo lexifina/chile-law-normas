@@ -1,0 +1,1 @@
+Artículo 4º. En junio de cada año, el Servicio, previa consulta a la Subsecretaría, establecerá el formato-tipo de los certificados sanitarios, conforme a las disposiciones de este reglamento y a la clasificación de las enfermedades de alto riesgo que se encuentre vigente, efectuada de conformidad con el reglamento a que alude el artículo 86 de la ley.
