@@ -1,0 +1,1 @@
+Aclárese la parte dispositiva de la Resolución No. 5775, del 07 de Diciembre de 1988, debiendo entenderse que las mercancías a las cuales se fija valor aduanero mínimo se clasifican en la Posición 62.02.02.00 del Arancel Aduanero.
