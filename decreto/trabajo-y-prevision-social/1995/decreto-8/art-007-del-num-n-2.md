@@ -1,0 +1,2 @@
+Artículo 7°.- Los fondos del Servicio serán depositados en cuentas corrientes del Banco del Estado de Chile, las cuales deberán ser subsidiarias de la Cuenta Unica Fiscal y contra ellas podrán girar conjuntamente el Jefe del Servicio y el funcionario designado como contador del mismo.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que el Superintendente haya designado en calidad de suplentes.
