@@ -1,0 +1,1 @@
+Artículo transitorio.- Este impuesto no será aplicable a aquellas importaciones que, al 23 de Abril de 1976, hayan contado con registros de importación aprobados por la ex Corporación del Cobre, hoy Comisión Chilena del Cobre, en virtud de sus atribuciones legales.

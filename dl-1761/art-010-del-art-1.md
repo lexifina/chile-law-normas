@@ -1,0 +1,1 @@
+Artículo 10.- Se faculta al Presidente de la República para que, dentro del plazo de un año, mediante decreto supremo de Hacienda, suspenda, suprima, rebaje o reponga el impuesto establecido en este decreto ley o para que modifique el límite de US$ 11.000 a que se refiere el artículo 1º.
