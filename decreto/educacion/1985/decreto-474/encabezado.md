@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE SEÑALA, EN DIAS QUE INDICA Y SIN DISCO DISTINTIVO, DEL SERVICIO DE BIENESTAR DEL MAGISTERIO
+Núm. 474.- Santiago, 26 de Julio de 1985.- Considerando: Que: el Vicepresidente Ejecutivo del Servicio de Bienestar del Magisterio y de los funcionarios dependientes del Ministerio de Educación Pública necesita contar permanéntemente con un vehículo motorizado que le permita realizar las labores que le son propias en forma ágil y eficiente, y
+Visto: Lo dispuesto en el decreto ley No. 799 de 1974; D.F.L. No. 12 -2.345 de 1979; Ley No. 16.617, artículo 47°; dictamen No. 3.042 de 1983 de la Contraloría General de la República, solicitud de Vicepresidente Ejecutivo del Servicio de Bienestar del Magisterio y de los funcionarios dependientes del Ministerio de Educación Pública y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
