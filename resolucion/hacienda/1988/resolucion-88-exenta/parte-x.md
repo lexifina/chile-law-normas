@@ -1,0 +1,2 @@
+1.- Déjase sin efecto el nombramiento como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia de don José González Zumaeta, dispuesto en el Acuerdo No. 3 de fecha 21 de Enero de 1972, del Ministerio de Salud Pública.
+2.- Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a doña Nora Eugenia del Carmen Olmedo Neuenschwander, con domicilio comercial en Calle Pedro Montt No. 208, de San Antonio.
