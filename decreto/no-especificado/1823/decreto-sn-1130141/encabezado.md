@@ -1,0 +1,2 @@
+RESIDENCIA DE LOS MINISTROS.
+Considerando la Junta Gubernativa que los Ministros de Estado son por la naturaleza de su cargo obligados a responder de las providencias libradas por sus respectivos departamentos, y de su manejo en el despacho; y que por el art. 3.° cap. 3.° tít. 4.° de la Constitucion provisoria del año de 1818, se les liga especialmente a tal responsabilidad en los términos que establece dicho artículo, decreta:
