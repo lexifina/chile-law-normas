@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 2 de enero de 2005 a don Roberto Cordero Soto, RUT 7.208.668-6, Planta de Directivos, Jefe Sección grado 6º EU., para que desempeñe la función de Director Regional Tesorero en la Tesorería Regional Santiago Poniente.
