@@ -1,0 +1,2 @@
+Modifícase, a contar desde el 13 de abril de 1988, la tasa de interés corriente para operaciones no reajustables en moneda nacional, a cualquier plazo, determinada en Certificado No. 198814, publicado en el Diario Oficial de 13 de abril de 1988, en cuanto dicha tasa queda reemplazada por la de 24,84% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones no reajustables en moneda nacional, a cualquier plazo, es de 37,26% anual.
