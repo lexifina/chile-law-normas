@@ -1,0 +1,2 @@
+Fíjase el 20 de marzo de 2001 como fecha para la puesta en marcha de las plantas revisoras de la Sociedad de Revisiones Técnicas San Dámaso S.A. que se indican:
+Planta Revisora Clase A ubicada en Av. Bernardo O'Higgins Nº 380, Placilla, Valparaíso; Planta Revisora Clase B, ubicada en calle 3ª del Sur Nº 630, Placilla, Valparaíso, y Planta Revisora Clase B ubicada en calle Limache Nº 4821, Viña del Mar.
