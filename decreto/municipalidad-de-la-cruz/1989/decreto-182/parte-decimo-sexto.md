@@ -1,0 +1,1 @@
+DECIMO SEXTO: La fiscalización del cumplimiento corresponderá a cada Departamento de acuerdo al caso concreto, quienes comunicarán oportunamente al Departamento Legal, las respectivas infracciones al Convenio.

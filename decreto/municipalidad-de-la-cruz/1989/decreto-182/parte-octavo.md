@@ -1,0 +1,1 @@
+OCTAVO: Los deudores que no paguen ni se acojan a este beneficio, serán denunciados al Juzgado de Policía local, por infracción a la Ley de Rentas Municipales y a la Ordenanza No. 111/88 de fecha 14 de Marzo de 1988 sobre Derechos Municipales por Servicios, Concesiones y Permisos prestados u otorgados por esta Municipalidad.
