@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al jefe del Jardin Botánico de la Quinta Normal de Agricultura, don Juan Schrens, el derecho a jubilar con el sueldo de siete mil pesos al año ($ 7,000) asignado a su empleo.
