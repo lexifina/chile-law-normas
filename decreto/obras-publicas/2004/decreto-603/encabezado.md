@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO INTERNO DE LOS TRABAJADORES DE LA DIRECCION GENERAL DE OBRAS PUBLICAS Y SUS SERVICIOS DEPENDIENTES, AFECTOS AL CODIGO DEL TRABAJO
+Núm. 603.- Santiago, 16 de julio de 2004.- Visto: La facultad que me confiere el artículo 32º Nº 8, de la Constitución Política del Estado; lo dispuesto en los artículos 82º y siguientes y 153º y siguientes del D.F.L. Nº 1, de 2002, del Ministerio del Trabajo y Previsión Social, actual Código del Trabajo; la ley Nº 19.553; el D.S. de Hacienda Nº 983, de 2003; la resolución Nº 520, de 1996, de la Contraloría General de la República y las facultades que me confiere el D.F.L.
+Nº 850, de 1997, del Ministerio de Obras Públicas, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 15.840, Orgánica del Ministerio de Obras Públicas y del D.F.L. Nº 206, de 1960, sobre Construcción y Conservación de Caminos,
+Decreto:

@@ -1,0 +1,1 @@
+Artículo 5º Si en conformidad a las normas del Código del Trabajo el contrato a plazo fijo se transforma en indefinido, no obstará a su carácter de indefinido el hecho de que se pague con cargo al presupuesto de una obra específica.

@@ -1,0 +1,1 @@
+Artículo 53º Las causales señaladas en el artículo precedente deberán ser acreditadas mediante investigación sumaria en conformidad a lo establecido en el artículo 47º y siguientes del presente cuerpo reglamentario.
