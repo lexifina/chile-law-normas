@@ -1,5 +1,4 @@
 IDENTIFICA Y DELIMITA LAS ZONAS QUE CORRESPONDEN A ACUIFEROS QUE ALIMENTAN AREAS DE VEGAS Y DE LOS LLAMADOS BOFEDALES EN LAS REGIONES DE TARAPACA Y DE ANTOFAGASTA
-(Resolución)
 Núm. 909.- Santiago, 28 de noviembre de 1996.- Vistos: La Resolución exenta DGA Nº 2.180, de 29 de agosto de 1996; los estudios denominados " Identificación y ubicación de áreas de vegas y bofedales de las Regiones I y II", y " Delimitación de acuíferos de vegas y bofedales de las Regiones de Tarapacá y Antofagasta" ; lo dispuesto en los artículos 58, 63 y 300, letras a) y c), del Código de Aguas, y
 Considerando:
 Que, los artículos 58 y 63 del Código de Aguas disponen que la Dirección General de Aguas debe proceder a identificar y delimitar las zonas que corresponden a acuíferos que alimenten vegas y los llamados bofedales de las regiones de Tarapacá y de Antofagasta, con el propósito de resolver fundadamente solicitudes de autorización de exploraciones de aguas subterráneas en dichas zonas, como de entender dichas áreas como zonas de prohibición para mayores extracciones que las ya autorizadas o para la constitución de nuevos derechos de aprovechamiento respecto de ellas.
