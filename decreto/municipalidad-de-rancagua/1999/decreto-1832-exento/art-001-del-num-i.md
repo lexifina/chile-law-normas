@@ -1,0 +1,2 @@
+Artículo 1º: Las normas de la presente ordenanza regirán lo relativo al servicio municipal de áreas de control de estacionamientos de la comuna de Rancagua, sin perjuicio de las contenidas en las disposiciones pertinentes de la Ley sobre Organización y Atribución de los Juzgados de Policía Local y de la ley 18.290, de Tránsito, que prevalecerán sobre las de esta ordenanza.
+La administración y explotación del servicio municipal de áreas de control de estacionamiento, lo realizará directamente el Municipio o a través de terceros mediante el sistema de concesión.
