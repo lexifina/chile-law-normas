@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo y Fomento Social ''Creación'', la cual podrá usar también el nombre de ''O.N.G. Corporación de Fomento Social Creación'', con domicilio en la provincia de Elqui, Cuarta Región de La Serena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 1849 con fecha 23 de septiembre de 1998, ante el Notario Público de Coquimbo, don Alberto Mozó Aguilar.
