@@ -1,0 +1,1 @@
+Apruébanse las reformas que ha acordado introducir en sus estatutos la corporación denominada "Cuerpo de Bomberos de Angol" y de personalidad jurídica concedida por Decreto N° 3667 de 6 de Septiembre de 1944, en los términos que da constancia la escritura pública de fecha 24 de Octubre de 1969, otorgada ante el Notario de Angol, don Carlos Paluz Rivas.
