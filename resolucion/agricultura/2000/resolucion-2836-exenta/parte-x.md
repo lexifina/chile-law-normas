@@ -1,1 +1,0 @@
-Suspéndase el ingreso a territorio nacional de carnes bovinas procedentes desde los mataderos frigoríficos habilitados para tal efecto por el Servicio Agrícola y Ganadero y que se encuentran ubicados en las áreas declaradas infectadas o bajo vigilancia con motivo de la detección de focos de Fiebre Aftosa en el Departamento de Artigas, de Uruguay.
