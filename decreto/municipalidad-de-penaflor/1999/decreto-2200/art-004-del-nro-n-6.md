@@ -1,0 +1,1 @@
+Artículo 4.- Para pertenecer al registro se deberá presentar un expediente con la solicitud de inscripción, según formatos tipo, acompañando todos los datos, antecedentes y certificados que se requieran. Este será ingresado, en la Secplac, ante el registrador quien devolverá a cada interesado un comprobante foliado de recepción.

@@ -1,0 +1,1 @@
+Artículo 11.- A cargo de este registro estará un funcionario de planta, profesional o técnico, nombrado directamente por el Secretario de Planificación Comunal, quien será responsable de la inscripción, mantención del registro y entregará los certificados de vigencia de la inscripción.

@@ -1,0 +1,3 @@
+Artículo 23.- No podrán inscribirse en el Registro personas que hayan sido condenadas por crimen o delito que merezcan pena aflictiva.
+Podrán rechazarse las solicitudes de inscripción de personas que hubieren sido condenadas por delitos de menor gravedad que la pena aflictiva, siempre que por su naturaleza o el bien jurídico protegido se estimare que afectan la idoneidad profesional del contratista y/o consultor, o la aptitud y responsabilidad de la empresa considerada como ente económico.
+Las inhabilidades que tengan su origen en condena penal no serán aplicables una vez transcurrido el plazo de 2 años del término del cumplimiento de la pena. En todos estos casos, se solicitará informe a la Dirección de Asesoría Jurídica de la Municipalidad.

@@ -1,0 +1,1 @@
+Artículo 10.- Podrán hacer uso de este registro, personas naturales o jurídicas, que establezcan un convenio ''ad-hoc'' con la Municipalidad de Peñaflor; las condiciones de uso serán señaladas especialmente en dicho convenio.

@@ -1,0 +1,1 @@
+Artículo 1.- Déjese sin efecto el decreto alcaldicio Nº484 de fecha 28 de octubre de 1986. Todos los contratistas inscritos bajo los términos de ese decreto cesarán en sus inscripciones y deberán inscribirse de acuerdo a la siguiente normativa.
