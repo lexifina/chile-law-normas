@@ -1,0 +1,2 @@
+Artículo único.- Autorízase al Presidente de la República para invertir la suma de diez mil diecinueve pesos ($ 10,019) en pagar los perjuicios sufridos por los obreros de las minas de carbon de Lota i Schwager, con motivo del lanzamiento de éstos de las casas de propiedad de las Compañías i la de dos mil pesos ($ 2,000), valor del honorario de la Comision Avaluadora de esos perjuicios.
+Estas sumas se tomarán de rentas jenerales de la Nacion.
