@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de Nueva Zelandia sobre Trabajo Remunerado de los Familiares Dependientes del Personal de las Misiones Diplomáticas y Consulares, suscrito el 14 de octubre de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
