@@ -57,7 +57,7 @@ Casablanca V
 - Cooperativa Eléctrica de Río Bueno Cooprel X
 - Compañia Eléctrica Osorno S.A. Gedelsa X
 1.2 SECTORIZACION DE LAS EMPRESAS
-Los sectores correspondientes a las empresas que se señalan, comprenden las concesiones de servicio público de distribución ubicadas en las áreas territoriales que se indican. Si con posterioridad al 31 de diciembre de 1995, se crearan o se hubiesen creado comunas adicionales a las indicadas en este decreto, los clientes asociados a dichas comunas mantendrán la clasificación que se indica en el presente decreto.
+Los sectores correspondientes a las empresas que se señalan, comprenden las concesiones de servicio público de distribución ubicadas en las áreas territoriales que se indican. Si con posterioridad al 28 de diciembre de 1995, se crearan o se hubiesen creado comunas adicionales a las indicadas en este decreto, los clientes asociados a dichas comunas mantendrán la clasificación que se indica en el presente decreto.
 EMPRESA SECTOR COMUNA AREA TIPICA
 Emelari 1 Arica 2
 Eliqsa 1 Iquique 2
@@ -88,17 +88,18 @@ Concón 3
 2 Quilpué 1
 Villa Alemana 2
 Puchuncaví 3
-3 Hijuelas, La Calera, La Cruz,
-Limache, 3
-Nogales, Olmué y Quillota
-4 Calle Larga, Los Andes y San Felipe 2
+3 Hijuelas, La Cruz, Limache
+Nogales, Olmué y Quillota 3
+La Calera 2
+4 Los Andes y San Felipe 2
+Calle Larga 3
 Cabildo; Catemu, Llay-Llay,
 Panquehue, 3
 Putaendo, Rinconada, San Esteban y
 Santa María La Ligua 4
 5 San Antonio 2
-Cartagena, El Tabo y Santo Domingo 3
-Algarrobo 4
+Cartagena, El Tabo Santo Domingo
+y Algarrobo 3
 6 Casablanca 3
 7 Quintero 3
 Conafe 1 Viña del Mar 1
@@ -173,8 +174,9 @@ Maule 4
 3 Chillán y Los Angeles 2
 4 Concepción y Talcahuano 1
 5 Temuco 2
-6 Pitrufquén, Pucón y Villarrica 3
-Curarrehue y Padre Las Casas 4
+6 Pitrufquén, Pucón ,Villarrica
+y Padre Las Casas 3
+Curarrehue 4
 7 Coronel 2
 Hualqui, Penco, San Carlos y Tomé 3
 Coelemu, Coihueco, Florida y
@@ -205,7 +207,8 @@ Teodoro Schmidt, Toltén, Traiguén
 y Vilcún
 3 Los Angeles 3
 Temuco 4
-Saesa 1 Lanco, Loncoche, Panguipulli y Gorbea 3
+Saesa 1 Lanco, Loncoche, Panguipulli
+y Gorbea 3
 Toltén y Villarrica 4
 2 Valdivia 2
 La Unión, Los Lagos, Paillaco y
@@ -221,7 +224,8 @@ Puerto Octay, 4
 Río Negro y San Pablo
 4 Ancud, Castro, Chonchi, Dalcahue
 y Quellón 3
-Curaco de Vélez, Puqueldón, Queilén, 4
+Curaco de Vélez, Puqueldón,
+Queilén, 4
 Quemchi y Quinchao
 Edelaysen 1 Aisén y Coihaique 3
 Edelmag 1 Punta Arenas 2
@@ -233,8 +237,8 @@ Lautaro, Loncoche, Nueva Imperial,
 Pitrufquén, Victoria, Vilcún y
 Villarrica
 2 Temuco 3
-Elecoop 1 Punitaqui 3
-Combarbalá, Monte Patria y Ovalle 4
+Elecoop 1 Punitaqui, Monte Patria Y Ovalle 3
+Combarbalá 4
 Coop.
 Casablanca 1 Valparaíso 1
 Cartagena, Casablanca y Curacaví 3
@@ -263,5 +267,6 @@ Socoepa 1 Futrono, La Unión y Los Lagos 3
 Máfil, Paillaco y Panguipulli 4
 Cooprel 1 La Unión y San Pablo 3
 Lago Ranco y Río Bueno 4
-Gedelsa 1 Frutillar, Osorno, Purranque y 3
-Río Negro La Unión y San Pablo
+Gedelsa 1 Frutillar, Osorno, Purranque y RECTIFICACION
+Río Negro 3
+La Unión y San Pablo
