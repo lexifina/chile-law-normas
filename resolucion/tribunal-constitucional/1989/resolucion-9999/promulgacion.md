@@ -1,0 +1,2 @@
+Devuélvase el proyecto a la H. Junta de Gobierno rubricado en cada una de sus hojas por el Secretario del Tribunal, oficiándose. Regístrese y publíquese en el Diario Oficial. Dejése fotocopia del proyecto y archívese. Rol N° 67.
+Pronunciada por el Excmo. Tribunal Constitucional integrado por su Presidente don Luis Maldonado Boggiano y por los Ministros señores Enrique Ortúzar Escobar, Marcos Aburto Ochoa, Eduardo Urzúa Merino, Manuel Jiménez Bulnes, Hernán Cereceda Bravo y señora Luz Bulnes Aldunate. Autoriza el Secretario del Tribunal, Rafael Larraín Cruz.
