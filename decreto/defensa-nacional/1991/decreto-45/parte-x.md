@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro de Justicia don Francisco Guillermo Cumplido Cereceda, RUT No. 2.964.705-4, por el período comprendido entre el 01 y el 03 de agosto de 1991, ambas fechas inclusive.
