@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de diez mil pesos en la adquisicion de un mausoleo para depositar los restos del jeneral de division don Manuel Baquedano.
