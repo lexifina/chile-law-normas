@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Mardones Villarroel, Ministro del Trabajo y Previsión Social.- Alvaro Arriagada Norambuena, Ministro de Educación Pública.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Alfonso Serrano Spoerer, Subsecretario de Previsión Social.
