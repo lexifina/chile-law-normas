@@ -1,0 +1,1 @@
+Segundo: Exceptúase de lo dispuesto en el artículo anterior, aquellos especímenes que vengan infertilizados mediante métodos permanentes, situación que deberá ser comprobada por el importador mediante algún documento oficial del país de origen.
