@@ -1,0 +1,3 @@
+1º Prohíbase dentro de la provincia de Ñuble la venta, uso y tenencia de la mezcla de pegamento con vidrio molido aplicada en el hilo, usado para elevar volantines y sus similares.
+2º Sanciónese al que infringe lo dispuesto en el punto anterior con las medidas contempladas en el Libro X del Código Sanitario, sin perjuicio de poder practicarse el decomiso de tales sustancias y productos.
+3º Déjase establecido que inspectores del Departamento Técnico del Ambiente de la Subdirección de Salud Ambiental del Servicio de Salud Ñuble quedan facultados para proceder al decomiso de este tipo de productos, sin perjuicio de lo establecido en el punto anterior.
