@@ -1,4 +1,0 @@
-CREA COMISION CON EL FIN QUE INDICA
-Santiago, 2 de Febrero de 1989.- Hoy se decretó lo que sigue:
-Núm. 17 exento.- Vistos: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; lo establecido en el Decreto Supremo Nº 924, de 1981 y en los Decretos Exentos Nºs. 74, de 1986 y 133, de 1987, todos del Ministerio de Justicia, y Considerando: La necesidad de mantener la continuidad de la Comisión creada por el Decreto Exento Nº 74, de 1986 y ampliar su cometido no tan sólo para el estudio y preparación de proyectos de ley específicos, sino que, en general, para el asesoramiento de todas aquellas materias directamente relacionadas con el Poder Judicial; y en especial durante la tramitación legislativa del proyecto de Ley Orgánica Constitucional cuya dictación dispone el artículo 74 de la Constitución,
-Decreto:
