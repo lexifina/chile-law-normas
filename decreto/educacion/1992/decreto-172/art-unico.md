@@ -1,0 +1,1 @@
+Artículo Unico: Desígnase, a contar de la fecha del presente decreto, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena, a don Francisco González del Río, R.U.T. No. 3.701.411-7.
