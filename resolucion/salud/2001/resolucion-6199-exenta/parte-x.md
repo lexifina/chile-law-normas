@@ -1,0 +1,1 @@
+1.- Aplázase hasta el 28 de febrero de 2002, el resultado del Concurso de Profesionales de la ley 18.834/89 que fue convocado por la resolución exenta Nº 4.235/10-8-2001 y modificada por la resolución exenta Nº 5.080/10-10-2001, ambas de la Dirección Servicio de Salud Coquimbo.
