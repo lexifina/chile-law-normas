@@ -1,0 +1,1 @@
+Artículo 5º: Las instituciones receptoras de transferencias, subvenciones o donaciones municipales, serán responsables de mantener permanentemente actualizada la información mencionada en el artículo 4º.
