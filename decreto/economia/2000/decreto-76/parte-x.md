@@ -2,17 +2,13 @@
 a) Usuarios Finales
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-a.2 Cargo variable por consumo de agua potable en
-período no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en
-período punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable
-en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado
-de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende el sistema del Gran Santiago.
@@ -128,12 +124,11 @@ Interceptor Mapocho (Planta Mapocho) $ 1,42
 Se cobrará CVAL pesos por metro cúbico facturado de agua potable, a los usuarios del servicio de alcantarillado de aguas servidas.
 En los sistemas en los que exista el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $ 34,03 * FC.
 Donde FC se especifica como:
-FC : Factor de grado de tratamiento de
-aguas servidas para la cuenca, y que se determinará considerando la siguiente fórmula:
+FC : Factor de grado de tratamiento de aguas servidas para la cuenca, y que se determinará considerando la siguiente fórmula:
 FCj = Sumatoria de los TTk.
 Esta sumatoria incluirá sólo los valores de TTk correspondientes a las localidades k pertenecientes a la cuenca de localidades y en las cuales se realice el tratamiento de aguas servidas, y
 TTk = Factor de prorrateo por cuenca para cada localidad o área tributaria, por tratamiento de aguas servidas.
-Los factores de prorrateo para cada localidad serán determinados por resolución de la entidad normativa, considerando las localidades con tratamiento de aguas ser-vidas.
+Los factores de prorrateo para cada localidad serán determinados por resolución de la entidad normativa, considerando las localidades con tratamiento de aguas servidas.
 Este incremento del cargo por disposición de aguas servidas deberá ser autorizado previamente por la Superintendencia de Servicios Sanitarios, una vez que entre en operación el sistema de tratamiento aprobado en el plan de desarrollo de la Empresa Metropolitana de Obras Sanitarias S.A.
 2.4.3 Cargos a nivel de intermediarios para usuarios facturados por otros concesionarios
 2.4.3.1 Cargos de recolección de aguas servidas:
@@ -246,7 +241,8 @@ El aporte de financiamiento reembolsable por capacidad de producción de agua po
 Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 4.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
-4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3) Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
+4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3)
+Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
 Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 1.514,47 pesos por metro cúbico para el grupo 1 y en 695,71 pesos por metro cúbico para las localidades del grupo 2.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Metropolitana de Obras Sanitarias S.A. en la forma que establece el decreto supremo N°453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
