@@ -1,0 +1,3 @@
+PRORROGA DESIGNACION DE INTEGRANTE DEL H. CONSEJO DE CALIFICACION CINEMATOGRAFICA
+Núm. 206.- Santiago, 12 de Abril de 1989.- Teniendo presente: Que se ha cumplido el periodo de designación, como representante del H. Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica, de don Isidoro Vásquez de Acuña, dispuesto por Decreto No. 130, de 08.04.87 Visto: El Oficio No. 019/89, de 10 de abril de 1989, del Consejo de Rectores de las Universidades Chilenas; lo dispuesto en el Art. 2°, del Decreto Ley 679, de 1974, y la facultad que me confiere el Art. 32°, No. 12°,de la Constitución Política de la República,
+Decreto:
