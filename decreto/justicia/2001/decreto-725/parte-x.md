@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Paredones", con domicilio en la provincia Cardenal Caro, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 16, con fecha 17 de enero de 2001, ante el Notario Público de Santa Cruz, don Jorge Carvallo Velasco.
