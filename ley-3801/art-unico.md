@@ -1,0 +1,1 @@
+Artículo único.- Se concede al ex-administrador del ferrocarril de Arica a La Paz, don Guillermo Pérez Valdivieso, el beneficio de la jubilacion con una renta de dieciocho mil pesos ($ 18,000) anuales.
