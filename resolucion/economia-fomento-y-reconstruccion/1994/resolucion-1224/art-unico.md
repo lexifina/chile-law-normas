@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese transitoriamente, a contar del 1 de enero de 1995 y hasta el 31 de diciembre de 1997 inclusive, la inscripción en el Registro Artesanal, en todas su categorías, en la sección pesquería del recurso Loco Concholepas concholepas, por haber alcanzado dicha pesquería el estado de plena explotación en todo el litoral del país.
