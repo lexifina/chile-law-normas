@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Instituto de Asuntos Culturales de Chile-ICA Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de mayo y 25 de octubre de 2004, ambas otorgadas en la Notaría Pública de Santiago de don Raúl Iván Perry Pefaur.
