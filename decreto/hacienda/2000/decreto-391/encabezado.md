@@ -1,0 +1,3 @@
+NOMBRA A DON NELSON ISLAS SOTO COMO SECRETARIO REGIONAL MINISTERIAL EN LA VIII REGION DEL BIO-BIO
+Núm. 391.- Santiago, 3 de abril de 2000.- Vistos: el artículo 32º número 12 de la Constitución Política de la República; el inciso segundo del artículo 62º del decreto supremo del Ministerio del Interior Nº291 de 1993, que fija el texto refundido, coordinado sistemático de la ley Nº19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en la letra b) del artículo 7º y el inciso segundo del artículo 14º de la ley Nº18.834, que aprueba el Estatuto Administrativo.
+D e c r e t o:
