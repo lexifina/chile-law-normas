@@ -1,0 +1,1 @@
+Noveno: Cualquier aspecto que no esté expresamente contemplado en el presente Convenio relativo al Programa de Educación de Adultos, será resuelto, conjuntamente, por la Secretaría Regional Ministerial correspondiente y el Director Regional del Centro Audiovisual Evangélico (CAVE-CHILE).
