@@ -1,0 +1,1 @@
+Artículo 6.o Los funcionarios que sin poseer título profesional desempeñen cargos para los cuales esta ley establece ese requisito, conservarán sus actuales derechos mientras permanezcan en el Servicio.
