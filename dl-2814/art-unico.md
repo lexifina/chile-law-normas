@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Amanda Virginia Bravo Soto para todos los efectos legales y en especial para su jubilación el período servido entre el 15 de Noviembre de 1948 y el 15 de Mayo de 1949.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por dicho período, las que serán de cargo de la interesada y le otorgará jubilación de acuerdo a la ley Nº 16.494.
