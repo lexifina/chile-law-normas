@@ -1,1 +1,1 @@
-Artículo 6°- El Presidente de la República, por decreto supremo, determinará los bienes fiscales que pasarán a formar parte del inventario de la Dirección de Aeronáutica que se reestructura por la presente ley.
+Artículo 6° El Presidente de la República, por decreto supremo, determinará los bienes fiscales que pasarán a formar parte del inventario de la Dirección General de Aeronáutica Civil que se reestructura por la presente ley.
