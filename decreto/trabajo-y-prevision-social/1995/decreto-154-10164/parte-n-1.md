@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar del Personal de la Universidad del Bío-Bío, aprobado por el D.S. N° 21, de 1991, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

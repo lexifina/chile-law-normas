@@ -1,0 +1,1 @@
+Artículo 19°. Para los efectos de determinar el monto de la cuota de incorporación y aporte mensual de los afiliados, se considerará incorporado en la base de cálculo la mayor imponibilidad dispuesta en el artículo 4° de la ley 19.200.
