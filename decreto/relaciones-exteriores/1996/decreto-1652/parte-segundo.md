@@ -1,0 +1,1 @@
+Artículo segundo: Todas las Autoridades y Organos Públicos del Estado de Chile velarán porque, dentro del ámbito de sus atribuciones, se dé total cumplimiento a lo dispuesto en la Resolución Nº 1.054, del año 1996.
