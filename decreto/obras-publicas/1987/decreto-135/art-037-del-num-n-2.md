@@ -1,0 +1,2 @@
+ART. 37 Interpretación de los antecedentes
+Cualquiera diferencia en la interpretación de la reglamentación y antecedentes indicados en el artículo 2° de las presentes bases administrativas generales, será resuelta sin ulterior recurso por el Director Nacional o el Secretario Regional Ministerial respectivo, según sea el caso, sin perjuicio de las atribuciones correspondientes al Director General de Obras Públicas, al Ministro de Obras Públicas y al Contralor General de la República.

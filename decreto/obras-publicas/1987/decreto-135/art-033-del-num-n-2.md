@@ -1,0 +1,2 @@
+ART. 33 Letreros
+El contratista deberá colocar, como mínimo, un letrero indicativo de la obra, de dimensiones y formato acorde a las normas que el Ministerio tiene establecido para ello. Las bases administrativas especiales podrán exigir una mayor cantidad de letreros y la Inspección Fiscal indicará el lugar exacto de su ubicación y leyenda, siendo de cargo del contratista los costos de fabricación, colocación y mantención.

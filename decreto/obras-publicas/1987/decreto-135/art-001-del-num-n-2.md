@@ -1,0 +1,4 @@
+ART. 1 Campo de aplicación
+Las presentes bases administrativas generales están destinadas a reglamentar la contratación de obras públicas por el sistema "Pago contra Recepción" y se aplicarán en las licitaciones y contratos que de ellas emanen, pasando a formar parte integrante de éstos.
+Se entenderá por "Propuesta con Pago contra Recepción" la oferta a precio fijo que incluye tanto el proyecto como la ejecución de la obra, sobre la base de cubicaciones establecidas por el contratista que se entienden inamovibles, salvo que las bases autoricen expresamente revisión de parte de ellas, cuyo pago se efectúa en una o más etapas terminadas y recibidas conformes, de acuerdo a lo establecido en las bases administrativas respectivas.
+Las bases administrativas generales se complementarán siempre con las bases administrativas especiales que son propias de cada licitación y contrato específico.
