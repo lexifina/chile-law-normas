@@ -1,0 +1,1 @@
+ARTICULO 87°: En aquellos casos en que las postulaciones excedan la capacidad de cupos disponibles, el Municipio se reserva el derecho de otorgar los permisos correspondientes de acuerdo al procedimiento que estime más conveniente.

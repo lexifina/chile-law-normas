@@ -1,0 +1,1 @@
+ARTICULO 27°: Los permisionarios y sus dependencias quedarán obligados a someterse y cumplir las disposiciones y exigencias que contempla la presente Ordenanza, como asimismo, las instrucciones especiales que dicte la Dirección de Subsistencias y Patentes.

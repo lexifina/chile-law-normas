@@ -1,0 +1,1 @@
+ARTICULO 13°: Si un contribuyente desea cambiar la actividad para la cual fue autorizado o cambiar la ubicación dentro de la comuna, de su establecimiento, oficina o consulta, deberá solicitar con una anticipación no inferior de 30 días, permiso a la Dirección de Subsistencias y Patentes.

@@ -1,0 +1,1 @@
+ARTICULO 50°: La distribución de los puestos en las ferias libres la hará la Dirección de Subsistencias y Patentes, tomando en consideración los productos en venta y la antigüedad de los comerciantes. "Podrá para ésto contar con la opinión de los sindicatos".

@@ -1,0 +1,2 @@
+ARTICULO 151°: En todo caso, no se renovará el permiso a los comerciantes de ferias que hayan sido condenados tres veces en el año por falta o incumplimiento de sus obligaciones.
+Se cancelará definitivamente el permiso al comerciante de feria que sea sorprendido en fraude o negocios ilícitos, o que, denunciado por ello, se comprobare que los efectuó. La Municipalidad comunicará a las otras Municipalidades de la Región Metropolitana las suspensiones y cancelaciones de permisos que se efectuaren, para los fines que haya lugar.

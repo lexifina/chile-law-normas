@@ -1,0 +1,2 @@
+ARTICULO 114°: La infracción al horario de funcionamiento fijado en el título 4° de esta Ordenanza para los establecimientos de expendio de bebidas alcohólicas, será sancionada con multa de 1 a 5 U.T.M., la que será aplicada por el Juez de Policía Local, previa denuncia formulada por Carabineros de Chile, o Inspectores Municipales. Igual sanción será aplicable a la venta de alcohol a menores.
+En caso de reincidencia la multa no podrá ser igual o inferior a la multa originalmente aplicada.

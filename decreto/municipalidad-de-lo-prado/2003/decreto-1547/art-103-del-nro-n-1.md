@@ -1,0 +1,1 @@
+ARTICULO 103°: Si el informe de la Dirección de Obras Municipales fuere negativo, la Dirección de Subsistencias y Patentes notificará por escrito al interesado para que subsane las observaciones y si éstas no pudieren ser subsanadas, se notificará de igual forma a éste y se procederá al archivo del expediente.

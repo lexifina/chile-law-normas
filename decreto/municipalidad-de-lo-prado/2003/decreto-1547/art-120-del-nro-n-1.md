@@ -1,0 +1,2 @@
+ARTICULO 120°: En los establecimientos destinados exclusivamente a entretenciones electrónicas, salones de billares o pool y los otros, no se otorgarán patentes de alcoholes y quedará en consecuencia estrictamente prohibido el expendio de bebidas alcohólicas.
+La infracción a esta prohibición será sancionada de acuerdo a las normas de esta Ordenanza sin perjuicio de las penas establecidas en la Ley 17.105 sobre alcoholes, bebidas alcohólicas y vinagres.
