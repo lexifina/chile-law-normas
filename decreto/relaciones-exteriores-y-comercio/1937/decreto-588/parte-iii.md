@@ -1,0 +1,2 @@
+ARTICULO III
+Las Altas Partes Contratantes se comprometen a exigir de las empresas comerciales de aeronavegación, el uso de un solo documento que contenga la lista de pasajeros y el rol de tripulantes, en el cual estarán indicados las escalas de itinerarios, el diverso destino de los pasajeros y la conformidad u observación que cada autoridad nacional haga constar al pie de aquel documento al realizar el control de pasajeros y tripulantes. Las empresas de navegación aérea expedirán las copias que sean necesarias para entregar a las reparticiones u oficinas que intervengan.
