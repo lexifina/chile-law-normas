@@ -1,0 +1,1 @@
+Por resolución Nº 1.038, de 31 de mayo de 1999, de esta Subsecretaría, declárase la caducidad parcial de la resolución Nº 1.351 de 1996, que autorizó a PESQUERA DESA LIMITADA, para operar la nave ''Puma I'' sólo en lo relativo al recurso Camarón nailon en el litoral de la III a la VII Regiones.
