@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el Decreto Supremo exento de Educación No. 244 de 1985, en el sentido de sustituir las veces que aparece la denominación "Liceo Industrial Sub-Teniente Luis Cruz Martínez" por "Instituto Subteniente Luis Cruz Martínez".
