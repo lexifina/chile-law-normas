@@ -1,0 +1,2 @@
+Artículo transitorio.- En el primer proceso de selección participarán sólo los proyectos habitacionales a que alude el artículo 1º, contratados a partir de la fecha de publicación de este decreto y hasta el 31 de Julio de 1989, inclusive, por lo que en el segundo proceso de selección participarán sólo aquellos contratados desde el 01 de Agosto de 1989.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
