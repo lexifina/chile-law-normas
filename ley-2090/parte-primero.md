@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se autoriza al Presidente de la República por el término de tres años, para contratar un empréstito hasta por la suma de tres millones de libras esterlinas, con un interes que no exceda de cinco por ciento al año i con una amortizacion acumulativa hasta de uno por ciento anual.
