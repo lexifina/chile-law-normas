@@ -1,0 +1,1 @@
+Artículo 5.° El Consejo Provisional de cada Colegio formará el Registro de sus colegiados, y dentro de los seis meses siguientes a la fecha de la publicación de la presente ley en el "Diario Oficial", convocará a elecciones para elegir al Consejo General definitivo del correspondiente Colegio".
