@@ -1,0 +1,4 @@
+1.- Facúltase al Instituto de Investigaciones y Control del Ejército, para que efectúe cobros por los servicios de análisis de laboratorio y otras asesorías técnicas, a instituciones públicas o privadas y a personas naturales.
+2.- Los valores de los servicios antes señalados se determinarán en Unidades de Fomento mediante decreto supremo del Ministerio de Defensa Nacional.
+Dicho decreto se dictará dentro del plazo de sesenta días, a contar de la fecha de publicación del presente decreto, y requerirá de la visación del Ministerio de Economía, Fomento y Reconstrucción y del Ministerio de Hacienda.
+3.- Los ingresos que por estos conceptos perciba el Instituto de Investigaciones y Control del Ejército; tendrán el carácter de ingresos propios y se incorporarán al presupuesto de dicho organismo.
