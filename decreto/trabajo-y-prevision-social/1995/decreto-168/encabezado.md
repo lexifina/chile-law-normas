@@ -1,0 +1,2 @@
+REGLAMENTA CONSTITUCION Y FUNCIONAMIENTO DE LOS COMITES PARITARIOS DE HIGIENE Y SEGURIDAD EN LAS ENTIDADES EMPLEADORAS A QUE SE REFIERE EL ART. 1° DE LA LEY N° 19.345, Y MODIFICA DECRETO N° 54, DE 1969 Núm. 168.- Santiago, 2 de Noviembre de 1995.- Visto: Lo dispuesto en el artículo 32 N° 8, de la Constitución Política de la República de Chile, en el artículo 66 de la Ley N° 16.744 y en el artículo 6° de la Ley N° 19.345,
+D e c r e t o:
