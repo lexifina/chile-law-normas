@@ -1,0 +1,3 @@
+1º Modifícase el decreto supremo Nº 43, del Ministerio de Vivienda y Urbanismo, de 2001, que declara en situación irregular el Loteo "Los Jotes de Horcones" de la comuna de Puchuncaví, V Región de Valparaíso, en el sentido de reemplazar el resuelvo número 2º por el siguiente:
+"2º.- El dominio del terreno en que se encuentra la población rola inscrito a favor de don Manuel Contreras Loyola y otros a fs. 1651 Nº 1789 del Registro de Propiedad del Conservador de Bienes Raíces de Quillota, correspondiente al año 1980.".
+2º Atendido lo dispuesto en el artículo 3º de la ley Nº 16.741, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
