@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto, a contar de esta fecha, la autorización concedida en virtud del Decreto Exento Nº 224, de 1995, de Interior, en lo relativo a eximir al móvil ahí citado del uso del disco fiscal a que se refiere el artículo 3º del Decreto Ley Nº 799, de 1974.
