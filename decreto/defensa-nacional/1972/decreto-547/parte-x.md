@@ -1,0 +1,2 @@
+1.- Agrégase al artículo 566 del Reglamento Complementario del DFL. (G) Nº 1, de 1968, aprobado por DS. (G) Nº 204, de 28 de Mayo de 1969, el siguiente inciso:
+"Para los efectos del Nº 3 del artículo 202 del DFL. (G) Nº 1, de 1968, se entenderá que no concurre la causal inhabilitante del divorcio perpetuo respecto de la cónyuge viuda cuyo divorcio perpetuo haya sido declarado judicialmente por hechos imputables al marido causante del beneficio."
