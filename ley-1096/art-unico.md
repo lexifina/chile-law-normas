@@ -1,0 +1,2 @@
+ARTICULO UNICO Agrégase al artículo 70 de la lei de Organizacion i Atribuciones de los Tribunales de 15 de Octubre de 1875, que determina los medios correccionales de que respecto los jueces letrados de su jurisdiccion pueden hacer uso las Cortes de Apelaciones i tambien la Suprema en conformidad al art. 109 de la misma lei, el número siguiente:
+"5.° Suspension de funciones hasta por cuatro meses. Durante este tiempo el funcionario suspendido gozará solo de medio sueldo."
