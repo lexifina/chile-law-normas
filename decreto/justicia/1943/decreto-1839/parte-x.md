@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad de Ortodoncia de Chile", con domicilio en Santiago, y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago don Vicente Bianchi Bianchi, suplente del titular don Jorge Maira C., con fecha 28 de Enero del año en curso.
