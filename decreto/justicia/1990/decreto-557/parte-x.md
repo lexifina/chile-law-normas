@@ -1,0 +1,1 @@
+Desígnase, a contar del 27 de Marzo de 1990 y por un período de dos años, a don Mario Verdugo Marinkovic, como representante del Presidente de la República ante el Consejo de la Editorial Jurídica de Chile.
