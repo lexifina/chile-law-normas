@@ -1,0 +1,3 @@
+CONCEDE LOS BENEFICIOS QUE INDICA A LOS OBREROS AFECTADOS EN LOS ACCIDENTES OCURRIDOS EL 17 DE DICIEMBRE DE 1954 Y 9 DE ABRIL DE 1955
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
