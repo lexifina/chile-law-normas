@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial Y en el Boletín Oficial de la Fuerza Aérea de Chile.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Patricio Rojas Saavedra, Ministro de Defensa Nacional. Lo que se transcribe para su conocimiento.- Jaime Echenique Seco, Comandante de Grupo (AD), Subsecretario de Aviación subrogante.
