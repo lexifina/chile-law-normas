@@ -1,4 +1,0 @@
-MODIFICA RESOLUCION Nº367 DE 1999
-(Resolución)
-Núm. 469.- Puerto Montt, 9 de abril de 1999.- Vistos estos antecedentes: la necesidad de modificar la resolución sanitaria Nº367 del 17/03/1999 en los puntos 4.- y 5.-, debido a la disminución de la extracción y comercialización de mariscos bivalvos, por término de la Semana Santa, manteniendo los controles y muestreos para evitar el riesgo de consumo de productos contaminados con el fenómeno de Marea Roja; Teniendo presente: lo dispuesto en el decreto ley Nº2.763/79, decreto supremo Nº42/86, Orgánico de los Servicios de Salud, decreto supremo Nº523/96 del Ministerio de Salud, y lo previsto en el artículo 3, 108, y siguientes del Código Sanitario y artículos 2, 3, 9 y 12 del Reglamento Sanitario de los Alimentos aprobado por decreto supremo Nº977 de 1996 del Ministerio de Salud, dicto la siguiente:
-R e s o l u c i ó n:
