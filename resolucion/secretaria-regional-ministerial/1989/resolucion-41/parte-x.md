@@ -1,0 +1,3 @@
+1. Apruébase el nuevo Plan Regulador Comunal de Laja de conformidad a lo indicado en la Memoria Explicativa, en el Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PR-01 denominado "Plan Regulador Comunal de Laja" confeccionado a escala 1: 5.000, por la I. Municipalidad de Laja documentos que se acompañan y que se aprueban por la presente Resolución.
+2. Archívese el Plano PR-01 denominado "Plan Regulador Comunal de Laja en el Conservador de Bienes Raíces respectivo.
+3. La presente resolución y la Ordenanza Local deberán publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la comuna.
