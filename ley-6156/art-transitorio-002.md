@@ -1,0 +1,1 @@
+Artículo 2° La constitución, reforma o modificación de sociedades que estuvieren en tramitación al entrar en vigor la presente Ley, se ajustarán a las disposiciones de ésta; pero las solemnidades, diligencias o plazos que ya estuvieren iniciados se regirán por la Ley vigente al tiempo de su iniciación.
