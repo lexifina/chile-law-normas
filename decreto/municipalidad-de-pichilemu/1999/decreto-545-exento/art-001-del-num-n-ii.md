@@ -1,0 +1,1 @@
+Art. 1º: El objeto de la presente ordenanza es reglamentar y uniformar el funcionamiento horario de los establecimientos que expenden bebidas alcohólicas en la comuna, señalados en las letras A, D, F, G y H del artículo 140 de la ley Nº 17.105 de Alcoholes, Bebidas Alcohólicas y Vinagres.
