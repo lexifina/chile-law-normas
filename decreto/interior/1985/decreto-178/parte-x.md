@@ -1,0 +1,1 @@
+Prorrógase hasta el 30 de Septiembre de 1985, el plazo para pagar los impuesto por permiso de circulación correspondientes a vehículos clasificados en el N° 5 de la letra b), del artículo 12°, del decreto ley N° 3.063. de 1979.
