@@ -1,0 +1,1 @@
+Decláranse Monumentos Históricos, el Teatro Municipal de Pisagua, la Torre del Reloj de Pisagua y el Lagar de Matilla, ubicados en la ciudad de Pisagua, del departamento del mismo nombre, de la Primera Región.
