@@ -1,0 +1,3 @@
+Artículo 4°- Los establecimientos de alojamiento turístico que se encuentren funcionando y que no cumplieren con todos los requisitos exigidos para la categoría que pretendan, podrán solicitar al Subdirector Regional o al Director Regional respectivo, en su caso, un plazo para completar los mismos. El plazo será determinado atendiendo a la naturaleza de las exigencias que deban cumplir y no podrá exceder de 12 meses.
+En estos casos, se otorgará, con carácter provisional, la calificación pretendida.
+Cumplidos los requisitos o vencido el plazo fijado, se asignará con carácter definitivo la calificación que corresponda.
