@@ -1,0 +1,1 @@
+Artículo 2º: El otorgamiento, renovación, caducidad y traslado se establecerá por decreto alcaldicio, previo acuerdo del Concejo Municipal; una vez cumplidas todas las exigencias legales reglamentarias, y oyéndose previamente a las Juntas de Vecinos correspondientes.

@@ -1,0 +1,1 @@
+Artículo 9º: Aquellas patentes de alcoholes que por término de giro, incumplimiento de la normativa vigente u otras causas debidamente acreditadas, se puedan ver afectadas por la caducidad, serán presentadas al Concejo Municipal, acompañadas de un informe fundado del Departamento de Rentas y Patentes.
