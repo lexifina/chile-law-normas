@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica al "Círculo de Suboficiales en Retiro de las Instituciones Armadas y Carabineros de Chile, Sargento primero Félix Segundo Pacheco", con domicilio en la ciudad de Linares.
+2º Apruébanse los estatutos por los cuales ha de regirse la citada corporación, en los términos de que dan testimonio las escrituras públicas otorgadas ante el notario de Linares don Jorge Rojas Humeres, con fechas veintitrés de Julio y veintiocho de Septiembre de mil novecientos cincuenta y seis.
