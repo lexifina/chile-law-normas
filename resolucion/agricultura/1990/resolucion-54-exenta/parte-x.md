@@ -1,0 +1,1 @@
+1.- Prorrógase hasta el 30 de Noviembre de 1990 la vigencia de la Resolución No. 562 Ex., de 22 de Noviembre de 1989 que prohíbe el uso de campos de pastoreo de alta cordillera que en ella se indican, ubicados en la Comuna de San José de Maipo, Región Metropolitana, publicada en el Diario Oficial de fecha 24 de Noviembre de 1989.
