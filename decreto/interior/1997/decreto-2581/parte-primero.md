@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, a la menor Javiera Paz Rivas Hernández, RUT. 18.339.032-5, domiciliada en la comuna San Pedro de la Paz, VIII Región, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la
+Nº 18.647, que se emplea para fines no remuneracionales.
