@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para todos los efectos legales, en la hoja de servicios de don Raúl Aracena Villarroel, los tres años de servicios prestados en el Liceo Nocturno "Federico Hanssen", de Santiago.
