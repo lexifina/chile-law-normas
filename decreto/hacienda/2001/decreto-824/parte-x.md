@@ -1,0 +1,6 @@
+1. Autorízase al Ministro de Hacienda para que, en cumplimiento de los Acuerdos de la resolución CII/AG-
+5/99 de la Asamblea de Gobernadores de la Corporación Interamericana de Inversiones y sus modificaciones, suscriba en representación del Gobierno de Chile hasta 1.313 acciones adicionales pagaderas en efectivo del capital de dicha Corporación por valor equivalente de US$13.130.000.- (trece millones ciento treinta mil dólares de los Estados Unidos de América).
+2. Autorízase al Tesorero General de la República para efectuar los pagos correspondientes al aumento de capital antes señalado, en los años y montos que a continuación se indican:
+a) el equivalente de US$3.282.500 se pagará hasta el 31 de octubre de 2001.
+b) el equivalente de US$9.847.500 se pagará en seis cuotas iguales, de US$1.641.250 cada una, pagaderas hasta el 31 de octubre de los años 2002 a 2007 inclusive.
+3. El gasto que demande durante el año 2001 la aplicación de lo dispuesto en el numeral anterior, se imputará al ítem 50/01/03/33/87/002, "Aporte de Capital a Organismos Financieros Internacionales" de la Partida Tesoro Público, Fisco, Operaciones Complementarias de la Ley de Presupuestos del Sector Público del año 2001.
