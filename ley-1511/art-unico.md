@@ -1,0 +1,1 @@
+Artículo único. Concédese un suplemento de ochenta mil pesos ($ 80,000) al ítem 4 i ciento veinte mil pesos ($ 120,000) al ítem 5 de la partida 37 del presupuesto del Ministerio de Industria i Obras Públicas.
