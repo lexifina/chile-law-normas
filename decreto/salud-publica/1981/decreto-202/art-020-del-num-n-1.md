@@ -1,1 +1,0 @@
-Artículo 20°.- Si la recepción del formulario de licencias no mereciere observaciones, se procederá a remitirlo, en forma inmediata, a quien corresponda autorizarlo, acompañando los antecedentes de licencias anteriores registradas que obren en su poder y los demás que sean necesarios para su acertada resolución.
