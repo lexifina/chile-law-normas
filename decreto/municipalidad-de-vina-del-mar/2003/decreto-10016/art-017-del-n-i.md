@@ -1,0 +1,3 @@
+ARTICULO 17
+Sólo en los casos en que por cambio de destino entre los usos de Vivienda y Servicios, de todo o parte de un edificio existente; se haga exigible, por la aplicación de las condiciones de la presente ordenanza, un número igual o inferior a 8 unidades de estacionamiento, el proyecto podrá liberarse de dicha exigencia.
+Cuando un cambio de destino genere una dotación de estacionamientos y por su número este quede exento de cumplir con la exigencia según lo establece el párrafo anterior, será obligatoria la mantención de la cuota de estacionamientos existentes en el inmueble al momento de efectuarse la solicitud.

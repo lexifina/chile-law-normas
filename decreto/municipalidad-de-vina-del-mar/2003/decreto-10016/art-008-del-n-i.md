@@ -1,0 +1,1 @@
+ARTICULO 8: ALTURAS DE EDIFICACIÓN La altura máxima permitida será la definida en el presente instrumento de planificación en las condiciones de edificación de cada una de las zonas determinadas en el artículo 13º de la presente Ordenanza y se medirá de acuerdo a lo dispuesto en la Ordenanza General de Urbanismo y Construcciones.
