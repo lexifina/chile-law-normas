@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad Chilena de Gastroenterología", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario don Manuel Salvat Monguillot, suplente del titular don Ernesto Almarza Gundián, con fecha trece de Abril de mil novecientos cincuenta y cuatro.
