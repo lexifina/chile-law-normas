@@ -1,1 +1,0 @@
-Apruébase el adjunto Reglamento de Cruces y Paralelismos do Líneas Eléctricas presentado por la Dirección General de Servicios Eléctricos y de Gas. Una copia de él, autorizada por el Subsecretario de Interior, se publicará en el "Diario Oficial" conjuntamente con el presente decreto.
