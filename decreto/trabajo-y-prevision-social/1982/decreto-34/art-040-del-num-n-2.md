@@ -1,0 +1,2 @@
+Artículo 40º.- El Servicio de Bienestar podrá otorgar anualmente becas a escolares por un monto máximo equivalente de hasta 1 Ingreso Mínimo mensual, siempre que sus disponibilidades presupuestarias se lo permitan. Este beneficio podrá otorgarse al afiliado y cargas familiares que se encuentren realizando estudios básicos, medios, universitarios, técnicos, comerciales o industriales, en establecimientos del Estado o reconocidos por éste.
+El procedimiento que se llevará a cabo para el otorgamiento de las becas escolares se estipulará en un Reglamento específico.

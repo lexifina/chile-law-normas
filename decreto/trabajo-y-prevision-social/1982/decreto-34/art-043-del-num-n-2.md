@@ -1,0 +1,1 @@
+Artículo 43º.- El monto máximo del total de los beneficios y/o ayudas que se podrá otorgar como límite a cada afiliado dentro del año calendario será determinado anualmente por la Junta Directiva de Bienestar, de acuerdo a sus disponibilidades presupuestaria.
