@@ -1,0 +1,3 @@
+1.- Acógese la solicitud de. inscripción del Partido Unión de Centro Centro, en formación, en las Regiones I de Tarapacá, II de Antofagasta, V de Valparaíso, VI del Libertador General Bernardo O'Higgins, VII del Maule, VIII del Bío-Bío, IX de la Araucanía, X de Los Lagos y Metropolitana de Santiago.
+2.- Recházase la inscripción del Partido Unión Centro Centro, en formación, en las Regiones III de Atacama, IV de Coquimbo, XI Aysén del General Carlos Ibáñez del Campo y XII de Magallanes y de la Antártica Chilena.
+3.- Inscríbase al Partido Unión de Centro Centro, en el Registro de Partidos Políticos, una vez vencido el plazo contemplado en el artículo 14 de la Ley No. 18.603.
