@@ -1,0 +1,1 @@
+Tercera: Los concesionarios a los que se les haya autorizado el suministro telefónico en régimen de prepago, podrán seguir ofreciéndolo en las condiciones autorizadas hasta la expiración de los decretos tarifarios vigentes.
