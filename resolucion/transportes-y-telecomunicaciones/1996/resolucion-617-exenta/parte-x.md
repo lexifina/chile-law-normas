@@ -1,0 +1,1 @@
+Autorízase la confección por Casa de Moneda de Chile, un aumento de tirada de 2.850 blocks souvenir de la "Antártica Chilena '95", conforme a las características señaladas en el punto 3. de la Resolución Exenta N° 1.594, del 25 de Octubre de 1995, de la Empresa de Correos de Chile.
