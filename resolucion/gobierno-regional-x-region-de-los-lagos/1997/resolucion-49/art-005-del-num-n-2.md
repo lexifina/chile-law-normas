@@ -1,0 +1,1 @@
+Artículo 5: Desaféctase de su calidad de Zona D los terrenos inscritos al interior del polígono cerrado 19-20-21-22-19, asimilando los terrenos desafectados los usos de suelo y normas específicas de la zona inmediatamente adyacente, Zona H2, definida en el Artículo 20 de la Ordenanza Local.
