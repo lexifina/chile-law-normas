@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese a la I. Municipalidad de Quilpué, a la Gobernación Provincial de Valparaíso y a la Intendencia de la V Región del mismo nombre y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Ricardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
