@@ -1,0 +1,1 @@
+Anótese, publíquese en Diario Oficial de la República, en diario local y trancríbase a Carabineros de Chile, Juzgados de Policía Local y Unidades Municipales correspondientes; cúmplase y archívese.- Mauricio Saint - Jean Astudillo, Alcalde.- Yamil J. Uarac Rojas, Secretario Municipal.
