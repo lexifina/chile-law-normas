@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 153 de 8 Noviembre 1985 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región, se autoriza a los señores: Pedro Cornejo Zúñiga, Ambrosio Vera León, Néstor Moreno Gálvez, Carlos Castillo Barahona para efectuar servicio de Taxi Colectivo no urbano dentro del territorio nacional.
