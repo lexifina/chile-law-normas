@@ -1,1 +1,0 @@
-Artículo 191.- Los edificios destinados a hoteles deben contar, además, con servicios higiénicos independientes para hombres y mujeres, destinados a las personas que concurran en visita al establecimiento.

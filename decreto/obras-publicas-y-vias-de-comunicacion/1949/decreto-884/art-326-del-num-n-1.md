@@ -1,1 +1,0 @@
-Artículo 326.- La unión de la red de agua potable a la red de calefacción debe hacerse mediante una doble llave u otro dispositivo que impida que el agua de la calefacción vuelva a la red alimentadora.

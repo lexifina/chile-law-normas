@@ -1,1 +1,0 @@
-Artículo 215.- Las disposiciones contenidas en este Capítulo, referentes a la higiene y salubridad, se entenderán aplicables sin perjuicio de las que al respecto consulten las leyes especiales relativas a higiene y salubridad del trabajo y las del Código Sanitario.
