@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones de Puerto Aysén", con domicilio en la provincia de Aysén, Décimo Primera Región Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de junio de 1987 y 31 de diciembre de 1988, otorgadas ante los Notarios Públicos de Aysén, don Julio Enrique Pizarro Maggio y don Juan Claudio Bahamondes Torres, suplente del anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
