@@ -1,0 +1,1 @@
+Artículo 11°.-Las cuotas que el afiliado adeude al Bienestar por préstamos o por concepto de créditos de casas comerciales no podrán en ningún caso exceder en conjunto del 15% de la remuneración mensual imponible para pensiones del afiliado, o de su pensión, según corresponda.
