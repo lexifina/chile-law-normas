@@ -1,0 +1,1 @@
+Segundo: Lo dictado en el presente Decreto, se pondrá en vigencia al momento de su publicación, y Tercero: Lo precedentemente dictado en lo modificatorio, es sin perjuicio de lo establecido en los Decretos N°s. 64, 94, 161 y 259 de 17 de junio de 1980, 15 de junio de 1981, 01 de septiembre de 1981 y 07 de diciembre de 1984.
