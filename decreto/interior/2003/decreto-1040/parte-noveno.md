@@ -1,0 +1,1 @@
+Artículo Noveno: La Comisión dictará su propio reglamento interno para regular su funcionamiento, el cual deberá establecer las actuaciones que podrán delegarse en uno o más de sus miembros, o en la vicepresidencia.
