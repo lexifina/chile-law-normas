@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XI Exposición Ganadera Lechera, Industrial y Artesanal, denominada "Festival de la Leche", organizada por la Asociación Gremial de Productores Agrícolas de la Comuna de Máfil, que tendrá lugar en la comuna de Máfil, provincia de Valdivia Región de Los Lagos, entre los días 04 al 06 de Diciembre de 1987, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto estará exenta de los impuestos fiscales y municipales a que se refiere la ley No. 11.534.
