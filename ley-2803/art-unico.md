@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para eximir de derechos de internacion las bombas i mangueras que para el servicio contra incendios introduzcan al pais los Cuerpos de Bomberos de la República.
