@@ -1,0 +1,1 @@
+Artículo transitorio. La Caja Nacional de Empleados Públicos y Periodistas procederá a devolver, dentro del plazo de 30 días, contados desde la fecha de la publicación, de la presente ley, a los respectivos interesados, las sumas depositadas por concepto de los descuentos hechos en virtud de los incisos 4.o y 5.o del artículo 28 de la citada ley N.o 7,295".
