@@ -1,0 +1,1 @@
+Artículo 9.o La disposición contenida en el número 3 del artículo 1.o de la presente ley, regirá para las provincias devastadas por el terremoto de enero de 1939, tres años después de la fecha de su vigencia.
