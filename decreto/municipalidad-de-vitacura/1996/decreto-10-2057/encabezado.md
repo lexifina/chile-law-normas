@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE CONDICIONES PARA DETERMINAR TARIFAS DE ASEO
+Núm. 10/1.646.- Vitacura, 16 de septiembre de 1996.- Vistos y teniendo presente: La Ordenanza Municipal "Sobre condiciones generales para determinar tarifas por el servicio domiciliario de extracción de basura, exenciones totales y parciales y norma procedimientos de cobro", de fecha 31 de diciembre de 1995, el Acuerdo N° 444 adoptado en la Sesión Ordinaria N° 198 del Concejo Municipal de fecha 5 de septiembre del año en curso, que modifica dicha Ordenanza y en virtud de las facultades que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades,
+D e c r e t o:
