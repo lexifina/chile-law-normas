@@ -1,0 +1,1 @@
+Artículo 5º: Para ser elegido representante de los afiliados se requiere cumplir con los requisitos indicados en el Artículo 20 del Reglamento General y, además, estar afiliado al Servicio de Bienestar un año antes, a lo menos, a la fecha de la elección.

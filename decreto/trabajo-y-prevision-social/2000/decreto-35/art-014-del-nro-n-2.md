@@ -1,0 +1,1 @@
+Artículo 14º: El monto de las cuotas mensuales que los afiliados deban pagar por concepto de las obligaciones que contraigan con el Servicio de Bienestar, no podrá exceder en conjunto del 25% de la remuneración imponible mensual para pensiones del afiliado, o de la pensión en su caso.

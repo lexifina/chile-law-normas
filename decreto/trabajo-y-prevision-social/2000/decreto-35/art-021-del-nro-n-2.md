@@ -1,0 +1,1 @@
+Artículo 21º: Las personas que a la fecha de entrada en vigencia del presente Reglamento estén afiliadas al Servicio de Bienestar, conservarán la condición de afiliado y la antigüedad que posean en este último.
