@@ -1,0 +1,7 @@
+APRUEBA PLAN DE ESTUDIO ESPECIAL PARA EDUCACION GENERAL BASICA DE ADULTOS, A FONTANAR, FUNDACION DE EDUCACION TECNICO PROFESIONAL
+Núm. 304 exento.- Santiago, 24 de Noviembre de 1986.- Considerando:
+Que Fontanar, Fundación de Educación Técnico Profesional, es una institución declarada cooperadora de la función educacional del Estado, que ofrece gratuitamente a personas adultas con escolaridad básica incompleta, la oportunidad de proseguir y dar término a los correspondientes estudios;
+Que la entidad mencionada dirige su acción educativa, entre otras, a personas que se desempeñan como auxiliar de hogar y/o como trabajadora en actividades similares a las del hogar, en otras instituciones;
+Que por la naturaleza de su empleo, las interesadas disponen, semanalmente, de un tiempo restringido para concurrir a las respectivas clases, circunstancia que las obliga hasta ahora, a realizar cada nivel de educación básica de adultos, en dos años;
+Que es propósito del Ministerio de Educación Pública, patrocinar proyectos destinados a otorgar a trabajadoras, oportunidades educativas que respondan a sus necesidades, intereses y realidad laboral; y Visto: Lo dispuesto en el DFL Nº 7.912 de 1927; Decretos Supremos de Educación Nºs. 2.039 y 9.555 ambos de 1980; Resolución Nº 1.050 de 1980 de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
