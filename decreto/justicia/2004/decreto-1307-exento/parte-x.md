@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo por los Sueños y Derechos de los Niños y Niñas Soñarte", que podrá usar también el nombre "O.N.G. Soñarte", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 22.890, con fecha 26 de septiembre de 2003, ante el Notario Público de Santiago, don Félix Jara Cadot.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
