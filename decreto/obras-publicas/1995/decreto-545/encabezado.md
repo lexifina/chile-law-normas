@@ -1,0 +1,2 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE Núm. 545.- Santiago, 28 de Septiembre de 1995.- Vistos: Estos antecedentes; Oficio del Instituto Nacional de Normalización Ref. 11419-400 de 8 de Agosto de 1995, Of. Ord. N° 4307 de 6 de Septiembre de 1995, de la Superintendencia de Servicios Sanitarios, Ord. N° 1329 de fecha 13 de Septiembre de 1995, de la Dirección General de Obras Públicas, dependiente de esta Secretaría de Estado, y lo dispuesto en el Decreto Supremo del Ministerio de Interior N° 654 de 1994.
+D e c r e t o:
