@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de los Partidos Políticos de la entidad denominada "Partido Liberal Demócrata de Chile" en formación, cuya sigla es P.L.D.
+2.- Requiérase al Notario Sr. Víctor Manuel Correa Valenzuela, de la Décimo Novena Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de las escrituras públicas de constitución del "Partido Liberal Demócrata de Chile" otorgadas ante aquel Ministro de Fe con fechas 16 de Junio y 05 de Julio de 1988.
