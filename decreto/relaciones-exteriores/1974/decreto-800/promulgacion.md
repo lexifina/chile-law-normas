@@ -1,0 +1,1 @@
+Hecho en Santiago de Chile a los diecinueve días del mes de Julio del año mil novecientos setenta y cuatro. - Camara Canto, por el Gobierno de la República Federativa del Brasil. Patricio Carvajal, por el Gobierno de la República de Chile.
