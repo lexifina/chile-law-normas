@@ -1,0 +1,2 @@
+1.- Nómbrase a contar desde el 11 de marzo de 2000, a D. Adriana Elisabeth Hoffmann Jacoby, RUT Nº 4.130.242-9, en el cargo de Director Ejecutivo de la Comisión Nacional del Medio Ambiente, grado 1C de la E.U.S., quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
+2.- Impútese el gasto que origina este nombramiento, a la partida 22, capítulo 02, programa 01, subtítulo 21, gastos en personal del presupuesto de la Comisión Nacional del Medio Ambiente.
