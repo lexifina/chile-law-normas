@@ -1,0 +1,1 @@
+Artículo Transitorio: Establécese un plazo de seis meses, contados desde la publicación del presente Decreto en el Diario Oficial, para la adecuación de la red telefónica a estas modificaciones, sin perjuicio de lo dispuesto en el Plan de Transición a que se refiere el artículo 21°.
