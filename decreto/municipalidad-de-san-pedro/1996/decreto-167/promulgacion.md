@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales, regístrese y archívese.- Florentino Flores Armijo, Alcalde.- Jaime Cerda Díaz, Secretario Municipal.
