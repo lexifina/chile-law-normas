@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION DE PADRES Y APODERADOS DEL COLLEGE FRANCAIS", con domicilio en la ciudad de Viña del Mar del departamento de Valparaíso.
+2º- Apruébense los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas doce de Julio de mil novecientos sesenta y ocho y veinte de Junio de mil novecientos sesenta y nueve, otorgadas ante el Notario de Valparaíso don Julio Lavín Ahumada
