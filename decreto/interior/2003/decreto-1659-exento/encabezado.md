@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO EN TERMINOS QUE SEÑALA
+Santiago, 20 de noviembre de 2003.- Hoy se decretó lo que sigue:
+Núm. 1.659 exento.- Visto: El oficio Ord. Nº 2/1804 de fecha 12 de noviembre de 2003, del Sr. Intendente Regional de Valparaíso y oficio ordinario Nº J-Nº 1231, de 17 de octubre de 2003, del Gobernador Provincial de San Antonio; lo dispuesto en el artículo 1º, 3º y 6 del decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19, de 2001 del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº 26, de 2003, de Hacienda e Interior, y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que para el mejor cumplimiento de las funciones propias, inherentes al quehacer provincial y atendidas razones relativas al desempeño de dichas funciones dentro del amplio territorio de la jurisdicción de la Gobernación Provincial.
+Decreto:
