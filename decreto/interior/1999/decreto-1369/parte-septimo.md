@@ -1,0 +1,1 @@
+Artículo séptimo: Los programas y los proyectos deberán contemplar otras fuentes adicionales de financiamiento para su desarrollo, ya sean aportes de otros organismos públicos o de otras fuentes privadas como donaciones, cooperación internacional u otras.

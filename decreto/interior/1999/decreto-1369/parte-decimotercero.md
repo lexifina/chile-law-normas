@@ -1,0 +1,1 @@
+Artículo décimo tercero: La ejecución de cada proyecto y programa será objeto de un programa de supervisión, asesoría técnica y evaluación periódica a cargo del Ministerio del Interior, a través de la Secretaría Ejecutiva del Consejo Nacional para el Control de Estupefacientes.
