@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS LA INTERNACION DE UN CARRO-BOMBA, CUYAS CARACTERISTICAS SEÑALA, DESTINADO AL CUERPO DE BOMBEROS DE LA SERENA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
