@@ -1,0 +1,4 @@
+1.- Declárase en situación irregular la Población "Huertos Familiares Capitán Avalos", de la comuna de La Granja, ubicada en calle Capitán Avalos esquina de Avda. Sofía Eastman, cuyo loteo fue efectuado por Raúl D'Aguzan D'Aguzan en terrenos de actual dominio de doña María Olga Grilli Franchini, declaración que se formula por la causal contemplada en el número 1º del artículo 2º de la Ley Nº16.741.
+2.- El dominio de los terrenos en que se encuentra la población que se declara en situación irregular corre a fs.
+10.695 Nº11.948 del Registro de Propiedad del Conservador de Bienes Raíces de San Miguel, correspondiente al año 1989.
+3.- Atendido lo dispuesto en el artículo 3º de la ley Nº16.741, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
