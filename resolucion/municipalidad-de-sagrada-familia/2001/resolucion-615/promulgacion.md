@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todas las unidades municipales y a Carabineros de Chile; publíquese y luego archívese.- Francisco Meléndez Rojas, Alcalde.- Blanca Ruz Aguilera, Secretaria Municipal.
