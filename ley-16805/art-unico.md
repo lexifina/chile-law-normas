@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, para todos los efectos legales, en la Hoja de Servicios de don Gerardo Murillo Tapia, 8 años y 7 meses servidos como Bibliotecario, en calidad de ad honorem, en la Escuela Normal Superior "José Abelardo Núñez" de Santiago, desde el 2 de Enero de 1931 hasta el 31 de Julio de 1939.
+Será de cargo del beneficiario el pago de las imposiciones correspondientes al tiempo que se reconoce en el inciso anterior y la Caja de Previsión respectiva deberá recibirlo, con un interés del 6% anual.
