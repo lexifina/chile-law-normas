@@ -1,0 +1,3 @@
+COMISION PARA LIQUIDAR LAS TEMPORALIDADES DE LOS REGULARES.
+Santiago, Octubre 2 de 1824.
+Pareciendo al Gobierno conveniente establecer una comision que con exactitud y claridad arregle y liquide las temporalidades de los Regulares, para que asi los secularizados, como los que quieran guardar la observancia de sus constituciones, tengan todos la congrua espedita y marche con pureza la administracion de estos bienes; persuadido el Gobierno de las aptitudes y providad de los individuos que componen la Caja nacional de descuentos, y consultando tambien la economía al Erarario, ha acordado y decreta lo siguiente:
