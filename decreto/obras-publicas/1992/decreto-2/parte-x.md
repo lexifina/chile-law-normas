@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la Segunda Feria Internacional de Construcción y Medio Ambiente, EDIFICA'92, organizada por la Sociedad Nacional de Agricultura, a efectuarse en el recinto ferial Parque Cerrillos, Santiago, entre el 29 de Septiembre y 3 de Octubre de 1992, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecida en la Ley No. 11.534.
