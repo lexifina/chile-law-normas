@@ -1,0 +1,6 @@
+# Ley 11.308: AUMENTA EN UN MILLON DE PESOS ANUALES LA CANTIDAD QUE EL FISCO DEBE ENTREGAR A LA UNIVERSIDAD DE CHILE, AUTORIZA A ESTA CORPORACION PARA CONTRATAR EMPRESTITOS HASTA POR 12 MILLONES DE PESOS PARA TERMINAR LA CONSTRUCCION DEL EDIFICIO QUE POSEE EN VALPARAISO, FACULTA AL BANCO DEL ESTADO DE CHILE U OTRAS INSTITUCIONES PARA TOMAR LOS EMPRESTITOS QUE AUTORIZA ESTA LEY
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=190480&idVersion=1953-11-04>
+- Date: 1953-11-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de noviembre de 1953 (1953-11-04); publicada en el Diario Oficial el 4 de noviembre de 1953, promulgada el 10 de octubre de 1953)
+- Text layer: html
+- Units: 6
