@@ -1,3 +1,0 @@
-FIJA NUEVA ESCALA DE DESCUENTOS POR GRANDES VOLUMENES
-Núm. 1.057 exenta.- Santiago, julio 15 de 1998.- Vistos: El D.F.L. Nº 10 de 1981 y el decreto Nº 91, de 1998, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, el acuerdo Nº 128/97 del Directorio de la Empresa de Correos de Chile, adoptado en la sesión décimo sexta extraordinaria del 16 de diciembre de 1997; la necesidad de actualizar la política de descuentos por grandes volúmenes; la resolución Nº 520, de 1996, de la Contraloría General de la República; y, en uso de las atribuciones que me confiere la resolución Nº 233, de 1994, de la Empresa de Correos de Chile, vengo en dictar la siguiente:
-Resolución:
