@@ -1,0 +1,1 @@
+Artículo Tercero.- Sustitúyese en la Planta de la Secretaría General de Gobierno la denominación del cargo "Abogado Jefe Oficina Relacionadora con el Congreso- 2a. Categoría", por la de "Abogado Asesor del Subsecretario General de Gobierno - 2a. Categoría".
