@@ -1,0 +1,2 @@
+Artículo III.
+Las Altas Partes Contratantes concederán en los almacenes fiscales o autorizados, las mayores franquicias que otorgue el régimen aduanal para el depósito en tránsito de productos originarios y embarcados desde el territorio de cualquiera de las dos naciones, permitiéndose el fraccionamiento de las partidas o embarques, el reembarque, y, en casos especiales autorizados; el despacho para consumo total de parte o del total, mediante el pago de los correspondientes derechos de Aduana.

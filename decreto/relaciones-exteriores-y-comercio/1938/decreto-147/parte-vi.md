@@ -1,0 +1,3 @@
+Artículo VI.
+Los Gobiernos de Chile y Cuba convienen en concederse para los productos que han sido objeto de intercambio entre los dos países el tratamiento incondicional e ilimitado de la nación más favorecida para todo lo que concierne a los derechos de aduana y a todos los derechos accesorios, el modo de percepción de los derechos, así como las reglas, formalidades y cargas a que puedan ser sometidas las operaciones de Aduana.
+La disposición anterior se hace extensiva al café, piñas, plátanos, toronjas y maderas finas, originarias de Cuba, y el azufre, sales naturales y productos químicos, papas de consumo y semilla, yodo, jamones, avena majada, sémola, pipería, pescado y mariscos secos y en conserva, originarios de Chile.

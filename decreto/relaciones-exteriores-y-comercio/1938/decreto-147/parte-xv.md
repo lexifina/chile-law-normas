@@ -1,0 +1,2 @@
+Artículo XV.
+El Gobierno de la República de Cuba se compromete a su vez, a hacer respetar la legitimidad y garantías de procedencia de los productos naturales o manufacturados de Chile a que se contrae este Acuerdo, impidiendo el uso de designaciones que pudieran causar error o confusión, así como el de la falsa indicación de procedencia. El Gobierno de Cuba, se compromete a establecer las medidas más eficaces para asegurar el cumplimiento de estas disposiciones.
