@@ -1,0 +1,4 @@
+Artículo 11.- En las Areas de Edificación Aislada Media y Aislada Alta, los proyectos de densificación deberán respetar la superficie y ubicación del área libre, reglamentada para cada una de ellas a través del Coeficiente de Area Libre definido en los cuadros del artículo 41 de esta ordenanza.
+Dicha área será destinada a espacio común, descubierta y abierta a lo menos por dos lados, la cual puede ser destinada exclusivamente a jardín, patio de juego, terraza o circulación peatonal.
+Al menos el 60% de estas áreas deben construirse como jardín y cumplir con una profundidad de capa de tierra vegetal igual o superior a 0.60 mts.
+Para calcular la superficie total de dicha área, el coeficiente de área libre se multiplicará por la superficie total del predio, descontada de esta última las áreas declaradas de utilidad pública.
