@@ -1,0 +1,1 @@
+Aplícase al Ministerio de la Vivienda y Urbanismo y a las Corporaciones de la Vivienda, Servicios Habitacionales, Mejoramiento Urbano, Obras Urbanas, y a la Caja Central de Ahorros y Préstamos, las modificaciones introducidas al decreto (MOP) Nº 534, de 4 de Mayo de 1965, por los decretos (MOPT) Nº 1.160, de 12 de Noviembre y Nº 1.286, de 23 de Diciembre, ambos de 1969.
