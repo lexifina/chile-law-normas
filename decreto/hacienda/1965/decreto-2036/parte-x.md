@@ -1,4 +1,0 @@
-1.- Derógase el decreto de Hacienda N.o 3.327, de 22 de Agosto de 1964, en la parte que fija las características del reverso del nuevo billete de un escudo (Eº 1).
-2.- Fíjanse las siguientes características para el reverso del nuevo billete de un escudo (Eº 1).
-"Reverso.- Será ejecutado por el procedimiento Offset. La plancha principal está compuesta de una viñeta ubicada al centro y que representa la Fundación de Santiago y un marco que lleva en los cuatro ángulos la cifra "1" dispuesta en posición vertical. En la parte superior, formando parte del marco, lleva la leyenda "Banco Central de Chile" en letras blancas y en el borde inferior, también en letras blancas, las palabras "Un Escudo". Al lado izquierdo, dentro de un óvalo lleva el Escudo de Armas de la Nación.
-Será impreso a dos colores: el marco, viñeta y cifras serán de color café rojizo. El Escudo de Armas y un fondo de líneas onduladas serán de color verde amarillento."
