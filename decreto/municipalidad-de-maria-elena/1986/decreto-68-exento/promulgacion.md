@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional, Juzgado de Policía Local de María Elena, Carabineros de María Elena, Oficinas y Departamentos Municipales, publíquese en el Diario Oficial de la República y archívese.- Gonzalo A. Pinto Flores, Alcalde de María Elena.- David M. Zapata Figueroa, Secretario Municipal.
