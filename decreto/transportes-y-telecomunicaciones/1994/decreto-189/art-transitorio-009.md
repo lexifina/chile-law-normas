@@ -1,0 +1,1 @@
+Artículo 9° Durante los primeros seis meses, contados desde la fecha en que la compañía telefónica ponga en servicio las facilidades del sistema de multiportador contratado, el plazo mencionado en el artículo 40° y en la parte final del inciso segundo del artículo 41°, será de diez días hábiles.

@@ -1,0 +1,1 @@
+Artículo 4° La compañía telefónica debe poner a disposición de los portadores, por primera vez, la información especificada en los ítemes a.1) al a.5) del artículo 47°, dentro del plazo de veinte días, contado desde la fecha de publicación de este Reglamento en el Diario Oficial.
