@@ -1,0 +1,1 @@
+Téngase por presentada la consulta de Ecosider S.A., de fecha 12 de octubre de 2004, sobre bases de licitación de servicios de recolección, transporte, limpieza y disposición final de residuos sólidos domiciliarios, de la I. Municipalidad de San Fernando. Dese inicio al procedimiento contemplado en el artículo 18 del decreto ley Nº 211.
