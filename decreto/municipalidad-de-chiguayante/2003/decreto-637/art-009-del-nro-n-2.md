@@ -1,0 +1,1 @@
+Artículo 9. Adosamientos: Los adosamientos se ajustarán a las disposiciones contenidas en el artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones y a las disposiciones específicas para las zonas definidas en la presente ordenanza, prohibiéndose la configuración de éstos, en predios de superficie superior a 500 m², cualquiera sea su uso.
