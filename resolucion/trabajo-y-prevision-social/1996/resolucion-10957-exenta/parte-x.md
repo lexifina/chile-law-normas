@@ -1,0 +1,2 @@
+1. Fíjase en $3.200.- (tres mil doscientos pesos) el valor máximo por hora participante en los cursos de capacitación imputable a la franquicia tributaria contemplada en el decreto con fuerza de ley Nº 1, de 1989, del Ministerio del Trabajo y Previsión Social.
+2. Esta Resolución regirá a contar del 1º de Enero de 1997, y será aplicable a todas aquellas actividades de capacitación que se inicien a partir de esa fecha.
