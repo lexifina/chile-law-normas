@@ -1,0 +1,1 @@
+Artículo 2.o- Condónanse los derechos, multas intereses y cualquier otro cobro formulado a la Sociedad Constructora de Establecimientos Hospitalarios S.A., con motivo de las internaciones que hubiere efectuado al país de elementos destinados a las construcciones o habilitaciones que le corresponda efectuar.
