@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir estraordinariamente, de las entradas del ferrocarril de Puente Alto al Volcan, hasta la suma de sesenta y un mil quinientos pesos ($ 61,500) en su esplotacion para el resto del año.
