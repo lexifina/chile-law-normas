@@ -1,0 +1,1 @@
+1º.- Desígnese a doña Alejandra Faulbaum Mayorga, Rut. Nº 7.948.558-6, como Coordinadora Ejecutiva de la Comisión Nacional de Trasplante de Organos, cargo en que se desempeñará ad honorem, por el período de cuatro años a partir de la publicación del presente decreto.
