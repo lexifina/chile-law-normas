@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 12 DE 1997, QUE CREA EL CONSEJO DE AUDITORIA INTERNA GENERAL DE GOBIERNO
+Núm. 147.- Santiago, 15 de noviembre de 2004.- Visto: Lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República; el DS Nº 12 de 1997, del Ministerio Secretaría General de la Presidencia, que crea el Consejo de Auditoría General de Gobierno, y sus modificaciones posteriores; los decretos Nº 1.879 de 1998 y Nº 496 de 2001, ambos del Ministerio de Relaciones Exteriores, que promulgan la Convención Interamericana contra la Corrupción y la Convención para Combatir el Cohecho a Funcionarios Públicos Extranjeros en Transacciones Comerciales Internacionales y su Anexo, respectivamente;
+Considerando: La necesidad de adecuar las funciones y composición del Consejo de Auditoría Interna General de Gobierno a las nuevas exigencias internacionales en materia de corrupción,
+D e c r e t o:
