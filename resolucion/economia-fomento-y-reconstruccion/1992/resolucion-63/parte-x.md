@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo denominada "Cooperativa de Trabajo Equipos Pesados Ltda.", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada al final de los registros del Notario Público René Ernesto Pica Pemjean, de la Comuna de Rancagua, bajo el número No. 139 con fecha 5 de Marzo de 1992.
