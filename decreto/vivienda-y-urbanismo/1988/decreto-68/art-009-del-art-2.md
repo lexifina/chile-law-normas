@@ -1,0 +1,3 @@
+Artículo 9°.-La superficie mínima por estacionamiento será de 13 m2, sin incluir las áreas destinadas a circulación. En los edificios que consulten dos o más usos de suelo diferentes, el estándar mínimo que se aplicará a la superficie, será la suma de los estacionamientos que origine cada una de dichas superficies.
+En casos que la aplicación de los estándares mínimo origine una fracción decimal, ella se redondeará al entero más próximo.
+Las rampas de salida de estacionamientos situados a distinto nivel del de la calzada deberán consultar, dentro del terreno particular a partir de la línea oficial, un tramo horizontal, a nivel de la acera, de una profundidad no inferior a 5 metros.
