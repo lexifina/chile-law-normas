@@ -1,0 +1,1 @@
+Art. 10. En el año 1916, rejirán las disposiciones de la lei número 2,988, de 1.° de marzo de 1915, i 3,038, de 6 de diciembre del mismo año, rebajándose a la mitad el impuesto adicional fiscal establecido en dicha lei.
