@@ -1,56 +1,55 @@
-ARTICULO SEGUNDO.- Créanse los siguientes cargos en la planta de personal del Servicio de Salud:
-Valparaíso-San Antonio, los que podrán remunerarse y desempeñarse indistintamente bajo el régimen del decreto ley número 249 de 1973, o de la ley número 15.076.
+ARTICULO SEGUNDO.- Créanse los siguientes cargos en la planta de personal del Servicio de Salud: Valparaíso - San Antonio, los que podrán remunerarse y desempeñarse indistintamente bajo el régimen del decreto ley número 249 de 1973, o de la ley número 15.076.
 -------------------------------------------------------
-D.L. 249 Ley 15076
-Denominación Nivel Grado Hrs. Sem. N. cargos
+D.L. 249 Ley 15.076 N°
+Escalafones/Cargos
 -------------------------------------------------------
 Dirección Servicio
 de Salud
-DIRECTIVOS
-Subdirector Médico____ I 05 33 1
-Jefe Depto. Programa
-de las personas_______ III 07 33 1
----
+Directivos
+Subdirector Médico I 5° 33 1
+Jefe Depto. Progra-
+ma de las personas III 7° 33 1
+-----
 2
 Dirección Hospital
-DIRECTIVOS
-Director______________ I 05 33 2
-Subdirector Médico____ II 06 33 2
-Director______________ III 07 33 2
-Director______________ III 08 33 1
-Subdirector Médico____ III 08 33 2
----
-9
-JEFATURAS A
-Jefatura Servicios
-Clínicos______________ II 10 33 15
-Jefatura Unidades de
-Apoyo_________________ II 10 33 18
-Jefatura Unidades de
-Apoyo_________________ II 11 33 10
-Jefatura Servicios
-Clínicos______________ II 11 33 8
+Directivos
+Director I 5° 33 2
+Subdirector Médico II 6° 33 2
+Director III 7° 33 2
+Director III 8° 33 1
+Subdirector Médico III 8° 33 2
 ----
-51
-Dirección Hospital
-JEFATURAS B
-Jefatura Servicios
-Clínicos______________ I 13 33 1
-Jefatura Unidades de
-Apoyo_________________ I 13 33 2
----
-3
-Dirección Atención Periférica
-DIRECTIVOS
-Director______________ III 08 33 1
----
-1
-JEFATURAS A
-Director Consultorio__ II 10 33 2
-Director Consultorio__ II 11 33 7
----
 9
-____
-TOTAL CARGOS 75
+Jefaturas A
+Jefatura Servicios
+Clínicos II 10° 33 15
+Jefatura Unidades
+de Apoyo II 10° 33 18
+Jefatura Unidades
+de Apoyo II 11° 33 9
+Jefatura Servicios
+Clínicos II 11° 33 8
+_____
+50
+Jefaturas B
+Jefatura Servicios
+Clínicos I 13° 33 1
+Jefatura Unidades
+de Apoyo I 13° 33 2
+----
+3
+Dirección Atención
+Periférica
+DIRECTIVOS
+Director III 8° 33 1
+----
+1
+Jefaturas A
+Director Consultorio II 10° 33 2
+Director Consultorio II 11° 33 7
+----
+9
+----
+TOTAL CARGOS 74
 -------------------------------------------------------
-La provisión de estos empleos se efectuará de acuerdo con las normas vigentes del Estatuto Administrativo o de la ley 15.076, según sea la forma que determine la autoridad al proveer el empleo.
+La Provisión de estos empleos se efectuará de acuerdo con las normas vigentes del Estatuto Administrativo o de la ley 15.076, según sea la forma que determine la autoridad al proveer el empleo.
