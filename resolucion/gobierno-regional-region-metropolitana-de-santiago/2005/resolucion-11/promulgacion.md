@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Danilo Núñez Izquierdo, Presidente (S) Consejo Regional Metropolitano de Santiago.- Fernando Zegers Ramírez, Ministro de Fe Consejo Regional Metropolitano.
