@@ -1,0 +1,1 @@
+Comunícase, de conformidad al artículo 1° transitorio de la ley No. 18.680, que el Convenio de las Naciones Unidas sobre el Transporte Marítimo de Mercancías, suscrito el 31 de marzo de 1978, en Hamburgo, ratificado por Chile el 09 de julio de 1982 y publicado en el Diario Oficial de fecha 23 de octubre de 1982, entrará en vigor internacional el día 01 de noviembre de 1992.
