@@ -1,0 +1,1 @@
+Artículo 34º: Se deroga a contar de la fecha de la publicación de la presente Ordenanza, cualquiera otra norma relativa a la materia contenida en ella, dictada con anterioridad por la Municipalidad de San Fernando.
