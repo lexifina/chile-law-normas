@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de Villa Alhué'', con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 270, con fecha 5 de julio de 1999, ante el Notario Público de Melipilla, don Marco A. Perales Martínez.
