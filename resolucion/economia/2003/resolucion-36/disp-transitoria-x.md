@@ -1,0 +1,1 @@
+Disposición transitoria: Tratándose de los titulares de centros a que se refiere el artículo 1º transitorio del Reglamento, la utilización de mangas plásticas con posterioridad al 14 de diciembre de 2003, se sujetará a lo prescrito en el artículo 10 del Reglamento y en la presente resolución.
