@@ -1,0 +1,1 @@
+Prorrógase, a contar del 5 de diciembre de 2001, por un período de dos años, la designación del señor Nino Bozzo Barrera, como representante del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica.
