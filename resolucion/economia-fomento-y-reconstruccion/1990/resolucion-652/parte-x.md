@@ -1,0 +1,7 @@
+Por resolución No. 652, de 16 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Sociedad Pesquera "El Huinco" Limitada, R.U.T. No. 79.851.460-1, domiciliada en Puerto Montt, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Bancos de Coihuín, Comuna de Puerto Montt, Provincia de Llanqllihue, X Región, en un área de 200.000 m2. Las coordenadas geográficas son las siguientes de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1343 y la Carta del Instituto Hidrográfico de la Armada No. 704:
+Vertice: A Latitud: 41° 31' 29,00" S Longitud: 72° 50' 20,00" W
+Vertice: B Latitud: 41° 31' 29,00" S Longitud: 72° 49' 58,00" W
+Vértice: C Latitud: 41° 31' 16,00" S Longitud: 72° 49 58,00" W
+Vértice: D Latitud: 41° 31' 16,00" S Longitud: 72° 50' 19,00" W
+El alga será adquirida de centros de cultivo y de recolectores autorizados, conforme a la legislación vigente La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
+Se declara la caducidad de la resolución No. 831, de 1989, de esta Subsecretaría, que autorizó a la peticionaria para iniciar actividades pesqueras de cultivo, de conformidad a lo dispuesto en el artículo 6° del Decreto Supremo No. 175, de 1980, del Ministerio de Economía, Fomento y Reconstrucción.
