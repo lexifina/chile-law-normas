@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto supremo No. 357, de 15 de Mayo de 1970, del Ministerio de Salud Pública, que aprueba el Reglamento General de Cementerios, en el sentido de intercalar a su artículo 20, modificado por el decreto No. 470, de 1987, del mismo Ministerio, el siguiente inciso segundo, pasando de esta forma su actual inciso segundo a tercero:
+"Sin embargo, en casos calificados por resolución fundada y previo informe técnico favorable, la autoridad sanitaria podrá utilizar una distancia menor, la que en ningún caso podrá ser inferior a diez metros".
