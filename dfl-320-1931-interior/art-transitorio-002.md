@@ -1,0 +1,1 @@
+Art. 2.o Se autoriza al Director del Registro Electoral para que proceda a confeccionar los Registros destinados a la formación del Registro Municipal, en sus tres categorías, pudiendo utilizar para la primara categoría los ejemplares en blanco del Registro Electoral depositados en sus existencias de reservas.

@@ -1,0 +1,1 @@
+Art. 3.o El presente decreto con fuerza de ley formará parte integrante, de la ley número 4.554, sobre el Registro Electoral y la Inscripción Permanente. Se autoriza al Director del Registro Electoral para que pueda ordenar la impresión de ambas leyes en un mismo folleto.

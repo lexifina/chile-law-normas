@@ -1,0 +1,1 @@
+Artículo 1.o Las inscripciones extraordinarias generales en toda la República, para formación del Registro Municipal de Electoras, comenzará en la fecha que determine el Presidente de la República por decreto supremo.
