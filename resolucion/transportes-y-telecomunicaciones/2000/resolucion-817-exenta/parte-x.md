@@ -1,0 +1,8 @@
+Fíjase el procedimiento y plazo para establecer y aceptar interconexiones entre redes de servicio público telefónico y redes de servicio público del mismo tipo.
+1. Las concesionarias de servicio público que soliciten interconexión de sus redes con la red pública telefónica deberán estar habilitadas, para tal efecto, en sus respectivas concesiones. Las concesionarias existentes podrán solicitar la modificación de su concesión para incorporar esta facilidad.
+2. Es responsabilidad de la concesionaria que solicita la interconexión el establecerla con la red de la concesionaria requerida.
+3. Toda vez que una concesionaria de servicio público requiera interconectar su red con una de servicio público telefónico, deberá solicitarlo por escrito, especificando la capacidad de interconexión requerida, expresada en cantidad de troncales de 2 Mb/s o en los términos que fije la normativa técnica en su reemplazo.
+La solicitud deberá dirigirse a la concesionaria de servicio público telefónico respectiva, con copia a la Subsecretaría de Telecomunicaciones.
+Sin perjuicio de lo anterior, las concesionarias podrán acordar otras modalidades de interconexión de común acuerdo. Dichos acuerdos deberán ser puestos a disposición de la Subsecretaría con anterioridad a su ejecución.
+4. La concesionaria requerida de interconexión debe ponerla en servicio dentro del plazo máximo de tres meses, contado desde la fecha de recepción de la respectiva solicitud de interconexión.
+5. La interconexión realizada en virtud de esta resolución no importa una modificación al tipo de servicio proveído por las concesionarias interconectadas y otorgado en sus respectivos decretos de concesión.
