@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 04 de Junio de 1988, la renuncia no voluntaria presentada a su cargo por el Dr. Jorge Emilio Undurraga Martin, RUN. 4.281.019-3, Secretario Ministerial de Salud de la Región de Los Lagos, grado 4° E.U., que sirve en calidad de titular en el Ministerio de Salud, correlativo 165.
+2.- Declárase que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo.
