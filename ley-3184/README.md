@@ -1,6 +1,6 @@
 # Ley 3.184: AUMENTA EN UN 50 POR CIENTO LOS DERECHOS CONSULARES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23790&idVersion=1917-01-09>
-- Date: 1917-01-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de enero de 1917 (1917-01-09); publicada en el Diario Oficial el 9 de enero de 1917, promulgada el 8 de enero de 1917)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23790&idVersion=1920-09-01>
+- Date: 1920-09-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de septiembre de 1920 (1920-09-01))
 - Text layer: html
 - Units: 1
