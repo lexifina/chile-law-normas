@@ -1,0 +1,2 @@
+Por resolución exenta Nº2.379, de 8 de octubre de 2003, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº1.133 de 1992 y Nº472 de 1993, ambas de esta Subsecretaría, que autorizaron a PESQUERA EL GOLFO S.A., para realizar actividades pesqueras extractivas con la nave "Saint John", en el sentido de actualizar la siguiente característica náutica de ésta:
+Capacidad de bodega 485,96 m3.
