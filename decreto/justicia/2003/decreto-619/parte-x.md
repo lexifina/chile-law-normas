@@ -1,0 +1,2 @@
+1.- Dispónese el traslado del Centro de Detención Preventiva (C.D.P.), Capitán Yáber, ex "Anexo Capitán Yáber", desde su actual emplazamiento, ubicado en Avda. Pedro Montt Nº 1875, a Avda. Pedro Montt Nº 1740.
+2.- Denomínase, a contar de la total tramitación del presente decreto supremo, al "Centro de Detención Preventiva (C.D.P.), Capitán Yáber", ex "Anexo Capitán Yáber", como "Establecimiento Penitenciario Especial Capitán Yáber", cuya dirección y administración corresponderá a Gendarmería de Chile, de conformidad a la normativa vigente.
