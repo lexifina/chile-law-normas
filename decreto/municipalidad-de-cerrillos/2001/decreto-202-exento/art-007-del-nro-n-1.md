@@ -1,6 +1,9 @@
-Artículo 7º: Los servicios especiales de extracción de basura, escombros y otros distintos a los señalados en el artículo 6º y siguientes de la Ley de Rentas Municipales, pagarán por concepto de derechos municipales, las que se indican más adelante:
+Artículo 7º: Los servicios especiales ocasionales por extracción de residuos sólidos domiciliarios, desechos vegetales, escombros y otros distintos a las extracciones usuales y ordinarias de las contempladas en el artículo 6º y siguientes de la Ley de Rentas Municipales, pagarán por concepto de derechos municipales, los que continuación se indica:
 1. Retiro y disposición final de escombros.
-Por metro cúbico 0,2 UTM
+Por metro cúbico
+- De 0,1 mt.3 a 3,0 mts.3 0,1 U.T.M.
+- De 3,1 mts.3 a 6,0 mts.3 0,2 U.T.M.
+- De 6,1 mts.3 a 12,0 mts.3 0,3 U.T.M.
 2. Servicio especial ocasional de residuos
 sólidos domiciliarios o asimilables a
 domiciliarios. Por metro cúbico 0,2 UTM
@@ -13,9 +16,7 @@ b) de más de tres metros hasta seis metros 1,5 UTM
 c) de más de seis metros y menos de doce
 metros 2 UTM
 d) de más de doce metros 3 UTM
-5. Poda de árboles por metro según altura
-a) de uno hasta seis metros 0,25 UTM
-b) demás de seis metros 0,40 UTM
+5. ELIMINADO
 6. Poda de árboles y disposición final.
 Por unidad según su altura:
 a) de uno hasta seis metros 0,5 U.T.M.
@@ -23,17 +24,12 @@ b) de más de seis metros 0,8 U.T.M.
 7. Desmalezado de vereda, bandejón y
 retiro y disposición de excedentes.
 Por metro cuadrado 0,02 U.T.M.
-8. Retiro de basuras y desperdicios de
-ferias libres y chacareros, ferias
-artesanales o similares (por puesto,
-en forma anual) 0,64 UTM
-9. Retiro de residuos voluminosos de
-origen domiciliarios (línea blanca,
-muebles, enseres del hogar) por metro
-cúbico 0,2 UTM
-10. Servicio de retiro de desechos y escombros
-asociados a un permiso municipal o
-transitorio de una actividad comercial
-para ferias libres, chacareras, artesanales
-y navideñas por cada puesto, módulo o
-carro (mes o fracción) 0,0116 U.T.M.
+8. Retiro de residuos y desperdicios provenientes de ferias libres y de chacareros y ferias persas. Por puesto, módulo o carro y por D.O. 31.12.2003
+semestre: 0,35 U.T.M.
+9.- Retiro de residuos voluminosos de origen domiciliario (línea blanca, muebles, enseres del hogar, etc.) provenientes de vivienda o unidad habitacional. Se cancelará de acuerdo a los siguientes tramos y por metro cúbico:
+- De 0,1 mt.3 a 3,0 mts.3 0,1 U.T.M.
+- De 3,1 mts.3 a 6,0 mts.3 0,2 U.T.M.
+- De 6,1 mts.3 a 12,0 mts.3 0,3 U.T.M.
+10.- Retiro de residuos y desechos asociado a un permiso municipal transitorio para feria artesanal, feria navideña o similares. Por puesto, módulo o carro y por día:
+0,0116 U.T.M.
+Sólo en el caso de usuarios particulares podrán solicitar rebaja o exención del monto ante la Departamento de Acción Social por los servicios señalados en los numerales 1, 3, 4, 6, 9.
