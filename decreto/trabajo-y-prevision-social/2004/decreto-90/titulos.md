@@ -1,0 +1,1 @@
+1º Apruébase el siguiente Reglamento de Funcionamiento de la Escuela de Tasadores de la Dirección General del Crédito Prendario: "REGLAMENTO DE LA ESCUELA DE TASADORES DE LA DIRECCION GENERAL DEL CREDITO PRENDARIO

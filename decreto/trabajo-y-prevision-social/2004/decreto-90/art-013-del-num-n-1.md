@@ -1,0 +1,1 @@
+Artículo 13. Los funcionarios nominados para realizar los cursos de formación integral de Peritos Tasadores y de perfeccionamiento técnico a que se refiere el artículo 4º se considerarán en comisión de servicio para todos los efectos legales.

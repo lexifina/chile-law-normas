@@ -1,0 +1,1 @@
+2º. Derógase el decreto supremo Nº 46, de fecha 24 de mayo de 1984, del Ministerio del Trabajo y Previsión Social, Subsecretaría del Trabajo, Reglamento de Funcionamiento de la Escuela de Tasadores de la Dirección General del Crédito Prendario.
