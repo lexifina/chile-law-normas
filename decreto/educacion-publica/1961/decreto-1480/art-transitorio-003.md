@@ -1,0 +1,1 @@
+Artículo 3.o A contar desde 1961 y hasta Marzo de 1963, inclusive, los alumnos que fracasen en la temporada de repetición en una sola asignatura tendrán derecho a ser promovidos definitivamente, siempre que el promedio de sus notas finales sea, por lo menos, Cuatro (4), sin aproximación, incluído el ramo fracasado.
