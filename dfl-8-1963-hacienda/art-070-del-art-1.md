@@ -1,0 +1,1 @@
+Art. 70°.- El Superintendente podrá ordenar, respecto del personal del Servicio, los trabajos extraordinarios y determinar el horario a que han de ajustarse, sin que rija para este efecto lo dispuesto en el Art. 79 del DFL. N° 338, de 1960.
