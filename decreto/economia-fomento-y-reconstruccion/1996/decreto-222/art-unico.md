@@ -1,0 +1,1 @@
+Artículo único: Modifícase la cuota global anual de captura de la especie Camarón nailon Heterocarpus reedi fijada para 1996 en 8.000 toneladas por el Decreto Exento N° 259, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de aumentar la cuota antes señalada en 2.000 toneladas.
