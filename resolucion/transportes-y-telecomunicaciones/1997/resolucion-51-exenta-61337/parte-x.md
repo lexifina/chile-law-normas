@@ -1,0 +1,14 @@
+Incorpórase en la ciudad de Curanilahue, las siguientes vías por las cuales podrán circular los vehículos que prestan servicios de locomoción colectiva urbana:
+- P. León Ugalde, en toda su extensión.
+- Carcoop, en toda su extensión.
+- Julio Sierra, en toda su extensión.
+- Pedro Vira, en toda su extensión.
+- Calle 1, en toda su extensión.
+- Calle 2, en toda su extensión.
+- Senda 1, en toda su extensión.
+- Salvador Allende, en toda su extensión.
+- Segunda Compañía, en toda su extensión.
+- Paicaví, entre Segunda Compañía y Los Copihues.
+- Ongolmo, entre Tucapel y P. de Valdivia.
+- Tucapel, en toda su extensión.
+- P. de Valdivia, en toda su extensión.
