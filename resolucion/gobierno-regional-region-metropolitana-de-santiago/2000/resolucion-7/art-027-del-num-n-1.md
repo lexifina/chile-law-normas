@@ -1,0 +1,1 @@
+ARTICULO 27. Todo proyecto nuevo debe evaluar su impacto ambiental, conforme a la Ley N° 19.300 de Bases Generales del Medio Ambiente y el Reglamento del Sistema de Evaluación de Impacto Ambiental, previo a su ejecución y debe cumplir con las normativas ambientales vigentes, además de dar cumplimiento a todo lo establecido en la Ordenanza General de Urbanismo y Construcciones.
