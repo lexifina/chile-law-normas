@@ -1,0 +1,1 @@
+Artículo primero: Institúyese, en el Ministerio de Educación, el Premio al Mérito Funcionario "Juan Vilches Jiménez", destinado a reconocer a los funcionarios y funcionarias de ese Ministerio y de sus servicios dependientes y relacionados que se hayan destacado en su desempeño funcionario por sus cualidades personales y por su contribución a la educación y a la cultura nacional.
