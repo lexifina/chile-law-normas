@@ -1,0 +1,1 @@
+ESTABLECE VALOR MINIMO POR CONCEPTO QUE INDICA EN SERVICIOS DE LOCOMOCION COLECTIVA URBANA DE LA X REGION Núm. 30 exenta.- Puerto Montt, 04 de abril de 1996.- Vistos: Las facultades que me confiere el D.S. N° 45 de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, R e s u e l v o :
