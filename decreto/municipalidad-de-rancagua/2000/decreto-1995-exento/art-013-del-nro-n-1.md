@@ -1,0 +1,2 @@
+Artículo 13º: Los permisos que se otorguen en conformidad a la presente ordenanza serán esencialmente precarios y se les podrá poner término, sin derecho a indemnización alguna.
+En caso que la Municipalidad deje sin efecto el permiso precario, los beneficiarios deberán proceder, a su costa, al retiro del cierro y de cualquier otro elemento que hubiese sido colocado en el pasaje, dentro del plazo de quince días, contados desde la fecha de la notificación, al representante de los beneficiarios acreditado, del decreto Alcaldicio que pone término al permiso.
