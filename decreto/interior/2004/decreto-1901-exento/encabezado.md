@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN LOS TERMINOS QUE SEÑALA
+Santiago, 25 de noviembre de 2004.- Hoy se decretó lo que sigue:
+Núm. 1.901 exento.- Visto: Los oficios ordinarios Nºs. 1.211 y 1.212, de fecha 14 de septiembre de 2004 y 1.431 de 10 de noviembre de 2004, todos de la señora Gobernadora Provincial de Linares; lo dispuesto en el artículo 1º y 3º del decreto ley Nº799, de 1974 y sus modificaciones, en el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº26, de 15 de abril de 2003, del Ministro de Hacienda e Interior y en la resolución Nº520, de 1996, que fijó el texto refundido de la resolución Nº55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que para el mejor cumplimiento de las diversas tareas de servicio en terreno propias del quehacer provincial para el cumplimiento de los objetivos institucionales, las que se extienden frecuentemente más allá de los horarios y días hábiles y atendidas razones relativas al desempeño de dichas funciones,
+D e c r e t o:
