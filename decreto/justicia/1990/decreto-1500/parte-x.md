@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Jubilados y Montepiadas de Lirquén", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de enero de 1986, 26 de julio de 1989 y 05 de octubre de 1990, otorgadas ante los Notarios Públicos de Concepción, don Humberto Enríquez Frödden, la primera y don Jorge Christoph Stange, las dos restantes, respectivamente.
