@@ -1,1 +1,0 @@
-Segundo: Desígnase como Entidad Auditora a la Empresa ALEX STEWART INTERCORP CHILE, en adelante "la Entidad", para prestar servicios de certificación en las Regiones VIII y X, según lo establece el Decreto N° 126 de 2004 de la Subsecretaría de Pesca.

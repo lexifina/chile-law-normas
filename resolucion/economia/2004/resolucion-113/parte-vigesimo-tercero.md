@@ -1,1 +1,0 @@
-Vigésimo tercero: Las multas establecidas en la presente resolución se aplicarán y cobrarán administrativamente, dentro del quinto día corrido de notificada la sanción. La Entidad Auditora deberá consignar la multa en la cuenta corriente del Servicio o acompañar vale vista por este valor a nombre del Servicio.
