@@ -16,4 +16,5 @@ TITULO VIII De las Sanciones y Otras Disposiciones
 TITULO IX Petitorio de Farmacia
 TITULO X
 TITULO XI De las farmacias homeopáticas
+TITULO FINAL
 Disposiciones Transitorias
