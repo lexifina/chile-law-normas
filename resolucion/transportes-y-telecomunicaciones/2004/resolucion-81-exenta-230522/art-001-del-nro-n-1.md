@@ -1,0 +1,1 @@
+Artículo 1° El servicio de encomienda nacional aérea es un servicio postal que consiste en la admisión, clasificación, transporte aéreo y distribución de envíos, con estándares de distribución de 2 a 4 días para las regiones I, II, XI y XII y que permite a personas naturales o jurídicas intercambiar este tipo de envíos.
