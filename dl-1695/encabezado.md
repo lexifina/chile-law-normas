@@ -1,5 +1,5 @@
 ESTABLECE DIVERSAS NORMAS SOBRE CONTINUIDAD DE LA PREVISION
-Núm. 1.695.- Santiago, 10 de marzo de 1977.- Visto: Lo dispuesto en los decretos leyes N° 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
+Núm 1.695.- Santiago, 10 de Marzo de 1977.- Visto: Lo dispuesto en los decretos leyes N.os 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
 Considerando:
 1.- Que la implantación del nuevo Sistema de Seguridad Social que propicia el Gobierno hace conveniente la previa regularización de todas las situaciones de continuidad de la previsión que se mantienen pendientes;
 2.- Que, complementando las medidas adoptadas en igual sentido en el decreto ley N° 670, de 1974, corresponde regularizar también lo referente al reconocimiento de períodos de servicios cuyas imposiciones han sido devueltas o retiradas;
