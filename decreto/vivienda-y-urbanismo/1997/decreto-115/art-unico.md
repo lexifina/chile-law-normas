@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 3 de septiembre de 1997, a doña Berta Angélica Belmar Ruiz, Run. 5.328.023-4, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
