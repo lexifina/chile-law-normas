@@ -1,0 +1,1 @@
+Artículo 4°: No se permitirá la instalación de nuevos emplazamientos de kioskos, garitas de rondines, módulos o carros rodantes, hasta el 31 de Marzo de 1992. III. La Ordenanza aprobada por el presente Decreto entrará en vigencia con su publicación en el Diario Oficial.
