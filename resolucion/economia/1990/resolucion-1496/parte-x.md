@@ -1,2 +1,0 @@
-Por Resolución No. 1.496 de 05 de Diciembre de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, prorrógase por un año a contar del 24 de octubre de 1990, el plazo otorgado a doña LAURA DEL CARMEN NUÑEZ DONOSO, RUT No.
-2.325.618-5, domiciliada en Avda. La Marina No. 1288, Santiago, en el numeral 5 de la Resolución No. 1340, de 1989, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una fuerza mayor.
