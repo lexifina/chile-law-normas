@@ -1,0 +1,1 @@
+Artículo 4°.- El Servicio de Bienestar podrá celebrar y distribuir obsequios en las festividades de Navidad, Fiestas Patrias y aniversario de la Universidad, al afiliado y cargas familiares, siempre que sus disponibilidades presupuestarias lo permitan.
