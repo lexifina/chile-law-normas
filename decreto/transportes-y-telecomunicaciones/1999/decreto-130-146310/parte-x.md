@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia presentada por don Raúl Urzúa Marambio, RUT 4.064.721-8, al cargo de Director de la Empresa Portuaria San Antonio, a contar del 1º de octubre de 1999.
+2.- Desígnase a don Carlos Figueroa Serrano, RUT 2.635.404-8, como Director de la Empresa Portuaria San Antonio, a contar de la misma fecha, quien por razones impostergables de buen servicio, asumirá sus funciones sin esperar la total tramitación del presente decreto y durará en el cargo el tiempo que reste para completar el período por el cual fue nombrado el señor Urzúa Marambio.
