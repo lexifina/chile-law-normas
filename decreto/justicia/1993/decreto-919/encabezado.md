@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION ARTURO MERINO BENITEZ", DE SANTIAGO Santiago, 19 de Agosto de 1993.- Hoy se decretó lo que sigue:
+Núm. 919.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y
+Considerando:
+Que la entidad denominada "Fundación Arturo Merino Benítez", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus fines destinados a desarrollar la cultura y la educación en todas sus formas y en todos los niveles en general y, particularmente, en favor del personal de la Fuerza Aérea de Chile y sus respectivos familiares, y desarrollar toda clase de programas y actividades de bienestar social y salud en favor de las personas señaladas procedentemente, lo que constituye un fundamento suficiente y calificado para concedérsele en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
