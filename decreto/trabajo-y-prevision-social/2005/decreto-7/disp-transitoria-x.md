@@ -1,0 +1,1 @@
+Artículo transitorio: Los representantes titulares y suplentes de los afiliados en el Consejo, conforme a lo dispuesto por el artículo 2º, serán elegidos dentro del plazo de 60 días contado desde la fecha de publicación del presente Reglamento y asumirán a contar del 1º del mes siguiente a aquel en que se realice la votación.
