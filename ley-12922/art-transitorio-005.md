@@ -1,0 +1,1 @@
+Artículo 5.o El Registro Municipal de Mujeres y Extranjeros formado durante el período de inscripción electoral extraordinaria, iniciado a contar desde el 1.o de Enero de 1946, tendrá el valor del "Registro Electoral de Mujeres", creado por la ley N.o 9,292, de 14 de Enero de 1949.
