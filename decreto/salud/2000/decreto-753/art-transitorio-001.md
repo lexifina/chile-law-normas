@@ -1,0 +1,1 @@
+Artículo 1. Los directores de Servicios de Salud incorporarán mediante resolución a las nóminas de consultores de llamada, a los profesionales a quienes se aplique el artículo 11 transitorio de la ley, dentro del plazo de 15 días contados desde la fecha de cesación de funciones y previa suscripción del convenio respectivo.
