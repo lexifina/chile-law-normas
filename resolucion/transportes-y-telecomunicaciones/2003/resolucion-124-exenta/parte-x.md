@@ -1,0 +1,1 @@
+Modifíquese la resolución exenta Nº 62 de 2002 de esta Secretaría Regional, en el sentido de incluir dentro del radio urbano definido para la ciudad de Ovalle, exclusivamente para efectos de los servicios urbanos de transporte público de pasajeros, agregándose la localidad de Villaseca.
