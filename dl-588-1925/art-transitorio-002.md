@@ -1,0 +1,1 @@
+Art. 2° Los pliegos de esplicaciones de los privilejios ya concedidos, que se mantienen reservados a virtud de lo dispuesto en la lei del año 1840, quedarán-desde la fecha en que rija la presente-en las condiciones de publicidad que indica el artículo 14 para las patentes que se otorguen en lo sucesivo.
