@@ -1,0 +1,4 @@
+Ley núm. 14,322
+RECONOCE, POR GRACIA, PARA TODOS LOS EFECTOS LEGALES, EN LA HOJA DE SERVICIOS DE DON RODOLFO ESPINOZA VALDEBENITO, EL TIEMPO SERVIDO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
