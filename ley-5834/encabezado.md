@@ -1,0 +1,3 @@
+SUSPENDE LA VIGENCIA DE LOS TITULOS IV Y V Y DE LA PRIMERA PARTE DEL INCISO 1.o Y DEL INCISO 2.o DEL ARTICULO 26 DEL REGLAMENTO N.o 3,390, DE 29 DE DICIEMBRE DE 1927
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
