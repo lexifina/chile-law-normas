@@ -1,2 +1,2 @@
-Artículo 2° Suprímese el cargo de Abogado de la Inspección de Tierras de Magallanes creado por la ley N° 6,152, de 31 de Diciembre de 1937, y sus funciones serán desempeñadas por el Abogado-Procurador Fiscal de Punta Arenas.
+Art. 2.° Suprímese el cargo de Abogado de la Inspección de Tierras de Magallanes creado por la ley N.° 6,152, de 31 de diciembre de 1937, y sus funciones serán desempeñadas por el Abogado-Procurador Fiscal de Punta Arenas.
 Las personas que actualmente desempeñan las funciones de Abogado de la Inspección de Tierras de Magallanes y de Abogado Fiscal de Arica, continuarán en el desempeño de sus cargos con las nuevas denominaciones de Abogado-Procurador Fiscal de Punta Arenas y de Abogado-Procurador Fiscal de Arica, respectivamente.
