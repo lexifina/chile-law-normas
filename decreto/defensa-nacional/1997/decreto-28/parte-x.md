@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro del Interior, don Carlos Figueroa Serrano, por el período comprendido entre el 23 de mayo y el 8 de junio de 1997, ambas fechas inclusive.
