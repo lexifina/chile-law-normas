@@ -1,0 +1,1 @@
+Anótese, transcríbase a todos los Departamentos Municipales, Intendencia Regional de Magallanes y Antártica Chilena, Ordénese las publicaciones legales correspondientes y hecho, archívese.- Héctor Mansilla Cárdenas, Alcalde subrogante.- Cecilia Aravena Novoa, Secretario Municipal y de Alcaldía subrogante.
