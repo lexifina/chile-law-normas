@@ -1,1 +1,0 @@
-Artículo único: A contar del 15 de enero de 1993, para prestar servicios de transporte de pasajeros en la Región Metropolitana, mediante Buses, Taxibuses y Taxis cualquiera sea la modalidad de servicio que presten, será obligatorio portar el certificado de Inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros.
