@@ -1,0 +1,1 @@
+Artículo 13º.- Los traslados para incorporarse a las Reparticiones o Unidades declaradas como de Orden y Seguridad Especializadas, serán dispuestos por la Dirección del Personal, bajo la fórmula ''Por Orden del General Director de Carabineros''.
