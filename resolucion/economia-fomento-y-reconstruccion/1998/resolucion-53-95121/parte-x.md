@@ -1,1 +1,0 @@
-Por resolución Nº 53, de 19 de enero de 1998, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, amplíase por un año, contado desde el 13 de noviembre de 1997, el plazo para reiniciar operaciones con la nave "La Victoria", autorizada a SOCIEDAD PESQUERA BRAC S.A., en virtud de haberse acreditado una circunstancia de fuerza mayor.
