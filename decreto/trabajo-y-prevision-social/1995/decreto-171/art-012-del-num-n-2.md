@@ -1,0 +1,1 @@
+Artículo 12°.- La tasa de interés que devengarán estos préstamos será fijada anualmente por el Consejo Administrativo debiendo ajustarse a las disposiciones de la Ley N° 18.010 y se determinará en un porcentaje del interés corriente fijado por la Superintendencia de Bancos e Instituciones Financieras para las operaciones no reajustables.
