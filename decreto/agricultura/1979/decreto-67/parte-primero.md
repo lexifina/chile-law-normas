@@ -1,0 +1,2 @@
+Primero: Decláranse Area de Protección los terrenos de la Oficina de Normalización Agraria, ex Corporación de la Reforma Agraria, situados en la Isla Mocha y señalados en el plano que se acompaña, escala 1:20.000, con una superficie aproximada de 2.304 hectáreas.
+Estos terrenos comprenden la parte central de la isla limitando en todo su perímetro con los deslindes interiores de 33 parcelas (31 particulares y 2 fiscales).
