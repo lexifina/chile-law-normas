@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR PARA LOS FUNCIONARIOS DEL SERVICIO ADMINISTRATIVO DEL GOBIERNO REGIONAL DE AYSEN XI REGION
+Núm. 41.- Santiago, 15 de junio de 2004.- Visto: Lo dispuesto en las leyes Nºs. 11.764, artículo 134; ley Nº 16.395, artículo 24; ley Nº 17.538, artículo único; en el decreto supremo 28 de 1994, del Ministerio del Trabajo y Previsión Social; en el decreto supremo Nº 19 del 2001, del Ministerio Secretaría General de la Presidencia; lo informado por la Superintendencia de Seguridad Social en oficio ordinario Nº 29.433 de fecha 11 de agosto de 2003 y la facultad que me confiere el artículo 32, Nº 8 de la Constitución Política de la República de Chile,
+Decreto:
+Apruébase el siguiente Reglamento para el Servicio de Bienestar del Gobierno Regional XI Región de Aysén.
