@@ -1,0 +1,3 @@
+1.- Pónese término al nombramiento en carácter de segundo subrogante del Director del Servicio de Salud Metropolitano Sur del Dr. Felipe Venegas Neumann, dispuesta por decreto supremo No. 125 de 1986.
+2.- Desígnase al Dr. Luis del Río Molina, RUN 3.809.080-1, Director del Hospital Exequiel González Cortés, en el segundo orden de subrogancia, como Director del Servicio de Salud Metropolitano Sur, a contar del 26 de Octubre de 1987.
+3.- El profesional en referencia asumirá las funciones de Director subrogante, en el evento de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
