@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, a don José Lincovil Cayun, RUT. 1.764.973-6, domiciliado en la comuna de Nueva Imperial, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
