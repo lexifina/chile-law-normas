@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Manuel José Errázuriz Rozas, Ministro de Educación Pública, subrogante.- Pedro Pizarro Baltz, Ministro de Economía, Fomento y Reconstrucción, subrogante.- Enrique Yávar Martin, Coronel de Ejército, Ministro de Transportes y Telecomunicaciones subrogante.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Administrativo.
