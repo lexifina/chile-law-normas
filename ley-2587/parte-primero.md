@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Concédese, por gracia, al Administrador de la Aduana de Antofagasta, don Benjamin Carrion, el derecho de jubilar con una pension anual equivalente a la renta íntegra de que disfruta en la actualidad en el puesto de que es titular.
