@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese en el artículo 1° del Decreto Supremo Exento de Educación N° 296 de 1995, que aprobó plan especial de estudio al Colegio "Kingston College" de Concepción, la cifra "1996" por "1995".
