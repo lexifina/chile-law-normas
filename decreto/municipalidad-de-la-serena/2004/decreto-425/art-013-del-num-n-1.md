@@ -1,0 +1,2 @@
+Artículo 13º: La Rendición de Cuentas deberá presentarse ante la Dirección de Finanzas del municipio, para ello las personas jurídicas beneficiadas con un aporte o subvención, deberán rendir cuenta documentada y detallada de los gastos efectuados por la misma, de acuerdo con las instrucciones y plazo indicado por la Dirección de Finanzas a la entidad respectiva.
+Aquella organización que no haya realizado la rendición de cuentas en cumplimiento de lo establecido en el inciso 1º de este artículo, no podrá otorgársele un nuevo aporte o subvención municipal.
