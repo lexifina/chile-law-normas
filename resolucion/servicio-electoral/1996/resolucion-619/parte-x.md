@@ -1,0 +1,3 @@
+1° Créase a contar del día 1° de abril y hasta el 28 de junio de 1996, en las comunas de Maipú, Puente Alto, San Bernardo y Padre Hurtado, una Junta Inscriptora de carácter temporal para cada una de las comunas señaladas, las cuales tendrán idéntico territorio jurisdiccional a las ya existentes.
+2° Créase a contar del día 2 de mayo y hasta el 28 de junio de 1996, en las circunscripciones de Apoquindo, Peñalolén, La Pintana y Pudahuel, una Junta Inscriptora de carácter temporal para cada una de las circunscripciones señaladas, las cuales tendrán idéntico territorio jurisdiccional a las ya existentes.
+3° Las Juntas que se crean atenderán la inscripción en los Registros Electorales de Mujeres mientras que las de Varones lo serán por las Juntas Inscriptoras permanentes.
