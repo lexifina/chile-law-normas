@@ -1,0 +1,1 @@
+Registrese, comuníquese y archívese.- Gabriel Jímenez Moraga, Intendente Región del Maule, Presidente Comisión.- Hernán García Zavala, Ministro I. Corte Apelaciones de Talca.- Humberto Urzúa Gamboa, Contralor Regional.
