@@ -1,0 +1,4 @@
+1°- Déjase sin efecto el Decreto de Economía No. 282, del 21 de Septiembre de 1987, mediante el cual se asignó y autorizó la circulación del jeep, marca Toyota, modelo Land Cruiser, año 1983, Placa Unica HC.7987-6, de la Sociedad Agrícola SACRO Ltda., en atención a que éste ha sido dado de baja.
+2°.- Autorízase a los vehículos que más adelante se detallan, pertenecientes a la Sociedad Agrícola SACRO Ltda., para que puedan circular durante días sábados en la tarde, domingos y festivos, en cumplimiento de las funciones propias de la citada Sociedad:
+(VER DIARIO OFICIAL DE 26/09/91)
+3°.- Por los motivos señalados en el primer considerando del presente Decreto, los vehículos mencionados anteriormente, podrán circular exentos de la obligación de usar el disco distintivo, a que se refiere el Art. 3° del Decreto Ley No. 799 de 1974.
