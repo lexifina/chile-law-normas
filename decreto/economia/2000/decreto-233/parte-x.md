@@ -1,0 +1,1 @@
+Acéptase, a contar del 1º de mayo de 2000, la renuncia voluntaria presentada al cargo de Gerente de la Empresa de Abastecimiento de Zonas Aisladas, grado 4º, de la Escala de Sueldos de la Empresa, a don Nelson Herrera Allel (RUT Nº 5.227.463-K), dispuesto por decreto Nº 72, de 1997, de Economía.
