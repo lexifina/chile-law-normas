@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Banco Central de Chile para emplear su disponibilidad de reservas con el fin de aumentar hasta la cantidad de trescientos veinticinco millones quinientos mil Derechos Especiales de Giro la cuota que corresponde a Chile en el Fondo Monetario Internacional.
