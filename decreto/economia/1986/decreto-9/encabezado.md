@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 9.- Santiago, 09 de Enero de 1986.- Visto: El oficio N° 7.247-400, de 18 de Julio de 1985, del Instituto Nacional de Normalización; el Oficio N° 3108 de 1985, de la Superintendencia de Electricidad y Combustibles; la Ley N° 18.410; lo dispuesto en el DFL N° 1, de 1978, del Ministerio de Minería; en el artículo 20° del decreto ley N° 3001, de 1979; en el decreto reglamentario N° 132, de 1979, de Minería, modificado por el decreto N° 541, de 1980, de Economía, Fomento y Reconstrucción; y la facultad que me concede el artículo 32°, N° 8, de la Constitución Política,
+Decreto:
