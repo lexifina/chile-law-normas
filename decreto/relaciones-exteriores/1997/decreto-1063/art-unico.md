@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención sobre Prerrogativas e Inmunidades del Organismo para la Proscripción de las Armas Nucleares en la América Latina, adoptada el 23 de diciembre de 1969; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
