@@ -1,0 +1,1 @@
+Primero: ''Los propietarios cuyas propiedades estén ubicadas en calles ciegas o pasajes en fondo de saco, entendiéndose por tal aquellas o aquellos que tienen acceso solamente por una vía, podrán solicitar permiso precario para el cierre de la respectiva calle o pasaje, con tal que la solicitud sea suscrita por la totalidad de ellos''.
