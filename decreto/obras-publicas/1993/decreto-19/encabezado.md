@@ -1,0 +1,2 @@
+MODIFICA DECRETO N°334, DE 1984, REGLAMENTO PARA LA CONTRATACION DE TRABAJOS DE CONSULTORIA, EN ARTICULOS QUE SE INDICA
+Núm. 19.- Santiago, 19 de Enero de 1993.- Vistos: La facultad que me confiere el artículo 32° N° 8 de la Constitución Política de la República de Chile y lo dispuesto en el Decreto M.O.P. N°294, de 1984, que fijó el texto refundido, coordinado y sistematizado de la Ley N°15.840, Orgánica del Ministerio de Obras Públicas, Decreto:
