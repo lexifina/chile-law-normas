@@ -3,9 +3,9 @@ PROVINCIAS ARICA Y PARINACOTA
 Titular : BRIGADIER GENERAL (EJERCITO)
 Nombre : PEPPI ONETTO, MARIANO
 Nº de RUN : 5.797.033-2
-Reemplazante : BRIGADIER (EJERCITO)
-Nombre : VIDAL OGUETA, JUAN IVAN
-Nº de RUN : 5.055.002-8
+Reemplazante : CORONEL (EJERCITO)
+Nombre : GARCIA MIRANDA, SEGIO DANIEL
+Nº de RUN : 6.425.537-1
 I REGION (Excepto Provincias Arica y Parinacota)
 Titular : MAYOR GENERAL (EJERCITO)
 Nombre : REYES SANTELICES, HERNAN NORBERTO
@@ -78,7 +78,8 @@ Nº de RUN : 5.714.654-0
 Reemplazante : BRIGADIER (EJERCITO)
 Nombre : SOTO MOSQUEIRA, JAIME ANTONIO
 Nº de RUN : 6.804.268-2
-COMUNAS TALCAHUANO, PENCO, TOME Y CIRCUNSCRIPCIONES DE ISLA MOCHA E ISLA SANTA MARIA
+COMUNAS TALCAHUANO, PENCO, TOME Y CIRCUNSCRIPCIONES DE
+ISLA MOCHA E ISLA SANTA MARIA
 Titular : CONTRAALMIRANTE (ARMADA)
 Nombre : PATTILLO BARRIENTOS, JUAN ALEJANDRO
 Nº de RUN : 5.391.198-6
@@ -125,8 +126,8 @@ XII REGION
 Titular : MAYOR GENERAL (EJERCITO)
 Nombre : MARTIN JUNEMANN, ALEJANDRO JOSE
 Nº de RUN : 5.054.443-5
-Reemplazante : BRIGADIER GENERAL (EJERCITO)
-Nombre : JOFRE GONZALEZ, LUIS EDUARDO
-Nº de RUN : 5.243.052-6
+Reemplazante : CONTRALMIRANTE (ARMADA)
+Nombre : MANZANO SOKO, OSCAR
+Nº de RUN : 5.178.140-6
 2.- Quedarán bajo el mando de los Oficiales designados como Jefes de Plaza, los efectivos de las Fuerzas Armadas y Fuerzas de Orden y Seguridad Pública acantonados en las zonas jurisdiccionales de las Jefaturas de Plaza, y de otros efectivos de las fuerzas mencionadas precedentemente, que lleguen a la zona jurisdiccional, o especialmente se le subordinen, para la mantención del orden público.
 3.- Los Jefes de Plaza, desempeñarán sus funciones hasta el 31 de Octubre del 2000.
