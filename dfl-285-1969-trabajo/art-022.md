@@ -1,0 +1,1 @@
+Artículo 22°.- Las Mutualidades deberán formar una reserva de eventualidades no inferior al 2% ni superior al 5% de su ingreso anual, cuyo porcentaje se fijará por decreto del Ministerio del Trabajo y Previsión Social, previo informe de la Superintendencia de Seguridad Social.
