@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Hogares de San Vicente de Paul Décima Región", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 10 de octubre de 1990, otorgada ante el Notario Público de Santiago, don René Benavente Cash.
