@@ -1,0 +1,3 @@
+INCLUYE AL CANCER ENTRE LAS ENFERMEDADES ENUMERADAS EN EL INCISO PRIMERO DEL ARTICULO 1° DE LA LEY N° 6,174, SOBRE MEDICINA PREVENTIVA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
