@@ -1,0 +1,2 @@
+Por decreto exento Nº 188 de fecha 12 de marzo de 2002 del Ministerio de Educación, se aprueban las adecuaciones al plan y programas de estudios de la carrera de Gimnasia Jazz del Centro de Formación Técnica Estudio Profesor Valero, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, el decreto exento del Ministerio de Educación Nº 334 del 1 de julio de 1993, en el sentido de incorporar dichas adecuaciones.
+Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar del año 2002.
