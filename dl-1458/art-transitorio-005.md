@@ -1,0 +1,1 @@
+Artículo 5°.- Los gastos, tanto de personal como de funcionamiento que durante el año 1976 demande el Consejo de Estado, se imputarán a los mayores ingresos provenientes de las disposiciones tributarias vigentes.
