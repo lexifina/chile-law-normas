@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva Central de Ajedrez", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 21, con fecha 17 de diciembre de 1985, ante el Notario Público de Santiago, don Eduardo Pinto Peralta y la escritura pública de fecha 23 de junio de 1986, otorgada ante el Notario Público de Santiago, doña María Gloria Acharán Toledo, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
