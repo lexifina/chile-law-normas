@@ -1,0 +1,1 @@
+Art. 38. Para el financiamiento de la Caja de Fomento Carbonero durante el año 1928, se consultará en el Presupuesto de la Nación de dicho año, una suma aproximadamente igual a la mitad de los derechos de internación de carbones y petróleos, percibidos durante los años 1926 y 1927, en conformidad al decreto-ley N.o 794, de 23 de Diciembre de 1925.

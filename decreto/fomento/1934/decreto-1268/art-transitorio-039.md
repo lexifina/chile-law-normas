@@ -1,0 +1,1 @@
+Art 39. Hasta el 31 de Diciembre del año 1932, el derecho aduanero sobre petróleo destinado a motores Diessel o semi-Diessel, queda fijado en tres ($ 3), por tonelada métrica. Después de esta fecha regirá el derecho que resulta de la aplicación de lo dispuesto en el inciso b) del artículo 5.o.
