@@ -1,0 +1,1 @@
+Artículo 14°.- Las infracciones a la presente ordenanza serán denunciadas al Juzgado de Policía Local, el que aplicará multas desde una hasta tres U.T.M. Las reincidencias serán sancionadas con una multa no inferior a dos y media (2,5) U.T.M.
