@@ -159,7 +159,8 @@ Auxiliares 28° 9
 Auxiliar 29° 1
 Auxiliares 30° 6
 Establécense los siguientes requisitos de ingreso y promoción para cada uno de los cargos de las plantas precedentemente señaladas, según se detalla a continuación:
-Planta Profesional Grados 6° al 10 EUS. Requisitos de Estudios
+Planta Profesional
+Grados 6° al 10 EUS. Requisitos de Estudios
 ______________________________________________________
 a) Título profesional de una
 carrera universitaria de 10
