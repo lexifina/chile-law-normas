@@ -1,0 +1,2 @@
+Sexto: Los antecedentes proporcionados a la Subsecretaría por el solicitante de una concesión o de una modificación de concesión que contemple la instalación de antenas o el cambio de la ubicación de antenas ya autorizadas, deberán contener documentación que dé cuenta que las instalaciones que comprende su proyecto técnico cumplen con la exigencia establecida en el artículo tercero precedente.
+Ingresados los antecedentes a la Subsecretaría, ésta verificará el cumplimiento de lo establecido y de las medidas conducentes a asegurar su cumplimiento.
