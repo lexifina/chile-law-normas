@@ -1,0 +1,1 @@
+Artículo cuarto.- El Presidente de la República dispondrá que se haga una nueva edición del Código de Aguas y de la ley que lo aprueba, con las modificaciones introducidas por la presente ley, dándole la numeración correlativa correspondiente y enmendando las referencias y concordancias.
