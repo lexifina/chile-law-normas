@@ -1,0 +1,1 @@
+Artículo transitorio.- Las actuales directivas de las organizaciones a que se refiere el decreto ley N° 349, de 1974, continuarán desempeñando sus funciones mientras no proceda la renovación, remoción o sustitución de sus integrantes, lo cual se realizará en conformidad a lo que establezcan sus respectivos estatutos.
