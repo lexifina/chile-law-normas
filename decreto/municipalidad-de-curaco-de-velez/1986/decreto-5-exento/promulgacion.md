@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente Regional de la Xa. Región de Los Lagos, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones municipales para su aplicación.- Pedro Ulloa Oyarzún, Alcalde.- Aquiles Galindo Villarroel, Secretario Municipal.
