@@ -1,0 +1,1 @@
+Artículo 6°. Los cargos de Directores de las Escuelas de Ciegos y Sordomudos, tendrán el grado 5° en la planta de la Dirección de Educación Primaria, mientras sean ocupados por las personas que actualmente los sirven. Cuando vaquen pasarán a grado 7°.

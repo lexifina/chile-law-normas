@@ -1,0 +1,2 @@
+Artículo 7°. Derógase el artículo 4° transitorio de la ley N° 9,647, y substitúyese el artículo 5° transitorio de la misma ley, por el siguiente:
+"Artículo 5° transitorio. El personal de las plantas suplementarias provenientes de las leyes N°s. 8,988 y 9,289, no formará escalafones y se le aplicará lo dicho en el artículo 7°, inciso final, en sustitución al derecho de gozar del sueldo del grado superior".
