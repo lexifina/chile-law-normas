@@ -1,0 +1,1 @@
+Artículo 12.- Facúltase al Presidente de la República para que en el plazo de un año fije, mediante un decreto con fuerza de ley expedido a través del Ministerio de Economía, Fomento y Reconstrucción, el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 1, de 1982, del Ministerio de Minería, Ley General de Servicios Eléctricos.".
