@@ -1,0 +1,1 @@
+Artículo seis: Los árboles y arbustos indicados en el artículo uno, pueden encontrarse solos, aislados o en grupos pequeños o arboladas y/o formando pequeños bosques, todos los cuales quedarán sujetos a las normas de esta Ordenanza.

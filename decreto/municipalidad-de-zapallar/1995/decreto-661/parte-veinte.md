@@ -1,0 +1,1 @@
+Artículo veinte: Las contravenciones a la presente Ordenanza serán denunciadas al Juzgado de Policía Local de Zapallar quien las conocerá y resolverá de acuerdo al procedimiento establecido en la Ley N° 18.287.

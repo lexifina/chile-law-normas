@@ -1,0 +1,1 @@
+Artículo veintidós: La contravención al artículo siete será sancionada con multa de 5 a 10 Unidades Tributarias Mensuales; y, la contravención al artículo ocho, con multa de una a tres Unidades Tributarias Mensuales.
