@@ -1,0 +1,1 @@
+Artículo 9º Sin perjuicio de las prohibiciones establecidas en la presente ordenanza, en los sectores de explotación de sistemas de estacionamientos deberán respetarse estrictamente todas y cada una de las prohibiciones de detención o de estacionamientos contempladas en la Ley de Tránsito, estén o no señalizadas.
