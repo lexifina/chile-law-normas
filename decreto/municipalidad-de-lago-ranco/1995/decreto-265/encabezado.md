@@ -1,0 +1,2 @@
+APRUEBA ADELANTO DE VIGENCIA DEL REAVALUO DE BIENES RAICES NO AGRICOLAS
+Núm. 265 exento.- Lago Ranco, 22 de Mayo de 1995.- Vistos y teniendo presente: La Ley N° 19.380 que establece modalidades de aplicación de los reavalúos de Bienes Raíces no Agrícolas, el Acuerdo del Concejo tomado en reunión de fecha 18 de Mayo de 1995 y en uso de las atribuciones que me confiere la Ley N° 18.695 de 1988, Orgánica Constitucional de Municipalidades, Decreto:
