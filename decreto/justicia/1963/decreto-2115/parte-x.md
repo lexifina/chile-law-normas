@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la corporación denominada "Servicio Médico de la Cámara Chilena de la Construcción", con domicilio en Santiago.
+2º Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan constancia las escrituras públicas de nueve de Octubre de mil novecientos sesenta y dos, y nueve de Julio de mil novecientos sesenta y tres, otorgadas ante el notario de Santiago don Enrique Morgan Torres.
