@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Tour Marginal", que también podrá llamarse "Tour Marginal", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 28 de enero de 2004, otorgada ante el Notario Público de Santiago, don Rodrigo Sotomayor Graepp, suplente del titular don Alberto Mozó Aguilar.
