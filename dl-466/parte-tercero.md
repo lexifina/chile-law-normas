@@ -1,0 +1,1 @@
+Artículo tercero.- Las exenciones, franquicias y beneficios tributarios a que se refiere el presente decreto ley se establecen sin perjuicio de los demás actualmente vigentes, que favorezcan a las empresas navieras, comprendidas las de remolcadores, las de lanchaje,las de muellaje y las de astilleros nacionales.
