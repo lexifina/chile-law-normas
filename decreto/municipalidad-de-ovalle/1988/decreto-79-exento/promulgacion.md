@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia IV Región, Gobernación Provincial de Limarí, Secretaría Municipal, Jefes de Departamentos Municipales; publíquese en el Diario Oficial de la República de Chile.- Archívese.- Hugo Pinto Reyes, Alcalde.- Pedro Santander Véliz, Secretario Municipal.
