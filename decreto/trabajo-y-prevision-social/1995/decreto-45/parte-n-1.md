@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de los funcionarios de la Junta Nacional de Jardines Infantiles, aprobado por Decreto Supremo N° 92 de 8 de Septiembre de 1993, del Ministerio del Trabajo y Previsión Social.
