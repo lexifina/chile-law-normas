@@ -95,7 +95,7 @@ Clavel Carnation Necrotic Fleck Virus (CNFV)
 Crisantemo Chrysantemun Chlorotic Mottle Viroid
 (Chrysantemun spp.) (CCMVd)
 Chrysantemun Stunt Viroid (CSVd)
-Gladiolo Tobacco Streak Virus (TSV)
+Gladiolo ELIMINADO
 (Gladiolus sp.)
 Remolacha Beet Necrotic Yellow Vein Virus (BNYVV)
 (Beta vulgaris) Beet Curly Top Virus (BCTV)
@@ -108,7 +108,7 @@ Tomate Tomato Bunchy Top Viroid (TBTVd)
 (Lycopersicon esculentum)
 Dahlia Tobacco Streak Virus (TSV)
 (Dahlia sp.)
-Tulipa Tobacco Streak Virus (TSV)
+Tulipa ELIMINADO
 (Tulipa sp.)
 c).- Complementariamente, se aceptará como Declaración Adicional que alguno de dichos patógenos no tiene reporte en el país de origen del material.
 d).- Las siguientes especies no requieren Declaraciones Adicionales en el Certificado Fitosanitario para su ingreso al país:
