@@ -1,0 +1,1 @@
+Compleméntase la Ordenanza Local de Derechos Municipales por Servicios, Concesiones y Permisos, contenida en el DE Nº 890, de 17 de diciembre de 1985, en el sentido de agregar en el artículo 5º, apartado A 1, Unidad de Patentes. lo siguiente: "6. Derecho por registro de marcas de animales... 0,50 UTM cada registro".
