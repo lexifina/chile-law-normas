@@ -1,0 +1,1 @@
+Artículo 63º. Los contratos de servicios, y estudios, podrán ser a suma alzada, a precios unitarios o combinación de ellos y podrán contemplar cláusulas de reajustes dependiendo de la duración del contrato; estas materias deben establecerse en las Bases Administrativas Especiales.

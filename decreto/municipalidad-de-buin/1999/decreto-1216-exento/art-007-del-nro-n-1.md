@@ -1,0 +1,1 @@
+Artículo 7º. Las consultas formuladas por los interesados serán respondidas mediante un documento común, que deberá comunicarse en forma fehaciente a todos los que retiraron bases, dentro de los plazos establecidos en el llamado a licitación.

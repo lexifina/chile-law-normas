@@ -1,0 +1,1 @@
+Artículo 44º. Si se pone término anticipado a un contrato por cualquiera de las causas señaladas en este Reglamento, salvo las establecidas en el artículo precedente, se liquidará el contrato y se mantendrán o harán efectivas las garantías y retenciones del mismo, en su caso.

@@ -1,0 +1,1 @@
+Artículo 34º. En caso que el contratista no cumpla con el objeto contratado en el plazo fijado para su terminación, pagará un multa diaria que será establecida en las respectivas bases de licitación, sobre el monto total del contrato.

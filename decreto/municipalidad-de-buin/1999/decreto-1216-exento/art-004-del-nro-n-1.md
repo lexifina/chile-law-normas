@@ -1,0 +1,2 @@
+Artículo 4º. La preparación de las Bases Generales y Especiales, Especificaciones Técnicas o Términos Técnicos de Referencia, el Presupuesto Oficial y los demás antecedentes de la licitación serán coordinados por la Secretaría de Planificación, previo informe de la Unidad Técnica designada, en conformidad a las normas del presente reglamento y serán aprobados por decreto alcaldicio.
+El Presupuesto oficial se dará a conocer, cuando corresponda, en las Bases Administrativas Especiales.

@@ -1,0 +1,1 @@
+Artículo 10º. En el sobre ''Propuesta'' se incluirá, la oferta con relación a las especificaciones demandadas, el valor de la oferta completa del proponente en el formulario que se entregará conjuntamente con las Bases, en números y palabras, y el plazo de ejecución ofrecido, cuando corresponda.

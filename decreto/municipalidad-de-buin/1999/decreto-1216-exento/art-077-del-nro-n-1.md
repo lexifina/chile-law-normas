@@ -1,0 +1,1 @@
+Artículo 77º. En situaciones de emergencia, el funcionario solicitante conferirá al pedido el carácter de ''extrema urgencia'', previa aprobación formal en tal sentido otorgada por el Alcalde. La unidad de adquisiciones le dará prioridad a este tipo de órdenes de adquisición.

@@ -1,0 +1,1 @@
+Artículo 53º. Las prestaciones contratadas, sólo podrán ser aumentadas o disminuidas previa autorización del Alcalde. Los aumentos sólo podrán corresponder a materias estrictamente relacionadas con el trabajo contratado, dentro de la misma especialidad de éste y que se considerarán, a juicio del Alcalde, indispensables para cumplir con los trabajos originalmente encomendados.
