@@ -1,0 +1,1 @@
+Acéptase, a contar del 16 de marzo de 1992, la renuncia voluntaria presentada por don Julio Aninat Paul como subrogante del integrante titular de la Comisión Asesora del Ministro de Hacienda en la Administración del Fondo de Garantía para Exportadores No Tradicionales, en representación del Ministerio de Hacienda.
