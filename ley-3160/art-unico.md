@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Eduvijis Sobarso v. de Vergara, madre del sarjento primero de artillería, Gabriel Vergara, una pension mensual de quince pesos, de la cual gozará conforme a la lei de montepío militar.
