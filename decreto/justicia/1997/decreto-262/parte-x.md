@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "·Tierra de Esperanza"·, la que podrá usar también el nombre "·Fundación Chilena por la Infancia Desvalida y su Futuro"·, con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de octubre de 1996, 18 de marzo y 25 de marzo de 1997, todas otorgadas en la Notaría Pública de Concepción, de don Jorge Condeza Vaccaro.
