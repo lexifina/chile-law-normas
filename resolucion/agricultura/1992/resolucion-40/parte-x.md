@@ -1,0 +1,3 @@
+1.- Autorízase la existencia legal de la Federación de Cooperativas Campesinas Osorno Limitada, de la Comuna de Osorno, de la X Región. 2.- Apruébanse los estatutos de la referida cooperativa acordados por la unanimidad de los asistentes en la asamblea constitutiva celebrada el día 08 de Noviembre de 1991, cuyo texto se encuentra registrado en esta Subsecretaría.
+3.- Concédese un plazo de tres meses, contados desde la publicación de esta resolución en el Diario Oficial, para que la aludida Federación de Cooperativas inicie sus operaciones so ciales.
+4.- La presente resolución deberá publicarse gratuitamente en el Diario Oficial, de acuerdo con lo dispuesto en el artículo 8° del DFL No. 13, de 1968 del Ministerio de Agricultura.
