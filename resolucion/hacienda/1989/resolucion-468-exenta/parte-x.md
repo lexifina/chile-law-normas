@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a doña Raisa Mónica de Lourdes Ampuero Ossandón, con domicilio comercial en calle Pisagua No. 9 de la localidad de Chimbarongo, VI Región.
