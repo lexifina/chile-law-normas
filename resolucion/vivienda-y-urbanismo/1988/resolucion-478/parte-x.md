@@ -1,0 +1,1 @@
+Rectifícase el DS No. 174, (V. y U.), de 1988, en el sentido de corregir el error manifiesto contenido en el número 1 de su artículo único, suprimiendo el punto que va a continuación de la palabra "Consumidor".
