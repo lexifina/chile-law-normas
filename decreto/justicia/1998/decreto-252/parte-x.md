@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Educacional Quellón'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 31 de julio de 1997 y 23 de febrero de 1998, ambas otorgadas en la Notaría Pública de Santiago de don Gastón Iván Santibáñez Soto.
