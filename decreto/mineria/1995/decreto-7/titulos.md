@@ -1,0 +1,1 @@
+Fíjanse los siguientes requisitos, términos y condiciones que deberá cumplir el contrato especial de operación para la exploración y explotación de yacimientos de hidrocarburos, que el Estado de Chile suscribirá con la Empresa Nacional del Petróleo y Cardinal Resources, Inc.:
