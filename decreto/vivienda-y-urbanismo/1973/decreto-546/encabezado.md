@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR DE ARICA
+Santiago, 10 de Noviembre de 1973.- Hoy se decretó lo que sigue:
+Núm. 546.- Vistos: el oficio Nº 54, de 24 de Enero de 1973, de la Delegación Zonal de Tarapacá, del Ministerio de la Vivienda y Urbanismo; el oficio Nº 15, de 17 de Enero de 1972, del Asesor Urbanista de la I. Municipalidad de Arica; el acuerdo Nº 607, adoptado por la misma Municipalidad con fecha 20 de Noviembre de 1972; las publicaciones efectuadas en el diario "La Defensa", de la ciudad de Arica; el plano Nº 110, aprobado por acuerdo municipal Nº 607, de 20 de Noviembre de 1972; el acuerdo Nº 10.655, adoptado por la Junta Directiva de la Corporación de Mejoramiento Urbano con fecha 20 de Junio de 1973; los demás antecedentes que se acompañan, y lo dispuesto en el Art. 550 de la Ordenanza General de Construcciones y Urbanización,
+Decreto:
