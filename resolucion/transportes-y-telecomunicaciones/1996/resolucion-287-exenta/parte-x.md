@@ -1,0 +1,2 @@
+1.- Autorízase el funcionamiento del terminal de buses para servicios no urbanos, de propiedad del Sr. Hernán Badilla Figueroa, ubicado en calle Balmaceda Nº 550, de la comuna de Laja.
+2.- El propietario del terminal precedentemente individualizado, deberá dar cumplimiento a la Ordenanza Local Nº 1183, publicada en el Diario Oficial de fecha 22 de octubre de 1996, y que conforme a lo señalado en el art. 3º transitorio del D.S. Nº 94/84 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, dictó la I. Municipalidad de Laja.
