@@ -1,7 +1,8 @@
 Artículo 1°.- Para todos los efectos de este Reglamento se entenderá por:
 "Ley": el Decreto Ley N° 3.500, de 1980, y sus modificaciones;
-"Fondo": un Fondo de Pensiones;
+"Fondo": un Fondo de Pensiones, sea Tipo 1 o Tipo 2;
 "Administradora": una Administradora de Fondos de Pensiones;
+"Sociedad Administradora de Cartera de Recursos Previsionales": una sociedad anónima de duración indefinida, cuyo objeto exclusivo sea la administración de cartera de recursos previsionales;.
 "Superintendencia": la Superintendencia de Administradoras de Fondos de Pensiones;
 "Cotización Obligatoria": la cotización a la cuenta de capitalización individual establecida en el inciso primero del artículo 17 de la Ley, más la cotización adicional;
 "Cotización Adicional": aquélla destinada al financiamiento de la Administradora, establecida en el inciso segundo del artículo 17 de la Ley;
@@ -12,5 +13,6 @@ Artículo 1°.- Para todos los efectos de este Reglamento se entenderá por:
 "Sistema": al sistema de pensiones establecidos en la Ley;
 "Pensiones Transitorias": las que se originen mediante la emisión de un primer dictamen de invalidez, de acuerdo a lo señalado en el inciso segundo del artículo 4° de la Ley;
 "Pensiones Definitivas": las que se originen mediante la emisión de un segundo dictamen de invalidez, de acuerdo a lo señalado en los incisos tercero, quinto y sexto del artículo 4° de la Ley;
-"Pensiones Cubiertas": las que se generen para afiliados que, a la fecha en que fueron declarados inválidos por un primer dictamen, se encontraban en alguna de las situaciones a que se refiere el inciso primero del artículo 54 de la Ley, según lo dispone el artículo 72 de este Reglamento, y
-"Pensiones no Cubiertas": las que se generen para afiliados que, a la fecha en que fueron declarados inválidos por un primer dictamen, no se encontraban en alguna de las situaciones a que se refiere el inciso primero del artículo 54 de la Ley, según lo dispone el artículo 72 de este Reglamento.
+"Pensiones Cubiertas": las que se generen para afiliados que, a la fecha en que fueron declarados inválidos por un primer dictamen, se encontraban en alguna de las situaciones a que se refiere el inciso primero del artículo 54 de la Ley, según lo dispone el artículo 72 de este Reglamento;
+"Pensiones no Cubiertas": las que se generen para afiliados que, a la fecha en que fueron declarados inválidos por un primer dictamen, no se encontraban en alguna de las situaciones a que se refiere el inciso primero del artículo 54 de la Ley, según lo dispone el artículo 72 de este Reglamento, y
+"Pensionados": Toda aquella persona que sea titular de una pensión otorgada en conformidad a las normas contenidas en la Ley y en el presente Reglamento, sea que se trate del propio afiliado o de los beneficiarios de pensiones de sobrevivencia causadas por éste.
