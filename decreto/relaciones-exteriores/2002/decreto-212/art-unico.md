@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Segundo Programa Ejecutivo de Colaboración Cultural y sus Anexos I y II, para los años 2002, 2003 y 2004, suscrito entre la República de Chile y la República Italiana el 27 de febrero de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
