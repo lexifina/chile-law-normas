@@ -1,0 +1,3 @@
+APRUEBA REFORMA DEL ESTATUTO DE LA COOPERATIVA DE AHORRO Y CREDITO PERSONAL DEL CEMENTERIO GENERAL LIMITADA
+Núm. 15.- Santiago, 30 de Enero de 1987.- Visto: Los antecedentes adjuntos, lo informado por el Departamento de Cooperativas de esta Subsecretaria y lo dispuesto en los artículos 13 y 132, letra a), de la Ley General de Cooperativas, en la Ley No. 16.436, en el decreto supremo de Economía No. 505, de 1966, y en la resolución No. 600, de 1977, de la Contraloría General de la República; y teniendo presente que la cooperativa que se menciona obtuvo su autorización de existencia y la aprobación de su estatuto por resolución de esta Subsecretaría No. 1-38, de 975,
+Resuelvo:
