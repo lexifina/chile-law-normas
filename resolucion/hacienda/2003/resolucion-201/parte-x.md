@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 20 de enero de 2003 a doña María Elizabeth Cárdenas Catalán, RUT 5.767.577-2, Planta de Directivos, Jefe Sección grado 6° EU,para que desempeñe la función de Director Regional Tesorero de la Tesorería Regional Santiago Poniente.
