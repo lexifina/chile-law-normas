@@ -1,0 +1,5 @@
+AUTORIZA EXPROPIACION Y DECLARA DE UTILIDAD PUBLICA PREDIO QUE INDICA
+Núm. 1.820.- Santiago, 24 de Diciembre de 1986.- Vistos: Lo dispuesto en el artículo 19 N° 24 de la Constitución Política de la República de Chile; lo prescrito en los artículos 7°, 21 y 27 de la Ley N° 17.301, sobre "Junta Nacional de Jardines Infantiles"; lo establecido en el Decreto Ley N° 2186, de 1978; artículos 18 y 46 del Decreto Supremo N° 1.574 de 1971, del Ministerio de Educación Pública; Resolución N° 1.050, de 1980, de Contraloría General de la República y
+Considerando:
+El informe de la Comisión Tasadora nombrada por Resolución N° 015/128, de 28 de Julio de 1986, de la Junta Nacional de Jardines Infantiles, compuesta por los Arquitectos Pastor Correa Prats; Nancy Sánchez Sepúlveda y René Ureta Koster que tasó con fecha 20 de Noviembre de 1986, el monto de la indemnización en la cantidad de $ 2.011.500.- más la suma de $ 20.000.- por concepto de Gastos Notariales que debo solventar el propietario, es decir, la cantidad total de $ 2.031.500.- más reajustes como se indica más adelante,
+Decreto:
