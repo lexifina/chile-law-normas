@@ -1,9 +1,9 @@
 1.- La presente resolución fija el sistema de postulación al Programa Participativo de Asistencia Financiera en Condominios de Viviendas Sociales, reglamentado por el decreto supremo Nº 127, (V. y U.), de 1998, publicado en el Diario Oficial de 8 de octubre de 1998.
 2.- Las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, mediante resoluciones, convocarán a postulación para la asistencia financiera del Programa, fijarán los períodos de postulación, los plazos correspondientes y los lugares de inscripción.
-3.- Los condominios de viviendas sociales interesados en postular a algunas de las líneas de atención del Programa, podrán hacerlo directamente en la Secretaría Regional Ministerial de Vivienda y Urbanismo o a través de la respectiva Municipalidad, acompañando al efecto los antecedentes que se señalan en el número 4 de la presente resolución. Los condominios interesados podrán postular con un solo proyecto por cada llamado, salvo en la situación de excepción señalada en el inciso tercero del número 14.
+3.- Los condominios de viviendas sociales interesados en postular a algunas de las líneas de atención del Programa, podrán hacerlo directamente en la Secretaría Regional Ministerial de Vivienda y Urbanismo o a través de la respectiva Municipalidad, acompañando al efecto los antecedentes que se señalan en el número 4 de la presente resolución. Los condominios interesados podrán postular con un solo proyecto por cada llamado, salvo en la situación de excepción señalada en el número 4. bis.
 4.- Tratándose de la postulación de proyectos de mejoramiento de condominios, las solicitudes de inscripción deberán contener los antecedentes que se detallan a continuación, los que deberán ser consignados por el administrador del condominio o a falta de éste, por el presidente del comité de administración, en el formulario que proporcionará la Secretaría Regional Ministerial de Vivienda y Urbanismo, directamente o a través de la Municipalidad correspondiente, debiendo acompañarse los documentos que al efecto se indican:
 a) Certificado del Director de Obras Municipales que acredite la calidad de condominio de vivienda social.
-b) Acreditación del monto del aporte que efectuará el condominio postulante, que deberá corresponder como mínimo al 20% del valor del proyecto en el caso de condominios de viviendas básicas y progresivas, de una superficie de hasta 70 m², construidos por el Serviu o sus antecesores legales, y al 30% en el caso de condominios de otro tipo de viviendas sociales.
+b) Acreditación del monto del aporte que efectuará el condominio postulante, el cual no podrá ser inferior al 5% ni superior al 30% del valor total de la obra.
 c) Indicación del monto del aporte que efectuará el Municipio, que deberá corresponder como mínimo al porcentaje que se señala a continuación:
 Comuna Aporte Comunal
 %
@@ -348,14 +348,18 @@ Yerbas Buenas 14
 Yumbel 16
 Yungay 18
 Zapallar 50
-d) Presentación del proyecto de mejoramiento, con su presupuesto respectivo, visado por el Serviu.
+d) Presentación del proyecto de mejoramiento o seguridad, con su presupuesto respectivo y el plano de conjunto del condominio en el que se señalen claramente sus límites y la ubicación de las obras que se están postulando. Todos estos antecedentes deben estar visados por el Serviu respectivo.
 e) Documento que acredite que a lo menos el 80% de los copropietarios se encuentran al día en el pago de los gastos comunes.
 f) Documento que acredite que a lo menos el 80% de los copropietarios se encuentran al día en el pago de sus dividendos hipotecarios, entendiéndose para estos efectos que están al día cuando no tengan más de 3 dividendos impagos.
+El Director del Serviu podrá, mediante resolución fundada, eximir a determinados condominios para la postulación al llamado correspondiente, del cumplimiento del requisito exigido en el inciso anterior, cuando se acredite que se encuentran en alguna de las siguientes situaciones:
+f) 1. Que más del 60% de los integrantes del condominio se encuentran cesantes.
+f) 2. Que las obras que se están postulando son indispensables para el mejoramiento estructural y de seguridad del condominio.
 g) Acta de la asamblea de copropietarios en que conste:
 1. La representación del administrador del condominio o del presidente del comité de administración. Si no se ha elegido el comité, se deberá proceder a su nombramiento en esta asamblea.
 2. La voluntad de participar en el Programa. 3. El compromiso genérico de aporte al mismo.
 h) Reglamento de Copropiedad reducido a escritura pública, inscrito en el Registro de Hipotecas y Gravámenes del Conservador de Bienes Raíces, debidamente protocolizado en Notaría.
 i) ELIMINADA
+4.bis.- Los condominios que postulen a la formalización del reglamento de copropiedad conforme al artículo 41 letra b) de la ley Nº 19.537, sobre Copropiedad Inmobiliaria, deberán hacerlo conjuntamente con un proyecto de mejoramiento o seguridad.
 5.- Los montos de los aportes definidos en las letras b) y c), del número 4 anterior, se calcularán en base al valor total de la obra según el valor referencial del metro cuadrado de construcción de equipamiento a que se refiere el número 6 siguiente.
 6.- Anualmente, el Serviu correspondiente confeccionará una tabla donde se señalarán los valores referenciales de costos por metro cuadrado de construcción de obras de mejoramiento de condominios, tales como reparación de techumbres, pinturas, instalaciones eléctricas, reparación de instalaciones sanitarias y de gas, pavimentos exteriores y cierros exteriores, entre otras. Esta tabla deberá estar a disposición de los interesados en postular a estas obras de mejoramiento, en la Secretaría Regional Ministerial de Vivienda y Urbanismo, en el Serviu y en el Municipio respectivo.
 7.- La Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, informará técnicamente los proyectos que se postulen, luego de lo cual éstos se priorizarán por la Comisión Calificadora Regional, a que se refiere el artículo 8º del D.S. Nº 127, (V. y U.), de 1998.
@@ -373,30 +377,27 @@ a terceros).
 (cierro, iluminación, etc.)
 7.1.4. Mejoramiento condominio: 6 Puntos
 (pintura, etc.)
+7.1.5. En los casos a que se refiere el número 4.
+bis, al puntaje que le corresponda al
+respectivo proyecto de mejoramiento o
+seguridad conforme a los números precedentes,
+se le sumarán 5 puntos.
 7.2. Condición Socio-Económica Condominio
 7.2.1. Población Viviendas Básicas y
 Progresivas: 27 Puntos
 7.2.2. Otro tipo de Viviendas Sociales: 20 Puntos
 7.3. Aporte
-El puntaje del aporte se calculará en forma lineal, correspondiendo 0 punto en el caso de aporte mínimo a que se refiere la letra b) del número 4, y 9 puntos por el aporte que exceda dicho número siempre que éste alcance al 50% sobre el aporte mínimo obligatorio. Sobre este 50% no habrá puntaje.
-Ejemplo:
-Aporte Viviendas Básicas y Progresivas: 20% = 0 Punto
-: 30% = 9 Puntos
-Aporte otras Viviendas Sociales : 30% = 0 Punto
-: 45% = 9 Puntos
-Si algún Municipio aporta más del mínimo obligatorio que le corresponde conforme a la letra c) del número 4, el exceso se sumará al aporte de los beneficiarios para los efectos del cálculo del puntaje a que se refiere este número.
-7.4. Valor de los proyectos
-Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
+El puntaje del aporte se calculará en forma lineal, correspondiendo 0 punto al aporte mínimo del 5% y 9 puntos al aporte máximo del 30%, a los que se refiere la letra b) del número 4.
+Si algún Municipio aporta más del mínimo que le corresponde conforme a la letra c) del número 4., el exceso sobre dicho mínimo se sumará al aporte de los beneficiarios para los efectos del cálculo del puntaje a que se refiere el inciso anterior de este número.
+7.4. Valor de los proyectos Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
 Los costos de los proyectos no podrán ser inferiores a 50 U.F. ni superiores a 5.000 U.F.
 El puntaje de este parámetro se calculará en forma lineal, obteniendo 0 punto el proyecto de 5.000 U.F. y 9 puntos, el proyecto de 50 U.F.
-7.5. Valor unitario del proyecto
-Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como sigue:
+7.5. Valor unitario del proyecto Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como sigue:
 Hasta 0,1 U.F./vivienda = 27 Puntos.
 15 U.F./vivienda = 0 Punto.
 7.6. Antigüedad de la postulación
 Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
-7.7. Cumplimiento del pago de la deuda de la vivienda
-El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
+7.7. Cumplimiento del pago de la deuda de la vivienda El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
 100% de deudores al día en su deuda: 15% incremento
 puntaje.
 80% de deudores al día en su deuda : 0% incremento
@@ -413,11 +414,8 @@ e) Aporte del Municipio.
 11.- Para la adjudicación de la propuesta de ejecución de los proyectos, será condición que, tanto el Municipio como el condominio beneficiado, enteren en caja del Serviu respectivo los aportes comprometidos.
 En las resoluciones que adjudiquen los contratos para la ejecución de las obras, deberá insertarse íntegramente el comprobante de ingreso, emitido por el Serviu, correspondiente a los aportes efectuados por el Municipio.
 Si los Municipios o los beneficiarios no enteran el aporte a que se han comprometido, la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, podrá efectuar una redistribución de los fondos, tratando de respetar al máximo el orden de prioridad de los proyectos que figuran en la lista de espera y, de no ser posible, deberá informar, al nivel central, los criterios adoptados por la región para elegir los proyectos de reemplazo, lo que deberá ser evaluado y autorizado por el Ministro de Vivienda y Urbanismo.
-12.- Los números 2 y 3 de la presente resolución, serán aplicables a los Programas que tengan por objeto destinar recursos para los gastos que demande la Formalización del Reglamento de Copropiedad, conforme a la letra b) del artículo 41 de la ley Nº 19.537.
-13.- Las solicitudes de inscripción para la Formalización del Reglamento de Copropiedad deberán contener los antecedentes que se detallan en las letras a), b), c) y g) del número 4 de la presente resolución. El monto del aporte que efectuará el condominio se acreditará al momento de postular.
-14.- A la Formalización del Reglamento de Copropiedad le será aplicable lo dispuesto en el inciso primero del número 7, los números 8, 9, 10 y 11 de la presente resolución. Los proyectos postulados se priorizarán en un plazo máximo de 15 días corridos teniendo en consideración los parámetros de selección descritos en los números 7.2, 7.3, y 7.6 y obteniendo los puntajes que en dichos puntos se indican. Además, a esta postulación se le asignarán 54 puntos adicionales.
-Si un condominio ha postulado a la Formalización del Reglamento de Copropiedad y ha resultado favorecido con este beneficio y con posterioridad a ello postula un Proyecto de Mejoramiento, al puntaje obtenido en esta última postulación no se le restará los 20 puntos que establece el número 9 precedente.
-Cuando al postular un Proyecto de Mejoramiento no pueda acreditarse el requisito exigido en la letra h) del número 4, será obligatorio postular conjuntamente con el Proyecto de Mejoramiento la Formalización del Reglamento de Copropiedad. A esta postulación conjunta se le otorgará solamente el puntaje obtenido por el Proyecto de Mejoramiento.
-INCISOS SUPRIMIDOS
+12.- SUPRIMIDO
+13.- SUPRIMIDO
+14.- SUPRIMIDO
 15.- El período se postulación para el año 1998 se cerrará el 5 de marzo de 1999.
 16.- Deróganse las resoluciones exentas Nº 3.002 y Nº 3.293, ambas de Vivienda y Urbanismo, de 1998.
