@@ -1,8 +1,0 @@
-Por resolución No. 946, de 06 de Septiembre de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Nicanor Segundo Díaz Bustamante. R U.T. No. 5.970.402-8. domiciliado en la ciudad de Castro. Avenida Eusebio Lillo No. 105. para ampliar actividades pesqueras autorizadas por resolución No. 867, de 1988. en orden a instalar y operar un establecimiento de cultivo de los recursos hidrobiológicos: Salmón plateado. Salmón del Atlántico, y Trucha arco iris, en dos sectores del Lago Tepuhueico. frente al lugar de Tepuhueico. Comuna de Chonchi. Provincia de Chiloé. X Región. en un área de 220.00C, m2 en el primer sector y de 385.000 m2. en el segundo sector.
-Las coordenadas geográficas son las siguientes de acuerdo con el Plano que acompaña a su solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 891:
-I Sector
-Vértice A Latitud 42° 46' 00,00" S Longitud 73° 57' 00,00" W Vértice B Latitud 42° 46' 00,00" S Longitud 73° 56' 42,40" W Vértice C Latitud 42° 46' 17,80" S Longitud 73° 56' 42,40" W Vértice D Latitud 42° 46' 17,80" S Longitud 73° 57' 00,00" W
-II Sector
-Vértice A Latitud 42° 47' 48,70" S Longitud 73° 56' 18,30" W Vértice B Latitud 42° 47' 48,70" S Longitud 73° 55' 36,90" W Vértice C Latitud 42° 48' 00,00" S Longitud 73° 55' 36,90" W Vértice D Latitud 42° 48' 00,00" S Longitud 73° 56' 18,30" W
-Los recursos mencionados serán adquiridos de centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
