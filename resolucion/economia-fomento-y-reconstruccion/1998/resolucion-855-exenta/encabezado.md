@@ -1,0 +1,5 @@
+CADUCA Y CAMBIA CARNES DE INSTALADORES DE GAS, ELECTRICOS Y DE ELECTRICISTAS DE RECINTOS DE ESPECTACULOS PUBLICOS
+(Resolución)
+Núm. 855 exenta.- Santiago, 21 de octubre de 1998.- Vistos: Las atribuciones que le otorgan al Superintendente el D.F.L. Nº 1, de 1982, del Ministerio de Minería y el D.F.L. Nº 323, de 1931, del Ministerio de Hacienda; lo dispuesto en la ley Nº 18.410, de 1985, en los decretos supremos Nºs. 174, de 1986, 191, de 1996, 92, de 1983, modificado por los decretos supremos Nºs 239, de 1983, 258, de 1984, y 68, de 1989, todos del Ministerio de Economía, Fomento y Reconstrucción; en la resolución exenta Nº 520, de la Contraloría General de la República.
+Considerando: 1º.- La necesidad de cambiar los carnés de las licencias que ha otorgado la Superintendencia de Electricidad y Combustibles a instaladores de gas, eléctricos y de electricistas de recintos de espectáculos públicos, pues su formato resulta inadecuado, obsoleto y susceptible de ser modificado.
+R e s u e l v o:
