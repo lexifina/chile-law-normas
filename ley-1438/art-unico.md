@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de treinta i nueve mil trescientos ochenta i tres pesos diecinueve centavos en el pago de las cuentas pendientes por servicios de cargo del ministerio del Interior.
