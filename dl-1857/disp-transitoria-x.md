@@ -1,0 +1,1 @@
+Artículo transitorio.- El personal en servicio en el Consejo de Estado a la fecha de vigencia del presente decreto ley, podrá ser designado en los cargos que actualmente ocupan, consultados en el artículo 1º, aun cuando no cumplan los requisitos exigido por el artículo 2º o por cualquier otra disposición legal o reglamentaria en vigor.
