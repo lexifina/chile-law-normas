@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Fimaule", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de fechas 30 de agosto de 1990 y 11 de abril de 1991, otorgadas ante el Notario Público de Talca, don Juan Bianchi Astaburuaga.
