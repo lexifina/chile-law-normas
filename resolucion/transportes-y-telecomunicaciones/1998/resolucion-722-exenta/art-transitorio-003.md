@@ -1,0 +1,1 @@
+Artículo 3º Para el caso de las antenas de estaciones base instaladas antes de la publicación de esta resolución en el Diario Oficial que no cumplan con lo dispuesto en el artículo 7º de la presente norma, las concesionarias dispondrán de un plazo máximo de 6 meses, a contar de la fecha de la citada publicación, para dar cumplimiento a lo estipulado.
