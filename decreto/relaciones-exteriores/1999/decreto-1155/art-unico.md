@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República Argentina para Precisar el Recorrido del Límite desde el Monte Fitz Roy hasta el Cerro Daudet, suscrito el 16 de diciembre de 1998, y sus Anexos I y II; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
