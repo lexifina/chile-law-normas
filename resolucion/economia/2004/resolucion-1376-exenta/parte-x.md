@@ -1,0 +1,3 @@
+1º.- Reconócense los certificados de origen indicados en la Tabla I precedente, otorgados por el Organismo de Certificación "Technigas", autorizado por la Comunidad Europea, Código CE Nº 0461, con domicilio en Rue de Rhode, 125, BE-1630, Linkebeek, Bélgica, de acuerdo a lo dispuesto en el punto 5.4 de la resolución exenta SEC Nº 527/85 y sus modificaciones.
+2º.- La presente resolución sólo es válida con los antecedentes tenidos a la vista por esta Superintendencia, cualquier modificación sobre el particular, deberá ser informada oportunamente a SEC por el interesado, para su evaluación.
+3º.- La presente resolución entrará en vigencia una vez que ésta haya sido publicada en el Diario Oficial, por cuenta del interesado.
