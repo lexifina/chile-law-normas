@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA DE DERECHOS MUNICIPALES, DE 1990
+Núm. 1.- Coyhaique, 22 de Enero de 1991.- Vistos: Las atribuciones que me confieren la Ley No. 18.695, de fecha 31 de marzo de 1988, Ley Orgánica Constitucional de Municipalidades; el Decreto Supremo No. 229, de fecha 11 de marzo de 1990, por el cual se nombra Alcalde de la Comuna de Coyhaique; lo dispuesto en el artículo 43 del Decreto Ley No. 3.063 de 1979 sobre Rentas Municipales y los artículos 10 y 11 letra B, 55 letra C de la Ley No. 18.695, ya citada, las facultades que tiene el Consejo de Desarrollo Comunal, acuerdo que consta en Sesión Ordinaria No. 45, de fecha 21 de enero de 1991; dicto la siguiente:
+Ordenanza
