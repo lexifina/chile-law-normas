@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la institucion, con personería jurídica, denominada "Liga contra el Alcoholismo" i domiciliada en el puerto de Valparaiso, la propiedad del terreno fiscal que ocupa el Coliseo Popular situado en la Avenida Brasil de esa ciudad i que figura bajo los sitios numerados de IX a XIV en el plano de los terrenos del malecon de Valparaiso.
