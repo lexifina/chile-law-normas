@@ -1,0 +1,2 @@
+1. Complementa Decreto de Hacienda N° 1.167, de 1990, en la forma que indica:
+En el párrafo 1°, del N°2 del D.S. N° 1.167 de Hacienda, en lo referido a la actuación del Banco del Estado en la Línea de Crédito, agrégase a continuación de la frase "..., el cual actuará como organismo ejecutor". La siguiente frase "..., quien podrá convenir con el Ministerio de Hacienda por la prestación de sus servicios, las comisiones que correspondan".
