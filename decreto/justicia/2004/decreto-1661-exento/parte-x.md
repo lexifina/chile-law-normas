@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo de la Capacidad Emprendedora y la Participación Ciudadana Activa", que podrá usar también el nombre "O.N.G. Giros", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº66, con fecha 6 de agosto, y la escritura pública de fecha 24 de octubre, ambos de 2003, otorgados ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
