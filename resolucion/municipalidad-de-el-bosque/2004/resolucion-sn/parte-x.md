@@ -1,0 +1,5 @@
+Modifícase la Ordenanza Municipal Nº 6, de Derechos Municipales de la comuna de El Bosque en el siguiente sentido:
+1. Se incorpora al final del texto de la ordenanza un artículo transitorio bis, cuyo tenor es el siguiente:
+"Artículo Transitorio Bis: En atención a la ejecución de las obras de construcción del colector de aguas lluvias de Avenida Los Morros, en la comuna de El Bosque, por una sola vez y en forma extraordinaria, se entenderán rebajados de la patente municipal que grava la actividad comercial de los locatarios de la Feria Persa Los Morros el permiso de ocupación del bien nacional de uso público en un 90% y los derechos por concepto de aseo municipal también en un 90%, por los períodos correspondientes al segundo semestre del año 2004 y primer semestre del año 2005."
+"Déjase establecido que el pago que grava el ejercicio de la actividad comercial establecido en el artículo 24 del decreto ley 3.063, sobre Rentas Municipales, se mantendrá inalterado."
+2. En lo demás, rige el texto originalmente aprobado.
