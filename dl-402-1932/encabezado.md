@@ -1,0 +1,3 @@
+CREA DEPARTAMENTO DE LA HABITACION
+Núm. 402.- Santiago, 10 de Agosto de 1932.- Teniendo presente:
+Que la experiencia ha demostrado que la acción dispersa de las actuales reparticiones del Estado, encargadas del problema de la Habitación Popular, resta eficiencia a su labor, por lo que es de evidente necesidad proceder a su concentración en un servicio único, de mecanismo, sencillo y de presupuesto económico, que permita desarrollar de manera armónica el programa socialista del Gobierno, en materia de habitaciones populares y asegure su eficiencia técnica y administrativa, he acordado y dicto el siguiente, Decreto-ley:
