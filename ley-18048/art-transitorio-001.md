@@ -1,0 +1,1 @@
+Artículo transitorio.- Concédese el derecho a pensión de invalidez en conformidad con el artículo 10 de la ley N° 10.475, a los imponentes de la Caja de Previsión de Empleados Particulares y de sus organismos auxiliares, que con posterioridad al 9 de Febrero de 1979, hayan cumplido los requisitos que dicha norma señala y no han tenido derecho a pensión de vejez.
