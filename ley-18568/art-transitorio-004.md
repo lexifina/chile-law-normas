@@ -1,0 +1,1 @@
+Artículo 4°.- Las disposiciones de esta ley no alterarán los vínculos laborales ni la situación previsional del personal que a la fecha de su vigencia se encuentre contratado por la Lotería de Concepción.
