@@ -1,0 +1,1 @@
+Artículo 3°. Este Contrato deberá ser suscrito por el representante de poder suficiente de la empresa, institución u organismos correspondiente y por la Jefatura de la Empresa de Correos de Chile con facultades para ello.
