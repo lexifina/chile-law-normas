@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Tratado de Extradición entre el Gobierno de la República de Chile y Australia, suscrito el 6 de octubre de 1993, y las Notas Reversales, a él atinentes, 27/94 y LG 362, de 19 y 29 de abril de 1994, respectivamente; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
