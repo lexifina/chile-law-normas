@@ -1,6 +1,6 @@
 FIJA REQUISITOS Y REGULA PROCEDIMIENTO PARA ESTABLECER UN SISTEMA OPCIONAL DE CONTROL DE LAS HORAS DE TRABAJO Y DEL CALCULO DE LAS REMUNERACIONES PARA LOS TRABAJADORES QUE LABORAN EN LOS SERVICIOS DE LOCOMOCION COLECTIVA PARTICULAR URBANA
-(Resolución)
-Núm. 410 exenta. Santiago, 08 de Marzo de 1990. Vistos: Lo dispuesto en el inciso segundo del artículo 32 del Código del Trabajo, y Considerando:
+Núm. 410 exenta. Santiago, 08 de Marzo de 1990. Vistos: Lo dispuesto en el inciso segundo del artículo 32 del Código del Trabajo, y
+Considerando:
 1) Que las especiales características de organización y desarrollo de las actividades laborales en el sector de la locomoción colectiva particular urbana impiden, en la generalidad de los casos, aplicar adecuadamente las normas previstas en el inciso 1° del artículo 32 del Código del Trabajo;
 2) Que, en efecto, esta Dirección ha constatado a través de diversas fiscalizaciones que en los servicios de locomoción colectiva particular urbana, la jornada de trabajo del personal que en ellos labora se inicia y termina en distintas garitas o terminales, según sea la variante de que se trate, circunstancia esta que hace normalmente impracticable el control de las horas de trabajo a través de los sistemas comunes autorizados por la ley, toda vez que obligaría a utilizar un considerable número de libros de asistencia o de relojes control, debiendo, además, ocuparse personal adicional para estos solos efectos;
 3) Que el impedimento a que se alude en el considerando anterior ha sido reconocido en múltiples ocasiones por representantes de los trabajadores y de los empleadores;
