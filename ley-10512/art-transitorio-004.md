@@ -1,0 +1,1 @@
+Artículo 4.o Dentro del plazo de seis meses, los funcionarios a que se refiere el artículo 473 del Código Orgánico de Tribunales, deberán elevar su respectiva fianza a los montos que fija la presente ley.
