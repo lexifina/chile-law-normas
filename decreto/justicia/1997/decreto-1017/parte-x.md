@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados Montepiados por Accidentes en Actos de Servicio de la Empresa de los Ferrocarriles del Estado", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de mayo de 1996 y 25 de septiembre de 1997, otorgadas en la Notaría Pública de Temuco, de don Raúl González Bécar.
