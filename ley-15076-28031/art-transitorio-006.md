@@ -1,0 +1,1 @@
+Artículo 6º.- El Servicio Nacional de Salud podrá transformar, cuando sus disponibilidades se lo permitan, los actuales cargos de profesionales funcionarios de 3 y 5 horas diarias de trabajo, en cargos de 4 y 6 horas diarias, respectivamente, conservando sus titulares la propiedad del cargo.
