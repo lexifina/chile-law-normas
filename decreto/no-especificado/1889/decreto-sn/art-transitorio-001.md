@@ -1,0 +1,1 @@
+Art. 1.° El Instituto Pedagógico comenzará á funcionar el 1.° de Julio del presente año, ó antes si se pudiere, para los efectos de preparar á los alumnos y ponerlos en condiciones de comenzar sus cursos el 1.° de Marzo de 1890.
