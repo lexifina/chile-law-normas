@@ -1,0 +1,6 @@
+TRIBUNAL CONSTITUCIONAL
+Proyecto de ley que modifica el Título VII de la LEY Nº 18.168, General de Telecomunicaciones
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputados envió el Proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad del inciso primero del artículo 38 contenido en el artículo único del proyecto, y que por sentencia de 1º de octubre de 1991 declaró:
+1º Que las frases "Las infracciones a la presente ley no penadas especialmente, serán sancionadas por el Juzgado de Policía Local correspondiente al domicilio del infractor," y "Sólo será apelable, ante la Corte de Apelaciones respectiva, la resolución que aplique multas superiores a 20 unidades tributarias mensuales" del inciso primero del artículo 38 contenido en el artículo único del proyecto que modifica la Ley Nº 18.168, General de Telecomunicaciones, son constitucionales.
+2º. Que no corresponde al Tribunal pronunciarse sobre el resto de las disposiciones del inciso primero del artículo 38 antes mencionado, por versar sobre materias que no son propias de ley orgánica constitucional.
+Santiago, octubre 2 de 1991. Rafael Larraín Cruz, secretario.
