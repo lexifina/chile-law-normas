@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Joaquina Pinto, viuda del servidor público don Benjamin Vergara i a sus hijas solteras doña María, doña Adriana i doña Blanca Vergara Pinto, una pensión de tres mil seiscientos pesos ($ 3,600) al año que recibirán en conformidad a lei de montepío militar".
