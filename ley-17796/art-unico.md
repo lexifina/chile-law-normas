@@ -1,0 +1,1 @@
+"Artículo único.- Aclárase la ley N° 13.056, publicada en el Diario Oficial de 20 de octubre de 1958, en el sentido de que la jubilación de don Raúl López Reverditto, debió y debe regularse de acuerdo con el sueldo que la ley asigna al cargo de Médico Jefe de la Superintendencia de Seguridad Social.".
