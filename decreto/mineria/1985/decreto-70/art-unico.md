@@ -1,0 +1,1 @@
+Artículo único.- Desígnase Secretado Ministerial de Minería de la Región Metropolitana, con el carácter de subrogante del titular, a don Víctor Rolack Torres, ingeniero comercial, grado 7 de la Escala Unica de Remuneraciones, Planta de Gobierno Interior, Intendencia Regional Metropolitana.
