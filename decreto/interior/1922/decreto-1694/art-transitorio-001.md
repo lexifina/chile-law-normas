@@ -1,0 +1,1 @@
+Artículo 1.o Las tenidas que establece el presente Reglamento serán obligatorias para los Jefes y Oficiales, a contar desde el 1.o de setiembre de 1923, pudiendo desde luego usarse las prendas que en él se consultan.
