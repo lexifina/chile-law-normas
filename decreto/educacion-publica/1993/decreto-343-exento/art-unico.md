@@ -1,15 +1,19 @@
 Artículo único: Denomínanse como se indica, los establecimientos educacionales ubicados en las Comunas y Provincias que se señalan de la II, IV y VII Regiones del país.
-II Región de Antofagasta Provincia de Antofagasta Comuna de Taltal
+II Región de Antofagasta
+Provincia de Antofagasta
+Comuna de Taltal
 - Liceo Politécnico C como Liceo Politécnico "José
 N° 20 Miguel Quiroz"
 - Liceo C N° 21 como Liceo "Juan Cortés-Monroy
 Cortés"
 - Escuela E N° 105 como Escuela "Sady Zañartu
 Bustos"
-IV Región de Coquimbo Provincia de Limarí Comuna de Ovalle
+IV Región de Coquimbo
+Provincia de Limarí
+Comuna de Ovalle
 - Liceo A N° 12 como Liceo "Estela Avila
 Molina de Perry".
-Comuna de Paihuano
+Comuna de Punitaqui
 - Escuela Básica G como Escuela Básica "Teresita
 N° 293 de Los Andes"
 Comuna de Combarbalá
@@ -18,7 +22,8 @@ N° 318 de Cogotí Fernández Solar"
 - Escuela Básica G como Escuela Básica "San Luis
 N° 334 de La Amigo y Ferrer"
 Centinela
-Provincia de Elqui Comuna de Coquimbo
+Provincia de Elqui
+Comuna de Coquimbo
 - Escuela Diferencial como Escuela Diferencial
 F N° 87 "Juan Sandoval Carrasco"
 - Escuela Básica G como Escuela Básica "Manuel
@@ -32,7 +37,9 @@ N° 60 de Marquesa Barnes Payne"
 Comuna de Andacollo
 - Escuela Básica G como Escuela Básica Padre
 N° 116 de Chepiquilla "Blas Hernández Sánchez"
-VII Región del Maule Provincia de Talca Comuna de Talca
+VII Región del Maule
+Provincia de Talca
+Comuna de Talca
 - Liceo Técnico A N° 7 como Liceo Técnico "Amelia
 Courbis"
 - Liceo A N° 8 como Liceo "Abate Molina"
@@ -52,7 +59,8 @@ Comuna de Pencahue
 Navarrete"
 - Escuela F N° 363 como Escuela "José Manuel
 Salcedo Ramírez"
-Provincia de Curicó Comuna de Vichuquén
+Provincia de Curicó
+Comuna de Vichuquén
 - Escuela G N° 112 como Escuela "Rayen Quitral"
 - Escuela G N° 113 como Escuela "Ema Cornejo
 Loyola de Cardoen"
@@ -61,7 +69,8 @@ Santelices Santelices"
 Comuna de Sagrada Familia
 - Liceo C N° 42 como Liceo "Monseñor Enrique
 Cornejo"
-Provincia de Cauquenes Comuna de Pelluhue
+Provincia de Cauquenes
+Comuna de Pelluhue
 -Escuela F N° 622 como Escuela "Blanca Bustos
 Castillo"
 - Escuela G N° 636 como Escuela "José Rivas H."
