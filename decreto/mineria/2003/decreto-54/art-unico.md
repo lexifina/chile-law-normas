@@ -1,0 +1,1 @@
+Artículo único: Renuévase a contar del 15 de julio de 2003 hasta el 31 de diciembre de 2003, la designación como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe del Ejército, al Brigadier General Alvaro Guzmán Valenzuela (RUT Nº 5.065.622-5).
