@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS DE LA SOCIEDAD ADMINISTRADORA DE CREDITOS DEL TRANSPORTE LTDA.
+Núm. 26.- Santiago, 16 de Enero de 1987.- Visto: Artículos 1° y 3° del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1979; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980, todos de la Contraloría General de la República; Ord. OG-003-87 de la Sociedad Administradora de Créditos del Transporte Limitada,
+Considerando: Que, la Sociedad Administradora de Créditos del Transporte Ltda., SACRET Ltda., Organismo filial de la Corporación de Fomento de la Producción, ha solicitado autorización para que sus vehículos puedan circular durante días Sábados en la tarde, Domingos y festivos, sin restricción de horario, en cumplimiento de sus objetivos, destinados a la administración y cobranza de créditos en contra de los empresarios del transporte terrestre, que le encomienda CORFO,
+Decreto:
