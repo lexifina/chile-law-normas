@@ -1,0 +1,7 @@
+SUSPENDE VEDA DEL ZORRO GRIS EN LA XII REGION POR EL PERIODO QUE INDICA
+Santiago, 22 de Mayo de 1986.- Hoy se decretó lo que sigue:
+Núm. 51.- Visto: Lo informado por el Servicio Agrícola y Ganadero en sus Oficios Ordinarios N° 379 de 01 de Junio de 1984 de la Dirección del Servicio Agrícola y Ganadero XII Región y ordinario N° 3.872 de 11 de Julio de 1984 de Diproren; el estudio poblacional del Zorro gris en la XII Región; lo manifestado por la Comisión Nacional de Investigación Científica y Tecnológica (CONICYT) en Ordinario N° 018/5/1059, de 01 de Agosto de 1985; la Ley N° 4.601 de 1929, sobre caza, y su reglamento contenido en el Decreto Sección Segunda N° 4.844 de 1929, del ex-Ministerio de Fomento y las modificaciones introducidas a los citados cuerpos legales; el Decreto Supremo N° 40 de 1972; el Decreto Ley N° 2.319 de 1978, que otorga facultades a los Jueces de Policía Local para conocer y sancionar infracciones a la Ley de Caza y el artículo 32°, N° 8 de la Constitución Política del Estado, y
+Considerando:
+Que es deber del Estado velar por la conservación, protección, manejo y acrecentamiento, de los recursos naturales renovables.
+Que la población en la XII Región de la especie conocida como Zorro gris, Chilla, Zorro chico o Zorro pampero, se encuentra en niveles que permiten una extracción racional, según consta del estudio poblacional que se adjunta como antecedente.
+Decreto:

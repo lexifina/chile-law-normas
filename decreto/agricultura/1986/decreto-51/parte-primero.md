@@ -1,0 +1,1 @@
+Primero: Autorízase la caza y captura de Zorro gris, Chilla, Zorro chico o Zorro pampero (Dusicyon griseus) en la XII Región de Magallanes y la Antártica chilena, como asimismo la tenencia, posesión, transporte y comercialización de sus pieles, en las condiciones que se establecen en los números siguientes.

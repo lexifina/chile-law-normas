@@ -1,0 +1,3 @@
+Tercero: La caza o captura autorizada sólo podrá efectuarse entre el 01 de Mayo y el 31 Agosto de 1986, en los sectores que se individualizan a continuación:
+a) El total de ejemplares cazados no podrá exceder de seis mil doscientos setenta (6.270) ejemplares en el sector continental de la XII Región, incluyendo Isla Riesco. Con fines de posterior evaluación no deberán autorizarse extracciones en el área comprendida entre los 51° y 52° latitud Sur, ni entre las localidades de Monte Alto a Morro Chico.
+b) El total de ejemplares cazados en Tierra del Fuego no podrá exceder de tres mil setecientos treinta (3.730) individuos.
