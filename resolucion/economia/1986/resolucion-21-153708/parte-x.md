@@ -1,0 +1,3 @@
+1°.- Autorízase la transferencia de las concesiones de servicio público de distribución, otorgadas mediante los decretos mencionados en el considerando 1, solicitada por la Empresa Eléctrica Coquimbo S.A. (EMEC S.A.).
+2°.- EMEC S.A., dentro del plazo de seis meses, contado desde la fecha de reducción a escritura pública de esta Resolución, deberá cumplir con todas las condiciones que el DFL N(° )1, de 1982, fija para ser concesionario.
+3°.- La presente Resolución deber ser reducida a escritura pública, por el interesado, antes de treinta días contados desde su publicación en el Diario Oficial, en una Notaría Pública del Departamento de Santiago.
