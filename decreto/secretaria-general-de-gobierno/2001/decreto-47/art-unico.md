@@ -1,0 +1,1 @@
+Artículo único.- Acéptase a contar del 13 de agosto de 2001, la renuncia presentada por don Jorge Alfonso Navarrete Martínez, RUT 4.945.741-3, al cargo de Presidente del Directorio de la Empresa Televisión Nacional de Chile.
