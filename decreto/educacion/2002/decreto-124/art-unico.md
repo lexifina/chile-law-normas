@@ -1,0 +1,5 @@
+Artículo único: Modifícase el Reglamento del Programa de Informática Educativa en las Escuelas, cuyo texto refundido fue fijado por el decreto supremo de Educación Nº 141 de 2000, en la forma siguiente:
+1) En el artículo 2º, agrégase la letra e) siguiente:
+"e) Proporcionar, a las escuelas beneficiarias, asistencia técnica pedagógica y en gestión, a objeto que éstas puedan ofrecer a la comunidad educativa, la capacitación necesaria para acceder y utilizar las tecnologías de información".
+2) Sustitúyese el primer párrafo del artículo 7º por el siguiente:
+"El Ministerio de Educación, con cargo a los recursos del Programa, podrá proveer el financiamiento, mediante la entrega de bienes o fondos a los sostenedores de los establecimientos o a quienes éstos deleguen facultades conforme al marco legal vigente, para que las escuelas beneficiarias renueven o amplíen sus recursos informáticos, esto es, configuración computacional, mobiliario, asistencia técnica (capacitación y asistencia técnica pedagógica) y capacitación de la comunidad educativa en el uso de las tecnologías de información".
