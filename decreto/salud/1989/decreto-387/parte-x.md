@@ -1,0 +1,8 @@
+1°.- Déjase sin efecto el decreto supremo No. 181, del 26 de Mayo de 1989, del Ministerio de Salud, que confirió el patrocinio oficial y el aporte económico del Gobierno de Chile a la IX Reunión Científica del Club de Patología Hemolinfática del Cono Sur, organizado por la Sociedad Chilena de Anatomía Patológica.
+2°.- Confiérese el patrocinio oficial del Gobierno de Chile al XVI Congreso Internacional de Gastroenterología, organizado por la Sociedad Chilena de Gastroenterología, el que tendrá lugar en la ciudad de Viña del Mar, en el curso del mes de Noviembre de 1989.
+3°.- Destínase a la citada entidad la suma de $ 300.000.-
+(Trescientos mil pesos) con cargo al Item 31-002 "Organización de Congresos Internacionales", del presupuesto del Ministerio de Salud, con el fin de que sean invertidos íntegra y exclusivamente en el financiamiento del evento mencionado en el No. 2, de este decreto.
+4°.- La Sociedad Chilena de Gastroenterología, rendirá cuenta documentada al Ministerio de Salud, dentro de los cinco días hábiles siguientes a la realización del referido evento, en conformidad a lo dispuesto en la Circular No.
+70.490, de 06 de Octubre de 1976, de la Contraloría General de la República.
+5°.- La persona responsable de la inversión de los fondos, que se destinan a dicha Sociedad, deberá rendir caución de conformidad con lo prescrito en los artículos 68 y siguientes de la ley No. 10.336 Orgánica de la Contraloría General de la República.
+6°.- Dentro de los quince días siguientes a la finalización del Congreso, la entidad organizadora deberá comunicar al Ministerio de Salud los trabajos científicos que se hayan presentado o las conclusiones a que la reunión haya dado lugar.
