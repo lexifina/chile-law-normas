@@ -1,0 +1,1 @@
+SEGUNDO, los armadores y empresas navieras que se encuentran operando en el tráfico deberán informar a la "Autoridad Marítima Competente", dentro del plazo de 15 días hábiles, si el servicio que prestan es de carácter regular u ocasional. En todo caso, la prestación de servicio regular no impedirá al naviero o empresa naviera para efectuar servicio ocasional.
