@@ -1,0 +1,2 @@
+1.-Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Distrofia Muscular", que podrá usar la sigla "ACHIDIM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.-Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 22 de Noviembre de 1990 y 04 de Noviembre de 1991, otorgadas ante el Notario Público de Santiago, doña María Angélica Zagal Cisternas y don Mario Baros Conzález, respectivamente.
