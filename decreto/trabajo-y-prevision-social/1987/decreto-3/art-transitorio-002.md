@@ -1,0 +1,2 @@
+Artículo 2°.- Mientras se mantenga la vigencia del Decreto Ley No. 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 15, 16, 17, 18, 19, 20 y 21 del presente Estatuto.
+Durante dicho lapso las atribuciones y obligaciones que el artículo 21 u otras disposiciones de este Estatuto otorgan al Consejo Directivo del Servicio serán ejercidas por el Rector de la Universidad de Atacama, quien podrá delegar estas funciones, en conformidad a la ley.
