@@ -1,0 +1,1 @@
+Los emolumentos del personal de los servicios dependientes del Ministerio de Educación que, según el Nº 2 del decreto de Hacienda Nº 159, de 1982, deben ajustarse el día 18 de cada mes, en lo que se refiere al mes de junio del año 2000, lo serán el día 16 de dicho mes.
