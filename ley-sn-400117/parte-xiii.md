@@ -1,0 +1,4 @@
+ART. XIII
+Las cuentas se establecerán con arreglo a las trasmisiones que realmente se hubieren efectuado, i se formularán del siguiente modo:
+a) Cada uno de los dos paises, la República de Chile i la Arjentina, confeccionarán planillas mensuales con arreglo a modelos convenidos de telegramas trasmitidos i recibidos, estableciendo el precio que corresponda a cada Administracion por su intervencion en los telegramas i por el pago que hubiera efectuado a otras líneas, i las remitirá al otro para su aprobacion, acompañándolas de la cuenta respectiva dentro de los primeros treinta dias siguientes al último del mes a que correspondan.
+b) Si las cuentas no fueren observadas a la espiracion del mes siguiente, se considerarán aprobadas i aceptado como exacto el saldo que resulta a favor de la Administracion acreedora.

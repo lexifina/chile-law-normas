@@ -1,0 +1,6 @@
+ART. XXVI
+La presente Convencion será ratificada, i las ratificaciones serán canjeadas en la ciudad de Santiago, dentro del mas breve plazo posible.
+En fé de lo cual, los infrascritos, Plenipotenciarios de Chile i de la República Arjentina, han firmado i sellado la presente Convencion, en doble ejemplar, en Santiago, a 6 de febrero de 1903.-(L. S.) Horacio Pinto Agüero.-(L. S.) J. A. Terry."
+Reunidos en el Ministerio de Relaciones Esteriores de Chile el Ministro del ramo, señor don Agustin Edwards i el Encargado de Negocios ad interim i Ministro Plenipotenciario ad hoc de la República Arjentina, señor don Alberto Blancas, quienes, con la debida autorizacion de sus respectivos Gobiernos i creyendo conveniente consultar un plazo para el caso de desahucio de la Convencion Telegráfica entre ambos países, suscrita en Santiago el día seis de febrero del presente año, convinieron en considerar incorporada a ella la siguiente cláusula:
+La Convencion Telegráfica permanecerá en vigor un año despues que cualquiera de las Altas Partes Contratantes notifique a la otra su desahucio.
+En fé de lo cual, los infrascritos firman i sellan el presente Protocolo, en doble ejemplar, en la ciudad de Santiago, a los seis dias del mes de noviembre del año de mil novecientos tres.- (L. S.) Agustin Edwards.-(L. S.) Alberto Blancas.
