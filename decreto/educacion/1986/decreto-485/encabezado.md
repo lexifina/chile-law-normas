@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTES A LA UNIVERSIDAD DE LA SERENA
+Núm. 485.- Santiago, 4 de Julio de 1986.- Considerando: Que la Universidad de La Serena es una institución de educación superior que en razón de sus múltiples actividades tanto docentes como administrativas, de investigación, de extensión, prácticas en terreno, etc., necesita contar en forma permanente con vehículos motorizados en número suficiente, que le permitan cumplir en forma eficiente sus altas funciones; y
+Visto: Lo dispuesto en el Decreto Ley N° 799 de 1974; DFL N° 12-2345 de 1979; Dictámenes N°s. 36.835 de 1982 y 3.042 de 1983 de la Contraloría General de la República; Ord. N° 248186 del Rector de la Universidad de La Serena; Memorandum Interno N° 061120 de la División de Educación Superior del Ministerio de Educación Pública y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
