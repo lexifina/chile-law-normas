@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 14 de enero del 2002 presentada por D. Patricio Aguilera Poblete (RUT Nº 9.482.486-9), al cargo de Secretario Regional Ministerial de Economía en la VIII Región, grado 5° EUS., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Aguilera Poblete, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
