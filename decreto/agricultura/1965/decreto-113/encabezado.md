@@ -1,0 +1,8 @@
+PROHIBE LA CORTA DE ARBOLES SITUADOS EN LOS TERRENOS QUE INDICA
+Santiago, 5 de Febrero de 1965.- Hoy se decretó lo que sigue:
+Núm. 113.- Vistos: lo manifestado por la Dirección General de Agricultura y Pesca, en su oficio N° 3.352, de 24 de Diciembre último; lo informado por la Dirección de Turismo, dependiente del Ministerio de Economía, Fomento y Reconstrucción, en su oficio N° 728, de 26 de Noviembre del año en curso; lo dispuesto en el artículo 56°, de la ley número 15.020, de 27 de Noviembre de 1962; el decreto R.R.A. N°26, de 1963; el decreto supremo número 4.363, de 30 de Junio de 1931, expedido por el Ministerio de Tierras y Colonización, Ley de Bosques; los D.F.L. números 294, de 5 de Abril, y 301, de 6 de Abril, ambos de 1960, orgánicos del Ministerio de Agricultura y de la Dirección de Agricultura y Pesca, respectivamente, y
+Considerando:
+Que, el artículo 56°, de la ley N° 15.020, faculta al Presidente de la República para que, previo informe de la Dirección de Turismo, decrete la prohibición de cortar árboles en quebradas u otras áreas no susceptibles de aprovechamiento agrícola o ganadero;
+Que, en terrenos adyacentes al Parque Nacional de Nahuelbuta y al punto denominado "Piedra del Aguila", situado en la Cordillera de Nahuelbuta, terrenos que se individualizan en el plano que se acompaña, existen plantaciones de araucarias que es de evidente interés público proteger y conservar, por su extraordinario valor turístico;
+Que, la Dirección de Turismo, ha emitido informe favorable en orden a que se decrete la prohibición de cortar esas especies arbóreas, prohibición que también ha sido recomendada por los organismos técnicos de este Ministerio,
+Decreto:
