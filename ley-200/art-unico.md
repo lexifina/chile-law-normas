@@ -1,0 +1,1 @@
+Artículo único. Concédese por gracia a doña Cármen Peñailillo, viuda del jeneral de brigada don José Hinojosa, i a sus hijas solteras, una pension anual vitalicia de mil ochocientos pesos ($1,800), la que gozarán en conformidad a la lei de montepío militar i con esclusion de toda otra asignacion fiscal.
