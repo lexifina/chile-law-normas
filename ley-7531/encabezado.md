@@ -1,0 +1,4 @@
+Ley núm. 7,531
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR HASTA LA SUMA DE $ 5.000,000 EN LA EDIFICACION DE UNA RESIDENCIA PARA LA EMBAJADA ARGENTINA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
