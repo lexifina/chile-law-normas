@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese a la Comandancia en Jefe de la Armada, a la Intendencia de la Región Metropolitana de Santiago y a la I. Municipalidad de Santiago y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Ricardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto CardemiI Herrera, Subsecretario del Interior.
