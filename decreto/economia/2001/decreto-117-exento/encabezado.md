@@ -1,0 +1,3 @@
+ESTABLECE CUOTA DE MERLUZA DEL SUR EN AGUAS INTERIORES DE LA XI REGION EN PERIODO QUE INDICA
+Núm. 117 exento.- Santiago, 21 de febrero de 2001.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº 458 del 2000 y Nº 99 del 2001, del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº 654 y Nº 2.012, ambos de 1994, del Ministerio del Interior; la resolución Nº 520 de la Contraloría General de la República; la comunicación previa al Consejo Zonal de Pesca de la X y XI Regiones.
+D e c r e t o:
