@@ -1,0 +1,3 @@
+1°.- Apruébase el Nuevo Plan Regulador Comunal de Curicó, que reemplaza el aprobado mediante Decreto Supremo No. 14 (V. y U.) de 1983, compuesto de: Una Memoria Explicativa, Un Estudio de Factibilidad de agua potable y alcantarillado, la Ordenanza Local y tres Planos Escala 1:5.000 que lo grafican, los que igualmente se aprueban.
+2°.- Publíquese el texto íntegro de la presente Resolución y de la Ordenanza Local del Plan Regulador Comunal en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+3°.- Archívese un ejemplar oficial de los Planos PRCu-02a, PRCu-02b y PRCu-02c en el Conservador de Bienes Raíces de Curicó.
