@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Centro para el Desarrollo Sustentable ''El Peral'''', con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de mayo de 1999 y 11 de mayo de 2000, ambas otorgadas ante el Notario Público de Los Angeles, doña María Antonieta Carrillo Flores.
