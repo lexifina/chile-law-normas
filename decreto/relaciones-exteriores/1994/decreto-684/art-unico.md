@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Administrativo para la aplicación del Convenio Laboral, suscrito entre los Gobiernos de las Repúblicas de Chile y Argentina el 20 de noviembre de 1972; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
