@@ -1,0 +1,7 @@
+PROMULGA NOVENO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA CON ARGENTINA Nº 16, PARA FACILITAR ACTIVIDADES DE TRABAJO AEREO RELACIONADO CON CONTRATOS EMERGENTES DE OBRAS O ACTIVIDADES ABIERTOS A LA PARTICIPACION DE AMBOS PAISES
+Núm. 1.081.- Santiago, 14 de julio de 1997.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1) inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por Decreto Supremo Nº 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI).
+Que la Resolución Nº 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de alcance parcial en los que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que con fecha 3 de noviembre de 1993 los Gobiernos de las Repúblicas de Chile y Argentina suscribieron, en virtud de lo dispuesto en el artículo 26 del Acuerdo de Complementación Económica Nº 16, suscrito el 2 de agosto de 1991 y publicado en el Diario Oficial de 4 de abril de 1992 , el Noveno Protocolo Adicional a dicho Acuerdo, con el objeto de facilitar actividades de trabajo aéreo relacionado con contratos emergentes de obras o actividades binacionales abiertos a la participación de ambos países.
+D e c r e t o:
