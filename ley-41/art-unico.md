@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para invertir hasta la suma de once mil novecientos cuarenta i cinco pesos veintiseis centavos ($ 11,945.26) en los trabajos de terminacion de los Tribunales de Justicia de Iquique.
