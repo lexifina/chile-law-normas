@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, a la suma de Eº 150 mensuales la pensión de que actualmente disfruta doña Sara Salcedo, viuda del ex Ministro de la Corte de Apelaciones de Santiago don Félix Guerrero Vergara, en conformidad a lo establecido en la ley N.o 12.599, de 21 de Octubre de 1957.
+El mayor gasto que importe la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
