@@ -1,0 +1,1 @@
+Artículo 2º transitorio: En todos aquellos aspectos no previstos en el presente Reglamento, regirán las normas que en la materia establezca el Reglamento General de Calificaciones del Personal afecto a la ley Nº 18.834 y decreto supremo Nº 1.825, de 7 de septiembre de 1998.
