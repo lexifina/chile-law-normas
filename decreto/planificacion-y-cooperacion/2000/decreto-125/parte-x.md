@@ -1,0 +1,3 @@
+1º Acéptase, a contar del 27 de marzo de 2000, la renuncia no voluntaria presentada por don Claudio Román Beltramin (RUT Nº 5.272.693-K), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación V Región Valparaíso (Valparaíso).
+2º El señor Román Beltramin reasumirá su cargo grado 5º de la Escala Unica de Sueldos, de la Planta Profesionales de este Ministerio, a contar de la fecha antes indicada.
+3º Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
