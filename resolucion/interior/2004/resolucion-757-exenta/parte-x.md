@@ -1,0 +1,3 @@
+1. Modifícase el resuelvo 1 de la resolución exenta Nº 654, de 8 de septiembre de 2004 de esta Intendencia Regional, en el sentido de que la fecha de autorización para realizar la colecta pública a la Fundación Tierra de Esperanza es el día martes 26 de octubre de 2004.
+2. En lo no modificado rige íntegramente la resolución Nº 654/2004 referida.
+3. La Institución objeto de la presente autorización, deberá acreditar la publicación de la presente resolución en el Diario Oficial, con anterioridad a la fecha de la colecta y remitir a esta Intendencia, dentro de los sesenta días siguientes a dicha fecha, un informe detallado del monto de la recaudado y de su inversión.
