@@ -1,0 +1,3 @@
+Aprueba los presupuestos de gastos de la Administracion Pública para 1911
+Lei núm. 2,452.-
+Por cuanto el Congreso Nacional ha aprobado el proyecto de lei de presupuestos de gastos de la Administracion Pública para el año 1911, ascendente a las cantidades de doscientos cuarenta i un millones setecientos ochenta i cuatro mil trescientos ochenta i tres pesos veintinueve centavos ($ 241.784,383.29) en billetes i de sesenta i tres millones ciento veinticuatro mil quinientos setenta i tres pesos dos centavos ($ 63.124,573.02) en oro de dieciocho peniques, sumas que han quedado distribuidas en la forma que sigue:
