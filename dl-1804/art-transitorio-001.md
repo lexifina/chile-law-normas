@@ -1,0 +1,1 @@
+Artículo transitorio.- Facúltase al Consejo de Calificación Cinematográfica para que, dentro del plazo de 180 días contado desde la publicación de este decreto ley, sea de oficio o a petición de parte, recalifique las películas que dicho Consejo haya calificado en la categoría: "Sólo para mayores de 18 años".
