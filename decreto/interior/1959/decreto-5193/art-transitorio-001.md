@@ -1,0 +1,1 @@
+Artículo 1.o Los requisitos y exigencias relacionados con la Escuela de Suboficiales, contemplados en el presente reglamento, no se aplicarán a los funcionarios que al 1.o de Enero de 1954, tenían el grado de Suboficial o el de Cabo con examen de promoción rendido con nota de mérito.
