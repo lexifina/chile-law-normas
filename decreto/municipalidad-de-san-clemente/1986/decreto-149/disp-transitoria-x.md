@@ -1,0 +1,1 @@
+Artículo Transitorio: Con el fin de iniciar la nueva Administración del Mercado y mejorar las condiciones del comercio aledaño, por esta única vez el Sr. Alcalde mediante Decreto Alcaldicio adjudicará los locales internos y externos del Mercado Municipal; cumpliéndose en todo lo demás con la presente Ordenanza.
