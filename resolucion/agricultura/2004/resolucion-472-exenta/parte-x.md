@@ -1,0 +1,2 @@
+1. Derógase la resolución exenta SAG Región de Tarapacá Nº 154 de 8 de junio de 2004, sobre el establecimiento del Area Regulada en la provincia de Arica y la disposición de medidas fitosanitarias para la erradicación del brote de la Mosca del Mediterráneo (Ceratitis capitata Wied.) en la misma.
+2. Establécese la aplicación de medidas fitosanitarias de vigilancia y de prevención de introducción de la plaga, con el propósito de mantener la ausencia de la misma en el área.
