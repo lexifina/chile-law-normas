@@ -1,1 +1,0 @@
-Artículo transitorio. Se faculta al Presidente de la República para refundir en un solo texto las disposiciones de la ley número 5,613, de 28 de Febrero de 1935, con las modificaciones contenidas en la presente Ley".
