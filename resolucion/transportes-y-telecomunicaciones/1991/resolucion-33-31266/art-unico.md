@@ -1,0 +1,1 @@
+Artículo Unico.- Sustitúyese en la letra b) del numeral 2° de la Resolución N° 1.129 de fecha 12 de noviembre de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la frase "0.66 m. de ancho" por 0.80 m. de ancho".
