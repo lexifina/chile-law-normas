@@ -1,0 +1,1 @@
+Artículo 1º.- Las solicitudes de dación de la posesión efectiva de una herencia, iniciadas ante los tribunales de justicia a la fecha de entrada en vigencia de la presente ley, continuarán tramitándose conforme al procedimiento aplicable al momento de presentarse la solicitud respectiva.
