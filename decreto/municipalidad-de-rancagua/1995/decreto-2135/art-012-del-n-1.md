@@ -1,0 +1,1 @@
+Artículo 12°: No pueden alterarse las fachadas del Edificio, ni los colores de éstas, salvo necesidad manifiesta autorizada por el concesionario, por el Arquitecto del mismo y por la Dirección de Obras Municipales.
