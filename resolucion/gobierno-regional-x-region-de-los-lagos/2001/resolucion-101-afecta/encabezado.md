@@ -1,0 +1,9 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE VALDIVIA, SECTOR HOTEL PEDRO DE VALDIVIA
+Núm. 101 afecta.- Puerto Montt, 3 de diciembre de 2001.- Vistos:
+a) El decreto exento Nº 2.616, de 14/06/2001, de la I. Municipalidad de Valdivia, por el cual se aprueba la Modificación al Plan Regulador Comunal y la Ordenanza, de esa comuna, según el Plano Código PRVAL-01-2000, denominado "Modificación al Plan Regulador de Valdivia, Sector Hotel Pedro de Valdivia", elaborado a escala 1:5.000, por el Depto. de Urbanismo, Asesor Urbanista, de la I.
+Municipalidad de Valdivia;
+b) La Res. Ex. Nº 615, de 18/07/01, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 09/07/01, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Valdivia, Nº 2000-01, en el Sector Hotel Pedro de Valdivia;
+c) El oficio Nº 1.070, de 19/07/01, del Seremi de Vivienda y Urbanismo de esta Región, por el que remite el Informe Técnico indicado en el Vistos b) de esta resolución;
+d) El certificado Nº 102, de 26/10/01 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 23, del día 25/10/01, el Core aprobó la modificación al Plan Regulador Comunal de la Comuna de Valdivia, sector Hotel Pedro de Valdivia;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V. y U.) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520/96, de la Contraloría General de la República y el D.S. 547, del 19 de junio de 2001 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:

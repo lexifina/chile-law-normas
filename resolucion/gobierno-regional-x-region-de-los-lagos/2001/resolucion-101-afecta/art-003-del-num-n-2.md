@@ -1,0 +1,1 @@
+Artículo 3.- Que el titular adquiere el siguiente compromiso ambiental voluntario: "Adoptar las medidas necesarias de prevención y control en materia de señalética, tránsito vehicular, seguridad peatonal y estacionamientos, por lo tanto cualquier proyecto a futuro deberá incorporar un Estudio de Impacto Vial", a requerimiento de la Dirección de Obras y el Depto. de Tránsito.
