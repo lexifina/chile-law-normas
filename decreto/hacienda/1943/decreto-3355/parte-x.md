@@ -1,0 +1,2 @@
+Artículo ... Las cuotas de alcohol potable que se fijen cada año, de conformidad con el artículo 92° de la ley, podrán ser producidas solamente por los destilatorios a que hayan sido asignadas.
+Se exceptúan de esta disposición los propietarios o arrendatarios de dos o más destilerías, quienes podrán producir las cuotas de sus propios destilatorios o de los que tienen en arrendamiento, en aquella o aquellas de las fábricas que estimen convenientes, previa autorización de la Dirección.
