@@ -1,0 +1,2 @@
+1°.- Modifícase la salida del Terminal de Buses Alameda, autorizada por el inciso c/ del artículo 1° de la Resolución Exenta No. 1.604 de fecha 06.12.84, para los vehículos de los concesionarios de Servicios Públicos No Urbanos de Locomoción Colectiva de pasajeros con destino a la Costa (por Carretera No. 68), los que deberán hacerlo por las siguientes vías.
+Salida: Desde Terminal Alameda, continuarán por Thompson - Ruiz Tagle - Avda. Libertador Bernardo O'Higgins Carretera No. 68.
