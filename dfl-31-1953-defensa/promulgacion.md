@@ -1,1 +1,1 @@
-Tómese razón, regístrese, comuníquese y publíquese en el "Diario Oficial" e insértese en la Recopilación de Leyes de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO. A. Parra.- Juan B. Rossetti.
+Tómese razón, regístrese, comuníquese y publíquese en el "Diario Oficial" e insértese en la Recopilación de Leyes de la Contraloría General de la República.- CARLOS IBAñEZ DEL CAMPO.- A. Parra.- Juan B. Rossetti.
