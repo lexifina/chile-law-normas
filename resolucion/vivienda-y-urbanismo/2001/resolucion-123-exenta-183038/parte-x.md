@@ -23,44 +23,44 @@ Nº Viviendas disponibles 96 Vivs. de 1 dormitorio
 Superficie c/vivienda 26.64 m² edificados
 Valor promedio 220 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F.
+Ahorro para asignar 10 U.F. mínimo
 Oferta 2: Comuna de Talca: Pobl. Teresa de Los Andes II
 Nº Viviendas disponibles 189 Vivs. de un dormitorio
 Superficie c/vivienda 26.02 m² edificados
 Valor promedio 240 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F. mínimo
+Ahorro para asignar 10 U.F. mínimo
 Oferta 3: Comuna de Curicó: Pobl. Licantén II
 Nº Viviendas disponibles 144 Vivs. de un dormitorio
 Superficie c/vivienda 26.02 m² edificados
 Valor promedio 240 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F. mínimo
+Ahorro para asignar 10 U.F. mínimo
 Oferta 4: Comuna de Curicó: Pobl. Mejillones
 Nº Viviendas disponibles 77 Vivs. de un dormitorio
 Superficie c/vivienda 26.30 m2 edificados
 Valor promedio 227 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F. mínimo
+Ahorro para asignar 10 U.F. mínimo
 Oferta 5: Comuna de Talca: Pobl. Teresa de
 Los Andes III
 Nº Viviendas disponibles 96 Vivs. de un dormitorio
 Superficie c/vivienda 26.30 m² edificados
 Valor promedio 220 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F. mínimo
+Ahorro para asignar 10 U.F. mínimo
 Oferta 6: Comuna de Linares: Pobl. Ema Jauch I
 Nº Viviendas disponibles 58 Vivs. de un dormitorio
 Superficie c/vivienda 26.50 m² edificados
 Valor promedio 240 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F. mínimo
+Ahorro para asignar 10 U.F. mínimo
 Oferta 7: Comuna de Cauquenes: Pobl. Diego de Almagro
 Nº Viviendas disponibles 144 Vivs. de un dormitorio
 Superficie c/vivienda 30.29 m² edificados
 Valor promedio 240 U.F.
 Ahorro para postular 10 U.F. mínimo
-Ahorro para asignar 20 U.F. mínimo
+Ahorro para asignar 10 U.F. mínimo
 2.B.- SUBSIDIOS PARA PROGRAMAS PRIVADOS
 Oferta 8: Programa Vivienda Progresiva I Etapa
 Alternativa de postulación Individual o colectiva
