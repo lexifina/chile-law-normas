@@ -1,0 +1,2 @@
+Por resolución Nº 1.449, de 11 de julio de 2001, de esta Subsecretaría, rectíficase la resolución Nº 281 de 1999, de la Subsecretaría de Pesca que autorizó a PESCA CHILE S.A., para ampliar actividades pesqueras extractivas con la nave "Cote Saint Jacques", en el sentido de reemplazar la letra a) del numeral 2º por la siguiente:
+"a) Litoral de la I Región, por fuera del área de reserva artesanal: Alfonsino".
