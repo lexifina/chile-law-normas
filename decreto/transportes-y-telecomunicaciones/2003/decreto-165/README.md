@@ -1,0 +1,6 @@
+# Decreto 165 de 2003, Ministerio de Transportes y Telecomunicaciones: MODIFICA CONCESION DE SERVICIO PUBLICO DE TELEFONIA MOVIL DIGITAL 1900 A EMPRESA SMARTCOM S.A.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=209140&idVersion=2003-04-09>
+- Date: 2003-04-09 (LeyChile (BCN), versión «Única» vigente desde el 9 de abril de 2003 (2003-04-09); publicada en el Diario Oficial el 9 de abril de 2003, promulgada el 17 de febrero de 2003)
+- Text layer: html
+- Units: full text (no article headings found)
