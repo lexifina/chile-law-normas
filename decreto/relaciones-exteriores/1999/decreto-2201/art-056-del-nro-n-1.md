@@ -1,3 +1,0 @@
-Artículo 56º.- La Academia deberá organizar cursos de actualización profesional en coordinación con la Dirección General Administrativa y la Dirección Consular y de Inmigración.
-Específicamente en estos cursos, que podrán tenerse en cuenta para programar las destinaciones al exterior, se examinará la legislación, normas generales y especiales, circulares internas y demás disposiciones utilizadas para instruir a las misiones en el exterior sobre materias generales propias del trabajo diplomático y consular, así como materias administrativas relevantes.
-También la Academia dará facilidades para que todo el personal destinado al exterior pueda seguir cursos de idiomas.

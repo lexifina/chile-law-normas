@@ -1,1 +1,0 @@
-Artículo 32º.- Para complementar los estudios y dar a los alumnos una visión cabal de la realidad nacional la Academia programará visitas profesionales y viajes de estudio a las distintas regiones del país.
