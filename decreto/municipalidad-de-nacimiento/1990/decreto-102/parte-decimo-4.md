@@ -1,0 +1,2 @@
+Artículo décimo 4°: La Municipalidad retirará la basura comercial o industrial que exceda la cantidad de 200 litros previa solicitud y pago de los derechos correspondientes, por parte de los interesados, retiro que podrá efectuar el municipio directamente o a través de terceros que ella designe.
+Los residuos industriales susceptibles de descomposición, cuya extracción no sea sanitariamente objetable, deberán ser retirados desde el interior de los locales en que se producen, estando prohibido bajo toda circunstancia el que sean depositados en las veredas o aceras.
