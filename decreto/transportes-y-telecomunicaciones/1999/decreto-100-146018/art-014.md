@@ -1,1 +1,0 @@
-Artículo 14: El monto adicional a que se refiere el artículo 12 se devengará mensualmente, sin perjuicio de que su pago se efectúe para cada director desde el momento en que se encuentre totalmente tramitado el decreto que fije los montos de los ingresos adicionales que podrán percibir los directores de cada empresa, de conformidad al artículo 52 de la ley Nº 19.542.
