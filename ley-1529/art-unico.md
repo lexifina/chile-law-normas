@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta hasta la suma de doscientos mil pesos ($ 200,000), en los trabajos de defensa del actual malecon de Valparaiso i en el pago del saldo que por reparaciones en el mismo malecon se adeuda a la Empresa de los Ferrocarriles del Estado.
