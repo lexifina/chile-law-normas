@@ -1,0 +1,1 @@
+2.° Las personas comprendidas en el art. 3.° deberán presentarse al Ministerio de Guerra ántes del 31 de Diciembre del corriente año, debiendo acompañar a sus solicitudes todos los datos conducentes a probar que les alcanzan los beneficios de la presente lei.
