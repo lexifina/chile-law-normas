@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, durante el año actual, hasta la cantidad de cien mil pesos en continuar la construccion del edificio destinado al nuevo manicomio de Santiago.
