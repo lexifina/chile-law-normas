@@ -1,40 +1,59 @@
 1.- Modifícase el decreto No. 88 del 31 de enero de 1985, del Ministerio de Relaciones Exteriores, en los términos que a continuación se indica:
-1.a. Traducciones al Español de documentos en idioma Alemán, Francés, Inglés, Italiano y Portugués, pagarán las siguientes tarifas por página traducida:
-A) Partida de Est. Civil (Nac., Matrim. y Def.) $ 200
-B) Diplomas, Certif. de estudios, cartas etc. $ 300
-C) Poderes, Contratos, Sentencias Judiciales,
-en general todo documento de índole técnica
-o jurídica $ 430
-1.b. Del español a los idiomas ya citados:
-A) $ 250
-B) $ 350
-c) $ 550
-1.c. Traducciones al Español de documentos en Rumano, Checo, Holandés y/o Flamenco, Polaco, Servio-Croata y/o Esloveno:
-A) $ 250
-B) $ 350
-c) $ 550
-1.d. Del español a los idiomas citados:
-A) $ 300
-B) $ 400
-c) $ 600
-1.e. Traducciones al español del Arabe, Búlgaro, Hebreo, Chino, Afrikaans, Danés, Finlandés, Griego, Húngaro, Japonés, Noruego, Sueco, Ruso (Turco), Latín, etc.
-A) $ 300
-B) $ 400
-C) $ 600
-1.f. Del español a los idiomas ya citados;
-A) $ 500
-B) $ 600
-c) $ 800
-1.g. Copias a Público (solicitadas en un mismo trámite):
-A) $ 50
-B) $ 60
-C) $ 79
-1.h. Copias nuevas (solicitadas con posterioridad):
-A) $ 120
-B) $ 150
-C) $ 170
-2.a. Intérprete para Cartas Credenciales $ 5.541
-2.b. Intérprete por media jornada (3 hrs.) $ 9.162
-2.c. Intérprete por jornada completa (6 hrs.) $ 17.576
+1.a. Traducciones al Español de documentos en idiomas Alemán, Francés, Inglés, Italiano y Portugués, pagarán las siguientes tarifas por página traducida:
+A) Partida de Est. Civil
+(Nac., Matrim. y Def.) $ 676.-
+B) Diplomas, Certificados de
+estudio, cartas, etc $ 1.011.-
+C1) Poderes, Contratos,
+Sentencias Judiciales, todo
+documento de índole técnica
+o jurídica relativa a personas
+naturales $ 1.450.-
+C2) Escrituras y estatutos de sociedades,
+Convenios, Contratos, Instrumentos
+Comerciales y otros de índole jurídica
+o especializada relativos a personas
+jurídicas. $ 2.000.-
+1.b. Del Español a los idiomas citados anteriormente:
+A) $ 843.-
+B) $ 1.178.-
+C1) $ 1.855.-
+C2) $ 2.500.-
+1.c. Traducciones al Español de documentos en Rumano, Checo, Holandés y/o Flamenco, Polaco, Servio- croata y/o Eslovano
+A) $ 843.-
+B) $ 1.178.-
+C1) $ 1.855.-
+C2) $ 2.500.-
+1.d. Del Español a los idiomas citados anteriormente:
+A) $ 1.011.-
+B) $ 1.350.-
+C1) $ 2.021.-
+C2) $ 2.728.-
+1.e. Traducciones al Español del Arabe, Búlgaro, Hebreo, Chino, Afrikaans, Danés, Finlandés, Griego, Húngaro, Japonés, Noruego, Sueco, Ruso, (Turco), Latín, etc.
+A) $ 1.011.-
+B) $ 1.350.-
+C1) $ 2.021.-
+C2) $ 2.728.-
+1.f. Del Español a los idiomas citados anteriormente:
+A) $ 1.686.-
+B) $ 2.033.-
+C1) $ 2.697.-
+C2) $ 3.641.-
+1.g. COPIAS A PUBLICO:
+A) $ 170.-
+B) $ 201.-
+C1) $ 266.-
+C2) $ 359.-
+1.h. COPIAS NUEVAS:
+A) $ 405.-
+B) $ 506.-
+C1) $ 575.-
+C2) $ 776.-
+2.a. Intérprete para Cartas Credenciales $ 16.000.-
+(1 hora)
+2.b. Intérprete por Media Jornada
+(3 horas) $ 35.000.-
+2.c. Intérprete por Jornada Completa
+(6 - 8 horas) $ 55.000.-
 2.- Establécese el siguiente sistema de reajuste de tarifas:
 Las tarifas establecidas en el presente decreto serán reajustadas automáticamente, una vez al año, a partir desde enero 1987 en el 100% de IPC anual de cada año calendario.
