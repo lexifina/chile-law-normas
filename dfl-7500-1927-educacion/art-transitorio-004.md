@@ -1,1 +1,0 @@
-Art. 4.o Serán mantenidos los derechos y garantías de que actualmente gozan los establecimientos de enseñanza particular en todos sus grados, siempre que no contravengan las disposiciones del presente decreto, las cuales no se aplicarán a los alumnos que ya hayan iniciado sus estudios universitarios.

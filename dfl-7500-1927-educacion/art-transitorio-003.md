@@ -1,1 +1,0 @@
-Art. 3.o En el período de transición, los alumnos que estudien en las escuelas normales se concentrarán, para su graduación, en la forma que lo determine el reglamento. El mismo reglamento señalará el procedimiento que debe seguirse para la graduación de los alumnos de pedagogía de las distintas escuelas.
