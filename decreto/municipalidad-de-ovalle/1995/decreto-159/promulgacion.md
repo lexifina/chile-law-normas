@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia IV Región, Gobernación Provincial de Limarí, Secretaría Municipal, Jefes de Departamentos Municipales, Publíquese en el Diario Oficial de la República de Chile.- Archívese.- Sergio Peralta Morales, Abogado, Alcalde.- Ana María Araya Paris, Asistente Social, Secretario Municipal.
