@@ -5,11 +5,11 @@ Santiago, Av. Santa María N° 1453
 Arica, Casa habitación ubicada en Parcela 35 San Miguel de Azapa.
 Iquique, Esmeralda N° 085
 - II Región Antofagasta:
-Antofagasta, Latorre N° 2192
+Antofagasta, Eduardo Orchard N° 1351
 - IV Región Coquimbo:
 La Serena, Colo Colo N° 2001
 - V Región Valparaíso:
-Viña del Mar, Calle Alvarez N° 132.
+Viña del Mar, Alvarez N° 132.
 - VII Región del Maule:
 Talca, Av. Dos Sur N° 1403
 - VIII Región del Bío-Bío:
