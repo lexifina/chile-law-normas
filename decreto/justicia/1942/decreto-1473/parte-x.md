@@ -1,0 +1,1 @@
+Apruébanse las reformas que ha acordado introducir en sus estatutos la corporación denominada "Mutualidad de Carabineros", con personalidad jurídica y domicilio en Santiago, en los términos de que dan testimonio las escrituras públicas adjuntas, otorgadas ante el notario público de Santiago, don Pedro Avalos Ballivián, con fechas 31 de Diciembre y 25 de Marzo últimos.
