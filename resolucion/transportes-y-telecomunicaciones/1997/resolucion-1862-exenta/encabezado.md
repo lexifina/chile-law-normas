@@ -1,0 +1,3 @@
+CREA PRODUCTO INTRA-REGIONAL
+Núm. 1.862 exenta.- Santiago, septiembre 10 de 1997.- Vistos: El artículo 2º del D.F.L. Nº 10, de 1981, y el Decreto Nº 21 de 1997, ambos del Ministerio de Transportes y Telecomunicaciones; la necesidad de crear en carácter definitivo un nuevo producto intraregional para todas regiones del país; los acuerdos del directorio de la Empresa de Correos de Chile Nº 14, 71 y 80 de 1997; la Resolución Nº 520 de 1996 de la Contraloría General de la República y las facultades que me confieren las Resoluciones Nº 233 de 1994 y Nº 1.861 de 1995, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
