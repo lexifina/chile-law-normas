@@ -1,0 +1,1 @@
+Acéptase a contar desde el 01 de Abril de 1988, las renuncias voluntarias que doña Luz María Vergara Fisher formula a sus cargos de Fiscal, grado 4° E.U.S. de la Caja de Previsión de Empleados Particulares y Servicio de Seguro Social.
