@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46°, y 50° de los Estatutos de la Junta de Vecinos "Vilcún Oriente", Unidad Vecinal N° 3, de la Comuna de Vilcún, (ex Junta de Vecinos "Prados de Mendoza", Unidad Vecinal N° 4 y "Central", Unidad Vecinal N° 3, Comuna de Vilcún), aprobados por Decreto Supremo de Interior N°s 534 de 1971 y 946 de 1975 y publicados en el Diario Oficial N° 27960, de 1971, y 29244 de 1975, respectivamente, Expedientes N° 3266/71, y 484/75, 1X Región.
+Inscríbase en los registros correspondientes.
