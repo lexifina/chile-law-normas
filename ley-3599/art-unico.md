@@ -1,0 +1,1 @@
+Artículo único.- Condónase a la Municipalidad de Tocopilla la deuda que tiene a favor del Fisco por la suma de ciento dieciseis mil ciento veinticuatro pesos, veinticinco centavos ($ 116,124.25), quedando éste libre de toda responsabilidad con respecto a la suma que corresponde por lei al denunciante don Cárlos Alonso.
