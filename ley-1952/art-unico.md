@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a la Municipalidad de Maipo para contratar un empréstito hasta por la suma de cinco mil pesos en bonos del seis por ciento de interes i dos por ciento de amortizacion, destinado esclusivamente a la compra i reparacion de la propiedad que la sucesion de don Agustin Murúa posee en la Avenida Clemente Díaz esquina de Bella-Vista, de la villa de Maipo.
