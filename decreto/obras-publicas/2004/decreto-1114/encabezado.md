@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE
+Núm. 1.114.- Santiago, 25 de noviembre de 2004.- Vistos: Estos antecedentes: Oficio del Instituto Nacional de Normalización, Ref. Nº 3000-0039-04 de fecha 03/02/2004; Ord. DOP (DP) Nº 255 de fecha 27/02/2004 de la Dirección de Obras Portuarias; Ord. DAP. Nº 73/054 de fecha 03/03/2004 de la Dirección Nacional de Aeropuertos; Ord. de OH Nº 802 de fecha 13/02/2004 de la Dirección Nacional de Obras Hidráulicas; Ord. Nº 254 de fecha 19/03/2004 de la Dirección Nacional de Arquitectura; Ord. Nº 3.316 de fecha 02/03/2004 de la Dirección Nacional de Vialidad; y lo dispuesto en el decreto supremo MOP Nº 729 del 09/05/49.
+Decreto:
