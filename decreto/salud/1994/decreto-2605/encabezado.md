@@ -1,0 +1,3 @@
+MODIFICA DECRETOS N° 745, DE 1992 Y N° 18, DE 1982
+Núm. 2.605.- Santiago, 7 de octubre de 1994.- Visto: Estos antecedentes, lo informado por la División Programas de Salud en su memorándum N° 4B/354, de 6 de julio de 1994; lo establecido en los artículos 2°, 7° especialmente su inciso final, 9° letra c) y 82 del Código Sanitario y en el punto 21 del N° 1° del decreto con fuerza de ley N° 1, de 1989, del Ministerio de Salud; lo dispuesto en los artículos 65 y 68 de la Ley N° 16.744 y en los artículos 4° letra b) y 6° del decreto ley N° 2.763, de 1979; y teniendo presente las facultades que me otorga el artículo 32 N° 8 de la Constitución Política de la República,
+Decreto:
