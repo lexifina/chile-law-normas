@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Nao-Huasco-Vallenar, de la Hermandad de la Costa de Chile", con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de noviembre de 1998, 15 de diciembre de 1999 y 6 de enero de 2001, otorgadas ante el Notario Público de Vallenar, don Hernán Zúñiga Acevedo.
