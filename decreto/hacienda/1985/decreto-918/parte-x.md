@@ -1,0 +1,1 @@
+Establécese una sobretasa arancelaria de 7% (siete por ciento), sobre el valor aduanero en la importación de las mercancías que se clasifican en la Posición 69.08 del Arancel Aduanero, por el plazo de un año, a contar de la publicación en el Diario Oficial del presente decreto.
