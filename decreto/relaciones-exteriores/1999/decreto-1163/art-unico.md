@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto del Gobierno de Chile denominado ''Modernización de la Infraestructura de los Servicios de Salud'', suscrito con fechas 5 de abril y 25 de junio de 1999; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
