@@ -1,0 +1,1 @@
+Artículo primero: Créase en el Ministerio de Justicia la Unidad Coordinadora de la Reforma Procesal Penal, que tendrá como objetivo esencial asesorar al Ministro de Justicia en la planificación, coordinación y realización de las acciones necesarias durante el estudio, proposición e implementación de la Reforma Procesal Penal.
