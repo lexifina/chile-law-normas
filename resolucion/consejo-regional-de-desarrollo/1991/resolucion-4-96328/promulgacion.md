@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Luis Pareto González, Intendente Región Metropolitana, Presidente Comisión Constitutiva.- Hernán Correa de la Cerda, Ministro Corte Apelaciones de Santiago.- Jorge Reyes Riveros, Contraloría General de la República.- Iván Paez Verdugo, Secretario Ejecutivo.- Consejo Regional de Desarrollo, Región Metropolitana.
