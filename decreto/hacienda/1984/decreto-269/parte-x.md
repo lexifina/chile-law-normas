@@ -1,0 +1,1 @@
+Los emolumentos del personal que, según el Nº 2 del decreto de Hacienda Nº 159, de 1982, deben ajustarse el día 21 de cada mes, en lo que se refiere al mes de Abril de 1984, lo serán el día 19 de dicho mes.
