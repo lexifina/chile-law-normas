@@ -1,0 +1,12 @@
+1.- Apruébanse las Bases Administrativas y Técnicas de la Licitación Pública "Construcción de Colector de Aguas Lluvias Quebrada de Apoquindo I Etapa y Mejoramiento Vial Avda. Tomás Moro".
+2.- Llámase a licitación para la "Construcción de Colector de Aguas Lluvias Quebrada de Apoquindo I Etapa y Mejoramiento Vial Avda. Tomás Moro".
+3.- Podrán presentarse a esta licitación todas las personas naturales o jurídicas que no tengan impedimentos legales y que estén inscritas en 1ª Categoría en el Registro B-1 de Obras Viales del Ministerio de la Vivienda y Urbanismo.
+Las bases podrán ser adquiridas en la Oficina de Partes de la Municipalidad de Las Condes, Apoquindo Nº 3.300, primer piso, desde el día 1 de diciembre de 2003 hasta el día 5 de diciembre de 2003 de 08.30 horas a 13.00 horas, ambas fechas inclusive.
+El valor de las bases será de $150.000 (ciento cincuenta mil pesos), IVA incluido.
+4.- Las consultas o solicitud de aclaraciones a las Bases de Licitación, deberán ser formuladas por escrito y dirigidas al Secretario Municipal, ingresándolas en la Oficina de Partes de la Municipalidad (Av. Apoquindo 3300, Las Condes, Santiago), desde el día 9 de diciembre de 2003 hasta el día 15 de diciembre de 2003, de 08.30 horas a 13.00 horas, ambas fechas inclusive.
+La Municipalidad responderá las consultas por escrito mediante una o más aclaraciones, que deberán ser retiradas por los oferentes en la Oficina de Partes de la Municipalidad, a partir del día 19 de diciembre de 2003 entre las 08.30 horas y las 13.00 horas.
+Será de responsabilidad del oferente el oportuno retiro de dichas aclaraciones en la Oficina de Partes de la Municipalidad. Se deja expresamente establecido que para todos los efectos no se podrá alegar desconocimiento de ellas y se tendrán como parte integrante de la documentación de la licitación.
+5.- Las propuestas se recibirán el día 30 de diciembre de 2003 a las 12.00 horas en la Sala de Sesiones de la Municipalidad de Las Condes, ubicada en Apoquindo Nº 3300, segundo piso, en presencia del Secretario Comunal de Planificación, el Director Jurídico y el Secretario Municipal.
+6.- Toda propuesta que llegue después de la hora indicada no será recibida.
+7.- La evaluación de las ofertas se efectuará de acuerdo a lo establecido en las Bases Administrativas de la licitación.
+8.- Publíquese el llamado a licitación pública en el Diario Oficial y el día 29 y 30 de noviembre de 2003 en un diario de circulación nacional
