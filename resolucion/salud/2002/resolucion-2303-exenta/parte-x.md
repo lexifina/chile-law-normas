@@ -1,0 +1,6 @@
+1. Créase y reconócese como forma de organización funcional, en el Servicio de Salud del Libertador General Bernardo O'Higgins, a partir de la fecha de la presente resolución exenta, la Oficina de Salud Ambiental de la Provincia de Cachapoal, dependencia jerárquica directa de la Subdirección de Salud Ambiental.
+2. La Oficina de Salud Ambiental de la Provincia de Cachapoal, será integrada por el personal con desempeño en las Oficinas de Salud Ambiental de:
+Rancagua, Rengo y San Vicente, estas oficinas estarán a cargo del Jefe de la Oficina de Salud Ambiental de Rancagua, cuya jefatura pasará a tener la calidad de Jefe Provincial.
+3. Las comunas que serán atendidas por la Oficina de Salud Ambiental de la Provincia de Cachapoal son:
+Rancagua, Mostazal, Codegua, Graneros, Machalí, Doñihue, Olivar, Coínco, Coltauco, Requínoa, Rengo, Malloa, Quinta de Tilcoco, San Vicente de Tagua Tagua, Pichidegua, Peumo, Las Cabras.
+4. Serán sus funciones, aquellas que le encomienda el D. Nº 42/86 del Ministerio de Salud al Departamento de Programas sobre el Ambiente y las demás que le encomiende la Dirección del Servicio de Salud, como así mismo su integración con las políticas y actividades requeridas por la Gobernación de Cachapoal, en materia de competencia sanitaria y ambiental.
