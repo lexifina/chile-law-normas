@@ -1,0 +1,2 @@
+1°.- Prorrógase por un plazo de 275 días, a contar del 26 de Diciembre de 1991 y hasta el 25 de septiembre de 1992, inclusive, la postergación de los permisos de cambio de destino de las construcciones habitacionales existentes en el Subsector UH (Uso Habitacional), del Plan Regulador Comunal de Providencia, aprobado por Decreto Supremo No. 424 (V. y U.), de 1975.
+2°.- La presente Resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación en la Comuna.
