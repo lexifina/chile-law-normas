@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Clubes de Caza y Pesca de San Carlos", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 26, con fecha 18 de abril de 1991, y la escritura pública otorgada con fecha 30 de marzo de 1992, ante los Notarios Públicos de Santiago, don Horacio Soissa Batifoulie y de San Carlos, don Osvaldo Erbetta Walker.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
