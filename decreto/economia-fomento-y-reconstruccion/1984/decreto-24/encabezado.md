@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 859, DE 1955, DEL EX MINISTERIO DE ECONOMIA Y COMERCIO. REGLAMENTO DEL PERSONAL DE LA CORPORACION DE FOMENTO DE LA PRODUCCION
+Núm. 24.- Santiago, 24 de Enero de 1984.- Visto: Lo dispuesto en el artículo 67 del Reglamento del Personal de CORFO, aprobado por decreto Nº 859, de 1955, del ex Ministerio de Economía y Comercio; lo solicitado por la Corporación de Fomento de la Producción mediante oficios Nºs 5.281, de 1983, y 304, de 1984; los acuerdos del Consejo de la referida Corporación Nºs 680 y 726, ambos de 1983; y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política.
+Decreto:
