@@ -1,0 +1,4 @@
+Artículo 17º.- No será obligatorio en el área urbana de la ciudad de Lebu consultar antejardines. No obstante lo anterior, en sectores ya consolidados y donde exista antejardín a lo menos en el 60% del mismo constado de la cuadra, las nuevas construcciones deberán establecer antejardín de iguales dimensiones a las ya existentes.
+Se exceptúan de este precepto general los terrenos destinados a uso industrial que colinden con sectores de viviendas o que enfrenten vías estructurantes, lo que deberán establecer una franja mínima de antejardín de seis (6) m.
+En los casos que al establecer los anchos de las vías entre líneas oficiales resultaren afectados algunos predios, las respectivas franjas se destinarán a antejardines.
+En las vías que éstos casos se produzcan y que por norma deban establecer antejardín, la superficie afectada incrementará el antejardín exigido.

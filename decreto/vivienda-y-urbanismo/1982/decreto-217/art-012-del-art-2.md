@@ -1,0 +1,1 @@
+Artículo 12º.- Las áreas verdes, parques y vías son las indicadas en el Plano PR-06. En las áreas verdes y parques sólo se permitirá la formación de áreas verdes y la construcción de elementos complementarios a esos usos, debidamente autorizados por la Dirección de Obras Municipales.
