@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir durante el presente año la suma necesaria para el mantenimiento del cargo de Secretario de la Legacion de Chile en Bolivia, con arreglo a la lei del servicio diplomático de 12 de Setiembre de 1883.
