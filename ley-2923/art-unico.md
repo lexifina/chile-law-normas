@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la cantidad de un millon de pesos ($ 1.000,000) en atender al pago de trasporte i alimento de trabajadores desocupados i sus familias i a las demas necesidades relacionadas con la paralizacion de faenas industriales.
