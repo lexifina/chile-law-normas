@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la IX Región, publíquese en el Diario Oficial de la República, transcríbase en las dependencias Municipales y Archívese.- Luz Allende Urrutia, Alcaldesa.- Walter Jacobi Baumann, Secretario Municipal.
