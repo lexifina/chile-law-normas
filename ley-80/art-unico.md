@@ -1,0 +1,1 @@
+ARTICULO ÚNICO. Para dar cumplimiento el artículo 36 de la Ley Orgánica de Tesorería, la Direccion del Tesoro publicará en el Diario Oficial y en orden correlativo todos los decretos de que tome razón.
