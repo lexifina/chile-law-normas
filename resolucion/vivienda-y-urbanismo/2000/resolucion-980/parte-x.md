@@ -1,0 +1,1 @@
+Rectifícase el D.S. Nº 147 (V. y U.), de 2000, publicado en el Diario Oficial de 15 de junio de 2000, en el sentido de corregir el error manifiesto contenido en su artículo primero, reemplazando el número ''32'' del mismo por el número ''31''.
