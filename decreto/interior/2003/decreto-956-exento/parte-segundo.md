@@ -1,0 +1,1 @@
+Artículo segundo: El vehículo señalado podrá guardarse en el estacionamiento de servicios públicos de la Gobernación Provincial, calle Gamboa Interior s/n, de la comuna de Castro, como también en el domicilio de la autoridad provincial, Sector Rural Lajas Blancas, de la comuna de Ancud, adoptándose por su responsable los resguardos correspondientes.
