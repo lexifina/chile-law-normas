@@ -1,0 +1,1 @@
+Artículo 9º: El Director de Administración y Finanzas informará al Juez de Policía Local respectivo, el cumplimiento de los trabajos en los días ordenados por el Juez. El informe señalado deberá efectuarse dentro del tercer día hábil siguiente a la ejecución de la última jornada de trabajo realizada por la persona beneficiada.
