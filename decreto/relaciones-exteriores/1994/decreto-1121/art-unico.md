@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención sobre la Protección Física de los Materiales Nucleares, adoptada en Viena, Austria, el 26 de octubre de 1979; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
