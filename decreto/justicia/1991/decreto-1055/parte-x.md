@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Formación Comercial y Capacitación Laboral", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 13 de febrero de 1990, otorgada ante el Notario Público de Santiago, don Enrique Mira Gazmuri, suplente de don Raúl Undurraga Laso.
