@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad de Socorros Mutuos Población Buenos Amigos Norte de Forestal Alto'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de noviembre de 1997 y 6 de octubre de 1998, ambas otorgadas ante el Notario Público de Viña del Mar, don Raúl Tavolari Vásquez.
