@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado.
+Excepciónase a Soc. El Porvenir Ltda. del régimen normativo establecido en la Resolución No. Ex. 1086, de 29 de agosto de 1978, que dispone el cambio de sujeto del IVA. en las operaciones que la misma señala.
+La vigencia de esta autorización es a contar del día primero del mes siguiente al de su publicación en el Diario Oficial y se mantendrá mientras el interesado dé cabal cumplimiento a las obligaciones señaladas en el No. 2.3 de la Resolución No. Ex. 2301, de 1986. El incumplimiento de esta obligación producirá la caducidad de esta excepción y la aplicación de las sanciones que fueren procedentes.
