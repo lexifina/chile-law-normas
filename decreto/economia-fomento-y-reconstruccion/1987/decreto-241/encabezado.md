@@ -1,0 +1,8 @@
+ACEPTA RENUNCIAS VOLUNTARIAS Y NOMBRA TITULAR SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA, FOMENTO Y RECONSTRUCCION EN LA XI REGION
+Núm. 241.- Santiago, 17 de Agosto de 1987.- Visto: Leyes N°s. 18.580 y 18.591 en su artículo 85°, Decreto Ley No. 575 de 1974; DFL. No. 7 de 1987 del Ministerio de Hacienda; Decretos de Economía N°s. 392 de 1982 y 265 de 1986; Resoluciones N°s. 600 de 1977 y 1.050 de 1980, ambas de la Contraloría General de la República; y antecedentes que se acompañan.
+Considerando:
+Que, mediante DFL No. 7 de 1987 del Ministerio de Hacienda, se crearon los cargos de Secretarios Regionales Ministeriales de Economía, Fomento y Reconstrucción, del Escalafón Directivos de esta Subsecretaria, de la exclusiva confianza de S.E. el Presidente de la República;
+Que, es necesario proveer uno de los cargos mencionados, nombrando como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XI Región, al Ingeniero Comercial Sr. Luis Alejandro Flores Cornejo,
+Que, para efectuar el nombramiento del Sr. Flores C., se debe dar curso a la renuncia voluntaria presentada por D. Pedro Contreras Briceño, al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XI Región, dispuesto por Decreto de Economía No. 265 de 1986, y designarlo subrogante en el cargo citado,
+Que, se debe dar curso a la renuncia voluntaria presentada por D. Doris Carrasco Hauenstein, al cargo de Secretario Regional Ministerial Subrogante de Economía en ia XI Región, dispuesto por Decreto de Economía No. 392 de 1982 y designar en este cargo al Sr. Pedro Contreras B.,
+Decreto:
