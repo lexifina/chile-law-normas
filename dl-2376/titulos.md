@@ -1,2 +1,0 @@
-Disposiciones varias
-Disposiciones transitorias
