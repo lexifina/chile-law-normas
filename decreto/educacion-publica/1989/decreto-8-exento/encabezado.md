@@ -1,0 +1,3 @@
+AUTORIZA CAMBIO DE ORGANIZADOR DEL INSTITUTO PROFESIONAL SANTO TOMAS
+Núm. 8 exento.- Santiago 19 de Enero de 1989.- Considerando: La solicitud formulada conjuntamente por sociedad "Centro Nacional de Estudios Paramédicos Propam S.A." actual organizadora del Instituto Profesional Santo Tomás y sociedad "Corporación Santo Tomás para el desarrollo de la Educación y la Cultura Limitada". Visto: Lo dispuesto en el DFL N° 5 de 1981, decreto exento N° 114 de 10 de junio de 1987, decreto exento N° 157 de 26 de septiembre de 1988, ambos del Ministerio de Educación Pública y el articulo 32° N° 8 de la Constitución Politica de la República de Chile,
+D e c r e t o:
