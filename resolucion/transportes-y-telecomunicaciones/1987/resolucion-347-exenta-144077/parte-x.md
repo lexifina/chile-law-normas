@@ -49,6 +49,7 @@ TRONCALES:
 - La Cañada entre Avda. Tobalaba y Loreley
 - Loreley entre La Cañada y Avda. Príncipe de Gales.
 - Loreto (Recoleta)
+- Av. La Paz (Independencia-Recoleta)
 DE SERVICIOS:
 - Av. Concha y Toro (Puente Alto)
 - Av. Diez de Julio
@@ -74,8 +75,7 @@ COLECTORAS DISTRIBUIDORAS:
 - Av. José Miguel Claro
 - Av. José Manuel Infante
 - Av. La Estrella
-- Av. Larraín y su continuación por Av. Irarrázaval
-hasta Plaza Ñuñoa.
+- Av. Larraín y su continuación por Av. Irarrázaval hasta Plaza Ñuñoa.
 - Av. Las Tranqueras.
 - Av. Lo Blanco (Camino Lo Blanco)
 - Av. Los Zapadores
@@ -180,7 +180,10 @@ hasta Plaza Ñuñoa.
 - Antofagasta entre Exposición y Bascuñán Guerrero.
 - Bulnes entre Mapocho y Av. Balmaceda.
 - Ismael Valdés Vergara entre 21 de Mayo y San Antonio.
-- Alberto Llona - Arturo Prat (Renca) - Av. Luis Pasteur - José Manuel Balmaceda (Renca)
+- Alberto Llona
+- Arturo Prat (Renca)
+- Av. Luis Pasteur
+- José Manuel Balmaceda (Renca)
 - Condell (Renca)
 - Eje Av. Diego Silva Henríquez-Alfredo Rosende
 - Domingo Tocornal
@@ -189,7 +192,7 @@ hasta Plaza Ñuñoa.
 - Froilán Roa (La Florida, Macul)
 - Av. Juan XXIII (Vitacura)
 - Av. La Palmilla
-- Av. La Paz (Independencia, Recoleta)
+- ELIMINADA
 - La Serena (La Pintana)
 - Lota (Providencia)
 - Manuel Rodríguez (Renca)
