@@ -1,0 +1,9 @@
+REEMPLAZA EL DECRETO SUPREMO N.o 2.612, DE 28 DE OCTUBRE DE 1938, DEL MINISTERIO DE TIERRAS Y COLONIZACION, Y CREA LA RESERVA FORESTAL DE "LAS GUAITECAS" DENTRO DE LOS LIMITES QUE SEÑALA.
+Núm. 47.- Santiago, 16 de Enero de 1962.- Vistos: lo informado por la Dirección de Agricultura y Pesca en sus oficios N.os 4.293 y 186, de 30 de Septiembre de 1961 y 15 de Enero del presente año, respectivamente; lo expresado por la Contraloría General de la República en su oficio N.o 73.876, de 9 de Diciembre del año ppdo.; los DFL. N.os 294 y 301, de 5 y 6 de Abril, respectivamente, de 1960; el decreto supremo N.o 4.363, de 30 de Junio de 1931, del Ministerio de Tierras y Colonización, que contiene el texto definitivo de la Ley de Bosques; el decreto supremo N.o 2.612, de 28 de Octubre de 1938, de la misma Secretaría de Estado, y
+Considerando:
+1.o Que el decreto supremo N.o 2.612, de 28 de Octubre de 1938, del Ministerio de Tierras y Colonización, que creó la Reserva Forestal de "Las Guaitecas", no fijó los límites de dicha Reserva Forestal;
+2.o Que el mismo decreto N.o 2.612, ya aludido, prohibe la explotación de bosques, por particulares, en la mencionada Reserva;
+3.o Que, sin embargo, la explotación de maderas muertas de ciprés de "Las Guaitecas" no lesiona el patrimonio forestal del Estado; pero, al mismo tiempo, se hace necesario reglamentar dicha explotación, a fin de proteger las especies autóctonas con que cuenta la expresada Reserva Forestal;
+4.o Que, en estas circunstancias, es indispensable fijar los límites de la mencionada Reserva Forestal y permitir la explotación por particulares de las maderas muertas de ciprés de "Las Guaitecas", debidamente reglamentada,
+Decreto:
+Reemplázase el decreto supremo número 2.612, de 28 de Octubre de 1938, del Ministerio de Tierras y Colonización, por el siguiente:
