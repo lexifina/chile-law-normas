@@ -51,12 +51,9 @@ Valor de CBTP desde la tensión señalada en 1.1
 VER D.O. 29.04.2000
 El valor de la variable C depende de los MWxkm totales retirados desde el sistema de transmisión considerado, durante el período relevante para la facturación, según se establece en el procedimiento respectivo en las Condiciones de Aplicación.
 El valor de C es el siguiente:
-C = 1,0 si la suma de los MWxkm retirados M sistema de
-transmisión es igual o inferior a D.
-C = 0,7 si la suma de los MWxkm retirados del sistema de
-transmisión es superior a D e inferior a E.
-C = 0,3 si la suma de los MWxkm retirados del sistema de
-transmisión es igual o superior a E.
+C = 1,0 si la suma de los MWxkm retirados del sistema de transmisión es igual o inferior a D.
+C = 0,7 si la suma de los MWxkm retirados del sistema de transmisión es superior a D e inferior a E.
+C = 0,3 si la suma de los MWxkm retirados del sistema de transmisión es igual o superior a E.
 En aquellas subestaciones de generación-transporte no principales, con niveles de tensión inferiores a 154 kV pero ubicadas en zonas geográficas en las cuales existan líneas de 154 kV o de 220 kV, los precios de nudo estarán adicionalmente limitados a los valores máximos que resultan de evaluar a través del procedimiento señalado en el punto 2.4 de las Condiciones de Aplicación de dicha posibilidad de suministro, denominados costos de conexión directa.
 1.3 Fórmulas de indexación
 Las fórmulas de indexación aplicables a los precios de nudo son los siguientes:
@@ -161,7 +158,7 @@ de Estabilización de Precios del Petróleo.
 PFOo: Precio del Fuel Oil Nº6 Base ENAP Concón
 vigente, incluidos los efectos del Fondo de
 Estabilización de Precios del Petróleo
-(63.601 /Ton)
+(63.601 $/Ton)
 PPDA: Precio del Petróleo Diesel en Antofagasta,
 en $/m3, incluidos los efectos del Fondo de
 Estabilización de Precios del Petróleo.
@@ -183,7 +180,7 @@ PPDCo: Precio del Petróleo Diesel en Coyhaique
 vigente, incluidos los efectos del Fondo de
 Estabilización de Precios del Petróleo
 (125.676 $/m3)
-PIFOC: Precio del lFO 180 en Coyhaique, en $/Ton,
+PIFOC: Precio del IFO 180 en Coyhaique, en $/Ton,
 incluidos los efectos del Fondo de
 Estabilización de Precios del Petróleo.
 PIFOCo: Precio del IFO 180 en Coyhaique vigente,
@@ -223,10 +220,12 @@ energía para tomar en cuenta la desviación
 que presente la energía embalsada en el
 lago Laja más el embalse de central Colbún
 más el embalse del lago Chapo de central
-Canutillar, respecto de 1575,79 GWh energía
-embalsada esperada al 1º de julio del 2000.
+Canutillar, respecto de 1575,79 GWh,
+energía embalsada esperada al 1º de julio
+del 2000.
 Valores de a:
-Período abril a junio de 2000: 1,0 desde el 1º de julio del 2000 en adelate: 1,0298 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.7.2000 es inferior a 1204,088 GWh; 0,9720 si esa energía embalsada es superior a 1969,726 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
+Período abril a junio de 2000: 1,0
+desde el 1º de julio del 2000 en adelate: 1,0298 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.7.2000 es inferior a 1204,088 GWh; 0,9720 si esa energía embalsada es superior a 1969,726 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
 Las fórmulas de indexación se aplicarán según lo dispuesto en el artículo Nº 104 del DFL Nº 1 de 1982, del Ministerio de Minería.
 2. CONDICIONES DE APLICACION
@@ -244,8 +243,10 @@ En caso que el punto de retiro pueda ser alimentado en condiciones normales de o
 2.4 Costos de conexión directa.
 Los precios de nudo en las subestaciones de generación-transporte no principales, aplicables a las ventas en nivel de voltaje de alta tensión de distribución, estarán limitados a valores máximos, que se determinan a través del procedimiento que se señala, considerando la alternativa de conexión directa a las líneas de 154 kV y de 220 kV que unan las subestaciones principales más cercanas.
 Estos precios máximos se determinarán comparando mensualmente, para un consumo con demanda máxima en horas de punta igual a la suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución, y con un factor de carga mensual de 55%, el precio medio de la electricidad, en nivel de voltaje de alta tensión de distribución, que resultaría sin considerar esta opción de conexión directa, con el precio medio resultante para un consumo de las mismas características con los precios alternativos siguientes:
-Precio alternativo de la energía= PNET *(1 + µ) Precio alternativo de la potencia de punta = PNPT* (1 + µ)
-si DEM mayor que 20 MW: µ = 0, 15 + 0,014 * KM si DEM menor o igual a 20 MW: µ = 0, 15 + 0,011 *(20-DEM) +0,014* KM
+Precio alternativo de la energía= PNET *(1 + µ)
+Precio alternativo de la potencia de punta = PNPT* (1 + µ)
+si DEM mayor que 20 MW: µ = 0, 15 + 0,014 * KM
+si DEM menor o igual a 20 MW: µ = 0, 15 + 0,011 *(20-DEM) +0,014* KM
 en que:
 PNET: Precio de nudo de la energía en la subestación
 principal más cercana en nivel de voltaje igual o
@@ -271,7 +272,7 @@ Se considerará cliente a toda empresa distribuidora de servicio público que es
 Cuando la medida se efectúe a un voltaje o en un punto diferente al de entrega, la medida se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera al voltaje y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado a los precios de nudo en la subestación de generación-transporte correspondiente.
 2.8 Horas de punta y fuera de punta de los sistemas eléctricos.
-En el Sistema Interconectado Central, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 18.00 y las 23.00 horas durante los meses de Mayo, Junio, Julio, Agosto y Septiembre, exceptuándose los domingo, festivos y sábado inmediatamente siguientes o anteriores a un día laboral festivo de dicho mes. En el Sistema Interconectado del Norte Grande, para efectos de las disposiciones establecidas en el presente decreto, se entenderá por horas de punta el período del día comprendido entre las 18.00 y las 23.00 horas -mientras rija el horario oficial de invierno- y entre las 19.00 y 24.00 horas -mientras rija el horario oficial de verano- de cada día de todos los meses del año, exceptuándose los domingo y festivos. El resto de las horas del año serán horas fuera de punta. En los sistemas eléctricos de Aysén y Magallanes, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17.00 y las 22.00 horas durante los meses de Mayo, Junio, Julio, Agosto y Septiembre, exceptuándose los domingo, festivos y sábado inmediatamente siguientes o anteriores a un día laboral festivo de dicho mes. El resto de las horas del año serán fuera de punta.
+En el Sistema Interconectado Central, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 18.00 y las 23.00 horas durante los meses de Mayo, Junio, Julio, Agosto y Septiembre, exceptuándose los domingos, festivos y sábados inmediatamente siguientes o anteriores a un día laboral festivo de dicho mes. En el Sistema Interconectado del Norte Grande, para efectos de las disposiciones establecidas en el presente decreto, se entenderá por horas de punta el período del día comprendido entre las 18.00 y las 23.00 horas -mientras rija el horario oficial de invierno- y entre las 19.00 y 24.00 horas -mientras rija el horario oficial de verano- de cada día de todos los meses del año, exceptuándose los domingos y festivos. El resto de las horas del año serán horas fuera de punta. En los sistemas eléctricos de Aysén y Magallanes, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17.00 y las 22.00 horas durante los meses de Mayo, Junio, Julio, Agosto y Septiembre, exceptuándose los domingos, festivos y sábados inmediatamente siguientes o anteriores a un día laboral festivo de dicho mes. El resto de las horas del año serán fuera de punta.
 2.9 Determinación de la demanda máxima y del cargo por demanda máxima.
 Los clientes podrán optar por cualquiera de los sistemas de facturación siguientes:
 1. Demanda máxima leída
@@ -282,13 +283,11 @@ Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios d
 En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
 En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado.
 Para los efectos de facturación se consideran los dos casos siguientes:
-Caso a): Empresas distribuidoras cuya mayor demanda
-máxima leída se produce en horas de punta.
-Caso b): Empresas distribuidoras cuya mayor demanda
-máxima leída se produce en horas fuera de punta.
+Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
+Caso b): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas fuera de punta.
 Para la clasificación de las empresas distribuidoras en los casos a) o b) señalados anteriormente se considerarán las demandas máximas leídas en los últimos 12 meses de consumo, incluido el mes que se factura.
 Se entenderá por demanda máxima leída al más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
-Para las empresas distribuidoras clasificadas en el caso a), la demanda de facturación, en la cual se basa el cargo mensual por demanda máxima, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
+Para las empresas distribuidoras clasificadas en el caso a); la demanda de facturación, en la cual se basa el cargo mensual por demanda máxima, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
 Para las empresas distribuidoras clasificadas en el caso b), la facturación mensual de la demanda máxima incluirá los dos siguientes elementos que se sumarán en la factura :
 1. Cargo por demanda máxima de punta, y
 2. Cargo por demanda máxima fuera de punta.
@@ -352,8 +351,7 @@ y el 80% de la energía activa, se cobrará por
 cada kVArh. 7,470
 f) Exceso de energía reactiva sobre el 80% de la 9,334
 energía activa, se cobrará por cada kVArh.
-3.1.3 El cómputo de las energías para los efectos del cobro por energía reactiva indicado en los números 3.
-1.1 y 3.1.2 se hará por días, excepto domingo y festivos.
+3.1.3 El cómputo de las energías para los efectos del cobro por energía reactiva indicado en los números 3. 1.1 y 3.1.2 se hará por días, excepto domingo y festivos.
 3.2 Recargo por factor de potencia medio mensual.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva.
@@ -370,7 +368,7 @@ Pp: Precio de nudo de la potencia correspondiente al
 cliente de acuerdo al sector en que éste se
 ubica.($/kW/mes)
 PNEi: Precio de nudo de la energía para la subestación
-trocal de generación transporte i, explicitado en
+trocal de generación-transporte i, explicitado en
 1. 1. ($/kWh)
 PNPi: Precio de nudo de la potencia de punta para la
 subestación trocal de generación-transporte i,
@@ -388,7 +386,7 @@ transporte desde la subestación troncal de
 generación-transporte i.
 CBTEi:Cargo por transformación de energía desde la
 subestación troncal de generación-transporte i
-hasta el nivel de distribución, explictado en
+hasta el nivel de distribución, explicitado en
 1.2. (%)
 CBTPi:Cargo por transformación de potencia de punta
 desde la subestación troncal de generación-
