@@ -1,0 +1,2 @@
+Artículo único: Reconócese, por gracia, a doña Atala Cabezas López, para todos los efectos legales, el tiempo servido entre el 9 y 28 de Marzo de 1951; entre el 10 de Diciembre de 1951 y el 17 de Junio de 1952, y entre el 29 de Septiembre al 28 de Octubre de 1952.
+Las imposiciones correspondientes a dicho período serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
