@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo Nº977, de 6 de agosto de 1996, del Ministerio de Salud, que aprueba el Reglamento Sanitario de los Alimentos, intercalando en la letra b) de su artículo 204 entre las expresiones ''a la'' y ''leche en polvo'' la expresión ''leche concentrada o a la''.
