@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 39 (V. y U.), de 1996, en el sentido de suprimir en el inciso primero de su artículo 1º la expresión final ''entregadas con anterioridad al 31 de diciembre de 1994.'', agregando un punto a continuación de la palabra ''sociales''.
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
