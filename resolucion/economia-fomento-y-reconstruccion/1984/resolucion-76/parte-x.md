@@ -1,1 +1,0 @@
-Por resolución Nº 76 de 23 de Febrero de 1984, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Landes S.A., domiciliada en Santiago, para operar las embarcaciones "Calamar" y "Bonito", en la zona del litoral comprendida entre la V y la VIII Región, en actividades extractivas de sardina española, sardina común y jurel.
