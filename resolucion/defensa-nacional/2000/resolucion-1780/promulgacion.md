@@ -1,0 +1,1 @@
+Santiago, 12 de enero de 2001.- Por el Subsecretario, José María Solar Kusanovic, Subjefe Subsecretaría de Marina Subrogante.
