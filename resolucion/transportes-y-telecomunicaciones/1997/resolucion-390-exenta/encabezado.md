@@ -1,0 +1,3 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 390 exenta.- Santiago, febrero 17 de 1997.- Vistos: El D.F.L. Nº 10 de 1981, y el artículo 5º del decreto Nº 2 de 1996, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias; y Acuerdo de Directorio Nº 11/97 del H. Directorio de la Empresa, adoptado en la primera sesión extraordinaria del 29 de enero de 1997, la Resolución Exenta Nº 520 de 1996, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución Nº 233 de 1994, de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+R e s o l u c i ó n:
