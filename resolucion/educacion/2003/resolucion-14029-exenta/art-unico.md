@@ -1,0 +1,1 @@
+Artículo único: Designa, a contar de esta fecha, a la escritora doña María Carolina Rivas Cruz (RUT Nº 6.977.513-6), como representante del Ministro de Educación en el Consejo Nacional del Libro y la Lectura.
