@@ -1,0 +1,2 @@
+ESTABLECE NORMAS SOBRE IMPONIBILIDAD DE REMUNERACIONES DEL PERSONAL A QUE SE REFIERE EL ARTICULO 7° DEL DECRETO CON FUERZA DE LEY N° 178, DE 1981 La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
