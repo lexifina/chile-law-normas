@@ -1,0 +1,1 @@
+Artículo transitorio. Las causas pendientes a la fecha de vigencia de esta ley en el Juzgado de Casablanca y que correspondan a la jurisdicción de la comuna de Curacaví, seguirán sustanciándose ante dicho Juzgado, hasta su total terminación.
