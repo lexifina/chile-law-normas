@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada Corporación del Desarrollo de Iguique, CORDIQ", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 04 de marzo de 1986 y 17 de enero y 7 de abril de 1987, otorgadas ante los Notarios Públicos de Iquique, don Darko Homan Varljen, suplente de don Manuel Schepeler Raveau, la primera, y don Néstor Arava Blazina, las restantes.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349 de 1974, y sus modificaciones.
