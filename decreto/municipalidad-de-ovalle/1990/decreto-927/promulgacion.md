@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional, Gobernación Provincial de Limarí Secretaría Municipal, Jefes de Departamentos Municipales, publíquese en el Diario Oficial de la República de Chile, archívese.- Eugenio Darrigrande Pizarro, Alcalde. Ester Gutiérrez Zepeda, Secretario Municipal.
