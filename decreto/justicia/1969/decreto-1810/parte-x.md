@@ -1,0 +1,1 @@
+Artículo 10.o- Las inversiones o gastos a que se refiere el presente decreto deberán sujetarse a las limitaciones legales vigentes relativas a la intervención del Ministerio de Obras Públicas o de la Dirección General de Aprovisionamiento del Estado, cuando ella sea procedente.
