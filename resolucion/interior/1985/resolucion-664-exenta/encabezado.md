@@ -1,0 +1,3 @@
+AUTORIZA SORTEO A BENEFICIO DE LA CORPORACION DE PADRES Y AMIGOS DE EXCEPCIONALES Y LA ASOCIACION DE AYUDA AL NIÑO LISIADO
+Núm. 664 exenta.- Concepción, 28 de Agosto de 1985.- Considerando: La solicitud de la Corporación de Padres y Amigos de Excepcionales y la Asociación de Ayuda al Niño Lisiado, de fecha 21 de Agosto de 1985; y Vistos: Lo dispuesto en el decreto del Ministerio del Interior No. 955 publicado en el Diario Oficial de 24 de Junio de 1974; modificado por el decreto del Ministerio del Interior No. 1.309, publicado en el Diario Oficial de 21 de Septiembre de 1974; y en el decreto del Ministerio del Interior No. 969 publicado en el Diario Oficial de 22 de Agosto de 1975,
+Resuelvo:
