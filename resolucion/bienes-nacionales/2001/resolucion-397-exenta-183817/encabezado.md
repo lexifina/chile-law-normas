@@ -1,0 +1,5 @@
+CONCEDE A LA I. MUNICIPALIDAD DE VILLA ALEMANA, EN USO GRATUITO, INMUEBLE EN LA V REGION
+Núm. 397 exenta.- Valparaíso, 29 de marzo de 2001.- Vistos y Considerando: Estos antecedentes; lo solicitado por la I. Municipalidad de Villa Alemana en expediente Nº 056CU00000040 y consultada la opinión del Sr. Intendente Regional de Valparaíso en su calidad de Presidente del Consejo Regional, mediante Ord. Nº 313 de 17 de enero de 2001,
+Que, la recurrente en su presentación ha manifestado que requiere el inmueble para implementar allí un centro de orientación y apoyo para discapacitados y niños quemados, cuyo objetivo será el desarrollo de programas y proyectos relacionados con instituciones asociadas al servicio a la comunidad, Teniendo presente: Las normas contenidas en el D.L.
+Nº 1.939 de 1977, y sus modificaciones; resolución Nº 520, de 1996, de la Contraloría General de la República y el D.S. Nº 511, de 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999,
+R e s u e l v o:
