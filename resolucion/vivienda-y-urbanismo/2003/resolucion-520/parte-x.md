@@ -1,0 +1,1 @@
+Limítase a los postulantes residentes en la comuna de Lota y en la comuna de Hualqui, de la VIII Región del Bío Bío, la participación en el proceso de selección para la asignación de las 240 Viviendas Sociales Dinámicas sin Deuda de la comuna de Lota, y de las 50 Viviendas Sociales Dinámicas sin Deuda de la comuna de Hualqui, respectivamente.
