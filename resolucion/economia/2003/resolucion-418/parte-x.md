@@ -1,0 +1,3 @@
+Por resolución Nº 418, de 5 de febrero de 2003, de esta Subsecretaría, autorízase a PRODUCTOS DEL MAR TENGLOFISH LIMITADA, para iniciar actividades pesqueras de transformación, en orden a operar una planta ubicada en Península de Caullahuapi, Sector de Panitao de Puerto Montt, X Región, donde podrá procesar, en las líneas de elaboración que se indican, los siguientes recursos hidrobiológicos: Ahumado: Salmón del Atlántico, Merluza del sur, Trucha arcoiris y Salmón plateado; Conserva: Salmón del Atlántico y Salmón plateado.
+La materia prima deberá provenir de pescadores artesanales o industriales, debidamente autorizados.
+Los recursos hidrobiológicos Salmón del Atlántico, Salmón plateado y Trucha arcoiris, deberán provenir de centros de cultivos autorizados.
