@@ -1,0 +1,1 @@
+Artículo 21º: La fiscalización de las disposiciones contenidas en esta Ordenanza, corresponderá a los Inspectores Municipales y Carabineros de Chile, quienes denunciarán su infracción al Juzgado de Policía Local, el que podrá sancionar a los responsables con multa hasta 3 UTM, sin perjuicio de exigir el pago de los derechos y gastos correspondientes.
