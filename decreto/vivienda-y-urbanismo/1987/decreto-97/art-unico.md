@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS No. 168 (V. y U.), de 1984, en el sentido de reemplazar en su artículo 5° transitorio la expresión "tres años", por "cuatro años".
+Por razones de urgencia, encontrándose próximo el vencimiento del plazo previsto en la norma antes citada, el cual ha resultado insuficiente para los fines que en ella se señalan, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
