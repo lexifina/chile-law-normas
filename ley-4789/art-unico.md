@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para los efectos de su jubilación, a don David Aróstegui Azócar, los dieciocho años y tres meses que sirvió en el puesto de mayordomo del Liceo de Hombres de Valparaíso.
