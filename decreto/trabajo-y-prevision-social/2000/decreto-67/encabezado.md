@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 126, DE 1994, QUE APROBO EL REGLAMENTO DEL SERVICIO DE BIE-NESTAR DEL PERSONAL DE LA UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION DE VALPARAISO
+Núm. 67.- Santiago, 9 de octubre de 2000.- Vistos: Los antecedentes adjuntos y lo dispuesto en las leyes Nºs. 11.764, artículo 134; 16.395, artículo 24 y 17.538, artículo único; DS Nº 28, de 1994 y DS Nº 126, de 1994, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social y la facultad que me confiere el artículo 32 Nº 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
