@@ -1,0 +1,1 @@
+Artículo 1º: El requisito establecido en la letra a) del artículo 5º no se exigirá a los funcionarios que se presentan en la primera elección, para nominar al representante de los afiliados en el Consejo Administrativo.
