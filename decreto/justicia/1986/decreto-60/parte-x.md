@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Caza, Pesca y Lanzamiento San Bernardo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 22, con fecha 13 de abril de 1984, ante don Lionel Rojas Meneses, y las escrituras públicas de fechas 24 de enero y 03 de octubre de 1985, otorgadas ante doña Lylian Jacques Parraguez, ambos Notarios Públicos de San Bernardo.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar estricto cumplimiento a las normas que regulan el ejercicio de la pesca y caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
