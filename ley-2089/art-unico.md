@@ -1,0 +1,1 @@
+ARTICULO UNICO. Inclúyese a Caldera entre los puertos por los cuales, segun el artículo 118 de la lei núm. 1,515 de 18 de Enero de 1902, puede importarse i esportarse alcoholes, licores espirituosos i vinos de todas clases.
