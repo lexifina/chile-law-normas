@@ -1,0 +1,1 @@
+ARTICULO UNICO. Destínase hasta la cantidad de cien mil pesos para la adquisicion i reparacion de mobiliario de las oficinas de la Cámara de Diputados i hasta treinta mil pesos para la adquisicion i reparacion de mobiliario de las oficinas de la Cámara de Senadores.
