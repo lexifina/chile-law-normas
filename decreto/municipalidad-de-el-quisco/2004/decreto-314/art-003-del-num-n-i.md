@@ -1,0 +1,2 @@
+Artículo 3º. Las Personas Jurídicas que postulen a obtener fondos o subvenciones otorgadas por la Municipalidad de El Quisco deberán estar inscritas en el citado Registro con anterioridad a su solicitud, de conformidad a lo dispuesto en la ley Nº 19.862 y su Reglamento.
+Asimismo, deberán incorporarse al Registro aquellas personas naturales o jurídicas que efectúen donaciones a la Municipalidad de El Quisco, sujetas a algún beneficio tributario.
