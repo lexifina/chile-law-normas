@@ -1,0 +1,5 @@
+Introdúcese al texto vigente de la Ordenanza Local sobre Derechos Municipales la siguiente modificación:
+T I T U L O IX
+Derechos relativos a urbanización y construcción
+Reemplázase el último párrafo del Art. 21º por el siguiente texto:
+"Se exceptúan del pago de derechos por ocupación temporal de espacio público, los trabajos que efectúen los concesionarios de servicios sanitarios, tanto de instalación y de remodelación de infraestructuras sanitarias como los de reparación, mantenimiento y conservación que impliquen, aunque sea parcialmente, faenas de instalación o construcción de las mismas, como aquellas obras que impliquen la ocupación de espacios públicos y no estén relacionadas con pavimentación y que sean contratadas por la Municipalidad, ya sea con recursos propios o externos y las que contrate directamente el Serviu, ya sea para pavimentación, repavimentación o reparación y mantenimiento de las vías, Ministerio de Obras Públicas y al Ministerio de Transportes y Telecomunicaciones".
