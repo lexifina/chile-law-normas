@@ -1,0 +1,5 @@
+Modifícase el decreto supremo (Interior) Nº 319 de fecha 12 de Marzo de 1985, en lo que respecta a la designación de Jefe Titular y Suplente de Zona en Estado de Emergencia de la VIa. Región, de la siguiente forma:
+1.- Desígnase, a partir del 29 de Marzo de 1985, Jefe Titular de Zona en Estado de Emergencia de la VIa. Región al Teniente Coronel de Ejército Moyano Vatel, Raúl Adolfo (RUN. Nº 4.217.877-2), en reemplazo del Coronel de Ejército Silva Bravo, Eduardo Octavio (RUN.
+Nº 3.546.308-9).
+2.- Desígnase, a partir del 29 de Marzo de 1985, Jefe Suplente de Zona en Estado de Emergencia de la VIa. Región al Teniente Coronel de Ejército Izarnotegui Valenzuela, Jaime (RUN. Nº 4.181.346-6), en reemplazo del Teniente Coronel de Ejército Moyano Vatel, Raúl Adolfo (RUN. Nº 4.271.877-2).
+Todas las Fuerzas de Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile que se encuentren o lleguen al territorio jurisdiccional, de esta Zona en Estado de Emergencia, se pondr n bajo la autoridad del Jefe aludido.
