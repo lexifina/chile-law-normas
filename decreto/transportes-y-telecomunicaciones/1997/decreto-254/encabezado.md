@@ -9,5 +9,6 @@ e) El Decreto Supremo Nº 422 de 30.11.94, del Ministerio de Transportes y Telec
 f) El Decreto Supremo Nº 401 de 02.08.95, del Ministerio de Transportes y Telecomunicaciones.
 Considerando:
 a) La solicitud de modificación Ingreso Subtel Nº 18.243 de 08.08.96, complementada por la nota Ingreso Subtel Nº 14.058 de 22.04.97.
-b) Lo propuesto por la Subsecretaría de Telecomunicaciones mediante memorándum Nº 257 de 3 de julio de 1997.
+b) Lo propuesto por la Subsecretaría de
+Telecomunicaciones mediante memorándum Nº 257 de 3 de julio de 1997.
 D e c r e t o:
