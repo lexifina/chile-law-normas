@@ -1,0 +1,4 @@
+Artículo tercero: Modifícase el D.S. Nº 235 (V. y U.), de 1985, en la siguiente forma:
+a) Reemplázase el inciso segundo de su artículo 5º bis, por el siguiente:
+"Durante el mismo plazo señalado en el inciso anterior, no podrá dársele a la vivienda otro destino que no sea habitacional. No se considerará cambio de destino para estos efectos la instalación en ella de un pequeño taller artesanal o de un pequeño comercio, o el ejercicio de una actividad profesional, siempre que subsista su principal destinación habitacional. Todo lo anterior es sin perjuicio de las enajenaciones que pudieren autorizarse de acuerdo a lo señalado en los incisos cuarto y siguientes de este artículo.".
+b) Sustitúyese en el inciso tercero de su artículo 5º bis, la expresión "Estas prohibiciones deberán" por la locución "Esta prohibición deberá".

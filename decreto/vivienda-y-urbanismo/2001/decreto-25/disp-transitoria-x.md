@@ -1,0 +1,2 @@
+Artículo transitorio: Las modificaciones a los decretos supremos Nº 62, de 1984, Nº 167, de 1986, Nº 235, de 1985 y Nº 140, de 1990, todos ellos de Vivienda y Urbanismo, contenidas en el presente decreto, regirán a partir de la fecha de su publicación en el Diario Oficial y serán asimismo aplicables a las operaciones formalizadas con anterioridad a esa fecha por ceder a favor de los beneficiarios.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.

@@ -1,0 +1,5 @@
+MODIFICA DECRETOS Nº 62, DE 1984, Nº 167, DE 1986, Nº 235, DE 1985 Y Nº 140, DE 1990
+Santiago, 5 de marzo de 2001.- Hoy se decretó lo que sigue:
+Núm. 25.- Visto: El D.S. Nº 62 (V. y U.), de 1984 y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas Destinadas a Atender Situaciones de Marginalidad Habitacional; el D.S. Nº 167 (V. y U.), de 1986 y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. Nº 235 (V. y U.), de 1985 y sus modificaciones, que reglamenta el Sistema de Participación de las Instituciones del Sector Vivienda en Programas Especiales de Construcción de Viviendas Sociales; el D.S. Nº 140 (V. y U.), de 1990 y sus modificaciones, que reglamenta los Programas de Viviendas Progresivas; la ley Nº 16.391, y en especial lo dispuesto en su artículo 21, inciso cuarto; el D.L.
+1.305, de 1975 y las facultades que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile,
+D e c r e t o:
