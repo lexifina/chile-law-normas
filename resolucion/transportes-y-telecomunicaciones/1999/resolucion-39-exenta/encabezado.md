@@ -1,3 +1,0 @@
-CREA PRODUCTO INTRAREGIONAL E INTRACIUDAD QUE INDICA Y FIJA TARIFA
-Núm. 39 exenta.- Santiago, febrero 9 de 1999.- Vistos y considerando: El D.F.L. Nº 10, de 1981 y el artículo 5 del decreto Nº 91, de 1998, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 17/99, del H. Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Tercera Extraordinaria, del 2 de febrero de 1999; la resolución Nº 520 de la Contraloría General de la República y, en uso de las facultades que me confieren las resoluciones Nº 233, de 1994 y Nº 11, de 1996, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-R e s o l u c i ó n:
