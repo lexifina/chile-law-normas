@@ -1,6 +1,6 @@
 # Decreto 322 de 1991, Ministerio de Salud: MODIFICA Y COMPLEMENTA DECRETO N° 32, DE 1990
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=12344&idVersion=1991-07-20>
-- Date: 1991-07-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de julio de 1991 (1991-07-20); publicada en el Diario Oficial el 20 de julio de 1991, promulgada el 7 de mayo de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=12344&idVersion=1998-06-06>
+- Date: 1998-06-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de junio de 1998 (1998-06-06))
 - Text layer: html
-- Units: 1
+- Units: full text (no article headings found)
