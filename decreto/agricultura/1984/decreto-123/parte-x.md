@@ -1,0 +1,1 @@
+Derógase el decreto supremo N° 147, de 19 de Abril de 1971, del Ministerio de Agricultura, que creó el Area de Protección "Laguna Parrillar" en la XII Región y, en consecuencia, de saféctanse de la calidad indicada los terrenos que en él se individualizan.
