@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Ex Alumnos del Colegio San Luis de Antofagasta'', o ''Corporacion San Luis Gonzaga de Antofagasta'', con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fecha 4 de julio de 1997, y 18 de marzo de 1999, otorgadas ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández.
