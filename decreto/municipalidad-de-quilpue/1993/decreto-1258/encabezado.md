@@ -1,0 +1,4 @@
+APRUEBA LA MODIFICACION AL PLAN REGULADOR COMUNAL DE QUILPUE, CONDICIONES DE EDIFICACION
+Quilpué, 05 de Marzo de 1993.- Con esta fecha se ha dictado el siguiente decreto:
+Núm. 1.258.- Vistos: Los antecedentes técnicos del proyecto "Modificación Plan Regulador Comunal de Quilpué, Condiciones de Edificación"; El acuerdo adoptado por el Concejo de Quilpué en Sesión Ordinaria de fecha 23 de Febrero de 1993, por el cual aprueba el referido proyecto; Lo dispuesto en el art. 43, del D.F.L. N° 458, de 1975, Ley General de Urbanismo y Construcciones, y art. 2.1.7., del D.S. N° 47 (V. y U.), de 1992, Ordenanza General de Urbanismo y Construcciones; y Teniendo presente: Lo dispuesto en la Resolución N° 55, de 1992, de la Contraloría General de la República, y en la Ley N° 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
