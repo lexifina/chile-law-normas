@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Mientras no sea aprobado el primer presupuesto del Fondo Común por el Ministerio del Trabajo y Previsión Social, las entidades administradoras del régimen girarán y depositarán en la cuenta corriente del Fondo en conformidad a las instrucciones que la Superintendencia de seguridad Social imparta al efecto.
