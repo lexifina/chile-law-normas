@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase la presente Ordenanza a todas las Direcciones, Jefaturas y Departamentos Municipales, infórmese a Contraloría Regional IV Región.- Claudio Rentería Larrondo, Alcalde (S).- Glen Flores Owens, Secretario Municipal (S).
