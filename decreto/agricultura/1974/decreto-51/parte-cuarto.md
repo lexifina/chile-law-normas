@@ -1,0 +1,1 @@
+Cuarto: Sin perjuicio de lo dispuesto en el artículo anterior, la explotación de los bosques de la cuenca hidrográfica ubicada dentro de los terrenos que se declaran forestales, se regirá conforme a las normas del decreto supremo Nº 2.374, de 15 de Octubre de 1937, del Ministerio de Tierras y Colonización.

@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese. - Por la Junta de Gobierno.- AUGUSTO PINOCHET UGARTE, Comandante en Jefe del Ejército, Presidente de la Junta.- Sergio Crespo Montero, Comandante de Aviación (R), Ministro de Agricultura.- Oscar Bonilla Bradanovic, General de División, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Julio Salas Romo, Subsecretario de Agricultura.
