@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante el mes de agosto de 1996, la veda biológica establecida en el artículo 1° regirá en las aguas interiores de las Regiones X, XI y XII y al Oeste de las líneas de base recta entre los paralelos 43°16' L.S. y 47° L.S. y entre los paralelos 55° L.S. y 57° L.S.
