@@ -1,0 +1,1 @@
+Anótese y transcríbase a todas las reparticiones municipales, Servicio de Impuestos Internos, Secretaría Municipal, para su publicación en el Diario Oficial y confección del texto refundido, y pase a la Dirección de Rentas y Finanzas, para su conocimiento y fines consiguientes.- Joaquín Lavín Infante, Alcalde.- Alfredo Egaña Respaldiza, Secretario Municipal.
