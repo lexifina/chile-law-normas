@@ -1,0 +1,1 @@
+Suprímese, en el inciso primero del artículo 205 del Reglamento de Explotación de Servicios Eléctricos de Alumbrado y Fuerza Motríz, aprobado por decreto N.o 3,386, de 16 de Agosto de 1935, que fue modificado por el decreto N.o 417, de 30 de Enero de 1940, la frase "incluyendo la reposición de las ampolletas".
