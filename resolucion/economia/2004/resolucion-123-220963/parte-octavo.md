@@ -1,1 +1,0 @@
-Octavo No se podrá designar a ningún certificador que al momento de activar el servicio se encuentre atendiendo otra certificación. Lo anterior es sin perjuicio de poder efectuarla, si la nave que solicita el nuevo servicio desembarca en el mismo punto donde se encuentre asignado y la descarga se inicia una vez terminada la certificación que se encuentra en proceso.

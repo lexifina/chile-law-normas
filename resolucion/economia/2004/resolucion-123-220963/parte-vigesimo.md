@@ -1,1 +1,0 @@
-Vigésimo Si durante un mes la Entidad Auditora no ha prestado servicios de certificación y en consecuencia no ha utilizado los documentos del FORM-RMC, también deberá entregar el formulario antes señalado, en el plazo ya definido, con la inscripción en "SIN MOVIMIENTO".

@@ -1,1 +1,0 @@
-Décimo cuarto La certificación deberá estar refrendada por el nombre del certificador, número de la T.I.C., firma del certificador y timbre de la Entidad Auditora, sólo si está de acuerdo y comparte los valores y volúmenes desembarcados por cada especie y consignados en los apartados ya señalados.
