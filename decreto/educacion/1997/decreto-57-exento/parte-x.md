@@ -1,0 +1,1 @@
+Por Decreto Exento Nº 57 de fecha 21 de enero de 1997 del Ministerio de Educación, se reemplazaron a contar del año 1996, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Vipro Ltda., que fueron aprobadas por Resolución Exenta Nº 734 de 1983, rectificada por Resolución Exenta Nº 155 de 1986.
