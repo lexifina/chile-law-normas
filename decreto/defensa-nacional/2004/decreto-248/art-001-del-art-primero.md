@@ -1,0 +1,1 @@
+Artículo 1º.- El presente reglamento establece las normas sobre reconocimiento de naves y artefactos navales y de los certificados que deban otorgarse en cumplimiento de la legislación y reglamentación nacional, incluyendo los convenios internacionales, de los cuales el país es parte.
