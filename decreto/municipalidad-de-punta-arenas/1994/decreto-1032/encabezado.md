@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 1.112, DE 1993
+Núm. 1.032.- (Sección "B").- Punta Arenas, Agosto 04 de 1994.- Vistos: El antecedente N° 4901-14, recaído en Dictamen 015320 de 29 de Abril de 1994, de la Contraloría General de la República informando sobre consulta efectuada para la otorgación de patente de expendio de cerveza; Ord. 33.94 y 53.94 de la Sra. Abogado Externo; Ord. N° 79 de Julio 1° del año en curso del Sr. Director de Administración y Finanzas; Acuerdo N° 572 de la Sesión Ordinaria N° 71 del Concejo Municipal, de fecha 2 de Agosto de 1994; las atribuciones que me confieren los Arts. 56° y 115° inciso 2° de la Ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
