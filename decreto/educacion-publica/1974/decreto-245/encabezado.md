@@ -1,1 +1,3 @@
-(sin texto)
+Ministerio de Educación Pública REGLAMENTA APLICACION DEL DECRETO LEY N° 352, PUBLICADO EN EL DIARIO OFICIAL DE 23 DE MARZO DE 1974 (Publicado en el "Diario Oficial" N° 28.832, de 22 de abril de 1974).
+Núm. 245.- Santiago, 28 de Marzo de 1974.- Visto: lo dispuesto en el artículo 1° del decreto ley N° 352; la resolución N° 1.100, de 1974, de la Contraloría General de la República, y la facultad que me confiere el artículo 72°, N° 2, de la Constitución Política del Estado, Decreto:
+Apruébase el siguiente Reglamento que regirá las actividades, horarios y jornadas de trabajo del personal del Ministerio de Educación Pública que se desempeña en los establecimientos educacionales dependientes de las Direcciones de Educación Primaria y Normal, Secundaria y Profesional, y del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas.
