@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural y Recreativa Enrique Santos Discépolo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de Agosto de 1984 y 3 de Mayo de 1985, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
