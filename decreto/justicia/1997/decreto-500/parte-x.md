@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Científica Grupo Chileno de Materiales Dentales", que podrá usar indistintamente la sigla "S.C.G.CH.M.D", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de noviembre de 1996 y 2 de mayo de 1997, ambas otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín.
