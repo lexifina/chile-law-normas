@@ -1,0 +1,1 @@
+Artículo único.- Suspéndense por 90 días los cobros de patentes del número 224 del Cuadro Anexo N.o 2, de la ley N.o 11.704, sobre Rentas Municipales, a las empresas de recepción o remisión de carga o transportes de pasajeros o mercaderías por tierra.
