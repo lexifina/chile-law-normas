@@ -1,0 +1,3 @@
+SOBRE REMUNERACIONES DE AUTORIDADES DE GOBIERNO Y CARGOS CRITICOS DE LA ADMINISTRACION PUBLICA Y DA NORMAS SOBRE GASTOS RESERVADOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
