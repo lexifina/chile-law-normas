@@ -1,0 +1,8 @@
+CREA EL PARQUE NACIONAL DE TURISMO QUE SE DENOMINARA "ALBERTO M. DE AGOSTINI"
+Santiago, 22 de Enero de 1965.- Hoy se decretó lo que sigue:
+Núm. 80.- Visto: Lo manifestado por la Dirección General de Agricultura y Pesca, en su oficio N.o 489, de 4 de Marzo de 1964; lo informado por la Subsecretaría del Ministerio de Tierras y Colonización, en su oficio número 453, de 13 de Enero último; lo dispuesto en los artículos 10.o y 11.o, del decreto supremo número 4.363, de 30 de Junio de 1931, expedido por el Ministerio de Tierras y Colonización, que contiene el texto refundido de la Ley de Bosques, modificada por la ley N.o 15.066, de 14 de Diciembre de 1962; los D.F.L. números 294, de 5 de Abril de 1960 y 301, de 6 de Abril de 1960, orgánicos del Ministerio de Agricultura y de la Dirección General de Agricultura y Pesca, respectivamente, y
+Considerando:
+Que, conforme a lo establecido en el artículo 10.o de la Ley de Bosques, pueden crearse, en terrenos fiscales, "Parques Nacionales de Turismo", con el objeto de garantizar la vida de determinadas especies arbóreas y conservar la belleza del paisaje;
+Que, en diferentes lugares del territorio nacional, existen terrenos fiscales que reúnen las características para ser declarados "Parques Nacionales de Turismo";
+Que, entre dichos terrenos, se encuentra uno de singular belleza, por el conjunto natural y armónico de canales, fiordos, fauna y bosques con especies de gran valor, rodeados por el Monte Sarmiento y la Cordillera Darwin, terrenos ubicados en la comuna de Porvenir, departamento de Tierra del Fuego, provincia de Magallanes.
+Decreto:
