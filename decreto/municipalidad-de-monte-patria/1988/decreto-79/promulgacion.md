@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia IV Región de Coquimbo, Contraloría Regional de Coquimbo, Diario Oficial de la República, Departamento de Finanzas de Monte Patria, publíquese y archívese.- Mario Fdo. Villagra Mendoza, Alcalde.- María S. Pizarro Basadre, Secretaria Municipal y de Alcaldía.
