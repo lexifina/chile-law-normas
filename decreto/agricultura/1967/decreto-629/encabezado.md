@@ -1,0 +1,4 @@
+PROHIBE LA CORTA DE ARBOLES EN LOS TERRENOS QUE INDICA DE LOS PREDIOS QUE SEÑALA
+Santiago, 17 de Octubre de 1967.- Hoy se decretó lo que sigue:
+Núm. 629.- Vistos: lo manifestado por el Servicio Agrícola y Ganadero en su oficio Nº 3.255, de 21 de Septiembre y lo informado por la Dirección de Turismo, en oficio número 843, de 10 de Octubre, ambos del año en curso; los demás antecedentes adjuntos a esos oficios; el decreto supremo Nº 952, de 29 de Agosto de 1962, expedido por el Ministerio de Tierras y Colonización; lo dispuesto en el artículo 56º, de la Ley Nº 15.020, de 27 de Noviembre de 1962; el decreto supremo Nº 4.363, de 30 de Junio de 1931, del Ministerio de Tierras y Colonización, Ley de Bosques, modificado por la ley Nº 15.066, de 14 de Diciembre de 1962; el D.F.L. 294, de 5 de Abril de 1960 y la ley número 16.640, de 28 de Julio de este año,
+Decreto:
