@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 516, DE 1998, REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA SUBSECRETARIA DE PESCA
+Núm. 132.- Valparaíso, 31 de julio de 2003.- Vistos: las facultades conferidas en el artículo 32 Nº 8 de la Constitución Política de la República; la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley 18.834, Estatuto Administrativo; el D.S. Nº 1.825 de 1998, Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo; el D.S. Nº 516 de 1998, Reglamento Especial de Calificaciones del Personal de la Subsecretaría de Pesca,
+Decreto:
