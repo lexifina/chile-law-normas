@@ -1,5 +1,4 @@
-Apruébase la siguiente lista de peritos, para las Regiones del país que se indican, de entre los cuales se designarán los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio:
-I REGION
+Apruébase la siguiente lista de peritos, para las Regiones del país que se indican, de entre los cuales se designarán los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio: I REGION
 INGENIEROS:
 Carlos Bachler Stehr, ingeniero civil.
 Sergio Junemann Mardones, ingeniero civil.
@@ -9,67 +8,187 @@ Carlos Suspichiatti Zidarich, ingeniero civil.
 Luis E. Varela Pellicer, ingeniero civil químico.
 Gastón Torres Valdivieso, ingeniero civil de minas.
 ARQUITECTOS:
-José Miguel Calvo Gustavo Melillo Victor Bitar Teresa Sancho Oscar Weber Eduardo Carrasco
+José Miguel Calvo
+Gustavo Melillo
+Victor Bitar
+Teresa Sancho
+Oscar Weber
+Eduardo Carrasco
+Sergio Javier
+Yaksic Rojas, Rocío
+de Triana Carrera
+Gamonal, Pablo Marcelo
+Cavieres Silva,
+Jorge Lionel
+Figueroa Edwards,
+Gustavo Eduardo
+Sepúlveda Lioi,
+Osvaldo Gustavo
+Pazols Jirón,
+Eduardo Fernando
+Germán Téllez Cabrera
 II REGION
 CONSTRUCTORES CIVILES:
-Jorge Oyarzún Asun Yeric Yoma Yelavic
-Héctor Hugo Villegas González Guillermo Larraín Pavez Conrado Rodríguez Goyenechea Guillermo Tamblay Flores
+Jorge Oyarzún Asun
+Yeric Yoma Yelavic
+Héctor Hugo Villegas González
+Guillermo Larraín Pavez
+Conrado Rodríguez Goyenechea
+Guillermo Tamblay Flores
 INGENIEROS:
-Jorge Skorin Pancirov Antonio Skorin Pancirov Juan Music Tomiciv
-Iván Vladil Vargas Mario Shellmann Balacco Oscar Riesle Contrera
+Jorge Skorin Pancirov
+Antonio Skorin Pancirov
+Juan Music Tomiciv
+Iván Vladil Vargas
+Mario Shellmann Balacco
+Oscar Riesle Contrera
 ARQUITECTOS:
-Boris Vergara Ruiz Alejandro Bargsted Balcells Roberto escobar Llanos Sergio Puebla Leeson Leonora Román Latorre Alejandro Cresta Gouyou
+Boris Vergara Ruiz
+Alejandro Bargsted Balcells
+Roberto escobar Llanos
+Sergio Puebla Leeson
+Leonora Román Latorre
+Alejandro Cresta Gouyou
 III Y IV REGIONES
 INGENIEROS:
-Civil Estructural Hugo Céspedes Contreras Enrique Acuña Almeida Sergio Bordoli Vergara Sergio Troncoso Gutiérrez Arturo Valencia Ubilla Hugo Neumann Carmines Civil Mecánico:
-Sergio Verdugo Aguirre Juan Cortés Baird.
-Jaime Salom Villafranca Rafael Cáceres Alvarez Santiago Mascayano Melo
+Civil Estructural
+Hugo Céspedes Contreras
+Enrique Acuña Almeida
+Sergio Bordoli Vergara
+Sergio Troncoso Gutiérrez
+Arturo Valencia Ubilla
+Hugo Neumann Carmines
+Civil Mecánico:
+Sergio Verdugo Aguirre
+Juan Cortés Baird.
+Jaime Salom Villafranca
+Rafael Cáceres Alvarez
+Santiago Mascayano Melo
 CIVIL ELÉCTRICO:
-Antonio Serviño Arévalo Hebert Maclean Villumsen Vicente Rodríguez Orruño Wilhelm Wendt Glena Luis Cortés Maldonado Eugenio Basoalto Vergara
+Antonio Serviño Arévalo
+Hebert Maclean Villumsen
+Vicente Rodríguez Orruño
+Wilhelm Wendt Glena
+Luis Cortés Maldonado
+Eugenio Basoalto Vergara
 CIVIL QUÍMICO:
-Alejandro Sepúlveda Muñoz Alberto Prenafeta Ruiz Carlos Parra Acuña Ariel López Amaya
+Alejandro Sepúlveda Muñoz
+Alberto Prenafeta Ruiz
+Carlos Parra Acuña
+Ariel López Amaya
 Héctor Carranza Rivera
 CIVIL MINAS:
-José Valencia Arellano Antonio Schwarza Tellería Tomás Da Silva Mezic Gonzalo Castillo Olivares Ricardo Alvarez Fuentes
+José Valencia Arellano
+Antonio Schwarza Tellería
+Tomás Da Silva Mezic
+Gonzalo Castillo Olivares
+Ricardo Alvarez Fuentes
 CIVIL COMERCIAL:
-Pedro Ricci Ravera Domingo Oyharcabal Pérez Gonzalo García Sanhueza Jorge Burgueño Burgueño Pedro Huerta Gutiérrez Cecilia Valdés Soto
+Pedro Ricci Ravera
+Domingo Oyharcabal Pérez
+Gonzalo García Sanhueza
+Jorge Burgueño Burgueño
+Pedro Huerta Gutiérrez
+Cecilia Valdés Soto
 V REGION
 ARQUITECTOS:
-Jorge Moreau Lazo Osvaldo Muñoz Quintana Andrés Mc. Donald Hadida Luis Carvajal Pistono Juan Verschueren Rodríguez Graciela Ramos Correa Edmundo Bravo Ubilla María Isabel Ríos Marcuello Juana Díaz Silva Sergio Paravic Valdivia
+Jorge Moreau Lazo
+Osvaldo Muñoz Quintana
+Andrés Mc. Donald Hadida
+Luis Carvajal Pistono
+Juan Verschueren Rodríguez
+Graciela Ramos Correa
+Edmundo Bravo Ubilla
+María Isabel Ríos Marcuello
+Juana Díaz Silva
+Sergio Paravic Valdivia
 VI REGION
 INGENIEROS:
-Joaquín Seefeld Ribbeck Sergio Aguayo Cisterna Sergio Velasco Bello Eduardo Shonhaut Guendelman Daniel Rodríguez Calderón
+Joaquín Seefeld Ribbeck
+Sergio Aguayo Cisterna
+Sergio Velasco Bello
+Eduardo Shonhaut Guendelman
+Daniel Rodríguez Calderón
 Héctor Zuloaga Sánchez
 AGRÓNOMOS:
 Víctor Alamos Montero
-Raúl Amira Galán Jorge Concha Rodríguez Jorge Contesse Pinto Sergio Díaz Cruz Mario Díaz Valenzuela Patricio Estrada Uribe
+Raúl Amira Galán
+Jorge Concha Rodríguez
+Jorge Contesse Pinto
+Sergio Díaz Cruz
+Mario Díaz Valenzuela
+Patricio Estrada Uribe
 CONTRUCTORES CIVILES:
-Gaspar González Aravena Gonzalo Bunger Fuster Jaime Valenzuela Rollan Dennis Clark Reyes Florencio Carter Bertolotto Luis Carrasco Contreras Jorge Vigueras Guzmán Alejandro Padilla Henríquez
+Gaspar González Aravena
+Gonzalo Bunger Fuster
+Jaime Valenzuela Rollan
+Dennis Clark Reyes
+Florencio Carter Bertolotto
+Luis Carrasco Contreras
+Jorge Vigueras Guzmán
+Alejandro Padilla Henríquez
 ARQUITECTOS:
-María Antonieta del Valle Benavente Julio César Ríos Díaz René Corvalán Correa Juan Enrique García Casanello Arturo Patricio Toro Cristi Alejandro Enrique Sandoval Hernández
+María Antonieta del Valle Benavente
+Julio César Ríos Díaz
+René Corvalán Correa
+Juan Enrique García Casanello
+Arturo Patricio Toro Cristi
+Alejandro Enrique Sandoval Hernández
 VII REGION
 INGENIEROS CIVILES:
-Renato Guerra Estévez Juan Andalaft Jezam Carlos Sottolichio Díaz
-Héctor Muro de la Fuente Hugo Villarroel Urbina Ignacio Ruis García
+Renato Guerra Estévez
+Juan Andalaft Jezam
+Carlos Sottolichio Díaz
+Héctor Muro de la Fuente
+Hugo Villarroel Urbina
+Ignacio Ruis García
 COMERCIALES:
-Javier Fernández Rodríguez Antonio Abasolo Jiménez René Ramírez Valenzuela Arnoldo Sánchez Muñoz Marcelo Gaete Gaete Moisés Falcón Alvear
+Javier Fernández Rodríguez
+Antonio Abasolo Jiménez
+René Ramírez Valenzuela
+Arnoldo Sánchez Muñoz
+Marcelo Gaete Gaete
+Moisés Falcón Alvear
 AGRÓNOMOS:
 Emilio Kort Micaly
 Iván Correa Opazo
 ARQUITECTOS:
-Pedro Barros Donoso Jaime Molina Donoso
+Pedro Barros Donoso
+Jaime Molina Donoso
 VII REGION
 ARQUITECTOS:
-Boris Aptecar González Jaime García Molina Ricardo Hempel Holzapfel Luis Soto Abarca Gerardo Valverde Vildósola Roberto Vildósola Toledo
+Boris Aptecar González
+Jaime García Molina
+Ricardo Hempel Holzapfel
+Luis Soto Abarca
+Gerardo Valverde Vildósola
+Roberto Vildósola Toledo
 CONSTRUCTORES CIVILES:
-Luis Abarzúa Ceballos José M. Gálvez Alegría Sergio Labarca Garrido
+Luis Abarzúa Ceballos
+José M. Gálvez Alegría
+Sergio Labarca Garrido
 IX REGION
 INGENIEROS:
-Roberto Gesche Robert Leopoldo Rathgeb Dunner José Méndez Manríquez Eliseo Carrasco Blazquez Pablo Sánchez Díaz Hugo Osorio Vidal
+Roberto Gesche Robert
+Leopoldo Rathgeb Dunner
+José Méndez Manríquez
+Eliseo Carrasco Blazquez
+Pablo Sánchez Díaz
+Hugo Osorio Vidal
 ARQUITECTOS:
-Alejandro Burucker Valenzuela Mario Gutiérrez Truan Pablo Reidel Wanner Gerardo Rendel Augant Mario Tillería Torres Alejandro Bruna Lagos
+Alejandro Burucker Valenzuela
+Mario Gutiérrez Truan
+Pablo Reidel Wanner
+Gerardo Rendel Augant
+Mario Tillería Torres
+Alejandro Bruna Lagos
 CONSTRUCTORES CIVILES:
-Mario Molina Ramwell Enrique Vallete de la Harpe José H. Díaz Villegas Roberto Pizarro Wolf Elso Bahamonde Neumann Hernán Montenegro Pereira
+Mario Molina Ramwell
+Enrique Vallete de la Harpe
+José H. Díaz Villegas
+Roberto Pizarro Wolf
+Elso Bahamonde Neumann
+Hernán Montenegro Pereira
 X REGION
 INGENIEROS
 Hernán Arnes Valencia, ingeniero civil.
