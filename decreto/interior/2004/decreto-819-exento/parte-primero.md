@@ -1,0 +1,1 @@
+Artículo primero: Declárase Duelo Oficial en la II Región de Antofagasta, durante tres días, a contar de esta fecha, con motivo del fallecimiento del Gobernador de la Provincia de El Loa, don Francisco Segovia Rojas.
