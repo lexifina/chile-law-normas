@@ -19,7 +19,7 @@ Bases técnicas
 1.1. Atribución de Sub-bandas
 1.1.1. Servicio Móvil Terrestre
 Modo de Operación Tipo de Operación Banda (MHz.)
-Simplex (*) Bases y Móviles 471,425 - 472,400
+Simplex (*) Bases y Móviles 471,425 - 472,975
 Simplex Bases y Móviles 474,000 - 474,250
 Simplex Bases y Móviles 489,775 - 490,975
 Simplex Bases y Móviles 497,000 - 498,975
@@ -41,7 +41,7 @@ MHz.) (**) Fija 489,000 - 489,750
 499,000 - 499,750
 (**) Sólo se harán asignaciones en este rango, si no existe factibilidad en los rangos (484,775 - 486,975) y (494,775 - 496,975).
 1.2. Canalización
-La canalización a emplear en las bandas indicadas en el punto 1.1. será de 25 KHz.
+La canalización a emplear en las bandas indicadas en el punto 1.1.1., podrá ser de 25 KHz o 12,5 KHz.
 1.3. Anchura de banda de las Emisiones
 El ancho de banda de las emisiones estará limitado a un máximo de 16 KHz.
 1.4. Tipo de modulación de la portadora
@@ -72,7 +72,7 @@ Los equipos deberán cumplir con las siguientes especificaciones mínimas:
 - Estaciones de base, fijas y móviles: 70 dB
 - Estaciones portátiles: 60 dB
 - Rechazo de espúreas, productos de intermodulación y frecuencia imagen
-- Estaciones de base, fijas y móviles: 70 dB
+- Estaciones de base, fijas y móviles:70 dB
 - Estaciones portátiles: 60 dB
 CAPITULO III
 Disposiciones varias
