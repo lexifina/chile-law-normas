@@ -1,0 +1,2 @@
+ARTICULO 1° TRANSITORIO Dentro del plazo de un año, contado desde el 3 de diciembre de 1970, los suplementeros asegurados como tales podrán solicitar el reintegro de las imposiciones que hubieren retirado o girado de las demás Cajas de Previsión Social.
+Este reintegro se hará de acuerdo con las normas de la ley 10.986 y sus modificaciones posteriores y producirá todos los efectos previstos en ella.
