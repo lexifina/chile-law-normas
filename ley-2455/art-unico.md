@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Durante el año 1911, la gratificacion de que disfrutan los empleados de policía de Santiago a virtud de la lei núm. 2,276 de 5 de Marzo de 1910, se considerará, para todos los efectos legales, que forma parte del sueldo de estos mimos empleados.
