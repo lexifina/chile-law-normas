@@ -1,0 +1,1 @@
+Artículo 5°.- Habrá socios fundadores y socios activos. Serán socios fundadores los que firman el acta de constitución de la corporación. Serán socios activos los que se incorporen a _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ , con posterioridad al acto de constitución de la institución.

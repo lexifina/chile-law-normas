@@ -1,0 +1,1 @@
+Artículo 26.- En su primera sesión el directorio procederá a designar por mayoría de votos, de entre sus componentes y en votación secreta: un presidente; un vicepresidente; un secretario general; un prosecretario y un tesorero. Los miembros restantes tendrán el carácter de directores.

@@ -1,0 +1,1 @@
+Artículo 22.- La institución será dirigida y administrada por un directorio compuesto de un presidente, un vicepresidente, un secretario general, un prosecretario, un tesorero y _ _ _ _ _ _ _ directores. El directorio durará dos años en sus funciones.
