@@ -1,0 +1,1 @@
+Desígnase, a contar del 4 de marzo de 2002 y por un período de dos años, a don Carlos Figueroa Serrano, como representante del Presidente de la República ante el Consejo de la Editorial Jurídica de Chile.
