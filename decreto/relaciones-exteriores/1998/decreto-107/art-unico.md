@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el "Convenio Internacional sobre Cooperación, Preparación y Lucha Contra la Contaminación por Hidrocarburos, 1990" y su Anexo, adoptados el 30 de noviembre de 1990; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
