@@ -1,0 +1,2 @@
+Artículo primero: Introdúcese la siguiente modificación al decreto exento Nº 8, del Ministerio del Interior, de fecha 8 de enero de 1999:
+''Autorízase al Sr. Alcalde de la I. Municipalidad de Linares para usar privativamente en el desempeño de su cargo el vehículo individualizado en el artículo único del mencionado decreto, el cual podrá guardar en su domicilio particular debiendo adoptar los resguardos procedentes''.
