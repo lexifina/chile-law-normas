@@ -1,0 +1,1 @@
+Artículo 2.o Los certificados de competencia para la enseñanza a que se refiere el artículo 2.o de la presente ley se harán obligatorios, a contar del 4.o año de su promulgación en el "Diario Oficial".

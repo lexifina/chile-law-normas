@@ -1,0 +1,1 @@
+Artículo 3.o Concédese a la Universidad Técnica "Federico Santa María", de Valparaíso, y a la Universidad de Concepción una subvención anual extraordinaria ascendente a la suma de $ 4.000.000 para cada una.
