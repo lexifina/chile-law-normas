@@ -1,1 +1,0 @@
-Por decreto MOP Nº 1.129, de 30 de abril de 1999, se expropió el lote de terreno Nº 3, superficie 39 m2., rol de avalúo 239-42, comuna de Villa Alegre, para la obra Ruta 5 Tramo Talca - Chillán: ''Pasarela Nº 5 La Finca'', Séptima Región y se acordó el valor de indemnización con su propietaria Inés del C. Avilés Obreque, ascendente a la cantidad de $236.322.
