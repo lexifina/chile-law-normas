@@ -1,0 +1,6 @@
+ARTICULO 2° TRANSITORIO Los asegurados como suplementeros que se incorporen a este régimen antes del 2 de abril de 1972 y que dentro de ese lapso cumplieren 45 ó 55 años de edad, según se trate de mujeres u hombres, respectivamente, tendrán drecho a obtener el reconocimiento de los servicios que hubieren prestado como suplementeros con anterioridad al 1° de abril de 1971.
+En ningún caso podrán reconocerse, en virtud de este artículo, períodos superiores a diez años.
+Para los efectos de este reconocimiento de servicios, los interesados integrarán la imposición del 15% a que se refiere la letra a) del artículo 11° de este reglamento, con el interés del 6% anual.
+El Servicio de Seguro Social podrá otorgar un préstamo para el integro de las correspondientes imposiciones en la forma y condiciones establecidas en la ley 10.986.
+Corresponderá al Servicio de Seguro Social calificar la procedencia de este reconocimiento, de acuerdo con el mérito de los antecedentes.
+De la resolución que dicte el Servicio podrá reclamarse ante la Superintendencia de Seguridad Social dentro del plazo de 30 días corridos, contado desde la notificación personal o por carta certificada hecha al interesado, todo ello sin perjuicio de las demás facultades que correspondan a la Superintendencia de acuerdo con la ley 16.395.
