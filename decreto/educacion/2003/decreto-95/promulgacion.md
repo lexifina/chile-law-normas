@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- JOSE MIGUEL INSULZA SALINAS, Vicepresidente de la República.- Javier Etcheberry Celhay, Ministro de Educación (S).- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Lo saluda atentamente a Ud., Patricio Vilaplana Barberis, Subsecretario de Educación (S).
