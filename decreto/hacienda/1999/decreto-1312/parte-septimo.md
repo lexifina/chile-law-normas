@@ -1,0 +1,1 @@
+Artículo séptimo: La Dirección de Aprovisionamiento del Estado llevará un listado actualizado de antecedentes de aquellas personas naturales o jurídicas, chilenas o extranjeras que manifiesten su voluntad de participar como proveedores del Sistema de Información de Compras y Contratación Pública, el cual estará disponible para los usuarios de dicho Sistema.
