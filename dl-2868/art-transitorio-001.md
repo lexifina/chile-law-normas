@@ -1,0 +1,1 @@
+Artículo 1°- La descripción específica de los límites de las comunas del país, establecidos en el presente decreto ley, será determinada y definida, por una sola vez, mediante decreto supremo expedido a través del Ministerio del Interior, previa proposición de la Comisión Nacional de la Reforma Administrativa.
