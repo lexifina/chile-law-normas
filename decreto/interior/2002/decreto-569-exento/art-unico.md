@@ -1,4 +1,4 @@
-Artículo único: Autorízase la circulación en horas inhábiles y días sábado en la tarde, domingo y festivos al vehículo de la Intendencia Regional del Bío Bío que a continuación se individualiza, exento de usar el disco distintivo que señala el artículo 3º del decreto ley Nº 799, de 1974:
+Artículo único: Autorízase la circulación en horas inhábiles y días sábado en la tarde, domingo y festivos al vehículo del Gobierno Regional de la Región del Bío Bío que a continuación se individualiza, exento de usar el disco distintivo que señala el artículo 3º del decreto ley Nº 799, de 1974:
 - Vehículo : Station Wagon
 - Marca : Hyundai
 - Modelo : H-1 Automático
