@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Sitio Histórico de la Avenida José Domingo Cañas Nº 1367, ubicado entre las calles República de Israel y Capitán Fuentes, de la comuna de Ñuñoa, provincia de Santiago, Región Metropolitana, formado por el polígono A, B, C, D, A, según se indica en plano adjunto, que forma parte del presente decreto.
