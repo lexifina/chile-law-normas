@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el recinto de la Estación de los Ferrocarriles de Pichilemu, comuna de Pichilemu, provincia Cardenal Caro, VI Región del Libertador General Bernardo O'Higgins, según croquis que se adjunta.
