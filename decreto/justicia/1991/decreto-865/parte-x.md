@@ -1,0 +1,4 @@
+1.- Contratase en el Servicio de Gendarmería de Chile, a contar del 16 de abril y hasta el 31 de diciembre de 1991, prorrogándose automáticamente cada año, hasta que opere una causal legal de cesación de funciones, a don Raúl Luis Vieira Soto, como Directivo, grado 4° de la Escala Unica de Sueldos, contrato adscrito.
+2.- Este contrato se realiza en el mismo grado e igual remuneración que el cargo que ocupaba el Sr. Soto, al momento de optar por permanecer en un cargo adscrito; se garantizan todos los derechos que le correspondían al momento de dejar de pertenecer a la planta, como tope de escalafón, bienios y cualesquiera otros, que lo beneficien en razón de su pertenencia a tal planta.
+3.- El contrato señalado en el artículo 1°, constituirá dotación adicional en el Servicio.
+4.- El gasto que represente la aplicación de lo dispuesto en el presente decreto, se imputará al Item que corresponda del Presupuesto vigente de Gendarmería de Chile.
