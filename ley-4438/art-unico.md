@@ -1,0 +1,2 @@
+"Artículo único.- Concédese a la viuda e hija del ex procurador de causas fiscales de la Delegación Fiscal de Salitreras, don Alejo Lepé, una pensión de cuatro mil ochocientos pesos anuales.
+El gasto que importe el cumplimiento de esta ley, se imputará al ítem 01, del Capítulo "Contribuciones Generales de Protección Social", del Ministerio de Hacienda, en que se consulta la suma de veintiséis millones quinientos mil pesos para jubilaciones, pensiones, montepíos, etc."
