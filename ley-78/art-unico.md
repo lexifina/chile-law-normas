@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la corporacion denominada "Asociacion de Artesanos de Valparaiso" el permiso requerido por el artículo 556 del Código Civil para que pueda conservar por treinta años la propiedad de un bien raiz que tiene adquirido en la calle del Hospital en la ciudad de Valparaiso.
