@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Lomas de Rodelillo" Limitada, de Valparaíso, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada cooperativa, en los términos contenidos en la escritura pública de fecha 10 de Abril de 1989, extendida ante el Notario Público Titular de la Cuarta Notaría de Santiago, don Eduardo Pinto Peralta.
