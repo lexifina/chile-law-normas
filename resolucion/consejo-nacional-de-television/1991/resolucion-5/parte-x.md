@@ -1,0 +1,1 @@
+Modifícase la Resolución No. 6 de este Consejo, de fecha 14 de Febrero de 1990, en el sentido de que el plazo de iniciación de servicio de la estación de radiodifusión televisiva de que es concesionaria la solicitante, se aumenta en 120 días, no pudiendo éste exceder, en consecuencia, del día 29 de Julio de 1991.
