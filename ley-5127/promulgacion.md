@@ -1,0 +1,1 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguele y llévese a efecto como ley de la República.- Santiago, veinte de Mayo de mil novecientos treinta y dos.- JUAN E. MONTERO.- L. Gaspar Mora S.
