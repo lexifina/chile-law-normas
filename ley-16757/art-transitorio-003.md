@@ -1,0 +1,1 @@
+Artículo transitorio.- Las situaciones reguladas por los contratos válidamente celebrados y actualmente vigentes, continuarán rigiéndose por sus disposiciones por el plazo de un año contado desde la vigencia de esta ley.
