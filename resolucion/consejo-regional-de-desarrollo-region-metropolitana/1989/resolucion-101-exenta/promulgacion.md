@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese a la I. Municipalidad de Pudahuel y publíquese.- Carlos Carvallo Yáñez, Brigadier General, Intendente Regional, Presidente del COREDE Metropolitano.- Magdalena Palumbo Ossa Abogado, Secretaria Ejecutiva, Consejo Regional de Desarrollo, Región Metropolitana
