@@ -1,0 +1,2 @@
+1) Pónese término, a contar del 13 de enero de 1986, a la designación del Capitán de Navío AB señor Francisco Sanz Soto, como Miembro de la Primera Comisión Legislativa, hecha mediante resolución exenta No. 5, de 25 de abril de 1984, a fin de que cumpla la destinación dispuesta por la Dirección General del Personal de la Armada.
+2) Nómbrase, a contar del 14 de enero de 1986, Miembro de la Primera Comisión Legislativa al Capitán de Navío don Raúl Zamorano Triviño.
