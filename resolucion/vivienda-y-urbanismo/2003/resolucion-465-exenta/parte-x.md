@@ -1,19 +1,12 @@
 Llámese en la II Región a postulación Séptimo llamado año 2003 a Subsidio habitacional viviendas progresivas D.S. Nº 140 (V y U) 1990, modalidad privada, primera etapa, segunda etapa y Chile Barrio, alternativas individual y/o colectiva a todos aquellos interesados que reúnan los requisitos y acreditación exigidas por la ley, en los plazos y alternativas siguientes:
-Oferta 1 Programa Privado Viviendas Progresivas
-Primera Etapa
-Monto subsidio individual hasta 150 U.F. con renuncia a
-segunda etapa; postulación: individual o colectiva.
+Oferta 1 Programa Privado Viviendas Progresivas Primera Etapa
+Monto subsidio individual hasta 150 U.F. con renuncia a segunda etapa; postulación: individual o colectiva.
 Ahorro mínimo: 8 UF; disponibilidad de sitio propio.
 Oferta 2 Programa de Viviendas Progresivas Segunda Etapa
-Monto subsidio individual: 18 UF o 35 UF; postulación:
-Individual o colectiva. Ahorro mínimo: 5 UF.
-Oferta 3 Programa Privado de Viviendas Progresivas Chile
-Barrio
-Monto subsidio individual: Hasta 150 UF I Etapa, con
-renuncia a II Etapa. Postulación: individual o
-colectiva; disponibilidad sitio propio; Ahorro: 8 UF;
-Requisito especial: estar incluido en el Programa Chile
-Barrio Regional.
+Monto subsidio individual: 18 UF o 35 UF; postulación: Individual o colectiva. Ahorro mínimo: 5 UF.
+Oferta 3 Programa Privado de Viviendas Progresivas Chile Barrio
+Monto subsidio individual: Hasta 150 UF I Etapa, con renuncia a II Etapa. Postulación: individual o colectiva; disponibilidad sitio propio; Ahorro: 8 UF;
+Requisito especial: estar incluido en el Programa Chile Barrio Regional.
 Recursos Disponibles: Total 29.730 UF.
 Subsidio I Etapa: 21.000 UF
 Subsidio II Etapa: 30 UF.
