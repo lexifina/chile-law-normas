@@ -1,0 +1,1 @@
+Artículo Unico.- Desígnase Contralor de la Central Nacional de Informaciones, a contar del 01 de Enero de 1988, a don Julio Miguel Maturana Badilla, quien por razones de buen servicio deberá asumir sus funciones impostergablemente en la fecha indicada sin esperar la total tramitación del presente decreto.
