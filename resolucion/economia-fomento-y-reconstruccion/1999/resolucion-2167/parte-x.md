@@ -1,0 +1,1 @@
+Por resolución Nº 2.167, de 18 de octubre de 1999, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110087, presentada por HUMBERTO JOSE FISCHER LLOP, para operar un centro de cultivo ubicado en Canal Bynon, sector norte de la Isla Jorge-2, comuna de Cisnes, provincia de Aysén, XI Región.
