@@ -1,0 +1,1 @@
+Por resolución Nº 2.193, de 21 de octubre de 1999 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95110134, presentada por ALDO RUBEN OYARZUN NIETO, para operar un centro de cultivo ubicado al noreste de Isla Leucayec, canal El Manzano, comuna de Guaitecas, provincia de Aysén, XI Región.
