@@ -1,7 +1,6 @@
 ARTICULO 2° El encasillamiento de los profesores se
 regirá por las reglas que a continuación se señalan:
-1) El personal docente superior de la enseñanza prebásica, básica, diferencial y media, será
-encasillado en el grado del artículo 24 que corresponda al cargo que sirve en los establecimientos ya reclasificados y gozará del derecho a reconocimiento de asignación bienal por los años de servicios que tenga en el sector público, con un máximo de hasta 30 años.
+1) El personal docente superior de la enseñanza prebásica, diferencial y media será encasillado discrecionalemnte en los escalafones a que se refiere el artículo 24, con la asignación de antigüedad que le corresponda a los años de servicios que tenga en el sector público, con un máximo de hasta 30 años.
 2) El personal docente propiamente tal será encasillado según las reglas indicadas en los números
 siguientes, en un determinado grado y con el número de bienios que le corresponda.
 Los años de servicios computables para estos efectos son los efectivos que tenga en el sector público.
@@ -236,7 +235,7 @@ remuneración correspondiente a la fracción de jornada:
 Jornada parcial actual (Horas pedagógicas)
 De 1 a 6 horas
 De 7 a 10 horas
-De 11 a 18 horas
+De 13 a 18 horas
 De 19 a 24 horas
 De 25 a 30 horas
 De 31 a 36 horas
