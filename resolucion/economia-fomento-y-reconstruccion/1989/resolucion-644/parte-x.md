@@ -1,0 +1,6 @@
+Por resolución No. 644, de 7 de Junio de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Juan Alvaro Olivares Cárcamo, R.U.T. No. 9.450.747-2, domiciliado en Quenuir, Comuna de Maullín, calle A. Prat S/N, X Región, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga Gracilaria, en río Quenuir, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 15.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1394 y la Carta del Instituto Hidrográfico de la Armada No. 702:
+Vértice A Latitud 41° 33' 52,00" S Longitud 73° 40' 50,00" W
+Vértice B Latitud 41° 33' 52,00" S Longitud 73° 40' 47,00" W
+Vértice C Latitud 41° 33' 56,00" S Longitud 73° 40' 50,00" W
+Vértice D Latitud 41° 33' 56,00" S Longitud 73° 40' 47,00" W El alga húmeda será adquirida de centros de cultivo autorizados.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
