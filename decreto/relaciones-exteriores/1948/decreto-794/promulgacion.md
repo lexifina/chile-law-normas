@@ -1,0 +1,1 @@
+Dado en la Sala de mí Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los veintisiete días del mes de Octubre del año mil novecientos cuarenta y ocho. - GABRIEL GONZALEZ VIDELA. - Germán Riesco E.
