@@ -1,0 +1,2 @@
+Y teniendo presente que el Congreso Nacional ha desechado las observaciones formuladas a los artículos 1.o, 6.o y 7.o del proyecto de ley que precede e insistido en la aprobación de los mismos, de acuerdo con el artículo 54 de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
+Santiago, doce de Diciembre de mil novecientos sesenta y dos.- SOTERO DEL RIO GUNDIAN.- Hugo Gálvez Gajardo.
