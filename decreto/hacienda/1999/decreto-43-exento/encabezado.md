@@ -1,0 +1,3 @@
+AMPLIA LISTA DE PERITOS PARA LA V REGION DE VALPARAISO
+Núm. 43 exento.- Santiago, 10 de febrero de 1999.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del decreto ley Nº 2.186, de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo de Hacienda Nº 692, de 1978; el decreto supremo de Interior Nº 976, de 1995, que modificó el decreto supremo Nº 654, de 1994, de ese mismo Ministerio; la resolución Nº 520, de 1996, que fijó el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992, de la Contraloría General de la República; el oficio ord. Nº 4-011, de 6 de enero de 1999, del señor Intendente de la V Región Valparaíso,
+D e c r e t o:
