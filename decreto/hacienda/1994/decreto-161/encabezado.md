@@ -1,0 +1,2 @@
+OTORGA PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA QUINTA FERIA INTERNACIONAL DE LA CONSTRUCCION
+Núm. 161 exento.- Santiago, 11 de Noviembre de 1994.- Vistos: la solicitud de la Sociedad Nacional de Agricultura, de fecha 10 de Octubre de 1994, y estos antecedentes, y lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, Decreto:
