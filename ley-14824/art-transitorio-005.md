@@ -1,0 +1,1 @@
+Artículo 5.o Libérase de todo derecho, impuesto y gravamen que afecte a la importación de maquinarias y materiales necesarios para las obras de construcción de puertos y atracaderos para ferryboats, aprobadas por el Ministerio de Obras Públicas, y que unan la provincia de Chiloé con la provincia de Llanquihue".
