@@ -1,0 +1,1 @@
+Asígnase las funciones de Jefe de la División de Fiscalización de la I Dirección Regional Iquique, al Directivo IX grado 10° don José Heriberto Ibáñez Campos, RUT. N° 5.435.945-4, a contar desde el 29 de Enero de 1989.
