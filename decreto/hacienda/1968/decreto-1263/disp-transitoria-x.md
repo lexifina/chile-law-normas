@@ -1,0 +1,1 @@
+Artículo transitorio.- El empréstito obligatorio a que se refiere el artículo 2º del presente decreto, que se haya debido aplicar sobre impuestos cuyo pago se hubiere hecho exigible antes de la publicación de este decreto en el Diario Oficial, deberá enterarse en arcas fiscales a más tardar el 31 de Julio de 1968.
