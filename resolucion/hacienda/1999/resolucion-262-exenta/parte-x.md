@@ -1,0 +1,2 @@
+Los Directores de la I; III; IV; V; VII; IX; X; XI; XII; XIV; XV; y XVI Direcciones Regionales, han dictado, respectivamente, las resoluciones exentas Nºs 189 de 23.06.99; Nº 17 de 23.06.99, Nº 61 de 24.06.99; Nº 1.060 de 23.06.99; Nº 978 de 23.06.99, Nº 262 de 23.06.99; Nº 375 de 23.06.99; Nº 377 de 23.06.99; Nº 595 de 23.06.99;
+Nº 64 de 23.06.99; Nº 2.323 de 24.06.99 y Nº 9 de 23.06.99, prorrogando la vigencia hasta el 31 de julio de 1999, de las resoluciones y certificados vigentes, dictados al amparo de las Res. Nº Ex. 2.379/98 y Res. Nº Ex. 2.705/98.-
