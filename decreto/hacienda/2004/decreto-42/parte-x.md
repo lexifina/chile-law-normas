@@ -1,0 +1,2 @@
+1.- Derógase el número 2 del decreto supremo del Ministerio de Hacienda Nº 223, publicado en el Diario Oficial de 7 de abril de 1994.
+2.- Desígnase a don José De Gregorio Rebeco, RUT Nº 7.040.498-2 Vicepresidente del Consejo y del Banco Central de Chile, como Gobernador Suplente, en representación del Gobierno de Chile, ante el Fondo Monetario Internacional, en reemplazo de don Jorge Marshall Rivera.
