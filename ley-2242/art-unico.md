@@ -1,0 +1,1 @@
+ARTICULO UNICO. El Secretario de la Intendencia de Santiago, disfrutará, ademas del sueldo correspondiente a su empleo, de una asignacion anual de tres mil pesos para arriendo de casa i gastos de representacion.
