@@ -1,0 +1,1 @@
+Anótese, comuníquese al Señor Intendente de la Xa. Región de Los Lagos, publíquese en el Diario Oficial de la República, transcríbase a las Oficinas Municipales, dése difusión a través de las Instituciones de la Comuna, dése cumplimiento y archívese.- Adriana Kehr Fontanna, Alcalde.- Gladis Henríquez Pérez, Secretaria Municipal.
