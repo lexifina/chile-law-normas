@@ -1,79 +1,79 @@
-TITULO PRELIMINAR Del Personal del Ministerio de Defensa Nacional y de las Fuerzas Armadas.
-TITULO I "De la Carrera Profesional"
-Capítulo I "Clasificación y grados"
-Párrafo 1 "De los Oficiales"
-Párrafo 2 "Del Cuadro Permanente y de Gente de Mar"
-Párrafo 3 "De los Empleados Civiles"
-Párrafo 4 "Especialidades y Títulos"
-Capítulo II "Ingreso"
-Párrafo 1 "Disposiciones Comunes"
-Párrafo 2 "De los Oficiales"
-Párrafo 3 "Del Cuadro Permanente y de Gente de Mar"
-Párrafo 4 "De los Empleados Civiles"
-Capítulo III "Ascensos"
-Párrafo 1 "Disposiciones Comunes"
-Párrafo 2 "De los Oficiales"
-A. Disposiciones Comunes
-B. Ejército
-C. Armada
-1.- Oficiales de Línea
-2.- Oficiales de los Servicios
-D. Fuerza Aérea
-1.- Oficiales de Línea
-2.- Oficiales de los Servicios
-Párrafo 3 "Del Cuadro Permanente y de Gente de Mar"
-Párrafo 4 "De los Empleados Civiles"
-Capítulo IV "Antigüedad, Mando y Sucesión de Mando"
-Párrafo 1 "Antigüedad"
-A.- De los oficiales
-B.- Del Cuadro Permanente y de Gente de Mar
-Párrafo 2 "Mando y Sucesión de Mando"
-Capítulo V "Calificaciones"
-Párrafo 1 "Disposiciones Comunes"
-Párrafo 2 "Juntas de Selección"
-Párrafo 3 "Juntas de Apelaciones"
-Párrafo 4 "Formación del Escalafón de Complemento y de la Lista Anual de Retiros"
-Párrafo 5 Junta de Selección para el Ascenso de Oficiales Superiores
-Párrafo 6 "Junta de Selección Extraordinaria de Oficiales"
-Capítulo VI "Accidentes y Enfermedades Derivadas del Servicio"
-TITULO II "De los Beneficios"
-Capítulo I "Sueldos"
-Capítulo II "Bonificaciones, Asignaciones, Sobresueldos, Gratificaciones y otros Beneficios"
-Párrafo 1 "Bonificaciones, Asignaciones y Beneficios Comunes a todo el Personal"
-Párrafo 2. "Sobresueldos"
-Párrafo 3 "Gratificaciones Especiales"
-Capítulo III "Otros Beneficios y Derechos"
-Párrafo 1 "Asistencia Médica"
-Párrafo 2 "Casas Fiscales"
-Párrafo 3 "Vestuario, Equipo y Alimentación"
-Párrafo 4 "Beneficios y Derechos Especiales"
-Capítulo IV "Sueldos Superiores"
-Capítulo V "Edecanes del Congreso Nacional"
-TITULO III "De las Comisiones en el extranjero"
-Capítulo I "Naturaleza de las Comisiones"
-Capítulo II "Derechos del Personal"
-Capítulo III "Remuneraciones"
-TITULO IV "De las Obligaciones, Prohibiciones, Incompatibilidades, Responsabilidades y Cauciones"
-Capítulo I Obligaciones y Prohibiciones
-Capítulo II "Incompatibilidades"
-Capítulo III "Responsabilidades"
-Capítulo IV "Cauciones"
-@
+TITULO PRELIMINAR Del Personal del Ministerio de Defensa Nacional y de las Fuerzas Armadas. (DEROGADO)
+TITULO I "De la Carrera Profesional" (DEROGADO)
+Capítulo I "Clasificación y grados" (DEROGADO)
+Párrafo 1 "De los Oficiales" (DEROGADO)
+Párrafo 2 "Del Cuadro Permanente y de Gente de Mar" (DEROGADO)
+Párrafo 3 "De los Empleados Civiles" (DEROGADO)
+Párrafo 4 "Especialidades y Títulos" (DEROGADO)
+Capítulo II "Ingreso" (DEROGADO)
+Párrafo 1 "Disposiciones Comunes" (DEROGADO)
+Párrafo 2 "De los Oficiales" (DEROGADO)
+Párrafo 3 "Del Cuadro Permanente y de Gente de Mar" (DEROGADO)
+Párrafo 4 "De los Empleados Civiles" (DEROGADO)
+Capítulo III "Ascensos" (DEROGADO)
+Párrafo 1 "Disposiciones Comunes" (DEROGADO)
+Párrafo 2 "De los Oficiales" (DEROGADO)
+A. Disposiciones Comunes (DEROGADO)
+B. Ejército (DEROGADO)
+C. Armada (DEROGADO)
+1.- Oficiales de Línea (DEROGADO)
+2.- Oficiales de los Servicios (DEROGADO)
+D. Fuerza Aérea (DEROGADO)
+1.- Oficiales de Línea (DEROGADO)
+2.- Oficiales de los Servicios (DEROGADO)
+Párrafo 3 "Del Cuadro Permanente y de Gente de Mar" (DEROGADO)
+Párrafo 4 "De los Empleados Civiles" (DEROGADO)
+Capítulo IV "Antigüedad, Mando y Sucesión de Mando" (DEROGADO)
+Párrafo 1 "Antigüedad" (DEROGADO)
+A.- De los oficiales (DEROGADO)
+B.- Del Cuadro Permanente y de Gente de Mar (DEROGADO)
+Párrafo 2 "Mando y Sucesión de Mando" (DEROGADO)
+Capítulo V "Calificaciones" (DEROGADO)
+Párrafo 1 "Disposiciones Comunes" (DEROGADO)
+Párrafo 2 "Juntas de Selección" (DEROGADO)
+Párrafo 3 "Juntas de Apelaciones" (DEROGADO)
+Párrafo 4 "Formación del Escalafón de Complemento y de la Lista Anual de Retiros" (DEROGADO)
+Párrafo 5 Junta de Selección para el Ascenso de Oficiales Superiores (DEROGADO)
+Párrafo 6 "Junta de Selección Extraordinaria de Oficiales" (DEROGADO)
+Capítulo VI "Accidentes y Enfermedades Derivadas del Servicio" (DEROGADO)
+TITULO II "De los Beneficios" (DEROGADO)
+Capítulo I "Sueldos" (DEROGADO)
+Capítulo II "Bonificaciones, Asignaciones, Sobresueldos, Gratificaciones y otros Beneficios" (DEROGADO)
+Párrafo 1 "Bonificaciones, Asignaciones y Beneficios Comunes a todo el Personal" (DEROGADO)
+Párrafo 2. "Sobresueldos" (DEROGADO)
+Párrafo 3 "Gratificaciones Especiales" (DEROGADO)
+Capítulo III "Otros Beneficios y Derechos" (DEROGADO)
+Párrafo 1 "Asistencia Médica" (DEROGADO)
+Párrafo 2 "Casas Fiscales" (DEROGADO)
+Párrafo 3 "Vestuario, Equipo y Alimentación" (DEROGADO)
+Párrafo 4 "Beneficios y Derechos Especiales" (DEROGADO)
+Capítulo IV "Sueldos Superiores" (DEROGADO)
+Capítulo V "Edecanes del Congreso Nacional" (DEROGADO)
+TITULO III "De las Comisiones en el extranjero" (DEROGADO)
+Capítulo I "Naturaleza de las Comisiones" (DEROGADO)
+Capítulo II "Derechos del Personal" (DEROGADO)
+Capítulo III "Remuneraciones" (DEROGADO)
+TITULO IV "De las Obligaciones, Prohibiciones, Incompatibilidades, Responsabilidades y Cauciones" (DEROGADO)
+Capítulo I Obligaciones y Prohibiciones (DEROGADO)
+Capítulo II "Incompatibilidades" (DEROGADO)
+Capítulo III "Responsabilidades" (DEROGADO)
+Capítulo IV "Cauciones" (DEROGADO)
+@ (DEROGADO)
 TITULO V "Del Término de la Carrera"
 Capítulo I "Generalidades"
-Capítulo II "Causales de Retiro"
-Párrafo 1 "De los Oficiales"
-Párrafo 2 "De los Empleados Civiles"
-Párrafo 3 "Del Personal del Cuadro Permanente y de Gente de Mar"
-Párrafo 4 "Del Personal Femenino"
-Párrafo 5 "De los Profesores Civiles"
-Párrafo 6 "De los Obreros a Jornal"
-Párrafo 7 "Renuncia al Empleo"
+Capítulo II "Causales de Retiro" (DEROGADO)
+Párrafo 1 "De los Oficiales" (DEROGADO)
+Párrafo 2 "De los Empleados Civiles" (DEROGADO)
+Párrafo 3 "Del Personal del Cuadro Permanente y de Gente de Mar" (DEROGADO)
+Párrafo 4 "Del Personal Femenino" (DEROGADO)
+Párrafo 5 "De los Profesores Civiles" (DEROGADO)
+Párrafo 6 "De los Obreros a Jornal" (DEROGADO)
+Párrafo 7 "Renuncia al Empleo" (DEROGADO)
 Capítulo III "Pensión de Retiro"
 Párrafo 1 "Derecho a Pensión"
-Párrafo 2 "Servicios Computables"
+Párrafo 2 "Servicios Computables" (DEROGADO)
 Párrafo 3 "Determinación del Monto"
 Capítulo IV "Montepío"
 Capítulo V "Desahucio"
 TITULO VI "Disposiciones Complementarias"
-ARTICULOS TRANSITORIOS
+ARTICULOS TRANSITORIOS (DEROGADO)
