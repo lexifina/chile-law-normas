@@ -1,1 +1,0 @@
-Artículo transitorio.- Sin perjuicio de lo dispuesto en las normas permanentes de este decreto, los alumnos y las alumnas de educación básica y media, durante el año escolar 1996, podrán usar el uniforme escolar aprobado por Decreto Supremo de Educación N° 161 de 1979, sin necesidad de autorización alguna.
