@@ -1,0 +1,1 @@
+Artículo único.- A contar de la vigencia de este decreto ley, las referencias que la ley Nº 5.248, hace al Intendente de la Provincia y a la Intendencia deberán entenderse hechas al Gobernador Provincial y a la Gobernación, respectivamente.
