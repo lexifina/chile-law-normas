@@ -1,0 +1,1 @@
+Prorrógase la designación de Abogado Provincial al señor Fernando Aníbal Pinto Miranda, RUT 8.386.170-2 desde el 13 al 30 de Mayo de 1987, para que continúe desempeñándose en las provincias que comprende la jurisdicción de la I Región.
