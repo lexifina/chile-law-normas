@@ -1,0 +1,1 @@
+MODIFICA DECRETO SUPREMO N° 211, DE 1991 Núm. 328.- Santiago, 26 de Diciembre de 1994.- Visto: Lo dispuesto por el Decreto Supremo N° 211 de 1991, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, D e c r e t o:
