@@ -1,0 +1,3 @@
+APRUEBA LAS BASES ADMINISTRATIVAS, BASES TECNICAS Y ANEXOS QUE REGIRAN LA LICITACION PUBLICA QUE INDICA
+Secc. 1ª Núm. 1.755 .- Las Condes, 6 de mayo de 2004.- Vistos y teniendo presente: lo dispuesto en los artículos 36, 37, 56 y 63, de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado, sistematizado y actualizado fue fijado por el DFL 1 Nº 19.704 del 27 de diciembre 2001 del Ministerio del Interior; lo dispuesto en el decreto alcaldicio Secc. 1ª Nº 128 del 17 de enero 2001, y en uso de las facultades que me confiere el decreto alcaldicio Secc. 1ª Nº 3.257 de 15 de diciembre 2000,
+D e c r e t o:
