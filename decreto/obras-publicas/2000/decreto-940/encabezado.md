@@ -1,0 +1,7 @@
+DECLARA CAMINO NACIONAL AL TRAZADO DE LA RUTA 9 EN LA CIUDAD DE PUNTA ARENAS
+Núm. 940.- Santiago, 30 de marzo de 2000.- Vistos: El DFL MOP Nº850, de 1997, que fija el texto refundido, coordinado y sistematizado de la ley Nº15.840, Orgánica del Ministerio de Obras Públicas y del DFL Nº206, de 1960, Ley de Caminos; el decreto MOP Nº556 de 1969, que establece normas para la numeración de caminos.
+Considerando:
+Que el decreto MOP Nº399 de 1994, declaró camino público a las vías urbanas que allí se señalan, en la XII Región de Magallanes y Antártica Chilena.
+Que es necesario declarar Camino Nacional dicha ruta que corresponde a la Ruta 9, originalmente establecida por el decreto MOP Nº556 de 1969.
+Que es necesario confirmar el rol de la Ruta 9.
+D e c r e t o:
