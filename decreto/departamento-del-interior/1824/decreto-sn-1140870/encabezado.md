@@ -1,0 +1,3 @@
+SUJECION DE LOS REGULARES AL DIOCESANO.
+Santiago, Agosto 16 de 1824.
+Desde que Chile efectuó su separacion de la España, las Ordenes de Regulares quedaron en una especie de acefalia por la incomunicacion con sus Jenerales; y el Gobierno Supremo se vió a cada momento distraido de sus altas atenciones por tener que injerirse en sus disputas claustrales. Tampoco era posible abandonarlos asímismos, porque la moralidad y el sosiego de los pueblos se turbaba frecuentemente en sus ruidosos capítulos, y componiendo una parte de la sociedad no le era posible prescindir de su conocimiento. Para evitar en lo sucesivo la repeticion de algunos desórdenes que han aflijido sobremanera al Gobierno, ha acordado, oido al Gobernador de esta Diócesis, decretar lo que sigue:
