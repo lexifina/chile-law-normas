@@ -1,2 +1,0 @@
-1. Déjase sin efecto la resolución Nº 1.270 de 1997, estableciéndose que todas las partidas de carne que se importen a Chile desde países con Fiebre Aftosa deben cumplir con el máximo de 3% de grasa de cobertura, de acuerdo a la resolución Nº 2.004 de 1992.
-2. Autorízase a partir de esta fecha sólo el ingreso, desde países con Fiebre Aftosa, de carne bovina desosada en cortes, excluyéndose la carne picada, la carne molida y las hamburguesas.
