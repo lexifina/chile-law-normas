@@ -1,6 +1,6 @@
 # Decreto 2693 de 1933, Ministerio de Justicia: FIJA TEXTO DEFINITIVO DE LA LEY 5,145, DE 21 DE MARZO DE 1933, QUE DETERMINA JURISDICCION A CORTES DE APELACIONES, NUMERO DE MIEMBROS DE LAS QUE CONSTAN DE UNA SALA, ETC., MODIFICADA POR LA 5,203, DE 18 DE JULIO DEL MISMO AÑO, Y DEL DECRETO LEY 363, DE 17 DE MARZO DE 1925, ORGANICO DE LOS JUZGADOS DE LETRAS DE MENOR CUANTIA, REEMPLAZA ARTICULOS 37 Y 39, AGREGA INCISOS AL ARTICULO 769 DEL CODIGO DE PROCEDIMIENTO CIVIL, Y MODIFICA ARTICULO 12 DEL DECRETO CON FUERZA DE LEY 253, DE 20 DE MAYO DE 1931, QUE APLICA AL PODER JUDICIAL LA NUEVA DIVISION ADMINISTRATIVA.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=19115&idVersion=1933-11-21>
-- Date: 1933-11-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de noviembre de 1933 (1933-11-21); publicada en el Diario Oficial el 21 de noviembre de 1933, promulgada el 14 de noviembre de 1933)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=19115&idVersion=1939-09-22>
+- Date: 1939-09-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de septiembre de 1939 (1939-09-22))
 - Text layer: html
 - Units: 20
