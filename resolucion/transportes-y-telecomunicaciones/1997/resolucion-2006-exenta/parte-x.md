@@ -1,0 +1,2 @@
+1º Amplíase el plazo señalado en el resuelvo primero de la resolución exenta Nº 496 de fecha 19 de junio de 1997, que fija el primer período de capacitación obligatorio del personal de conducción de vehículos que presten servicios de transporte público, urbano, remunerado de pasajeros, mediante buses, en vías concesionadas de la ciudad de Santiago hasta el día 28 de febrero de 1998.
+2º Asimismo, se amplía el plazo establecido en el resuelvo segundo de la misma resolución hasta el 31 de marzo de 1998.
