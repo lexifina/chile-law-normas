@@ -1,0 +1,1 @@
+Artículo cuarto.- Todo expediente sobre constitución de una feria regida por la ley 7,094 deberá ser informado en definitiva al Ministerio de Hacienda por la Dirección General del Crédito Prendario y de Martillo, señalando si a su juicio procede o no otorgar el permiso de funcionamiento.
