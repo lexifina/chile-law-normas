@@ -1,0 +1,1 @@
+Artículo 3.o Se autoriza al Presidente de la República para refundir en un solo texto las disposiciones de la presente ley con las del Código del Trabajo, y dar a estas últimas la numeración correlativa".
