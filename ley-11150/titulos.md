@@ -1,4 +1,4 @@
-TITULO I Del objeto de la Ley Dirección de Pavimentación
+TITULO I Del objeto de la Ley Municipalidad de Santiago
 Del Pago de las Obras.
 TITULO II De los permisos para romper la calzada. -Disposiciones relativas a las vías férreas
 TITULO III De la conservación de los pavimentos de las calzadas y aceras y de las vías férreas
