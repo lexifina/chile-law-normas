@@ -1,1 +1,0 @@
-Artículo Décimo: El Ministerio de Minería deberá informar al Servicio de Impuestos Internos los precios de referencia y precios de paridad, antes del último día hábil de la semana de su fijación, para el efecto establecido en el artículo 19 de este Reglamento.

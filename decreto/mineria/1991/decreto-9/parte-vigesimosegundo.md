@@ -1,3 +1,0 @@
-Artículo vigesimosegundo: El precio de paridad y los precios de referencia se fijarán, y los impuestos y créditos específicos que correspondan se calcularán, por primera vez, dentro de la semana en que se publique la Ley. Estos valores regirán a partir del primer día de la semana siguiente.
-Para todos los efectos establecidos en la Ley y el presente Reglamento se entenderá que el primer día de la semana es el día Lunes de la semana respectiva.
-Tratándose de medidas que perderían su oportunidad o estarían dispuestas a desvirtuarse si no se aplican inmediatamente, determínase que el presente decreto tendrá trámite extraordinario de urgencia.
