@@ -1,0 +1,1 @@
+Artículo 5° transitorio.- Los dependientes del comercio contratados con anterioridad a la fecha en que entre en vigencia la presente ley, deberán ajustarse a las normas generales sobre jornada de trabajo que en ésta se establecen; pero, el tiempo trabajado sobre la jornada menor antes establecida se pagará proporcionalmente con remuneración ordinaria.

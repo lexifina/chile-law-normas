@@ -1,0 +1,1 @@
+Artículo 11 transitorio.- Los trabajadores actualmente contratados que, a la fecha de vigencia de la presente ley, tengan un feriado anual superior al establecido en el Título VII de este cuerpo legal conservarán ese derecho, limitado al número de días que a esa fecha les corresponda de acuerdo a las normas por las cuales se regían.
