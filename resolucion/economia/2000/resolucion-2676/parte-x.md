@@ -1,8 +1,0 @@
-Por resolución Nº 2.676, de 20 de diciembre de 2000, de esta Subsecretaría, autorízase a PESQUERA PLAYA BLANCA S.A., para sustituir la nave ''Inger Hildur'', por una nave en construcción, cuyas características náuticas son las siguientes:
-Eslora total 46,0 m
-T.R.G. (Internacional) 430,0
-Capacidad de bodega 600,0 m3
-Arte de pesca Cerco y trampa
-La nave individualizada podrá operar en el área marítima de la III y V Regiones, por fuera del área de reserva artesanal, donde podrá capturar con cerco los recursos Anchoveta, Sardina española y Jurel.
-Autorízase para ampliar actividades pesqueras con la nave reemplazante, en el área marítima que se indica, por fuera del área de reserva artesanal, donde podrá capturar los siguientes recursos hidrobiológicos: a) En el área marítima de la III y IV Regiones, con cerco: Agujilla, Anchoa blanca Engraulis nasus, Bacaladillo, Caballa, Cojinoba del norte, Dorado, Machuelo; b) En el área marítima de la I Región, con trampa: Camarón nailon y Langostino amarillo; c) En el área marítima de la I y II Regiones, con trampa: Calamar; d) En el área marítima de la I a la III Regiones, con trampa: Anguila; f) En el área marítima de la I a IV Regiones, con trampa: Centolla Lithodes santolla, Centolla Neolithodes diomedeae, Centolla Lithodes wiracocha, Centolla Lithodes panamensis, Centollón Paralomis granulosa, Centollón del norte Paralomis papillata, Centollón del norte Paralomis longipes, Congrio colorado, Congrio dorado, Congrio negro, Jibia.
-Déjase sin efecto las resoluciones Nº 282 de 1993, Nº 915 de 1995 y Nº 206 de 2000, todas de esta Subsecretaría, en virtud de lo dispuesto en la presente resolución.
