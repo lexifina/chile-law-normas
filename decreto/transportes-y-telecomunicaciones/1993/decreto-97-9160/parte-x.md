@@ -1,0 +1,3 @@
+1. Autorízase a don Raúl Bermann Gold, Cédula de Identidad y RUT. N° 3.462.475-5, para transferir a la sociedad "Comunicaciones Bermann S.A." RUT N° 96.357.000-7, la concesión de Servicio Público de Radiocomunicación Buscapersona, que le fuera otorgada por Decreto Supremo N° 76 de fecha 14 de Abril de 1981, del Ministerio de Transportes y Telecomunicaciones.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3. Será obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que le sean aplicables, atendida la calidad de concesionaria que adquirirá.
