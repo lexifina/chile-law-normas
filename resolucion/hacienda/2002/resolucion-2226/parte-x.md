@@ -1,0 +1,2 @@
+1.- Desígnase al Abogado don Marcelo Alejandro Lagos Vodanovic, RUT 8.902.192-8, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de las provincias de Arica y Parinacota.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la I Región.
