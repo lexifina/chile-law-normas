@@ -1,0 +1,1 @@
+Artículo quinto: El monto del subsidio del arancel de Prueba de Aptitud Académica podrá alcanzar hasta un monto de $17.500 (diecisiete mil quinientos pesos) por estudiante, pudiendo beneficiar a un total aproximado de 15.000 alumnos.

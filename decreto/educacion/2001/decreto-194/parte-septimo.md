@@ -1,0 +1,1 @@
+Artículo séptimo: La Secretaría Ministerial de Educación respectiva dictará una resolución mediante la cual individualizará a los alumnos beneficiarios y el establecimiento educacional al que pertenecen, acompañando en cada caso los antecedentes de los alumnos seleccionados, conforme a las instrucciones que se impartirán desde el Nivel Central del Ministerio de Educación.

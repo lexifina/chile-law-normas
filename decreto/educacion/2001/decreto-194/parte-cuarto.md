@@ -1,0 +1,2 @@
+Artículo cuarto: El Secretario Regional Ministerial respectivo seleccionará los beneficiarios de acuerdo con los antecedentes de postulación y los estudios de focalización que se manejen en los Municipios y organismos públicos de la Región.
+El resultado de la selección será comunicado a través de los Departamentos Provinciales de Educación a los Directores de los Establecimientos Educacionales que presentaron solicitudes, quienes a su vez deberán realizar la notificación correspondiente al alumno o apoderado beneficiario.
