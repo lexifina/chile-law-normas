@@ -1,0 +1,2 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA REGION METROPOLITANA Núm. 2.496.- Santiago, 30 de noviembre de 1995.- Visto: Los antecedentes adjuntos, el Decreto N° 2355 de 1994 del Ministerio de Salud, lo dispuesto en el Artículo 75° de la Ley N° 18.834, lo establecido en el Artículo 18 del Decreto Supremo N° 42, de 1986, del Ministerio de Salud, y lo señalado en el N° 108 del Artículo 1 del Decreto Supremo N° 654 de 1994 del Ministerio del Interior.
+D e c r e t o:
