@@ -1,0 +1,1 @@
+Artículo vigésimo 9°: Los residuos sólidos de establecimientos comerciales e industriales que no sean retirados por la Municipalidad, podrán ser llevados al vertedero de basura, previa solicitud y pago de los derechos que correspondan, por parte de los interesados.

@@ -1,0 +1,1 @@
+Artículo vigésimo 4°: Los vecinos deberán hacer entrega de la basura domiciliaria, al momento de pasar el vehículo recolector, en recipientes o bolsas que cumplan con lo establecido en el capítulo III. Los recipientes deberán guardarse inmediatamente después de vaciados.

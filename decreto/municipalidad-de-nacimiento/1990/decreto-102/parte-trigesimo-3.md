@@ -1,0 +1,1 @@
+Artículo trigésimo 3°: La fiscalización en cuanto al control y cumplimiento de las normas de la presente Ordenanza, será ejercida por Carabineros de Chile e Inspectores Municipales, quienes efectuarán las correspondientes denuncias al Juzgado de Policía Local, para su conocimiento y sanción.

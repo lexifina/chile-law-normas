@@ -1,0 +1,1 @@
+Artículo trigésimo 5°: Las bolsas a emplearse para el depósito de basuras, conforme se indica en la presente Ordenanza, no podrán ser transparentes y deben ser de aquellas destinadas para este fin, de acuerdo a las normas vigentes.

@@ -1,0 +1,1 @@
+Artículo décimo: El barrido de cualquier local comercial o vivienda no podrá efectuarse hacia el exterior, ni depositarse la basura resultante en la acera, cuneta o calzada, sino que deberá depositarse junto a la basura domiciliaria.

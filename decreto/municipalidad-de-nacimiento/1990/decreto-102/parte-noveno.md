@@ -1,0 +1,1 @@
+Artículo noveno: Se prohíbe quemar papeles, hojas o desperdicios tanto en la vía pública como en sitios eriazos, predios particulares y, en general en el sector comprendido dentro del límite urbano, salvo que se disponga de sistemas como calderas u otros debidamente autorizados por la Municipalidad.

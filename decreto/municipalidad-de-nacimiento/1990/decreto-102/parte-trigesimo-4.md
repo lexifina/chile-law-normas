@@ -1,0 +1,1 @@
+Artículo trigésimo 4°: En caso de reincidencia, en menos de 3 meses de la infracción a las normas establecidas en la presente Ordenanza, deberá aplicarse el máximo de sanción establecida, esto es de una Unidad Tributaria Mensual.
