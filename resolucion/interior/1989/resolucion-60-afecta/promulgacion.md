@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- "Por orden del Sr. Presidente de la República", Hernán Sudy Pinto, Intendente Regional de Tarapacá.- Rosa Amelia Theoduloz Dell'Aquila, Secretaria - Abogado Intendencia Regional de Tarapacá.
