@@ -1,0 +1,2 @@
+Artículo 2: Se definirán como taxis colectivos, los vehículos que de acuerdo a la normativa vigente cumplan con los requisitos exigidos por el Ministerio de Transportes y Telecomunicaciones y se encuentren debidamente inscritos en el registro.
+Estos se clasificarán de acuerdo al tipo de servicio que presten, como urbano o rural, y la respectiva categoría se asumirá de acuerdo a la inscripción del troncal. Las líneas autorizadas en cualquiera de las modalidades, no podrán prestar servicios mediante sus variantes, en categorías que no concuerden con la del troncal.
