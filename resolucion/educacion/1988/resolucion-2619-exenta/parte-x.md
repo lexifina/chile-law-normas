@@ -1,0 +1,1 @@
+Artículo único: Cancélase la personalidad jurídica a la Universidad Adolfo Ibáñez atributo adquirido con fecha 30 de noviembre de 1987 y eliminase del Registro de Universidades en el cual se encuentra inscrita bajo el folio C No. 7.
