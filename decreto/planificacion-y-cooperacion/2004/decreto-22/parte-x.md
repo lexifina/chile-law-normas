@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Juan Luis Marín Claro, al cargo de integrante del Consejo del Fondo Nacional de la Discapacidad, en representación del "Club Real de Sordos de La Reina", a contar del 2 de enero de 2004.
