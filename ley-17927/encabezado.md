@@ -1,0 +1,3 @@
+CONSIDERA A LOS AGENTES POSTALES SUBVENCIONADOS DE LOS SERVICIOS DE CORREOS Y TELEGRAFOS DENTRO DEL PERSONAL QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
