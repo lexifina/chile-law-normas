@@ -1,0 +1,1 @@
+Publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las reparticiones municipales para su aplicación.- Teresa Stark Ortega, Alcaldesa.- Juan Jara Jara, Secretario Municipal.
