@@ -1,0 +1,1 @@
+1.- Modificase el decreto exento N° 509, de 26 de Septiembre de 1984, que autoriza a la Corporación para la Nutrición Infantil, paya efectuar una colecta el día 15 de Marzo de 1965 en el sentido que ésta se realizará el día 21 de Junio de 1985.
