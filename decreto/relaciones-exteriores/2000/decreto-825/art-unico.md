@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Noveno Protocolo Adicional al Acuerdo de Complementación Económica con Bolivia Nº 22, suscrito el 23 de diciembre de 1997 por los Gobiernos de las Repúblicas de Chile y Bolivia, por el cual adoptan diversas medidas relativas a normalización; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
