@@ -1,6 +1,6 @@
 # Decreto 2566 de 1998, Ministerio de Obras Públicas: DECLARA NORMAS OFICIALES DE LA REPUBLICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=129284&idVersion=1999-01-11>
-- Date: 1999-01-11 (LeyChile (BCN), versión «Texto Original» vigente desde el 11 de enero de 1999 (1999-01-11); publicada en el Diario Oficial el 11 de enero de 1999, promulgada el 11 de diciembre de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=129284&idVersion=2000-04-27>
+- Date: 2000-04-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de abril de 2000 (2000-04-27))
 - Text layer: html
 - Units: 4
