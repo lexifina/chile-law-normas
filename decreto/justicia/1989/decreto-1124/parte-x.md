@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Jubilados y Montepiadas de la Caja de la Marina Mercante", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 04 de marzo de 1987 y 28 de octubre y 07 de agosto de 1989, otorgadas ante el Notario Público de Coquimbo, don Oscar Suárez Alvarez.
