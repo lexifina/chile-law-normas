@@ -1,0 +1,3 @@
+REVOCA DESIGNACION, FACULTADES Y ATRIBUCIONES OTORGADAS Y DESIGNA A NUEVO JEFE REGIONAL DEL SERVICIO MEDICO LEGAL DE LA III REGION Y DELEGA FACULTADES QUE INDICA
+Núm. 846 exenta.- Santiago, 29 de junio de 2001.- Vistos: Las facultades que me confieren el artículo 12º letras a), c) y e) del D.F.L. Nº 196 de 1960; los artículos 12º, 13º y 15º, letras d) y h) del D.S. Nº 427 de 1943; Ley y Reglamento Orgánico del Servicio Médico Legal; las facultades delegadas en las resoluciones Nº 1.139 del 23.10.2000 y 1.345 del 04.12.2000; lo establecido en el artículo 43º de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado y lo prevenido en la resolución Nº 520 de la Contraloría General de la República,
+R e s u e l v o:
