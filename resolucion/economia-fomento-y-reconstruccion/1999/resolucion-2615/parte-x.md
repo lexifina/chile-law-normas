@@ -1,0 +1,1 @@
+Suspéndase transitoriamente, a contar del 1 de enero del año 2000 y hasta el 31 de diciembre del año 2004, ambas fechas inclusive, la inscripción en el Registro Artesanal de la I a la XII Regiones, en todas sus categorías, en la sección pesquería del recurso Erizo Loxechinus albus, por mantenerse esta pesquería en el estado de plena explotación en dichas regiones.
