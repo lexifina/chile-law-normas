@@ -1,0 +1,1 @@
+A) Apruébase el siguiente Reglamento sobre la administración y distribución de fondos destinados a la ejecución de un Plan Habitacional para los obreros de la Empresa Portuaria de Chile en cumplimiento a lo dispuesto por los artículos 7º inciso 13º de la ley Nº 16.250 y 21º de la ley N.o 16.464.
