@@ -1,0 +1,1 @@
+ART. ADICIONAL. No son comprendidos en la reforma los que durante la guerra de la independencia hubiesen estado en servicio de la Nacion, y en cualquier tiempo, o por cualquiera causa hayan servido a los enemigos, aunque despues hayan abjurado sus bandera y se hallen en el ejército de la República.
