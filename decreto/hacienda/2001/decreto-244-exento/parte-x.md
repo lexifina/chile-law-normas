@@ -1,0 +1,1 @@
+Déjanse sin efecto las sobretasas arancelarias, aplicadas como medidas de salvaguardia a la importación de Trigo clasificado en la Subpartida Arancelaria 1001.9000, y de Harina de Trigo clasificada en la Partida Arancelaria 1101.0000, establecidas por el decreto de Hacienda Nº 9 exento, de 2000, prorrogadas por decreto de Hacienda Nº349, de 2000.
