@@ -1,0 +1,1 @@
+Artículo único.- Acéptase a contar del 12 de marzo de 1990, la renuncia voluntaria presentada por don Radoslav Razmilic Vlahovic como representante del Presidente de la República ante la Junta Directiva de la Universidad de Antofagasta.
