@@ -1,3 +1,0 @@
-FIJA PLAZO PARA LOS EFECTOS DE QUE LAS FARMACIAS REMITAN RECETAS CHEQUES A LOS SERVICIOS DE SALUD
-Núm. 41 exenta.- Santiago, 21 de Enero de 1985.- Visto: Lo dispuesto en el artículo 22 del decreto supremo N° 405, de 02 de Noviembre de 1983, del Ministerio de Salud y sus modificaciones, que aprueba el Reglamento de Productos Psicotrópicos; en el artículo 22 del decreto supremo N° 404, de 02 de Noviembre de 1983, del mismo Ministerio y sus modificaciones que aprueba el Reglamento de Estupefacientes; en la resolución N° 1.050, de 1080, de la Contraloría General de la República y las facultades que me confiere el decreto ley N° 2.763, de 1979, dicto la siguiente,
-Resolución:
