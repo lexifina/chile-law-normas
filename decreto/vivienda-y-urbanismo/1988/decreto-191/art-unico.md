@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo único del DS No. 105 (V. y U.), de 1980 , en su texto fijado por DS No. 160 (V. y U.), de 1983, en el sentido de reemplazar la locución "que regula el DS No. 86 (V. y U.), de 1983, o de las subvenciones municipales contenidas en la Ley No. 18.138.", por la expresión "o de subvenciones o ayudas en cualesquiera de los sistemas habitacionales que operan a través de los SERVIU o de las Municipalidades. ".
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
