@@ -18,8 +18,7 @@ i) Una línea "a" de 2,5 m. de largo, localizada a lo largo de la línea central
 ii) Una línea "Y", cuya longitud está dada por la tabla, localizada sobre el borde de la calzada más cercano de la calle prioritaria, a partir de su intersección con el eje central de la vía no prioritaria, y desarrollada en la dirección contraria al tránsito de esta vía.
 iii) Una línea recta que une los extremos de las líneas antes mencionadas si la vía prioritaria tuviere doble sentido del tránsito se deberá construir este triángulo separadamente para cada sentido del tránsito, debiéndose cumplir este criterio para los dos triángulos.
 iv) En la figura 2.4 se detalla la forma de medir y localizar las líneas antes mencionadas.
-v) Las distancias "Y" están definidas en el cuadro DISTANCIAS "Y' DE VISIBILIDAD EN
-INTERSECCIONES PRIORITARIAS
+v) Las distancias "Y" están definidas en el cuadro DISTANCIAS "Y' DE VISIBILIDAD EN INTERSECCIONES PRIORITARIAS
 ________________________________
 VELOCIDAD LIMITE DISTANCIA
 MINIMA DE
@@ -43,7 +42,7 @@ La señal "PARE" tiene la forma de un octágono regular, su dimensión es de 0.6
 Deberá ser colocada en el lugar inmediatamente próximo al punto en que los vehículos deban detenerse y permitir al conductor buena visibilidad de la otra vía.
 2.2.1.2. Ceda el Paso (R-2)
 Indica a los conductores que la enfrenten que deberán ceder el paso a los vehículos que circulan por la arteria a la cual se aproximan no teniendo necesidad de detenerse si en el flujo vehicular por dicha arteria existe un espacio suficiente para cruzarla o para incorporarse a éste.
-Color: Fondo blanco con orla roja. El ancho de la orla deberá ser 1/10 de la altura cuando hay una leyenda inscrita en el interior del triángulo y en caso contrario deberá ser 1/6 de la altura empleada.
+Color: Fondo blanco con orla roja. El ancho de la orla deberá ser 1/10 del lado cuando hay una leyenda inscrita en el interior del triángulo y en caso contrario deberá ser 1/6 del lado.
 La leyenda es opcional en el interior del triángulo, de manera de explicar el significado de la señal. La que puede eliminarse a medida que el usuario vaya comprendiendo su propósito.
 Esta señal deberá ser instalada en todos los casos en que la visibilidad está restringida, aplicando el criterio de visibilidad antes descrito; también en rampas de accesos a vías expresas y autopistas en que no existan pistas de aceleración.
 2.2.1.3. Alto Niños (R-3)
@@ -64,8 +63,9 @@ Se empleará para indicar al conductor que no podrá virar a la derecha en el pu
 2.2.2.1.3. No Virar en U (R-6)
 Sirve para indicar al conductor que no podrá dar media vuelta (viraje en 180°).
 Se empleará en arterias cuando por los altos volúmenes vehiculares de la calzada de sentido contrario y el pequeño radio de giro, pueda ocasionar entorpecimiento a los flujos de tránsito o generar accidentes.
-2.2.2.1.4. No Adelantar (R-7)
-Será utilizada para indicar la prohibición de adelantar a otro vehículo. Esta señal rige para todo tipo de vehículo, y sirve para complementar la demarcación del eje de calzada con línea continua que indica no adelantar.
+2.2.2.1.4. No Adelantar (R-7) y No Sobrepasar (R-7a)
+La señal No adelantar será utilizada para indicar la prohibición de esta maniobra mediante la cual un vehículo se sitúa delante de otro y otros que le antecedan, traspasando el eje de la calzada. Esta señal rige para todo tipo de vehículos, y sirve para complementar la demarcación del eje de calzada con línea continua que indica no adelantar.
+La señal No Sobrepasar será utilizada para indicar la prohibición de efectuar la maniobra mediante la cual un vehículo pasa a otro u otros que circulan en el mismo sentido sin traspasar el eje de la calzada. Esta señal rige para todo tipo de vehículos y debe instalarse en aquellos lugares en que sea peligroso ejecutar esta maniobra o cuando razones de seguridad lo hagan necesario.
 2.2.2.1.5. No Cambiar de Pista (R-8)
 Será instalada para indicar al conductor que no podrá cambiar de la pista por la cual va circulando. Se debe usar muy ocasionalmente y sólo cuando existan razones extremadamente justificadas.
 Deberá ser usada con leyenda "NO CAMBIAR PISTA".
@@ -108,9 +108,9 @@ En zonas donde exista simultáneamente congestión peatonal y vehicular es prefe
 2.2.3. Señales de Restricción
 2.2.3.1. Velocidad Máxima (R-21 a)
 Será utilizada para indicar la velocidad máxima a la que los vehículos podrán circular.
-Su instalación requiere de un estudio previo de la vía a la cual se le restringe la velocidad, considerando tipo de calzada, diseño de la misma, uso del suelo del sector adyacente, etc.
+Se empleará para indicar un aumento o una disminución en el límite de velocidad establecido por la Ley de Tránsito. Su instalación requiere de un estudio previo de la vía o parte de ella en la cual se utilice, el cual se elaborará conforme a los criterios contenidos en el Capítulo VIII: ''Definición de Velocidades Máximas.
 La limitación de velocidad no es el único medio para disminuir los accidentes del tránsito, por lo tanto, el uso de limites de velocidad que van a ser sobrepasados permanentemente por los conductores, ya sea porque el diseño de la vía o las condiciones operacionales del tránsito lo permiten, no es aconsejable.
-Además la señal (R-21 a) podrá utilizarse cuando se requiera indicar un aumento en el límite de velocidad.
+Los límites de velocidad que se establezcan deberán ser expresados en múltiplos de 10 km/h.
 2.2.3.2. Velocidad Mínima (R-21 b)
 Se utilizará para reglamentar la velocidad mínima de circulación e impedir que se conduzca un vehículo a una velocidad tan baja que impida el desplazamiento normal y adecuado de ésta.
 Para el caso de vías de varias pistas en las cuales existen diferentes reglamentaciones de velocidad, podrá colocarse una placa sobre cada pista indicando la velocidad mínima, por medio de leyenda colgante.
