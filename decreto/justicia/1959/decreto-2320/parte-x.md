@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica al "Círculo de ex Alumnos de la Escuela de Grumetes Mil Novecientos Treinta", con domicilio en Valparaíso.
+2.o Apruébanse los estatutos por los cuales se ha de regir el citado círculo, en los términos de que dan constancia las escrituras públicas otorgadas ante los notarios de Valparaíso, don Jorge Alemparte Jiménez y don Rafael L. Barahona Stahr, con fechas veinticuatro de Junio de mil novecientos cincuenta y ocho y dos de Marzo de mil novecientos cincuenta y nueve, respectivamente.
+3.o Declárase que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social a personas que no sean socios del círculo.
