@@ -1,0 +1,7 @@
+ESTABLECE CUOTA GLOBAL ANUAL DE CAPTURA DEL RECURSO BACALAO DE PROFUNDIDAD EN AREA DE PESCA QUE INDICA Núm. 680.- Santiago, 18 de Noviembre de 1993.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en su Memorandum N° 323, de 1993; el D.S. N° 328 y N° 452, ambos de 1992 y N° 587, de 1993, todos del Ministerio de Economía, Fomento y Reconstrucción; los oficios D.D.P. N° 768 y N° 769, ambos de 1993, de esta Subsecretaría; el artículo N° 32, N° 8 de la Constitución Política de la República; el D.F.L. N° 5, de 1983; la Ley N° 18.892 y sus modificaciones, la Ley N° 10.336;
+Considerando:
+Que la unidad pesquería del recurso Bacalao de profundidad (Dissostichus eleginoides) en el área comprendida entre los paralelos 47° y 57° L.S., se encuentra declarada en régimen de pesquería en desarrollo incipiente, debiendo la Subsecretaría, de conformidad a la Ley, adjudicar anualmente, mediante pública subasta un porcentaje determinado de los derechos de captura del mencionado recurso.
+Que, de conformidad con lo informado por la Subsecretaría de Pesca el recurso presenta excedentes productivos que permiten su racional explotación en el área señalada precedentemente.
+Que de conformidad con lo establecido en el artículo 39 de la Ley N° 18.892 y sus modificaciones, se debe fijar una cuota global de captura para el año 1994.
+Que se ha comunicado previamente esta medida de conservación a los Consejos Zonales de Pesca de la X y XI Región y XII Región.
+Decreto:
