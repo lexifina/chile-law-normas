@@ -1,0 +1,1 @@
+Artículo único.- El pasaje Huequi, ubicado a la altura del Nº 663 de la Avenida Aeropuerto de la Población Robert Kennedy, comuna de Estación Central, Región Metropolitana de Santiago, pasará a denominarse "Pasaje Curanilahue".
