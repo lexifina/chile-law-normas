@@ -1,0 +1,2 @@
+1.- Apruébase la Carta-Convenio suscrita por el Ministerio de Salud, el Ministerio de Relaciones Exteriores y la Universidad de Chile con la Organización Panamericana de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, de fecha 30 de Mayo de 1975, con el objeto de participar en la ejecución del Convenio para el establecimiento de un Centro de Referencia de Patología Bucal (Chile-6601).
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio a que se refiere en el N.o 1 del presente decreto.
