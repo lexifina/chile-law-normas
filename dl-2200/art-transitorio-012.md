@@ -1,0 +1,1 @@
+Artículo 12 transitorio.- Los reglamentos de las normas del Código del Trabajo que por esta ley se reemplazan, continuarán en vigor en todo lo que fueran compatibles con ésta, hasta el momento en que comiencen a regir las nuevas disposiciones reglamentarias.

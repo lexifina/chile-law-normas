@@ -1,0 +1,1 @@
+Artículo 4° transitorio.- La duración y terminación de los contratos de trabajo celebrados con anterioridad a la fecha en que entre en vigencia esta ley se sujetarán a las reglas establecidas en la ley N° 16.455 y sus modificaciones; sin perjuicio de lo dispuesto en el artículo 7° transitorio cuando corresponda.
