@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de Atacama, publíquese, comuníquese a la Ilustre Municipalidad de Copiapó y archívese.- Juan Emilio Cheyre Espinosa, Coronel, Intendente de la Región Atacama, Presidente COREDE.- Alberto Vidal Gaete, Secretario Ejecutivo, COREDE Atacama.- Julio Retamales Segovia, Jefe Oficina Regional Atacama Subrogante.
