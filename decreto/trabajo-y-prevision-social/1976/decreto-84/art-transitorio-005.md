@@ -1,0 +1,1 @@
+Artículo 5°- Los saldos deudores que mantengan los afiliados seguirán pagándose en las condiciones establecidas en el momento que fue contraída la respectiva obligación, sin necesidad de renovar su solicitud.
