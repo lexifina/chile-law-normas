@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Pentecostés del Nombre del Señor Jesucristo'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de abril de 1997, y 6 de mayo de 1998, ambas otorgadas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
