@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese, transcríbase a todas las Direcciones y Departamentos Municipales y archívese.- Rosa Ogalde Cortés, Alcalde.- Alejandro Lagos Vilchez, Secretario Municipal.
