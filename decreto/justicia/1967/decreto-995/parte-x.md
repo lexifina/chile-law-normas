@@ -1,0 +1,2 @@
+1º- Concédese personalidad jurídica a la fundación denominada "BIBLIOTECA CENTRAL PARA CIEGOS "B.C.C.", con domicilio en Santiago.
+2º- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación en los términos en que dan testimonio las escrituras públicas de fechas treinta y uno de Enero de mil novecientos sesenta y siete, otorgada ante el Notario de Santiago don Patricio Zaldívar Mackenna, suplente del titular don Rafael Zaldívar Díaz y de treinta y uno de Mayo del año en curso, otorgada ante este último funcionario.
