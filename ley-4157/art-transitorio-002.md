@@ -1,0 +1,1 @@
+Art. 2.o El Presidente de la República dispondrá que se haga una nueva edición de la ley de 15 de Octubre de 1875, sobre Organización y Atribuciones de los Tribunales, con las modificaciones introducidas en ella hasta la fecha, dándole la numeración correlativa correspondiente."
