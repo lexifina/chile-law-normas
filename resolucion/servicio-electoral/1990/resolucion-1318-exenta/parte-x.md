@@ -1,0 +1,3 @@
+1.- Acógese la solicitud de inscripción del Partido Comunista de Chile, en formación, en las Regiones I de Tarapacá, II de Antofagasta, III de Atacama, IV de Coquimbo, V de Valparaíso, VI del Libertador General Bernardo O'Higgins, VII del Maule, VIII del Bío-Bío, X de Los Lagos, XI Aisén del General Carlos Ibáñez del Campo, XII Magallanes y Antártica Chilena y Región Metropolitana de Santiago.
+2.- Recházase la inscripción del Partido Comunista de Chile, en formación, en la IX Región de la Araucanía.
+3.- Inscríbase al Partido Comunista de Chile, en el Registro de Partidos Políticos, una vez vencido el plazo contemplado en el artículo 14 de la Ley No. 18.603.
