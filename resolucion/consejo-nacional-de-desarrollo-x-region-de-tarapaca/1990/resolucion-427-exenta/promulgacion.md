@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, Comuníquese a la Municipalidad de Llanquihue y archívese.- Rabindranath Quintero Lara, Intendente Regional, Presidente COREDE Xª Región.- Alberto Berndt Bahamondes, Secretario Ejecutivo, GOREDE. Xa Región.
