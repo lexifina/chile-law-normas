@@ -1,0 +1,2 @@
+Artículo único. Se prorroga por treinta años mas la concesion otorgada por decreto núm. 1,298, de 21 de marzo de 1906, para desarrollar la corriente eléctrica necesaria con el objeto de proporcionar luz i fuerza motriz a la poblacion formada en el fundo San Gregorio de la Comuna de Ñuñoa, i el uso de los bienes nacionales de uso público necesarios para las instalaciones.
+Esta prórroga se entenderá hecha en las condiciones establecidas en el referido decreto de 21 de marzo de 1906.
