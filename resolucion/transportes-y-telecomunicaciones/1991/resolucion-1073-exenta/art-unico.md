@@ -1,0 +1,1 @@
+Artículo único: Prorrógase hasta el 25 de Enero de 1992 la exigencia de portar el Certificado de Inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros en los Buses y Taxibuses, a que alude la Resolución Exenta N° 771 de 3 de Octubre de 1991, de esta Secretaría Regional, publicada en el Diario Oficial de 11 de Octubre de 1991.
