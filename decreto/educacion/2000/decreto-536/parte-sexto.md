@@ -1,0 +1,1 @@
+Artículo sexto.- Los gastos que irrogue la realización de actividades relacionadas con el funcionamiento de los comités serán pagados una vez totalmente tramitados los actos administrativos aprobatorios de los contratos o convenios que para tal efecto se deban celebrar.
