@@ -1,0 +1,1 @@
+Artículo 27.- El directorio sesionará con la mayoría absoluta de sus miembros y sus acuerdos se adoptarán por la mayoría absoluta de los asistentes. En caso de empate, repetido durante dos veces, decidirá el voto del que preside.

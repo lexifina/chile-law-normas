@@ -1,0 +1,1 @@
+Artículo 4°.- La corporación no persigue ni se propone fines sindicales ó de lucro ni aquellos que sean propios de las entidades que deban regirse por un estatuto legal propio. Se excluyen de su seno toda clase de distingos, religiosos o raciales.
