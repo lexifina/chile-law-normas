@@ -1,0 +1,1 @@
+ARTICULO 130°: Los locales en cuestión, que se instalen en edificaciones no construidas con ese fin, deberán proveerse de un espacio interior de estacionamiento de acuerdo a las exigencias de la Ordenanza General de Urbanismo y Construcciones.

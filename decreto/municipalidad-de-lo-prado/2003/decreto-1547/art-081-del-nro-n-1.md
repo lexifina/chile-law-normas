@@ -1,0 +1,1 @@
+ARTICULO 81°: Los delegados podrán renunciar a sus cargos comunicando su voluntad mediante carta aviso entregada a la Dirección de Subsistencias y Patentes. La vacante será ocupada por la persona que designe el municipio.

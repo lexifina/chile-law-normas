@@ -1,0 +1,1 @@
+ARTICULO 15°: Las peticiones de anulaciones de patente deberán ser solicitadas a la Dirección de Subsistencias y Patentes por el correspondiente contribuyente, dentro de los 30 días siguientes del cierre del establecimiento.
