@@ -1,0 +1,2 @@
+1.- Declárase Oficial la 68ª Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco y la 23ª Feria Internacional de La Frontera, organizadas por la Sociedad de Fomento Agrícola de Temuco, Asociación Gremial, que tendrán lugar en la ciudad de Temuco desde el 7 al 15 de noviembre de 1998, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición y feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales que indica en artículo 1º de la ley Nº 11.534.
