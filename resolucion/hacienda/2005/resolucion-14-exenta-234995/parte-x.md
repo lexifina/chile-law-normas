@@ -1,0 +1,2 @@
+La VI Dirección Regional Rancagua del Servicio de Impuestos Internos, por resolución Ex. Nº 14, de fecha 6 de enero de 2005, excepciona, a contar del 1º del mes siguiente al de esta publicación y en forma indefinida, a Compañía Andina de Jamón Serrano S.A., RUT Nº 99.522.890-4, del cambio de sujeto de Impuesto al Valor Agregado, en las Ventas de Carne, establecido en la Res.
+Ex. 3.722/2000, de la Dirección Nacional.-
