@@ -1,0 +1,2 @@
+FIJA LA PLANTA Y SUELDOS DEL PERSONAL A CONTRATA DEL DEPARTAMENTO DE OBRAS MARITIMAS Y DE LA CONSTRUCCION Y EXPLOTACION DE LOS PUERTOS QUE SE INDICAN.
+Santiago, 21 de Agosto de 1930.- Visto lo dispuesto en la ley número 4,795, de 24 de Enero de 1930, y de acuerdo con los decretos números 3,010 y 3,175, de fechas 30 de Junio y 10 de Julio último, respectivamente, del Ministerio del Interior, Decreto:
