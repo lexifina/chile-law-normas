@@ -1,0 +1,2 @@
+1.- Autorízase a la Planta Revisora clase B, Concesionada a A. Denham y Compañía Limitada, para cambiar el local autorizado en calle Toro Mazotte N° 0175, de la comuna de Estación Central, por otro, cuya ubicación es en Embajador Quintana N° 4455, de la comuna de Estación Central.
+2.- Para operar en el nuevo establecimiento, el Concesionario deberá mantener en funcionamiento todo el equipamiento técnico y computacional, además del personal exigido por la Resolución N° 2 de 1995.
