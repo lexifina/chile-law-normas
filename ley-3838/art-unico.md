@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados a la Administracion Pública por el ex-jefe de la Oficina del Trabajo don Eujenio Frias Collao, concédese, por gracia, a su viuda doña Mercedes Gómez de Frias, y a su hijo don Eujenio Frias Gómez, una pension anual de tres mil seiscientos pesos ($ 3,600), de que disfrutarán en conformidad a la lei de montepío militar.
