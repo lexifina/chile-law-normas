@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Sr. Intendente Regional, transcríbase a todas las dependencias municipales y archívese.- Alfonso Rodríguez del Río, Alcalde de Parral.- Juan Carlos Alvarez Maigret, Secretario Municipal.
