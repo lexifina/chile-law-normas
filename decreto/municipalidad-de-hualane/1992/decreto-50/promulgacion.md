@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Departamentos Municipales y archívese.- Carlos Rubén Ruz Aguilera, Alcalde.- María Elena Ortiz Farías, Secretario Municipal.
