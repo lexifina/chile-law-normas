@@ -1,0 +1,2 @@
+Desígnase, a contar de esta fecha, como Director de la Empresa Portuaria Valparaíso, a don Víctor Luis Alfonso Gómez Morales, RUT: 5.478.723-0, por el tiempo que reste para completar el período por el cual fue nombrado el señor José Luis Mardones Santander.
+Por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones, sin esperar la total tramitación del presente decreto.
