@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Luterana, Congregación Belén", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de marzo de 1988 y 14 de febrero de 1989, otorgadas ante el Notario Público de San Bernardo, doña Lylian Jacques Parraguez.
