@@ -1,4 +1,4 @@
-OTORGA PENSION, POR GRACIA, A DOÑA ELIZABETH KOSLOWKY REUTER
+OTORGA PENSION, POR GRACIA, A DOÑA ELIZABETH KOSLOWSKY REUTER
 Santiago, 11 de Julio de 1974.- La H. Junta de Gobierno de la República de Chile ha ordenado hoy promulgar lo siguiente:
 Núm. 593.- Visto: lo dispuesto en el decreto ley Nº 527, de 1974, y
 Considerando:
