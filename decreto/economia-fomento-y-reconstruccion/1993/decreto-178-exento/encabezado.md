@@ -1,0 +1,4 @@
+DEROGA DECRETOS QUE INDICA, AUTORIZA CIRCULACION DE VEHICULO DEL CENTRO DE INFORMACION DE RECURSOS NATURALES CIREN-CORFO
+Núm. 178 exento.- Santiago, 29 de Octubre de 1993.- Visto: Artículos N°s 1° y 3° DL. N°799 de 1974; Decreto N° 1.407 de 1991 del Interior; Circular N°9.277 de 1975; Decretos N°s 209 de 1988, 255 de 1989 y 315 de 1991, de Economía; Resolución N°55 de 1992 de la Contraloría General de la República; Oficio N°08366 de 1993, de la Corporación de Fomento de la Producción y antecedentes que se acompañan.
+Considerando: Que, es necesario derogar los Decretos de Economía, N°s209 de 1988, 55 de 1989 y 315 de 1991, que eliminaron, asignaron y autorizaron la circulación de vehículos de propiedad del Centro de Información de Recursos Naturales CIREN-CORFO, y conceder en su reemplazo una nueva autorización con el fin de dejar establecida la dotación vigente de éstos.
+Decreto:
