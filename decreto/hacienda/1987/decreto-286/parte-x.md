@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde el 01 de Noviembre de 1986, la renuncia voluntaria presentada por don Antonio Armando Vidal Rojas, a su cargo de Secretario Regional Ministerial de Hacienda, de la III Región de Atacama.
+2.- Desígnase, a contar desde la fecha del presente Decreto, como Secretario Regional Ministerial de Hacienda, de la III Región de Atacama, a don Antonio Gamboa Guaita, sin perjuicio del desempeño de su actual cargo de Tesorero Regional de Atacama.
