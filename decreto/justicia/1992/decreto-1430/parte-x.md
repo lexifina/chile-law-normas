@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Puerto Williams", con domicilio en la provincia de Antártica Chilena, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 19 de octubre de 1988 y 01 de octubre de 1991, otorgadas ante los Notarios Públicos de Punta Arenas, don Fernando Ríos Olavarría y don Horacio Silva Reyes, respectivamente.
