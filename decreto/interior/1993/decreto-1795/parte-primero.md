@@ -1,0 +1,1 @@
+Artículo primero.- Delégase en el Ministro del Interior la facultad de suscribir, bajo la fórmula "Por orden del Presidente de la República", los decretos supremos relativos a la designación de Comisiones Regionales en conformidad con lo previsto en el inciso segundo del artículo 11° de la Ley 19.234.
