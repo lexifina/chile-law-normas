@@ -1,0 +1,2 @@
+NOMBRAMIENTO DE JUEZ DE POLICÍA.
+Santiago, Enero 28 de 1824.
