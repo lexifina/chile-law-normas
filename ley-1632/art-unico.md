@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados durante la guerra contra el Perú i Bolivia por la cantinera Mercedes Bebia, concédesele, por gracia, una pension anual vitalicia, de ciento ochenta pesos.
