@@ -1,0 +1,2 @@
+Anótese y comuníquese.- R.T. Scarpa M., Intendente XII. Región "Magallanes y Antártica Chilena"; MJ. Barrera R., Secretario Abogado, Intendencia XII Región.
+Lo que transcribo a Ud . para su conocimiento.- Saluda a Ud.- Manuel J. Barrera Rojas, Secretario Intendencia XII Región.
