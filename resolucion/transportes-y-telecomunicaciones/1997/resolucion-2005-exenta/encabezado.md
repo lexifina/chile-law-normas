@@ -1,0 +1,3 @@
+FIJA PRIMER PERIODO DE CAPACITACION OBLIGATORIO DEL PERSONAL DE CONDUCCION DE SERVICIOS DE TRANSPORTE PUBLICO
+Núm. 2.005 exenta.- Santiago, 5 de diciembre de 1997.- Visto: Lo dispuesto en el punto 2.5.7 de las Bases de Licitación, modificaciones, aclaraciones y respuestas a las consultas formuladas a las Bases de los denominados procesos de licitación de vías Metrobús y Expresos aprobadas por resoluciones Nºs 11/96, 99/96, 9/96 y 124/96 respectivamente, todas del Ministerio de Transportes y Telecomunicaciones y lo dispuesto por resoluciones exentas Nºs 415/96 y 416/96 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
+R e s u e l v o:
