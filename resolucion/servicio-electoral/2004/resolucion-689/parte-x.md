@@ -1,0 +1,2 @@
+1.- Créase a contar del 17 de mayo y hasta el término del período extraordinario de inscripciones electorales de 2004, en la Circunscripción de Medio Camino de la comuna de Talcahuano, una Junta Inscriptora temporal, cuyo territorio jurisdiccional será idéntico al de la Junta Inscriptora permanente de la misma localidad.
+2.- La Junta que se crea atenderá la inscripción en los Registros Electorales de Mujeres mientras que la Junta Inscriptora permanente atenderá la inscripción en los Registros de Varones.
