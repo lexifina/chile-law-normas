@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo sobre Cooperación Científica y Técnica, suscrito entre el Gobierno de la República de Chile y la Comunidad del Caribe el 13 de mayo de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
