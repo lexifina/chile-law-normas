@@ -1,0 +1,1 @@
+Nómbrase en calidad de Subrogante, en la Cartera de Planificación y Cooperación, al Ministro Secretario General de la Presidencia, don Edgardo Boeninger Kausel, quien subrogará dicha Secretaría de Estado a contar desde el 10 hasta el 12 de junio de 1992, ambas fechas inclusive.
