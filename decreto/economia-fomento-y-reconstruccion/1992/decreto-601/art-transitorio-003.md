@@ -1,0 +1,1 @@
+Artículo 3°: los integrantes de cada Comité Técnico de Calificación, a que se refieren las letras a), b) y f) del artículo 13°, durarán dos años en sus funciones la primera vez que se efectúe la designación.
