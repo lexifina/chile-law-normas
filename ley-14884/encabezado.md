@@ -1,0 +1,4 @@
+LEY NUM. 14.884
+AUTORIZA A LA MUNICIPALIDAD DE YUNGAY PARA CONTRATAR UNO O MAS EMPRESTITOS QUE PRODUZCAN HASTA LA SUMA DE Eº 65.000
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
