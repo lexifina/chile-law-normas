@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Silvia Leonilde Barrera Rodríguez, para todos los efectos legales, el tiempo servido entre el 27 de Julio al 2 de Octubre de 1960; 9 de Noviembre al 20 de Diciembre de 1960; 1º de Enero al 11 de Febrero de 1961; 14 de Marzo al 18 de Mayo de 1961, y desde el 1º de Junio al 31 de Diciembre de 1961.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por dichos períodos, las que serán de cargo de la interesada.
