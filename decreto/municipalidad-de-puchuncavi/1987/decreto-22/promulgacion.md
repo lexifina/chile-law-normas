@@ -1,0 +1,1 @@
+2) Anótese, regístrese, comuníquese para su conocimiento al Sr. Intendente Regional V Región, al Sr. Gobernador Provincial de Valparaíso y al Sr. Contralor Regional de Valparaíso, publíquese y archívese.- Osvaldo A. Urrutia Soto, Alcalde.- Carlos O. Bascuñán Cruz, Secretario Municipal (S).
