@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Alianza Chilena por un Comercio Justo, Etico y Responsable", que podrá usar también el nombre "O.N.G. ACJR", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 100, con fecha 10 de octubre de 2003, en la Notaría Pública de Santiago, de don Raúl Iván Perry Pefaur.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
