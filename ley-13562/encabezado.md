@@ -1,0 +1,3 @@
+CEDE A LA SEGUNDA COMPAÑIA DE BOMBEROS, EN FORMACION, DE SAN MIGUEL, EL CARRO-BOMBA QUE SEÑALA, DE PROPIEDAD DEL MINISTERIO DE OBRAS PUBLICAS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
