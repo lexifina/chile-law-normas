@@ -1,0 +1,1 @@
+Artículo Segundo: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "Nueva Trapiche", Unidad Vecinal 2, Comuna de Peñaflor, aprobado por Decreto Supremo de Interior No. 567 de 1971, Diario Oficial 27.936 de 1971, Exp. 3.314 Región Metropolitana.
