@@ -1,0 +1,1 @@
+Artículo 4°.- La Corte Suprema procederá a fijar el término de emplazamiento que corresponda al departamento de Isla de Pascua en el plazo de noventa días a contar de la fecha de publicación de esta ley.
