@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 01 de abril de 2002 a don Alvaro Enrique Martínez Vargas, RUT. 7.432.283-2, Planta de Directivos, Jefe Departamento 5º EU., para que se desempeñe como Director Regional Tesorero de la Sede Santiago Oriente de la Tesorería Regional Metropolitana.
