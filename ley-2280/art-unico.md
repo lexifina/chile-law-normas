@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el coronel de Ejército don Abel Policarpo Ilabaca, elévase, por gracia, a doscientos pesos mensuales la pension de montepío militar de que actualmente disfrutan su viuda e hijos.
