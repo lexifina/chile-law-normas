@@ -1,0 +1,1 @@
+1.- Desígnase a don Luis Antonio Núñez Urbina, RUT 5.668.046-2, Planta de Directivos, Director Regional Tesorero grado 6º EU, para que se desempeñe como Tesorero Provincial del Maipo, con asiento en la comuna de San Bernardo, a contar del 4 de septiembre de 2001.
