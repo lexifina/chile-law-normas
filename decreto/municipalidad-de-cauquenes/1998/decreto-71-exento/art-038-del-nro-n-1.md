@@ -1,0 +1,1 @@
+Art. 38.- Todo vehículo de combustión interna no podrá transitar con el tubo de escape libre o en malas condiciones sino provisto de un silenciador eficiente y quedarán también sujetos a sanción dichos vehículos cuando produzcan emanaciones tóxicas y/o derrames de aceites y combustibles en la vía pública.
