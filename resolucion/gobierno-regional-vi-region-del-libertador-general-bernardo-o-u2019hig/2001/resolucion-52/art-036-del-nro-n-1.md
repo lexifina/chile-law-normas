@@ -1,0 +1,1 @@
+Artículo 36. Las exigencias de estacionamientos para usos de suelo o magnitudes de proyectos que no se consulten en el artículo anterior serán definidas por los respectivos planes reguladores comunales.

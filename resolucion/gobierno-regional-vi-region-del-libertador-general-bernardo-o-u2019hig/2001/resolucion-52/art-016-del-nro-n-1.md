@@ -1,0 +1,1 @@
+Artículo 16. Pavimentación.: En todo el territorio del Plan, las vías estructurantes consultarán como mínimo lo establecido en el artículo 3.2.5. de la Ordenanza General de Urbanismo y Construcciones.

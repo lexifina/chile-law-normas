@@ -1,0 +1,1 @@
+Artículo 8. El territorio Intercomunal está constituido por las áreas Urbanas, áreas de Extensión Urbana y Rural, además contempla, Areas de Restricción y Protección, las que se superponen a las anteriores.

@@ -1,0 +1,1 @@
+Artículo 23. Queda expresamente prohibido el vaciamiento directo sin previo tratamiento de efluentes de aguas servidas o contaminadas a los cauces de agua naturales o artificiales que existan en el territorio del Plan.
