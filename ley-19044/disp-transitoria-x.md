@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo anterior se aplicará también a los Capitanes de Navío a quienes se les haya negado por primera vez la recomendación para el ascenso, en el primer período de sesiones de la Junta de Selección de Oficiales de la Armada, correspondiente al año 1990."
