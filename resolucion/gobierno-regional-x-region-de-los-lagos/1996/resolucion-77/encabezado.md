@@ -1,0 +1,10 @@
+APRUEBA PLAN REGULADOR COMUNAL DE LOS LAGOS Puerto Montt, 6 de septiembre de 1996.- Con esta fecha se ha dictado lo siguiente:
+Núm. 77 afecta.- Vistos:
+a) El Decreto Exento N° 144, de 28/06/95, de la I. Municipalidad de Los Lagos por el cual se aprueba el Plan Regulador Comunal de esa comuna, según los planos PRC-LAG-01a y PRC-LAG-01b, denominados "Plan Regulador Comunal de Los Lagos", confeccionado a escala 1:2000;
+b) La Res. Ex. N° 398, de 30/10/95, de la Seremi de Vivienda y Urbanismo de esta región, la que aprueba el Informe Técnico del 23/10/95, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de formulación del Plan Regulador Comunal de Los Lagos;
+c) El oficio N° 1303, de 02/11/95, del Seremi de Vivienda y Urbanismo de esta región, por el que remite el Informe Técnico indicado en el vistos b) de esta resolución;
+d) El oficio N° 010, de 17/11/95, del A.T.P., don Juan Leonhardt C., por el que se sugiere se apruebe la proposición del Plan Regulador Comunal indicado, por parte del CORE;
+e) El oficio N° 0432, de 19/12/95, del Secretario Ejecutivo (S) del CORE, que informa que en la sesión N° 71, del 28/11/95, el Core aprobó el Plan Regulador Comunal de Los Lagos;
+f) El oficio N° 3050, de fecha 19 de Junio de 1996, de la Contraloría Regional de Los Lagos, por el cual se devuelve la Res. Afecta N° 058, de este Gobierno Regional, que aprobaba la modificación al Plan Regulador Comunal de Los Lagos;
+g) Lo dispuesto en los arts. 43, 44, 45 y 46 del DLF N° 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. N° 47 (V y U) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la Ley N° 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. N°s. 55 y 456 de 1992, de la Contraloría General de la República y el D.S. 219 del 11 de Marzo de 1990 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
