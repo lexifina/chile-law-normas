@@ -1,0 +1,1 @@
+Artículo 3° El impuesto a la producción de vinos correspondientes a la cosecha de 1954 podrá pagarse hasta el 31 de Marzo de 1955, en la forma establecida por el artículo 13 transitorio de la ley número 11,575".

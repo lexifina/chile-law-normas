@@ -1,0 +1,1 @@
+Artículo 2° Las facturas y solicitudes de pago o de bonificación por abonos a que se refiere el artículo 2° del D.F.L. 362, de 5 de Agosto de 1953, correspondientes al año agrícola 1954/1955, se entenderán presentadas dentro de plazo si lo fueren antes del 31 de Marzo de 1955.
