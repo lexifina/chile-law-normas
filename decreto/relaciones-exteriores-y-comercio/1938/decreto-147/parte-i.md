@@ -1,0 +1,3 @@
+Artículo I.
+Los nacionales de cada una de las Altas Partes Contratantes gozarán en el territorio de la otra parte, tanto en sus personas como en sus bienes muebles e inmuebles, o de cualquier otro género; en el ejercicio de los negocios y profesiones, del comercio y la industria, de los mismos derechos, ventajas y consideraciones que se hayan concedido o se concedan en el futuro a los nacionales de cualquier otro país.
+Asimismo, cada una de las Altas Partes Contratantes se obliga a conceder a los nacionales de la otra, cualquier ventaja o privilegio que otorgue a los de una tercera potencia en relación con los impuestos fiscales, directos o indirectos o de cualquier otra naturaleza que existieren o fueren creados en el futuro.

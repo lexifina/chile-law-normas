@@ -1,0 +1,2 @@
+Artículo VII.
+Este tratamiento de favor no será aplicable, sin embargo, a las ventajas preferenciales que Cuba haya concedido o conceda en el futuro a los productos del suelo y de la industria, de los Estados Unidos de América; a las ventajas que Chile haya concedido o conceda en el futuro a cualquier país limítrofe y a las ventajas resultantes de una Unión Aduanera pactada o que pudiera pactarse en lo futuro por cualquiera de las dos Partes.
