@@ -1,0 +1,1 @@
+Artículo 1º.- El presente Reglamento entrará en vigencia a partir de su toma de razón por Contraloría General de la República, rigiendo el período de calificación que se iniciará a contar del 1º septiembre de 1999.
