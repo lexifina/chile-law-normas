@@ -1,0 +1,1 @@
+III.- Los avisos que por su publicidad o ubicación contravengan estas normas, deberán ser retirados por los avisadores en el plazo de 30 días, contados desde la fecha de vencimiento del permiso. Si así no lo hicieren, la Dirección de Vialidad, con cargo a los mismos avisadores, procederá a su retiro, dando el anuncio correspondiente.
