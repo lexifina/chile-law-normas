@@ -9,8 +9,8 @@ fracción ocupada anual 0,02 UTM
 3. Puesto de ferias libres o de chacareros,
 mercados u otros similares de carácter
 permanente por puesto, por semestre 0,035 UTM
-3. Puesto de expendio de frutas y/o
-verduras de temporada por mes o fracción 0,1 UTM
+4. Puesto de expendio de frutas y/o verduras
+de temporada por mes o fracción 0,1 U.T.M
 5. Reuniones sociales, carreras, torneos,
 diario 0,1 UTM
 Nota: En casos calificados y excepcionales previa
