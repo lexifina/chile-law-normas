@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en el artículo 3º de los estatutos de la Junta de Vecinos "Fundación Villa Alianza II", Unidad Vecinal 30, comuna de Cerro Navia, aprobado por Decreto Supremo de Interior 659, de 1986, Diario Oficial 32.522 de 1986, Exp. 7424, Región Metropolitana.
