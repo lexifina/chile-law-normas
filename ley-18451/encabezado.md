@@ -1,0 +1,4 @@
+LEY NUM. 18.451
+AUTORIZA A LA FUERZA AEREA DE CHILE PARA DONAR MATERIAL AEREO DADO DE BAJA DEL SERVICIO Y DEROGA DISPOSICIONES QUE INDICA DE LA LEY N° 18.131
+La junta de Gobierno e la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
