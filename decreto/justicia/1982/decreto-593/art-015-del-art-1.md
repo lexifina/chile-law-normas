@@ -1,0 +1,1 @@
+Artículo 15.- Las Asambleas Generales Ordinarias serán convocadas por un acuerdo del Directorio y si éste no se produjere por cualquier causa, por su presidente o cuando lo solicite un tercio, a lo menos, de los socios.

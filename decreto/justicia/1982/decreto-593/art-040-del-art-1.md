@@ -1,0 +1,2 @@
+Artículo 40.- El Centro de Padres de la Institución porporcionará a sus socios y familiares los beneficios sociales que señala el presente estatuto, de acuerdo con el programa de actividades y el presupuesto de entradas y gastos que apruebe la Asamblea General Extraordinaria, a que se refiere la letra e) del artículo 14.
+Para los efectos de la aplicación de este artículo se entiende por familiares de los socios activos a todos los hijos, hasta 18 años de edad, del padre y de la madre y los que cumplan con esta condición de edad y sean hermanos del respectivo pupilo.
