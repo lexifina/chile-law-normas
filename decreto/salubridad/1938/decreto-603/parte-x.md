@@ -1,0 +1,2 @@
+Agrégase al Reglamento de Farmacias, Droguerías y Establecimientos similares, aprobado por decreto N.o 2, de 5 de Enero de 1934, de este Ministerio el siguiente inciso, al artículo 3.o:
+"Igualmente los socios de sociedad propietaria de farmacia, constituidas con anterioridad a la vigencia del Código Sanitario, podrán continuar como propietarios de los establecimientos sociales que les sean adjudicados al disolverse la sociedad a que pertenezcan".
