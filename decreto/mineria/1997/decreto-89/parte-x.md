@@ -1,0 +1,2 @@
+1.- Téngase por prorrogada, la designación de don Juan Irarrázabal Covarrubias como Director de libre elección de S.E. el Presidente de la República, en la Empresa Nacional de Minería por un período legal de tres años, a contar del 9 de abril de 1996.
+2.- Por razones impostergables de buen servicio, la persona designada ha asumido sus funciones sin esperar la total tramitación del presente Decreto.
