@@ -1,0 +1,6 @@
+REGLAMENTO DEL SISTEMA DE ROL UNICO TRIBUTARIO Santiago, 29 de Enero de 1969.- Hoy se decretó lo que sigue:
+Núm. 3.- Vistos: Las facultades que me confiere el artículo 13.o de la ley N.o 17.073; lo dispuesto en el artículo 72 de la Constitución Política del Estado, y Considerando:
+Que es necesario establecer un sistema que permita identificar a todos los contribuyentes del país y mantener un control del cumplimiento tributario, a fin de propender a su mejoramiento;
+Que una adecuada identificación de los contribuyentes permitirá darles una mejor atención en sus relaciones con los Servicios de Impuestos Internos y Tesorerías, ya que se podrán simplificar y agilizar los procedimientos administrativos;
+Que con el sistema que se establece se pretende lograr una mayor justicia tributaria, mediante el control de los contribuyentes que no dan cabal cumplimiento a las obligaciones establecidas por las leyes, lo que, además, permitirá incrementar la recaudación;
+Que el Reglamento del Rol General de Contribuyentes contenido en el decreto de Hacienda número 1.475, de 24 de Febrero de 1959, fue derogado en virtud del artículo 14 de la ley N.o 17.073, por lo que se hace necesario establecer nuevas normas que regirán el sistema de identificación de los contribuyentes, dicto el siguiente Decreto con fuerza de ley:
