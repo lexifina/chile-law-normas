@@ -1,0 +1,2 @@
+1° Concédese personalidad jurídica a la "ASOCIACION DE PADRES DE FAMILIA Y APODERADOS DEL COLEGIO INSTITUTO SAGRADO CORAZON", con domicilio en la ciudad de San Bernardo.
+2° Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de diecisiete de mayo de mil novecientos setenta y uno, otorgada ante el notario de San Bernardo, don Aliro Veloso Muñoz.
