@@ -1,0 +1,1 @@
+Artículo único: Renuévase a contar del 13 de diciembre de 1998, por el período legal de tres años, la designación de don Roberto Montandon Paillard, como experto en conservación y restauración de monumentos, en el Consejo de Monumentos Nacionales.
