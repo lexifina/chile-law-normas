@@ -1,1 +1,1 @@
-Artículo 1°.- Las normas del presente reglamento se aplicarán a las mercancías y personas que lleguen o salgan del país en cualquier medio de transporte de carga o pasajeros y a las personas que se movilicen por sus propios medios.
+Artículo 1°- Las normas del presente reglamento se aplicarán a las mercancías y personas que lleguen o salgan del país en cualquier medio de transporte de carga o pasajeros y a las personas que se movilicen por sus propios medios.
