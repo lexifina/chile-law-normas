@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de San Esteban", con domicilio en la provincia de Los Andes, Quinta Región de Valparaiso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 17 de agosto de 1985 y 16 de abril y 28 de mayo de 1986, otorgadas ante los Notarios Públicos de Los Andes, doña Gloria Patricia Cortés Escaida, las dos primeras y doña Marta Rivas Schulz, la última, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
