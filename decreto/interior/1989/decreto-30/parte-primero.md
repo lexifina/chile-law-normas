@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3º, 45º, 48º y 50º de los Estatutos de la Junta de Vecinos "Santa Rita", Unidad Vecinal Nº 3, Comuna de Pirque, aprobados por Decreto Supremo de Interior Nº 1454 de 1979, Diario Oficial Nº 30579 de 1980, Exp. 2608, Región Metropolitana.
