@@ -1,0 +1,3 @@
+1.- Suprímense, a contar de la publicación del presente decreto en el Diario Oficial, las Circunscripciones del Registro Civil 2a. Baquedano y 3a. Mejillones, ambas del ex-Departamento de Antofagasta. Anéxanse sus territorios a la Circunscripción de Registro Civil la 1a. Antofagasta, del mismo Departamento.
+2.- El territorio jurisdiccional de la Circunscripción de Registro Civil 1a. Antofagasta, comprenderá las actuales comunas de Antofagasta, Sierra Gorda y Mejillones.
+3.- El número de orden de las Oficinas de los ex-Departamentos de Antofagasta y Taltal, que involucran a la actual provincia de Antofagasta será el siguiente: 1a. Antofagasta y 2a. Taltal.
