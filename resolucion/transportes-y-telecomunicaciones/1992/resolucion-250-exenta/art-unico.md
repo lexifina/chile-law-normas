@@ -1,0 +1,1 @@
+Art. Unico: El día Jueves 16 de Abril de 1992, la restricción vehicular a que alude la Resolución Exenta No. 231 de esta Secretaría Regional, publicada en el Diario Oficial de 25 de Marzo de 1992, regirá hasta las 17:00 horas P.M.
