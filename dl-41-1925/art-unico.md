@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por sesenta días, a contar desde el 10 del presente mes, el plazo en que debe entrar en vijencia la lei número 4,023 sobre Guías de Tránsito de Ganado en el territorio de la República.
