@@ -1,0 +1,2 @@
+ADECUA PLANTA Y ESCALAFONES DEL MINISTERIO DEL TRABAJO Y PREVISION SOCIAL, SUBSECRETARIA DEL TRABAJO, AL ARTICULO 5° DE LA LEY N° 18.834, SOBRE ESTATUTO ADMINISTRATIVO
+D.F.L. N° 2.- Santiago, 14 de Febrero de 1990.- Vistos: Lo dispuesto en los artículos 1°, 2° y 13° transitorios, y artículo 7° de la Ley N° 18.834, que aprobó el Estatuto Administrativo, dicto el siguiente, Decreto con fuerza de ley
