@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios de Formación Social", cuya sigla será "CEFOS", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 08 de abril de 1988 y 28 de abril y 14 de septiembre de 1989, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, las dos primeras y don Roberto Bennett Urzúa, suplente del anterior, respectivamente.
