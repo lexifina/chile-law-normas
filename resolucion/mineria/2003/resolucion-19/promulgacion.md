@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- Alfonso Dulanto Rencoret, Ministro de Minería.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud., Trinidad Inostroza Castro Subsecretaria(S)
