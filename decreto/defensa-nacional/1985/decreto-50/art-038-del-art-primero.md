@@ -1,0 +1,1 @@
+ART. 38.- Queda estrictamente prohibido efectuar arreglos que deterioren el armamento, como asimismo, facilitar y emplear el armamento de propiedad del Estado y de cargo de los Clubes, con fines ajenos a la instrucción y práctica del tiro, por los integrantes de los Clubes oficialmente autorizados.
