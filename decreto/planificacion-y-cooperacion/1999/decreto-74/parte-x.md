@@ -1,0 +1,3 @@
+1º.- Nómbrase, a contar del 21 de abril de 1999, a don Juan Carlos Stagnaro González, RUT Nº 4.896.740-K, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región del Libertador General Bernardo O'Higgins (Rancagua).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01. Subtítulos 21-01, ''Personal de Planta'' y 21-02, ''Sobresueldos del Personal de Planta'', del Presupuesto del Ministerio de Planificación y Cooperación (Serplac VI Región).
