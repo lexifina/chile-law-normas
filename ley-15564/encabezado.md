@@ -1,0 +1,3 @@
+MODIFICA LA LEY N° 5.427, SOBRE IMPUESTOS A LAS HERENCIAS, ASIGNACIONES Y DONACIONES Y SUSTITUYE LA LEY N° 8.419, SOBRE IMPUESTO A LA RENTA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
