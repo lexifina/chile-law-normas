@@ -1,0 +1,1 @@
+Artículo 11°.- En las escrituras de constitución de hipotecas en que sea parte el Instituto de Desarrollo Agropecuario podrán utilizarse los procedimientos de escrituración establecidos en el artículo 68 de la ley N° 14.171 y en el artículo 61 de la ley N° 16.391.
