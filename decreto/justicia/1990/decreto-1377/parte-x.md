@@ -1,0 +1,1 @@
+Créanse en la comuna de Pichilemu, los cargos de Notario, de Conservador y de Archivero, los cuales se entenderán como un solo oficio judicial para todos los efectos legales, y estarán al servicio del territorio jurisdiccional del juzgado de letras de esa comuna.
