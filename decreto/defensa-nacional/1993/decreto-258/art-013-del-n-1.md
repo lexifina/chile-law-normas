@@ -1,0 +1,3 @@
+Artículo 13°.- Recibida la denuncia o de oficio según sea el caso, la Dirección General solicitará las declaraciones del afectado, las que deberán constar por escrito y ser firmada por él. Además recabará los antecedentes que sean necesarios para establecer los hechos que aparezcan como constitutivos de una infracción aeronáutica y las responsabilidades a que pudiera haber lugar.
+Sin perjuicio de lo anterior, la Dirección General de Aeronáutica Civil retirará la licencia o permiso aeronáutico al posible infractor pudiendo reemplazárselo por un permiso provisorio que le servirá para realizar su actividad aeronáutica.
+Esta condición se mantendrá hasta que dicha autoridad lo estime necesario.

@@ -1,0 +1,2 @@
+Artículo 22°.- El monto de las multas impuestas por la Dirección General es a beneficio fiscal y deberá ser pagado en ésta, dentro del plazo de 30 días contados desde la fecha de notificación de la resolución o desde que se falle el recurso, si se interpuso.
+El retardo en el pago de toda multa que aplique la Dirección General de Aeronáutica Civil, debengará los intereses establecidos en el art. 53 del Código Tributario.
