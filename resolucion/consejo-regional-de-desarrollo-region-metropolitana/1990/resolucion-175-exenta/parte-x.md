@@ -1,0 +1,1 @@
+Acéptase, a partir del 04 de Junio de 1990, la renuncia como Alcalde titular de la I. Municipalidad de Puente Alto, al Sr. Christian Harry Schalper Schwencke, Gr° 3 de la E.M.R., Rut. 8.299.351-7 Nacional.
