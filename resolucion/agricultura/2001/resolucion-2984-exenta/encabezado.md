@@ -1,0 +1,8 @@
+CREA COMISION NACIONAL ASESORA EN MATERIA DE FAUNA SILVESTRE
+Núm. 2.984 exenta.- Santiago, 30 de noviembre de 2001.- Vistos: Lo dispuesto en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; la ley Nº 4.601, sustituida por la Ley Nº19.473, sobre Caza, el decreto con fuerza de ley Nº 294, de 1960, del Ministerio de Agricultura; el decreto ley Nº 873, de 1975, que aprueba la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres (Cites), el decreto supremo Nº 868, de 1981, del Ministerio de Relaciones Exteriores, que promulga la Convención sobre la Conservación de las Especies Migratorias de Animales Silvestres (CMS); las facultades que invisto como Director Nacional de la institución,
+Considerando:
+1.- Que el Servicio Agrícola y Ganadero, en adelante el Servicio, es el organismo oficial encargado de fiscalizar el cumplimiento de la ley Nº 4.601 y su reglamento (D.S. Nº 5 de 1998).
+2.- Que el país suscribió en 1975 la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres (Cites), ante la cual el Servicio es la Autoridad Administrativa para especies de fauna terrestre y flora no forestal.
+3.- Que el país ratificó mediante el decreto supremo Nº 868, de 1981, del Ministerio de Relaciones Exteriores, la Convención sobre la Conservación de las Especies Migratorias de Animales Silvestres (CMS).
+4.- Que resulta conveniente y necesario articular la acción en materia de conservación y utilización sustentable de fauna silvestre con los sectores académicos, de fiscalización, de investigación y productivo, contando con una instancia de alto nivel que asesore al Director Nacional,
+R e s u e l v o:
