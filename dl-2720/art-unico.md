@@ -1,0 +1,2 @@
+Artículo único: Reconócese, por gracia, a doña Edith Nelly Greve López para todos los efectos legales el tiempo servido entre el 6 de Septiembre de 1958 y el 28 de Febrero de 1959; 19 de Febrero y el 28 de Febrero 1963; 20 de Febrero y el 29 de Febrero de 1964 y desde el 19 de Febrero y el 20 de Marzo de 1968.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
