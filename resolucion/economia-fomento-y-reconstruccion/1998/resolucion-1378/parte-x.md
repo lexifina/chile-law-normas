@@ -1,1 +1,0 @@
-Modifícase en la suma referencial y en los vistos de la resolución Nº 1.697 de 1997, de esta Subsecretaría, la razón social de la persona jurídica autorizada, en el sentido de señalar que ella es Alimentos San Antonio S.A. como se indica en el numeral 1 de dicha resolución.
