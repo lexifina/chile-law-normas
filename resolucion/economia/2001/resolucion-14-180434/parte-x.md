@@ -1,1 +1,0 @@
-Por resolución Nº 14, de 10 de enero de 2001, de esta Subsecretaría, prorrógase hasta el 31 de octubre de 2001 el plazo otorgado a CORPESCA S.A. para desarrollar operaciones pesqueras con la nave ''Eperva 45'', autorizada por las resoluciones Nº 69 y Nº 999, ambas de 2000, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una situación de fuerza mayor.
