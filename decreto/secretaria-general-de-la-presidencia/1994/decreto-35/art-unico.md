@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por don Ricardo Solari Saavedra, R.U.T. N° 7.104.027-5, al cargo de Subsecretario General de la Presidencia de la República, a contar desde el 11 de Marzo de 1994.
