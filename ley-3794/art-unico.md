@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio celebrado entre el Gobierno i la Compañía de Salitres de Antofagasta, por escritura pública de 9 de Febrero de 1921, en conformidad al decreto supremo número 139, de fecha 5 del mismo mes.
