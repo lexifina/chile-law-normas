@@ -1,0 +1,10 @@
+FIJA TARIFAS A ACTUACIONES DE LA LEY N° 18.356, QUE ESTABLECE EL CONTROL DE LAS ARTES MARCIALES
+Santiago, 21 de Diciembre de 1994.- Con esta fecha se ha dictado lo siguiente:
+Núm. 14 exento.- Visto:
+a) Lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República de Chile;
+b) Lo dispuesto en el artículo N° 7 y artículo transitorio de la ley N° 18.356, de 1984;
+c) La resolución N° 55 de 24.ENE.1992, de la Contraloría General de la República;
+d) Lo dispuesto en el Reglamento Complementario de la ley N° 18.356, aprobado por D/S N° 42, de 16. ABR. 1985;
+e) D/S N° 654 de 17. MAY.994. Artículo Primero N° 53, que faculta a los Ministros de Estado para firmar "Por Orden del Presidente de la República".
+f) Lo propuesto por la Dirección General de Movilización Nacional.
+D e c r e t o:
