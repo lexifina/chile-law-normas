@@ -1,0 +1,2 @@
+1. Nómbrase a contar del 3 y hasta el 22 de junio de 2003, como Superintendente de Administradoras de Fondos de Pensiones, en el carácter de Suplente, a don Andrés Cuneo Macchiavello, RUT Nº 5.361.864-2, Grado 1° E.F.
+2. Por razones impostergables de buen servicio, el señor Cuneo Macchiavello debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
