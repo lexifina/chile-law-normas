@@ -1,0 +1,1 @@
+Artículo 6°.- Dentro del plazo de sesenta días, contado desde su designación, el interventor deberá someter a la aprobación de la Superintendencia un proyecto de presupuesto a que se ceñirá la Caja desde la fecha de la fusión hasta el 31 de Diciembre de 1979.
