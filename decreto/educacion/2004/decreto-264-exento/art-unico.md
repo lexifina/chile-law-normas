@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Parque Por La Paz Villa Grimaldi, ubicado en Avenida José Arrieta Nº 8401, comuna de Peñalolén, provincia de Santiago, Región Metropolitana, delimitado por el polígono A, B, C, D, E, A, que se indica en plano adjunto y que forma parte del presente decreto.
