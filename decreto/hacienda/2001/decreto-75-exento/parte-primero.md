@@ -1,0 +1,3 @@
+Artículo primero: Autorízase al Ministro de Hacienda para que, en representación de la República de Chile, suscriba con el Banco Internacional de Reconstrucción y Fomento (BIRF), en su calidad de Administrador de los fondos donados por Japón, un Convenio de Donación hasta por la suma de US$200.000.-
+(doscientos mil dólares de los Estados Unidos de América), destinados a financiar actividades para mejorar el impacto del Segundo Proyecto de Desarrollo Municipal.
+Para llevar a cabo dicho Proyecto actuará como organismo ejecutor por cuenta de la República de Chile la Subsecretaría de Desarrollo Regional y Administrativo (Subdere) del Ministerio del Interior.
