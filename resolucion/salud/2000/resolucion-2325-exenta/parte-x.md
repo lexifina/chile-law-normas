@@ -1,0 +1,1 @@
+Reemplázase en el artículo 4º de la resolución Nº 1.331, de 6 de junio de 2000, del Ministerio de Salud, publicada en el Diario Oficial del día 22 de junio de este año, las expresiones ''31 de diciembre de este año'' por ''31 de junio del año 2001''.
