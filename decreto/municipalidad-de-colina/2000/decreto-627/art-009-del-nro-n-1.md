@@ -1,0 +1,1 @@
+Artículo 9º: Los decretos alcaldicios que afecten a otros servicios públicos serán notificados mediante su transcripción efectuada por medio de un oficio dirigido al jefe superior del servicio que corresponda.
