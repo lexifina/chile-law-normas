@@ -1,0 +1,1 @@
+1.- Modifícase a contar del mes de Enero de 1989, la Ordenanza local sobre Derechos Municipales por concesiones, permisos y servicios, aprobada por Decreto Alcaldicio No. 34 de fecha 10 de Enero de 1988, dejándose sin efecto el cobro señalado en el Artículo 3° No. 9 avisos comerciales o letreros luminosos; derechos correspondientes al Departamento de Rentas y Patentes.
