@@ -1,0 +1,2 @@
+Artículo 33º.- Los fondos del Servicio de Bienestar podrán ser depositados en cuentas corrientes bancarias, las cuales podrán ser subsidiarias de una Cuenta Unica Fiscal o Comerciales y sólo podrán girar conjuntamente el Jefe de Bienestar y el Contador del mismo.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, serán reemplazados por los funcionarios que los subroguen en sus cargos, y a falta de éstos, por los funcionarios que la Directiva designe.

@@ -1,0 +1,1 @@
+Artículo 10º.- Los afiliados que pierdan dicha calidad deberán efectuar el pago de las deudas pendientes con el Servicio de Bienestar en la forma y condiciones que determine la Directiva. En caso de incumplimiento responderán los codeudores solidarios.
