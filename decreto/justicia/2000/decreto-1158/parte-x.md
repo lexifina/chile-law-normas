@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica Pentecostal Poder de Dios'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 28 de octubre de 1999 y 18 de agosto de 2000, ambas otorgadas en la Notaría Pública de Puente Alto, de don Eugenio Camus Mesa.
