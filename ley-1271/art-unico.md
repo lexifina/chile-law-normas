@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al sarjento mayor, don Luis Cabrera i al capitan don Enrique Chandler permiso para que puedan prestar sus servicios a lar órdenes del Gobierno de la República del Ecuador, conservando sus puestos en el Ejército de Chile.
