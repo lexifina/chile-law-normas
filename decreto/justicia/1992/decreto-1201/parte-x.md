@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Salar Grande". con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 15 de noviembre de 1990 y 16 de septiembre de 1991, otorgadas ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández.
