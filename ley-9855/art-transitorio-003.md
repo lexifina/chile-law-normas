@@ -1,0 +1,1 @@
+Artículo 3.o El personal dependiente de la Oficina del Presupuesto y Finanzas en actual servicio será ubicado en los nuevos grados señalados en el artículo 2.o de la presente ley, por el orden de mérito y antigüedad que se indica en el artículo 3.o de esta misma ley.
