@@ -1,0 +1,2 @@
+Artículo sexto: La Dirección de Tránsito visará aquellas identificaciones que cumplan con los requisitos establecidos en el presente Reglamento y llevará un Registro de todas las credenciales otorgadas a los vendedores de fichas de la Comuna.
+Se abrirá una carpeta a cada vendedor de fichas, la que contendrá la solicitud y demás antecedentes personales. Las carpetas se ordenarán en estricto orden alfabético y contendrán también la Hoja de Vida de cada vendedor, con las anotaciones relativas a su comportamiento.

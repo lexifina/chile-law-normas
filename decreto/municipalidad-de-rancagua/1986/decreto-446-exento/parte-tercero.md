@@ -1,0 +1,1 @@
+Artículo tercero: En la ejecución de sus funciones los vendedores de fichas deberán dar estricto cumplimiento a las normas sobre estacionamiento limitados de vehículos, contenidos en la Ley de Tránsito y en la Ordenanza Municipal respectiva.
