@@ -1,0 +1,4 @@
+LEY NUM. 15.354
+RECONOCE, POR GRACIA, PARA LOS EFECTOS LEGALES QUE SEÑALA EL TIEMPO SERVIDO QUE INDICA POR DON LEANDRO MORENO GARRIDO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
