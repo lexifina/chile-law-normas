@@ -1,0 +1,1 @@
+1.- Prorrógase, por un nuevo período de dos años, los nombramientos de los señores, Juan Pablo Donoso Gumucio, y Humberto Zacarelli Sichel, como representantes del Consejo de Rectores de las Universidades de Chilenas ante el H. Consejo de Calificación Cinematográfica.
