@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase la presente ordenanza a las direcciones, departamentos y oficinas municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público; hecho, archívese.- Adriana Peñafiel Villafañe, Alcaldesa.- Ximena Hidalgo Eskuche, Secretario Municipal (S).
