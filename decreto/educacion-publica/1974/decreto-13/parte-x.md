@@ -1,0 +1,1 @@
+Declárase Monumento Histórico la Iglesia de San Ignacio, ubicada en calle Alonso Ovalle esquina de San Ignacio, de la ciudad de Santiago, con la aclaración de que sólo incluye los elementos interiores adheridos.
