@@ -1,0 +1,1 @@
+"Artículo único.- Prorrógase por el plazo de veinte años la concesión otorgada por la ley número 6.389, de 14 de Agosto de 1939, y ampliada por la ley N° 9.495, de 15 de Diciembre de 1949, al Club Deportivo y Social de Putaendo.".
