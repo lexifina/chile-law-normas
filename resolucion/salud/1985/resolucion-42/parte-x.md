@@ -1,0 +1,59 @@
+1.- Para los efectos de lo dispuesto en el artículo 23 del decreto supremo Nº 405, y en el artículo 23 del decreto supremo Nº 404, ambos de 1983, de esta Secretaría de Estado, el formato de la receta médica retenida y receta cheque, se ajustarán a las siguientes normas:
+1.A.- Receta médica retenida:
+a) En la parte superior izquierda de la receta, deberá contener impreso los nombres y apellidos del médico cirujano, cédula de identidad, ubicación de la consulta, teléfono y ciudad.
+b) A continuación se dejará un espacio para identificar al paciente: nombres y apellidos, edad, número de carnet, domicilio, ciudad y fecha de emisión.
+c) Cuerpo de la receta donde aparece la prescripción.
+d) Espacio para la firma del médico cirujano.
+e) Toda receta deberá contener, en forma clara y visible a continuación de la firma del médico cirujano, la identificación de la imprenta donde se confeccionaron dichas recetas, indicándose su nombre, RUT, domicilio, teléfono y ciudad.
+1.B.- Receta Cheque:
+a) La Receta Cheque se imprimirá en el papel químico autocopiativo, en la casa de Moneda de Chile.
+b) Su tamaño será de 113 x 287 mm.
+c) Contará de 3 cuerpos:
+c)1. Talón.
+c)2. Uso exclusivo del médico cirujano, y c)2. Uso exclusivo del Director Técnico de la farmacia.
+d) Se emitirá en original y copia.
+e) El Talón contendrá la siguiente información:
+Fecha:
+Recetado a:
+Domicilio:
+Ciudad:
+Edad:
+Cédula de identidad:
+Diagnóstico:
+Droga:
+Cantidad:
+Serie y número de la receta cheque:
+Llenado completo obligatorio por el médico:
+f) El cuerpo de uso exclusivo del médico cirujano, contendrá los siguientes datos:
+Nombres y apellidos del paciente:
+Domicilio:
+Ciudad:
+Cédula de identidad:
+Receta prescrita:
+Espacios para modificar la(s) droga(s)
+prescrita(s):
+Nombres y apellidos del médico cirujano:
+Domicilio:
+Ciudad:
+Cédula de identidad:
+Fecha de emisión:
+Firma:
+g) El cuerpo de uso exclusivo del Director Técnico,
+contendrá la siguiente información.
+Serie y número de la receta cheque:
+Nombres y apellidos del adquirente:
+Domicilio:
+Ciudad:
+Cédula de identidad:
+Nombres y apellidos del Director Técnico:
+Cédula de identidad:
+Nombre del establecimiento:
+Número de local:
+RUT:
+Fecha de despacho:
+Firma y timbre del Director Técnico:
+2.- Al despachar una Receta Cheque, el Director Técnico de la respectiva farmacia, deberá dar cumplimiento a lo dispuesto en los artículos 30 y 31 de los decretos supremos Nºs. 405 y 404, de 1983, del Ministerio de Salud, comprobando además, la absoluta identidad entre el original y la copia de dicha Receta Cheque.
+3.- Existirán tres tipos de Receta Cheque: En fondo café claro para uso exclusivo de médico cirujano; en fondo amarillo para uso en la farmacia, y en el fondo rojo para uso en hospitales psiquiátricos.
+4.- Establécese el siguiente listado de códigos, correspondientes a productos sicotrópicos y estupefacientes que deberán utilizarse al llenar los formatos de la Receta Cheque:
+Este listado será actualizado cada vez que el Instituto de Salud Pública autorice la venta de un nuevo producto, determine la suspensión, incorpore o excluya de la categoría de venta con receta cheque alguno existente.
+5.- La presente resolución entrará en vigencia el 1º de Abril de 1985, conjuntamente con los decretos supremos Nº s. 364 y 365, ambos de 26 de Noviembre de 1984, de esta Secretaría de Estado, que modifican los reglamentos de Estupefacientes y productos Sicotrópicos, respectivamente.
