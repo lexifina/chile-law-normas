@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al soldado don Virjinio Vivanco, declarado inválido absoluto en conformidad a la lei de 22 de diciembre de 1881, la pension equivalente al empleo de sarjento segundo.
