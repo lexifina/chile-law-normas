@@ -1,0 +1,1 @@
+Modifícase el decreto supremo (M). 359, de 27 de abril de 1963 ( ), que introdujo modificaciones al Reglamento 7-51/4 General de Policía Marítima, Fluvial y Lacustre, en el sentido que la fecha del decreto supremo (M). 1.340 bis, que aprobó el citado reglamento, es de 14 de junio de 1941 (''') y no como se especifica en el referido decreto.
