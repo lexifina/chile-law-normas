@@ -3,6 +3,7 @@ Autorízase el enriquecimiento de los productos alimenticios en base a cereales 
 Vitamina C (mg) 15,3
 Vitamina B1 (mg) 0,2
 Vitamina B2 (mg) 0,4
+Vitamina B12 (mcg) 0,26
 Niacina (mg/En) 3,6
 Vitamina B6 (mg) 0,5
 Acido Fólico (mcg) 46,1
