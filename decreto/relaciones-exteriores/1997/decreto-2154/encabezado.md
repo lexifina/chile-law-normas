@@ -1,0 +1,4 @@
+REGLAMENTA ASIGNACION DE TRASLADO DE MENAJE DE CASA Y EFECTOS PERSONALES DE FUNCIONARIOS DEL MINISTERIO DE RELACIONES EXTERIORES
+Núm. 2.154.- Santiago, 9 de diciembre de 1997.- Vistos: La Constitución Política de la República de Chile, en especial su artículo 32 Nº8; el decreto con fuerza de ley Nº33, en especial su artículo 46 y el decreto Nº681, ambos de 1979, del Ministerio de Relaciones Exteriores y las resoluciones Nºs. 55 de 1992 y 520 de 1996 de la Contraloría General de la República.
+Considerando: Que es necesario reglamentar adecuadamente la forma y condiciones en que se otorga la asignación de traslado de menaje de casa y efectos personales de los funcionarios diplomáticos que se desempeñan en el exterior, a fin de lograr un mejor aprovechamiento de los recursos fiscales que por este concepto se encuentran asignados al Ministerio de Relaciones Exteriores.
+D e c r e t o:
