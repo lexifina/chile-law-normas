@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese el texto del inciso 1° del artículo 3° del decreto supremo N° 1.672, de 1931, como asimismo el texto del artículo 14 del decreto supremo N° 3.158, de 1954, ambos del Ministerio del Interior, por el siguiente: "Los permisos o autorizaciones establecidos en el presente Reglamento sólo podrán ser solicitados y concedidos a personas mayores de 18 años".
