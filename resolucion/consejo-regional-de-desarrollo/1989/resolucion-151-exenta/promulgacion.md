@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese a la I. Municipalidad de La Pintana y publíquese.- Carlos Carvallo Yáñez, Brigadier General, Intendente Regional, Presidente del COREDE Metropolitano.- Magdalena Palumbo Ossa, Secretaria Ejecutiva Consejo Regional de Desarrollo Región Metropolitana
