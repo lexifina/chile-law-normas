@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Sociedad Chilena de Dermatología y Venereología", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 14 de Julio de 1982 y 07 de Enero y 06 de Marzo de 1985, otorgados ante el Notario Público de Santiago, doña Olimpia Schneider Moenne-Loccoz.
+3.- La sociedad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
