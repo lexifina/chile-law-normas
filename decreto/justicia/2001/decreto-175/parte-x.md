@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Cristiana La Vida", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de noviembre de 1998, 19 de enero, 9 de mayo, 11 de julio y 29 de diciembre de 2000 y 30 de marzo de 2001, otorgadas en las Notarías Públicas de Santiago, de don René Benavente Cash, las cinco primeras, y de doña María Gloria Acharán Toledo, la última.
