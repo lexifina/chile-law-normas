@@ -1,0 +1,1 @@
+Artículo único.-El Secretario i el Oficial de Secretaria de la Legacion de Chile en el Brasil gozarán de una asignacion anual para gastos de representacion igual a lo acordado por la lei N.° 2,660 de 17 de Junio de 1912, al personal de Secretaria de la Legacion de Chile en la República Arjentina.
