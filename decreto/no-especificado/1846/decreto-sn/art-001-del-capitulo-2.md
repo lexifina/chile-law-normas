@@ -1,0 +1,4 @@
+Art. 1.° Todo empleado de la casa, desde el momento que tome posesion de su destino, queda obligado a la estricta observancia de todos i cada uno de los artículos de este reglamento.
+2.° Cada uno segun el órden de su jerarquía estará bajo la inmediata dependencia de su superior; i así el superintendente dará órdenes que serán obedecidas por el administrador verificándose otro tanto con las que éste expida a los demas empleados subalternos i directamente a los detenidos.
+3.° Todo empleado no puede permanecer en su destino sino miéntras, a juicio de la autoridad que tiene facultad de destituirlo, esté en posesion de la honradez, moralidad i demas aptitudes que requiere su buen desempeño.
+4.° Habrá en la casa de correccion un superintendente, un administrador, un mayordomo, una mayordoma i un portero.
