@@ -1,0 +1,1 @@
+Créase a partir del 23 de Mayo de 1988, una Junta Inscriptora transitoria, hasta el 31 de Diciembre de 1988, denominada Maule - Colín con sede en la localidad de Colín y con idéntico territorio jurisdiccional a la Junta Inscriptora actual.
