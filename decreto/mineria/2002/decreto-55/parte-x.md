@@ -1,0 +1,1 @@
+1º Acéptase, a contar del 1 de mayo de 2002, la renuncia presentada por el señor Segismundo Ordenes González, RUT 3.965.405-9, a su cargo de Coordinador de Políticas Mineras, de la XI Región de Aysén, mediante DS 192 de 2001.
