@@ -1,0 +1,6 @@
+REQUISITOS DE SEGURIDAD PARA INSTALACIONES Y LOCALES DE ALMACENAMIENTO DE COMBUSTIBLES
+Núm. 226.- Santiago, 6 de Agosto de 1982.- Visto: Lo dispuesto en el artículo 2 de la Ley N° 16.391; en el decreto ley N° 1.305 de 1976; en el decreto supremo MINVU N° 458 de 1975, Ley General de Urbanismo y Construcciones; en el decreto con fuerza de ley N° 1 de 1978, del Ministerio de Minería, en relación con el artículo 20 del decreto ley N° 3.001 de 1979 y el artículo 32 N° 8 de la Constitución Política de la República de Chile,
+Considerando:
+1.- Que el Ministerio de Economía, Fomento y Reconstrucción, en uso de sus facultades legales, ha puesto en vigencia un reglamento de seguridad para el almacenamiento, transporte y expendio de gas licuado y un reglamento de seguridad para el almacenamiento, refinación, transporte y expendio al público de combustibles líquidos los cuales contienen normas mínimas de seguridad destinadas a precaver todo hecho que cause o pueda causar daño a las personas o a la propiedad, y
+2.- Que para dar cumplimiento a dicha finalidad, es necesario establecer requisitos mínimos que deben cumplir las instalaciones y locales de almacenamiento de los combustibles líquidos y gaseosos.
+Decreto:
