@@ -1,0 +1,2 @@
+Artículo transitorio: La modificación introducida por la letra b) del número 11 del artículo único del presente decreto al numeral 4. del artículo 4.3.7. de la Ordenanza General de Urbanismo y Construcciones, comenzará a regir una vez transcurrido un año desde la fecha de publicación del presente decreto en el Diario Oficial.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
