@@ -1,0 +1,1 @@
+" Se autoriza al Poder Ejecutivo para invertir anualmente la suma de quinientos pesos en la dotacion de una nueva clase particular en el Instituto nacional, donde se enseñará el método de cuenta y razon con aplicacion al comercio y a las oficinas de Hacienda. "
