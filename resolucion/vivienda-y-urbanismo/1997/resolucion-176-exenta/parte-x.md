@@ -54,8 +54,7 @@ tijerales madera (lenga),
 cubierta asbesto cemento.
 Superficie : 38,06 m².
 * Oferta 3
-C.- PROGRAMA DE VIVIENDA BASICA DE CRECIMIENTO INTERNO, D.S. Nº
-62/84.
+C.- PROGRAMA DE VIVIENDA BASICA DE CRECIMIENTO INTERNO, D.S. Nº 62/84.
 Número de viviendas : 50 viviendas de crecimiento
 interno continuas (3 y 4
 unidades), construidas
