@@ -1,0 +1,4 @@
+LLAMA A INSCRIPCION PARA LA OCTAVA OPORTUNIDAD DE POSTULACION AL SUBSIDIO HABITACIONAL DEL SISTEMA DE AHORRO Y FINANCIAMIENTO DE LA VIVIENDA Y A INSCRIPCION PARA LOS CUPOS DISPONIBLES QUE RESTAREN UNA VEZ EFECTUADA LA SELECCION CORRESPONDIENTE A LA OCTAVA OPORTUNIDAD DE POSTULACION, Y FIJA NUMERO DE SUBSIDIOS A OTORGAR Y SU DISTRIBUCION REGIONAL
+Santiago, 11 de Junio de 1986.- Hoy se resolvió lo que sigue:
+Núm. 1.791 exenta.- Visto: El DS N° 74 (V. y U.), de 1984, que regula el otorgamiento de Subsidio Habitacional para el Sistema de Ahorro y Financimiento de la Vivienda, y sus modificaciones, y en especial lo dispuesto en su artículo 6° transitorio agregado por DS N° 228 (V. y U.), de 1985, publicado en el Diario Oficial del 31 de diciembre de 1985, modificado por el DS N° 104 (V. y U.), de 1986, publicado en el Diario Oficial del 11 de junio de 1986, dicto la siguiente,
+Resolución:
