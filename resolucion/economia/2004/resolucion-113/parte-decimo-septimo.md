@@ -1,1 +1,0 @@
-Décimo séptimo: El incumplimiento a lo establecido en la presente Resolución por parte de los armadores artesanales, será sancionado conforme a lo dispuesto en la Ley General de Pesca y Acuicultura y sus modificaciones.
