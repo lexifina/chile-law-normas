@@ -1,0 +1,13 @@
+DECLARA SECRETOS O RESERVADOS LOS ACTOS Y DOCUMENTOS QUE INDICA
+Núm. 562 exenta.- Santiago, 11 de diciembre de 2002.- Vistos:
+a) Las facultades que me confiere el Art. 9º, letra i) del D.L. 2.224 de 1978.
+b) Lo dispuesto en el artículo 13º del DFL 1/19.653 de 2001, que aprobó el Texto Refundido y Sistematizado de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado.
+c) El decreto supremo Nº 26, de 28 de enero de 2001, del Ministerio Secretaría General de la Presidencia, que aprobó el Reglamento sobre Secreto o Reserva de los actos y documentos de la Administración del Estado, publicado en el Diario Oficial de 7 de mayo de 2001.
+d) La resolución Nº 520 de 1996, que fijó el Texto Refundido y Sistematizado de la resolución Nº 55 de 1992, de la Contraloría General de la República.
+e) El decreto supremo Nº 291 de 1974, del Ministerio del Interior, que regula lo relativo a la correspondencia oficial de las autoridades de la Administración del Estado;
+Considerando:
+a) Que para la debida observancia de los principios de transparencia y publicidad en el ejercicio de la función pública, procede determinar los actos administrativos, documentos y antecedentes de la Comisión Nacional de Energía que estarán afectos a secreto o reserva, por afectar intereses públicos o privados.
+b) Que la Comisión Nacional de Energía, conforme a su normativa orgánica, y específicamente los artículos 2º y 4º del D.L. 2.224 de 1978, es un organismo técnico asesor en materias relativas a la energía, al cual se le ha encomendado elaborar y coordinar los planes, políticas y del sector, velar por su cumplimiento y asesorar al Gobierno en todas aquellas materias relacionadas con la energía.
+c) Que por expreso mandato de su normativa orgánica, todos los actos jurídicos administrativos de la Comisión Nacional de Energía que sean materia de un decreto, se expedirán a través del Ministerio de Minería, en tanto que para las demás materias administrativas, referidas a su administración interna de sus bienes y servicios, como en lo relativo a su personal, la Comisión dicta resoluciones afectas o exentas directamente.
+d) Que, en atención a lo indicado precedentemente, la presente resolución será aplicable, en lo que se refiere a los actos administrativos, a aquellos emanados de la Comisión Nacional de Energía y no a los que deban ser aprobados mediante decretos del Ministerio de Minería u otro organismo del Estado, conforme a su Ley Orgánica y normas especiales del sector energía. En efecto, la publicidad de dichos actos administrativos será regulada por la autoridad competente de la Secretaría de Estado y organismos que corresponda.
+R e s u e l v o:
