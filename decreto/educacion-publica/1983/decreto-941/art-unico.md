@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo de Educación Nº 3.245, de 1982, en la siguiente forma: agrégase en el artículo 1º en la parte correspondiente a la 6ª. Región, en la columna Dirección Provincial, frente a la expresión "Cardenal Caro", lo siguiente: "Cardenal Caro".
