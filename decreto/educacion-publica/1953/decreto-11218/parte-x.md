@@ -1050,8 +1050,7 @@ Práctica del Tejido a Telar 3.a 4 4 4
 Tecnología del Teñido 3.a 2
 Práctica del Teñido 3.a 6
 Total de horas semanales 24 24 29 30
-E.- CURSOS PRE-UNIVERSITARIOS DE ADAPTACION PARA LAS
-EGRESADAS DE LAS ESCUELAS TECNICAS FEMENINAS
+E.- CURSOS PRE-UNIVERSITARIOS DE ADAPTACION PARA LAS EGRESADAS DE LAS ESCUELAS TECNICAS FEMENINAS
 Número de horas semanales
 Asignaturas Categoría 1.o Año 2.o Año
 Algebra 2.a 4
@@ -1070,8 +1069,7 @@ Historia Universal 2.a 3
 Inglés 2.a 5 5
 Taller de la Especialidad 2.a 8 8
 Total de horas semanales 36 36
-F.- CURSO DE CAPACITACION PEDAGOGICA PARA TECNICOS
-E
+F.- CURSO DE CAPACITACION PEDAGOGICA PARA TECNICOS E
 INGENIEROS
 Número de horas semanales
 Asignaturas Categoría 1.o Año 2.o Año
@@ -1093,7 +1091,7 @@ Sociología General 3.a 2
 Total de horas semanales 12 12
 2. Los nuevos Planes de Estudios entrarán en vigencia, para los Primeros Años, al iniciarse el período escolar de 1954, y continuarán aplicándose gradualmente en los años siguientes en los demás cursos.
 Los planes vigentes en esta fecha continuarán aplicándose en aquellos cursos no regidos aún por los nuevos Planes.
-3. Las horas educativas que corresponda pagar en conformidad al Reglamento General tendrán la remuneración vigente al 31 de Diciembre del presente año para las labores suprimidas por los nuevos Planes.
+3. Las horas educativas que corresponda pagar en conformidad al Reglamento General tendrán la remuneración vigente al 31 de Diciembre del presente año para las horas suprimidas por los nuevos Planes.
 4. Las remuneraciones que corresponden a las categorías serán las siguientes:
 1.a Categoría $ 4.236,60 anuales la hora semanal
 2.a id $ 4.871,40 " "
@@ -1109,7 +1107,7 @@ c) Las horas de clases de 1.a categoría de práctica y tecnología de talleres,
 d) Las horas de clases de 1.a categoría de práctica de laboratorios de la especialidad pasarán a ser de 4.a categoría de la escala de este número;
 e) Las horas de clases de 1.a categoría de práctica de laboratorios que no sean de la especialidad pasarán a ser de 3.a categoría de la escala de este número;
 f) Las horas de clases de 4.a categoría pasarán a ser de 5.a categoría de la escala de este número;
-5. Los profesores remunerados por horas de clases no podrán desempeñar más de 36 horas de 2.a categoría, 27 de 3.a, 24 de 4.a y 16 de 5.a categoría. El Consejo Universitario podrá, sin embargo, autorizar a un profesor para ejercer, en el carácter de suplente o interino, hasta dos horas más de 5.a categoría.
+5. Los profesores remunerados por horas de clases no podrán desempeñar más de 36 horas de 2.a categoría, 30 de 3.a, 27 de 4.a y 16 de 5.a categoría. El Consejo Universitario podrá, sin embargo, autorizar a un profesor para ejercer, en el carácter de suplente o interino, hasta dos horas más de 5.a categoría.
 En ningún caso un profesor podrá ejercer un número de horas de clases que equivalga a más de 36 horas de 2.a categoría. Para este efecto se entenderá que una hora de 5.a categoría equivale a dos de 2.a categoría, 3 de 4.a categoría equivalen a 4 de 2.a categoría y 5 de 3.a categoría equivalen a 6 de 2.a categoría.
 El desempeño de hasta 12 horas de clases semanales, cualquiera que sea su categoría, en la Universidad Técnica del Estado, es compatible con otros cargos rentados.
 6. El Consejo Universitario, a propuesta del Rector, podrá disponer la creación de cursos paralelos o la división de los cursos en grupos en determinadas asignaturas, a fin de obtener una mayor eficiencia en la enseñanza.
