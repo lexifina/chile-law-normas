@@ -1,0 +1,1 @@
+"Artículo único. Transfiérense gratuitamente a la Municipalidad de Castro los terrenos ganados al mar con motivo de la construcción del malecón del Puerto de Castro, y cuyos límites son los siguientes: al norte, terrenos municipales; al sur y este, con el mar, y al oeste, con calle Lillo."
