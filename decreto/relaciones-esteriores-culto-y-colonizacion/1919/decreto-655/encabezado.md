@@ -1,0 +1,4 @@
+Aprueba convenio sobre establecimiento del servicio de valijas diplomáticas entre Chile y los Estados Unidos Mejicanos.
+Núm. 655.- Santiago, 26 de mayo de 1919.- He acordado y decreto:
+Apruébase el siguiente convenio sobre establecimiento del servicio de valijas diplomáticas entre la República de Chile y los Estados Unidos Mejicanos:
+"Reunidos con esta fecha en el Ministerio de Relaciones Esteriores de la República de Chile, el Ministro del ramo, Excelentísimo señor don Luis Barros Borgoño y el Enviado Estraordinario y Ministro Plenipotenciario de los Estados Unidos Mejicanos, Excelentísimo señor don Fernando Cuen, han acordado, debidamente autorizados, establecer el servicio de valijas diplomáticas entre sus Gobiernos y sus respectivas Legaciones en Méjico y Santiago, a cuyo efecto han convenido lo siguiente:
