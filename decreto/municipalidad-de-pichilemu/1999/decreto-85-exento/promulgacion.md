@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese a Carabineros de Pichilemu, empresarios de buses e inspectores municipales para su conocimiento y cumplimiento. Archívese.- Carlos Leyton Labarca, Alcalde (S).- Jaime García Ramírez, Secretario Municipal.
