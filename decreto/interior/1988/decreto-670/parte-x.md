@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo No. 107, de 20 de Enero de 1988, de Interior en el sentido de sustituir en la letra k), Zona C, del No. 1, el número "28" por el "26", en la descripción del polígono que representa la referida Zona C, que por tanto, queda delimitado por los puntos 40, 41, 10, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 26 y 40.
