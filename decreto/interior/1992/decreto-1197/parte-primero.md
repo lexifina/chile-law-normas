@@ -1,0 +1,1 @@
+Artículo primero: Declárase Zona Seca la localidad de Isla de Maipo, comuna del mismo nombre, de la Provincia de Talagante, los días Viernes, Sábados y Domingos correspondientes al último fin de semana del mes de Septiembre de cada año.
