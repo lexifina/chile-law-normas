@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- No obstante lo dispuesto en el artículo precedente, la Municipalidad de Puerto Varas deberá entregar al Servicio Nacional de Turismo las sumas que perciba por concepto de derechos devengados en favor del mencionado Servicio a la fecha del traspaso del contrato de concesión.
