@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 3 días, a contar del 3 y hasta el 5 de junio del año 2001, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Alvaro García Hurtado, Ministro Secretario General de la Presidencia.
