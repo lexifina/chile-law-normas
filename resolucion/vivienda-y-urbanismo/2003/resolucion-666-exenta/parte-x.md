@@ -14,7 +14,7 @@ Postulación Individual
 Monto subsidio habitacional 150 U.F.
 Fecha acreditación ahorro 31 de agosto de 2003
 Localización Toda la región
-Recursos disponibles 161.927 U.F.
+Recursos Disponibles 161.407 U.F.
 Oferta 2
 PROGRAMA DE VIVIENDA PROGRESIVA
 SEGUNDA ETAPA
@@ -23,4 +23,4 @@ Postulación Individual
 Monto subsidio habitacional 18 U.F. hasta 35 U.F.
 Fecha acreditación ahorro 31 de agosto de 2003
 Localización Toda la región
-Recursos disponibles 1.080 U.F.
+Recursos disponibles 1.600 U.F.
