@@ -1,0 +1,3 @@
+REEMPLAZA LOS INCISOS QUINTO Y SEXTO DEL ARTICULO 2° DE LA LEY N° 18.225, SOBRE DESAFILIACION DE LAS INSTITUCIONES DEL NUEVO SISTEMA DE PENSIONES
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
