@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Montero Marx, General de Brigada Aérea (J), Ministro del Interior.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional.- Jorge Prado Aránguiz, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Ramón Suárez González, Subsecretario del Interior.
