@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Circulo Mutual Social y Recreativo Viejos Tercios Limonar-Portuario", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 349, con fecha 16 de Abril de 1985, ante el Notario Público de Valparaíso, don Manuel Jordán López.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
