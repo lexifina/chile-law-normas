@@ -1,1 +1,1 @@
-Declárase obligatoria la vacunación contra la fiebre amarilla de las personas que provengan de áreas en que esta enfermedad sea endémica, así como la vacunación de las personas que por cualquier razón se dirijan a la Isla de Pascua o provengan de dicho lugar.
+Declárase obligatoria la vacunación contra la fiebre amarilla de las personas que provengan de áreas en que esta enfermedad sea endémica, y que por cualquier razón se dirijan a la Isla de Pascua.
