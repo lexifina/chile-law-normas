@@ -1,0 +1,1 @@
+Por decreto No. 87, de 1986, se aprobó una modificación al convenio de traspaso de la Escuela Básica E-791, de San Bernardo, aprobado por decreto No. 970, de Educación, de 1982, que incide en la cláusula sexta, relativa al bien raíz.
