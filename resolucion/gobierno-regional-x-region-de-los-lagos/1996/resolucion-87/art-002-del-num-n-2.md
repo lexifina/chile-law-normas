@@ -1,0 +1,1 @@
+Artículo 2.- El área territorial del presente Plan Regulador queda determinada por el límite urbano, constituido por la línea poligonal cerrada entre los puntos 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, y 1 cuya descripción de puntos y tramos se incluye en el artículo 6 de la presente Ordenanza Local.
