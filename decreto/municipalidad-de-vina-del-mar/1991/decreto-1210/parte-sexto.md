@@ -1,0 +1,1 @@
+Artículo sexto.- Sin perjuicio del artículo anterior, el Concesionario podrá modificar el tiempo permitido para estacionar con cargo a una ficha. En el evento que se decida esta modificación, el Concesionario deberá comunicar a la Municipalidad y al público, con 30 días de anticipación, a través de carteles colocados en cada parquímetro.

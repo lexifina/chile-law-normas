@@ -1,0 +1,1 @@
+Artículo primero.- Las normas de la presente Ordenanza regirán lo relativo al Servicio Municipal de Parquímetros de la Comuna de Viña del Mar, sin perjuicio de las normas pertinentes de la Ley de Tránsito, Ley 15.231 y 18.287, que prevalecerán sobre esta Ordenanza.

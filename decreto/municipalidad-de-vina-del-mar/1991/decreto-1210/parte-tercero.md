@@ -1,0 +1,1 @@
+Artículo tercero.- La relación contractual entre la Municipalidad y el Concesionario del Servicio, mientras dure la concesión se regirá por las estipulaciones contenidas en el "contrato prestación servicio de instalación, mantención y explotación de parquímetros", según escritura pública de 17 de Octubre de 1990, Notario de Viña del Mar, doña Irma Naranjo Quaglia.
