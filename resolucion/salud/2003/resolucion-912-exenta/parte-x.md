@@ -7,3 +7,4 @@ Vitamina B1 (mg) 0,7
 Vitamina B2 (mg) 0,2
 Niacina (mg) 4,8
 Acido Fólico (mcg) 107,1
+Hierro (mg) 2,5.
