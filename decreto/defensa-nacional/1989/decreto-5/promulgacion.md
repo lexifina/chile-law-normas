@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Ramón Vega Hidalgo, General de Aviación, Ministro de Defensa Nacional subrogante.
+Lo que se transcribe para su conocimiento.- Ricardo Miranda Garbarini, Teniente Coronel, Subsecretario de Guerra subrogante.
