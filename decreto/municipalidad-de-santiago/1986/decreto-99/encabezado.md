@@ -1,0 +1,3 @@
+MODIFICA ORDENANZAS N°s. 14 Y 19, DE 1982, SOBRE FERIAS LIBRES
+Núm. 99.- Santiago, 21 de Enero de 1986.- Vistos: Los diversos problemas provocados por el mal aseo de los recintos de ferias libres, los continuos reclamos del vecindario afectado por el mal servicio de extracción de basuras de dichos centros de abastecimientos, el que en la actualidad es efectuado por los propios feriantes; lo informado por el Departamento de Aseo; lo informado por el Departamento de Inspección General, y en uso de las atribuciones que me confiere el DL 1289, de 1976 que contiene la Ley Orgánica de Municipalidades,
+Decreto:
