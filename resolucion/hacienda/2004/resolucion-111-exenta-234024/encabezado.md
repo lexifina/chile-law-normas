@@ -1,0 +1,2 @@
+ESTABLECE NORMAS PARA EMISION DE CERTIFICADOS TECNICOS DE MANTENCION PARA TERMINALES DE PUNTO DE VENTA Y MAQUINAS REGISTRADORAS
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 111 del 22 de diciembre de 2004 que establece:
