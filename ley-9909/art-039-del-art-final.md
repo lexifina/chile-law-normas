@@ -1,0 +1,1 @@
+Artículo 39. Las mercedes que se concedieren a particulares para servicios públicos serán temporales y su duración no podrá exceder de treinta y siete años, transcurridos los cuales todas las obras, tuberías y anexos quedarán a beneficio del Estado.

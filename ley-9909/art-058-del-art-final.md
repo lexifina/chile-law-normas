@@ -1,0 +1,1 @@
+Artículo 58. La concesión de mercedes de aguadas en las provincias de Tarapacá y Antofagasta se regirá por las disposiciones establecidas en los párrafos anteriores, según sea la naturaleza de las aguas, y estará sujeta a las disposiciones especiales de este párrafo.

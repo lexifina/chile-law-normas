@@ -1,0 +1,3 @@
+Artículo 123. La Asociación será administrada por un Directorio nombrado por las Juntas de Accionistas, que tendrá los deberes y atribuciones que le encomienda este Código y los que determinen los estatutos.
+El Directorio será elegido por el término de un año, pero continuará en funciones mientras la Junta General de Accionistas no le designe reemplazante.
+Cuando la Asociación de Canalistas se constituya judicialmente, el primer Directorio se elegirá en el comparendo de que trata el artículo 82. Este Directorio será provisional y durará en funciones hasta que la Junta General de Accionistas le designe reemplazante.

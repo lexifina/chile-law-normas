@@ -1,0 +1,1 @@
+Artículo 276. Si la capacidad efectiva del canal o de las obras de captación o represa se hubiere reducido por cualquiera modificación introducida en las obras, o por cualquiera otra causa, la Dirección lo hará presente al informar para que el titulo definitivo de la merced se otorgue por la cantidad de agua realmente aprovechada.
