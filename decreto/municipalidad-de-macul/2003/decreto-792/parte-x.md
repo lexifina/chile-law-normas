@@ -1,0 +1,4 @@
+1.- Modifícase la Ordenanza sobre Comercio en la Vía Pública, aprobada mediante decreto alcaldicio Nº 1.561, de fecha 18 de diciembre del 2002, en los siguientes términos:
+2.- Agrégase al artículo 18º, el siguiente inciso final:
+"Sin perjuicio de lo anterior, por decreto alcaldicio se podrán otorgar autorizaciones especiales que modifiquen las dimensiones u otras características de los kioscos, cuando concurran razones que las justifiquen, tales como el giro que se ejercerá por el contribuyente, las condiciones del espacio público donde se instalará, la calidad de la instalación o la temporalidad del permiso. Para tales efectos se requerirá el informe favorable de una comisión integrada por el Director de Obras Municipales, el Director de Administración y Finanzas y el Asesor Urbanista".
+3. Publíquese por la Dirección de Administración y Finanzas, la presente modificación a la Ordenanza.
