@@ -1,0 +1,2 @@
+Artículo 15º: Toda infracción o inobservancia de esta ordenanza facultará al municipio para decretar el retiro del elemento respectivo, sin perjuicio de la denuncia al Juzgado de Policía Local, quien estará facultado para aplicar una multa de hasta 5 UTM.
+De no acatarse el retiro del elemento dispuesto por el municipio, éste comunicará dicha situación al Juzgado de Policía Local para quien éste disponga el retiro con auxilio de la fuerza pública, a costa del contribuyente.
