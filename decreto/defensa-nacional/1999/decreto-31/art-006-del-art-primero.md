@@ -1,0 +1,1 @@
+Artículo 6º.- No podrá otorgase la autorización de zarpe a ninguna nave o artefacto naval que no lleve completa su dotación mínima de seguridad, salvo lo dispuesto por el artículo 14 del presente reglamento.
