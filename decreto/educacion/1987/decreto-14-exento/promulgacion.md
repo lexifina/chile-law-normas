@@ -1,0 +1,2 @@
+Anótese, publíqucse en el Diario Oficial con cargo al interesádo, e inscribase en el Registro de Centro de Formación Técnica del Ministerio de Educación Pública.- Sergio Gaete Rojas, Ministro de Educación Pública.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Marta Stefanowsky Bandyra, Subsecretario de Educación Pública subrogante.
