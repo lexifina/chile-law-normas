@@ -1,0 +1,1 @@
+Artículo segundo. En forma previa a su comercialización en el territorio nacional los productores e importadores deberán dar cumplimiento a la especificación de lubricidad que deberá ser certificada para todas las partidas de producto petróleo diesel grado A1.
