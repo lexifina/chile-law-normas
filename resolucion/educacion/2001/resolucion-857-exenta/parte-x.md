@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº 857, de 7 de febrero de 2001, se ha aprobado al Colegio Claretiano de Santiago, Plan de Estudio para Tercer Año de Enseñanza Media, el que se aplicará a partir del año escolar 2001.
