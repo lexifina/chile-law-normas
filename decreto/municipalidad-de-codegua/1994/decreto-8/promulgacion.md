@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional de la VI Región, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones municipales y archívese.- José Eduardo Silva Acevedo, Alcalde.- María Gioconda Aranis Rodríguez, Secretaria Municipal.
