@@ -1,0 +1,1 @@
+Autorízase la circulación sin disco distintivo y en días S bados en la tarde, Domingos y festivos, del vehículo, automóvil, marca Volkswagen, modelo escarabajo, motor LOO21256, Chassis N° 119205814, Rol DAE 730. R.N.V.M. HN.2577, año 1968.
