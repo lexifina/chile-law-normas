@@ -1,0 +1,7 @@
+Artículo 7º: Cada establecimiento educacional subvencionado regido por el D.F.L. Nº 2, de Educación, de 1998, o regido por el decreto ley Nº 3.166, de 1980, que no sea uni, bi o tridocente, podrá presentar un candidato al Premio de Excelencia Docente, patrocinado por uno o más de los siguientes estamentos: Consejo de Profesores; Padres y Apoderados (por el Centro respectivo si está constituido legalmente o por la mayoría de ellos si no lo está); Centro de Alumnos, cuando exista.
+Para los efectos señalados en el inciso anterior, en cada establecimiento educacional se deberá constituir una Comisión de Postulación, que será encargada de seleccionar al postulante y preparar los antecedentes que se deben acompañar a la postulación. Esta Comisión estará integrada por:
+a) Un docente elegido por el Consejo de Profesores;
+b) El Director del respectivo establecimiento educacional. En los casos en que el Director sea postulado, esta función será ejercida por el docente superior que le siga en jerarquía o, en su defecto, por el docente de mayor antigüedad en el establecimiento;
+c) Un apoderado nombrado por la Directiva del Centro de Padres y Apoderados si éste estuviere constituido o elegido por la mayoría de ellos cuando no lo estuviere, y
+d) Un estudiante designado por el Centro de Alumnos, si lo hubiere.
+No podrán integrar esta Comisión los docentes que estuvieren postulando al Premio o personas vinculadas a éstos por lazos de parentesco, afinidad o consanguinidad.
