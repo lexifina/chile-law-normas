@@ -1,0 +1,1 @@
+1° Amplíase la habilitación del Paso Fronterizo de Coyhaique Alto, en la XI Región, para importar mercaderías vegetales elaboradas destinadas al consumo de la población de esa región. Estos productos deberán cumplir con las normas de internación vigentes para estas especies.
