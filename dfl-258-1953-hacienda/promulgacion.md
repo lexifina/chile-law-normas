@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese, publíquese e insértese en el Boletín de Leyes y decretos de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Orlando Latorre.- Felipe Herrera.
