@@ -1,0 +1,1 @@
+Nómbrase a contar del 11 de Diciembre de 1989, Alcalde titular de la Municipalidad de Cisnes, Provincia de Aysén, Undécima Región Aysén grado 7 de la Escala Municipal, al Sr. Benjamín José Angel Aliro Enrique Ortúzar Aguirre cédula nacional de identidad número 6.803.531-7.
