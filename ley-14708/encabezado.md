@@ -1,0 +1,3 @@
+ESTABLECE QUE LA ESCUELA NORMAL RURAL DE TALCA SE DENOMINARA ESCUELA NORMAL RURAL "JOSEFINA VALENZUELA DARLINGTON".
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
