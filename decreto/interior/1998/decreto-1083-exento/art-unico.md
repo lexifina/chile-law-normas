@@ -1,0 +1,1 @@
+Artículo único: Concédese auspicio Oficial del Supremo Gobierno al X Congreso Latinoamericano de Odontopediatría, a realizarse en la ciudad de Santiago en el mes de agosto del año 2000 en el Hotel Hyatt de Santiago, por ser un evento de interés nacional.
