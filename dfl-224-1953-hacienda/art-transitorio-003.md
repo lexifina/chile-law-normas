@@ -1,1 +1,0 @@
-Artículo 3.o La Ordenanza General y las Ordenanzas Locales en vigor, continuarán rigiendo hasta la dictación de las nuevas ordenanzas, en lo que no se opongan a las disposiciones del presente decreto con fuerza de ley.
