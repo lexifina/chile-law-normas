@@ -1,0 +1,66 @@
+CAPITULO I
+TITULO I Generalidades
+TITULO II Glosario y Siglas
+TITULO III Aspectos Básicos sobre Diseño
+TITULO IV Reglamento Interno de Seguridad
+TITULO V Responsabilidad por la Seguridad de las Instalaciones de Gas
+TITULO VI Permisos para Construcción de Nuevas Instalaciones y Ampliaciones de las Redes de Distribución
+TITULO VII Comunicación Previa de la Puesta en Servicio
+TITULO VIII Informe de Accidentes a SEC
+TITULO IX Calidad y Especificaciones del Gas de Ciudad
+CAPITULO II Materiales y Elementos para Uso en Redes de Distribución
+TITULO I Generalidades
+TITULO II Materiales y Elementos de uso Permitido
+CAPITULO III Diseño e Instalación de Redes de Distribución
+TITULO I Generalidades
+TITULO II Trazado de la Red de Distribución
+TITULO III Dimensionamiento de Tuberías
+Párrafo I. Generalidades
+Párrafo II. Espesores Mínimos de Tuberías
+TITULO IV Instalaciones de Tuberías
+Párrafo I. Disposiciones Generales
+Párrafo II. Protección contra la corrosión
+A) CONTROL DE CORROSION EXTERNA
+B) CONTROL DE CORROSION INTERNA
+C) REGISTROS
+Párrafo III. Válvulas
+A) DISPOSICION GENERAL
+B) UBICACION DE VALVULAS EN GASODUCTOS
+C) UBICACION DE VALVULAS EN REDES DE DISTRIBUCION
+Párrafo IV. Arranques Soldados
+Párrafo V. Componentes de Acero fabricados mediante Soldadura
+Párrafo VI. Sistema de Control y Límite de la Presión del Gas
+Párrafo VII. Empalmes y Medidores
+A) DISPOSICION GENERAL.-
+B) DISPOSICIONES GENERALES APLICABLES A EMPALMES DE ACERO, COBRE Y PLASTICO.-
+C) EMPALMES DE ACERO.-
+D) CONEXION DE EMPALMES A MATRICES DE ACERO.-
+E) EMPALMES DE COBRE.-
+F) EMPALMES DE PLASTICO.-
+G) INSTALACION DE MEDIDORES.-
+Párrafo VIII. Diseño de Cámaras
+Párrafo IX. Prueba de Tuberías
+CAPITULO IV Procedimientos de Operación y Mantención
+- GENERALIDADES
+- SEGURIDAD DE ABASTECIMIENTO
+C) CALIDAD Y ESPECIFICACIONES DEL GAS DE CIUDAD.-
+- SEGURIDAD DE CONTINUIDAD EN LA CALIDAD DEL GAS
+- PRESION NOMINAL DE SERVICIO
+- PRESIONES MAXIMAS Y MINIMAS DE SERVICIO
+- MEDICION DE LA PRESION DE SERVICIO
+- PRESIONES EN LA RED DE BAJA PRESION
+- CONTROL DE PRESIONES EN LA RED DE DISTRIBUCION
+- PLAN DE OPERACION Y MANTENCION
+- COMUNICACIONES
+- EJECUCION DE TRABAJOS DE MANTENCION Y CONSTRUCCION DURANTE LA OPERACION DE LA RED
+- PROCEDIMIENTO PARA OTORGAR PERMISO DE TRABAJO
+- PLANES DE EMERGENCIA
+- EXTINTORES
+- DETECCION Y REPARACION DE FUGAS DE GAS
+- PROCEDIMIENTOS DE REPARACION
+- PARTES EN LA RED DE DISTRIBUCION DEJADAS FUERA DE USO
+- REGISTROS DE MANTENCION DE TUBERIAS Y ACCESORIOS
+- MANTENCION DE CENTROS REDUCTORES DE PRESION
+- MANTENCION DE VALVULAS Y MEDIDORES
+- MANTENCION DE CAMARAS
+CAPITULO V Disposiciones Generales
