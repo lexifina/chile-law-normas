@@ -1,0 +1,1 @@
+I por cuanto, oido el Consejo de Estado, he tenido a bien sancionarlo; por tanto, promúlguese i llévese a efecto en todas sus partes como lei de la República.-Manuel Montt. -Antonio Varas.-(Boletín, libro XXII, pájinas 616 a 653, año 1854).
