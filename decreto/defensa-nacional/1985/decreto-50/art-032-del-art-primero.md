@@ -1,0 +1,1 @@
+ART. 32.- Polígono de Tiro, llamado también "Cancha de Tiro", es el espacio de terreno o recinto, perfectamente delimitado, dentro del cual se puede desarrollar con normalidad, orden y eficacia, la enseñanza y práctica de tiro con diversas armas de fuego, dentro del más estricto margen de seguridad.
