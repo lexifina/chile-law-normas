@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Santa María", que podrá usar el nombre de "O.N.G. Santa María", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº1.113, con fecha 2 de febrero de 2001, ante el Notario Público de Santiago, don Martín Vásquez Cordero, suplente del titular don José Musalem Saffie.
