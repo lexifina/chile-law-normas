@@ -1,6 +1,6 @@
 # Decreto 217 de 2001, Ministerio de Vivienda y Urbanismo: MODIFICA DECRETO Nº 47, DE 1992, ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=194720&idVersion=2002-02-20>
-- Date: 2002-02-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de febrero de 2002 (2002-02-20); publicada en el Diario Oficial el 20 de febrero de 2002, promulgada el 26 de octubre de 2001)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=194720&idVersion=2002-03-19>
+- Date: 2002-03-19 (LeyChile (BCN), versión «Última Versión» vigente desde el 19 de marzo de 2002 (2002-03-19))
 - Text layer: html
 - Units: 1
