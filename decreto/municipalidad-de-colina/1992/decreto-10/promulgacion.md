@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República las modificaciones efectuadas a la Ordenanza Municipal 1991, en lo demás se entiende plenamente vigente el texto legal citado; transcríbase a las Unidades Municipales que corresponda y archívese.- Ciro Gutiérrez Simonielle, Alcalde.- Blanca Guerrero Espinoza, Secretaria Municipal (S).
