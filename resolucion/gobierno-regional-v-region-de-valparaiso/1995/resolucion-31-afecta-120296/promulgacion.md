@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese y publíquese.- Hardy Knittel Villarroel, Intendente, Presidente del Gobierno Regional.- Sergio Arze de Souza Ferreira, Asesor Jurídico (I), Gobierno Regional V Región.
