@@ -1,0 +1,1 @@
+Artículo 1.o Para los efectos de los prescrito en el artículo 1.o de este Reglamento e individualización del profesional, todo kinesiólogo deberá acreditar en el Servicio Nacional de Salud la fecha de su título y la Universidad que lo otorgó, como asimismo informará los datos registrados en su carnet de identidad.
