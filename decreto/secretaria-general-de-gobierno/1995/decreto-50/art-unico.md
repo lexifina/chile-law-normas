@@ -1,0 +1,1 @@
+Artículo único.- Desígnase como Coordinador Técnico de la Comisión Asesora Presidencial en Materias Científicas, creada por el Decreto Supremo N° 20, de 1995, del Ministerio Secretaría General de la Presidencia, a don Jorge Zanelli Iglesias.
