@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Amigos del Arte", con domicilio en Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 26 de Mayo de 1976 y 8 de Febrero de 1977, otorgadas ante el notario público de Santiago don Sergio Rodríguez Garcés.
+3.- La corporación cuya personalidad jurídica se concede por el presente decreto deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, modificado por el decreto ley Nº 911, de 1975, y por el decreto ley Nº 1.623, de 1976.
