@@ -1,0 +1,2 @@
+1.- Apruébanse los respectivos contratos de concesión suscritos entre este Ministerio de Transportes y Telecomunicaciones y aquellos proponentes adjudicados en el proceso de Licitación Pública de Servicios de Taxis Colectivos en vías de la Provincia de Santiago y las Comunas de Puente Alto y San Bernardo Vacantes, Proceso 2004, que han dado cumplimiento al punto 4.9.1. de las Bases, ya citadas.
+2.- Los contratos aludidos y sus anexos, que por este acto se aprueban, se entenderá que forman parte integrante de la presente resolución.
