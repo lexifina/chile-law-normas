@@ -1,0 +1,1 @@
+Artículo 2°.- No obstante lo dispuesto en la presente ley, las causas que a la fecha de instalación del Juzgado de Letras del Trabajo del Departamento de La Serena estuvieren sometidas al conocimiento de otro tribunal, continuarán radicadas en este último hasta su terminación.
