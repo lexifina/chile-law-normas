@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que invierta hasta la cantidad de un millon de pesos ($ 1.000,000) oro de dieciocho peniques, en la adquisicion de carbon, de un casco de fierro para depósito flotante i en la construccion de edificios para carboneras.
