@@ -1,0 +1,4 @@
+MODIFICA DECRETOS N° 62, DE 1984; N° 167, DE 1986 Y N° 140, DE 1990
+Santiago, 16 de Diciembre de 1993.- Hoy se decretó lo que sigue:
+Núm. 138.- Visto: El D.S. N° 62 (V. y U.), de 1984, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas Destinadas a Atender Situaciones de Marginalidad Habitacional; el D.S. N° 167 (V. y U.), de 1986, que reglamenta el Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. N° 140 (V. y U.), de 1990, que reglamenta Programas de Viviendas Progresivas; la ley N° 19.221; la ley N° 19.253, que establece normas sobre Protección, Fomento y Desarrollo de los Indígenas y crea la Corporación Nacional de Desarrollo Indígena; el artículo 21 inciso cuarto de la ley N° 16.391, y las facultades que me confiere el número 8° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
