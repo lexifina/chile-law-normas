@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de la Municipalidad Pedro Aguirre Cerda'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº1.194, con fecha 18 de julio de 1997, y las escrituras públicas otorgadas con fecha 6 de febrero y 20 de abril de 1998, todos ante el Notario Público de San Miguel, don Esteban Ejsmentewicz Figueroa.
