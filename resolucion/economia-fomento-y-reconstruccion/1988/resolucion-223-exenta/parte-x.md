@@ -1,0 +1,2 @@
+1.- Reemplázase a los miembros de la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Canal Beagle Limitada, designados por resolución ministerial No. 1-87, de 1984, de este Ministerio y nominase en su reemplazo como integrantes de la citada comisión a los señores Marcos Schmitt Magasich, Patricio Meléndez Alvarado y la señora Ursula del Carmen González Rubio.
+2.- Concédese a la comisión liquidadora como plazo para el cumplimiento de sus funciones, el comprendido entre el 01 de Enero y el 31 de Marzo de 1989, ambas fechas inclusives.
