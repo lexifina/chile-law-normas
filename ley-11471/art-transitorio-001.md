@@ -1,0 +1,1 @@
+Artículo transitorio. Las publicaciones de solicitudes de mercedes de agua en actual tramitación, que hayan sido efectuadas en la forma ordenada por los Gobernadores respectivos, o que a juicio de la Dirección de Riego hubieren tenido suficiente publicidad, se considerarán válidamente hechas.
