@@ -1,0 +1,1 @@
+Artículo quinto: El incumplimiento de cualquiera de las condiciones, requisitos, obligaciones y prohibiciones señalados en los artículos precedentes será causal suficiente para dejar sin efecto la concesión otorgada por el presente decreto, sin perjuicio de las demás sanciones que procedan, de acuerdo a la normativa legal vigente.
