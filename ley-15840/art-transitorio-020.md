@@ -1,0 +1,2 @@
+Artículo 20.°- El personal de operarios dependiente de la Dirección de Obras Sanitarias a que se refiere el artículo 77.°, que se encontrare en funciones a la fecha de la presente ley, será encasillado entre los grados 20.° y 27.° de la escala única que esta ley dispone.
+Sin perjuicio de lo establecido en el inciso anterior podrá encasillarse en la Planta de Oficiales Técnicos al personal de operarios que acredite estudios especiales o experiencia suficiente, calificada por el Director de Obras Sanitarias y por el Director General.
