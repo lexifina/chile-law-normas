@@ -1,0 +1,1 @@
+Artículo 32º: La entrega de los recursos se llevara a efecto de acuerdo a la disponibilidad presupuestaria del municipio, en las cuotas que se estimen convenientes y pudiendo hacerse incluso hasta en dos periodos presupuestarios consecutivos, si el proyecto así lo amerita.
