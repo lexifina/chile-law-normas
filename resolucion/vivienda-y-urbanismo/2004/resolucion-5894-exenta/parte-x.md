@@ -1,0 +1,4 @@
+1°.- Autorízase el otorgamiento de un mayor monto de subsidio habitacional Ley N° 19.281, en favor de las tres (3) personas individualizadas en el Considerando c) de esta resolución, por el mayor monto que se señala y con las características del contrato de arrendamiento con promesa de compraventa que en el mismo considerando se mencionan.
+2°.- Procédase a la exclusión del Registro de Postulantes de las personas a que se refiere el Considerando c) de esta resolución, y a su incorporación al Registro de Beneficiarios de este Subsidio. Los subsidios se otorgarán con cargo al número de subsidios habitacionales determinados conforme al artículo 53 de la ley Nº 19.281.
+3°.- El mayor monto de subsidio indicado en el Considerado c) de esta resolución, ascendente al monto que se señala, se imputará a los recursos dispuestos para el año 2004.
+4°.- La visación de la Dirección de Presupuestos del Ministerio de Hacienda consta al pie de esta resolución.
