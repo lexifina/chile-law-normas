@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la recopilación de leyes y reglamentos de la Contraloría General de la República.- Carlos Figueroa Serrano, Vicepresidente de la República.- Jaime Pérez de Arce Araya, Ministro de Educación (S).- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted, Jaime Pérez de Arce Araya, Subsecretario de Educación.
