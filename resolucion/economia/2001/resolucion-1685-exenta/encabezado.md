@@ -1,0 +1,3 @@
+APRUEBA PROGRAMA DE ESTUDIOS DE LA CARRERA "TECNICO EN ELECTRICIDAD INDUSTRIAL" IMPARTIDA POR EL LICEO INDUSTRIAL SAN AGUSTIN DE PUÑUAL, DE CHILLAN
+Núm. 1.685 exenta.- Santiago, 20 de noviembre de 2001.- Vistos: Lo dispuesto en el artículo 131º, Nº 4 del DFL Nº 1 de 1982, del Ministerio de Minería; en el decreto supremo Nº 92, artículo 11º, de 1983, modificado por el decreto supremo Nº 239, de 1983, por el decreto supremo Nº 258, de 1984, y por el decreto supremo Nº 68, de 1989, todos del Ministerio de Economía, Fomento y Reconstrucción; en la ley Nº 18.410 y en la resolución exenta Nº 520, de la Contraloría General de la República,
+R e s u e l v o:
