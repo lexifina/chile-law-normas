@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales y archívese.- Adriana Gaete de Vial, Alcaldesa.- Eugenio Barriga Baglietto, Secretario Municipal, Abogado Defensa Municipal.
