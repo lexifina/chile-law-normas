@@ -1,0 +1,1 @@
+I por cuanto, oido el Consejo Estado, he tenido a bien aprobarlo i sancionarlo; por tanto, ordeno se promulgue i lleve a efecto en todas sus partes como lei de la República.- Federico Errázuriz.- Eulojio Altamirano.- (Boletin, libro XLII, pájinas 310 i 317, año 1874).
