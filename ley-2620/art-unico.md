@@ -1,0 +1,1 @@
+Artículo único.- Declárase de abono a don Temístocles Urrutia, Inspector Jeneral de Colonizacion e Inmigracion, para los efectos de su jubilacion, ocho años nueve meses i trece dias que estuvo separado del servicio público con motivo de los sucesos del año de 1891.
