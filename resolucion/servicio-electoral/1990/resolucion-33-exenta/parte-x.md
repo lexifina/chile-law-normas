@@ -1,0 +1,3 @@
+1.- Declárese caducado el derecho a inscripción en el Registro de los Partidos Políticos de la entidad denominada "Partido Socialdemócrata", en formación, cuya sigla es "P.S.D.".
+2.- Requiérase al Notario Sr. Arturo Carvajal Escobar, para que se haga constar la caducidad del derecho a inscripción, al margen de las escrituras públicas de constitución del "Partido Socialdemócrata", en formación otorgadas ante aquel Ministro de fe, con fechas 21 de Junio de 1989 y 08 de Agosto del mismo año.
+3.- Anótese la presente Resolución al margen del Registro de la Directiva Provisional del "Partido Socialdemócrata", en formación, de fs. 37 No. 43, del Registro de Directivas Centrales de Partidos Políticos.
