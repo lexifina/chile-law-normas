@@ -1,2 +1,1 @@
-Artículo 7.2.5. Los conjuntos de viviendas sociales deberán contemplar el equipamiento comunitario mínimo señalado en los estándares definidos por el Ministerio de Vivienda y Urbanismo.
-Se exceptuarán de esta obligación los predios existentes con una vivienda y que se densifican con una más, o los que se emplazan en zonas de renovación urbana.
+Artículo 7.2.5. En las viviendas sociales la puerta de acceso de los edificios colectivos o individuales, no podrá distar más de 30 m de una vía de tránsito público, o espacio público medida desde el correspondiente deslinde del terreno común.
