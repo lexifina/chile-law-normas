@@ -1,0 +1,1 @@
+Artículo 18°.- La representación legal de las Mutualidades de Empleadores corresponderá a su presidente, el cual estará facultado para conferir mandatos judiciales y extrajudiciales, con acuerdo del respectivo Directorio y en conformidad a las disposiciones de los estatutos.
