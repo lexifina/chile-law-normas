@@ -1,0 +1,3 @@
+CONCEDE AL "INTERNATIONAL SPORTING CLUB" EL USO Y GOCE GRATUITO, POR EL TIEMPO QUE INDICA, DE LOS TERRENOS QUE SEÑALA, UBICADOS EN SANTIAGO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
