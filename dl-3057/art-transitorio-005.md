@@ -1,0 +1,2 @@
+Artículo 5°- El capital de la sociedad a que se refiere el artículo precedente, se dividirá en acciones nominativas de igual valor nominal, pertenecientes a una misma y única serie. Las acciones serán transferibles en conformidad a las normas legales.
+Para el establecimiento del capital inicial, la sociedad podrá capitalizar las reservas patrimoniales que sean susceptibles de serlo, sin que al respecto rija lo dispuesto en el artículo 1° del decreto ley N° 619, de 1974.
