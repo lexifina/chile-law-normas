@@ -1,10 +1,3 @@
 1.- Declárase el control obligatorio de la plaga Ascochyta rabiei en las comunas de Nueva Imperial, Carahue, Teodoro Schmidt, Padre Las Casas, Lautaro, Perquenco y Galvarino de la IX Región y en los predios con siembra de garbanzo (Cicer auriantum) procedente de Australia e ingresada al territorio nacional durante el mes de junio de 2002, en la Región Metropolitana y V Región.
 2.- Facúltase a los directores regionales del SAG de las Regiones Metropolitana, V y IX para notificar a los propietarios, arrendatarios o tenedores a cualquier título de los predios sembrados con semilla de garbanzo procedente de Australia e individualizada en el punto anterior, la adopción de las siguientes medidas fitosanitarias las que serán de cargo de los afectados y de aplicación inmediata:
 2.1.1 Destinar únicamente a consumo los granos de garbanzo producidos a partir de la siembra con semilla infestada, prohibiéndose la utilización de estos granos como semilla.
-2.1.2 Realizar el descascarado de los granos de garbanzo inmediatamente después de la cosecha.
-2.1.3 Eliminar los rastrojos de cosecha y los restos de selección y descascarado de los granos de garbanzo, mediante su enterrado en el mismo potrero, a una profundidad igual o superior a los 40 cm.
-2.1.4 Limpiar la maquinaria agrícola utilizada en la cosecha, y en la selección o limpieza del garbanzo, por medio de aire forzado u otro mecanismo que garantice la eliminación de los restos vegetales.
-2.1.5 Excluir los potreros afectados del cultivo de garbanzo durante tres años.
-3.- Las semillas de garbanzo individualizadas en el punto 1 de la resolución presente y que no hayan sido sembradas, deberán ser reexportadas o destruidas.
-4.- Durante el período de cuarentena, se deberá hacer seguimiento fitosanitario de los potreros infestados o sospechosos de estarlo para verificar la ocurrencia de plantas voluntarias de garbanzo, las cuales deberán ser destruidas.
-5.- Las infracciones a la presente resolución serán sancionadas de acuerdo al decreto ley 3.557 de 1981 de Protección Agrícola.
