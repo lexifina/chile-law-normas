@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la corporación denominada "Asociación de Ferroviarios Jubilados de Chile", con domicilio en Santiago; y
+2º Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago, don Luis Cousiño Talavera, con fecha 5 de Febrero del presente año y modificada por escritura otorgada ante el mismo funcionario, con fecha 19 de Noviembre último.
