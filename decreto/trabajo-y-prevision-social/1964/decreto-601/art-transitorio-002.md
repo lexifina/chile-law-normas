@@ -1,0 +1,2 @@
+Artículo 2º.- Los imponentes en virtud de la ley y del presente Reglamento tienen derecho a acogerse a los beneficios de la Ley de Continuidad de la Previsión en la Caja de Previsión de Empleados Particulares.
+El plazo de 60 días contemplado en el artículo 7º del texto refundido de la ley N° 10.986 se contará desde la fecha en que se transcriba al interesado el acuerdo del Consejo de la Caja por el cual se le califica como imponente en virtud de la ley.
