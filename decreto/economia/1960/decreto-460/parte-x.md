@@ -1,0 +1,1 @@
+Derógase el decreto supremo N.o 169, de 25 de Febrero de 1960, publicado en el "Diario Oficial" de 9 de Marzo de 1960, del Ministerio de Economía, que limitó en todo el territorio nacional las patentes y permisos municipales para los giros de panadería, carnicería, verdulería y frutería.
