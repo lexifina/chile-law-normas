@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION DEL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL MINISTERIO DE ECONOMIA, FOMENTO Y RECONSTRUCCION
+Núm. 10.- Santiago, 23 de febrero de 2001.- Visto: Lo dispuesto en las leyes Nº 11.764, artículo 134; Nº 16.395, artículo 24; y Nº 17.538, artículo único; en los D.S. Nº 28, de 1994 y Nº 2, de 1997, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; lo informado por la Superintendencia de Seguridad Social; y la facultad que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile, y el D.S. Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia,
+D e c r e t o:
