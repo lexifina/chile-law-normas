@@ -1,2 +1,0 @@
-Por resolución Nº1.025, de 27 de julio de 1998, de esta Subsecretaría autorízase, a PESQUERA ISABELLA LIMITADA para continuar desarrollando actividades pesqueras con la nave ''Chonos 73'', en el litoral de la IV a la VII Regiones, por fuera del área de reserva artesanal, respecto del recurso hidrobiológico Merluza común, con red de arrastre.
-Déjase sin efecto la resolución Nº1.409, de 1992, de esta Subsecretaría, que autorizó a doña Ruth Vásquez Navarro para operar la nave ''Chonos 73''.
