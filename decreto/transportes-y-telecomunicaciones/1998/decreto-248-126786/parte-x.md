@@ -1,0 +1,2 @@
+Desígnase, a contar de esta fecha, como Director de la Empresa Portuaria Talcahuano-San Vicente, a don Octavio Selín Jara Wolff, Rut: 4.895.666-1, por el tiempo que reste para completar el período por el cual fue nombrado el señor José Luis Mardones Santander.
+Por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones, sin esperar la total tramitación del presente decreto.
