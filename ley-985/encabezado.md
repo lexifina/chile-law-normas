@@ -1,2 +1,0 @@
-Lei núm. 985.- Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
-PROYECTO DE LEY
