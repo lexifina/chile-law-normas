@@ -1,0 +1,5 @@
+Artículo único: Modifícase el D.S. Nº 29 (V. y U.), de 1984, en la forma que a continuación se señala:
+1.- Sustitúyese el inciso segundo del artículo 69 por el siguiente:
+''Al término de la ejecución material de la obra el contratista deberá solicitar su recepción y hacer entrega al Director de la Obra de los Certificados que corresponda y de la ficha de prerecepción autocontrolada señalada en el Manual, a fin de dar cumplimiento a las condiciones del contrato. Si el Director de la obra no tiene observaciones que formular y, además, ha recibido la documentación mencionada, informará al presidente de la comisión receptora la fecha de término real del contrato, en un plazo máximo de dos días hábiles a contar de esta fecha, a fin que la comisión se constituya en la obra para proceder a su recepción. La comisión receptora tendrá un plazo máximo de tres días hábiles a contar de la notificación para constituirse en terreno.''.
+2.- Suprímese el número 9 del artículo 75, pasando el actual número 10 a ser número 9.
+3.- Suprímese la letra g) del artículo 76, pasando la actual letra h) a ser letra g).
