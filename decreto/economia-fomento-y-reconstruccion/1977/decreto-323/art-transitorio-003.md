@@ -1,0 +1,2 @@
+Artículo 3°- La comisión que conocerá de la apelación estará integrada por el Director Nacional de Turismo, quien la presidirá; por un funcionario del Ministerio de Economía, Fomento y Reconstrucción, y por un representante de la Asociación Chilena de Hoteles, Restaurantes y Ramos Similares, la que deberá designar, para estos efectos, un representante en carácter de titular y otro como suplente.
+Esta Comisión deberá sesionar con la totalidad de sus miembros y adoptará sus acuerdos por mayoría de votos.
