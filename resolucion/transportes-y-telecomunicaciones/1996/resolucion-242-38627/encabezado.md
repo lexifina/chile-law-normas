@@ -1,0 +1,3 @@
+FIJA MODALIDAD DE CERTIFICADO DE INSCRIPCION EN REGISTRO QUE INDICA PARA EL SERVICIO DE TAXIS COLECTIVOS Núm. 242 exenta.- Santiago, 21 de febrero de 1996.- Visto: Lo dispuesto por el artículo 2° transitorio del D.S. N° 212/92, del Ministerio de Transportes y Telecomunicaciones,
+Considerando: La necesidad de otorgar medios que faciliten, al Departamento de Fiscalización de esta Secretaría de Estado y a Carabineros de Chile, el control y fiscalización de los servicios de transporte público y remunerado de pasajeros, prestados a través de taxis colectivos en la Región Metropolitana.
+R e s u e l v o:
