@@ -1,0 +1,2 @@
+Artículo transitorio. Los actuales pensionados podrán solicitar de la Caja que se les apliquen las nuevas disposiciones sobre reintegro de fondos, considerando como adeudada la parte no amortizada de los fondos girados o aplicados y sus intereses hasta el 30 del mes en que se solicite la nueva forma de reintegro.
+El nuevo monto de las pensiones regirá desde el 1° del mes siguiente a la fecha de la solicitud".
