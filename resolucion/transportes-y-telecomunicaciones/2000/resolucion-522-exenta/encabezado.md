@@ -1,0 +1,6 @@
+ESTABLECE QUE LOS SERVICIOS RURALES DE TRANSPORTE PUBLICO DE PASAJEROS QUE INGRESEN A LA PROVINCIA DE SANTIAGO Y COMUNAS DE PUENTE ALTO Y SAN BERNARDO DEBERAN CONTAR CON UN LUGAR HABILITADO PARA FINALIZAR SU TRAYECTO
+Núm. 522 exenta.- Santiago, 22 de mayo de 2000.- Visto: Lo dispuesto por el artículo 54 del DS 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes,
+Considerando:
+1) La necesidad de continuar con la política de regulación y ordenamiento de los servicios rurales de transporte público de pasajeros que ingresan a la provincia de Santiago y las comunas de San Bernardo y Puente Alto.
+2) Que coherente con la señalada política de transporte resulta oportuno exigir a los señalados servicios rurales que tengan en su lugar de destino recintos especialmente habilitados fuera de la vía pública, para evitar, en consecuencia, que los mencionados móviles puedan circunvalar dentro del radio urbano de la ciudad de Santiago, incrementando con ello los problemas de congestión y contaminación que hoy aquejan a dicha capital, contribuyendo objetivamente a mejorar para los usuarios las condiciones en que actualmente se prestan los señalados servicios,
+R e s u e l v o:
