@@ -1,0 +1,1 @@
+Artículo 2º. Para estos efectos, se entenderán por transferencias de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca en bienes o servicios y, en especial, los subsidios para el financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos, otorgados por la Municipalidad de El Quisco.

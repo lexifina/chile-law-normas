@@ -1,0 +1,1 @@
+Artículo 1º. Existirá en la Municipalidad de El Quisco un Registro Público de Personas Jurídicas Receptoras de Fondos Públicos, y un Registro Público de Donaciones con Franquicias Tributarias, ambos a cargo del Departamento de Finanzas.
