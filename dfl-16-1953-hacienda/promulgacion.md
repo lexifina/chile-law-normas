@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- C. IBAÑEZ C.- Guillermo del Pedregal.- Abdón Parra.- Oscar Fenner.- Orlando Latorre.- Juan B. Rossetti.- María Teresa del Canto.- Arturo Olavarría.- Leandro Moreno.- Abdón Parra (Subrogante de Justicia).- Francisco Acevedo.- Waldermar Contts.- Venancio Coñuepan.
