@@ -1,0 +1,1 @@
+Artículo 10.o El Escalafón de Oficiales Ejecutivos será incrementado en las plazas del Escalafón de Oficiales Ingenieros, señalados en el D.F.L. N.o 148, de 1953, a medida que vayan quedando vacantes las últimas plazas de su grado más bajo.
