@@ -1,0 +1,1 @@
+Artículo 4° Para la mejor ejecución del presente Acuerdo, los Países Miembros realizarán los esfuerzos necesarios para buscar soluciones adecuadas que permitan resolver los problemas derivados de la mediterraneidad de Bolivia.
