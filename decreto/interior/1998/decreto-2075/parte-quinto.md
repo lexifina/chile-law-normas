@@ -1,0 +1,1 @@
+Artículo quinto: Facúltase, en el caso de los menores Makarena Andrea y Marco Gonzalo Flores Muñoz, a doña María Soraya Muñoz Gallardo, Rut. 12.358.877-0; en el caso del menor Luis Jesús González Sánchez, a doña Magali del Carmen Sánchez Garrido, Rut. 6.475.318-5; para cobrar la pensión en su representación.
