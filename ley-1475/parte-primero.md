@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autorízase al Presidente de la República para enviar dos delegados especiales a la Conferencia Internacional Americana de Méjico, con el carácter de Enviados Estraordinarios i Ministros Plenipotenciarios.
