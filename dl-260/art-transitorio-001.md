@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS Artículo 1°.- La primera diferencia resultante de las remuneraciones acordadas en el presente decreto ley no será descontada a los interesados y el Fisco enterará a la Caja de Previsión de Carabineros la cantidad equivalente a dicha primera diferencia.
