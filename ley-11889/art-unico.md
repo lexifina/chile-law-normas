@@ -1,0 +1,2 @@
+"Artículo único.- Concédese, con motivo del centenario de su fundación, una subvención extraordinaria y por una sola vez, de dos millones de pesos ($ 2.000.000), a la Sociedad Tipográfica de Valparaíso, para la terminación de su edificio propio, ubicado en calle Canciani N° 762, de dicha ciudad.
+El gasto que significa la presente ley se imputará a la mayor entrada que produzca la cuenta "C-26.- Impuesto a las barajas (Fajas valoradas)" del Presupuesto de Entradas del año 1955."
