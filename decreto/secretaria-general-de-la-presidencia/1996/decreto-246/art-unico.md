@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por D. Jorge Rosenblut Ratinoff, R.U.T. N° 6.243.657-3, al cargo de Subsecretario General de la Presidencia de la República, a contar desde el 11 de noviembre de 1996.
