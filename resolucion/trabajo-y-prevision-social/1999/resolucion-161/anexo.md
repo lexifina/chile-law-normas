@@ -1,0 +1,3 @@
+APRUEBA REFORMA DE ESTATUTOS A ''PROVIDA INTERNACIONAL S.A.''
+Certifico que por resolución NºE-161-99, de fecha 23 de julio de 1999, se autorizó la reforma introducida a los estatutos de la sociedad ''Provida Internacional S.A.'', Filial de la Administradora de Fondos de Pensiones Provida S.A., acordada en la Junta General Extraordinaria de Accionistas de fecha 1º de julio de 1999, cuya acta se redujo a escritura pública con igual fecha, ante el Notario de Santiago, don Martín Vásquez Cordero, Suplente del Titular don José Musalem Saffie.
+Santiago, julio 23 de 1999.- Andrés Cuneo Macchiavello, Superintendente Subrogante.
