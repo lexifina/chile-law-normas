@@ -1,0 +1,1 @@
+Artículo transitorio.- Los establecimientos actualmente en funcionamiento tendrán un plazo de tres años para cumplir con las disposiciones del presente reglamento, plazo que se contará desde la fecha de la notificación al propietario o al administrador de la resolución correspondiente.
