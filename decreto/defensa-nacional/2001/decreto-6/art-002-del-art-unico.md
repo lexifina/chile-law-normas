@@ -1,0 +1,1 @@
+Artículo 2º.- La Autoridad Marítima podrá negar el ingreso a puertos nacionales o su navegación por aguas interiores, de cualquier nave que no acredite documentalmente el cumplimiento de la obligación impuesta por el artículo precedente.
