@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial, e imprímase según el tiraje del Ceremonial Naval de la Armada.- AUGUSTO PINOCHET UGARTE, General del Ejército, Presidente de la República.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Víctor Larenas Quijada, Capitán de Navío, Subsecretario de Marina.
