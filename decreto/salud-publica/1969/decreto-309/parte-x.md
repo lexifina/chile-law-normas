@@ -1,0 +1,1 @@
+Agrégase en el inciso 2.o del artículo 9.o del decreto supremo N.o 110, de 26 de Junio de 1963, del Ministerio de Salud Pública, a continuación de la expresión "(Microbiología)" un punto y coma (;) y los términos "Ortopedia y Traumatología".
