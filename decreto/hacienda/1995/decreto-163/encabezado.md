@@ -1,0 +1,2 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONALES LAS VI JORNADAS TECNICAS DE LA CELULOSA Y EL PAPEL, Y LA IV FERIA INTERNACIONAL PROVEEDORA DEL AREA CELULOSA, PAPEL Y FORESTAL
+Núm. 163 exento.- Santiago, 4 de Septiembre de 1995. Vistos: la solicitud de la Asociación Técnica de la Celulosa y el Papel, de fecha 25 de Agosto de 1995 y sus antecedentes, y lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, D e c r e t o:
