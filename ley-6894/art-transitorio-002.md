@@ -1,1 +1,1 @@
-Artículo 2.o Respecto de las escrituras públicas o sentencias judiciales otorgadas o dictadas con anterioridad a la presente ley, se contará el plazo de un año para practicar la subinscripción correspondiente, desde la fecha inicial de vigencia de esta ley.
+Art. 2° Respecto de las escrituras públicas o sentencias judiciales otorgadas o dictadas con anterioridad a la presente ley, se contará el plazo de un año para practicar la subinscripción correspondiente, desde la fecha inicial de vigencia de esta ley.
