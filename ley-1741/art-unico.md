@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el jefe de la Seccion Topográfica de la Inspeccion Jeneral de Tierras y Colonizacion, don Tirso Rodríguez, concédesele, por gracia, un abono de seis años para los efectos de su jubilacion.
