@@ -1,0 +1,1 @@
+ARTICULO 19 En función de las características de uso del suelo y demás normas urbanísticas, las áreas señaladas en el artículo anterior se han dividido en zonas, graficadas en el plano PR-13, a saber: Z-1, Z-2, Z-3, Z-4, Z-5, Z-6, Z-7, Z-8, ZE-4, ZE-5, ZE-6, ZE-7, ZE-8, ZR-1, ZR-2, ZR-3, ZR-4, ZR-5, ZR-6 y ZR-7.
