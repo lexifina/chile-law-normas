@@ -1,0 +1,1 @@
+"Artículo 54. La Cámara de Senadores no podrá entrar en sesion ni continuar en ella sin la concurrencia de la tercera parte de sus miembros, ni la Cámara de Diputados sin la cuarta parte de los suyos".
