@@ -1,0 +1,1 @@
+Por Decreto Exento 91 de fecha 10 de Abril de 1992 del Ministerio de Educación, se insertó en el Decreto Exento Nº225 de 1991 del Centro de Formación Técnica Fundación DUOC, las adecuaciones introducidas a la carrera de Asistente de Educador de Párvulos mención Trastornos del Aprendizaje, las que podrán aplicarse a contar del año 1992.
