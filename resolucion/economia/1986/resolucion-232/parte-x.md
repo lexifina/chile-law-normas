@@ -1,0 +1,1 @@
+Por Resolución No. 232, de 11 de Marzo de 1986, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Ilustre Municipalidad de Chaitén, para instalar y operar un establecimiento de cultivo de salmón plateado, a orillas del río Caiquenes, en localidad de Ayacara, Comuna de Chaitén, X Región.
