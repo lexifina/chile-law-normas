@@ -1,4 +1,5 @@
-DETERMINA QUE LOS PROFESIONALES LIBERALES Y OTROS QUE SEÑALA DEBERAN CONTINUAR EMITIENDO BOLETAS
+DETERMINA QUE LOS PROFESIONALES LIBERALES Y OTROS QUE
+SEÑALA DEBERAN CONTINUAR EMITIENDO BOLETAS
 Santiago, 27 de Octubre de 1978.- Hoy se ha resuelto lo que sigue:
 Núm. 1.414 exenta.- Vistos: lo dispuesto en el artículo 6º, letra A), del Código Tributario, contenido en el decreto ley Nº 830, de 27 de Diciembre de 1974, publicado en el Diario Oficial del día 31 del mismo mes y año, y en el artículo 88 del mismo cuerpo legal, modificado por el Nº 1 del artículo 3º del D.L. número 1.024, publicado en el Diario Oficial de 16 de Mayo de 1975, y
 Considerando:
