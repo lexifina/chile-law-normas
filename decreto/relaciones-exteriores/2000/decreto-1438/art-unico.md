@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Protocolo de 1988 relativo al Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974 , adoptado el 11 de noviembre de 1988 por los Estados Parte en dicho Protocolo; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la ley Nº18.158.
