@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito el 11 de marzo de 1991, por el cual este último Gobierno efectúa una donación que será empleada en el Programa de Mejoramiento Inmediato de la Atención Primaria de Salud en Chile.
