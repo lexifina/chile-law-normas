@@ -1,0 +1,2 @@
+Desígnase primer subrogante en el cargo de Director Regional de la XII Dirección Regional Punta Arenas, al señor Alfredo Arnoldo Beltrán Díaz, R.U.T. No.
+5.770.247-8 Directivo grado 10°, Jefe de la División Fiscalización de la expresada Dirección Regional. Por razones impostergables de buen servicio la presente resolución producirá sus efectos antes de su total tramitación, y modifica en la parte pertinente la resolución No. 274, de 22 de Octubre de 1974.
