@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Empresa Computación Microfilmada S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 10.045, con fecha 15 de noviembre de 1994, y la escritura pública otorgada con fecha 5 de mayo de 1995, ambos ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
