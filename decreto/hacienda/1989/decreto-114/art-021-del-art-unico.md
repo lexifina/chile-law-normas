@@ -1,4 +1,0 @@
-ARTICULO 21°.- Una vez establecidos los resultados de los eventos deportivos, se procederá por el sistema de computación a seleccionar las apuestas ganadoras.
-Para tal efecto, se asignará un punto a cada pronóstico correcto y se considerarán ganadoras de primera puntuación aquellas apuestas que acierten la totalidad de los resultados de los eventos establecidos en cada concurso. Lo dispuesto en este inciso se entenderá sin perjuicio de las facultades conferidas a Polla Chilena de Beneficencia S.A. por el artículo 35° del presente Reglamento.
-En caso de no existir ganadores que acierten la totalidad de los resultados el monto de premios correspondiente se acumulará para el concurso siguiente, y, así sucesivamente, hasta que hubiese ganadores.
-No se pagarán premios cuyos montos sean inferiores al valor de la apuesta máxima.
