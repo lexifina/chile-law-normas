@@ -1,0 +1,1 @@
+Artículo transitorio: Para el año escolar 1999, el plazo para que los establecimientos educacionales elaboren su Reglamento de Evaluación será hasta el 31 de julio, haciendo difusión de él a los alumnos, padres y apoderados en las reuniones que cada establecimiento acuerde.
