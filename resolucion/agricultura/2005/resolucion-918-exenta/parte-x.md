@@ -1,0 +1,2 @@
+1.- Apruébase el "Programa de Aseguramiento Oficial para Animales Vivos y Material Genético" de Nueva Zelanda, para los efectos de la habilitación de establecimientos de origen de animales vivos y material genético de rumiantes de exportación a Chile, procedentes de aquel país.
+2.- Sólo se podrán internar a Chile desde Nueva Zelanda, animales vivos y material genético de rumiantes que procedan de establecimientos habilitados por la autoridad competente de dicho país, lo que deberá constar en el certificado sanitario oficial.
