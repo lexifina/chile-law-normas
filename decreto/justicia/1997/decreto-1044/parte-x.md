@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Profesionales, Padres y Amigos de Niños Fisurados'', que también podrá usar la sigla de ''Propanif'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 5 de enero de 1990 y 2 de octubre de 1997, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
