@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Regional de Uniones Comunales de Juntas de Vecinos de la Quinta Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de septiembre de 2000 y 5 de julio de 2001, otorgadas ante el Notario Público de Viña del Mar, don Raúl Tavolari Vásquez.
