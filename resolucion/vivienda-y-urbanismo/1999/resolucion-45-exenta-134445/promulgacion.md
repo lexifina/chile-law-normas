@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y un diario de circulación regional y transcríbase.- Julio Fernández Mallo, Secretario Regional Ministerial de Vivienda y Urbanismo, Región de Magallanes y de la Antártica Chilena Subrogante.
