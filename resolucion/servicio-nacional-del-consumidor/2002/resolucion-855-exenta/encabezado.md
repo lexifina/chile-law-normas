@@ -1,0 +1,4 @@
+DECLARA CARACTER SECRETO O RESERVADO DE ACTOS Y DOCUMENTOS QUE INDICA
+Núm. 855 exenta.- Santiago, 7 de octubre de 2002.- Considerando: Que para el debido cumplimiento de los principios de transparencia y publicidad de la función pública y para el ejercicio por parte de los administrados de los derechos derivados de esos principios, corresponde determinar los actos y documentos de este Servicio Nacional del Consumidor que estarán afectos a secreto o reserva, y
+Visto: Lo dispuesto en el artículo 13 de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; artículo 57 de la ley Nº 19.496; el decreto Nº26, de 2001, del Ministerio Secretaría General de la Presidencia, que contiene el Reglamento sobre el Secreto o Reserva de los Actos y Documentos de la Administración del Estado, y en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+R e s u e l v o:
