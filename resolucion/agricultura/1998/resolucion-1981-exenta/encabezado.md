@@ -1,0 +1,10 @@
+AUTORIZA CAZA DE ZORRO GRIS EN LA ISLA GRANDE DE TIERRA DEL FUEGO, XII REGION
+(Resolución)
+Núm. 1.981 exenta.- Santiago, 30 de junio de 1998.- Visto: Lo informado por el Director Regional del Servicio Agrícola y Ganadero de la XII Región en su Ord. Nº 774 del 3.06.1998; lo observado en el estudio: Censo Poblacional de Zorro Gris (Pseudalopex griseus) en Tierra del Fuego, XII Región; y, lo dispuesto en la Ley de Caza Nº 19.473, en el DFL Nº 294, de 1960, del Ministerio de Agricultura; en el decreto supremo Nº 133, de 1992, ambos del Ministerio de Agricultura; en la ley Nº 18.755 modificada por la ley Nº 19.283; el artículo 32, Nº 8 de la Constitución Política de la República, y
+Considerando:
+Primero: Que la especie conocida como zorro gris, chilla, zorro chico o zorro pampero (Pseudalopex griseus) fue introducida en el área de Onaisin, Isla de Tierra del Fuego en 1951, con el objeto de controlar la plaga de conejos que existía en esa fecha;
+Segundo: Que la población de la especie zorro gris o chilla ha experimentado un apreciable incremento en la Isla Grande de Tierra del Fuego, XII Región, de acuerdo a los censos poblacionales realizados por el Servicio Agrícola y Ganadero en los últimos años;
+Tercero: Que debido a este aumento se ha apreciado un paulatino decrecimiento en las densidades poblacionales de la avifauna nativa de la provincia de Tierra del Fuego. Además, el aumento del zorro gris ha producido una disminución de la subespecie de zorro culpeo de Tierra del Fuego (Pseudalopex culpaeus lycoides), taxón considerado como uno de los más amenazados de extinción en Chile;
+Cuarto: Que dicho aumento poblacional, ha ocasionado un marcado incremento en la predación sobre el ganado ovino, situación que puede ser especialmente grave en la época de parición.
+Quinto: Que el artículo 9º de la ley Nº 19.473 señala que la caza de animales de las especies protegidas, en el medio silvestre, sólo se podrá efectuar en sectores o áreas determinadas y previa autorización del Servicio Agrícola y Ganadero, con la finalidad de controlar la acción de animales que causen graves perjuicios al ecosistema.
+R e s u e l v o:
