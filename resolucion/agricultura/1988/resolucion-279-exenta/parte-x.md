@@ -1,0 +1,1 @@
+1.- Derógase la resolución No. 645 exenta, del 04 de Noviembre de 1987, de este mismo origen, que declaraba zona amagada el territorio comprendido por los campos de veranada y campos de alto riesgo ubicados en la cordillera de la VII Región.
