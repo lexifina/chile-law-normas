@@ -1,0 +1,2 @@
+Artículo 6º.- En cuanto al procedimiento de marcación para establecer comunicaciones internacionales se permite en forma transitoria el uso de un segundo tono de invitación a marcar. Por lo tanto, cuando se emplee este procedimiento, después de haber marcado el prefijo internacional (00), el abonado debe esperar la recepción de este segundo tono antes de marcar el número internacional del abonado llamado.
+Las características técnicas del segundo tono de invitación a marcar se definen en el Plan Técnico Fundamental de Señalización.
