@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y la Comunidad Europea, de Financiación del proyecto denominado "Cooperación Estadística entre Chile, Mercosur y la Comunidad Europea", suscrito el 20 de enero y 10 de marzo de 2000; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
