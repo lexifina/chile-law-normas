@@ -1,0 +1,2 @@
+Artículo primero: El señor Gobernador Provincial de Copiapó, de la III Región de Atacama, será subrogado cada vez que deba ausentarse de su territorio jurisdiccional, por los siguientes funcionarios, en el orden de subrogación que se establece:
+1°.- Don Luis Ramón Pizarro Jara (RUN. 5.326.188-4), Secretario Regional Ministerial de Minería y, 2°.- Don Tomás Mario Arredondo Vallejos (Run. 6.416.454-6), Jefe Departamento de Educación Copiapó - Chañaral.

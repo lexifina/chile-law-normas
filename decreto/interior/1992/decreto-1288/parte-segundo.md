@@ -1,0 +1,1 @@
+Artículo segundo: Las personas designadas podrán asumir sus funciones, en caso de ser necesario, a contar de la fecha del presente decreto, sin esperar la total tramitación. Artículo tercero: Déjase Sin efecto el decreto No. 937, del 01 de Octubre de 1991, de esta Secretaría de Estado.
