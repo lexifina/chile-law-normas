@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. El Presidente de la república dictará anualmente los arnaceles que han de rejir en las aduanas para el pago de los servicios de descarga, movilizacion i despacho de las mercaderías que se internen por los puertos de la República.
