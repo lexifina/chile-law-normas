@@ -1,0 +1,4 @@
+Artículo Unico: Apruébanse las modificaciones introducidas en los Artículos 1°, 3°, 45°, 46° y 50° de los estatutos de las Juntas de Vecinos que indica:
+-"1er. Sector Malaquías Concha", Unidad Vecinal No. 3 (ex-5), Comuna de La Granja, aprobado por Decreto Supremo de Interior 345 de 05 de Marzo de 1971, Diario Oficial 27.912 de 1971, Expediente 3001/71, Región Metropolitana.
+-"Pueblo Antiguo", Unidad Vecinal No. 16 (ex-10), Comuna de Pudahuel (ex-Las Barrancas), aprobado por Decreto Supremo de Interior 952 de 02 de Julio de 1971, Diario Oficial 28.013 de 1971, Expediente 3868/71, Región Metropolitana.
+-"Las Camelias", Unidad Vecinal No. 3 (ex-5), Comuna de Limache, aprobado por Decreto Supremo de Interior 1065 de 19 de Julio de 1972, Diario Oficial 28.343, de 1972, Expediente 7350/72, V Región.
