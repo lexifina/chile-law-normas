@@ -1,0 +1,1 @@
+Artículo tercero: El Instituto Nacional de Normalización deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial a la Contraloría General de la República, debiendo asimismo proporcionar gratuitamente el mismo número de ejemplares al Ministerio que la declara Norma Oficial de la República de Chile.
