@@ -1,0 +1,1 @@
+Art. 4.o El personal del Departamento de Contabilidad y Control del Ministerio de Fomento que quede cesante con motivo de la reorganización del servicio, a excepción del cajero, podrá acogerse a los beneficios del desahucio o de la jubilación que para estos casos consultan las disposiciones vigentes.
