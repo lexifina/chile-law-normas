@@ -1,0 +1,1 @@
+Art. S/N Los Alcaldes ántes de dar línea para la construccion de habitaciones para obreros, exijirán que préviamente sean aprobados por el Consejo respectivo los planos correspondientes, a fin de que reunan las condiciones de salubridad exijidas por la ordenanza de 17 de Setiembre de 1906.
