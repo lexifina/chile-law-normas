@@ -1,0 +1,10 @@
+DECRETO LEY NUM. 478
+Los negocios de abarrotes y de licores, cerrarán sus puertas a las 12.30 horas de los días Domingos
+Núm. 478.-Santiago, 23 de Agosto de 1932.-Considerando:
+1.o Que de conformidad al artículo 322, del decreto con fuerza de ley N.o 178, de fecha 28 de Mayo de 1931, en concordancia con el artículo 323 del mismo cuerpo de leyes, los establecimientos comerciales e industriales, cualquiera que sea su naturaleza, se encuentran en la obligación de dar un día de descanso en cada semana a los empleados u operarios que trabajen bajo su dependencia, estableciéndose imperativamente que el día de descanso será el Domingo y los de feriado legal;
+2.o Que con el propósito de impedir toda trasgresión a la obligación instituída en el referido decreto con fuerza de ley, se impuso a los establecimientos comerciales e industriales la prohibición de abrir sus puertas durante los días Domingo y de feriado legal, prohibiéndose, asimismo, la atención al público y el consiguiente expendio de artículos de su giro;
+3.o Que no obstante en lo referente a los negocios de abarrotes no ha sido posible, hasta el presente, dar cumplimiento a los preceptos terminantes del legislador en orden al descanso dominical, pues la necesidad de que el abastecimiento de las poblaciones se lleve a efecto sin solución de continuidad, ha dificultado la aplicación de esta medida;
+4.o Que es, en consecuencia, de evidente utilidad armonizar la facultad que al Estado compete en lo relativo a su acción de previsión social, con la obligación en que se encuentra de proveer al oportuno y regular abastecimiento de las poblaciones;
+5.o Que la limitación en la jomada diaria de trabajo, respecto a los negocios de abarrotes, esto es, de establecimientos que expenden artículos calificados como de primera necesidad, impone la necesidad de adoptar igual determinación respecto de los depósitos de licores en general; y
+6.o Que la situación anormal porque atraviesa la Zona Norte del país impide incluir a los negocios de abarrotes allí existentes en los preceptos legales que imponen el cierre dominical, he acordado y dicto el siguiente,
+Decreto-ley:
