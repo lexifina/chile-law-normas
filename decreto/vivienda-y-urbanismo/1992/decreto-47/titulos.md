@@ -54,7 +54,7 @@ Muros de Albañilería.
 Pilares de hormigón armado
 Cadenas y dinteles de hormigón armado.
 Tabiques
-Entramados de suelo.
+Entramados de pisos.
 Edificaciones de madera.
 CAPITULO 7 FUNDACIONES
 CAPITULO 8 FAENAS CONSTRUCTIVAS
