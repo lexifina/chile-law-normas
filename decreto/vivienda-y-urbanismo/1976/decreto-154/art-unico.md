@@ -1,0 +1,3 @@
+Artículo único.- Reemplazase el artículo 4º del decreto supremo Nº 562 (V. y U.), de 28 de Octubre de 1974, publicado en el Diario Oficial de 12 de Diciembre de 1974, que reemplazó el artículo 11º del Reglamento Especial de Viviendas Económicas, aprobado por decreto supremo Nº 1.608, de 1959 de Obras Públicas , por el siguiente, que corresponde al texto primitivo del primer inciso del artículo 11º aludido:
+"La superficie edificada se calculará sobre la base de las medidas obtenidas en la obra gruesa, descontando de la superficie total, la mitad de las superficies abiertas cubiertas".
+Por razones de urgencia, la Contraloría General de la República tomara razón del presente decreto en el plazo de 5 días.
