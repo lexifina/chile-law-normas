@@ -1,0 +1,2 @@
+Apruébanse las modificaciones a la Ordenanza de Aduanas, propuestas por la Superintendencia del ramo y fíjase como su texto definitivo el adjunto al presente decreto.
+Dicho texto definitivo empezará a regir desde el 1.o de Agosto próximo y se deroga desde esa misma fecha el Decreto de Hacienda número 1.665 bis, de 29 de Julio de 1927, que fijó el texto de la Ordenanza aprobada por decreto 305, de 14 de Marzo de ese mismo año.
