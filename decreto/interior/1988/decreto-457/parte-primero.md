@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 3° del estatuto de la Junta de Vecinos "Villa Digna Rosa", Unidad Vecinal 22, Comuna de Cerro Navia (ex Unidad Vecinal 42, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1.251 de 1983, Diario Oficial 31.745 de 1983. Exp. 4.582, Región Metropolitana.
