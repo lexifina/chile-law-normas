@@ -1,2 +1,0 @@
-Anótese, publíquese y tómese razón.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- Jorge Valenzuela Durán, Coronel de Ejército, Ministro de Economía, Fomento y Reconstrucción, subrogante.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Italo Seccatore Gómez, Coronel Subsecretario de Telecomunicaciones.
