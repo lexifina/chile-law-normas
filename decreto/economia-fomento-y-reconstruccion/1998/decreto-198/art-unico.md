@@ -1,5 +1,4 @@
-Artículo único: Fíjase como los siguientes, los precios de nudo, su fórmula de indexación y las condiciones de aplicación de los mismos, para los suministros de electricidad a que se refiere el número 3 del artículo 90º del D.F.L. Nº 1, de 1982, de Minería, que se efectúen desde las subestaciones de generación-transporte que se señalan.
-Estos precios entrarán en vigencia el tercer día hábil siguiente a la fecha de publicación de este decreto.
+Artículo único: Fíjase como los siguientes, los precios de nudo, su fórmula de indexación y las condiciones de aplicación de los mismos, para los suministros de electricidad a que se refiere el número 3 del artículo 90º del D.F.L. Nº 1, de 1982, de Minería, que se efectúen desde las subestaciones de generación-transporte que se señalan. Estos precios entrarán en vigencia el tercer día hábil siguiente a la fecha de publicación de este decreto.
 1. PRECIOS DE NUDO
 1.1. Precios base de nudo en subestaciones troncales.
 A continuación se detallan los precios base por potencia de punta y por energía que se aplicarán a los suministros servidos en las subestaciones denominadas troncales.
@@ -289,23 +288,25 @@ Cargo por transporte de potencia =
 VER DIARIO OFICIAL 30.04.1998
 En estas fórmulas:
 Precio Dólar: Promedio de 30 días para el precio de referencia que determina el Banco Central para el dólar de los Estados Unidos de Norteamérica "Dólar Observado" o el que lo reemplace.
-DOLo: Promedio dólar observado de febrero de 1998
+DOLo: Promedio dólar observado en marzo de 1998
 (452,53 $/US$).
-PD: Precio del petróleo diesel base ENAP Concón, en $/m3,
-incluidos los efectos del Fondo de Estabilización de
-Precios del Petróleo.
-PDo: Precio del petróleo diesel base ENAP Concón, en $/m3,
-incluidos los efectos del Fondo de Estabilización de
-Precios del Petróleo vigente (75.216 $/m3).
-PFO: Precio del Fuel Oil Nº 6 base ENAP Concón, en $/ton,
-incluidos los efectos del Fondo de Estabilización de
-Precios del Petróleo.
-PFOo: Precio del Fuel Oil Nº 6 base ENAP Concón, en $/ton,
-incluidos los efectos del Fondo de Estabilización de
-Precios del Petróleo vigente (45.945 $/Ton).
-ISS e IPM: Indices general de remuneraciones y de precios al
-por mayor publicados por el INE, para el tercer mes
-anterior al cual se aplique la indexación.
+PD: Precio del petróleo diesel base ENAP Concón, en
+$/m3, incluidos los efectos del Fondo de
+Estabilización de Precios del Petróleo.
+PDo: Precio del petróleo diesel base ENAP Concón, en
+$/m3, incluidos los efectos del Fondo de
+Estabilización de Precios del Petróleo vigente
+(67.831 $/m3).
+PFO: Precio del Fuel Oil Nº 6 base ENAP Concón, en
+$/ton, incluidos los efectos del Fondo de
+Estabilización de Precios del Petróleo.
+PFOo: Precio del Fuel Oil Nº 6 base ENAP Concón, en
+$/ton, incluidos los efectos del Fondo de
+Estabilización de Precios del Petróleo
+vigente (42.516 $/Ton).
+ISS e IPM: Indices general de remuneraciones y de precios
+al por mayor publicados por el INE, para el tercer
+mes anterior al cual se aplique la indexación.
 ISSo: Valor de ISS correspondiente a enero de 1998
 (178,46).
 IPMo: Valor del IPM correspondiente a enero de 1998
@@ -323,47 +324,25 @@ CPI: Consumer Price Index (USA), correspondiente al tercer
 mes anterior al cual se aplique la indexación.
 CPIo: Consumer Price Index (USA), correspondiente al mes de
 enero de 1998 (161,6).
-(: Coeficiente que multiplica el precio de la energía
-para tomar en cuenta la desviación que presente la
-energía embalsada en el lago Laja más el embalse
-Colbún y más el embalse de central Canutillar
-respecto de 2130,37 GWh, energía embalsada esperada
-al 1º de julio de 1998.
+(: Coeficiente que multiplica el precio de la energía para tomar en cuenta la desviación que presente la energía embalsada en el lago Laja más el embalse Colbún y más el embalse de central Canutillar respecto de 2130,37 GWh, energía embalsada esperada al 1º de julio de 1998.
 Valores de (:
 Período abril a junio de 1998: 1,0
 Desde el 1º de julio de 1998 en adelante: 1,0207 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.7.98 es inferior a 1726,793 GWh; 0,9852 si esa energía embalsada es superior a 2555,992 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
 PPDA, PPDC, PPDPA, PPDPN, PPDPP: Precio del petróleo Diesel en Antofagasta, Coyhaique, Punta Arenas, Puerto Natales y Puerto Provenir, respectivamente (en $/m3).
-PPDAo: Precio del petróleo Diesel en Antofagasta vigente
-71.241$/m3.
-PPDCo: Precio del petróleo Diesel en Coyhaique vigente
-82.091$/m3.
-PPDPAo: Precio del petróleo Diesel en Punta Arenas vigente
-74.831$/m3.
-PPDPNo: Precio del petróleo Diesel en Puerto Natales vigente
-103.828$/m3.
-PPDPPo: Precio del petróleo Diesel en Puerto Porvenir vigente
-103.907$/m3.
-GNo: Precio del gas natural en Punta Arenas, Puerto
-Natales y Puerto Porvenir vigente en $/m3 (23,8492).
+PPDAo: Precio del petróleo Diesel en Antofagasta vigente 71.241$/m3.
+PPDCo: Precio del petróleo Diesel en Coyhaique vigente 82.091$/m3.
+PPDPAo: Precio del petróleo Diesel en Punta Arenas vigente 74.831$/m3.
+PPDPNo: Precio del petróleo Diesel en Puerto Natales vigente 103.828$/m3.
+PPDPPo: Precio del petróleo Diesel en Puerto Porvenir vigente 103.907$/m3.
+GNo: Precio del gas natural en Punta Arenas, Puerto Natales y Puerto Porvenir vigente en $/m3 (23,8492).
 PFOA: Precio del Fuel Oil Nº 6 en Antofagasta (en $/ton).
-PFOAo: Precio del Fuel Oil Nº 6 en Antofagasta vigente
-43.953 $/ton.
-PIFOC: Precio del IFO 180 en Coyhaique, en $/ton, incluidos
-los efectos del Fondo de Estabilización de Precios
-del Petróleo.
-PIFOCo: Precio del IFO 180 en Coyhaique incluidos los efectos
-del Fondo de Estabilización de Precios del Petróleo
-vigente 94.988 $/ton.
-d1: Tasa arancelaria aplicable a equipos electromecánicos
-en las zonas francas de extensión de Punta Arenas e
-Iquique.
-d1o: Tasa arancelaria vigente aplicable a equipos
-electromecánicos en las zonas francas de extensión de
-Punta Arenas e Iquique (6%).
-d2: Tasa arancelaria aplicable a equipos electromecánicos
-en el resto del país.
-d2o: Tasa arancelaria vigente aplicable a equipos
-electromecánicos en el resto del país (11%).
+PFOAo: Precio del Fuel Oil Nº 6 en Antofagasta vigente 43.953 $/ton.
+PIFOC: Precio del IFO 180 en Coyhaique, en $/ton, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo.
+PIFOCo: Precio del IFO 180 en Coyhaique incluidos los efectos del Fondo de Estabilización de Precios del Petróleo vigente 94.988 $/ton.
+d1: Tasa arancelaria aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique.
+d1o: Tasa arancelaria vigente aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique (6%).
+d2: Tasa arancelaria aplicable a equipos electromecánicos en el resto del país.
+d2o: Tasa arancelaria vigente aplicable a equipos electromecánicos en el resto del país (11%).
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
 Las fórmulas de indexación se aplicarán en las condiciones establecidas en el artículo Nº 104 del DFL Nº 1 de 1982, del Ministerio de Minería.
 2. CONDICIONES DE APLICACION
@@ -384,7 +363,8 @@ Estos precios máximos se determinarán comparando mensualmente, para un consumo
 Precio alternativo de la energía = PNET * (1 + µ)
 Precio alternativo de la potencia de punta = PNPT * (1 + µ)
 si DEM mayor que 20 MW: µ = 0,15 + 0,014 * KM
-si DEM menor o igual a 20 MW: µ = 0,15 + 0,011 * (20-DEM) + 0,014 * KM
+si DEM menor o igual a 20 MW: µ = 0,15 + 0,011 * (20-DEM) +
+0,014 * KM
 en que:
 PNET: Precio de nudo de la energía en la subestación
 principal más cercana en nivel de voltaje igual o
@@ -404,7 +384,7 @@ Para el caso en que el nivel de voltaje de suministro sea superior al de alta te
 2.5 Cliente
 Se considerará cliente a toda empresa distribuidora de servicio público que esté recibiendo energía eléctrica de una empresa generadora, aunque no esté vigente un contrato entre las partes para ese objeto.
 2.6 Entrega y medida
-Cuando la medida se efectúe a un voltaje o en un punto diferente al de entrega, la medida se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera el voltaje y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto. Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado a los precios de nudo en la subestación de generación-transporte correspondiente.
+Cuando la medida se efectúe a un voltaje o en un punto diferente al de entrega, la medida se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera al voltaje y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto. Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado a los precios de nudo en la subestación de generación-transporte correspondiente.
 2.7 Horas de punta y fuera de punta de los sistemas eléctricos
 En el Sistema Interconectado Central, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 18:00 y las 23:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptúandose los domingos, festivos y sábados inmediatamente siguientes o anteriores a un día laboral festivo de dicho mes. En el Sistema Interconectado del Norte Grande, para efectos de las disposiciones establecidas en el presente decreto, se entenderá por horas de punta el período del día comprendido entre las 18:00 y las 23:00 horas - mientras rija el horario oficial de invierno - y entre las 19:00 y 24:00 horas - mientras rija el horario oficial de verano - de cada día de todos los meses del año, exceptúandose los domingos y festivos. El resto de las horas del año serán horas fuera de punta. En los sistemas eléctricos de Aysén y Magallanes, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los domingos, festivos y sábados inmediatamente siguientes o anteriores a un día laboral festivo de dicho mes. El resto de las horas del año serán fuera de punta.
 2.8 Determinación de la demanda máxima y del cargo por demanda máxima.
