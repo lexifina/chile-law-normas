@@ -1,0 +1,1 @@
+Artículo 17º: Los decretos alcaldicios que contengan llamados a propuestas o a licitaciones públicas se publicarán, además del Diario Oficial, en extracto en alguno de los tres diarios de mayor circulación de la Comuna, durante los días que el mismo decreto establezca, por intermedio de Prensa y Difusión.
