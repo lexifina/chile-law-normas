@@ -1,0 +1,1 @@
+Artículo 6°.- Las empresas de gas, agua potable, luz o energía eléctrica, deberán devolver a la Caja de la Habitación, dentro del plazo de noventa días, contados desde la fecha en que entre en vigor la presente ley, las garantías que la Caja les hubiere otorgado por consumos mínimos.
