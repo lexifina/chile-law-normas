@@ -1,0 +1,1 @@
+Inscríbase en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de sesenta días desde la fecha de esta resolución.- Guillermo Ramírez Vilardell, Superintendente de Bancos e Instituciones Financieras.
