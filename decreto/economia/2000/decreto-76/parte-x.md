@@ -2,13 +2,17 @@
 a) Usuarios Finales
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable en
+período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable en
+período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable en
+período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado de
+aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende el sistema del Gran Santiago.
@@ -171,8 +175,7 @@ El valor de estos cobros se calculará utilizando el valor de la Unidad de Fomen
 2.7. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1 de este decreto, considerando un consumo estimado de acuerdo al determinado por Resolución de la entidad normativa, y un cargo fijo cliente por vivienda.
 2.8. La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua, se efectuará aplicando el cargo fijo cliente y demás fórmulas tarifarias aplicables a los servicios de recolección y disposición de aguas servidas que correspondan, establecidas en los puntos 1 y 2.4.1 o 2.4.2 de este decreto, las que se aplicarán a los volúmenes de descargas que se determinen por cualquiera de las formas que considera el artículo 54° del decreto supremo N°453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.9. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1 y 2.4.1 o 2.4.2 de este decreto, en la forma que considera el artículo 55° del decreto supremo N°453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
-2.10. Los grifos contra incendio pagarán:
-$ 1.354 x IN10 pesos por grifo.
+2.10. Los grifos contra incendio pagarán: $ 1.354 x IN10 pesos por grifo.
 El índice IN10 corresponde a lo definido en el punto 1 de este decreto.
 2.11. En caso que la facturación se realice en períodos distintos de un mes, el cargo fijo cliente descrito en el punto 1 de este decreto se ponderará de acuerdo al número de meses contenidos en el período de facturación. De la misma forma, se ponderará el límite de facturación establecido en este decreto para efectos de la aplicación de los cargos por sobreconsumo de agua potable.
 2.12. La empresa podrá cobrar por concepto de corte y reposición del suministro a usuarios morosos los siguientes cargos en las instancias que se indican:
@@ -231,7 +234,7 @@ distribución de agua potable. 1.262,07
 CCR Costo de capacidad del sistema de
 recolección de aguas servidas. 821,20
 CCT Costo de capacidad del sistema de
-disposición de aguas servidas. 61,00
+disposición de aguas servidas. 247,81
 Los índices IN12, IN13, IN14 e IN15, corresponden a los definidos en el punto 1 de este decreto.
 4. El aporte de financiamiento reembolsable a cobrar al interesado corresponderá al valor resultante de aplicar las fórmulas respectivas, definidas en el punto anterior. Dichos aportes son los siguientes:
 4.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3).
@@ -242,9 +245,8 @@ El aporte de financiamiento reembolsable por capacidad de producción de agua po
 Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 4.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
-4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3)
-Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
-Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 1.514,47 pesos por metro cúbico para el grupo 1 y en 882,52 pesos por metro cúbico para las localidades del grupo 2.
+4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3) Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
+Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 1.514,47 pesos por metro cúbico para el grupo 1 y en 695,71 pesos por metro cúbico para las localidades del grupo 2.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Metropolitana de Obras Sanitarias S.A. en la forma que establece el decreto supremo N°453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
 5. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL N°70, de 1988, del Ministerio de Obras Públicas.
