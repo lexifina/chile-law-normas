@@ -1,0 +1,1 @@
+Establécese que, a contar del 12 de Octubre de 1992, se hará exigible en la VIII Región, la obligatoriedad de portar en los vehículos de servicio público de locomoción colectiva urbana y rural, en taxis básicos y en taxis destinados a servicios especiales como turismo u otros, el certificado de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros.
