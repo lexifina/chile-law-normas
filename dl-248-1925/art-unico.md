@@ -1,0 +1,1 @@
+Artículo único.- Declárase incluida en la glosa del ítem 1,256 de la Partida 7.a del presupuesto vijente del Ministerio de Agricultura e Industria, la frase "y asignacion de dos mil cuatrocientos pesos al empleado encargado de la tramitacion y liquidacion de los espedientes de premios".
