@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Segundo Protocolo Adicional, suscrito entre los Gobiernos de las Repúblicas de Chile y Argentina el 17 de junio de 1992, por el cual se incorpora el Régimen de Solución de Controversias al Acuerdo de Complementación Económica con Argentina N° 16, concertado entre los Gobiernos de ambos países el 2 de agosto de 1990.
