@@ -1,0 +1,1 @@
+Apruébanse las Bases Técnicas y Administrativas y sus anexos, que forman parte integrante de esta resolución, sobre "Licitación de Vías de la Ciudad de Rancagua a Servicios Urbanos de Transporte Público Remunerado de Pasajeros Prestado con Buses" (Licitación de Vías Rancagua 2004).
