@@ -1,1 +1,0 @@
-Por resolución Nº 421, de 7 de Septiembre de 1984, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Empresa Pesquera Ermar Sociedad Anónima, domiciliada en la ciudad de Iquique, para operar la embarcación "Ermar I", en el litoral comprendido entre la I y II Región, en labores extractivas de jurel, sardina española, caballa y anchoa.
