@@ -1,0 +1,1 @@
+Artículo tercero: Concédese, por gracia, a cada una de las siguientes personas: Julia del Carmen Castro Machuca, Rut. 3.557.499-9; Federico Arnoldo Hintz Guzmán, Rut. 3.055.380-2; Inocencia de Jesús Jiménez González, Rut. 5.505.972-1, una pensión equivalente al 50% de un ingreso mínimo mensual.

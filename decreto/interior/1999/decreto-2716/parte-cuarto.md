@@ -1,0 +1,4 @@
+Artículo cuarto: Facúltase, en el caso de Denis Alejandro Avila Muñoz a doña Martina Muñoz Medina, Rut.
+3.763.703-3, madre del beneficiario; en el caso de Alida Rosa Azúa Saavedra, a doña María Inés Saavedra Saavedra, Rut. 5.489.123-7, madre de la beneficiaria; en el caso de Mariela Antonia Espinoza Parodi, a doña Norma Ruth Baquedano López, Rut. 4.090.448-4, tía de la beneficiaria; en el caso de Gloria Inés González Espinoza, a doña Gloria Delicia Espinoza Montoya, Rut.
+6.644.629-8, madre de la beneficiaria; en el caso de Gládiz del Rosario Mardones Riquelme, a don Abraham Zapata Muñoz, Rut. 2.119.790-4, cónyuge de la beneficiaria; en el caso del menor Oscar Alejandro Novoa Alarcón, a doña María Elena del Carmen Alarcón Marchant, Rut. 9.696.711-K, madre del beneficiario; en el caso de la menor Macarena Isabel Rubio Torrealba, a doña Bernarda del Carmen Torrealba Fuentealba, Rut.
+11.755.496-1, madre de la beneficiaria; para cobrar la pensión en su representación.
