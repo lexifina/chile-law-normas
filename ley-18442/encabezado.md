@@ -1,0 +1,3 @@
+ESTABLECE LA GARANTIA DEL ESTADO EN LA REPROGRAMACION DE LA DEUDA EXTERNA Y AUTORIZA LA CONTRATACION DE CREDITOS EXTERNOS QUE INDICA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
