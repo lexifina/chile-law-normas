@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad ''Centro Familiar de Adoración'', con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de julio de 1997, y 13 de enero de 1998, otorgadas ante los Notarios Públicos de Castro, don Arcadio Pérez Bórquez, y de Santiago, don Osvaldo Pereira González, respectivamente.
