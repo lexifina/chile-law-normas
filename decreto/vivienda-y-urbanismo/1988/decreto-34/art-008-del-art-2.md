@@ -1,0 +1,1 @@
+ARTICULO 8.- Rasantes y distanciamientos. En lo que respecta a rasantes y distanciamientos se atenderá a lo establecido en el artículo 479 de la Ordenanza General de Construcciones y Urbanización y artículo 19 de la presente Ordenanza.
