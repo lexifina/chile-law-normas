@@ -1,0 +1,3 @@
+ARTICULO 2º.- Las organizaciones del sector pesquero artesanal, a que se refiere el artículo 146 Nº 4 de la Ley General de Pesca y Acuicultura, podrán presentar nominaciones a las categorías de las letras b) y c) del artículo anterior, las que deberán realizarse de forma separada.
+Las nominaciones de organizaciones de base, así como el apoyo de aquellas que las respalden, serán consideradas siempre que cumplan con los siguientes requisitos:
+a) Que acrediten su existencia y vigencia legal; y b) Que acompañen certificado emitido por la autoridad competente en que se señale el número de sus socios a diciembre del año 2000 y la directiva vigente a la fecha de la postulación.

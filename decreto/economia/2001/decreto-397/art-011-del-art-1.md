@@ -1,0 +1,1 @@
+ARTICULO 11º.- Los consejeros titulares y suplentes designados para el Consejo Nacional de Pesca, en conformidad al presente decreto, durarán en sus funciones un plazo máximo de cuatro años, contado desde la fecha de publicación del DS Nº 71 del año 2001, del Ministerio de Economía, Fomento y Reconstrucción en el Diario Oficial.
