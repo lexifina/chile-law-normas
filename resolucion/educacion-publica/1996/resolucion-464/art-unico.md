@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de "Gran Oficial" al Señor Leopoldo Castedo Hernández, por su destacada y reconocida labor en el campo de la historia, tanto en la investigación como en la docencia, tanto a nivel nacional como internacional.
