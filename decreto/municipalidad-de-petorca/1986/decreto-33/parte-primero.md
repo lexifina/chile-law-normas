@@ -1,0 +1,1 @@
+Primero.- Prorrógase por todo el año 1986, la vigencia del decreto alcaldicio No. 24 del 01.06.85, el cual fue publicado en el Diario Oficial que contiene la ordenanza local sobre derechos municipales por concesiones, permisos, modificado por el decreto alcaldicio No. 55 del 12.11.85.
