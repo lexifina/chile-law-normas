@@ -1,0 +1,1 @@
+Establécese que la enfermedad denominada fiebre reumática deberá ser notificada obligatoriamente a la autoridad sanitaria por las personas y establecimientos a que se refiere el artículo 20º del Código Sanitario.
