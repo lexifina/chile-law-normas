@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Quintero", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de junio de 1987 y 04 de julio y 09 de agosto de 1989, otorgadas ante los Notarios Públicos de Quillota, doña Sonia Angélica Lepe Plaza, suplente de don Eugenio Alberto Gaete González, laprimera, y don Miguel Varas Espejo, las dos restantes.
