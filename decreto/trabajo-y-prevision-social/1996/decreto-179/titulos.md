@@ -6,4 +6,6 @@ T I T U L O IV De los Beneficios
 Párrafo Primero Atención Médica y Odontológica
 Párrafo Segundo Otras Prestaciones
 Párrafo Tercero De los Préstamos
+@
+Párrafo Segundo Otras Prestaciones
 T I T U L O V Disposiciones Legales
