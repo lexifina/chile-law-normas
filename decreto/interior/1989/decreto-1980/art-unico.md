@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos Villa Manuel de Salas", Unidad Vecinal No. 28, Comuna de San Joaquín (ex San Miguel), aprobada por Decreto Supremo de Interior No. 2.043 de 1970, Diario Oficial No. 27.885, de 1971, Exp. 2160/70, Región Metropolitana.
+Inscríbase en los registros correspondientes.
