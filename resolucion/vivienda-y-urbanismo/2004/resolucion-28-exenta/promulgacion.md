@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, diario de circulación regional y archívese.- Daniela Donoso Grunberg, Secretaria Regional Ministerial Vivienda y Urbanismo, IV Región - Coquimbo.- Pablo Saleh Halabi, Ministro de Fe.
