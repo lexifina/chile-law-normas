@@ -1,0 +1,3 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo para Personas en Situación de Vulnerabilidad Social", que podrá usar también el nombre "O.N.G. Siempre Contigo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 144, con fecha 20 de septiembre de 2002 y la escritura pública de fecha 20 de enero de 2003, otorgados en la Notaría Pública de Santiago, de don Raúl Iván Perry Pefaur.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
