@@ -1,0 +1,8 @@
+DEJA SIN EFECTO DECRETOS EXENTOS Nºs. 111 DE 1997 Y 723 DE 2003, Y ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA DEL SERVICIO NACIONAL DEL CONSUMIDOR, SERNAC
+Núm. 312 exento.- Santiago, 23 de abril de 2004.- Vistos: Artículos Nºs. 1º, 2º, 3º y 6º del D.L. Nº 799 de 1974 y sus modificaciones; decreto Nº 19 de 2001, de la Secretaría General de la Presidencia; circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, 117 de 2001 y 470 de 2003, todas de la Contraloría General de la República; oficio Segpres (DI. Ejec.) Nº 225 de 1994; circular Nº 26/2003 de los Ministerios de Hacienda e Interior; decretos exentos Nºs. 111 de 1997 y 723 de 2003, ambos de Economía; oficio Nº 4.786 de 2004, del Sernac y antecedentes que se acompañan.
+Considerando:
+Que, el Servicio Nacional del Consumidor -Sernac- ha solicitado dejar sin efecto los decretos exentos Nºs. 111 de 1997 y 723 de 2003, ambos de Economía, mediante los cuales se asignaba y autorizaba la circulación del vehículo destinado al Director Nacional.
+Que, por otra parte, solicita la asignación para uso privativo del Director Nacional de ese Servicio, de un vehículo recientemente adquirido, autorizándolo para circular en días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y exento del uso del disco fiscal distintivo a que se refiere el artículo 3º del D.L. Nº 799 de 1974.
+Que, es función del Sr. Director la representación externa del Servicio Nacional del Consumidor.
+Que, en el desempeño de sus funciones es necesario que se desplace a cualquier punto del país, a objeto de atender requerimientos de la comunidad organizada e instituciones privadas y públicas en los temas de su competencia.
+Decreto:
