@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Purranque, comuna de Purranque, provincia de Osorno, en conformidad a lo indicado en la ordenanza local complementaria que se agrega a la Ordenanza General del Plan Regulador Comunal Purranque redactada por la I. Municipalidad de Purranque.
