@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Corporación Educacional Colegio Santa Teresa", que podrá usar el nombre de "Colegio Santa Teresa", con domicilio en la provincia de Choapa, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 2001 y 30 de mayo de 2002, otorgadas ante el Notario Público de Santiago, don Hugo Leonardo Pérez Pousa.
