@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 82 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 19 de enero de 1998.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Guillermo Pickering de la Fuente, Ministro de Obras Públicas (S).- Eduardo Aninat Ureta, Ministro de Hacienda.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para conocimiento.- Saluda Atte. a Ud., Guillermo Pickering de la Fuente, Subsecretario de Obras Públicas.
