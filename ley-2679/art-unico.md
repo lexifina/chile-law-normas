@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados durante la guerra contra el Perú i Bolivia por don Juan Sepúlveda Villarroel, concédese, por gracia, el derecho a disfrutar de una pension mensual de cien pesos ($ 100), que gozará con arreglo a la lei de montepío militar.
