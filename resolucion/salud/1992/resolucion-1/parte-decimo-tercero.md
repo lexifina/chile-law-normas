@@ -1,0 +1,1 @@
+Artículo décimo tercero: Sin perjuicio de la calificación de los casos por el Consejo Superior, si de los antecedentes que la Corporación conozca aparecieren hechos que pudieren revestir caracteres de delito, el Presidente deberá ponerlos, sin más trámite, en conocimiento del Tribunal que pareciere competente.

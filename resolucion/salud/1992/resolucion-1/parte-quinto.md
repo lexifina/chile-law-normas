@@ -1,0 +1,1 @@
+Artículo quinto.- Las solicitudes o denuncias para el conocimiento y decisión de los casos a que se refiere el número 4 del artículo 2° de la Ley 19.123 se someterán al procedimiento que se regula en los artículos siguientes.

@@ -1,0 +1,3 @@
+Artículo séptimo.- Los casos referidos en el artículo anterior deberán ponerse en conocimiento de la Corporación dentro de los noventa días siguientes a las publicación de este reglamento en el Diario Oficial. El Consejo Superior deber pronunciarse respecto de ellos dentro del plazo de un año contado desde la misma publicación.
+La Corporación tomará conocimiento de los casos a que se refieren las letras a) y b) del artículo anterior en la fecha en que, de conformidad con lo dispuesto en el No. 3 del artículo 2° de la Ley 19.123, reciba de la Presidencia de la República los antecedentes reunidos por la Comisión Nacional de Verdad y Reconciliación.
+Respecto de los casos de la letra c) del mismo artículo se requerirá solicitud o denuncia.
