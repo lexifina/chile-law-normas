@@ -1,0 +1,3 @@
+Adquisicion de armamento.- Concesiones al comerciante que lo introduzca
+La Junta Gubernativa del Reino de Chile a nombre de los pueblos que representa, etc.
+Habiendo convencido la constante esperiencia de los siglos que solo la fuerza hace la seguridad de los Estados; i no pudiendo haberla sin armas i sin tropas reglada; faltando absolutamente lo primero en nuestra América i no siendo posible conseguir lo segundo con este defecto; acordaron i decretaron los que la componen que no se omita dilijencia hasta proporcionar un armamento de todas calidades, i a cualquiera costa; i por su efecto, que se escriba a los Estados Unidos de America del Norte de donde pueden venirnos mejor por la especie i bajo las condiciones que se espresarán:
