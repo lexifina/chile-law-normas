@@ -1,2 +1,0 @@
-Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción.
-Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Italo Seccatore Gómez, Teniente Coronel, Subsecretario de Telecomunicaciones.
