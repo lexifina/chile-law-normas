@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A EMPRESA DE SERVICIOS SANITARIOS DEL LIBERTADOR S.A.
+Núm. 92 exento.- Santiago, 2 de Noviembre de 1992.- Visto: Artículos N°s 1° y 3° del DL. N° 799 de 1974, modificado por el DFL. N° 12-2.345 de 1979, Decreto N° 1.407 de 1991, modificado por el Decreto N° 45 de 1992, todos del Interior; Circular N° 9.277 de 1975; Ord. S.G.
+N° 1.476 de 1992, de Essel S.A. Ord. N° 10.080 de 1992, de Corfo; Resolución N° 55 de 1992, de la Contraloría General de la República, y antecedentes que se acompañan.
+Considerando: Que, la Empresa de Servicios Sanitarios del Libertador S.A.- Essel S.A. filial de la Corporación de Fomento de la Producción, ha solicitado autorización para que varios vehículos de su propiedad, puedan circular durante los días Sábados, Domingos y Festivos, con el correspondiente disco distintivo, ya que por tratarse de una empresa de servicio público, deben estar disponibles para operar en forma expedita ante emergencias o situaciones imprevistas,
+Decreto:
