@@ -2,14 +2,15 @@
 Región Ciudad o Sector (límites)
 Comuna
 Metropolitana Conchalí Zona A: Polígono delimitado
-por eje de las calles 14 de
-la Fama; Fermín Vivaceta;
-Dorsal; Independencia; Las
-Palmas, Pedro Fontova;
-Vascongado, Nahuelbuta;
-Puntiagudo; La Coruña;
-Independencia; Fermín
-Vivaceta y fondos de sitios
+por eje de las calles
+14 de la Fama; Fermín
+Vivaceta; Dorsal;
+Independencia; La Palma;
+Pedro Fontova; Vascongado,
+Nahuelbuta; Puntiagudo;
+La Coruña; Independencia;
+Fermín Vivaceta; Teniente
+Ponce y fondos de sitios
 que se enfrentan a calle
 Monseñor Muller Población
 Copacabana; eje de las
