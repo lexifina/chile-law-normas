@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo permanente, se aplicará el texto anterior del artículo 4º del Reglamento que se modifica para los efectos de fijar la unidad de fomento que regirá durante el mes de Abril de 1975.
