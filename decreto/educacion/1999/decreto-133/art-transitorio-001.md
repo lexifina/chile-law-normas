@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Los alumnos que iniciaron sus estudios bajo la vigencia del decreto supremo de Educación Nº716, de 1996, continuará rigiéndose por las disposiciones contenidas en el presente Reglamento.
