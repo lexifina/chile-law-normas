@@ -1,0 +1,1 @@
+Artículo transitorio.- En el otorgamiento de las escrituras públicas de aumento de capital de la Sociedad Constructora de Establecimientos Hospitalarios S. A., y en la inscripción de las mismas, los notarios y Conservadores no podrán cobrar los derechos que les conceden los Aranceles Notariales."
