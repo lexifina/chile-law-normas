@@ -1,0 +1,1 @@
+Artículo único. Declárase de utilidad pública el predio denominado "Santa Rosa", de propiedad de don José del Tránsito Figueroa, ubicado en el departamento de Chillán, que tiene una superficie de setenta y ocho hectáreas regadas, y cuyos deslindes son: al Norte, estero "Las Toscas"; al Este, camino Las Cruces; al Sur, estero Paso Hondo; y al Oeste, Avenida O'Higgins.
