@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporacion Asamblea de Dios Emanuel'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de enero de 1997 y 17 de febrero de 1998, otorgadas ante los Notarios Públicos de Concepción, don Jorge Christoph Stange y don Patricio Lagos Narváez, suplente de don José Gerardo Bambach Echazarreta, respectivamente.
