@@ -1,0 +1,3 @@
+Y por cuanto el H. Congreso Nacional ha aprobado algunas de las observaciones formuladas por el Ejecutivo y desechado otras e insistido en la aprobación del proyecto de ley precedente, de acuerdo con lo establecido en el inciso final del Artículo 70 de la Constitución Política de la República; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 16 de agosto de 2002.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Alfonso Dulanto Rencoret, Ministro de Minería.- María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- Osvaldo Artaza Barrios, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Isidro Solís Palma, Subsecretario de Minería.
