@@ -1,0 +1,1 @@
+Artículo único.- Redúcese en setecientos mil pesos ($ 700,000) la suma consultada en el ítem 1746, partida 11 del Presupuesto de Justicia, para alimentacion de reos, y aplícase esta cantidad a suplementar los fondos de la lei número 4,041, destinados a pagar las cuentas pendientes de años anteriores del Ministerio de Justicia.
