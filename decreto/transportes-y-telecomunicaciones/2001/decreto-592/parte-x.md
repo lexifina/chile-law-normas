@@ -1,0 +1,1 @@
+Certífiquese la extinción de la concesión de radiodifusión sonora en mínima cobertura otorgada a la Ilustre Municipalidad de Coquimbo, mediante decreto supremo Nº 743 de 28.12.2000, señal distintiva XQA-353, para la comuna de Coquimbo, por renuncia voluntaria de la concesionaria, de conformidad con lo señalado en los considerandos anteriores.
