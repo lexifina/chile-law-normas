@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social de Providencia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos da que da testimonio la escritura pública de fecha 19 de Octubre de 1981, otorgada ante el notario público de Santiago, don Ramón Valdivieso Sánchez, suplente del titular, don Camilo Valenzuela Riveros.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a Isa disposiciones del Decreto Ley N° 349, de 1974 y sus modificaciones.
