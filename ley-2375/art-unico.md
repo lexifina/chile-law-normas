@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados durante la guerra del Pacífico por la ex - cantinera Filomena Valenzuela, concédesele, por gracia, una pension anual de doscientos cuarenta pesos, de que disfrutará con arreglo a la lei de montepío militar.
