@@ -1,0 +1,18 @@
+1.- Autorízase a Chilquinta S.A. para transferir a Chilquinta Energía S.A., la totalidad de las concesiones que a la fecha de la presente Resolución le hayan sido otorgadas en su calidad de concesionaria de servicio público de distribución de energía eléctrica, incluidas las servidumbres definitivas, temporales y de ocupación.
+2.- Las concesiones cuya transferencia se autoriza son las siguientes:
+Generales:
+1) Decreto Supremo del Ministerio del Interior N° 495, de 1984, y reducido a escritura pública ante el Notario de Santiago don Eduardo Avello Arellano con fecha 24 de julio de 1984.
+2) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 461, de 1985, y reducido a escritura pública ante el Notario de Santiago don Eduardo Avello Arellano con fecha 4 de marzo de 1986.
+3) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 159, de 1987, y reducido a escritura pública ante el Notario de Santiago don Mario Baros González con fecha 4 de septiembre de 1987.
+4) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 83, de 1988, y reducido a escritura pública ante el Notario de Santiago don Mario Baros González con fecha 13 de abril de 1988.
+5) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 85, de 1989, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 10 de mayo de 1989.
+6) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 63, de 1990, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 19 de marzo de 1990.
+7) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 465, de 1990, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 16 de enero de 1991.
+8) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 106, de 1993, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 31 de marzo de 1993.
+9) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 641, de 1992, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 30 de marzo de 1993.
+10) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 535, de 1992, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 14 de diciembre de 1992.
+11) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 525, de 1992, y reducido a escritura pública ante el Notario de Santiago don Félix Jara Cadot con fecha 14 de diciembre de 1992.
+12) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 100, de 1995, y reducido a escritura pública ante la Notario de Santiago doña Antonieta Mendoza Escalas con fecha 18 de abril de 1995.
+13) Decreto Supremo del Ministerio de Economía, Fomento y Reconstrucción N° 183, de 1985, y reducido a escritura pública ante el Notario de Santiago don Eduardo Avello Arellano con fecha 12 de agosto de 1985, sólo en cuanto a la concesión de servicio público de distribución en los sectores Juncal, Portillo y Cristo Redentor.
+3.- Chilquinta Energía S.A., dentro del plazo de seis meses, contado desde la fecha de publicación en el Diario Oficial de la presente Resolución, deberá cumplir con todas las condiciones que el D.F.L. N° 1, ya citado, establece para ser concesionario.
+4.- La presente Resolución deberá ser reducida a escritura pública por el interesado, antes de treinta días contados desde la fecha de su publicación en el Diario Oficial, en la Notaría que corresponda.
