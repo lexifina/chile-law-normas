@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 15 de julio de 1986, la renuncia voluntaria presentada por D. Pablo Aguilera Marín, (RUT 4.808.232-7), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XI Región, dispuesto por Decreto de Economía 392 de 1982.
+2.- Nómbrase, a contar de la fecha del presente decreto, a D. Pedro Contreras Briceño, (RUT 4.612.951-2), Ingeniero de Ejecución en Pesca, actual Director Regional de la Corporación de Fomento de la Producción, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XI Región Aysén.
+Por razones impostergables de buen servicio, el Sr. Contreras B., asumirá sus funciones en la fecha antes indicada.
