@@ -1,0 +1,1 @@
+Artículo cinco: Las especies arbóreas que se encuentran en predios rústicos cerrados, rurales o agrícolas, no quedan comprendidas en esta Ordenanza y a su respecto rige lo dispuesto en el Decreto Ley N° 701 sobre Fomento Forestal y su Reglamento, y, en el Decreto Supremo N° 4363, de 1931, sobre Ley de Bosques.
