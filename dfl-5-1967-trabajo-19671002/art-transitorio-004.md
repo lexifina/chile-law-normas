@@ -1,0 +1,1 @@
+Artículo 4°- El Reglamento General del Servicio Nacional del Empleo será dictado dentro del plazo de 90 días contados desde la fecha de publicación del presente decreto con fuerza de ley en el Diario Oficial.
