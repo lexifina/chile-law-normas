@@ -1,0 +1,1 @@
+1.- Nómbrase a don Eleazar Augusto Ricardo Ritter Rodríguez, como Alcalde Titular, Grado No. 7, de la I. Municipalidad de Laguna Blanca, a contar del 19 de octubre de 1989.2.- La persona designada, deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
