@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. N° 235, (V. y U.), de 1985, en la siguiente forma:
+1.- Sustitúyese en el artículo 3° la locución "se aplicará al pago del precio de la vivienda," por la expresión "se aplicará al pago del precio de la vivienda y de los proyectos de arquitectura y de especialidades, en su caso,".
+2.- Agrégase la siguiente frase al inciso primero del artículo 9°: "Tratándose de Programas Especiales a desarrollarse en zonas de renovación urbana definidas por resoluciones del Ministro de Vivienda y Urbanismo, el monto máximo del subsidio directo podrá alcanzar hasta el equivalente a 130 Unidades de Fomento.".
