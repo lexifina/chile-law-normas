@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, y para los efectos de su jubilación, a la profesora de preparatoria del Liceo de Niñas número 2 de Valparaíso, doña Juana Mutis de Vergara, los seis años que sirvió en el Liceo Fiscal de Niñas de Parral, cuando este establecimiento era particular."
