@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publiquese. - AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República. - Raúl Vargas Miquel, General de Brigada Aérea (A). Ministro de Transportes y Telecomunicaciones.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Hugo Moya Vásquez, Coronel (R), Jefe Depto. Administrativo.
