@@ -1,0 +1,1 @@
+Artículo transitorio.- Los montepíos deferidos con anterioridad a la fecha de vigencia del presente decreto ley, cuyos causantes reajustaban sus pensiones en relación a los sueldos de actividad, gozarán de este derecho a partir de la publicación de este decreto ley.
