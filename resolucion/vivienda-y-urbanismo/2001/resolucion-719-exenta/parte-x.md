@@ -1,0 +1,1 @@
+Aclárase el resuelvo Nº 5 de la resolución Nº 658, de fecha 21/08/2001, de esta Secretaría Ministerial, de manera de entender que el ahorro debe estar enterado en la Libreta de Ahorro para la Vivienda al día 31 de agosto del año 2001, dicha fecha inclusive y a la que se referirá dicha información.
