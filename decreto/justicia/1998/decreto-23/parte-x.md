@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Malacológica de Chile" con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de agosto de 1995 y 2 de octubre de 1997, otorgadas ante el Notario Público de Santiago, doña Gloria Patricia Cortés Escaida.
