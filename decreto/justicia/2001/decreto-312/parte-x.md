@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia Presbiteriana Renovada", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de diciembre de 1999 y 19 de febrero de 2001, otorgadas ante los Notarios Públicos de Concepción, don Carlos Alfredo Spottke Iturra, suplente de la Titular Sra. María Eugenia Rivera González, y don Juan Espinosa Bancalari, respectivamente.
