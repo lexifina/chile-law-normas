@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Ayuda Mutua Colegio SS.CC. Manquehue", don domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 04 de septiembre de 1991 y 17 de marzo de 1992, otorgadas ante el Notario Público de Santiago, don Kamel Saquel Zaror.
