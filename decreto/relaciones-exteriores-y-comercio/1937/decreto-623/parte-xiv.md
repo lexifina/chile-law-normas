@@ -1,0 +1,3 @@
+ARTICULO XIV
+El Convenio quedará perfeccionado por cambio de notas al recibirse en la Cancillería del Ecuador la nota de la Legación de Chile en la cual exprese a nombre de su Gobierno su conformidad con él, y comenzará su vigencia en ambos países después de treinta días a contar desde la fecha de la nota de aceptación de Chile y su duración será de dos años a contar de la citada fecha, renovable por tácita reconducción por periodos iguales, a menos que sea denunciado por uno de los dos Gobiernos con un aviso previo de cuatro meses".
+Y por cuanto dicho Convenio ha sido aprobado por el Congreso Nacional,
