@@ -5,19 +5,19 @@ b) Al oeste de una milla marina medida desde la línea de base normal, entre Pun
 c) Al oeste de dos millas marinas medidas desde la línea de base normal, entre Cabo Lobos (18°47'00" L.S.) y Cerro Argollas (18°50'00" L.S.).
 d) Al oeste de una milla marina medida desde la línea de base normal, entre Cerro Argollas (18°50'00" L.S.) y Punta Madrid (19°02'00" L.S.).
 e) Al oeste de dos millas marinas medidas desde la línea de base normal, entre Punta Madrid (19°02'00" L.S.) y Punta Gorda (19°18'30" L.S.).
-f) Al oeste de la línea recta imaginaria que une los puntos ubicados una milla mar adentro, en las latitudes de Punta Gorda (19°18'30" L.S.) y Punta Pichalo
-(19°35'53" L.S.). g) Al oeste de dos millas marinas medidas desde la línea de base normal, entre Punta Pichalo (19°35'53" L.S.) y Punta Junín (19°40'00" L.S.).
+f) Al oeste de la línea recta imaginaria que une los puntos ubicados una milla mar adentro, en las latitudes de Punta Gorda (19°18'30" L.S.) y Punta Pichalo (19°35'53" L.S.).
+g) Al oeste de dos millas marinas medidas desde la línea de base normal, entre Punta Pichalo (19°35'53" L.S.) y Punta Junín (19°40'00" L.S.).
 h) Al oeste de una milla marina medida desde la línea de base normal, entre Punta Junín (19°40'00" L.S.) y Punta Piedras (20°09'00" L.S.).
 i) Al oeste de tres millas marinas medidas desde la línea de base normal, entre Punta Piedras (20°09'00" L.S.) y Punta Gruesa (20°22'00" L.S.).
 No obstante lo anterior, para los pequeños armadores industriales se autorizan las siguientes áreas:
 1. Al oeste de dos millas marinas medidas desde la línea de base normal, entre Punta Piedras (20°09'00" L.S.) y la latitud 20°14'50,03" L.S.
-2. Al oeste de la línea recta imaginaria que une los puntos ubicados dos millas mar adentro, en la latitud 20°14'50,03" L.S. y la latitud 20°19'10,20" L.S.
+2. Al oeste de la línea recta imaginaria que une el punto ubicado 2,7 millas mar adentro, en la latitud 20°14'50,03" L.S. y el punto ubicado mar adentro, en la latitud 20°19'10,20" L.S.
 3. Al oeste de dos millas marinas medidas desde la línea de base normal, entre la latitud 20°19'10,20" L.S. y Punta Gruesa (20°22'00" L.S.).
 j) Al oeste de una milla marina medida desde la línea de base normal, entre Punta Gruesa (20°22'00" L.S.) y Punta Barrancos (20°36'00" L.S.).
 k) Al oeste de dos millas marinas medidas desde la línea de base normal, entre Punta Barrancos (20°36'00" L.S.) y Caleta Chanavayita (20°42'00" L.S.).
 l) Al oeste de dos millas marinas medidas desde la línea de base normal, entre Caleta Chanavayita (20°42'00" L.S.) y Punta Patache (20°48'30" L.S.).
-m) Al oeste de la línea recta imaginaria que une el punto ubicado cuatro millas mar adentro, en la latitud de Caleta Pabellón de Pica (20°54'00" L.S.) y el punto ubicado una milla mar adentro, en la latitud de Punta
-Lobos (21°01'15" L.S.). n) Al oeste de la línea recta imaginaria que une los puntos ubicados una milla mar adentro, en las latitudes de Punta Lobos (21°01'15" L.S.) y Punta Falsa Chipana (21°20'30" L.S.).
+m) Al oeste de la línea recta imaginaria que une el punto ubicado cuatro millas mar adentro, en la latitud de Caleta Pabellón de Pica (20°54'00" L.S.) y el punto ubicado una milla mar adentro, en la latitud de Punta Lobos (21°01'15" L.S.).
+n) Al oeste de la línea recta imaginaria que une los puntos ubicados una milla mar adentro, en las latitudes de Punta Lobos (21°01'15" L.S.) y Punta Falsa Chipana (21°20'30" L.S.).
 ñ) Al oeste de tres millas marinas medidas desde la línea de base normal, entre Punta Falta Chipana (21°20'30" L.S.) y la desembocadura del río Loa (21°25'34" L.S.).
 II Región
 a) Al oeste de tres millas marinas medidas desde la línea de base normal, entre la desembocadura del río Loa (21°25'34" L.S.) y la latitud 21°35'00" L.S.
