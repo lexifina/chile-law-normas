@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase el presente decreto a las Direcciones Municipales, Tesorería Municipal, Juzgado de Polícia Local; y publíquese en el Diario Oficial, hecho, archívese.- Carlos Sottolichio Urquiza, Alcalde de Conchalí.- Graciela Varas Arriaza, Secretaria Municipal.
