@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Acuerdo sobre la Promoción y Protección Recíprocas de las Inversiones y su Protocolo, suscritos entre la República de Chile y Ucrania el 30 de octubre de 1995; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
