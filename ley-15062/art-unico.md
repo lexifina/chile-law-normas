@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, y para todos los efectos legales, en la hoja de servicios de don Raúl Valenzuela Fuenzalida, 5 años, 1 mes y 19 días servidos como Oficial Civil Adjunto en Hualañé.
+Las imposiciones legales correspondientes al empleado las efectuará el interesado y las imposiciones legales correspondientes al Fisco se imputarán al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
