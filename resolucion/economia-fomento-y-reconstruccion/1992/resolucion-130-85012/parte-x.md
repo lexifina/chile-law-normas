@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa Agropecuaria de Quillón Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesar n en sus funciones, a contar de la fecha señalada en el nomero 1 y deber n entregar, mediante la suscripción de un acta ante Ministro de Fe, toda la documentación y dem s bienes que se encuentren bajo su responsabilidad a la comisión liquidadora designada en la Junta General de Socios en que se acordó la disolución de la entidad.
