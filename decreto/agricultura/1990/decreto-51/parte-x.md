@@ -1,0 +1,1 @@
+Artículo 5: La declaración de lugar de interés científico para efectos mineros, no impedirá que la autoridad otorgue permisos para ejecutar allí labores mineras, prescribiendo las medidas que convengan en interés de la preservación del Monumento.

@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en el Boletín de Minería que corresponda.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Juan Agustín Figueroa Y var, Ministro de Agricultura.- Juan Hamilton Depasier, Ministro de Minería.- Luis Alvarado Constela, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Maximiliano Cox Balmaceda, Subsecretario de Agricultura.
