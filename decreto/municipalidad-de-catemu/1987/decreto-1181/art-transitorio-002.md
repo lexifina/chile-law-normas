@@ -1,0 +1,1 @@
+Artículo Nº 2.- Vencido el plazo señalado en el artículo anterior, la Municipalidad podrá proceder al retiro de los cables anteriormente aludidos, que no hubieren sido retirados por sus propietarios, quienes deberán pagar a la Municipalidad el costo del retiro, el que se fijará oportunamente, sin perjuicio de la multa que se les imponga por haber infringido esta ordenanza.
