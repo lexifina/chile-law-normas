@@ -1,0 +1,1 @@
+Segrégase de la jurisdicción del Juzgado de Letras de Indios de La Unión, las comunas de Lanco y Panguipulli, del departamento de Valdivia, las que quedarán incluidas en el territorio jurisdiccional del Juzgado de Letras de Indios de Pitrufquén.
