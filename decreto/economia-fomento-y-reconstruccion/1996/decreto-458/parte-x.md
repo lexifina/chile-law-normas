@@ -101,9 +101,15 @@ CAPT1 = 19,26 pesos
 CAPT2 = 39,18 pesos
 CAPT3 = 45,51 pesos
 Donde CTj se especifica como:
-CTj: Factor de grado de tratamiento de aguas servidas para la cuenca j, y que se determinará considerando la siguiente fórmula:
-CTj = Sumatoria de los TTk. Esta sumatoria incluirá sólo los valores de TTk correspondientes a las localidades k pertenecientes a cada cuenca j y en las cuales se realice el tratamiento de aguas servidas; y
-TTk = Factor de prorrateo por cuenca para cada localidad k por tratamiento de aguas servidas.
+CTj: Factor de grado de tratamiento de aguas
+servidas para la cuenca j, y que se determinará
+considerando la siguiente fórmula:
+CTj = Sumatoria de los TTk. Esta sumatoria incluirá
+sólo los valores de TTk correspondientes a las
+localidades k pertenecientes a cada cuenca j y en las
+cuales se realice el tratamiento de aguas servidas; y
+TTk = Factor de prorrateo por cuenca para cada
+localidad k por tratamiento de aguas servidas.
 A continuación se indican los valores de los factores de prorrateo por cuenca por tratamiento de aguas servidas para las respectivas localidades:
 _______________________________________________________
 | NOTA: VER DIARIO OFICIAL N° 35.567 DEL DIA SABADO |
@@ -151,13 +157,17 @@ En las zonas abastecidas por sistemas de producción que incorporen la fluorurac
 Se cobrará CALI1 pesos por metro cúbico descargado a las redes de la Empresa de Servicios Sanitarios de Coquimbo S.A. para su disposición en caso que no se realice el tratamiento de las aguas servidas.
 Se cobrará CALI2 pesos por metro cúbico descargado a las redes de la Empresa de Servicios Sanitarios de Coquimbo S.A. para su disposición en caso que se realice el tratamiento de las aguas servidas.
 5. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsable por capacidad serán los siguientes:
-5.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3): AFRP
+5.1. Aporte de financiamiento reembolsable por
+capacidad de producción de agua potable ($/m3): AFRP
 AFRP = CCP x IN14
-5.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3): AFRD
+5.2. Aporte de financiamiento reembolsable por
+capacidad de distribución de agua potable ($/m3): AFRD
 AFRD = CCD x IN15
-5.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3): AFRR
+5.3. Aporte de financiamiento reembolsable por
+capacidad de recolección de aguas servidas ($/m3): AFRR
 AFRR = CCR x IN16
-5.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3): AFRT
+5.4. Aporte de financiamiento reembolsable por
+capacidad de disposición de aguas servidas ($/m3): AFRT
 AFRT = CCT x IN17
 La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores son los indicados a continuación para los sistemas correspondientes a los grupos señalados en el punto 1 de este decreto:
 _______________________________________________________
