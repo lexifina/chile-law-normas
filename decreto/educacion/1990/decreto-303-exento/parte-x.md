@@ -1,1 +1,0 @@
-Por Decreto Exento No. 303 de fecha 15 de noviembre de 1990 del Ministerio de Educación, se modificó el artículo 1°, inciso 1° del Decreto Exento No. 198 de 1988, que autoriza el funcionamiento del Instituto Profesional de Los Lagos, Escuela de Administración, en el sentido de que a partir de esta fecha se denominará Instituto Profesional del Sur.
