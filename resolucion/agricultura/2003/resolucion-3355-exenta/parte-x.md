@@ -1,0 +1,2 @@
+1.- Reconócese a los Estados de Baja California Norte, Baja California Sur, Campeche, Chihuahua, Quintana Roo y Sinaloa, de los Estados Unidos de México, como Zona Libre de Peste Porcina Clásica, para los efectos de intercambios comerciales de porcinos, productos y subproductos de origen porcino.
+2. Derógase la resolución Nº 2.312, de 26 de agosto de 2003, de la Dirección Nacional del Servicio Agrícola y Ganadero.
