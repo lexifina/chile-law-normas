@@ -1,0 +1,1 @@
+Delégase en los Secretarios Regionales Ministeriales del Ministerio de Transportes y Telecomunicaciones, las facultades que otorga a esta Secretaría de Estado la letra b) del artículo 1º y el artículo 2º de la ley No.18.059 antes referida.
