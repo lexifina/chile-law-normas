@@ -1,0 +1,2 @@
+Artículo 1°.- Mientras subsistan los efectos del decreto ley N° 49, de 1973, no tendrá aplicación lo dispuesto en los artículos 12, 13, 14, 15, 16, 17, 18, 19, 20 y 21 del presente Reglamento.
+Durante dicho lapso, las atribuciones y obligaciones que este Reglamento confiere al Consejo Administrativo, serán ejercidas por el Rector de la Academia Superior de Ciencias Pedagógicas de Valparaíso, quien podrá delegarlas en conformidad a la ley.
