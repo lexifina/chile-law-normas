@@ -1,0 +1,1 @@
+Segunda.- Los colegios que hayan otorgado a sus educandos alimentación gratuita en sistema de internado o medio pupilaje durante el curso del año escolar 1974, podrán solicitar el pago de lo que para estos efectos fije el Ministerio de Educación para el presente año.
