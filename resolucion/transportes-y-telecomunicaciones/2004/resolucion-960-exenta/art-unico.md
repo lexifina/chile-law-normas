@@ -1,0 +1,2 @@
+Artículo único: Individualízase para los efectos de lo dispuesto en el artículo 2º de la resolución Nº32, de 26 de mayo de 2004, del Ministerio de Transportes y Telecomunicaciones, los talleres que, autorizados para convertir vehículos al uso de gas natural comprimido o gas licuado de petróleo como combustible, informaron al Centro de Control y Certificación Vehicular la ubicación de dichos talleres, dentro del plazo que la misma resolución establece.
+NOTA: VER D.O. 17.08.2004, PAGINA 4
