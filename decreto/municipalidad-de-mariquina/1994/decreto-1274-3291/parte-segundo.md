@@ -1,0 +1,1 @@
+Artículo Segundo: Tal como lo establece la Ordenanza Municipal respectiva sobre cobro de derechos Municipales, éstos se pagan por mes vencido durante los cinco primeros días del mes siguiente, declarando en la Municipalidad el volumen extraído durante el mes anterior.
