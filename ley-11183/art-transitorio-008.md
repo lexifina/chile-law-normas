@@ -1,0 +1,1 @@
+Artículo 8.o.- La modificación que por el artículo 3.o de la presente ley se introduce al artículo 93 del Código Orgánico de Tribunales, se aplicará una vez que termine en sus funciones el actual Presidente de la Corte Suprema.
