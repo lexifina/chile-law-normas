@@ -1,0 +1,2 @@
+1.- Declárase Oficial la 118ª Exposición Agrícola, Ganadera y Forestal, organizada por la Sociedad Nacional de Agricultura - Federación Gremial - a efectuarse en el recinto del Parque Cerrillos, Santiago, entre los día 01 y 10 de Abril de 1988, ambas fechas inclusive.
+2.- La exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la ley Nº 11.534.
