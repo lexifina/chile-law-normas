@@ -1,0 +1,4 @@
+1.- Compleméntese la resolución Nº 1.662, artículo 3º, de 1998, en el sentido de autorizar el traslado de plantas forestales hasta los Controles Fitosanitarios de las VIII y IX Regiones, bajo el siguiente procedimiento:
+a).- Las empresas deberán comunicar con 15 días de anticipación su intención de trasladar plantas al sur del río Maule, indicando ubicación del vivero, número de plantas, especie y programa de traslado indicando el destino de los despachos.
+b).- El Servicio verificará mediante muestreo y análisis de suelo, que el área donde se desarrollan los viveros se encuentran libres de nematodos de quistes, cuyo costo será de cargo del usuario.
+c).- Una vez verificados los antecedentes anteriores, el Servicio otorgará la autorización correspondiente para el total de plantas a trasladar en la temporada.
