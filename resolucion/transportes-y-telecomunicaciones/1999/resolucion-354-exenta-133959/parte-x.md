@@ -1,0 +1,2 @@
+1º Prorróguese la concesión de la empresa Transportes Tobalaba-Maipú Ltda., para gestionar el Servicio Nº 210, denominado Tobalaba-Maipú, por el plazo de 24 meses, contados a partir de la fecha de término de la anterior prórroga, la que para estos efectos corresponde al 4 de agosto de 1999, aprobada por resolución exenta Nº 128, de fecha 30 de julio de 1997.
+2º La referida prórroga se entiende incorporada a la presente resolución y al Contrato ad-referéndum celebrado entre las partes.
