@@ -1,0 +1,1 @@
+Autorízase a la Empresa de Radiotaxis Nuevo Mundo para usar en los costados exteriores de las puertas delanteras de los vehículos adscritos al servicio, pintado o adherido a las mismas, un logotipo que los identifique y el número telefónico donde puedan ser requeridos sus servicios.
