@@ -1,0 +1,1 @@
+Artículo único. En atencion a los servicios prestados al pais por don Aniceto Vergara Albano, concédesele el derecho a jubilar con el sueldo íntegro que corresponde al puesto de Ministro de la Corte Suprema de Justicia, que actualmente desempeña.
