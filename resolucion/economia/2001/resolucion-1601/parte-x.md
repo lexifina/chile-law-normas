@@ -1,6 +1,6 @@
 Por resolución Nº 1.601, de 27 de julio de 2001, de esta Subsecretaría, autorízase a PESQUERA DEL NORTE S.A. para desarrollar actividades pesqueras con la nave "Valdivia IV", cuyas características náuticas son las siguientes:
 Matrícula 2895
-Eslora total (m) 55,30
+Eslora de Arqueo (m) 55,30
 T.R.G. (Internacional) 754,00
 Capacidad de bodega 912,80
 Arte de pesca Cerco
