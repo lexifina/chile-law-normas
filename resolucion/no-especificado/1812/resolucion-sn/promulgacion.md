@@ -1,0 +1,2 @@
+I para que tenga su mas puntual i debido cumplimiento en todas sus partes esta benéfica resolucion, comuníquese en testimonio al indicado señor Superintendente, a los Ministros de la Real Hacienda, al Tribunal de Minería, al Gobierno de Coquimbo i Jueces, Diputados de las Minas del Huasco i Copiapó, quienes cuidarán se publique por bando, con anuencia de los Subdelegados o subalternos de sus respectivos territorios, cuya dilijencia se practicará igualmente en esta Capital.
+Prado. - Carrera. - Vial, Secretario.
