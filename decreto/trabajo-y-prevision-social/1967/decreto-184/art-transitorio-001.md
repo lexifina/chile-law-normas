@@ -1,0 +1,1 @@
+Artículo 1º.- Con el objeto de financiar los beneficios establecidos en los artículos 13º y 14º, el Servicio Empleador aportará en forma extraordinaria la suma de Eº 40.000, considerada en el ítem 08/02 23.650) del Presupuesto vigente. Esta suma y los correspondientes intereses sólo podrán ser destinados al otorgamiento de préstamos establecidos en dichos artículos.
