@@ -1,0 +1,1 @@
+Desígnase Director Laboral Titular ante el Directorio del Banco de Chile en representación de sus trabajadores a don José Miguel Cabellos Dueñas y Director Laboral Suplente al señor Eduardo Muñoz del Canto.
