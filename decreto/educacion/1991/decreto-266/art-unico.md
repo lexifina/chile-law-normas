@@ -1,0 +1,2 @@
+Artículo único.- Amplíase el decreto supremo de Educación Nº433, de 1980, en el sentido que deben entenderse incluidas en la declaración de monumento histórico la Casa de Máquinas o de fuerza con sus turbinas y generadores, instalaciones anexas y los edificios que correspondan a administración y alojamientos.
+Declárase que la Casa de Máquinas tiene tres turbinas Voith Heidenheim, acopladas directamente a generadores Siemens Schuckert de 350 KWH cada uno.
