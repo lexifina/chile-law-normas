@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones Mantos Blancos", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de diciembre de 1990 y 29 de abril de 1991, otorgadas ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández,
