@@ -1,0 +1,1 @@
+Anótese y publíquese en el Diario Oficial, comuníquese al Departamento de Finanzas y Administración, Secretaría Municipal, Dirección de Obras Municipales, Juzgado de Policía Local, Administración Mercado, Unidad de Control, Asesoría Jurídica y archívese.- Sergio Peralta Morales, Abogado Alcalde.- Claudio Rentería Larrondo, Secretario Municipal (S).
