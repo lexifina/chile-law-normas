@@ -1,0 +1,15 @@
+ACTA CONSTITUCIONAL N° 2 BASES ESENCIALES DE LA INSTITUCIONALIDAD CHILENA
+Santiago, 11 de Septiembre de 1976.- Hoy se decretó lo siguiente:
+Núm. 1.551.- Considerando:
+1.- Que las Fuerzas Armadas y de Orden, en cumplimiento de su deber esencial de resguardar la soberanía de la Nación y los valores superiores y permanentes de la chilenidad, a justo y legítimo requerimiento de aquélla, asumieron el 11 de Septiembre de 1973 la conducción de la República con el fin de preservar la identidad histórico cultural de la Patria y de reconstruir su grandeza espiritual y material;
+2.- Que para el logro de tan altos objetivos es necesario dar al país una nueva institucionalidad que afiance su destino como Nación soberana y libre y permita que en ella la evolución y el progreso se encaucen vigorosamente, con la dinámica que la hora actual exige, dentro de un régimen de autoridad que garantice la libertad y seguridad de sus habitantes;
+3.- Que para ello es indispensable establecer sus bases fundamentales, a las que deberán sujetarse el ordenamiento jurídico de la Nación;
+4.- Que entre los valores esenciales en que estas bases se sustentan, coincidentes con la Declaración de Principios de la Junta de Gobierno de Chile, de 11 de Marzo de 1974, cabe destacar:
+a) La concepción humanista cristiana del hombre y de la sociedad que considera a aquél como un ser dotado de una dignidad espiritual y de una vocación trascendente, de las cuales se derivan para la persona derechos naturales anteriores y superiores al Estado, que imponen a éste el deber de estar a su servicio y de promover el bien común.
+Dentro de esta concepción, la familia es el núcleo fundamental de la sociedad y es deber del Estado protegerla y propender a su fortalecimiento, como asimismo, es deber suyo reconocer a los grupos intermedios entre el hombre y el Estado, conforme al principio de subsidiariedad.
+b) El concepto de unidad nacional, expresado a través de un propósito de integración armónica de todos los sectores de la Nación que persiga los grandes objetivos señalados en el considerando primero y rechaza, en consecuencia, toda concepción que fomente antagonismos sociales;
+c) El concepto de Estado de Derecho, que supone un orden jurídico objetivo e impersonal, cuyas normas inspiradas en un superior sentido de justicia obligan por igual a gobernantes y gobernados;
+d) La concepción de una nueva y sólida democracia que haga posible la participación de los integrantes de la comunidad en el conocimiento y solución de los grandes problemas nacionales y dotada de mecanismos que la defiendan de los enemigos de la libertad los que, al amparo de un pluralismo mal entendido, sólo pretenden su destrucción;
+e) La existencia de un Estado unitario, con una administración funcional y territorialmente desconcentrada, que haga posible el desarrollo armónico, equilibrado y de participación de las regiones, y Visto: lo dispuesto en los decretos leyes números 1 y 128, de 1973; 527 y 788, de 1974,
+La Junta de Gobierno en ejercicio del Poder Constituyente dicta el siguiente decreto ley con el carácter de Acta Constitucional N° 2,
+Decreto ley:
