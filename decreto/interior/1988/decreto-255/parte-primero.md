@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 5Q° del Estatuto de la Junta de Vecinos "Chacra Julieta", Unidad Vecinal 12, Comuna de La Serena, aprobado por Decreto Supremo de Interior No. 85 de 12 de Enero de 1971, Diario Oficial 27.885 de 1971, Exp. 1125, IV Región.
