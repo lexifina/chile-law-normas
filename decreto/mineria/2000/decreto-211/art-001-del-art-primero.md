@@ -1,0 +1,1 @@
+Artículo 1°: Los recursos del Fondo de Estabilización de Precios del Petróleo, en adelante el Fondo, se mantendrán por el Servicio de Tesorerías, en una cuenta especial en dólares de los Estados Unidos de América, abierta en el Banco Central de Chile.
