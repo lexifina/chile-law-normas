@@ -1,0 +1,1 @@
+Artículo 14º: Los Inspectores Municipales deberán fiscalizar la utilización ilegal de las vías públicas, por parte de quienes las utilicen para ofrecer arriendos de casas durante la temporada de verano, cursando las infracciones que procedan.

@@ -1,0 +1,1 @@
+Artículo 4º: Se prohíbe la práctica de actividades de promoción de arriendo de casas particulares para alojamiento de turistas en temporada de verano, en vías o bienes nacionales de uso público, con excepción de aquellas que cuenten con permisos otorgados de acuerdo a la presente Ordenanza.

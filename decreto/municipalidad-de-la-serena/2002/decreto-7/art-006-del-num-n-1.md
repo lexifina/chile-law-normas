@@ -1,0 +1,1 @@
+Artículo 6º: Toda persona o empresa que realice la actividad de arriendo de casas particulares para hospedaje y solicite permiso de ocupación de bien nacional de uso público para su publicidad, deberá estar registrada y/o autorizada por la Ilustre Municipalidad de La Serena.
