@@ -1,7 +1,7 @@
 Artículo único.- Modifícase el Reglamento para el Servicio de Bienestar de la Corporación de Asistencia Judicial de la Región Metropolitana, aprobado por el D.S. Nº 21 de 1997 del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, del siguiente modo:
 1.- En el artículo Nº 2: sustitúyanse las letras c) y d) por las siguientes:
 "c) El Jefe del Departamento de Desarrollo de Personas;
-d) El Jefe del Departamento de Desarrollo de Presupuesto y Finanzas, y"
+d) El Jefe del Departamento de Presupuesto y Finanzas, y
 2. En el artículo Nº 3: sustitúyase el número 4.- por el siguiente:
 "4.- No desempeñar un cargo directivo en la Corporación de Asistencia Judicial de la Región Metropolitana, de acuerdo al organigrama institucional."
 Agrégase el siguiente numerando:
