@@ -1,0 +1,3 @@
+DISPONE APLICACION DEL ACUERDO DE COMPLEMENTACION ECONOMICA ENTRE LA REPUBLICA ORIENTAL DEL URUGUAY Y LA REPUBLICA DE CHILE
+Núm. 1.084.- Santiago, 6 de Diciembre de 1985.- Vistos y considerando: La Ley N° 18.158; el Decreto N° 918, del Ministerio de Relaciones Exteriores publicado en el Diario Oficial con fecha 23 de Febrero de 1981; las disposiciones del Tratado de Montevideo de 1980, promulgado por Decreto N° 568, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial con fecha 24 de Agosto de 1981; las facultades que me confiere dicho Tratado y el Oficio Reservado N° 2.072, de fecha 22 de Abril de 1985, de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores,
+Decreto:
