@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que, de fondos fiscales, invierta hasta la suma de treinta mil ciento noventa i tres pesos en la adquisicion para el Estado del cuartel municipal de Copiapó, segun tasacion hecha por la Direccion de Obras Públicas.
