@@ -76,4 +76,3 @@ Las boletas de garantía de explotación antes indicadas serán devueltas una ve
 Las multas que procedan se aplicarán conforme a lo estipulado en las bases de licitación, en el Reglamento y en la Ley de Concesiones.
 12. La Dirección General de Obras Públicas a través de la Coordinación General de Concesiones y la Dirección de Vialidad, serán los servicios del MOP que fiscalizarán el Contrato de Concesión en sus diversos aspectos.
 13. Se deja constancia que no se incluyeron en las bases de licitación ni en la oferta presentada otros beneficios como compensación por los servicios prestados, salvo los indicados precedentemente.
-NOTA: El DTO 480,de Obras Públicas de 1997, otorga un aumento en el plazo de la concesión de 200 días respecto del previsto en este número.
