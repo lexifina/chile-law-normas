@@ -619,7 +619,9 @@ inferior KB 7 KN-06
 o igual a 1 KN
 1517.1090 -- Las demás KB 7 KN-06
 1517.90 - Las demás:
-1517.9010 -- Mezclas de aceites vegetales, en bruto KB 7 KN-06 1517.9020 -- Mezclas de aceites
+1517.9010 -- Mezclas de aceites
+vegetales, en bruto KB 7 KN-06
+1517.9020 -- Mezclas de aceites
 vegetales,
 refinados KB 7 KN-06
 1517.9090 -- Las demás KB 7 KN-06
@@ -2256,8 +2258,7 @@ g) los cristales cultivados de cloruro de sodio o de óxido de magnesio (excepto
 h) las tizas para billar (partida 95.04);
 ij) las tizas para escribir o dibujar y los jaboncillos (tizas) de sastre (partida 96.09).
 3. Cualquier producto susceptible de clasificarse en la partida 25.17 y en otra partida de este Capítulo, se clasificará en la partida 25.17.
-4. La partida 25.30 comprende, en particular: la vermiculita, la perlita y las cloritas, sin dilatar;
-las tierras colorantes, incluso calcinadas o mezcladas entre sí; los óxidos de hierro micáceos naturales; la espuma de mar natural (incluso en trozos pulidos); el ámbar natural (succino); la espuma de mar y el ámbar reconstituidos, en plaquitas, varillas, barras o formas similares, simplemente moldeados; el azabache; el carbonato de estroncio (estroncianita), incluso calcinado, excepto el óxido de estroncio; los restos y cascos de cerámica, trozos de ladrillo y bloques de hormigón rotos.
+4. La partida 25.30 comprende, en particular: la vermiculita, la perlita y las cloritas, sin dilatar; las tierras colorantes, incluso calcinadas o mezcladas entre sí; los óxidos de hierro micáceos naturales; la espuma de mar natural (incluso en trozos pulidos); el ámbar natural (succino); la espuma de mar y el ámbar reconstituidos, en plaquitas, varillas, barras o formas similares, simplemente moldeados; el azabache; el carbonato de estroncio (estroncianita), incluso calcinado, excepto el óxido de estroncio; los restos y cascos de cerámica, trozos de ladrillo y bloques de hormigón rotos.
 Estad.
 Partida Código Glosa U.A. Adv. Unidad
 del S.A. Código
