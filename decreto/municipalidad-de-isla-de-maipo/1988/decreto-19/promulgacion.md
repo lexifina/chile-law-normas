@@ -1,0 +1,1 @@
+Anótese, comuníquese a todos los departamentos municipales, emítase copia a la Intendencia Región Metropolitana, publíquese en el Diario Oficial del mes de enero en curso y archívese.- Guillermo Alcalde Tuñón, Alcalde.- Franco Repetto Contreras, Secretario Municipal.
