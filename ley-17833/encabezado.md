@@ -1,0 +1,3 @@
+LEY NUM. 17833 AUTORIZA TRANSFERENCIA A TITULO GRATUITO DE TERRENOS Y VIVIENDAS FISCALES EN POBLACION "PUEBLO NUEVO", DE PUNITAQUI
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
