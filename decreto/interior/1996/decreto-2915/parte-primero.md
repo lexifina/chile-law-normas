@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por Gracia, a cada una de las menores Nicole Andrea y Keidy Paola Tapia Morales, una pensión equivalente al 75% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
