@@ -1,0 +1,1 @@
+Artículo único.- Compleméntase el decreto ley Nº 2.275, de 20 de Julio de 1978, que reconoce, por gracia, tiempo servido por doña Silvia María González Salinas, en el sentido que dicho período debe ser considerado en su jubilación actualmente en trámite.
