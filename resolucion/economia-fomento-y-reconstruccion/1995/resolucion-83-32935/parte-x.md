@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la "Cooperativa de Servicios Nuevo Amanecer Persa Bío-Bío Limitada", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase los estatutos de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 26 de Mayo de 1995, ante el Notario Público de Santiago, Félix Jara Cadot, quien la ingresó a sus registros bajo el número 1650.
