@@ -1,0 +1,3 @@
+ALCABALAS.
+Santiago, Agosto 16 de 1830.
+El Vice-Presidente de la República &.c - Habiendo espirado el término concedido por decreto de 12 de abril último para el pago de alcabalas por ventas hechas o que se hicieren, y para el de imposiciones de patronatos y capellanías con las rebajas que se espresan en los artículos 1.° y 4.° del citado decreto; y teniendo el Gobierno datos y avisos reiterados, de que varios individuos han sido remisos en aprovecharse de esa gracia, lo cual le pone en el caso de hacer efectivas las penas con que en el citado decreto se les conmina, antes de imponerlas, para dar una nueva prueba de su tenidad, ha acordado y decreta:
