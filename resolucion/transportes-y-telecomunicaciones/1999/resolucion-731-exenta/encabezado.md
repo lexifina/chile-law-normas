@@ -1,5 +1,4 @@
-PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS EN HORARIOS
-Y POR VIAS QUE SEÑALA
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS EN HORARIOS Y POR VIAS QUE SEÑALA
 (Resolución)
 Núm. 731 exenta.- Santiago, 6 de diciembre de 1999.- Visto: Lo dispuesto en la ley Nº 18.059; la ley Nº 18.290, artículos Nº 113 y 118, y la resolución Nº 59/85, del Ministerio de Transportes y Telecomunicaciones:
 Considerando:
