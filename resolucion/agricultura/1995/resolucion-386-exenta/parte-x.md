@@ -1,0 +1,1 @@
+Exímese de la obligación establecida en la resolución N° 1.312 de 1991, a los vendedores y usuarios de alcohol etílico de quemar y desnaturalizado; y, a los usuarios de alcohol etílico puro cuando el producto vaya a ser empleado en farmacias, hospitales, clínicas, laboratorios clínicos, centros médicos y odontológicos, universidades y centros de investigación.
