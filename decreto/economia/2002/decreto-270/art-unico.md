@@ -1,0 +1,1 @@
+Artículo único.- Delégase en el Ministro de Economía, Fomento y Reconstrucción la facultad de suscribir, bajo la fórmula "Por orden del Presidente de la República", los decretos supremos que establezcan o modifiquen porcentajes de desembarque de especies como fauna acompañante, en conformidad con lo dispuesto en el artículo 3º letra e) de la Ley General de Pesca y Acuicultura.
