@@ -1,0 +1,1 @@
+Fíjase el 2 de abril de 2001 como fecha para la puesta en marcha de la Planta Revisora Clase AB de la Sociedad de Revisiones Técnicas King Ltda., ubicada en calle El Paico esquina Los Maquis Nº1239, San Antonio.
