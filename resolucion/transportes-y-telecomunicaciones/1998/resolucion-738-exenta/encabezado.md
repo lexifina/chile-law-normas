@@ -1,5 +1,4 @@
 PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS QUE INDICA EN DIAS QUE SEÑALA
-(Resolución)
 Núm. 738 exenta.- Santiago, 19 de agosto de 1998.- Visto: Lo dispuesto por el artículo 1º de la Constitución Política de la República de Chile; los artículos 113º y 118º de la ley Nº 18.290, de Tránsito;
 y, la resolución Nº 59 de 1985, del Ministerio de Transportes y Telecomunicaciones.
 Considerando:
