@@ -1,4 +1,5 @@
-FIJA NORMAS SOBRE HIPOTECA Y CREDITOS PRIVILEGIADOS SOBRE AERONAVES
+FIJA NORMAS SOBRE HIPOTECA Y CREDITOS PRIVILEGIADOS
+SOBRE AERONAVES
 Santiago, 12 de Diciembre de 1975.- Hoy se decretó lo que sigue:
 Núm. 1.286.- Considerando:
 1.- Que Chile es parte en el convenio relativo al Reconocimiento Internacional de Derechos sobre Aeronaves, suscrito en Ginebra el 19 de Junio de 1948, y promulgado por decreto Nº 289, de 17 de Mayo de 1961, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 13 de Junio de 1961, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 13 de Junio de 1961;
