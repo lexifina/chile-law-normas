@@ -1,0 +1,1 @@
+Artículo Nº 6: La tenencia de perros de compañía en propiedades particulares estará sujeta a la mantención de condiciones higiénicas adecuadas, teniendo en cuenta sus necesidades fisiológicas, a la ausencia de riesgo en el aspecto sanitario y a la inexistencia de molestias o incomodidades para los vecinos.

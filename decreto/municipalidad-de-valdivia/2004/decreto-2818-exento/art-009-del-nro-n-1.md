@@ -1,0 +1,1 @@
+Artículo Nº 9: Todo perro que haya mordido a una persona o ser sospechoso de rabia, no podrá ser retirado del Canil Municipal, sacrificado o trasladado por su dueño o terceras personas, sin la autorización del Servicio de Salud de Valdivia, debiendo dar cumplimiento a las instrucciones que emanen de esta autoridad.

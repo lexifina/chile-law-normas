@@ -1,0 +1,1 @@
+Artículo Nº 27: Corresponderá al Cuerpo de Carabineros de Chile, al Servicio de Salud de Valdivia y/o a Inspectores Municipales fiscalizar el cumplimiento de las disposiciones contenidas en esta ordenanza, formulando las respectivas denuncias al juzgado de Policía Local competente. Los Inspectores Municipales actuarán de oficio o ante cualquier reclamo de vecinos de la comuna.
