@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva del Rodeo Chileno Santiago-Oriente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 732, con fecha 27 de julio de 2000 y las escrituras públicas de fechas 5 de noviembre y 12 de noviembre de 2003, otorgados ante los Notarios Públicos de La Cisterna, don Rafael Ortiz Cuevas, lo primero y de Santiago, don Félix Jara Cadot, la segunda y tercera.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Corporación.
