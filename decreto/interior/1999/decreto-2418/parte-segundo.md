@@ -1,0 +1,1 @@
+Artículo segundo: Concédese por gracia, a cada una de las siguientes personas: Roberto Agustín Bascuñán Valdés, Rut. 5.123.345-K; Marina del Carmen Sanhueza Vivanco, Rut. 3.520.423-7; una pensión equivalente al 75% de un ingreso mínimo mensual.
