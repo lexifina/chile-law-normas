@@ -1,0 +1,5 @@
+1.- Reemplázase en la Comisión Liquidadora de la Cooperativa de Edificación José Manuel Balmaceda Ltda., de Santiago, al señor Germán Díaz Feliú por el señor Rodolfo Pereira Albornoz, quedando en adelante la Comisión Liquidadora integrada por los señores Héctor Guillermo Opazo, Rodolfo Pereira Albornoz y la señora Raquel Yaluff Yamal.
+2.- Concédese un nuevo plazo a contar de la fecha de publicación de la presente resolución y hasta el 30 de Junio de 1986, fecha en la cual cesar n todas las facultades, para que la Comisión Liquidadora cumpla su cometido.
+3.- La liquidación se practicará conforme a las normas establecidas en la resolución exenta N° 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía.
+4.- Los honorarios de la Comisión Liquidadora se someterán a lo dispuesto en el decreto supremo N° 232, de 1982, de este Ministerio.
+5.- Los miembros de la Comisión Liquidadora estarán sujetos en el ejercicio de sus mandatos a las responsabilidades civiles y penales que legalmente correspondan.
