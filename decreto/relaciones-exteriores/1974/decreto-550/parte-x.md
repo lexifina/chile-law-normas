@@ -1,0 +1,1 @@
+El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial del Cambio de Notas perfeccionado el 17 de Julio de 1974 entre el Ministerio de Relaciones Exteriores y la Embajada de la República Federal de Alemania.
