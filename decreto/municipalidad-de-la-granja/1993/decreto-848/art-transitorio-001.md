@@ -1,0 +1,4 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2}
+Artículo 1°: Los propietarios de formas propagandísticas o publicitarias carentes de autorización municipal deberán regularizar su situación en un plazo máximo de dos meses de entrar en vigencia esta Ordenanza, solicitando el correspondiente permiso de conformidad a la presente Ordenanza y cancelando los Derechos Municipales que procedan desde la fecha en que se encuentra instalado el aviso.
+Estas solicitudes podrán ser presentadas por un instalador distinto del que colocó el aviso, responsabilizándose de la correcta ejecución.
+En caso que por contravenir el aviso las normas de esta Ordenanza, no fuera posible su autorización, la Dirección de Obras Municipales ordenará al propietario su modificación o retiro dentro de un plazo no superior a 15 días corridos, y si así no lo hiciere, se procederá según lo señalado en el artículo 15 de esta Ordenanza.
