@@ -1,0 +1,1 @@
+6º Los estranjeros que publiquen sus obras en Chile gozarán de los mismos derechos que los chilenos, y si publicadas en otro pais hacen en Chile nueva edición, gozarán de iguales derechos por el término de diez años.

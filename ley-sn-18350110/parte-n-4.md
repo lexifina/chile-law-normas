@@ -1,0 +1,1 @@
+4º El propietario de un escrito de una obra póstuma gozará de su propiedad esclusiva por el término de diez años improrrogables, contados desde la primera edición, con tal que lo publique separadamente, y no en una nueva edición de los escritos públicos ya en vista del autor, porque entonces seguirá la suerte de estos.
