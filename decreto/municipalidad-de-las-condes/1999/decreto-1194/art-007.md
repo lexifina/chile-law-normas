@@ -1,0 +1,1 @@
+Artículo 7º: Las infracciones al artículo 2º de la presente Ordenanza serán denunciadas al Juzgado del Crimen, y les serán aplicables las sanciones establecidas en el artículo 172 de la Ley de Alcoholes.
