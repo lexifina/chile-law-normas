@@ -1,6 +1,6 @@
 # Decreto 511 de 1999, Ministerio de Bienes Nacionales: DEROGA DECRETOS NºS. 53, DE 1978; 91, DE 1983; 1.116, DE 1998, EN PARTES QUE INDICA, Y 427, DE 1999, NO TRAMITADO. DELEGA FACULTADES QUE SEÑALA EN LOS SECRETARIOS REGIONALES MINISTERIALES DE BIENES NACIONALES Y EN EL JEFE DE LA OFICINA PROVINCIAL DE BIENES NACIONALES DE VALDIVIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=145554&idVersion=2000-01-18>
-- Date: 2000-01-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de enero de 2000 (2000-01-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=145554&idVersion=2000-05-13>
+- Date: 2000-05-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de mayo de 2000 (2000-05-13))
 - Text layer: html
 - Units: full text (no article headings found)
