@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los aportes fiscales y el crédito fiscal universitario que corresponderán al Instituto Profesional de Talca, se determinarán en conformidad a lo establecido en los artículos 1°, 2°, 4° y 5° transitorio del DFL. N° 4, de 1981.
