@@ -1,0 +1,6 @@
+# Decreto 115 de 1987, Municipalidad de Quinta Normal: MODIFICA DECRETO ALCALDICIO N° 44, DE 1980
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=140832&idVersion=1987-02-04>
+- Date: 1987-02-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de febrero de 1987 (1987-02-04); publicada en el Diario Oficial el 4 de febrero de 1987, promulgada el 28 de enero de 1987)
+- Text layer: html
+- Units: full text (no article headings found)
