@@ -1,0 +1,6 @@
+Artículo 12º- En el transcurso de cada semestre el profesor colocará, como mínimo, el siguiente número de calificaciones:
+a) Tres calificaciones parciales de coeficiente 1 y una calificación parcial de coeficiente 2, en las asignaturas que, conforme al respectivo Plan de Estudios, tienen cuatro o más horas de clases semanales.
+b) Dos calificaciones parciales de coeficiente 1 y una calificación parcial de coeficiente 2, en las asignaturas que, conforme al respectivo Plan de Estudios, tienen tres o menos horas de clases semanales.
+Se asignará coeficiente 2 a las calificaciones parciales que correspondan a trabajos que exijan una elaboración especial y/o a la prueba escrita de síntesis que el profesor deberá aplicar al término de un tema o de una unidad de enseñanza, a los alumnos de 5º a 8º año de Educación General Básica y a los alumnos de 1º a 4º año de Educación Media Humanístico-Científica.
+Antes de aplicar una prueba escrita de coeficiente 2, al término de un tema o unidad de enseñanza, el profesor hará una síntesis de los contenidos fundamentales tratados para el logro de los objetivos propuestos.
+Los alumnos serán informados, previamente, sobre el coeficiente que se asigne en cada caso.
