@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo de Educación Nº 29 de 1975, que actualiza y refunde disposiciones sobre el enaltecimiento de los valores patrios, en el sentido que el homenaje a la bandera y el acto cívico referidos en el inciso 2º del artículo 1º y en el artículo 8º se realizarán una vez al mes.
