@@ -1,0 +1,1 @@
+ARTICULO SIETE.- El gasto que irroque el presente decreto con fuerza de ley se imputará a los item correspondientes del subtitulo 21 "Gastos en Personal" del presupuesto del Servicio de Salud Metropolitano - Norte.
