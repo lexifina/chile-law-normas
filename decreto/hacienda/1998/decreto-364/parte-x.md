@@ -1,0 +1,2 @@
+Nómbrase, a contar del 17 de mayo de 1998 y por un nuevo período de dos años, al señor Adolfo Eliseo Ballas Azócar, R.U.T. Nº 3.016.128-9, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de Su Excelencia el Presidente de la República.
+Por razones impostergables de buen servicio el señor Ballas Azócar continuará en sus funciones, sin esperar la total tramitación del presente decreto.
