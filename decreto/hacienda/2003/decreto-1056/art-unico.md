@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto Nº 1.746, de 1999, del Ministerio de Hacienda, en el sentido de establecer que la expresión "Millimeter Array" indicada en el referido decreto corresponde a la fracción del Atacama Large Millimeter Array (ALMA), perteneciente a la Associated Universities Inc. (AUI) en Chile.
