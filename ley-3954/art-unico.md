@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Adela Latorre, viuda del teniente-coronel graduado de Ejército, don Amador Larenas, y a sus hijos menores, el derecho de disfrutar de la pension de montepío correspondiente al empleo de teniente-coronel efectivo, con relacion al tiempo que el indicado jefe sirvió en el Ejército."
