@@ -1,0 +1,1 @@
+Otórgase el premio al mérito de la relación laboral a la Empresa Standard Electric S.A.C., de la Región Metropolitana, en homenaje a las acciones emprendidas por la parte empleadora y trabajadora en pro del logro de óptimas relaciones de trabajo.
