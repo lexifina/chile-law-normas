@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, y para todos los efectos legales, en la hoja de servicios del ex Capitán de Carabineros, don Antonio Aguirre Arancibia, 5 años 1 mes y 18 días servidos en la Caja de Previsión de los Empleados del Salitre, desde el 1.o de Febrero de 1936 hasta el 18 de Marzo de 1941.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
