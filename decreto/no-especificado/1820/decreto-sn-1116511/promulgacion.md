@@ -1,0 +1,1 @@
+El presente decreto se trasmitirá a los comandantes de las fuerzas neutrales, que haya en estos mares, se publicará i circulará a quienes corresponda.- Palacio Directorial en Valparaiso, Agosto 20 de 1820.- Bernardo O'Higgins.- José Ignacio Zenteno.
