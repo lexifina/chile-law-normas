@@ -1,0 +1,1 @@
+1.- Rectifícase el Decreto No. 1.383 de 1986, en el sentido que debe excluirse de las nóminas de traspaso del Liceo Comercial "A"-24 de Santiago a don Kiuge del Rosario Hayashida Pinto, RUT: 3.610.793-K, docente grado 13° EUS, con 09 bienios y jornada de 30 horas cronológicas semanales.
