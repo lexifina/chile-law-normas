@@ -1,0 +1,1 @@
+Artículo 10º.- Para Pilotín o Aspirante a Ingeniero se requiere haber egresado del Curso de Oficiales de la Marina Mercante de la Escuela Naval, o haber efectuado satisfactoriamente los cursos Especiales a que se refiere el artículo 14º.

@@ -1,0 +1,2 @@
+Artículo 77.o- La visación de las libretas y licencias de embarco se hará a todos los oficiales, aún a los jubilados, previa comprobación de los requisitos reglamentarios y certificado médico de salud compatible con las actividades marítimas.
+Cuando al Director le asistan dudas sobre los antecedentes de algún oficial, podrá solicitar el certificado de antecedentes, de acuerdo a lo indicado en el Art. 6.o, letra d), y en cualquier fecha.
