@@ -1,0 +1,1 @@
+Derógase el decreto de Justicia N° 809, de 31 de Julio de 1973, y restablécese la disposición de la letra c) del decreto N° 1.362, de 3 de Mayo de 1966, en la parte que faculta al Subsecretario de Justicia para suscribir las resoluciones de concesión de libertad condicional.
