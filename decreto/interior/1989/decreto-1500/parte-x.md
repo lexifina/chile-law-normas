@@ -1,0 +1,1 @@
+Otórgase la Condecoración "Servicios Meritorios de la República", en el grado de "Comendador", al Capitán de Fragata, Ingeniero Naval, don Federico Corssen Decher, por sus valiosos servicios prestados, cuyas consecuencias son de especial relevancia para la República de Chile.
