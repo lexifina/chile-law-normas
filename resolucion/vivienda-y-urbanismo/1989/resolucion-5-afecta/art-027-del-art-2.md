@@ -1,0 +1,1 @@
+Artículo 27 Los predios inscritos en el límite territorial definido en el Artículo 6 de esta Ordenanza y que enfrenten a una calle cuyo eje es límite de sectores, NO podrán acogerse a las normas establecidas para el sector que los enfrenta.

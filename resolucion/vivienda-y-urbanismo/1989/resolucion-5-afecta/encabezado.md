@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL Y AMPLIA LIMITE URBANO DE LA CIUDAD DE IQUIQUE
+Núm. 5 afecta.- Iquique, 5 de Junio de 1989.- Vistos: Lo dispuesto en los artículos 2° de la Ley No.
+16.391 y 12° del D.L. No. 1.305 de 1976; el artículo 44° del DFL 458/75 (V. y U.) Ley General de Urbanismo y Construcciones, el D.S. No. 397 del 24.11.77 (V. y U;) lo dispuesto en el artículo único de la Ley 18.738 MINVU del 14.09.88, el artículo único del DS No. 224 del 14.01.89, la Resolución No. 14 del 15.01.88 (V. y U.); el Decreto Alcaldicio No. 342 del 14.04.89, de la Ilustre Municipalidad de Iquique; el informe D.U.I. No. 005 de fecha 02.06.89 del Departamento de Desarrollo Urbano e Infraestructura, el oficio No. 1264 del 03.07.89 de la Controlaría Regional de Tarapacá y demás antecedentes que se acompañan, dicto la siguiente:
+Resolución:
