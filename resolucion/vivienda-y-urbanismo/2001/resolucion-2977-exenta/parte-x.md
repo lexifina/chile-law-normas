@@ -1,0 +1,1 @@
+1º.- Déjase sin efecto la resolución exenta Nº 323, modificada por resoluciones exentas Nº 455 y Nº 772, todas ellas de este Ministerio, de 2001, por la causal señalada en el considerando b) de esta resolución.
