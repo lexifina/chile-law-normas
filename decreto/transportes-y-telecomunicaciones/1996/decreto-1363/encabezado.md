@@ -1,0 +1,3 @@
+AUTORIZA EMISION ORDINARIA CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE INDICA
+Núm. 1.363 exenta.- Santiago, julio 18 de 1996.- Vistos y considerando: La necesidad de la Empresa de Correos de Chile, de cubrir la demanda de sellos postales, la solicitud presentada por el Instituto Geográfico Militar, teniendo presente lo dispuesto en el DFL N° 10 de 1981, de Telecomunicaciones, el Decreto de Interior N° 1082 de 1971, la Resolución N° 55 de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confieren las Resoluciones N° 233, de 1994 y N° 1861, de 1995, y N° 11, de fecha 17 de abril de 1996, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n
