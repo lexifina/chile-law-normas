@@ -6,4 +6,4 @@ Artículo tercero: La Comisión estará integrada por las siguientes personas:
 - Don Ricardo Martín Díaz
 - Doña Laura Novoa Vásquez
 - Don Gonzalo Vial Correa
-- Don José Zalaquett Daher
+- Don José Zalaquett Daher.
