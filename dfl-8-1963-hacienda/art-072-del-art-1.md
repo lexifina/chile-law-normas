@@ -1,0 +1,1 @@
+Art. 72°.- El empleado de Aduana que sea declarado reo de cualquier clase de crimen o simple delito, quedará, por este solo hecho, suspendido de sus funciones desde la fecha del auto respectivo, debiendo el juez de la causa dirigir oficio para estos efectos a la Superintendencia de Aduanas y a la Contraloría General de la República.
