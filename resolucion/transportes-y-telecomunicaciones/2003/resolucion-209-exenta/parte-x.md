@@ -1,0 +1,1 @@
+Concédase prórroga por 40 días corridos a partir del 27 de mayo de 2003, y por lo tanto fíjase el 7 de julio de 2003, como plazo máximo de puesta en marcha de operación de Planta Revisora Técnica concesionada en la provincia de Iquique, individualizada por resolución exenta Nº 333/2002 de la Secretaría Regional Ministerial de la I Región.
