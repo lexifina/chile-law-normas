@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Red de la Discapacidad de la Provincia de Arauco", con domicilio en la provincia de Arauco, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de septiembre de 2001, 19 de agosto y 29 de octubre de 2003 y 3 de febrero de 2004, otorgadas en la Notaría Pública de Lebu, de don Luis Gillet Bebin.
