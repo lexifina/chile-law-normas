@@ -1,0 +1,2 @@
+Segunda.- El Grupo de Trabajo constituido al amparo del artículo decimoprimero del Vigésimo Protocolo Adicional al Acuerdo de Complementación Económica Nº16, para facilitar la ejecución del Proyecto Minero denominado "Pascua-Lama", continuará desarrollando sus funciones hasta que entren en vigencia las adecuaciones que la Comisión recomiende realizar a dicho Protocolo Adicional Específico de acuerdo con las disposiciones del Tratado.
+Buenos Aires, 18 de julio de 2001.
