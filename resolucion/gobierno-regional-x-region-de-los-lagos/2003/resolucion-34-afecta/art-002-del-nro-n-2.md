@@ -1,0 +1,1 @@
+Artículo 2.- Agréguese a la Ordenanza Local vigente en su artículo 22, los "Usos de Suelos Permitidos", los "Usos de Suelos Prohibidos" y "Normas Específicas" correspondientes a las Zonas ZU-1A, ZE-1A.
