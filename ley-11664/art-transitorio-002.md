@@ -1,0 +1,1 @@
+Artículo transitorio.- Autorízase al Presidente de la República para refundir en un solo texto las disposiciones de la presente ley, con las de las leyes números 8,567, de 28 de Septiembre de 1946; 8,815, de 8 de Agosto de 1947, y 9,375, de 8 de Septiembre de 1949".
