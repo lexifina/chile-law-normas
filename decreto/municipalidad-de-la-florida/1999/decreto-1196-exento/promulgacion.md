@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese el texto completo del acuerdo del Concejo Municipal y del contenido de la modificación, en el Diario Oficial de la República y un extracto en un diario de alta circulación.- Gonzalo Duarte Leiva, Alcalde.- Dina Castillo González, Secretaria Municipal.
