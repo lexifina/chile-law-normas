@@ -1,0 +1,3 @@
+CONCEDE FACULTADES EJECUTIVAS A LA COMISION ESPECIAL PARA EL ALHAJAMIENTO Y LA HABILITACION DEL NUEVO EDIFICIO DEL CONGRESO NACIONAL
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
