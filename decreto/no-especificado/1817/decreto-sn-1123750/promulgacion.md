@@ -1,0 +1,2 @@
+I para que llegue a noticia de todos, publíquese esta resolucion por bando que se fijará en los lugares acostumbrados; remitanse por secretaría copias para el mismo efecto a las intendencias de Coquimbo i Concepcion, circúlense iguales a los tenientes gobernadores, de los de esta capital; imprímase i archívese el orijinal.- Pérez.- Cruz.- Astorga.- Dr. Villégas.
+Dado en el Palacio Directorial, a 23 de Setiembre de 1817.- Perez.- Cruz.- Astorga.- Dr. Villégas.
