@@ -1,1 +1,2 @@
-Artículo 5°.- El orden de procedencia en la Subrogancia del Director Nacional será establecido mediante decreto supremo.
+ARTICULO 5° Subrogarán al Director Nacional, los Subdirectores en el orden de precedencia que determine el Director Nacional.
+El Director Nacional designará a los subrogantes de los Subdirectores, Jefes de Departamento, Directores Regionales, Administradores de Aduanas, y de cualquier otra Jefatura o cargo del Servicio, estableciendo el orden de precedencia, mediante resoluciones genéricas o particulares que serán habilitantes respecto de la persona o del cargo, según se indique.
