@@ -1,0 +1,1 @@
+Artículo único.- Considérase, por gracia, para los efectos de la lei número 274, de 7 de febrero de 1895, que el coronel don Cárlos Wood cuenta con cuarenta años de servicios efectivos en el Ejército.
