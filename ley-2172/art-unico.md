@@ -1,0 +1,1 @@
+"Artículo único.- Autorízase al Presidente de la República para que invierta hasta la suma de trescientos mil pesos ($ 300,000) en la construccion de un ferrocarril de trocha de un metro que úna la ciudad de San Felipe con la de Putaendo."
