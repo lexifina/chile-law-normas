@@ -1,0 +1,8 @@
+SUSPENDE TRANSITORIAMENTE INSCRIPCION EN EL REGISTRO ARTESANAL DE LA V A LA XII REGIONES EN PESQUERIA QUE INDICA
+(Resolución)
+Núm. 2.625.- Valparaíso, 18 de diciembre de 2000.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; en el DFL Nº 5 de 1983; los DS Nº 683, Nº 684, Nº 686 y Nº 687, todos de 2000, del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que de conformidad con lo dispuesto en el artículo 33 de la Ley General de Pesca y Acuicultura, cuando se declare una unidad de pesquería en estado de plena explotación y se encuentre transitoriamente cerrado su acceso, se deberá cerrar por igual período el registro artesanal en las regiones y especies correspondientes, en conformidad con lo señalado en el título relativo a la pesca artesanal.
+Que mediante DS Nºs 683 y 686, ambos de 2000, del Ministerio de Economía, Fomento y Reconstrucción, se declararon en estado y régimen de plena explotación las unidades de pesquería de la especie Merluza de cola (Macruronus magellanicus) en el área marítima comprendida entre las V y XII Regiones.
+Que mediante DS Nº 684 y Nº 687, ambos de 2000, del Ministerio de Economía, Fomento y Reconstrucción, se suspendió la recepción de solicitudes y el otorgamiento de autorizaciones de pesca para las unidades de pesquerías antes señaladas, por el lapso de un año contado desde la fecha de publicación de los mencionados decretos en el Diario Oficial.
+R e s u e l v o:
