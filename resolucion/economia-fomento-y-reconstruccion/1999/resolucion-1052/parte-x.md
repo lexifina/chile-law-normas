@@ -1,0 +1,1 @@
+Por resolución Nº 1.052, de 2 de junio de 1999, de esta Subsecretaría, apruébase el proyecto de manejo y explotación de recursos bentónicos del área de manejo correspondiente a Pelluhue, VII Región, presentado por el SINDICATO DE TRABAJADORES INDEPENDIENTES DE PESCADORES ARTESANALES, BUZOS, MARISCADORES Y RAMOS SIMILARES DE PELLUHUE.
