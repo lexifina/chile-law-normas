@@ -1,15 +1,9 @@
 1º.- La distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta Engraulis ringens y Sardina común Strangomera bentincki en la VIII Región para el periodo enero-diciembre de 2004 sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, se efectuará de la siguiente manera:
 1) Pesquería artesanal de Anchoveta
 a) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y otras, Agremar A.G., Registro de Asociaciones Gremiales Nº 373-8: 49.500 toneladas anuales, fraccionadas de la siguiente manera:
-- 42.075 toneladas a ser capturadas en el período
-comprendido entre la fecha de la presente
-resolución y el 30 de abril de 2004.
-- 4.950 toneladas a ser capturadas en el período
-comprendido entre el 1º de mayo y el 31 de
-agosto de 2004.
-- 2.475 toneladas a ser capturadas en el período
-comprendido entre el 1º de septiembre y el 31
-de diciembre de 2004.
+- 42.075 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
+- 4.950 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
+- 2.475 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 b) Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 5.963,108 toneladas anuales, fraccionadas de la siguiente manera:
 - 5.068,642 toneladas a ser capturadas en el
 período comprendido entre la fecha de la presente
@@ -228,8 +222,7 @@ comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
 h) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Buzos y Actividades Conexas Puerto Coronel, Registro Sindical Único: 08.07.183:
 135 toneladas anuales, fraccionadas de la siguiente manera:
-- 115 toneladas a ser capturadas en el período
-comprendido entre la fecha de la presente
+- 115 toneladas a ser capturadas en el período comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 14 toneladas a ser capturadas en el período
 comprendido entre el 1º de mayo y el 31 de
