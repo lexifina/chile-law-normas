@@ -1,0 +1,2 @@
+1 .- Déjase sin efecto, a contar de la fecha de su publicación en el Diario Oficial, la resolución exenta Nº 61 de fecha 9 de junio de 1999, de esta Seremitt, mediante la cual se autorizaba el funcionamiento del terminal de buses no urbano, de propiedad de la Sociedad Edith Gutiérrez Arévalo y Otro, ubicado en calle Membrillar entre Esmeralda y O'Higgins en la comuna de Los Andes.
+2.- Carabineros de Chile, inspectores municipales y del Ministerio de Transportes y Telecomunicaciones fiscalizarán la presente resolución.
