@@ -1,0 +1,1 @@
+Insértese en la Gaceta Ministerial para conocimiento de los Tribunales i juzgados respectivos i del público.-Dado el Palacio provisional de Gobierno de Valparaiso, a 26 de Julio de 1820.-Bernardo O'Higgins.-José Ignacio Zenteno, Secretario de Guerra i Marina.
