@@ -1,0 +1,1 @@
+Declárase que el artículo transitorio del decreto supremo de Hacienda Nº 859, publicado en el Diario Oficial el 12 de Junio de 1974, agregado por el decreto supremo, del mismo Ministerio, Nº 1.919, publicado en el Diario Oficial el 24 de Diciembre de 1974, se aplicará respecto de los académicos que ingresen a las universidades chilenas durante el año 1975.
