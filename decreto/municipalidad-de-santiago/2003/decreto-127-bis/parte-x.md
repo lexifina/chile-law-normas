@@ -1,0 +1,1 @@
+1.- Derógase la ordenanza Nº67, de fecha 13 de diciembre de 1995, sobre "Locales de Entretenimientos Electrónicos y Similares", en razón a que sus disposiciones ya se encuentran contenidas en otras ordenanzas vigentes.
