@@ -1,0 +1,11 @@
+Desígnase como Ministros de Fe para actuar en las localidades ubicadas en la VIII Región, en que no hayan Notarios ni Oficiales del Registro Civil, a los siguientes funcionarios:
+- Efrén Binimelis Lerzundi- Cañete.
+- Clemente Valck Alvarez- San Carlos.
+- Manuel Vásquez Vallejos- San Carlos.
+- Raúl Aravena Aravena- Los Angeles.
+- Hugo Brito Barrueto- Los Angeles.
+- María Garcés Aburto- Mulchén.
+- Héctor Iturra Cárdenas- Chillán.
+- José Benedicto Navarrete- Chillán.
+- Silvia Conejeros Vergara- Concepción.
+- Mario Escobar Mora- Santa Bárbara.
