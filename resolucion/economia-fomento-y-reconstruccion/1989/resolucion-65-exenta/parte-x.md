@@ -1,0 +1,2 @@
+1.- Desígnase como integrante de la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Canal Beagle Limitada, a la Sra. María Teresa Ojeda Ojeda, en reemplazo de doña Patricia Meléndez Alvarado, quedando, en consecuencia, integrada la comisión liquidadora por el Sr. Marcos Schmitt Magasich, y las Sras. María Teresa Ojeda Ojeda y Ursula del Carmen González Rubio.
+2.- Concédese plazo a la comisión liquidadora para el cumplimiento de su cometido hasta el 31 de Mayo de 1989.
