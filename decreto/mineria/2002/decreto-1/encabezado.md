@@ -1,0 +1,4 @@
+MODIFICA PRECIOS DE REFERENCIA Y PARIDAD PARA LOS COMBUSTIBLES DERIVADOS DEL PETROLEO
+Núm. 1.- Santiago, 3 de enero de 2002.- Visto: Lo dispuesto en la ley Nº 19.030, modificada por la ley 19.681; el decreto supremo Nº 211, de 19.7.2000, sobre Reglamento de Fondo de Estabilización de Precios del Petróleo; el Of. Ord. Nº 001177/2001, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en los Art. 6º y 7º del referido reglamento;
+Que por oficio Nº 000006, de la Comisión Nacional de Energía, se informó al Ministerio de Minería que se detectó una diferencia entre los valores de las paridades vigentes a contar de la semana del 31 de diciembre de 2001, informados por Ord. Nº 001154 y aprobados por decreto Nº 190/2001, publicado en el Diario Oficial del día 28 del mismo mes, que es necesario rectificar,
+D e c r e t o:
