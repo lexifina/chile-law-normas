@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Desarrollo de Lican Ray'', con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de marzo, 12 de noviembre y 30 de diciembre de 1999, otorgada en la Notaría Pública de Panguipulli, de don Leonardo Calderara Emaldía, la primera, y de La Cisterna, de don Juan Eugenio del Real Armas, las dos últimas.
