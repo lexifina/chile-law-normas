@@ -1,0 +1,1 @@
+Artículo transitorio: Las medidas de suspensión automática a que se refiere el artículo único que antecede, aplicadas con anterioridad a la data del presente decreto y que se encuentren en vigor, producirán como único efecto los señalados en este decreto.
