@@ -1,0 +1,1 @@
+Artículo Unico: Apruébase el estatuto de la Junta de Vecinos "San Carlos de Apoquindo", Unidad Vecinal C-25, Comuna de Las Condes, Exp. 8763, Región Metropolitana. Inscríbase en los registros correspondientes.
