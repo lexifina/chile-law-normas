@@ -2,9 +2,9 @@ Artículo octavo.- Introdúcense las siguientes modificaciones al Código del Tr
 1.- Reemplázase, en el artículo 383, la expresión "los departamentos" por "las comunas o agrupaciones de comunas";
 2.- Modifícase el artículo 384 en la siguiente forma:
 a) Suprímese en el inciso primero la oración: "que funcionará en la respectiva capital";
-b) Reemplázase en el inciso primero la frase "en cada uno de los departamentos" por la siguiente: "con asiento en cada una de las comunas";
-c) Reemplázase en el inciso segundo, la expresión "en el departamento Presidente Aguirre Cerda" por "con asiento en la comuna de San Miguel", y
-d) Reemplázase en el inciso tercero, la expresión "en el departamento" por "con asiento en la comuna";
+b) Reemplázase en los incisos primero y segundo la frase "en cada uno de los departamentos" por la siguiente: "con asiento en cada una de las comunas";
+c) Reemplázase en el inciso tercero, la expresión "en el departamento Presidente Aguirre Cerda" por "con asiento en la comuna de San Miguel", y
+d) Reemplázase en el inciso cuarto, la expresión "en el departamento" por "con asiento en la comuna";
 3.- Reemplázase en el artículo 385 la frase "las ciudades" por "las comunas";
 4.- Modifícase en el artículo 386 la palabra "ciudad" por la palabra "comuna";
 5.- Modifícase el artículo 388, reemplazándose la palabra "ciudad" por "comuna" y la frase "ciudad cabecera de departamento", por "comuna";
