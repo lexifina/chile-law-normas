@@ -1,0 +1,1 @@
+art. 7.o En todo caso, los productores de vinos que hayan celebrado contratos relacionados con la cosecha inmediatamente posterior a la vigencia de la presente Ley, podrán eliminar de dichos contratos una cantidad máxima de vino, equivalente a la cuota de excedente que se les asigne.
