@@ -1,0 +1,1 @@
+Artículo 1º.- Todas las organizaciones deportivas legalmente constituidas a la fecha de entrada en vigencia de la Ley del Deporte, deberán adecuar sus estatutos a lo dispuesto en el presente reglamento, dentro del plazo de 360 días, a contar de su dictación.
