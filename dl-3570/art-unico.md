@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Procedimientos para el trámite de Licencias de Importación, aprobado en Ginebra el 12 de Abril de 1979, suscrito por el Gobierno de Chile el 25 de Octubre del mismo año.
