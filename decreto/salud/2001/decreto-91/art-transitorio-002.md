@@ -1,0 +1,1 @@
+Artículo 2 transitorio. Para los efectos del ofrecimiento de programas de especialización durante el año 2001, no serán exigibles los estudios a que se refiere el artículo 3º, ni las obligaciones establecidas respecto del Ministerio de Salud en el artículo 4, de este reglamento.
