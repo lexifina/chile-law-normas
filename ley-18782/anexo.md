@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL PROYECTO DE LEY QUE AUTORIZA AL SERVICIO AGRICOLA Y GANADERO PARA CUMPLIR RESOLUCIONES QUE INDICA EN LA FORMA QUE SEÑALA
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro afin de que el Tribunal Constitucional ejerciera el control de su constitucionalidad, y que por sentencia de 16 de enero de 1989, declaró que el artículo único del proyecto es constitucional.- Rafael Larraín Cruz, Secretario.
