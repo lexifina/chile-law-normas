@@ -1,0 +1,3 @@
+Atendido lo dispuesto en el N° 2° del Artículo 82 de la Constitución Política de la República y la sentencia del Excmo. Tribunal Constitucional de fecha 9 de septiembre de 1991, y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, septiembre 17 de 1991.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Jorge Marshall Rivera, Subsecretario de Economía, Fomento y Reconstrucción.
