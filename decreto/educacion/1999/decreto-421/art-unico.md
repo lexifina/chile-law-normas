@@ -1,0 +1,5 @@
+Artículo único: Apruébase el convenio suscrito el 27 de septiembre de 1999 entre el Ministerio de Educación y la Fundación Educacional y Cultural San Pablo, por el que se renuevan por dos años los convenios que se indican, aprobados por los decretos que se señalan, hasta completar cinco años y en consecuencia su vigencia terminará al 31 de diciembre del año 2001, según lo señalado en la cláusula octava de cada uno de ellos:
+a) El 30 de septiembre de 1996, aprobado por decreto supremo de Educación Nº1.241 de 1996, para administrar el Liceo Comercial de Estación Central (Ex B Nº72).
+b) En la misma fecha anterior, aprobado por decreto supremo de Educación Nº1.242 de 1996, para administrar el Liceo Técnico ''Esteban Kemeny Armos'' (Ex B Nº102) de La Cisterna.
+c) En la misma fecha antes señalada, aprobado por decreto supremo de Educación Nº1.243 de 1996, para administrar el Liceo Comercial ''Osvaldo Elías Param'' (Ex A Nº99) de San Miguel.
+d) En la misma fecha ya mencionada, aprobado por decreto supremo de Educación Nº1.244 de 1996, para administrar el Liceo Técnico de Rancagua (Ex A Nº4).
