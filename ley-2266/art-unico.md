@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a la Municipalidad de Viña del Mar para erijir en ese pueblo, por suscriciones particulares, un monumento que recuerde los servicios prestados por el ciudadano don José Francisco Vergara.
