@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación entre la República de Chile y el Estado de Israel sobre la Lucha Contra el Tráfico Ilícito de Estupefacientes y la Criminalidad, suscrito en Jerusalén el 23 de marzo de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
