@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS DE INTERNACION Y, EN GENERAL, DE TODO DERECHO O CONTRIBUCION, AL PAPEL ADQUIRIDO POR LA EDITORIAL JURIDICA DE CHILE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
