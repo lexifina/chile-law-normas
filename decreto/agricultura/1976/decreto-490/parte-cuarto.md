@@ -1,0 +1,1 @@
+Cuarto: Las maderas o productos declarados en conformidad al procedimiento establecido en el artículo tercero podrán ser procesadas y movilizadas para su comercialización, debiendo el interesado para estos efectos obtener una autorización de la Corporación Nacional Forestal y solicitar la correspondiente Guía de Libre Tránsito.
