@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION NACIONAL PRO NIÑO Y ADULTO DEFICIENTE MENTAL", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha Asociación en los términos en que dan testimonio las escrituras públicas de fechas diecisiete de Octubre y once de Noviembre de mil novecientos sesenta y seis, otorgadas ante el Notario de Santiago don Juan G. Calderón Paul.
