@@ -58,7 +58,6 @@ Entramados de pisos.
 Edificaciones de madera.
 CAPITULO 7 FUNDACIONES
 CAPITULO 8 FAENAS CONSTRUCTIVAS
-Demoliciones
 Cierros Provisionales.
 Andamios.
 Excavaciones para subterráneos.
