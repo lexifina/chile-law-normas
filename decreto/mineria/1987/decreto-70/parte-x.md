@@ -1,0 +1,3 @@
+1°.- Designase, a contar desde el 01 de octubre de 1987 a don Carlos Cabello Vega, RUT N° 2.410.523-7, Ingeniero de Ejecución en Minas, para desempeñar el cargo de Secretario Regional Ministerial de Minería, Grado 5° de la E.U.S., en la Secretaria y Administración General del Ministerio de Minería, en la VIII Región del Bío - Bío, con sede en la ciudad de Concepción.
+2°.- Impútase el gasto que demande la presente designación al Subtitulo 21, Item 01, Asig. 001 del Presupuesto Corriente de la Secretaría y Administración General del Ministerio de Minería.
+3°.- El funcionario antes señalado deberá rendir fianza en el cumplimiento de sus funciones.
