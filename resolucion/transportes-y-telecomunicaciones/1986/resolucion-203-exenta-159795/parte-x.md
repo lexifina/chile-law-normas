@@ -1,0 +1,2 @@
+1°.- Elimínanse, de la nómina de Municipalidades individualizadas en el número 1° de la Resolución No. 963185 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, a las Municipalidades de Viña del Mar, Villa Alemana, Quilpué, Los Andes, San Esteban y Rinconada, de la V Región.
+2°.- La presente Resolución comenzar a regir después de los 30 días siguientes de su publicación.
