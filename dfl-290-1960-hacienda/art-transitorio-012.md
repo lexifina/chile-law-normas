@@ -1,0 +1,1 @@
+Artículo 12.o Se exceptúan de lo dispuesto en el artículo 29.o los obreros que actualmente estén desempeñándose en el Servicio de Explotación de Puertos, a quienes se continurá aplicando, en cuanto a sus derechos y obligaciones, la legislación por la que actualmente se rigen.
