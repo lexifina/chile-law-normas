@@ -1,0 +1,7 @@
+Artículo primero: Modifícase el Reglamento del Programa de Informática Educativa en los Liceos, aprobado por decreto supremo de Educación Nº 216 de 1996, cuyo texto refundido fue fijado por el decreto supremo de Educación Nº 140, de 2000, en la forma siguiente:
+1) Agréguese la siguiente letra c), al artículo 2º, pasando las actuales letras c), d) y e), a ser d), e) y f), respectivamente:
+"c) El Ministerio podrá disponer la entrega de fondos orientados a la contratación de servicios de conexión a Internet, de conformidad a lo indicado en el artículo 8º del presente reglamento. Considera el aporte de fondos a los sostenedores de establecimientos o a quienes éstos deleguen facultades conforme al marco legal vigente, para el pago de los servicios referidos precedentemente.".
+2) Se introduce el siguiente artículo 8º, pasando los actuales artículos octavo y noveno a ser noveno y décimo, respectivamente.
+"El Ministerio de Educación escogerá los establecimientos educacionales para la asignación de recursos a que se refiere la letra c) del artículo 2º del presente reglamento, considerando los siguientes criterios:
+a) Deben ser liceos beneficiarios del Programa.
+b) Se dará preferencia a los liceos beneficiarios de mayor riesgo social-educativo, con necesidades de ampliar sus recursos informáticos y que cuenten con la infraestructura y factibilidad técnica que les permita instalar y utilizar los servicios a contratar.
