@@ -1,9 +1,11 @@
 Artículo único: Apruébase el siguiente "Reglamento de Aeronavegabilidad", que se individualizará en la reglamentación aeronáutica como DAR-08, por cuyo cumplimiento corresponde velar a la Dirección General de Aeronáutica Civil.
-PREAMBULO En conformidad a lo dispuesto en la Ley 18.916 que aprobó el Código Aeronáutico y a la Ley 16.752, Orgánica de la Dirección General de Aeronáutica Civil (DGAC), corresponde a esta entidad determinar las condiciones de aeronavegabilidad de las aeronaves matriculadas en Chile y de aquellas extranjeras que operen en el país, razón por la cual ninguna aeronave podrá ser autorizada para su operación, si no cuenta con un Certificado de Aeronavegabilidad otorgado o reconocido por la Dirección General de Aeronáutica Civil.
+PREAMBULO
+En conformidad a lo dispuesto en la Ley 18.916 que aprobó el Código Aeronáutico y a la Ley 16.752, Orgánica de la Dirección General de Aeronáutica Civil (DGAC), corresponde a esta entidad determinar las condiciones de aeronavegabilidad de las aeronaves matriculadas en Chile y de aquellas extranjeras que operen en el país, razón por la cual ninguna aeronave podrá ser autorizada para su operación, si no cuenta con un Certificado de Aeronavegabilidad otorgado o reconocido por la Dirección General de Aeronáutica Civil.
 Las normas de aeronavegabilidad y certificación de aeronaves consignadas en el Anexo 8 al Convenio de Chicago, han sido aplicadas por nuestro país en cumplimiento con las disposiciones del mencionado Convenio y además la DGAC ha permanecido atenta a los cambios producto del avance de la tecnología aeronáutica y a la necesidad de mantener una uniformidad con la normativa internacional de aeronavegabilidad, manifestando su posición a través de Procedimientos, Resoluciones y Circulares, derivadas tanto de las disposiciones de la Organización de Aviación Civil Internacional (OACI), como de los Reglamentos de la Administración Aeronáutica Federal (FAA) de los Estados Unidos de Norteamérica y de las autoridades de Aviación Conjunta de la Comunidad Europea (JAA), lo que le ha permitido mantenerse actualizada con los avances en la Navegación Aérea.
 El presente Reglamento define las clases, tipos, características, condiciones de otorgamiento y validez de los Certificados de Tipo y Aeronavegabilidad, como también los plazos de renovación, caducidad, convalidación y otros requisitos de tales certificados. Se establecen asimismo, condiciones para el funcionamiento de Entidades Técnicas Aeronáuticas (ETEAS) y el control del mantenimiento de aeronaves.
 Esta normativa será complementada por disposiciones específicas, que por su naturaleza puedan ser objeto de cambios permanentes, las que se incorporarán en los Procedimientos de los Reglamentos Aeronáuticos (DAP) que emite la DGAC para facilitar la interpretación y aplicación de este Reglamento.
-CAPITULO 1 Definiciones
+CAPITULO 1
+Definiciones
 1.1 En este Reglamento los términos y expresiones que se indican tendrán el siguiente significado:
 Accesorio:
 Cualquier mecanismo, equipo, parte, aparato, o dispositivo, incluyendo equipo de comunicaciones que no es fundamental para el funcionamiento de un producto aeronáutico.
@@ -19,7 +21,7 @@ Alteración mayor:
 Alteración no establecida en las especificaciones del producto aeronáutico y que:
 a.- Tiene un efecto apreciable en el peso, límites del centro de gravedad, resistencia estructural, performance, operación del grupo motopropulsor, características de vuelo y cualquier otra cualidad que afecte la aeronavegabilidad, o
 b.- No es efectuada de acuerdo a prácticas aceptadas o que no puede ejecutarse por medio de operaciones elementales.
-Alteración mayor de célula:
+#Alteración mayor de célula:
 Cambios al diseño básico o a la configuración externa. La alteración de las siguientes partes, o de los siguientes tipos se considerarán alteraciones mayores cuando no estén incluidas en las Hojas de Especificaciones de la aeronave, emitidas por la Autoridad Aeronáutica:
 a.- Alas,
 b.- Empenaje,
@@ -42,7 +44,7 @@ c.- Instalación de un accesorio que no está aprobado para el motor.
 d.- Remover accesorios que estén listados como equipo requerido, en las Hojas de Especificaciones de la aeronave o del motor.
 e.- Instalación de partes estructurales distintas a las de un tipo aprobado para el modelo.
 f.- Cualquier tipo de conversión hecha con el propósito de usar combustible de un octanaje distinto al especificado para el motor.
-Alteración mayor de hélices:
+#Alteración mayor de hélices:
 Se considerarán alteraciones mayores cuando no estén incluidas en las Hojas de Especificaciones de la hélice emitidas por la Autoridad Aeronáutica:
 a.- Cambios al diseño de la pala.
 b.- Cambio en el diseño del cubo.
@@ -65,8 +67,7 @@ Avión:
 Aeronave más pesada que el aire, propulsada mecánicamente, que debe su sustentación en vuelo principalmente a reacciones aerodinámicas ejercidas sobre superficies que permanecen fijas en determinadas condiciones de vuelo.
 Avión tipo II:
 Avión cuyo peso máximo de despegue es superior a 5700 Kg. (12500 lb.)
-Avión tipo I:
-Avión cuyo peso máximo de despegue es inferior a 5700 Kg. (12500 lb.)
+Avión tipo I: Avión cuyo peso máximo de despegue es inferior a 5700 Kg. (12500 lb.)
 Aviónica:
 Expresión que designa todo dispositivo electrónico y su parte eléctrica utilizado a bordo de las aeronaves. Incluye las instalaciones de radio, los mandos de vuelo automáticos y los sistemas de instrumentos.
 Categoría:
@@ -74,8 +75,7 @@ Cuando el término se emplea con referencia a la certificación de aeronaves, si
 Categoría primaria:
 Aeronave con las siguientes características:
 a. Avión propulsado por un solo motor, de aspiración de aire normal, con una velocidad de stall Vso, máxima, de 61 nudos según la definición del FAR PART 23, sección 23.49, o es un giroavión con limitación de carga del disco del rotor principal de 6 libras por pie cuadrado (29,3 Kg por metro cuadrado), en condiciones de atmósfera estándar a nivel del mar.
-b. Tiene un peso máximo de despegue de 2700 lb.
-(1225 Kg).
+b. Tiene un peso máximo de despegue de 2700 lb. (1225 Kg).
 c. Tiene una capacidad de asientos máxima de cuatro plazas, incluyendo el piloto.
 d. No tiene la cabina presurizada.
 Célula:
@@ -88,9 +88,9 @@ Certificar la vuelta al servicio (visto bueno de mantenimiento):
 Es certificar con la firma del responsable, que una aeronave o parte de la misma se ajustan a los requisitos de aeronavegabilidad vigentes, después de haberse efectuado mantenimiento o algún trabajo técnico aeronáutico y que la aeronave está en condiciones de operar con seguridad.
 Componente:
 Parte unitaria e integrante de un producto aeronáutico. Cualquier instrumento, mecanismo, equipo, parte, aparato o dispositivo, incluyendo equipo de comunicaciones que es usado o se desea usar en operación o control de la aeronave en vuelo, que es instalado o unido a una aeronave y que no es parte de su estructura, motor o hélice.
-Conformidad de mantenimiento:
-Certificar que todos los trabajos de inspección y mantenimiento se han completado satisfactoriamente, de acuerdo con los métodos prescritos por normas y procedimientos aprobados y del Manual de Mantenimiento correspondiente.
-Directivas de aeronavegabilidad:
+#Conformidad de mantenimiento:
+#Certificar que todos los trabajos de inspección y mantenimiento se han completado satisfactoriamente, de acuerdo con los métodos prescritos por normas y procedimientos aprobados y del Manual de Mantenimiento correspondiente.
+#Directivas de aeronavegabilidad:
 Documento regulatorio de carácter mandatorio que establece inspecciones o modificaciones específicas a un producto aeronáutico, componente o accesorio, en el cual existe una condición de inseguridad o que puede también existir o desarrollarse en otros elementos del mismo diseño de tipo, emitido por la Autoridad Aeronáutica competente o extranjera y reconocido como válido por la DGAC.
 Entidad técnica aeronáutica (ETEA):
 Organismo tal como maestranza, taller, centro de reparación, laboratorio, etc. aprobado por la DGAC, para efectuar trabajos técnicos en material aeronáutico y/o parte del mismo. Comprende el personal, equipos, herramientas, instalaciones, documentación técnica y los procedimientos escritos de ejecución de dichos trabajos.
@@ -104,7 +104,7 @@ Inspección anual:
 Inspección periódica que incluye una revisión de 100 horas o similar según el mantenimiento aprobado por la Autoridad Aeronáutica para esa aeronave, que debe efectuarse cada 12 meses o 100 horas; lo que se cumpla primero; para que la aeronave mantenga su estado de aeronavegabilidad. Esta inspección constituye una inspección completa a la aeronave, debe registrarse como "Inspección Anual" en bitácora y comprende la ejecución de la inspección periódica que corresponda, la revisión del estado de MIM aplicables y el cumplimiento de cualquier otra disposición mandatoria que establezca la DGAC para la categoría de aeronave.
 Inspección progresiva:
 Inspección completa a la aeronave dentro de cada período de 12 meses calendarios y que debe ser compatible con las recomendaciones del fabricante, la experiencia de servicio y con el tipo de operación en la que se emplea la aeronave. El programa de inspección progresiva debe garantizar que la aeronave en todo momento estará aeronavegable y que se atendrá a todas las especificaciones correspondientes, hoja de especificaciones del certificado tipo, MIM y otra información aprobada por la DGAC.
-Inspector de aeronavegabilidad:
+#Inspector de aeronavegabilidad:
 Funcionario designado por la DGAC para controlar y ejecutar las disposiciones administrativas y técnicas sobre aeronavegabilidad dispuestas por la Autoridad Aeronáutica competente.
 Inspector zonal de aeronavegabilidad:
 Inspector de aeronavegabilidad destacado en una zona geográfica determinada con atribuciones para controlar y ejecutar las disposiciones administrativas y técnicas sobre aeronavegabilidad en su área de responsabilidad. Depende para aspectos técnicos del Departamento de Aeronavegabilidad y para aspectos administrativos del Jefe de la Regional donde está destinado.
@@ -114,9 +114,9 @@ Manual ITTA:
 Manual de Procedimientos de Inspección y Trabajos Técnicos Aeronáuticos (ITTA), es el documento aprobado por la DGAC mediante el cual la organización (ETEA o Empresa de Aeronavegación Comercial), establece los medios con que cuenta y los procedimientos para desarrollar sus actividades de mantenimiento.
 Modificaciones e inspecciones mandatorias (MIM):
 Modificaciones o inspecciones de carácter mandatorio a un producto aeronáutico, componente o accesorio, para el cual existe una condición de inseguridad que puede también existir o desarrollarse en otros elementos del mismo diseño de tipo (Directivas de Aeronavegabilidad DA, Airworthiness Directives AD, etc.), dispuestas por la DGAC o la Autoridad Aeronáutica extranjera del país emisor del certificado de tipo bajo el cual se emite un certificado de aeronavegabilidad para la aeronave.
-Motor de aeronave:
+#Motor de aeronave:
 Fuente de poder empleada para propulsar la aeronave, e incluye todos los componentes que le son propios, sin incluir la hélice.
-Personal autorizado:
+#Personal autorizado:
 Todo aquel personal que posee Licencia de Mantenimiento otorgada por la DGAC, conforme al Reglamento de Licencias al personal aeronáutico, para ejercer una función específica.
 Peso máximo de despegue (PMD):
 Peso máximo de despegue aprobado para la aeronave.
@@ -126,14 +126,14 @@ Producción bajo certificado de tipo solo:
 Autorización de la DGAC para la fabricación de productos aeronáuticos a personas titulares de Certificado Tipo o Certificado Tipo Suplementario después de aprobarse un sistema de inspección de producción que asegure que cada elemento está conforme con su diseño tipo y en condiciones de operación segura. Para cada producto fabricado debe emitirse una Declaración de Conformidad que atestigüe que el elemento está conforme con su Certificado Tipo.
 Reconstruir:
 Desarmar, limpiar, inspeccionar, revisar, reparar y ensayar, una aeronave, célula, motor de aeronave, hélice, componente o accesorio con las mismas tolerancias y límites que un ítem nuevo, de acuerdo a planos y especificaciones del fabricante, usando partes nuevas o usadas que estén conformes a las tolerancias y límites de partes nuevas o aprobadas con dimensiones de sobre medida o baja medida.
-Registros de mantenimiento:
+#Registros de mantenimiento:
 Documentos de cada aeronave, que todo explotador debe mantener o hacer mantener actualizados, conservarlos permanentemente en su poder y traspasarlos con la propiedad de ésta. Están constituidos como mínimo por:
 a. Registros del cumplimiento del plan o programa de inspecciones
 b. Registros del cumplimiento del plan de reemplazo de componentes
 c. Registro Control de Modificaciones e Inspecciones mandatorias (MIM)
-d. Registro de alteraciones y reparaciones mayores e. Peso y balance actualizado
-f. Bitácoras de la aeronave, motores y hélices.
-Reparación:
+d. Registro de alteraciones y reparaciones mayores
+e. Peso y balance actualizado
+f. Bitácoras de la aeronave, motores y hélices. Reparación:
 Cualquier trabajo técnico aeronáutico, que no sea de mantención rutinaria, necesaria para restaurar las condiciones para la operación segura de una aeronave, motor de aeronave, hélice, componente o accesorio, incluyendo el refuerzo o reemplazo de partes dañadas o deterioradas.
 Reparación mayor:
 a.- Una reparación que si no es hecha correctamente podría afectar la resistencia estructural, la performance, las características de vuelo, la operación del motor y cualquier otra cualidad que afecte la aeronavegabilidad.
@@ -145,14 +145,17 @@ b.- Ala o superficie de control monocoque o semi-monocoque,
 c.- Larguerillos y cuerdas de alas,
 d.- Vigas de ala,
 e.- Flanches de vigas de ala,
-f.- Miembros de viga tubulares tipo cercha, g.- Vigas de láminas delgadas remachadas, h.- Quillas y miembros del lomo de cascos de hidroaviones o flotadores,
+f.- Miembros de viga tubulares tipo cercha,
+g.- Vigas de láminas delgadas remachadas,
+h.- Quillas y miembros del lomo de cascos de hidroaviones o flotadores,
 i.- Láminas corrugadas de miembros en compresión, los cuales actúan como material de flanche en alas o empenaje,
 j.- Costillas principales de alas y miembros en compresión,
 k.- Montantes de alas o empenaje,
 l.- Bancadas de motores,
 m.- Largueros de fuselaje,
 n.- Miembros de cerchas laterales y horizontales o mamparos,
-ñ.- Soportes de asientos y sus abrazaderas, o.- Montantes de trenes de aterrizaje,
+ñ.- Soportes de asientos y sus abrazaderas,
+o.- Montantes de trenes de aterrizaje,
 p.- Ejes,
 q.- Ruedas,
 r.- Esquí y pedestales de esquí,
@@ -160,16 +163,19 @@ s.- Partes de sistema de control, tales como la columna, pedales, ejes, cazoleta
 t.- Reparaciones que involucren sustitución de materiales,
 u.- La reparación de áreas dañadas en recubrimiento autosoportante solicitado, metálico o de madera terciada, cuya extensión exceda a 15 centímetros, (6 pulgadas), en cualquier dirección,
 v.- Reparación de láminas de recubrimiento haciendo costuras adicionales,
-w.- Empalmes de láminas de recubrimiento, x.- Reparaciones de tres o más costillas adyacentes de alas o superficie de control o los bordes de ataque de alas o superficie de control entre tales costillas adyacentes,
+w.- Empalmes de láminas de recubrimiento,
+x.- Reparaciones de tres o más costillas adyacentes de alas o superficie de control o los bordes de ataque de alas o superficie de control entre tales costillas adyacentes,
 y.- Reparación en recubrimiento de tela que requiera cubrir un área superior a la de dos costillas adyacentes,
-z.- Reemplazo de la tela en componentes tales como alas, fuselaje, estabilizadores y superficie de control, aa.- Reparaciones que incluyan el cambio del fondo de estanques de combustible o aceite del tipo removible o integral.
+z.- Reemplazo de la tela en componentes tales como alas, fuselaje, estabilizadores y superficie de control,
+aa.- Reparaciones que incluyan el cambio del fondo de estanques de combustible o aceite del tipo removible o integral.
 Reparación mayor de motores:
 a.- La separación o desarme del cárter o cigüeñal de un motor recíproco equipado con un sobrealimentador integral.
 b.- La separación o desarme del cárter o cigüeñal de un motor recíproco equipado con un mecanismo reductor para la hélice,
 c.- Reparaciones a partes estructurales y componentes del motor que incluyan trabajos de soldaduras, galvanoplastia, metalizado u otros métodos.
 Reparación mayor de hélices:
 a.- Cualquier reparación, o enderezado de palas de acero,
-b.- Reparación o maquinado de cubos de acero, c.- Acortar palas,
+b.- Reparación o maquinado de cubos de acero,
+c.- Acortar palas,
 d.- Reparaciones en las puntas de las palas de hélices de madera,
 e.- Reemplazo de las laminaciones externas en hélices de madera,
 f.- Reparación de perforaciones deformadas en los cubos de hélices de madera de paso fijo,
@@ -194,19 +200,21 @@ Overhaul (revisión general):
 Desarme, limpieza, inspección, revisión, reparación y ensayo de una aeronave, célula de aeronave, motor de aeronave, hélice, componente o accesorio, usando métodos, técnicas y prácticas aceptables para la DGAC de acuerdo con datos técnicos aprobados o aceptables para ésta, (Manuales del fabricante), desarrollados y documentados por titulares de certificado de tipo, certificado tipo suplementarios o de aprobaciones de fabricación de partes.
 Trabajo técnico aeronáutico:
 Todo trabajo de mantenimiento efectuado a una aeronave, motor, hélices, componentes o accesorios.
-CAPITULO 2 Aeronavegabilidad
-2.1 Especificaciones Nacionales de Aeronavegabilidad Las Especificaciones de Aeronavegabilidad vigentes y obligatorias en la República de Chile son las que se indican a continuación:
-2.1.1 Para planeadores y motoplaneadores, el JAR 22.
-"Estándares de aeronavegabilidad para planeadores y motoplaneadores, (Airworthiness Standards Sailplanes and Powered Sailplanes)" de los Requisitos de aeronavegabilidad conjuntos, (Joint Airworthiness Requirements, JAR), de las Autoridades Comunes de Aviación, (Joint Aviation Authorities), de la Comunidad Europea (JAA).
+CAPITULO 2
+Aeronavegabilidad
+2.1 Especificaciones Nacionales de Aeronavegabilidad
+Las Especificaciones de Aeronavegabilidad vigentes y obligatorias en la República de Chile son las que se indican a continuación:
+2.1.1 Para planeadores y motoplaneadores, el JAR 22. "Estándares de aeronavegabilidad para planeadores y motoplaneadores, (Airworthiness Standards Sailplanes and Powered Sailplanes)" de los Requisitos de aeronavegabilidad conjuntos, (Joint Airworthiness Requirements, JAR), de las Autoridades Comunes de Aviación, (Joint Aviation Authorities), de la Comunidad Europea (JAA).
 2.1.2 Para aviones Tipo I, el Código de Reglamentos Federales, (Code of Federal Regulations, CFR) Título 14, Parte 23, "Estándares de aeronavegabilidad para aviones normales, utilitarios, acrobáticos y commuter, (Airworthiness Standards, Normal, Utility, Acrobatic and Commuter Airplanes)" de la Administración Federal de Aviación de los Estados Unidos de América (FAA).
 2.1.3 Para aviones Tipo II, el CFR Título 14, Parte 25, "Estándares de aeronavegabilidad de aviones categoría transporte, (Airworthiness Standards Transport Category Airplanes)" de la FAA.
 2.1.4 Para giroaviones categoría normal de hasta 2.700 kg (6.000 lb.), el CFR Título 14, Parte 27, "Estándares de aeronavegabilidad de giroaviones categoría normal, (Airworthiness Standards Normal Category Rotorcrafts)", de la FAA.
 2.1.5 Para giroaviones categoría transporte, el CFR Título 14, Parte 29, "Estándares de aeronavegabilidad de giroaviones categoría transporte, (Airworthiness Standards Transport Category Rotorcrafts)" de la FAA.
-2.1.6 Para globos libres tripulados, el CFR Título 14, Part 31, "Estándares de aeronavegabilidad de globos libres tripulados, (Airworthiness Standards Manned Free Balloons)" de la FAA.
+2.1.6 DEROGADO
 2.1.7 Para motores de aviación, el CFR Título 14, Part 33, "Estándares de aeronavegabilidad de motores de aviación, (Airworthiness Standards Aircraft Engines)" de la FAA.
 2.1.8 Para hélices de aviación, el CFR Título 14, Part 35, "Estándares de aeronavegabilidad de hélices, (Airworthiness Standards Propellers)" de la FAA.
 2.1.9 Para los procedimientos de certificación y fabricación de productos aeronáuticos, partes y componentes, el CFR Título 14, Part 21, "Procedimientos de certificación para productos y partes, (Certification Procedures For Products And Parts)" de la FAA.
-2.2 Excepciones a las Especificaciones Nacionales 2.2.1 No serán aplicables las especificaciones mencionadas en el párrafo 2.1 anterior, a las siguientes aeronaves:
+2.2 Excepciones a las Especificaciones Nacionales
+2.2.1 No serán aplicables las especificaciones mencionadas en el párrafo 2.1 anterior, a las siguientes aeronaves:
 a) Las construidas por aficionados con fines recreativos y/o didácticos; y
 b) Los vehículos ultralivianos.
 2.2.2 La DGAC podrá disponer y publicar procedimientos adecuados para las aeronaves indicadas en los párrafos 2.2.1 a) y 2.2.1 b)
@@ -217,7 +225,7 @@ a) Los planos y especificaciones del proyecto y un listado de los mismos, que de
 b) Toda información sobre dimensiones, materiales y procesos, necesaria para definir la resistencia estructural del producto;
 c) Las "Limitaciones de Aeronavegabilidad" que deben incluirse en las "Instrucciones para Aeronavegabilidad Continuada", requeridas por las especificaciones nacionales de aeronavegabilidad del párrafo 2.1 y en los requisitos de aeronavegabilidad aplicables para las aeronaves de clasificación especial y primaria, definidos en la párrafo 2.3.5; y
 d) Cualquier otra información que sea necesaria, para permitir la determinación de las características de aeronavegabilidad por comparación, con otros productos recientes de características similares.
-2.3.2 Certificado de Tipo.
+2.3.2#Certificado de Tipo.
 Un Certificado de Tipo incluye:
 a) El diseño de tipo;
 b) Las limitaciones de operación;
@@ -229,23 +237,24 @@ e) Cualquier otra condición o limitación prescritas por la DGAC para obtener u
 2.3.3.2 La solicitud de un Certificado de Tipo de aeronave, deberá estar acompañada del respectivo plano en tres vistas y de los datos técnicos básicos preliminares de la aeronave.
 2.3.3.3 La solicitud de un Certificado de Tipo de motores de aeronave deberá estar acompañada de una descripción de las características técnicas y de operación previstas para ese motor y de las limitaciones de operación propuestas.
 2.3.3.4 La solicitud de un Certificado de Tipo de hélices deberá estar acompañada de una descripción de las características técnicas y de operación previstas para esa hélice y de las limitaciones de operación propuestas.
-2.3.4 Condiciones Especiales
+2.3.4#Condiciones Especiales
 2.3.4.1 La Autoridad Aeronáutica competente podrá determinar condiciones especiales o modificar las especificaciones establecidas en el párrafo 2.1 para aeronaves, motores de aeronaves o hélices, cuando considere que las especificaciones definidas en este Reglamento no contemplan estándares de seguridad adecuados o apropiados al producto, en virtud de tratarse de un proyecto novedoso o de diseño no convencional.
 2.3.4.2 Las condiciones especiales contendrán los estándares de seguridad para aeronaves, motores de aeronaves y hélices que la DGAC considere necesarios para fijar un nivel de seguridad equivalente al establecido en el presente Reglamento.
-2.3.5 Determinación de Requisitos Aplicables 2.3.5.1 Con excepción de lo indicado en el Código de Reglamentos Federales (FAR), PART 23, sección 23.2 "Requisitos especiales de efectos retroactivos" y el FAR PART 25, sección 25,2 "Requisitos especiales de efecto retroactivo", el solicitante de un Certificado de Tipo deberá demostrar que la aeronave, el motor de una aeronave o la hélice, satisface lo siguiente:
+2.3.5 Determinación de Requisitos Aplicables
+2.3.5.1 Con excepción de lo indicado en el Código de Reglamentos Federales (FAR), PART 23, sección 23.2 "Requisitos especiales de efectos retroactivos" y el FAR PART 25, sección 25,2 "Requisitos especiales de efecto retroactivo", el solicitante de un Certificado de Tipo deberá demostrar que la aeronave, el motor de una aeronave o la hélice, satisface lo siguiente:
 a) Las especificaciones nacionales de aeronavegabilidad aplicables, establecidas en el párrafo 2.1 de este Reglamento, con las enmiendas vigentes a la fecha de solicitud del certificado, a menos que:
 1.- La DGAC especifique en forma expresa otras condiciones adicionales; o
 2.- El solicitante prefiera cumplir; o la DGAC exija; de enmiendas posteriores al FAR respectivo.
 b) Cualquier condición especial que determine la DGAC.
 2.3.5.2 Cualquier solicitud para Certificado de Tipo de una aeronave de categoría transporte será válida por cinco (5) años. Cualquier otra solicitud para Certificado de Tipo tendrá validez por tres (3) años, a menos que el solicitante demuestre en el momento de solicitar dicho Certificado, que su producto requiere un período de tiempo mayor para diseño, desarrollo o ensayo y que la Autoridad Aeronáutica competente apruebe la extensión a los períodos indicados.
 2.3.5.3 En el caso de que el Certificado de Tipo no haya sido emitido y sea evidente que no lo será, dentro de los períodos establecidos en el párrafo 2.3.5.2, el solicitante podrá:
-a) Presentar una nueva solicitud del Certificado de Tipo y cumplir con todos los requisitos establecidos en el párrafo 2.3.5.1 y 2.3.5.2 o
+#a)#Presentar una nueva solicitud del Certificado de Tipo y cumplir con todos los requisitos establecidos en el párrafo 2.3.5.1 y 2.3.5.2 o
 b) Presentar un pedido de extensión de la solicitud original y cumplir los requisitos de aeronavegabilidad aplicables en una fecha determinada escogida por el solicitante, que deberá ser posterior a la fecha de término establecida primitivamente según el párrafo 2.3.5.2.
 2.3.5.4 Si el solicitante decide añadir una enmienda a las especificaciones originales emitidas después de la determinación de los requisitos para obtener un Certificado de Tipo, deberá cumplir también cualquier otra norma o disposición que la DGAC juzgue necesario cumplir por estar relacionada con ésta.
 2.3.5.5 Para aeronaves de clasificación especial, incluidos los motores y hélices instalados en ellos; tales como: dirigibles y otras aeronaves no convencionales para las cuales no se han emitido estándares de aeronavegabilidad en este Reglamento, los requisitos aplicables serán los definidos en el párrafo 2.1, que la DGAC encuentre apropiados para la aeronave y aplicables a un Diseño de Tipo específico y/o criterios de aeronavegabilidad que provean un nivel equivalente de seguridad al establecido en las especificaciones señaladas.
 2.3.5.6 Para aeronaves de categoría primaria; los requisitos aplicables de aeronavegabilidad son los siguientes:
 a) Aquellos establecidos en el párrafo 2.1 de este Reglamento, o
-b) Los requisitos y especificaciones equivalentes, que la DGAC encuentre apropiados y aplicables al diseño de tipo específico y al uso que se le dará a la aeronave y que provean un nivel de seguridad aceptable.
+#b)#Los requisitos y especificaciones equivalentes, que la DGAC encuentre apropiados y aplicables al diseño de tipo específico y al uso que se le dará a la aeronave y que provean un nivel de seguridad aceptable.
 2.3.6 Emisión de Certificado de Tipo para aeronaves de categoría normal, utilitaria, acrobática, commuter, transporte, globo libre tripulado, aeronaves de clasificación especial, planeadores, motoplaneadores, motores para aeronaves y hélices.
 2.3.6.1 Para obtener un Certificado de Tipo de una aeronave o producto en estas categorías, el solicitante deberá presentar el Diseño de Tipo, informes de ensayos y los cálculos necesarios, para demostrar que el producto a certificar satisface las especificaciones nacionales de aeronavegabilidad aplicables y vigentes de este Reglamento y cualquier otra condición especial prescrita por la DGAC.
 2.3.6.2 La DGAC emitirá un Certificado de Tipo si luego del análisis del Diseño de Tipo, de la ejecución de todos los ensayos, pruebas, evaluaciones e inspecciones juzgados necesarios, determina que el Diseño de Tipo y el producto satisfacen los requisitos aplicables de aeronavegabilidad.
@@ -270,8 +279,8 @@ b) Instrucción de vuelo, limitado al instructor y un alumno y siempre que no se
 2.3.8.3 Las aeronaves con Certificado de Tipo en la categoría primaria serán certificadas solamente para operaciones VFR.
 2.3.9 Emisión de Certificado de Tipo para aeronaves de categoría restringida
 2.3.9.1 El solicitante de un Certificado Tipo para una aeronave en categoría restringida deberá presentar todos los antecedentes que respalden el proceso de certificación tres (3) meses a lo menos, previo a la presentación de la aeronave a inspección de certificación.
-2.3.9.2 Un solicitante podrá pedir un Certificado de Tipo para una aeronave en categoría restringida para operaciones de propósitos especiales, si la aeronave no posee ningún rasgo o característica que la haga insegura, cuando es operada dentro de las limitaciones establecidas para el uso que se le pretende dar y si demuestra que la aeronave:
-a) Satisface los requisitos de aeronavegabilidad para Certificación de Tipo en alguna categoría según el párrafo 2.3.6, excepto aquellos que la DGAC considere innecesarios para los propósitos especiales a los que se destina la aeronave, o
+2.3.9.2#Un solicitante podrá pedir un Certificado de Tipo para una aeronave en categoría restringida para operaciones de propósitos especiales, si la aeronave no posee ningún rasgo o característica que la haga insegura, cuando es operada dentro de las limitaciones establecidas para el uso que se le pretende dar y si demuestra que la aeronave:
+#a)#Satisface los requisitos de aeronavegabilidad para Certificación de Tipo en alguna categoría según el párrafo 2.3.6, excepto aquellos que la DGAC considere innecesarios para los propósitos especiales a los que se destina la aeronave, o
 b) Es de un tipo cuya fabricación ha sido realizada de acuerdo con requisitos o especificaciones militares y que ha sido modificada posteriormente para un propósito especial.
 2.3.9.3 Para los fines de este párrafo, "Operación de Propósito Especial" incluye las operaciones de:
 a) Propósitos agrícolas, (fumigación, siembra, control de ganados y animales depredadores, etc).
@@ -318,8 +327,7 @@ b) Puede efectuar una clase determinada de vuelo.
 2.5.2.6 Los siguientes documentos se considerarán asociados al Certificado de Aeronavegabilidad:
 a) Manual de Vuelo de la aeronave;
 b) Sistema de mantenimiento aprobado por la DGAC;
-c) Registros de mantenimiento de la aeronave.
-(Célula, motores, hélices o rotores); y
+c) Registros de mantenimiento de la aeronave. (Célula, motores, hélices o rotores); y
 d) Otros documentos pertinentes que la DGAC establezca y considere necesarios, en beneficio de la seguridad de vuelo.
 2.6 Estado Actual de Aeronavegabilidad
 2.6.1 Características.
@@ -336,7 +344,7 @@ d) Otros documentos pertinentes que la DGAC establezca y considere necesarios, e
 2.8 Condiciones que debe reunir una Aeronave para ser considerada Aeronavegable
 2.8.1 Las características o condiciones que debe reunir una aeronave para que sea considerada aeronavegable por la DGAC se encuentran detalladas en los siguientes antecedentes:
 a) Las Especificaciones Nacionales de Aeronavegabilidad para aeronaves, motores y hélices establecidas en el párrafo 2.1;
-b) El Certificado de Tipo y Hoja de Especificaciones complementaria, para aeronaves, motores y hélices, siempre que correspondan a un diseño de tipo aprobado por la DGAC;
+#b)#El Certificado de Tipo y Hoja de Especificaciones complementaria, para aeronaves, motores y hélices, siempre que correspondan a un diseño de tipo aprobado por la DGAC;
 c) Los manuales y otras publicaciones técnicas aprobadas por la Autoridad Aeronáutica competente y publicados por el titular del Certificado de Tipo de la aeronave;
 d) Las MIM aplicables a cada aeronave, motor, hélice, componente o accesorio; y
 e) Cualquier otro documento técnico pertinente que establezca la DGAC como mandatorio.
@@ -431,7 +439,8 @@ d) En el caso de una aeronave que sea utilizada con propósitos de investigació
 2.13.5.4 El solicitante de un Certificado de Aeronavegabilidad Especial experimental para los propósitos indicados en el párrafo 2.13.3, deberá presentar adicionalmente a lo establecido en el párrafo 2.13.4, una comprobación de lo siguiente:
 a) Que ha establecido e implementado un Programa de Inspección y Mantenimiento para asegurar la conservación del estado de aeronavegabilidad de la aeronave, y
 b) Que la aeronave haya volado:
-1.- Un mínimo de cincuenta (50) horas, o 2.- Si la aeronave posee un Certificado de Tipo, cinco (5) horas, o el tiempo que la DGAC considere pertinente.
+1.- Un mínimo de cincuenta (50) horas, o
+2.- Si la aeronave posee un Certificado de Tipo, cinco (5) horas, o el tiempo que la DGAC considere pertinente.
 2.13.6 Permiso Especial de Vuelo (Certificado de Aeronavegabilidad).
 2.13.6.1 La DGAC otorgará un Permiso Especial de Vuelo, el que constituye un Certificado de Aeronavegabilidad, a una aeronave que sin cumplir la totalidad de los requisitos de aeronavegabilidad aplicables, está capacitada para realizar operaciones de vuelo seguras en los siguientes casos:
 a) Traslado de la aeronave al lugar en que se le ejecutará el mantenimiento, reparación, alteración u otro trabajo técnico aeronáutico;
@@ -455,7 +464,8 @@ f) Cualquiera otra información que requiera la DGAC con el propósito de establ
 2.13.8 Renovación de Certificados de Aeronavegabilidad.
 2.13.8.1 Un solicitante podrá renovar un Certificado de Aeronavegabilidad, presentando la solicitud solamente a través de una ETEA autorizada, vigente y habilitada.
 2.13.8.2 La renovación del Certificado de Aeronavegabilidad se efectuará después del análisis de la solicitud, de que la aeronave sea inspeccionada en tierra y en vuelo por la DGAC conforme a los procedimientos establecidos y que la Autoridad Aeronáutica competente considere se encuentra en condiciones de operar con seguridad.
-CAPITULO 3 Mantenimiento de la Aeronavegabilidad
+CAPITULO 3
+Mantenimiento de la Aeronavegabilidad
 3.1 Mantenimiento de Aeronaves
 3.1.1 Condiciones generales.
 3.1.1.1 Toda aeronave provista de Certificado de Aeronavegabilidad podrá emprender el vuelo, sólo si se cumplen las siguientes condiciones:
@@ -475,7 +485,8 @@ b) Haber aprobado una inspección para el otorgamiento del primer Certificado de
 La ejecución de la inspección anual debe ser anotada por la ETEA ejecutante en la bitácora y en los registros de mantenimiento de la aeronave.
 3.2.3 Excepciones.
 Se exceptúan de la inspección anual las siguientes aeronaves:
-a) Las autorizadas por la DGAC para ser mantenidas según un Programa de Inspecciones Progresivas, y b) Las autorizadas por la DGAC para ser mantenidas según un Programa de Mantenimiento para aeronaves de tipo II. La aeronave debe estar incluida en el Manual ITTA de la empresa que tiene dicho programa de inspección aprobado.
+a) Las autorizadas por la DGAC para ser mantenidas según un Programa de Inspecciones Progresivas, y
+b) Las autorizadas por la DGAC para ser mantenidas según un Programa de Mantenimiento para aeronaves de tipo II. La aeronave debe estar incluida en el Manual ITTA de la empresa que tiene dicho programa de inspección aprobado.
 3.2.4 Inspección Progresiva.
 3.2.4.1 Todo explotador que desee emplear un programa de inspección progresiva para su aeronave deberá cumplir lo siguiente:
 a) La Inspección Progresiva debe ser efectuada por una ETEA autorizada, vigente y habilitada en el tipo de aeronave; y
@@ -507,8 +518,10 @@ Será de responsabilidad del explotador de la aeronave, formar una ETEA propia o
 3.3.2.2 La ETEA deberá tener definido en su "Manual de Procedimientos de Inspecciones y Trabajos Técnicos Aeronáuticos" (Manual ITTA), la organización con que ejecuta los trabajos, el personal, medios y los procedimientos de inspección, que aseguren que todo trabajo técnico aeronáutico realizado se efectúe de acuerdo con los manuales del fabricante y publicaciones técnicas aplicables aprobadas.
 3.3.2.3 La amplitud de los trabajos que puede desarrollar una ETEA está establecida en su Certificado de ETEA y Hoja de Limitaciones correspondiente, otorgados por la DGAC.
 3.3.2.4 La ETEA que requiera subcontratar un trabajo en un taller no autorizado como complemento de un trabajo técnico aeronáutico, deberá informarlo a la DGAC según los procedimientos establecidos para tal efecto.
-3.4 Empresas de Aeronavegación Comercial Las empresas de aeronavegación comercial, que inician sus actividades o que introducen nuevo material de vuelo, deberán tener el Manual ITTA o su modificación aprobados, antes de iniciar sus operaciones comerciales.
-3.5 Empresas de Aeronavegación Comercial Extranjeras Las empresas o aeronaves extranjeras que realicen servicios de cabotaje u otra clase de servicios de aeronavegación comercial, autorizadas tanto por la DGAC como por la Junta de Aeronáutica Civil, deberán dar cumplimiento a este Reglamento en todas sus partes.
+3.4 Empresas de Aeronavegación Comercial
+Las empresas de aeronavegación comercial, que inician sus actividades o que introducen nuevo material de vuelo, deberán tener el Manual ITTA o su modificación aprobados, antes de iniciar sus operaciones comerciales.
+3.5 Empresas de Aeronavegación Comercial Extranjeras
+Las empresas o aeronaves extranjeras que realicen servicios de cabotaje u otra clase de servicios de aeronavegación comercial, autorizadas tanto por la DGAC como por la Junta de Aeronáutica Civil, deberán dar cumplimiento a este Reglamento en todas sus partes.
 CAPITULO 4
 Control de Mantenimiento de la Aeronavegabilidad
 4.1 Control Efectuado por la Autoridad Aeronáutica Competente
@@ -516,11 +529,13 @@ La DGAC controlará los procedimientos de mantenimiento que se emplean para cons
 a) Durante las inspecciones que se efectúan con motivo de la Certificación de una aeronave;
 b) Mediante inspecciones programadas anunciadas previamente; y
 c) Mediante inspecciones imprevistas.
-4.2 Inspecciones por Certificación Las inspecciones con motivo de la certificación incluyen:
+4.2 Inspecciones por Certificación
+Las inspecciones con motivo de la certificación incluyen:
 a) Una inspección física a la aeronave y un vuelo de verificación;
 b) Una inspección a la documentación legal y reglamentaria; y
 c) Una inspección a los historiales, registros de mantenimiento, cartillas de inspección, cumplimiento de MIM y plan de reemplazos o cualquier otro registro técnico que permite determinar la forma en que el explotador mantiene su aeronave.
-4.3 Inspecciones Programadas e Imprevistas Las inspecciones programadas y las imprevistas efectuadas por la DGAC podrán incluir lo siguiente:
+4.3 Inspecciones Programadas e Imprevistas
+Las inspecciones programadas y las imprevistas efectuadas por la DGAC podrán incluir lo siguiente:
 a) Las actividades señaladas en el párrafo 4.2;
 b) El control del personal, talleres, equipos, herramientas, literatura técnica y reglamentaria empleada por la ETEA que ejecuta el mantenimiento de la aeronave; y
 c) La ejecución de los trabajos de mantenimiento.
