@@ -1,0 +1,1 @@
+Artículo 11º- El Vicepresidente Ejecutivo, designado por el Presidente de la República dentro de los Directores de la Junta, podrá ser privado por éste de sus funciones sin expresión de causa. Podrá, en tal caso, conservar su calidad de miembro de la Junta.
