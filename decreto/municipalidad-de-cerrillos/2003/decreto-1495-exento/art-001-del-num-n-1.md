@@ -1,0 +1,2 @@
+Artículo 1º: La presente Ordenanza tiene por objeto la regulación del procedimiento para el otorgamiento de transferencias que la municipalidad pueda entregar para fines específicos a personas jurídicas tanto de carácter público como privado sin fines de lucro, que colaboren directamente en el cumplimiento de sus funciones.
+Asimismo regulará el procedimiento de Registro Municipal de entidades susceptibles de recepcionar transferencias Municipales.

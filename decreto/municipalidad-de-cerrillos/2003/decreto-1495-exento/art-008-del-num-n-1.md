@@ -1,0 +1,1 @@
+Artículo 8º: La Dirección de Desarrollo Comunitario será la encargada de informar por mandato legal, a la Subdere, del registro recopilado, dentro de los primeros diez días corridos del mes siguiente al que se informa.
