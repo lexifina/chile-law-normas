@@ -1,0 +1,2 @@
+Establécese un derecho compensatorio provisorio de 5% sobre el valor aduanero en la importación de creas de poliester/algodón, originarias de Pakistán, que se clasifican en las subposiciones arancelarias 5513.1100; 5513.2100; 5513.3100 y 5513.4100.
+Lo dispuesto en este decreto regirá hasta la fecha en que se adopte las resoluciones definitiva, conforme lo establecido en el inciso sexto del artículo 11 de la Ley No. 18.525.
