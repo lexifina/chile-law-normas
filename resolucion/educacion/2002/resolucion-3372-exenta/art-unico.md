@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al sacerdote y educador Padre Gerardo Whelan Dunn, C.S.C., por su significativo y trascendente aporte a la educación de nuestro país y contribución al enaltecimiento de la función docente.
