@@ -1,0 +1,1 @@
+Artículo único.- Se declara, por gracia que la falta de permiso para contraer matrimonio del contador 1.o de la Armada don Miguel Luis Alvarez Rodríguez, no obsta para que su familia pueda gozar del montepío militar, con arreglo a la ley.
