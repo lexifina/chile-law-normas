@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo denominado "Apoyo a las Actividades de Cooperación Técnica entre Países en Desarrollo", suscrito en Santiago el 28 de noviembre de 1991.
