@@ -1,0 +1,1 @@
+Artículo primero.- Confiérese, por gracia, a contar desde el 27 de Febrero de 1976, el ascenso póstumo al grado de Capitán de Navío Oficial de Mar al Capitán de Fragata Oficial de Mar Sr. Alejandro Navarrete Cisterna.
