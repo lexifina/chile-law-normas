@@ -1,0 +1,1 @@
+Anótese, publíquese y comuníquese.- Por orden del Presidente de la República, Silvia Moreno González, Intendente Regional de Aysén.- Iván Moscoso Gatica, Asesor Jurídico Intendencia Regional de Aysén.
