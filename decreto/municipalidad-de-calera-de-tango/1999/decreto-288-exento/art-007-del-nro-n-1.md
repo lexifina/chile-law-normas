@@ -1,0 +1,1 @@
+Artículo 7º.- La solicitud de audiencia pública, deberá ingresarse en Oficina de Partes, quien la remitirá a la Alcaldía para que sea puesta en la tabla del Concejo, para ser vista en la sesión siguiente a contar de su fecha de ingreso; y siempre que entre ésta y la próxima sesión medien más de 48 horas.

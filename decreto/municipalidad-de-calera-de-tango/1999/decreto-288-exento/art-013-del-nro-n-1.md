@@ -1,0 +1,1 @@
+Artículo 13º.- En el evento de que se conceda la audiencia pública, ésta será notificada personalmente a los representantes de los requirentes por el Secretario Municipal, indicando fecha, hora y lugar en que se efectuará la audiencia.
