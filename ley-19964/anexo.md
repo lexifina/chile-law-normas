@@ -1,0 +1,4 @@
+Tribunal Constitucional
+Proyecto de ley relativo a la modificación de la ley Nº 19.884, sobre transparencia, límite y control del gasto electoral, con el fin de delimitar el concepto de gasto electoral, eliminar el registro de proveedores, regular los aportes reservados a los partidos políticos y a los institutos de formación política y ampliar el plazo para la defensa en el caso de rechazo de una cuenta de ingresos y gastos de campaña
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del artículo único del mismo, y por sentencia de 4 de agosto de 2004, dictada en los autos Rol Nº 416, lo declaró constitucional.
+Santiago, 6 de agosto de 2004.- Rafael Larraín Cruz, Secretario.
