@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República de Bolivia sobre Exención del Requisito de Visas para los Titulares de Pasaportes Diplomáticos, Oficiales, Especiales y de Servicio, adoptado por Intercambio de Notas, de fecha 13 de abril de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
