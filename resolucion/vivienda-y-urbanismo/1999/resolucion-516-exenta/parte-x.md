@@ -19,9 +19,7 @@ En caso de su extravío, cartola de inscripción.
 6.- Acreditar entrega de mandato para solicitar la información, el bloqueo y giro de ahorro del Banco respectivo.
 ALTERNATIVAS OFRECIDAS
 OFERTAS PRIVADAS
-OFERTA Nº 1: PROGRAMA DE VIVIENDA BASICA DE LIBRE
-ELECCION
-REGIONAL
+OFERTA Nº 1: PROGRAMA DE VIVIENDA BASICA DE LIBRE ELECCION REGIONAL
 Modalidad : Privada
 Alternativa de Postulación : Individual o Colectiva
 Monto Subsidio Habitacional : 140 U.F.
@@ -29,33 +27,34 @@ Ahorro Mínimo Postulación : 20 U.F.
 Crédito Hipotecario Serviu : Hasta 100 U.F.
 Fecha acreditación Ahorro : 31 de julio de 1999
 Localización : Toda la Región
-Subsidios : 741
-Recursos Disponibles : 103.740 U.F.
-OFERTA Nº 2: PROGRAMA DE VIVIENDA BASICA DE LIBRE ELECCION
-PROVINCIA DE ARAUCO
+Subsidios : 752
+Recursos Disponibles : 105.360 U.F.
+OFERTA Nº 2: PROGRAMA DE VIVIENDA BASICA DE LIBRE ELECCION PROVINCIA DE ARAUCO
 Modalidad : Privada
-Alternativa de Postulación : Individual o Colectiva Monto Subsidio Habitacional : 180 U.F.
+Alternativa de Postulación : Individual o Colectiva
+Monto Subsidio Habitacional : 180 U.F.
 Ahorro Mínimo Postulación : 20 U.F.
 Crédito Hipotecario Serviu : Hasta 100 U.F.
 Fecha acreditación Ahorro : 31 de julio de 1999
-Localización : Comunas de Lebu, Arauco,
-Curanilahue, Los Alamos, Cañete,
+Localización : Comunas de Lebu,
+Arauco,
+Curanilahue,
+Los Alamos, Cañete,
 Contulmo y Tirúa.
-Subsidios : 35
-Recursos Disponibles : 6.300 U.F.
-OFERTA Nº 3: PROGRAMA DE VIVIENDA PROGRESIVA PRIVADA I ETAPA
-REGIONAL
+Subsidios : 26
+Recursos Disponibles : 4.680 U.F.
+OFERTA Nº 3: PROGRAMA DE VIVIENDA PROGRESIVA PRIVADA I ETAPA REGIONAL
 Modalidad : Privada
 Alternativa de Postulación : Individual o Colectiva
 Monto Subsidio Habitacional : 132 U.F. o 150 U.F.
 Ahorro Mínimo Postulación : Optativo
 Fecha acreditación Ahorro : 31 de julio de 1999
-Condición de Postulación : Acreditar disponibilidad del
+Condición de Postulación : Acreditar
+disponibilidad del
 terreno
 Localización : Toda la Región
-Recursos Disponibles : 96.294 U.F.
-OFERTA Nº 4: PROGRAMA DE VIVIENDA PROGRESIVA PRIVADA I ETAPA -
-PROVINCIA DE ARAUCO
+Recursos Disponibles : 95.322 U.F.
+OFERTA Nº 4: PROGRAMA DE VIVIENDA PROGRESIVA PRIVADA I ETAPA -PROVINCIA DE ARAUCO
 Modalidad : Privada
 Alternativa de Postulación : Individual o Colectiva
 Monto Subsidio Habitacional : 180 U.F.
@@ -74,7 +73,7 @@ Ahorro Mínimo Postulación : 5 U.F.
 Crédito Hipotecario Serviu : Hasta 47 U.F.
 Fecha acreditación Ahorro : 31 de julio de 1999
 Localización : Toda la Región
-Recursos Disponibles : 1.435 U.F.
+Recursos Disponibles : 1.400 U.F.
 OFERTAS PROGRAMAS SERVIU
 OFERTA Nº 6: PROGRAMA DE VIVIENDA BASICA SERVIU-LEBU
 Comuna : Lebu
@@ -157,8 +156,7 @@ Renta Mínima de Postulación : $105.000
 Dividendo Mínimo a 15 años : 1,3968 U.F.
 Características Viviendas : Viviendas pareadas, 2 pisos,
 madera, de 40,07 mt²
-OFERTA Nº 13: PROGRAMA DE ADULTO MAYOR VIVIENDA BASICA SERVIU
-CURANILAHUE
+OFERTA Nº 13: PROGRAMA DE ADULTO MAYOR VIVIENDA BASICA SERVIU CURANILAHUE
 Comuna : Curanilahue
 Número de Viviendas : 4
 Modalidad : Serviu
@@ -175,13 +173,14 @@ Monto del Subsidio
 Habitacional : 140 U.F.
 Ahorro Mínimo de Postulación: 6,6 U.F.
 Ahorro Mínimo Asignación : 13,2 U.F.
-Fecha acreditación Ahorro : 31 de julio de 1999 Renta Mínima de Postulación : $130.000 Dividendo Mínimo a 15 años : 1,7392 U.F. a 1,8544 U.F.
+Fecha acreditación Ahorro : 31 de julio de 1999
+Renta Mínima de Postulación : $130.000
+Dividendo Mínimo a 15 años : 1,7392 U.F. a 1,8544 U.F.
 Ubicación : Sector Centinela
 Características Viviendas : Block departamentos, dúplex, 4
 pisos, estructura de acero,
 cubierta de acero, 49,55 mts²
-OFERTA Nº 15: PROGRAMA DE ADULTO MAYOR VIVIENDA BASICA SERVIU
-TALCAHUANO
+OFERTA Nº 15: PROGRAMA DE ADULTO MAYOR VIVIENDA BASICA SERVIU TALCAHUANO
 Comuna : Talcahuano
 Número de Viviendas : 12
 Modalidad : Serviu
@@ -190,8 +189,7 @@ Ubicación : Sector Centinela
 Características Viviendas : Block departamentos, dúplex,
 4 pisos, estructura de acero,
 cubierta de acero, 49,55 mts²
-OFERTA Nº 16: PROGRAMA DE VIVIENDA BASICA SERVIU SAN PEDRO DE LA
-PAZ
+OFERTA Nº 16: PROGRAMA DE VIVIENDA BASICA SERVIU SAN PEDRO DE LA PAZ
 Comuna : San Pedro de la Paz
 Número de Viviendas : 218
 Modalidad : Serviu
