@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DEL PLAN SECCIONAL
+Núm. 308.- Lago Verde, 28 de abril de 2004.- Vistos: El decreto alcaldicio Nº 412, de fecha 18 de junio de 2003, que promulga el Acuerdo tomado en Sesión Ordinaria Nº 100/1 del Concejo Municipal, relativo a la aprobación de la "Modificación al Plan Seccional de Lago Verde" y teniendo presente las atribuciones que me confiere la ley Nº 18.695, de fecha 31.03.88, Ley Orgánica Constitucional de Municipalidades y sus modificaciones; el Fallo del Tribunal Electoral Regional de Aysén, de fecha 27 de noviembre de 2000; el Acta Nº 1 de Constitución del Honorable Concejo de la comuna de Lago Verde, de fecha 6 de diciembre de 2000.
+D e c r e t o:
