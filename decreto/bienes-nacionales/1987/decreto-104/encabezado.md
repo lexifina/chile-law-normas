@@ -1,0 +1,3 @@
+FIJA DESLINDES DEL CAUCE DEL RIO "ILLAPEL", EN SECTOR QUE INDICA
+Núm. 104.- Santiago, 25 de Marzo de 1987.- Vistos estos antecedentes, lo manifestado por la Secretaría Regional Ministerial de Minería de la IV Región; lo informado por la División de Bienes Nacionales, en oficio No. 2.515, del 13 de 0ctubre de 1988, y en providencia interna No. 115, del 11 de Febrero de 1987, y por la Dirección Regional de Vialidad de la IV Región, en oficio No. 806, del 07 de Julio de 1988; y, en virtud de lo dispuesto en DS No. 609, de 1978, del Ministerio de Tierras y Colonización, publicado en el "Diario Oficial" de fecha 24 de Enero de 1979,
+Decreto:
