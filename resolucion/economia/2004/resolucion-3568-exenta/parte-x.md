@@ -1,0 +1,2 @@
+1.- Suspéndase desde el 1º de enero de 2005 y hasta el 31 de diciembre de 2010, ambas fechas inclusive, la inscripción en el Registro Artesanal de la I a la III Regiones, en todas sus categorías, en la sección pesquería del recurso Pulpo (Octopus mimus).
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
