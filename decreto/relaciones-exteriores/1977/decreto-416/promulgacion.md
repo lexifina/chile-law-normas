@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Enrique Valdés Puga, Coronel de Ejército, Subsecretario de Relaciones Exteriores.
