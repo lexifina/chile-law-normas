@@ -1,4 +1,5 @@
-FACULTA PARA APLICAR SANCIONES POR LAS INFRACCIONES QUE INDICA Y ESTABLECE EL PROCEDIMIENTO
+FACULTA PARA APLICAR SANCIONES POR LAS INFRACCIONES
+QUE INDICA Y ESTABLECE EL PROCEDIMIENTO
 Santiago, 7 de Enero de 1974.- La H. Junta de Gobierno ha dictado el siguiente decreto ley:
 Núm. 264.- Visto: lo dispuesto en el decreto ley Nº 1, de 1973, y
 Considerando:
