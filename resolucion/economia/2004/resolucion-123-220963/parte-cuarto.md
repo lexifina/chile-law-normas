@@ -1,1 +1,0 @@
-Cuarto Las plantas que recepcionen desembarques de armadores o naves de una organización afecta al Sistema R.A.E., deberán informar al Servicio los antecedentes señalados en numeral TERCERO, en los mismos plazos establecidos.

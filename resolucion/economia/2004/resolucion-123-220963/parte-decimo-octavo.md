@@ -1,1 +1,0 @@
-Décimo octavo El Servicio entregará a cada Armador un talonario FORM-DA por cada nave inscrita, debidamente foliado y de uso exclusivo para esa nave. El talonario de formularios, así como su uso y abastecimiento, es de exclusiva responsabilidad del Armador.
