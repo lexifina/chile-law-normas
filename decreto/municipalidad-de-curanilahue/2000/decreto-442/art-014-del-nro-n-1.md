@@ -1,0 +1,1 @@
+Artículo Nº14: En caso que un establecimiento de expendio de bebidas alcohólicas fuere sancionado por tercera vez en un año calendario, el Alcalde, con acuerdo del Concejo Municipal, caducará la patente respectiva.

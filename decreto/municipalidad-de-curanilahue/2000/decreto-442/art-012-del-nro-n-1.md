@@ -1,0 +1,1 @@
+Artículo Nº12: La infracción al horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas será conocida por el juzgado de letras, previa denuncia formulada por Carabineros o inspectores municipales, quienes tienen la labor de fiscalizar y tener presente el cumplimiento de la presente ordenanza.
