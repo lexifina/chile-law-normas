@@ -1,0 +1,1 @@
+Declárase que los estatutos de la Caja de Compensación de Asignación Familiar "Los Héroes", fueron reducidos a escritura pública, ante el notario público don Sergio Rodríguez Garcés, y no ante don Iván Urzúa Ahumada, como se especifica en el decreto número 22, de 12 de Febrero de 1979, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
