@@ -1,0 +1,1 @@
+Artículo transitorio.- La subvención que regula el presente decreto se otorgará asimismo respecto de operaciones a que se refiere el artículo 1º que se formalicen con posterioridad a la fecha de su publicación en el Diario Oficial, en las que se apliquen subsidios habitacionales obtenidos con anterioridad a dicha fecha, por ceder en favor de sus beneficiarios.
