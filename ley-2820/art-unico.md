@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza la inversion de la suma de treinta i seis mil pesos ($ 36,000) en el mantenimiento durante el período estraordinario del servicio de publicaciones de la Cámara de Diputados.
