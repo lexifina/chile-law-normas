@@ -1,0 +1,1 @@
+Artículo 4°: El Presidente tendrá a su cargo la dirección superior de la Comisión, velará por el funcionamiento eficiente y oportuno de los diversos organismos que ella comprende y actuará como portavoz de la Comisión, todo esto en conformidad con los criterios establecidos y con los acuerdos tomados por el Comité de Ministros.

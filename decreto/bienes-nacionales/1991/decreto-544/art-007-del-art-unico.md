@@ -1,0 +1,2 @@
+Artículo 7°: Actuará como Secretario Técnico y Administrativo la persona que designe el Presidente de la República.
+El Ministerio de Bienes Nacionales solicitará ante el Ministerio de Hacienda los recursos que el Comité de Ministros estime necesarios para el funcionamiento de la Secretaría Técnica y Administrativa de la Comisión. Para efectuar sus tareas la Secretaría Técnica y Administrativa dispondrá del personal y medios que acuerde el Comité de Ministros, ajustándose a las normas estatutarias vigentes y a las disponibilidades presupuestarias.
