@@ -1,0 +1,1 @@
+Artículo único. El personal a jornal dependiente del Ministerio de Educación Pública y de la Universidad de Chile, y el que se pague con fondos propios de los establecimientos educacionales del Estado, no mejorado por otras disposiciones de esta ley, gozarán en el presente año, y por una sola vez, de una gratificación de $ 2.500.
