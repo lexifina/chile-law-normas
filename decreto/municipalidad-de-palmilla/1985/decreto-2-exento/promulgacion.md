@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el diario Oficial comuníquese al Sr. Intendente, Sexta Región, Sr. Gobernador Provincial de Colchagua al Sr jefe Regiónal de Contraloría Sexta Región y a, los Departamento Municipales.- José Raúl Mora Pedreros, Alcalde.- Osvaldo Berríos Balestro Secrt. Munp.
