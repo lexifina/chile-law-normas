@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 1353 de fecha 14 de Octubre de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza a la Sra. Florinda Vásquez Quezada para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
