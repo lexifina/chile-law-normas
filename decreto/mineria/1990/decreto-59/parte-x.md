@@ -1,0 +1,1 @@
+Acéptase a contar desde el 11 de Marzo de 1990, la renuncia presentada por el señor Teniente General don Herman Brady Roche, al cargo de Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en el que fue designado por Decreto Supremo No. 49 de 1981 y reelegido por nuevos períodos mediante Decretos No. 21 de 1984 y No. 10 de 1987.
