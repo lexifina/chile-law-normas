@@ -1,0 +1,1 @@
+Artículo 1°- Los alumnos que hayan obtenido el certificado de aprobación del Segundo Año de Humanidades, o su equivalente, en virtud de las disposiciones vigentes con anterioridad al presente decreto, estarán habilitados para ingresar al 1er. Año de Educación Media.
