@@ -1,0 +1,1 @@
+Modifícase la Resolución N° 11 de 20 de enero de 1995, que designa ministros de fe, en lo relativo a la IX Región, en orden a rectificar el nombre del señor Hernán Fuentes Hernández y que debe decir Hernán Fuentes Fernández.
