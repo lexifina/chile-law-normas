@@ -1,1 +1,1 @@
-Javier Etcheverry Celhay, Director.
+Javier Etcheberry Celhay, Director.
