@@ -1,0 +1,3 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Federación de Rugby de Chile", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que da testimonio la escritura pública de fecha once de Mayo de mil novecientos cincuenta y tres, otorgada ante el notario de Santiago, don Jaime García Palazuelos, modificada por escrituras públicas de fechas dieciséis de Diciembre de mil novecientos sesenta y tres y trece de Junio de mil novecientos sesenta y cuatro, otorgada ante el notario de Santiago, don Roberto Arriagada Bruce.
+3.o- Se declara que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
