@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Pentecostal Juan El Bautista", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de junio y 28 de octubre de 1999, 16 de abril y 1 de agosto de 2001 y 5 de noviembre de 2002, otorgadas en la Notaría Pública de San Bernardo, de doña Lylian Jacques Parraguez.
