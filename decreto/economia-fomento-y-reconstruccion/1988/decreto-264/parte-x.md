@@ -1,0 +1,2 @@
+Artículo 7º.- Iniciados los períodos de veda señalados en los artículos precedentes, los industriales deberán declarar los productos que tengan en existencia ante la Oficina del Servicio Nacional de Pesca más cercana al lugar de ubicación de sus plantas, para lo cual tendrán un plazo de 3 días hábiles.
+Para los efectos del presente decreto se entenderá por "producto" todo bien de consumo resultante del proceso de transformación del recurso loco desde su estado natural.
