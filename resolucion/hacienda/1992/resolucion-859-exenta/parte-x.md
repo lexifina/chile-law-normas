@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado.
+1.- Certifico que la empresa Comercial Agropecuaria Agral Ltda. RUT No. 78.069.210-3, Comercializadora de Productos Agrícolas, Casa Matriz: M. Bulnes No. 655 Of. 03 Temuco. Tiene la calidad de agente retenedor del IVA en las compras de trigo que efectúe entre el 01 de Diciembre de 1991 y el 30 de Noviembre de 1992, en los términos indicados en las resoluciones N°s. 3.381 y 3.593 emitidas por este Servicio en Noviembre de 1991.
+2.- La presente Resolución deberá ser publicada en el Diario Oficial, por cuenta del peticionario y entrará en vigencia a partir de la fecha de su publicación.
