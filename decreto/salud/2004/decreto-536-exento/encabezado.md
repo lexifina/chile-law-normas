@@ -1,0 +1,4 @@
+AUTORIZA EL USO DE VEHICULO QUE INDICA A FUNCIONARIO QUE SEÑALA
+Núm. 536 exento.- Santiago 20 de mayo de 2003.- Vistos: el oficio Ord./Fax Nº 0943/2003 del Servicio de Salud Llanquihue, Chiloé, Palena; el decreto ley Nº 799 de 1974 y sus modificaciones; las instrucciones sobre uso y circulación de vehículos estatales impartidas por la Contraloría General de la República en oficio Nº 35.593 de 1995 y el artículo 1º Nº 8 del decreto supremo Nº 19 del año 2001 del Ministerio Secretaría General de la Presidencia, sobre delegación de facultades, y
+Considerando: Que para el debido cumplimiento de las funciones del Director de la Unidad de Gestión Provincial de Chiloé dependiente del Servicio de Salud Llanquihue, Chiloé, Palena, se necesita autorizarlo para que use el vehículo de este Servicio que se señalará.
+D e c r e t o:
