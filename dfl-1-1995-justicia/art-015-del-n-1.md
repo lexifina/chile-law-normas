@@ -1,1 +1,1 @@
-Artículo 15.- El Consejo de Defensa del Estado estará facultado para imponerse de cualquier sumario penal y de todo otro proceso reservado o secreto en que se sospeche fundadamente la existencia de antecedentes acerca de hechos constitutivos de los delitos contemplados en el artículo 12.
+Artículo 15.- DEROGADO
