@@ -1,0 +1,1 @@
+Artículo decimoprimero.- Se aplicarán a los directores de las sociedades financieras las inhabilidades e incompatibilidades contenidas en los N°s 8, 10, 11 y 12, del artículo 65, de la Ley General de Bancos. A los gerentes, subgerentes y apoderados generales de dichas sociedades se les aplicará lo dispuesto en el artículo 95, letra b), del DFL. N° 251, de 1931.
