@@ -1,0 +1,3 @@
+Disposiciones Transitorias (Arts. 1-13)
+Artículo 1°.- Los trabajadores contratados en cualquier fecha anterior a la vigencia de esta ley quedarán sujetos al régimen de terminación individual del contrato de trabajo establecido en las disposiciones permanentes del texto primitivo del decreto ley N° 2.200, de 1978.
+Con todo, los trabajadores a que se refiere el inciso anterior y que de acuerdo a las normas generales puedan negociar colectivamente, podrán incluir en la respectiva negociación las indemnizaciones eventuales establecidas en los artículos 16 y 17, no pudiendo, en ningún caso acordar una indemnización inferior a la indicada en el inciso segundo del artículo 16 en el nuevo texto fijado por el artículo 1°, N° 11, de la presente ley.
