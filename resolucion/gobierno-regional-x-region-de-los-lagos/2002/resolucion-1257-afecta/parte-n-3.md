@@ -1,0 +1,1 @@
+3.- La I. Municipalidad de Purranque publicará en forma íntegra la presente Resolución en el Diario Oficial, así como el texto completo de la Ordenanza y un extracto de la misma en algún periódico de los de mayor circulación en la comuna.
