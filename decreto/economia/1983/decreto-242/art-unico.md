@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la letra ñ) del artículo 2º del decreto supremo Nº 1.584, de 1934, del ex Ministerio de Fomento, modificada por decreto de Economía Nº 683, de 1980, en el sentido de sustituir la expresión "7" que sigue a la palabra "machas" por "6".
