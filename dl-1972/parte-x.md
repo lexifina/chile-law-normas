@@ -1,0 +1,1 @@
+Artículo único.- Cuando por falta de requisitos legales quedaren plazas sin llenar en las Plantas de Investigaciones de Chile y mientras los ascensos se producen, se aumentará la planta correspondiente en el grado inferior en el número de empleos vacantes.
