@@ -1,0 +1,3 @@
+AMPLIA LISTA DE PERITOS QUE SEÑALA
+Núm. 1.514.- Santiago, 5 de diciembre de 1996.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del decreto ley Nº 2.186, de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo de Hacienda Nº 540, de 1978; el decreto supremo de Interior Nº 976, de 1995, que modificó el decreto supremo Nº 654, de 1994, de ese mismo Ministerio; la Resolución Nº 55, de 1992, de la Contraloría General de la República; y los oficios Ords. Nºs. 1100/1725, 1100/1726 y 1100/1727, de 27 de noviembre de 1996, del señor Intendente de la Región Metropolitana.
+D e c r e t o:
