@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el teniente-coronel de Ejército don José María Marchant, elévase, por gracia, a la suma anual de cuatro mil pesos ($ 4,000) la pension de que actualmente disfrutan su viuda doña Petronila Molinet de Marchant e hija, i de la cual gozarán con arreglo a la lei de montepío militar.
