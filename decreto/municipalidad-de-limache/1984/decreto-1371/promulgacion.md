@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional publíquese en el Diario 0ficial, transcribase y dese cuenta, - Fernando Palma Chávez, Mayor de Ejército (R), Alcalde de la comuna de Limache.- Eliana Riveros de Besoaín, Secretaria Municipal.
