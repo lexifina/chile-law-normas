@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a las hijas del ex-teniente-coronel de Ejército, don Juan Maruri, el goce de una pensión anual de mil doscientos pesos ($ 1,200), de que disfrutarán con arreglo a las leyes militares, en vez de la que actualmente perciben.
