@@ -1,0 +1,1 @@
+XV.- Todo hombre o mujer, que a mas de los maestros nombrados i costeados por el Estado, quiera enseñar primeras letras, pueden hacerlo, pasando por las formalidades dispuestas, i percibiendo la pension que acordaren con los educandos: el Gobierno reconoce que en esto practican un servicio a la Patria mui recomendable.

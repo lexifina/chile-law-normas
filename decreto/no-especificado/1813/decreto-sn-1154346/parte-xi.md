@@ -1,0 +1,1 @@
+XI.- Se llevarán a debido efecto las providencias que se han dado sobre el establecimiento de escuelas en la capital, i se dará órden a las abadesas de Monjas para que inmediatamente cumplan con lo dispuesto en el decreto de 21 de agosto de 1812 publicado en la Aurora, N.° 29, Tomo 1.°

@@ -1,0 +1,1 @@
+IX.- Estos individuos por la importancia de su ministerio, i por el servicio que hacen a la Patria deben ser mirados con toda consideracion i honor; por consiguiente sus personas son de las mas respetables; quedan exentos de todo servicio militar i cargas concejibles, i el Gobierno las tendrá presentes para dispensarles una particular proteccion.

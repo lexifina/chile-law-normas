@@ -1,0 +1,1 @@
+VII.- Los Eclesiásticos seculares o regulares, que se presenten a obtener Majisterio de Primeras letras, cumplen con manifestar un informe del ordinario o de su Prelado, si son regulares, en que se exprese ser notoria su aptitud i patriotismo, i a mas pasarán por el exámen, que previene el artículo V.
