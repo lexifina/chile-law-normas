@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Autorízase a la empresa Distribuidora Nacional de Comercio Limitada, RUT.: N° 86.360.500-8, para excepcionarse del sistema de retención del Impuesto al Valor Agregado, por parte de los fabricantes, distribuidores y mayoristas o importadores de cigarros, cigarrillos y tabacos manufacturados, por lo tanto, el recurrente deberá emitir boletas o facturas según el caso por las ventas de dichos productos a través de su cadena de supermercados, ya que sus operaciones quedan incorporadas al régimen general del DL N° 825, de 1974, sobre Impuestos a la Ventas y Servicios.
+La presente autorización tendrá vigencia a contar del día primero del mes siguiente al de su publicación en el Diairo Oficial, según lo dispone la resolución N° 1.086, de 1978, y tendrá validez mientras a juicio del Servicio se cumplan las obligaciones estipuladas.
+Publíquese en el Diairo Oficial el texto íntegro de esta resolución, de cuenta y costo de la firma interesada.
