@@ -5,7 +5,8 @@ PRIMERA ETAPA
 Monto de subsidio individual: Hasta 150 U.F.
 Alternativa de postulación: Individual o colectiva.
 Localización: Regional.
-Ahorro mínimo: Ahorro y/o disponibilidad de
+Ahorro mínimo: Ahorro y/o
+disponibilidad de
 sitio propio.
 OFERTA 2
 PROGRAMA DE VIVIENDAS PROGRESIVAS
