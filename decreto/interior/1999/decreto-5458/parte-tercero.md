@@ -1,0 +1,1 @@
+Artículo tercero: Concédese por gracia a cada una de las siguientes personas: Blanca Sistilia Correa, RUT 8.808.246-K; Juan René Fuentes Marchant, RUT 14.250.961-K; Genaro Antonio Herrera Peña, RUT 2.321.324-9; María Eliana Leal, RUT 3.658.186-7; una pensión equivalente al 75% de un ingreso mínimo mensual.
