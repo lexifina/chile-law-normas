@@ -1,0 +1,1 @@
+ART. 34 Al finalizar una investigación de accidente o incidente de aviación, la DGAC deberá analizar detenidamente todos los antecedentes contenidos en el Informe, a fin de determinar las medidas de prevención necesarias que correspondan.
