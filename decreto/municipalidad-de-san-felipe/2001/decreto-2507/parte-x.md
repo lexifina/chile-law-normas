@@ -1,0 +1,1 @@
+1.- Ordénase dejar sin efecto a contar de la publicación de este decreto en el Diario Oficial, el cobro "por emisión de patentes" establecido en el Nº 20 del artículo 4 de la ordenanza local Nº 5 que fija los valores por Derechos, Concesiones y Servicios Municipales.
