@@ -1,0 +1,1 @@
+Artículo 6°.- Los imponentes de la Caja de Previsión de Empleados Particulares que obtuvieron su jubilación a partir del 1° de Enero de 1970 tendrán derecho a que sus desahucios se reliquiden de acuerdo con lo dispuesto en el artículo 34, N° 1, de la presente ley.".
