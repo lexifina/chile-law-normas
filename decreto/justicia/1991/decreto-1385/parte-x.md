@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Leoncio Andrade Cabezas", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 02 de noviembre de 1990, 29 de mayo y 25 de octubre de 1991, otorgadas ante el Notario Público de Santiago, don Horacio Soissa Batifoulie.
