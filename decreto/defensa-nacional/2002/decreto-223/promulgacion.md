@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial de la Fuerza Aérea de Chile.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Isidro Solís Palma, Subsecretario de Aviación.- Michelle Bachelet Jeria, Ministra de Defensa Nacional.
