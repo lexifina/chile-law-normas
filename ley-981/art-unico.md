@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados a la nacion por el injeniero don Teodoro Schmidt se le reconocerá como depositada en arcas fiscales la suma de veinticinco mil pesos ($ 25,000) que se imputará al pago de las hijuelas de terrenos fiscales de la frontera que el agraciado estime conveniente subastar.
