@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Protocolo relativo a una Enmienda al artículo 50 a) del Convenio sobre Aviación Civil Internacional, adoptado el 26 de octubre de 1990 por la Asamblea de la Organización de Aviación Civil Internacional; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
