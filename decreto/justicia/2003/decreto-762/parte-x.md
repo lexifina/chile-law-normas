@@ -1,0 +1,1 @@
+Trasládese el establecimiento penitenciario denominado "Anexo Complejo Penitenciario El Manzano", de la comuna de Concepción, provincia de Concepción, VIII Región del Bío-Bío a las dependencias del Centro de Educación y Trabajo de Punta Parra, de la Comuna de Tomé, provincia de Concepción, de la misma Región, cuya dirección y administración corresponderá a Gendarmería de Chile.
