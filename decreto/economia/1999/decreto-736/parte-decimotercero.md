@@ -1,0 +1,1 @@
+Artículo decimotercero.- Para resguardar la seguridad de las instalaciones, y de acuerdo a lo señalado en el artículo 5° del DS N° 254, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, el titular de la concesión deberá contar con un informe de auditoría técnica independiente de las obras.

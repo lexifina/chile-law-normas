@@ -1,0 +1,1 @@
+Artículo cuarto.- La inversión estimada por Distribuidora de Gas Enagas S.A. para desarrollar el proyecto completo de Distribución de Gas Natural en la comuna de San Pedro de la Paz y que se materializará en el período señalado en el artículo siguiente, será de US$2.106.878.
