@@ -1,1 +1,0 @@
-Valparaíso, 22 de diciembre de 1994.- Patricio Bernal Ponce, Subsecretario de Pesca.
