@@ -1,0 +1,4 @@
+1 .- Desígnase en el Ministerio de Salud al Dr. Carlos Federico Neumann Thiers, RUN. 3.544.378-9, en el cargo de Secretario Regional Ministerial de Salud de la IX Región, grado 3° E.U., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de titular, a contar del 04 de Mayo de 1992.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de esta resolución.
+3.- Con la presente designación el Dr. Neumann Thiers conserva el cargo de Presidente de la COMPIN., grado 7° E.U., que sirve en calidad de titular, en el Servicio de Salud Temuco.
+4.- Impútese el gasto que irrogue este nombramiento a los Item 21-01 -001,21- 02-002 y 21- 02-006 del Presupuesto del Ministerio de Salud.
