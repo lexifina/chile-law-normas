@@ -1,0 +1,1 @@
+Asígnase las funciones de Director Regional de la XII Dirección Regional Punta Arenas, al Directivo IV grado 5º don Florentino Cárdenas Munizaga, RUT. N° 3.709.154-5, a contar desde el 20 de Febrero de 1989.
