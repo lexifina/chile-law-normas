@@ -1,0 +1,1 @@
+Cuarto: "El Ministerio" y "la Fundación" declaran expresamente que en todo lo no comprendido en la presente modificación, siguen plenamente vigentes las disposiciones del convenio de 19 de diciembre de 2001, aprobado por decreto de Educación Nº338, de 2001.
