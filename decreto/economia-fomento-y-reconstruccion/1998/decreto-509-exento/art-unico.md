@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto exento Nº268 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la veda biológica anual del recurso Loco (Concholepas concholepas) establecida en el litoral de la III Región, se suspenderá entre la fecha de publicación del presente decreto y el 21 de diciembre de 1998.
