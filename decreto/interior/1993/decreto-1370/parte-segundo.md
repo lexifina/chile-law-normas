@@ -1,0 +1,1 @@
+Artículo segundo: La autorización antes conferida faculta al Sr. Alcalde indicado para que finalizada la jornada de trabajo de Lunes a Viernes y en los días sábados, domingos y festivos, pueda guardar el vehículo en su domicilio particular.
