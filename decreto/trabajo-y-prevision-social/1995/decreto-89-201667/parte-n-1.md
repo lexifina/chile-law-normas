@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de la Comisión Nacional de Investigación Científica y Tecnológica, aprobado por el D.S. N° 52, de 16 de febrero de 1973, del Ministerio del Trabajo y Previsión Social.
