@@ -1,0 +1,1 @@
+Artículo 3.° Autorízase a la Caja Nacional de Empleados Públicos y Periodistas para disponer, por una sola vez, hasta de $ 200.000 con cargo a las entradas que produzca esta ley, a fin de invertirlos en los gastos administrativos extraordinarios que demande su aplicación.
