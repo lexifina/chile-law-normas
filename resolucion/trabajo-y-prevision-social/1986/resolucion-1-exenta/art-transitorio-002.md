@@ -1,0 +1,1 @@
+Artículo 2°.- Los libros de asistencia autorizados en virtud de lo establecido en el oficio circular No. 14, de 1985, de la Dirección del Trabajo, podrán utilizarse hasta que sean completados no pudiendo, en caso alguno, emplearse con posterioridad al 31 de mayo de 1986.
