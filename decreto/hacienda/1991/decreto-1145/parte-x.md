@@ -1,0 +1,2 @@
+Establécese, por el período de seis meses, una sobretasa arancelaria de 10% sobre el valor aduanero en la importación de harina de trigo y de morcajo o tranquillón, que se clasifica en la Posición arancelaria 1101.
+La sobretasa arancelaria provisoria establecida por el decreto de Hacienda N° 819, de 1991, cesa en su vigencia, de conformidad a lo dispuesto en el inciso sexto del artículo 11 de la Ley N° 18.525.
