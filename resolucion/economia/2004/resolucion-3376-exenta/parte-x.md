@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.376, de 25 de noviembre de 2004, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 98101053 presentada por JUAN VICTOR PEÑA IMILMAQUI, para instalar y operar un centro de cultivo ubicado en Estero Reloncaví, Islote Barquitos, X Región.
