@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Telefónica Manquehue S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 858 del Repertorio, con fecha 24 de junio de 1991, y la escritura pública, otorgada el 26 de marzo de 1992, ambos ante el Notario Público de Santiago, don Félix Jara Cadot.
