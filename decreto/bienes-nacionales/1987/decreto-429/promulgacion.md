@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, comuníquese y publíquese en el "Diario Oficial".- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jorge Veloso Bastías, General Inspector de Carabineros, Ministro de Bienes Nacionales.- Jorge Prado Aránguiz, Ministro de Agricultura.
+Lo que me permito transcribir a Ud. para su conocimiento y fines pertinentes.- Saluda a Ud.- Patricio Jory Walker, Subsecretario de Bienes Nacionales subrogante.
