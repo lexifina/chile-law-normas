@@ -34,4 +34,14 @@ TITULO 7 De las inspecciones
 CAPITULO 1 Inspecciones de Estaciones de Barco
 CAPITULO 2 Prórrogas
 CAPITULO 3 Documentos
+T I T U L O 8 RLS de Socorro
+CAPITULO 1 SARSAT/COSPAS
+CAPITULO 2 Procedimientos
+CAPITULO 3 Identificación de RLS
+CAPITULO 4 Inspecciones de RLS
+CAPITULO 5 Naves obligadas a llevar RLS
+TITULO 9 Reflector de Radar
+CAPITULO UNICO
+TITULO 10 NAVTEX
+CAPITULO UNICO
 Disposiciones Transitorias

@@ -1,0 +1,1 @@
+Artículo 95°.- En las naves menores de 50 TRG y las embarcaciones o dispositivos de salvamento, será optativo el reflector de radar en el caso que utilicen un respondedor de radar del tipo "Aprobado".
