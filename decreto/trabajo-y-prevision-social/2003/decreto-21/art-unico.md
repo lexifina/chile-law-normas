@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el Reglamento del Servicio de Bienestar de los funcionarios del Ministerio del Interior, aprobado por D.S. Nº178, 24 de octubre de 1996, del Ministerio del Trabajo y Previsión Social, publicado en el Diario Oficial de 22 de marzo de 1997, en el siguiente sentido:
+Sustitúyese su artículo 12 por el siguiente:
+"Artículo 12: Estos préstamos se concederán con la garantía de dos fiadores o codeudores solidarios afiliados al Servicio de Bienestar, con más de un año de antigüedad en el mismo.
+En todo caso, el funcionario fiador o codeudor solidario podrá serlo, sólo si su capacidad de endeudamiento lo permite, es decir, si el monto avalado más sus propios compromisos con el Servicio de Bienestar, no exceden el 30% máximo de descuento permitido a cada afiliado, de su remuneración mensual imponible para pensiones o de su respectiva pensión mensual jubilatoria".
