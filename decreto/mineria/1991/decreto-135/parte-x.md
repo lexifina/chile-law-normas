@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 01 de Agosto de 1991, la renuncia presentada por el señor Sergio Lorenzini Correa, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, con el que fue designado por Decreto Supremo No.
+43, de 11 de Marzo de 1990.
+2.- Desígnase, por un período de treinta (30) días, a contar desde el 01 de agosto de 1991, al señor Oscar Guarda Elgart, Rut No. 2.107.112-9, Secretario Ejecutivo Suplente de la Comisión Nacional de Energía, actual funcionario de dicho Organismo, quien asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente Decreto.
