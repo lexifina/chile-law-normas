@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento sobre Cooperación en el Ambito Marino y Pesquero, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Indonesia el 17 de marzo de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
