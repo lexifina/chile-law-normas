@@ -1,0 +1,3 @@
+1. Modifícase la concesión de servicio público de repetidora comunitaria del tipo Multi-RTA, otorgada mediante decreto supremo Nº 61, de 1999, del Ministerio de Transportes y Telecomunicaciones, a la empresa Comunicaciones Multitrunking S.A., RUT Nº 77.022.670-8, en el sentido que su nuevo titular es la empresa Multikom S.A., RUT Nº 78.456.640-4, ambos con domicilio en Av. Eliodoro Yáñez Nº 1634, comuna de Providencia, Región Metropolitana.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+3. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
