@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Sobre Ruedas 2000", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 6 de julio 2000 y 17 de enero 2001, otorgadas en la Notaría Pública de Viña del Mar, de doña Irma Naranjo Quaglia.
