@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación Internacional de Asociaciones de Estudiantes de Medicina - Chile", que también podrá usar el nombre "Ifmsa-Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de abril y 15 de diciembre de 2003, ambas otorgadas en la Notaría Pública de Santiago, de don Raúl Undurraga Laso.
