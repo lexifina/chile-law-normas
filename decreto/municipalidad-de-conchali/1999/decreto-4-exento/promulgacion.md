@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a los Departamentos Municipales, hecho archívese.- Carlos Sottolichio Urquiza, Alcalde de Conchalí.- Adela Fuentealba Labbé, Secretaria Municipal.
