@@ -1,0 +1,1 @@
+1. Institúyese una Junta que llevará el nombre de "Comision Organizadora del Banco Central de Chile". Esta Comision se compondrá del Ministro de Hacienda, que la presidirá, y de los siguientes miembros nombrados por el Presidente de la República: dos banqueros nacionales, un banquero estrajero y otras dos personas.
