@@ -1,0 +1,3 @@
+DECLARA QUE EL DEPARTAMENTO DE INDEMNIZACIONES A OBREROS MOLINEROS Y PANIFICADORES ES PERSONA DE DERECHO PUBLICO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
