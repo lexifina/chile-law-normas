@@ -1,0 +1,4 @@
+REAJUSTA MONTO DE LAS MULTAS EXPRESADAS EN PESOS ESTABLECIDAS EN LA LEY N° 18.290, LEY DE TRANSITO Santiago, 18 de Enero de 1993.- Hoy se decretó lo que sigue:
+Núm. 23 exento.- Vistos: estos antecedentes; lo dispuesto en el Decreto Exento de Justicia N° 21, de 1992, rectificado por el Decreto Exento de Justicia N° 68 de 1992; en el artículo 209 de la Ley N° 18.290, modificado por la Ley N° 18.597; en los artículos 32, N° 8, y 35 de la Constitución Política de la República de Chile, y en el numeral 19 del artículo 1° del Decreto Supremo de Interior N° 1.407, de 19 de diciembre de 1991, publicado en el Diario Oficial de 7 de enero de 1992, y
+Teniendo presente: Que, de conformidad a la información oficial proporcionada por el Instituto Nacional de Estadísticas, la variación experimentada por el Indice de Precios al Consumidor en el período comprendido entre el 1° de enero y el 31 de diciembre de 1992, alcanzó a 12,7%.
+Decreto:
