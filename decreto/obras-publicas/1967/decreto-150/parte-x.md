@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 768, de 16 de Julio de 1966, del Ministerio de Obras Públicas, que establece Normas para la Numeración de Caminos, en el sentido de sustituir el texto del Título 1.1.1.
+Caminos Longitudinales, por el siguiente:
+"Se comprende en este grupo el Camino Longitudinal de Arica a Quellón y los demás Caminos Nacionales declarados longitudinales por el Presidente de la República, que sigan la dirección Norte-Sur y que crucen como mínimo dos provincias. Sin perjuicio de lo anterior declárase Camino Nacional Longitudinal, el Camino Paso Baguales, Puerto Natales - Punta Arenas - San Juan, ubicados en la provincia de Magallanes. Los caminos de este grupo mantendrán su numeración en toda su longitud."
