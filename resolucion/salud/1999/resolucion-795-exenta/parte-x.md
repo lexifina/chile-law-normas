@@ -10,7 +10,7 @@ Vitamina B12 0,25 mcg.
 Acido Fólico 50 mcg.
 Hierro 3,5 mg.
 Zinc 3,75 mg.
-Cereales para el desayuno Ali Bran y Muslix, por cada porción de 40 gramos.
+Cereales para el desayuno All Bran y Muslix, por cada porción de 40 gramos.
 Vitamina A 37,5 mggRE.
 Vitamina C 15 mg.
 Vitamina B1 0,35 mg.
