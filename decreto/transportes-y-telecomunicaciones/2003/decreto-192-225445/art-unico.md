@@ -1,0 +1,2 @@
+Artículo único: Modifícase el número 1), de la letra b), del artículo único decreto supremo Nº 99, de 14 de agosto de 2003, en el sentido que para el año 2003 regirá la compensación fiscal contenida en el número 2 de la parte resolutiva del decreto supremo Nº 175 de 4 de agosto de 2000.
+Rija en lo demás el decreto supremo Nº 99 de 14 de agosto de 2003, que Aprueba Plan Trienal de Desarrollo de la Empresa de los Ferrocarriles del Estado.
