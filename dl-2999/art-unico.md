@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley Nº 1.649, de 3 de Enero de 1977, que reconoce, por gracia, a la doctora Lisbet Hirsch Gartner, como servicios efectivamente prestados en la Administración Pública el período comprendido entre los años 1950 y 1964, en el sentido que dicho tiempo le es útil, además, para los efectos de trienios.
