@@ -1,0 +1,3 @@
+Artículo transitorio. - Las solicitudes de edificación que, contando con sus antecedentes completos, hubiesen ingresado a la Dirección de Obras Municipales 30 días antes de la publicación del presente decreto supremo en el Diario Oficial, se tramitarán en conformidad con las normas de urbanismo y construcción vigentes a la fecha de dicho ingreso, siempre que el respectivo permiso se otorgue en un plazo no superior a 30 días, contados desde la fecha de la citada publicación.
+Corresponderá al Secretario Municipal certificar, en cada caso, el cumplimiento de las exigencias establecidas en el inciso anterior.
+Lo dispuesto en los incisos anteriores es sin perjuicio de lo previsto en el artículo 22° de la Ordenanza General de Construcciones y Urbanización.
