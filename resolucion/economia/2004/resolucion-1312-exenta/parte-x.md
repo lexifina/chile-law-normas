@@ -1,0 +1,2 @@
+Por resolución exenta Nº 1.312, de 10 de mayo de 2004, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.701 de 1995 y el numeral 2º de la resolución Nº 119 de 1998, ambas de esta Subsecretaría, que autorizaron a PESQUERA DEL NORTE S.A., para desarrollar actividades pesqueras extractivas con la nave " Marpro I" , en el sentido de actualizar la siguiente característica náutica de la nave:
+Eslora de arqueo 48,15 m.
