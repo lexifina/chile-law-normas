@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Cooperación en Sanidad Animal y Cuarentena, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito el 27 de mayo de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
