@@ -1,0 +1,3 @@
+MODIFICA TARIFAS POR CONSUMO DE AGUA POTABLE Y SERVICIO DE ALCANTARILLADO PARA LA EMPRESA PARTICULAR DE AGUA POTABLE Y ALCANTARILLADO LA LEONERA S.A.
+Núm. 46.- Santiago 31 de Enero de 1991.- Visto: Lo dispuesto en el Artículo 11° y 7° transitorio del DFL No. 70 de 1988 del Ministerio de Obras Públicas; el Artículo 10° de la Ley No. 10.336; la Ley No. 18.902 de 1990; el DFL No. 382 de 1988 y el Decreto No. 331 del M.O.P. de 1987. Considerando: Que, la concesionaria ha propuesto a la Superintendencia de Servicios Sanitarios una modificación de su tarifa para aproximarla a sus costos reales, a la espera de la fijación tarifaria definitiva de acuerdo al DFL No. 70 de 1988.
+Decreto:
