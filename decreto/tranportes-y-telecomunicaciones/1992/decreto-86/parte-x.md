@@ -1,0 +1,5 @@
+1.- Autorízase a Radio Nacional de Chile, R.U.T. No.
+70.061.100-0, para transferir en favor de la sociedad Contreras, Fernández y Olivares Limitada, R.U.T. No.
+78.183.280-4, representada por don Félix Marcelo Contreras Nieto, chileno, casado empresario, cédula de identidad nacional y R.U.T. No. 5.011.997-1, ambos con domicilio en calle Alberto Reyes No. 032, comuna de Providencia, provincia de Santiago, Región Metropolitana, la concesión de Radiodifusión Sonora en amplitud modulada por ondas medias para la ciudad de Copiapó, que disfruta en virtud del DS No. 143 de 14.08.86, del Ministerio de Transportes y Telecomunicaciones.
+2.- La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3.- Será obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus reglamentos y sus modificaciones, en lo que sean aplicables, atendida la calidad de concesionaria que adquirirá.
