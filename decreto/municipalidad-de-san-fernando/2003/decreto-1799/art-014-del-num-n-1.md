@@ -1,0 +1,1 @@
+Artículo 14º.- Quienes ejerzan el comercio en la zona de implementación del Sistema de Regulación de Estacionamientos o de Parquímetros, serán sancionados con la pena prevista en el Titulo XVII de la Ley de Tránsito, sin perjuicio del decomiso de los productos que expendan.
