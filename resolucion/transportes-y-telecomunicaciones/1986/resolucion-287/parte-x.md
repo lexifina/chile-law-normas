@@ -1,0 +1,2 @@
+1°.- Derógase la resolución exenta No. 591 de 29.08.85, la cual dispone que los servicios de locomoción colectiva de pasajeros que transitan por Freire - Colo Colo - Balmaceda - Paula Jaraquemada - Sargento Candelaria, deben efectuar sus recorridos por Freire - Condell - Sargento Candelaria, a sus recorridos habituales, de ida y regreso.
+2°.- Los servicios cuyos recorridos fueron modificados por la resolución señalada en el artículo precedente, deber n transitar por Freire - Colo Colo - Balmaceda - Paula Jaraquemada hasta Sargento Candelaria, de ida y regreso.
