@@ -1,0 +1,1 @@
+Artículo 4.o Corresponderá, asimismo, a la Comisión Pro IV Centenario de Concepción supervigilar la ejecución de las obras a que se refiere el artículo 5.o de esta ley salvo las que se indican en la letra a)
