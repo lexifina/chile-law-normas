@@ -64,6 +64,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Parque": espacio libre de uso público arborizado, eventualmente dotado de instalaciones para el esparcimiento, recreación, prácticas deportivas, cultura, u otros.
 "Pasaje": vía destinada al tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios de uso público, y edificada a uno o ambos costados.
 "Patio": superficie desprovista de toda construcción situada dentro de una propiedad y destinada al uso de sus ocupantes.
+"Persona con discapacidad": toda aquella que, como consecuencia de una o más deficiencias físicas, síquicas o sensoriales, congénitas o adquiridas, previsiblemente de carácter permanente y con independencia de la causa que las hubiera originado, vea obstaculizada, en a lo menos un tercio, su capacidad educativa, laboral o de integración social.
 "Plaza": espacio libre de uso público destinado, entre otros, al esparcimiento y circulación peatonal.
 "Portal": circulación peatonal cubierta formada por una arcada o columnata
 "Pórtico": espacio cubierto delante de un edificio, con columnas o pilares.
