@@ -1,0 +1,1 @@
+Artículo 2º.- Para los años 1968 y 1969, la parte de los fondos correspondientes a obras generales de desagües que la Corporación Vecinal debe entregar a la División de Servicios Sanitarios, se fija en un 37,5% del total recaudado desde el 8 de Febrero de 1968 por concepto de aportes para obras generales, redes y gastos de inspección.
