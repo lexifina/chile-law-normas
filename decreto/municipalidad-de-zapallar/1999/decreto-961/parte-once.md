@@ -1,0 +1,1 @@
+Artículo once: Las personas que aleguen derechos de propiedad sobre los animales capturados, podrán impedir su retención pagando los derechos correspondientes y multas que se mencionan en el capítulo quinto.

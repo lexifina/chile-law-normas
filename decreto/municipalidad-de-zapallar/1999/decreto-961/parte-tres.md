@@ -1,0 +1,2 @@
+Artículo tres: Todo perro deberá permanecer o circular con bozal y correa o cadena que los sujete a un collar que deberá llevar obligatoriamente, o sólo con esta última, si el animal no es bravo y lo conduzca su amo.
+En el collar del perro se deberá indicar su nombre y domicilio y el de su dueño y números telefónicos de éste, para su ubicación. Se indicará además el número que le corresponde en el Libro Registro de estos animales.
