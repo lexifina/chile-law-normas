@@ -1,0 +1,1 @@
+ARTICULO 2.- El área jurisdiccional del Plan Regulador Comunal de Curacautín queda determinada por el límite urbano, constituido por una línea poligonal cerrada de 12 puntos: 1-2- 3-4- 5-6- 7-8- 9-10- 11-12-1, de acuerdo a la descripción de puntos y tramos incluida en el artículo 6 de esta Ordenanza.
