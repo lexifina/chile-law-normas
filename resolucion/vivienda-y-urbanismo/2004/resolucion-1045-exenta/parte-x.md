@@ -1,0 +1,2 @@
+1º Declárese desierta la Licitación Pública Nº 05/2004 indicada en el Teniendo presente a) de la presente resolución, considerando que no se presentaron oferentes como se señala en el Informe de Selección de Ofertas de fecha 30 de abril del 2004.
+2º Publíquese en el Diario Oficial de la República la presente resolución, dando cumplimiento a lo establecido en la ley Nº 19.865 sobre Financiamiento Urbano Compartido y el D.S. Nº 132 (V. y U.) Reglamento del Sistema de Financiamiento Urbano Compartido.
