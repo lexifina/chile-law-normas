@@ -1,0 +1,1 @@
+Artículo sexto: Mientras se dicten los instrumentos necesarios para la aplicación de este decreto con fuerza de ley, los trabajadores sometidos a sus disposiciones mantendrán, transitoriamente, sus respectivos sistemas de remuneraciones, sin perjuicio de efectuarse las reliquidaciones correspondientes una vez que ello ocurra.
