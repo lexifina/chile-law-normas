@@ -1,0 +1,2 @@
+Artículo único: Modifícase el D.S. Nº 75 (V. y U.), de 1996, en cuanto a reemplazar en el párrafo inicial de su artículo 2º la fecha "31 de diciembre de 1997" con que termina dicho párrafo, por "30 de junio de 1998".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de este decreto en el plazo de cinco días.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Sergio Henríquez Díaz, Ministro de Vivienda y Urbanismo.
