@@ -1,0 +1,2 @@
+AUTORIZA A LA MUNICIPALIDAD DE COELEMU PARA CONTRATAR EMPRESTITOS
+Por cuanto el H. Congreso Nacional ha dado su
