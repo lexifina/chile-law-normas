@@ -1,10 +1,28 @@
-1º.- Fíjanse las siguientes tolerancias o límites máximos de plaguicidas en los alimentos de consumo interno en la forma que a continuación se indica,
-- Límite Máximo de Residuos (LMR) es la concentración máxima de un residuo de plaguicida resultante del uso de un plaguicida de acuerdo a prácticas agrícolas correctas recomendadas por la Comisión del Codex Alimentarius FAO/OMS.
-- La concentración se expresa en miligramos del residuo por kilogramo del alimento.
-- Los límites máximos de residuos de plaguicidas permitidos en alimentos de consumo interno, son los siguientes:
+1º.- Fíjanse las siguientes tolerancias o límites máximos de plaguicidas en los alimentos de consumo interno en la forma que a continuación se indica, - Límite Máximo de Residuos (LMR) es la concentración
+máxima de un residuo de plaguicida resultante del
+uso de un plaguicida de acuerdo a prácticas
+agrícolas correctas recomendadas por la Comisión
+del Codex Alimentarius FAO/OMS.
+- Límite Máximo de Residuos Extraños (L.M.R.E.)
+es la concentración máxima de un residuo de
+plaguicida que ha sido prohibido para uso agrícola,
+la que puede derivar de la contaminación del medio
+ambiente, incluida aquella que pudiera deberse a
+los usos agrícolas anteriores del plaguicida, o
+de la utilización de estos compuestos en usos
+distintos a los usos agrícolas.
+.- La concentración se expresa en miligramos del
+residuo por kilogramo del alimento.
+.- Los límites máximos de residuos de plaguicidas
+(LMR) y los límites máximos de residuos extraños
+de plaguicidas (LMRE) permitidos en alimentos
+de consumo interno, son los siguientes:
+I.- Límite Máximo de Residuos (LMR):
 1.- ACEFATO
 IDA 0,03 mg/kg de peso corporal
-RESIDUO Acefato (el metabolito O,S-dimetil-fosforamidotioato es metamidofos, que tiene recomendaciones propias).
+RESIDUO Acefato (el metabolito
+O,S-dimetil-fosforamidotioato es metamidofos,
+que tiene recomendaciones propias).
 LMR
 Carne de ave 0,1
 Carne de porcino 0,1
@@ -17,10 +35,11 @@ Lechugas 5
 Papas 0,5
 2.- ALDICARB
 IDA 0,003 mg/kg de peso corporal
-RESIDUO Suma de aldicarb, su sulfóxido y su sulfona, expresada como aldicarb.
+RESIDUO Suma de aldicarb, su sulfóxido y su
+sulfona, expresada como aldicarb.
 Camote 0,1
-Carne, de mamíferos diferentes de los
-Marinos 0,01 (*)
+Carne, de mamíferos diferentes
+de los Marinos 0,01 (*)
 Frutos cítricos 0,2
 Leche 0,01 (*)
 Maíz 0,05
@@ -28,22 +47,18 @@ Papas 0,5
 Plátano 0,5
 Porotos 0,1
 Remolacha azucarera 0,05 (*)
-3.- ALDRIN Y DIELDRIN
-IDA 0,0001 mg/kg de peso corporal
-RESIDUO Suma de aldrin y dieldrin (liposoluble)
-Carne de mamíferos, excepto marinos 0.2 (grasa)
-Cereales en grano 0.02
-Huevos 0.1
-Leches 0.006
+3.- ELIMINADO
 4.- AMITRAZ
 IDA 0,003 mg/kg de peso corporal
-RESIDUO Suma de amitraz y N. (2, 4- dimetilfenil)-N'' - metilformamidina, calculada como N- (2,4 dimetilfenil) -N'' -metilformamidina.
+RESIDUO Suma de amitraz y N. (2, 4- dimetilfenil)
+-N" - metilformamidina, calculada como N- (2,4
+dimetilfenil) -N" -metilformamidina.
 Carne de ovino 0,1
 Carne de porcino 0,05
 Carne de vacuno 0,05
 Cerezas 0,5
-Despojos comestibles, vacuno, porcino,
-ovino 0,2
+Despojos comestibles, vacuno,
+porcino, ovino 0,2
 Duraznos 0,5
 Frutas pomáceas 0,5
 Leche 0,01 (*)
@@ -59,7 +74,8 @@ Carne de caprino 0.02 (*)
 Caprino, despojos comestibles 0.02 (*)
 Carne de vacuno 0.02 (*)
 Cebada 0.2
-Despojos comestibles de aves de corral 0.02 (*)
+Despojos comestibles de aves
+de corral 0.02 (*)
 Huevos 0.02 (*)
 Leche 0.01 (*)
 Tomates 10.0
@@ -72,9 +88,10 @@ Arándanos 5,0
 Brócoli 1.0
 Cereales en granos 0.2
 Duraznos 4.0
-Frutas (excepto que se indique otra cosa) 1.0
-Hortalizas (excepto que se indique otra
-cosa) 0.5
+Frutas (excepto que se indique
+otra cosa) 1.0
+Hortalizas (excepto que se
+indique otra cosa) 0.5
 Melones 0.2
 Nueces 0.3
 Papas 0.05 (*)
@@ -83,9 +100,11 @@ Pimentón 1.0
 Sandías 0.2
 7.- AZOCICLOTIN
 IDA 0,007 mg/kg de peso corporal
-RESIDUO Suma de aziclotin y cyhexatin, expresada como cyhexatin
+RESIDUO Suma de aziclotin y cyhexatin,
+expresada como cyhexatin
 Berenjenas 0,1 (*)
-Carne, de mamíferos distintos a los marinos 0,2
+Carne, de mamíferos distintos
+a los marinos 0,2
 Frutillas 0,5
 Frutos cítricos 2,0
 Leche 0,05 (*)
@@ -108,7 +127,9 @@ Tomates 0,5
 Uvas 0,2
 9.- BENDIOCARB
 IDA 0,004 mg/kg de peso corporal
-RESIDUO Bendiocarb no conjugado para plantas; Suma de conjugado y no conjugado para productos animales.
+RESIDUO Bendiocarb no conjugado para
+plantas; Suma de conjugado y no conjugado
+para productos animales.
 Carne de vacuno 0,05 (*)
 Carne de aves 0,05 (*)
 Huevos 0,05 (*)
@@ -144,8 +165,8 @@ Salvado de trigo, sin elaborar 5,0
 IDA 0,01 mg/kg de peso corporal.
 RESIDUO Bitertanol
 Cerezas 2,0
-Ciruelas, incluidas las ciruelas
-deshidratadas 2,0
+Ciruelas, incluidas las
+ciruelas deshidratadas 2,0
 Damascos 1,0
 Duraznos 1,0
 Frutas pomáceas 2,0
@@ -165,18 +186,21 @@ Tomate 15
 Pasas 5
 15.- BROMURO INORGANICO
 IDA 1 mg/kg de peso corporal
-RESIDUO ION BROMURO de todas las precedencias, sin incluir el bromo de enlace covalente.
+RESIDUO ION BROMURO de todas las precedencias,
+sin incluir el bromo de enlace covalente.
 Apio 300
 Cereales en granos 50
 Ciruelas 20
 Dátiles deshidratados 100
 Especias 400
-Frutas (a no ser que se indique otra cosa) 20
+Frutas (a no ser que se indique
+otra cosa) 20
 Frutas deshidratadas 30
 Frutillas 30
 Frutos cítricos 30
 Harina integral de trigo 50
-Hierbas aromáticas deshidratadas 400
+Hierbas aromáticas
+deshidratadas 400
 Higos deshidratados 250
 Huesillos 50
 Lechugas 100
@@ -210,7 +234,8 @@ Arvejas 100.0
 Berenjenas 5,0
 Carne de vacuno 0,2
 Cerezas 10,0
-Ciruelas, incluye ciruelas deshidratadas 10,0
+Ciruelas, incluye ciruelas
+deshidratadas 10,0
 Damascos 10,0
 Duraznos 10,0
 Espárragos 10,0
@@ -240,7 +265,9 @@ Zanahorias 2.0
 19.- CARBENDAZIM
 IDA 0,03 mg/kg de peso corporal
 RESIDUO Carbendazim
-Los LMR se refiere a los residuos de carbendazim presentes como metabolitos del benomilo o tiofanato-metilo, o del uso directo de carbendazim.
+Los LMR se refiere a los residuos de carbendazim
+presentes como metabolitos del benomilo o
+tiofanato-metilo, o del uso directo de carbendazim.
 Base de datos B= benomilo; C= carbendazim;
 T= tiofanato-metilo.
 Apio 2,0
@@ -250,7 +277,8 @@ Carne de aves, ovino, vacuno 0,1 (*)
 Cebollas bulbo 2,0
 Espárragos 0,1 (*)
 Grasa de pollo 0,1 (*)
-Habas (vainas verdes y semillas no maduras) 2,0
+Habas (vainas verdes y
+semillas no maduras) 2,0
 Huevos 0,1 (*)
 Leche 0,1 (*)
 Lúpulo deshidratado 50
@@ -268,15 +296,17 @@ Remolacha azucarera 0,1 (*)
 Repollo de Bruselas 0,5
 20.- CARBOFURAN
 IDA 0,002 mg/kg de peso corporal
-RESIDUO Suma de carbofuran y de 3- hidroxicarbofuran, expresada como carbofuran.
+RESIDUO Suma de carbofuran y de 3-
+hidroxicarbofuran, expresada como
+carbofuran.
 Arroz descascarado 0,2
 Berenjenas 0,1 (*)
-Carne de vacuno, caprino, equino,
-porcino, ovino 0,05(*)
+Carne de vacuno, caprino,
+equino, porcino, ovino 0,05(*)
 Cebollas, bulbo 0,1 (*)
 Coliflor 0,2
-Despojos comestibles (vacuno, equino,
-porcino, ovino) 0,05 (*)
+Despojos comestibles (vacuno,
+equino, porcino, ovino) 0,05 (*)
 Duraznos 0,1 (*)
 Frutillas 0,1 (*)
 Grasa de cerdo 0,05 (*)
@@ -320,15 +350,18 @@ Pimentón 0,2
 Tomates 0,5
 24.- CIHALOTRIN
 IDA 0,02 mg/kg de peso corporal
-RESIDUO Cihalotrin (suma de todos los isómeros)
+RESIDUO Cihalotrin (suma de todos
+los isómeros)
 Frutas pomáceas 0,2
 Papas 0,02 (*)
 Repollo 0,2
 25.- CIHEXATIN
 IDA 0,007 mg/kg de peso corporal
-RESIDUO Suma de azociclotin y cihexatin, expresada como cihexatin.
+RESIDUO Suma de azociclotin y cihexatin,
+expresada como cihexatin.
 Berenjenas 0,1 (*)
-Carnes (mamíferos excepto marinos) 0,2
+Carnes (mamíferos excepto
+marinos) 0,2
 Frutillas 0,5
 Frutos cítricos 2,0
 Leche 0,05 (*)
@@ -343,13 +376,15 @@ Tomates 2,0
 Uvas 0,2
 26.- CIPERMETRIN
 IDA 0,05 mg/kg de peso corporal
-RESIDUO Cipermetrin (suma de los isómeros) (Liposolubles)
+RESIDUO Cipermetrin (suma de los isómeros)
+(Liposolubles)
 Aceites comestibles vegetales 0,5
 Arvejas 0,05 (*)
 Bayas y otras frutas pequeñas 0,5
 Berenjenas 0,2
 Carne de aves 0,05 (*)
-Carne, de mamíferos distintos a los marinos 0,2 (grasa)
+Carne, de mamíferos distintos
+a los marinos 0,2 (grasa)
 Cebollas bulbo 0,1
 Cerezas 1,0
 Ciruelas, incluidas
@@ -373,7 +408,8 @@ Porotos 0,05 (*)
 Porotos verdes 0,5
 Puerro 0,5
 Raíces y tubérculos 0,05 (*)
-Semillas oleaginosas, excepto maní 0,2
+Semillas oleaginosas, excepto
+maní 0,2
 Té 20,0
 Tomates 0,5
 27.- CIROMAZINA
@@ -390,10 +426,14 @@ Pepinos ensalada 0.2
 Tomates 0.5
 28.- CLOFENTEZINA
 IDA 0,02 mg/k de peso corporal
-RESIDUO Productos vegetales, clofentezina; productos animales, suma de todos los compuestos que contienen la porción de 2-clorobenzoilo, expresada como clofentezina.
+RESIDUO Productos vegetales, clofentezina;
+productos animales, suma de todos los compuestos
+que contienen la porción de 2-clorobenzoilo,
+expresada como clofentezina.
 Carne de aves 0,05 (*)
 Carne de vacuno 0,05 (*)
-Despojos comestibles de aves de corral 0,05 (*)
+Despojos comestibles de aves
+de corral 0,05 (*)
 Frutas de hueso 0,2
 Frutas pomáceas 0,5
 Frutillas 2,0
@@ -403,23 +443,11 @@ Leche de vaca 0,01 (*)
 Pepinos ensalada 1,0
 Uvas 1,0
 Vacuno, despojos comestibles 0,1
-29.- CLORDANO
-IDA 0,0005 mg/kg de peso corporal
-RESIDUO Suma de cis y trans clordano
-Aceite de soya refinado 0.02
-Aceite de soya sin refinar 0.05
-Almendras 0.02
-Arroz pulido (blanco) 0.02
-Carne de aves 0.5 (grasa)
-Carne de mamíferos, excepto marinos 0.05 (grasa)
-Frutas y hortalizas 0.02 (*)
-Huevos 0.02
-Leche 0.002
-Maíz 0.02
-Nueces 0.02
+29.- ELIMINADO
 30.- CLORFENVINFOS
 IDA 0,0005 mg/kg de peso corporal
-RESIDUO Clorfenvinfos, suma de isómeros e y z (liposoluble)
+RESIDUO Clorfenvinfos, suma de isómeros
+e y z (liposoluble)
 Apio 0,4
 Arroz 0,05
 Berenjenas 0,05
@@ -517,22 +545,21 @@ Leche 0,05 (*)
 Maíz 0,05 (*)
 Papas 0,2
 Productos lácteos 0,05 (*)
-35.- DDT
-IDA 0,02 mg/kg de peso corporal
-RESIDUO Suma de DDE, DDD y DDT
-Carne de mamíferos, excepto marinos 5.0 (grasa)
-Cereales en grano 0.1
+35.- ELIMINADO
 36.- DELTAMETRINA
 IDA 0,01 mg/kg de peso corporal
 RESIDUO Deltametrina (liposoluble)
 Aceitunas 0,1
 Alcachofa 0,05
 Cacao en grano 0,05
-Carne (de mamíferos excepto marinos) 0,5 (grasa)
+Carne (de mamíferos excepto
+marinos) 0,5 (grasa)
 Carne de aves 0,01 (*)
 Cereales en grano 1,0
-Despojos comestibles (mamíferos) 0,05
-Despojos comestibles de aves de corral 0,01 (*)
+Despojos comestibles
+(mamíferos) 0,05
+Despojos comestibles de aves
+de corral 0,01 (*)
 Frutas de hueso 0,05
 Frutas pomáceas 0,1
 Frutillas 0,05
@@ -541,7 +568,8 @@ Harina integral de trigo 1,0
 Higos 0,01 (*)
 Hortalizas de bulbo 0,1
 Hortalizas cucurbitáceas 0,2
-Hortalizas de frutos no cucurbitáceas 0,2
+Hortalizas de frutos no
+cucurbitáceas 0,2
 Hortalizas de hoja 0,5
 Hortalizas leguminosas 0,1
 Hortalizas del género Brássicas 0,2
@@ -564,10 +592,13 @@ Uvas 0,05
 IDA 0,002 mg/kg de peso corporal
 RESIDUO Diazinon (liposoluble)
 Almendras 0,05
-Carne de vacuno, porcino y ovino 0,7 (grasa)
+Carne de vacuno, porcino y
+ovino 0,7 (grasa)
 Cebollas bulbo 0,05
-Frutas (a no ser que se indique otra cosa) 0,5
-Hojas y coronas de remolacha azucarera 5,0
+Frutas (a no ser que se indique
+otra cosa) 0,5
+Hojas y coronas de remolacha
+azucarera 5,0
 Leche 0,02
 Maíz 0,02 (*)
 Maíz dulce 0.02
@@ -611,16 +642,24 @@ Zanahorias 10
 40.- DICLORVOS
 IDA 0,004 mg/kg de peso corporal
 RESIDUOS Diclorvos
-Los residuos disminuyen rápidamente durante el almacenamiento y el transporte LMR del Codex se basan en los residuos que pueden encontrarse al momento de la cosecha o matanza.
+Los residuos disminuyen rápidamente durante el
+almacenamiento y el transporte LMR del Codex se
+basan en los residuos que pueden encontrarse al
+momento de la cosecha o matanza.
 Carne (de mamíferos no marinos) 0,05 (*)
 Carne de aves 0,05
 Champiñones 0,5
 Leche 0,02 (*)
 41.- DICOFOL
 IDA 0,002 mg/kg de peso corporal
-RESIDUO Productos de origen vegetal, dicofol (suma de los isómeros o,p' y p,p') (liposoluble).
-Productos de origen animal, suma de dicofol y 2,2 -dicloro- 1,1 -bis (4 -clorofenil) etanol (p,p' -FW 152) calculada como dicofol (liposoluble).
-Frutas (a menos que se indique otra cosa) 5,0
+RESIDUO Productos de origen vegetal, dicofol
+(suma de los isómeros o,p' y p,p') (liposoluble).
+Productos de origen animal, suma de dicofol y
+2,2 -dicloro- 1,1 -bis (4 -clorofenil) etanol
+(p,p' -FW 152) calculada como dicofol
+(liposoluble).
+Frutas (a menos que se
+indique otra cosa) 5,0
 Huevos 0,05
 Lúpulo deshidratado 50
 Melones 0,2
@@ -638,7 +677,8 @@ IDA 0,02 mg/kg de peso corporal
 RESIDUO Dimetipin
 Despojos comestibles (mamíferos) 0,02 (*)
 Huevos 0,02 (*)
-Carne, de mamíferos excepto marinos 0,02 (*)
+Carne, de mamíferos excepto
+marinos 0,02 (*)
 Leche 0,02 (*)
 Papas 0,05 (*)
 Aceite comestible de maravilla 0,02 (*)
@@ -656,7 +696,8 @@ Cerezas 2,0
 Espinacas 1,0
 Frutillas 1,0
 Frutos cítricos 2,0
-Hojas o coronas remolacha azucarera 1,0
+Hojas o coronas remolacha
+azucarera 1,0
 Lúpulo deshidratado 3,0
 Manzanas 1,0
 Papas 0,05
@@ -667,14 +708,16 @@ Tomates 1,0
 Uvas 1,0
 Zanahorias 1,0
 45.- DIQUAT
-IDA 0,002 mg de catión de diquat/kg de peso corporal
+IDA 0,002 mg de catión de diquat/kg de peso
+corporal
 RESIDUO Catión de diquat
 Se encuentra normalmente como dibromuro
 Aceite comestible de maravilla 0,1
 Aceite comestible de Raps 0,1
 Arroz 5,0
 Arroz pulido (blanco) 0,2
-Carne (de mamíferos excepto marinos) 0,05 (*)
+Carne (de mamíferos excepto
+marinos) 0,05 (*)
 Cebada 5,0
 Despojos comestibles (mamíferos) 0,05 (*)
 Harina de trigo 0,2
@@ -689,7 +732,9 @@ Salvado de trigo 5,0
 Semillas de maravilla 0,5
 46.- DISULFOTON
 IDA 0,0003 mg/kg de peso corporal
-RESIDUO Suma de disulfotón, demetón -S y su sulfóxido y sulfona, expresado como disulfotón.
+RESIDUO Suma de disulfotón, demetón -S y
+su sulfóxido y sulfona, expresado como
+disulfotón.
 Arroz 0,5
 Cereales en grano 0,2
 Maíz 0,5
@@ -703,9 +748,14 @@ IDA 0,01 mg/kg de peso corporal
 RESIDUO Ditianon
 Lúpulo deshidratado 100.0
 48.- DITIOCARBAMATOS
-IDA (expresado en Kg de peso corporal) Ferbam y Zidam: 0,003 mg/kg; Thiram: 0,001 mg/kg; Mancozeb, Maneb, Metiram y Zineb: 0,003 mg/kg (solo o en cualquier combinación); Propineb: 0,007 mg/kg
+IDA (expresado en Kg de peso corporal) Ferbam y
+Zidam: 0,003 mg/kg; Thiram: 0,001 mg/kg; Mancozeb,
+Maneb, Metiram y Zineb: 0,003 mg/kg (solo o en
+cualquier combinación); Propineb: 0,007 mg/kg
 RESIDUO CS 2
-Los LMR se refieren a todos los residuos derivados del uso de cualquiera o todos los grupos de ditiocarbamatos.
+Los LMR se refieren a todos los residuos derivados
+del uso de cualquiera o todos los grupos de
+ditiocarbamatos.
 Apio 5,0
 Cerezas 1,0
 Ciruelas, incluidas
@@ -732,19 +782,24 @@ Peras 5,0
 Uvas 5,0
 50.- ENDOSULFAN
 IDA 0.006 mg/kg de peso corporal
-RESIDUO Suma de alfa -y beta -endosulfan y de sulfato de endosulfan (liposoluble)
+RESIDUO Suma de alfa -y beta -endosulfan
+y de sulfato de endosulfan (liposoluble)
 Apio 2,0
 Arroz 0,1
 Arvejas 0,5
 Camote 0,2
 Cerezas 1,0
-Carnes (de mamíferos excepto marinos) 0,1 (grasa)
+Carnes (de mamíferos excepto
+marinos) 0,1 (grasa)
 Cebollas, Bulbo 0,2
-Ciruelas (incluidas las ciruelas pasas) 1,0
+Ciruelas (incluidas las ciruelas
+pasas) 1,0
 Espinacas 2,0
-Frutas (a no ser que se indique otra cosa) 2,0
+Frutas (a no ser que se indique
+otra cosa) 2,0
 Frutas Pomáceas 1,0
-Hojas o coronas de remolacha azucarera 1,0
+Hojas o coronas de remolacha
+azucarera 1,0
 Hortalizas (a no ser que se
 indique otra cosa) 2.0
 Leche 0,004
@@ -781,7 +836,8 @@ Tomates 0,02 (*)
 Uvas 0,02 (*)
 53.- FENAMIFOS
 IDA 0,0005 mg/kg de peso corporal
-RESIDUO Suma de fenamifos, su sulfóxido y sulfina, expresada como fenamifos.
+RESIDUO Suma de fenamifos, su sulfóxido
+y sulfina, expresada como fenamifos.
 Brócoli 0,05 (*)
 Camote 0,1
 Coliflor 0,05 (*)
@@ -804,7 +860,8 @@ RESIDUO Fenbatuin óxido
 Almendras 0.5
 Carne (mamíferos no marinos) 0.02 (*)
 Carne de pollo 0.05 (*)
-Ciruelas (incluidas ciruelas deshidratadas) 3,0
+Ciruelas (incluidas ciruelas
+deshidratadas) 3,0
 Despojo comestibles de pollo 0.05 (*)
 Duraznos 7,0
 Frutas pomáceas 5,0
@@ -822,7 +879,8 @@ Arroz pulido (blanco) 1,0
 Arvejas 0,5
 Berenjenas 0,1
 Cacao en grano 0,1
-Carne de mamíferos excepto marinos 0,05 (*) (grasa)
+Carne de mamíferos excepto
+marinos 0,05 (*) (grasa)
 Cebollas, bulbo 0,05 (*)
 Cereales en grano 10
 Cerezas 0,5
@@ -867,18 +925,22 @@ Leche 0,01 (*)
 IDA 0,03 mg/kg de peso corporal
 RESIDUO Fenpropatrin (grasa soluble)
 Carne de aves 0,02 (grasa)
-Despojos comestibles de aves de corral 0,01 (*)
+Despojos comestibles de
+aves de corral 0,01 (*)
 Frutas pomáceas 5
 Huevos 0,01 (*)
 Vacuno, despojos comestibles 0,05
 59.- FENTION
 IDA 0,007 mg/kg de peso corporal
-RESIDUO Suma de Fentión, su análogo oxigenado, sulfóxido y sulfona, expresado como fentión (liposoluble)
+RESIDUO Suma de Fentión, su análogo oxigenado,
+sulfóxido y sulfona, expresado como fentión
+(liposoluble)
 Aceite de oliva 1,0
 Aceitunas 1,0
 Arroz 0,1
 Arroz descascarado 0,05
-Carne de mamíferos distintos a los marinos 2,0 (grasa)
+Carne de mamíferos distintos
+a los marinos 2,0 (grasa)
 Cebollas bulbo 0,1
 Ciruelas, incluidas las
 ciruelas deshidratadas 1,0
@@ -898,8 +960,10 @@ Tomates 0,5
 Uvas 0,5
 60.- FENTIN
 IDA 0,0005 mg/kg de peso corporal
-RESIDUO Fentin, incluyendo estaño inorgánico, di y mono fenilestaño.
-IDA incluye la suma de fentin acetato, cloruro de fentin e hidróxido de estaño.
+RESIDUO Fentin, incluyendo estaño inorgánico,
+di y mono fenilestaño.
+IDA incluye la suma de fentin acetato, cloruro
+de fentin e hidróxido de estaño.
 Arroz 0,1 (*)
 Lúpulo deshidratado 0,5
 Papas 0,1
@@ -928,7 +992,8 @@ Apio 2,0
 Arvejas 0,1
 Bayas y otras frutas pequeñas 1,0
 Brócolis 2,0
-Carne, de mamíferos distintos a los marinos 1,0 (grasa)
+Carne, de mamíferos distintos
+a los marinos 1,0 (grasa)
 Cereales en grano 2,0
 Cerezas 2,0
 Coliflor 2,0
@@ -977,13 +1042,14 @@ Frutillas 20
 Pepinos ensalada 2,0
 66.- FOSFAMIDON
 IDA 0,0005 mg/kg de peso corporal
-RESIDUO Suma de fosfamidon (isómeros E- y Z-) y de N- desetil -fosfamidon (isómeros E- y Z-).
+RESIDUO Suma de fosfamidon (isómeros E- y Z-)
+y de N- desetil -fosfamidon (isómeros E- y Z-).
 Arvejas 0,2
 Brócoli 0,2
 Cereales en grano 0,1
 Cerezas 0,2
-Ciruelas, incluidas las ciruelas
-deshidratadas 0,2
+Ciruelas, incluidas las
+ciruelas deshidratadas 0,2
 Duraznos 0,2
 Espinacas 0,2
 Frutilla 0,2
@@ -1001,8 +1067,10 @@ Tomates 0,1
 Zanahorias 0,2
 67.- FOSFURO DE HIDROGENO
 IDA NO NECESARIO
-RESIDUO Todos los fosfuros, expresados como fosfuro de hidrógeno.
-Las buenas prácticas de uso debieran asegurar que no haya residuos al momento del consumo.
+RESIDUO Todos los fosfuros, expresados como
+fosfuro de hidrógeno.
+Las buenas prácticas de uso debieran asegurar
+que no haya residuos al momento del consumo.
 Cacao en grano 0,01
 Cereales en grano 0,1
 Especias 0,01
@@ -1012,7 +1080,8 @@ Maní 0,01
 Nueces 0,01
 68.- FOSMET
 IDA 0,01 mg/kg de peso corporal
-RESIDUO Suma de fosmet y su análogo oxigenado (liposoluble).
+RESIDUO Suma de fosmet y su análogo
+oxigenado (liposoluble).
 Arándano 10
 Arvejas 0,2
 Arvejas secas 0,02 (*)
@@ -1073,18 +1142,7 @@ Cereales en grano 0,1 (*)
 Melones 5,0
 Papas 0,1 (*)
 Piña 0,1 (*)
-72.- HEPTACLORO
-IDA 0,0001 mg/kg de peso corporal
-RESIDUO Suma de heptacloro y epóxido de heptacloro.
-Aceite de soya, refinado 0.02
-Aceite de soya, sin refinar 0.5
-Carne de aves 0.2 (grasa)
-Carne de mamíferos, excepto marinos 0.2 (grasa)
-Cereales en grano 0.02
-Frutos cítricos 0.01
-Huevos 0.05
-Leche 0.006
-Piña 0.01
+72.- ELIMINADO
 73.- HEXACONAZOL
 IDA 0,005 mg/kg de peso corporal
 RESIDUO Hexaconazol
@@ -1094,7 +1152,10 @@ Plátanos 0.1
 Uvas 0.1
 74.- HIDRACIDA MALEICA
 IDA 0,3 mg/kg de peso corporal
-RESIDUO Suma de hidracida maleica libre y conjugada, expresada como hidracida maleica. Basado en sal de Na o K, pura el 99,9%, y que no contenga más de 1 mg de hidracina.
+RESIDUO Suma de hidracida maleica libre y
+conjugada, expresada como hidracida maleica.
+Basado en sal de Na o K, pura el 99,9%, y que
+no contenga más de 1 mg de hidracina.
 Cebolla, bulbo 15
 Papas 50
 75.- IMAZALIL
@@ -1118,9 +1179,11 @@ Tomates 5,0
 Uvas 10
 77.- ISOFENFOS
 IDA 0,001 mg/kg de peso corporal
-RESIDUO Suma de isofenfos y su oxígeno derivado (liposoluble).
+RESIDUO Suma de isofenfos y su oxígeno
+derivado (liposoluble).
 Apio 0,02 (*)
-Carne, de mamíferos excepto marinos 0,02 (*) (grasa)
+Carne, de mamíferos excepto
+marinos 0,02 (*) (grasa)
 Cebollas bulbo 0,1
 Frutos cítricos 2,0
 Hortalizas del género Brassica 0,1
@@ -1129,14 +1192,7 @@ Maíz 0,02
 Maíz dulce 0,02 (*)
 Papas 0,1
 Plátano 0,02 (*)
-78.- LINDANO
-IDA 0,008 mg/kg de peso corporal
-RESIDUO Gama - HCH (liposoluble)
-Carne de vacuno, porcino y ovino 2,0 (grasa)
-Carnes de ave 0,7 (grasa)
-Cereales en grano 0,5
-Huevos 0,1
-Leche 0,01
+78.- ELIMINADO
 79.- MALATION
 IDA 0,02 mg/kg de peso corporal
 RESIDUO Malation
@@ -1148,8 +1204,8 @@ Berenjenas 0.5
 Brócoli 5,0
 Cereales en grano 8,0
 Cerezas 6,0
-Ciruelas, incluidas las ciruelas
-deshidratadas 6,0
+Ciruelas, incluidas las
+ciruelas deshidratadas 6,0
 Coliflor 0,5
 Duraznos 6,0
 Espinacas 8,0
@@ -1193,28 +1249,7 @@ Carne de aves 0,01 (*) (grasa)
 Huevos 0,01 (*)
 Leche 0,01 (*)
 Vacuno despojos comestibles 0,01 (*)
-83.- MEVINFOS
-IDA 0,0008 mg/kg de peso corporal
-RESIDUO Suma de cis y trans mevinfos
-Cebollas bulbo 0,1
-Cerezas 1,0
-Damascos 0,2
-Duraznos 0,5
-Espinacas 0,5
-Frutos cítricos 0,2
-Lechugas 0,5
-Manzanas 0,5
-Melones 0,05
-Papas 0,1
-Peras 0,2
-Pepinos ensalada 0,2
-Porotos verdes 0,1
-Repollo de Bruselas 1,0
-Repollo 1,0
-Frutillas 1,0
-Tomates 0,2
-Uvas 0,5
-Zanahorias 0,1
+83.- ELIMINADO
 84.- METALAXIL
 IDA 0,03 mg/kg de peso corporal
 RESIDUO Metalaxil.
@@ -1247,7 +1282,8 @@ Zanahorias 0,05 (*)
 85.- METAMIDOFOS
 IDA 0,004 mg/kg de peso corporal
 RESIDUO Metamidofos
-El metamidofos es un metabolito del (95) acefato para el que se recomiendan LMR separados.
+El metamidofos es un metabolito del (95) acefato
+para el que se recomiendan LMR separados.
 Apio 1,0
 Carne de caprino 0,01 (*)
 Carne de ovino 0.01 (*)
@@ -1270,7 +1306,8 @@ Aceitunas 1,0
 Arvejas 0,1
 Caprino, despojos comestibles 0,02 (*)
 Carne de caprino 0,02 (*)
-Carne de vacuno, porcino y ovino 0,02 (*)
+Carne de vacuno, porcino y
+ovino 0,02 (*)
 Carne de aves 0.02 (*)
 Cebollas, bulbo 0,1
 Cerezas 0,2
@@ -1278,7 +1315,8 @@ Ciruelas (incluidas las
 ciruelas deshidratadas) 0,2
 Despojos comestibles
 (vacuno, porcino y ovino) 0,02 (*)
-Despojos comestibles de aves de corral 0.02 (*)
+Despojos comestibles de aves
+de corral 0.02 (*)
 Duraznos 0,2
 Grasa de caprino 0,02 (*)
 Grasa de cerdo 0,02 (*)
@@ -1303,11 +1341,13 @@ Tomate 0.1
 Uvas 0,2
 87.- METIOCARB
 IDA 0,001 mg/kg de peso corporal
-RESIDUO Suma de metiocarb, su sulfóxido y sulfona, expresada como metiocarb.
+RESIDUO Suma de metiocarb, su sulfóxido y
+sulfona, expresada como metiocarb.
 Alcachofas 0,05 (*)
 Brócolis 0,2
 Carne de aves 0,05 (*)
-Carne, de mamíferos distintos a los marinos 0,05 (*)
+Carne, de mamíferos distintos
+a los marinos 0,05 (*)
 Cereales en grano 0,05 (*)
 Coliflor 0,2
 Frutos cítricos 0,05 (*)
@@ -1323,14 +1363,18 @@ RESIDUO Veáse ditiocarbamatos
 Veáse compuestos afines
 89.- METOMILO
 IDA 0,03 mg/kg de peso corporal
-RESIDUO Suma de metomilo y hidroxitioacetimidato de metilo (''metomilo oxima''), expresada como metomilo.
-Los LMR relacionados con metomilo y (154) tiodicarb se han reunido en una sola lista.
+RESIDUO Suma de metomilo y hidroxitioacetimidato
+de metilo ("metomilo oxima"), expresada como
+metomilo.
+Los LMR relacionados con metomilo y (154)
+tiodicarb se han reunido en una sola lista.
 Apio 2,0
 Arvejas 5,0
 Arvejas desgranadas 0,5
 Avena 0,5
 Berenjenas 0,2
-Carne (de mamíferos distintos a los marinos)0,02 (*)
+Carne (de mamíferos distintos
+a los marinos) 0,02 (*)
 Cebollas, bulbos 0,2
 Coliflor 2,0
 Duraznos 5,0
@@ -1359,7 +1403,8 @@ Uvas 5,0
 90.- METOPRENO
 IDA 0,1 mg/kg de peso corporal
 RESIDUO Metopreno
-Carne, de mamíferos distintos que marinos 0,2
+Carne, de mamíferos distintos
+que marinos 0,2
 Cereales en grano 5,0
 Harina de trigo 2,0
 Huevos 0,05
@@ -1371,7 +1416,8 @@ RESIDUO Micobutanil
 Carne de aves 0.01 (*)
 Carne de vacuno 0.01 (*)
 Ciruelas 0.5
-Despojos comestibles de aves de corral 0.01 (*)
+Despojos comestibles de
+aves de corral 0.01 (*)
 Huevos 0.01 (*)
 Leche de vaca 0.01 (*)
 Vacuno, despojos comestibles 0.01 (*)
@@ -1383,7 +1429,8 @@ Carne de aves 0,02 (*)
 Carne de caprino 0,02 (*)
 Carne de vacuno, porcino, ovino 0,02 (*)
 Cebollas bulbo 0,1
-Despojos comestibles (vacuno, porcino) 0,02 (*)
+Despojos comestibles
+(vacuno, porcino) 0,02 (*)
 Huevos 0,02 (*)
 Leche 0,002 (*)
 Maíz 0,05 (*)
@@ -1392,7 +1439,9 @@ Porotos verdes 0,2
 Productos lácteos 0,02 (*)
 93.- OXAMILO
 IDA 0,03 mg/kg de peso corporal
-RESIDUO Suma de oxamilo y 2-hidroximino-N,N-dimetil-2- (metiltio)acetamida (''oxamilo oxima), expresada como oxamilo.
+RESIDUO Suma de oxamilo y 2-hidroximino-
+N,N-dimetil-2-(metiltio)acetamida ("oxamilo
+oxima), expresada como oxamilo.
 Apio 5,0
 Cebollas bulbo 0,05 (*)
 Frutos cítricos 5,0
@@ -1414,9 +1463,12 @@ RESIDUO Paclobutrazol
 Frutas de carozo 0.05
 Manzanas 0.5
 95.- PARAQUAT
-IDA 0,004 mg de catión de paraquat/kg de peso corporal
-RESIDUO Catión de paraquat (disponible normalmente como dicloruro).
-La IDA y los LMR se basan en los datos relativos al uso de dicloruro de paraquat.
+IDA 0,004 mg de catión de paraquat/kg de peso
+corporal
+RESIDUO Catión de paraquat (disponible normalmente
+como dicloruro).
+La IDA y los LMR se basan en los datos relativos
+al uso de dicloruro de paraquat.
 Aceite de maravilla 0,05 (*)
 Aceitunas 1,0
 Arroz 10
@@ -1434,27 +1486,8 @@ Papas 0,2
 Riñones de porcino 0,5
 Riñones de vacuno 0,5
 Semilla de maravilla 2,0
-96.- PARATION
-IDA 0,005 mg/kg de peso corporal
-RESIDUO Paration etilo
-Aceite de oliva 2,0
-Aceitunas 0,5
-Damascos 1,0
-Duraznos 1,0
-Limón 0,5
-Mandarina 0,5
-Naranjas 0,5
-Papas 0,05 (*)
-Puerro 0,05
-97.- PARATION - METILO
-IDA 0,02 mg/kg de peso corporal
-RESIDUO Paration-metilo
-Cerezas 0,01 (*)
-Ciruelas (incluidas ciruelas deshidratadas) 0,01 (*)
-Frambuesas 0,01 (*)
-Hortalizas del género Brassica 0,2
-Lúpulo deshidratado 0,05 (*)
-Uva 0,01
+96.- ELIMINADO
+97.- ELIMINADO
 98.- PENCONAZOL
 IDA 0,03 mg/kg de peso corporal
 RESIDUO Penconazol
@@ -1468,10 +1501,14 @@ Nectarines 0,1
 Vacuno, despojos comestibles 0,05 (*)
 99.- PERMETRINA
 IDA 0,05 mg/kg de peso corporal
-RESIDUO Permetrina (suma de los isómeros) (liposolubles).
-La IDA se refiere solamente a las sustancias nominales 40% cis-, 60% trans- y 25% cis-, 75% trans-.
+RESIDUO Permetrina (suma de los isómeros)
+(liposolubles).
+La IDA se refiere solamente a las sustancias
+nominales 40% cis-, 60% trans- y 25% cis-,
+75% trans-.
 Aceite comestible de maravilla 1,0
-Aceite de semilla de maravilla sin refinar 1,0
+Aceite de semilla de maravilla
+sin refinar 1,0
 Aceite de soya sin refinar 0,1
 Aceitunas 1,0
 Almendras 0,1
@@ -1480,7 +1517,8 @@ Arvejas desgranadas 0,1
 Berenjenas 1,0
 Brócolis 2,0
 Carne de aves 0,1
-Carne, de mamíferos distintos a los marinos 1,0
+Carne, de mamíferos distintos
+a los marinos 1,0
 Cereales en grano 2,0
 Champiñones 0,1
 Coliflor 0,5
@@ -1523,7 +1561,10 @@ Pepinos ensalada 0,1
 Repollo de Bruselas 0,1
 Zanahorias 0,2
 IDA 0,04 mg/kg de peso corporal
-RESIDUO Suma de piretrinas I y II, cinerinas I y II, y jasmolinas I y II, determinada previa calibración según la norma internacional para el pelitre.
+RESIDUO Suma de piretrinas I y II, cinerinas
+I y II, y jasmolinas I y II, determinada previa
+calibración según la norma internacional para
+el pelitre.
 Cereales en grano 3,0
 Frutas deshidratadas 1,0
 Hortalizas deshidratadas 1,0
@@ -1532,12 +1573,15 @@ Pescado deshidratado 3,0
 Semillas oleaginosas 1,0
 102.- PIRIMICARB
 IDA 0,02 mg/kg de peso corporal
-RESIDUO Suma de pirimicarb, demitilpirimicarb y N-formil- (metilamina) análogo (desmetilformamido-pirimicarb).
+RESIDUO Suma de pirimicarb, demitilpirimicarb
+y N-formil- (metilamina) análogo
+(desmetilformamido-pirimicarb).
 Apio 1,0
 Arvejas 0,2
 Berenjenas 1,0
 Brócolis 1,0
-Carne de mamíferos, distintos marinos 0,05 (*)
+Carne de mamíferos, distintos
+marinos 0,05 (*)
 Cebollas bulbo 0,5
 Ciruelas, incluidas las
 ciruelas deshidratadas 0,5
@@ -1546,7 +1590,8 @@ Duraznos 0,5
 Espinacas 1,0
 Frambuesas 0,5
 Frutas pomáceas 1,0
-Frutos cítricos, excepto naranjas 0,05 (*)
+Frutos cítricos, excepto
+naranjas 0,05 (*)
 Huevos 0,05 (*)
 Leches 0,05 (*)
 Lechuga 1,0
@@ -1573,7 +1618,8 @@ Arvejas 0,05 (*)
 Carne (de mamíferos no marinos) 0,05 (*)
 Cereales en grano 10
 Cerezas 2,0
-Ciruelas (incluidas las ciruelas pasas) 2,0
+Ciruelas (incluidas las
+ciruelas pasas) 2,0
 Dátiles desecados y confitados 0,5
 Harina de trigo 2,0
 Harina integral de Centeno 5,0
@@ -1602,7 +1648,9 @@ Tomates 5,0
 Uvas 5,0
 105.- PROCLORAZ
 IDA 0,01 mg/kg de peso corporal
-RESIDUO Suma de procloraz y sus metabolitos que contienen la fracción 2,4,6 triclorofenol, expresada como procloraz.
+RESIDUO Suma de procloraz y sus metabolitos
+que contienen la fracción 2,4,6 triclorofenol,
+expresada como procloraz.
 Carne de vacuno 0,1 (*)
 Grasa de vacuno 0,5
 Leche 0,1 (*)
@@ -1633,7 +1681,8 @@ Tomates 1,0
 IDA 0,15 mg/kg de peso corporal
 RESIDUO Propargita (liposoluble)
 Almendras 0,1 (*)
-Carne (mamíferos diferentes de marinos) 0,1 (* grasa)
+Carne (mamíferos diferentes
+de marinos) 0,1 (* grasa)
 Carne de aves 0,1 (* grasa)
 Ciruelas, incluidas las
 ciruelas deshidratadas 7,0
@@ -1664,7 +1713,8 @@ IDA 0,04 mg/kg de peso corporal
 RESIDUO Propiconazol
 Almendras 0,05
 Carne de ave 0,05 (*)
-Carne de mamíferos excepto marinos 0,05 (*)
+Carne de mamíferos excepto
+marinos 0,05 (*)
 Despojos comestibles mamíferos 0,05
 Fruta de carozo 1,0
 Huevos 0,05 (*)
@@ -1679,7 +1729,8 @@ IDA 0,006 mg/kg de peso corporal
 RESIDUO Quinometionato
 Almendras 0,1
 Caqui 0,05
-Carne (de mamífero excepto marinos) 0,05 (*)
+Carne (de mamífero excepto
+marinos) 0,05 (*)
 Cereales en grano 0,1
 Frutilla 0,2
 Frutos cítricos 0,5
@@ -1692,7 +1743,9 @@ Sandía 0,02
 Uvas 0,1
 111.- QUINTOCENO
 IDA 0,01 mg/kg de peso corporal
-RESIDUO Suma de quintoceno, pentacloroanilina y metil pentaclorofenil sulfide, expresado como quintoceno.
+RESIDUO Suma de quintoceno, pentacloroanilina
+y metil pentaclorofenil sulfide, expresado
+como quintoceno.
 Brócolis 0,02
 Lechugas 3,0
 Maní 2,0
@@ -1708,7 +1761,9 @@ RESIDUO Tecnaceno
 Lechugas arrepollada 2,0
 113.- TERBUFOS
 IDA 0,0002 mg/kg de peso corporal
-RESIDUO Suma de terbufos su análogo oxigenado y sus sulfóxidos y sulfonas, expresadas como terbufos.
+RESIDUO Suma de terbufos su análogo oxigenado y
+sus sulfóxidos y sulfonas, expresadas como
+terbufos.
 Carne de pollo 0,05 (*)
 Carne de vacuno 0,05 (*)
 Despojos comestibles de pollo 0,05 (*)
@@ -1721,8 +1776,11 @@ Plátanos 0,05
 Vacuno, despojos comestibles 0,05 (*)
 114.- TIABENDAZOL
 IDA 0,1 mg/kg de peso corporal
-RESIDUO Tiabendazol o, en el caso de productos de origen animal, la suma de tiabendazol y 5-hidroxitiabendazol.
-Carne de vacuno, equino y porcino 0,1 (*)
+RESIDUO Tiabendazol o, en el caso de productos
+de origen animal, la suma de tiabendazol y
+5-hidroxitiabendazol.
+Carne de vacuno, equino y
+porcino 0,1 (*)
 Cebollas bulbo 0,1
 Cereales en grano 0,2
 Despojos comestibles
@@ -1738,7 +1796,9 @@ Pulpa de remolacha deshidratada 5,0
 Tomates 2,0
 115.- TIODICARB
 IDA 0,03 mg/kg de peso corporal
-RESIDUO Suma de tiodicarb, metomilo y metil- hidroxitioacetimidato (''metomilo oxima''), expresada como tiodicarb.
+RESIDUO Suma de tiodicarb, metomilo y metil-
+hidroxitioacetimidato ("metomilo oxima"),
+expresada como tiodicarb.
 Véase compuestos afines.
 116.- TIOFANATO-METILO
 IDA 0,02 mg/kg de peso corporal
@@ -1753,7 +1813,8 @@ Durazno 10
 Frambuesas 5,0
 Frutillas 5,0
 Frutos cítrico 10
-Hojas o coronas de remolacha azucarera 5,0
+Hojas o coronas de remolacha
+azucarera 5,0
 Lechugas 5,0
 Manzana 5,0
 Peras 5,0
@@ -1762,7 +1823,8 @@ Uvas 10
 Zanahoria 5,0
 117.- TIOMETON
 IDA 0,003 mg/kg de peso corporal
-RESIDUO Suma de tiometon, su sulfóxido y sulfona como tiometon.
+RESIDUO Suma de tiometon, su sulfóxido y
+sulfona como tiometon.
 Apio 0,5
 Arveja 0,5
 Berenjenas 0,5
@@ -1803,11 +1865,14 @@ Uvas 0,5
 120.- TRIADIMENOL
 IDA 0,05 mg/kg de peso corporal
 RESIDUO Triadimenol
-Los límites tienen en cuenta los residuos de triadimenol resultantes del uso del triadimefon y/o del triadimenol.
-Datos de residuos que derivan del uso de: TF= triadimefon;
-TN= triadimenol.
+Los límites tienen en cuenta los residuos de
+triadimenol resultantes del uso del triadimefon
+y/o del triadimenol. Datos de residuos que
+derivan del uso de: TF= triadimefon; TN=
+triadimenol.
 Carne de aves 0,05 (*)
-Carne de mamíferos excepto marinos 0,05 (*)
+Carne de mamíferos excepto
+marinos 0,05 (*)
 Huevos 0,05 (*)
 Leche 0,01 (*)
 121.- TRIAZOFOS
@@ -1828,7 +1893,8 @@ Repollo de Bruselas 0,1
 Repollo 0,1
 122.- TRIFORINA
 IDA 0,02 mg/kg de peso corporal
-RESIDUO Determinado como hidrato de cloral y expresado como triforina.
+RESIDUO Determinado como hidrato de cloral y
+expresado como triforina.
 Arándanos 1,0
 Cereales en grano 0,1
 Cerezas 2,0
@@ -1836,14 +1902,16 @@ Ciruelas, incluidas
 las ciruelas deshidratadas 2,0
 Duraznos 5,0
 Frutillas 1,0
-Hortalizas de fruto, cucurbitáceas 0,5
+Hortalizas de fruto,
+cucurbitáceas 0,5
 Manzanas 2,0
 Porotos verdes 1,0
 Repollo de Bruselas 0,2
 Tomate 0,5
 123.- VAMIDOTION
 IDA 0,008 mg/kg de peso corporal
-RESIDUO Suma de vamidotion, su sulfóxido y sulfona, expresada como vamidotion.
+RESIDUO Suma de vamidotion, su sulfóxido y
+sulfona, expresada como vamidotion.
 Arroz descascarado 0,2
 Cereales en grano 0,2
 Durazno 0,5
@@ -1851,7 +1919,9 @@ Frutas pomáceas 1
 Uvas 0,5
 124. VINCLOZOLIN
 IDA 0,07 mg/kg de peso corporal
-RESIDUO Suma de vinclozolin y de todos los metabolitos que contienen la fracción 3,5 dicloroanilina, expresada como vinclozolin.
+RESIDUO Suma de vinclozolin y de todos los
+metabolitos que contienen la fracción 3,5
+dicloroanilina, expresada como vinclozolin.
 Arvejas 1,0
 Arándano 5,0
 Carne de pollo 0,05 (*)
@@ -1876,6 +1946,104 @@ Porotos verdes 2,0
 Repollos 1,0
 Tomates 3,0
 Uvas 5,0
+(*) En el límite de determinación o próximo al mismo.
+II.- Límite Máximo de Residuos Extraños (LMRE):
+1.- ALDRIN y DIELDRIN
+IDA 0,0001 mg/kg de peso corporal
+RESIDUO Suma de aldrin y dieldrin (liposoluble)
+LMRE
+Carne de mamíferos, excepto
+marinos 0,2 (grasa)
+Cereales en grano 0,02
+Huevos 0,1
+Leches 0,006
+2.- CLORDANO
+IDA 0,0005 mg/kg de peso corporal
+RESIDUO Suma de cis y trans clordano
+Aceite de soya refinado 0,02
+Aceite de soya sin refinar 0,05
+Almendras 0,02
+Arroz pulido (blanco) 0,02
+Carne de aves 0,5 (grasa)
+Carne de mamíferos, excepto
+marinos 0,05 (grasa)
+Frutas y hortalizas 0,02 (*)
+Huevos 0,02
+Leche 0,002
+Maíz 0,02
+Nueces 0,02
+3.- DDT
+IDA 0,02 mg/kg de peso corporal
+RESIDUO Suma de DDE, DDD Y DDT
+Carne de mamíferos, excepto
+marinos 5,0 (grasa)
+Cereales en grano 0,1
+4.- HEPTACLORO
+IDA 0,0001 mg/kg de peso corporal
+RESIDUO Suma de heptacloro y epóxido
+de heptacloro
+Aceite de soya, refinado 0,02
+Aceite de soya, sin refinar 0,5
+Carne de aves 0,2 (grasa)
+Carne de mamíferos, excepto
+marinos 0,2 (grasa)
+Cereales en grano 0,02
+Frutos cítricos 0,01
+Huevos 0,05
+Leche 0,006
+Piña 0,01
+5.- LINDANO
+IDA 0,008 mg/kg de peso corporal
+RESIDUO Gama-HCH (liposoluble)
+Carne de vacuno, porcino y ovino 2,0 (grasa)
+Carne de ave 0,7 (grasa)
+Cereales en grano 0,5
+Huevos 0,1
+Leche 0,01
+6.- MEVINFOS
+IDA 0,0008 mg/kg de peso corporal
+RESIDUO Suma de cis y trans mevinfos
+Cebollas bulbo 0,1
+Cerezas 1,0
+Damascos 0,2
+Duraznos 0,5
+Espinacas 0,5
+Frutos cítricos 0,2
+Lechugas 0,5
+Manzanas 0,5
+Melones 0,05
+Papas 0,1
+Peras 0,2
+Pepinos ensalada 0,2
+Porotos verdes 0,1
+Repollo de Bruselas 1,0
+Repollo 1,0
+Frutillas 1,0
+Tomates 0,2
+Uvas 0,5
+Zanahorias 0,1
+7.- PARATION
+IDA 0,005 mg/kg de peso corporal
+RESIDUO Paration etilo
+Aceite de oliva 2,0
+Aceitunas 0,5
+Damascos 1,0
+Duraznos 1,0
+Limón 0,5
+Mandarina 0,5
+Naranjas 0,5
+Papas 0,05 (*)
+Puerro 0,05
+8.- PARATION-METILO
+IDA 0,02 mg/kg de peso corporal
+RESIDUO Paration-metilo
+Cerezas 0,01 (*)
+Ciruelas (incluidas ciruelas
+deshidratadas) 0,01 (*)
+Frambuesas 0,01 (*)
+Hortalizas del género Brassica 0,2
+Lúpulo deshidratado 0,05 (*)
+Uva 0,01
 (*) En el límite de determinación o próximo al mismo.
 2º.- Estas disposiciones no obstan el cumplimiento de prohibiciones específicas de uso para determinados plaguicidas que puedan dictar las autoridades competentes.
 3º.- Estas normas no son aplicables para comercio exterior de alimentos, el cual se regirá por las condiciones que en la materia acuerden el exportador nacional y el importador extranjero.
