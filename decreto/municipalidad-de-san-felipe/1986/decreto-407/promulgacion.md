@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional V Región, Gobernación Provincial, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- Sergio Jorquera Darricades, Alcalde.- Mario Vivanco Pino, Secretario Municipal.
