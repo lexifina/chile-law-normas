@@ -1,0 +1,1 @@
+1° Prorrógase en los términos actualmente vigentes, el funcionamiento de la Comisión Técnica Asesora y de su Secretaría Ejecutiva, creada por el Decreto Supremo N° 296, del 21 de diciembre de 1993, del Ministerio de Minería, radicada en la Comisión Chilena del Cobre, por un período de dos años a contar del 21 de diciembre de 1995.
