@@ -1,0 +1,1 @@
+Artículo Quinto: El titular del permiso o concesión deberá entregar una guía a cada camión que se despache con áridos extraídos. Ningún camión podrá circular cargado de áridos dentro de la Comuna de Mariquina, sin contar con dicho documento.
