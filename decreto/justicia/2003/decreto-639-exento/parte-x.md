@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia Nº 549, de 6 de junio de 2002, que aprobó concesión de personalidad jurídica a la entidad denominada "Club de Leones de Loncoche", en el sentido de establecer que su domicilio se encuentra ubicado en la provincia de Cautín, Novena Región de la Araucanía.
