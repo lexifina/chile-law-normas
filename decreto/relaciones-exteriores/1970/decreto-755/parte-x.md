@@ -1,0 +1,1 @@
+Reemplázase en el inciso segundo del artículo 1º, del decreto supremo de Relaciones Exteriores Nº 403, de 18 de Junio de 1968, la suma de "US$ 1.500 (un mil quinientos dólares)", por la suma de "US$ 2.500 (dos mil quinientos dólares)".
