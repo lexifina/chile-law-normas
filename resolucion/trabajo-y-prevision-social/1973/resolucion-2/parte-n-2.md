@@ -1,0 +1,1 @@
+2º.- Durante la vigencia de esta resolución no podrán promoverse conflictos colectivos de carácter económico social para modificar las condiciones de trabajo y remuneraciones acordadas en ella, no pudiendo pactarse ni pagarse condiciones de trabajo y remuneraciones inferiores a las aquí señaladas.

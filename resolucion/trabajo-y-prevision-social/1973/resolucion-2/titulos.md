@@ -1,0 +1,1 @@
+5º.- Aquellos beneficios, conquistas, regalías, garantías y/o condiciones de trabajo no consultados en la presente resolución o que sean de monto superior a las aquí establecidas, subsistirán, se mantendrán y regirán hasta el 31 de Enero de 1974.
