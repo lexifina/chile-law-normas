@@ -1,0 +1,3 @@
+PONE TERMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ATACAMA
+Núm. 143.- Santiago, 2 de junio de 2003.- Vistos: Lo solicitado a través de Ord. Nº 2.388 de 2003, de la Directora del Servicio de Salud Atacama, lo dispuesto en el artículo 75 de la ley Nº 18.834; lo establecido en el artículo 18º del decreto supremo Nº 42 de 1986 del Ministerio de Salud, y lo señalado en el Nº 108 del artículo 1 del decreto supremo Nº 654 del Ministerio del Interior, y teniendo presente las facultades que me confieren los artículos 24, 32 Nº 8 y Nº 12 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
