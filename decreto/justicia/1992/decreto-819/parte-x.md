@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda para la Conservación y Aprovechamiento de los Recursos Naturales" "COAREN", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de octubre de 1991 y 05 de junio de 1992, otorgadas ante el Notario Publico de Santiago, don Juan Ricardo San Martín Urrejola.
