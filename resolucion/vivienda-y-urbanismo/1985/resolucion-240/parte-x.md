@@ -1,0 +1,1 @@
+1°.- Declárase aplicable al Segundo llamado extraordinario de postulantes para el Sistema de Ahorro y Financiamiento de la Vivienda, efectuado por resolución exenta No. 2.030, de este Ministerio, de 1985, las disposiciones, tablas, valores y procedimientos contenidos en la resolución No. 202, de este Ministerio, de 1985.
