@@ -1,0 +1,1 @@
+Modifícase el Decreto de Hacienda No. 37, de 13 de Enero de 1986, que declara Oficial la Exposición de equipos que se realizará conjuntamente con la Convención Informática SOFTEL'86, en el sentido de dejar establecido que dichos eventos se realizarán entre el 18 y el 22 de Agosto de 1986 y no entre las fechas allí señaladas.
