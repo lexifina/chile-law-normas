@@ -1,0 +1,1 @@
+Por resolución N° 838, de 16 de Diciembre de 1985, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Procesadora de Productos Marinos Limitada, "Procemar Limitada", para instalar y operar un centro productor de semillas de ostión del norte, en la localidad de Caleta Quiane, Comuna y Provincia de Arica, Ia. Región.
