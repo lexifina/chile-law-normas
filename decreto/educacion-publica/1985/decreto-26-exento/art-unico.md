@@ -1,0 +1,1 @@
+Artículo único.- Modíficase el decreto evento Nº 139 de 20 de Julio de 1983 en el sentido de que se aprueba nuevo texto del Reglamento a que se refiere el artículo 6º del DFL Nº 5 de 1981, presentado por el Instituto Profesional de Estudios Superiores "Blas Cañas".
