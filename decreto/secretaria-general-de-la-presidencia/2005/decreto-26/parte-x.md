@@ -1,0 +1,1 @@
+1.- Desígnase a D. Pedro García Aspillaga, RUT Nº 8.352.912-1, como Ministro Secretario General de la Presidencia, Subrogante, a contar desde el 12 y hasta el 20 de febrero de 2005, ambas fechas inclusive.
