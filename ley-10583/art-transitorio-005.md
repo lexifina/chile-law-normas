@@ -1,0 +1,1 @@
+Artículo 5.o La Municipalidad de Santiago pondrá a disposición de la Dirección de Pavimentación de Santiago, a título de préstamo, los fondos necesarios para otorgar al personal de esta repartición los beneficios contemplados en la presente ley.
