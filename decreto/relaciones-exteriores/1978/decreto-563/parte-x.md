@@ -1,0 +1,2 @@
+1.- Apruébase el Programa Ejecutivo acordado entre el Gobierno de la República de Chile y el Gobierno de la República Arabe de Egipto, en El Cairo, con fecha 6 de Diciembre de 1977, en cumplimiento de lo dispuesto en el Convenio Cultural celebrado entre ambos países el 27 de Abril de 1960.
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial del texto de este Acuerdo.
