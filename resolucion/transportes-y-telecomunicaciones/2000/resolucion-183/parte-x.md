@@ -1,0 +1,2 @@
+1) Modifícase el anexo del contrato Ad-Referéndum para la prestación de servicios de revisión técnica suscrito por el concesionario Sociedad Touring Club Limitada en el sentido de autorizar el alza de la tarifa TBI que quedará establecido en 0.258 UTM y la tarifa TB2 en 0.082 UTM.
+2) La modificación aprobada pasará a formar parte integrante del anexo que se adjunta al respectivo contrato Ad-Referéndum como del contenido de este último.
