@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 39 (V. y U.), de 1996, en el sentido de reemplazar en el artículo 2º la expresión "talleres laborales y centros de capacitación.", por la locución "talleres laborales, centros de capacitación y edificaciones destinadas al culto.".
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
