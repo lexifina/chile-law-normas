@@ -1,0 +1,1 @@
+Artículo 3.o La diferencia del mayor aumento de sueldos que, en conformidad a la Ley Orgánica de la Caja Nacional de Empleados Públicos y Periodistas, deba percibir esta institución, se pagará en tres mensualidades.
