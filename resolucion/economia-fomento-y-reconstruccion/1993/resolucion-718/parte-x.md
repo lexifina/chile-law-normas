@@ -1,8 +1,0 @@
-Por Resolución N°718 de 20 de Septiembre de 1993 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a EMPRESA PESQUERA AGUAMAR S.A., R.U.T. N°96.517. 870-8, para ampliar actividades pesqueras autorizadas por Resoluciones N°382 y N°913, ambas de 1988, de esta Subsecretaría en orden a ampliar las actividades de procesamiento de su planta ubicada en Sector Chin-Chin Chico, Puerto Montt, X Región, incorporando las líneas de Fresco-refrigerado, Salado y Seco-salado para procesar las mismas especies autorizadas por Resolución N°913, de 1988, de esta Subsecretaría.
-Asimismo, podrá utilizar como materia prima en todas las líneas de elaboración, ya autorizadas, el siguiente recurso hidrobiológico: Salmón del Atlántico.
-Los recursos Salmón del Atlántico, Trucha arco iris, Ostión del norte, Ostra, deberán provenir de centros de cultivo autorizados.
-El recurso Pulpo deberá referirse a individuos mayores de un Kg. de peso.
-El recurso Centolla deberá provenir de zonas no afectas a restricción lo que se acreditará mediante guías de libre tránsito emitidas por el Servicio Nacional de Pesca.
-El abastecimiento del recurso Langostino colorado deberá provenir de las personas debidamente autorizadas.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
-Deniégase la autorización solicitada por la peticionaria para procesar los recursos no mencionados en la presente Resolución, en virtud de los informes, resoluciones y disposiciones legales citadas en Visto.
