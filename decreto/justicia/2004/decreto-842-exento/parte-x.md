@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada " Red de Universidades Regionales Latinoamericanas, (Red Urel)" , con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de julio de 2002, 23 de abril y 5 de septiembre de 2003, otorgadas ante el Notario Público de Osorno, don Oscar Aníbal Henríquez Marino.
