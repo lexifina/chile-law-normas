@@ -1,0 +1,1 @@
+Confiérese el Patrocinio Oficial del Gobierno a la "Feria de Otoño" que se efectuará en el Recinto Ferial de la ciudad de Talca entre los días 7 y 16 de Marzo de 1986, acontecimiento ferial que tendrá por objeto la divulgación y promoción de productos industriales y agrícolas, en general.
