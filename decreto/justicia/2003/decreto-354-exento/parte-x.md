@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Fotografía, Corporación Cultural", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de enero de 2002 y 24 de diciembre de 2002, otorgadas en las Notarías Públicas de Santiago de don Aliro Veloso Muñoz, la primera, y de don Fernando Opazo Larraín, la segunda.
