@@ -1,0 +1,1 @@
+Artículo transitorio.- Otórgase el plazo de un año contado desde la publicación de esta ley, para solicitar los beneficios a que se refiere el artículo 1°, respecto de aquellas personas que no pudieron impetrarlos entre el 13 de Abril de 1977 y la fecha de vigencia de este cuerpo legal.
