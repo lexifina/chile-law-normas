@@ -1,0 +1,6 @@
+# Decreto 437 de 1992, Ministerio de Educación Pública: EXTRACTO DE DECRETO EXENTO N° 437, DE 1992
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=21248&idVersion=1993-04-27>
+- Date: 1993-04-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de abril de 1993 (1993-04-27); publicada en el Diario Oficial el 27 de abril de 1993, promulgada el 21 de diciembre de 1992)
+- Text layer: html
+- Units: 1
