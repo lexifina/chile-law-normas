@@ -1,0 +1,1 @@
+Artículo 12.- Condiciones de seguridad contra incendios. Las condiciones de seguridad contra incendios se regirán por lo señalado en el capítulo 3 de la Ordenanza General de Urbanismo y Construcciones (D.S. 47 de V. y U. de 1992; D.O. 19.05.92.).

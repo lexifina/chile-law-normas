@@ -1,0 +1,1 @@
+Artículo 25. Las calles, pasajes y en general todas las vías públicas del presente Plan Regulador son las actualmente existentes, las cuales mantienen sus anchos entre líneas oficiales con excepción de aquellas en que expresamente se dispone su ensanche o apertura en el artículo 27 y 28 de la presente Ordenanza Local.
