@@ -1,0 +1,8 @@
+Artículo décimo primero: Cada concurso sobre otorgamiento de becas para realizar pasantías o diplomados se iniciará con un llamamiento, el que se publicará en dos periódicos diversos de circulación nacional.
+El llamamiento deberá contener toda la información necesaria para postular en cada caso, con indicación de los plazos y fechas referidos a las diferentes etapas del pro-ceso.
+Las personas o equipos que concursen deberán presentar a su empleador el formulario de postulación, acompañando la suma de antecedentes adicionales que sean exigidos.
+El empleador deberá recibir las postulaciones, asignando a cada cual una determinada prioridad, y remitirlas con el patrocinio adjunto, si fuere el caso, al Servicio de Salud que corresponda, dentro del plazo de cinco días hábiles, contado desde la fecha de su recepción.
+El Servicio de Salud, de acuerdo a criterios de conveniencia locales, deberá asignar a cada postulación una determinada prioridad y enviarla al Secretario Ejecutivo en el plazo de diez días hábiles, contado desde la fecha de su recepción.
+El Secretario Ejecutivo deberá confeccionar un legajo con los antecedentes de cada postulación y redactar una breve minuta informativa a su respecto, hecho lo cual presentará los antecedentes al Comité Asesor de Salud, para su calificación.
+Efectuada que sea la calificación de las postulaciones, se las dispondrá en un listado en orden decreciente, según el puntaje obtenido por cada una de ellas.
+Una vez afinado el procedimiento señalado en el inciso anterior, el Comité Asesor remitirá los legajos de las postulaciones al Ministro de Salud, para su resolución.

@@ -1,0 +1,1 @@
+Artículo décimo sexto: El gasto que demande la aplicación y ejecución de la presente resolución se financiará con cargo al ítem 22 - 17 - 017 - 07 ''Capacitación de Atención Primaria'' del presupuesto de los Servicios de Salud.
