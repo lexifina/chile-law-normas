@@ -1,0 +1,1 @@
+Artículo 3º.- Los concesionarios de servicio público de distribución tendrán un plazo de tres meses, a contar de la publicación de la norma técnica respectiva, para elaborar, tener a disposición de los interesados, e informar a la Superintendencia, los balances a que se refiere el artículo 95.

@@ -1,0 +1,1 @@
+Artículo 13º.- El sistema de información de costos marginales previsto en el inciso 1º del artículo 201 deberá ser implementado por cada CDEC en el plazo de un año, contado desde la vigencia de este reglamento.

@@ -1,0 +1,8 @@
+FIJA REGLAMENTO DE LA LEY GENERAL DE SERVICIOS ELECTRICOS
+Núm. 327.- Santiago, 12 de diciembre de 1997.- Vistos: Lo informado por la Comisión Nacional de Energía, con fecha 21 de noviembre de 1997; lo dispuesto en el Decreto con Fuerza de Ley Nº1, de 1982, del Ministerio de Minería; en el Decreto Supremo Nº 6, de 22 de enero de 1985 en el Decreto Supremo Nº 34, de 08 de Marzo de 1994; la Resolución Nº 55 de 1992, de la Contraloría General de la República, su texto refundido, la Resolución Nº 520 de 1996 y sus modificaciones posteriores; y en uso de las facultades que me confiere el Nº8 del artículo 32º de la Constitución Política de la República, y
+Considerando:
+a) Que la reglamentación complementaria al D.F.L. Nº1 de 1982 del Ministerio de Minería, Ley General de Servicios Eléctricos, actualmente existente es, en gran medida, incompleta y, en parte, superada por los avances tecnológicos;
+b) Que a la fecha no se ha dictado un reglamento que contenga en forma íntegra y completa, las diversas materias normadas en la referida Ley General de Servicios Eléctricos, dificultándose su correcta ejecución y aplicación, y
+c) Que se hace indispensable una reglamentación orgánica que contemple todos los aspectos normados en el D.F.L. Nº 1, de 1982, y derogar así las diversas disposiciones contenidas en normativas dispersas y parciales, tales como los decretos supremos Nº 6, de 1985, Nº 34, de 1994, ambos del Ministerio de Minería; y los decretos supremos Nº 1.280, de 1971, Nº 3.386, de 1935, y Nº 385, de 1934, todos del Ministerio del Interior.
+D e c r e t o:
+Apruébase el siguiente Reglamento de la Ley General de Servicios Eléctricos.
