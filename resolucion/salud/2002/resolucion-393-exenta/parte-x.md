@@ -38,7 +38,8 @@ Selenio mcg 25 17,5
 y frutas confitadas.
 .- Azúcar, miel, jarabe.
 .- Bebidas analcohólicas carbonatadas.
-.- Té, café, hierba mate e infusiones de agrado en base a hierbas aromáticas.
+.- Té, café, hierba mate e infusiones de agrado en
+base a hierbas aromáticas.
 .- Especias, condimentos y salsas.
 .- Encurtidos.
 .- Farináceos para cóctel.
@@ -51,7 +52,7 @@ Esta limitación no será aplicable a los Alimentos para Deportistas regulados e
 .- en la fortificación deberán incluir al menos tres de los nutrientes que a continuación se listan:
 hierro
 vitamina C
-fibra
+SUPRIMIDO
 zinc
 vitamina E
 calcio
