@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Calera de Tango", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 19, con fecha 27 de enero de 2003, ante la Notario Público de San Bernardo, doña Lylian Jacques Parraguez.
