@@ -1,0 +1,1 @@
+Congélase franja afecta a expropiación entre Avda. Membrillar tramo calle Velentín Letelier - calle de servicio Diego de Almagro, proyectada para ejecutar solución de continuidad y solución vial de empalme calle Valentín Letelier con Diego de Almagro existente.
