@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la VIII Región del Bío Bío, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones municipales y archívese.- Mario Julio Carrasco Rimassa, Alcalde.- Emilio Quezada Salamanca, Secretario Municipal.
