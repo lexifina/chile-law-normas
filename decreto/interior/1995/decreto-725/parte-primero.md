@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto la delegación de firma dispuesta en Ministros de Estado por el Presidente de la República en las materias a que se refieren los N°s. 82 y 83 del Artículo 1° del Decreto Supremo N° 654, del Ministerio del Interior, de 17 de Mayo de 1994, publicado en el D.O. de 19 de Mayo de 1994 y sus modificaciones.
