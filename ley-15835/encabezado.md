@@ -1,0 +1,4 @@
+LEY NUM. 15.835
+CONCEDE, POR GRACIA, A DON CARLOS GORNALL STAGNARO, EL DERECHO A RELIQUIDAR SU PENSION DE JUBILACION EN LAS CONDICIONES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
