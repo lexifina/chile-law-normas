@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a doña María Eustaquia Vázquez, madre viuda del capitan don José Ignacio Vial, la pension que el art. 12 de la lei de 22 de Diciembre de 1881 da a la madre viuda de capitan muerto en accion de guerra, de la que gozará con arreglo a la lei.
