@@ -1,0 +1,1 @@
+Intercálase en el inciso 1º, del artículo 1º del Reglamento de Calificaciones, aprobado por decreto Nº 140, de 6 de Febrero, de 1967 y modificado por decretos Nºs. 304 y 825, de 5 de Abril de 1968 y 26 de Agosto de 1970, respectivamente, a continuación de la frase "de Delegaciones Zonales y Asesoría" la siguiente "de Contabilidad y Finanzas".
