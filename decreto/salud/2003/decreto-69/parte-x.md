@@ -1,0 +1,2 @@
+1º.- Establécese el siguiente primer orden de subrogación del cargo de Director del Instituto de Salud Pública de Chile, en caso de ausencia o impedimento del titular: Sra. Pamela Milla Nanjarí, cédula de identidad Nº 7.544.802-3, química farmacéutica, Jefe de Departamento grado 3º EUS del Instituto de Salud Pública de Chile.
+2º.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha del presente decreto, sin esperar su total tramitación.
