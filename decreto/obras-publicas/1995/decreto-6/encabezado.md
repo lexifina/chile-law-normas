@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 48 DE 1994, REGLAMENTO PARA CONTRATACION DE TRABAJOS DE CONSULTORIA
+Núm. 6.- Santiago, 5 de Enero de 1995.- Vistos: Las facultades que me confiere el Art. 32 N° 8 de la Constitución Política de la República de Chile y el Decreto M.O.P. N° 294, de 1984, que fija el texto actualizado, coordinado y sistematizado de la Ley N° 15.840, Orgánica del Ministerio de Obras Públicas, y Considerando: Que es necesario introducir modificaciones al Reglamento para Contratación de Trabajos de Consultoría del Ministerio de Obras Públicas, aprobado por Decreto M.O.P. N° 48, de 28 de Febrero de 1994.
+D e c r e t o:
