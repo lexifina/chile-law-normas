@@ -1,0 +1,3 @@
+1.- Modifícase la resolución Nº1.853, de 1997, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones habilitados para operar en la unidad de pesquería de Sardina española Sardinops sagax y Anchoveta Engraulis ringens, en el Litoral de la I y II Regiones, señaladas en el artículo 1º, letras a) y b) respectivamente, del D.S. Nº354 de 1993, del Ministerio de Economía, Fomento y Reconstrucción, en el área de sus respectivas autorizaciones, en el sentido de incorporar en el numeral 1º, lo siguiente:
+Sociedad Pesquera Langeveld Ltda.: Chacabuco III.
+2.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
