@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese por cuenta de la Corporación Nacional Forestal.- Por orden del Presidente de la República, Renato Gazmuri Schleyer, Subsecretario de Agricultura, Ministro de Agricultura subrogante.- Hernán Brady Roche, General de División, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- María Eugenia Le-Bert A., Jefe Administrativo suplente.
