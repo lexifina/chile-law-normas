@@ -1,0 +1,4 @@
+Artículo segundo: Modifícase el D.S. Nº 235 (V. y U.), de 1985, en la siguiente forma:
+1.- Reemplázase en el inciso noveno de su artículo 5º bis la locución ''que la inscripción de la prohibición que afecta a la vivienda cuya enajenación se autoriza se haya practicado antes del 1º de enero de 1997'', por la expresión ''que haya transcurrido a lo menos un año desde la fecha de la inscripción de la prohibición que afecta a la vivienda cuya enajenación se autoriza''.
+2.- Sustitúyese el inciso sexto de su artículo 20 bis por el siguiente:
+''Será condición determinante para el otorgamiento de las autorizaciones a que se refiere este artículo que haya transcurrido a lo menos un año desde la fecha de la inscripción de la hipoteca y de la prohibición que afecta a la solución habitacional cuya enajenación se autoriza y que el deudor se encuentre al día en el servicio del crédito respectivo.''.
