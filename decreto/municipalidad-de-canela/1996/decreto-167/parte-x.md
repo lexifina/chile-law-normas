@@ -1,1 +1,0 @@
-1.- Apruébase el adelanto de la Vigencia del Reavalúo de Bienes Raíces No Agrícolas de la Comuna de Canela, a partir del primer semestre de 1996, en conformidad con lo establecido en el Art. 2° de la Ley N° 19.380.
