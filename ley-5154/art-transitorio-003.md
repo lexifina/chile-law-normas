@@ -1,0 +1,1 @@
+Art. 3.o El aumento de impuesto territorial a la propiedad agrícola. que establece la presente ley, regirá sólo durante los años 1933 y 1934. Dentro de estos años no podrá procederse al reavalúo general dé la propiedad raíz.
