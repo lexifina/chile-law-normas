@@ -1,0 +1,1 @@
+Anótese, transcríbase a todos los departamentos municipales, Intendencia Regional de Magallanes y Antártica Chilena, ordénese las publicaciones legales correspondientes y, hecho, archívese.- Patricio Andrade Yáñez, Alcalde (S).- Maritza Vera Peña, Secretaria Municipal (S).
