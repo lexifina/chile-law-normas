@@ -1,0 +1,5 @@
+Cursa decreto Nº 378, de 1998, del Ministerio de Economía, Fomento y Reconstrucción y se refiere a presentaciones de las sociedades Agrícola y Ganadera El Sobrante y otras, Transelec S.A., y de los señores Miguel Chubretovic Marín, Jorge Ovalle Quiroz, Alejandro Silva Lefevre, Rafael Romeo Orroño y otros
+Núm. 42.919.- Santiago, 19 de noviembre de 1998.- La Contraloría General ha dado curso al decreto del rubro, que otorga la concesión definitiva eléctrica para la ''Línea 2x220 KV. San Isidro-Los Piuquenes'' a la empresa Transelec S.A., por cuanto se ajusta a derecho.
+Sobre el particular, cumple manifestar que en el estudio del acto administrativo de la especie, este Organismo Fiscalizador ha tenido en consideración los diversos planteamientos formulados en las presentaciones de la suma, que hicieron presente particulares y la citada empresa de electricidad, con motivo del trámite de toma de razón del referido decreto.
+Transcríbase a los interesados.- Saluda atentamente a US., Jorge Reyes Riveros, Contralor General de la República, Subrogante.
+Al señor Ministro de Economía, Fomento y Reconstrucción Presente
