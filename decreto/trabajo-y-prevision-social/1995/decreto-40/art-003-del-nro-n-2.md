@@ -1,0 +1,1 @@
+Artículo 3°: Para ser elegido representante de los afiliados se requiere, además de los requisitos señalados en el artículo 20 del Reglamento General: tener su domicilio en la región donde sesione el Consejo.
