@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Torres del Paine" Limitada, de la ciudad de Valparaíso, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública con fecha 6 de febrero de 1997, ante el notario público de la ciudad de Valparaíso, doña Sonia Ravanal Toro.
