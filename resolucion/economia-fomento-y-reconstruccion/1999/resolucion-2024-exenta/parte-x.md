@@ -1,0 +1,4 @@
+El balasto de las características eléctricas indicadas en el párrafo anterior, que se comercialice incorporado en una luminaria, no necesariamente deberá contar con un certificado de aprobación, aunque le será exigible el cumplimiento riguroso de la norma IEC 920. Esta medida tiene el carácter de transitoria y podrá ser modificada en función del resultado que se observe en su cumplimiento.
+Como consecuencia de una inspección visual, el producto deberá cumplir en su marcado, con la información que establece la norma para tal efecto en su punto 6.
+A partir de la publicación en el Diario Oficial de la presente resolución exenta, se otorga un plazo de 90 días para dar cabal cumplimiento a esta disposición.
+Su incumplimiento constituirá una transgresión a las disposiciones legales vigentes, y por lo tanto, sujeto a la aplicación del Reglamento de Sanciones.
