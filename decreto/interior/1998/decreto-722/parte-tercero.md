@@ -1,0 +1,1 @@
+Artículo tercero.- Declárase que este decreto tendrá trámite extraordinario de urgencia atendido a que el período de postulación de proyecto al Fondo Nacional Concursable para la Prevención del Consumo de Drogas para el presente año, cuyo funcionamiento regulará el Reglamento que se modifica, se encuentra abierto.
