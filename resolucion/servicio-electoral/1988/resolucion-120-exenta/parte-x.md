@@ -1,0 +1,1 @@
+1.- Créase en la Circunscripción de Osorno una Junta Inscriptora de carácter transitorio y Mixta, denominada Osorno Rahue, a partir del 15 de Marzo de 1988 y hasta el día 31 de Diciembre de 1988, que tendrá idéntico territorio jurisdiccional a las Juntas ya existentes.
