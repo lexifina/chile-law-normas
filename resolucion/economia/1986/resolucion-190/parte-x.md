@@ -1,0 +1,2 @@
+Por resolución No. 190, de 03 de Marzo de 1986, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Eugenio Raúl Yokota Beuret, R.U.T. 6.850.865-7, domiciliado en Chorrillos 1451, Puerto Montt, para instalar y operar un establecimiento de cultivo de ostra, en Poza Pureo, Isla Quihua, Comuna de Calbuco, Provincia de Llanquihue, X Región en un área de 60.000 m2 (L.S. 41°47'31", L.W.
+73°13'15").
