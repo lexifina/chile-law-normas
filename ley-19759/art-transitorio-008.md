@@ -1,0 +1,1 @@
+Artículo 8º.- Facúltase al Presidente de la República para que, dentro del plazo de un año, mediante un decreto con fuerza de ley del Ministerio del Trabajo y Previsión Social, dicte el texto refundido, coordinado y sistematizado del Código del Trabajo.".

@@ -1,0 +1,1 @@
+Artículo 7º.- No obstante lo dispuesto en el artículo 266 del Código del Trabajo, en la forma modificada por esta ley, los sindicatos afiliados a confederaciones sindicales a la fecha de publicación de esta ley, podrán mantener su afiliación a ellas.
