@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional Sexta Región, publíquese en el Diario Oficial de la República, transcríbase a las Unidades Municipales, regístrese y archívese.- Juan Arellano Olguín, Alcalde (S).- Elena Luisa González Vargas, Secretario Municipal (S).
