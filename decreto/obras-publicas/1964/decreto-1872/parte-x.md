@@ -1,0 +1,2 @@
+Auméntanse en un 25% los sueldos base del personal de torneros, matriceros y fresadores, de la Empresa de Agua Potable de Santiago, fijados por decreto N.o 830, de 1.o de Abril de 1964, del Ministerio de Obras Públicas, deduciendo previamente el reajuste del sueldo vital que fue incluido en el citado decreto N.o 830.
+El mayor gasto que representa el referido aumento, durante el presente año, se imputará al Título 2, ítem 2,15, "Reajustes Legales".
