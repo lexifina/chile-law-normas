@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL FONDO NACIONAL DE SALUD
+Núm. 385.- Santiago, 25 de mayo de 2000.- Visto: Lo solicitado a través del ord. Nº1.334 de 2000; lo dispuesto en el artículo 75 de la ley Nº18.834; lo establecido en el artículo 18º del decreto supremo Nº42 de 1986 del Ministerio de Salud; lo señalado en el Nº108 del Art. Nº1 del decreto supremo Nº654, de 1994, del Ministerio del Interior, y teniendo presente las facultades que me confieren los artículos 24º, 32º Nº8 y Nº12 y 35º de la Constitución Política de la República de Chile,
+D e c r e t o:
