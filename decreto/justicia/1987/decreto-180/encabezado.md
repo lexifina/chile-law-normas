@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION MARIO GONGORA DEL CAMPO", DE SANTIAGO
+Santiago, 30 de Enero de 1987.- Hoy se decretó lo que sigue:
+Núm. 180.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, y lo informado por el señor Intendente de la Región Metropolitana, por el Ministerio de educación Pública y por el señor subsecretario del Interior y
+Considerando: Que la entidad denominada "Fundación Mario Góngora del Campo", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas a impulsar y respaldar la realización de investigaciones históricas o desarrollarlas por sí misma, referidas principalmente a la Historia de chile, de acuerdo a las tendencias metodológicas más recientes, lo que constituye un fundamente suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto.
