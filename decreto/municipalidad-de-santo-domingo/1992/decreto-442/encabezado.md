@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Núm. 442.- Santiago, 30 de Diciembre de 1992.- Vistos: Los Antecedentes; 1.- El Oficio N° 408 del 10 de Diciembre de 1992, de la Dirección de Obras Municipales, que solicita la necesidad de modificar la Ordenanza Municipal, Decreto Alcaldicio N° 216 del 27 de Diciembre de 1983; 2.- El acuerdo del Consejo Municipal en su 12° sesión del 29 de Diciembre de 1992.- 3.- Lo dispuesto en el D.A. N° 337 de fecha 01/10/92; 4.- La Resolución N° 55 de 1992, de la Contraloría General de la República;
+5.- En uso de las facultades que me confiere la Ley Orgánica Constitucional de Municipalidades, Ley N° 18.692 de fecha 31/03/92 y sus modificaciones posteriores:
+Decreto:
