@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de febrero de 2002, la renuncia voluntaria presentada por don Roberto Andrés Guillet Bebin, RUT. Nº 6.779.717-5, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la XII Región de Magallanes y Antártica Chilena.
