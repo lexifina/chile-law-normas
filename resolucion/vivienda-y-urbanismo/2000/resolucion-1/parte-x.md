@@ -1,0 +1,2 @@
+1.- Prorrógase por un plazo de tres meses, a contar del 24 de febrero del año 2000 y hasta el 24 de mayo del año 2000, inclusives, la postergación de los permisos de subdivisión, loteo, urbanización predial y de construcción para el sector individualizado en la letra a) de la presente resolución.
+2.- La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna.
