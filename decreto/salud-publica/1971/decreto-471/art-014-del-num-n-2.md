@@ -1,0 +1,1 @@
+Artículo 14º.- Todo producto farmacéutico para ser importado, elaborado o fabricado en el país, debe ser autorizado previamente por el Servicio Nacional de Salud en la forma y consideraciones que establece el presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 58º.- Los alimentos simplemente enriquecidos en vitaminas normalmente presentes en ellos, no serán considerados alimentos de uso médico y se regirán por las disposiciones del Reglamento General de Alimentos.

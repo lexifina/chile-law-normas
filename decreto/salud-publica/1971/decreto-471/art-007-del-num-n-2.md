@@ -1,0 +1,1 @@
+Artículo 7º.- Corresponde al Servicio Nacional de Salud el control de calidad de estos productos, sin perjuicio de la obligación de todo laboratorio de producción de tener su propio sistema de control de calidad.
