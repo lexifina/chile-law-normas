@@ -1,0 +1,1 @@
+Artículo Tercero.- El gasto que demande la aplicación de lo dispuesto en este decreto se imputará el Item 50-01-03-2538 "2% Constitucional", de los recursos asignados al Ministerio del Interior, por decreto No. 281 de 1985, del Ministerio de Hacienda.
