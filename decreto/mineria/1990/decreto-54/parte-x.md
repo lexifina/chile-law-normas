@@ -1,0 +1,1 @@
+Acéptase a contar desde el 11 de Marzo de 1990, la renuncia presentada por el señor Francisco Javier García Martínez, al cargo de Secretario Regional Ministerial de Minería de la XII Región, de Magallanes y Antártica Chilena, en el que fue designado por Decreto Supremo No. 87 de 29 de Septiembre de 1986.
