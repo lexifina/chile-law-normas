@@ -1,0 +1,1 @@
+1.- Derógase el decreto alcaldicio Nº 1.277 del 16-06-1999, publicado en el Diario Oficial de fecha 28-06-99, mediante el cual se promulgó la ordenanza municipal que fija horario de funcionamiento de negocios de expendio de bebidas alcohólicas en la comuna de Tomé.
