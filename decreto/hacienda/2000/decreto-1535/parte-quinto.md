@@ -1,0 +1,1 @@
+Artículo quinto: Desígnase como Asesor Jurídico de la República de Chile a la Fiscalía de la Tesorería General de la República, para los efectos de los dictámenes que requiera el BID en cumplimiento del Convenio para el establecimiento de la Línea de Crédito.
