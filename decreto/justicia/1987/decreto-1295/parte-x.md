@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres de la Escuela D-200 Villa Macul", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 83, con fecha 22 de mayo de 1987 y la escritura pública de 11 de noviembre de 1987, ambos ante el Notario Público de Santiago, don Enrique Vergara Apolonio.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del DL Nº 349 de 1974, y sus modificaciones.
