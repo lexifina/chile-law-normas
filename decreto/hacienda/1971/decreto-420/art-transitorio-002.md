@@ -1,0 +1,1 @@
+Artículo 2º- Mientras la Junta Coordinadora Nacional de Cuerpos de Bomberos, a que se refiere la ley Nº 17.328, no obtenga la personalidad jurídica, las funciones que le son propias serán desempeñadas por su Directorio, en conformidad a los acuerdos de la Asamblea Constitutiva, celebrada por los Cuerpos de Bomberos, en la ciudad de Santiago, con fecha 30 de Mayo de 1970.
