@@ -1,0 +1,3 @@
+ESTABLECE SENTIDO UNICO DE TRANSITO EN CALLE QUE INDICA
+Secc. 1ª Núm. 2.562.- Las Condes, 11 de junio de 2004.- Vistos y teniendo presente: La construcción del paseo Apoquindo entre San Pascual y Cruz del Sur, la consulta vecinal hecha a los residentes de calle Félix de Amesti, entre Nevería y Del Inca; Inf. Trans. Nº 5/204, de fecha 9 de junio de 2004; lo dispuesto en el decreto Nº 3.228, de fecha 07.12.2000; lo dispuesto en decreto Nº 3.257, de fecha 15.12.2000; lo dispuesto en el D.F.L. Nº 1/19.704, de fecha 27 de diciembre de 2001, del Ministerio del Interior, que fija el texto refundido de la ley Nº 18.695 de la Ley Orgánica Constitucional de Municipalidades,
+Decreto:
