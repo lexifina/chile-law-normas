@@ -1,0 +1,2 @@
+Y teniendo presente que el Congreso Nacional ha desechado la observación formulada al inciso 2° del artículo único del proyecto de ley que precede, e insistido en la aprobación del mismo, de acuerdo con el artículo 54° de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
+Santiago, cinco de diciembre de mil novecientos sesenta y dos.- JORGE ALESSANDRI RODRIGUEZ.- Hugo Gálvez.
