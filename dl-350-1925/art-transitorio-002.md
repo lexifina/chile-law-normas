@@ -1,1 +1,0 @@
-Art. 2º El Presidente de la República dictará los reglamentos necesarios para la ejecucion de este decreto-lei, pudiendo fijar en ellos la forma en que debe pagarse el impuesto en los casos no determinados en él.
