@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico de Cooperación Científica y Técnica entre el Gobierno de la República de Chile y el Gobierno de la República del Perú, suscrito en Santiago, Chile, el 9 de Diciembre de 1977.
