@@ -1,0 +1,1 @@
+Artículo quinto: El Fondo Nacional de Salud remitirá trimestralmente a las ex-Instituciones Previsionales correspondientes, los valores que recaude por este concepto conjuntamente con una nómina de los deudores que hubieren terminado de pagar sus préstamos.

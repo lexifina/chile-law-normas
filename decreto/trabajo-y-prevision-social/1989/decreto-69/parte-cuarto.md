@@ -1,0 +1,1 @@
+Artículo cuarto: Si no se sirvieren una o más cuotas del préstamo, la deuda se considerará de plazo vencido y su monto total, podrá ser cobrado al deudor o a cualquiera de los codeudores solidarios cuando sea procedente.
