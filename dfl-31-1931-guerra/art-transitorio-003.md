@@ -1,0 +1,1 @@
+Art. 3.o No obstante lo dispuesto en el artículo 26 del Código de Justicia Militar y mientras se nombran fiscales militares letrados, el Presidente de la República podrá designar a los oficiales de reclutamiento para que desempeñen las funciones de fiscales militares en los juicios que origine la aplicación de la presente ley.
