@@ -1,0 +1,1 @@
+Artículo 10º: En las áreas de control de estacionamiento, todo vehículo deberá estacionarse correctamente en el respectivo espacio demarcado, de manera que no sobresalga ni ocupe parte alguna de otro lugar de estacionamiento.

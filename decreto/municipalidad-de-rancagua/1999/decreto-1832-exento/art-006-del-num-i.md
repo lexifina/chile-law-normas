@@ -1,0 +1,1 @@
+Artículo 6º: Las tarifas y tiempos de estacionamiento vehicular en las vías o lugares públicos donde funcionen las áreas de control de estacionamiento, deberán definirse de mutuo acuerdo entre las partes y se consignarán en los letreros informáticos de las respectivas áreas, rigiendo en todo caso lo dispuesto en los contratos de concesión.
