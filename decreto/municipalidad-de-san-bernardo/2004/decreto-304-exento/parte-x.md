@@ -1,0 +1,2 @@
+1º.- Apruébase, en todas y cada una de sus partes, la ordenanza local Nº 24, de fecha 13 de enero de 2004, denominada: "Ordenanza municipal que regula la tenencia responsable y el control canino en la vía pública de la comuna de San Bernardo", cuyo texto se anexa al presente decreto, pasando a formar parte integrante de él.
+2º.- Publíquese en el Diario Oficial el texto íntegro de la ordenanza señalada precedentemente.
