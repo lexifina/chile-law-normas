@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de Aysén, publíquese, comuníquese a la I. Municipalidad de Lago Verde y archívese.- Alberto Brautigam Echevarría, Intendente Regional y Presidente del Corede XI Región.- Pablo Errázuriz Montes, Secretario Ejecutivo, Corede XI Región.
