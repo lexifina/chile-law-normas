@@ -1,0 +1,2 @@
+Compleméntase el Decreto Exento N° 103, de 12 de abril de 1990, en el sentido que las personas que se indican, pasarán a formar parte de la Comisión Asesora para estudiar y redactar los proyectos de reforma constitucional y de Ley, necesarios para dar cumplimiento al programa de gobierno, en lo que respecta al Poder Judicial y al acceso a la Justicia;
+Don Juan Bustos Ramírez, (RUN N° 3.594.862-7), Don Eduardo Novoa Aldunate, (RUN N° 5.029.538-9) y Don Tito Solari Peralta, (RUN N° 4.804.017-9)
