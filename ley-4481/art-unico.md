@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, a trescientos pesos mensuales ($ 300), la pensión de que actualmente disfruta doña María Luisa Frías Jiménez, la que continuará gozando con arreglo a la ley de montepío militar.
