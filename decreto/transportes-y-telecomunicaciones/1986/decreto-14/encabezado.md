@@ -1,0 +1,3 @@
+RENUEVA CONCESION Y AUTORIZACION PARA TRANSFERIR LAS VIAS FERREAS QUE INDICA
+Núm. 14.- Santiago, 05 de Febrero de 1986.- Vistos: los antecedentes presentados por la Compañía de Acero del Pacífico S.A. de Inversiones y la Compañía Minera del Pacífico S.A. para que se renueve concesión de vías férreas y autorización para transferirlas; las facultades que me confiere la Ley General de Ferrocarriles, cuyo texto refundido fue aprobado por Decreto No. 1.157 de 13 de julio de 1931 y lo dispuesto por los decretos leyes N°s. 557 y 1.762 y por la Ley 16.436 artículo lo párrafo 6° Subtítulo "Subsecretario de Transportes" No. 2,
+Decreto:
