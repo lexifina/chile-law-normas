@@ -1,0 +1,1 @@
+Artículo transitorio. Derógase el decreto N° 2,842, expedido por el Ministerio de Hacienda el 20 de Agosto de 1943, como asimismo las demás disposiciones reglamentarias que sean contrarias al presente Reglamento.
