@@ -1,0 +1,1 @@
+Artículo décimo.- Anúlanse las letras b), c) del artículo segundo, el artículo sexto y el séptimo número 1.- del D.S. Nº 95, de 1998, de Economía y el artículo tercero del decreto supremo Nº 454, de 1999.
