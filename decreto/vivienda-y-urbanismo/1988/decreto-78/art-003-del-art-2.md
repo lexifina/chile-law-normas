@@ -1,0 +1,1 @@
+ARTICULO 3.- Todas las materias atingentes al desarrollo urbano que se lleven a cabo dentro del área urbana y que no se encuentren regladas por esta Ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, de la Ordenanza General de Construcciones y Urbanización y demás disposiciones legales y reglamentarias vigentes sobre la materia.
