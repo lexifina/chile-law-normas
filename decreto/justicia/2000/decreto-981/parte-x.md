@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de la Ilustre Municipalidad de Ancud", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de octubre de 1998, 9 de agosto de 1999 y 13 de marzo de 2000, otorgadas ante los Notarios Públicos de Ancud, don Juan Roberto Arias Garrido, la primera y doña Martita Wörner Tapia, las dos últimas, respectivamente.
