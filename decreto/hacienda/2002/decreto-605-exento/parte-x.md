@@ -1,1 +1,1 @@
-Autorízase a Mapfre Compañía de Seguros Generales S.A. para emitir pólizas de fianza y responsabilidad personal a favor del Estado, en los términos señalados en el artículo 73, letra d), de la ley Nº 10.336.
+Autorízase a Mapfre Compañía de Seguros Generales de Chile S.A. para emitir pólizas de fianza y responsabilidad personal a favor del Estado, en los términos señalados en el artículo 73, letra d), de la ley Nº 10.336.
