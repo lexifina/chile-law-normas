@@ -1,6 +1,6 @@
 # Ley 19.653: SOBRE PROBIDAD ADMINISTRATIVA APLICABLE DE LOS ORGANOS DE LA ADMINISTRACION DEL ESTADO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=149264&idVersion=1999-12-14>
-- Date: 1999-12-14 (LeyChile (BCN), versión «Texto Original» vigente desde el 14 de diciembre de 1999 (1999-12-14); publicada en el Diario Oficial el 14 de diciembre de 1999, promulgada el 3 de diciembre de 1999)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=149264&idVersion=2000-06-22>
+- Date: 2000-06-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de junio de 2000 (2000-06-22))
 - Text layer: html
 - Units: 11
