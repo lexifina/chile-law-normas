@@ -1,0 +1,1 @@
+Artículo único.- Intercálase en el artículo único de la ley Nº 16.423, después de la coma (,) que sigue a la palabra "legales" y antes de la palabra "los", la expresión "incluidos los aumentos trienales que correspondan,".
