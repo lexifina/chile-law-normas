@@ -1,0 +1,6 @@
+# Decreto 40 de 2003, Ministerio de Salud: PONE TERMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ATACAMA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=208877&idVersion=2003-03-29>
+- Date: 2003-03-29 (LeyChile (BCN), versión «Única» vigente desde el 29 de marzo de 2003 (2003-03-29); publicada en el Diario Oficial el 29 de marzo de 2003, promulgada el 24 de enero de 2003)
+- Text layer: html
+- Units: full text (no article headings found)
