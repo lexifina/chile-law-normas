@@ -1,0 +1,1 @@
+Tercero.- Déjase sin efecto las facultades análogas a aquellas a que se refiere el dispositivo Primero de esta resolución, delegadas en su oportunidad, en la persona del Sr. Jefe del Departamento Tribunal Tributario.-
