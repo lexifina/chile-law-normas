@@ -1,0 +1,1 @@
+Artículo 1º.- Los titulares de centros que cuenten con títulos administrativos vigentes, dispondrán del plazo de dos años desde la entrada en vigencia de este Reglamento para dar cumplimiento a sus disposiciones. Vencido el plazo señalado en el inciso anterior, se deberá entregar la información ambiental conforme lo dispuesto en el artículo 19.
