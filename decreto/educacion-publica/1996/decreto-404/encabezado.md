@@ -1,0 +1,2 @@
+OTORGA PATROCINIO A LA "PRIMERA EXPOSICION INTERNACIONAL DE TECNOLOGIAS, INSTRUMENTOS Y EQUIPOS MUSICALES, AUDIO, ILUMINACION Y VIDEO EXPOMUSICA '97" Núm. 404 exento.- Santiago, 26 de julio de 1996.- Visto: Lo dispuesto en la Ley N° 18.956; Resolución N° 55, de 1992 de la Contraloría General de la República y lo solicitado por la Sociedad Nacional de Agricultura, con fecha 4 de julio de 1996,
+D e c r e t o:
