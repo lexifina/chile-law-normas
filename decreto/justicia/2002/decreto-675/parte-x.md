@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Creando Futuro", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de septiembre de 2001, 28 de mayo y 13 de junio de 2002, otorgadas en las Notarías Públicas de Santiago, de don Pedro Ricardo Reveco Hormazábal, la primera y segunda, y de don Fernando Opazo Larraín, la tercera.
