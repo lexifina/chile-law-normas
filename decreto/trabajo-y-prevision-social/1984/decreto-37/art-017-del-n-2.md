@@ -1,0 +1,1 @@
+Artículo 17°.- Los miembros de la Junta no tendrán derecho a remuneración, gratificación o comisión en razón de las funciones que en ella les corresponda ejercer y estarán en igualdad de condiciones con los demás funcionarios afiliados, respecto a los beneficios que establece el presente Reglamento.

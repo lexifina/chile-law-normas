@@ -1,0 +1,1 @@
+Artículo 5°.- Para tener derecho a los beneficios que otorga el presente Reglamento, se requiere un plazo mínimo de 3 meses de afiliación y estar al día en el pago del aporte mensual y compromisos contraídos con el Bienestar; no obstante las prestaciones de orden médico se otorgarán desde el primer día de afiliación.

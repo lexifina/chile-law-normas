@@ -1,0 +1,1 @@
+Artículo 36°.- El Bienestar podrá administrar colonias, refugios, casas de huéspedes, casinos, jardines infantiles, policlínicos, postas dentales, u otras instalaciones que sean destinadas al uso de sus beneficiarios, quedando expresamente excluida de dicha facultad la contratación de personal que corresponderá a los Servicio de los cuales depende este Bienestar.
