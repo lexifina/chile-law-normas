@@ -1,0 +1,1 @@
+Artículo 8º.- El financiamiento para el otorgamiento de las Becas en la comuna de San José de Maipo dependerá de los aportes de las empresas, corporaciones y fundaciones públicas o privadas; organismos sin fines de lucro y con fondos municipales, que se puedan destinar en cada caso.
