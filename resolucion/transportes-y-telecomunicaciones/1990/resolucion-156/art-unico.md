@@ -1,0 +1,4 @@
+Artículo único.- Sustitúyese el numeral 2 de la Resolución No. 1.129, de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, por el siguiente:
+"2 En los automóviles de alquiler se podrá instalar un solo letrero exterior con inscripciones de anuncios relativos al servicio y publicidad, el que deberá ubicarse sobre el techo y en forma transversal al vehículo. Este letrero deberá corresponder a una de las siguientes alternativas:
+a) Letrero de forma rectangular o aproximadamente rectangular que deberá poder inscribirse en un rectángulo de dimensiones 0.80 m. de ancho y 0.40 m. de alto.
+b) Prisma triangular, cuyas bases correspondan a dos triángulos equiláteros de lado igual a 0.36 m. como máximo y sus caras laterales a rectángulos de dimensiones máximas de 0.66 m. de ancho y 0.36 m. de alto.".
