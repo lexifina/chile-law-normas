@@ -1,0 +1,2 @@
+Desígnase, a contar de la fecha de la presente resolución, a doña Catalina Bau Aedo, Profesional a contrata, grado 6, como representante del Ministro de Hacienda, en calidad de subrogante
+de la titular, ante la Comisión creada por el artículo 11 de la Ley Nº 18.525, encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas, en reemplazo de doña Andrea Butelmann Peisajoff.
