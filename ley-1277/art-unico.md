@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta la suma de nueve mil seiscientos pesos en pagar, durante el presente año, el cánon de arrendamiento de la casa que ocupa en la actualidad el Ministerio de Industria i Obras Públicas.
