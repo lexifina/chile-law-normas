@@ -1,0 +1,1 @@
+Artículo 22º.- El Director Nacional de Aduanas determinará el tipo de caución para las destinaciones aduaneras de tránsito, transbordo y redestinación, y su monto será al menos equivalente a los derechos y demás gravámenes que cause la importación de las mercancías.

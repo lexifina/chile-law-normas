@@ -1,0 +1,2 @@
+Artículo 1º.- Tránsito es el paso de mercancías extranjeras a través del país cuando este forma parte de un trayecto total comenzado en el extranjero y que debe ser terminado fuera de sus fronteras.
+Igualmente se considerará como tránsito el envío de mercancías extranjeras al exterior que se hubieren descargado por error u otras causas calificadas en las zonas primarias o lugares habilitados, con la condición de que no hayan salido de dichos recintos y que su llegada al país y su posterior envío al exterior se efectúe por vía marítima o aérea.

@@ -1,0 +1,1 @@
+Artículo 8º.- En los casos que una mercancía se encuentra ya amparada por una destinación distinta y haya que trasladarla de un vehículo a otro, prevalecerá la destinación primitiva, no resultando procedente en estos casos presentar una declaración de transbordo.
