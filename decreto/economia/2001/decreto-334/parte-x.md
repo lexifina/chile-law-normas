@@ -132,11 +132,11 @@ El sobreconsumo, entendiéndose como tal, el exceso de volumen facturado sobre 4
 2.4 Cargo variable por servicio de alcantarillado de aguas servidas.
 Se cobrará CVAL pesos por metro cúbico facturados de agua potable a los usuarios del servicio de alcantarillado de aguas servidas.
 a) Para el grupo 1 de disposición en los sistemas en los que exista el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $CAT1*FATj+CANN1 x FANNj.
-Donde CAT1 y CANN1 se definen respectivamente como el Cargo Adicional por Tratamiento (CAT) de aguas servidas, y el cargo adicional por cumplimiento del DS 90/2001 Segpres (CANN), cuyos valores son los siguientes:
+Donde CAT1 y CANN1 se definen respectivamente como el Cargo Adicional por Tratamiento (CAT) de aguas servidas y el cargo adicional por cumplimiento del DS 90/2000 SEGPRES (CANN), cuyos valores son los siguientes:
 CAT1 = 48,98 $/m3
 CANN1 = 10,48 $/m3
 b) Para el grupo 2 de disposición en los sistemas en los que exista el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $CAT2*FATj+CANN2 x FANNj.
-Donde CAT2 y CANN2 se definen respectivamente como el Cargo Adicional por Tratamiento (CAT) de aguas servidas, y el cargo adicional por cumplimiento del DS 90/2001 Segpres (CANN), cuyos valores son los siguientes:
+Donde CAT2 y CANN2 se definen respectivamente como el Cargo Adicional por Tratamiento (CAT) de aguas servidas y el cargo adicional por cumplimiento del DS 90/2000 SEGPRES (CANN), cuyos valores son los siguientes:
 CAT2 = 89,20 $/m3
 CANN2 = 13,92 $/m3
 Donde FATj y FANNj se especifica como el Factor Acumulado de Tratamiento (FAT) de aguas servidas para la cuenca j y el Factor Acumulado de cumplimiento de la Nueva Norma (FANN), y que se determinarán considerando la siguiente fórmula:
@@ -150,14 +150,14 @@ FANNj = Sumatoria de los TNk. Esta sumatoria
 incluirá sólo los valores de TNk
 correspondientes a las localidades k
 pertenecientes a cada cuenca j, y en
-las cuales se cumpla el DS 90/2001
-Segpres, y
-TTk = Factor de prorrateo por cuenca para cada
-localidad k por tratamiento de aguas
-servidas.
-TNk = Factor de prorrateo por cuenca para cada
-localidad k por cumplimiento del DS
-90/2001 Segpres.
+las cuales se cumpla el DS 90/2000
+SEGPRES; y
+TTk = Factor de prorrateo por cuenca para
+cada localidad k por tratamiento de
+aguas servidas.
+TNk = Factor de prorrateo por cuenca para
+cada localidad k por cumplimiento del
+DS 90/2000 SEGPRES".
 Donde las cuencas son las siguientes, y las localidades que las integran son:
 1 Litoral La Serena
 Coquimbo
@@ -184,7 +184,7 @@ Canela Alta
 Canela Baja
 Los factores de prorrateo para cada localidad serán determinados por resolución de la entidad normativa, considerando las localidades con alcantarillado.
 En las localidades o partes, que aún no se esté cobrando este incremento del cargo de disposición de aguas servidas por concepto de tratamiento, deberá ser autorizado previamente por la Superintendencia de Servicios Sanitarios una vez que entre en operación el sistema de tratamiento.
-En las localidades o partes, que aún no se esté cobrando el incremento del cargo de disposición de aguas servidas, por concepto del cumplimiento de la Nueva Norma de Emisión DS 90/2001 Segpres, deberá ser autorizado previamente por la Superintendencia de Servicios Sanitarios, una vez que se verifique el cumplimiento de dicha norma.
+En las localidades o partes, que aún no se esté cobrando el incremento del cargo de disposición de aguas servidas por concepto del cumplimiento de la Nueva Norma de Emisión DS 90/2000 SEGPRES, deberá ser autorizado previamente por la Superintendencia de Servicios Sanitarios, una vez que se verifique el cumplimiento de dicha norma.
 2.5. Para las localidades pertenecientes a los Grupos 1 y Grupo 2, el incremento por fluoruración se aplicará previo informe de la Empresa de Servicios Sanitarios de Coquimbo S.A. a la Superintendencia de Servicios Sanitarios, en el que se adjudique la resolución por la cual se ordena la fluoruración y se fije la concentración de fluoruro en la red y condiciones de fiscalización y supervigilancia emitida por el organismo competente para tales fines.
 2.6. Residuos Líquidos Industriales (Riles):
 a) Cobro por cada control directo
@@ -233,7 +233,8 @@ El cobro a realizar por cada proyecto revisado por el prestador y su correspondi
 Rango $/Empresa
 Valor mínimo a cobrar (caudal
 menor o igual a 30 M3/día) 114.509
-Valor medio a cobrar (caudal mayor a 30 M3/día y menor o
+Valor medio a cobrar (caudal
+mayor a 30 M3/día y menor o
 igual a 200 M3/día) 229.018
 Valor máximo a cobrar (caudal
 mayor a 200 M3/día) 313.394
@@ -293,31 +294,31 @@ fluoruración. 739
 b) Grupo 2 Producción
 Variable Definición Valor ($/m3)
 CCP Costo de capacidad del
-sistema de producción de
-agua potable sin
-fluoruración. 3.486
+sistema de producción
+de agua potable sin
+fluoruración. 1.804
 c) Grupo 1 Distribución - Recolección
 Variable Definición Valor ($/m3)
 CCD Costo de capacidad del
 sistema de distribución
-de agua potable. 3.205
+de agua potable 3.205
 CCR Costo de capacidad del
 sistema de recolección
-de aguas servidas. 2.082
+de aguas servidas. 2.086
 d) Grupo 2 Distribución - Recolección
-Variable Definición Valor($/m3)
+Variable Definición Valor ($/m3)
 CCD Costo de capacidad del
 sistema de distribución
 de agua potable. 2.795
 CCR Costo de capacidad del
 sistema de recolección
-de aguas servidas. 3.434
+de aguas servidas. 3.418
 e) Grupo 1 Disposición
 Variable Definición Valor ($/m3)
-CCT Costo de capacidad del
-sistema de disposición
-de aguas servidas sin
-tratamiento. 18
+CCT Costo de capacidad
+del sistema de
+disposición de aguas
+servidas sin tratamiento. 21
 e) Grupo 2 Disposición
 Variable Definición Valor ($/m3)
 CCT Costo de capacidad del
@@ -328,15 +329,15 @@ Los índices IN14, IN15, IN16 e IN17, corresponden a los definidos en el punto 1
 4. El aporte de financiamiento reembolsable a cobrar al interesado, corresponderá al valor resultante de aplicar las fórmulas respectivas, definidas en el punto anterior. Dichos aportes son los siguientes:
 4.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRP pesos por metro cúbico de capacidad de producción de agua potable.
-En caso que los sistemas de producción incorporen la fluoruración del agua potable, el costo de capacidad del sistema de producción se incrementará en 11 pesos por metro cúbico en el grupo 1 de producción, y en 16 pesos por metro cúbico en el grupo 2 de producción.
+En caso que los sistemas de producción incorporen la fluoruración del agua potable el costo de capacidad del sistema de producción se incrementará en 11 pesos por metro cúbico en el grupo 1 de producción, y en 5 pesos por metro cúbico en el grupo 2 de producción.
 4.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 4.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
 4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3)
 Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
-Si la disposición se efectúa con tratamiento, el costo de capacidad del sistema de disposición se incrementará en 639 pesos por metro cúbico para el grupo 1 de disposición, y en 3.019 pesos por metro cúbico para el grupo 2 de disposición.
-Si la disposición se efectúa con cumplimiento del DS 90 Segpres, el costo de capacidad del sistema de disposición se incrementará en 593 pesos por metro cúbico para el grupo 1 de disposición, y en 879 pesos por metro cúbico para el grupo 2 de disposición.
+Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 656 pesos por metro cúbico para el grupo 1 de disposición y en 3.097 pesos por metro cúbico para el grupo 2 de disposición.
+Si la disposición se efectúa con cumplimiento del DS 90/2000 SEGPRES el costo de capacidad del sistema de disposición se incrementará en 644 pesos por metro cúbico para el grupo 1 de disposición y en 888 pesos por metro cúbico para el grupo 2 de disposición.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Coquimbo S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
 5. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, exceptuándose los aportes de financiamiento reembolsables, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
