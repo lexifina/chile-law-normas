@@ -1,0 +1,1 @@
+Reconócese la calidad de localidad dentro de la comuna de San Felipe, V Región, al sector territorial denominado Curimón, para los efectos de la postulación y asignación en los sistemas regulados por los DS No. 62 (V. y U.), de 1984 y No. 140 (V. y U.), de 1990.
