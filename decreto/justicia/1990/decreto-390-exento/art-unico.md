@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 3 del Decreto Exento No. 321, de 20 de Noviembre de 1990, del Ministerio de Justicia, sustituyendo a don Adolfo Humberto Ordenes Vega del Departamento de Menores de Carabineros de Chile por doña Julia Moya Salazar, Prefecto de la Prefectura de Menores, y agregando como integrantes de la Comisión Intersectorial Asesora a las siguientes personas:
+- Diana Medel Calderón Ministerio del Interior - Isidoro Horwitz Campos Ministerio de Salud
