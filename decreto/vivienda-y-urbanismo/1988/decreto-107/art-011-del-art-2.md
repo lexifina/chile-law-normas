@@ -1,0 +1,1 @@
+ARTICULO 11: Antejardines: Tendrán un ancho mínimo de 3.00 m. respecto a la línea oficial de la propiedad que enfrente a las áreas de uso público, salvo que en la respectiva zona se establezca un antejardín mayor.
