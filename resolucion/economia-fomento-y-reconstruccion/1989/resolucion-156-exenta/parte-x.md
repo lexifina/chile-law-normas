@@ -1,0 +1,2 @@
+Concédese un nuevo plazo, a contar del 01 de Julio de 1989 y hasta el 31 de Diciembre de 1989, fecha en que cesarán todas las facultades, para que la comisión liquidadora de la Cooperativa Agrícola Fundo Cabrera Limitada. de Curanilahue, integrada por los Srs. Marco Mosso Hasbún, Francisco Riquelme Vargas y Manuel Ferreira Poblete cumpla su cometido en las mismas condiciones y con iguales atribuciones y derechos que los señalados en la resolución ministerial No.
+65, ya individualizada.
