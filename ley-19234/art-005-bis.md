@@ -1,0 +1,1 @@
+Artículo 5º bis.- Autorízase al Instituto de Normalización Previsional para modificar o corregir, aun de oficio, los bonos de reconocimiento de exonerados políticos cuyo cálculo no se adecue a lo dispuesto en el artículo 4º transitorio del decreto ley Nº 3.500, de 1980.
