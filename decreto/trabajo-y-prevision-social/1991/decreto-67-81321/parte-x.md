@@ -1,0 +1,1 @@
+1.- Modifícase, el Decreto N°. 15, de fecha 22 de enero de 1987, en el sentido de dejar establecido que el vehículo Renault 18 GTX, Berlina, año 1987, patente CN.6811-3, de propiedad de la Dirección del Trabajo, es de uso exclusivo del Subdirector del Trabajo.
