@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que invierta hasta la suma de trescientos sesenta mil pesos ($360,000) en atender al mayor gasto que se ocasione durante el presente año en el servicio de alimentacion de reos.
