@@ -1,0 +1,3 @@
+REGLAMENTO DE DECRETO N° 2.695, DE 1979, QUE FIJA NORMAS PARA REGULARIZAR LA POSESION DE LA PEQUEÑA PROPIEDAD RAIZ Y CONSTITUIR EL DOMINIO SOBRE ELLA. DEJA SIN EFECTO DECRETO N° 7, DE 1996, NO TRAMITADO Núm. 541.- Santiago, 20 de Agosto de 1996.- Vistos: Lo dispuesto en el D.L. N° 2.695, de 1979; la Ley N° 18.803, y su reglamento.
+Teniendo presente: Que es necesario señalar la forma y modalidades como se procederá a aplicar las normas contenidas en el Decreto Ley citado, relativas a la regularización de la pequeña propiedad raíz y constitución del dominio sobre ella, por intermedio del Ministerio de Bienes Nacionales y en conformidad a lo dispuesto en el artículo 32, N° 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
