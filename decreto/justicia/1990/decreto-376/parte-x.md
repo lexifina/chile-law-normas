@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Estación Experimental Agrícola Julio Ortúzar Pereira de la Pontificia Universidad Católica de Chile". que podrá usar el nombre "Fundación Agro - U.C.". con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad,en los términos de que dan testimonio las escrituras públicas de fechas 10 de agosto y 21 de diciembre de 1989, otorgadas ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
