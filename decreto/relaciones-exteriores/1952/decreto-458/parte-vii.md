@@ -1,0 +1,3 @@
+ARTICULO VII
+En caso que cualquiera de las Partes Contratantes considere conveniente modificar los términos del Anexo al presente Acuerdo o usar de la facultad prevista en el Artículo VI, podrá pedir la consulta entre las autoridades aeronáuticas de ambas Partes Contratantes, debiendo iniciarse dicha consulta dentro de un plazo de sesenta días a contar de la fecha de la notificación.
+Cuando las referidas autoridades concuerden en modificar el Anexo, dichas modificaciones entrarán en vigencia desde que, cumplidas las exigencias previstas en la legislación de cada Parte Contratante, se haga el canje de las notificaciones debidas por vía diplomática.
