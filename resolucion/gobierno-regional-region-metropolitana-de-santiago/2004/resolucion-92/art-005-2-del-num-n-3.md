@@ -1,0 +1,2 @@
+ARTICULO 5.2 En materia de estacionamientos se estará a lo que establece la Ordenanza General de Urbanismo y Construcciones. En los proyectos de obras nuevas y/o cambio de destino de todo o parte de un edificio, será necesario considerar los espacios para estacionamiento de vehículos de acuerdo a los estándares específicos, para cada uso, que se indican a continuación:
+VER DIARIO OFICIAL DE 04.02.2004, PÁGINAS 14 y 15.

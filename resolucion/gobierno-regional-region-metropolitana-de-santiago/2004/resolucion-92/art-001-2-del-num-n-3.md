@@ -1,0 +1,1 @@
+ARTICULO 1.2 El área de aplicación del Plan corresponde al área urbana, definida por la línea poligonal cerrada 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 1, que la delimita y que constituye el límite urbano. Asimismo, la descripción de los puntos y tramos del límite urbano se señalan en el artículo 2.1 de esta Ordenanza.
