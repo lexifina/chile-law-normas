@@ -1,0 +1,4 @@
+1.- Asígnase a don Gonzalo Ibáñez Rissetti, funcionario a contrata de la Subsecretaría de Agricultura, asimilado al grado 2° de la referida escala, quien desempeña las funciones de Jefe de Gabinete del Ministro de Agricultura, el automóvil Daihatsu, Charade 1.3 C.S., año 1993, motor 370028, N° Chasis 687032, Inscripción en el Registro de Vehículos Motorizados KU 9241-5, Rol KU 9241-5, de propiedad fiscal, para que lo utilice en cumplimiento de sus funciones propias.
+2.- El señor Ibáñez Rissetti deberá rendir caución en la forma establecida en el decreto ley N° 799, de 1974.
+3.- Autorízase la circulación del vehículo indicado en días sábados por las tardes, domingo y festivos, sin sujeción a la jornada ordinaria de trabajo y sin el distintivo que señala el artículo 3° del decreto ley N° 799, anteriormente citado.
+4.- Derógase el decreto exento N° 56, de 1993, del Ministerio de Agricultura.
