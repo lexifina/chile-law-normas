@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Carlota Navarro, viuda de Pequeño, nieta del teniente-coronel de la Independencia, don Manuel Navarro, el goce de la pension de montepío correspondiente al empleo de teniente-coronel.
