@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 2.166, DE 1993
+Núm. 1.132.- Santiago, 18 de abril de 1995.- Visto: lo solicitado por oficios N°s. 488, de 21 de diciembre de 1994 y 90, de 16 de febrero de 1995, del Secretario Regional Ministerial de Salud de la XI Región; lo establecido en los artículos 4°, 6°, 14° y 16° del decreto ley N° 2.763, de 1979; en el decreto exento N° 5, de 1990, del Ministerio de Salud; teniendo presente lo dispuesto en el artículo 1° N° 6 de la ley N° 16.436, y
+Considerando: la necesidad de integrar al Consejo Consultivo de Salud, a objeto de fortalecer la descentralización de las entidades públicas de acuerdo a la realidad local, a los organismos representativos relacionados con salud existentes en la XI Región, Decreto:
