@@ -1,0 +1,1 @@
+Artículo Nº 17: Si un animal retirado de la vía pública y conducido al Canil Municipal presentare síntomas sospechosos de rabia, se deberá dar inmediato aviso a la autoridad sanitaria, quedando sujeto a los procedimientos que dicha autoridad determine.

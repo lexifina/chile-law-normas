@@ -1,0 +1,1 @@
+Artículo Nº 11: Para los efectos de esta ordenanza se considerará perro vago todo aquel que circule libremente por las vías y espacios públicos sin portar identificación alguna, en cambio perro abandonado o extraviado, aquel que lo haga portando un collar con la identidad del dueño.

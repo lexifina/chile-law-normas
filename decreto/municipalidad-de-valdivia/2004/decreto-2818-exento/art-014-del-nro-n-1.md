@@ -1,0 +1,1 @@
+Artículo Nº 14: Si el animal no es retirado dentro del plazo estipulado en el artículo precedente o en el caso de no existir instituciones o personas que quisieran tomar a su cargo la tenencia de estos caninos, será la autoridad sanitaria la que determinará su sacrificio o el destino de dicho animal de acuerdo a sus atribuciones legales y reglamentarias.

@@ -1,0 +1,1 @@
+Artículo Nº 22: En el caso que los perros que son paseados en las calles u otros espacios públicos depositen deyecciones, el propietario o persona que conduzca el animal será el responsable de su recolección y posterior eliminación, recogiendo sus excrementos en bolsas, recipientes o mediante otros dispositivos adecuados a este fin.

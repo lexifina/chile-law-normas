@@ -1,0 +1,1 @@
+Artículo Nº 16: Las acciones derivadas de la aplicación de los artículos 12, 13, 14 y 15 de la presente ordenanza, ejecutadas por la Municipalidad, a través de su personal, no darán lugar a recurso ni indemnización de ninguna especie al propietario o tenedor del animal o reclamante alguno.
