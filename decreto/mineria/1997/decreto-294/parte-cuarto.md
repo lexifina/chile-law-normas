@@ -1,0 +1,1 @@
+Artículo cuarto: Atendida la urgente necesidad de ejecutar con oportunidad el Programa PAMMA, en la IV Región de Coquimbo, declarada zona de catástrofe, el presente decreto tendrá trámite extraordinario de urgencia.
