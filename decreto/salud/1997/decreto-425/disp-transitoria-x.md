@@ -1,0 +1,6 @@
+ARTICULO TRANSITORIO
+En la primera oportunidad en que se pague la bonificación por desempeño institucional de acuerdo al artículo 2º transitorio de la Ley Nº 19.490, se aplicarán las siguientes normas:
+a) Se entenderá que los protocolos de compromisos de gestión suscritos por el Subsecretario de Salud o por los Jefes de Divisiones o por los Directores de los Servicios a que se refiere el artículo 1º con el Ministerio de Salud durante el primer semestre del año 1997, cumplen con las exigencias establecidas en el artículo 2º.
+b) Sobre la base de dichos compromisos el Ministro de Salud, mediante uno o más decretos, suscritos además por el Ministro de Hacienda, fijará las metas de eficiencia institucional y de calidad de los servicios proporcionados a los usuarios para ser cumplidas durante el año 1997.
+c) La bonificación se pagará por una sola vez en el mes de marzo de 1998, y el porcentaje de la misma no podrá exceder del 5% de la suma de las remuneraciones a que se refiere el inciso cuarto del artículo 4º de la ley Nº 19.490, percibidas durante el segundo semestre del año 1997;
+d) Para determinar los porcentajes a pagar de dicha bonificación en relación al cumplimiento del programa de cada institución, se aplicará lo prevenido en el artículo 12º de este Reglamento.
