@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Carlos Montes Cisternas, Presidente de la Cámara de Diputados.- Carlos Loyola Opazo, Secretario de la Cámara de Diputados.
