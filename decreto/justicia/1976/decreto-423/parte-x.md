@@ -1,0 +1,1 @@
+Se declara que la supresión de la Circunscripción del Registro Civil 4ª 'Palmilla', del departamento de Santa Cruz, ordenada por decreto supremo Nº 90, de 13 de Enero del presente año, regirá a contar desde el 1º de Marzo del mismo año y no desde la fecha que se indica en el mencionado decreto.
