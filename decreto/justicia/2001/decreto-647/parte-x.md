@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Visión Mundial para la Familia", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de octubre de 1998 y 28 de marzo de 2001, otorgadas ante el Notario Público de Viña del Mar, don Gilberto Harris Dazarola.
