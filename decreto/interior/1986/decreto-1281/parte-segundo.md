@@ -1,0 +1,6 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos lo y 4° de los estatutos de los Clubes Deportivos que indica:
+- "Chaguito Morning", Unidad Vecinal No. 1, Comuna de Cerro Navia (ex-Unidad Vecinal No. 21, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 149 de 27 de Enero de 1983, Diario Oficial 31.556, de 1983, Expediente 4208, Región Metropolitana.
+- "Atlético Libertad", Unidad Vecinal No. 12, Comuna de Cerro Navia (ex-Unidad Vecinal No. 32, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1260 de 20 de Noviembre de 1984, Diario Oficial 32.071, de 1985, Expediente 5435, Región Metropolitana.
+- "Juventud Sarita", Unidad Vecinal No. 19, Comuna de Cerro Navia (ex-Unidad Vecinal No. 39, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 556 de lo de Junio de 1984, Diario Oficial 31.923, de 1984, Expediente 5148, Región Metropolitana.
+- "Juventud Huracán", Unidad Vecinal No. 22, Comuna de Cerro Navia (ex-Unidad Vecinal No. 42, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1258 de 20 de Noviembre de 1984, Diario Oficial 32.146, de 1985, Expediente 5550, Región Metropolitana.
+Inscríbase en los registros correspondientes.
