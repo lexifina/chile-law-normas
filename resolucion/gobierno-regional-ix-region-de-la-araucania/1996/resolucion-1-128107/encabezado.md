@@ -1,0 +1,14 @@
+MODIFICA PLAN REGULADOR DE VILLARRICA
+(Resolución)
+Núm. 1.- Temuco, 10 de enero de 1996.- Vistos:
+1) El oficio Ord. Nº 01377 de 7 de noviembre de 1995 de la Sra. Secretaria Regional Ministerial de Vivienda y Urbanismo (S) IX Región e informe técnico Nº 32-1995 de esa misma Secretaría que recomienda modificaciones al Plan Regulador Comunal de Villarrica en los términos que en este último documento se indican.
+2) El acuerdo Nº 543 adoptado por el Consejo Regional en la Sesión Ordinaria Nº 63 celebrada el 21 de diciembre de 1995 que aprueba las modificaciones al Plan Regulador Comunal de Villarrica.
+3) El acuerdo del Concejo Municipal de Villarica de fecha 30 de agosto de 1994 adoptado en la sesión ordinaria Nº 93 que aprueba el Proyecto de Modificación Propuestas al Plan Regulador Comunal de la Ciudad de Villarrica y el decreto alcaldicio Nº 717 de 18 de noviembre de 1994.
+4) La aprobación del Concejo Municipal de Villarrica efectuada en sesión ordinaria Nº 139 de fecha 5 de septiembre de 1995 a las sugerencias formuladas por la Secretaría Regional Ministerial de Vivienda y Urbanismo IX Región.
+5) El decreto alcaldicio Nº 688, del Sr. Alcalde de Villarrica, de fecha 13 de septiembre de 1995.
+6) Los certificados s/n del Secretario Municipal de la Municipalidad de Villarrica de fecha 19.08.94 que acredita que el citado Proyecto de Modificación de Plan Regulador fue expuesto al público desde el 22 de junio al 22 de julio de 1994, habiéndose publicado los avisos los días 18 y 22 de junio de 1994 en un diario de los de mayor circulación en la comuna y, además, de circulación regional de fecha 15.11.94 que acredita que no se recepcionaron observaciones o reclamos a dichas modificaciones; y, de fecha 15.11.94 que deja constancia de que las mencionadas modificaciones fueron aprobadas por el Concejo Municipal en su sesión ordinaria Nº 93 del 30 de agosto de 1994.
+7) El memorándum Nº 001 del 03.01.96 del Secretario Ejecutivo del Consejo Regional del Gobierno Regional de la Araucanía, dirigido al Sr. Intendente de la IX Región y Ejecutivo del Gobierno Regional por el que adjunta certificado de fecha 29.12.95 que acredita el acuerdo del Consejo Regional que aprobó el Proyecto de Modificaciones al Plan Regulador de Villarrica.
+8) Los artículos 20, letra f), 36 letra c) y 24 letra o) de la Ley Orgánica Constitucional de Gobierno y Administración Regional Nº 19.175.
+9) Lo dispuesto en los artículos 41, 42, 43, 44 y 45 de la Ley General de Urbanismo y Construcciones cuyo texto fue fijado por el D.S. 458 de 1976 del Ministerio de Vivienda y Urbanismo, en el artículo 2.1.7 de la Ordenanza General de la citada ley contenida en el D.S. Nº 47 de 1992 del mismo Ministerio y en la Ley Orgánica Constitucional de Municipalidades Nº 18.695.
+10) La resolución Nº 55 de 1992 de la Contraloría General de la República.
+R e s u e l v o:
