@@ -1,0 +1,7 @@
+DETERMINA CENTROS DE TRANSITO Y DISTRIBUCION, CENTROS DE OBSERVACION Y DIAGNOSTICO Y ESTABLECIMIENTOS DESTINADOS A LA ATENCION DE PERSONAS MENORES DE EDAD
+Santiago, 27 de diciembre de 1994.- Hoy se decretó lo que sigue:
+Núm. 1.698.- Vistos: Estos antecedentes, las atribuciones previstas en el artículo 32 N° 8 de la Constitución Política de la República de Chile; lo dispuesto en los artículos 16 y 71 de la Ley N° 16.618, en el artículo 3° N° 4° del Decreto Ley N° 2.465, de 1979, Ley Orgánica del Servicio Nacional de Menores, en los artículos 1° y 2° del Decreto Supremo N° 356, de 1980, en el Decreto Supremo N° 830, de 1990 y en el artículo 1° letra d) de la Ley N° 19.343, y
+Considerando:
+1°.- Que es propósito del actual Gobierno adecuar sustantivamente la legislación a las disposiciones de la Convención sobre los Derechos del Niño, Ley de la República de Chile:
+2°.- Que es asimismo política del Gobierno propender a la erradicación definitiva de los menores de edad de los establecimientos penitenciarios de adultos, y 3°.- Que de conformidad al artículo 71 de la Ley N° 16.618, agregado por el artículo 1° letra d) de la Ley N° 19.343, el Presidente de la República mediante Decreto Supremo expedido a través del Ministerio de Justicia determinará los Centros de Tránsito y Distribución, los Centros de Observación y Diagnóstico y los establecimientos en que podrán ser internados los menores que pudieren ser sometidos a examen de discernimiento, en aquellos lugares en que no existan Centros de Observación y Diagnóstico.
+Decreto:
