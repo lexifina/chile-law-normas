@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse la Convención Interamericana sobre Asistencia Mutua en Materia Penal y su Protocolo Facultativo, adoptados el 23 de mayo de 1992 y el 11 de junio de 1993, respectivamente; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
