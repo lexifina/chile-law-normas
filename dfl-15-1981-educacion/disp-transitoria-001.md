@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los aportes fiscales y el crédito fiscal universitario que corresponderá al Instituto Profesional de Chillán se determinará en conformidad a lo establecido en los artículos 1°, 2°, 4° y 5° y transitorios del D.F.L. N° 4, de 1981.
