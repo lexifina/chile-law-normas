@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Los Secretarios Regionales Ministeriales de Educación podrán ejercer las facultades del presente decreto supremo después de transcurrido el plazo de 30 días, contados desde la publicación del presente decreto supremo, con excepción de la XII Región, la que las ejercerá en el plazo de 60 días.

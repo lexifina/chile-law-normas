@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- Los Secretarios Regionales Ministeriales de Educación, en el ejercicio de las facultades que se les delegan, deberán observar estrictamente las limitaciones presupuestarias establecidas en el decreto ley Nº 534, de 1974, y las previstas en otras disposiciones legales vigentes.
