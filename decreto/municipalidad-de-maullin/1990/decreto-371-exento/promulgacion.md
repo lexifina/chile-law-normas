@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional de la X Región de Los Lagos, publíquese en el Diario Oficial de la República de Chile y transcríbase a todos los departamentos de este municipio.- Berta Reyes Manzano, Alcaldesa Comuna Maullín.- Erich González González, Secretario Municipal.
