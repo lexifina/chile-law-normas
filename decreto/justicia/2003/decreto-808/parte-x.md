@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 250, de 13 de marzo de 1998, en el sentido de dejar establecido que doña María Gabriela Seguel Roa (RUN Nº 5.174.763-1), Síndico Privado de Quiebras, ejercerá sus funciones en las regiones Metropolitana, Sexta, Séptima, Octava, Novena y Décima.
