@@ -1,6 +1,0 @@
-Por resolución N° 78, de 18 de Enero de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Juan Manuel Ulloa Hernández R.U.T. N° 8.303.699-0, domiciliado en la ciudad de Mehuín, calle Carlos Acharán Arce s/n, provincia de Valdivia, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Choro, en un sector del Río Lingue, comuna de Mariquina, Provincia de Valdivia, X Región, en un área de 2.000 m2. La coordenadas geográficas son las siguientes de acuerdo con el plano que acompaña a su. solicitud signado por el Servicio Nacional de Pesca con el Ordinal N° 1132 y la carta del Instituto Geográfico Militar N° 3915-7300:
-Vértice : A Latitud : 39° 26' 42,00" S Longitud: 73° 12' 08,00" W
-Vértice : B Latitud : 39° 26' 46,00" S Longitud: 73° 12' 02,02" W
-Vértice : C Latitud : 39° 26' 46,02" S Longitud:73° 12' 06,01" W
-Vértice : D Latitud : 39° 26' 42,02" S Longitud: 73° 12' 08,02" W
-Las semillas del recurso Choro serán adquiridas de centros de cultivo autorizados de las Regiones X y XI. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
