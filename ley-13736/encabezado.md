@@ -1,0 +1,3 @@
+CONCEDE PENSION, POR GRACIA, A DOÑA MARIA R. DE MONTERO VIUDA DE AGUIRRE Y A SUS HIJAS MENORES ANA, MARIA ISABEL Y GRACIELA CECILIA AGUIRRE MONTERO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
