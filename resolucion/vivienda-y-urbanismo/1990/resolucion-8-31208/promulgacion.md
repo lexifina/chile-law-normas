@@ -1,0 +1,1 @@
+Publíquese el texto íntegro de la presente Resolución y de la Ordenanza Local respectiva en el Diario Oficial, y además publíquese un extracto de ambos documentos en algún diario de los de mayor circulación de la comuna.- Tómese razón, comuníquese, transcríbase, publíques y archívese.- Juan Hernández Galaz, Secretario Regional Ministerial de Vivienda y Urbanismo Va Región.
