@@ -1,5 +1,6 @@
 Artículo único: Apruébense Términos de Referencia para el Desarrollo de Planes de Orientación Vocacional y Laboral que se indican con cargo al Programa de Educación y Capacitación Permanente Chile Califica año 2004, cuyo texto es el siguiente:
-TERMINOS DE REFERENCIA PARA EL DESARROLLO DE PLANES DE ORIENTACION VOCACIONAL Y LABORAL 2004 Primero: Propósito de los Planes de Orientación Vocacional
+TERMINOS DE REFERENCIA PARA EL DESARROLLO DE PLANES DE ORIENTACION VOCACIONAL Y LABORAL 2004
+Primero: Propósito de los Planes de Orientación Vocacional
 El Programa de Educación y Capacitación Permanente contempla una línea de trabajo denominada "Servicios de Consejería y Orientación Vocacional y Laboral". Esta línea pretende adjudicar en un plazo de tres años un total aproximado de 318 Planes de Orientación Vocacional y Laboral integrando a la totalidad de establecimientos de educación regidos por el DFL (Ed.) Nº 2 de 1988 y el decreto ley Nº 3.166 de 1980, que voluntariamente integren Redes de Orientación Vocacional y Laboral.
 Esta línea tiene entre sus propósitos fomentar que los Establecimientos de Enseñanza Media y Educación Media para Adultos, agrupados en redes de cinco establecimientos, preparen un Plan de Orientación Vocacional y Laboral y accedan a fondos del Programa para apoyar en el proceso de toma de decisiones en el ámbito educativo y laboral a las y los estudiantes. Excepcionalmente, se podrían constituir redes de menos de cinco establecimientos cuando éstos se encuentren en condición de extrema lejanía y aislamiento, las que serán autorizadas expresamente por la Coordinación Nacional del Programa Chile Califica y el Secretario Regional Ministerial de Educación correspondiente.
 El Ministerio de Educación invita a los establecimientos subvencionados de Enseñanza Media y Educación Media para Adultos regidos por el DFL (Ed.) Nº 2 de 1988 y el decreto ley Nº 3.166 de 1980 pertenecientes a una misma comuna y/o que tengan proximidad geográfica a conformar redes para la elaboración de Planes de Orientación Vocacional y Laboral. El Programa financiará, durante el año 2004, hasta un máximo de 117 Planes.
@@ -29,9 +30,10 @@ b) Objetivos Específicos:
 Tercero: Instituciones participantes y redes
 a) Podrán postular al financiamiento de Planes de Orientación Vocacional y Laboral redes de establecimientos de educación regidos por el DFL (Ed.) Nº 2 de 1998 y el decreto ley Nº 3.166 de 1980:
 i. de enseñanza media que atiendan a jóvenes y adultos,
-ii. de modalidad científico humanista y/o técnico profesional, y iii. que perciben subvención o aporte del Estado.
+ii. de modalidad científico humanista y/o técnico profesional, y
+iii. que perciben subvención o aporte del Estado.
 Los establecimientos educacionales mencionados deberán contar con Reconocimiento Oficial e impartir Planes de Estudio estructurados en niveles, años, ciclos o semestres aprobados por el Ministerio de Educación.
-Se entenderá por Red: un conjunto de cinco establecimientos educacionales de enseñanza media que conformen un equipo de trabajo, vinculados tanto a sus comunidades escolares como a las comunidades locales, para el desarrollo de un Plan, con la finalidad de mejorar los Servicios de Orientación Vocacional y Laboral que ofrecen a sus estudiantes. Excepcionalmente se podrían constituir redes de menos de cinco establecimientos cuando éstos se encuentren en condición de extrema lejanía y aislamiento, las que serán autorizadas expresamente por la Coordinación Nacional del Programa Chile Califica y el Secretario Regional Ministerial de Educación correspondiente. La Redes de Orientación Vocacional y Laboral deberá tener las siguientes características:
+Se entenderá por Red: un conjunto de cinco establecimientos educacionales de enseñanza media, que conformen un conjunto de trabajo vinculado tanto a sus comunidades escolares como a las comunidades locales, para el desarrollo de un Plan, con la finalidad de mejorar los Servicios de Orientación Vocacional y Laboral que ofrecen a sus estudiantes. Excepcionalmente, se podrán constituir redes de menos de cinco establecimientos cuando éstos se encuentren en condición de extrema lejanía y aislamiento, o en otros casos excepcionales debidamente calificados, por la Coordinación Nacional del Programa Chile Califica y a propuesta del Secretario Regional Ministerial de Educación correspondiente. Las Redes de Orientación Vocacional y laboral deberán tener las siguientes características.
 i. Proximidad geográfica, es decir, ubicación en una misma comuna o territorio local.
 ii. Que exista, en cada establecimiento que la conforma, un profesional contratado que cumpla las funciones de orientador. En el caso que un establecimiento de Educación de Adultos no tenga contratado en su Planta docente un orientador o docente encargado de orientación, esta función podrá ser reemplazada por un docente designado por el establecimiento educacional para estos efectos.
 iii. Los establecimientos educacionales conformarán voluntariamente esta Red.
@@ -41,10 +43,10 @@ Los Planes deberán ser presentados por el sostenedor representante de la red de
 En el caso de que las redes estén conformadas por establecimientos educacionales administrados por sostenedores del sector municipalizado y particular subvencionado, el sostenedor elegido para representar a la red debe ser del sector municipalizado.
 No obstante lo anterior, el Secretario Regional Ministerial de Educación podrá autorizar, mediante Resolución fundada, a un sostenedor del sector particular subvencionado para ejercer como representante de una red, en aquellos casos que el Director Provincial de Educación lo solicite expresamente.
 El sostenedor representante legal de la red será el responsable de:
-* Administrar eficiente y oportunamente los recursos financieros otorgados al Plan de Orientación Vocacional y Laboral que representa, estableciendo una modalidad de ejecución financiera directa de la red.
-* Gestionar entre los sostenedores integrantes de la red la disponibilidad horaria de los participantes de la red y el espacio físico necesario para el desarrollo óptimo de las acciones que contemple el Plan.
-* Asegurar que cada establecimiento integrante de la red sea parte del desarrollo del Plan.
-* Realizar, cuando corresponda, las rendiciones de cuentas y presentarlas a las autoridades del Ministerio de Educación.
+. Administrar eficiente y oportunamente los recursos financieros otorgados al Plan de Orientación Vocacional y Laboral que representa, estableciendo una modalidad de ejecución financiera directa de la red.
+. Gestionar entre los sostenedores integrantes de la red la disponibilidad horaria de los participantes de la red y el espacio físico necesario para el desarrollo óptimo de las acciones que contemple el Plan.
+. Asegurar que cada establecimiento integrante de la red sea parte del desarrollo del Plan.
+. Realizar, cuando corresponda, las rendiciones de cuentas y presentarlas a las autoridades del Ministerio de Educación.
 b) Suscripción de Acta de Constitución de Red:
 Todos los establecimientos pertenecientes a la red deberán suscribir un Acta de Constitución de la Red de Orientación Vocacional y Laboral donde se explicite que, para efectos de este Plan, actuarán representadas por una de ellas, quien será para todos los efectos legales contraparte del Ministerio de Educación.
 c) El Plan deberá estar suscrito por:
@@ -70,7 +72,8 @@ El Plan de Orientación Vocacional y Laboral comprenderá las acciones que en co
 El número de estudiantes beneficiarios, para efectos del cálculo del monto del Plan, será entendido como aquellos estudiantes de enseñanza media relacionados directa y explícitamente con los Objetivos y Actividades propuestos en el Plan. Se considerará la matrícula de los estudiantes según el boletín de subvenciones al mes de mayo del año 2004.
 En todo caso, el monto máximo de financiamiento por el Plan no podrá exceder de la suma equivalente a 550 Unidades Tributarias Mensuales, al valor de la UTM correspondiente al mes de mayo de 2004.
 Para realizar el cálculo del monto financiado por el Programa "Chile Califica" se debe considerar la siguiente fórmula:
-Monto Total Plan = $2.500.000 + ( $2.150 x número de alumnos beneficiarios) hasta un tope máximo de 550 UTM b) Requisitos y forma del traspaso de fondos:
+Monto Total Plan = $2.500.000 + ( $2.150 x número de alumnos beneficiarios) hasta un tope máximo de 550 UTM
+b) Requisitos y forma del traspaso de fondos:
 i. La transferencia de recursos financieros por parte del Ministerio se realizará una vez tramitado totalmente el acto administrativo que apruebe el respectivo convenio, de acuerdo a lo señalado en el punto iii.
 ii. Para los efectos de las transferencias de recursos el representante legal de la red deberá abrir una cuenta bancaria destinada exclusivamente al depósito y administración de los fondos de los Planes de Orientación Vocacional y Laboral.
 iii. La transferencia de recursos se efectuará a través de las Secretarías Regionales Ministeriales de Educación en tres cuotas:
@@ -78,33 +81,33 @@ Primera Cuota: corresponderá al 40% del total del financiamiento del Plan, y se
 Segunda Cuota: de un 30%, que se transferirá durante el primer año de ejecución del Plan, previa aprobación por parte de la Secretaría Regional Ministerial de Educación del informe de avance y rendición de cuentas de al menos el 90% de la cuota anterior respectiva.
 Tercera cuota: de un 30%, se transferirá durante el segundo año de ejecución del Plan, previa aprobación por parte de la Secretaría Regional Ministerial de Educación del informe de avance y rendición de cuentas del 100% de la primera cuota respectiva y, al menos, el 90% de la cuota anterior.
 iv. Al inicio del penúltimo mes de ejecución del Plan se deberá entregar un Informe Final conjuntamente con la Rendición de Cuentas Final, respecto del cual el Ministerio de Educación tendrá un plazo de 15 días hábiles para aprobarlos. Una vez que el Ministerio de Educación haya otorgado su aprobación a los documentos antedicho la red informará a sus comunidades escolares sobre el logro de los objetivos y el uso de los recursos financieros.
-c) Itemes financiables por el Ministerio de
-Educación:
+c) Itemes financiables por el Ministerio de Educación:
 i. Gastos elegibles: Los fondos que aporta el Ministerio de Educación sólo podrán destinarse a gastos directamente relacionados con el desarrollo del Plan de Orientación Vocacional y Laboral, aprobado por el Ministerio de Educación, considerados en los siguientes ítemes:
-* Gastos de Operación
+. Gastos de Operación
 Los gastos de operación es la estimación del gasto en insumos y servicios que se consumirán en el plazo de la ejecución del Plan.
-* Insumos: materiales fungibles que se utilizarán para la puesta en marcha o durante la ejecución del Plan, tales como resmas de papel, lápices y otros.
-* Servicios: productos intangibles tales como transporte, fletes, despacho de correspondencia, alojamiento y alimentación de estudiantes o educadores en el marco de visitas o eventos definidos en el Plan.
-* Caja Chica: para el pago de gastos menores cotidianos. Este gasto no podrá exceder del 5% del monto total del Plan.
-* Desarrollo Profesional:
+. Insumos: materiales fungibles que se utilizarán para la puesta en marcha o durante la ejecución del Plan, tales como resmas de papel, lápices y otros.
+. Servicios: productos intangibles tales como transporte, fletes, despacho de correspondencia, alojamiento y alimentación de estudiantes o educadores en el marco de visitas o eventos definidos en el Plan.
+. Caja Chica: para el pago de gastos menores cotidianos. Este gasto no podrá exceder del 5% del monto total del Plan.
+. Desarrollo Profesional:
 Estos gastos no podrán exceder de 30% del costo total del Plan y se refieren a:
-* Perfeccionamiento y/o capacitación a orientadores y docentes.
-* Contratación de profesionales especialistas y monitores de apoyo a la ejecución del Plan.
-* Inversión:
+. Perfeccionamiento y/o capacitación a orientadores y docentes.
+. Contratación de profesionales especialistas y monitores de apoyo a la ejecución del Plan.
+. Inversión:
 La inversión se entenderá como el desembolso necesario para adquirir los bienes materiales requeridos por el Plan con el objeto de obtener beneficios futuros. Los Planes podrán considerar gastos de inversión solamente cuando éstos sean entendidos como equipamiento e infraestructura:
-* Equipamiento: se refiere a los bienes necesarios para ejecutar el Plan. Ejemplo: mobiliario, equipamiento de oficina, equipamiento computacional, textos, publicaciones científicas, revistas, etc.
-* Infraestructura: se refiere sólo a la ampliación o reparación de espacios inmuebles destinados a la ejecución del Plan.
+. Equipamiento: se refiere a los bienes necesarios para ejecutar el Plan. Ejemplo: mobiliario, equipamiento de oficina, equipamiento computacional, textos, publicaciones científicas, revistas, etc.
+. Infraestructura: se refiere sólo a la ampliación o reparación de espacios inmuebles destinados a la ejecución del Plan.
 La inversión de un Plan de Orientación Vocacional y Laboral no puede exceder al 20% del monto total del Plan.
 ii. Gastos no elegibles:
 Los fondos aportados por el Ministerio de Educación no podrán utilizarse en honorarios, sueldos o pago de horas extraordinarias de personal docente, docentes directivos de los establecimientos educacionales que integren la red, ni de funcionarios de los Ministerios de Educación, Trabajo y Economía de cualquiera de sus niveles o dependencias.
-Octavo: Aprobación Técnica de los Planes El proceso de evaluación de los Planes constará de dos etapas y su organización estará a cargo de la Secretaría Regional Ministerial de Educación, de acuerdo a orientaciones que serán entregadas por la Dirección del Programa Chile Califica.
+Octavo: Aprobación Técnica de los Planes
+El proceso de evaluación de los Planes constará de dos etapas y su organización estará a cargo de la Secretaría Regional Ministerial de Educación, de acuerdo a orientaciones que serán entregadas por la Dirección del Programa Chile Califica.
 Este proceso tendrá un carácter formativo, es decir, los Planes deberán cumplir con una serie de estándares de calidad en cada una de sus partes: No obstante en el caso que en la primera instancia de evaluación esos estándares no sean alcanzados, el Plan se devolverá a la Red para su reformulación y presentación.
 a) Primera Instancia:
 i. En cada región se conformará una Comisión Regional de Evaluación, que será de responsabilidad de la Secretaría Regional Ministerial de Educación y contará con la asesoría de la Dirección Nacional del Programa Chile Califica. Esta comisión estará integrada por representantes del nivel central del Programa Chile Califica, de la Secretaría Regional Ministerial de Educación, de los Departamentos Provinciales correspondientes y uno o más evaluadores externos, expertos en el área de orientación y/o mercado laboral.
 ii. La Comisión Regional de Evaluación tendrá la responsabilidad de analizar los antecedentes administrativos y técnicos de cada Plan, solicitar información adicional cuando considere necesario y sugerir modificaciones a los Planes.
 iii. En esta etapa la comisión realizará una evaluación técnica de las propuestas, elaborando un Informe Regional de Evaluación sobre los contenidos de cada Plan. La evaluación estará dirigida a determinar el logro de dos objetivos:
-* Calidad General de la propuesta: entendida como una respuesta pertinente a los problemas de Orientación Vocacional y Laboral de los establecimientos que pertenecen a la red y relevante en cuanto define la importancia del problema a enfrentar.
-* Coherencia interna: entendida como la estructura y organización de las partes del Plan en forma sistémica, armónica y lógica respecto del objetivo que se propone alcanzar.
+. Calidad General de la propuesta: entendida como una respuesta pertinente a los problemas de Orientación Vocacional y Laboral de los establecimientos que pertenecen a la red y relevante en cuanto define la importancia del problema a enfrentar.
+. Coherencia interna: entendida como la estructura y organización de las partes del Plan en forma sistémica, armónica y lógica respecto del objetivo que se propone alcanzar.
 Las propuestas serán evaluadas considerando el mayor o menor logro de los dos objetivos señalados, asignándose en cada caso un puntaje de entre 1 y 5 puntos, donde 1 corresponde a un logro Muy Insatisfactorio, 4 a uno Aceptable y 5 a uno Muy Satisfactorio. El puntaje obtenido por cada oferta en cada uno de dichos objetivos será ponderado de acuerdo a los siguientes porcentajes, siendo elegidos aquellos Planes que obtengan la evaluación más alta.
 Criterios de Evaluación Ponderación
 Calidad General de la Propuesta 80%
@@ -126,17 +129,18 @@ iv. Las garantías estipuladas en la cláusula Undécima de este documento.
 Décimo: Suspensión de los aportes o término anticipado del convenio
 a) El Ministerio de Educación podrá suspender temporalmente los aportes al Plan o poner término anticipado al convenio por las causales que se indican, las que serán certificadas por el Ministerio de Educación:
 i. Retraso en la ejecución de las acciones conducentes al cumplimiento de los objetivos del Plan;
-ii. La no realización de las acciones o el no cumplimiento de alguno de los compromisos del Plan, o iii. Otorgar a los recursos aportados un uso distinto a los fines del Plan.
+ii. La no realización de las acciones o el no cumplimiento de alguno de los compromisos del Plan, o
+iii. Otorgar a los recursos aportados un uso distinto a los fines del Plan.
 b) En el evento que el Ministerio de Educación adopte la decisión de poner término anticipado al convenio respectivo, el sostenedor representante de la red deberá proceder a la restitución íntegra de los recursos percibidos por concepto de aporte para la ejecución del Plan debidamente reajustados conforme a la variación experimentada por el Indice de Precios al Consumidor (I.P.C.) entre la fecha de recepción de los señalados recursos y la fecha de su restitución efectiva. En caso de haberse adquirido bienes con los recursos percibidos, deberá restituirse el monto en dinero equivalente a dichos bienes.
 Undécimo: Garantías de los Convenios
 a) Junto con la suscripción del convenio, el sostenedor representante legal de establecimiento particular subvencionado deberá entregar una garantía de fiel cumplimiento del convenio consistente en una boleta bancaria o letras de cambio a la vista suscrita ante Notario renovable cada 11 meses, por un monto equivalente al 3% del total del aporte que el Ministerio efectuará para la ejecución del Plan.
 b) Para el traspaso de cuotas, el sostenedor representante legal de establecimiento particular subvencionado deberá entregar garantía de anticipo equivalente al monto del mismo a través de boleta de garantía bancaria, Póliza de Seguro o letra de cambio, suscrita ante Notario a nombre del Ministerio de Educación.
 c) En el caso que el representante legal de la red fuere un sostenedor particular subvencionado se exigirá, además, una caución que podrá consistir en una Póliza de Seguros por un monto equivalente al 3% del total del Plan, tomada por el profesional que maneje tales recursos a favor del Fisco Ministerio de Educación, destinada a garantizar la debida administración de los recursos financieros a su cargo.
+d) En el caso de aquellas redes que estén conformadas exclusivamente por establecimientos educacionales municipalizados, se omitirá la exigencia de entregar las garantías antes señaladas. Esta exigencia será plenamente exigible respecto de las redes constituidas tanto por sostenedores privados, como por sostenedores privados y municipalizados, caso en el cual los integrantes de la red deberán designar a un representante privado que pueda cumplir esta exigencia, de conformidad al procedimiento establecido en el numeral cuatro de los presentes Términos de Referencias
 Se le otorga la facultad al Ministerio de Educación para hacer efectivas las garantías antes señaladas, la que se entenderá concedida por el solo hecho de hacer entrega de ellas, en el evento que las rendiciones de cuentas no se presenten dentro de los plazos que se estipularán en el convenio respectivo o el Ministerio de Educación ponga término anticipado al convenio, sin perjuicio de las acciones legales que procedan para exigir la restitución del total de los aportes.
 En el caso de aquellas redes que estén conformadas en su totalidad por establecimientos educacionales municipalizados, se omitirá la exigencia de entregar las garantías antes señaladas. Esta exigencia será plenamente exigible respecto de aquellas redes constituidas enteramente por sostenedores privados, como respecto de aquellas redes mixtas que incorporen tanto sostenedores privados como municipalizados. En este caso, los integrantes de la respectiva red deberán designar a un representante que sea sostenedor privado, a objeto de poder cumplir con esta exigencia.
 Duodécimo: Seguimiento, Supervisión y Administración de los Planes
-a) El Programa de Educación y Capacitación
-Permanente, a través de su Dirección Nacional, y la Coordinación Regional del Programa en las Secretarías Regionales Ministeriales de Educación y sus respectivos Departamentos Provinciales de Educación estarán facultados para realizar seguimiento y evaluación a estas experiencias.
+a) El Programa de Educación y Capacitación Permanente, a través de su Dirección Nacional, y la Coordinación Regional del Programa en las Secretarías Regionales Ministeriales de Educación y sus respectivos Departamentos Provinciales de Educación estarán facultados para realizar seguimiento y evaluación a estas experiencias.
 b) La Secretaría Regional Ministerial de Educación será responsable de controlar los gastos en que incurran las redes con los fondos entregados para la ejecución de los Planes, a través de las revisiones de las Rendiciones de Cuentas de los recursos asignados, que se señalan en la cláusula séptima para el traspaso de las cuotas.
 c) La Rendición de Cuentas debe ser realizada en un Formulario que estará a disposición en los Departamentos Provinciales de Educación, documentado con los originales de las facturas involucradas en la rendición (si el sostenedor es una Corporación o un particular), o con fotocopias de las facturas (si el sostenedor es una Municipalidad).
 d) Los Departamentos Provinciales de Educación realizarán asesoría técnica para el desarrollo efectivo de las actividades de la red.
