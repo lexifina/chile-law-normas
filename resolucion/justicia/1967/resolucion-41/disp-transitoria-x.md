@@ -1,0 +1,1 @@
+Art. Transitorio.- Las instituciones que hayan sido reconocidas como colaboradoras de la acción del Consejo Nacional de Menores por resolución interna de éste, deberán remitir al Consejo los antecedentes a que se refiere el artículo segundo de este reglamento dentro del plazo de sesenta días contados desde la fecha de su publicación.
