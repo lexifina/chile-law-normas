@@ -1,0 +1,2 @@
+Dado en la Sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago, Chile, el 5 de diciembre de 1977. - AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Valdés Puga, General de Brigada, Viceministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento.- Tomás Vásquez Flores, Director General Administrativo.
