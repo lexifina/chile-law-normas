@@ -1,0 +1,3 @@
+1.- Dispónese el uso obligatorio de la técnica de "control integrado" a todos los agricultores de la provincia de Petorca que deseen producir papas y en cuyos predios se constate infestación. Este control comprende la aplicación de nematicidas al suelo, uso de semilla de papa de variedades resistentes al nemátodo dorado y una rotación cultural que para cada caso dispondrá la División de Protección Agrícola.
+2.- Los agricultores cuyos predios estén infestados y no utilicen esta técnica fitosanitaria, no podrán cultivar papa, tomate o berenjena por un período de cinco años a contar de la fecha de la presente resolución.
+3.- El Servicio verificará el cumplimiento estricto de estas disposiciones, a través de los inspectores que para este efecto designe la V Región.
