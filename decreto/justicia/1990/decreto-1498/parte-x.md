@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iniciativa de Defensa Ecológica Austral", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 29 de mayo y 09 de noviembre de 1990, otorgadas ante el Notario Público de Magallanes y Antártica Chilena, don Horacio Silva Reyes.
