@@ -1,0 +1,1 @@
+Segundo: El Comité Olímpico de Chile, en adelante "el Comité", estará desvinculado de toda cuestión política, religiosa, racial y, en general, de todo aquello que no tenga estrecha relación con las actividades atingentes a la cultura física y a los deportes. Su duración será indefinida.
