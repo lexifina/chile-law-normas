@@ -1,0 +1,1 @@
+Establécese a contar del 20 de septiembre del año en curso, el nuevo horario en que cumplirá su jornada de trabajo la Secretaría Regional Ministerial del Trabajo de la X Región, la cual será de 8:30 a 17:30 horas de lunes a viernes.
