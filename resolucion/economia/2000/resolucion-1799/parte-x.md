@@ -1,0 +1,1 @@
+Por resolución Nº 1.799, de 14 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110422, presentada por PESCA CHILE S.A., para instalar y operar el centro de cultivo ubicado en Isla Luz, Canal Vicuña, Caleta Gabriela, comuna de Aysén, provincia de Aysén, XI Región.
