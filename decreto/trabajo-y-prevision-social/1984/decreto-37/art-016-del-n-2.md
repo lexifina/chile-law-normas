@@ -1,0 +1,3 @@
+Artículo 16°.- Los representantes de los afiliados serán elegidos en votación directa y secreta por todos los afiliados; durarán dos años en sus cargos y no podrán ser reelegidos. En el mismo acto se elegirán, también, representantes suplentes, que actuarán en caso de ausencia o impedimento de los titulares.
+Para ser elegido miembro titular o suplente se requiere haber estado afiliado al Bienestar durante un año, a lo menos; estar al día en el cumplimiento de sus obligaciones para con el Bienestar y no haber sido sancionado con una medida disciplinaria por el Bienestar o por el Servicio en el cual desempeña sus funciones en los tres años anteriores a la elección.
+Un reglamento interno dictado por la Junta regulará la elección de dichos representantes.

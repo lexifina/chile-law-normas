@@ -1,0 +1,1 @@
+Artículo 22°.- Los fondos del Bienestar serán depositados en una cuenta subsidiaria de la Cuenta Unica Fiscal, contra la cual girarán conjuntamente el Director del Servicio de Registro Civil e Identificación, o la persona que éste designe, y el Jefe del Bienestar, como titulares, y como suplentes las personas que la Junta designe.

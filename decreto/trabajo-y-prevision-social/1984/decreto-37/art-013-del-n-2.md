@@ -1,0 +1,1 @@
+Artículo 13°.- El afiliado que sea expulsado por la Junta, de acuerdo con lo estipulado en este Reglamento, no podrá reincorporarse, debiendo pagar las deudas que tiene pendientes con el Bienestar en la forma y condiciones que determine la Junta.
