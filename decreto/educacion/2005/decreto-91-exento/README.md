@@ -1,0 +1,6 @@
+# Decreto 91 EXENTO de 2005, Ministerio de Educación: RENUEVA DESIGNACION INTEGRANTE EN EL CONSEJO DE CALIFICACION CINEMATOGRAFICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=235287&idVersion=2005-02-05>
+- Date: 2005-02-05 (LeyChile (BCN), versión «Única» vigente desde el 5 de febrero de 2005 (2005-02-05); publicada en el Diario Oficial el 5 de febrero de 2005, promulgada el 25 de enero de 2005)
+- Text layer: html
+- Units: 1
