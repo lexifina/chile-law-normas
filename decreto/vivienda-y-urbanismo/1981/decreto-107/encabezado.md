@@ -1,0 +1,5 @@
+OTORGA NUEVO PLAZO PARA LOS FINES QUE SE SEÑALA
+Santiago, 4 de Junio de 1981.- Hoy se decretó lo que sigue:
+Núm. 107.- Visto: Lo dispuesto en el inciso octavo del artículo 24º del Reglamento Especial de Viviendas Económicas, substituido por el D.S. Nº 99 (V. y U.), da 1977; el inciso segundo del articulo transitorio del D.S. Nº 99, (V. y U.) de 1977; el artículo 21 inciso cuarto de la ley Nº 16.391 y las facultades que me confiere el número 8º del articulo 32 de la Constitución Política de 1980, y
+Considerando: Que razones urbanísticas aconsejan conceder un nuevo Plazo para que se autorice la construcción de viviendas que no cumplan con las exigencias del D.F.L. Nº 2, de 1959, en loteos aprobados conforme a dicho texto legal con anterioridad a la vigencia del D.S. 99, (V. y U.), de 1977, cuyo artículo transitorio, en su inciso segundo, otorgó el plazo de un año para que los propietarios de esos loteos obtuvieran dicha autorización, siendo asimismo conveniente que se regularicen aquellas construcciones que por las circunstancias antes señaladas no han sido recibidas por las Direcciones de Obras Municipales.
+Decreto:
