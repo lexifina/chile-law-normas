@@ -1,0 +1,3 @@
+1.- Reemplázase el texto de la letra d) del Artículo 4° del DS No. 39, de 1985, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, por el siguiente: "Para licencia Clase B: dos vehículos motorizados de cuatro ruedas, los que podrán ser para transporte de personas con capacidad de hasta 7 asientos, excluido el del conductor, o de carga de capacidad igual o inferior a 800 kilogramos.".
+2.- Se entenderá que toda referencia a automóviles en el DS No. 39 de 1985, del Ministerio de Transportes y Telecomunicaciones, comprenderá los vehículos señalados en el No. 1 precedente, exceptuando la del Artículo 4°, letra b.
+3.- Derógase el DS No. 23/86 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en trámite.
