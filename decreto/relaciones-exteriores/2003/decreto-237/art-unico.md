@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Programa Ejecutivo al Memorándum de Entendimiento sobre Cooperación Cultural y Científica para el período 2003 - 2007, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Polonia el 22 de agosto de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
