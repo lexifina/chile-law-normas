@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de ciento ochenta días, contado desde la fecha de publicación de esta ley, deberá dictarse un reglamento relativo a la normativa que por el artículo 1º de la presente ley se incorpora al Código del Trabajo.".
