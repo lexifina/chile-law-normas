@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia IV Región, Gobernación Provincial de Limarí, Secretaria Municipal, Jefes de Departamentos Municipales.- Publíquese en el Diario Oficial de la República de Chile.- Archívese.- Sylvia Morey Jiliberto, Alcaldesa.- Cecilia Videla Salinas, Secretaria Municipal Suplente.
