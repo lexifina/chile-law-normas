@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-3} Artículo 1.o- A los actuales funcionarios de la Planta Administrativa del Ministerio del Interior, no les serán aplicables las disposiciones contempladas en el artículo 14.o del D.F.L. N.o 338, de 6 de Abril de 1960.
