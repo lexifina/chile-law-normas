@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Paine un Lugar para la Memoria", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de septiembre y 11 de noviembre de 2004, ambas otorgadas ante el Notario Público Interino de la Novena Notaría Pública de Santiago, don Aníbal Opazo Callis.
