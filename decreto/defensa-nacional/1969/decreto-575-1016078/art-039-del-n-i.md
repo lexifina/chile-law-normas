@@ -17,7 +17,7 @@ registro grueso.
 d.- Patrón de Pesca Costero.
 1.- Mando de naves pesqueras hasta 400 TRG. para
 operar dentro de la zona correspondiente hasta
-una distancia mínima de -10 millas de la
+una distancia máxima de 40 millas de la
 costa.
 En las zonas I y II, podrán alejarse hasta 60
 millas. Más allá de las 60 millas, lo harán
