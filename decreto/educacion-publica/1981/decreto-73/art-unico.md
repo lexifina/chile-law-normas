@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico la Capilla del antiguo Lazareto de San Vicente de Paul, ubicada en el interior del predio que ocupa la Facultad de Medicina, Sede Santiago Norte, de la Universidad de Chile, de calle Santos Dumont 999, de la ciudad de Santiago.
