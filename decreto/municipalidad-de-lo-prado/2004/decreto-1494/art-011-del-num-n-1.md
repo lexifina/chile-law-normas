@@ -1,0 +1,1 @@
+Artículo 11º: Los decretos alcaldicios que afectaren a otros Servicios Públicos serán notificados mediante su transcripción efectuada por medio de un oficio dirigido al Jefe Superior del Servicio respectivo.
