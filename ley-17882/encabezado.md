@@ -1,0 +1,4 @@
+Ley 17882
+FACULTA AL PRESIDENTE DE LA REPUBLICA PARA PROMULGAR LAS MODIFICACIONES AL DFL. N° 1, DE 1971
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
