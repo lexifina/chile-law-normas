@@ -1,0 +1,2 @@
+Artículo séptimo.- La zona de servicio de la concesión solicitada para la distribución de gas de red, está indicada en color azul en el plano Enagas NºDGN-002, Zona de servicio para la distribución de gas de red para gas natural comuna de Temuco, escala 1:10.000.
+Nota: En el plano general y en el plano de la zona de servicio se indican las instalaciones más importantes y las anexas a la red de distribución.
