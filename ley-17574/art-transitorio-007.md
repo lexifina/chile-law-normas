@@ -1,0 +1,1 @@
+Artículo 7.- Al proveerse los cargos en los Juzgados del Trabajo que se crean en el departamento de Santiago, se dará preferencia a los traslados que soliciten los funcionarios del Juzgado del Trabajo del departamento Presidente Aguirre Cerda que fueron trasladados del Sexto Juzgado del Trabajo del departamento de Santiago, por disposicón de la ley N° 16.899.
