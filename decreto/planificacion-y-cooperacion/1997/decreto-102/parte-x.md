@@ -1,0 +1,3 @@
+1º Nómbrase, a contar del 7 de abril de 1997, a doña María Rebeca Bulnes Rozas, RUT Nº 6.949.945-7, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región del Maule (Talca).
+2º La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º Impútese el gasto que demande este decreto a la partida 21-01-01, subtítulos 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación y Cooperación. (Serplac VII Región).
