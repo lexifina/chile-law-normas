@@ -1,0 +1,1 @@
+Artículo 2.- No obstante lo dispuesto en el artículo anterior, las gestiones sobre autorizaciones para enajenar, arrendar y dar en aparcería tierras indígenas, se seguirán conociendo por el Instituto de Desarrollo Indígena, conforme a las disposiciones de esta ley.
