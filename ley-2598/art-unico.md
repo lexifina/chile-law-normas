@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, la pension de montepío de que gozan las hijas solteras del jeneral de la Independencia, don José Antonio Bustamante, a la suma de doscientos pesos mensuales, de que gozaran en conformidad a la lei de montepío militar.
