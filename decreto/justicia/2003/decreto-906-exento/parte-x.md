@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad "Corporación Pro Memorial Jaime Guzmán E.", que se podrá denominar indistintamente "Corporación Educacional Jaime Guzmán E.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de mayo y 15 de octubre de 2003, otorgadas en la Notaría Pública de Santiago, de don Sergio Rodríguez Garcés.
