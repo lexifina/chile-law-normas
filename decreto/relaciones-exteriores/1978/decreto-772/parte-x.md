@@ -1,0 +1,1 @@
+Apruébase el Acuerdo Complementarlo sobre Cooperación en el Campo de las Ciencias Geográficas, suscrito entre los Gobiernos de las Repúblicas de Chile y Francia, en Santiago el 3 de Diciembre de 1978.
