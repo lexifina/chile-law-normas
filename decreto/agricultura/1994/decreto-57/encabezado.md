@@ -1,0 +1,3 @@
+AUTORIZA LA CIRCULACION DE VEHICULO QUE INDICA DEL SERVICIO AGRICOLA Y GANADERO
+Santiago, 6 de Julio de 1994.- Hoy se decretó lo que sigue:
+Núm. 57 exento.-
