@@ -1,0 +1,1 @@
+- Patricio Gálvez Strappa, Secretario Regional Ministerial Transportes y Telecomunicaciones IX Región de la Araucanía.
