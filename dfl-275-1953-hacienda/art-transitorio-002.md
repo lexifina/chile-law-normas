@@ -1,0 +1,1 @@
+Artículo 2.o No obstante lo dispuesto en el inciso 2.o del artículo 9.o del presente cuerpo legal, la primera designación que se efectúe de Director del Departamento de Renta, podrá recaer en un funcionario que no tenga título de abogado.
