@@ -1,0 +1,1 @@
+Por resolución N° 244, de 11 de Julio de 1983, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Rodolfo Rojas y Cía. Ltda., domiciliada en Antofagasta, para utilizar como materia prima en la elaboración de congelados, las especies pulpo y jibia.
