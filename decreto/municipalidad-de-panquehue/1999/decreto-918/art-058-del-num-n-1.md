@@ -1,0 +1,1 @@
+Art. 58: Un ejemplar del acta, con sus hojas foliadas se pegará por estricto orden de fecha en un libro que al efecto llevará y custodiará el secretario del Consejo y que se denominará ''Libro de Actas del Consejo Económico y Social Comunal''.
