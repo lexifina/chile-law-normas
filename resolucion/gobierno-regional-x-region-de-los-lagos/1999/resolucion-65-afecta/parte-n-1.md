@@ -1,0 +1,1 @@
+1.- Apruébese el Plan Regulador Comunal de Chonchi, comuna de Chonchi, provincia de Chiloé, en conformidad a lo indicado en la Memoria Explicativa, Estudio de Factibilidad de Agua y Alcantarillado y Ordenanza Local y el Plano PRC - CHON- 001-99 y PRC-CHON-002-99, confeccionado a escala 1:2000 por la I. Municipalidad de Chonchi.
