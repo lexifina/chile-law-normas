@@ -1,0 +1,1 @@
+Artículo 83°.- A los Oficiales del Litoral que tengan la calidad de inspectores de telecomunicaciones, se les considerará con grado equivalente al de operador general de radiocomunicaciones de la Marina Mercante.
