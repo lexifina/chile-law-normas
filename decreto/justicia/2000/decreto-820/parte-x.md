@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Teatro Pencopolitano'', con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de marzo de 1999 y 5 de mayo de 2000, otorgadas ante el Notario Público de Concepción, don Francisco Molina Valdés.
