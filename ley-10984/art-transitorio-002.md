@@ -1,0 +1,1 @@
+Artículo 2°. Los Procuradores del Número que tengan 65 años de edad, a lo menos, y gocen de jubilación, podrán reajustarla con la renta equivalente a tantas treinta avas partes como sea el total de los años servidos como Procuradores y en el empleo público por el cual jubilaron".
