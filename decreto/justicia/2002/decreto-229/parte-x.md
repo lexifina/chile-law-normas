@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Rehabilitación y Rescate de Primates, Primates Siglo XXI", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 28 de mayo y 13 de septiembre de 1999 y 2 de abril y 8 de octubre de 2001, otorgadas ante los Notarios Públicos de Santiago, doña Gladys Pizarro Pizarro, las dos primeras, y don Aliro Veloso Muñoz, las dos últimas.
