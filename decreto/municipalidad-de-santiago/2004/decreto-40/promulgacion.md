@@ -1,0 +1,1 @@
+Anótese y transcríbase a todas las reparticiones municipales, Departamento de Relaciones Públicas, Diario Oficial para su publicación y pase a la Dirección de Rentas y Finanzas, para su conocimiento y fines consiguientes.- Joaquín Lavín Infante, Alcalde de Santiago.- Jorge Flisfisch Bronstein, Secretario Municipal (S).
