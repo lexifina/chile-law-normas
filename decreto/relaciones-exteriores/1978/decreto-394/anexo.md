@@ -1,0 +1,12 @@
+ENMIENDA II AL ACUERDO PARA UN PROGRAMA DE EDUCACION MEDICA Y CIENCIAS DE LA SALUD EN CHILE
+El Gobierno de la República de Chile, y
+La Organización Panamericana de la Salud/Organización Mundial de la Salud.
+Deseando continuar colaborando en un programa de educación médica y ciencias de la salud en la República de Chile,
+Convienen en extender hasta el 31 de Diciembre de 1982 la vigencia del Acuerdo firmado el 17 de Agosto de 1972, que expiró el 31 de Diciembre de 1975, y fue prorrogado hasta el 31 de Diciembre de 1977 por la Enmienda I, suscrita el 26 de Abril de 1976.
+Todas las demás partes y provisiones del Acuerdo y Enmienda I permanecen en vigor y son aquí reiteradas.
+Y para que conste, los suscritos, debidamente autorizados para tal efecto, firman esta Enmienda II en tres originales en castellano:
+POR EL GOBIERNO DE LA REPUBLICA DE CHILE
+Fernando Matthei Aubel General de Brigada Aérea, Ministro de Salud Pública. Lugar: Santiago. Fecha: 11 de Abril de 1978.
+Excmo. señor Patricio Carvajal, Ministro de Relaciones Exteriores. Lugar: Santiago. Fecha; 19 de Abril de 1878.
+POR LA ORGANIZACION PANAMERICANA DE LA SALUD I ORGANIZACION MUNDIAL DE LA SALUD
+Héctor R. Acuña, Director Oficina Sanitaria Panamericana. Lugar: Washington D. C. Fecha: 10 de Marzo de 1978.
