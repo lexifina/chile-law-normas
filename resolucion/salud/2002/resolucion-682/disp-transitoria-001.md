@@ -1,0 +1,1 @@
+Primero: Para la primera declaración de los equipos e instrumentos a usar en la actividad de revisiones y pruebas para generadores de vapor y autoc,aves, se concederá un plazo de 60 días hábiles, que se contarán desde la publicación de esta resolución en el Diario Oficial.
