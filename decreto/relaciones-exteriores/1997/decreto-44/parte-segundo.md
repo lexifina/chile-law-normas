@@ -1,0 +1,2 @@
+Artículo segundo.- Tanto el Ministerio de Planificación y Cooperación, como la Agencia de Coo-peración Internacional y demás Servicios Públicos que desarrollen actividades en el campo de la cooperación externa, facilitarán la labor que por el presente decreto se encomienda al Ministerio de Relaciones Exteriores.
+Los órganos de Administración mencionados en el inciso precedente someterán sus políticas, programas, planes y proyectos de cooperación internacional al Ministerio de Relaciones Exteriores, quien los evaluará y se pronunciará sobre ellos.
