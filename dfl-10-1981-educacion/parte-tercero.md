@@ -1,0 +1,1 @@
+Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de la Sede de Iquique de la Universidad de Chile, continuará siéndolo del Instituto Profesional de Iquique
