@@ -11,4 +11,5 @@ En caso de fallecimiento del afiliado, esta ayuda se otorgará en el siguiente o
 6° A la persona que acredite haber efectuado los gastos del funeral.
 d) Educación: Se concederá una asignación de escolaridad, siempre que las disponibilidades presupuestarias lo permitan, a los afiliados y cargas familiares que se encuentren cursando estudios regulares en los niveles pre-básico, medio, técnico, o de educación superior, en un establecimiento del Estado o reconocido por éste, y
 e) Desgravamen: Al fallecimiento de un afiliado se entenderán condonadas automáticamente las deudas que tuviere pendientes con el Servicio de Bienestar por concepto de préstamos que éste le hubiese otorgado.
+f) Ayuda médica: En caso de enfermedad grave y tratamiento médico prolongado de alto costo, calificado como tales por el Consejo Administrativo, se podrá otorgar al afiliado y sus cargas familiares una ayuda económica complementaria de las prestaciones contempladas en el artículo 6º.
 El monto de las ayudas contenidas en las letras anteriores será determinado por el Consejo Administrativo, conforme a lo señalado en la letra g) del artículo 29° del Reglamento General.
