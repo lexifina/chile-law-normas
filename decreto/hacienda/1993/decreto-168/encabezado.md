@@ -1,0 +1,2 @@
+DECLARA FERIA INTERNACIONAL A LA I BIENAL INTERNACIONAL DE ANTICUARIOS
+Núm. 168 exento.- Santiago, de 23 Septiembre de 1993.- Vistos: La solicitud de la Fundación Hogares de Menores La Promesa, de fecha 20 de Septiembre de 1993; y Teniendo Presente: Lo dispuesto en el Decreto de Hacienda N° 159 de 1979, en los Decretos de Interior N° 1407, de 1991 y N° 45, de 1992 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, Decreto:
