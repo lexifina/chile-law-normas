@@ -1,0 +1,3 @@
+MODIFICA GLOSA CUPOS MAXIMOS DE FUNCIONARIOS CON DERECHO A BENEFICIO LEY Nº 19.264 EN SERVICIOS DE SALUD
+Núm. 715 exento.- Santiago, 23 de marzo de 2001.- Visto: Lo establecido en los artículos 4º y 6º del decreto ley Nº 2.763, de 1979; en la resolución exenta Nº 32, de 1994, modificada por las resoluciones exentas Nº 719 y Nº 822, de 1996, y en la resolución exenta Nº 1.285, de 1997, todas del Ministerio de Salud; en la resolución Nº 55, de 1992, de la Contraloría General de la República, y teniendo presente las facultades que me otorga el artículo 2º de la ley Nº 19.264, complementado por la glosa 01 letra a) de la ley Nº 19.702, que establece beneficios a funcionarios de los Servicios de Salud que indica, dicto el siguiente,
+D e c r e t o:
