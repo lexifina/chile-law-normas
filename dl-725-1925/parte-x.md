@@ -1,0 +1,1 @@
+La reunión del Colejio Departamental, que en conformidad a lo dispuesto en el artículo 90 del decreto-lei número 542, debe realizarse en la Oficina de la Intendencia de Santiago, se efectuará en el edificio de la I. Municipalidad.
