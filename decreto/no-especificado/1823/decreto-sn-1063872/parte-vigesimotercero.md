@@ -1,0 +1,2 @@
+Art. 23. La Junta despachará inmediatamente diputados a las provincias del sur y norte del Estado, que, instruidos suficientemente, las impongan de la situación actual de las cosas con los documentos conducentes al logro de los objetos de este Reglamento, de que llevarán copias.
+El patriotismo y probidad de los individuos de la Junta Gubernativa es la garantía en que más fía esta Comisión, y la que, a presencia también de las circunstancias, la hace abstenerse de entrar en un Reglamento más detallado.

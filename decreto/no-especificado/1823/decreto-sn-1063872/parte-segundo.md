@@ -1,0 +1,1 @@
+Art. 2.° El orden de presidencia de la Junta será el de la mayoridad de los sufragios que en su elección tuvieron los individuos de ella, a saber: 1.°, el señor don Agustín Eyzaguirre; 2.°, el señor don José Miguel Infante; 3.°, el señor don Fernando Errázuriz.

@@ -1,0 +1,1 @@
+Art. 14. Toda la correspondencia oficial girará por los Ministerios respectivos, cuyas órdenes serán obedecidas, rubricándose al margen por el Presidente, que llevará también la substanciación en los expedientes.
