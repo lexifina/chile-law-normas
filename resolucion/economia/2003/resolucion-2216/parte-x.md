@@ -1,1 +1,0 @@
-Por resolución Nº 2.216, de 11 de septiembre de 2003, de esta Subsecretaría, autorízase a SALMONES Y PESQUERA NACIONAL S.A., para continuar desarrollando las actividades pesqueras autorizadas a Pesquera Nacional S.A., con las naves "Carolina III", "Macarena IV" y "María Victoria II".
