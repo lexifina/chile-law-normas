@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 29 de febrero de 1992, la renuncia presentada por don Sergio Guillermo García Opazo, al cargo de Director Nacional del Instituto Nacional de la Juventud.
+2º Nómbrase, a contar del 1º de marzo de 1992, a don Francisco Javier Estévez Valencia, RUT Nº6.668.477-6, como Director Nacional del Instituto Nacional de la Juventud, quien por razones de buen servicio deberá asumir sus funciones a contar de la fecha antes citada.
