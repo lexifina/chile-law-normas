@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada ''Todo Transporte Ltda.'', representada legalmente por el Sr. Juan Carlos Widemann Guarda, para impartir los cursos conducentes a la obtención de licencia profesional clases A1, A2, A3, A4 y A5, en la sede ubicada en calle Arauco Nº 465, comuna de Valdivia.
