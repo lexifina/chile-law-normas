@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Memorial de la Vida y la Esperanza", que podrá usar también el nombre "Parque Memorial" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de junio y 20 de julio de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Patricio Raby Benavente.
