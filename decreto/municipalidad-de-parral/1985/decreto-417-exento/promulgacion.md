@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Sr. Intendente Regional, transcríbase a todas las dependencias municipales y archívese.- Gladys González de Ibáñez, Alcaldesa de Parral.- Juan Carlos Alvarez Maigret, Secretario Municipal.
