@@ -1,0 +1,2 @@
+1.- Apruébase la "Guía Operativa Programa Bonificación a la Contratación de Mano de Obra año 2004", cuyo texto forma parte integrante de esta resolución.
+2.- Deléganse en los Directores Regionales de este Servicio Nacional las facultades de conceder los beneficios contemplados en el Programa y de disponer los pagos correspondientes a los mismos, como asimismo la atribución de dejarlos sin efecto, en caso de incumplimiento de las normas que rigen el Programa.
