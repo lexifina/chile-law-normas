@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República de Chile, transcríbase a los diferentes Departamentos Municipales, dése difusión, aplíquese y archívese.- Nelson A. Avendaño Véliz, Alcalde de María Elena.- Benigno Godoy Figueroa, Secretario Municipal.
