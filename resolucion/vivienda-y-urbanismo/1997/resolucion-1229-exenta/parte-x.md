@@ -1,0 +1,1 @@
+Rectifícase, en el cuadro inserto en la letra a) del número 5º de la resolución exenta Nº 906, de este Ministerio, de 1997 la cifra "3.360" asignada a la XI Región de Aysén del General Carlos Ibáñez del C., por el guarismo "3.660".
