@@ -1,0 +1,6 @@
+# Ley 13.044: CONCEDE PLAZO PARA QUE LOS PARLAMENTARIOS Y REGIDORES QUE INDICA PUEDAN ACOGERSE A LOS BENEFICIOS DE LA LEY 11.745, DE 24 DE NOVIEMBRE DE 1954, QUE LEGISLO SOBRE PREVISION DE LAS PERSONAS QUE AL OPTAR A UN CARGO DE REPRESENTACION POPULAR, RENUNCIEN AL EMPLEO, CARGO O FUNCION QUE DESEMPEÑABAN; ESTABLECE QUE A ESTAS PERSONAS LES SERA APLICABLE EL TITULO XI, DE LA JUBILACION, DEL ESTATUTO ADMINISTRATIVO.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27346&idVersion=1958-10-01>
+- Date: 1958-10-01 (LeyChile (BCN), versión «Texto Original» vigente desde el 1 de octubre de 1958 (1958-10-01); publicada en el Diario Oficial el 1 de octubre de 1958, promulgada el 27 de septiembre de 1958)
+- Text layer: html
+- Units: 1
