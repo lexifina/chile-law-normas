@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Raúl Troncoso Castillo, Ministro de Defensa Nacional.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Pablo Cabrera Gaete, Subsecretario de Marina.
