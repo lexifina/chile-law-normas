@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Cenáculo de María'', que podrá usar el nombre de ''O.N.G. Cenáculo de María'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº645, con fecha 21 de agosto de 2000, en la Notaría Pública de Concepción, de don Juan Espinosa Bancalari.
