@@ -1,0 +1,1 @@
+Segundo.- El reglamento que fije la normas a que se sujetará el Fondo de Desarrollo Vecinal (FONDEVE) deberá ser aprobado por el Concejo Municipal dentro de los 6 meses siguientes a la aprobación, por parte del mismo, de la presente ordenanza.
