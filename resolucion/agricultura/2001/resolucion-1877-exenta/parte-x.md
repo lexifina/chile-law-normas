@@ -4,10 +4,10 @@
 4. Las plantas deberán venir libres de frutos y flores.
 5. Todas las plantas y partes de plantas deben estar amparadas por un Certificado Fitosanitario Oficial emitido por la Organización Nacional de Protección Fitosanitaria del país de origen, en el cual se deberá especificar el cumplimiento de las declaraciones adicionales que se señalan.
 ESPECIE VEGETAL DECLARACION ADICIONAL
-* Acalypha spp Sin declaración adicional
-* Acanthus mollis La partida se encuentra
+. Acalypha spp Sin declaración adicional
+. Acanthus mollis La partida se encuentra
 libre de Radopholus similis
-* Acer spp. ( excepto La totalidad del material
+. Acer spp. ( excepto La totalidad del material
 A. platanoides) deberá cumplir régimen de
 cuarentena de post entrada
 en condiciones de vivero,
@@ -45,37 +45,37 @@ Chryphonectria parasitica,
 Pratylenchus penetrans,
 Longidorus elongatus y
 Meloidogyne ovalis
-* Achimenes spp. Sin declaración adicional
-* Achillea millefolium La partida se encuentra
+. Achimenes spp. Sin declaración adicional
+. Achillea millefolium La partida se encuentra
 libre de Pratylenchus
 penetrans y Aphelenchoides
 ritzemabosi
-* Aconitum napellus La partida se encuentra
+. Aconitum napellus La partida se encuentra
 libre de Aphelenchoides
 fragariae y A. ritzemabosi
-* Adiantum spp. Sin declaraciones adicionales
-* Aechmea fasciata La partida se encuentra libre
+. Adiantum spp. Sin declaraciones adicionales
+. Aechmea fasciata La partida se encuentra libre
 de Radopholus similis
-* Aeschynanthus spp. Sin declaraciones adicionales
-* Agapanthus spp. Sin declaraciones adicionales
-* Ageratum houstonianum La partida se encuentra libre
+. Aeschynanthus spp. Sin declaraciones adicionales
+. Agapanthus spp. Sin declaraciones adicionales
+. Ageratum houstonianum La partida se encuentra libre
 de Udea rubigalis (Lep.,
 Pyralidae) y Aphelenchoides
 ritzemabosi
-* Allamanda spp Sin declaraciones adicionales
-* Aloe spp. ( excepto La partida se encuentra libre
+. Allamanda spp Sin declaraciones adicionales
+. Aloe spp. ( excepto La partida se encuentra libre
 A. ferox) de Radopholus similis
-* Alstroemeria spp. La partida se encuentra libre
+. Alstroemeria spp. La partida se encuentra libre
 de Mamestra brassicae
 (Lep., Noctuidae)
-* Amaranthus tricolor La partida ha sido tratada
+. Amaranthus tricolor La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Amsonia spp. Sin declaraciones adicionales
-* Angreacum spp. La partida se encuentra libre
+. Amsonia spp. Sin declaraciones adicionales
+. Angreacum spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -85,7 +85,7 @@ Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Anguloa spp. La partida se encuentra libre
+. Anguloa spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -95,9 +95,9 @@ Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Anigozanthos spp. La partida se encuentra libre
+. Anigozanthos spp. La partida se encuentra libre
 de Aphelenchoides fragariae.
-* Ansellia spp. La partida se encuentra libre
+. Ansellia spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -107,11 +107,11 @@ Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Antirrhinum spp. La partida se encuentra libre
+. Antirrhinum spp. La partida se encuentra libre
 de Amblyptilia pica (Lep.,
 Pterophonidae) y Udea
 rubidalis (Lep., Pyralidae).
-* Anthurium spp. El lugar de producción de las
+. Anthurium spp. El lugar de producción de las
 plantas ha sido oficialmente
 inspeccionado durante el
 último período vegetativo y
@@ -126,33 +126,33 @@ libre de cualquier estado
 desarrollo de la plaga.
 La partida se encuentra libre
 de Radopholus similis.
-* Aralia spp. La partida ha sido tratada
+. Aralia spp. La partida ha sido tratada
 contra Maconellicoccus
 hirsutus (Hem.,
 Pseudococcidae) y encontradas
 libres de cualquier estado de
 desarrollo de la plaga.
-* Archontophoenix spp. Sin declaraciones adicionales
-* Arctotis spp. Sin declaraciones adicionales
-* Ardisia spp. Sin declaraciones adicionales
-* Areca spp. Sin declaraciones adicionales
-* Arenga spp. Las plantas han sido
+. Archontophoenix spp. Sin declaraciones adicionales
+. Arctotis spp. Sin declaraciones adicionales
+. Ardisia spp. Sin declaraciones adicionales
+. Areca spp. Sin declaraciones adicionales
+. Arenga spp. Las plantas han sido
 analizadas, mediante técnicas
 de laboratorio, la cual debe
 ser indicada en el
 Certificado Fitosanitario y
 encontradas libres de Palm
 Lethal Yellowing Phytoplasma
-* Armeria spp. Sin declaraciones adicionales
-* Arthropteris spp. Sin declaraciones adicionales
-* Astilbe spp. Sin declaraciones adicionales
-* Asplenium spp. La partida ha sido tratada
+. Armeria spp. Sin declaraciones adicionales
+. Arthropteris spp. Sin declaraciones adicionales
+. Astilbe spp. Sin declaraciones adicionales
+. Asplenium spp. La partida ha sido tratada
 por inmersión contra
 Tetranychus pacificus
 (Acari., Tetranychidae)
 La partida se encuentra libre
 de Aphelenchoides fragariae
-* Aster spp. La partida ha sido tratada
+. Aster spp. La partida ha sido tratada
 contra Liriomyza trifolii
 (Dip., Agromizidae) y se
 encuentra libre de cualquier
@@ -169,15 +169,15 @@ de Udea rubigalis (Lep.,
 Pyralidae), Aphelenchoides
 ritzemabosi y Aphelenchoides
 fragariae.
-* Athyrium spp. Sin declaraciones adicionales
-* Attalea spp. Sin declaraciones adicionales
-* Bactris spp. La partida ha sido tratada
+. Athyrium spp. Sin declaraciones adicionales
+. Attalea spp. Sin declaraciones adicionales
+. Bactris spp. La partida ha sido tratada
 contra Aspidiotus destructor
 (Hem., Diaspididae) y
 encontradas libres de
 cualquier estado de
 desarrollo de la plaga.
-* Bambusa spp. El lugar de producción de las
+. Bambusa spp. El lugar de producción de las
 plantas ha sido oficialmente
 inspeccionado durante el
 último período de crecimiento
@@ -187,7 +187,7 @@ Tineidae).
 La partida se encuentra libre
 de Radopholus similis y
 Pratylenchus penetrans.
-* Begonia spp. La partida ha sido tratada
+. Begonia spp. La partida ha sido tratada
 contra Liriomyza trifolii
 (Dip., Agromizidae) y se
 encuentra libre de cualquier
@@ -207,7 +207,7 @@ Tineidae), Thrips palmi
 (Thys., Thripidae) y
 Xanthomonas campestris p.v.
 begoniae.
-* Bouganvillea spp. El lugar de producción de las
+. Bouganvillea spp. El lugar de producción de las
 plantas ha sido oficialmente
 inspeccionado durante el
 último período de crecimiento
@@ -223,7 +223,7 @@ y Brevipalpus phoenicis
 encuentra libre de cualquier
 estado de desarrollo de la
 plaga
-* Brassavola spp. La partida se encuentra libre
+. Brassavola spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -233,9 +233,9 @@ Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Bromelia spp. Sin declaraciones adicionales
-* Butia spp. Sin declaraciones adicionales
-* Cactus spp. La partida ha sido tratada
+. Bromelia spp. Sin declaraciones adicionales
+. Butia spp. Sin declaraciones adicionales
+. Cactus spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus (Acari.,
 Tenuipalpidae)
@@ -247,9 +247,9 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti
-* Calathea spp. La partida se encuentra libre
+. Calathea spp. La partida se encuentra libre
 de Radopholus similis.
-* Camellia spp. La partida se encuentra libre
+. Camellia spp. La partida se encuentra libre
 de Exobasidium vaccini,
 Parabemisia myricae (Hem.,
 Aleyrodidae), Pratylenchus
@@ -264,19 +264,19 @@ La partida ha sido tratada
 por inmersión contra
 Brevipalpus phoenicis
 (Acari., Tenuipalpidae)
-* Campanula spp. La partida ha sido tratada
+. Campanula spp. La partida ha sido tratada
 por inmersión contra Bryobia
 cristata y Bryobia kissophila
 (Acari., Tetranychidae).
 La partida se encuentra libre
 de Aphelenchoides ritzemabosi
-* Campsis spp. La partida ha sido tratada
+. Campsis spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Caryota spp. Las plantas han sido
+. Caryota spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
@@ -293,7 +293,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Ceratocystis paradoxa.
-* Cattleya spp. La partida se encuentra libre
+. Cattleya spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -303,8 +303,8 @@ Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Chamaelaucium uncinatum Sin declaraciones adicionales
-* Cissus spp. La partida se encuentra
+. Chamaelaucium uncinatum Sin declaraciones adicionales
+. Cissus spp. La partida se encuentra
 libre de Pseudopeziza
 tracheiphylla.
 La partida ha sido tratada
@@ -313,8 +313,8 @@ contra Pseudococcus comstoki
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Coccothrinax spp. Sin declaraciones adicionales
-* Cocos spp. Las plantas han sido
+. Coccothrinax spp. Sin declaraciones adicionales
+. Cocos spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
@@ -336,7 +336,7 @@ Curculionidae), Ceratocystis
 paradoxa, Phytophthora
 palmivora, Radhinaphelenchus
 cocophilus.
-* Codiaeum spp. La partida ha sido tratada
+. Codiaeum spp. La partida ha sido tratada
 contra Maconellicoccus
 hirsutus (Hem.,
 Pseudococcidae) y
@@ -347,7 +347,7 @@ estado de desarrollo de la
 plaga
 La partida se encuentra libre
 de Pratylenchus coffeae
-* Chamaedorea spp. El lugar de producción ha
+. Chamaedorea spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo y
@@ -365,7 +365,7 @@ Viroid.
 La partida se encuentra libre
 de Phytophthora palmivora y
 Radopholus similis
-* Chionanthus spp. El lugar de producción ha
+. Chionanthus spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo
@@ -381,7 +381,7 @@ desarrollo de la plaga.
 La partida se encuentra libre
 de Podesesia syringe (Lep.,
 Sesiidae).
-* Chrysalidocarpus spp. Las plantas han sido
+. Chrysalidocarpus spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
@@ -390,10 +390,10 @@ encontradas libres de Palm
 Letal Yellow Phytoplasma y
 de Coconut Cadang-Cadang
 Viroid.
-* Chrysantemun morifolium La partida ha sido tratada
-* C. frutescens contra Bemisia argentifolii
-* C. parthenium (Hem.,Aleyrodidae) y
-* C. maximun Liriomyza trifolii (Dip.,
+. Chrysantemun morifolium La partida ha sido tratada
+. C. frutescens contra Bemisia argentifolii
+. C. parthenium (Hem.,Aleyrodidae) y
+. C. maximun Liriomyza trifolii (Dip.,
 Agromyzidae) y encontrada
 libre de cualquier estado
 de desarrollo de la plaga.
@@ -414,20 +414,20 @@ brassicae (Lep., Noctuidae),
 Aphelenchoides besseyi,
 Aphelenchoides fragariae y
 Aphelenchoides ritzemabosi.
-* Cordyline spp. El lugar de producción de las
+. Cordyline spp. El lugar de producción de las
 plantas ha sido oficialmente
 inspeccionado durante el
 último período vegetativo y
 encontrado libre de Opogona
 sacchari (Lep., Tineidae) y
 Erwinia chrysantemi
-* Coreopsis spp. La partida ha sido tratada
+. Coreopsis spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem.,Aleyrodidae) y
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Cotoneaster spp. La totalidad del material
+. Cotoneaster spp. La totalidad del material
 deberá cumplir régimen de
 cuarentena de post entrada en
 condiciones de vivero, bajo
@@ -451,16 +451,16 @@ La partida ha sido tratada
 con fungicidas benzimidazoles
 para el control de Monilinia
 fructicola.
-* Croton spp. La partida ha sido tratada
+. Croton spp. La partida ha sido tratada
 contra Maconellicoccus
 hirsutus (Hem., Diaspididae)
 y se encuentran libres de
 cualquier estado de
 desarrollo de la plaga.
-* Ctenitis spp. Sin declaraciones adicionales
-* Cycas spp. La partida se encuentra libre
+. Ctenitis spp. Sin declaraciones adicionales
+. Cycas spp. La partida se encuentra libre
 de Radopholus similis.
-* Cyclamen spp. El lugar de producción ha
+. Cyclamen spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo y
@@ -470,7 +470,7 @@ chrysantemi y de Thrips palmi
 La partida se encuentra libre
 de Aphelenchoides fragariae,
 Aphelenchoides ritzemabosi .
-* Cymbidium spp. La partida se encuentra
+. Cymbidium spp. La partida se encuentra
 libre de Cerataphis
 orchidearum (Hem., Aphididae)
 y Pratylenchus penetrans.
@@ -481,7 +481,7 @@ y Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Dendrobium spp. La partida se encuentra
+. Dendrobium spp. La partida se encuentra
 libre de Cerataphis
 orchidearum (Hem., Aphididae)
 y Pratylenchus penetrans.
@@ -492,7 +492,7 @@ y Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Dianthus spp. La totalidad del material
+. Dianthus spp. La totalidad del material
 deberá cumplir régimen de
 cuarentena de post entrada en
 condiciones de vivero, bajo
@@ -530,10 +530,10 @@ Cacoecimorpha pronubana
 brassicae (Lep., Noctuidae),
 Phialophora cinerescens y
 Xiphinema diversicaudatum.
-* Dicentra spp. La partida se encuentra libre
+. Dicentra spp. La partida se encuentra libre
 de Pratylenchus penetrans.
-* Didymochlaena spp Sin declaraciones adicionales
-* Dieffenbachia spp. El lugar de produccion de las
+. Didymochlaena spp Sin declaraciones adicionales
+. Dieffenbachia spp. El lugar de produccion de las
 plantas fue oficialmente
 inspeccionada durante el
 último período vegetativo y
@@ -550,7 +550,7 @@ hirsutus (Hem.,
 Pseudococcidae) y encontrada
 libre de cualquier estado de
 desarrollo de la plaga.
-* Doritis spp. La partida se encuentra libre
+. Doritis spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -560,7 +560,7 @@ y Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Dracaena spp. La partida se encuentra libre
+. Dracaena spp. La partida se encuentra libre
 de caracoles de cualquier
 Género (Mollusca:
 Gastropoda).
@@ -579,8 +579,8 @@ hirsutus (Hem.,
 Pseudococcidae) y encontrada
 libre de cualquier estado de
 desarrollo de la plaga.
-* Dryopteris spp. Sin declaraciones adicionales
-* Echinocactus spp. La partida ha sido tratada
+. Dryopteris spp. Sin declaraciones adicionales
+. Echinocactus spp. La partida ha sido tratada
 (excepto E. texensis) por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae)
@@ -592,7 +592,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Echinocereus spp. La partida ha sido tratada
+. Echinocereus spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus (Acari.,
 Tenuipalpidae).
@@ -604,7 +604,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Echinopsis spp. La partida ha sido tratada
+. Echinopsis spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -616,7 +616,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Epidendrum spp. La partida se encuentra
+. Epidendrum spp. La partida se encuentra
 libre de Pratylenchus
 penetrans.
 La partida ha sido tratada
@@ -626,10 +626,10 @@ y Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Erica spp. (Excepto La partida se encuentra libre
+. Erica spp. (Excepto La partida se encuentra libre
 E. Lucitanica) de Radopholus rectus.
-* Euphorbia pulcherrima La partida ha sido tratada
-* Euphorbia trigona contra Bemisia argentifolii
+. Euphorbia pulcherrima La partida ha sido tratada
+. Euphorbia trigona contra Bemisia argentifolii
 (Hem., Aleyrodidae),
 Maconellicoccus hirsutus y
 Pseudococcus elisae (Hem.,
@@ -644,7 +644,7 @@ pronubana (Lep.,
 Tortricidae), Pratylenchus
 penetrans y Rotylenchulus
 reniformis.
-* Eustoma spp. La partida ha sido tratada
+. Eustoma spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 Lyriomiza trifolii (Dip.,
@@ -658,7 +658,7 @@ inspeccionado durante el
 y encontrado libre de
 Thrips palmi Thys.,
 Tripidae).
-* Ferocactus spp. La partida ha sido tratada
+. Ferocactus spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -670,7 +670,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Ficus (Excepto F. El lugar de producción ha
+. Ficus (Excepto F. El lugar de producción ha
 carica) sido oficialmente
 inspeccionado durante el
 último período vegetativo
@@ -687,7 +687,7 @@ fragariae, Heterodera fici,
 Cerotelium fici, Diaporthe
 cinerescens y Radopholus
 similis.
-* Fraxinus spp. La totalidad del material
+. Fraxinus spp. La totalidad del material
 deberá cumplir régimen de
 cuarentena de post entrada en
 condiciones de vivero, bajo
@@ -719,7 +719,7 @@ La partida ha sido tratada
 por inmersión contra Aceria
 fraxinovorus (Acari.,
 Eryophyidae).
-* Fuchsia spp. La partida ha sido tratada
+. Fuchsia spp. La partida ha sido tratada
 contra Pseudaulacaspis
 pentagona (Hem.,
 Diaspididae), y encontrada
@@ -728,7 +728,7 @@ de desarrollo de la plaga.
 La partida se encuentra libre
 de Aphelenchoides fragariae
 y Pratylenchus penetrans.
-* Gaillardia spp. La partida ha sido tratada
+. Gaillardia spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
@@ -737,7 +737,7 @@ desarrollo de la plaga.
 La partida se encuentra libre
 de Aphelenchoides
 ritzemabosi.
-* Gardenia spp. La partida ha sido tratada
+. Gardenia spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem.,Aleyrodidae) y
 encontradas libres de
@@ -746,8 +746,8 @@ desarrollo de la plaga.
 La partida se encuentra libre
 de Aphelenchoides fragariae y
 Radopholus similis.
-* Gazania spp. Sin declaraciones adicionales
-* Geranium spp. La partida ha sido tratada
+. Gazania spp. Sin declaraciones adicionales
+. Geranium spp. La partida ha sido tratada
 (excepto G.lucidum) contra Aulacaspis rosae.
 (Hem., Diaspididae), y
 encontradas libres de
@@ -759,7 +759,7 @@ de Amblyptilla pica,
 Aphelenchoides fragariae,
 Pratylenchus penetran y
 Radopholus similis.
-* Gerbera spp. La partida ha sido tratada
+. Gerbera spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 Liriomyza trifolii (Dip.,
@@ -775,7 +775,7 @@ Thrips palmi (Thys.,
 Thripidae).
 La partida se encuentra libre
 de Aphelenchoides fragariae.
-* Gloxinia spp. El lugar de producción ha
+. Gloxinia spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo
@@ -784,15 +784,15 @@ sacchari (Lep.,Tineidae).
 La partida se encuentra libre
 de Aphelenchoides fragariae y
 Aphelenchoides ritzemabosi.
-* Grevillea spp. La partida ha sido tratada
+. Grevillea spp. La partida ha sido tratada
 contra Maconellicoccus
 hirsutus (Hem.,
 Pseudococcidae) y encontrado
 libre de cualquier estado de
 desarrollo de la plaga.
-* Guzmania spp. Sin declaraciones adicionales
-* Gymnocarpium spp. Sin declaraciones adicionales
-* Gymnocalycium spp. La partida ha sido tratada
+. Guzmania spp. Sin declaraciones adicionales
+. Gymnocarpium spp. Sin declaraciones adicionales
+. Gymnocalycium spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -804,8 +804,8 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Gypsophylla paniculata La partida ha sido tratada
-* Gypsophylla elegans contra Liryomyza trifolii
+. Gypsophylla paniculata La partida ha sido tratada
+. Gypsophylla elegans contra Liryomyza trifolii
 (Dip. Agromyzidae) y se
 encuentran libres de
 cualquier estado de
@@ -813,7 +813,7 @@ desarrollo de la plaga.
 La partida se encuentra libre
 de Aphelenchoides fragariae y
 Ditylenchus dipsaci.
-* Hatiora spp. La partida ha sido tratada
+. Hatiora spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -825,7 +825,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Hedera spp. La partida ha sido tratada
+. Hedera spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
@@ -833,19 +833,19 @@ cualquier estado de
 desarrollo de la plaga.
 La partida se encuentra libre
 de Phytophthora palmivora.
-* Hohenbergia spp. Sin declaraciones adicionales
-* Hosta spp. La partida se encuentra libre
+. Hohenbergia spp. Sin declaraciones adicionales
+. Hosta spp. La partida se encuentra libre
 de Pratylenchus zeae y
 Heterodera zeae.
-* Howeia spp. Las plantas han sido
+. Howeia spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual
 debe ser indicada en el
 Certificado Fitosanitario
 y encontradas libres de Palm
 Letal Yellow Phytoplasma .
-* Hydrangea spp. Sin declaraciones adicionales
-* Hyophorbe spp. Las plantas han sido
+. Hydrangea spp. Sin declaraciones adicionales
+. Hyophorbe spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
@@ -853,7 +853,7 @@ Certificado Fitosanitario y
 encontradas libres de Palm
 Letal Yellow Phytoplasma y
 Coconut Cadang-Cadang Viroid.
-* Hypericum spp. La partida ha sido tratada
+. Hypericum spp. La partida ha sido tratada
 contra Pseudaulacaspis
 pentagona (Hem.,
 Diaspididae), Bemisia
@@ -864,7 +864,7 @@ de desarrollo de la plaga.
 La partida se encuentra
 libre de Pratylenchus
 penetrans.
-* Ilex spp. La partida ha sido tratada
+. Ilex spp. La partida ha sido tratada
 contra Pseudococcus comstocki
 (Hem., Pseudococcidae) y se
 encuentran libres de
@@ -877,7 +877,7 @@ Synanthedon kathiae (Lep.,
 Sessidae), Pratylenchus
 penetrans, y Radopholus
 similis.
-* Impatiens spp. La partida ha sido tratada
+. Impatiens spp. La partida ha sido tratada
 contra Liryomyza trifolii
 (Dip., Agromyzidae) y se
 encuentran libres de
@@ -886,7 +886,7 @@ desarrollo de la plaga.
 La partida se encuentra libre
 de Pratylenchus penetrans y
 Rotylenchulus reniformis.
-* Ixora spp. La partida ha sido tratada
+. Ixora spp. La partida ha sido tratada
 contra Maconelicoccus
 hirsutus (Hem.,
 Pseudococcidae) y encontrado
@@ -894,10 +894,10 @@ libre de cualquier estado
 evolutivo de la plaga.
 La partida se encuentra libre
 de Radopholus similis.
-* Jacaranda spp. La partida se encuentra libre
+. Jacaranda spp. La partida se encuentra libre
 de Pratylenchus penetrans y
 Radopholus similis.
-* Jasminum spp. La totalidad del material
+. Jasminum spp. La totalidad del material
 deberá cumplir régimen de
 cuarentena de post entrada en
 condiciones de vivero, bajo
@@ -921,13 +921,13 @@ de Caloptilia syringella
 (Lep., Gracillariidae),
 Radopholus similis y
 Rotylenchulus reniformis.
-* Justicia californica La partida ha sido tratada
+. Justicia californica La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
 cualquier estado de
 desarrollo de la plaga.
-* Kalanchoe spp. La partida ha sido tratada
+. Kalanchoe spp. La partida ha sido tratada
 contra Pseudaulacaspis
 pentagona (Hem.,
 Diaspididae), y encontrada
@@ -942,7 +942,7 @@ inspeccionado durante el
 último período vegetativo
 y encontrado libre de
 Erwinia chrysanthemi.
-* Krainzia spp. La partida ha sido tratada
+. Krainzia spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -954,7 +954,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Laelia spp. La partida ha sido tratada
+. Laelia spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
@@ -964,24 +964,24 @@ plaga.
 La partida se encuentra libre
 de Aphelenchoides
 composticola.
-* Laurus nobilis La partida se encuentra libre
+. Laurus nobilis La partida se encuentra libre
 de Tryoza alacris (Hem.,
 Tryozidae), Cacoecimorpha
 pronubana, Epiphyas
 postvittana y Spilonota
 ocellana (Lep., Tortricidae).
-* Lavandula spp. La partida se encuentra libre
+. Lavandula spp. La partida se encuentra libre
 de Argyrotaenia citrana
 (Lep.,Tortricidae),
 Aphelenchoides fragariae,
 Aphelenchoides ritzemabosi
 y Ditylenchus dipsaci.
-* Leucospermum spp. Sin declaraciones adicionales
-* Limonium spp. Las plantas o partes de
+. Leucospermum spp. Sin declaraciones adicionales
+. Limonium spp. Las plantas o partes de
 plantas se encuentran libres
 de Aphelenchoides fragariae
 y Aphelenchoides ritzemabosi.
-* Liriodendron spp. La partida ha sido tratada
+. Liriodendron spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
@@ -989,8 +989,8 @@ cualquier estado de
 desarrollo de la plaga.
 La partida se encuentra libre
 de Pratylenchus penetrans.
-* Matteuccia spp. Sin declaraciones adicionales
-* Musa spp. La partida ha sido tratada
+. Matteuccia spp. Sin declaraciones adicionales
+. Musa spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 (Hem., Diaspididae),
 Aleurocanthus woglumi (Hem.,
@@ -1011,14 +1011,14 @@ inspeccionada durante el
 último período vegetativo y
 encontrado libre de Opogona
 sacchari (Lep., Tineidae).
-* Nidularium spp. Sin declaraciones adicionales
-* Nandina spp. La partida ha sido tratada
+. Nidularium spp. Sin declaraciones adicionales
+. Nandina spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
 cualquier estado de
 desarrollo de la plaga.
-* Notocactus spp. La partida ha sido tratada
+. Notocactus spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -1030,7 +1030,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Odontoglossum spp. La partida ha sido tratada
+. Odontoglossum spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
@@ -1039,21 +1039,21 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Aphelenchoides fragariae.
-* Oncidium spp. La partida ha sido tratada
+. Oncidium spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Onoclea spp. Sin declaraciones adicionales
-* Osteospermum spp. La partida ha sido tratada
+. Onoclea spp. Sin declaraciones adicionales
+. Osteospermum spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
 cualquier estado de
 desarrollo de la plaga.
-* Pachycereus spp. La partida ha sido tratada
+. Pachycereus spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus russulus
 (Acari., Tenuipalpidae).
@@ -1065,11 +1065,11 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Cactodera cacti.
-* Paeonia spp. La partida se encuentra libre
+. Paeonia spp. La partida se encuentra libre
 de Aphelenchoides fragariae,
 Aphelenchoides ritzemabosi y
 Pratylenchus penetrans.
-* Peperomia spp. El lugar de producción ha
+. Peperomia spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo
@@ -1079,7 +1079,7 @@ La partida se encuentra libre
 de Aphelenchoides fragariae,
 Aphelenchoides ritzemabosi y
 Radopholus similis.
-* Petunia spp. La partida ha sido tratada
+. Petunia spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem.,Aleyrodidae) y
 Liriomyza trifolii (Dip.,
@@ -1092,14 +1092,14 @@ inspeccionado durante el
 último período vegetativo
 y encontrado libre de
 Erwinia chrysanthemi.
-* Phalaenopsis spp. La partida ha sido tratada
+. Phalaenopsis spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Philodendron spp. El lugar de producción ha
+. Philodendron spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo
@@ -1111,7 +1111,7 @@ campestris pv.
 dieffenbiachiae.
 La partida se encuentra libre
 de Radopholus similis.
-* Phoenix spp. Las plantas han sido
+. Phoenix spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
@@ -1131,27 +1131,27 @@ Aspidiotus destructor (Hem.,
 Diaspididae) y encontrada
 libre de cualquier estado
 de desarrollo de la plaga.
-* Pilea spp. La partida se encuentra libre
+. Pilea spp. La partida se encuentra libre
 de Radophulus similis.
-* Pittosporum spp. La partida ha sido tratada
+. Pittosporum spp. La partida ha sido tratada
 por inmersión contra
 Brevipalpus californicus
 (Acari., Tenuipalpidae).
 La partida se encuentra libre
 de Argyrotaenia citrana
 (Lep., Tortricidae).
-* Polystichum spp. Sin declaraciones adicionales
-* Pritchardia spp. Las plantas han sido
+. Polystichum spp. Sin declaraciones adicionales
+. Pritchardia spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
 Certificado Fitosanitario y
 encontradas libres de Palm
 Letal Yellow Phytoplasma.
-* Protea spp. Sin declaraciones adicionales
-* Pulmonaria spp. La partida se encuentra libre
+. Protea spp. Sin declaraciones adicionales
+. Pulmonaria spp. La partida se encuentra libre
 de Aphelenchoides fragariae.
-* Rhododendron La totalidad del material
+. Rhododendron La totalidad del material
 (Azalea) spp. deberá cumplir régimen de
 cuarentena de post entrada
 en condiciones de vivero,
@@ -1182,30 +1182,28 @@ Cerambicidae), Exobasidium
 vaccinii, Pucciniastrum
 vaccinii y Aphelenchoides
 fragariae.
-* Rosa spp. El lugar de producción ha
-sido oficialmente
-inspeccionado durante el
-último período vegetativo
-y encontrado libre de
-Erwinia amylovora y
-Anoplophora glabripennis
-(Col., Cerambycidae).
-La partida ha sido tratada
+. Rosa spp. · El lugar de producción ha sido
+oficialmente inspeccionado
+durante el último período
+vegetativo y encontrado libre
+de Anoplophora glabripennis
+(Col. Cerambycidae).
+· La partida ha sido tratada
 contra Bemisia argentifolii
-(Hem., Aleyrodidae) y
-Parlatoria oleae (Hem.,
-Diaspididae) y encontradas
-libres de cualquier estado
-de desarrollo de las plagas.
-La partida se encuentra libre
+(Hem. Aleyrodidae) y Parlatoria
+oleae (Hem. Diaspididae) y
+encontradas libres de cualquier
+estado de desarrollo de las
+plagas.
+· La partida se encuentra libre
 de Peronospora sparsa,
-Epichoristodes acerbella
-(Lep., Tortricidae) Theba
-pisana (Mollusca Gastropoda,
-Hellicidae), Pratylenchus
+Epichorestodes acerbella (Lep.
+Tortricidae), Theba pisana
+(Mollusca, Gastropoda,
+Hellicidae) Pratylenchus
 penetrans y Xiphinema
 diversicaudatum.
-* Rossioglossum spp. La partida se encuentra libre
+. Rossioglossum spp. La partida se encuentra libre
 de Cerataphis orchidearum
 (Hem., Aphididae).
 La partida ha sido tratada
@@ -1215,7 +1213,7 @@ y Pseudaulacaspis pentagona
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Roystonea spp. Las plantas han sido
+. Roystonea spp. Las plantas han sido
 analizadas mediante técnicas
 de laboratorio la cual debe
 ser indicada en el
@@ -1231,26 +1229,26 @@ desarrollo de las plagas.
 La partida se encuentra libre
 de Phytophthora palmivora y
 Ceratocystis paradoxa.
-* Rudbeckia spp. La partida se encuentra libre
+. Rudbeckia spp. La partida se encuentra libre
 de Aphelenchoides fragariae y
 Aphelenchoides ritzemabosi.
-* Rumohra spp. Sin declaraciones adicionales
-* Sandersonia spp. Sin declaraciones adicionales
-* Scindapsus spp. Sin declaraciones adicionales
-* Sinningia spp. La partida se encuentra libre
+. Rumohra spp. Sin declaraciones adicionales
+. Sandersonia spp. Sin declaraciones adicionales
+. Scindapsus spp. Sin declaraciones adicionales
+. Sinningia spp. La partida se encuentra libre
 de Aphelenchoides fragariae,
 Aphelenchoides ritzemabosi y
 Scutellonema spp. y
 Pratylenchus penetrans.
-* Solidaster spp. Sin declaraciones adicionales
-* Spathoglottis plicata La partida ha sido tratada
+. Solidaster spp. Sin declaraciones adicionales
+. Spathoglottis plicata La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
 encontrada libre de cualquier
 estado de desarrollo de la
 plaga.
-* Strelitzia spp. El lugar de producción ha
+. Strelitzia spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo
@@ -1258,13 +1256,13 @@ y encontrado libre de Opogona
 sacchari (Lep., Tineidae).
 La partida se encuentra libre
 de Radopholus similis.
-* Streptocarpus spp. La partida se encuentra libre
+. Streptocarpus spp. La partida se encuentra libre
 de Aphelenchoides fragariae.
-* Syagrus spp. La partida se encuentra libre
+. Syagrus spp. La partida se encuentra libre
 (Arecastrum) de Phytophthora palmivora,
 Ceratocystis paradoxa y
 Radopholus similis.
-* Syngonium spp. El lugar de producción fue
+. Syngonium spp. El lugar de producción fue
 (= Nephtytis) oficialmente inspeccionado y
 encontrado libre de Erwinia
 chrysantemi y Xanthomonas
@@ -1272,16 +1270,16 @@ campestris pv.
 dieffenbachiae.
 La partida se encuentra libre
 de Radopholus similis.
-* Tagetes spp. Sin declaraciones adicionales
-* Tillandsia spp. Sin declaraciones adicionales
-* Trachycarpus spp. Las plantas han sido
+. Tagetes spp. Sin declaraciones adicionales
+. Tillandsia spp. Sin declaraciones adicionales
+. Trachycarpus spp. Las plantas han sido
 analizadas mediante técnica
 de laboratorio, la cual debe
 ser indicada en el
 Certificado Fitosanitario y
 encontradas libres de Palm
 Letal Yellow Phytoplasma.
-* Vanilla spp. La partida ha sido tratada
+. Vanilla spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
@@ -1290,7 +1288,7 @@ estado de desarrollo de la
 plaga.
 La partida se encuentra libre
 de Xiphinema brevicolla.
-* Vanda spp. La partida ha sido tratada
+. Vanda spp. La partida ha sido tratada
 contra Diaspis boisduvalli
 y Pseudaulacaspis pentagona
 (Hem., Diaspididae) y
@@ -1300,19 +1298,19 @@ plaga.
 La partida se encuentra libre
 de Aphelenchoides besseyi y
 Aphelenchoides fragariae.
-* Verbena spp. La partida ha sido tratada
+. Verbena spp. La partida ha sido tratada
 contra Liryomyza trifolii
 (Dip., Agromyzidae) y se
 encuentran libres de
 cualquier estado de
 desarrollo de la plaga.
-* Vinca spp. La partida ha sido tratada
+. Vinca spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
 cualquier estado de
 desarrollo de la plaga.
-* Viola spp. La partida ha sido tratada
+. Viola spp. La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem., Aleyrodidae) y
 encontradas libres de
@@ -1321,12 +1319,12 @@ desarrollo de la plaga.
 La partida se encuentra libre
 de Aphelenchoides fragariae y
 Pratylenchus penetrans.
-* Viriesa spp. Sin declaraciones adicionales
-* Washingtonia spp. La partida se encuentra libre
+. Viriesa spp. Sin declaraciones adicionales
+. Washingtonia spp. La partida se encuentra libre
 de Phytophthora palmivora y
 Ceratocystis paradoxa.
-* Woodsia spp. Sin declaraciones adicionales
-* Yucca spp. El lugar de producción ha
+. Woodsia spp. Sin declaraciones adicionales
+. Yucca spp. El lugar de producción ha
 sido oficialmente
 inspeccionado durante el
 último período vegetativo y
