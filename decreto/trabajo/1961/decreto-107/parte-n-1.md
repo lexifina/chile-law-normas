@@ -1,0 +1,1 @@
+1.o Deróganse los estatutos de la Sección de Retiro de los Empleados de la Sociedad "Gildemeister y Cía. Ltda.", cuyo texto definitivo fue aprobado por decreto número 1.170, de 10 de Noviembre de 1943, del ex Ministerio de Salubridad y Previsión Social.
