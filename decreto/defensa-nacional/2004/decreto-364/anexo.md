@@ -1,0 +1,10 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División de Contabilidad
+Cursa con alcances decreto Nº 364 de 2004, del Ministerio de Defensa Nacional, Subsecretaría de Marina
+Nº 13.444.- Santiago, 15 de marzo de 2005. La Contraloría General ha dado curso al documento del epígrafe, que modifica Areas Aptas para el ejercicio de la Acuicultura en la XII Región de Magallanes y Antártica Chilena, fijadas por D.S. (M) Nº 340 de 1994, y sus modificaciones, por ajustarse a derecho. No obstante, cumple hacer presente que, de acuerdo con los antecedentes acompañados, las coordenadas de los puntos que interceptan con la costa de las áreas aptas para el ejercicio de la acuicultura en carta SHOA vigente Nº 10.600, propuestas mediante resolución (P) Nº 281 de 2004, debidamente publicitada, fueron optimizadas, en cuanto precisadas, conforme lo indicado en el Ord. 13.000/07/56, anexo A., adjunto.
+Así también, se permite manifestar que la resolución (P) Nº 281, de 22 de enero de 2004, antes aludida, es exenta, aspecto que no se indica en la letra c) de los Vistos y Teniendo Presente del decreto del rubro. Además, el D.S. (M) Nº 340 es de 16 de septiembre de 1994, y no como se señala en el artículo único de la parte dispositiva del instrumento en análisis.
+Seguidamente, es dable precisar que la latitud sur del punto Nº 1 del sector Seno Taraba corresponde a 51°51'06,60" según el Anexo A del Ord. 13.000/07/56, citado, y no como se indica en la parte final de la letra b) del 2.1 de la parte dispositiva del acto administrativo en estudio.
+Por último, cabe advertir que las escalas de las áreas que se traspasan en las letra a) del 2.2. y a) del 2.3 corresponden a 1:5.000 y 1:10.000, respectivamente, conforme a los puntos VI y IX de la resolución exenta Nº 281, de 2004, y no como ahí se indica.
+Con los alcances que anteceden, se ha tomado razón del decreto de la suma.
+Saluda atentamente a US.- Por orden del Contralor General de la República, Jefe Subdivisión Crédito Público y Bienes Nacionales.
+Al Señor Ministro de Defensa Nacional Presente.
