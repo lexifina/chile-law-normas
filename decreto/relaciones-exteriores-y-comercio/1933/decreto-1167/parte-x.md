@@ -1,0 +1,1 @@
+y en uso de la facultad que me confiere el número dieciséis del artículo setenta y dos de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve i efecto en todas sus partes como ley de la República.
