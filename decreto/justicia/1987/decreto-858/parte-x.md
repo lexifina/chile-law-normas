@@ -1,0 +1,1 @@
+No ha lugar a la solicitud de autorización para desarrollar actividades en el país impetrada por la entidad denominada "Asociación Internacional de Alfabetización y Literatura Cristiana - Alfalit Internacional", con domicilio en la ciudad de Alajuela, República de Costa Rica.
