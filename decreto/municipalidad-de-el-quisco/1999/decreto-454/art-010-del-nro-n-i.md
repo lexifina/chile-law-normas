@@ -1,0 +1,1 @@
+Artículo 10º: Publíquese en el Diario Oficial y en un diario de reconocida circulación en la comuna.- Transcríbase a todas las Unidades Municipales, Juzgados de Policía Local, Jefatura Zonal de Carabineros, Prefectura de San Antonio, Comisaría de Algarrobo y Tenencia de El Quisco.
