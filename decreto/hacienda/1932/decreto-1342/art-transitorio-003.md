@@ -1,0 +1,1 @@
+3º.- Derógase desde la fecha de este Reglamento los decretos supremos R.I. número 819, expedido por el Ministerio de la Guerra el 14 de Marzo de 1930, que aprueba el Reglamento de Carreras y el número 3,546, de 23 de Mayo de 1927 dictado por el Ministerio del Interior, que dispone la designación de delegados del Gobierno ante las sociedades hípicas.

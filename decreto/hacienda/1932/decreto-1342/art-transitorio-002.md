@@ -1,0 +1,1 @@
+2º.- Los Hipódromos que no tengan legalmente instaladas las Cajas de Empleados y Preparadores y Jinetes, remitirán las sumas a que se refiere el inciso c) del artículo 2º de la ley número 5,055 al Club Hípico de Santiago, el cual las mantendrá en depósito hasta que se autorice el funcionamiento de dichas instituciones; y
