@@ -1,0 +1,1 @@
+Artículo 2.o Los empleados que tuvieren feriados acumulados, deberán hacer uso de sus derechos en el plazo de un año, contado desde la vigencia de esta ley, fecha en que empezará a regir para ellos la disposición contenida en el artículo 57.
