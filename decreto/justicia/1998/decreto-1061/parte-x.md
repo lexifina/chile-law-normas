@@ -1,0 +1,3 @@
+1.- Créase un Conservador con asiento en Penco, para el servicio de la comuna del mismo nombre, el cual tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales.
+2.- Fusiónase el Conservador que se crea por el Nº 1 anterior, con la Décima Notaría de Concepción con asiento en Penco, entendiéndose el cargo de Notario Conservador como un solo oficio judicial para todos los efectos legales.
+3.- A contar de la fecha de vigencia del presente decreto, los Conservadores de Bienes Raíces, Comercio y Minas de Concepción, estarán al servicio de la comuna del mismo nombre.
