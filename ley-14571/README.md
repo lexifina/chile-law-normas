@@ -1,0 +1,6 @@
+# Ley 14.571: AUTORIZA A LA MUNICIPALIDAD DE PAREDONES PARA CONTRATAR UNO O MAS PRESTAMOS QUE PRODUZCAN HASTA LA CANTIDAD DE E° 10.000 CON EL FIN DE INVERTIRLOS EN UN PLAN DE ELECTRIFICACION DE LA COMUNA; PARA SU SERVICIO ESTABLECE UNA CONTRIBUCION ADICIONAL DE UN CUATRO POR MIL ANUAL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA. FACULTAD, MUNICIPALIDAD PAREDONES, CONTRATACION,
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27773&idVersion=1961-05-29>
+- Date: 1961-05-29 (LeyChile (BCN), versión «Única» vigente desde el 29 de mayo de 1961 (1961-05-29); publicada en el Diario Oficial el 29 de mayo de 1961, promulgada el 18 de mayo de 1961)
+- Text layer: html
+- Units: 7
