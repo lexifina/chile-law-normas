@@ -1,0 +1,3 @@
+1.o- Declárase población en situación irregular el loteo denominado "Balneario Los Vilos", ubicado en la comuna de Los Vilos, departamento de Illapel, provincia de Coquimbo, formado por la Sociedad Turismo Norte Limitada, representada por don Patricio Lynch Waldemar, declaración que se hace por la causal indicada en el artículo 2.o N.o 1 de la ley N.o 16.741, de fecha 8 de Abril de 1968.
+2.o- La inscripción de dominio del terreno a que se refiere el número precedente corre inscrita a fojas 183 N.o 428 y fojas 96 N.o 224 del Registro de Propiedades del Conservador de Bienes Raíces de Illapel, correspondiente al año 1958, y
+3.o- El presente decreto deberá tramitarse en el plazo de cinco días de acuerdo con el artículo 3.o de la ley N.o 16.741.-
