@@ -1,0 +1,4 @@
+AUTORIZA CIRCULAR VEHICULOS A GAS NATURAL COMPRIMIDO QUE SE INDICAN EN LA II REGION
+Núm. 360 exenta.- Antofagasta, 20 de agosto de 2004.- Visto: Lo dispuesto en el D.S. Nº 55/98; la resolución Nº 65 de 2000, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
+Considerando: Carta del 2 de abril de 2004, de la empresa Autorentas del Pacífico Limitada, representada por el Sr. Manuel Avila Delgado, en la que solicita autorización para ejecutar proyecto experimental con vehículos propulsados con Gas Natural Comprimido (GNC). Memorándum Nº 0303/2004 y Nº 0547/2004, del Centro de Control y Certificación Vehicular de la Subsecretaría de Transportes que aprueban los requisitos de seguridad para la instalación de GNC en los vehículos que participan en el proyecto,
+R e s u e l v o:
