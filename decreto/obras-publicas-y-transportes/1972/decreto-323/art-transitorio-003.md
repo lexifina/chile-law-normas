@@ -1,0 +1,1 @@
+Art. 3.o transitorio.- En relación con el viático que corresponde al personal del F.C. de Arica a La Paz, que viaja a Bolivia, de Iquique a Pueblo Hundido, que viaja a Argentina y Bolivia y Transandino por Juncal, que viaja a Argentina, se mantendrán las modalidades en práctica, mientras se dictan normas definitivas al respecto.
