@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional de Valparaíso, remitase al señor Gobernador Provincial de San Felipe de Aconcagua, publíquese en el Diario Oficial de la República de Chile, transcríbase y dése cuenta a los Departamentos Municipales y Carabineros de San Felipe y archívese.- Sergio Jorquera Darricades, Alcalde.- Mary Luz Castro Castro, Secretaría Municipal Interina.
