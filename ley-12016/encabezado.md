@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE MAIPU PARA CONTRATAR UNO O MAS EMPRESTITOS QUE PRODUZCAN HASTA LA SUMA DE TREINTA MILLONES DE PESOS
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
