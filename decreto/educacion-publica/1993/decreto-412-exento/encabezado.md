@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA EN DIAS SABADOS, DOMINGOS Y FESTIVOS, EXIMIENDO DE OBLIGACION DE USO DE DISCO DISTINTIVO FISCAL Y PONE TERMINO A CONDICIONES DE USO EXCEPCIONAL PARA VEHICULO QUE SEÑALA Núm 412 Exento.- Santiago, 4 de Agosto de 1993.- Vistos: Las disposiciones del Decreto Ley N° 799 de 1974, modificado por el Decreto con Fuerza de Ley N° 12-2.345 de 1979, y por la Ley N° 18.267; la Resolución N° 55 de 1992 de Contraloría General de la República; el N° 8 del artículo 32° de la Constitución Política de la República de Chile, y
+Considerando:
+Que la necesidad de cumplir en forma eficiente y oportuna las labores que desarrolla la Junta Nacional de Jardines Infantiles, hace conveniente que el vehículo que posee dicho Servicio pueda circular en días Sábados, Domingos y Festivos.
+Decreto:
