@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- "Por orden del Presidente de la República", Raúl Barrionuevo Barrionuevo, Intendente de la Región de Atacama.- Pablo Gabriel Rojas Valenzuela, Secretario Abogado.
