@@ -1,0 +1,1 @@
+ARTICULO UNICO. Declárase exentos de derechos de importacion, hasta el año 1920, los hilados de algodon i las maquinarias que las fábricas de tejidos de algodon internen al pais para el servicio i uso de esa industria.
