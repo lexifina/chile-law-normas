@@ -1,0 +1,4 @@
+1. Acéptase, a contar del 30 de Abril de 1990, la renuncia voluntaria presentada por el Sr. Enrique Morel Donoso (RUN No. 017.73535-7), al cargo de Director Nacional de Fronteras y Límites del Estado, grado 2 de la E.U.S.
+2. Nómbrase, a contar del 30 de Abril de 1990, al Sr. Pedro Javier Illanes Fernández, (RUN No. 2507544-7), actual Embajador 1ra. Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores, como Director Nacional de Fronteras y Límites del Estado, grado 2 de la E.U.S.
+3. Por razones impostergables de buen servicio, el señor Illanes Fernández asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente Decreto.
+4. Déjase establecido que el señor Illanes Fernández continuará percibiendo su remuneración como Embajador 1ra. Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores.
