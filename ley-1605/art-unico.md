@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la "Sociedad de Artesanos de Ovalle" el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar, hasta por treinta años, la posesion de un bien raiz que tiene adquirido en dicha ciudad en la calle de la Independencia, formando esquina con la de Miguel Aguirre Perry.
