@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Domingo Cádiz, ex-Administrador de Correos de Quillota, derecho a jubilar con arreglo a los años que sirvió como Oficial 1.° de la Administración de Correos de Copiapó i como Administrador de Correos de Constitución, i al sueldo de que gozaba en este último empleo.
