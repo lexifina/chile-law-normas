@@ -1,0 +1,2 @@
+Artículo tercero.- Antes de iniciar su giro, las ferias deberán rendir una fianza para responder al cumpliendo de sus obligaciones y al correcto desempeño de sus operaciones. El monto de esta fianza será determinado por la Dirección General del Crédito Prendario y de Martillo y no podrá ser inferior a cien mil pesos.
+La fianza deberá rendirse en las condiciones y cumplimiento con los requisitos que determine la Contraloría General de la República.

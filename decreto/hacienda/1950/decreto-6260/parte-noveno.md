@@ -1,0 +1,3 @@
+Artículo noveno.- Ningún remate podrá efectuarse sin que se haya anunciado previamente por medio de avisos firmados por el dueño o gerente de la feria, y que se publicarán en un periódico de la localidad donde se efectúe la subasta.
+Si no existieren periódicos en la localidad donde debe efectuarse el remate, los avisos se publicarán en algún periódico de la ciudad más cercana. En los remates judiciales se aplicarán las normas correspondientes establecidas por las leyes, sin perjuicio de cumplirse también con las disposiciones del presente reglamento.
+En ningún caso se publicarán menos de dos avisos.
