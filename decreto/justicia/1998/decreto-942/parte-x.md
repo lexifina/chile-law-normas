@@ -1,2 +1,2 @@
-1.- Concédese personalidad jurídica a la entidad denominada ''Fundación para la Infancia Ronald Macdonald'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación para la Infancia Ronald Mc Donald'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
 2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de mayo y 10 de agosto de 1998, otorgadas ante el Notario Público de Santiago, doña María Gloria Acharán Toledo.
