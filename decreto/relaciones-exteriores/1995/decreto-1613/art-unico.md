@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Adicional al Acuerdo de Complementación Económica, sobre Cooperación Técnica y Científica, suscrito entre los Gobiernos de las Repúblicas de Chile y de Bolivia el 11 de noviembre de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
