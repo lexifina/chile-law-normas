@@ -1,0 +1,1 @@
+Artículo transitorio. - Los plazos que establece este reglamento para los efectos de la designación de Consejeros regirán para el Servicio de Seguro Social, por esta sola vez, a contar desde la fecha de publicación del presente decreto.
