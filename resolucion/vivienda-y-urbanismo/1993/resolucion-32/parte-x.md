@@ -1,0 +1,2 @@
+1° Prorrógase por un plazo de 6 meses, a contar del 27 de Junio de 1993 y hasta el 26 de Diciembre de 1993, inclusive, la postergación de los permisos de subdivisión, loteo y urbanización predial y de construcción, ubicados en la zona UpCO, y que sean colidantes con zonas UpR, correspondientes al plano "Seccional Barrio Bellavista", aprobado por Resolución N° 56 de 27 de Julio de 1990, de la Secretaría Ministerial de Vivienda y Urbanismo.
+2° La presente Resolución deberá ser publicada en el Diario Oficial y en uno de los Diarios de mayor circulación de la Comuna.
