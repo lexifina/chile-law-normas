@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese.- SALVADOR ALLENDE GOSSENS.- Alejandro Ríos, Ministro de Defensa Nacional y Subrogante de Relaciones Exteriores.- Mario Astorga.- Jacques Chonchol.- Pedro Vuskovic.
