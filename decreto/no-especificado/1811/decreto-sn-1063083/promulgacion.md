@@ -1,0 +1,1 @@
+Tómese razon en la Tesorería Jeneral de Real Hacienda i en la Real Aduana: comuníquese al Consulado i a los gobernadores i subdelegados de Valdivia, Concepcion, Valparaiso i Coquimbo, que lo trasladarán a las oficinas que corresponde i dése cuenta oportunamente a S. M.-Plata.-Dr. Rozas.-Carrera.-Reina.-Rosales.-Argomedo, secretario.
