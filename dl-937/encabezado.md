@@ -6,5 +6,5 @@ Núm. 937.- Considerando:
 3.- Que es conveniente dictar algunas normas complementarias del decreto ley N° 575 para facilitar la desconcentración administrativa de los Ministerios y Servicios y el funcionamiento adecuado de las Secretarías Regionales Ministeriales;
 4.- Que se ha consultado a los Intendentes Regionales y considerado sus proposiciones, y Vistos:
 Lo dispuesto en los decretos leyes N°s. 1, de 1973, y 527, 573 y 575, de 1974,
-la Junta de Gobierno de la República de Chile ha acordado dictar el siguiente:
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente:
 Decreto ley:
