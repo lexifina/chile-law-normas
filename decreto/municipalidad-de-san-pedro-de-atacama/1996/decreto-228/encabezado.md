@@ -1,0 +1,3 @@
+APRUEBA ADELANTO DE VIGENCIA DEL REAVALUO DE BIENES RAICES NO AGRICOLAS
+Núm. 228 exento.- San Pedro de Atacama, 16 de septiembre de 1996.- Vistos: La Ley N° 19.380, publicada en el Diario Oficial del 31 de Marzo de 1995, que establece modalidades de aplicación de los Reavalúos de Bienes Raíces No Agrícolas; el Decreto Exento N° 114 del 20 de Mayo de 1996 de éste Municipio; el acuerdo del Concejo Municipal tomado en su sesión N° 29, celebrada el día 05 de Agosto de 1996; y en uso de las facultades legales que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades:
+D e c r e t o:
