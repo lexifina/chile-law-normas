@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 1º de abril de 2000, la renuncia voluntaria presentada por don Juan Podestá Arzubiaga (RUT Nº 6.146.029-2), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación I Región de Tarapacá (Iquique).
+2º Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
