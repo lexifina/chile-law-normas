@@ -1,2 +1,0 @@
-Artículo único. Autorízase al Presidente de la República para que, en los casos en que el Banco Central de Chile solicite acuñaciones extraordinarias de moneda que no correspondan al programa de trabajo fijado con anterioridad entre el Fisco y el Banco, pueda éste atender a los gastos que demanden esas acuñaciones con el producto de la utilidad fiscal que se obtenga entre el valor legal de la moneda y el costo de elaboración de ella.
-La presente ley comenzará a regir desde su publicación en el Diario Oficial
