@@ -1,0 +1,1 @@
+Artículo 3°.- Los Tribunales Especiales de Expropiaciones Agrarias dictarán, de oficio o a petición de parte, dentro del plazo de 10 días, contado desde la publicación a que se refiere el artículo anterior, una resolución que señale el Tribunal Agrario al cual remitirá cada expediente de que estuvieren conociendo.
