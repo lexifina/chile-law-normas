@@ -1,0 +1,1 @@
+Artículo VII.- Mientras se dictan los nuevos reglamentos, y sin perjuicio de lo establecido en el artículo 65°, continuarán vigentes el actual Reglamento General y los Reglamentos Especiales que complementan la ley N° 10.259 en todas las disposiciones que no se opongan a lo establecido en el presente estatuto.

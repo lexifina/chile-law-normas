@@ -1,0 +1,1 @@
+Artículo V.- Para formar parte del primer Claustro Nacional, los académicos y funcionarios no académicos, requerirán estar en funciones con 6 (seis) meses de anterioridad a la promulgación del presente estatuto.
