@@ -4,6 +4,8 @@ Por metro cúbico
 - De 0,1 mt.3 a 3,0 mts.3 0,1 U.T.M.
 - De 3,1 mts.3 a 6,0 mts.3 0,2 U.T.M.
 - De 6,1 mts.3 a 12,0 mts.3 0,3 U.T.M.
+- Sobre 12,0 mts3 se aplicará en forma
+proporcional
 2. Servicio especial ocasional de residuos
 sólidos domiciliarios o asimilables a
 domiciliarios. Por metro cúbico 0,2 UTM
@@ -24,12 +26,27 @@ b) de más de seis metros 0,8 U.T.M.
 7. Desmalezado de vereda, bandejón y
 retiro y disposición de excedentes.
 Por metro cuadrado 0,02 U.T.M.
-8. Retiro de residuos y desperdicios provenientes de ferias libres y de chacareros y ferias persas. Por puesto, módulo o carro y por D.O. 31.12.2003
-semestre: 0,35 U.T.M.
-9.- Retiro de residuos voluminosos de origen domiciliario (línea blanca, muebles, enseres del hogar, etc.) provenientes de vivienda o unidad habitacional. Se cancelará de acuerdo a los siguientes tramos y por metro cúbico:
+8. Retiro de residuos y desperdicios
+provenientes de ferias libres y de
+chacareros. Por puesto, módulo o carro y
+por semestre: 2,77 U.T.M.
+9.- Retiro de residuos voluminosos de origen
+domiciliario (línea blanca, muebles,
+enseres del hogar, etc.) provenientes de
+vivienda o unidad habitacional. Se
+cancelará de acuerdo a los siguientes tramos y por metro cúbico:
 - De 0,1 mt.3 a 3,0 mts.3 0,1 U.T.M.
 - De 3,1 mts.3 a 6,0 mts.3 0,2 U.T.M.
 - De 6,1 mts.3 a 12,0 mts.3 0,3 U.T.M.
-10.- Retiro de residuos y desechos asociado a un permiso municipal transitorio para feria artesanal, feria navideña o similares. Por puesto, módulo o carro y por día:
-0,0116 U.T.M.
-Sólo en el caso de usuarios particulares podrán solicitar rebaja o exención del monto ante la Departamento de Acción Social por los servicios señalados en los numerales 1, 3, 4, 6, 9.
+- Sobre 12,0 mts3 se aplicará en forma
+proporcional
+10.- Retiro de residuos y desechos asociado a
+un permiso municipal transitorio para
+feria artesanal, feria navideña o similares.
+Por puesto, módulo o carro
+y por día: 0,0136 U.T.M.
+11.- Retiro de residuos y desperdicios
+provenientes de ferias persas
+Por puesto, módulo o carro y por
+semestre: 0,72 U.T.M.
+Sólo en el caso de usuarios particulares y feriantes de cualquier especie, el Alcalde previo informe de la Dirección de Desarrollo Comunitario, rebajará parte del monto a cancelar por los servicios señalados en los numerales 1, 3, 4, 6, 8, 9, 10 y 11.
