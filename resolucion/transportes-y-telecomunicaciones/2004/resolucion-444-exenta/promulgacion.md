@@ -1,1 +1,0 @@
-Subsecretaría de Telecomunicaciones.
