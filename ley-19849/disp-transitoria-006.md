@@ -1,0 +1,1 @@
+Artículo sexto.- La obligación que se establece para los armadores artesanales de la I y II Regiones, en el nuevo inciso primero del artículo 64 B que esta ley incorpora a la Ley General de Pesca y Acuicultura, entrará en vigor a contar de los 18 meses de la publicación de la presente ley.".
