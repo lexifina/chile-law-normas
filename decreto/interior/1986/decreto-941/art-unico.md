@@ -1,0 +1,1 @@
+Artículo único: Concédese el auspicio del Supremo Gobierno a la III Jornada Nacional de Prevención de Riesgos de Accidentes y Salud Ocupacional, a realizarse los días 16, 17 y 18 de Octubre de 1986, en la ciudad de Santiago.
