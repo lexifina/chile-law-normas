@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Chilena Pro - Trasplante Hep tico", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de septiembre de 1987 y 14 de enero de 1988, otorgadas ante los Notarios Públicos de Santiago, don Fernando Méndez Amun tegui, suplente de don Manuel Almarza Varas y ante este último, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
