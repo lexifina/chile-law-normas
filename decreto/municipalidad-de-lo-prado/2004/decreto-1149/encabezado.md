@@ -1,0 +1,5 @@
+RATIFICA CONVENIO MANDATO Y LLAMA A PROPUESTA PUBLICA "ADQUISICION MOBILIARIO COLEGIO GLADYS VALENZUELA"
+Lo Prado, 3 de septiembre de 2004.- La Alcaldía decretó hoy:
+Núm. 1.149.- Vistos: El convenio mandato de fecha 22 de septiembre de 2003, mediante el cual el Gobierno Regional Metropolitano encomienda a la I. Municipalidad de Lo Prado la licitación, adjudicación y celebración de los contratos que procedan para la ejecución del proyecto de inversión denominado "Ampliación y Adecuación Colegio D-403"; la resolución exenta Nº 420 de igual fecha de Intendencia Región Metropolitana; las Bases Administrativas Normas Generales y Normas Especiales correspondientes a la Propuesta Pública de que trata, el memorándum Nº 320 de fecha 2 de septiembre de 2004 de la Dirección de Secplac; el visto bueno y la orden de dictar decreto alcaldicio anotada por el Sr. Alcalde al margen de este último documento; y
+Teniendo presente: Las facultades que me confiere la ley Nº18.695, de 1988, Orgánica Constitucional de Municipalidades.
+D e c r e t o:
