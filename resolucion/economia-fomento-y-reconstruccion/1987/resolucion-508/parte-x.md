@@ -1,1 +1,0 @@
-Por resolución No. 508 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica, por cambio de razón social, la resolución No. 729, de 1985, de esta Subsecretaría, y se autoriza a Pesquera Constitución S.A., domiciliaria en Santiago, para incluir entre los recursos que puede elaborar los siguientes: loco y langostino colorado.
