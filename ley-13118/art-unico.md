@@ -1,0 +1,2 @@
+Artículo único. Auméntase, por gracia, a diez mil pesos ($ 10.000) mensuales la pensión de que disfrutan cada una de las hijas legítimas del ex Juez Civil de Mayor Cuantía de Santiago, don Ricardo Ahumada Maturana, por ley N.o 8.999, del año 1948, doña Teresa Ahumada viuda de Braga y doña Sara Ahumada Anguita, con derecho a acrecer entre ellas.
+El mayor gasto que importe el cumplimiento de la presente ley se deducirá del ítem respectivo de Pensiones del Ministerio de Hacienda.
