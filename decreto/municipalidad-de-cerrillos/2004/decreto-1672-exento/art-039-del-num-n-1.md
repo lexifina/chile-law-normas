@@ -1,0 +1,1 @@
+Artículo 39°: Los particulares o empresas propietarios de los vehículos para la recolección de residuos, que violen las disposiciones precedentes, serán denunciados por las infracciones cometidas al Juzgado de Policía Local y al Servicio de Salud Metropolitano del Ambiente, sin perjuicio de las sanciones establecidas en el Código Sanitario.
