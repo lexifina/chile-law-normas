@@ -1,0 +1,3 @@
+AUTORIZA REVALORIZACION DE SELLOS DE LA EMISION POSTAL QUE INDICA
+Núm. 913. exenta.- Santiago, 09.07.92.- Visto y considerando: El DFL No. 10, de Telecomunicaciones; la Resolución Exenta No. 1.376, de 1991, que autorizó la emisión postal ordinaria "Navidad é91", de $ 45, que se requiere contar con sellos postales de valor facial de $ 60, que resulta conveniente para los intereses de la Empresa revalorizar lo sellos aludidos que se encuentran en stock; la Resolución No. 55, de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, de la Empresa de Correo de Chile, dicto la siguiente:
+Resolución:
