@@ -1,0 +1,1 @@
+Artículo único: Suspéndese transitoriamente, a contar de la fecha de publicación de la presente Resolución y hasta el 31 de Diciembre de 1996, la inscripción en el Registro Artesanal de las Regiones I a III, en todas sus categorías, en la sección pesquería de la especie Pulpo (Octopus vulgaris), por haber alcanzado el estado de plena explotación en dichas Regiones.
