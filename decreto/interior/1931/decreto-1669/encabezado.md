@@ -1,0 +1,4 @@
+Núm. 1.669.- Santiago, 11 de Mayo de 1931.- Vistos estos antecedentes, lo informado por la Dirección General de Servicios Eléctricos en oficio número 1,162, de 2 del mes en curso y teniendo presente:
+1º Que el Reglamento de Instalaciones Interiores, actualmente en vigencia, aprobado por decreto número 347, de 27 de Enero de 1926, del ex Ministerio de Obras Públicas, Comercio y Vías de Comunicación, adolece de defectos que dificultan la correcta fiscalización que la Dirección General de Servicios Eléctricos, debe hacer sobre las instalaciones de esta naturaleza que se ejecutan en el país; y
+2º Que en el transcurso del tiempo comprendido entre el estudio del Reglamento ya citado y hoy día, los sistemas de instalación han sufrido modificaciones substanciales especialmente en lo que se refiere a potencia y distribución,
+Decreto:
