@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al Alcalde de Valparaíso don Hernán Eduardo Pinto Miranda, por su permanente, significativo y trascendente apoyo para que la ciudad puerto de Valparaíso fuese declarada como Patrimonio de la Humanidad por la Unesco.
