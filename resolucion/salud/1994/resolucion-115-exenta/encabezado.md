@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION EXENTA N° 559, DE 1993 Núm. 115 exenta.- Santiago, 7 de Febrero de 1994.- Visto: estos antecedentes; que la resolución exenta N° 559, de 1993 de Salud, entró en vigencia a contar del 1° de noviembre de 1993; lo establecido en los artículos 4° letra b), 6°, 35 y 39 letra g), del decreto ley N° 2.763, de 1979; y lo dispuesto en la resolución N° 55, de 1992, de la Contraloría General de la República;
+dicto la siguiente Resolución:
