@@ -1,0 +1,2 @@
+OTORGA PATROCINIO OFICIAL A LA XIV FERIA DEL HOGAR Núm. 153.- Santiago, 7 de Septiembre de 1993.- Visto: Estos antecedentes; la presentación de la Sociedad Nacional de Agricultura Federación Gremial de fecha 2.08.93; lo dispuesto en la Ley N° 11.534 y lo previsto en el N°46 del artículo 1° del Decreto N° 1407 de 1991, del Ministerio del Interior, modificado por el Decreto N° 45 de 1992, de dicho Ministerio.
+Decreto:
