@@ -1,1 +1,1 @@
-(sin texto)
+EXTRACTO DE RESOLUCION N° 6.145, DE 1995
