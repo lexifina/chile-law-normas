@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Contraloría Municipal, Secretaría Municipal para su publicación en el Diario Oficial, Departamento del Tránsito, Area Urbana y pase al Departamento de Obras Municipales, para su conocimiento y fines procedentes.- Carlos Bombal Otaegui, Alcalde de Santiago.- Luis Manríquez Reyes, Secretario Abogado Municipal.
