@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Nacional Trabajadores Portuarios de Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 100, con fecha 16 de mayo de 1997 y la escritura pública de fecha 7 de noviembre de 1997, otorgada en la Notaría Pública de Valparaíso, de don Eduardo Bravo Ubilla.
