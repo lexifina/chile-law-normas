@@ -1,0 +1,4 @@
+FIJA A LOS TRABAJADORES QUE INDICA LA SIGUIENTE UBICACION EN LA ESCALA UNICA
+Decreto N° 317.- Santiago, 11 de Febrero de 1974.- Vistos: lo dispuesto en el decreto ley N° 1, de 11 de Septiembre de 1973, y en el decreto ley N° 249, de 31 de Diciembre de 1973, publicado en el Diario Oficial el 5 de Enero de 1974,
+la Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
