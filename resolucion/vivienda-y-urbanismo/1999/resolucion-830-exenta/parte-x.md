@@ -1,0 +1,3 @@
+1.- Modifíquese el monto del subsidio habitacional de la oferta Nº5, ''Programa de Vivienda Básica Serviu Comuna de Quilaco'' correspondiente al Primer Llamado Sistema VBP año 1999, y contenido en la resolución exenta Nº35 de fecha 15.01.99 de esta Secretaría Regional Ministerial de Vivienda y Urbanismo, quedando en definitiva como se indica:
+''Monto Subsidio Habitacional'': 180 U.F.
+2.- En todo aquello no modificado por la presente resolución exenta rige plenamente lo dispuesto en la resolución exenta Nº35 de fecha 15.01.99, de esta Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío.
