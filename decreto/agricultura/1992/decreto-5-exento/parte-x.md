@@ -1,0 +1,2 @@
+1.- Declárase Oficial la 62° Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco y la XVII Feria Internacional de La Frontera, organizada por la Sociedad de Fomento Agrícola de Temuco, Asociación Gremial, que tendrá lugar en la ciudad de Temuco desde el 13 al 22 de Noviembre de 1992, ambas fechas inclusive.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales establecida en la ley No. 11.534.
