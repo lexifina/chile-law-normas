@@ -1,0 +1,1 @@
+Publíquese, imprímase i circúlese por mi primer Ministro de Estado a quienes corresponda.- Dado en el Palacio Directorial de Santiago, Abril 22 de 1818.- Bernardo O'Higgins.- Antonio José de Irisarri.
