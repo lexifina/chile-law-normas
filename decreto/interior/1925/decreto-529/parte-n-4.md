@@ -1,0 +1,1 @@
+4.o El Juzgado de Letras de este departamento será servido por el personal del Juzgado de Letras de menor antigüedad del departamento de Caupolicán, para cuyo objeto este Juzgado trasladará su sede a la ciudad de San Vicente.
