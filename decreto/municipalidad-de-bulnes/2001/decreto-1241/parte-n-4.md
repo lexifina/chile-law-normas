@@ -1,0 +1,1 @@
+4.- Los derechos municipales expresados en el presente decreto, tienen por objeto regular la forma de cobro, a los Contribuyentes que obtengan de la I. Municipalidad una concesión, permiso, servicio y otros.
