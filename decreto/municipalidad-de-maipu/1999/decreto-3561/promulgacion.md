@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a todas las Direcciones Municipales, publíquese en conformidad a lo dispuesto en el artículo 42º del D.L. Nº3.063, y archívese.- Herman Silva Sanhueza, Alcalde.- Alejandro Robles Squella, Secretario Municipal.
