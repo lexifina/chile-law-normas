@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al Sr. Intendente de la VIII Región, publíquese en el Diario Oficial y archívese.- José Miguel Arjona Ballesteros, Alcalde (S).- Demetrio Castillo Maurelia, Secretario Municipal (S).
