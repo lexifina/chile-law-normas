@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Chileno - Norteamericano de Cultura de Chuquicamata", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de noviembre de 1985 y 27 de febrero de 1987, otorgadas ante el Notario Público de El Loa (Calama), don Sergio Yaber Simon.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
