@@ -1,0 +1,6 @@
+1°.- Otórgase a la Empresa Nacional de Electricidad S.A. ENDESA, concesión provisional para efectuar el estudio del proyecto de las obras de aprovechamiento de una concesión definitiva para establecer en las inmediaciones del río Bío-Bío la central hidroeléctrica Ralco, de 720 MW de potencia instalada.
+2°.- La presente concesión provisional se otorga en conformidad con el DFL. No. 1, de 1982, del Ministerio de Minería, y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+3°.- El plazo de la concesión provisional será de 2 años a contar de la fecha de reducción a escritura pública de la presente resolución.
+4°.- Durante el período de la concesión provisional se efectuarán las exploraciones de terreno necesarias para poder elaborar el estudio de factibilidad del proyecto. Por lo tanto, se ha considerado la ejecución de sondajes, galerías de reconocimiento y un estudio geotécnico que integre todas las prospecciones realizadas.
+5°.- Los estudios se iniciarán a partir de la fecha de reducción a escritura pública de la presente resolución y terminarán en un plazo de 2 años a contar de esa fecha.
+6°.- La presente resolución deberá reducirse a escritura pública, antes de treinta días, contados desde su publicación en el Diario Oficial, en una Notaría Pública del Departamento de Santiago.
