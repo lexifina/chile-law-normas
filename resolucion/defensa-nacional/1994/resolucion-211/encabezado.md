@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION DGTM. Y MM. N° 12600/410 VRS. DEL 27 OCTUBRE DE 1986 LIMITES DE PUERTO Y QUE FIJA ZONA DE ESPERA DE PRACTICOS
+Núm. DGTM. y MM. Ord. 12600/211/VRS.- Valparaíso, 13 de Septiembre de 1994.- Vistos: Lo dispuesto en los artículos 5° 29, 34 y siguientes de la Ley de Navegación, aprobada por D.L. N° 2.222 del 21 de Mayo de 1978 y en el ejercicio de las atribuciones que me confieren los artículos 47 y 48 del Reglamento de Practicaje y Pilotaje, aprobado por D.S. (M.) N° 397 del 8 de Marzo de 1985, y la Resolución N° 12600/410 VRS. del 27 de Octubre de 1986.
+Considerando: Memores. N° 12600/02 de fecha 15 de Abril de 1994 y Memores. N° 12600/69 de fecha 30 de Mayo de 1994 de la Gobernación Marítima de Caldera. La aprobación del Proyecto de Construcción del Muelle Punta Padrones en el Puerto de Caldera y considerando la proximidad de dicho Terminal en la zona espera de prácticos.
+Resuelvo:
