@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Funcionarios Municipales de El Quisco", con domicilio en la provincia de San Antonio. Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada, en los términos de que dan testimonio las escrituras públicas de fechas 07 de noviembre de 1991 y 19 de agosto de 1992. otorgadas ante los Notarios Públicos de Casablanca don Patricio Ramírez Oyarzún y de San Felipe, doña Rosemarie Mery Ricci, respectivamente.
