@@ -1,0 +1,1 @@
+Prorrógase por el plazo de tres años la designación del Embajador señor Santiago Benadava Cattan como miembro de la Comisión Permanente de Conciliación Argentino-Chilena prevista en el artículo 1º del Anexo No. 1 del Tratado de Paz y Amistad entre Chile y Argentina suscrito en la Ciudad del Vaticano el 29 de Noviembre de 1984.
