@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.- Hernán Béjares González, General de Brigada, Ministro Secretario General de Gobierno.
+Lo que se transcribe para su conocimiento.- Roberto Guillard Marinot, Coronel Subsecretario de Guerra.
