@@ -1,0 +1,10 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE PUYEHUE, LOCALIDAD DE ENTRE LAGOS, AREAS ESPECIALES
+Núm. 46 afecta.- Puerto Montt, 17 de julio de 2000.- Vistos:
+a) El decreto exento Nº 1.944 de 15/11/1999, de la Y.
+Municipalidad de Puyehue, por el cual se aprueba la Modificación al Plan Regulador Comunal de esta Comuna, sector Entre Lagos, según el Plano Código PRC-PUY-M-01-98, denominado "Modificación Plan Regulador Comunal de Puyehue, Localidad de Entre Lagos, Areas Especiales", elaborado a escala 1:2.000, por la I. Municipalidad de Puyehue;
+b) La resolución exenta Nº 995 del 23.12.99 de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 17.12.99, del Jefe del DDUI de esa Seremi por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Puyehue, en el sector Entre Lagos;
+c) El oficio Ord. Nº 10 del 04.01.2000 del Seremi de Vivienda y Urbanismo de esta región por el que remite el Informe Técnico indicado en el vistos b) de esta resolución;
+d) El certificado Nº 013 del 01.03.00 del Secretario Ejecutivo del CORE que informa que en la sesión ordinaria del 25.02.00, el CORE aprobó la modificación al Plan Regulador Comunal de Puyehue, Sector Entre Lagos;
+e) La res. afecta Nº 011/2000, de este Gobierno Regional y el oficio 3.010, de 11 de abril de 2000, de la Contraloría Regional de Los Lagos, por el cual se devolvió sin tramitar la resolución indicada;
+f) Lo dispuesto en los artículos 43, 44, 45 y 46 del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones, lo señalado en los artículos 2.1.7. y 2.1.13. de la Ordenanza General de Urbanismo y Construcciones aprobada por DS Nº 47 (V. y U.) de 1992, lo establecido en los artículos 24 letra "o" y 36 letra "c" de la ley 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional y en las resoluciones Nºs 55 y 456 de 1992, de la Contraloría General de la República y el DS 1.573 del 11 de marzo de 2000, de Interior, que me designa como Intendente Regional,
+R e s u e l v o:
