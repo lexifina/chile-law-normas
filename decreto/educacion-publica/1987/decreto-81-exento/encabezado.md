@@ -1,0 +1,4 @@
+ELIMINA DEL REGISTRO DE CENTROS DE FORMACION TECNICA A INSTITUCIONES QUE INDICA
+Núm. 81 exento.- Santiago, 24 de Abril de 1987.- Considerando: Que, los Centros de Formación Técnica "Escuela de Negocios de Santiago "FORUM", Instituto Baldor de Santiago e "Instituto de Preparación y Formación Educacional Ltda.- IPBEFOR Ltda." de Santiago, han incurrido en infracciones graves alas normas de funcionamiento de estas instituciones contenidas en las leyes y en instrucciones de este Ministerio.
+Visto: Los informes que obran en poder de este Ministerio luego de visitas impectivas realizadas, lo dispuesto en el DL No. 3.541 de 1980, en el artículo 12° del DFL No. 24 de 1981, DS No. 9.555 de 1980 y DS No. 1.080 de 1983, todos del Ministerio de Educación Pública y la resolución No. 1.050 de 1980, de la Contraloría General de la República, dicto el siguiente:
+Decreto:
