@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República por el término de dieziocho meses, para que invierta hasta la cantidad de trescientos mil pesos en la construccion de un ferrocarril de vapor entre la ciudad de Talca i la villa de San Clemente, en conformidad a los planos aprobados por la Direccion de Obras Públicas.
