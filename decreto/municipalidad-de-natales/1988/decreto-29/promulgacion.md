@@ -1,0 +1,2 @@
+Anótese, dése cuenta a la Sucesión Darío Gómez Hernandez, comuníquese a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones XII Región, Carabineros, Juzgado de Policía Local, Dirección de Transito, Subdepartamento de Programación y Control y hecho, archívese.- Gastón López Gallardo, Alcalde.- Héctor Mansilla Cardenas, Secretario Municipal y de Alcaldia subrogante.
+Escrituras Sociales
