@@ -1,0 +1,2 @@
+Reemplázase el párrafo primero, del numeral 2, de la Resolución 621 exenta, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la II Región, Antofagasta, por el siguiente:
+- Su dimensión será de 28 cm. de alto y 12 cm. de ancho, validándose con timbre de la persona natural o jurídica inscriptora del servicio en el Registro Nacional de Servicios de Transporte Público Remunerado de Pasajeros, inscribiendo éste en facsímil en la Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
