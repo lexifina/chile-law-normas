@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa Regional Minera del Carbón Loreto Segunda Ltda., Provincia de Magallanes, Punta Arenas, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesarán en sus funciones, a contar de la fecha señalada en el número primero y deberán entregar mediante Inventario ante Ministro de Fe, toda la documentación, bienes, útiles y enseres que se encuentren bajo su responsabilidad, a la Comisión Liquidadora nominada.
