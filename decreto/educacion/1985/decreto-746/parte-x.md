@@ -1,0 +1,1 @@
+Por Decreto N° 746, de 1985, se aprobó una modificación al convenio de traspaso del Liceo A-23, de Temuco, aprobado por Decreto N° 7.592, de 1981, de Educación, que incide en la cláusula sexta, relativa al bien raíz.
