@@ -1,0 +1,11 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División de Toma de Razón y Registro Educación Media y Técnico Profesional
+Cursa decreto No. 763, de 1986, del Ministerio de Educación Pública con el alcance que señala
+No. 21.322.- Santiago, 08 de Septiembre de 1986.
+Esta Contraloría General ha procedido a tomar razón del decreto señalado en el epígrafe que designa Director de Bibliotecas, Archivos y Museos y Director de la Biblioteca Nacional a don Mario Arnello Romo, haciéndolo cesar en el cargo de media jornada que desempeña a contrata en la Universidad de Chile, por aplicación de lo dispuesto en el artículo 169° del DFL 338, de 1960 sobre incompatibilidad de cargos.
+Al mismo tiempo, hace presente que el Decreto Ley 131, de 1973, que se cita en el último párrafo del numerando 1° establece una compatibilidad de cargos con elección de rentas entre altos cargos del Ministerio de Educación con cargos universitarios que no es aplicable al caso de la presente designación, ya que si bien la norma citada permite conservar el empleo universitario no obstante ser designado en un cargo como el de Director de Bibliotecas, Archivos y Museos citado, se requiere que el cargo universitario se tenga en propiedad, calidad que no reviste el que sirve el Sr. Arnello Romo por ser a contrata.
+No desvirtúa la conclusión anterior, lo dispuesto en el artículo 170° letra b) del DFL 338, de 1960 mencionado en el numerando 1° ya aludido el que si permite desempeñar un cargo y 12 horas de clases, ya sea en planteles de enseñanza superior o media.
+En cuanto a la cita del DL 392, de 1974, que contiene una norma de compatibilidad de cargo y horas que se sirvan en las Universidades chilenas, cumple destacar que se encuentra derogado respecto a la Universidad de Chile por haber dictado sus nuevas remuneraciones que se contienen en el decreto universitario 5199, de 1981. Todo ello de acuerdo con lo dispuesto en el artículo 3° del DFL 3, de 1980.
+Por último; cabe hacer presente que en el caso en estudio no es procedente aplicar las disposiciones del DL 924, toda vez que corresponderá al designado, el goce de la asignación, profesional en su porcentaje máximo, atendido su título de abogado.
+Trancríbase al Sr. Rector de la Universidad de Chile.- Saluda atentamente a Ud.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Educación Pública Presente.
