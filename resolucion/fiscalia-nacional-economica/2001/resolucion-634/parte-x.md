@@ -3,27 +3,15 @@ Con el fin de propender a la necesaria información y transparencia en el funcio
 Además, toda esta información deberá ser actualizada permanentemente y difundida mediante una página web o portal electrónico accesible en Internet, si los tuvieren.
 2º. El hecho de dar a conocer sus precios y condiciones de comercialización por correo u otros medios informativos a sus clientes, o el mantenerlos a disposición del público en sus oficinas, no exime a los proveedores de difundirlos en la forma dispuesta en el numeral anterior.
 3º. Los proveedores mantendrán en sus respectivas páginas web, si las tuvieren, una lista permanentemente actualizada de los productos que producen o importan y comercializan en Chile. Dicha lista deberá incluir columnas que indiquen al menos lo siguiente, claramente especificado:
-a. Denominación genérica del producto, si
-correspondiere;
+a. Denominación genérica del producto, si correspondiere;
 b Marca comercial o de fantasía del producto;
-c. SUPRIMIDO; d. Precio por la unidad, envase o presentación que corresponda (caja, frasco, estuche, lata, otros debidamente especificados). El precio podrá
-establecerse con o sin IVA, indicándose
-expresamente;
-e. Precios y duración de las ofertas temporales
-por tipo de producto, si las hubiere.
+c. SUPRIMIDO;
+d. Precio por la unidad, envase o presentación que corresponda (caja, frasco, estuche, lata, otros debidamente especificados). El precio podrá establecerse con o sin IVA, indicándose expresamente;
+e. Precios y duración de las ofertas temporales por tipo de producto, si las hubiere.
 4º. Junto con la lista de precios, los proveedores farmacéuticos darán a conocer las condiciones de crédito y descuentos que concedan a sus clientes, especificando al menos lo siguiente:
 a. Tasa de interés aplicada en el crédito, por plazo;
 b. La eventual inclusión de otros cobros permitidos;
-c. Tabla con las condiciones de crédito y descuentos
-por plazo, pronto pago, volumen de compra y otros
-criterios (tipo de producto, periodicidad de la
-compra, localización geográfica del comprador),
-si correspondieren;
-d. Los descuentos no se indicarán en forma genérica,
-sino estableciendo una escala de volúmenes con
-sus correspondientes porcentajes de descuento.
-Del mismo modo, se especificará qué período se
-entenderá por pronto pago y qué se entenderá por
-cualquier otro criterio que dé lugar a descuentos,
-si fuere el caso.
+c. Tabla con las condiciones de crédito y descuentos por plazo, pronto pago, volumen de compra y otros criterios (tipo de producto, periodicidad de la compra, localización geográfica del comprador), si correspondieren;
+d. Los descuentos no se indicarán en forma genérica, sino estableciendo una escala de volúmenes con sus correspondientes porcentajes de descuento.
+Del mismo modo, se especificará qué período se entenderá por pronto pago y qué se entenderá por cualquier otro criterio que dé lugar a descuentos, si fuere el caso.
 5º. Los proveedores deberán facturar en forma específica, y separada de otros pagos, los que efectúen a las farmacias por concepto de comercialización (vitrinaje, promociones u otros).
