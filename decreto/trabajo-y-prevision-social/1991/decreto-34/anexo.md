@@ -1,8 +1,0 @@
-CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcances Decreto N° 34 de 1991 del Ministerio del Trabajo y Previsión Social
-N° 30.026.- Santiago, 13 de Diciembre de 1991.-
-Esta Contraloría General ha tomado razón del documento indicado en el epígrafe, que aprueba el reglamento del Servicio de Bienestar del Personal de la Caja de Previsión de la Defensa Nacional, por cuanto se ajusta a derecho.
-Sin embargo, es menester hacer presente que lo preceptuado en el artículo 11, en orden a que los afiliados que pierdan dicha calidad deberán pagar las deudas pendientes que tuvieren con el Servicio en la forma y condiciones que determine la Comisión Administrativa, en ningún caso puede sigiificar que se alteren las estipulaciones que los afiliados hubieren pactado en los contratos celebrados con dicho Servicio para optar a los beneficios respectivos, en especial las que regulan las condiciones financieras de los mismos.
-Finalmente, en relación con la facultad que la letra q) del artículo 19 confiere a la Comisión Administrativa para administrar "casino, sala cuna, jardín infantil", agregando seguidamente "y otras que se determinen", debe precisarse que estas últimas expresiones sólo pueden entenderse referidas a otras dependencias o instalaciones que la Caja de Previsión de la Defensa Nacional asigne al Servicio de Bienestar para el uso de los correspondientes beneficiarios.
-Con los alcances que anteceden, se ha tomado razón del decreto individualizado en la suma.
-Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
-Al señor Ministro del Trabajo y Previsión Social Presente
