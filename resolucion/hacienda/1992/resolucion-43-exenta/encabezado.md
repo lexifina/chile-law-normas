@@ -1,5 +1,4 @@
 AMPLIA AUTORIZACION A COMPAÑIA DE PETROLEOS DE CHILE S.A., OTORGADA POR RESOLUCION No. 3159, DE 1990
-(Resolución)
 Santiago, 08 de Enero de 1992.- Hoy se ha resuelto lo que sigue:
 Núm. 43 Ex.- Vistos: La solicitud de 04 de Octubre, pasado, de la Compañía de Petróleos de Chile S.A., RUT. No.
 90.690.000-9, representada por los señores Juan Pablo Lira Ortúzar y Pedro Echenique Larraín, todos domiciliados en esta ciudad, calle Agustinas No. 1382, en la que solicitan ampliar la Resolución No. Ex. 3159, de 25.10.90, del Departamento de Procesamiento, de esta Subdirección, la que exime del cumplimiento de los requisitos establecidos en la Resolución No. Ex. 1661, de 1985, de esta Dirección Nacional, respecto de las guías de despacho que emitirá por las ventas al crédito de petróleo diesel, para uso del vehículo efectuadas mediante el sistema "Tarjeta Copec Transporte", emitidas por microcomputadores instalados en las estaciones de Servicio COPEC, adheridas a dicho sistema, haciendo extensiva la exención a la venta de lubricantes. Las facultades contenidas en el artículo 6°, letra a), No.
