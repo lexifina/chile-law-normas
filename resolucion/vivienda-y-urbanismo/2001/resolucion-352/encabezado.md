@@ -1,0 +1,4 @@
+DELEGA EN SECRETARIOS REGIONALES MINISTERIALES FACULTAD DE DISPONER Y APROBAR ADQUISICION DE TERRENOS QUE EFECTUE SERVIU
+Santiago, 19 de febrero de 2001.- Hoy se resolvió lo que sigue:
+Núm. 352.- Visto: La ley Nº 19.702, Ley de Presupuestos del Sector Público para el año 2001, Partida 18, Capítulo 02, Glosa 04, Asociada al Subtítulo 31 I, Item 92, Viviendas Serviu, letra c) Terrenos; el inciso primero del artículo 43 de la ley Nº 18.575, Ley Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 3º, Nº 20, de la resolución Nº 55, de 1992, en su texto refundido, coordinado y sistematizado fijado por resolución Nº 520, de 1996, ambas de la Contraloría General de la República, y el inciso cuarto del artículo 21 de la ley Nº 16.391, dicto la siguiente,
+R e s o l u c i ó n:
