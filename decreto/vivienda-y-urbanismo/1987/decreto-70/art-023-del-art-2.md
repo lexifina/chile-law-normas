@@ -1,0 +1,1 @@
+ARTICULO 23. Los límites de las zonas son los graficados en el Plano. Cuando Una zona corresponde a una franja que enfrenta a una vía, se entenderá que ésta se conforma por los predios que enfrentan a las vías indicadas, en los costados y tramos que se grafican en el Plano, de acuerdo a los títulos de dominio vigentes a la fecha de puesta en vigencia del presente Plan Regulador.

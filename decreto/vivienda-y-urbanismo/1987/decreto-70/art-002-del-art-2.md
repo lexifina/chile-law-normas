@@ -1,0 +1,1 @@
+ARTICULO 2. El área territorial del Plan Regulador Comunal de Quinta Normal está delimitada por la poligonal cerrada que une los puntos 1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10 - 11 - 12 - 1 graficados en el Plano. La descripción de los puntos y tramos del polígono citado aparecen señalados en el Artículo 6 de la presente Ordenanza.

@@ -1,0 +1,4 @@
+ARTICULO 12. Los cierros exteriores tendrán una altura máxima de 2 m medidos desde el nivel natural del terreno. Cuando se estime necesario y de acuerdo al Artículo 493 de la Ordenanza General de Construcciones y Urbanización, se podrá fijar otras características por zonas.
+Los sitios eriazos deberán disponer de un cierro que no sea de carácter provisorio que evite se utilicen como botaderos de basura y escombros y cuyas características aprobará la Dirección de Obras Municipales.
+Cuando se consulten cierros en los sitios ya edificados o por edificarse, éstos no podrán ser contrarios a su propósito de dar privacidad y protección, debiendo aprobar sus características la Dirección de Obras Municipales, cuando éstas no estén fijadas en el Plan Regulador.
+Los cierros en esquina deberán formar ochavos previstos en los Artículos 452, 453,454 y 456 de la Ordenanza General de Construcciones y Urbanización.
