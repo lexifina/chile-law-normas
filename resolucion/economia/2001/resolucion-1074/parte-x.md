@@ -1,1 +1,0 @@
-Por resolución Nº 1.074, de 31 de mayo de 2001, de esta Subsecretaría, autorízase a PESQUERA LA PENINSULA S.A. para ampliar actividades con la nave "Loa 2", en el área marítima comprendida entre la I y la IV Regiones, por fuera del área de reserva artesanal, donde podrá capturar con cerco el recurso Merluza de cola.
