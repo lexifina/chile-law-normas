@@ -1,3 +1,0 @@
-Por resolución No. 551 de 30 de Mayo de 1988 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Víctor Eduardo Delgado Vielmas, RUT No. 8.288.960-4, domiciliado en calle Los Jardines, pasaje Algarrobo No. 2715, La Serena, para instalar y operar un establecimiento de cultivo del recurso Camarón de río, en el predio Agrícola "Parcela No. 10" del Asentamiento Gabriela Mistral, Valle del Elqui, Comuna de La Serena, Provincia de Elqui, IV Región.
-Los ejemplares de Camarón de río, provendrán desde un tranque existente en el predio solicitado.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
