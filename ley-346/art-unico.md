@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el convenio ajustado en Santiago el 2 de Febrero de 1896 entre los representantes de las Repúblicas de Francia i de Chile, sobre la cancelacion de las reclamaciones orijinadas por la guerra civil de 1891, que han sido deducidas contra el Gobierno de Chile por ciudadanos franceses ante el respectivo tribunal de Arbitraje.
