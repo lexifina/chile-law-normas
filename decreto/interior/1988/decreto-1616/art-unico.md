@@ -1,0 +1,7 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los estatutos de los Centros de Madres que indica:
+- "Si vas para Chile", Unidad Vecinal N° 7, Comuna de Lo Prado, (ex Unidad Vecinal N° 14, Comuna de Pudahuel, ex Las Barrancas) aprobado por Decreto Supremo de Interior 690 de 1972, Diario Oficial N° 28.291 de 1972, Exp. 6908, Región Metropolitana.
+- "Los Pensamientos", Unidad Vecinal N° 7, Comuna de Lo Prado, (ex "María Elena Carrera, modificado por resolución N° 199 de 1974, Diario Oficial N° 29.042 de 1975, Unidad Vecinal N° 14, Comuna de Pudahuel, ex Las Barrancas), aprobados por Decreto Supremo de Interior N° 1089, de 1972, Diario Oficial N° 28.343 de 1972, Exp. N° 7420, Región Metropolitana.
+- "La Aurora de Chile", Unidad Vecinal N° 8, Comuna de Lo Prado, (ex Unidad Vecinal N° 52, Comuna de Pudahuel, ex Las Barrancas) aprobados por Decreto Supremo de Interior N° 384, de 1973, Diario Oficial N° 28.541 de 1973, Exp. 8998, Región Metropolitana.
+- "El Esfuerzo", Unidad Vecinal N° 13, Comuna de Lo Prado, (ex Unidad Vecinal N° 2, Comuna de Pudahuel, ex Las Barrancas) aprobados por Decreto Supremo de Interior 270 de 1971, Diario Oficial 27.912, de 1971, Exp. 2866, Región Metropolitana.
+- "España", Unidad Vecinal N° 19, Comuna de Lo Prado, (ex Unidad Vecinal N° 3, Comuna de Pudahuel, ex Las Barrancas) aprobados por Decreto Supremo de Interior 1208 de 1972, Diario Oficial N° 28.343 de 1972, Exp. N° 7625, Región Metropolitana.
+Inscríbase en los registros correspondientes.
