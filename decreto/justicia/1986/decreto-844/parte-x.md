@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Hemofílicos Quinta Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparíaso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fecha 18 de marzo y 23 de septiembre de 1986, otorgadas ante los Notarios Públicos de Valparaíso, don Eduardo Weinstein Serebrenik, suplente de don Alfonso Diaz Sangüeza y ante este último, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
