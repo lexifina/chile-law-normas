@@ -1,0 +1,1 @@
+Desde el 25 de abril al 4 de mayo de 2004 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don José Miguel Insulza Salinas.
