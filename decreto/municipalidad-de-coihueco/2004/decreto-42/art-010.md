@@ -1,0 +1,1 @@
+Artículo 10º: Las solicitudes de subvención una vez evaluadas serán presentadas por el Alcalde para resolución del Concejo Municipal, e incorporación dentro del proyecto de presupuesto para el año siguiente, respecto del cual deberá pronunciarse a más tardar el 15 de diciembre de cada año.
