@@ -1,0 +1,1 @@
+Artículo noveno: La captura de recurso Bacalao de profundidad que se desembarque para su posterior exportación deberá certificarse en cumplimiento de la medida de conservación 10-05 "Sistema de Documentación de Captura de Dissostichus" conforme al procedimiento establecido en dicha medida y en la resolución Nº 507 de 2001, del Servicio.
