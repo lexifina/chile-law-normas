@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "CIRCULO DE SUBOFICIALES EN RETIRO DE LAS FUERZAS ARMADAS DE CHILE "BERNARDO O'HIGGINS", con domicilio en San Felipe.
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas veinticuatro de Diciembre de mil novecientos sesenta y cinco, otorgada ante el Notario de San Felipe, don Jorge Rojas Humeres y veintidós de Marzo último, otorgada ante el Notario Interino de la misma ciudad don Sergio Caballero Espinoza.
