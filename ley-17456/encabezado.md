@@ -1,0 +1,3 @@
+LEY NUM. 17456 CONCEDE NUEVO PLAZO DE 180 DIAS PARA QUE LAS MUNICIPALIDADES EJERZAN LA FACULTAD CONCEDIDA POR LAS LEYES QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
