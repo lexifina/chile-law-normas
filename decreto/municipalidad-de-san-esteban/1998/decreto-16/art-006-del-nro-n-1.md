@@ -1,0 +1,1 @@
+Artículo Nº 6.- La Municipalidad concurrirá al retiro de los desperdicios una vez recolectados y previo aviso del interesado a la Dirección de Obras, Aseo y Ornato, siempre que se trate de hechos puntuales y que los desperdicios no correspondan a limpiezas del canal o acequia respectiva realizada u ordenada por la pertinente Asociación de Canalistas.
