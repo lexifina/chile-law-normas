@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Juan José Latorre Benavente", a la Escuela F No. 665 (ex - Escuela No. 33) de la localidad de la Isla Santa María, comuna de Coronel, provincía de Concepción, de la VIII Región del Bío-Bío.
