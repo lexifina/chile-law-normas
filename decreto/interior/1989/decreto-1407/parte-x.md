@@ -1,0 +1,1 @@
+Rectifícase el citado decreto supremo Nº 1.982, de 1988, en el sentido de sustituir la expresión "grado 3°", por "grado 5°", que corresponde a la mención correcta del grado del cargo del Alcalde, que consulta la Planta respectiva de funcionarios, aprobado según el referido DFL No. 286.
