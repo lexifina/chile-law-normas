@@ -1,0 +1,1 @@
+Art. único: Los maestros de postas, correos ordinarios y demas servidores de la renta desde el Maule hasta Concepcion, tendrán las mismas asignaciones de que gozan los empleados de igual clase en las carreras del norte y oriente. Comuníquese al administrador para su cumplimiento: tómese razon e imprímase.
