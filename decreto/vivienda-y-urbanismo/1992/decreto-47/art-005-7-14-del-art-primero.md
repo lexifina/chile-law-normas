@@ -1,1 +1,1 @@
-Artículo 5.7.14. El proyecto de fundación de edificios de carácter definitivo en terrenos formados por rellenos artificiales deberá basarse en una investigación especial del subsuelo, aceptada por la Dirección de Obras Municipales.
+Artículo 5.7.14. Bajo responsabilidad del profesional competente autor del proyecto estructural, se podrán aceptar fundaciones de edificios en terrenos formados por rellenos artificiales, situación de la que deberá quedar constancia en el Libro de Obras, a falta de indicación al respecto en el citado proyecto.

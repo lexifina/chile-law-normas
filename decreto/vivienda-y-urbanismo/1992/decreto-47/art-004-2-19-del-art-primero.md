@@ -1,0 +1,1 @@
+Artículo 4.2.19. Los pasillos o galerías que formen parte de una vía de evacuación carecerán de obstáculos en el ancho requerido, salvo que se trate de elementos de seguridad ubicados en las paredes que no reduzcan en más de 0,15 m el ancho requerido.

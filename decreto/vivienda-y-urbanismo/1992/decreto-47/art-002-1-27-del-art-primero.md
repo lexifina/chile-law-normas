@@ -1,0 +1,1 @@
+Artículo 2.1.27. El tipo de uso Equipamiento se refiere a las construcciones destinadas a la prestación de servicios necesarios para complementar el resto de las actividades, como son las residenciales y las productivas, incluyendo las interrelaciones y actividades anexas que se generan a partir de ellas.

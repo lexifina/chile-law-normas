@@ -1,0 +1,1 @@
+Artículo 5.2.9. Las Direcciones de Obras Municipales podrán en cualquier momento después de la recepción definitiva de una obra, fiscalizar el cumplimiento de las normas sobre seguridad y conservación de las edificaciones.

@@ -1,1 +1,1 @@
-Artículo 4.9.13. Los dormitorios deben cumplir con las condiciones establecidas en el Título 4 Capítulo 1 de esta Ordenanza.
+Artículo 4.9.13. Todo establecimiento de más de 18 habitaciones que se construya en las zonas central o sur del país, deberá tener un sistema de calefacción con capacidad para mantener una temperatura interior mínima de 16º C.

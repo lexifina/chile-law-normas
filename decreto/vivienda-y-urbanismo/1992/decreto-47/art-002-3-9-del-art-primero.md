@@ -1,1 +1,1 @@
-Artículo 2.3.9. Los proyectistas darán cumplimiento a las Normas Oficiales que existieran sobre la materia. Podrán usarse en forma complementaria, en lo que no se contraponga con lo dispuesto en la presente Ordenanza, el Manual de Vialidad Urbana a que alude el artículo 2.3.6. y el Manual de Carreteras del Ministerio de Obras Públicas.
+Artículo 2.3.9. Los proyectos de pavimentación de las vías públicas deberán ceñirse a lo dispuesto en los artículos 2.3.7. y 2.3.8., y contar con el patrocinio de un profesional competente.
