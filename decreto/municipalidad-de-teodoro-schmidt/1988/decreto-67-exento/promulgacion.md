@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese a la Intendencia de la Novena Región de la Araucanía, transcríbase a las oficinas municipales y archívese.- René Fernández Huerta, Alcalde.- Jorge Riquelme Alarcón, Secretario Municipal.
