@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 19 de febrero del 2002, la renuncia voluntaria presentada por doña Raquel Oyarzún Barrientos (RUT Nº7.457.338-K), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Coquimbo (La Serena).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
