@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Enrique Larré Asenjo, Intendente de la Xa. Región "Los Lagos".- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional.
