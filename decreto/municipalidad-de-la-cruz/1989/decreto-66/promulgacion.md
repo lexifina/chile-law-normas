@@ -1,0 +1,1 @@
+Anótese, comuníquese a Diario Oficial, Departamento de Obras Municipales, Departamento Asesoría Legal, Departamento de Salud Municipal, Tesorería Municipal, a quienes corresponda, regístrese y archívese.- Sergio Rojas Bustamante, Alcalde.- Manuel Araya Castillo. Secretario Municipal (S.).
