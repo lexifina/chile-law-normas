@@ -1,0 +1,2 @@
+1.- Fíjase el primer orden de subrogancia del cargo de Director del Instituto de Salud Pública, a contar del 15 de octubre de 2002, a D. Eugenio Sebastián Ramírez Villalobos, RUN 8.129.010-5, directivo grado 3º EUS., titular de dicho Servicio, en caso de ausencia o impedimento del titular.
+2.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
