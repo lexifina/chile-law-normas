@@ -1,0 +1,2 @@
+AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército y Presidente de la Junta de Gobierno.- JOSE TORIBIO MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director de Carabineros.- Diego Barba Valdés, General de Carabineros (R), Ministro de Tierras y Colonización.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Julio de la Maza de la Maza; Coronel (R) de Carabineros, Subsecretario de Tierras y Colonización.-
