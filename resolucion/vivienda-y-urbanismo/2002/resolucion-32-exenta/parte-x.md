@@ -1,0 +1,1 @@
+1º Apruébase los criterios y metodología de selección de grupos, requisitos y condiciones del Llamado para Postular al Programa Especial del Trabajador Año 2002, uno de cuyos ejemplares se acompaña y que se entenderá formar parte integrante de la presente resolución.
