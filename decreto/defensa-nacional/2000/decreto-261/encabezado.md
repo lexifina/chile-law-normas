@@ -1,0 +1,5 @@
+MODIFICA EL DECRETO (M) Nº 1.190 DE 1976, QUE ORGANIZA EL SERVICIO DE BUSQUEDA Y RESCATE MARITIMO DEPENDIENTE DE LA ARMADA DE CHILE
+Santiago, 31 de octubre de 2000.- Hoy se decretó lo que sigue:
+Núm. 261.- Visto: lo propuesto por la Comandancia en Jefe de la Armada en su oficio ordinario Nº 12600/53 de fecha 2 de octubre del 2000, el decreto supremo (M) Nº 1.190 del 29 de diciembre de 1976 que organiza el Servicio de Búsqueda y Rescate Marítimo dependiente de la Armada de Chile y sus modificaciones posteriores; el decreto supremo (M) Nº 57 del 6 de abril del 2000 que modifica el DS (M) Nº 487 de 1988 que aprueba la Ordenanza de la Armada y teniendo presente las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile,
+Considerando: Que por decreto supremo (M) Nº 57 de fecha 6 de abril del 2000 se modificó el artículo 481 del decreto supremo (M) Nº 487 de 1988, que aprobó la Ordenanza de la Armada, relativo a los límites de las Zonas Navales,
+D e c r e t o:
