@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Amistad Chileno Francesa", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 14 de enero, 23 de septiembre y 4 de diciembre de 1991, otorgadas ante el Notario Público de Santiago, don Eduardo Pinto Peralta.
