@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la "Fundación de Beneficencia "Ludovico Rutten", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación en los términos en que dan testimonio las escrituras públicas de fechas cinco de Agosto de mil novecientos sesenta y cuatro y veintidós de Junio y veintitrés de Noviembre de mil novecientos sesenta y cinco, otorgadas ante el notario de Santiago, don Fernando Escobar Vivian.
