@@ -1,0 +1,1 @@
+Confiérese el Patrocinio del Gobierno a la Feria de Material Didáctico y Equipamiento Escolar, FERMADI'97, organizada por la Federación de Instituciones de Educación Particular -FIDE-, que llevará a efecto entre los días 25 al 28 de septiembre de 1997, ambas fechas inclusive, en el Centro Cultural Estación Mapocho, Santiago.
