@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de treinta i un mil doscientos pesos ($ 31,200) a fin de que atienda al pago del pan que consuma el personal de guardianes de la Policía de Santiago durante el presente año, de acuerdo con el contrato respectivo.
