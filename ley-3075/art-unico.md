@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Elévase de $ 30,000 a $ 40,000 la asignacion al hospital de San Fernando que consulta el ítem 2,133, partida 10, del proyecto de presupuesto para 1916, correspondiente al Ministerio del Interior.
