@@ -1,0 +1,2 @@
+Desígnase a don Angel Olmedo Rivadeneira para que constituya en la ciudad de Antofagasta la Comisión a que se refiere el artículo 2º de la ley número 12.858 y la integre en representación del Ejecutivo.
+Por razones de impostergable necesidad el representante del Ejecutivo asumirá de inmediato su cometido, sin perjuicio de cumplirse posteriormente con el trámite de toma de razón por la Contraloría General de la República.
