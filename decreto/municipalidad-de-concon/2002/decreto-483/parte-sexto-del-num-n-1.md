@@ -1,0 +1,1 @@
+ARTICULO SEXTO: Reemplácese el Artículo Quinto por el Artículo 5º, que se señala en el numeral dos de esta ordenanza, eliminándose de aquél los ordinales 1, 2, 3 y 4, quedando los ordinales 5 y 6, como ordinales 1 y 2.

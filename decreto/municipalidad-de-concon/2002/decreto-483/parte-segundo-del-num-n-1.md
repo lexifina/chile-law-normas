@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO: Elimínese la expresión "... sin perjuicio, de las definiciones o conceptos que la Subsecretaría de Telecomunicaciones pudiere contemplar", utilizada en el inciso primero, parte final del Artículo Tercero.
