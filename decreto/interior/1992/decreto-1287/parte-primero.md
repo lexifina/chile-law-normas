@@ -1,0 +1,2 @@
+Artículo primero: El señor Gobernador Provincial de Huasco, de la III Región de Atacama, será subrogado cada vez que deba ausentarse de su territorio jurisdiccional, por los siguientes funcionarios, en el orden de subrogación que se establece:
+1°.- Doña Elsa Alejandra Noemí Sorich (Run. 7.152.256-3), Directora Provincial de Educación de Huasco y, 2°.- Don Carlos Fernando Zúñiga Molina (Run. 6.385.100-0), Jefe Departamento del Servicio de Gobierno Interior.
