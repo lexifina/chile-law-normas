@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, para todos los efectos legales, en la hoja de servicios de don Pedro Neira González, 1 año, 1 mes y 8 días servidos como Oficial Civil Adjunto de Los Muermos, en los siguientes períodos: desde el 1.o de Enero de 1948 hasta el 30 de Abril de 1948, y desde el 16 de Octubre de 1950 hasta el 24 de Julio de 1951.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
