@@ -1,0 +1,4 @@
+AGREGA ARTICULO AL DS N° 14 (TT. Y TT.) DE 14.02.83, QUE APROBO REGLAMENTO DEL CONVENIO SOBRE TRANSPORTE MARITIMO, SUSCRITO ENTRE LA REPUBLICA DE CHILE Y LA REPUBLICA FEDERATIVA DEL BRASIL
+Núm. 163.- Santiago, 02 de Diciembre de 1985.- Vistos:
+Lo acordado por las Autoridades Marítimas Competentes de la República de Chile y de la República Federativa del Brasil, en la Quinta Reunión de Consulta celebrada en Santiago, entre los días 06 al 08 de Noviembre de 1985; lo establecido en los artículos XXVI inciso 2° y XXVII del Convenio de Transporte Marítimo, suscrito entre ambos países; el día 25 de Abril de 1974 en Brasilia, aprobado por D.L. N° 617 de 19 de Agosto de 1974 y promulgado por D.S. N° 676, publicado en el Diario Oficial con fecha 18 de Diciembre de 1974 y lo dispuesto en el artículo 32 N° 8 de la Constitución Política dé la República,
+Decreto:
