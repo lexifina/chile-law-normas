@@ -1,0 +1,1 @@
+Artículo 1.o transitorio. - Los actuales titulares de los cargos a que se refiere el artículo l.o del presente decreto con fuerza de ley, continuarán afectos al régimen previsional de los Carabineros de Chile. Igual norma se aplicará al personal de la actual planta de Empleos Varios de la Subsecretaría.
