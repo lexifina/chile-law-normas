@@ -1,0 +1,2 @@
+Regístrese y publíquese.- AUGUSTO PINOCHET U., General de Ejército, Comandante en Jefe del Ejército.- JOSE T. MERINO C., Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH G., General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA D., General, Director General de Carabineros de Chile.- GONZALO PRIETO G., Ministro de Justicia.
+Lo que se transcribe para su conocimiento.- Max Silva del Campo, Subsecretario de Justicia.
