@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese. AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mario Duvauchelle Rodríguez, Capitán de Navío (JT), Ministro de Justicia subrogante.- Raúl Benavides Escobar, General de División, Ministro del Interior.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Nicolás Vargas Villegas, Subsecretario de Justicia subrogante.
