@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de ochenta mil pesos ($ 80,000) en cubrir los gastos ocasionados por la visita al pais del Almirante Caperton i su Estado Mayor.
