@@ -1,0 +1,1 @@
+ARTICULO UNICO. Segrégase de la Municipalidad de "Providencia" el distrito 1.° de la 1.a subdelegacion rural "Las Condes" i anéxase, con el número cuatro, a la subdelegacion 16 urbana de la circunscripcion "Recoleta" de la Municipalidad de Santiago.
