@@ -1,0 +1,1 @@
+Modifícase el N° 1 de la resolución N° 82, de 11 de Julio de 1972, del Ministerio de Economía, Fomento y Reconstrucción en el sentido de anular la declaración de Norma Oficial referida a la norma NCh 789. Of72 - Maderas. Clasificación de Maderas comerciales por su durabilidad natural.
