@@ -1,0 +1,3 @@
+MODIFICA EL "SERVICIO ESPECIAL DE CORREO PROGRAMADO" EN EL AMBITO NACIONAL
+Núm. 830 exenta.- Santiago, julio 22 de 1991.- Vistos: El D.F.L. N° 10, de 1981, y el artículo 5° del Decreto N° 29 de 1991, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo N° 13/91, del Directorio de esta Empresa; la necesidad de que los usuarios dispongan de un servicio bajo normas especiales de programación, seguridad y rapidez; la Resolución Exenta N° 1.784 de 1985, de esta entidad; la Resolución N° 1.050 de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución N° 453 de 1985, de la Empresa de Correos de Chile; vengo en dictar la siguiente:
+Resolución:
