@@ -1,0 +1,1 @@
+Renuévase, a contar del 3 de abril de 1992 y por un período de dos años, el nombramiento de don Luis Oscar Risopatrón Renard, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de Su Excelencia el Presidente de la República.
