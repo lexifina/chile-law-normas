@@ -1,0 +1,2 @@
+1.- Establécese, por el período de un año, un derecho antidumping de 7%, a las importaciones de harina de trigo clasificada en la Partida 1101.00 del Arancel Aduanero, originaria y procedente de la República Argentina.
+2.- El derecho antidumping provisorio establecido por el Decreto Exento de Hacienda N° 183, de 1994, cesa en su vigencia, de conformidad a lo dispuesto en el inciso sexto del artículo 11 de la Ley N° 18.525.
