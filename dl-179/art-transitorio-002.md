@@ -1,0 +1,1 @@
+Artículo 2º Transitorio.- Los alumnos del Tercer Año de las Escuelas Normales que se encuentran atendiendo en forma interina una plaza de profesor en práctica supervisada en Servicio, continuarán desempeñando dichos cargos hasta el 28 de Febrero de 1974, pero en cuanto a su calidad de alumnos, quedarán sujetos a lo dispuesto en el artículo 5º del presente decreto ley.
