@@ -1,0 +1,1 @@
+Artículo vigésimo.- Lo dispuesto en el inciso final del número 13 del artículo 4° del decreto ley N° 2.763, de 1979, no se aplicará mientras no entren en vigencia las normas relativas a la acreditación de los programas correspondientes.
