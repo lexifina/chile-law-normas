@@ -1,0 +1,1 @@
+Art. 154. Toda persona que necesite tener constancia de que un puerto se mantuvo cerrado en atención a lo dispuesto por el art. 151 del presente Reglamento, puede obtenerla de la respectiva Capitanía de Puerto, solicitándola por escrito.

@@ -1,0 +1,1 @@
+Art. 172. Los buques de toda nacionalidad y procedencia, izarán la bandera "Q" en una driza del palo trinquete o de la galga, desde que se acerquen al puerto, hasta que se fueren puestos en " Libre Plática".

@@ -1,0 +1,1 @@
+Art. 268. Para estos fines, el capitán comenzará por establecer las pruebas del delito, susceptibles de desaparecer, recogerá y pondrá en custodia cuanto conduzca a su comprobación y a la identificación de los delincuentes, interrogando a los inculpados y a los testigos y practicará todas las diligencias que crea necesarias para facilitar la tramitación judicial.

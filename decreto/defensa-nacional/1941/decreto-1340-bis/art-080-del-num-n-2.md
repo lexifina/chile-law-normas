@@ -1,0 +1,1 @@
+Art. 80. Todo buque que atraque a un muelle, molo o espigón para cargar o descargar deberá, a la puesta del sol desatracarse de él a la distancia que ordene el capitán de puerto, según la época del año y condiciones del puerto.

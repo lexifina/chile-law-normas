@@ -1,0 +1,1 @@
+Art. 186. Si un buque tuviera necesidad de lastrar o deslastrar en lanchas, lo hará con las debidas precauciones, procediendo en la forma indicada en el Art.93 para impedir la caída de piedras y arenas en el mar.

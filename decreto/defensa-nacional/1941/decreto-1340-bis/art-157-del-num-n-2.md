@@ -1,0 +1,1 @@
+Art. 157. Instruirá o hará instruir con la prontitud debida un sumario que deje establecidas las causas que motivaron el naufragio, varamiento o colisión y la responsabilidad que afecte a personas determinadas si la hubiere.

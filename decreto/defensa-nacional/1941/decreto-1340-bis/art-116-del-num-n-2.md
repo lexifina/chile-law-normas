@@ -1,0 +1,1 @@
+Art. 116. Todo buque que interne, embarque o transborde explosivos u otras materias inflamables, mantendrá izada en el tope del trinquete la bandera "B" del Código Internacional de Señales, durante el día y un farol rojo visible en todo el horizonte durante la noche.

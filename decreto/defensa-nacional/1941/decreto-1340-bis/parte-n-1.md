@@ -1,0 +1,1 @@
+lº Derógase el D/S. Nº 211, de 29 de Febrero de 1924 que aprobó el Reglamento de Policía Marítima y sus modificaciones posteriores y el D/S. Nº 1,053, de 10 de Mayo de 1927, que aprobó el Reglamento para la Inspección de embarcaciones menores con propulsión mecánica.
