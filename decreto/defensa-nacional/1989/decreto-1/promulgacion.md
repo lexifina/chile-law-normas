@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Ramón Vega Hidalgo, General de Aviación, Ministro de Defensa Nacional subrogante.- Hugo Rosende Subiabre, Ministro de Justicia.
+Lo que se transcribe para su conocimiento.- Sergio Moreno Saravia, Coronel, Subsecretario de Guerra.
