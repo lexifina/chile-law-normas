@@ -1,0 +1,1 @@
+Artículo 37° Los acuerdos de las Asambleas Ordinarias y Extraordinarias deberán ser adoptados por la mayoría absoluta de los asistentes, debiendo estar válidamente constituidas para sesionar. Los acuerdos, a su vez, deberán ajustarse a la normativa vigente que regula al Servicio de Bienestar.

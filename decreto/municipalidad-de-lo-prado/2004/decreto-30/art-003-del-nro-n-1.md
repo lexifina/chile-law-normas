@@ -1,0 +1,1 @@
+Artículo 3° El Servicio de Bienestar no podrá discriminar ni para el ingreso, ni para el otorgamiento de prestaciones a ningún afiliado por razones de sexo, raza, calidad contractual, ideologías políticas, creencias religiosas, limitaciones físicas y mentales u otras razones que impidan el acceso o tratamiento igualitario y oportuno a todas las prestaciones y beneficios.

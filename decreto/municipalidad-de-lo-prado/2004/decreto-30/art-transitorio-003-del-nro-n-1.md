@@ -1,0 +1,1 @@
+Artículo 3° Los funcionarios que se inscriban después del primer mes de iniciado el Bienestar y sean socios de la o las Asociaciones de Funcionarios, recibirán los beneficios a partir del mes en que se inscriban en el Servicio de Bienestar, siempre que estén los recursos disponibles, los que se pagarán retroactivamente cuando corresponda.

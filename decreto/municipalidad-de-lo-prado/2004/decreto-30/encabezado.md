@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL
+Lo Prado, 9 de enero de 2004.- La Alcaldía decretó hoy:
+Núm. 30.- Vistos: El Memorándum N°590 de la Dirección de Administración y Finanzas de fecha 2 de septiembre de 2003 a través del cual se remite proyecto de reglamento de Bienestar para que sea puesto en conocimiento de las Asociaciones de Funcionarios; el Memorándum N°446 de la Dirección de Asesoría Jurídica de fecha 23 de septiembre de 2003, en el que se analiza dicho proyecto; la carta de fecha 05 de diciembre de 2003 de la Asociación de Funcionarios de Lo Prado, a través del cual se remite propuesta de reglamento para ser sometida a la aprobación del Concejo; el acuerdo N°159-2003 del Concejo Municipal de fecha 30 de diciembre de 2003, y
+Teniendo presente: Las disposiciones de la Ley N°19.754, de 2001, que autoriza a las Municipalidades para otorgar prestaciones de bienestar a sus funcionarios y las facultades que me confiere la ley 18.895 de 1988, ley Orgánica Constitucional de Municipalidades,
+Decreto:

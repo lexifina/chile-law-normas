@@ -1,0 +1,1 @@
+Artículo 13° El afiliado separado del Servicio de Bienestar podrá solicitar al Comité de Bienestar su reincorporación transcurrido el plazo de un año contado desde la fecha en que le fue notificada la sanción de separación.
