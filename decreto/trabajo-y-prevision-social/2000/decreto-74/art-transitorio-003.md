@@ -1,0 +1,1 @@
+Artículo 3º Transitorio: Las personas que se afilien al Servicio durante el primer año de vigencia del presente reglamento, estarán liberadas de pagar la cuota de incorporación. En todo caso, si durante dicho primer año una persona se desafilia del Servicio, para reafiliarse deberá pagar la respectiva cuota de incorporación.
