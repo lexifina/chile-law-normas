@@ -1,0 +1,2 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del señor Ministro de Salud, al doctor Pedro Pablo Gabriel Lobo Sotomayor, Jefe del Servicio de Medicina Nuclear del Hospital San Juan de Dios, por un nuevo período de tres años, a contar del 1 de septiembre de 1999 hasta el 31 de agosto de 2002.
+2.- Por razones de buen servicio, el doctor Lobo Sotomayor, asumirá sus funciones de inmediato sin esperar la total tramitación del presente decreto.
