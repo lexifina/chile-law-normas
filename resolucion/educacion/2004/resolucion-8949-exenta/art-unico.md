@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al importante educador y sacerdote paraguayo R.P. César Alonso de Las Heras, por su destacada contribución a la educación y la cultura de los jóvenes y por su aporte a la unión y fortalecimiento de los vínculos de amistad, solidaridad y cooperación con nuestro país.
