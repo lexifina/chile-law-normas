@@ -1,0 +1,5 @@
+DECLARA CARACTER DE SECRETOS O RESERVADOS ACTOS Y DOCUMENTOS QUE INDICA
+Núm. 1.244.- Santiago, 24 de julio de 2002.- Vistos: Lo dispuesto en el artículo 13 de la ley Nº 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto fue fijado por el DFL Nº 1/19.653 del Ministerio Secretaría General de la Presidencia; en el artículo 9 del decreto supremo Nº 26 de 2001 de ese mismo Ministerio;
+Considerando: Que para el debido cumplimiento de los principios de transparencia y publicidad de la función pública y del cabal ejercicio de los derechos derivados de ellos, procede clasificar los actos y documentos del Servicio de Salud Metropolitano Norte y Establecimientos dependientes, como secretos o reservados y al mismo tiempo determinar cuáles de ellos quedarán afectos al secreto o reserva.
+Teniendo presente: Las facultades que me otorga el artículo 20 del D.L. Nº 2.763 de 1979 y 14 del Reglamento Orgánico de los Servicios de Salud y lo dispuesto en la resolución Nº 520 de 1996 de la Contraloría General de la República, dicto la siguiente
+R e s o l u c i ó n:
