@@ -1,0 +1,2 @@
+1. Autorízase a la sucursal del Manufacturers Hanover Trust Company, que opera en Chile bajo el nombre de "Manufacturers Hanover Bank Chile", para aumentar su capital de $ 1.715.000.000 a $ 2.455.460.000 mediante la capitalización de fondos de reserva por $ 740.460.000. Se aplicará a este aumento lo dispuesto en el No. 6 de la resolución No. 106, de 20 de junio de 1988.
+2. El aumento que se autoriza deberá quedar enterado en el plazo de 30 días contado desde la legalización de esta resolución.
