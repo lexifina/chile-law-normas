@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Colegio Inglés Católico de La Serena", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N°s. 891 y 250, con fechas 03 de septiembre de 1986 y 02 de marzo de 1987, ante los Notarios Públicos de La Serena don Humberto Santelices Narducci y doña Patricia Concha Traverso, suplente del anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
