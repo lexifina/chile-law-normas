@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Social y Productivo'', que podrá usar el nombre de ''O.N.G. Amautas'', con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1.114, con fecha 19 de diciembre de 1996, y la escritura pública otorgada con fecha 17 de julio de 2000, ambos ante el Notario Público de Copiapó, don Eduardo Cabrera Cortés.
