@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION DE HACIENDA Nº 258, DE 15 DE MARZO DE 1976
+Nº 135 exenta.- Santiago, 2 Ago. 1985.- Vistos: estos antecedentes; el Oficio Ord. Nº 1620, de 18 de Julio de 1985, de Polla Chilena de Beneficencia; lo dispuesto en el artículo 6º, del DFL. Nº 120, de 1960; el Decreto Supremo Nº 1.305, de 1954, del Ministerio de Salud Pública: en el artículo transitorio del Decreto Ley Nº 913, de 1975; el Decreto Supremo de Hacienda Nº 682, de 1977; la Resolución Nº 1.050, de la Contraloría General de la República, de 1980; y la Resolución de Hacienda Nº 258, de 15 de Marzo de 1976, dicto la siguiente,
+Resolución:
