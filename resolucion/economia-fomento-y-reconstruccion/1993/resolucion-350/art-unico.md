@@ -1,0 +1,1 @@
+Artículo único. Autorízase por el período comprendido entre el 24 de Mayo y el 7 de Junio de 1993, ambas fechas inclusive, la inscripción en el Registro Artesanal, categoría buzo mariscador, sección pesquería recurso loco (Concholepas concholepas), suspendiéndose para tal efecto la vigencia de la Resolución N° 1.278, de 1992, de la Subsecretaría de Pesca, en el período señalado.
