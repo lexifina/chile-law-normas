@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia y para todos los efectos legales, en la hoja de servicios de don Arturo Ried Madge, tres años y cuatro meses, comprendidos entre el 30 de Noviembre de 1928 y el 30 de Marzo de 1932, servidos en comisión de estudios de la Armada Nacional en Alemania.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
