@@ -42,3 +42,6 @@ a) Se extenderán desde la Av. Vicuña Mackenna hasta la calle Las Achiras;
 b) No será aplicable el viraje a la derecha señalado en el Nº2 párrafo 6º del resuelvo;
 c) Los taxis en cualquiera de sus modalidades podrán circular por las pistas segregadas, pudiendo, en su caso, tomar y dejar pasajeros en los paraderos habilitados y;
 d) No se aplicará el numeral 3º del resuelvo.
+5º.- En el período comprendido desde las 22:00 horas del 9 de enero de 2005 y hasta el 28 de febrero del mismo año, las pistas segregadas de la calzada norte de la Avenida Libertador Bernardo O'Higgins (Alameda), en el tramo que se extiende entre Av. Vicuña Mackenna y la calle Toro Mazote, tendrán las siguientes características especiales de operación:
+a) Los taxis en cualquiera de sus modalidades podrán circular libremente por las pistas segregadas, pero sólo podrán tomar y dejar pasajeros en los paraderos habilitados para tal efecto.
+b) El viraje a la derecha señalado en el Nº 2 del párrafo 6º sólo se permitirá para los vehículos habilitados y en los cruces que se mantengan en operación, los que deberán estar debidamente señalizados.
