@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "ASOCIACION DE MUJERES JUECES DE CHILE", DE SANTIAGO Santiago, 08 de octubre de 1992.- Hoy se decretó lo que sigue:
+Núm. 352.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el Sr. Intendente de la Región Metropolitana por la Excma. Corte Suprema, y
+Considerando: Que la entidad denominada "Asociación de Mujeres Jueces de Chile", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus objetivos destinados a promover los derechos de la mujer que habita el territorio nacional, a fin de que ésta logre su plena realización, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
