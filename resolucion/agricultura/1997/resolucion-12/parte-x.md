@@ -1,0 +1,2 @@
+1.- Prorrógase, por 180 días a contar desde el 24 de mayo de 1997, el plazo conferido a la Comisión Liquidadora de la Cooperativa Campesina San Fernando Ltda. de la VI Región, designada por Resolución Nº 41, de 1997, de esta Subsecretaría de Agricultura, para que concluya las gestiones pendientes de la liquidación.
+2.- La referida comisión deberá dar cuenta bimestralmente de la labor realizada, a la Subsecretaría de Agricultura.
