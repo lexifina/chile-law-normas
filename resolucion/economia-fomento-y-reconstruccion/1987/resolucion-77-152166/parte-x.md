@@ -1,0 +1,1 @@
+Apruébase la séptima reforma del estatuto de la Cooperativa Agrícola y Lechera de La Unión Limitada, de sigla COLUN, en los términos de que da testimonio la escritura pública suscrita con fecha 23 de abril de 1987 ante don Emilio Osnovikoff Pizarenko Notario Público de La Unión, y anotada en su repertorio con el número 175.
