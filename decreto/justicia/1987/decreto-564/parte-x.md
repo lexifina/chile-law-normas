@@ -1,0 +1,2 @@
+1.- Acéptase a contar desde el 08 de mayo de 1087, la renuncia voluntaria presentada por don Oscar Belmar Luna, a su cargo de Síndico Privado de Quiebras.
+2.- Exclúyese de la Tercera Nómina Nacional de Síndicos, fijada por Decreto Supremo No. 1.071, de 10 de noviembre de 1983, a don Oscar Belmar Luna, por haber renunciado voluntariamente a contar de la fecha señalada en el párrafo No. I precedente.
