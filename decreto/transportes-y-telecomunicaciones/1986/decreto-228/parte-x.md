@@ -1,0 +1,1 @@
+Póngase término, de conformidad con lo dispuesto en el artículo 2° transitorio de la Ley 18.198, a la concesión de radiodifusión sonora en Onda Corta otorgada para la ciudad de Calama, a don Pedro Vergara Keller, por Decreto Supremo de Interior No. 1.000, de 22 de Febrero de 1952, por vencimiento del plazo para el que fue concedida.
