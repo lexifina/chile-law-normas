@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto exento Nº382 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, que fijó la cuota global anual de captura para el recurso Orange roughy (Hoplostethus atlanticus) en el sentido de agregar a su artículo 3º, el siguiente inciso 2º:
+''Se exceptúan de la obligación establecida precedentemente, las naves pesqueras industriales que lleven observadores científicos a bordo designados por la Subsecretaría de Pesca''.
