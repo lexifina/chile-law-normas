@@ -1,0 +1,3 @@
+1.- Déjese sin efecto, por decisión unánime de los miembros de la Comisión del artículo 4º del D.L. 3.059, según consta en acta de fecha 12 de marzo de 2004, la resolución exenta Nº 9 del Ministerio de Transportes y Telecomunicaciones individualizada en el Considerando 1º de la presente resolución.
+2.- La Dirección General de Territorio Marítimo y de Marina Mercante a partir de la fecha de publicación de la presente resolución eximirá a los importadores o exportadores de cargas automotrices de la obligación de entregar en forma bimestral a dicha Dirección una relación de sus embarques.
+3.- La presente resolución por mandato de la Comisión, es suscrita por su Presidente y entrará en vigencia a contar de su publicación en el Diario Oficial.
