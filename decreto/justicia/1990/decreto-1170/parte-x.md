@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Recreativo y Cultural Nestlé Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de enero, 18 de octubre y 05 de diciembre de 1989, otorgadas ante los Notarios Públicos de Osorno, don Oscar Aníbal Henríquez Marino, don Gonzalo Alejandro Martín Iglesias y don Jorge Ellemberg Navarrete, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
