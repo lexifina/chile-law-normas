@@ -1,0 +1,1 @@
+Apruébase la convencion suscrita el 24 de Mayo de 1897 entre los Plenipotenciarios de Chile i de Estados Unidos de América, a virtud del cual se hace revivir el Tribunal Arbitral que funcionó en Washington en 7 de Agosto de 1892.
