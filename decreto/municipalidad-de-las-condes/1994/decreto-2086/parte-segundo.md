@@ -1,0 +1,1 @@
+Segundo: Se prohibe la circulación por la tercera pista de la Avenida Apoquindo, inmediata al eje de dicha Avenida, a todos los Buses de movilización colectiva destinados al transporte público de pasajeros.

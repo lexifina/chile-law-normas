@@ -1,0 +1,1 @@
+Tercero: Inspectores Municipales y Carabineros de Chile, velarán por el cumplimiento de lo establecido en esta Ordenanza. Toda infracción a la prohibición que se establece será denunciada, por los encargados de su cumplimiento, al Juzgado de Policía Local de Las Condes, que corresponda.
