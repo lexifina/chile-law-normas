@@ -1,0 +1,1 @@
+Artículo único. Concédese a doña Emilia Kuntsmann, viuda de Landberck, i a su hija soltera, una pension de gracia de trescientos pesos anuales; la que disfrutarán con arreglo a la lei de montepío militar.
