@@ -1,0 +1,1 @@
+Artículo 23.- Las avenidas, calles, caminos y en general todas las vías públicas del Plan Regulador de San Gregorio son las actualmente existentes, manteniendo sus anchos entre líneas oficiales, salvo lo indicado en el artículo 25.
