@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA LOCAL POR CONCEPTO DE DERECHOS MUNICIPALES, CONCESIONES O PERMISOS
+Núm. 33 exento.- Chonchi, 28 de Febrero de 1990.- Vistos: Lo establecido en el artículo 43 y demás pertinentes del decreto No. 3.063 de 1979 sobre Rentas Municipales y en uso de las atribuciones que me confiere la Ley No. 18.695, Orgánica Constitucional de Municipalidades y el acuerdo del Codeco adoptado en sesión ordinaria No. 3 de fecha 01.02.90. Teniendo presente: La necesidad de actualizar los derechos municipales determinados en la ordenanza No. 12 del 15 de Enero de 1987 y además de incorporar otros, sobre derechos municipales por concesiones, permisos y servicios.
+Decreto:
+Apruébese la siguiente ordenanza local por concepto de derechos municipales. concesiones o permisos otorgados por la Ilustre Municipalidad de Chonchi.
