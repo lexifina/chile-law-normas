@@ -1,0 +1,1 @@
+Amplíase, por esta única vez, hasta el 16 de Septiembre de 1991 el plazo para los productores de vinos y chichas efectúen al Servicio Agrícola y Ganadero la declaración jurada correspondiente a la cosecha del año 1991.
