@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Javier Etcheberry Celhay, Director Servicio de Impuestos Internos.- Julio Bustamante Jeraldo, Superintendente de Administradoras de Fondos de Pensiones.- Jorge Norambuena Hernández, Director Nacional Instituto Normalización Previsional.
