@@ -1,0 +1,1 @@
+Artículo 5°.- Corresponderá al Ministerio de Justicia, previo informe de la Corte de Apelaciones de Santiago, designar a los empleados que ocuparán los diferentes cargos de cada una de las Plantas de Empleados de Secretaría de los veintiséis referidos tribunales. Ello una vez que se haya dado cumplimiento a lo dispuesto por el artículo 1° transitorio.
