@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Veraneo Las Brisas de Horcón, de la ciudad de Santiago, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Eduardo Pinto Peralta, Notario Público de la ciudad de Santiago, bajo el Nº 2.130, con fecha 26 de marzo de 1998.
