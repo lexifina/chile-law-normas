@@ -1,0 +1,1 @@
+ART. 6.° La presente lei comenzará a rejir desde su publicacion en el Diario Oficial, i serán válidos los pagos efectuados hasta esta fecha, en conformidad a las disposiciones anteriormente vijentes".
