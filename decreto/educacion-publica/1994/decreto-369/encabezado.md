@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA A DESIGNACION DE REPRESENTANTE DEL PRESIDENTE DE LA REPUBLICA ANTE LA JUNTA DIRECTIVA DE LA UNIVERSIDAD DE MAGALLANES Y NOMBRA A PERSONA QUE INDICA Núm. 369.- Santiago, 18 de Julio de 1994.- Visto: Lo dispuesto en el D.F.L. N° 154 de 1981 de Educación; Decreto Supremo de Educación N° 558, de 1990; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
