@@ -1,0 +1,1 @@
+Artículo 15 Para los efectos de la aplicación de la presente Ordenanza, el territorio definido en el artículo 6 de ésta se divide en las siguientes zonas: Zona ZCMl, Zona ZCM2, Zona ZEAV, y que se grafican en el Plano PSM 98.
