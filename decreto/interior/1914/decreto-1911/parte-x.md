@@ -1,0 +1,1 @@
+Nómbrase una comision compuesta por los señores don Luis Barriga, Ministro de la Corte Suprema: don Vicente Izquierdo, decano de la Facultad de Medicina; don Carlos Ibar, profesor de medicina legal; i don Luis Astaburuaga, jefe de la Seccion de Beneficencia del Ministerio del Interior, para que informen sobre la ubicacion, edificacion i administracion de la Morgue de Santiago.
