@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la V Región, publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las unidades municipales.- Claudio Morales Greene, Alcalde.- Bernardo Bialostocki Díaz, Secretario Municipal.
