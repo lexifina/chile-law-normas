@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para invertir hasta la cantidad de cien mil pesos ($ 100000) en establecer i mantener desinfectorios públicos en las ciudades de Iquique, Antofagasta, Coquimbo, Serena, Valparaiso, San Felipe, Curicó, Talca, Chillan, Concepcion, Talcahuano, Los Anjeles i Valdivia.
