@@ -1,0 +1,5 @@
+Artículo 2º.- Para los efectos de la presente Ordenanza el significado de los términos que a continuación se indican, será el siguiente:
+"Antena": El conjunto de elementos utilizados para emitir o recibir ondas electromagnéticas, en las bandas atribuidas al Servicio Público de Telefonía Móvil;
+"Parábola": El conjunto cuya forma consiste en una curva abierta simétrica respecto de un eje, con un solo foco, y que resulta de cortar un cono circular recto por un plano paralelo a una generatriz que encuentra todos los otros en una sola hoja, y que para estos efectos emite o recibe ondas satelitales;
+"Torre": En general toda edificación más alta que su superficie de apoyo y que se constituye en una estructura soportante, y
+"Estación de Telefonía Celular": Las instalaciones o conjunto de instalaciones, debidamente autorizadas por los organismos estatales pertinentes, para emitir o recibir señales de este servicio y para operar equipos necesarios dentro de un recinto especialmente construido o acondicionado para este fin, el que deberá contar con el Permiso otorgado por la Dirección de Obras Municipales.
