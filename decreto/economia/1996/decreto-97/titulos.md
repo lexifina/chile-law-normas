@@ -1,0 +1,6 @@
+PARRAFO 1° Disposiciones Generales
+PARRAFO 2° De la subasta anual de permisos extraordinarios de pesca
+PARRAFO 3° De la primera subasta de permisos extraordinarios de pesca
+PARRAFO 4° De la subasta de reasignación de permisos extraordinarios de pesca
+PARRAFO 5° Asignación de permisos extraordinarios de pesca por derechos históricos de captura
+PARRAFO 6° Del registro de permisos extraordinarios de pesca
