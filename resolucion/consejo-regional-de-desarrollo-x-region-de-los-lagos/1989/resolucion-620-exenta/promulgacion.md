@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de San Juan de la Costa y archívese.- Enrique Larré Asenjo, Intendente Regional, Presidente del COREDE.- Alberto Berndt Bahamondes, Secretario Ejecutivo, Consejo Regional de Desarrollo.
