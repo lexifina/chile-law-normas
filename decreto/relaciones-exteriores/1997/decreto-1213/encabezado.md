@@ -1,0 +1,7 @@
+PROMULGA EL TERCER PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA CON MEXICO Nº 17, QUE ESTABLECE UN PROGRAMA ESPECIAL DE LIBERACION PARA LAS IMPORTACIONES RECIPROCAS DEL PRODUCTO "MANZANAS FRESCAS"
+Núm. 1.213.- Santiago, 4 de agosto de 1997.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por Decreto supremo Nº 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI) .
+Que la Resolución Nº 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981 , estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de alcance parcial en los que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que con fecha 10 de julio de 1997 los Gobiernos de la República de Chile y de los Estados Unidos Mexicanos suscribieron, en Montevideo, República Oriental del Uruguay, el Tercer Protocolo Adicional al Acuerdo de Complementación Económica Nº 17, publicado en el Diario Oficial de 8 de julio de 1992 en la forma establecida en la Ley Nº 18.158, por el que se establece un Programa Especial de Liberación para las Importaciones Recíprocas del Producto "manzanas frescas".
+D e c r e t o:
