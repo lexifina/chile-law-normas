@@ -1,0 +1,1 @@
+ARTICULO 21.- Las avenidas, calles, pasajes y en general, todas las vías públicas del Plan Regulador de Punta Arenas, son las actualmente existentes, manteniendo sus anchos entre líneas oficiales, salvo aquellos casos que expresamente se disponen ensanches y que se detallan en Artículo 23.
