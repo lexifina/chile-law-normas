@@ -1,0 +1,1 @@
+Artículo 3º.- Para los efectos de la aplicación de la presente Ordenanza durante el año 1998, la Municipalidad a través de las Unidades Municipales de la competencia, remitirá a los usuarios las boletas de pago que correspondan y los interesados en acogerse a las exenciones que en ella se contemplan, deberán solicitarlo hasta el último día hábil del mes de febrero de 1998.
