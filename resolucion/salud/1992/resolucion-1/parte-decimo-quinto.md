@@ -1,0 +1,1 @@
+Artículo décimo quinto.- En todo lo no previsto en el presente reglamento, regirán en lo que fueren aplicables las normas prescritas para la Comisión Nacional de Verdad y Reconciliación en el decreto supremo No. 355, del Ministerio del Interior, del 25 de Abril de 1990.
