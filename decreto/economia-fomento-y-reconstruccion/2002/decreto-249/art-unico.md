@@ -27,7 +27,7 @@ Ancoa 220 3680,06 15,721 20
 Charrúa 220 3588,84 15,460 20
 Concepción 220 3759,21 15,351 150
 San Vicente 154 3812,36 16,279 150
-Temuco 220 3697,77 16,950 20
+Temuco 220 3697,77 15,950 20
 Valdivia 220 3592,23 15,580 20
 Puerto Montt 220 3550,01 15,558 20
 Pugueñún 110 5660,12 24,806 3
@@ -53,8 +53,8 @@ CBTP es el cargo base por transformación de potencia desde el nivel de tensión
 n es el número de tramos líneas de transmisión hasta el punto en que se desea calcular el precio de nudo, para un mismo nivel de tensión.
 CBLEi es el cargo base por transporte de energía, denominado CBLE, correspondiente al tramo i, expresado en (%/km).
 CBLPi es el cargo base por transporte de potencia, denominado CBLP, correspondiente al tramo i, expresado en ($/kW-mes/km)
-FE Parámetro de enmallamiento para ajuste de costo de inversión aplicable a tramo 'i'. (p.u.). kmi es la longitud de cada tramo i, calculada de
-acuerdo a lo indicado en 2.2 expresada en kilómetros.
+FE Parámetro de enmallamiento para ajuste de costo de inversión aplicable a tramo 'i'. (p.u.).
+kmi es la longitud de cada tramo i, calculada de acuerdo a lo indicado en 2.2 expresada en kilómetros.
 Estos cargos permiten obtener los factores de penalización de energía y de potencia en estos nudos e incorporan todos los costos de inversión, operación, mantenimiento, y pérdidas de potencia y energía en las instalaciones. Los valores para CBTE, CBLE, CBTP, y CBLP se indican a continuación. Por definición, los precios de nudo en subestaciones primarias de distribución no incluirán cargos por transporte de energía ni cargos por transporte de potencia en niveles de tensión de distribución.
 Valor de CBTE(%) desde la tensión señalada en 1.1:
 Sistema Interconectado del Norte Grande
@@ -190,8 +190,7 @@ IPCo: Indice General de Precios al Consumidor correspondiente al mes de septiemb
 CPI: Consumer Price Index (USA), correspondiente al tercer mes anterior al cual se aplique la indexación
 CPIo: Consumer Price Index(USA) correspondiente al mes de julio de 2002 (180,1)
 d1: Tasa arancelaria aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique.
-d1o: Tasa arancelaria vigente aplicable a equipos
-electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique (6%).
+d1o: Tasa arancelaria vigente aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique (6%).
 d2: Tasa arancelaria aplicable a equipos electromecánicos en el resto del país.
 d2o: Tasa arancelaria vigente aplicable a equipos electromecánicos en el resto del país (7%).
 PD: Precio del petróleo diesel base ENAP Concón, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo.
@@ -319,7 +318,8 @@ PNPT: Precio de nudo de potencia en nivel troncal, correspondiente al cliente de
 PNEi: Precio de nudo de la energía para la subestación troncal de generación-transporte i, explicitado en 1.1. ($/kWh)
 PNPi: Precio de nudo de la potencia de punta para la subestación troncal de generación-transporte i, explicitado en 1.1.($/kW/mes)
 Ni: Proporción del aporte de electricidad considerado para la subestación principal de generación - transporte i.
-Ri: Factor de recargo en el precio de la energía por concepto de pérdidas de energía en transporte desde la subestación troncal de generación- transporte i.
+Ri: Factor de recargo en el precio de la energía por concepto de pérdidas de energía en transporte desde la subestación troncal de generación-
+transporte i.
 Ki: Cargo adicional, en $/kW/mes, en el precio de la potencia de punta por concepto de inversión, operación, mantenimiento y pérdidas de potencia en transporte desde la subestación troncal de generación-transporte i.
 CBTEi: Cargo por transformación de energía desde la subestación troncal de generación-transporte i hasta el nivel de distribución, explicitado en 1.2. (%)
 CBTPi: Cargo por transformación de potencia de punta desde la subestación troncal de generación - transporte i hasta el nivel de distribución, explicitado en 1.2. ($/kW/mes)
