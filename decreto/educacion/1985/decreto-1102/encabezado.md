@@ -1,0 +1,4 @@
+DECLARA MONUMENTO HISTORICO LA EX ISLA DEL ALACRAN DE LA PROVINCIA DE ARICA, I REGION DE TARAPACA
+Núm. 1.002.- Santiago, 13 de Diciembre de 1985.- Considerando: Que la en Isla del Alacrán se destaca su valor geológico, sus antecedentes prehistóricos y sus fortificaciones; y
+Visto: Lo dispuesto en la Ley N° 17.288 de 1970; acuerdo de sesión de 20 de Noviembre de 1985 del Consejo de Monumentos Nacionales y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
