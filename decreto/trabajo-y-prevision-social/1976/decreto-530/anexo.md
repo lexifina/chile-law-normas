@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+Departamento Jurídico
+Cursa con alcance el decreto N° 530, de 1976, del Ministerio del Trabajo y Previsión Social (Subsecretaría de Previsión Social)
+N° 88.042.- Santiago, 22 de Diciembre de 1976.- La Contraloría General ha dado curso al documento de la referencia, en virtud del cual se aprueba el Reglamento de Bienestar de la Empresa de Transportes Colectivos del Estado, en el entendido que, en su virtud, y de acuerdo con lo manifestado por este Organismo Contralor en su dictamen N° 32.380, de 1976, y por la Superintendencia de Seguridad Social en sus oficios N°s. 2.558 y 3.810, de ese mismo año, se regulariza la organización y funcionamiento de la única dependencia de aquella empresa encargada de otorgar las prestaciones propias de los Servicios de Bienestar, ajustándolas a las normas contenidas en el decreto 722, de 1955, del ex Ministerio de Salud Pública y Previsión Social, y, especialmente, en lo que al financiamiento del Servicio se refiere, a lo dispuesto por el artículo 23° del DL. N° 249, de 1973, norma a la cual se conforma el artículo 17°, letra a), del decreto en examen, que establece el único aporte que la empresa podrá otorgar para fines de bienestar.
+Con el alcance que antecede, la Contraloría General ha dado curso al documento del rubro.
+Dios guarde a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro del Trabajo y Previsión Social, Presente.
