@@ -1,0 +1,1 @@
+Artículo transitorio- Facúltase al General Director de Carabineros para que por el año 1974 determine por si o con acuerdo del Consejo Consultivo de Generales, los Oficiales de Fila que deberán ingresar al escalafón de complemento, y haga la proposición correspondiente al Supremo Gobierno.
