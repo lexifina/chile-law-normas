@@ -1,0 +1,2 @@
+Agrégase, a continuación del artículo 44 del decreto reglamentario de Hacienda Nº 1.788, de 1968, el siguiente nuevo artículo, que tendrá carácter de transitorio:
+"Artículo transitorio.- Para los efectos de lo dispuesto en el artículo 14 del presente Reglamento, y mientras se obtenga la aprobación legal de la Planta del Personal de la Caja de Amortización a regir durante el año 1969, deberá entenderse que la mención que se hace en el inciso 1º de dicha disposición legal a los Jefes de Departamentos, debe entenderse referida a los actuales Subgerentes de la Institución."
