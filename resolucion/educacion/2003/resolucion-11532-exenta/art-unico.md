@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al Alcalde de Roma don Walter Veltroni por su significativa contribución al fortalecimiento de los vínculos de amistad, solidaridad y cooperación entre Chile e Italia.
