@@ -1,0 +1,1 @@
+Artículo 16°. El Bienestar propenderá al progreso Social, Cultural, Educacional, Deportivo y Artístico de sus afiliados y familiares utilizando al máximo los recursos y facilidades propios o de terceros que al efecto se le proporcionen.
