@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal del Comité Olímpico de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No.3.270, con fecha 7 de diciembre de 1988 y la escritura pública otorgada el 9 de mayo de 1989, ambos ante el Notario Público de Santiago, don Mario Farren Cornejo.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No.349, de 1974, y sus modificaciones.
