@@ -1,0 +1,2 @@
+Artículo único.- Modificase el DS No. 156 (V. y U.), de 1986, en el sentido de reemplazar en su artículo 12 la locución "mutuos hipotecarios", por la expresión "mutuos, sean o no hipotecarios,".
+Por razones de urgencia, atendido el plazo previsto para acogerse a las disposiciones del DS No. 156 (V. y U.), de 1986, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
