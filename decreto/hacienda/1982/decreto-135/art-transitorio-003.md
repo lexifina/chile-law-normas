@@ -1,0 +1,1 @@
+Artículo 3º.- Las personas que se encuentran afiliadas al Servicio de Bienestar de la Subsecretaría de Hacienda a la fecha de vigencia del presente reglamento se entenderá que tienen la antigüedad necesaria para invocar sus derechos.
