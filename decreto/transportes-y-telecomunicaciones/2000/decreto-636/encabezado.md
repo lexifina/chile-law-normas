@@ -12,6 +12,5 @@ b) Lo solicitado por la interesada, mediante ingreso Subtel Nº 39.778/24 de 27.
 c) Lo informado por la Subsecretaría de Telecomunicaciones mediante memorándum Nº 319, de 09.08.2000.
 d) La resolución exenta Nº 920, de 17.08.2000, del Ministerio de Transportes y Telecomunicaciones, que asignó la concesión de Radiodifusión Sonora en Frecuencia Modulada, a la Sociedad Broadcasting y Telecomunicaciones Limitada, para la localidad de Cayucupil, VIII Región.
 e) Que la resolución exenta que asignó la concesión no fue reclamada.
-f) Lo propuesto por la Subsecretaría de
-Telecomunicaciones mediante memorándum Nº 614, de 8 de noviembre de 2000.
+f) Lo propuesto por la Subsecretaría de Telecomunicaciones mediante memorándum Nº 614, de 8 de noviembre de 2000.
 D e c r e t o:
