@@ -1,0 +1,1 @@
+Artículo único.- Desígnase como miembro titular de la Comisión Preventiva Central del Decreto Ley N° 211, de 1973, en representación del Ministro de Economía, Fomento y Reconstrucción, a contar del día 1° de abril de 1996, a don Juan Manuel Cruz Sánchez (R.U.N. N° 5.199.725-5).
