@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- Considerando la actual estructura de los Planes de Estudios de la Enseñanza Técnico-Profesional, en revisión, la calificación final de la asignatura de Tecnología y Práctica de Laboratorio y Taller, corresponderá al promedio aritmético de las calificaciones finales obtenidas en las disciplinas, que contempla dicha asignatura.
