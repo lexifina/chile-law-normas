@@ -1,0 +1,2 @@
+Artículo 45.- Las Administradoras deberán proporcionar a la Superintendencia de Administradoras de Fondos de Pensiones la información que ésta les solicite respecto de las inversiones que realicen en los instrumentos mencionados en la letra k) del artículo 45 del D.L. Nº 3.500 de 1980, en la oportunidad y los plazos que ésta fije para tal efecto.
+El contenido de la información, su periodicidad, los plazos y la forma de envío serán establecidos por la Superintendencia mediante normas de carácter general.
