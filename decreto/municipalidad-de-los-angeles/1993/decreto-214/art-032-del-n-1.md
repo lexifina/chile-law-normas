@@ -1,0 +1,3 @@
+Artículo 32° Prohíbese todo ruido, sonido o vibración que por su duración e intensidad ocasione molestias al vecindario sea de día o de noche, que se produzcan en el aire, en la vía pública o locales destinados a la habitación, al comercio, a la industria o a diversiones o pasatiempo.
+Queda prohibido causar, producir, estimular o provocar ruidos molestos, superfluos o extraordinarios, cualquiera sea su origen, cuando por razones de la hora y lugar o grado de intensidad, perturben o puedan perturbar la tranquilidad o reposo de la población o causar cualquier perjuicio material o moral.
+Quedan exceptuados de la prohibición establecida en el inciso precedente, los ruidos ocasionados o producidos por motores de naves que cruzan el espacio aéreo.

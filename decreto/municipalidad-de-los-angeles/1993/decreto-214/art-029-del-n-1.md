@@ -1,0 +1,1 @@
+Artículo 29° Queda estrictamente prohibido, en toda el área urbana, el establecimiento de perreras, gallineros, chancheras, colmenares y otras instalaciones para la crianza y/o mantención de animales o aves menores y/o mayores.

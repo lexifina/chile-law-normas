@@ -1,0 +1,1 @@
+Artículo 51° En general, las infracciones a la presente Ordenanza, serán sancionadas con una multa que va de un mínimo de 0,5 UTM hasta 200 UTM máximo, atendido la gravedad, permanencia del hecho y el haber o no reincidencia.
