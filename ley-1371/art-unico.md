@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta hasta la cantidad de catorce mil quinientos treinta i tres pesos en la terminacion de los trabajos que se ejecutan actualmente en el edificio del Parque Jeneral del Ejército.
