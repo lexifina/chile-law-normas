@@ -1,0 +1,1 @@
+"Artículo único.- Redúcese a catorce por mil la tasa del catorce coma veinticinco por mil del impuesto territorial fijada por el artículo 2° de la ley N° 19.380, y, establécese, a contar de la misma vigencia de la mencionada tasa, una sobretasa, a beneficio fiscal, de cero coma veinticinco por mil para los bienes raíces no agrícolas señalados en dicha disposición.".
