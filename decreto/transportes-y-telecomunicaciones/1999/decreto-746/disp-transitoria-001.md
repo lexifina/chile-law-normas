@@ -1,0 +1,1 @@
+Artículo único. Mientras no entren en vigencia las resoluciones que deberá dictarse de acuerdo a lo establecido expresamente en el presente plan, seguirán vigentes aquellas disposiciones que sobre esas materias se haya dictado en base al decreto supremo Nº 13 de 1982, del Ministerio de Transportes y Telecomunicaciones.
