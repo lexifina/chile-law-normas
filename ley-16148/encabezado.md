@@ -1,0 +1,4 @@
+LEY NUM. 16.148
+CONCEDE PENSION, POR GRACIA, A LOS FAMILIARES DE LOS VOLUNTARIOS QUE INDICA DEL CUERPO DE BOMBEROS DE SANTIAGO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
