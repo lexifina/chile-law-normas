@@ -1,0 +1,2 @@
+Concédese personalidad jurídica a la corporación denominada "Federación Aérea de Chile", con domicilio en Santiago, y
+Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago, don Manuel Gaete Fagalde, de fecha 14 de Agosto de 1947, con declaración de que queda prohibido en el recinto social el expendio de bebidas alcohólicas.
