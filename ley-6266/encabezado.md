@@ -1,0 +1,4 @@
+Ley núm. 6,266
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA CONTRATAR CREDITOS HASTA POR LA SUMA DE $ 10.000,000 PARA ATENDER AL PAGO DE OBRAS DE PAVIMENTACION
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
