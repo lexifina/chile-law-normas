@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE INSTALACION Y FUNCIONAMIENTO DE ENTRETENIMIENTOS ELECTRONICOS Y OTROS
+Núm. 605.- Mulchén, 10 de Noviembre de 1986.- Vistos: La necesidad de reglamentar los negocios de entretenimientos electrónicos tales como Flippers y otros, tanto en su instalación como funcionamiento; los reclamos recibidos de diversos sectores de la ciudadanía; que es obligación de la Alcaldía velar por la moral y el orden público, en el ejercicio del comercio establecido en su territorio jurisdiccional; y, teniendo presente lo dispuesto en el Art. 19º, Nº 21, de la Constitución Política de la República; en el Decreto Ley Nº 3.063, de 1979, sobre Rentas Municipales; y las facultades que me confiere el Decreto Ley Nº 1.289, Orgánico de Municipalidades y Administración comunal,
+Decreto:
+Díctase la siguiente ordenanza local sobre la instalación y funcionamiento de los negocios de entretenimientos electrónicos y otros.
