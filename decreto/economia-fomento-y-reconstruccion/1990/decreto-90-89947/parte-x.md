@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de Marzo de 1990, la renuncia no voluntaria presentada por D. Waldo Ortúzar Latapiat. (RUT No. 2.223.267-3), al cargo de Fiscal Nacional Económico, grado 1° de la Escala Unica de Sueldos de las Instituciones Fiscalizadoras, designado por la Comisión del Título V de la Ley No. 13.305, con fecha 05 de Junio de 1963.
