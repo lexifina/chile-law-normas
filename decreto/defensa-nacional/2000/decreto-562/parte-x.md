@@ -1,0 +1,1 @@
+Rectifícase el decreto (C) Nº403, de 27 de julio de 2000, del Ministerio de Defensa Nacional, que modificó el Reglamento de Disciplina de Carabineros de Chile, Nº11, en el sentido que en la letra b) del numeral 10), corresponde la palabra ''ocho'' y no ''cuatro'', como se señala en el citado documento.
