@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo 10 regirá a partir del 1° de marzo de 1988 respecto de aquellos docentes cuyos contratos de trabajo tengan menos de un año de vigencia a la fecha de publicación de esta ley.
