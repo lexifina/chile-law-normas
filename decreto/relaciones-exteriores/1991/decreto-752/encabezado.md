@@ -1,0 +1,7 @@
+PROMULGA LOS PROTOCOLOS ADICIONALES I Y II A LOS CONVENIOS DE GINEBRA DE 1949, RELATIVOS A LA PROTECCION DE LAS VICTIMAS DE LOS CONFLICTOS ARMADOS INTERNACIONALES Y A LA PROTECCION DE LAS VICTIMAS DE LOS CONFLICTOS ARMADOS SIN CARACTER INTERNACIONAL
+N° 752
+PATRICIO AYLWIN AZOCAR
+Presidente de la República de Chile
+POR CUANTO, con fecha 12 de diciembre de 1977 el Gobierno de la República de Chile suscribió los Protocolos Adicionales a los Convenios de Ginebra del 12 de agosto de 1949 , relativos a la Protección de las Victimas de los Conflictos Armados Internacional (Protocolo I), y a la Protección de las Victimas de los Conflictos Armados sin Carácter Internacional (Protocolo II), adoptados el 8 de junio de 1977 por la Conferencia Diplomática sobre la Reafirmación y Desarrollo Internacional Humanitario aplicable en los Conflictos Armados, celebrada en Ginebra, Suiza.
+Y POR CUANTO, dichos Protocolos han sido aceptados por mí, previa aprobación del Congreso Nacional, según consta en el oficio N° 175 de la Honorable Cámara de Diputados, de 18 de diciembre de 1990; y el Instrumento de Ratificación se depositó ante el Consejo Federal Suizo con fecha 24 de abril de 1991 con la siguiente Declaración:
+"El Estado de Chile declara conforme al artículo 90 del Protocolo I que acepta la competencia de la Comisión Internacional de Encuesta con respecto a cualquier otra Alta Parte Contratante que acepte la misma obligación."
