@@ -1,0 +1,1 @@
+ACEPTA RENUNCIA VOLUNTARIA A CARGO QUE INDICA Núm. 951.- Santiago, 7 de Octubre de 1994.- Vistos: lo dispuesto en la letra a) del artículo 7° de la Ley N° 18.834, que aprueba el Estatuto Administrativo; el artículo 62° de la Ley N° 19.175; el Decreto Supremo de Hacienda N° 303 de 1994 y la renuncia adjunta Decreto:
