@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Bienestar de los Trabajadores de Inacap", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 14 de febrero y de 2 de octubre de 1992, otorgadas en la Notaría Pública de Santiago, de don Gonzalo Hurtado Morales.
