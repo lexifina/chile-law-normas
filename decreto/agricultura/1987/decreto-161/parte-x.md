@@ -1,0 +1,1 @@
+Modifícase el decreto No. 88, de 1987, del Ministerio de Agricultura, que declara oficial la XXIV Feria Exposición Internacional de la Región del Maule, FITAL 1988, en el sentido de que este evento se efectuará entre el 10 y el 20 de Marzo de 1988, ambas fechas inclusive y no en la fecha señalada en el referido decreto.
