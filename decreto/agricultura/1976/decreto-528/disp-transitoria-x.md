@@ -1,0 +1,1 @@
+Artículo transitorio: La temporada de pesca para el presente año se iniciará excepcionalmente el día 16 de Octubre y finalizará el 15 de Abril de 1977, autorizándose la pesca deportiva durante el período señalado.
