@@ -1,0 +1,3 @@
+1º.- Autorízase el funcionamiento del Terminal de Buses no Urbanos, de propiedad de don Jaime Baldomero Campos Reyes, ubicado en Avda. Balmaceda Nº 935, de la comuna de Loncoche.
+2º.- El propietario del terminal individualizado deberá dar cumplimiento a lo establecido en la ordenanza local dictada por la I. Municipalidad de Loncoche, conforme a lo señalado en el art. 3º transitorio del D.S. Nº 94/84, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
+3º.- Manténgase el presente documento en un lugar visible en el establecimiento, para cuando sea requerido por las autoridades competentes.

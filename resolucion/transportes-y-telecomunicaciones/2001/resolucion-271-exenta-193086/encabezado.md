@@ -1,0 +1,3 @@
+AUTORIZA FUNCIONAMIENTO DE TERMINAL DE BUSES NO URBANOS EN LA COMUNA DE LONCOCHE
+Núm. 271 exenta.- Temuco, 7 de noviembre de 2001.- Visto: Lo dispuesto en el D.S. 94/84 y la resolución Nº 12/87, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el certificado de Recepción de Obras Nº 20/99, de fecha 23.04.1999, emitido por la I. Municipalidad de Loncoche, la resolución exenta Nº 105, del 08.08.2001, de la Comisión Regional del Medio Ambiente Región de la Araucanía y el Informe Sanitario Nº 2.771, del 30.10.2001, del Servicio de Salud Araucanía Sur,
+R e s u e l v o:
