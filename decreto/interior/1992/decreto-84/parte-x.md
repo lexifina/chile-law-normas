@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la pensión otorgada, por gracia, mediante Decreto Supremo N°. 983, de 11 de Octubre de 1991, de Interior, en el sentido de dejar establecido que su verdadero nombre es Cristián Jaime Manríquez Nilsson y no como erróneamente se consignó en el citado documento.
