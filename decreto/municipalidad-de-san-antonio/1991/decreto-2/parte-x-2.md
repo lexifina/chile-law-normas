@@ -1,0 +1,1 @@
+Artículo segundo.- El Control de Estacionamiento se efectuará principalmente en lugares de mayor congestión vehicular y su ubicación será determinada por la Dirección del Tránsito y Transporte Público de esta Municipalidad.
