@@ -1,0 +1,4 @@
+Artículo único: Delégase en los Ministros de Estado la facultad de suscribir, bajo la fórmula ''Por Orden del Presidente de la República'', los decretos supremos relativos a las materias que a continuación se indican:
+1) Los que para cada año calendario fijan objetivos de gestión de eficiencia institucional de cada Ministerio o de los Servicios que de él dependan o que con él se relacionan y que, en definitiva, tienen por objeto otorgar a los funcionarios de las instituciones públicas el pago del incremento de desempeño institucional que forma parte de la asignación de modernización a que se refiere la ley Nº 19.553.
+2) Los que señalan o determinan el grado de cumplimiento de los objetivos de gestión fijados anualmente para las entidades señaladas en el número anterior y que se hayan alcanzado en el año precedente.
+3) Los que modifiquen a los señalados en los dos números anteriores.
