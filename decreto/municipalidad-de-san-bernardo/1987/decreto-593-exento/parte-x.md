@@ -1,0 +1,2 @@
+1º.- Modifícase el Art. 3º de la Ordenanza Nº 7, de fecha 09 de septiembre de 1986, en el sentido de agregar a continuación del punto la siguiente expresión: "Sin perjuicio de lo expresado, se faculta a la I. Municipalidad de San Bernardo, a través de la Dirección de Tránsito y Transporte Público, para prohibir en los sectores que sean necesarios para evitar aglomeraciones, el estacionamiento de vehículos al lado Norte de la calzada en el sentido del tránsito.
+2º.- Publíquese el presente Decreto Alcaldicio en el Diario Oficial.
