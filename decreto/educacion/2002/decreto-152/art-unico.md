@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase, a contar del 11 de junio de 2002, el nombramiento del señor Oscar Carrasco Acuña, CI Nº 1.722.230-9, por un período de dos años, como representante del Poder Judicial ante el Consejo de Calificación Cinematográfica.
