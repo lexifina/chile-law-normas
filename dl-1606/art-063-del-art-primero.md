@@ -1,0 +1,1 @@
+Artículo 63°- El Servicio de Impuestos Internos podrá eximir, total o parcialmente, de las obligaciones establecidas en los artículos anteriores a los contribuyentes que empleen sistemas especiales de contabilidad cuando, a su juicio exclusivo, tales sistemas permitan establecer con exactitud los impuestos adeudados.
