@@ -1,0 +1,1 @@
+1.- Promúlgase la modificación efectuada al Plan Regulador Comunal de San Javier, aprobado por Resolución Nº 45 de fecha 6 de marzo de 1990 de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Maule, consignada en el Plano PR.SJ.-02.
