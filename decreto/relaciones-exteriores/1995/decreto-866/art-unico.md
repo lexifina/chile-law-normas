@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Transporte Aéreo suscrito entre el Gobierno de la República de Chile y el Gobierno de Nueva Zelandia el 1° de diciembre de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
