@@ -1,0 +1,2 @@
+1.- Modifícase la Resolución No. 207, de 05 de Marzo de 1986, de la Subsecretaría de Pesca, que modificó la Resolución No. 117, de 1980, de esa misma Subsecretaría, que autorizó a Algas Marinas S.A. para sembrar, cultivar y explotar praderas artificiales de algas del género gracilaria, en dos localidades de la comuna de Ancud, en el sentido de reemplazar en el numeral 1°, letra a), frase séptima, el guarismo "6.500" por "500".
+2.- Transcríbase copia de la presente Resolución a la Subsecretaría de Marina del Ministerio de Defensa Nacional.
