@@ -1,0 +1,6 @@
+Artículo cuarto: La determinación del tipo de fondo y la construcción de la carta sedimentológica, deberán sujetarse a la siguiente metodología:
+a) El área solicitada se debe dividir en una grilla imaginaria de 25 m x 25 m, en cada punto de intersección se deberá registrar el tipo de fondo encontrado (blando, duro o semiduro). La observación del tipo de fondo puede realizarse a través de buceo, respetando el D.S.(M) Nº 752/82, o a través de una draga, corer o escandallo.
+b) La grilla imaginaria se debe dibujar sobre el plano entregado junto a la solicitud de acuicultura (escala 1:1.000 o 1:5.000) y marcar el tipo de fondo (B, D o S) en cada punto de muestreo.
+c) Se debe contar el número de puntos que presenta cada tipo de fondo y se calcula el porcentaje de acuerdo al total de puntos muestreados.
+d) Para determinar si un centro cumple con las condiciones para utilizar mangas plásticas, la sumatoria de los porcentajes de fondos duros y semiduros debe ser mayor o igual al 80% del área solicitada.
+e) En el caso de que se determine que más que el 80% o más del sustrato presenta fondos aptos para utilizar mangas plásticas, sólo se podrá autorizar su uso en los sectores que presenten fondos duros o semiduros y no en toda la concesión.
