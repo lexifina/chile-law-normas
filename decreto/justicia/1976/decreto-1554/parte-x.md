@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Fundación Paula Jaraquemada Alquízar", con domicilio en Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que da testimonio la escritura pública de fecha 4 de Junio de 1976, otorgada ante el notario público de Santiago, don Víctor Manuel Correa Valenzuela.
+3.- La fundación cuya personalidad jurídica se concede por el presente decreto deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, modificado por el decreto ley Nº 911, de 1975.
