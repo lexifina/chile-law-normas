@@ -1,0 +1,1 @@
+1.- Desígnase, en calidad de subrogante por el término de 3 días, a contar del 21 y hasta el 23 de junio de 1998, a don José Joaquín Brunner Ried, Ministro Secretario General de Gobierno, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas.
