@@ -1,0 +1,5 @@
+1.- Desígnase al Dr. Maximino Beltrán Mora, RUN 5.948.547-1, en el cargo de Secretario Ministerial de Salud de la Región de la Araucanía, grado 4° EUS., 80% de asignación profesional y 40% de asignación de responsabilidad superior, correlativo 150, en calidad de titular en el Ministerio de Salud, a contar del 17 de Marzo de 1988.
+2.- Declárase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con la presente designación el Dr. Beltrán Mora cesa en el cargo de Subdirector Médico, grado 5° EUS. que sirve en calidad de titular en el Servicio de Salud de la Araucanía.
+4.- Pónese término a contar del 17 de Marzo de 1988, a la subrogancia de Secretario Ministerial de Salud de la Región de la Araucanía, dispuesta por Decreto Supremo No. 361 de 1983.
+5.- Impútese el gasto correspondiente a los Items 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Ministerio de Salud.
