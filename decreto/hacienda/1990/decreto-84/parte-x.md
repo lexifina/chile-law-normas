@@ -1,0 +1,1 @@
+Sustitúyese en el No. 3 del Decreto No. 1.174, de 1989, del Ministerio de Hacienda, que fija las condiciones financieras del préstamo que autoriza dicho decreto, en el párrafo que regula la tasa de interés, la expresión "pago" por "desembolso". Asimismo en el párrafo que regula el período de gracia sustitúyase la expresión "1 año" por "6 meses".
