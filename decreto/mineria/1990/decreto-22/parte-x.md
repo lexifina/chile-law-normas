@@ -1,0 +1,1 @@
+Acéptase a contar desde el 11 de Marzo de 1990, la renuncia presentada por el señor Ernesto Moisés Aguirre Olivares, al cargo de Secretario Regional Ministerial de Minería de la IIIa. Región, de Atacama, en el que fue designado por Decreto Supremo No. 54 de 19 de Mayo de 1988.
