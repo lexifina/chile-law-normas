@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO DE LA SOCIEDAD AGRICOLA CORFO LIMITADA, SACOR
+Núm. 246.- Santiago, 31 de Julio de 1986.- Visto: Artículos 1° y 3o del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones No. s. 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; lo solicitado por la Corporación de Fomento de la Producción en su Oficio Ord. 05024 de 22 de Julio de 1986.
+Considerando: Que, la Corporación de Fomento de la Producción, CORFO, ha solicitado autorización para que un vehículo perteneciente a la Sociedad Agrícola CORFO Ltda., empresa filial de CORFO, pueda circular durante días Sábados, Domingos y festivos, sin restricción de horario, en atención a que éste ha sido destinado al servicio que comprenden las operaciones del programa "Banco Ganadero" en la XI Región, lo cual implica una movilidad no sujeta sólo a los días hábiles,
+Decreto:
