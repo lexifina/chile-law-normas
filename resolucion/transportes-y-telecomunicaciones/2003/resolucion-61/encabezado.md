@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION QUE ESTABLECE REQUISITOS QUE DEBEN CUMPLIR LOS TALLERES ESPECIALIZADOS DE BOMBAS INYECTORAS DIESEL
+Núm. 61.- Santiago, 3 de julio de 2003.- Visto: La ley Nº 18.059; artículo 56º de la ley Nº18.290; artículo 3º de la ley Nº 18.696; el decreto supremo Nº 24, de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; y la resolución Nº15, de 1992, del Ministerio de Transportes y Telecomunicaciones.
+Considerando: La necesidad de reformular el procedimiento de certificación de la revisión y calibración de las bombas inyectoras de los vehículos con motor diesel, que prestan servicios en las vías cuyo uso se ha licitado en la Región Metropolitana, y a fin de garantizar y velar por el cumplimiento de las especificaciones del fabricante, evitando así el exceso de emisiones,
+R e s u e l v o:
