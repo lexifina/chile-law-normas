@@ -1,0 +1,3 @@
+DEROGA DECRETO N° 334, DE 1984 Y SUS MODIFICACIONES POSTERI0RES Y APRUEBA NUEVO REGLAMENTO PARA CONTRATACION DE TRABAJOS DE CONSULTORIA
+Núm. 48.- Santiago, 28 de Febrero de 1994.- Vistos:Las facultades que me confiere el artículo 32 N° 8 de la Constitución Politica de la República de Chíle y el Decreto M.O.P N° 294, de 1984, que fija el texto actualizado, coordinado y sistematizado de la Ley N° 15.840, Orgánica del Ministerio de Obras Públicas, y Considerando: Que es necesario actualizar e introducirle modificaciones al Reglamento para la Contratación de Trabajos de Consultoria del Ministerio de Obras Públicas,
+Decreto:
