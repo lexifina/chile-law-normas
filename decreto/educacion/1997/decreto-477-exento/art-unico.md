@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la Población León XIII, según polígono A, B, C, D, E, F, G, H, I, J, K, L, A, como consta del plano que se adjunta y que forma parte del presente decreto y Monumento Histórico la Iglesia Epifanía del Señor, ubicada en calle Bellavista Nº 430, 470, 488, 496 y 498, ambos de la comuna de Providencia, provincia de Santiago, Región Metropolitana.
