@@ -1,0 +1,1 @@
+Por resolución Nº 2.087, de 13 de octubre de 1999, de esta Subsecretaría, se rechaza la solicitud de concesión de acuicultura Nº 96110193, presentada por SALMONES AUSTRALES S.A., para operar un centro de cultivo ubicado en Estero Poye, comuna de Aysén, provincia de Aysén, XI Región.
