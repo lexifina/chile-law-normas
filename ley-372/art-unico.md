@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Municipalidad de la Serena un auxilio estraordinario de diez mil pesos, que invertirá en el mantenimiento de la policía de seguridad durante los meses de Julio i Agosto del presente año.
