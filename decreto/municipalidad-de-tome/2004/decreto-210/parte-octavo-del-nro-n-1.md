@@ -1,0 +1,2 @@
+Octavo.- En el evento de producirse una variación en la información incorporada al Registro, la institución u organización afectada tendrá un plazo de diez días hábiles para informarlo a la Municipalidad.
+La Dirección de Administración y Finanzas, por su parte, tendrá un plazo de cinco días hábiles para actualizar la información en el Registro y otorgar a la institución u organización respectiva el comprobante de haberse efectuado la actualización.
