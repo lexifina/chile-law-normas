@@ -1,0 +1,5 @@
+Modifícase el decreto supremo Nº 103, de 14 de Abril de 1975, del Ministerio de Defensa Nacional -Subsecretaría de Carabineros-, que aprobó el Reglamento Orgánico de la Dirección de Previsión de Carabineros de Chile, en la forma que a continuación se indica:
+1) Agrégase como inciso segundo del artículo 12º, el siguiente:
+"No obstante lo anterior, el cargo de Jefe del Departamento Médico-Dental será ejercido por un Oficial de Sanidad de Carabineros de Chile, en servicio activo, del grado de Coronel, que se destine para ese efecto por el General Director de Carabineros."
+2) Agrégase al final, después del artículo 70º, el subtítulo "Artículos Transitorios", y fíjase como texto del artículo 1º, el siguiente:
+"Artículo 1º.- El actual Jefe del Departamento Médico-Dental de la Dirección de Previsión de Carabineros de Chile continuará en el desempeño de dicha función, siéndole aplicable en tal calidad y al grado que investía en Carabineros de Chile, lo dispuesto en el inciso segundo del artículo 1º del decreto de Interior Nº 266, de 28 de Febrero de 1973."
