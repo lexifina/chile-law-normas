@@ -1,1 +1,0 @@
-Artículo 13: El directorio respectivo deberá determinar la forma y oportunidad en que se pagará a sus miembros el monto de los ingresos adicionales a que se refiere el artículo anterior, una vez que se realice la certificación a que se refiere dicho artículo.
