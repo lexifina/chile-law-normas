@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Médico Científica Limarí", con domicilio en la provincia de Limarí, Cuarta Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de julio de 1999, y 7 de julio de 2000, ambas otorgadas ante el Notario Público de Ovalle, don Oscar Fernández Mora.
