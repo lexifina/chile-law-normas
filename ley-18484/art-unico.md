@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase, en los artículos 4° y 1° transitorios de los decretos con fuerza de ley N°s 1, de 1980, y 5, de 1981, ambos del Ministerio de Educación Pública, la palabra "cinco" por "siete".
