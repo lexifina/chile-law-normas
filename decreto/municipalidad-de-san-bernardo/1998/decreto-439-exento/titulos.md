@@ -1,0 +1,1 @@
+1º.- Modifícase la Ordenanza del Plan Regulador Comunal de San Bernardo, de acuerdo al proyecto elaborado por la Dirección de Obras Municipales, y aprobado por Acuerdo Nº 241-98 del Concejo Municipal, adoptado en su Sesión Ordinaria Nº 40, de fecha 7 de enero de 1998, cuyo texto es el siguiente:
