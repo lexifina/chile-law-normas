@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese en la Contraloría Regional de la República, publíquese en el Diario Oficial y archívese.- Gustavo Valderrama Calvo, Alcalde.- Víctor Cancino Ordenes, Secretario Municipal (S).
