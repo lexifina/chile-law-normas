@@ -1,0 +1,2 @@
+Artículo 22.- Asismicidad de las construcciones Todo edificio que se quiera construir en terrenos con pendiente igual o superior al 30%, independiente de su altura, material y destino, deberá incluir necesariamente un estudio de mecánica de suelo, para justificar sus fundaciones, y el respectivo pliego de cálculo detallado y completo de su estructura.
+Dependiendo del terreno, la Dirección de Obras Municipales podrá exigir, para la protección del terreno, elementos y obras anexas; tales como, muros de contención, drenajes especiales, forestación obligatoria, etc.
