@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir de rentas jenerales hasta la suma de seiscientos mil pesos ($ 600,000) en la prosecucion de los trabajos de construccion del edificio destinado a varios servicios públicos en la ciudad de Antofagasta.
