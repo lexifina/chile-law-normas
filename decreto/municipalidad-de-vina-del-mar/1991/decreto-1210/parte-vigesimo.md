@@ -1,0 +1,1 @@
+Artículo vigésimo.- Incurrirán en la pena de multa conforme al artículo 200 de la Ley de Tránsito, y el decomiso de la mercadería que expendan, quienes ejerzan el comercio estacionado o ambulante, en la vía pública en zona de parquímetros.

@@ -1,0 +1,1 @@
+Artículo segundo.- Los Parquímetros se instalarán principalmente en lugares de mayor congestión vehicular y su ubicación será determinada por la Dirección de Tránsito y Transporte Público de esta Municipalidad.

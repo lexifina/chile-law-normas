@@ -1,0 +1,1 @@
+Artículo quinto.- El estacionamiento vehicular en las víaso lugares públicos donde funcionen parquímetros podrá limitarse a períodos de 30 minutos, para lo cual la Dirección de Tránsito y Transporte Público deberá determinar y colocar la señalización respectiva.

@@ -1,0 +1,1 @@
+Artículo noveno.- Al momento de estacionar su vehículo, el conductor deberá introducir en el parquímetro frente al cual lo ha ubicado una o más fichas de estacionamiento, según el tiempo que va a permanecer en el lugar.

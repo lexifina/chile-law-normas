@@ -1,0 +1,1 @@
+Artículo décimo sexto.- Prohíbase el empleo de cualquier clase de fichas, moneda o elemento que no sea la ficha oficial para uso y funcionamiento de los parquímetros, debiendo los usuarios y el público en general abstenerse de emplear cualquier otro medio que pueda deteriorar el mecanismo o aparato.

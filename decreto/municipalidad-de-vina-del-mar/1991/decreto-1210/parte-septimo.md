@@ -1,0 +1,1 @@
+Artículo séptimo.- Todo conductor que desee estacionar su vehículo en la zona de parquímetros, deberá estar provisto de fichas para el funcionamiento del mecanismo de estos aparatos, o en su defecto, deberá adquirirlas en cantidad suficiente en los lugares especialmente habilitados.
