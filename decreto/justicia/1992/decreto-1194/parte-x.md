@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Scuola Italiana Alcide de Gasperi de La Serena", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 07 de septiembre de 1991 y 07 de julio de 1992, otorgadas ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
