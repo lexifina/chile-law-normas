@@ -1,0 +1,1 @@
+Artículo Transitorio.- El gasto que represente la aplicación de esta ley en el año 1993, se financiará con los recursos contemplados en el presupuesto de la Dirección General de Aeronáutica Civil para dicho año.".
