@@ -1,0 +1,2 @@
+Artículo Segundo: Sustitúyese la letra a) del artículo 4º del D.S. Nº 105 (V. y U.), de 2004, por la siguiente:
+"a) Grupo familiar: el deudor, su cónyuge o conviviente con hijos en común, los hijos menores de 18 años hasta la expiración del año calendario en el curso del cual cumplan los 18 años de edad y los hijos mayores de 18 años reconocidos como carga familiar de éste, siempre que vivan en la vivienda cuya adquisición ha dado origen a la deuda cuya subvención se solicita.".
