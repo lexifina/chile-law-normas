@@ -1,1 +1,1 @@
-1º Créase y reglaméntase el servicio postal de encomienda expresa y paquetería denominado Ultracom para el ámbito nacional.
+1º Créase y reglaméntase el servicio postal de encomienda expresa y paquetería denominado Ultracom Operaciones Especiales para el ámbito nacional.
