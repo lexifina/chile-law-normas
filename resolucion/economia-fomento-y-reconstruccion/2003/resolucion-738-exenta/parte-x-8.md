@@ -1,0 +1,4 @@
+Párrafo 2º
+CHEQUEO PREVIO AL DESEMBARQUE
+Octavo.- El certificador deberá presentarse en el punto de desembarque con al menos diez minutos de antelación la hora fijada para su inicio, y al llegar, registrará su hora de llegada en la agenda provista por la Entidad Auditora. Sin perjuicio de ello se dará cumplimiento a los requerimientos vigentes en materia de ingreso o acceso a los recintos de descarga. Para ingresar a los recintos del Usuario los certificadores deberán presentar su T.I.C.
+Toda modificación de horario de desembarque deberá ser informada por escrito y previo al arribo del certificador. Una vez se presente el certificador, el desembarque se podrá postergar sólo con su VºBº, para lo cual éste deberá efectuar el procedimiento de sellado de bodega. Para activar nuevamente este desembarque, el Usuario deberá repetir, en lo aplicable, el procedimiento de activación descrito en el numeral TERCERO de esta resolución
