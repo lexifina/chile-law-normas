@@ -1,0 +1,1 @@
+1°. Declárase que la Junta Inscriptora permanente de la Comuna de Padre Hurtado, funcionará desde el día 02 de Noviembre de 1994 en la localidad de Santa Rosa de Chena y su circunscripción electoral se denominará "Padre Hurtado".
