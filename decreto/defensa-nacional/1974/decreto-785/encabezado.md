@@ -1,0 +1,7 @@
+MODIFICA EL "REGLAMENTO ORGANICO Y DE FUNCIONAMIENTO DE LA DIRECCION GENERAL DE AERONAUTICA CIVIL", APROBADO POR DECRETO SUPREMO (AV.) N° 234, DE 1971
+Santiago, 24 de Septiembre de 1974.- Con esta fecha se decretó lo siguiente:
+Núm. 785.- Considerando:
+a) La necesidad y conveniencia de que las funciones de procesamiento mecanizado de datos y de administración de Aeródromos que deben cumplirse en o por la Dirección General de Aeronáutica Civil, sean atendidas en la mejor forma, de manera que ello redunde en un mejor servicio;
+b) Que los objetivos antes indicados hacen aconsejable una reforma del "Reglamento Orgánico y de Funcionamiento de la Dirección General de Aeronáutica Civil", aprobado por decreto supremo (Av.) N° 234, de 26 de Abril de 1971, en el sentido de incorporar en su articulado la función de procesamiento mecanizado de datos a cargo del Departamento de Finanzas de la mencionada Dirección General y de hacer depender a todos los Aeropuertos y Aeródromos del país de una sola entidad dependiente de la Dirección General de Aeronáutica Civil, y
+Vistos: Lo propuesto por la Comandancia en Jefe de la Fuerza Aérea de Chile en oficio -Dirección General de Aeronáutica Civil- N° 1/39/80, de 27 de Agosto de 1974; el D.S. (Av.) N° 234, de 1971; el informe N° 28, de 4 de Septiembre de 1974, de la Auditoría General de Aviación; la ley N° 16.752, y sus posteriores modificaciones; los DD. LL. N°s. 1 y 128, de 1973, y 527, de 1974,
+Decreto:
