@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Centro de Estudios Latinoamericano del Cáncer", que podrá usar también el nombre "O.N.G. Celdec", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.078, con fecha 4 de octubre de 2004, en la Notaría Pública de Concepción, de don Carlos Alvarez Núñez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
