@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Sixta Patricia de la Cruz Ibarra Lizana, Rut. 5.011.547-K, grado 8° EU. Nivel III del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la I Región.
