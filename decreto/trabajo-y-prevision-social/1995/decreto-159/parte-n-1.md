@@ -1,1 +1,0 @@
-1. Derógase el Reglamento del Servicio de Bienestar del Personal de la Universidad de Valparaíso, aprobado por el D.S. N° 111 de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
