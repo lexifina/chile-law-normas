@@ -1,0 +1,2 @@
+Compleméntase el decreto de este Ministerio N° 54, de 23 de Enero de 1978, publicado en el Diario Oficial de fecha 9 de Marzo del mismo año, en el sentido que el Director de Tierras y Bienes Nacionales podrá delegar en los Jefes de Oficinas Provinciales de Tierras y Bienes Nacionales, las facultades y atribuciones señaladas en el decreto que se complementa.
+El presente decreto formará parte integrante del que se complementa, para todos los efectos legales.
