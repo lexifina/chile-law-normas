@@ -1,0 +1,1 @@
+"Artículo único: Autorízase a la Polla Chilena de Beneficencia para efectuar al año dos sorteos extraordinarios y cuyas utilidades serán destinadas: las de uno de ellos, a incrementar los fondos del Consejo de Defensa del Niño, y las del otro, al Ropero del Pueblo."
