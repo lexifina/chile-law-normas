@@ -13,8 +13,5 @@ MT = Modificación de trazado.
 * = Vialidad comunal estructurante.
 ** = Vías de enlace.
 NOTA = Las vías con distancias de su eje al Norte,
-Sur, Oriente y Poniente, corresponden a aquellas que en
-su trazado varían de orientación, razón por la cual se
-deberá considerar en cada caso la orientación
-correspondiente.
+Sur, Oriente y Poniente, corresponden a aquellas que en su trazado varían de orientación, razón por la cual se deberá considerar en cada caso la orientación correspondiente.
 VER D.O. DE 30.12.1999, PAGINAS 28-31.
