@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Daniel Alberto Capaja Gassols, RUN. 541.397-4, Director del Servicio de Salud Concepción Arauco, grado 4° EUS., 80% de asignación profesional y 40% de asignación de responsabilidad superior en calidad de titular, a contar del 28 de Diciembre de 1988.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Con la presente designación el Dr. Copaja Gassols cesa en el cargo de Director del Servicio de Salud Talcahuano, grado 4° EUS, que sirve en calidad de titular y en la designación como Delegado de Gobierno en el Servicio de Salud Concepción Arauco, dispuesta por Decreto Supremo N° 397 de 1986.
+4.- Cárguese el gastó correspondiente a los Items 21-01001, 21-02-002, 21-02-007-03 del Presupuesto del Servicio de Salud Concepción Arauco.
