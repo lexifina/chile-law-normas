@@ -1,0 +1,1 @@
+Modifícase el decreto Nº 712 de 1999, del Ministerio de Salud, que aprueba el Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria, agregando como enfermedad de notificación inmediata, en su artículo 1º letra a), a continuación de "Brotes de Enfermedades Transmitidas por Alimentos", la siguiente enfermedad precedida por una coma: "leptospirosis".
