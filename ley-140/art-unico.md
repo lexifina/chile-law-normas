@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para invertir hasta la suma de cincuenta mil pesos, en cubrir el exceso que ocasionará el servicio de varios establecimientos penales hasta el 31 de Diciembre del presente año.
