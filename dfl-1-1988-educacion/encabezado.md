@@ -1,0 +1,4 @@
+FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LAS NORMAS SOBRE PREMIOS NACIONALES
+D.F.L. N° 1.- Santiago, 11 de Mayo de 1988.- En uso de las facultades que me confiere el artículo transitorio de la Ley N° 18.659, de 1987 y teniendo presente lo dispuesto en las Leyes N°s. 7.368, de 1942; 11.479, de 1953; 13.363, de 1959; 15.600, de 1964; 16.746, de 1968; 17.595, de 1972 y 18.541, de 1986 y los Decretos Leyes N°s. 681, de 1974; 2.396, de 1978 y 2.838, de 1979, dicto el siguiente:
+Decreto con fuerza de ley:
+Fíjase el siguiente texto refundido, coordinado y sistematizado de las normas sobre Premios Nacionales:
