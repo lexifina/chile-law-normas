@@ -1,0 +1,1 @@
+Artículo final.- Deróganse los Decretos Supremos números 940 y 1401, ambos de 1975; 1.175 de 1981; 742 de 1990; 1584 de 1994; y el artículo 2° del Decreto Supremo 828 de 1994; todos del Ministerio del Interior.
