@@ -1,0 +1,4 @@
+ART. 12 Presentación de las propuestas
+Para las obras contratadas por el sistema "Pago contra Recepción", no regirá lo dispuesto en los artículos 19°, 21°, 22° y 23° del Reglamento de Contratos de Obras Públicas.
+Las propuestas se presentarán en sobres cerrados y caratulados "Documentos Anexos", "Propuestas Técnicas" y "Propuestas Económicas". Opcionalmente, existirá un cuarto sobre "Oferta por Grupo de Obras".
+En cada uno de los sobres se indicará el nombre, firma, domicilio del proponente y la designación del proyecto al cual corresponde la propuesta. Todos los documentos que se presenten deberán ser originales o fotocopias autorizadas ante Notario, a excepción de los planos y especificaciones técnicas, y venir debidamente firmados por el representante del contratista, en idioma castellano, las medidas en unidades métricas y los valores en moneda nacional, salvo que en las bases administrativas especiales se establezcan exigencias distintas.

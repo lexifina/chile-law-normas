@@ -1,0 +1,4 @@
+ART. 15 Modificaciones al proyecto
+La Dirección podrá efectuar observaciones a los proyectos de los proponentes durante el período de evaluación, en cuyo caso éstos deberán comprometerse a incorporarlas en su totalidad, mediante un descuento denominado "Carta-compromiso", que le proporcionará la Dirección, en donde se especifiquen las modificaciones que se introducen al proyecto, y se dejará constancia de que ellas no significarán un mayor costo para esta Institución. Este documento se enviará al contratista a más tardar tres días antes del acto de apertura económica de la propuesta, debiendo este último pronunciarse respecto a su aceptación en dicho acto, quedando constancia de ella en el acta respectiva.
+La Carta-compromiso suscrita por el contratista y la Dirección pasará a formar parte integrante del contrato.
+La no aceptación por parte del contratista de la Carta-compromiso será causal para devolver sin abrir el sobre "Propuesta Económica".

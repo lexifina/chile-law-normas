@@ -1,0 +1,3 @@
+ART. 32 Expropiaciones, servidumbres y permisos
+El Fisco sólo efectuará expropiaciones de los terrenos indicados en los planos respectivos y de aquellos que durante el contrato estime absolutamente indispensables para la ejecución de la obra misma, por haber resultado insuficientes los primeros, siendo de cargo del contratista el pago de las indemnizaciones correspondientes a dichas expropiaciones. En estas mismas condiciones se constituirán las servidumbres que se requieran. Las bases administrativas especiales podrán fijar un procedimiento diferente.
+Las adquisiciones o concesiones destinadas a provisión de materiales de construcción y las demás licencias o permisos que se requiera para la ejecución de las obras serán de cargo del contratista.
