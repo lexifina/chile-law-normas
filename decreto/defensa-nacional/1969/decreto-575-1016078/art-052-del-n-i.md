@@ -4,4 +4,4 @@ Para Ayudante de Jefe de Bahía, deberá ser Piloto de la Marina Mercante Nacion
 Para Superintendente Ingeniero, deberá acreditar título de Ingeniero Inspector.
 Para Inspector de Máquinas, deberá acreditar título de Ingeniero Primero.
 Para desempeñarse en las Compañías Pesqueras, como Jefe de Bahía o Ayudante de Jefe de Babia, los Oficiales de Naves Espaciales deberán tener vigente como mínimo, el Título de Patrón de Pesca Costero.
-Toda empresa pesquera con flota de más de tres naves de pesca costera de Alta Mar en el mismo puerto base de operaciones, deberá tener en la Planta permanente del personal de dichos puertos un Jefe de Bahía para la atención de la lista y su personal.
+Toda empresa pesquera con flota de más de tres naves de pesca costera o de Alta Mar en el mismo puerto base de operaciones, deberá tener en la Planta permanente del personal de dichos puertos un Jefe de Bahía para la atención de la flota y su personal.

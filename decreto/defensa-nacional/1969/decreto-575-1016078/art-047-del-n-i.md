@@ -70,7 +70,7 @@ Navieras.
 7) Al Servicio de la Dirección.
 8) Como Dirigentes Sindicales o Consejeros de la
 Caja de Previsión de la Marina Mercante.
-9) Como Jefe de Bahía de las Capitanías.
+9) Como Jefe de Bahía de las Compañías.
 10) Como Ayudantes del Jefe de Bahía.
 11) Como Instructores de la Escuela Naval.
 Este abono será como máximo de 2 anos en total
