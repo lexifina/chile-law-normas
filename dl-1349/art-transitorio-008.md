@@ -1,0 +1,1 @@
+Artículo 8° transitorio.- El Presidente de la República podrá efectuar, a partir de la fecha de publicación del presente decreto ley, los nombramientos de los Consejeros señalados en las letras g) e i) del artículo 4° de este decreto ley, como también el del Vicepresidente Ejecutivo de la Comisión.
