@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda al Joven en Situación de Riesgo, Anastasia", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 27 de marzo y 25 de noviembre de 1996 y 10 de febrero de 1997, otorgadas ante el Notario Público de San Felipe, don Jaime Polloni Contardo.
