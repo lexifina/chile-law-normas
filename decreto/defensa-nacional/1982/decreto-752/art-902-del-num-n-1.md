@@ -1,1 +1,2 @@
 Artículo 902.- En caso de producirse accidente en faenas de buceo el Contratista y/o Supervisor de buceo deberán dar cuenta inmediata a la Autoridad Marítima Local, independientemente de que tomen las acciones necesarias para brindar atención al o los accidentados.
+En el evento que las lesiones producidas en el accidente sean calificadas como grave por el médico tratante o por la Institución hospitalaria respectiva, el buzo sólo podrá reiniciar su actividad de buceo, presentando un certificado médico en los términos indicados en el artículo 801.
