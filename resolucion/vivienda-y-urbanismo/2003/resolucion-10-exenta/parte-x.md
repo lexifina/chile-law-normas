@@ -1,0 +1,2 @@
+Apruébase la prórroga de la postergación de los permisos de subdivisión, loteo o urbanización predial y de construcción en las zonas urbanas señaladas en el decreto exento Nº 1.837 de 26.12.2002 de la I. Municipalidad de Curicó.
+Publíquese de acuerdo lo previene el artículo 1.4.18 Nº 2 de la Ordenanza General de Urbanismo y Construcciones por orden de la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región.
