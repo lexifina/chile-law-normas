@@ -1,0 +1,1 @@
+Artículo 2° : El Director Regional del Servicio Agrícola y Ganadero de la Región de Atacama, podrá disponer, mediante resolución fundada, las modificaciones de las condiciones de medición y obtención de datos, en lo que se refiere a la localización, número y tipo de los equipos de medición de particulados sedimentables del sistema de monitoreo.
