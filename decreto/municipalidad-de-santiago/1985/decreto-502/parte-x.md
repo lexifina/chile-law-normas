@@ -1,0 +1,2 @@
+1º.- Modifícase la Ordenanza Nº 34, de fecha 31 de Diciembre de 1983, sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales, en el sentido de que se reemplaza el inciso segundo de la letra "p" del artículo 14, por el siguiente:
+"Las transferencias de permisos o concesiones de bienes nacionales de uso público, que corresponden a ubicaciones en los sectores III y IV, gozarán de una rebaja del 50% de estos derechos".
