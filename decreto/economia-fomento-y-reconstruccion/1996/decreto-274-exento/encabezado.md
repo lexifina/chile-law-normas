@@ -1,0 +1,8 @@
+ESTABLECE CUOTA GLOBAL ANUAL DE CAPTURA DEL RECURSO LANGOSTINO AMARILLO
+Núm. 274 exento.- Santiago, 29 de noviembre de 1996.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca, en Memorándum Técnico (R. Pesq.) N° 37 de 21 de agosto de 1996; los D.S. N° 97 y N° 787, ambos de 1996, del Ministerio de Economía, Fomento y Reconstrucción; el artículo N° 32 N° 8 de la Constitución Política de la República; la Ley N° 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. N° 5, de 1983; los D.S. N° 654 y N° 2.012, ambos de 1994, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; la comunicación previa de la Subsecretaría de Pesca al Consejo Zonal de Pesca de la V a IX Regiones e Islas Oceánicas.
+Considerando:
+Que el Decreto Supremo N° 787, de 1996, del Ministerio de Economía, Fomento y Reconstrucción, declaró a la unidad de pesquería de la especie Langostino amarillo (Cervimunida johni) en régimen de pesquerías en recuperación.
+Que de acuerdo a lo informado por la Subsecretaría de Pesca, se ha determinado que la abundancia del recurso permite su racional explotación.
+Que de conformidad con lo establecido en el artículo 39 del D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, se requiere de la fijación de una cuota global anual de captura.
+Que se ha comunicado previamente esta medida de conservación al Consejo Zonal de Pesca de la V a la IX Región e Islas Oceánicas.
+D e c r e t o:
