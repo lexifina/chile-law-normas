@@ -1,0 +1,2 @@
+Apruébase los contratos de concesión que se adjuntan, firmado por el suscrito y Sociedad de Transportes Santa Rosa Ltda., correspondientes a los servicios identificados con las denominaciones "Lo Ovalle - Villa Chiloé" con el Nº MB 51, "Lo Ovalle - Lo Herrera" con el Nº MB 52, "Lo Ovalle - Tejas de Chena" con el Nº MB 53, "Lo Ovalle - Sótero de Río" con el Nº MB 54, "Lo Ovalle - El Manzano" con el Nº MB 55 y "Lo Ovalle - Alto Jahuel" con el Nº MB 56.
+Los contratos aludidos se entienden incorporados a la presente resolución.
