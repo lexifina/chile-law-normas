@@ -1,0 +1,1 @@
+Artículo 44.- El Departamento de Obras Marítimas continuará dependiendo del Ministerio de Defensa Nacional, Subsecretaría de Marina; por decreto posterior se resolverá definitivamente sobre el Ministerio o Ministerios de que pasarán a depender sus servicios.
