@@ -1,0 +1,1 @@
+Art. 2.o Los oficiales asimilados que, al entrar en vijencia este decreto-lei, deban acojerse al retiro por razon de edad, tendrán derecho a una pension de retiro correspondiente al 66 por ciento del sueldo asignado a su empleo por la presente lei.
