@@ -1,0 +1,1 @@
+Primero.- Las Entidades Auditoras que certificarán la información de captura por viaje de pesca a que se refiere el artículo 63 de la Ley General de Pesca y Acuicultura, en los términos que señala el artículo 10 de la ley 19.713, serán seleccionadas por licitación pública conforme a las Bases que se aprueban por la presente resolución.
