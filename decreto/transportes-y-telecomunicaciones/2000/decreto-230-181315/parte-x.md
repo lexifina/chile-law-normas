@@ -1,0 +1,3 @@
+Modifícase el D.S. Nº 298/1994 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a agregar al artículo 20 bis los dos incisos finales del siguiente tenor:
+''En el caso de vehículos que transporten más de una sustancia peligrosa, el letrero aludido sólo indicará el nombre genérico CARGA PELIGROSA y el nombre del expedidor.
+No obstante, a los vehículos con estanques para el transporte de carga peligrosa, que cuenten con uno o más logotipos cuyas letras tengan una altura mínima de 20 cm, y que permitan identificar al expedidor o al destinatario de la carga, no se les exigirá el o los letreros antes señalados.''.
