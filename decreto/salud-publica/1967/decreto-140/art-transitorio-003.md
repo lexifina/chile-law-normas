@@ -1,0 +1,2 @@
+Artículo 3°- Se determinará por sorteo cuáles de los Consejeros que sean elegidos para integrar los Consejos Regionales de Iquique, Rancagua y Puerto Montt durarán en sus cargos por un período inicial de dos años y deberán renovarse en consecuencia, en el año 1969.
+Igualmente, se determinará por sorteo cuáles, de entre los Consejeros Generales elegidos por los nuevos Consejos Regionales, durarán dos años en sus cargos, de manera que en 1969 pueda renovarse el Consejo General por parcialidades de diez miembros.
