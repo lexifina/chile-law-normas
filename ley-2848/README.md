@@ -1,0 +1,6 @@
+# Ley 2.848: AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA QUE DESIGNE UNA JUNTA DE TRES ALCALDES A CADA UNO DE LOS TERRITORIOS MUNICIPALES DE CURACAUTIN I GALVARINO PARA QUE FIJE LA FECHA EN QUE DEBEN INICIARSE LOS PROCEDIMIENTOS RELATIVOS A LA FORMACION DE REJISTROS ELECTORALES I FACULTA A LA JUNTA DE ALCALDES DE NUEVA IMPERIAL PARA QUE HAGA LAS INSCRIPCIONES RESPECTIVAS.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23540&idVersion=1914-02-03>
+- Date: 1914-02-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de febrero de 1914 (1914-02-03); publicada en el Diario Oficial el 3 de febrero de 1914, promulgada el 26 de enero de 1914)
+- Text layer: html
+- Units: 2
