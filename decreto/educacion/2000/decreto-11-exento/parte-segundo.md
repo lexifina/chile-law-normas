@@ -1,0 +1,1 @@
+Artículo segundo: La Empresa de Ferrocarriles del Estado podrá usar habitualmente para tránsito ferroviario el Puente declarado Monumento Histórico precedentemente, y realizar las labores normales y habituales de mantención y reparación, sin necesidad de autorización expresa del Consejo de Monumentos Nacionales.
