@@ -1,0 +1,1 @@
+Art. 5.o A partir del año 1929, se consultará en la Ley de Presupuestos una suma equivalente al diez por ciento del total del presupuesto de educación pública, para atender a la aplicación gradual de las disposiciones del presente decreto.
