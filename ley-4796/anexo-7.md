@@ -1,0 +1,31 @@
+TITULO VI De las demasías Art. 67.- La extensión de terreno encerrada por tres o más pertenencias mensuradas, en que no sea posible ubicar otra de la forma y cabida mínima indicadas en el artículo 2.°, constituye una demasía, y accederá, por ministerio de la ley, en el momento de mensurarse la pertenencia que cierre el polígono, a aquella de las colindantes que hubiere sido manifestada primero.
+Art. 68.- La demasía no aumentará el valor de la patente de la pertenencia a que acceda, y formará con ésta un todo indivisible.
+Art. 69.- El minero favorecido podrá anotar al margen del título de mensura de su pertenencia la existencia de la demasía, previo decreto del juez, dado con citación de los colindantes de ella. Al mismo tiempo, archivará el plano respectivo.
+Art. 70.- No habiéndose practicado los trámites a que se refiere el artículo anterior, el minero favorecido perderá su derecho a la demasía cuando caduque el título de cualquiera de las pertenencias que la formaban.
+TITULO VII De la condición jurídica de las pertenencias Art. 71.- La pertenencia es un inmueble distinto y separado del terreno superficial, aunque aquélla y éste pertenezcan a un mismo dueño, y se rige por las mismas leyes que los demás bienes raíces, salvo las disposiciones especiales de este Código.
+Art. 72.- El acta de mensura inscrita constituye el título de propiedad de la pertenencia y da la posesión legal originaria de ella.
+Art. 73.- Se reputan inmuebles accesorios de la pertenencia las construcciones, instalaciones y demás objetos destinados permanentemente por su dueño a la investigación, arranque y extracción de minerales.
+Art. 74.- Las pertenencias no son susceptibles de división material, sino intelectual o de cuota.
+Lo dispuesto en el inciso anterior no regirá para la propiedad salitrera.
+Art. 75.- El tiempo de posesión necesario para ganar por prescripción las pertenencias, será de dos años, en la prescripción ordinaria, y de seis en la extraordinaria, sin distinción en caso alguno entre presentes y ausentes.
+Las suspensiones que la ley acuerda a favor de ciertas personas, tanto en la prescripción adquisitiva como en la extintiva, no se tomarán en cuenta, transcurrido el plazo de seis años.
+Art. 76.- Será válido el contrato de promesa de venta de una pertenencia, o de derechos mineros, que sólo obligue al vendedor, siendo facultativo para el comprador realizar o nó la compraventa.
+Celebrado el contrato de promesa por escritura pública, podrá inscribirse en el Registro de Hipotecas y Gravámenes del Conservador que corresponda; y en tal caso, estará obligado a celebrar el contrato de compraventa prometido, todo aquél a quién se transfiera o transmita la pertenencia o derechos mineros de que se trata.
+En el mismo caso, si, pendiente el contrato de promesa, y sin consentimiento del promitente comprador, se ejecutare un acto o se celebrare un contrato que afecte a la tenencia, posesión o dominio de la cosa prometida, caducará el acto o contrato con relación a ella, una vez realizada la compraventa, si el comprador así lo deseare.
+Art. 77.- No hay rescición por causa de lesión enorme en los contratos de compraventa y de permuta de mina o derechos mineros.
+Art. 78.- En cada departamento o sección de departamento habrá una oficina encargada del Registro Conservatorio de Minas, que se regirá por las disposiciones de un Reglamento especial.
+En ella se llevarán, además del Repertorio, los libros siguientes:
+1.°.- Registro de Descubrimientos;
+2.°.- Registro de Propiedad;
+3.°.- Registro de Hipotecas y Gravámenes; y 4.°.- Registro de Prohibiciones e Interdicciones.
+Art. 79.- Se inscribirán en el primero los decretos de concesión de exploración y las manifestaciones, y las transferencias o transmisiones de derechos que de ellos se deriven; y en el segundo, las actas de mensura y las transferencias y transmisiones de una pertenencia constituída.
+Art. 80.- Se llevará, además, en cada oficina del Conservador un registro especial, que se denominará Registro de Accionistas, en el cual se harán no sólo las anotaciones a que se refiere el artículo 139, inciso 1.°., sino también las transferencias y trasmisiones de acciones de los socios y los gravámenes y prohibiciones que las afecten, por cualquier causa.
+Este Registro será complementado con un indice, que se llevará por orden alfabético de socios y sociedades.
+TITULO VIII De los derechos del minero
+Párrafo I De la extensión del dominio Art. 81.- Desde el momento de la inscripción del pedimento, el descubridor podrá efectuar todos los trabajos necesarios para el reconocimiento de la mina y constitución de su título, y se hará dueño de los minerales que extrajere con motivo de estos trabajos, a excepción de los que la ley reserva al dueño del suelo o al Estado.
+Art. 82.- Mensurada la pertenencia, el concesionario de las substancias a que se refiere el inciso 1°. del artículo 3°.., se hace dueño de todas las demás que encontrare dentro de los límites de su pertenencia, excepto de las comprendidas en el inciso 3°. del artículo 3°. y en el artículo 4°..
+El concesionario de alguna de las substancias a que se refieren los demás incisos del artículo 3°., se hace dueño de todas las substancias no comprendidas en los incisos 1°. y 3°. de dicho artículo y en el artículo 4°., que encontrare dentro de los límites de su pertenencia.
+Art. 83.- En los terrenos ocupados por pertenencias de las substancias a que se refieren los incisos 2.°. y 4.°. del artículo 3°.., podrán constituirse pertenencias para explotar substancias de las referidas en los incisos 1°.. y 3°.. del mismo artículo.
+El primer concesionario no podrá ser perturbado en sus labores con motivo de los trabajos del segundo, y éste deberá entregar a aquél todas las substancias que le pertenezcan y que extrajere con motivo de la explotación.
+Art. 84.- No obstante lo dispuesto en el artículo 82, si un concesionario aprovechare, en explotación separada, substancias que la ley reserva al dueño del suelo, éste tendrá derecho a exigir su entrega, pagando los costos de extracción, mientras las substancias explotadas se encuentren en el terreno.
+Art. 85.- Las aguas procedentes de los trabajos subterráneos de las minas pertenecen a éstas.
