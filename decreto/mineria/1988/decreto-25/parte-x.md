@@ -1,0 +1,4 @@
+1°.- Desígnase a contar desde el 01 de abril de 1988, a don Luis Osvaldo Ramírez Castro (C.I. No.
+5.737.722-4), Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Minería de la Novena Región de la Araucanía, grado 5° de la E.U.S. del Escalafón Directivo de la Secretaría y Administración General del Ministerio de Minería, con sede en la ciudad de Temuco.
+2°.- Impútese el gasto correspondiente al subtítulo 21, ítem 01, asignación 0001, del presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
+3°.- Déjase establecido que con la presente designación, el funcionario antes individualizado deberá rendir fianza para el cumplimiento de sus funciones, situación que será verificada por el Ministerio de Minería, y junto con asumir el cargo en la fecha indicada sin esperar la total tramitación del presente decreto, cesará en el cargo que desempeñaba en la Intendencia Regional de la Novena Región,
