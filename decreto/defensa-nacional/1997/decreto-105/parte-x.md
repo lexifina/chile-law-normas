@@ -1,0 +1,1 @@
+Prorrógase, hasta el 31 de enero de 1999, la designación del Brigadier General (R) Ervaldo Rodríguez Theodor, como integrante del Consejo de la Caja de Previsión de la Defensa Nacional, en calidad de libre designación de S.E. el Presidente de la República.
