@@ -1,0 +1,8 @@
+ESTABLECE CUOTAS GLOBALES ANUALES DE CAPTURA PARA EL RECURSO MERLUZA DEL SUR EN LAS ZONAS DE AGUAS INTERIORES Y PERIODOS QUE INDICA
+Núm. 461.- Santiago, 16 de Agosto de 1993.- Visto: Lo informado por la Subsecretaría de Pesca por Memorándum Técnico del Departamento de Pesquerías N° 188, de 1993; el artículo 32 N° 8 de la Constitución Política del Estado; el Oficio N° 496, de 1993 de la Subsecretaría de Pesca al Consejo Zonal de Pesca de la X y XI Regiones; el Oficio N° 495, de 1993, de la Subsecretaría de Pesca al Consejo Zonal de Pesca de la XII Región; el D.S. N° 445, de 1989, del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. N° 5, de 1983; la Ley General de Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley N° 10.336;
+Considerando:
+Que corresponde al Estado establecer las medidas de conservación y de administración tendientes a una efectiva protección y aprovechamiento integral de los recursos hidrobiológicos.
+Que de acuerdo a los antecedentes técnicos disponibles es necesario regular la tasa de explotación del recurso Merluza del sur (Merluccius australis) en la Pesquería Demersal de Peces en la Zona Sur Austral X, XI y XII Regiones.
+Que es necesario establecer un porcentaje de desembarque de esta especie como fauna acompañante, de acuerdo a lo dispuesto en el artículo 3° del D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Que se ha comunicado esta medida de conservación al Consejo Zonal de la X y XI Regiones y al Consejo Zonal de la XII Región, según se establece en el artículo 3° del D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Decreto:
