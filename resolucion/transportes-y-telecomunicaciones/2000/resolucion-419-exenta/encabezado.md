@@ -1,0 +1,5 @@
+PRORROGA ENTRADA EN VIGENCIA DE LA RESOLUCION Nº118 EXENTA, DE 2000
+(Resolución)
+Núm. 419 exenta.- Santiago, 12 de abril de 2000.- Visto: Lo dispuesto en el artículo 75, inciso 3º, del D.S. 212/92 y el D.S. 6/99, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; y la resolución exenta Nº118/2000 de la Secretaría Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+Considerando: Que efectuada las evaluaciones de rigor, se ha podido establecer que el tiempo inicialmente considerado para la entrada en vigencia en la Región Metropolitana de un sistema obligatorio de identificación para todos los conductores de taxis en sus distintas modalidades ha resultado insuficiente, habida cuenta del número de vehículos involucrados así como de las complejidades propias en la implementación por primera vez de un sistema de estas características, el que además puede requerir eventualmente de algunas correcciones o ajustes que necesitan en consecuencia de un mayor análisis.
+R e s u e l v o:
