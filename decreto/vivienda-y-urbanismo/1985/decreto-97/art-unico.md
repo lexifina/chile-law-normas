@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el DS No. 62, (V. y U.), de 1984, en la siguiente forma:
+a) Reemplázase el artículo 2° por el siguiente:
+"Artículo 2°.- De las viviendas destinadas a la atención individual de postulantes en cada programa anual, los SERVIU, previa autorización de la Secretaría Ministerial respectiva, podrán reservar hasta el equivalente al 5% del número de viviendas de cada conjunto, para atender casos de emergencia habitacional calificada por el Ministerio de Vivienda y Urbanismo, la que se podrá hacer efectiva en uno o más conjuntos habitacionales. Para aplicar el porcentaje antes señalado los decimales iguales o superiores a cinco décimas se aproximarán al entero superior más cercano.";
+b) Intercálase en el inciso final del artículo 9°, agregado por DS No. 107, (V. y U.), de 1984, entre el vocablo "socioeconómicos" y la forma verbal "definidos", la expresión "más bajos".
