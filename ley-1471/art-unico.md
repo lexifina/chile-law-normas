@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de trescientos ochenta i cinco mil pesos ($ 385,000) en adquirir el Ferrocarril de Tongoi a Trapiche i el ramal a Tamaya, con el material rodante, propiedades raices i bienes muebles con que ha sido adjudicado al Banco Chileno Garantizador de Valores.
