@@ -1,0 +1,1 @@
+Artículo 2.o Para efectuar las primeras calificaciones del personal no regirán las fechas a que se refiere el Título X, pero ellas, en todo caso, deberán quedar resueltas antes del 1.o de Enero de 1941.

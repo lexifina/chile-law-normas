@@ -1,0 +1,1 @@
+Artículo 1.o No obstante lo dispuesto en el artículo 4.o, los actuales sargentos primeros que se encontraren por resolución interna de la Dirección General de Prisiones graduados a oficiales, podrán ascender a los cargos de oficiales si comprobaren figurar a lo menos en la lista N.o 2 y contaren con instrucción equivalente a 2.o año de Humanidades.
