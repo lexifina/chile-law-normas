@@ -1,0 +1,4 @@
+LEY NUM. 18.181
+MODIFICA DISPOSICIONES QUE INDICA DEL CODIGO ORGANICO DE TRIBUNALES, DEL CODIGO DE PROCEDIMIENTO CIVIL Y DEL CODIGO TRIBUTARIO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
