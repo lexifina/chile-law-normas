@@ -1,0 +1,1 @@
+Artículo tercero: Los estudios y anteproyectos de ley a que se refiere el artículo primero del presente decreto, deberán ser propuestos por la Comisión, al Presidente de la República, a más tardar el 31 de Diciembre de 1987, sin perjuicio de los informes parciales de los avances logrados que deberán elevarse al Jefe del Estado cada dos meses.
