@@ -1,0 +1,4 @@
+OTORGA RECONOCIMIENTO OFICIAL A ESCUELA DE CONDUCTORES PROFESIONALES DEL NORTE
+(Resolución)
+Núm. 91 exenta.- Antofagasta, 23 de agosto de 1999.- Visto: Lo dispuesto en el artículo 31 D de la ley 18.290; el artículo 6º del D.S. 251 de 6 de noviembre de 1998, del Ministerio de Transportes y Telecomunicaciones, que establece el Reglamento para las Escuelas de Conductores Profesionales; la resolución Nº 249, de 19 de diciembre de 1997, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la solicitud de la Escuela de Conductores Profesionales del Norte Limitada, de 17 de marzo de 1998, en la cual pide el reconocimiento Oficial de la Escuela para impartir cursos conducentes a la obtención de Licencia Profesional Clase A-1, A-2 y A-4; y los arts. 31 A, 31 B y 31 C de la ley 18.290,
+R e s u e l v o:
