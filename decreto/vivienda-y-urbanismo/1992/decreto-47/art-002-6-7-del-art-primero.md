@@ -1,4 +1,4 @@
 Artículo 2.6.7. No obstante lo dispuesto en el artículo anterior, los Conjuntos Armónicos deberán cumplir con las siguientes exigencias:
 1. Respecto de las propiedades colindantes y vecinas, respetar las normas sobre distanciamientos y rasantes contenidas en el artículo 2.6.3. de la presente Ordenanza o en los Planes Reguladores Comunales si estas últimas fueren más restrictivas, sin perjuicio de lo dispuesto en el artículo 2.6.10. de esta Ordenanza.
 2. Cumplir con las exigencias de áreas unitarias de estacionamiento que se establecen en los artículos 2.4.1., 2.4.2 y 2.4.3. de esta Ordenanza.
-3. Respetar los espacios de uso público, los anchos de calles y los antejardines previstos en el respectivo Plan Regulador Comunal.
+3. Respetar los usos de suelo, densidades de población, espacios de uso público y anchos de vías con sus respectivos antejardines, fijados en el correspondiente Plan Regulador Comunal. Si éste no los indica expresamente, se entenderá que son libres, sin perjuicio de cumplir con las disposiciones generales de esta Ordenanza, entre otras, las referidas a cesiones gratuitas y vialidad, contenidas en los capítulos 2 y 3 del presente Título 2.
