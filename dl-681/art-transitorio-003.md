@@ -1,0 +1,1 @@
+Artículo 3°- El Ministerio de Hacienda suplementará el ítem 33 transferencias al Sector Privado del Presupuesto del Ministerio de Educación en el caso de que la cantidad contemplada en él sea insuficiente para atender los gastos que irrogue el otorgamiento de los Premios Nacionales de Literatura, Historia y Arte que se concedan durante el año 1974.
