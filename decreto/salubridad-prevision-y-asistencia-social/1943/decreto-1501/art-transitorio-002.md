@@ -1,0 +1,3 @@
+Art. 2.° El Comité organizador del Colegio de Farmacéuticos a que se refiere el artículo transitorio de la ley 7,205 procederá a designar, oportunamente, comisiones de tres farmacéuticos en las ciudades señaladas en el artículo 4.° de la misma ley.
+Estas comisiones deberán formar el registro de los farmacéuticos de las respectivas jurisdicciones y a fijar las fechas de elecciones de los Consejos Regionales dentro del plazo de quince días.
+Vencido este plazo, hará tres publicaciones en un diario de la localidad anunciando la fecha de la elección y al mismo tiempo enviará carta certificada a cada uno de los farmacéuticos de la jurisdicción, en la cual, además, de indicar la fecha de ella, detallará las instrucciones correspondientes.
