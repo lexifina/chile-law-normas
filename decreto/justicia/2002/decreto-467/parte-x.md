@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Hispanoamericana", la que también podrá usar la sigla "Corporación Hispanoamericana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 12 de abril de 2001 y 18 de abril de 2002, ambas otorgadas ante Notario Público de Santiago, don Jaime Morandé Orrego.
