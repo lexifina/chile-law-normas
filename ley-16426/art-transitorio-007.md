@@ -1,0 +1,1 @@
+Artículo 7°.- No obstante lo dispuesto en el artículo 9° del DFL. número 240, de 1960, "Línea Aérea Nacional Chile" podrá efectuar, durante el lapso de dos años, el transporte de pasajeros y de carga a que dicho precepto se refiere en aeronaves extranjeras sobre las cuales haya adquirido o adquiera derecho de uso o goce por arrendamiento.
