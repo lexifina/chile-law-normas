@@ -1,0 +1,1 @@
+Elíminase el signo "%" y reemplázase por las palabras "de una", en todos los Derechos por Concesiones, Permisos y Servicios, estipulados en el Decreto Exento N° 12, de fecha 27 de Enero de 1987, publicado en el DO de 31.01.87, Con excepción de los Derechos relacionados con la Ley General de Urbanismo y Construcciones fijados en el art. 15°, del mencionado Decreto Exento.
