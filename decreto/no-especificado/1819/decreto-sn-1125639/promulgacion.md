@@ -1,0 +1,1 @@
+Insértese en la Gazeta Ministerial su nota i este decreto para su satisfaccion. Se nombra por sucesor del renunciante en clase de interino a D. Bernardo de Iriarte, capitan de caballería graduado de sarjento-mayor. Estiéndasele el correspondiente despacho.- O'Higgins.- Echeverría.
