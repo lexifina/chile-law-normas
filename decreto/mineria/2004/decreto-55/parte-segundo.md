@@ -1,0 +1,1 @@
+Artículo segundo: El concesionario se obliga, para el período de prórroga, a dar cumplimiento a las disposiciones de la ley Nº19.657, en particular al deber de informar anualmente, en el mes de marzo, respecto a las inversiones realizadas y al avance de los trabajos comprometidos en el decreto supremo que otorgó la concesión de exploración.
