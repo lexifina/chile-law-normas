@@ -1,1 +1,0 @@
-Artículo primero: Desígnase, a contar de esta fecha, como Secretario Abogado del Consejo de Calificación Cinematográfica a doña Perla Azucena Fontecilla Fontecilla, Profesional Escalafón Asesoría y Gestión Organizacional-Abogado, grado 5 EUR, de la planta de Subsecretaría de Educación.
