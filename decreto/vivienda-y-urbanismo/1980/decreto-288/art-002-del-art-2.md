@@ -1,0 +1,2 @@
+Art. 2. El Plan Regulador.
+Es un instrumento constituido por un conjunto de normas sobre adecuadas condiciones de higiene y seguridad en los edificios y espacios urbanos, de comodidad en la relación de las funciones entre las zonas de habitación, trabajo, equipamiento y recreación; de estética urbana y equilibrio entre la naturaleza y las construcciones, entre los valores existentes y las ejecuciones futuras, entre la conservación y el desarrollo del medio ambiente rural y urbano.
