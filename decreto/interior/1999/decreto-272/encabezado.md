@@ -1,0 +1,7 @@
+CONCEDE PENSION POR GRACIA A LAS PERSONAS QUE INDICA
+Santiago, 29 de enero de 1999.- Hoy se decretó lo que sigue:
+Núm. 272.- Visto: Lo dispuesto en el Art. 32 Nº 13, de la Constitución Política de la República de Chile, en la ley Nº 18.056, el Informe favorable emitido en reunión de fecha 7 de enero de 1999, de la Comisión Especial, creada por decreto supremo Nº 1928, de 1981, de Interior, y
+Considerando:
+Que las siguientes personas: Luis Humberto Catalán Tobar, Oscar Hernán Celis Araya, José Segundo Galindo Aguas, Manuel Antonio Gallardo Vargas, Gladys del Tránsito Gómez Flores, Eliana Rosa Martínez Cancino, Rosa Bernarda Muñoz Garrido, Inés Gloria Muñoz Weber, Luis Omar Pérez Córdova, Juan Omar Silva Rodríguez, José Otelo Soto Oyarzún, Freddy Patricio Vergara Jélvez, Ismael Vegas Cisternas, Hernán Vidal Mayorga, se encuentran en la situación prevista en el Art. 2º, letra c), de la ley Nº 18.056.
+Que las siguientes personas: Paulino Ernesto Campbell Carvallo, Marcelo Andrés Bravo Muñoz, Oscar Antonio Bravo Muñoz, Guillermo Antonio Bruce Bascuñán, José Cristóbal García Rodríguez, Marina Pía García Rodríguez, Xavier Andrés García Rodríguez, Alexa Andrea Muñoz Peña, Fabio Leonel Antonio Muñoz Peña, Karen Valeska Muñoz Peña, Daniela Nicol Romero Vegas, Leonor Eduvijes Vera Ibacache, Patricio Eduardo Vera Ibacache, se encuentran en la situación prevista por el Art. 6º, de la ley Nº 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere.
+D e c r e t o:
