@@ -1,0 +1,3 @@
+Artículo Segundo: Apruébanse las modificaciones introducidas en los artículos: 1º y 3º de los Estatutos de las siguientes Juntas de Vecinos.:
+- "Villa San Ricardo", Unidad Vecinal Nº 11, (ex 45), de la Comuna de La Pintana (ex-La Granja), aprobada por Decreto Supremo de Interior Nº 307 de 1984, y publicada en el Diario Oficial Nº 31.879, de 1984, Expediente 4.901/84, Región Metropolitana.
+- "Villa Cañada Norte", Unidad Vecinal Nº 16 (ex-53), de la Comuna de Lo Prado (ex-Pudahuel), aprobada por Decreto Supremo de Interior Nº 879 de 1982, y publicada en el Diario Oficial Nº 31.343 de 1982, Expediente 3.840/82, Región Metropolitana.
