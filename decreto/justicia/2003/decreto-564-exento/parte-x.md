@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Nacional de Directores de Control Municipal de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de julio de 2001 y 30 de abril de 2003, otorgadas ante el Notario Público de Santiago don Luis Poza Maldonado.
