@@ -1,0 +1,4 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE SE INDICAN
+(Resolución)
+Núm. 1.191 exenta.- Santiago, 29 de julio de 1998.- Vistos y considerando: El DFL Nº 10 de 1981, de Telecomunicaciones, el decreto de Interior Nº 1.082 de 1971, las resoluciones exentas Nº 1.279 de 1984 y Nº 586 de 1990, ambas de esta entidad, la resolución Nº 520 de 1996, de la Contraloría General de la República, el acuerdo de Directorio Nº 114/97, que aprobó el Programa de las Emisiones Postales para el año 1998 y entre otras, la serie postal extraordinaria, ''1998 Año Internacional del Océano''; y en uso de las atribuciones que me confieren las resoluciones Nº 233 de 1994 y Nº 1.861 de 1995 de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n
