@@ -1,0 +1,1 @@
+Artículo 36º.- Las infracciones a la presente ordenanza serán sancionadas con multas que irán desde 1/2 Unidad Tributaria Mensual hasta 10 Unidades Tributarias Mensuales, correspondiendo su conocimiento al Juez de Policía Local, previa denuncia de particulares afectados, de Carabineros o Inspectores Municipales, sin perjuicio de las sanciones establecidas en el Código Sanitario.
