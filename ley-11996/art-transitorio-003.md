@@ -1,0 +1,1 @@
+Artículo 3.o Los pagos hechos por los importadores les permitirán revalidar sus inscripciones en los Registros del Consejo Nacional de Comercio Exterior por la sola presentación del comprobante de pago, salvo que la eliminación de dicho Registro obedezca a razones distintas de la falta de pago de ese impuesto.
