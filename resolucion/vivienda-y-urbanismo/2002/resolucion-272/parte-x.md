@@ -1,0 +1,4 @@
+1º Apruébanse las Bases del Premio Nacional de Urbanismo, a que se refiere el considerando c) precedente, las cuales se acompañan y se entenderán formar parte integrante de la presente resolución.
+2º Mediante resoluciones del Ministro de Vivienda y Urbanismo se contratarán los servicios personales que presten los integrantes del jurado. Tratándose de funcionarios de la Administración del Estado sólo serán remunerados si dicha actividad no corresponde a funciones propias de su cargo.
+3º El gasto que demande el cumplimiento de lo dispuesto en la presente resolución se imputará al Subtítulo 25 Item 31 Asignación 006 del presupuesto vigente de la Subsecretaría de Vivienda y Urbanismo.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
