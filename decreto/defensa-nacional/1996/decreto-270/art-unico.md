@@ -67,7 +67,8 @@ Avión:
 Aeronave más pesada que el aire, propulsada mecánicamente, que debe su sustentación en vuelo principalmente a reacciones aerodinámicas ejercidas sobre superficies que permanecen fijas en determinadas condiciones de vuelo.
 Avión tipo II:
 Avión cuyo peso máximo de despegue es superior a 5700 Kg. (12500 lb.)
-Avión tipo I: Avión cuyo peso máximo de despegue es inferior a 5700 Kg. (12500 lb.)
+Avión tipo I:
+Avión cuyo peso máximo de despegue es inferior a 5700 Kg. (12500 lb.)
 Aviónica:
 Expresión que designa todo dispositivo electrónico y su parte eléctrica utilizado a bordo de las aeronaves. Incluye las instalaciones de radio, los mandos de vuelo automáticos y los sistemas de instrumentos.
 Categoría:
@@ -133,7 +134,8 @@ b. Registros del cumplimiento del plan de reemplazo de componentes
 c. Registro Control de Modificaciones e Inspecciones mandatorias (MIM)
 d. Registro de alteraciones y reparaciones mayores
 e. Peso y balance actualizado
-f. Bitácoras de la aeronave, motores y hélices. Reparación:
+f. Bitácoras de la aeronave, motores y hélices.
+Reparación:
 Cualquier trabajo técnico aeronáutico, que no sea de mantención rutinaria, necesaria para restaurar las condiciones para la operación segura de una aeronave, motor de aeronave, hélice, componente o accesorio, incluyendo el refuerzo o reemplazo de partes dañadas o deterioradas.
 Reparación mayor:
 a.- Una reparación que si no es hecha correctamente podría afectar la resistencia estructural, la performance, las características de vuelo, la operación del motor y cualquier otra cualidad que afecte la aeronavegabilidad.
@@ -211,7 +213,7 @@ Las Especificaciones de Aeronavegabilidad vigentes y obligatorias en la Repúbli
 2.1.5 Para giroaviones categoría transporte, el CFR Título 14, Parte 29, "Estándares de aeronavegabilidad de giroaviones categoría transporte, (Airworthiness Standards Transport Category Rotorcrafts)" de la FAA.
 2.1.6 DEROGADO
 2.1.7 Para motores de aviación, el CFR Título 14, Part 33, "Estándares de aeronavegabilidad de motores de aviación, (Airworthiness Standards Aircraft Engines)" de la FAA.
-2.1.8 Para hélices de aviación, el CFR Título 14, Part 35, "Estándares de aeronavegabilidad de hélices, (Airworthiness Standards Propellers)" de la FAA.
+2.1.8 DEROGADO
 2.1.9 Para los procedimientos de certificación y fabricación de productos aeronáuticos, partes y componentes, el CFR Título 14, Part 21, "Procedimientos de certificación para productos y partes, (Certification Procedures For Products And Parts)" de la FAA.
 2.2 Excepciones a las Especificaciones Nacionales
 2.2.1 No serán aplicables las especificaciones mencionadas en el párrafo 2.1 anterior, a las siguientes aeronaves:
