@@ -1,0 +1,1 @@
+Artículo 40º.- Los Prácticos de la Armada tendrán derecho a computar el tiempo servido en la Marina Mercante Nacional, con anterioridad a su ingreso a la Armada, para enterar el mínimo de 15 ó 20 años de servicios efectivos en la Institución para tener derecho a gozar de pensión de retiro.
