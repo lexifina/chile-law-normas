@@ -1,0 +1,6 @@
+MODIFICA DECRETOS N°s. 42 DE 1986 Y 1.876 DE 1995
+Núm. 494.- Santiago, 19 de julio de 1999.- Visto: Lo dispuesto en el artículo 102, inciso segundo, del Código Sanitario; decreto con fuerza de ley N°725, de 1968, del Ministerio de Salud; en los artículos 4°, 6°, 16, 35 y 37, letra b) N°3, del decreto ley N°2.763, de 1979, que reorganiza el Ministerio de Salud y crea los Servicios de Salud, el Fondo Nacional de Salud, el Instituto de Salud Pública de Chile y la Central de Abastecimiento del Sistema Nacional de Servicios de Salud; en el decreto supremo N°42, de 1986, del Ministerio de Salud, que aprueba el Reglamento Orgánico de los Servicios de Salud, y en el decreto supremo N°1.876, de 1995, de la misma Secretaría de Estado, que aprueba el Sistema Nacional de Control de Productos Farmacéuticos, Alimentos de Uso Médico y Cosméticos.
+Considerando:
+La necesidad de constituir en los Servicios de Salud y en sus hospitales, Comités de Evaluación Etico-Científicos, destinados a pronunciarse acerca de las investigaciones clínicas a realizarse con seres humanos, con la utilización de medicamentos que deben ser autorizados provisionalmente para su uso sin registro previo, por el Instituto de Salud Pública; y
+Teniendo presente: Las facultades que me confiere el artículo 32 N°8 de la Constitución Política del Estado, dicto el siguiente
+D e c r e t o:
