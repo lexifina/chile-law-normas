@@ -1,3 +1,0 @@
-AUTORIZA A LA POLLA CHILENA DE BENEFICENCIA PARA EFECTUAR UN SORTEO ANUAL EXTRAORDINARIO PARA LOS FINES QUE INDICA
-Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
-Proyecto de ley:
