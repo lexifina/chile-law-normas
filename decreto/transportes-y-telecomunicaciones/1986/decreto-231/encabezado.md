@@ -1,3 +1,0 @@
-APRUEBA SISTEMA TARIFARIO PARA LOS SERVICIOS DE LA EMPRESA DE CORREOS DE CHILE Y FIJA VALORES QUE INDICA
-Núm. 231.- Santiago, 03 de Diciembre de 1986.- Vistos y considerando: El DFL Nº 10 de 1981, de Telecomunicaciones que establece que la Empresa de Correos de Chile es la sucesora del Ex-Servicio de Correos y Telégrafos en las materias relativas a la actividad postal, la Ley Nº 18.084, que aprueba los acuerdos internacionales suscritos por Chile, contenidos en las Actas del XVIII Congreso de la Unión Postal Universal celebrado en Río de Janeiro, Brasil, el año 1979; el artículo 60 del Decreto de Interior Nº 5.037, de 1960, que fijó él texto refundido de la Ley Orgánica del Ex-Servicio de Correos y Telégrafos y lo informado por la señalada Empresa.
-Decreto:
