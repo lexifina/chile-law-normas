@@ -1,0 +1,1 @@
+I. Modifícase la concesión de servicio limitado de televisión en la banda de 2,6 GHz., otorgada a Telecomunicaciones Hípicas y Deportivas Viña del Mar S.A., para las ciudades de Valparaíso y Viña del Mar, V Región, mediante Resolución No. 19, de 1991, en el sentido de ampliar por 1 año el inicio de servicio, contado desde la fecha de la resolución que autorice la modificación.
