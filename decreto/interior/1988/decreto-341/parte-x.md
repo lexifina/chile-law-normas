@@ -1,0 +1,1 @@
+Sustitúyese el Decreto No. 17, de 06 de Enero de 1988, de Interior, en el sentido que la renuncia del señor Lorenzo Rueda Chocan a su cargo de Alcalde de la Municipalidad de Cochrane, que por este acto se acepta, es no voluntaria.
