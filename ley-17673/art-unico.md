@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Miguel Edgardo Aguirre Argomedo, a don Luis Alberto Cari Liberona, a don Luis Oliver Courbis Vega y a don Juan Carlos Emilio Tiznado Gay, por los hechos que son materia de la causa criminal N.o 38.429, seguida ante el Juzgado de Letras de San Bernardo.".
