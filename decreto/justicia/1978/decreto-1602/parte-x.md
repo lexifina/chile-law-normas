@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación de Señoras y Montepiadas de Oficiales de la Armada en Retiro", "ASOMAR", con domicilio en la provincia de Valparaíso, Quinta Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 6 de Octubre de 1976 y 6 de Octubre de 1978, otorgadas ante los notarios públicos de Valparaíso don Alfonso Díaz Sangüeza y don Julio Lavín Ahumada, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
