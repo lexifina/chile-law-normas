@@ -1,1 +1,1 @@
-Artículo 46 bis.- Para enterar el saldo de precio de la vivienda el postulante podrá solicitar a una entidad crediticia un crédito hipotecario o un mutuo hipotecario endosable, expresados en Unidades de Fomento, en las condiciones que señala el artículo 21 bis del presente reglamento.
+Artículo 46 bis.- DEROGADO
