@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Sociedad Protectora de la Infancia de Santiago una subvencion estraordinaria de sesenta mil pesos para continuar la construccion de los edificios destinados a la instalacion de sus servicios.
