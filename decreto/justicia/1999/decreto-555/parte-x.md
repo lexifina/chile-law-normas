@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Iglesia Evangélica del Reino de Dios'', con domicilio en la provincia de Cautín, IX Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de febrero de 1996, 10 de febrero, y 26 de mayo de 1997, y 9 de octubre de 1998, todas otorgadas en la Notaría Pública de Temuco, de don René Ramírez Molina.
