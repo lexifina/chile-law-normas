@@ -1,0 +1,1 @@
+Artículo primero.- Renuévase, por un período de dos (2) años, a contar de esta fecha, el nombramiento de don Kurt Kandora Bustos, RUT 4.101.554-3, Ingeniero Civil en Minas, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el señor Presidente de la República.
