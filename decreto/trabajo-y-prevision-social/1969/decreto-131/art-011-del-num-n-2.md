@@ -1,0 +1,1 @@
+Artículo 11º.- El préstamo que se conceda, quedará depositado en la Institución de Previsión respectiva, y las sumas que corresponda pagar se cursarán contra estados de pago, con el visto bueno señalado en el artículo anterior y además la aprobación de la Cooperativa.
