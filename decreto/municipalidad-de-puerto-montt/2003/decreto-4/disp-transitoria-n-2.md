@@ -1,0 +1,1 @@
+2º La gratuidad señalada en el artículo 7º de la presente Ordenanza, se restringe a dos mascotas por grupo familiar. El valor por sobre dos animales para la primera inscripción, será de 5% de una U.T.M. por cada animal adicional, monto que podrá ser susceptible de rebaja en casos justificados.
