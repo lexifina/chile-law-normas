@@ -1,0 +1,1 @@
+Artículo séptimo.- Facúltase al Presidente de la República para dictar un decreto con fuerza de ley con el objeto de refundir, coordinar y sistematizar el texto del decreto con fuerza de ley Nº 382, de 1988, del Ministerio de Obras Públicas; del decreto con fuerza de ley Nº 70, de 1988, del Ministerio de Obras Públicas, y de la ley Nº 18.902.
