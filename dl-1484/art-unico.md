@@ -1,0 +1,1 @@
+"Articulo único.- Apruébase el Convenio de Cooperación Económica y Técnica entre el Gobierno de la República de Chile, y el Gobierno de la República Popular China, suscrito en Pekín, con fecha 8 de junio de 1972".
