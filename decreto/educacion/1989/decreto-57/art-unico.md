@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Iglesia Parroquial "Nuestra Señora de la Divina Providencia", con su casa parroquial y sus construcciones adyacentes, ubicada en Avenida Providencia N° 1619, comuna de Providencia, provincia de Santiago, Región Metropolitana.
