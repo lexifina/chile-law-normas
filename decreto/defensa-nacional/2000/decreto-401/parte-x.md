@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 1 de agosto de 2000, la renuncia a su cargo de Director de Previsión (grado 3), de la E.U.S., de la Dirección de Previsión de Carabineros de Chile, presentada por el señor General (R) de Carabineros don Luis Jorge Sueyras Moore (RUN Nº 4.838.485-4), en el carácter de no voluntaria.
