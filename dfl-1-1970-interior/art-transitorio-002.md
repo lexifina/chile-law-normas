@@ -1,0 +1,1 @@
+Artículo 2.o transitorio.- La primera diferencia que, por concepto de aumento de remuneraciones y pensiones de retiro y montepío, se origine por aplicación del presente decreto con fuerza de ley, se descontará en seis cuotas mensuales iguales a contar desde el día 1.o de Enero de 1970.
