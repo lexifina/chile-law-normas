@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Cultural Básico entre el Gobierno de la República de Chile y el Gobierno de la República Arabe Siria, suscrito el 15 de febrero de 1990; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
