@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de veinte mil pesos en las planos i presupuestos de un nuevo ferrocarril que una las ciudades de Santiago i Valparaiso.
