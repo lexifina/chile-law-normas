@@ -1,0 +1,1 @@
+Artículo segundo: Los patrones nacionales de medición señalados en el artículo precedente serán custodiados y administrados por la sociedad denominada "Dictuc S.A.", en virtud del convenio referido en los considerandos de este decreto.
