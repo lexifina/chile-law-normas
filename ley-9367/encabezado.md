@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS DE INTERNACION, DE ESTADISTICA, ETC., A LOS ARTICULOS QUE SEÑALA, DESTINADOS AL CUERPO DE BOMBEROS DE VALDIVIA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
