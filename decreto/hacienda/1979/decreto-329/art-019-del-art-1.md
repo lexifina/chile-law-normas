@@ -1,0 +1,1 @@
+Artículo 19°.- El personal que ingrese al Servicio en el último grado del respectivo escalafón, se considerará como a contrata durante el primer año. En el transcurso de este período por decreto o resolución la autoridad que lo designó podrá poner término a sus funciones.
