@@ -1,27 +1,28 @@
-ARTICULO TERCERO.- Fíjase la siguiente Planta de Personal afecto a la ley número 15.076, del Servicio de Salud: Magallanes:
+ARTICULO TERCERO._ Fíjase la siguiente Planta de Personal afecto a la ley número 15.076, del Servicio de Salud: Magallanes:
 -------------------------------------------------------
-Denominación Horas semanales Número de cargos
+Denominación Horas Número
+semanales de cargos
 -------------------------------------------------------
 A MEDICOS CIRUJANOS
-Médico Cirujano___ -- 28 12
-Médico Cirujano___ 22 -- 12
-Médico Cirujano___ 33 -- 13
-----
+Médico Cirujano _ _ _ _ _ _28 12
+Médico Cirujano _ _ _ _ _ 22- 12
+Médico Cirujano _ _ _ _ _ 33- 13
+---
 37
 B ODONTOLOGOS
-Odontólogo________ 22 -- 18
-Odontólogo________ 33 -- 4
-Odontólogo________ 44 -- 1
-----
+Odontólogo_ _ _ _ _ _ _ _ 22- 18
+Odontólogo_ _ _ _ _ _ _ _ 33- 4
+Odontólogo_ _ _ _ _ _ _ _ 44- 1
+---
 23
 C QUIMICOS FARMACEUTICOS
-Químico Farmacéutico 44 -- 1
+Químico Farmacéutico _ _ 44- 1
 ---
 1
 D BIOQUIMICOS
-Bioquímico__________ 33 -- 1
+Bioquímico_ _ _ _ _ _ _ _ 33- 1
 ---
 1
-----
-TOTAL CARGOS________ 62
+---
+TOTAL CARGOS 62
 -------------------------------------------------------
