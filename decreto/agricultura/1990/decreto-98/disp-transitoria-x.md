@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones dispuestas en los números 1, 8 y 9 de este decreto entrarán en vigencia 60 días después de su publicación en el Diario Oficial.
+Los distribuidores y establecimientos de expendio a público podrán comercializar los productos a que se refieren las disposiciones señaladas en el inciso anterior, que tengan una rotulación distinta a la indicada en tales normas, siempre que acrediten, con la correspondiente factura, que fueron adquiridos con anterioridad a la entrada en vigencia de las mismas.
