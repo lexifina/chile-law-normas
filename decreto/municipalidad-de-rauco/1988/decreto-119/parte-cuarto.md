@@ -1,0 +1,1 @@
+Artículo Cuarto: Los servicios efectuados para cualquier trámite que no sea el otorgamiento de Permiso de Circulación pagarán los siguientes derechos: a) Verificación del No. de motor, clasificaciones y otros afines, incluido el certificado correspondiente10% UTM
