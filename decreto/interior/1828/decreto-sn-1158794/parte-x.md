@@ -1,0 +1,1 @@
+Atendiendo a lo expuesto por el Intendente de la provincia de Santiago, el Gobierno viene en admitirle la renuncia de aquel destino, quedando plenamente satisfecho de su buena comportacion y desempeño en el tiempo que lo ha servido.
