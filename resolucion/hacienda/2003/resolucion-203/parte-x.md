@@ -1,0 +1,1 @@
+Rectíficase el Considerando primero del decreto supremo de Hacienda Nº 628, de 24 de julio de 2003, publicado en la edición Nº 37.726 del Diario Oficial, de fecha 3 de diciembre de 2003, en el sentido de que el número de la ley que allí se cita es "19.840" y no "19.480".
