@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Luis Ribalta Puig, Ministro del Trabajo y Previsión Social, subrogante.- Francisco Herrera Latoja, General de Brigada Aérea (R), Ministro de Salud Pública.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Humberto Pizarro Biron, Subsecretario de Previsión Social.
