@@ -1,0 +1,1 @@
+Artículo 2°- Declárase ajustado a derecho el pago de la nivelación de quinquenios efectuado en el año 1971 por la Caja de Previsión de la Defensa Nacional, en cumplimiento de la resolución adoptada por su Consejo Directivo en sesión de fecha 9 de Septiembre de 1971 y, en consecuencia, bien invertidos los fondos destinados a dicho objeto.
