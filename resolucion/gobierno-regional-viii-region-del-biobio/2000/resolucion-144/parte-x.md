@@ -1,0 +1,4 @@
+1.- Apruébase el "Plan Seccional Ribera Norte del Bío Bío - Comuna de Concepción", de conformidad a la Memoria Explicativa; Informe de Factibilidad de Agua Potable.
+Alcantarillado - Aguas Lluvias; Ordenanza Local y de Planos Láminas 7-8-9 y 10, confeccionados escala 1:2000, documentos que se acompañan y que se aprueban por la presente resolución.
+2.- Archívese los planos Láminas 7-8-9 y 10 que se refieren al Plan Seccional Ribera Norte - Comuna de Concepción en el Conservador de Bienes Raíces de esta ciudad, todo ello conforme a lo dispuesto en los artículos 45 inciso 1º de la Ley General de Urbanismo y Construcciones y artículos 2.1.7. y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones;
+3.- Publíquese la presente resolución y la Ordenanza Local pertinente en el Diario Oficial de la República y un extracto de ambos documentos en algún diario de mayor circulación de la comuna.
