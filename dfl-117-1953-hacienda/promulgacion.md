@@ -1,1 +1,1 @@
-Tómese razón, regístrese, comuníquese y publíquese.- CARLOS IBAÑEZ DEL CAMPO.- L. Moreno G.- Juan B. Rossetti.- Dr. Eugenio Suárez.
+Tómese razón, regístrese, comuníquese y publíquese.- CARLOS IBAÑEZ DEL CAMPO.- Leandro Moreno.- Juan B. Rossetti.- Eugenio Suárez.
