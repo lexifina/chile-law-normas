@@ -1,0 +1,1 @@
+Fíjase en la XII Región la siguiente distribución para 107 viviendas básicas construidas en la comuna que se señala: Comuna de Punta Arenas Para atender a postulación individualidad 14 Unidades Para atender a postulación colectiva 93 Unidades Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
