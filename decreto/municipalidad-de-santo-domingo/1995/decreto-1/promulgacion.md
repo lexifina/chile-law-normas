@@ -1,0 +1,1 @@
+Segundo: Anótese, comuníquese y publíquese en el Diario Oficial e infórmese a la Intendencia Regional y a las dependencias Municipales. Fernando Rodríguez Vicuña, Alcalde.- Renzzo Rojas Troncoso, Secretario Municipal.
