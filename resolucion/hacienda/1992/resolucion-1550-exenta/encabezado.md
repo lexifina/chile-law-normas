@@ -1,0 +1,7 @@
+AUTORIZA A LOS FUNCIONARIOS QUE INDICA PARA CONOCER Y RESOLVER DENUNCIOS DE INFRACCIONES EN LOS CASOS QUE SEÑALA
+Santiago, 1 de Abril de 1992.- Hoy se ha resuelto lo que sigue:
+Núm. 1550 exenta.- Vistos: lo dispuesto en los artículos 6°, letra B N° 7, 116 y 165 N° 8.o del Código Tributario, en el artículo 20 de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo 1° del D.F.L. N° 7 del Ministerio de Hacienda, de 15 de Octubre de 1980, y en la resolución N° 1149 de fecha 23 de Marzo de 1992, del señor Director del Servicio, y Considerando:
+1.- Que los artículos 6°, letra B N° 7, 116 y 165 N° 8 del Código Tributario y 20 de la Ley Orgánica del Servicio de Impuestos Internos facultan a los Directores Regionales para autorizar a funcionarios de su dependencia, para resolver determinadas materias o para hacer uso de alguna de sus atribuciones, aún de las de su exclusiva competencia, debiendo obrar en esta materia de acuerdo a las instrucciones impartidas por el Director.
+2.- Que. la Resolución N° Ex 1149 de fecha 23.03.92 del señor Director del Servicio, me autoriza para delegar en el Jefe del Departamento Regional Jurídico y en el Jefe de la Unidad de Melipilla, las facultades para conocer y resolver las denuncias de determinadas infracciones tributarias y para condonar las multas que les corresponda aplicar.
+3.- Que, es necesario establecer normas que permitan la pronta y expedita tramitación y resolución de las denuncias señalas.
+Resuelvo:
