@@ -1,0 +1,2 @@
+Artículo Unico Transitorio.- El presente Reglamento entrará en vigencia el 1º de Enero de 1983. Sin embargo, el proceso calificatorio que se llevará a cabo ese año para pronunciarse sobre la actividad funcionaria desempeñada durante el año 1982, se regirá por el D.F.
+1.402, de 29 de Noviembre de 1962, de Tierras y Colonización, el que se entenderá derogado de pleno derecho una vez afinado dicho procedimiento.
