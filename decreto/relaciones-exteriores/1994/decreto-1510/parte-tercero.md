@@ -1,0 +1,1 @@
+Artículo tercero.- Una copia íntegra y autorizada de la Resolución 944, de 29 de septiembre de 1994, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial de la República de Chile.
