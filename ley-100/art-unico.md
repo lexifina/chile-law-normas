@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de cuarenta i nueve mil ciento cincuenta i dos pesos sesenta i tres centavos ($ 49,152.63) en el pago de cuentas pendientes del Ministerio de Relaciones Esteriores.
