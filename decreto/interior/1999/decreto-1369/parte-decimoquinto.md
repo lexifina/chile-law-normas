@@ -1,0 +1,1 @@
+Artículo décimo quinto: El Subsecretario del Interior, podrá poner término anticipado a la ejecución de un programa o proyecto mediante resolución en la que en todo caso deberá expresar la razón o motivo tenidos a la vista para adoptar tal decisión. El ejecutor no será indemnizado por dicho término anticipado.
