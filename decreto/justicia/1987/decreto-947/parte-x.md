@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Magisterio de Lota", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 103, con fecha 26 de Mayo de 1986, ante el Notario Público de Lota, don Nimrod Muñoz Castillo, suplente de don Ramón García Carrasco, y las escrituras públicas de 8 de octubre de 1986 y 27 de julio de 1987, ambas otorgadas ante el mencionado titular.
+3.- Prohíbese el expendido de bebidas alcohólicas en el recinto del mencionado club.
