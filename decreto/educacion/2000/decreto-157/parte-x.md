@@ -1,0 +1,1 @@
+Nómbrase a contar del 31 de marzo de 2000 y por un período de dos años, al señor Jorge Velásquez Aguila, Coronel de dotación del Estado Mayor General del Ejército de Chile, ante el H. Consejo de Calificación Cinematográfica.
