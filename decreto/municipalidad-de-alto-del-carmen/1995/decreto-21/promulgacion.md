@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al señor Intendente Regional, transcríbase a todas las dependencias Municipales y archívese.- Carmen Bou Bou, Alcaldesa de la comuna.- José Apey Rojas, Secretario Municipal.
