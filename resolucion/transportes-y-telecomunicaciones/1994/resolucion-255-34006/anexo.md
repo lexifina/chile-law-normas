@@ -1,0 +1,4 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes Subdivisión Jurídica Cursa con Alcance Resolución N° 255, de 1994, del Ministerio de Transportes y Telecomunicaciones Núm. 36.017.- Santiago, 21 de Octubre de 1994.
+La Contraloría General ha tomado razón del documento del epígrafe, a través del cual se aprueban los contratos de concesión para la prestación de los servicios de transporte que indica, celebrados entre el Ministerio de Transportes y Telecomunicaciones y la empresa que señala, en el entendido que la resolución N° 4, de esa Secretaría de Estado que se menciona en la cláusula primera de dichos convenios es del año 1994 y no de 1993, como allí se expresa.
+Saluda atentamente a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones, Presente.
