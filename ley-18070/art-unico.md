@@ -1,0 +1,1 @@
+Artículo único.- Intercálase en los incisos tercero y quinto del artículo 219 del Código Orgánico de Tribunales después de la expresión "ejercer los cargos de ministros", entre comas, la oración siguiente: "con excepción del límite de edad establecido en el artículo 77 de la Constitución Política de la República de Chile.".
