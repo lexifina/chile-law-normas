@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de Hualaihué, Prov. de Palena X Región de Los Lagos'', con domicilio en la provincia de Palena, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 37, con fecha 14 de julio de 1999, y la escritura pública otorgada con fecha 21 de junio de 2000, ambos ante el Notario Público de Puerto Montt, don Hernán Tike Carrasco.
