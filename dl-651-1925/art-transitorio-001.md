@@ -1,1 +1,0 @@
-Artículo transitorio.- Mientras se dicta el Reglamento de la presente lei, el Consejo de Monumentos Nacionales se rejirá por las normas que establece el decreto número 3,500, de 19 de junio del presente año, que designó la Comision Gubernativa de Monumentos Históricos.
