@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a los veintitrés días del mes de Septiembre del año mil novecientos cincuenta y cuatro.- C. IBAÑEZ C.- Roberto Aldunate L.
