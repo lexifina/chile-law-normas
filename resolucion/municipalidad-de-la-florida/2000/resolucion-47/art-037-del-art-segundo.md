@@ -1,0 +1,2 @@
+Artículo 37. Pertenecerán a las diferentes áreas características de edificación y de usos de suelo, todos aquellos predios que en más de un 70% de su superficie se encuentran ubicados al interior de los límites de las áreas graficadas en los Planos PRLF-1 y PRLF-2.
+La aplicación del inciso anterior no implica que en aquellos casos en que los límites están graficados al interior de una manzana, un predio extienda el área hasta enfrentar una calle que pertenece a una área de menor densidad o intensidad de uso.
