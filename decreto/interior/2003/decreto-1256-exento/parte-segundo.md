@@ -1,0 +1,1 @@
+Artículo segundo: Como consecuencia de lo anteriormente señalado, modifícase la numeración de las disposiciones siguientes del decreto exento Nº 1.226 citado, pasando el actual Título V a ser Título VI.
