@@ -1,0 +1,1 @@
+Artículo único.- Deróganse todas las disposiciones legales, reglamentarias o estatutarias que establezcan el derecho de los imponentes de las instituciones de previsión fiscalizadas por la Superintendencia de Seguridad Social para pedir el rescate total o parcial de sus pensiones.
