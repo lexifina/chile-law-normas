@@ -1,0 +1,2 @@
+DEUDORES AL RAMO DE LICORES.
+Santiago, Noviembre 20 de 1826.
