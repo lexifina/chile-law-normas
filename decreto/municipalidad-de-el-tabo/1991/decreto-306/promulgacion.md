@@ -1,0 +1,1 @@
+Comunícase, transcríbase a todos los Departamentos municipales, publíquese, el presente Decreto en el Diario Oficial, cúmplase y archívese.- Enrique Muñoz Cobaise, Alcalde.- Aída Soto Moreno, Secretaria Municipal.
