@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Visión Futura", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 286, con fecha 5 de mayo de 1997, ante el Notario Público de San Antonio, doña María Antonieta Azócar Arellano.
