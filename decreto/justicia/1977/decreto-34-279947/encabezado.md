@@ -1,0 +1,6 @@
+SEÑALA Y DELEGA ATRIBUCIONES, FUNCIONES Y FIRMAS EN LOS DIRECTORES REGIONALES DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION, Y FIJA TEXTO REFUNDIDO Y MODIFICADO DEL DECRETO N° 1.163, DE 1975
+Santiago, 5 de Enero de 1977. - Hoy se decretó lo que sigue:
+Núm. 34.- Vistos: los decretos leyes N.os 573 y 575, de 1974; las leyes números 18.436 y 16.840; lo dispuesto en el articulo 10 del decreto ley N° 937, de 1975; la circular N° 120, de 30 de Junio de 1975, del Ministerio del Interior; el oficio N° 2/32, de 17 de Octubre de 1975, de la Comisión Nacional de la Reforma Administrativa; el decreto de Justicia N° 738, de 1976; el dictamen N° 88.941, de 5 de Diciembre de 1975, de la Contraloría General de la República; el artículo 10, N° 1, del decreto ley número 527, de 1974, y la orden presidencial número 3.100/203, publicada en el Diario Oficial de 13 de Septiembre de 1976,
+Teniendo presente:
+La conveniencia jurídico-administrativa de reunir en un texto único las disposiciones del decreto de Justicia N° 1.163, de 1975, que delega atribuciones en los Directores Regionales del Servicio de Registro Civil e Identificación, con las modificaciones que le introdujo el decreto supremo número 738, de 1976, de esta Secretaría de Estado,
+Decreto:
