@@ -1,1 +1,0 @@
-Artículo 6º: La reincidencia por las infracciones establecidas en la presente ordenanza, será sancionada con clausura del local por 15 días corridos, sin perjuicio de la multa establecida en el artículo 5º.
