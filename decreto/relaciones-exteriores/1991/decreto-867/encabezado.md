@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO Y COMPROMISO ANEXO CON ESTADOS UNIDOS DE AMERICA POR LOS QUE SE CONVIENE EN QUE LA COMISION INTERNACIONAL ESTABLECIDA EN EL TRATADO PARA LA SOLUCION DE LAS DIFICULTADES QUE SURGIEREN ENTRE CHILE Y DICHO PAIS, DE 1914, DETERMINARA EL MONTO DEL PAGO EX-GRATIA QUE EL GOBIERNO DE CHILE EFECTUARA DE CONFORMIDAD CON LOS TERMINOS DEL ACUERDO Y SU COMPROMISO
+PATRICIO AYLWIN AZOCAR
+Presidente de la República de Chile
+N° 867.-
+POR CUANTO, con fecha 11 de junio de 1990 se suscribieron en Santiago, entre los Gobiernos de la República de Chile y de los Estados Unidos de América, el Acuerdo y su compromiso anexo, por los cuales se conviene en que la Comisión Internacional establecida en el "Tratado para la Solución de las Dificultades que Surgieren entre Chile y los Estados Unidos de América", de 1914, publicado en el Diario Oficial de 17 de febrero de 1916 , determinará el monto del pago ex-gratia que el Gobierno de Chile efectuará de conformidad con los términos del Acuerdo y su Compromiso anexo.
+Y POR CUANTO, dicho Acuerdo y su Compromiso anexo han sido aceptados por mí, previa aprobación del Congreso Nacional, según consta en el oficio N° 382, de 4 de julio de 1991, de la Honorable Cámara de Diputados.
