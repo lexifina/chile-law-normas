@@ -1,0 +1,1 @@
+Artículo 1.o Las prescripciones establecidas en el artículo 123, regirán también para las infracciones a las leyes de reclutamiento anteriores a la presente y los plazos se contaran desde la fecha de las respectivas infracciones.
