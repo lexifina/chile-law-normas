@@ -1,0 +1,1 @@
+Art.13º Cuando por resolución de la Administración del Puerto, una nave deba abandonar el sitio de atraque y no lo hiciere dentro del plazo fijado, la tarifa de Uso de Muelle - a la nave o la de embarcaciones menores, según corresponda -, se recargará en un 100% y será aplicada por todo el tiempo que la nave estuvo atracada al sitio.
