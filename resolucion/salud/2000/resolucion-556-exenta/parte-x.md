@@ -11,4 +11,4 @@ Calcio 178 mg
 Hierro 2,7 mg
 Fósforo 187 mg
 Magnesio 30 mg
-Zinc 0,3 mg
+Zinc 1,6 mg
