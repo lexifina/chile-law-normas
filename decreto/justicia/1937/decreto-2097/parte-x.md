@@ -1,0 +1,2 @@
+Reemplázase el inciso 1.o del Artículo 112 del Decreto N.o 2,531, de 24 de Diciembre de 1928, reglamentario de la Ley N.o 4,447, de 18 de Octubre del mismo año, sobre protección de menores, por el siguiente:
+"La producción de los Talleres y de la Sección Agrícola, que se destina a satisfacer necesidades del Establecimiento, será pagada por éste, con cargo a los ítem respectivos de su Presupuesto anual. El excedente podrá venderse, dándose preferencia a las reparticiones fiscales".
