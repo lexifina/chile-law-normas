@@ -1,0 +1,1 @@
+Artículo primero: Declárase que el Gobierno de Chile dará estricta aplicación a la resolución N° 670/90, del Consejo de Seguridad de las Naciones Unidas, en virtud de la cual se imponen nuevas sanciones a la república de Iraq.

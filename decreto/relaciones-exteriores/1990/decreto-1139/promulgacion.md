@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Silva Cimma, Ministro de Relaciones Exteriores.- Patricio Rojas Saavedra, Ministro de Defensa Nacional.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.- Germán Correa Díaz, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a US. para su conocimiento.- Aliro Verdugo Lay, Director General Administrativo.
