@@ -1,0 +1,1 @@
+Artículo 5.o- En conformidad a lo dispuesto en el artículo 44.o de la ley número 15.020, las remuneraciones establecidas en la presente ley, empezarán a regir a contar desde el 27 de Noviembre de 1962.

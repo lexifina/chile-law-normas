@@ -1,0 +1,1 @@
+Artículo 6.o- La primera diferencia de sueldo que resulte del encasillamiento a que se refiere la presente ley y la primera asignación especial mensual que se pague a los funcionarios, no ingresarán a las respectivas instituciones de previsión, sino que serán de beneficio del personal."
