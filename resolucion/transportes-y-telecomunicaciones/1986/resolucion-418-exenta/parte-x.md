@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 418, de fecha 15 de Mayo de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región, se autoriza al señor Carlos Muñoz Bravo para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
