@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por los señores Joaquín Cortez Huerta, Fernando Pérez Bucchi y Patricio de Solminihac Tampier, como representantes del Presidente de la República ante la Junta Directiva del Instituto Profesional de Santiago.
