@@ -1,0 +1,1 @@
+Articulo 12.o El Presidente de la República refundirá en textos completos, a los cuales dará número de ley, las disposiciones vigentes sobre Rentas Municipales, Estatuto de los Empleados Municipales y Organización y Atribuciones de las Municipalidades con las modificaciones introducidas por la presente ley.
