@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse, las modificaciones introducidas en los artículos 3°, 45°, 46° y 50°, de los estatutos de la Junta de Vecinos "Villa Alegre", U.V. N° 1, comuna de Villa Alegre, Exp. 1.603, VII Región, aprobados por decreto supremo de interior 218, de 13 de Marzo de 1978.
