@@ -1,0 +1,1 @@
+ARTICULO 17.- Urbanizaciones: La aprobación, ejecución y recepción de los proyectos de urbanización, en los rubros de agua potable, alcantarillado, electrificación y alumbrado público, gas y pavimentación, se regirán por las disposiciones vigentes de los Servicios y Organismos competentes.
