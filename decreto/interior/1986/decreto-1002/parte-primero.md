@@ -1,0 +1,3 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los estatutos de los Clubes Deportivos que indica:
+- "Liverpool-Atletic", Unidad Vecinal N° 1 (ex-50), Comuna de Pudahuel (ex-Las Barrancas) aprobado por Decreto Supremo de Interior 1168 de 31 de Octubre de 1984, Diario Oficial 32.047 de 1984, expediente 5490, Región Metropolitana.
+- "Unión América" (ex-"Unión Americana" rectificado por Decreto Supremo de Interior 1256 de 20 de Noviembre de 1984, Diario Oficial 32.060 de 1985) Unidad Vecinal 19 (ex-55) comuna de Pudahuel (ex Las Barrancas) aprobado por Decreto Supremo de Interior 1261 de 28 de Octubre de 1983, Diario Oficial 31.734, de 1983, expediente 4601, Región Metropolitana.
