@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Héctor Isaac Carrasco Heldt" a la Escuela Básica F No. 865, (Ex - Escuela No. 25) de la localidad de Tirúa, comuna de Tirúa, provincia de Arauco, VIII Región del Bío - Bío.
