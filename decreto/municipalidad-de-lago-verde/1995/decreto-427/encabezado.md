@@ -1,0 +1,4 @@
+APRUEBA ANTICIPAR ENTRADA EN VIGENCIA DE REAVALUOS DE BIENES NO AGRICOLAS
+Núm. 427. Lago Verde, 30 de noviembre de 1995. Vistos: Lo establecido por la Ley N° 19.380, que modificó lo dispuesto por las Leyes N° 19.000, 19.034 y 19.339, estableciendo las modalidades de aplicación de los reavalúos de los Bienes Raíces No Agrícolas y su entrada en vigencia.
+Considerando: Las facultades señaladas en el artículo 2° de la Ley 19.380; y el acuerdo adoptado en la Sesión Ordinaria N° 86, de fecha 19 de Junio de 1995, por el H. Concejo Municipal de la Comuna de Lago Verde y Teniendo Presentes las atribuciones que me confiere la Ley N° 18.695, Ley Orgánica Constitucional de Municipalidades de la República de Chile, publicada en el D.O. del 31/03/88 y modificada por las Leyes N° 18.702, 19.130 y 19.280.
+D e c r e t o:
