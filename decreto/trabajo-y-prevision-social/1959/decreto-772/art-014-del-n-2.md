@@ -1,0 +1,2 @@
+Artículo 14.o El precio insoluto se pagará con un interés del 4 % anual y una amortización acumulativa de 1,7 % también anual, reajustables en la forma que establece el artículo 32.o del presente Reglamento.
+Los pagos se harán mediante cuotas o dividendos mensuales, en los cuales se incluirá, por duodécimos, el pago de la contribución a los bienes raíces y los de primas de seguros de incendio y desgravamen.

@@ -1,0 +1,2 @@
+Artículo 10.o Para los efectos del presente Reglamento, se entienden por rentas y salarios imponibles del postulante y de su grupo familiar el promedio de las remuneraciones sobre las cuales se hayan hecho imposiciones en cualquiera Institución de Previsión, durante las 26 semanas anteriores a la fecha de apertura de las inscripciones.
+Se computarán las remuneraciones percibidas por el postulante, su cónyuge y sus hijos solteros, legítimos y naturales, que vivan con él y que cooperen al mantenimiento de la familia.

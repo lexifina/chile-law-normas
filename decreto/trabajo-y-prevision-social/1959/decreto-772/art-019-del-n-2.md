@@ -1,0 +1,1 @@
+Artículo 19.o El deudor podrá hacer abonos extraordinarios, cualquiera que sea su monto, pero sólo podrá solicitar reajuste del dividendo, por este concepto, una vez que entere cien mil pesos de abono, a lo menos. Mientras tanto, estos abonos ganarán un 5 % de interés, que compensará el interés que debe pagar el deudor.
