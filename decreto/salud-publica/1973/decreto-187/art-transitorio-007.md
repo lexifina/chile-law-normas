@@ -1,0 +1,1 @@
+Artículo 7º.- La confección de los nuevos Registros de Colegiados no obligará a los ya inscritos a pagar los derechos de inscripción pertinentes, aunque se trate de una reinscripción en un Consejo Regional distinto al que pertenecía.

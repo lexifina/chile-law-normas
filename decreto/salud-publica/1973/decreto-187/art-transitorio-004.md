@@ -1,0 +1,1 @@
+Artículo 4º.- Los Registros de Colegiados del Colegio de Farmacéuticos de Chile se mantendrán hasta su renovación total que efectuarán los nuevos Consejos Regionales y el Consejo General del Colegio de Químico-Farmacéuticos de Chile, los que procederán a dar nuevo ordenamiento, según dispone el artículo 193º del presente Reglamento.

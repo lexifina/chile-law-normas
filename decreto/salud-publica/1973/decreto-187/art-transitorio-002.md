@@ -1,0 +1,3 @@
+Artículo 2º.- Una vez constituidos los Consejos del Colegio de Químico-Farmacéuticos de Chile, tanto el General como los Regionales, deberán sortear un número de orden para cada miembro que servirá para la renovación parcial de ellos.
+Al completarse el período de dos años, deberán renovarse los Consejeros que hayan sorteado un número par y, al cumplir cuatro años, se renovarán los Consejeros que hayan sorteado un número impar.
+Este artículo caducará una vez hecha la renovación total de los Consejos, prosiguiéndose la renovación parcial de sus miembros cada dos años, en las parcialidades ya establecidas.
