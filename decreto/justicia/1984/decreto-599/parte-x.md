@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Fomento y Desarrollo Ganado Mapuche", que podrá usar la sigla "Afodegama", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 14 de Octubre de 1981 y 6 de Julio de 1984, otorgadas ante el Notario Público de Temuco don Claudio González Rosas.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
