@@ -1,0 +1,1 @@
+Artículo primero: Concédese por gracia, a cada una de las siguientes personas: Jorge Miguel Costa Maldonado, RUT. 4.227.893-9; Jaime Andrés Naranjo Maureira, RUT. 12.777.804-3, una pensión equivalente a uno y medio ingreso mínimo mensual.
