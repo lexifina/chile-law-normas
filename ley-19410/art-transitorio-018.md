@@ -1,0 +1,1 @@
+Artículo 18.- Las fechas establecidas en el artículo 5º de la presente ley, para la presentación y aprobación del Plan de Desarrollo Educativo Municipal, se postergarán en treinta días, por el año 1995.
