@@ -1,0 +1,2 @@
+Anótese, comuníquese, transcríbase, la presente ordenanza a todos los departamentos municipales, publíquese en el Diario Oficial en el mes de enero de 1993, e infórmese al Señor Intendente de la Quinta Región y archívese.- Héctor López Lazo, Alcalde.- Claudio de la Fuente O., Secretario Municipal.-
+Lo que comunico a Ud., para su conocimiento y fines consiguientes.- Saluda Atte. a Ud.- Claudio de la Fuente O., Secretario Municipal.
