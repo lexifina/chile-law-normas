@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 38, DE 1992
+Núm. 175.- Santiago, 24 de diciembre de 2003.- Visto: Lo dispuesto en la ley 18.290, Ley de Tránsito, en relación con la ley 18.059; y en los decretos supremos Nº 211, de 1991; 54, de 1994, y Nº 38, de 1992, todos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes. Considerando: Que las características actuales del parque automotriz de transporte escolar en la Región Metropolitana hacen necesario establecer una gradualidad, que permita a los propietarios de dichos vehículos poder adecuarse a las exigencias en materia de antigüedad de los mismos.
+Decreto:
