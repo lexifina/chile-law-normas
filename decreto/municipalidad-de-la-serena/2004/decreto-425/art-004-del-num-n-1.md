@@ -1,0 +1,6 @@
+Artículo 4º: El Registro deberá contener las siguientes menciones:
+a) Individualización de la persona jurídica receptora de fondos municipales, su naturaleza jurídica, nombre razón social, Rol Unico Tributario, domicilio legal, objeto social, indicación de su constitución u obtención de su personalidad jurídica, mediante Certificado de Personalidad Jurídica y de su Directiva vigente, emanado de la Institución otorgante, vigencia de la organización y área de su especialización;
+b) Deberá indicar las actividades o trabajos que haya realizado la entidad registrada, a solicitud de otros órganos público o municipios;
+c) Antecedentes financieros, indicando la cantidad de recursos públicos percibidos por la organización registrada y el resultado de las fiscalizaciones de que hubiere sido objeto por parte de la Contraloría General de la República u otros órganos fiscalizadores, en su caso.
+d) Individualización de las persona naturales o jurídicas que realicen donaciones a la Municipalidad de La Serena, su naturaleza jurídica, nombre, domicilio, razón social, Rol Único Tributario o Cédula Nacional de Identidad.
+En caso de ser Persona Jurídica, además se requerirán los antecedentes del Representante legal.
