@@ -72,9 +72,9 @@ Figueroa Nos 1 y
 tipo C de dos y
 tres
 dormitorios)
-Nº de subsidios : 68
+Nº de subsidios : 69
 Total de recursos
-disponibles : 9.240 UF
+disponibles : 9.660 UF
 Modalidad de postulación: Individual y
 colectiva
 Requisitos especiales : Postulantes de
@@ -93,7 +93,35 @@ comuna de la
 Región
 Metropolitana.
 3.- De los procedimientos Administrativos:
-* Serviu Metropolitano entregará un certificado a las familias seleccionadas, para ser presentados en cualquier entidad financiera privada, con el fin de obtener el complemento del valor de la vivienda ofrecida, después de aplicar el Subsidio y el Ahorro. Además, definirá el plazo máximo, dentro del cual los seleccionados deberán entregar la certificación del crédito pre aprobado por la entidad financiera, en un plazo de 10 días, medidos desde el otorgamiento del certificado de selección.
-* Serviu Metropolitano, tendrá a disposición de los interesados la información respecto a la documentación básica necesaria y los requisitos mínimos exigidos por las instituciones financieras adscritas al convenio con el Minvu, que estén operando en la región.
-* Asimismo, se entregarán simulaciones indicativas, a tasas de interés y comisiones vigentes en el mercado, con montos de dividendos mensuales a pagar y la renta familiar necesaria (no inferior a $150.000) para adquirir las viviendas ofrecidas en el llamado. En caso que el beneficiario no pudiere acreditar ante el banco la renta necesaria o ésta sea inferior al monto indicado, deberá presentar un codeudor solidario que sí cumpla con este requisito.
-* En el caso de producirse remanentes de viviendas de este llamado, Serviu Metropolitano podrá vender directamente estas viviendas a postulantes de Subsidio de Vivienda Nueva Básica y Básica Privada que tengan su certificado vigente.
+. Serviu Metropolitano entregará un certificado a
+las familias seleccionadas, para ser presentados
+en cualquier entidad financiera privada, con el
+fin de obtener el complemento del valor de la
+vivienda ofrecida, después de aplicar el Subsidio
+y el Ahorro. Además, definirá el plazo máximo,
+dentro del cual los seleccionados deberán entregar
+la certificación del crédito pre aprobado por la
+entidad financiera, en un plazo de 10 días,
+medidos desde el otorgamiento del certificado de
+selección.
+. Serviu Metropolitano, tendrá a disposición de los
+interesados la información respecto a la
+documentación básica necesaria y los requisitos
+mínimos exigidos por las instituciones financieras
+adscritas al convenio con el Minvu, que estén
+operando en la región.
+. Asimismo, se entregarán simulaciones indicativas,
+a tasas de interés y comisiones vigentes en el
+mercado, con montos de dividendos mensuales a
+pagar y la renta familiar necesaria (no inferior a
+$150.000) para adquirir las viviendas ofrecidas en
+el llamado. En caso que el beneficiario no pudiere
+acreditar ante el banco la renta necesaria o ésta
+sea inferior al monto indicado, deberá presentar
+un codeudor solidario que sí cumpla con este
+requisito.
+. En el caso de producirse remanentes de viviendas
+de este llamado, Serviu Metropolitano podrá vender
+directamente estas viviendas a postulantes de
+Subsidio de Vivienda Nueva Básica y Básica Privada
+que tengan su certificado vigente.
