@@ -1,0 +1,5 @@
+1° Créase en la provincia de Talca una segunda Junta Electoral con sede en la capital provincial, que tendrá jurisdicción sobre las circunscripciones electorales de Pelarco, San Rafael, Rio Claro San Clemente Maule y Maule-Colin y que se integrará con los siguientes miembros:
+Presidente: Notario Sr. Eduardo Ramírez Letelier. Secretario: Notario Sr. Ignacio Vidal Domínguez. Integrante: Notario Sr. Mario Bravo Ramírez. En caso de ausencia o impedimento de las personas designadas serán reemplazadas mientras dure aquélla, por quienes los sustituyan en sus funciones judiciales.
+2° La Junta creada se instalará a las quince horas del quinto día siguiente a la notificación del último de sus miembros, en el Oficio de su Secretario.
+3° La actual Junta Electoral de la provincia mantendrá jurisdicción sobre las demás circunscripciones electorales de la provincia de Talca.
+4° Remítase copias de la presente resolución al señor Secretario de la I. Corte de Apelaciones de Talca para los efectos de la notificación de las personas señaladas.
