@@ -1,0 +1,1 @@
+Desígnase Secretario Ejecutivo del Comité Interministerial para el Desarrollo de la Provincia de Arauco a don Rodrigo Ketterer Yávar, Rut.: 7.627.240-9, quien, por razones impostergables de buen servicio, deberá asumir sus funciones a contar de la fecha de este decreto, sin esperar su total tramitación.
