@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio Básico de Integración Cultural suscrito entre los Gobiernos de las Repúblicas de Chile y Venezuela el 10 de Octubre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
