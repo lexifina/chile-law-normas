@@ -1,0 +1,3 @@
+1.- Modifícase el punto 2 de la parte resolutiva de la resolución (E) Nº 5.260, de fecha 04-11-2003 de este Servicio de Salud, por lo siguiente:
+"Establécese que el plazo o período de uso de los mencionados baños químicos, estará determinado por el período que dure la obra o actividad, o en su defecto por el tiempo que se requiera para la construcción de un sistema de alcantarillado particular o empalmar las instalaciones sanitarias a la red pública de alcantarillado, en caso de que ella exista en el sector."
+2.- Publíquese un extracto de la presente resolución en el Diario Oficial y en el diario de mayor circulación regional.
