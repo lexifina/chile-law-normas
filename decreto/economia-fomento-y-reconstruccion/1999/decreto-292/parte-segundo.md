@@ -1,0 +1,7 @@
+Artículo segundo.- Modifícase el D.S. Nº 338, de 1997, y el D.S. Nº 131, de 1998, de Economía, en los términos que se señalan:
+1.- Anúlense los planos generales Nº 97010-VI-001 Rev. 4 y el plano Nº 97010-VI-002 Rev. 5, aludidos en el artículo tercero del D.S. Nº 131 de 1998.
+2.- Agréguense como planos finales los expresados en el artículo tercero de este decreto.
+3.- Modifícase la acometida de la línea de alimentación de gas a la ciudad de Reñaca, de acuerdo a lo expuesto en el artículo quinto de este decreto y en concordancia a los planos del artículo tercero de este decreto.
+4.- Modifícanse los polígonos de concesión de las ciudades de Valparaíso, Viña del Mar, Concón, Quilpué, Villa Alemana, Quillota, La Cruz y La Calera de acuerdo a lo expresado en el artículo sexto de este decreto.
+5.- Modifícanse las redes de distribución de media presión (10 bar), para las ciudades de Viña del Mar, Quilpué, Villa Alemana, Concón, Quillota, La Cruz, Llay Llay, Casablanca y La Calera, según se muestra en los planos del artículo tercero y de acuerdo a lo expuesto en el artículo noveno de este decreto.
+6.- Agréganse bienes particulares que serán afectos a la constitución de servidumbre predial a los ya listados en el artículo noveno del D.S. Nº 338, de 1997 y en el artículo décimo del D.S. Nº 131 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, de acuerdo a la lista presentada en el artículo décimo de este decreto.
