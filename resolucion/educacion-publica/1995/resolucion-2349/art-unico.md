@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de "Gran Oficial", a la actriz nacional Sra. Ana Luisa González Olea, por su destacada y reconocida labor artística, tanto a nivel nacional como internacional.
