@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA DE DON CARLOS FUENSALIDA CLARO COMO CONSEJERO DE LA AGENCIA DE COOPERACION INTERNACIONAL Y DESIGNA EN SU REEMPLAZO A DON PEDRO GOIC KARMELIC Santiago, 11 de Marzo de 1994.- Hoy se decretó lo que sigue:
+Núm. 92.- Visto: Lo dispuesto en el artículo 21 de la Ley N° 18.989; los Decretos Supremos N°s. 21, de 1990 y 222, de 1993, ambos de esta Secretaría de Estado; la renuncia presentada por don Carlos Fuensalida Claro al cargo de consejero de la Agencia de Cooperación Internacional, AGCI, y las facultades que me confiere el artículo 32, N°s. 8 y 12 de la Constitución Política de la República.
+Decreto:
