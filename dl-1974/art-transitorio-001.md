@@ -1,0 +1,2 @@
+Artículo transitorio.- Auméntase transitoriamente la dotación del personal del Servicio de Impuestos Internos en 800 cargos; de la Dirección de Industria y Comercio en 100 cargos; de la Caja de Previsión de Empleados Particulares, en 100 cargos, y la del Servicio de Seguro Social en 250 cargos.
+Las dotaciones totales de dichos Servicios se reducirán automáticamente por las vacancias que se vayan produciendo de los cargos declarados en extinción.
