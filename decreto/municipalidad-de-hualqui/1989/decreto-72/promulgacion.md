@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Región del Bío Bío, publíquese en el Diario Oficial, transcríbase y archívese.- Carmen V. Hinrichsen Ehrenfeld, Alcalde.- Oscar M. San Martín Alvarez, Secretario Municipal.
