@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de Ex Marineros Auxiliares de Bahía Profesionales Jubilados y Montepiadas - Quinta Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 12.611/2003 con fecha 20 de octubre de 2003 y la escritura pública de fecha 7 de mayo de 2004, otorgados en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
