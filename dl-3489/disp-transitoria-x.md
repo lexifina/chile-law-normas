@@ -1,0 +1,1 @@
+Artículo transitorio.- El actual Presidente de la Corte Suprema permanecerá en sus funciones hasta completar cinco años, contados desde la fecha de su elección. Asimismo, los Presidentes de las Cortes de Apelaciones permanecerán en sus funciones hasta completar dos años, contados desde el 1° de Enero de 1980.
