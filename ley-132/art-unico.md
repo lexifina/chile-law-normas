@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de veinticinco mil pesos al ítem 4 de la partida 34 del presupuesto de Hacienda para la adquisicion, impresion i encuadernacion de libros i publicaciones de avisos i demas documentos correspondientes al Ministerio de Hacienda.
