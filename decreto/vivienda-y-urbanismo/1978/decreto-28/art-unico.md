@@ -1,0 +1,3 @@
+Artículo único.- Ampliase el inciso 4º del articulo 24º, del D.S. Nº 1.608, de 1959, del Ministerio de Obras Públicas , que contiene el Reglamento Especial de Viviendas Económicas, cuyo texto fue substituido por el D.S. Nº 99, (V. y U.), de 1977, agregando a continuación del párrafo introducido por el D.S. Nº 402 (V. y U.), de 1977, el siguiente nuevo párrafo:
+"Esta misma norma de excepción podrán aplicar los Servicios de Vivienda y Urbanización a las viviendas de las poblaciones ya construidas por las Instituciones del sector o que se encuentren en construcción al 30 de Enero de 1978, aun cuando éstas no tengan carácter de viviendas sociales".
+Por razones de urgencia la Contraloría General de la República tramitará el presente decreto en el plazo de cinco días.
