@@ -1,8 +1,9 @@
-TITULO PRIMERO DE LOS INDIGENAS Y DE LAS TIERRAS INDIGENAS
-Párrafo Primero De las definiciones y de la disposición de las tierras indígenas.
-Párrafo Segundo De las tierras Indígenas y su destino
-Párrafo Tercero De la restitución de tierras indígenas
-Párrafo Cuarto De la expropiación de tierras para indígenas
+TITULO I De los Indígenas, de las Tierras Indígenas, de la división de las Reservas y de la liquidación de las Comunidades Indígenas.
+CAPITULO I Definiciones y disposiciones generales
+CAPITULO II De la división de las reservas y de la liquidación de las comunidades
+Párrafo 1° Generalidades
+Párrafo 2° De la división de las reservas
+Párrafo 3° De la liquidación de las comunidades
 Título Segundo del Instituto de Desarrollo Indígena
 TITULO TERCERO DISPOSICIONES GENERALES
 Párrafo Primero Normas de Procedimiento
