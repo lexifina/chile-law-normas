@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo sobre Promoción y Protección Recíproca de Inversiones y su Protocolo, suscritos entre los Gobiernos de las Repúblicas de Chile y Venezuela el 2 de abril de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
