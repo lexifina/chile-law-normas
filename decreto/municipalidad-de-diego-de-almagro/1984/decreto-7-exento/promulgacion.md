@@ -1,0 +1,1 @@
+Anótese, e infórmese al señor intendente de la Región de Atacama, publíquese en el Diario Oficial de la República, comuníquese y ejecútese.- Waldo Gaete Pérez, Alcalde de la comuna.- Patricio Lazo Yáñez, Secretario municipal.
