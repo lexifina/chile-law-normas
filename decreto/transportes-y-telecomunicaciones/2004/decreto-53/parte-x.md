@@ -1,0 +1,1 @@
+Certifícase, por solicitud de renuncia de concesión, la extinción de la Concesión de Radiodifusión Sonora en Frecuencia Modulada para la localidad de Tocopilla, II Región, señal distintiva XQA-415, otorgada a la sociedad Cartes Servicios y Compañía Limitada, RUT Nº 77.209.670-4, por decreto supremo Nº 320 de 17.05.2002, del Ministerio de Transportes y Telecomunicaciones.
