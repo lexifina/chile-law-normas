@@ -1,0 +1,1 @@
+Artículo 1º: Se aplicarán las normas de esta ordenanza a todas las notificaciones municipales que afecten a personas ajenas al municipio, salvo que la ley establezca una forma especial de notificación o publicación.
