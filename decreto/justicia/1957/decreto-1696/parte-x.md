@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la "Unión de Amigos de los Animales", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos de que dan constancia las escrituras públicas de fechas doce de Diciembre de mil novecientos cincuenta y seis y dieciséis de Marzo de cientos cincuenta y seis y dieciséis de Marzo de mil novecientos cincuenta y siete, otorgadas ante el notario de Santiago don Herman Chadwick Valdés.
