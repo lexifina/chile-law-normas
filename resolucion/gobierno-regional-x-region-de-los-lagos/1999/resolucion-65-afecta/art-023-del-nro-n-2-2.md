@@ -1,0 +1,1 @@
+Artículo 23.- Las calles, pasajes y en general todas las vías públicas graficadas en el plano del presente Plan Regulador Comunal son las actualmente existentes, las cuales mantienen sus anchos entre líneas oficiales con excepción de aquellas en que expresamente se dispone su ensanche o apertura en el artículo 25 de la presente Ordenanza Local.
