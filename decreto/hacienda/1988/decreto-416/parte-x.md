@@ -1,0 +1,1 @@
+Renuévase por un período de cinco años, el nombramiento de don Luis Díaz Baltra, para desempeñar el cargo de Consejero de la H. Junta General de Aduanas, en representación de la Sociedad Nacional de Minería.
