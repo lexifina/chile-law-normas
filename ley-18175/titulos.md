@@ -40,7 +40,7 @@ SECCION SEXTA DE LA NULIDAD Y RESOLUCION DEL CONVENIO
 TITULO XIII DE LOS DELITOS RELACIONADOS CON LAS QUIEBRAS
 1.- De la calificación de la quiebra.
 2.- De los cómplices de quiebra fraudulenta.
-3.- Del procedimiento de calificación
+3.- Del procedimiento de calificación.
 4.- De las penas.
 TITULO XIV DE LA REHABILITACION DEL FALLIDO
 TITULO XV DE LA CESION DE BIENES
