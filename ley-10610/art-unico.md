@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para todos los efectos legales, en la hoja de servicios de don Fernando Infante Casanueva, el tiempo comprendido entre el 21 de Mayo de 1944 y el 21 de Mayo de 1947, que sirvió como regidor de la I. Municipalidad de Valparaíso.
