@@ -1,0 +1,2 @@
+Artículo octavo: De oficio o a petición de parte, la Comisión podrá tomar medidas para guardar la identidad de quienes le proporcionen información o colaboren en sus tareas.
+Las autoridades y servicios de la Administración del Estado deberán prestar a la Comisión, dentro del ámbito de sus respectivas atribuciones, toda la colaboración que ella les solicite, poner a su disposición los documentos que les requiera y facilitar su acceso a los lugares que ella estime necesario visitar.
