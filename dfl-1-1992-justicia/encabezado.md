@@ -1,0 +1,3 @@
+INTRODUCE CAMBIOS DE REDACCION A LOS ARTICULOS QUE SEÑALA DEL CODIGO DE JUSTICIA MILITAR Y DE LA LEY N° 12.927, SOBRE SEGURIDAD DEL ESTADO
+D.F.L. Núm. 1.- Santiago, 30 de Abril de 1992.- Vistos: La facultad que me confiere el inciso 2° del artículo 9° de la Ley N° 19.047, agregado por la Ley N° 19.114, en orden a introducir en los textos legales que corresponde los cambios de redacción que sen necesarios para mantener la correlación lógica y gramatical de las frases correspondientes, sin alterar el sentido y el alcance de las disposiciones respectivas,
+vengo en dictar el siguiente, Decreto con fuerza de ley:
