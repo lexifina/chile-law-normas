@@ -1,0 +1,1 @@
+Artículo 15.o- El personal actualmente en funciones, que en virtud del encasillamiento a que se refiere el artículo 3.o transitorio, pasa a integrar la Planta Directiva, Profesional y Técnica, se le considerará, para los efectos del pago de la asignación especial, la calificación vigente en su actual cargo.
