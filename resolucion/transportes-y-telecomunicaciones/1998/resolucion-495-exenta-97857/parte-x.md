@@ -1,0 +1,1 @@
+Apruébanse los contratos de concesión suscritos por este Ministerio de Transportes y Telecomunicaciones y las empresas adjudicatarias en el proceso de Licitación para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros en Vías de la Ciudad de Santiago 1998 (Licitación de Vías 1998).
