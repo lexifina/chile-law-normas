@@ -1,0 +1,4 @@
+Por Decreto Exento N° 223 de fecha 12 de mayo de 1993 del Ministerio de Educación, se reconoció oficialmente el Centro de Formación Técnica MACNA, inscrito en el Registro correspondiente bajo el N° 221 de fecha 29 de julio de 1992, con domicilio en Avenida Brasil N° 1920 de la ciudad de Valparaíso, organizado por la Sociedad de Formación Técnica MACNA Limitada o CFT. MACNA Ltda. y representada legalmente por don Orlando Avendaño Neira, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media.
+Por este mismo cuerpo legal, se aprobó el proyecto institucional de dicho Centro de Formación Técnica, según lo dispuesto en el Artículo 65° de la Ley N° 18.962, con las normas de evaluación, promoción y titulación y la carrera y título técnico de nivel superior que se indica en el área agropecuaria, la que podrá impartirse a contar del año 1993, en la ciudad de Valparaíso:
+Carrera: Técnico Pesquero.
+Título: Técnico Pesquero.
