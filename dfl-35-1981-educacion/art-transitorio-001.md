@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Los aportes fiscales y el crédito fiscal universitario que correspondían al Instituto Profesional de Magallanes, que se determinaron en conformidad a lo establecido en el artículo 1°, 2°, 4° y 5° transitorio del D.F.L. número 4, de 1981, corresponderán a la Universidad de Magallanes.
