@@ -1,0 +1,3 @@
+DELEGA FACULTADES QUE SEÑALA EN EL JEFE DE LA OFICINA PROVINCIAL DE BIENES NACIONALES DE SAN ANTONIO (Resolución)
+Núm. 687 exenta.- Santiago, 25 de Noviembre de 1986.- Vistos estos antecedentes, lo solicitado por el Jefe de la Oficina Provincial de Bienes Nacionales de San Antonio, en oficio Nº 425, del 17 de Junio de 1986; lo informado por el Departamento Jurídico y por la Coordinadora de Servicios Regionales, en oficios N°s. 192 y 23, de fechas 14 de Julio y 25 de Agosto de 1986, respectivamente; y, teniendo presente, lo dispuestos en los DL N°s. 1.939, de 1977, y Nº 3.274, de 1980; y, la facultad que me confiere el DS Nº 386, de 1981, del Ministerio de Bienes Nacionales,
+Resuelvo:
