@@ -1,0 +1,1 @@
+Artículo décimo primero.- El incumplimiento por parte de los beneficiarios de cualquiera de los requisitos y obligaciones establecidos en la presente Ordenanza, dará derecho al municipio a poner término inmediato al permiso, para lo cual se procederá a dictar y notificar el decreto alcaldicio de término, de conformidad a lo dispuesto en el artículo precedente.

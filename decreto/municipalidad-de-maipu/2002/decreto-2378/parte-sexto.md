@@ -1,0 +1,1 @@
+Artículo sexto.- Todos los gastos que se originen con motivo de la construcción e instalación del cierre metálico, serán de cargo de los beneficiarios, además de la disposición de escombros y materiales producto de la misma.
