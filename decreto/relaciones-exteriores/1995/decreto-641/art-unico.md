@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario de Cooperación en Materia de Medio Ambiente, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Guatemala el 18 de mayo de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
