@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 15 de Junio de 1987, inclusive la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en el área definida en el Decreto. Alcaldicio No. 194, de 17 de Diciembre de 1986, de la I. Municipalidad de Algarrobo.
