@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios y Servicios a la Comunidad", que podrá usar el nombre "CESSER", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de noviembre de 1983, 25 de julio de 1984 y 08 de marzo de 1985, otorgadas ante los Notarios Públicos de Santiago, don Raúl Undurraga Laso, la primera y doña Elba Sanhueza Muñoz, las restantes.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
