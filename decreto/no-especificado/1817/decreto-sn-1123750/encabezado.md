@@ -1,0 +1,4 @@
+Denuncio de propiedades de prófugos
+La Excma. Junta Gubernativa Delegada, etc.
+Por cuanto pasado los primeros meses en que el temor o el interes obligó a denunciar o ser denunciados los que tienen propiedades de sujetos residentes en paises españoles, ahora entre uno u otro denuncio ventajoso al Estado, son frecuentes los inútiles mal entendidos resultantes de deudas incobrables, o de intrincados procesos i documentos que despues de laboriosísimas indagaciones dejan frustrado el trabajo; i estando bien informada de que hai algunos sujetos que teniendo en su poder bienes de prófugos, o al ménos noticias, no las han denunciado ni denuncian por una caridad mal entendida o punible, o por un interes particular, segun todo resulta de un informe dado por la comision de secuestros ultramarinos: por tanto ha decretado lo siguiente:
+Santiago i Setiembre 20 de 1817.
