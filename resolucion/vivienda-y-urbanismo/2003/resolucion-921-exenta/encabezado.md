@@ -1,0 +1,2 @@
+NOVENO LLAMADO 2003 POSTULACION VIVIENDAS SOCIAL DINAMICA SIN DEUDA SERVIU
+Extracto de resolución exenta Nº 921, de 10 de septiembre de 2003.
