@@ -1,0 +1,1 @@
+Artículo segundo.- Las infracciones o contravenciones a los preceptos reglamentarios referidos en el artículo 1° del presente decreto serán denunciados a los Juzgados de Policía Local correspondientes.
