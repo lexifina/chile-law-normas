@@ -1,4 +1,0 @@
-1.- Los fabricantes, importadores y distribuidores de plaguicidas deberán presentar al Servicio Agrícola y Ganadero, dentro del plazo de 30 días contados desde la fecha de publicación de la presente resolución en el Diario Oficial, una nómina de todos los plaguicidas que hayan fabricado, importado o distribuido desde el 1º de Enero de 1981 hasta 30 de Octubre del mismo año.
-En esta nómina se deberá indicar, en cada caso, el nombre del plaguicida y de su fabricante, su composición química cuantitativa y la cantidad de producto fabricado, importado o distribuido en el período correspondiente.
-2.- A contar del 1º de Noviembre de 1981, la información indicada en el número anterior deberá presentarse al Servicio Agrícola y Ganadero en forma trimestral.
-3.- Déjase sin efecto la resolución Nº 1332, de 1981 de este Servicio.
