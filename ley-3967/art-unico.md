@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase a la Ilustre Municipalidad de Valparaiso para cambiar el nombre del Camino de Cintura, en el sector comprendido entre la Avenida playa Ancha i el Parque Alejo Barrios, por el de Avenida Gran Bretaña.
