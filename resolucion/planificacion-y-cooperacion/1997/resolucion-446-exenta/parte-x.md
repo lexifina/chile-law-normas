@@ -1,0 +1,3 @@
+1º Publíquese en el Diario Oficial, el Reglamento de Bases Generales del Fondo de Auspicios del Instituto Nacional de la Juventud, aprobado mediante Resolución Afecta Nº 10/97, de fecha 3 de abril de 1997 y tomadas razón por la Contraloría General de la República con fecha 15 de mayo de 1997 y, el cual se encuentra inserto en la Resolución antes mencionada.
+2º Refréndese la presente Resolución una vez que sea determinado el gasto respectivo.
+3º Impútese el gasto que derive de la presente Resolución al subtítulo 22, Item 17, Asignación 002, "Publicidad y Difusión" del Presupuesto vigente del Instituto Nacional de la Juventud.
