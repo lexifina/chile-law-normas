@@ -1,0 +1,3 @@
+MODIFICA DECRETO ALCALDICIO N° 44, DE 1980
+Núm. 115.- Quinta Normal, 28 de Enero de 1987.- Vistos: El Decreto Alcaldicio N° 44, de 18 de Enero de 1980, que regula el funcionamiento de negocios de entretenciones electrónicas; el informe del Departamento Jurídico de fecha 26 de enero de 1987, por el cual se advierte un vacío en la normativa municipal en relación con la instalación y funcionamiento de negocios de entretención en lugares cercanos a establecimientos educacionales y culturales; y las facultades que me confiere el Decreto Ley N° 1.289 de 1976 Ley Orgánica de Municipalidades y Administración Comunal:
+Decreto:
