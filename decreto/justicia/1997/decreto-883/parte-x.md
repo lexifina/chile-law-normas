@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo del Valle de Elqui", que podrá usar también el nombre de "Pro-Valle", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de noviembre de 1996 y 11 de junio de 1997, otorgadas ante los Notarios Públicos de Vicuña, doña Patricia Videla Olivares y doña Cesira Figari Rojas, respectivamente.
