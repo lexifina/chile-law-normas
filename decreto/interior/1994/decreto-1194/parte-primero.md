@@ -1,0 +1,1 @@
+Artículo Primero: Otórgase a su Eminencia Reverendísima el Sr. Cardenal don Juan Francisco Fresno Larraín, Arzobispo Emérito de Santiago, la condecoración "Servicios Meritorios a la República" en el Grado de Gran Oficial, Gran Estrella de Oro.
