@@ -1,0 +1,1 @@
+Décimo sexta. Los reglamentos vigentes a que se refiere la letra d), del artículo 399 no obstan a los que puedan dictarse en el futuro por el Servicio Nacional de Salud en uso de sus facultades propias.
