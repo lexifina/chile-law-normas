@@ -1,0 +1,1 @@
+Artículo quinto: Concédese, por gracia, a cada una de las siguientes personas: Julio Guillermo Vidal Allendes, Rut. 3.555.719-9; Mario de Jesús Vilches Vilches, Rut. 5.483.104-8, una pensión equivalente al 50% de un ingreso mínimo mensual.
