@@ -1,0 +1,1 @@
+Artículo único: Modifícase el inciso primero del artículo 16 del decreto supremo Nº 51, de 1998, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento del Servicio de Bienestar del Personal del Ministerio de Relaciones Exteriores y sus organismos dependientes, en el sentido de reemplazar el guarismo "10" por "6".
