@@ -1,0 +1,2 @@
+Artículo 2° transitorio.- Para postular con ahorro en dinero durante el año 1987 a los llamados al Subsidio Habitacional que regula el TITULO I del DS No. 92 (V. y U.), de 1984, se exigirá que la Cuenta de Ahorro a Plazo para la Vivienda haya sido abierta con anterioridad al 30 de Septiembre de 1986 y que se haya enterado el total del ahorro mínimo pactado.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
