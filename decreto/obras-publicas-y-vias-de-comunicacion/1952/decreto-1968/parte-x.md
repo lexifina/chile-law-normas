@@ -1,0 +1,1 @@
+Apruébase el adjunto Reglamento para Contratos de Obras Públicas que regirá desde la fecha de su publicación en el "Diario Oficial", quedando, en consecuencia, derogadas todas las disposiciones preexistentes que se refieran a la misma materia, sin perjuicio que continúen en vigor respecto de los contratos en ejecución, y de los cuales forman parte integrante.
