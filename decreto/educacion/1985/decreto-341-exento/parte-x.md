@@ -1,0 +1,2 @@
+Artículo único.- Amplíase y modifícase el artículo único del Decreto Exento de Educación No. 202 de 1982, que autoriza el funcionamiento del Centro de Formación Técnica "Juan Bohon" de La Serena, en el sentido de modificar la razón social de la Sociedad organizadora "Benjamín Patricio Vidria Cifuentes y Compañía Limitada" por "Centro de Formación Técnica "Juan Bohon Limitada" a contar del 25 de Junio de 1984.
+Téngase presente para todos los efectos legales y administrativos.
