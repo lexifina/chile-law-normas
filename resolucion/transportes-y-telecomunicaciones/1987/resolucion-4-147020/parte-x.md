@@ -1,2 +1,0 @@
-1.- Prorrógase hasta el 31 de Diciembre de 1987, la suspensión establecida por Resolución No. 3 de 31 de Marzo de 19S7. respecto de los N°s. 1, 2 y 3 de la Resolución No. 2 de 06 de Agosto de 1986.
-2.- De acuerdo a lo dispuesto en el número anterior, las naves de bandera peruana y las fletadas u operadas por empresas navieras de la República del Perú, tendrán libre acceso al transporte marítimo de las cargas de Chile hacia o desde terceros países, durante el período indicado.
