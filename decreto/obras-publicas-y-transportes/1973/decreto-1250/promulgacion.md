@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno.- Sergio Figueroa Gutiérrez, General de Brigada Aérea (A), Ministro de Obras Públicas y Transportes.
-Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Guillermo Navarro Vicencio, Coronel de Aviación, Ingeniero, Subsecretario de Obras Públicas.
