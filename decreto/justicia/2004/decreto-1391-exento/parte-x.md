@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ingenieros Civiles Industriales de la Universidad de Chile", que podrá usar el nombre de fantasía "CICI" o "Corporación de ICI", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de septiembre de 2003 y 3 de marzo de 2004, ambas otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
