@@ -1,0 +1,3 @@
+DECLARA AREAS APROPIADAS PARA EL EJERCICIO DE LA ACUICULTURA EN LA VII REGION
+Núm. 319.- Valparaíso, 22 de Marzo de 1995.- Vistos: Lo dispuesto en el artículo 67° de la Ley General de Pesca y Acuicultura N° 18.892 y sus modificaciones; lo informado por la Intendencia de la VII Región; por la Dirección General del Territorio Marítimo y Marina Mercante; por el Servicio Nacional de Pesca; por la Dirección Regional de Turismo VII Región; por las Municipalidades de: Constitución y Curepto; por la Federación de Pescadores Artesanales de la VII Región y el Informe Técnico N° 138 del 22 de Febrero de 1995 del Departamento de Acuicultura de la Subsecretaría de Pesca.
+R e s u e l v o:
