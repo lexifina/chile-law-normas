@@ -1,0 +1,4 @@
+1°.- Los Certificados de Subsidio Habitacional correspondientes al plan de colonización o de poblamiento de Puyahuapi y del Archipielago de las Guaitecas (Isla Melinka e islas adyacentes), en la XI Región de Aysén del General Carlos Ibáñez del Campo, cuyo numero se fijó en 38 por resolución exenta No. 2.110, de este Ministerio, de 1987 (plan 2), que no se hubieren otorgado durante los años 1987 y 1988, podrán otorgarse en 1989, con cargo a los recursos contemplados para este efecto en el Presupuesto vigente.
+2°.- En virtud de lo dispuesto en el número anterior, apruébase como postulante seleccionado para el goce del Subsidio Habitacional regulado por DS No. 194 (V. y U.), de 1984, incluido en el plan de colonizacihn de Puyuhuapi en la XI Región (Plan 2), a la persona que a continuación se nomina:
+Nombre RUT
+Ortúzar Mackenna, Fernando Emilio 6.060.504-1
