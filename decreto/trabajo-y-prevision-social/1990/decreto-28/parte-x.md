@@ -1,0 +1,1 @@
+Nómbrase, a contar desde el 12 de marzo de 1990, a don Julio Ildefonso Bustamante Jeraldo R.U.T. No. 6.274.505-3, para que desempeñe el cargo de Superintendente de Administradoras de Fondos de Pensiones, en el carácter de titular. Por razones impostergables de buen servicio, el señor Bustamante Jeraldo deberá asumir de inmediato estas funciones, en la fecha indicada.
