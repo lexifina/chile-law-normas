@@ -1,0 +1,1 @@
+Anótese, comuníquese el presente Decreto a todas las Direcciones Municipales, publíquese en el Diario Oficial, infórmese a la Intendencia Regional Xa. Región de Los Lagos, cúmplase y archívese.- Enrique Buhler Mohr, Alcalde, I. Municipalidad San Pablo.- José Solís González, Secretario Municipal.
