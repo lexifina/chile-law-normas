@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Radio Club Provincial San Antonio", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº395, con fecha 14 de septiembre de 1991 ante el Notario Público de San Antonio, don Ramón Espinoza Román, suplente de doña María Antonieta Azócar Arellano.
