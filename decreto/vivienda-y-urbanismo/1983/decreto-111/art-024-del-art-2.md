@@ -1,0 +1,1 @@
+ARTICULO 24º.- Para las vías que conforman la estructura vial definida en el artículo 22º precedente, la Dirección de Obras Municipales de Lota precisará mediante Seccionales las nuevas líneas oficiales con el objeto de determinar si procediere las franjas de ensanche que afectan a cada propiedad involucrada.
