@@ -1,0 +1,2 @@
+1. Autorízase a la Planta Revisora AB 0608, concesionada a don Franklin Aliro Brown Rodríguez, para la instalación de un rodillo para la simulación de condiciones de marcha y para la construcción de un nuevo pozo, sujetándose a los requisitos exigidos para una planta Clase B.
+2. Estas instalaciones deberán ser utilizadas con la exclusiva finalidad de poder efectuar revisiones de vehículos Clase B con motor diesel.
