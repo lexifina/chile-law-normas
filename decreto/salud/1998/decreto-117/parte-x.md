@@ -1,0 +1,1 @@
+1.- Pónese término a contar del 1º de enero de 1998, al orden de subrogancia del cargo de Director del Servicio de Salud Viña del Mar-Quillota del Dr. Pedro Helmo Olivares Tirado, establecida por decreto Nº553 de 1997 del Ministerio de Salud.
