@@ -1,0 +1,1 @@
+Artículo único.- Concédese amnistía y rehabilítase para todos los efectos legales, a don José Luis Emilio Jiménez Morales, ex Alcalde de Puente Alto, condenado por sentencias ejecutoriadas de los Juzgados de Letras de San Bernardo y de Puente Alto, de fechas 19 de octubre de 1957 y 17 de abril de 1963, respectivamente.
