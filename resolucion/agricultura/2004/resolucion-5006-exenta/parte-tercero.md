@@ -1,0 +1,1 @@
+Tercero: Los interesados en introducir las especies a que se refiere la presente resolución en particular y a las que se refiere el artículo 25 de la ley Nº 19.473 en general, deberán dar cumplimiento a lo dispuesto en el título VII, artículos 70 a 73 del DS Nº 5, Reglamento de la Ley de Caza, de 1998.
