@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de Ex-Trabajadores de CORFO y Filiales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 44, con fecha 08 de junio de 1988 y la escritura pública otorgada el 26 de octubre de 1989, ambos ante el Notario Público de Santiago, don Kamel Saquel Zaror.
