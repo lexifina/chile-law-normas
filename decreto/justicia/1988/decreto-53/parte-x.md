@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la corporación denominada "Instituto Geopolítico de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+1.232 de fecha 07 de septiembre de 1981, en los términos de que da testimonio la escritura pública de fecha 17 de julio de 1987, otorgada ante el Notario Público de Santiago, don Mario Baros González.
