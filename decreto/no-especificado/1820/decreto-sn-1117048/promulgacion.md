@@ -1,0 +1,1 @@
+Tómese razon en el Tribunal de Cuentas i en la Aduana Jeneral. Comuníquese a los intendentes i gobernadores de los puertos de mar i al de Talca. Trascríbase al juez don José Antonio Canales e imprímase.-O'Higgins.-Dr. Rodríguez.
