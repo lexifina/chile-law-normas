@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal del Colegio Pedro de Valdivia Peñalolén'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el Instrumento protocolizado bajo el Nº 7.300, con fecha 14 de agosto de 1998 y escritura pública de fecha 19 de marzo de 1999, ambos ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
