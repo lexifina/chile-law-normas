@@ -1,0 +1,1 @@
+A contar del 1.o de Diciembre de 1952, los departamentos de Curacantín, de la provincia de Malleco, y Lautaro, de la provincia de Cautín, pasarán a la jurisdicción del Juzgado de Indios de Temuco, dejando de pertenecer a la del Juzgado de Indios de Victoria.
