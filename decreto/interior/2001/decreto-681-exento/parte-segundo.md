@@ -1,0 +1,1 @@
+Artículo segundo.- El vehículo señalado con el numeral 1) del artículo anterior, podrá guardarse en el inmueble correspondiente al número 0810 de calle Inglaterra, ciudad de Temuco, adoptándose por su responsable los resguardos correspondientes.
