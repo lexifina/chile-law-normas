@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, publíquese en el Diario Oficial, comuníquese y archívese.- Por orden del Presidente de la República, Miguel Angel García Caro, Secretario Regional Ministerial de Bienes Nacionales Región de Magallanes y Antártica Chilena.
