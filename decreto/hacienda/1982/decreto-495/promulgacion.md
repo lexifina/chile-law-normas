@@ -1,0 +1,2 @@
+Tómese, razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio de la Cuadra Fabres, Ministro de Hacienda.- Luis Danús Covian, Brigadier General, Ministro de Economía, Fomento y Reconstrucción.- Máximo Silva Bafalluy, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Enrique Seguel Morel, Coronel, Subsecretario de Hacienda.
