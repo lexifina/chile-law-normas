@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Sergio Molina Silva, Ministro de Planificación y Cooperación.- Enrique Krauss Rusque, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Alvaro García Hurtado, Subsecretario de Planificación y Cooperación.
