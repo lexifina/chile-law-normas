@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcances decreto N° 1.414, de 1983 del Ministerio de Educación Pública
+N° 9.297.- Santiago, 12 de Abril de 1984.
+Esta Contraloría General ha procedido a dar curso al decreto del rubro, en virtud del cual se reglamenta la subvención que se otorga a los establecimientos declarados cooperadores de la función educacional del Estado que impartan cursos gratuitos de enseñanza práctica de cualquier rama de la educación, en atención a que dicho documento se ha dictado con arreglo a lo previsto por el artículo 4°, inciso segundo, del decreto ley N° 3.476, de 1980.
+No obstante lo anterior, cumple con manifestar que esta Entidad Fiscalizadora entiende que el artículo 15°, inciso final, se refiere a la subvención otorgada "por" alumnos que tengan entre 15 y 18 años, y no "a" esos educandos, como se expresa en dicha norma.
+Cabe agregar, en cuanto concierne al artículo 36, disposición según la cual, las situaciones no previstas en el decreto serán resueltas por la respectiva Secretaría Regional Ministerial de Educación, que este Organismo Fiscalizador entiende que ello procederá en la medida que se trate de asuntos que el decreto N° 8.144, de 1980, del Ministerio de Educación Pública, que rige supletoriamente la materia de que se trata, conforme a lo dispuesto en el artículo 32°, no encomienda a otras autoridades, y siempre que esas Secretarías Regionales actúen dentro del campo de su competencia.
+Con los alcances que antecede, esta Contraloría General ha dado curso al documento del epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General.
+Al Señor Ministro de Educación Pública Presente.
