@@ -1,0 +1,4 @@
+1.- Modifícase la concesión de servicio público telefónico otorgada a la Compañía de Telecomunicaciones de Chile S.A., RUT Nº 90.635.000-9, con domicilio en calle San Martín Nº 50, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2.- Autorízase a la concesionaria para eliminar el centro de conmutación satélite Ciudad del Niño autorizado mediante decreto supremo Nº 601 de 1995 del Ministerio de Transportes y Telecomunicaciones.
+3.- Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+4.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
