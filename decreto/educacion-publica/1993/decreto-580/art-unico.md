@@ -1,0 +1,2 @@
+Artículo único: A contar desde esta fecha, delégase en el Jefe de la División de Planificación y Presupuesto, la facultad de firmar, en nombre de este Secretario de Estado, toda documentación que se refiera a la regularización de los planos de aquellos establecimientos de enseñanza cuyo propietario es el Ministerio de Educación y que son administrados por personas jurídicas en conformidad al Decreto Ley N° 3.166, de 1980.
+El Jefe de la División de Planificación y Presupuesto, deberá suscribir dicha documentación anteponiendo la formula "Por orden del Ministro de Educación".
