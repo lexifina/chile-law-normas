@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese un suplemento de novecientos mil pesos ($ 900,000) al item 4.023, partida 22 del Presupuesto del Interior para 1913, para el sostenimiento del Cuerpo de Carabineros incluyendo sueldos de jefes, oficiales i tropa.
