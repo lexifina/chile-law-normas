@@ -1,0 +1,2 @@
+1. Certifícase que, entre el 1º de enero de 2004 y el 31 de diciembre de 2004, el arancel aduanero medio ha resultado ser de 2,07% y que la disminución porcentual experimentada por el arancel aduanero medio durante el período ya indicado, ha resultado ser de 27,70%.
+2. Declárase que, a contar del 1º de abril de 2005, la tasa del impuesto establecido en el inciso primero del artículo 11 de la ley Nº 18.211 será de un 1,2%.
