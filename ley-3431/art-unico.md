@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Manuela Albornoz, madre viuda del soldado Ruperto Jiménez, una pension mensual de quince pesos ($ 15), de que disfrutará con arreglo a la lei de montepío militar".
