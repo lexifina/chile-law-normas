@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de quinientos mil pesos ($ 500,000), oro de dieciocho peniques, en la concurrencia de Chile a la Esposicion de San Francisco de California.
