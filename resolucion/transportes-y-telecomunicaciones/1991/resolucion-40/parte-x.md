@@ -1,0 +1,1 @@
+Compleméntase, la resolución N° 33/91 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región, en orden a establecer que el 60% de coincidencia que en ella se fija es el mínimo que se exige entre el trazado troncal y las variantes de los servicios urbanos de la región.
