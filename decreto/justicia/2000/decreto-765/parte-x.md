@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Brink's Chile S.A. y Servicios Brink's S.A.'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 12.373, de fecha 10 de diciembre de 1999, y la escritura pública de fecha 8 de mayo de 2000, ambos otorgados ante el Notario Público de Santiago, don Eduardo Pinto Peralta.
