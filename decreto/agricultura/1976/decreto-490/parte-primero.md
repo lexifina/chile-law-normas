@@ -1,0 +1,2 @@
+Primero: Declárase Monumento Natural de acuerdo a la definición y al espíritu de la "Convención para la protección de la Flora, Fauna y Bellezas Escénicas Naturales de América" a la especie vegetal de carácter forestal denominado Alerce o Lahuén y cuyo nombre científico corresponde al de Fitzroya cupressoides (MOL) JOHNSTON.
+Esta declaración afectará a cada uno de los pies o individuos de la citada especie, cualquiera sea su edad o estado que habitan dentro del territorio nacional.
