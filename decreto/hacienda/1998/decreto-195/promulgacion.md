@@ -1,0 +1,2 @@
+Anótese, comuníquese, tómese razón y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Joaquín Vial Ruiz-Tagle, Ministro de Hacienda subrogante.- Belisario Velasco Baraona, Ministro del Interior subrogante.- Oscar Landerretche Gacitúa, Ministro de Economía, Fomento y Reconstrucción subrogante.- Ricardo Lagos Escobar, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Manuel Marfán Lewis, Subsecretario de Hacienda.
