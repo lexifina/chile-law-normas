@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo único del decreto exento Nº 269 de 1999 del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la suspensión de la veda biológica del recurso Loco (Concholepas concholepas), se prorrogará, para la X y XI Regiones, entre el 6 y el 20 de agosto de 1999, ambas fechas inclusive.
