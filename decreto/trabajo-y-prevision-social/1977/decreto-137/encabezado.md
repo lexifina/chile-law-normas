@@ -1,0 +1,6 @@
+MODIFICA ESTATUTO DE CAPACITACION Y EMPLEO Núm. 137.- Santiago, 4 de Mayo de 1977.- Vistos: lo dispuesto en los decretos leyes 1.446, que aprueba el Estatuto de Capacitación y Empleo, 1.634, de 28 de de Diciembre de 1976, que aprueba la Planta del Servicio Nacional de Capacitación y Empleo, y
+Considerando:
+1.- Que es necesario facilitar a las pequeñas y medianas empresas su incorporación al sistema de capacitación ocupacional ya que, en razón de su tamaño individual, sus posibilidades de aprovechar las franquicias creadas por la ley son limitadas. Con este fin se requiere propiciar la creación de organismos técnicos intermedios, sectoriales o regionales, destinados a promover, organizar, coordinar y supervisar programas de capacitación;
+2.- Que la función subsidiaria del Estado en el campo de la capacitación ocupacional se puede cumplir en forma más adecuada con el concurso de dichos organismos técnicos;
+3.- Que las características del sector agrícola y sus trabajadores difieren de otros sectores para los efectos de la capacitación ocupacional y, por consiguiente, es necesario desarrollar acciones complementarias especiales que refuercen la efectividad de los correspondientes programas,
+Decreto:
