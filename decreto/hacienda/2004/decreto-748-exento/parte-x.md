@@ -1,0 +1,1 @@
+1.- Modifícase el decreto exento de Hacienda Nº 615, de 19 de octubre de 2004, sin publicar, en el sentido de establecer que las fechas de funcionamiento de la Feria Internacional ''Pesca Sur 2005'' a que se refiere dicho decreto, serán desde el 9 al 12 de marzo de 2005, y no aquellas fechas que se indican en el aludido decreto.
