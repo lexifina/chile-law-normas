@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la pensión otorgada por gracia, mediante decreto supremo de Interior Nº2.917 de fecha 2 de diciembre de 1997, en el sentido de dejar establecido que su verdadero nombre es José Omar Barriga Moncada, C.I. 4.687.826-4 y no José Omar Barriga Mondaca, como se consignó en el citado documento.
