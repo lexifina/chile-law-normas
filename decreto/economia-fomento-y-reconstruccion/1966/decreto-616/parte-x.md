@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la "Cooperativa de Vivienda y Servicios Habitacionales Francisco Javier Alday Limitada", de Osorno;
+2º.- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en la escritura pública de 14 de Julio de 1965, suscrita ante el notario de Osorno don Mario Villalobos Navarro modificada por escritura de fecha 8 de Febrero de 1966, otorgada ante el notario don Jorge Keim Braemer, suplente del titular don Mario Villalobos Navarro; y
+3º.- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la "Cooperativa de Vivienda y Servicios Habitacionales Francisco Javier Alday Limitada", de Osorno, inicie sus actividades sociales.
