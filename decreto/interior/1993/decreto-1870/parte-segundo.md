@@ -1,0 +1,1 @@
+Artículo Segundo: Las Pensiones de Gracia que se conceden a las menores, se pagarán hasta que éstas cumplan 18 o 23 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acrediten ser alumna regular de un plantel educacional.
