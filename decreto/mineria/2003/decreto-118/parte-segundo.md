@@ -1,0 +1,1 @@
+Artículo segundo: Los peritos mensuradores que cesen como tales por no haber sido nominados en el presente decreto, se consideran habilitados y en funciones, respecto de las propiedades mineras cuyas operaciones de mensuras estuvieren actualmente realizando y hasta su término y aprobación técnica correspondiente.
