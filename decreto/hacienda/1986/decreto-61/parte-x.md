@@ -1,0 +1,1 @@
+Derógase a contar de la fecha de publicación del presente decreto en el Diario Oficial, la sobretasa arancelaria de 8% que afecta a la importación de las mercancías que se clasifican en la posición 84.15.01.00 del Arancel Aduanero.
