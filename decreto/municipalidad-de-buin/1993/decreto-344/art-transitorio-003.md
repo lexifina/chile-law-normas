@@ -1,0 +1,2 @@
+Artículo 3°: Para cumplir todo lo señalado en esta Ordenanza, la Municipalidad otorgará de inmediato un permiso provisorio por dos años renovables para que los Sindicatos puedan asociarse con empresarios mecanizados y explotar el río. Esta franquicia dará lugar a que los sindicatos se capitalicen y constituyan empresas de carácter económico. Esta asociación queda facultada para operar en la zonificación artesanal.
+Para cumplir con el espíritu de este artículo la Municipalidad otorgará una franquicia a la asociación de un 50% menos por extracción de áridos por metro cúbico.
