@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Museo del Salitre Chacabuco" que podrá usar también el nombre de "Corporación Chacabuco", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de febrero y 18 de noviembre de 2003, ambas otorgadas en la Notaría Pública de Antofagasta, de don Vicente Castillo Fernández.
