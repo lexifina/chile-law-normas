@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Casa de la Madre de Dios'', con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 6 de julio de 2004, otorgada ante la Notario Público Interino de la Sexta Notaría de Santiago, doña Pamela Cecilia Hernández Machuca.
