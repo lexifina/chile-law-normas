@@ -1,1 +1,0 @@
-ART. 36 Cuando la DGAC reciba de otros Estados, Recomendaciones sobre Seguridad, una vez analizadas, comunicará al Estado informante las medidas de prevención que se han tomado o aquellas que se proyecta adoptar.
