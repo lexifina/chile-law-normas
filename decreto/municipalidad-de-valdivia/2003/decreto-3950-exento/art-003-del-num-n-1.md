@@ -1,0 +1,3 @@
+Artículo 3º: Para los efectos de esta Ordenanza se entiende por:
+Supermercado: Toda edificación cerrada destinada a la venta al público de productos diversos, mediante el sistema de autoservicio, generalmente en una misma sala de venta, cuya superficie de sala de expendio no puede ser inferior a 70 m2., y disponer a lo menos de dos pasillos con un ancho mínimo cada pasillo de 1,2 metros si no se ha previsto el uso de carros, y de 3,0 metros si se ha previsto dicho uso.
+Autoservicio: El sistema de venta en el que se disponen los artículos al alcance del comprador, el cual va tomando los que le interesan y los paga al salir del establecimiento.
