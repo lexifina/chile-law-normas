@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América sobre Cooperación para el Desarrollo Internacional, suscrito el 16 de abril de 1998, cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
