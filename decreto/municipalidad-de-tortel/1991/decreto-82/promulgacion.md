@@ -1,0 +1,1 @@
+Anótese, comuníquese a quien corresponda, infórmese a la Intendencia de la XIa. Región Aysén, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales correspondientes, Carabineros de Chile Retén Tortel, Cúmplase y Archívese.- Jorge Eric Vera Vera, Alcalde.- Sergio Enrique Barría Chavarría, Secretario Municipal.
