@@ -1,0 +1,1 @@
+Artículo único.- Confiérese el Patrocinio Oficial del Gobierno a la Feria Exposición de Verano "Expoverano 1988", organizada por la "Asociación Gremial Agrícola Central", que se efectuará en la ciudad de Talca, entre los días 01 y 11 de Diciembre de 1988, ambas fechas inclusive.
