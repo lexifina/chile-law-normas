@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión del Señor Pentecostal Autónoma", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de diciembre de 1987, y 27 de febrero de 1990, otorgadas ante los Notario Públicos de Santiago, don Aliro Veloso Muñoz y don Benjamín García González, suplente del anterior, respectivamente.
