@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Para los efectos de conceder la asignación de estímulo y desempeño durante el año 2006, el convenio a que hace referencia el numeral 3 del artículo 3º, se celebrará dentro de los 90 días siguientes a la publicación de la presente ley.
