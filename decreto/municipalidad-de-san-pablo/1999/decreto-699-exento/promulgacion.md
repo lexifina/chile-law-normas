@@ -1,0 +1,1 @@
+Anótese, transcríbase a los departamentos municipales que corresponda, comuníquese, publíquese en el Diario Oficial, cúmplase y archívese en su oportunidad.- Omar Alvarado Aguero, Alcalde.- José Solís González, Secretario Municipal.
