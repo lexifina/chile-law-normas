@@ -1,0 +1,1 @@
+Rectifícase el decreto Nº 246, de 1980, del Ministerio de Agricultura, en el sentido de que se reemplaza en su Nº 3, el nombre de don Vicente Rojas Alvarez por el de don Manuel Jesús Saavedra San Martín como integrante de la Comisión Liquidadora de la Cooperativa de Reforma Agraria Mixta "San Jorge de Romeral Ltda.".
