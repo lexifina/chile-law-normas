@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION QUE INDICA
+Núm. 1.533 exenta.- Valparaíso, 4 de junio de 2004.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante memorándum Nº 172 de fecha 2 de junio de 2004; lo dispuesto en el DFL Nº 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el decreto exento Nº 383 de 2004, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 316, Nº 414 y Nº 910, todas de 2004, de esta Subsecretaría.
+Considerando:
+Que mediante decreto exento Nº 383, de 2004 del Ministerio de Economía, Fomento y Reconstrucción, se modificaron las cuotas globales anuales de captura de Anchoveta y Sardina común, aumentando las fracciones artesanales de las mencionadas especies asignadas al área marítima de la VIII Región.
+Que conforme lo anterior corresponde redistribuir las fracciones antes señaladas ascendentes a 3.154 toneladas de Anchoveta y 2.962 toneladas de Sardina común, entre las organizaciones de pescadores artesanales de la VIII Región, que registran capturas de las mencionadas especies en el período comprendido entre el 1 de febrero y el 30 de abril de 2004.
+Resuelvo:
