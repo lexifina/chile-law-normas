@@ -1,3 +1,3 @@
 Artículo 3º.- Para los efectos del presente decreto, se entenderá por beca el beneficio consistente en el siguiente subsidio único:
-- En Educación Básica, ascendente a $72.861.- al año por beneficiario, que se pagará en cuatro cuotas iguales en los meses de abril, junio, agosto y octubre. - En Educación Media, ascendente a $150.185.- al año por beneficiario, que se pagará en cuatro cuotas iguales en los meses de abril, junio, agosto y octubre.
-- En Educación Superior: Universidades, Institutos Profesionales y Centros de Formación Técnica, ascendente a $472.690 al año por beneficiario que se pagará en nueve cuotas iguales de abril a diciembre.
+- En Educación Básica, ascendente a $74.260.- al año por beneficiario, que se pagará en cuatro cuotas iguales en los meses de abril, junio, agosto y octubre. - En Educación Media, ascendente a $153.068.- al año por beneficiario, que se pagará en cuatro cuotas iguales en los meses de abril, junio, agosto y octubre.
+- En Educación Superior: Universidades, Institutos Profesionales y Centros de Formación Técnica, ascendente a $481.765 al año por beneficiario que se pagará en nueve cuotas iguales de abril a diciembre.
