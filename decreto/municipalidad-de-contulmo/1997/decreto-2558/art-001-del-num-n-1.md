@@ -1,0 +1,1 @@
+Artículo 1º: Conforme con lo establecido en la Ley Nº 19.388, que introdujo modificaciones al DL. 3.063/de 1979, sobre Rentas Municipales, la Municipalidad deberá cobrar el Derecho de Aseo correspondiente al año 1998, cuyo monto fue fijado por la I. Municipalidad de Contulmo, en la suma de $18.790.- anuales, por cada unidad habitacional, vivienda, kiosco, local o sitio eriazo.

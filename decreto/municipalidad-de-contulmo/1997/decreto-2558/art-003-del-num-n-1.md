@@ -1,0 +1,1 @@
+Artículo 3º: Estarán exentos del pago referido en el artículo anterior, aquellos usuarios cuya vivienda, unidad habitacional a la que se le otorga el servicio, tenga un avalúo fiscal igual o inferior a 25 U.T.M. y aquellos predios que no se le preste el servicio de extracción de basura.
