@@ -1,0 +1,3 @@
+1.- Desígnase a D. Carolina Alejandra Rojas Muñoz, RUN: 13.290.678-5, en el cargo de Directora de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, grado 2° EUS, 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente de acuerdo al Art. 19º de la ley Nº19.185, en calidad de titular a contar del 10 de mayo de 2002.
+2.- El desempeño de estas funciones está afecta a rendición de fianza y por razones impostergables de buen servicio la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud.
