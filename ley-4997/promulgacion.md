@@ -1,0 +1,2 @@
+I por cuanto, he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, a treinta de Septiembre de mil novecientos treinta y uno.- MANUEL TRUCCO.- Arturo Prat.
