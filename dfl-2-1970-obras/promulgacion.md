@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese e insértese en la recopilación de Leyes de la Contraloría General de la República.- E. FREI M.- Hugo Trivelli Franzolini, Ministro de Obras Públicas y Transportes subrogante.- Patricio Rojas Saavedra, Ministro de la Vivienda y Urbanismo subrogante.- Andrés Zaldívar Larraín, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Dios guarde a Ud.- Carlos Valenzuela R., Subsecretario de Obras Públicas.
