@@ -1,0 +1,5 @@
+1º.- En los procesos de selección para Programas Privados de Viviendas Progresivas, además de los factores de puntaje que se señalan en el artículo 12 del D.S. Nº 140 (V. y U.), de 1990, se considerará el siguiente factor adicional:
+''Postulante incluido en el Programa Chile Barrio: 100 puntos.''.
+El puntaje a que se refiere el párrafo anterior se agregará, cuando corresponda, al señalado en la letra a) del inciso primero del artículo 12 del D.S. Nº 140 (V. y U.), de 1990.
+2º.- Para obtener el puntaje a que se refiere el número anterior, el postulante deberá acreditar, a satisfacción del Serviu respectivo, durante el correspondiente período de postulación, que se encuentra incluido en el Programa Chile Barrio.
+Disposición transitoria.- Lo dispuesto en la presente resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial, no obstante lo cual no se aplicará a las selecciones que se ejecuten conforme a cierres de registros efectuados hasta la fecha de dicha publicación, las que se regirán por las disposiciones vigentes al momento del cierre.
