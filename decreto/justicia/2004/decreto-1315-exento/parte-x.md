@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Sociedad Chilena de Informática Clínica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de octubre de 2002 y 28 de enero de 2004, ambas otorgadas en la Notaría Pública de Santiago, de doña Antonieta Mendoza Escalas.
