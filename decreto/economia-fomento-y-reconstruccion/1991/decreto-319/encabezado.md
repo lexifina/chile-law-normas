@@ -1,0 +1,6 @@
+ELIMINA VEHICULOS AUTORIZADOS POR DECRETO DE ECONOMIA QUE INDICA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DE LA COMISION NACIONAL DE RIEGO
+Núm. 319.- Santiago, 29 de Julio de 1991.- Vistos Artículos 1° y 3° del Decreto Ley No. 799 de 1974, modificado por el DFL No. 12-2345 de 1979, del Ministerio del Interior; Circular No. 9277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980, todos de la Contraloría General de la República; Decretos de Economía N°s. 474 de 1981, 73 de 1990 y 30 de 1991; lo solicitado por la Comisión Nacional de Riego en su Oficio Ord. No. 898-91 y antecedentes que se acompañan.
+Considerando:
+Que, mediante Decreto de Economía No. 474 de 1981 se autorizó a varios vehículos de la Comisión Nacional de Riego, entre otros las 3 camionetas Chevrolet Pick-up, año 1980, para que circularan durante días Sábados en la tarde, Domingos y festivos, provistos del correspondiente disco distintivo.
+Que, las camionetas antes señaladas fueron dadas de baja por Resolución No. 90 de 1991, y la Comisión Nacional de Riego adquirió 3 nuevos vehículos en su reemplazo y ha solicitado autorización para que éstos puedan circular durante los días ya mencionados Que, por lo anterior se hace necesario eliminar los vehículos antes señalados del decreto No. 474 de 1981, de Economía,
+Decreto:
