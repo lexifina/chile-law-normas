@@ -1,0 +1,1 @@
+Modifícase el inciso segundo del Artículo 74 del Decreto Supremo N° 212, de 15 de octubre de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a reemplazar la frase "los dos años calendario anteriores." por "más de dos años calendario consecutivos, inmediatamente anteriores al de la solicitud de renovación."
