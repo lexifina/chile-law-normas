@@ -38,6 +38,22 @@ MECLOCUALONA 3-(o-clorofenil)2-metil-4-
 (3H) quinazolinona
 METACUALONA 2-metil-3-o-tolil-4(3H)-
 quinazolinona
+DMA dl-2,5-dimetoxi-
+alfa-metilfenet
+ilamina
+PMA 4-metoxi-
+alfa-
+metilfenile
+tilamina
+CATINONA (-) alfa-aminopropiofenona
+TMA dl-3,4,5-trimetoxi-alfa-
+metilfeniletilamina
+DOET dl-2,5-dimetoxi-4-etil-alfa-
+metilfeniletilamina
+MMDA dl-5-metoxi-3,4-metilenedioxi
+-alfa-metil-fenil etilamina
+MDMA dl-3,4-metilenedioxi-N, alfa
+-dimetil-feniletilamina
 Las sales de las sustancias enumeradas en esta Lista y toda sustancia alucinógena o de efectos nocivos análogos
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano y
@@ -49,8 +65,22 @@ METAMFETAMINA
 METILFENIDATO Eter metílico del ácido
 alfa-fenil-(2-piperidil
 acético)
-MDA Metilendiozamfetamina
+MDA Metilendiozam
+fetamina
 TMA 3,4,5 Trimetoxiamfetamina
+CATINA d-treo-2-amino-1-
+hidroxi-1-(Norps
+eudoefedrina)
+fenilpro
+pano
+FENETILINA dl-3,7-dihidro-1,3-
+dimetil- 7-(2-(1-
+metil-2- fenile
+til) amino -
+etil)-1-1H-
+purina-2,6 -
+dionia
+LEVANFETAMINA 1-alfa-metilfenetilamina
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
 DROGAS: LISTA III
@@ -133,6 +163,16 @@ PIPRADROL alfa, alfa-difenil-2-
 piperidinametanol
 PROBARBITAL Acido 5 etil-5-isopropil-barbitúrico
 TRANILCIPROMINA 2 fenil ciclopropanamina
-PROLINTANO
+PROLINTANO N - : dl - Netil - alfa -
+metilfeniletilamina
+FENCANFAMINA: dl - N - etil - 3 - fenilbiciclo -
+(2,2,1)-heptan - 2 - amina
+MEFENOREX: dl - N - (3 - cloropropil) -
+alfa - metiifenetilamina
+PROPILHEXEDRINA: dl - l - ciclohexil - 2 -
+metilaminopropano
+PIROVALERONA: dl - 1 - (4 - metilfenil)
+- 2 - (1 - pirrolidinil)
+- 1 - pentatona
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
