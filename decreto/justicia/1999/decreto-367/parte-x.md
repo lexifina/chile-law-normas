@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Caminando con Cristo'', con domicilio en la provincia de Limarí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 15 de septiembre de 1998, ante el Notario Público de Ovalle, don Héctor Manuel Ferrada Escobar.
