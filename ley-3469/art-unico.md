@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir la suma de ciento setenta i cinco mil seiscientos ochenta i ocho pesos, noventa centavos ($ 175,688.90) en la construccion de una cuadra del Rejimiento Chacabuco, i de una muralla para cerrar la propiedad fiscal en que se levantará el edificio.
