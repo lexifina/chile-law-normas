@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese la veda biológica del recurso Merluza del sur (Merluccius australis), establecida en el artículo 1º del decreto exento Nº603 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, entre el 5 de febrero y el 31 de julio de 1999, ambas fechas inclusive.
