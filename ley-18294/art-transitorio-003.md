@@ -1,1 +1,1 @@
-Artículo 3°.- En tanto no se creen e instalen los Juzgados de Policía Local en las nuevas comunas, los actuales Juzgados mantendrán la competencia territorial que tengan a la fecha de vigencia de esta ley.
+ARTICULO 3° En tanto no se creen e instalen los Juzgados de Policía Local en las nuevas comunas, los actuales Juzgados mantendrán la competencia territorial que tengan a la fecha de vigencia de esta ley.
