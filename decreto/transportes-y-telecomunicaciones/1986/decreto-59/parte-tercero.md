@@ -1,0 +1,1 @@
+TERCERO, para efectos de lo dispuesto en el inciso final del artículo 4°, a que se refiere la letra d) del número primero, el año 1986 será el comprendido entre la fecha de publicación de este decreto y el 31 de Diciembre.
