@@ -1,0 +1,2 @@
+Artículo cuarto.- El Presidente y el Secretario del Consejo, dentro del plazo de ciento ochenta días de constituido éste y de acuerdo a las necesidades del Servicio, propondrán al Presidente de la República la Planta definitiva del Personal que tendrá el Consejo de Estado.
+El decreto respectivo llevará, además, la firma del Ministro de Hacienda, y en él podrá hacerse la ubicación dentro de la escala única de remuneraciones, conforme a la Planta provisoria a que se refiere el artículo primero transitorio de este decreto ley.
