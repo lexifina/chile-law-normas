@@ -1,0 +1,1 @@
+Artículo segundo, El Ministerio de Bienes Nacionales arbitrará las medidas necesarias para que los bienes individualizados en el artículo anterior sean destinados al Servicio Nacional de Capacitación y Empleo, SENCE, para sus fines propios.
