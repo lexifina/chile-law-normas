@@ -1,0 +1,6 @@
+ACEPTA RENUNCIA Y NOMBRA INTEGRANTE DEL CONSEJO CONSULTIVO NACIONAL DE LA COMISION NACIONAL DEL MEDIO AMBIENTE
+Núm. 52.- Santiago, 30 de marzo de 2000.- Visto: Lo dispuesto en el artículo 32° Nº8 de la Constitución Política de la República, los artículos 78° y 79° de la ley Nº19.300, sobre Bases Generales del Medio Ambiente, los artículos 1° letra f) y 2° del decreto Nº166 de 1999, del Ministerio Secretaría General de la Presidencia, que aprobó el nuevo Reglamento del Consejo Consultivo Nacional y de las Comisiones Regionales del Medio Ambiente, y
+Considerando:
+1. Que el señor Eduardo Arriagada Moreno ha presentado su renuncia al señor Ministro Secretario General de la Presidencia, con fecha 17 de marzo de 2000, a su calidad de miembro integrante del Consejo Consultivo de la Comisión Nacional del Medio Ambiente como representante del Presidente de la República.
+2. Que de conformidad con lo dispuesto en el artículo 2° del decreto Nº166 de 1999, del Ministerio Secretaría General de la Presidencia, corresponde al Presidente de la República designar a un nuevo representante que reemplace en sus funciones al señor Eduardo Arriagada Moreno por el período que restare de los dos años por los cuales fue nombrado.
+D e c r e t o:
