@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de setenta i nueve mil ochocientos cuarenta i un pesos noventa i cuatro centavos en el pago de las obligaciones contraidas por el Ministerio de Instruccion Pública, correspondiente a la Seccion Secundaria, Superior i Especial.
