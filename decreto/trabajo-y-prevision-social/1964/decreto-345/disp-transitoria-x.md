@@ -1,0 +1,4 @@
+ARTICULO TRANSITORIO.- Para el año 1964, los aportes del Servicio de Seguro Social se efectuarán de acuerdo a las siguientes reglas:
+a) El Servicio de Seguro Social practicará una liquidación de las imposiciones recibidas al 30 de Junio de 1964 y traspasará todos los fondos que resultaren, sin mayor trámite, a la Caja de Accidentes del Trabajo, la que procederá a constituir el fondo y la cuenta especial que se indican en el artículo 11.o;
+b) El Servicio de Seguro Social confeccionará un presupuesto estimativo para el segundo semestre del año y calculará las sextas partes que deberá integrar a la Caja de Accidentes del Trabajo los primeros diez días de cada mes, y
+c) Al término del año se hará efectiva la liquidación correspondiente y, el eventual reintegro de excedentes si los hubiere, en conformidad a las normas del artículo 12.o del presente Reglamento.
