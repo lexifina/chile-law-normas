@@ -1,0 +1,1 @@
+1.- Apruébase la siguiente ordenanza local sobre ocupación de bienes nacionales, de uso público, que corresponden a calles ciegas y pasajes en fondo de saco y que permite su cierro. ORDENANZA Nº 3 ORDENANZA LOCAL SOBRE OCUPACION DE BIENES NACIONALES DE USO PUBLICO QUE CORRESPONDEN A CALLES CIEGAS Y PASAJES EN FONDO DE SACO Y QUE PERMITE SU CIERRO
