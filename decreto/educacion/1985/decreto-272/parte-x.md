@@ -1,0 +1,3 @@
+Por decreto de la referencia se han aprobado Planes y Programas Especiales de Estudio para Segundo Ciclo de la Educación Media Técnico-Profesional, a contar del año escolar 1986 y hasta el año escolar 1990, inclusive, para la Escuela Industrial "El Salvador", de Talca.
+ESPECIALIDADES:
+1.- Instrumentista en Ejecución Musical.
