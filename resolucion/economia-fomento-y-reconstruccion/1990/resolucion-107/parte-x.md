@@ -1,0 +1,1 @@
+1.- Acéptase, a contar desde el 23 de Abril de 1990, la renuncia voluntaria presentada por D. Jaime Marcelo Baeza Gil (RUT No. 5.317.653-4), a la designación como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción Subrogante en la VIa. Región, dispuesto por Decreto Nº 270 de 1987, de Economía.
