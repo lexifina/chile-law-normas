@@ -1,0 +1,26 @@
+Efectúense las siguientes rectificaciones en la Lista Anexa que contiene la resolución No. 361 exenta, de fecha 27 de enero de 1989, publicada en el Diario Oficial del día 31 del mismo mes y año.
+En la página 6, primera columna del Diario Oficial
+DONDE DICE: AUTOMOVIL 316
+1.760 cc. 2 BENC MEC NORM A03515085 85 5.300.000.
+DEBE DECIR: AUTOMOVIL 316
+1.760 CC. 2 BENC MEC NORM A03515085 85 4.600.000.
+En la página 9, primera columna del Diario Oficial
+DONDE DICE: AUTOMOVIL SKYLARK
+2.460 CC. 4 BENC MEC NORM A05012077 77 1.220.000.
+DEBE DECIR: AUTOMOVIL SKYLARK
+2.460 CC. 4 BENC MEC NORM A05012077 77 1.100.000.
+En la página 28, segunda columna del Diario Oficial
+DONDE DICE. AUTOMOVIL PONY SEDAN
+1.200 CC. 4 BENC MEC NORM A22007087 87 1.820.000.
+DEBE DECIR: AUTOMOVIL PONY SEDAN
+1.200 CC. 4 BENC MEC NORM A22007087 87 1.700.000.
+En la página 31, segunda columna del Diario Oficial
+DONDE DICE: AUTOMOVIL 929 SEDAN
+2.000 CC. 4 BENC MEC NORM A32533081 81 1.810,000.
+DEBE DECIR: AUTOMOVIL 929 SEDAN
+2.000 CC. 4 BENC MEC NORM A32533081 81 1.600.000.
+En la página 95, segunda columna del Diario Oficial
+DONDE DICE: STATION W SUNNY 1.3 DX
+1.300CC. 5 BENC MEC NORM S37508087 87 2.190.000.
+DEBE DECIR: STATION W SUNNY 1.3 DX
+1.300 CC. 5 BENC MEC NORM S37508087 87 1.800.000.
