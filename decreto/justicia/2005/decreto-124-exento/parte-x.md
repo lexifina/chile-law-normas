@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Calera de Tango", que podrá usar también el nombre "Codeca", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de septiembre de 2003 y 29 de julio y 22 de noviembre de 2004, otorgadas en la Notaría Pública de San Bernardo, de don Lionel Rojas Meneses.
