@@ -1,0 +1,1 @@
+Cuarta.- Las modificaciones introducidas a la ley Nº 19.553 por el artículo 1º de la presente ley en sus numerales 1, 2, 4, 5 y 6, regirán desde la fecha de vigencia de las disposiciones objeto de modificación.
