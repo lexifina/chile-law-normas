@@ -1,0 +1,3 @@
+Artículo Segundo: La Pensión de Gracia que se concede, se pagará hasta que el beneficiario cumpla 23 años de edad, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.
+Facúltase a doña Gloria del Carmen Echeverría Navarrete, madre del menor, para cobrar la pensión en su representación, hasta que el beneficiario cumpla 18 años de edad.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
