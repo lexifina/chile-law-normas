@@ -1,0 +1,6 @@
+# Decreto 435 de 1995, Ministerio del Interior: CONCEDE PENSION, POR GRACIA, A DOÑA MERCEDES AGUSTINA ORTIZ ARANEDA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=13362&idVersion=1995-03-24>
+- Date: 1995-03-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de marzo de 1995 (1995-03-24); publicada en el Diario Oficial el 24 de marzo de 1995, promulgada el 30 de enero de 1995)
+- Text layer: html
+- Units: 1
