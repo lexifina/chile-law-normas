@@ -1,0 +1,2 @@
+Artículo quinto.- El plazo total de las obras será de 20 años, de acuerdo al siguiente cronograma:
+Fecha de inicio: Agosto 1997 Fin Primer Tercio: Enero 2003 Fin Segundo Tercio: Enero 2010 Fecha de Término: Diciembre 2016 Sin perjuicio de lo anterior, estos plazos empezarán a correr desde la fecha de la total tramitación del presente decreto, debiendo adecuarse el cronograma a tal circunstancia si ello ocurriese con posterioridad a la fecha comprometida para la iniciación de las obras.
