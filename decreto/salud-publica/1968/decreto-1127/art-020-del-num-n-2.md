@@ -1,0 +1,1 @@
+Artículo 20º- Corresponderá a la Contraloría General de la República, de acuerdo con sus atribuciones legales, fiscalizar el cumplimiento de las disposiciones contempladas en este Reglamento en sus visitas inspectivas.
