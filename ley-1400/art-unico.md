@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Sociedad "Proteccion Mútua La Mujer, Union e Igualdad" de Antogagasta, el permiso requerido por el artículo 556 del Código Civil para que pueda conservar, hasta por el término de treinta años, la propiedad de una casa i sitio que posee en la calle de Sucre de esa ciudad.
