@@ -1,0 +1,2 @@
+ARTICULO PRIMERO.- Autorízase al Presidente de la República para pagar a la Casa Morgan Grenfell i Compañía los dos millones de libras esterlinas que esta institucion de crédito avanzó al Gobierno de Chile para cancelar, a su vencimiento, los Vales del Tesoro emitidos por igual cantidad, en virtud de la autorizacion contenida en la lei número 2,845, de 26 de Enero de 1914.
+La suma necesaria para efectuar este pago se tomará de los fondos destinados a la conversion metálica.
