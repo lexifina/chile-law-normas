@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a las Direcciones de Control, Asesoría Jurídica, Administración Municipal, Administración y Finanzas, Tránsito y Transportes, Aseo y Ornato, Dom, Secpla, Secretaría Municipal y archívese.- Roberto Sepúlveda Hermosilla, Alcalde.- Gonzalo Torres Ferrari, Secretario Municipal (S).
