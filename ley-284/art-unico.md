@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la "Casa de Huérfanos de la Serena" el permiso requerido por el artículo 556 del Código Civil para conservar por el término de treinta años la posesion de la propiedad raiz que tiene adquirida en dicha ciudad.
