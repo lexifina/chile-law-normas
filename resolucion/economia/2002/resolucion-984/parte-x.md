@@ -1,6 +1,0 @@
-Por resolución Nº 984, de 22 de mayo de 2002, de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA MEDITERRANEO LIMITADA, para ampliar actividades pesqueras extractivas con la nave "Terranova", autorizada por las resoluciones Nº 924, de 1989, Nº 1.370 de 1990, y Nº 1.949, ambas de 2001, todas de esta Subsecretaría.
-La interesada podrá realizar actividades pesqueras con las naves individualizadas precedentemente, en el área marítima que a continuación se indica, donde podrán capturar los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre la V a VII y IX Regiones, por fuera del área de reserva artesanal, con cerco: Jurel fino y Sardina redonda; b) En el área marítima comprendida entre la V a VII y IX Regiones, por fuera de las 60 millas náuticas, con arrastre: Jurel fino y Sardina redonda.
-Modifícase el numeral 2º de la resolución Nº 1.949, de 1989 y el numeral 1º de la resolución Nº 1.949, de 2001, ambas de esta Subsecretaría, que autorizó a Compañía Pesquera Mediterráneo Limitada para operar la nave "Terranova", en el sentido de actualizar las siguientes características náuticas de dicha embarcación:
-Bodega 748.40 m3
-Potencia motor principal 2170.00 HP
-Potencia motores auxiliares 789.00 HP
