@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO Las pensiones y los montepíos a que se refiere esta ley cuyos montos estuvieran determinados a la fecha de su vigencia, serán reliquidados de oficio por las respectivas instituciones de previsión.
