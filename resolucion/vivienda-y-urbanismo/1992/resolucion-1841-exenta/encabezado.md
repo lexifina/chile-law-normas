@@ -1,0 +1,7 @@
+MODIFICA RESOLUCION EXENTA No.923, DE 1992
+Santiago, 15 de Julio de 1992.- Hoy se resolvió lo que sigue:
+Núm.1.841 exenta.- Visto: El D.S. No.44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, la resolución exenta No.923, de este Ministerio, de fecha 31 de marzo de 1992, publicada en el Diario Oficial del 03 de abril de 1992; y,
+Considerando:
+a) Que mediante resolución exenta No.923, de este Ministerio, de 1992, se llamó a inscripción de postulantes al Sistema General Unificado de Subsidio Habitacional (primer llamado 1992 y llamado 1-92 a postulación para la adquisición o construcción de viviendas emplazadas en zonas de renovación urbana), fijándose en 988.000 UF y en 52.000 UF, el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el primer llamado 1992 y en el llamado 1-92 a postulación para la adquisición o construcción de viviendas emplazadas en zonas de renovación urbana, respectivamente, y su distribución regional por tramos de valor de vivienda;
+b) Que una vez concluido el período de inscripción correspondiente a dichos llamados a postulación se ha estimado conveniente modificar dichas distribuciones regionales y por tramos de valor de vivienda, en atención a las características que presenta la demanda habitacional por este tipo de ayuda y, de esta forma, obtener un mejor aprovechamiento de este beneficio, dicto la siguiente,
+Resolución:
