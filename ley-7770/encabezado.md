@@ -1,0 +1,2 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR A LA SOCIEDAD DE SOCORROS MUTUOS "HIJAS DEL TRABAJO" EL BIEN RAIZ DE PROPIEDAD FISCAL QUE SE INDICA Por cuanto el Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
