@@ -1,0 +1,3 @@
+Artículo Unico.- Agrégase el siguiente artículo 3° transitorio al reglamento para la constitución y funcionamiento de los Comités Paritarios de Higiene y Seguridad, aprobado por el decreto supremo No. 54, de 1968, del Ministerio del Trabajo y Previsión Social:
+"Artículo 3° transitorio.- Durante el año 1990 no se exigirá el requisito ordenado por la letra d) del artículo 10 en relación con los representantes de los trabajadores ante el Comité Paritario de Higiene y Seguridad.
+Con todo, transcurrido dicho lapso, cesarán en su cargo los representantes de los trabajadores que no cumplieren con la exigencia señalada en la letra antes citada".
