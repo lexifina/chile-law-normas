@@ -1,0 +1,1 @@
+Agrégase en el inciso 1° del artículo transitorio del Decreto Supremo de Hacienda N° 175, de 23 de febrero de 1987, agregado por el Decreto Supremo de Hacienda N° 683, de 18 de agosto de 1987, a continuación del punto aparte (.) que se reemplaza por una coma (,), la siguiente frase: "y que hayan sido transportados a partir desde la fecha de vigencia de la ley N° 18.502."
