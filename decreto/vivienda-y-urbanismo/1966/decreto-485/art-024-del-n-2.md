@@ -1,0 +1,2 @@
+Artículo 24º- La planta de cargos y remuneraciones, y el encasillamiento del personal que efectúe el Vicepresidente Ejecutivo, regirán anualmente desde el 1º de Enero del año correspondiente, cualquiera que sea la fecha del decreto supremo que apruebe la planta.
+Si por cualquier causa, la aprobación de la planta o el encasillamiento se efectuare con posterioridad al 1º de Enero, los empleados tendrán derecho a continuar percibiendo la remuneración establecida en la planta del año anterior, sin perjuicio de lo dispuesto en el inciso precedente.
