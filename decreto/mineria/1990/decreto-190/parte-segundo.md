@@ -1,1 +1,0 @@
-Artículo segundo. Autorízase al Contratista Chile Hunt Oil Company y Empresa Nacional del Petróleo para realizar únicamente investigaciones geosísmicas del subsuelo en los sectores del Parque Nacional Lauca y del Monumento Natural Salar de Surire que están situados dentro del Area de Contrato, ubicada en el Altiplano de Arica, Primera Región de Tarapacá.
