@@ -1,0 +1,1 @@
+"Artículo único. Libérase de los impuestos que gravan los espectáculos públicos y del impuesto de cifras de negocios a los espectáculos que contrate y proporcione el Subdepartamento de Bienestar Social de la Segunda Zona Naval, en el Teatro y en cualquier recinto de la Base Naval de Talcahuano".
