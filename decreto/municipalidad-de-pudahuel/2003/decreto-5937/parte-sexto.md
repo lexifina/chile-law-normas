@@ -1,0 +1,1 @@
+Artículo sexto: Asimismo, deberán inscribirse en el Registro las entidades donantes que lo soliciten, de acuerdo a lo señalado en leyes que exijan que la Municipalidad autorice la donación para la obtención de beneficios tributarios

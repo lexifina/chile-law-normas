@@ -1,0 +1,1 @@
+Artículo décimo: Cualquier otra transferencia a organismos del Estado, autónomos, Corporaciones o Fundaciones, deberán regirse por esta ordenanza, en lo que correspondiere de acuerdo a la ley. Rigiéndose estrictamente por las leyes que las regulan y por el Convenio que suscriba con la municipalidad.

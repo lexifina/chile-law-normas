@@ -1,0 +1,1 @@
+Artículo vigésimo sexto: Podrán formar parte de la rendición, los comprobantes mediante los cuales las instituciones receptoras acrediten la ayuda directa entregada a los beneficiarios de los programas correspondientes, siempre que en éstos se les individualice con su nombre, RUT, domicilio y ayuda recibida.
