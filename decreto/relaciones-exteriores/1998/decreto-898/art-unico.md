@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación Turística, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Federativa del Brasil el 26 de marzo de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
