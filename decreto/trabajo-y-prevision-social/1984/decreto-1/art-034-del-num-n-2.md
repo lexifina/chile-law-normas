@@ -1,0 +1,2 @@
+Artículo 34º.- El personal que tenga a su cargo el manejo de bienes o fondos del Servicio de Bienestar, deberá rendir caución suficiente, no inferior a un año de remuneración, cuyo monto será determinado por la Directiva del Servicio.
+Los funcionarios de la Institución a quienes, en razón del cargo que desempeñen, les corresponda dirigir o tener a su cargo la administración del Servicio de Bienestar, estarán obligados a rendir caución, la que se regirá por las modalidades señaladas en la Ley Nº 10.336.

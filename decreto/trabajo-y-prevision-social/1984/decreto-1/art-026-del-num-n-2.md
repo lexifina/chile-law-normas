@@ -1,0 +1,1 @@
+Artículo 26º.- Los préstamos no serán reajustables y deberán ser amortizados en un plazo de hasta 10 meses a partir del mes siguiente al de su otorgamiento. Devengarán un interés de hasta un 1% mensual, teniendo presente que este interés corriente no sobrepase la tasa fijada por la Ley Nº 18.010.

@@ -1,0 +1,1 @@
+Artículo 28º.- El derecho a solicitar los beneficios que concede el Servicio de Bienestar caducará luego de transcurridos seis meses desde la fecha en que se haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlos.
