@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación "Chile Veintiuno" ", que podrá usar indistintamente el nombre "Chile 21", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de noviembre de 1995 y 27 de febrero de 1996, otorgadas ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
