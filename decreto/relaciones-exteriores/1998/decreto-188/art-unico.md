@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio para el Arreglo Pacífico de los Conflictos Internacionales, adoptado en La Haya el 18 de octubre de 1907; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
