@@ -1,1 +1,0 @@
-Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales y archívese.- Hugo Leyton Blest, Alcalde de la Comuna de El Monte.- Florencio Escobar Morales, Secretario Municipal subrogante.
