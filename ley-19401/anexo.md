@@ -1,0 +1,3 @@
+Tribunal Constitucional Proyecto de ley que modifica la Ley N° 19.281, que establece normas sobre arrendamiento de
+viviendas con promesa de compraventa El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad del artículo 40, contenido en el número 58) del artículo único de dicho proyecto, y que por sentencia de 1° de agosto de 1995, lo declaró constitucional.
+Santiago, Agosto 3 de 1995.- Rafael Larraín Cruz, Secretario.
