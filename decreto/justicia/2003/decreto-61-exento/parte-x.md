@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Deportes Andina", que podrá usar también el nombre "Cordep - Andina", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de abril de 2001 y 29 de mayo y 14 de agosto de 2002, otorgadas en la Notaría Pública de Santiago de don Clovis Toro Campos.
