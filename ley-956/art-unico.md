@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a la Ilustre Municipalidad de San Felipe, para que conceda, por el término de veinticinco años, el uso de las calles i plazas de dicha ciudad, con el objeto de establecer el servicio de alumbrado eléctrico o de gas.
