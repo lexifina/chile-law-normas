@@ -1,0 +1,2 @@
+4. La Comision Organizadora, tan pronto como sea nombrada, procederá a constituirse y organizar el Banco Central.
+Para este fin, requerirá de cada uno de los Bancos comerciales establecidos en el pais, tanto nacionales como estranjeros, que le presenten una solicitud escrita de adhesion al Banco Central, tomará las disposiciones necesarias para la emision y venta de las acciones y para la primera eleccion de Directores, y adoptará toda clase de medidas adecuadas para llevar rápidamente a buen término la organizacion preliminar del Banco.
