@@ -1,0 +1,1 @@
+Artículo primero: Concédese por Gracia, a cada una de las siguientes personas: Iris del Carmen Gacitúa Escobar, RUT. 2.632.993-0; Iris de las Mercedes Rebolledo Pérez, RUT. 7.611.711-K, una pensión equivalente a uno y medio ingreso mínimo mensual.
