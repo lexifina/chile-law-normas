@@ -1,0 +1,2 @@
+1. Apruébanse los planes y programas presentados por la Escuela de Conductores Profesionales denominada Sociedad Deorsola Ibáñez Limitada, nombre fantasía "Escuela de Conductores Interlagos Ltda.", representada por Anamaría Chenú Deorsola y Vicente Ibáñez González correspondientes a la obtención de licencia profesional clases A1, A2, A3, A4 y A5.
+2. Incorpórense los planes y programas aprobados al registro que para estos efectos llevará la Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
