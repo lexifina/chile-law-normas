@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada Automóvil Club de Chile representada por Fernando Araya Granifo y Fernando Gangas Muñoz, para impartir los cursos conducentes a la obtención de licencia profesional clase A-1, en la sede ubicada en Antonio Bellet Nº 153, comuna de Providencia, Santiago.
