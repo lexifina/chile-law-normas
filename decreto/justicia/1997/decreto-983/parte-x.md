@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de San Juan de la Costa'' con domicilio en la provincia de Osorno, Décima Región de los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 6 de noviembre de 1996, y 12 de septiembre de 1997, ambas otorgadas ante el Notario Público de Osorno, don Luis Mario Villalobos Navarro.
