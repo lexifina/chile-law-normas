@@ -1,0 +1,2 @@
+Artículo transitorio.- Lo dispuesto en el artículo 23 bis A del D.S. Nº 62 (V. y U.), de 1984, agregado por el artículo único del presente decreto, se aplicará exclusivamente por el Serviu Metropolitano hasta que, mediante resoluciones conjuntas del Ministro de Vivienda y Urbanismo y del Ministro de Hacienda, se disponga su aplicación por otro u otros Serviu del país.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
