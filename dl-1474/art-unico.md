@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Convención Interamericana sobre Régimen Legal de Poderes para ser utilizados en el Extranjero, suscrita en Panamá el 30 de Enero de 1975, en la Conferencia Especializada Interamericana sobre Derecho Internacional Privado.
