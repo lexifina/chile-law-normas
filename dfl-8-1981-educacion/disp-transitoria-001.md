@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los aportes fiscales y el crédito fiscal Universitario que corresponderá al instituto Profesional de Santiago, se determinará conforme a lo establecido en el DFL. N° 4, de 1981, en sus artículos transitorios 1°, 2°, 4° y 5°.
