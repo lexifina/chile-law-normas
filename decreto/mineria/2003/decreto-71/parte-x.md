@@ -1,0 +1,1 @@
+Artículo único: Renuévase a contar del 22 de agosto de 2003, por un período de tres años, la designación como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear en representación del Sr. Ministro de Minería, al Dr. Eric Goles Chacc (RUT Nº 6.097.186-2).
