@@ -1,0 +1,6 @@
+# Resolución 2102 EXENTA de 1997, Ministerio de Vivienda y Urbanismo: FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA POSTULAR AL LLAMADO EXTRAORDINARIO TITULO I DE 1997 DEL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL Y AL LLAMADO EXTRAORDINARIO TITULO II DE 1997 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES, DOCUMENTOS QUE DEBEN ACOMPAÑARSE A ELLAS O EXHIBIRSE Y SU FORMA DE PRESENTACION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=75030&idVersion=1997-08-20>
+- Date: 1997-08-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de agosto de 1997 (1997-08-20); publicada en el Diario Oficial el 20 de agosto de 1997, promulgada el 18 de agosto de 1997)
+- Text layer: html
+- Units: full text (no article headings found)
