@@ -1,0 +1,1 @@
+1.- Derógase en todas sus partes el DS (M) No. 2, de 14 de Febrero de 1984, que expropia Predio "Villa Las Caperuzas", ubicado en la Península de Tumbes, Comuna de Talcahuano, de Propiedad Cooperativa de Viviendas y Servicios Habitacionales "Villa Las Caperuzas Limitada", de Talcahuano, Rol de Avalúo No. 7002 12 de la misma comuna.
