@@ -1,0 +1,2 @@
+Incorpórase a la nómina de aditivos establecida por resolución No. 1764 del 10 de Agosto de 1981, el producto denominado Clopidol, sólo para aves. La administración de este producto debe ser suspendida 5 días antes del sacrificio.
+En la elaboración y comercio del producto referido deberá cumplirse las exigencias establecidas en el Decreto No. 307 de 1979 y en el Decreto No. 302 de 1980, ambos del Ministerio de Agricultura, y en la Resolución No. 1764, de 1981, del Servicio Agrícola y Ganadero.
