@@ -1,0 +1,1 @@
+Artículo transitorio. El ítem que en el próximo Presupuesto consulte fondos para responder de la cuota fiscal correspondiente al doble de las erogaciones que los particulares hagan para obras camineras, serán excedible hasta concurrencia de la obligación fiscal".
