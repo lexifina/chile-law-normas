@@ -1,1 +1,1 @@
-Artículo 2°.- DEROGADO.-
+Artículo 2°. DEROGADO
