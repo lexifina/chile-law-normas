@@ -1,0 +1,5 @@
+CREA COMISION MIXTA DE JUSTICIA Y SALUD CON EL FIN QUE INDICA
+Núm. 104.- Santiago, 12 de febrero de 1998.- Visto: Lo dispuesto en el decreto ley Nº3.346, de 1980; en el decreto supremo Nº924, de 1981, del Ministerio de Justicia; en el decreto ley Nº2.763, de 1979; y en el decreto supremo Nº391, de 1980, del Ministerio de Salud.
+Considerando: La necesidad de aunar los esfuerzos de los Ministerios de Justicia y sus organismos dependientes con los del Ministerio de Salud que se relacionan con el Poder Ejecutivo, a través de esta Secretaría de Estado para solucionar la situación de las personas que padecen enfermedades mentales y se encuentran procesadas, sobreseídas o absueltas por los Tribunales de Justicia, o bien que experimenten estos trastornos durante el cumplimiento de condenas en los establecimientos penitenciarios del país; y
+Teniendo presente: Lo dispuesto en el artículo 35 de la Constitución Política de la República, y las atribuciones que se conceden en el artículo 1º párrafo I Nº 6 de la ley Nº16.436, y artículo 1º Nº 98 del decreto supremo Nº654, de 1994, del Ministerio del Interior.
+D e c r e t o:
