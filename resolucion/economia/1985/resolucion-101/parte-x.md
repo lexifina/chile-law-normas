@@ -1,0 +1,2 @@
+1° Autorízase la existencia legal de la Federación Regional de Cooperativas de Vivienda Bío Bío Limitada, de sigla FERVICOOP Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 02 de Septiembre de 1985 al final del Repertorio a cargo de don Humberto Enríquez Fr"dden, Notario Público de Concepción, con el No. 1.560.
