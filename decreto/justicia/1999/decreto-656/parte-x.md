@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Puertas del Cielo El Gran Remanente'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de agosto de 1997 y 26 de agosto de 1998, otorgadas ante el Notario Público de Santiago, don Héctor Bown Ortega.
