@@ -1,0 +1,1 @@
+Artículo único: Establécese como fecha el 15 de Marzo de 1993, a contar de la cual se hará exigible en la II Región, la obligatoriedad de portar en los vehículos que efectúen servicios interurbanos de Transporte Público de Pasajeros, el Certificado de Inscripción en el Registro Nacional de Servicios de Transportes de Pasajeros, a que se refiere el D.S. N° 212, antes mencionado.
