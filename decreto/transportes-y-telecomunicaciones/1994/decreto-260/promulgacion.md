@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, notifíquese a la interesada y publíquese en el Diario Oficial.- Por Orden del Presidente de la República, Narciso Irureta Aburto, Ministro de Transportes y Telecomunicaciones.
