@@ -1,0 +1,2 @@
+Artículo 12º: La Dirección de Obras Municipales podrá autorizar la disposición final de escombros y elementos similares a éstos, en terrenos particulares y bienes nacionales de uso público, cuyo único propósito sea el de rellenar y/o nivelar terrenos. Para estos efectos, la solicitud deberá ser presentada por el propietario o administrador del inmueble respectivo.
+Los escombros se pueden asimilar a residuos sólidos domiciliarios, por lo tanto también pueden ser dispuestos en vertedero Municipal, previo pago de los derechos Municipales correspondientes.

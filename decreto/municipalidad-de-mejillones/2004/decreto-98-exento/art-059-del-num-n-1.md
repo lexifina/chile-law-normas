@@ -1,0 +1,1 @@
+Artículo 59º: Se prohíbe el lavado de vehículos en la vía pública. Así mismo, se prohíbe a los talleres de reparaciones de vehículos de cualquier tipo desarrollar sus labores en áreas públicas, el infractor de dicho artículo será sancionado por una multa de 0,5 U.T.M., actualizada al mes de la emisión de la multa.

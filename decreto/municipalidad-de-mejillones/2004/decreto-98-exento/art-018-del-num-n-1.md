@@ -1,0 +1,1 @@
+Artículo 18º: Para el traslado por vía terrestre de arena, tierra u otro material particulado factible de producir emisiones de polvo a la atmósfera, previo a la colocación de la carpa o del elemento protector correspondiente, se deberá rociar con agua la superficie del material a transportar.

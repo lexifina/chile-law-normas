@@ -1,0 +1,1 @@
+Artículo 39º: Se prohíbe la colocación de letreros callejeros, afiches, volantes o carteles que llamen a la participación en eventos musicales, populares o de cualquier índole en murallas, postes, aceras o muros de propiedad privada y/o pública, o rocas de planicies, cerros o colinas, por el efecto de contaminación visual que produce.

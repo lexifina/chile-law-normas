@@ -1,0 +1,1 @@
+Artículo 67º: Los derechos detallados en el artículo anterior, podrán ser modificados, actualizados e incorporados nuevos derechos por medio de decretos alcaldicios. Dichos derechos estarán a disposición del público en las oficinas de la Dirección de Obras Municipales.

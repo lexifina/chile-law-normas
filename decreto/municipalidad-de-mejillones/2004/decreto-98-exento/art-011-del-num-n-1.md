@@ -1,0 +1,1 @@
+Artículo 11º: Se prohíbe arrojar y/o almacenar los residuos o elementos descritos en el artículo anterior en terrenos de particulares sin la autorización expresa del propietario del mismo, del Municipio y del departamento respectivo dependiente Servicio de Salud de Antofagasta.
