@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 27 de enero de 2003 a don Mario Sandro Valenzuela Vásquez, RUT 6.232.623-9, Planta de Directivos, Director Regional Tesorero grado 6º EU., para que desempeñe la función de Tesorero Provincial de la Tesorería de Maipú.
