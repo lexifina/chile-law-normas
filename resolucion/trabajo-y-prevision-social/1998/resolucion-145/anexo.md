@@ -1,0 +1,5 @@
+CERTIFICADO
+Certifico que por resolución Nº E-145-98, de fecha 11 de mayo de 1998, se aprobó la reforma introducida a los estatutos de la Administradora de Fondos de Pensiones Provida S.A., acordada en la Junta General Extraordinaria de Accionistas celebrada en la ciudad de Santiago el día 24 de abril de 1998, cuya acta se redujo a escritura pública con fecha 28 de abril de 1998, ante el Notario de Santiago, don Eduardo Avello Concha.
+Extracto de reforma de estatutos: Se acuerda reformar los estatutos sociales, disminuyendo de nueve a siete el número de los miembros del Directorio, para lo cual se modifica el artículo séptimo de los estatutos sociales, conforme al siguiente tenor:
+Artículo séptimo: ''La sociedad será administrada por un Directorio compuesto de siete miembros. El Directorio durará un período de dos años, al término del cual deberá renovarse totalmente, pudiendo sus miembros ser reelegidos indefinidamente''.
+Santiago, 11 de mayo de 1998.- Andrés Cuneo Macchiavello, Superintendente Subrogante.
