@@ -1,0 +1,1 @@
+4° Notifíquese la presente resolución por carta certificada a los Sres. Luis Alfredo Pacheco Rivera, presidente del "Partido Socialdemócrata" en formación; Eugenio Velasco Letelier y Luis Matta Valdés, en representación de "Socialdemocracia Chilena" en formación.- Juan Ignacio García Rodríguez, Director.
