@@ -1,0 +1,1 @@
+Artículo final: Derógase totalmente, a contar de la publicación del presente Reglamento, el decreto supremo Nº 13, de 23 de enero de 1996, del Ministerio de Bienes Nacionales, publicado en el Diario Oficial el 17 de octubre de 1996, que reglamenta el D.L. Nº 2.695, de 1979.
