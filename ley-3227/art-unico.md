@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir la cantidad de un millon trece mil pesos ($ 1.013,000) en atender al pago del valor de las prendas de vestuario para el Ejército, contratadas en el año 1916.
