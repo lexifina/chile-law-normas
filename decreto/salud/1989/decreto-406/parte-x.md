@@ -16,11 +16,10 @@ de piperidina (éster))
 a) En el Título III, "De la Producción y Expendio", reemplázase por una coma (,) el punto final existente al término del artículo 33 y agréguese a dicha disposición el texto que se indica a continuación: "salvo que contenga dosis mínimas de productos psicotrópicos y el Instituto de Salud Pública de Chile autorice específicamente distribuir muestras médicas y promover esos medicamentos".
 b) En el Título V "De las Listas de Psicotrópicos", agréguese al final del Subtítulo "Drogas:
 Lista II", el siguiente producto:
-RACEMATO DE METAMFETAMINA (±)-N,a-dimetilfenetilamina
-c) En el mismo Título V, "De las Listas de
+RACEMATO DE METAMFETAMINA (±)-N,a-dimetilfenetilamina c) En el mismo Título V, "De las Listas de
 Psicotrópicos", en el Subtítulo "Drogas:
 Lista III", al final de la nómina de productos agréguese el siguiente:
-BURENORFINA 21-ciclopropil-7-alfa- (S)1-
+BUPRENORFINA 21-ciclopropil-7-alfa- (S)1-
 hidroxi-1,2,2-trimetilpropil-
 6,14-endo-etano-6,7,8, 14-te
 trahidrooripavina
