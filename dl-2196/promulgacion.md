@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.
+AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea de Chile.- CESAR MENDOZA DURAN, General Director de Carabineros.- Carlos Le May Délano, Vicealmirante, Comandante en Jefe de la Armada subrogante.- César Benavides Escobar, General de División, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Julio Bravo Valdés, Coronel, Subsecretario de Guerra.
