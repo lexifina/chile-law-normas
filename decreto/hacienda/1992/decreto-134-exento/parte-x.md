@@ -1,0 +1,1 @@
+Déjase sin efecto la sobretasa arancelaria provisoria de 10% sobre el valor aduanero en la importación del Arroz que se clasifica en las subposiciones arancelarias 1006.10; 1006.20; 1006.30 y 1006.40, dispuesta por el Decreto Exento de Hacienda No. 84, de 1992, publicado en el Diario Oficial de fecha 6 de Junio de 1992.
