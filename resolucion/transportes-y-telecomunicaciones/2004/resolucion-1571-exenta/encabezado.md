@@ -1,0 +1,9 @@
+FIJA NIVEL DE CONSUMO MENSUAL PROMEDIO PARA LA OFERTA DE PLANES DE ALTO CONSUMO
+Santiago, 29 de noviembre de 2004.- Con esta fecha se ha resuelto lo que sigue:
+Núm. 1.571 exenta.- Vistos:
+a) Lo dispuesto en la Ley Nº18.168, General de Telecomunicaciones;
+b) Lo dispuesto en el decreto ley Nº1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones;
+c) Lo dispuesto en el decreto supremo Nº742 de 24 de diciembre de 2003, del Ministerio de Transportes y Telecomunicaciones, que regula las condiciones en que pueden ser ofrecidas tarifas menores y planes diversos por los operadores dominantes del servicio público telefónico local necesarias para proteger los intereses y derechos de los usuarios;
+d) Lo dispuesto en la resolución Nº520 de 1996, que fija el texto refundido y sistematizado de la resolución Nº55, de 1992, ambas de la Contraloría General de la República.
+Considerando: Que se hace necesario fijar el nivel de consumo telefónico mensual promedio en número de minutos, que determinará la aplicación de la categoría de Planes de Alto Consumo definida en el artículo 2º del decreto individualizado en la letra c) de los Vistos, considerando al efecto lo ordenado en la disposición transitoria segunda del mismo; y en uso de mis atribuciones legales;
+Resuelvo:
