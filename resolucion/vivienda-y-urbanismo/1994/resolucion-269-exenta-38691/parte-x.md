@@ -1,0 +1,2 @@
+a) Resérvese de 180 viviendas básicas del Programa 1994, 4 cupos para la atención especial de adultos mayores, autorizándose al SERVIU XIa. Región para este efecto.
+b) Dichas viviendas se localizan en la ciudad de Coyhaique y corresponden al Conjunto Habitacional 180 Viviviendas Básicas construidas por la Empresa Constructora "L. y D.", dándose un plazo de 10 días a contar de la fecha de publicación en el Diario Oficial de esta resolución. Los requisitos y modalidades de inscripción serán los contenidos en el D.S. N° 62/84 de (V. y U.) y sus modificaciones posteriores.-
