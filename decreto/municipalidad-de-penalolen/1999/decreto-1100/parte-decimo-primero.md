@@ -1,0 +1,2 @@
+Artículo Décimo Primero: Del quórum. Los acuerdos de la asamblea se adoptarán por la unanimidad de los participantes. No obstante, la asamblea podrá formular declaraciones, bastando para su adopción la mayoría absoluta de los participantes. En caso de empate, se tomará una segunda votación; de persistir el empate, corresponderá al alcalde el voto dirimente para resolver sobre la materia.
+Los acuerdos y declaraciones tomadas en contravención o con omisión de cualquiera de las disposiciones de esta Ordenanza serán nulos.
