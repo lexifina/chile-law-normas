@@ -1,0 +1,1 @@
+Artículo Segundo: Derógase la Resolución Exenta N° 185 de 1984, de la Subsecretaría de Telecomunicaciones, y sus modificaciones posteriores, que aprobó la Norma para el Servicio Móvil Terrestre de Radiocomunicaciones a través de Repetidora Comunitaria.
