@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 373, de 28 de diciembre de 1990, se ha aprobado, a contar del año escolar 1991, un plan especial de estudio de educación media humanístico - científica de adultos para el Colegio Particular "Yanquiray", de Santiago.
