@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia del Dios Vivo'', con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de abril y 20 de noviembre de 1998, otorgadas ante los Notarios Públicos de Santiago, René Benavente Cash y don Andrés Allende Vial, suplente del anterior, respectivamente.
