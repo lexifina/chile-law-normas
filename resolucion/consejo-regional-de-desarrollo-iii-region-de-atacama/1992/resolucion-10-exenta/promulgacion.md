@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de Atacama, publíquese, comuníquese a la Ilustre Municipalidad de Caldera y archívese.- Raúl Barrionuevo Barrionuevo, Presidente Corede Atacama.- Alberto Vidal Gaete, Secretario Ejecutivo Corede Atacama.
