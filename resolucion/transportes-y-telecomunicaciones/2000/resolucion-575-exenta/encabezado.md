@@ -1,5 +1,4 @@
 MODIFICA RESOLUCION Nº144 EXENTA, DE 1979
-(Resolución)
 Santiago, 22 de mayo de 2000.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 575 exenta.- Vistos:
 a) El decreto ley Nº1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones;
