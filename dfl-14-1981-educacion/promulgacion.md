@@ -1,0 +1,2 @@
+Tómese razón, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de la Contraloría General de la Repúbica.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Ministro del Interior.- Sergio de Castro Spikula, Ministro de Hacienda.- Alfredo Prieto Bafalluy, Ministro de Educación Pública.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Miguel Kast Rist, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Manuel J. Errázuriz Rozas, Subsecretario de Educación.
