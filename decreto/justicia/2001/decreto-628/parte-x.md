@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Instituto de Educación y Gestión Solidaria", que podrá usar el nombre de "O.N.G. Educación y Gestión Solidaria", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.128/01, con fecha 01 de marzo de 2001, ante el Notario Público de Viña del Mar, don Raúl Tavolari Vásquez.
