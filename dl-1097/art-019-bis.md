@@ -1,7 +1,6 @@
 Artículo 19 bis.- Cuando una institución financiera fiscalizada presente inestabilidad financiera o administración deficiente, el Superintendente, por resolución fundada, podrá imponerle total o parcialmente y por el plazo máximo de seis meses, renovable por una vez por el mismo período, una o más de las siguientes prohibiciones:
 1.- Otorgar nuevos créditos a cualquiera persona natural o jurídica vinculada, directamente o a través de terceros, a la propiedad o gestión de la institución.
-2.- Renovar por más de ciento ochenta días cualquier LEY 18818 crédito.
-3.- Alzar o limitar las garantías de los créditos vigentes.
+2.- Renovar por más de ciento ochenta días cualquier LEY 18818 crédito. 3.- Alzar o limitar las garantías de los créditos vigentes.
 4.- Adquirir o enajenar bienes corporales o incorporales que correspondan a su activo fijo o a sus inversiones financieras.
 5.- Enajenar documentos de su cartera de colocaciones.
 6.- Otorgar créditos sin garantía.
@@ -16,6 +15,7 @@ d) Haya pagado tasas de interés al público que superen en un 20% o más los pr
 e) Haya otorgado créditos a personas relacionadas, directamente o a través de terceros, a la propiedad o gestión de la empresa en términos más favorables en cuanto a plazo, tasas de interés o garantías que los concedidos a terceros en operaciones similares o cuando haya concentrado créditos a dichas personas relacionadas por más de una vez su capital pagado y reservas.
 f) Haya celebrado contratos de prestación de servicios o adquisición o enajenación de activos de cualquiera naturaleza con personas relacionadas, directamente o a través de terceros, con su propiedad o gestión, y que hayan sido objetados con un fundamento preciso por la Superintendencia, en forma previa a su celebración o con posterioridad a ella.
 g) Los auditores externos de la empresa señalen reservas acerca de la administración o de la estabilidad de la entidad como empresa en marcha.
+h) Se haya incumplido gravemente el plan a que se refiere el artículo 28 de la Ley General de Bancos.
 Sin perjuicio de lo dispuesto en el artículo 20, los directores, gerentes, administradores o apoderados que, sin autorización escrita del Superintendente, acuerden, ejecuten o hagan ejecutar cualquiera de los actos prohibidos en virtud de este artículo, serán sancionados con presidio menor en sus grados medio a máximo.
 Durante el lapso a que se refiere este artículo, la renovación o renuncia de los directores de la institución o la renuncia o término de contrato de sus gerentes, administradores o apoderados no producirán efecto alguno, si tales actos no han sido autorizados por el Superintendente.
 Si durante ese mismo período se convocara a junta de accionistas para aumentar el capital de la institución, fusionarla o vender sus activos, el Superintendente podrá modificar el plazo de convocatoria y el número de avisos que deben publicarse con este mismo objeto.
