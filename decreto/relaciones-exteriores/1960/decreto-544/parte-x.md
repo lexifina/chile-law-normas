@@ -1,0 +1,4 @@
+Por cuanto, la República de Chile suscribió con fecha veintiséis de octubre de mil novecientos cincuenta y seis el Estatuto del Organismo Internacional de Energía Atómica, concertado en la ciudad de Nueva York en la fecha antes indicada.
+Y por cuanto el mencionado Estatuto ha sido ratificado por mí, previa aprobación del Congreso Nacional, según consta en el oficio 3.070, de fecha 21 de septiembre de 1960, de la H. Cámara de Diputados, y la ratificación ha sido depositada en el Departamento de Estado, en Washington, con fecha 19 de septiembre de 1960.
+Por tanto,
+y en uso de la facultad que me confiere la parte 16.ª del artículo 72° de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial".
