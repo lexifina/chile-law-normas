@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el edificio ubicado en Avda. Francisco de Aguirre Nº 260, de La Serena, el cual funciona la Secretaría Regional Ministerial de Educación de la IV Región de Coquimbo, según área delimitada en el plano que se adjunta y que forma parte del presente decreto.
