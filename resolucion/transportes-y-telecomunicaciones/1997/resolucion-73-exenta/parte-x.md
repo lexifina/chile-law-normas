@@ -1,0 +1,1 @@
+1.- Autorízase a la empresa de Radiotaxi Teletaxi S.A. Ltda. a pintar o adherir en los costados exteriores de las puertas traseras el logotipo conteniendo la expresión "TELETAXI", escrito horizontalmente y de igual forma su número telefónico, de los taxis adscritos al servicio de Radiotaxi de la misma empresa.
