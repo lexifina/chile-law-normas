@@ -1,0 +1,1 @@
+Artículo 1°.- La instalación de los tribunales a que se refieren los artículos 1° y 4°, como asimismo, la presentación de las ternas correspondientes a su personal, se efectuarán una vez que la Corporación Administrativa del Poder Judicial ponga a disposición de las Cortes de Apelaciones de Santiago y de San Miguel el local destinado al funcionamiento de estos tribunales.
