@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Odontológica de Concepción", con domicilio en la Provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de Julio de 1990 y 11 de Febrero de 1991, otorgadas ante el Notario Público de Concepción don Jorge Condeza Vaccaro.
