@@ -1,3 +1,0 @@
-Por Resolución N°. 1.301, de 02 de Octubre de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, prorrógase por 30 días, a contar de esta fecha, el plazo otorgado a PESQUERA COLOSO S.A., RUT N°.
-93.065.000-5, domiciliada en Santiago, en el numeral 3° de la Resolución N°. 536, de 1991, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una fuerza mayor.
-Modifícase el numeral 2° de la Resolución N°. 536, de 1991, de esta Subsecretaría, en el sentido de corregir el error incurrido al mencionar la nave "Con Con", siendo su correcta denominación "Bio - Bio" y, elimínase el numeral 10° de la misma Resolución.
