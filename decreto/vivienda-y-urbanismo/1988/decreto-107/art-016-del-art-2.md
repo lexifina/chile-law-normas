@@ -1,0 +1,1 @@
+ARTICULO 16: Servidumbre: La Servidumbre del acueducto de la primera impulsión de agua potable deberá ser respetado no aceptándose edificaciones sobre ella, estas áreas serán tratadas como áreas verdes de uso público, y/o vialidad
