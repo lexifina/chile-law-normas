@@ -1,0 +1,1 @@
+1.- Déjanse sin efecto en todas sus partes las resoluciones exentas números 319, de 23 de abril de 2002, y 500, de 28 de junio de 2002, individualizadas en las letras b) y c), respectivamente, de los Vistos.
