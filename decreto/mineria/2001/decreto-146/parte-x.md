@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Marco Colodro Hadjes, como Director de libre elección, en representación de S.E. el Presidente de la República, en la Corporación Nacional del Cobre-Chile, nombramiento que fue dispuesto por D.S. Nº 99 del año 2000 del Ministerio de Minería.
