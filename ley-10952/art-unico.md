@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, al ex Secretario de la Corte Suprema don Jorge Figueroa Zavala, el derecho a acogerse a los beneficios establecidos en el artículo 64 de la ley N.o 10.343, abonándosele los 9 días que le faltan para enterar un año en su último puesto de Secretario de la Corte Suprema.
