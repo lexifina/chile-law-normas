@@ -1,0 +1,4 @@
+FIJA NUEVOS PRECIOS MAXIMOS PARA SERVICIO PUBLICO DE DISTRIBUCION DE ELECTRICIDAD EN COMUNAS QUE SE INDICAN
+Núm. 738.- Santiago, 17 de diciembre de 1997.- Visto: Lo informado por la Comisión Nacional de Energía en su Oficio Ord. Nº 1123 del 12 de diciembre de 1997, lo establecido en el artículo 92 del D.F.L. Nº 1 de 1982 de Minería, en la Ley Nº 19.540, Ley de Presupuestos del Sector Público para el año 1998, en el Decreto Nº 300 y Nº 708, ambos de 1997 del Ministerio de Economía, Fomento y Reconstrucción, en la Ley Nº 10.336, y la facultad que concede el artículo 32º de la Constitución Política de la República.
+Considerando: El aumento significativo en el nivel tarifario experimentado en algunas comunas rurales del país producto de la redefinición técnica en la segmentación de áreas típicas de distribución, efectuada en la fijación de fórmulas tarifarias de distribución para el período 1996-2000.
+D e c r e t o:
