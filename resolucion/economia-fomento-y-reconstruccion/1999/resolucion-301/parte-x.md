@@ -1,4 +1,0 @@
-Por resolución Nº 301, de 12 de febrero de 1999, de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A., para sustituir la nave ''Oficina Germania'', autorizada para operar por resolución Nº 34, de 1994, de esta Subsecretaría por una nave en construcción, cuyas características náuticas son las siguientes: Eslora total: 34,27 m.; T.R.G.
-(Internacional): 238; Capacidad de bodega: 344,25 m3.
-Fíjase como zona de operación de la nave reemplazante, el área de pesca correspondiente al litoral de la I y II Regiones, donde podrá extraer con cerco, por fuera del área de reserva artesanal, los siguientes recursos hidrobiológicos: Anchoveta, Sardina española, Jurel.
-Déjase sin efecto la resolución Nº 34, de 1994, de esta Subsecretaría, que autorizó a Compañía Pesquera Camanchaca S.A. para operar la nave ''Oficina Germania'', en virtud de lo dispuesto en la presente resolución.
