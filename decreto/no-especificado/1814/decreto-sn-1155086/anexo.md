@@ -1,0 +1,1 @@
+Para los empleos de Juez mayor de Alta Policía i Asesor de Fiscal de lo civil, i Relator del Tribunal de Apelaciones, se han nombrado para el primero al Dr. don José María Pozo, i su asesor Dr. don Timoteo Bustamante; para fiscal al Dr. don José Tadeo Mancheño; i para Relator al Dr. don Juan Francisco Meneses.
