@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA QUE ACEPTE, EN LAS CONDICIONES QUE INDICA, LA DONACION DEL TERRENO QUE SEÑALA, UBICADO EN LA CIUDAD DE BRASILIA (BRASIL), CON EL OBJETO DE CONSTRUIR EN EL LA SEDE DE LA EMBAJADA DE CHILE ANTE EL GOBIERNO DE LOS ESTADOS UNIDOS DEL BRASIL.
+Por cuanto, el Honorable Congreso Nacional, según oficio 123, de la Honorable Cámara de Diputados, de fecha 16 de agosto de 1961, ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
