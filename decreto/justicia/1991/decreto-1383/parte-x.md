@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada La Cruz", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 13 de marzo y 23 de septiembre de 1991, otorgadas ante los Notarios Públicos de Rancagua, don René Ernesto Pica Pemjean y doña Sofía Vega Díaz, suplente del anterior, respectivamente.
