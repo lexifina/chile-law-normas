@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese a los Departamentos Municipales, al Juzgado de Policía Local y a Carabineros de La Calera, cúmplase y archívese.- Osvaldo R. Burgos Aguilera, Alcalde.- Miguel A. Olivares Ibacache, Director de Obras, Secretario Municipal y de Alcaldía.
