@@ -1,0 +1,1 @@
+Artículo tercero: Los valores que se perciban por los certificados mencionados en el artículo primero se destinarán al pago que este Ministerio debe efectuar al Servicio de Registro Civil e Identificación por el costo del timbre digital y a los gastos administrativos propios del servicio prestado.
