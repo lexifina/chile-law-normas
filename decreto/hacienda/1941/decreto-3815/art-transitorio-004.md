@@ -1,0 +1,1 @@
+Artículo 4.o La facultad otorgada a la Caja de Crédito Hipotecario por el artículo 55 de la presente ley, podrá ejercitarla, indistintamente, con documentos de consolidación contratados de acuerdo con el decreto ley N.o 466, de 22 de Agosto de 1932, o con sus propias letras de crédito, estimadas a la par.
