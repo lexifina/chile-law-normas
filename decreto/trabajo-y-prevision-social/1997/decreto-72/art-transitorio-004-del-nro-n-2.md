@@ -1,0 +1,1 @@
+Artículo 4º: Mientras no se contempla en la planta de la Caja de Previsión de la Defensa Nacional el cargo de Jefe del Servicio de Bienestar, la referencia que este Reglamento hace a aquél se deberá entender efectuada a quien se le asigne tales funciones.

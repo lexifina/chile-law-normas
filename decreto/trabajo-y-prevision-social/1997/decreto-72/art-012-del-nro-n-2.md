@@ -1,0 +1,1 @@
+Artículo 12º: El reintegro de los préstamos señalados en el artículo 9º, deberá hacerse en cuotas mensuales, iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
