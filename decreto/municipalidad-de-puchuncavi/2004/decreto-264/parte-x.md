@@ -1,0 +1,4 @@
+1.- Anótese que se presentaron observaciones a la "Enmienda al Plan Regulador Comunal de Puchuncaví, Zona de Equipamiento Deportes y Equipamiento Menor, Localidad de Horcón".
+2.- Modifíquese el proyecto de "Enmienda al Plan Regulador Comunal de Puchuncaví, Zona de Equipamiento Deportes y Equipamiento Menor, Localidad de Horcón", documento archivado en el libro de Registro de Documentos del Concejo Nº 03, bajo los números 116, 167 y 168.
+3.- Apruébese la "Enmienda al Plan Regulador Comunal de Puchuncaví, Zona de Equipamiento Deportes y Equipamiento Menor, Localidad de Horcón" con sus modificaciones, documento archivado en el libro de Registro de Documentos del Concejo Nº 04, bajo los números 42, 43, 44 y 45.
+4.- Publíquese en el Diario Oficial el presente decreto alcaldicio junto con el Acuerdo del Concejo Municipal y la ordenanza respectiva.
