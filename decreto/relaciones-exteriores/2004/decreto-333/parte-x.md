@@ -1,0 +1,1 @@
+1. Nómbrase Ministro de Relaciones Exteriores Subrogante a don Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción, por el término de 3 días, a contar del 15 al 17 de diciembre del año 2004.
