@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Restaurada por Jesucristo", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 06 de diciembre de 1990, 28 de octubre de 1991 y 13 de marzo de 1992, otorgadas ante los Notarios Públicos de Valdivia, don Rafael Tejeda Naranjo, las dos primeras y doña Carmen Podlech Michaud, la última, respectivamente.
