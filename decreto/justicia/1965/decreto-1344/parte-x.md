@@ -1,0 +1,2 @@
+1.o.- Concédese personalidad jurídica a la corporación denominada "Asociación Mutual de Aprovisionamiento del Estado", con domicilio en. Santiago.
+2.o.- Apruébanse los estatutos por los cuales se ha de regir dicha Asociación en los. términos en que da testimonio la escritura pública de fecha cuatro de Mayo de mil novecientos sesenta y cuatro, otorgada ante el notario de Santiago, don Pedro Avalos Ballivián, modificada por escritura pública de fecha treinta y uno de Marzo de mil novecientos sesenta y cinco, otorgada ante el notario de esta ciudad don Luis Azocar Alvarez.
