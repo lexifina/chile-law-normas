@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Praxair Chile S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de abril de 2002 y 10 de abril de 2003, otorgadas en las Notarías Públicas de Santiago, de doña Antonieta Mendoza Escalas y de don Fernando Opazo Larraín, respectivamente.
