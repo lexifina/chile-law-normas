@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Ministerio Jesús la Luz del Mundo'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de noviembre de 1998 y 17 de marzo de 2000, otorgadas ante el Notario Público de Quilpué don Carlos Montenegro Torres, la primera, y ante el Notario Público de Santiago, don Raúl Undurraga Laso, la segunda.
