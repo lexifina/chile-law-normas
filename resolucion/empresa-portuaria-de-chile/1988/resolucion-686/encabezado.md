@@ -1,0 +1,4 @@
+MODIFICA TARIFAS Y DEROGA RESOLUCION QUE INDICA
+(Resolución)
+Núm. 686.- Valparaíso, 15 de Julio de 1988.- Vistos: Los artículos Nºs. 18 y 75 del DS No. 198 de fecha 10.09.81, publicado en el Diario Oficial de fecha 23 de Noviembre de 1981; lo dispuesto en la resolución No. 029 de fecha 12.01.88, que deja sin efecto el punto No. 3 letras A y B de la resolución No. 0328 de fecha 30.05.86, con la sola excepción de la tarifa T-920 -Parqueo Vehicular-; lo dispuesto en la resolución No. 0658 de fecha 05.07.88; la necesidad de racionalizar la prestación de otros servicios; la necesidad de ajustar los valores tarifarios y establecer servicios no contemplados en el reglamento tarifario (DS No. 198/81); las facultades delegadas por resolución No. 250 de fecha 21.12.81 de la Dirección del Servicio y, en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador del Puerto de Valparaíso, dicto la siguiente:
+Resolución
