@@ -1,0 +1,1 @@
+"Artículo único.- Concédese a doña Mercedes Venegas v. de Nogueira derecho a gozar del montepío a que habría tenido opcion si hubiera estado viuda cuando falleció su hijo el teniente segundo de la Armada Nacional, don Neftalí Nogueira."
