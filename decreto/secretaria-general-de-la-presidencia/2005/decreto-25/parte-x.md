@@ -1,0 +1,1 @@
+1.- Desígnase a D. Alfonso Dulanto Rencoret, RUT Nº 4.464.861-K, como Ministro Secretario General de la Presidencia subrogante, a contar desde el 7 y hasta el 11 de febrero de 2005, ambas fechas inclusive.
