@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud a la Dra. Mirian Georgina Escobar Alaniz, Run. 6.645.799-0, en el cargo de Secretario Regional Ministerial de Salud de la I Región, grado 2º EUS., 40% de asignación de responsabilidad superior y la asignación profesional correspondiente estipulada en el Art. 19º de la ley Nº 19.185, en calidad de titular, a contar del 15 de julio de 1998.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razón importergable de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con la presente designación la Dra. Escobar Alaniz, conserva el cargo de Jefe del Departamento Programa de las Personas 33 horas, que sirve en calidad de titular en el Servicio de Salud Iquique.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Ministerio de Salud.
