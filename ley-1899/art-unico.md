@@ -1,0 +1,1 @@
+Artículo único . Concédese un suplemento de setenta i cinco mil pesos ($ 75,000) al ítem 5,164 del presupuesto de Instruccion Pública, que consulta fondos para terminar la construccion del edificio destinado al Instituto Comercial de Santiago.
