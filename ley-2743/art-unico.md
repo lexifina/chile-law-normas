@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la cantidad de un millon quinientos veinte mil pesos ($ 1.520,000) en el pago de trabajos ejecutados durante los meses de octubre i noviembre de 1912, en los ferrocarriles que se construyen a virtud de contratos adjudicados en licitacion pública.
