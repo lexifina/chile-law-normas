@@ -1,0 +1,8 @@
+1º Determínanse los siguientes Centros y establecimientos para la atención de menores de edad en la Undécima Región, exclusivamente:
+a) Centros de Tránsito y Distribución
+"Centro de Tránsito y Distribución para Lactantes y Preescolares El Angel", dependiente de la Congregación Religiosa Siervas de María Dolorosa, ubicado en calle Sargento Aldea Nº 401, Aysén, de carácter residencial, para niños y niñas de sexo masculino o femenino, desde 0 años y hasta menores de 6 años de edad, derivados por los tribunales competentes que se encuentren en situación de vulneración de derechos y con necesidad de asistencia y protección.
+"Centro de Tránsito y Distribución Betania", dependiente de Fundación Mi Casa, ubicado en Cochrane Nº 457, Coyhaique, de carácter ambulatorio, para niños, niñas y adolescentes de sexo masculino o femenino, desde 0 años y hasta menores de 18 años de edad, derivados por los tribunales competentes, instituciones públicas o privadas o particulares, que se encuentren en situación de vulneración de derechos o inculpados de haber participado en hechos constitutivos de crimen o simple delito, estos últimos cuando no proceda su privación de libertad.
+b) Establecimientos en que podrán ser internados los menores de edad que pudieren ser sometidos a examen de discernimiento, por no existir Centros de Observación y Diagnóstico en el lugar.
+Centro de Cumplimiento Penitenciario, ubicado en Independencia Nº 12, Coyhaique, para jóvenes de sexo masculino o femenino.
+Centro de Detención Preventiva Puerto Aysén, ubicado en Alcalde Hernández sin número, Comuna y Provincia de Aysén, para jóvenes de sexo masculino.
+2º Derógase el decreto supremo del Ministerio de Justicia Nº 471, de 2000.
