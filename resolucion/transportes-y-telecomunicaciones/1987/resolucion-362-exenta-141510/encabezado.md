@@ -1,0 +1,3 @@
+AUTORIZA EMISION POSTAL ORDINARIA "CUENTOS Y LEYENDAS DE CHILE"
+(Resolución)
+Núm. 362 exenta.- Santiago, 03.02.87.- Vistos y considerando: Que el directorio de la Empresa de Correos de Chile, por acuerdo N° 104/86 aprobó la emisión postal ordinaria "Cuentos y leyendas de Chile"; teniendo presente lo dispuesto en el DFL N° 10 de Telecomunicaciones, artículo 2° de la Resolución N° 1.050, de 1980 y Dictamen N° 9.189, de 1982, ambos de la Contraloría General de la República, en uso de las atribuciones delegadas por el Directorio de la Empresa mediante resolución N° 453, de 1985, dictó la siguiente:
