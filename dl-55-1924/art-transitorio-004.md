@@ -1,0 +1,1 @@
+Artículo 4.° El sueldo que se asigna en esta lei a los conscriptos-cabos, no se devengará mientras la obligacion de servicio en el Ejército activo que tienen los ciudadanos llamados a prestarlo, sea inferior a un período de dieciocho meses.
