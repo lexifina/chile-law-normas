@@ -1,0 +1,1 @@
+1° Modificase la resolución exenta 782 del 14 de abril de 1997, modificada por la Resolución Exenta N° 1035 del 9 de julio de 1998, ambas de la Empresa de Correos de Chile que creó y reglamentó el Servicio de Encomienda Nacional y Paquetería denominado Ultracom, como a continuación se indica:
