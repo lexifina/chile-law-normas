@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, publíquese, comuníquese a la Municipalidad de La Granja y archívese.- Carlos Carvallo Yáñez, Brigadier General, Intendente Regional Presidente del COREDE Metropolitano., Magdalena Palumbo Ossa, Secretaria Ejecutiva Consejo Regional de Desarrollo.
