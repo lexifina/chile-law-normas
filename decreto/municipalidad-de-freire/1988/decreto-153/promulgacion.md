@@ -1,0 +1,1 @@
+Anótese, infórmese a la intendencia IX Región, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Alejandro Vergara Arjona Alcalde, Darío Marcelo Gatica Orellana, Secretario Municipal.
