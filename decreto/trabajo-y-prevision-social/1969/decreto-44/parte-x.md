@@ -1,0 +1,1 @@
+Prorrógase por un año el plazo señalado por el inciso primero del artículo 7° transitorio de la ley N° 16.744 para que operen las rebajas de la cotización adicional a que se refiere el artículo 16° de la misma ley.
