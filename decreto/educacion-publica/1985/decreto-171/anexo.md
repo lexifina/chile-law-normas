@@ -1,0 +1,4 @@
+Cursa con alcance el decreto Nº 171, de 1985, del Ministerio de Educación Pública
+Nº 10.399.- Santiago, 06 de Mayo de 1985.- Esta Contraloría General ha dado curso regular al documento del rubro, por el cual se modifica el Estatuto del Servicio de Bienestar del Magisterio Nacional, aprobado por el decreto Nº 8.817 de 1969, del Ministerio de Educación Pública, por cuanto en su opinión, sus disposiciones se ajustan a derecho. Sin perjuicio de ello, cumple con hacer presente que los préstamos a que se refiere este documento se encuentran comprendidos dentro de los términos de la Ley Nº 18.010 - que establece normas para las operaciones de crédito de dinero - y deben, por lo tanto, sujetarse integralmente a esa normativa.
+Con el alcance que antecede, se ha tomado razón del acto administrativo individualizado en el epígrafe.- Dios guarde a US., Osvaldo Iturriaga Ruiz, Contralor General.
+Al señor Ministro de Educación Pública Presente
