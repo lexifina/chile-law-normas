@@ -1,0 +1,7 @@
+CONCEDE USO GRATUITO INMUEBLE FISCAL A AGRUPACION NACIONAL DE EMPLEADOS FISCALES XII REGION
+Núm. 124 exenta.- Punta Arenas, 17 de abril de 2001.- Vistos y considerando:
+La solicitud presentada por la Agrupación Nacional de Empleados Fiscales XII Región, Organización inscrita en el R.A.F. Nº 93.11.025, con personalidad jurídica vigente, acreditada por adecuación de reforma de estatutos depositados en la Inspección del Trabajo, con fecha 14 de marzo de 1996; la opinión favorable del Gobierno Regional, manifestada mediante los oficios ordinarios Nºs. 1104 de fecha 20 de octubre del 2000 y Nº 3 de fecha 3 de enero del 2001, ambos de la Sra. Intendenta Regional de Magallanes y Antártica Chilena.
+Que, la agrupación recurrente es una entidad que no persigue fines de lucro y que tiene por objetivo utilizarlo para la práctica deportiva y recreativa para la totalidad de los funcionarios públicos, como asimismo para la ciudadanía y colegios que no cuentan con este tipo de infraestructura,
+Teniendo presente: Las normas contenidas en el DL.
+Nº 1.939, de 1977, y sus modificaciones; las resoluciones exentas Nºs. 55 de 1992 y 520 de 1996, ambas de la Contraloría General de la República; y, la facultad que se me confiere mediante decreto supremo Nº 177, de fecha 5 de junio del 2000, del Ministerio de Bienes Nacionales, designación como Secretario Regional Ministerial de Bienes Nacionales de la XII Región,
+R e s u e l v o:
