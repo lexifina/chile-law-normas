@@ -1,0 +1,1 @@
+Artículo único: El programa "Becas Presidente de la República", alcanzará en el año 1993 a un máximo de 18.000 beneficios, distribuidos entre los alumnos de enseñanza media y superior, de acuerdo a las disposiciones del Decreto (I) N° 1.500 de 1980.
