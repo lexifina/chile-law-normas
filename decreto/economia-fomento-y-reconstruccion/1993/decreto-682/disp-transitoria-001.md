@@ -1,0 +1,1 @@
+Artículo Primero: Los fabricantes, durante el primer año de vigencia de las modificaciones introducidas al decreto supremo N° 297, de 1992, del Ministerio de Economía, Fomento y Reconstrucción mediante este decreto, tendrán la opción de aplicarlas o de regirse por el señalado decreto, sin estas modificaciones.
