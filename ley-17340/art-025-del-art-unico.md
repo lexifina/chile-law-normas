@@ -1,0 +1,2 @@
+Artículo 25°.- El Consejo General citará a reunión general ordinaria de los inscritos en el Colegio de Químico-Farmacéuticos de Chile en el curso del mes de Abril de cada año. En ella se presentará una memoria de la labor del Colegio durante el año precedente y un balance de su estado económico.
+En la runión general ordinaria podrán proponerse a la consideración del Consejo las medidas que los colegiados creyeren convenientes para el ejercicio profesional y el mejor funcionamiento de la institución.
