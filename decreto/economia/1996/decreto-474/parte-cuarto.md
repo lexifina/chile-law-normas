@@ -1,0 +1,1 @@
+Artículo cuarto.- La inversión total comprometida en el Sistema de Distribución por Gasco S.A., para un período de 20 años, es US$7,72 millones. Las inversiones consideradas son las propias del área de concesión solicitada y no incluyen las del anillo de distribución principal para abastecerlas, ni los City Gate (puertas de entrada).
