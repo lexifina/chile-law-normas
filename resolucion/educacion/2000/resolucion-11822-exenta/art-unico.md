@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural ''Gabriela Mistral'' en Grado de Gran Oficial al señor Francisco Coloane Cárdenas; en Grado de Comendador a la señora Graciela Moreno Ulloa; en Grado de Lazo de Dama a la señora Cristina Gallardo-Domas y en Grado de Lazo de Dama a la señora María Teresa Serrano de Flores.
