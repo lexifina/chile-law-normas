@@ -1,0 +1,2 @@
+Artículo único: Concédese, por Gracia, a doña Balbina del Rosario Cortés Castillo, una pensión equivalente a um ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande al presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
