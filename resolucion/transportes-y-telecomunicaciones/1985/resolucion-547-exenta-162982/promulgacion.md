@@ -1,0 +1,1 @@
+- Manuel Coloma Amaro, Secretario Regional Ministerial de Transporte y Telecomunicaciones Región del Maule.
