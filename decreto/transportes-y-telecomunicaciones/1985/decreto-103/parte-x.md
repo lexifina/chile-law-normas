@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo, hasta el 12 de Mayo de 1986, para que la "Compañía Telecomunicaciones Internacionales Limitada" inicie el servicio público telefónico en la VI Región, ciudad de Rancagua, que le fue concedido por decreto supremo N° 10, de fecha 09 de Marzo de 1983, del Ministerio de Transportes y Telecomunicaciones.
