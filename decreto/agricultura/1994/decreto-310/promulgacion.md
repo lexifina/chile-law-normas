@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese en la Dirección de Bienes Nacionales, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Alejandro Gutiérrez Arteaga, Ministro de Agricultura Subrogante.- Adriana Delpiano Puelma, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud., Alejandro Gutiérrez Arteaga, Subsecretario de Agricultura.
