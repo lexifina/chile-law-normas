@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Castro, comuna de Castro, provincia de Chiloé, en conformidad a lo indicado en el plano CAS M-01-98, denominado ''Modificación al Plan Regulador Comunal de Castro, sector Plaza de Armas'', a escala 1:2000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Castro.
