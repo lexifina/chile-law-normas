@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Alejandro Hales Jamarne, Ministro de Minería.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Julio Montt Momberg, Ministro de Salud.- Juan A. Figueroa Yávar, Ministro de Agricultura.- Jorge Marshall Rivera, Ministro de Economía.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Iván Valenzuela Rabi, Subsecretario de Minería.
