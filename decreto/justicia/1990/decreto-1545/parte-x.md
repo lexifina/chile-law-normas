@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio María Auxiliadora de Los Andes", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N°s. 123 y 158, con fecha 8 de mayo y 13 de junio de 1990, respectivamente, ante el Notario Público de Los Andes, don Fernando Juan Igualt Ansted.
