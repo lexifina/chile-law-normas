@@ -1,0 +1,2 @@
+Artículo único.- Los jefes i oficiales de guerra i mayores de la Armada que presten sus servicios en la Escuela de Aspirantes a Injenieros, gozarán de las mismas gratificaciones que tiene el personal que sirve en la Escuela Naval i a que se refieren los artículos 26, 34 i 37 de la lei de 1.° de Febrero de 1893.
+Los alumnos que concluyan su curso en la Escuela de Aspirantes a Injenieros tendrán una gratificacion de doscientos pesos para que adquieran los libros i útiles necesarios para su profesion.
