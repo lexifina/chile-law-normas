@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex-Alumnos del Colegio de los Sagrados Corazones-Alameda", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de agosto de 1999 y 7 de agosto de 2000, otorgadas en la Notaría Pública de La Cisterna, de don Rafael Ortiz Cuevas.
