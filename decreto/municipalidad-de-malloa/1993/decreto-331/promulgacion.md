@@ -1,0 +1,1 @@
+Anótese, transcríbase, comuníquese a Intendencia Regional Sexta Región y publíquese en el Diario Oficial de la República.- Edelmira Silva El Salug, Alcaldesa.- Arturo Campos Astete, Secretario Municipal.
