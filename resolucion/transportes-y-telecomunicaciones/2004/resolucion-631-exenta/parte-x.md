@@ -1,0 +1,2 @@
+1.- Autorízase el funcionamiento del terminal de Buses O'Higgins no urbano, ubicado en Avenida Bernardo O'Higgins Nº 484 de la ciudad de Rancagua, cuya propiedad corresponde a Ruta 86 S.A.C. representada legalmente por Hugo Silva Martínez.
+2.- El propietario anteriormente individualizado, deberá dar cumplimiento a lo establecido en la ordenanza local de Terminales de Locomoción Colectiva no urbana de la comuna de Rancagua, dictada por la Ilustre Municipalidad de Rancagua y publicada en el Diario Oficial el 24 de julio de 1992.
