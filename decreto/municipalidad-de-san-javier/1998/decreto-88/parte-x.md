@@ -1,1 +1,1 @@
-Primero: Apruébase el adelanto de la vigencia del reavalúo de los Bienes Raíces no Agrícolas de la comuna de San Javier, a partir del primer semestre de 1998, de conformidad a lo dispuesto en el Art. 2 de la ley Nº 19.380.
+Primero: Apruébase el adelanto de la vigencia del reavalúo de los Bienes Raíces no Agrícolas de la comuna de San Javier, a partir del Segundo Semestre de 1998, de conformidad a lo dispuesto en el Art. 2 de la ley Nº 19.380.
