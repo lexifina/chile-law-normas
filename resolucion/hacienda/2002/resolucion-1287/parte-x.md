@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 15 de abril de 2002 a doña Nora Enriqueta Farías Amon, RUT 4.143.000-1, Planta de Directivos, Director Regional Tesorero grado 6º E.U., para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la XII Región-Magallanes.
