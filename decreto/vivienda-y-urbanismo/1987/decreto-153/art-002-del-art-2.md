@@ -1,0 +1,1 @@
+Artículo 2. El área de aplicación del Plan Regulador Comunal de Putre, queda determinada por el límite urbano, el cual está constituido por una línea poligonal de 13 puntos, cuya descripción se indica en el artículo ó de la presente Ordenanza.

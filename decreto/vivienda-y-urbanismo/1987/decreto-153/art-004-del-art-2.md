@@ -1,0 +1,2 @@
+Artículo 4. De acuerdo a lo.dispuesto en el DFL Nº 458 (V. y U.), de 1975, corresponde a la Dirección de Obras Municipales de Putre, la responsabilidad en la aplicación y observancia de las normas contenidas en la presente Ordenanza.
+A la Secretaría Ministerial de Vivienda y Urbanismo, I Región, le corresponde la supervigilancia de su cumplimiento, como asimismo la interpretación técnica de sus disposiciones.

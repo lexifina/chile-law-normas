@@ -1,0 +1,2 @@
+Artículo 1. La presente Ordenanza Local tiene por objeto establecer el límite urbano, la zonificación, las disposiciones sobre usos de suelo, las normas técnicas de edificación, urbanización y vialidad, que se deberán observar en el área territorial del Plan Regulador Comunal de Putre.
+Esta Ordenanza se complementa con el Plano PR-PA-01, Memoria Explicativa y Estudio de Factibilidad de Agua Potable y Alcantarillado.

@@ -1,0 +1,1 @@
+Artículo 10. Sistemas de agrupamientos y adosamientos: Los sistemas de agrupamientos y los adosamientos, se regirán por lo dispuesto en el artículo 478 de la Ordenanza General de Construcciones y Urbanización.
