@@ -1,0 +1,1 @@
+Artículo transitorio.- El Registro a que se refiere el artículo 4º será iniciado con las existencias de que dispongan los laboratorios de producción, droguerías y farmacias a la fecha de vigencia del presente Reglamento.
