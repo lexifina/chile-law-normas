@@ -1,0 +1,2 @@
+MODIFICA CONCESIONES DE ACUICULTURA QUE INDICA, EN LA X REGION DE LOS LAGOS
+Resolución (M) 1.281, de 5 de marzo de 2001, de Subsecretaría de Marina:
