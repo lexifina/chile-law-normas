@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION EN DIAS QUE SEÑALA Y EXCEPTUA USO DISTINTIVO FISCAL A VEHICULOS QUE INDICA, DEL SERVICIO NACIONAL DE ADUANAS
+Núm. 45 exento.- Santiago, 29 de Marzo de 1995.- Vistos: El decreto ley N° 799, de 1974; la Resolución N° 55, de 1992, de la Contraloría General de la República; el N° 7 del artículo primero del decreto supremo de Interior N° 654, de 1994; el oficio Ord. N° 03589, de 17 de Marzo de 1995, del Servicio Nacional de Aduanas.
+Considerando: Que, atendida la naturaleza de las funciones propias del Servicio Nacional de Aduanas, se hace necesario que algunos de sus vehículos puedan mantenerse en circulación los días sábados, domingos y festivos, como asimismo, puedan circular sin el uso del distintivo a que se refiere el artículo 3° del decreto ley N° 799, de 1974.
+Decreto:
