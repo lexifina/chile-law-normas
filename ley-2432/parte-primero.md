@@ -1,0 +1,1 @@
+Artículo primero.- Autorízase al Presidente de la República para invertir hasta la suma de cuarenta mil pesos ($ 40,000) en el cumplimiento de la lei núm. 2,288 de 5 de Marzo último, sobre impuesto de papel sellado, timbres i estampillas.
