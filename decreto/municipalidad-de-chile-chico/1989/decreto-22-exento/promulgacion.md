@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Intendencia de la XI Región de Aysén; Diario Oficial para las publicaciones legales correspondientes y a quien corresponda, llévese a efecto.- David Sandoval Plaza, Alcalde.- Víctor Saldivia Ovando, Secretario Municipal.
