@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 9 de Febrero de 1985, la renuncia presentada por don Jorge Varela Videla, al cargo de Director del Servicio de Impuestos Internos.
+2.- Nómbrase, a contar desde el 7 de Enero y hasta el 8 de Febrero de 1985, como Director Suplente del Servicio de Impuestos Internos, a don Francisco Fernández Villavicencio, grado 1 del Escalafón Directivo Superior de dicha Repartición.
+3.- Nómbrase, a contar desde el 9 de Febrero de 1985, a don Francisco Fernández Villavicencio, en el cargo de Director Titular del Servicio de Impuestos Internos, grado 1 del Escalafón Directivo Superior del citado Servicio.
