@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION N° 1.515 EXENTA, DE 1995 Santiago, 9 de Agosto de 1995.- Hoy se ha resuelto lo que sigue:
+Núm. 3.926 exenta.- Vistos: Lo dispuesto en el artículo 6°, Letra A), N° 1, del Código Tributario, contenido en el artículo 1° del D.L. N° 830, de 1974, y lo dispuesto en el artículo 71 bis del Reglamento del Decreto Ley N° 825, de 1974, contenido en el Decreto Supremo de Hacienda N° 55, de 1977, y
+Considerando: Que, se estima conveniente flexibilizar la exigencia de que las sociedades intermediarias en la transmisión electrónica de información, deban tener por objeto único la transmisión de datos, toda vez que a la fecha de la dictación de la resolución que se modifica, ya existían empresas operando en la transmisión de información comercial, lo cual asegura una eficaz prestación de dicho servicio, ya que cuentan con una organización y experiencia previa que posibilitan una mejor aplicación del sistema.
+Se Resuelve:
