@@ -1,0 +1,9 @@
+REGLAMENTO SOBRE ORGANIZACION Y FUNCIONAMIENTO DE LA SUBDIRECCION DE RACIONALIZACION Y FUNCION PUBLICA DE LA DIRECCION DE PRESUPUESTOS DEL MINISTERIO DE HACIENDA
+Santiago, 12 de Agosto de 1970.- Hoy se decretó lo que sigue:
+Núm. 1.824.- Vistos: el artículo 72, N° 2, de la Constitución Política del Estado, el DFL. N° 106, de 1960, el artículo 65 de la ley Nº 16.840, la ley N° 17.063, el artículo 84 de la ley Nº 17.272 y el DFL N° 4 de 1970, de este Ministerio
+Teniendo presente:
+Que la ley N° 17.063 ha encomendado a la Dirección de Presupuestos de este Ministerio, entre otras nuevas funciones, las de promover la organización y coordinación de los Ministerios y organismos del sector público, realizar estudios encaminados al incremento de su eficiencia, y fijar normas y procedimientos generales para las unidades de Organización y Métodos creadas en los diversos Servicios.
+Que, en cumplimiento de la disposición citada y de lo establecido en las leyes anuales de Presupuestos de los últimos años y de la actualmente vigente, se encuentran en ejecución diversos programas de Organización y Métodos, de Administración de Personal y de Adiestramiento para el Sector Público, en la mencionada Dirección de Presupuestos.
+Que la ejecución de tales tareas ha contado con el apoyo de una amplia asistencia técnica internacional, que ha significado la colaboración de expertos, de importantes aportes financieros y el establecimiento de un programa de becas en las áreas de Administración de Personal y Administración Pública en general.
+Que en consecuencia de todo lo anterior, se dictó el DFL. N° 4 de 1970, de este Ministerio, que fijó una nueva estructura a la Dirección de Presupuestos y que, con el fin de adecuarla al cumplimiento de las citadas funciones legales, ha consultado la creación de la Subdirección de Racionalización y Función Pública, cuya organización y funcionamiento se hace preciso reglamentar,
+Decreto:
