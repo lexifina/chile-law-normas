@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Instituto Latinoamericano de Salud Mental y Derechos Humanos'', la que podrá usar también el nombre de ''O.N.G. ILAS'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio, el instrumento protocolizado bajo el Nº 151 con fecha 8 de abril de 1998, ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
