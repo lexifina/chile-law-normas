@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional, publíquese en el Diario Oficial de la República, comuníquese, transcríbase a todas las Unidades Municipales y archívese.- Sara Mercado Oliva, Alcaldesa (S).- Waldo Jure Aguirre, Secretario Municipal. Normas Particulares
