@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Bautista Poder del Espíritu Santo", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de junio de 1999, 9 de febrero y 8 de abril de 2004, otorgadas ante los Notarios Públicos de Temuco, don Mauricio Alfredo Baeza Henríquez, Suplente del Titular don René Ramírez Molina, la primera y don Jorge Elías Tadres Hales, la segunda y tercera.
