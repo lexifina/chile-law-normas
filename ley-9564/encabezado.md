@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSIGIR EN EL JUICIO DEDUCIDO POR LOS EMPLEADOS DE TESORERIAS EN CONTRA DEL FISCO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
