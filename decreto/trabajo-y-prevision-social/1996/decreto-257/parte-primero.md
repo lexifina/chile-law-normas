@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar de esta fecha a don Ignacio Jorge Larraechea Loeser, (RUT 9.235.866-6), Licenciado en Economía, en el cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, Grado 3° EUS, en el carácter de titular.
