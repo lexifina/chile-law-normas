@@ -1,0 +1,1 @@
+La atención primaria materno infantil y la que presten los Servicios de Urgencia y Postas de Primeros Auxilios de los establecimientos del Sistema Nacional de Servicios de Salud serán gratuitas para todos los consultantes.
