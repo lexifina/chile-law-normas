@@ -1,0 +1,3 @@
+TRASPASA LAS CANTIDADES QUE SEÑALA ENTRE LOS ITEM, LETRAS Y NUMEROS QUE INDICA DEL PRESUPUESTO NACIONAL VIGENTE APROBADO POR LEY N° 12,000
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
