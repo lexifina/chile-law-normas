@@ -1,0 +1,3 @@
+PRIMER LLAMADO 2001 SISTEMA VBP POSTULACION SUBSIDIOS PROGRAMAS PRIVADOS SERVIU
+Núm. 255 exenta.- Concepción, 22 de marzo de 2001.- Visto: Lo previsto en el DS Nº 62/84 (V. y U.), en el DS Nº 140/90, en la resolución exenta Nº 253 de fecha 06.02.97, del Sr. Ministro de Vivienda y Urbanismo y sus modificaciones posteriores, las instrucciones impartidas por el Sr. Ministro de Vivienda y Urbanismo mediante circular Nº 006 de fecha 22.09.2000, y lo previsto en el DS Nº 115 de fecha 31.03.2000 que me nombra Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, dicto la siguiente,
+R e s o l u c i ó n:
