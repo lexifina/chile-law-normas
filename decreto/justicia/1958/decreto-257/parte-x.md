@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Asociación Nacional de Fútbol Amateur-Anfa", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos de que da constancia la escritura pública adjunta, otorgada ante el notario de Santiago don Roberto Arriagada Bruce, con fecha siete de Mayo de mil novecientos cincuenta y siete, y complementada por escritura otorgada ante el mismo funcionario, con fecha diez de Enero de mil novecientos cincuenta y ocho.
+3.o Se declara que en el local social queda prohibido el expendio de bebidas alcohólicas.
