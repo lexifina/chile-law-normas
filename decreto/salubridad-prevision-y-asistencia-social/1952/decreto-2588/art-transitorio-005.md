@@ -1,0 +1,1 @@
+Artículo 5.° Las empresas de utilidad pública que no soliciten antes del 31 de diciembre de 1952 que la Caja se haga cargo de las pensiones de sus jubilados quedarán sujetas a lo que dispone el artículo 2.° transitorio y tendrán la obligación de reajustar las pensiones en la forma y a contar desdela fecha señalada en el inciso 2.° del artícuo 3.° transitorio.
