@@ -1,0 +1,7 @@
+APRUEBA MODIFICACION DEL PLAN REGULADOR DE LA COMUNA
+DE COYHAIQUE
+Núm. 17 afecta.- Coyhaique 31 de Marzo de 1995.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 35.143 DE 13 DE |
+| ABRIL DE 1995, PAGINA 7. |
+|_____________________________________________________|
