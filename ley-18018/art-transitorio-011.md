@@ -1,0 +1,1 @@
+Artículo 11.- No obstante lo dispuesto en el artículo 4° letra f) de esta ley, el beneficio a que se refiere la ley N° 17.335 se mantendrá y pagará, en la forma en ella establecida, a los trabajadores que tuvieren derecho a él a la fecha de publicación de la presente ley.
