@@ -1,0 +1,1 @@
+Artículo segundo: No obstante la subordinación al Intendente Regional dispuesta en el artículo 15 del decreto ley Nº 575, de 1974, los Secretarios Ministeriales de Economía, Fomento y Reconstrucción, para los efectos del desempeño técnico, desarrollo de funciones y cumplimiento de cometidos, dependerán directamente del Ministerio de Economía, Fomento y Reconstrucción.
