@@ -1,0 +1,3 @@
+1.- Autorízase, durante el año 1990, la realización de un quinto Concurso Extraordinario del Sistema de Pronósticos Deportivos, adicional a los cuatro autorizados por el Decreto Supremo No.52 de 6 de abril de 1990, de la Subsecretaría de Guerra.
+2.- Se entiende por Concurso Extraordinario el que se programa para realizarse en un solo día, que no sea sábado ni domingo, en forma adicional a los concursos ordinarios.
+3.- Se regirá por las disposiciones de los concursos ordinarios del Sistema de Pronósticos y Apuestas relacionado con competencias deportivas, salvo en los aspectos expresamente diferenciados.
