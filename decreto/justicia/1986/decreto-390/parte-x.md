@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Cuerpo de Bomberos de Chaitén", con domicilio en la provincia de Palena, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de diciembre de 1984 y 25 de marzo de 1986, otorgadas ante los Notarios Públicos de Palena (Chaitén), doña María Teresa Subiabre Ruiz, suplente de don Boris Osnovikoff Romero y de Río Bueno, don Cristián Sanhueza Pimentel, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
