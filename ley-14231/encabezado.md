@@ -1,0 +1,4 @@
+Ley Núm. 14,231
+CONCEDE PENSION, POR GRACIA, A DOÑA MAGDALENA DETTORI VIUDA DE RUIZ Y A SUS HIJOS MENORES MARIO HERNAN, CARLOS IVAN Y MARIA ELENA RUIZ DETTORI
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
