@@ -1,0 +1,1 @@
+2. Téngase como texto oficial del Reglamento del Gobierno Regional de La Araucanía N° 2, el agregado al acta de la Sesión Ordinaria N° 77 del Consejo Regional de La Araucanía, celebrada el 18 de julio de 1996, el que es parte integrante de esta resolución y cuyo texto es el siguiente: REGLAMENTO DEL GOBIERNO REGIONAL DE LA ARAUCANIA N° 2

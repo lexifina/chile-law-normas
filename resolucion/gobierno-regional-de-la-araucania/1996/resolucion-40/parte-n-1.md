@@ -1,0 +1,1 @@
+1. Apruébase El Reglamento del Gobierno Regional de La Araucanía N° 2, aprobado por Acuerdo N° 716 de fecha 18 de julio de 1996, debiendo ajustarse a él todas las políticas, planes y programas que en dicho ámbito acuerde o ejecute el Gobierno Regional de La Araucanía como administrador superior de la Región.
