@@ -1,0 +1,5 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Maipú, 17 de diciembre de 2003.- Con esta fecha se decreta lo que sigue:
+Núm. 6.247.- Vistos: La Ordenanza Local sobre Derechos Municipales por Permisos, Concesiones y Servicios, cuyo texto refundido fue aprobado por decreto alcaldicio Nº 4.871 de 27 de diciembre de 2002; las providencias Nº 220, 25 de noviembre; Nº 226 y 239 de 1º y 10 del presente mes, respectivamente; el acuerdo Nº 847 del Concejo Municipal, adoptado en sesión Nº528 de fecha 17 de diciembre del presente año; lo dispuesto en el artículo 42º del decreto ley 3.063 y las facultades del artículo 63º de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+Considerando: La necesidad de modificar algunos derechos municipales, establecidos en la respectiva ordenanza, considerando las proposiciones formuladas por las distintas Unidades Municipales y con el objeto de beneficiar a los vecinos de la comuna, actualizando además los cobros que por los distintos servicios efectúa el Municipio,
+Decreto:
