@@ -1,0 +1,1 @@
+Artículo Tercero: El contrato que se celebre para la materialización de la donación que se autoriza, será suscrito en representación de la I. Municipalidad de Arauco por su Alcalde, debiendo comparecer aceptando dicha donación el Sr. Director del Servicio de Vivienda y Urbanización de la VIII Región del Bío-Bío.

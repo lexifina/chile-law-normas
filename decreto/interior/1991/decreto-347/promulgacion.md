@@ -1,0 +1,3 @@
+Anótese, tómese razón y comuníquese a la I. Municipalidad de Arauco; a la Secretaría Regional Ministerial de Vivienda y Urbanismo de VIII Región del Bío-Bío; al Servicio de Vivienda y Urbanización respectivo y a la Secretaría Regional Ministerial de Bienes Nacionales correspondiente y publíquese en el Diario Oficial.-
+ENRIQUE KRAUSS RUSQUE, Vicepresidente de la República.- Enrique Correa Ríos, Ministro del Interior Subrogante.- Luis Alvarado Constenla, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Belisario Velasco Baraona, Subsecretario del Interior.
