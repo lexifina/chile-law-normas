@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Funcionarios de la Ilustre Municipalidad de Llay-Llay", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 24 de octubre de 1990 y 26 de noviembre de 1991, otorgadas ante el Notario Público de San Felipe, doña Rosemarie Mery Ricci.
