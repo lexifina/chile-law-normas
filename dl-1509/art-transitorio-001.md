@@ -1,1 +1,0 @@
-Artículo transitorio.- El Ministro de Hacienda deberá efectuar las adecuaciónes que correspondan en el Presupuesto aprobado para el año 1976, a fin de disponer, durante este año, de los fondos necesarios para los efectos contemplados en el artículo 14° del presente decreto ley.
