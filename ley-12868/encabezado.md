@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA QUE PONGA A DISPOSICION DEL MINISTERIO DE DEFENSA NACIONAL, LA CANTIDAD DE $ 20.000.000
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
