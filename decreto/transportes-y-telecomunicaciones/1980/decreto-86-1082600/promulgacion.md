@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Caupolicán Boisset Mujica, General de Brigada Aérea (A), Ministro de Transportes y Telecomunicaciones.- Enrique Valdés Puga, General de Brigada, Ministro de Relaciones Exteriores subrogante.- César Raúl Benavides Escobar, Teniente General, Ministro de Defensa Nacional.- José Luis Federici Rojas, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Nelson López Quilodrán, Jefe Depto. Administrativo.
