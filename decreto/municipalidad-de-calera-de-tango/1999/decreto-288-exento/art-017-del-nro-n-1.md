@@ -1,0 +1,1 @@
+Artículo 17º.- El Alcalde podrá invitar a la audiencia pública a todos aquellos vecinos, junta de vecinos, clubes deportivos, colegios, empresas, comerciantes, etc., en general a todos aquellos que puedan tener interés en el tema o materia a tratar en la audiencia pública.

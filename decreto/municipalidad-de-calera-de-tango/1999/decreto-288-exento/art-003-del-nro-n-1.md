@@ -1,0 +1,1 @@
+Artículo 3º.- La dictación de esta ordenanza, conjuntamente con dar cumplimiento a lo establecido en la ley, tiene por finalidad primordial el promover que la participación ciudadana sea efectiva, es decir, que los canales que acá se crean resulten expeditos y atractivos para la comunidad, que su acceso sea fácil y poco burocrático, obteniendo además una rápida respuesta.
