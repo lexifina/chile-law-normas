@@ -1,0 +1,2 @@
+Artículo único Compleméntase la Resolución Exenta No. 121/91 publicada en el DO el 28 de Febrero de 1991, en lo siguiente:
+"Exceptúase de la prohibición contenida en el Artículo 1° letra a) de la Resolución Exenta No. 121 a los vehículos de empresas de transporte colectivo de pasajeros que realicen servicios combinados con la empresa de Transportes de Pasajeros Metro S.A., mediante convenios debidamente aprobados entre las partes y comunicados al Ministerio de Transportes y Telecomunicaciones".
