@@ -1,0 +1,3 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los estatutos de las juntas de Vecinos que indica: - "Saa Alejo Digua" (ex - "Digua"), Unidad Vecinal No. 17, Comuna de Parral, aprobado por Decreto Supremo de Interior 127 de 14 de Febrero de 1978, Diario Oficial 30.027, de 1.978, Expediente 1602, VII Región.
+- "Villa Baviera" (ex - "San Manuel Junquillo"), Unidad Vecinal No. 19, Comuna de Parral, aprobado por Decreto Supremo de Interior 1.089 de 06 de Octubre de 1980, Diario Oficial 30.805 de 1980, Expediente 3.013, VII Región.
+Inscríbase en los registros correspondientes.
