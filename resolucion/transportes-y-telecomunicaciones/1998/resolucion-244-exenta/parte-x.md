@@ -1,0 +1,1 @@
+Fíjese las 00:00 del día 5 de abril de 1998 como fecha de puesta en marcha de los servicios adjudicados en el proceso de Licitación para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses en Vías de la Ciudad de Santiago 1998 (Licitación de Vías 1998).
