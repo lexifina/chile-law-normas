@@ -1,0 +1,1 @@
+Artículo 18.- Los Comandantes de Unidades que reciban contingentes de Cantones foráneos, deberán enviar anticipadamente un Oficial para que, asesorado por el respectivo Oficial de Reclutamiento, solucione los problemas que puedan presentarse, tales como alimentación, alojamiento, rayos X y otros.

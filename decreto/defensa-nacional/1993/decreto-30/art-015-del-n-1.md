@@ -1,0 +1,2 @@
+Artículo 15.- Los Directores de Escuelas, Comandantes de Unidades y Jefes de Reparticiones que acuartelan contingente, son responsables ante la Dirección General del cumplimiento de las disposiciones legales, reglamentarias e instrucciones vigentes relacionadas con selección, acuartelamiento y licenciamiento del contingente.
+Los Jefes de Comisiones responden a su vez, ante los Directores, Comandantes y Jefes, del funcionamiento de su Comisión.

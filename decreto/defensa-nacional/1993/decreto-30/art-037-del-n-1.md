@@ -1,0 +1,1 @@
+Artículo 37.- El profesional militar que ratifique o certifique enfermedades o dolencias inexistentes para acreditar causales de exclusión o aplazamiento, será sancionado de acuerdo a la legislación vigente.
