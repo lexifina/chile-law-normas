@@ -1,4 +1,0 @@
-COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
-Núm. 1.304 exenta.- Santiago, Julio 11 de 1996.- Vistos: El D.F.L. N° 10 de 1981, y el artículo N° 5 del Decreto N° 2 de 1996, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la Resolución Exenta N° 1.812 de 1993, de esta Empresa de Correos de Chile, la necesidad de fijar tarifas a las prestaciones postales complementarias; la Resolución Exenta N° 62 de 1995 y sus modificaciones, todas de esta Empresa de Correos de Chile; y Acuerdo N° 35/96 del 3 de abril de 1996, del Directorio de la Empresa; la Resolución N° 55 de 1992, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las Resoluciones N° 233 de 1994 y N° 1.861 de 1995 ambas de la Empresa de Correos de Chile,
-vengo en dictar la siguiente:
-Resolución:
