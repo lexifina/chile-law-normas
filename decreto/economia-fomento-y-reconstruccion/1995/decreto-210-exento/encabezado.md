@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 210 exento.- Santiago, 20 de octubre de 1995.- Visto: Estos antecedentes, el Oficio N° 11460-400 de 6 de septiembre de 1995, del Instituto Nacional de Normalización; lo informado por el señor Secretario Ejecutivo de la Comisión Nacional de Energía mediante el Ord. N° 904/95, de 16 de octubre de 1995; lo dispuesto en el artículo 6° del D.F.L. N° 1 de Minería de 1978 y en el N° 23 del artículo 3° de la Ley N° 18.410; y lo previsto en el Decreto N° 654, de 1994, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
