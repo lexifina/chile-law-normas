@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo único del decreto exento Nº 251, de 2000, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la suspensión de la veda biológica del recurso Loco Concholepas concholepas se prorrogará entre el 1 y el 16 de agosto de 2000, ambas fechas inclusive, para la XII Región.
