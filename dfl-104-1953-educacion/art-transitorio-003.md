@@ -1,1 +1,0 @@
-Art. 3.o Transfórmase el actual cargo de Visitador, grado 1.o, con renta base anual de $ 129.720, que se consulta en el ítem 07-01-01 de la Ley de Presupuestos vigentes, en el de Secretario General Técnico de la Superintendencia de Educación. El Secretario General Técnico tendrá la calidad de empleado superior, para los efectos constitucionales.
