@@ -1,0 +1,4 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes Cursa con Alcance Resolución N° 41, de 1986, del Ministerio de Transportes y Telecomunicaciones N° 12.630.- Santiago, 28 de Mayo de 1986.-
+Esta Contraloría General ha cursado el documento del rubro, que aprueba el gabinete técnico y autoriza a la Municipalidad de La Granja para otorgar licencias de conductor, pero se permite hacer presente que de acuerdo con los antecedentes del caso, las contrataciones del médico como del sicólogo a que se alude son a contar del 03 de marzo y del 10 de febrero de 1986, respectivamente, y no como se señala en la solicitud respectiva.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones, Presente.
