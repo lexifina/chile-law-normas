@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente de la Región del Bío Bío, publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las reparticiones municipales para su aplicación.- Arnaldo Rossel Moreno, Alcalde (S).- Jorge Mellado Hidalgo, Secretario Municipal (S).
