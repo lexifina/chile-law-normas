@@ -1,0 +1,6 @@
+# Ley 16.968: AUTORIZA A LA MUNICIPALIDAD DE LOS VILOS PARA CONTRATAR EMPRESTITOS HASTA POR LA SUMA DE E° 300.000 CON EL OBJETO DE ATENDER LA REALIZACION DE LAS OBRAS DE ADELANTO LOCAL QUE EXPRESA PARA SU SERVICIO DESTINA EL RENDIMIENTO DE LA TASA PARCIAL DEL UNO POR MIL SOBRE EL AVALUO IMPONIBLE DE LOS BIENES RAICES DE LA COMUNA, ESTABLECIDA EN LA LETRA E) DEL ARTICULO 2° DEL DECRETO DE HACIENDA 2.047, DE 1965
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28726&idVersion=1968-10-10>
+- Date: 1968-10-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de octubre de 1968 (1968-10-10); publicada en el Diario Oficial el 10 de octubre de 1968, promulgada el 27 de septiembre de 1968)
+- Text layer: html
+- Units: 9
