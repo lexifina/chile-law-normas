@@ -1,0 +1,1 @@
+Artículo Transitorio A contar de la fecha de publicación del presente decreto en el Diario Oficial, las compañías dispondrán del plazo de quince días hábiles para comunicar a la Subsecretaría de Telecomunicaciones la fecha definitiva de implementación de lo dispuesto en él, fecha que no podrá exceder de ciento veinte días corridos a contar de dicha publicación.
