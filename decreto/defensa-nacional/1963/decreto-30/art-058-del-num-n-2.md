@@ -1,0 +1,1 @@
+Artículo 58.o- Se entenderá por artificio, cualquier dispositivo mecánico o pirotécnico que esté constituido total o parcialmente por alguno de los explosivos antes indicados (detonadores, estopines, mechas, espoletas, etc.).

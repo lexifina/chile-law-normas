@@ -1,0 +1,1 @@
+Artículo 71.o- La Dirección General de Reclutamiento y Estadística de las Fuerzas Armadas enviará una copia de los permisos para fabricar o importar que otorgue, con sus respectivas especificaciones, y en cada oportunidad, al Banco de Pruebas de Chile.

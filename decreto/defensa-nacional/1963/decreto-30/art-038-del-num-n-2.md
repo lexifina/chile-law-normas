@@ -1,0 +1,1 @@
+Artículo 38.o- El detalle del procedimiento a seguir en las diversas etapas del control se establecerá en particular para cada caso. Este documento será entregado previamente al interesado y recibirá el nombre de "Pliego de Condiciones para el Control de ...".

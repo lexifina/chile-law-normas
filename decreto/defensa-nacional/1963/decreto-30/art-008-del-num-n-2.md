@@ -1,0 +1,1 @@
+Artículo 8.o- La Dirección General de Reclutamiento y Estadística de las Fuerzas Armadas, exigirá a los fabricantes de armas de fuego, explosivos y artificios el certificado de calidad emitido por el B.P.Ch., cuando éstos presenten solicitudes de fabricación de dichos elementos.
