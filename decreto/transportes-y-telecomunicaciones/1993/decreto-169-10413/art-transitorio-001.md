@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} Artículo 1°: Las autorizaciones para operar en el tráfico del Convenio, concedidas de acuerdo al D. Supremo N° 141 y sus modificaciones, objeto de reemplazo, mantendrán sus respectivas vigencias y la prestación de servicio regular no impedirá al naviero o empresa naviera para efectuar servicio ocasional.
