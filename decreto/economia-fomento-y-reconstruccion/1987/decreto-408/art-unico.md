@@ -1,0 +1,1 @@
+Artículo único.- Aclárase y compleméntase el Decreto No. 284, de 1987, del Ministerio de Economía, Fomento y Reconstrucción en el sentido que la modificación que dispone rige a contar del 27 de octubre de 1987, fecha de su publicación en el Diario Oficial, y no desde la fecha que dicho decreto señala.
