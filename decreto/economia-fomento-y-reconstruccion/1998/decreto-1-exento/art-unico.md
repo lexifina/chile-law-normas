@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la letra b) del Nº 2 del artículo 2º del Decreto exento Nº 780, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la cuota de captura del recurso Merluza del sur (Merluccius australis) fijada para el límite Norte XI Región al paralelo 47° L.S., podrá ser extraída a partir del día 15 de enero del presente año.
