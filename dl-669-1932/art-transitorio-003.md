@@ -1,0 +1,1 @@
+Art. 3º.- Los actuales dueños de capitales de garantía de sociedades cooperativas, sólo podrán solicitar la devolución del valor de sus acciones, de los fondos y en las condiciones y plazos que señalan los dos artículos precedentes.
