@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los importantes servicios prestados al pais por el Ministro de la Corte Suprema de Justicia, señor don José Alejo Valenzuela, concédese a su viuda e hijas solteras una pension anual de tres mil pesos la que gozarán con arreglo a la lei de montepío militar."
