@@ -1,0 +1,1 @@
+Artículo transitorio.- En el término de seis meses desde la publicación del presente decreto deberán adecuarse a las normas del presente Reglamento, los Talleres Fiscales y las Colonias Penales actualmente existentes en Gendarmería de Chile.
