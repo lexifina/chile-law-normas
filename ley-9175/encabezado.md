@@ -1,0 +1,3 @@
+CONCEDE AMNISTIA POR EL DELITO QUE INDICA, AL SUBOFICIAL MAYOR RADIOTELEGRAFISTA DE LA ARMADA NACIONAL SEÑOR CESAR E. BANDA MUÑOZ
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
