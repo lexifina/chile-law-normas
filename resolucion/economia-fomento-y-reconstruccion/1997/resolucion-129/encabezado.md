@@ -1,3 +1,0 @@
-MODIFICA NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADAS PARA DESARROLLAR ACTIVIDADES PESQUERAS EN LA UNIDAD DE PESQUERIA DE MERLUZA COMUN, DEL ARTICULO 1º LETRA E) DEL D.S. Nº 354, DE 1993
-Núm. 129.- Valparaíso, 31 de enero de 1997.- Vistos: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría en Memorándum Nº 41 de 24 de enero de 1997; lo dispuesto en el D.F.L. Nº 5 de 1983; el D.S. Nº 354, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido, coordinado y sistematizado de la Ley 18.892 y sus modificaciones sobre Pesca y Acuicultura; la Resolución Nº 2.197, de 1996 de esta Subsecretaría.
-R e s u e l v o:
