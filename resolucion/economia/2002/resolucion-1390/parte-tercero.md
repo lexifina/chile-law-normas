@@ -1,0 +1,2 @@
+Tercero.- Llámese a licitación pública para atender el Programa "Certificación de los Desembarques Industriales", en adelante "Programa C.D.I.", por el período comprendido entre el 1 de mayo de 2003 y el 31 de diciembre de 2005.
+Podrán participar en la licitación pública las personas jurídicas que califiquen como "Entidades Auditoras", que cumplan con los requisitos y condiciones establecidos en Bases de Licitación Pública.
