@@ -1,0 +1,1 @@
+Modifícase el decreto exento Nº 548, de 1998, de Economía, en el sentido de dejar establecido que el nuevo domicilio particular del Sr. Ricardo Jara Ramírez, en el cual se estacionará el vehículo fiscal asignado a esa Secretaría Regional es: Jaime Eyzaguirre Nº 2840, Lonco Norte, Chiguayante.
