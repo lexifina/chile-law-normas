@@ -1,0 +1,4 @@
+RECTIFICA DECRETO N° 1.587, DE 1992, EN EL SENTIDO QUE INDICA
+Santiago, 25 de Mayo de 1995.- Hoy se decretó lo que sigue:
+Núm. 493.- Vistos, lo dispuesto en el Decreto Supremo N° 110, publicado en el Diario Oficial de 20 de Marzo de 1979 y en el Decreto Supremo N° 1.587, de 20 de noviembre de 1992, ambos del Ministerio de Justicia y habida consideración que se incurrió en un error de hecho,
+Decreto:
