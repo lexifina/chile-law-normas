@@ -1,0 +1,1 @@
+Artículo primero. Modifícase la resolución Nº 2.012 de 1987 del Servicio Agrícola y Ganadero, en el sentido de derogar la autorización de ingreso al territorio nacional de semillas de Lythrum salicaria.
