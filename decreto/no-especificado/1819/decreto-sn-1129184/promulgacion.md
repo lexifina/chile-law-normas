@@ -1,0 +1,1 @@
+Santiago, Diciembre 20 de 1819.- Don José Antonio Cañas ha cumplido con la obligacion que contrajo para la conclusion de la obra del canal de Maipo: i puede por tanto insertarse en la Gazeta Ministerial esta representacion i su proveído.- O'Higgins.- Echeverría.
