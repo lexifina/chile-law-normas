@@ -1,0 +1,1 @@
+Artículo 4º: Remítanse todos los antecedentes a la Secretaria Regional Ministerial de Vivienda y Urbanismo X Región de los Lagos para su revisión y posteriormente al señor Intendente Regional, para la aprobación por parte del Consejo Regional.
