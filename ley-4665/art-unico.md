@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para que, por gracia, conceda el título, sueldo, rango y prerrogativas de teniente coronel, para los efectos de su retiro y montepío, al sargento mayor de Ejército, en retiró, don Arturo Benavides Santos.
