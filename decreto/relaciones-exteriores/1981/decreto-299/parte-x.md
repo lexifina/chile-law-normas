@@ -1,0 +1,1 @@
+POR TANTO, y en uso de las atribuciones que me confieren los artículos 24 y 32 N° 8 de la Constitución Política del Estado y el artículo 5° del Decreto Ley N° 247, de 17 de Enero de 1974, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República y que se publique copia autorizada de su texto en el Diario Oficial.
