@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Sociedad Mutualista Hoy por Ti, Mañana por Mí" con domicilio en la ciudad de Quintero, provincia de Valparaíso, Quinta Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 15 de Enero, 6 de Septiembre y 22 de Octubre de 1979, otorgadas ante los notarios públicos de Valparaíso, don Carlos Prieto Masoli, suplente del titular don Alfonso Díaz Sangüeza, y ante este último, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
