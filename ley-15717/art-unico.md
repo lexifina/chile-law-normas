@@ -1,0 +1,1 @@
+"Artículo único. Autorízase la erección de un monumento a la memoria de don Armando Alarcón del Canto en la población de su mismo nombre, del departamento de Talcahuano, de la provincia de Concepción".
