@@ -1,1 +1,3 @@
-Artículo 23.°- Los profesionales que permanezcan cinco años en un mismo grado, gozarán de la renta del grado inmediatamente superior.
+Artículo 23° Las instituciones empleadoras podrán conceder asignaciones de responsabilidad y estímulo. Su monto será del 10% al 90%, calculado sobre el sueldo base por las horas contratadas cuando se trate de asignaciones de responsabilidad. Tratándose de asignaciones de estímulo, su monto será de 10 a 120% sobre las horas asignadas a la función.
+La asignación de estímulo por trabajo de profesionales o becarios que por disposición del empleador no pueden ejercer libremente su profesión no estará sujeta a la limitación del 180% en caso de sumarse a otras asignaciones de la misma letra.
+Las asignaciones de responsabilidad y estímulo son compatibles entre sí hasta el 280% del sueldo base para las horas contratadas.

@@ -1,1 +1,1 @@
-Artículo 67.°- Los acuerdos de las Comisiones Calificadoras deberán ser fundados y se anotarán en un Libro de Calificaciones que llevará el Secretario de cada Comisión.
+Artículo 67° En el caso de profesionales que por desempeñar diferentes cargos dentro de un mismo Servicio SALUD, Público, tengan dos o más precalificaciones, la Junta Calificadora deberá promediarla en proporción al número de horas de cada cargo, con el fin de obtener una sola calificación que será válida para todos ellos.
