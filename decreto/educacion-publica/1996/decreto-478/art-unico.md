@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Estación de Ferrocarriles de Cachiyuyo y las construcciones anexas de dicho núcleo ferroviario, ubicados en la comuna de Vallenar, provincia de Huasco, III Región de Atacama.
