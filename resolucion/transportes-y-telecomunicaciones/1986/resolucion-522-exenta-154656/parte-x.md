@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 522, 06 de Junio de 1986, de la Secretaría Regional Ministerial de Transportes Telecomunicaciones Región Metropolitana, se autoriza a don Mario Nino Francesetti Marchant, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
