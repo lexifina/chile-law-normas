@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese la veda biológica reproductiva del recurso Loco Concholepas concholepas, establecida en la letra b) del artículo 1º del decreto exento Nº 268, de 1995 del Ministerio de Economía, Fomento y Reconstrucción, entre el 1 y el 31 de julio de 2000, ambas fecha inclusive, para la XII Región.
