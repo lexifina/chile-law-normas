@@ -1,0 +1,6 @@
+# DFL 172: DECLARA EN REORGANIZACION EL SERVICIO DE CORREOS Y TELEGRAFOS Y FIJA LAS PLANTAS Y REMUNERACIONES DE SU PERSONAL; SUBSTITUYE EL ARTICULO 33° DE LA LEY 11.867, DE 18 DE AGOSTO DE 1955, QUE FIJO LOS REQUISITOS PARA ASCENDER A LOS CARGOS DE DIRECTOR DE DEPARTAMENTO TECNICO Y DE VISITADOR GENERAL; DEROGA LA LETRA J) DEL ARTICULO 1° DE LA LEY 12.407, DE 27 DE DICIEMBRE DE 1946, QUE MODIFICO EL ARTICULO 33°, CITADO.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4916&idVersion=1960-04-01>
+- Date: 1960-04-01 (LeyChile (BCN), versión «Única» vigente desde el 1 de abril de 1960 (1960-04-01); publicada en el Diario Oficial el 1 de abril de 1960, promulgada el 18 de marzo de 1960)
+- Text layer: html
+- Units: 17
