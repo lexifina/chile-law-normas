@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Siempre Niños", que podrá usar también el nombre "O.N.G. Siempre Niños", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 147, con fecha 10 de septiembre de 2002 y la escritura pública de fecha 28 de enero de 2003, otorgados en las Notarías Públicas de Santiago, de don Juan Ricardo San Martín Urrejola, el primero y de don Alberto Mozó Aguilar, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
