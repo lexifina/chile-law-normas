@@ -1,0 +1,1 @@
+Artículo único: Créase a contar del 07 de Mayo de 1990 un cargo en la Planta de la Dirección de Vialidad de Directivo adscrito, Nivel I, grado 5° EUS., con residencia en Santiago, para que sea servido por don Pedro Alberto Espina Barros, RUN N° 1.195.296-8.
