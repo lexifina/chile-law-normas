@@ -1,0 +1,1 @@
+Noveno: Al momento de estacionar el vehículo el conductor deberá dejar en un lugar visible del mismo la tarjeta correspondiente, debidamente visada por el agente del concesionario, en lo que dice relación con el día, hora y minutos de estacionamiento.

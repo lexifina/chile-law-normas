@@ -1,0 +1,1 @@
+Décimo: Si el conductor desea dejar estacionado en el lugar dos o más horas seguidas su vehículo, podrá colocar de una sola vez y en un mismo acto, el número de tarjetas necesarias que cubra el espacio de tiempo que va a utilizar.
