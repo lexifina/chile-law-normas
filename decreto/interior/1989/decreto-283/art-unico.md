@@ -1,0 +1,2 @@
+Artículo único:.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "Inca de Oro", Unidad Vecinal No. 9 de la Comuna de Diego de Almagro (antes Pueblo Hundido) (ex-Unidad Vecinal No. 18, Comuna de Chañaral) aprobados por Decreto Supremo No. 1.624 de 1972, Diario Oficial 28.417 de 1972, Exp. 8155, III Región.
+Inscríbase en los registros correspondientes.
