@@ -1,0 +1,1 @@
+Pedro Araya Ortiz, Alcalde.
