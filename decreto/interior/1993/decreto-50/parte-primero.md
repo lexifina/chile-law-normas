@@ -1,0 +1,1 @@
+Artículo Primero: Concédese, por Gracia, a doña Marianne Pascal Allende, una pensión equivalente a seis ingresos mínimos mensuales, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
