@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Dagoberto Antonio Jofré Rojas por el delito de hurto a que fue condenado por sentencia de la I. Corte de Apelaciones de Talca fechada el 26 de diciembre de 1955.".
