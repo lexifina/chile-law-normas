@@ -1,0 +1,1 @@
+Ratifícase el Convenio Internacional relacionado con la prohibieron del empleo de la cerusa en la pintura, Convenio que fue aprobado en la Conferencia Internacional del Trabajo, celebrada en Jinebra entre el 25 de octubre y el 19 de noviembre de 1921.
