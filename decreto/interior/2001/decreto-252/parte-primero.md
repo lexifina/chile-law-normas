@@ -1,0 +1,1 @@
+Artículo primero: Señálase como afectada por la catástrofe, derivada de las fuertes y persistentes lluvias ocurridas en la zona norte del país, originadas por el fenómeno conocido como invierno altiplánico, a la comuna de Camiña, provincia de Iquique, I Región.
