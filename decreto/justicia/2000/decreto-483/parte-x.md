@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Derechos Ciudadanos de Chile (Codeci)'', con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de septiembre de 1998, 20 de mayo y 8 de julio de 1999 y 22 de febrero de 2000, todas otorgadas ante el Notario Público de Limache, don Iván Luis Patricio Olate Melo.
