@@ -1,0 +1,7 @@
+ASIGNA Y AUTORIZA CIRCULACION DE VE-HICULOS QUE INDICA A EMPRESA DE SERVICIOS SANITARIOS DEL BIO-BIO S.A. ESSBIO S.A.
+Núm. 470 exento.- Santiago, 23 de octubre de 1998.- Vistos: Artículos Nºs. 1º, 2º y 3º del DL. Nº 799 de 1974, modificado por el DFL. Nº 12-345 de 1979; artículo 1º número 7 del decreto supremo Nº 654 de 1994, del Interior; y sus modificaciones; Circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la República y Oficio Nº 04791 de 1998 del SAE.
+Considerando:
+Que, la Empresa de Servicios Sanitarios del Bío-Bío S.A. Essbio S.A., ha solicitado la asignación para uso exclusivo de los Sres. Gerentes de la Empresa, de un vehículo de su propiedad, el cual podrá circular en días sábado, domingo y festivos, sin restricción de horarios y exento del uso del disco fiscal distintivo.
+Que, por otra parte solicita autorización para circular en días sábado, domingo y festivos, exentos de la obligación de portar el disco fiscal distintivo, el cual será reemplazado por el logotipo institucional Essbio S.A., a varios de su propiedad.
+Que, el fundamento para lo ante solicitado se basa en las funciones que cumplen los vehículos en terreno, los cuales deben transportar personal de las Gerencias de Ingeniería y Operaciones, así como de las Subgerencias Zonales y Administraciones de esta Empresa, a la cual están destinados y que se dedican a la atención de emergencias relativas al giro de la sociedad.
+D e c r e t o:
