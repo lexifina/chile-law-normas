@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de un millon de pesos ($ 1.000,000) al ítem 1 de la partida 33 del Presupuesto del Ministerio de Marina, para la construccion del Dique de Talcahuano, autorizada por la lei de 1.° de Febrero de 1888.
