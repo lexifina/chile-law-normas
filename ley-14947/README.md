@@ -1,0 +1,6 @@
+# Ley 14.947: AUTORIZA A LA MUNICIPALIDAD DE LAUTARO PARA CONTRATAR UNO O MAS PRESTAMOS QUE PRODUZCAN HASTA LA CANTIDAD DE E° 62.000 CON EL FIN DE DESTINARLOS A DIVERSAS OBRAS DE ADELANTO LOCAL; PARA SU SERVICIO PRORROGA EL IMPUESTO ADICIONAL DEL DOS Y MEDIO POR MIL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA, ESTABLECIDOS EN EL ARTICULO 4° DE LAS LEYES 8.968, DE 16 DE AGOSTO DE 1948, Y 11.786, DE 22 DE FEBRERO DE 1955.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27992&idVersion=1962-10-23>
+- Date: 1962-10-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de octubre de 1962 (1962-10-23); publicada en el Diario Oficial el 23 de octubre de 1962, promulgada el 9 de octubre de 1962)
+- Text layer: html
+- Units: 8
