@@ -1,0 +1,2 @@
+1.- Dispónese que la puesta en circulación del sello postal "Nueva Constitución 1980", se efectuará, mediante retimbraje, con un valor de $ 12 y una tirada de 1.440.000 ejemplares.
+2.- Autorízase a la Gerencia de Finanzas para que cancele a Casa de Moneda de Chile la cantidad de $ 104.803 (ciento cuatro mil ochocientos tres pesos), incluido el IVA. Impútese el gasto al Item 23-24-002, Bienes y Servicios para producción, sellos, folletos y cupones respuesta del presupuesto corriente de. la Empresa de Correos de Chile.
