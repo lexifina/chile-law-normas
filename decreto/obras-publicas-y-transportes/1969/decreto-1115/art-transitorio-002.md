@@ -1,0 +1,1 @@
+Artículo 2.o- Los funcionarios de la Dirección de Riego que a la fecha de vigencia de la ley 16.640 estaba en alguna de las situaciones previstas en el artículo 132.o del DFL, 338 de 1960, mantendrán el beneficio que dicha disposición les confiere (ley 15.840 artículo 12, transitorio).

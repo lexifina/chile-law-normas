@@ -1,0 +1,1 @@
+Artículo 4.o- Las diferencias de sueldos que afectan al personal de la Dirección General de Aguas en virtud de la aplicación de la ley 16.640 y que deban ser depositadas en las Cajas de Previsión, serán integradas en seis cuotas mensuales (ley 15.840 articulo 15 transitorio).
