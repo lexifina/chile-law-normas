@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad "Centro del Agua para Zonas Aridas y Semiáridas de América Latina y el Caribe", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 2002 y 25 de marzo de 2003, otorgadas en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
