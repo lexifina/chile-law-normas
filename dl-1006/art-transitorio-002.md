@@ -1,0 +1,1 @@
+Artículo 2°. transitorio.- Los Comités de Empresa a que se refiere el Título III y los representantes laborales ante los Directorios o Consejos deberán constituirse o ser designados, respectivamente, dentro del plazo de 90 días, contado desde la vigencia de esta ley.
