@@ -1,0 +1,1 @@
+Artículo 1: Los residentes o visitantes que transiten por la comuna de Calera de Tango tienen derecho a hacerlo en un medio libre de contaminación, y es deber del Municipio resguardarlo y preservarlo de las situaciones que atenten contra la calidad de vida de las personas, sin perjuicio de las facultades que competen a otras autoridades.

@@ -1,0 +1,1 @@
+Artículo 16: La municipalidad dispondrá de un servicio de aseo extraordinario, del que podrán hacer uso los vecinos para el retiro de ramas, pastos, malezas, escombros, previo pago de los derechos establecidos por la ordenanza correspondiente.
