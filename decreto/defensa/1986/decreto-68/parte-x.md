@@ -1,0 +1,5 @@
+1° Acéptase la renuncia voluntaria, con fecha 11 de Junio de 1986, al cargo de Subdirector de Deportes de la Dirección General de Deportes y Recreación, presentada por el Brigadier (O.A.) Mujica Collao, Luis Alfredo (RUN. No. 3.389.2314), Grado 5 de la Escala de Sueldos de las Fuerzas Armadas, cargo en que fuera nombrado mediante Decreto Supremo No. 115, de 29 de Noviembre de 1985, de la Subsecretaría de Guerra.
+2° Nómbrase, a contar de la fecha del presente Decreto, Subdirector de Deportes en la Dirección General de Deportes y Recreación al Teniente Coronel (O.A.) Latorre Vásquez, Gustavo Mariano (RUN No. 4.519.809-K), Grado 7 de la Escala de Sueldos de las Fuerzas Armadas.
+3° Por razones impostergables de buen servicio el Teniente Coronel (O.A.) Latorre Vásquez, Gustavo Mariano, asumirá de inmediato sus funciones.
+4° El citado Oficial percibirá exclusivamente la remuneración que le corresponde como miembro de las Fuerzas Armadas.
+5° El Director General de Deportes y Recreación será subrogado por el Subdirector de Deportes nombrado en el presente Decreto, en caso de ausencia o impedimento de aquél.
