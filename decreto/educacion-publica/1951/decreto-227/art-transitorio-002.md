@@ -1,0 +1,1 @@
+Artículo 2.o Los profesores que hayan sido aprobados en los cursos de formación de Directores de 1.a clase, efectuados antes del l.o de Enero de 1950, tendrán derecho a optar a los cargos de la Cuarta Categoría señalados en el Título IV, aún cuando no pertenezcan a la Quinta Categoría.
