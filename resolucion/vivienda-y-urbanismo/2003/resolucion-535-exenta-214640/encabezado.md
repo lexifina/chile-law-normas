@@ -1,0 +1,3 @@
+LLAMADO A POSTULACION 7/2003
+Extracto de resolución Nº 535 exenta.- Talca, 2 de septiembre de 2003.- Vistos: El DS 62/84 (V. y U.) y sus modificaciones que reglamenta el Sistema de Postulación y Asignación Viviendas destinadas a Marginalidad Habitacional; El ord. Nº 607 de 23/05/03 de la Sra. Subsecretaria (V. y U.) donde autoriza el llamado a Subsidio Nueva Básica para la venta de viviendas Serviu del programa Fondo Rotatorio; la Res. Ex. Nº 941 de 26/03/02 (V. y U.) que fija menciones y datos que deben contener las solicitudes para inscribirse en el registro que regula el DS Nº 62/84 (V. y U.); el DS Nº 62 de 08/02/2002 que me designa como Secretaria Ministerial para la Región del Maule,
+R e s u e l v o:
