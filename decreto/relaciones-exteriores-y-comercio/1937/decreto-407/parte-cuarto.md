@@ -1,0 +1,2 @@
+Cuarto. El presente acuerdo permanecerá en vigor hasta treinta días después de la fecha en que una de las partes notifique a la otra su decisión de ponerle término".
+Y por cuanto dicho Convenio, que lleva las firmas del Enviado Extraordinario y Ministro Plenipotenciario de Chile, señor Jorge Saavedra Agüero, y del Secretario de Relaciones de Panamá, señor José E. Lefevre, comenzó a regir desde la fecha de su firma.

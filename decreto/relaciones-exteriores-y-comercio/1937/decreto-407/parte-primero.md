@@ -1,0 +1,1 @@
+"Primero. El Gobierno de Chile y el Gobierno de Panamá eximirán del pago de derechos de visación los pasaportes de los ciudadanos panameños y chilenos que sean repatriados desde su territorio por el respectivo Gobierno. La circunstancia de repatriarse será acreditada por el representante diplomático o consular.
