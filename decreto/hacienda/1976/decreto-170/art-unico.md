@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al decreto de Hacienda Nº 1.469, de 26 de Julio de 1968, reglamentario del artículo Nº 26º de la ley Nº 16.813, el artículo 27º siguiente:
+"Las facultades concedidas a la Junta General de Aduanas por los artículos 12º, 15º, 16º, 17º, 18º, 19º, 21º y 24º del presente decreto, podrán ser delegadas por simple resolución de esa Corporación en los Administradores de Aduana que corresponda".
