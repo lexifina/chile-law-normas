@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de un millon seiscientos treinta i cuatro mil cuatrocientos once pesos, quince centavos ($ 1.634,411.15) al ítem 73 de la partida 3.a del Presupuesto de Guerra vijente.
