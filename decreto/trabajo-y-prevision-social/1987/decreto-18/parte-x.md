@@ -1,0 +1,4 @@
+Nómbrase a doña María Solange Parodi Aycaguer, actual Directivo Superior Grado 4° E.U.R., del Servicio de Seguro Social, para que a contar desde el 23 de febrero del presente año, y en el carácter de suplente, desempeñe los cargos de Fiscal del Servicio de Seguro Social y de la Caja de Previsión de Empleados Particulares, mientras dure la ausencia del titular.
+Se declara que la señora Parodi Aycaguer solamente percibirá las remuneraciones correspondientes al cargo de Fiscal, Directivo Superior, Nivel III, grado 4° del Servicio de Seguro Social.
+Por razones de buen servicio, la persona indicada deberá asumir de inmediato estas funciones, en la fecha señalada.
+Impútese el gasto que demande la aplicación de este decreto al Subtítulo 21, Item 01-001 del Presupuesto vigente del Servicio de Seguro Social.
