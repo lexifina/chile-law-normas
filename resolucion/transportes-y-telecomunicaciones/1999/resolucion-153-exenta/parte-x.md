@@ -1,0 +1,1 @@
+Modifícase la fecha de puesta en marcha de la operación de las Plantas de Revisión Técnica concesionadas de conformidad a lo señalado en la resolución exenta Nº 83, de 10 de agosto de 1999, por la: a más tardar el 1 de marzo de 2000.
