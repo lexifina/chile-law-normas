@@ -1,0 +1,1 @@
+Artículo 10º.- El Concejo, si lo estima pertinente y necesario, podrá pedir a los requirentes que expongan ante él una síntesis de la materia que motiva la solicitud de audiencia pública, o que respondan las dudas que el Concejo pueda tener sobre el particular.

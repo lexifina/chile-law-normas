@@ -1,0 +1,1 @@
+Artículo 1º.- La presente ordenanza tiene por objeto establecer la forma que debe tener la participación ciudadana con el propósito de incorporarla a la discusión y definición de las orientaciones que deben regir la administración comunal.
