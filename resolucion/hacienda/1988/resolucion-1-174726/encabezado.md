@@ -1,0 +1,5 @@
+DESIGNA SUBROGANTES EN LOS CARGOS DE JEFES DE DIVISIONES QUE INDICA
+(Resolución)
+Núm 1.- Punta Arenas, 10 de Febrero de 1988.- Vistos: Las necesidades del Servicio, lo dispuesto en las letras L) y K) del Art. 7º de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Art. 1º del DFL Nº 7 de 1980, del Ministerio de Hacienda, la facultad conferida mediante resolución Nº 158 de 14 de Agosto de 1981, del Servicio de Impuestos Internos, lo establecido en la resolución Nº 600 de 1977, de la Contraloría General de la República, cuyo texto actualizado fue fijado por la resolución Nº 1.050 de 1980, de la misma entidad de control; y la resolución Nº 064 de 23 de Abril de 1986, sobre Delegación de Facultades del Servicio de Impuestos Internos; la resolución Decreto Nº 002 de 09 de Abril de 1987 emitida por esta Dirección Regional;
+Considerando: Que, por necesidades de buen servicio, esta Dirección Regional ha estimado conveniente modificar y actualizar las subrogancias de los Jefes de Divisiones de la resolución Decreto Nº 002 de 09 de Abril de 1987, emanada de la XII Dirección Regional del Servicio de Impuestos Internos, Punta Arenas.
+Resuelvo:
