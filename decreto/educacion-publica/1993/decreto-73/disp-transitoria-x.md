@@ -1,0 +1,1 @@
+Artículo transitorio: Los sostenedores de nuevos establecimientos educacionales que a la fecha de publicación de este decreto estén ya realizando inversiones efectivas de infraestructura física y construcción de locales en que éstos funcionarán, podrán presentar, por esta vez, la solicitud de reconocimiento oficial hasta el día 31 de Octubre de 1993.
