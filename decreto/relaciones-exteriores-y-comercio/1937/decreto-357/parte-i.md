@@ -1,0 +1,2 @@
+Artículo I
+Los certificados de origen que necesiten para su internación a uno de los dos países contratantes los productos del otro o se requieran para que los mismos productos se acuerde determinado tratamiento aduanero, serán expedidos por asociaciones comerciales, generales o de clase, debidamente autorizadas por el Gobierno del país de destino. En los casos en que tales asociaciones no existan o no se encuentren capacitadas para expedirlos, serán otorgados por los organismos oficiales que tengan a su cargo ese servicio en el país de origen.
