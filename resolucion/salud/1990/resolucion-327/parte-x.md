@@ -1,0 +1,4 @@
+1.- Designase en el Ministerio de Salud, al Dr. Jorge Manuel Pavez Puga, RUN. 2.701.248-5, en el cargo de Secretario Regional Ministerial de Salud de la X Región, grado 4° EUS., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de Titular, a contar del 27 de Junio de 1990.
+2.- El desempeño de estas funciones esta afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de la presente resolución.
+3.- Con la presente designación el Dr. Pavez Puga, conserva los cargos de Jefe Servicio Clínico, 33 horas y Servicio de Urgencia 38 horas que sirve en calidad de Titular en el Servicio de Salud Llanquihue Chiloé Palena.
+4.- Impútese el gasto que irrogue el presente nombramiento a los Item respectivos del Sub Título 21, gastos en personal del Presupuesto del Ministerio de Salud.
