@@ -6,8 +6,8 @@ El Director del Departamento de Semillas o quien lo subrogue.
 · El Jefe del Departamento de Protección de los Recursos Naturales Renovables o quien lo subrogue.
 · Los especialistas internos o externos al Servicio que sean invitados o designados por el Director Nacional.
 Un representante del Ministerio de Salud y otro de la Comisión Nacional del medio Ambiente, quienes serán designados por las autoridades de sus respectivas instituciones y actuaran en calidad de voceros de las mismas.
-3.- El Comité Asesor tendrá las siguientes funciones:
-1.- Elaborar un Proyecto Anual de Trabajo que asegure la participación de todas las instancias institucionales, que consigne objetivos, productos, metodología, indicadores, seguimiento y evaluación. Además, proponer al Director Nacional cada vez que éste lo solicite un documento que explicite la política del Servicio en este tema, que exprese la posición oficial del Servicio en la materia y que podrá ser actualizado y revisado cuando sea necesario.
+Un representante de la Oficina de Estudios y Políticas Agrarias, ODEPA, del Ministerio de Agricultura, quien será designado por la autoridad de su respectiva institución y actuará en calidad de vocero de la misma.
+3.- El Comité Asesor tendrá las siguientes funciones: 1.- Elaborar un Proyecto Anual de Trabajo que asegure la participación de todas las instancias institucionales, que consigne objetivos, productos, metodología, indicadores, seguimiento y evaluación. Además, proponer al Director Nacional cada vez que éste lo solicite un documento que explicite la política del Servicio en este tema, que exprese la posición oficial del Servicio en la materia y que podrá ser actualizado y revisado cuando sea necesario.
 2.- Analizar los expedientes en su totalidad, incluyendo los aspectos confidenciales, consignando las posiciones de mayoría y de minoría con sus respectivas fundamentaciones para que el Director Nacional resuelva en definitiva.
 3.- Proponer las medidas de bioseguridad necesarias, en caso de proponerse al Director Nacional una liberación regulada a campo.
 4.- Formar Subcomités de Trabajo bajo supervigilancia y control del Comité Asesor, los que entregarán a éste información técnica en los plazos y condiciones que se les impartan.
@@ -17,7 +17,8 @@ Un representante del Ministerio de Salud y otro de la Comisión Nacional del med
 8.- Observar en terreno el desarrollo de las recomendaciones de bioseguridad establecidas.
 9.- Mantener absoluta confidencialidad de la información que tenga ese carácter.
 4.- Crear la Secretaría Técnica del Comité Asesor, cuya composición la determinará el Director Nacional y que tendrá las siguientes funciones:
-· Mantener una base de datos con la información respectiva. · Preparar expedientes, actas, citaciones, etc.
+· Mantener una base de datos con la información respectiva.
+· Preparar expedientes, actas, citaciones, etc.
 · Citar al Comité Asesor al menos a tres reuniones ordinarias al año.
 · Citar al Comité Asesor a reuniones extraordinarias para el análisis de los expedientes, según necesidades.
 · Llevar las actas oficiales de las reuniones.
