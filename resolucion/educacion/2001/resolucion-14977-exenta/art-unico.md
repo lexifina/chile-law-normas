@@ -1,0 +1,1 @@
+Artículo único.- Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al H. Senador don Gabriel Valdés Subercaseaux, por su indiscutida trayectoria y servicios eminentes en pro de la cultura nacional y de otros países.
