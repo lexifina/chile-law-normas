@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese en el Diario Oficial y en un diario de circulación regional, y archívese.- Patricio Jiménez Ovalle, Secretario Regional Ministerial Vivienda y Urbanismo Región de Los Lagos (S).
