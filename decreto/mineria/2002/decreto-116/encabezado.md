@@ -1,0 +1,6 @@
+APRUEBA PROCEDIMIENTO PARA LA ADMINISTRACION DE LOS GASTOS CONSECUENCIALES DE OPERACION DE LOS PROTOCOLOS ADICIONALES ESPECIFICOS DEL TRATADO MINERO CHILENO ARGENTINO.
+Núm. 116.- Santiago, 18 de noviembre de 2002.- Visto: Lo dispuesto en el artículo 11 del Tratado entre la República de Chile y la República Argentina sobre Integración y Complementación Minera, suscrito el 29 de diciembre de 2001, el decreto Nº 771 del Ministerio de Hacienda, de fecha 23 de septiembre de 2002, decreto supremo Nº 188 de 12 de diciembre de 2001, decreto supremo Nº 88 de 2 de agosto de 2002, y
+Considerando:
+Que el Tratado sobre Integración y Complementación Minera Chileno Argentino contempla en su artículo 11 que los gastos consecuenciales que demande la ejecución de un proyecto minero en el ámbito jurisdiccional que determina el Tratado mencionado debe ser asumido por la empresa interesada.
+Que para una inversión transparente y ajustada al derecho administrativo de los fondos que alguna empresa interesada en ejecutar un proyecto ingrese a arcas fiscales, debe tener reflejo presupuestario y el gasto debe ser efectuado mediante un procedimiento ad-hoc que permita su ajuste a la legislación vigente,
+D e c r e t o:
