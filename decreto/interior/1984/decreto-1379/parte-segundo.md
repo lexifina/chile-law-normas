@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50°, de los estatutos de la Junta de Vecinos "Población San Carlos" (ex La Portada), U.V. A-lO (ex A-21), comuna de Puente Alto, Exp. 742, R.M.
