@@ -1,0 +1,4 @@
+1.o Agrégase la siguiente frase al final del
+artículo primero del Reglamento General de Cooperativas, aprobado por decreto supremo N.o 790, de 6 de Octubre de 1936, originario del Ministerio del Trabajo: "con excepción de las de consumo de energía eléctrica, que podrán constituirse con un mínimo de veinte socios".
+2.o Agrégase el siguiente artículo al Título XV del decreto reglamentario número 790, de 6 de Octubre de 1936, del Ministerio del Trabajo:
+"Artículo......... - Las facultades que en virtud del presente Reglamento corresponden al Comisariato General de Subsistencias y Precios, serán ejercidas por la Corporación de Fomento de la Producción, con intervención del Ministerio del Trabajo, en todo cuanto se refiera a la organización, constitución, fiscalización y control de las cooperativas de consumo de energía eléctrica".
