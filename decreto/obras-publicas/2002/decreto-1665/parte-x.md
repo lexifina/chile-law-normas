@@ -1,0 +1,2 @@
+1. Introdúzcase un nuevo numeral octavo en el decreto supremo MOP Nº 19 en el sentido siguiente:
+"8.- El Director Nacional de Vialidad podrá, mediante resolución, en casos debidamente justificados y previo informe técnico de la Subdirección respectiva, autorizar la circulación de vehículos que excedan los pesos máximos permitidos en condiciones distintas a las señaladas en los numerales precedentes, en conformidad a la legislación vigente. En la resolución respectiva se deberán indicar específicamente las precauciones que sean del caso".
