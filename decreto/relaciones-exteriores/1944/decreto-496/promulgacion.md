@@ -1,0 +1,2 @@
+Por tanto, habiendo sido ratificado, y el uso de La facultad que me confiere el Artículo 72 de la Constitución Política del Estado dispongo y mando que se cumpla y lleve a efecto en todas sus partes, en la inteligencia expresada, como ley de la República.
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el parlamento de Relaciones Exteriores, en Santiago de Chile a los veintisiete días del mes de Julio del año de mil novecientos cuarenta y cuatro.- JUAN ANTONIO RIOS.-Joaquín Fernández F.
