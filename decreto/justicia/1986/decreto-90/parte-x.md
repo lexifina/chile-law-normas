@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asamblea de Dios Autónoma de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 09 de noviembre de 1984 y 30 de agosto y 12 de noviembre de 1985, otorgadas ante el Notario Público de Viña del Mar, don Gilberto Harris Dazzarola.
