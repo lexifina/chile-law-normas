@@ -1,0 +1,8 @@
+ESTABLECE PLAN DE DESCONTAMINACION PARA LAS LOCALIDADES DE MARIA ELENA Y PEDRO DE VALDIVIA
+Núm. 164.- Santiago, 27 de octubre de 1998.- Vistos: La Constitución Política del Estado, en sus artículos 19 Nºs 8 y 9, y 32 Nº 8; lo señalado en los artículos 1º y 44 de la ley 19.300 sobre Bases del Medio Ambiente; lo dispuesto en el decreto Nº 185 de 1991 del Ministerio de Minería; el decreto Nº 1.162 de 1993 del Ministerio de Salud pública; la resolución Nº 520 de la Contraloría General de la República,
+Considerando:
+Que por decreto supremo Nº 1.162 de 1993 del Ministerio de Salud, se declaró zona saturada por material particulado respirable, las localidades de María Elena y Pedro de Valdivia, ubicadas en la II Región;
+Que el decreto Nº 185 de 1991 del Ministerio de Minería establecía en sus artículos 17, 26 y 27 la obligación de elaborar Planes de Descontaminación en zonas del territorio declaradas saturadas, y señalaba el procedimiento que se seguiría para la confección de los mismos;
+El Plan de Descontaminación presentado por la Sociedad Química y Minera de Chile S.A. al señor Intendente de la II Región, antes de la entrada en vigencia de la nueva normativa que sobre Planes de Descontaminación establece la ley 19.300, y Los informes de evaluación de la Comisión Regional del Medio Ambiente de la II Región, referentes al mismo plan; y lo dictaminado por la Contraloría General de la República en su dictamen N 033256 de 27 de septiembre de 1994.
+D e c r e t o:
+Establécese el Plan de Descontaminación para la localidad de María Elena, y Pedro de Valdivia, cuyo texto es del siguiente tenor:
