@@ -1,0 +1,2 @@
+1.- Pónese término a la designación de doña Mabel Cabezas Bullemore como suplente del integrante titular en la Comisión del artículo 4° del Decreto Ley No. 3.059 de 1979, de Fomento a la Marina Mercante Nacional, en representación del Ministerio de Hacienda.
+2.- Desígnase a don Julio Aninat Paul, RUT No. 8.454.354-3 como integrante suplente en la comisión del artículo 4° del Decreto Ley No. 3.059, de 1979, de Fomento a la Marina Mercante Nacional, en representación del Ministerio de Hacienda.
