@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres del Colegio Las Américas'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio el instrumento protocolizado bajo el Nº 104, con fecha 15 de julio de 1998 y escritura pública otorgada con fecha 29 de octubre de 1998, ambos en la Notaría Pública de Santiago, de don Pedro Sadá Azar.
