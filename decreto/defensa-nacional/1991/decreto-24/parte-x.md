@@ -1,0 +1,2 @@
+1.- Modifícase el D.S. (G) No.19, de 04.Mar.91, en el sentido que el Sr. Ministro del Interior, don Enrique Krauss Rusque, subrogará al titular de la Cartera de Defensa hasta el 14 de marzo de 1991.
+2.- Nómbrase Ministro de Defensa Nacional Subrogante por el período comprendido entre el 15 y el 18 de marzo de 1991, ambas fechas inclusive, al Sr. Ministro de Relaciones Exteriores don Enrique Silva Cimma.
