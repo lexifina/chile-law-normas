@@ -1,0 +1,1 @@
+Anótese, regístrese y publíquese.- Roberto Cabezas Bello. Subsecretario de Pesca.- Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Gabriela Fernández de Troconiz Solís, Jefe Departamento Administrativo.
