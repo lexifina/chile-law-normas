@@ -1,6 +1,6 @@
 # Resolución 3681 EXENTA de 2003, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACION PARA PRIMEROS LLAMADOS EXTRAORDINARIOS 2003 A SUBSIDIO HABITACIONAL RURAL PARA ATENDER A POSTULANTES DE LAS AREAS DE DESARROLLO INDIGENA DE LLEU - LLEU (TITULOS I Y III) Y DEL ALTO BIO BIO (TITULO I), VIII REGION DEL BIO BIO; PARA ATENDER AL PLAN REGIONAL DE DESARROLLO MAPUCHE, IX REGION DE LA ARAUCANIA (TITULOS I Y III); Y PARA ATENDER A POSTULANTES DEL PLAN DE DESARROLLO INDIGENA, X REGION DE LOS LAGOS (TITULO I); Y PARA SEGUNDOS LLAMADOS REGULARES PARA ATENDER A POSTULANTES DE LA V REGION DE VALPARAISO (TITULOS I, II Y III); DE LA VI REGION DEL LIBERTADOR BERNARDO O'HIGGINS (TITULOS I Y II) Y DE LA VIII REGION DEL BIO BIO (TITULOS I Y III). FIJA EL MONTO DE RECURSOS QUE SE DESTINARA AL SUBSIDIO DIRECTO EN CADA LLAMADO Y MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=216429&idVersion=2003-10-30>
-- Date: 2003-10-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de octubre de 2003 (2003-10-30); publicada en el Diario Oficial el 30 de octubre de 2003, promulgada el 23 de octubre de 2003)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=216429&idVersion=2003-11-13>
+- Date: 2003-11-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de noviembre de 2003 (2003-11-13))
 - Text layer: html
 - Units: full text (no article headings found)
