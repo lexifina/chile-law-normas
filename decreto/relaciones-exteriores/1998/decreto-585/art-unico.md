@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República Argentina para la Supresión de la Legalización Consular en las Venias y Autorizaciones de Viajes para Menores de Edad, suscrito el 26 de abril de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
