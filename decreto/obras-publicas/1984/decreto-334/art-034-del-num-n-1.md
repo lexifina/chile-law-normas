@@ -1,0 +1,2 @@
+Artículo 34°.- Los consultores podrán efectuar consultas o solicitar aclaraciones sobre las bases del concurso, en los plazos estipulados en las mismas bases.
+Las consultas serán dirigidas por escrito a la autoridad respectiva o al funcionario por ella designada para este objeto. Las consultas serán respondidas igualmente por escrito, en comunicaciones denominadas Serie de Preguntas y Respuestas, dirigidas a todos los proponentes y a más tardar a siete días corridos antes de la fecha de apertura de las propuestas.

@@ -1,0 +1,3 @@
+Artículo 27°.- La inscripción en el Registro tendrá una vigencia un año, al término de la cual el consultor deberá renovarla siguiendo el procedimiento descrito en el artículo 22°.
+El Registro se renovará en el mes de Septiembre. Los consultores con anterioridad al día 30 de dicho mes, deberán solicitar la renovación de su inscripción, acompañando en el formulario de Renovación todos los datos, antecedentes y certificados que hubieren sufrido alteración, modificación o que hubieren caducado. Se execptúan los consultores inscritos durante el mes de Agosto.
+La Comisión de Inscripción analizará y calificará los antecedentes del personal profesional del consultor, pudiendo modificar la categoría de inscripción si así lo justifican los antecedentes presentados.

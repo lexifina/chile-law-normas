@@ -1,0 +1,1 @@
+Artículo 38°.- La Dirección respectiva se reserva el derecho de desestimar la totalidad de las propuestas presentadas, sin expresión de causa, sin pago de ningún tipo de indemnización, y sin que la aplicación de esta medida de motivo a reclamación en contra del Ministerio.
