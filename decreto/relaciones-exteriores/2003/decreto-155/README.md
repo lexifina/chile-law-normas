@@ -1,0 +1,6 @@
+# Decreto 155 de 2003, Ministerio de Relaciones Exteriores: PROMULGA EL TRIGESIMO CUARTO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35, SUSCRITO CON LOS ESTADOS PARTES DEL MERCOSUR Y EL GOBIERNO DE LA REPUBLICA DE CHILE, POR EL CUAL CONVIENEN EN REALIZAR EN EL ANEXO 13 DEL ACUERDO LOS AJUSTES QUE CORRESPONDA A FIN DE INCLUIR LAS REGLAS DE ORIGEN APLICABLES AL INTERCAMBIO DE PRODUCTOS DEL SECTOR AUTOMOTOR ENTRE BRASIL Y CHILE, QUE CONSTAN EN EL ANEXO AL PROTOCOLO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=215043&idVersion=2003-09-26>
+- Date: 2003-09-26 (LeyChile (BCN), versión «Única» vigente desde el 26 de septiembre de 2003 (2003-09-26); publicada en el Diario Oficial el 26 de septiembre de 2003, promulgada el 9 de junio de 2003)
+- Text layer: html
+- Units: 1
