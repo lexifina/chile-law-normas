@@ -1,0 +1,2 @@
+1º.- Amplíase el plazo señalado en el resuelvo 1 de la Resolución Nº 415 de fecha 12 de junio de 1996, publicada en el Diario Oficial de 17 de junio del mismo año, que fija el primer período de capacitación obligatorio del personal de conducción de vehículos que presten servicios de transporte público, urbano, remunerado de pasajeros, mediante buses, en vías concesionadas de la ciudad de Santiago hasta el día 30 de septiembre de 1997.
+2º.- Asimismo se amplía el plazo establecido en los resuelvos tercero y quinto de la misma resolución hasta el 31 de octubre de 1997.
