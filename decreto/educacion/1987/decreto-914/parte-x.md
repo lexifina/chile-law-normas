@@ -1,0 +1,2 @@
+1.- Rectifícase, el Decreto No. 336 de 1986, en la parte que indica la nómina del personal docente a traspasar, en el sentido que debe entenderse que de acuerdo a la Incorporación al escalafón de titulados de Enseñanza Básica, las variables que deben consignarse en el traspaso son: Nombre: María Zunilda Flores Aguirre RUN: 6.576.594-2 Calidad: Planta Nombramiento: Resolución Regional No. 21 de 1987 Escalafón: Educación General Básica Cargo: Docente propiamente tal Grado: 18° EUS.
+Bienios: 03 Jornada: 30 horas Asig. docente: 12,5%
