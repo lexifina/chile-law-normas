@@ -1,0 +1,1 @@
+Artículo 3º.- A la Dirección de Vialidad sólo le corresponderá intervenir y resolver en los contratos de Vialidad Urbana que se celebren en el futuro, debiendo continuar radicados en la Dirección General de Metro los actualmente vigentes, hasta su liquidación, tanto en su parte administrativa como financiera y contable.
