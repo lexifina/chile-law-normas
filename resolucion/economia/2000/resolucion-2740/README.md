@@ -1,6 +1,6 @@
 # Resolución 2740 de 2000, Ministerio de Economía, publicado el 6 de enero de 2001
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=179891&idVersion=2001-01-06>
-- Date: 2001-01-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de enero de 2001 (2001-01-06); publicada en el Diario Oficial el 6 de enero de 2001, promulgada el 29 de diciembre de 2000)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=179891&idVersion=2001-02-02>
+- Date: 2001-02-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de febrero de 2001 (2001-02-02))
 - Text layer: html
 - Units: full text (no article headings found)
