@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Abogados Municipales", que también podrá usar la sigla "CAM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escritura públicas de fechas 22 de mayo de 1984, 11 de junio de 1985 y 15 de mayo de 1986, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot, las dos primeras, y don Mario Farren Cornejo, la última, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
