@@ -1,0 +1,2 @@
+Artículo Primero: Facúltase a los Servicios de Vivienda y Urbanización para celebrar convenios de pago en las condiciones reguladas por el D.S. Nº 103 (V. y U.), de 2004, con sus deudores habitacionales que se hubieren acogido a los beneficios otorgados por el D.S.
+Nº 104 (V. y U.), de 2004, una vez enterado el plazo de cinco meses que establece este último decreto en su artículo 1º, para cuyo efecto deberán presentar la solicitud respectiva dentro de los 30 días siguientes a la expiración de dicho plazo.
