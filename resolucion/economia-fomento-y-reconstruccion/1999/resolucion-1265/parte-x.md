@@ -1,1 +1,0 @@
-Por resolución Nº 1.265, de 9 de julio de 1999, de esta Subsecretaría, autorízase a PESQUERA COLOSO S.A., para ampliar actividades pesqueras extractivas con la nave ''Huayquique''. La interesada podrá operar dicha nave en el litoral de la I y II Regiones donde podrá capturar por fuera del área de reserva artesanal, y con red de cerco, los recursos Anchoa blanca y Vinciguerria.
