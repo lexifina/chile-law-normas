@@ -1,0 +1,1 @@
+1º.- Determínase que el Arsenal Farmacológico Básico de los Consultorios de Atención Primaria del Servicio de Salud Concepción-Arauco, aprobado por resolución Nº 287 de 1997, de este Ministerio de Salud, publicado en el Diario Oficial de fecha 5 de marzo de 1997, es válido y aplicable a los Servicios de Salud Arauco y Concepción.
