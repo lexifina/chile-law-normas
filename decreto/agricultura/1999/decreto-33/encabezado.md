@@ -1,0 +1,9 @@
+CREA CONSEJO DEL FONDO DE PROMOCION DE EXPORTACIONES AGROPECUARIAS
+Santiago, 4 de febrero de 1999.- Hoy se decretó lo que sigue:
+Núm. 33.- Visto: Lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República; en la ley Nº 19.586; en el Nº 98, del artículo 1º del decreto Nº 654, de 1994, del Ministerio del Interior; en el Nº 19 del artículo 3º de la Resolución Nº 520, de 1996, de la Contraloría General de la República, que fijó el texto refundido de la Resolución Nº 55, de 1992, del mismo origen, y
+Considerando:
+Que, en la Ley Nº 19.596, se consulta en el presupuesto de la Subsecretaría de Agricultura, en el subtítulo 25-32-001, una transferencia a la Dirección General de Relaciones Económicas Internacionales, Direcon, del Ministerio de Relaciones Exteriores, con el objeto que sean destinados por ProChile a la ejecución de programas de promoción de exportaciones agropecuarias.
+Que existe consenso en los Sectores Públicos y Privado de mejorar y ampliar los logros alcanzados e incrementar la eficiencia en la asignación de los recursos destinados a promover las exportaciones agropecuarias, con el objeto de asegurar un uso aún más eficaz de los mismos.
+Que a los efectos de lograr una mejor aplicación de la política económica exterior, es imprescindible coordinar los esfuerzos de los diferentes agentes, públicos y privados, que intervienen en su diseño, desarrollo y aplicación.
+Que, para conseguir los propósitos anteriores, se ha estimado conveniente crear una instancia asesora para la formulación de las políticas que regirán la asignación de los recursos, análisis y aprobación de los programas de promoción de exportaciones agropecuarias susceptibles de ser financiados por el Fondo señalado en el Considerando 1, así como la evaluación de sus resultados,
+D e c r e t o:
