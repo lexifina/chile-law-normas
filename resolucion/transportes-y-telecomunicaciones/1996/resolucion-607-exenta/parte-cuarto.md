@@ -1,1 +1,0 @@
-Cuarto. Déjase sin efecto toda delegación de facultades efectuada con anterioridad a la presente resolución, con excepción de las otorgadas a los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones.
