@@ -1,0 +1,1 @@
+Artículo 2°.- Las causas que a la fecha de publicación de esta ley estuvieren sometidas al conocimiento de los Juzgados, actualmente existentes, continuarán radicadas en ellos hasta su total tramitación, como asimismo, aquellas que se promuevan entre la fecha de su publicación y la del funcionamiento efectivo de los nuevos tribunales.
