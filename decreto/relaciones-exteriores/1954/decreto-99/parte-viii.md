@@ -1,0 +1,2 @@
+ARTICULO VIII
+Ambos Gobiernos propiciarán toda clase de facilidades y exonerarán, de impuesto a los objetos destinados a las ferias de libros, obras de arte, exposiciones de carácter técnico, científico o folklórico, chilenas en Panamá y panameñas en Chile, como un medio de intensificar el intercambio de producciones intelectuales. Entre otras iniciativas estimularán especialmente el sistema de exposiciones periódicas del libro chileno y panameño, las que se verificarán, alternativamente, en uno y otro país.

@@ -1,0 +1,2 @@
+ARTICULO II
+Las Altas Partes Contratantes favorecerán y apoyarán dentro de los recursos de que puedan disponer para tal efecto, el viaje de uno a otro país de profesionales, estudiantes y periodistas, que desarrollen alguna misión cultural o científica, inspirada en los objetivos de este Convenio. Los postulantes a estos viajes serán debidamente clasificados por los Institutos de Cultura chileno-panameños que se mencionan en el Artículo IX.
