@@ -1,5 +1,4 @@
 ORDENANZA LOCAL DEL PLAN REGULADOR COMUNAL DE SANTIAGO
-(Resolución)
 Núm. 26.- Santiago, 07 de Diciembre de 1989.- Teniendo presente:
 a) Los Acuerdos N°s. 13 y 35, de 19 de Abril y 21 de Junio de 1989, respectivamente, mediante los cuales el Consejo de Desarrollo Comunal de la I. Municipalidad de Santiago aprobó el nuevo Plan Regulador Comunal de Santiago, como asimismo, la Memoria Explicativa, la Ordenanza Local de Edificación, el Estudio de Factibilidad de Servicios, y los Planos P.R.S. 01 y P.R.S. 02, ambos a escala 1:5.000;
 b) El Decreto Alcaldicio No. 1.161, de 25 de Octubre de 1989, que sancionó el Nuevo Plan Regulador de Santiago y los documentos que lo conforman;
