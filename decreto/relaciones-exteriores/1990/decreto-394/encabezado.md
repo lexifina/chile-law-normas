@@ -1,0 +1,4 @@
+MODIFICA DECRETO No. 681, DE 1979
+Núm. 394.- Santiago, 24 de abril de 1990.- Vistos: La Constitución Política de la República de Chile, en especial su artículo 32 No. 8; el Decreto con Fuerza de Ley No. 33, en especial su artículo 46 y el decreto No. 681, ambos de 1979 y del Ministerio de Relaciones Exteriores y la resolución No. 1.050, de 1980, de la Contraloría General de la República.
+Considerando: Que es necesario readecuar las disposiciones que reglamentan la forma y condición en que se otorga la asignación de traslado de menaje de casa y efectos personales respecto de los Embajadores que se desempeñen como Jefes de Misión en el exterior, a fin de lograr un mejor aprovechamiento de los recursos fiscales que por este concepto se encuentran asignados al Ministerio de Relaciones Exteriores.
+Decreto:
