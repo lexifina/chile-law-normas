@@ -1,0 +1,6 @@
+Por decreto de la referencia se han aprobado Planes y programas Especiales de Estudio para Segundo Ciclo de la Educación Media Técnico - Profesional, a contar del año escolar 1985 y hasta el año escolar 1988, inclusive, para el Liceo Técnico "A" N° 28, de Santiago.
+ESPECIALIDADES:
+1. Alimentación.
+2. Atención de Párvulos.
+3. Atención Social Administrativa.
+4. Vestuario.
