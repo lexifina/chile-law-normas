@@ -1,0 +1,1 @@
+XVIII.- El cuidado i proteccion de las escuelas de primeras letras se pone a cargo del Cabildante Decano de cada Cabildo por lo respectivo a las escuelas de su provincia. Este debe responder en todos tiempos a los pueblos i al Gobierno del sagrado depósito que se le ha confiado.

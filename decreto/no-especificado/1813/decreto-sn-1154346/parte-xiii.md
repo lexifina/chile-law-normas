@@ -1,0 +1,1 @@
+XIII.- Las Maestras de Niñas deben ser personas de una vida la mas calificada i virtuosa, i se declara su destino por uno de los mas honrosos i distinguidos del Estado. Para permitirles la enseñanza, deberá preceder informe de vida i costumbres, exámen de Doctrina por persona que disfrute el párroco respectivo i aprobacion de la justicia con audiencia del Procurador de Cabildo.

@@ -1,0 +1,1 @@
+VIII.- Concluidos todos estos requisitos, se pasarán las dilijencias al Gobierno (sin perjuicio de poner en posesion a los interesados para que éste sepa las circunstancias i aptitud de todos los Maestros de primeras letras, que enseñan en el territorio del Estado.

@@ -1,0 +1,1 @@
+II.- En toda escuela habrá un fondo destinado para costear libros, papel i demas utensilios de que necesiten los educandos, de tal modo que los padres de familia por ningun pretexto, ni bajo título alguno, sean grabados con la mas pequeña contribucion.
