@@ -1,0 +1,3 @@
+NOMBRA E INCLUYE A PERSONA QUE INDICA EN LA TERCERA NOMINA NACIONAL DE SINDICOS
+Núm. 980.- Santiago, 30 de septiembre de 1996.- Vistos: estos antecedentes, el artículo 32 N° 12 de la Constitución Política de la República y lo dispuesto en los artículos 14, 15, 18, 19 y 21 inciso primero de la Ley N° 18.175,
+D e c r e t o:
