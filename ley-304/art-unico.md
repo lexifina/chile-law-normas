@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese una pension de mil pesos anuales a la viuda e hijos del ex-profesor contratado de la Universidad don Juan Schulze, de la cual gozarán en conformidad a la lei de montepío militar i que percibirán aunque residan en el estranjero.
