@@ -1,0 +1,2 @@
+Artículo Unico: Apruébanse la modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos La Concepción, Unidad Vecinal No. 17, (ex-58), Comuna de San Joaquín, (Ex. San Miguel), aprobada por Decreto Supremo de Interior No. 841 de 1971, Diario Oficial No. 27.986 de 1971, Exp. 3747/71, Región Metropolitana.
+Inscríbase en los registros correspondientes.
