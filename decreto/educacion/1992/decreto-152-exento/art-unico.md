@@ -1,0 +1,1 @@
+Artículo único: Apruébase, a contar del año escolar 1992, al Colegio "Santa María de la Cordillera" de Puente Alto, para impartir la asignatura de Economía Política en 3° de enseñanza media humanístico científica y la asignatura de Educación Cívica en 4° año de enseñanza media humanístico científica.
