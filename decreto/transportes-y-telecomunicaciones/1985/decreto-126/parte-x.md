@@ -1,0 +1,1 @@
+Prorrógase hasta el 06 de Junio de 1986, el plazo para la iniciación del servicio señalado en el Artículo 10° del Decreto Supremo N° 137 de fecha 19 de Octubre de 1984 del Ministerio de Transportes y Telecomunicaciones, que otorgó a la Universidad de La Serena concesión de radiodifusión sonora en Frecuencia Modulada para la ciudad de La Serena.
