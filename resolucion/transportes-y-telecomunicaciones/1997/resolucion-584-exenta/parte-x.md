@@ -1,0 +1,1 @@
+Autorízase a la Línea de Radio - taxis Central, de la ciudad de Parral, Representada por el Sr. Luis Antonio Gutiérrez Martínez, para usar en los costados exteriores de los vehículos adscritos al servicio, un logotipo con el nombre y número telefónico que los identifique.
