@@ -1,0 +1,2 @@
+Artículo séptimo: Si el permiso fuere denegado, el interesado tendrá plazo de tres días para cumplir las exigencias formuladas por la Dirección de Obras Municipales o por Carabineros de Chile, vencido el cual, y de no efectuarse los requerimientos antes señalados, se entenderá como no presentada la solicitud.
+Asimismo, el interesado deberá cancelar los derechos municipales respectivos establecidos en la Ordenanza de Derechos para requerir el permiso antes señalado.
