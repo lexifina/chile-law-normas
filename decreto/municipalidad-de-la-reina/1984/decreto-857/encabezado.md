@@ -1,0 +1,4 @@
+DICTA "ORDENANZA SOBRE DERECHOS MUNICIPALES POR CONCESIONES PERMISOS Y SERVICIOS" PARA 1985
+Núm. 857.- La Reina, Diciembre 31 de 1984.- Vistos: lo dispuesto en el Art. 43 del decreto ley N° 3,063, de 1979 (Ley de Rentas Municipales), la necesidad de regular las concesiones, permisos y servicios cuyo monto debe fijarse; la ordenanza respectiva fijada por decreto alcaldicio N° 266, de 5 de Junio de 1980; el hecho que las modificaciones introducidas con posterioridad y las que en este acto se efectúan hacen necesario fijar un texto refundido para su mejor manejo y claridad, el decreto alcaldicio N° 755, de fecha 20 de Noviembre de 1984, sobre subrogancia del señor Alcalde; y los Arts, 12, 13 y 22 del decreto ley N° 1,289, de 1976 (Ley Orgánica de Municipalidades.
+Decreto:
+Díctase la siguiente "Ordenanza para la comuna de la Reina sobre Derechos Municipales por Concesiones, Permisos y Servicios" para el año 1985.
