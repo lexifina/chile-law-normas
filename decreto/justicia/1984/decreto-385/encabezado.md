@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION ALMIRANTE CARLOS CONDELL", DE SANTIAGO
+Santiago, 11 de Mayo de 1984.- Hoy se decretó lo que sigue:
+Núm. 385.- Vistos: Estos antecedentes y lo dispuesto en el Decreto Reglamentario Nº 110, de 1979, publicado en el Diario Oficial de 20 de Marzo de 1979, y Considerando: Que la entidad denominada "Fundación Almirante Carlos Condell", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, que tienden a la creación, administración o dirección de universidades, institutos superiores, institutos profesionales o centros de capacitación que tengan por objeto la enseñanza y formación técnica en relación al quehacer marítimo, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso 3º del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
