@@ -1,8 +1,0 @@
-SUSPENDE TRANSITORIAMENTE, DE LA III A LA IV REGION, LA INSCRIPCION EN EL REGISTRO ARTESANAL EN LA SECCION PESQUERIA JUREL
-Núm. 1.520.- Valparaíso, 30 de octubre de 1998.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; en el D.F.L. Nº 5 de 1983; los D.S. Nº 608 y Nº 622, ambos de 1997 y Nº 547, de 1998, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 1.547, de 1997, de esta Subsecretaría.
-Considerando:
-Que de conformidad con el artículo 33 de la Ley General de Pesca y Acuicultura, cuando se declare una unidad de pesquería en estado de plena explotación y se encuentre transitoriamente cerrado su acceso, se deberá cerrar por igual período el Registro Artesanal, de conformidad con lo señalado en el título relativo a la pesca artesanal.
-Que se encuentra vigente el D.S. Nº 608, de 1997, del Ministerio de Economía, Fomento y Reconstrucción que declara en estado y régimen de plena explotación a la especie Jurel Trachurus murphyi, en litoral comprendido entre la III y IV Regiones.
-Que mediante D.S. Nº 547, de 1998, del Ministerio de Economía, Fomento y Reconstrucción, se suspendió la recepción de solicitudes y el otorgamiento de autorizaciones de pesca para la unidad de pesquería antes señalada, por el lapso de un año a contar del 20 de noviembre de 1998.
-Que mediante resolución Nº 1.547, de 1997, de esta Subsecretaría, se suspendió hasta el 19 de noviembre de 1998, la inscripción en el Registro Artesanal de la III a IV Regiones, en todas sus categorías, en la sección pesquería Jurel Trachurus murphyi.
-R e s u e l v o:

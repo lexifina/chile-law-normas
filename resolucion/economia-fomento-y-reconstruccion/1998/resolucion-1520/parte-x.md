@@ -1,2 +1,0 @@
-1.- Suspéndase transitoriamente, por el período de un año, a contar del 20 de noviembre de 1998, la inscripción en el Registro Artesanal de la III a IV Regiones, en todas sus categorías, en la sección pesquería Jurel Trachurus murphyi.
-2.- Asimismo suspéndase por igual período, las inscripciones en el Registro Artesanal de la III a IV Regiones, de todas las especies que constituyan fauna acompañante del recurso jurel, con red de cerco.
