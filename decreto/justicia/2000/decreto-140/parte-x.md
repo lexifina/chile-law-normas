@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Ministerio Evangelístico Hijos del Dios Viviente'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de marzo de 1996, 27 de agosto de 1998 y 8 de noviembre de 1999, todas otorgadas ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
