@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo Cristiano Vida Nueva", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 24 de Junio de 1985 y 10 de Agosto y 07 de Diciembre de 1988, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur, la primera, y don Arturo Carvajal Escobar, las restantes.
