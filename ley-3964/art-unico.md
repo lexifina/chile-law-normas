@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Abónase, por gracia, cinco años de servicios a don Alberto Obrecht, Director del Observatorio Astronómico i Profesor de la Universidad de Chile, a fin de que pueda jubilar con el sueldo íntegro asignado a sus empleos, en conformidad a las reglas jenerales establecidas para la jubilacion de los empleados públicos.
