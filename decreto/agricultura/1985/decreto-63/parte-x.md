@@ -1,0 +1,4 @@
+1.- Autorízase al Jefe de Gabinete de la Subsecretaría de Agricultura para firmar por orden del Subsecretario las resoluciones sobre feriados, licencias, permisos con goce de remuneraciones, asignaciones familiares y cometidos funcionales del personal de esa Subsecretaría.
+2.- Asimismo, este funcionario podrá aprobar y firmar planillas de remuneraciones, liquidaciones de vi ticos, pago de honorarios, pagos a terceros y gastos menores, ordenar y firmar giros y firmar los cheques correspondientes.
+3.- Se le faculta, igualmente, para suscribir las certificaciones relativas al personal de la ex-Corporación de la Reforma Agraria a que se refiere el N° 3 del decreto con fuerza de ley N° 278, de 1979, del Ministerio de Agricultura.
+4.- Declárase que la autorización a que se refiere el N° 2 de este decreto no afecta a la delegación dispuesta por resolución N° 14, de 1984, de la Oficina de Planificación Agrícola.
