@@ -1,0 +1,1 @@
+Artículo 27.- Los Oficiales de Sanidad y Sanidad Dental podrán ser los titulares de la Unidad u otros nombrados por el respectivo Servicio de Sanidad. Su actividad estará limitada a los exámenes médicos y por ningún motivo podrán atender problemas socioeconómicos o de estudios y menos resolverlos mediante una exclusión.

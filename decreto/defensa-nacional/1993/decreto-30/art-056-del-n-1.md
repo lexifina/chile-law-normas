@@ -1,0 +1,1 @@
+Artículo 56.- A los ciudadanos que no sean acuartelados, se les devolverá la totalidad de sus documentos personales y se les informará que podrán requerir cualquier certificación o información sobre su situación militar en el Cantón de Reclutamiento de su domicilio.
