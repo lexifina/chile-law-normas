@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Autoconstrucción de Viviendas y Servicios Habitacionales Los Labradores, de la ciudad de Temuco, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública con fecha 22 de noviembre de 1996, ante el notario público de la ciudad de Santiago, don Rubén Galecio Gómez.
