@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Unión Evangélica Pentecostés de Lautaro", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de octubre de 1988 y 9 de febrero de 1990, otorgadas ante el Notario Público de Temuco, don Sergio Cantuarias Vivian, suplente de don Venancio Lisboa Echeverría.
