@@ -1,0 +1,1 @@
+Aclárese y compleméntase la resolución exenta Nº 220, de 12.06.2000, en el sentido de establecer que los recursos disponibles para la oferta 1, programa privado viviendas progresivas primera etapa, son 32.233 Unidades de Fomento, y para la oferta 2, programa de viviendas progresivas segunda etapa, son 16.117 Unidades de Fomento.
