@@ -1,0 +1,3 @@
+1.- Pónese término, a contar del 14 de Junio de 1991, a la subrogancia de Secretario Regional Ministerial de Salud de la IX Región, servida por el Dr. Luis Jara Aránguiz, dispuesta por resolución No. 338 de 1990.
+2.- Desígnase al Dr. Juan Fernández Morales, RUN 4.125.318-5, Médico Pediatra del Hospital Regional de Temuco, como Secretario Regional Ministerial de Salud de la IX Región, en segundo orden de subrogancia, a contar del 8 de Octubre de 1991, en ausencia o impedimento del titular o del primer subrogante.
+3.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de esta resolución.
