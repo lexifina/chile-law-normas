@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Lahuen", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de 26 de abril y 13 de septiembre de 1991, otorgadas ante los Notarios Públicos de Santiago, don Patricio Zaldivar Mackenna y don Jorge Zañartu Squella, suplente del anterior, respectivamente.
