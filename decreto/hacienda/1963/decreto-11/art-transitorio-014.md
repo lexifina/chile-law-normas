@@ -1,0 +1,1 @@
+Artículo 14.- Tratándose de colonias formadas con anterioridad al 1° de Marzo de 1960 podrá el Consejo asignar a un colono otra parcela, o parte de ella, o autorizarlo para adquirirla en todo o en parte de otro colono, si un predio, a juicio del departamento técnico, no constituye una unidad económica.
