@@ -1,0 +1,2 @@
+Apruébase, en forma definitiva la "Modificación al Plan Regulador Comunal de Valparaíso Inmuebles y Zonas de Conservación Histórica, Cerros del Anfiteatro, Plan, Borde Mar y Acantilados", conformado por la Ordenanza Local, Memoria Explicativa y Planos Declaración de Zonas de Conservación Histórica PRV - 01 Modificado y Declaración de Inmuebles de Conservación Histórica PRV - 02 Modificado;
+Pasen, lo antecedentes al Departamento de Asesoría Urbana de la Secretaría Comunal de Planificación para los fines que haya lugar.
