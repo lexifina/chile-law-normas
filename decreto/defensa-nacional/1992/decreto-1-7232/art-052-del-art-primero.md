@@ -1,0 +1,1 @@
+Artículo 52.- Los petroleros mencionados en el artículo precedente deberán llevar un manual de operaciones, en el cual se detalle el sistema y los procedimientos operacionales de los tanques dedicados a lastre limpio. Además, deberán estar provistos de un oleómetro para garantizar que las aguas que se descarguen correspondan al concepto de lastre limpio.

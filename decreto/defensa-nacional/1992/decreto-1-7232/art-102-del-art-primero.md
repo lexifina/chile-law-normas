@@ -1,0 +1,1 @@
+Artículo 102.- En los puertos donde no existan instalaciones o servicios de recepción que satisfagan las necesidades de retiro de basuras de las naves y artefactos navales, se deberán utilizar sistemas alternativos autorizados por la Dirección General, que aseguren la no contaminación de las aguas.

@@ -1,0 +1,1 @@
+Artículo 96.- Cuando las aguas sucias provenientes de las naves o artefactos navales estén mezcladas con residuos o aguas residuales, para las que rijan prescripciones de descarga diferentes, se les aplicarán las prescripciones de descarga más rigurosas.

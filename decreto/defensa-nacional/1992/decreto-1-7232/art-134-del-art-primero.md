@@ -1,0 +1,1 @@
+Artículo 134.- El administrador u operador de un terminal marítimo, deberá informar de inmediato a la Autoridad Marítima sobre cualquier accidente o falla que puedan causar contaminación a las aguas sometidas a la jurisdicción nacional.

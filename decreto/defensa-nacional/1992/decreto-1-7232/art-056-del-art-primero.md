@@ -1,0 +1,1 @@
+Artículo 56.- La capacidad del tanque de decantación no será inferior al 3% de la capacidad total de transporte de hidrocarburos del buque. Esa capacidad podrá reducirse a petición expresa del Armador de acuerdo al tipo de buque que se trate y a su sistema de operación. Los buques de 70.000 toneladas de peso muerto o más, deberán tener al menos dos tanques de decantación.

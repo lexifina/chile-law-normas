@@ -1,0 +1,1 @@
+Artículo 50.- Cuando no tengan instalados tanques de lastre separado, los petroleros existentes para crudos, de 40.000 toneladas de peso muerto o más, podrán operar utilizando un procedimiento de lavado con crudo para los tanques de carga, a menos que el petrolero de que se trate esté destinado al transporte de crudos que no sirvan para el lavado con crudo.

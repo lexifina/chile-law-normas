@@ -1,0 +1,1 @@
+Artículo 132.- El administrador u operador de un terminal marítimo deberá contar con los equipos y elementos necesarios para actuar en casos de emergencia, por fallas o accidentes que puedan causar contaminación de las aguas o litoral de la República.

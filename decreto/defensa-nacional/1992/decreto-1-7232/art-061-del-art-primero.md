@@ -1,0 +1,1 @@
+Artículo 61.- Todos los buques mencionados en el artículo 54, deberán estar provistos de un equipo separador de agua e hidrocarburos, para controlar las aguas de sentina de los espacios de máquinas y las de lastre contaminado procedente de los tanques de combustible líquido, que trabaje en conjunto con el dispositivo de vigilancia y control de descarga de hidrocarburos.

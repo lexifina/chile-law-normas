@@ -1,0 +1,2 @@
+Artículo 124.- Todo terminal marítimo, en la parte terrestre y antes de la conexión en el tramo submarino, deberá tener una válvula de retención capaz de detener el flujo de líquido desde los estanques almacenadores hacia la cañería submarina. Para permitir la operación inversa, deberá tener una conexión alternativa, la que cuando no esté en uso debe permanecer cerrada con un flange ciego.
+La válvula de retención deberá ser instalada en un lugar fácilmente accesible en caso de emergencia.
