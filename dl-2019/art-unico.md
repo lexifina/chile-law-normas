@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Rosa Cristina Salinas Eguiluz, para todos los efectos legales, los períodos de tiempo comprendidos entre el 26 de Septiembre al 26 de Octubre de 1948, 1º al 30 de Diciembre de 1948, 1º de Marzo al 23 de Junio de 1949, 1º de Agosto de 1949 al 17 de Marzo de 1950.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por los períodos señalados, las que serán de cargo de la interesada.
