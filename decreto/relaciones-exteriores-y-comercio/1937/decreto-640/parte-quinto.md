@@ -1,0 +1,2 @@
+Artículo quinto
+Si cuando llegara a producirse una dificultad entre las Altas Partes Contratantes, no existiese una Comisión permanente de conciliación nombrada por ellas, se constituirá una Comisión especial para el examen del diferendo dentro del plazo de tres meses, a contar desde la demanda dirigida para este efecto por una de las Partes a la otra. Los nombramientos se harán de acuerdo con el Artículo anterior salvo el caso que las Partes decidan de común acuerdo otra cosa sobre el particular.
