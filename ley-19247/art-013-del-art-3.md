@@ -1,0 +1,1 @@
+Artículo 13.- El Intendente respectivo deberá informar públicamente, en el mes de abril de cada año, acerca de las donaciones y beneficiarios acogidos al sistema establecido por la presente ley manteniendo la reserva de la identidad del donante.

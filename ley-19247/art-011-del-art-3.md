@@ -1,0 +1,1 @@
+Artículo 11.- Para los efectos de determinar el límite establecido en el inciso segundo del artículo 2°, se deberán considerar todas las donaciones con fines educacionales que el donante hubiere efectuado durante el ejercicio.
