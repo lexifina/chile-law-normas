@@ -1,0 +1,2 @@
+1º Nómbrase, en calidad de titular, a contar del 25 de mayo de 2000, como Director Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi), grado 2º EUR, a don Edgardo Jacinto Lienlaf Nahuelñir, RUT Nº8.539.852-0.
+2º El funcionario indicado asumirá sus funciones de Director Nacional de inmediato, por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
