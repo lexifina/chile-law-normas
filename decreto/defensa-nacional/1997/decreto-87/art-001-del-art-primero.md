@@ -1,0 +1,1 @@
+Art. 1º.- El presente reglamento regula las actividades deportivas y recreativas náuticas que se realizan dentro de las aguas sometidas a la soberanía y jurisdicción nacional, de manera que ellas se practiquen velando por la protección de la vida humana y del medio ambiente acuático.

@@ -1,0 +1,1 @@
+Art. 36º.- Las embarcaciones deportivas, sean nacionales o extranjeras, que zarpen o recalen del extranjero, estarán sujetas a las normas establecidas en el Reglamento de Recepción y Despacho de Naves.

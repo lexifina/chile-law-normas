@@ -1,0 +1,1 @@
+Art. 25º.- Con todo, el buceador tendrá la obligación de practicar su actividad dando cumplimiento a las disposiciones de seguridad y empleando el equipo que el medio acuático y las condiciones de su actividad deportiva exigen, las cuales serán fijadas por la Dirección General.
