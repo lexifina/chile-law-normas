@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada de Desarrollo Rural El Melocotón", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 13 de mayo de 1987 y 23 de mayo de 1990, otorgadas ante los Notarios Públicos de Santiago, doña Elena Torres Seguel y don Martín Vásquez Cordero, suplente de don Andrés Rubio Flores, respectivamente.
