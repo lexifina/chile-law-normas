@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el DS Nº 62 (V. y U.), de 1984, en el sentido de reemplazar en el inciso primero del artículo 27 de su Título VI "De la Atención Especial a los Adultos Mayores", la expresión "para la atención de postulantes mayores de 65 años", por la locución "para la atención de postulantes de 60 años y más".
