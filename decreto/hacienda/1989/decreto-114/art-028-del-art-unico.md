@@ -1,0 +1,1 @@
+ARTICULO 28°.- Vencido el plazo para interponer reclamaciones, o una vez que éstas hayan sido resueltas, el Concurso será cerrado haciéndose público oficialmente los resultados definitivos en la forma a que alude el artículo 24° y procediéndose al pago inmediato de los premios que correspondan.
