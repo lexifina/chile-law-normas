@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Apostólica de Jesús", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de Octubre de 1981 y 28 de Mayo de 1982, otorgadas ante los Notarios Públicos de Temuco, don Cornelio Gatica Alvarez y don Carlos Gómez Oyarzún, suplentes de don Raúl González Bécar, respectivamente.
