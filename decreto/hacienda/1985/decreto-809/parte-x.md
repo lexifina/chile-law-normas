@@ -1,0 +1,2 @@
+1.- Desígnase a don Juan Carlos Pesce García, Fiscalizador, grado 13°, RUT. No. 5.728.719-5, como secretario titular del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Rancagua.
+2.- Déjase sin efecto el nombramiento del Sr. Emilio Loyola Morales, RUT No. 1.836.097-7, como secretario del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Rancagua, ordenado por Decreto Supremo de Hacienda No. 864, de 20 de Septiembre de 1977.
