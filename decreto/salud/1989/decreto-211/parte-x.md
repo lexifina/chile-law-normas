@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Luis Roberto Gomberoff Jodorkosky, RUN. 4.225.696-K, Director del Servicio de Salud Metropolitano Norte, grado 4° EUS., 80% de asignación profesional y 40% de asignación de responsabilidad superior, en calidad de titular, a contar del 03 de Julio de 1989.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Cárguese el gasto correspondiente a los Items 21-01-001, 21-02-002, 21-02-007-03 del Presupuesto del Servicio de Salud Metropolitano Norte.
