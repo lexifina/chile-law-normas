@@ -1,0 +1,1 @@
+Por resolución Nº 1.358, de 21 de junio de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97103128, presentada por ORLANDO SEGUNDO CHIGUAY LLEUCUN, para un centro de cultivo en Quemchi, X Región.
