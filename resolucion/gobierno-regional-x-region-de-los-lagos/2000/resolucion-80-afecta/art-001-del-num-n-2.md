@@ -1,0 +1,2 @@
+Artículo 1.- Apruébase la Modificación al Plan Regulador Comunal de Valdivia, aprobado por DS (V. y U.) Nº 179 del 04.10.88, en su Plano y Ordenanza Local, según lo formulado en el plan seccional denominado "Plan Seccional Barrios Bajos de Valdivia" graficado en los planos códigos SEC-BA 01 y SEC-BA 02 a escala 1:1.000, el cual propone nuevas zonificaciones, usos de suelo y normas específicas, nuevos trazados viales y líneas oficiales, en el área delimitada por la poligonal cerrada
+A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-A.
