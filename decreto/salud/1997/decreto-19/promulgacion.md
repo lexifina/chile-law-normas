@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Alex Figueroa Muñoz, Ministro de Salud.- José Miguel Insulza Salinas, Ministro de Relaciones Exteriores.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Carlos Mladinich Alonso, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Fernando Muñoz Porras, Subsecretario de Salud.
