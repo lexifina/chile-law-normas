@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE SEÑALA
+Núm. 650 exenta.- Santiago, 5 de mayo de 1998.- Visto y considerando: el DFL Nº 10 de 1981, de Telecomunicaciones, el decreto de Interior Nº 1.082 de 1971, las resoluciones exentas Nº1.279 de 1984 y Nº586 de 1990, de esta entidad, la resolución Nº520 de 1996, de la Contraloría General de la República, el Acuerdo de Directorio Nº114/97, que aprobó el Programa de las Emisiones Postales para el año 1998 y, entre otras, la emisión conmemorativa ''150 Años Orden Capuchina en Chile''; y en uso de las atribuciones que me confiere la resolución Nº 233 de 1994, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
