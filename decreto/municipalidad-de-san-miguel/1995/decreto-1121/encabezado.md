@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA N° 1, DE 1994
+Núm. 1.121 exento.- San Miguel, 17 de Agosto de 1995.- Vistos: estos antecedentes: Ordenanza Municipal N° 1, sobre Derechos Municipales por concesiones, permisos y servicios, para el año 1995, aprobada por el Concejo Municipal mediante Acuerdo N° 164 en Sesión Ordinaria N° 89, de 30.12.94 y sancionada por Decreto Ex. N° 1.605 de fecha 30.12.94; Acuerdo N° 204 de fecha 01.08.95 adoptado por el Concejo Comunal en Sesión Ordinaria N° 110 de 01.08.95; Art. 43 del Decreto Ley N° 3.063, modificado por el Art. 2°, N° 17 de la Ley N° 19.388 y en uso de las facultades que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones posteriores.
+Decreto:
