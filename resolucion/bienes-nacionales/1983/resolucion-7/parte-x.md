@@ -1,0 +1,1 @@
+Delégase en los Secretarios Regionales Ministeriales de Bienes Nacionales la facultad de aprobar mediante resolución los convenios que se celebren, destinados a la ejecución de trabajos técnicos y jurídicos para regularizar la posesión de la pequeña propiedad raíz en conformidad al D.L. Nº 2.695, de 1979.
