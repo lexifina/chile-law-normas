@@ -1,0 +1,1 @@
+Artículo único: Prorróganse, por los años lectivos 1986 y 1987, la vigencia de los decretos supremos de Educación Nº 187, de 1974, y exento Nº 100, de 1981, que aprobaron Programas Educativos de Nivel Medio y Nivel de Transición de Educación Parvularia.
