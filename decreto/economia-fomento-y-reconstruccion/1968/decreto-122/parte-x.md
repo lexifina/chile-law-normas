@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la "Cooperativa de Ahorro y Crédito del Personal de la Universidad de Chile Limitada", de Santiago;
+2º.- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en la escritura pública suscrita ante el notario de Santiago, don Horacio Soissa B. con fecha 6 de Diciembre de 1967, y
+3º.- Concédese un plazo de tres meses, contados desde la publicación del presente decreto para que la "Cooperativa de Ahorro y Crédito del Personal de la Universidad de Chile Limitada", de Santiago, inicie sus operaciones sociales.
