@@ -1,0 +1,1 @@
+Apruébanse las reformas que ha acordado introducir en sus estatutos la corporación denominada "Talleres de Industrias Nacionales", con personalidad jurídica y domicilio en Santiago en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago don Pedro Avalos B., con fecha 13 de Junio de 1942.
