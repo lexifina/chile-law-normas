@@ -1,0 +1,2 @@
+Suspéndense todos los derechos, impuestos y demás gravámenes que se apliquen por intermedio de las aduanas, que afecten la internación de los artículos de consumo de primera necesidad que realicen los organismos del Estado para su distribución gratuita y consumo en las provincias afectadas por los recientes sismos.
+El presente decreto empezará a regir 30 días después de su publicación en el "Diario Oficial".
