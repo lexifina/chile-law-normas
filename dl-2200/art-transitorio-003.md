@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- Entretanto no comience a regir la nueva ley orgánica sobre asociaciones sindicales, los trabajadores estarán afectos al régimen sindical respectivo según predomine en su trabajo el esfuerzo físico o intelectual. En caso de duda, resolverá la Junta Clasificadora de Empleados y Obreros.
