@@ -1,0 +1,1 @@
+Artículo transitorio.- La primera diferencia de remuneraciones que resulte de la aplicación de este decreto con fuerza de ley se enterará a la Caja de Previsión de Carabineros de Chile en 5 cuotas iguales que se descontarán mensualmente al personal.
