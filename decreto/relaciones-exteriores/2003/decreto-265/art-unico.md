@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Científica y Tecnológica y su Anexo, suscrito entre la República de Chile y la Comunidad Europea el 23 de septiembre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
