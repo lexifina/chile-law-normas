@@ -1,0 +1,1 @@
+Reemplázase el inciso 1.º del artículo 78.o del Reglamento de la Ley de Caminos, aprobado por decreto N.o 2,190, de 21 de Agosto de 1930, la frase "de acuerdo con la Junta Departamental" por la frase "con informe favorable del respectivo Ingeniero Provincial de la Dirección de Vialidad".
