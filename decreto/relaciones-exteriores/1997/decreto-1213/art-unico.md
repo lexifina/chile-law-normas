@@ -1,0 +1,2 @@
+Artículo único: Promúlgase el Tercer Protocolo Adicional al Acuerdo de Complementación Económica con los Estados Unidos Mexicanos Nº 17, por el cual se Establece un Programa Especial de Liberación para las Importaciones Recíprocas de Producto "manzanas frescas", suscrito entre los Gobiernos de la República de Chile y de los Estados Unidos Mexicanos el 10 de julio de 1997;
+cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
