@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Marcos Felipe Vicencio Ramos, RUT 11.929.884-9, profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 10 de febrero de 2004, con jurisdicción en todas las comunas de la I Región.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional de Tarapacá.
