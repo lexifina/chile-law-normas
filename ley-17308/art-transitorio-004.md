@@ -1,0 +1,1 @@
+ARTICULO 4°.- Las agencias de compañías extranjeras tendrán el plazo de dos años, contados desde la fecha de vigencia de esta ley, para ajustar el monto de sus inversiones a lo dispuesto en el artículo 52 del DFL. N° 251, de 1931.
