@@ -1,1 +1,1 @@
-Artículo 7.2.3. En los loteos con construcción simultánea acogidos a las disposiciones de este Título, constituidos por conjuntos de viviendas de hasta 4 pisos, deberá considerarse un patio mínimo de 24 m2 por cada unidad de vivienda, salvo que se contemple una superficie equivalente de área verde para uso común.
+Artículo 7.2.3. Derogado.
