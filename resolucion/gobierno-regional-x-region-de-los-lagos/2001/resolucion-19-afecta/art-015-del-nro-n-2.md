@@ -1,0 +1,1 @@
+Artículo 15.- Elimínese el área ZR-5.3, protección de trazados ferroviarios desde el tramo J-k del polígono de estudio hasta Avda. Cuarta Terraza y destínese a circulación vehicular, peatonal y ciclovía.
