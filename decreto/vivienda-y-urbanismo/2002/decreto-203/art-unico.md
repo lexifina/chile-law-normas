@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 23 bis A) del DS Nº62 (V. y U.), de 1984, agregado por el DS Nº296 (V. y U.), de 2000, modificado por DS Nº52, por DS Nº73 y por DS Nº191, todos ellos de Vivienda y Urbanismo, de 2001, en el sentido de reemplazar en su inciso tercero la expresión "un subsidio equivalente a 80 Unidades de Fomento", por la locución "un subsidio por hasta el equivalente a 80 Unidades de Fomento".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
