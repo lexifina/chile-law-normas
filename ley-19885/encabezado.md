@@ -1,0 +1,4 @@
+LEY NUM. 19.885
+INCENTIVA Y NORMA EL BUEN USO DE DONACIONES QUE DAN ORIGEN A BENEFICIOS TRIBUTARIOS Y LOS EXTIENDE A OTROS FINES SOCIALES Y PÚBLICOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
