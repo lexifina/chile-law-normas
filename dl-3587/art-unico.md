@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto ley Nº 2290, de 20 de Julio de 1978, que reconoce tiempo servido a doña Elena del Carmen Díaz Fabres, en el sentido que los períodos a reconocer, para todos los efectos legales y en especial para su jubilación son: entre el 1º de Enero de 1952 y el 31 de Diciembre de 1961 y desde el 1º de Enero de 1969 al 20 de Julio de 1978.
