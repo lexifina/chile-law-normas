@@ -1,0 +1,1 @@
+Artículo 27: Los propietarios de los establecimientos no incluidos en el artículo anterior podrán prohibir la entrada y permanencia de perros en su establecimiento, señalando visiblemente tal prohibición. Pero aun contando con su autorización, se exigirá para la entrada y permanencia, que los perros vayan perfectamente identificados y sujetos con correa o cadena.
