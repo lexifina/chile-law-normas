@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Investigación y Rehabilitación Auditiva" con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 26 de diciembre de 1989 y 04 de septiembre de 1990, otorgadas ante los Notarios Públicos de Valparaíso, doña Noris Hormaechea Solé, suplente de don Luis Enrique Fischer Yávar, y ante este último, respectivamente.
