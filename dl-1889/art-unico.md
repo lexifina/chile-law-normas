@@ -1,0 +1,1 @@
+Artículo único.- Declárase todo el territorio nacional de la República en Estado de Sitio, en el menor grado contemplado en el decreto ley Nº 640, de 1974, artículo 6º, letra d), a contar de la publicación del presente decreto ley.
