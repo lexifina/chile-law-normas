@@ -1,0 +1,1 @@
+Fíjase el día 19 de noviembre de 2001, como fecha para la puesta en marcha de la operación de la Planta de Revisión Técnica clase B, de la Sociedad de Revisiones Técnicas S.A. "Revitec S.A.", ubicada en calle Valparaíso Nº 1283, comuna de Viña del Mar.
