@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- En las plazas del grado de Sargento 2º que se aumentan el año 2004, se encasillará a 21 Cabos 1º de Orden y Seguridad femeninas con mayor antigüedad, facultándose, por una sola vez, al General Director de Carabineros para efectuar el correspondiente encasillamiento.
