@@ -1,0 +1,1 @@
+Pasa el Senado a V.E. la acta aprobatoria de la colocacion de las Armas Nacionales que le indicó V.E. en nota 22 del que rije; quedándole la satisfaccion de que a sus empeños deba Chile el honor con que se le decora.
