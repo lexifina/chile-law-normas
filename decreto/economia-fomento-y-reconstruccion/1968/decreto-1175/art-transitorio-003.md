@@ -1,0 +1,1 @@
+Artículo 3°.- Entretanto se organiza el Instituto y hasta la declaración formal por el Consejo Resolutivo de su instalación, continuará usándose de los servicios centrales de la Corporación, en la forma ordinaria, en lo administrativo, contable, de personal y otros que sea menester.
