@@ -1,0 +1,1 @@
+Artículo único.- Decláranse Monumento Histórico los tres puentes, uno ferroviario y dos carreteros, ubicados sobre el Río Maule, en el límite de las comunas de San Javier y Maule, provincias de Linares y Talca respectivamente, de la VII Región del Maule.
