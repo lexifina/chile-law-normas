@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia XI Región Aysén y Gobernación Provincia General Carrera, publíquese en el Diario Oficial, comuníquese y archívese.- Luis E. Alarcón Escobar, Alcalde Municipalidad Río Ibáñez.- Oscar Albornoz Uribe, Secretario Suplente.
