@@ -1,0 +1,1 @@
+Artículo transitorio.- El Presidente de la República podrá autorizar al Director de la Caja Nacional de Empleados Públicos y Periodistas, para que dicha institución anticipe los fondos que demande la aplicación de esta ley durante el presente año.
