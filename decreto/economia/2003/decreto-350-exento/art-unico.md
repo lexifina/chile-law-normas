@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 1.119 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, que estableció los límites máximos de captura por armador para la unidad de pesquería sur exterior del recurso Congrio dorado Genypterus blacodes, individualizada en la letra k) del artículo 2º de la ley Nº 19.713, correspondientes al año 2003, en el sentido de señalar que el límite máximo de captura del armador Pesca Chile S.A., correspondiente a las naves autorizadas en conformidad con lo dispuesto en el artículo 4º bis de la misma ley, expresado en toneladas, es el siguiente:
+Armador Enero Feb.-Dic. Total
+Pesca Chile S.A. 14,925 26,727 41,652
