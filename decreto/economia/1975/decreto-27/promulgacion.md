@@ -1,0 +1,2 @@
+Anótese, publíquese y tómese razón.- AUGUSTO PINOCHET UGARTE.- General de Ejército, Presidente de la República.- Fernando Léniz C., Ministro de Economía, Fomento y Reconstrucción.- Jorge Cauas L., Ministro de Hacienda.- Hugo Musante Romero, General (J) de Carabineros, Ministro de Justicia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Daniel Gastón Frez Arancibia, Teniente Coronel, Subsecretario de Economía, Fomento y Reconstrucción.
