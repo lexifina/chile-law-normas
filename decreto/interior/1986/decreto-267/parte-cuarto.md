@@ -1,0 +1,1 @@
+Artículo cuarto: Las resoluciones que se dicten en virtud de las delegaciones dispuestas por los artículos anteriores, deberan seraexpedidas bajo la fórmula "Por orden del Presidente de la República".
