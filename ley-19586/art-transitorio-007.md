@@ -1,0 +1,1 @@
+Artículo 7º.- Facúltase al Director General de la Policía de Investigaciones de Chile para que, dentro de un plazo de treinta días contados desde la publicación de la presente ley, confiera la calidad de perito al actual personal del Laboratorio de Criminalística que cumpla con los requisitos legales.
