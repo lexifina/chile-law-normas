@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial, comuníquese y transcríbase a las Unidades Municipales y archívese.- Ernesto Muller López, Alcalde.- Guillermo Fuentes Paris, Secretario Municipal Subrogante.
