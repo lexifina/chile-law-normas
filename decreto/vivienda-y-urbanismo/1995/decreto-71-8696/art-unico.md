@@ -1,0 +1,1 @@
+Artículo único.- Disuélvese la Comisión Especial de Pueblos Indígenas creada por Decreto N° 30, de 1990, y modificado por Decreto N° 17, de 1992, del Ministerio Secretaría General de Gobierno. Deróganse ambos Decretos.
