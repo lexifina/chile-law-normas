@@ -1,0 +1,1 @@
+Artículo primero.- El personal del Ejército permanente no podrá exceder de cuatro jenerales de division, seis jenerales de brigada, dieciocho coroneles, treinta i seis tenientes coroneles, setenta i seis sarjentos mayores, ciento ochenta i dos capitanes, doscientos cincuenta tenientes i doscientos diez subtenientes.
