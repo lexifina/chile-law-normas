@@ -1,0 +1,1 @@
+Artículo transitorio.- Los Registros Electorales de las actuales comunas de Río Baker y Lago O'Higgins serán entregados al Conservador de Bienes Raíces del nuevo departamento de Baker, para la formación del correspondiente "Archivo Electoral", por el Conservador de Bienes Raíces del departamento de General Carrera, tan pronto como aquél asuma sus funciones.".
