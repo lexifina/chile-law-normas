@@ -1,0 +1,2 @@
+1.- Desígnase a la Dra. Guadalupe Tuma Zedan, RUN 7.327.646-2, Médico Cirujano, titular 33 horas del Hospital Regional de Rancagua, en segundo orden de subrogancia del cargo de Secretario Regional Ministerial de Salud de la VI Región, a contar del 24 de enero de 2003, en ausencia o impedimento del titular.
+2.- Declárase que el Secretario Regional Ministerial de Salud subrogante, asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
