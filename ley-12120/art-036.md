@@ -1,0 +1,1 @@
+Artículo 36. Las Municipalidades en los casos de transferencias de vehículos no podrán aceptar cambios de nombres en sus respectivos registros ni otorgar patentes sin que se acredite el pago del impuesto que establece la presente ley.
