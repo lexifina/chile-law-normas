@@ -1,0 +1,1 @@
+Artículo segundo.- Derógase la Norma "NCh 163 Of. 77 áridos para morteros y hormigones-Requisitos generales", declarada Oficial de la República de Chile por decreto supremo número 1.303, (V. y U.), de 19 de Diciembre de 1977.
