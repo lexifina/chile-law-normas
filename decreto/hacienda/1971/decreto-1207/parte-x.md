@@ -1,0 +1,1 @@
+Compleméntase el decreto de Hacienda N.o 1.296, de 11 de Mayo de 1966, en el sentido que se incluye exclusivamente en sus disposiciones la importación que efectúe la Corporación "Urracas" con cargo a la resolución N.o 185 de 31 de Mayo de 1971, del Ministerio de Hacienda.
