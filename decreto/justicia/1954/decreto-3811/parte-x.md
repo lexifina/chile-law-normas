@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad Filantrópica Odd Fellows", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario don Luis Azócar Alvarez, con fecha veintitrés de Diciembre de mil novecientos cincuenta y dos, complementada por la escritura de fecha trece de Agosto de mil novecientos cincuenta y cuatro, expedida ante el mismo notario.
+3.o Se declara que queda prohibido el expendio de bebidas-alcohólicas dentro del recinto social.
