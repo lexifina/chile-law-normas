@@ -1,0 +1,1 @@
+Artículo 33. Los estacionamientos requeridos podrán disponerse como estacionamientos dobles, esto es, uno detrás de otro dispuestos en forma perpendicular a la circulación vehicular en hasta un 15% del total.

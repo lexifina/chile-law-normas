@@ -1,0 +1,1 @@
+3º Déjase sin efecto Plan Regulador Intercomunal de Rancagua aprobado por decreto supremo Nº 5 de 17 de enero de 1990 del Ministerio de Vivienda y Urbanismo y publicado en el Diario Oficial con fecha 7 de marzo de 1990, y sus modificaciones posteriores.

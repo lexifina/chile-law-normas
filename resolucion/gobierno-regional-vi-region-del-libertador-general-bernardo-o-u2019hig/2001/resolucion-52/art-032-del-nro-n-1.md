@@ -1,0 +1,1 @@
+Artículo 32. Las rampas de acceso y salida de estacionamientos situados a distinto nivel que el de la calzada, deberán consultar un tramo horizontal dentro del predio, de un largo no inferior a 5 metros o 10 metros según se trate de automóviles o buses, camiones y similares, respectivamente.
