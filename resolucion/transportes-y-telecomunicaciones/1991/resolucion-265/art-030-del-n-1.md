@@ -1,0 +1,4 @@
+Artículo 30°.- Sin perjuicio de lo establecido en el artículo 20, los Administradores de Puerto fijarán los horarios de trabajo para cada Administración de Puerto y podrá variarlos cuando las necesidades del servicio lo requieran.
+Las jornadas de trabajo que fijen los Administradores para las Administraciones de Puerto, serán indivisibles, de tal modo que al requerir los servicios portuarios, se entenderán para las jornadas completas de trabajo, con excepción de aquellos horarios que se fijen expresadamente en este cuerpo tarifario.
+Los usuarios de los puertos deberán solicitar los servicios dentro de los plazos que se establezcan. Para desistirse de los servicios requeridos deberán hacerlo también dentro de los plazos que se determinen.
+En el evento que el desistimiento de los servicios requeridos se realice fuera de los plazos que se fijen, los usuarios deberán pagar la tarifa de "Falsa Nombrada".

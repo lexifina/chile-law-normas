@@ -1,0 +1,1 @@
+Artículo 8°.- Emporchi podrá facturar el 50% del servicio de porteo de las cargas indirectas de embarque y desembarque, una vez que hayan transcurrido 30 días corridos desde el momento de la recepción, y que durante ese período no hayan sido embarcadas o despachadas a Bolivia.
