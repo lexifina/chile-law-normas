@@ -1,0 +1,1 @@
+"Artículo único.- Se declaran de utilidad pública los terrenos necesarios para la via, estaciones i demas dependencias del ferrocarril de San Bernardo a San José de Maipo, en conformidad a los planos aprobados por el Consejo de Obras Públicas i el Ministerio del ramo.
