@@ -1,0 +1,1 @@
+Anótese, infórmese y publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- Luis Armando Arias López, Alcalde.- Darío M. Gatica Orellana, Secretario Municipal.
