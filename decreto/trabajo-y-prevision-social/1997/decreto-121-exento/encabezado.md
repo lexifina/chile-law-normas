@@ -1,0 +1,4 @@
+AUTORIZA EXENCION DEL USO DE DISTINTIVO FISCAL A VEHICULOS QUE INDICA
+Núm. 121 exento.- Santiago, octubre 8 de 1997.- Visto: El Oficio Ordinario Nº 1947-24-4 de 15 de septiembre de 1997, del Instituto de Normalización Previsional, lo dispuesto en los artículos 1º, 3º y 6º, del Decreto Ley Nº 799, de 1974, la Resolución Nº 520 de 1996, que fijó el texto refundido de la Resolución Nº 55 de 1992 y Dictamen Nº 036329, emitidos por la Contraloría General de la República.
+Teniendo Presente: 1.- Que el Instituto de Normalización Previsional, necesita contar con tres vehículos, uno destinado a la Agencia I.N.P., Illapel, 4ª Región y dos para la Unidad Transporte, Región Metropolitana, respectivamente, todos eximidos del uso del distintivo fiscal a que se refiere el inciso primero del artículo 3º, del D.L. Nº 779, de 1974 y en su reemplazo detentar el logotipo del Instituto de Normalización Previsional.
+D e c r e t o:
