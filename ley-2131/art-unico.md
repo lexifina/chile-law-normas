@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Francisca Martínez viuda de Valdés, hija del capitan de la Independencia don Pedro Martínez, la pensión de cuarenta i cinco pesos ($ 45) mensuales que la lei de 14 de setiembre de 1900 asigna a la hija de un capitan.
