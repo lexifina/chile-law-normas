@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Profesores y Trabajadores de la Educación de Freirina", que podrá usar también el nombre de "ONG Corprotef", con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº196, con fecha 10 de octubre de 2002 y la escritura pública de fecha 12 de marzo de 2003, otorgadas ante el Notario Público de Freirina, don Patricio Hernán Cathalifaud Moroso.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
