@@ -1,0 +1,1 @@
+Artículo 4° La jurisdicción de la Comisión Central sobre la provincia de O'Higgins que se establece en el artículo 4°, cesará en cuanto de cree el Servicio Regional del Servicio Médico Nacional de Empleados en la citada provincia.
