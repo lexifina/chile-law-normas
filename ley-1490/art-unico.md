@@ -1,0 +1,1 @@
+Artículo único.- En atencion de los importantes servicios prestados durante la guerra contra el Perú i Bolivia por el coronel graduado de Ejército, don Francisco Muñoz Bezanilla, concédese por gracia a su viuda doña Selima Briceño derecho a disfrutar de la pension que corresponde al empleo de coronel, muerto en accion de guerra, en vez de la que actualmente percibe.
