@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Iglesia Metodista Pentecostal Universal'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo y 14 de octubre de 1998, otorgadas ante el Notario Público de Santiago, don Hugo Leonardo Pérez Pousa.
