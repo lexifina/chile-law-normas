@@ -1,0 +1,3 @@
+Por cuanto, con fecha 14 de junio de 1976 se suscribió en Santiago, Chile, el Convenio Básico de Cooperación Técnica y Científica, entre los Gobiernos de Chile y Grenada, cuyo texto íntegro y exacto se acompaña,
+Y por cuanto, dicho Convenio ha sido aceptado por mí, previa aprobación de la Honorable Junta de Gobierno de la República, según consta en el decreto ley 1.671, de 3 de enero de 1977, y cuyo Instrumento de Ratificación fue canjeado en Nueva York, el 7 de septiembre de 1977,
+Por tanto, y en uso de la facultad que me confiere el artículo 5° del decreto ley 247, de 17 de enero de 1974, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
