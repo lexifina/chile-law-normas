@@ -1,0 +1,1 @@
+Artículo 23º: Los gastos que se hagan con cargo a las subvenciones deberán efectuarse a partir de la fecha de su otorgamiento y dentro del año calendario correspondiente, por consiguiente no se aceptarán gastos efectuados fuera de dichas fechas.

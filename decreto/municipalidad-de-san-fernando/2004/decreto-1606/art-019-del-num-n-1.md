@@ -1,0 +1,1 @@
+Artículo 19º: Los convenios a que se refieren los artículos precedentes serán redactados por la Dirección de Asesoría Jurídica Municipal, y una copia de ellos será archivada en la Secretaría Comunal de Planificación.
