@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Las Araucarias Limitada, de sigla Araucarias Ltda., de la ciudad de Santiago, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada bajo el Nº4 al final de los registros de doña Laura Andrea Galecio Pesse, Notario Público de la ciudad de Santiago, y anotada en el Libro de Repertorio bajo el Nº29, con fecha 3 de diciembre de 1997.
