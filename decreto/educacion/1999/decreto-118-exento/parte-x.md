@@ -1,1 +1,0 @@
-Por decreto exento Nº 118, de fecha 30 de abril de 1999, del Ministerio de Educación, se modificó el nombre de la Universidad Alonso de Ovalle, la cual pasa a denominarse Corporación Universidad Francisco de Vitoria.
