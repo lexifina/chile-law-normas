@@ -1,0 +1,3 @@
+Art. 6°.- Son Puertos y Aduanas Mayores Marítimas, los de Arica, Iquique, Tocopilla, Antofagasta, Chañaral, Coquimbo, Valparaíso, Talcahuano, Valdivia, Puerto Montt, Castro, Puerto Aysen y Punta Arenas.
+Son Puertos y Aduanas Mayores Terrestres los de Chacalluta, Ollagüe, San Pedro de Atacama, Socompa, Juntas de Copiapó, Rivadavia, Las Tórtolas, Salamanca, Los Andes, Portillo del Maipo, Puente Negro, Los Queñes del Planchón, Maule, El Melado, San Fabián, Atacalco, Antuco, Lonquimay, Pucón, Huabún, Puyehue, Peulla, Coyhaique, Dorotea, Monte Aymond y San Sebastián.
+Es Aduana Postal mayor la de Santiago y son Puerto mayor y Aduana mayor aéreos los de esta misma capital.
