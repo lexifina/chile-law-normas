@@ -1,0 +1,7 @@
+APRUEBA CONVENIO ENTRE MINISTERIO DE EDUCACION PUBLICA Y MINISTERIO DE JUSTICIA PARA REALIZAR UNA LABOR EDUCATIVA CONJUNTA ORIENTADA A LOGRAR LA REHABILITACION DE LOS IRREGULARES SOCIALES Y DE CONDUCTA, INTERNADOS EN LOS ESTABLECIMIENTOS PENALES DEL PAIS
+Núm. 298.- Santiago, 30 de Marzo de 1978.- Vistos: lo dispuesto en el artículo 10, Nº 1, del decreto ley número 527, de 1974, y en la resolución número 600, de 18 de Julio de 1977, de la Contraloría General de la República.
+Considerando:
+1.- Que corresponde al Estado adoptar las medidas que estime eficaces a fin de procurar la rehabilitación de los irregulares sociales y de conducta que se encuentren internados en los establecimientos penales del país, en cumplimiento de condenas, que permitan su readaptación al medio social y su reincorporación a la vida activa y productiva de la nación;
+2.- Que entre estas medidas ocupa un lugar preferencial la labor educativa, especializada y diferenciada, que dé al recluso la oportunidad de completar o mejorar su educación y elevar su nivel educacional y cultural, que lo capaciten para su mejor desempeño en su actividad una vez recuperada su libertad;
+3.- Que los Ministerios de Educación Pública y de Justicia cuentan con los medios y recursos materiales y humanos que permitan programar y organizar una labor educativa especializada orientada a la condición particular del recluso, con miras al establecimiento de un Subsistema Educativo Correccional.
+Decreto:
