@@ -1,0 +1,1 @@
+Artículo 7.o El requisito de permanencia en zona para el Ejército empezará a regir para los Oficiales que a la fecha de la vigencia del presente D.F.L., estén en posesión de grados inferiores al de Capitán.
