@@ -1,0 +1,1 @@
+Artículo 2º.- Las modificaciones introducidas por esta ley al artículo 22 de la Ley N° 18.700, sobre la cédula de votación, no se aplicarán al acto electoral a efectuarse el día 12 de diciembre de 1999.''.
