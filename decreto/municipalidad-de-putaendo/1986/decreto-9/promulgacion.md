@@ -1,1 +1,0 @@
-Anótese, infórmese al Sr. Intendente de la Quinta Región Valparaíso, publíquese en el Diario Oficial de la República, transcríbase a las oficinas municipales y archívese. Eduardo Muñoz Miranda, Alcalde Subrogante. Luis Opazo Lazo, Secretario Municipal Subrogante.
