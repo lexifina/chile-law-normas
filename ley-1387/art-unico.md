@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de trescientos cincuenta mil pesos al ítem 16 de la partida 13 del presupuesto de Guerra, "para construcciones, reparaciones, aseo i conservacion de los fuertes de Talcahuano".
