@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente Regional de la X Región de los Lagos, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones para su aplicación.- Pedro Ulloa Oyarzún, Alcalde.- Manuel Velásquez Díaz, Secretario Municipal.
