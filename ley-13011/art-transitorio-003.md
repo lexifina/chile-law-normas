@@ -1,0 +1,1 @@
+Artículo 3.o El Colegio de Contadores se hará cargo del actual Registro Nacional de Contadores y de sus bienes, documentación y archivo, los que pasarán a ser del dominio del Colegio desde la vigencia de la presente ley.
