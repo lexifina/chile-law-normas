@@ -1,0 +1,3 @@
+1º.- Apruébase la creación del Registro de Personas Jurídicas Receptoras de Fondos Públicos y el Registro Público de Donaciones con Franquicias Tributarias del Servicio de Salud Valdivia, ambos a cargo del Departamento Jurídico de la Dirección del Servicio.
+2º.- Apruébase la Normativa para la aplicación de lo dispuesto en la ley Nº 19.862 y su reglamento, en lo relativo a la creación y funcionamiento de los Registros individualizados en el numeral anterior, el cual en su texto íntegro está disponible en la página web del Servicio de Salud Valdivia www.saludvald.cl.
+3º.- Los Registros de entidades receptoras de transferencias y de Donaciones entrarán en vigencia a contar del 1º de enero del 2004.
