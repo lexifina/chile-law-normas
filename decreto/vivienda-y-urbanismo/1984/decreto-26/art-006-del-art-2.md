@@ -582,3 +582,136 @@ del eje de la
 Ruta 68 que une
 los puntos O y
 L.
+El área de aplicación del Estudio Seccional
+Preservación de Vistas desde Paseos Miradores, graficada en el Plano ESPV-01, que modifica el Artículo 18 del presente cuerpo normativo, se encuentra determinado por los puntos y tramos que a continuación se describen:
+Polígono
+A- B- C- D- E- F- G- H- I- J- K- L- M- N- O- P- Q- R- S-
+T- U- V-W- X- Y- Z- A' -B' -C' -D' -E' -F' -G' -H' -I'
+-J' -K' -L' -A.
+Puntos y Tramos
+Punto Descripción del Punto Tramo Descrip. tramo
+A Intersección del eje de la
+calle Taqueadero con el eje
+de la Avenida Antonio Varas.
+B Intersección del eje de la Av. A-B Eje de la Av.
+Federico Errázuriz con el eje A. Varas y de la Av.
+de la calle Edwards. Federico Errázuriz
+C Intersección del eje de la B-C Eje de la calle
+calle Edwards con el eje de Edwards.
+la Avenida Brasil.
+D Intersección del eje de la C-D Eje de la calle
+calle Edwards con el eje de Edwards.
+calle Aldunate.
+E Intersección del eje de la D-E Eje de la calle
+calle Aldunate con el eje Aldunate.
+de la calle Ferrari.
+F Intersección del eje de la E-F Eje de la calle
+calle Ferrari con el eje Ferrari.
+de la calle Rudolph.
+G Intersección del eje de la F-G Eje de la calle
+calle La Rudolph con el eje Rudolph.
+de la calle La Bruyere.
+H Intersección del eje de la G-H Eje de la calle
+calle La Bruyere con el eje La Bruyere.
+del pasaje Guimera.
+I Intersección del eje del H-I Eje del pasaje
+pasaje Guimera con el eje Guimera.
+de la escala Pasteur.
+J Intersección del eje de la I-J Eje de la escala
+escala Pasteur con el eje de Pasteur.
+calle Héctor Calvo.
+K Intersección de la proyección J-K Eje de la calle
+del eje de la calle Héctor Héctor Calvo.
+Calvo con el eje del pasaje
+Harrington.
+L Intersección del eje del K-L Eje del pasaje
+pasaje Harrington con el Harrington.
+eje de la calle Dinamarca.
+M Intersección del eje de la L-M Eje de la calle
+calle Dinamarca con el eje Dinamarca.
+del pasaje Cumming.
+N Intersección del eje del M-N Eje del pasaje
+pasaje Cumming con el eje Cumming.
+de la calle Ricardo Cumming.
+O Intersección del eje de la N-O Eje de la calle
+calle Ricardo Cumming con el Ricardo Cumming.
+eje del pasaje Farini.
+P Intersección del eje del O-P Eje del pasaje
+pasaje Farini con el eje de Farini.
+la subida Caracoles.
+Q Intersección del eje de la P-Q Eje de la subida
+Subida Caracoles con el eje Caracoles.
+del paseo Dimalow.
+R Intersección del eje del Q-R Eje del Paseo
+Paseo Dimalow con el eje Dimalow.
+del pasaje Reyes.
+S Intersección de la proyección R-S Proyección del eje
+del eje del pasaje Reyes con del pasaje Reyes.
+el eje de la calle Almirante
+Montt.
+T Intersección del eje de la S-T Eje de la calle
+calle Almirante Montt con el Almirante Montt.
+eje de la calle Beethoven.
+U Intersección del eje del T-U Eje de la calle
+paseo Gervasoni con el eje Beethoven, eje del
+de la calle Papudo. paseo Atkinson
+y su proyección y
+eje paseo Gervasoni
+y su proyección.
+V Intersección del eje de U-V Eje de la
+la calle Papudo con el eje calle Papudo
+del pasaje Gálvez.
+W Intersección del eje del V-W Eje del pasaje
+pasaje Gálvez con el eje Gálvez.
+del pasaje Fischer.
+X Intersección del eje del W-X Eje del pasaje
+pasaje Fischer con el eje Fischer.
+de la calle Urriola.
+Y Intersección del eje de la X-Y Eje de la calle
+calle Urriola con el eje del Urriola.
+Pasaje Apolo.
+Z Intersección del eje del Y-Z Eje del pasaje
+Pasaje Apolo con el eje Apolo.
+Paseo Yugoeslavo.
+A' Intersección del eje del Z-A'Eje del Pasaje
+Paseo Yugoeslavo con el Yugoeslavo.
+eje de la subida El Peral.
+B' Intersección de la pro- A'-B'Eje de la subida
+yección del eje de la subida El Peral y su
+El Peral con la proyección proyección.
+del eje de la calle Sócrates.
+C' Intersección del eje de la B'-C'Eje de la calle
+calle Sócrates con el eje de Sócrates y su
+la calle Michelet. proyección.
+D' Intersección del eje de la C'-D'Eje de la calle
+calle Michelet con el eje Michelet.
+de la calle Merlet.
+E' Intersección del eje de la D'-E'Eje de la calle
+calle Merlet con el eje de la Merlet.
+calle Castillo.
+F' Intersección del eje de la E'-F'Ejes de las calles
+calle Almirante Riveros con Castillo y
+el eje de la calle Márquez. Almirante Riveros.
+G' Intersección del eje de la F'-G'Eje de la calle
+calle Márquez con el eje de Márquez.
+la calle Manuel Manterola.
+H' Intersección del eje de la G'-H'Eje de la calle
+calle Manuel Manterola con Manuel Manterola.
+el eje de la calle Almirante
+Riveros.
+I' Intersección del eje de la H'-I'Eje de la calle
+calle Almirante Riveros con Almirante Riveros.
+el eje de la calle Timonel
+Muñoz.
+J' Intersección de la proyección I'-J'Eje de la calle
+del eje de la calle Timonel Timonel Muñoz y
+Muñoz con la proyección del su proyección.
+eje de la calle Artillería.
+K' Intersección del eje de la J'-K'Eje de la calle
+calle Artillería con el eje Artillería.
+del paseo 21 de Mayo.
+L' Intersección del eje de la K'-L'Eje del paseo 21
+calle 21 de Mayo con el eje Mayo y la calle
+de la calle Taqueadero. 21 de Mayo.
+L'-A Eje de la calle
+Taqueadero.

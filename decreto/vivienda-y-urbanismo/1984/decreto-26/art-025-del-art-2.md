@@ -1,155 +1,512 @@
-Artículo 25º.- Las zonas que a continuación se señalan tendrán los siguientes usos de suelo y condiciones de subdivisión y edificación:
-Zona A.1
+Artículo 25°.- Las zonas que a continuación se señalan tendrán los siguientes usos de suelo y condiciones de subdivisión y edificación: Zona A. 1
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Equipamiento portuario, pesquero y recreativo; comercio; oficinas;
-bodegas inofensivas y molestas; talleres artesanales inofensivos y molestos; áreas verdes; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
+a. 1 Usos permitidos: Equipamiento Portuario,
+Ferroviario, Pesquero y Recreativo; Comercio; Oficinas;
+Bodegas inofensivas y, molestas incluyendo acopio de
+contenedores; talleres artesanales inofensivos y
+molestos; Areas Ver des y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
-b. Condiciones de Subdivisión y Edificación b.1 Superficie predial mínima: 10.000m2.
-b.2 Ocupación máxima del suelo: 10%
-b.3 Sistema de agrupamiento: aislado.
-b.4 Superficie de rasantes y distanciamientos: El ángulo máximo de las rasantes a que se refiere el artículo 479º de la Ordenanza General de Construcciones y Urbanización será de 45º y los distanciamientos mínimos a los medianeros de 15m.
-b.5 Estacionamientos: Dentro de los recintos portuarios deberá consultarse los espacios necesarios para el estacionamiento de camiones, maquinarias y demás vehículos en general, para lo cual se exigirá un estudio específico sobre esta materia aprobado por la Dirección de Obras Municipales, previo informe favorable de la Secretaría Ministerial de Vivienda y Urbanismo de la Región V.
+b. Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Minima: 10.000 m2.
+b.2 Ocupación Máxima del Suelo: 105
+b.3 Sistema de Agrupamiento, alturas y distanciamientos:
+El sistema de agrupamiento será aislado.
+Superficie de Rasantes y Distanciamientos: El
+ángulo máximo de las rasan tes a que se refiere el
+Artículo 479° de la Ordenanza General de Construcciones
+y Urbanización será de 45° y los distanciamientos
+mínimos a los medianeros de 15 m. En todo caso la altura
+máxima permitida para los edificios en esta zona no
+podrá sobrepasar los 20 m.; el largo máximo será de 50
+m. en el sentido paralelo al mar y el distanciamiento
+entre los edificios no menor de 30 m.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
 Zona A.2
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Equipamiento pesquero-
-artesanal, recreativo, deportivo, turístico y educacional; comercio; áreas verdes y vialidad.
+a.1 Usos permitidos: Equipamiento Pesquero- Artesanal,
+Recreativo, Salud, Deportivo, Seguridad, Cultura,
+Organizaciones Comunitarias, Turistico y Educación;
+Estaciones Ferroviarias; Servicios Públicos; Comercio;
+Areas Verdes y Vialidad.
 a.2 Usos prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 5.000 m2.
-b.2 Ocupación máxima del suelo: 10%.
-b.3 Sistema de agrupamiento: aislado.
-b.4 Superficie de rasantes y distanciamiento: El ángulo máximo de las rasantes a que se refiere el artículo 479º de la Ordenanza General de Construcciones y Urbanización será de 45º y los distanciamientos mínimos a los medianeros de 15m.
-b.5 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
-Zona B.1
+b.1 Superficie Predial Mínima: 5.000 m2.
+b.2 Ocupación Máxima del Suelo: 10%
+b.3 Sistema de Agrupamiento, alturas y distanciamientos:
+El sistema de agrupa miento será aislado.
+Superficie de Rasantes y Distanciamientos: Con el objeto
+de preservar la vista al mar.
+El ángulo máximo de las rasantes a que se refiere
+el Artículo 479° de la Ordenanza General de
+Construcciones y Urbanización será de 45° y los
+distanciamientos minimos a los medianeros de 15 m. En
+ningún caso se aceptará edificios de más de 50 m. de
+largo paralelos al mar y a distancias menores de 100 m.
+entre ellos.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona A.3.
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: comercio; oficinas; vivienda;
-equipamientos; con excepción de los edificios de estacionamientos: Areas verdes; talleres artesanales inofensivos; industrias inofensivas;
-bodegas inofensivas; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
-precedentemente.
-b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 480m2, con un frente mínimo de 15m.
-b.2 Ocupación máxima del suelo: 100%
-b.3 Sistema de agrupamiento:
-Aislado, pareado y continuo. Este último sistema de agrupamiento se permitirá con una altura de 11,90 metros. Por sobre esta altura sólo se permitirá la edificación aislada.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
-Los accesos de vehículos a los estacionamientos
-de edificios ubicados en las Avenidas Errázuriz y España, y en las calles Bustamante, Serrano, Prat, Esmeralda y O'Higgins sólo se permitirán desde vías posteriores o laterales a las mencionadas. Además, en las calles Bustamante, Serrano, Prat, Esmeralda y O'Higgins se prohibe en forma permanente el uso de la calle como estacionamiento, de acuerdo al artículo 480º de la Ordenanza General de Construcciones.
-Zona B.2
-a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Comercio; oficinas; viviendas;
-equipamiento; áreas verdes; talleres artesanales inofensivos; industrias inofensivas; bodegas inofensivas y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
-precedentemente.
-b. Condiciones de Subdivisión y Edificación b.1 Superficie predial mínima: 350m2, con un frente mínimo de 12m.
-b.2 Ocupación máxima del suelo: 100%
-b.3 Sistema de agrupamiento: Aislado, pareado y continuo. Este último sistema de agrupamiento se permitirá hasta una altura de 11,90m. Por sobre esta altura sólo se permitirá la edificación aislada.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización. Los accesos de vehículos a los estacionamientos de edificios ubicados en la calle Condell sólo se permitirán desde vías posteriores o laterales a ella. Además, en la calle Condell, desde la Plaza Aníbal Pinto, hasta calle Bellavista, se prohibe en forma permanente el uso de la calle como estacionamiento, de acuerdo al artículo 480º de la Ordenanza General de Construcciones.
-Zona C.1
-a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Comercio; oficinas; vivienda;
-equipamiento; áreas verdes; talleres artesanales inofensivos; industrias inofensivas; bodegas inofensivas; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
-precedentemente.
-b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 300m2, con un frente mínimo de 12m.
-b.2 Ocupación máxima del suelo: 75%.
-b.3 Sistema de agrupamiento: Aislado, pareado y continuo. Este último sistema de agrupamiento se permitirá hasta una altura máxima de 9m. Por sobre esta altura sólo se permitirá la edificación aislada.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
-Las condiciones de uso del suelo, subdivisión y edificación del área delimitada por las calles Av. España, Pellé, Victorino Lastarria y Numancia, serán las que establece el "Plano Seccional Zona Equipamiento Portales" aprobado por D.S. N° 15 V. y U. de fecha 29 de Enero de 1981, publicado en el D.O. del 23 de Febrero de 1981.
-Zona C.2
-a. Condiciones de Uso del Suelo; Subdivisión y Edificación:
-a.1 Regirán las normas correspondientes a la zona C.1., excepto que en esta zona C.2. se establece una altura máxima de edificación, la cual será de 9m. para todos los sistemas de agrupamiento.
-Zona D.1
-a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Vivienda; comercio; oficinas;
-equipamiento, áreas verdes; talleres artesanales inofensivos; industrias inofensivas; bodegas inofensivas; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
+a. 1 Usos Pennitidos: Equipamiento Portuario,
+Ferroviario, Pesquero y Recreativo; Comercio, Oficinas;
+Bodegas Inofensivas; incluyendo acopio de con tenedores,
+depósito de buses y camiones; Industrias Inofensivas;
+Talleres Artesanales Inofensivos; Areas Verdes y
+Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación.
-b.1 Superficie predial mínima: 250m2., con un frente mínimo de 10m.
-b.2 Ocupación máxima del suelo: 60%.
-b.3 Sistemas de agrupamiento: Aislado, pareado y continuo. Este último sistema de agrupamiento se permitirá hasta una altura máxima de 7m. Por sobre esta altura sólo se permitirá la edificación aislada.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
-Zona D.2
+b.1 Superficie Predial Minima: 10.000 m2, con frente
+predial mínimo de 30 m .
+b.2 Porcentaje de Ocupación Máxima del Suelo: 50% .
+b.3 Sistema de Agrupamiento, alturas y distanciamientos:
+El sistema de Agrupamiento será aislado.
+Altura máxima: 20 m.
+La altura y distanciamiento de las edificaciones se
+delimitarán de acuerdo al Artículo 479° de la Ordenanza
+General de Construcciones y Urbanización, con las
+siguientes restricciones: 45° como ángulo máximo de
+rasantes y 10 m. de distanciamiento mínimo a los
+medianeros.
+En todo caso, para edificios en esta zona, el largo
+máximo será de 50 m. en el sentido paralelo al mar y el
+distanciamiento entre los edificios no menor de 30 m.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona B.1.
+a. Condiciones de Uso del Suelo.
+a.1 Usos Permitidos: Vivienda; Comercio; Oficinas; Areas
+Verdes; Vialidad; Equipamiento de: Educación, Culto,
+Cultura, Salud, Seguridad, Organizaciones Comunitarias,
+Deportes, Esparcimiento, Turismo, Bombas de Bencina,
+Edificios de Estacionamientos siempre que no sea en
+primer piso con frente a la calle Servicios Públicos,
+Servicios Profesionales Servicios Artesanales incluyendo
+garages y talleres de reparación de vehícuios,
+Industrias Inofensivas y Bodegas Inofensivas. Estos tres
+últimos usos sólo se permitirán cuando cuenten con local
+comercial con frente a la calle detrás de mamparas y/o
+vidrieras.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente y específicamente:
+Equipamiento de actividad comercial y Servicios
+Artesanales en espacios abiertos y terminales de buses.
+b. Condiciones de Subdivisión y Edificación.
+b.1 Superficie Predial mínima: 480 m2., con frente
+minimo de 15 m.
+b.2 Ocupación Máxima del suelo; 100% .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 11,90 metros sin per
+juicio de lo determinado en el Art. 16° de esta
+Ordenanza.
+Por sobre esta altura de la continuidad sólo se
+permitirá la edificación aislada.
+Para aquellos predios emplazados en el sector
+normado por el plano ESPV-01 regirán las condiciones de
+edificación correspondiente al área establecida en el
+Artículo 18 de la presente Ordenanza, graficadas en
+dicho plano.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Los estacionamientos ubicados en los primeros pisos
+deberán construirse en el interior del edificio sin
+frente a la calle.
+Se prohibe los accesos a estacionamientos desde las
+siguientes vías: Avda. España, Avda. Errázuriz, Calle
+Blanco entre Calle Almirante Martinez y Pla za
+Sotomayor, Calle Bustamante, Calle Serrano, Calle Prat,
+Calle Esmeralda y Calle O'Higgins.
+Sin perjuiciio de lo anterior, los predios cuya
+única vía de acceso corresponde a alguna de las
+anteriormente nombradas, se podrá solicitar a la
+Dirección de Obras Municipales la aprobación de un
+acceso, previa elaboración de un estudio de impacto
+sobre la vialidad estructurante, aprobado por la
+Dirección del Tránsito, que considere el carácter
+comercial y peatonal de dichas vías, además del carácter
+patrimonial de las edificaciones que las conforman.
+Zona B.2
+a.- Condiciones de Uso del Suelo:
+a.1. Usos Permitidos: Vivienda; Comercio; Oficinas;
+Areas Verdes; Vialidad; Equipamiento de: Educación;
+Culto, Cultura, Salud, Seguridad, Organizaciones
+Comunitarias, Deportes,
+Esparcimiento, Turismo, Bombas de Bencina,
+Edificios de Estacionamientos, Servicios Públicos,
+Servicios Profesionales, Servicios Artesanales
+incluyendo garages y talleres de reparación de
+vehiculos, Industrias Inofensivas y
+Bodegas Inofensivas. Estos tres últimos usos sólo
+se permitirán cuando cuenten con local comercial con
+frente a la calle detrás de mamparas y/o vidrieras.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente.
+b. Condiciones de Subdivisión y Edificación.
+b.1 Superficie Predial Minima: 350 mz., con frente
+mínimo de 12 m.
+b.2 Ocupación Máxima del Suelo: 100 % .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 11,90 metros sin per juicio
+de lo determinado en el Art. 16° de esta Ordenanza.
+Por sobre esta altura de la continuidad sólo se
+permitirá la edificación aislada.
+Para aquellos predios emplazados en el sector
+normado por el plano ESPV-01 regirán las condiciones de
+edificación correspondiente al área establecida en el
+Artículo 18 de la presente Ordenanza, graficadas en
+dicho plano.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Los estacionamientos ubicados en los primeros pisos
+deberán construirse en el interior del edificio, sin
+frente a la calle. Se prohíbe los accesos a
+estacionamientos desde la Calle Condell.
+Sin perjuicio de lo anterior, los predios cuya
+única vía de acceso corresponde a la anteriormente
+nombrada, se podrá solicitar a la Dirección de Obras
+Municipales la aprobación de un acceso, previa
+elaboración de un estudio de impacto sobre la vialidad
+estructurante, aprobado por la Dirección del Tránsito,
+que considere el carácter comercial y peatonal de la
+vía, además del carácter patrimonial de las
+edificaciones que la conforman.
+Zona B.3
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Vivienda; comercio; oficinas;
-equipamiento; áreas verdes; talleres artesanales inofensivos; industrias inofensivas; bodegas inofensivas; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
+a.1 Usos Permitidos: Vivienda; Comercio; Oficinas; Areas
+Verdes; Vialidad.
+Equipamiento de Nivel Nacional; Congreso Nacional.
+Equipamiento de Nivel Regional y Comunal de: Educación,
+Culto, Cultura, Salud, Seguridad, Organizaciones
+Comunitarias, Deportes, Esparcimiento, Turismo,
+Servicios Públicos, Servicios Profesionales. La
+actividad comercial se desarrollará obligatoriamente
+detrás de mamparas y/o vidrieras.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente y específicamente:
+Equipamiento de actividad comercial en espacios
+abiertos, bombas de bencina, Ferias libres, Ferias
+persas y Estacionamientos en primer piso con frente a la
+calle.
+b. Condiciones de Subdivisión y Edificación.
+b.1 Superficie Predial Mínima: 480 m2., con frente
+minimo de 15 m.
+b.2 Ocupación Máxima del Suelo: 100 % .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 11,90 metros sin per juicio
+de lo determinado en el Art., 16° de esta Ordenanza.
+Por sobre la altura de la continuidad sólo se
+permitirá la edificación aislada, con las rasantes
+establecidas por la O.G.C. y U. En todo caso para
+cualesquiera de los tres sistemas de agrupamiento se
+establece una altura máxima de 25 m., correspondiente a
+la placa del edificio del Congreso Nacional.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Los estacionamientos ubicados en los primeros pisos
+deberán construirse en el interior del edificio, sin
+frente a la calle.
+Zona C . 1
+a. Condiciones de Uso del Suelo:
+a. 1 Usos Permitidos: Comercio: Oficinas: Viviendas:
+Equipamiento: Areas Verde: Talleres Artesanales
+Inofensivos: Industrias Inofensivas; Bodegas
+Inofensivas: y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 200 m2., con un frente mínimo de 10m.
-b.2 Ocupación máxima del suelo: 40%
-b.3 Sistema de agrupamiento: Aislado o pareado.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
-Zona E.1
+b.1 Superficie Predial Mínima: 300 m2., con un frente
+mínimo de 12 m.
+b.2 Ocupación Máxima del Suelo: 75 %.
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 9 m. sin perjuicio de lo
+determinado en el Art. 16° de esta Ordenanza.
+Por sobre la altura de la continuidad sólo se
+permitirá la edificación aislada.
+Para aquellos predios emplazados en el sector
+normado por el plano ESPV-01 regirán las condiciones de
+edificación correspondiente al área establecida en el
+Artículo 18 de la presente Ordenanza, graficadas en
+dicho plano.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona C.2
+a. Condiciones de Uso del Suelo; Subdivisión y
+Edificación:
+a.1 Usos Permitidos: Comercio, Oficinas, Vivienda,
+Equipamiento, Areas Verdes Talleres Artesanales
+Inofensivos, Industrias Inofensivas, Bodegas
+Inofensivas, y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente.
+b Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Mínima: 300 m2., con un frente
+mínimo de 12 m.
+b.2 Ocupación Máxima del Suelo: 75 %.
+b.3 Sistemas de Agrupamiento: Aislado, Pareado y
+Continuo.
+Se establece una altura máxima de 9 m para todos
+los sistemas de agrupamiento.
+Para aquellos predios emplazados en el sector
+normado por el plano ESPV-01 regirán las condiciones de
+edificación correspondiente al área establecida en el
+Artículo 18 de la presente Ordenanza, graficadas en
+dicho plano.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9" de la presente Ordenanza.
+Zona C.3
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Vivienda; comercio; oficinas, equipamiento; áreas verdes, talleres artesanales inofensivos; industrias y/o bodegas inofensivas;
-y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
+a.1 Usos Permitidos: Equipamiento de Servicios;
+Comercio; Oficinas; Areas Verdes y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 160m2., con un frente mínimo de 8m.
-b.2 Ocupación máxima del suelo: 50%.
-b.3 Sistema de agrupamiento: Aislado o pareado.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
+b.1 Superficie Predial Mínima: 2.000 m2., con un frente
+mínimo de 40 m.
+b.2 Ocupación Máxima del Suelo: 60% .
+Se exigirá antejardín mínimo de 7 m. hacia la Avda.
+España y de 5 m. en calles Pellé, Victorino Lastarria y
+Numancia.
+b.3 Sistema de Agrupamiento, alturas y distanciamiento:
+El sistema de agrupamiento será aislado. En lo que respecta a las normas de adosamiento,
+distanciamiento y superficie de rasantes, se estará a lo
+dispuesto en art. 479° de la O.C.C. y U.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona D. 1
+a. Condiciones de Uso de Suelo
+a.1 Usos Permitidos: Vivienda, Comercio, Oficinas,
+Equipamiento, Areas Verdes, Talleres Artesanales
+Inofensivos, Industrias Inofensivas, Bodegas
+Inofensivas, y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente.
+b. Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Mínima: 250 m2., con un frente
+mínimo de 10 m.
+b.2 Ocupación Máxima del Suelo: 60 % .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de Agrupamiento se
+permitirá con una altura de 7 metros sin perjuicio de lo
+determinado en el Art. 16° de esta Ordenanza.
+Por sobre la altura de la continuidad sólo se
+permitirá la edificación aislada.
+b.a Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona D. 2
+a. Condiciones de Uso del Suelo:
+a.1 Usos Permitidos: Vivienda; Comercio, Oficinas;
+Equipamiento; Areas Verdes; Talleres Artesanales
+Inofensivos; Industrias Inofensivas; Bodegas Inofensivas
+y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente.
+b. Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Mínima: 200 m2., con un frente
+mínimo de 10 m. b.2 Ocupación Máxima del Suelo: 60% .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 7 metros sin perjuicio de lo
+determinado en el Art. 16° de esta Ordenanza.
+Por sobre la altura de la continuidad sólo se
+permitirá la edificación aislada.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona E. 1
+a. Condiciones de Uso del Suelo:
+a.1 Usos Permitidos: Vivienda; Comercio; Oficinas;
+Equipamiento; Areas Verdes, Talleres Artesanales
+Inofensivos; Industrias y/o Bodegas Inofensivas y
+Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente.
+b. Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Mínima: 160 m2., con frente
+mínimo de 8 m.
+b.2 Ocupación Máxima del Suelo: 60% .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 7 metros sin perjuicio
+de lo determinado en el Art. 16° de esta Ordenanza.
+Por sobre la altura de la continuidad sólo se
+permitirá la edificación aislada.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
 Zona E.2
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Vivienda; comercio; oficinas;
-equipamiento; áreas verdes; talleres artesanales inofensivos; industrias inofensivas; bodegas inofensivas; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
+a.1 Usos Permitidos: Vivienda: Comercio; Oficinas;
+Equipamiento; Areas Verdes: Talleres Artesanales
+Inofensivos; Industrias Inofensivas; Bodegas Inofensivas
+y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 250m2, con un frente mínimo de 12m.
-b.2 Ocupación máxima del suelo: 40%.
-b.3 Sistema de agrupamiento: Aislado o pareado.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
-Zona F.1
+b.1 Superficie Predial Mínima: 250 m2., con un frente
+mínimo de 12 m.
+b.2 Ocupación Máxima del Suelo: 60% .
+b.3 Sistema de Agrupamiento: Aislado, Pareado y
+Continuo. Este último sistema de agrupamiento se
+permitirá con una altura de 7 metros sin perjuicio de
+lo determinado en el Art. 16" de esta Ordenanza.
+Por sobre la altura de la continuidad sólo se
+permitirá la edificación aislada.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona F.1.
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Industrias y/o bodegas
-inofensivas y/o molestas no contaminantes;
-equipamiento; comercio; áreas verdes; y vialidad. Sólo se autorizará vivienda cuando se trate de la habitación del cuidador del predio.
-a.2 Usos prohibidos: Todos los no indicados
+a.1 Usos Permitidos: Industria y/o Bodegas Inofensivas
+y/o molestas no contaminantes; Equipamiento; Comercio:
+Areas Verdes y Vialidad. Sólo se autorizará vivienda
+cuando se trate de la habitación del cuidador del
+predio.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 800m2. con un frente mínimo de 15m.
-b.2 Ocupación máxima del suelo: 100% con excepción de las industrias y bodegas en los que se aplicará el distanciamiento dispuesto en la letra b.4 a continuación.
-b.3 Sistema de agrupamiento: Aislado, pareado y continuo. Este último sistema de agrupamiento se permitirá hasta una altura máxima de 9m. Por sobre esta altura sólo se permitirá la edificación aislada.
-b.4 Distanciamientos: Los edificios industriales y de bodega deberán mantener una distancia mínima de 3 metros entre la edificación y los medianeros.
-b.5 Estacionamientos: Rige para la industria lo establecido en el artículo 9º de la presente ordenanza y para los usos restantes lo establecido en el artículo 480º de la Ordenanza General de Construcciones y Urbanización.
+b.1 Superficie Predial Mínima: 800 rn2., con frente
+mínimo de 15 m .
+b.2 Ocupación Máxima del Suelo: 100%, con excepción de
+las industrias en las que se aplicará el distanciamiento
+dispuesto en la letra b.3 a continuación.
+b.3 Sistema de Agrupamiento, Alturas y Distanciamientos
+El sistema de agrupamiento será Aislado, Pareado y
+Continuo.
+Este último sistema de agrupamiento çe permitirá
+hasta una altura máxima de 9 m. sin perjuicio de lo
+establecido en el art. 16° de esta Ordenanza.
+Por sobre esta altura sólo se permitirá la
+edificación aislada.
+Distanciamientos: Los edificios industriales
+deberán mantener una distancia mínima de 3 metros entre
+la edificación y los medianeros de conformidad al art.
+110 de la O.G.U.C.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
 Zona F.2
-a. Condiciones de Uso del Suelo
-a.1 Usos permitidos: Industrias y/o bodegas
-inofensivas y/o molestas no contaminantes;
-equipamiento; vivienda; comercio; áreas verdes, y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
-precedentemente.
-b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: Para industrias y bodegas, 1.500 m2 con un frente mínimo de 25m;
-para los demás usos, 400 m2, con un frente mínimo de 12,5m.
-b.2 Ocupación máxima del suelo: 60%.
-b.3 Sistema de Agrupamiento: Aislado para industrias y/o bodegas; aislado o pareado para otros usos.
-b.4 Distanciamiento: Los edificios industriales y de bodegas deberán mantener una distancia mínima de 5 metros entre la edificación y los medianeros.
-b.5 Estacionamientos: Para industrias y bodegas rige lo establecido en el artículo 9º de la presente ordenanza y para los usos restantes lo dispuesto en el artículo 480º de la Ordenanza General de Construcciones y Urbanización según corresponda.
-Zona G
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Plazas, parques, jardines, paseos miradores y en general áreas verdes que propenden a la recreación, el esparcimiento y la cultura.
-a.2 Usos prohibidos: Todos los no indicados
+a.1 Usos Permitidos: Industrias y/o Bodegas Inofensivas
+y/o molestas no contaminantes; Equipamiento; Vivienda;
+Comercio; Areas Verdes y Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 No se permitirán subdivisiones prediales de ningún tipo. En estas áreas sólo se permitirán construcciones complementarias a los usos antes señalados, sujetos a proyectos específicos.
-b.2 Ocupación máxima del suelo: 10%.
-Zona H
+b.1 Superficie Predial Mínima: Para industrias y
+bodegas, 1.500 m2., con un frente mínimo de 25 m., para
+los demás usos 400 m2., con un frente mínimo de 12,5 m.
+b.2 Ocupación Máxima del Suelo: 70% .
+b.3 Sistema de Agrupamiento, Alturas y Distanciamientos:
+El sistema de agrupamiento será aislado para
+industrias; aislado y pareado para otros usos.
+En relación a la altura, se estará a lo dispuesto
+en el artículo No. 479 de la O.G.C. y U.
+Distanciamientos: Los edificios industriales
+deberán mantener una distancia mínima de 5 metros entre
+la edificación y los medianeros.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza.
+Zona G.
 a. Condiciones de Uso del Suelo:
-a.1 Usos permitidos: Industrias y/o bodegas molestas no contaminantes; industrias y/o bodegas inofensivas; vivienda; comercio; oficinas;
-equipamiento; áreas verdes; talleres artesanales inofensivos y molestos; y vialidad.
-a.2 Usos prohibidos: Todos los no indicados
+a.1 Usos Permitidos: Plazas, Parques, Jardines, Paseos
+Miradores y en general Areas Verdes que propendan a la
+recreación, el esparcimiento y la cultura.
+a.2 Usos Prohibidos: Todos los no indicados
 precedentemente.
 b. Condiciones de Subdivisión y Edificación:
-b.1 Superficie predial mínima: 400m2 con un frente mínimo de 12,5 metros.
-b.2 Ocupación máxima del suelo: 40%.
-b.3 Sistemas de agrupamiento: Aislado, pareado y continuo. Este último sistema de agrupamiento se permitirá hasta una altura máxima de 7 metros.
-Por sobre esta altura sólo se permitirá la edificación aislada.
-b.4 Estacionamientos: De acuerdo al artículo 480º de la Ordenanza General de Construcciones y Urbanización.
+b.1 No se permitirán subdivisiones prediales de ningún
+tipo.
+En esta área sólo se permitirán construcciones
+complementarias a los usos antes señalados, sujetos a
+proyectos específicos.
+b.2 Ocupación Máxima del Suelo: 10 % .
+Zona H.
+a. Condiciones de Uso del Suelo:
+a.1 Usos Permitidos: Industrias y/o Bodegas molestas no
+contaminantes; Industrias y/o Bodegas Inofensivas;
+Vivienda; Comercio; Oficinas; Equipamiento; Areas
+Verdes; Talleres Artesanales Inofensivos y Molestos y
+Vialidad.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente.
+b. Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Mínima: 400 m2., con un frente
+mínimo de 12,5 m.
+b.2 Ocupación Máxima del Suelo: 70% .
+b.3 Sistemas de Agrupamiento: Aislado, Pareado y
+Continuo.
+Este último sistema de agrupamiento se permitirá
+hasta una altura máxima de 7 metros, sin perjuicio de lo
+establecido en el Art. 16 de la presente Ordenanza.
+Por sobre esta altura solo se permitirá la
+edificación aislada.
+b.4 Estacionamientos: Regirá lo dispuesto en los
+artículos 8° y 9° de la presente Ordenanza
+Zona I
+a. Condiciones de Uso del Suelo:
+a.1 Usos Permitidos: Vivienda: Equipamiento a escala
+regional y comunal de:
+Educación, Culto. Cultura. Salud. Seguridad,
+Organizaciones Comunitarias. Deportes. Esparcimiento y
+Turismo. Comercio Minorista. Servicios Públicos.
+Servicios Profesionales. Servicios Artesanales,
+Industrias Inofensivas: Areas Verdes y Plazas Públicas.
+a.2 Usos Prohibidos: Todos los no indicados
+precedentemente y específicamente: Vivienda en primer
+piso a nivel de calle: Equipamiento. actividad comercial
+y Servicios artesanales en espacios abiertos: Comercio
+minorista de terminales de distribución.
+Ferias libres. Ferias persas, Servicentros.
+estaciones de servicio y similares, edificios de
+estacionamientos y terminales de buses: Servicios de
+garages y talleres, almacenamiento y bodegas. La
+industria inofensiva sólo se permitirá cuando cuente con
+local comercial de venta minorista con frente a la
+calle.
+b Condiciones de Subdivisión y Edificación:
+b.1 Superficie Predial Mínima: 480 m2. con un frente
+mínimo de 15 m.
+b.2 Ocupación Máxima del Suelo: 100 % .
+b.3 Sistema de Agrupamiento: Continuo en la línea
+oficial de edificación y la altura será de 11,90 m. en
+toda la fachada que enfrenta a la plaza y calles
+laterales, dentro de la zona.
+Sobre la altura de la continuidad se permitirá la
+edificación aislada, con las rasantes establecidas por
+la Ordenanza General de Construcciones y Urbanización
+Sin embargo, la Dirección de Obras Municipales
+podrá autorizar una mayor altura para la continuidad,
+al existir en el frente de una misma manzana, edificio
+definitivo con el que deberá armonizar. Al existir en
+un mismo frente de la manzana, edificio definitivo con
+altura menor de 11,90 m. el costado para la continuidad
+deberá presentarse con tratamiento de fachada en la
+parte que sobresalga horizontal o verticalmente del
+edificio colindante.
+La profundidad del volumen de la fachada no podrá
+ser inferior a 4 metros.
+Para aquellos predios emplazados en el sector
+normado por el plano ESPV-01 regirán las condiciones de
+edificación correspondiente al área establecida en el
+Artículo 18 de la presente Ordenanza, graficadas en
+dicho plano.
+b.3a. La actividad comercial se desarrollará
+obligatoriamente detrás de mampara o vidriera.
+b.3b. La volumetría y calidad de terminaciones de un
+edificio deberán armonizar con las de la edificación
+definitiva en la zona.
+b.3c. La colocación de carteles, letreros y placas de
+cualquier especie, en las fechadas deberá dar
+cumplimiento a las normas municipales.
+b.4 Estacionamientos: Se prohíbe la construcción de
+estacionamientos en los edificios que enfrentan a las
+plazas, siempre que el predio no cuente con otro acceso,
+por vía posterior o lateral. En este último vaso, los
+estacionamientos que se ubiquen en los primeros pisos
+deberán construirse en el interior del edificio, sin
+frente a la calle.
+En ningún caso se aceptará accesos de vehículos
+hacia las plazas de esta zona.
