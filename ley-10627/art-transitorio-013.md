@@ -1,0 +1,1 @@
+Artículo 13.° El actual miembro del Consejo de la Caja Nacional de Empleados Públicos y Periodistas, representante de los abogados, continuará en el desempeño de su cargo hasta la expiración del período para el cual fué nombrado.
