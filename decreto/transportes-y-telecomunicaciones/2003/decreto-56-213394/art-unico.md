@@ -19,12 +19,10 @@ Antecedentes del Interesado, la siguiente letra f) nueva:
 Antecedentes Relativos al Servicio, apartado a), a.1), al final del sub punto ii) lo siguiente:
 "- Tarifa a cobrar por el servicio."
 7. Incorpórase, en el artículo 8º, letra D.
-Antecedentes Relativos al Servicio, apartado b), el
-siguiente guión final:
+Antecedentes Relativos al Servicio, apartado b), el siguiente guión final:
 "- Tarifa a cobrar por el servicio."
 8. Incorpórase, en el artículo 8º, letra D.
-Antecedentes Relativos al Servicio, apartado c), el
-siguiente guión final:
+Antecedentes Relativos al Servicio, apartado c), el siguiente guión final:
 "- Tarifa a cobrar por el servicio."
 9. Agrégase el siguiente Artículo 9º bis:
 "Para los servicios no concesionados de transporte público de pasajeros, urbano y rural, prestado con buses al interior del Perímetro de Exclusión a que se refiere el artículo 42º del presente reglamento, se dispone lo siguiente:
@@ -79,9 +77,9 @@ Dichos montos individuales serán fijados por el Secretario Regional, mediante r
 3. Amonestación por escrito."
 18. Reemplázase el artículo 89º, por el siguiente:
 "El Secretario Regional respectivo será competente para conocer y resolver sobre las sanciones referidas. De acuerdo a los antecedentes que obren en su poder, formulará cargos al responsable del servicio, los que se le notificarán por carta certificada dirigida al domicilio anotado en el Registro. El afectado tendrá un plazo de 5 días hábiles para presentar sus descargos, oportunidad en la cual deberá aportar todos los elementos probatorios que estime necesario. Cumplido dicho término, el Secretario Regional deberá resolver la aplicación de las sanciones pertinentes, mediante resolución fundada, la que deberá dictarse en un plazo no superior a 10 días hábiles y notificarse al responsable del servicio por carta certificada.
-En contra de la resolución que aplique una sanción procederá el recurso de reposición ante el Secretario Regional que la hubiere dictado, quien deberá resolver dicho recurso en un plazo de 5 días hábiles a contar de su interposición. El recurso de apelación para ante el Subsecretario de Transportes procederá sólo cuando se trate de la cancelación del servicio o de la aplicación de una suspensión igual o superior a 20 días.
-Estos recursos deberán interponerse conjuntamente, cuando corresponda, dentro del plazo fatal de 5 días hábiles contados desde la notificación y deberán ser fundados. El recurso de apelación se interpondrá siempre en subsidio del de reposición y para el caso que éste no sea acogido. La resolución que se pronuncie sobre el recurso de apelación deberá dictarse en un plazo de 10 días hábiles contados desde la recepción de los antecedentes respectivos en la Subsecretaría de Transportes.
-Una vez resuelta la apelación, se remitirá el expediente al Secretario Regional respectivo, para efectos de notificar al afectado, en los mismos términos señalados en el inciso primero.
+INCISO ELIMINADO
+INCISO ELIMINADO
+INCISO ELIMINADO
 En el caso de servicios interurbanos que cometan infracciones fuera de la región donde se encuentren inscritos, el Secretario Regional que tome conocimiento de dicha infracción, deberá informar del hecho a aquél correspondiente al lugar donde dicho servicio se encuentre registrado, a objeto de que éste inicie el procedimiento administrativo señalado, con el solo mérito de los antecedentes en que se funda la denuncia, los que deberán ser remitidos al efecto.
 Todas las notificaciones por carta certificada que establece el presente reglamento se entenderán practicadas, para todos los efectos, al quinto día hábil contado desde la fecha de su recepción por la oficina de correos correspondiente a la expedición de la correspondencia, circunstancia que deberá constar en el proceso administrativo respectivo y en un Libro que al efecto se llevará en cada Secretaría Regional.
 Una vez que se encuentre firme la resolución que dispone la aplicación de cualquiera de las sanciones antes señaladas, se deberá proceder a su registro en la hoja de vida que deberá llevar el Secretario Regional para cada servicio.
@@ -122,7 +120,8 @@ e) Por no renovarse el Certificado de Inscripción en el Registro Nacional de lo
 Asimismo, procederá la cancelación del vehículo que sea sorprendido infringiendo por segunda vez, en el período de un año, lo señalado en la letra g) del artículo 91º precedente. En este caso, el vehículo sancionado con la cancelación, no podrá acogerse al beneficio de renovación de material contenido en la normativa vigente. También procederá la cancelación del vehículo en caso de no cumplirse lo dispuesto por la letra d) del artículo 73º del presente reglamento.
 Un servicio cancelado no podrá ser inscrito por el mismo responsable antes de dos años contados desde la fecha de su cancelación en el Registro Nacional."
 23. Insértase a continuación del artículo 94º el siguiente título y artículos que se señalan:
-"DE LAS NORMAS RELATIVAS AL COBRO DE GARANTIAS Y APLICACION DE SANCIONES"
+"DE LAS NORMAS RELATIVAS AL COBRO DE GARANTIAS
+Y APLICACION DE SANCIONES"
 "Artículo 94º bis: La normativa que se contempla en este título será aplicable sólo a los servicios que hayan debido constituir garantías de correcta y fiel prestación del mismo, de conformidad con lo dispuesto por el artículo 4º, inciso segundo del presente reglamento.
 Artículo 94º bis A: La aplicación de la sanción de cancelación del servicio, conforme a lo dispuesto por el artículo 92º precedente, dará lugar al cobro de todas las garantías de correcta y fiel prestación del servicio.
 Artículo 94º bis B: En caso que, de conformidad al artículo 91º precedente, proceda la sanción de suspensión del servicio, la aplicación de ésta se sujetará a las reglas que se señalan a continuación:
