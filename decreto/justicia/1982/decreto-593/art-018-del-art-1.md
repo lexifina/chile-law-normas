@@ -1,1 +1,0 @@
-Artículo 18.- Los acuerdos en las asambleas generales se tomarán con el acuerdo del 75% de socios activos presentes, salvo en los casos en que la ley o los estatutos hayan fijado una mayoría especial.

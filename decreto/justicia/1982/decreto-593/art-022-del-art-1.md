@@ -1,4 +1,0 @@
-Artículo 22.- La institución será dirigida y administrada por un Directorio compuesto de: un presidente, un vicepresidente, un secretario general, un
-prosecretario, un tesorero y_____________ directores que durarán dos años en sus funciones, pudiendo ser reelegidos por una sola vez en períodos consecutivos.
-La renovación del Directorio se hará por parcialidades cada dos años, procediéndose a renovar en cada oportunidad el 50% de los directores.
-Formará parte del Directorio, por derecho propio, el director del establecimiento educacional________________ (señalar el nombre de éste), o la persona que designe en su representación para ese efecto. El director del establecimiento educacional señalado podrá hacer uso de los derechos que este inciso le confiere siempre y cuando lo estime procedente, pero el no ejercicio de los mismos no afectará al desempeño de la Corporación y al del Director elegido.
