@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que represente durante el año 1993 la aplicación de esta ley, se financiará con trasferencias del ítem 50-01-03-25-33.104 de la partida Tesoro Público del presupuesto vigente.".
