@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Luis Suárez Alvarez, Secretario del Quinto Juzgado del Crimen de Santiago, los 4 años, 7 meses y 27 días que sirvió los cargos de juez de Policía local y Abogado de la I. Municipalidad de Ovalle.
