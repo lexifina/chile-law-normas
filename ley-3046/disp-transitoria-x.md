@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO Se derogan los incisos 2.° i final del artículo 5.° de la lei número 2,046 de 9 de Setiembre de 1907; las disposiciones vijentes contrarias a la presente lei i el artículo 39 de la lei número 2,644, de 23 de Febrero de 1912.
