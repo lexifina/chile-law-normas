@@ -1,0 +1,5 @@
+RECTIFICA NUMERACION DEL LOTE N° 3 DE LA MANZANA VII DE POBLACION SANTA ROSA DE MACUL
+San Joaquín, 27 de Septiembre de 1993.- La Alcaldía de San Joaquín, hoy ha decretado lo siguiente:
+Núm. 928.- Vistos: El informe emitido por el Director de Obras el 11/8/93, Certificado N° 44/93 de la Dirección de Obras del 6/7/93, Certificado N° 372 de la Dirección de Obras de San Miguel del 19/7/57, Certificado de Número N° 16/89 de la Dirección de Obras del 10/1/89, Certificado de Avalúo Fiscal N° 10.486 del 16/8/93, Ord. N° 225/93 de la Dirección de Obras del 29/7/93, Certificado de fecha y número ilegible del SII del año 1965, Ord. N° 162/92 de la Dirección de Obras del 28/7/92, Certificado de Avalúo N° 981369 del SII fecha Primer Semestre de 1987, el Permiso Municipal para Ejecución de Obras Menores N° 16 del 15/1/59 y la solicitud Posesión Efectiva sin fecha,
+Considerando: La necesidad de rectificar la numeración errónea existente en el Lote N° 3 de la Manzana VII de la Población Santa Rosa de Macul con Rol SII N° 5318-003 de Pasaje Veronés,
+Teniendo presente: Las facultades que me confiere la Ley 18.695, Orgánica Constitucional de Municipalidades, Decreto:
