@@ -1,2 +1,0 @@
-La IX Dirección Regional Temuco del Servicio de Impuestos Internos, por resolución DRE09.00 Nº Ex.-397 de fecha 04/10/00, otorga a contar del 1º del mes siguiente al de esta publicación a Supermercado Las Brisas Temuco Limitada, RUT Nº 83.945.500-3, la calidad de Agente Retenedor del Impuesto al Valor Agregado, del cambio de sujeto en las ventas de productos hidrobiológicos, establecido en la resolución Nº Ex.
-3.311, de 30.06.2000, de la Dirección Nacional.
