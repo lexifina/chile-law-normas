@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha, y por un período de dos años, al Sr. Luis Enrique Cecereu Lagos, como representante del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica.
