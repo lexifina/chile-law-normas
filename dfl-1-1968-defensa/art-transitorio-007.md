@@ -1,0 +1,1 @@
+Artículo 7º.- Uno de los tres cargos de "Jefes de Departamento (V. Categoría)." "Capítulo VIII. Dirección de Deportes del Estado Personal que no forma Escalafón Administrativos, será llenado por el actual Secretario General (V. Categoría), que figura en el Nº 7, "Personal que no forma Escalafón." Dirección de Deportes del Estado (Jornada completa), del DFL. Nº 6, de 1966.
