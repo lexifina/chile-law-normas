@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION No. 105, DE 1984
+(Resolución)
+Núm. 233.- Santiago, 15 de Septiembre de 1992.- Vistos: El oficio reservado No. 236, de 24 de Agosto de 1992 del Director Nacional de esta Entidad; el oficio reservado No.
+98, de 28 de Agosto de 1992, del Director de la División de Administración y Finanzas; lo dispuesto en el artículo 10 de la Ley No. 17.286; lo señalado en los artículos 1, 2,3, 6 y 7 letras d), f), ñ), o) y r) de la Ley No. 18.755; lo indicado en la resolución No. 105, de 21 de Septiembre de 1984, del Director Ejecutivo del Servicio Agrícola y Ganadero, modificada por las resoluciones del mismo origen N°s. 136, de 28 de Noviembre de 1984; 266, de 28 de Noviembre de 1986; 233, de 17 de Diciembre de 1987, 144, de 22 de Abril de 1988; 327, de 01 de Octubre de 1989 y 393, de 05 de Noviembre de 1991; lo señalado en el Decreto Supremo No. 61, de 07 de Mayo de 1991, del Ministerio de Agricultura; lo previsto en la resolución No. 55, de 24 de Enero de 1992 de la Contraloría General de la República y las facultades que invisto como Director Nacional de la Institución;
+Resuelvo:
