@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministra de Relaciones Exteriores, en Santiago de Chile, a los diez y ocho días del mes de febrero del año mil novecientos sesenta y seis. - EDUARDO FREI MONTALVA. - Gabriel Valdés.
