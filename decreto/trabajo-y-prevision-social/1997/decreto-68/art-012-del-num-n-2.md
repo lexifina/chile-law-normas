@@ -1,0 +1,2 @@
+Art. 12º.- El reintegro de los préstamos deberá hacerse en cuotas mensuales iguales y sucesivas, las cuales se descontarán a partir del mes subsiguiente al de su otorgamiento.
+El mecanismo de reajustabilidad que se aplicará y el interés que devengarán los préstamos serán determinados anualmente por el Consejo Administrativo antes del inicio de cada ejercicio financiero, en conformidad a lo dispuesto en la ley Nº18.010.
