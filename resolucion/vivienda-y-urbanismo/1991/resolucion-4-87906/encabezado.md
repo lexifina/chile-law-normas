@@ -1,0 +1,10 @@
+APRUEBA NUEVO PLAN REGULADOR COMUNAL DE LOS ANGELES
+Núm. 4.- Concepción, 04 de Febrero de 1991.- Vistos:
+a) El Convenio de Asistencia Técnica suscrito entre la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío y la Ilustre Municipalidad de Los Angeles, de fecha 22 de Febrero de 1989, para los efectos de asesorar técnicamente a esa Municipalidad en la actualización del Plan Regulador Comunal de Los Angeles.
+b) El Decreto Alcaldicio No. 844 de fecha 22 de Junio de 1989 de la I. Municipalidad de Los Angeles, que aprueba las Bases Administrativas y demás antecedentes de la Licitación, para el Estudio Plan Regulador Comunal de Los Angeles y acepta la oferta presentada por la Sociedad de Profesionales A. y L. Ltda.
+c) La aprobación por Acuerdo No. 180-90, del Consejo de Desarrollo Comunal (CODECO) de Los Angeles, el que consta en el Acta de la Sesión Extraordinaria de fecha 21 de Noviembre de 1990, que se adjunta.
+d) El Decreto Alcaldicio No. 2.027 de fecha 04 de Diciembre de 1990, de la I. Municipalidad de Los Angeles, que aprueba el nuevo Plan Regulador Comunal de Los Angeles.
+e) El Ordinario No. 1612 DOM de fecha 11 de Diciembre de 1990 del Sr. Alcalde de la Ilustre Municipalidad de Los Angeles, mediante el cual remite a esta Secretaría Regional Ministerial de Vivienda y Urbanismo, los demás antecedentes relativos al nuevo Plan Regulador Comunal de Los Angeles.
+f) El Memorandum No. 05 de fecha 22 de Enero de 1991, del Departamento de Desarrollo Urbano e Infraestructura de esta Secretaría Regional Ministerial, el que adjunta el Informe Técnico de fecha 16 de Enero de 1991 que informa favorablemente el nuevo Plan Regulador Comunal de Los Angeles.
+g) Lo dispuesto en los Artículos 4°, 41°, 42°, 43° y 44° del DFL No. 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones; en el Decreto Ley No. 1.305 de 1976, en los Decretos Supremos No. 397 de 1976 y No. 90 de 1990, ambos de Vivienda y Urbanismo y en la Resolución No. 1.050 de fecha 31.07.80 de Contraloría General de la República, dicto la siguiente:
+Resolución:
