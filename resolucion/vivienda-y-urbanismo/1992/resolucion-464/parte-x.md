@@ -1,0 +1,1 @@
+Fíjase en la X Región la siguiente distribución para 54 viviendas básicas, construidas en la comuna que se señala: Comuna de Paillaco Para atender a postulación individual, 43 unidades Para atender a postulación colectiva, 11 unidades Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
