@@ -1,0 +1,1 @@
+Artículo único.- Renuévase, por un período de tres (3) años, la designación de don Ramón Méndez Brignardello, como representante del Colegio de Arquitectos de Chile A.G., ante el Consejo de Monumentos Nacionales.
