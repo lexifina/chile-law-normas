@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, al ex diputado don Francisco Araya Zamora, una pensión mensual de cinco mil pesos ($ 5.000), de la que disfrutará sin perjuicio de la que actualmente percibe como jubilado por la Empresa de los Ferrocarriles del Estado.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem respectivo de pensiones del Presupuesto del Ministerio de Hacienda.
