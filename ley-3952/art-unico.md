@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Sara Arce, viuda del sarjento mayor de Ejército, don Oscar Torres, derecho a disfrutar de la pension de montepío militar correspondiente a dicho empleo."
