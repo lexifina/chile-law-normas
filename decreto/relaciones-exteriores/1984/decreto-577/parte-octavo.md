@@ -1,0 +1,1 @@
+Artículo octavo.- Sin perjuicio de lo dispuesto en los artículos sexto y séptimo precedentes, será obligación del beneficiario de la franquicia establecida en este reglamento, de devolver al Ministerio de Relaciones Exteriores la placa o distintivo dentro de un plazo máximo de 20 días a contar de la fecha en que cese en sus funciones en el país.
