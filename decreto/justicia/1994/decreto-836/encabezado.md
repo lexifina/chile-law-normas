@@ -1,0 +1,3 @@
+CONCEDE PERSONALDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION DE PROMOCION DEL DEPORTE AMATEUR COLO COLO", DE SANTIAGO
+Santiago, 31 de Mayo 1994.- Hoy se decretó lo que sigue:
+Núm. 836.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, la autorización otorgada por el Presidente del Club Social y Deportivo de Colo-Colo, y lo informado por el Sr. Intendente de la Región Metropolitana, por el Sr. Director General de Deportes y Recreación y por el Consejo de Defensa del Estado, Decreto:
