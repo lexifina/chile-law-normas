@@ -1,0 +1,1 @@
+Art. 2º: Los depósitos de bebidas alcohólicas para ser consumidas fuera del lugar de expendio o de sus dependencias tendrán un horario de funcionamiento de 08:00 a 24:00 horas, desde el 1 de marzo al 31 de diciembre y desde 1 de enero hasta el último día de febrero, de 8:00 a 1:00 hrs. del día siguiente.
