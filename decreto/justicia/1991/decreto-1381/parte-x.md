@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Concurso Nacional de Composiciones Inéditas de Cueca, Santa Cruz", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 1º de octubre de 1990 y 17 de octubre de 1991, otorgadas ante el Notario Público de Santa Cruz, don René Ernesto Pica Pemjean, la primera y ante el mismo, como Notario Público de Rancagua, la segunda.
