@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase en los Decretos de Hacienda No. 135, de 1983; 532, de 1984 y 224 de 1986, las expresiones "reexportación", "reexportados", y "Declaración de Reexportación", por "exportación", "exportados" y "Declaración de Exportación", respectivamente.
