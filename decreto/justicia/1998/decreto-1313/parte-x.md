@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Apoyo Empresarial'', la cual podrá usar indistintamente la sigla ''CAE'', con domicilio en la provincia de Arica, Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de abril y 29 de octubre de 1998, otorgadas ante el Notario Público de Arica, don Armando Sánchez Risi, y de Valparaíso, don Luis Enrique Fischer Yávar, respectivamente.
