@@ -1,0 +1,2 @@
+Agrégase el siguiente inciso al artículo 101 del Reglamento de Farmacias, Droguerías y Establecimientos Similares, aprobado por decreto N.o 2, de 5 de Enero de 1935, del Ministerio de Salubridad, Previsión y Asistencia Social:
+"No obstante, aquellas personas que cuenten con 6.o "Año de Escuela Primaria y que acrediten con "certificados de uno o más farmacéuticos haber trabajado "en farmacias durante cinco años, por lo menos, bajo su "responsabilidad antes del 1.o de Julio de 1952, podrán "optar a la calificación de "Aprendiz de Farmacia".
