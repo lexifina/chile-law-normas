@@ -1,0 +1,1 @@
+A contar del 1º de enero del año 2000, los buses y taxibuses, que presten servicios de transporte público de pasajeros de carácter urbano o rural no licitados, en la provincia de Santiago y las comunas de San Bernardo y Puente Alto, de las provincias de Maipo y Cordillera, respectivamente, deberán tener una antigüedad que no sea superior a 12 años.
