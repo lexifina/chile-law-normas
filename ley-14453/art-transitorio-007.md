@@ -1,1 +1,1 @@
-Artículo 7.o El Presidente de la República pondrá a disposición de las Universidades de Chile, Técnica del Estado y de Concepción las sumas necesarias para dar cumplimiento a los reajustes de las remuneraciones de sus empleados especificados en el artículo 25.o de la presente ley."
+Artículo 7°. El Presidente de la República pondrá a disposición de las Universidades de Chile, Técnica del Estado y de Concepción las sumas necesarias para dar cumplimiento a los reajustes de las remuneraciones de sus empleados especificados en el artículo 25° de la presente ley."
