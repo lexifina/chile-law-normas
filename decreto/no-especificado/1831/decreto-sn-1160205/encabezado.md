@@ -1,0 +1,2 @@
+INTENDENTE DE CONCEPCION.
+Santiago, Agosto 8 de 1831.
