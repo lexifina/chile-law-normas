@@ -23,6 +23,8 @@ Itata Talcahuano 86.55 432.7
 Leonidas Tapia Coronel 15.33 76.7
 III y IV Regiones
 San José Coquimbo 252.38 1,261.9
+Pesquera Playa Caldera 80 400
+Blanca S.A.
 Los desembarques que excedan los límites señalados o que no se destinen a las líneas de elaboración de producto de consumo humano directo, se considerarán como realizados, en contravención a la excepción prevista en el decreto exento Nº138 de 2000, antes individualizado, y por tanto, como captura efectuada en contravención a la veda biológica del recurso Jurel.
 3.- Para efectos de contabilizar y controlar el volumen total de materia prima que la planta procese por día, se considerará la sumatoria de los volúmenes físicos ingresados a ésta, en el período comprendido entre las 00:00 horas de un día y las 24 horas del mismo. No obstante lo anterior, cualquier desembarque que exceda el volumen diario permitido, sólo podrá ser ingresado si se informa previamente al Servicio Nacional de Pesca.
 Con todo, el volumen total ingresado a la planta semanalmente, no podrá ser superior al volumen resultante de multiplicar el límite de desembarque diario autorizado por cinco (5).
