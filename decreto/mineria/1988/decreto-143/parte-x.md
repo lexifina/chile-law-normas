@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 02 de Enero de 1989, la renuncia presentada por el Brigadier General don Fernando Alberto Hormazábal Gajardo, al cargo de Presidente Ejecutivo de la Corporación Nacional del Cobre de Chile, en el que fue designado por decreto supremo No. 08 de 04 de Febrero de 1988.
+2.- Desígnase, a contar desde el 02 de Enero de 1989, al señor Patricio Contesse González, (RUT. No.
+6.356.264-5), Ingeniero, en el cargo de Presidente Ejecutivo de la Corporación Nacional del Cobre de Chile, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
