@@ -1,0 +1,1 @@
+Artículo transitorio. - Respecto de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, el plazo señalado en el artículo transitorio anterior se entenderá prorrogado por noventa días, contados desde la publicación de este decreto en el "Diario Oficial".
