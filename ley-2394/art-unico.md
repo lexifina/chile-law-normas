@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se declara, por gracia, que el sarjento 1.° don David Guajardo, tiene derecho a gozar de los premios de constancia establecidos por lei de 1.° de Octubre de 1859, desde la promulgacion de la presente lei.
