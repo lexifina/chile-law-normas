@@ -1,0 +1,1 @@
+Artículo 62. Las solicitudes de inscripción y modificación, así como las actualizaciones, serán resueltas, sin ulterior recurso, en cada Región, por una comisión denominada Comisión del Registro de Obras Menores, presidida por el Secretario Regional e integrada a lo menos, por tres Directores Regionales.
