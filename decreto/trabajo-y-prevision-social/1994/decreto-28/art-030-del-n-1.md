@@ -1,0 +1,1 @@
+Artículo 30°.- El Jefe del Servicio de Bienestar será designado por el Jefe Superior de la Institución de conformidad a las disposiciones legales y reglamentarias vigentes, y será el secretario del Consejo Administrativo.
