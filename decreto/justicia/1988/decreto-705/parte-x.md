@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Servicio de Bienestar del Personal del Instituto de Educación Rural", que podrá usar la sigla "SERBIER", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 17 de agosto de 1987 y 04 de abril de 1988, otorgadas ante el Notario Público de Santiago, don Raúl Undurraga Laso.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
