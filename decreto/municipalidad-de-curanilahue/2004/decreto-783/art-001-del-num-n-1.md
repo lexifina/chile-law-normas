@@ -1,0 +1,1 @@
+Artículo 1º: La presente ordenanza crea el registro municipal de entidades receptoras de transferencias, en adelante el registro, y establece el procedimiento sobre subvenciones a personas jurídicas de carácter público o privado, sin fines de lucro, que colaboren directamente en el cumplimiento de las funciones municipales y su rol se ejecute dentro de la comuna.

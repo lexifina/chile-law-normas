@@ -1,0 +1,1 @@
+Artículo 19º: La Secretaría Comunal de Planificación, en conjunto con tres Concejales más una comisión técnica nominada por el Alcalde, evaluará las solicitudes de subvención en el mes de septiembre, para lo cual podrá pedir informe a la Dirección de Control Interno u otras Direcciones, según lo determine.
