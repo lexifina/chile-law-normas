@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 126, DE 1994, QUE APROBO EL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DE LA UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION DE VALPARAISO
+Núm. 77.- Santiago, 20 de agosto de 1998.- Visto: Los antecedentes adjuntos y lo dispuesto en las leyes Nºs. 11.764, artículo 134, 16.395, artículo 24, y 17.538, artículo único; D.S. Nº 28, de 1994 y D.S. Nº 126, de 1994, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social mediante su Ord. Nº 14.931 de 1998; y la facultad que me confiere el artículo 32 Nº 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
