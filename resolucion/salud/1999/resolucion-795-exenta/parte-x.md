@@ -1,4 +1,4 @@
-1º.- Autorízase el enriquecimiento de los productos alimenticios Choco Zucaritas, Zucaritas Muslixs, Corn Flakes, Ali Bran, Chokos, Choco Krispis y Froots Loops, cereales para el desayuno, en la forma que, respecto de cada uno de ellos, a continuación se indica.
+1º.- Autorízase el enriquecimiento de los productos alimenticios Choco Zucaritas, Zucaritas Muslix, Corn Flakes, All Bran, Chokos, Choco Krispis y Froots Loops, cereales para el desayuno, en la forma que, respecto de cada uno de ellos, a continuación se indica.
 Cereales para el desayuno Corn Flakes, Chokos, Choco Zucaritas, y Choco Krispis, por cada porción de 30 gramos.
 Vitamina A 120 mcgRE
 Vitamina C 15 mg.
