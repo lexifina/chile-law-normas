@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Libertador Capitán General Bernardo O'Higgins Riquelme" a la Escuela Básica E No. 1 de la comuna de Natales, provincia de Ultima Esperanza, XII Región de Magallanes y Antártica Chilena.
