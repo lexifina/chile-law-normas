@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Financiación del proyecto Centros de Gestión para la Agricultura Chilena, suscrito entre el Gobierno de la República de Chile y la Comunidad Europea el 11 de diciembre de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
