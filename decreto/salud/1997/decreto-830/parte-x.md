@@ -1,0 +1,3 @@
+1º.- Modifícase el decreto Nº 24 de 1997, del Ministerio de Salud, que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de mayo a diciembre de 1997, en la siguiente forma:
+1º.- Sustitúyese en su artículo 1º la frase "$34.509.080.160 (treinta y cuatro mil quinientos nueve millones, ochenta mil ciento sesenta pesos)." por la siguiente: "$34.719.430.360 (treinta y cuatro mil setecientos diecinueve millones cuatrocientos treinta mil trescientos sesenta pesos)."
+2º.- Sustitúyese en la letra a) de su artículo 2º la frase "$563 (quinientos sesenta y tres pesos)." por la siguiente: "$590 (quinientos noventa pesos)."
