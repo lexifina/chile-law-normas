@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Prorrógase por el término de un año i a contar desde la terminacion de la prórroga acordada por lei número 3,032, de 11 de Setiembre de 1915, la autorizacion concedida a la Municipalidad de La Serena para contratar el empréstito a que se refiere la lei número 2,905, de 22 de Julio de 1914.
