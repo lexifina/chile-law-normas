@@ -1,5 +1,4 @@
 ESTABLECE VALOR ADUANERO MINIMO A MERCANCIA QUE INDICA
-(Resolución)
 Núm. 5.180.- Del 09.11.88.- Vistos: El Oficio Reservado No. 399/371 de 09.11.88, del Ministerio de Hacienda, y Oficio No. 158, de 08.11.88, del Banco Central de Chile.
 Considerando:
 Que conforme a estudios realizados por la Comisión a que se refiere el Artículo 11 de la Ley No. 18.525.
