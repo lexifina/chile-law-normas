@@ -1,0 +1,1 @@
+Artículo 14. Si los empleados a que se refieren los dos artículos anteriores trabajan en forma permanente dentro del establecimiento del empleador, tendrán derecho a percibir el sueldo vital como remuneración mensual mínima.
