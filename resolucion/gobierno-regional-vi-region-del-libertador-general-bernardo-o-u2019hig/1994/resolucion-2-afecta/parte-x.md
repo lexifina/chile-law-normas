@@ -1,0 +1,3 @@
+1.- Promúlgase la Modificación Nº 1 efectuada al Plan Regulador Intercomunal de Rancagua, a que se refiere el considerando primero de la presente Resolución, que consta en el correspondiente Plano señalado como ZE-1.
+2.- Remítase copia autorizada de la presente Resolución, a la SEREMI de Vivienda y Urbanismo Sexta Región, a fin de que sea íntegramente publicada por una vez, en el Diario Oficial de la República de Chile.
+3.- Remítase el Plano original junto con un ejemplar del Diario Oficial, en que se hubiese publicado la Resolución Aprobatoria del Gobierno Regional a este último Organismo, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo de la Sexta Región y al Conservador de Bienes Raíces correspondiente.
