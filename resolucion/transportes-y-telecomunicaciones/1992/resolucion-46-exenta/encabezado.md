@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE LOS SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 46 exenta.- Santiago, Enero 16 de 1992.- Vistos y Considerando: El DFL No. 10, de 1981, de Telecomunicaciones, el Decreto del Interior No. 1.082, de 1971, la Resolución Exenta No. 586, de 1990, de esta Entidad, el acuerdo de Directorio No. 199/91, adoptado en sesión No. 21, del 18 de diciembre de 1991, que aprobó la emisión postal "Bicentenario del Fallecimiento de W.A. Mozart"; y en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución
