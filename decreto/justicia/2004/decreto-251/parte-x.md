@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la entidad denominada "Fundación de Jardines Infantiles y Navidad", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 748, de fecha 27 de septiembre de 1984, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Destínanse los bienes y el patrimonio de la entidad disuelta a la "Fundación de Señoras de Oficiales del Ejército de Chile", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 677, de 31 de agosto de 1984.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Intendente de la Región Metropolitana.
