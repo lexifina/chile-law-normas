@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Rita Elena Caballero Rojas, una pensión equivalente al 75% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínino para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
