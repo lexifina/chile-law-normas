@@ -1,0 +1,1 @@
+Artículo 1.- Lo dispuesto en esta ley no podrá, en ningún caso, significar despido del personal de las empresas eléctricas municipales, ni menoscabar las remuneraciones, beneficios y derechos en general, de que actualmente gocen los trabajadores de dichas empresas.
