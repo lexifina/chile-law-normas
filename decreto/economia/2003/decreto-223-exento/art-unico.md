@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1º inciso 1º del decreto exento Nº 1.126 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir los límites máximos de captura por armador para la unidad de pesquería Jurel Trachurus murphyi, en el área marítima de la I y II regiones, individualizada en la letra r) del artículo 2º de la ley Nº 19.713, correspondientes al año 2003, por los siguientes:
+VER DIARIO OFICIAL DE 27.03.2003, PAGINA 2
