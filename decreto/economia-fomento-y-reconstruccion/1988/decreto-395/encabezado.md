@@ -1,0 +1,6 @@
+ELIMINA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA DE LA CORPORACION DE FOMENTO DE LA PRODUCCION
+Núm. 395.- Santiago, 15 de Septiembre de 1988.- Visto: Artículos 1º y 3º del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; Decreto de Economía No. 213 de 1987; lo solicitado por la Corporación de Fomento de la Producción, en sus Oficios Ords. Nºs. 06713 y 07373 de 1988, y antecedentes que se acompañan.
+Considerando:
+Que, la Corporación de Fomento de la Producción, ha procedido a dar de baja el Automóvil Toyota, modelo 1600 Corolla, año 1983, autorizado entre otros, mediante Decreto de Economía No. 213 de 1987, para circular durante días Sábados en la tarde, Domingos y festivos, y ha solicitado a su vez, autorización para tres vehículos de su patrimonio asignados al cumplimiento de los servicios de la Vicepresidencia, Gerencia General y Gerencia de Finanzas de la Corporación, para circular en los días antes citados,
+Que, por la naturaleza propia de sus funciones, concurrencia a ceremonias o Actos Oficiales, realización de cometidos impostergables y por razones de seguridad y representatividad, requiere que estos vehículos sean liberados de la obligación de usar el disco distintivo,
+Decreto:
