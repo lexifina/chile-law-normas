@@ -1,0 +1,1 @@
+Revócase la resolución exenta Nº690 de 14 de julio de 1988, publicada en el Diario Oficial de 18 de agosto de 1988 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región.
