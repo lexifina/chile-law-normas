@@ -1,0 +1,1 @@
+Prorróguese por todo el año 1986 la vigencia del Decreto Alcaldicio N° 1 del 02 de Enero de 1985 Ordenanza Local sobre Derechos por concesiones, permisos y servicios de la I. Municipalidad de Curaco de Vélez, publicado en el Diario Oficial del 22 de Febrero de 1985.
