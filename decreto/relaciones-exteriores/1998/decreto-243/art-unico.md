@@ -1,0 +1,1 @@
+Artículo Unico.- Promúlganse las modificaciones al Convenio Constitutivo del Banco Interamericano de Desarrollo, dispuestas en la sección 1 de la Resolución 12/95, de la Asamblea de Gobernadores de dicho Banco; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
