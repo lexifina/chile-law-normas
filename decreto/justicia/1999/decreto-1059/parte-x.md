@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Corporación de Derecho Privado ''Centro de Ex-Alumnos Salesianos Pío X'', que podrá usar también el nombre ''Centro Pío X'' o ''Centro Ex-Alumnos Pío X'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 14 de julio de 1999, otorgada ante el Notario Público de Quilpué, don Carlos Montenegro Torres.
