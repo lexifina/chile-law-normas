@@ -1,0 +1,5 @@
+Artículo 34: Para los efectos del Registro debe entenderse por transferencia municipal:
+a) Las subvenciones a personas jurídicas, sin prestación recíproca en bienes y servicios.
+b) Todos los subsidios para el funcionamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a su realización, sea que estos recursos se asignen a través de fondos concursables o en virtud de leyes permanentes, o subsidios o subvenciones en áreas especiales, o contraprestaciones establecidas en estatutos especiales, y otras de similar naturaleza.
+Se incluyen entre las transferencias todas las subvenciones o aportes a que se refiere la letra g) del artículo 5º de la ley Nº 18.695, incluidas aquellas que se destinen a las actividades de educación, de salud o atención de menores y las que se efectúen a los Cuerpos de Bomberos.
+c) Las donaciones efectuadas en el marco del artículo octavo de la ley 18.985, donaciones con fines culturales, cuando la Municipalidad deba autorizar la donación en los términos exigidos por el Servicio de Impuestos Internos, para la utilización de algún beneficio tributario.

@@ -1,0 +1,9 @@
+Artículo 6: Para el otorgamiento de subvenciones, la institución receptora, deberá estar inscrita en El Registro Municipal de Personas Jurídicas Receptoras de Fondos Públicos que establecerá la Municipalidad en conformidad a lo dispuesto en la ley Nº 19.862 y su reglamento aprobado por decreto supremo (H) Nº 375 del año dos mil tres.
+Con tal objeto deberá presentar una solicitud a través de la Oficina de Partes del municipio, la que constará en una ficha que la Dirección de Desarrollo Comunitario (Dideco) proporciona y que deberá contener los siguientes antecedentes:
+a) Antecedentes de la institución: Nombre, domicilio, RUT, teléfono, fax, correo electrónico si lo tuviere, número de cuenta bancaria, copia del decreto que otorgó la personalidad jurídica, objetivos generales según sus estatutos y fuentes de financiamiento.
+b) Antecedentes del representante legal de la institución: Nombre, domicilio, RUT, teléfono, fax y correo electrónico si lo tuviere.
+c) Area a la cual se va a destinar la subvención:
+cultura, salud, protección medio ambiente o cualquier otra función municipal.
+d) Programa o proyecto específico a desarrollar con la subvención, indicando el nombre y una breve descripción del proyecto, objetivos específicos, costos y antecedentes sobre los beneficiarios, sus características socioeconómica y el número aproximado de beneficiarios de la comuna.
+e) Monto de la subvención solicitada, señalando el o los meses en que se desea recibir, no pudiendo ser más de tres cuotas en el año calendario, debiendo sí solicitarse la última cuota a más tardar al mes de octubre del año respectivo.
+f) Las instituciones regidas por la ley Nº 19.418 sobre Juntas de Vecinos y Organizaciones Comunitarias deberán dar además cumplimiento al artículo 27 de dicha ley, presentando un proyecto que contenga los objetivos, justificación y costos de las actividades.

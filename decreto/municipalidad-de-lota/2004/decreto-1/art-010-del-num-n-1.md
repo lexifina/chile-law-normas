@@ -1,0 +1,1 @@
+Artículo 10: Una vez evaluadas dichas solicitudes por las distintas direcciones señaladas en el artículo anterior, éstas serán presentadas por el Alcalde para el acuerdo del Concejo Municipal dentro del Proyecto de Presupuesto para el año siguiente.

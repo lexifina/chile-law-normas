@@ -1,0 +1,8 @@
+Artículo 8: Para estudiar y evaluar la entrega de subvenciones, se dará preferencia a aquellas instituciones que cumplan con todas las bases de postulación y que se ajusten a los siguientes criterios de selección:
+a) Favorecer el desarrollo de programas o proyectos específicos que se orienten al desarrollo social por sobre aquellas que privilegian la asistencia social.
+b) Preferir los programas con menor costo de operación, de cobertura masiva, de carácter preventivo y en los cuales el costo por beneficiario sea menor.
+c) Privilegiar aquellas instituciones que aporten recursos propios o busquen otras fuentes de financiamiento para el desarrollo del proyecto postulado, de manera que la subvención solicitada sea complementaria a los recursos existentes, sean estos propios o de terceros no municipales.
+d) Considerar previamente la experiencia en el quehacer comunal, es decir, aquellas instituciones u organizaciones que tengan presencia y funcionamiento local.
+e) Considerar aquellas iniciativas que signifiquen una continuidad, respecto de los trabajos ya realizados o presenten fórmulas de auto-sustento en el tiempo, prefiriendo aquellas propuestas que se orienten a superar progresivamente la dependencia de la subvención municipal.
+f) Que la gestión de la entidad constituya un beneficio para los vecinos de la comuna de Lota, lo cual se analizará en relación con la cobertura de beneficiarios de la comuna y el nivel socioeconómico de los mismos.
+Los criterios anteriormente señalados serán sólo orientadores y no obligan a la Municipalidad en la selección de los proyectos presentados.
