@@ -23,7 +23,7 @@ de junio 7-8 9-0 1-2 3-4 5-6
 28 de junio
 al 02 de
 julio Feriado 3-4 5-6 9-0 1-2
-05 al 08
+05 al 09
 de julio 3-4 5-6 7-8 9-0 1-2
 12 al 16
 de julio 5-6 7-8 9-0 1-2 3-4
