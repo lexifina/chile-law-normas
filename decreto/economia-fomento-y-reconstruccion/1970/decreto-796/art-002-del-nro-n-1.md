@@ -1,0 +1,3 @@
+Artículo 2º.- Los postulantes de provincia deberán indicar en la solicitud presentada al respectivo Gobernador la fecha que proponen para que la Comisión los califique, fecha que deberá ser considerada por ésta y comunicada al interesado.
+Si el postulante omite la proposición de fecha para su calificación, quedará obligado a asistir en la fecha que la Comisión determine.
+La no asistencia del postulante en la fecha fijada para su calificación, significará informe desfavorable de la Comisión, salvo que la inasistencia se deba a motivo justificado aceptado por ésta, en cuyo caso se fijará nueva fecha, la que el postulante estará obligado a aceptar.
