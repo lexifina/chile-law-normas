@@ -1,4 +1,3 @@
-ARTICULO 19 B.- Los fondos mutuos de menor diversificación deberán incorporar en su denominación la frase "fondo mutuo de menor diversificación.".
-El contrato de suscripción de cuotas de este tipo de fondos deberá contener información respecto a la característica fundamental de los mismos, esto es, su política de inversiones de menor diversificación.
-Además, deberán incluir las condiciones que, en virtud de lo señalado en el artículo 13 bis del decreto ley Nº 1.328 de 1976, y en el artículo 31 del presente Reglamento, se establezcan en los rescates de cuotas que, individualmente considerados, representen montos significativos diarios, en relación con el valor del patrimonio del fondo.
-Asimismo, cualquier publicidad que se haga sobre este tipo de fondos deberá indicarse, en forma destacada, las características esenciales tanto respecto de su política de inversiones, como aquellos rescates considerados de montos significativos, sistemas de rescates, plazos y formas de pago, en su caso.
+ARTICULO 19 B.- Los fondos mutuos dirigidos a inversionistas calificados deberán expresar en su reglamento interno y en el texto de los contratos de suscripción de cuotas, que se trata de fondos dirigidos a tales inversionistas.
+INCISO ELIMINADO
+Asimismo, cualquier publicidad que se haga sobre este tipo de fondos deberá indicar, en forma destacada, que la oferta de este tipo de fondos está dirigida a inversionistas calificados.
