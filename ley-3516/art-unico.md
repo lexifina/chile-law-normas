@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la cantidad de trescientos mil pesos ($300,000), en la atencion de los gastos que demanden la traslacion i alimentacion de los obreros desocupados con motivo de la paralizacion de las salitreras.
