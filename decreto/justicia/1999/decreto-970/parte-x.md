@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Campo La Titán'' con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de julio de 1998, y 10 de agosto de 1999, otorgadas ante los Notarios Públicos de Antofagasta, doña Elvira Mary Brady Roche, y de Valparaíso, doña María Ester Astorga Lagos, respectivamente.
