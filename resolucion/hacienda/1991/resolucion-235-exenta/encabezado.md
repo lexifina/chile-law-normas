@@ -1,0 +1,8 @@
+DELEGA EN FUNCIONARIO QUE INDICA LA FACULTAD DE FIRMAR LOS DOCUMENTOS QUE SEÑALA
+Iquique, 18 de Noviembre de 1991.- Hoy se ha resuelto lo que sigue:
+Núm. 235 exenta.- Vistos: Lo dispuesto en el artículo 6° letra B) N° 7 del Código Tributario, en el artículo 20 de la Ley Orgánica del Servicio de Impuestos Internos y en la resolución N° Ex 3.482 de fecha 14 de Noviembre de 1991 del Director del Servicio, y Considerando:
+1°.- Que, los artículos 6° letra B) N° 7 del Código Tributario y 20 de la Ley Orgánica del Servicio de Impuestos Internos, facultan a los Directores Regionales para autorizar a funcionarios de su dependencia, para resolver determinadas materias o para hacer uso de alguna de sus atribuciones, debiendo obrar para los efectos de acuerdo a las instrucciones impartidas por el Director;
+2°.- Que, la resolución N° Ex. 3.482 de fecha 14.11.91 del Director del Servicio, me autoriza para delegar en el Jefe de la Unidad del Servicio de Arica, la facultad de firmar los actos sobre las materias específicas que se indicarán en la parte dispositiva;
+3°.- Que, se estima necesario dictar la resolución para delegar en el Jefe de Unidad de Arica la facultad de firmar los actos que se mencionarán, con el objeto de descentralizar la gestión del Servicio en esta I Región y de facilitar los trámites a los contribuyentes y organismos publicos domiciliados en la ciudad de Arica, todo ello en concordancia, además, con la política de descentralización administrativa que impulsa el Supremo Gobierno, y
+Teniendo presente lo establecido en el inciso final del artículo 43 de la Ley N° 18.575, sobre Bases Generales de la Administración del Estado,
+Resuelvo:
