@@ -1,0 +1,4 @@
+AUTORIZA CAMPAÑA PROMOCIONAL
+Núm. 99 exenta.- Santiago, 4 de noviembre de 2004.
+Vistos y considerando: El D.F.L. Nº 10, de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de promocionar los servicios postales que presta la Empresa de Correos de Chile; el acuerdo Nº 162/2004, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Décimo Cuarta Ordinaria, de fecha 8 de octubre de 2004, que aprobó la campaña promocional y de registro para pequeñas y medianas empresas; la resolución Nº 520, de 1996, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la resolución Nº 1, de 2002 y la resolución exenta Nº 20, de 2001, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
