@@ -1,0 +1,1 @@
+Artículo 31°.- Una vez autorizada debidamente, la licencia médica constituye un documento oficial que justifica la ausencia del trabajador a sus labores y le da derecho a percibir el subsidio o remuneración que corresponde, según el caso.
