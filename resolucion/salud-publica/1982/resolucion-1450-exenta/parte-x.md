@@ -142,7 +142,7 @@ Duraznos, Cerezas, Ciruelas 10
 Papas 0.2
 Zanahorias 2
 13.- CARBOFURANO
-Residuo: Carbofurano y 3-Hifroxicarbofurano expresado como carbofurano.
+Residuo: Carbofurano y 3-Hidroxicarbofurano expresado como carbofurano.
 Leche 0.05 (*)
 Canales 0.05 (*)
 Grasa animal 0.05 (*)
@@ -182,8 +182,7 @@ Tomates 1
 Uvas, Ciruelas, Manzanas 3
 Porotos 0.5
 16.- CLORFENVINFOS
-Residuos: La suma de alpha- y beta-clorofenvinfos.
-Leche y productos lácteos (grasa) 0.2
+Residuos: La suma de alpha- y beta-clorfenvinfos. Leche y productos lácteos (grasa) 0.2
 Canales (grasa) 0.2
 Trigo, Arroz 0.05
 Tomates 0.1
@@ -240,7 +239,8 @@ Canales de caprino, ovino y
 porcino (grasa) 0.5
 Carne de aves (grasa) 1
 Huevos 0.05
-22.- CYHEXATIN (Sin: Estannato de Triciclohexilhidróxido) Residuo: Hidróxido de triciclohexilestaño, excluidos los productos de degradación orgánica y el estaño inorgánico.
+22.- CYHEXATIN (Sin: Estannato de Triciclohexilhidróxido)
+Residuo: Hidróxido de triciclohexilestaño, excluidos los productos de degradación orgánica y el estaño inorgánico.
 Leche y productos lácteos (grasa) 0.05
 Canales 0.2
 Frutos cítricos 2
@@ -294,8 +294,7 @@ Frutos cítricos 0.7
 Duraznos 0.7
 Trigo y semilla girasol 0.1
 Aceite oliva 2
-28.- DICLORAN (Sin: 2,6-dicloro-4-nitrobenzenoamina)
-Residuo: 2,6 dicloro-4-nitroanilina.
+28.- DICLORAN (Sin: 2,6-dicloro-4-nitrobenzenoamina) Residuo: 2,6 dicloro-4-nitroanilina.
 Ciruelas, Uvas 10
 Lechugas 10
 Duraznos, Cerezas 15
@@ -709,7 +708,7 @@ Cuando no se especifica su origen se entenderá referido a ovinos, porcinos, cap
 3º.- Estas normas no son aplicables al comercio exterior de alimentos, el cual se regirá por las condiciones que en la materia acuerden el exportador nacional y el importador extranjero.
 4º.- Las infracciones a las disposiciones de la presente resolución serán sancionadas por los Servicios de Salud en cuyo territorio se hayan cometido, previa instrucción del respectivo sumario, en conformidad con lo establecido en el Libro Décimo del Código Sanitario.
 5º.- La presente resolución entrará en vigencia en los plazos que a continuación se señalan, todos ellos contados desde la fecha de su publicación en el Diario Oficial.
-a) Dos años para la leche y derivados lácteos, tratándose de pesticidas clorados (DDT, HCH, Metoxicloro, Aldrín, Dieldrín, Clordano, Lindano, Heptacloro, Endrín).
+a) Tres años para la leche y derivados lácteos, tratándose de pesticidas clorados (DDT, Heptacloro, Aldrín, Dieldrín, Clordano, Lindano, Endrín).
 b) Cinco años para la carne de reses y productos cárneos, tratándose de los pesticidas indicados en la letra a).
 c) Un año para la carne de ave, tratándose de los pesticidas indicados en la letra a).
 d) Un año para todos los alimentos, tratándose de pesticidas no clorados.
