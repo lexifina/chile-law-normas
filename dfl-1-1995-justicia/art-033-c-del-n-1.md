@@ -1,0 +1,1 @@
+Artículo 33 C.- De oficio o a petición del interesado, durante el desarrollo del juicio, o incluso una vez que éste hubiere finalizado, si las circunstancias de peligro se mantienen, el Ministerio Público o el tribunal otorgarán protección policial a quien la necesite, de conformidad a lo prevenido en el artículo 308 del Código Procesal Penal.
