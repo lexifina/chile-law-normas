@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese en el Diario Oficial e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE.- José Piñera.- Alejandro Medina.
