@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno del Reino de Dinamarca y su Anexo, suscrito el 27 de junio de 2001; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
