@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el acueducto "de Amolanas", situado en el curso superior del río Copiapó, que consta de 13 arcos de piedra canteada y tiene una longitud de 80 metros, ubicado en la III Región de Atacama.
