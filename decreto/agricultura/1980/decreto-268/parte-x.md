@@ -1,0 +1,4 @@
+1º.- Apruébase el Convenio celebrado entre la oficina de Planificación Agrícola y la Pontificia Universidad Católica de Chile, con fecha 28 de Agosto de 1980, en virtud del cual aquella encomienda a ésta la ejecución del estudio denominado "Información Básica para un nuevo Sistema de Crédito a Pequeños Productores Agrícolas", Segunda Parte.
+2º.- El precio del estudio indicado es el equivalente en moneda nacional a US$ 137.600 (ciento treinta y siete mil seiscientos dólares norteamericanos), que se pagarán en la forma y oportunidades señaladas en la cláusula 3.1 del referido Convenio.
+3º.- El plazo para ejecutar el estudio mencionado, será de ciento cinco días a contar de la fecha de la total tramitación del presente decreto.
+4º.- El equivalente en moneda nacional a US$ 137.600, se imputa al subtitulo 22, ítem 18, del Presupuesto de la Oficina de Planificación Agrícola correspondiente al año 1980.
