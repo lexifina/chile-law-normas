@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Marcos Felipe Vicencio Ramos, RUT 11.929.884-9, profesional grado 11º EU, a contrata, para que ejerza la función de abogado del Servicio de Tesorerías a contar del 10 de noviembre de 2003, con jurisdicción en todas las comunas de la III Región.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la III Región.
