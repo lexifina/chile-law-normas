@@ -1,0 +1,1 @@
+Apruébase la Ordenanza Local sobre Extracción de Aridos, estableciéndose sus objetivos, ámbito de aplicación, forma de autorización, procedimiento de solicitudes de permisos y su otorgamiento, derechos por concepto de extracción y procedimiento de cobro.
