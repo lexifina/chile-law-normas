@@ -1,0 +1,2 @@
+INCLUYE EN LAS DISPOSICIONES DE LA LEY N° 10,223 (ESTATUTO MEDICO) A LOS SERVICIOS DE ASISTENCIA PUBLICA MUNICIPALES DE ÑUÑOA Y PROVIDENCIA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente Proyecto de ley:
