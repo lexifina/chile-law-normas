@@ -1,0 +1,10 @@
+CONTRALORIA GENERAL DE LA REPUBLICA CHILE
+Departamento Jurídico
+Cursa con alcance el decreto Nº 602, de 1971, del Ministerio de Salud Pública
+Nº 65.473.- Santiago, 16 de Septiembre de 1971.
+Esta Contraloría General ha dado curso al decreto del rubro, mediante el cual se crean Consejos Locales de Salud, derogándose el decreto Nº 250, de 1967, del Ministerio de Salud Pública, que reglaba esta materia, por cuanto estima que sus normas se conforman con las facultades que otorgan al Presidente de la República los artículos 71 y 72, Nº 2, de la Constitución Política, y con las otras disposiciones que se mencionan como fundamento del mismo decreto.
+Con todo, y en relación con las funciones previstas para dichos Consejos en el documento en examen y, en especial, con lo establecido en los artículos 6º y 9º en orden a que los Consejos Paritarios a que aluden esos preceptos son responsables directos del cumplimiento de las "funciones y atribuciones" asignadas a los Consejos Locales de Salud y deben "contribuir a la elaboración de los programas de salud", es oportuno, a juicio de esta Contraloría General, hacer presente que ello no puede entenderse sino en el sentido que los referidos Consejos han de actuar como meros órganos asesores o consultivos, sin que, por ende, pudiera estimarse que aquellas normas permitirían desarrollar funciones de carácter decisorio o ejecutivo, las que son privativas de las reparticiones públicas que deben crearse mediante una ley.
+Por otra parte, cabe notar que la referencia que se hace en la parte considerativa del decreto de la suma al inciso 4º del Nº 14 del artículo 10 de la Constitución Política no es exacta, por cuanto de acuerdo con la numeración que tiene el articulado de la Carta Fundamental en virtud de las reformas constitucionales recientemente aprobadas, procede citar, en lugar del precepto mencionado, el inciso 5º del Nº 16 de ese artículo 10.
+Con los alcances indicados, se da curso al decreto de la referencia.
+Dios guarde a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro de Salud Pública Presente.
