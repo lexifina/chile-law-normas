@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a cada una de las siguientes personas: Miguel Angel Fernández Parada, Rut. 10.401.217-5; Estrella del Carmen Novoa Novoa, Rut. 6.004.366-3, una pensión equivalente al 75% de un ingreso mínimo mensual.
