@@ -1,0 +1,2 @@
+DEJA SIN EFECTO DECRETO N° 267, DE 1990
+Núm. 337.- Santiago, 7 de Abril de 1994.
