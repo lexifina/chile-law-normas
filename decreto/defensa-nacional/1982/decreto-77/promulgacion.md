@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones.- AUGUSTO PINOCHET UGARTE.- Washington Carrasco, Ministro de Defensa Nacional.
