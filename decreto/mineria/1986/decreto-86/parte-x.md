@@ -1,0 +1,3 @@
+1º Desígnase, a contar desde el 01 de octubre 1986, a don Pedro Danus Vásquez, RUT Nº 4.188.805-9, actual profesional grado 6º de la E.U.S. de la Secretaría y Administración General del Ministerio de Minería, en el cargo de Secretario Regional Ministerial de Minería de la I Región, grado 5º de la E.U.S., del escalafón de Directivos de la Secretaría y Administración General del Ministerio de Minería, con sede en Iquique.
+2º Impútese el gasto correspondiente al subtítulo 21, Item 01, asig. 001, del presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
+3º El funcionario antes individualizado deberá rendir fianza en el cumplimiento de sus funciones.
