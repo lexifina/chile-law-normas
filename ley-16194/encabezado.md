@@ -1,0 +1,4 @@
+LEY NUM. 16.194
+CONCEDE PENSION, POR GRACIA, A DOÑA JULIA MONTERO VIUDA DE VALENZUELA-LLANOS Y A DOÑA JULIA VALENZUELA-LLANOS MONTERO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
