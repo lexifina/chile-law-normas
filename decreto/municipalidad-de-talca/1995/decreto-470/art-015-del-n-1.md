@@ -1,0 +1,2 @@
+Artículo 15°: La Municipalidad o su Concesionario retirará la basura domiciliaria doméstica, entendiéndose por tal, la que resulta de la permanencia de las personas en locales habitados, como los residuos de la vida casera y los productos de aseo de los locales.
+Igualmente, retirará residuos provenientes, de los establecimientos comerciales o industriales que no excedan de 200 litros diarios, de acuerdo a procedimientos ya establecidos con el Concesionario que cumple estas funciones.

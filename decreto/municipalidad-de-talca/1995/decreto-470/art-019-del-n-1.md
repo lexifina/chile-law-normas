@@ -1,0 +1,1 @@
+Artículo 19°: Se prohíbe depositar en los recipientes de basura materiales peligrosos, sean éstos explosivos, tóxicos, infecciosos, contaminados, corrosivos o cortantes, incurriendo en sanciones quienes contravengan estas disposiciones, sin perjuicio de las acciones legales a que haya lugar por terceras personas afectadas o perjudicadas con esta acción.

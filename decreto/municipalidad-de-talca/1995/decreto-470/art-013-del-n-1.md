@@ -1,0 +1,1 @@
+Artículo 13°: Los terminales de locomoción colectiva, deberán disponer de receptáculos para basura, de las características señaladas en el Capítulo III y mantener barrido y aseado el sector correspondiente.

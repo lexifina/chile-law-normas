@@ -1,0 +1,1 @@
+Artículo 25°: El personal municipal procederá a retirar junto con la basura, todos los receptá culos para desecho que no cumplan con las exigencias de esta Ordenanza, cursándose el denuncio correspondiente.

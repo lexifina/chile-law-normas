@@ -1,0 +1,1 @@
+Artículo 34°: Los despejes de ramas que necesiten realizar las Empresas de Servicios Públicos para mantener sus líneas aéreas, deben ser autorizadas previamente por la Dirección y supervisadas por un Inspector Municipal destinado para ello. El retiro de las ramas podadas deber realizarse en el mismo día en que se efectúe el trabajo.

@@ -1,0 +1,1 @@
+Artículo 40°: Es la obligación de cada vecino, cuidar de los árboles ubicados frente a sus domicilios, teniendo el deber y la obligación de avisar a la Dirección de Carabineros, de cualquier daño que terceras personas les causaren.
