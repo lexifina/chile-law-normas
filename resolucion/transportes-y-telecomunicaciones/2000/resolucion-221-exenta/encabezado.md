@@ -1,0 +1,4 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA EN CIUDADES QUE INDICA
+(Resolución)
+Núm. 221 exenta.- Concepción, 27 de abril de 2000.- Visto: El artículo 3º de la ley Nº 18.696; la resolución Nº 36/91, complementada por la resolución Nº 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los oficios Nº 198/28.02.2000 de la I. Municipalidad de Mulchén; Nº 858/02.11.1999 de la I. Municipalidad de Chillán Viejo; Nº(s) 4453/20.12.1999, 10/04.01.2000, 582/15.03.2000 y 665/29.03.2000, todos de la I. Municipalidad de Chillán: Nº 40/14.01.2000 de la I. Municipalidad de Coronel; Nº 289/03.03.2000 de la Segunda Comisaría de Carabineros de Mulchén; Nº(s) 651/15.06.1999, 1383/15.12.1999, 46/12.01.2000, 1.078/27.09.1999 y 78/19.01.2000, todos de la Prefectura de Carabineros de Ñuble Nº 17; y Nº 2.153/20.12.1999 de la Prefectura de Carabineros de Concepción Nº 18,
+R e s u e l v o:
