@@ -1,0 +1,4 @@
+Artículo único.- Decláranse Monumentos Históricos los inmuebles que se señalan a continuación, ubicados en la III Región de Atacama:
+-Establecimiento Metalurgista de Viña del Cerro, situado en la margen derecha del Valle de Copiapó, a 85 Kms. de la ciudad de Copiapó, en las coordenadas geográficas 27° 55' L.S. y 70° 03' L.O. y a 1.200 mts. de altitud.
+-Palacio incaico de La Puerta con sus estructuras adyacentes, compuesto de tres unidades de construcciones, situado en la margen Oeste del río Copiapó, a 67 Kms. de la ciudad de Copiapó, en las coordenadas geográficas 27° 47' L.S. y 70° 08' L.O. y a 1.000 mts. de altitud, y
+-Pucará de Punta Brava, situado en el cono de deyección de la Quebrada del mismo nombre en el cordón de cerros que lo componen por el Norte, a 61 Kms. de la ciudad de Copiapó, en las coordenadas geográficas 27° 46' L.S. y 70° 10' L.O.
