@@ -1,0 +1,4 @@
+LEY NUM. 14,462
+ABONA, POR GRACIA, PARA TODOS LOS EFECTOS LEGALES, EN LA HOJA DE SERVICIOS DE DON JOSE ANGEL ROMERO BUSTOS EL TIEMPO SERVIDO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
