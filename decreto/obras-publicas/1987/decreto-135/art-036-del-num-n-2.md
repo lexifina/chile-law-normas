@@ -1,0 +1,3 @@
+ART. 36 Responsabilidad, cuidado de las obras y riesgos
+El contratista será responsable por el cuidado de las obras desde su iniciación hasta la recepción provisional del total de ellas. Asimismo, responderá por los daños que pudiera ocasionar a terceros y por aquellos que pudieren producirse en las obras, por cualquier causal, salvo caso fortuito o de fuerza mayor, debiendo repararlos, para dejarlos en buenas condiciones, de acuerdo a las especificaciones e instrucciones entregadas por la Dirección.
+Sin perjuicio de lo anterior, en las bases administrativas especiales se podrá exigir al contratista pólizas de seguro contra accidentes del tránsito u otros derivados de la ejecución de la obra.

@@ -1,0 +1,3 @@
+ART. 9 Exigencias para los proyectistas de la obra
+Si la Dirección lo estima necesario, podrá exigir en las bases administrativas especiales, que los proyectistas de la obra se encuentren inscritos en el Registro de Consultores del Ministerio de Obras Públicas, en una determinada especialidad y categoría del área correspondiente.
+Sin embargo, no se permitirá la participación de un mismo proyectista en más de un proyecto presentado en la licitación por los contratistas. De ser así, se aplicará lo establecido en el Art. 14.4 f), de estas bases administrativas generales, a las ofertas comprometidas.

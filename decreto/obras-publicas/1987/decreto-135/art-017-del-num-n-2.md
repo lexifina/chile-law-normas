@@ -1,0 +1,3 @@
+ART. 17 Valor del contrato
+El valor del contrato incluye todo gasto que irrogue su cumplimiento, sea directo, indirecto o a causa de él, hasta su liquidación final, comprendiendo toda clase de impuestos, derechos, tasas, permisos u otros, siempre que se generen con motivo de la ejecución de las obras contratadas.
+En el valor del contrato se considerarán incluidos el costo del proyecto y el de las obras accesorias. En consecuencia, el contratista deberá contemplar en el valor de su oferta, las instalaciones de cualquier tipo, tales como: las de faena, apertura de pozos para áridos, el agotamiento en excavaciones, para hormigonar y otros.
