@@ -1,0 +1,81 @@
+1°.- Autorízase la circulación en días sábados en la tarde, domingos y festivos, de los vehículos cuyas características se indican a continuación, pertenecientes a la dotación del Servicio de Salud Metropolitano Sur Oriente:
+- Tipo de Vehículo: Camioneta
+- Marca: Toyota
+- Modelo: HI-LUX
+- Motor N°: 2539059
+- Placa Unica: CR.2424
+- Inscripción R.V.M. N°: CR.2424-K
+- Año: 1982
+- Rol DAE: 18858
+- Tipo de Vehículo: Camioneta
+- Marca: Toyota
+- Modelo: HI-LUX
+- Motor N°: 2544668
+- Placa Unica: CR.2519
+- Inscripción R.V.M. N°: CR.2519-K
+- Año: 1982
+- Rol DAE: 18861
+- Tipo de Vehículo: Camioneta
+- Marca: Toyota
+- Modelo: HI-LUX
+- Motor N°: 2538093
+- Placa Unica: CR.2520
+- Inscripción R.V.M. N°: CR.2520-3
+- Año: 1982
+- Rol DAE: 18859
+- Tipo de Vehículo: Camioneta
+- Marca: Toyota
+- Modelo: HI-LUX
+- Motor N°: 2092662
+- Placa Unica: CR.5468
+- Inscripción R.V.M. N°: CR.5468-8
+- Año: 1982
+- Rol DAE: 18862
+- Tipo de Vehículo: Camión
+- Marca: Ford
+- Modelo: F-350-D
+- Motor N°: 92284249
+- Placa Unica: AV.5337
+- Inscripción R.V.M. N°: AV.5337-6
+- Año: 1967
+- Rol DAE: 5746
+- Tipo de Vehículo: Camioneta doble cabina
+- Marca: Toyota
+- Modelo: HI-LUX RN 40
+- Motor N°: 2544153
+- Placa Unica: CR.3958
+- Inscripción R.V.M. N°: CR.3958-1
+- Año: 1982
+- Rol DAE: 18860
+- Tipo de Vehículo: Station Wagon
+- Marca: Suzuki
+- Modelo: ST-90 VA
+- Motor N°: 319409
+- Placa Unica: CR.3992
+- Inscripción R.V.M. N°: CR.3992-1
+- Año: 1984
+- Rol DAE: 19421
+- Tipo de Vehículo: Station Wagon
+- Marca: Daihatsu
+- Modelo: Charade G-20
+- Motor N°: 1115620
+- Placa Unica: CR.3991
+- Inscripción R.V.M. N°: CR.3991-3
+- Año: 1983
+- Rol DAE: 19160
+- Tipo de Vehículo: Automóvil
+- Marca: Volkswagen
+- Modelo: V-102 Brasilia
+- Motor N°: BA077905
+- Placa Unica: CR.2517
+- Inscripción R.V.M. N°: CR.2517-3
+- Año: 1974
+- Rol DAE: 12351
+- Tipo de Vehículo: Automóvil
+- Marca: Volkswagen
+- Modelo: V-102 Brasilia
+- Motor N°: BA078009
+- Placa Unica: CR.2518
+- Inscripción R.V.M. N°: CR.2518-1
+- Año: 1974
+- Rol DAE: 12356
