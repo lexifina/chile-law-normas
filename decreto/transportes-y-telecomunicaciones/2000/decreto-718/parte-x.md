@@ -1,0 +1,10 @@
+1.- Modifícase la concesión de servicio público telefónico otorgada a la empresa Comunicación y Telefonía Rural S.A., RUT Nº 96.756.060-K, con domicilio en Avda. Vitacura Nº 2771, oficina 405 B, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para:
+2.1 Eliminar las localidades adicionales de Cruce Empedrado, Los Pellines y Putú, todas de la comuna de Constitución, provincia de Talca.
+2.2 Conectar teléfonos públicos y líneas de abonado a la red pública telefónica mediante medios propios y/o de terceros.
+2.3 Eliminar el centro de conmutación Talca, autorizado mediante decreto supremo Nº 78 de 1997, del Ministerio de Transportes y Telecomunicaciones.
+2.4 Eliminar todos los sistemas de transmisión autorizados en el punto 2 del decreto supremo Nº 78 de 1997, del Ministerio de Transportes y Telecomunicaciones.
+La presente modificación no disminuye las prestaciones de servicios en las localidades especificadas en las bases específicas del Proyecto Talca, código 962038, del concurso del programa de Proyectos Subsidiables del Fondo de Desarrollo de las Telecomunicaciones del año 1996.
+3. Apruébase el proyecto técnico base de la solicitud, presentado por la concesionaria, en lo concerniente a los sistemas y equipos de telecomunicaciones que se instalarán, operarán y explotarán, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+4. Asimismo, el plazo para iniciar la construcción de las obras, para su término y el plazo para iniciar el servicio serán los indicados en el decreto supremo Nº 78 de 1997, contados desde la publicación del presente decreto.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que se sean aplicables.
