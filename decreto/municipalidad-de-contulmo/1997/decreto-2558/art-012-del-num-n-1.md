@@ -1,0 +1,1 @@
+Artículo 12º: En el caso de los establecimientos comerciales y negocios gravados con patente a que se refiere el artículo 23º de la Ley de Rentas, los valores se podrán enterar anual o semestralmente conjuntamente con el pago de la patente, quedando éstos impedidos de optar a las exenciones establecidas en el artículo 3º de la presente ordenanza.
