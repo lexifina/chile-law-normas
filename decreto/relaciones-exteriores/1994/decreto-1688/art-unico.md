@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos para el Establecimiento de la Comisión Binacional Permanente, adoptado por Cambio de Notas de fecha 14 de Octubre de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
