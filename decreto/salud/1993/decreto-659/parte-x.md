@@ -1,2 +1,0 @@
-1°.- Modifícase el decreto supremo N° 338 de 1989, de este Ministerio de Salud que dispone la vacunación obligatoria contra enfermedades inmunoprevenibles a la población infantil del país, introduciendo la vacunación S.R.P. (sarampión-rubeola-parotiditis) en el primer Año Básico y postergando para el 2° Año Básico la vacunación con Toxoide-Diftérico-Tetánico, que en la actualidad se otorga a los seis años. Se elimina además, la vacuna Sarampión Rubeola de 4° año básico.
-2° Esta modificación comenzará a regir a contar del 1° de Abril de 1993.
