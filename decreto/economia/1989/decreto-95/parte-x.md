@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar desde el 01 de Abril de 1989, la renuncia voluntaria presentada por D. Kamel Lahsen Robres (RUT 7.433.963-8), Ingeniero Civil Industrial, al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la II Región, Antofagasta, grado 5° eus., del Escalafón Directivos de Secretarios Regionales Ministeriales de Economía, dispuesto por Decreto No. 190 de 1987.
+Déjase constancia que el Sr. Lahsen R., no se encuentra sometido a sumario administrativo ni a investigación sumaria en trámite.
