@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Laodicea Pentecostal", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de julio de 1984 y 13 de agosto de 1986, otorgadas ante los Notarios Públicos de Concepción, don Enrique Herrera Silva y don Manuel Córdova Navarrete, suplente de don Humberto Enríquez Frödden, respectivamente.
