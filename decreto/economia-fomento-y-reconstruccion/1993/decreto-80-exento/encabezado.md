@@ -1,0 +1,4 @@
+DEROGA N°S. 2, 3 Y 4 DEL DECRETO EXENTO N° 52, DE 1993 y AUTORIZA CIRCULACION DE VEHICULO QUE SEÑALA Núm 80 exento.- Santiago, 18 de Mayo de 1993.
+Visto: Lo dispuesto en los artículos 1° y 3° del decreto ley 799, de 1974, el número 5) del artículo 1° del decreto supremo N° 1.407, de 1991, del Ministerio del Interior, la resolución N° 55, de 1992, de la Contraloría General de la República y el decreto exento N° 52, de 1993, del Ministerio de Economía, Fomento y Reconstrucción,
+Considerando Que, mediante el decreto exento N° 52, de 29 de marzo de 1993, se autorizó la circulación durante los días, sábados, domingos y festivos de un vehículo de propiedad del Servicio Nacional del Consumidor y se le eximió de la obligación del uso del disco distintivo fiscal, asignándosele erróneamente para el uso del Jefe de Gabinete del señor Director y del Departamento Jurídico del señalado Servicio, siendo que estará destinado a labores en terreno propias de éste.
+Decreto
