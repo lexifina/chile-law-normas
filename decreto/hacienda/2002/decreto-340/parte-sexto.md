@@ -1,0 +1,1 @@
+Artículo sexto: En la eventualidad que los documentos señalados en el artículo anterior deban ser firmados en Suecia, autorízase al Embajador de la República de Chile en ese país o al Encargado de Negocios Ad Interin que lo reemplace para que, en representación del Contralor General de la República y a su pedido, proceda a la refrendación correspondiente.
