@@ -1,0 +1,2 @@
+Art. 39. El plazo de 90 días mencionado en el Art. 17 transitorio de la Ley deba contarse desde la fecha de la constitución de la Comisión Mixta respectiva.
+En caso de que las Comisiones Mixtas no fijen los sueldos vitales dentro de dicho plazo, se entenderá que subsisten los sueldos vitales establecidos en el Art. 1.o transitorio de la Ley, sólo hasta que las Comisiones procedan a fijarlos dentro de los respectivos departamentos.

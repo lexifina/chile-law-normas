@@ -1,0 +1,1 @@
+Art. 37. La cantidad representada por el aumento resultante de la aplicación de la escala, en el caso del empleado que sirve a comisión solamente, pasará a tener carácter de remuneración fija a la cual se agregará la cifra variable que provenga de las comisiones que devengare.

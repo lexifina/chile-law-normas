@@ -1,0 +1,5 @@
+Art. 29. Se entenderá por remuneraciones, para los efectos de la aplicación de la escala del Art. 3.o transitorio de la Ley, los sueldos y comisiones vigentes el 1.o de Enero de 1937 y definidos en el artículo 139 del Código del Trabajo.
+Para los mismos efectos, los años de servicios deberán ser completos y continuos, es decir, no interrumpidos por cesación de servicios provenientes de terminación de contrato. No interrumpen los servicios, para los fines indicados, los cambios de dueño o fusiones que hayan afectado a la empresa en que el empleado trabaja.
+El 30 por ciento de aumento especial en favor de los empleados de las Provincias de Tarapacá y Antofagasta se calculará exclusivamente sobre la cantidad representada por el aumento que corresponda según la escala.
+Tratándose de empleados que trabajen a varios empleadores a virtud de un mismo contrato de trabajo, la aplicación de la escala se hará sobre el conjunto de los sueldos, repartiéndose el aumento entre los diversos empleadores en proporción al sueldo primitivo que pagaba cada uno de ellos.
+La aplicación dé la escala se hará conforme al desarrollo de ella, contenido en el anexo de este reglamento.

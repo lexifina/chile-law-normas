@@ -1,0 +1,1 @@
+Art. 28. Para los efectos del Art. 1.o transitorio de la Ley, los límites de las ciudades que allí se indican se fijarán, por un decreto especial del Ministerio del Trabajo, dictado previo informe del Departamento de Geografía Administrativa del Ministerio de lo Interior.

@@ -1,0 +1,2 @@
+Art. 36. Para la aplicación del descuento prescrito en el Art. 4.o transitorio de la Ley, respecto de los empleados a sueldo y comisión o a comisiones solamente, se tendrá por aumento la cantidad que se obtenga de restar del promedio de los sueldos y comisión o de las comisiones solamente percibidas en 1936, el promedio de los sueldos y comisiones o de las comisiones solamente percibidas en el último trimestre de 1934.
+Para este efecto, regirá, en lo pertinente, lo dispuesto en los dos primeros incisos del Art. 31 de este reglamento.

@@ -1,0 +1,1 @@
+Art. 30. Los empleados cuyas remuneraciones al 1.o de Enero de 1937, sean inferiores al sueldo vital, tendrán derecho a éste, si de la aplicación de la escala resultare una renta inferior a dicho sueldo o en el caso contrario, tendrán derecho a la remuneración que resulte de la aplicación de la escala.
