@@ -1,0 +1,1 @@
+Artículo 2°: La Dirección General de Carabineros establecerá las normas y fijará las políticas a seguir por las Prefecturas respectivas, en lo relacionado con las materias contenidas en la Ley N° 19.303, con respecto a las entidades de las Fuerzas Armadas aludidas en el artículo 13 de la Ley N° 19.303, esta tarea quedará a cargo de sus respectivas Comandancias en Jefe.
