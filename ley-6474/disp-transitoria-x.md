@@ -1,0 +1,1 @@
+Artículo transitorio. Los fabricantes y comerciantes de vinagre, al por mayor, estarán obligados a declarar su existencia a la Dirección General de Impuestos Internos, dentro del plazo de 30 días, contados desde la fecha de publicación de esta ley en el Diario Oficial".
