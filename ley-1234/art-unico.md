@@ -1,0 +1,1 @@
+Artículo único. Concédese a la "Sociedad de Beneficencia Italiana de Tacna" el permiso especial requerido por el artículo 556 del Código Civil para conservar, durante treinta años, la propiedad de la casa que posee en la calle de Gamarra, números 104 i 106 de esa ciudad.
