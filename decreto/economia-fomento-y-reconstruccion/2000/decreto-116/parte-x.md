@@ -2,22 +2,15 @@
 a) Usuarios finales
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN3
-a.2 Cargo variable por consumo de agua potable en período
-no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN4 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en período
-punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN4 + CV5 x IN5
-a.4 Cargo variable por sobreconsumo de agua potable en
-período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN6 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de aguas
-servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
-b) La descripción de las variables incorporadas en las
-fórmulas tarifarias anteriores y sus respectivos
-valores, a diciembre de 1998, son los que a
-continuación se señalan:
+b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los que a continuación se señalan:
 b.1 Definición de cargos:
 Variable Definición Valor
 CF Cargo fijo por cliente. 1.121
@@ -40,8 +33,7 @@ aguas servidas. 12,67
 CV8 Cargo variable por disposición de
 aguas servidas. 17,94
 b.2 Polinomios de Indexación:
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10,
-IN11, IN12 y IN13: polinomios de indexación de tarifas.
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12 y IN13: polinomios de indexación de tarifas.
 Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
@@ -149,7 +141,14 @@ Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capac
 4.4 Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas.
 Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
 4.5 El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
-Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Aguas Manquehue S.A., en la forma que establece el decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Aguas Manquehue S.A., en la forma que establece el decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado. 4 bis Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Tasa de impuesto vigente Factores
+15% 1,0000
+16% 1,0049
+17% 1,0100
+18% 1,0151
+19% 1,0204
+20% 1,0259
 5. Los valores que resulten de la aplicación del presente decreto se modificarán de acuerdo a lo dispuesto en el artículo 11º del DFL Nº 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3 de este decreto.
