@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Administración de la Educación Municipal de la Ilustre Municipalidad de Vallenar", con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 39, con fecha 23 de agosto de 2001 y la escritura pública de fecha 28 de mayo de 2003, otorgados en la Notaría Pública de Vallenar, de don Hernán Zúñiga Acevedo.
