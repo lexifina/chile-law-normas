@@ -1,1 +1,1 @@
-Artículo transitorio. Mientras se constituyen las Asambleas Provinciales, los Intendentes tendrán las facultades que les otorgó la ley N° 7,164, de 23 de Enero de 1942 para los efectos de autorizar, aprobar o regular acuerdos municipales.
+Artículo transitorio. Mientras se constituyen las Asambleas Provinciales, los Intendentes tendrán las facultades que les otorgó la ley 7.164, de 23 de enero de 1942, para los efectos de autorizar, aprobar o regular acuerdos municipales.
