@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las direcciones y departamentos municipales correspondientes, y publíquese en el Diario Oficial y en un diario de circulación comunal y, hecho, archívese.- Antonio Garrido Mardones, Alcalde.- María Núñez Sepúlveda, Secretario Municipal.
