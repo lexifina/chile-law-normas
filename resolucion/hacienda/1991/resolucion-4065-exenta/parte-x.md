@@ -1,0 +1,2 @@
+1.- Amplíase el plazo establecido en la resolución Ex. N° 2.763, de 23 de Septiembre de 1991, para los fines a que se refiere dicha resolución, hasta el 30 de Abril de 1992, respecto de los contribuyentes mineros y transportistas de carga ajena referidos en el artículo 7° transitorio de la Ley N° 18.985.
+2.- Lo dispuesto en la presente resolución regirá desde su fecha de publicación en el Diario Oficial.
