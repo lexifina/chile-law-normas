@@ -1,0 +1,10 @@
+APRUEBA MEDIDAS DE CONSERVACION ADOPTADAS POR LA COMISION PARA LA CONSERVACION DE LOS RECURSOS VIVOS MARINOS ANTARTICOS EN SU DECIMOQUINTA REUNION, DE 1996
+Núm. 1.872.- Santiago, 11 de diciembre de 1996.- Vistos: Los artículos 32, Nºs. 8 y 17, y 50, Nº 1), inciso segundo, de la Constitución Política de la República, y el Decreto con Fuerza de Ley Nº 161, de 1978, del Ministerio de Relaciones Exteriores.
+Considerando:
+Que la Convención sobre la Conservación de los Recursos Vivos Marinos Antárticos, de 20 de mayo de 1980, promulgada por Decreto Supremo Nº 662, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 13 de octubre de 1981 , tiene por objeto la conservación de los recursos vivos marinos antárticos.
+Que dicha Convención establece en su artículo VII una Comisión para la Conservación de los Recursos Vivos Marinos Antárticos, cuya función es llevar a efecto el objetivo antes indicado.
+Que el artículo IX, Nº 1, letra f), de dicha Convención dispone que para el cumplimiento de ese objetivo la Comisión deberá formular, adoptar y revisar medidas de conservación sobre la base de los datos científicos más exactos disponibles.
+Que la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos aprobó en su Decimoquinta Reunión las Medidas de Conservación Nºs 29/XV, con la enmienda introducida a la medida de conservación Nº 29/XIV, 63/XV, 90/XV, 99/XV, 100/XV, 101/XV, 102/XV, 103/XV, 104/XV, 105/XV, 106/XV, 107/XV, 109/XV, 110/XV, 111/XV, 112/XV, 113/XV, 114/XV, 115/XV, 116/XV y 117/XV.
+Que, de conformidad con el artículo VII, Nº 2, de la indicada Convención, Chile es miembro de la antedicha Comisión.
+Que el artículo XXI, Nº 1, de esta Convención establece que cada una de las Partes Contratantes adoptará las medidas adecuadas, dentro de su competencia, para asegurar el cumplimiento de las medidas de conservación adoptadas por la Comisión y que sean obligatorias para las Partes, de conformidad con lo dispuesto en el artículo IX de la Convención.
+D e c r e t o:
