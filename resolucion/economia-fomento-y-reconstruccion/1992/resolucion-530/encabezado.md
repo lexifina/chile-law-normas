@@ -1,0 +1,3 @@
+DECLARA AREAS APROPIADAS PARA LA ACUICULTURA EN LA IV REGION
+Núm. 530.- Valparaíso, 05 de junio de 1992.- Vistos: lo dispuesto en el Art. 67 del DS 430 de 1991 del Minecon que fijó texto refundido coordinado y sistematizado de la Ley General de Pesca y Acuicultura, lo informado por la Subsecretaría de Marina del Ministerio de Defensa Nacional, la Intendencia de la IV Región de Coquimbo, la D.G.T.M. y M.M., el SERNAP, el Servicio Nacional de Turismo, el Servicio Hidrográfico y Oceanográfico de la Armada, y la Empresa Portuaria de Chile; las Municipalidades de La Serena y Coquimbo, y representantes de los Pescadores Artesanales de la Región e Informe Técnico del Departamento de Recursos de esta Subsecretaría de Pesca de fecha 02 de enero de 1991.
+Resuelvo:
