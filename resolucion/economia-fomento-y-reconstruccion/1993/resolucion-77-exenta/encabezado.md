@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION QUE INDICA
+Núm. 77 exenta.- Santiago 18 de Junio de 1993.- Visto: Lo dispuesto en el artículo N° 143° del D.S. N° 430 de 1991, que es el texto refundido, coordinado y sistematizado de la Ley General de Pesca y Acuicultura N° 18.892, y sus modificaciones; las Resoluciones N°s 1341 de 1991 y 417 de 1993 de la Subsecretaría de Pesca; la reclamación deducida por D. Nelson Lennon del Villar, RUT. N° 6.002.314-K, en representación de la Empresa Polmar S.A., RUT N° 79.719.210-4, ambos domiciliados en Alsacia 147 A, Las Condes, Santiago, mediante los cuales acredita haber dado cumplimiento con la obligación dispuesta por el artículo N° 43 del D.S. N° 430 de 1991, esto es haber pagado la Patente Unica de Pesca.
+Resuelvo:
