@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE QUILPUE SECTOR EL BELLOTO
+Valparaíso, 12 de Julio de 1991.- Con esta fecha se ha dictado la siguiente resolución:
+Núm. 20.- Vistos: Lo dispuesto en los Artículos 2° de la Ley N° 16.391 y 12° del D.L. N° 1.305 de 1976; el D.S. N° 397 (V. y U.) de 1977; los Artículos 4°, 43°, 44° e inciso 1° del Artículo 45 del D.F.L. N° 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones; la Resolución N° 221 (V. y U.) del 10 de Julio de 1990 firmada por el Sr. Ministro de Vivienda y Urbanismo que nombra Secretario Regional Ministerial de Vivienda y Urbanismo en la Va. Región; el Decreto Alcaldicio N° 1581 del 26 de Abril de 1991; el Ordinario N° N-003 del 20 de Junio de 1991 de la Unidad de Desarrollo Urbano e Infraestructura y los demás antecedentes que se acompañan.
+Resuelvo:
