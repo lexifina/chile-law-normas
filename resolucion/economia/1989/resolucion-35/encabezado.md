@@ -1,0 +1,3 @@
+DECLARA QUE SUCURSAL CHILENA DEL "CONTINENTAL ILLINOIS NATIONAL BANK AND TRUST COMPANY OF CHICAGO HA CUMPLIDO CON OBLIGACION DE PONER EN CONOCIMIENTO EL CAMBIO DE NOMBRE DE SU CASA MATRIZ
+Núm. 35.- Santiago, 2 de febrero de 1989.- Vistos: La solicitud presentada por la Sucursal chilena del "Continental Illinois National Bank and Trust Company of Chicago", que gira en Chile con el nombre de "Chicago Continental Bank" en la que pone en conocimiento de esta Superintendencia el cambio de nombre de su casa matriz; y lo dispuesto en el inciso cuarto del artículo 29 de la Ley General de Bancos,
+Resuelvo:
