@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE CONCEPCION
+Santiago, 31 de Agosto de 1982.- Hoy se decretó lo siguiente:
+Núm. 141.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del D.L. Nº 1.305, de 1976; los artículos 41º al 44º del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio Nº 14, de 27 de Enero de 1982, de la Ilustre Municipalidad de Concepción; el ordinario D.E. 3.550, de 25 de Noviembre de 1981, del señor Director SENDOS VIII Región del Bío-Bío; el ordinario Nº 629, de 28 de Junio de 1982, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial VIII Región del Bío-Bío; los ordinarios Nº 158, de 22 de Julio de 1982, y Nº 167, de 5 de Agosto de 1982, ambos de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+Decreto:
