@@ -1,1 +1,0 @@
-Anótese, comuníquese y publíquese en el Diario Oficial y Archívese el original de esta resolución, con los antecedentes que correspondan, para su control posterior.- Patricio Toro Ferrari, Administrador.
