@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Radio Club de San Felipe", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 86, con fecha 02 de mayo de 1984 y la escritura pública otorgada el 29 de noviembre de 1988, ante los Notarios Públicos de San Felipe, don Luis Enrique Fischer Yávar y don Jaime Polloni Contardo, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
