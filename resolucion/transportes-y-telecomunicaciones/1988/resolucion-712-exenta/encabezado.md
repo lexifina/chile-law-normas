@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 712 exenta.- Santiago, 07 de Junio de 1988.- vistos y Considerando: El DFL No. 10 de 1981, de Telecomunicaciones; el Decreto de Interior No. 1082, de 1971; la resolución exenta No. 1279, de 1984, de esta entidad; el Acuerdo de Directorio No. 14188 adoptado en Sesión No. 3 del 18 de febrero de 1988, que aprobó la emisión postal "175 Años Instituto Nacional José Miguel Carrera"; la resolución No. 1050, de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la resolución No. 442, de 1987, dicto la siguiente:
+Resolución:
