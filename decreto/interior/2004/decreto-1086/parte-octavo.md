@@ -1,0 +1,1 @@
+Artículo octavo: La Comisión dictará su propio reglamento interno para regular su funcionamiento, el que deberá establecer las actuaciones que podrán delegarse en uno o más de sus miembros, o en la secretaría.

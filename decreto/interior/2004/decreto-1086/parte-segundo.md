@@ -1,0 +1,1 @@
+Artículo segundo: Al continuar su funcionamiento la Comisión deberá ejercer las mismas labores, tendrá las mismas prerrogativas y estará sujeto a las mismas limitaciones establecidas en el decreto supremo Nº 1.040, de Interior, de 2003, las que se entenderán vigentes para el solo efecto indicado en el Artículo primero.
