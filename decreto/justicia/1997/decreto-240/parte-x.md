@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Enfermos Insuficientes Respiratorios", que podrá usar también la sigla "CEIR", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 4 de septiembre de 1996, otorgada ante el Notario Público de Valparaíso, don Alfonso Díaz Sangüeza.
