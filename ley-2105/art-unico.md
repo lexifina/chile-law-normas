@@ -1,0 +1,2 @@
+ARTICULO UNICO. El Contra-Almirante de la Armada don Juan Williams Rebolledo gozará del rango, prerrogativas i sueldo correspondientes al empleo de Vice- Almirante en servicio activo; i el Capitan de Navío don Juan Estéban López gozará del rango, prerrogativas i sueldo correspondientes al empleo de Contra-Almirante.
+Los Coroneles de Ejército, don Diego Dublé Almeida i don Adolfo Silva Vergara gozarán, respectivamente, del rango, prerrogativas i sueldo correspondientes al empleo de Jeneral de Brigada.
