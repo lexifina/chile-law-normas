@@ -9,10 +9,8 @@ e) La resolución exenta Nº 251, de 01.03.2000, de la Subsecretaría de Telecom
 Considerando:
 a) El llamado a concurso público para optar a concesiones de radiodifusión sonora en mínima cobertura, efectuado por el Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial Nº 36.563, de 15.01.2000.
 b) Lo solicitado por la interesada, mediante ingreso Subtel Nº 19.827, de 28.04.2000.
-c) Lo informado por la Subsecretaría de
-Telecomunicaciones, mediante memorándum Nº 390, de 12.09.2000.
+c) Lo informado por la Subsecretaría de Telecomunicaciones, mediante memorándum Nº 390, de 12.09.2000.
 d) La resolución exenta Nº 1.085, de 14.09.2000, del Ministerio de Transportes y Telecomunicaciones, que asignó la concesión de radiodifusión sonora en mínima cobertura, a la Ilustre Municipalidad de Coquimbo, para la comuna de Coquimbo, IV Región.
 e) Que la resolución exenta que asignó la concesión no fue reclamada.
-f) Lo propuesto por la Subsecretaría de
-Telecomunicaciones mediante memorándum Nº 726, de 18 de diciembre de 2000,
+f) Lo propuesto por la Subsecretaría de Telecomunicaciones mediante memorándum Nº 726, de 18 de diciembre de 2000,
 D e c r e t o:
