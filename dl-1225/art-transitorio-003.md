@@ -1,2 +1,1 @@
-Artículo 3°.- Los avalúos y tramos de exenciones de los predios, agrícolas, no agrícolas y de líneas, postaciones y cañerías, vigentes al 1° de Enero de 1976, y los derechos de aseo domiciliario, se reajustarán a partir del 1° de Julio de dicho año en el mismo porcentaje en que varíe el índice de precios al consumidor en el período comprendido entre el 1° de Enero y el 30 de Junio del mismo año.
-Las diferencias que hayan de cobrarse por la aplicación del inciso anterior se pagarán en los meses de Septiembre y Noviembre conjuntamente con las cuotas que corresponda cancelar en dichos meses.
+Artículo 3°.- DEROGADO.-
