@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por el período legal de cuatro años, en calidad de consejera en el Consejo de Calificación Cinematográfica a doña María Josefina Bilbao Mendezona, cédula nacional de identidad Nº 3.380.010-K, orientadora familiar y juvenil, en reemplazo de don Mario Andrés Salazar Castro.
