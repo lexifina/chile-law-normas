@@ -1,0 +1,2 @@
+INFORMESE AL SEÑOR INTENDENTE DE LA OCTAVA REGION DEL BIO BIO, PUBLIQUESE EN EL DIARIO OFICIAL DE LA REPUBLICA DE CHILE.
+Alfredo Kuncar Uhlmann, Alcalde.- Emilio Quezada Salamanca, Secretario Municipal.
