@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese la presente Ordenanza Local, a todos los Departamentos Municipales, a Carabineros de la Tenencia de Freirina y archívese.- Manuel Abraham Noman Elías, Alcalde Comuna de Freirina.- Sergio Cubillos Cuello, Secretario, Municipal.
