@@ -1,1 +1,0 @@
-ARTICULO 23º.- Los perfiles geométricos, viales, así como el ancho de su o sus calzadas, el diseño de sus empalmes, cruces a distinto nivel, etc. serán definidos en los distintos proyectos de pavimentación y/o estudios de vialidad según corresponda.
