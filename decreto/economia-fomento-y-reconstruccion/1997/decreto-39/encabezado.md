@@ -1,0 +1,3 @@
+FIJA VALOR DE SANCION DE ESPECIES HIDROBIOLOGICAS PARA PERIODO QUE INDICA
+Núm. 39.- Santiago, 29 de enero de 1997.- Visto: Lo informado por el Consejo Nacional de Pesca en carta Nº 1 de fecha 29 de enero de 1997; y por la División Desarrollo Pesquero de esta Subsecretaría en Memorándum Nº 49 de 28 de enero de 1997; el artículo 32 Nº 8 de la Constitución Política de la República; lo dispuesto en el D.F.L. Nº 5, de 1983; la Ley Nº 10.336; el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción que fijó el texto refundido de la Ley General de Pesca y Acuicultura.
+D e c r e t o:
