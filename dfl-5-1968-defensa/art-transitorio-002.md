@@ -1,0 +1,1 @@
+Art. 2°- Las vacantes que se produzcan en el Escalafón de Oficiales de Farmacia de la Armada (en extinción) una vez efectuados los ascensos correspondientes, nos se llenarán y pasarán a incrementar la Planta de Profesionales Farmacéuticos establecida en el Art. 2° del presente DFL. con una equivalencia de seis horas funcionarias por vacante.
