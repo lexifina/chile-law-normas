@@ -1,0 +1,1 @@
+Artículo 1º B: Lo dispuesto en el artículo 21º inciso segundo no regirá en cuanto a las fechas de presentación de solicitud de exención de rebajas, toda vez que por este único año, las indicadas solicitudes deberán presentarse ante el Departamento de Desarrollo Comunitario de la I. Municipalidad de Constitución a más tardar hasta el día 30 de noviembre de 1997.
