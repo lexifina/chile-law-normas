@@ -1,0 +1,2 @@
+OTORGA BENEFICIOS A PENSIONADOS Y MONTEPIADAS DE CAPRECA
+Por cuanto el H. Congreso Nacional ha dado su
