@@ -1,0 +1,1 @@
+1º Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2000, a doña María Josefina Bilbao Mendezona, RUT 3.380.010-K, al cargo de Directora Nacional del Servicio Nacional de la Mujer, Grado 1°, E.U.S.
