@@ -1,0 +1,6 @@
+# Ley 19.367: FACULTA A MINISTERIOS DE OBRAS PUBLICAS Y DE VIVIENDA Y URBANISMO PARA INTEGRAR Y PARTICIPAR EN FORMACION Y CONSTITUCION DE CORPORACIONES DE DERECHO PRIVADO QUE SEÑALA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30734&idVersion=1995-02-02>
+- Date: 1995-02-02 (LeyChile (BCN), versión «Única» vigente desde el 2 de febrero de 1995 (1995-02-02); publicada en el Diario Oficial el 2 de febrero de 1995, promulgada el 20 de enero de 1995)
+- Text layer: html
+- Units: 1
