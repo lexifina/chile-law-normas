@@ -1,0 +1,4 @@
+ARTÍCULO VI.
+El jefe de la aduana de Mejillones en union del jefe de la intervencion chilena allí existente, procederán a balancear, liquidar y saldar todas las cuentas i verificar la exacta i legal percepcion de derechos de las aduanas establecidas dentro del grado 23, i efectuada esta operacion, el Gobierno de Bolivia entregará al de Chile la mitad de los derechos de esportacion de minerales que hubiesen producido sus aduanas hasta el día de la liquidacion.
+En las liquidaciones mencionadas se deducirá siempre el importe del presupuesto de los empleados de hacienda i de justicia que reclama el buen servicio del territorio determinado en el artículo II.
+Después de verificada la liquidacion, en cada bimestre sucesivo la aduana de Mejillones entregará directamente al interventor fiscal de Chile la parte de beneficio que le corresponda.
