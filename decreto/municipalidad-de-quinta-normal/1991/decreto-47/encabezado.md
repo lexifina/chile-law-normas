@@ -1,0 +1,3 @@
+COMPLEMENTA DECRETO ALCALDICIO N°. 19, DE 1991
+Núm. 47.- Quinta Normal, 24 de enero de 1991.- Vistos: El Oficio Ord. No. 8 de fecha 24 de enero de 1991, del Director de Aseo y Ornato Subrogante; el Decreto Alcaldicio No. 19 de 10 enero de 1991, que modificó la Ordenanza de Derechos a esta Municipalidad la necesidad de que el Alcalde infrascrito se encuentre autorizado para resolver situaciones de hecho cuya subsistencia, perjudica los intereses municipales; lo dispuesto en el art. 43 del DL No. 3.063, Ley de Rentas Municipales y en uso de las facultades que me confiere el art. 53 letra i) de la Ley 18.695 Orgánica Constitucional de Municipalidades;
+Decreto:
