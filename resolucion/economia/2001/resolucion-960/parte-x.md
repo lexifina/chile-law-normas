@@ -1,0 +1,1 @@
+Por resolución Nº 960, de 22 de mayo de 2001, de esta Subsecretaría, autorízase a la SUCESION OLEGARIO DELGADO DIAZ, representada por don Ernesto Delgado Cuello, para continuar desarrollando actividades pesqueras con la nave "Aries I", autorizada por resoluciones Nº 188 de 1995, Nº 1.073 de 1996 y Nº 123 de 2001, todas de esta Subsecretaría.
