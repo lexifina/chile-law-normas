@@ -1,0 +1,1 @@
+Artículo segundo.- Modifícase el artículo 2° del decreto ley N° 1.263, de 1975, Orgánico de la Administración Financiera del Estado, en el sentido de incluir entre los Servicios e Instituciones que integran el área correspondiente a la Junta de Gobierno de la República de Chile, a la Comisión Nacional de Energía.
