@@ -1,1 +1,0 @@
-Artículo 5º.- La notificación de las calificaciones acordadas por las Juntas será efectuada a los funcionarios calificados, por los respectivos Secretarios o por los funcionarios que la Junta designe para este efecto, quienes deberán exigir la firma de los interesados o dejar constancia de su negativa a firmar.

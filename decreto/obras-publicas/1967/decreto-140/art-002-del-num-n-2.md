@@ -1,2 +1,0 @@
-Artículo 2º.- El personal de la Fiscalía del Ministerio de Obras Públicas será calificado, en primera instancia, por una Junta Calificadora formada por los cinco empleados de más alta categoría, con exclusión del Fiscal y por un representante del personal elegido en la forma señalada en el artículo anterior.
-Esta Junta será presidida por el funcionario a quien según la ley corresponda subrogar al Fiscal.

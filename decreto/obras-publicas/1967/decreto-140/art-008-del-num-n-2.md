@@ -1,1 +1,0 @@
-Artículo 8º.- Las calificaciones comprenderán el período de un año calendario, considerándose, en consecuencia, para los efectos de las mismas, sólo la actividad funcionaria desempeñada en ese año; y, en todo caso, deberán estar afinadas antes del 30 de Junio del año siguiente al período de calificación.
