@@ -9,4 +9,5 @@ B.- Del Departamento de Defensa de la Ley de Alcoholes.
 III.- ORGANOS COMUNES DE LOS DEPARTAMENTOS
 A.- De la Secretaría General
 B.- Del Subdepartamento de Estudios y Biblioteca
+C.- Del Subdepartamento de Presupuestos.
 IV.- DISPOSICIONES GENERALES
