@@ -1,0 +1,1 @@
+Artículo único.- En atención a que el subteniente de Ejército don Arturo Pérez Canto fue muerto en el Combate de la Concepcion, concédese, por gracia, a cada una de sus hermanas doña Amelia i doña Corina Pérez Canto, una pension anual de mil pesos ($ 1,000) de que disfrutarán con arreglo a la lei de montepío militar i sin derecho de acrecer.
