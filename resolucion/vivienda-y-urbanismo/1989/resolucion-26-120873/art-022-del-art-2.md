@@ -127,8 +127,7 @@ b) Superficie predial Mínima: 500 m2.
 c) Frente Predial Mínimo: 18 m.
 d) Porcentaje Mínimo de Ocupación del Suelo: 100%, sin perjuicio de cumplir las normas de distanciamiento establecidas por motivos de otra índole por la Ordenanza General de Construcciones y Urbanización.
 e) Sistema de Agrupamiento, Alturas y Distanciamientos:
-Aislado, Pareado o Continuo. Estos dos últimos
-sistemas de agrupamiento se permitirán hasta una altura máxima de 35 m. Por sobre esta altura sólo se permitirá la edificación aislada, cuya altura y distanciamiento se delimitarán de acuerdo al Artículo 479 de la Ordenanza General de Construcciones y Urbanización.
+Aislado, Pareado o Continuo. Estos dos últimos sistemas de agrupamiento se permitirán hasta una altura máxima de 35 m. Por sobre esta altura sólo se permitirá la edificación aislada, cuya altura y distanciamiento se delimitarán de acuerdo al Artículo 479 de la Ordenanza General de Construcciones y Urbanización.
 f) Condiciones de Excepción para las Areas Especiales de la Zona B:
 En las Areas Especiales de la Zona B que se indican a continuación, graficadas en el Plano No. PRS-02, se aplicarán todas las normas de la Zona B, con las siguientes excepciones:
 Sector de Conservación B1 - Santa Ana
@@ -253,7 +252,8 @@ Comercio Minorista
 Servicios públicos
 Servicios profesionales
 Servicios artesanales
-a.1.3) Talleres: se permitirán exclusivamente en el sector localizado al oriente de la Avda. Presidente Jorge Alessandri R., y siempre que los usos correspondan al listado siguiente:
+a.1.3) Talleres: se permitirán exclusivamente en el sector localizado al oriente de la Avda.
+Presidente Jorge Alessandri R., y siempre que los usos correspondan al listado siguiente:
 a.1.4) Bombas de bencina y Centros de Servicio Automotriz.
 a.1.5) Vialidad
 a.2) Usos prohibidos
@@ -266,8 +266,10 @@ Deportes: grandes estadios, centros deportivos,
 medialunas, coliseos.
 Esparcimiento y turismo: hipódromos, parques de
 entretenciones.
-Comercio minorista: Venta de maquinaria pesada;
-venta de vehiculos motorizados.
+Comercio minorista: terminales de distribución, casa de remate o consignaciones; reciclajes de papeles, cartones, fierro, plásticos y botellas;
+venta de materiales de construcción, barracas de fierro, aluminio y madera; venta de casas
+prefabricadas y rodantes; venta de maquinaria
+pesada; venta de vehículos motorizados.
 ii) De nivel comunal.
 Salud: cementerios, plantas y botaderos de basuras.
 a.2.2) Industria, Talleres (todos los no indicados como permitidos en el punto a.1.3) y actividades de servicio de carácter similar al industrial.
@@ -276,7 +278,10 @@ a.2.4) Transporte:
 Terminales rodoviarios.
 b) Superficie Predial Mínima: 250 m2.
 c) Frente Predial Mínimo: 10 m.
-d) Porcentaje Máximo de Ocupación del Suelo: Vivienda y equipamiento : 60% Otros usos en primer nivel : 100% e) Sistema de Agrupamiento, Alturas y Distanciamientos:
+d) Porcentaje Máximo de Ocupación del Suelo:
+Vivienda y equipamiento : 60%
+Otros usos en primer nivel : 100%
+e) Sistema de Agrupamiento, Alturas y Distanciamientos:
 Aislado, Pareado o Continuo. Estos dos últimos
 sistemas de agrupamiento se permitirán hasta una
 altura máxima de 12 m. Por sobre esta altura
@@ -284,7 +289,10 @@ sólo se permitirá la edificación aislada,
 cuya altura total se delimitará de acuerdo al
 Artículo 479 de la Ordenanza General de
 Construcciones y Urbanización.
-Para los usos de almacenamiento y talleres, la edificación deberá ser aislada en relación a los predios vecinos, cuando el inmueble colindante tenga destino actual de vivienda.
+Para los usos de almacenamiento y talleres, la
+edificación deberá ser aislada en relación a los
+predios vecinos, cuando el inmueble colindante
+tenga destino actual de vivienda.
 No será aplicable esta disposición a los recintos
 destinados a usos complementarios de estas
 actividades.
@@ -293,13 +301,9 @@ Artículo 479 de la Ordenanza General de Construcciones y
 Urbanización, con excepción de las bombas de bencina y
 centros de servicio automotriz, donde se aplicará lo
 indicado en el Artículo 26 de la presente Ordenanza.
-f) Condiciones de Excepción para el Area Especial de la
-Zona D:
-En el Area Especial, graficada en el Plano No. PRS-02,
-se aplicarán todas las normas de la Zona D, con las
-siguientes excepciones:
-Sectores de Conservación D1 Calle Compañía (Museo
-Pedagógico)
+f) Condiciones de Excepción para el Area Especial de la Zona D:
+En el Area Especial, graficada en el Plano No. PRS-02, se aplicarán todas las normas de la Zona D, con las siguientes excepciones:
+Sectores de Conservación D1 Calle Compañía (Museo Pedagógico)
 i) El sistema de agrupamiento será Continuo.
 ii) La altura mínima de la edificación continua será de
 4 m. y la máxima de 12 m., sobre esta altura sólo
@@ -311,12 +315,8 @@ iii) El distanciamiento mínimo para la edificación
 aislada sobre la continua será de 5 m. a la línea
 oficial; y a otros deslindes.
 g) Los cambios de destino de los edificios, deberán cumplir con las siguientes condiciones:
-Sólo se permitirá la instalación de actividades correspondientes a los usos de suelo expresamente
-autorizados en el punto a.1.) de la zona D, de la
-presente Ordenanza.
-Se deberá habilitar en el interior del predio el
-número de estacionamientos que determine el
-Artículo 25 de la presente Ordenanza.
+Sólo se permitirá la instalación de actividades correspondientes a los usos de suelo expresamente autorizados en el punto a.1.) de la zona D, de la presente Ordenanza.
+Se deberá habilitar en el interior del predio el número de estacionamientos que determine el Artículo 25 de la presente Ordenanza.
 Zona E:
 a) Usos de Suelo
 a.1) Usos Permitidos:
@@ -346,14 +346,32 @@ Servicios públicos
 Servicios profesionales
 ii) De nivel vecinal: todo
 b) Superficie Predial Mínima:
-Industria y Almacenamiento Molestos y Terminales de Transportes Rodoviario: 1.500 m2.
+Industria y Almacenamiento Molestos y Terminales de
+Transportes Rodoviario: 1.500 m2.
 Otros usos: 300 m2.
 c) Frente Predial Mínimo:
-Industria y Almacenamiento Molestos y Terminales de Transporte Rodoviario: 25 m.
+Industria y Almacenamiento Molestos y Terminales de
+Transporte Rodoviario: 25 m.
 Otros usos: 12 m.
 d) Porcentaje Máximo de Ocupación del Suelo: 70%
-e) Sistema de Agrupamiento, Alturas y Distanciamientos: Industrial, Almacenamiento y Terminales de Transporte Rodoviario: Aislado. Otros: Usos: Aislado, Pareado y Continuo. Estos dos últimos sistemas de agrupamiento se permitirán hasta una altura máxima de 14 m. Por sobre esta altura sólo se permitirá la edificación aislada, cuva altura total se delimitará de acuerdo al Artículo 479 de la Ordenanza General de Construcciones y Urbanización.
-Respecto a distanciamientos, regirá lo indicado en el Artículo 479 de la Ordenanza General de Construcciones y Urbanización. Los edificios destinados a Industrias y Bodegas molestas, deberán respetar lo establecido en el Artículo 110 de la Ordenanza General de Construcciones y Urbanización y mantener 5m. en el antejardín frente a vías comunales, y 10 m. frente a vías intercomunales. En las bombas de bencina, centros de servicio automotriz y terminales de transporte rodoviario regirá lo indicado en los Artículos 26 y 27 de la presente Ordenanza.
+e) Sistema de Agrupamiento, Alturas y Distanciamientos:
+Industrial, Almacenamiento y Terminales de Transporte
+Rodoviario: Aislado. Otros: Usos: Aislado, Pareado y
+Continuo. Estos dos últimos sistemas de agrupamiento se
+permitirán hasta una altura máxima de 14 m. Por sobre esta
+altura sólo se permitirá la edificación aislada, cuva
+altura total se delimitará de acuerdo al Artículo 479 de la
+Ordenanza General de Construcciones y Urbanización.
+Respecto a distanciamientos, regirá lo indicado en el
+Artículo 479 de la Ordenanza General de Construcciones y
+Urbanización. Los edificios destinados a Industrias y
+Bodegas molestas, deberán respetar lo establecido en el
+Artículo 110 de la Ordenanza General de Construcciones y
+Urbanización y mantener 5m. en el antejardín frente a vías
+comunales, y 10 m. frente a vías intercomunales. En las
+bombas de bencina, centros de servicio automotriz y
+terminales de transporte rodoviario regirá lo indicado en
+los Artículos 26 y 27 de la presente Ordenanza.
 Zona F:
 a) Usos de Suelo
 a.1) Usos Permitidos:
