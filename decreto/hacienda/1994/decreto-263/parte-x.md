@@ -4,7 +4,7 @@
 Tasa de Interés: 2% anual.
 Plazo Total: No menos de 30 años.
 Período de Gracia: No menos de 10 años.
-Amortización: 40 cuotas semestrales
+Amortización: 41 cuotas semestrales
 consecutivas y
 aproximadamente iguales.
 Comisión de Compromiso: No más de 0.25% anual,
