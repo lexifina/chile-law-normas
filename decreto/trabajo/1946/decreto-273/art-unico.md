@@ -1,0 +1,1 @@
+Artículo único.- Los talleres domiciliarios que a la fecha de la promulgación del presente Reglamento no cumplieren con sus disposiciones, deberán encuadrarse dentro de ellas en un plazo de seis meses contados desde su publicación en el Diario Oficial.
