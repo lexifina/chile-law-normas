@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo 21 de Mayo", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio la escritura pública otorgada el 18 de octubre de 1988, y el instrumento protocolizado bajo el No. 938, con fecha 24 de noviembre de 1988, ante los Notarios Públicos de Antofagasta, doña Elvira Mary Brady Roche y doña María Angélica Rojas Ramos, suplente de la anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
