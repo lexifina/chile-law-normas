@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para pagar, con fondos fiscales, la suma de treinta i un mil trescientos noventa i seis pesos ($ 31,396), que la Ilustre Municipalidad de los Anjeles adeuda al Banco Santiago por préstamos contraido por ese Municipio para establecer el servicio de agua potable en la comuna.
