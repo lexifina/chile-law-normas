@@ -1,0 +1,3 @@
+AUTORIZA A "CONGREGACION DE LAS HERMANAS FRANCISCANAS PENITENTES RECOLECTINAS DE LA INMACULADA CONCEPCION DE ROSSENDAAL" PARA REALIZAR SORTEO EN FECHA QUE INDICA
+Núm. 126 exenta.- Santiago.- Vistos: estos antecedentes, lo solicitado por la Congregación de las Hermanas Franciscanas Penitentes Recolectinas de la Inmaculada Concepción de Rossendaal, mediante documentos de Septiembre y Octubre de 1995 y, teniendo presente lo dispuesto en el D.S. N° 955 de 1974, modificado por el D.S. N° 1.309 del mismo año en relación al D.S. N° 969 de 1975, todos del Ministerio del Interior, y el art. 2° letra p) de la ley N° 19.175 y Resolución N° 55/92 de la Contraloría General de la República,
+R e s u e l v o:
