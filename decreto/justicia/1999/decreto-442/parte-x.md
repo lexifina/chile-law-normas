@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Profesionales del Pacífico'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de marzo de 1998 y 31 de marzo de 1999, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur, la primera, y don Félix Jara Cadot, la segunda, respectivamente.
