@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de L 3,000 al ítem 1 de la partida 4.ª del presupuesto en oro del Ministerio de Relaciones Esteriores que consulta fondos para el pago de las espensas del establecimiento, gastos de viaje, comisiones i promociones de empleados diplomáticos i consulares.
