@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al Sr. Intendente de la VIII Región, publíquese en el Diario Oficial y archívese.- Alejandro Concha Giordano, Alcalde.- Juan Matus Cisternas, Secretario Municipal y de la Alcaldía subrogante.
