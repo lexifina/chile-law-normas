@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Chileno-China para la Amistad, el Arte y la Cultura'', con domicilio en la provincia de Valparaíso, Quinta Región Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de agosto de 1997, 3 de septiembre y 26 de noviembre de 1998, otorgadas en la Notaría Pública de Viña del Mar de don Raúl Tavolari Vásquez.
