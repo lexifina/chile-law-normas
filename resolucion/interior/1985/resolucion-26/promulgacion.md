@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Sr. Presidente de la República, Guillermo Pavez Muñoz, Coronel de Ejército, Intendente X Región (S).- Marcia Yurgens Raimann, Secretario Abogado, Intendencia Regional.
