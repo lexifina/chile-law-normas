@@ -1,0 +1,12 @@
+Artículo tercero: Las relaciones contractuales acordadas entre la citada Intendencia y cada uno de los Municipios contratantes, se contienen en los convenios tipo suscritos, de idéntico tenor, los que se adjuntan y forman parte integrante del presente decreto, siendo las cláusulas esenciales por documento tipo convenido las siguientes:
+PRIMERO: La Intendencia dispone de infraestructura, medios y equipos que le permiten desarrollar actividades de difusión y publicidad a través de sistemas de televisión, radioemisoras, prensa escrita e impresos en general.
+SEGUNDO La Municipalidad para cumplir con las funciones que la Ley le asigna, entre otras, las de orden artístico, cultural, deportivo, recreativo y de asistencia social, por este acto, viene en suscribir este Convenio de difusión y publicidad con la Intendencia, a fin de atender las obligaciones que en este sentido debe cumplir la Comuna.
+TERCERO: Con la misma finalidad mencionada en el punto precedente, la Intendencia incluirá en la Edición de sus Boletines de Prensa, Programas de Televisión y Ediciones de Impresos, etc., las informaciones que emanen de la Municipalidad y que tengan carácter de relevantes.
+CUARTO: Por los servicios mencionados, durante el año 1988, la Municipalidad aportará por una vez a la Intendencia, la suma
+de.............................................
+QUINTO: La Intendencia deberá rendir cuenta documentada de estos fondos a la Contraloría Regional de "Los Lagos", ciñéndose en todo lo que corresponda a las normas sobre Contabilidad Gubernamental, para lo cual abrirá una cuenta corriente bancaria subsidiaria de la única fiscal.
+SEXTO: La Municipalidad rendirá cuenta a la Contraloría Regional de "Los Lagos" de los fondos que aporte, mediante el Comprobante de Ingreso que emitirá la Intendencia.
+SEPTIMO: El presente Convenio entrará en vigencia a contar de la fecha de toma de razón de parte de la Contraloría General de la República, del Decreto Supremo que lo apruebe y durará hasta el 31 de Diciembre de 1988.
+OCTAVO: La personería de los contratantes es conocida de las partes por lo que se estima innecesaria su reproducción en el presente documento.
+NOVENO: Las partes fijan su domicilio en la ciudad de Puerto Montt y se someten a la jurisdicción de sus Tribunales.
+DECIMO: Se suscriben este Convenio en tres ejemplares, del mismo tenor, quedando un ejemplar en poder de la Municipalidad y 2 en poder de la Intendencia.
