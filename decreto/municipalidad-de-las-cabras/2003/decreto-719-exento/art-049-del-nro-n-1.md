@@ -1,0 +1,1 @@
+Artículo 49.- Por ningún motivo se permitirá que las excavaciones en las islas superen en profundidad las cotas normales del sello y de las pendientes del cauce, esto con el fin de evitar procesos de erosión o socavación.

@@ -1,0 +1,3 @@
+Artículo 45.- En el Río Cachapoal se autorizarán dos clases de explotación:
+a) Procedimiento manual o artesanal que consiste en la extracción ejecutada mediante simple excavación, a base de cuadrillas reducidas hasta 6 personas mediante palas y harneros, siendo muy baja la producción de árido por hombre/día y reducido al efecto de excavación sobre el cauce natural.
+b) Procedimiento industrial o mecanizado, que consiste en la extracción mediante excavación de gran volumen, ejecutada a base de equipos mecanizados, como bulldozer, cargadores frontales, areneros vibratorios, etc. Y con una alta producción de m3 árido/día/mes/año y que origine un gran efecto de excavación o movimientos de materiales.
