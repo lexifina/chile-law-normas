@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Arte y Tecnología", que podrá usar también el nombre, "Corporación Artek", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de noviembre de 2000 y 26 de diciembre de 2001, ambas otorgadas en la Notaría Pública de Santiago, de don Sergio Jara Catalán.
