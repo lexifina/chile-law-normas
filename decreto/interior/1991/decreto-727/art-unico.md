@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto el Decreto No. 839 de fecha 26 de Junio de 1985, de Interior mediante el cual se autorizó al vehículo que en él se individualiza para que circulara los días Sábados en la tarde, Domingos y festivos, exento de la obligación de usar el disco distintivo fiscal.
