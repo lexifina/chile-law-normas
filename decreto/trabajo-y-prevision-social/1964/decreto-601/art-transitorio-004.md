@@ -1,0 +1,1 @@
+Artículo 4º.- El monto de los subsidios por enfermedad, accidente o embarazo que otorgue el Servicio Médico Nacional de Empleados durante el año 1964 será del 75% de la renta declarada por el imponente, calculado por días de enfermedad, accidente o embarazo.
