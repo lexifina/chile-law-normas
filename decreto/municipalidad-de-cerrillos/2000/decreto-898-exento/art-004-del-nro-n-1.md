@@ -1,0 +1,1 @@
+Artículo 4º.- Para otorgar, renovar y trasladar patentes de alcoholes se solicitará a la Junta Vecinos a cuyo territorio afecta la decisión municipal que informe dentro del plazo de 10 días corridos contados desde su notificación por el Jefe de Patentes, por sí o por intermedio de un inspector fiscalizador.
