@@ -1,0 +1,5 @@
+DECRETO N° 438, DE 19 DE JUNIO DE 1975
+Promulga el Convenio entre los Gobiernos de Chile y Paraguay para el establecimiento en el Puerto Villeta de un Depósito franco y Zona franca para las mercaderías exportadas o importadas por Chile, suscrito en Santiago el 19 de septiembre de 1974
+NUM. 438.- Santiago, 19 de junio de 1975. - AUGUSTO PINOCHET UGARTE, Presidente de la República de Chile.
+Por cuanto, la República de Chile celebró con la República del Paraguay el Convenio para el establecimiento en el Puerto de Villeta de un Depósito franco y Zona franca para las Mercaderías exportadas o importadas por Chile, suscrito en Santiago de Chile el 19 de septiembre de 1974, cuyo texto íntegro y exacto se acompaña,
+Y por cuanto, dicho Convenio fue ratificado por mí, previa aprobación de la Honorable Junta de Gobierno, según consta en el decreto ley 955, de fecha 10 de abril del año en curso, y el Canje de los instrumentos de Ratificación se efectuó en la ciudad de Asunción, con fecha 10 de junio de 1975,
