@@ -1,0 +1,6 @@
+Primero.- Créase la Reserva Forestal "Ñuble" constituida por terrenos fiscales situados en la comuna de Tucapel de la provincia de Ñuble con una superficie aproximada de 55.948 hectáreas dentro de los siguientes deslindes generales:
+Norte: Con las cimas de las cordilleras "Valle Hermoso", "De las Perdices", de "La Esperanza" hasta el cerro "Las Minas" (3.040 m.s.n.m), continuando por la cima de la cordillera "Las Bandurrias" hasta el paso fronterizo "Los Columpios" (2.120. m.s.n.m.).
+Este: Con la línea fronteriza chileno-argentina desde el paso "Los Columpios" hasta el paso "Atacalco" (1.700 m.s.n.m.) en una extensión aproximada de 21,20 kilómetros.
+Sur: Desde el poso "Atacalco" con una línea que sigue las cumbres de la cordillera "El Fuerte", hasta la laguna de "La Laja", al sur de la desembocadura del estero "Colorado"; continúa por las márgenes de la laguna hasta la vertiente meridional del arroyo sin nombre.
+De allí hasta la cordillera de "Las Melosas", continuando por ella hasta la cordillera "La Polcura", luego, descendiendo al valle "Polcura", cruza el río "Polcura" a la altura de la desembocadura del estero "Las Piedras", continuando hasta la cordillera "El Blanquillo".
+Oeste: con la cumbre del cordón montañoso denominado "Cordillera El Blanquillo" hasta unirse a la cordillera "Valle Hermoso".
