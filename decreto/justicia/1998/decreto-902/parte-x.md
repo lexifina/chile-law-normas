@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Volver a Vivir'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 1997 y 28 de julio de 1998, ambas otorgadas ante los Notarios Públicos de Santiago, don Pedro Parga Muñoz, suplente de don Aliro Veloso Muñoz y ante este último, respectivamente.
