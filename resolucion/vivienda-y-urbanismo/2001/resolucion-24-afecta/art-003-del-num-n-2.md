@@ -1,0 +1,1 @@
+Artículo 3º: Los terrenos incluidos dentro del Límite Urbano que se aprueba tendrán los siguientes usos de suelo: vivienda, equipamiento a escala comunal y vecinal de todo tipo, almacenamiento y actividades productivas inofensivas y zonas de restricción.

@@ -1,0 +1,1 @@
+Artículo 1º: Fíjese el Límite Urbano de la Localidad de San Pablo, comuna de San Pablo, provincia de Osorno, X Región de Los Lagos, en conformidad a lo graficado en el Plano LU-SPA-01 denominado "Límite Urbano de San Pablo", confeccionado a escala 1:2000, por la Ilustre Municipalidad de San Pablo, que por el presente decreto se aprueba.
