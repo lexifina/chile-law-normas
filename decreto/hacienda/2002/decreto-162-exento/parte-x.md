@@ -1,0 +1,2 @@
+1º Desígnase, por un nuevo período de dos años, a contar del 11 de abril de 2002, a don Claudio Juárez Muñoz, como integrante titular de la Comisión Preventiva Central, creada por el decreto supremo Nº 211, de 1973.
+2º Desígnase, a contar del 11 de abril de 2002, a don Claudio Santibáñez Cervat, como integrante suplente de la Comisión Preventiva Central, creada por el decreto supremo Nº 211, de 1973, en representación del Ministerio de Hacienda.
