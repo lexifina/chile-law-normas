@@ -1,0 +1,2 @@
+Artículo Segundo: Cada Depto. Municipal confeccionará respecto de su área de funciones, el Giro de los Derechos que procede según se establece en esta Ordenanza, entregándose su Giro al Contribuyente, quien deberá enterar su pago en la Tesorería Municipal, en el plazo que fije la Municipalidad.
+Acreditando el pago mediante el comprobante que otorgue la Tesorería, y el Depto. correspondiente otorgará la concesión, el permiso o prestará el servicio.
