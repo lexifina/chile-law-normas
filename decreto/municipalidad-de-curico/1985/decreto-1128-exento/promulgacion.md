@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el DO de la República, remite copia a los departamentos municipales y archívese.- Sergio Correa de la Cerda, Alcalde de Curicó.- Manuel Ellies Santander, Secretario Municipal.
