@@ -1,0 +1,1 @@
+Art. 2.o En el presente año y en el próximo, el aporte a que se refiere la letra e) del artículo 5.o será sólo el exceso que resulte sobre la cantidad que figure en el Cálculo de Entradas del Presupuesto de la Nación, por concepto de contribución de herencias y donaciones.
