@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios y Gestión Ambiental para el Desarrollo CEGADES", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas, de fechas 11 de junio de 1990 y 04 de abril de 1991 otorgadas ante el Notario Público de Santiago, doña María Gloria Acharán Toledo.
