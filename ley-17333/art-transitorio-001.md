@@ -1,0 +1,1 @@
+Artículo transitorio.- Concédese un plazo de 90 días, contado desde la publicación de la presente ley, para que las personas a que se refiere el artículo 1.o pueden optar entre su régimen previsional anterior y el de la Caja de Previsión de la Marina Mercante Nacional.".
