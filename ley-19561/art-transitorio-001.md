@@ -1,0 +1,1 @@
+Artículo 1º.- Los decretos reglamentarios del decreto ley Nº701, de 1974, que se modifica, mantendrán su vigencia en lo que no sean contrarios a esta ley y en tanto el Presidente de la República no dicte nuevas normas sobre la materia.
