@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir de rentas jenerales, hasta la suma de cincuenta mil pesos ($ 50,000) para socorrer a las víctimas del incendio del edificio Ross de Valparaiso.
