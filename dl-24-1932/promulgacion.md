@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en el Boletín de Leyes de Decretos del Gobierno.- ARTURO PUGA.- Eugenio Matte H.- Rolando Merino Reyes.- Oscar Cifuentes Solar.- A. Lagarrigue.
