@@ -1,0 +1,1 @@
+Artículo único. El Camino de Cintura de la ciudad de Talca, que arranca desde la calle 9 Norte para entroncar con la calle 4 Norte, en el sector nororiente, se denominará en lo sucesivo "Avenida Cancha Rayada".
