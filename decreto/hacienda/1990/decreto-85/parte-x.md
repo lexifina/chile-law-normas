@@ -1,0 +1,1 @@
+Agrégase el siguiente artículo 12 al decreto No. 1067, de 1989, del Ministerio de Hacienda: "12".- Desígnase al Banco Central de Chile, como Agente Fiscal, para los efectos de la apertura de las cuentas que sean necesarias para la operación o manejo de este préstamo".
