@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Producciones Sociales, Contables y Administrativas del Maipo", que podrá usar también el nombre "O.N.G. Prosocontab Maipo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 50, con fecha 19 de febrero de 2003 y la escritura pública de fecha 10 de abril de 2003, otorgados en la Notaría Pública de San Miguel, de don Juan Eugenio del Real Armas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
