@@ -1,0 +1,1 @@
+Décimo noveno: El incumplimiento a lo establecido en la presente resolución, en la medida que constituya infracción a lo dispuesto en la Ley General de Pesca y Acuicultura y sus modificaciones, será sancionado conforme a lo dispuesto en dicha ley.
