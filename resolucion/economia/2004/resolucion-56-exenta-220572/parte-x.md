@@ -1,0 +1,1 @@
+Déjase sin efecto, a partir de la fecha de publicación de la presente resolución, la resolución exenta SEC Nº 1.552, de fecha 07.10.1993, la cual establece requisitos mínimos para los Organismos Técnicos de Inspección Periódica de Cilindros para GNC de uso automotriz.
