@@ -1,0 +1,1 @@
+Exceptúanse a las Comisiones Administrativas de los Servidos de Bienestar que integran el Sistema Nacional de Servicios de Salud, del receso dispuesto por el Decreto Ley No. 49, publicado en el Diario Oficial de 12 de octubre de 1973.
