@@ -1,0 +1,4 @@
+DESIGNA A PERSONAS QUE INDICA EN CARGOS DE LA COMISION REGIONAL DE MEDICINA PREVENTIVA E INVALIDEZ (COMPIN)
+Núm. 5 exenta.- Puerto Montt, 25 de enero de 2005.- Vistos estos antecedentes: La necesidad de designar a los funcionarios que trabajarán en los cargos de Presidente de Compin Regional y a aquellos que trabajarán en las Subcomisiones de los Compines Provinciales, conforme la nueva estructura a que se refiere el artículo 14 B número 9 de la ley Nº 19.937 de 2004 modificatoria del DL 2.763 de 1979, como a quienes ejercerán la calidad de Ministros de Fe y asimismo designar a sus subrogantes.
+Teniendo presente: Lo dispuesto en el artículo 14 y 14 B Nº 9 del decreto ley Nº 2.763 de 1979, y su modificación por ley Nº 19.937 de 2004, y lo previsto en la resolución Nº 520 del año 1996 y sus modificaciones, de la Contraloría General de la República, dicto la siguiente,
+Resolución:
