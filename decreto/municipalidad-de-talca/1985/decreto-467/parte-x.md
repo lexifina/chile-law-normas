@@ -1,0 +1,1 @@
+Modifíquese el inciso 1º del Art. 9º de la Ordenanza Local sobre derechos municipales por concesiones, permisos y servicios, estableciéndose que el derecho municipal por el uso de estacionamiento será de $ 25 por hora, con excepción de la calle 1 Sur entre 1 Oriente y 11 Oriente, donde este derecho de estacionamiento será de $ 20 por cada media hora.
