@@ -1,0 +1,1 @@
+Art.10º. Los usuarios que no pagaren las facturas que la Empresa les emite, en la forma que lo estipula el reglamento, serán sancionados con la suspensión de los servicios, si así lo estima procedente el Administrador del Puerto, debiendo éste comunicar de ello a la Dirección de la Empresa Portuaria.

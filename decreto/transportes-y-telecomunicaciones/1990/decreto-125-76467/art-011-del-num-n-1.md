@@ -1,0 +1,1 @@
+Art.11º. Las tarifas que se autoriza fijar para este Decreto, son máximas, pudiendo el Director de la Empresa establecer mediante resolución fundada, valores inferiores a los que más adelante se establecen.

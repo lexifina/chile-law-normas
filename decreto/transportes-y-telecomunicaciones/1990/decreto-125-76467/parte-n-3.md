@@ -1,0 +1,1 @@
+3.- Derógase el Director Supremo (TT. y TT.) Nº 198, publicado en el Diario Oficial del 23 de Noviembre de 1981, que estableció la individualización, reglamento y precios de los Servicios que presta la Empresa Portuaria de Chile, puesto en vigencia por Resolución Nº 236, T.R.C. el 3 de Diciembre de 1981.
