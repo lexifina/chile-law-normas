@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que la subvencion de diez mil pesos ($ 10,000) que consulta el ítem 3,483 de la partida 12 del presupuesto de Instruccion Pública a favor del Patronato de Santa Filomena de Santiago, debe figurar en el párrafo quinto "Asignaciones varias" de la misma partida 12 del referido presupuesto
