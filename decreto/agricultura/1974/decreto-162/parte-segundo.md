@@ -1,0 +1,1 @@
+Segundo.- De acuerdo a los deslindes señalados en el número anterior, no queda comprendida dentro del "Parque Nacional de Turismo El Morado" la terraza aluvial donde se encuentra ubicado el poblado "Villa del Valle".
