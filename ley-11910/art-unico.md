@@ -1,0 +1,1 @@
+"Artículo único.- Queda autorizada la entrada y permanencia en territorio nacional, entre los días 5 y 8 de Octubre de 1955, inclusive, del cuerpo de oficiales y tripulación con armas, del portaaviones "Bennington", de la Armada de los Estados Unidos de América, que en las fechas mencionadas se propone desembarcar en Valparaíso, en visita oficial de confraternidad naval".
