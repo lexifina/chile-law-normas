@@ -1,0 +1,1 @@
+Incorpórase a la nómina de aditivos establecidos por resolución Nº 1.764 del 10 de Agosto de 1981, los productos: "Nitrovin" (1,5 bis (5- nitro 2 furil) 1,4 pentadieno 3 one, hidrocloruro de amidinohidrazona) y "Dimetridazol" (1,2-dimetil-5-nitromidazole).
