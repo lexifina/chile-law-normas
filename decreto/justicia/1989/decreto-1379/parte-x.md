@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Liceo Comercial A No. 56 Insuco Diego Portales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 81, con fecha 29 de septiembre de 1986 y la escritura pública otorgada el 14 de agosto de 1987, ambos ante el Notario Público de Santiago, doña María Gloria Acharán Toledo.
