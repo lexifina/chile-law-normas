@@ -1,0 +1,2 @@
+Desígnase segundo subrogante en el cargo de Director Regional de la VI Dirección Regional Rancagua a doña Beatriz del Carmen Verdugo Aulizo, RUT No.
+2.723.414-3 Directivo grado 10°, Jefe de la División de Resoluciones de la expresada Dirección Regional. La presente resolución modifica en la parte pertinente la Resolución No. 2, de 09 de Enero de 1981, y, por razones impostergables de buen servicio producirá sus efectos a contar desde el 01 de Febrero de 1989.
