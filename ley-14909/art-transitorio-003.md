@@ -1,0 +1,1 @@
+Artículo 3° Facúltase a las instituciones a que se refiere el artículo 2° del decreto con fuerza de ley 39, para otorgar a los adquirentes de viviendas, las mismas franquicias que establece el artículo anterior, en los casos de operaciones ya escrituradas".
