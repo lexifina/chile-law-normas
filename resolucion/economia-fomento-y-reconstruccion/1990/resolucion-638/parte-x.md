@@ -1,6 +1,0 @@
-Por resolución No. 638, de 16 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Carlos Segundo Gutiérrez Ulloa, R.U.T. No. 6.332.713-1, domiciliado en la ciudad de Calbuco, Avenida Los Héroes No. 216, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Banco San Agustín, Comuna de Calbuco, Provincia de Llanquihue, X Región, en un área de 6.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2085 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41° 43' 35,00" S Longitud 73° 04' 20,00" W
-Vértice B Latitud 41° 43' 33,30" S Longitud 73° 04' 12,00" W
-Vértice C Latitud 41° 43' 36,00" S Longitud 73° 04' 19,45" W
-Vértice D Latitud 41° 43' 34,30" S Longitud 73° 04' 12,45" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
