@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, al señor Octavio Gómez Sierpe, Subdelegado Marítimo de 1a. clase, en retiro, el derecho a acogerse a los beneficios otorgados por el artículo 21 del decreto con fuerza de ley N.o 209, de 1953, con el objeto de que reliquide la pensión de que actualmente disfruta de acuerdo a los preceptos de dicha disposición legal.
+El gasto que demande la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
