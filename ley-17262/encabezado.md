@@ -1,0 +1,2 @@
+CONCEDE AUTORIZACION QUE SEÑALA A LA MUNICIPALIDAD TALCA
+Por cuanto el H. Congreso Nacional ha dado su
