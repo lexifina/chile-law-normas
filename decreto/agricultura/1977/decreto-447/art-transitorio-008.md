@@ -1,0 +1,1 @@
+Artículo 8º.- La Comisión tendrá un Secretario Coordinador, que lo será un profesional de la Oficina de Planificación Agrícola designado por el Ministro de Agricultura a propuesta del Director de este Servicio.
