@@ -1,0 +1,3 @@
+1.- Nómbrase al señor Osvaldo Rosales Villavicencio (RUT Nº 6.376.099-4), en el cargo de Director General de Relaciones Económicas Internacionales, grado 2º de la E.U.R. del Escalafón Directivo del mismo servicio, a contar del 11 de marzo del año 2000.
+2.- Por razones impostergables de buen servicio, el señor Osvaldo Rosales Villavicencio, asumirá sus funciones a contar de la fecha señalada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto que signifique este decreto al Subtítulo 21, Item 01, Asignación 001 del Presupuesto en moneda nacional de la Dirección General de Relaciones Económicas Internacionales, vigente para el año 2000.
