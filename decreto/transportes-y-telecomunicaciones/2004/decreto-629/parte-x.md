@@ -1,0 +1,3 @@
+Modifícase la concesión de servicio público de buscapersonas avanzado, señalada en la letra d) de los vistos otorgada a la empresa Compañía de Telecomunicaciones de Chile S.A. RUT Nº 90.635.000-9, en el sentido que su nuevo titular es la empresa Gente de Comunicación Limitada RUT Nº 89.945.000-0, domiciliada en calle Martín de Zamora Nº 5857, Depto. 1204, comuna de Las Condes, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que su antecesora en la concesión.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
