@@ -1,0 +1,1 @@
+Artículo 117.- Los edificios educacionales deberán proyectarse con una dotación mínima de agua potable de 50 litros por día y por alumno externo, 70 litros por día y por alumno medio pupilo y 100 litros por día y por alumno interno. La autoridad municipal podrá autorizar una disminución de los límites fijados cuando en la localidad no exista servicio público de agua potable.

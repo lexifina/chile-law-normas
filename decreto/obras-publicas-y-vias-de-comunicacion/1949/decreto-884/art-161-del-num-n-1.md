@@ -1,0 +1,1 @@
+Artículo 161.- Los dispensarios y policlínicas deberán tener salas de espera para el público; salas para la atención de enfermos, independientes de las primeras; salas para médicos, practicantes y para botica, y servicios higiénicos independientes para el personal y para los enfermos.

@@ -1,0 +1,2 @@
+Artículo 223.- 1.- Los garages de uso público o privado deben estar aislados de las propiedades vecinas en toda su extensión por medio de muros cortafuego y disponer de medios adecuados para combatir incendios, salvo que no haya edificios colindantes a menos distancia de 6 m. Si se edificara con posterioridad a menos distancia, se deberán proporcionar dichos medios.
+2.- En caso de formar parte de un edificio destinado a otros usos, el garage estará revestido totalmente de material contra incendio.

@@ -1,0 +1,3 @@
+Artículo 243.- 1.- Se permitirá emplear en los diversos pisos de una misma obra la construcción Clase B en el o los pisos inferiores y de la Clase C en los superiores. Se podrá autorizar aún el empleo de estas dos clases de construcción en diversas partes de un mismo piso.
+2.- Asimismo, en edificios de dos pisos se permitirá emplear la Clase C o la D en el primero y la E en el segundo.
+3.- En todos los casos en que se empleen diversas clases de construcciones en una misma obra, se adoptarán disposiciones adecuadas en la unión de las distintas clases, para asegurar las debidas condiciones resistentes tanto para las solicitaciones verticales como para las horizontales.

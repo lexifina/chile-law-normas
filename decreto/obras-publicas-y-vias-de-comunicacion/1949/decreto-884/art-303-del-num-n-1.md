@@ -1,0 +1,5 @@
+Artículo 303.- 1.- El cierro provisional de los edificios que se construyen en la línea de la calle podrá ubicarse sobre la acera a una distancia de la línea oficial no superior a la mitad del ancho de aquélla, si ésta excede de 1,50 m.
+2.- En los demás casos, esa distancia no podrá ser generalmente mayor de 0,70 m.
+3.- La Dirección de Obras Municipales podrá exigir la ejecución de obras provisionales que aseguren la permanencia del tránsito pedestre al costado de la construcción, en todos aquellos casos en que sea indispensable comprometer algún espacio de la acera para la ejecución de las obras, a lo menos hasta que hayan alcanzado, en la línea de fachada, el nivel de dicha acera.
+4.- El cierro podrá retirarse una vez que el muro de fachada haya alcanzado la altura del primer piso y recolocarse al ejecutar el estuco de la muralla de la planta baja.
+5.- La Dirección de Obras Municipales podrá exigir que el cierro sea cubierto con un techo protector resistente e inclinado hacia el interior cuando el edificio en construcción tenga más de dos pisos.

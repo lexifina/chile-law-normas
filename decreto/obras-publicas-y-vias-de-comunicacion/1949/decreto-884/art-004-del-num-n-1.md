@@ -1,0 +1,2 @@
+Artículo 4.o.- Ninguna persona podrá exhibir en tableros o avisos colocados en el sitio de las obras otro título profesional o calidad que el que figura en su inscripción en el Registro respectivo.
+Las Direcciones de Obras Municipales llevarán un Registro de Constructores y Contratistas inscritos y calificados previamente por el Colegio de Arquitectos de Chile, sin perjuicio de lo estipulado en el decreto N.o 1,767, de 5 de Septiembre de 1945.

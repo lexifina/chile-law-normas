@@ -1,0 +1,1 @@
+Artículo 97.- Los edificios de residenciales, hoteles, casas de departamentos, oficinas, etc., y con excepción de los edificios incombustibles no destinados a hoteles, que tengan más de tres pisos, deberán tener la escalera y su caja de material incombustible.

@@ -1,0 +1,4 @@
+Artículo 94.- En los demás edificios se requiere que sean construídos contra incendio:
+a) Las partes destinadas a elaborar o almacenar productos inflamables, explosivos y substancias o materiales fácilmente combustibles. Cuando se trate de almacenamiento de maderas, el recinto total ocupado por éstas debe ser rodeado con muros contra incendio, hasta una altura mínima de 0,80 m. sobre las techumbres de las propiedades vecinas.
+b) Las escaleras y cajas de escaleras, ascensores y cajas de ascensores, de edificios escolares, comerciales, industriales, hospitales, casas de departamentos residenciales, cuarteles, teatros y hoteles.
+c) Las partes destinadas al comercio, industria o talleres, cuando los pisos superiores sean destinados a habitaciones y hoteles. En este caso, también las puertas y ventanas de aquellas partes de edificio que den a calles, pasajes o patios deben ser construídos con materiales contra incendio.

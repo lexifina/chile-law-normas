@@ -1,0 +1,1 @@
+Artículo 328.- En el caso de calderas de vapor a baja presión se deberá colocar un tubo de seguridad de altura inferior a 5 m. de columna de agua. Este tubo puede ser reemplazado por una válvula de seguridad cuyo funcionamiento no pueda ser interrumpido por la intervención del personal que atienda las calderas u otras personas ajenas a ellas.

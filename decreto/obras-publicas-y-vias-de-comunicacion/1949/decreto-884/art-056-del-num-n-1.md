@@ -1,0 +1,2 @@
+Artículo 56.- 1.- Ningún edificio podrá habitarse antes de que se haya efectuado la inspección final.
+2.- Sin embargo, la Dirección de Obras Municipales podrá autorizar que se habite parte de un edificio, siempre que no existan inconvenientes, habida consideración a la naturaleza de las construcciones, las condiciones climatéricas locales, la estación del año y otras circunstancias influyentes desde el punto de vista higiénico.

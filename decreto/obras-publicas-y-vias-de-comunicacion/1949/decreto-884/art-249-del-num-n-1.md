@@ -1,0 +1,2 @@
+Artículo 249.- 1.- La determinación de las solicitaciones sísmicas y fatiga que ellas producen en los materiales se hará, en general, por las ecuaciones de la dinámica.
+2.- Podrán también calcularse de acuerdo con la teoría expuesta en el Anexo N.o II del Informe de la Comisión designada por decretos números 322, de 15 de Febrero de 1939, y 651, de 11 de Abril del mismo año, del Ministerio de Fomento, que estudió el terremoto de Chillán, con los siguientes valores y coeficientes:

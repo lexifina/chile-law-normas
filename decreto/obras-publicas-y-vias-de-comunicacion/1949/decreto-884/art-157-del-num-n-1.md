@@ -1,0 +1,1 @@
+Artículo 157.- Estos edificios deben cumplir, en cuanto les sean aplicables, las disposiciones relativas a edificios de uso público contenidas en la presente Ordenanza, y particularmente las que se consultan en los Capítulos VIII, X y XXI.

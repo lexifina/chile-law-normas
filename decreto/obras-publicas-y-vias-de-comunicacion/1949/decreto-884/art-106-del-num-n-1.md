@@ -1,0 +1,1 @@
+Artículo 106.- Los caños de chimeneas o conductos de humo que deban atravesar un cielo, suelo o techumbre combustible se aislarán por medio de un doble caño de radio superior en 0.20 m. a lo menos al del tubo de humo o con un material incombustible.
