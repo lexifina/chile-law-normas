@@ -1,0 +1,1 @@
+Art. 33º.- No podrá otorgarse el certificado respectivo que las hace acreedoras a los beneficios tributarios, a aquellas entidades que no se hayan inscrito en el registro establecido en el art. 22º de la presente ordenanza.
