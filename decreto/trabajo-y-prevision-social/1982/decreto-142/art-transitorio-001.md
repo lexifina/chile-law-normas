@@ -1,0 +1,2 @@
+Artículo 1°.- Mientras se mantenga la vigencia del D.L. N° 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 10, 11, 12, 13, 14 y 15.
+Durante dicho lapso, las atribuciones y obligaciones que el artículo 15° confiere a la Comisión serán ejercidas por el Secretario General de la Junta Nacional de Auxilio Escolar y Becas, quien podrá delegar en conformidad a las normas del decreto ley referido.
