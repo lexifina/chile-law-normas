@@ -1,0 +1,2 @@
+Publíquese, comuníquese tómese razón.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Manuel Concha Martínez, Brigadier General, Ministro de Economía, Fomento y Reconstrucción.- Hernán Büchi Buc, Ministro Hacienda.- Samuel Lira Ovalle, Ministro de Minería.
+Lo que transcribo a usted para Su conocimiento.- Saluda atentamente a usted.- Norman Bull de la Jara, Subsecretario de Economía, Fomento y Reconstrucción.
