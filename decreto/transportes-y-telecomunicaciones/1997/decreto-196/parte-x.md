@@ -1,0 +1,1 @@
+Desígnase a contar de esta fecha como directores de la Empresa de Ferrocarriles del Estado, a don Alvaro Clarke de la Cerda, a don Roberto Souper Rodríguez y a don Sergio Lorenzini Correa, quienes por razones impostergables de buen servicio deberán asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
