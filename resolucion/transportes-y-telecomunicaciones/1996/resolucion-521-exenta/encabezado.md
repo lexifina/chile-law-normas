@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 521 exenta.- Santiago, marzo 28 de 1996.- Vistos y considerando: el DFL N° 10, de 1981, de Telecomunicaciones, el Decreto de Interior N° 1082, de 1971, la Resolución Exenta N° 586, de 1990 de esta entidad, el acuerdo de Directorio N° 010/96 de fecha 1 de febrero 1996, que aprobó la emisión postal, "175 Aniversario del Liceo de Hombres de La Serena", la Resolución N° 55, de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confiere la Resolución N° 233, de 1994 y la 1861, de 1995, dicto la siguiente:
+Resolución:
