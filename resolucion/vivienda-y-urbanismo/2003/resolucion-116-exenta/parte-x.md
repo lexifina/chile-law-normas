@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 89 (V. y U.), de 1999, en el sentido de agregar a la letra d) del número 4, el siguiente nuevo inciso:
+"En casos especiales en que se requieran proyectos destinados a resolver problemas que pongan en riesgo la vida o la seguridad de los habitantes del condominio, se podrá incluir en el valor de la obra de mejoramiento del condominio el estudio técnico respectivo. Dicho estudio deberá ser debidamente valorizado, especificado y aprobado por el Servicio respectivo y su costo se cancelará con cargo a la obra.".
