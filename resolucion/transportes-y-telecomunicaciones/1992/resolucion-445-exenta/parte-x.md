@@ -1,0 +1,1 @@
+Suspéndase el día domingo 28 de Junio de 1992 la restricción vehicular para los buses y taxibuses de locomoción colectiva, que establece el No. 4 de la Resolución Exenta No. 231 de esta Secretaría Regional, publicada en el Diario Oficial de 25 de Marzo de 1992.
