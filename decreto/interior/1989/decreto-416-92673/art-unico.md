@@ -1,0 +1,1 @@
+Artículo único: Apruébanse los Estatutos de la "Unión Comunal de Juntas de Vecinos de La Pintana", de la Comuna del mismo nombre, Exp. 9.569, Región Metropolitana. Inscríbase en los registros correspondientes.
