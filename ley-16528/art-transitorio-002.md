@@ -1,1 +1,1 @@
-Artículos transitorios (Arts. 1-2) Artículo 2°.- No obstante lo dispuesto en el artículo 18°, mientras el Presidente de la República no dicte el Reglamento a que se refiere el artículo 3°, continuará en vigencia el artículo 13° del DFL. N° 256, de 1960."
+Artículo 2° No obstante lo dispuesto en el artículo 18°, mientras el Presidente de la República no dicte el Reglamento a que se refiere el artículo 3°, continuará en vigencia el artículo 13° del decreto con fuerza de ley 256, de 1960".
