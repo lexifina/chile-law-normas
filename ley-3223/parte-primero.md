@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Autorízase al Presidente de la República para invertir hasta la suma de treinta i cuatro mil peso ($ 34,000) en atender al mayor gasto que haya demandado durante el año 1916 la alimentacion de los cadetes de la Escuela Militar.
