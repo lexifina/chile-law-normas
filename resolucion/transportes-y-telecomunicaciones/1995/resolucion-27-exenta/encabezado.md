@@ -1,0 +1,2 @@
+FIJA ANTIGÜEDAD MAXIMA A VEHICULOS QUE INDICA PARA EFECTUAR SERVICIOS ESPECIALES DE TRANSPORTE DE PASAJEROS Núm. 27 exenta.- Valparaíso, 09 de Marzo de 1995.- Visto: Las facultades que me confiere el artículo 6° del D.S. N° 237/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y Considerando: Que es necesario minimizar los efectos negativos que se pueden derivar de la prestación de servicios especiales de transporte de pasajeros en todas las vías públicas que utilicen.
+R e s u e l v o:
