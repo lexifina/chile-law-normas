@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Ministerio Evangélico Carcelario Nacional'', la cual podrá usar indistintamente el nombre de ''Fundación Recab'', con domicilio en la provincia Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de septiembre de 1997, 23 de junio de 1998, 20 de enero y 25 de marzo de 1999, todas otorgadas ante el notario público de Santiago, don Aliro Veloso Muñoz.
