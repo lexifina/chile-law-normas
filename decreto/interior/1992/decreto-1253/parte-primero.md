@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar de esta fecha, la renuncia voluntaria presentada por don Marcelo Schilling Rodríguez a sus funciones como integrante del Consejo Coordinador de Seguridad Pública, creado por D.S. N° 363, de 18 de Abril de 1991 y modificado por D.S. N° 4 de 6 de Enero de 1992, ambos del Ministerio del Interior.
