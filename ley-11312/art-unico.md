@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Luz Montes Velasco, viuda del ex Jefe de Sección Pensiones del Departamento del Personal y Bienestar de los Ferrocarriles del Estado, don Luis Alfredo Schmidt Mac-Quede, y a sus hijos menores Luis Alfredo, Luis Rodolfo, Luz María, Cristian Alejandro y Sandra Cecilia Schmidt Montes, una pensión de ocho mil pesos ($ 8.000) mensuales, con derecho a acrecer.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
