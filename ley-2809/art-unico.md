@@ -1,0 +1,1 @@
+Artículo único.-Se autoriza a la Municipalidad de Chillan para cobrar veinte centavos por cada animal vacuno o caballar i diez centavos por cada ovino o porcino, que se introduzcan a la feria Municipal.
