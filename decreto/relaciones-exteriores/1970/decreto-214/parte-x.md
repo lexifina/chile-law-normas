@@ -1,0 +1,1 @@
+Cúmplase y llévese a efecto en todas sus partes el acuerdo sobre tramitación de exhortos judiciales suscrito con el Gobierno del Brasil, publicándose copia autorizada de su texto en el Diario Oficial.
