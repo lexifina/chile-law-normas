@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION EXENTA No. 2.041, DE 1987
+Núm. 1.332 exenta.-Santiago, 15.11.88. - Vistos: El decreto No. 34 de 1988, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias de que trata el artículo 5° del mismo decreto; la resolución exenta No. 2041, de 1987, que complementa el sistema tarifario y fija valores que indica, modificada por resoluciones exentas No. 385 y No. 727, de 1988, en las materias que señalan; el Acuerdo de Directorio No. 104/88 del 02 de noviembre de 1988, la resolución No.
+1.050, de 1980, de la Contraloría General de la República; y las facultades que me confiere la resolución No. 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
