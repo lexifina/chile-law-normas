@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION Nº 98 EXENTA, DE 2001
+Núm. 113 exenta.- Santiago, 2 de abril de 2003.- Visto: Lo dispuesto en el artículo 1º de la Constitución Política de la República de Chile, artículo 3º de la ley Nº 18.575 de Bases Generales de la Administración del Estado, la ley Nº 18.059; los artículos 113 y 118 de la ley Nº 18.290, de Tránsito y la ley Nº 19.300 de Bases del Medio Ambiente; el decreto supremo Nº 16/98 y sus modificaciones del Ministerio Secretaría General de la Presidencia, que contiene el Plan de Prevención y Descontaminación Atmosférica de la Región Metropolitana; el decreto supremo Nº 83/85, del Ministerio de Transportes y Telecomunicaciones; la resolución Nº 59/85 de la misma Secretaría de Estado, la resolución exenta Nº 98, de 30 de marzo de 2001, modificada por las resoluciones exentas Nº 109/2001 y 228/2002, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+Considerando:
+1.- El impacto vial producido por los trabajos de extensión de la Línea Nº 5 del Ferrocarril Metropolitano, ejecutados por Metro S.A., los que impiden la aplicación de la reversibilidad en un sector de la Av. Vicuña Mackenna.
+2.- La necesidad de adoptar medidas que permitan facilitar el transporte colectivo de pasajeros en las zonas afectadas por los aludidos trabajos.
+R e s u e l v o:
