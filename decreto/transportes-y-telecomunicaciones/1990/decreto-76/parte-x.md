@@ -1,0 +1,3 @@
+1.- Autorízase a la Sociedad de Comunicaciones Domingo Ortiz de Rozas Limitada, para transferir a don Héctor Caro Luque, Rol Unico Tributario Nº 3.999.102-0, la concesión de Radiodifusión Sonora en Frecuencia Modulada, para la ciudad de La Ligua, que le fuera otorgada por Decreto Supremo Nº 70, de 08 de Junio de 1979, del Ministerio de Transportes y Telecomunicaciones.
+2.- El nuevo concesionario gozará de los mismos derechos y estará afecto a las mismas obligaciones que la concesionaria primitiva.
+3.- Será obligación del nuevo concesionario el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que le sean aplicables, atendida la calidad de concesionario que adquirirá.
