@@ -1,0 +1,2 @@
+1.- Derógase decreto Nº 487 de 04 de Julio de 1986, del Ministerio de Educación Pública.
+2.- Desígnase a contar del lº de Agosto de 1986, y en carácter de indefinido, a Dn. Marcelo Enrique Venegas Palacios, Director de la División Nacional de Comunicación Social, para que en representación del Ejecutivo integre el Consejo Nacional de Televisión, y en calidad de Subrogante, desde la misma fecha y por igual período a doña Leslie Ray Cooper Allan, Subdirectora de la División Nacional de Comunicación Social.
