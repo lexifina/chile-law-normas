@@ -35,3 +35,6 @@ g) ZRI-6 Zona de Restricción Planta de Tratamiento La Ligua.
 Esta Zona se grafica en el Plano M.P.I.V. 2.
 Corresponde al emplazamiento propuesto por ESVAL S.A. para la nueva planta de tratamiento de aguas servidas, ubicada en sector Quebradilla, Comuna de La Ligua.
 En esta Zona sólo se permitirá su uso específico y las instalaciones mínimas complementarias.
+h) Establécese como áreas de restricción la Zona ZRI-7, con prohibición de edificar en ella, las fajas de 35 m. de ancho medidas a cada lado de la faja fiscal de la Vía 2A-3 y de las Vías Intercomunales que desembocan en ella.
+En los puntos de encuentro de la mencionada Vía 2A-3 con otras vías intercomunales, el límite de la faja de restricción es el que se grafica en el plano MPIV RA-2.
+Así mismo, se establece que los predios no podrán acceder directamente a la Vía 2A-3, sino que a una calle de servicio paralela a ella, la cual sólo podrá conectarse con la aludida Vía 2A-3, mediante empalmes cuya distancia entre sí, y de ellos con respecto a los puntos de encuentro de la Vía 2A-3 con otras vías intercomunales, no podrá ser inferior a 600 m., debiendo contarse con la autorización de la Dirección Regional de Vialidad, para la solución del empalme definitivo.
