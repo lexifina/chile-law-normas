@@ -1,0 +1,5 @@
+1.o Autorízase la existencia y apruébanse los estatutos de la Sociedad Anónima denominada "Compañía de Seguros La Trasandina" que constan de la escritura pública que se acompaña, otorgada en Valparaiso el 22 de abril último, ante el notario don Arturo Bascuñan Cruz.
+2.o Habiéndose hecha efectiva una cuota superior a cien mil pesos ($ 100,000), según consta del certificado que se acompaña, declárase legalmente instalada a dicha Sociedad, debiendo iniciar sus operaciones dentro del plazo de noventa días, contados desde la fecha del presente decreto.
+3.o Clasifícase como de segunda clase a dicha Compañía para los efectos del pago del impuesto respectivo.
+4.o Para que la Sociedad pueda contratar seguros sobre accidentes del trabajo, deberá dar previamente cumplimiento a lo dispuesto en el decreto reglamentario número 2,323, espedido por el Ministerio del Interior el 19 de junio de 1917.
+5.o Dése cumplimiento a lo prescrito en el artículo 440 del Código de Comercio, modificado por la lei número 1,020, de 31 de enero de 1898.
