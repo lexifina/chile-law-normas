@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Ermita de San Antonio'', con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 6 de marzo y 3 de septiembre de 1998, otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín.
