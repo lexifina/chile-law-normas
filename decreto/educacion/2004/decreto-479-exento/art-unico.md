@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Histórico la "Ex Casa Patronal de la Chacra Lo Negrete", actual Casa Consistorial de Conchalí, ubicada en Avenida Independencia Nº 3499, de la comuna de Conchalí, provincia de Santiago, Región Metropolitana.
+Los límites del área protegida son los siguientes: por el norte, el eje de la calzada de Avenida La Palma; por el sur, con muro medianero; por el oriente, con el eje de la calzada de Avenida Independencia; y por el poniente con muro medianero, según se indica en plano adjunto que forma parte del presente decreto.
