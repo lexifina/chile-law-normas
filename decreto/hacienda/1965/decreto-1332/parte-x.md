@@ -1,0 +1,3 @@
+1.o- Déjase sin efecto el decreto de Hacienda N.o 1.087, de 30 de Abril de 1965, no tramitado.
+2.o- El impuesto a la renta mínima presunta, establecido en el Párrafo I del Título I de las Disposiciones Transitorias de la ley N.o 16.250, se pagará durante el año 1965, en dos cuotas iguales, la primera en el mes de Agosto de 1965, junto con entregar la declaración respectiva, y la segunda en el mes de Noviembre del mismo año.
+El procedimiento administrativo que se aplicará en la declaración y pago de este impuesto, será el establecido en el decreto de Hacienda N.o 900, de 27 de Enero de 1960, y sus modificaciones posteriores.
