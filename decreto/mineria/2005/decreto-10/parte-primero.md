@@ -1,0 +1,1 @@
+Artículo primero: Renuévase, por el período de 1 año, a contar del 13 de marzo de 2005, el nombramiento de don Alvaro Varela Walker, RUT 6.017.650-7, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el señor Presidente de la República.
