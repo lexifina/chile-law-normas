@@ -1,0 +1,1 @@
+1.- Acéptase la renuncia voluntaria a D. Adriana Elisabeth Hoffmann Jacoby, R.U.T. Nº4.130.242-9, al cargo de Directora Ejecutiva de la Comisión Nacional del Medio Ambiente, grado 1C de la E.U.S., a contar del 7 de noviembre de 2001.
