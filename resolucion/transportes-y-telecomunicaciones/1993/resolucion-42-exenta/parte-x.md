@@ -1,0 +1,1 @@
+El horario de la Restricción Vehicular a que alude la Resolución Exenta N°27, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, publicada en el Diario Oficial el 28 de Agosto de 1993, para el día 07 de Diciembre de 1993, será hasta las 15:00 horas.
