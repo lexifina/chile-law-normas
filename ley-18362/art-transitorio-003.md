@@ -1,0 +1,1 @@
+Artículo 3°.- Mientras no entre en vigencia la ley N° 18.287, las infracciones a que se refiere este cuerpo legal serán conocidas y sancionadas por el juez de policía local con jurisdicción en la comuna en que se hubieren cometido, en conformidad al procedimiento establecido en la ley N° 15.231.
