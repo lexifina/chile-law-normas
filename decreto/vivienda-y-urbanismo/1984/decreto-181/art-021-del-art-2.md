@@ -1,4 +1,43 @@
 ARTICULO 21.- Las Zonas que se establecen en el artículo precedente tendrán los usos del suelo y las condiciones de subdivisión predial y de edificación que a continuación se indican:
+Zona H:
+Usos permitidos : Vivienda, Equipamiento de
+Nivel Comunal correspondiente
+a Servicios Públicos,
+Seguridad, Culto, Arcas
+Verdes y Vialidad.
+Usos prohibidos : Todos los no mencionados como
+usos permitidos.
+Condiciones de
+Subdivisión Predial : A) Superficie predial mínima:
+450 m2.
+B) Frente predial mínimo:
+15 m.
+Condiciones de
+Edificación : A) Porcentaje máximo de
+ocupación de suelo: 40%.
+B) Sistemas de agrupamiento:
+aislado y pareado.
+C) Altura máxima de
+edificación: quedará
+determinada por la
+aplicación de las normas
+sobre rasantes y
+distanciamientos a que se
+refiere el artículo 11 de
+la presente Ordenanza,
+debiéndose cumplir, además
+en aquellos predios que
+deslindan con la Avda. Carlos
+Alessandri, entre las calles
+San Eugenio y A. Casanova,
+con una altura no superior
+a dos pisos, no pudiéndose
+sobrepasar en todo caso
+los 7 m de altura.
+D) Antejardín mínimo: 5 m.
+E) Coeficiente de
+constructibilidad máximo:
+0,8.
 Zona H 1:
 Usos permitidos : Vivienda; equipamiento;
 oficinas; comercio; áreas
@@ -81,6 +120,43 @@ M.L.
 E) Coeficiente
 constructibilidad: 0,80
 máx.
+Zona H4 : Corresponde a Zona
+Habitacional, de una
+superficie aproximada de
+3.2 h . (90 m x 335 m.
+aprox., de acuerdo a lo
+graficado en el plano).
+Usos permitidos : Vivienda; Areas Verdes;
+Vialidad.
+Usos prohibidos : Todos los no mencionados
+como usos permitidos.
+Condiciones de
+subdivisión predial : A) Superficie predial
+mínima: 500 m2.
+B) Frente predial mínimo:
+15 m.
+Condiciones
+de edificación : A) Porcentaje máximo de
+ocupación del suelo: 25% .
+B) Sistema de agrupamiento:
+aislado.
+C) Altura máxima de
+edificación: 2 pisos.
+D) Antejardín mínimo: 5 m.
+E) Coeficiente
+constructibilidad:
+0,5 max.
+F) Número de viviendas por
+predio: 1
+G) Densidad: 100 hab/ha.
+H) Estacionamiento: 1
+por cada vivienda, ubicado
+en el interior del predio
+cuya edificación genera la
+obligación.
+I) Superficie Area Verde
+dentro del predio: 40%
+mínima.
 Zona TH:
 Usos permitidos : Equipamiento turístico;
 vivienda; comercio; áreas
@@ -107,6 +183,49 @@ M.L.
 E) Coeficiente
 constructibilidad: 2,00
 máx.
+Zona TH1 :
+Usos permitidos : Vivienda; Equipamiento
+Turístico; Hoteles; Areas
+Verdes y Vialidad.
+Usos prohibidos : Todos los no mencionados como
+permitidos. Se prohibe
+expresamente Comercio;
+Moteles y Discoteques.
+Condiciones de
+subdivisión predial : A) Superficie predial mínima:
+1.200 m2.
+B) Frente predial mínimo:
+20 m.
+Condiciones de
+edificación : A) Porcentaje máximo de
+ocupación del suelo: 20% .
+B) Sistema de agrupamiento:
+aislado.
+C) Altura máxima de
+edificación: para
+Vivienda: 2 pisos;
+para Equipamiento
+Turístico y Hoteles se
+aplicarán rasantes
+de 45° para determinar
+la altura máxima.
+D) Antejardín mínimo: 5 m.
+E) Coeficiente
+constructibilidad:
+0,20 max.-
+F) Número de viviendas por
+predio: 1
+G) Densidad: 50 hab/ha.
+H) Estacionamientos: 1 por
+cada vivienda; 1 por cada
+30 m2., edificados de
+Equipamiento Turístico o
+de Hotel.
+Los estacionamientos se
+ubicarán en el interior
+del predio cuya
+edificación genera la
+obligación.
 Zona C 1:
 Usos permitidos : Comercio; equipamiento;
 oficinas; talleres
@@ -166,6 +285,60 @@ M.L.
 E) Coeficiente
 constructibilidad: 0,80
 máx.
+Zona EL : Corresponde a terrenos con
+fuerte pendiente destinados
+exclusivamente a edificios
+escalonados.
+Usos permitidos: : Vivienda; Equipamiento
+Turístico; Hoteles; Areas
+Verdes y Vialidad.
+Usos prohibidos : Todos los no mencionados como
+permitidos. Se prohiben
+expresamente: Comercio;
+Moteles y Discoteques.
+Condiciones de
+subdivisión predial : A) Superficie predial mínima:
+2.000 m2.
+B) Frente predial mínimo:
+20 m.
+Condiciones de
+edificación : A) Porcentaje máximo de
+ocupación del suelo: 80% .
+B) Sistema de agrupamiento:
+aislado.
+C) Altura máxima de
+edificación:
+2 pisos en cada nivel del
+escalonamiento.
+En todo caso, la altura
+de las edificaciones
+quedará limitada
+por la aplicación de la
+rasante horizontal que
+corresponde a la altura
+de la calzada del camino
+en pendiente que da
+acceso a la meseta
+superior.
+D) Antejardín mínimo: 3 m.
+E) Coeficiente
+constructibilidad:
+1,5 m x.
+F) Densidad: 750 hab/h .
+G) Estacionamientos:
+1 por cada vivienda;
+1 por cada 30 m2
+edificados de Equipamiento
+Turístico y Hoteles.
+Los estacionamientos se
+ubicarán en el interior
+del predio cuya
+edificación genera la
+obligación.
+Zona EL 1 : Regirán las mismas normas
+que para la Zona EL, salvo la
+superficie predial mínima
+que será 1.000 m2.
 Zona ED:
 Usos permitidos : Equipamiento deportivo y
 recreacional; áreas
@@ -279,10 +452,12 @@ Zona PET:
 Usos permitidos : Equipamiento turístico,
 áreas verdes y vialidad.
 Usos prohibidos : Todos los no mencionados
-como usos permitidos.
+como usos permitidos. Se
+prohibe expresamente Moteles
+y Discoteques.
 Condiciones de
 subdivisión predial : A) Superficie predial
-mínima: 2.000 mts.2.
+mínima: 1.750 m2.
 B) Frente predial mínimo:
 30 M.L.
 Condiciones de
@@ -298,6 +473,24 @@ M.L.
 E) Coeficiente
 constructibilidad: 0,30
 máx.
+F) Estacionamiento: 1 por cada
+30 m2 edificados, ubicados
+en el interior del predio
+cuya edificación genera la
+obligación.
+G) Superficie Area Verde y
+Forestación dentro del
+predio: 70% mínimo.
+Zona M : Corresponde al mirador
+existente, de una superficie
+no inferior a 0,32 h , según
+se grafica en el Plano
+aprobado por Decreto
+Alcaldicio No. 154.
+Usos permitidos : Exclusivamente paseo mirador
+público con acceso vehicular.
+Usos prohibidos : Todos los no mencionados como
+usos permitidos.
 ZONA SN: Comprende la Zona de
 Restricción Ecológica no
 edificable ni subdivisible

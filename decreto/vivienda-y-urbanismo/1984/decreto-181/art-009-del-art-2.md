@@ -1,1 +1,1 @@
-ARTICULO 9.- Altura de Edificación: La altura máxima quedará definida por las rasantes a que se refiere el Art. 11 de la presente Ordenanza, sin perjuicio de lo indicado para la zona C2 y RC.
+ARTICULO 9.- Altura de Edificación, La altura máxima quedará definida por las rasantes a que se refiere el artículo 11 de la presente Ordenanza, debiéndose cumplir además en las zonas C2, RC, H, H4, TH1. EL y EL1, con la altura máxima establecida en el artículo 21 para dichas zonas.
