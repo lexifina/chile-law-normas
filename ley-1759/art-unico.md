@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Se reemplaza la glosa del item 3360 de la partida 188 del Presupuesto de Instruccion Pública por la siguiente;
+Para pagar el mayor sueldo de los preceptores que cuentan con mas de diez años de servicios, en conformidad a la lei número 1325, de 10 de Enero de 1900, debiendo comprobarse previamente, en cada caso, por el Inspector Jeneral de Instruccion Primaria, el tiempo que hubiere servido.
