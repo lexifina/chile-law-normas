@@ -1,0 +1,1 @@
+Cuarto - Las infracciones al presente decreto serán sancionadas administrativamente por el citado Servicio Agrícola y ganadero, sin perjuicio de las sanciones penales que procedan y sean aplicables por la justicia ordinaria.
