@@ -1,0 +1,1 @@
+Artículo 2º: Durante el plazo establecido en el artículo anterior, toda señal que aumente o disminuya el límite de velocidad establecido por la Ley de Tránsito podrá ser fiscalizada a través de equipos de reproducción de la imagen activados por medio de sensores, siempre que se encuentre justificada por el referido estudio.
