@@ -1,0 +1,1 @@
+Derógase el decreto número 844 de 1967 de este Ministerio y agrégase el Art. 11º letra a) del decreto Nº 1.205 de 1944 también de este Ministerio, la expresión 'a cada parte;' a continuación del guarismo '2%'.
