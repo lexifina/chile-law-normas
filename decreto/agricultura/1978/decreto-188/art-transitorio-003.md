@@ -1,0 +1,1 @@
+Artículo 3°.- La Unidad Técnica de Semillas creada por el Servicio Agrícola y Ganadero de conformidad al decreto supremo N° 443, de 1977, del Ministerio de Agricultura, continuará funcionando conforme a su organización actual, mientras no se resuelva por dicho Ministerio su ubicación y organización definitivas, de conformidad a la ley y reglamentos que correspondan.
