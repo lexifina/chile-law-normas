@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que invierta hasta la suma de veinte mil libras esterlinas ($20,000) en la adquisision de las instalaciones complementarias del Establecimiento Fiscal de Especies Valoradas.
