@@ -1,0 +1,1 @@
+Artículo 43° Las sanciones establecidas en el presente reglamento serán aplicadas por el Alcalde, previa investigación sumaria de los hechos, que se realizará conforme a las normas y procedimientos establecidos en la ley N°18.883, sin perjuicio de las sanciones administrativas que fueren procedentes.

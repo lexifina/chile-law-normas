@@ -1,0 +1,1 @@
+Artículo 17° Los afiliados al Servicio de Bienestar, su cónyuge, sus hijos, tendrán derecho a los beneficios y ayudas que se contemplen en el presente Reglamento, según la disponibilidad presupuestaria y previa calificación de las necesidades. Los afiliados recibirán también ayuda por sus padres sólo en el caso de fallecimiento.

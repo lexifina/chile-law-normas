@@ -1,0 +1,1 @@
+Artículo 31° El quórum mínimo requerido para que sesione el Comité de Bienestar será de 4 miembros, a excepción de la primera reunión en donde se elige al Presidente y en la que deberán estar todos presentes.
