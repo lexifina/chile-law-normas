@@ -1,0 +1,1 @@
+Desígnase a contar del 11 de Marzo de 1990 al Sr. Ignacio Echevarría Araneda, Rut. 3.801.064-6, como Director de la Empresa de los Ferrocarriles del Estado quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto. El Sr. Echevarría deberá rendir fianza.
