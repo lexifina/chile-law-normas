@@ -1,0 +1,2 @@
+Se complementa el decreto supremo No. 702, de 10 de marzo de 1904, que aprobó las reformas introducidas a sus estatutos por la entidad denominada "Gremio de Abastos", con domicilio en la provincia de Santiago, Región Metropolitana y personalidad jurídica concedida por decreto supremo No.
+1.097, de 15 de junio de 1893, en el sentido de señalar que dichas reformas constan en la escritura pública de fecha 9 de enero de 1904, otorgada ante el Notario Público de Santiago, don Eduardo Reyes Lavalle.
