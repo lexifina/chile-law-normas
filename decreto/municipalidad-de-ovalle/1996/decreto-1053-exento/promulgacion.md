@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial.- Comuníquese a Carabineros de Chile, Secretaría Municipal, Dirección de Tránsito y Transporte Público, Asesoría Jurídica.- Archívese.- Sergio Peralta Morales, Alcalde.- Claudio Rentería Larrondo, Secretario Municipal.
