@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación Evangélica Enmanuel de Chile", con domicilio en la ciudad de Lota, comuna de Lota.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 11 de Julio de 1973, y 26 de Junio de 1974, otorgadas ante el notario de Lota, don Héctor Bown Ortega.
