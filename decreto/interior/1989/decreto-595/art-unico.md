@@ -1,0 +1,1 @@
+Artículo único: Apruébanse las modificaciones introducidas en el artículo 3° de los Estatutos de la Junta de Vecinos "Las Vegas", Unidad Vecinal A-4, Comuna de Villa Alemana, aprobados por Decreto Supremo de Interior No. 064, de 1985, Diario Oficial No. 32.098, de 1985, Exp. 5.728, V Región. Inscríbase en los registros correspondientes.
