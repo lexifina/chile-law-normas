@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos lo, 3° incisos primero y segundo, 45° letra g), 46° inciso segundo y 50° inciso segundo de los estatutos de la junta de Vecinos "Población El Peñón", Unidad Vecinal N° B-14 (ex D-14), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 670 de 02 de Junio de 1983, Expediente 4374/83, Región Metropolitana.
+Inscríbase en los registros correspondientes.
