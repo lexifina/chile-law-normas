@@ -1,0 +1,1 @@
+ARTICULO 24°.- El resultado, a que se refiere el artículo anterior, será hecho público oficialmente, en la forma y por los medios que Polla estime adecuados y tendrá el carácter de "provisorio" hasta que, expirado el plazo que más adelante se establece, se decida sobre la procedencia de los reclamos que puedan interponerse en su contra.

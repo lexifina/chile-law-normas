@@ -1,0 +1,2 @@
+ARTICULO 19°.- El programa de la fecha se entenderá íntegramente cumplido si se realizan, a lo menos, diez de los eventos programados. Para establecer el resultado de empate o ganador de los no realizados, se efectuará un sorteo ante Notario Público.
+Los resultados establecidos por este sorteo serán considerados inamovibles y definitivos aunque resultaren distintos a los que posteriormente se produzcan al efectuarse el o lo partidos postergados.

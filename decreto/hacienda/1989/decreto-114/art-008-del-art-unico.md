@@ -1,0 +1,3 @@
+ARTICULO 8°.- Las apuestas se recibirán en las Agencias Oficiales y puntos de venta que Polla Chilena de Beneficencia haya autorizado especialmente para ello.
+Los contratos que la Empresa celebre con sus Agentes se ajustarán a las normas de los artículos 31° y siguientes de este Reglamento y a las demás que Polla Chilena estime necesarias.
+Los Agentes Oficiales son comisionistas cuyos derechos y obligaciones se regirán por las cláusulas que se pacten en los respectivos contratos y, supletoriamente, por las disposiciones del Título VI del Libro II del Código del Comercio, en lo que sean aplicables y en cuanto no se opongan al presente Reglamento.
