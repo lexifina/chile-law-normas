@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijas solteras del coronel don Vicente Montauban Z. una pensión de doscientos pesos ($ 200) mensuales, de que gozarán con arreglo a la lei de montepío militar.
