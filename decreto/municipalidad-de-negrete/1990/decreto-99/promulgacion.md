@@ -1,0 +1,1 @@
+- Hugo S. Raber Figueroa, Alcalde (S).- Rosa E. Lagos Castillo, Secretario Municipal (S).
