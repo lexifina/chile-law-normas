@@ -1,0 +1,6 @@
+# Decreto 1344 de 1980, Ministerio de Justicia: OTORGA NOMBRE QUE INDICA A LA CASA DE OBSERVACION DE MENORES DE SAN MIGUEL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=281588&idVersion=1980-11-06>
+- Date: 1980-11-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de noviembre de 1980 (1980-11-06); publicada en el Diario Oficial el 6 de noviembre de 1980, promulgada el 6 de octubre de 1980)
+- Text layer: html
+- Units: full text (no article headings found)
