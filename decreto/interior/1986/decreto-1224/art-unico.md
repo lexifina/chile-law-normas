@@ -1,0 +1,5 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1º y 4º de los estatutos de los Clubes Deportivos que indica:
+- "Dalmacia del Laja", Unidad Vecinal Nº 8, Comuna de Cerro Navia, (ex-Unidad Vecinal Nº 28, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1168 de 31 de Octubre de 1984, Diario Oficial 32.047 de 1984, Expediente 5486, Región Metropolitana.
+- "Defensor Polar", Unidad Vecinal Nº 8, Comuna de Cerro Navia, (ex-Unidad Vecinal Nº 28, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 556 de 01 de Junio de 1984, Diario Oficial 31.923 de 1984, Expediente 5145, Región Metropolitana,
+- "Católico", Unidad Vecinal Nº 22, Comuna de Cerro Navia (ex-Unidad Vecinal Nº 42, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 1168 de 31 de Octubre de 1984, Diario Oficial 32.047 de 1984, Expediente 5487, Región Metropolitana.
+- "Alianza Sureña", Unidad Vecinal Nº 25, Comuna de Cerro Navia, (ex-Unidad Vecinal Nº 45, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1168 de 31 de Octubre de 1984, Diario Oficial 32.047, de 1984, Expediente 5489, Región Metropolitana.
