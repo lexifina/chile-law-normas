@@ -1,0 +1,6 @@
+DEJA SIN EFECTO DECRETO Nº 190 EXENTO, DE 1995 Y AUTORIZA CIRCULACION DE VEHICULO EN LOS TERMINOS QUE INDICA
+Santiago, 17 de marzo de 1997.- Hoy se decretó lo que sigue:
+Núm. 131 exento.- Teniendo presente que mediante Decreto Exento Nº 190, de fecha 23 de Mayo de 1995, de este Ministerio, se autorizó la circulación en días sábados, domingos y festivos al vehículo asignado a la Sra. Directora Nacional del Servicio de Registro Civil e Identificación, sin la obligación, además, de usar el disco estatal distintivo.
+Que en atención a la reciente renovación del vehículo usado por esa Dirección Nacional se hace necesario dejar sin efecto el decreto antes mencionado y a la vez facultar al nuevo vehículo para que pueda circular en días sábados, domingos y festivos eximiéndosele además de la obligación de usar el disco estatal distintivo y sin limitación horaria y,
+Visto : La solicitud de la Sra. Directora Nacional del Servicio de Registro Civil e Identificación, lo dispuesto en los artículos 1, 2 y 3 del Decreto Ley Nº 799, de 1974 del Ministerio del Interior y sus modificaciones, la Resolución Nº 55 de 1992, de la Contraloría General de la República y el Decreto Supremo Nº 654, de 1994 del Ministerio del Interior,
+D e c r e t o:
