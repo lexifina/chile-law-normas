@@ -1,1 +1,0 @@
-ARTICULO 16º.- La aprobación, ejecución y recepción de los proyectos de agua potable, alcantarillado, luz eléctrica, gas y pavimentación, se regirán por las disposiciones vigentes de los servicios técnicos que correspondan.
