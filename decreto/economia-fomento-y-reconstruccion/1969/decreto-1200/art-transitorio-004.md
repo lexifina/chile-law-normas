@@ -1,0 +1,1 @@
+ARTICULO 4° No obstante lo dispuesto en el artículo 6° de este reglamento, los Consejos deberán remitir a la Dirección de Turismo y a la Oficina de Planificación Nacional, los proyectos de presupuestos de inversión y administración para el año 1971 a que se refiere el artículo 5° de la ley 17.169, antes del 15 de octubre del año en curso.
