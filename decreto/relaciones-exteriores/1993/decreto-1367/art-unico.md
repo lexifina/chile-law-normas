@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo de Cooperación Forestal, suscrito el 14 de Octubre de 1993 entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
