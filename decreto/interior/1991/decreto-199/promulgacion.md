@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Pablo Piñera Echeñique, Ministro de Hacienda (subrogante).- Jorge Marshall Rivera, Ministro de Economía Fomento y Reconstrucción (subrogante).- Juan Agustín Figueroa Yávar, Ministro de Agricultura.- Carlos Hurtado Ruiz-Tagle, Ministro de Obras Públicas.- Juan Hamilton Depassier, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Belisario Velasco Baraona, Subsecretario del Interior.
