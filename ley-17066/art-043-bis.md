@@ -1,0 +1,1 @@
+Art. 43 bis. Las personas que, de acuerdo con la presente ley, tengan la obligación de afiliarse a la Caja de Previsión Social de los Comerciantes, Pequeños Industriales, Transportistas e Independientes, no podrán hacerlo en la misma calidad en otra institución de previsión.
