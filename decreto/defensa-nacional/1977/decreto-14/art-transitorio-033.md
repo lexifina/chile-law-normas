@@ -1,0 +1,1 @@
+Artículo 33º.- El personal muerto o inutilizado en las circunstancias que señala el artículo 234º, entre el 11 y 29 de Septiembre de 1973, tendrá también derecho a los beneficios excepcionales que allí se otorgan.
