@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 98 de 07 de marzo de 1990 se ha aprobado a partir del año escolar 1990, un plan especial de estudio al Colegio Apoquindo, Hombres, de Santiago, para la Educación General Básica y la Educación Media Humanístico - Científica el que se aplicará simultáneamente en todos los cursos de los referidos niveles.
