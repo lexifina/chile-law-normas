@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Alberto Etchegaray Aubry, Ministro de Vivienda y Urbanismo, Lo que transcribo a Ud. para su conocimiento.- Joan Mac Donald M., Subsecretaría de Vivienda y Urbanismo.
