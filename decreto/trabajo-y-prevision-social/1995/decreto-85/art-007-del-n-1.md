@@ -1,0 +1,2 @@
+Artículo 7°.- Los fondos del Bienestar serán depositados en una cuenta subsidiaria de la Cuenta Unica Fiscal, y contra ella podrán girar en forma conjunta el Jefe del Bienestar y la asistente social del mismo.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que el Director del Servicio Nacional del Consumidor haya designado en calidad de suplentes.
