@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Cooperación Comercial y Económica entre el Gobierno de la República de Chile y el Gobierno de Ucrania, suscrito el 03 de mayo de 1999; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
