@@ -1,0 +1,2 @@
+Artículo único: Denomínanse con nombres que indica a las escuelas básicas que se relacionan a continuación de Laja, comuna de Laja, provincia de Bío-Bío, VIII Región del Bío-Bío:
+Escuela Básica D No. 975 "José Abelardo Núñez Murúa". Escuela Básica F No. 984 "José Bernardo Suárez Benítez". Escuela Básica G No. 979 "Juan Luis Sanfuentes Andonaegui". Escuela Básica G No. 985 " Santiago Amengual Balbontín". Escuela Básica G No. 1203 "Diego José Benavente Bustamante".
