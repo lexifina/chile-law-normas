@@ -1,7 +1,0 @@
-Por resolución No. 1.466, de 18 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña Ofelia Angélica López Mancilla, R.U.T. No. 7.827.392-5, domiciliada en Isla del Rey, Sector Las Coloradas, domicilio postal Correo Corral, Comuna de Córral, Provincia de Valdivia, para iniciar actividades pesqueras, en orden a que podrá instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en Canal entre Isla Liguiñe y Punta Los Cuervos (Canalizo), Isla del Rey, Comuna de Corral, Provincia de Valdivia, X Región, en un área de 31.500 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1731 y la Carta del Instituto Hidrográfico de la Armada No. 623 (1980):
-Vértice A Latitud 39° 53' 48,00" S Longitud 73° 20' 26,00" W
-Vértice B Latitud 39° 53' 45,70" S Longitud 73° 20' 22,00" W
-Vértice C Latitud 39° 53' 42,20" S Longitud 73° 20' 25,10" W
-Vértice D Latitud 39° 53' 37,70" S Longitud 73° 20' 25,10" W
-Vértice E Latitud 39° 53' 37,70" S Longitud 73° 20' 29,30" W
-Vértice F Latitud 39° 53' 43,70" S Longitud 73° 20' 29,30" W El alga será adquirida de centros de cultivo autorizados y de recolectores conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
