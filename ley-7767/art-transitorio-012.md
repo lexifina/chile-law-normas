@@ -1,0 +1,1 @@
+Artículo 3.° Derógase el decreto con fuerza de ley N.° 322, de 20 de Mayo de 1931; EL decreto ley N.° 588, de 8 de Septiembre de 1932; la ley N.° 4,300, de 9 de Febrero de 1928; N.° 4,301, de 9 de Febrero de 1928, y todas las disposiciones contrarias a la presente ley.
