@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo No. 920, de 1968. del Ministerio de Economía. Fomento y Reconstrucción. en el sentido de suprimir en el artículo 1° la norma técnica "485 n.68, Cuerpos grasos. Determinación del contenido de aceite de las semillas oleaginosas".
