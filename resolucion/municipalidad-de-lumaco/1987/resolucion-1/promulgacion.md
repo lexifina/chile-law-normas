@@ -1,0 +1,2 @@
+Anótese, infórmese a Intendencia IX Región, Gobernación Provincial de Malleco, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- Orosman Sepúlveda Vivanco, Alcaide (S).- Héctor M. Venegas Medina, Secretario (S) .
+Lo que me permito transcribir a US. (Ud) para su conocimiento y fines consiguientes.- Saluda atentamente a US. (Ud.).- Héctor M. Venegas Medina, Secretario (S).
