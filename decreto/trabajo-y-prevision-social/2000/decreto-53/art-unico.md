@@ -1,0 +1,2 @@
+Artículo único.- Apruébase la siguiente modificación del decreto supremo Nº 67, de fecha 18 de agosto de 1997, del Ministerio del Trabajo y Previsión Social.
+Modifícase la letra c) del artículo 17 del DS Nº 67, de fecha 18 de agosto de 1997, del Ministerio del Trabajo y Previsión Social, quedando como sigue: ''Con el aporte mensual de los afiliados jubilados de hasta el 1% de sus pensiones, más la cantidad correspondiente de hasta el 50% del aporte institucional.''.
