@@ -1,0 +1,1 @@
+Establécese que la enfermedad denominada cáncer y las lesiones precancerosas deberán ser notificadas obligatoriamente a las autoridad Sanitaria, por las personas y establecimientos a que se refiere el artículo 20° del Código Sanitario.
