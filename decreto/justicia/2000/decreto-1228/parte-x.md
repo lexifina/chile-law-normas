@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio San Lorenzo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 798, con fecha 8 de mayo de 2000, y la escritura pública de fecha 22 de noviembre de 2000, otorgados ante los Notarios Públicos de Puente Alto y Santiago, don Eugenio Camus Mesa, el primero, y don Félix Jara Cadot, la segunda.
