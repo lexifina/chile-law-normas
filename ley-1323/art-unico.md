@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que pueda invertir hasta la suma de seis mil pesos en el pago del servicio telegráfico del Ministerio de Relaciones Esteriores durante el año de 1899.
