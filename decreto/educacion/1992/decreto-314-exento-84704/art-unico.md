@@ -1,0 +1,1 @@
+Artículo único.- Renuévase por un período de tres años, la designación de don Armando Moreno Marín, como miembro del Consejo de Monumentos Nacionales en representación de la Sociedad Chilena de Historia y Geografía.
