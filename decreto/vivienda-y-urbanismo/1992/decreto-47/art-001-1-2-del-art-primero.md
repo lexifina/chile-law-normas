@@ -35,7 +35,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Condiciones Urbanísticas": todas aquellas exigencias de carácter técnico aplicables a un predio o a una edificación relativas a las normas urbanísticas y a las condiciones de emplazamiento para los distintos tipos de usos y para el desarrollo de actividades contempladas en los Instrumentos de Planificación Territorial.
 "Construcción": obras de edificación o de urbanización.
 "Construcción por partes": ejecución de las obras de edificación o urbanización de un proyecto por partes que pueden recepcionarse independientemente.
-"Construcción simultánea": obras de edificación que se ejecutan conjuntamente con la subdivisión y las obras de urbanización del suelo, cuyos permisos y recepciones definitivas parciales o totales se otorgan y cursan, respectivamente, en forma conjunta.
+"Construcción simultánea": obras de edificación que se ejecutan conjuntamente con la subdivisión y las obras de urbanización del suelo, cuyos permisos y recepciones definitivas parciales o totales se otorgan y cursan respectivamente en forma conjunta. Se entenderá también que existe construcción simultánea en aquellos loteos en que previa autorización del Director de Obras Municipales, se garantice la ejecución de las obras de urbanización del suelo, siempre que las obras de edificación hayan sido ejecutadas y las edificaciones puedan habilitarse independientemente.
 "Constructor": profesional competente que tiene a su cargo la ejecución de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones. Se entenderá también por "Constructor", la persona jurídica en cuyo objetivo social esté comprendida la ejecución de obras de construcción y urbanización y que para estos efectos actúe a través de un profesional competente.
 "Crecimiento urbano por extensión": proceso de urbanización que incorpora nuevo suelo a un centro poblado.
 "Crecimiento urbano por densificación": proceso de urbanización que incrementa la densidad de ocupación del suelo originado por la subdivisión predial o por aumento de su población o edificación.
@@ -51,7 +51,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Densificación": DEROGADO.
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
-"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
+"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.".
 "Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
@@ -157,7 +157,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Retranqueo": escalonamiento vertical que adopta la fachada de un edificio hacia el interior del predio.
 "Revisor de Proyecto de Cálculo Estructural": ingeniero civil o arquitecto, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que efectúa la revisión del proyecto de cálculo estructural. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de uno de dichos profesionales.
 "Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
-"Saldo predial": sitio cuya superficie o frente, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión o frente predial mínimos establecidos en el Instrumento de Planificación Territorial respectivo.
+"Saldo predial": sitio cuya superficie, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión predial mínima establecida en el Instrumento de Planificación Territorial respectivo.
 "Sector": DEROGADO.
 "Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.
 "Sistema de evacuación de personas": conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.

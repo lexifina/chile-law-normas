@@ -2,7 +2,7 @@ Artículo 2.3.3. Las vías de uso público para la circulación peatonal, se def
 1. Pasajes en general. Están destinados a la circulación de peatones y al tránsito eventual de vehículos. Su longitud máxima entre vías de circulación vehicular permanente es de 200 m, o de 100 m cuando sólo tienen acceso a una de ellas. Consultan un ancho de al menos 8 m entre líneas oficiales, con una faja pavimentada de un ancho no inferior a 3,5 m y antejardines de al menos 2 m de ancho, salvo cuando tienen un ancho de 10 m o más entre líneas oficiales.
 Los pasajes sin salida consultarán, en el extremo opuesto a su empalme con la vía, un área pavimentada que permite el giro de vehículos livianos. Cuando su longitud sea inferior a 50 m tendrán un ancho no menor a 6 m entre líneas oficiales con una faja pavimentada de al menos 3 m.
 Los pasajes no podrán consultar acceso vehicular a edificios colectivos de más de tres pisos de altura.
-En el fondo de los pasajes los sitios no requieren cumplir un frente predial mínimo.
+ELIMINADO.
 La longitud de los pasajes se medirá en su eje, a partir de la línea oficial de la calle que les da acceso.
 La distancia desde el acceso a cualquier predio hasta la vía de circulación vehicular más próxima, no podrá ser superior a 100 m.
 Los pasajes peatonales exclusivos no deben constituirse como único acceso a las viviendas, salvo casos excepcionales.
