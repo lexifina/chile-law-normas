@@ -1,0 +1,1 @@
+Artículo 10º: El valor anual de la tarifa unitaria se determinará dividiendo el costo real total anual del servicio por un número total de usuarios, entendiéndose por tales todos los predios (exentos y no exentos de contribuciones), enrolados por la Dirección General de Impuestos Internos, usuarios no enrolados y las Patentes afectas al cobro del servicio.
