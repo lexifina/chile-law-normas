@@ -37,7 +37,7 @@ Colector
 Pendiente Promedio 0 a 15%
 VER D.O. DE 30.12.1999
 Las áreas libres deberán ubicarse a nivel natural del terreno.
-En el primer piso no se autoriza la construcción de departamentos de uso residencial, sólo se permitirán usos complementarios a las viviendas, pertenecientes al uso común las cuales no se podrán enajenar en forma independiente. Se exceptúan de esta disposición los proyectos que se construyen en terrenos con pendientes mayores a 25%.
+En el primer piso no se autoriza la construcción de departamentos de uso residencial, sólo se permitirán usos complementarios a las viviendas, pertenecientes al uso común los cuales no se podrán enajenar en forma independiente. Se exceptúan de esta disposición los proyectos que se construyen en terrenos con pendientes mayores a 25%.
 Los proyectos de loteo, y los de crecimiento urbano por densificación que se desarrollen en terrenos de 5 Há. o más, podrán distribuir las densidades máximas y los coeficientes de constructibilidad, mediante concentraciones en determinados sectores del terreno, compensando con disminución de densidades y coeficientes de constructibilidad, en otros sectores de él.
 En todo caso la aplicación de esta disposición, no podrá significar un aumento de las densidades y las constructibilidades fijadas para el total del terreno según pendientes máximas.
 En los loteos y/o sectores en los cuales se proyecta concentrar densidades y constructibilidades, éstas no podrán ser aumentadas en más del 20% de las cifras fijadas en el cuadro anterior, para cada uno de los terrenos.
@@ -117,7 +117,8 @@ En el primer piso no se autoriza la construcción de departamentos de uso reside
 m.- Area E-e2: Edificación Especial Nº 2 Parques Metropolitanos
 Son áreas verdes de uso público de carácter metropolitano según se establece en el artículo 5.2.2. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
 En el territorio comunal se consideran los siguientes:
-- Parque Metropolitano San Cristóbal - Parque del Río Mapocho
+- Parque Metropolitano San Cristóbal
+- Parque del Río Mapocho
 Los proyectos que se emplacen en estos parques deberán respetar en sus usos y ocupación, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.2. Sin perjuicio de lo señalado se establecen las siguientes normas complementarias, para el Parque Río Mapocho.
 Ant. Sep. a Adosa- Ras. Alt. Máx
 Jar. Media miento
@@ -130,7 +131,8 @@ Son áreas verdes de uso público o privado, según se establece en el art. 5.2.
 3) Avenidas Parques
 1) Parques
 En el territorio comunal se consideran los siguientes:
-Parque Naciones Unidas Parque Cuauctemoc
+Parque Naciones Unidas
+Parque Cuauctemoc
 Los proyectos que se emplacen en estos Parques deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago; en especial lo dispuesto en el artículo 5.2.3.1. Sin perjuicio de lo señalado se establecen las siguientes normas complementarias.
 Subdivisión Alt. Antejardín Separación Adosamiento
 Máxima a Medianeros
@@ -139,7 +141,8 @@ Existente 3,5 mts. 10 mts. 20 mts. No se
 permite
 2) Cerros Islas
 En el territorio comunal se consideran los siguientes
-- Parte del Cerro Alvarado - Parte del Cerro Manquehue ladera sur
+- Parte del Cerro Alvarado
+- Parte del Cerro Manquehue ladera sur
 Los proyectos que se emplacen en estos Cerros Islas deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.3.2.
 3) Avenidas Parques:
 En el territorio comunal se consideran los siguientes:

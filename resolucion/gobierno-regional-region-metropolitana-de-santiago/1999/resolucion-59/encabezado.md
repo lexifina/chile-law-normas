@@ -1,5 +1,6 @@
 APRUEBA PLAN REGULADOR DE LA COMUNA DE VITACURA
-Núm. 59.- Santiago, 7 de diciembre de 1999.- Vistos:
+Núm. 59.- Santiago, 7 de diciembre de 1999.-
+Vistos:
 a) Los Oficios Ord. Nºs. 5.555 de fecha 4 de noviembre de 1999; Nº 2.066, de fecha 13 de julio de 1998; Nº 3.537 de fecha 6 de octubre de 1998, y Nº 4.031, del 17 de noviembre de 1998, todos del Secretario Regional Ministerial Metropolitano de Vivienda y Urbanismo;
 b) Oficio Nº 3.900 de fecha 02.02.99 de la Contraloría General de la República;
 c) Ord. Nº 16/99 de fecha 15.02.99 del Intendente al Seremi de Vivienda y Urbanismo con la devolución del expediente;
