@@ -1,0 +1,1 @@
+1º.- Modifícase el Art. 2º del decreto supremo N° 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, en la ubicación Ramal de Curicó a Licantén, Km. 44,710 (Cruce La Huerta) entre estaciones Palquibudis y La Huerta, en el sentido que la verdadera ubicación de dicho cruce a nivel público corresponde al Km. 44,620.
