@@ -1,0 +1,1 @@
+Artículo 7°.- El Ministro de Transportes y Telecomunicaciones, dentro del plazo de un año, contado desde la vigencia del presente decreto ley, deberá proponer al Supremo Gobierno el proyecto de Ley General de Telecomunicaciones.
