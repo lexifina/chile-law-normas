@@ -1,0 +1,2 @@
+1° Determínase para la elección municipal que se celebrará el domingo 27 de octubre de 1996, el funcionamiento de doscientos sesenta y cinco Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en la nómina anexa ordenada por Regiones y que forma parte integrante de la presente Resolución.
+2°. Corresponderá a las Juntas Electorales señalar los locales en que deberán funcionar los Colegios Escrutadores de sus respectivas jurisdicciones.
