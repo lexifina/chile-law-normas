@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Memorándum de Entendimiento y sus Anexos, relativo al Aporte de Recursos a la Misión de Paz de las Naciones Unidas en Timor Oriental, suscrito entre el Gobierno de la República de Chile y las Naciones Unidas el 26 de mayo de 2000; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
