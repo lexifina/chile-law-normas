@@ -1,0 +1,2 @@
+1.- Apruébase el Convenio "Simón Rodríguez", de Integración Socio- Laboral, suscrito en Caracas el 26 de octubre de 1973, por los Ministros del Trabajo de Chile, Colombia, Ecuador, Perú y Venezuela, y el Embajador de Bolivia en Venezuela, en representación del Ministro del Trabajo de su país.
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial del Convenio a que se refiere el N° 1 del presente decreto.
