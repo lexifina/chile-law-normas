@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° del estatuto del Centro de Madres "Santa Luisa" (cambió nombre por Resolución 189 de 28 de Noviembre de 1974, Diario Oficial 29.042 de 1975), Unidad Vecinal a-2 (ex-a-32), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 120 de 19.01.71, Diario Oficial 27.885 de 1971, Expediente 2661, Región Metropolitana.
+Inscríbase en los registros correspondientes.
