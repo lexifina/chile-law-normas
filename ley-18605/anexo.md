@@ -1,0 +1,4 @@
+del Interior. TRIBUNAL CONSTITUCIONAL
+PROYECTO DE LEY ORGANICA CONSTITUCIONAL DE LOS CONSEJOS REGIONALES DE DESARROLLO
+El Secretario del Tribunal Constitucional quien suscribe certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal ejerciera, en conformidad al N° 1° del artículo 82 de la Constitución Política, en relación con el artículo 101 de la misma Carta Fundamental, el control de su constitucionalidad, y que por sentencia de veintiséis de enero de 1987, el Tribunal Constitucional declaró que el proyecto es constitucional, con excepción de una frase del artículo 30 que fue eliminada por inconstitucional. Declaró, además, que no le correspondía pronunciarse sobre el artículo 5° transitorio por versar sobre materia que no es propia de una ley orgánica constitucional sino de ley ordinaria o común.
+Rafael Larraín Cruz, Secretario.

@@ -1,0 +1,1 @@
+Artículo 1°.- Durante la vigencia de la disposición décimotercera transitoria de la Constitución Política de la República, la designación y remoción de los alcaldes se sujetará a lo dispuesto en el N° 2), de la letra A de la disposición décimoquinta transitoria de dicha Constitución.
