@@ -1,0 +1,1 @@
+Artículo único: Declárase que a los empleados de las Municipalidades y de la Corporación de Magallanes, incorporados desde el 1º de Enero de 1974 al artículo 1º del decreto ley Nº 249, les ha sido y les es aplicable lo dispuesto en el artículo 7º de dicho cuerpo legal, cuyo texto vigente fue fijado en el decreto ley Nº 450, de 1974.
