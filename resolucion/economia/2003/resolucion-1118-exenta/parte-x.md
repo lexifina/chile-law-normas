@@ -1,0 +1,3 @@
+1º. Prorrógase la vigencia de las licencias otorgadas a los inspectores de gas y ayudantes de inspector individualizados en la resolución exenta Nº 950, de fecha 20 de junio de 2002, hasta el 27 de octubre de 2003.
+2º. Déjese sin efecto el resuelvo segundo de la resolución exenta Nº 950, de fecha 20 de junio de 2002.
+3º. Los inspectores de gas y ayudantes de inspector que deseen seguir ejerciendo con posterioridad al 27 de octubre de 2003, deberán presentar, previo a esa fecha, una solicitud de renovación de licencia acompañada de un certificado de competencias laborales vigente a la fecha de su presentación, otorgado por las instituciones acreditadas para tal efecto, según los convenios respectivos.
