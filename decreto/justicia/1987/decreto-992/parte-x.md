@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Vuelo Libre Leonardo Da Vinci", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de octubre de 1986 y 30 de junio de 1987, otorgadas ante los Notarios Públicos del Departamento Presidente Aguirre Cerda (San Miguel), don Carlos Montero Hechenleitner y de Santiago, don Héctor Salomó Sáenz, suplente de don René Izquierdo Poblete, interino en la Notaría de don Maximiliano Concha Rivas, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
