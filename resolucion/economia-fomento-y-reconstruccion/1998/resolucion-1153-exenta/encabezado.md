@@ -1,5 +1,4 @@
 ESTABLECE PROCEDIMIENTOS PARA EL CONTROL DE LA PESQUERIA DEL RECURSO JUREL, DURANTE EL PERIODO DE VIGENCIA DE LA VEDA
-(Resolución)
 Núm. 1.153 exenta.- Valparaíso, 28 de mayo de 1998.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones; el D.F.L. Nº 5, de 1983 y sus modificaciones; el decreto exento Nº 234, de 1998, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520, de 1996, de la Contraloría General de la República.
 Considerando:
 Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos que existen en la Nación.
