@@ -1,0 +1,1 @@
+Por resolución exenta Nº 518 de fecha 08.05.85, de la Secretaría Regional Ministerial de Transportes y Talecomunicaciones de la V Región, se autoriza al Sr. Carlos Benancio Cerda Cordero, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
