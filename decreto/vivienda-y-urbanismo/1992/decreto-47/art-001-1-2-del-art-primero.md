@@ -16,6 +16,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Coeficiente de ocupación del suelo": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de piso terminado adyacente al terreno definitivo.
 "Cochera": local destinado a guardar vehículos para el transporte de personas.
 "Columnata": conjunto de columnas que sostienen o adornan un edificio.
+"Construcción simultánea": edificación que se ejecuta conjuntamente con la subdivisión y urbanización del suelo, cuyos permisos para anteproyectos o proyectos y cuyas recepciones, se otorgan y cursan, respectivamente, en un solo acto.
 "Constructor": profesional competente que tiene a su cargo la ejecución de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones. Se entenderá también por "Constructor", la persona jurídica en cuyo objetivo social esté comprendida la ejecución de obras de construcción y urbanización y que para estos efectos actúe a través de un profesional competente.
 "Crecimiento urbano por extensión": proceso de urbanización que incorpora nuevo suelo a un centro poblado.
 "Crecimiento urbano por densificación": proceso de urbanización que incrementa la densidad de ocupación del suelo originado por la subdivisión predial o por aumento de su población o edificación.
@@ -36,7 +37,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Edificio comercial": el destinado principalmente al comercio de mercaderías.
 "Edificio de estacionamiento": el destinado a guardar uno o más automóviles u otros vehículos motorizados.
 "Edificio de oficinas": el conformado por recintos destinados a la prestación de servicios profesionales, administrativos, financieros, de seguros, intermediación de intangibles y otros análogos.
-"Edificio de uso público": aquel en donde se reúne habitualmente un gran número de personas, a saber: oficinas públicas, establecimientos de educación, bancos, bibliotecas, museos, teatros, cines, iglesias, centros comerciales y otros análogos.
+"Edificio de uso público": aquel en que se reúne público o en el que se brinda un servicio de utilidad pública.
 "Edificio industrial": aquel en donde se fabrican o elaboran productos industriales.
 "Edificio nuevo": el que se construye desde sus fundaciones, sin utilizar ningún elemento de construcción existente.
 "Elemento de estructura": todo elemento resistente u orgánico de una construcción, como cimientos, muros soportantes, suelos, pilares, techumbres, torres y otros análogos.
@@ -46,6 +47,8 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Estación de servicio automotor": local destinado al expendio de gasolina, petróleo diesel, kerosene, lubricantes u otros productos de similar naturaleza para vehículos motorizados u otros usos sea que preste o no servicios tales como lavado, lubricación, revisión o mantención de vehículos.
 "Estudio de riesgos": documento técnico elaborado por un equipo interdisciplinario de profesionales especialistas, cuyo objetivo es advertir sobre los peligros reales o potenciales para el emplazamiento de los asentamientos humanos.
 "Informe de riesgos": documento técnico elaborado por profesionales especialistas, cuyo objetivo es constatar y advertir posibles riesgos yacentes sobre o bajo el terreno o provenientes de áreas colindantes.
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción aplicables en la materia y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de obras públicas, corresponderá al inspector fiscal desempeñarse como inspector técnico.
+"Libro de obras": documento con páginas numeradas que se mantiene en una obra, en el cual se consignan las instrucciones y observaciones sobre el desarrollo de la obra formuladas por los profesionales proyectistas, el constructor, el inspector técnico y el revisor independiente cuando corresponda, y los inspectores municipales.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
 "Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más lotes.
@@ -59,6 +62,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Muro medianero": el que pertenece en común a los dueños de dos predios colindantes.
 "Muro soportante": el que debe resistir cualquier carga, además de su propio peso, con un espesor mínimo de 14 cm.
 "Norma oficial": norma técnica preparada por el Instituto Nacional de Normalización (INN), y aprobada por decreto supremo del Ministerio de Vivienda y Urbanismo, dictado por orden del Presidente de la República.
+"Normas urbanísticas": todas aquellas normas de carácter técnico contenidas en los instrumentos de planificación territorial y en el Título 2 "De la Planificación" de esta Ordenanza.
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
 "Obra gruesa": conjunto de elementos de estructura y muros de cualquiera naturaleza que forman parte del edificio.
 "Obras menores": modificaciones de obras existentes que no alteran la estructura de un edificio, tales como la supresión o cambio de tabiques no soportantes.
@@ -70,19 +74,22 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Plaza": espacio libre de uso público destinado, entre otros, al esparcimiento y circulación peatonal.
 "Portal": circulación peatonal cubierta formada por una arcada o columnata
 "Pórtico": espacio cubierto delante de un edificio, con columnas o pilares.
-"Profesional competente": el arquitecto, ingeniero civil o constructor civil a quienes, dentro de sus respectivos ámbitos profesionales, corresponda realizar las tareas u obras a que se refiere la Ley General de Urbanismo y Construcciones.
+"Profesional competente": el arquitecto, ingeniero civil, ingeniero constructor o constructor civil, a quienes, dentro de sus respectivos ámbitos de competencia, les corresponda efectuar las tareas u obras a que se refiere la Ley General de Urbanismo y Construcciones y la presente Ordenanza.
 "Profesional especialista": profesionales universitarios tales como arquitectos, ingenieros civiles, ingenieros agrónomos, ingenieros forestales, geógrafos, geólogos, cuyas especialidades tengan directa relación con el estudio de riesgos o el informe de riesgos de que se trate.
 "Propietario": persona natural o jurídica que declara, ante la Dirección de Obras Municipales o ante el servicio público que corresponda, ser titular del dominio del predio al que se refiere la actuación requerida.
+"Propietario primer vendedor": titular del dominio del inmueble en que se ejecutó una obra y que realiza, a cualquier título, después de su recepción definitiva, la primera enajenación de la totalidad o de cada una de las unidades vendibles.
 "Proyectista": profesional competente que tiene a su cargo la confección del proyecto de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones.
 "Proyecto": conjunto de antecedentes de una obra que incluye planos, memorias, especificaciones técnicas y, si correspondiere, presupuestos.
+"Publicidad": acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
 "Rasante": recta inclinada con respecto al plano horizontal que se levanta en todos y cada uno de los puntos que forman los deslindes y el eje de la calle que enfrenta el predio.
 "Reconstrucción": volver a construir total o parcialmente un edificio.
 "Red vial básica": conjunto de vías existentes, que por su especial importancia para el transporte urbano, pueden ser reconocidas como tales en los instrumentos de planificación territorial.
 "Red vial estructurante": conjunto de vías existentes o proyectadas, que por su especial importancia para el desarrollo del correspondiente centro urbano, deben ser definidas por el respectivo instrumento de planificación territorial.
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
+"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, independiente del proyectista, que realiza el servicio de verificar e informar al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
 "Sector": parte de un territorio delimitado por un instrumento de planificación territorial con fines de orientar procesos de urbanización.
 "Sistema urbano": conjunto de centros poblados de distintas características con áreas de influencia que generan vínculos que se manifiestan espacialmente en la ordenación física del territorio.
-"Suelo natural": estado en que se encuentra el terreno al momento de proponer una construcción en él, no considerando excavaciones, rellenos u otras obras de carácter artificial.
+"Suelo natural": estado en que se encuentra el terreno al momento de proponer una construcción en él, sin considerar las excavaciones, rellenos, desmontes u otras obras de carácter artificial practicadas en los últimos tres años, anteriores a la fecha de la solicitud del permiso correspondiente.
 "Suelo urbano": superficie territorial urbanizada o potencialmente urbanizable.
 "Supervisor": proyectista o a falta de éste, el profesional arquitecto o ingeniero civil cuya misión es velar porque el proyecto se materialice en la forma concebida por el proyectista, y de acuerdo al correspondiente permiso de edificación otorgado por la Dirección de Obras Municipales.
 "Tabique no soportante": elemento vertical de separación no estructural.
@@ -94,6 +101,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Urbanizar": dotar a una superficie territorial que experimenta crecimiento urbano por extensión o por densificación, de infraestructura vial, sanitaria y energética, con sus obras de alimentación y desagües; de plantaciones y obras de ornato; obras de defensa y servicio del terreno; equipamiento y áreas verdes, proporcionales a las densidades fijadas por el instrumento de planificación territorial.
 "Vereda": parte pavimentada de la acera.
 "Vía": espacio destinado al tránsito.
+"Vivienda": edificación destinada al uso habitacional o unidad destinada al uso habitacional que forma parte de un edificio acogido a la ley de Propiedad Horizontal.
 "Vivienda unifamiliar": la destinada a residencia de una familia con salida independiente a una vía de uso público.
 "Zona central": regiones V a VII y metropolitana.
 "Zona norte": regiones I a IV.
