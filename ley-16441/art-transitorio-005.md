@@ -1,0 +1,1 @@
+Artículo 5°.- Decláranse, para todos los efectos legales, válidamente efectuadas las obras que, con cargo a las sumas indicadas en el artículo 49° de esta ley, se hubieren efectuado durante el curso de 1965."

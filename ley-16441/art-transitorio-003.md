@@ -1,0 +1,1 @@
+Artículo 3°.- El Presidente de la República reglamentará la forma de hacer aplicables las disposiciones de esta ley, especialmente en lo relativo a fijar plazos y modalidades de las transferencias de patrimonios y transmisión de funciones que de ella resulten.
