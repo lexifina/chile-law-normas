@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Adelphos'', la cual podrá usar indistintamente el nombre de ''O.N.G. Adelphos'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 100, con fecha 7 de junio de 2000, ante el Notario Público de Santiago, don Francisco Rosas Villarroel.
