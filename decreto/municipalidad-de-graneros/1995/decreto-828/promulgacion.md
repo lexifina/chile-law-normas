@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional de la VI Región, publíquese en el Diario Oficial, pase a los departamentos municipales para conocimiento y fines consiguientes y archívese.- Iñaki Busto Berasaluce, Alcalde.- Eladio Gálvez Rodríguez, Secretario Municipal.
