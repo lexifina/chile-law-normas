@@ -1,0 +1,2 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Fuerza Aérea de Chile, al General de Brigada Aérea (I) don Julio Alfredo Guzmán Matus, por el período que resta para completar lo estipulado en D.S. 85/96, es decir, hasta el 31.03.99.
+2.- El Consejero designado, por razones de buen servicio asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
