@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese a la I. Municipalidad de Navidad, a la Intendencia de la VI Región y publíquese en el Diario Oficial.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Luis Alvardo Constenla, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Belisario Velasco Baraona, Subsecretario del Interior.
