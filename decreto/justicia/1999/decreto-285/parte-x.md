@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Nacional de Integración y Desarrollo Social'', con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de junio de 1998 y 22 de enero de 1999, otorgadas ante el Notario Público de Coquimbo, don Alberto Mozó Aguilar, la primera y de La Serena, doña Elena Leyton Carvajal, la segunda, respectivamente.
