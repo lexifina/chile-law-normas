@@ -1,0 +1,3 @@
+DETERMINA QUE LA TUICION Y ADMINISTRACION DE LOS BIENES DEL ESTADO EN EL EXTRANJERO SE EJERCERAN A TRAVES DEL MINISTERIO DE RELACIONES EXTERIORES
+Num. 965.- Santiago, 9 de Abril de 1975.- Vistos: lo conveniencia de que sea el Ministerio de Relaciones Exteriores el encargado de administrar y disponer de los inmuebles fiscales situados en el extranjero que estén destinados a sedes de las misiones diplomáticas y consulares de Chile, y teniendo presente lo dispuesto en los DL. N°s. 1 y 128, de 1973, y 527, de 1974, la Junta de Gobierno de la República de Chile ha acordado dictar el siguiente,
+Decreto ley:
