@@ -1,0 +1,1 @@
+Art. 48. En las escuelas comunales se dará la enseñanza que corresponda a las escuelas fiscales de su clase; y en la educación práctica se preferirá la que consulte las necesidades económicas de la comuna.

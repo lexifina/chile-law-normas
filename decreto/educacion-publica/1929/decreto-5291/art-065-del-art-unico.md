@@ -1,0 +1,1 @@
+Art. 65. Se da acción popular para hacer el denuncio de los infractores a los artículos precedentes, sin perjuicio de la acción que corresponde a la autoridad escolar, la que estará obligada a formular la denuncia ante la justicia ordinaria.
