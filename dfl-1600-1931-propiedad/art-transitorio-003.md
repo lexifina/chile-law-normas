@@ -1,0 +1,2 @@
+Art. 3.o Las personas que litiguen en juicio de dominio con el Fisco, sea que figuren como demandantes o como demandados, podrán acogerse a cualesquiera de los beneficios que acuerda la presente ley, siempre que se sujeten a los plazos en ella contemplados.
+Ejercitado cualquiera de los derechos que concede este artículo se entenderá terminado el respectivo juicio y los particulares no conservarán sobre el predio litigado, otros derechos que los que les otorga la presente ley.
