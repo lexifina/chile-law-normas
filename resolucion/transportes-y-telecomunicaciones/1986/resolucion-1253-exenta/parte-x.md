@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.253, de fecha 06 de Noviembre de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región, se autoriza al señor Nibaldo Venegas Fuentes para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
