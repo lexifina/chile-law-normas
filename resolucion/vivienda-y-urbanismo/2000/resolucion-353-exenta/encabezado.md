@@ -1,0 +1,3 @@
+SEGUNDO LLAMADO 2000 POSTULACION SUBSIDIOS PRIVADOS Y VIVIENDAS SERVIU
+Núm. 353 exenta.- Concepción, 18 de mayo de 2000.- Visto: Lo previsto en el D.S. Nº62/84 (V. y U.), en el D.S. Nº140/90, en la resolución exenta Nº253 de fecha 06.02.97, del Sr. Ministro de Vivienda y Urbanismo, y sus modificaciones posteriores, las instrucciones impartidas por el Sr. Ministro de Vivienda y Urbanismo mediante Circular Nº4.980 de fecha 30.12.99, y lo previsto en el D.S. Nº115 de fecha 31.03.2000 que me nombra Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, dicto la siguiente:
+R e s o l u c i ó n:
