@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- Los alumnos que a la fecha de vigencia del presente decreto, hayan iniciado estudios con un plan de estudios para Adultos con una duración de tres o cuatro semestres, podrán continua el proceso educativo correspondiente hasta completarlo. No obstante, deberán someterse a los ex menes establecidos en el artículo 4º de este reglamento.
