@@ -1,0 +1,3 @@
+1º.- Concédese personalidad jurídica a la "FUNDACION DE BENEFICENCIA ESCUELA AGRICOLA LORA", con domicilio en Curicó.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada Fundación en los términos en que da testimonio la escritura pública de fecha doce de Marzo de mil novecientos sesenta y nueve, otorgada ante el Notario de Santiago don Alvaro Bianchi Rosas.
+3º.- Se declara que la referida Fundación quedará sujeta a las facultades inspectivas que puedan corresponder al Ministerio de Educación Pública respecto de la educación que se imparta o establecimientos educacionales que ella pudiere crear.
