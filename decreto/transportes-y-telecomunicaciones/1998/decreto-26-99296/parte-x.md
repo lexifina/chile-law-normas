@@ -1,0 +1,2 @@
+1) Las disposiciones sobre homologación de vehículos contempladas en el decreto supremo número 54, de 1997 y en el decreto Nº 160 del mismo año, antes referidos, se aplicarán, en los mismos términos, a los "vehículos medianos" definidos en el decreto supremo número 54, de 1994.
+2) Sustitúyese el número 6º del decreto Nº 160, de 1997, por el siguiente: "Los vehículos nuevos del tipo pesado a que se refieren los decretos supremos números 82, de 1993 y 55, de 1994, del Ministerio, continuarán sujetos al procedimiento que les rige en el presente."
