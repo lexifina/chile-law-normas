@@ -1,0 +1,7 @@
+DECLARA ERRADICADA LA INFESTACION POR MOSCA DEL MEDITERRANEO, CERATITIS CAPITATA EN LOS LUGARES QUE INDICA Y SUSPENDE MEDIDAS DE CUARENTENA
+Santiago, 3 de enero de 2001.- Hoy se resolvió lo que sigue:
+Núm. 1 exenta.- Visto: Lo dispuesto en el decreto ley 3.557 de 1980, sobre Protección Agrícola; la ley 18.755 Orgánica del Servicio Agrícola y Ganadero de 1989, modificada por la ley 19.283 de 1994; la resolución Nº3.513 de 1995, que declara a Chile como País Libre de la Mosca del Mediterráneo, Ceratitis capitata, modificada por la resolución Nº 1.095 de 2000, y la resolución Nº 2.673 de 2000, que establece el Area Regulada y regulaciones cuarentenarias en lugares de la Región Metropolitana, todas del Servicio Agrícola y Ganadero, y
+Considerando:
+1. Que el Servicio Agrícola y Ganadero, de acuerdo con las directrices internacionales, ha realizado una labor de vigilancia intensiva, en el Area Regulada determinada por la resolución de este Servicio Nº 2.673 de 2000, por un período equivalente a tres ciclos biológicos teóricos de la plaga, sin detectar la ocurrencia de especímenes de la misma.
+2. Que de acuerdo al Modelo de Tassan y otros, el día 1 de enero de 2001, se ha cumplido el número de días grado necesarios para completar el tercer ciclo biológico teórico del insecto, después de la última captura ocurrida en el Area Regulada antes señalada, el 6 de junio de 2000, en la comuna de Quilicura.
+R e s u e l v o:
