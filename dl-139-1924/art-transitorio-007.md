@@ -1,0 +1,1 @@
+Art. 7.o El artículo 5.o de la citada lei número 55, de 23 de octubre de 1924, que fue derogado en parte por el decreto-lei número 55, de 23 de octubre de 1924, quedará totalmente en vigor hasta la vijencia de la presente lei, como si no hubiera sido derogado.
