@@ -1,0 +1,1 @@
+Artículo 1º.- Los objetivos institucionales que corresponda cumplir durante el año 2002, deberán ser propuestos al alcalde por el Comité Técnico y aprobados por el concejo municipal, dentro de los 60 días siguientes de publicada la presente ley.
