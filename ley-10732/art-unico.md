@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, 13 años 7 meses y 25 días de servicios prestados por don Sergio Pantoja Roa en el Regimiento Valdivia N.o 8, en el Segundo Juzgado de Letras de Itata y como Receptor de Menor Cuantía en el mismo departamento.
