@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a don Aurelio Rodríguez Torres, el período servido en el Vivero Fiscal de Llo-Lleo, entre el 1º de Diciembre de 1944 y el 31 de Diciembre de 1955, para el solo efecto de obtener pensión de vejez.
+Las imposiciones serán de cargo del interesado, y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas, otorgando al beneficiario las facilidades correspondientes para su integro.
