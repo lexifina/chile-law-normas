@@ -1,0 +1,1 @@
+Apruébase el Acuerdo Complementario sobre Cooperación en el Campo de la investigación Geográfica, suscrito entre los Gobiernos de la República de Chile y del Reino de España, en Santiago, Chile, el 28 de Junio de 1979.
