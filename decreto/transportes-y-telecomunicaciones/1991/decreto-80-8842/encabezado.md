@@ -1,0 +1,2 @@
+AUTORIZA REEMPLAZO DE VEHICULO QUE INDICA Núm. 80.- Santiago, 17 de Abril de 1991.- Visto: El oficio Ord. N° 518, de fecha 27 de marzo de 1991, de la Empresa Portuaria de Chile, lo dispuesto en los artículos 1 y 3 del Decreto Ley n° 799 de 1974; los Decretos Supremos N°s. 314, 223, 268, 76 y 47 del Ministerio de Transportes y Telecomunicaciones, de fecha 28 de agosto de 1974, 25 de Junio de 1975, 14 de Junio de 1978, 19 Junio de 1984 y 22 de Marzo de 1988, respectivamente,
+Decreto:
