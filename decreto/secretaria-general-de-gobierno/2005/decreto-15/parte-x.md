@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria al cargo de Director Nacional grado 1-C, del Instituto Nacional del Deporte de Chile, presentada por don Ernesto Leonardo Velasco Rodríguez, RUT 9.896.218-2, a contar del 1º de febrero de 2005, quien no se encuentra sometido a Sumario Administrativo ni tiene cargos pecuniarios.
+Nómbrase a contar del 1º de febrero de 2005, como Directora Nacional, grado 1-C, del Instituto Nacional del Deporte de Chile, a doña Macarena de los Angeles Carvallo Silva, RUT 9.669.026-6, quien por razones de buen servicio asumirá de inmediato sus funciones.
