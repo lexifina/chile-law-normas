@@ -12,8 +12,8 @@ Los vehículos no contemplados en la nómina precedente, y que deban obligatoria
 EJE INDEPENDENCIA - GRAN AVENIDA
 Sentido Vía
 Vías Desde Hasta Exclusiva
-Independencia David Santa Sólo calzada
-Arellano María de N - S
+Independencia David Av. Santos Sólo calzada
+Arellano Dumont de N - S
 Teatinos Balmaceda Alameda Habitual
 Libertador N - S
 Bernardo
