@@ -1,0 +1,1 @@
+1. Para los efectos de los números 10, 11 y 12 de la resolución Nº3.670 de 1999 del Servicio, se considerarán protocolos establecidos por el Servicio, los recomendados por FAO en las Directrices correspondientes.
