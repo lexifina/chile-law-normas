@@ -1,0 +1,1 @@
+Santiago, Abril 16 de 1822.- Se acepta la oblacion que hace el suplicante, i se le dan por ella las gracias a nombre de la Patria. Consigne en el Ministerio de la Guerra los planos, papeles i demas relativo a fortificacion, i los catorce planos de arquitectura civil en el Ministerio de Gobierno.
