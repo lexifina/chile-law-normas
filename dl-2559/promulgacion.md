@@ -1,0 +1,1 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- JOSE TORIBIO MERINO CASTRO, Comandante en Jefe de la Armada y Miembro de la H. Junta de Gobierno.-
