@@ -1,0 +1,3 @@
+1º Autorízase provisoriamente a la empresa Sociedad de Transportes Los Halcones S.A., representada por don Juan Pinto Zamorano, para utilizar el inmueble ubicado en Camino a Rinconada Nº 5750 de la comuna de Maipú, como terminal de buses para los servicios licitados Nºs. 212 y 231, denominados Maipú-Ñuñoa y Maipú-Las Condes, respectivamente.
+2º El terminal en referencia tendrá categoría C, de acuerdo a lo establecido en el artículo 4.13.8 de la Ordenanza General de Urbanismo y Construcciones y su administración estará a cargo de la empresa operadora del mismo.
+3º La autorización concedida en el Nº 1 precedente no podrá extenderse más allá del día 6 de marzo de 2001.
