@@ -1,0 +1,1 @@
+1.- La Plaza de Armas de la Ciudad, pasará a denominarse: Plaza de Armas "Los Conquistadores", nombre distintivo con el que se le conocer a contar del día 23 de Febrero de 1986, fecha de la celebración del 436° Aniversario de la Fundación de Penco.
