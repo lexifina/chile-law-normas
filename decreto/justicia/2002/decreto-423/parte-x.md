@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de la Comuna de Hijuelas", la cual podrá usar indistintamente el nombre de "Corporación de las Hijuelas", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de octubre de 1998, 15 de junio de 1999, 17 de abril y 16 de noviembre de 2001, todas otorgadas en la Notaría Pública de La Calera, de don Moisés Corvalán Vera.
