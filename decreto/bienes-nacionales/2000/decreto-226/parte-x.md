@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por dos días y medio, a contar del viernes 21 en la tarde y hasta el domingo 23 de julio de 2000, para que reemplace al Ministro de Bienes Nacionales don Claudio Orrego Larraín, a don José Antonio Gómez Urrutia, Ministro de Justicia.
