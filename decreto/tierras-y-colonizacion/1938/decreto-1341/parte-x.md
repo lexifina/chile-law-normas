@@ -1,0 +1,3 @@
+1.o Créase en la comuna de Navarino, departamento de Tierra del Fuego, provincia de Magallanes, una población que se denominar "Navarino"; cuyos deslindes serán: Norte, Bahía Navarino; Este, Chorrillo Aguila, que separa de Reserva Fiscal; Sur y Oeste, Reserva fiscal.
+2.o Apruébase el plano N.o 32.077, confeccionado por la Dirección General de Tierras y Colonización, que deberá considerarse como el único oficial de dicha población.
+3.o Resérvase para los servicios dependientes del Ministerio de Defensa Nacional (Subsecretaría de Marina), los sitios N.os 1 y 2 de la manzana N.o 1 y la quinta N.o 0 de 1.05 Hás., de la población en referencia.
