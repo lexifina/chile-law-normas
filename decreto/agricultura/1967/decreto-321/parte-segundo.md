@@ -1,0 +1,1 @@
+Segundo.- El Parque Nacional de Turismo creado mediante este decreto, quedará bajo la exclusiva tuición y administración de la Dirección de Agricultura y Pesca, la que ejercerá tales facultades a través del Departamento Forestal de la Dirección de Agricultura y Pesca y no podrán ser destinados a otro objeto sin que así lo autorice una ley especial.
