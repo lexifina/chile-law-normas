@@ -1,0 +1,2 @@
+1º.- Apruébanse los planes y programas de la Escuela de Conductores Profesionales denominada ''Dacsa Escuela de Conductores Limitada'', representada por don Rubén Darío Ulloa Riquelme, correspondientes a los cursos conducentes a la obtención de licencia profesional clases A1 y A4.
+2º.- Incorpórense los planes y programas aprobados, al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
