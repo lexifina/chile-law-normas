@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica Pentecostal Sabática'', con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de septiembre de 1996 y 24 de octubre de 1997, otorgadas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
