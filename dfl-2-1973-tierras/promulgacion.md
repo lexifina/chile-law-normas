@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- S. ALLENDE G.- Humberto Martones M., Ministro de Tierras y Colonización.- Fernando Flores, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Lautaro Ojeda Herrera, Subsecretario de Tierras y Colonización.
