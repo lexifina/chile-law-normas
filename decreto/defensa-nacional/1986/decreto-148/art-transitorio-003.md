@@ -1,0 +1,1 @@
+ARTICULO 3°.- Los Capitanes de Corbeta Ejecutivos de las promociones del 19 de julio de 1950 y del 1° de enero de 1951, que, existiendo vacante, no pudieren ascender por no haber cumplido la totalidad de sus requisitos, con excepción del de tiempo en el grado, recuperarán al ascender a Capitán de Fragata la antigüedad que tienen en su actual grado.
