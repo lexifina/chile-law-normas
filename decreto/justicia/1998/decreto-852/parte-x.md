@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización no Gubernamental de Desarrollo Corporación de Educación y Prevención en Salud Social'', la cual podrá usar indistintamente el nombre de ''O.N.G. Corporación Ayun'', con domicilio en la pro-vincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el Instrumento Protocolizado bajo el Nº 106, de fecha 23 de abril de 1998, ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
