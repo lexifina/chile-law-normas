@@ -1,0 +1,1 @@
+Artículo 7º: Los decretos alcaldicios dictados con motivo de la interposición de un reclamo de ilegalidad en contra de alguna resolución u omisión municipal, en virtud de lo dispuesto en el artículo 140 de la ley 18.695, Orgánica Constitucional de Municipalidades, serán notificados personalmente por el Secretario Municipal o por el funcionario que designe para estos efectos.
