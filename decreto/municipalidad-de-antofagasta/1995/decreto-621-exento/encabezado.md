@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION A ORDENANZA LOCAL DEL PLAN REGULADOR
+Núm. 621/95 exento.- Antofagasta, Septiembre 25 de 1995.
+Decreto:
