@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación la Voz del Silencio para la Educación, Ayuda y Protección del Niño Sordo", que podrá usar el nombre "Fundación la Voz del Silencio", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 29 de mayo de 1989, otorgada ante el Notario Público de La Cisterna, don Andrés Rodríguez Cruchaga.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
