@@ -1,1 +1,0 @@
-Artículo único: Autorízase al Instituto Profesional "Eladi", organizado por la Sociedad Escuela Latinoamericana de Idiomas Limitada, a impartir carreras profesionales en el área de Educación, sin perjuicio de las anteriormente autorizadas por Decreto Exento No. 195 de 1988 del Ministerio de Educación Pública.
