@@ -1,4 +1,5 @@
-DECLARA CONTAMINADOS LOS CURSOS DE AGUAS SUPERFICIALES DE LA REGION METROPOLITANA QUE INDICA Núm 4.100.- Santiago, 14 de marzo de 1996.- Vistos:
+DECLARA CONTAMINADOS LOS CURSOS DE AGUAS SUPERFICIALES DE LA REGION METROPOLITANA QUE INDICA
+Núm 4.100.- Santiago, 14 de marzo de 1996.- Vistos:
 Que, de acuerdo a lo establecido en el artículo 75° del Código Sanitario los Servicios de Salud tienen facultades para declarar contaminadas determinadas aguas;
 Que las altas tasas de morbilidad por afecciones entéricas de tipo infeccioso están principalmente asociadas a factores de riesgo del medio ambiente, en especial a aguas contaminadas con desechos fecales humanos;
 Que dicha contaminación tiene como principal causa los descargos de alcantarillado, las que constituyen afluentes de ríos y canales y cuyas aguas se utilizan en el riego agrícola;
