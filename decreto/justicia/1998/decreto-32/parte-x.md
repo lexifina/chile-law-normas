@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación Movimiento Unitario Campesino y Etnias de Chile", la que podrá usar también la sigla "Mucech", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 22 de enero y 14 de agosto de 1997, ambas otorgadas en la Notaría Pública de Santiago, de doña Antonieta Mendoza Escalas.
