@@ -1,0 +1,1 @@
+Artículo tercero: Los patrones nacionales de medición señalados en los artículos precedentes serán custodiados y administrados por la sociedad ''Centro de Estudios, Medición y Certificación de Calidad -Cesmec Ltda.-'', en virtud de los convenios referidos en los considerandos de este decreto.
