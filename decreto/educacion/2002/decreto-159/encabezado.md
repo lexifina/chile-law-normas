@@ -1,0 +1,3 @@
+NOMBRA A DON EMILIO RENE RODRIGUEZ PONCE COMO RECTOR DE LA UNIVERSIDAD DE TARAPACA
+Núm. 159.- Santiago, 20 de junio de 2002.- Visto: Lo dispuesto en el DFL. Nº 150, de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 285 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; oficio H.J.D. Nº 23/2002 de 5 de junio de 2002 del Presidente de la Junta Directiva de la Universidad de Tarapacá; decreto exento Rector Universidad de Tarapacá Nº 557/94 de 9 de mayo de 1994; oficio Tricel de dicha Universidad Nº 44/2002 de 30 de mayo de 2002.
+D e c r e t o:
