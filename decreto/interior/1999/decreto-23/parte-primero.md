@@ -1,0 +1,1 @@
+Artículo primero: Concédese por gracia, a cada una de las siguientes personas: Marcela del Carmen Flores Quezada, RUT 13.203.351-K; Fredy César Solar Illanes, RUT 13.391.659-8; una pensión equivalente a un ingreso mínimo mensual.
