@@ -1,0 +1,2 @@
+DADO en la Sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a los trece días del mes de Junio de mil novecientos noventa y uno.
+Tómese razón, regístrese, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Enrique Silva Cimma, Ministro de Relaciones Exteriores.- Aliro Verdugo Lay, Director General Administrativo.
