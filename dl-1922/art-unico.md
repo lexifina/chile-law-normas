@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Berta Aurora Richards Alvarez, para todos los efectos legales, los períodos de tiempo comprendidos entre el 1º de Abril de 1965 y el 31 de Diciembre de 1965; 4 de Abril de 1966 y el 31 de Diciembre de 1966 y del 2 de Enero al 30 de Abril de 1967.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por dichos períodos, las que serán de cargo de la interesada.
