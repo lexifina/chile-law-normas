@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cultural y de Acción Social Escuadrón Tradicional de Intendencia'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 1999 y 20 de julio de 2000, otorgadas en la Notaría Pública de Santiago, de don Hernán Blanche Sepúlveda.
