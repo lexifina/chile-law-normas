@@ -1,4 +1,10 @@
-1.- Autorízase la circulación de los siguientes vehículos, de propiedad de la Corporación Nacional Forestal, en días sábados en la tarde, domingos y festivos sin sujeción a la jornada ordinaria de trabajo, en labores de dicha Corporación, los que además quedarán exentos de usar el disco distintivo que señala el artículo 3º del decreto ley Nº799, de 1974:
+1.- Autorízase la circulación de los siguientes
+vehículos, de propiedad de la Corporación Nacional
+Forestal, en días sábados en la tarde, domingos y
+festivos sin sujeción a la jornada ordinaria de trabajo,
+en labores de dicha Corporación, los que además quedarán
+exentos de usar el disco distintivo que señala el
+artículo 3º del decreto ley Nº799, de 1974:
 Vehículo Marca Año Nº Motor Placa Unica
 Automóvil Chevrolet 1998 X18XE14398378 SL-5653-6
 Camioneta Chevrolet 1998 557087 SL-5518-1
