@@ -1,0 +1,3 @@
+AUTORIZA LA PERMANENCIA Y DESEMBARCO EN TERRITORIO NACIONAL DE PERSONAL ARMADO DEL BUQUE ESCUELA ARGENTINO "BAHIA THETIS"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
