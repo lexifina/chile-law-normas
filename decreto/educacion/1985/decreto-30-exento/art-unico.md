@@ -1,1 +1,0 @@
-Artículo único.- Modifícase el decreto exento N° 250, de 1981, en el sentido de que el organizador del Instituto Profesional "Educares" es la Sociedad Educacional Educares, S.A., continuadora legal de la Sociedad Hunt y Hunt Limitada, quien fuera la organizadora inicial del mencionado Instituto Profesional.
