@@ -1,6 +1,6 @@
 # Resolución 2792 de 1996, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (SEGUNDO LLAMADO 1996; II LLAMADO 1996 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; LLAMADO 2-96 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y LLAMADO B-96 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=40240&idVersion=1996-10-07>
-- Date: 1996-10-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de octubre de 1996 (1996-10-07); publicada en el Diario Oficial el 7 de octubre de 1996, promulgada el 2 de octubre de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=40240&idVersion=1997-01-30>
+- Date: 1997-01-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de enero de 1997 (1997-01-30))
 - Text layer: html
 - Units: 1
