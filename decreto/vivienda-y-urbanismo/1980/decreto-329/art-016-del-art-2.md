@@ -1,0 +1,2 @@
+ARTICULO 16º.- Cuando un proyecto consulte cierros exteriores, éstos tendrán una altura máxima de 2 m., medidos en la misma forma prevista para los adosamientos en el inciso primero del artículo 478 de la Ordenanza General de Construcciones y Urbanización.
+No se exigirá porcentaje de transparencia en la construcción de estos cierros, salvo las previstas para las esquinas por la Ordenanza General de Construcciones y Urbanización.
