@@ -1,0 +1,1 @@
+Artículo décimo.- Volverán al dominio del Cementerio aquellos terrenos cuyos títulos daten por más de 50 años y se encuentren abandonados, en los cuales no registra ninguna sepultación y que no se presente ningún tipo de construcción.
