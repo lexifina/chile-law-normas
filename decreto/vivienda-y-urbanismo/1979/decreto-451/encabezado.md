@@ -1,0 +1,4 @@
+DECLARA APLICABLE SISTEMA DE CONTRATACION REGULADO POR D.S. Nº 1.292 (V. y U.), DE 1977, A LA EJECUCION DE OBRAS DE URBANIZACION Y DE EQUIPAMIENTO COMUNITARIO
+Santiago, 26 de Noviembre de 1979.- Hoy se decretó lo que sigue:
+Núm. 451.- Visto: El DS. Nº 1.292 (V. y U.), de 1977, publicado en el Diario Oficial de 3 de Enero de 1978, que aprobó las Bases Administrativas Generales Reglamentarias de licitación pública para la adquisición de viviendas terminadas con proyectos precalificados, por los Servicios de Vivienda y Urbanización; el DL. Nº 1.305, de 1976; el DS, Nº 355 (V. y U.), de 1976, Reglamento Orgánico de los Servicios de Viviendas y Urbanización, y especialmente lo dispuesto en sus artículos 3º y 4º; el artículo 21º, inciso cuarto, de la ley Nº 16.391, y la facultad que me otorga el Nº 1, del artículo 10º del DL. Nº 527, de 1974,
+Decreto:
