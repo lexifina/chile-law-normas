@@ -1,0 +1,2 @@
+Artículo único.- Otórgase, por gracia, a don Enrique Motto Arenas una pensión de cinco sueldos vitales mensuales.
+El gasto que importe la aplicación del presente decreto ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
