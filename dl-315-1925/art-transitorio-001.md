@@ -1,1 +1,0 @@
-1.o La Tesorería Fiscal de Santiago pondrá a disposicion de la Inspeccion de Bienes Nacionales la suma de veinte mil pesos, para los gastos de instalacion, timbres y demas que demande la aplicacion de la presente lei.
