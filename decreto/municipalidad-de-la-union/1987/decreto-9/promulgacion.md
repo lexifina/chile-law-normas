@@ -1,0 +1,1 @@
+3.- Publíquese el presente Decreto Alcaldicio en el Diario Oficial, anótese, comuníquese, publíquese y archívese.- Enrique Larre Asenjo, Alcalde de La Unión.- Sara Santana Durán, Secretaria Municipal.
