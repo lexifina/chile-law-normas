@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.218, de 11 de noviembre de 2004, de esta Subsecretaría, autorízase a PESQUERA BIO BIO S.A. para continuar desarrollando las actividades pesqueras autorizadas a Pesquera Atitlán S.A., con la nave ''Don Roberto I'' y una nave en construcción, en virtud de las escrituras públicas y disposiciones legales citadas en Visto.
