@@ -1,0 +1,1 @@
+Desígnase como miembro integrante titular de la Comisión Nacional de Estadísticas, para lo que resta del período 2003-2005, en representación de la Confederación de la Producción y del Comercio a la señorita Bárbara Castelletti Font, en reemplazo de la señorita Macarena García Aspillaga.
