@@ -1,0 +1,1 @@
+Artículo 11º: Para la postulación del proyecto al FONDEVE, la Dirección de Desarrollo Comunitario, a través del Departamento de Organizaciones Comunitarias y Unidad de Proyectos asesorará a las Juntas de Vecinos en la presentación de la solicitud y formulación de los proyectos.

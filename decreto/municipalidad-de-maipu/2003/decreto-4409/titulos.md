@@ -1,0 +1,5 @@
+1.- Apruébase el siguiente "Reglamento del Fondo de Desarrollo Vecinal, FONDEVE":
+TITULO I DE LA POSTULACION
+TITULO II DE LA SELECCION
+TITULO III DE LA EJECUCION
+TITULO IV DE LA RENDICION
