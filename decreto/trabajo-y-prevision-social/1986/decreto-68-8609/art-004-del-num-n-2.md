@@ -1,1 +1,0 @@
-Artículo 4°.- El afiliado que pierda esta calidad y posteriormente solicite su reincorporación, quedará sujeto a los mismos requisitos que se exigen para aquellos que ingresan por primera vez al Bienestar.

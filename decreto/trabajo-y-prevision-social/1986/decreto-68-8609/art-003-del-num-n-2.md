@@ -1,1 +1,0 @@
-Artículo 3°.- Los afiliados y sus cargas familiares tendrán derecho a los beneficios contemplados en el presente Reglamento, después de transcurridos cuatro meses contados desde la fecha en que fue aceptada la afiliación, con excepción de los beneficios médicos, los cuales se podrán solicitar a contar de la fecha de incorporación.

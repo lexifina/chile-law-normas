@@ -1,1 +1,0 @@
-Artículo 38°.- Para el otorgamiento de los préstamos será requisito indispensable la constitución de la garantía de dos codeudores solidarios, los cuales deberán contar con el mínimo de dos años de antigüedad en la Empresa y cuya solvencia será calificada por la Junta Directiva.
