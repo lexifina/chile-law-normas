@@ -1,0 +1,2 @@
+Artículo 5°- Las Universidades y el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas deberán mantener periódicamente cursos que permitan regularizar sus estudios a las personas que se encuentren en algunos de los casos previstos en los N°s. 2 y 3 del artículo 3° transitorio.
+El ingreso a tales cursos deberá someterse a normas especiales adecuadas al nivel educacional de los postulantes
