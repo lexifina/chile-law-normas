@@ -1,0 +1,4 @@
+AUTORIZA EMISION CONMEMORATIVA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE INDICA
+Núm. 912 exenta.- Santiago, 26 de Julio de 1994.- Vistos y considerando: El DFL N° 10 de 1981, de Telecomunicaciones; el Decreto de Interior N° 1.082, de 1971; la Resolución Exenta N° 586, de 1990 de esta Entidad, los acuerdos de Directorio N° 81/93, adoptado en Sesión Décimo Séptima ordinaria del 15 de Diciembre de 1993 y N° 45/94, adoptado en sesión Décimo Cuarta ordinaria del 16 de Agosto de 1994, que aprobó, entre otras, la emisión postal conmemorativa "Ciudades de Chile"; la Resolución N° 55, de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confiere la Resolución N° 453, de 1985, de la Empresa de Correos de Chile,
+dicto la siguiente:
+Resolución:
