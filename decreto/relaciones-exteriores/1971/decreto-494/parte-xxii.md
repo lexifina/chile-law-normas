@@ -1,0 +1,3 @@
+A R T I C U L O X X I I
+1.- Al expirar el período de cinco años contados desde la fecha de iniciación de la Convención, cualquiera de las partes puede renunciar a ella, notificándolo con un año de anticipación, por lo menos, al Gobierno del Principado de Mónaco. La renuncia tendrá efecto el 1° de enero siguiente al vencimiento del aviso de retiro, perdiendo desde esa fecha el gobierno renunciante todos los derechos y beneficios de Miembro de la Organización.
+2.- El Gobierno del Principado de Mónaco informará a las Partes Contratantes y al Presidente del Comité Directivo, sobre cualquiera notificación de retiro que reciba.
