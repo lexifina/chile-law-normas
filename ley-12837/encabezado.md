@@ -1,3 +1,1 @@
-TRASPASA LAS CANTIDADES QUE INDICA ENTRE LOS ITEM, LETRAS Y NUMEROS DEL PRESUPUESTO PARA 1957, APROBADO POR LEY N.o 12.417.
-Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
-Proyecto de ley:
+Traspasa las cantidades que indica, entre los ítem, letras y números que señala, del Presupuesto de Gastos de la Nación para el año 1957, aprobado por ley 12.417, de 31 de diciembre de 1956; modifica el inciso 2° del artículo 22° de la ley 12.462, de 6 de julio de 1957, en la parte que establece aportes a diversas instituciones para la construcción de habitaciones para empleados y obreros.
