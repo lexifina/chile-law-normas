@@ -1,0 +1,1 @@
+Artículo segundo. Los Escalafones de Complemento de las instituciones de la Defensa Nacional serán financiados anualmente con los fondos consultados en el Presupuesto de la Nación, con cargo a las economías del Sub Titulo Remuneraciones, con aprobación del Ministro de Hacienda.
