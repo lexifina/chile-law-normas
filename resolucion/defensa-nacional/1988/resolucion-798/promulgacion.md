@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario oficial y en el Boletín oficial de la Fuerza Aérea de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Rodolfo Ugarte Ugarte, Coronel de Aviación (A), Subsecretario de Aviación.
