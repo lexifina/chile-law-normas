@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 377 de 28 de diciembre de 1990 se ha modificado, a partir del año escolar 1991, el artículo 1° del decreto supremo exento de Educación No. 132, de 1981 que estableció un plan especial de estudio al Colegio "Isabel La Católica" de Santiago, para Educación Media Humanístico - Científica.
