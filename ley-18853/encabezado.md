@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES A LA ORDENANZA DE ADUANAS, DECRETO LEY N° 679, DE 1974 Y DECRETO CON FUERZA DE LEY N° 329, DE 1979, DEL MINISTERIO DE HACIENDA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
