@@ -1,0 +1,2 @@
+Modifícase el Decreto Supremo de Justicia Nº 1.267, de 11 de julio de 1968, en el sentido de que la Sección Correlativa Posterior, del Archivo General del Registro Civil se denominará, en lo sucesivo, "SECCION REVISION DE CERTIFICADOS" y dependerá del Subdepartamento CERTIFICADOS del Archivo General del Registro Civil.
+Declárase que la Jefatura de esta Sección será servida por el mismo funcionario y con la Categoría Directiva que corresponde, actualmente, al cargo que se substituye.
