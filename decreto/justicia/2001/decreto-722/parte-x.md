@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cristiana Puerta del Rebaño", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de junio de 1998 y 24 de abril de 2000, otorgadas ante los Notarios Públicos de Concepción, don José Gerardo Bambach Echazarreta y doña María Eugenia Rivera González.
