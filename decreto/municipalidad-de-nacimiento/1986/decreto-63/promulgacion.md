@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, infórmese al Sr. Intendente de la VIII Región del Bío Bío.- Víctor Venegas Cifuentes, Alcalde (S).- Raúl Neira Fuentealba, Secretario Municipal (S).
