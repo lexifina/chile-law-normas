@@ -1,0 +1,1 @@
+Tómese razón, regístrese, anótese, publíquese en el Diario Oficial y comuníquese.- Dr. Darwin Arriagada Loyola, Director General de Salud.- Transcrito fielmente.- Hernán Avila Silva, ministro de fe subrogante.
