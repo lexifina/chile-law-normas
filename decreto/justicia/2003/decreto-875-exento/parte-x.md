@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Presbítero Abel Macías Gómez", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de agosto de 2002 y 25 de julio de 2003, otorgadas en la Notaría Pública de Ancud, de doña Martita Wörner Tapia.
