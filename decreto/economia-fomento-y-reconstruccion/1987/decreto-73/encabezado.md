@@ -1,4 +1,0 @@
-ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA A EMPRESA ELECTRICA DE AYSEN S.A.
-Núm. 73.- Santiago, 17 de Marzo de 1987.- Visto: Artículos 1º y 3° del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1970 del Ministerio del Interior; Circular No. 9.277 de 1975 y resoluciones 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; Ordinarios Nºs 0139 y 0180 de 1987 de la Empresa Eléctrica de Aysén S.A. que se acompañan:
-Considerando: Que, la Empresa Eléctrica de Aysén S.A., EDELAYSEN S.A., ha solicitado se asigne el vehículo de su propiedad, Station Wagon, Peugeot, Patente BD. 5835-9, al Gerente de esa Empresa y se le autorice para circular sábados en la tarde, domingos y festivos, exento de la obligación de llevar el disco distintivo, atendida la responsabilidad y representatividad de la explotación del sistema eléctrico que el Gerente citado tiene en la XI Región del país,
-Decreto:
