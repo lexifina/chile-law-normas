@@ -1,0 +1,1 @@
+Artículo 25 N.- Las contiendas de competencia que surjan entre los directores de los servicios de salud y los directores de los "Establecimientos de Autogestión en Red", serán resueltas por el Subsecretario de Redes Asistenciales.
