@@ -1,0 +1,3 @@
+1°.- Derógase, el D.S. No. 79 (V. y U.), de 1984.
+2°.- Establécese que durante la ausencia o impedimento de la Subsecretaría de Vivienda y Urbanismo, será subrogada en primer lugar por don Jaime Silva Arancibia, Secretario Ministerial Metropolitano, grado 3-EUR., y en segundo lugar por la Jefe de la División Jurídica, Abogado doña Mirna Jugovic Mateljan, grado 4-EUR., ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, sus Secretarías Ministeriales y los Servicios Regionales y Metropolitano de Vivienda y Urbanización.
+3°.- Por razones de buen servicio el presente decreto producirá su efecto de inmediato sin esperar el término de su total tramitación.
