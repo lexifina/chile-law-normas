@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Fundación Domingo Matte Mesías de Puente Alto", con domicilio en la Provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 254, con fecha 17 de Julio de 1990, ante el Notario Público de Puente Alto, don Hugo Franzani Jara, y en la escritura pública de fecha 31 de Mayo de 1991, otorgada ante el mismo Notario Público.
