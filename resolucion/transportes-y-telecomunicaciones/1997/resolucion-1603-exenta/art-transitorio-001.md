@@ -1,0 +1,1 @@
+Artículo 1º.- Quien haya presentado solicitud de concesión para este tipo de servicio, con anterioridad a la fecha de publicación de esta norma en el Diario Oficial y mantenga su interés, deberá reingresarla, adecuada a esta norma, para su tramitación en conformidad a lo dispuesto en los artículos 15º y 16º de la Ley General de Telecomunicaciones.
