@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club Andino de Chile, Sección Punta Arenas" con domicilio en el departamento de Magallanes; y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Magallanes, don Jorge Gallardo Nieto, con fecha 26 de Enero último.
