@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Fortalecimiento de las Capacidades del Niño Impedido, La Rueda", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de julio de 2000, 2 de febrero y 30 de mayo de 2001, otorgadas en la Notaría Pública de Santiago, de don Elías Jarufe Rojas.
