@@ -1,0 +1,2 @@
+1.- Apruébase las Bases de licitación pública para la ejecución del Estudio "Actualización de las Programaciones de Semáforos como parte del PTUS en el Marco de Transantiago, I Etapa", el cual pasa a conformar parte integrante del presente decreto.
+2.- Ordénase la recepción de propuestas para el estudio que se viene aprobando, dentro de los 25 días siguientes a la toma de razón del presente decreto.
