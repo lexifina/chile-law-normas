@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Libertad", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los No. s. 438 y 30, con fechas 12 de Julio y 30 de Noviembre de 1984, ante los Notarios Públicos de Antofagasta, don Ivo Vrsalovic Chávez, suplente de doña Elvira Brady Roche, y don Gregorio E. Zepeda Perry, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
