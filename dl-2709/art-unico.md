@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley Nº 2.536, de 2 de Febrero de 1979, que reconoce tiempo servido a doña Elsa Antonia Latorre Rivera, en el sentido que las imposiciones por dicho período serán recibidas por la Caja de Previsión de la Defensa Nacional.
