@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, y por el término de diez años, a la viuda e hijos menores de don Julio Bravo Labarca, ex-director del Instituto Comercial de Coquimbo, una pension anual de tres mil pesos ($ 3,000), de la cual gozarán en las condiciones determinadas por la lei de montepío militar."
