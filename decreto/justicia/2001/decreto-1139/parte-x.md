@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Desarrollo, Promoción, Estudios de Internet, Comercio Electrónico y Solución de Conflictos", que podrá usar también el nombre de "Arbinet", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de noviembre de 2000, 15 de mayo y 24 de agosto de 2001, otorgadas en la Notaría Pública de Santiago de don Mario Farren Cornejo.
