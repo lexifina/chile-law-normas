@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Religiosa Nichiren Shoshu de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de agosto de 1995, 13 de agosto de 1996, 13 de junio y 23 de septiembre de 1997, todas otorgadas en la Notaría Pública de Santiago, de doña Antonieta Mendoza Escalas.
