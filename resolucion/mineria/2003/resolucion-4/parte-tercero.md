@@ -1,0 +1,1 @@
+Tercero.- La Secretaría Ejecutiva que reciba la solicitud podrá solicitar por escrito, antecedentes adicionales cuando el caso lo amerite, en un breve plazo. La presentación completa de los antecedentes requeridos es requisito previo para el inicio de cualquier gestión por parte la Secretaría Ejecutiva respectiva.- Secretario Ejecutivo Comisión Administrador Sección Chile.
