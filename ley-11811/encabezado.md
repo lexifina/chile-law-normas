@@ -1,0 +1,4 @@
+Ley núm. 11,811
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR A LA UNIVERSIDAD DE CHILE EL PREDIO QUE SEÑALA, UBICADO EN VALPARAISO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
