@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, como representante del Presidente de la República ante la Junta Directiva de la Universidad Técnica "Federico Santa María", a don Raúl Sáez Sáez, R.U.T. No.213.728-3.
