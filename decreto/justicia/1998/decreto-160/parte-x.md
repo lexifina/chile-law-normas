@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Campo Funcionarios de la Universidad Técnica Federico Santa María", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº1.840 de fecha 6 de noviembre de 1997, ante el Notario Público de Concepción, doña María Eugenia Rivera González.
