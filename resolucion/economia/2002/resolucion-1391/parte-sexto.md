@@ -1,0 +1,1 @@
+Sexto: La designación que se hace por medio de prórroga se efectúa por el período comprendido entre el día 1º de enero de 2003 y el 31 de mayo de 2003, o hasta la fecha en que sean definitivamente adjudicadas por medio de licitación pública la certificación de desembarques industriales de cada zona.

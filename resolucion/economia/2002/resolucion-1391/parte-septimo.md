@@ -1,0 +1,1 @@
+Séptimo: El incumplimiento de la presente resolución será sancionado conforme a lo dispuesto en la ley 19.713 y al Título IV de la resolución Nº 139, de 2001, del Servicio Nacional de Pesca. Todo ello sin perjuicio de que, además, se hagan efectivas las responsabilidades contempladas en la Ley General de Pesca y Acuicultura.
