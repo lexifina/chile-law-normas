@@ -1,0 +1,1 @@
+ART. 4°.- De conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales la responsabilidad en la aplicación de las normas del Plan Regulador y su Ordenanza Local y a la Secretaría Ministerial de Vivienda y Urbanismo V Región, la supervigilancia en su cumplimiento y la interpretación técnica de las mismas.
