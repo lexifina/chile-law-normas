@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, esclusivamente para los efectos de su retiro, al teniente don Anjel C. Pacheco el abono de seis años dos meses i diecisiete dias que ha estado separado del Ejército.
