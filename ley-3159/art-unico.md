@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Lucrecia Ramírez, hermana del soldado del rejimiento de cazadores de Caballo, Rafael 2.º Ramírez, una pension anual de ciento ochenta pesos ($ 180), de que disfrutará en conformidad a la lei de montepío militar.
