@@ -1,0 +1,2 @@
+MODIFICA DECRETO (M) N° 1.190, DE 1976, QUE ORGANIZA EL SERVICIO DE BUSQUEDA Y RESCATE MARITIMO, DEPENDIENTE DE LA ARMADA DE CHILE
+Núm. 704.- Santiago, 29 de Octubre de 1990.- Visto: lo manifestado por la Comandancia en Jefe de la Armada, en Oficio Ordinario N° 6400/9, de 13 de Febrero de 1990; el Decrero Supremo (M) N° 1.190 de 1976, y las atribuciones que me confiere el artículo 32 N° 8 de la Constitución Política de la República de Chile, Decreto:
