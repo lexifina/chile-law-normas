@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR DE LA COMUNA DE QUILPUE, EN CONFORMIDAD AL PLANO SECCIONAL DENOMINADO "SECCIONAL ZONA INSTITUCIONAL-CULTURAL DE EL BELLOTO"
+Santiago, 11 de Diciembre de 1979.- Hoy se decretó lo que sigue:
+Núm. 475.- Visto: Lo dispuesto en los artículos 2º y 9º de la ley Nº 16.391, y 12º, letra i), del DL. Nº 1.305, de 1976; los artículos 44º, 45º y 46º del DS. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550º de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio Nº 225, de 26 de Abril de 1973, dictado en virtud del acuerdo Nº 1.318, adoptado por la I. Municipalidad de Quilpué, en sesión ordinaria de 25 de Abril de 1973; el oficio Nº 891, de 1º de Octubre de 1979, del Alcalde subrogante de la I. Municipalidad de Quilpué; el ordinario Nº 522, de 14 de Noviembre de 1979, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+Decreto:
