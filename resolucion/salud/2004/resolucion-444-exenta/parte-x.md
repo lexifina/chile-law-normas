@@ -1,0 +1,2 @@
+1º.- Modifícase la resolución exenta Nº 393, de 20 de febrero de 2002, del Ministerio de Salud, que fija directrices nutricionales sobre uso de vitaminas y minerales, en alimentos, publicada en el Diario Oficial del 1º de marzo de 2002, eliminando en la lista de nutrientes que aparecen en su Nº 7º el factor dietario "fibra".
+2º.- La presente resolucióm entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
