@@ -1,0 +1,5 @@
+Introdúcese la siguiente modificación al decreto supremo N° 2.940, de 26 de Octubre de 1965, del Ministerio de Hacienda, modificado por el decreto supremo N° 455, de 25 de Mayo de 1984, del mismo Ministerio:
+Reemplázase el número 2 por el siguiente:
+"2) Declárase asimismo que la referida Organización estar exenta del Impuesto establecido en el Título II del decreto ley N° 825, de 1974, por las adquisiciones de bienes o utilización de servicios destinados a la construcción, equipamiento y alhajamiento de sus oficinas y dependencias en general, como también por las adquisiciones de bienes o utilización de servicios necesarios para la operación de sus observatorios.
+Con todo, la Organización podrá solicitar la devolución del impuesto referido en aquellos casos en que no haga valer la exención concedida en este número.
+El gasto fiscal que represente la devolución señalada precedentemente se imputará al ítem 50-01-01-03-93.002 "Devolución de otros impuestos", de la Ley de Presupuesto Vigentes."
