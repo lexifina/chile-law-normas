@@ -1,6 +1,6 @@
 # Decreto 165 de 2002, Ministerio de Economía, Fomento y Reconstrucción: MODIFICA DECRETO Nº 290, DE 1993
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=205370&idVersion=2002-12-07>
-- Date: 2002-12-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de diciembre de 2002 (2002-12-07); publicada en el Diario Oficial el 7 de diciembre de 2002, promulgada el 21 de junio de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=205370&idVersion=2003-06-07>
+- Date: 2003-06-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de junio de 2003 (2003-06-07))
 - Text layer: html
 - Units: 1
