@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para aceptar en los contratos de los empréstitos a que se refiere la lei núm. 3,772 cláusulas que establezcan garantías en el caso que el Estado las dé en otros empréstitos que puedan contratarse posteriormente.
