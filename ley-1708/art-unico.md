@@ -1,2 +1,0 @@
-Artículo único.- El producto de las patentes de minas establecidas por el título XII del Código de Minería de 20 de diciembre de 1888 continuará percibiéndose, desde el presente año, por las respectivas municipalidades y se aplicará anualmente en cada comuna al mantenimiento y conservacion de caminos: íntegramente si su monto fuere inferior al cincuenta por ciento de las entradas del Municipio y hasta concurrencia de ese cincuenta por ciento si fuere superior.
-Su recaudacion se hará en la forma que prescribe el decreto de 29 de setiembre de 1891.
