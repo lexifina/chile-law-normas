@@ -1,0 +1,4 @@
+1.- Extíngase, de conformidad con lo dispuesto en el
+Artículo 23º, letra e) de la Ley General de Telecomunicaciones Nº18.168, por no iniciar los servicios dentro de los plazos previstos para tal efecto en los Decretos respectivos, las concesiones de Radiodifusión Sonora que se indican a continuación:
+a) Concesión en Amplitud Modulada por Ondas Medias otorgada, a doña Elsa Díaz Benavides, por Decreto Supremo Nº24, de fecha 03 de Mayo de 1983, del Ministerio de Transportes y Telecomunicaciones, para la ciudad de Iquique y cuyo plazo para iniciar el servicio venció con fecha 30 de Julio de 1984.
+b) Concesión en Frecuencia Modulada otorgada, a la Sociedad Radio Difusora Sausalito Limitada, por Decreto Supremo Nº269, de fecha 06 de Diciembre de 1989, del Ministerio de Transportes y Telecomunicaciones, para la ciudad de Valparaíso y cuyo plazo para iniciar el servicio venció el 12 de Septiembre de 1990.
