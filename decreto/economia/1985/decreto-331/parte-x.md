@@ -1,0 +1,1 @@
+Confiérese el Patrocinio Oficial del Gobierno a la XIV Feria Exposición de la Región del Bío Bío, de carácter Internacional, organizada por la Corporación FERBIO, que se efectuará en la VIII Región entre los días 17 de Enero y 02 de Febrero de 1986, ambas fechas inclusive.
