@@ -1,0 +1,1 @@
+Modifícase el punto 2 del decreto Nº 58 del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de intercalar la frase "en calidad de interino" entre la palabra "Nómbrase" y la oración "a contar del 05 de febrero de 1988,".
