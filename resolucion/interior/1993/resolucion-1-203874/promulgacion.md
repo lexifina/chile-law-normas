@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese y comuníquese.-
+J. Fernando Chuecas Muñoz, Intendente IX Región de la Araucanía.- René Araneda Amigo, Luis Campos Leal, Tomás Fuentealba Laferte, Ricardo Germani Lama, Edgar Herdener González, Marta Horn Lemp, Juan Esteban Meza Moncada, Olrado Morales Arcos, Waldo Osorio Catalán, Bernardo Parant Eyheramendy, Eugen Roth Schleyer, Iván Saavedra Jaramillo, Mónica Sabugal del Solar y Joaquín Tuma Zedán.
