@@ -1,6 +1,0 @@
-ASIGNA A AUTORIDAD DEL MINISTERIO DE EDUCACION, VEHICULO QUE SEÑALA
-Núm. 486 exento.- Santiago, 29 de abril de 1997.- Considerando:
-Que, las diversas autoridades del Ministerio de Educación, entre otras, los Secretarios Regionales Ministeriales, desarrollan funciones de suma importancia ministerial, tanto dentro de sus respectivas Regiones como de estrecha colaboración con la más alta autoridad de esta Secretaría de Estado;
-Que, el cumplimiento de sus múltiples tareas exige que las autoridades señaladas en este decreto, en el ejercicio de las funciones inherentes a su cargo, que normalmente exceden la jornada diaria y semanal de trabajo, cuenten en forma permanente con vehículos motorizados, permitiéndole un desempeño eficiente y seguro; y,
-Visto: Lo dispuesto en el Decreto Ley Nº 799 de 1974; D.F.L. Nº 12-2.345 de 1979; artículo 14º de la Ley Nº 18.267; Decretos Supremos de Interior Nºs. 654 de 1994 y 976 de 1995; Ord. Nº 025/256, de 25 de abril de 1997 del Jefe Sección Equipamiento del Ministerio de Educación; Dictamen Nº 36.835, de 1982; Resolución Nº 520 de 1996, de la Contraloría General de la República, y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
-D e c r e t o:
