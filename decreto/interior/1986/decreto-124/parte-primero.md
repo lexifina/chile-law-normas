@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto en el artículo único del Decreto N° 33, de 1983, de Interior la autorización para circular del vehículo Toyota, Modelo Corona, N° de Motor 3T5072762, Chassis TT132060903, Rol DAE 17360.
