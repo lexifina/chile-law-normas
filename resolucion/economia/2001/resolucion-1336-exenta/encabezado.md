@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION Nº 1.299 EXENTA, DE 2001
+Núm. 1.336 exenta.- Valparaíso, 19 de octubre de 2001.- Vistos: El D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; El D.F.L. Nº 5 de 1983 del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 1.299 de 2001, del Servicio Nacional de Pesca; la resolución 520 de 1996 de la Contraloría General de la República y la resolución Nº 2.118 de 2001, modificada por la resolución Nº 2.221, ambas de la Subsecretaría de Pesca, el Ord./XI/ Nº 1.067 de 2001, de la Dirección Regional de Pesca de la XI Región.
+Considerando:
+Que conforme a la resolución Nº 2.118 de 2001 y su modificación, el Servicio Nacional de Pesca estableció por resolución Nº 1.299 de 2001, los procedimientos de control de operación diaria de los buzos habilitados en la X Región en área de extensión.
+Que conforme a Ord./XI/Nº 1.067 de 2001, el Director Regional de Pesca de la XI Región, informa que en la localidad de Melinka no se dan las condiciones de seguridad para implementar los procedimientos señalados en los numerales 9, 10 y 11 de la resolución Nº 1.299 de 2001,
+R e s u e l v o:
