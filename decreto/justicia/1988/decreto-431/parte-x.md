@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Tiro al Blanco No. 184 Manuel Rodríguez de La Ligua", con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N°s. 61 y 137, con fechas 27 de marzo y 09 de junio de 1987 ante los Notarios Públicos de La Ligua, doña Liliam Morales Calderón, suplente de doña Alina Morales Tórtora y ante esta última, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
