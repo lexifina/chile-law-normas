@@ -1,0 +1,4 @@
+DICTA ORDENANZA QUE FIJA HORARIO DE FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS
+Núm. 524.- Petorca, 8 de octubre de 1999.- Vistos: Las facultades conferidas por el artículo 58 letra n) y ñ) de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, modificada por la ley Nº 19.602, publicada en el Diario Oficial de fecha 25 de marzo de 1999, de fijar el horario y regular el funcionamiento de los establecimientos de expendio de bebidas alcohólicas existentes en la comuna, y la ley Nº 17.105 de Alcoholes, Bebidas Alcohólicas y Vinagres; sesión ordinaria Nº 120 del 22 de septiembre de 1999, y la Nº 121 del 6 de octubre del presente año del Concejo Municipal.
+D e c r e t o:
+Díctase la siguiente Ordenanza Municipal que fija horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas que señala.
