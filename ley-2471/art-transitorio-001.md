@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS A los empleados públicos que hubieren servido en las oficinas del Rejistro Civil, les será de abono, para los efectos de su jubilacion, el tiempo que hubieren servido en dichas oficinas ántes de la promulgacion de esta lei.
