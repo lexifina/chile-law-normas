@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Arco Iris Limitada", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública suscrita con fecha 10 de mayo de 1990, ante el Notario Público de la ciudad de Valparaíso, don Pedro Ravanal Canales.
