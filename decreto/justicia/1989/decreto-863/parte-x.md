@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada de Desarrollo Comunal de Lonquimay", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de septiembre de 1987, 7 de octubre de 1988 y 13 de abril de 1989, otorgadas ante los Notarios Públicos de Curacautín, doña María Elena Pezoa Contreras, la primera y de Angol, don Carlos Paluz Rivas, las restantes.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No.349, de 1974, y sus modificaciones.
