@@ -1,0 +1,1 @@
+Apruébase el siguiente "Reglamento de Transporte sin riesgos de mercancías peligrosas por vía aérea", que se individualizará en la reglamentación aeronáutica como DAR-18, por cuyo cumplimiento corresponde velar a la Dirección General de Aeronáutica Civil.
