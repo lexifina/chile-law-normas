@@ -1,13 +1,25 @@
 1º Modífiquese la resolución Nº1.291 de fecha 2 de agosto de 1999, que fija tarifas para el cobro de prestaciones efectuadas por el Ministerio de Bienes Nacionales, en el sentido que éstas deberán actualizarse como se señala a continuación:
 1.- Se reemplaza el numerando Nº1 por el texto que sigue:
 "Las tarifas que regirán a contar de la publicación de la presente resolución, para el cobro a particulares de las prestaciones que efectúe el Servicio, serán las siguientes:"
-a) Por la dación de copias fotostáticas, decretos, resoluciones, oficios, y en general, cualquier documento cuyo origen sea del Ministerio, la suma es de $60.- por cada hoja de tamaño carta u oficio.
-b) Por cada documento, certificado u hojas mecanografiadas, la suma de $480.-
-c) Por cada copia de plano confeccionado por el Ministerio, en tamaño oficio o menor, la suma de $480.-
-d) Por cada decímetro cuadrado de copia autorizada de plano (formato mayores), la suma de $40.-
-e) Para las bases de licitación la suma a cobrar deberá estar de acuerdo al costo de su confección, con un monto máximo de $51.950.-
-f) Manual de Normas Técnicas, la suma de $12.600.-
-g) Manual de Procedimiento de Mensura, la suma de $4.900.-
+Letra Documento Valor
+a) Copias fotostáticas, decretos,
+resoluciones, oficios, y en general
+cualquier documento cuyo origen sea
+del Ministerio, ya sea tamaño
+oficio o carta 62
+b) Por cada documento, certificado u
+hojas mecanografiadas 500
+c) Por cada copia de plano confeccionado
+por el Ministerio, en tamaño oficio
+o menor 500
+d) Por cada decímetro cuadrado de copia
+autorizada de plano (formato mayores) 41
+e) Para las bases de licitación, la
+suma a cobrar deberá estar de
+acuerdo al costo de su confección
+(monto máximo) 53.820
+f) Manual de Normas Técnicas 13.053
+g) Manual de Procedimiento de Mensura 5.075
 2.- Se modifica el numerando Nº2, como se indica:
 "Para los efectos de recaudación de estos ingresos los servicios dependientes del Ministerio, sin excepción alguna, deberán emitir un comprobante de ingreso por cada venta inferior a $480.- y una factura de compra y venta, por cada venta igual o superior a $480.-; documentos que deberán ser debidamente autorizados por el Servicio de Impuestos Internos cuando proceda, foliados y constarán de original y copia, archivándose el original.
 3.- "El control y emisión de los documentos por la venta o pago de las prestaciones antes señaladas serán efectuadas por los habilitados o quien los reemplace, en las Secretarías Regionales Ministeriales de Bienes Nacionales, Oficinas Provinciales y por la Unidad de Finanzas en el Nivel Central".
