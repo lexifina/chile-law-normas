@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Sara Duarte, viuda del ex Jefe de Sección de la Armada Nacional don Luis Gaarn Zapata, el derecho a que se reliquide su actual pensión de montepío, al 50% de la pensión de retiro que corresponda a un Oficial Mayor de la Armada, con 25 años de servicio, como lo establece el inciso 4.o del artículo 56 de la ley N.o 10.343.
+El mayor gasto que importe esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
