@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra d) de los vistos otorgada a la empresa New World Telecom S.A., RUT Nº 96.882.350-7, en el sentido que su nuevo titular es la empresa Latin American Nautilus Chile S.A., RUT Nº 96.949.980-0, ambas sociedades con domicilio en Avenida Nueva Tajamar Nº 481, Torre Norte, piso 21, comuna de Las Condes, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
