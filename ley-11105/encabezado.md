@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO LA INTERNACION DE LAS MAQUINARIAS QUE DETALLA, DESTINADAS A LA MUNICIPALIDAD DE QUELLON Y EMPRESA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
