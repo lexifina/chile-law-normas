@@ -1,0 +1,2 @@
+Artículo primero
+Las Universidades, Academias, Institutos u otras entidades culturales, científicas, literarias y artísticas de uno y otro país promoverán por todos los medios a su alcance la aproximación y el intercambio cultural recíprocos, procurando especialmente estimular y auxiliar la realización de viajes de sus dirigentes, profesores y socios con el fin de dictar cursos o conferencias según programas oportunamente combinados entre los respectivos Ministerios de Educación o por su intermedio, inspirados en los sentimientos e ideales del presente Convenio.
