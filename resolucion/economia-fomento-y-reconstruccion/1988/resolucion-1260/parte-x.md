@@ -1,0 +1,1 @@
+Por resolución No. 1.260, de 18 de Noviembre de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se deroga el inciso segundo del numeral 3, de la resolución No. 507, de 17 de mayo de 1988, de esta Subsecretaría, que autorizó a don Vicente Saavedra Alcayaga, para operar nave en construcción en el litoral de la I a VIII Región.
