@@ -1,0 +1,1 @@
+Artículo 1°- Los actuales miembros de las Secciones a que se refiere el artículo 13 del Decreto Supremo N° 1.178, de 1969, pasarán a integrar las Secciones que establece el Art. 12 del presente Estatuto. El plazo de cuatro años que fija el Art. 14 del presente Decreto se contará respecto de dichos miembros desde la fecha de sus respectivos nombramientos.
