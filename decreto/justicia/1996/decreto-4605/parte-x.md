@@ -1,0 +1,2 @@
+1º.- Apruébanse los estatutos por los cuales han de regirse las corporaciones denominadas "Asociación Canal Aguilino" y "Asociación Canal Vínculo", con domicilios en el Departamento de Maipo, en los términos que dan testimonio las escrituras públicas adjuntas, otorgadas ante el Notario Público de Santiago, don Javier Echeverría Vial, con fecha 3 de agosto de 1944.
+2º.- Inscríbanse las presentes corporaciones en el Registro de Personalidades Jurídicas a que se refiere el artículo 12 del Decreto Reglamentario citado en el preámbulo.
