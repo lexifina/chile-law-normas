@@ -1,0 +1,1 @@
+Fíjase para el año 1959 en un 14% de las rentas declaradas la imposición o aporte que los abogados activos afectos a la Caja Nacional de Empleados Públicos y Periodistas deben hacer a la citada Institución.
