@@ -1,0 +1,1 @@
+Derógase la resolución Nº 362, del 25 de marzo de 2003, que declara la Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción, a la sociedad "Laboratorio Tekno Vía Limitada" o "Tekno Vía Ltda.", Iquique, con domicilio en Av. Aeropuerto Nº 2824, de la ciudad de Iquique.
