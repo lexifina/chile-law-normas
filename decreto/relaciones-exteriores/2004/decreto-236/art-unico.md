@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo Relativo a la Modificación del Acuerdo sobre el Proyecto del Gobierno de Chile denominado "Educación y Desarrollo Humano", suscrito con fecha 8 de octubre de 2004; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
