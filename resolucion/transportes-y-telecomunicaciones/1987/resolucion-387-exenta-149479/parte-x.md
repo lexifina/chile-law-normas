@@ -1,0 +1,1 @@
+Por resolución exenta No. 387, de fecha abril 10 de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a don Carlos del Carmen Yáñez Rebolledo para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
