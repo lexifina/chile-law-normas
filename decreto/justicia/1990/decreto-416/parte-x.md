@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Evangélica Nueva Pentecostal de Chile", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 09 de junio de 1989 y 01 de febrero de 1990, otorgadas ante el Notario Público de San Bernardo, doña Lylian Jacques Parraguez.
