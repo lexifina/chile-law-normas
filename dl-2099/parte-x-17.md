@@ -1,1 +1,1 @@
-Artículo decimoséptimo.- Para el cobro judicial de créditos otorgados por una institución financiera, incluidos el Banco Central de Chile y la Corporación de Fomento de la Producción, y garantizados con hipoteca, podrá utilizarse el procedimiento especial establecido en el Título XII de la Ley General de Bancos.
+Artículo decimoséptimo.- DEROGADO
