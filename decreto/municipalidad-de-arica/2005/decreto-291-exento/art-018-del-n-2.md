@@ -1,0 +1,1 @@
+Artículo 18º: Los gastos con cargo a la subvención deberán realizarse a partir de la fecha de su otorgamiento y dentro del año calendario correspondiente, por consiguiente no se aceptarán gastos efectuados antes de la fecha del otorgamiento ni después del 31 de diciembre del año respectivo.

@@ -1,0 +1,9 @@
+Artículo 5º: Las instituciones que deseen recibir una subvención deberán presentar una solicitud en la Ficha F-2 que para estos efectos proporcionará la Secretaría Comunal de Planificación, indicando los siguientes datos:
+1. Antecedentes de la institución: Nombre, domicilio, RUT, teléfono, fax, decreto que ordenó la Personalidad Jurídica (número, fecha, Ministerio, o inscripción en el Registro de Organizaciones Comunitarias, según corresponda), certificado de vigencia, objetivos generales según sus estatutos y fuentes de financiamiento.
+2. Antecedentes del representante legal de la institución: Nombre, RUT, domicilio, teléfono, fax y acreditación de la representación.
+3. Area a la cual se va a destinar la subvención:
+Asistencia social, educación, cultura, salud, deporte y recreación, capacitación, turismo u otra.
+4. Programas o proyectos específicos a desarrollar con la subvención: Indicando el nombre, objetivos específicos, descripción breve, costo y antecedentes sobre los beneficiarios como características socioeconómicas, número total de ellos y el número aproximado de beneficiarIos de la comuna de Arica, tipo y características de los gastos que se efectuarán.
+5. Monto de la subvención solicitada: Señalando el o los meses en que se desea recibir, no pudiendo ser más de seis cuotas en el año calendario, siendo la última cuota en el mes de noviembre del año respectivo.
+6. Tratándose de las instituciones regidas por la ley Nº 19.418: Sobre Juntas de Vecinos y además Organizaciones Comunitarias, éstas deberán dar cumplimiento al artículo 27º de la misma ley, vale decir, presentar un proyecto conteniendo los objetivos, justificación y costos de las actividades.
+7. Las instituciones que no tengan su sede en la comuna: Deberán suscribir un convenio con la Municipalidad, en el cual quede claramente establecido la forma en que esta institución va a colaborar en el cumplimiento de funciones municipales.
