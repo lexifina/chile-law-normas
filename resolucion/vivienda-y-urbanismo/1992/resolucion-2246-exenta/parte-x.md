@@ -1,0 +1,1 @@
+Reconócese la calidad de localidad dentro de la comuna de Coquimbo, IV Región, al sector territorial denominado Tongoy, para los efectos de la postulación y asignación en los sistemas regulados por los decretos supremos Nº62 (V. y U.), de 1984 y Nº140 (V. y U.), de 1990.
