@@ -1,0 +1,1 @@
+Artículo 1º. Sustitúyese el artículo 1º, por el siguiente: "Artículo 1º: El servicio postal Encaminamiento Internacional de Correspondencia consiste en la admisión de cartas e impresos originados fuera de Chile, en despachos ordinarios o sacas M, para su clasificación, transporte y distribución en los países de destino.
