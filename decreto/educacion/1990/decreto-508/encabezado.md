@@ -1,0 +1,5 @@
+CONSTITUYE CONSEJO SUPERIOR DE EDUCACION
+Núm. 508.- Santiago, 09 de abril de 1990.- Considerando: Que, corresponde al Ministro de Educación arbitrar las medidas para la puesta en marcha del Consejo Superior de Educación;
+Que, las diversas entidades que deben designar sus representantes ante dicho Consejo, lo han comunicado en el plazo previsto y, Visto: Lo dispuesto en los artículos 32 y siguientes y 5° y 6° transitorios de la Ley No. 18.962, de 1990; Oficio No. 367, de 09 de abril de 1990, del Rector de la Universidad de Chile; Oficio R-148-90, de 09 de abril de 1990, del Rector de la Pontificia Universidad Católica de Chile; Carta de 09 de abril de 1990, del Rector del Instituto Profesional de Santiago; Oficio No. PC 6065-001760, de 04 de abril de 1990, de la Excma. Corte Suprema de Justicia; oficio Res. GMDN.
+(R) No. 3750-2, de 09 de abril de 1990, del Ministro de Defensa Nacional; Oficio No. 018-PRO-217, de 03 de abril de 1990, del Presidente de CONICYT; Carta de 29 de marzo de 1990, del Presidente del Instituto de Chile, y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
