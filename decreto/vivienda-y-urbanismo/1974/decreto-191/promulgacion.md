@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese conjuntamente con la Ordenanza Local adjunta.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejercito, Presidente de la Junta de Gobierno.- Arturo Vivero Avila, General de Brigada, Ministro de la Vivienda y Urbanismo.
+Lo que comunico a Ud. para su conocimiento.- Saluda Atte. a Ud.- Sergio E. Rossel Cowper, Subsecretario de Vivienda y Urbanismo.
