@@ -1,0 +1,4 @@
+DELEGA FACULTADES Y FIRMA EN JEFE DE DEPARTAMENTO QUE SEÑALA
+Núm. 892 exenta.- Santiago, 14 de julio de 2004.- Vistos: El artículo 1º letra f) del DFL. Nº279 de 1960; el D.L. Nº557 de 1974; lo dispuesto en el D.L. 3.059 de 1979; el artículo 41 de la ley Nº18.575 de 1986, ley Nº19.254 que fijó la Planta Unica de la Subsecretaría de Transportes, del Ministerio de Transportes y Telecomunicaciones; la resolución Nº1.827 de 17 de octubre de 2000, de la Subsecretaría de Transportes y las demás normas pertinentes.
+Considerando: Que el ejercicio de las materias contenidas en el DFL. Nº279 de 1960 y en diversas leyes dictadas con posterioridad, se encuentran radicadas en el Ministro del ramo, quien puede hacer delegación de las mismas, en Directivos de la Subsecretaría de Transportes,
+R e s u e l v o:
