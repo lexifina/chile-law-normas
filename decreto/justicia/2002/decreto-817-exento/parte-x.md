@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Transformadores Tusan Limitada", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 21877/2001, con fecha 22 de noviembre de 2001, en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
