@@ -1,12 +1,12 @@
-Artículo 4.2.4. Para la determinación de la carga de ocupación, la superficie útil de la edificación se considerará ocupada por personas, pero se deberá descontar aquellos recintos que tendrán una ocupación no simultánea, sino alternada, debido a que sus usos tienen mutua dependencia.
+Artículo 4.2.4. La superficie de la edificación o del sector de ella que señala la tabla de este artículo, se considerará ocupada por personas para la determinación de la carga de ocupación. En edificios cuyo destino no sea residencial u oficinas, cuando se contemple un número fijo de ocupantes, podrán descontarse de la carga de ocupación aplicable a las salidas comunes aquellos recintos que tendrán una ocupación no simultánea, tales como auditorios o laboratorios en establecimientos educacionales, o salas de reunión o casinos en establecimientos industriales.
 En cada caso la cantidad de personas se calculará de acuerdo a la siguiente tabla:
 TABLA DE CARGOS DE OCUPACION
 Destino m2 x persona
-Vivienda:
+Vivienda(superficie útil):
 Unidades de hasta 60 m2 15,0
 Unidades de más de 60 m2 hasta 140 m2 20,0
 Unidades de más de 140 m2 30,0
-Oficinas : 9,0
+Oficinas (superficie útil): 10,0
 Comercio (locales en general):
 Salas de venta niveles -1 , 1 y 2 3,0
 Salas de venta en otros pisos 5,0

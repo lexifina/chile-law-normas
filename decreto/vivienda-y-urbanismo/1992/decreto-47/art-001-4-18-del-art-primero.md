@@ -11,4 +11,4 @@ Intercomunal existente.
 En ambos casos, la resolución que dispone la postergación debe ser fundada y acompañarse de los antecedentes necesarios para informar adecuadamente a cualquier interesado.
 2. La vigencia de las postergaciones y sus prórrogas comenzará desde la fecha de publicación en el Diario Oficial de los decretos o resoluciones que las dispongan.
 Con todo, las postergaciones no afectarán a las solicitudes presentadas con anterioridad a la fecha de dicha publicación.
-En todo caso un mismo predio no podrá estar afecto por un período superior a 12 meses a postergación de permisos.
+En todo caso un mismo predio no podrá estar afecto a postergación de permisos por más de 12 meses.
