@@ -1,0 +1,1 @@
+Nómbrase Ministro de Minería Subrogante al Sr. Ministro de Hacienda don Alejandro Foxley Rioseco, por el período comprendido entre el 25 de Octubre de 1991 y hasta la fecha en que asuma sus funciones el Subsecretario de Minería, en calidad de Subrogante del Ministro.
