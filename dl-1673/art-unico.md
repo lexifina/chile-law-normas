@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio sobre Concesión de Permisos a Radioaficionados para operar sus estaciones de radio en el territorio del otro Estado, suscrito en Montevideo, entre el Gobierno de la República de Chile y el Gobierno de la República Oriental del Uruguay, el 23 de Abril de 1976.
