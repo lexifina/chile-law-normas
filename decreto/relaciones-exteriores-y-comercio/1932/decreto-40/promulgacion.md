@@ -1,0 +1,3 @@
+I por cuanto dicho Tratado ha sido ratificado por mí, previa la aprobación del Congreso Nacional y las respectivas ratificaciones fueron canjeadas en Varsovia el 18 de Diciembre de 1930.
+Por tanto y en uso de la facultad que me confiere id número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República.
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, a veintidós días del mes de Enero del año mil novecientos treinta y dos.- (Firmado).- JUAN E. MONTERO.- Carlos Balmaceda S.

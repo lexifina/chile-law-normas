@@ -1,0 +1,6 @@
+Ordena cumplimiento Tratado de Conciliación entre Polonia y Chile
+Núm. 40.- Juan Esteban Montero, Presidente de la República de Chile:
+Por cuanto entre la República de Chile y la República de Polonia se concluyó y firmó en Santiago el 19 de Octubre de 1929, por medio de Plenipotenciarios debidamente autorizados, un Tratado de Conciliación cuyo texto literal dice:
+"El Presidente de la República de Chile y el Presidente de la República de Polonia, animados del deseo de desarrollar las amistosas relaciones que unen a los dos países, inspirándose en los principios de la Resolución de la Asamblea de la Sociedad de las Naciones, fechada el 28 de Septiembre de 1923, relativa a la institución de las Comisiones de Conciliación entre Estados, han resuelto celebrar un Tratado de Conciliación y han nombrado al efecto sus Plenipotenciarios, a saber:
+El Presidente de la República de Chile, el Ministro de Relaciones Exteriores señor Manuel Barros Castañón.
+El Presidente de la República de Polonia, al Enviado Extraordinario y Ministro Plenipotenciario de Polonia en Chile, señor Ladislas Mazurkiewiez; los cuales después de haberse comunicado sus Plenos Poderes, encontrados en buena y debida forma, han convenido las disposiciones siguientes:
