@@ -1,0 +1,1 @@
+Artículo 2°.- Las Comunidades Agrícolas ya constituidas y organizadas en conformidad con el decreto con fuerza de ley RRA N° 19, de 1963, del Ministerio de Hacienda, o con el decreto con fuerza de ley N° 5, de 1968, del Ministerio de Agricultura, gozarán de personalidad jurídica a contar de la publicación de esta ley.
