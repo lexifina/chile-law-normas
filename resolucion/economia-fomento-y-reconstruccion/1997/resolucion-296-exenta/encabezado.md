@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+(Resolución)
+Núm. 296 exenta.- Santiago, 1 de julio de 1997.- Visto: Estos antecedentes, el Oficio Nº 12.466-300 del Instituto Nacional de Normalización, el Ord. Nº 302 de 22 de enero de 1997 de la Subsecretaría de Economía, Fomento y Reconstrucción; el Ord. Nº 0407 Dic-0065/Pc-34 de la Superintendencia de Electricidad y Combustibles; el Ord. Nº 758 de 27 de febrero de 1997 de la Subsecretaría de Economía, Fomento y Reconstrucción y el Ord. Nº 12.816-300 del Instituto Nacional de Normalización; lo dispuesto en el D.F.L. 88 de Hacienda de 1953; lo previsto en el Nº 3 párrafo VI del artículo 1º de la Ley Nº 16.436 y en la Resolución Nº 55 de 1992 de la Contraloría General de la República.
+R e s u e l v o:
