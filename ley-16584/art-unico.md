@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al señor Edgardo Garrido Merino para internar al país un automovil marca Mercury, modelo del año 1953, matrícula M-101.086, motor N° 52 ME-25.009 M, que actualmente se encuentra en la Aduana de Arica, liberando al expresado vehículo del pago de todo impuesto, derechos, almacenaje y demás gravámenes percibidos por Aduana y Empresa Portuaria de Chile.
