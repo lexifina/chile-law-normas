@@ -1,0 +1,1 @@
+Artículo 77.o- Las infracciones al presente Reglamento serán denunciadas por el B.P.Ch. a la Dirección General de Reclutamiento y Estadística de las Fuerzas Armadas, quien podrá suspender y aun cancelar definitivamente los registros, autorizaciones y permisos de las personas o entidades que no cumplan con oportunidad estas disposiciones.

@@ -1,0 +1,2 @@
+Artículo 53.o La medición de presiones se realizará por medio de series de 10 tiros. La presión se medirá en el primer crusher del Cañón Probeta Internacional y los cilindros crusher utilizados serán de 4.90 x 3 mm., fabricados por el Laboratorio Central de Artillería Naval de Francia (París).
+Las exigencias de valores máximos de la presión desarrollada por los cartuchos será establecida en el B.P.Ch. en los Pliegos de Condiciones de Control respectivos.
