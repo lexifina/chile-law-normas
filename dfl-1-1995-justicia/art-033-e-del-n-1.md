@@ -1,0 +1,1 @@
+Artículo 33 E.- Las medidas de protección antes descritas podrán ir acompañadas, en caso de ser estrictamente necesario, de otras medidas complementarias, tal como la provisión de los recursos económicos suficientes para el cambio de domicilio u otra que se estime idónea en función del caso.
