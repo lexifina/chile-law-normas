@@ -1,0 +1,3 @@
+Carmencita Dolores Riquelme Quiroz Claudia Amelia Fuentes Contreras Luis Alberto Ramírez Morales Marcelo Alfredo Farias Vera Roberto Nicolás Reyes Huenupe Juan Fernando Aravena Orquias Francisco Rigoberto Riquelme Pinto Mario Enrique Martínez Guerrero Rocco Virginio Carrasco Martinello Juan Alberto Donoso Catalán Francisco Salomón Carreño Ortega José del C. Fuentes Riquelme Francisco Rigoberto Riquelme Quiroz Patricio Antonio Farías Vera Sergio Sacarias Aciña González Miguel Angel González Araya Juan del C. Irarrázabal Riquelme Marco Antonio Cabello Santis
+Víctor Alfonso Contreras Toro
+Héctor Guido Quiroz Zúñiga
