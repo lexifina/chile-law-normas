@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta, durante el año en curso, hasta la suma de trescientos mil pesos en atender a la construcción, conservación i reparación de puentes.
