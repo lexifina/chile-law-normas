@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se concede una prima de tres centavos ($ 00.3) por cada kilógramo de ácido sulfúrico de sesenta grados Beaumé, que se produzca en el país, siempre que la cantidad que elabore cada fábrica no sea inferior a mil quinientas toneladas anuales.
