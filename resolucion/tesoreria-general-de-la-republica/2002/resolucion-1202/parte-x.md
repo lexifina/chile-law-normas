@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 15 de marzo de 2002 a don Ricardo Iván Puentes Labra, RUT 10.994.307-K, profesional grado 11º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la provincia de Cachapoal.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional de la VI Región.
