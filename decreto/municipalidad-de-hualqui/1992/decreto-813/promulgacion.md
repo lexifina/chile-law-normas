@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Región del Bio Bío, publíquese en el Diario Oficial, transcríbase a los Departamentos Municipales y en su oportunidad archívese.- Oscar San Martín Alvarez, Alcalde (S).- Apolinario Torres Cerna, Secretario Municipal (S).
