@@ -1,2 +1,0 @@
-Por resolución Nº 1.786, de 11 de diciembre de 1998, de esta Subsecretaría, modifícase la resolución Nº 1.133, de 1998, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería Jurel, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral comprendido entre la III y IV Regiones, en el sentido de incorporar en su numeral 1º lo siguiente:
-ALIMENTOS MARINOS S.A.: Ranquilhue.
