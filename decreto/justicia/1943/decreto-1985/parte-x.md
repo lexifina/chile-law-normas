@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Cuerpo de Bomberos Voluntarios de la Comuna de Quinta Normal", con domicilio en este departamento, y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que dan testimonio las escrituras públicas adjuntas, otorgadas ante el notario público de Santiago don Carlos Figueroa Unzueta, con fechas 19 de Enero y 9 de Abril de 1943.
