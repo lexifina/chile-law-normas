@@ -1,0 +1,22 @@
+Artículo primero: Apruébase el siguiente Programa Sanitario General de Manejo de Alimentos (PSGA):
+PROGRAMA SANITARIO GENERAL DE MANEJO
+DE ALIMENTOS (PSGA)
+I. OBJETIVO DEL PROGRAMA
+El presente Programa tiene por objeto establecer procedimientos generales conducentes a un uso adecuado de los alimentos, en particular de aquellos medicados, de manera de no forzar el proceso de resistencia bacteriana a antimicrobianos de uso frecuente en la actividad acuícola, así como otros problemas de salud pública y ambientales derivados de su mal uso.
+II. AMBITO DE APLICACION
+Las medidas establecidas en el presente Programa se aplican en los centros de cultivo a los alimentos y al proceso de alimentación.
+III. DEFINICIONES
+1. Acción correctiva: El o los procedimientos a seguir cuando existe una disconformidad entre el resultado esperado de una actividad de monitoreo y lo efectivamente constatado.
+2. Aditivos: Elementos naturales o sintéticos y las mezclas de ellos que se agregan a los alimentos con el objeto de corregir deficiencias en la alimentación de los peces, mejorar su presentación, condiciones de conservación del alimento o provocar efectos específicos en los animales a los cuales están destinados.
+3. Alimento: Mezcla de ingredientes alimentarios, con o sin aditivos, capaces de satisfacer por sí solo los requerimientos nutritivos de las especies a las cuales están destinados.
+4. Alimento medicado: Aquel alimento que además contiene productos farmacéuticos que le permiten prevenir o curar enfermedades.
+III. PROCEDIMIENTOS
+1. Cada centro de cultivo deberá mantener un Manual de Calidad y Manejo del Alimento, el cual deberá incluir, al menos, el manejo del alimento, en particular el medicado, su forma de almacenaje, registros, responsables, procedimientos de monitoreo, verificación y acciones correctivas, y capacitación del personal. Deberá estar claramente definida la persona que será responsable de la correcta aplicación de los contenidos de este Manual.
+2. El centro deberá llevar un registro con las especificaciones del alimento medicado recibido, que al menos consigne el principio activo, la concentración, las empresas farmacéuticas proveedoras, las plantas elaboradoras del alimento, y las fechas de elaboración y recepción.
+3. Los alimentos medicados sólo podrán contener elementos terapéuticos, cuya comercialización como producto farmacéutico de uso veterinario, esté autorizado en el país.
+4. El uso de alimento medicado en un centro de cultivo deberá estar respaldado por prescripción médico veterinaria extendida de conformidad a la ley.
+5. Las jaulas, estanques o cualquier unidad de cultivo en la cual se esté efectuando un tratamiento con alimento medicado deberán estar claramente identificadas durante el período durante el cual este procedimiento se lleve a cabo.
+6. Las bolsas de alimentos deberán estar claramente diferenciadas entre aquellas que contienen antimicrobianos, otros medicamentos y aquellos no medicados, requiriendo se indique claramente el principio activo utilizado y su concentración.
+7. Previo a su distribución a los peces, todo alimento que salga de la bodega debe ser manejado de manera tal que evite la confusión de alimento medicado con el no medicado, así como el errado tratamiento de jaulas o estanques.
+8. El Manual deberá indicar los mecanismos tendientes a evitar la administración de alimento que, con ocasión del suministro de otras medicaciones, hubiere resultado contaminado con antimicrobianos.
+9. El centro de cultivo deberá poseer procedimientos de verificación periódicos tendientes a cautelar la adecuada administración y manejo del alimento medicado, la concentración de principios activos en alimentos medicados, la ausencia de productos farmacéuticos en dietas no medicadas, la ausencia de trazas o residuos de productos farmacéuticos en equipos de alimentación y ausencia de residuos en peces de cosecha.
