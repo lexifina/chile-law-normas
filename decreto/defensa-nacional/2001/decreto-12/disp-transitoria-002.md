@@ -1,0 +1,1 @@
+Segundo: Los actuales integrantes del Directorio del Comité continuarán en funciones hasta la oportunidad en que el Consejo elija a sus reemplazantes en la sesión que, conforme a lo establecido en el artículo Vigésimo, corresponda efectuar después de los Juegos Olímpicos de Verano correspondientes.

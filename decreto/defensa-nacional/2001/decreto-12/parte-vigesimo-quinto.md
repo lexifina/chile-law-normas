@@ -1,0 +1,1 @@
+Vigésimo Quinto: Corresponde al Vicepresidente colaborar con el Presidente en la realización de sus funciones y representarlo o reemplazarlo en caso de ausencia, imposibilidad o impedimento de cualquier tipo.
