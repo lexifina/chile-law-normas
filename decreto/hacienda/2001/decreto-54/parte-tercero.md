@@ -1,0 +1,1 @@
+Artículo tercero: La Dirección de Aprovisionamiento del Estado deberá informar al Sistema de Información regulado por el decreto supremo Nº 1.312 de 22 de septiembre de 1999, del Ministerio de Hacienda, de los contratos marcos vigentes y de sus condiciones de contratación.
