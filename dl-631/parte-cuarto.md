@@ -1,0 +1,1 @@
+Artículo cuarto.- Para el mejor cumplimiento de las disposiciones precedentes, el Jefe Supremo de la Nación, por simple decreto, podrá complementar, modificar o derogar normas actualmente vigentes o dictar nuevas normas tendientes al mismo objeto.
