@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo de Educación Nº 373 de 30 de julio de 1998, que nombró como Rector de la Universidad de Santiago de Chile a don Ubaldo Amable Zúñiga Quintanilla, en el sentido que debe entenderse que el Nº de R.U.T. es 5.357.312-6 y no como aparece en el decreto antes mencionado.
