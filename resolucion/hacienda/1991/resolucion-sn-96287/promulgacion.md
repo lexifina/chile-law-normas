@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese, la exención de don Tomás Valenzuela Basulto, respecto a la Retención del 10% de las Ventas de Trigo, conforme al Art. 5° del No. 3.405 exenta, publicada en el DO 16.11.90.- Pedro Carrión, Fiscalización.
