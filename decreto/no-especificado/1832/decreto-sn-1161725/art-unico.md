@@ -1,0 +1,1 @@
+Art. único. Se faculta al Poder ejecutivo para invertir en la compra o construccion de edificios capaces y adecuados para establecer las aduanas en los puertos de Talcahuano y Copiapó, la cantidad que fuese necesaria.
