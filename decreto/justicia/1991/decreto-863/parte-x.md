@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Investigación y Desarrollo de la Actividad Laboral y Organizacional", que podrá usar la sigla "CIL", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de Agosto de 1990 y 25 de Junio de 1991, otorgadas ante el Notario Público de Santiago, don Eduardo Pinto Peralta.
