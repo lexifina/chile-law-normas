@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto No. 963 del 22 de Julio de 1985, de Interior, en el sentido de dejar sin efecto la autorización concedida al vehículo Jeep SW. Toyota, Land Cruisser, año 1975, Patente Unica BD. 1987-6, indicado en el número 6 del citado Decreto.
