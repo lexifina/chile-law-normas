@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los Estatutos del Centro de Madres "Azahares Blancos". Unidad Vecinal No. 11, Comuna de Cerro Navia (ex-"Amelia Reyes", modificado por Resolución 154, de 1974, Diario Oficial No. 28.966, de 1974, Unidad Vecinal No. 31, Comuna de Pudahuel, ex-Las Barrancas), aprobados por Decreto Supremo No. 67, de 1973, Diario Oficial No. 28.467, de 1973, Exp. 8.582, Región Metropolitana.
+Inscríbase en los registros correspondientes.
