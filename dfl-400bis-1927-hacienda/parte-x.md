@@ -1,0 +1,4 @@
+l.o Apruébase el adjunto Proyecto de Contraloría General de la República.
+2.o Nómbrase Contralor General de la República, en carácter de interino, al actual Ministro de Hacienda, don Pablo Ramírez, sin perjuicio de sus funciones como Ministro de Estado, y sin derecho al sueldo que a ese empleo le fija el proyecto, suspendiéndose, en este caso, la incompatibilidad establecida en el artículo 6.o.
+3.o Se autoriza al Contralor General interino para designar, desde luego, en el mismo carácter de interino, al Subcontralor y al demás personal que estime necesario para la ejecución de los trabajos preliminares conducentes a la organización de la Contraloría y para la aplicación del presente decreto.
+4.o Se le autoriza, también, para contratar el personal técnico que sea necesario, con los mismos fines.
