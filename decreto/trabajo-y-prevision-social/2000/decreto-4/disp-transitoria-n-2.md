@@ -1,0 +1,1 @@
+Artículo transitorio Nº 2: Tendrán derecho a votar y ser candidatos a representantes de los afiliados, para efectos de la primera elección, todos los funcionarios de planta y contrata. Los candidatos elegidos, antes de constituirse el Consejo Administrativo, deberán afiliarse al Serbidibam en formación.
