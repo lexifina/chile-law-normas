@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Complejo Educacional Pedro Prado", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 77, con fecha 23 de junio de 1988 y la escritura pública otorgada el 15 de diciembre de 1988, ante los Notarios Públicos de Santiago, doña María Gloria Acharán Toledo y don José Musalem Saffie, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
