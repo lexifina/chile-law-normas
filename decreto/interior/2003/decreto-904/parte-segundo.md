@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que la autorización para comprar que se otorga por el presente decreto a las personas extranjeras antes individualizadas, sólo las habilitará para destinar los inmuebles a la finalidad que fundamenta la respectiva solicitud.
