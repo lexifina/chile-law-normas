@@ -1,0 +1,4 @@
+APRUEBA "REGLAMENTO DEL PROCEDIMIENTO INFRACCIONAL AERONAUTICO" (DAR 51)
+Núm. 148.- Santiago, 8 de septiembre de 2004.- Vistos: lo dispuesto en el artículo 32 Nº 8 de la Constitución Política del Estado; el artículo 3º letra r) de la ley Nº 16.752, y el artículo Nº 184 del Código Aeronáutico.
+Considerando: que es necesario dictar un nuevo Reglamento del Procedimiento Infraccional Aeronáutico, que se adecue a la ley Nº 19.880 que establece las bases de los procedimientos administrativos que rigen los actos de los Organos de la Administración del Estado, y a lo dispuesto, en su parte pertinente, por el Código Aeronáutico, y lo propuesto por la Dirección General Aeronáutica Civil mediante los oficios DGAC (O) Nº 05/0/925/3027, de fecha 22.Jun.2004, y DGAC (O) Nº 05/0/1186/4162, de fecha 12.Ago.2004.
+Decreto:
