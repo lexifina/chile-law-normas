@@ -1,0 +1,1 @@
+1.- Autorízase a la corporación denominada "Centro Interuniversitario de Desarrollo Andino, ClNDA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, para que continúe desarrollando actividades en el país por un nuevo período, hasta el año 2072, en los mismos términos señalados en el Decreto Supremo de Justicia No. 868, de 1975.
