@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de catorce mil doscientos pesos ($ 14,200) al ítem 203, partida 10, del Presupuesto de Guerra, que consulta fondos para atender a los gastos jenerales de la Escuela de Aeronáutica Militar.
