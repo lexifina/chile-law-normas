@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado Constitutivo de la Conferencia de Ministros de Justicia de los Países Iberoamericanos, adoptado el 7 de octubre de 1992 por la Conferencia Extraordinaria de Ministros de Justicia y Plenipotenciarios de los Países Hispano-Luso-Americanos; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
