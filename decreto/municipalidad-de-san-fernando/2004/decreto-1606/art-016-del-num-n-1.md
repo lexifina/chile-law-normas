@@ -1,0 +1,1 @@
+Artículo 16º: La Municipalidad con acuerdo del Concejo Municipal, se reserva el derecho, en caso de fuerza mayor o caso fortuito, tales como menores ingresos o aumento de gastos, de rebajar o suspender la entrega de una o más subvenciones, lo que será comunicado a la Organización e Institución con la debida anticipación.
