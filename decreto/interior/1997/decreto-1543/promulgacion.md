@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Figueroa Serrano, Ministro del Interior.- Eduardo Aninat Ureta, Ministro de Hacienda.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Carlos Mladinich Alonso, Ministro de Agricultura.- Benjamín Teplizky Lijavetzky, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Belisario Velasco Baraona, Subsecretario del Interior.
