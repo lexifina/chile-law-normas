@@ -1,0 +1,2 @@
+Artículo 5°.- Los establecimientos educacionales que, al 31 de diciembre de 1987 tengan aprobados planes y programas de estudio de Educación Media Técnico- Profesional que incluyan un 5° año, percibirán una subvención cuyo valor unitario mensual por alumno será de 1,245 U.S.E. hasta el 31 de diciembre de 1992.
+Del mismo modo, los establecimientos de Educación Especial Diferenciada, percibirán durante 1988 una subvención única cuyo valor mensual por alumno será de 2,312 U.S.E.
