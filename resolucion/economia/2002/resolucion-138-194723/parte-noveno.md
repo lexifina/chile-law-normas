@@ -1,0 +1,1 @@
+Noveno El incumplimiento a lo establecido en la presente Resolución será sancionado conforme a lo dispuesto en la Ley N° 19.713, al Título IV de la Resolución N° 391, de 2001, y a las Bases de Licitación aprobadas por Resolución N° 1575, de 2001, ambas del Servicio Nacional de Pesca.

@@ -1,0 +1,1 @@
+Séptimo Para efectos del cobro de los servicios en días domingos y festivos, las Entidades Auditoras podrán incrementar los valores señalados en los porcentajes establecidos en el numeral IV, cuando el servicio sea activado en un día domingo o un festivo oficial. Para contabilizar este cobro se tomará como referencia la hora de inicio del desembarque.

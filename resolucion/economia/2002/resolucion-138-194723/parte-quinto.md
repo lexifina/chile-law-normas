@@ -1,0 +1,3 @@
+Quinto Las Entidades Auditoras podrán aplicar el cobro de horas adicionales antes señalados conforme a los valores por hora establecidos, cuando el total de horas utilizadas en el desembarque sea mayor que el cuociente entre el volumen desembarcado y el factor de tiempo de desembarque señalado en la siguiente Tabla. El cobro se debe efectuar sólo sobre la diferencia entre el tiempo real de demora en la descarga y el tiempo calculado.
+(Ejemplo: Recurso a desembarcar Jurel; cantidad estimada = 800 tons.; Velocidad de descarga estimada 100 Ton /hrs; Tiempo de demora estimado (800 ton/100 ton* hrs = 8 hrs; Demora efectiva de la descarga = 10 hrs; Se debe cobrar el valor por tonelada más dos horas adicionales de tiempo utilizado
+VER DIARIO OFICIAL DE 20.02.2002, PAGINA 11.
