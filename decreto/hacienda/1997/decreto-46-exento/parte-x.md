@@ -3,7 +3,7 @@ declárase Internacional la Primera Exposición
 Internacional de Tecnología de Información, Infotech
 Windows World'97, organizada por la Sociedad Nacional de
 Agricultura, que se llevará a efecto en Santiago, entre
-los días 4 y 6 de junio de 1997, ambas fechas
+los días 6 y 8 de agosto de 1997, ambas fechas
 inclusive.
 2.- Habilítase como Recinto Ferial en Santiago,
 para el desarrollo de la Exposición a que se refiere
