@@ -1,0 +1,1 @@
+Artículo 4º: Las compañías telefónicas, portadores y suministradores de servicios complementarios deberán recibir y pronunciarse sobre los reclamos que se les presenten por usuarios o suscriptores y que se refieran a cualquier cuestión derivada de la ley, de los cuerpos reglamentarios, de los planes y normas técnicas, cuyo cumplimiento deba ser vigilado por la Subsecretaría.

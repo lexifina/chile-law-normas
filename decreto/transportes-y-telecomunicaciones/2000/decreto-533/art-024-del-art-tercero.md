@@ -1,0 +1,2 @@
+Artículo 24º: Las compañías telefónicas, portadores y suministradores de servicios complementarios sólo podrán hacer pública la información relacionada con sus propios reclamos.
+La Subsecretaría podrá solicitar, en cualquier tiempo, copia de los registros de reclamos, la que deberá ser remitida en la forma y plazo que se solicite. Será facultad de la Subsecretaría el hacer pública la información contenida en dichos registros.
