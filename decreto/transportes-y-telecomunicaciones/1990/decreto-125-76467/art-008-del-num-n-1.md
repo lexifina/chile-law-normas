@@ -1,0 +1,1 @@
+Art. 8º. Las facturas impagas emitidas por la Empresa Portuaria se recargarán con los intereses que fija la Ley Nº 18.010, de 1981, por todo el tiempo de mora, sin perjuicio de las acciones o derechos que ejerza la Empresa para obtener el pago total de lo adeudado.
