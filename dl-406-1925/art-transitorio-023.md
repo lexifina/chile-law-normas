@@ -1,0 +1,1 @@
+Art. 23. Las Cortes de Apelaciones y los jueces de letras harán fijar en secretaría un cartel por el término de treinta dias con indicacion del nombre de los abogados que están autorizados para ejercer la profesion ante ellos.
