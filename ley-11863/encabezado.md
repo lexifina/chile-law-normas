@@ -1,0 +1,3 @@
+DISPONE QUE LOS BENEFICIOS QUE INDICA SERAN APLICADOS AL PERSONAL QUE SEÑALA DE LAS FABRICAS Y MAESTRANZAS DEL EJERCITO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
