@@ -1,0 +1,1 @@
+"Artículo único.- Auméntase, por gracia, y a contar desde el día 1.o de Enero de 1929, a doscientos cincuenta pesos ($ 250) mensuales, la pensión de que disfruta actualmente el ex-portero de la Secretaría del Senado, don Maximiliano Aldunate."
