@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Carmen Poblete Toledo viuda de Fuentes, el derecho a gozar de montepío militar, de acuerdo con el decreto ley N.o 3,743, de 26 de Diciembre de 1927, y sus modificaciones posteriores, en su calidad de viuda del Capitán de Bandada de la Fuerza Aérea don David Fuentes Soza.
+El gasto que importe esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
