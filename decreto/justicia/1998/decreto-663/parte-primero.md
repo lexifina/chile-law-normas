@@ -12,7 +12,7 @@ b) Con las erogaciones que hagan personas naturales o jurídicas que no sean soc
 c) Con las asignaciones o donaciones a título universal o singular.
 d) Con los frutos naturales o civiles de todos los bienes que forman el patrimonio del Cuerpo.
 e) Con los fondos que las leyes destinen al sostenimiento de los Cuerpos de Bomberos de la República.
-i) Demás ingresos que obtenga a cualquier título la Institución.
+f) Demás ingresos que obtenga a cualquier título la Institución.
 TITULO II
 De los Integrantes
 Artículo 7º.- Los integrantes del Cuerpo de Bomberos serán de dos clases: Voluntarios Activos y Voluntarios Honorarios. Todos los voluntarios deben actuar en los siniestros, salvatajes y demás obligaciones propias del servicio, en la forma y oportunidad que determine el Reglamento General de la Institución.
@@ -39,7 +39,8 @@ d) Que el Directorio General apruebe la formación de la nueva Compañía.
 Artículo 13º.- Las compañías para su funcionamiento deberán establecer un Reglamento Interno, el que deberá contar con la aprobación del Directorio General y que no podrá contener disposición alguna contraria a la legislación vigente y a estos Estatutos, aplicándose éstos en su silencio u oscuridad.
 La Compañía elegirá un Director, un Capitán y los demás Oficiales Generales que requieran, e invertirán todos los ingresos que perciban en el cumplimiento de los fines de la institución, particularmente en el aumento, mejoramiento y conservación de los bienes y de su material, rindiendo, en todo caso cuenta al Directorio General en la forma dispuesta en el Reglamento General del Cuerpo y siempre que éste lo solicite.
 TITULO IV
-De los Oficiales Generales y del Directorio General
+De los Oficiales Generales y del Directorio
+General
 Artículo 14º.- El Cuerpo de Bomberos tendrá los siguientes Oficiales Generales:
 Un Superintendente, un Vicesuperintendente, un Secretario General, un Tesorero General, .... Comandante(s) y un Intendente (este último, opcional).
 Los Oficiales Generales, constituidos en Consejo, tendrán las siguientes atribuciones y deberes:
@@ -49,9 +50,7 @@ c) Informar al Directorio sobre los asuntos acerca de los cuales fuere consultad
 d) Proponer al Directorio los traspasos de fondos de un ítem a otro y solicitar la suplementación de los que se encuentran agotados, indicando la fuente de ingreso;
 e) Pronunciarse sobre los planos, especificaciones y presupuestos de construcción, ampliación y transformación de Cuarteles, y
 f) Designar uno de sus miembros para que informe sobre los proyectos y reformas de los reglamentos de las Compañías, los que deberán ser sometidos a la aprobación del Directorio.
-Artículo 15º.- El Cuerpo de Bomberos de ............
-.............. será administrado por un Directorio General compuesto por un Presidente que se denominará Superintendente, un Vicesuperintendente, ...
-Comandantes, un Secretario General y un Tesorero General, quienes integrarán el Consejo de Oficiales Generales; y los Directores de la Compañías del Cuerpo. Asimismo, integrarán el Directorio con derecho a voz, las personas que hayan sido elegidos Directores Honorarios de la Institución conforme al Reglamento General del Cuerpo.
+Artículo 15º.- El Cuerpo de Bomberos de ............ .............. será administrado por un Directorio General compuesto por un Presidente que se denominará Superintendente, un Vicesuperintendente, ... Comandantes, un Secretario General y un Tesorero General, quienes integrarán el Consejo de Oficiales Generales; y los Directores de la Compañías del Cuerpo. Asimismo, integrarán el Directorio con derecho a voz, las personas que hayan sido elegidos Directores Honorarios de la Institución conforme al Reglamento General del Cuerpo.
 Artículo 16º.- Las elecciones de los Oficiales Generales, salvo las de Tesorero General y de los miembros del Consejo Superior de Disciplina, se efectuarán dentro de los primeros veinte días de diciembre de cada dos años, mediante votaciones, en las cuales cada voluntario votará por una sola persona por cada cargo a elegir, y se proclamarán elegidos sucesivamente para desempeñar los cargos indicados en el artículo 14º, a los que resulten con mayor número de votos, hasta completar todos los cargos que deban llenarse. En caso de empate se preferirá al voluntario con mayor antigüedad en la Institución y si persiste el empate, al que se haya desempeñado un mayor número de veces como Oficial General.
 No podrán ser elegidos Directores las personas que hayan sido condenadas por crimen o simple delito, en los ... años anteriores a la fecha en que se pretenda designarlos.
 Artículo 17º.- Los Oficiales Generales durarán dos años en sus cargos y podrán ser reelegidos, sus funciones expirarán el 31 de diciembre de cada dos años. Los cargos de Tesorero General y de miembro del Consejo Superior de Disciplina expirarán con la elección de su reemplazante.
@@ -114,7 +113,8 @@ d) Interpretar las normas del Estatuto del Cuerpo y de su Reglamento General cua
 e) Las demás atribuciones que el Reglamento General determine.
 Artículo 34º.- El Reglamento General del Cuerpo establecerá la forma y oportunidad de citación y funcionamiento de este Consejo.
 TITULO VII
-De la Reforma de estos Estatutos y de la Disolución del Cuerpo
+De la Reforma de estos Estatutos y de la Disolución
+del Cuerpo
 Artículo 35º.- Los estatutos del Cuerpo podrán ser modificados sólo por un acuerdo de una Asamblea General Extraordinaria, citada con ese exclusivo objeto y adoptado por los dos tercios de los voluntarios asistentes.
 La Asamblea General Extraordinaria en que se acuerde la reforma de los estatutos, se celebrará con asistencia de un Notario Público u otro Ministro de Fe, legalmente facultado, que certificará el hecho de haberse cumplido con todas las formalidades que establecen los estatutos para estos efectos.
 Artículo 36º.- El acuerdo de disolución del Cuerpo deberá cumplir con los mismos requisitos señalados en el artículo anterior.
