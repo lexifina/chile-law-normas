@@ -1,0 +1,2 @@
+Fíjase en la VIII Región del Bío-Bío la siguiente distribución para 110 soluciones habitacionales correspondientes a la primera etapa de viviendas progresivas, modalidad Programa SERVIU, construidas en la comuna que se señala:
+Comuna de Los Angeles Para atender a postulación individual: 49 Unidades Para atender a postulación colectiva: 61 Unidades Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
