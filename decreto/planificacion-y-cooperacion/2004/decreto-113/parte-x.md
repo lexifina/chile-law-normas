@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de julio de 2004, la renuncia voluntaria presentada por don Patricio Villanueva Rubilar (RUT Nº8.654.317-6), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de la Araucanía. (Temuco)
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
