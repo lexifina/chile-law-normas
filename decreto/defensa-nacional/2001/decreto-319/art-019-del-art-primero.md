@@ -1,0 +1,1 @@
+Artículo 19º.- Toda nave mayor mantendrá a bordo un plano de seguridad, de tipo aprobado, el que indicará los dispositivos, medios y equipamiento de salvamento de la nave y su ubicación, mediante la simbología dispuesta por la O.M.I. para el efecto.

@@ -1,0 +1,1 @@
+Artículo 10º.- Sin perjuicio de lo dispuesto por el presente Reglamento, toda nave o artefacto naval, nacional o extranjero, que se encuentre o navegue en aguas de jurisdicción nacional, deberá cumplir las disposiciones establecidas en el "Reglamento Internacional para Prevenir los Abordajes".

@@ -1,0 +1,1 @@
+Artículo 30º.- Los equipos de lucha contraincendios utilizados a bordo, deben ser de un tipo aprobado y deberán ser examinados anualmente y sometidos a las pruebas y verificaciones que determine la Dirección General.

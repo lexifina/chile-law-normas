@@ -1,0 +1,1 @@
+Artículo 5º.- Las naves mercantes de carga menores de 500 toneladas de registro grueso que efectúen navegación marítima nacional y las naves especiales, además de cumplir las disposiciones del presente Reglamento, deberán cumplir las normas sobre seguridad de la navegación que establece el Capítulo V del Convenio SOLAS.

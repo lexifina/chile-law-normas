@@ -1,0 +1,1 @@
+Artículo 29º.- Los equipos de prevención, detección y extinción de incendios, deberán ser sometidos a revisión y mantenimiento periódico y habrán de estar en todo momento listos para ser utilizados, en sitios fácilmente accesibles y, si hay más de un equipo, estarán ubicados en sitios distantes entre sí.

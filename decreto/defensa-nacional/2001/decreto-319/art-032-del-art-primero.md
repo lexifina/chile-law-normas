@@ -1,0 +1,1 @@
+Artículo 32º.- El Capitán o Patrón deberá cerciorarse de que la tripulación esté adecuadamente capacitada en el uso de los equipos de lucha contraincendios, mediante instrucción y ejercicios periódicos de entrenamiento.
