@@ -1,0 +1,6 @@
+1.o.- Autorízase la existencia y apruébanse los estatutos de la "EMPRESA NACIONAL DE ELECTRICIDAD SOCIEDAD ANONIMA". Los estatutos constan de la escritura pública otorgada ante el notario de Santiago don Luciano Hiriart Corvalán, con techa 1.o de Diciembre de 1943:
+2.o.- Para declarar legalmente instalada a la sociedad anónima antes expresada, deberá acreditarse dentro del plazo de un año contado desde la fecha del presente decreto, el cumplimiento de las siguientes condiciones:
+a).- Suscripción integra del capital social;
+b).- Transferencia legal a favor de la sociedad de todos los estudios, planes, adquisiciones y obras del Plan General de Electricidad de la Corporación de Fomento, actualmente en ejecución, en conformidad con los libros de contabilidad de esa Corporación y a un inventario y balance que se practicará el 31 de Diciembre de 1943. Este aporte deberá hacerse por escritura pública, dentro del plazo de seis meses, contados desde la techa de la escritura social, y su valor se determinará por la Dirección General de los Servicios Eléctricos y de Gas, y,
+c).- Pago en dinero efectivo de la quinta parte del valor de las acciones de la Serie "B".
+Cúmplase con lo dispuesto por el artículo 440 reformado del Código de Comercio.
