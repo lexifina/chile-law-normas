@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, en lo que resta del año, hasta la cantidad de veinticinco mil pesos oro de dieciocho peniques, destinados a cubrir los gastos imprevistos que se presenten en el servicio de las Legaciones i Consulados de la República.
