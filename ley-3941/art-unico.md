@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Fila Cortes v. De Hyden, hija del servidor de la Independencia, don Feliciano Cortes, derecho de una pension mensual de treinta pesos ($ 30), de la que disfrutará con arreglo a la lei de montepío militar."
