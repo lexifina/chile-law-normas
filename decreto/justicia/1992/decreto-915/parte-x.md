@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de las Provincias de Cardenal Caro, Colchagua, Cachapoal y Sexta Región", que podrá usar la sigla "Cordesex", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 28 de noviembre de 1991 y 22 de junio de 1992, otorgadas ante el Notario Público de Santiago, don Eduardo Pinto Peralta.
