@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo segundo del decreto supremo No. 1.360, de 29 de Noviembre de 1984, de Interior, en los términos siguientes:
+"Artículo segundo.- El Ministerio de Bienes Nacionales podrá enajenar el inmueble ubicado en calle Ejército No. 453, de Santiago, inscrito a nombre del Fisco a roja 14. 188, con el No. 16.135, del Registro de Propiedad del Conservador de Bienes Raíces de Santiago, del año 1986, en las condiciones y modalidades que esa Secretaría de Estado determine.
