@@ -1,0 +1,1 @@
+Art. 5.° Los preparadores, jinetes y empleados de corral actualmente jubilados tendrán derecho a que se les reliquiden sus pensiones de jubilación, sin efecto retroactivo, sobre la base de los sueldos que se fijan en la letra b) del artículo 9.° de la presente ley.
