@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agencia de Desarrollo Local de las Comunas Rurales y Etnicas de Tarapacá", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de mayo de 2001 y 29 de agosto de 2002, otorgadas en las Notarías Públicas de San Miguel, de don Fernando Celis Urrutia, la primera, y de Santiago, de don Félix Jara Cadot, la segunda.
