@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar el más estricto y fiel cumplimiento a la Resolución N° 942, de 23 de septiembre de 1994, del Consejo de Seguridad de la Organización de las Naciones Unidas, que impone sanciones de carácter económico a los serbios de la República de Bosnia y Herzegovina.
