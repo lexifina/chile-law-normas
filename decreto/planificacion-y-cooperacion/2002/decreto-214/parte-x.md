@@ -1,0 +1,1 @@
+Derógase el decreto supremo Nº 293, de 30 de junio de 1994, del Ministerio de Planificación y Cooperación, que modifica orden de subrogación de Secretario Regional Ministerial de Planificación y Cooperación VIII Región del Bío Bío.
