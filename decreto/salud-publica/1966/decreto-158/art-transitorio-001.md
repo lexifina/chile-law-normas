@@ -1,0 +1,6 @@
+Artículos transitorios
+Artículo 1º.- El profesional funcionario tendrá derecho al pago de las asignaciones a que se refiere el artículo 11.o de la ley N.o 15.076, reemplazado por el artículo 29.o de la ley N.o 16.464, a contar desde el 1.o de Abril, de acuerdo con las siguientes normas:
+a) Cuando le corresponda una asignación de responsabilidad de conformidad con las disposiciones de este Reglamento, siempre que al 1.o de Abril haya estado desempeñando el cargo que origina la asignación;
+b) Cuando el empleador acuerde una asignación de responsabilidad, no mencionada expresamente en el Reglamento, siempre que el profesional haya desempeñado el cargo que origina la asignación al 1.o de Abril. Esta asignación deberá concederse dentro del término de 60 días a contar desde la vigencia de este Reglamento;
+c) Cuando haya desempeñado al 1.o de Abril alguna función que cause una asignación de estímulo consultada en este Reglamento en porcentaje fijo, y
+d) Cuando haya desempeñado al 1.o de Abril alguna de aquellas funciones mencionadas en las letras B) y F) del artículo 27.o de este Reglamento. El empleador deberá fijar el porcentaje de estas asignaciones de estímulo dentro del mismo plazo señalado en la letra b) de este artículo.
