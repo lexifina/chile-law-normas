@@ -1,0 +1,1 @@
+1. Desígnase en calidad de Subrogante por el término de 01 día, el 1º de octubre de 2002, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Mario Fernández Baeza, Ministro Secretario General de la Presidencia.
