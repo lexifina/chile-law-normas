@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Futrono", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 47, con fecha 3 de febrero de 2000 y la escritura pública de fecha 28 de agosto de 2003, otorgados ante los Notarios Públicos de Los Lagos, don Roberto Enrique Silva Ruiz, el primero, y de Llanquihue, don Ricardo Fontecilla Gallardo, la segunda.
