@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia a la viuda e hijos menores de don Rafael Cantuarias, el goce de una pensión mensual de cincuenta pesos, de la que disfrutarán en conformidad a la Ley de Montepío Militar.
