@@ -1,0 +1,1 @@
+3.- Anótese, comuníquese y transcríbase a departamentos municipales que correspondan.- Publíquese en el Diario Oficial de la República y archívese.- Nicolás Alfredo Vergara Rodríguez, Alcalde.- José Eugenio Sanhueza Alvarado, Secretario Municipal.
