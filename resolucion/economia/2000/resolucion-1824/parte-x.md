@@ -1,0 +1,1 @@
+Por resolución Nº 1.824, de 18 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110317 presentada por SALMONES MAINSTREAM S.A., para instalar y operar el centro de cultivo ubicado en canal Darwin, sector sureste de isla Quemada, comuna de Aysén, provincia de Aysén, XI Región.
