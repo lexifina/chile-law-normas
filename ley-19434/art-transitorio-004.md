@@ -1,0 +1,1 @@
+Artículo 4°.- Facúltase al Presidente de la República para que, dentro del plazo de un año, mediante decreto con fuerza de ley expedido por intermedio del Ministerio del Interior, fije la planta de personal de la Municipalidad de Chillán Viejo y los requisitos de ingreso y promoción de los cargos.
