@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad, denominada "Fundación Coaniquem", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 12 de Diciembre de 1991 y 22 de Mayo de 1992, otorgadas ante los Notarios Públicos de Santiago, don Iván Torrealba Acevedo y don Aliro Veloso Muñoz, respectivamente.
