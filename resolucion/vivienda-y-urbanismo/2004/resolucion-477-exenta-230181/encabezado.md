@@ -1,0 +1,3 @@
+LLAMA APOSTULACION AÑO 2004, CUARTO LLAMADO A VIVIENDA USADA RECUPERADA, PROGRAMA ADULTO MAYOR, Y VIVIENDA SOCIAL DINAMICA DISCAPACITADOS EN SILLA DE RUEDAS
+Núm. 477 exenta.- Antofagasta, 30 de agosto de 2004.- Vistos: La resolución exenta Nº 253 (V y U), de 1997, publicada en el Diario Oficial de 17 de febrero de 1997, y sus modificaciones posteriores; lo establecido en el decreto supremo Nº 62 (V y U), de 1984, y sus modificaciones posteriores; lo establecido en el decreto Nº 397 (V y U), de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo, y mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región,
+Resuelvo:
