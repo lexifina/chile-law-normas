@@ -1,0 +1,3 @@
+1) Prorróguese, por única vez, la concesión de la Empresa Transportes de Pasajeros Pila 45 S.A., para gestionar el servicio Nº 311, por el plazo de seis (6) meses a contar de la fecha de término de la concesión original que es para estos efectos el día 23 de agosto de 1997, dado que la fecha de Toma de Razón del acto administrativo que aprobó el contrato Ad Referéndum que se prorroga fue 23 de agosto de 1994.
+2) La referida prórroga se entiende incorporada a la presente Resolución y al Contrato Ad Referéndum celebrado entre las partes.
+Anótese, tómese de razón, comuníquese y publíquese.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.
