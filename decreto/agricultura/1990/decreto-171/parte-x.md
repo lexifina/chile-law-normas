@@ -1,0 +1,3 @@
+Artículo único.- Sustitúyese el artículo 20 del decreto supremo No. 188, de 1978, del Ministerio de Agricultura, que aprobó el Reglamento General del decreto ley No. 1.764, de 1977; para semillas de cultivo, por el siguiente:
+"Artículo 20: Los representantes del sector público y del sector universitario serán designados directamente por el Ministerio de Agricultura.
+Los representantes del sector privado serán designados por el Ministerio de Agricultura de entre los nombres que figuren en una quina propuesta por la Sociedad Agronómica de Chile. Si la quina no se presentare dentro del plazo que se determine para tal efecto, el Ministerio de Agricultura procederá a nombrar directamente a los mencionados representantes".
