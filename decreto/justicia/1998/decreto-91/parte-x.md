@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fondo de Solidaridad'', que podrá usar también el nombre de ''Fodesol'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 27 de diciembre de 1994, 30 de octubre y 17 de diciembre de 1997, otorgadas en la Notaría Pública de Concepción, de don Jorge Condeza Vaccaro.
