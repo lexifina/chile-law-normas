@@ -1,0 +1,1 @@
+"Artículo único.- Declárase que la pension asignada a don José Miguel Blanco, por la lei número 2,833, debe pagársele, desde la promulgacion de la presente lei, con relacion al sueldo asignado al empleo de sarjento 1.o de Ejército".
