@@ -1,0 +1,9 @@
+CREA COMISION LABORAL SECTORIAL DEL MINISTERIO DE LA VIVIENDA Y URBANISMO
+Santiago, 15 de Enero de 1973.- Hoy se decretó lo que sigue:
+Núm. 27.- Vistos: Lo dispuesto en el artículo 7º de la ley Nº 17.074, del 31 de Diciembre de 1968; el D. S. Nº 1.324, de fecha 27 de Diciembre de 1971, del Ministerio del Trabajo y Previsión Social, publicado en el Diario Oficial del 31 de Diciembre de 1971, que creó la Comisión Tripartita para Actividad de la Construcción de los Sectores Privado y Público; la resolución Nº 1, publicada en el Diario Oficial del 22 de Enero de 1972, de la Subsecretaría del Trabajo, que designó representantes titulares y suplentes en la comisión indicada; la resolución Nº 2, de la misma Subsecretaría, publicada en el Diario Oficial del 4 de Noviembre de 1972, que señaló las Condiciones de Trabajo y Remuneraciones Superiores para la Actividad de la Construcción de los Sectores Privado y Público y la facultad que me confiere el número 2, del artículo 72º de la Constitución Política del Estado,
+Teniendo presente:
+a) La necesidad de unificar políticas y normas de remuneraciones y condiciones de trabajo para todos los trabajadores de la construcción que laboren directamente en obras del Ministerio de la Vivienda y Urbanismo e Instituciones de la Vivienda;
+b) La necesidad de aplicar y hacer respetar las resoluciones, aclaraciones y complementaciones que haya hecho o hiciere la Comisión Tripartita para la actividad de la Construcción de los Sectores Público y Privado;
+c) El hecho de que las resoluciones de la mencionada Comisión Tripartita no abarcan aún todas las materias relativas a la actividad de la construcción, que interesan al Ministerio e Instituciones de la Vivienda en cuanto a sus propios trabajadores, y la circunstancia de que la Comisión es permanente y puede ser consultada, y
+d) Que es indispensable que las políticas laborales sean conocidas y discutidas a nivel sectorial para su mejor aplicación y difusión,
+Decreto:
