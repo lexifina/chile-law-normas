@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Asociación de Exbecarios en Alemania ", que también podrá usar el nombre "O.N.G. A.E.A. - Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 949-02, con fecha 4 de abril de 2002, en la Notaría Pública de Santiago de don Osvaldo Pereira González.
