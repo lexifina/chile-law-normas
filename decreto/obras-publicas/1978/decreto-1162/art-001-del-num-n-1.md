@@ -1,0 +1,1 @@
+Art. l.- Serán aplicables a los contratos de Obras Menores todas las disposiciones contenidas en el Reglamento para Contratos de Obras Públicas, aprobado por decreto Nº 1.340, de 1965, y sus modificaciones posteriores, salvo lo expresamente aquí indicado.
