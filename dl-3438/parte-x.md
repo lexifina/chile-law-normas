@@ -1,0 +1,1 @@
+Artículo 2º.- Efectuada la inscripción, se entenderá que el Servicio Nacional de Salud ha tenido la posesión regular e ininterrumpida del predio por más de diez años y que se han cumplido todos los requisitos legales para ganar el dominio del inmueble por prescripción extraordinaria.
