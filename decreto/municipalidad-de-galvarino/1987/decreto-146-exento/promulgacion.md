@@ -1,1 +1,0 @@
-Anótese, infórmese a Intendencia Regional, Gobernación Provincial, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los Departamentos pertinentes y archívese.- Silvia Horn Lemp, Acaldesa.- Clara Neculhueque Marín, Secretaria Municipal.
