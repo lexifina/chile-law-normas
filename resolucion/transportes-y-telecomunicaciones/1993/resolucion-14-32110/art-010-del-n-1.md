@@ -1,0 +1,1 @@
+Artículo 10°.- Las tarifas de este servicio las pagarán los dueños o consignatarios de las mercancías o cosas, o sus representantes debidamente autorizados, contra la presentación de la factura correspondiente.
