@@ -1,0 +1,1 @@
+Determínase el funcionamiento de ciento noventa y dos Colegios Escrutadores; que tendrán las sedes y escrutarán las mesas que se señalan en el Anexo correspondiente a cada Región y que forma parte integrante de la presente Resolución.
