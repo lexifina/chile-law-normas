@@ -1,0 +1,1 @@
+Certifícase por renuncia de su titular la extinción de la concesión de Servicio Público Buscapersona Avanzado, otorgada por decreto supremo Nº180 de 1999, del Ministerio de Transportes y Telecomunicaciones a la empresa Comtel S.A. R.U.T. Nº96.516.810-9, con domicilio en Alfredo Barros Errázuriz Nº1968, piso 6, comuna de Providencia, Región Metropolitana.
