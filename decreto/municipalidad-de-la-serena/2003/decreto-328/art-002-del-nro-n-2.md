@@ -1,0 +1,1 @@
+Artículo 2º: Declárese como un grave atentado al medio ambiente de la comuna la extracción, transporte y comercialización de la flora y fauna silvestre, como sus sustratos ubicada en toda la comuna de La Serena.
