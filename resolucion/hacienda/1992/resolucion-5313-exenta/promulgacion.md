@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese, por carta certificada.- Norberto San Martín Soto, Director Regional. Lo que comunico a Ud., para su conocimiento y dem s fines.- Saluda a Ud.- Marta Gallardo Zepeda, Secretaria Regional IV Dirección Regional Impuestos Internos.
