@@ -113,6 +113,9 @@ Unidos, México catus con producto, dosis
 y tiempo de exposición
 establecidos en punto 6
 de esta resolución.
+Maíz Paraguay La partida se encuentra libre de
+(Zea mays) la plaga Cathartus quadricollis
+(Coleóptera: Silvanidae)
 Maní Argentina Sin declaraciones
 adicionales
 (Arachis
