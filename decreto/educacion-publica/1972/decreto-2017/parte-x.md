@@ -1,0 +1,6 @@
+Decláranse Monumentos Históricos las siguientes especies e inmuebles:
+La Ponchera que fue obsequiada por el Zar Alejandro III de Rusia al almirante señor Juan Esteban López Lermanda, por constituir una pieza de calidad artística y de gran valor histórico y haber sido obsequiada en reconocimiento de un acto oficial de la Armada Nacional. Esta pieza es de propiedad de la Sucesión del almirante señor Luis López Salamanca.
+El Fuerte de San Diego de Tucapel, ubicado en el pueblo de Tucapel, departamento de Yungay, provincia de Ñuble.
+El Parque de la Viña Santa Rita, en Alto Jahuel, incluyendo la casa principal, la casa que fue de doña Paula Jaraquemada, la capilla y las bodegas, con una superficie aproximada de 40 Hás. y con los siguientes deslindes: Norte, camino de acceso al fundo Viña Santa Rita; Sur, el mismo camino desde Alto Jahuel; Este, prolongación del mismo camino, y Oeste, canal Huidobro.
+El reloj, con su torre, ubicado en la Estación Barón de los Ferrocarriles del Estado, provincia de Valparaíso, por tratarse de una pieza de la segunda mitad del siglo XIX.
+El edificio de la antigua Aduana de Antofagasta, ubicado en calle Baquedano N° 2714 al 2786, de dicha ciudad, con una superficie de 1.774,50 m2.
