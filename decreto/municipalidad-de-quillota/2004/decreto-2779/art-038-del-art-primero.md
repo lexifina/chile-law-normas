@@ -1,0 +1,1 @@
+Artículo 38: Se prohíbe el traslado de animales en vehículos motorizados sin las medidas de seguridad correspondientes (como correas o cadenas que los mantengan en una posición central, no dejando que accedan a las orillas, desde donde puedan morder a los transeúntes).
