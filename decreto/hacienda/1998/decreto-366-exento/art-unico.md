@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese en el artículo tercero, letra O. 1., del decreto supremo de Hacienda Nº 1.230, de 1989, sustituido a su vez por el artículo primero del decreto exento de Hacienda Nº 294, de 1998, publicado en el Diario Oficial con fecha 22 de septiembre de 1998, la expresión ''Paso Chacabuco'' por ''Puerto Chacabuco''.
