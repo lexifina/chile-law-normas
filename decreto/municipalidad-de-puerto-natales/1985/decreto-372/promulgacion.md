@@ -1,0 +1,1 @@
+Anótese, dése cuenta a la persona interesada, Dirección de Tránsito, Inspección de Patentes, Tesorería Municipal, Comisaría de Carabineros y hecho archívese.- Gastón López Gallardo, Alcalde.- Patricio Andrade Yáñez, Secretario Municipal y de Alcaldía.
