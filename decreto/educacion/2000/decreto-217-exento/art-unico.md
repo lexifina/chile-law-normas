@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica los pasajes Lucrecia Valdés de Barros, Adriana Cousiño, Hurtado Rodríguez y calles aledañas, de la comuna de Santiago, provincia de Santiago, Región Metropolitana, demarcada por el polígono A, B, C, D, E, F, G, H, I, J, K, L, A, según consta del plano que se adjunta y que forma parte del presente decreto.
