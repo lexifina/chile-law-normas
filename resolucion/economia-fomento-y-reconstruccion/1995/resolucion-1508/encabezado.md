@@ -1,0 +1,2 @@
+MODIFICA NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA DESARROLLAR ACTIVIDADES PESQUERAS EN LA UNIDAD DE PESQUERIA DE MERLUZA COMUN, DEL ARTICULO 1° LETRA E) DEL D.S. N° 354 DE 1993 Núm. 1.508.- Valparaíso, 20 de Octubre de 1995.- Visto: Lo solicitado por Pesquera Santa Lucía S.A.; lo informado por la División de Desarrollo Pesquero de esta Subsecretaría en Memorandum N° 177 de 25 de Julio de 1995; el D.F.L. N° 5 de 1983; la Resolución N° 703 de 1995, de esta Subsecretaría; la Ley N° 18.892 y sus modificaciones.
+Resuelvo:
