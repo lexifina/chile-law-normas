@@ -1,0 +1,1 @@
+Artículo 7.o Si en las donaciones o legados que se hicieren al Servicio no se indicara la forma de invertir los bienes donados o legados, éstos serán destinados por el Consejo Nacional de acuerdo con las necesidades del Servicio, para lo cual dará preferencia a los obras de la residencia del donante o causante, o del lugar en donde se encuentren los bienes.
