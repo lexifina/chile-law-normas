@@ -4,12 +4,11 @@ El marco curricular se organiza en tres ámbitos, de acuerdo a la naturaleza gen
 Formación General
 El marco de OF-CMO define una Formación General para ambas modalidades de Educación Media, y agrupa los sectores y subsectores del currículum que son determinantes para el aprendizaje de las competencias generales necesarias para desempeñarse en forma activa, reflexiva y crítica a lo largo de la vida. Se prolonga por los dos primeros años de la Educación Media en sus dos modalidades, abarcando a todos los alumnos y las alumnas.
 La Formación General responde a las necesidades de un proceso de formación integral en las condiciones socioeconómicas y culturales contemporáneas y debe proveer al conjunto de la matrícula las competencias de base para el crecimiento, la afirmación de la identidad y el desarrollo personal, para cualquier trayectoria laboral o de estudios y para el ejercicio pleno de la ciudadanía. Desde la perspectiva de la sociedad, constituye la culminación de la construcción, a través del sistema escolar, de la base cultural común de la integración social, el crecimiento económico y el desarrollo político del país.
-La Formación General establece un mismo espacio temático y formativo para las dos modalidades de la Educación Media en los primeros dos años de ésta, ocupando la mayor parte del tiempo de trabajo escolar del 1º y 2º Año Medio. Es por tanto, en tal período, común para el conjunto de los alumnos y alumnas de la Educación Media. En los cursos 3º y 4º, en cambio, si bien se mantienen algunos de sus sectores y subsectores en ambas modalidades, deja de ser común, al estar la mayor parte del tiempo dedicada a la
-Formación Diferenciada.
+La Formación General establece un mismo espacio temático y formativo para las dos modalidades de la Educación Media en los primeros dos años de ésta, ocupando la mayor parte del tiempo de trabajo escolar del 1º y 2º Año Medio. Es por tanto, en tal período, común para el conjunto de los alumnos y alumnas de la Educación Media. En los cursos 3º y 4º, en cambio, si bien se mantienen algunos de sus sectores y subsectores en ambas modalidades, deja de ser común, al estar la mayor parte del tiempo dedicada a la Formación Diferenciada.
 La Formación General incluye nueve sectores de aprendizaje, algunos de las cuales se desagregan en subsectores, dando lugar a un esquema de trece agrupaciones disciplinarias, en la forma que sigue:
 . Sector de Lenguaje y Comunicación
-. Subsector: Lengua Castellana y Comunicación
-. Subsector: Idioma Extranjero
+Subsector: Lengua Castellana y Comunicación
+Subsector: Idioma Extranjero
 . Sector de Matemática
 . Sector de Historia y Ciencias Sociales
 . Sector de Filosofía y Psicología (sólo en
@@ -89,9 +88,7 @@ Libre Disposición
 Por último, el ámbito de Libre Disposición corresponde, como se mencionó, a un espacio para ser llenado por definiciones curriculares y extra-curriculares de los establecimientos, no reguladas por tanto por las definiciones de objetivos y contenidos del presente marco.
 Matriz temporal del marco curricular
 El marco curricular considera como base temporal necesaria para el cumplimiento de los OF-CMO, la definición vigente para la Educación Media, que es la siguiente:
-. Educación Media Humanístico-Científica: 33 horas
-pedagógicas semanales para los cursos 1º y 2º, y 36 horas
-pedagógicas semanales para los cursos 3º y 4º.
+. Educación Media Humanístico-Científica: 33 horas pedagógicas semanales para los cursos 1º y 2º, y 36 horas pedagógicas semanales para los cursos 3º y 4º.
 La definición por la ley 19.532 de jornada completa diurna, de un tiempo lectivo mínimo de 42 horas pedagógicas semanales para la Educación Media, significa un tiempo de Libre Disposición equivalente a 9 horas semanales en los cursos 1º y 2º y de 6 horas a la semana en 3º y 4º, para esta modalidad.
 . Educación Media Técnico-Profesional: 38 horas pedagógicas semanales. En este caso, el espacio de Libre Disposición es de 11 horas semanales en los cursos 1º y 2º y de 4 horas a la semana en 3º y 4º, como se detalla en los cuadros Nº 1 y 2.
 Reglas para definir los planes de estudio y sus tiempos
@@ -99,7 +96,7 @@ Al elaborar sus planes y programas de estudio los establecimientos lo harán den
 a. Primer y Segundo Año de la Educación Media
 . En estos dos niveles la Formación General se desarrollará en 33 horas mínimas semanales, abarcando todos los sectores y subsectores de ella, salvo Filosofía y Psicología, que sólo se considera en 3º y 4º. En estas horas se debe incluir la actividad de Consejo de Curso. Asimismo, el límite de 33 horas puede ser ampliado utilizando horas del ámbito de Libre Disposición.
 . En el caso del sector Educación Artística, el establecimiento puede determinar incluir sólo uno de los subsectores (Artes Visuales o Artes Musicales).
-. Los establecimientos de la modalidad Técnico-Profesional podrán convalidar el sector de Educación Tecnológica por una propuesta alternativa, la que debe plantearse el logro de competencias generales, aún en los casos en que se trate de cursos referidos a especialidades técnico-vocacionales.
+. SUPRIMIDO
 . Los establecimientos de la modalidad Humanístico-Científica que no estén adscritos al régimen de jornada completa diurna deberán cumplir con un tiempo mínimo de clases semanales de 33 horas. En el caso de la modalidad técnico-profesional tal mínimo será de 36 horas semanales.
 . En los establecimientos de la modalidad Técnico-Profesional, el tiempo de Libre Disposición podrá destinarse a actividades orientadas a una formación técnica-vocacional, procurando en todos los casos que ésta sea de carácter general.
 b. Tercer y Cuarto Año de Educación Media en la modalidad Humanístico-Científica
@@ -145,3 +142,4 @@ Total Anual 3.354 2.028 1.170
 Flexibilidad del marco y vías de excepción
 De acuerdo a las definiciones de la LOCE, los OF-CMO de la Educación Media regulan al conjunto de los establecimientos del nivel, de ambas modalidades y de las diferentes dependencias administrativas. Al mismo tiempo, inspira a las políticas de Estado vigentes y es concordante con la LOCE, la valoración de la diversidad, la experimentación y la innovación en el sistema escolar, dentro de estándares nacionalmente definidos respecto a calidad y equidad.
 Respondiendo a la doble necesidad de velar por estándares nacionales respecto a la oferta de oportunidades curriculares y dejar espacio para la experimentación y la innovación, el presente marco regulatorio podrá ser flexibilizado en su organización temporal y en la secuencia de sus contenidos, en planes y programas de estudio de establecimientos que reúnan características de excepción, a ser evaluadas por procedimientos objetivos que a este propósito establecerá el Ministerio de Educación.
+La elaboración de planes y programas de estudio, debe considerar el carácter obligatorio para el establecimiento de ofrecer Religión en los cuatro años de la Enseñanza Media. El sector y subsector Religión es opcional para las familias.
