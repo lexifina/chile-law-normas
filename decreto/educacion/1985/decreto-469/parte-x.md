@@ -1,0 +1,1 @@
+Por decreto No. 469, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica E-84, de Iquique, aprobado por decreto No. 2.933, de Educación, de 1981, que incide en la cláusula. sexta, relativa al bien raíz.
