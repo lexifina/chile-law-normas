@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para la Educación, Desarrollo e Investigación de la Pesca Artesanal de Chile", la que podrá usar la sigla "CEDIPAC", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 13 de diciembre de 1990 y 30 de enero de 1992, otorgadas ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar.
