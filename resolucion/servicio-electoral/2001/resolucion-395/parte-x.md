@@ -1,0 +1,1 @@
+1.- Rectifícase la resolución O-Nº148, de fecha 09 de mayo de 2001, del Servicio Electoral, publicada el 14 de mayo de 2001, en el sentido que la fecha de término del funcionamiento de la Junta Inscriptora que establece, será el "17 de agosto de 2001" y no el 11 de agosto del presente año.
