@@ -1,0 +1,2 @@
+Artículo... Las notarías y el Archivo de Santiago permanecerán abiertos al público, por lo menos desde las 9 hasta las 13 horas y desde las 15 hasta las 17 horas, todos los días hábiles, con excepción de los sábados, en que funcionarán de 9 a 12 horas.
+En las notarías, Conservadores y Archivos del resto del país las horas de atención al público serán fijadas por las Cortes de Apelaciones de cada jurisdicción previo informe de los funcionarios respectivos.
