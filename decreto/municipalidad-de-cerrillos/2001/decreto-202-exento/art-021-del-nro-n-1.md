@@ -15,9 +15,9 @@ el MINVU 1% del presupuesto
 6. Modificaciones de proyectos de
 edificación 1.5% del presupuesto
 7. Demoliciones 1% del presupuesto
-9. Aprobación de planos que se
-acogen a la Ley 19.573 de
-Copropiedad Inmobiliaria. 2 UTM
+8. Aprobación de Planos que se acogen
+a la ley 19.573 de copropiedad
+inmobiliaria 2 U.T.M.
 9. Certificado de número, línea, recepción,
 ventas por piso, etc 0,02 UTM
 10. Certificados de números, calidad

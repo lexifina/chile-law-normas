@@ -31,3 +31,9 @@ en forma anual) 0,64 UTM
 origen domiciliarios (línea blanca,
 muebles, enseres del hogar) por metro
 cúbico 0,2 UTM
+10. Servicio de retiro de desechos y escombros
+asociados a un permiso municipal o
+transitorio de una actividad comercial
+para ferias libres, chacareras, artesanales
+y navideñas por cada puesto, módulo o
+carro (mes o fracción) 0,0116 U.T.M.
