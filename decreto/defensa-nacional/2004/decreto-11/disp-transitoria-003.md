@@ -1,0 +1,1 @@
+Tercero: Los nuevos requisitos sobre habilitaciones, revalidaciones de licencias y habilitaciones del personal de mantenimiento serán exigibles seis meses después de la publicación del presente Reglamento.

@@ -1,0 +1,1 @@
+Segundo: Los actuales titulares de Licencia vigente de Supervisor Profesional e Ingeniero Especialista que se eliminan con el nuevo Reglamento, podrán solicitar el cambio a Licencia de Supervisor e Ingeniero, respectivamente, dentro del plazo de 90 días contados desde la publicación del presente Reglamento, sin acreditar nuevos requisitos.
