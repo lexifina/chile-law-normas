@@ -1,5 +1,4 @@
-1.- Suspéndase transitoriamente por el período de un año a contar del 29 de julio de 2002, la inscripción en el Registro Artesanal, en todas sus categorías, en las secciones de las pesquerías que a continuación se
-indican:
+1.- Suspéndase transitoriamente por el período de un año a contar del 29 de julio de 2002, la inscripción en el Registro Artesanal, en todas sus categorías, en las secciones de las pesquerías que a continuación se indican:
 Sardina española Sardinops sagax I a IV Regiones
 Anchoveta Engraulis ringens I a X Regiones
 Jurel Trachurus murphyi I a X Regiones
