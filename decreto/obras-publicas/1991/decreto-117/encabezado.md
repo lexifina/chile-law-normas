@@ -1,0 +1,4 @@
+AUTORIZA CIRCULAR EL VEHICULO QUE INDICA EN DIAS SABADOS, DOMINGOS Y FESTIVOS, SIN LA OBLIGACION DE LLEVAR PINTADO EL DISCO DISTINTIVO ESTATAL
+Núm. 117.- Santiago, 03 de Junio de 1991.- Visto: Las necesidades del Servicio, el Decreto Ley No. 799 de 1974, modificado por el DFL No. 12-2345 de 1979 y el artículo 14 de la Ley No. 18.267 de 1983, y Considerando: Que, mediante el Decreto Supremo No. 100 de fecha 13.06.83 se autorizó al automóvil de la Dirección de Vialidad para circular los días Sábados en la tarde, Domingos y festivos, sin la obilgación de llevar pintado el disco distintivo estatal, en atención a las funciones propias del Director de Vialidad......
+Que, es necesario dejar sin efecto el Decreto Supremo No. 100, mencionado, en consideración a que se reemplazará el automóvil autorizado.
+Decreto:
