@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en e1 artículo 4° de los estatutos del Club Deportivo "Ferroviario Santa Corina", Unidad Vecinal N° 10, Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 556 de 01 de Junio de 1984, Diario Oficial 31.923, de 1984, Expediente 5.143/83, Región Metropolitana.
