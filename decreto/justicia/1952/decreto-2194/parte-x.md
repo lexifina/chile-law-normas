@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Estadio Español", con domicilio en la ciudad de Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan constancia las escrituras públicas otorgadas ante los notarios del departamento de Santiago don Luis Azócar Alvarez y don Carlos Bravo Gálvez, con fechas veintisiete de Octubre de mil novecientos cincuenta y veinte de Marzo de mil novecientos cincuenta y dos, respectivamente.
