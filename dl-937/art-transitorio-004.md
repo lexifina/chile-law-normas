@@ -1,0 +1,1 @@
+Artículo 4°.- Traspásese las cantidades consignadas en cada uno de los programas correspondientes a las Secretarías Regionales de Planificación y Coordinación, aprobados por decreto N° 69, de fecha 17 de Enero de 1975, del Ministerio de Hacienda, al presupuesto de la Oficina de Planificación Nacional.
