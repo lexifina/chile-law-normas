@@ -1,0 +1,1 @@
+Artículo 88. Son aplicables a las Asociaciones de que trata este Párrafo las disposiciones del Título XXXIII del Libro I del Código Civil, con excepción de los artículos 559, inc. 2.o, 560, 562, 563 y 564.

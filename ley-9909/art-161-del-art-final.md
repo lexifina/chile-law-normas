@@ -1,0 +1,1 @@
+Artículo 161. Las Juntas de Vigilancia tienen por objeto administrar y distribuir las aguas a que tienen derecho sus miembros en los cauces naturales, explotar y conservar las obras de aprovechamiento común y realizar los demás fines que les encomiende la ley. Podrán construir, también, nuevas obras o mejorar las existentes con autorización del Presidente de la República.

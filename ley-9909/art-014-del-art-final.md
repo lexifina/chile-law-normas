@@ -1,0 +1,1 @@
+Artículo 14. El que goza de un derecho de aprovechamiento puede hacer a su costa las obras indispensables para ejercitarlo.

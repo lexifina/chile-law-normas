@@ -1,0 +1,1 @@
+Artículo 277. Cumplidos todos los trámites y requisitos indicados en los artículos anteriores, el Presidente de la República procederá a dictar el decreto de aprobación de las obras y de concesión definitiva de la merced.

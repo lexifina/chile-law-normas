@@ -1,0 +1,1 @@
+Artículo 76. El aprovechamiento por terceros de los derrames no constituye gravamen o servidumbre que afecte al predio que los produce. Son actos de mera tolerancia que no confieren posesión ni dan fundamento a prescripción.

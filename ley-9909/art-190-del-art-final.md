@@ -1,0 +1,1 @@
+Artículo 190. Las casas y los corrales, patios, huertos y jardines que de ellas dependan, las bodegas, establos, galpones, silos e instalaciones industriales, estadios y canchas de aterrizaje no están sujetos a la servidumbre de acueducto.

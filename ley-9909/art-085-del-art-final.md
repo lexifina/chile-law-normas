@@ -1,0 +1,1 @@
+Artículo 85. Los interesados que se consideren perjudicados con los acuerdos o resoluciones relativos a la constitución de una Asociación de Canalistas podrán en todo caso hacer valer sus derechos en conformidad al artículo 157.

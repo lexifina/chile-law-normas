@@ -1,0 +1,1 @@
+Artículo 222. Si la servidumbre a que se refiere el inciso 2.o del artículo anterior no pudiere ejercitarse por todos los colindantes que lo pretenden, será preferido el comunero de las aguas al que no lo es y, en los demás casos, el que pretenda un aprovechamiento más útil o necesario.

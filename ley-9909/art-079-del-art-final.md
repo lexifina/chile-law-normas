@@ -1,0 +1,1 @@
+Artículo 79. La existencia de un título respecto a derrames y la servidumbre de que trata el artículo anterior no importan limitación a una mejor forma de aprovechamiento de las aguas dentro del predio que los produce, salvo estipulación expresa en contrario.
