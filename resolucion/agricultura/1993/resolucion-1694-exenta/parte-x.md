@@ -1,0 +1,1 @@
+1.- Elimínase de la Resolución N° 2.012, del 25 de septiembre de 1987, la especie Artemisia verlotorum con sinonimias Artemisia vulgaris y Artemisia indica, quedando en consecuencia prohibida la internación de semillas de dicha especie.
