@@ -1,0 +1,3 @@
+1. Compleméntase la resolución exenta Nº479 de fecha 12 de febrero de 2003, del Servicio Agrícola y Ganadero, en el sentido de facultar al Director Regional del SAG VIII Región para notificar a los propietarios, arrendatarios o tenedores a cualquier título de predios con presencia de Ascochyta rabiei, la adopción de las medidas fitosanitarias señaladas en la resolución indicada.
+2. El resto de las disposiciones señaladas en la resolución Nº479 de 2003, se mantienen sin modificaciones.
+3. Las infracciones a la presente resolución serán sancionadas de acuerdo al decreto ley Nº3.557 de Protección Agrícola.
