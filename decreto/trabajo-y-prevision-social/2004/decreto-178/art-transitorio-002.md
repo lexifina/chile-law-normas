@@ -1,0 +1,1 @@
+Artículo 2º: Los cursos cuya aprobación se encuentre pendiente a la fecha de entrada en vigencia de la ley Nº 19.967, tendrán una vigencia de cuatro años a contar de la inscripción respectiva, y el Servicio Nacional estará facultado para cobrar en conformidad al artículo 15 del presente reglamento, tanto por su inscripción, cuanto por su actualización posterior.
