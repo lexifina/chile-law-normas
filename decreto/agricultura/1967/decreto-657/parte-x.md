@@ -1,0 +1,1 @@
+Modifícase el número primero, del decreto Nº 339, de 6 de Junio de 1967, expedido por el Ministerio de Agricultura, en el sentido de que la superficie de la Reserva Forestal "El Tamango" es de 4.516 hectáreas y no de 4 hectáreas 5.160 metros cuadrados, como erróneamente se expresara en dicho número primero.
