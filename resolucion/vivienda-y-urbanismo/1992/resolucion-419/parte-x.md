@@ -1,0 +1,2 @@
+Fíjase en la IV Región de Coquimbo la siguiente distribución para 290 soluciones habitacionales correspondientes a la primera etapa de viviendas progresivas, modalidad Programa SERVIU, construidas en las Comunas que se señalan: Comuna de Coquimbo (Localidad de Tongoy).
+Para atender a postulación colectiva 245 Unidades. Comuna de Los Vilos Para atender a postulación individual 27 Unidades. Para atender a postulación colectiva 18 Unidades. Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
