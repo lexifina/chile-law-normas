@@ -1,0 +1,1 @@
+Artículo 8°- Se seguirán aplicando a la Caja Reaseguradora de Chile las normas legales y estatutarias que actualmente la rigen, hasta la fecha en que se autorice la existencia de la sociedad anónima que la suceda.

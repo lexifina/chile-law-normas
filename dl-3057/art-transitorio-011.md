@@ -1,0 +1,1 @@
+Artículo 11.- El Presidente de la República, dentro del plazo de noventa días, en uso de las facultades que le confiere el decreto ley N° 2.439, de 1979, dictará un texto refundido, coordinado y sistematizado de las normas sobre compañías de seguros y reaseguros.
