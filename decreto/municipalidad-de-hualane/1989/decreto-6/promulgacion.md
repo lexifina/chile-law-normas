@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional del Maule, Talca, Gobernación Provincial de Curicó, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Departamentos Municipales y archívese.- Carlos Rubén Ruz Aguilera, Alcalde.- Rosmarie Katscher Unkelbach, Secretario Municipal.
