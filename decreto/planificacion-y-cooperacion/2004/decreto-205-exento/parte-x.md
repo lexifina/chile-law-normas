@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Consultores y Ejecutores del Fosis a la sociedad "Iván Salinas Loyola y Compañía Limitada", por incumplimiento contractual con el Fosis, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del Fosis.
