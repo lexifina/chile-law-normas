@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- El mayor gasto que origine la aplicación de esta ley durante el año 1992, se financiará con cargo al Programa 09 20 01 de la Partida Ministerio de Educación del Presupuesto de la Nación.
