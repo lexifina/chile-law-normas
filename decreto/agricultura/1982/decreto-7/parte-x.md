@@ -1,0 +1,1 @@
+Rectifícase el artículo 1o del decreto N° 211, de 1976, modificado por el N° 1 del decreto N° 254, de 1981, ambos de este Ministerio, en el sentido que el área de protección denominada "Robles del Maule" se encuentra situada en las comunas de Chanco y Pelluhue, en la provincia de Cauquenes, Región del Maule y no en la ubicación que se indica en este último decreto.
