@@ -1,0 +1,1 @@
+Artículo cuarto: El Ministerio del Interior otorgará el apoyo técnico y administrativo que requiera la Comisión para el desarrollo de la función que se le encomienda, sirviendo como Secretario de ella un representante de dicho Ministerio.
