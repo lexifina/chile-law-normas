@@ -276,5 +276,21 @@ TRIAZOLAM 8-cloro-6-(o-clorofenil)-
 1-metil-4H-s-triazolo[4,3-
 a][1,4]benzodiacepina
 VINILBITAL ácido 5-(1-metilbutil)-5-vinil-barbitúrico
+BROTIZOLAM 2 - bromo - 4- (2 -
+clorofenil ) - 9- metil
+- 6H - tieno [3,2 -f]
+[1,2,4] triazolo [4,3 -a]
+[1,4] diazepina
+ETIZOLAM 4 - (2 - clorofenil )
+- 2 - etil - 9 - metil -
+6H - tieno [3,2 - f] -
+s - triazolo [4,3 -a]
+[1,4] diazepina
+QUAZEPAM 7 - cloro - 5 -
+( 2 - fluorofenil ) -
+1,3 - dihidro - 1 -
+(2,2,2 - trifluoroetil)
+- 1,4 - benzodiazepina
+- 2 - tiona
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
