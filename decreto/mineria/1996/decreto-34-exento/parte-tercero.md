@@ -1,0 +1,1 @@
+Artículo tercero.- La CONAF en uso de sus atribuciones, podrá ejercer el control y supervisión a través del personal de la Reserva Nacional Las Vicuñas, de todas aquellas acciones y normas generales que tengan directa relación con los objetivos de conservación ambiental dentro de ella.

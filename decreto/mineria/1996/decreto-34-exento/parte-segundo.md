@@ -1,0 +1,26 @@
+Artículo segundo: La autorización otorgada precedentemente, quedará sujeta a las siguientes normas de protección ambiental, las cuales tendrán el carácter de condiciones esenciales y resolutorias de este permiso:
+1) Previo a la iniciación de los trabajos, ASARCO S.A., deberá dar aviso a la Corporación Nacional Forestal (CONAF), del comienzo y término de las faenas, adjuntando un programa de actividades a realizar, la descripción de estas actividades y la carta Gantt asociada. Cualquier modificación del programa de actividades, de las actividades en sí o de la duración de éstas, deberá ser oportunamente informada a CONAF, la que deberá aprobarlas en forma previa a su materialización.
+2) ASARCO S.A., deberá presentar a CONAF un Plan de Gestión de Contingencia, el que deberá ser aprobado por esta entidad, y el cual incluirá, al menos, las medidas dispuestas en el caso de ocurrir:
+a.- Derrame de combustibles o aceites,
+b.- Incendios en la faena,
+c.- Aislamiento provocado por condiciones climáticas adversas y/o
+d.- Accidentes de tránsito en las rutas y caminos señalados en el número 3 del presente artículo.
+3) Si se requiriere la instalación de campamentos -en el caso en que éstos se ubiquen dentro del área protegida- deberá hacerse con la aprobación previa de CONAF.
+4) El tránsito de vehículos hacia y desde la faena de exploración sólo podrá efectuarse por las rutas y caminos existentes o construidos al efecto, todo ello de acuerdo a las condiciones que señala el punto 3.9.2 del Estudio de Impacto Ambiental presentado por ASARCO S.A.; quedando prohibido el tránsito de los mismos a campo travieso.
+Se prohíbe además, la eliminación de cualquier tipo de desecho -incluida la basura doméstica- desde los vehículos utilizados en las faenas, hacia la zona aledaña a las rutas y caminos por los que éstos transiten.
+5) Para toda remoción de cubierta vegetal, así como para la corta de vegetación -que deberá ser la mínima posible- ASARCO S.A., deberá contar con la autorización de CONAF.
+6) Se prohíbe absolutamente, el acceso de personal de ASARCO S.A., o de sus contratistas al sector de El Bofedal y Las Vegas de la Quebrada de Catanave.
+7) Respecto del manejo y disposición de desechos producidos en las faenas de exploración deberán considerarse las siguientes normas:
+7.1. Las aguas servidas -generadas por la utilización de baños químicos en las faenas de exploración- deberán disponerse finalmente en la ciudad de Arica, en un lugar autorizado para tales efectos, por la autoridad sanitaria correspondiente.
+7.2. Los residuos líquidos no peligrosos -resultantes de la operación de los equipos y/o de la construcción de las plataformas de exploración- deberán eliminarse a través de campos de drenaje, pozos de evaporación o cualquier otro método aprobado previamente por CONAF.
+7.3. Los residuos sólidos de carácter doméstico, deberán ser recolectados diariamente en medios apropiados y transportados a las ciudades de Putre o Arica para su disposición en sitios debidamente autorizados por las autoridades sanitarias.
+7.4. Los desechos líquidos o sólidos industriales, no considerados en los párrafos precedentes
+-especialmente aquellos considerados tóxicos o peligrosos- de ninguna manera podrán ser dispuestos o tratados en el área en donde se desarrolle la exploración. Este tipo de desechos se acopiarán temporalmente en un lugar debidamente autorizado por CONAF, de modo que se evite su diseminación y contacto con la flora y fauna del lugar. Posteriormente deberán ser trasladados por medios apropiados, hasta lugares debidamente autorizados para la disposición de este tipo de desechos o hasta unidades de reciclaje o tratamiento que cuenten con las autorizaciones sanitarias correspondientes.
+8) Las faenas de exploración no podrán realizarse en, o de modo que afecten, la integridad de sitios de interés arqueológico o de valor histórico.
+Queda absolutamente prohibida la excavación o recolección de piezas de valor arqueológico.
+9) Queda prohibida toda acción de caza y persecución de fauna en el área de la exploración y sus rutas de acceso.
+Queda asimismo prohibido, alimentar a aquellos especímenes que habiten en las inmediaciones del área de exploración.
+10) ASARCO S.A., deberá dar aviso a la Corporación Nacional Forestal del término definitivo de las faenas, con un mes de anticipación. De esta forma -y de acuerdo a lo señalado en la Carta Gantt- CONAF procederá a verificar en ese período el cumplimiento de lo dispuesto en el plan de abandono exigido en el número 10, artículo segundo, del presente decreto.
+11) ASARCO S.A., deberá diseñar y aplicar al término de las operaciones, un Plan de Abandono, el que deberá ser aprobado por CONAF. Este plan, incluirá el retiro de todos los materiales de desecho, industriales, y domésticos -de acuerdo a lo dispuesto en el número 4 del presente artículo-, la limpieza y sellado de las plataformas de sondaje. No quedarán en el sitio estructuras, excavaciones o cualquier otro elemento que pueda constituir riesgo para la fauna que habite el lugar.
+El plan asegurará, además, que los drenajes, canaletas y obras de arte, queden en condiciones tales, que permitan cumplir con las medidas de mitigación para las cuales fueron diseñados.
+Finalmente, el plan debe contemplar la limpieza y habilitación de las rutas y caminos utilizados en la faena.
