@@ -1,0 +1,3 @@
+Artículo 11: Recibida una solicitud de inscripción con los antecedentes completos requeridos, se procederá sin más trámite a la inscripción de la Institución en el Registro, debiendo la Secretaría Municipal emitir un certificado que así lo acredite.
+En caso de no acompañar completos los antecedentes, la institución, dentro del plazo de 10 días hábiles contados desde la notificación del requerimiento efectuado por la Secretaría Municipal, deberá acompañar los documentos y demás antecedentes solicitados, bajo apercibimiento de tener por no presentada la solicitud.
+Entre la recepción de los antecedentes completos, conforme los incisos anteriores, y el otorgamiento del certificado no podrán mediar más de 10 días hábiles.

@@ -1,0 +1,3 @@
+Artículo 4: Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Las Condes de toda variación que se produzca en alguno de los datos contenidos en el Registro a que hace referencia el Artículo precedente.
+En el evento de producirse una variación en la información incorporada al Registro, la Institución afectada tendrá un plazo de 10 días hábiles para informarlo a la Municipalidad.
+La Secretaría Municipal, por su parte, tendrá un plazo de 5 días hábiles para actualizar la información en el Registro y otorgar a la Institución respectiva el comprobante de haberse efectuado tal actualización, bajo la sanción establecida en el artículo siguiente.
