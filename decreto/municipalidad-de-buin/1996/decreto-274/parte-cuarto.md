@@ -1,0 +1,1 @@
+Cuarto: Las relaciones entre el Municipio y el concesionario del servicio mientras dure la concesión administrativa, se regirán por las estipulaciones pactadas en el respectivo contrato de concesión y sus modificaciones posteriores.

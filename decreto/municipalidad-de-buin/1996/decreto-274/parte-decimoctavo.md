@@ -1,0 +1,1 @@
+Decimoctavo: La fiscalización y supervigilancia del cumplimiento de las disposiciones de la presente Ordenanza corresponderá al Cuerpo de Carabineros de Chile y a los Inspectores Municipales que la Alcaldía designe el efecto.

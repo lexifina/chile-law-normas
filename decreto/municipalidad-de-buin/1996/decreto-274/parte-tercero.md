@@ -1,0 +1,1 @@
+Tercero: La Municipalidad podrá disponer el traslado del sistema a otros sectores, según las circunstancias lo aconsejen. En tales casos, se dictarán los correspondientes decretos que se publicarán previa a su aplicación por una vez en el diario de mayor circulación de la comuna.

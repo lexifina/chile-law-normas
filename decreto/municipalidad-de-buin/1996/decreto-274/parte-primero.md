@@ -1,0 +1,1 @@
+Primero: Las normas de la presente ordenanza regirán el Servicio Municipal de Estacionamiento Limitado de la comuna de Buin, sin perjuicio de las disposiciones pertinentes de la Ley Orgánica de los Juzgados de Policía Local y de la Ley del Tránsito que prevalecerán sobre las de esta Ordenanza.
