@@ -1,0 +1,3 @@
+1.º- Autorízase la existencia legal de la Cooperativa Campesina Norte Chico Limitada, de Coquimbo;
+2.º- Apruébase el estatuto social por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en el acta de constitución debidamente suscrita, de fecha 31 de Agosto de 1964, según consta de instrumento privado presentado al Departamento de Cooperativas de la Dirección de Industria y Comercio; y
+3.º- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la Cooperativa Campesina Norte Chico Limitada, de Coquimbo, inicie sus operaciones sociales.
