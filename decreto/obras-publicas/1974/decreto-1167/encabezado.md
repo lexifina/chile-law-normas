@@ -1,0 +1,7 @@
+DESIGNA COMISION ESPECIAL PARA DEFINIR LAS BASES DE LOS ESTUDIOS DEL MAUSOLEO DEL GENERAL DON BERNARDO O'HIGGINS
+Santiago, 5 de Noviembre de 1974.- El Jefe del Estado decretó hoy lo que sigue:
+Núm. 1.167.- Vistos: lo dispuesto en la ley N° 15.840, de 9 de Noviembre de 1964, que establece que las obras fiscales deben ser abordadas por el Ministerio de Obras Públicas; la ley N° 17.288, que legisla sobre los Monumentos Nacionales; la ley N° 17.783, que fija normas para divulgar la vida, obra y méritos cívicos, militares, científicos, literarios y sociales de los próceres y hombres ilustres de nuestra nacionalidad; el contenido del oficio N° 2.024, de 5 de Septiembre de 1974, del Ministerio de Obras Públicas, y en uso de las facultades que confiere al Jefe del Estado el título 2° del artículo 72° de la Constitución Política del Estado, y
+Considerando:
+Que es deseo del Jefe del Estado el solucionar en forma definitiva la construcción de un Mausoleo o Monumento que contenga los restos mortales del General don Bernardo O'Higgins Riquelme y que sea adecuadamente representativo para albergarlos con el decoro y la dignidad que la Nación debe al máximo prócer de la Patria.
+Que para este efecto se ha dispuesto designar una Comisión Especial que estudie y defina las condiciones que debe cumplir este Mausoleo o Monumento en todos los aspectos fundamentales que por su carácter debe revestir,
+Decreto:
