@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Sr. Presidente de la República, Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Felipe Sandoval Precht, Subsecretario de Pesca.
