@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- Por orden del Presidente de la República, Carlos Massad Abud, Ministro de Salud.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Fernando Muñoz Porras, Subsecretario de Salud.
