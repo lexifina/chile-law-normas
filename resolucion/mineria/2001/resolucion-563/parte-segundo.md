@@ -1,0 +1,1 @@
+Segundo: Sustitúyese del texto reglamentario aprobado por la resolución Nº 922 de 27 de julio de 1999, la expresión "Curso de post-grado" por "Curso para la Formación de Expertos en Prevención de Riesgos de la Industria Extractiva Minera - Sernageomin".
