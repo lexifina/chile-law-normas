@@ -1,0 +1,1 @@
+Artículo primero: Las normas contenidas en el presente decreto entrarán en vigencia a contar de su publicación en el Diario Oficial, pasando a formar parte integrante de los contratos de concesión actualmente en vigor.
