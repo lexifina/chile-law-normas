@@ -1,0 +1,1 @@
+Artículo Transitorio.- El plazo a que se refiere el artículo 7° se reducirá a 60 días, contados desde la fecha de vigencia del presente reglamento, en los casos de las frecuencias que a dicha fecha de vigencia no hayan sido operadas regularmente por más de un año.
