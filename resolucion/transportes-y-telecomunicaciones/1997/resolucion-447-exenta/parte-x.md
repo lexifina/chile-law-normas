@@ -1,0 +1,1 @@
+1.- Autorízase a los servicios rurales de transporte público de pasajeros, efectuado con buses con capacidad de treinta (30) o más pasajeros sentados, para transportar entre las ciudades de Concepción y Yumbel, y viceversa, hasta un máximo de quince (15) pasajeros de pie.
