@@ -1,0 +1,5 @@
+Decláranse caminos públicos en el Area Intercomunal de Concepción, las vías que a continuación se señalan y agrégase al punto 1º del D.S. Nº 412, de 1985, complementado por el D.S. Nº 351, de 1994 y por el D.S.
+Nº 708, de 1998, el siguiente Nº 7:
+7.- La vialidad que da conectividad al Puente Viejo con el acceso sur de Chiguayante, a través de: Vía Troncal proyectada entre Puente Viejo, por el norte y Ruta O-60 (Chiguayante - Hualqui) por el sur.
+La vialidad que da conectividad al sector Pedro de Valdivia Alto con el sector norte de Chiguayante, a través de: Vía Local proyectada al poniente de la Vía Troncal proyectada, entre el Enlace Pedro de Valdivia Alto y el Enlace Calle G, que formarán parte de la Vía Troncal proyectada.
+La vialidad que da conectividad al sector Pedro de Valdivia Alto con el sector norte de Chiguayante, a través de: Vía Local proyectada al oriente del Parque Ribereño proyectado, entre el Enlace Pedro de Valdivia Alto y el Enlace Calle G, que formarán parte de la Vía Troncal proyectada.
