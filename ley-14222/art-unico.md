@@ -1,0 +1,2 @@
+Artículo único. Auméntase, por gracia, a la cantidad de cincuenta escudos (Eº 50) la pensión mensual de que actualmente disfruta doña Teresa Yánez viuda de Jarpa y su hija Alicia Jarpa Yánez y que les fue concedida por ley N.o 9,349, de 16 de Agosto de 1949.
+El mayor gasto que significa la aplicación de la presente ley se imputará al ítem respectivo de pensiones del Presupuesto del Ministerio de Hacienda.
