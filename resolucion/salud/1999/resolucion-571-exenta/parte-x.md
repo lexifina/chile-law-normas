@@ -1,6 +1,6 @@
 Autorízase el enriquecimiento de los productos alimenticios ''Cereales para el desayuno Nutritas, Nutrichoc, Cornflakes, Nutribran y Nutrikids'', enriquecidos con vitaminas y minerales.
 A.- El enriquecimiento aprobado para cada porción de consumo habitual de 30 gramos de ''Cereales para el desayuno Nutritas, Nutrichoc, Cornflakes y Nutrikids'' en el siguiente:
-- Vitamina A 0,8 mg
+- Vitamina A 0,08 mg
 - Vitamina C 12 mg
 - Vitamina B1 0,28 mg
 - Vitamina B2 0,32 mg
