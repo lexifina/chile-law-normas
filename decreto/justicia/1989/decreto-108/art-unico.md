@@ -1,0 +1,1 @@
+Artículo único.- Reajústanse, a contar del 1º de Febrero de 1989, en un 12,7% las multas expresadas en pesos que corresponde aplicar a los Juzgados de Policía Local, debiendo aproximarse su monto a la centena.
