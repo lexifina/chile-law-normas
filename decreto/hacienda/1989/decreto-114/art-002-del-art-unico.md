@@ -1,0 +1,2 @@
+ARTICULO 2°.- Por Decreto Supremo de los Ministerios de Defensa Nacional y de Hacienda se determinarán las competencias deportivas que servirán de base a los Concursos del Sistema.
+Dicho decreto contemplará la obligación de la Federación rectora del respectivo deporte de confeccionar el calendario a que alude el artículo siguiente, precisando si éste debe contener todos o sólo parte del total de los eventos de la competencia.

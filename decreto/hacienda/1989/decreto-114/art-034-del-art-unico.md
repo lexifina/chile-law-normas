@@ -1,0 +1,1 @@
+ARTICULO 34°.- La falsificación o adulteración de los recibidos como asimismo cualquier infracción al presente Reglamento del Sistema de Pronósticos Deportivos que presumiblemente constituya delito, será denunciado por Polla Chilena de Beneficencia a la Justicia Ordinaria para los efectos de hacer efectiva la responsabilidad de sus autores.

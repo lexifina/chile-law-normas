@@ -1,0 +1,2 @@
+ARTICULO 35°.- Polla Chilena de Beneficencia podrá distribuir el 35% para premios a que se refiere el artículo 5°, letra a) del decreto ley N° 1.298, de 1975, en las siguientes proporciones y rangos:
+a) A los premios de la primera puntuación podrá asignarles desde un 30% hasta un 100% de él, y b) El saldo, en caso de haberlo, ingresará al fondo para premios especiales del concurso, pudiendo considerarse dentro de ellos un premio a la segunda puntuación.
