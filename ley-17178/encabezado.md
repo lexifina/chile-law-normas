@@ -1,0 +1,3 @@
+AUTORIZA A LA "FUNDACION DE CONMEMORACION HISTORICA BERNARDO O"HIGGINS PARA VENDER, CEDER O PERMUTAR LOS PREDIOS QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
