@@ -1,0 +1,1 @@
+Artículo 2º.- Las asignaciones de responsabilidad y de estímulo que los empleadores acuerden una vez expirado el plazo a que se refiere la letra b) del artículo 1.o transitorio se pagarán a contar desde la vigencia del decreto que les conceda.
