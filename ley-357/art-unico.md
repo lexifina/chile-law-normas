@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de doscientos cincuenta mil pesos al ítem 9 de la partida 35 del presupuesto de Guerra, para las obras de fortificaciones en los puertos de Talcahuano i Valparaiso.
