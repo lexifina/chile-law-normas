@@ -1,15 +1,18 @@
 Artículo 5°.- Respecto de aquellos apostadores que participen en el sorteo de acuerdo a la modalidad denominada "Pronósticos Mecanizados", se aplicarán las siguientes normas especiales:
 1.- Se entenderá por pronósticos la indicación y registro de cada número elegido por el apostador de un total de treinta y seis números, correlativamente numerados del uno al treinta y seis.
+Para los efectos del sorteo descrito en el inciso segundo del artículo 2°, se entenderá por pronóstico y apuesta lo señalado en los incisos anteriores para el sorteo de "Polla Loto" o "Loto" inmediatamente anterior.
 El apostador consignará su apuesta en un impreso denominado "volante" que contendrá las menciones e indicaciones que determine Polla Chilena de Beneficencia S.A. y cuya distribución al público será gratuita. El apostador deberá elegir los números marcando para ello los casilleros correspondientes.
 2.- En cada volante, el apostador deberá efectuar el pronóstico de seis números y hasta el máximo de once. Son nulas las apuestas que contengan una cantidad mayor de números pronosticados.
+Para el caso del segundo sorteo que podrá efectuar Polla Chilena de Beneficencia S.A., servirá el mismo pronóstico consignando en el volante para el primer sorteo, pero el apostador deberá marcar el casillero que señale el nombre del segundo sorteo.
 3.- Las apuestas se recibirán en las Agencias Oficiales y en los puntos de venta que Polla Chilena de Beneficencia S.A. haya especialmente autorizado para estos fines.
 4.- Los pronósticos de números efectuados por el apostador en el volante serán leídos o captados y registrados por medio de los equipos que Polla Chilena de Beneficencia determine, generándose un registro computacional de la información el que se almacenará en los medios que ésta designe y en un documento impreso, que se denominará "recibo", que se entregará al apostador.
 Dicho recibo contendrá, a lo menos, la siguiente información:
 a) Número de la Agencia;
 b) Número del Sorteo;
 c) Número correlativo de la apuesta;
-d) Pronósticos de números efectuados por el apostador, y
-e) El valor de la apuesta.
+d) Pronósticos de números efectuados por el apostador;
+e) El valor de la apuesta, y
+f) Nombre de fantasía o sigla que acredite la participación del apostador en el segundo sorteo.
 Este recibo, previo pago de su valor, será entregado al apostador y constituirá el medio de prueba de su participación en el juego.
 El recibo es un documento al portador.
 Los registros computacionales de las apuestas son el medio válido para acreditar los pronósticos de números realizados por el apostador. Toda anotación o señal que aparezca en el recibo y que difiera de las asentadas en los registros computacionales son nulas y sin ningún valor.
