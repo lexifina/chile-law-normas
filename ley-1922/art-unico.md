@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para invertir hasta la cantidad de tres millones trescientos treinta i cinco mil pesos en la cancelacion de las deudas procedentes de requisiciones, compra de mercaderías i demas gastos especiales orijinados por el terremoto del 16 de agosto de 1906.
