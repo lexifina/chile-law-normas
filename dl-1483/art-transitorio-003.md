@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- Otórgase un nuevo plazo de un año para que el personal en retiro y beneficiarios de montepío de las Fuerza Armadas y Carabineros pueda acogerse a lo establecido en el artículo 9º de la ley Nº 17.389.
