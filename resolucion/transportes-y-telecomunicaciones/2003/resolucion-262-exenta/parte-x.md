@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada "Crea Chiloé Ltda.", representada legalmente por la Sra. Nancy Yenny Velásquez Parra, para impartir los cursos y clases de mecánica conducentes a la obtención de licencias profesionales clases A2 y A4, en la sede ubicada en calle Errázuriz Nº 356, comuna de Ancud.
