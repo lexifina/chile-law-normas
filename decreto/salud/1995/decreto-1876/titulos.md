@@ -5,7 +5,7 @@ T I T U L O II De los Productos Farmacéuticos
 3º De los requisitos y trámites que debe cumplir la solicitud de registro
 4º Del envase y rotulación de los productos farmacéuticos
 5º Del registro de los productos farmacéuticos
-TITULO III De los medicamentos complementarios
+T I T U L O III De la Determinación del Régimen de Control y de los Laboratorios de Producción de los medicamentos señalados en las letras G), H) y K) del Artículo 26.
 1º. De las categorías de medicamentos complementarios.
 2º. De los requisitos y trámites que debe cumplir la solicitud de registro de los medicamentos complementarios
 3º. De la determinación del régimen de control.
