@@ -1,0 +1,1 @@
+Artículo único: Fíjanse como límites del Monumento Histórico, ruinas de la fundición de metales Huanchaca, de Antofagasta, declaradas como tal por decreto supremo de Educación N° 9 de 1974, el sector comprendido en el polígono señalado con las letras A, B, C, D, E, F, G y H, del plano que se adjunta y que forma parte de este decreto.
