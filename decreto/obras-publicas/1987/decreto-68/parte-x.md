@@ -1,0 +1,1 @@
+Apruébase la modificación de los estatutos de la Asociación de Canalistas del Canal Conchalí Unificado, derivado del Río Mapocho, Primera Sección, en la forma que consta en la escritura pública de fecha 02 de Octubre de 1984, otorgada ante el Notario de Santiago don Martín Fuentes Hurtado.
