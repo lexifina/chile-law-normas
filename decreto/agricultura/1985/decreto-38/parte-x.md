@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto Nº 215, de 1980, del Ministerio de Agricultura, que ordenó la disolución de la Cooperativa de Reforma Agraria Asignataria "Santa Amaña Ltda.", de la Región del Libertador General Bernardo O'Higgins, constituida en virtud del acuerdo Nº 4.55. de 1970, del Consejo de la Corporación de la Reforma Agraria.
