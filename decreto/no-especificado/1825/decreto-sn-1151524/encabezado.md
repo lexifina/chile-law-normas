@@ -1,0 +1,3 @@
+BIBLIOTECA E IMPRENTA.
+Santiago, Octubre 22 de 1825.
+Habiendo sido nombrado D. Manuel José Gandarillas Ministro del Gobierno en el Departamento de Hacienda, y no permitiéndole las ocupaciones de este destino atender al servicio y cuidado de la Biblioteca nacional, de que últimamente se hallaba encargado; queriendo el Gobierno hacer efectiva y práctica la utilidad de este establecimiento, lo que solo será de lograrse encomendándolo a un ciudadano de conocida instruccion y empeño por la ilustracion y mejora del pais, proporcionándole al mismo tiempo para su fomento algun arbitrio o recurso que pueda conciliarse con la actual estrechez de nuestras rentas; ha venido en decretar y decreta:
