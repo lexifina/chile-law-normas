@@ -1,0 +1,3 @@
+Cursa con alcance el decreto Nº 1.632, de 1998, del Ministerio de Hacienda
+Núm. 2.532.- Santiago, 21 de enero de 1999.- Esta Contraloría General ha tomado razón del acto administrativo de la suma, mediante el cual se renuevan por un año las disposiciones del decreto Nº 1.009, de 1978, del Ministerio de Hacienda, en los términos que se señalan, pero cumple con hacer presente que, en lo sucesivo, esa Secretaría de Estado deberá adoptar las medidas conducentes para que actos administrativos como el de la especie sean emitidos y enviados a control preventivo de legalidad con la debida oportunidad. Dios guarde a US.- Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Ministro de Hacienda Presente
