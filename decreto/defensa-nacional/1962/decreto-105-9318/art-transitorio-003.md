@@ -1,0 +1,1 @@
+Artículo 3° transitorio Si el personal que obtuviere nuevo retiro o falleciere en servicio activo y no hubiere alcanzado a cancelar el reintegro del primer desahucio, la Caja, al efectuar el pago del nuevo desahucio, deducirá el saldo insoluto del primero, cancelando sólo el líquido que resulte.
