@@ -1,0 +1,1 @@
+Artículo 31.- Los métodos de mantenimiento adoptados por la nave y aprobados por la Dirección General, quedarán registrados en el respectivo Certificado de Seguridad Radioeléctrica o en la parte pertinente del Certificado General de Seguridad, según corresponda.

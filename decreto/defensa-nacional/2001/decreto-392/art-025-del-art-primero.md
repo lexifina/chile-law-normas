@@ -1,0 +1,1 @@
+Artículo 25.- Se otorgará "Certificado de Entidad Técnica" a las empresas que posean las instalaciones, capacidad técnica y demás requisitos que fije la Dirección General, previo informe de la Comisión Local de Inspección de Naves dependiente de la Gobernación Marítima jurisdiccional.

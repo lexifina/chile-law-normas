@@ -1,0 +1,1 @@
+Artículo 38.- El registro radioeléctrico se mantendrá en el lugar donde se realicen las operaciones correspondientes a las radiocomunicaciones de socorro y estará disponible para inspección y firma diaria del Capitán y para inspección por la Autoridad Marítima.

@@ -1,0 +1,1 @@
+Artículo 13º.- La instalación voluntaria de equipos radioeléctricos y su empleo, no exime a la nave de la obligación de cumplir con el equipamiento básico exigido en el artículo 8º del presente Reglamento y el que le corresponda para cada zona de navegación.
