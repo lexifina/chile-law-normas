@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia, para todos los efectos legales y abónanse en la hoja de servicios del ex Oficial de Partes y Archivero del Ministerio de Hacienda, don Osvaldo Berríos Torres, 6 mese y 14 días que sirvió ad-honores en ese Ministerio, desde el 1.o de Junio de 1927 al 14 de Diciembre del mismo año.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
