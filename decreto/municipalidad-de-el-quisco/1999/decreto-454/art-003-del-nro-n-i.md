@@ -1,0 +1,1 @@
+Artículo 3º: Con respecto al resto de los establecimientos de expendio de bebidas alcohólicas clasificados en el artículo 140 de la ley 17.105, esto es, letras B), C), D), F), G), I), J), K), L) y M), regirá el horario de funcionamiento establecido en el artículo 164 de la referida ley.
