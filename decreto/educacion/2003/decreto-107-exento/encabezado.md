@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº511 EXENTO, DE 1997, QUE APRUEBA REGLAMENTO DE EVALUACION Y PROMOCION ESCOLAR DE NIÑAS Y NIÑOS DE ENSEÑANZA BASICA
+Núm. 107 exento.- Santiago, 20 de febrero de 2003.
+Considerando:
+Que, es preciso establecer mecanismos de detección oportuna de los déficit de aprendizaje que pudieran presentar, en cada curso, los alumnos de 1º a 4º año básico, para lo cual los establecimientos educacionales deberán entregarles todo el apoyo pedagógico que requieran y que les permita continuar con una base sólida en el curso superior;
+Que, el mejoramiento de los aprendizajes de los alumnos del primer ciclo (1º a 4º año) de enseñanza básica en los Subsectores de Lenguaje y Comunicación y de Educación Matemática está inserto en la Campaña de Lectura, Escritura y Matemática (LEM) como una tarea permanente de los establecimientos educacionales; Que, habiéndose evaluado la aplicación del decreto supremo exento de Educación Nº511 de 1997, es necesario adecuar su artículo 10, en el que se regula la promoción de los alumnos y alumnas de 1º a 2º y de 3º a 4º año de enseñanza básica;
+Que, en consecuencia es conveniente flexibilizar la aplicación de las disposiciones pertinentes sobre promoción escolar contenidas en el decreto citado en el considerando anterior.
+Visto: Lo dispuesto en las leyes Nºs 16.526, 18.956 de reestructura del Ministerio de Educación y 18.962 Orgánica Constitucional de Enseñanza, artículos 18 y 86; decretos supremos de Educación Nºs 9.555 de 1980, 40 y 832, ambos de 1996; resolución Nº520 de 1996 de la Contraloría General de la República y sus modificaciones y en los artículos 32 Nº8 y 35 de la Constitución Política de la República de Chile;
+D e c r e t o:
