@@ -1,0 +1,1 @@
+Artículo 5º transitorio.- Los Serviu sólo otorgarán los créditos hipotecarios que autoriza la letra c) del artículo 21 del DS. Nº 62, (V. y U.), de 1984, hasta el 31 de diciembre de 2002 y a un plazo no superior a 20 años.
