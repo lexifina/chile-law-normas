@@ -1,0 +1,1 @@
+Artículo segundo: Se hace presente que la autorización que se otorga por el presente decreto, sólo habilita para destinar los inmuebles al uso que éstos tienen, faja vía del Ferrocarril Arica a La Paz, sección chilena.
