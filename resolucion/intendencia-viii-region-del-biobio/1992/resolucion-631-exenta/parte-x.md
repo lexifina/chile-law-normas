@@ -1,0 +1,3 @@
+1.- Autorízase a la entidad denominada "Sociedad Protectora de Animales de Concepción", para realizar una colecta pública el día 14 de Diciembre de 1992, en la ciudad de Concepción, Tomé, Lirquén, Penco, Chiguayante, San Pedro y Talcahuano.
+2.- Las erogaciones deberán ser solicitadas y recibidas en alcancías numeradas por personas debidamente acreditados.
+3.- La apertura de las alcancías se hará en una sola oportunidad en un acto por el Sr. Gobernador Provincial de Concepción o la persona que él designe en su representación, el día 17 de Diciembre de 1992, en el lugar que dicha autoridad señale.
