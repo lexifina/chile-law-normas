@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Club Deportivo de Rayuela "San Luis", Unidad Vecinal 1, Comuna de Cerro Navia (ex Unidad Vecinal 21, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior No. 083, de 18 de Enero de 1985, Diario Oficial 32. 110 de 1985, Exp. 5.707, Región Metropolitana.
