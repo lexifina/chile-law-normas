@@ -1,0 +1,2 @@
+Artículo 9º: Los elementos o estructuras en los que se instale la propaganda no podrán afectar las condiciones estructurales y funcionales de los edificios en los que se fijen, comprometer la seguridad, habitabilidad o comodidad de los usuarios, ni podrán cubrir las puertas o ventanas de éstos ni los ductos, lo que será calificado por la Dirección de Obras Municipales.
+Asimismo, en el evento de que el elemento publicitario sea iluminado o luminoso, éste no podrá comprometer la seguridad, habitabilidad o comodidad de los vecinos al predio o edificación en que se emplace.
