@@ -1,0 +1,4 @@
+PROHIBE LA CIRCULACION DE VEHICULOS DE CARGA EN VIAS QUE SE INDICA
+Núm. 237 exenta.- Antofagasta, 14 de junio de 2004.- Visto: Lo dispuesto en los artículos 113, y 118 de la ley 18.290, el artículo 17 del D.S. Nº 298 de 1994, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, resolución Nº 59/1985 y la resolución exenta Nº 212 de 2003, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la II Región.
+Considerando: La solicitud presentada por el Intendente de la Segunda Región, Sr. Jorge Molina Cárcamo, con relación a prohibir la circulación de camiones de carga en la Av. Balmaceda entre las calles Bolívar y Baquedano, para dar seguridad a los participantes y en especial a los Ministros de Minería de los distintos países que participan en el Foro de Cooperación Económica de Asia Pacífico - APEC.
+Resuelvo:
