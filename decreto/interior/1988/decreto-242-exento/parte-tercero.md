@@ -1,0 +1,1 @@
+Artículo tercero.- Rectificase el Nº 2 del artículo único del Decreto Supremo exento Nº 241, de Interior de 1988; en el sentido que el apellido del actual Jefe Reemplazante de la Defensa Nacional en la II Región, es Baraona y no Barahona como allí se indicó y que su grado es el de Coronel de Aviación (A).

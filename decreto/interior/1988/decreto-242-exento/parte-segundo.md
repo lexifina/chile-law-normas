@@ -1,0 +1,1 @@
+Artículo segundo.- Rectifícase el Nº 1 del artículo único del Decreto Supremo exento Ne 241, de Interior, de 1988;, en el sentido que el Jefe Reemplazante de la Defensa Nacional, don Lautaro Greenhill Morales. es General de Brigada Aérea (A) y no Brigadier General de Ejército como se señaló en la norma citada.
