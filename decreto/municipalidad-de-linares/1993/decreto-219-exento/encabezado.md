@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA MUNICIPAL
+Núm. 219 exento.- Linares, 27 de enero de 1993.- Vistos: El Art. 43 del D.L. N° 3.063, lo dispuesto en la Ley N° 18.695 y el acuerdo adoptado por el Concejo Municipal en sesión celebrada el día 26 de enero de 1993, dicto la siguiente modificación a la Ordenanza Local sobre Derechos Municipales, promulgada por Decreto Exento N° 64, de 1986 y sus modificaciones posteriores.
