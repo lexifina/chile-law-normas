@@ -1,0 +1,8 @@
+PROHIBE LA CORTA DE ARBOLES SITUADOS HASTA 100 METROS DE LA CARRETERA LONGITUDINAL, EN EL TRAMO COMPRENDIDO ENTRE LA CIUDAD DE CHILLAN, POR EL NORTE Y EL PUEBLO DE QUELLON, PROVINCIA DE CHILOE, POR EL SUR
+Santiago, 16 de Septiembre de 1974.- Hoy se decretó lo que sigue:
+Núm. 237.- Vistos: Lo manifestado por la Corporación Nacional Forestal en sus oficios N.os 1.445 y 1.546, de 13 y 30 de Agosto de 1974, respectivamente; el informe de la Dirección de Turismo contenido en el oficio adjunto N.o 1.608, de 5 de Diciembre de 1973; lo dispuesto en el articulo 56 de la ley N.o 15.020, de 27 de Noviembre de 1962; el decreto supremo N.o 4.363, de 30 de Junio do 1931, del Ministerio de Tierras y Colonización, que contiene el texto definitivo de la Ley de Bosques, modificado por la ley N.o 15.066, de 14 de Diciembre de 1962; la ley N.o 16.640, de 28 de Julio de 1967, y el DFL.. N.o 294, de 5 de Abril de 1960; los decretos leyes N.o 1, de 1973, y N.o 527, de 1974.
+Considerando:
+l.o- Que es una función del Estado promover el desarrollo del turismo en el país.
+2.o- Que la presencia de arbustos y árboles, en forma aislada o en bosquetes, a orillas o en las inmediaciones de las carreteras del país, contribuye notablemente a la belleza del paisaje y constituye un atractivo turístico de gran significado e importancia;
+3.o- Que por otra parte, la conservación de masas vegetales en los costados o inmediaciones de las carreteras contribuye eficazmente a su defensa, evitando o previniendo la generación de procesos erosivos de aterramiento o de deslizamiento de suelos, frecuentes en la zona sur del país, debido a la alta pluviometría reinante,
+Decreto:
