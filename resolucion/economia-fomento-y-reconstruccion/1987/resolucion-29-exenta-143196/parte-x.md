@@ -1,0 +1,4 @@
+1°.- Autorízase a INTECIL Ltda., para ejercer como entidad de certificación de productos de gas, para que mediante los procedimientos general o especial de certificación y en las direcciones acreditadas ante esta Superintendencia, certifique la fabricación de estanques para GLP y además, para certificar la reparación o modificación de estanques para GLP.
+2°.- La autorización contenida en el artículo precedente es válida para ejercer con la infraestructura humana y material evaluada por la Superintendencia y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes.
+3°.- Establécese para la numeración de los certificados de los productos de gas, el código de identificación 06.
+4°.- La presente Resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
