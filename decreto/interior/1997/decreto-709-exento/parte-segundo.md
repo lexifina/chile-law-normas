@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase al Sr. Intendente de la Región Metropolitana para usar privativamente, en el desempeño de sus funciones, el vehículo individualizado en el artículo anterior, el cual podrá guardar en su domicilio particular adoptando los resguardos que sean procedentes.
