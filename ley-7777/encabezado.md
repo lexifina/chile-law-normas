@@ -1,0 +1,2 @@
+FACULTA AL PRESIDENTE DE LA REPUBLICA PARA DICTAR LAS MEDIDAS SEÑALADAS EN EL ART. 8.°, LETRA d), DE LA LEY N.°7,401, SOBRE SEGURIDAD EXTERIOR DEL ESTADO Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
