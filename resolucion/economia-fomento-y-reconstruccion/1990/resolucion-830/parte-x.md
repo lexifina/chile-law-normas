@@ -1,6 +1,0 @@
-Por Resolución No. 830 de 4 de julio de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Miguel Angel González Horta, R.U.T. No. 7.585.234-7, domiciliado en Puerto Montt, Avda. Pacheco Altamirano No. 2900-B, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Río Maullín, Sector Chanhué, Comuna de Mallín, Provincia de Llanquihue, X Región, en un área de 46.300 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2265 y la Carta del Instituto Hidrográfico de la Armada No. 724:
-Vértice A Latitud: 41° 35'15,00" S Longitud: 73° 38'18,00" W
-Vértice B Latitud: 41° 35'26,50" S Longitud: 73° 37'57,00" W
-Vértice C Latitud: 41° 35'28,00" S Longitud: 73° 37'58,00" W
-Vértice D Latitud: 41° 35'20,00" S Longitud: 73° 38'14,00" W
-Vértice E Latitud: 41° 35'26,00" S Longitud: 73° 38'20,00" W El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
