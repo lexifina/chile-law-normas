@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Alberto Iván Veloso Salazar, RUT 9.577.762-7, Profesional grado 9° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 1 de enero de 2004, con jurisdicción en todas las comunas de la Región Metropolitana.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Región Metropolitana.
