@@ -1,0 +1,2 @@
+1.- Declárase Oficial la 119° Exposición Agrícola, Ganadera y Forestal, organizada por la Sociedad Nacional de Agricultura - Federación Gremial - a efectuarse en el recinto del Parque Cerrillos, Santiago entre los días 31 de Marzo y 9 de Abril de 1989, ambas fechas inclusive.
+2.- La exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la ley N° 11.534.
