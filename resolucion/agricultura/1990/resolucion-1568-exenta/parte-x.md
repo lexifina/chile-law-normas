@@ -1,0 +1,1 @@
+1.- Autorízase como metodología oficial en la determinación de sorbitol para los productos afectos a la Ley No. 18 455,de 1985, además del Cromatográfico de gases previa derivatización del componente, el método colorimétrico enzimático.
