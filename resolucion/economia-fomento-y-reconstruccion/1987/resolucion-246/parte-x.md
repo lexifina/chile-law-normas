@@ -1,2 +1,0 @@
-Por resolución No. 246, de 25 de Marzo de 1987 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Héctor Antonio Ramos Herrera, Cédula de Identidad No.
-5.412.104-6, domiciliado en calle Baquedano No. 1044, Villa Alemana, para instalar y operar un establecimiento de cultivo de algas del género Gracilaria, en un sector de la localidad de Lepihué, provincia de Llanquihue, Xa Región, en un área de 45.000 m2 de fondo de río.
