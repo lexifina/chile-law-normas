@@ -1,0 +1,4 @@
+APRUEBA ACUERDO DE DISOLUCION Y CANCELA PERSONALIDAD JURIDICA
+Santiago, 10 de Diciembre de 1990.- Hoy se decretó lo que sigue:
+Núm. 1.560.- Vistos: Estos antecedentes, lo dispuesto en los artículos 545 y 561, y siguientes del Título XXXIII del Libro I del Código Civil y en el artículo 26 del Decreto Reglamentario Nº110, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por el señor Gobernador Provincial de Valparaíso y por el Consejo de Defensa del Estado, y Considerando: Que la entidad denominada "Corporación de Ahorro y Estímulo del Personal de la Mutual de la Armada", ha acordado válidamente la disolución anticipada de la entidad en Asamblea General Extraordinaria, efectuada el día 30 de marzo de 1990, cuya acta se redujo a escritura pública, con fecha 5 de abril de 1990, ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar,
+Decreto:
