@@ -1,0 +1,1 @@
+Artículo quinto: El gasto ascendente a la suma de $60.000.000.-, que demanda la ejecución del contrato referido, impútese al Subtítulo 31, Item 74, Asignación 004 correspondiente al Presupuesto del Ministerio de Minería, año 1997.
