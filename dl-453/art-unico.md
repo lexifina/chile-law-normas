@@ -1,0 +1,1 @@
+"Artículo único.- Apruébase la Convención Internacional sobre Protección de los Artistas Intérpretes o Ejecutantes, los Productores de Fonogramas y los Organismos de Radiodifusión, firmada en Roma, Italia, el 26 de Octubre de 1961".
