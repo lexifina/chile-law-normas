@@ -1,0 +1,3 @@
+MODIFICA LA LEY NUMERO 12.953, QUE DECLARO EMPLEADOS PARTICULARES A OPERADORES DE PALAS Y DRAGAS ELECTROMECANICAS
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
