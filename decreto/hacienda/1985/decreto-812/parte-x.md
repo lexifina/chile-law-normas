@@ -1,0 +1,1 @@
+Prorrógase hasta el 31 de Octubre de 1985, el plazo para pagar la tercera cuota de las contribuciones de los bienes raíces agrícolas ubicados en la Primera Región de Tarapacá, de los bienes raíces no agrícolas ubicados en la comuna de Arica, y de los bienes raíces agrícolas de la Duodécima Región de Magallanes y de la Ant rtica Chilena, a que se refiere la Ley No. 18.438.
