@@ -1,43 +1,43 @@
 ARTICULO SEGUNDO.- Créanse los siguientes cargos en la planta de personal del Servicio de Salud: Llanquihue - Chiloé - Palena, los que podrán remunerarse y desempeñarse indistintamente bajo el régimen del decreto ley número 249 de 1973, o de la ley número 15.076.
--------------------------------------------------------
-Denominación D.L. 249 Ley 15.076 N°
-Nivel Grado Hrs. Sem. Cargos
--------------------------------------------------------
+------------------------------------------------------
+D.L. 249 Ley 15.076
+Denominación Nivel Grado Hrs.Sem. N° Cargos
+------------------------------------------------------
 DIRECCION SERVICIO DE SALUD
 DIRECTIVOS
 Jefe Depto. Programa de
-las Personas____________ III 07 33 1
-Subdirector Médico______ I 05 33 1
+las Personas _ _ _ _ _ III 07 33 1
+Subdirector Médico I 05 33 1
 ---
 2
 DIRECCION HOSPITAL
 DIRECTIVOS
-Director________________ III 07 33 1
-Director________________ III 08 33 2
-Subdirector Médico______ III 08 33 1
+Director _ _ _ _ _ _ _ III 07 33 1
+Director _ _ _ _ _ _ _ III 08 33 2
+Subdirector Médico III 08 33 1
 ---
 4
 JEFATURAS A
 Jefatura Servicios
-Clínicos________________ II 11 33 6
+Clínicos _ _ _ _ II 11 33 6
 Jefatura Unidades de
-Apoyo___________________ II 11 33 3
+Apoyo _ _ _ _ _ _ II 11 33 3
 ---
 9
 DIRECCION HOSPITAL
 JEFATURAS B
 Jefatura Servicios
-Clínicos________________ I 13 33 1
+Clínicos _ _ _ _ I 13 33 1
 ---
 1
 DIRECCION ATENCION PERIFERICA
 DIRECTIVOS
-Director________________ III 08 33 1
+Director_ _ _ _ _ III 08 33 1
 ---
 1
 JEFATURAS A
-Director Consultorio____ II 10 33 1
-Director Consultorio____ II 11 33 1
+Director Consultorio II 10 33 1
+Director Consultorio II 11 33 1
 ---
 2
 TOTAL CARGOS 19
