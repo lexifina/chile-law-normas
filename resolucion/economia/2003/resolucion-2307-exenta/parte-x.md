@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.307, de 1 de octubre de 2003, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200103317 presentada por CLAUDIO SEBASTIAN PEREZ GOLZMAN, para instalar y operar un centro de cultivo ubicado en sector este de Punta Polucuhe, Isla Meulin, X Región.
