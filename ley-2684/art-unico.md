@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el jeneral de brigada don José Domingo Amunátegui Borgoño, se aumenta, por gracia, a cuatrocientos pesos la pension mensual de que disfruta su viuda, doña Antonia Rivera de Amunátegui.
