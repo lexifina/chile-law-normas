@@ -1,0 +1,10 @@
+REGLAMENTA PROGRAMA DE CAPACITACION Y PERFECCIONAMIENTO
+DE FUNCIONARIOS LEY 19.378
+(Resolución)
+Núm. 257.- Santiago, 30 de abril de 1999.- Visto: Lo dispuesto en la ley Nº 19.596, de Presupuestos del Sector Público para el año 1999; en el artículo 17 de la ley Nº 18.575; en el párrafo 2º, título II de la ley Nº 18.883; en los artículos 31, 38 letra b), 42 y 43 de la ley Nº 19.378; teniendo presente lo establecido en la resolución Nº 520, de 1996, de la Contraloría General de la República y
+Considerando:
+Que la ley Nº 19.540, de Presupuestos del Sector Público para el año 1998, asignó a través de la Partida 16, Capítulo 03, glosa 03 letra b), la suma de $420.000.000.- para iniciativas extraordinarias de capacitación y perfeccionamiento de los profesionales de las letras a) y b) del artículo 5º de la ley Nº 19.378, que se desempeñan en los establecimientos a que se refiere dicha ley, encomendándole al Ministerio de Salud la regulación de las características, procedimientos y contenidos necesarios para el desarrollo de tales iniciativas.
+Que en virtud de dicha encomendación, el Ministerio de Salud mediante resolución Nº 528, de 19 de junio de 1998, reglamentó el Programa de Perfeccionamiento de Profesionales que se desempeñan en Atención Primaria de Salud.
+Que la ley Nº 19.596, de Presupuestos del Sector Público para el año 1999, contempla en la Partida 16, Capítulo 03, Programa 01, Glosa 04, la asignación de $653.940.000.- para iniciativas extraordinarias de capacitación y perfeccionamiento de los funcionarios del artículo 5º de la ley Nº 19.378, que se desempeñen en los establecimientos a que se refiere dicha ley, encomendándole nuevamente al Ministerio de Salud, regular las características, procedimientos y contenidos necesarios para el desarrollo de tales iniciativas.
+Que la asignación presupuestaria contemplada para tales efectos por la ley Nº 19.596, es idéntica a la de la ley Nº 19.540, salvo en lo que respecta a su monto, que lo incrementa y, en lo que se refiere a su ámbito de aplicación, que extiende a todos los estamentos de funcionarios que menciona el artículo 5º de la ley Nº 19.378, dicto la siguiente.
+R e s o l u c i ó n:
