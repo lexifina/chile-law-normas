@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo y Promoción Social Promueve", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de septiembre de 2002 y 16 de marzo de 2004, otorgadas en la Notaría Pública de Concepción, de don Ramón García Carrasco.
