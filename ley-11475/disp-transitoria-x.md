@@ -1,0 +1,1 @@
+Artículo transitorio. El Presidente de la República podrá dispensar del cumplimiento de los requisitos para el ascenso al grado superior, salvo el de tiempo en el grado, a los actuales Comandantes en Jefe del Ejército y de la Armada Nacional".
