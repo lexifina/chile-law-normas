@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A EMPRESA DE SERVICIOS SANITARIOS DE ATACAMA S.A.
+Núm. 180 exento.- Santiago, 4 de Noviembre de 1993.- Vistos: Artículos N°s 1° y 3° DL.N°799 de 1974; Decreto N°1.407 de 1991 del Interior; Circular N° 9.277 de 1975; Decretos N°s 209 de 1988, 255 de 1989 y 315 de 1991, de Economía; Resolución N°55 de 1992 de la Contraloría General de la República; Ordinario N°09021 de 1993, de la Corporación de Fomento de la Producción y antecedentes que se acompañan.
+Considerando: Que, la Empresa de Servicios Sanitarios de Atacama S.A., ha solicitado autorización para que varios vehículos de su propiedad puedan circular los días Sábados, Domingos y Festivos, exentos de portar el disco fiscal, el cual será sustituido por el logotipo de la Empresa, en atención a la naturaleza de las funciones que presta, como situaciones de emergencia que afecten el suministro de agua potable.
+Decreto:
