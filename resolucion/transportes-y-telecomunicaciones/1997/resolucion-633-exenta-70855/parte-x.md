@@ -1,0 +1,1 @@
+Declárase desierta la Licitación Para el Otorgamiento de Concesiones Para la Operación de Establecimientos de Revisión Técnica de Vehículos en la II Región de Antofagasta, convocado por las Resoluciones Nºs. 1978/96 y 37/97 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
