@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Capítulo Chileno de Transparencia Internacional", la que podrá utilizar el nombre "Chile Transparente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio de 2002 y 2 de enero de 2003, otorgadas en la Notaría Pública de Santiago, de don Iván Torrealba Acevedo.
