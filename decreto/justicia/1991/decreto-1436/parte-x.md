@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Foot-Ball Amateur de Arauco", con domicilio en la provincia de Arauco, Octava Región del BíoBío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo No. 96 del Repertorio, con fecha 18 de octubre de 1990, ante el Notario Público de Arauco, don Anfión Podlech Romero. 3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
