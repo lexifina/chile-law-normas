@@ -1,0 +1,1 @@
+1.- Complemántase la resolución No. 266, de 1986, agregándosele el siguiente inciso segundo: "No obstante lo señalado en el inciso anterior y tratándose de viviendas emplazadas en la comuna de Chile Chico en la XI Región, el monto máximo del subsidio será de 250 Unidades de Fomento y la diferencia de cargo del beneficiario podrá ser hasta el equivalente a 95 Unidades de Fomento".
