@@ -1,0 +1,3 @@
+ADOPTA MEDIDAS EN RELACION CON LAS PENSIONES DE QUE DISFRUTAN DIVERSOS MIEMBROS DE LAS INSTITUCIONES ARMADAS, ETC.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
