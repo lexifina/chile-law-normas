@@ -1,0 +1,1 @@
+Artículo único.- Déjase sin efecto en el Decreto Supremo de Interior No. 130, de 1971, publicado en el Diario Oficial de 01 de Marzo de 1971, la aprobación de los estatutos del Centro de Madres "Juanita Doyen de León", Unidad Vecinal No. 8, Comuna de Pudahuel, Expediente 2413/70, Región Metropolitana.
