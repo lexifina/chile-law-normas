@@ -1,0 +1,1 @@
+Reemplázase el texto de la letra f) del artículo 161 del decreto N.o 1,505, de 4 de Diciembre de 1935, por el siguiente: "Las sumas autorizadas en uso de la facultad que confiere al Ministerio, el artículo 57 del DFL. 287.".
