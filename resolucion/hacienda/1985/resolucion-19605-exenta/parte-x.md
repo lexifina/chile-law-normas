@@ -1,0 +1,4 @@
+Autorízase a la firma Supermercado Vicuña Mackenna Limitada, RUT No. 79.599.630-3, para excepcionarse del sistema de retención del Impuesto al Valor Agregado (IVA), por parte de los fabricantes, distribuidores y mayoristas o importadores de cigarros y cigarillos y tabacos manufacturados. Por lo tanto, el ocurrente deberá emitir boletas o facturas, según sea el caso, por las ventas de dichos productos, ya que sus operaciones quedan incorporadas al régimen general del DL 825, de 1974, sobre Impuesto a las Ventas y Servicios.
+La presente autorización tendrá vigencia a contar del día primero del mes siguiente al de su publicación en el Diario Oficial, según lo dispone la resolución No.
+Ex. 1.086, de 1978, y tendrá validez mientras a juicio del Servicio, se cumplan las obligaciones estipuladas.
+Publíquese en el Diario Oficial el texto íntegro de esta resolución, de cuenta y costa de la firma interesada.
