@@ -3,7 +3,7 @@
 3.- Las personas jurídicas interesadas en postular proyectos de obras de mejoramiento comunitario, podrán hacerlo directamente en la Secretaría Regional Ministerial de Vivienda y Urbanismo o a través de la respectiva municipalidad, acompañando al efecto los antecedentes que se señalan en el número 4 siguiente.
 4.- Las solicitudes de inscripción para postular proyectos de obras de mejoramiento comunitario, deberán contener las menciones y datos que se señalan a continuación, los que deberán ser consignados por el representante legal de la persona jurídica postulante, en el formulario que proporcionará la Secretaría Regional Ministerial de Vivienda y Urbanismo, directamente o a través de la Municipalidad correspondiente, debiendo acompañarse a dicha solicitud los documentos que al efecto se indican:
 a) Antecedentes relativos a la constitución legal de la persona jurídica postulante y documentos en que conste la representación legal correspondiente.
-b) Indicación del monto total del aporte que efectuará el Municipio, que deberá corresponder como mínimo al porcentaje que se señala a continuación:
+b) Indicación del monto total del aporte que efectuará el Municipio, el cual corresponderá a un porcentaje del valor total de la obra. El valor de la obra no podrá exceder de 5.000 Unidades de Fomento y el aporte del Municipio deberá corresponder como mínimo al porcentaje que se señala a continuación. En caso que el proyecto postulado corresponda a equipamiento destinado al Culto, el Ministerio de Vivienda y Urbanismo aportará un monto de hasta 300 Unidades de Fomento, debiendo ser aportado por el Municipio y/o por la persona jurídica postulante el resto del financiamiento que demande el valor total del proyecto:
 Comuna Aporte
 Comunal
 %
@@ -377,7 +377,7 @@ En el convenio se dejará constancia de los antecedentes que se señalan a conti
 a) Individualización de las obras, señalando el tipo de equipamiento y su localización.
 b) Inversión total aproximada que demandarán las obras.
 c) Aporte Serviu y el ítem del presupuesto del Serviu el cual será imputado al gasto.
-d) Aporte municipal y el ítem del presupuesto municipal al cual será imputado dicho gasto.
+d) Aporte Municipal y el item del presupuesto Municipal al cual será imputado dicho gasto y aporte de la persona jurídica postulante, en su caso.
 10.- Para la adjudicación de la propuesta de construcción de las obras seleccionadas será condición que el municipio entere en caja del Serviu respectivo los aportes comprometidos.
 En las resoluciones que adjudiquen los contratos para la ejecución de las obras, deberá insertarse íntegramente el comprobante de ingreso emitido por el Serviu, correspondiente a los aportes efectuados por el municipio.
 Si los municipios no enteran el aporte oportunamente, la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, podrá proceder a una redistribución de los fondos, debiendo respetar al máximo el orden de prioridad de los proyectos que figuran en la lista de espera y, de no ser posible, deberá informar, al nivel central, los criterios adoptados por la región para elegir los proyectos de reemplazo, lo que deberá ser evaluado y previamente autorizado por el Ministro de Vivienda y Urbanismo.
