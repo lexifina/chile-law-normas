@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese en el Diario Oficial e Insértese en la Recopilación que corresponda de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- René Cortazár Sanz, Ministro del Trabajo y Previsión Social.- Julio Montt Momberg, Ministro de Salud.
+Lo que transcribo a U.- para su conocimiento.- Saluda a U.- Luis A. Orlandini Molina, Subsecretario de Previsión Social.
