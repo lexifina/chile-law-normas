@@ -1,0 +1,4 @@
+DELEGA ATRIBUCIONES QUE SEÑALA EN JEFE SUPERIOR DE LA DIRECCION DE SEGURIDAD PUBLICA E INFORMACIONES Santiago, 8 de Septiembre de 1993.- Hoy se decretó lo que sigue:
+Núm. 1.434.- Visto: Lo dispuesto en el Artículo 32 N° 8 de la Constitución Política del Estado; en el Artículo 32 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la Ley 19.212, que creó la Dirección de Seguridad Pública e Informaciones, y
+Considerando: La necesidad de hacer más expedito el funcionamiento de la Dirección de Seguridad Pública e Informaciones, Servicio Público Centralizado creado por la Ley N° 19.212, delegando la representación extrajudicial del Fisco que compete al Presidente de la República, en el Jefe Superior de dicho Organismo para el cumplimiento de sus fines propios.
+Decreto:
