@@ -1,0 +1,1 @@
+"Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cien mil pesos ($ 100,000), en la reconstruccion del puete sobre el rio Bueno y habilitacion provisional de las comunicaciones entre La Union y Puerto Montt".
