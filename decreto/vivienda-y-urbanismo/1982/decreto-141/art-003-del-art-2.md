@@ -1,0 +1,1 @@
+ARTICULO 3º.- En todo lo no previsto, expresamente en la presente ordenanza, regirán las disposiciones de la Ley General de Urbanismo y Construcciones, la Ordenanza General de Construcciones y Urbanización y demás disposiciones atinentes a la materia.
