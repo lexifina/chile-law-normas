@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Billar La Calera" con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 124, con fecha 30 de diciembre de 1986 y la escritura pública otorgada el 07 de enero de 1988, ante los Notarios Públicos de La Calera, doña Mirta Ojeda Jiménez, suplente de don Moisés Corvalán Vera y ante este último, respectivamente.
+3.-Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
