@@ -1,0 +1,2 @@
+1.- Modifícase la Resolución Exenta Nº 088, de 04.02.92 de esta Intendencia Regional, en el sentido que la fecha que se autoriza para la realización de una colecta pública de la Corporación "Movimiento Anónimo por la Vida" es el día 25 de Abril de 1992, en las ciudades de Concepción y Talcahuano.
+2.- En lo no modificado en la presente Resolución rige en su integridad lo establecido en la Resolución Exenta Nº 88.-
