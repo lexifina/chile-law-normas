@@ -1,3 +1,0 @@
-1.- Autorízase la circulación en días Sábados en la tarde, Domingos y Festivos, el automóvil asignado a la Gerencia General de la Empresa Metropolitana de Obras Sanitarias, marca Chevrolet, modelo Aska-Limited, año 1986, motor No. 144129, chassis No. 0876, inscrito en el R.N.V.M. No. AN.8992-1, registro D.A.E. No. AN.8992-1, color blanco.
-2.- Exímese al vehículo individualizado anteriormente de la obligación de llevar el disco y sello a que se refieren los artículos 3° y 4° del Decreto Ley No. 799 de 1974.
-3.- Déjase sin efecto, a contar de la fecha del presente decreto, el decreto supremo No. 272 del MINVU.
