@@ -1,0 +1,1 @@
+Los emolumentos del mes de Junio de 1991 del personal de los servicios dependientes del Ministerio de Salud que cumplan sus funciones en la II Región - Antofagasta, no obstante lo dispuesto en el N° 2 del decreto de Hacienda N° 159, de 1982, se ajustarán el día Viernes 21 de dicho mes.
