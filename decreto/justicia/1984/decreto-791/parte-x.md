@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Asistencia Social del Personal de Sandoz Ltda.", que podrá usar la sigla "F.A.S.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 6 de Febrero y 12 de Septiembre de 1984, otorgadas ante el Notario Público de Santiago, doña Elba Sanhueza Muñoz.
-3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del deceto ley N° 349, de 1974, y sus modificaciones.
