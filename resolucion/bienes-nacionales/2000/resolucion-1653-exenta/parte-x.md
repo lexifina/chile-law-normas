@@ -1,0 +1,1 @@
+Modifícase el Nº 3 letra a) de la resolución ex. Nº 1.279 de 14 de septiembre del año 2000 el sentido que la publicación en el Diario Oficial será de la resolución completa y no del extracto como allí se señala. La presente resolución formará parte integrante de la que se modifica, para todos sus efectos legales.
