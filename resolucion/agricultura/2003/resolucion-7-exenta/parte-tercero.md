@@ -1,0 +1,1 @@
+Tercero: Decláranse reservados o secretos, según correspondan, los documentos emitidos o recibidos por la Dirección Nacional, Directores Regionales, Jefes de Departamento, Subdepartamento, Unidades y Proyectos o Programas Especiales, calificados de reservados o secretos, de conformidad a lo dispuesto en el D.S. Nº 291 de 1974 del Ministerio del Interior.
