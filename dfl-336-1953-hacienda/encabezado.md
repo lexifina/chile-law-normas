@@ -1,0 +1,3 @@
+FACULTA AL PRESIDENTE DE LA REPUBLICA PARA DELEGAR EN EL MINISTERIO DE TIERRAS Y COLONIZACION SUS FACULTADES DE TUICION Y ADMINISTRACION SOBRE BIENES DEL ESTADO
+Núm. 336.- Santiago, 25 de Julio de 1953.- Teniendo presente la necesidad de compilar en un solo texto las disposiciones legales y administrativas sobre administración de Bienes Nacionales, dispersas en diversos cuerpos de leyes, con el objeto de facilitar su comprensión y aplicación, como asimismo, fijar de manera fácil las normas de buena administración de tales bienes, y vista la facultad que me otorga la ley número 11,151, dicto el siguiente
+Decreto con fuerza de ley:
