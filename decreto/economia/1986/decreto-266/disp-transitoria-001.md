@@ -1,0 +1,1 @@
+Artículo único.- No obstante lo establecido en el Artículo 1° N° 4, se aceptará la incorporación a este Sistema, hasta 12 meses después de la fecha de publicación del presente decreto, de bidones plásticos que cumplan los requisitos establecidos en la pauta de ensayos básicos que elaborará la Superintendencia de Electricidad y Combustibles, sobre la base de la norma aceptada.
