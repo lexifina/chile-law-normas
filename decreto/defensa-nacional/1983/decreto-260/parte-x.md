@@ -1,0 +1,2 @@
+1.- Sustitúyese el artículo 125 del Reglamento Complementario, del decreto ley Nº 2.306, de 1978, sobre Reclutamiento y Movilización de las Fuerzas Armadas, aprobado por decreto supremo (G) Nº 244, de 1979, por el siguiente:
+"Artículo 125.- Los Centros de Reservistas remitirán a la Dirección General, en la forma y fecha que se fijen por ésta, las fichas de los nuevos reservistas adscritos, y la relación de las bajas producidas en el período correspondiente".
