@@ -1,0 +1,1 @@
+Artículo 2º.- El área territorial reglamentada por esta ordenanza está definida por la poligonal A, B, C, D, E, F, G, H, I, J y A, que corresponde al nuevo límite urbano de la ciudad de Lebu y cuya descripción de puntos y tramos se definen en el artículo 6º.

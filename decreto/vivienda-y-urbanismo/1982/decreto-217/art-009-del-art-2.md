@@ -1,0 +1,1 @@
+Artículo 9º.- La Zona de Extensión Urbana comprende aquellas áreas aptas para un uso urbano, pero que aún no se han consolidado o desarrollado, constituyendo espacios potencialmente urbanos. Corresponde al Sector S-3

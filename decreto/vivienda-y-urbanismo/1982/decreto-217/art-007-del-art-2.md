@@ -1,0 +1,2 @@
+Artículo 7º.- El área territorial del Plan Regulador Comunal de la ciudad de Lebu, cuya poligonal se describe en el artículo 6º de esta ordenanza, se subdivide en Zona Urbana; Zona de Extensión Urbana y Zona de Restricción, atendiendo al grado de desarrollo y de adecuación al uso urbano que éstas presentan.
+Cada una de estas zonas está conformada por los sectores que a continuación se indican, y cuya delimitación es la que aparece graficada en el Plano PR-06.

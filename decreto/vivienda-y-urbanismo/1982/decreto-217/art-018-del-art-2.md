@@ -1,0 +1,2 @@
+Artículo 18º.- Los cierros exteriores tendrán una altura máxima de dos metros medidos desde el nivel natural del terreno. Las características de su diseño serán las que establezca la Dirección de Obras Municipales en conformidad con lo dispuesto en el artículo 487 de la Ordenanza General de Construcciones y Urbanización.
+Para los casos en que se consulten cierros de esquina, éstos deberán formar ochavos siguiendo el mismo procedimiento establecido en el artículo 452 y siguientes de la Ordenanza General de Construcciones y Urbanización para las edificaciones en esquinas.
