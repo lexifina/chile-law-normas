@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Salud y Bienestar de la Industria", que podrá usar también el nombre de "CORSAIN", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales, se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de junio de 1996 y 3 de febrero de 1997, otorgadas ante el Notario Público de Santiago, don Eduardo Javier Diez Morello.
