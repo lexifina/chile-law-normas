@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE PLACILLA, VI REGION
+Santiago, 04 de Diciembre de 1987.- Hoy se decretó lo siguiente:
+Núm. 190.- Visto: Lo dispuesto en los artículos 2° y 9° de la ley No. 16.391 y 12 letra i) del DL No. 1.305 de 1976; los artículos 41 al 44, 53 y 54 del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización, el Decreto Alcaldicio No. 116, de 07 de julio de 1986, de la I. Municipalidad de Placilla; y, los antecedentes que se acompañan,
+Decreto:
