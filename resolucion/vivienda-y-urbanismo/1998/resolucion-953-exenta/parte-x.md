@@ -1,0 +1,1 @@
+1º.- Elimínase la exigencia del ahorro mínimo de todas las ofertas viviendas progresivas, primera etapa, señaladas en la resolución Nº 423 del 27 de abril de 1998, de esta Secretaría Ministerial de Vivienda y Urbanismo.
