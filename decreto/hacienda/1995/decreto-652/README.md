@@ -1,0 +1,6 @@
+# Decreto 652 de 1995, Ministerio de Hacienda: REACTUALIZA CANTIDADES EN DOLARES SEÑALADAS EN DISPOSICIONES LEGALES QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=14883&idVersion=1995-07-10>
+- Date: 1995-07-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de julio de 1995 (1995-07-10); publicada en el Diario Oficial el 10 de julio de 1995, promulgada el 20 de junio de 1995)
+- Text layer: html
+- Units: 1
