@@ -1,0 +1,1 @@
+Declárase disuelta y cancélase la personalidad jurídica a la entidad denominada "Asociación de Volantes de Chile", concedida por Decreto N° 3125, de 21 de agosto de 1940 y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
