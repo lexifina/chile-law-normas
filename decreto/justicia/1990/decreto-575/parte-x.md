@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Corporación de Desarrollo Rural del Sur" que usará la sigla "CODESUR", con domicilio en la provincia de Llanquihlle, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que da testimonio la escritura pública de fecha 20 de marzo de 1990, otorgada ante el Notario Público de Puerto Varas (Llanquihue), don Ricardo Fontecilla Gallardo.
