@@ -1,0 +1,5 @@
+DICTA ORDENANZA SOBRE DERECHOS POR PRESTACION DE SERVICIOS EN CEMENTERIO MUNICIPAL
+VISTOS:
+El Decreto Administrativo N° 43, de fecha 17 de Enero de 1986, que contiene la Ordenanza de Derechos por la prestación de servicios en el Cementerio Municipal, publicada en el Diario Oficial de fecha 19 de Febrero de 1986, modificado por los Decretos Administrativos N°s. 732, 218 y 044, de fecha 31 de Diciembre de 1986, 30 de Marzo de 1988 y 15 de Enero de 1991, respectivamente; lo dispuesto en el Art. 41 y siguientes del Decreto Ley N° 3.063, de 1979, del Ministerio del Interior, sobre Rentas Municipales; el acuerdo adoptado por el Consejo Municipal de Mulchén en sesión Extraordinaria celebrada con fecha 29 de Diciembre de 1992, según consta en Certificado extendido por el señor Secretario Municipal y del Consejo Municipal, que se adjunta; y la facultad que me confiere la Ley Nro. 18.695, de 1988, del Ministerio del Interior, Orgánica Constitucional de Municipalidades,
+DECRETO:
+Díctase la siguiente ORDENANZA DE DERECHOS POR LA PRESTACION DE SERVICIOS EN EL CEMENTERIO MUNICIPAL:
