@@ -1,0 +1,2 @@
+Las normas del Instituto Nacional de Investigaciones Tecnológicas y Normalización, relacionadas con la seguridad y con el trabajo en la construcción en general, que el Presidente de la República declare Normas Oficiales, se considerarán incorporadas en la Ordenanza General de Construcciones.
+La aplicación y cumplimiento de las mencionadas normas INDITECNOR será de responsabilidad de los profesionales a cargo de las obras.
