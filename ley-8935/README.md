@@ -1,0 +1,6 @@
+# Ley 8.935: AUTORIZA EL TRASPASO DE FONDOS EN EL ITEM QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25873&idVersion=1948-01-06>
+- Date: 1948-01-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de enero de 1948 (1948-01-06); publicada en el Diario Oficial el 6 de enero de 1948, promulgada el 24 de diciembre de 1947)
+- Text layer: html
+- Units: 1
