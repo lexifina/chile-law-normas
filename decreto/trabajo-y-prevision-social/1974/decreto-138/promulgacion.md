@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, regístrese, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- Por la Junta, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente.- Lorenzo Goturzzo Borlando, Contralmirante, Ministro de Hacienda.- Mario Mac-Kay Jaraquemada, General de Carabineros, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Lamberto Cisternas Rocha, Subsecretario del Trabajo.
