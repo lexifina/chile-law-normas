@@ -1,6 +1,6 @@
 # Ley S/N: CONSTITUCION POLITICA DE LA REPUBLICA DE CHILE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=131386&idVersion=1943-11-23>
-- Date: 1943-11-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de noviembre de 1943 (1943-11-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=131386&idVersion=1957-09-30>
+- Date: 1957-09-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de septiembre de 1957 (1957-09-30))
 - Text layer: html
 - Units: 110
