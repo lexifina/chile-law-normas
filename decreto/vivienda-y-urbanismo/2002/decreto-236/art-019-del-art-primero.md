@@ -1,0 +1,1 @@
+Artículo 19.- Los reembolsos de las inversiones hechas por el contratista administrador se harán mediante rendiciones de cuentas, cuyos montos y frecuencia se indicará en las bases administrativas especiales. En lo que proceda, se aplicará a las rendiciones de cuentas el sistema de formulación y pago de los estados de pago.

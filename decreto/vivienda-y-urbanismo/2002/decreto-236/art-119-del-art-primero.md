@@ -1,0 +1,1 @@
+Artículo 119.- Para los efectos de lo dispuesto en el artículo anterior, se considerará como término del plazo contractual la fecha establecida en el contrato, modificada por las ampliaciones de plazo que autoricen la aplicación de reajustes.
