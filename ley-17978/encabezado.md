@@ -1,0 +1,2 @@
+DECLARA QUE LOS ARTICULOS N°s 148 y 108 DE LAS LEYES N°s 17.271 y 17.399, RESPECTIVAMENTE, NO SON APLICABLES A LOS TRABAJOS QUE SEÑALA, OTRAS DISPOSICIONES Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
