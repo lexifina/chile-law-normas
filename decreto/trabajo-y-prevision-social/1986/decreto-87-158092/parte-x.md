@@ -1,0 +1,1 @@
+Otórgase el premio "Presidente de la República" a don Juan Vega Poblete; de la Novena Región, quien ha adoptado la mejor medida de seguridad destinada a la prevención de riesgos profesionales en la empresa a la que pertenece.
