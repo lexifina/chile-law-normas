@@ -1,0 +1,3 @@
+FIJA DISPOSICIONES SOBRE REMUNERACION Y OTROS BENEFICIOS DEL PERSONAL DOCENTE DE UNA UNIVERSIDAD QUE PASE A PRESTAR SERVICIOS EN OTRA.
+El Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
