@@ -1,0 +1,3 @@
+1.- Suspéndese, a contar de esta fecha, la fabricación, importación, distribución, venta y aplicación de plaguicidas de uso agrícola de todas las formulaciones que contengan Pentaclorofenol.
+2.- Las cantidades y localización de plaguicidas de uso agrícola de formulaciones que contengan Pentaclorofenol, que actualmente se encuentran en posesión de importadores, formuladores, distribuidores y aplicadores, deberán ser declaradas al Servicio Agrícola y Ganadero en un plazo no superior a los 30 días contados a partir de la publicación de la presente resolución.
+4.- Las infracciones a esta resolución se sancionarán en la forma prevista en el decreto ley Nº 3.557 de 1980.
