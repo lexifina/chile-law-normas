@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Sr. Intendente Regional Xa. Región, transcríbase a todas las Direcciones Municipales y al Retén de Carabineros Queilén y hecho archívese.- Queilén, 05 de Diciembre de 1990.- Alfredo Gastón Bórquez Canobra, Alcalde de Queilén.- René J. Cárcamo Andrade, Secretario Municipal.
