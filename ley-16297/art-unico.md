@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, para todos los efectos legales, incluso el goce de quinquenios, en la hoja de servicios de don Gualberto Godoy Pérez, 3 meses servidos como Ingeniero de Cargo en el buque petrolero "Rancagua", desde el 27 de Julio de 1933 hasta el 27 de Octubre del mismo año.
+El gasto que demande la aplicación de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
