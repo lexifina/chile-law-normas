@@ -1,0 +1,2 @@
+Mediante resolución Nº 10, de fecha 13 de enero de 1999, de esta Subsecretaría de Marina del Ministerio de Defensa Nacional, se resolvió:
+Amplíase por un año, a contar de la publicación en el Diario Oficial de la presente resolución, el plazo para iniciar actividades de acuicultura autorizadas mediante resolución (M) Nº 1.052, de fecha 22 de mayo de 1997, cuyo Proyecto Técnico y Cronograma de Actividades fue aprobado por la resolución Nº 828 de 1996, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Pesca.
