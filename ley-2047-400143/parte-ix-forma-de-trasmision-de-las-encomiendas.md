@@ -1,0 +1,6 @@
+IX
+Forma de trasmision de las encomiendas
+1.- El cambio de encomiendas postales entre paises limítrofes, o ligados entre sí por medio de un servicio marítimo directo, se efectuará por las oficinas i locales designados por las Administraciones interesadas.
+2.- En las relaciones entre paises separados por uno o varios territorios intermediarios, las encomiendas postales deberán seguir las vías en que las Administraciones interesadas hayan convenido. Las Administraciones interesadas podrán ponerse de acuerdo para establecer los cambios, ya a descubierto o en sacos, canastos o compartimentos cerrados con guias de ruta directas. En este caso, las administraciones interesadas tomarán de comun acuerdo las medidas necesarias para la contabilidad.
+3.- Sin embargo, será obligatorio formar despachos cerrados, cuando el número de encomiendas postales sea tal que entorpezca las operaciones de una Administracion intermediaria, segun la declaracion de esta Administracion.
+Los recipientes deberán ser devueltos vacios a la Administracion remitente, por el próximo correo, salvo otro arreglo entre las Administraciones corresponsales. Los canastos, sacos i otros recipientes semejantes que sean necesarios para el cambio de las encomiendas, serán de cargo, por iguales partes, de las Administraciones que se sirvan de ellos en sus relaciones recíprocas, salvo arreglo contrario.
