@@ -1,0 +1,1 @@
+Artículo único.- Se declara que el fallecimiento del Coronel (J) Sergio Manuel Román Vidal ocurrió en las condiciones prescritas por el artículo 102 del DFL. Nº 1 (G), de 1968, reconociéndole los beneficios que derivan de esta disposición.
