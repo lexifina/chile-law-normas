@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Carmen Esbir viuda de Reyes, una pensión de setenta y cinco escudos mensuales y, asimismo, concédese a sus hijos menores doña Graciela del C., don Omar Nibaldo y don Julián Jorge Reyes Esbir, una pensión de cincuenta escudos mensuales a cada uno, con derecho de acrecer entre ellos.
+El gasto que demande la aplicación de la presente ley, se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
