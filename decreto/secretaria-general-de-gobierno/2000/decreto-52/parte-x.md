@@ -1,0 +1,1 @@
+Nómbrase, a contar del 12 de abril de 2000, como Presidente del Directorio de Televisión Nacional de Chile a don Jorge Alfonso Navarrete Martínez, RUT Nº4.945.741-3 quien, por razones de buen servicio, asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
