@@ -1,0 +1,17 @@
+Artículo único.- Denomínase en la forma que se señala, a los siguientes establecimientos educacionales de la comuna y provincia de Concepción, VIII Región del Bío-Bío:
+- Escuela D No. 520, "Domingo Santa María".
+- Escuela F No. 523, "Centro de Educación Integrada de Adultos, Williams Rebolledo".
+- Escuela F No. 532, "Armando Alarcón del Canto".
+- Escuela E No. 542, "Angel Gustavo Rojas".
+- Escuela F No. 556, "Pablo Neruda".
+- Escuela D No. 561, "John F. Kennedy".
+- Escuela E No. 564, "Rebeca Matte Bello".
+- Escuela E No. 576, "José Victorino Lastarria".
+- Escuela G No. 583, "Oscar Castro".
+- Escuela F No. 590, "Lautaro".
+- Escuela D No. 646, "Darío Salas Marchant".
+- Escuela E No. 649, "Sargento Candelaria Pérez".
+- Escuela E No. 656, "Arturo Matte Larraín".
+- Escuela F No. 669, "Luis Alberto Acevedo".
+- Liceo B No. 38, "Liceo Juan Martínez de Rozas".
+- Liceo A No. 39, "Liceo Experimental Lucila Godoy Alcayaga".
