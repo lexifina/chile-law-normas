@@ -1,0 +1,1 @@
+Artículo 6º: Los locales que funcionan actualmente con este tipo de patente sin cumplir con las normas fijadas en esta Ordenanza podrán seguir haciéndolo, pero no podrán transferir dicha patente para ser ocupada en el mismo local, sin que antes el nuevo propietario cumpla con lo dispuesto en esta Ordenanza.
