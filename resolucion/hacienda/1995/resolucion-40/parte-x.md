@@ -1,0 +1,1 @@
+Déjase sin efecto la designación de D. Pedro Díaz Arriagada, RUT: 4.592.805-5, de la planta de Directivos, Jefe de Sección, grado 06° EUS., como Abogado Provincial de Santiago y de todas las provincias que comprende la jurisdicción de la Región Metropolitana, dispuesta por Resolución Interna N° 448, de 1988.
