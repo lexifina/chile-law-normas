@@ -1,0 +1,1 @@
+Artículo único. En atención a que Liborio Montero, mayordomo de la Intendencia General del Ejército, se inutilizó en un acto del servicio, concédesele, por gracia, una pensión mensual de cincuenta pesos ($ 50).
