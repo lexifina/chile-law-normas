@@ -1,0 +1,2 @@
+Artículo 19º.- Ningún particular podrá dedicarse al transporte o aprovechamiento de basuras domiciliarias sin previa autorización del Municipio, de acuerdo con el Servicio de Salud San Felipe - Los Andes, estableciéndose en el permiso las condiciones que deberán cumplirse para asegurar que tal labor se efectúe en forma sanitaria y limpia.
+La Municipalidad deberá dar cuenta al Servicio de Salud San Felipe - Los Andes las infracciones que compruebe en esta materia para su sanción, conforme a las normas del Código Sanitario.
