@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, infórmese a la Intendencia de la Xª Región y archívese.- Werner Grob Stolzenbach, Alcalde de La Unión.- Sara Santana Durán, Secretaria Municipal.
