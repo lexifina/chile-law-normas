@@ -1,0 +1,1 @@
+Artículo único.- Concédese un nuevo plazo de ciento ochenta días para que la Caja de Previsión de la Defensa Nacional dé cumplimiento a lo dispuesto en el artículo 2° del decreto ley N° 171, de 14 de Diciembre de 1973.
