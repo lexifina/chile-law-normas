@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la Región del Bío Bío, publíquese en el Diario Oficial, comuníquese y archívese.- Mario Julio Carrrasco Rimassa, Alcalde.- Emilio Quezada Salamanca, Secretario Municipal.
