@@ -1,0 +1,1 @@
+1.- Prorrógase el Sorteo denominado Telebingo, a beneficio de CONAPRAN XII Región, autorizado por Decreto No. 07 de 02 de Mayo de 1990 de esta Intendencia Regional para el día 15 de Mayo de 1990, el que por razones de la Situación de Emergencia que vive la ciudad de Punta Arenas se realizará el 29 de Mayo de 1990.
