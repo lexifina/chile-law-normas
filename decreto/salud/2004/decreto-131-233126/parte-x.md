@@ -1,0 +1,4 @@
+1.- Desígnase a contar del 27 de septiembre de 2004, al Dr. Dagoberto Duarte Quapper, RUN. 6.490.681-K, en el cargo de Secretario Regional Ministerial de Salud de la X Región, grado 2º EUS, 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente estipulada en el artículo 19º de la ley 19.185, en calidad de titular, a contar del 27 de septiembre de 2004.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia, asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Duarte Quapper, cesa en el contrato como Profesional grado 5º EUS, que sirve en esta Secretaría de Estado.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-007, del Presupuesto del Ministerio de Salud.
