@@ -1,0 +1,2 @@
+Artículo 6º: Las solicitudes de subvención deberán ser firmadas por el representante legal de la institución y presentadas en la Secretaría Comunal de Planificación antes del 30 de agosto del año anterior para el cual se requiere, para su estudio y evaluación.
+Excepcionalmente y por motivos justificados, que evaluará el Alcalde, la Municipalidad podrá acoger a tramitación una subvención presentada fuera del plazo señalado.
