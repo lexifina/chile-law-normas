@@ -1,0 +1,1 @@
+Artículo transitorio: Los productos rotulados de acuerdo a los anteriores artículos 8º y 9º, sustituidos por los Nºs. 4 y 5 del artículo único precedente, podrán comercializarse, con sus actuales etiquetas y envases, hasta por el término de un año a contar de la publicación de este decreto en el Diario Oficial.
