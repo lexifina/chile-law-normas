@@ -1,0 +1,1 @@
+Para los efectos de lo dispuesto en los artículos 20 y 21 del decreto ley N.o 153, de 1932, le corresponderá a la Dirección de Tierras y Bienes Nacionales determinar si las mejoras introducidas en el terreno por el solicitante representan la cuarta parte de su valor, a lo menos.
