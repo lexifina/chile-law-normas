@@ -1,0 +1,2 @@
+1º.- Declárase ''fuente curativa'' el agua mineral proveniente de la fuente denominada ''Puyehue'', que surge en los terrenos de propiedad de Termas de Puyehue S.A., encontrándose ubicada al lado de la ruta 215, kilómetro 76, que une a la ciudad de Osorno con la aduana Cardenal Antonio Samoré, coordenadas 40° - 42' Sur, 72° - 20' Oeste.
+2º.- El perímetro de protección de la fuente será fijado por la Dirección de Aguas, en conformidad con sus facultades, una vez que se encuentre totalmente tramitado el presente decreto.
