@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Octava Región del Bío Bío, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- María Teresa Klapp Martínez-Conde, Alcalde de Quilleco.- José del R. Vega Urra, Secretario Municipal.
