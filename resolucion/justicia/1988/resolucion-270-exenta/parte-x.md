@@ -1,0 +1,1 @@
+Prorrógase, por un año, a contar del 16 de junio de 1988, la designación de doña María Inés Verdugo Escobar, funcionaria del Servicio Nacional de Menores, como administradora provisional del Centro de Observación, Tránsito y Diagnóstico La Chimba, ubicado en Camino Cerro Moreno, Sector La Chimba, de la ciudad de Antofagasta.
