@@ -1,2 +1,0 @@
-Por resolución exenta No. 2.852 de fecha 24 de Octubre de 1986 del Subsecretario de Educación Pública, se aprobaron las modificaciones introducidas al siguiente plan y programas de estudios del Centro de Formación Técnica Escuela de Ciencias Turísticas e Idiomas, EDECTI, de la carrera y título técnico que se indica, para impartirse a contar de Agosto de 1986: Carrera: Turismo
-Título: Técnico en Turismo con mención en Tráfico Aéreo de Pasajeros y Carga.
