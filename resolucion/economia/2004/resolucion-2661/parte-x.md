@@ -1,3 +1,0 @@
-Por resolución Nº 2.661, de 16 de septiembre de 2004 de esta Subsecretaría, modifícase la resolución Nº 2.124 de 2004, de esta Subsecretaría, que fijó la nómina de armadores y embarcarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de langostino colorado Pleuroncodes monodon, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral comprendido entre la I y la IV Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2004, en el sentido de incluir en su numeral 1º lo siguiente:
-Armador Nave
-ISLADAMAS S.A., PESQ. BEC160301
