@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto San Juan Apóstol", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la mencionada entidad en los términos de que dan testimonio las escrituras publicas de fechas 21 de Octubre de 1980 y 21 de Diciembre de 1981, otorgadas ante el notario público de Santiago, don Martín Fuentes Hurtado.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974 y sus modificaciones.
