@@ -1,0 +1,3 @@
+AUTORIZA A CONTRIBUYENTE QUE INDICA PARA QUE OPERE EN LA INTERMEDIACION DE INFORMACION QUE SEÑALA Santiago, 4 de Septiembre de 1995.- Hoy se ha resuelto lo que sigue:
+Núm. 4.308 exenta.- Vistos: Lo dispuesto en el artículo 6°, letra A), N° 1, del Código Tributario, contenido en el artículo 1° del decreto ley N° 830, de 1974; en la Resolución Exenta N° 1.515, publicada en el Diario Oficial de 03 de abril de 1995, la solicitud de autorización respecto de la Intermediación de Documentos Tributarios Electrónicos de 5 de Mayo de 1995, y Considerando: Que, el contribuyente indicado cumple debidamente con las exigencias técnicas necesarias para asegurar, por una parte el debido resguardo y reserva de la información y por otra, la veracidad de ésta.
+Se resuelve:
