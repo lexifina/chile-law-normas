@@ -1,0 +1,1 @@
+Artículo 26º.- Realizado cualquiera de los reconocimientos de una nave o artefacto naval, no podrá efectuarse cambio alguno en la disposición estructural, distribución, las máquinas, el equipo y demás componentes que fueron objeto de la inspección, sin previa autorización de la Autoridad Marítima.

@@ -1,0 +1,1 @@
+Artículo 12º.- En los puertos donde no existan comisiones de inspección de naves y artefactos navales, las inspecciones serán atendidas por la comisión de inspección de naves y artefactos navales que se designe por la Dirección General del Territorio Marítimo y de Marina Mercante, para tal efecto.

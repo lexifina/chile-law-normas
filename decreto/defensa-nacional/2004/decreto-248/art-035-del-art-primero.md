@@ -1,0 +1,1 @@
+Artículo 35º.- En caso que una nave o artefacto naval sea sometida a reparaciones, modificaciones o transformaciones de envergadura, se producirá de pleno derecho la caducidad de sus certificados de seguridad. Para la renovación de éstos, la nave o artefacto naval, deberá ser sometida a los reconocimientos adicionales necesarios para la renovación de sus certificados.

@@ -1,0 +1,2 @@
+Artículo 3º.- Las Autoridades Marítimas nacionales, no autorizarán el zarpe de ninguna nave, mayor o menor, sea nacional o extranjera, mientras no acredite que se encuentra en condiciones de seguridad y de prestar servicio de acuerdo con su clase, porte y tipo.
+Las Autoridades Marítimas, no autorizarán, asimismo, el ejercicio de su actividad a todo artefacto naval, mayor o menor, que no reúna las mismas condiciones anteriores.

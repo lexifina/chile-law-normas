@@ -1,0 +1,1 @@
+Artículo 4º.- Las condiciones exigidas en el artículo anterior, se acreditarán mediante la presentación de los certificados de seguridad pertinentes, de conformidad con los convenios internacionales, de los cuales el país es parte y la legislación y reglamentación marítima nacional.
