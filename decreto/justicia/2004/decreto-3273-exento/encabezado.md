@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION CULTURAL DE LA COMUNA DE GRANEROS"
+Santiago, 7 de octubre de 2004.- Hoy se decretó lo que sigue:
+Núm. 3.273 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo Nº 110, de Justicia, de 1979, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, modificado por decreto supremo de Justicia Nº 679, de 26 de septiembre de 2003, publicado en el Diario Oficial de 13 de febrero de 2004 y en la resolución Nº520, de 1996, modificada por resolución Nº 661, publicada en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República; en el DFL Nº 1-19.704, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, y lo informado por el Gobernador Provincial (S) de Cachapoal, y por el Consejo de Defensa del Estado,
+Decreto:
