@@ -26,7 +26,8 @@ II. ORGANISMOS DEL SECTOR PUBLICO, excluidas las Municipalidades.
 2.10 Creación de programas especiales, dentro de una misma partida o capítulo, con transferencia de recursos; incorporación de mayores ingresos y/o con reducciones de otro programa.
 2.11 Incrementos o reducciones de transferencias del ítem 25.32 o 33.86, según corresponda, aprobadas en la Ley de Presupuestos, con las modificaciones de ingresos y de gastos, que procedan, tanto en la entidad otorgante como en el organismo receptor.
 Las modificaciones a que se refieren las normas 2.1 al 2.11 precedentes, podrán incluir lo dispuesto en la norma 3.10 de este decreto, con excepción de las creaciones de asignaciones identificatorias de estudios y proyectos, de inversión.
-3. Por decretos del Ministerio de Hacienda, que deberá también suscribir el Ministro del ramo correspondiente, se efectuarán:
+3. Sólo por decreto del Ministerio de Hacienda, se
+efectuarán:
 a) TRASPASOS, en Gastos:
 3.1 De subtítulos a subtítulos, o a sus ítem cuando corresponda.
 3.2 Desde ítem de los diferentes subtítulos a otros subtítulos o a sus ítem, según corresponda. En todo caso no se podrán efectuar traspasos desde los ítem del subtítulo 50 cuando las disponibilidades provengan del Aporte Fiscal para el Servicio de la Deuda Pública.
@@ -35,14 +36,13 @@ a) TRASPASOS, en Gastos:
 b) OTRAS MODIFICACIONES:
 3.6 Incrementos de los presupuestos por estimaciones de mayores ingresos o por incorporaciones de ingresos no considerados en el presupuesto inicial.
 3.7 Creación de subtítulos de ingresos e ítem cuando corresponda, de acuerdo al origen de los nuevos ingresos, no considerados en el presupuesto inicial, o con reducción de otros ingresos.
-3.8 Creación de nuevos subtítulos o ítem de gastos
-por reducción de otros subtítulos o ítem y/o por mayores ingresos.
+3.8 Creación de nuevos subtítulos o ítem de gastos por reducción de otros subtítulos o ítem y/o por mayores ingresos.
 3.9 Incrementos y reducciones de ingresos y/o gastos por operaciones de cambio, cuando corresponda.
 3.10 Supresiones o creaciones, de asignaciones identificatorias de estudios e incrementos o reducciones cuando éstas tengan consignadas cantidades; supresiones o creaciones, e incrementos o reducciones, de proyectos de inversión, en los ítem que corresponda de los subtítulos 30 o 31.
 3.11 Reducción de los subtítulos 01, 10 y 11 e ítem 75 y 79 del subtítulo 07, y de ítem de los subtítulos 04 y 08, por menores ingresos y/o disponibilidades y la correspondiente reducción en el gasto pertinente.
 3.12 Ajustes presupuestarios, con reducciones o incrementos, entre subtítulos o ítem de ingresos.
 3.13 Modificaciones de la distribución del aporte fiscal libre entre los diferentes programas del mismo capítulo.
-No obstante, por aplicación de las normas señaladas en las letras a) y b) precedentes, el subtítulo 21 no podrá ser incrementado ni disminuido, debiendo éste regirse en materia de traspasos por la norma 2.7 de este decreto. Asimismo, las disposiciones a que se refieren las letras a) y b) tampoco se aplicarán al subtítulo 90 el cual se regirá por las normas 2.2 y 2.3 señaladas en el presente título.
+No obstante lo dispuesto precedentemente, los decretos que contengan creaciones de asignaciones identificatorias de estudios y proyectos de inversión, a que se refiere la norma 3.10, deberán ser suscritos, además, por el ministro del ramo correspondiente.
 III. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES
 4. Por resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 4.1 Creaciones o supresiones, e incrementos o reducciones de asignaciones identificatorias de estudios del ítem 53 y de proyectos de inversión de los ítem 58, 59, 61 al 73, 79 y 81, de los Programas respectivos.
@@ -68,16 +68,16 @@ En los decretos que se dicten por aplicación de las normas 7.1, 7.2 y 7.3 se in
 b) OTRAS MODIFICACIONES
 7.5 Incorporación de disponibilidades financieras reales al 1º de enero del año 2003 y su distribución presupuestaria o creaciones, cuando proceda.
 7.6 Incrementos de los presupuestos por estimaciones de mayores ingresos o por incorporaciones de ingresos no considerados en el presupuesto inicial.
-7.7 Creación de subtítulos de ingresos, e ítem cuando corresponda, de acuerdo al origen de los nuevos ingresos, no considerados en el presupuesto inicial y su distribución presupuestaria.
-7.8 Creación de nuevos subtítulos o ítem de gastos por reducción de otros subtítulos o ítem y/o por mayores ingresos.
+7.7 Creación de subtítulos de ingresos, e ítem cuando corresponda, de acuerdo al origen de los nuevos ingresos, no considerados en el presupuesto inicial y su distribución presupuestaria. 7.8 Creación de nuevos subtítulos o ítem de gastos por reducción de otros subtítulos o ítem y/o por mayores ingresos.
 7.9 Ajustes presupuestarios, con reducciones o incrementos, entre subtítulos o ítem de ingresos.
 7.10 Creaciones o supresiones, e incrementos o reducciones de asignaciones identificatorias de proyectos de inversión, relativas al ítem de inversión regional correspondiente.
 7.11 Creaciones o supresiones de asignaciones identificatorias de estudios del ítem 53, e incrementos o reducciones, en los casos en que éstas tengan asignadas cantidades.
-VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL 8. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
+VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL
+8. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
 8.1 Incrementos, reducciones y ajustes, de ingresos y gastos.
 VII. DETERMINASE que:
 a) Las normas del presente decreto que se refieren a los ítem comprenden, también, a las asignaciones en que están subdivididos o puedan subdividirse.
-b) Los decretos a que se refieren los Nºs. 1 y 2, de los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
+b) Los decretos a que se refieren los Nºs. 1,2 Y 3 de DTO 1101, los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
 c) Los decretos ministeriales, a que se refieren las disposiciones precedentes, serán firmados con la fórmula "Por orden del Presidente de la República" y necesitarán la visación de la Dirección de Presupuestos.
 d) Los montos a que den lugar las modificaciones presupuestarias deberán incluirse con números enteros, en miles de $ y/o miles de US$, según corresponda.
 e) Las normas sobre traspasos a que se refiere el presente decreto podrán efectuarse, asimismo, por incrementos o reducciones presupuestarias.
