@@ -1,0 +1,3 @@
+PROFESORES CONTRATADOS PARA LOS ESTABLECIMIENTOS DE INSTRUCCION SECUNDARIA.-GRATIFICACION
+Lei núm. 176.-Por cuanto el Congreso Nacional ha prestado su aprobacion al siguiente
+PROYECTO DE LEI:
