@@ -1,0 +1,3 @@
+CREA LA COMUNA-SUBDELEGACION DE EL TABO, EN EL DEPARTAMENTO DE SAN ANTONIO, FIJA SUS LIMITES У ESTABLECE LA CONTRIBUCION ADICIONAL QUE SEÑALA
+Por cuenta el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
