@@ -1,0 +1,3 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 843.- Coelemu, 30 de Junio de 1993.- Vistos: Lo dispuesto por los Arts. 41 y siguientes del Decreto Ley N° 3.063 de 1979 sobre Rentas Municipales, el acuerdo del concejo Comunal de Coelemu de fecha 15 de Junio de 1993 y teniendo presente las facultades que me otorga la Ley N° 18.695, Orgánica Constitucional de Municipalidades, modificada por la Ley N° 19.130 de 1992.
+Considerando: La necesidad de regular anualmente los derechos municipales por concesiones, permisos y servicios, a la actual normativa legal y a las actuales necesidades comunales.
