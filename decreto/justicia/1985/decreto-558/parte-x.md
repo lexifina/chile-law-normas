@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Centenario", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio el instrumento protocolizado bajo el No. 3, con fecha 10 de Enero de 1985, ante el Notario Público de Valparaíso, don Pedro Ravanal Canales y la escritura pública de fecha 29 de Mayo de 1985, otorgada ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
