@@ -1,0 +1,2 @@
+Artículo 2° Transitorio.- El Fondo Nacional de Salud continuará dando curso a los programas médicos a que haya lugar, respecto de los pacientes de casas de reposo inscritas en dicha institución, que se encuentran registradas como tales a la fecha de vigencia del presente decreto en el Fondo Nacional de Salud.
+Para determinar el valor del día-cama de estos pacientes en esos establecimientos, se estará a la prestación señalada en el Código 02-01-003, reducido en un 50%.
