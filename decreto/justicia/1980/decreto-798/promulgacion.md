@@ -1,0 +1,2 @@
+Tómese razón y comuníquese.- Por orden del Presidente de la República, Mónica Madariaga Gutiérrez, Ministro de Justicia.
+Lo que transcribo para su conocimiento. Le saluda atentamente.- Lautaro Téllez Ruiz, Subsecretario de Justicia subrogante.
