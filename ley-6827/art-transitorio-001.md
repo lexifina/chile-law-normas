@@ -1,0 +1,1 @@
+Artículo 1.o. Donde hubiere Jueces de Policía Local en funciones a la fecha de la publicación de la presente ley, éstos continuarán en el desempeño del cargo, sin necesidad de nuevo nombramiento, pero deberán prestar el juramento prevenido en el artículo 7.o.
