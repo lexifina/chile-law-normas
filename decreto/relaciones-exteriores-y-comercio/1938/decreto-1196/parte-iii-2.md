@@ -1,0 +1,3 @@
+Artículo III
+Para su compensación, estos créditos seguirán el orden cronológico de sus depósitos y no podrán ser transferidos sino después de los depósitos hechos hasta esta fecha de los créditos que figuran en la lista llamada de Santiago y en la lista llamada de París y una vez que las transferencias de esas listas hayan terminado de pagarse por la Oficina Francesa de Compensaciones con las retenciones hechas al salitre.
+Se entiende por créditos inscritos en las listas de Santiago y París, aquellos que fueron declarados conforme a las estipulaciones y en los plazos establecidos en el Convenio de Compensaciones de 11 de Noviembre de 1932.
