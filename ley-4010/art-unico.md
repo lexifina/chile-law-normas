@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para conceder el rango, sueldo y prerrogativas de jeneral de brigada para los efectos de su retiro y montepío anual, al actual cirujano-jefe del Servicio Sanitario Militar, coronel asimilado, doctor Luis Abalos.
