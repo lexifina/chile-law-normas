@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese a Intendencia Región del Bío-Bío, Gobernación Provincial de Concepción, Contraloría Regional del Bío-Bío, transcríbase a todas las Direcciones y Departamentos Municipales y archívese.- Alejandro Lagos Vílchez, Alcalde (S).- Sergio Martínez Arriagada, Secretario Municipal (S).
