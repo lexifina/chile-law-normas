@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Figueroa Serrano, Ministro de Relaciones Exteriores.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Luis Maira Aguirre, Ministro de Planificación y Cooperación.- Jorge Arrate Mac Niven, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a US. para su conocimiento.- José Miguel Cruz Sánchez, Director General Administrativo Subrogante.
