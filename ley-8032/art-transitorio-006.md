@@ -1,0 +1,1 @@
+Artículo 6.o A las indemnizaciones a que se refieren los artículos anteriores, se aplicarán las disposiciones especiales que los artículos 7, 8 y 9 de la ley N.o 6,527 establecen para las prescritas en dicha ley.
