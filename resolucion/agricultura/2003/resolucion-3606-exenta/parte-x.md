@@ -1,0 +1,3 @@
+1. Apruébase y llévese a efecto Protocolo para el Tránsito de Fruta Argentina Producida en Area Bajo Programa Oficial de Erradicación de Mosca de los Frutos, de la República Argentina, por Territorio Chileno, suscrito el 9 de diciembre de 2002, entre el Servicio Agrícola y Ganadero de Chile y el Servicio de Sanidad y Calidad Agroalimentaria de Argentina, en los términos que da cuenta el instrumento adjunto que se entiende forma parte integrante de la presente resolución.
+2. Derógase la resolución Nº 3.338 del 15 de noviembre de 1999.
+3. La presente resolución entrará en vigencia después de su publicación en el Diario Oficial.
