@@ -1,0 +1,3 @@
+DECLARA TITULARES EN EL DOMINIO DE LOS CONCENTRADOS DE COBRE QUE SE OBTENGAN EN EL RIO SALADO, ATENDIDAS LAS CIRCUNSTANCIAS QUE SEÑALA
+Por cuanto el Hon. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
