@@ -1,0 +1,2 @@
+Artículo 7°. Los fondos del Bienestar serán depositados en la Cuenta Corriente Subsidiaria de la Cuenta Unica Fiscal del Banco del Estado de Chile y contra ella sólo podrán girar conjuntamente el Jefe de Bienestar y el Jefe de Recursos Humanos.
+En caso de ausencia o impedimento de alguno de los giradores mencionados en el inciso precedente, será reemplazado por el Jefe del Departamento de Administración y Finanzas o el Jefe de Contabilidad, ambos del Servicio Nacional de Geología y Minería.
