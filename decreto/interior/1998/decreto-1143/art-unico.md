@@ -1,0 +1,2 @@
+Artículo único: Concédese, por Gracia, a don René Abdón Rost Farías, Rut. 654.580-7, domiciliado en la comuna de Macul, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al ítem ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
