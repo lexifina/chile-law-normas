@@ -1,0 +1,1 @@
+Artículo 17º: Queda estrictamente prohibido dejar suciedad o desperdicios en la vía pública, ya sea durante el tránsito o en la carga o descarga. Se sancionará tanto al propietario o conductor del vehículo, como al destinatario de la mercadería, si así procediere.
