@@ -1,0 +1,1 @@
+Dado en la Sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los dieciocho días del mes de Julio de mil novecientos cincuenta y ocho. - C. IBAÑEZ C. - Alberto Sepúlveda Contreras.
