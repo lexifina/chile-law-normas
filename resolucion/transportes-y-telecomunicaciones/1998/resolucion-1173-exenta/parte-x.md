@@ -1,0 +1,1 @@
+1º Fíjase a más tardar a las 00:00 hrs. del 30 de marzo de 1999 como nueva fecha de puesta en marcha de la operación de la Planta Clase A2 de la concesión adjudicada a la Sociedad Touring Club Limitada, por resolución exenta 490/98, publicada con fecha 17 de junio de 1998 en el Diario Oficial.
