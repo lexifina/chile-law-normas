@@ -1,0 +1,1 @@
+2. Dispónese la publicación del texto íntegro del presente documento en el Diario Oficial y de un extracto del mismo, en dos oportunidades, dentro de los cinco días siguientes a su entrada en vigencia, en un diario de circulación nacional.

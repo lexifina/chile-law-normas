@@ -1,0 +1,1 @@
+Artículo 32.- Las avenidas, calles y pasajes y, en general, todas las vías públicas del presente Plan Regulador son las actualmente existentes, manteniendo sus actuales anchos entre líneas oficiales, excepto aquellos en que se dispongan expresamente ensanches; y aperturas de nuevas vías proyectadas.

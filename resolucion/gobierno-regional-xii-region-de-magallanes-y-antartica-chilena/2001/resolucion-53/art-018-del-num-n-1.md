@@ -1,0 +1,1 @@
+Artículo 18.- Predios existentes fuera de norma Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación que se emplacen en predios existentes que no cumplan con las normas de superficies y/o frentes prediales mínimos que establece la presente Ordenanza, podrán ser aprobados dándose cumplimiento a las demás normas establecidas para la zona específica.

@@ -1,0 +1,1 @@
+Artículo 10.- Salientes y decoraciones en fachadas Las fachadas de las edificaciones en que coincidan la línea de edificación con la línea oficial deberán dar cumplimiento a lo dispuesto en el Artículo 2.7.1. de la Ordenanza General de Urbanismo y Construcciones, respecto a las salientes y decoraciones.
