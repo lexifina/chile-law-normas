@@ -1,0 +1,4 @@
+Artículo 9: Cierros Exteriores. Tendrán una altura máxima de 2.00 m. rnedidos en todos los puntos del eje del cierre a partir del suelo natural; deberán observar lo dispuesto en la Ordenanza General de Construcciones y Urbanización y tener como mínimo en un 70 % de superficie transparente.
+Los sitios eriazos deberán disponer de un cierro que no sea de carácter provisorio que evite se utilicen como botaderos de basura y escombros y cuyas caracteristicas aprobará la Dirección de Obras Municipales.
+Cuando se consulten cierros en los sitios ya edificados o por edificarse, éstos no podrán ser contrarios a su propósito de dar privacidad y protección, debiendo aprobar sus caracteristicas la Dirección de Obras Municipales.
+Los cierros en esquina deberán formar los ochavos previstos en los artículos 452, 453, 454 y 456 de la Ordenanza General de Construcciones y Urbanización.
