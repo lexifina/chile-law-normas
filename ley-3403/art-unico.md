@@ -1,0 +1,1 @@
+"Artículo único.- Elévase, por gracia, a mil doscientos pesos ($ 1,200) al año la pension de montepío militar de que actualmente disfrutan los menores hijos del teniente-coronel de Ejército, don Rafael de la Rosa."
