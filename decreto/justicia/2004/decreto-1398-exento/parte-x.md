@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Amelia Troncoso", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de noviembre de 2002 y 27 de octubre de 2003, ambas otorgadas en la Notaría Pública de Santiago, de don René Benavente Cash.
