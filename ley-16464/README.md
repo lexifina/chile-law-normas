@@ -1,6 +1,6 @@
 # Ley 16.464: REAJUSTA SUELDOS Y SALARIOS QUE INDICA, MODIFICA LOS D.F.L. Y LAS LEYES QUE SEÑALA, SUPLEMENTA ITEM DE LA LEY DE PRESUPUESTOS VIGENTE, CONDONA VALORES ENTREGADOS A DIFERETES EMPLEADOS, CREA PARQUE METROPOLITANO DE SANTIAGO, FIJA NORMAS SOBRE PREVISION, NORMAS ESTABILIZADORAS DE PRECIOS DE ARTICULOS DE PRIMERA NECESIDAD Y OTRAS MATERIAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28477&idVersion=1980-11-15>
-- Date: 1980-11-15 (LeyChile (BCN), versión «Intermedio» vigente desde el 15 de noviembre de 1980 (1980-11-15))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28477&idVersion=1986-06-30>
+- Date: 1986-06-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de junio de 1986 (1986-06-30))
 - Text layer: html
 - Units: 252
