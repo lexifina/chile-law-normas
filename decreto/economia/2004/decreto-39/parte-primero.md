@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a Lipigas S.A., RUT Nº 96.928.510-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red, en la comuna de Calama, Segunda Región, en la zona definida en el artículo segundo del presente decreto.
