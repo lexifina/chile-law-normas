@@ -1,0 +1,1 @@
+Artículo Segundo: La credencial a que se refieren los documentos que se derogan por el artículo precedente deberá ser restituida al Jefe de la Casa Militar de la Presidencia de la República, dentro del plazo de tercero día contado desde la fecha de vigencia del presente decreto.
