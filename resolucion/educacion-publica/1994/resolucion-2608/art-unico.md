@@ -1,0 +1,1 @@
+Artículo único: Declárase que la Sociedad Chilena del Derecho de Autor (S.C.D.) ha modificado sus Estatutos al tenor de lo previsto en el artículo 93 de la Ley N° 19.166, como consta del Decreto Supremo de Justicia N° 539, de 1994, dentro del plazo legal señalado en el artículo 3° transitorio de dicha ley.
