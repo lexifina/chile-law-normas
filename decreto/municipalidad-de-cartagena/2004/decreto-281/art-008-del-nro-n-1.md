@@ -1,0 +1,1 @@
+Artículo 8º La Secretaría de Planificación Comunal, podrá solicitar en cualquier momento a las instituciones inscritas en el registro, cualquier información relacionada con éste, siendo obligación de la institución entregarla en un plazo no superior a diez días hábiles. En caso de negativa la institución quedará inhabilitada para recibir fondos de la Municipalidad de Cartagena.
