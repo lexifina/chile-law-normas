@@ -1,0 +1,3 @@
+ACEPTA RENUNCIAS Y NOMBRAMIENTOS DEL DIRECTORIO DE LA EMPRESA DE CORREOS DE CHILE, A LAS PERSONAS QUE INDICA
+Santiago, 25 de Mayo de 1994.- Con esta fecha se ha decretado lo que sigue:
+Núm. 171.-
