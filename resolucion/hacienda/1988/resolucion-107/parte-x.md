@@ -1,0 +1,3 @@
+Introdúcense las siguientes modificaciones a la resolución No. 93, de 02 de Julio de 1986, de esta Dirección Nacional, modificada por las resoluciones N°s. 139, del mismo año y No. 69, de 1987:
+1°.- En el inciso primero del artículo 16°, la frase en determinados artículos hasta por el valor aproximado de $ 350.000 (trescientos cincuenta mil pesos)," Sustitúyese por la frase "consistente en dinero y/o artículos, por un valor aproximado entre $ 150.000 y $ 450.000." y
+2°.- En el artículo 18P, la frase "artículos y/o dinero hasta por un valor aproximado de $ 100.000 (cien mil pesos) cada una", se reemplaza por la frase "especies y/o dinero, por montos cada uno, de entre $ 100.000 y $ 200.000."
