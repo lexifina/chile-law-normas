@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de la Familia'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de marzo y 6 de septiembre de 2000, otorgadas en las Notarías Públicas de Buin, de don R. Alfredo Martin Illanes, la primera, y de Santiago, de don René Benavente Cash, la segunda, respectivamente.
