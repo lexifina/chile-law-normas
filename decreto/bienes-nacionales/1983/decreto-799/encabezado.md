@@ -1,0 +1,4 @@
+DESAFECTA DE SU CALIDAD DE TAL PARTE DE TERRENOS QUE CONFORMAN EL PARQUE NACIONAL "JUAN FERNANDEZ" Y LOS DESTINA AL MINISTERIO DE DEFENSA NACIONAL SUBSECRETARIA DE AVIACION
+Núm. 799.-Santiago, 30 de Diciembre de 1983. Vistos: estos antecedentes, lo informado por la División de Bienes Nacionales, por el Ministerio de Agricultura y por la Dirección General de Aeronáutica Civil, en oficios adjuntos; el D.S. N° 103, de 1935, por medio del cual se declaró Parque Nacional a la totalidad de los terrenos que conforman el Archipiélago Juan Fernández;
+Considerando: Que es de imprescindible necesidad para el desarrollo futuro del archipiélago, la ampliación de la pista de aterrizaje existente en la isla Robinson Crusoe, ya que no existe en el lugar otro sector que reúna las condiciones mínimas para construir una nueva pista; y, en virtud de lo dispuesto en los artículos 21° y 56º del D.L. N° 1.939, de 1977,
+Decreto:
