@@ -1,0 +1,3 @@
+MODIFICA CONCESION DE SERVICIO PUBLICO DE REPETIDORA COMUNITARIA A SCHARFSTEIN SOCIEDAD ANONIMA
+Santiago, 9 de Marzo de 1994.- Con esta fecha se ha decretado lo que sigue:
+Núm. 92.-
