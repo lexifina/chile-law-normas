@@ -1,0 +1,1 @@
+Declárase que el Seminario Internacional ''Globalización de los mercados financieros y sus efectos sobre los países de economías emergentes'' organizado por el Instituto Internacional Jacques Maritain en conjunto con la CEPAL, y que se llevará a efecto en Santiago entre los días 29 y 31 de marzo de 1999, cuenta con el Patrocinio del Gobierno
