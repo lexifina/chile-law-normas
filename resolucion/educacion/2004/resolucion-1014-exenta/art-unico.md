@@ -1,0 +1,1 @@
+Artículo único: Delégase, a contar de esta fecha, en doña Clara Budnik Sinay, RUT Nº 3.836.427-8, Directora de Bibliotecas, Archivos y Museos, la participación del Ministro de Educación en el Directorio del Consejo Nacional de la Cultura y las Artes.
