@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR A LA SOCIEDAD "AMIGOS DEL ARBOL" EL TERRENO QUE INDICA, UBICADO EN TEMUCO
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
