@@ -1,0 +1,9 @@
+CONSTITUYE COMITE DE COORDINACION Y SECRETARIA EJECUTIVA DEL PROGRAMA DE DESARROLLO INTEGRAL DE COMUNIDADES INDIGENAS
+Santiago, 3 de agosto de 2001.- Hoy se decretó lo que sigue:
+Núm. 156.- Vistos: Los artículos 32º número 8 y 60º número 7 de la Constitución Política de la República de Chile; los artículos 43º, 45º y 46º del decreto ley Nº 1.263, de 1975, Orgánico de la Administración Financiera del Estado; el artículo 3º de la ley Nº 19.702, de 1 de diciembre de 2000, que aprobó el presupuesto de la nación para el año 2001; el decreto supremo Nº 237, del Ministerio de Hacienda, de 13 de marzo de 2001, y el Contrato de Préstamo Nº 1311/OC-CH, suscrito entre el Estado de Chile y el Banco Interamericano de Desarrollo.
+Considerando:
+a) Que el decreto supremo Nº 237, de 13 de marzo de 2001, del Ministerio de Hacienda, autorizó al Ministro de Hacienda para contratar en representación del Gobierno de Chile un préstamo con el Banco Interamericano de Desarrollo, con objeto de financiar parcialmente el Programa Multifase de Desarrollo Integral de Comunidades Indígenas.
+b) Que el Gobierno de Chile suscribió el Contrato de Préstamo Nº 1311/OC-CH, del Programa Multifase de Desarrollo Integral de Comunidades Indígenas, con el Banco Interamericano de Desarrollo, el 14 de marzo de 2001.
+c) Que el Contralor General de la República refrendó el referido contrato con fecha 18 de abril de 2001, adquiriendo éste plena validez jurídica, en conformidad con la Ley Orgánica de la Administración Financiera del Estado.
+d) Que el citado contrato de préstamo, en la Cláusula 3.02 de sus estipulaciones especiales, así como en las Cláusulas 2.28 y siguientes del Anexo A, señala que la Secretaría Ejecutiva y el Comité de Coordinación del Programa Multifase de Desarrollo Integral de Comunidades Indígenas se deben constituir por decreto supremo,
+D e c r e t o:
