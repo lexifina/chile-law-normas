@@ -1,0 +1,1 @@
+Artículo 1°.- Se otorga un plazo de 5 años desde la publicación en el Diario Oficial del presente Decreto, para que los concesionarios cumplan con la norma acerca de tonos auditivos y anuncios grabados que se establecen en este Plan.
