@@ -1,0 +1,1 @@
+3º Para el año 1998 respecto del cobro del Primer y Segundo Trimestre deberá notificar a los usuarios afectos a este pago hasta el 15 de enero de 1998, extendiéndose hasta el 15 de marzo lo dispuesto en el Art. Nº 25.
