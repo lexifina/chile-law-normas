@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA
+Núm. 1.031 exento.- Santiago, 28 de octubre de 1998.- Visto: lo solicitado por el Instituto Nacional de Normalización en su oficio Nº 13.122-300, de 29 de octubre de 1997; lo informado mediante memorándum 9B Nº 896, de 15 de septiembre de 1998 del Jefe de la División de Salud Ambiental del Ministerio de Salud; lo establecido en el artículo 1º Nº30, del decreto supremo Nº654, de 1994, del Ministerio del Interior; en la Resolución Nº520, de 1996, de la Contraloría General de la República; las atribuciones que me confieren los artículos 4º letra f) y 6º del decreto ley Nº 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
