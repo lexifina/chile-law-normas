@@ -1,0 +1,1 @@
+Los emolumentos del personal del Instituto Nacional de Estadísticas que, según el No. 2 del decreto de Hacienda No. 159, de 1982, deben ajustarse el día 22 de cada mes, en lo que se refiere al mes Abril de 1992, lo serán el día 16 de dicho mes.
