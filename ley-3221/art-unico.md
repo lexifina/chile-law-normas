@@ -1,0 +1,1 @@
+ARTICULO UNICO. Los bonos hipotecarios de la Caja Nacional de Ahorros i de la Caja de Ahorros de Santiago i los que estas instituciones adquieran para sí con los depósitos del público, estarán exentos del pago de las contribuciones establecidas por la lei número 3,091, de 13 de Abril de 1916.
