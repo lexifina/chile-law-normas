@@ -1,0 +1,1 @@
+Artículo 2°.- El Instituto de Desarrollo Agropecuario tendrá por objeto promover el desarrollo económico y tecnológico de los pequeños productores agrícolas, contribuyendo a elevar su capacidad empresarial, optimizar el uso de los recursos productivos y su integración al proceso de desarrollo rural.
