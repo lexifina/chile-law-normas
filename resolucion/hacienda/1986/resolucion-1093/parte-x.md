@@ -1,0 +1,1 @@
+Prorrógase hasta el 01 de Agosto de 1986 la vigencia de lo dispuesto en la Resolución No. 652, de 25.02.86, que estableció la declaración jurada de timbraje, formulario 3230, para que los contribuyentes soliciten el timbraje de documentos y libros señalados en la parte considerativa de esta resolución.
