@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría General de la República y publíquese en el Diario Oficial.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno.- Hugo Castro Jiménez, Contraalmirante, Ministro de Educación Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- René del Villar L., Subsecretario de Educación Pública.
