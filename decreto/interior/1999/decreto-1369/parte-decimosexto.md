@@ -1,0 +1,1 @@
+Artículo décimo sexto: La ejecución de los programas y de los proyectos aprobados será precedida de la suscripción de los respectivos Convenios y de la dictación de los actos administrativos sancionatorios procedentes por los Intendentes Regionales correspondientes, quienes firmarán dichos actos bajo la fórmula ''Por orden del Presidente de la República''.
