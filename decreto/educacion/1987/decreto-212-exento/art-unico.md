@@ -1,0 +1,1 @@
+Artículo único: Prorrógase por los años escolares 1988 y 1989, la vigencia de los decretos supremos de Educación N° 187, de 1974 que aprueba programas de estudio para el nivel de transición y exento N° 100, de 1981 que aprueba programas de estudio para el nivel medio y el primer nivel de transición de la Educación Parvularia.
