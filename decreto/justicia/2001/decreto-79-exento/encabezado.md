@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA Y EXIME DE USO DE DISCO FISCAL DISTINTIVO
+Santiago, 12 de marzo de 2001.- Hoy se decretó lo que sigue:
+Núm. 79 exento.- Vistos: Lo dispuesto en los artículos 1º, 2º y 3º del decreto ley Nº 799, de 1974, modificado por el decreto con fuerza de ley Nº 12-2345, de 1979, del Ministerio del Interior; la resolución Nº 520, de 1996, de la Contraloría General de la República, modificada por resolución Nº 488, de 1997, del mismo órgano contralor; el decreto Nº 19, de 22 de enero de 2001, del Ministerio Secretaría General de la Presidencia y el oficio ordinario Nº 5/78, de 31 de enero de 2001, del Servicio Nacional de Menores,
+Considerando: Que por la naturaleza especial de las funciones que realiza el Servicio Nacional de Menores, se requiere de trabajos especiales en forma urgente, visitando Centros de Atención de Menores en Santiago y Regiones, sin sujeción a horario y también durante días inhábiles, además, de ser necesario que no porte el disco distintivo fiscal el vehículo asignado a esos efectos.
+D e c r e t o:
