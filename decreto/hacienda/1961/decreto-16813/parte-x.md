@@ -1,0 +1,1 @@
+Fíjase en un ocho por ciento (8%) el reajuste de los avalúos de los bienes raíces urbanos y rurales, no agrícolas, y de líneas, postaciones y cañerías, para el año 1962, para todas las comunas del país.
