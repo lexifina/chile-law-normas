@@ -1,0 +1,1 @@
+Artículo U.- El reajuste contemplado en el artículo T será de cargo del Fondo de Revalorización de Pensiones, de las Cajas de Previsión o del Fisco, según corresponda, de acuerdo con la legislación actualmente vigente.
