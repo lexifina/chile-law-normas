@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar Social del Personal de Aldeas Infantiles SOS Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de septiembre de 1996, 13 de mayo y 8 de agosto de 1997, todas otorgadas ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
