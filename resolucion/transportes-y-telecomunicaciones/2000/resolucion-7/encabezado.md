@@ -1,4 +1,5 @@
 MODIFICA LA METODOLOGIA DE REAJUSTABILIDAD DE TARIFAS PARA LOS SERVICIOS DE LOCOMOCION COLECTIVA LICITADOS 1998 Y 1998-II
+(Resolución)
 Núm. 7.- Santiago, 28 de enero de 2000.- Vistos: Lo dispuesto en el artículo 3º de la ley Nº 18.696, modificado por la ley Nº 19.011; lo dispuesto en el punto 2.9.5 de las Bases de Licitación Pública para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros, Mediante Buses en Vías de la Ciudad de Santiago, 1998, denominada ''Licitación de Vías 1998'', convocada por la resolución Nº 2.045/97; lo dispuesto en el punto 2.9.5 de las Bases de Licitación Pública para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros, Mediante Buses en Vías de la Ciudad de Santiago, 1998-II, denominada ''Licitación de Vías 1998-II'', convocada por la resolución Nº 558/98, y
 Considerando:
 1.- Lo dispuesto en la cláusula 8ª de los contratos ad referéndum suscritos entre los concesionarios de servicios de los procesos 1998 y 1998-II y el Ministerio de Transportes y Telecomunicaciones.
