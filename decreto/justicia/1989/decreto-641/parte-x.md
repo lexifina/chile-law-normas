@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Asociación de Jubilados y Montepíos de la Marina Mercante Nacional", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por Decreto Supremo No.
+3.922 de fecha 24 de octubre de 1941, en los términos de que dan testimonio las escrituras públicas de fechas 9 de diciembre de 1986, 29 de julio y 27 de septiembre de 1988 y 14 de marzo y 9 de mayo de 1989, otorgadas ante el Notario Público de Valparaíso, don Manuel Jordán López.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, en lo sucesivo la entidad se denominará "Asociación de Jubilados y Montepiadas de la Marina Mercante Nacional".
