@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO, DECLARA INTERNACIONAL Y HABILITA RECINTO FERIAL A LA EXPOSICION "TERCER SALON NAUTICO"
+Núm. 109 exento.- Santiago, 26 de junio de 1996.- Vistos: la solicitud del Presidente de la Asociación Gremial de Fabricantes de Embarcaciones, Equipos y Elementos Náuticos, "Nauticom A.G.", de 18 de junio de 1996, y sus antecedentes, lo dispuesto en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994, en el Oficio Ord. N° 1.580, de 1996, del Servicio de Impuestos Internos, relativo a los efectos de la Ley N° 11.534, y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
