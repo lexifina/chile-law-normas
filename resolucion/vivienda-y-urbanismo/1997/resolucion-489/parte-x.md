@@ -1,0 +1,1 @@
+Modifícase la Resolución Nº 156 (V. y U.), de 1997, en el sentido de reemplazar en su parte resolutiva la expresión "de 146 Unidades de Fomento en la comuna de Illapel", por la locución "de 161 Unidades de Fomento en la comuna de Illapel".
