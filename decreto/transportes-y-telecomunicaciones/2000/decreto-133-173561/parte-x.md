@@ -1,0 +1,1 @@
+1. Desígnase a contar del 12 de junio de 2000, a don Alberto Arenas de Mesa, RUT 8.718.414-5, como Director de la Empresa de los Ferrocarriles del Estado quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
