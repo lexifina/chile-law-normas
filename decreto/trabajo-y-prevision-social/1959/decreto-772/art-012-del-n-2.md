@@ -1,0 +1,2 @@
+Artículo 12.o El precio de las casas que venda el Servicio de Seguro Social a sus imponentes será el equivalente al valor de reposición de las mismas a la fecha de la venta. Este valor será determinado por la Corporación de la Vivienda.
+Si el acuerdo de venta que tome el Consejo se refiere a propiedades cuyos títulos no estén en condiciones que permitan la tradición del bien raíz de que se trata, se otorgará al asegurado favorecido promesa de venta del inmueble.

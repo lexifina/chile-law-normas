@@ -1,0 +1,1 @@
+Artículo 20.o Los deudores hipotecarios por compra de las viviendas a que se refiere este reglamento deberán acogerse a los seguros de incendio y desgravamen a que se refiere el artículo 89.o del decreto con fuerza de ley N.o 2, de 1959. El seguro de desgravamen será obligatorio sólo para los menores de 42 años.

@@ -1,0 +1,2 @@
+Artículo 13.o Los gastos de escritura, impuestos y de inscripción en el Conservador de Bienes Raíces serán de exclusivo cargo del imponente, pero serán pagados por el Servicio de Seguro Social.
+El interesado deberá reintegrar estas cantidades a la Institución en doce mensualidades iguales, junto con el respectivo dividendo, a contar de la fecha en que se le comunique el acuerdo de venia de la propiedad.

@@ -1,0 +1,1 @@
+Artículo 31.o El Director General estará facultado para autorizar permutas y traslados, formulados por imponentes a quienes se les hayan asignado viviendas de propiedad del Servicio, previa calificación de sus respectivos antecedentes.

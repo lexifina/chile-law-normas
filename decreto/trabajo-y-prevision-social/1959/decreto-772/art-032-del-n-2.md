@@ -1,0 +1,1 @@
+Artículo 32.o Los saldos de precios de las ventas a que se refiere este Reglamento y los dividendos correspondientes se reajustarán en la misma forma y condiciones que se establecen en el artículo 77.o del decreto con fuerza de ley N.o 2, de 1959.

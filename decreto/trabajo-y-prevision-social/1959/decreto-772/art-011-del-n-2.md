@@ -1,0 +1,1 @@
+Artículo 11.o Para tener derecho a adquirir una casa, el asegurado y su grupo familiar deberán haber percibido un salario imponible determinado como lo establece el artículo anterior de una cuantía tal que su 35 % sea suficiente para cubrir el monto del interés y de la amortización le la deuda, más el seguro de desgravamen que corresponda.
