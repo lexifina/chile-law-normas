@@ -1,0 +1,1 @@
+Modifícase el decreto de Hacienda Nº 836, de 1988, en el sentido de nombrar a don Eduardo Gazitúa Harmse, en calidad de suplente, en representación de los exportadores no tradicionales, en reemplazo de don René Benavides del Villar.
