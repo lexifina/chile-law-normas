@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio para el Desarrollo de Actividades Técnico Científicas en Salud, suscrito por los Gobiernos de Chile y del Ecuador con la Organización Panamericana de la Salud/Organización Mundial de la Salud el 28 de mayo de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
