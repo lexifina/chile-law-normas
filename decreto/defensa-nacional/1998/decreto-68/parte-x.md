@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro del Interior, don Raúl Troncoso Castillo, por el período comprendido entre el 20 y el 27 de septiembre de 1998, ambas fechas inclusive.
