@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Salares", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de octubre de 2001 y 5 de diciembre de 2003, otorgadas en las Notarías Públicas de Antofagasta, de don Julio Alejandro Abasolo Aravena, la primera y de Santiago, de don Sergio Rodríguez Garcés, la segunda.
