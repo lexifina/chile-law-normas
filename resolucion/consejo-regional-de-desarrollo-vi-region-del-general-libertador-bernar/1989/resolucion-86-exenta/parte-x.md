@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de Quinta de Tilcoco, grado 7 de la Escala Unica Municipal, a don Héctor Rodrigo Valenzuela Sandoval. La persona designada por razones de buen servicio deberá asumir sus funciones el día 18 de octubre de 1989.
