@@ -1,0 +1,1 @@
+Modifíquese la fecha de fiscalización del cumplimiento en la vía pública de la obligación de los taxis de portar las Placas Patentes de color naranja o amarillo, según corresponda, estipulada en la resolución exenta Nº 73/2000 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, para el 31 de mayo de 2001.
