@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Eduardo Báez Faúndez, Subsecretario de Telecomunicaciones Subrogante. Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Ricardo Pereira Vega, Jefe División Concesiones.
