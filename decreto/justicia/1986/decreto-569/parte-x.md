@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Corporación de Capacitación Ocupacional y Desarrollo Laboral de la Industria Metalúrgica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+1.030 de fecha 22 de agosto de 1977, en los términos de que da testimonio la escritura pública de fecha 11 de octubre de 1985, otorgada ante el Notario Público de Santiago, don Eduardo Avello Arellano.
