@@ -1,0 +1,1 @@
+SEPTIMO: Los afectados tendrán el plazo de 10 días corridos y fatales para pagar lo adeudado o, en su defecto, acogerse a Convenios de Pago, en virtud de lo dispuesto en el artículo décimo primero de esta Ordenanza.

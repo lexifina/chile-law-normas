@@ -1,0 +1,1 @@
+DECIMO SEPTIMO: En caso de incumplimiento en el pago de una o más cuotas pactadas, éste se resolverá ipso-facto sin forma de juicio, haciéndose exigible la totalidad del saldo adeudado como si fuese plazo vencido y efectuándose la denuncia correspondiente al Juzgado de Policía Local pertinente.

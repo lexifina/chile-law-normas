@@ -1,0 +1,1 @@
+DECIMO: dos Departamentos Municipales exigirán el pago de atribuciones, patentes, permisos o derechos morosos, que obren en su poder, cuando los interesados se patenten a cancelar el último período respectivamente. En caso que el deudor no pudiese pagar toda su deuda morosa, deberá acogerse a Convenio.
