@@ -1,0 +1,1 @@
+Vigésimo cuarto: Si la Entidad Auditora deseare presentar su renuncia voluntaria al Programa, deberá solicitarlo formalmente por escrito, a través de carta certificada dirigida al Director Nacional de Pesca, con a lo menos 90 días de anticipación a la vigencia de dicha renuncia.
