@@ -1,8 +1,5 @@
-ARTICULO 24 .- Los anchos de las vías se han establecido de acuerdo a los conceptos siguientes: Las avenidas, calles y en general todas las vías públicas del Plan Regulador Comunal de Santiago, son las actualmente existentes, manteniendo su ancho entre líneas oficiales, salvo aquellos casos en que se dispongan ensanches o apertura de nuevas vías.
-Los pasajes, tanto públicos como privados, deberán cumplir con el ancho mínimo establecido en el Artículo 2.3.2. de la Ordenanza General de Urbanismo y Construcciones, a excepción de los existentes, los cuales si se reconstruyeran deberán cumplir con el ancho mínimo señalado.
-Los perfiles geométricos viales, así como el ancho de las calzadas, el diseño de empalmes e intersecciones, serán definidos en los respectivos proyectos de loteo o urbanización, planes seccionales o proyectos específicos de vialidad elaborados por la Dirección de Obras Municipales.
-Los anchos mínimos entre líneas oficiales de las vías intercomunales y vías comunales, son los indicados en los cuadros siguientes:
-I. Listado de Ancho de Vías Intercomunales; y
-II. Listado de Ancho de Vías Comunales.
-VER DIARIO OFICIAL DE 24.02.1995.
-PAGINAS 6 A 15.
+ARTICULO 24
+En los casos de agrupamiento de tipo continuo, las nuevas edificaciones deberán constituir un cuerpo edificado paralelo a la calle, el cual tendrá una profundidad máxima y mínima, de acuerdo a lo establecido para cada zona o sector.
+La Dirección de Obras Municipales podrá admitir una variación de hasta un 10% en la profundidad máxima y mínima del cuerpo edificado paralelo a la calle, para cualquier tipo de uso. Lo anterior siempre y cuando no supere el coeficiente máximo de ocupación de suelo respectivo, ni el coeficiente máximo de constructibilidad.
+Adicionalmente a dicho cuerpo edificado paralelo a la calle, se podrán consultar cuerpos edificados paralelos al volumen que enfrenta la calle y/o alas laterales o centrales continuas respecto de dicho volumen.
+Tanto el cuerpo edificado paralelo a la calle como los cuerpos posteriores antes indicados, deberán ceñirse a las alturas máximas y mínimas definidas para los volúmenes respectivos, de acuerdo a lo establecido para cada zona.
