@@ -1,1 +1,0 @@
-Artículos transitorios (Arts. 1-3) Artículo 2°- Las normas contenidas en los artículos 47 y 48 de la presente ley no se aplicarán respecto de los inventarios que se hayan efectuado con anterioridad a la fecha de su vigencia.
