@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Hebrón'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de abril de 1998 y 22 de septiembre de 1999, otorgadas ante los Notarios Públicos de Santa Juana, don Aníbal Gonzalo Serrano del Solar, la primera, y de Penco, don Ramón Alexis García Odgers, Suplente de don Ramón García Carrasco, la segunda, respectivamente.
