@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyase el numeral 2) artículo 1° del Decreto Exento N° 213, de 27 de Diciembre de 1994, del Ministerio de Economía, Fomento y Reconstrucción, por el siguiente:
+"2) 10.600 toneladas para ser extraídas entre el 1 de enero y el 31 de diciembre de 1995, ambas fechas inclusive, por la flota artesanal, en el área comprendida entre el límite norte de la IV Región y el paralelo 41°28,6' L.S., desde las líneas de base normales, hasta el límite Oeste establecido para la unidad de pesquería de esta especie".
