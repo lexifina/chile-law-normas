@@ -1,0 +1,3 @@
+1°.- Desígnase a contar desde el 01 de agosto de 1987, a don Guillermo Canales Pastuszvk von Poetsch, R.U.T. No. 7.040.693-4, en el cargo de Secretario Regional Ministerial de Minería de la III Región Atacama Nivel III, Grado 4°, de la E.U.S. del Escalafón Directivos Superiores de la Secretaría y Administración General del Ministerio de Minería, con sede en la ciudad de Copiapó.
+2°.- Impútese el gasto correspondiente al subtítulo 21, Item 01, asig. 001, del presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
+3°.- El funcionario antes individualizado deberá rendir fianza en el cumplimiento de sus funciones, y asumirá su cargo en la fecha indicada, sin esperar la total tramitación del presente decreto.
