@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Jorge A. Tapia Valdés, Intendente Regional de Tarapacá.- Rosa Amelia Theoduloz Dell'Aquila, Abogado, Intendencia Regional de Tarapacá.
