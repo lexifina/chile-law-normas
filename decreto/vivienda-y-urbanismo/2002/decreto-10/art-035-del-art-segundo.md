@@ -1,0 +1,1 @@
+Artículo 35.- Mediante resoluciones del Ministro de Vivienda y Urbanismo, publicadas en el Diario Oficial, se señalarán todas aquellas operaciones o actos que sean necesarios para la aplicación práctica del presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 22.- Los laboratorios deberán enviar mensualmente al Serviu respectivo, copia de todos los certificados de ensayos realizados en obras contratadas por dicho Serviu, correlativos y con firma en original.

@@ -1,0 +1,1 @@
+Artículo 9º.- Los costos de todos los antecedentes, documentos, informes, certificados, ensayos, inspecciones y, en general, de cualquier trámite que sea necesario realizar para los efectos del presente Reglamento, serán de cuenta y de cargo exclusivo del laboratorio.
