@@ -1,0 +1,1 @@
+- Ramón Carnicer entre Martínez de Aldunate y Lastarria.- José Urbano Peralta, Secretario Regional Ministerial de Transportes y Telecomunicaciones XII Región.
