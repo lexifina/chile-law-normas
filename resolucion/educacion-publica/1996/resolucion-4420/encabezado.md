@@ -1,0 +1,2 @@
+DETERMINA FUNCIONARIO A CARGO DE FUNCIONES QUE SEÑALA
+Núm. 4.420 exenta.- Santiago, 5 de junio de 1996.- Visto: Lo dispuesto en los Decretos Supremos de Educación N°s. 579, de 1974; 533, de 1977; 3.672, de 1980; 7.723, de 1981; 993, de 1986 y Exentos N°s. 146, de 1988 y 651, de 1995; Resoluciones N°s. 1.276, de 1988 y 1.480, de 1985; en el artículo 7° de la Ley N° 18.956, y en el artículo 43 de la Ley N° 18.575, Orgánica Constitucional de Bases de la Administración del Estado, Resuelvo:
