@@ -1,1 +1,0 @@
-ART. 33 Ocurrido un accidente, la DGAC suspenderá de inmediato las respectivas Licencias Aeronáuticas a la tripulación afectada, manteniéndose esta condición hasta que dicha autoridad lo estime necesario. Podrá adoptar igual medida en aquellos incidentes de aviación que lo ameriten.

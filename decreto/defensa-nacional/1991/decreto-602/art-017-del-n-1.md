@@ -1,1 +1,0 @@
-ART. 17 La organización y materialización de una investigación de accidente, de aeronaves de masa máxima superior a 5.700 Kg, estará a cargo de una Comisión nombrada por Resolución del Director General de Aeronáutica Civil, la que estará compuesta por un conjunto multidisciplinario de especialistas necesarios a los efectos de la investigación.
