@@ -1,0 +1,5 @@
+Artículo 6.1.13. Las construcciones que originalmente no se acogieron a la Ley de Propiedad Horizontal, podrán hacerlo con posterioridad, siempre que cumplan las siguientes condiciones mínimas:
+1. Que al momento de acogerse, la estructura del edificio concuerde con los planos originales y/o sus modificaciones, debidamente aprobados.
+2. Que se acredite, mediante los certificados que deberán extender los servicios competentes, el buen estado y correcto funcionamiento de los servicios de agua potable, alcantarillado, electricidad, gas, y ascensores cuando proceda.
+3. Que la estructura del edificio se encuentre en buen estado de conservación y que tenga las características mínimas de resistencia al fuego que fija el Título 4 Capítulo 3 de esta Ordenanza, en sus partes estructurales y demás elementos de construcción indicados en la tabla del artículo 4.3.3. de esta Ordenanza.
+4. Que disponga de escaleras de hormigón armado de un ancho mínimo de 1,20 m, si su construcción se hubiere iniciado con posterioridad al 14 de Diciembre de 1977.

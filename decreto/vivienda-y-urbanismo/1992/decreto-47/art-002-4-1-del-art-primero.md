@@ -1,0 +1,1 @@
+Artículo 2.4.1. Los edificios que se construyan, estén o no destinados a acogerse a la Ley de Propiedad Horizontal, deberán proyectarse con una dotación mínima de estacionamientos de acuerdo a lo que fije el instrumento de planificación territorial respectivo.

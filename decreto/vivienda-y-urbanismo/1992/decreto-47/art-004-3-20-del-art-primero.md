@@ -1,0 +1,1 @@
+Artículo 4.3.20. Los edificios de 7 o más pisos deberán contar con acceso desde la vía pública hasta la base de dichos edificios, tanto para ambulancias como también para carros bomba y/o de escalas, el que tendrá una resistencia adecuada y un ancho suficiente para permitir el paso expedito de los mismos.

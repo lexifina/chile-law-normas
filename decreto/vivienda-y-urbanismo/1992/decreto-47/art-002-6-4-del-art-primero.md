@@ -1,0 +1,1 @@
+Artículo 2.6.4. Las normas de los Planes Reguladores Comunales relativas a agrupamiento de las edificaciones, coeficientes de constructibilidad, alturas máximas y mínimas y tamaño de los predios, podrán variarse cuando los proyectos tengan la calidad de Conjuntos Armónicos.

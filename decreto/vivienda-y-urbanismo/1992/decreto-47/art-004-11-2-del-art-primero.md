@@ -1,0 +1,1 @@
+Artículo 4.11.2. Las secciones de un edificio de estacionamiento destinadas a centro de reparación automotor o a estación de servicio automotor, deben estar separadas del resto del edificio o en recintos rodeados de muros cortafuego.

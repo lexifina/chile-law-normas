@@ -1,0 +1,1 @@
+Artículo 5.7.16. Las fundaciones de maquinarias que produzcan vibraciones deberán construirse aisladas, de tal manera que se evite la transmisión de las vibraciones al edificio o construcciones vecinas.

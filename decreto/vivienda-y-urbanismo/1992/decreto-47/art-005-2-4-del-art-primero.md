@@ -1,0 +1,1 @@
+Artículo 5.2.4. Los inspectores municipales podrán disponer que se suspenda la ejecución de cualquier parte de una obra, cuando adviertan defectos graves que comprometan la seguridad o salubridad del edificio o que constituyan peligro para el vecindario.
