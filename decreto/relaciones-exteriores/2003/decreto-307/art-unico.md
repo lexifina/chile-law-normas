@@ -1,0 +1,1 @@
+Artículo único: Apruébase la Medida de Conservación 42-01 (2003), adoptada por la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos y su Anexo 42 - 01/A; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
