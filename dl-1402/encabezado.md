@@ -1,0 +1,3 @@
+CREA JUZGADOS DE LETRAS EN LOS DEPARTAMENTOS DE SAN BERNARDO, VALPARAISO (VILLA ALEMANA) Y DE MENORES, EN COPIAPO
+Santiago, 9 de Abril de 1976.- Hoy se decretó lo que sigue:
+Núm. 1.402.- Vistos, lo dispuesto en los decretos leyes N.os 128 y 249, de 1973, y 527, de 1974; lo informado por la Excma. Corte Suprema, y teniendo presente la necesidad de crear nuevos Tribunales que hagan posible extender la acción judicial a la mayor parte del territorio naciónal, especialmente a aquellos puntos donde existe un mayor crecimiento demográfico, la Junta de Gobierno ha acordado dictar el siguiente Decreto ley:
