@@ -1,0 +1,1 @@
+Art. 68°.- No podrán ser simultáneamente empleados de una misma Aduana o de una misma oficina, personas ligadas por matrimonio, por parentesco de consanguinidad hasta el 3er. grado inclusive, de afinidad, hasta el 2° grado, o adopción, cuando entre ellos haya relaciones directas de superior a inferior.
