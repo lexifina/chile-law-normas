@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA A FUNCIONARIO QUE INDICA Santiago, 12 de abril de 1994.- Hoy se decretó lo que sigue:
+Núm. 176.- Visto: Lo dispuesto en la Ley N° 18.989; orgánica del Ministerio de Planificación y Cooperación; y las facultades que me concede el artículo 32 de la Constitución Política de la República.
+Decreto
