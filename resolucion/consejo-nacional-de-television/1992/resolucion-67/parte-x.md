@@ -1,0 +1,2 @@
+1. Déjese sin efecto la Resolución No. 58, de 05 de Junio de 1992, sin tramitar.
+2.- Modifícase la concesión de radiodifusión televisiva en la banda UHF, otorgada a Red de Televisión Universidad del Norte S.A., para la ciudad de La Serena, IV Región, mediante Resolución No. 14, de 1991, en el sentido de ampliar por 6 meses el inicio de servicio, contado desde el 15 de Mayo de 1992 fecha de vencimiento de acuerdo a la Resolución original.
