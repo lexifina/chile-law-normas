@@ -1,0 +1,1 @@
+Artículo 8 El conocimiento de las denuncias por infracciones a esta Ordenanza, corresponderá a los Juzgados de Policía Local o del Crimen competente según corresponda, existiendo acción pública para denunciar.
