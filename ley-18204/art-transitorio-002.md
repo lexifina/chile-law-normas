@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- El plazo de enajenación de los bienes que las instituciones financieras hayan recibido o reciban en pago, se les hayan adjudicado o adjudiquen al 31 de Diciembre de 1984, podrá prorrogarse hasta por dos años, por resolución del Superintendente de Bancos e Instituciones Financieras.
