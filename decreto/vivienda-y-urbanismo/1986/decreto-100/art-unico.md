@@ -1,0 +1,2 @@
+Artículo único.- Modificase el Titulo II del DS N° 92 (V. y U.), de 1984, en el sentido de sustituir en el inciso primero de su artículo 48 el vocablo "expresado en Unidades de Fomento", por la locución "expresado en Unidades de Fomento o en Indice de Valor Promedio".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
