@@ -1,0 +1,2 @@
+Renuévase a contar desde el 03 de febrero de 1987, por un período de tres (3) años, la designación como miembro del Consejo de Estado de don Miguel Schweitzer Speisky, en su calidad de ex Ministro de Estado, designado por Decreto Supremo de Justicia No. 78, de 19 de enero de 1984.
+Declárase, asimismo, que don Miguel Schweitzer Speisky, continuará ejerciendo las funciones de Presidente del Consejo de Estado.
