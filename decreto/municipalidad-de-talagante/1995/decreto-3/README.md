@@ -1,6 +1,6 @@
 # Decreto 3 de 1995, Municipalidad de Talagante: ORDENANZA SOBRE TARIFAS DEL SERVICIO DE ASEO DOMICILIARIO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=2026&idVersion=1995-12-30>
-- Date: 1995-12-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de diciembre de 1995 (1995-12-30); publicada en el Diario Oficial el 30 de diciembre de 1995, promulgada el 22 de diciembre de 1995)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=2026&idVersion=1998-12-31>
+- Date: 1998-12-31 (LeyChile (BCN), versión «Última Versión» vigente desde el 31 de diciembre de 1998 (1998-12-31))
 - Text layer: html
 - Units: 1
