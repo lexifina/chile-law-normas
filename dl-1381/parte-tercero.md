@@ -1,0 +1,1 @@
+Artículo tercero.- Las partes de común acuerdo establecerán el procedimiento de valorización de los créditos hipotecarios que se darán en pago, y el Banco Central de Chile los recibirá como mínimo a una tasa del 5% real anual.
