@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS (Arts. 1-2) ARTICULO 1°.- Facúltase a la Municipalidad de San Miguel, para seguir financiando hasta el 31 de Diciembre de 1987 y después de establecida la Municipalidad de San Joaquín, todos o algunos de los servicios y consumos de esta última.
