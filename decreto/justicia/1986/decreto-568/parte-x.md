@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo Industrial B-N° 129 de San Bernardo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 74, con fecha 27 de mayo de 1985, ante el Notario Público de San Bernardo, doña Lylian Jacques Parraguez.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
