@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Unión de Profesores Jubilados de Chillán", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de mayo de 1998, 14 de junio y 23 de septiembre de 1999, otorgadas ante los Notarios Públicos de Chillán, don Guillermo Vega Varas, la primera, y don Manuel Bravo Bravo, las dos últimas.
