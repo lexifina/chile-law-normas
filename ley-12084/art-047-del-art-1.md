@@ -1,0 +1,1 @@
+Artículo 47. En los casos de clausura, el infractor deberá pagar a sus dependientes las remuneraciones correspondientes mientras dure tal sanción. No tendrán este derecho los dependientes que hubieren hecho incurrir al contribuyente en la sanción de clausura.

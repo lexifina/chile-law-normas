@@ -1,0 +1,1 @@
+ARTICULO 8.o No están afectos al gravamen establecido en el artículo 11.o de la presente ley los vehículos que se importen durante el presente año en base a autorizaciones de importación otorgadas por el Consejo Nacional de Comercio Exterior en retorno de exportaciones de azufre.

@@ -1,0 +1,1 @@
+Artículo 62. Las resoluciones que expida el Director General de Impuestos Internos ordenando la clausura de un establecimiento comercial por incurrir nuevamente en las infracciones de no cargar separadamente una suma igual al monto del impuesto o no otorgar las facturas o boletas en conformidad a los artículos 23 y 24 de la presente ley, serán inapelables.

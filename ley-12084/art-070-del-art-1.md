@@ -1,0 +1,1 @@
+Artículo 70. En el artículo 37 del mismo decreto N.o 2,772, substitúyese la frase: "Los comerciantes, industriales y agricultores" por "Los contribuyentes" y la expresión "Artículo 5.o" por "Artículo 7.o".
