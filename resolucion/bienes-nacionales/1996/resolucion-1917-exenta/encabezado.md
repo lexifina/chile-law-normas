@@ -1,0 +1,7 @@
+DELEGA ATRIBUCIONES DEL D.L. N° 2.695, DE 1979, EN LOS SECRETARIOS REGIONALES MINISTERIALES Y JEFES DE OFICINAS PROVINCIALES DE BIENES NACIONALES
+Núm. 1.917 exenta.- Santiago, 5 de Noviembre de 1996.- Vistos y teniendo presente: lo dispuesto en el Art 32° del D.L. N° 2.695, de 1979 y su Reglamento, contenido en el D.S. N° 541, de 1996, de este Ministerio; en los Arts. 4° y 14° del D.L. N° 3.274 y su Reglamento;
+C o n s i d e r a n d o:
+1) Que, por D.S. N° 541, de fecha 17 de octubre de 1996, fue derogado el D.S. N° 562, de fecha 6 de septiembre de 1979, del ex Ministerio de Tierras y Colonización, y todas las demás disposiciones complementarias o relativas a él;
+2) Que, la aplicación de las normas sobre regularización de la posesión de la pequeña propiedad raíz, corresponde al Ministerio de Bienes Nacionales, pudiendo delegar atribuciones en los Secretarios Regionales Ministeriales, jefes de Oficinas Provinciales de Bienes Nacionales o abogados de su dependencia, mediante resolución fundada, exenta del trámite de toma de razón;
+3) Que, es de suma urgencia proceder a la continuación de los proyectos de regularización de la posesión en actual ejecución, financiados a través de los F.N.D.R. respectivos, Fondos Sectoriales u otras fuentes de financiamiento, con el fin de poder terminar en un plazo breve con la limitante para el desarrollo, constituida por la falta de títulos de dominio debidamente legalizados,
+R e s u e l v o:
