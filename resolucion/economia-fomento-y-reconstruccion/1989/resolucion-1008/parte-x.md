@@ -1,6 +1,0 @@
-Por Resolución No. 1.008 de 09 de Agosto de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Carlos Piderit Schleyer, R.U.T. No. 6.356.986-0 domiciliado en Iquique, para iniciar actividades pesqueras, en orden a operar la embarcación en construcción, en el litoral de las Regiones que a continuación se indica, donde podrá extraer los siguientes recursos hidrobiológicos:
-a) Con cerco, entre la III a VII Región: Sardina, Sardina común, Jurel, Caballa y Anchoveta.
-b) Con cerco, entre la I a V Región: Machuelo o tritre y agujilla.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
-Se deniega la autorización para extraer en el litoral de las Regiones I, II y VIII, los recursos hidrobiológicos: Anchoa, jurel, caballa, sardina y sardina común, de conformidad a lo dispuesto en el Decreto No. 436, de 1985, prorrogado por el Decreto No. 110, de 1989, ambos del Ministerio de Economía, Fomento y Reconstrucción.
-Se deniega la autorización solicitada por el peticionario para operar en el litoral de la IX Región. Asimismo, se deniega autorización para operar en la X, XI y XII Región, atendiendo el estado de plena explotación en que se encuentra la pesquería demersal sur austral.
