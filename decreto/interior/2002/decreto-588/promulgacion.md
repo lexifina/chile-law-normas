@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Miguel Insulza Salinas, Ministro del Interior.- Javier Etcheberry Celhay, Ministro de Obras Públicas, de Transportes y Telecomunicaciones.- Jaime Campos Quiroga, Ministro de Agricultura.- Jaime Ravinet de la Fuente, Ministro de Vivienda y Urbanismo y de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Jorge Correa Sutil, Subsecretario del Interior.
