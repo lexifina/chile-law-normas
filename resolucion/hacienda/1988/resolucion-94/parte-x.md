@@ -1,0 +1,3 @@
+1.- Se aumentó el capital de $ 1.692.728.444 representados por cincuenta millones de acciones a $ 5.077.728.444, dividido en ciento cincuenta millones de acciones sin valor nominal. El aumento equivalente a $ 3.385.000.000, se hará mediante la emisión de una sola vez de cien millones de acciones, pagadas al momento de su suscripción en dinero efectivo al valor de libros al 31 de diciembre de 1987.
+Este aumento de capital deberá quedar suscrito y pagado dentro del plazo máximo de noventa días contado desde la fecha de la Resolución que lo aprobó.
+2.- Se efectuó otra modificación relativa a aspectos internos de la organización del Banco.
