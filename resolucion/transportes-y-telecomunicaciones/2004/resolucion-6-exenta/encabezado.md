@@ -1,0 +1,8 @@
+DECLARA EXTINCION DE CONCESION QUE INDICA Y DISPONE CIERRE DE PLANTA REVISORA QUE SEÑALA
+Núm. 6, exenta.- Temuco, 5 de enero de 2004.- Visto: Lo dispuesto en el artículo 2º del decreto supremo Nº 156, de 1990, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; las Bases de Licitación para Plantas de Revisión Técnica para la IX Región, aprobadas por resolución Nº 150, del 22 de diciembre de 1992, del mismo Ministerio; la resolución Nº 6, del 15 de septiembre de 1993, de esta Secretaría Regional Ministerial, mediante la cual se adjudicó la concesión para operar la Planta de Revisión Técnica Clase AB Nº 0907, en la comuna de Lautaro; el respectivo Contrato de Concesión de fecha 31 de agosto de 1993 y sus modificaciones posteriores, y la resolución Nº 1, del 3 de noviembre de 1998, de esta Secretaría Regional Ministerial, que prorrogó la vigencia del referido contrato,
+Considerando:
+a) Que, la concesión de la Planta de Revisión Técnica Clase AB Nº 0907 se adjudicó al concesionario, persona natural, don José Jerman Fonseca Bustos.
+b) Que, se encuentra acreditado, conforme a Certificado de Defunción tenido a la vista, el fallecimiento del concesionario, don José Jerman Fonseca Bustos, ocurrido el día 19 de diciembre de 2003.
+c) Que, conforme a lo dispuesto en al artículo 2º del D.S. Nº 156/90, las concesiones para operar Plantas Revisoras son instransferibles e instransmisibles y por ende, se extingue la concesión por fallecimiento del concesionario, en el caso de ser persona natural.
+d) En consecuencia, en la especie la concesión citada en Visto se ha extinguido, debiendo procederse al cierre material de la Planta, conforme a lo señalado en el artículo 2º del D.S. Nº 156/90,
+Resuelvo:

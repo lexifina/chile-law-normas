@@ -1,0 +1,6 @@
+1º.- Declárase extinguida la concesión para la operación de la Planta de Revisión Técnica Clase AB Nº 0907, de la comuna de Lautaro, por fallecimiento de su concesionario, don José Jerman Fonseca Bustos.
+2º.- Otórgase un plazo de Noventa (90) días corridos a contar del 19 de diciembre de 2003 y hasta el 18 de marzo de 2004, para que se proceda a poner término al funcionamiento de la Planta ya señalada.
+3º.- Durante este período, el Jefe Técnico de la Planta será el responsable frente a este Secretario Regional Ministerial por el correcto desempeño de la Planta, para todos los efectos administrativos a que hubiere lugar.
+4º.- En caso que la Planta proceda a cerrar antes del vencimiento del plazo anteriormente señalado, el Jefe Técnico deberá dar aviso al Secretario Regional Ministerial del día en que este cierre se efectuará, para efectos de constituirse en el lugar y levantar el Acta correspondiente.
+5º.- No obstante, si esto no ocurriere, el día 18 de marzo de 2004, este Secretario Regional Ministerial, junto al personal que designará al efecto, procederá a poner término materialmente al funcionamiento de la Planta, levantando el Acta correspondiente.
+6º.- Cumplidos los trámites señalados precedentemente, procédase a la devolución de las respectivas boletas de garantía, a quienes acrediten legalmente su calidad de herederos del concesionario.
