@@ -1,0 +1,1 @@
+Fíjase el 7 de diciembre de 1998, como la fecha de entrada en vigencia del D.S. 211 de 1995, que ''Reglamenta Servicios de Transporte Público Remunerado de Pasajeros desde y hacia Aeródromos y Aeropuertos'' en la IV Región de Coquimbo.
