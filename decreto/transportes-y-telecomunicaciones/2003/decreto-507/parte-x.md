@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, otorgada a la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Avenida Andrés Bello Nº 2711, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que indican los numerandos siguientes.
+1. Eliminar la Estación Base denominada Salamanca Centro, ubicada en la comuna de Salamanca, IV Región, autorizada por decreto supremo Nº 817 de 2002, del Ministerio de Transportes y Telecomunicaciones.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
