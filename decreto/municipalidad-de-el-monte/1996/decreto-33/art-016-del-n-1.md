@@ -1,0 +1,1 @@
+Artículo 16°: El no pago hasta la fecha de vencimiento de cada período señalado en el artículo anterior, dará lugar a hacer exigible el pago de lo adeudado más el reajuste del IPC e intereses, estos últimos de acuerdo a lo establecido en el Artículo 53, inciso 3° del Código Tributario y sus modificaciones.

@@ -1,0 +1,3 @@
+Artículo 5°: El monto de la tarifa de aseo será determinado anualmente y expresado en moneda al 30 de junio del año anterior a su aplicación, de acuerdo al costo real del servicio.
+El Departamento de Aseo y Ornato en conjunto con la Dirección de Administración y Finanzas y Secplac, determinarán en el mes de octubre de cada año, la tarifa del servicio domiciliario de aseo, mediante los estudios técnicos correspondientes, tarifa que deberá ser presentada al Alcalde, quien la someterá a la aprobación del H. Concejo Municipal.
+El costo total del servicio se establecerá de acuerdo con las normas contables y principios aplicables en este caso.

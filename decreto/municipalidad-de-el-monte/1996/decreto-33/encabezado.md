@@ -1,0 +1,2 @@
+APRUEBA ORDENANZA DE TARIFAS DE ASEO DOMICILIARIO Núm. 33.- El Monte, enero 24 de 1996.- Vistos: Lo dispuesto en los artículos 6°, 7°, 8° y 9° del D.L. N° 3.063, de 1979, Ley de Rentas Municipales y sus modificaciones introducidas por la Ley N° 19.388; el Acuerdo N° 348 de fecha 24 de Enero de 1996, del Concejo Municipal y en uso de las atribuciones que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades;
+Considerando: que es necesario reglamentar el cobro de la tarifa de aseo de la Comuna, dicto lo siguiente:
