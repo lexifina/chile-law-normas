@@ -1,0 +1,2 @@
+Modifícase la resolución No. 350 (V. y U.), de 1992, en el sentido de suprimir en la distribución correspondiente a la Comuna de Cauquenes la expresión "para atender a postulación colectiva 11 Unidades", y de reemplazar el guarismo "39" por "50", en la locución "para atender a postulación individual".
+Por razones de urgencia, la Controlaría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
