@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia y por el término de diez años, a doña Efigenia Olivares viuda de Becerra, y a sus hijos menores, el goce de una pensión anual de ($ 4,800) cuatro mil ochocientos pesos.
