@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO DEL REGISTRO NACIONAL DE
+CONSTRUCTORES DE VIVIENDAS SOCIALES, MODALIDAD PRIVADA
+Santiago, 13 de junio de 1997.- Hoy se decretó lo que sigue:
+Núm. 63.- Visto: El artículo 25 del D.F.L. Nº 458 (V. y U.), de 1975, en su texto sustituido por el número 9) del artículo único de la Ley Nº 19.472; el D.S. Nº 127 (V. y U.), de 1977, que aprobó el Reglamento del Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo; el artículo 2º de la Ley Nº 16.391; el artículo 16º, letra h, del D.L. Nº 1.305 de 1975, en su texto fijado por el artículo 13º, Nº 10, de la Ley Nº 19.179, la facultad que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile, y
+Considerando:
+a) Que el artículo 25 del mencionado D.F.L. Nº 458, de 1975, sustituido por el número 9) del artículo único de la Ley Nº 19.472, establece que el Ministerio de Vivienda y Urbanismo, respecto de las viviendas que cuenten con financiamiento estatal para su construcción o adquisición, deberá disponer para cada programa, en la forma que el respectivo reglamento determine, los mecanismos que aseguren la calidad de la construcción;
+b) La certeza de que la creación y mantención de un registro de contratistas idóneos, interesados en contratar con particulares la construcción de viviendas sociales financiadas con subsidio habitacional, contribuirá significativamente al cumplimiento de los propósitos perseguidos por el precepto legal a que alude el considerando anterior, al acentuar su responsabilidad manteniendo permanentemente actualizado un registro de antecedentes,
+D e c r e t o:
+Apruébase el siguiente Reglamento del Registro Nacional de Constructores de Viviendas Sociales, Modalidad Privada, del Ministerio de Vivienda y Urbanismo, sus Secretarías Regionales Ministeriales y los Servicios de Vivienda y Urbanización:
