@@ -1,0 +1,1 @@
+I.- Apruébase en todas sus partes la siguiente ordenanza sobre apertura, conformación e inscripción en los Registros de Personas Jurídicas Receptoras de Fondos Públicos y de donantes para efectos de otorgar Franquicias Tributarias.
