@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Santa María de la Paz", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de septiembre y 9 de diciembre de 2003, otorgadas ante el Notario Público de Santiago doña Antonieta Mendoza Escalas.
