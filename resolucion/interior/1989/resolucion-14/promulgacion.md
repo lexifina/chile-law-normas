@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República, Carlos A. Carvallo Yáñez, Brigadier General, Intendente Región Metropolitana.- Carlos Guzmán Baigorria, Ministro de Fe.
