@@ -1,0 +1,7 @@
+Por resolución No. 513, de 09 de Abril de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Acuícola Vientos del Sur Limitada, R.U.T. No. 79.936.000-4, domiciliada en la ciudad de Puerto Montt, para ampliar actividades pesqueras que tiene autorizadas por Resolución No. 85, de 1990, de esta Subsecretaria, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el sector denominado La Granja, Río Quenuir, Comuna de Los Muermos, Provincia de Llanquihue, X Región, en un área de 95.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2130 y la carta del Instituto Hidrográfico de la Armada No. 700:
+Vértice : A Latitud : 41° 32' 15,55" S Longitud: 73° 40' 00,44" W
+Vértice : B Latitud : 41° 32' 15,55" S Longitud: 73° 40' 45,15" W
+Vértice : C Latitud : 41° 32' 05,50" S Longitud: 73° 40' 52,36" W
+Vértice : D Latitud : 41° 32' 05,50" S Longitud: 73° 40' 48,66" W
+Vértice : E Latitud : 41° 32' 20,39" S Longitud: 73° 40' 38,30" W
+Vértice : F Latitud : 41° 32' 20,39" S Longitud: 73° 40' 57,21' W El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
