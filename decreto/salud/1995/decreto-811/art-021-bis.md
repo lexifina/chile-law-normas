@@ -1,0 +1,2 @@
+Artículo 21 bis: En aquellos casos en que no puedan aplicarse las normas reglamentarias sobre formación de Comisiones de Concurso y Apelaciones por no existir en el Servicio de Salud correspondiente los profesionales funcionarios que se indican en cada caso, el Director del Servicio podrá designar como integrante de las Comisiones a cualquier funcionario de su dependencia, preferentemente profesional funcionario, que estime idóneo.
+En estos casos el presidente de la respectiva Comisión será elegido por sus integrantes entre los profesionales funcionarios que la forman.
