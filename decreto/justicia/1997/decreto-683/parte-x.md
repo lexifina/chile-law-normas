@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Investigación y Control de Calidad de la Facultad de Ingeniería de la Universidad de La Serena, Invecc", con domicilio en la provincia de La Serena, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas otorgadas con fecha 5 de septiembre de 1995 y 18 de abril de 1996, ambas ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
