@@ -1,0 +1,2 @@
+Establécese por el plazo de un año a contar de la fecha de publicación del presente decreto en el Diario Oficial, una sobretasa arancelaria de 5% sobre el valor aduanero en la importación de las mercancías que se clasifican en los ítem arancelarios 40.11.01.01. al 40.11.01.11 y a la subposición arancelaria 40.11.02.00.
+La mencionada sobretasa arancelaria no se aplicará tratándose de la importación de neumáticos de aro 22,5" ni a las cámaras de aire para vehículos de la partida 87.09.00.00.
