@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº 92, (V. y U.), de 1984, en el sentido de agregar el siguiente inciso a su artículo 19:
+"Sin perjuicio de lo dispuesto en el inciso anterior, facúltase al Ministro de Vivienda y Urbanismo para que en casos calificados, mediante resoluciones fundadas, pueda prorrogar la vigencia de los Certificados de Subsidio, u otorgarles un nuevo plazo de vigencia si éste ya hubiere caducado, especialmente respecto de aquellos beneficiarios que acrediten que la vivienda a cuyo financiamiento está destinado el subsidio, se encuentra en construcción o en trámite de adquisición.".
+Por razones de urgencia, la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
