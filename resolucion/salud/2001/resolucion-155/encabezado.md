@@ -1,0 +1,5 @@
+ESTABLECE REGULACION EN APLICACIONES AEREAS DE AGROQUIMICOS EN JURISDICCION QUE INDICA
+Núm. 155.- Viña del Mar, 15 de junio de 2001.- Vistos: Estos antecedentes, lo informado por la Subdirección de Salud Ambiental del Servicio Salud Viña del Mar-Quillota; el decreto fuerza ley Nº 725-68 que aprobó el Código Sanitario, los artículos 3º, 7º, 29º, 67º, 82º, 90º, 91º, 92º, 93º y demás pertinentes de ese cuerpo legal, ley Nº 16.744 sobre Accidentes del Trabajo y Enfermedades Profesionales; decreto supremo Nº 594/2000 sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo, decreto supremo Nº 105/98 del Ministerio de Salud.
+Considerando: La necesidad de contar con una resolución que regule las aplicaciones aéreas de agroquímicos en la jurisdicción del Servicio de Salud Viña del Mar - Quillota y así cautelar la reducción de los riesgos inherentes al procedimiento y su impacto en la salud humana, animal y al medio ambiente.
+Teniendo presente: Las facultades que me confiere el decreto ley Nº 2.763/79, decreto supremo Nº 42/86 y 101/98 del Ministerio de Salud, dicto la siguiente:
+R e s o l u c i ó n:
