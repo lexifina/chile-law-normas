@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 21 de abril de 2003 a la Abogado doña Mariella de Lourdes Navarro Valle, Rut 10.975.245-2, Profesional grado 11° EU., a contrata, dependiente de la Tesorería Provincial de Quillota, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en las comunas de las provincias de Quillota y Petorca.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la V Región.
