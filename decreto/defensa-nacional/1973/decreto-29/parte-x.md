@@ -1,0 +1,2 @@
+Apruébase el siguiente Reglamento de la letra e) del artículo 20 de la ley Nº 17.276, cuyo texto es el siguiente:
+"El patrimonio de la Corporación de Construcciones Deportivas estará formada por: e) Los aportes que recibe del Consejo Nacional de Deportes, de las Federaciones Deportivas Nacionales, de los Consejos Locales de Deportes, de las Asociaciones, Ligas o Clubes Deportivos, Instituciones de Recreación, Clubes de Tiro con personalidad jurídica y de personas jurídicas o naturales con el fin de destinarlos a alguna obra deportiva o de recreación determinada".
