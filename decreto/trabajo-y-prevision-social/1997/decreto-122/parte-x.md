@@ -57,7 +57,7 @@ Universidad de Santiago de Chile 24.000
 Instituto Nacional de Estadísticas 7.200
 Instituto de Desarrollo Agropecuario 12.000
 Servicio Agrícola y Ganadero 9.600
-Comisión Nacional de Investigación Científica
+Comisión Nacional de Investigación Científic
 y Tecnológica 420
 Corporación de Fomento de la Producción 2.640
 Comisión Chilena de Energía Nuclear 3.000
