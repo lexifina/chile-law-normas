@@ -1,6 +1,0 @@
-Por resolución No. 1.521, de 26 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don José Friolin Aguilar Ascencio, R.U.T. No. 4.684.713-K, domiciliado en la ciudad de Quellón, calle Aníbal Pinto, para ampliar actividades pesqueras autorizadas por resolución No. 890, de 1987, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Estero de Yaldad, Comuna de Quellón, Provincia de Chiloé, X Región, en un área de 25.101 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1653 y la Carta del Instituto Hidrográfico de la Armada No. 716:
-Vértice A Latitud 43° 06' 11,20" S Longitud 73° 43' 36,10" W
-Vértice B Latitud 43° 06'11,20" S Longitud 73° 43' 27,20" W
-Vértice C Latitud 43° 06'15,10" S Longitud 73° 43' 25,20" W
-Vértice D Latitud 43° 06'15,10" S Longitud 73° 43' 34,10" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
