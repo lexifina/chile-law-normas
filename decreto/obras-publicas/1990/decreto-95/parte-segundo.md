@@ -1,0 +1,1 @@
+Segundo.- Durante el año 1990 los contratistas deberán efectuar la renovación de su inscripción, tanto en el Registro de Obras Mayores como en el de Obras Menores, en el mes correspondiente a su inscripción, salvo aquellos cuyo mes de inscripción sea de los meses Enero a Abril, cuya renovación la deberán hacer durante el año 1991, en el mes pertinente a su inscripción.
