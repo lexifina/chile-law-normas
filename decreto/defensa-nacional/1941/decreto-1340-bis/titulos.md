@@ -2,7 +2,7 @@
 CAPITULO I Jurisdicción y atribuciones de los capitanes de puerto
 CAPITULO II Distintivos de las embarcaciones del capitán de puerto, resguardo y otras
 CAPITULO III Lugares en que deben fondear los buques y condiciones a que deben sujetarse
-CAPITULO IV Recepción de naves
+CAPITULO IV Derogado Recepción de naves
 CAPITULO V Practicaje
 CAPITULO VI Carga y descarga.
 CAPITULO VII Conducción de animales
@@ -26,7 +26,7 @@ V.- NORMAS SOBRE AUXILIOS.
 CAPITULO XX Uso de banderas y silbatos
 CAPITULO XXI Prohibición de arrojar o derramar en las aguas jurisdiccionales de la República, petróleo y sus derivados, lastre, escombros, basura, etc.
 CAPITULO XXII Embarco y desembarco de navegantes
-CAPITULO XXIII Salida de buques
+CAPITULO XXIII Derogado Salida de buques
 CAPITULO XXIV Transporte de pasajeros
 CAPITULO XXV Incendios
 CAPITULO XXVI Apertura y clausura de los puertos

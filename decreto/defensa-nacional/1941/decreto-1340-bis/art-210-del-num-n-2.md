@@ -1,1 +1,1 @@
-Art. 210. Es obligatorio para toda nave o embarcación que salga cargada del puerto, cerrar sus escotillas y recubrirlas con encerados acuñados o afirmados por abrazaderas de fierro de brazola a brazola para colocarles candado.
+Artículo 210° (DEL NUM. Nº2).- Derogado.

@@ -1,1 +1,1 @@
-Art. 43. A la llegada de un buque a un puerto, en primer término será recibido por la Autoridad Sanitaria y si estuviese conforme, lo será por la Capitanía de Puerto y después por el resguardo de aduana.
+Artículo 43° (DEL NUM. Nº2).- Derogado.

@@ -1,1 +1,1 @@
-Art. 215. Los capitanes de naves nacionales deberán anotar en el bitácora el nombre del funcionario que le haya entregado el zarpe y verificado la estiba, pertrechos, roles, certificado de navegabilidad, etc.
+Artículo 215° (DEL NUM. Nº2).- Derogado.

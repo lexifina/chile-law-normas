@@ -1,1 +1,1 @@
-Art. 208. Toda nave que zarpe de puerto chileno deberá estar equipada de radioestación, conforme al Art. 8 del Reglamento General de Comunicaciones para la Marina Mercante y la que lo contravenga será sancionada con multa y no se le permitirá hacerse a la mar.
+Artículo 208° (DEL NUM. Nº2).- Derogado.

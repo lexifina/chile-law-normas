@@ -1,1 +1,1 @@
-Art. 57. Si la resolución administrativa, previo informe de la Autoridad Sanitaria de que no hay novedad a bordo, es favorable a la nave, se dará curso a las disposiciones aduaneras pertinentes y después el capitán de puerto o su ayudante declarará en "Libre Plática" a la nave.
+Artículo 57° (DEL NUM. Nº2).- Derogado.
