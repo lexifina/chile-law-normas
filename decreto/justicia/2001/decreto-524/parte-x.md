@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Sud Americana de Vapores", con domiciliio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 635/2001, con fecha 22 de enero de 2001, y la escritura pública de fecha 18 de abril de 2001, ambos instrumentos otorgados en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado Club.
