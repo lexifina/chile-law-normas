@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cultural de la Ilustre Municipalidad de Puerto Montt'' que podrá usar también el nombre de ''Corporación Cultural de Puerto Montt'', con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de octubre de 1998, 20 de abril y 24 de septiembre de 1999, otorgadas en la notaría pública de Puerto Montt de don Heriberto Barrientos Bahamonde.
