@@ -1,0 +1,2 @@
+Artículo Octavo: La Comisión tendrá una Vicepresidencia Ejecutiva, a cargo de María Luisa Sepúlveda Edwards. Corresponderá al Ministerio del Interior apoyar las funciones de la Vicepresidencia Ejecutiva, para lo cual pondrá a su disposición el personal y los medios necesarios para el desarrollo de sus tareas.
+El Ministerio del Interior otorgará el apoyo técnico y administrativo que sea necesario para el desarrollo de sus funciones.

@@ -1,0 +1,1 @@
+Artículo Tercero: En el cumplimiento de su objeto, la Comisión no podrá, de manera alguna, asumir funciones de carácter jurisdiccional y, en consecuencia, no podrá pronunciarse sobre la responsabilidad que con arreglo a la ley pudiere caber a personas individuales por los hechos de que haya tomado conocimiento.

@@ -1,0 +1,4 @@
+Artículo Quinto: La Comisión recibirá, dentro del plazo que ella misma fije, los antecedentes que proporcionen los interesados.
+La Comisión podrá realizar todas las actuaciones que estime pertinentes para cumplir su cometido, tales como recibir o requerir de las agrupaciones de víctimas, de las organizaciones de defensa de derechos humanos y de asistencia humanitaria, y de organismos intergubernamentales o no gubernamentales, los antecedentes que en su oportunidad pudieren haber reunido.
+Los órganos de la Administración del Estado deberán prestar a la Comisión, dentro del ámbito de sus atribuciones, toda la colaboración que ésta solicite en el desarrollo de sus labores, poner a su disposición los antecedentes que se les requieran y facilitar su acceso a todos los lugares que ella estime necesario visitar.
+Todas las actuaciones que realice la Comisión, así como todos los antecedentes que ésta reciba, tendrán el carácter de reservados, para todos los efectos legales.
