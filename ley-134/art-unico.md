@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de diez mil pesos al ítem 6 de la partida 37 del presupuesto del Ministerio de Industria i Obras Públicas para viáticos de injenieros i empleados i trasportes de los mismos.
