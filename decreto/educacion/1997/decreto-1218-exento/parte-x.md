@@ -1,0 +1,1 @@
+Por decreto exento Nº 1.218, de fecha 26 de diciembre de 1997, del Ministerio de Educación, se reemplazaron a contar del año 1998 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Instituto AIEP, que fueran aprobadas por decreto exento de Educación Nº 576 de fecha 9 de octubre de 1996.
