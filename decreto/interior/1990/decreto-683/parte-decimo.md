@@ -1,0 +1,1 @@
+Artículo décimo: El Asesor Jurídico subrogará al Secretario Ejecutivo en caso de ausencia o impedimento de éste y cumplirá las demás funciones específicas que le asignen el Consejo o el Secretario Ejecutivo.

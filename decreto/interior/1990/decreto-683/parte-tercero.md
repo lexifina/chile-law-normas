@@ -1,0 +1,1 @@
+Artículo tercero: El Consejo asesorará al Presidente de la República en las tareas de coordinación relacionadas con la intervención, las actividades y funciones de todas las instituciones y organismos de la Administración del Estado, en las materias a que se refiere el artículo primero.
