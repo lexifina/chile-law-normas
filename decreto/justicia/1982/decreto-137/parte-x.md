@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Desarrollo Social de Nuñoa", con domicilio en la comuna de Ñuñoa, Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado con fecha 4 de Enero de 1982, bajo el N° 1 del Registro de Instrumentos Públicos, ante el Notario Público de Santiago (Ñuñoa) doña Norma López González, suplente de don René Martínez Miranda.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
