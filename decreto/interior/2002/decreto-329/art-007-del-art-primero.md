@@ -1,0 +1,1 @@
+Artículo 7º.- El Subsecretario del Interior deberá aprobar por resolución los modelos de hoja de vida, de calificaciones y de informe de desempeño del funcionario, con su respectiva hoja de observaciones".
