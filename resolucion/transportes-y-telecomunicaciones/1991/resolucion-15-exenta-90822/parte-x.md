@@ -1,0 +1,1 @@
+Suspéndese temporalmente a contar del 21 de diciembre de 1990 la recepción de solicitudes para la obtención de permisos originarios y de aumentos de flota en el tráfico bilateral de transporte internacional terrestre de carga entre Chile y Bolivia.
