@@ -1,0 +1,6 @@
+1.- Autorízase, a la entidad denominada "Asociación de Padres y Amigos de Los Autistas, Filial Puerto Montt", para efectuar una colecta pública el día 8 de agosto del presente año, entre las 9.00 horas y las 12.30 horas, en las ciudades de Puerto Montt, Puerto Varas y Calbuco.
+2.- Los fondos recaudados serán destinados para la mantención del Centro de Atención de Niños Autistas, ubicado en Pasaje Las Margaritas 1925, Población Mirasol, Puerto Montt.
+3.- Las personas que tendrán a su cargo la referida colecta serán, doña Rebeca González Ritz, y don Luis Oyarzún Maldonado.
+4.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por la Gobernación Provincial de Llanquihue.
+5.- La "Asociación de Padres y Amigos de Autistas, Filial Puerto Montt", deberá remitir a la Intendencia Regional, acta de apertura de alcancías, su número y recaudación, conjuntamente con el informe de la inversión de los recursos dentro del plazo de 60 días, contados desde la fecha de realización de la colecta.
+6.- La autorización que se concede mediante la presente resolución a la entidad recurrente la obliga a cumplir con las disposiciones que establece el D.S. Nº 955, de 1974, y sus modificaciones posteriores respecto de este tipo de eventos.
