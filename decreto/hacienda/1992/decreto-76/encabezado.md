@@ -1,0 +1,2 @@
+DESIGNA REPRESENTANTES EN COMISION AUTOMOTRIZ Núm. 76.- Santiago, 28 de Enero de 1992.- Vistos lo dispuesto en el artículo 4° del Decreto Ley N° 3.059 de 1979, modificado por la letra d) del artículo 1° de la Ley N° 18.454 y el artículo 32° número 8 de la Constitución Política de la República; el artículo 15° de la Ley N° 18.483, y sus modificaciones posteriores; el Decreto Supremo de Hacienda N° 981 de 1991;
+Decreto:
