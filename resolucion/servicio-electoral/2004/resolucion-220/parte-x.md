@@ -1,0 +1,2 @@
+1. Modifícase, sólo para el año 2004, el período ordinario de funcionamiento de la Junta Inscriptora de Tierras Blancas, comuna de Coquimbo, IV Región, dispuesto en la resolución O Nº 0131/2001, en el sentido que dicha junta inscriptora funcionará ordinariamente en los meses de marzo y abril del año 2004, sin perjuicio de los períodos extraordinarios que contempla la ley.
+2. Publíquese la presente resolución en el Diario Oficial, y en un periódico de las regiones respectivas.
