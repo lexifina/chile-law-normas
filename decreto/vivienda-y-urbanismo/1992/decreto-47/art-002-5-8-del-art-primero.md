@@ -1,1 +1,1 @@
-Artículo 2.5.8. Siempre que el instrumento de planificación territorial lo permita expresamente, en los antejardines se podrá consultar construcciones de carácter ligero, tales como, caseta de portería, zaguán o pérgola.
+Artículo 2.5.8. Siempre que el Instrumento de Planificación Territorial no lo prohíba, en los antejardines se podrá consultar caseta de portería, pérgola u otras de similar naturaleza, además de estacionamientos de visitas hasta en un tercio de su frente.

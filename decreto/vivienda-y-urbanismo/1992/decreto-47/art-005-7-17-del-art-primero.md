@@ -1,1 +1,1 @@
-Artículo 5.7.17. El relleno de las excavaciones practicadas fuera de la línea de edificación después de terminados los cimientos se efectuará con material previamente aceptado y en la forma que indique la Dirección de Obras Municipales
+Artículo 5.7.17. El relleno de las excavaciones practicadas fuera de la línea de edificación después de terminados los cimientos se efectuará con material adecuado para tal efecto, indicado por el profesional competente en el respectivo Libro de Obras.
