@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, en la hoja de servicios de doña Graciela Abarca Salinas, servicios efectivamente prestados en la administración pública, los 15 años en que se desempeñó como auxiliar ad honorem en la Escuela Básica Nº 198, de Lampa, entre los años 1950 a 1965.
+El gasto que importe el integro de las imposiciones correspondientes se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
