@@ -1,2 +1,0 @@
-Artículo 58. Las aguas minerales envasadas, al indicar en las etiquetas rótulos, folletos o en cualquier otro medio de publicidad el nombre, los atributos, calificación terapéutica, clasificación físico-química, fórmula o cualquiera otra inscripción referente a ella, deberán hacerlo en idioma español, pudiendo emplearse, simultáneamente con el español, otros idiomas.
-Toda agua mineral deberá indicar el año en que fué elaborada.
