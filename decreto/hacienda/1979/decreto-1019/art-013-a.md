@@ -1,0 +1,3 @@
+Artículo 13 A.- Cuando se trate de Fondos Mutuos dirigidos a inversionistas calificados, no se aplicarán los límites que señalan el número 2.-, el inciso primero del número 6.- y el número 7.- del artículo 13, siempre que en el reglamento interno se establezca una política de diversificación de las inversiones del fondo. Dicha política contendrá, a lo menos, límites de inversión respecto del activo total del fondo en función de cada emisor, grupo empresarial y sus personas relacionadas, sin perjuicio de los requerimientos de información que establezca el Reglamento.
+En su informe anual, los auditores externos del fondo deberán pronunciarse sobre el cumplimiento de dicha política de diversificación.
+INCISO DEROGADO
