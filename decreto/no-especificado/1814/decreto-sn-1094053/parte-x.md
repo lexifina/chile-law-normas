@@ -1,0 +1,1 @@
+La seguridad del Estado exije ejecutivamente que los habitantes de cada pueblo permanezcan en el lugar de su residencia. El Gobierno atendiéndola, manda que ninguno se separe de Santiago sin licencia expresa, bajo pena de confiscacion de bienes i expatriacion perpetua.
