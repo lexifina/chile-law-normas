@@ -1,0 +1,1 @@
+Artículo 30º.- El personal de Gente de Mar, que a la fecha de vigencia del presente Reglamento tenga el grado de Suboficial o sus equivalente, requerirá para ascenso estar calificado en Lista 1, a lo menos, los dos últimos años en el grado.

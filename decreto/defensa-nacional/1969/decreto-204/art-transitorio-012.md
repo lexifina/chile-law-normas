@@ -1,0 +1,1 @@
+Artículo 12º.- Los tiempos mínimos de permanencia en los diferentes grados de los "Escalafones Especiales del Cuadro Permanente", hasta la fecha de vigencia del Reglamento Institucional que disponga las normas específicas sobre la materia, serán los mismos que se establecen, en el presente Reglamento para los Escalafones Regulares de Línea y de los Servicios.

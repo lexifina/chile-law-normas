@@ -1,0 +1,1 @@
+Artículo 13º.- El requisito de ascenso para Cabo 1º; "Comprobar estudios correspondientes al 8º Año Básico o rendir examen de Capacitación equivalente...", se exigirá a aquel personal que esté en posesión, a la fecha de vigencia del presente Reglamento, de grados inferiores al de Cabo 2º y a los que tengan el grado de Cabo 2º, pero no hayan permanecido más de dos años en él.

@@ -1,0 +1,1 @@
+Artículo 31º.- El personal de Gente de Mar, que a la fecha de vigencia del presente Reglamento se encuentre limitado de carrera por haber sido reprobado en Curso de Especialidad, continuará su carrera de acuerdo a lo establecido en la Resolución correspondiente.

@@ -1,0 +1,1 @@
+Artículo 11º.- Los Capitanes (A) que a la fecha de vigencia de este Reglamento, hayan ingresado como alumnos regulares, a la Academia de Guerra o Politécnica Militar, sin haber efectuado el Curso de Capitanes, se les considerará cumplido este requisito una vez aprobado el primer año de dichas Academias.

@@ -1,0 +1,1 @@
+Artículo 23º.- A los Oficiales de Armas, que a la fecha de vigencia del presente Reglamento, se encuentren en Curso de Especialidad o sean Especialistas, y no hayan efectuado el Curso General de Tenientes, se les considerará cumplido.

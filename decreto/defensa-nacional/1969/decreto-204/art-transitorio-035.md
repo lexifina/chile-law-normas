@@ -1,0 +1,1 @@
+Artículo 35º.- A los Oficiales que a la fecha de vigencia del presente Reglamento Complementario tengan el grado de Coronel, sin estar en posesión de la Especialidad de Estado Mayor o Ingeniero, no se les exigirá este requisito para ascender al grad de General de Brigada Aérea.

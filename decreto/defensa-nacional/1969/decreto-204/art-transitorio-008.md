@@ -1,0 +1,1 @@
+Artículo 8º.- El requisito de: "Haber servido 1 año entre los grados de Mayor y Teniente Coronel, en el Departamento Odontológico de la Dirección de Sanidad, o como Jefe de Centrales Odontológicas para los Tenientes Coroneles de Sanidad Dental, se exigirá a partir del 1º de Enero de 1970.
