@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Decreto Supremo Exento de Educación No. 182, de 1988, en el sentido que los planes de estudio aprobados son para la "Escuela Especial Centro de Capacitación Laboral de Paine", de la Región Metropolitana.
