@@ -1,0 +1,6 @@
+# Ley 6.161: REEMPLAZA LA LETRA A), SUBSTITUYE LA D) Y SUPRIME LAS LETRAS E), G) E I) DEL ARTICULO 2.° DE LA LEY 5,736, DE 9 DE OCTUBRE DE 1935, QUE AUTORIZO AL PRESIDENTE DE LA REPUBLICA CONTRATAR EMPRESTITO, CON GARANTIA FISCAL, HASTA POR $ 2.500,000, POR CUENTA DE LA MUNICIPALIDAD DE COPIAPO, CUYO PRODUCTO SE DESTINARA, ENTRE OTROS OBJETOS, A LA CONSTRUCCION DE EDIFICIOS, MEJORAMIENTO DEL ALUMBRADO PUBLICO, ETC., MODIFICADA POR LAS LEYES 6,061 Y 6,076, DE 27 DE JULIO Y 27 DE AGOSTO DE 1937.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25305&idVersion=1973-02-20>
+- Date: 1973-02-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de febrero de 1973 (1973-02-20); publicada en el Diario Oficial el 29 de enero de 1938)
+- Text layer: html
+- Units: full text (no article headings found)
