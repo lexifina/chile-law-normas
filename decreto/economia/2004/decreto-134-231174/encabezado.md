@@ -1,0 +1,7 @@
+DECLARA RESERVA MARINA PARA CHORO ZAPATO EN PUTEMUN X REGION
+Núm. 134.- Santiago, 31 de julio de 2003.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en Informe Técnico (R. Pesq.) Nº77, de fecha 17 de noviembre del 2000; el Oficio (D.D.P.) Nº1803, de fecha 27 de noviembre de 2000, de la Subsecretaría de Pesca; lo informado por el Consejo Zonal de Pesca, IV Zona, correspondiente a la X y XI Regiones, mediante Ord/Z4/ Nº012, de fecha 26 de marzo de 2001; lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5, de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº10.336.
+Considerado:
+Que el artículo 48 letra b) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para establecer reservas marinas.
+Que existe la necesidad de mantener, recuperar y potenciar el banco natural de la especie Choro Zapato Choromytilus chorus, existente en la reserva genética ubicada en el sector de Putemún, X Región, con el objeto de preservar la citada especie.
+Que la Subsecretaría de Pesca y el Consejo Zonal de Pesca respectivo han emitido sus Informes Técnicos, en los términos establecidos en el artículo 48 de la Ley General de Pesca y Acuicultura citada en Visto,
+Decreto:
