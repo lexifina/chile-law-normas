@@ -1,0 +1,1 @@
+Artículo 14°.- Los afiliados tendrán derecho a percibir los beneficios médicos que el Departamento otorga desde la fecha de incorporación. Los demás beneficios, podrán ser solicitados una vez transcurridos 5 meses desde la incorporación, o dentro de los plazos especiales establecidos en el presente reglamento.
