@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comunidad La Roca", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas, 29 de diciembre de 1988 y 29 de agosto de 1990, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari Vásquez y de Santiago, don René Benavente Cash, respectivamente.
