@@ -1,21 +1,14 @@
-Artículo segundo.- Fíjase para los trabajadores del Servicio señalado en el artículo anterior, de acuerdo con lo dispuesto en el artículo 15 del decreto ley N° 249, la siguiente ubicación en la Escala Unica:
-PLANTA DIRECTIVA, PROFESIONAL Y TECNICA
-------------------------------------------------------
-Designación actual Grado de la
+Artículo segundo.- Fíjase para los trabajadores de la Fiscalía para la Defensa de la Libre Competencia, de conformidad con lo dispuesto en el artículo 13 del decreto ley N° 249, de 1974, la siguiente ubicación en la Escala Unica:
+--------------------------------------------------------
+Nombre del Cargo Grado de la
 Escala Unica
-------------------------------------------------------
-1a. Categoría Fiscal, Jefe del Servicio 4
-2a. Categoría Secretario General Abogado 6
-3a. Categoría Abogados, con 3 años a lo
-menos de experiencia y es-
-pecialización en materias
-económicas __ __ __ __ __ 7
+--------------------------------------------------------
+PLANTA DIRECTIVA, PROFESIONAL Y TECNICA
+Fiscal, Jefe del Servicio 1ª Cat. 3
+Secretario General Abogado 2ª Cat. 5
+Abogados, con 3 años de
+experiencia y especialización
+en materias económicas 3ª Cat. 6
+El o los cargos de Abogados de grado 6 se transformarán en grado 7 a medida que vayan quedando vacantes.
 PLANTA ADMINISTRATIVA
-5a. Categoría Oficiales con 5 años de
-experiencia en alguna es-
-pecialización en comercio,
-derecho, contabilidad o
-materias económicas, o 10
-años de experiencia admi-
-nistrativa si no contare
-con especialización __ __ 19
+Oficiales con 5 años de experiencia en alguna especialización en comercio, derecho, contabilidad o materias económicas, o 10 años de experiencia administrativa si no contare con especialización 19
