@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese en un diario de circulación nacional o regional y en el Diario Oficial.- Aldo Ramaciotti Fracchia, Secretario Regional Ministerial.
+Lo que transcribo a Ud. para su conocimiento y fines pertinentes.- Sylvia P. Jara Möller, Secretaria Regional Minvu VIII Región.
