@@ -1,0 +1,1 @@
+Desígnase Ministro de Educación subrogante al Ministro del Trabajo y Previsión Social don Ricardo Solari Saavedra los días 20, 21 y 22 de enero de 2005 mientras dure la ausencia del titular y de su subrogante legal.
