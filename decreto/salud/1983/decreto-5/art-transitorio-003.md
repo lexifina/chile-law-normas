@@ -1,0 +1,1 @@
+Artículo 3°.- Los profesionales y entidades que participan actualmente en el Sistema de Libre Elección, se entenderán inscritos, a partir de la vigencia de este decreto, en el Nivel Arancelario 1 o Básico, sin perjuicio de lo cual a contar de la fecha de su publicación podrán notificar al Fondo Nacional de Salud su decisión de inscribirse en otro Nivel.
