@@ -1,0 +1,2 @@
+Artículo transitorio.- Los contratos celebrados por el Director Nacional de Industria y Comercio en uso de las facultades concedidas por el artículo 7° del decreto ley N° 1.126, de 1975, continuarán vigentes en las condiciones y por los plazos estipulados.
+En tanto no se efectúe la transferencia a que se refiere el artículo 1° de la presente ley, los derechos y obligaciones que emanen de los contratos a que se refiere el inciso anterior y que correspondan al Director Nacional de Industria y Comercio, continuarán ejerciéndose por esta autoridad.
