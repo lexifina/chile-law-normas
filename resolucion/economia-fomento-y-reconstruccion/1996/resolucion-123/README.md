@@ -1,6 +1,6 @@
 # Resolución 123 de 1996, Ministerio de Economía, Fomento y Reconstrucción, publicado el 2 de febrero de 1996
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=33285&idVersion=1996-02-02>
-- Date: 1996-02-02 (LeyChile (BCN), versión «Texto Original» vigente desde el 2 de febrero de 1996 (1996-02-02); publicada en el Diario Oficial el 2 de febrero de 1996, promulgada el 17 de enero de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=33285&idVersion=1998-01-15>
+- Date: 1998-01-15 (LeyChile (BCN), versión «Última Versión» vigente desde el 15 de enero de 1998 (1998-01-15))
 - Text layer: html
 - Units: 1
