@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese entre las 00:00 horas del día 10 de mayo de 1998 y las 24:00 horas del día 17 de mayo de 1998, la vigencia del artículo 3º del decreto exento Nº210 de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
