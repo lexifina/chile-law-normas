@@ -1,0 +1,3 @@
+TRANSFIERE A LA MUNICIPALIDAD DE VIÑA DEL MAR LA DEUDA QUE INDICA PENDIENTE ENTRE EL CASINO MUNICIPAL DE ESA CIUDAD Y EL FISCO.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
