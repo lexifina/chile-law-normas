@@ -1,0 +1,1 @@
+Limítase a los postulantes clasificados en el nivel socio económico definido por la ficha CAS-1, la participación en el proceso de selección para la asignación y venta de 50 viviendas sociales en construcción en la localidad de Lastarria, comuna de Gorbea, IX Región de la Araucanía.
