@@ -1,0 +1,1 @@
+Apruébase el documento "Política Nacional de Desarrollo Urbano", elaborado por el Ministerio de Vivienda y Urbanismo con fecha Diciembre de 1984, el cual se acompaña y se entenderá formar parte integrante del presente decreto.
