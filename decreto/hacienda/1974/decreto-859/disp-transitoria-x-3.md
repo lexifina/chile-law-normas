@@ -1,0 +1,1 @@
+Artículo transitorio.- Renuévase, hasta el 31 de Diciembre de 1978, la autorización concedida a las Universidades chilenas, en el artículo 1º transitorio agregado al decreto de Hacienda Nº 859, por el decreto de Hacienda Nº 1.919, ambos de 1974, y prorrogada por los decretos Nº 640, de 1975, y Nº 94, de 1976, ambos del mismo Ministerio.
