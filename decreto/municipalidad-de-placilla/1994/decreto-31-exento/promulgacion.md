@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, transcríbase a todas las Direcciones Municipales, e infórmese al Sr. Intendente Regional.- Joaquín Latorre Muñoz, Alcalde de Placilla.- Mario Carvajal Correa, Secretario Municipal.
