@@ -1,0 +1,4 @@
+MODIFICA DECRETO SUPREMO Nº 28, DE 1977, QUE FIJO LAS ASIGNACIONES DE ESTIMULO PARA LOS PROFESIONALES FUNCIONARIOS GENERALES DE ZONA
+Santiago, 11 de Enero de 1978.- Hoy se decretó lo que sigue:
+Núm. 17.- Vistos: lo dispuesto en los decretos leyes Nºs. 1, de 1973, y 527, de 1974; en el artículo 9º, de la ley Nº 15.076; en la letra E), del Art. 27º, del Reglamento de la ley Nº 15.076, aprobado por decreto Nº 110, de 1963, del Ministerio de Salud Pública; lo solicitado por el Servicio Nacional de Salud, y Considerando: que es necesario agregar al decreto supremo Nº 28, de 1977, del Ministerio de Salud, que fijó las asignaciones de estímulo para los profesionales funcionarios generales de zona, diversas localidades del país que no se encuentran contempladas, no obstante ser conveniente que en ellas se desempeñen profesionales en la calidad indicada,
+Decreto:
