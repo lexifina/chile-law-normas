@@ -19,4 +19,4 @@ Salida: Terminal - Thompson - Nicasio Retamales - Coronel Souper -General Velás
 Empresas con Servicios Rurales (Ruta 68)
 Llegada: Ruta 68 - Alameda - Gral. Amengual- 5 de Abril - Federico Reich - Thompson - Terminal.
 Salida: Terminal - Thompson - Nicasio Retamales - Ecuador - Rotonda Oscar Bonilla - Ruta 68.
-2) Deróguese la resolución exenta N° 34 de fecha 24 de enero de 2000, de esta Secretaría Regional Ministerial.
+2) Deróguese la resolución exenta Nº 34 de fecha 24 de enero de 2001, de esta Secretaría Regional Ministerial.
