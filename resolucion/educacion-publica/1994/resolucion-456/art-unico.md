@@ -1,0 +1,1 @@
+Artículo único: Cancélase Personalidad Jurídica a la Corporación Universidad Metodista de Chile (en formación) y elimínase del Registro de Universidades, en el cual se encuentra inscrita bajo el Folio C- N° 68 de fecha 27 de Agosto de 1993.
