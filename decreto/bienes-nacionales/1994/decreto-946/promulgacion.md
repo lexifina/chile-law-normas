@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín de Minería.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Adriana Delpiano Puelma, Ministra de Bienes Nacionales.- Emiliano Ortega Riquelme, Ministro de Agricultura.- Benjamín Teplizky Lijavetzky, Ministro de Minería.
+Lo que me permito transcribir a Ud., para su conocimiento y fines pertinentes.- Saluda atentamente a Ud., Sergio Vergara Larraín, Subsecretario de Bienes Nacionales.
