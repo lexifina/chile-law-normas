@@ -1,0 +1,1 @@
+Artículo 9°.- Facúltase al Presidente de la República para que fije el texto definitivo y refundido del Código Orgánico de Tribunales, sistematizando y coordinando sus disposiciones con el texto de esta reforma y con las anteriores que se le hayan introducido.".
