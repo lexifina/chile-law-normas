@@ -1,0 +1,1 @@
+Artículo 5°.- La fijación de la planta y el encasillamiento que establece esta ley no serán consideradas en caso alguno, como causales de término de servicios, ni supresión o fusión de cargos ni, en general, cese de funciones o término de la relación laboral, para ningún efecto legal.
