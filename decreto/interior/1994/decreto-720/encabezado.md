@@ -1,0 +1,2 @@
+MODIFICA DECRETO NUMERO 654, DE 1994 Santiago, 30 de Mayo de 1994.- Hoy se decretó lo que sigue:
+Núm. 720.- Vistos: Las facultades que me confieren los artículos 5° y 43 de la Ley N° 18.575, los artículos 9° y 10 de la Ley N° 18.834; el artículo 7° de la Ley N° 18.948, los artículos 5°, 10 y 28 de la Ley N° 18.961, el artículo 8° bis del DFL N° 2 (1), de 1968; los artículos 21, 36 y 99 del DFL N° 1 (G) de 1968; y las atribuciones de los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
