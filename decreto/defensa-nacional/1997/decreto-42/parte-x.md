@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro de Relaciones Exteriores don José Miguel Insulza Salinas, por el período comprendido entre el 20 y el 28 de julio de 1997, ambas fechas inclusive.
