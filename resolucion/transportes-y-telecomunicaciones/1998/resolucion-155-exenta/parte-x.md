@@ -1,0 +1,1 @@
+Déjese sin efecto la resolución exenta Nº151/98, publicada en el Diario Oficial de fecha 26 de marzo del presente año, en cuanto a la aplicación del estado de Alerta Ambiental, decretado para el día sábado 28 de marzo del año en curso.
