@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José Miguel Insulza Salinas, Ministro del Interior.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores Subrogante.- Mario Fernández Baeza, Ministro de Defensa Nacional.- José Antonio Gómez Urrutia, Ministro de Justicia.- Michelle Bachelet Jeria, Ministra de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud. Jorge Correa Sutil, Subsecretario del Interior.
