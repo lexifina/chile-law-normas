@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto la autorización para circular los días Sábados en la tarde, Domingos y Festivos, exentos de la obligación de llevar distintivo fiscal, otorgada mediante Decreto Supremo No. 963, de fecha 22 de Julio de 1985, de Interior, a los vehículos individualizados en los números 1, 4 y 7, respectivamente, del citado decreto.
