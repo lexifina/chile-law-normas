@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Renzo Pecchenino, Lukas", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de rendir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de mayo y 13 de noviembre de 1989, otorgadas ante los Notarios Públicos de Valparaíso, don Alfonso Díaz Sangüeza y de Santiago, don Martín Vásquez Cordero, suplente de don Andrés Rubio Flores, respectivamente.
