@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Yasna Provoste Campillay, Ministra de Planificación y Cooperación.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Ricardo Solari Saavedra, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Jaime Andrade Guenchocoy, Subsecretario de Planificación y Cooperación.
