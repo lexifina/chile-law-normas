@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno.- Ismael Huerta Díaz, Contraalmirante, Ministro de Relaciones Exteriores.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.
+Lo que transcribo a US. para su conocimiento.- Mario Darrigrandi Valdés, Director General Administrativo.
