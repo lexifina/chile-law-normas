@@ -1,0 +1,1 @@
+Artículo transitorio.- El valor de la Unidad Arancelaria se establece en cien pesos, y se entenderá modificado en la misma forma y oportunidad en que se fije el valor de la Unidad Arancelaria para el decreto supremo N° 4, de 3 de Enero de 1983, del Ministerio de Salud.
