@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional de la XIIa. Región Magallanes y Antártica Chilena, publíquese en el Diario Oficial de la República de Chile y transcríbase a todos los Departamentos del Municipio.- Gastón López Gallardo, Alcalde.- Héctor Mansilla Cárdenas, Secretario Municipal y de Alcaldía Subrogante.
