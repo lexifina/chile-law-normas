@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Las Araucarias de Linderos", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de julio y 6 de diciembre de 2001, ambas otorgadas ante el Notario Público de Buin, don Eulogio Baeza Gutiérrez.
