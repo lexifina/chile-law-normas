@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Adulto Mayor Un Nuevo Comienzo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 3 de abril y 10 de diciembre de 2002, otorgadas ante los Notarios Públicos de Santiago, don Patricio Zaldívar Mackenna y don Arturo Carvajal Escobar, respectivamente.
