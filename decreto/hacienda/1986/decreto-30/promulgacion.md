@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- AGUSTO PINOCHET UGARTE, Capitán General de Ejército, Presidente de la República.- Hernan Büchi Buc, Ministro de Hacienda. Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Manuel Brito Viñales, Subsecretario de Hacienda subrogante.
