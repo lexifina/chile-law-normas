@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 159 de 29 de septiembre de 1988 se ha aprobado, a contar de 1989, al Instituto Luisa Cardjn de Santiago, un plan especial de estudio para Educación Media Humanístico-Científica de Adultos.
