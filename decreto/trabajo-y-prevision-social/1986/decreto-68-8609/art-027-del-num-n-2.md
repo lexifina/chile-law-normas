@@ -1,2 +1,0 @@
-Artículo 27°.- El personal que tenga a su cargo el manejo de bienes o fondos del Bienestar, deberá rendir caución suficiente, no inferior a un año de remuneración, cuyo monto será determinado por la Junta Directiva.
-Los funcionarios de la institución a quienes, en razón del cargo que desempeñen les corresponda dirigir o tener a su cargo la administración del Bienestar, estarán obligados a rendir caución, la que se regirá por las modalidades señaladas en la Ley N° 10.336.
