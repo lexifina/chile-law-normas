@@ -1,0 +1,1 @@
+ART. 319.- Las naves dedicadas a la pesca, menores de 45 metros de eslora, podrán quedar exentas de llevar un bote de rescate, si la Autoridad Marítima considera que el tamaño de la nave, su maniobrabilidad y el hecho de que opere en zonas no expuestas a mal tiempo, hacen innecesaria la provisión de tal bote.

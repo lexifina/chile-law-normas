@@ -1,0 +1,2 @@
+ART. 101.- Todas las naves nacionales, mercantes y especiales, que realicen exclusivamente viajes de cabotaje estarán equipadas con los artículos, equipos e instrumentos de navegación y maniobras que señala el presente reglamento.
+A las naves que efectúen viajes internacionales, les serán aplicables sus disposiciones, sin perjuicio del cumplimiento de las normas que tengan relación con los cargos de navegación y maniobras, del Convenio Internacional para la Seguridad de la Vida Humana en el Mar, vigente en el país.

@@ -1,0 +1,1 @@
+ART. 411.- Las naves menores, poseerán, como mínimo, un ancla o anclote provisto de cadena o cable de resistencia suficiente, y un cabrestante u otro dispositivo, para fondear el ancla en cualquier condición de servicio. A estas naves, se proveerá también como equipo de amarre mínimo 4 cabos de 3 a 4 pulgadas de mena y 50 a 60 mts. de largo.

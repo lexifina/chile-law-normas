@@ -1,0 +1,1 @@
+ART. 310.- Toda nave contará, a lo menos, con una escala de gato por cada juego de pescante de botes. Estas escalas tendrán la longitud necesaria para llegar al agua con la nave en su menor calado de navegación y con una escora de 15% a cualquier banda, e irán instaladas de tal modo que puedan utilizarse para embarcar la gente en los botes y balsas salvavidas.

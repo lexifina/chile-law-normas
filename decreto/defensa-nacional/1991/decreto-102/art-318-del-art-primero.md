@@ -1,0 +1,1 @@
+ART. 318.- Todas las naves dedicadas a la pesca, llevarán un bote de rescate de gran maniobrabilidad que pueda ser fácil y rápidamente arriado por un número reducido de tripulantes, y adecuado para recoger a un hombre que haya caído al agua, sin perjuicio de lo dispuesto en el artículo siguiente.
