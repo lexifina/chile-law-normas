@@ -1,0 +1,3 @@
+1.- Pónese en vigencia a contar del 15 de Febrero de 1991 las tarifas autorizadas fijar por el D.S. (TT. y TT.) N° 125, de 1990.
+2.- Las tarifas que se ponen en vigencia por la presente resolución, se aplicarán sólo a los servicios que comiencen a prestarse a partir de esa fecha, debiendo cobrarse aquellos que comenzaron a prestarse antes de su vigencia, de acuerdo con la tarifa que les era aplicable en ese momento.
+3.- Establécese a partir de la fecha de vigencia establecida en el N° 1 anterior, el Reglamento para los servicios que presta la Empresa Portuaria de Chile, que se señala a continuación.
