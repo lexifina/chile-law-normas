@@ -1,0 +1,4 @@
+LLAMA A INSCRIPCION DE POSTULANTES PARA EL LLAMADO EXTRAORDINARIO A SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (TITULO I Y TITULO II)
+Santiago, 18 de agosto de 1997.- Hoy se resolvió lo que sigue:
+Núm. 2.103 exenta.- Visto: El D.S. N° 167 (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. N° 95 (V. y U.), de 1997, que dispone un llamado extraordinario a postulación para damnificados por los temporales ocurridos en el mes de junio de 1997 al Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. N° 1.543, de Interior, de 1997, que señaló como afectadas por la catástrofe derivada de los temporales acaecidos en el mes de junio de 1997, la totalidad de las comunas de las regiones III, IV, V, VI, VII, VIII, IX y Metropolitana de Santiago, dicto la siguiente
+R e s o l u c i ó n:
