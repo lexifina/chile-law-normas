@@ -1,5 +1,2 @@
-ARTICULO 26 Los terminales rodoviarios interurbanos se permitirán sólo en las Zonas C y E establecidas en el Artículo 21 debiendo ceñirse a la normativa de estas zonas, además de las siguientes condiciones:
-a) Distancia mínima entre dos terminales: 600 m.
-b) Vías desde las que se permitirá acceder: vías no intercomunales y con un ancho mínimo de 20 m. entre líneas oficiales.
-c) Distanciamiento mínimo de las edificaciones a los deslindes laterales y de fondo será de 5 m. Antejardín:
-10 m. mínimo. La faja de aislación resultante deberá ser arborizada.
+ARTICULO 26
+En las distintas áreas, los proyectos de densificación que se ejecuten a través de nuevas edificaciones y que contemplen locales destinados a otros usos no residenciales a nivel de primer piso, deberán considerar para estos últimos, una altura mínima de 3 metros medidos verticalmente desde el nivel de la acera hasta el nivel del cielo.

@@ -1,1 +1,4 @@
-ARTICULO 20 Los Monumentos Históricos y Zonas Típicas graficados en el mismo Plano PRS-02 son los declarados como tales de acuerdo a la Ley No. 17.288 de Monumentos Nacionales, debiendo por lo tanto aplicarse en ellos las normas de protección establecidas por dicha Ley.
+LIB. BDO. O'HIGGINS ENTRE MANUEL RODRIGUEZ PONIENTE Y UNION LATINOAMERICANA; EXCLUIDOS LOS PREDIOS CORRESPONDIENTES AL SECTOR DE CONSERVACION B4; EJE ARTURO GODOY ENTRE UNION LATINOAMERICANA Y BASCUÑAN GUERRERO, EJE BASCUÑAN GUERRERO ENTRE ARTURO GODOY Y SALVADOR SANFUENTES, SALVADOR SANFUENTES ENTRE BASCUÑAN GUERRERO Y EXPOSICION.
+- PONIENTE: EJE DE EXPOSICION ENTRE SALVADOR
+SANFUENTES Y AV. LIB. BDO. O'HIGGINS, EJE DE AV. MATUCANA ENTRE AV. LIB. BDO. O'HIGGINS Y AGUSTINAS, FONDOS DE PREDIOS DE ACERA PONIENTE DE AV. MATUCANA ENTRE AGUSTINAS Y SANTO DOMINGO, EJE AV. MATUCANA ENTRE SANTO DOMINGO Y CARRASCAL. ARTICULO 20
+Los proyectos de densificación que se ejecuten a través de nuevas edificaciones, al momento de solicitar la recepción final, deberán tener materializados los jardines de acuerdo al porcentaje del área libre destinado a dicho efecto, según lo establecido para cada zona o sector.
