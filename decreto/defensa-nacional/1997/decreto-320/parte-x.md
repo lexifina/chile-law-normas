@@ -1,0 +1,1 @@
+Nómbrase, a contar desde esta fecha, Director de la Dirección de Previsión de Carabineros de Chile (Grado 3), de la E.U.S., al señor General (R) de Carabineros don Luis Jorge Sueyras Moore (RUN. Nº 4.838.485-4), quien por razones impostergables del buen servicio, asumirá de inmediato sus funciones.
