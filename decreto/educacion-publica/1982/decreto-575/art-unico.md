@@ -1,0 +1,1 @@
+Artículo único: Los procesos administrativos iniciados hasta la fecha de publicación de la Ley 18.103 de 1982, inclusive, continuarán substanciándose hasta su término definitivo por las disposiciones contenidas en el Título IX del decreto ley Nº 2.327, de 1978, y en el Título IX del Decreto Supremo de Educación Nº 1.191, de 1978.
