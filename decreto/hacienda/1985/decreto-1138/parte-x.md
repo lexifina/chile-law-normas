@@ -1,0 +1,1 @@
+Los emolumentos del personal de la Administración Pública a que se refiere el No. 2 del decreto de Hacienda No. 159, de 1982, que corresponde pagar el día 22 de cada mes, se ajustarán en el mes de diciembre de 1985 el dia viernes 20 de ese mes.
