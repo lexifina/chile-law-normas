@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro de Justicia don Francisco Guillermo Cumplido Cereceda, por el período comprendido entre el 11 y el 19 de Mayo de 1992, ambas fechas inclusive.
