@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, y por el término de diez años, a doña Rosa Vera, viuda del guarda-hilos del Telégrafo del Estado, don Liborio Reyes, y a sus menores hijos, una pension anual de ochocientos pesos ($ 800).
