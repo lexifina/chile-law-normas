@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa Eléctrica de Camiña Limitada, de la localidad de Camiña, Iquique, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Enso González González, Notario Público de la ciudad de Pozo Almonte, bajo el Nº 253, con fecha 13 de noviembre de 1995.
