@@ -1,0 +1,6 @@
+ESTABLECE NORMAS SOBRE ASIGNACION DE CUOTAS INDIVIDUALES DE EXTRACCION PARA LAS PESQUERIAS DEL RECURSO LOCO QUE INDICA
+Núm. 1.077.- Valparaíso, 16 de Noviembre de 1994.- Visto: Lo informado por el Departamento de Pesquerías de esta Subsecretaría; la Ley N° 18.892 y sus modificaciones; los Decretos Supremos N° 126, de 1988, N° 614, de 1991, N° 574, de 1992 y N° 310 de 1994, y los Decretos Exentos N° 115, de 1992, N° 196, de 1993, N° 131 y N° 170, de 1994, todos del Ministerio de Economía, Fomento y Reconstrucción, el Decreto Supremo N° 203 de 1991 del Ministerio de Defensa Nacional; las Resoluciones N° 1.095 de 1993 y N° 1.075, de 1994, ambas de la Subsecretaría de Pesca.
+Considerando:
+Que se encuentra vigente el Decreto Supremo N° 574, de 1992, que reglamenta la aplicación del Régimen Bentónico de Extracción y Proceso para el recurso loco, Concholepas concholepas.
+Que el artículo 14° del Decreto Supremo N° 574, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, establece que la Subsecretaría de Pesca mediante Resolución indicada en el Artículo 7° definirá el período de entrega efectiva de los certificados de extracción correspondientes a las cuotas iniciales y suplementarias.
+Resuelvo:
