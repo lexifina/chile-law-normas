@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 1 de marzo de 2002, en el cargo de Secretario Regional Ministerial de Minería, en la Primera Región de Tarapacá, Provincia de Iquique, al señor Olaff Olmos Figueroa, chileno, casado, arqueólogo antropólogo, Cédula Nacional de Identidad Nº 5.617.496-6, en el grado 5 de la Escala Unica de remuneraciones.
