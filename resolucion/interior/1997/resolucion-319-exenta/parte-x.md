@@ -1,0 +1,5 @@
+1.- Autorízase a la "Fundación Refugio de Cristo" para realizar una Colecta a nivel regional, el día 1 de julio de 1997.
+2.- Las utilidades producto de esta Colecta deberán ser destinadas a cubrir los gastos que tiene que afrontar la Institución en los 9 Refugios ubicados desde Valparaíso a La Calera.
+3.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por la Intendencia, por la Gobernación Provincial o por las personas que sean designadas para que representen a dichas autoridades.
+4.- La Institución objeto de la presente autorización deberá acreditar la publicación de la presente Resolución en el Diario Oficial con anterioridad a la fecha de la colecta, y remitir a esta Intendencia, dentro de los sesenta días siguientes a dicha fecha, un informe detallado del monto de lo recaudado y de su inversión.
+5.- El incumplimiento a lo dispuesto en el Reglamento sobre realización de colectas, D.S. 955 (I) de 1974 y de sus modificaciones, será causal suficiente para denegar, a la persona jurídica infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil y penal en que pudiera incurrir.
