@@ -1,6 +1,6 @@
 # Decreto Ley 247: ESTABLECE NORMAS SOBRE TRATADOS INTERNACIONALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=214561&idVersion=1974-01-17>
-- Date: 1974-01-17 (LeyChile (BCN), versión «Texto Original» vigente desde el 17 de enero de 1974 (1974-01-17); publicada en el Diario Oficial el 17 de enero de 1974, promulgada el 31 de diciembre de 1973)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=214561&idVersion=1990-01-19>
+- Date: 1990-01-19 (LeyChile (BCN), versión «Última Versión» vigente desde el 19 de enero de 1990 (1990-01-19))
 - Text layer: html
 - Units: 5
