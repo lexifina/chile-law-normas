@@ -1,0 +1,2 @@
+"Artículo único. Agrégase al artículo único de la ley N.o 12,659, de 28 de Octubre de 1957, el siguiente inciso final:
+"Para los efectos del seguro de vida, el señor Skewes se considerará que cumple con todas las disposiciones legales y reglamentarias por las que se rige la Caja Nacional de Empleados Públicos y Periodistas, desde la fecha misma de su jubilación, descontándose a los beneficiarios toda imposición que faltere conforme a las disposiciones legales o reglamentarias comunes.""
