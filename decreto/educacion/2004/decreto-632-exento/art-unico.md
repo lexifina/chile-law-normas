@@ -1,0 +1,1 @@
+Articulo único: Autorízase la extracción desde el territorio nacional del Khipu Inca Nº 0906 de la Colección Blanco Encalada de propiedad del Museo Chileno de Arte Precolombino, para ser exhibido en la exposición organizada por el National Museum of Australia de Canberra, entre el 1 de octubre de 2004 y el 1 de mayo de 2006.
