@@ -59,8 +59,7 @@ Galanthus (bulbos) : Libres de Merodon equestris.
 Galtonia (bulbos) : Libres de Merodon equestris.
 Gladiolus (cormos) : Libres de Urocystis
 gladiolicola, Uromyces
-transversalis, Toba
-Streak Virus. Además deberán
+transversalis. Además deberán
 estar libres Ditylenchus
 destructor y Pratylenchus
 penetrans o ser tratados
@@ -139,8 +138,7 @@ destructor, Ditylenchus
 dipsaci, Pratylenc
 penetrans, Phytophthora
 erythroseptica, Eume
-spp. Merodon equestris,
-Tobacco Streak Virus.
+spp. Merodon equestris.
 (Ver punto 2).
 Zantedeschia (bulbos) : Libre de Phytophthora
 erythroseptica.
