@@ -1,0 +1,1 @@
+Artículo séptimo: La Unidad del Ministerio del Interior encargada de la Seguridad Ciudadana tendrá a su cargo la acuñación de los distintivos, galvanos y diplomas a que se refiere el presente reglamento, siendo también responsable de la conservación de los cuños respectivos.
