@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las unidades municipales a quienes corresponda y archívese.- Orlando López Sánchez, Alcalde (S).- Marta Arqueros Valer, Secretario Municipal (S)
