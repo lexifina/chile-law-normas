@@ -1,0 +1,1 @@
+Artículo 7° Facúltase al Presidente de la República para fijar por decreto supremo, que tendrá número de ley, el texto refundido de todas las disposiciones legales en actual vigencia referentes a la Dirección del Trabajo, debiendo contener las modificaciones que la presente ley le introduce".
