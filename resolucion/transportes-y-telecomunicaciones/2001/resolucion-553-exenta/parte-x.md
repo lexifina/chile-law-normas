@@ -1,0 +1,1 @@
+El Ministerio de Transportes y Telecomunicaciones llama a un proceso de licitación pública para la prestación de servicios urbanos combinados de transporte público remunerado de pasajeros mediante buses en vías de la ciudad de Santiago (Licitación Metrobús 2001), las que se precisarán en las bases técnicas a que deberá sujetarse la referida licitación.
