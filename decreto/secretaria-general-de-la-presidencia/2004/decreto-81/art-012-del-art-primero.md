@@ -1,0 +1,1 @@
+Artículo 12.- El documento debe poder soportar firma y cifrado, de conformidad con las normas técnicas que rijan estos procesos. La incorporación de firma electrónica deberá hacerse de conformidad con XML Signature.
