@@ -1,0 +1,4 @@
+1°.- Apruébase el Plan Regulador Comunal de Andacollo, en conformidad a lo indicado en la Memoría Explicativa, el Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PRA-1 denominado "Plan Regulador Comunal de Andacollo", confeccionado a escala: 1:5.000 por el Arquitecto Sr. Francisco Otava V.R., documentos que por la presente resolución se aprueben.
+2. Establécese que de acuerdo a lo dispuesto en el Art. 54 de la Ley General de Urbanismo y Construcciones, el Límite Urbano fijado por decreto supremo N° 6.130 Interior del 7 de Diciembre 1940, es reemplazado por este nuevo instrumento de planificación.
+3. Publíquense el texto íntegro de esta resolución y la Ordenanza Local ya referida, en el Diario Oficial y en extracto, en un diario de mayor circulación en la Comuna.
+4. Archívese en el Conservador de Bienes Raíces respectivo, el Plano PRA-1 anteriormente identificado.
