@@ -1,0 +1,1 @@
+Inclúyese en la lista de mercaderías que pueden descargarse en forma permanente por el Puerto Menor de San Antonio, establecida en el artículo 2.o de la ley N.o 12.888, a los tractores destinados a faenas agrícolas que se aforan por la Partida 1.480 del Arancel Aduanero.
