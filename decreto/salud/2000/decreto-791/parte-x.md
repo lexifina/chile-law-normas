@@ -1,0 +1,2 @@
+1.- Desígnase a D. Ulises del Carmen Figueroa Olave, RUN 9.688.092-8, Subdirector Administrativo grado 3º EUS., del Servicio de Salud Ñuble, en segundo orden de subrogancia del cargo de Director del Servicio antes señalado, a contar del 1 de noviembre del 2000, en caso de ausencia o impedimento del titular.
+2.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
