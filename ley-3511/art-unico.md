@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados a la Cámara de Diputados por el Secretario de ella, don Enrique González Edwards, que se encuentra imposibilitado para continuar en el desempeño de sus funciones, concédesele el derecho de jubilar con el sueldo íntegro asignado a su empleo.
