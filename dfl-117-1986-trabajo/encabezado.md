@@ -1,0 +1,3 @@
+MODIFICA PLANTAS DE LA DIRECCION DEL TRABAJO, SERVICIO DE SEGURO SOCIAL Y CAJA DE PREVISION DE EMPLEADOS PARTICULARES
+D.F.L. N° 117.- Santiago, 16 de Junio de 1986.- Vistos: Lo dispuesto en los artículos 77°, 78° y 79°, de la Ley N° 18.482,
+Decreto:
