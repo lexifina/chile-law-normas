@@ -1,0 +1,3 @@
+Artículo 10°: El Administrador Municipal, con la colaboración de las unidades correspondientes y previa visación de la Secretaría Municipal, informará al Alcalde el cumplimiento de las exigencias establecidas en el artículo 6° y solicitará su inscripción en el Registro. La inscripción se dispondrá por decreto alcaldicio.
+Cualquier irregularidad en cuanto a la veracidad de los antecedentes presentados será causal para rechazar la solicitud de inscripción de una institución.
+Será responsabilidad del Administrador Municipal solicitar a las instituciones aclaraciones sobre la presentación de antecedentes o la entrega de los documentos faltantes o complementarios de los ya presentados.
