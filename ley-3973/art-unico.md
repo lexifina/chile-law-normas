@@ -1,0 +1,1 @@
+"Artículo único.- Se concede, por gracia, a la viuda del juez letrado de Coquimbo don Juan Ramon Pomar, doña Virjinia Mardónes viuda de Pomar, y a sus hijos menores, una pension de doscientos pesos ($ 200) mensuales, de que gozarán con arreglo a la lei de montepío militar."
