@@ -1,0 +1,1 @@
+Artículo 23º.- Los monumentos nacionales y zonas típicas declaradas por D.S. del Ministerio de Educación, son los que se grafican en el plano PRV-02 y se regirán por lo dispuesto en la Ley N° 17.288, Ley de Monumentos Nacionales.

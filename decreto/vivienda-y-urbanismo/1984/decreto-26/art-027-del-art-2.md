@@ -1,0 +1,2 @@
+Artículo 27º.- La Red Vial Estructurante de la comuna de Valparaíso está constituida por las vías indicadas en el cuadro del presente artículo, las que se encuentran identificadas gráficamente en el Plano PRV-01. Los anchos mínimos entre líneas de edificación de las vías estructurantes serán los indicados en el cuadro antes mencionado y el distancimiento desde la línea de edificación al eje de cada vía, no podrá ser inferior a la mitad del ancho señalado en dicho cuadro.
+NOTA: Ver Diario Oficial Nº 31.851, del día Martes 17 de Abril de 1984, páginas diez y once.
