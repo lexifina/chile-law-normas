@@ -1,0 +1,7 @@
+Artículo sexto: Procedimiento.
+a) Fiscalización y vigilancia de la presente Ordenanza.
+Corresponderá a Inspectores Municipales y Carabineros, quienes deberán denunciar las infracciones o contravenciones que sorprendan al Juzgado de Policía Local correspondiente, citando personalmente al inculpado si estuviere presente, o por escrito si estuviere ausente, mediante nota que se dejará en lugar visible del domicilio del infractor para que comparezca a la audiencia más próxima, indicando día y hora, bajo apercibimiento de proceder en su rebeldía.
+b) El procedimiento: ser el establecido en la Ley 18.287.
+c) Lo anterior se entiende sin perjuicio de las atribuciones que correspondan a la Dirección General de Aguas y a la Dirección de Vialidad, Obras Fluviales del Ministerio de Obras Públicas.
+d) Colaboración: Podrán colaborar en el cumplimiento de esta tareas, de conformidad ten las atribuciones que les otorga el Código de Aguas, las siguientes personas: Los Directores, empleados y funcionarios de la Junta de Vigilancia de la Primera Sección del Río Mapocho; los Directores, funcionarios y empleados de las Asociaciones de Canalistas de la Primera Sección del Rio Mapocho y los propietarios ribereños y aledaños.
+Las personas u organismos mencionados que sorprendan contravenciones a esta Ordenanza, deber n formular de inmediato el aviso correspondiente ante Carabineros o en las Oficinas Municipales, con el fin de que éstos formulen la denuncia respectiva a la autoridad que corresponda.
