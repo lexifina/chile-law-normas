@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Humberto Julio Reyes, Coronel, Ministro de Relaciones Exteriores, Subrogante.- Sergio Onofre Jarpa Reyes, Ministro del Interior.
