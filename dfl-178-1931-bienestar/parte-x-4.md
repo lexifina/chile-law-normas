@@ -1,0 +1,1 @@
+Artículo... Lo dispuesto en el artículo que se agrega a continuación del artículo 322 del Código del Trabajo, y en el artículo 327 del mismo Código, no se aplicará a los obreros que no tienen obligación de cumplir jornada u horario fijo de trabajo
