@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización no Gubernamental de Desarrollo Cordillera'', la cual podrá usar indistintamente el nombre de ''O.N.G. Cordillera'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 91, con fecha 15 de junio de 1998, ante el Notario Público de Santiago, Pedro Sadá Azar.
