@@ -1,0 +1,7 @@
+ESTABLECE OBLIGACION DE PROPORCIONAR INFORMACION DE LAS OPERACIONES DE COMPRAS Y VENTAS DE GANADO O CARNE Y SERVICIOS DE FAENAMIENTO, POR PARTE DE LOS CONTRIBUYENTES QUE SEÑALA
+Santiago, 25 de Mayo de 1993.- Hoy se ha resuelto lo que sigue:
+Núm. 3.454 exenta.- Visto: Lo dispuesto en los artículos 6°, letra A, N° 1 y 60, inciso octavo del Código Tributario; en la letra b) del artículo 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el D.F.L. N° 7, de 1980, del Ministerio de Hacienda.
+Considerando:
+1°.- Que los preceptos legales citados en los vistos autorizan al Servicio de Impuestos Internos para fijar normas y dictar órdenes para la aplicación y fiscalización de los impuestos y pedir declaración jurada por escrito sobre hechos, datos o antecedentes de cualquier naturaleza relacionados con terceras personas.
+2°.- Que, con el objeto de cautelar los intereses fiscales, esta Dirección estima conveniente hacer uso de las facultades antes mencionadas, para lo cual es necesario que los contribuyentes que sean, ferias de ganado, corredores de ganado, mataderos, industriales de la carne, comerciantes de ganado o cualquier otro que realice la actividad de los ya nombrados, informen al Servicio de Impuestos Internos, las operaciones de compras, ventas y/o servicios de faenamiento de ganado, de acuerdo al detalle que en el punto 2.- resolutivo se señala.
+Se resuelve:
