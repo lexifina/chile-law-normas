@@ -1,0 +1,4 @@
+Décimo Primero: Los permisos que se otorguen en conformidad a la presente Ordenanza serán esencialmente precarios y podrán ser dejados sin efecto sin derecho de acción ni indemnización alguna, cuando las necesidades municipales o el interés público, así lo exijan.
+Se entenderá entre otras que existe interés público si la mayoría absoluta de los peticionarios primitivos solicitare luego la apertura del pasaje.
+En caso de que la Municipalidad ponga término al permiso precario por cualquier causa, los beneficiarios deberán proceder, a su costa, al retiro del cierro y de todos los elementos que hubiesen sido colocados en la calle o pasaje, dentro del plazo de 3º días, contados desde la fecha de notificación del Decreto que pone término al permiso.
+Dicha notificación se practicará mediante el envío de carta certificada al domicilio del representante de los beneficiarios.
