@@ -1,0 +1,1 @@
+Suspéndese temporalmente la recepción de solicitudes para la obtención de permisos originarios y de aumentos de flota en el tráfico bilateral de transporte internacional terrestre de carga entre Chile y Uruguay.
