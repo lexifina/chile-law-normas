@@ -1,0 +1,1 @@
+Artículo 3°.- Los proyectos de decreto ley que, a la fecha de vigencia de esta ley, se encuentren pendientes en las Comisiones Legislativas o para resolución de la Junta, continuarán su tramitación de acuerdo con las normas de la presente ley.
