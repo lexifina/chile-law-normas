@@ -1,0 +1,1 @@
+Art. XXIV. La duración de este Tratado será de dos años y medio, a partir de la fecha del canje de ratificaciones. Por acuerdo expreso de ambos Gobiernos podrá prorrogarse hasta dos veces consecutivas y por períodos de tres meses cada vez.
