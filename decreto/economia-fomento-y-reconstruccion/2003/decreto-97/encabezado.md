@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 388, DE 1995
+Núm. 97.- Santiago, 13 de junio de 2003.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Recostrucción; las leyes Nº 10.336, Nº 18.575, Nº 19.653, Nº 19.713, Nº 19.822, Nº 19.849, Nº 18.892 Ley General de Pesca y Acuicultura cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 388 de 1995, del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que el artículo 50 A de la Ley General de Pesca y Acuicultura, incorporado por ley Nº 19.849, establece la facultad de reemplazar voluntariamente las inscripciones en el Registro Pesquero Artesanal.
+Que el Reglamento de Sustitución de Embarcaciones Artesanales y de Reemplazo de Inscripción de Pescadores en el Registro Artesanal, contenido en el D.S. Nº 388 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, no regula el reemplazo voluntario de inscripciones.
+Que, en consecuencia, corresponde modificar el reglamento antes individualizado, a objeto de establecer la forma y condiciones en que podrá ejercerse la facultad contenida en la norma legal citada.
+D e c r e t o:
