@@ -1,5 +1,6 @@
 1.- Llámese a participar en el presente proceso de Postulación a todos los postulantes de las comunas de la Región de Los Lagos que se señalan, inscritos en los Registros del Serviu Región de Los Lagos, regulado por el D.S. Nº 62 (V. y U) que cumplan con los requisitos y exigencias establecidas en la resolución exenta Nº 941.
-2.- El período para postular a este llamado, formalizando su postulación, complementando y/o actualizando la información necesaria y acreditando el ahorro mínimo exigido, ante el Serviu Región de Los Lagos, será desde el 3 al 16 de septiembre del 2002, ambas fechas incluidas.
+2.- El período para postular a este llamado, formalizando su postulación, complementando y/o actualizando la información necesaria y acreditando el ahorro mínimo exigido, ante el Serviu Región de
+Los Lagos, será desde el 3 al 30 de septiembre del 2002, ambas fechas incluidas.
 3.- El Ahorro mínimo para postular deber ser enterado hasta el 31 de agosto del 2002.
 4.- El Registro de Inscripción permanecerá cerrado el 17 de septiembre del 2002.
 5.- Los Subsidios Habitacionales considerados en este llamado corresponden a Programas Privados de Vivienda Nueva Básica y las condiciones generales de postulación válidas para las nueve (9) ofertas que se detallan, son las siguientes:
