@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Las naves que a la fecha de publicación del presente Decreto Supremo ya hubieren cancelado la tarifa anual, continuarán con su vigencia hasta el término del período que comprenda dicho pago.
