@@ -1,0 +1,1 @@
+Por resolución Nº 2.753, de 28 de noviembre de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200104057 presentada por SALMONES CALETA BAY S.A., para un centro de cultivo ubicado en sector norte Punta Redonda, isla Guar, seno Reloncaví, X Región.
