@@ -1,0 +1,2 @@
+1°.- Declárase que el decreto No. 563, de 1976, del Ministerio de Agricultura, que autorizó a don Lupercio Martínez Moreno, para instalar y operar un establecimiento destinado a la crianza, cultivo, reproducción y engorda de ostras, en isla Quihua, ha quedado sin efecto, por cuanto el titular del permiso paralizó la ejecución del proyecto y no lo reanudó dentro del plazo correspondiente.
+2°.- Transcríbase copia de la presente resolución a la Subsecretaría de Marina del Ministerio de Defensa Nacional.
