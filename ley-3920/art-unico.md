@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de un millon de pesos ($ 1.000,000), en los gastos que demande la celebracion de la próxima Conferencia Pan-Americana de Santiago.
