@@ -1,6 +1,6 @@
 # Resolución 1411 de 1992, Ministerio de Economía, Fomento y Reconstrucción, publicado el 28 de enero de 1993
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=36901&idVersion=1993-01-28>
-- Date: 1993-01-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de enero de 1993 (1993-01-28); publicada en el Diario Oficial el 28 de enero de 1993, promulgada el 31 de diciembre de 1992)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=36901&idVersion=1997-02-18>
+- Date: 1997-02-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de febrero de 1997 (1997-02-18))
 - Text layer: html
 - Units: 1
