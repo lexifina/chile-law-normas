@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Donald Mc-Intyre Griffiths" al Liceo Municipal C No. 8 de Puerto Williams, comuna de Navarino, provincia Antártica Chilena, XII Región de Magallanes y La Antártica Chilena.
