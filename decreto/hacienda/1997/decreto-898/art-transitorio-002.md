@@ -1,0 +1,1 @@
+Artículo 2º: Aquellos viáticos pagados a los funcionarios por las comisiones efectuadas en Avanzadas y Pasos Fronterizos, deberán ser reliquidados conforme a los valores señalados en el artículo 3º, a partir de la fecha indicada en el artículo 1º transitorio y hasta la entrada en vigencia del presente reglamento.

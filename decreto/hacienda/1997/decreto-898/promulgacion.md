@@ -1,0 +1,2 @@
+Tómase razón, comuníquese y publíquese. CARLOS FIGUEROA SERRANO, Vicepresidente de la República.- Manuel Marfán Lewis, Ministro de Hacienda (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Manuel Marfán Lewis, Subsecretario de Hacienda.
