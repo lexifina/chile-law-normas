@@ -1,0 +1,4 @@
+Artículo primero: Créase a partir de esta fecha el Consejo Asesor de Política de Defensa (CAPD), organismo consultivo de carácter permanente, que tendrá por finalidad formular recomendaciones respecto de los problemas relativos a la defensa nacional que le someta a su consideración el Ministro de Defensa Nacional.
+El Consejo de Política de Defensa depende del Ministro de Defensa Nacional y los integrantes del mismo previstos en la letra h) del artículo siguiente serán designados por esta autoridad, de entre personalidades de la esfera pública, académica y política de reconocida versación en cuestiones de seguridad, defensa y relaciones internacionales.
+Sus acuerdos serán adoptados por consenso y la participación de sus miembros será ad honorem.
+Los integrantes de la letra c) del artículo 2º actuarán por especial invitación de S.E. el Presidente de la República y no comprometerán a dichas instituciones.
