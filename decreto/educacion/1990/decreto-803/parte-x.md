@@ -1,0 +1,1 @@
+Artículo único.- Declárase Zona Típica el sector constituido por la Iglesia Nuestra Señora del Rosario, Casa Parroquial y Plaza de Armas de la ciudad de Curepto, comuna de Curepto, Provincia de Talca, VII Región del Maule.
