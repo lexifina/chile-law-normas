@@ -1,0 +1,9 @@
+ESTABLECE PROCEDIMIENTO DE ENTREGA DE INFORMACION DE LAS CAPTURAS EFECTUADAS DURANTE EL AÑO 2002, A DESEMBARCARSE EN EL AÑO 2003
+Núm. 1.389 exenta.- Valparaíso, 23 de diciembre de 2002.- Visto: Lo dispuesto en el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.982, Ley General de Pesca y Acuicultura; la ley Nº 19.713; el D.F.L. Nº 5 de 1983 y el decreto Nº 464 de 1995, ambos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 144 de 2001, del Servicio Nacional de Pesca y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que corresponde al Servicio Nacional de Pesca ejecutar la política pesquera nacional y fiscalizar su cumplimiento y, en especial, velar por la debida aplicación de las normas legales y reglamentarias sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+Que el decreto Nº 464 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, establece procedimiento para la entrega de información para actividades pesqueras y acuicultura.
+Que la resolución Nº 144 de 2001, del Servicio Nacional de Pesca, establece procedimientos de entrega de información para el control de las pesquerías sujetas a medidas de administración pesquera.
+Que las actividades pesqueras extractivas de los barcos fábrica se realizan en viajes de pesca de larga duración y que el único documento válido para la acreditación de sus desembarques es el formulario de desembarque de Barcos Fábrica BF-01.
+Que es necesario establecer un procedimiento para la entrega de información de aquellas capturas informadas en viajes cuya duración involucra fechas correspondientes a dos años calendarios consecutivos.
+R e s u e l v o:
