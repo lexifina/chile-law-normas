@@ -1,0 +1,3 @@
+Partido del Sur
+BALANCE GENERAL AÑO 1996
+R.U.T. N° 71.412.300-9
