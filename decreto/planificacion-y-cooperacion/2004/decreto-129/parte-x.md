@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 12 de agosto de 2004, la renuncia voluntaria presentada por doña Verónica Rodríguez Cáceres (RUT 11.765.492-3), Secretario Regional, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región del Maule (Talca).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
