@@ -1,0 +1,2 @@
+Artículo 23.- El derecho a solicitar los beneficios que concede el Bienestar caducará luego de transcurridos seis meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlos.
+En el caso de los funcionarios que se acojan a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y la del cese de sus funciones, siempre y cuando el afiliado efectúe las cotizaciones de Bienestar correspondientes a todo ese período.
