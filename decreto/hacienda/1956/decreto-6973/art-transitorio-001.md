@@ -1,0 +1,1 @@
+Artículo 1° Mientras no se indique por decreto supremo y conforme al procedimiento establecido por el artículo 9° las mercaderías de importación permitida se entenderá que pueden importarse libremente las que estén autorizadas al 18 de Agosto de 1956.
