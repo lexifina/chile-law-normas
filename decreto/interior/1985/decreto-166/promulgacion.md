@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y Publíquese. AUGUSTO PINOCHET UGARTE, General Ejército, Presidente de la República. SERGIO O. Jarpa Reyes, Ministro del Interior. Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
