@@ -1,1 +1,1 @@
-Artículo 2.o La Comisión de Cambios Internacionales fijará la cuota de divisas para importación de artículos suntuarios en las provincias de Chiloé, Aysen y Magallanes, para el año 1956 en la proporción correspondiente."
+Artículo 2.o El Banco Central de Chile fijará la cuota de divisas para importación de artículos suntuarios en las provincias de Chiloé, Aysen y Magallanes, para el año 1956 en la proporción correspondiente.
