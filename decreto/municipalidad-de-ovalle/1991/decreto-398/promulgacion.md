@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese a Carabineros de Chile. Secretaría Municipal, Dirección de Finanzas y Administración. Dirección de Obras Municipales, Unidad de Control, Juzgado de Policía Local. Asesoría Jurídica, Inspectores Municipales.- Archívese.- Ester Gutiérrez Zepeda, Alcalde subrogante.- María Godoy Milla, Secretario Municipal subrogante.
