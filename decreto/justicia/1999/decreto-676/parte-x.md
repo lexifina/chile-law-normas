@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Deportiva y Cultural del Banco BHIF'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 15 de octubre de 1998, otorgada ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
