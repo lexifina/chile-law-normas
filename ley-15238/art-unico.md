@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia y para todos los efectos legales, en la hoja de servicios de don Pedro Mandiola Lobos, actual empleado del Senado, los seis años, dos meses y veintiocho días que sirvió en la Embajada del Brasil, desde el 1.o de Marzo de 1931 hasta el 28 de Mayo de 1937.
+El gasto que demande la aplicación de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
