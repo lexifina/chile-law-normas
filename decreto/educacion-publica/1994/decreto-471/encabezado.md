@@ -1,0 +1,3 @@
+NOMBRA A DON AGUSTIN SQUELLA NARDUCCI COMO RECTOR DE LA UNIVERSIDAD DE VALPARAISO
+Núm. 471.- Santiago, 12 de Agosto de 1994.- Visto: Lo dispuesto en el D.F.L. N° 147, de 1981, de Educación; Ley N° 19.305; Decreto Supremo de Educación N° 638 de 1990; lo dispuesto en los artículos 32 N° 12 y 35 de la Constitución Política del Estado; Carta de 27 de Julio de 1994, de la Junta Directiva de la Universidad de Valparaíso; Acta de la Nonagésima Sexta Sesión de la Junta Directiva de la misma Universidad; Acta final y Escrutinios General del Tribunal Calificador Elecciones para elección de Rector de la Universidad de Valparaíso de 22 de Julio de 1994;
+Decreto:
