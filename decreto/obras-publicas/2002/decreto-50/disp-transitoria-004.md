@@ -1,0 +1,1 @@
+Artículo cuarto: De ser necesaria la definición de requisitos y características especiales para los revisores independientes de instalaciones domiciliarias de agua potable y de alcantarillado a que se refiere el artículo 25º del Reglamento, éstos serán establecidos a través del Reglamento a que alude el artículo 116º bis del DFL 458/75; Ley General de Urbanismo y Construcciones.
