@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América en Materia de Cooperación Educativa, suscrito el 26 de febrero de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
