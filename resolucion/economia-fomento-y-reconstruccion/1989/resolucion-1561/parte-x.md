@@ -1,0 +1,6 @@
+Por resolución No. 1.561, de 27 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción se autoriza a don Juan Millán Millán, R.U.T.
+No. 2.297.862-4 domiciliado en la localidad de Pucho, Sector Hueldén, Comuna de Ancud, Provincia de Chiloé, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en la localidad de Pucho, Sector Hueldén, Comuna de Ancud, Provincia de Chiloé, X Región, en un área de 10.050 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1623 y la Carta del Instituto Hidrográfico de la Armada No. 710:
+Vértice A Latitud 41° 55' 47,20" S Longitud 73° 32' 30,00" W
+Vértice B Latitud 41° 55' 49,00" S Longitud 73° 32' 24,00" W
+Vértice C Latitud 41° 55' 51,10" S Longitud 73° 32' 25,10" W
+Vértice D Latitud 41° 55' 49,30" S Longitud 73° 32' 31,10" W El alga provendrá de centros de cultivos autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
