@@ -1,0 +1,9 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División Jurídica
+Cursa con alcance el decreto Nº 283 del año 2001, del Ministerio de Salud
+Nº 48.439.- Santiago, 24 de diciembre de 2001.
+Esta Contraloría General ha procedido a tomar razón del documento individualizado en el epígrafe, mediante el cual se sustituye el artículo 4º del decreto Nº 1.704 de 1993, de esa Secretaría de Estado, que aprobó el Reglamento para el Ejercicio de las Profesiones Auxiliares de la Medicina, Odontología y Química y Farmacia.
+Sin embargo, cumple con hacer presente -en atención a que el nuevo artículo 4º señala, en lo que interesa, que solamente podrán ejercer como auxiliares paramédicos de odontología quienes cuenten con el título respectivo obtenido de conformidad con los artículos 6º y siguientes del mismo reglamento-, que tal como se expresó en el oficio Nº 35.688, de 1994, con el que se cursó dicho reglamento, las disposiciones de éste no resultan aplicables a las personas que obtengan el título respectivo por estudios efectuados en liceos técnicos profesionales, centros de formación técnica u otros establecimientos de educación superior reconocidos oficialmente, toda vez que de acuerdo con lo manifestado por una reiterada jurisprudencia administrativa emanada de este Organismo Fiscalizador -contenida en los dictámenes Nº 31.549 y 31.553, ambos de 1988, 16.317 y 33.852, ambos de 1989, 26.758 de 1996, 18.051 de 1998, y 19.586, del año 2001, entre otros-, conforme al ordenamiento jurídico quienes están en posesión de un título otorgado por tales entidades se encuentran habilitados para ejercer su especialidad sin necesidad de satisfacer otros supuestos de conocimientos o competencia.
+Con el alcance que antecede, se ha dado curso regular al instrumento de la suma.
+Saluda atentamente a Ud., Arturo Aylwin Azócar, Contralor General de la República.
+A la señora Ministra de Salud Presente
