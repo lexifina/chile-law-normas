@@ -1,0 +1,1 @@
+Artículo 46.- Toda la documentación que respalde las operaciones correspondientes a las inversiones que se realicen con recursos de los Fondos de Pensiones en el extranjero, deberá permanecer en poder de las Administradoras por el tiempo y condiciones establecidos por la Superintendencia mediante una norma de carácter general.
