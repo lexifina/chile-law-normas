@@ -1,0 +1,3 @@
+FIJA NORMAS PARA EL PAGO DE LAS SUBVENCIONES QUE FIGUREN NOMINATIVAMENTE EN LA LEY DE PRESUPUESTOS DE CADA AÑO
+El Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
