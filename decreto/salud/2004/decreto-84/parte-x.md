@@ -1,0 +1,1 @@
+1.- Modifícase el decreto Nº 209 de 2002, del Ministerio de Salud, que aprueba el Reglamento de Piscinas de Uso Público, sustituyendo en su artículo 11 el parámetro de calidad de coliformes totales "? 20 colonias/ml" por la siguiente: "? 20 colonias/100 ml.".
