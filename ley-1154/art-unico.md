@@ -1,0 +1,1 @@
+Artículo único.- Declárase, por gracia, que el capitan de Ejército, don Manuel Arismendi, tiene derecho a que su pensión de invalidez le sea abonada como si se hubiese inhabilitado en actos de servicio, de conformidad con lo dispuesto en el artículo 1º, inciso 2.º de la lei de 4 de febrero de 1893.
