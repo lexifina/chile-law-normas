@@ -1,0 +1,3 @@
+1°.- Artículo 1°.- Prorróganse hasta el 31 de agosto de 1986, las inscripciones en el Registro General de Contratistas que vencían el 30 de junio de 1986.
+2°.- Todas las propuestas que se llamen hasta el 31 de agosto de 1986, se regirán en lo que se refiere al Registro General de Contratistas y a la capacidad económica a que alude el artículo 20, por las normas vigentes al 30 de mayo de 1986.
+3°.- Dada la urgente necesidad de contar con estas modificaciones, solicita para el presente Decreto la tramitación de urgencia de 5 días que indica el inciso 3° del artículo 111 del Decreto M.O.P. No. 204, de 1984, que fija el texto actualizado de la ley No. 15.840.
