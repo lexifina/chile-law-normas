@@ -1,0 +1,1 @@
+Artículo 1º.- El encasillamiento en los nuevos Grados que dispone este decreto ley, no se considerará ascenso. En ningún caso este encasillamiento podrá alterar el orden de antigüedad o precedencia existente en los respectivos escalafones a la fecha de vigencia del presente decreto ley.
