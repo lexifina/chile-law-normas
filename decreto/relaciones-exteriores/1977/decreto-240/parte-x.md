@@ -1,0 +1,2 @@
+Y por cuanto, dicho Acuerdo ha sido aceptado por mí, y fue celebrado bajo el marco jurídico del Convenio Básico de Asistencia Técnica entre la República de Chile y la República del Ecuador, suscrito el 26 de febrero de 1969, y promulgado por decreto supremo 858, de 11 de enero de 1971,
+Por cuanto, y en uso de la facultad que me confiere el artículo 5° del decreto ley 247, de 17 de enero de 1974, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
