@@ -1,0 +1,3 @@
+FIJA NORMAS PARA EL COBRO DE LA CONTRIBUCION DE ALCANTARILLADO Y DESAGÜES POR LA EMPRESA MUNICIPAL DE DESAGÜES DE VALPARAISO Y VIÑA DEL MAR
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
