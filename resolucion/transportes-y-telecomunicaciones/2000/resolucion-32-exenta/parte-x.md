@@ -1,0 +1,1 @@
+Agréguese al resuelvo de la resolución Nº 153 de 27 de diciembre de 1999, al final, a continuación de la frase ''a más tardar el 1º de marzo de 2000'' lo siguiente: las concesionadas en Antofagasta y, a más tardar el 1º de abril de 2000, las concesionadas en Calama.
