@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República.- Germán Molina Valdivieso, Ministro de Transportes y Telecomunicaciones.- Enrique Krauss Rusque, Ministro del Interior.- Roberto Pliscoff Vásquez, Subsecretario de Telecomunicaciones.
