@@ -1,0 +1,1 @@
+Artículo 2°.- Déjanse sin efecto los reparos efectuados por la Contraloría General de la República a los Tesoreros Comunales y Provinciales por las rendiciones de cuentas municipales al 31 de Diciembre de 1964, siempre que no hubieren recaído en hechos constitutivos de delitos."
