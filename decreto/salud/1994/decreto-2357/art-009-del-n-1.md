@@ -1,0 +1,1 @@
+Artículo 9°: Los centros de diálisis deberán mantener debidamente actualizado y a disposición de la autoridad sanitaria un registro de todo su personal, con los documentos que acrediten el cumplimiento de los requisitos de título o de experiencia previstos en este reglamento.

@@ -1,0 +1,1 @@
+Artículo 1°: El presente reglamento se aplicará a todas las unidades o establecimientos destinados a otorgar la prestación de diálisis, que comprende la aplicación y control de la técnica por profesionales.

@@ -1,0 +1,1 @@
+Artículo 17: Los centros de diálisis deberán notificar a la autoridad sanitaria competente los casos de pacientes con evidencias serológicas y clínicas de los virus de la hepatitis B y C y de portadores del virus de inmunodeficiencia humana que se encuentren en tratamiento de diálisis, de acuerdo a las normas técnicas que rijan la materia.
