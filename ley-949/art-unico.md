@@ -1,0 +1,1 @@
+ARTICULO UNICO. Elévase, por gracia, a ciento cincuenta pesos mensuales la pension de montepio militar de que actualmente disfruta doña Juana Bunster viuda del vice-almirante de la Armada Nacional, don Santiago Jorje Bynon.
