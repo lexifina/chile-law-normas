@@ -1,5 +1,6 @@
 1.o Los Cuerpos de Bomberos que se organicen en el país y que soliciten el beneficio de la personalidad jurídica, deberán cumplir, además de los requisitos generales exigidos por el decreto reglamentario nº 1540, de 20 de Mayo de 1966, los especiales que se indican a continuación:
-a) DEROGADA;
+a) Que en la ciudad o comuna respectiva no existan instituciones análogas en funciones o ya autorizadas;
+Sin embargo, en caso de manifiesta necesidad, podrá autorizarse la formación de un Cuerpo de Bomberos, previo informe de la Comisión Especial creada por la Ley Nº 12.027, de fecha 9 de Junio de 1956."
 b) Que la Compañía solicitante esté compuesta por un mínimum de veinte voluntarios activos;
 c) Que estos veinte voluntarios elijan un Directorio provisorio compuesto por un director, un capitán, un secretario y un tesorero;
 d) Que se disponga de un carro-bomba a lo menos y de un material mínimo de escalas, mangueras y pitones;
