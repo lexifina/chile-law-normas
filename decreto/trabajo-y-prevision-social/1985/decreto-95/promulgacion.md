@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alfonso Márquez de la Plata Yrarrazaval, Ministro del Trabajo y Previsión Social.- Sergio Gaete Rojas, Ministro de Educación Pública.
+Lo que transcribo a U. para su conocimiento.- Saluda a Ud.- Alfredo Grasset Martínez, Subsecretario de Previsión Social, subrogante.
