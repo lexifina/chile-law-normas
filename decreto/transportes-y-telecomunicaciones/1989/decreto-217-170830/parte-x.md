@@ -1,0 +1,2 @@
+1.- Facúltase a los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones para que por resolución fijen, en las comunas de su respectiva Región, donde es obligatorio el uso de taxímetro, el área dentro del cual tendrá vigencia el uso de éste como mecanismo de cobro tarifario.
+2.- Derógase la resolución sin tramitar Nº 68, de 24 de octubre de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
