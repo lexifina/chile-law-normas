@@ -1,0 +1,1 @@
+Artículo único: Confiérese el patrocinio oficial del Gobierno a la Feria de la Asociación Gremial de Medianos y Pequeños Industriales Metalúrgicos CORMETAL, "EXPOMETAL 89", que se realizará en la ciudad de Santiago, recinto de eventos de la ex Estación Mapocho de dicha ciudad, entre los días 08 al 19 de Septiembre de 1989, ambas fechas inclusive.
