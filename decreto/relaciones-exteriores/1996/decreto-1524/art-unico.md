@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Colaboración Cultural, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Italiana el 18 de abril de 1991; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
