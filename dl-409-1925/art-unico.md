@@ -1,1 +1,0 @@
-Artículo único. Suprímese del inciso segundo del artículo 149 de la Lei de Organización y Atribuciones de los Tribunales, de 15 de octubre de 1875, la frase 'y el tiempo de vacaciones de cada año, que comenzará el quince de enero y durará hasta el primero de marzo'.
