@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación de Industriales para el Desarrollo Social de la Comuna de Maipú", con domicilio en Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos que dan testimonio las escrituras públicas de fechas 5 de Mayo de 1976 y 30 de Octubre de 1976, otorgadas ante el notario público de Santiago, don Enrique Morgan Torres.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349 de 1974, modificado por el decreto ley N° 911, de 1975.
