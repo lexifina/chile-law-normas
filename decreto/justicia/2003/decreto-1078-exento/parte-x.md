@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Fabry Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de abril de 2002 y 8 de octubre de 2003, otorgadas en las Notarías Públicas de Valparaíso, de don Ricardo Maure Gallardo, la primera y de Santiago, de doña Nancy de la Fuente Hernández, la segunda.
