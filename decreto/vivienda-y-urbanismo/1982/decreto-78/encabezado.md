@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE TALCAHUANO
+Santiago, 18 de Mayo de 1982.- Hoy se decretó lo siguiente:
+Núm. 78.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del D.L. Nº 1.305, de 1976; los artículos 41º, 42º, 43º y 44º del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio Nº 263, de 13 de Julio de 1981, de la Ilustre Municipalidad de Talcahuano; el ordinario Nº 156, de 23 de Febrero de 1982, de la Secretaría Ministerial de Vivienda y Urbanismo VIII Región del Bío-Bío; el ordinario Nº 69, de 5 de Abril de 1982, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+Decreto:
