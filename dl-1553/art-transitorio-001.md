@@ -1,0 +1,2 @@
+Artículo transitorio.- La presente Acta Constituciónal comenzará a regir ciento ochenta días después de su publicación en el Diario Oficial, con excepción de lo prescrito en el artículo 13, que entrará en vigencia desde la fecha de dicha publicación y de lo dispuesto en el artículo 14, que empezará a regir conjuntamente con el Acta Constituciónal N° 3, el 18 de Septiembre de 1976.
+Dentro del plazo de ciento ochenta días referido en el inciso anterior, deberá dictarse la ley complementaria de la presente Acta Constituciónal.
