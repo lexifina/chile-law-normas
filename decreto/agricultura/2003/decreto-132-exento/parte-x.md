@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la XII Feria Internacional Forestal, Celulosa y Papel, Expocorma'2003, organizada por la Corporación Chilena de la Madera A.G., que se realizará en la ciudad de Coronel, del 12 al 15 de noviembre de 2003, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº11.534.
