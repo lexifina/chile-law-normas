@@ -1,0 +1,1 @@
+Artículo 8°- Las empresas, entidades o establecimientos que actualmente poseen patentes de turismo, dispondrán de un plazo de 60 días, contados desde la publicación de este decreto ley para dar cumplimiento a lo dispuesto en el artículo 13° del presente cuerpo legal.
