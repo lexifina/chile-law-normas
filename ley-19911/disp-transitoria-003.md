@@ -1,0 +1,1 @@
+TERCERA. Dentro del plazo de noventa días a partir de la entrada en vigencia de esta ley, deberá procederse al nombramiento de los Ministros que integrarán el Tribunal de Defensa de la Libre Competencia y a la instalación del mismo, de acuerdo al procedimiento establecido en esta ley.
