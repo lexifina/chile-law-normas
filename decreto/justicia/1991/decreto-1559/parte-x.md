@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia Evangélica Misión Eben-Ezer", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 18 de julio de 1989, 13 de septiembre de 1990 y 08 de agosto y 06 de noviembre de 1991, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
