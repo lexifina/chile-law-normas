@@ -1,0 +1,1 @@
+Artículo 5°- No obstante lo dispuesto en el artículo 3° permanente y en el inciso 1° del artículo 1° transitorio, las pensiones concedidas en virtud del artículo 245°, de la ley N° 16.464, mantendrán el monto fijado de acuerdo con el decreto ley N° 550, de 1974, sin perjuicio de lo que dispongan futuras normas sobre reajustes de pensiones.
