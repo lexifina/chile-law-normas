@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de Chile y el Centro de Estudios de Justicia de las Américas, suscrito el 22 de enero de 2001, cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
