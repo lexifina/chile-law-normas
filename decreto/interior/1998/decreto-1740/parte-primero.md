@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores Rafael Alberto Faúndez Fuentealba; María Cristina Fuentealba Fuentealba; Claudia Georgina, Claudio Mauricio y Bárbara Victoria Rivas Fuentealba, Rut.
+16.050.747-0, 16.583.043-1, 17.967.976-0, 18.526.049-6 y 19.059.582-K, respectivamente, una pensión equivalente al 25% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
