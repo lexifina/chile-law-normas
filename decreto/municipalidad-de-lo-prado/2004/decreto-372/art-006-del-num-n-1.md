@@ -1,0 +1,1 @@
+Artículo 6º: Las solicitudes de subvención deberán ser firmadas por el representante legal de la institución y presentadas en la Oficina de Partes e Informaciones de la Municipalidad de Lo Prado, la que deberá remitirlas de inmediato a la Secretaría de Planificación Comunal para su estudio y evaluación.

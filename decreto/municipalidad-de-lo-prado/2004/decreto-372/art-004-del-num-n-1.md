@@ -1,0 +1,3 @@
+Artículo 4º: Las instituciones que soliciten subvenciones deberán cumplir un rol en la comuna de Lo Prado y estar dispuestas a colaborar con la municipalidad de acuerdo con sus objetivos.
+A contar de la fecha de publicación de la presente ordenanza, sólo se entregarán transferencias o subvenciones a aquellas instituciones inscritas en el Registro de Personas Jurídicas Receptoras de Subvenciones que establecerá la municipalidad, a través de la Secretaría Municipal.
+La información de dicho registro deberá estar disponible a través de medios electrónicos, y contener información relativa a la individualización de las entidades receptoras, clasificación de acuerdo a su área de especialización y naturaleza jurídica, y sus antecedentes financieros.
