@@ -1,0 +1,1 @@
+Artículo 2.o Para los efectos de la aplicación del artículo 2.o de la presente ley se considerarán válidos los años servidos en la especialidad con anterioridad a la publicación de ella en el "Diario Oficial".
