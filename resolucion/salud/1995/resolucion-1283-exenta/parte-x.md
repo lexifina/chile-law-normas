@@ -1,0 +1,2 @@
+1°.- Determínase que el régimen de control a aplicar a los productos Herbalife fórmula 1 y fórmula 2 es el propio de un alimento dietético definido en el artículo 7°, del decreto supremo N° 60 de 1982, del Ministerio de Salud, Reglamento Sanitario de los Alimentos.
+2°.- Conforme a lo dispuesto en el artículo 23 de dicha reglamentación deberá evitarse en su envase, cualquier rotulación que sugiera que tienen propiedades medicinales preventivas o curativas, en el orden de sus indicaciones, dosificación, posologías y otras.
