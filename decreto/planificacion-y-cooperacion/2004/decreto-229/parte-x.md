@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 5 de noviembre de 2004, la renuncia voluntaria presentada por don Manuel Gutiérrez Cortés (RUT Nº9.434.577-4), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Antofagasta (Antofagasta).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
