@@ -1,0 +1,2 @@
+Fíjase en Eº 0,0046576 por litro, la prorrata que deberán pagar los productores, sobre el litraje estimado según coeficiente en el año 1971 y siempre que sus viñedos tengan una superficie superior a cinco hectáreas.
+Esta prorrata la harán efectiva las respectivas Tesorerías Comunales, en el mes de Enero de 1972, previo envío de los Roles de cobro que confeccionará el Servicio de Impuestos Internos. (Formulario 415 ex A Nº 8).
