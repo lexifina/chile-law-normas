@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA DEL INSTITUTO FORESTAL-INFOR
+Núm. 82 exento.- Santiago, 14 de Octubre de 1992.- Visto: Artículos N°s. 1° y 3° del DL No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979; decreto No. 1.407 de 1992, modificado por el decreto No. 45 de 1992, todos del Interior; Circular No. 9.277 de 1975, resolución No. 55 de 1992 de la Contraloría General de la República; Ord. No.
+9.110 de 1992 de CORFO y antecedentes que se acompañan. Considerando: Que, el Instituto Forestal-INFOR., ha solicitado autorización para que un vehículo de su propiedad pueda circular los días Sábados, Domingos y Festivos, en atención que este Instituto iniciar en breve la construcción de su edificio sede en la ciudad de Concepción, actividad que requerirá de su uso en forma constante, para, el traslado del personal y equipos necesarios para el cumplimiento de este cometido.
+Decreto:
