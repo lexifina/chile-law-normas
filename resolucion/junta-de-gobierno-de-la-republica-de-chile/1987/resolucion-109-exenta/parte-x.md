@@ -1,0 +1,1 @@
+Déjase sin efecto la designación del Coronel de Carabineros señor Ramón Rivas Muñoz como Consultor de la Tercera Comisión Legislativa, efectuada mediante resolución No. 98 Ex., de esta entidad, de fecha 5 de agosto de 1986.
