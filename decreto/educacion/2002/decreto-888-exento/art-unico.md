@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Sector de los Hombres Ilustres del Cementerio de Villa Alegre, ubicado en comuna de Villa Alegre, Provincia de Linares, VII Región del Maule, sector delimitado por el polígono A, B, C, D, E, A, que se indica en plano adjunto, que forma parte del presente decreto.
