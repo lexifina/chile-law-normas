@@ -1,0 +1,1 @@
+Por resolución Nº 1.853, de 18 de agosto de 2000, de esta Subsecretaría, modifícase la resolución Nº 1.193, de 1999, de esta Subsecretaría, que autorizó a ALIMENTOS MARINOS S.A., para continuar desarrollando actividades pesqueras con la nave ''Don Mauro'', en el sentido de eliminar en su numeral 4º, letras a) y b), la frase ''como fauna acompañante de jurel''.
