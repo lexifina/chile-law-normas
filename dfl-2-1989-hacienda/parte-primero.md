@@ -1,0 +1,1 @@
+Artículo Primero: Apruébase y téngase como oficial de la República de Chile el Arancel Aduanero basado en la Nomenclatura del Convenio Internacional del Sistema Armonizado de Designación y Codificación de Mercancías, cuyo texto es el contenido en el anexo al presente decreto.

@@ -1,0 +1,239 @@
+CAPITULO 83
+MANUFACTURAS DIVERSAS DE METALES COMUNES Notas.
+1. En este capítulo, las partes de
+metales comunes se clasifican en
+la partida correspondiente a los
+artículos a los que pertenecen.
+Sin embargo, no se consideran
+partes de manufacturas de este
+capítulo, los artículos de fundición,
+de hierro o de acero de las partidas
+73.12, 73.15, 73.17, 73.18 ó 73.20 ni
+los mismos artículos de otros
+metales comunes (capítulos 74 a
+76 y 78 a 81).
+2. En la partida 83.02, se considera
+ruedas las que tengan un diámetro
+(incluido el bandaje, en su caso)
+que no exceda de 75 mm o las de
+mayor diámetro (incluido el
+bandaje, en su caso), siempre
+que la anchura de la rueda o del
+bandaje que se haya montado sea
+inferior a 30 mm.
+83.01 CANDADOS, CERRADURAS
+Y CERROJOS (DE LLAVE,
+DE COMBINACION O
+ELECTRICOS), DE METALES
+COMUNES; CIERRES Y
+MONTURAS - CIERRE,
+CON CERRADURA, DE
+METALES COMUNES;
+LLAVES DE METALES
+COMUNES PARA ESTOS
+ARTICULOS.
+8301.10 - Candados. KB 15 KN-06
+8301.20 - Cerraduras del
+tipo de las utilizadas
+en los vehículos
+automóviles. KB 15 KN-06
+8301.30 - Cerraduras del
+tipo de las utilizadas
+en los muebles. KB 15 KN-06
+8301.40 - Las demás cerraduras,
+cerrojos. KB 15 KN-06
+8301.50 - Cierres y monturas
+cierres, con
+cerraduras. KB 15 KN-06
+8301.60 - Partes. KB 15 KN-06
+83.02 GUARNICIONES,
+HERRAJES Y ARTICULOS
+SIMILARES DE METALES
+COMUNES, PARA MUEBLES,
+PUERTAS, ESCALERAS,
+VENTANAS, PERSIANAS,
+CARROCERIAS, ARTICULOS
+DE GUARNICIONERIA,
+BAULES, ARCAS, COFRES
+Y OTRAS MANUFACTURAS
+DE ESTA CLASE;
+ALZAPAÑOS, PERCHAS,
+SOPORTES Y ARTICULOS
+SIMILARES, DE METALES
+COMUNES; RUEDAS CON
+MONTURA DE METALES
+COMUNES; CIERRAPUERTAS
+AUTOMATICOS DE
+METALES COMUNES.
+8302.10 - Bisagras. KB 15 KN-06
+8302.20 - Ruedas. KB 15 KN-06
+8302.30 - Las demás
+guarniciones,
+herrajes y artículos
+similares, para
+vehículos
+automóviles. KB 15 KN-06
+- Las demás guarniciones,
+herrajes y artículos
+similares.
+8302.41 - Para edificios. KB 15 KN-06
+8302.42 - Los demás,
+para muebles. KB 15 KN-06
+8302.49 - Los demás. KB 15 KN-06
+8302.50 - Alzapaños, perchas,
+soportes y artículos
+similares. KB 15 KN-06
+8302.60 - Cierrapuertas
+automáticos. KB 15 KN-06
+83.03 8303.00 CAJAS DE CAUDALES,
+PUERTAS Y COMPARTIMENTOS
+BLINDADOS PARA
+CAMARAS Y ACORAZADAS,
+COFRES Y CAJAS DE
+SEGURIDAD Y ARTICULOS
+SIMILARES, DE
+METALES COMUNES. KB 15 KN-06
+83.04 8304.00 CLASIFICADORES,
+FICHEROS, CAJAS
+DE CLASIFICACION,
+BANDEJAS DE
+CORRESPONDENCIA,
+PLUMEROS, PORTASELLOS
+Y MATERIAL SIMILAR
+DE OFICINA, DE
+METALES COMUNES,
+EXCEPTO LOS
+MUEBLES DE OFICINA
+DE LA PARTIDA
+94.03. KB 15 KN-06
+83.05 MECANISMOS PARA
+ENCUADERNACION DE
+HOJAS INTERCAMBIABLES
+O PARA CLASIFICADORES,
+SUJETADORES, CAMIONERAS,
+CLIPS, INDICES DE
+SEÑAL Y OBJETOS
+SIMILARES DE OFICINA,
+DE METALES COMUNES;
+GRAPAS EN BANDAS O
+TIÑAS (POR EJEMPLO:
+DE OFICINA, DE
+TAPICERIA O DE ENVASES),
+DE METALES COMUNES.
+8305.10 - Mecanismos para
+encuadernación de
+hojas intercambiables
+o para
+clasificador. KB 15 KN-06
+8305.20 - Grapas en
+bandas o tiras. KB 15 Kn-06
+8305.90 - Los demás,
+incluidas
+las partes. KN 15 KN-06
+8306. CAMPANAS, CAMPANILLAS,
+GONGOS Y ARTICULOS
+SIMILARES, QUE NO SEAN
+ELECTRICOS, DE METALES
+COMUNES; ESTATUILLAS Y
+DEMAS OBJETOS DE ADORNO,
+DE METALES COMUNES,
+MARCOS PARA FOTOGRAFIAS,
+GRABADOS O SIMILARES,
+DE METALES COMUNES;
+ESPEJOS DE METALES
+COMUNES.
+8306.10 - Campanas, campanillas,
+gongos y artículos
+similares. KB 15 KN-06
+- Estatuillas y demás
+objetos de adorno:
+8306.21 - Plateados, dorados
+y platinados. KB 15 KN-06
+84306.29 - Los demás. KB 15 KN-06
+8306.30 - Marcos para
+fotografías
+grabados
+o similares;
+espejos. KB 15 KN-06
+83.07 JUEGOS FLEXIBLES DE
+METALES COMUNES,
+INCLUSO CON SUS
+ACCESORIOS.
+8307.10 - De hierro o
+de acero. KB 15 Kn-06
+8307.90 - De los demás
+metales comunes. KB 15 KN-06
+83.08 CIERRES, MONTURAS
+-CIERRE, HEBILLAS,
+HEBILLAS - CIERRE,
+CORCHETES, GANCHOS,
+ANILLOS PARA OJETES
+Y ARTICULOS SIMILARES,
+DE METALES COMUNES
+PARA PRENDAS CALZADO,
+TOLDOS, MARROQUINERIA
+O PARA CUALQUIER
+CONFECCION O ARTICULO;
+REMACHES TUBULARES O
+CON ESPIGA HENDIDA,
+DE METALES COMUNES,
+CUENTAS Y LENTEJUELAS,
+DE METALES COMUNES.
+8307.10 - Corchetes, ganchos
+y anillos
+para ejetes. KB 15 KN-06
+8308.20 - Remaches tubulares
+o con espiga
+hendida. KB 15 KN-06
+83.09 TAPONES Y TAPAS
+(INCLUIDOS LOS
+TAPONES CORONA,
+LAS TAPAS ROSCADAS
+Y LOS TAPONES
+VERTEDORES),
+CAPSULAS PARA
+BOTELLAS; TAPONES
+ROSCADOS, SOBRETAPAS,
+PRECINTOS Y DEMAS
+ACCESORIOS PARA
+ENVASES, DE
+METALES COMUNES.
+8309.10 - Tapones corona. KB 15 KN-06
+8309.90 - Los demás. KB 15 KN-06
+83.10 8310.00 PLACAS INDICADORAS,
+PLACAS ROTULO, PLACA
+DE DIRECCIONES Y
+PLACAS SIMILARES,
+CIFRAS, LETRAS Y
+SIGNOS DIVERSOS,
+DE METALES COMUNES,
+CON EXCLUSION DE
+LOS DE LA
+PARTIDA 94.05. KB 15 KN-06
+83.11 ALAMBRES, VARILLAS,
+TUBOS, PLACAS,
+ELECTRODOS Y ARTICULOS
+SIMILARES, DE METALES
+COMUNES O DE CARBUROS
+METALICOS, RECUBIERTOS
+O RELLENOS DE DECAPANTES
+O DE FUNDENTES, PARA
+SOLDADURA O DEPOSITO
+DE METAL O DE CARBUROS
+METALICOS; ALAMBRES Y
+VARILLAS, DE POLVO DE
+METALES COMUNES
+AGLOMERADOS PARA LA
+METALIZACION
+POR PROYECCION.
+8311.10 - Electrodos
+recubiertos para
+soldadura de
+arco, de
+metales comunes. KB 15 KN-06
+8311.20 - Alambre relleno
+para soldadura
+de arco, de
+metales comunes. KB 15 KN-06
+8311.90 - Los demás, incluidas
+las partes. KB 15 KN-06
