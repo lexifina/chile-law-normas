@@ -1,0 +1,1 @@
+Anótese e infórmese al Sr. Intendente de la Región de Atacama y publíquese en el Diario Oficial de la República. Transcríbase a los Departamentos Municipales pertinentes y archívese.- O. Emilio Zalaquett Issa, Alcalde de la comuna.- Blanca E. Gascon González, Secretaria Municipal.
