@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 99 exento.- Santiago, 25 de Junio de 1993.- Visto: Estos antecedentes; el oficio N° 10058-400, de fecha 27.01.93, del Instituto Nacional de Normalización; lo informado por el Sr. Superintendente de Electricidad y Combustibles mediante el Ordinario N° 3.021 de fecha 18.06.93; el D.F.L. N° 1 de Minería de 1978; lo dispuesto en el artículo 3° N° 14 de la Ley N° 18.410; el D.F.L. 88, de Hacienda, de 1953, y lo previsto en el Decreto N° 1.407, de 1991, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Decreto:
