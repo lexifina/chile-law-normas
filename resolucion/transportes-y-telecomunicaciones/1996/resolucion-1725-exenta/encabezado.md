@@ -1,3 +1,0 @@
-APRUEBA PLAN PILOTO DE SERVICIO QUE SE INDICA EN LAS VIII Y IX REGIONES
-Núm. 1.725 exenta.- Santiago, agosto 28 de 1996.- Vistos: El artículo 2° del D.F.L. N° 10, de 1981, y el artículo N° 5 del Decreto N° 2 de 1996, ambos del Ministerio de Transportes Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de implementar un plan piloto en las regiones Octava y Novena con productos de nuevas características. El acuerdo N° 024/96 del 29 de febrero de 1996, del Directorio de la Empresa; la Resolución N° 55 de 1992 de la Contraloría General de la República y, en uso de las atribuciones que me confieren las Resoluciones N° 233 de 1994 y N° 1.861 de 1995 ambas de la Empresa de Correos de Chile, vengo en dictar la siguiente:
-R e s o l u c i ó n
