@@ -1,0 +1,1 @@
+Artículo Cuarto: Deléganse en los Jefes de la Defensa Nacional, designados en el Decreto Supremo N° 684, de Interior, de 1986, las facultades de restringir la libertad de locomoción y de suspender o restringir el derecho de reunión dentro de la respectiva jurisdicción.
