@@ -1,6 +1,0 @@
-# Resolución 537 EXENTA de 1998, Ministerio de Transportes y Telecomunicaciones: IMPLEMENTA PRODUCTO INTRA-REGIONAL EN LA QUINTA REGION Y COMPLEMENTA SISTEMA TARIFARIO
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=98177&idVersion=2001-12-31>
-- Date: 2001-12-31 (LeyChile (BCN), versión «Última Versión» vigente desde el 31 de diciembre de 2001 (2001-12-31))
-- Text layer: html
-- Units: full text (no article headings found)
