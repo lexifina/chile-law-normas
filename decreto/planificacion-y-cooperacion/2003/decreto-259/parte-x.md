@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de diciembre de 2003, la renuncia voluntaria presentada por doña Alicia Pardo Reyes (RUT Nº 7.621.910-9), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región del Maule (Talca).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
