@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea y Carabineros de Chile.- EDUARDO FREI MONTALVA.- Juan de Dios Carmona Peralta.- Bernardo Leighton Guzmán.- Domingo Santa María Santa Cruz, Ministro de Hacienda subrogante.
+Lo que se transcribe para su conocimiento.- Carlos Gardeweg Costa, Subsecretario de Guerra.
