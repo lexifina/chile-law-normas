@@ -1,0 +1,1 @@
+Artículo 3° Para dar cumplimiento a los dos artículos anteriores, la Dirección de Desarrollo Comunitario, deberá de acuerdo a sus registros, informar de los resultados de las verificaciones efectuadas, antes del 30 de enero de 1997, a la Autoridad Municipal para que ésta decrete las rebajas que correspondan.
