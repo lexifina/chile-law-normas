@@ -1,0 +1,2 @@
+Artículo único.- Compleméntase el decreto ley número 2.428, de 14 de Diciembre de 1978, que autoriza a doña Elena Mont Rivadeneira, un reintegro de imposiciones, en el sentido que se le reconoce, asimismo, el período servido entre el 1° y el 31 de Marzo de 1949.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por dicho período, las que serán de cargo de la interesada y una vez integradas, considerará ese tiempo servido en su jubilación.
