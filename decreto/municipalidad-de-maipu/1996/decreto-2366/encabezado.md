@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA LOCAL SOBRE CONDICIONES PARA LA FIJACION DE TARIFAS DEL SERVICIO DOMICILIARIO DE ASEO Maipú, septiembre 6 de 1996.- Con esta fecha se decreta lo que sigue:
+Núm. 2.366.- Vistos: Los artículos 6°, 7°, 8° y 9° del D.L. 3.063, de 1979, Ley de Rentas Municipales, modificada por la Ley N° 19.388, publicada en el Diario Oficial de 30 de mayo de 1995; el acuerdo N° 248 de la sesión ordinaria 211, de 3 de septiembre de 1996 del Concejo Municipal; en uso de las facultades que me confiere el artículo 56 de la Ley N° 18.695, Orgánica Constitucional de Municipalidades, y
+Considerando: La necesidad de establecer las condiciones generales para las que se determinarán las tarifas para el servicio domiciliario de aseo, así como las condiciones necesarias para su exención, total o parcial.
+D e c r e t o:
