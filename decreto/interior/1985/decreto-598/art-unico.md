@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a don Fernando y a don Eleodoro Campos Sepúlveda, una pensión equivalente a tres ingresos mínimos mensuales de la Región Metropolitana de Santiago, a cada uno, con derecho a acrecer.
+El gasto que demande el presente decreto supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos" del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
