@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Berta del Carmen Galdámez, para todos los efectos legales, el tiempo servido entre el 20 de Junio y el 7 de Octubre de 1956; el 10 de Marzo y el 14 de Junio de 1958 y el 10 de Febrero y el 31 de Agosto de 1959.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
