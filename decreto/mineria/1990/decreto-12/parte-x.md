@@ -1,0 +1,1 @@
+Acéptase a contar desde el 01 de Febrero de 1990, la renuncia presentada por el señor Carlos Cabello Vega, al cargo de Secretario Regional Ministerial de Minería de la VIII Región del Bío-Bío, en el que fue designado por decreto supremo. No. 70 de 21 de Septiembre de 1987.
