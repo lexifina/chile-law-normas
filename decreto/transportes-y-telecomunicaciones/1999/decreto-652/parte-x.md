@@ -21,7 +21,7 @@ Metropolitana.
 - Coordenadas Geográficas : 33°26'00" Latitud Sur;
 70°38'49" Longitud Oeste.
 Planta transmisora.
-- Dirección : Cerro Orocoipo, Rancagua,
+- Dirección : Cerro Orocoipo, Requínoa,
 VI Región.
 - Coordenadas Geográficas : 34°13'20" Latitud Sur;
 70°43'19" Longitud Oeste.
