@@ -1,0 +1,2 @@
+Rectifícase el decreto de Hacienda número 4.790, de 27 de Noviembre de 1962, que autoriza la revalorización anual de plantaciones de bosques, en el sentido que donde dice: "informes de ingenieros agrícolas supervigilados por la Dirección Nacional de Producción Agraria del Ministerio de Agricultura", debe decir:
+"informes de ingenieros agrónomos supervigilados por la Dirección de Agricultura y Pesca del Ministerio de Agricultura".
