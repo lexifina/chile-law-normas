@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alejandro Medina Lois, General de Brigada, Ministro de Salud.- Patricio Torres Rojas, General de Brigada, Ministro de Obras Públicas.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Jaime Estrada Leigh, General de Brigada (R), Ministro de la Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Enrique Rojas Díaz, Jefe Administrativo.
