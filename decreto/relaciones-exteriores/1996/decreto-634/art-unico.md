@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Administrativo Complementario para la Aplicación del Convenio de Seguridad Social Chileno-Argentino, suscrito en Buenos Aires el 26 de abril de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
