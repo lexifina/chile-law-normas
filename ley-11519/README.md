@@ -1,6 +1,6 @@
 # Ley 11.519: LIBERA A LAS UNIVERSIDADES QUE INDICA DEL PAGO DE LOS DERECHOS DE IMPUESTOS Y TASAS QUE SE PERCIBEN POR LAS ADUANAS Y QUE AFECTEN A LOS APARATOS, MAQUINARIAS Y, EN GENERAL, A TODO EL MATERIAL QUE SEA NECESARIO IMPORTAR PARA EL DESARROLLO EXCLUSIVO DE LAS ACTIVIDADES DOCENTES Y DE INVESTIGACION CIENTIFICA DE DICHAS UNIVERSIDADES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=285975&idVersion=1957-10-31>
-- Date: 1957-10-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de octubre de 1957 (1957-10-31))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=285975&idVersion=1966-01-11>
+- Date: 1966-01-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de enero de 1966 (1966-01-11))
 - Text layer: html
 - Units: 1
