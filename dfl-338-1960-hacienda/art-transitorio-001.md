@@ -1,0 +1,1 @@
+Primera. La aplicación de las normas establecidas en este Estatuto no podrá significar disminución de remuneraciones de carácter permanente ni de la asignación familiar, para el personal en actual servicio. Tampoco podrá significar para este mismo personal, mayores incompatibilidades, respecto de la situación que tenga adquirida a la fecha de vigencia del presente Estatuto.
