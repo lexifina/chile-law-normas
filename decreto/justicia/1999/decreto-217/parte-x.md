@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro General de Padres y Apoderados Colegio Alcántara Cordillera'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 17 de diciembre de 1997 y 27 de enero de 1999, otorgadas ante los notarios públicos de Santiago, don Enrique Morgan Torres, la primera, y don Guillermo Le-Fort Campos, suplente del anterior, la segunda, respectivamente.
