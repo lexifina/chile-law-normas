@@ -1,0 +1,3 @@
+l.- Declárase disuelta y cancélase la personalidad, jurídica de la entidad denominada "Corporación Educacional Alonso de Ercilla", concedida por Decreto N° 150, de 04 de Febrero de 1983, y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán a la I. Municipalidad de San Fernando, de acuerdo a sus estatutos.
+3.- La entrega de los bienes a la institución señalada en el párrafo anterior se hará por la Intendencia Regional de la Sexta Región del Libertador General Bernardo O'Higgins, bajo inventario valorado, que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario y del acta de entrega a los Ministerios de Justicia y de Educación Pública.
