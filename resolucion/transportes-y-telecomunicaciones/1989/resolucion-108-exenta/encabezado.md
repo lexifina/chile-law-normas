@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 108 exenta.- Santiago, 09.02.89.- Vistos y considerando: El DFL. N° 10 de 1981, de Telecomunicaciones: el Decreto de Interior N° 1.082, de 1971; la Resolución Exenta N° 1.279, de 1984, de esta Entidad: el Acuerdo de Directorio N° 95/88, adoptado en Sesión 4° 19 del 20 de Octubre de 1988, que aprobó los sellos postales conmemorativos alusivos a los 100 años del Nacimiento de Gabriela Mistral; la Resolución N° 1.060, de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución N° 453, de 1985, dicto la siguiente:
+Resolución:
