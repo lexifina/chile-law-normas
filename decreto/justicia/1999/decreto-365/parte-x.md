@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Rayen Mahuida'', con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 202, con fecha 23 de marzo de 1998, y las escrituras públicas otorgadas con fechas 10 de noviembre de 1998 y de 17 de febrero de 1999, todos en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
