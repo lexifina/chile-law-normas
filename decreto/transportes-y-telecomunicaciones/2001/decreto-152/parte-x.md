@@ -1,0 +1,10 @@
+1. Modifícase la concesión de servicio público telefónico, otorgada a la empresa Comunicación y Telefonía Rural S.A., RUT Nº 96.756.060-K, con domicilio en Avenida Vitacura Nº 2771, oficina 405 B, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para:
+2.1.- Eliminar la autorización de conexión a la red pública telefónica, a través del centro local/tándem Puerto Montt señalado en el decreto supremo Nº 83 de 1997, del Ministerio de Transportes y Telecomunicaciones.
+2.2.- Eliminar todos los sistemas de transmisión autorizados en el decreto supremo Nº 80 de 1997, del Ministerio de Transportes y Telecomunicaciones.
+2.3.- Utilizar medios propios o de terceros para la conexión de líneas de abonados y teléfonos públicos.
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Los plazos de inicio de obras, término de las mismas e inicio de los servicios, serán los indicados en el decreto supremo Nº 80 de 1997, del Ministerio de Transportes y Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+6. La autorización provisoria otorgada por la resolución exenta Nº 123 del 31.01.2001, de la Subsecretaría de Telecomunicaciones, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la referida fecha de publicación, la Subsecretaría de Telecomunicaciones hubiere recibido conforme las instalaciones y obras.
