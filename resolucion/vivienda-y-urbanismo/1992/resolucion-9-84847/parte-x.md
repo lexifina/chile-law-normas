@@ -1,0 +1,3 @@
+1.- Apruébase el nuevo Plan Regulador de Dichato, Comuna de Tomé, de conformidad a lo indicado en la Memoria Explicativa, en el Estudio de Factibilidad de Agua Potable y Alcantarillado, en la Ordenanza Local y en el Plano PRD-01 confeccionado a escala 1:5.000, documentos que se acompañan y se aprueban por la presente Resolución.
+2.- Archívese el plano PRD-01 denominado "Plan Regulador de Dichato Comuna de Tomé", en el Conservador de Bienes Raíces respectivo.
+3.- Publíquese la presente Resolución y la Ordenanza Local respectiva en el Diario Oficial de la República de Chile, y un extracto de ambos documentos en algún diario de los de mayor circulación en la Comuna.
