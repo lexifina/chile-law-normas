@@ -1,0 +1,2 @@
+Artículo Vigésimo Cuarto: En caso de fallecimiento, ausencia o imposibilidad, renuncia, destitución de un Director para el desempeño de su cargo, el Directorio le nombrará un reemplazante que durará en sus funciones sólo el tiempo que falte para completar su período al Director reemplazado.
+Se entiende por ausencia o imposibilidad de un Director para el desempeño de su cargo la inasistencia a sesiones por un período superior a seis meses consecutivos.
