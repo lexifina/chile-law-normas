@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en extracto en el Diario Oficial e íntegramente en el diario de mayor circulación regional.- Daniela Donoso Grunberg, Secretario Regional Ministerial de Vivienda y Urbanismo Región de Coquimbo.- Jimena Ponce Contreras, Ministro de Fe (S).
