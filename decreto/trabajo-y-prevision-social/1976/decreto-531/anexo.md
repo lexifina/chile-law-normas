@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA Departamento Jurídico
+Cursa con alcance el decreto Nº 531, de 1976, del Ministerio del Trabajo y Previsión Social (Subsecretaría de Previsión Social)
+Nº 3.788.- Santiago, 18 de Enero de 1977.
+La Contraloría General ha dado curso al documento del rubro- en virtud del cual se faculta, por el término de un año, al Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares, para asignar directamente en venta o conceder préstamos hipotecarios, para adquirir las viviendas que indica, a aquellos imponentes o pensionados que determine, pudiendo con tal motivo omitir la realización de los correspondientes procesos selectivos, siempre que los postulantes cumplan con los requisitos establecidos en el artículo 5º, del decreto Nº 148, de 1963, de Previsión Social- por cuanto, concebida la norma que en él se contiene como una modificación transitoria del Reglamento General de Préstamos Hipotecarios para las instituciones de previsión, aprobado por el decreto aludido, se fundamenta en las atribuciones que el artículo 72º, número 2, de la Constitución Política otorga al Jefe del Estado, ajustándose, por lo tanto, a derecho.
+Cabe advertir, no obstante que la referencia que se hace en los considerandos del decreto en examen al D.F.L. Nº 2, de 1963, debe entenderse formulada al D.F.L. Nº 2, de 1959, que contiene determinadas normas con sujeción a las cuales las instituciones de previsión a que se refiere pueden construir, adquirir o financiar la adquisición de viviendas económicas.
+Con el alcance que antecede, este organismo contralor ha dado curso al documento del rubro.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General subrogante.
+Al Señor Ministro del Trabajo y Previsión Social Presente
