@@ -1,0 +1,2 @@
+Modificase el DS N° 67 de 23 de abril de 1980, del Ministerio de Defensa Nacional, Subsecretaria de Guerra, que aprobó el Reglamento de Créditos de la Caja de Previsión de la Defensa Nacional, como se indica:
+Sustitúyese en el artículo transitorio, agregado por el DS (G) N° 26 de 23 de febrero de 1983, modificado por el DS (G) N° 169 de 15 de noviembre de 1983, modificado por el DS (G) N° 67, de 17 de abril de 1984, la expresión "31, de diciembre de 1984" por "30 de junio de 1985".
