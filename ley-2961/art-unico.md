@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese, por gracia, al pro-rector de la Universidad, don José Miguel Besoain, el derecho de jubilar con la pension que en conformidad a las leyes del ramo le corresponda por los años que compruebe haber servido al Estado.
