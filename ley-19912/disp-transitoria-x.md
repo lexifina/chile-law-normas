@@ -1,0 +1,1 @@
+Artículo transitorio.- Facúltase al Presidente de la República para establecer los textos refundidos, coordinados y sistematizados de las leyes modificadas en la presente ley mediante decreto con fuerza de ley dictado dentro del plazo de un año contado desde la fecha de publicación de esta ley.".
