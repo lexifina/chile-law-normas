@@ -1,0 +1,4 @@
+AUTORIZA EMISION DE SELLOS POSTALES Y CONFECCION
+DE SELLOS CLIP QUE INDICA
+Núm. 1.440 exenta.- Santiago, diciembre 16 de 1988.- Vistos: Las resorciones exentas Nos. 400 y 401, ambas del 18.03.88, de la Empresa de Correos de Chile que autorizaron las emisiones de sellos postales ordinarios "Isla de Pascua" e "Isla de Pascua DS No. 20° respectivamente; la resolución exenta No. 637 del 16.05.88, de la Empresa de Correos de Chile que autorizó un aumento de dichas emisiones conjuntamente con la confección de carteritas Sello Clip; el artículo 219 del decreto de Interior No. 748 de 1962; la resolución No. 1.050 de 1980, de la Contraloría General de la República; y considerando la gran demanda que ha tenido el producto Sello Clip por parte de los usuarios,lo que exige una nueva emisión de sellos postales y de carteritas; en uso de las atribuciones que me confiere la resolución No. 453, de 1985, de la Empresa, dicto la siguiente:
+Resolución:
