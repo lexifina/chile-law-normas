@@ -1,0 +1,1 @@
+Artículo 1º transitorio: En los establecimientos con reconocimiento oficial otorgado con anterioridad a la fecha de publicación de este reglamento, los Consejos deberán quedar constituidos antes del inicio del segundo semestre del 2005.
