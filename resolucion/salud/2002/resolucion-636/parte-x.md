@@ -1,7 +1,4 @@
-1. Modifícase lo establecido en el punto Nº 1 de la
-resolución Nº 426 del 05 de abril de 2002 de la
-Directora del Servicio de Salud Llanquihue, Chiloé y
-Palena como sigue:
+1. Modifícase lo establecido en el punto Nº 1 de la resolución Nº 426 del 05 de abril de 2002 de la Directora del Servicio de Salud Llanquihue, Chiloé y Palena como sigue:
 a. Amplíase a contar de la fecha de la presente resolución la zona de extracción, transporte, elaboración y comercialización de mariscos bivalvos tales como cholga, chorito, choro, almeja, ostra, huepo o navaja de mar, navajuela, ostión, como así también picoroco, loco, lapas, etc., al norte de la línea quebrada que parte desde la localidad de Dalcahue y toca el paralelo 42°50' de Latitud Sur en el meridiano 73°10' de Longitud Weste, puntos de referencia Banco Solitario y Monte Vilcún, en el litoral de la provincia de Palena, área que incluye borde costero norte y noreste de la Isla de Quinchao, Isla Chaulinec, Isla Alao, Isla Apiao y grupo Islas Desertores, Fiordo de Reñihué y Fiordo de Comau.
 b. Manténgase la prohibición de extracción, transporte, comercialización, tenencia y consumo de mariscos bivalvos tales como cholga, chorito, choro, almeja, ostra, huepo o navaja de mar, navajuela, ostión, como así también picoroco, loco, lapas, etc., en la jurisdicción del Servicio de Salud Llanquihue, Chiloé y Palena, desde los puntos de referencia que marcan la línea quebrada señalada en el punto anterior, al sur hasta el límite con la XI Región de Aysén.
 2. Entiéndase que la autorización anterior no afecta de manera alguna los recursos en veda o con restricciones contempladas en otras normas de carácter general o especial.
