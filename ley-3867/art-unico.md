@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República a fin de que, por gracia, conceda el título, rango i prerrogativas de Coronel, para los efectos del retiro i del montepío, al Teniente Coronel graduado de Ejército don Ricardo Silva Arriagada.
