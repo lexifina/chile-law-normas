@@ -1,0 +1,1 @@
+"Artículo único. Se declara exenta del pago de todo impuesto la bonificación extraordinaria que otorgue o haya otorgado la Compañía de Acero del Pacífico al Sindicato Profesional "Gente de Mar", de Corral, con motivo del cierre de la usina de esa localidad".
