@@ -1,0 +1,2 @@
+Anótese tómese razón, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea de Chile, e insértese en la Recopilación que corresponda en la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alfonso Márquez de la Plata Yrarrázaval, Ministro del Trabajo y Previsión Social.- Patricio Carvajal Prado, Ministro de Defensa Nacional.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- María Teresa Infante Barros, Subsecretario de Previsión Social.
