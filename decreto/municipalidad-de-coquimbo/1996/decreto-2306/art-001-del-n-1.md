@@ -1,0 +1,1 @@
+Art. 1°. La presente Ordenanza tendrá vigencia y será aplicable sólo dentro de los límites de la Población Romeral, ubicada en la comuna de Coquimbo al oriente de la Ruta 5, entre Avenida Alessandri y la línea férrea a Guayacán.
