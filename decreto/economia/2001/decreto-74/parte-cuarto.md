@@ -1,0 +1,1 @@
+Artículo cuarto.- La inversión estimada por Gas Sur S.A., para desarrollar el proyecto completo de Distribución de Gas Natural en la comuna de San Pedro de la Paz y que se materializará en el período de 20 años, será de US$7.383.000.
