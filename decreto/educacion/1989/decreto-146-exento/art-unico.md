@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Domingo Santa Cruz Wilson" a la Escuela Básica G No. 242 (Ex - Escuela No. 43) ubicada en calle Pedro Aguirre Cerda s/n Pocochay, comuna de La Cruz Provincia de Quillota, V Región de Valparaíso.
