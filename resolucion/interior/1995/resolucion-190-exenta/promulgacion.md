@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Por orden del señor Presidente de la República, Santiago Enrique Vera Torrealba, Intendente Regional de Tarapacá.- Rosa A. Theoduloz Dell'Aquila, Secretaria-Abogado, Intendencia Regional de Tarapacá.
