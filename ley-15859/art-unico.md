@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, al señor Dositeo García Contreras, ex Secretario de la Municipalidad de Santa Bárbara, puesto que desempeñó durante catorce años y ocho meses y que actuó durante dieciocho años como Juez de Subdelegación y Subdelegado en la localidad de Hualqui, una pensión mensual de setenta escudos.
+El gasto que represente la aplicación de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
