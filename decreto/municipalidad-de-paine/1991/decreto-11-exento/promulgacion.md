@@ -1,0 +1,1 @@
+Anótese, comuníquese el presente Decreto a todos los Departamentos Municipales y publíquese en conformidad a la Ley, hecho, archivese.- Alberto Krumm Valencia, Alcalde.- Joaquín Tapia Saavedra, Secretario Municipal (S). Lo que transcribo a Ud. para su conocimiento y fines consiguientes.- Joaquín Tapia Saavedra, Secretario Municipal(S).
