@@ -1,0 +1,1 @@
+QUINTO: Corresponde a cada Departamento, la cobranza de las obligaciones en dinero, por contribuciones, patentes, permisos o derechos municipales. Para tal efecto, confeccionará periódicamente, nómina de deudores morosos con individualización personal, domicilio, especificación del período y cantidad adeudada.
