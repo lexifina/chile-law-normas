@@ -1,0 +1,9 @@
+1.- Apruébase la "Política Nacional de Computación e Informática" que consta en el proyecto presentado por la Comisión Nacional de la Reforma Administrativa y la Empresa Nacional de Computación e Informática Ltda., cuyo texto se contiene íntegramente en un anexo de este decreto, y que debe entenderse formar parte de éste.
+2.- Con el objeto de facilitar el cumplimiento de esta política, comisionase al Coronel de Ejército don Jaime Estrada Leigh a fin de que actúe en calidad de Coordinador y Delegado de Gobierno en todas las acciones necesarias para ello.
+3.- El Coordinador y Delegado antes citado se relacionará con el Presidente de la República a través del Comité Asesor de la Junta de Gobierno, y no tendrá derecho a mayor remuneración por las tareas que desempeñe, fuera de las que le corresponde por el cargo de que es titular.
+Le corresponderá especialmente:
+a) Ejecutar labores de difusión de la Política Nacional de Computación e Informática, en las diferentes áreas que corresponda y dentro de los limites definidos por las leyes y que emanen de la misma política;
+b) Proponer al Supremo Gobierno los instrumentos jurídicos necesarios para la implementación de dicha política, antes del 30 de Marzo de 1976; realizar estudios tendientes a precisar el campo de acción de la Política de Computación e Informática y proponer las medidas tendientes a llevarla a efecto;
+c) Realizar funciones de asesoría y coordinación en las materias propias de su competencia, y
+d) Ejecutar todos los actos y adoptar las medidas que correspondan para el cumplimiento de su cometido.
+4.- Los Servicios de la Administración del Estado y, en general, todos los organismos públicos deberán prestar la asesoría técnica y el apoyo necesario al Coordinador para el cumplimiento de sus labores, debiendo proporcionar además las informaciones y antecedentes que procedan.
