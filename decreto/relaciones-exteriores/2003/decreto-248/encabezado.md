@@ -1,0 +1,9 @@
+PROMULGA EL PROTOCOLO FACULTATIVO DE LA CONVENCION SOBRE LOS DERECHOS DEL NIÑO RELATIVO A LA PARTICIPACION DE NIÑOS EN LOS CONFLICTOS ARMADOS CON SU CORRECCION AL NUMERAL 1. DEL ARTICULO 3
+Núm. 248.- Santiago, 9 de septiembre de 2003.- Vistos: Los artículos 32, Nº 17, y 50), Nº 1), de la Constitución Política de la República.
+Considerando:
+Que con fecha 16 de mayo de 2000 la Asamblea General de las Naciones Unidas adoptó mediante la resolución A/54/RES/263, el Protocolo Facultativo de la Convención de los Derechos del Niño Relativo a la Participación de Niños en los Conflictos Armados, con su corrección al numeral 1. del artículo 3, notificada por el Depositario con fecha 16 de agosto del mismo año, y suscrito por la República de Chile el 15 de noviembre de 2001.
+Que dicho Protocolo, con su corrección al numeral 1. del artículo 3, fue aprobado por el Congreso Nacional, según consta en el oficio Nº 4.155, de 12 de marzo de 2003, de la Honorable Cámara de Diputados.
+Que el Instrumento de Ratificación del Protocolo fue depositado ante el Secretario General de las Naciones Unidas con fecha 31 de julio de 2003.
+Que en igual fecha la República de Chile depositó ante el Secretario General de las Naciones Unidas, en cumplimiento de lo dispuesto en el párrafo 2. del artículo 3 del mencionado Protocolo, la siguiente Declaración:
+"El Gobierno de Chile expresa que, de conformidad con lo establecido en su ordenamiento jurídico interno, la edad mínima que permite el reclutamiento voluntario de personas en sus Fuerzas Armadas nacionales es de 17 o 18 años, y excepcionalmente podrán participar en estos cursos personas que tengan 16 años, que posean determinados requisitos y en períodos de menor duración y con la previa aprobación del Director General de la Dirección General de Movilización Nacional dependiente del Ministerio de Defensa Nacional y con la debida autorización de los padres o guardadores",
+Decreto:
