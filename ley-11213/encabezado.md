@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS DE INTERNACION, ALMACENAJE, ETC., AL MATERIAL QUE INDICA, DESTINADO A LA IGLESIA EVANGELICA ALEMANA DE OSORNO.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
