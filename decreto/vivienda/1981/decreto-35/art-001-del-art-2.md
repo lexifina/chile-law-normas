@@ -1,0 +1,1 @@
+Artículo 1º.- La presente Ordenanza, se complementa con el plano PS-07, denominado "Plano Seccional Laguna Chica de San Pedro", y fija normas de edificación y de urbanización en el área que dicho plano define.
