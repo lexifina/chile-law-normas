@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS Nº 62 (V. y U.), de 1984, en el sentido de agregar al inciso segundo de la letra c) de su artículo 46, la siguiente oración:
+"Los montos máximos indicados en la tablas A, B y C del inciso primero de la letra c) de este artículo, podrán ser modificados por resoluciones fundadas del Ministro de Vivienda y Urbanismo, cuando existan razones calificadas que así lo justifiquen, resoluciones que deberán ser visadas por la Dirección de Presupuestos del Ministerio de Hacienda.".
