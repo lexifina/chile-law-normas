@@ -1,0 +1,3 @@
+LIBERA DE LOS DERECHOS E IMPUESTOS QUE INDICA A LOS MATERIALES QUE SEÑALA CONSIGNADOS AL CUERPO DE BOMBEROS DE COPIAPO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
