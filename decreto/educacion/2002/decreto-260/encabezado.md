@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL A LA MUSICA CHILENA "PRESIDENTE DE LA REPUBLICA-2002", EN EL GENERO MUSICA CLASICA O DOCTA A DON FERNANDO ROSAS PFINGSTHORN
+Núm. 260.- Santiago, 18 de noviembre de 2002.- Visto: Lo dispuesto en la ley Nº19.774, de Presupuesto del Sector Público para el año 2002; decreto supremo de Educación Nº165 de 8 de julio de 2002; Acta de Sesión de Jurado para discernir el Premio a la Música Chilena "Presidente de la República" género Música Clásica, de 14 de noviembre de 2002; resolución Nº520, de 1996, de la Contraloría General de la República, y en los artículos 32 Nº8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
