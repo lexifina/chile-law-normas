@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes y Recreación de La Reina", la que también se podrá denominar "Corporación de Deportes y Recreación de La Reina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de octubre de 2001 y 02 de agosto de 2002, otorgadas en las Notarías Públicas de Santiago, de don Sergio Jara Catalán, la primera, y de don Héctor Bown Ortega, la segunda.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Corporación.
