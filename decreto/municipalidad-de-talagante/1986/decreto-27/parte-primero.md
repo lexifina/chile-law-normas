@@ -1,0 +1,1 @@
+PRIMERO: Apruébase el texto sistematizado, refundido y actualizado de la Ordenanza Municipal sobre Derechos Municipales por Concesiones, Permisos y Servicios, que se adjunta y forma parte integrante del presente decreto.
