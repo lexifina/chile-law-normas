@@ -1,0 +1,2 @@
+1.- Desígnase en primer orden de subrogación del cargo de Director del Servicio de Salud Viña del Mar Quillota, al Dr. Pedro Helmo Olivares Tirado, RUN 7.148.655-9, Director del Hospital de Quilpué, grado 6º EUS, titular, en caso de ausencia o impedimento del titular, a contar del 15 de agosto de 1997.
+2.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
