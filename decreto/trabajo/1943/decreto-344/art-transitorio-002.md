@@ -1,0 +1,1 @@
+Artículo 2.o Dentro de los 15 días siguientes a la publicación del presente Reglamento en el Diario Oficial, los interesados o sus representantes deberán presentar a la respectiva Inspección del Trabajo, para su aprobación, el convenio a que se refiere el art. 7.o.
