@@ -1,0 +1,1 @@
+Artículo único: Pónese término, a contar de la fecha de publicación del presente decreto en el Diario Oficial, al Estado de Sitio en la Undécima Región "Aysén del General Carlos Ibáñez del Campo", declarado por el Decreto Supremo No. 1.037, de 7 de Septiembre de 1986, de Interior.
