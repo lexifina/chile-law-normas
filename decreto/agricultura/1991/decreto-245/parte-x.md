@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Segunda Exposición Internacional Frutícola y Agroindustrial Expofrut 92, organizada por la Sociedad Nacional de Agricultura-Federación Gremial, a efectuarse en el recinto del Parque Cerrillos, Santiago, entre los días 18 y 22 de Agosto de 1992, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la ley No. 11.534.
