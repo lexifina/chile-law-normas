@@ -1,0 +1,1 @@
+Créase, a contar del día 24 de agosto de 1992, la Oficina del Registro Civil de Cerro Navia, con jurisdicción sobre la circunscripción del mismo nombre, creada por DS Exento No. 214 de 1992, del Ministerio de Justicia, la que en esa fecha se separará de la circunscripción de Pudahuel a la que estaba anexada.
