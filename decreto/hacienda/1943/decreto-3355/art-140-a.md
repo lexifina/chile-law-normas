@@ -1,0 +1,2 @@
+Artículo 140° a. Toda existencia de vino, mostos, o productos analcohólicos derivados de la uva, que al 1° de junio de cada año tengan más de 20 gramos de azúcar reductor por litro, expresados en glucosa, deberá ser declarada a la Inspección de Impuestos Internos respectiva.
+Los productos mencionados en el inciso anterior, que con posterioridad al 1° de junio no hayan sido declarados, se considerarán falsificados y su tenedor quedará afecto a las sanciones establecidas en el artículo 77° de la ley.
