@@ -1,1 +1,0 @@
-Artículo primero: Modifícase el número II del artículo 1° del decreto supremo N° 679, de fecha 24 de diciembre de 1992, del Ministerio de Economía, Fomento y Reconstrucción, en el solo sentido de reemplazar a doña María Eugenia Moraga Zamorano, como miembro suplente del Consejo Zonal de Pesca de las V, VI, VII, VIII y IX Regiones e Islas Oceánicas, por el señor Alen Cea Bascur.
