@@ -1,0 +1,1 @@
+Artículo 2°.- Para efectos de la aplicación de la presente Ordenanza durante el año 1995, la Municipalidad, a través de las unidades municipales que corresponda, remitirán a los usuarios las boletas de pago antes del 30 de noviembre de 1995. Se incorporará en dicha boleta el costo semestral, actualmente vigente. El plazo para pagar vencerá el 15 de diciembre de 1995.
