@@ -1,0 +1,1 @@
+6.° Las comisiones nombradas para el acopio i apresto de los artículos que contiene el anterior artículo, enterarán al Supremo Gobierno por medio de este Departamento el resultado de sus operaciones, pasando noticias i estado de las especies elaboradas i personas a quienes se haya pasado.

@@ -1,0 +1,1 @@
+1.° El Jefe de este Departamento, que necesariamente debe ser militar, i con los Conocimientos necesarios, ha de llevar en detalle prolijo la fuerza armada que mantiene el Estado, con especificacion de Cuerpos, destinos, la clase de su disciplina, de su armamento, pertrechos, municiones, fornituras, vestuarios, monturas i demás anexos.

@@ -1,0 +1,1 @@
+2.° A este Departamento pertenecen todos los estados i noticias que los Jefes de los Cuerpos de la Guarnicion, los de la casa fábrica de fusiles, los de la pólvora, del Parque, Maestranza i almacenes de repuesto deben presentar por medio del Mayor de Plaza, según la órden comunicada al efecto.
