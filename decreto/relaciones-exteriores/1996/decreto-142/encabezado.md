@@ -1,0 +1,3 @@
+DETERMINA FACTOR ADICIONAL DE INCREMENTO DE REMUNERACIONES PARA PERSONAL DESTINADO EN EL EXTRANJERO Núm. 142.- Santiago, 5 de febrero de 1996.- Vistos: El artículo 32 N° 8 de la Constitución Política del Estado; la Ley N° 19.430 sobre presupuesto del sector público para el año 1996; lo dispuesto en los artículos 32, 35, 36 y 37 del DFL 33, de 1979, de Relaciones Exteriores; el Decreto N° 668, de 1995, de esta Secretaría de Estado y la Resolución N° 55, de 1992, de la Contraloría General de la República,
+Considerando la necesidad de hacer operativo para el año 1996 el factor de escolaridad a que alude la glosa N° 2 letra D) del Presupuesto de Gastos para la Secretaría y Administración General y Servicio Exterior de esta Secretaría de Estado.
+D e c r e t o:
