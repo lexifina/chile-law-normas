@@ -1,1 +1,1 @@
-Artículo 3.1.1. La subdivisión, el loteo, el crecimiento urbano por densificación y las aperturas de nuevas vías de tránsito público en subdivisiones o loteos existentes, requerirán de permiso de la Dirección de Obras Municipales.
+Artículo 3.1.1. La subdivisión, el loteo y la urbanización de loteos existentes requerirán de permiso de la Dirección de Obras Municipales.
