@@ -1,0 +1,10 @@
+PROMULGA LA CONVENCION INTERAMERICANA PARA PREVENIR Y SANCIONAR LA TORTURA, ADOPTADA EL 9 DE DICIEMBRE DE 1985 POR LA ORGANIZACION DE LOS ESTADOS AMERICANOS EN EL DECIMOQUINTO PERIODO ORDINARIO DE SESIONES DE LA ASAMBLEA GENERAL
+N° 809.-
+AUGUSTO PINOCHET UGARTE
+Presidente de la República de Chile
+POR CUANTO con fecha 24 de Septiembre de 1987 se suscribió la Convención Interamericana para Prevenir y Sancionar la Tortura, adoptada el 9 de diciembre de 1985 por la Organización de los Estados Americanos en el Decimo quinto Período de Sesiones de la Asamblea General.
+Y POR CUANTO dicha convención ha sido aceptada por mí, previa aprobación de la Honorable Junta de Gobierno, según consta del Acuerdo adoptado con fecha 13 de septiembre de 1988; y el Instrumento de Ratificación se depositó ante el Secretario General de la Organización de los Estados Americanos el 30 de Septiembre de 1988 con las siguientes reservas:
+a) Al artículo 4°, en cuanto modifica el principio de la "obediencia reflexiva" consagrado en la legislación interna chilena, en el sentido de que el Gobierno de Chile aplicará lo dispuesto en dicha norma internacional al personal sujeto al Código de Justicia Militar, respecto a los subalternos, siempre que la orden, notoriamente tendiente a la perpetración de los actos indicados en el artículo 2°, no sea insistida por el superior ante la representación del subalterno.
+b) Al inciso final del artículo 13, en razón del carácter discresional y subjetivo en que está redactada la norma.
+c) El Gobierno de Chile declara que en sus relaciones con los Países Americanos que sean Partes en la presente Convención, aplicará esta Convención en los casos en que existan incompatibilidades entre sus disposiciones y las de la Convención contra la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, adoptada por las Naciones Unidas en 1984.
+d) Al inciso tercero del artículo 8°, en cuanto un caso sólo podrá ser sometido a instancias internacionales cuya competencia haya sido aceptada expresamente por el Estado de Chile.
