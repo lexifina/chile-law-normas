@@ -1,0 +1,7 @@
+1.- Pónese término a contar del 1º de diciembre de 1987, al contrato de don Fernando Eugenio Valencia Astorga (RUN. Nº 5.954.734-8), como Profesional Universitario, asimilado al Grado 9º EUR., del Escalafón de Profesionales Universitarios de esta Secretaría de Estado, con residencia en Santiago.
+2.- Nómbrase a contar desde esta fecha, en el Escalafón de Directivos del Ministerio de Bienes Nacionales, en los cargos que se indican, a los siguientes funcionarios:
+-Don Alberto Florentino Bórquez Alvarez (RUN. Nº 4.612.121-K), actual Secretario Regional Ministerial de Bienes Nacionales de la II Región, de Antofagasta, Nivel II, EUR. 6º, del Escalafón de Directivos de esta Repartición, como Secretario Regional Ministerial de la VII Región, del Maule, Nivel I, EUR. 5º.
+-Don Fernando Eugenio Valencia Astorga (RUN. Nº 5.954.734-8), como Secretario Regional Ministerial de Bienes Nacionales de la II Región, de Antofagasta, Nivel II, EUR. 6º.
+3.- Los funcionarios en referencia, tendrán derecho a percibir un 80% de la asignación profesional establecida en el D.L. Nº 479 de 1974 y sus modificaciones posteriores.
+4.- Por razones impostergables de buen servicio, las personas nombradas anteriormente, deberán asumir de inmediato sus funciones.
+5.- Los gastos que demanden estos nombramientos, deberán imputarse al ITEM: 14 01 01 21 01 001 "Personal de Planta", del Presupuesto del Ministerio de Bienes Nacionales vigente para el año 1987.
