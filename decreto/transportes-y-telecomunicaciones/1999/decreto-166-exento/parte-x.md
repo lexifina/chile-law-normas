@@ -1,0 +1,2 @@
+Modifícase el decreto exento Nº 58, de fecha 4 de mayo de 1994, del Ministerio de Transportes y Telecomunicaciones en el sentido de que:
+. El vehículo patente única LF-4084, su destino actual es la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la XII Región, y . El vehículo patente única LG-6976, su destino actual es la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región.
