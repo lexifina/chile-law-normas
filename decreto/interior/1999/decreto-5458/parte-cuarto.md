@@ -1,0 +1,2 @@
+Artículo cuarto: Concédese por gracia a cada una de las siguientes personas: Andrea Eloísa Avilés Cánepa, RUT 19.329.115-5; Francisco del Tránsito Chávez Beroiza, RUT 3.262.113-9; Olga Gallardo Gallardo, RUT
+4.336.172-4; María Elsa Gómez Farías, RUT 6.102.260-0, Ana Luisa González Rojas, RUT 4.965.164-3, Karina Andrea Romero Arias, RUT 17.385.764-0; Danitza Alejandra Romero Arias, RUT 17.852.468-2; Juan Ramón Romero Arias, RUT 18.336.400-K; Camila del Carmen Romero Arias, 19.001.932-2; una pensión equivalente al 50% de un ingreso mínimo mensual.
