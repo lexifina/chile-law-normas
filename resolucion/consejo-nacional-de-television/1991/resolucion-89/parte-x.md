@@ -1,0 +1,1 @@
+Autorízase a don Luis Cecilio Barrera Espinoza, para transferir a la Sociedad "Inversiones Industriales y Comerciales Barrera - Hermanos Limitada"., la concesión para establecer, operar y explotar el servicio limitado de televisión por cable para la ciudad de Temuco, IX Región, que le fuera concedida por la resolución Nº. 6, de 05.02.91, modificada por la No. 28, de 10.05.91.
