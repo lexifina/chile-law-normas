@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada " Asociación Coral Carretera Austral" , con domicilio en la provincia Coyhaique, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de agosto de 2001, 2 de agosto de 2002 y 18 de junio de 2003, otorgadas en la Notaría Pública de Santiago, de don Pedro Ricardo Reveco Hormazábal.
