@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- El Presidente de la República ordenará que la lei de 19 de Noviembre de 1874 se publique en el Boletín de las Leyes en la forma en que queda con las modificaciones establecidas en la presente.
