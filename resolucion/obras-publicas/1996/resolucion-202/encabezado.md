@@ -1,0 +1,7 @@
+DECLARA ZONA DE PROHIBICION PARA NUEVAS EXPLOTACIONES DE AGUA SUBTERRANEA, EL ACUIFERO DEL VALLE DE AZAPA, EN LA I REGION
+Santiago, 19 de marzo de 1996.- Con esta fecha el Director General de Aguas ha resuelto lo que sigue:
+Núm. 202.- Vistos: El estudio "Modelo de Simulación de los Recursos Hídricos en el Valle de Azapa 1989"; el estudio "Development of Water Resources in Northern Chile" ejecutado en 1995 en convenio D.G.A.-JICA; el estudio "Plan de Aprovechamiento de los Recursos Hídricos en la Provincia de Arica 1995", realizado por Corfo; la minuta "Análisis de Explotación Futura del Acuífero del Azapa", elaborada por la Dirección General de Aguas; y el memorándum N° 113 de fecha 11 de marzo de 1996 del D.A.R.H. y lo dispuesto en los artículos 63, 64, 68 y 300 del Código de Aguas; el artículo 22 de la resolución D.G.A. N° 207, de 1983, que establece normas exploración y explotación de aguas subterráneas.
+Considerando:
+Que, los estudios hidrológicos realizados en el acuífero del Valle de Azapa indican que existe una sobreexplotación del acuífero, evidenciada por el paulatino agotamiento de las vertientes, el descenso progresivo de los pozos y el peligro de deterioro de la calidad de las aguas.
+Que, los niveles de explotación del acuífero exceden una condición de equilibrio de largo plazo, la cual se estima que se alcanza con un caudal de explotación del orden de 700 l/s.
+Resuelvo:
