@@ -1,0 +1,1 @@
+Por Decreto Exento No. 77 de fecha 13 de mayo de 1991 del Ministerio de Educación, se modificó el artículo 1° del Decreto Exento No. 57 de 1989 del Instituto Profesional de Los Angeles, en el sentido de que su domicilio a contar del año 1991, será en Avda. Ricardo Vicuña No. 776 de Los Angeles.
