@@ -1,0 +1,5 @@
+REGLAMENTA FONDO DE PERFECCIONAMIENTO EN EL EXTRANJERO PARA PROFESIONALES DE LA EDUCACION Núm. 563.- Santiago, 11 de julio de 1996.- Considerando:
+Que, la Ley N° 19.430 de Presupuestos del Sector Público para el año 1996, contempla un Fondo destinado a crear un Programa de Perfeccionamiento en el Extranjero para los Profesionales de la Educación;
+Que, el objetivo general del Programa es colaborar con el mejoramiento de la calidad y equidad de la educación y en la profesionalización de los docentes. Para lograrlo, se pondrá especial acento en seleccionar, en una primera etapa, a profesionales de la educación preferentemente de aula, en la modalidad de Pasantías;
+Que, por expresa disposición de la ley de presupuesto se hace necesario reglamentar el Fondo antes mencionado; y
+Visto: Lo dispuesto en la Ley N° 19.430 de Presupuestos del Sector Público; Ley N° 18.962, Orgánica Constitucional de Enseñanza; Ley N° 19.070, sobre Estatuto de los Profesionales de la Educación; Resolución N° 55, de 1992, de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, D e c r e t o:
