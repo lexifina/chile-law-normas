@@ -1,2 +1,0 @@
-Sexto Todos los Armadores y Organizaciones cuyas naves hayan zarpado a zona de pesca, independiente del monto de sus capturas deberán activar siempre el servicio de certificación. Lo anterior, será fiscalizado por el Servicio.
-En los casos en que por razones de fuerza mayor (reparación mecánica, dejar enfermo en puerto, malas condiciones climáticas, etc.) la nave recale en forma momentánea sin desembarcar, deberá informarlo previamente, a la oficina del Servicio de su jurisdicción, a objeto de que ésta determine el procedimiento a adoptar.
