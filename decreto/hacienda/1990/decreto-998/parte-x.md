@@ -1,0 +1,1 @@
+Establécese, por el período de un año, un Valor Aduanero Mínimo de US$ 6,00 por kilo neto, en la importación de telas de cotelé que se clasifican en la Subposición arancelaria 5801.2200, incluidos sus retazos que se clasifican en la Partida arancelaria 6310.0000.
