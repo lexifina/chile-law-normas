@@ -1,0 +1,1 @@
+Artículo segundo: Dicho beneficio, que tendrá la duración de 10 meses, regirá a contar desde el 1° de marzo de 1996 y será compatible con no más de dos auxilios económicos adicionales, ya sea que se trate de subvención, préstamo, beca o beneficio en general, procediendo que sea cursado sólo una vez que el presente decreto se encuentre totalmente tramitado.
