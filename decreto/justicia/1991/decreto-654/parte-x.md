@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Huáscar Personal de las FF.AA. (R) Región del Bío-Bío (8 ava)", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 42, con fecha 18 de enero de 1989, y las escritura públicas otorgadas el 12 de marzo de 1990 y 07 de mayo de 1991, actuaciones realizadas ante el Notario Público de Concepción, don Enrique Herrera Silva.
