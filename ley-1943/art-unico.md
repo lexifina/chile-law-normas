@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Delfina Márquez, viuda de Donoso, nieta del servidor de la Independencia sarjento-mayor don Domingo Márquez, el derecho de disfrutar de la pension de montepío militar que corresponde al empleo de capitan.
