@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que represente la aplicación de esta ley durante el año 1992, se financiará mediante transferencias de hasta 240 millones de pesos desde el ítem 50-01-03-25-33.104 del Tesoro Público, Fisco, Operaciones Complementarias, del Presupuesto del año 1992.".
