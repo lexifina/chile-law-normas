@@ -1,0 +1,1 @@
+Artículo quinto: La pensión de gracia que se concede al menor César Antonio Loyola Miño, se pagará hasta los 18 ó 23 años, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.
