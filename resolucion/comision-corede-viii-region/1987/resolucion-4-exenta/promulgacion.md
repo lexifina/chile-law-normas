@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Eduardo Ibáñez Tillería, Mayor General, Presidente Comisión COREDE Región del Bíobío.- Ana Espinoza Daroch, Ministro I. Corte de Apelaciones Concepción.- Oscar Aedo Cid, Contralor Regional del Biobío.
