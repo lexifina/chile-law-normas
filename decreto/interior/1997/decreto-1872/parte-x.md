@@ -1,0 +1,1 @@
+Declárase, que don Benjamín Teplizky Lijavetzky (Q.E.P.D.), Ministro de Estado en la Cartera de Minería, ha cesado en el cargo a contar del 4 de agosto de 1997, por fallecimiento acaecido el día 3 del mismo mes.
