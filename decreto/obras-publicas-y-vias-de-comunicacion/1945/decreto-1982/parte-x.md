@@ -1,0 +1,3 @@
+Agrégase al artículo 12 del Reglamento de la Ley de Caminos aprobada por decreto N.º 2,190, de 21 de Agosto de 1930, el siguiente artículo:
+"Artículo 12 bis.- Queda prohibida la colocación de carteles, avisos de propaganda o cualquiera otra forma de anuncios comerciales en los caminos públicos del país. Queda igualmente prohibida la colocación de los mismos avisos en las fajas adyacentes a los caminos, hasta una distancia de 20 metros de los deslindes".
+Toda infracción a las disposiciones del inciso precedente será sancionada por el Gobernador de acuerdo con la Junta Departamental, en conformidad al Título VI del presente Reglamento".
