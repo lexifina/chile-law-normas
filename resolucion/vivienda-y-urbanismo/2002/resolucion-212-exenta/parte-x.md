@@ -1,0 +1,2 @@
+1º Destínese el total de los recursos otorgados para el año 2002 en la Región de Tarapacá, que equivalen a 27.007 U.F. en la modalidad de subsidios de Vivienda Nueva Básica, y que constituye la única oferta del Llamado 3/2002 en proceso.
+2º Déjase constancia que rige íntegramente lo resuelto por resolución exenta Nº 113 de fecha 26 de marzo 2002, exceptuando el aumento de los recursos destinados a la oferta citada en el resuelvo 1º precedente.
