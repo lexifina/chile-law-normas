@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional Sexta Región publíquese en el Diario Oficial de la República, transcríbase a las Direcciones Municipales, regístrese y archívese.- María Teresa Fondon Garcia, Alcalde.- Carlos Alvarado Araya, Secretario Municipal.
