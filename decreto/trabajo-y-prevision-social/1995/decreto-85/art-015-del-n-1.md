@@ -1,0 +1,1 @@
+Artículo 15°.- Los afiliados tendrán derecho a percibir la totalidad de los beneficios médicos que otorgue el Bienestar a contar de la fecha de su ingreso, una vez aprobada la solicitud respectiva. Los demás beneficios podrán solicitarse 3 meses después que el afiliado se incorpore al Bienestar, o dentro de los plazos especiales establecidos en el presente Reglamento.
