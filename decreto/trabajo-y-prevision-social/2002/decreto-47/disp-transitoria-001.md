@@ -1,0 +1,1 @@
+Artículo Primero Transitorio. El requisito establecido en el artículo 5º no se exigirá a los funcionarios que se presenten en la primera elección para nominar al representante de los afiliados en el Consejo Administrativo.

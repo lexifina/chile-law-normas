@@ -1,0 +1,2 @@
+Artículo Segundo Transitorio. La elección de los representantes de los afiliados en el Consejo Administrativo, se deberá efectuar dentro de los sesenta días siguientes a la fecha de publicación del presente reglamento.
+Dentro del mismo plazo indicado en el inciso anterior, la Asociación de Funcionarios que cumpla el requisito contemplado en el inciso 3º del artículo 18º del Reglamento General deberá designar un representante de los afiliados, y su suplente.
