@@ -1,0 +1,1 @@
+Artículo único.- Reliquídase, por gracia, la pensión de jubilación de don Hernán Alejandro Baeza Rosales, de acuerdo con el rango de General de Sanidad del Cuerpo de Carabineros de Chile, que ostentaba al momento de jubilar.
