@@ -1,0 +1,1 @@
+Artículo 8° Los funcionarios que, al 31 de Diciembre de 1959, prestaban sus servicios en la Oficina de Estudios Tributarios, podrán ser encasillados en las plantas a que se refiere el artículo 2° del decreto con fuerza de ley N°215, de 26 de Marzo de 1960, en conformidad a lo prescrito en los artículos 6° y 7° transitorios.
