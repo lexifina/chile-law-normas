@@ -1,0 +1,4 @@
+CONCEDE PENSION, POR GRACIA, A DON VICTOR JESUS, DON FABRIZZIO GRAZZIANO, DON PATRICK ARMANDO, DOÑA CAROLAIN VIRGINIA, DOÑA TATIANA VICTORIA Y DOÑA NATHALIE ALEXANDRA BADARACCO SEPULVEDA
+Santiago, 26 de Agosto de 1992.- Hoy se decretó lo que sigue:
+Núm. 1.051.- Visto: Lo dispuesto en el Art. 32° No. 13, de la Constitución Política de la República de Chile, en la ley No. 18.056, el Informe favorable emitido en reunión de fecha 20 de Agosto de 1992, de la Comisión Especial, creada por decreto supremo No. 1.928, de 1981, de Interior, y Considerando: Que los menores Víctor Jesús, Fabrizzio Grazziano, Patrick Armando, Carolain Virginia, Tatiana Victoria y Nathalie Alexandra Badaracco Sepúlveda, se encuentran en la situación prevista en el Art. 6°, de la ley No. 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere,
+Decreto:
