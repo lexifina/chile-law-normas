@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de veinticinco mil pesos ($ 25,000) al ítem 11,566 del presupuesto vijente que consulta fondos para artículos de armamento, pertrechos, consumos i acarreos de éstos a los faros.
