@@ -1,0 +1,1 @@
+Artículo Tercero: El texto íntegro de la Resolución N° 788, de 19 de noviembre de 1992, del Consejo de Seguridad de la Organización de Naciones Unidas será publicado a través de copia autorizada, en el Diario Oficial de la República de Chile.
