@@ -1,0 +1,1 @@
+Artículo 2°.-Los límites del Plan Seccional, que modifica el Plan Regulador vigente, están indicados en el Plano A.U. No. 10.87 y quedan definidos por la línea poligonal cerrada de 6 puntos, 1 al 6, de acuerdo a la descripción señalada en el Artículo 6° de esta Ordenanza.

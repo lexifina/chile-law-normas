@@ -1,0 +1,1 @@
+Artículo 14°.- Las subdivisiones de terrenos, formación de nuevos loteos y nuevas edificaciones deberán cumplir con las normas, disposiciones y reglamentos de los servicios Sanitarios, Servicio Eléctrico y de Pavimentación y demás relacionados con la urbanización.

@@ -1,0 +1,1 @@
+Artículo 5°.- Cualquier transgresión a las normas dispuestas en la presente Ordenanza Local, será sancionada en conformidad a lo previsto en los Artículos 20° al 26° ambos inclusive de la Ley General de Urbanismo y Construcciones.
