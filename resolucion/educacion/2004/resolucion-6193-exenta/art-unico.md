@@ -1,0 +1,3 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" a las personalidades de nacionalidad ecuatoriana que se indican, los que por sus indiscutibles méritos y aportes a la difusión de nuestros valores culturales y al fortalecimiento de los vínculos de amistad, solidaridad y cooperación entre Chile y Ecuador se han hecho merecedoras de este reconocimiento por parte del Supremo Gobierno de Chile:
+A) En el grado de Caballero a don Pablo Guayasamín Monteverde, a don Edmund Negwer Wies y a don Hassan Becdach Muñoz.
+B) En el grado de Comendador a don José Cueva Velásquez.
