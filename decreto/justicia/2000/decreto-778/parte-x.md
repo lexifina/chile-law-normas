@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de Chacao'', con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N°497, con fecha 7 de abril de 2000, ante el Notario Público de Ancud, doña Martita Wörner Tapia.
