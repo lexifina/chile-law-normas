@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, en treinta escudos (Eº 30) mensuales, la pensión de que disfruta doña María Montaner viuda de Cerda, hija de don Luis Montaner Vergara, por las leyes N.os 8.212, de 26 de Septiembre de 1945; 12.161, de 11 de Octubre de 1956, y 13.555, de 21 de Octubre de 1959.
+El mayor gasto que demande la aplicación de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
