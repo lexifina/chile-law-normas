@@ -1,1 +1,0 @@
-ART. 63. Prescribirá tambien las medidas para el mantenimiento de la hijiene i preservacion de las enfermedades infecciosas dentro de los cuarteles, como asimismo para que los individuos de la Guardia Nacional adquieran los conocimientos primarios de instruccion.
