@@ -1,0 +1,1 @@
+Fíjase en US$ 1,13 por tonelada la tarifa T-302 a la Carga, carga a granel correspondiente al Servicio de Uso de Muelle para naves comerciales, para las cargas que se transfieran a través del Muelle Comandante Policarpo Toro Hurtado de San Antonio.
