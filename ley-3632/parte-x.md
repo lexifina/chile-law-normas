@@ -1,0 +1,1 @@
+Y por cuanto la Convencion preinserta ha sido aprobada por el Congreso Nacional y ratificada por mí; por tanto, en uso de la facultad que me confiere la parte 19 del artículo 73 de la Constitucion Política del Estado, dispongo y mando que la Convencion precedente se cumpla y se lleve a efecto en todas sus partes como lei de la República.
