@@ -1,9 +1,8 @@
 Fíjase las siguientes exigencias sanitarias para la internación a Chile de vísceras.
 1.- El país de procedencia debe estar:
-1.1.- Tratándose de vísceras de bovino:
-- Reconocido por Chile como libre de Fiebre Aftosa o en su defecto haber sido sometidas a lo menos a una temperatura de 70 grados C, durante 30 minutos.
-- Cuando se trata de mondongos que procedan de países libres de Fiebre Aftosa con vacunación, éstos, además de ser semi-cocidos y blanqueados, deben haber sido elaborados en mataderos habilitados por el Servicio Agrícola y Ganadero.
-- Declarado libre de Peste Bovina, Encefalopatía Espongiforme, Pleuroneumonía Contagiosa y Enfermedad del Valle del Rift, ante la Oficina Internacional de Epizootias.
+1.1. Tratándose de vísceras de bovino:
+- Reconocido por Chile como libre de Fiebre Aftosa o en su defecto haber sido sometidas a lo menos a una temperatura de 70°C durante 30 minutos.
+- Declarado libre de Peste Bovina, Encefalopatía Espongiforme Bovina, Pleuroneumonía Contagiosa y Enfermedad del Valle del Rift, ante la Oficina Internacional de Epizootias.
 1.2.- Tratándose de vísceras de porcinos:
 - Reconocido por Chile como libre de Fiebre Aftosa o en su defecto haber sido sometidas a lo menos a una temperatura de 70 grados C, durante 30 minutos.
 - Declarado libre de Peste Bovina, Peste Porcina Africana, Enfermedad Vesicular del Cerdo, Enfermedad de Teschen y Peste Porcina Clásica, ante la Oficina Internacional de Epizootias.
