@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las direcciones y departamentos municipales que corresponda y, publíquese la presente modificación en el Diario Oficial y hecho, archívese.- Antonio Garrido Mardones, Alcalde, Municipalidad de Independencia.- María Núñez Sepúlveda, Secretario Municipal.
