@@ -1,1 +1,0 @@
-Artículo 8°- Las organizaciones sindicales que a la fecha de publicación de esta ley, se encontraren en trámite de cancelación de su personalidad jurídica, continuarán para estos efectos rigiéndose por las disposiciones legales aplicables al momento de iniciarse el respectivo trámite.
