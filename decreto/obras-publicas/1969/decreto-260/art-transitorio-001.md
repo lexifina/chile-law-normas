@@ -1,0 +1,1 @@
+Artículo Transitorio.- Para el primer año de funcionamiento del Comité de Empresa, los representantes de los trabajadores serán designados por las asociaciones del personal de Línea Aérea Nacional-Chile con personalidad jurídica.
