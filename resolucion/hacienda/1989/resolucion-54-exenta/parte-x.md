@@ -1,0 +1,1 @@
+Modifícase la nómina de Sociedades Anónimas indicadas en el número primero de la Resolución Exenta No. 13, de Hacienda, de 1988, modificada por la Resolución Exenta No. 6, de Hacienda, de 1989, en el sentido de reemplazar a la Empresa Carbonífera Schwager S.A., por Empresa Eléctrica Colbún Machicura S.A.
