@@ -1,0 +1,8 @@
+AUTORIZA CIRCULACION DE VEHICULO EN DIAS QUE SEÑALA Y EXIME DE OBLIGACION DE USAR DISCO DISTINTIVO
+Núm. 95 exento.- Santiago, 15 de febrero de 1999.- Visto: Lo dispuesto en los artículos 1º y 3º del decreto ley Nº 799, de 1974, modificado por el decreto con fuerza de ley Nº 12 (2.345) de 1979, del Ministerio del Interior; lo dispuesto en el decreto supremo Nº 654, de 17 de mayo de 1994, modificado por el decreto supremo Nº 976, de abril de 1995, ambos del Ministerio del Interior; y lo dispuesto en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Considerando:
+Que, la Dirección General del Crédito Prendario aparte de su actividad principal de otorgar préstamos pignoraticios, cumple la función de efectuar los remates de los bienes dados de baja en los inventarios de las instituciones fiscales.
+Que, para el adecuado cumplimiento de las labores mencionadas en el considerando anterior, resulta necesario el traslado de los bienes hacia los lugares de remate y, posteriormente, del dinero producto del mismo, como también trasladar a los funcionarios que participan en los remates y sus equipos técnicos.
+Que, por la naturaleza de las funciones antes indicadas, éstas deben desempeñarse de preferencia en días sábado en la tarde, domingo y festivos,
+Que, por lo anterior, se hace aconsejable que el vehículo que a continuación se indica, recientemente adquirido por el Servicio, sea eximido de las obligaciones contenidas en los artículos 1º y 3º del decreto ley Nº 799, de 1974, relativo al uso del disco distintivo y de la prohibición de circular en días sábado en la tarde, domingo y festivos, por lo que,
+D e c r e t o:
