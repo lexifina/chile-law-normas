@@ -1,6 +1,6 @@
 # Decreto 322 EXENTO de 2002, Ministerio de Economía, Fomento y Reconstrucción: MODIFICA DECRETO Nº 145 EXENTO, DE 2002
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=196833&idVersion=2002-04-23>
-- Date: 2002-04-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de abril de 2002 (2002-04-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=196833&idVersion=2002-06-03>
+- Date: 2002-06-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de junio de 2002 (2002-06-03))
 - Text layer: html
 - Units: 1
