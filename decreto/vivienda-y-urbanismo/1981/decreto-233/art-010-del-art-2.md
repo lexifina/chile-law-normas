@@ -1,0 +1,2 @@
+ARTICULO 10.- Las zonas de playas de uso público y recreacional contemplarán una franja de 35 m. de ancho desde la línea de alta marea en la cual sólo se permitirán construcciones complementarias a su uso natural.
+Por razones topográficas podrá disminuirse esta franja de 35 m. para lo cual las construcciones que allí se ejecuten deberán cuidar, en todo caso, que se permita una libre accesibilidad a la costa y una circulación pública a lo largo de ella.
