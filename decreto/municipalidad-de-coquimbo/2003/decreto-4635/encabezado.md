@@ -1,0 +1,4 @@
+ORDENANZA DE REGISTRO DE PERSONAS JURIDICAS RECEPTORAS DE SUBVENCIONES MUNICIPALES
+Núm. 4.635.- Coquimbo, 18 de diciembre de 2003.- Vistos: Estos antecedentes: Acuerdo Nº 2 adoptado por el H. Concejo Municipal en Sesión Extraordinaria Nº 114, de fecha 15 de diciembre de 2003; ley Nº 19.862, que regula la entrega de subvenciones municipales a través de un registro de las personas jurídicas receptoras de fondos públicos; la necesidad de normar a través de una ordenanza municipal su procedimiento y las atribuciones que me confiere el Art. 8º, inciso 5º la ley Nº 18.695, Orgánica Constitucional de Municipalidades;
+D e c r e t o:
+1.- Promúlgase el acuerdo Nº 2 adoptado por el H. Concejo Municipal en Sesión Extraordinaria Nº 114 de fecha 15 de diciembre de 2003, en que se acuerda: Aprobar la siguiente ordenanza sobre "Registro de Personas Jurídicas Receptoras de Subvenciones Municipales":

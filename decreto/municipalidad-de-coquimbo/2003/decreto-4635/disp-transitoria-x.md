@@ -1,0 +1,1 @@
+Artículo Transitorio.- Establécese que para el otorgamiento de subvenciones durante el año 2004, las instituciones que deseen postular a dicho beneficio tendrán como plazo final para inscribirse en el "Registro de Personalidad Jurídica Receptoras de Subvenciones" hasta las 12.00 horas del día 31 de diciembre de 2003.
