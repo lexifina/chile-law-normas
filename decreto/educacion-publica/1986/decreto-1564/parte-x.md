@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar desde el 31 de Diciembre de 1986, la renuncia voluntaria presentada por D. Jaime Ferrer Fouga, al cargo de Rector de la Universidad Austral de Chile, nombrado según Decreto N° 10.255 de 1980.
+2°.- Desígnase, a contar desde el 31 de Diciembre de 1986, a D. Juan Jorge Ebert Kroneberg, Médico Veterinario, como Rector de 1a Universidad Austral, cargo vacante según lo dispuesto en el párrafo 1° del presente decreto.
