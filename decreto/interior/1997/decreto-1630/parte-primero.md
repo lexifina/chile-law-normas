@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada una de las menores Mayte Pilar y Cecilia Catalina Flores Gómez, una pensión equivalente al 75% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del Art. 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
