@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CENTRO DE ESTUDIOS HISTORICOS LIRCAY", DE SANTIAGO
+Santiago, 17 de Noviembre de 1987.- Hoy se decretó lo que sigue:
+Núm. 1.124.- Vistos: Estos antecedentes, lo dispuesto en el artículo 23, inciso tercero, del Decreto Supremo Nº 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Intendente de la Región Metropolitana y por el Ministerio de Educación Pública y
+Considerando: Que en la entidad denominada "Centro de Estudios Históricos Lircay", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas a fomentar el estudio de nuestra historia patria y enaltecer las m s genuinas virtudes nacionales y espirituales de la nación chilena, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
