@@ -1,0 +1,1 @@
+Artículo único.-Autorízase al Presidente de la República para invertir hasta la cantidad de noventa mil pesos ($ 90,000), en atender al mayor gasto ocasionado durante el año 1913 en los diferentes servicios de los establecimientos penales.
