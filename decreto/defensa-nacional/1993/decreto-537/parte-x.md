@@ -238,18 +238,36 @@ AREA: BAHIA COBQUECURA (PLANO Nº 11)
 CARTA SHOA Nº 500. ESC. 1:500.000. 10ª ED. 1981
 Area de restricción para la acuicultura, entre las latitudes 36º05'35,00" S. y 36º10'25,00" S., con proyección al Weste hasta una distancia de 500 metros, a partir de la línea de más bajas mareas.
 Esta área marina fue declarada Santuario de la Naturaleza por D.S. Nº 544 de 1992, del Ministerio de Educación, denominándose "Islotes Lobería y Lobería Iglesia de Piedra, de Cobquecura.
-3.- Para la IX Región y para los efectos de lo dispuesto en los incisos cuarto y sexto del artículo 67 de la Ley General de Pesca y Acuicultura, se declara que son A.A.A., las áreas marítimas que ocupan una franja de 1 milla náutica de extensión, medida desde la línea de más baja marea, sus playas adyacentes y terrenos de playa adyacentes a dichas playas, comprendidos entre las latitudes 38°28'24" Sur y 39°23'00" Sur, de la forma y con las excepciones que se indica. Se exceptúan de lo anterior, los terrenos de propiedad privada.
-Area: CALETA QUEULE (Plano N° 1)
-Carta SHOA N° 608. Esc. 1:20.000. 2a. Ed. 1954.
-_____________________________________________________
-| NOTA: VER DIARIO OFICIAL N° 34.713 DEL DIA JUEVES |
-| 11 DE NOVIEMBRE DE 1993, PAGINA 4 |
-|_____________________________________________________|
-Area: DESEMBOCADURA RIO TOLTEN (Plano N° 3) Carta SHOA N° 600. Esc. 1:500.000. 8a. Ed. Dic.
-1980.
-_____________________________________________________
-| NOTA: VER DIARIO OFICIAL N° 34.713 DEL DIA JUEVES |
-| 11 DE NOVIEMBRE DE 1993, PAGINA 4 |
-|_____________________________________________________|
+3.- Fíjanse como Areas Apropiadas para el Ejercicio de la Acuicultura (A.A.A.), en la IX Región de la Araucanía las siguientes:
+a) Los terrenos de playa fiscales, playa de mar, porciones de agua y fondo, rocas, dentro y fuera de las bahías, comprendidas hasta las líneas imaginarias que unen las coordenadas geográficas de los vértices que especifican su perímetro, señaladas en las cartas náuticas editadas por el Servicio Hidrográfico y Oceanográfico de la Armada (Shoa), que a continuación se indican:
+Area: Caleta Queule (Plano Nº 1)
+Carta SHOA Nº 6231 Esc. 1:20.000, 2ª Edición 1954
+Sector Punto Latitud S Longitud W
+Caleta Queule 1 39°23'49,12" 73°12'50,88"
+2 39°23'49,12" 73°14'40,89"
+3 39°22'14,23" 73°14'40,89"
+4 39°22'14,23" 73°13'23,71"
+5 39°22'32,10" 73°13'10,89"
+6 39°22'31,26" 73°12'48,69"
+7 39°22'14,23" 73°12'37,29"
+8 39°22'14,23" 73°11'49,17"
+9 39°22'56,45" 73°12'16,61"
+10 39°22'44,51" 73°13'27,29"
+Radio de Borneo A 39°22'29,57" 73°12'59,41"
+1,5 Cables
+La línea que une los puntos 9 y 10, reemplaza la línea de costa hacia la desembocadura del río Queule y configura el cierre del A.A.A.
+La línea que une los puntos 5 y 6, está definida por el semicírculo del radio de borneo de 1,5 cables, cuyo centro se definió como punto A.
+b) En aquellas áreas no delimitadas por la carta náutica antes señalada, se fijan como A.A.A. los terrenos de playa fiscales, playa de mar, porciones de agua y fondo, rocas, dentro y fuera de las bahías, hasta la franja de 1 milla náutica, aguas adentro, medida desde la línea de la más baja marea entre las latitudes 38°28'35" S. y 39°23'12" S., referidas a la carta náutica SHOA Nº6000 Escala 1:500.000, 8ª Edición 1980. En las desembocaduras de ríos u otros cuerpos de agua, se entenderá por la línea de más baja marea la línea recta imaginaria que une los puntos más salientes de la costa.
+En el caso de los ríos Imperial y Toltén, la línea de más baja marea se prolongará en línea recta imaginaria uniendo los puntos 1 y 2 que se señalan a continuación:
+Area: Desembocadura Río Imperial
+Carta SHOA Nº 6000 Esc. 1:500.000, 8ª Edición 1980
+Punto Latitud S Longitud W
+1 38°47'59,10" 73°24'25,00"
+2 38°48'32,30" 73°24'00,00"
+Area: Desembocadura Río Toltén
+Carta SHOA Nº 6000 Esc. 1:500.000, 8ª Edición 1980
+Punto Latitud S Longitud W
+1 39°14'45,00" 73°13'35,00"
+2 39°15'00,00" 73°13'25,00"
 4.- De conformidad con lo establecido en el artículo 5° transitorio de la Ley 18.892, General de Pesca y Acuicultura, los titulares de concesiones marítimas que a la fecha de su entrada en vigencia, se encontraban debidamente autorizados para desarrollar actividades de acuicultura y que hicieron uso de la opción que la referida norma legal establece, se entenderá que están operando en áreas apropiadas para el ejercicio de la acuicultura.
 Del mismo modo, se entenderá que están operando en áreas apropiadas para el ejercicio de la acuicultura, aquellas que contaban a esa fecha con ocupación anticipada otorgada por la Autoridad Marítima, y resolución vigente para desarrollar actividades de acuicultura, y solicitud en trámite.
