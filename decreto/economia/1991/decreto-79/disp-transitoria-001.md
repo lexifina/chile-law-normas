@@ -1,0 +1,1 @@
+Artículo único transitorio: Dentro de los 180 días siguientes a la fecha de publicación de este decreto supremo en el Diario Oficial, el plazo a que se refiere el inciso tercero del artículo 5º de este reglamento, será de 20 días hábiles.
