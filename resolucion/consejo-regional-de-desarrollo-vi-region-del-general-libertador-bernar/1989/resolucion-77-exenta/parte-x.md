@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de San Fernando, grado 4 de la Escala Unica Municipal, a don Gustavo Alfredo Valderrama Calvo. La persona designada por razones de buen servicio deberá asumir las funciones el día 16 de octubre de 1989.
