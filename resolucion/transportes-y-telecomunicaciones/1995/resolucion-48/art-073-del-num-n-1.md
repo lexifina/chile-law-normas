@@ -1,0 +1,1 @@
+Art. 73° La Administración de Puerto se reserva el derecho de exigir la constitución de seguros con las coberturas, monto y tiempo que determine, para cubrir cualquier siniestro causado por el concesionario a personas y/o bienes de terceros.

@@ -1,0 +1,1 @@
+Art. 33° La Administración de Puerto realizará los análisis pertinentes (técnicos, operacionales, prevención de riesgos, medio ambiente) a fin de verificar la correspondencia de esta evaluación con la información solicitada en el Artículo 25°.

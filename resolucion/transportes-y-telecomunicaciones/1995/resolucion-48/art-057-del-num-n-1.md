@@ -1,0 +1,1 @@
+Art. 57° Las obras, instalaciones y/o las mejoras que requiera la concesión para su uso deberán cumplir con la Ordenanza General de Construcciones y Urbanismo, reglamentación municipal y con las especificaciones técnicas que exija la Empresa cuando proceda.

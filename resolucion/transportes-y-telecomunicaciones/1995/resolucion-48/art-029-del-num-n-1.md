@@ -1,0 +1,1 @@
+Art. 29° El interesado tendrá un plazo de 15 días corridos, a partir de la fecha de notificación, para comunicar por escrito a la Administración su conformidad con las condiciones señaladas y presentar los antecedentes requeridos para la formalización de la concesión. Transcurrido ese plazo se entenderá que el solicitante desiste de su solicitud de concesión.

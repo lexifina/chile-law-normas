@@ -1,0 +1,1 @@
+Art. 63° Cuando se trate de mejoras, obras y/o instalaciones que no deban quedar en poder de la Empresa, el cliente deberá a su costo desmontar y retirar sin detrimento del terreno, debiendo dejar éste limpio, despejado y libre de escombros.

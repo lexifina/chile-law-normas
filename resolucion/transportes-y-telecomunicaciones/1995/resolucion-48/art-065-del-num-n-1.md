@@ -1,0 +1,1 @@
+Art. 65° La restitución del bien por el concesionario y la recepción satisfactoria del mismo por la Administración del Puerto se acreditará mediante un Acta que se levantar al efecto, en la que se dejará constancia del estado de los pagos por concesión, servicios, suministros y demás materias que se estimen pertinentes.

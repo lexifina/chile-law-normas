@@ -1,0 +1,1 @@
+Art. 18° Los concesionarios deberán dar aviso a la Administración de Puerto respectiva, de cualquier mejora o construcción que deba ser considerada para el pago de contribuciones, tan pronto como sea llevada a efecto.

@@ -1,0 +1,1 @@
+Art. 76° Sin perjuicio de lo dispuesto en los artículos anteriores, serán siempre de cargo del concesionario las reparaciones por siniestros imputables a él o sus dependientes en el evento que no resulten cubiertos por las pólizas de seguros, como también en el caso que sí lo estén, pero se encuentren bajo el deducible.
