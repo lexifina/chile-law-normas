@@ -1,0 +1,7 @@
+REGLAMENTA PROGRAMA DE APOYO A LA DOCENCIA "RED MAESTROS DE MAESTROS"
+Núm. 270.- Santiago, 9 de diciembre de 2002.- Considerando:
+Que el Supremo Gobierno ha establecido como una de sus principales políticas educacionales lograr una educación de la más alta calidad y que ésta se distribuya con equidad y creciente participación social.
+Que los artículos 16 a 18 de la ley Nº 19.715 señalan el deber del Ministerio de Educación de establecer un Programa de Apoyo a la Docencia que se denominará Red Maestros de Maestros, con el propósito de fortalecer la profesión docente, mediante el aprovechamiento de las capacidades de los profesionales previamente acreditados como docentes de excelencia, a través de su contribución al desarrollo profesional del conjunto de los docentes de aula.
+Que los artículos 29 y siguientes del decreto con fuerza de ley Nº 1 de Educación, de 2002, ordenan la dictación de un decreto reglamentario que norme la operatoria de la Red Maestros de Maestros, y
+Visto: Lo dispuesto en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile; la ley Nº 18.956 que reestructuró el Ministerio de Educación; ley Nº 19.842 de Presupuestos del Sector Público para el año 2003; la ley Nº 19.715; el decreto con fuerza de ley Nº 1 de Educación, de 2002; la resolución Nº 520 de 1996 de la Contraloría General de la República y sus modificaciones,
+D e c r e t o:
