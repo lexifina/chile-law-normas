@@ -1,0 +1,4 @@
+Modifícase el artículo 1º del decreto supremo Nº 42, de 1985, del Ministerio de Economía, Fomento y Reconstrucción, cuyo texto fue sustituido por la letra a) del decreto supremo Nº 674, de 1994, del mismo Ministerio en el sentido de agregar, a continuación de la letra c), las siguientes nuevas letras:
+d) Proyectos Forestales: a pequeños y medianos agricultores del sector privado que se encuentren afectos a los beneficios del decreto ley Nº 701, de 1974 y sus modificaciones, sobre Fomento Forestal.
+e) Obras de Regadío: a pequeños y medianos agricultores del sector privado que se encuentren afectos a los beneficios de la ley Nº 18.450, sobre Fomento al Riego y Drenaje.
+f) Relocalización de Empresas: a empresas privadas que desarrollen sus actividades en la Región Metropolitana que reinstalen sus plantas e instalaciones en otras regiones del país.
