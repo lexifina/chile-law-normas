@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. Hernán Valdivieso Saavedra, RUN. 5.273.644-7, como Secretario Ministerial de Salud en la Región del Maule, en segundo orden de subrogancia, a contar del 01 de Enero de 1985.
+9-.- El Secretario Regional subrogante asumirá sus funciones en caso de ausencia o impedimento del titular o del primer subrogante a contar de la fecha indicada y sin esperar la total tramitación de este decreto.
