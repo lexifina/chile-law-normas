@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Juventud San Eugenio", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 23, con fecha 06 de junio de 1986, y la escritura pública otorgada el 28 de enero de 1987, ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar y don Claudio Hernán Mesina Schulz, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
