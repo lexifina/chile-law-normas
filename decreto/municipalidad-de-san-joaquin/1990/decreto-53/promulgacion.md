@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase a todas las Direcciones y Departamentos Municipales.- Alberto Lira Moller, Alcalde.- Patricio Dussaillant Balbontín, Secretario Municipal. Lo que transcribo a Usted, para su conocimiento y fines pertinentes.- Patricio Dussaillant Balbontín, Secretario Municipal.
