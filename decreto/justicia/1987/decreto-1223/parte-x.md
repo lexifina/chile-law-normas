@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Ski IX Región", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 101, con fecha 20 de diciembre de 1984 y la escritura pública otorgada el 06 de octubre de 1987, ante los Notarios Públicos de Temuco, don Claudio González Rosas y don Juan Antonio Loyola Opazo, respectivamente .
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
