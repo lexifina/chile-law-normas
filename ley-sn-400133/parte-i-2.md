@@ -1,0 +1,2 @@
+I
+La escepcion del tratamiento de Nacion mas favorable, estipulada en el artículo II, será aplicable a las franquicias comerciales de toda especie, lo mismo que a las concesiones especiales en materia de derechos de puertos i muelles e impuestos de faros u otros impuestos a la navegacion, de tal manera que Dinamarca no podrá reclamar las franquicias o favores en estas materias que sean acordadas a algun Estado de Centro o Sud-América, siempre que no sean acordadas a ningun Estado fuera del Continente Centro o Sud-América.
