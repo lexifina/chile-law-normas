@@ -1,1 +1,17 @@
-(sin texto)
+APRUEBA REGLAMENTO DE LA LEY 12.041, DE FOMENTO DE LA MARINA MERCANTE NACIONAL, MODIFICADA POR EL D. L. 466, DE 1974
+Santiago, 11 de Febrero de 1975.- Hoy se decretó lo que sigue:
+Núm. 78.- Visto: lo dispuesto en los decretos leyes N.os 466 y 527, de 1974;
+Teniendo presente;
+1°- Que la ley 12.041, y el decreto ley 466, que la modifica, constituyen un estatuto legal que, en su esencia, contiene todos los elementos necesarios para lograr el desarrollo de las actividades marítimas y conexas nacionales en beneficio de la comunidad.
+2°- Que, por su índole altamente técnica y especializada, este conjunto de disposiciones debe reglamentarse en forma detallada y precisa, a fin de evitar conflictos de interpretación entre los importadores o exportadores y las empresas navieras o armadoras nacionales.
+3°- Que de la práctica misma del cumplimiento de la ley 12.041, antes de ser modificada, se ha obtenido la experiencia necesaria para ubicar cuáles son los aspectos conflictivos de la ley que requieren aclaración específica por medio del reglamento.
+4°- Que al dejarse ciertas decisiones sobre evaluación de tarifas y fletes en manos de las autoridades es necesario, paralelamente, precisar por medio del reglamento los criterios a que éstas deberán ceñirse para dicho objeto, como asimismo, según ordena la ley, establecer las atribuciones de la autoridad para dichos efectos.
+5°- Que es necesario, asimismo, precisar lo más exactamente posible, los casos en que carga reservada a las naves chilenas pueda ser embarcada en naves extranjeras por convenir ello, o no perjudicar, en su caso, al interés nacional.
+6°- Que el decreto ley N° 740, de 1974, creó el Instituto de Promoción de Exportaciones de Chile, con el objeto de "fomentar, diversificar y, en general, estimular las exportaciones chilenas", y que entre otras funciones, tiene las de "asesorar en todas las materias que digan relación con los procedimientos, trámites y regulaciones aplicables a las exportaciones", y "formular proposiciones a los sectores públicos y privados".
+7°- Que el transporte marítimo y su reglamentación influyen de una manera directa en todo lo relacionado con las exportaciones.
+3°- Que las exenciones tributarias establecidas en el artículo 6° transitorio de la ley, como asimismo, las nuevas disposiciones sobre Fondo Especial de Adquisiciones y revalorización, contenidas en los artículos 8° y 9° permanentes, requieren de ciertas aclaraciones para que su aplicación sea expedita.
+9°- Que el decreto ley N° 557, de 10.7.74, que creó el Ministerio de Transportes, traspasó al mismo todas las atribuciones de la Subsecretaría de Transportes, dependiente del Ministerio de Obras Públicas y Transportes, lo que obliga a incluir en el reglamento al Ministerio de Transportes en todos aquellos casos en que la ley 12.041 y el D.L. 466 mencionan a la Subsecretaría de Transportes.
+10°- Considerando que, de acuerdo a lo prescrito en el artículo 7° del decreto ley 466, el Jefe Supremo de la Nación debe hacer uso de la potestad reglamentaria dentro del plazo de 120 días, con el objeto de permitir la rápida aplicación de las modificaciones que el indicado decreto le introduce a la ley 12.041.
+11°- Que lo señalado precedentemente no impide que en uso de las facultades establecidas en el artículo 10° del decreto ley N° 527, que aprobó el Estatuto de la Junta de Gobierno, pueda modificarse esta reglamentación si las circunstancias lo hicieren aconsejable, para la correcta ejecución de esta ley,
+Decreto:
+Apruébanse como normas reglamentarias de la ley 12.041, modificada por el decreto ley 466, de 21 de Mayo de 1974, las que a continuación se indican:
