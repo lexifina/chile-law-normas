@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Conforme a la facultad delegada del dispositivo Nº6 de la resolución Nº 1.086 de 28.08.78, excepciónase a Víctor Cerón Pérez, RUT: 8.895.174-3, del sistema de retención del Impuesto al Valor Agregado por parte de los fabricantes, distribuidores y mayoristas o importadores de cigarros, cigarrillos y tabacos manufacturados, debiendo emitir boletas o facturas, según el caso, por las ventas de esos productos, las que quedan incorporadas al régimen general de tributación del D.L. Nº 825, de 1974, sobre Impuesto a las Ventas y Servicios.
+Esta autorización tendrá vigencia a contar del día primero del mes siguiente al de su publicación en el Diario Oficial, y se mantendrá mientras, a juicio del Servicio, se cumplan las obligaciones que establece.
+Publíquese en el Diario Oficial el texto íntegro de esta resolución, de cuenta y costo del interesado.
