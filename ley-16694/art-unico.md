@@ -1,0 +1,1 @@
+Artículo único.- Autorízase, por gracia, a la Dirección General del Personal de la Armada, para reincorporar en su mismo empleo o plaza, siempre que haya vacante y en el último lugar de su grado, en el escalafón respectivo, al ex Marinero 2.o (M), Serie T-2798, Pedro Bravo Brito, licenciado con fecha 30 de Noviembre de 1965.
