@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones a los decretos supremos N° 44, de 1988 y N° 167, de 1986, ambos de Vivienda y Urbanismo, dispuestas por el presente decreto, se aplicarán igualmente a los certificados de subsidio correspondientes a llamados efectuados con anterioridad a la fecha de su publicación, por ser más convenientes para dichos beneficiarios.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
