@@ -1,0 +1,1 @@
+Artículo 64. El contratista, persona jurídica, que efectúe cualquier modificación a sus estatutos deberá comunicarlo a la Secretaría Regional donde está inscrito, en el plazo que se establece en el artículo 42 de este Reglamento, acompañando los antecedentes que proceda.

@@ -1,0 +1,1 @@
+Artículo 6. La Dirección General de Obras Públicas tendrá a su cargo la administración de ambos Registros. En ellos figurarán las personas naturales y las personas jurídicas que se encuentran habilitadas para desempeñarse como contratistas del Ministerio.

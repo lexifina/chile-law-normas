@@ -1,0 +1,1 @@
+Artículo 71. Los proponentes presentarán sus propuestas económicas en un formulario especial firmado por el Director o por el funcionario que éste autorice por resolución, con el nombre del licitante, o bien foliado y registrado a su nombre.

@@ -1,0 +1,2 @@
+Artículo 9. Para el efecto de clasificar a los contratistas, el Registro de Obras Mayores estará dividido en las Especialidades de Obras Civiles y de Montaje, las cuales a su vez se dividirán en registros según el tipo de obras y cuya experiencia se desea acreditar.
+Cada registro estará, a su vez, dividido en tres categorías, atendiendo a la experiencia, capacidad económica, calidad profesional y planta de personal profesional. Estos aspectos constituirán los requisitos básicos según los cuales se clasificará a los contratistas.
