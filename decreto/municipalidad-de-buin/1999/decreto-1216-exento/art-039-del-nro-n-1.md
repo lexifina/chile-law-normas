@@ -1,0 +1,1 @@
+Artículo 39º. Podrá disponerse la entrega de un anticipo, el que no podrá ser superior al 30% y será descontado del primer estado de pago, debiendo el contratista garantizarlo íntegramente con boleta bancaria cuya vigencia deberá corresponder por lo menos al plazo de devolución.

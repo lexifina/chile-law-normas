@@ -1,0 +1,2 @@
+Artículo 6º. La publicidad del llamado a licitación pública se hará por un aviso en un periódico de circulación nacional indicándose el objeto de la licitación, fecha, hora y lugar de apertura de las propuestas, retiro de las bases y antecedentes técnicos, indicando registro y categoría del postulante y demás información que se estime pertinente, en su caso.
+El primer o único aviso deberá publicarse a lo menos con 15 días corridos de anticipación, a la fecha de la apertura de la propuesta. En caso fundado el Alcalde podrá deducir el plazo señalado.

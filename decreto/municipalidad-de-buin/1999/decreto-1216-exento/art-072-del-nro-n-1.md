@@ -1,0 +1,2 @@
+Artículo 72º. Será procedente la compra directa sin cotizaciones cuando tratándose de pedidos su costo por rubros no exceda de 1 UTM, vigentes al momento de la compra.
+Los recursos respectivos los manejará de acuerdo a las instrucciones emanadas de la Unidad o Encargado de Contabilidad y deberá rendir cuenta ante la misma Unidad de Contabilidad (o la de Control cuando esta exista o se destinen las funciones).

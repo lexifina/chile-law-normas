@@ -1,0 +1,1 @@
+Artículo 60º. Es obligación del contratista mantener en forma expedita, y a su costo, el tránsito por las vías públicas y el paso de las aguas, con motivo de la ejecución de los trabajos, siendo de su responsabilidad los perjuicios que se ocasionen a terceros en bienes fiscales, municipales o nacionales de uso público, de acuerdo con las leyes y ordenanzas respectivas.

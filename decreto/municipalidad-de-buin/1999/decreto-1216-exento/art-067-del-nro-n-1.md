@@ -1,0 +1,1 @@
+Artículo 67º. La Unidad o Encargado de Aprovisionamiento sólo dará curso al proceso de adquisiciones una vez que haya verificado la existencia de disponibilidad en el respectivo ítem del Presupuesto Municipal, mediante un certificado de disponibilidad presupuestaria otorgado por el Departamento de Contabilidad o la Unidad que tenga a su cargo el ítem correspondiente.
