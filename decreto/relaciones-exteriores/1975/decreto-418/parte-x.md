@@ -1,0 +1,2 @@
+1.- Apruébase la Carta-Convenio suscrita por el Ministerio de Salud y el Ministerio de Relaciones Exteriores con la Organización Panamericana de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, de fecha 9 de junio de 1975, que contempla un Plan de Operaciones para la Organización de un Centro Nacional de Documentación e Información Médica en Chile (Chile-6.221).
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio a que se refiere en el N° 1 del presente decreto.
