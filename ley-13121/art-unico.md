@@ -1,0 +1,2 @@
+Artículo único. Abónase, por gracia y para todos los efectos legales, en la hoja de servicios de doña Eliana Cornejo Duncan, catorce años y siete meses que prestó servicios en la ex Caja de Seguro Obligatorio y en el Servicio de Seguro Social, desde el 1.o de Septiembre de 1942 hasta el 31 de Marzo de 1957.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
