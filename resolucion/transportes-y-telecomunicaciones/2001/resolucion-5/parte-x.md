@@ -1,0 +1,2 @@
+1) Modifícase el anexo del contrato ad-referéndum para la prestación de servicios de revisión técnica suscrito por el concesionario A. Denham y Cía. Limitada, en el sentido de autorizar el alza de las tarifas TB1 y TB2 que quedarán establecidas en 0,299 UTM y 0,130 UTM, respectivamente.
+2) La modificación aprobada pasará a formar parte integrante del anexo que se adjunta al respectivo contrato ad-referendum.
