@@ -1,0 +1,4 @@
+Artículo 13: Edificios de equipamiento. Todo espacio destinado a equipamiento deberá cumplir con las condiciones de habitabilidad que señale la legislación vigente y deberá emplazarse de acuerdo a las disposiciones sobre actividad en el suelo urbano que establece el presente Plan Regulador.
+Deberán cumplirse las normas sobre niveles máximos de ruido que señale el Ministerio de Salud cuando proceda.
+Sin perjuicio de atender las Normas contenidas en la Ley General de Urbanismo y Construcciones, y en la presente Ordenanza, los edificios, los edificios destinados a educación, salud, justicia, transporte, turismo, deportes, recreación, y otros de esta naturaleza, deberán observar, además, las normas técnicas de los organismos o instituciones competentes cuando corresponda.
+Los polígonos de tiro, comprendidos en el equipamiento deportivo o de seguridad, se prohíben en toda área urbana.
