@@ -1,0 +1,1 @@
+"Artículo único.- Declárase que los torneros, matriceros y fresadores tienen, para todos los efectos legales, la calidad jurídica de empleados y especialmente los que prestan sus servicios en la Empresa de los Ferrocarriles del Estado."
