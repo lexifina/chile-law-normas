@@ -1,0 +1,2 @@
+1.- Habilítase temporalmente, hasta el 30 de abril de 1997, la barrera internacional terrestre Pichuante, ubicada en la Ruta 46, Provincia de Curicó, VII Región, para el ingreso de pasajeros y tripulantes de medios de transporte terrestre.
+2.- En esta barrera deberán aplicarse todas las regulaciones cuarentenarias destinadas a evitar el ingreso de plagas al territorio nacional, dispuestas por el Decreto Ley Nº 3.557 de 1980, sus resoluciones complementarias e instrucciones impartidas por el Departamento de Protección Agrícola del Servicio Agrícola y Ganadero.
