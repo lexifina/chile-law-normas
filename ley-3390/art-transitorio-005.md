@@ -1,0 +1,1 @@
+Art. 5.° La Corte Suprema establecerá, por medio de un auto acordado, la forma en que deben ser redactadas las sentencias definitivas para dar cumplimiento a lo dispuesto en los artículos 193 i 958 del Código de Procedimiento Civil.
