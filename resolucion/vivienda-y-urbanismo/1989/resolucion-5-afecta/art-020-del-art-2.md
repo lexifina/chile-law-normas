@@ -1,0 +1,2 @@
+Artículo 20 La superficie mínima por estacionamiento será de 13 m2., sin incluir las áreas destinadas a circulación. En los edificios que consulten dos o más usos de suelo diferentes, el estándar mínimo que se aplicará a la superficie será la suma de los estacionamientos que origine cada una de dichas superficies.
+En caso que la aplicación de los estándares mínimos origine una fracción decimal, ella se redondeará al entero más próximo.
