@@ -1,0 +1,1 @@
+Desígnase al, Abogado señor Roberto Ariel Pinto Gutiérrez, RUT 7.732.283-3, grado 8ø EU. Nivel III, del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en la Provincia de Iquique - I Región.
