@@ -1,0 +1,3 @@
+Abolicion de la esclavitud
+Excmo. Señor:
+Al Fiscal se ha denunciado por ciudadanos de providad, i amantes de la humanidad, que en estos últimos tiempos se han introducido en la República algunos esclavos en oposicion de lo acordado por el alto Congreso Nacional en el artículo 8,° de la sesion del dia 11 de Octubre de 1811, impreso en el Monitor Araucano de 5 de Junio de 1813, que en copia acompaña; cuya resolucion está virtualmente ratificada por el artículo 12, título 1.°, capítulo 1.° de nuestra Constitucion; i para que todos recuerden lo que les interesa en este particular, ocurre a V.E. este Ministerio, suplicando, se sirva mandar reimprimirlo en la Gaceta Ministerial.- Santiago i Julio 18 de 1821.- Vial.
