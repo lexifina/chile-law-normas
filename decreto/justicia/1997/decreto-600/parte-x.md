@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Mutual de Trabajadores Ex-Cerveceros de Talca", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 58, con fecha 28 de septiembre de 1994, y la escritura pública otorgada con fecha 15 de mayo de 1997, ambos ante el Notario Público de Talca, don Mario Bravo Ramírez.
