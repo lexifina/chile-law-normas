@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Agrícola Industrial Lo Valledor AA Sociedad Anónima", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 73, con fecha 12.05.87, ante el Notario Público de Santiago, don Enrique Vergara Apolonio y la escritura pública de 17.12.87, otorgada ante doña María Vergara Apolonio, suplente del anterior respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del DL No. 349, de 1974 y sus modificaciones.
