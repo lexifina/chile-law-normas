@@ -1,0 +1,2 @@
+1º.- Prohíbase el tránsito de vehículos por el camino Puelo-Puelche, en toda su extensión, perteneciente a la provincia de Llanquihue, entre los días 3 de octubre de 2001 y 31 de enero de 2002.
+2º.- La prohibición antes mencionada estará condicionada a la instalación de las señales de tránsito pertinentes y demás dispositivos que indiquen a los usuarios de las vías públicas de esta medida y los correspondientes desvíos de tránsito, los cuales deben ceñirse a las normas contenidas en el Manual de Señalización de Tránsito de este Ministerio.
