@@ -1,0 +1,6 @@
+# DFL 231: ESTABLECE QUE EL MINISTERIO DE MINAS SE DENOMINARA MINISTERIO DE MINERIA, Y FIJA LAS DISPOSICIONES ORGANICAS Y REGLAMENTARIAS POR LAS CUALES SE REGIRA; SUBSTITUYE EL INCISO 2° DEL ARTICULO 3° Y MODIFICA EL ARTICULO 8° DE LA LEY 9.618, DE 19 DE JUNIO DE 1950, QUE CREO LA EMPRESA NACIONAL DEL PETROLEO; SUBSTITUYE LA LETRA B) DEL ARTICULO 3° DEL DECRETO CON FUERZA DE LEY 16, DE 13 DE MARZO DE 1953, QUE CREO EL MINISTERIO DE MINAS.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5130&idVersion=1953-08-05>
+- Date: 1953-08-05 (LeyChile (BCN), versión «Texto Original» vigente desde el 5 de agosto de 1953 (1953-08-05); publicada en el Diario Oficial el 5 de agosto de 1953, promulgada el 23 de julio de 1953)
+- Text layer: html
+- Units: 13
