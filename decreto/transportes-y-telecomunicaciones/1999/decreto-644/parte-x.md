@@ -1,0 +1,5 @@
+1. Modifícase la concesión de servicio público de telefonía móvil celular, otorgada a la empresa Bellsouth Comunicaciones S.A., RUT Nº 87.845.500-2, con domicilio en Avenida El Bosque Sur Nº 90, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica a continuación:
+Autorízase a la concesionaria para:
+- Eliminar el repetidor celular Cachagua, autorizado por decreto supremo Nº 308 de 1999.
+- Eliminar el radioenlace Padre Hurtado - Maipú, autorizado por decreto supremo Nº 308 de 1999. - Eliminar el radioenlace El Peral - Vizcachas, autorizado por decreto supremo Nº 184 de 1999. - Eliminar el radioenlace Lo Castillo - La Pirámide, autorizada por decreto supremo Nº 440 de 1997. - Eliminar los radioenlaces Miguel Claro - Cousiño; Miguel Claro - Almagro; Almagro - La Reina, autorizado por decreto supremo Nº 423 de 1995.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
