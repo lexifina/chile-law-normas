@@ -1,0 +1,1 @@
+Artículo 4º: Las transferencias se podrán otorgar para financiar actividades que deba fomentar la municipalidad de acuerdo al artículo 4º, de la ley 18.965, tales como Arte y cultura; Educación; Capacitación; Salud; Asistencia Social; Deporte y Recreación; Turismo y Labores especiales en situaciones de emergencia de carácter social.
