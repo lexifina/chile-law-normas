@@ -1,0 +1,1 @@
+Octavo: El personal de la Armada de Chile que desempeñe cargos directivos, profesionales o técnicos en la Empresa, gozará, asimismo, de una gratificación equivalente a la bonificación mencionada en el artículo anterior, que le será otorgada de acuerdo con el cargo y, sueldo de la posición que para este solo efecto le asigne por resolución el Director.
