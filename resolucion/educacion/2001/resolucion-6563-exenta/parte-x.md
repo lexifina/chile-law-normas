@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº 6.563 de 13 de junio del año 2001, modifica resolución exenta de Educación Nº 4.075 de 1999 que aprobó Plan y Programas Especiales de Estudios de 1º a 4º año de Enseñanza Media al Colegio Saint Gabriel's School de Santiago.
