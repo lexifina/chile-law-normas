@@ -1,0 +1,4 @@
+1°.- Declárase el control obligatorio de la plaga de los vegetales conocida como "polilla del brote" (Rhyacionia buoliana Schiff) en la provincia de Cautín, IX Región.
+2°.- Modifícase el punto 3° de la Resolución No. 1.403 de 1985, permitiéndose el transporte de plantas del Género Pinus y de otras especies susceptibles de portar "polilla del brote", dentro de su actual área de ocurrencia que comprende la X Región y la provincia de Cautín, IX Región, siempre que estas plantas provengan de viveros que se encuentren libres de esta plaga.
+3°.- Para los efectos del transporte del material antes señalado, el Servicio Agrícola y Ganadero extenderá una Guía de Libre Tránsito,0 una vez verificada la condición sanitaria del vivero con respecto a "polilla del brote".
+4°.- Derógase la Resolución No. 1.604 de 21 de noviembre de 1987.
