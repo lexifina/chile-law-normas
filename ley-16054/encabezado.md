@@ -1,0 +1,3 @@
+CONCEDE AL PRESIDENTE DE LA REPUBLICA LA FACULTAD QUE INDICA Y AUTORIZA AL BANCO CENTRAL DE CHILE PARA OTORGAR PRESTAMOS AL FISCO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
