@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 163, DE 2001, QUE AUTORIZO A CORPORACION DE FOMENTO DE LA PRODUCCION PARA CONTRAER COMPROMISOS FINANCIEROS PARA EL OTORGAMIENTO DE SUBSIDIOS CONTINGENTES
+Núm. 348.- Santiago, 26 de septiembre de 2001.- Visto: El acuerdo de consejo Nº 2.127 de 2001 y sus posteriores modificaciones, de la Corporación de Fomento de la Producción, sobre el programa de reprogramación de créditos a empresas del sector privado; el artículo 25 de la ley Nº 6.640, el artículo 10, letra l), del decreto supremo Nº 360, de 1945, del ex Ministerio de Economía y Comercio; el artículo 44 del decreto ley Nº 1.263, de 1975, y el artículo 32 de la Constitución Política de la República de Chile.
+D e c r e t o:
