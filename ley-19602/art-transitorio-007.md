@@ -1,0 +1,1 @@
+Artículo 7º.- Sin perjuicio de lo dispuesto en el artículo 77 ter, los concejales no deberán reintegrar las cotizaciones previsionales correspondientes al período comprendido entre la vigencia de la presente ley y el inicio de sus funciones.
