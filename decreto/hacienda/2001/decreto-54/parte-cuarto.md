@@ -1,0 +1,1 @@
+Artículo cuarto: Los demás organismos públicos señalados en el inciso segundo del artículo 18 de la ley Nº 18.575, también podrán acceder a los beneficios de contratación logrados por la Dirección de Aprovisionamiento del Estado, mediante la suscripción de los convenios que sean procedentes según sus propias regulaciones.
