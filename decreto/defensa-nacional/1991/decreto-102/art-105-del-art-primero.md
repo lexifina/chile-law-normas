@@ -1,0 +1,1 @@
+ART. 105.- El Director General del Territorio Marítimo y de Marina Mercante, de conformidad con lo dispuesto por el Convenio Internacional para la Seguridad de la Vida Humana en el Mar, podrá eximir, fijar o variar el equipo de los cargos de navegación y maniobras, cuando innovaciones técnicas así lo hagan necesario.

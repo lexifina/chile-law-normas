@@ -1,0 +1,2 @@
+ART. 314.- Las naves de carga de 500 o más toneladas de registro grueso, llevarán el número de botes salvavidas necesarios, con sus juegos de pescantes de gravedad o rebatibles correspondientes, con capacidad total, a cada banda, para el 100 % de las personas de a bordo.
+En las naves menores de 500 toneladas de registro grueso, y donde no sea posible instalar pescante, los botes salvavidas serán reemplazados por balsas salvavidas automáticas, con capacidad a cada banda, para la totalidad de las personas de a bordo.

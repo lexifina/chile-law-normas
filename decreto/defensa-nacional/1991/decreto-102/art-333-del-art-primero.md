@@ -1,0 +1,1 @@
+ART. 333.- Las naves de pasajeros que emprendan viajes superiores a 48 horas de duración, sin tocar puerto, deberán contar con un espacio aislado especial para la atención de primeros auxilios. Aquellas naves que transporten más de 100 pasajeros, deberán embarcar, además, a un médico como parte de la dotación.
