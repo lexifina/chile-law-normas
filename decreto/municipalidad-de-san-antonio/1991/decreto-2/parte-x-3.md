@@ -1,0 +1,1 @@
+Artículo tercero.- La relación contractual entre la Municipalidad y el concesionario, mientras dure la concesión se regirá por las estipulaciones contenidas en el "Contrato de Servicio de Control de Estacionamiento mediante Tarjetas", suscrito en la oportunidad.
