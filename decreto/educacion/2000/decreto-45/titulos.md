@@ -1,0 +1,1 @@
+Artículo 2º: Fíjase el texto refundido del decreto supremo de Educación Nº 198 de 23 de abril de 1997 que reglamentó el Programa de Perfeccionamiento en el Exterior para Profesionales de la Educación, cuyo texto es el siguiente:
