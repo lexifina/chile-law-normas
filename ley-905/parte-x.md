@@ -1,1 +1,0 @@
-Que aprueba el tratado de estradicion suscrito en Santiago el 30 de Diciembre de 1895 entre el señor Ministro de Relaciones Exteriores de Chile i el señor Ministro i Enviado Estraordinario d S. M. la Reina Rejente de España.
