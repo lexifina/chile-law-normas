@@ -1,0 +1,1 @@
+Artículo 21.- La cerveza deberá elaborarse con cebada malteada, lúpulo, levadura y agua. Se permitirá la adición de extractos fermentables, principalmente medio grano y puntas de arroz, flakes y productos de la molienda del maíz, en la forma y proporción que determine el reglamento.

@@ -1,0 +1,1 @@
+Artículo 52.- Todas las multas que se establecen en este Libro se pagarán con los aumentos previstos en las leyes N°s. 10.309, 15.109, 17.272 y 17.392, aumentos que deberán calcularse sobre la multa base.

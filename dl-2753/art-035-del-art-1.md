@@ -1,0 +1,1 @@
+Artículo 35.- Las infracciones a que se refiere el artículo 8° serán sancionadas con multa de hasta tres centésimos de sueldo vital mensual de la Región Metropolitana de Santiago, por cada litro de producto tóxico, no potable o inapto para el consumo.

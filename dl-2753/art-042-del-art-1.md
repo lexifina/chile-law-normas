@@ -1,0 +1,1 @@
+Artículo 42.- En el caso de que los alcoholes y bebidas alcohólicas que según la presente ley deban caer en comiso no puedan ser habidos para este objeto, la multa será igual a cinco veces el valor comercial de dichos productos.
