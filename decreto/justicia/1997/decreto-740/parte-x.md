@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal del Departamento de Educación Municipal de La Calera", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de enero de 1993, 13 de diciembre de 1996 y 17 de junio de 1997, otorgadas en la Notaría Pública de La Calera, de don Moisés Corvalán Vera.
