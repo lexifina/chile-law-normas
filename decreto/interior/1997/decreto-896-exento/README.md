@@ -1,0 +1,6 @@
+# Decreto 896 EXENTO de 1997, Ministerio del Interior: AUTORIZA CIRCULACION DE VEHICULO EN TERMINOS QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=76143&idVersion=1997-10-09>
+- Date: 1997-10-09 (LeyChile (BCN), versión «Única» vigente desde el 9 de octubre de 1997 (1997-10-09); publicada en el Diario Oficial el 9 de octubre de 1997, promulgada el 1 de octubre de 1997)
+- Text layer: html
+- Units: 1
