@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Adiestramiento Canino para Discapacitados Dos Amigos", que podrá usar también el nombre "O.N.G. Dos Amigos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 195, con fecha 31 de enero de 2002, las escrituras públicas de fechas 18 de junio y 18 de diciembre de 2002, otorgadas en la Notaría Pública de Santiago, de doña María Angélica Zagal Cisternas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
