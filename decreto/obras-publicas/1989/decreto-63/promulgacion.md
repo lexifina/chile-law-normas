@@ -1,0 +1,2 @@
+Anótese, tómese razón publíquese e insértese en la Recopilación Oficial de Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército Presidente de la República.- Bruno Siebert Held, Mayor General, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Germán García Arriagada, Teniente Coronel, Subsecretario de Obras Públicas.
