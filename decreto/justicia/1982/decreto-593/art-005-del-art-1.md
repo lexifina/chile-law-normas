@@ -1,0 +1,1 @@
+Artículo 5°.- Serán socios activos del Centro de Padres, el padre y la madre, o en su defecto el tutor o curador, que tengan hijos o pupilos en calidad de educandos del establecimiento_______________, que así lo soliciten, sin perjuicio de su derecho de designar a un tercero para que actúe en su representación. La persona designada deberá ser mayor de edad.
