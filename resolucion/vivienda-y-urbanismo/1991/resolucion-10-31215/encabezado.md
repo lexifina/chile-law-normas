@@ -1,0 +1,10 @@
+APRUEBA LIMITE URBANO DE LA LOCALIDAD DE NINHUE, COMUNA DE NINHUE, PROVINCIA DE ÑUBLE
+Núm. 10.- Concepción, 13 de Mayo de 1991.- Vistos:
+a) El Oficio Ordinario N° 232 de fecha 8 de Junio 1990, del Sr. Alcalde de la I. Municipalidad de Ninhue, mediante el cual solicita asesoría técnica al Departamento de Desarrollo Urbano e Infraestructura de esta Secretaría Regional Ministerial para fijar el límite urbano de la localidad de Ninhue, Comuna de Ninhue, Provincia de Ñuble, Región del Bío Bío.
+b) El Ordinario N° 492 de fecha 12 de Diciembre de 1990 del Sr. Secretario Regional Ministerial de Agricultura que informa favorablemente el límite urbano de la localidad de Ninhue Comuna de Ninhue de la Provincia de Ñuble.
+c) La aprobación por Acuerdo del Consejo de Desarrollo Comunal (CODECO) de Ninhue, el que consta en el Acta de la Sesión Ordinaria de fecha 13 de Febrero de 1991, que se acompaña.
+d) El Decreto Alcaldicio N° 152 de fecha 13 de Marzo de 1991, de la I. Municipalidad de Ninhue que fija el límite urbano de la localidad de Ninhue, Comuna de Ninhue.
+e) El Oficio Ordinario N° 113 de fecha 21 de Marzo de 1991 del Sr. Alcalde de la I. Municipalidad de Ninhue, mediante el cual remite a esta Secretaría Regional de Vivienda y Urbanismo, los demás antecedentes relativos a la fijación del límite urbano de la localidad de Ninhue.
+f) El Memorándum N° 33 de fecha 26 de Marzo de 1991 del Departamento de Desarrollo Urbano e Infraestructura de esta Secretaría Regional Ministerial, por el que se adjunta el Informe Técnico de fecha 25 de Marzo de 1991 que informa favorablemente la fijación del límite urbano de Ninhue.
+g) Lo dispuesto en los artículos 43° inciso primero;
+52° y 53° del D.F.L. N° 458 de 1975 (V. y U.), Ley General de Urbanismo y Construcciones; en el Decreto Ley N° 1.305 de 1976; en los Decretos Supremos N°s. 397 de 1976 y N° 90 de 1990, ambos de Vivienda y Urbanismo, y en la resolución N° 1.050 de fecha 31.07.80, de Contraloría General de la República, dicto la siguiente:
