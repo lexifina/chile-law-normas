@@ -1,0 +1,4 @@
+Ley núm 7,818
+CONCEDE PERSONALIDAD JURIDICA A LA INSTITUCION MUTUALISTA DE SEGUROS DE VIDA DENOMINADA "MUTUALIDAD DEL EJERCITO Y AVIACION"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley
