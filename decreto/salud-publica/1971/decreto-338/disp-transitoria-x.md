@@ -1,0 +1,1 @@
+Artículo transitorio: Los médicos generales de zona que a la fecha del presente decreto estén gozando de una asignación de estímulo del 50%, cualquiera que sea el lugar en que se desempeñen, continuarán percibiéndola en las mismas condiciones en que les fue concedida.
