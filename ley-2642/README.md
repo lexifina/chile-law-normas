@@ -1,0 +1,6 @@
+# Ley 2.642: AUTORIZA LA ENAJENACION, EN PUBLICA SUBASTA, DE TERRENOS SALITRALES DE LA PROVINCIA DE TARPACA DEL PRODUCTO QUE SE OBTENGA AUTORIZA LA INVERSION DE LA SUMA DE $ 3.800,000, ORO DE 18 D., PARA DOTAR DE AGUA POTABLE A LA CIUDAD DE IQUIQUE. DEROGA EL INCISO DE LA LEI NUM. 2,192 QUE DISPONE QUE CON EL PRODUCTO DE LA VENTA DE TERRENOS SALITRALES I MAGALLANICOS SE INCREMENTARAN LOS FONDOS DE CONVERSION.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23403&idVersion=1912-02-13>
+- Date: 1912-02-13 (LeyChile (BCN), versión «Única» vigente desde el 13 de febrero de 1912 (1912-02-13); publicada en el Diario Oficial el 13 de febrero de 1912, promulgada el 12 de febrero de 1912)
+- Text layer: html
+- Units: 11
