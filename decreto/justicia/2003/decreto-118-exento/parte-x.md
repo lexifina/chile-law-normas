@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chilena para las Comunicaciones Sociales", pudiendo usar indistintamente como nombres de fantasía "Fundacom" o "Fundación de las Comunicaciones", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de enero, 29 de abril y 15 de noviembre de 2002, otorgadas en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
