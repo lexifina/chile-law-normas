@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago, Chile, a los once días del mes de mayo de mil novecientos setenta y ocho.- AUGUSTO PINOCHET UGARTE.- Hernán Cubillos Sallato, Ministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento.- Jaime Rojas Brugues, Capitán de Fragata, Director General Administrativo.
