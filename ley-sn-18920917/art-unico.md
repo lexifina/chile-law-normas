@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cincuenta mil pesos ($50,000) en la adopción de las medidas de higiene pública que estime necesarias para mejorar la salubridad del país y prevenir la epidemia del cólera.
