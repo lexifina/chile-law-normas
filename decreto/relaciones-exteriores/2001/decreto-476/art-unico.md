@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República de Bolivia sobre Reconocimiento Recíproco de Licencias de Conducir, suscrito en Arica, Chile, el 3 de septiembre de 1999; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
