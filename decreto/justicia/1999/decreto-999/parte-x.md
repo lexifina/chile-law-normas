@@ -1,0 +1,3 @@
+1.- Declárase disuelta la corporación denominada ''Mutual Minera Andina de Saladillo'', cuya personalidad jurídica fue concedida por decreto supremo Nº 600, del Ministerio de Justicia, de fecha 20 de mayo de 1974, y domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Secretario Regional Ministerial de Bienes Nacionales de la Quinta Región se hará cargo de los bienes existentes a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
