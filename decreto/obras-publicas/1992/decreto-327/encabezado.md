@@ -1,0 +1,4 @@
+MODIFICA DECRETO N° 1.319, DE 1977, QUE APRUEBA REGLAMENTO DEL ARTICULO 39 DEL DECRETO N° 294, DE 1984, QUE FIJO EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY N° 15.840 Y EL D.F.L. N° 206, DE 1960, LEY DE CAMINOS
+Núm. 327.- Santiago, 30 de Octubre de 1992.- Vistos: Estos antecedentes, lo prescrito en el inciso 2° del artículo 39 del Decreto N° 294, de 1984, del Ministerio de Obras Públicas, que determina que la colocación de avisos en las fajas adyacentes a los caminos deberá ser autorizada por el Director de Vialidad en conformidad al Reglamento, lo establecido en fallo del Tribunal Constitucional de fecha 21 de Abril de 1992, en causa Rol N° 146-92, y
+Considerando: La necesidad de adecuar la normativa vigente en materia de avisaje caminero al deber del Estado de promover el Bien Común, velando por la seguridad del tránsito vehicular y la conservación del patrimonio ambiental.
+Decreto:
