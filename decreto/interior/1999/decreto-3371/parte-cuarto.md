@@ -1,0 +1,1 @@
+Artículo cuarto: Facúltase, en el caso de don Gustavo Leopoldo González Malinconi, a doña Blanca Norma Elide González Palma, RUT. 9.919.063-9, hija del beneficiario, para cobrar la pensión en su representación.
