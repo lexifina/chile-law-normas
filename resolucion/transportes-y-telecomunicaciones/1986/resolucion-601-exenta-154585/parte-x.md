@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 601 de fecha 11 de Junio de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la y Región se autoriza a Eduardo López Balbontín para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
