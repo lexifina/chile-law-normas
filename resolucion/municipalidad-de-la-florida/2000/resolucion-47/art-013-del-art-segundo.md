@@ -1,0 +1,3 @@
+Artículo 13. Cierros Exteriores. Los cierros exteriores tendrán una altura máxima de 2,50 m., medidos en el plano paralelo al suelo natural, en el eje de cada deslinde. Los cierros exteriores además, deberán ser transparentes o de setos vivos en un 50% de su superficie como mínimo.
+Los cierros en las esquinas deberán formar ochavos, rigiendo el procedimiento señalado en los artículos 2.5.3. al 2.5.7. de la Ordenanza General de Urbanismo y Construcciones.
+Los sitios eriazos deberán disponer de un cierro de material homogéneo y resistente, cuyas características aprobará la Dirección de Obras Municipales. Deberán tener una altura mínima de 2,50 m y un portón metálico de 3,00 m de ancho.

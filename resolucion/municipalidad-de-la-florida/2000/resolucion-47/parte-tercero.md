@@ -1,0 +1,1 @@
+Artículo tercero: Derógase el Plan Regulador Comunal de La Florida aprobado por D.S. Nº 663 (Minvu) de 20 de septiembre de 1968, publicado en el Diario Oficial de 8 de octubre de 1968. Derógase, asimismo, las modificaciones posteriores incorporadas al mismo efectuadas en el área correspondiente a la comuna de La Florida, hasta esta fecha.

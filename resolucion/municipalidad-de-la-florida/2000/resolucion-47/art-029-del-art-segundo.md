@@ -1,0 +1,1 @@
+Artículo 29. Establecimientos de Enseñanza Básica y Media. Todos los establecimientos educacionales que impartan enseñanza básica y media, además de cumplir con las normas establecidas en la Ordenanza General de Urbanismo y Construcciones y en esta Ordenanza Local, deberán emplazarse en predios que enfrenten vías de un ancho mínimo de 17 m. entre líneas oficiales.
