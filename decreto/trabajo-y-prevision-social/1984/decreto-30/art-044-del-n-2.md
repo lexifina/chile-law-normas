@@ -1,0 +1,1 @@
+Artículo 44°.- El afiliado deberá estar al día en el cumplimiento de las obligaciones contraídas con el Servicio de Bienestar, para solicitar y obtener cualquier beneficio establecido en el presente Reglamento.
