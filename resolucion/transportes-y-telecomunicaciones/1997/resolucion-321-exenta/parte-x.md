@@ -6,7 +6,7 @@ Ruta S-16 - República - Baquedano - Lagos - A. Pinto - Recinto Habilitado.
 A.2. Desde Ruta S-52
 Ruta S-52 - República - Baquedano - Lagos - A. Pinto - Recinto Habilitado.
 A.3. Desde Ruta S-30
-Ruta S-30 - 11 de Septiembre - República - Baquedano - A. Prat - A. Pinto - Recinto Habilitado.
+Ruta S-30 - 11 de Septiembre - O'Higgins - Lagos - Baquedano - A. Prat - A. Pinto - Recinto Habilitado. SEREMI IX REG.
 A.4. Desde Ruta S-40
 Ruta S-40 - O'Higgins - A. Prat - A. Pinto - Recinto Habilitado.
 B) Egreso de Nueva Imperial.
@@ -15,7 +15,7 @@ Recinto Habilitado - A. Pinto - Lynch - Rodríguez - República - Ruta S-16.
 B.2. Hacia Ruta S-52
 Recinto Habilitado - A. Pinto - Lynch - Rodríguez - Urrutia - Coilaco - República - Ruta S-52.
 B.3. Hacia Ruta S-30
-Recinto Habilitado - A. Pinto - Lynch - Rodríguez - Urrutia - O'Higgins - 11 de Septiembre - Ruta S-30.
+Recinto Habilitado - A. Pinto - Lynch - Riquelme - Sotomayor - O'Higgins - 11 de Septiembre - Ruta S-30.SEREMI IX REG.
 B.4. Hacia Ruta S-40
 Recinto Habilitado - A. Pinto - Lynch - Rodríguez - Sotomayor - O'Higgins - Ruta S-40.
 2.- La presente resolución entrará en vigencia a contar del 1º de octubre de 1997.
