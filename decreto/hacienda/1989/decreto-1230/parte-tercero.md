@@ -1,621 +1,513 @@
-Artículo tercero.- Habilítanse los puntos que se indican, en forma permanente, temporal u ocasional, sujetos a la jurisdicción de las Aduanas que se señalan y determínanse las operaciones aduaneras que se podrán realizar ante ellos:
+Artículo tercero.- Habilítanse los puntos que se indican, en forma permanente, temporal u ocasional, sujetos a la jurisdicción de las aduanas que se señalan y determínanse las operaciones aduaneras que se podrán realizar ante ellos:
 A. SUJETOS A LA JURISDICCION DE LA ADUANA DE ARICA:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de Arica Permanente
-2. Aeropuerto Internacional Permanente
-Chacalluta.
-3. Estación Ferrocarril Arica - Permanente
-Tacna
-4. Estación Ferrocarril Arica - Permanente
-La Paz
-5. Paso Visviri Permanente
-17°35'S
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Arica Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+2.Aeropuerto Permanente Paso de personas y todo
+Internacional Chacalluta tipo de operaciones
+aduaneras.
+3.Estación Ferrocarril Permanente Paso de personas y todo
+Arica-Tacna tipo de operaciones
+aduaneras.
+4.Estación Ferrocarril Permanente Paso de personas y todo
+Arica-La Paz tipo de operaciones
+aduaneras.
+5.Paso Visviri Permanente Paso de personas y todo tipo
+17°35'S de operaciones aduaneras.
 69°28'W
-6. Paso Concordia Permanente
-18°18'S
-70°19'W
-7. Portezuelo de Tambo Quemado Permanente
-18°16'S
+6. Paso Portezuelo Permanente Paso de personas y todo
+de Tambo Quemado tipo de operaciones
+18°16'S aduaneras
 69°04'W
-B. SUJETOS A LA JURISDICCION DE LA ADUANA DE IQUIQUE:
-Punto Habilitado Habilitación
-______________________________________________
-1. Cerrito Prieto (Colchane) Permanente
-19°16'S
+7.Paso Concordia Permanente Paso de personas y todo tipo
+18°18'S de operaciones aduaneras.
+70°19'W
+B. SUJETOS A LA JURISDICCION DE LA ADUANA IQUIQUE:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Paso Cerrito Prieto Permanente Paso de personas y todo
+(Colchane) tipo de operaciones
+19°16'S aduaneras.
 68°37'W
-2. Apacheta de Irpa O Cancosa Permanente
-29°50'S
+2.Paso Apacheta de Permanente Paso de personas.
+Irpa o Cancosa
+19°50'S
 68°35'W
-3. Puerto de Iquique Permanente
-4. Aeropuerto Internacional Permanente
-Diego Aracena
-5. Caleta Patillos Ocasional
-6. Desembocadura Río Loa Permanente
-7. Quillagua Permanente
+3.Puerto de Iquique Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+4.Aeropuerto Internacional Permanente Paso de personas y
+Diego Aracena todo tipo de
+operaciones aduaneras.
+5.Caleta Patillos Ocasional Paso de personas y todo
+tipo de operaciones
+aduaneras.
+6.Desembocadura Permanente Paso de personas y todo tipo
+Río Loa de operaciones aduaneras.
+7.Quillagua Permanente Paso de personas y todo tipo de
+operaciones aduaneras.
 C. SUJETOS A LA JURISDICCION DE LA ADUANA DE TOCOPILLA:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de Tocopilla Permanente
-D. SUJETOS A LA JURISDICCION DE LA ADUANA DE
-ANTOFAGASTA:
-Punto Habilitado Habilitación
-______________________________________________
-1. Abra de Napa Permanente
-20°30°'S
-68°35'W
-2. Salar de Ollagüe Permanente
-21°12'S
-68°13'W
-3. Ollagüe Permanente
-4. Aeródromo El Loa (Calama) Ocasional
-5. Caleta de Michilla Ocasional
-6. Portezuelo del Cajón Permanente
-22°53'S
-67°48'W
-7. San Pedro de Atacama Permanente
-8. Puerto de Mejillones Ocasional
-9. Aeropuerto Interncacional Permanente
-Cerro Moreno
-10. Puerto de Antofagasta Permanente
-11. Portezuelo de Guaitiquina Permanente
-23°43'S
-67°13'W
-12. Sico Permanente
-23°50'S
-67° 15'W
-13. Portezuelo de Socompa Permanente
-24°27'S
-68° 17'W
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Tocopilla Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+D. SUJETOS A LA JURISDICCION DE LA ADUANA DE ANTOFAGASTA:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Paso Abra de Napa Permanente Paso de personas y operaciones
+20°30'S de importación de azufre,
+68°35'W exportación y admisión y
+salida temporal de
+vehículos,
+controladas en punto
+Ollagüe.
+2.Paso Salar de Ollagüe Permanente Paso de personas y todo
+21°12'S tipo de operaciones
+68°13'W aduaneras, controladas en
+punto Ollagüe.
+3.Ollagüe Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+4.Aeródromo El Loa Ocasional Paso de personas y todo
+(Calama) tipo de operaciones
+aduaneras.
+5. Caleta de Michilla Ocasional Paso de personas y
+operaciones de importación
+de ácido
+sulfúrico, exportación y
+rancho de naves.
+6.Paso Portezuelo Permanente Paso de personas y todo tipo
+22°53'S del Cajón de operaciones
+67°48'W aduaneras,controladas en
+punto San Pedro de Atacama.
+7.San Pedro de Atacama Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+8.Puerto de Mejillones Permanente Paso de personas,
+importación
+de amoníaco, ácido
+sulfúrico, carbón, trigo,
+ceniza de soda, exportación
+y rancho de naves.
+9.Aeropuerto Internacional Permanente Paso de personas y todo
+Cerro Moreno tipo de operaciones
+aduaneras.
+10.Puerto de Antofagasta Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+11.Paso Jama Permanente Paso de personas y todo
+23°14'S tipo de operaciones
+aduaneras,
+67°04'W controladas en punto San
+Pedro de Atacama.
+12.Paso Sico Permanente Paso de personas y todo tipo de
+23°50'S operaciones aduaneras,
+67°15'W controladas en punto San Pedro
+de Atacama.
+13.Laguna Sico Permanente Paso de personas y operaciones
+23°52'17''S de importación de energía
+67°16'11''W eléctrica.
+14.Paso Socompa Permanente Paso de personas y todo tipo
+24°27'S de operaciones aduaneras.
+68°17'W
+15.Caleta Coloso Permanente Paso de personas y todo tipo de
+operaciones aduaneras.
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de Barquito Permanente
-2. Puerto de Caldera Permanente
-3. Puerto de Huasco Permanente
-4. Paso San Francisco Temporal
-26°52'S
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Barquito Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+2.Puerto de Caldera Permanente Paso de personas y
+operaciones
+de importación de
+combustibles
+líquidos; exportación y
+rancho
+de naves.
+3.Puerto de Huasco Permanente Paso de personas y
+operaciones
+de importación carboncillo y
+combustibles líquidos;
+exportación y rancho de
+naves.
+4.Paso San Francisco Permanente Paso de personas y todo tipo
+26°52'S de operaciones aduaneras.
 68°18'W
-5. Aeródromo El Salvador Bajo Ocasional
+5.Paso Pircas Negras Permanente Paso de personas y todo tipo
+28°04'S de operaciones aduaneras.
+69°18'W
+6.Aeródromo El Ocasional Paso de personas y todo tipo de
+Salvador Bajo operaciones aduaneras.
 (El Salvador)
-6. Aeródromo Chamonate (Co- Ocasional
-piapó)
-7. Aeródromo Vallenar Ocasional
-(Vallenar)
+7.Aeródromo Chamote Ocasional Paso de personas y todo tipo de
+(Copiapó) operaciones aduaneras.
+8.Aeródromo Vallenar Ocasional Paso de personas y todo tipo de
+(Vallenar) operaciones aduaneras.
+9.Puerto Punta Padrones Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
 F. SUJETOS A LA JURISDICCION DE LA ADUANA DE COQUIMBO:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de Coquimbo Permanente
-2. Puerto de Guayacán Permanente
-3. Aeródromo La Florida Ocasional
-(La Serena)
-4. Paso de La Deidad Temporal
-29°45'S
-69°54'W
-5. Paso Las Tórtolas Temporal
-29°54'S
-69°54'W
-6. Paso del Agua Negra Temporal
-30°12'S
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Coquimbo Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+2.Puerto de Guayacán Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+3.Aeródromo La Florida Ocasional Paso de personas y todo tipo
+(La Serena) de operaciones aduaneras.
+4.Paso Agua Negra Permanente Paso de personas y todo tipo
+30°12'S de operaciones aduaneras.
 69°51'W
-7. Paso Accesible Vallecito Temporal
-30°26'S
-70°08'W
-8. Paso de Barahona Temporal
-30°30'S
-70°12'W
-9. Paso de Doña Rosa Temporal
-30°33'S
-70°13'W
-10. Paso el Viento o Miranda Temporal
-11. Paso del Portillo Temporal
-30°47'S
-70°17'W
-12. Paso de Valle Hermoso Temporal
-30°47'S
-70°17'W
-13. Paso de Delgadito Temporal
-30°53'S
-70°19'W
-14. Paso de Los Azules Temporal
-30°57'S
-70°19'W
-15. Paso Calderón Temporal
-16. Paso del Azufre Temporal
-31°18'S
-70°33'W
-17. Paso Casa de Piedra Temporal
-18. Paso Los Pelambres Temporal
-34°42'S
-70°29'W
-19. Paso del Pachón Temporal
-31°45'S
-70°28'W
-20. Paso de Mondaca o Mondaquita Temporal
-31°51'S
-70°25'W
-21. Paso del Yunque Temporal
-31°53'S
-70°17'W
-22. Paso de Los Teatinos Temporal
-32°03'S
-70°19'W
-23. Paso de Quebrada Fría Temporal
-32°05'S
-70°21'W
-G. SUJETOS A LA JURISDICCION DE LA ADUANA DE
-VALPARAISO:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de Quintero Permanente
-2. Puerto de Valparaíso Permanente
-3. Terminal Marítimo Las Permanente
-Salinas
-4. Aeródromo Rodelillo Ocasional
-5. Aeropuerto Internacional Permanente
+5.Paso Miranda Temporal Paso de personas y operaciones
+30°40'S de admisión y salida temporal
+70°14'W de ganado.
+6.Paso El Portezuelo Temporal Paso de personas y operaciones
+de Ventillo de admisión y salida temporal
+30°43'S de ganado.
+70°16'W
+7.Paso Guana Temporal Paso de personas y operaciones
+30°44'S de admisión y salida temporal
+70°16'W de ganado.
+8.Paso del Portillo Temporal Paso de personas y operaciones
+30°46'S de admisión y salida temporal
+70°16'W de ganado.
+9.Paso Valle Hermoso Temporal Paso de personas y operaciones
+40°47'S de admisión y salida temporal
+70°17'W de ganado.
+10.Paso Los Azules Temporal Paso de personas y operaciones
+30°57'S de admisión y salida temporal
+70°19'W de ganado.
+11.Paso Calderón Temporal Paso de personas y operaciones
+31°16'S de admisión y salida temporal
+70°32'W de ganado.
+12.Paso del Azufre Temporal Paso de personas y operaciones
+31°18'S de admisión y salida temporal
+70°33'W de ganado.
+13.Paso Casa de Piedra Temporal Paso de personas y operaciones
+31°33'S de admisión y salida temporal
+70°34'W de ganado.
+14.Paso Puentecillas Temporal Paso de personas y operaciones
+31°40'S de admisión y salida temporal
+70°31'W de ganado.
+15.Paso Mondaca Temporal Paso de personas y operaciones
+31°51'S de admisión y salida temporal
+70°25'W de ganado.
+16.Paso Las Ojotas Temporal Paso de personas y operaciones
+31°55'S de admisión y salida temporal
+70°14'W de ganado.
+17.Paso Quebrada Fría Temporal Paso de personas y operaciones
+32°05'S de admisión y salida temporal
+70°21'W de ganado.
+G. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALPARAISO:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Quintero Permanente Paso de personas y
+operaciones de exportación
+de productos
+hortofrutícolas,
+de importación y
+exportación
+de graneles líquidos y
+sólidos y rancho de naves.
+2.Puerto de Valparaíso Permanente Paso de personas y todo
+tipo
+de operaciones aduaneras.
+3.Terminal Marítimo Permanente Operaciones de importación
+Las Salinas y exportación de
+combustibles y
+lubricantes, aceites
+comestibles y productos
+químicos en general, todo a
+granel.
+4.Aeródromo Rodelillo Ocasional Paso de personas y todo
+tipo
+de operaciones aduaneras.
+5.Aeropuerto Permanente Paso de personas.
+Internacional
 Mataveri
+6.Puerto Ventanas Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+7.Aeródromo de la Permanente Paso de personas y todo tipo
+Base Aeronaval de operaciones aduaneras.
+Viña del Mar
 H. SUJETOS A LA JURISDICCION DE LA ADUANA DE LOS ANDES:
-Punto Habilitado Habilitación
-______________________________________________
-1. Paso Las Llaretas Temporal
-32° 09'S
-70° 19'W
-2. Paso de Valle Hermoso Temporal
-32° 21'S
-70° 14'W
-3. Paso Los Libertadores Permanente
-4. Paso Ferrocarril Trasandino Ocasional
-32° 49'S
-70°05'W
-I. SUJETOS A LA JURISDICCION DE LA ADUANA DE SAN
-ANTONIO:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de San Antonio Permanente
-2. Muelle Policarpo Toro Ocasional
-3. Muelle Norte Panul Ocasional
-J. SUJETOS A LA JURISDICCION DE LA ADUANA METROPOLITANA
-Punto Habilitado Habilitación
-______________________________________________
-1. Aeropuerto Internacional
-Arturo Merino Benítez Permanente
-2. Aeródromo Los Cerrillos
-(Santiago). Ocasional
-3. Aeródromo De la Independencia
-(Rancagua) Ocasional
-4. Paso de Maipo Ocasional
-34°14'S
-69°48'W
-5. Portillo de los Piuquenes Ocasional
-33°38'S
-69°52'W
-6. Paso de Las Leñas Ocasional
-34°27'S
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Paso Las Llaretas Temporal Paso de personas y operaciones
+32°09'S de admisión y salida temporal
+70°19'W de ganado.
+2.Paso Sistema Permanente Paso de personas y todo tipo
+Cristo Redentor operaciones aduaneras.
+32°49'S
 70°04'W
-7. Paso de Las Damas Ocasional
-34°53'S
-70°17'W
-K. SUJETOS A LA JURISDICCION DE LA ADUANA DE TALCAHUANO
-Punto Habilitado Habilitación
-______________________________________________
-1. Aeródromo General Freire
-(Curicó) Ocasional
-2. Paso Santa Elena Ocasional
-35°08'S
-70°22'W
-3. Paso de Vergara Ocasional
-35°12'S
-70°31'W
-4. Paso de Las Peñas Ocasional
-35°27'S
-70°27'W
-5. Paso del Montañesito Ocasional
-35°30'S
-70°24'W
-6. Paso de Los Angeles Ocasional
-35°37'S
-70°25'W
-7. Paso del Cajón Grande Ocasional
-35°55'S
-70°24'W
-8. Paso de Pehuenche Temporal
-35°58'S
+I. SUJETOS A LA JURISDICCION DE LA ADUANA DE SAN ANTONIO:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Permanente Paso de personas y todo tipo
+San Antonio de operaciones aduaneras.
+2.Muelle Policarpo Ocasional Paso de personas,importación
+Toro líquidos y sólidos y rancho
+de naves.
+3. Muelle Norte Panul Ocasional Paso de personas,
+importación líquidos
+y sólidos y rancho de naves.
+J. SUJETOS A LA JURISDICCION DE LA ADUANA METROPOLITANA:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Aeropuerto Permanente Paso de personas y todo tipo
+Internacional Arturo de operaciones aduaneras.
+Merino Benítez.
+2.Aeródromo Ocasional Paso de personas y todo tipo
+Los Cerrillos de operaciones aduaneras.
+(Santiago)
+3.Aeródromo de la Ocasional Paso de personas y todo tipo
+Independencia de operaciones aduaneras.
+(Rancagua)
+4.Paso Portillo de Temporal Paso de personas y
+operaciones
+Piuquenes de admisión y salida temporal
+33°36'S de mercancías por turistas.
+69°52'W
+5.Paso Cajón del Maipo Permanente Paso de personas y
+34°14'S operaciones
+69°48'W de importación de graneles
+gaseosos.
+K. SUJETOS A LA JURISDICCION DE LA ADUANA DE TALCAHUANO:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Aeródromo General Ocasional Paso de personas y todo tipo
+Freire (Curicó) de operaciones aduaneras.
+2.Paso Vergara Temporal Paso de personas y operaciones
+35°12'S de admisión y salida temporal
+70°31'W de mercancías por turistas.
+3.Paso Pehuenche Permanente Paso de personas y todo tipo
+35°58'S de operaciones aduaneras.
 70°23'W
-9. Paso de El Portillo Ocasional
-36°12'S
-70°36'W
-10. Paso del Saco Ocasional
-36°24'S
-70°51'W
-11. Paso Catrinao Ocasional
-36°28'S
-70°54'W
-12. Aeródromo General Bernardo
-O'Higgins (Chillán) Ocasional
-13. Puerto de Lirquén Permanente
-14. Puerto de Penco Ocasional
-15. Molo 500 Base Naval Ocasional
-16. Puerto de San Vicente Permanente
-17. Puerto de Talcahuano Permanente
-18. Muelle Huachipato Permanente
-19. Aeródromo Carriel Sur
-(Concepción) Ocasional
-20. Paso Chureo Ocasional
-36°49'S
-71°09'W
-21. Puerto de Coronel Ocasional
-22. Puerto de Lota Ocasional
-23. Paso de Atacalco Ocasional
-37°12'S
-71°08'W
-24. Paso de Pichachen Ocasional
-37°27'S
+4.Aeródromo General Ocasional Paso de personas y todo tipo
+Bernardo O'Higgins de operaciones aduaneras.
+(Chillán)
+5.Puerto de Lirquén Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+6.Puerto de Penco Ocasional Paso de personas y todo tipo de
+operaciones aduaneras.
+7.Molo 500 Base Naval Ocasional Paso de personas y todo tipo
+de operaciones aduaneras.
+8. Puerto de San Vicente Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+9.Puerto de Talcahuano Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+10.Muelle Huachipato Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+11.Aeropuerto Carriel Ocasional Paso de personas y todo tipo
+Sur (Concepción) de operaciones aduaneras.
+12.Puerto de Coronel Ocasional Paso de personas y
+operaciones de exportación y
+rancho de naves.
+13.Puerto de Lota Ocasional Paso de personas y
+operaciones de exportación y
+rancho de naves.
+14.Paso Pichachén Permanente Paso de personas y todo tipo
+30°27'S de operaciones aduaneras.
 71°07'W
-25. Paso de Copulhue Ocasional
-37°35'S
-71°08'W
-26. Paso de Copahue Temporal
-37°49'S
-71°07'W
-27. Paso de Pucón Mahuida Ocasional
-37°51'S
-71°07'W
-28. Lonquimay Permanente
-29. Paso Pino Hachado Permanente
-38°39'S
-70°53'W
-30. Aeródromo Maquehue (Temuco) Ocasional
-31. Paso de El Arco Ocasional
-38°45'S
-71°04'W
-32. Paso de Icalma Permanente
-38°50'S
-71°16'W
-33. Paso de Llaima Ocasional
-38°58'S
-71°26W
-34. Pucón Permanente
-35. Paso de Mamuil Malal Permanente
-39°35'S
-71°27'W
-L. SUJETOS A LA JURISDICCION DE LA ADUANA DE OSORNO:
-Punto Habilitado Habilitación
-______________________________________________
-1. Aeródromo de Pichoy Ocasional
-(Valdivia)
-2. Aeródromo de Cañal Bajo
-(Osorno) Ocasional
-3. Portezuelo de Puyehue Permanente
+15.Paso Copahue Temporal Paso de personas y operaciones
+37°49'S de admisión y salida temporal
+71°07'W de mercancías por turistas.
+16.Lonquimay Permanente Paso de personas y todo tipo de
+operaciones aduaneras.
+17.Paso Pino Hachado Permanente Paso de personas y todo
+38°40'S tipo de operaciones aduaneras,
+70°53'W controladas en punto
+Lonquimay.
+18.Aeródromo Manquehue Permanente Paso de personas y todo
+tipo de operaciones
+aduaneras.
+19.Paso Icalma Permanente Paso de personas y todo tipo
+36°50'S de operaciones aduaneras,
+71°16'W controladas en punto Lonquimay.
+20.Pucón Permanente Paso de personas y todo tipo de
+operaciones aduaneras.
+21.Paso Mamuil Malal Permanente Paso de personas y todo
+39°35'S tipo de operaciones aduaneras,
+71°27'W controladas en punto Pucón.
+22.Terminal Marítimo Ocasional Paso de personas y todo tipo
+Escuadrón de operaciones aduaneras de
+graneles líquidos y rancho de
+naves.
+23.Paso Buta Mallin Permanente Paso de personas e importación,
+37°12'24" exportación y tránsito de
+71°07'06" graneles líquidos y gaseosos.
+L. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALDIVIA:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Valdivia Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+2.Puerto de Corral Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+3.Puerto de Niebla Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+M. SUJETOS A LA JURISDICCION DE LA ADUANA DE OSORNO:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Aeródromo de Pichoy Ocasional Paso de personas y todo tipo
+(Valdivia) de operaciones aduaneras.
+2.Aeródromo de Cañal Ocasional Paso de personas y todo tipo
+Bajo (Osorno) de operaciones aduaneras.
+3.Paso Cardenal Permanente Paso de personas y todo tipo
+Antonio Samoré de operaciones aduaneras.
 40°42'S
 71°56'W
-M. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO
-MONTT:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto de Puerto Montt Permanente
-2. Puerto de Ancud Ocasional
-3. Puerto de Castro Ocasional
-4. Aeropuerto Internacional El
-Tepual Permanente
-5. Paso Pérez Rosales Permanente
-41°04'S
-71°49'W
-6. Paso Río Manso Orilla Norte Temporal
-41°31'S
+N. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO MONTT:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Puerto de Permanente Paso de personas y todo tipo
+Puerto Montt de operaciones aduaneras.
+2.Puerto de Ancud Ocasional Paso de personas y todo tipo de
+operaciones aduaneras.
+3.Puerto de Castro Ocasional Paso de personas y todo tipo de
+operaciones aduaneras.
+4.Aeropuerto Permanente Paso de personas y todo tipo
+Internacional de operaciones aduaneras.
+El Tepual
+5.Paso Carirriñe Permanente Paso de personas y operaciones
+39°47'S de admisión y salida temporal
+71°40'W de mercancías por turistas,
+controladas en punto Panguipulli.
+6.Paso Huahum Permanente Paso de personas y todo tipo
+40°06'S de operaciones aduaneras,
+71°40'W controladas en punto Panguipulli.
+7. Paso Pérez Rosales Permanente Paso de personas y operaciones
+41°04'S de admisión y salida temporal
+71°49'W de mercancías por turistas.
+8. Paso Vuriloche Temporal Paso de personas y
+41°13'S operaciones de admisión y
+71°51'W salida temporal de mercancías
+por turistas.
+9.Paso Río Manso Permanente Paso de personas y todo tipo
+41°31'S de operaciones aduaneras.
 71°51'W
-7. Paso Río Puelo Orilla Norte
-o El Bolsón Temporal
-42°06'S
+10.Paso Río Puelo Permanente Paso de personas y todo tipo
+42°06'S de operaciones aduaneras.
 71°44'W
-8. Paso Futaleufú Permanente
-43°11'S
+11.Paso Futaleufú Permanente Paso de personas y todo tipo
+43°11'S de operaciones aduaneras.
 71°45'W
-9. Paso Palena-Carrenleufú Permanente
-43°35'S
+12.Paso Río Encuentro Permanente Paso de personas y todo tipo
+43°35'S de operaciones aduaneras.
 71°45'W
-10. Panguipulli Permanente
-11. Paso de Carirriñe Temporal
-39°47'S
-71°40'W
-12. Paso Huahúm Permanente
-40°06'S
-71°40'W
-N. SUJETOS A LA JURISDICCION DE LA ADUANA DE COYHAIQUE:
-Punto Habilitado Habilitación
-______________________________________________
-1. Paso Lago Palena General Paz Ocasional
-2. Paso Lago Verde Permanente
+13.Panguipulli Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+14.Muelle en Permanente Paso de personas y
+Isla Quihua operaciones de exportación
+Comuna de Calbuco de astillas y rancho de naves.
+Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Paso Las Pampas- Permanente Paso de personas y todo tipo
+Lago Verde de operaciones aduaneras.
 44°15'S
 71°48'W
-3. Puerto Cisnes Ocasional
-4. Paso Appeleg Permanente
+2.Puerto Cisnes Ocasional Paso de personas y todo tipo
+de operaciones aduaneras.
+3.Paso Río Frías- Permanente Paso de personas y todo tipo
+Appeleg de operaciones aduaneras.
 44°33'S
 71°06'W
-5. Paso Pampa Alta Permanente
-45°20'S
+4.Paso Pampa Alta Permanente Paso de personas y todo tipo
+45°20'S de operaciones aduaneras.
 71°22'W
-6. Paso Camino Alto Río Mayo-
-Coyhaique Permanente
-45°31'S
+5.Paso Coihaique Permanente Paso de personas y todo tipo
+45°31'S de operaciones aduaneras.
 71°33'W
-7. Paso de Triana Ocasional
-45°35'S
+6.Paso Triana Permanente Paso de personas y todo tipo
+45°35'S de operaciones aduaneras.
 71°44'W
-8. Aeródromo Balmaceda (Balma-
-ceda) Ocasional
-9. Paso Huemules Permanente
-45°55'S
+7.Aeródromo Balmaceda Ocasional Paso de personas y todo tipo
+(Balmaceda) de operaciones aduaneras.
+8.Paso Huemules Permanente Paso de personas y todo tipo
+45°55'S de operaciones aduaneras.
 71°39'W
-10. Paso Portezuelo Península
-Ibáñez Palavicini Permanente
+9.Paso Ingeniero Permanente Paso de personas y todo tipo
+Ibáñez Pallavecini de operaciones aduaneras.
 46°16'S
 71°43'W
-11. Paso Chile Chico Permanente
-46°33'S
+10.Paso Río Jeinemeni Permanente Paso de personas y todo tipo
+46°33'S de operaciones aduaneras.
 71°40'W
-12. Paso Baker Permanente
-47°09'S
-79°51'W
-13. Vuelta del Río Mayer Rivera
-Norte Ocasional
+11.Paso Roballos Permanente Paso de personas y todo tipo
+47°09'S de operaciones aduaneras.
+71°51'W
+12.Paso Río Mayer Permanente Paso de personas y todo tipo
+Ribera Norte de operaciones aduaneras
 48°13'S
 72°16'W
-14. Paso Río Mosco Ocasional
-68°29'S
+13.Paso Río Mosco Permanente Paso de personas y todo tipo
+48°29'S de operaciones aduaneras.
 72°33'W
-15. Paso Lago O'Higgins Permanente
+14.Paso Lago Permanente Paso de personas y todo tipo
+O'Higgins- de operaciones aduaneras.
+San Martín
 48°52'S
-72°40'S
-Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO
-AYSEN:
-Punto Habilitado Habilitación
-______________________________________________
-1. Puerto Chacabuco Permanente
-O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA
-ARENAS:
-Punto Habilitado Habilitación
-______________________________________________
-1. Paso Baqueano Zamora Temporal
-2. Paso Río Don Guillermo Temporal
+72°40'W
+O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
+Punto Habilitado Habilitación Operaciones aduaneras
+1. Paso Chacabuco Permanente Paso de personas y todo tipo de
+operaciones aduaneras.
+P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
+Punto Habilitado Habilitación Operaciones aduaneras
+1.Paso Río Permanente Paso de personas y todo tipo
+Don Guillermo de operaciones aduaneras.
 51°15'S
 72°15'W
-3. Paso de Dorotea Permanente
-51°35'S
+2.Paso Dorotea Permanente Paso de personas y todo tipo
+51°35'S de operaciones aduaneras.
 72°20'W
-4. Puerto Natales Permanente
-5. Paso Casas Viejas Permanente
+3.Puerto Natales Permanente Paso de personas y todo tipo de
+operaciones aduaneras.
+4.Paso Laurita Permanente Paso de personas y todo tipo
+Casas Viejas de operaciones aduaneras.
 51°41'S
 72°18'W
-6. Paso Monte Aymond Permanente
+5.Paso Integración Permanente Paso de personas y todo tipo
+Austral de operaciones aduaneras.
 52°08'S
 69°30'W
-7. Terminal Marítimo ENAP San
-Gregorio Permanente
-8. Terminal Marítimo ENAP Cla-
-rencia Ocasional
-9. Terminal Marítimo ENAP Puer-
-to Percy Ocasional
-10. Terminal Marítimo ENAP Cabo
-Negro Permanente
-11. Terminal Marítimo ENAP Bahía
-Laredo Ocasional
-12. Aeropuerto Internacional
-Carlos Ibáñez del Campo Permanente
-13. Tres Puentes Ocasional
-14. Puerto de Punta Arenas Permanente
-15. Leñadura Permanente
-16. Paso San Sebastián Permanente
-53°19'S
+6.Terminal Marítimo Permanente Paso de personas y todo tipo
+ENAP de operaciones aduaneras.
+San Gregorio
+7.Terminal Marítimo Ocasional Paso de personas y todo tipo
+ENAP de operaciones aduaneras.
+Clarencia
+8.Terminal Marítimo Ocasional Paso de personas y todo tipo
+ENAP de operaciones aduaneras.
+Puerto Percy
+9.Terminal Marítimo Permanente Paso de personas y todo tipo
+ENAP de operaciones aduaneras.
+Cabo Negro
+10.Terminal Marítimo Ocasional Paso de personas y todo tipo
+ENAP de operaciones aduaneras.
+Bahía Laredo
+11.Aeropuerto Permanente Paso de personas y todo tipo
+Internacional de operaciones aduaneras.
+Carlos Ibáñez del
+Campo
+12.Tres Puentes Ocasional Paso de personas y todo tipo de
+operaciones aduaneras.
+13.Puerto de Permanente Paso de personas y todo tipo
+Punta Arenas de operaciones aduaneras.
+14.Leñadura Permanente Paso de personas y todo tipo de
+operaciones importación y
+exportación combustibles y
+rancho de naves.
+15.Paso San Sebastián Permanente Paso de personas y todo tipo
+53°19'S de operaciones aduaneras.
 68°37'W
-17. Paso ubicado en Camino deno-
-minado Río Chico Permanente
-18. Puerto Cámeron Permanente
-19. Aeródromo Guardiamarina Za-
-ñartu (Puerto Williams) Permanente
-20. Puerto Williams Permanente
-21. Aeródromo Teniente Marsh
-(Territorio Antártico Permanente
-Chileno)
-22. Paso Daniel Ocasional
-______________________________________________
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas.
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras
-Operaciones aduaneras __________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y opera- ciones importación de azufre, exportación y admi- sión y salida temporal ve- hículos, controladas en pun- to Ollagüe.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto Ollagüe.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera-
-ciones de importación ácido sulfúrico, exportación y rancho de naves.
-Paso de personas y todo tipo de operaciones aduane- ras, controladas en punto San Pedro de Atacama.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de importación amo- níaco, exportación y rancho de naves.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto San Pedro de Atacama.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto San Pedro de Atacama.
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de importación de combustibles líquidos; ex- portación y rancho de naves.
-Paso de personas y opera- ciones de importación car- boncillo y combustibles lí- quidos; exportación y rancho de naves.
-Paso de personas y opera- ciones de exportación y ad- misión y salida temporal ve- hículos
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de admisión y salida temporal ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Operaciones aduaneras
-__________________________
-Paso de personas y opera- ciones de importación y ex- portación de graneles lí- quidos y sólidos y rancho de naves.
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones de importación y exportación de combus- tibles y lubricantes, aceites comestibles y productos químicos en general, todo a granel.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas.
-Operaciones aduaneras
-__________________________
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas, importa- ción de graneles líquidos só- lidos y rancho de naves.
-Paso de personas, importa- ción de graneles líquidos só- lidos y rancho de naves.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo operaciones aduaneras
-Paso de personas y todo tipo operaciones aduaneras
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo operaciones aduaneras
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de exportación y rancho de naves.
-Paso de personas y opera-
-ciones de exportación y rancho de naves.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado, contro- ladas en punto Lonquimay.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto Lon- quimay.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado, contro- ladas en punto Lonquimay.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto Lon- quimay.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado.
-Paso de personas y todo tipo de operaciones aduaneras
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto Pucón.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de admisión y salida temporal de ganado, contro- ladas en punto Panguipulli.
-Paso de personas y todo tipo de operaciones aduaneras, controladas en punto Pan- guipulli.
-Operaciones aduaneras
-__________________________
-Paso de personas y opera- ciones de exportación.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones de exportación
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y todo tipo de operaciones aduaneras.
-Operaciones aduaneras
-__________________________
-Paso de personas y opera- ciones de admisión y salida temporal de vehículos.
-Paso de personas y opera- ciones de admisión y salida temporal de vehículos.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y opera- ciones importación y expor- tación combustibles y rancho de naves.
-Paso de personas y todo tipo de operaciones aduaneras.
-Todo tipo operaciones aduaneras.
-Todo tipo operaciones aduaneras.
-Paso de personas y todo tipo operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas y todo tipo de operaciones aduaneras.
-Paso de personas e importa-
-ción de graneles líquidos.
-______________________________
+16.Puerto Cámeron Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
+17.Aeródromo Guardia- Permanente Paso de personas y todo tipo
+marina Zañartu de operaciones aduaneras.
+(Puerto Williams)
+18.Paso Río Bellavista Temporal Paso de personas y
+(Ex Radman) operaciones de admisión y
+54°00'S salida temporal de
+68°41'W mercancías por turistas.
+19.Paso Pto. Williams- Permanente Paso de personas y todo tipo
+Pto. Almanza de operaciones aduaneras.
+54°55'S
+67°37'W
+20.Aeródromo Teniente Permanente Paso de personas y todo tipo
+Marsh (territorio de operaciones aduaneras.
+Antártico Chileno)
+21.Nuevo Puerto de Permanente Paso de personas y todo tipo
+Bahía Catalina de operaciones aduaneras.
+22.Isla Hornos Temporal Paso de personas.
