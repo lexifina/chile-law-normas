@@ -1,0 +1,3 @@
+1.- Declárase disuelta la corporación denominada ''Comitato Di Beneficenza Itálica Gens'', y cancélase su personalidad jurídica concedida por decreto supremo Nº 2.806 del Ministerio de Justicia, de fecha 11 de noviembre de 1932, y con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad de acuerdo a lo dispuesto en los estatutos pasarán a la ''Sociedad Italiana de Beneficencia''.
+3.- La entrega de los bienes se hará por la Intendencia de la Quinta Región, bajo inventario valorado en acta triplicada, debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
