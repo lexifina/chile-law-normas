@@ -1,0 +1,5 @@
+DESAFECTA DE SU CALIDAD DE TAL, PARTE DE LA RESERVA FORESTAL "LAGO PEÑUELAS" Y AFECTA AL USO PUBLICO, TERRENO QUE INDICA
+Num. 7.- Santiago, 10 de Enero de 1985.- Vistos: Estos antecedentes; lo informado por la Corporación Nacional Forestal en oficio Nº 567, de 24 de Julio; por la Asesoría Ecológica de Bienes Nacionales en oficio interno Nº 84/22, de 29 de Noviembre; y por la División de Bienes Nacionales en oficio Nº 2.650, de 06 de Diciembre, todos de 1984;
+Teniendo presente: que la faja a desafectar corresponde a parte de la Reserva Forestal "Lago Peñuelas", declarada como tal, mediante DS Nº 284, de 20 de Agosto de 1970, del Ministerio de Agricultura;
+Que es necesaria la desafectación de dicho terreno, pues se proyecta abrir una nueva ruta a Caleta Quintay, entre los Kms. 98 y 101,3 de la ruta 68, camino de Santiago a Valparaíso, construcción que ha sido solicitado por el Ministerio de Obras Públicas, a través de la Dirección de Vialidad; en virtud de lo dispuesto en los artículos 21º inciso 2º 64º y 65º del DL Nº 1.939, de 1977,
+Decreto:
