@@ -1,0 +1,1 @@
+Artículo segundo.- La supresión de los cargos establecidos en el artículo 1° regirá a contar del día 1° del mes siguiente de la fecha de notificación de la total tramitación de la resolución o resoluciones que dictará el Vicepresidente Ejecutivo de la Empresa de Comercio Agrícola, individualizando a las personas que se verán afectadas con esta medida.
