@@ -1,0 +1,1 @@
+Artículo transitorio. Durante los diez primeros años de vigencia de esta ley habrá, además, un tercer representante femenino en el Consejo Nacional de Defensa Civil, que no necesitará ser Visitadora Social diplomada y que será de libre elección del Presidente de la República".
