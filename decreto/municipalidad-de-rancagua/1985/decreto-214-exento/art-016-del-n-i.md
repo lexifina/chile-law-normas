@@ -1,0 +1,2 @@
+Artículo 16º.- Los letreros sobresalientes y marquesinas deberán colocarse a una altura mínima de tres metros medidos entre la superficie de la acera y la parte inferior del aviso. A dicha altura, no podrán exceder del ancho de la acera.
+Podrán sobresalir del ancho de la acera, en las proporciones que se indican, calculada la altura en la forma expresada en el inciso anterior, hasta 1,00 m., si su altura no es inferior a 5.50 m., y hasta 2.00 m., si no es inferior a 9.80 m. En estos casos, no se podrá exceder de un 1/5 del ancho de la calle.

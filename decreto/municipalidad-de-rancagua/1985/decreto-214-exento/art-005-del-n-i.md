@@ -1,0 +1,1 @@
+Artículo 5º.- Se entenderá por "Zona Céntrica", la comprendida entre Avda. Millán por el Sur, Avda. Libertador Bernardo O'Higgins por el Norte, Avda. Freire por el Oriente y Avenidas Viña del Mar, La Marina y Estación por el Poniente.

@@ -1,0 +1,5 @@
+Artículo 22º.- Para la aprobación de las diversas formas de propaganda y publicación, se exigirán los siguientes antecedentes:
+a) Solicitud de permiso de emplazamiento en bien nacional de uso público (si corresponde), de propaganda y de obra firmada por el dueño del aviso y por el profesional responsable de la obra.
+b) Plano conteniendo detalles estructurales y las especificaciones de diseño firmados por el citado profesional. Este deberá incluir cálculos de resistencia y estabilidad, tratándose de avisos que, por sus características, ubicación o peso, así lo requieran.
+c) Carta de garantía técnica de un profesional autorizado por la Superintendencia de Servicios Eléctricos y de Gas, responsable de la instalación eléctrica del aviso, en el caso de propaganda luminosa, iluminada o proyectada.
+d) Autorización escrita del propietario del edificio o de su administrador. En el caso de instalarse avisos sobre techos en edificios acogidos a la Ley 6.071, sobre propiedad horizontal, deberá cumplirse con la Ordenanza General de Construcciones y Urbanización.

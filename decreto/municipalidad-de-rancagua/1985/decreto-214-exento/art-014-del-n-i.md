@@ -1,0 +1,1 @@
+Artículo 14º.- Se consideran tipos especiales de avisos los volumétricos, en volado, de altura que abarque uno o más pisos, y otros. Estos serán motivo de estudio especial por parte de la Dirección de Obras Municipales y sólo podrán ser autorizados previo informe favorabley fundamentado, fuera de la "Zona Céntrica".
