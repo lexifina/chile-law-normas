@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don Marcelo Astoreca Correa, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile, en reemplazo de don Carlos Ceruti Gardeazábal (Q.E.P.D.).
