@@ -1,0 +1,1 @@
+Artículo 11: El Departamento de Finanzas podrá solicitar en cualquier momento a las instituciones inscritas en el Registro, alguna información relacionada con este, siendo obligación de la institución entregarla en un plazo no superior a 10 días hábiles.

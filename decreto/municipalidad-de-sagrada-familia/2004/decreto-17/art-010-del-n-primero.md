@@ -1,0 +1,2 @@
+Artículo 10: En el evento de producirse una variación en la información incorporada al Registro, la institución afectada tendrá un plazo de 5 días hábiles para informarlo a la Dirección de Finanzas.
+El Departamento de Finanzas, por su parte, tendrá un plazo de 5 días hábiles para actualizar la información en el Registro y otorgar a la institución respectiva, el comprobante de haberse efectuado tal actualización.
