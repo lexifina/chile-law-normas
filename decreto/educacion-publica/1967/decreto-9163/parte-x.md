@@ -1,0 +1,5 @@
+1º- Póngase en ejecución un Plan de Aprendizaje para los menores entre catorce y dieciocho años de edad que hayan cumplido el 8º año de Educación Básica.
+Transitoriamente podrán ingresar a este sistema menores que acrediten haber rendido el 6º año de Educación Primaria.
+2º- Este Plan se llevará a cabo en cooperación entre el Ministerio de Educación Pública, el Ministerio del Trabajo y Previsión Social y el Ministerio de Economía, actuando este último a través del Instituto Nacional de Capacitación Profesional, con la colaboración de los sectores laboral y empresarial, y tendrá por objeto formar trabajadores calificados, sin perjuicio de la necesaria complementación de la educación general de los aprendices.
+3º- Los organismos mencionados en el artículo anterior estipularán las condiciones bajo las cuales comprometerán sus recursos, materiales y financieros para la ejecución de este Plan.
+4°- Para el cumplimiento de este Plan la organización del Sistema Aprendizaje, será de responsabilidad del Instituto Nacional de Capacitación Profesional.
