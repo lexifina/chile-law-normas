@@ -1,3 +1,0 @@
-1.- Autorízase a los contribuyentes de la jurisdicción de la III Dirección Regional de Copiapó para llevar los libros de contabilidad y/o auxiliares en hojas sueltas, escritas a mano, o en otra forma.
-2.- Los contribuyentes que opten por acogerse al sistema que se autoriza en la presente Resolución, deberán dar cabal cumplimiento a las normas contables contenidas en el Párrafo II, artículos 16° al 20° del Código Tributario, a las demás disposiciones vigentes sobre la materia y a las obligaciones establecidas en el N° 2 de la parte dispositiva de la Resolución N° Ex.-42 de 08.01.1992 del Director del Servicio, publicada en el Diario Oficial del 11.01.1992.
-3.- La presente Resolución regirá a partir de su publicación en el Diario Oficial.
