@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Roberto Toso Corezzola, Ministro de Hacienda Subrogante.- Carlos Cáceres Contreras, Ministro del Interior.- María Teresa Infante Barros, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a US. para su conocimiento.- Santiago Plant Klapp, Subsecretario de Previsión Social.
