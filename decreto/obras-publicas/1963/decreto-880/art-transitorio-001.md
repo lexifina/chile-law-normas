@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS Artículo 1°.- La ejecución de construcciones y de obras que se hubieren iniciado con anterioridad al 1° de Abril de 1960, se regirán por las disposiciones vigentes a la fecha del permiso o de su iniciación.
