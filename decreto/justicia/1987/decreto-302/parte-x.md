@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Liga Contra la Epilepsia Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 16 de abril de 1986 y 12 de marzo de 1987, otorgadas ante los Notarios Públicos de Concepción don Carlos Larenas Munita y de Santiago, don Raúl Perry Pefaur, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
