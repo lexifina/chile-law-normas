@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Tratado de Extradición y Asistencia Jurídica Mutua en Materia Penal, suscrito el 2 de octubre de 1990 entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario oficial.
