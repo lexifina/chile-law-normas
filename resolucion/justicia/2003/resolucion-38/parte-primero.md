@@ -158,8 +158,7 @@ b3) Todos los antecedentes señalados en el punto 4.6.A precedente respecto de c
 b4) Dos últimos balances generales, si correspondiere o antecedentes necesarios para acreditar solvencia económica de la persona jurídica.
 b5) Certificado emitido por el Boletín de Informes Comerciales, con una antigüedad no superior a tres meses de la persona jurídica, en que no consten protestos no aclarados.
 b6) Declaración jurada sobre los contratos para prestación de servicios suscritos o vigentes con instituciones públicas, si los hubiere.
-b7) Certificados Oficiales emanados de la
-Superintendencia de Administradoras de Fondos de Pensiones y la Superintendencia de Seguridad Social, que acredite no tener deudas previsionales pendientes, y certificado emanado de la Tesorería General de la República que acredite no tener morosidad por deudas fiscales.
+b7) Certificados Oficiales emanados de la Superintendencia de Administradoras de Fondos de Pensiones y la Superintendencia de Seguridad Social, que acredite no tener deudas previsionales pendientes, y certificado emanado de la Tesorería General de la República que acredite no tener morosidad por deudas fiscales.
 b8) Cartas compromiso de cada uno de los abogados presentados en el equipo propuesto, en que éstos señalan comprometerse a prestar los servicios de defensa penal pública en las condiciones de estas bases, de conformidad a la ley, así como comprometen su dedicación y tiempo a la prestación de defensa penal pública, en los términos de la propuesta.
 b9) Respecto de los socios y/o propietarios, las declaraciones que deban efectuarse de conformidad a lo señalado en los números 4.4 y 7.4 de las presentes bases.
 4.6.C Personas jurídicas de derecho público.
@@ -349,7 +348,8 @@ a. En primer término determinará si las ofertas técnicas cumplen con los requ
 - Mecanismos y sistemas de registros (6.3.A.3)
 Efectuada esta selección, sólo se continuará evaluando aquellas propuestas que cumplen con el nivel satisfactorio exigido para cada uno de los factores y subfactores antes detallados.
 b. En segundo lugar, y respecto de aquellas ofertas que pasaron la etapa anterior, se analizará si las ofertas técnicas cumplen con el puntaje mínimo establecido en las BE respecto de aquellos factores y subfactores con puntuación que evalúan la propuesta.
-- Apoyo de personal administrativo de los oferentes (6.3.A.4)
+- Apoyo de personal administrativo de los oferentes
+(6.3.A.4)
 Efectuada esta selección, sólo se continuarán evaluando aquellas propuestas que cumplen con el puntaje mínimo y por tanto con el nivel técnico satisfactorio.
 c. En tercer término, se analizará si todos los abogados integrantes de la propuesta, cumplen con los requerimientos establecidos en el factor "Número y Dedicación de abogados disponibles" (6.3.D). Tratándose de personas jurídicas, si uno o más de los abogados integrantes de la propuesta no cumple con los requerimientos, la oferta será rechazada.
 Efectuada esta selección, sólo se continuarán evaluando aquellas propuestas en que todos los abogados integrantes de la misma, cumplan con los mencionados requerimientos.
@@ -388,8 +388,12 @@ La adjudicación podrá dejarse sin efecto si no se firma el contrato en los pla
 6.13 LICITACION DECLARADA DESIERTA
 El Comité de Adjudicación Regional declarará desierta la licitación, cuando concurra, al menos una de las siguientes circunstancias:
 a) No se presente postulante alguno a la licitación.
-b) Presentándose uno o más postulantes, ninguno cumpla con lo establecido en las bases de licitación.
-c) Presentándose uno o más postulantes, ninguna de las ofertas resulte satisfactoria de acuerdo a los criterios de evaluación técnica y/o económica establecidos en estas bases y en las BE.
+b) Presentándose uno o más postulantes, ninguno cumpla
+con lo establecido en las bases de licitación.
+c) Presentándose uno o más postulantes, ninguna de las
+ofertas resulte satisfactoria de acuerdo a los
+criterios de evaluación técnica y/o económica
+establecidos en estas bases y en las BE.
 De las circunstancias establecidas en las letras anteriores deberá dejarse constancia en el informe de adjudicación que deberá elaborar el Comité de Adjudicación Regional.
 6.14 CASO DE DESERCION PARCIAL
 Se declarará desierta parcialmente la licitación cuando las propuestas presentadas, realizadas las negociaciones contempladas en el número 6.9, no fueren suficientes para cubrir el universo de causas licitadas. En este caso se seleccionarán y adjudicarán las propuestas hasta los porcentajes o números de causas ofertadas y el saldo no cubierto será declarado desierto, para proceder conforme a lo establecido en el artículo 49 de la ley 19.718.
@@ -418,7 +422,8 @@ a5) Tengan litigios pendientes con la Defensoría, a menos que se refiera al eje
 a6) Tengan la calidad de cónyuge, hijos, adoptados o parientes hasta el tercer grado de consanguinidad y segundo de afinidad inclusive respecto de autoridades y funcionarios directivos de la Defensoría, hasta el nivel de Jefe de Departamento, como de los miembros en ejercicio del Consejo de Licitaciones y del Comité de Adjudicación Regional.
 a7) No hayan dado cumplimiento actual, a las obligaciones tributarias y de seguridad social impuestas por las disposiciones vigentes.
 7.4.B. Personas Jurídicas:
-b1) Tengan entre sus socios o accionistas a funcionarios de la Defensoría Penal Pública, del Ministerio Público, del Poder Judicial o personas que sean abogados integrantes de la Corte Suprema o de las Cortes de Apelaciones respectivas, o a los miembros en ejercicio del Consejo de Licitaciones o de los Comités de Adjudicación Regionales respectivos.
+b1) Tengan entre sus socios o accionistas a
+funcionarios de la Defensoría Penal Pública, del Ministerio Público, del Poder Judicial o personas que sean abogados integrantes de la Corte Suprema o de las Cortes de Apelaciones respectivas, o a los miembros en ejercicio del Consejo de Licitaciones o de los Comités de Adjudicación Regionales respectivos.
 En el caso que personas jurídicas sean socias o accionistas de otras que tengan la calidad de proponentes, no podrá tener ésta entre sus socios a ninguno de los funcionarios enunciados precedentemente.
 b2) Estén incluidos el o los administradores de la persona jurídica en algunos de los supuestos de inhabilidad e incompatibilidad establecidos en el Título III de la ley Nº 18.575.
 b3) Tengan entre los abogados de la propuesta seleccionada, personas que invistan alguna de las calidades enunciadas en el número 7.4.A.
@@ -465,7 +470,8 @@ c) Las causas finalizadas serán consideradas para determinar el número total q
 d) La Defensoría Regional actualizará la nómina considerando la disponibilidad del defensor licitado, en cuanto a tener disponibilidad en el porcentaje total de causas que le corresponda asumir, y disponibilidad en sus cupos de asignación y trámite de causas simultáneas.
 El abogado disponible que hubiere sido elegido quedará designado como defensor del imputado o acusado.
 Asimismo, los abogados personas naturales y los integrantes de las propuestas de personas jurídicas, que presten defensa en virtud de los contratos regulados en estas bases, deberán tener disposición para asumir turnos, y realizar las coberturas que, de acuerdo a las necesidades de defensa de la Región o localidad, sean determinadas por el Defensor Regional respectivo.
-VIII. DEL CONTRATO PARA LA PRESTACION DE DEFENSA PENAL PUBLICA.
+VIII. DEL CONTRATO PARA LA PRESTACION DE DEFENSA
+PENAL PUBLICA.
 8.1 DOCUMENTOS INTEGRANTES DEL CONTRATO
 Formarán parte del contrato, las Bases Administrativas Generales; las Bases Especiales de la licitación de que se trate; las aclaraciones y respuestas a consultas, las ofertas técnicas y económicas de la propuesta adjudicada; las actas de negociación y acuerdo suscritas durante el proceso de licitación, según lo establecido en el número 6.9.
 8.2 PLAZO Y VIGENCIA DEL CONTRATO
@@ -501,7 +507,8 @@ Deberán mantener carpetas u otro mecanismo físico análogo de control de las d
 La Defensoría está facultada para solicitar antecedentes o copia de una o más carpetas de casos determinados al prestador de defensa penal pública, sin que ello signifique afectar el secreto profesional.
 Asimismo, los contratantes estarán obligados a entregar informes estadísticos, técnicos o de otra clase que le sean solicitados por la Defensoría Regional respectiva.
 Los informes y la entrega de información en general, deben ser oportunos y contener datos fidedignos.
-8.4.D. Cumplimiento de obligaciones previsionales, laborales y tributarias.
+8.4.D. Cumplimiento de obligaciones previsionales,
+laborales y tributarias.
 Los contratantes deberán dar cumplimiento a sus obligaciones laborales, previsionales y tributarias con el personal propuesto para la licitación, cuando procediere. Si la Defensoría lo estima necesario, podrá solicitar al adjudicatario que le acredite dicho cumplimiento en cualquier momento durante la vigencia del contrato.
 No existirá ninguna responsabilidad de la Defensoría por las obligaciones de esta clase que se incumplan por el contratante.
 8.4.E. Asistir a inducción.
@@ -511,6 +518,7 @@ Será condición del contrato la comparecencia personal a las audiencias y demá
 La delegación del poder de las causas que fueren asignadas, deberá sujetarse a lo dispuesto en los párrafos siguientes:
 f.1) Tratándose de personas naturales, sólo procederá la delegación en casos calificados, como caso fortuito, fuerza mayor e imposibilidad física para prestar defensa. En estos casos el abogado afectado podrá efectuar una delegación para la comparecencia a diligencias o audiencias específicas y determinadas sólo en alguno de los abogados integrantes de la nómina de reemplazos, establecida en el número 8.5.1. Dentro del plazo de 48 horas el abogado afectado deberá informar a la Defensoría Regional y fundamentar la delegación efectuada. La Defensoría Regional deberá calificar la delegación y en caso de determinarla injustificada o de haberse delegado en abogado que no integre la nómina precitada, se considerará falta grave, procediéndose a la aplicación de la multa correspondiente.
 Cada delegación implicará un descuento, equivalente a un día, en el número total de días de reemplazo permitido, conforme a lo establecido en el número 8.5.1 de estas bases.
+En todo caso no se considerarán para el descuento de días de reemplazo, aquellos en que deban realizarse gestiones simultáneamente ante Tribunales de Garantía, Tribunales de Juicio Oral en lo Penal, Cortes de Apelaciones o Corte Suprema, por abogados o personas naturales e integrantes de nómina de personas jurídica que deban comparecer ante tales Tribunales por causas que se encuentren dentro de las asignadas en su contrato.
 f.2) Tratándose de personas jurídicas, la delegación para la comparecencia a diligencias o audiencias específicas deberá realizarse en otro abogado integrante de la propuesta. En caso de impedimento, se procederá en conformidad a lo dispuesto en el numeral anterior.
 La reiteración de la falta de comparecencia personal sin fundamento, según califique el Defensor Regional, se reputará infracción gravísima del contrato.
 8.4.G. Identificación
@@ -612,8 +620,10 @@ Sin perjuicio de las demás obligaciones de información, registro y control, lo
 Deberá consignar su gestión y los resultados obtenidos para el período en que inciden, y remitirse por transferencia electrónica al sistema central de información, en la forma que determine el Defensor Nacional, mediante instrucciones al efecto, a más tardar el último día hábil del mes de que se trate, sin perjuicio del envío por escrito. Estos informes deberán contener a lo menos:
 1.a) Las materias, casos y número de personas atendidas,
 1.b) El tipo y cantidad de las actuaciones realizadas.
-1.c) Las condiciones y plazos en los que hubieren prestado el servicio.
-1.d) Los inconvenientes que se hubieren producido en la tramitación de los casos.
+1.c) Las condiciones y plazos en los que hubieren
+prestado el servicio.
+1.d) Los inconvenientes que se hubieren producido en la
+tramitación de los casos.
 2) Informe final
 Asimismo, al término de su gestión las personas naturales o jurídicas contratadas para la prestación de Defensa Penal Pública, deberán entregar un informe final dentro de los treinta días siguientes de concluido el plazo de contrato o terminado éste conforme al número 8.6 de estas bases. Tal informe deberá contener un balance de su gestión, detallando al menos:
 2.a) Número de causas atendidas; con indicación de las materias y personas.
