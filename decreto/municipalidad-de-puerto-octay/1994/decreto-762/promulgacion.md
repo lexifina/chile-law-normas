@@ -1,0 +1,1 @@
+Anótese, infórmese a los Deptos. Municipales, a la Tenencia de Carabineros de Puerto Octay, publíquese en el Diario Oficial de la República de Chile y archívese.- Daniel Barría Sánchez, Alcalde.- Liliana Araya Castillo, Secretaria Municipal y Alcaldía.
