@@ -1,0 +1,5 @@
+APRUEBA LA DISOLUCION DE LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES LOS ANDES LIMITADA, DE TALCA Núm. 103.- Santiago, 21 de Julio de 1994.- Visto: Los antecedentes adjuntos, lo informado por el Departamento de Cooperativas de esta Subsecretaría, lo dispuesto en los arts. 13 y 132 de la Ley General de Cooperativas, cuyo texto refundido fue fijado por el D.S. N° 502 de 1978, del Ministerio de Economía, Fomento y Reconstrucción, en la Ley N° 16.436, y en el D.S. N° 505, de 1966, del mismo Ministerio.
+Considerando:
+Que la Cooperativa de Vivienda y Servicios Habitacionales Los Andes Limitada, de Talca, se constituyó por Decreto N° 698, de 19 de Abril de 1962, del Ministerio de Economía, Fomento y Reconstrucción, publicado en el Diario Oficial de 17 de Mayo de 1962.
+Que la mencionada entidad acordó su disolución en Junta General Extraordinaria de Socios celebrada el día 7 de Mayo de 1994, según consta del acta reducida a escritura pública con fecha 23 de Mayo de 1994, ante don Juan Bianchi Astaburuaga, Notario Público de Talca.
+Resuelvo:
