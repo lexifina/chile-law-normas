@@ -1,0 +1,1 @@
+1º Fíjase como fecha de cumplimiento del artículo Nº 45 del decreto citado en Visto, relacionado con el cumplimiento y acreditación de terminales de locomoción colectiva urbana, el 1 de diciembre del año 2001, para los servicios de Coyhaique y Puerto Aysén.
