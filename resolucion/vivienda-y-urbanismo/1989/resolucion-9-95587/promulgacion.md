@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese, archívese en el Conservador de Bienes Raíces de La Unión, y publíquese en el Diario Oficial.- Humberto Yáñez Serrano, Secretario Regional Ministerial, MINVU Xa Región.
