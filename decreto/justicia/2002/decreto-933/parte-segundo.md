@@ -1,0 +1,2 @@
+Artículo segundo: Reemplázase el artículo 7º del decreto supremo Nº 64, de 1960, del Ministerio de Justicia, por el siguiente:
+"Artículo 7º: Los prontuarios y los datos que se relacionen con éstos serán secretos y sólo se podrá dar informaciones de ellos a los afectados, a las autoridades judiciales, Ministerio Público, Carabineros de Chile, Policía de Investigaciones de Chile y Gendarmería de Chile.".
