@@ -1,0 +1,2 @@
+Artículo 4º.- Las personas que ordenen o hagan cargar y descargar cualquier clase de mercaderías o materiales, deberán hacer barrer y retirar los residuos que hayan caído en la vía pública. Estas faenas se ejecutarán sin entorpecer el libre tránsito vehicular y de peatones.
+Si se desconociere la persona que dio la orden, la denuncia se formulará al conductor del vehículo; a falta de éste, será responsable el ocupante de la propiedad donde se haya efectuado la carga o descarga.
