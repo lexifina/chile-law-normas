@@ -1,0 +1,1 @@
+Artículo único: Declárase que el Consejo de la Orden al Mérito Docente y Cultural ''Gabriela Mistral'', ha concedido la Condecoración Orden al Mérito Docente y Cultural ''Gabriela Mistral'' en el Grado de ''Gran Oficial'', a los señores Antonio Larreta, Mariano Arana y Carlos Ott, personalidades destacadas en el ámbito cultural.
