@@ -1,1 +1,1 @@
-Artículo 4°- El personal del Consejo de Defensa del Estado que en conformidad a los artículos precedentes, sea incluido en el encasillamiento, se entenderá confirmado en sus cargos para los efectos del artículo 3° del decreto ley N° 1.130, de 1975.
+Artículo 4°.- El personal del Consejo de Defensa del Estado que en conformidad a los artículos precedentes, sea incluido en el encasillamiento, se entenderá confirmado en sus cargos para los efectos del artículo 3° del decreto ley N° 1.130, de 1975.
