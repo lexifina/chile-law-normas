@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores a los veinticinco días del mes de Septiembre del año mil novecientos cincuenta y seis.- C. IBAÑEZ C. Osvaldo Sainte-Marie S.- Mariano Fontecilla.
