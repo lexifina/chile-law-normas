@@ -1,0 +1,1 @@
+Desígnase a doña Estela Azócar Guerrero, RUT: 5.387.580-7, Jefe de Sección, grado 11° EU., de la planta de Directivos, para que se desempeñe como Tesorero Provincial en la Tesorería Provincial de Ñuble - Chillán.
