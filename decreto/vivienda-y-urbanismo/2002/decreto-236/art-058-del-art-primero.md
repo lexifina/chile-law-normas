@@ -1,0 +1,1 @@
+Artículo 58.- Sin perjuicio de la responsabilidad directa del contratista, a la Inspección Técnica de la Obra, I.T.O., le corresponderá velar, en los términos que se señalan en el presente Título, porque las obras que se ejecuten cumplan con las especificaciones técnicas y planos, y concuerden con las restantes obras que contemple el contrato.

@@ -1,0 +1,1 @@
+Artículo 102.- Si no se llegare a acuerdo con el contratista respecto a los precios y plazos de obras extraordinarias o modificaciones de las obras contratadas, y su ejecución fuere necesaria, el Serviu podrá contratar dichas obras con otro contratista, quedando obligado el contratista primitivo a dar todas las facilidades del caso para su ejecución.

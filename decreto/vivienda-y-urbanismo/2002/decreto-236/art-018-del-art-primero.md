@@ -1,0 +1,1 @@
+Artículo 18.- El Serviu podrá conceder al contratista administrador un anticipo en dinero por el monto que señalen las respectivas bases administrativas especiales, que se regirá por las disposiciones del artículo 122 de este reglamento.
