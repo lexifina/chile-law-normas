@@ -1,0 +1,3 @@
+NOMBRA A DON VICTOR MANUEL FAJARDO MORALES COMO RECTOR DE LA UNIVERSIDAD DE MAGALLANES
+Núm. 394.- Santiago, 13 de agosto de 1998.- Visto: Lo dispuesto en el D.F.L. Nº 154, de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 392 de 1994; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; Oficio Nº 0036 de 10 de julio de 1998 del Presidente de la H. Junta Directiva de la Universidad de Magallanes; Acuerdo Nº 2/5/98 de 10 de julio de 1998, de la H. Junta Directiva de la Universidad de Magallanes; Acta Nº 4 de 1º de julio de 1998, del Tribunal Calificador de Elecciones de la misma Universidad.
+D e c r e t o:
