@@ -1,0 +1,4 @@
+Ley núm. 8,554
+HABILITA COMO PUERTO MAYOR AL ACTUAL PUERTO MENOR DE PUERTO AYSEN Y ESTABLECE LA ADUANA MAYOR DE FRONTERA TERRESTRE DE COYHAIQUE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
