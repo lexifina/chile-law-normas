@@ -1,0 +1,1 @@
+Anótese, comuníquese y tómese razón por la Contraloría Regional.- Bernardo Francisco Zapata Abarca, Intendente y Presidente Gobierno Regional VI Región.- Renato Valenzuela Horta, Secretario Ejecutivo Consejo Regional, Ministro de Fe.
