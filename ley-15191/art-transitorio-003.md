@@ -1,0 +1,1 @@
+Artículo 3.o- El personal actualmente en funciones, que en virtud del encasillamiento a que se refiere el artículo 3.o pase a integrar la planta Directiva, Profesional y Técnica, o sea encasillado en otro Servicio, se le considerará, para los efectos del pago de la asignación especial, la última calificación que se le hubiere asignado.
