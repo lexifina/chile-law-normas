@@ -1,0 +1,1 @@
+Artículo 4º.- Las normas del artículo 5º sobre bonificación de estímulo por desempeño funcionario entrarán a regir a contar del 1 de enero de 1997, sobre la base de los resultados del proceso calificatorio correspondiente al año 1996.
