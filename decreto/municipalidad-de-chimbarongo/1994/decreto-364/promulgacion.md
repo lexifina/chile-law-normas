@@ -1,0 +1,1 @@
+Anótese y comuníquese, transcríbase a todos los departamentos municipales, publíquese en el Diario Oficial, cúmplase y archívese.- J. Osvaldo Maturana Correa, Alcalde.- Juan A. Pavez Donoso, Secretario Municipal (S).
