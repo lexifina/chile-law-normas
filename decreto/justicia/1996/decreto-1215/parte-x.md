@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Integral "Amul Dungo"", que podrá usar también el nombre de "O.N.G. Corporación "Amul Dungo"", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 18, con fecha 2 de julio de 1996, otorgado en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
