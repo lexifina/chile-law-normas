@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de Chile decide dar el más estricto y fiel cumplimiento a la resolución Nº1.176, de 24 de junio de 1998, del Consejo de Seguridad de la Organización de las Naciones Unidas, que decide que las disposiciones de los párrafos 11º y 13º de la resolución Nº 1.173 , entren en vigor sin nuevo aviso a las 00.00 horas del 1 de julio de 1998.
