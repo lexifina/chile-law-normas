@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Nelson Garrido Alvarez, Intendente de la I. Región Tarapacá.- Rosa Amelia Teoduloz Dell'Aquila, Secretaria Abogado.- Luis Hmto. Hernández Zapata, Secretario Municipal.
