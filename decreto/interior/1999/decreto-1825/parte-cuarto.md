@@ -1,0 +1,1 @@
+Artículo cuarto: Concédese, por gracia, a cada una de las siguientes personas: Fresia Ernestina Flores Cortez, RUT. 4.481.167-7; Rosa del Pilar Tomasa Mora Noguera, RUT. 4.229.772-0; Alfonso Aragón Morales, RUT. 346.622-4; una pensión equivalente al 50% de un ingreso mínimo mensual.
