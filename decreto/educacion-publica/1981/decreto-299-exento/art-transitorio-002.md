@@ -1,0 +1,2 @@
+Artículo 2°.- La exigencia de aprobación de planes y programas especiales para el segundo ciclo aludida en el artículo 4°, no será exigible durante el año 1982.
+Los establecimientos que en el año 1981 excepcionalmente aplicaron el presente plan de estudio en el 2° año medio, deberán presentar al Ministerio de Educación Pública para su aprobación, antes del 30 de Abril de 1982, los planes y programas correspondientes al 3er. año medio de la modalidad técnico-profesional.
