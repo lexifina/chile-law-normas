@@ -1,0 +1,1 @@
+Artículo cuarto: Los perros que circulen o se mantengan libremente, sin ninguna persona que los conduzca y sin cumplir con las exigencias anteriores, se considerarán vagos para todos los efectos de esta ordenanza, quedando expuestos a su captura y posterior eliminación.

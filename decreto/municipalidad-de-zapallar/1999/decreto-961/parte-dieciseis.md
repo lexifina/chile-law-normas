@@ -1,0 +1,2 @@
+Artículo dieciséis: Siempre que el animal porte identificación en su collar, que haga posible ubicar a su dueño, será obligatorio para los funcionarios o personas encargadas, dar aviso a éste para que proceda a su rescate, en el plazo que se le fije al efecto, que, en todo caso, tendrá una duración mínima de setenta y dos horas transcurridas, las cuales sin que aquél lo rescate, presumirá que consiente en su eliminación.
+De este aviso deberá dejarse constancia por el encargado, en el Libro Registro mencionado en el artículo seis.
