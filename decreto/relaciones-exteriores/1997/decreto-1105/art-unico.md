@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre Cooperación Humanitaria Internacional, suscrito entre el Gobierno de la República de Chile y el Comité Internacional de la Cruz Roja el 10 de noviembre de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
