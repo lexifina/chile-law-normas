@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a doña Matilde, doña Emilia, doña Mercedes i doña Teresa Fierro, hijas solteras de don Francisco Fierro Talavera, una pension de mil doscientos pesos anuales, de que gozarán conjuntamente i en conformidad a la lei de montepío militar.
