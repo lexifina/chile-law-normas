@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional V Región; Gobernación Provincial; Empresa de los Ferrocarriles del Estado; Departamento de Finanzas; Secretaría Municipal; Departamento de Obras Municipales; Secretaría Alcaldía. Publíquese un extracto en el Diario Oficial.- Archívese.- Gabriel Campos Medina, Alcalde.- Mario Molinet Sepúlveda, Secretario Municipal.
