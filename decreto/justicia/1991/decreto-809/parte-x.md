@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de la Mujer Trabajadora del Cobre de Chuquicamata"; con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 14 de diciembre de 1990 y 30 de abril de 1991, otorgadas ante el Notario Público de Calama, don José Miguel Sepúlveda García.
