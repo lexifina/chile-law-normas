@@ -1,0 +1,1 @@
+Prorróganse hasta el 06 de Julio de 1986, las sobretasas arancelarias que afectan a la importación de las mercancías que se clasifican en las posiciones arancelarias individualizadas en los Decretos de Hacienda N°s 601 y 611, publicados en el Diario Oficial de 12 de Julio de 1985.
