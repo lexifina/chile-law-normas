@@ -1,0 +1,4 @@
+CREA EN CARACTER DE PRUEBA PILOTO EL SERVICIO CARTA MULTIPLE INTERNACIONAL
+(Resolución)
+Núm. 1.286 exenta.- Santiago, septiembre 28 de 1998.- Vistos y Considerando, las Actas del XII Congreso de la Unión Postal Universal, celebrado en Seúl en 1994, y aprobado por decreto de Relaciones Exteriores Nº 2.062, de 1998, el DFL Nº 10, de 1981, de Telecomunicaciones, el acuerdo Nº 96/98 del H. Directorio de la Empresa de Correos de Chile, adoptado en la sesión Décima Séptima Extraordinaria, de 31 de agosto de 1998, que aprobó la creación, en carácter de prueba piloto, del Servicio Carta Múltiple Internacional y su sistema tarifario; la resolución Nº 520, de 1996, de la Contraloría General de la República; y, las facultades que me otorga la resolución Nº 332, de 1994, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
