@@ -1,0 +1,2 @@
+Artículo 25º Los elementos de publicidad y/o propaganda sobresalientes y/o con proyección deberán colocarse a una altura mínima de tres metros medidos entre el nivel de la acera y la parte inferior del elemento, debiendo conservar una distancia que medida entre el borde de la solera y la proyección vertical de la cara exterior del elemento sea como mínimo de 0.50 mts.
+Estos elementos deberán ceñirse a lo dispuesto en el artículo Nº 2.7.1. de la Ordenanza General de Urbanismo y Construcciones y a las normas de la Ordenanza Local del Plan Regulador de Rancagua.
