@@ -1,0 +1,1 @@
+Artículo final. Las disposiciones de la presente ley regirán desde la fecha de su publicación en el Diario Oficial y desde esa fecha quedarán derogadas todas las disposiciones que fueren contrarias a ellas.
