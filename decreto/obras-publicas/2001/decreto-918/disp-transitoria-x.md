@@ -1,0 +1,1 @@
+Artículo transitorio: Los contratistas cuyos contratos se hayan perfeccionado con anterioridad a la data del presente decreto, que se encuentren en vigor, podrán, dentro de los tres meses siguientes, optar por la aplicación del artículo 141 bis a sus respectivos contratos.
