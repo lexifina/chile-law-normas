@@ -1,0 +1,2 @@
+Segundo.- Declárase que los terrenos individualizados en el número anterior, pasarán a formar parte de la Reserva Forestal denominada "Lago Cochrane", creada por decreto supremo N° 327, de 1° de Junio de 1967, expedido por este Ministerio.
+En consecuencia, los nuevos terrenos declarados Reserva Forestal quedarán, igualmente, de acuerdo con la ley, bajo la tuición y administración de la Dirección de Agricultura y Pesca, facultades que ejercerá a través de su Departamento Forestal.
