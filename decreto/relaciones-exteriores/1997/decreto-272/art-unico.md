@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención sobre Seguridad Nuclear, suscrita en Viena, el 20 de septiembre de 1994; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
