@@ -1,0 +1,3 @@
+I.- Compleméntase el decreto supremo Nº 162 de 2003, del Ministerio de Hacienda, que otorga garantía del Estado a operaciones de crédito a contratar por la empresa "Metro Regional de Valparaíso S.A.", en los siguientes términos:
+Incorpórase a las condiciones financieras de los créditos autorizados en los números 1 y 2 del punto II, el siguiente texto, a continuación de la Comisión de Compromiso:
+Otros gastos: Asimismo, podrán convenirse otras obligaciones pecuniarias usuales para este tipo de operaciones en los mercados internacionales, incluidos intereses penales y el pago de los demás gastos que irroguen.
