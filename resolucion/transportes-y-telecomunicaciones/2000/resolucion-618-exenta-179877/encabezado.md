@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº 1 EXENTA, DE 1999
+(Resolución)
+Núm. 618 exenta.- Santiago, 29 de diciembre de 2000.- Vistos: Lo establecido en los artículos 5 y 43 de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo establecido en el artículo 55, letra a) de la ley Nº 18.834, sobre Estatuto Administrativo; el decreto ley Nº 1.028, de 1975, sobre atribuciones de los Subsecretarios de Estado; el decreto ley Nº 1.762, de 1977, que crea la Subsecretaría de Telecomunicaciones; la resolución Nº 520, de 1996, de la Contraloría General de la República; el decreto supremo Nº 556, de 1997, del Ministerio de Transportes y Telecomunicaciones, Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones; la resolución exenta Nº 1, de 1999, que faculta a los Jefes de División y de Departamento para firmar ''Por orden del Subsecretario de Telecomunicaciones'' y delega las facultades que in-dica, y
+Considerando: La necesidad de hacer más expeditos los procedimientos de tramitación de reclamos y de pago de viático:
+R e s u e l v o:
