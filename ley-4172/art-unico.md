@@ -1,0 +1,1 @@
+"Artículo único.- Apruébase el traspaso de la cantidad de un millón quinientos mil pesos ($ 1.500,000), del ítem 167, Capítulo IV, al ítem 26, Capítulo I, del Presupuesto de Obras Públicas vigente, traspaso que el Vice-Presidente de la República ha autorizado por decreto número 1,441, de 4 de Mayo en curso."
