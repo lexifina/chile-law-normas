@@ -1,0 +1,3 @@
+AUTORIZA EMISION, CONFECCION Y PUESTA EN CIRCULACION DEL SELLO POSTAL EXTRAORDINARIO Y ESPECIES FILATELICAS ''100 AÑOS ASOCIACION DE ASEGURADORES DE CHILE A.G.''
+Núm. 109 exenta.- Santiago, 14 de abril de 1999.- Vistos y considerando; el DFL Nº10, de 1981 de Telecomunicaciones, el decreto Interior Nº1.082 de 1971, la resolución exenta Nº586 de 1990 de esta entidad, la resolución Nº520 de 1996, de la Contraloría General de la República, la emisión postal extraordinaria alusiva a los ''100 Años Asociación de Aseguradores de Chile A.G.'', y en uso de las atribuciones que me confieren las resoluciones Nº233 de 1994 y Nº1.861 de 1995, de la Empresa de Correos de Chile, dicto la siguiente,
+R e s o l u c i ó n:
