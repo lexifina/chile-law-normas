@@ -1,0 +1,2 @@
+Artículo primero: Para calificar las películas que hayan sido rechazadas durante la vigencia del decreto Ley Nº 679, de 1974, el solicitante deberá acompañar copia de la producción cinematográfica correspondiente y dar cumplimiento a lo dispuesto en el artículo 20º de este Reglamento.
+El solicitante deberá aportar su identificación completa y respecto de la producción cinematográfica rechazada deberá acompañar los antecedentes señalados en el artículo 20º precedente.
