@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Caballero" al R.P. Eliseo Job Forgiarini, en reconocimiento al significativo aporte que ha realizado en la Educación Técnico Profesional chilena por más de treinta años.
