@@ -1,0 +1,1 @@
+1.- Cáncelase la autorización para desarrollar actividades en el país otorgada a la institución denominada "Iglesia Mesiánica Mundial, Sekai Kyusei Kyo, del Japón para América Latina", otorgada por decreto supremo Nº 585 del Ministerio de Justicia, de fecha 26 de mayo de 1993, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
