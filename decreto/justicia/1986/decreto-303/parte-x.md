@@ -1,0 +1,1 @@
+Desígnase a contar desde el 01 de junio de 1986 y por un nuevo período de tres años, al actual Presidente del Consejo de Defensa del Estado Abogado don Mauricio Flisfisch Elberg, para que continúe desempeñándose en dicho cargo por el lapso señalado.
