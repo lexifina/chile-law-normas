@@ -1,0 +1,1 @@
+Artículo 5º: El Alcalde, a través del Secretario Municipal, deberá proporcionar la documentación que se le solicite, salvo que concurra alguna de las causales que establece el presente reglamento, que permitan su negativa fundada.
