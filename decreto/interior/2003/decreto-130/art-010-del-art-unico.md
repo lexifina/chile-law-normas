@@ -1,0 +1,1 @@
+Artículo 10.- El indicador producto per cápita regional será calculado como el valor inverso del cuociente del Producto Interno Bruto (P.I.B.) por región, en millones de pesos, y el número de habitantes por región, aplicando los datos oficiales del Banco Central de Chile y del Instituto Nacional de Estadísticas, respectivamente.

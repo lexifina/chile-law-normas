@@ -1,0 +1,1 @@
+Artículo 26.- El indicador desembolsos efectivos del año anterior en relación con el marco presupuestario de ese año, será determinado considerando el porcentaje final de gasto efectivo respecto al presupuesto final, por región, del Fondo Nacional de Desarrollo Regional al 31 de diciembre del año precedente a su distribución.
