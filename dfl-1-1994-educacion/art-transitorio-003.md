@@ -1,0 +1,1 @@
+Artículo 3°: En el término de ciento veinte días contados desde la fecha de vigencia del presente Estatuto, deberán quedar constituidos todos los cuerpos colegiados y autoridades unipersonales que en él se establecen.

@@ -1,0 +1,1 @@
+Artículo 4°: Durante los tres primeros años de vigencia de este Estatuto, los Directores de Departamentos Académicos podrán ser elegidos de entre los académicos pertenecientes a las tres más altas jerarquías.
