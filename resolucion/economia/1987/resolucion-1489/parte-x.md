@@ -1,4 +1,0 @@
-Por resolución Nº 1.489 de 18 de Diciembre de 1987, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Héctor Arce Cerda, R.U.T. Nº 1.617.929-9, domiciliado en Portales Nº 800, Coquimbo, para instalar y operar un establecimiento de cultivo de salmón plateado y trucha arcoiris, en un sector denominado "Eucaliptus de Cochiguaz", Comuna de Paihuano, Provincia de Elqui, IV Región, cuyas coordenadas geográficas son las siguientes:
-Lat. 70º 29' 09,000" S.
-Long. 30º 05' 09,00"W.
-Los recursos deberán provenir de pisciculturas autorizadas del país o importados previa autorización de esta Subsecretaría. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
