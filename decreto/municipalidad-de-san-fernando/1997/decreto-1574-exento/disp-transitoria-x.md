@@ -1,0 +1,1 @@
+Artículo transitorio: La presente Ordenanza Local de Derechos Municipales, comienza a regir a contar del 1 de enero de 1998 y desde esa fecha queda sin efecto la Ordenanza Local de Derechos Municipales, aprobada mediante Decreto exento Nº 142, de fecha 11 de febrero de 1994.
