@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional del Biobío y comuníquese.- Eduardo Ibáñez Tillería, Presidente Consejo Regional de Desarrollo, Región del Biobío.- Mauricio García Larenas, Secretario Ejecutivo Consejo Regional de Desarrollo, Región del Biobío.
