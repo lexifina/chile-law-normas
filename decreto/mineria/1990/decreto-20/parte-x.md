@@ -1,0 +1,1 @@
+1.- Acéptase a contar desde el 11 de marzo de 1990, la renuncia presentada por el Sr. Patricio Jarpa Yáñez, al cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, en la que fue designado por decreto supremo No. 12 de 31 de enero de 1986.
