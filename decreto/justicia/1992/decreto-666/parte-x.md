@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Funcionarios de Planta de la Ilustre Municipalidad de Talcahuano", con domicilio en la Provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 27 de Marzo y 21 de Junio de 1991 y 21 de Abril de 1992, otorgadas ante el Notario Público de Talcahuano, don Ernesto Valenzuela Norambuena.
