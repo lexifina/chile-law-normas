@@ -1,0 +1,2 @@
+ESTATUTO INSTITUTO PROFESIONAL DENOMINADO "ACADEMIA SUPERIOR DE CIENCIAS PEDAGOGICAS DE VALPARAISO" D.F.L. N° 164.- Santiago, 11 de Diciembre de 1981.- Teniendo presente la proposición formulada por la señorita Rectora de la Academia Superior de Ciencias Pedagógicas de Valparaíso y visto lo dispuesto en el decreto ley N° 3.541, de 1980, el D.F.L. N° 5 de 1981 y el D.F.L. N° 13 de 1981.
+Decreto con fuerza de ley:
