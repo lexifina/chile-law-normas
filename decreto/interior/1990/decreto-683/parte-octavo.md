@@ -1,0 +1,1 @@
+Artículo octavo: Corresponderá al Presidente de la República, disponer las medidas que estime pertinente en relación con las proposiciones que le formule el Consejo, a través de la Secretaría Ejecutiva.
