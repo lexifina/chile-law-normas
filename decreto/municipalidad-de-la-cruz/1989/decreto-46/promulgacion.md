@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese al Departamento de Obras Municipales, Juzgado de Policía Local de La Cruz, Departamento Legal, Tesorería Municipal, a quienes corresponda, regístrese y archívese.- Sergio Rojas Bustamante, Alcalde.- Manuel Araya Castillo, Secretario Municipal (S).
