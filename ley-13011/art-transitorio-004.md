@@ -1,0 +1,1 @@
+Artículo 4.o Deróganse las disposiciones del decreto N.o 5,196, del Ministerio de Educación, de fecha 21 de Julio de 1953, publicado en el "Diario Oficial" de 24 Agosto de 1953, que refundió en un solo texto las leyes N.o 5,102, de 15 de Abril de 1932; N.o 9,583, de 23 de Marzo de 1950, y N.o 11,139, de 31 de Diciembre de 1952.
