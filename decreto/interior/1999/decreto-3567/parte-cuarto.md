@@ -1,0 +1,1 @@
+Artículo cuarto: Concédese por gracia, a cada una de las siguientes personas: Mercedes Avila Cuevas, RUT 4.592.323-1; José Manuel Guerrero Schenk, RUT 3.102.781-0; Laura Monsalve Carvajal, RUT 4.428.982-2; María Irma Molina Quezada, RUT 3.426.137-7, una pensión equivalente al 50% de un ingreso mínimo mensual.
