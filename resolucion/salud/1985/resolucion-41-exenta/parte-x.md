@@ -1,8 +1,0 @@
-1°.- Las Farmacias del territorio nacional, remitirán al Servicio de Salud respectivo los días Lunes de cada semana o el día siguiente hábil si éste fuere feriado, el original de las recetas cheques despachadas en la semana inmediatamente precedente.
-2°.- La remisión de las recetas cheques referidas, se harán mediante nómina por producto. Esta nómina tendrá el siguiente formato:
-(VER TABLA EN EL D.O. DEL 23.02.1985)
-3°.- El movimiento semanal de las recetas cheques, fondo amarillo, se hará separadamente en la misma forma señalada en el número anterior.
-4°.- El responsable de la confección y remisión de la nómina ser el Director Técnico de la Farmacia.
-5°.- Las Farmacias que se encuentren en localidades o puntos aislados de la sede del Servicio de Salud que no cuenten con medios de transporte regulares y permanentes, deberán cumplir con la obligación señalada en el punto 2° entregando las respectivas nóminas en el Hospital o Consultorio que le indicar el Director del Servicio de Salud, a solicitud escrita del Director Técnico y del propietario de la Farmacia.
-6°.- El Servicio de Salud recepcionará las nóminas, verificará que los originales de las recetas cheques coincidan con la información que aparece en las nóminas. Si no existen objeciones, se procederá a firmar el original y devolverá la copia a la Farmacia.
-7°.- La presente resolución entrará en vigencia el 01 de Abril de 1985, conjuntamente con los decretos supremos N°s. 364 y 365, ambos de 26 de Noviembre de 1984, de esta Secretaría de Estado, que modifican los reglamentos de Estupefacientes y Productos Psicotrópicos, respectivamente.
