@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- El personal que fue trasladado, a contar del 1° de agosto de 1966, y que no ha percibido reembolso de sus pasajes y fletes que contempla el artículo 47° de este reglamento, podrá impetrar estos beneficios dentro del plazo de 90 días contados desde la publicación del presente decreto.
