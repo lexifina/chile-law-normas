@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Las Damas de Blanco", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 25 de noviembre de 1983, 28 de diciembre de 1984 y 21 de junio de 1985, otorgadas ante los Notarios Públicos de Santiago, don Demetrio Gutiérrez López, don Fernando Pimentel Díaz, Interino en la Notaría del anterior y don Eduardo Pinto Peralta, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
