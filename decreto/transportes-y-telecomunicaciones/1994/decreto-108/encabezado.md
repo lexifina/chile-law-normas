@@ -1,0 +1,7 @@
+OTORGA CONCESION DE RADIODIFUSION SONORA
+Santiago, 10 de Marzo de 1994.- Con esta fecha se ha decretado lo que sigue:
+Núm. 108.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 34.895 DE 21 DE JUNIO |
+| DE 1994, PAGINAS 5 Y 6. |
+|_____________________________________________________|
