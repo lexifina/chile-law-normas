@@ -1,0 +1,6 @@
+AUTORIZA CAMBIO DE SUJETO DE DERECHO DEL IVA, EN LAS VENTAS DE PRODUCTOS SILVESTRES, A ELENA DEL C. VELOSO PINCHEIRA
+Concepción, 31 de Marzo de 1994.- Hoy se ha resuelto lo que sigue:
+Núm. 1.816.- Vistos: El escrito de fecha 25-01-94, presentado por doña Elena del C. Veloso Pincheira, con domicilio en Villagrán con Costanera, comuna de Los Angeles, mediante el cual pide que se le autorice el cambio de sujeto de derecho del Impuesto al Valor Agregado, en las adquisiciones de productos silvestres, tales como Hojas de Mora, Tilo, Boldo, Fruto de Mora, Rosa Mosqueta y otros, en conformidad con lo establecido en el dispositivo N° 3 de la Resolución N° Ex.- 4.840, publicada en el D.O. de 28-08-93, para el período comprendido entre el 01.09.93 al 31.08.94.
+Con lo relacionado, y Considerando: Que, en el presente caso los argumentos, fundamentos y antecedentes proporcionados por la ocurrente, han sido estimados atendibles por esta Dirección Regional.
+Vistos, además, el Informe N° 41-6, de 25-02-94, del Depto. Regional de Fiscalización las disposiciones legales reglamentarias e instrucciones impartidas por el Servicio en Circular N° 45-93, la facultad delegada en el dispositivo 5° de la Resolución N° 4.840, de 1993, de la Dirección Nacional y lo establecido en el Art. 6°, letra B), N° 5 del Código Tributario.
+Se resuelve:
