@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTE A LA UNIVERSIDAD DE ANTOFAGASTA
+Núm. 632 exento.- Santiago, 02 de Diciembre de 1993.-
+Considerando: Que, las autoridades de la Universidad de Antofagasta, requieren disponer en forma permanente de vehículos motorizados que les permita desempeñarse segura y oportunamente en las diversas y múltiples funciones docentes, administrativas, de extensión, difusión e investigación; y,
+Visto: Lo dispuesto en el decreto Ley N° 799, de 1974; decreto con fuerza de ley N° 12-2345 de 1979; dictamen N° 36.835 de la Contraloría General de la República; artículo 14° de la ley N° 18.267; Decreto Supremo de Interior N° 1407, de 1991; ORD. N° 396 de 1993 del Rector de la Universidad de Antofagasta; Resolución N° 55, de 1992 de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
