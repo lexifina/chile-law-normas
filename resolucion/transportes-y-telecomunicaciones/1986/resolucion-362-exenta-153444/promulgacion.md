@@ -1,0 +1,1 @@
+- Eliecer Aedo Rivera, Secretario Regional Ministerial Transportes y Telecomunicaciones 1a Región Tarapacá.
