@@ -1,0 +1,2 @@
+Artículo primero: Autorízase, según lo dispuesto por el artículo 7º del decreto ley Nº 1.939, de 1977, modificado por la ley Nº 19.256, que regula la adquisición de derechos sobre inmuebles situados en zonas fronterizas, al ciudadano argentino Alejandro Mario Ceccarelli, cédula de identidad para extranjeros Nº 14.497.084-5, para adquirir por compra para sí, los inmuebles que se indican a continuación:
+VER D.O. 06.02.1999
