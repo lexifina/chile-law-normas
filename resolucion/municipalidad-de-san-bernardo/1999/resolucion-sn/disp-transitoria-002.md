@@ -1,0 +1,1 @@
+Artículo segundo: Al día hábil siguiente a la publicación del presente reglamento, el secretario municipal procederá a abrir el registro para la inscripción de las organizaciones que participarán en las elecciones de los miembros del Cesco. Dicho registro permanecerá abierto por un plazo de 40 días.
