@@ -21,6 +21,8 @@ Socompa o San Pedro de Atacama
 - Puerto de Ventanas con Los Andes
 - Los Andes con Arica
 - Los Andes con Valparaíso o San Antonio
+- Valparaíso con Paso Pino Hachado.
+- San Antonio con Paso Pino Hachado.
 - Osorno con Paso Cardenal Samoré y Arica
 - Puerto Montt con Paso Pérez Rosales
 - Puerto Montt con Paso Cardenal Samoré
@@ -41,7 +43,9 @@ San Antonio con Aeropuerto Arturo Merino Benítez.
 Metropolitana con Arica.
 Metropolitana con Los Andes.
 Metropolitana con Talcahuano.
+Metropolitana con Paso Pino Hachado.
 Metropolitana con Osorno.
+Talcahuano con Paso Pino Hachado.
 Paso Huahum con Puerto Corral.
 Osorno con Valparaíso.
 Osorno con San Antonio.
