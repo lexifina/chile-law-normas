@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Comunidad Hospital del Profesor'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.325 de fecha 28 de julio de 1997 y escritura pública otorgada con fecha 9 de diciembre de 1998, ambos en la Notaría Pública de Santiago, de don Félix Jara Cadot.
