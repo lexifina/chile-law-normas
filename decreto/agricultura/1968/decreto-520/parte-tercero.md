@@ -1,0 +1,1 @@
+Tercero.- La División Forestal del Servicio Agrícola y Ganadero deberá archivar en su Departamento del Patrimonio Forestal, la copia reducida del plano topográfico de la isla de Pascua, escala 1: 25000 que se acompaña, levantado por el Servicio Aerofotogramétrico de la Fuerza Aérea de Chile. Este plano deberá tenerse como oficial del Parque Nacional de Turismo "Isla de Pascua".
