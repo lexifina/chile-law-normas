@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 1º de septiembre de 1997, la renuncia voluntaria presentada por don Carlos Enrique Gómez Cárdenas (Rut. 8.763.337-3), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Magallanes y Antártica Chilena (Punta Arenas).
+2º Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
