@@ -1,0 +1,1 @@
+Artículo 11. Facúltase al Presidente de la República para refundir en un solo texto las disposiciones del Código del Trabajo y las de la presente ley, y para fijar la numeración correlativa de los artículos del texto definitivo, al cual se le dará número de ley.
