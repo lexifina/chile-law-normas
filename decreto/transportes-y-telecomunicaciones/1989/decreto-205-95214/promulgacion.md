@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Carlos Silva Echiburu, Ministro de Transportes y Telecomunicaciones.- Pedro Larrondo Jara, Almirante, Ministro de Economía, Fomento y Reconstrucción. Lo que transcribo para su conocimiento.- Patricia Muñoz Villela, Jefe Depto. Administrativo.
