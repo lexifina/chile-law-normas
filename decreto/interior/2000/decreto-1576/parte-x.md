@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 11 de marzo de 2000, como Director de Seguridad Pública e Informaciones, grado 1º-C de la EUR, del Escalafón de la Dirección de Seguridad Pública e Informaciones, al Abogado don Gustavo Adolfo Villalobos Sepúlveda (5.546.048-5).
+2.- Por razones impostergables de buen servicio, el señor Villalobos Sepúlveda debió por razones impostergables de buen servicio, asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Los antecedentes personales de la citada persona se encuentran registrados en la Contraloría General de la República.
