@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- No obstante lo establecido en el artículo precedente, para el proceso de calificaciones correspondiente al período 1º de septiembre de 1997 hasta el 31 de agosto de 1998, será aplicable la frase final del inciso primero y el inciso segundo del artículo 4º; y el inciso segundo del artículo 14.
