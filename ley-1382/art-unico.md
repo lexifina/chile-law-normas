@@ -1,0 +1,1 @@
+Artículo único.- Se concede una subvencion estraordinaria de diez mil pesos a la Sociedad Agrícola del Sur para la realizacion de una Esposicion Agrícola que deberá llevarse a efecto en el mes de diciembre próximo.
