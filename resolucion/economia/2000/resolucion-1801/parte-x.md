@@ -1,0 +1,1 @@
+Por resolución Nº 1.801, de 14 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110547, presentada por PRODUCTOS MARINOS MARDIM LIMITADA, para instalar y operar el centro de cultivo ubicado en Canal Pérez Norte, Isla Valverde, comuna de Cisnes, provincia de Aysén, XI Región.
