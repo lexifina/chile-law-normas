@@ -1,0 +1,3 @@
+Artículo único: Apruébanse los siguientes Acuerdos suscritos por los Gobiernos de la República de Chile, de la República Argentina, de la República de Bolivia, de la República Federativa del Brasil, de la República de Colombia, de la República del Ecuador, de la República del Paraguay, de la República del Perú, de la República Oriental del Uruguay y de la República de Venezuela.
+1. Acuerdo para la Promoción Turística de América del Sur y su anexo, que establece el Estatuto de la Comisión de Turismo de América del Sur, adoptado en Montevideo el 30 de agosto de 1990, y
+2. Protocolo que modifica dicho Acuerdo y el Estatuto de la Comisión de Turismo de América del Sur, adoptado en Montevideo el 26 de septiembre de 1991.
