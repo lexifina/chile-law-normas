@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese en extracto en el Diario Oficial.- Fernando Velásquez Brzovic, Secretario Regional Ministerial (S) Vivienda y Urbanismo, IV Región - Coquimbo.- Pablo Saleh Halabi, Ministro de fe.
