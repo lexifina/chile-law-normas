@@ -1,0 +1,3 @@
+1.- Autorízase a los Administradores de cada uno de los puertos administrados por la Empresa Portuaria de Chile, para cobrar por concepto de Transferencia de Carga, cualquiera sea la modalidad en que ésta se realice, una tarifa rebajada hasta un máximo equivalente al 50% de la respectiva tarifa para cada una de las fases comprendidas en las operaciones de transbordo de carga, cuando dichas fases, descargue y cargue, se realicen en una secuencia operativa continua.
+2.- El Administrador del Puerto, por resolución fundada, determinará el monto de la tarifa especial, individualizando debidamente las cargas afectas a ella.
+3.- Las disposiciones de la presente Resolución comenzarán a regir a contar del día siguiente al de su publicación en el Diario Oficial.
