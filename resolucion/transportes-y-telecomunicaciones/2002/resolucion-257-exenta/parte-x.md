@@ -73,13 +73,6 @@ Froilán Roa Departamental 10:00
 EJE OSSANDON
 Carlos N-S Valenzuela Av. Larraín 17:00-
 Ossandón Puelma 21:00
-EJE EL CERRO - PUENTE EL CERRO
-Av. El Cerro N-S Av. Los Av. Sta. María 07:30-
-Conquistadores 10:00
-Av. El Cerro S-N Av. Los Av. Sta. María 17:00-
-Conquistadores 21:00
-Puente S-N Av. Santa Av. Costanera 17:00-
-El Cerro María Andrés Bello 21:00
 EJE SANCHEZ FONTECILLA - TOBALABA
 Sánchez S-N Alejandro Av. Quilín 07:00-
 Fontecilla Sepúlveda 09:30
