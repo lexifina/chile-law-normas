@@ -1,0 +1,1 @@
+Artículo 3º: Las instituciones subvencionadas sólo podrán destinar ésta a financiar los programas, proyectos u objetivos específicos aprobados por la municipalidad, no pudiendo destinarla a fines distintos.
