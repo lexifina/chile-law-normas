@@ -1,0 +1,2 @@
+ACUERDO DE CLASIFICACION DE INSTRUMENTOS FINANCIEROS DE OFERTA PUBLICA ADOPTADO POR LA COMISION CLASIFICADORA DE RIESGO
+Vistos: Lo dispuesto en el Decreto Ley No. 3.500, de 1980, en las Leyes N°s. 18.398, 18.420, y en los Decretos Supremos N°s. 31, 35 y 63, de 1985, 54 y 74 de 1986, y 19 de 1987, del Ministerio del Trabajo y Previsión Social, La Comisión Clasificadora de Riesgo acordó, en la Septuagésima sesión ordinaria, lo siguiente:
