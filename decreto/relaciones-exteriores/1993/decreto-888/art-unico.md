@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo entre el Gobierno de la República de Chile y la Organización Internacional para las Migraciones relativo al Funcionamiento, Privilegios e Inmunidades de esta Organización en Chile, suscrito en Santiago el 15 de Enero de 1991.
