@@ -15,35 +15,46 @@ instrucciones de esta resolución.
 legible, destacada y que se encuentre
 permanentemente visible.
 2. Rótulo.
-2.1 El rótulo, que deberá incorporarse en todo
-tipo de cilindros de gas licuado de petróleo
-(5, 11, 15, 33 y 45), deberá estar dispuesto
-en el casquete superior del cilindro,
-inmediatamente debajo de sus asas, separado
-de ellas por a lo menos 2 centímetros o,
-alternativamente, en el manto del cilindro.
+2.1 El rótulo, que debe incorporarse a todos los
+tipos de cilindros de gas licuado de
+petróleo, deberá estar dispuesto,
+alternativamente, en el exterior o en
+el interior de sus asas. En el caso
+particular de cilindros de 5 kg y aquellos
+de 11 y 15 kg que posean doble asa, el rótulo
+deberá estar dispuesto en el exterior de
+ellas. Tal como se muestra en la tabla
+siguiente:
+Tipo de Cilindro 5 kg 11 y 15 kg 33 y 45 kg
+Si posee Rótulo Rótulo No
+Doble Asa Externo Externo corresponde
+Si posee No Rótulo
+Asa Continua corresponde Externo o Rótulo
+Interno Externo
+o Interno
+Como criterio general utilizado para definir la ubicación de los rótulos, se aceptará aquella posición que otorgue al usuario la mayor visibilidad de estas advertencias, según las indicaciones establecidas en el cuadro precedente.
 2.2 El rótulo se referirá al uso adecuado del
 cilindro y de su contenido, en términos de
 permitir al usuario imponerse de los
 principales riesgos asociados a la operación
 de los cilindros de GLP. Su texto deberá
 incluir, al menos, las siguientes menciones:
-* Verifique que sello y anillo de goma de la
+. Verifique que sello y anillo de goma de la
 válvula estén intactos. No retirar el sello
 con elementos metálicos.
-* Asegúrese que el regulador esté bien
+. Asegúrese que el regulador esté bien
 conectado y no haya olor a gas.
-* Mantener en posición vertical, en lugar
+. Mantener en posición vertical, en lugar
 ventilado y nunca en subterráneos ni sótanos.
-* En caso de accidente no manipular ni
+. En caso de accidente no manipular ni
 intervenir.
-* No apto para ser utilizado en calefones. (1)
-* No apto para ser utilizado en calefones de
+. No apto para ser utilizado en calefones. (1)
+. No apto para ser utilizado en calefones de
 más de 5 litros. (2)
-* No apto para ser utilizado en calefones de
+. No apto para ser utilizado en calefones de
 más de 10 litros. (3)
-* Emergencias o consultas llame al XXXXXXXXX.
-* SUPERINTENDENCIA DE ELECTRICIDAD Y
+. Emergencias o consultas llame al XXXXXXXXX.
+. SUPERINTENDENCIA DE ELECTRICIDAD Y
 COMBUSTIBLES-SEC.
 NOTA (1): Usar en cilindros de 5 kilos.
 NOTA (2): Usar en cilindros de 11 kilos.
@@ -86,7 +97,7 @@ adjunto.
 1. Cilindros nuevos y reinspeccionados.
 Todos los cilindros de gas licuado de petróleo nuevos o reinspeccionados que diariamente ingresen al proceso de envasado deberán incorporar el rótulo con las características que se han señalado, a contar de la entrada en vigencia de la presente resolución.
 2. Cilindros en uso.
-Los cilindros de gas licuado de petróleo en uso, que no sean sometidos a reinspección, deberán incorporar el rótulo con las características que se han señalado a la totalidad de los cilindros de propiedad de la compañía distribuidora en un plazo no superior a tres años, contado desde la entrada en vigencia de la presente resolución, según el siguiente cronograma:
+Los cilindros de gas licuado de petróleo en uso, que no sean sometidos a reinspección, deberán incorporar el rótulo con las características que se han señalado a la totalidad de los cilindros de propiedad de la compañía distribuidora en un plazo no superior a cuatro años, contado desde la entrada en vigencia de la presente resolución, según el siguiente cronograma:
 2.1 Durante el primer año, a lo menos el 25% del
 total de cilindros de gas licuado, no
 rotulados que sean recargados diariamente en
