@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.664, de 21.11.84 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza Hugo Zepeda Rivera para servicio de taxi colectivo no urbano dentro del territorio nacional.
