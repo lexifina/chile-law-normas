@@ -1,0 +1,1 @@
+Artículo 10: Antejardines. En las nuevas calles y nuevos pasajes los antejardines mínimo serán de 3.00 m. y 2.00 m. respectivamente. En calles y pasajes existentes los antejardines serán los indicados en el art. 18.

@@ -1,0 +1,1 @@
+Artículo 1: Las disposiciones de la presente Ordenanza, contiene las normas referentes a zonificación, usos de suelo, condiciones de subdivisión predial, edificación, de urbanización y vialidad; las que regirán dentro del rea territorial del Seccional graficada en el plano S.S.R.R. 88/01 en adelante el plano y complementa la información gráfica contenida en él.
