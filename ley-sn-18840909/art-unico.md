@@ -1,0 +1,1 @@
+"Artículo único. La elección de miembros del Senado i de la Cámara de Diputados que, según el artículo 57 de la Constitucion, deben formar parte de la Comision Conservadora, se hará por voto acumulativo".
