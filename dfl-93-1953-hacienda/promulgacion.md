@@ -1,0 +1,1 @@
+Refréndese, tómese razón, comuníquese, publíquese en el "Diario Oficial" e insértese en la Recopilación de Leyes y Reglamentos de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Juan Gómez M.- Juan B. Rossetti.
