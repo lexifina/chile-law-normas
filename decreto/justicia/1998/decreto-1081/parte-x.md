@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Christian Outreach Centre'', con domicilio en la provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de julio de 1997 y 5 de agosto de 1998, otorgadas ante los Notarios Públicos de Victoria, doña María Luisa Vergara Muñoz, suplente de don Federico Antonio Oyarce Birchmeier, y ante este último, respectivamente.
