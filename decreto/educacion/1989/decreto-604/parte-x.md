@@ -1,0 +1,2 @@
+1.- Prorrógase, por un nuevo período de dos años, el nombramiento de don Juan Pablo Donoso Gumucio, como representante del Consejo de Rectores ante el H. Consejo de Calificación Cinematográfica.
+2.- Nómbrase, a contar desde esta fecha y por un período de dos años, a don Humberto Zacarelli Sichel, como representante del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica.
