@@ -1,0 +1,6 @@
+Por Resolución No. 457 de 09 de Marzo de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Juan Guillermo Fernández Letelier, R.U.T. No. 6.537.350-5, domiciliado en Isla Huar, Sector Alfaro, Dirección Postal Casilla No. 727, Correo de Puerto Montt, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Isla Huar en el sector Alfaro, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 161.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2135 y la Carta del Instituto Hidrográfico de la Armada No. 704:
+Vértice A Latitud 41°39'55,00"S Longitud 72°59'40,00"W
+Vértice B Latitud 41°39'44,00"S Longitud 72°59'43,00"W
+Vértice C Latitud 41°39'35,00"S Longitud 72°59'38,00"W
+Vértice D Latitud 41°39'46,00"S Longitud 72°59'23,00"W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
