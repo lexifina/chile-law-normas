@@ -1,0 +1,2 @@
+Las pensiones de los regímenes previsionales a que se refieren los artículos 14 del decreto ley N° 2.448 y 2° del decreto ley N° 2.547, ambos de 1979, deberán ajustarse a contar del 1° de diciembre de 1993, en el siguiente porcentaje: 12,09%.
+El porcentaje de reajuste fijado en el inciso anterior, en lo que respecta a las pensiones afectas al sistema del artículo 2° del decreto ley N° 2.547, de 1979, deberá otorgarse con sujeción a lo establecido en la Ley N° 18.694.
