@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a Hugo Alfaro Tapia, Oscar González Galleguillos y Hernán Páez Cerda, por los delitos de malversación de caudales públicos o de fraude en perjuicio de la Municipalidad de Chañaral en que pudieran haber incurrido en su calidad de Regidores de ese Municipio, con ocasión de la celebración de Fiestas Patrias en el año 1963.".
