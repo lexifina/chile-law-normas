@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Marisol Aravena Puelma, Ministra del Trabajo y Previsión Social Subrogante.- Jaime Estévez Valencia, Ministro del Interior Subrogante.- Mario Marcell Cullell, Ministro de Hacienda Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marisol Aravena Puelma, Subsecretaria de Previsión Social.
