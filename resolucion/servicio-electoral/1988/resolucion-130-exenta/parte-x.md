@@ -1,0 +1,3 @@
+1°.- Créase a partir del día 15 de Marzo de 1988, en la Comuna de Paine, localidad Champa, una Junta Inscriptora Mixta que tendrá como territorio jurisdiccional el que se establece en el número segundo.
+2.°.- En mérito a lo resuelto, en la Comuna de Paine funcionarán dos Juntas Inscriptoras, en las jurisdicciones que se indican.
+Una en Paine con jurisdicción en todo el territorio comunal excepto sobre el sector correspondiente a la Junta Inscriptora Champa; y una en Champa con jurisdicción sobre el sector de la comuna situada al Sur del Estero Paine y al Poniente de la línea recta imaginaria trazada entre la confluencia del Estero Cardonal con el Estero Paine y la cumbre del Cerro Challay en el deslinde con la Región del Libertador General Bernardo O'Higgins.
