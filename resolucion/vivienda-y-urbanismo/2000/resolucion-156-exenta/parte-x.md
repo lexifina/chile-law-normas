@@ -22,7 +22,7 @@ f) Respecto de los hijos mayores de 18 años, deberán presentarse los correspon
 Comuna de Punta Arenas
 OFERTA 1
 PROGRAMA DE VIVIENDA BASICA NORMAL DS 62/84
-Nº de viviendas : 67.
+Nº de viviendas : 57.
 Modalidad : Serviu.
 Alternativa de postulación : Individual o grupal.
 Valor de la vivienda : 400 UF.
@@ -97,7 +97,8 @@ sector II.
 Tipo de vivienda : Pareada simple, 1 piso.
 Superficie : 41,32 m².
 OFERTA 2
-PROGRAMA DE VIVIENDA BASICA PARA LA ATENCION A LA DISCAPACIDAD EN SILLA DE RUEDAS DS 62/84
+PROGRAMA DE VIVIENDA BASICA PARA LA ATENCION A LA
+DISCAPACIDAD EN SILLA DE RUEDAS DS 62/84
 Nº de viviendas : 2.
 Modalidad : Serviu.
 Alternativa de postulación : Individual.
