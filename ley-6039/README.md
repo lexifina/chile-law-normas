@@ -1,0 +1,6 @@
+# Ley 6.039: EXONERA DEL IMPUESTO ESTABLECIDO EN LA LETRA C) DEL ARTICULO 5° DEL DECRETO N° 17, DE 2 DE FEBRERO DE 1932, EXPEDIDO POR EL MINISTERIO DE AGRICULTURA, QUE FIJO TEXTO DEFINITIVO DE LA LEY 4,912, DE 18 DE DICIEMBRE DE 1930, QUE CREO LA JUNTA DE EXPORTACION AGRICOLA, LA INTERNACION DE OVEJUNOS Y VACUNOS MACHOS Y HEMBRAS Y FIJA LA EDAD PARA EL BENEFICIO DE ESTAS, Y DE DERECHOS ADUANEROS POR 3 AñOS, A LOS OVEJUNOS; AGREGA LETRA F) AL ARTICULO 2° DEL CITADO DECRETO 17.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25275&idVersion=1937-02-20>
+- Date: 1937-02-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de febrero de 1937 (1937-02-20); publicada en el Diario Oficial el 19 de febrero de 1937)
+- Text layer: html
+- Units: full text (no article headings found)
