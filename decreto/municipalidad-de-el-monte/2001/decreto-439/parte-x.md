@@ -1,0 +1,1 @@
+Modifícase el artículo 10 en la ordenanza local de El Monte sobre Derechos Municipales en el sentido que el control de las nuevas licencias de conducir clase A1 - A2 - A3 - A4 y A5 tendrán una duración de 4 años según lo establecido por la ley Nº 19.495 y se cancelarán un 35% de UTM por la obtención de estas nuevas licencias.
