@@ -1,0 +1,1 @@
+Artículo 2.- Libérase a la Empresa Portuaria de Chile de la obligación impuesta por el artículo 17° de la ley número 14.514, de reintegrar en arcas fiscales durante el año 1961 la suma de dos millones de escudos, la que se considerará como aporte fiscal a dicha Empresa.
