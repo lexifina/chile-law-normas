@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede un suplemento de veinticuatro mil pesos ($ 24,000) al ítem 55, de la partida 3.a del presupuesto del Ministerio del Interior, para publicaciones de las actas de las sesiones del Congreso desde su oríjen hasta el año 1846.
