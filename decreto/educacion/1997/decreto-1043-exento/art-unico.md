@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica calle Viña del Mar, de la comuna de Providencia, provincia de Santiago, Región Metropolitana, cuyos límites constan en el plano adjunto, el cual forma parte del presente decreto.
