@@ -1,0 +1,1 @@
+Artículo... Las pensiones de jubilación y de montepío del personal del Congreso Nacional se reajustarán, en todo caso, en conformidad con lo dispuesto en el artículo 6.o de la ley N.o 8,040, modificado por el artículo 49 de la le N.o 9,311.
