@@ -1,4 +1,5 @@
-APRUEBA NORMAS PARA EJECUCION DE PROGRAMAS DE FORMACION CONTINUA PARA PROFESIONALES DE LA EDUCACION
+APRUEBA NORMAS PARA EJECUCION DE PROGRAMAS DE FORMACION
+CONTINUA PARA PROFESIONALES DE LA EDUCACION
 Núm. 97.- Santiago, 21 de febrero de 2003.- Considerando:
 Que, es un deber del Estado y del Ministerio de Educación fomentar el desarrollo de la educación en todos sus niveles;
 Que, para tal objeto se han implementado acciones y programas específicos de perfeccionamiento para los profesionales de la educación que se desempeñan en los distintos establecimientos educacionales de todos los niveles educativos;
