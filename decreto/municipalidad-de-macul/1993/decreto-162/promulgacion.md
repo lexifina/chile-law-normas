@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase el presente Decreto a todas las Unidades Municipales, al Juzgado de Policía Local y a la Intendencia Región Metropolitana.- Sergio Puyol Carreño, Alcalde.- Sonia Pérez Sepúlveda, Secretario Municipal.
