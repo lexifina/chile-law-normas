@@ -1,0 +1,3 @@
+ARREGLO DE LAS MILICIAS DE CABALLERIA
+Santiago, Febrero 5 de 1824.
+Observándose como del primer interes proceder en las actuales circunstancias al arreglo de los rejimientos de caballería de milicias, que se hallan en el mayor abandono y desorganizacion, no es posible esperar por mas tiempo el reglamento que la comision militar presentó al Congreso, y que debe sancionar el Senado; pues cualquiera demora podrá ocasionar irreparables males a la Nacion; a mas de que cuando llegue a publicarse sera menos dificil ejecutarlo, si desde ahora se arreglan éstos cuerpos en términos que puedan recibir cualquiera nueva forma, y servir en el entretanto en un caso urjente; por tanto, el Gobierno decreta:
