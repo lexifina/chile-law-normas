@@ -1,1 +1,0 @@
-Artículo 305.- El andamio debe mantenerse en perfectas condiciones de estabilidad y de conservación durante todo el tiempo de ejecución de la obra y dispuesto de modo que se eviten molestias y perjuicios a los transeúntes y propiedades vecinas.

@@ -1,1 +1,0 @@
-Artículo 49.- Corresponde a la Dirección de Obras Municipales inspeccionar las construcciones particulares que se ejecutan dentro del territorio de su jurisdicción y comprobar el destino que se dé a los edificios y a sus distintas dependencias.
