@@ -1,0 +1,1 @@
+Anótese, transcríbase a las distintas reparticiones municipales, infórmese al Sr. Intendente Región del Bío Bío, publíquese en el Diario Oficial de la República y en su oportunidad archívese.- José Manuel Ramírez Rojas, Alcalde.- Jorge Chamorro Rodríguez, Secretario Municipal.
