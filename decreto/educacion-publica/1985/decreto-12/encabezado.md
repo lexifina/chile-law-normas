@@ -1,0 +1,3 @@
+DESIGNA A LA UNIVERSIDAD DE CHILE ORGANISMO NACIONAL DEL CONVENIO REGIONAL DE CONVALIDACION DE ESTUDIOS, TITULOS Y DIPLOMAS DE EDUCACION SUPERIOR EN AMERICA LATINA Y EL CARIBE
+Núm. 12.- Santiago, 07 de Enero de 1985.- Visto: Lo dispuesto en la letra a) del artículo 8° del Convenio Regional de Convalidación de Estudios, Títulos y Diplomas de Educación Superior en América Latina y El Caribe, suscrito con fecha 19 de Julio de 1974, en la Conferencia Internacional de Estados celebrada en Ciudad de México, promulgado por decreto supremo N° 149, de 1976, del Ministerio de Relaciones Exteriores y publicado en el Diario Oficial N° 29.448, de 06 de Mayo de 1976; y en el artículo 32, N° 17 de la Constitución Política de la República de Chile,
+Decreto:
