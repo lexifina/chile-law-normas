@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde esta fecha, la renuncia voluntaria presentada por don Luis Alvarez Tonini, a su cargo de Secretario Regional Ministerial de Hacienda, de la Il Región de Antofagasta.
+2.- Desígnase, a contar desde la fecha del presente Decreto, como Secretario Regional Ministerial de Hacienda, de la 11 Región de Antofagasta, a don Kamel Lahsen Robres, sin perjuicio del desempeño de su actual cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, de dicha Región.
