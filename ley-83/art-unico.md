@@ -1,0 +1,1 @@
+Artículo único.- Prohíbese en absoluto, por el término de cuatro años, la caza ó pesca de focas ó lobos marinos, nutrias y chungungos, en las zonas que abarcan las gobernaciones marítimas de Chiloé y Magallanes y en las costas de la isla de Juan Fernández.
