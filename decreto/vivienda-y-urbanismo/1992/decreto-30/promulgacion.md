@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República.- Alberto Etchegaray Aubry, Ministro de Vivienda y Urbanismo.- Lo que transcribo para su conocimiento, Ramón Santelices Tello, Subsecretario de Vivienda y Urbanismo Subrogante.
