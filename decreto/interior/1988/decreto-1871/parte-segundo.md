@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1º y 4º de los Estatutos del Club de Alcohólicos Recuperados "Recreación y Cultura" Unidad Vecinal Nº 3 (ex - 1), Comuna de Peñaflor, aprobados por Decreto Supremo de Interior 29 de 1983, Diario Oficial 31.532 de 1983; Exp. 4161, Región Metropolitana. Inscríbase en los registros correspondientes.
