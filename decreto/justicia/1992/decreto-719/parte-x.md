@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudio y Promoción para el Desarrollo de la Comunidad, que podrá usar la sigla "CEPRODEC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de noviembre de 1990 y 19 de mayo de 1992, otorgadas ante el Notario Público de Santiago, don Kamel Saquel Zaror.
