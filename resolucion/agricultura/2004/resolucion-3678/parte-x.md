@@ -1,0 +1,5 @@
+1. Establécese por la presente resolución el Sistema Nacional de Acreditación de Terceros, en adelante el Sistema, como el medio definido por el Servicio para la incorporación de personas externas a la institución como apoyo para la ejecución de actividades en el marco de programas oficiales, con el objetivo de optimizar el uso de los recursos y de ampliar la cobertura, capacidad y eficiencia de los servicios prestados por el SAG.
+2. El sistema normado por la presente resolución, será administrado por el Departamento de Planificación y Desarrollo Estratégico.
+3. Los terceros acreditados cuya acreditación se encuentre vigente a la fecha de publicación de la presente resolución, deberán adaptarse a ésta en los plazos que determinen los respectivos Reglamentos Específicos.
+4. Deróganse las resoluciones exentas de este Servicio Nº 3.142 y Nº 3.143, ambas del año 1998.
+5. El texto completo de la antes referida resolución estará a disposición de los usuarios en la Dirección Nacional y en las Direcciones Regionales del Servicio.
