@@ -19,8 +19,12 @@ a) Un 10% por concepto de muros estructurales y periféricos.
 b) La superficie común destinada a circulaciones (accesos, hall, pasillos, rampas, pasajes, escaleras, ascensores y montacargas).
 c) La superficie ocupada por instalaciones, tales como salas de máquinas, ductos, recintos de medidores, botaderos receptores de basuras y las bodegas.
 5.- En estos estacionamientos, las rampas de acceso desde la calle deberán tener un tramo horizontal dentro del predio, de una longitud no inferior a 3 m. medidos a partir de la línea oficial.,
-6.- No se exigirán estacionamientos en ros siguientes casos:
+6.- No se exigirán estacionamientos en los siguientes casos:
 a) En aquellos predios de la comuna que sólo enfrentan escaleras, vías peatonales u otros que impidan el acceso de vehículos al inmueble.
 b) Cuando el cambio de destino de todo o parte del edificio ya construido, origina un cálculo que dé como resultado un número igual o inferior a 18 unidades de estacionamientos.
 c) Cuando se trate de un proyecto de alteración o rehabilitación de un edificio existente.
 d) Cuando el frente de un predio existente sea inferior al mínimo exigido para la zona en que se encuentra.
+En la Zona B1-1, para el uso de Vivienda la exigencia de estacionamientos será de una unidad de estacionamiento por vivienda.
+Sin perjuicio de lo estipulado por el Art 2.4.3. de la O.G.U.y C. Todo lo proyecto a realizar en las Zonas A3-1 y B1-1 que se presente para su aprobación en la Dirección de Obras Municipales, cualquiera sea la cantidad de estacionamientos que genere, deberá considerar Estudios de Impacto sobre el Sistema de Transporte Urbano (EISTU) par los viajes generados y atraídos, además de incluir en el análisis los viajes de todos los proyectos autorizados en dichas Zonas, con anterioridad a la fecha de su presentación a la DOM.
+Los estudios de impacto vial deben considerar que el flujo de saturación de la rama de acceso desnivelada en Barón, equivale a 1100 veq/equiv hr (vehículos equivalentes por hora). Cuando la capacidad máxima sea excedida, entendiendo por ello un grado de saturación mayor al 85%, se deberá analizar como alternativas de solución la generación de otras conexiones desniveladas para el flujo vehicular (Simón Bolívar por ejemplo), considerando que la frecuencia de operación de Merval corresponde a 12 trenes/hr, por sentido, en horarios punta.
+Respecto a los accesos peatonales, los Estudios de Impacto sobre el Sistema de Transporte Urbano deberán, al menos, considerar accesos en las estaciones de Merval. Si lo anterior es insuficiente dada la demanda esperada, se deberá considerar analizar otras alternativas a desnivel.
