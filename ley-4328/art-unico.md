@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para erigir, por subscripción popular, un monumento en la ciudad de Santiago, a la memoria del General don Manuel Baquedano, previo informe del Consejo de Bellas Artes, sobre el valor artístico del monumento.
