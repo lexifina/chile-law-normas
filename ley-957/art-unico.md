@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta la suma que requiera, de acuerdo con la lei de 12 de Setiembre de 1883, para el mantenimiento por el segundo semestre de 1897 de la Legación de Chile en el Ecuador, Colombia i Repúblicas de Centro América.
