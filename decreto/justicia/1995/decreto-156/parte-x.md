@@ -1,0 +1,2 @@
+1.- Concéde personalidad jurídica a la entidad denominada "Corporación Atacama", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de octubre de 1993, 1° de agosto de 1994 y 9 de enero de 1995, otorgadas ante el Notario Público de Copiapó, don Hernán Cañas Valdés.
