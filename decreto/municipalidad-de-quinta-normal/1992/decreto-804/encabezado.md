@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA DE DERECHOS MUNICIPALES Núm. 804.- Quinta Normal, diciembre 30 de 1992.- Vistos: El Oficio Ord. N° 111, de fecha 23-12-92, de la Dirección de Administración y Finanzas, que remite informe sobre modificación a la Ordenanza de Derechos de esta Municipalidad; lo acordado por el Concejo en sesión extraordinaria de fecha 10-12-92;
+Considerando: Lo dispuesto en el artículo 43 del D.L. N° 3.063 "Ley de Rentas Municipales", y en uso de las facultades que me confiere el Art. 56 letra i) de la Ley N° 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido se halla publicado en el Diario Oficial de 27 de agosto de 1992;
+Decreto:
