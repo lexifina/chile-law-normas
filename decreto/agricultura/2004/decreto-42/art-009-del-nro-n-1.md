@@ -1,0 +1,1 @@
+Artículo 9. La tasa de interés que devengarán los recursos adjudicados será la que haya quedado establecida en el Contrato de Administración, de acuerdo con el procedimiento que se establezca en las bases especiales.

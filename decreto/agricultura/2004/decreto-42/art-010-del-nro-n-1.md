@@ -1,0 +1,1 @@
+Artículo 10. En las bases especiales de cada licitación se establecerán los aspectos relativos a las garantías que se exigirán a las instituciones financieras para asegurar el fiel cumplimiento de las obligaciones del Contrato de Administración. En dicho contrato se establecerá la forma, plazo y condiciones en que se constituirán las garantías.
