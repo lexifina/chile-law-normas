@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el decreto supremo Nº 2.357 de 1994, del Ministerio de Salud que aprueba el Reglamento sobre Centros de Diálisis para agregar a su artículo 14, la siguiente letra:
+e) Contar con grupo electrógeno que permita mantener en pleno funcionamiento los equipos de diálisis que utiliza el Centro, en toda ocasión en la que disminuya o se suprima el suministro de energía eléctrica de la red general.
