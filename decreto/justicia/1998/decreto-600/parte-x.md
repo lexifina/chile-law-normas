@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Kolping'', la cual podrá usar indistintamente el nombre ''O.N.G. Kolping'', con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 369, con fecha 16 de diciembre de 1997, otorgada ante el Notario Público de Villarrica, don Humberto Toro Martínez-Conde.
