@@ -1,0 +1,10 @@
+CALIFICA DOCUMENTOS RESERVADOS EMANADOS DEL SERVICIO NACIONAL DE ADUANAS
+Núm. 2.305.- Valparaíso, 28 de junio de 2002.- Visto:
+Lo dispuesto en el artículo 13 de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1/19.653/00, del Ministerio Secretaría General de la Presidencia, publicado en el Diario Oficial de 17.11.01;
+Lo dispuesto por el artículo 9º del decreto supremo Nº 26/012, del Ministerio Secretaría General de la Presidencia;
+Los principios de responsabilidad, probidad, transparencia y publicidad que deben observar los funcionarios de la Administración del Estado en el ejercicio de su función pública,
+Considerando:
+Que, la ley Nº 19.653 estableció el principio de publicidad de los actos administrativos de los órganos de la Administración del Estado y de los documentos que le sirven de sustento o complemento directo y esencial;
+La necesidad de dar cumplimiento a lo dispuesto por el artículo 9º del decreto supremo Nº 26/012, del Ministerio Secretaría General de la Presidencia, en el sentido de clasificar los actos y documentos como secretos o reservados de conformidad a los criterios establecidos en el mismo Reglamento;
+Teniendo presente: Las facultades que me otorga el artículo 13 del texto refundido, coordinado y sistematizado de la ley Nº 18.575; las contenidas en el artículo 9º del decreto supremo Nº 26, del 2001, del Ministerio Secretaría General de la Presidencia; y las contenidas en los números 7, 8 y 18 del artículo 4º de la Ley Orgánica del Servicio Nacional de Aduanas, DFL Nº 329/79; dicto la siguiente:
+R e s o l u c i ó n:
