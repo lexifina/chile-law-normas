@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia de Cristo en Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se han de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de febrero de 1998 y 6 de octubre de 1999, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash y don Juan Ricardo San Martín Urrejola, respectivamente.
