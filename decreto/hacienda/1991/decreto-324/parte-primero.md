@@ -1,0 +1,3 @@
+Artículo primero.- Autorízase el Servicio de Impuestos Internos para adoptar las siguientes medidas:
+a) Condonar los intereses y reajustes, originados por la mora en el pago del Impuesto Teritorial que afecta a los bienes raíces agrícolas ubicados en las comunas mencionadas en los decretos de Interior N° 750 y N° 872, ambos de 1990 y 199, de 1991, y
+b) Condonar los reajustes, intereses y multas originadas por la mora en el pago de los impuestos a la renta, que afectan a los agricultores que declaren dichos impuestos en base a renta presunta, por los predios ubicados en las comunas a que se refiere la letra anterior.
