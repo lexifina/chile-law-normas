@@ -1,0 +1,10 @@
+PROHIBE LA CAZA EN LA CUENCA DE LA LAGUNA CIENAGAS DEL NAME DE LA PROVINCIA DE CAUQUENES
+Santiago, 5 de Junio de 1995.- Hoy se decretó lo que sigue:
+Núm. 31 exento.- Visto: Lo informado por el Director Regional del Servicio Agrícola y Ganadero en su ordinario N° 902, de 25 de Marzo de 1994 y lo dispuesto en la Ley de Caza N° 4.601; en el DFL. N° 294, de 1960, del Ministerio de Agricultura; en el decreto supremo N° 186 de 1994 y en el decreto supremo N° 133 de 1992, ambos del Ministerio de Agricultura; lo dispuesto en el decreto ley N° 3.485, de 1980 y en el decreto supremo N° 868 de 1981 del Ministerio de Relaciones Exteriores; en la Ley N° 18.755 modificada por la Ley N° 19.283; en el artículo 32°, N° 8, de la Constitución Política de la República, y
+Considerando:
+Que la Laguna Ciénagas del Name constituye uno de los escasos ambientes naturales para la reproducción y hábitat de numerosas especies de vida silvestre de la VII Región, cuya conservación constituye una importante preocupación de la ciudadanía y de grupos de protección del medio ambiente de esa Región.
+Que en la cuenca de la Laguna Ciénagas del Name han encontrado su hábitat y lugar de nidificación numerosas especies de aves acuáticas migratorias, por lo que existe la obligación de protegerlas en virtud del "Convenio sobre la Conservación de Especies Migratorias de la Fauna Salvaje", y de la "Convención Relativa a las Zonas Húmedas de Importancia Internacional Especialmente como Hábitat de las Aves Acuáticas".
+Que la mantención de la temporada de caza en la zona pone en peligro las poblaciones que presentan un alto grado de vulnerabilidad y cuya caza no está permitida, pero que comparte el mismo hábitat, como son el Cisne de Cuello Negro, el Pitotoy, la Garza Cuca, el Huairavillo, Zambullidores y cinco especies de Taguas.
+Que un ambiente protegido de estas características constituiría un importante núcleo regional de reproducción de numerosas especies que se encuentran clasificadas bajo alguna categoría de amenaza a su supervivencia.
+Que es deber del Estado velar por la conservación, protección y acrecentamiento de los recursos naturales.
+Decreto:
