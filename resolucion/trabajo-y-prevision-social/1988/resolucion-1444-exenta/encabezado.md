@@ -1,5 +1,4 @@
 FIJA REQUISITOS Y REGULA PROCEDIMIENTO PARA ESTABLECER UN SISTEMA OPCIONAL DE CONTROL DE ASISTENCIA Y DETERMINACION DE LAS HORAS DE TRABAJO PARA LOS TRABAJADORES QUE PRESTAN SERVICIOS EN FAENAS DE CONSTRUCCION E INGENIERIA
-(Resolución)
 Núm. 1.444 exenta.- Santiago, 11 de Agosto de 1988.- Vistos: Lo dispuesto en el inciso segundo del Artículo 32 del Código del Trabajo, y
 Considerando:
 1) Que las especiales características de las faenas de construcción e ingeniería impiden, en numerosos casos, aplicar adecuadamente las normas previstas en el inciso 1° del Artículo 32 del Código del Trabajo;
