@@ -1,0 +1,1 @@
+1.- Derógase el reglamento del Servicio de Bienestar para los funcionarios de la Junta de Jardines Infantiles, aprobados por D.S. N° 81, del 14 de octubre de 1985, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

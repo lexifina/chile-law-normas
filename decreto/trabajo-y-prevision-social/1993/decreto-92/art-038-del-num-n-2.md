@@ -1,0 +1,1 @@
+Artículo 38°: Para el otorgamiento de los préstamos y el uso de los convenios, será requisito indispensable la constitución de la garatía de 2 codeudores solidarios, afiliados al Servicio de Bienestar.

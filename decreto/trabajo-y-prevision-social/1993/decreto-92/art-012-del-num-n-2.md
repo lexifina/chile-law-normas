@@ -1,0 +1,1 @@
+Artículo 12°: Todo afiliado que pierda dicha calidad, por cualquier razón, deberá cancelar íntegramente las deudas contraídas con el Servicio en la forma y condiciones pactadas, o adelantando voluntariamente su pago. En caso de incumplimiento, responderán sus codeudores solidarios.
