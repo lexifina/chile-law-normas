@@ -1,0 +1,2 @@
+1.- Apruébase el Programa de Desarrollo Integral para menores en extrema pobreza, suscrito por el Ministerio de Relaciones Exteriores, el Ministerio de Justicia y el Fondo de las Naciones Unidas para la Infancia (UNICEF), representado por el Director Regional de UNICEF para las Américas, en Santiago, Chile el 4 de Agosto de 1976.
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial del Programa a que se refiere en el número uno del presente decreto.

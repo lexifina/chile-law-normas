@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA DE DESARROLLO INTEGRAL PARA MENORES EN EXTREMA POBREZA, ENTRE EL GOBIERNO DE CHILE Y EL FONDO DE LAS NACIONES UNIDAS PARA LA INFANCIA (UNICEF)
+Núm. 519.- Santiago, 7 de Agosto de 1978.- Visto: lo dispuesto en los decretos leyes N°s. 1 y 9, de 1973; 247 y 527, de 1974, y lo previsto en el Acuerdo Básico entre el Gobierno de Chile y el Fondo de las Naciones Unidas para la infancia (UNICEF), suscrito el 3 de Marzo de 1950, y promulgado por decreto supremo N° 542, de 3 de Septiembre de 1951, publicado en el Diario Oficial de 16 de Octubre de 1951, y a lo previsto en el Protocolo Adicional al Acuerdo Básico Chile - UNICEF, suscrito el 11 de Junio de 1956 promulgado por decreto N° 17, de 8 de Enero de 1960, y publicado en el Diario Oficial de 28 de Enero de 1960.
+Considerando:
+Que el propósito del Programa es el de implementar un proyecto integrado en favor de los menores en extrema pobreza basado en los estudios, los diagnósticos y las propuestas de políticas nacionales en favor de los menores.
+Que para poder gozar de los beneficios previstos en el Acuerdo Básico y el Protocolo Adicional antes mencionado, el Gobierno de Chile suscribió el presente Programa con el Director Regional de UNICEF para las Américas.
+Decreto:
