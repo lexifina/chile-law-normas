@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República.- Martita Wörner Tapia, Ministro de Justicia Subrogante.- Jorge Jiménez de la Jara, Ministro de Salud. Lo que transcribo para su conocimiento.- Le saluda atentamente.- Bernardo Espinosa Bancalari, Subsecretario de Justicia Subrogante.
