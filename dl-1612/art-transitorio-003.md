@@ -1,0 +1,1 @@
+Artículo 3°.- Exímese a la Secretaría Ejecutiva de la Gobernación Provincial de Arica del Impuesto a los Timbres, Estampillas y Papel Sellado por los actos, contratos o instrumentos que otorgue o suscriba con motivo de su constitución legal y de la transferencia de los bienes, derechos y obligaciones de la Junta de Adelanto de Arica a ésta.
