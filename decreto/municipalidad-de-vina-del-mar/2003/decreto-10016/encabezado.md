@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL VIGENTE D.A. Nº 10.949/02 "PLAN SECCIONAL RECREO"
+Viña del Mar, 29 de septiembre de 2003.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 10.016.- Vistos: Estos antecedentes; el decreto alcaldicio Nº 10.949/2002; la resolución exenta Nº 110/2003 COREMA de la Región de Valparaíso; el acuerdo del Concejo Municipal, adoptado en sesión ordinaria de fecha 20 de mayo de 2003; el ordinario Nº 246/2003 del señor Presidente del Concejo Municipal; el ordinario Nº 139/2003 del Asesor Urbanista (S); el Ingreso Secretaría Municipal Nº 365/2003; la Providencia de la señora Secretario Municipal de fecha 22 de septiembre de 2003; el Ingreso Secretaría Abogado Alcaldía Nº 1677/2003; lo dispuesto en la Ley y Ordenanza General de Urbanismo y Construcciones y las facultades establecidas en los Art. 56 y 63 de la ley Nº 18.695,
+D e c r e t o:
