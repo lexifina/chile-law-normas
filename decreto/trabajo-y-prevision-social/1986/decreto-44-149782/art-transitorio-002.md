@@ -1,0 +1,2 @@
+Artículo 2º.- Mientras se mantenga en vigencia el Decreto Ley Nº 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 5º, 6º, 7º, 8º, 9º y 10º del presente Reglamento.
+Durante dicho lapso, las atribuciones y obligaciones que el artículo 10º u otras disposiciones del presente Reglamento otorguen a la Junta Directiva del Servicio, serán ejercidas por el Vicepresidente Ejecutivo de la Caja, quien podrá delegar esas funciones en conformidad a la Ley.
