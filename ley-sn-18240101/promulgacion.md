@@ -1,0 +1,1 @@
+Por tanto, ordeno que se publique por lei, insertándose en el "Boletin".-Dado en el Palacio Directorial de Santiago, a 1.° de enero de 1824.- Lastra.-Mariano de Egaña.- (Boletin, libro I, año 1824, pájinas 209 a 211).
