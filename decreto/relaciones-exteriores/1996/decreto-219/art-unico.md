@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Resolución A.736 (18), aprobada el 4 de noviembre de 1993 por la Organización Marítima Internacional, por la cual se introducen enmiendas al Convenio sobre el Reglamento Internacional para Prevenir los Abordajes, 1972; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
