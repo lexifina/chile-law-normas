@@ -1,0 +1,4 @@
+INTERCALA INCISO 2° DEL ARTICULO 11 AL DECRETO ALCALDICIO No. 1.577, DE 1982
+Núm. 441.- Las Condes, 31 de Marzo de 1988.- Vistos y teniendo presente: El Decreto Alcaldicio Secc. 1a. No.
+1.577, de 18 de Noviembre de 1982, que aprobó la Ordenanza Local para el ejercicio del comercio en la Comuna de Las Condes; la necesidad de reglamentar las condiciones que deben cumplir las viviendas que se destinen a celebraciones de fiestas de matrimonio u otras en forma permanente y/o períodica; lo dispuesto en el artículo 145 inciso 2° del DFL 458, de 1975, del MINVU modificado por el artículo 27 de la Ley 18.101; lo dispuesto en el artículo 3 letra A) No. 7, artículos 5 y 13 del Decreto Ley 1.289, Ley Orgánica de Municipios y Administración Comunal, y en uso de las facultades que me confiere el artículo 12 del mismo cuerpo legal,
+Decreto:
