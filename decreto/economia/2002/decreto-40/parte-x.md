@@ -1,0 +1,2 @@
+Acéptase, la renuncia voluntaria, a contar desde el 1º de febrero de 2002 presentada por D. Santiago Mejías Chandía (RUT Nº 8.759.425-4), al cargo de Secretario Regional Ministerial de Economía en la X Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Mejías Chandía, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
