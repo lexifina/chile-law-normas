@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada ASOCIACION CHILENA DE LISIADOS, con domicilio en esta ciudad.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos que da testimonio la escritura pública de fecha veintinueve de octubre de mil novecientos setenta y uno, otorgada ante el Notario Público de Santiago, don Alfredo Astaburuaga Gálvez.
