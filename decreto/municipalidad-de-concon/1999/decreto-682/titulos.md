@@ -1,0 +1,1 @@
+I.- Apruébese la siguiente ordenanza que reglamenta el horario de funcionamiento de los negocios de expendio de bebidas alcohólicas de la comuna, cuyo texto es el siguiente: ORDENANZA MUNICIPAL QUE REGLAMENTA HORARIO DE FUNCIONAMIENTO DE NEGOCIOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS.
