@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS 1-2} Artículo 1.o Se autoriza al Presidente de la República para refundir en un solo texto las disposiciones de la ley 3,724 con las de los artículos 12 y 13 de la presente y la ley así redactada llevará el número que corresponda a su promulgación.
