@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Cooperación Económica, Científica y Técnica entre el Gobierno de la República de Chile y el Gobierno de Malasia, suscrito en Santiago el 21 de junio de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
