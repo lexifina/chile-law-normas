@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Béjares González, General, Ministro Secretario General de Gobierno.- Raúl Benavides Escobar, General de División, Ministro del Interior.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Hernán Brantes Martínez, Coronel, Subsecretario General de Gobierno.
