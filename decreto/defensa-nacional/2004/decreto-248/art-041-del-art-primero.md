@@ -1,0 +1,2 @@
+Artículo 41º.- En las naves y artefactos navales deberán encontrarse a bordo, en todo momento y vigentes, sus certificados y demás documentos exigidos de acuerdo con los convenios internacionales y la legislación y reglamentación nacional, los que deberán ser exhibidos a requerimiento de la Autoridad Marítima.
+El otorgamiento de los certificados contemplados por el presente reglamento, a las naves o artefactos navales, se ajustará, en lo posible, a los modelos aprobados por la Organización Marítima Internacional (OMI) para el efecto.

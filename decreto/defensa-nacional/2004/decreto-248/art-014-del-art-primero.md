@@ -1,0 +1,1 @@
+Artículo 14º.- Las comisiones de inspección de naves y artefactos navales, estarán integradas exclusivamente por personal dependiente de la Dirección General del Territorio Marítimo y de Marina Mercante o por peritos ad-hoc designados para el efecto, en virtud de lo previsto por el artículo 36º del decreto con fuerza de ley Nº292, de 1953.
