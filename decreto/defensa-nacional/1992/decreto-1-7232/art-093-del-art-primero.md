@@ -1,0 +1,1 @@
+Artículo 93.- Las aguas sucias que hayan estado almacenadas en los tanques de retención no se descargarán instantáneamente, sino a un régimen moderado hallándose la nave o artefacto naval navegando en ruta a velocidad no menor a cuatro nudos.

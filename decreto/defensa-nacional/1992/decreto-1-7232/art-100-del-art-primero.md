@@ -1,0 +1,3 @@
+Artículo 100.- Sólo podrá arrojarse al mar fuera de las aguas interiores a la siguiente distancia de la tierra más próxima, las siguientes basuras:
+a) A más de 25 millas marinas, las tablas, forros de estiba y materiales de embalaje que puedan flotar, con la autorización correspondiente.
+b) A más de 12 millas marinas, restos de comida y todas las demás basuras, incluidos productos de papel, trapos, vidrios, metales, botellas y loza no plástica y cualquier otro desecho similar, cuando hayan pasado previamente por un desmenuzador o triturador y puedan pasar por cribas no mayores de 25 milímetros.

@@ -1,0 +1,1 @@
+Artículo 14.- La Dirección General podrá en casos calificados, mediante resolución, restringir o prohibir el paso o la permanencia de naves o artefactos navales y el desarrollo de determinadas actividades, en zonas, áreas o lugares marítimos que sea necesario proteger en forma especial, de los riesgos de contaminación.

@@ -1,0 +1,2 @@
+Artículo 131.- El administrador u operador de un terminal marítimo deberá disponer procedimientos escritos, visados por la Autoridad Marítima, que garanticen una operación y mantención segura del terminal, e instrucciones específicas para enfrentar emergencias, tales como, las medidas de seguridad para evitar la contaminación ante eventuales escapes, incendio, derrames, etc.
+Todo el personal de operaciones del terminal, deberá conocer y estar entrenado en el cumplimiento de estos procedimientos.

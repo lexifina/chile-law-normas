@@ -1,0 +1,1 @@
+Artículo 136.- Prohíbese la introducción o descarga directa o indirecta a las aguas sometidas a la jurisdicción nacional de materias, energía o sustancias nocivas o peligrosas de cualquier especie provenientes de establecimientos, faenas o actividades, sin tratamiento previo de los mismos que aseguren su inocuidad como factor de contaminación de las aguas.

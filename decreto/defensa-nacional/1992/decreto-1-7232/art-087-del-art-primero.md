@@ -1,0 +1,1 @@
+Artículo 87.- A las naves y artefactos navales nuevos de bandera extranjera de tonelaje de Registro Grueso similar a los del artículo anterior, se les aplicará el párrafo tercero del presente Capítulo, cuando naveguen en aguas sometidas a la jurisdicción nacional.

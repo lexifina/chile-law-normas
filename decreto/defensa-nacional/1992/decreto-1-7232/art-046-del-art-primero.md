@@ -1,0 +1,1 @@
+Artículo 46.- La capacidad de los tanques de lastre separado se determinará de modo que el buque pueda navegar con seguridad en lastre, sin tener que recurrir a la utilización de los tanques de carga para lastrar con agua.

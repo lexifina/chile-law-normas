@@ -1,0 +1,1 @@
+Artículo 108.- Los dueños, armadores u operadores, según corresponda, de las naves, aeronaves, artefactos navales, construcciones y obras portuarias que deseen efectuar vertimiento en las aguas sometidas a jurisdicción nacional o alta mar, deberán contar con un permiso previo de la Dirección General, estableciendo el lugar y los requisitos a que deberá ajustarse el vertimiento.

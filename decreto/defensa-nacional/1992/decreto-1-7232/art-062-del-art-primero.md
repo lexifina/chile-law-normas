@@ -1,0 +1,1 @@
+Artículo 62.- Alternativamente al equipo señalado en el artículo precedente, las naves podrán estar dotadas de un equipo filtrador de hidrocarburos, con medios de alarma que indiquen cuando el contenido de hidrocarburos de la descarga es superior a 15 partes por millón.

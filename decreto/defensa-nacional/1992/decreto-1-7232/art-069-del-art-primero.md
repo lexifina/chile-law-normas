@@ -1,0 +1,1 @@
+Artículo 69.- Todo buque de 400 toneladas de Registro Grueso o más, deberá estar provisto de una conexión universal que posibilite acoplar el conducto de las instalaciones de recepción con el conducto de descarga de residuos provenientes de las sentinas de los espacios de máquinas del buque.

@@ -1,0 +1,1 @@
+Artículo 17.- Se prohíbe efectuar rellenos o avances dentro del agua, sin la autorización previa de la Autoridad Marítima y sin contar con la respectiva concesión o destinación, en conformidad a lo dispuesto en el Reglamento sobre Concesiones Marítimas.

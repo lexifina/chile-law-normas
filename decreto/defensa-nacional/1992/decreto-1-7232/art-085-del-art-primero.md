@@ -1,0 +1,1 @@
+Artículo 85.- Los medios y elementos químicos que se utilicen para combatir la contaminación por hidrocarburos, deberán haber sido previamente aprobados por la Autoridad Marítima, sin perjuicio de las autorizaciones que deban otorgar otros servicios públicos.

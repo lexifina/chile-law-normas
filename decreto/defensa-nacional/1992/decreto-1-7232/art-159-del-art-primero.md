@@ -1,0 +1,1 @@
+Artículo 159.- Corresponde a la Dirección General del Territorio Marítimo y de Marina Mercante aplicar administrativamente, las sanciones y multas por contravención de las normas legales y reglamentarias sobre prohibición de contaminación y preservación de las aguas sometidas a la jurisdicción nacional.

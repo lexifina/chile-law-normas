@@ -1,0 +1,1 @@
+Artículo 35.- Los buques mencionados en el artículo 31, que transporten asfalto, deberán retener a bordo todos los residuos, aguas de lavado y lastre contaminado y descargarlo en instalaciones de recepción aptas.- En caso que no las hubiere, la Dirección General podrá autorizar su eliminación por medios que no ocasionen daños o perjuicios o la contaminación de las aguas.

@@ -1,0 +1,1 @@
+Artículo 8°.- Cuando debido a un siniestro marítimo o por otras causas se produzca la contaminación de las aguas por efectos de derrame de hidrocarburos u otras sustancias nocivas o peligrosas, la Autoridad Marítima adoptará las medidas de prevención y control que estime procedente para evitar la destrucción de la flora y fauna marina, o los daños al litoral de la República.

@@ -1,0 +1,1 @@
+Artículo 146.- Los establecimientos, faenas o actividades que evacuen sus descargas por medio de cañerías de desagües submarinos o flotantes o canalización artificial u otro medio deberán, sin perjuicio de lo dispuesto en el presente reglamento, cumplir con las exigencias del decreto fuerza de ley N° 340, de 1960, sobre Concesiones Marítimas y su reglamento.

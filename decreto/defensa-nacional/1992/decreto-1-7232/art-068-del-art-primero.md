@@ -1,0 +1,2 @@
+Artículo 68.- Todo buque de 400 toneladas de Registro Grueso o más, deberá estar provisto de uno o más tanques de capacidad suficiente para recibir los residuos de hidrocarburos que no sea posible eliminar de acuerdo al presente reglamento, tales como, los resultantes de la purificación de los combustibles y aceites lubricantes y de las fugas de hidrocarburos que se producen en los espacios de máquinas.
+En los buques nuevos, dichos tanques estarán proyectados y construidos de manera que se facilite su limpieza y la descarga de los residuos en las instalaciones de recepción.

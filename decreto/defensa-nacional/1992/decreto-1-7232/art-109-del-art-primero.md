@@ -1,0 +1,1 @@
+Artículo 109.- Toda nave, aeronave, artefacto naval, construcción u obra portuaria autorizada a efectuar un vertimiento, deberá ajustarse al lugar y a los requisitos establecidos en la autorización pertinente.

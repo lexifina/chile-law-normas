@@ -1,0 +1,2 @@
+Artículo 29.- A toda nave o artefacto naval que haya sido inspeccionado y que cumpla con las prescripciones del presente reglamento, se le expedirá un "Certificado de Prevención de la Contaminación por Hidrocarburos", dando cuenta de la inspección y reconocimiento realizados.
+Dicho certificado deberá ser presentado a la Autoridad Marítima cada vez que se acuerdo con los Convenios Internacionales ratificados por el país o exigidos por la legislación nacional.

@@ -1,0 +1,1 @@
+Artículo 140.- La Dirección General podrá autorizar la introducción o descarga a las aguas sometidas a la jurisdicción nacional de aquellas materias, energía o sustancias nocivas o peligrosas de cualquier especie, que no ocasionen daños o perjuicios en las aguas, la flora o la fauna, debiendo señalar el lugar y la forma de proceder.

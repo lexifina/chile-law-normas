@@ -1,0 +1,1 @@
+Artículo 73.- Los buques tanque quimiqueros, que temporalmente transporten cargamento total o parcial de hidrocarburos a granel, serán considerados como buques petroleros y les será aplicable todo lo dispuesto en el presente capítulo, a excepción de los detectores de interfaz hidrocarburos/agua, instalados en los estanques de decantación.

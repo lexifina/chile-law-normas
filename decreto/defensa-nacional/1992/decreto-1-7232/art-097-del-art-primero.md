@@ -1,0 +1,1 @@
+Artículo 97.- No constituirá infracción al presente capítulo la descarga de aguas sucias, cuando sea necesario para proteger la seguridad de la nave y su tripulación o para salvar vidas humanas en el mar.

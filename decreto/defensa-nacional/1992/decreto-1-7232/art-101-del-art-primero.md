@@ -1,0 +1,1 @@
+Artículo 101.- Las naves y artefactos navales que no estén en condiciones de cumplir lo dispuesto en el artículo anterior, deberán conservar la basura a bordo en depósitos adecuados para tal fin, para ser descargadas en instalaciones o servicios de recepción terrestre.

@@ -1,0 +1,1 @@
+Artículo 33.- Las descargas no podrán contener productos químicos ni ninguna otra sustancia en cantidades o concentraciones susceptibles de contaminar las aguas, ni adición alguna de productos químicos u otras sustancias cuyo fin sea eludir el cumplimiento de las condiciones de descarga especificadas en este capítulo.

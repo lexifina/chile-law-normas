@@ -1,0 +1,1 @@
+Artículo 158.- Al detectar una contaminación en un bulto con material radiactivo, la Autoridad Marítima dispondrá el inmediato control de todos los bultos y del lugar de almacenamiento, a fin de verificar el alcance real de la contaminación.
