@@ -1,1 +1,0 @@
-Artículo 3.o Los actuales Receptores y Depositarios a quienes les afecte alguna de las incompatibilidades establecidas en el artículo 29.o, tendrán el plazo de un año, contado desde la vigencia del presente decreto con fuerza de ley, para optar por uno u otro de los cargos no compatibles.
