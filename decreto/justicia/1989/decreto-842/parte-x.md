@@ -1,0 +1,1 @@
+Créase una segunda Notaría para el servicio de las comunas que constituyen el territorio jurisdiccional de los juzgados de letras de Puerto Varas, la cual tendrá su asiento en la comuna de Llanquihue.
