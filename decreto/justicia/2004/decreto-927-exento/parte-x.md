@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Hope for Children", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de octubre de 2002 y 22 de diciembre de 2003, otorgadas ante los Notarios Públicos de Talca, don Juan Bianchi Astaburuaga, la primera, y don Ignacio Vidal Domínguez, la segunda.
