@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVA SUBROGANCIA DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA VI REGION
+Núm. 41.- Santiago, 9 de Marzo de 1993.- Visto: Los antecedentes adjuntos, la Resolución N° 351 de 1990 del Ministerio de Salud, lo dispuesto en los artículos 4° inciso séptimo, 14° del y 75° letra a) de la Ley N° 18.834, 14° Decreto Ley N° 2763 de 1979; 27° del Decreto Supremo N° 395 de 1979, aprobatorio del Reglamento Orgánico del Ministerio de Salud y teniendo presente las facultades que me confieren los Arts. 4° letra f) y 6° del Decreto Ley N° 2763 de 1979,
+dicto la siguiente Resolución:
