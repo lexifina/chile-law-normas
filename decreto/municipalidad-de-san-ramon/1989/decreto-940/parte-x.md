@@ -1,0 +1,1 @@
+Autorízase cambio de sentido de Tránsito de calle La Bandera, desde la Calzada Sur de Américo Vespucio hasta Venancia Leiva. con sentido de Norte a Sur, y de calle Alte. Latorre, desde la Calzada Sur de Américo Vespucio hasta Venancia Leiva, con sentido de Sur a Norte, a contar del 20 de Agosto de 1989;
