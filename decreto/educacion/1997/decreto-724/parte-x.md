@@ -1,0 +1,1 @@
+1.- Desígnase a contar de esta fecha y por un período de dos años, al señor Nino Bozzo Barrera, como representante del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica.
