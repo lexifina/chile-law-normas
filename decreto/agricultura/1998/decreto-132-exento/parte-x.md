@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXXV Exposición Agrícola, Ganadera, Forestal e Industrial, organizada por la Sociedad Agrícola de Bío-Bío, Asociación Gremial, que se realizará en la ciudad de Los Angeles, desde el 3 al 8 de diciembre de 1998, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto, gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
