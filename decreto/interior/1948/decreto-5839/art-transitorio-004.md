@@ -1,0 +1,1 @@
+Artículo 4.O. El Presidente de la República dispondrá lo necesario para proceder al reemplazo de las personas que deberán cesar en sus respectivos cargos en conformidad a las disposiciones de esta ley.
