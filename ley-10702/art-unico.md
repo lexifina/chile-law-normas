@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de doña Enriqueta González Romero, seis años, un mes y diez días que sirvió como inspectora en la Escuela Hogar "Gabriela Mistral", de la comuna de Limache.
