@@ -1,0 +1,3 @@
+Artículo único: Promúlganse el Tratado de Libre Comercio entre la República de Chile y los Estados Miembros de la Asociación Europea de Libre Comercio y sus Anexos, Apéndices y Notas, suscritos en Kristiansand el 26 de junio de 2003; y los Acuerdos Complementarios a dicho Tratado sobre Comercio de Mercancías Agrícolas con la Confederación Suiza, el Reino de Noruega y la República de Islandia, sus Anexos y Apéndices, suscritos en igual lugar y fecha; cúmplanse y llévense a efecto como Ley.
+Publíquese en el Diario Oficial copia autorizada del texto del Tratado y de los Acuerdos Complementarios.
+Los Anexos, Apéndices y Notas del Tratado, y los Anexos y Apéndices de los Acuerdos Complementarios se publicarán en la forma establecida en la Ley 18.158.
