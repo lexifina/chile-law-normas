@@ -1,0 +1,3 @@
+DETERMINA REGIMEN DE CONTROL A APLICAR A PRODUCTOS QUE INDICA
+Núm. 164 exenta.- Santiago, 19 de Febrero de 1996.- Visto: lo dispuesto en los artículos 97, 108 y 109 del Código Sanitario, aprobado por DFL N° 725 de 1967, del Ministerio de Salud; en el artículo 68 del decreto N° 435, de 1981, Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, Alimentos de Uso Médico y Cosméticos; teniendo presente el oficio N° 1.577, de 1995, del Instituto de Salud Pública de Chile y la facultades que me confieren los artículos 4° y 6° del decreto ley N° 2.763 de 1979, dicto la siguiente:
+R e s o l u c i ó n :
