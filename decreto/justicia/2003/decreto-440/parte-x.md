@@ -1,0 +1,4 @@
+1.- Cancélase la personalidad jurídica concedida a la institución denominada "Unión Femenina de Chile", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 773, de 9 de abril de 1931, con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Secretario Regional Ministerial de Bienes Nacionales de la Quinta Región de Valparaíso, se hará cargo de los bienes existentes, a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
+4.- Remítase copia del presente decreto al Sr. Secretario Regional Ministerial de Justicia de la Quinta Región y al Sr. Gobernador Provincial de Valparaíso, en conformidad a lo dispuesto en el artículo 28º del decreto supremo de Justicia Nº 110, de 1979.
