@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 474 exento.- Santiago, 23 de junio de 2004.- Visto: Estos antecedentes; el oficio Nº 3000-0041-04, de fecha 03.02.04, del Instituto Nacional de Normalización; el Ord. Nº 1.481, de fecha 23.03.04, de la Superintendencia de Electricidad y Combustibles; los memorándum Nº 85 y 214, de fecha 18.03.04 y 14.06.04, respectivamente, ambos del Departamento de Comercio Exterior; lo dispuesto en el artículo 4º del DFL Nº 88, de 1959, del Ministerio de Hacienda; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Decreto:
