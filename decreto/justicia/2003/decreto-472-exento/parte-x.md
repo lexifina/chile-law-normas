@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Prevención de la Ceguera Profesor Doctor David Bitrán Berechit", la que podrá emplear también la denominación abreviada de "Fundación Doctor David Bitrán", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de junio de 2002 y 27 de enero de 2003 otorgadas en la Notaría Pública de Santiago de don Gonzalo de la Cuadra Fabres.
