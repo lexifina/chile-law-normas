@@ -1,0 +1,6 @@
+MODIFICA DECRETO EXENTO Nº 1.032, DE 2003
+Santiago, 11 de septiembre de 2003.- Hoy se decretó lo que sigue:
+Núm. 1.398 exento.- Visto: Lo dispuesto en decreto exento Nº 1.032, de 13 de junio de 2003, del Ministerio del Interior, que autorizó la circulación en días sábados en la tarde, domingos y festivos a los vehículos del Ministerio Público que se individualizan; lo solicitado por el señor Fiscal del Ministerio Público en sus oficios F.N. Nº 343, de 17 de julio de 2003, y F.N.
+Nº 407, de 25 de agosto de 2003, respectivamente; lo dispuesto en el artículo 3º del decreto ley Nº 799, de 1974, y sus modificaciones; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio Nº A 0779, de 5 de diciembre del Ministro del Interior; en la circular Nº 26, de 15 de abril de 2003, de Hacienda e Interior y resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que por la naturaleza de las funciones que la ley le ha encomendado al Ministerio Público y en particular a las Fiscalías Regionales, se hace aconsejable que los vehículos de éstas circulen exentos del uso de disco fiscal.
+D e c r e t o:
