@@ -29,7 +29,7 @@ Macul
 Peñalolén
 La Florida
 FISCALIA REGIONAL 3:
-a) Sede: Comuna de La Cisterna.
+a) Sede: Comuna de San Miguel.
 b) Ambito territorial distribuido en comunas:
 Puente Alto
 San José de Maipo
