@@ -1,0 +1,5 @@
+1.o Declárase Norma Oficial de la República de Chile, la siguiente norma técnica, aprobada por el Consejo del Instituto Nacional de Investigaciones Tecnológicas y Normalización:
+N Ch. 211 Of. 69. Barras con resaltes en obras de hormigón armado.
+2.o Con el presente texto se anula y reemplaza la norma de Emergencia 231-119 Ch, Barras con resaltes en obras de hormigón armado declarada Norma Oficial de la República de Chile, por decreto N.o 545, de 25 de Marzo de 1960, del Ministerio de Obras Públicas.
+3.o Corresponderá al expresado Instituto Nacional de Investigaciones Tecnológicas y Normalización, publicar una minuta del presente decreto en el Diario Oficial y el texto íntegro de esta norma en la Revista Chilena de Racionalización, órgano oficial del mencionado Instituto.
+4.o El Instituto Nacional de Investigaciones Tecnológicas y Normalización deberá enviar tres ejemplares de dicha norma debidamente certificada su conformidad con el texto oficial a la Contraloría General de la República y, además, proporcionarla gratuitamente a los organismos fiscales y semifiscales que tengan relación con la materia de que trata.
