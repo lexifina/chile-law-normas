@@ -1,0 +1,1 @@
+Artículo 6º.- El artículo 18º del decreto supremo Nº 341, de 1977, del Ministerio de Hacienda, contenido en el número 2 del artículo 3º de esta ley, entrará en vigencia el 31 de diciembre del año 2002.''.
