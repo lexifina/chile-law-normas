@@ -1,0 +1,1 @@
+Artículo Segundo: El presente decreto entrará en vigencia a contar del día en que el Director del Servicio Nacional de Aduanas publique en el Diario Oficial una resolución comunicando la instalación y puesta en funcionamiento de la Aduana de Valdivia.
