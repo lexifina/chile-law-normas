@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto exento Nº 946 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, que estableció los límites máximos de captura por armador para la unidad de pesquería del recurso Merluza común Merluccius gayi, individualizada en la letra m) del artículo 2º de la ley Nº 19.713, correspondientes al año 2002, en el sentido de señalar que los límites máximos de captura por armador, expresados en toneladas, son los siguientes:
+VER CUADRO EN DIARIO OFICIAL DE 07.02.2002, PÁGINA 2.
