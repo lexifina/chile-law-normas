@@ -1,0 +1,1 @@
+Artículo primero: Corresponderá a la Presidencia de la República proveer los servicios de alimentación otorgados por el casino del Palacio de la Moneda, en conformidad a la ley Nº 19.842, Ley de Presupuestos del Sector Público para el año 2003, y a las normas que se contienen en el presente reglamento.
