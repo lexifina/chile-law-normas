@@ -1,0 +1,1 @@
+Artículo 2°.- El encasillamiento a que se refiere el artículo anterior se efectuará a contar del 1° de Enero de 1974, debiendo consultarse los fondos correspondientes en la Ley de Presupuestos de la Nación.
