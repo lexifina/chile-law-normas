@@ -1,0 +1,24 @@
+1º Determínanse los siguientes centros y establecimientos para la atención de menores de edad de la Décima Región, exclusivamente:
+a) Centros de Tránsito y Distribución (CTD)
+1. Oferta Ambulatoria
+- "CTD Entre Ríos", dependiente de la Fundación Hogares de Menores Verbo Divino, ubicado en Mackenna Nº 1731 Interior, comuna de Osorno, para niños, niñas y adolescentes, desde 0 años hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+- "CTD de Valdivia", dependiente de la Corporación de Ayuda Comunitaria Valdivia - CORACO, ubicado en Santa María Nº 1085, comuna de Valdivia, para niños, niñas y adolescentes, desde 0 años hasta menores de 18 años de edad, derivados que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+- "CTD Juan XXIII", dependiente de la Fundación Juan XXIII, ubicado en Santa María Nº 715, comuna de Puerto Montt, para niños, niñas y adolescentes, desde 0 años y hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+- "CTD Castro-Chiloé", dependiente del Consejo de Defensa del Niño, ubicado en San Martín Nº 1000, comuna de Castro, para niños, niñas y adolescentes, desde 0 años y hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+2. Oferta Residencial
+- "CONIN - CTD Puerto Montt", dependiente de la Corporación para la Nutrición Infantil, ubicado en Avenida Presidente Ibáñez Nº 509, comuna de Puerto Montt, para niños y niñas, desde 0 años y hasta menores de 6 años de edad, derivados por los tribunales competentes, que se encuentren en situaciones de vulneración de derechos y con necesidad de asistencia y protección.
+- "Cau-Cau", dependiente del Servicio Nacional de Menores, ubicado en Camino Las Gaviotas s/n comuna de Valdivia, para adolescentes de sexo masculino, desde 14 hasta menores de 16 años de edad, derivados por los tribunales competentes, inculpados de haber participado en hechos constitutivos de crimen o simple delito y para los efectos de lo dispuesto en el inciso 4º del artículo 16 bis de la ley 16.618.
+- "Tiempo de Crecer", dependiente del Servicio Nacional de Menores, ubicado en Panamericana Norte s/n, comuna de Puerto Montt, para adolescentes de sexo masculino o femenino, desde 14 hasta menores de 16 años de edad, derivados por los tribunales competentes, inculpados de haber participado en hechos constitutivos de crimen o simple delito y para los efectos de lo dispuesto en el inciso 4º del artículo 16 bis de la ley 16.618.
+b) Centros de Observación y Diagnóstico
+- "Cau-Cau", dependiente del Servicio Nacional de Menores, ubicado en Camino Las Gaviotas s/n, comuna de Valdivia, para adolescentes de sexo masculino, desde 16 hasta menores de 18 años de edad, inculpados de haber participado en hechos constitutivos de crimen o simple delito, mientras se resuelve acerca de su discernimiento. Este Centro también podrá realizar dichos diagnósticos en forma ambulatoria.
+- "Tiempo de Crecer", dependiente del Servicio Nacional de Menores, ubicado en Panamericana Norte s/n, comuna de Puerto Montt, para adolescentes de sexo masculino o femenino, desde 16 hasta menores de 18 años de edad, inculpados de haber participado en hechos constitutivos de crimen o simple delito, mientras se resuelve acerca de su discernimiento. Este Centro también podrá realizar dichos diagnósticos en forma ambulatoria.
+c) Establecimientos en que podrán ser internados los menores de edad que pudieren ser sometidos a examen de discernimiento, por no existir Centros de Observación y Diagnóstico en el lugar
+- Centro de Cumplimiento Penitenciario, ubicado en Panamericana Norte sin número, Puerto Montt, para adolescentes de sexo femenino.
+- Centro de Detención Preventiva, ubicado en Manuel Montt sin número, La Unión, para adolescentes de sexo femenino.
+- Centro de Cumplimiento Penitenciario, ubicado en Antahuer Nº 1399, Osorno, para adolescentes de sexo femenino.
+- Centro de Detención Preventiva, ubicado en Los Pelúes sin número, Isla Teja, Valdivia, para adolescentes de sexo femenino.
+- Centro de Detención Preventiva, ubicado en Ejército Libertador Nº 655, Río Bueno, para adolescentes de sexo femenino.
+- Centro de Detención Preventiva, ubicado en Monjitas Nº 733, Castro, Chiloé, para adolescentes de sexo masculino o femenino.
+- Centro de Detención Preventiva, ubicado en Almirante Latorre Nº 988, Ancud, Chiloé, para adolescentes de sexo femenino o masculino.
+- Centro de Detención Preventiva Río Negro, ubicado en Pedro Aguirre Cerda sin número, comuna de Río Negro, provincia de Osorno, para adolescentes de sexo femenino.
+2º Derógase el decreto supremo del Ministerio de Justicia Nº 76, de 5 de febrero de 2002.
