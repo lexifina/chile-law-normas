@@ -1,0 +1,2 @@
+Artículo transitorio: Las modificaciones al artículo 1º transitorio del D.S. Nº 74 ( V. y U.), de 1984, que se contienen en la letra a) del artículo 1º del presente decreto no se aplicarán a los llamados efectuados con anterioridad a su vigencia, los que se regirán por las normas conforme a las cuales se efectuó el correspondiente llamado, excepto aquello que de alguna forma pudiere beneficiar al postulante.
+Por razones de urgencia la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
