@@ -1,0 +1,2 @@
+Artículo 9.o Los alumnos de las provincias afectadas por los sismos de Mayo de 1960, que fracasaron en Diciembre de dicho año hasta en cuatro exámenes, tendrán derecho a repetirlos en la temporada de Marzo del año 1961, siempre que hubieren obtenido en sus notas finales un promedio Cuatro (4) sin aproximación, incluídos los ramos fracasados.
+La presente disposición regirá únicamente para las temporadas de Diciembre de 1960 y Marzo de 1961.
