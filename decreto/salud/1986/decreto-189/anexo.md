@@ -1,0 +1,4 @@
+Cursa con alcance decreto Nº 189 de 1986, del Ministerio de Salud
+Nº 25.616.- Santiago, 27 de Octubre de 1986.- La Contraloría General ha dado curso al decreto del epígrafe, que moditica en los términos que indica el decreto supremo Nº 447 de 1983, del Ministerio de Salud, pero cumple con hacer presente, que según consta de la fotocopiado la inscripción en el Registro Nacional de Vehículos Motorizados, adjunta, el código de Patente Unica del vehículo a que se refiere el artículo 2º del instrumento en estudio, es EG-5654-9, aspecto que se ha omitido consignar cabalmente en el acto administrativo del rubro.
+Con el alcance que antecede, se ha tomado razón del decreto de la suma.- Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Salud Presente.
