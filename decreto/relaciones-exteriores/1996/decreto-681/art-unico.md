@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación Antártica, suscrito entre los Gobiernos de la República de Chile y de la Federación de Rusia el 14 de febrero de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
