@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jaime Estrada Leigh, General de Brigada, Ministro de la Vivienda y Urbanismo.- Alfonso Márquez de la Plata, Ministro de Agricultura.- Roberto Kelly Vásquez, Capitán de Navío (R), Ministro de Economía.
+Lo que transcribo a U. para su conocimiento.- Bernardo Garrido Valenzuela, ministro de fe.
