@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación por el Niño no Nacido", la que podrá actuar bajo la denominación de "Davi" con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 29 de enero y 3 de septiembre de 1991, otorgadas ante el Notario Público de San Bernardo, don Lionel Rojas Meneses y de Santiago, doña Gloria Patricia Cortés Escaida, respectivamente.
