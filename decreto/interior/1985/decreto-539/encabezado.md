@@ -1,0 +1,9 @@
+CREA LA SECRETARIA NACIONAL DEL EMPLEO Y DEROGA EL DECRETO N° 4, DE 1984, DEL MINISTERIO DEL TRABAJO Y PREVISION SOCIAL
+Santiago, 25 de Abril de 1985.- Hoy se decretó lo que sigue:
+Núm. 539.- Vistos: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República de Chile Y Considerando:
+1° Que el Supremo Gobierno, en su propósito de otorgar una solución efectiva e integral al problema de la desocupación, requiere de un organismo técnico encargado, en lo principal, de analizar las materias relativas al empleo y desempleo y de proponer las medidas necesarias para su adecuado comportamiento.
+2° Que para el cumplimiento de lo anterior, se requiere de una coordinación y dirección centralizadas en los aspectos atingentes a la ocupación autónoma e inducida respectivamente, para lo cual debe contarse con un organismo que disponga de atribuciones coordinadoras de la acción que los sectores público y privado ejecutan en torno a la ocupación autónoma y de atribuciones directivas en lo referido al empleo inducido.
+3° Que, reconociéndose el rol protagónico que le cabe al sector privado en la solución del problema de la desocupación, se requiere consolidar su relación con el Supremo Gobierno para garantizar una adecuada coordinación.
+4° Que la Comisión Nacional del Empleo, creada por decreto supremo N° 4, de 9 de Enero de 1984, del Ministerio del Trabajo y Previsión Social, con el objetivo de coordinar las actividades de las respectivas Secretarías de Estado e instituciones y organismos del sector público, cumplió las finalidades y funciones que le dieron origen, y estas últimas, han sido asumidas en plenitud por la Secretaría Nacional del Empleo.
+5° Que, en virtud de estas consideraciones, es de alta conveniencia que se precisen en definitiva las atribuciones y funciones de la Secretaría Nacional del Empleo.
+Decreto:
