@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo Marco de Cooperación para el Desarrollo de las Telecomunicaciones y de los Servicios Postales, suscrito con el Gobierno de la República Tunecina el 25 de febrero de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
