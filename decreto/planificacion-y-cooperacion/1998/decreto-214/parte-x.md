@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 1º de octubre de 1998, la renuncia voluntaria presentada por don Sergio Abelardo Moffat López (Rut 4.868.581-1), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación Región del Bío-Bío (Concepción).
+2º Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
