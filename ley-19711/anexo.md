@@ -1,0 +1,5 @@
+Proyecto de ley que regula el derecho de visita a los hijos sometidos a tuición de uno de los padres
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de los números 1 y 2 del artículo único del mismo, y por sentencia de 27 de diciembre del 2000, declaró:
+1. Que el precepto contemplado en el artículo único, número 1), que modifica el artículo 26, número 1), de la ley Nº 16.618, sobre Menores, y el nuevo artículo 48 del mismo cuerpo legal, contenido en el artículo único, número 2), ambos del proyecto remitido, son constitucionales.
+2. Que no corresponde al Tribunal pronunciarse sobre el artículo 48 bis incorporado a la ley Nº 16.618, sobre Menores por el artículo único, número 2) del proyecto, por versar sobre materias que no son propias de ley orgánica constitucional.
+Santiago, diciembre 28 del 2000.- Rafael Larraín Cruz, Secretario.
