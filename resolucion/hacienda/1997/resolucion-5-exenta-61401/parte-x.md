@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Excepciónase a Supermercado Las Brisas La Serena Ltda., R.U.T. 79.599.620-6, del cambio parcial del sujeto del Impuesto al Valor Agregado dispuesto en la Resolución Ex. Nº 3.069, de 28.06.1996, publicada en el Diario Oficial de 02.07.1996.
+La presente Resolución deberá ser publicada en el Diario Oficial, por cuenta y costo del solicitante y entrará en vigencia el día de su publicación. Asimismo, deberá dejar constancia, en cada factura de venta de especies hidrobiológicas que emita, del número y fecha de la Resolución de excepción y de la fecha de su publicación en el Diario Oficial, conforme a los dispositivos 11 y 13 de la Resolución en comento.
+El incumplimiento a las obligaciones señaladas en la Resolución Ex. Nº 3.069, de 1996, de la Dirección Nacional, producirá la caducidad de esta autorización, además de la aplicación de las sanciones que fueren procedentes.
