@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de San Ramón", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 63, con fecha 21 de Julio de 1986, ante don Jaime Morandé Miranda y la escritura pública otorgada el 08 de enero de 1987, ante don Fernando Opazo Larraín, ambos Notarios Públicos de Presidente Aguirre Cerda.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
