@@ -1,0 +1,1 @@
+Artículo 10. Los parientes de los jubilados por esta Caja en conformidad al artículo 5.o transitorio, tendrán derecho en el orden establecido en el artículo 30, a pensión de montepío, de acuerdo con lo dispuesto en el artículo 31.
