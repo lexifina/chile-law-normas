@@ -1,0 +1,1 @@
+Artículo 1° Mientras rija el impuesto de un centavo ($ 0.01) que establece el artículo 5° transitorio de la ley, éste se regirá en la misma forma que establece el artículo 94 del presente Reglamento y en los mismos boletines. El producido del impuesto anterior será depositado mensualmente por las Tesorerías Provinciales en la cuenta correspondiente de la Caja de Amortización.
