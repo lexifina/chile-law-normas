@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Herbert Vargas Wallis" a la Escuela Especial de Adultos F No. 91 ubicada en los Centros de Detención Preventiva de Santiago, de la comuna y provincia de Santiago, Región Metropolitana.
