@@ -1,0 +1,2 @@
+1) Pónese término, a contar del 30.11.87, a la designación del Contraalmirante don Jorge Martínez Busch, como Miembro de la Primera Comisión Legislativa hecha mediante resolución exenta No. 1, de 07 de enero de 1987, a fin de que cumpla la destinación dispuesta por el señor Comandante en Jefe de la Armada.
+2) Nómbrase, a contar del 01.12.87, Miembro de la Primera Comisión Legislativa al Capitán de Navío don Carlos Toledo de la Maza.
