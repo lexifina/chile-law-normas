@@ -1,0 +1,1 @@
+Artículo único.- La calle denominada Nueva Ramírez, ubicada en la comuna de Quilpué, Provincia de Valparaíso, Intendencia de la V Región del mismo nombre, pasará a denominarse "Alfonso López Emanuelli".
