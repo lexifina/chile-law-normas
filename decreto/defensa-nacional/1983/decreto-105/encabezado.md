@@ -1,0 +1,2 @@
+AUTORIZA SUSCRIPCION DE CONVENIO DE ATENCION ENTRE LA FUERZA AEREA DE CHILE Y LOS SERVICIOS DE SALUD DEL SISTEMA NACIONAL
+Núm. 105.- Santiago, 16 de Febrero de 1983.- Vistos: Lo manifestado por la Comandancia en Jefe de la Fuerza Aérea de Chile en su oficio Reservado N° R-05-11, de 14. Feb. 1983; la facultad que me confiere el N° 8 del artículo 32 de la Constitución Política de la República, Decreto:
