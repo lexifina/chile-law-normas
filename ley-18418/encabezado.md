@@ -1,0 +1,3 @@
+TRASPASA AL FONDO UNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTIA, EL FINANCIAMIENTO DE LOS SUBSIDIOS DE REPOSO MATERNAL
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
