@@ -1,0 +1,1 @@
+Establécese un derecho compensatorio de 10% sobre el valor aduanero en la importación de Vidrio plano estirado incoloro (no atérmico), originario de Portugal, que se clasifica en la posición 70.05.89.00.
