@@ -1,0 +1,1 @@
+Declárase obligatoria la inmunización de las personas que concurren en la elaboración, distribución o expendio de artículos alimenticios en la ciudad de Santiago y comunas adyacentes, contra la fiebre tifoidea.
