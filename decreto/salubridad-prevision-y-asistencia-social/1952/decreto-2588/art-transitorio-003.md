@@ -1,0 +1,3 @@
+Artículo 3.° Sin perjuicio de lo que dispone el artículo anterior, la Caja de Previsión de Empleados Particulares se hará cargo, a solicitud de la empresa respectiva y a contar desde el 1.° de julio de 1952, del pago de las pensiones de jubilación otorgadas por empresas de utilidad pública antes del 1.° de mayo del año indicado.
+La Caja elevará, en este caso, a seis mil pesos mensuales, a contar desde el 1.° de julio de 1952, las pensiones inferiores a esa suma, cuyos beneficiarios tengan 65 años de edad o sean inválidos, y a tres mil pesos mensuales las pensiones inferiores a esta suma de los demás beneficiarios.
+Los beneficiarios de estas pensiones tendrán y causarán, a partir desde el 1.° de julio de 1952, los mismos derechos que los jubilados de la Caja.
