@@ -1,0 +1,1 @@
+Apruébase la Ordenanza Municipal de la Participación Ciudadana de la Comuna de Santa María. Publíquese en el Diario Oficial de la República de Chile y transcríbase a las Direcciones, Departamentos y Oficinas Municipales, quedando una copia en la Secretaría Municipal a disposición del público.
