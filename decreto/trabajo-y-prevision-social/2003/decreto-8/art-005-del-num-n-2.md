@@ -1,0 +1,1 @@
+Artículo 5º.- Las Administradoras sólo podrán invertir en los instrumentos señalados en las letras a), b), c), d), e), f), g), h), i), j) y números 1 al 3 de la letra k) del inciso primero del artículo 1º, siempre que éstos sean transados habitualmente en los mercados internacionales.

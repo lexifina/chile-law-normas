@@ -1,0 +1,3 @@
+Artículo 12.- Las inversiones que las Administradoras de Fondos de Pensiones efectúen en el extranjero con recursos de los Fondos de Pensiones, deberán ser realizadas a través de cualquiera de los siguientes procedimientos, a elección de cada una de ellas:
+a) Mediante la compra o venta directa a los agentes intermediarios o a través de éstos en Bolsas de Valores, a entidades contrapartes o a otras entidades que puedan operar dentro del Mercado Secundario Formal, según determine el Banco Central de Chile;
+b) A través de un mandatario que cumpla con los requisitos establecidos por la Superintendencia de Administradoras de Fondos de Pensiones mediante una norma de carácter general.

@@ -1,0 +1,1 @@
+Artículo único.- Las Administradoras de Fondos de Pensiones dispondrán de un plazo de noventa días contado desde la entrada en vigencia del presente reglamento, para adecuar los contratos de custodia de los recursos de los Fondos de Pensiones que se encuentran invertidos en el extranjero, a sus normas.
