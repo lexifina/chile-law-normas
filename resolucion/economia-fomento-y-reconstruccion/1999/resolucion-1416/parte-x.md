@@ -48,6 +48,7 @@ Coloso S.A., Soc. Pesquera : Marión
 Coloso S.A., Soc. Pesquera : Raulí
 Coloso S.A., Soc. Pesquera : Relámpago
 Coloso S.A., Soc. Pesquera : Seattle
+Coloso S.A., Soc. Pesquera : Til Til
 Coloso S.A., Soc. Pesquera : Tongoy
 Coloso S.A., Soc. Pesquera : Tornado
 Coloso S.A., Soc. Pesquera : Yungay
