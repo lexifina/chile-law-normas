@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Privilegios e Inmunidades de la Organización de los Estados Americanos, abierto a la firma en la Unión Panamericana el 15 de Mayo de 1949, y suscrito por Chile el 24 de Enero de 1950.
