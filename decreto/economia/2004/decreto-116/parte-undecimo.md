@@ -1,0 +1,1 @@
+Artículo undécimo. La Superintendencia de Electricidad y Combustibles archivará copia de los planos señalados en los artículos precedentes, de la memoria explicativa y otros antecedentes técnicos, que pasan a formar parte de la concesión que se otorga a través del presente decreto.
