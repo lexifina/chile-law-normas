@@ -1,0 +1,3 @@
+Certifico: Que por Resolución Nº 377 de 17 de diciembre de 1997, se aprobó reforma de estatutos de la sociedad anónima "Compañía de Seguros de Créditos Coface Chile S.A.", acordada en junta extraordinaria de accionistas de 24 de septiembre de 1997, cuya acta consta de la escritura pública de 2 de diciembre de 1997, otorgada ante el Notario de Santiago don Jaime Morandé Orrego.
+La reforma consiste en aumentar de 7 a 8 el número de Directores, estableciendo asimismo directores suplentes, reemplazando al efecto, el ar-tículo 5º del estatuto social.
+Santiago, 17 de diciembre de 1997.- Rodrigo O. Costa Aranda, Secretario General.
