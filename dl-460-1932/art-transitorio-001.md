@@ -1,0 +1,1 @@
+Art. 1.o Elévase desde el grado 11, al 9.o el cargo de procurador de Segunda Instancia del Consejo de Defensa Fiscal. Dedúzcase el mayor gasto correspondiente al presente año del ítem 08/09/04/fl., del Presupuesto del Ministerio de Justicia consultado para el Consejo de Defensa Fiscal en el año en curso.
