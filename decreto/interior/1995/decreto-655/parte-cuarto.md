@@ -1,0 +1,1 @@
+Artículo cuarto: Determínase que el presente Decreto tendrá trámite extraordinario de urgencia atendida la prioridad con que el Supremo Gobierno proyecta atender los problemas que afectan a Isla de Pascua y a su población.
