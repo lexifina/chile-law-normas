@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los veinticinco días del mes de Noviembre del año de un mil novecientos cincuenta y nueve. J. ALESSANDRI R. - Roberto Vergara Donoso.
