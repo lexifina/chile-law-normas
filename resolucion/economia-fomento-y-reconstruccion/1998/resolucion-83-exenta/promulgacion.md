@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Juan Pablo Lorenzini Paci, Superintendente.
+Lo que comunico a Ud., para su conocimiento.- Saluda atentamente a Ud., Luis Felipe Durán Low, Jefe Dpto. Adm. y Finanzas (S).
