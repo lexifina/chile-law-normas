@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo Nº 1.928, de 25 de noviembre de 1981, de Interior, en el sentido que se indica: Agrégase la siguiente letra e) a su artículo segundo "e) Un representante designado a propuesta del o la cónyuge del Presidente de la República".
