@@ -1,0 +1,3 @@
+REGLAMENTO SOBRE CENTROS DE PADRES Y APODERADOS O CENTROS DE PADRES DE FAMILIA, DE ESTABLECIMIENTOS EDUCACIONALES DE ENSEÑANZA PRE-BÁSICA, GENERAL BÁSICA, ESPECIAL Y MEDIA, FISCAL, MUNICIPAL Y PARTICULAR
+Núm. 632.- Santiago, 20 de Febrero de 1982.- Visto: lo dispuesto en los artículos 1°, 19° N°s. 10 y 11 y 32 N° 8 de la Constitución Política de la República de Chile, de 1980 y en la Ley N° 18.057, de 1981.
+Decreto:
