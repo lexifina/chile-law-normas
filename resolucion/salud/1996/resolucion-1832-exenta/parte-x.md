@@ -1,0 +1,1 @@
+Compleméntase la Resolución exenta Nº 1.377, de 13 de septiembre de 1996, del Ministerio de Salud para señalar que el enriquecimiento del Producto "Leche en Polvo Extra Calcio Nestlé La Lechera" que se autoriza, está formulado por cada 100 gr. de producto.
