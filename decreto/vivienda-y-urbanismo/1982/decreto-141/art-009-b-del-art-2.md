@@ -1,0 +1,2 @@
+Artículo 9°-2:
+Sin perjuicio de las demás disposiciones establecidas en la Ordenanza Local y de lo dispuesto en la Ordenanza General de Urbanismo y Construcciones, en todos aquellos terrenos que se emplacen en zonas de riesgo de inundación o anegamiento, graficadas en el Plano MPR-14 será exigible un informe de riesgos que garantice y defina condiciones de seguridad para urbanizar y/o edificar en dichos terrenos.
