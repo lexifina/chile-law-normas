@@ -1,0 +1,2 @@
+1º Prohíbese el día 24 de abril de 2004, a contar de las 09:00 hrs. y hasta las 22:00 horas, la circulación de todo tipo de vehículos motorizados, en la calzada oriente de la Av. Neptuno, entre calle Dorsal y Av. General Oscar Bonilla, de la comuna de Lo Prado.
+2º Carabineros de Chile dispondrá de las medidas necesarias que aseguren el buen desplazamiento de peatones y vehículos, así como el cumplimiento de las disposiciones contenidas en la presente resolución.
