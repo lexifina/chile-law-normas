@@ -1,0 +1,2 @@
+Agrégase el siguiente inciso final al artículo 15º del decreto supremo número 421, de 14 de Abril de 1932, del ex Ministerio de Bienestar Social, que aprobó el Reglamento General de Cementerios:
+"No obstante lo dispuesto en los incisos anteriores, en caso de terremotos u otros hechos fortuitos o de fuerza mayor, los cementerios pertenecientes a una misma institución o persona natural o jurídica podrán permutar terrenos o cualquiera clase de sepulturas de su dominio por sepulturas de propiedad de terceros afectadas por los hechos antes señalados".
