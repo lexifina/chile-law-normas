@@ -1,0 +1,1 @@
+ARTICULO QUINTO.- La dotación máxima autorizada del Servicio de Salud Araucanía para 1980, estará constituida por los cargos de Planta creados por los artículos precedentes, más 1237 empleos a contrata afectos al decreto ley número 249, de 1973, y 79 empleos a contrata afectos a la ley número 15.076.
