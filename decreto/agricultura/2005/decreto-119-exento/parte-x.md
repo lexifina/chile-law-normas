@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Exposición Chilelácteo 2005, organizada por la Federación de Productores de Leche F.G., que tendrá lugar en la ciudad de Valdivia, X Región, entre los días 26 al 28 de mayo de 2005, ambas fechas inclusive.
+2.- Se deja constancia que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
