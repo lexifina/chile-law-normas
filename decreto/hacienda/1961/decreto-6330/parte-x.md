@@ -1,0 +1,2 @@
+Rebájese a $ 0.10 KN, el derecho específico de internación y a 10% el impuesto ad-valorem establecido por el decreto 2.772/1943, y sus modificaciones posteriores, que gravan la importación de vehículos frigoríficos, con el equipo correspondiente instalado, que se aforen por las partidas 1463/1469 del Arancel Aduanero.
+El presente decreto comenzará a regir treinta días después de su publicación en el "Diario Oficial" y hasta el 31 de Diciembre de 1961.
