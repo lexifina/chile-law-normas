@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por los años lectivos 1984 y 1985 la vigencia del decreto supremo exento de Educación Nº 100 de 1981, que aprobó el Programa Educativo de Nivel Medio y Primer Nivel de Transición de Educación Parvularia.
