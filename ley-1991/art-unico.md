@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de quince mil cuatrocientos veintinueve pesos cuarenta centavos en atender al pago de los cuadros adquiridos para el Museo de Bellas Artes que pertenecieron a la sucesion de don Ramon Cruz.
