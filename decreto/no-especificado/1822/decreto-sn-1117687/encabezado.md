@@ -1,0 +1,3 @@
+Creacion de una Junta Suprema de Sanidad
+Santiago, Julio 30 de 1822.
+El Gobierno Supremo, tomando en consideracion el gravísimo negocio de la salud pública i preservacion de epidemias en todo el territorio del Estado, se ha convencido íntimamente de la necesidad de crear i organizar una junta suprema de sanidad análoga a las luces del siglo i al estado actual del pais, esperando ademas que por medio de ella se prepare i se le presente el código o reglamento jeneral con que ha de dirijirse del modo mas conveniente i efectivo el importante ramo de la salud pública. Por tanto decreta lo siguiente:
