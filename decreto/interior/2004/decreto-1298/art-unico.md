@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo único del decreto supremo Nº 9 citado, en el sentido de reemplazar como integrante del Consejo Nacional de la Beca Presidente de la República a doña Sofía Prats Cuthbert por doña Cristina Girardi Lavín, RUT 8.462.984-7.
