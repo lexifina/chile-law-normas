@@ -1,0 +1,6 @@
+# Decreto 1603 de 1997, Ministerio de Relaciones Exteriores: PROMULGA EL CONVENIO CON VENEZUELA SOBRE EL EJERCICIO DE ACTIVIDADES REMUNERADAS POR LOS FAMILIARES DEPENDIENTES DEL PERSONAL DIPLOMATICO, CONSULAR, ADMINISTRATIVO Y TECNICO DE LAS RESPECTIVAS MISIONES DIPLOMATICAS Y CONSULARES, Y POR LOS FAMILIARES DEPENDIENTES DE NACIONALES CHILENOS O VENEZOLANOS ACREDITADOS ANTE ORGANIZACIONES INTERNACIONALES CON SEDE EN CUALQUIERA DE LOS DOS PAISES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=77742&idVersion=1997-11-21>
+- Date: 1997-11-21 (LeyChile (BCN), versión «Única» vigente desde el 21 de noviembre de 1997 (1997-11-21); publicada en el Diario Oficial el 21 de noviembre de 1997, promulgada el 29 de septiembre de 1997)
+- Text layer: html
+- Units: 1
