@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha, a don Julio Alfredo Valladares Muñoz (RUT 8.009.233-4), Profesor de Estado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
