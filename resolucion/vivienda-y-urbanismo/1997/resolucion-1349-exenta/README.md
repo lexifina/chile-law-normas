@@ -1,6 +1,6 @@
 # Resolución 1349 EXENTA de 1997, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (PRIMER LLAMADO 1997; I LLAMADO 1997 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES Y LLAMADO 1-97 A POSTULACION COLECTIVA CON PROYECTOS DE SANEAMIENTO SANITARIO PARA PREDIOS RURALES). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION REGIONAL Y POR TIPO DE POSTULACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=73068&idVersion=1997-05-12>
-- Date: 1997-05-12 (LeyChile (BCN), versión «Texto Original» vigente desde el 12 de mayo de 1997 (1997-05-12); publicada en el Diario Oficial el 12 de mayo de 1997, promulgada el 7 de mayo de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=73068&idVersion=1997-10-18>
+- Date: 1997-10-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de octubre de 1997 (1997-10-18))
 - Text layer: html
 - Units: full text (no article headings found)
