@@ -1,0 +1,1 @@
+Solicítese a la Casa de Moneda de Chile, un segundo aumento de tirada de 6.000.000 de sellos postales ordinarios "Cuentos y Leyendas de Chile", de $ 15, conforme a las características señaladas en el punto b. 1) de la resolución exenta No. 362, de 1987, de la Empresa de Correos de Chile.
