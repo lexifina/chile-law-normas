@@ -1,0 +1,1 @@
+Elimínase del Registro de Obras Mayores del Ministerio de Obras Públicas a don Jorge Pablo Navea Domínguez, RUT 6.438.083-4, por un período de tres años contados desde la fecha de la presente resolución.
