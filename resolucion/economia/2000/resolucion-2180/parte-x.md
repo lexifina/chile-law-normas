@@ -1,0 +1,1 @@
+Por resolución Nº 2.180, de 2 de octubre de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 96101254, presentada por RAMON ROBERTO CARDENAS BORQUEZ, para instalar y operar el centro de cultivo ubicado en un sector de la ribera norte del río Maullín, comuna de Maullín, X Región.
