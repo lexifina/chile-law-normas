@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para permutar un sitio de propiedad fiscal, ubicado en Valparaiso, que reuna condiciones de precio equivalente, previa tasacion de peritos, por el que posee la sucesion Waddington en la misma ciudad y en donde se halla situado el edificio inconcluso del liceo de niñas.
