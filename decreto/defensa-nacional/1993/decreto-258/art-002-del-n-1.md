@@ -1,0 +1,1 @@
+Artículo 2°.- La responsabilidad de los infractores a las disposiciones reglamentarias aeronáuticas, señaladas en el artículo precedente, se establecerá y sancionará conforme a lo que dispone el presente Reglamento.
