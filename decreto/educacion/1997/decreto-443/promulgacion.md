@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- José Pablo Arellano Marín, Ministro de Educación.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted, Juan Eduardo García-Huidobro Saavedra, Subsecretario de Educación (S).
