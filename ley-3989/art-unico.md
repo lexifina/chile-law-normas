@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de trescientos mil pesos ($ 300,000) moneda nacional de oro, en gastos que demande la defensa de los derechos de Chile en el arbitraje pactado el 20 de julio de 1922 con el Gobierno del Perú, para el arreglo de las dificultades provenientes de las cláusulas no cumplidas del Tratado de Ancon.
