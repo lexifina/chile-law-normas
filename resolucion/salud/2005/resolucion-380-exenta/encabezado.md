@@ -1,0 +1,12 @@
+ADVERTENCIA EN LOS FOLLETOS DE INFORMACION AL PROFESIONAL Y AL PACIENTE DE LOS PRODUCTOS FARMACEUTICOS QUE CONTIENEN ANTIDEPRESIVOS
+Núm. 380 exenta.- Santiago, 25 de enero de 2005.- Visto estos antecedentes:
+- Las recomendaciones de la FDA (Food and Drug Administration) de incluir precauciones específicas para los medicamentos antidepresivos (FDA Public Health Advisory del 22 de abril de 2004: Worsening Depression and Suicidality in Patients being treated with Antidepressant Medications; FDA Statement del 16 de septiembre de 2004: FDA Statement on Recommendations of the Psychopharmacologic Drugs and Pediatric Advisory Committees; FDA Public Health Advisory del 15 de octubre de 2004: Suicidality in Children and Adolescents being treated with Antidepressant Medications).
+- La nota informativa de la Agencia Española de Medicamentos y Productos Sanitarios sobre medicamentos antidepresivos inhibidores selectivos de la recaptación de serotonina (Comunicación sobre Riesgos de Medicamentos para Profesionales Sanitarios Ref. 2004/06, de fecha 29 de junio de 2004: Uso de Medicamentos inhibidores selectivos de la recaptación de serotonina en el tratamiento de trastornos depresivos en niños y adolescentes).
+- La Disposición Nº 6323/04 de la Administración Nacional de Medicamentos, Alimentos y Tecnología Médica de Argentina, de fecha 18 de octubre de 2004, que normaliza el texto de los prospectos de antidepresivos de nueva generación.
+- Las recomendaciones de la MHRA (Medicines and Healthcare Products Regulatory Agency) del Reino Unido a través de la publicación del Committee on Safety of Medicines (Current Problems in Pharmacovigilance Vol. 29 de septiembre de 2003: SSRI and Venlafaxine use in Children).
+- El acuerdo de la Octava Sesión del Grupo de Trabajo para evaluación de Productos Farmacéuticos Nuevos de fecha 18 de agosto de 2004.
+Considerando:
+- La necesidad de advertir a los profesionales de la salud que prescriben medicamentos antidepresivos y a los pacientes que están en tratamiento con los mismos acerca de los riesgos asociados al uso de estos medicamentos y de detectar y reportar en forma oportuna síntomas indicativos de empeoramiento del cuadro y surgimiento de ideas suicidas.
+- La necesidad de establecer el grupo etario a la que está dirigida este tipo de medicamentos.
+Teniendo presente: lo dispuesto en los arts. 94º y 102º del Código Sanitario, 2º y 15º letra a) del DS Nº 1.876/95 y los arts. 37º letra b) y 39º letra b) del decreto ley Nº 2.763 de 1979, dicto la siguiente:
+Resolución:
