@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de esta fecha, la renuncia presentada por don Ricardo Lorenzo Miguel Sepúlveda Muñoz, a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
