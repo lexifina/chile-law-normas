@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Social de Ex Socios del Sindicato de Trabajadores Número Dos de Philips Chilena S.A.", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de abril de 2001 y 21 de febrero de 2002, otorgadas ante los Notarios Públicos de Santiago, don Manuel Cammas Montes, y don Raúl Iván Perry Pefaur, respectivamente.
