@@ -1,0 +1,1 @@
+Artículo único: Autorízase el cambio de la Sociedad "Corporación para el Desarrollo Profesional Da Vinci Limitada", por la Sociedad "Instituto Profesional de Providencia Limitada", como organizador del Instituto Profesional Providencia, manteniéndose para el Instituto Profesional, sus actuales derechos y obligaciones.
