@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 2 de Noviembre de 1990, al Dr. Juan Aguilar Pérez, RUN. 6.460.235-7, Jefe Departamento Programa de las Personas, grado 7° E.U.S., titular del Servicio de Salud Magallanes, como Secretario Regional Ministerial de Salud de la XII Región, en segundo orden de subrogancia, en ausencia o impedimento del titular;
+2.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de esta resolución.
