@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional V Región, publíquese en el Diario Oficial de la República, transcríbase a las Oficinas Municipales, archívese.- Ricardo Santander Y., Alcalde.- Ena Jorquera Jorquera, Secretaria Municipal, habilitada.
