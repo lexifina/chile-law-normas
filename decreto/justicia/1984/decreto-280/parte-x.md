@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Carabineros en Retiro y Montepiadas de la Provincia de Talagante", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 25 de Agosto de 1983 y 6 de Marzo de 1984, otorgadas ante el Notario Público de Talagante, don Ramón Peña Jensen.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
