@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia de la Región del Maule, publíquese en el Diario Oficial de la República, transcríbase a los Deptos. y dependencias municipales y archívese.- Fernando Cancino Alegría; Alcalde (S).- Carlos del Campo Recabal, Secretario Municipal (S).
