@@ -1,0 +1,1 @@
+Artículo segundo: Por razones de buen servicio, el orden de subrogación precedentemente establecido tendrá aplicación inmediata a partir de la fecha de dictación del presente decreto, sin esperar la total tramitación del mismo y regirá hasta que no se deje expresamente sin efecto.
