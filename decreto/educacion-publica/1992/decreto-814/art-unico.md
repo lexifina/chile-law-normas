@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Capilla de Huenchullamí, ubicada a treinta y dos kilómetros del pueblo de Curepto, en dirección a la costa, comuna de Curepto, Provincia de Talca, VII Región del Maule.
