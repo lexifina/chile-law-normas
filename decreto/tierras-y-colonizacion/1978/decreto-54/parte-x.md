@@ -10,17 +10,14 @@ B.- El Director de Tierras y Bienes Nacionales podrá delegar en los Directores 
 8.- La de fijar, a requerimiento del Intendente Regional respectivo, las vías de acceso a las playas de mar, ríos o lagos colindantes con los propietarios de terrenos, cuando éstos no existan y se requieran para fines turísticos y de pesca.
 9.- La de cuidar que los bienes fiscales y nacionales de uso público se respeten para el fin a que están destinados, impidiendo que se ocupe todo o parte de ellos y que se realicen obras que hagan imposible o dificulten el uso común en su caso.
 10.- La de autorizar las demoliciones totales o parciales de edificios o construcciones fiscales y la utilización de determinados materiales en la construcción o reparación de otros inmuebles fiscales ubicados en la respectiva región.
-11.- La de representar al Fisco para pedir la restitución judicial de los bienes raíces adquiridos en conformidad a las disposiciones del Título II del D.L.
-número 1.939, con excepción de los que se expropien y que estuvieren ocupados o arrendados.
+11.- La de representar al Fisco para pedir la restitución judicial de los bienes raíces adquiridos en conformidad a las disposiciones del Título II del D.L. número 1.939, con excepción de los que se expropien y que estuvieren ocupados o arrendados.
 12.- La de aceptar donaciones al Fisco. El Director podrá al mismo tiempo delegarles las facultades de calificar los títulos de dominio del donante y de suscribir la correspondiente escritura pública de donación.
 El estudio de los títulos de dominio y la redacción de la escritura serán efectuados necesariamente por un abogado del servicio.
 Asimismo, se podrá delegar la facultad de determinar los gastos en que se hubiere incurrido en aquellos casos en que el donante se desistiere de su donación.
-13.- La de solicitar para el Fisco la posesión efectiva de las herencias que se le defieran y efectuar el inventario de los bienes de la sucesión y a proceder a su liquidación en conformidad al artículo 46º del DL.
-Nº 1.939, y fijar los plazos del inciso 2º del artículo 49º de dicho DL.
+13.- La de solicitar para el Fisco la posesión efectiva de las herencias que se le defieran y efectuar el inventario de los bienes de la sucesión y a proceder a su liquidación en conformidad al artículo 46º del DL. Nº 1.939, y fijar los plazos del inciso 2º del artículo 49º de dicho DL.
 14.- La de calificar la diligencia y eficacia de la colaboración prestada por el o los denunciantes de bienes o herencias, pertenecientes al Fisco.
 15.- La de efectuar la tasación comercial de los bienes para el cálculo de la recompensa del denunciante cuando ello procediere.
-16.- La de otorgar concesiones de uso oneroso fijando las condiciones a que deban someterse en cada caso, de acuerdo con el Título III, párrafo I, del DL.
-1.939.
+16.- La de otorgar concesiones de uso oneroso fijando las condiciones a que deban someterse en cada caso, de acuerdo con el Título III, párrafo I, del DL. 1.939.
 17. La de declarar la caducidad o revocación de las concesiones de uso indicadas en la letra anterior, solicitando la notificación judicial de la resolución respectiva y la de requerir la restitución de los bienes materia de la concesión.
 18. La de fiscalizar el debido uso y empleo de los bienes destinados y proponer la terminación de estas destinaciones cuando las circunstancias así lo aconsejen.
 19.- La de conceder en arrendamiento bienes del Estado, los que no podrán estipularse por períodos superiores a 5 años, ni por períodos mayores de 10 años, si éstos fueren rurales.
@@ -34,7 +31,7 @@ Nº 1.939, y fijar los plazos del inciso 2º del artículo 49º de dicho DL.
 27.- La de extender actas de radicación como trámite previo del otorgamiento de los títulos gratuitos de dominio sobre inmuebles fiscales y la de fijar las obligaciones que se le impongan al beneficiario. Estas actas sólo se otorgarán siempre que el Ministerio lo autorice.
 28.- La de declarar la caducidad de las radicaciones en los casos contemplados por la ley.
 29.- La de autorizar la enajenación o gravamen de los terrenos transferidos gratuitamente por el Fisco en los casos establecidos en el artículo 96º del DL. 1.939.
-30.- La de disponer el saneamiento de los títulos de dominio de los inmuebles ofrecidos en donación al Fisco, que no estuvieren suficientemente completos.
+30.- La de solicitar el saneamiento, en conformidad al D.F.L. Nº 6, de 1968, de los títulos de dominio de los bienes raíces que el Fisco estuviere poseyendo o le fueren ofrecidos en donación, de acuerdo a los artículos 22º y 40º del D.L. Nº 1939, respectivamente.
 31.- La de autorizar el gravamen o la enajenación de los terrenos transferidos por el Fisco en conformidad a las normas aplicables en la XI Región y en la provincia de Chiloé de la X Región, en los casos en que las leyes exijan esta autorización.
 32.- La de declarar caducados los títulos provisorios de dominio y las radicaciones otorgadas con anterioridad al DL. 1.939.
 33.- La de autorizar a los Servicios de la Administración Pública, para que entreguen directamente las concesiones de papel de desecho y archivo en desuso, de acuerdo con lo dispuesto en el decreto reglamentario 949, de 1976.
