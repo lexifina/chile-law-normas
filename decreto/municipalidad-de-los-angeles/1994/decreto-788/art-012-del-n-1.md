@@ -1,0 +1,1 @@
+Artículo 12. Las construcciones de las propiedades involucradas en la solicitud de permiso de cierre de que trata la presente Ordenanza, deben cumplir con lo establecido en la Ley General de Urbanismo y Construcciones, especialmente en lo referido a Permisos de Edificación y Recepciones Definitivas.
