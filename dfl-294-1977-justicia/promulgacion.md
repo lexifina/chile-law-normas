@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación correspondiente de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel Schweitzer Speisky, Ministro de Justicia.- Sergio de Castro Spikula, Ministro de Hacienda.- Raúl Benavides Escobar, General de División, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Lo saluda atentamente.- Mario Duvauchelle Rodríguez, Capitán de Navío, JT, Subsecretario de Justicia.
