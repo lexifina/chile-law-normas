@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Mariana Aylwin Oyarzún, Ministra de Educación.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Ricardo Solari Saavedra, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Patricio Vilaplana Barberis, Subsecretario de Educación (S).
