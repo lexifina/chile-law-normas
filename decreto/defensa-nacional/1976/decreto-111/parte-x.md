@@ -1,0 +1,1 @@
+Deróganse los decretos supremos (reservados)Subguerra, N° 458, de 1973: números 5, 47 y 475, de 1974, y N.os 3, 127 y 173, de 1975, que nombran Jefes de Plazas en provincias y departamentos del territorio nacional.
