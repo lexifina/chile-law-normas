@@ -1,0 +1,1 @@
+Artículo primero. Habrá en Santiago un intendente jeneral de provincia, quien conocerá de toda causa criminal i civil contenciosa perteneciente al fuero militar, cuyo interesado tenga su domicilio en esta capital.

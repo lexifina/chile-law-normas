@@ -1,0 +1,1 @@
+Publíquese este reglamento e imprímase, con lo que se tendrá por bastante circulado.- Dado en el Palacio de Gobierno de Santiago, a 9 de Julio de 1813.- Pérez. - Infante. - Eyzaguirre. - Egaña, secretario.
