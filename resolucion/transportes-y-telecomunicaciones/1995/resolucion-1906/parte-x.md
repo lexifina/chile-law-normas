@@ -1,0 +1,1 @@
+El Ministerio de Transportes y Telecomunicaciones llama a licitación pública para disponer el uso de las vías de la ciudad de Santiago, las que se precisarán en las bases técnicas a que deberá sujetarse esta licitación.
