@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Hogar de Ancianos Amor de Dios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº152, con fecha 8 de mayo de 1991, y la escritura pública otorgada el 20 de noviembre de 1991, ambos ante el Notario Público de Santiago, don René Benavente Cash.
