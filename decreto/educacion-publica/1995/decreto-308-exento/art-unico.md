@@ -1,0 +1,1 @@
+Artículo único: Prorrógase indefinidamente, la vigencia de los Decretos Supremos de Educación N° 158 de 1980 y Exento N° 100 de 1981, que aprueban programas educativos de Sala Cuna, Nivel Medio y Primer Nivel de Transición de Educación Parvularia.
