@@ -1,0 +1,2 @@
+Desígnase, a contar del 28 de abril de 2000, como miembro del Consejo de la Corporación de Fomento de la Producción a don Carlos Rodrigo Mladinic Alonso (RUT Nº 6.100.558-7), quien cumple el requisito de disponer de una destacada trayectoria en el ámbito financiero. Asumirá sus funciones en la fecha señalada, por razones de buen servicio.
+Pónese término a contar desde el 28 de abril de 2000, a la designación como miembro del Consejo de la Corporación de Fomento de la Producción a don Pedro Calvo Martínez.
