@@ -1,0 +1,1 @@
+"Artículo único.- Facúltase al Presidente de la República para abonar al vicario apostólico de Tarapacá, don Guillermo Juan Cárter, la cantidad de dos mil novecientos pesos ($ 2,900) por las retribuciones que él hizo a sus coadjutores en la canonjía majistral de Santiago en los años 1895, 1896 i 1897."
