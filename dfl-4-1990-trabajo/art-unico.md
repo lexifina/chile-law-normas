@@ -129,7 +129,8 @@ AUXILIARES 23° 22
 AUXILIARES 24° 15
 ----
 772
-Establécense los siguientes requisitos, para el ingreso y promoción de las plantas y cargos que se indican:
+Establécense los siguientes requisitos, para el
+ingreso y promoción de las plantas y cargos que se indican:
 1.- Planta de Directivos:
 Cargos: Jefe Sub-Depto. y Jefe Sección
 a) Título Profesional de una carrera de a lo menos 8 semestres de duración, otorgado por una Universidad o título profesional del Estado o reconocido por éste, o
