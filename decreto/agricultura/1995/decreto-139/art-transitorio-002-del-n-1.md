@@ -1,0 +1,1 @@
+Artículo 2°.- Los rótulos de los frascos y de los estuches aprobados por el Instituto de Salud Pública podrán seguir siendo usados por los laboratorios veterinarios de producción hasta agotar sus stocks.
