@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los servicios prestados a la nacion por el finado coronel don Agustin López, se concede, por gracia, a su nieta doña Rita Osorio López, el montepío correspondiente a coronel, del cual disfrutará en conformidad a la lei de montepío militar, en lugar de la pension de treinta i cinco pesos que hoi tiene.
