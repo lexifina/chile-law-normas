@@ -1,0 +1,1 @@
+Anótese, publíquese y tómese razón.- Por orden del Presidente de la República, Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Alvaro Díaz Pérez, Subsecretario de Economía, Fomento y Reconstrucción.
