@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CONSTITUCION Núm. 260 exenta.- Talca, 28 de Diciembre de 1995.- Visto: El artículo 3° de la Ley N° 18.696, Ley de Tránsito, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 855 del 07.08.95 de la 2a Comisaría de Carabineros de Constitución, el Oficio N° 1735/7 del 30.11.95 de la Ilustre Municipalidad de Constitución.
+Resuelvo:
