@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a los Departamentos Muncipales, Tesorería Municipal, Juzgado de Policía Local, y publíquese en el Diario Oficial los primeros días del mes de enero de 1992.- María Antonieta Saa Díaz, Alcaldesa de Conchalí.- Graciela Varas Arriaza, Secretaria Municipal.
