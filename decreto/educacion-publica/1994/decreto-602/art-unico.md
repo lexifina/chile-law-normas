@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese en el artículo 2° del Decreto Supremo de Educación N° 351 de 8 de Julio de 1994, los nombres del Ministro de Educación "Ernesto Schiefelbein Fuenzalida" por el de "Sergio Molina Silva", y el del Subsecretario de Educación "Gonzalo Undurraga Mackenna" por el de "Jaime Pérez de Arce Araya".
