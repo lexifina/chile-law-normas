@@ -1,0 +1,2 @@
+Artículo único: Introdúcese la siguiente sustitución al artículo 75 del Reglamento de Ceremonial Público y Protocolo, contenido en el decreto supremo Nº150, de 1990, del Ministerio de Relaciones Exteriores y sus modificaciones posteriores:
+a) En el numeral 1 de la letra B) intercálense entre las palabras ''Diputado del distrito por antigüedad" y ''Contralor Regional", la expresión ''Presidente de la Corte de Apelaciones". Suprímanse, por tanto, las palabras ''Presidente de la Corte de Apelaciones", de su actual ubicación.
