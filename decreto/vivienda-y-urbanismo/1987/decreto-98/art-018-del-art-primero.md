@@ -1,1 +1,1 @@
-Artículo 18.- La mujer casada beneficiaria de algunos de los subsidios a que se refiere el presente reglamento, se presumirá separada de bienes conforme a lo dispuesto en el artículo 41 de la ley N° 18.196.
+ARTICULO 18° La mujer casada beneficiaria de algunos de los subsidios a que se refiere el presente reglamento, se presumirá separada de bienes conforme a lo dispuesto en el artículo 41° de la ley 18.196.
