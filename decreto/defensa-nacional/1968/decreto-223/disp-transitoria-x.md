@@ -1,0 +1,3 @@
+Artículo Transitorio. - No obstante lo establecido en el Art. 62 del presenta Reglamento, durante el año 1968 y a contar desde la fecha de publicación de este decreto en el Diario Oficial, las rentas de las concesiones otorgadas antes de dicha fecha se reajustarán en el porcentaje en que aumentó el Indice a que se refiere dicho artículo en el año calendario 1967.
+Asimismo los nuevos montos que el presente Reglamento ha asignado a las tarifas, regirán en relación con las concesiones marítimas en vigor, a contar de la publicación de este decreto en el Diario Oficial.
+Lo dispuesto en los incisos precedentes se aplicará automáticamente, sin necesidad de decreto o resolución especial que modifiquen las concesiones otorgadas.
