@@ -1,0 +1,1 @@
+1.- Apruébese la siguiente Ordenanza de Registro de Personas Jurídicas Receptoras de Fondos Públicos que regula el Registro de Personas Jurídicas Receptoras de Fondos Públicos, para la Municipalidad de Cartagena según la ley Nº 19.862.
