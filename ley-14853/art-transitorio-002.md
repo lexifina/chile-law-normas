@@ -1,0 +1,1 @@
+ARTICULO 2°. El Registro Municipal de Mujeres y Extranjeros formado durante el período de inscripción electoral extraodinaria, iniciado a contar desde el 1° de Enero de 1946, tendrá el valor del "Registro Electoral de Mujeres", creado por la ley N° 9.292, de 14 de Enero de 1949.
