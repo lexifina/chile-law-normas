@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Pescadores y Acuicultores Río Pudeto Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros del Notario Público Titular de Ancud, don Juan Roberto Arias Garrido, bajo los números 470 y 471, con fecha 25 de Octubre de 1991, y en el documento protocolizado ante el mismo notario bajo el No. 501, con fecha 21 de Noviembre de 1991.
