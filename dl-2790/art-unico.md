@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Carmen Undurraga Anayas, para todos los efectos legales, el tiempo servido entre el 10 de Junio de 1956 y el 20 de Octubre de 1956; desde el 1º de Febrero de 1957 y el 30 de Junio de 1957 y entre el 15 de Septiembre de 1958 y el 19 de Noviembre de 1958.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
