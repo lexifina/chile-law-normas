@@ -1,0 +1,1 @@
+Quinto. La Entidad Auditora deberá solicitar a los usuarios que desembarcan y trasladan el recurso en camiones, que presenten, previo al inicio del desembarque, una nómina con los camiones que utilizará que incluya, entre otros, nombre del propietario, patente y peso neto.

@@ -1,0 +1,1 @@
+Décimo Noveno. Al día siguiente de emitido el certificado la Entidad Auditora deberá remitir al usuario una Guía de Despacho o Factura, según corresponda, por el servicio prestado. Los primeros cinco días de cada mes la Entidad Auditora emitirá las facturas, por los servicios prestados, a cada usuario, adjuntando una copia del FORM-RMC-02.
