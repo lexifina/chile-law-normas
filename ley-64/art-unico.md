@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a doña Melchora Duran v. de Madrid el goce de la pension de montepío que le corresponderia si su marido don Daniel Madrid hubiese obtenido el permiso necesario para contraer matrimonio.
