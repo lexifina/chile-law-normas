@@ -1,0 +1,2 @@
+ADOPTA LAS RESOLUCIONES QUE INDICA RELACIONADAS CON EL PERSONAL DE NOTARIAS Y CONSERVADORES DE BIENES RAICES Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
