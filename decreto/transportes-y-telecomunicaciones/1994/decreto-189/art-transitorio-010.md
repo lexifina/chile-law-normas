@@ -1,0 +1,1 @@
+Artículo 10° Durante los primeros tres meses, contados desde la fecha de publicación de este Reglamento en el Diario Oficial, el plazo indicado en el inciso primero del artículo 48° será de diez días hábiles.
