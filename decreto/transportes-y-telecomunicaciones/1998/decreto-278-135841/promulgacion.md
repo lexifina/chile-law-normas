@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en la división de Bienes Nacionales del Ministerio de Bienes Nacionales y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.- Eduardo Aninat Ureta, Ministro de Hacienda.-
+Lo que transcribo para su conocimiento.- Saluda a Ud., Patricio Muñoz Villela, Jefe Depto. Administrativo.
