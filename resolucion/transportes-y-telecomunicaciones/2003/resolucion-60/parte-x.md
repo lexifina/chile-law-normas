@@ -1,0 +1,2 @@
+Modifícase la resolución Nº19 de 1999, del Ministerio de Transportes y Telecomunicaciones reemplazándose el párrafo segundo por el siguiente:
+"A contar del 15 de agosto del año 2003, sólo podrán incorporarse a la prestación de servicios rurales en la provincia y comunas antes señaladas, vehículos nuevos, entendiéndose por éstos, aquellos cuyo año de fabricación anotado en el Registro Nacional de Vehículos Motorizados, que mantiene el Registro Civil, corresponda al mismo año en que se solicita su incorporación.".
