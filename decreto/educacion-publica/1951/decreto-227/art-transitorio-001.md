@@ -1,0 +1,1 @@
+Artículo l.o El personal actualmente en servicio en la Subsecretaría y Direcciones Generales podrá ser nombrado en los cargos administrativos de la Primera Categoría cuando tenga más de dieciocho años de servicios en las reparticiones dependientes de Ministerio de Educación Pública y acredite la competencia necesaria para el desempeño del cargo.

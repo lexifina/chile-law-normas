@@ -1,0 +1,1 @@
+Artículo 4.o En la Educación Pública, el personal no titulado, nombrado en propiedad antes del l.o de Enero de 1949, continuara desempeñando sus cargos en igual carácter y será considerado en las mismas condiciones que los titulados, para los casos de permutas.
