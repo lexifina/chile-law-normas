@@ -38,7 +38,7 @@ SECCION CUARTA DEL INTERVENTOR
 SECCION QUINTA DEL RECHAZO DEL CONVENIO
 SECCION SEXTA DE LA NULIDAD Y RESOLUCION DEL CONVENIO
 TITULO XIII DE LOS DELITOS RELACIONADOS CON LAS QUIEBRAS
-1.- De la calificación de la quiebra
+1.- De la calificación de la quiebra.
 2.- De los cómplices de quiebra fraudulenta.
 3.- Del procedimiento de calificación
 4.- De las penas.
