@@ -1,0 +1,1 @@
+Artículo Décimo: Sin perjuicio de lo dispuesto por el inciso cuarto del articulo 5º, la Comisión podrá, de oficio o a petición de parte, adoptar medidas tendientes a garantizar la reserva de identidad de quienes le proporcionen antecedentes o colaboren en sus tareas.
