@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada al organismo técnico de capacitación "Apialan Asociación Gremial", RUT 70.382.000-K, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Notifíquese la presente resolución al organismo técnico de capacitación sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
