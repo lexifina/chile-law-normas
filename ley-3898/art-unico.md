@@ -1,0 +1,3 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de un millon de pesos en socorrer a las personas que hayan quedado sin hogar en las provincias de Atacama i Coquimbo por causa del terremoto del 10 del presente.
+Autorízase, asimismo, al Presidente de la República para invertir hasta la suma de quinientos mil pesos en las reparaciones mas urjentes de los edificios i obras fiscales i en las medidas que sean necesarias para regularizar la marcha de los servicios públicos.
+Las sumas anteriores se deducirán de las rentas jenerales.
