@@ -1,0 +1,1 @@
+Artículo 5º.- Los subsidios de cesantía concedidos o devengados con anterioridad a la vigencia del presente decreto ley, continuarán tramitándose y pagándose en los mismos términos y condiciones que para su otorgamiento establecían las leyes vigentes a la sazón.
