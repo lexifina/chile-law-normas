@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Japón, adoptado por Cambio de Notas de fecha 9 de julio de 1996, relativo al Programa de Voluntarios Japoneses para la Cooperación en Ultramar; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
