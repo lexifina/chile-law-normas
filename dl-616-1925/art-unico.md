@@ -1,0 +1,1 @@
+Artículo único.- Supleméntase en la cantidad de veintiseis quinientos pesos ($ 26,500), el número 108, de la partida 2.a del Presupuesto del Interior, destinados a los gastos que demande la publicación de la Recopilacion de Leyes, por órden numérico.
