@@ -1,0 +1,3 @@
+EXPROPIA INMUEBLE DENOMINADO HIJUELA PRIMERA DEL FUNDO UCUQUER
+Núm. 269.- Llay - Llay, 11 de Diciembre de 1986.- Vistos: El Decreto Alcaldicio Nº 252, de 25 de Noviembre de 1986; la autorización otorgada por el señor Intendente Regional, Por Oficio Ordinario 4/1719 de 28 de Noviembre de 1986: el informe de la Comisión Tasadora de 10.12.86; lo dispuesto en el Decreto Ley 2.186 de 1978 y las Facultades y Atribuciones que me confieren los Art. 6º, 12º, 13º y 42º letra b) del Decreto 1.289, Ley Orgánica de Municipios y Administración Comunal, lo previsto en los Decretos Leyes Nºs. 25 y 34, de la H. Junta de Gobierno,
+Decreto:
