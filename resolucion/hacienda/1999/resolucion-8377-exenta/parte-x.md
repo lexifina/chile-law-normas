@@ -1,0 +1,1 @@
+1º) Sustitúyese en la resolución Nº 6.080, de fecha 10-09-99, modificada por la Res. Nº Ex. 6.444, de fecha 24-09-99, en el resolutivo 10º) la expresión ''1º de enero del año 2000'', por la expresión ''1º de julio del año 2000''.
