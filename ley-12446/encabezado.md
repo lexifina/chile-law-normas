@@ -1,0 +1,4 @@
+Ley núm. 12446
+RECONOCE COMO COOPERADORAS DE LA FUNCIÓN EDUCACIONAL DEL ESTADO Y DECLARA VÁLIDOS LOS TÍTULOS QUE OTORGAN LAS ESCUELAS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
