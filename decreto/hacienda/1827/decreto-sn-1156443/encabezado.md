@@ -1,0 +1,3 @@
+CERTIFICADO DE LA TESORERÍA JENERAL CONTRA LAS ADUANAS JENERAL DE SANTIAGO Y PRINCIPAL DE VALPARAISO.
+Santiago, Julio 20 de 1827.
+El Vice-Presidente de la República ha acordado y decreta:
