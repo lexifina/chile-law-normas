@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Golf y Equitación Angostura'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de agosto de 1998, 17 de mayo y 5 de julio de 1999, otorgadas ante los Notarios Públicos de Santiago, don Humberto Quezada Moreno, la primera y doña María Gloria Acharán Toledo, las restantes.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado Club.
