@@ -1,0 +1,3 @@
+AUTORIZA EMISION POSTAL "40° ANIVERSARIO NACIONES UNIDAS", "AÑO INTERNACIONAL DE LA JUVENTUD"
+Núm. 1.516 exenta.- Santiago, 24 de Julio de 1985.- Vistos y considerando: Que el Directorio de la Empresa de Correos de Chile, en acuerdo N° 166/84, aprobó la emisión postal "40° Aniversario Naciones Unidas"; teniendo presente lo dispuesto en el DFL N° 10, de 1981, artículos 2°, 3°, 9° y 26°; el decreto de Interior N° 1.082, de 1971; la resolución N° 1.050, de 1980, y dictamen N° 9.189, de 1982, ambos de la Contraloría General de la República, en uso de las atribuciones delegadas por el Directorio de la Empresa mediante resolución N° 2, de 1982, dicto la siguiente,
+Resolución:
