@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto por el número 3), los vehículos respecto de los cuales se acredite que su Declaración de Importación fue aceptada por el Servicio Nacional de Aduanas dentro de los treinta días siguientes a la fecha de vigencia de esa disposición, se regirán por el antiguo artículo 6º del decreto supremo Nº211, de 1991 (M.T.T.).
