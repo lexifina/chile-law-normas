@@ -1,0 +1,1 @@
+Art. 2.o transitorio.- Deróganse las disposiciones de la lei de 22 de diciembre de 1881, de 22 de setiembre de 1890, y número 2,406, de 9 de setiembre del año 1910, en todo lo que fueren contrarias a la presente lei.
