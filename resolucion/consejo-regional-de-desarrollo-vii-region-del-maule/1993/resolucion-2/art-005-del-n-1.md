@@ -1,0 +1,1 @@
+Artículo 5: La vialidad no estructurante obligatoria del presente Seccional estará compuesta por las vías de ancho inferior a 15 mts. que el Plano PTS-01 establece, con los anchos y trazados que en él se definen.

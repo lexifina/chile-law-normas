@@ -1,0 +1,1 @@
+Artículo 3: No obstante lo establecido en el Art. 2, en aquellas áreas que en el Plano PTS-01 se establezca como uso de suelo obligatorio área verde o equipamiento, predominará el uso de suelo que el Plano determina.

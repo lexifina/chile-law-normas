@@ -1,0 +1,1 @@
+Artículo 4: La vialidad estructurante obligatorio del presente seccional estará compuesta por las vías de ancho igual o superior a 15 mts. que el Plano PTS-01 establece, con los anchos y trazados que en él se definen.
