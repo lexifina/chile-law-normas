@@ -1,0 +1,2 @@
+La subrogación del cargo de Jefe de la Oficina Provincial de Osorno, será ejercida en primer lugar por don Carlos Alarcón Vásquez (Run. 7.888.569-6), actual profesional grado 9º EUR, de la planta de profesionales de este Ministerio, y en segundo lugar don Jaime Reyes Montecinos (Run. 7.231.883-8), actual Ingeniero (E) Agrícola, grado 8º EUR, de la Planta adscrita del Ministerio de Bienes Nacionales.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar del 01 de marzo de 2001.
