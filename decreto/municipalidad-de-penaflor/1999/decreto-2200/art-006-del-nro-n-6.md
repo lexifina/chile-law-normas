@@ -1,0 +1,1 @@
+Artículo 6.- Para efectos de inscripción, el registro permanecerá abierto durante todo el año; sin embargo, el cierre anual será cada 31 de mayo, salvo cuando la inscripción solicitada se haga efectiva durante el transcurso del mes en comento.
