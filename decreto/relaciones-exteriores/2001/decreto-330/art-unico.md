@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto "Apoyo a la Asociación de Municipalidades de la Región del Bío-Bío", suscrito con fechas 16 y 18 de enero de 2001; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
