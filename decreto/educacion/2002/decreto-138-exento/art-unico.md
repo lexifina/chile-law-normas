@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Puente Presidente Ibáñez, ubicado en la comuna y provincia de Aisén, XI Región de Aisén del General Carlos Ibáñez del Campo, incluyendo el área delimitada por el polígono A, B, C, D, A, según se indica en plano adjunto, que forma parte del presente decreto.
