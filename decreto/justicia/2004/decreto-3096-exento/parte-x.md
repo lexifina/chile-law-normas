@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Isidora Zegers Montenegro - Facultad de Artes - Universidad de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de enero y 13 de julio de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Jaime Morandé Orrego.
