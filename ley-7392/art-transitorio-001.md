@@ -1,0 +1,1 @@
+Artículo Transitorio.- Las disposiciones de la presente ley no excluyen la aplicación al Servicio de Correos y Telégrafos de las medidas que el Presidente de la República adopte con arreglo a la ley N.o 7,200, de 18 de Julio del presente año, salvo en cuanto se refiere a nombramientos y ascensos del personal".
