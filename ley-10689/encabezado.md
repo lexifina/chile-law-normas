@@ -1,0 +1,3 @@
+DETERMINA QUE LOS TITULOS QUE INDICA DE LA LEY 8,282 SE APLICARAN A LOS EMPLEADOS DE LA CORPORACION DE FOMENTO DE LA PRODUCCION
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
