@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO LA INTERNACION DE UN FURGON CUYAS CARACTERISTICAS SEÑALA, DESTINADO A LA ASISTENCIA PUBLICA DE CARTAGENA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
