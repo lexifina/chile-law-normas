@@ -1,6 +1,6 @@
 # Ley 18.583: LEY ORGANICA CONSTITUCIONAL QUE FIJA PLANTA DEL SERVICIO ELECTORAL Y MODIFICA LEY N° 18.556
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29974&idVersion=1986-12-13>
-- Date: 1986-12-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de diciembre de 1986 (1986-12-13); publicada en el Diario Oficial el 13 de diciembre de 1986, promulgada el 4 de diciembre de 1986)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29974&idVersion=1987-09-22>
+- Date: 1987-09-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de septiembre de 1987 (1987-09-22))
 - Text layer: html
 - Units: 6
