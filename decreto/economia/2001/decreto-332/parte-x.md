@@ -2,11 +2,9 @@
 a) Fórmulas Tarifarias:
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-a.2 Cargo variable por consumo de agua potable
-($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable ($/m3): CVAP
 CVAP = CV1 x IN2 + CV2 x IN3
-a.3 Cargo variable por servicio de alcantarillado
-de aguas servidas ($/m3): CVAL
+a.3 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV3 x IN4 + CV4 x IN5
 b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende los sistemas de las localidades de: Osorno, Castro, Futrono y Dalcahue.
@@ -235,8 +233,10 @@ Si la disposición se efectúa con tratamiento, el costo de capacidad del sistem
 Si la disposición se efectúa con tratamiento, el costo de capacidad del sistema de disposición se incrementará en 1.032 pesos por metro cúbico para los sistemas de las localidades de Puerto Varas - Llanquihue, Los Muermos, Maullín, Fresia y Frutillar.
 Si la disposición se efectúa con tratamiento, el costo de capacidad del sistema de disposición se incrementará en 743 pesos por metro cúbico para los sistemas de las localidades Dalcahue, Ancud, Achao, Quellón, Chonchi, Calbuco, Chaitén, Corral, Castro, Puerto Montt y Futaleufú.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período de un año, por los montos de aporte establecidos en el punto 3.
-Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Los Lagos S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
-5. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Los Lagos S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario
+del proyecto del interesado.
+5. Los valores resultantes de la aplicación de los
+cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
 Tasa de Impuesto Relevante Factores
 15 1,0000000
 16 1,0032051
