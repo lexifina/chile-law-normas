@@ -1,0 +1,3 @@
+APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS PARA LA EMPRESA DE SERVICIOS SANITARIOS AGUAS DE COLINA S.A.
+Núm. 31.- Santiago, 23 de enero de 1997.- Visto: Lo dispuesto en el Decreto con Fuerza de Ley Nº 70 de 1988 del Ministerio de Obras Públicas; el Decreto Supremo Nº 453, del 12 de diciembre de 1989 y el Decreto Supremo Nº 182 del 31 de marzo de 1995 ambos del Ministerio de Economía, Fomento y Reconstrucción, el artículo 10º de la Ley 10.336; la Ley Nº 18.902, el Estudio Tarifario realizado por la Superintendencia de Servicios Sanitarios y estos antecedentes.
+D e c r e t o:
