@@ -1,0 +1,7 @@
+DEJA SIN EFECTO RESOLUCION Nº 183, DE 2000 Y MODIFICA PUNTOS DE RESOLUCION Nº 131, DE 1999
+Núm. 1.- Coyhaique, 3 de enero de 2001.- Vistos: Resoluciones Nº131 (25/05/99) y 183 (02/08/00), del Director Servicio Salud Aysén, que establecen sectores autorizados extracción y condiciones comercialización mariscos bivalvos, picorocos y locos para XI Región y Protocolos análisis toxicológico Nº 342, 351, 357 y 378 emitidos entre 27/10/00 y 02/12/00, del Laboratorio Marea Roja Servicio Salud Aysén.
+Considerando: que Cholga y Almeja, procedentes Monitoreo Mariscos Bivalvos Litoral Aysén, arrojaron resultados negativos a V.D.M. y negativos o bajo nivel regulatorio para V.P.M. en siguientes Estaciones Monitoreo: Seno Gala, Isla Concoto, Isla García, Seno Miller, Isla Toto, Isla Manuel, Isla Gama-Zañartu, Canal King, Seno Magdalena, Isla Sierra, Grupo Enjambre e Isla Teresa; que consumo no constituye riesgo salud personas.
+Teniendo presente: Código Sanitario; Reglamento Sanitario Alimentos, DS Nº977/97 Minsal; decreto supremo Nº42/86 Minsal; resoluciones Nº 520/96 y 488/97 Contraloría General República, y en uso facultades decreto ley Nº2.763/79, dicto:
+R e s o l u c i ó n:
+Nota:
+El N° 1 de la RES 271, Salud, publicada el 21.03.2002, ratificó para la jurisdicción territorial de este Servicio la RES 12, promulgada el 24.01.2002, la que dispone la derogación de la presente norma. Dicha RES 12 no ha sido publicada en el Diario Oficial.
