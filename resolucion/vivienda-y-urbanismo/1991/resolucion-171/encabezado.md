@@ -1,5 +1,4 @@
 MODIFICA LIMITES MAXIMOS DEL SUBSIDIO HABITACIONAL ESTABLECIDO EN EL DECRETO No. 140, DE 1990, PARA LAS REGIONES QUE INDICA
-(Resolución)
 Santiago, 10 de Mayo de 1991.- Hoy se resolvió lo que sigue:
 Núm. 171.- Visto: El DS No. 140 (V. y U.), de 1990, que reglamenta los Programas de Viviendas Progresivas, y en especial lo dispuesto en la letra b) de su artículo 16; y,
 Considerando:
