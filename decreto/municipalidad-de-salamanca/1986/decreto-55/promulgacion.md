@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República. Infórmese al St. Intendente de la IV Región de Coquimbo.- Roberto Rondanelli Hidalgo, Alcalde de Salamanca.- Mariano Mesa Astudillo, Secretario Municipal.
