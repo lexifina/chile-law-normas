@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA PARA EL COBRO DEL SERVICIO DE ASEO DOMICILIARIO
+Núm. 458 exento.- Diego de Almagro, 17 de junio de 1996.- Vistos: La sentencia de fecha 24.08.92, del Tribunal Electoral (TER), y el Acta Constitutiva del Concejo Municipal de fecha 26.09.92; la Resolución N° 55, de 1992, de la Contraloría General de la República; las facultades que me confiere la Ley 18.695, de 1988, Orgánica Constitucional de Municipalidades, modificada por la Ley 19.130, de 1992 y sus modificaciones posteriores; dispuesto en los artículos 6°, 7° y 8° del D.L. N° 3.063, de 1979, Ley de Rentas Municipales y sus modificaciones introducidas por la Ley N° 19.388; el Acuerdo N° 1 de fecha 17 de junio de 1996, del H. Concejo Municipal, y,
+Considerando: La necesidad de reglamentar el cálculo y cobro de la tarifa de aseo domiciliario de la comuna.
+D e c r e t o:
