@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar desde el 01 de Junio de 1989, la renuncia voluntaria presentada por D. María Angélica Vega Pinto (RUT No. 6.853.775-4), Ingeniero Comercial, al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la. Región, Iquique, grado 5° EUS., del Escalafón Directivos de Secretarios Regionales Ministeriales de Economía, dispuesto por Decreto No. 168 de 1987.
+Déjase constancia que la Sra. Vega Pinto, no se encuentra sometida a sumario administrativo ni a investigación sumaria en trámite.
