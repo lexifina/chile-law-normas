@@ -1,1 +1,2 @@
-Artículo quinto: Los proyectos deberán contemplar recursos económicos del Ministerio no inferior a 91 U.T.M. -ni superior a 650 U.T.M.-, dentro de las disponibilidades presupuestarias.
+Artículo Quinto: Los proyectos deberán contemplar recursos económicos del Ministerio no inferior a 41 U.T.M. ni superior a 650 U.T.M., dentro de las disponibilidades presupuestarias.
+Los proyectos cuya cobertura abarque tres o más Regiones podrán contemplar recursos económicos de aporte ministerial hasta por la suma de 1.900 Unidades Tributarias mensuales. Esta modalidad se aplicará de conformidad a las bases administrativas de postulación.
