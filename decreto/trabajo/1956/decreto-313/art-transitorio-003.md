@@ -1,1 +1,0 @@
-Artículo 3.o Dentro de los noventa días siguientes a la vigencia del presente texto, el Directorio de la Confederación de los Trabajadores del Cobre deberá solicitar la aprobación de los estatutos de dicha institución para poder actuar en conformidad a las disposiciones del Título IV.
