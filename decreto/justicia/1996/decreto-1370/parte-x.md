@@ -1,0 +1,3 @@
+1.- Declárase disuelta la entidad denominada "Fundación Santo Cura de Ars", cuya personalidad jurídica fue concedida por Decreto Supremo Nº 5465, de fecha 27 de noviembre de 1956, la que tiene domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Arzobispado de Santiago.
+3.- La entrega de los bienes de la "Fundación Santo Cura de Ars", al Arzobispado de Santiago, se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado, que levantará en acta triplicada debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
