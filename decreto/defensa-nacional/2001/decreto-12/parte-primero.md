@@ -1,0 +1,1 @@
+Primero: El Comité Olímpico de Chile es una corporación autónoma de derecho privado, constituida de conformidad con los principios fundamentales del Olimpismo, que tiene por domicilio la ciudad de Santiago, y que estará integrado por las Federaciones Deportivas Nacionales que se afilien a él y acepten su estatuto y reglamentos.
