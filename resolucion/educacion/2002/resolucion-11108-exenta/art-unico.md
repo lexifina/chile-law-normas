@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a la soprano chilena señorita Verónica Villarroel González, por su brillante trayectoria en el área de la lírica, reconocida ampliamente en nuestro país y en el extranjero.
