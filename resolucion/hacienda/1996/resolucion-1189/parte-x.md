@@ -1,0 +1,3 @@
+1.- Desígnase a la Abogado doña Eliana Teresa Lizana Palma, Rut. 6.368.944-0, Planta de Directivos, Jefe de Sección grado 6° EU., para que se desempeñe como Abogado Provincial de Santiago, con competencia en las comunas comprendidas en el territorio jurisdiccional de la Sede Santiago Oriente de la Tesorería Regional Metropolitana, esto es en la comunas de Providencia, Vitacura, Lo Barnechea, Las Condes, Ñuñoa, La Reina, Macul, Peñalolén y La Florida.
+2.- Desígnase al Abogado don Fernando Aníbal Pinto Miranda, Rut. 8.386.170-3, Planta de Directivos, Jefe de Sección grado 6° EU., para que se desempeñe como Abogado Provincial de la provincia de Valparaíso.
+3.- Déjase sin efecto la resolución interna N° 1.375, de 6 de octubre de 1995, D.O. de 20 de noviembre de 1995.
