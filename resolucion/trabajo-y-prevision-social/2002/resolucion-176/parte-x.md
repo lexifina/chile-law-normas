@@ -1,0 +1,2 @@
+Apruébase la reforma de estatutos de la sociedad filial de A.F.P. Provida S.A. "Provida Internacional S.A." acordada en la Junta General Extraordinaria de Accionistas, celebrada el día 31 de julio de 2002, que consta del acta reducida a escritura pública con fecha 2 de agosto de 2002, ante el Notario de Santiago, don Eduardo Avello Concha.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº 18.046.-
