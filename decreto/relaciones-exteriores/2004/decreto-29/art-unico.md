@@ -1,0 +1,1 @@
+Artículo único.- Promulga la Enmienda al párrafo 2 del artículo 43 de la Convención sobre los Derechos del Niño, adoptada por la Conferencia de los Estados Partes el 12 de diciembre de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
