@@ -1,1 +1,1 @@
-Eduardo Domínguez Olivares, Jefe Departamento de Capacitación en Empresas.
+Eduardo Rodríguez Olivares, Jefe Departamento de Capacitación en Empresas.
