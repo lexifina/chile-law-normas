@@ -1,0 +1,1 @@
+- Artículo único: Apruébanse los Estatutos de la Unión Comunal de Juntas de Vecinos de la Comuna de Entre Lagos, expediente 8.559, X Región.
