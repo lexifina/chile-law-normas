@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Innergy Transportes S.A., Rol Unico Tributario 96.856.700-4, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Estación de Medición y Regulación Nacimiento-Inforsa-CMPC, provincia de Biobío, Octava Región.
