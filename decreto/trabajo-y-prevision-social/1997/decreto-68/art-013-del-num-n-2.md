@@ -1,0 +1,1 @@
+Art. 13º.- La cuota del servicio total de la deuda por préstamos, más los compromisos que tenga el afiliado por concepto de créditos en casas comerciales, no podrán en ningún caso comprometer más del 15% de la remuneración imponible para pensiones del afiliado o de suspensión según corresponda.
