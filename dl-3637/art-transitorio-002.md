@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- La referencia que se hace al Senado en el artículo 219 del Código Orgánico de Tribunales, según su nuevo texto fijado por este decreto ley, se entenderá hecha a la Junta de Gobierno hasta que el Senado entre en funciones, de acuerdo a la nueva Constitución Política de la República de Chile.
