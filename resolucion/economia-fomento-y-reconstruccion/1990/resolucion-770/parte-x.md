@@ -1,6 +1,0 @@
-Por resolución No. 770, de 15 de Junio de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Aquachile S.A., R.U.T. No.
-79.800.600-2, domiciliada en la ciudad de Santiago, para ampliar las actividades pesqueras, autorizadas por resolución No. 1794, de 1989, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo de los recursos Salmón plateado, Salmón cereza y Salmón del Atlántico, en el sector denominado Punta Yelcho, Caleta Bluff, Fiordo Aysén, Comuna y Provincia de Aysén, XI Región, en un área de 20.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2191 y la Carta del Instituto Hidrográfico de la Armada No. 827:
-Vértice: A Latitud: 45° 28'01,00" S Longitud: 72° 53'01,00" W
-Vértice: B Latitud: 45° 28'06,00" S Longitud: 72° 52'55,00" W
-Vértice: C Latitud: 45° 28'08,00" S Longitud: 72° 52'58,00" W
-Vértice: D Latitud: 45° 28'03,00" S Longitud: 72° 53'05,00" W Los smolts de las especies salmonídeas serán adquiridos de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
