@@ -1,0 +1,1 @@
+Artículo primero.- Concédese liberacion de derechos, hasta por la suma de veinte mil pesos ($ 20,000) oro, para las mercaderías que se internen por la Aduana de Valparaiso, para la construccion e instalacion del Hospital Británco.
