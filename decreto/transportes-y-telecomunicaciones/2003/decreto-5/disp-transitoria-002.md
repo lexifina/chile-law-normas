@@ -1,0 +1,1 @@
+Artículo segundo transitorio. En el plazo de noventa días contados desde la publicación de este Decreto el Consejo deberá dictar su reglamento interno, mediante el cual se establecerán las normas necesarias para su funcionamiento y toma de decisiones.
