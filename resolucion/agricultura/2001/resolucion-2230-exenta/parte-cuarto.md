@@ -1,0 +1,1 @@
+Artículo cuarto El tránsito por el territorio nacional podrá efectuarse por los puertos habilitados indicados en el decreto Nº 53 del Ministerio de Agricultura de fecha 27 de mayo de 1997, publicado en el Diario Oficial de 13 de junio de 1997.
