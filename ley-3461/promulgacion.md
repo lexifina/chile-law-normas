@@ -1,0 +1,1 @@
+Y por cuanto, oido el Consejo de Estado, ha tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como lei de la República.- Santiago, seis de enero de mil novecientos diecinueve.- Juan Luis Sanfuentes.- Luis Barros Borgoño.
