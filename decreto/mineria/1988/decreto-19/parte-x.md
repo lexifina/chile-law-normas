@@ -1,0 +1,4 @@
+1° Desígnase a contar desde el 01 de marzo de 1988 a don Renato Vásquez Guzmán, R.U.T. No. 5.936.209-7, actual funcionario de SERPLAC, en el cargo de Secretario Regional Ministerial de Minería de la XIa. Región Aysén del Gral. Carlos Ibáñez del Campo, Grado 5° de la E.U.S. del Escalafón Directivo de la Planta de la Secretaría y Administración General del Ministerio de Minería, con sede en la ciudad de Coyhaique.
+2° Déjase establecido que con la presente designación el Sr. Renato Vásquez Guzmán, cesa en el cargo que desempeñaba en SERPLAC.
+3° El funcionario antes individualizado deberá rendir fianza en el cumplimiento de sus funciones, situación que será verificada por el Ministerio de Minería, y asumirá su cargo en la fecha indicada, sin esperar la total tramitación del presente decreto.
+4° Impútese el gasto correspondiente al subtítulo 21, ítem 01, asign. 001, del presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
