@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico las Casas Patronales, bodegas y parque del antiguo fundo "El Salto", ubicadas en la esquina nororiente de Avda. Américo Vespucio con calle El Salto, de la ciudad de Santiago, Región Metropolitana.
