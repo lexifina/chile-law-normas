@@ -1,2 +1,0 @@
-1.- Compleméntase el punto 1a., de la resolución No. 981 del 29.07.85, agregándose al final del párrafo lo siguiente:
-"Cuando el país de origen tenga prohibida la aplicación de fumigantes a los granos, este tratamiento podrá reemplazarse por la aplicación de insecticidas en mezclas homogéneas con el grano, previo al carguío del barco, en dosis y formulaciones indicadas por el Servicio las cuales deben consignarse en el Certificado Fitosanitario correspondiente".
