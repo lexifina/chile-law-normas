@@ -1,0 +1,2 @@
+1.- Declárase Oficial el III Salón Mundial de Equipos y Técnicas de la Vid, el Vino y los Destilados, Vinitech - América Latina 2005, organizado por la Sociedad Nacional de Agricultura - Federación Gremial, a efectuarse en el recinto Centro Cultural Mapocho, de Santiago, entre los días 14 y 16 de julio de 2005, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
