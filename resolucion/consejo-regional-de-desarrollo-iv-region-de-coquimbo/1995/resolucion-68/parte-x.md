@@ -1,0 +1,1 @@
+1.- Promúlgase la Modificación del Plan Regulador Comunal de La Serena, Sector El Faro, en los términos que fue aprobado por el Consejo Regional en su Acuerdo N° 269, adoptado en su Sesión Ordinaria N° 51, del 30 de Mayo de 1995.
