@@ -1,0 +1,1 @@
+Artículo 10.° Las sumas sancionadas por la Ley de Presupuestos para 1960 en los ítem de sobresueldos y gastos variables del departamento de Estudios Financieros, pasarán a incrementar iguales ítem en la Dirección de Presupuestos.

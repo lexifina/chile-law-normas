@@ -1,0 +1,1 @@
+Artículo 5.° La primera diferencia de remuneraciones que resulte de la aplicación de la presente ley se enterará en las Cajas de Previsión respectiva en cinco cuotas iguales, que se descontarán mensualmente al personal.
