@@ -1,0 +1,6 @@
+DICTA REGLAMENTO DEL CONSEJO ECONOMICO Y SOCIAL COMUNAL
+Núm. 12.- Padre Las Casas, julio 17 de 2000.- Vistos:
+1. El mérito del mandato dispuesto en el artículo 107, inciso 1º, de la Constitución Política del Estado, la que después señala que la administración local de cada comuna o agrupación de comunas que determine la ley reside en la Municipalidad, precisa que estará constituida por el Alcalde, que es su máxima autoridad y por el Concejo, acotando que la Ley Orgánica de la Corporación ''establecerá un Consejo Económico y Social Comunal de carácter consultivo''.
+2. Lo establecido en el artículo 94 de la ley 18.695 Orgánica Constitucional de Municipalidades que le fuera incorporado de acuerdo a lo dispuesto en el artículo 1º Nº 44 de la ley Nº 19.602, publicada en el Diario Oficial de la República de Chile, en su edición del día 25 de marzo de 1999 que regula la existencia de dichos entes a la vez que señala que la integración, organización, competencias y funcionamiento de los consejos serán determinados por cada Municipalidad, en un reglamento que el Alcalde someterá a la aprobación del Concejo.
+3. Lo dispuesto en los artículos 1º, 2º, 5º letra d), 12º de la ley Nº 18.695, dicto el siguiente:
+REGLAMENTO DEL CONSEJO ECONOMICO Y SOCIAL COMUNAL DE LA MUNICIPALIDAD DE PADRE LAS CASAS
