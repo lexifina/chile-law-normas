@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Ex-Alumnos de Ingeniería Comercial de la Universidad Gabriela Mistral", que podrá usar también su nombre abreviado como "INGECOM U.G.M.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de junio de 2001 y 9 de mayo de 2002, otorgadas ante Notario Público de Santiago, don Gonzalo Hurtado Morales.
