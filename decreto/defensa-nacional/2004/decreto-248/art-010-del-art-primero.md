@@ -1,0 +1,1 @@
+Artículo 10º.- Toda referencia hecha por los Convenios MARPOL y SOLAS, señalados en el artículo segundo, sus anexos o sus disposiciones complementarias a la Administración, se entenderán referidas, para los efectos del presente reglamento a la Dirección General del Territorio Marítimo y de Marina Mercante.

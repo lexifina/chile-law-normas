@@ -1,0 +1,1 @@
+Artículo 16º.- El cumplimiento de las obligaciones establecidas en este reglamento, acreditado documentalmente con los certificados emitidos por la Autoridad Marítima competente, constituye, salvo prueba en contrario, presunción del buen estado de la nave o artefacto naval para el servicio a que está destinada, según su clase y tipo.

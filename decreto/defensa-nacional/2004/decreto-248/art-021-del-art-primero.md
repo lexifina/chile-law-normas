@@ -1,0 +1,1 @@
+Artículo 21º.- Toda nave mercante y especial, y todo artefacto naval, será inspeccionado cada 12 meses, con el objeto de refrendar o renovar sus certificados de seguridad, de acuerdo con las normas del presente título, sin perjuicio de lo dispuesto en los artículos siguientes.

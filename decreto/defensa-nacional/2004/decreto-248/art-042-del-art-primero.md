@@ -1,0 +1,1 @@
+Artículo 42º.- En toda inspección reglamentaria o revista de cargo que tenga por objeto otorgar, renovar o refrendar los certificados de una nave o artefacto naval, deberán encontrarse a bordo, en su caso, el capitán, oficiales y tripulantes que conformen la dotación de cargo, a fin de facilitar la labor de éstos, entregándoles las informaciones que soliciten.
