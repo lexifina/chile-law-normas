@@ -1,0 +1,2 @@
+1°- Concédese personalidad jurídica a la corporación denominada "IGLESIA EVANGELICA LUTERANA CONGREGACION LA TRINIDAD", con domicilio en Santiago.
+2°- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos en que dan testimonio las escrituras publicas de fechas dieciocho de Agosto y veintiuno de Noviembre de mil novecientos sesenta y nueve, otorgadas ante el Notario de Santiago, don Luis Azócar Alvarez.
