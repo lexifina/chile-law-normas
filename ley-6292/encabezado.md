@@ -1,0 +1,4 @@
+Ley núm. 6.292
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA ENAJENAR EN PUBLICA SUBASTA LOS PREDIOS Y PROPIEDADES FISCALES QUE SE INDICAN
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
