@@ -1,0 +1,2 @@
+PONE TERMINO Y DESIGNA NUEVA SUBROGANCIA AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD SAN FELIPE-LOS ANDES Núm. 1.438.- Santiago, 30 de Diciembre de 1992.- Visto: lo dispuesto en los artículos 4°, 7°, 14 y 75 de la ley N° 18.834 sobre Estatuto Administrativo y lo establecido en el decreto supremo N° 154, de 24 de mayo de 1990, del Ministerio de Salud y las facultades que me confieren los artículos 24 y 32 N° 8 y 12 de la Constitución Política del Estado,
+Decreto:
