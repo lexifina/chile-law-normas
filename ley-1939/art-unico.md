@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que pueda invertir hasta la cantidad de un millon de pesos en los estudios definitivos del ferrocarril que debe unir la ciudad de la Ligua con el puerto de Arica.
