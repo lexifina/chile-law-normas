@@ -1,0 +1,1 @@
+Artículo 2.o Las solicitudes presentadas hasta el 30 de Junio de 1950 a virtud del texto primitivo del primer artículo que el artículo 5.o de la ley N.o 7,790 ordena intercalar a continuación del párrafo I del título II del decreto ley N.o 767, se seguirán despachando de acuerdo con dicho texto primitivo.
