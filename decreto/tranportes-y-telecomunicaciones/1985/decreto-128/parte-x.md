@@ -1,0 +1,1 @@
+Otórgase plazo hasta el 31.01.86, para que don Galmier Renán Morales Piccinini inicie el servicio de radiodifusión sonora en Frecuencia Modulada que le fue concedido, para la ciudad de Punta Arenas, por Decreto Supremo N° 99 de fecha 31 de Mayo de 1982 del Ministerio de Transportes y Telecomunicaciones.
