@@ -1,0 +1,3 @@
+DESIGNA CONSEJERO Y PRESIDENTE DEL CONSEJO DEL BANCO CENTRAL DE CHILE A PERSONA QUE INDICA
+Núm. 1.547.- Santiago, 2 de diciembre de 1997.- Vistos: Lo dispuesto en los artículos 7 y 8 de la Ley Orgánica Constitucional del Banco Central de Chile, contenida en el artículo primero de la Ley Nº 18.840; los decretos supremos de Hacienda Nºs. 1.065 de 1989 y 1.155, de 1996; la aprobación previa del H. Senado que ha comunicado por oficio Nº 11.775, de 25 de noviembre de 1997, el Artículo 32 Nº 8 de la Constitución Política de la República de Chile; y, la Resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente,
+D e c r e t o:
