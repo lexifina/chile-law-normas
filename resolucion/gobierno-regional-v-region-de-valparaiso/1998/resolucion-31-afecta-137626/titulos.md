@@ -1,0 +1,1 @@
+1º Téngase por aprobada la Modificación del Plan Regulador Intercomunal de Valparaíso, Zonas Portuarias P1 y P2, aprobado por decreto supremo Nº 30 del Ministerio de Obras Públicas, publicado en el Diario Oficial el 01/03/1965, en la siguiente forma:
