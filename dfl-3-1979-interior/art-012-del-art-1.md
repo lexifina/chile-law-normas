@@ -1,1 +1,1 @@
-Artículo 12°.- Toda mercancía que cause derechos, impuestos, tasas y gravámenes presentadas al Servicio de Aduanas permanecerá bajo su potestad en los recintos habilitados hasta el momento de su retiro.
+Artículo 12°- Toda mercancía que cause derechos, impuestos, tasas y gravámenes presentada al Servicio de Aduanas permanecerá bajo su potestad en los recintos habilitados hasta el momento de su retiro.
