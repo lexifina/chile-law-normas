@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese en el Diario Oficial e insértese en el Boletín Oficial de Carabineros de Chile.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- César Raúl Benavides Escobar, General de División, Ministro de Defensa Nacional suplente.- Miguel Retamal Salas, Ministro de Educación Pública subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Roberto Linderman García, Tte. Coronel de Carabineros, Subsecretario MDN. subrogante.
