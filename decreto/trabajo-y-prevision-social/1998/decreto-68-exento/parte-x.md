@@ -1,0 +1,2 @@
+Autorízase a los vehículos del Instituto de Normalización Previsional, singularizados en anexo A que se adjunta, denominado ''nómina vehículos I.N.P. con disco fiscal'', para eximirse de la obligación de portar el distintivo fiscal, a que se refiere el artículo mencionado y en su reemplazo detentar el logotipo del Instituto.
+Déjase constancia que forma parte integrante del presente instrumento el anexo A, denominado ''nómina vehículos I.N.P. con disco fiscal''.
