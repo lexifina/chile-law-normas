@@ -1,0 +1,1 @@
+Artículo 9º: Las infracciones a la presente norma técnica serán sancionadas por el Ministro de Transportes y Telecomunicaciones, de conformidad a lo dispuesto en los artículos 36º y siguientes de la ley Nº18.168, General de Telecomunicaciones.
