@@ -1,0 +1,1 @@
+Artículo 35. Las normas que se establecen por medio de la presente resolución son sin perjuicio de aquellas contenidas en la ley de Bases del Medio Ambiente y, en general, de cualquier otra normativa relativa a materias ambientales.
