@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar desde el 11 de marzo de 1994, a don Sergio Hernández Núñez, C.I. N° 7.022.095-4, en el cargo de Subsecretario de Minería, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha indicada.
