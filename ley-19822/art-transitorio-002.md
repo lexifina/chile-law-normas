@@ -1,0 +1,1 @@
+Artículo 2º.- Las cuotas globales anuales de captura de las pesquerías sardina (Sardinops sagax) y anchoveta (Engraulis ringens) contenidas en la letra q) del artículo 2º de la ley Nº 19.713, se fijarán y regirán en el año calendario en que se publique esta ley.".
