@@ -8,3 +8,4 @@ Párrafo 3° De la Unidad Jurídica
 Párrafo 4° De la Unidad de Administración
 Párrafo 5° De la Unidad de Difusión y Relaciones Públicas.
 Párrafo 6° De la Unidad de Coordinación Provincial y Comunal
+Párrafo 7º De la Unidad de Auditoría Interna Regional
