@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ejército de Dios Unido", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 08 de junio de 1987 y 02 de enero de 1991, otorgadas ante el Notario Público de Chillán, don Manuel Bravo Bravo.
