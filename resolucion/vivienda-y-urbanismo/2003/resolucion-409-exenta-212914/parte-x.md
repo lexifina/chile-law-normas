@@ -1,0 +1,1 @@
+1.- Agregar al Quinto Llamado a Postulación año 2003, Oferta 2: vivienda Pasaje Los Minerales Nº 2961, Pob. Independencia, Calama. 2.- Aclarar que el puntaje CAS para ambas ofertas es de 563 puntos. Esta resolución se entenderá formar parte de la Res. Ex. 306 de 03.06.03.
