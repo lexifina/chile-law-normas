@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 01 de Diciembre de 1985, la renuncia voluntaria presentada a su cargo por don Sergio Eduardo Valenzuela Ramírez, (RUT. N° 3.011.126-5), Brigadier General, como Ministro Director de la Oficina de Planificación Nacional.
