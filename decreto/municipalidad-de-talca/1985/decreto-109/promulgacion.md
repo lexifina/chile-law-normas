@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial del mes de Enero de 1985 e infórmese a la Intendencia Regional.- Manuel Gamboa Valenzuela, Alcalde.- Sonia Munizaga Reyes, Secretaria Municipal (S).

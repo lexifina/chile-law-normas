@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 109.- Talca, 29 de Enero de 1985.- Vistos: Lo dispuesto en el Art. 43° del DL 3.063 de 1979, sobre Rentas Municipales, lo establecido en la Ley 18.096 y conforme a las facultades que me conceden los Arts. 12° y 13° del DL 1.289, de 1976
+Decreto:
+Refúndase la Ordenanza Municipal de Talca, publicada en el Diario Oficial de fecha 31 de Enero de 1983, complementada por otra de fecha 22 de Febrero del mismo año, publicada en el Diario Oficial, de fecha 03 de Marzo de 1983, modificada y complementada a su vez por otra de fecha 25 de Enero de 1984, publicada en el Diario Oficial de fecha 27 de Enero de 1984, en el texto que contiene este decreto con las nuevas modificaciones que en él se indican, estableciéndose como texto definitivo de "la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios", el que pasa a expresarse:
