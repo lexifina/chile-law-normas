@@ -1,0 +1,3 @@
+MODIFICA DECRETO LEY N° 3.476, DE 1980 Y ESTABLECE NORMAS PARA DETERMINAR EL MONTO Y EFECTUAR EL PAGO DE LA SUBVENCION FISCAL MENSUAL QUE INDICA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de Ley:
