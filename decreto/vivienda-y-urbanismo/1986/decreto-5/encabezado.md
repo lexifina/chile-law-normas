@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE IQUIQUE
+Santiago, 15 de Enero de 1986.- Hoy se decretó lo siguiente:
+Núm. 5.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391 y 12° letra i) del DL N° 1.305, de 1976; los artículos 44° y 45° del DFL N° 458 (V y U), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio N° 655, de 16 de Agosto de 1985, de la I. Municipalidad de Iquique; el Ordinario N° 953, de 27 de Septiembre de 1985, del Sr. Intendente I Región de Tarapacá; el Ordinario N° 772, de 04 de Octubre de 1985, de la Secretaria Ministerial de Vivienda y Urbanismo I Región de Tarapacá; el Ordinario N° 369, de 25 de Octubre de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; el Oficio N° 028471, de 10 de Diciembre de 1985, de la Contraloría General de la República; y, los demás antecedentes que se acompañan.
+Decreto:
