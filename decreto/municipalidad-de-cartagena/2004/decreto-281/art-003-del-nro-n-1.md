@@ -1,0 +1,1 @@
+Artículo 3º Las instituciones registradas deberán mantener actualizado sus antecedentes e informar a la Municipalidad de Cartagena, toda variación que se produzca en algunos de los datos contenidos en el Registro.
