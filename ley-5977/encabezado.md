@@ -1,0 +1,3 @@
+SUPLEMENTA EL PRESUPUESTO DE VARIABLES DEL MINISTERIO DE SALUBRIDAD, PREVISION Y ASISTENCIA SOCIAL, EN LA SUMA DE $ 2.799,780.98
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
