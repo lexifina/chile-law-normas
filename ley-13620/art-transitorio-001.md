@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} Artículo 1° Los días 16, 25, 26 y 27 de mayo del presente año serán considerados como trabajados por los obreros de las oficinas salitreras de Victoria y Nebraska para los beneficios legales correspondientes. Además, se les pagará la asignación familiar comprendida entre los días no trabajados con ocasión de la paralización obligada de labores.

@@ -1,0 +1,1 @@
+Artículo 2° Durante los años 1960, 1961 y 1962 la Corporación de Fomento de la Producción entregará a la Municipalidad de Pica un 10% de los fondos que corresponderán de los ingresos del cobre a las Municipalidades del departamento de Iquique. Se entenderá cumplida, con esas entregas y para esos años, la disposición establecida en el inciso 1° del artículo 5° de la ley 12.419".
