@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al psicólogo y orientador don Benito Baranda Ferran, por su genuino compromiso con la cultura de la solidaridad, por su acción y ejemplo en apoyo de los más necesitados y por su especial preocupación en la formación de valores en nuestros niños y jóvenes.
