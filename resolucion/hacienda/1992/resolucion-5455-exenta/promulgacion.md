@@ -1,0 +1,1 @@
+Anótese, Comuníquese y Notifíquese.- Por orden del Director Regional.- Eliana Mesías Santibáñez, Director Regional (S). Lo que transcribo a Ud. para su conocimiento y demás fines.- Mireya Pérez Rodríguez, Secretaria Regional.
