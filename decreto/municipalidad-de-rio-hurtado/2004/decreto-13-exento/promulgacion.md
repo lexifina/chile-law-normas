@@ -1,0 +1,1 @@
+- Jaime Gary Valenzuela Rojas, Alcalde.
