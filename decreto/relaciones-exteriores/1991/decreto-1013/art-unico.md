@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo Financiero de Donación y su Anexo, suscrito entre los Gobiernos de las Repúblicas de Chile y Francia el 10 de Octubre de 1990, para financiar un programa global de cooperación en el sector administrativo de Chile.
