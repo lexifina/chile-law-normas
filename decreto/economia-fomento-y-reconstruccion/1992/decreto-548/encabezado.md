@@ -1,5 +1,0 @@
-OFICIALIZA NOMINA DE LOS MIEMBROS TITULARES Y SUPLENTES DEL
-CONSEJO NACIONAL DE PESCA
-Núm. 548.- Santiago, 21 de Octubre de 1992.- Visto: Lo dispuesto en el artículo 32 No. 8 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura No. 18.892 y sus modificaciones contenidas en las leyes No. 19.079 y No. 19.080 cuyo texto refundido, coordinado y sistematizado fue fijado por el DS No. 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DS No. 334, de 1992, del Ministerio de Economía, Fomento y Reconstrucción; el oficio No. 1.987, de 22 de enero de 1992 de la Presidencia del Senado a S.E. el Presidente de la República; la resolución No. 956, de 01 de octubre de 1992 de la Subsecretaría de Pesca y los Informes de Cómputos de la Comisión Asesora del Subsecretario de Pesca; y la ley No. 10.336.
-Considerando: Que el artículo 146 de la Ley General de Pesca y Acuicultura, dispone que el Presidente de la República deberá oficializar la nominación definitiva de los miembros titulares y suplentes del Consejo Nacional de Pesca.
-Decreto:
