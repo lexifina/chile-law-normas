@@ -1,0 +1,1 @@
+Artículo 2.- El área de aplicación del presente Plan Regulador corresponde al área urbana delimitada por la línea poligonal cerrada que une los puntos 1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 10 - 11 - 12 - 13 - 14 - 15 - 16 - 1, que constituye el límite urbano graficado en el Plano, cuyos puntos y tramos se describen en el Artículo 6 de la presente Ordenanza.
