@@ -1,0 +1,1 @@
+Artículo 4.8.5. Los campos deportivos, gimnasios públicos, salas de box y otros locales similares destinados a educación física, estarán dotados de servicios higiénicos, duchas y camarines para ambos sexos, guardarropa y bebederos, proporcionales a las cabidas de los respectivos locales.

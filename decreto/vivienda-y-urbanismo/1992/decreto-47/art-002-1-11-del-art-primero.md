@@ -1,0 +1,1 @@
+Artículo 2.1.11. Los Planes Reguladores Intercomunales y Comunales, los Planes Seccionales y Límites Urbanos y sus modificaciones, deberán ser suscritos por el arquitecto director del trabajo y por los profesionales o especialistas que concurran con trabajos complementarios en la elaboración de ellos.

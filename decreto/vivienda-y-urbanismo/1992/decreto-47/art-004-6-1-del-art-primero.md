@@ -1,0 +1,1 @@
+Artículo 4.6.1. Estos edificios deben cumplir, en cuanto les sean aplicables, las disposiciones relativas a edificios de uso público contenidas en la presente Ordenanza, y particularmente las que se consultan en este Capítulo y en los Capítulos 1 y 3 de este Título.

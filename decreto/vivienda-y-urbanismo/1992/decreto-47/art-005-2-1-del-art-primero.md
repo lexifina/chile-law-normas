@@ -1,0 +1,1 @@
+Artículo 5.2.1. Corresponde a la Dirección de Obras Municipales inspeccionar toda construcción que se ejecute dentro del territorio de su jurisdicción y comprobar el destino que se dé a los edificios y a sus distintas dependencias.

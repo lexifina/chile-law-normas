@@ -1,0 +1,2 @@
+Artículo 7.5.1. Los sistemas o clases de edificación y los materiales no contemplados en esta Ordenanza que se utilicen en la construcción de viviendas de que trata este Título, deberán ser aprobados previamente por el Ministerio de Vivienda y Urbanismo.
+Los sistemas o clases de edificación que hayan adoptado o aprobado la ex Corporación de la Vivienda o la ex Fundación de Viviendas y Asistencia Social, no necesitarán esta aprobación.

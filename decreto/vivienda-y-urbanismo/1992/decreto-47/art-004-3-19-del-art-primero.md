@@ -1,0 +1,1 @@
+Artículo 4.3.19. Los ductos de ventilación ambiental, exceptuados los de aire acondicionado, serán de material con resistencia mínima a la acción del fuego correspondiente a la clase F-60 y no contendrán cañerías ni conducciones de instalaciones de ninguna especie.
