@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Instituto de Fomento Pesquero", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicho Instituto en los términos en que dan testimonio las escrituras públicas de seis de Enero y dieciocho de Mayo de mil novecientos sesenta y cuatro, otorgadas ante los notarios de Santiago don Gustavo Infante Lecaros, suplente del titular don Javier Echeverría Vidal y don Eliseo Peña Abos-Padilla, respectivamente.
