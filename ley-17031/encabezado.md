@@ -1,0 +1,4 @@
+LEY NUM. 17.031
+INCREMENTA LOS INGRESOS ORDINARIOS QUE SEÑALA, A CONTAR DEL PRIMER SEMESTRE DE 1969, DE LA MUNICIPALIDAD DE PORVENIR
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
