@@ -1,0 +1,2 @@
+1º.- Déjanse sin efecto los resolutivos 2º, 3º, 4º y 5º de la resolución Nº Ex. 1.101, de 12.02.99, publicada en el Diario Oficial del 15.02.99, que modifica la resolución Nº Ex. 785, de 29 de enero de 1999.
+2º.- Déjanse sin efecto los resolutivos 5º, 6º y 7º de la resolución Nº Ex. 1.112, de 12.02.99, publicada en el Diario Oficial del 17 de febrero de 1999, que complementa las resoluciones Nºs. Ex. 6.352 y 7.603, de 1998.
