@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el cabo primero don Juan Agustin Torres, concédese a su viuda doña Rosa Márquez, una pension de gracia de veinte pesos mensuales que gozará con arreglo a la lei de Montepío Militar.
