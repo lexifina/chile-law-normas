@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para notificar al Gobierno de los Estados Unidos la adhesion de Chile a las conclusiones adoptadas en la Conferencia Americana Internacional de 1890, respecto del mantenimiento de la oficina de las Repúblicas Americanas.
