@@ -1,0 +1,1 @@
+Por resolución No. 157, de 23 de Febrero de 1987, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica el numeral 2 de la resolución No. 597, de 12 de diciembre de 1984, de esta Subsecretaría, en el sentido de sustituir la frase "en una superficie de 40.000 m2. de fondo de mar" por "en una superficie de 40.024 m2. de fondo de mar".
