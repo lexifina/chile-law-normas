@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Nacional para la Defensa Ecológica del Menor de Edad", que también podrá usar el nombre de "Fundación DEM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 13 de agosto y 23 de diciembre de 1987, otorgadas ante los Notarios Públicos de Santiago, don Antonio Raveau Sotomayor, suplente de don Jaime Morandé Orrego y ante este último, respectivamente.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
