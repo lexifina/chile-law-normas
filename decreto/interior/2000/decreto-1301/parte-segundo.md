@@ -1,0 +1,1 @@
+Artículo segundo: Determínase que el presente decreto tendrá trámite extraordinario de urgencia en razón de la mayor agilización que requiere el despacho de las materias en que incide la medida dispuesta, la cual regirá a contar de la fecha de su publicación.
