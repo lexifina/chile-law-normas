@@ -1,0 +1,2 @@
+Artículo segundo.- Lo dispuesto en el presente decreto regirá para las motocicletas cuya primera inscripción en el Registro Nacional de Vehículos Motorizados se solicite a contar de la fecha de su publicación.
+Las motocicletas cuya primera inscripción en el Registro Nacional de Vehículos Motorizados se hubiere solicitado a contar del 1º de septiembre de 2001, y antes de la entrada en vigencia del presente decreto, continuarán afectas a las normas de emisión vigentes a esa época.
