@@ -1,0 +1,1 @@
+Concédese, por gracia, a doña Esperanza Espina, viuda del capitan de Ejército don Manuel Ramon Arístegui, i a sus hijos menores el derecho de disfrutar de la pension de montepío militar correspondiente al empleo de capitan.
