@@ -1,0 +1,1 @@
+Artículo 17°: Los procesos de extracción de demoliciones y excedentes o carga y descarga de otros materiales o elementos para el trabajo deberán realizarse en horarios y fechas que no produzcan trastornos en el tránsito ni molestias innecesarias a los vecinos.
