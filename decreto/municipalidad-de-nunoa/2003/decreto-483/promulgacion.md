@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a la 18ª y 33ª Comisaría de Carabineros, a la Cámara de Comercio y Turismo de Ñuñoa A.G. y a las Direcciones Municipales que corresponda.- Cúmplase y hecho, archívese.- Pedro Sabat Pietracaprina, Alcalde.- Miguel Angel Ponce de León González, Secretario Municipal.
