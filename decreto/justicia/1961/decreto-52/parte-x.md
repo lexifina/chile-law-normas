@@ -1,0 +1,2 @@
+1.o Concedese personalidad jurídica a la "Liga Chilena contra la Epilepsia", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir dicha Liga, en los términos de que dan testimonio las escrituras públicas de fechas ocho de Julio de mil novecientos sesenta, otorgada ante el notario de Santiago don Pedro Avalos Ballivián, y veintisiete de Diciembre último, otorgada ante el notario de esta ciudad don Eliseo Peña Abos-Padilla.
