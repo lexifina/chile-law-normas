@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Jubilados y Montepiadas del Servicio de Salud Valparaíso-San Antonio", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto de 2000, 13 de mayo y 16 de mayo de 2003, otorgadas en las Notarías Públicas de Valparaíso, de don Luis Enrique Fischer Yávar, la primera, y de don Manuel Jordán López, la segunda y la tercera.
