@@ -1,0 +1,5 @@
+1.- Autorízase a la "Corporación Templo Cristiano Renacer", para realizar colecta pública en las calles céntricas de Concepción y Talcahuano, sector Mall Plaza de Trébol y Vega Monumental, el día 23 de julio 2002.
+2.- Las utilidades producto de esta colecta, deberán ser destinadas para ir en ayuda directa de la Institución.
+3.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por la Gobernación Provincial de Concepción, o por las personas que sean designadas para que representen a dichas autoridades.
+4.- La Institución objeto de la presente autorización, deberá acreditar la publicación de la presente resolución en el Diario Oficial, con anterioridad a la fecha de la colecta y remitir a esta Intendencia, dentro de los sesenta días siguientes a dicha fecha, un informe detallado del monto de lo recaudado y de su inversión.
+5.- El incumplimiento a lo dispuesto en el Reglamento sobre realización de colectas, D.S. 955 (I) de 1974 y de sus modificaciones, será causal suficiente para denegar, a la persona jurídica infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil penal en que pudiera incurrir.
