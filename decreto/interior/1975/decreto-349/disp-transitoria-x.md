@@ -1,0 +1,1 @@
+Artículo transitorio.- El presente Reglamento empezará a regir a contar de la fecha de su total tramitación. El Escalafón mencionado en el artículo 49º del D.F.L. 338, de 1960, entrará en vigencia el 1º de Julio de 1976, y entretanto regirán los escalafones que hubiesen correspondido a la reglamentación vigente a la fecha de dictación de este Reglamento.
