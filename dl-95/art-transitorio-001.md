@@ -1,0 +1,1 @@
+Artículo 1°- Las modificaciones tributarias contenidas en el presente decreto ley, salvo aquellas que tuvieren indicada una vigencia especial, regirán a contar de la fecha de publicación en el Diario Oficial de este cuerpo legal.
