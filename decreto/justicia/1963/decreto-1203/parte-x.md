@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Sociedad Chilena de Educación de Enfermería", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos en que da testimonio la escritura pública de fecha nueve de Agosto de mil novecientos sesenta y dos, otorgada ante el notario de Santiago don Jaime García Palazuelos.
