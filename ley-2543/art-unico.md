@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por don Francisco Julio Oyarzún, concédese, por gracia, a su viuda doña Delia Moreno e hijos menores una pension mensual de ciento cincuenta pesos ($ 150), de que disfrutarán con arreglo a la lei de montepío militar.
