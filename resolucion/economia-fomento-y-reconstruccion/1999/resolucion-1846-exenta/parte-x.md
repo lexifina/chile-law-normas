@@ -1,0 +1,6 @@
+1º.- Delégase en el Jefe del Departamento Técnico de Inspección de Combustibles, la facultad firmar bajo la fórmula ''Por orden del Superintendente'', los siguientes documentos:
+1.1.- Oficios dirigidos a empresas, organismos o entidades de certificación e inspección y particulares, solicitando mayores antecedentes o los necesarios para atender los reclamos, consultas o solicitudes de personas naturales o jurídicas.
+1.2.- Oficios dirigidos empresas certificadoras, inspectores, administraciones de edificios, particulares en general, proporcionando información sobre inspección periódica de instalaciones de gas y de los conductos colectivos de evacuación de gases producto de la combustión.
+1.3.- Oficios que tengan relación con materias tales como citaciones, notificaciones, envío de documentos en consulta externa y comunicación de resultados de inspecciones técnicas.
+1.4.- Oficios mediante los cuales se formulan cargos por infracciones a la legislación vigente sobre de instalaciones de gas y de los conductos colectivos de evacuación de gases producto de la combustión.
+2º.- La presente resolución entrará en vigencia a contar del 22 de noviembre de 1999, hasta el 3 de diciembre de 1999, inclusive.
