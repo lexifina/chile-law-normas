@@ -1,0 +1,1 @@
+Artículo 2.- Manténganse vigentes en el área definida en el artículo 1 precedente la zona identificada en el plano como ZR-3, de Protección de Quebradas Naturales, todas las normas establecidas para dicha zona en el artículo 26 de la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.

@@ -1,0 +1,1 @@
+Artículo 3.- Manténganse vigentes en el área definida en el artículo 1 precedente, en la zona identificada en el plano como Zona M, todas las normas específicas y especiales establecidas para dicha zona en el artículo 26 de la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.
