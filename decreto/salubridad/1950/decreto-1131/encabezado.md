@@ -1,0 +1,4 @@
+FIJA EL TEXTO DEL ARTICULO 28 DEL REGLAMENTO DE FARMACIAS, DROGUERIAS Y ESTABLECIMIENTOS SIMILARES
+Núm. 1,131.- Santiago, 12 de Junio de 1950.- Teniendo presente que con oficio N° 1,700, de 12 de Mayo del año en curso, la Dirección General de Sanidad ha remitido, para la consideración de este Departamento de Estado, el informe emitido por el Asesor Jurídico de dicho Servicio, según nota N° 386, de fecha 3 del mismo mes, respecto de la modificación del artículo 28 del Reglamento de Farmacias, Droguerías y Establecimientos Similares.
+Considerando, al mismo tiempo, que es conveniente establecer el texto actual de la mencionada disposición reglamentaria, con la modificación acordada, y Vistos: lo dispuesto en el artículo 218 del Código Sanitario, y en uso de la facultad que me confiere el N° 2 del artículo 72 de la Constitución Política del Estado,
+Decreto:
