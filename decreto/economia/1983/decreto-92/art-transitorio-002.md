@@ -1,0 +1,1 @@
+Artículo 2°.- Las licencias de 1ra. y 2a. categoría que se encuentren vigentes a la fecha de publicación del presente reglamento, caducarán definitivamente en la fecha que termine su validez, en el intertanto sus poseedores podrán continuar como instaladores autorizados en la clase B o C si tenía 1ra. o 2a. categoría respectivamente.
