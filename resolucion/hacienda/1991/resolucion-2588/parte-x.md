@@ -1,0 +1,1 @@
+Modifícase la Resolución No. 6.179, del 24 de Septiembre de 1990, de la Dirección Nacional de Aduanas en cuanto a la época de funcionamiento del Paso de Carirriñe, dependiente de la jurisdicción de la Aduana de Puerto Montt, comprende el período 01 de Noviembre al 31 de Agosto del año próximo.
