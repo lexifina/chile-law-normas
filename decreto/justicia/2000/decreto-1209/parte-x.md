@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Pentecostal Fundamento Apostólico'', con domicilio en la provincia de Copiapó, Tercera Región de Copiapó.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de diciembre de 1998 y 26 de septiembre de 2000, ambas otorgadas en la Notaría Pública de Copiapó, de don Luis Alberto Contreras Fuentes.
