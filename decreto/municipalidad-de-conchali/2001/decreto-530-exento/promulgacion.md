@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial; y transcríbase el presente decreto a los departamentos municipales, Tesorería Municipal, Intendencia Región Metropolitana y Juzgado de Policía Local; hecho, archívese.- Ada del Pilar Urrutia Aldunate, Alcaldesa de Conchalí.- Marcelo Hurtado Canales, Abogado, Secretario Municipal (S).
