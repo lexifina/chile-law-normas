@@ -1,0 +1,1 @@
+9.o Se prohibe a todo empleado o funcionario de nombramiento del Presidente de La República, bajo pena de destitución, aceptar cualquiera remuneración de particulares en pago de la gestión de contrato, concesiones o cualquier otro beneficio fiscal.

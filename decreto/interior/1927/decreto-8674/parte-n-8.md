@@ -1,0 +1,1 @@
+8.o Se prohíbe a todo empleado civil, intervenir en razón de sus funciones en asuntos en que tengan interés su cónyuge o sus parientes hasta el 4.o grado de consanguinidad o hasta el segundo de afinidad.

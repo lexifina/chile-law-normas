@@ -1,0 +1,1 @@
+5.o Para efectuar los nombramientos en la categoría inferior de cada servicio, se llamará a concurso a los aspirantes, los cuales deberán presentar los antecedentes que se determine por decreto supremo.

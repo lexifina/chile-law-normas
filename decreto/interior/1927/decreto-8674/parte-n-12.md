@@ -1,0 +1,1 @@
+12 Los ascensos del personal se efectuarán por mérito, en conformidad a las disposiciones reglamentarias que se dicten, entrando a constituir un motivo de mérito el tiempo servido en forma satisfactoria.
