@@ -1,0 +1,4 @@
+Introdúcese la modificación que a continuación se indica al decreto número 148, de 29 de Mayo de 1963, de este Ministerio, que aprobó el Reglamento General de Préstamos Hipotecarios para las Instituciones de Previsión Social regidas por el D.F.L. Nº 2, de 1959;
+Agréguese el siguiente inciso final en la "Causal Nº 3.- Cargas de Familia", del artículo 14º:
+"Se consideran, asimismo, como cargas de familia "reconocidas, para el solo efecto de dar puntaje de "acuerdo con lo establecido en este párrafo, a los "hijos y las cónyuges de los imponentes que, por "disposición legal, no tienen derecho a gozar de los "beneficios de la asignación familiar.
+"Dichos imponentes deberán acreditar que sus "hijos y cónyuges, cumplen con los requisitos que las "leyes y reglamentos sobre asignación familiar "exigen para ser considerados cargas de familia".
