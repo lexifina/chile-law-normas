@@ -1,0 +1,2 @@
+1.- Cadúcase de conformidad con lo dispuesto en el
+Artículo 23, letra e), de la Ley No. 18.168 de 1982, la concesión de radiodifusión sonora en frecuencia modulada, otorgada para la ciudad de Arica, por Decreto Supremo No. 39 del 02.03.81. del Ministerio de Transportes y Telecomunicaciones, al Instituto Nacional de Capacitación Profesional, por suspensión, sin permiso previo, de las transmisiones de radiodifusión, durante un período superior a 30 días consecutivos, por hecho imputable al concesionario.
