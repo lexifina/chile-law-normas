@@ -1,0 +1,2 @@
+Artículo 1.o Durante el año 1931, se destinará de la cuota del 9 por ciento que fija el inciso 1.o del artículo 2.o de la ley número 4.885, el 6 por ciento a comisiones y el 3 por ciento a gastos de administración de la Beneficencia Pública.
+En los años siguientes, el Presidente de la República, previo informe de la gerencia de la Lotería, calificado por el Directorio de la Universidad determinará la proporción en que deba repartirse el porcentaje del 8 por ciento que destina a los gastos de administración y comisiones el inciso 2.o del mismo artículo.
