@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, para los efectos de su jubilación, a don Carlos Morgan Quintana, un abono de nueve meses (9), y la mitad del tiempo que sirvió a contrata como ingeniero de la Armada.
