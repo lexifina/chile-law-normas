@@ -1,0 +1,4 @@
+LEI NUM. 4,050, QUE MODIFICA LAS LEYES DE RETIRO DE OFICIALES Y DE CAJA DE RETIRO Y MONTEPIO DEL EJERCITO Y ARMADA
+Lei núm. 4,050.-
+Por cuanto el Congreso Nacional ha dado su aprobacion al siguiente
+PROYECTO DE LEI:
