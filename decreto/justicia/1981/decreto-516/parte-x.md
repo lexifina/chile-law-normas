@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada 'Centro Social de Sub-Oficiales Mayores de Carabineros en Retiro Curicó', con domicilio en la provincia Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 19 de Junio de 1980 y 28 de Marzo de 1981, otorgadas ante los notarios públicos de Curicó, don Jorge Arredondo Pacheco y de San Bernardo, doña Amelia Gálvez Carvallo, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley número 349, de 1974, y sus modificaciones.
