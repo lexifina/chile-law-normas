@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la cantidad de cinco mil trescientos noventa i seis pesos treinta centavos, en cancelar a los contratistas para la construccion del hospital de la Ligua la suma que se les adeuda por los trabajos ejecutados en dicho edificio.
