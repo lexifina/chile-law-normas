@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO.- Dentro de los treinta días siguientes a la publicación del presente decreto en el Diario Oficial, la Caja de Previsión de la Marina Mercante Nacional, Sección Agentes Generales de Aduana, deberá efectuar la convocatoria a elecciones a que se refiere el artículo 6º, inciso 2º, de este Reglamento.".
+2º.- Se declara que el plazo a que se refiere la modificación reglamentaria contenida en el Nº 1 regirá a contar desde la fecha de publicación en el Diario Oficial del presente decreto.
