@@ -1,0 +1,6 @@
+1.- Apruébese la Ordenanza General del Sistema de Regulación de Estacionamientos en la Vía Pública, mediante Tarjetas de Control o Parquímetros, Comuna de San Fernando, de acuerdo a lo siguiente: ORDENANZA GENERAL DEL SISTEMA DE REGULACION DE ESTACIONAMIENTOS EN LA VIA PUBLICA, MEDIANTE TARJETAS DE CONTROL O PARQUIMETROS, COMUNA DE SAN FERNANDO
+I. NORMAS GENERALES:
+II. LIMITACIONES AL ESTACIONAMIENTO
+III. PROHIBICIONES
+IV. SANCIONES
+V. FISCALIZACION Y DENUNCIAS
