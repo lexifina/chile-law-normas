@@ -1,0 +1,1 @@
+Artículo 4° transitorio.- Para los efectos del servicio público telefónico, excluida la telefonía móvil, el país se dividirá en las veinticinco áreas primarias contempladas en el actual Plan Fundamental de Encaminamiento Telefónico.
