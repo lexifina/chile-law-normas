@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Deportes Red Star Club", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de febrero de 1986 y 24 de junio y 07 de septiembre de 1988, otorgadas ante los Notarios Públicos de Santiago, don Juan Ricardo San Martín Urrejola, la primera y don Humberto Quezada Moreno, las dos últimas, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
