@@ -1,0 +1,7 @@
+ESTABLECE VEDA BIOLOGICA PARA EL RECURSO MERLUZA DEL SUR EN AREAS DE PESCA QUE INDICA.
+Núm. 350.- Santiago, 15 de Julio de 1992.- Visto: Lo informado por la Subsecretaría de Pesca; lo dispuesto en el artículo 32 No. 8 de la Constitución Política de la República; la Ley No. 18.892 y sus modificaciones contenidas en las leyes No. 19.079 y No. 19.080, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS No. 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL No. 5, de 1983; EL DS No. 1.407, de 1991, del Ministerio del Interior; la Ley No. 10.336, y
+Considerando:
+Que corresponde al Estado establecer medidas de conservación y de administración tendientes a lograr una efectiva protección y un aprovechamiento integral de los recursos hidrobiológicos, de conformidad con lo establecido en los Art. 12 y 17 del DFL No. 5 de 1983 y Título II del DS No. 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Que en tal virtud es necesario establecer una veda biológica para el recurso Merluza del sur, (Merluccius australis), con el objeto de proteger esta especie durante el período de máximo desove, según consta en Informe Técnico No. 411, de fecha 15 de mayo de 1992 del Departamento de Recursos de la Subsecretaría de Pesca.
+Que el artículo 20 transitorio faculta para prescindir de la comunicación previa a los Consejos de Pesca mientras éstos no se hayan constituido, cuyo es el caso del Consejo Zonal de Pesca de la X y XI Región.
+Decreto:
