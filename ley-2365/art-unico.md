@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza la ereccion, en la Plaza de la Estacion Mapocho de Santiago, de un monumento conmemorativo del Centenario de la Independencia, en honor de Manuel Rodriguez, el que será costeado con fondos erogados por la colonia otomana.
