@@ -1,0 +1,1 @@
+Décimo primero Tanto las copias del documento con la leyenda ''Copia Sernapesca'', así como las fotocopias, se deberán archivar en orden correlativo y deberán estar a disposición de los funcionarios fiscalizadores, cuando éstos así lo requieran.
