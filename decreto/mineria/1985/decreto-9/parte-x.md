@@ -1,0 +1,1 @@
+1°.- Acéptase a contar desde la fecha del presente decreto, la renuncia voluntaria presentada por el señor Capitán de Navío, don Nelson Ferrada Aroca, RUT. N° 3.839.330-8, como Secretario Regional Ministerial de Minería en la XII Región, cargo en que fue designado por decreto supremo N° 16 de 22 de Febrero de 1984, del Ministerio de Minería.
