@@ -1,0 +1,2 @@
+Suspéndese, a contar desde el 1º de Agosto en curso y hasta el 31 de Diciembre del presente año, el cobro de la cotización adicional diferenciada a que se refiere la letra b) del artículo 15 de la ley Nº 16.744, establecida para la agricultura por el decreto Nº 110, de 15 de Mayo de 1968, de esta Subsecretaría.
+Dicha cotización quedará vigente para las demás actividades y sub-actividades diferenciadas señaladas en la División 0 del mencionado decreto Nº 110.
