@@ -1,0 +1,3 @@
+1º Modifícase la resolución exenta Nº 986, del 24 de julio de 2001, de esta Superintendencia, en los términos siguientes:
+En el Considerando 3º se reemplaza la expresión "que el título se obtuvo en conformidad al plan y programa de estudios aprobados por la resolución exenta Nº 42, de fecha 16.03.99, de la Subsecretaría de Educación Pública, Región del Bío Bío", por "que el título se obtuvo en conformidad al plan y programa de estudios aprobados por el decreto exento Nº 857, de fecha 08.08.97, del Ministerio de Educación".
+2º La presente resolución entrará en vigencia a contar de la fecha de publicación en el Diario Oficial, por cuenta del interesado, y mantendrá su validez mientras el programa aprobado no sea modificado.
