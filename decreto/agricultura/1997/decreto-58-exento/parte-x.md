@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la Septuagésima Cuarta Exposición Agrícola, Ganadera e Industrial de Osorno SAGO-FISUR, organizada por la Asociación Gremial de Empresarios Agrícolas "Sociedad Agrícola y Ganadera de Osorno", que se realizará en esa ciudad del 27 de octubre al 2 de noviembre de 1997, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
