@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Lo Prado", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 2.015 del Repertorio, con fecha 05 de junio de 1985, ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a Las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
