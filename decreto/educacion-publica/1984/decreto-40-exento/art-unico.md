@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo único del decreto exento de Educación Nº 14, de 1983, que autoriza el funcionamiento al "Centro Educacional de Computación Sociedad Civil Limitada" "CEDUCOM Ltda.", en el sentido que a partir de 1984 se denominará Centro de Formación Técnica "Ort-Chile" de la sociedad "Centro de Formación Técnica Ort-Chile Limitada".
+Téngase presente para todos los efectos legales y administrativos.
