@@ -1,4 +1,4 @@
-1. Establécese Pistas Segregadas en ambas calzadas de la Avenida Libertador Bernardo O'Higgins (Alameda), en el tramo que se extiende entre las Avenidas Las Rejas y Vicuña Mackenna, las que se encontrarán habilitadas únicamente para la circulación de vehículos de transporte público licitado de pasajeros de la ciudad de Santiago.
+1. Establécese Pistas Segregadas en ambas calzadas de la Avenida Libertador Bernardo O'Higgins (Alameda), en el tramo que se extiende entre las Avenidas Las Rejas y Vicuña Mackenna, las que se encontrarán habilitadas únicamente para la circulación de buses de transporte público urbano de pasajeros de la ciudad de Santiago.
 Estas Pistas Segregadas se ubican al costado derecho de la vía, según el sentido de tránsito, debidamente señalizadas con elementos físicos (letreros, tachones de concreto y conos) y demarcadas horizontalmente.
 2. Sin perjuicio de lo dispuesto en el numeral Nº 1 precedente, podrán circular por las pistas segregadas los siguientes vehículos:
 - Vehículos de emergencia, de Gendarmería de Chile y diplomáticos, debidamente identificados.
