@@ -1,0 +1,2 @@
+Artículo transitorio.- Lo dispuesto en el artículo 21 del DS N° 235 (V. y U.), de 1985, agregado por el presente decreto, se aplicará asimismo en las operaciones a que se refiere dicho artículo, aún no finiquitadas, correspondientes a los convenios señalados en el artículo 2° suscritos con anterioridad a la fecha de publicación de este decreto.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
