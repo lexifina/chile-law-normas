@@ -1,0 +1,2 @@
+Artículo 5°.- Los trabajadores actualmente contratados que a la fecha de vigencia de la presente ley tengan un feriado anual superior al establecido en el Título VII del decreto ley N° 2.200, de 1978, conservarán ese derecho, limitado al número de días que a esa fecha les corresponda, de acuerdo a las normas por las cuales se regían.
+Será siempre aplicable en estos casos lo dispuesto en el inciso segundo del artículo 73 del mismo cuerpo legal.
