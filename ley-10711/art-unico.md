@@ -1,0 +1,4 @@
+"Artículo único. Autorízase al Presidente de la República para destinar la cantidad de un millón quinientos mil pesos ($ 1.500.00) con objeto de atender a los gastos que demande el Congreso de Neurología, Psiquiatría y Neuro-Cirugía, que se efectuará en Santiago, en el año en curso.
+Esta suma será entregada por intermedio del Ministerio de Salubridad, Previsión y Asistencia Social al presidente del Colegio Médico de Chile, a fin de que éste la ponga a disposición de la Sociedad de Neurología, Psiquiatría y Neuro-Cirugía para el cumplimiento de los fines indicados en el inciso anterior.
+Deberá rendirse cuenta documentada de los ingresos e inversiones a la Contraloría General de la República.
+El gasto que demande la aplicación de esta ley se cargará al excedente que sobre lo calculado para el presente año arroje la cuenta de ingreso C-57".
