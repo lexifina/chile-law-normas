@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia, para los efectos de su retiro y montepío, al sargento 1.o artillero de la Armada Nacional, don Alfredo Rodríguez Acevedo, el tiempo que sirvió en la Armada con anterioridad al 17 de Septiembre de 1910.
