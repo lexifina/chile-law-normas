@@ -1,0 +1,2 @@
+"Artículo único.- Concédese, por gracia, a las ex funcionarias del Hospital de Niños de Valparaíso "Jean y Marie Thierry", doña Kamma Tvede Jacobsen, Lily Olsen Thorensen y Luisa Hernández Muga, una pensión mensual equivalente a dos sueldos vitales escala A) del departamento de Santiago.
+El mayor gasto que irrogue la aplicación de la presente ley se imputará al ítem Pensiones del Presupuesto del Ministerio de Hacienda".
