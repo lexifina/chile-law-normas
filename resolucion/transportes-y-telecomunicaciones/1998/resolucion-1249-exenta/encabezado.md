@@ -1,0 +1,4 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE INDICA
+(Resolución)
+Núm. 1.249 exenta.- Santiago, 26 de agosto de 1998.- Vistos y Considerando: El DFL Nº 10 de 1981, de Telecomunicaciones, el decreto de Interior Nº 1082 de 1971, las resoluciones exentas Nº 1279 de 1984 y Nº 586 de 1990, ambas de esta entidad, la resolución Nº 520 de 1996, de la Contraloría General de la República, el Acuerdo de Directorio Nº 114/97, que aprobó el Programa de las Emisiones Postales para el año 1998 y entre otras, la serie postal extraordinaria ''Compositores y Cantantes Folklóricos''; y en uso de las atribuciones que me confieren las resoluciones Nº 233 de 1994 y Nº 1861 de 1995 de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
