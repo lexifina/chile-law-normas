@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 1.879.- Curanilahue, 13 de mayo de 1998.- Vistos estos antecedentes.
+D e c r e t o :
