@@ -1,0 +1,3 @@
+Artículo único.- Rectifícase el decreto exento Nº833 de 2003, de este Ministerio, que estableció la cuota global anual de captura del recurso hidrobiológico Congrio dorado (Genypterus blacodes) correspondiente al año 2004, en el siguiente sentido:
+- En el artículo 2º, número 1), letras a) y b), en donde dice "entre el 1º y 30 de junio, ambas fechas inclusive", debe decir: "entre el 1º de enero y el 30 de junio, ambas fechas inclusive".
+- En el artículo 2º, número 2), letras a) y b), en donde dice "entre el 1º y 30 de junio, ambas fechas inclusive", debe decir: "entre el 1º de enero y el 30 de junio, ambas fechas inclusive".
