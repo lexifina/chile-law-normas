@@ -1,0 +1,1 @@
+Desígnase a contar de la fecha del presente decreto como Secretario Regional Ministerial de Minería, en la IX Región, La Araucanía, al ingeniero agrónomo señor René Araneda Amigo, Secretario de SERPLAC en la IX Región, sin perjuicio de seguir desempeñando sus actuales funciones.
