@@ -1,0 +1,3 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica normas contenidas en los Libros II y V del Código del Trabajo y el artículo 9° de la Ley N° 17.322, sobre cobranzas judicial de imposiciones, con el objeto de agilizar el procedimiento en las causas laborales.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad de los artículos 1° -N°s. 3 y 4-, y 2°, y que por sentencia de 22 de enero de 1996, los declaró constitucionales.
+Santiago, enero 23 de 1996.- Rafael Larraín Cruz, Secretario.
