@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION EXENTA Nº 2.041, DE 1987
+Núm. 913 exenta.- Santiago, Octubre 03 de 1989.- Vistos: El Decreto No. 16, de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar las tarifas a las prestaciones postales complementarias de que trata el artículo 5° del mismo Decreto; la resolución exenta No. 2.041, de 1987, que complementa el sistema tarifario y fija los valores que indica, modificada en lo que interesa por resoluciones exentas N°s. 727 y 1.332, ambas de 1988 y No. 190, de 1989; el Acuerdo de Directorio No. 114/89 de sesión ordinaria No. 14 del 14.09.89; y, las facultades que me otorga la resolución No. 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
