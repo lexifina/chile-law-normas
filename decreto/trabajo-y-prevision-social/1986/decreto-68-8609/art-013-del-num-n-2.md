@@ -1,3 +1,0 @@
-Artículo 13°.- Los representantes de los afiliados a que se refiere el artículo 10°, letra c), serán elegidos en votación secreta y unipersonal por ellos mismos. En caso de impedimento o ausencia temporal, serán reemplazados por los suplentes, quienes se elegirán conjuntamente con los titulares.
-Cada afiliado votará por una sola persona y se elegirán como representantes los afiliados que obtengan las tres más altas mayorías. Se entenderán elegidos como suplentes, los afiliados que tengan las tres siguientes mayorías.
-Dichos representantes permanecerán en sus cargos por el lapso de dos años pudiendo ser reelegidos por un período similar.

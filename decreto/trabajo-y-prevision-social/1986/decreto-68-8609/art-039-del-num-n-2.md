@@ -1,1 +1,0 @@
-Artículo 39°.- Los préstamos serán servidos en un plazo de hasta doce meses, a partir del mes siguiente al de su otorgamiento; se reajustarán conforme a lo dispuesto en el artículo 3°, de la Ley N° 18.010, y en caso que se fijen intereses, éstos no podrán superar el límite máximo establecido en la citada ley.

@@ -1,1 +1,0 @@
-Artículo 8°.- El afiliado que pierda su calidad de tal no tendrá derecho a la devolución de las cuotas enteradas y deberá cancelar las deudas pendientes que tuviere con el Bienestar en la forma y condiciones que determine la Junta Directiva.
