@@ -1,0 +1,9 @@
+MODIFICA EL DECRETO QUE INDICA Y FIJA LAS NUEVAS DISPOSICIONES A QUE DEBERA ATENERSE EN SU FUNCIONAMIENTO EL CASINO MUNICIPAL DE VIÑA DEL MAR
+Núm. 4.635.- Santiago, 31 de Octubre de 1950.- Visto lo dispuesto en la ley número 4.940, de 31 de Enero de 1931, y teniendo presente:
+Que por ley N.o 4.283, de 7 de Febrero de 1928, se autorizó a la Junta pro balneario de Viña del Mar para establecer un casino destinado a procurar pasatiempo y atracciones a los turistas y con el cual no regirán los artículos 277, 278 y 279 del Código Penal:
+Que desde la fecha indicada el funcionamiento del referido casino ha demostrado la conveniencia de reglamentar la concurrencia del público a las salas de juegos;
+Que es deber del Gobierno reglamentar en la mejor forma posible el juego, en un sentido restrictivo, a fin de que no produzca daños dentro de la colectividad ni afecte a la moral pública;
+Que la ley N.o 8.282, sobre Estatuto Orgánico de los Funcionarios de la Administración Civil del Estado, dispone en su artículo 93 la absoluta prohibición para que los empleados públicos puedan concurrir a las salas de juego de azar; y en el inciso segundo del referido artículo se establecen severas sanciones para los funcionarios que infrinjan la referida prohibición;
+Que es innegable el hecho de que la ley, al establecer tales severas prohibiciones para un importante sector de la vida civil del Estado, no se opone a que el Ejecutivo, en ejercicio de su facultad reglamentaria, dicte normas de carácter restrictivo para otros sectores que, por su significación en el desarrollo moral y social del país, necesiten de un adecuado y conveniente control en la asistencia a las salas de juegos del Casino Municipal de Viña del Mar, y
+Vista la facultad que me otorga el número 2.o del artículo 72 de la Constitución Política del Estado,
+Decreto:
