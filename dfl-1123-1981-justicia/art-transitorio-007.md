@@ -1,0 +1,2 @@
+Artículo 7°- La Comisión Nacional de Riego, podrá acordar que el Ministerio de Obras Públicas venda o traspase a título gratuito las obras de riego construidas por el Fisco a sus beneficiarios, aún cuando ellas no se encuentren concluidas.
+Asimismo, se podrá acordar que el referido Ministerio traspase a sus usuarios la administración de las obras ya construidas por el Estado, cuyo dominio éste conserve.
