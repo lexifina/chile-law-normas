@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA CONTRATAR CON EL BANCO CENTRAL DE CHILE UN EMPRESTITO HASTA POR $138.000,000
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
