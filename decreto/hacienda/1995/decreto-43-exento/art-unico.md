@@ -1,0 +1,1 @@
+Artículo único: En el artículo 3°, letra A, número 5 del Decreto Supremo N° 1.230, de 1989, del Ministerio de Hacienda, relativo al Paso Visviri, reemplázanse las operaciones aduaneras "Paso de personas y todo tipo de operaciones aduaneras" por "Paso de personas y todo tipo de operaciones aduaneras por el Ferrocarril de Arica a La Paz".
