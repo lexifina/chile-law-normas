@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de cien mil pesos ($ 100 000) en la defensa de las ciudades del norte del país contra las inundaciones de los rios.
