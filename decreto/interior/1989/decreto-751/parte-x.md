@@ -1,0 +1,1 @@
+Artículo único Rectifícanse los artículos únicos de los Decretos Supremos No. 824 de 22 de Julio de 1986 y 1.020 de 20 de Julio de 1988, de Interior, en el sentido de dejar establecido que el nombre de la beneficiaria es Marta Díaz Arenas.
