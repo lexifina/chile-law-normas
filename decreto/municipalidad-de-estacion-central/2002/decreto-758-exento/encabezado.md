@@ -1,0 +1,3 @@
+PROMULGA ACUERDO Nº 112 DEL CONCEJO MUNICIPAL, DE 2002
+Núm. 758 exento.- Estación Central, 27 de diciembre de 2002.- Vistos: Estos antecedentes; Acuerdo Nº 112 del Concejo Municipal de Estación Central de fecha 12.12.2002, notificación sesión ordinaria Nº 23/2002 de fecha 10.12.2002, proposición del señor Alcalde Nº 215 de fecha 12.12.2002, Síntesis Ord. 12 de la Comisión de Finanzas de fecha 11.12.2002, memorándum Nº 2201/782 de la Dirección de Administración y Finanzas de fecha 03.12.2002, antecedentes todos que rolan a fs. 8 y en virtud de las facultades que me confiere el artículo 63º de la ley 18.695/88, Orgánica Constitucional de Municipalidades y sus modificaciones posteriores,
+D e c r e t o:
