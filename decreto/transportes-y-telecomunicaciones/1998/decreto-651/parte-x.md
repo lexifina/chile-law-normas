@@ -1,4 +1,4 @@
-1. Otórgase una concesión de Servicio Intermedio de Telecomunicaciones a la empresa World Change Communications S.A., R.U.T. Nº 96.838.600-K, con domicilio en Fidel Oteíza Nº 1941, oficina Nº 501, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Otórgase una concesión de Servicio Intermedio de Telecomunicaciones a la empresa World x Change Communications S.A., R.U.T. Nº 96.838.600-K, con domicilio en Fidel Oteíza Nº 1941, oficina Nº 501, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
 2. Autorízase a la concesionaria para:
 2.1. Instalar, operar y explotar el centro de conmutación telefónico de larga distancia nacional e internacional que a continuación se indica:
 Dirección Función Cap. Final de
