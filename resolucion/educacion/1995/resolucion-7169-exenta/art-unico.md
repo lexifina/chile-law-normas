@@ -1,0 +1,2 @@
+Artículo único: Declárase que el Instituto Profesional DUOC ha obtenido su plena autonomía con arreglo a las normas que lo rigen y, en consecuencia, puede otorgar independientemente toda clase de títulos profesionales, con excepción de aquellos que, conforme a la Ley, requieren haber obtenido el grado de Licenciado.
+Esta Resolución deberá anotarse en el Registro de Institutos Profesionales N° 17, de la División de Educación Superior del Ministerio de Educación.
