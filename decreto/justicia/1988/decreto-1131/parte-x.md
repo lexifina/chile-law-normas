@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio Alemán de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado, bajo el No. 909 del Repertorio, con fecha 07.04.88, ante el Notario Público de Concepción, don Jorge Christoph Stange.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deber dar cumplimiento a las disposiciones del DL No. 349, de 1974, y sus modificaciones.
