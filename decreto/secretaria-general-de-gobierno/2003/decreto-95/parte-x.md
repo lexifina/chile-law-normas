@@ -1,0 +1,5 @@
+1º Establécese, a contar de la fecha del presente decreto, el siguiente orden de subrogación del cargo de Subsecretario Director Nacional del Instituto Nacional de Deportes de Chile, en caso de ausencia o impedimento transitorio de su Titular:
+a) Primer Orden de Subrogación, don Alvaro Alfredo Leiva Cáceres, cédula nacional de identidad Nº 6.160.179-1, Jefe de la División de Actividad Física y Deportes, Grado 2 EUS de la Planta de Directivos de Exclusiva Confianza de este Servicio.
+b) Segundo Orden de Subrogación, don Carlos Ernesto Moreno Beauchemin, cédula nacional de identidad Nº 4.777.437-3, Jefe de la División de Desarrollo, Grado 2 EUS de la Planta de Directivos de Exclusiva Confianza de este Servicio.
+c) Tercer Orden de Subrogación, don Cristián Olea Azar, cédula nacional de identidad Nº 9.007.389-3, Jefe de la División de Administración y Finanzas, Grado 2 EUS de la Planta de Directivos de Exclusiva Confianza de este Servicio.
+2º Déjase sin efecto el orden de subrogación establecido por decreto supremo Nº 79 del Ministerio Secretaría General de Gobierno, de 29 de abril de 2002.
