@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación para Ayuda y Rehabilitación de Discapacitados'', con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de junio de 1997, 8 de octubre de 1998 y 25 de febrero de 1999, todas otorgadas en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
