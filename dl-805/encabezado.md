@@ -1,5 +1,5 @@
-MODIFICA DECRETO CON FUERZA DE LEY N° 2, DE 1968, DEL MINISTERIO DEL INTERIOR, QUE FIJA EL ESTATUTO DEL PERSONAL DE CARABINEROS DE CHILE
-Santiago, 13 de Diciembre de 1974.- La H. Junta de Gobierno de la República de Chile ha ordenado hoy promulgar lo siguiente:
-Núm. 805.- Vistos: lo dispuesto en los decretos leyes N°s 1 y 128, de 1973, y 527, de 1974,
+DECRETO LEY N° 805, DE 1974 Modifica el decreto con fuerza ley 2, de 1968, del Ministerio del Interior, que fija el Estatuto del Personal de Carabineros de Chile
+(Publicado en el "Diario Oficial" N° 29.028, de 14 de diciembre de 1974)
+NUM. 805.- Santiago, 13 de diciembre de 1974.- Vistos: lo dispuesto en los decretos leyes 1 y 128, de 1973, y 527, de 1974,
 La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
-Decreto ley:
+DECRETO LEY:
