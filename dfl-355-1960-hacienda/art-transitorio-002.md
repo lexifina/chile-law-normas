@@ -1,0 +1,1 @@
+Artículo 2.o transitorio.- Derógase la Ley N.o 4,585, publicada en el Diario Oficial de 13 de Febrero de 1929; el Decreto Supremo N.o 215, de 20 de Junio de 1955; el Decreto Supremo N.o 78, de 27 de Enero de 1959, y toda disposición contraria al presente decreto con fuerza de ley.
