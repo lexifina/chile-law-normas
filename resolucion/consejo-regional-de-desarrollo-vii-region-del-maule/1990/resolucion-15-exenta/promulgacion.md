@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la I. Municipalidad de Licantén y archívese.- Manuel Gamboa Valenzuela, Presidente.- Juan Carlos Mosca González, Secretario Ejecutivo.
