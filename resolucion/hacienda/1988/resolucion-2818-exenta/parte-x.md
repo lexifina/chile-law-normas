@@ -1,0 +1,7 @@
+1°.- Renuévase la vigencia de la autorización otorgada a don Humberto Rivera Cortés, Rut. No.
+2.807.845-5, por Resolución No. Ex-2424 de 24 de Octubre de 1986, de esta Dirección Nacional, para excepcionarse del sistema de cambio de sujeto de derecho del Impuesto al Valor Agregado establecido en la resolución No.
+Ex-1.892, del 08 de Agosto de 1985, por las ventas de oro, metales y minerales caros y productos de tierras raras, en cualquier estado, que se detallan en anexo No. 1 de dicha resolución y, en general, de cualquier mineral o metal cuyo precio de venta por kilogramo, sea igual o superior a 1,5 Unidades Tributarias Anuales, vigente para el año en que se efectúe la transacción, que realice a las instituciones allí señaladas.
+2°.- Esta renovación regirá por un plazo de dos años, contados desde el 25 de octubre de 1988 y podrá ser dejada sin efecto si esta Dirección estimare que el contribuyente ha dejado de cumplir con las condiciones en cuya virtud le fue concedida.
+3°.- Las facturas que emita el contribuyente por las ventas que efectúe de los productos mineros indicados en la resolución No. Ex-1.892 y su anexo No.
+1, deberán señalar el número y fecha de la presente resolución, como igualmente figurar en ellas la fecha de expiración de la autorización que se renueva por la presente resolución.
+Publíquese el texto completo de esta resolución en el Diario Oficial, por cuenta y costo del contribuyente solicitante.
