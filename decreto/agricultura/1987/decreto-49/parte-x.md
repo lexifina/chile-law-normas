@@ -1,0 +1,1 @@
+Acéptase, a contar del 15 de Mayo de 1987, la renuncia voluntaria presentada por don Alejandro Espejo Silva al cargo de Director de la Oficina de Planificación Agrícola, grado 2° de la Escala Unica de. Remuneraciones, Jefe de Servicio, Nivel III del escalafón de esa Oficina, para el cual fue nombrado por decreto No. 111, de 1983, del Ministerio de Agricultura.
