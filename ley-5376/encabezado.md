@@ -1,0 +1,3 @@
+RESTABLECE LAS ANTIGUAS PROVINCIAS DE COLCHAGUA Y O'HIGGINS, CON SUS CAPITALES EN SAN FERNANDO Y RANCAGUA, RESPECTIVAMENTE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
