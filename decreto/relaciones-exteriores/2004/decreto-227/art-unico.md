@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Tratado entre la República de Chile y la República de Bolivia sobre Transferencia de Personas Condenadas, suscrito el 22 de febrero de 2001; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
