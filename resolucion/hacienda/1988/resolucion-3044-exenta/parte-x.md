@@ -1,0 +1,1 @@
+Dispónese el cierre temporal, hasta el 31 de Diciembre de 1989 del Paso Fronterizo "De Llaima", ubicado en la Región de la Araucanía, Provincia de Cautín, dependiente de la Aduana de Frontera de Llaima.
