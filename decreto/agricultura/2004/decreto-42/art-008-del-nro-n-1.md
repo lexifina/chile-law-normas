@@ -1,0 +1,2 @@
+Artículo 8. La entrega de los fondos adjudicados se efectuará a las instituciones financieras mediante depósitos a plazo u otros instrumentos financieros equivalentes. Dichos depósitos o instrumentos podrán ser expresados en pesos o Unidades de Fomento y devengarán intereses en favor de Indap, de acuerdo a las condiciones establecidas en el Contrato de Administración.
+En las bases especiales de cada licitación se establecerán los mecanismos relativos a los instrumentos financieros a ser utilizados como medio de entrega de los recursos.
