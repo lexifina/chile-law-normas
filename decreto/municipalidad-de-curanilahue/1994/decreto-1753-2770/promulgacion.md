@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, dése copia al Juzgado de Policía Local, 4a Comisaría de Carabineros de Curanilahue y Departamentos Municipales.- Fermín Fierro Luengo, Alcalde.- Aldo E. Sanhueza Aguayo, Secretario Municipal.
