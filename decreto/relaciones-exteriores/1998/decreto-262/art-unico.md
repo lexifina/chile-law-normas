@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Seguridad Social, suscrito entre la República de Chile y el Reino de España el 28 de enero de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
