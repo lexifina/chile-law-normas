@@ -1,6 +1,6 @@
 # Ley 5.154: ESTABLECE NUEVOS IMPUESTOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25043&idVersion=1933-07-06>
-- Date: 1933-07-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de julio de 1933 (1933-07-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25043&idVersion=1934-02-20>
+- Date: 1934-02-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de febrero de 1934 (1934-02-20))
 - Text layer: html
 - Units: 25
