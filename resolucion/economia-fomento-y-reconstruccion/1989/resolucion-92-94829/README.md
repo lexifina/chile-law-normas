@@ -1,6 +1,6 @@
 # Resolución 92 de 1989, Ministerio de Economía, Fomento y Reconstrucción: AUTORIZA A DON FEDERICO EDUARDO SCHAFER SERON PARA INICIAR ACTIVIDADES PESQUERAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=94829&idVersion=1989-02-06>
-- Date: 1989-02-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de febrero de 1989 (1989-02-06); publicada en el Diario Oficial el 6 de febrero de 1989, promulgada el 19 de enero de 1989)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=94829&idVersion=1994-06-25>
+- Date: 1994-06-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de junio de 1994 (1994-06-25))
 - Text layer: html
 - Units: full text (no article headings found)
