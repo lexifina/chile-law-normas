@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención sobre Seguridad del Personal de las Naciones Unidas y el Personal Asociado, adoptada el 9 de diciembre de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
