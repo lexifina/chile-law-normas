@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Montealto", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de julio de 2001 y 25 de abril de 2002, otorgadas en las notarías públicas de Santiago, de don Camilo Valenzuela Riveros, la primera y de Valdivia, de don Rafael Tejeda Naranjo, la segunda.
