@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo de Cooperación Antártica y su Protocolo Anexo, suscrito entre el Gobierno de la República de Chile y el Reino de España el 22 de diciembre de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
