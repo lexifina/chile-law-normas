@@ -1,0 +1,1 @@
+Artículo 8.- En virtud del artículo 62 del DFL Nº458, Ley General de Urbanismo y Construcciones, queda entendido que las actividades ya establecidas legalmente en el lugar y que no corresponden a los nuevos usos de suelo aprobados por el presente decreto, podrán seguir funcionando en las condiciones que el mencionado artículo 62 establece para esos casos.
