@@ -1,0 +1,1 @@
+Artículo 7º.- Respecto de los vehículos que se importen, el impuesto se devengará al momento de consumarse legalmente la importación o tramitarse totalmente la importación condicional. Las Aduanas no autorizarán el retiro de la especie del recinto aduanero sin que se le acredite el pago del respectivo tributo.
