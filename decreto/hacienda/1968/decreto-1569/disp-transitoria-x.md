@@ -1,0 +1,1 @@
+Artículo transitorio.- Las solicitudes que invocan la libre disposición, presentadas con anterioridad a la publicación del presente reglamento, terminarán su trámite sin sujeción a las normas de este decreto reglamentario.
