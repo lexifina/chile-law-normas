@@ -1,0 +1,6 @@
+ELIMINA Y AUTORIZA CIRCULACION DE VEHICULOS DE LA EMPRESA DE SERVICIOS SANITARIOS DE AYSEN S.A.
+Núm. 81 exento.- Santiago, 14 de Octubre de 1992.- Visto: Artículos N°s. 1° y 3° del DL No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979; decreto No. 1.407 de 1991, modificado por el decreto No. 45 de 1992, todos del Interior; Circular No. 9.277 de 1975, resolución No. 55 de 1992 de la Contraloría General de la República, y Ord. No.
+8.721 de 1992 de CORFO y antecedentes que se acompañan. Considerando:
+Que, es necesario eliminar del decreto de Economía No. 348 de 1990, artículo 1°, la camioneta, modelo C-10, año 1984, Placa Unica: HD. 2629-5, de propiedad de la Empresa de Servicios Sanitarios de Aysén S.A., ya que este vehículo fue vendido, y en su reemplazo se debe autorizar la circulación de un vehículo en días Sábados, Domingos y Festivos, con el correspondiente disco fiscal, en cumplimiento de las labores que realiza esa Empresa.
+Que, por otra parte, se requiere asignar un vehículo para uso del Gerente General de esta Empresa, y autorizar su circulación en los días antes señalados, exento de usar el disco fiscal, en atención a las funciones de operatividad que debe realizar.
+Decreto:
