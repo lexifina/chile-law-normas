@@ -1,0 +1,1 @@
+Compleméntase el decreto exento de Hacienda Nº 430, de 2003, publicado en el Diario Oficial de 21 de agosto de 2003, agregando la palabra "aduaneras" a continuación de la palabra "operaciones" y antes del punto aparte que sigue de esta última palabra.
