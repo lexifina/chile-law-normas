@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de $ 47,154 en la adquisicion de un ascensor eléctrico i en la construccion de cuatro muros corta-fuego en los Almacenes Jenerales del Ejército.
