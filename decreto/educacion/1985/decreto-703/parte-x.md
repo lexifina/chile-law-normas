@@ -1,0 +1,1 @@
+Por Decreto No. 703, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-338, de Combarbalá, aprobado por Decreto No. 5001, de 1981, de Educación, que incide en la cláusula sexta, relativa al bien raíz.
