@@ -1,0 +1,1 @@
+ARTICULO UNICO. Cóncédese a la Sociedad de Artesanos i Socorros Mútuos de Antofagasta el permiso requerido por el artículo 556 de Código Civil para que pueda conservar, hasta por treinta años, la propiedad del bien raiz que posee en la calle de Maipu de esa ciudad.
