@@ -1,0 +1,7 @@
+ESTABLECE GRADUALIDAD PARA INCORPORACION DE LOS MUNICIPIOS DEL PAIS A LOS SISTEMAS A QUE SE REFIEREN LOS ARTICULOS 18, 19 Y 20 DE LA LEY Nº 19.886
+Núm. 1.179.- Santiago, 19 de diciembre de 2003.- Vistos: La ley Nº 19.886, Ley de Bases de Contratos Administrativos de Suministro y Prestación de Servicios; las facultades que me confieren los artículos 24, 32 Nº 8, de la Constitución Política; la resolución Nº 520, de la Contraloría General de la República, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55 de dicho Organismo Contralor, de 1992; y
+Considerando:
+Que las distintas realidades organizacionales y tecnológicas de las municipalidades del país para incorporarse a los sistemas a que se refieren los artículos 18, 19 y 20 de la ley Nº 19.886, requieren de una incorporación gradual que les posibilite contar con los medios y plazos necesarios de incorporación.
+Que es necesario y conveniente capacitar paulatinamente a las municipalidades, en la utilización de las nuevas herramientas y componentes del Sistema de Información y otros medios para la compra y contratación electrónica, administrados por la Dirección de Compras y Contratación Pública.
+Que la Dirección de Compras y Contratación Pública deberá efectuar sucesivamente las labores necesarias para habilitar la incorporación de las diversas municipalidades a los sistemas aludidos, lo que hace prudente su ingreso de manera diferida, dicto el siguiente.
+Decreto:
