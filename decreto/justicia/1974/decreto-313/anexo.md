@@ -1,0 +1,6 @@
+Cursa con alcance el decreto Nº 323, de 1974, del Ministerio de Justicia.
+Nº 27.029.- Santiago, 22 de Abril de 1974.
+Esta Contraloría General ha dado curso regular al decreto del rubro, en virtud del cual se crea un complejo asistencial destinado a la atención integral de menores de conducta antisocial, integrado por los establecimientos que indica, en atención a que dicho documento se ajusta a la disposición contenida en el artículo 2º del D.F.L. Nº 189, de 1960, que encomienda al Servicio de Prisiones "la atención de los reclusos y de los elementos antisociales o personas en situación irregular que la ley designe, a fin de obtener su readaptación, eliminar o disminuir su peligrosidad y atender a sus necesidades de orden moral y material".
+Sin embargo, este organismo entiende que la disposición contenida en el inciso 2º del artículo 9º del aludido documento, que faculta al Consejo allí indicado para solicitar asistencia y ayuda crediticia y de otra naturaleza a las entidades que señala, sólo podrá ser otorgada por estas últimas en la medida en que lo permitan sus propios estatutos y normas orgánicas.
+Dios guarde a US.- Héctor Humeres M; Contralor General de la República.
+Al Señor Ministro de Justicia Presente
