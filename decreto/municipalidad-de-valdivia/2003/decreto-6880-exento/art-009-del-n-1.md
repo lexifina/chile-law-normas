@@ -1,0 +1,1 @@
+Artículo 9º: A partir del 1º de enero de 2004, los funcionarios que autoricen la entrega de recursos municipales a entidades no inscritas en el Registro Público antes señalado, quedarán sujetos a que se haga efectiva su responsabilidad administrativa, en conformidad a lo dispuesto en la ley 18.883.
