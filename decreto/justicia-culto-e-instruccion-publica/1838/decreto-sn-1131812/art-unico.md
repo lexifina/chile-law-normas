@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Rector del Instituto Nacional para admitir hasta diez y seis alumnos mas, de los ciento veinte que fija el artículo 2.° del citado decreto, con los mismos requisitos y condiciones expresados en sus artículos 3.° y 4.°. Comuníquese.
