@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Movimiento Anónimo por la Vida", "M.A.V.", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 7 de octubre de 1985, 31 de julio de 1986 y 1º de abril de 1987, otorgadas ante el Notario Público de Concepción, don Francisco Molina Valdés.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
