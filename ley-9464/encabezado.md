@@ -1,0 +1,3 @@
+ESTABLECE A BENEFICIO DE LA MUNICIPALIDAD DE VALDIVIA UNA CONTRIBUCION ADICIONAL A LOS BIENES RAICES DE LA ISLA TEJA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
