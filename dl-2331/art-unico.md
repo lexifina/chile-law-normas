@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en el inciso 1° del artículo 158, del D.F.L. (G) N° 1, de 1968, cuyo texto refundido, coordinado y sistematizado fue aprobado por decreto supremo (G) N° 14 de 4 de Enero de 1977, el número "6" por "12".
