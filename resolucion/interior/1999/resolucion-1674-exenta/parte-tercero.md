@@ -1,0 +1,1 @@
+Artículo tercero: Déjase establecido que la propiedad de los dibujos correspondientes a las figuras antes referidas se encuentra amparada por las normas contenidas en la ley Nº 17.336, sobre Propiedad Intelectual, por lo que su uso por parte de terceros deberá ajustarse a las disposiciones contenidas en la citada normativa.
