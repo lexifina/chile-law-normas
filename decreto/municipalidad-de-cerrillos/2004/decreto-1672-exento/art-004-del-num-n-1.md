@@ -1,0 +1,4 @@
+Artículo 4°: Queda estrictamente prohibido botar y/o acopiar escombros, enseres materiales y residuos de cualquier tipo en la vía publica o en B.N.U.P. sin el permiso municipal correspondiente.
+Queda también prohibido acopiar basuras o desperdicios en los predios particulares, sin dar estricto cumplimiento a las normas sanitarias vigentes, debiendo contar con autorización expresa para dichos fines del Servicio de Salud Metropolitano del Ambiente.
+Asimismo, se prohíbe arrojar o depositar escombros, basuras o desperdicios de cualquier tipo a terrenos particulares sin permiso expreso del propietario, el cual debe contar previamente con la autorización del Servicio de Salud Metropolitano del Ambiente y la Municipalidad.
+Lo anterior no opta que el municipio prohíba dicha acción o uso por alterar el entorno produciéndose entre otros deterioro del paisaje, malos olores, presencia de roedores, vectores, etc.
