@@ -1,0 +1,2 @@
+Desígnase a contar de la fecha de la presente Resolución, al Empleado Civil (Abogado) de la planta del Ejército don Belisario Fernando PRATS Palma (RUN. No.
+8.850.858-0), que actualmente presta sus servicios en la Subsecretaría de Guerra, como representante del Ministerio de Defensa Nacional en calidad de Segundo Miembro Alterno, ante la Comisión de Reclamos del Sistema de Pronósticos Deportivos, establecida por el DL No. 1.298, de 1975.
