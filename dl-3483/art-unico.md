@@ -1,0 +1,1 @@
+Artículo único: Intercálese en el artículo 5º del decreto ley 385 de 1974, modificado por el artículo 3º del decreto ley 876 de 1975, después de la expresión "Prefecto Inspector (Gdo.3)", la frase "de la planta de Oficiales Policiales".
