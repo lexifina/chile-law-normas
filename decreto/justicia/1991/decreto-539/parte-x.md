@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados British Royal School", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº11, con fecha 05 de julio de 1990, y la escritura pública otorgada el 13 de marzo de 1991, ambos ante el Notario Público de Santiago, don Hernán Rodrigo Guzmán Iturra.
