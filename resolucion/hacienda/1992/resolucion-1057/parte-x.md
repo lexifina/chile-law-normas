@@ -1,0 +1,1 @@
+Amplíase la resolución interna No.518 de 20 de julio de 1989, en el sentido que don Osvaldo Miguel Brahm Arce, Rut.6.349.582-4, abogado, grado 9º EU., de la Planta de Profesionales, podrá desempeñarse, además, como abogado provincial de las provincias que comprende la jurisdicción de la IX Región.
