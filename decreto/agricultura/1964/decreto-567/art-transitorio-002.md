@@ -1,0 +1,1 @@
+Artículo 2.o- La inscripción de los pesticidas preparados, importados o distribuídos con anterioridad a la vigencia del presente Reglamento, deberá hacerse, en el Registro correspondiente, dentro del plazo de 180 días, contados desde la publicación de este decreto en el "Diario Oficial".
