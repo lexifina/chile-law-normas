@@ -1,0 +1,1 @@
+1° Prorrógase a contar del 01 de enero y hasta el 31 de Diciembre de 1990 la vigencia del Decreto Ex, No. 59 de 23 de Marzo de 1989 y sus modificaciones, sobre Ordenanza Local de Derechos Municipales.
