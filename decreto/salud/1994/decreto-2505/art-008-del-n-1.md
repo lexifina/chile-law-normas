@@ -1,0 +1,1 @@
+Artículo 8°.- El interesado o las personas que lo representen, podrán solicitar a la COMPIN respectiva, el otorgamiento de un certificado que acredite su calidad de persona con discapacidad, para ser presentado al Servicio de Registro Civil e Identificación, a fin de ser inscrito en el Registro Nacional de la Discapacidad.
