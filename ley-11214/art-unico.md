@@ -1,0 +1,1 @@
+"Artículo único. La actual calle "Corvalán Melgarejo", que se extiende desde Santa Lucía a Miraflores, entre las calles Agustinas y Huérfanos de la ciudad de Santiago, se denominará en lo sucesivo "Comandante Máximo Humbser".
