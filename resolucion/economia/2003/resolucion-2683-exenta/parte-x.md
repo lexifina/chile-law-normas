@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.683, de 29 de octubre de 2003, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA LANGEVELD LIMITADA para ampliar actividades pesqueras extractivas con la nave "Isla Orcas" en las áreas marítimas que en cada caso se indican, por fuera del área de reserva artesanal, donde podrá capturar los recursos hidrobiológicos, que a continuación se señalan:
+a) Entre III y IV Regiones, con cerco: Jibia; b) En la X Región, con cerco: Jibia.
