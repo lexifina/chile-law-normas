@@ -1,0 +1,1 @@
+Rectifíquese el punto 6º de la resolución Nº 41 de fecha 4 de enero de 1996, del Servicio Agrícola y Ganadero, en el sentido que las resoluciones que se derogan son las Nº 365 de 1991, 240 y 2.358 de 1992, todas del Servicio Agrícola Ganadero.
