@@ -1,0 +1,4 @@
+APRUEBA RESOLUCION N° 310, DE 1984, DEL SERVICIO DE SALUD MAGALLANES, QUE CONCEDE ASIGNACION DE ESTIMULO POR TRABAJO EN CONSULTORIO A PROFESIONALES FUNCIONARIOS QUE INDICA
+Santiago, 30 de Agosto de 1984.- Hoy se decretó lo que sigue:
+Núm. 273.- Visto: Lo establecido en los artículos 9°, letra b), de la Ley N° 15.076, y 27, letra A), de su reglamento, aprobado por decreto supremo N° 110, de 1963, del Ministerio de Salud; en el artículo 2° del decreto con fuerza de ley N° 68, de 1960; en la resolución N° 696, de 16 de Noviembre de 1983, del Ministerio de Salud; en la resolución N° 310, de 28 de Junio de 1984, del Servicio de Salud Magallanes; en el artículo 62 del decreto ley N° 2.763, de 1979, y teniendo presente las facultades contempladas en ese mismo decreto ley y las que me otorga el artículo 32, N° 8, de la Constitución Política del Estado,
+Decreto:
