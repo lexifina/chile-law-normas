@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION EXENTA N° 841, DE 1991 Santiago, 3 de Julio de 1991.- Hoy se resolvió lo que sigue
+Núm. 1.846 exenta.- Visto: El D.S. N° 44 (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional; la resolución exenta N° 841, de este Ministerio, de fecha 28 de marzo de 1991, publicada en el Diario Oficial del 1° de abril de 1991, y,
+Considerando:
+a) Que mediante resolución exenta N° 841, de este Ministerio, de 1991, se llamó a inscripción de postulantes al Sistema General Unificado de Subsidio Habitacional (primer llamado 1991), fijándose en 1.088.000 U.F. el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el llamado a postulación dispuesto por dicha resolución y su distribución regional por tramos de valor de vivienda;
+b) Que una vez concluido el período de inscripción correspondiente a dicho llamado a postulación se ha estimado conveniente modificar dicha distribución regional y por tramos de valor de vivienda, en atención a las características que presenta la demanda habitacional por este tipo de ayudas, y, de esta forma, obtener un mejor aprovechamiento de este beneficio, dicto la siguiente
+Resolución:
