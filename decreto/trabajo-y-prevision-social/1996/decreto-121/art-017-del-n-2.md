@@ -1,0 +1,1 @@
+Artículo 17º.- El Bienestar podrá patrocinar, asesorar y financiar, en beneficio de sus afiliados y cargas familiares, cursos de perfeccionamiento y actividades culturales, tales como grupos folklóricos, organización de bibliotecas, formación de coros, grupos de scouts, grupos de teatro y otras actividades similares.
