@@ -1,0 +1,4 @@
+AUTORIZA A LOS FUNCIONARIOS QUE INDICA PARA RESOLVER MATERIAS QUE SEÑALA
+Núm. 5.237 exenta.- Las Condes, 3 de abril de 1992.- Vistos: Lo dispuesto en los artículos 6°, letra B, N° 7 del Código Tributario y el artículo 20 de la Ley Orgánica del Servicio de Impuestos Internos y en la Resolución N° 968 de fecha 11 de Marzo de 1992, del señor Director del Servicio, y
+Considerando: 1.- Que, los artículos 6°, letra B N° 7 del Código Tributario y 20 de la Ley Orgánica del Servicio de Impuestos Internos, facultan a los Directores Regionales para autorizar a funcionarios de su dependencia para resolver determinadas materias o para hacer uso de alguna de sus atribuciones, aun de las de su exclusiva competencia, debiendo obrar en esta materia de acuerdo a las instrucciones impartidas por el Director,
+Resuelvo:
