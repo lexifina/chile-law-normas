@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo, Promoción y Educación de la Mujer del Carbón'', que podrá usar el nombre de ''O.N.G. Pachamama'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 70, con fecha 28 de enero de 2000, en la Notaría Pública de Coronel, de don Nelson Gutiérrez González.
