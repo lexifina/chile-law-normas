@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada para el Desarrollo Local", que podrá usar la sigla "CORDEL", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébase los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 31 de julio de 1986, otorgada ante el Notario Público de Santiago, doña Elba Sanhueza Muñoz.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
