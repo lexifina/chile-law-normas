@@ -1,2 +1,0 @@
-Art. 3.o La sentencia que ordene restituir al Fisco todo o parte del predio vendido, arrendado o concedido, dispondrá el pago de las mejoras, considerando al dueño de ellas como poseedor de buena fe.
-El valor de dichas mejoras se determinará en el incidente de cumplimiento de la sentencia, previo informe de un perito nombrado en la forma ordinaria, y la resolución que lo fije será apelable en ambos efectos.
