@@ -1,0 +1,1 @@
+Artículo 20. El enfriamiento o calentamiento de las aguas minerales deberá hacerse por medios indirectos (serpentín, paso de la cañería aductora del agua mineral bajo corriente de agua fría o caliente, hielo, etc.), quedando prohibido mezclarlas con aguas dulces.
