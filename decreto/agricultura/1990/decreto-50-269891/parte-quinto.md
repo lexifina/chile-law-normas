@@ -1,0 +1,1 @@
+ARTICULO QUINTO: La declaración de Reserva Nacional y de lugar de interés científico, contemplados en los artículos 1°. y 3°. del presente decreto, no impiden que la autoridad otorgue permisos para ejecutar allí labores mineras, prescribiendo las medidas que convenga adoptar en interés de la preservación de la reserva o del lugar.
