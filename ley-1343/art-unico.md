@@ -1,0 +1,1 @@
+Artículo único. Cédese a la Ilustre Municipalidad de Valparaiso la superficie de terreno fiscal comprendida entre la calle de Bellavista i la bifurcacion de de la calle Blanco, para que la destine a la formacion de un jardin público.
