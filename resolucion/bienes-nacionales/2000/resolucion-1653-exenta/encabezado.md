@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 1.279 EXENTA, DE 2000, CONCESION DE USO GRATUITO EN FAVOR DE LA ILUSTRE MUNICIPALIDAD DE VALPARAISO
+Núm. 1.653 exenta.- Valparaíso, 21 de noviembre de 2000.- Vistos: Estos antecedentes; en virtud de lo dispuesto en el Art. 57 y siguientes del D.L. Nº 1.939, de 1977; la resolución Nº 55 de 1992 de la Contraloría General de la República y el D.S. Nº 91 de 1983 del Ministerio de Bienes Nacionales y teniendo presente lo señalado en oficio circular Nº GABS.289-2000 de fecha 11 de mayo del año 2000 y oficio circular Nº GABS.1030-2000 de fecha 26 de septiembre del año 2000 ambos de la Sra. Subsecretaria de Bienes Nacionales.
+R e s u e l v o:

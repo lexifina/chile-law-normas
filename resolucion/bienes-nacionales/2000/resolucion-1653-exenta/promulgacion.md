@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, comuníquese y archívese.- Por orden del Sr. Ministro, Edmundo Bustos Azócar, Secretario Regional Ministerial de Bienes Nacionales V Región Valparaíso.
