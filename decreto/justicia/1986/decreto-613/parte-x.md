@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Fundación Aníbal Mena Larraín", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No. 5.023, de fecha. 14 de diciembre de 1954, en los términos de que da testimonio la escritura pública de fecha 06 de diciembre de 1985, otorgada ante el Notario Público de Santiago, don Eduardo Pinto Peralta.
+2.- Declárase que de conformidad a sus estatutos vigentes, la fundación puede usar la sigla "AMELA".
