@@ -1,0 +1,3 @@
+DISPONE QUE CONTINUARAN EN VIGENCIA POR EL PLAZO DE UN AÑO, LAS LIMITACIONES Y RESTRICCIONES DE LA CAPACIDAD DE LOS INDIGENAS
+Por cuanto el Congreso Nacional, ha dado su aprobación al siguiente
+Proyecto de ley:
