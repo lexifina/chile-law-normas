@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de sesenta i dos mil cuatrocientos treinta pesos setenta i dos i medio centavos ($ 62,430.721 /2) en la terminacion del edificio del Congreso Nacional.
