@@ -1,0 +1,7 @@
+AUTORIZA CIRCULACION DE VEHICULO EN TERMINOS QUE
+SEÑALA
+Santiago, 19 de Octubre de 1995.- Hoy se decretó lo que sigue:
+_________________________________________________
+|NOTA: VER DIARIO OFICIAL N° 35305 FECHA 31 DE |
+| OCTUBRE DE 1995 PAGINA 7 |
+|_______________________________________________|
