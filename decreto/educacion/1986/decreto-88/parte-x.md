@@ -1,0 +1,1 @@
+Por decreto No. 88, de 1986, se aprobó una modificación al convenio de traspaso de la Escuela B sica F-770, de San Bernardo, aprobado por decreto de Educación No. 950, de 1982, que incide en la cl usula sexta, relativa al bien raíz.
