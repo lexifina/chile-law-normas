@@ -1,0 +1,1 @@
+Artículo transitorio. Los Empleados Civiles que sean encuadrados en la planta de empleados militares del Servicio de Reclutamiento que se crea por esta ley y que se encontraren gozando de rentas superiores a las que les correspondieren por su nuevo empleo, continuarán gozando de aquéllas.
