@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al artículo 1º del decreto supremo Nº 693, de Interior, de 15 de Marzo de 1962, que establece normas para las estaciones de radiocomunicaciones, el siguiente inciso final:
+"Exceptúanse de las disposiciones precedentes a "Radio Nacional de Chile", persona jurídica de derecho público creada por el decreto ley Nº 258, de 1974, y a las universidades estatales o reconocidas por el Estado, concesionaria de estaciones, radiodifusoras en las ciudades donde mantengan sedes".
