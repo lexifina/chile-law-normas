@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo para la Prevención y Seguridad Humana", que podrá usar también el nombre "O.N.G. Codepresh", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº2289/2003, con fecha 17 de abril de 2003, en la Notaría Pública de Valparaíso, de don Marcos Andrés Díaz León.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
