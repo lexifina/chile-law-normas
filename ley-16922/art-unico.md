@@ -1,0 +1,1 @@
+Artículo único.- Reconócese, por gracia, para todos los efectos legales, a don Luis Alberto Bilbao Galleguillos, el tiempo trabajado en la ex Compañía Agua Santa, en el departamento de Iquique, en el plazo comprendido entre los años 1914 y 1924, con el objeto de que pueda acogerse al beneficio de la jubilación como empleado particular.
