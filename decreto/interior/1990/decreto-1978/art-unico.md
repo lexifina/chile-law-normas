@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "Población Isabel Riquelme", Unidad Vecinal No. 31, Comuna de San Joaquín (Ex - San Miguel), aprobada por Decreto Supremo de Interior No. 1.520, de 1971, Diario Oficial No. 28.089, de 1971, Exp. 5.055/71, Región Metropolitana.
+Inscríbase en los registros correspondientes.
