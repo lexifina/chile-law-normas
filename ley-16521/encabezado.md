@@ -1,5 +1,0 @@
-ESTABLECE AUDITORIA EN EL SERVICIO DE ADUANAS
-MODIFICA LA ORDENANZA GENERAL DE ADUANAS
-MODIFICA LAS LEYES N.os 15.575, 15.143 Y 11.852
-Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
-Proyecto de ley:
