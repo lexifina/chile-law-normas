@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR HASTA LA SUMA DE $ 3.000,000 PARA LA CREACION DE UNA ESCUELA DE ARTESANOS EN CALAMA
+El Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
