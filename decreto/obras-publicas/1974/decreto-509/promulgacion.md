@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese e insértese en el Boletín de Leyes y Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET URGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno.- Sergio Figueroa Gutiérrez, General de Brigada Aérea (A), Ministro de Obras Públicas y Transportes.
+Lo que transcribo a Ud. para su conocimiento.- Guillermo Navarro Vicencio, Coronel de Aviación, Ingeniero, Subsecretario de Obras Públicas.

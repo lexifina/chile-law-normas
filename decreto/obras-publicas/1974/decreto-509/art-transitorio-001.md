@@ -1,0 +1,1 @@
+Artículo 1º.- Los Reglamentos de la Dirección General de Obras Públicas, en lo que no sean contrarios a las disposiciones del decreto ley 257, de 1974, y del presente Reglamento, serán aplicables a la Dirección General de Metro, mientras no se dicten reglamentos especiales para esta Dirección General.
