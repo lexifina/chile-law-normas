@@ -1,0 +1,4 @@
+Ley núm. 7,160
+ESTABLECE UN IMPUESTO EXTRAORDINARIO SOBRE LA RENTA QUE PAGARAN LOS ESTABLECIMIENTOS QUE PRODUZCAN COBRE EN BARRA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
