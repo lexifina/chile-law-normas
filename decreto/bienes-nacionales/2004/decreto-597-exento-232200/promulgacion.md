@@ -1,0 +1,1 @@
+- Fernando Alvarez Castillo, Secretario Regional Ministerial de Bienes Nacionales, II Región-Antofagasta.
