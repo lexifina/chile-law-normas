@@ -1,0 +1,1 @@
+Modifícase el decreto supremo de Justicia Nº 1.071, de 10 de noviembre de 1983, en el sentido de dejar establecido que don José Manuel Edwards Edwards (RUN Nº 4.774.114-9), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
