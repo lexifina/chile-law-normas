@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "Independencia Norte", Unidad Vecinal No. 1, comuna de Calama, aprobado por decreto supremo de Interior 1.573 de 16 de Octubre de 1970, expediente 1.610, II Región.
