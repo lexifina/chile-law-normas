@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo entre los Gobiernos de la República de Chile y de los Estados Unidos Mexicanos sobre la Supresión de Visas para Titulares de Pasaportes Diplomáticos y Oficiales, suscrito el 1° de octubre de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
