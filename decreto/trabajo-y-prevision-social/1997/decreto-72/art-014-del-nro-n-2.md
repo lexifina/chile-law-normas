@@ -1,0 +1,1 @@
+Artículo 14º: Serán motivo de atención del Servicio, las actividades culturales, artísticas, sociales, deportivas y recreativas de sus afiliados y su grupo familiar, contribuyendo en la medida de sus posibilidades a su mantenimiento, financiamiento y desarrollo.
