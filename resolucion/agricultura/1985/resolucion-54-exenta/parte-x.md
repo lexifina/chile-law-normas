@@ -1,1 +1,0 @@
-- Derógase la autorización establecida en el No.1) de la resolución No. 1.382 de 1982, y repónese el inciso 1° del No. 6) de la resolución No. 2.383 de 1981, en su texto original.
