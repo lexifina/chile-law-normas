@@ -1,0 +1,1 @@
+Artículo transitorio.- La distribución de las causas civiles y criminales de que estuviere conociendo el actual Juzgado de Valdivia a la fecha en que se instale el Segundo Juzgado creado por esta ley, se hará por sorteo, una vez que éste comience a funcionar, por el Presidente de la Corte de Apelaciones respectiva.
