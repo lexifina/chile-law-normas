@@ -1,0 +1,1 @@
+Artículo 8°: Los derechos a pagar por el responsable de los trabajos corresponderá a los definidos en la Ordenanza N° 1 de 1989, Art. 17° letra k) y Art. 19°, según la calificación que haga la Dirección de Obras Municipales.

@@ -1,0 +1,2 @@
+Artículo 14°: En los casos en que por trabajos en las vías deba bajarse el tránsito peatonal a la calzada, deberá considerarse los puentes o pasarelas con barandas adecuadas y construidas de tal forma que aseguren resistencia e indeformabilidad por el tránsito y esfuerzo normal de los peatones.
+Además su materialidad deberá ser uniforme cuidando de no dejar elementos filosos o punzantes que puedan producir daños a terceros.
