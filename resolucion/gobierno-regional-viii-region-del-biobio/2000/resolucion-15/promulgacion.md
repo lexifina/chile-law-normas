@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Martín Zilic Hrepic, Intendente Regional.
