@@ -1,0 +1,5 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1º 4º, 44º, 45º y 49º de los estatutos de los Clubes Deportivos que indica:
+- "Población Roosevelt", Unidad Vecinal Nº 1, Comuna de Cerro Navia (ex-Unidad Vecinal Nº 21, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 851 de 31 de Julio de 1980, Diario Oficial 30.755 de 1980, Expediente 2932, Región Metropolitana.
+- "Atlético Prieto", Unidad Vecinal Nº 4, Comuna de Cerro Navia, (ex-Unidad Vecinal Nº 24, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 939 de 25 de Agosto de 1980, Diario Oficial 30.766 de 1980, Expediente 2984, Región Metropolitana.
+- "Juventud Arboleda", Unidad Vecinal Nº 4, Comuna de Cerro Navia (ex-Unidad Vecinal Nº 24, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 886 de 08 de Agosto de 1980, Diario Oficial 30.755 de 1980, Expediente 2949, Región Metropolitana.
+- "Mario Jorquera de la Cuadra", Unidad Vecinal Nº 6, Comuna de Cerro Navia, (ex-Unidad Vecinal 26, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 939 de 25 de Agosto de 1980, Diario Oficial 30.766 de 1980, Expediente 2975, Región Metropolitana.
