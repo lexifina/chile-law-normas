@@ -1,0 +1,3 @@
+Artículo 6º: Cuando por cualquier causa corresponda devolver todo o parte de algún Derecho Municipal, ello deberá ordenarse por decreto Alcaldicio, previo informe de la correspondiente Dirección y a solicitud por escrito del interesado.
+Copia del decreto de devolución indicado, se transcribirá a la Dirección respectiva, para su anotación en los libros o registros correspondientes.
+Los contribuyentes que, por cualquier causa cesen en el ejercicio de la actividad que desarrollan, después de pagar la patente, tendrán derecho a reembolso por el tiempo que les faltare para enterar el período de pago.
