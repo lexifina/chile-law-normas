@@ -1,0 +1,7 @@
+CREA COMISION NACIONAL DE LA REFORMA ADMINISTRATIVA Santiago, 17 de Diciembre de 1973.- La Junta de Gobierno de la República de Chile ha ordenado hoy promulgar el siguiente decreto ley
+Núm. 212.- Visto lo dispuesto en el decreto ley N° 1, de 11 de Septiembre de 1973, y
+Considerando:
+1.- Que la labor de Reconstrucción Nacional no puede ser cumplida sin una Administración del Estado eficiente, dinámica y honesta y con funcionarios idóneos, en que la moralidad y el espíritu de servicio a la comunidad sean norma principal de su conducta;
+2.- Que es de urgencia revisar la organización de la Administración del Estado y sus estructuras, para mejorar el proceso administrativo a través de métodos y sistemas más racionales que permitan una alta productividad y hagan posible la mayor efectividad en las tareas del Gobierno;
+3.- Que resulta forzoso canalizar los esfuerzos técnicos tendientes a esos fines, mediante la conjugación coordinada de todos los sectores beneficiarios de una Reforma Administrativa integral, y 4.- Que ese objetivo sólo se alcanza mediante la creación de un organismo de más alto nivel, de carácter interdisciplinario, en el cual tengan efectiva participación todas las instituciones de planificación, de administración activa y de control, dotado de amplias facultades o independencia para orientar el proceso de reforma.
+La Junta de Gobierno ha acordado dictar el siguiente Decreto ley:
