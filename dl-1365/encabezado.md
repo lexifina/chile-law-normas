@@ -1,0 +1,8 @@
+MODIFICA LA LEY N° 17.939 Y EL CODIGO ORGANICO DE TRIBUNALES
+Santiago, 1° de Marzo de 1976.- Hoy se decretó lo que sigue:
+Núm. 1.365.- Vistos, lo dispuesto en los decretos leyes N°s. 1 y 128, de 1973, y 527, 573 y 575, de 1974, y lo informado por la Excma. Corte Suprema, y
+Considerando:
+1.- Que dentro del proceso de progresiva y sistemática regionalización del país ha existido especial preocupación en el Supremo Gobierno y en la Excelentísima Corte Suprema por estudiar tanto la adecuación del Poder Judicial a dicho proceso, como por resolver los problemas inmediatos suscitados con motivo del establecimiento de la nueva división administrativa contemplada en el decreto ley N° 575, de 1974, y
+2.- Que con este propósito se creó, mediante decreto supremo N° 1.187, de Justicia, de 1975, la Comisión de Regionalización Judicial que, como primera medida, ha propuesto un decreto ley destinado a definir, de acuerdo a la nueva división territorial, la situación de las Cortes de Apelaciones de Copiapó y Los Angeles creadas por la ley N° 17.939, de 13 de Junio de 1973, cuya instalación debía regir a contar del 1° de Enero de 1976; crear una Corte de Apelaciones en la XI Región, con asiento en la ciudad de Coyhaique y, además, especificar que la jerarquía, dependencia, territorio jurisdiccional y competencia de los Tribunales de Justicia, seguirán vigentes en tanto no se dicten las normas legales, concretas para la adecuación de la organización judicial al proceso de regionalización, aclarando de este modo lo dispuesto en el inciso segundo del artículo 1° transitorio del decreto ley N° 573, de 1974.
+La Junta de Gobierno ha acordado dictar el siguiente
+Decreto ley:
