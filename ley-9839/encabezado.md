@@ -1,0 +1,3 @@
+FIJA NUEVAS DISPOSICIONES EN LO RELATIVO A OPERACIONES DE CAMBIOS INTERNACIONALES, IMPORTACIONES, EXPORTACIONES, ETC.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:

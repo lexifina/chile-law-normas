@@ -1,0 +1,1 @@
+Artículo 6°.- Los empleados que hubieren recibido la indemnización a que se refiere el artículo anterior sólo podrán ser reincorporados al servicio o nombrados en la Administración Pública, Instituciones Semifiscales o de administración autónoma previa devolución total de lo percibido.
