@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a la institucion denominada "Patronato de San Estanislao de Kostka", el permiso especial requerido por el artículo 556 del Código Civil, para conservar, durante treinta años, la posesion del bien raiz que tiene adquirido, signado con los núms. 73, 79, 81, 83, i 87 de la Avenida del Campo de Marte, de esta ciudad.
