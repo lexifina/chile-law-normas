@@ -1,0 +1,1 @@
+Núm. 616.- Santiago, 16 de octubre de 1925.- Vistos estos antecedentes, y teniendo presente que no hai conveniencia en interrumpir la publicación de la Recopilación de Leyes por órden numérica, de la cual está encargada la Secretaría del Consejo de Estado, y de acuerdo con el Consejo de Ministros del Despacho, dicto el siguiente DECRETO-LEI:
