@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Dante Fernández Barría, RUT: 9.428.677-8, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la XII Región, grado 4º de la E.U.S., a contar del 27 de marzo de 2000.
