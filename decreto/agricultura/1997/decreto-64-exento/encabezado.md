@@ -1,0 +1,7 @@
+ASIGNA VEHICULOS QUE INDICA A FUNCIONARIOS DE INDAP QUE SEÑALA, AUTORIZA CIRCULACION EN DIAS INHABILES Y EXIME DE LA OBLIGACION DE LLEVAR DISTINTIVO ESTATAL E INSTITUCIONAL
+Santiago, 4 de julio de 1997.- Hoy se decretó lo que sigue:
+Núm. 64 exento.- Visto: Lo solicitado por el Instituto de Desarrollo Agropecuario en su Oficio Nº 482, de 1997; el Decreto Nº 17, de 1996, del Ministerio de Agricultura; lo dispuesto en el Decreto Ley Nº 799, de 1974, y sus modificaciones; en la ley Nº 18.910, modificada por la ley Nº 19.213, en el Decreto Nº 654, de 1994, del Ministerio del Interior, en los artículos 32º, 8, y 35º de la Constitución Política de la República, y
+Considerando:
+Que los Directores Regionales del Instituto de Desarrollo Agropecuario requieren desplazarse a distintos lugares de su jurisdicción, para participar regularmente en reuniones, actos, jornadas de capacitación, giras u otras actividades similares, tanto con campesinos como con autoridades ministeriales, regionales o municipales, eventos que se realizan frecuentemente en lugares apartados y, a petición de los propios agricultores, en días sábados, domingos, festivos o en horarios fuera de la jornada ordinaria de trabajo.
+Que, para el eficiente cumplimiento de tales labores es imprescindible que cuenten con los vehículos asignados en forma permanente, y puedan circular sin restricciones en días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y sin el logo institucional.
+D e c r e t o:
