@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en el Boletín de Leyes y decretos del Gobierno.- C. Ibáñez C.- Aquiles Vergara.- Enrique Balmaceda.- Conrado Ríos Gallardo.- Pablo Ramírez.- C. Frödden.- J.S. Salas.- Arturo Alemparte.- Ortiz Vega.- Bartolomé Blanche.- (Aquiles Vergara, como Ministro de Justicia y de Relaciones).
