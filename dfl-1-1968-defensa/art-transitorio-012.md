@@ -1,0 +1,1 @@
+Artículo 12º.- Los Oficiales del Escalafón de Ingenieros (en extinción), y del Escalafón de Farmacia (en extinción) de la Armada, establecidos en el D.F.L. Nº 148º de 1953, continuarán su carrera de acuerdo al citado cuerpo legal.
