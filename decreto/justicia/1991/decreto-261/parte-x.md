@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Colegio Santa Cruz", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas, de fechas 23 de noviembre de 1988, 9 de octubre y 12 de diciembre de 1990 y 17 de enero de 1991, todas otorgadas ante el Notario Público de Santiago, don Orlando Godoy Reyes.
