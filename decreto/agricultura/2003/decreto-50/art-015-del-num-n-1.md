@@ -1,0 +1,1 @@
+Artículo 15.- El fondo adjudicado responderá por todas aquellas pérdidas que superen el porcentaje que haya sido estimado en su oferta, por la correspondiente Institución Financiera en la licitación y hasta el límite máximo que será establecido por Indap en las Bases Especiales.
