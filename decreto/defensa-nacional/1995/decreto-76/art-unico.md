@@ -1,0 +1,1 @@
+Artículo único: Prorrógase el plazo a que se refiere el artículo 6° del Decreto Supremo (Guerra) N° 91, de 30 de diciembre de 1994, sustituido por el N° 3 del artículo único del Decreto Supremo (Guerra) N° 35, de 13 de julio de 1995, por tres meses, a contar del 27 de enero de 1996.
