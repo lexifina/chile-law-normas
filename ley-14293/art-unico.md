@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia, y abónanse en la hoja de servicios, para todos los efectos legales, incluso para los fines indicados en el artículo 63 de la ley N.o 10,343, de doña Melitina Ferreira Martínez, dos años en que se desempeñó en funciones docentes en la enseñanza particular.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
