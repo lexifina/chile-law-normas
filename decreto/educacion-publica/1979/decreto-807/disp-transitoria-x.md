@@ -1,0 +1,1 @@
+Artículo transitorio.- Los alumnos egresados con anterioridad a la vigencia del presente decreto podrán optar al título de Secretariado Ejecutivo en Español con la mención correspondiente, siempre que cumplan con todas las disposiciones contenidas en el artículo 3º de este decreto.
