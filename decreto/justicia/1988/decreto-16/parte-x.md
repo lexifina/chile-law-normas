@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Eduardo Carvallo Gundelach, para la Educación del Niño Autista", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 06 de mayo y 10 de noviembre de 1987, otorgadas ante los Notarios Públicos de Santiago, don Alberto Herman Montauban, suplente de don Gonzalo de la Cuadra Fabres, la primera y ante el último la segunda.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
