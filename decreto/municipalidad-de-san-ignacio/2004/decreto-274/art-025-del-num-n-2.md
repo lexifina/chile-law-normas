@@ -1,0 +1,1 @@
+Artículo 25º: Prohíbase pegar carteles, afiches, papeles y cualquier tipo de aviso o propaganda, sea ésta de carácter comercial o de otra índole en la vía pública, salvo aquella expresamente autorizada por ley o por el municipio.
