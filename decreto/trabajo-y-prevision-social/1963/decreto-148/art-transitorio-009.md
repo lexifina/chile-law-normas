@@ -1,0 +1,2 @@
+Artículo 9° transitorio. Facúltase a las Instituciones de Previsión regidas por este Reglamento, para conceder a sus imponentes que acrediten estar radicados en la provincia de Aysén, préstamos hipotecarios para construir, sin sujetarse a las normas establecidas en el Reglamento, en lo que a puntaje de selección se refiere.
+Además si se trata de terrenos donados por el Fisco, podrán concederse con el solo certificado del Ministerio de Tierras y Colonización, en que se declare que los respectivos títulos de dominio se otorgarán al construir las viviendas.
