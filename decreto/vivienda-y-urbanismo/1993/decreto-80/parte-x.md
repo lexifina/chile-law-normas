@@ -1,6 +1,5 @@
 1°.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
-NCH 2100 OF. 92 Madera - Perfiles - Dimensiones
-nominales y tolerancias.
+NCH 2100 OF. 92 DEROGADA
 NCH 2185 OF. 92 Hormigón y mortero - Metódo de
 ensayo - Determinación de la
 resistencia a la congelación y el
