@@ -1,0 +1,2 @@
+DESCUENTO A LOS EMPLEADOS.
+Santiago, Julio 28 de 1824.
