@@ -1,0 +1,2 @@
+DECLARA OFICIAL E INTERNACIONAL LA IV FERIA INTERNACIONAL DE LA INDUSTRIA TEXTIL, VESTUARIO, CALZADO Y MAQUINARIA, "TEXVECAL '96"
+Núm. 201 exento.- Santiago, 3 de noviembre de 1995.- Vistos: la solicitud de fecha 19 de Octubre de 1995, y sus antecedentes, de la Asociación de Exportadores de Productos Manufacturados No Tradicionales, Asociación Gremial, Asexma Chile, lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, Decreto:
