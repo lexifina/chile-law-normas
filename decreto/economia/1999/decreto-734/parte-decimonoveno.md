@@ -1,0 +1,1 @@
+Artículo decimonoveno.- Sin perjuicio de lo señalado en los artículos decimoséptimo y decimoctavo anteriores, el titular de la concesión deberá, según lo dispuesto en el artículo 3° N°8 de la ley 18.410 de 1985, comunicar, en forma previa, la puesta en servicio de las instalaciones de transporte.
