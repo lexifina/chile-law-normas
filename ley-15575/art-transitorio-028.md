@@ -1,0 +1,1 @@
+Artículo 28.o- El mayor gusto que represente para la Dirección de Pavimentación de Santiago, el pago de los reajustes ordenados por la presente ley, será de cargo, durante el año 1964, de la Municipalidad de Santiago.
