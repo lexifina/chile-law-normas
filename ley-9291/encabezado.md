@@ -1,0 +1,3 @@
+PRORROGA LA VIGENCIA DE LA LEY 8,776 POR EL PERIODO QUE INDICA Y EXTIENDE SUS EFECTOS A 6.000 TONELADAS ADICIONALES DE ACEITE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley
