@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Addéndum Nº 1 al Convenio con la Comunidad Europea de Financiación del "Programa Chile Norte", suscrito entre el Gobierno de la República de Chile y la Comunidad Europea con fecha 17 de febrero de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
