@@ -1,0 +1,1 @@
+Artículo cuarto: Para el otorgamiento de este distintivo, el Jefe de la Unidad encargada de la Seguridad Ciudadana del Ministerio del Interior coordinará y requerirá de Carabineros de Chile y de la Policía de Investigaciones de Chile, los antecedentes necesarios que ameriten el hacerse acreedor de este reconocimiento.
