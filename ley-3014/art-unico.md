@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que invierta hasta la suma de L 25,887.10.6 en pagar el valor de los billetes fiscales suministrados por las Compañías "Americana de Billetes de Banco" i "Watterlow and Sons."
+El gasto que importe la presente autorizacion se deducirá de la suma, que no se invertirá en el año actual, correspondiente al ítem 1,594 del Presupuesto de Hacienda vijente, que consulta fondos para la construccion de las obras del puerto de Valparaiso.
