@@ -1,0 +1,1 @@
+ART. 21°.- Los pérfiles geométricos de las vías, el ancho de sus calzadas, el diseño de sus empalmes o cruces, etc. serán definidos en los respectivos proyectos o estudios de vialidad, según corresponda.
