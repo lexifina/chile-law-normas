@@ -9,7 +9,7 @@ sólo a la madre. En caso de nacimientos múltiples,
 el beneficio se otorgará por cada hijo nacido.
 3.- Fallecimiento:
 Se considera una ayuda por el fallecimiento del
-afiliado y de cada una de sus cargas familiares,
+afiliado, y de su cónyuge e hijos cargas familiares,
 incluido el mortinato a partir del quinto mes de
 gestación y el fallecimiento del hijo recién
 nacido, que no hubiere sido aún reconocido como
