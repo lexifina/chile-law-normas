@@ -1,0 +1,1 @@
+Artículo primero: Declárase Duelo Oficial en la III Región de Atacama, durante dos días, a contar del día 27 de noviembre del presente año, con motivo del fallecimiento del Obispo Emérito de Copiapó, Moseñor Fernando Ariztía Ruiz.
