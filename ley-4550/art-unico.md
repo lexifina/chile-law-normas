@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para que invierta durante el año 1929, en los gastos que demande la concurrencia de Chile a la Exposición Ibero-Americana de Sevilla, los fondos sobrantes en Tesorería al 31 de Diciembre de 1928, que fueron concedidos con igual objeto por ley número 4,324, de 23 de Diciembre de 1927.
