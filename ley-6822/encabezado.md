@@ -1,0 +1,3 @@
+PRORROGA LA VIGENCIA DE LAS LIMITACIONES Y RESTRICCIONES DE LA CAPACIDAD DE LOS INDIGENAS, ESTABLECIDAS POR EL DECRETO N.o 4,111, DE 1931.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
