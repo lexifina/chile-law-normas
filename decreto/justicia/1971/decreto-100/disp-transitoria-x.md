@@ -1,2 +1,0 @@
-ARTICULO TRANSITORIO.- El monto de los gastos de operación del primer año de aplicación de este Reglamento se determinará mediante un cálculo estimativo basado en los ingresos del primer semestre. El exceso que pudiere resultar se cargará a los gastos de operación del ejercicio siguiente.
-Déjase sin efecto el Decreto Supremo de este Ministerio Nº 1557 de 25 de Septiembre del presente año, sin tramitar.
