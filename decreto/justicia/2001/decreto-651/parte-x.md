@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia Nº 235, de 8 de febrero de 1994, que aprobó concesión de personalidad jurídica a la entidad denominada "Fundación para la Extensión Académica y Cultural de la Universidad de Atacama", en el sentido que además del nombre señalado podrá actuar bajo la denominación de "Fundac-Uda".
