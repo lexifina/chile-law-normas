@@ -1,0 +1,1 @@
+Primero: Las remuneraciones de los empleados y obreros de ASMAR se regirán por el procedimiento que señala el Código del Trabajo y disposiciones legales vigentes y formarán parte de dicho procedimiento permanente las disposiciones del presente decreto reglamentario.
