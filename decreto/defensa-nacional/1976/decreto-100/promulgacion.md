@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- César Benavides Escobar, General de División, Ministro de Defensa Nacional suplente.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Carlos Pinto Cáceres, Capitán de Fragata, Subsecretario de Marina subrogante.
