@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Junta de Vecinos de la Población Vergara y Santa Inés", con domicilio en la provincia Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por Decreto Supremo No.
+2.398 de fecha 29 de agosto de 1913, en los términos de que dan testimonio las escrituras públicas de fechas 04 de septiembre de 1987 y 23 de noviembre de 1988, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari Vásquez y don Gilberto Harris Dazarola, respectivamente.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Social y Sociedad Mutualista Población Vergara Viña del Mar".
