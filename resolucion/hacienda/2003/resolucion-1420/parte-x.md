@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Marcelo Valenzuela Abarca, RUT 8.643.714-7, profesional grado 11º EU, a contrata, para que ejerza la función de abogado del Servicio de Tesorerías a contar del 14 de julio de 2003, con competencia en todas las comunas de la provincia de Talca.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la VII Región.
