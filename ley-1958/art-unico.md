@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede por gracia, a doña Tulia Clotilde Sánchez Sotomayor la cantidad de un mil doscientos ochenta i nueve pesos veinticinco centavos, valor de sueldos insolutos que debió percibir el teniente coronel graduado don José María Sotomayor.
