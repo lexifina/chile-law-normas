@@ -1,0 +1,3 @@
+FIJA PORCENTAJE EN QUE DEBERAN REAJUSTARSE A CONTAR DEL 1° DE DICIEMBRE DE 1995, LAS PENSIONES DE REGIMENES PREVISIONALES
+Núm. 1.403.- Santiago, 5 de diciembre de 1995.- Vistos: lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República de Chile, en los artículos 14 del decreto ley N° 2.448 y 2° del decreto ley N° 2.547, ambos de 1979, y en la ley N° 18.694, y Teniendo presente: Que el Indice de Precios al Consumidor determinado por el Instituto Nacional de Estadísticas alcanzó, al 30 de noviembre de 1994, a 241,80 y, al 30 de noviembre de 1995, llegó a la cantidad de 261,61, lo que representa una variación de 8,2 entre las fechas señaladas,
+D e c r e t o:
