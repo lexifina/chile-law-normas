@@ -1,0 +1,2 @@
+Artículo Décimo Segundo: Del quórum. El quórum para sesionar será el de la mayoría de los Consejeros en ejercicio. Los acuerdos se adoptarán por la mayoría absoluta de los consejeros asistentes a la sesión respectiva. En caso de empate, se tomará una segunda votación; de persistir el empate, corresponderá al Alcalde o quien se encuentre presidiendo dicha sesión el voto dirimente para resolver sobre la materia.
+Los acuerdos tomados en contravención o con omisión de cualquiera de las disposiciones de este reglamento serán nulos.

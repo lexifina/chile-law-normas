@@ -1,0 +1,1 @@
+Artículo Vigésimo Séptimo: De las comisiones de trabajo. En el Consejo podrán funcionar comisiones de trabajo, las que serán presididas por el consejero que acuerde la mayoría de los consejeros presentes en una sesión. La comisión podrá también constituirse por funcionarios municipales o terceros cuya opinión se considere relevante a juicio de la propia comisión.

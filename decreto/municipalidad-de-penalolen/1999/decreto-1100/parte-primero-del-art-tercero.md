@@ -1,0 +1,1 @@
+Artículo Primero: El Consejo Económico y Social de la comuna de Peñalolén se regirá por las normas contenidas en el presente Reglamento y de conformidad a lo establecido en el artículo 80 y siguientes de la ley Nº18.695 Orgánica Constitucional de Municipalidades.
