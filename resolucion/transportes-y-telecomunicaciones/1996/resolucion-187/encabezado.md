@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN CIUDAD DE TOME Núm. 187 exenta.- Concepción, 26 de julio de 1996.- Visto: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los Oficios N°s. 732/17.7.96 y 737/19.07.96 ambos de la I. Municipalidad de Tomé y los Oficios N°s. 541/04.07.96 y 583/22.07.96 ambos de la Prefectura de Carabineros de Talcahuano N° 30.
+R e s u e l v o:
