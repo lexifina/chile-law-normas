@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República y remítase copia a los Departamentos Municipales y archívese.- Sergio Correa de la Cerda, Alcalde de Curicó.- Carlos Guzmán Baigorría, Abogado Secretario Municipal.
