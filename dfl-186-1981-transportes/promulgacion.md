@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Caupolicán Boisset Mujica, Ministro de Transportes y Telecomunicaciones.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Héctor Hernández Lezana, Subsecretario de Telecomunicaciones subrogante.
