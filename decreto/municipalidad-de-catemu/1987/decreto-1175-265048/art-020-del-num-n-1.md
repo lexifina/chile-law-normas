@@ -1,0 +1,3 @@
+Artículo 20º.- Queda prohibido a los establecimientos comerciales ubicar mesones de venta abiertos hacia la acera, así como cualquier utilización de ésta, para colocar elementos propios del local, aunque sea de sistema autom tico o de autoservicio de ventas.
+No se admitirá en los antejardines la exhibición de productos sueltos, ni su ocupación como espacio de estacionamiento, ni colocación de maquinarias, instalaciones o construcción cerrada alguna.
+Eventualmente podrá el departamento de obras permitir la colocación de emparronados abiertos y cierre de reja baja o jardines hacia la calle siempre que ello no afecte las condiciones de uso estético previstas para el sector.

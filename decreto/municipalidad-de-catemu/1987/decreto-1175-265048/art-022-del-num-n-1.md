@@ -1,0 +1,2 @@
+Artículo 22º.- Sólo se admitirá en la vía pública al comercio que se ejerza expresa y particularmente autorizado por el Municipio, en conformidad al plan regulador comunal y previo cumplimiento de los requisitos señalados en la presente ordenanza y en las normas sanitarias pertinentes.
+La patente para el ejercicio de determinada actividad comercial en la vía pública es personal, intransferible y esencialmente precaria.

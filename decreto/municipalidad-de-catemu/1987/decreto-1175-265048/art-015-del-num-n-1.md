@@ -1,0 +1,1 @@
+Artículo 15º.- Las peticiones de anulaciones de patente deberán ser solicitadas al departamento de finanzas por el correspondiente contribuyente, dentro de los 30 días siguientes del cierre del establecimiento.

@@ -1,0 +1,1 @@
+Artículo 73º.- Los locales en cuestión, que se instalen en edificaciones no construidas con ese fin, deberán proveerse de un espacio interior de estacionamiento de acuerdo a las exigencias de la ordenanza local de construcciones y urbanización.

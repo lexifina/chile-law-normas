@@ -1,0 +1,1 @@
+Artículo 87º.- Las direcciones de obras deberán velar permanentemente por el cumplimiento de las exigencias de estos establecimientos con relación al servicio de salud del ambiente, normas de edificación vigentes, y el plan regulador comunal.

@@ -1,0 +1,1 @@
+Artículo 35º.- Las ferias establecidas se regirán por las disposiciones del presente capítulo y por las disposiciones de la ordenanza sobre normas sanitarias básicas. Estarán bajo la tuición y control del departamento de finanzas o el que corresponda.
