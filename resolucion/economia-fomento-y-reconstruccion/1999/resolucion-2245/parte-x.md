@@ -1,3 +1,0 @@
-Por resolución Nº 2.245, de 29 de octubre de 1999, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.467 de 1999, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Jurel Trachurus murphyi, declarado en estado de plena explotación y sometido a dicho régimen de administración, en el litoral de la X Región, en el área señalada en sus respectivas autorizaciones, de la siguiente manera:
-a) Incorpórase en las naves autorizadas a PESQUERA EL GOLFO S.A. a la embarcación Queilén.
-b) Incorpórase en las naves autorizadas a SOCIEDAD PESQUERA LANDES S.A. a las embarcaciones Huachinango, Doña Estela y Araucanía I.
