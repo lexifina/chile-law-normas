@@ -1,0 +1,6 @@
+# Decreto 85 de 1985, Ministerio de Vivienda y Urbanismo: MODIFICA PLANO OFICIAL DE URBANIZACION DE LA COMUNA DE SANTIAGO EN SECTOR QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=161610&idVersion=1985-07-13>
+- Date: 1985-07-13 (LeyChile (BCN), versión «Única» vigente desde el 13 de julio de 1985 (1985-07-13); publicada en el Diario Oficial el 13 de julio de 1985, promulgada el 11 de junio de 1985)
+- Text layer: html
+- Units: 2
