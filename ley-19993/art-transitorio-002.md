@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Lo dispuesto en el artículo 8º de esta ley deberá ser cumplido a más tardar el 31 de diciembre de 2005, y no afectará a aquellas funciones de la casa matriz que puedan perjudicar el normal funcionamiento de la empresa.
