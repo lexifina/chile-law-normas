@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el Decreto Exento N° 166, de 1994, de este Ministerio en el sentido de señalar que la veda anual establecida para la especie Erizo (Loxechinus albus) en la XII Región, regirá, durante 1995, entre el día 1 de Septiembre y 15 de Noviembre, ambas fechas inclusive.
