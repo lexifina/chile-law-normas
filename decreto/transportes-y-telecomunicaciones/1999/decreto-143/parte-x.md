@@ -1,0 +1,3 @@
+1. Déjese sin efecto el decreto supremo Nº185 de 02.04.98, publicado en el Diario Oficial de 12.05.98.
+2. Apruébase la solicitud presentada por la empresa Alfa Comunicaciones Limitada, R.U.T. Nº79.721.160-5, con domicilio en calle Magallanes Nº078, comuna de Providencia, Región Metropolitana, que modifica la concesión de Servicio Público Buscapersonas Digital 900 en adelante la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
