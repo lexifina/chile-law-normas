@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todos los Departamentos Municipales, al Juzgado de Policía Local, envíese a la aprobación del Sr. Gobernador Provincial y publíquese por una sola vez en el Diario Oficial, cúmplase y hecho, archivese.- José Manuel Ramírez Rojas, Alcalde.- Jorge Chamorro Rodríguez, Secretario Municipal.
