@@ -1,0 +1,1 @@
+Por resolución Nº 2.251, de 23 de octubre de 2001, de esta Subsecretaría, autorízase a MARIA BAYCIC BAYCIC, para ampliar actividades pesqueras extractivas con la nave "Ulyses 2", matrícula 1885, sobre Reineta con espinel, en el área marítima comprendida entre la I y III Regiones, por fuera del área de reserva artesanal.
