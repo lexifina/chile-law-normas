@@ -1,0 +1,1 @@
+Créase en el departamento de Talca una nueva subdelegacion, que se denominará del Matadero i llevará el núm. 27. Comprenderá dos distritos, denominados del Matadero i de la Plaza de Abastos, los cuales tendrán por límites el recinto de estos mismos establecimientos.
