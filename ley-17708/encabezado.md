@@ -1,0 +1,2 @@
+MODIFICA LEY N° 14.852, GENERAL DE ELECCIONES EN LO RELATIVO AL TRIBUNAL CALIFICADOR DE ELECCIONES Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
