@@ -1,0 +1,1 @@
+Solicítese a la Casa de Moneda de Chile un cuarto aumento de tirada de 700.000 sellos postales ordinarios "Juan Luis Sanfuentes DS. 20" de $ 15, conforme a las características señaladas en el punto 1) de la resolución exenta No. 43, de 1987, de la Empresa de Correos de Chile.
