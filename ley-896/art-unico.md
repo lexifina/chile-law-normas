@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a doña Clorinda López, viuda del capitan don José Ramon Lira, el goce de la pension de montepío correspondiente al empleo de sarjento mayor, en vez de la de capitan que actualmente percibe.
