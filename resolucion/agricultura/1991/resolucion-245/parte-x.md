@@ -1,0 +1,1 @@
+Modifícase la Resolución No. 167 de 2 de Julio de 1991, que designa ministros de fe, en la forma siguiente: Se eliminan a los siguientes funcionarios: Rodrigo Eugenio Saini Arévalo y Gricerio Bastidas San Martín. Rectifícase el nombre de Rubén Enrique Alarcón Cartes por el de Raúl Enrique Alarcón Cartes.
