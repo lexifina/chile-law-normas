@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de Atacama publíquese. comuníquese a la Ilustre Municipalidad de Vallenar y archívese.- Juan Emilio Chevre Espinosa, Coronel. Intendente de la Región Atacama, Presidente Corede.- Alberto Vidal Gaete, Secretario Ejecutivo Corede Atacama.
