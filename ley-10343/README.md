@@ -1,6 +1,6 @@
 # Ley 10.343: MODIFICA LA ESCALA DE GRADOS Y SUELDOS ESTABLECIDOS EN LA LEY NUMERO 9,311, FIJA DISPOSICIONES SOBRE JUBILACIONES, PENSIONES Y MONTEPIOS Y ADOPTA MEDIDAS TRIBUTARIAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=26361&idVersion=1962-01-24>
-- Date: 1962-01-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de enero de 1962 (1962-01-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=26361&idVersion=1963-01-22>
+- Date: 1963-01-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de enero de 1963 (1963-01-22))
 - Text layer: html
 - Units: 223
