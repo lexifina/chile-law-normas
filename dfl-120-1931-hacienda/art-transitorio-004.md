@@ -1,0 +1,1 @@
+Art. 4.o Deróganse, en la parte pertinente, los decretos: de Interior número 3,459, de 22 de Julio de 1930, de Hacienda número 4,962, de 26 de Septiembre de 1930 y de Justicia número 328, de 14 de Febrero último y todas las demás disposiciones contrarias al presente decreto.

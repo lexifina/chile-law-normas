@@ -1,0 +1,1 @@
+Art. 5.o Este decreto regirá desde el 1.o de Mayo del año en curso; pero las disposiciones contenidas en los artículos 1.o, 12.o, 14 y 18, sólo regirán hasta el 31 de Diciembre próximo, pudiendo el Presidente de la República prorrogar hasta por un año más su vigencia.
