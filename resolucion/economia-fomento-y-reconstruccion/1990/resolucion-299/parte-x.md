@@ -1,0 +1,6 @@
+Por resolución No. 299, de 16 de Febrero de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don José Mario Nieto Paredes, RUT No. 3.623.867-4, domiciliado en la ciudad de Puerto Montt, Pacheco Altamirano No. 3077, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en un sector de Isla Tenglo, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 1.120 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2023 y la Carta del Instituto Hidrográfico de la Armada No. 707:
+Vértice A Latitud 41° 29' 37,70" S Longitud 72° 59' 21,00" W
+Vértice B Latitud 41° 29' 37,70" S Longitud 72° 59' 20,50" W
+Vértice C Latitud 41° 29' 42,00" S Longitud 72° 59' 23,00" W
+Vértice D Latitud 41° 29' 42,00" S Longitud 72° 59' 23,50" W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
