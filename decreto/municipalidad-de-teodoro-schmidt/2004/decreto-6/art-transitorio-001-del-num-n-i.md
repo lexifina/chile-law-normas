@@ -1,0 +1,1 @@
+Artículo 1 Transitorio: Con respecto a las personas jurídicas que hubieran solicitado fondos públicos al Municipio con anterioridad a la vigencia de esta Ordenanza, no se les exigirá estar inscritas en el Registro Público de Personas Jurídicas Receptoras de Fondos Públicos y de Donaciones o Franquicias Tributarias, según lo dispone el artículo 1.
