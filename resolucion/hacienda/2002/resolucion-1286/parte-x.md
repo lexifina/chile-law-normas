@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 26 de abril de 2002 a doña Cecilia Ximena Murgas Valencia, RUT 6.512.621-4, Planta de Directivos, Director Regional Tesorero grado 6º EU, para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la XI Región-Aysén.
