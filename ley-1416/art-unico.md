@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de 9,000 pesos al ítem 22 de la partida 32 del presupuesto de Hacienda, para gastos de reconocimiento de salitreras i guaneras i levantamiento de planos i deslindes.
