@@ -1,0 +1,2 @@
+Apruébase como disposición complementaria de seguridad en los puertos, naves y aguas de jurisdicción nacional, el siguiente instrumento de la Organización Marítima Internacional, cuyo texto se encuentra depositado en la Dirección General del Territorio Marítimo y de Marina Mercante:
+- Directrices FAO/OIT/OMI de aplicación voluntaria para el proyecto de construcción y el equipo de buques pesqueros pequeños.
