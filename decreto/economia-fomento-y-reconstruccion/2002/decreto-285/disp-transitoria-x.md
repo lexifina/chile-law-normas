@@ -1,0 +1,1 @@
+Artículo Transitorio: A petición de un solicitante de privilegio industrial o titular de un registro, se podrán publicar los logos o etiquetas que no se hayan publicado antes de entrar en vigencia la presente modificación en la forma que establece este reglamento y por una sola vez, sólo para fines de publicidad, en un apartado de las nuevas solicitudes a publicar.
