@@ -1,0 +1,4 @@
+ESTABLECE REQUISITOS PARA LA INSTALACION Y FUNCIONAMIENTO DE LOS DEPOSITOS DE PRODUCTOS FARMACEUTICOS DE USO VETERINARIO
+Núm. 2.997 exenta.- Santiago, 25 de octubre de 1995.- Vistos: Las disposiciones contenidas en el artículo 3° letra ñ) y artículos 41° y 42° de la Ley N° 18.755, modificada por la Ley N° 19.283; el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Veterinario, aprobado por el Decreto Supremo N° 139, de 7 de junio de 1995, del Ministerio de Agricultura, y las facultades que me confiere la resolución N° 1.268, de 7 de junio de 1994.
+Considerando: Que según lo dispuesto en las Normas legales y Reglamentos señalados en los vistos, corresponde al Servicio Agrícola y Ganadero velar por el cumplimiento de las Normas Legales y Reglamentarias sobre los productos farmacéuticos de uso exclusivamente veterinario.
+R e s u e l v o:
