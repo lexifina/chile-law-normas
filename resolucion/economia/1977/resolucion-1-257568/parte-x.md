@@ -1,0 +1,3 @@
+1º.- Apruébase la disolución de la Cooperativa de Vivienda y Servicios Habitacionales Benito Larrañaga Limitada de San Felipe.
+2º.- La Comisión Liquidadora está integrada por los señores Guillermo Cortés Espinoza, Sergio Villarroel Villarroel y Jorge Ahumada Acuña, quienes, con el carácter de mandatarios de la entidad, procederán a liquidar el activo y pasivo de la entidad dentro de un plazo de seis meses contados desde la fecha de la dictación de la resolución respectiva.
+3º.- Las autoridades de la cooperativa cesarán en sus funciones, debiendo poner a disposición de la Comisión Liquidadora toda la documentación, bienes, útiles y enseres que se encuentran a su cargo mediante inventario, ante el ministro de fe.
