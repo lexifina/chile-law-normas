@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al jefe de Cuerpo de Vistas, don Julio Alejandro Frías, el derecho a jubilar con una pension igual a tantas cuarentavas partes de su sueldo cuantos sean los años que tenga servidos al Estado.
