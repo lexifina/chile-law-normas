@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Liceo Maipú, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 536, con fecha 31 de enero de 1989 y la escritura pública de fecha 12 de junio de 1990, ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto y don Juan Ricardo San Martín Urrejola.
