@@ -1,0 +1,1 @@
+Artículo transitorio. El inciso segundo del artículo 9° de la ley 10,990, de 30 de Octubre de 1952, no se aplicará a las donaciones cuyas insinuaciones hubieran sido iniciadas ante el Tribunal correspondiente con anterioridad a la promulgación de dicha ley".
