@@ -1,0 +1,6 @@
+# Decreto Ley 582: APRUEBA ACUERDO RELATIVO AL TRANSITO DE LOS SERVICIOS AEREOS INTERNACIONALES QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=217707&idVersion=1974-08-17>
+- Date: 1974-08-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de agosto de 1974 (1974-08-17); publicada en el Diario Oficial el 17 de agosto de 1974, promulgada el 10 de julio de 1974)
+- Text layer: html
+- Units: 1
