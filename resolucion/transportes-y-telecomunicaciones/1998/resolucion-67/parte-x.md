@@ -1,0 +1,1 @@
+Facúltase a los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones, para que dispongan por resolución, para la Región o ciudades de ésta, la aplicabilidad de las reglas del tubo de escape de los buses de locomoción colectiva con motor diesel, establecidas por la resolución ministerial Nº 7, de 1996.
