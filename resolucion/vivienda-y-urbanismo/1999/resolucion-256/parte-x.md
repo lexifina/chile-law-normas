@@ -12,7 +12,8 @@ Localidad: Curacautín
 Sector: Av. Pérez Canto
 Número de
 viviendas
-ofertadas: 10 viviendas básicas tipo B.
+ofertadas: 13 viviendas básicas
+tipo B.
 Oferta Nº 2: Comuna: Lautaro.
 Localidad: Lautaro.
 Sector: Camino Viejo a Curacautín.
