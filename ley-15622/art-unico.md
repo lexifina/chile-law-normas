@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Reconócense, por gracia, para lo dispuesto en el artículo 1.o de la ley N.o 5.489 y sus modificaciones posteriores, sin que rija la limitación establecida en el artículo 69 de la ley N.o 9.629, a don Juan Antonio Cardemil Astorga, cuatro años, siete meses y quince días servidos en la Subsecretaría de Hacienda, desde el 1.o de Noviembre de 1957 hasta el 15 de Junio de 1962.
+El mayor gasto que demande la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
