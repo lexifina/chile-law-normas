@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Tucapel Vallejos Reginato, General de Carabineros, Ministro de Agricultura.- Fernando Léniz Cerda, Ministro de Economía, Fomento y Reconstrucción.- Jorge Cauas Lama, Ministro de Hacienda.- Oscar Bonilla Bradanovic, General de División, Ministro de Defensa.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Renato Gazmuri Schleyer, Subsecretario de Agricultura.
