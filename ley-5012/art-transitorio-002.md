@@ -1,0 +1,1 @@
+Art. 2.o La cantidad a que se refiere el artículo anterior se obtendrá traspasando a los nuevos rubros del Presupuesto Extraordinario de 1931, las sumas de quinientos diez mil pesos ($ 510,000) del rubro E-1101-a, e igual cantidad del rubro E-1101-c del mismo Presupuesto.
