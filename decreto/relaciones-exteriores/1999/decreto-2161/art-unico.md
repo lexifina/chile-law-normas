@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Administrativo Relativo a la Aplicación del Convenio sobre Seguridad Social, suscrito entre la República de Chile y el Reino de Bélgica el 9 de septiembre de 1996; cúmplase y publíquese copia de su texto en el Diario Oficial.
