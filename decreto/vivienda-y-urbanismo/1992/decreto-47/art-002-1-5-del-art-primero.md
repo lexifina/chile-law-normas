@@ -1,6 +1,6 @@
 Artículo 2.1.5. En los Planes Reguladores Intercomunales y Comunales, se establecerán, cuando proceda y previo estudio fundado de riesgos elaborado por profesionales especialistas, zonas no edificables o de edificación restringida, por constituir un peligro potencial para los asentamientos humanos, tales como:
 1. Zonas de mala calidad del subsuelo, debido entre otros factores a inestabilidad o debilidad estructural del subsuelo o a rellenos artificiales.
-2. Zonas inundables o potencialmente inundables, debido entre otras causas a proximidad a lagos, ríos, esteros, quebradas naturales, canales y acequias de regadío, vertientes y napas subterráneas de poca profundidad, pantanos, acción del mar y aguas lluvias.
+2. Zonas inundables o potencialmente inundables, debido entre otras causas a proximidad a lagos, ríos, esteros, quebradas naturales, canales y acequias de regadío, vertientes y napas subterráneas de poca profundidad, pantanos, sectores amagados por aguas lluvias, y terrenos situados en la zona de protección costera.
 3. Zonas próximas a pendientes elevadas de terrenos o en pendientes peligrosas, tales como, terrenos propensos a avalanchas, rodados, aluviones, aludes o erosiones acentuadas.
 4. Zonas de actividad volcánica, avalanchas, ríos de lava volcánica, fallas geológicas y acción sísmica.
 5. Zonas próximas a obras de infraestructura, tales como embalses, acueductos, oleoductos, gasoductos, estanques de almacenamiento, vías elevadas y cortes de terrenos sin protección, aeropuertos y torres de alta tensión.

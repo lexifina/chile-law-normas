@@ -37,7 +37,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Edificio comercial": el destinado principalmente al comercio de mercaderías.
 "Edificio de estacionamiento": el destinado a guardar uno o más automóviles u otros vehículos motorizados.
 "Edificio de oficinas": el conformado por recintos destinados a la prestación de servicios profesionales, administrativos, financieros, de seguros, intermediación de intangibles y otros análogos.
-"Edificio de uso público": aquel en que se reúne público o en el que se brinda un servicio de utilidad pública.
+"Edificio de uso público": aquel en donde se reúne o atiende habitualmente un gran número de personas, tales como: oficinas públicas, bancos, estadios, cines, centros comerciales, supermercados y otros análogos.
 "Edificio industrial": aquel en donde se fabrican o elaboran productos industriales.
 "Edificio nuevo": el que se construye desde sus fundaciones, sin utilizar ningún elemento de construcción existente.
 "Elemento de estructura": todo elemento resistente u orgánico de una construcción, como cimientos, muros soportantes, suelos, pilares, techumbres, torres y otros análogos.
@@ -50,6 +50,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción aplicables en la materia y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de obras públicas, corresponderá al inspector fiscal desempeñarse como inspector técnico.
 "Libro de obras": documento con páginas numeradas que se mantiene en una obra, en el cual se consignan las instrucciones y observaciones sobre el desarrollo de la obra formuladas por los profesionales proyectistas, el constructor, el inspector técnico y el revisor independiente cuando corresponda, y los inspectores municipales.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
+"Línea de la playa": aquella que señala el deslinde superior de la playa hasta donde llegan las olas en las más altas mareas y, que, por lo tanto, sobrepasa tierra adentro a la línea de la pleamar máxima o línea de las más altas mareas.
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
 "Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más lotes.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
@@ -71,6 +72,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Pasaje": vía destinada al tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios de uso público, y edificada a uno o ambos costados.
 "Patio": superficie desprovista de toda construcción situada dentro de una propiedad y destinada al uso de sus ocupantes.
 "Persona con discapacidad": toda aquella que, como consecuencia de una o más deficiencias físicas, síquicas o sensoriales, congénitas o adquiridas, previsiblemente de carácter permanente y con independencia de la causa que las hubiera originado, vea obstaculizada, en a lo menos un tercio, su capacidad educativa, laboral o de integración social.
+"Playa de mar": la extensión de tierra que las olas bañan y desocupan alternativamente hasta donde llegan en las más altas mareas.
 "Plaza": espacio libre de uso público destinado, entre otros, al esparcimiento y circulación peatonal.
 "Portal": circulación peatonal cubierta formada por una arcada o columnata
 "Pórtico": espacio cubierto delante de un edificio, con columnas o pilares.
@@ -98,11 +100,13 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Teatro": local destinado a espectáculos públicos.
 "Terminal de locomoción colectiva": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva.
 "Terminal de locomoción colectiva urbana": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva que prestan servicios urbanos de transporte público de pasajeros.
+"Terreno de playa": la faja de terreno de propiedad del Fisco de hasta 80 metros de ancho, medida desde la línea de la playa de la costa del litoral y desde la ribera en los ríos y lagos.
 "Urbanizar": dotar a una superficie territorial que experimenta crecimiento urbano por extensión o por densificación, de infraestructura vial, sanitaria y energética, con sus obras de alimentación y desagües; de plantaciones y obras de ornato; obras de defensa y servicio del terreno; equipamiento y áreas verdes, proporcionales a las densidades fijadas por el instrumento de planificación territorial.
 "Vereda": parte pavimentada de la acera.
 "Vía": espacio destinado al tránsito.
 "Vivienda": edificación destinada al uso habitacional o unidad destinada al uso habitacional que forma parte de un edificio acogido a la ley de Propiedad Horizontal.
 "Vivienda unifamiliar": la destinada a residencia de una familia con salida independiente a una vía de uso público.
 "Zona central": regiones V a VII y metropolitana.
+"Zona de Protección Costera": área de tierra firme de ancho variable, de una extensión mínima de 80 metros medidos desde la línea de la playa, en la que se establecen condiciones especiales para el uso del suelo, con el objeto de asegurar el ecosistema de la zona costera y de prevenir y controlar su deterioro.
 "Zona norte": regiones I a IV.
 "Zona sur": regiones VIII a XII.
