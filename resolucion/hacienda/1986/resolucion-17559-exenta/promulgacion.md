@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- "Por orden del Director", Andrés Villarrubia Díaz, Director Regional. Lo que comunico a Ud. para su conocimiento y demás fines.- Margarita Oliva Casanova, Secretaría Regional.
