@@ -1,0 +1,1 @@
+ARTICULO 3° TRANSITORIO Los suplementeros que al 1° de abril de 1971 perciban pensión del Departamento de Socorro y Seguro de la Asociación Nacional de la Prensa, tendrán derecho a percibir del Servicio de Seguro Social, a contar de esa fecha, la pensión mínima de la ley 10.383, y cesarán en el goce de la primitiva pensión.
