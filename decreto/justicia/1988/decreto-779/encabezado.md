@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CLUB INDEPENDENCIA", DE SANTIAGO
+Santiago, 07.07.88.- Hoy se decretó lo que sigue:
+Núm. 779.- Vistos: Estos antecedentes, lo dispuesto en el DS de Justicia No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20.03.79, y lo informado por el señor Intendente de la Región Metropolitana y Considerando: Que la entidad denominada "Club Independencia", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades destinadas a propiciar la evolución de la sociedad y la participación ciudadana en orden y libertad, la libertad de comercio y la libre creación de actividades de producción y de servicios, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
