@@ -1,0 +1,2 @@
+Sustitúyese el punto 2, de la letra B. de la Resolución No. 1.795, de 1981, referente a la internación de productos vegetales, destinados al abastecimiento de la XII Región por el siguiente:
+"2°.- Para internar a la XII Región, frutas y hortalizas frescas destinadas al consumo de esa Región, los importadores deberan presentar en cada caso una solicitud, ya sea en la Región o directamente a la División de Protección Agrícola del Servicio Agrícola y Ganadero, la cual fijar los requisitos fitosanitarios correspondientes, mediante una resolución exenta".
