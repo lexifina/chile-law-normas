@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS QUE INDICA
+Núm. 1.102 exento.- Santiago, 10 de Julio de 1995.- Visto: lo solicitado por el Instituto Nacional de Normalización en su oficio N° 11205-400, de 11 de abril de 1995; lo informado mediante memorándum 4C N° 741 de 13 de junio de 1995, del Jefe de la División de Programas de Salud del Ministerio de Salud; lo establecido en el artículo 1° N° 30, del decreto supremo N° 654, de 1994, del Ministerio del Interior; en la resolución N° 55, de 1992, de la Contraloría General de la República; las atribuciones que me confieren los artículos 4° letra f) y 6° del decreto ley N° 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política de la República.
+Decreto:
