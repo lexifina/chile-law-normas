@@ -1,0 +1,1 @@
+4° Las secretarías de Gobierno, su archivero, Jefes Militares, de oficinas i otra cualquiera persona por caracterizada que sea, franqueará al Jefe de este Departamento cuantas noticias i estados exija.

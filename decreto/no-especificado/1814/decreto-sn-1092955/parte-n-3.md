@@ -1,0 +1,1 @@
+3.° El primero de cada mes remitirán los Jefes del Ejército, los de Provincia, Comandantes Militares de los Partidos sin escepcion de los de Milicias, un estado, unos i otros con arreglo al formulario que se acompaña para su uniformidad, dirijiéndolo al Supremo Gobierno con designacion de ser para el Departamento militar.
