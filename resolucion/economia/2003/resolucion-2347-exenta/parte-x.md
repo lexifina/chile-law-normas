@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.347, de 7 de octubre de 2003, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 2.270 de 2000, de esta Subsecretaría, que autorizó a PESQUERA EL GOLFO S.A. para realizar actividades pesqueras extractivas con la nave en construcción autorizada mediante resolución Nº 2.270 de 2000, de esta Subsecretaría, en el sentido de incorporar la siguiente característica náutica de ésta:
+Manga 6,60 m
