@@ -1,0 +1,1 @@
+Artículo Unico: Promúlgase el Acuerdo de Complementación Económica Nº38, denominado "Acuerdo de Complementación Económica para la Conformación de una Zona de Libre Comercio", suscrito entre los Gobiernos de las Repúblicas de Chile y Perú el 22 de junio 1998; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la ley Nº18.158.
