@@ -1,0 +1,3 @@
+1º.- Nómbrase a contar del 19 de agosto del 2002 a don Alvaro Marifil Hernández (RUT Nº 9.261.197-3), Profesional en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos Planta de Directivos del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Los Lagos (Puerto Montt).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio del Planificación y Cooperación (Serplac X Región).
