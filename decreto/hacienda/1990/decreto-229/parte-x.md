@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de Marzo de 1990, a don Humberto Vega Fernández, RUT No. 4.645.374-3, como Tesorero General del Servicio de Tesorerías, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
