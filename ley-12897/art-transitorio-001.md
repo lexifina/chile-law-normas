@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {Arts. 1-6} Artículo 1° Decláranse válidamente efectuados los aportes extraordinarios que la Caja de Previsión de Empleados Particulares ha realizado por acuerdo de su Consejo Directivo al Servicio Médico del Personal de dicha Institución.
