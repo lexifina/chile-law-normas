@@ -1,0 +1,1 @@
+Fíjase en la VIII Región la siguiente distribución para 140 viviendas básicas, construidas en la comuna que se señala: Comuna de Concepción Para atender a postulación individual, 99 unidades Para atender a postulación colectiva, 41 unidades Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
