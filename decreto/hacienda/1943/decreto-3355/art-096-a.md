@@ -1,0 +1,4 @@
+Art. 96° A. Para los efectos de determinar el impuesto sobre la producción de vinos no se considerarán las borras, las que no se estimarán como producción de vinos.
+Se entenderá por borras el subproducto semilíquido no potable, resultante de la decantación natural del vino en bruto, con una graduación alcohólica no inferior al 5% de alcohol en volumen.
+Los Servicios de Impuestos Internos, para los efectos de determinar el impuesto sobre la producción de vinos, descontarán el seis por ciento (6%) de dicha producción por concepto de borras.
+Para los efectos señalados en el inciso que precede, todo descuento por capítulo de borras de la producción sólo podrá hacerse a petición del interesado y siempre que se acredite fehacientemente por el productor el volumen total de borras que hubiere obtenido, mediante el certificado del destilatorio correspondiente o por otro medio que establezca el Director General de Impuestos Internos.
