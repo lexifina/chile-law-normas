@@ -1,0 +1,1 @@
+SÉPTIMA. Sin perjuicio de lo dispuesto en la disposición primera transitoria, las causas en acuerdo que se encontraren pendientes ante la Comisión Resolutiva, serán resueltas por los integrantes que hubieren estado en la vista de la causa.
