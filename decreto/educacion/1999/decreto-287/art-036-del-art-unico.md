@@ -1,0 +1,3 @@
+Artículo 36º: Los docentes que cumplan con los requisitos que se indican, podrán postular a alguna de las acciones de perfeccionamiento que el programa ofrezca para la región respectiva:
+a) Ser profesional de la educación, de acuerdo a las normas vigentes en la materia;
+b) Desempeñarse, al momento del concurso, como docente directivo, docente de funciones técnico-pedagógicas o docente de aula en establecimientos educacionales municipales, particulares subvencionados o dependiente de instituciones o corporaciones que administran establecimientos educacionales en virtud de lo dispuesto en el decreto ley Nº 3.166 de 1980;

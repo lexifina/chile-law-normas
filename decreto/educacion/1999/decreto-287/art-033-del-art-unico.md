@@ -1,0 +1,1 @@
+Artículo 33º: El Programa de Perfeccionamiento que reglamenta el presente decreto es de cumplimiento plurianual. Las actividades de perfeccionamiento que se realicen dentro del marco del programa, se llevarán a cabo y se pagarán en la medida que la Ley de Presupuestos para el Sector Público para el año que corresponda, contemple los fondos respectivos.
