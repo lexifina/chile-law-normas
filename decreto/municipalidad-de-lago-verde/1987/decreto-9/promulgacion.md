@@ -1,0 +1,1 @@
+2.- Anótese, comuníquese al Sr. Intendente de la XI Región de Aysén del General Carlos Ibañez del Campo, publíquese en el Diario Oficial de Chile, transcríbase a todas las Reparticiones Municipales y archívese.- Gerardo Rueda Leighton, Alcalde.- Juan Carlos Sáez Vásquez, Secretario Municipal.
