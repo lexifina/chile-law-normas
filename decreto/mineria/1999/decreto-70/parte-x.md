@@ -1,0 +1,1 @@
+1.- Prorrógase la designación de don Juan Irarrázaval Covarrubias, como Director de Libre elección de S.E. el Presidente de la República, en la Empresa Nacional de Minería, por un período de tres años, a contar del 9 de abril de 1999 hasta el 8 de abril de 2002.
