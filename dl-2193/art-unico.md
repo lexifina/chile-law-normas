@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico de Intercambio Cultural, Educacional y Científico entre la República de Chile y la República del Paraguay, suscrito en Santiago, Chile, el 20 de Septiembre de 1977.
