@@ -1,0 +1,7 @@
+ESTABLECE TERMINOS Y CONDICIONES PARA APROBAR PROYECTOS PILOTO DE BUSES CLASE C
+Núm. 1.377 exenta.- Santiago, 8 de noviembre de 2004.- Visto: El decreto supremo Nº 212/1992, en especial su artículo 1º bis; el decreto supremo 122/1991 y sus modificaciones, todos del Ministerio de Transportes y Telecomunicaciones; las resoluciones exentas Nº 1.018/2003, Nº 1.492/2003, Nº 553/2004 y Nº 915/2004, todas del citado Ministerio; la resolución exenta Nº 921/2003, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana; y las demás normas que rijan sobre la materia.
+Considerando:
+1.- Que, de conformidad con la resolución exenta Nº 915/2004, citada en el Visto, los buses Clases C sólo podrán prestar servicios en el marco de un Proyecto Piloto, cuyos términos y condiciones deberá fijar esta Secretaría Regional Ministerial.
+2.- Que, resulta conveniente establecer las condiciones que permitan la circulación debidamente supervisada de esta categoría de buses, a fin de hacer los seguimientos respectivos y evaluar los impactos que produce esta nueva categoría de bus en la vialidad urbana, en los tiempos de viajes y en los estándares de calidad de servicio que puedan ofrecerse a los pasajeros.
+3.- Que, el Ministerio de Transportes y Telecomunicaciones, mediante oficio Nº 4.306, de 3 de noviembre de 2004, ha informado favorablemente los términos y condiciones bajo los cuales esta Secretaría Regional autorizará planes pilotos para buses Categoría C.
+R e s u e l v o:
