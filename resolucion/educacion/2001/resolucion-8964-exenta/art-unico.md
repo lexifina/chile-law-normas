@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a don Claudio Di Girolamo Carlini, por su destacada trayectoria y aporte a la cultura y el arte nacional.
