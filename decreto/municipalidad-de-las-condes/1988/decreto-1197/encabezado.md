@@ -1,0 +1,3 @@
+DENOMINA PLAZA PUBLICA CON NOMBRE QUE SEÑALA
+Núm. 1.197.- Las Condes, 23 de Agosto de 1988.- Vistos y Teniendo presente: La carta de fecha 21 de julio de 1988, del excelentísimo Sr. Embajador de Filipinas, solicitando que se denomine alguna plaza de la comuna con el nombre de su país a fin de fomentar la amistad entre los dos países; el Ord. Alc. No. 111508 del 04 de agosto de 1988; la respuesta de fecha 10 de agosto de 1988, del excelentísimo Sr. Embajador; lo dispuesto en el artículo 54, letra a) y articulo 5° transitorio de la Ley No. 18.695, Orgánica Constitucional de Municipalidades, y en uso de las facultades que me confieren los artículos 47 y 53 del mismo cuerpo legal,
+Decreto:
