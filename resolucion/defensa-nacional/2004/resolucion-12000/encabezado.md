@@ -1,0 +1,3 @@
+FIJA ALCALDIAS DE MAR EXISTENTES EN EL TERRITORIO NACIONAL
+Núm. 12.000/63.- Valparaíso, 29 de diciembre de 2004.- Visto: el Decreto Supremo N° 991 del 26 de octubre de 1987, que fija la jurisdicción de las Gobernaciones Marítimas de la República y establece las Capitanías de Puerto y sus respectivas jurisdicciones, modificado por Decreto Supremo N° 080 del 22 de marzo de 2004; la Ley de Navegación, aprobada por D.L. (M.) N° 2222, de 1978 y las facultades conferidas en el artículo 14 de la Ley Orgánica de la DIRECCIÓN GENERAL DEL TERRITORIO MARÍTIMO Y DE MARINA MERCANTE, aprobada por D.F.L. N° 292, de 1953,
+Resuelvo :
