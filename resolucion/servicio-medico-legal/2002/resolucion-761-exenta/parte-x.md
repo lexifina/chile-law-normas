@@ -1,0 +1,4 @@
+1.- Modifíquese persona del delegado en resolución exenta Nº 1.139 señora Sara Gatica Inostroza, por el señor Víctor Vidal Pérez, Químico Farmacéutico Legista, RUT Nº 6.504.835-3, con desempeño de 44 hrs. semanales en el Servicio Médico Legal de Santiago.
+2.- Deléguese idéntica facultad y atribución de otorgar el visto bueno y firmar los examenes de alcoholemia, en la Región Metropolitana, junto con la señora Ana Toyos Díaz y don Víctor Vidal Pérez, a doña Sylvia Miranda Arismendi, Químico Farmacéutico Legista, RUT Nº 5.270.929-6, con desempeño de 44 hrs. semanales en el Servicio Médico Legal de Santiago.
+3.- Déjese sin efecto resolución exenta Nº 703 de fecha 25 de junio de 2002, conforme lo indicado en memorándum Nº 128 de fecha 28 de junio de 2002.
+4.- Publíquese la presente resolución en la edición del Diario Oficial de la República de Chile, más próxima a la conclusión de la tramitación de este acto administrativo.
