@@ -1,0 +1,2 @@
+Artículo único. Auméntase, por gracia, a la suma de treinta mil pesos mensuales ($ 30.000), la pensión de montepío que actualmente disfruta doña Sara Espinosa Saavedra, viuda del ex Inspector de la policía de San Bernardo, don Ismael Núñez Inostroza, en conformidad a la ley 7.516, de 17 de Septiembre de 1943.
+El gasto que importe esta ley se imputara al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
