@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Economía de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 1997, 29 de junio y 24 de agosto de 2001, otorgadas en las Notarías Públicas de Santiago, de don Andrés Rubio Flores, la primera y de doña Olimpia Schneider Moenne-Loccoz, la segunda y tercera.
