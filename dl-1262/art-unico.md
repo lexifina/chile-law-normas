@@ -1,0 +1,1 @@
+Artículo único.- El "Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica" del Area Hospitalaria Oriente de Santiago, se denominará en lo sucesivo "Instituto Nacional de Enfermedades Respiratorias y Cirugía Torácica, Dr. Enrique Laval Manrique".
