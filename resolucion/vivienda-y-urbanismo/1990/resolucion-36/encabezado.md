@@ -1,0 +1,8 @@
+MODIFICA PLAN REGULADOR COMUNAL DE QUINTA NORMAL (Resolución)
+Núm. 36.- Santiago, 08 de Marzo de 1990.- Teniendo presente:
+a) El Acuerdo de fecha 22 de Noviembre de 1989, por el cual el Consejo de Desarrollo Comunal de Quinta Normal acordó aprobar tres Planos Seccionales que modifican el Plan Regulador de dicha Comuna, como asimismo, la Ordenanza Local de dicho Plan Regulador, para cuyo efecto se efectuaron las dos publicaciones en la forma establecida en el inciso 2° del Art. 550 de la Ordenanza General de Construcciones y Urbanización;
+b) Que esta Secretaría Ministerial, al estudiar los antecedentes relativos a las modificaciones antes referidas estimó que no procedía aprobar como Plano Seccional el contenido en el Plano PS-QN 03/89, denominado "Alberti-calle 10 Población Catamarca", por lo cual el Consejo de Desarrollo Comunal, en sesión de fecha 17 de Enero de 1990, acordó modificar el Acuerdo de 22 de Noviembre de 1989, a que se refiere el considerando a);
+c) El Decreto Alcaldicio No. 940, de 19 de Diciembre de 1989, modificado por el Decreto No. 53 de 23 de Enero de 1990, por los cuales se aprueban las modificaciones a que se ha hecho referencia en los considerandos anteriores;
+d) El Oficio No. 236, de 07 de Febrero de 1990, del Departamento de Desarrollo Urbano de esta Secretaría Ministerial y demás antecedentes que se acompañan;
+e) Lo dispuesto en los Art. 43 y 44 de la Ley General de Urbanismo y Construcciones y el Art. 550 de la Ordenanza General de Construcciones y Urbanización; y, f) Lo prescrito en la Ley No. 16.391, en el DL No. 1.305; y las facultades que me confieren los DS No. 397, de 1976, y No. 158, de 1981, ambos de Vivienda y Urbanismo, dicto la siguiente
+Resolución:
