@@ -1,0 +1,1 @@
+Artículo 33.- Cuando la sanción corresponda a una infracción grave, el laboratorio quedará suspendido del Registro mientras se falla la apelación, a menos que por resolución fundada la Comisión de Apelación deje sin efecto esta medida.
