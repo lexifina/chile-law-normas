@@ -1,0 +1,1 @@
+Artículo 2°.- Mientras tengan tal carácter los actuales recintos de depósito aduanero fiscal y de la Empresa Portuaria de Chile seguirán rigiéndose por las normas legales y reglamentarias que regulan su existencia y funcionamiento.
