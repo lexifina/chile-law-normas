@@ -1,11 +1,5 @@
 Llámese en la II Región a postulación año 2003, quinto llamado, a viviendas usadas recuperadas, correspondientes al Programa Adulto Mayor, ubicadas en la Comuna de Calama, a todos aquellos interesados que reúnan los requisitos y acreditación exigidas por el D.S. 62 (V y U), de 1984 y sus modificaciones posteriores, en los plazos y condiciones siguientes:
-Número de viviendas usadas recuperadas: 6
-Modalidad de entrega: en arriendo o comodato
-Alternativa de postulación: individual
-Localización: Pob. René Schneider, Calama: Pasaje
-Pirquineros Nº2889; Pasaje Pirquineros Nº2899; Pasaje
-Frei Bonn Norte Nº3447; Pasaje Frei Bonn Norte Nº3441;
-Pasaje Frei Bonn Norte Nº3445; y Pasaje Los Minerales Nº2961.
+Número de viviendas usadas recuperadas: 6 Modalidad de entrega: en arriendo o comodato Alternativa de postulación: individual Localización: Pob. René Schneider, Calama: Pasaje Pirquineros Nº2889; Pasaje Pirquineros Nº2899; Pasaje Frei Bonn Norte Nº3447; Pasaje Frei Bonn Norte Nº3441; Pasaje Frei Bonn Norte Nº3445; y Pasaje Los Minerales Nº2961.
 Ahorro mínimo: Sin ahorro.
 Ficha CAS vigente.
 Requisitos especiales postulantes: Adulto mayor de 60 años y más, inscrito hábil al 30 de junio de 2003.
