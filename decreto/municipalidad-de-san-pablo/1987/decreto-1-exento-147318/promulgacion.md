@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en Diario Oficial de la República, transcribirse a los Departamentos Municipales, archívese.- Germán Santa Cruz Fernández, Alcalde de la Comuna de San Pablo.- José J. Solís González, Secretario Municipal.
