@@ -1,0 +1,1 @@
+1.- Prorrógase hasta el 20 de Octubre de 1985, el plazo para la iniciación del servicio señalado en el Artículo 6° del decreto supremo N° 50 de fecha 28 de Julio de 1983 del Ministerio de Transportes y Telecomunicaciones, que otorgó a doña María Isabel Ravanal Arce, Concesión de Radiodifusión Sonora en Frecuencia Modulada para la ciudad de Pichilemu.
