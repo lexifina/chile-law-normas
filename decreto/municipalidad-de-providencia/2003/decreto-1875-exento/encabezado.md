@@ -1,0 +1,3 @@
+LLAMA A PROPUESTA PUBLICA PARA EL "ARRIENDO Y SOPORTE COMPUTACIONAL PARA EL PROCESO DE OTORGAMIENTO DE LICENCIAS DE CONDUCIR"
+Núm. 1.875 exento.- Providencia, 12 de noviembre de 2003.- Vistos: Lo dispuesto en los artículos 5 letra d), 12 y 63 letra i) de la Ley Nº18.695 de 1988, Orgánica Constitucional de Municipalidades, y Considerando: Que mediante memorándum Nº21.759 de 11 de noviembre de 2003 del Director de Tránsito, se acompañan los antecedentes para el llamado a propuesta pública para el "Arriendo y Soporte Computacional para el Proceso de Otorgamiento de Licencias de Conducir",
+D e c r e t o:
