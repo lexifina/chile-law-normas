@@ -1,0 +1,3 @@
+Cancélase la Personalidad Jurídica a la Junta de Vecinos "El Palquial", Unidad Vecinal N° 13, comuna de Limache, aprobada por decreto supremo de Interior N° 159 de fecha 31 de Enero, de 1973, publicado en el Diario Oficial N° 28.491 de 01 de Marzo de 1973, expediente 8675 / 73, V Región.
+La organización antes citada acusa poseer los siguientes bienes: Una Sede Social ubicada en calle Villa Alemana N° 494 que ser traspasada a la Unión Comunal de Juntas de Vecinos, de esa comuna, aprobada por decreto supremo de Interior N° 232 de fecha 17 de Marzo de 1978, y publicado en el Diario Oficial N° 30052 de fecha 02 de Mayo, de 1978, expediente 1272 / 77, V Región.
+Inscríbase en los registros correspondientes.
