@@ -1,0 +1,1 @@
+Artículo único: Amplíase el Decreto Exento No. 294 de 1981, en el sentido de que el Instituto Profesional Blas Cañas podrá funcionar a contar de 1990 con una nueva sede en la ciudad de Ancud, Errázuriz No. 501, sin perjuicio de las autorizadas previamente.
