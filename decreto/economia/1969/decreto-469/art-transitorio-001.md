@@ -1,0 +1,1 @@
+Artículos Transitorios (ARTS. 1-8) Artículo 1° El Primer Consejo General permanecerá en funciones hasta el 31 de diciembre de 1972 y los Primeros Consejos Provinciales hasta el 31 de diciembre de 1971, cualquiera que sea la fecha en que se hubieren constituido.
