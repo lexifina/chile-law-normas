@@ -1,0 +1,1 @@
+Desígnase, a contar del 01 de Mayo de 1992, a don Gustavo Adolfo González Vargas, Rut No. 4.102.006-7, Jefe de Departamento, grado 3° E.U. de la Planta de Directivos, para que se desempeñe como Jefe del Departamento Jurídico, quien además, tendrá la calidad de Fiscal para todos los efectos legales y administrativos.
