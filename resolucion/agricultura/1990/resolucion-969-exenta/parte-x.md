@@ -1,3 +1,0 @@
-1.- Modifícase la Resolución No. 1.465 de 1981, en el sentido de autorizar la internación al territorio nacional de estacas del género Populus (álamo), manteniendo la prohibición de internación de plantas y varetas de dicho género.
-2.- Cada partida de estacas de Populus deberá venir amparada por un Certificado Fitosanitario Oficial del país de origen, en el que se señale el cumplimiento de las declaraciones adicionales y tratamientos dispuestos para cada caso por el Servicio mediante resolución exenta.
-Este material deberá someterse a régimen de cuarentena de post-entrada por un mínimo de dos períodos de crecimiento vegetativo, establecida en invernadero y cumplir con las condiciones dispuestas en la Resolución No. 350 de 1981.
