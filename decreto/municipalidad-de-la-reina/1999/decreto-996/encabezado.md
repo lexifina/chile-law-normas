@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 996.- La Reina, diciembre 21 de 1999.- Vistos: El decreto alcaldicio Nº 49 de 18 de enero de 1999 que fija el texto refundido, coordinado y actualizado de la Ordenanza de la comuna de La Reina sobre Derechos, Concesiones, Permisos y Servicios; el Acuerdo Nº 668 de fecha 21 de diciembre de 1999 del Concejo Municipal de La Reina; el decreto alcaldicio Nº 111 de fecha 7 de febrero de 1997, sobre subrogancias; los artículos Nº 23 y 41 del decreto ley 3.063 (Ley de Rentas Municipales); y en uso de las atribuciones que me confieren los artículos 17 y 56 de la Ley 18.695 Orgánica Constitucional de Municipalidades.
+D e c r e t o:
