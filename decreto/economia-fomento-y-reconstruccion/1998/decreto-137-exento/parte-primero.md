@@ -1,0 +1,1 @@
+Artículo primero: Derógase el decreto de Economía Nº 30 de 1991, mediante el cual se autorizó la circulación en días sábado, domingo y festivos del vehículo: marca Chevrolet, modelo Trooper 4x4, año 1991, Nº motor 850862, placa única DJ 6460-1, de propiedad de la Comisión Nacional de Riego, en atención a lo expuesto en la parte considerativa del presente decreto.
