@@ -1,0 +1,1 @@
+Artículo único.- Autorízase, por gracia, a don Oscar V. Arlegui para que continue rejentando la botica de su propiedad en el pueblo de Huara, del departamento de Iquique, en atencion a que ha permanecido durante mas de quince años al frente de ese establecimiento i estar abonada su competencia por numerosos informes tacultativos.
