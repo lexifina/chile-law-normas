@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO.- Mientras se mantenga la vigencia del Decreto Ley No. 49. de 1973. no tendrá aplicación las disposiciones contenidas en los artículos 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 y 21 del presente Reglamento.
+Durante dicho período las atribuciones y obligaciones del artículo 19° u otras disposiciones que el presente Reglamento otorgan a la Junta Directiva serán ejercidas por el Gerente General de la Empresa. quien podrá delegar estas funciones en conformidad a las disposiciones legales vigentes.
