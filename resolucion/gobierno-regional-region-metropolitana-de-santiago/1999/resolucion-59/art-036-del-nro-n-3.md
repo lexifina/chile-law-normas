@@ -57,5 +57,7 @@ E-e2 E: e especial aislada 2
 E-e3 E: e especial aislada 3
 E-e4 E: e especial aislada 4
 E-e5 E: e especial aislada 5
+E-e6 E: e especial aislada 6
+E-e7 E: e especial aislada 7
 Zonas de Usos del Suelo
 VER D.O DE 30.12.1999
