@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Pentacrom S.A.'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 10027, con fecha 24 de noviembre de 1997 y la escritura pública otorgada con fecha 16 de marzo de 1998, ambas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
