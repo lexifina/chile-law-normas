@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a Departamentos Municipales que corresponda, publíquese en Diario Oficial, hecho archívese.- Carlos Escobar Paredes, Alcalde.- Eduardo Araneda Muñoz, Secretario Municipal.
