@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña María, doña Carolina y doña Marcelina Hudson, hermanas solteras de los capitanes de corbeta señores Francisco y Santiago Hudson Cárdenas, una pension mensual de veintiseis pesos cincuenta y nueve centavos ($ 26,59), de la que disfrutarán con arreglo a la lei de montepío militar".
