@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Seguridad Social entre la República de Chile y el Gobierno de la República Checa, suscrito el 7 de diciembre de 2000; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
