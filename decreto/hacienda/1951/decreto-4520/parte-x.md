@@ -1,0 +1,2 @@
+I PARTE {ART. UNICO}
+"Artículo único. Apruébase el siguiente texto de la Ley Orgánica de Presupuestos, la cual empezará a regir desde la fecha de la publicación de esta ley, y deróganse el decreto-ley N.o 718, de 13 de Noviembre de 1925; el decreto con fuerza de ley N.o 1,824, de 24 de Agosto de 1927; la ley N.o 4,387, de 8 de Agosto de 1928; la ley N.o 4,430, de 3 de Octubre de 1928, y toda otra disposición legal que fuere contraria a la presente ley.
