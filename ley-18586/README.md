@@ -1,0 +1,6 @@
+# Ley 18.586: MODIFICA DECRETO LEY N° 2.460, DE 1979, LEY ORGANICA DE LA POLICIA DE INVESTIGACIONES DE CHILE.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29977&idVersion=1986-12-24>
+- Date: 1986-12-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de diciembre de 1986 (1986-12-24); publicada en el Diario Oficial el 24 de diciembre de 1986, promulgada el 16 de diciembre de 1986)
+- Text layer: html
+- Units: 1
