@@ -1,0 +1,2 @@
+1° Concédese personalidad jurídica a la Corporación denominada "OBRAS DE CAFH", con domicilio en esta ciudad de Santiago.
+2° Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas dieciséis de diciembre de mil novecientos setenta y quince de junio del presente año, otorgadas ante el Notario de Santiago, don Víctor Bianchi Pacheco, suplente del titular don Andrés Rubio Flores, y ante este último titular, respectivamente.
