@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Carlos Hurtado Ruiz-Tagle, Ministro de Obras Públicas.- Sergio Molina Silva, Ministro de Planificación y Cooperación. Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud.- Juan Enrique Miquel Muñoz, Subsecretario de Obras Públicas.

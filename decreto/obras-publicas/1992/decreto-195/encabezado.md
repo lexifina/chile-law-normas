@@ -1,0 +1,8 @@
+APRUEBA ACUERDO INTER INSTITUCIONAL ENTRE EL MINISTERIO DE OBRAS PUBLICAS DE CHILE Y EL MINISTERIO DE OBRAS PUBLICAS Y TRANSPORTES DE ESPAÑA
+Núm. 195.- Santiago, 23 de Agosto de 1992.- Vistos: Lo dispuesto en el artículo 35 de la Constitución Política de la República de Chile y las facultades establecidas en el artículo 5 del DS M.O.P. No. 294, de 1984, que fijó el texto refundido, coordinado y sistematizado de la Ley No. 15.840 y lo dispuesto en el artículo 2° letra h) de la Ley No.
+18.989, y
+Considerando:
+El interés que reviste para el Ministerio de Obras Públicas de Chile, el intercambio de experiencias en programas específicos de cooperación científica y tecnológica en materias relacionadas con las obras públicas con los Estados miembros de la Comunidad Internacional.
+Que, el Ministerio de Obras Públicas y Transportes del Reino de España, posee programas de desarrollo del sector obras públicas afines con los planes del Ministerio de Obras Públicas de nuestro país.
+Que, el convenio que se aprueba por este Decreto Supremo no constituye un Tratado Internacional de aquellos regulados por el DS No. 1173, de 1990, del Ministerio de Relaciones Exteriores,
+Decreto:
