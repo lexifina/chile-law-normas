@@ -1,0 +1,2 @@
+Tómese razón, publíquese y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Andrés Passicot Callier, Ministro de Economía, Fomento y Reconstrucción.- Carlos Francisco Cáceres C., Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Manuel René Concha Martínez, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción.
