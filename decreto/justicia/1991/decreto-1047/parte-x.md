@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Pentecostal del Dios Vivo", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 05 de marzo de 1990 y 09 de agosto de 1991, otorgadas ante el Notario Público de Copiapó, don Jaime Morandé Miranda y de Santiago, don Hernán Rodrigo Guzmán Iturra, respectivamente.
