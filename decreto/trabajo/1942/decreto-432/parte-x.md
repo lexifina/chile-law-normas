@@ -1,0 +1,3 @@
+1.° Autorízase la existencia de la corporación denominada, "Sociedad Cooperativa de Empleados de Beneficencia y Asistencia Social e Instituciones Afines, Limitada" con domicilio en la ciudad de Santiago;
+2.° Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública, adjunta, subscrita ante el notario de Santiago, don Pedro Avalos Ballivián, con fecha quince de Septiembre de mil novecientos cuarenta y uno, y
+3.° Concédese un plazo de tres meses, a contar desde la fecha del presente decreto, para que la "Sociedad Cooperativa de Empleados de Beneficencia y Asistencia Social e Instituciones Afines, Limitada", inicie sus operaciones sociales.
