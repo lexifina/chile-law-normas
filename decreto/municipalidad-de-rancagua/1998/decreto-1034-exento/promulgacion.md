@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, y en algún diario de mayor circulación de la comuna y archívese.- Darío Valenzuela Van Treek, Alcalde.- Carlos Morales Lara, Secretario Municipal.
