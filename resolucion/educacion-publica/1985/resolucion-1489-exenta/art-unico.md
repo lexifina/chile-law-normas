@@ -1,0 +1,1 @@
+Artículo único.- Declárase que es autoridad competente de la Dirección de Educación respectiva, para los efectos señalados en la letra a) del artículo 8° y en el segundo inciso del artículo 20° ambos del decreto supremo de Educación N° 7.723, de 1981, el Jefe de Departamento Exámenes y Colegios Particulares.
