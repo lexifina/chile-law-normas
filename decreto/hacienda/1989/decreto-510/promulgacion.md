@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Enrique Seguel Morel, Ministro de Hacienda.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Roberto Toso Corezzola, Subsecretario de Hacienda.
