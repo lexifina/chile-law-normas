@@ -1,0 +1,1 @@
+1.- Modifícase el punto No. 3 del Decreto No. 24 de 13.07.87, de esta Intendencia Regional, en el sentido que los automóviles a sortear por la Corporación de Deportes del Personal de ENAP Magallanes (CORDENAP), el día 30 de Abril de 1988, corresponderán a cinco (5) autos marca Volkswagen Gol.
