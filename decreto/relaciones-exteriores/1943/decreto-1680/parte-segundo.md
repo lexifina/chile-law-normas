@@ -1,0 +1,2 @@
+Artículo segundo
+Cada una de las Altas Partes Contratantes, concederá anualmente diez becas para estudiantes de cursos superiores o profesionales brasileños o chilenos, enviados de uno a otro país para proseguir o perfeccionar sus estudios, estableciendo para este efecto registros propios y facilitando las matrículas e inscripciones en los establecimientos de enseñanza preferidos, independientemente de las respectivas prescripciones reglamentarias.

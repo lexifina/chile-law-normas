@@ -1,0 +1,2 @@
+Artículo sexto
+Las Altas Partes Contratantes dispondrán que en la Biblioteca Nacional, en Río de Janeiro y en Santiago, y, sucesivamente, en las demás grandes bibliotecas públicas, haya una sección bibliográfica chilena o brasileña, lo más completa y al día posible mediante un intenso intercambio de libros e informaciones, y exposiciones periódicas bajo los auspicios de los Institutos mencionados en el artículo precedente.
