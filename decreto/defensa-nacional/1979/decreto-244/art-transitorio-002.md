@@ -1,0 +1,2 @@
+ARTICULO 2° Los Oficiales de reserva naval provenientes de la Marina Mercante Nacional, podrán solicitar el nombramiento o ascenso en la reserva al grado equivalente al último título obtenido en la Marina Mercante, de acuerdo con el Anexo N° 7., siempre que haya ascendido su promoción en servicio activo en la Armada.
+Este derecho podrá impetrarse por una sola vez y dentro del plazo de seis meses contados desde la publicación del presente reglamento.
