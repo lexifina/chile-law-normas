@@ -1,0 +1,3 @@
+FIJA NORMAS SOBRE FUNCIONES, DEBERES Y ATRIBUCIONES DE LOS CONSEJOS Y VICEPRESIDENTES EJECUTIVOS DE LAS INSTITUCIONES DE PREVISION SOCIAL QUE SE INDICAN
+Núm. 278.- Santiago, 31 de Marzo de 1960.- Vistos: lo dispuesto en la ley número 13,305, de 6 de Abril de 1959, y considerando la conveniencia de establecer normas uniformes que determinen las funciones, deberes y atribuciones de los Consejos Directivos y Vicepresidentes Ejecutivos o Directores de las más importantes Instituciones de Previsión; en uso de las facultades que dicha ley me concede, vengo en dictar el siguiente
+Decreto con fuerza de ley:
