@@ -1,0 +1,2 @@
+Artículo segundo: Las resoluciones que se dicten en virtud de la presente delegación deberán ser suscritas bajo la fórmula "Por orden del Jefe Superior del Servicio".
+En los casos en que las materias de la presente delegación no tengan procedimientos fijados por ley o por reglamento, las resoluciones que se dicten en virtud de las mismas deberán ajustarse a los procedimientos que fije la autoridad delegante para dichos efectos.
