@@ -1,0 +1,1 @@
+Artículo único.- Derógase el decreto ley Nº 264, de 1974, que facultó a la Subsecretaría de Transportes para aplicar multas por infracciones a las normas reguladoras del transporte público de pasajeros y carga, y condónanse las que se encuentren pendientes de pago, impuestas en virtud de lo dispuesto por el decreto ley que se deroga.
