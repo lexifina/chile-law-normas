@@ -1,0 +1,5 @@
+Artículo 1º transitorio.- Las disposiciones de este reglamento se aplicarán también a todos los asignatarios de viviendas entregadas por las Instituciones de Previsión Social, la Corporación de la Vivienda y la Corporación de Servicios Habitacionales siempre que, a la fecha en que comenzó a regir la ley Nº 17.227, no hubieren suscrito la respectiva escritura de compraventa.
+Las instituciones fijarán administrativamente un plazo dentro del cual dichos asignatarios deberán concurrir a suscribir un contrato de promesa en el que deben contenerse todas las estipulaciones señaladas en los artículos anteriores.
+Se omitirá la promesa en los casos en que las instituciones se hallen en situación de otorgar las escrituras de compraventa.
+La promesa fijará dividendos provisorios o definitivos, según que los antecedentes permitan o no establecer el precio de venta de las viviendas.
+Si el asignatario no concurriere dentro del plazo que se señale con arreglo al inciso 2º a suscribir el contrato de promesa, se le tendrá por desistido de la operación y la institución podrá requerir la restitución del inmueble.
