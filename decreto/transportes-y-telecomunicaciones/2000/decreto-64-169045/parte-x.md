@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Miguel Luis Reyes Núñez, RUT 5.111.013-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región grado 4º de la E.U.S., a contar del 1 de abril de 2000.
