@@ -1,0 +1,1 @@
+Artículo 3º- La Planta inicial del personal de la Corporación será establecida por decreto supremo del Ministerio de la Vivienda y Urbanismo, previo Acuerdo de la Junta Directiva adoptado a proposición del Vicepresidente Ejecutivo.
