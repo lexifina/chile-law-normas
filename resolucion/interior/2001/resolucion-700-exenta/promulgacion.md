@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Presidente de la República, Carlos Tudela Aroca, Intendente Regional X Región "Los Lagos".- Braulio Sanhueza Burgos, Secretario Abogado Intendencia Regional.
