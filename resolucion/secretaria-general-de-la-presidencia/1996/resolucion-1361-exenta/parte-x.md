@@ -1,0 +1,1 @@
+Rectifícase Resolución Exenta N° 1.165 de 4 de Junio de 1996 de esta Dirección en el sentido que el año de dictación del Decreto Supremo N° 179 del Ministerio Secretaría General de la Presidencia, corresponde a 1994.
