@@ -1,0 +1,1 @@
+Nómbrase, a contar desde la fecha del presente decreto, a don Ernesto Nicolás Livacic Rojas, Rut Nº 7.165.623-3, en el cargo de Superintendente de Bancos e Instituciones Financieras, quien, por razones impostergables de buen servicio, deberá asumir de inmediato sus funciones.
