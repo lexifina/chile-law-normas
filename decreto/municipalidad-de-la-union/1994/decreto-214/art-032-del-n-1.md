@@ -1,0 +1,1 @@
+Art. 32: Los locales en que se produzcan ruidos se someterán a las disposiciones especiales que apruebe el Municipio en coordinación con el Servicio de Salud, con el fin que éstos se eviten o aminoren y no se transmitan a las propiedades vecinas adyacentes o hacia el exterior.

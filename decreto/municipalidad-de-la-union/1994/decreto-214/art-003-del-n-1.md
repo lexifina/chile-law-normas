@@ -1,0 +1,1 @@
+Art. 3: Prohíbese arrojar o acumular basuras en sitios particulares sin previa autorización de los propietarios y la autorización respectiva de la Municipalidad y del Servicio de Salud correspondiente.
