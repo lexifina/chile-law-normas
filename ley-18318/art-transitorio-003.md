@@ -1,0 +1,1 @@
+Artículo 3°.- Las normas que establece la presente ley respecto de "viviendas económicas" sólo serán aplicables respecto de aquellas cuyos permisos de edificación sean concedidos con posterioridad a su vigencia.
