@@ -1,4 +1,5 @@
-1. Otórgase concesión de Servicio Público Telefónico a la empresa Inversiones Ipanema S.A., R.U.T. Nº 96.722.730-7, con domicilio en calle Catedral Nº 1009, oficina Nº 1304, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Otórgase concesión de Servicio Público Telefónico a la empresa Inversiones Ipanema S.A., R.U.T.
+Nº 96.722.730-7, con domicilio en calle Catedral Nº 1009, oficina Nº 1304, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
 2. Autorízase a la concesionaria para instalar, operar y explotar lo siguiente:
 2.1 A lo menos un teléfono público o centro de llamadas en cada una de las localidades señaladas en las bases específicas del Proyecto Paillaco, Código 97216259, según el siguiente cuadro:
 Localidad Coords. Geográficas
