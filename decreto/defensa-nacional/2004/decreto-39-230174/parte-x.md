@@ -1,0 +1,2 @@
+Modifícase el decreto supremo (G) Nº 48 de 14 de agosto de 1991, que contiene el Anexo 1 del decreto supremo (G) Nº 244 de 1979, Reglamento Complementario del decreto ley Nº 2.306, en el siguiente sentido:
+"Suprímase a contar de esta fecha, el Cantón de Reclutamiento Tocopilla, con sede en Tocopilla, incorporando al Cantón de Reclutamiento de Antofagasta con sede en dicha ciudad, la jurisdicción sobre las comunas de Tocopilla y María Elena".
