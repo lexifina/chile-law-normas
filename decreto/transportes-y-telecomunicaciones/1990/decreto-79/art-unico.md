@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a Don Roberto Jacobo Pliscoff Vásquez en el cargo de Subsecretario de Telecomunicaciones, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
