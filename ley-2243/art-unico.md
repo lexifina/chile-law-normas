@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los importantes i dilatados servicios prestados al pais por el señor doctor don Adolfo Valderrama, asígnase a su viuda, la señora Felipa Téllez v. de Valderrama, una pension anual de dos mil cuatrocientos pesos.
