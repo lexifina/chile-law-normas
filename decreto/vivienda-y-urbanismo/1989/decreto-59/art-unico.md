@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la Ordenanza Local del Plan Regulador Comunal de Iquique, aprobado por DS No. 233 (V. y U.), de 1981, publicado en el Diario Oficial de 25 de Noviembre de 1981, en el sentido de sustituir en el artículo 8.- Subsector A-1, Barrio Industrial, letra e) antejardín mínimo, el guarismo "5m" por "3m" .
