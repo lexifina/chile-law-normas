@@ -1,0 +1,1 @@
+Denomínase Base de Verano Antonio Huneeus Gana a las instalaciones del Instituto Antártico Chileno, ubicadas en Patriot Hills, colinas Heritage, montes Ellsworth, latitud 80°08' Sur, longitud 81°16' Oeste de Greenwich.
