@@ -1,0 +1,4 @@
+Por Resolución No. 229, de 08 de Febrero de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica la Resolución No. 1695, de 1989, de esta Subsecretaría, por la cual se autorizó a don Víctor Alfaro Simoncioni, RUT No. 5.014.636-7, domiciliado en Viña del Mar, 6 Oriente No. 180, para iniciar actividades pesqueras de la siguiente manera:
+Sustitúyese el numeral 3° de la referida Resolución por el siguiente:
+"3.- Fíjase como zona de operación de la nave individualizada en el numeral precedente, el litoral de la V Regional paralelo 43° LS., donde podrá extraer con espinel, los siguientes recursos hidrobiológicos: Bacalao de profundidad o mero, bacalao de Juan Fernández y congrio dorado.
+Además, el solicitante podrá capturar en el litoral de la I a la X Región. el recurso albacora o pez espada (Xiphias gladius) con red de enmalle.-
