@@ -1,0 +1,1 @@
+Anótese, comuníquese, archívese e infórmese al Sr. Intendente Regional del Bío Bío, publíquese en un diario de la provincia, transcríbase a las oficinas municipales. Fernando Uribe Gómez, Alcalde Subrogante. Patricia Vergara Gómez, Secretaría Municipal, subrogante.
