@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Organización Central de Educación Judía para Chile Vaad Hajinuj", con domicilio en la ciudad de Santiago.
+2.o Apruébanse los estatutos por los cuales ha de regirse la citada corporación, en los términos de que dan testimonio las escrituras públicas otorgadas ante el notario del departamento de Santiago don Luciano Hiriart Corvalán, con fechas diez de Septiembre de mil novecientos cuarenta y nueve y tres de Octubre de mil novecientos cincuenta.
