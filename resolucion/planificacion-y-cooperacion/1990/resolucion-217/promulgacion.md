@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- Sergio Molina Silva, Ministro de Planificación y Cooperación.- Alfonso Laso Barros, Jefe División Jurídica. Lo que transcribo a Ud. para su conocimiento.- Alvaro García Hurtado, Subsecretario de Planificación y Cooperación.
