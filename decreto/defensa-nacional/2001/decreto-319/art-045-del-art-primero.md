@@ -1,0 +1,1 @@
+Artículo 45º.- Será obligación del Capitán o Patrón de la nave y de los oficiales de cargo, asistir a la inspección y tener preparados sus respectivos cargos, suministrando la información que requiera el inspector designado por la Autoridad Marítima.

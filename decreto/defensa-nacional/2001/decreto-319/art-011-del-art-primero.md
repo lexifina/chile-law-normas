@@ -1,0 +1,1 @@
+Artículo 11º.- En el caso de naves de bahía que eventualmente salgan del puerto de operación para efectuar navegaciones a caletas y puertos vecinos, deberán tener los elementos y publicaciones náuticas necesarias para el viaje proyectado.
