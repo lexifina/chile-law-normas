@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica el sector costero que se indica de la localidad de Isla Negra, comuna de El Quisco, provincia de San Antonio, V Región de Valparaíso, cuyos límites constan en el plano adjunto, el cual forma parte del presente decreto.
