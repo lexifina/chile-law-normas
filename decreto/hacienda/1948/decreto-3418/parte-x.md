@@ -1,0 +1,3 @@
+1.o Amplíase hasta el 3 de Julio de 1948 el plazo establecido en los decretos de Hacienda número 2,004 de 1946, modificado por el decreto número 3.190, de 1947, que fijó los requisitos para declarar legalmente instalada a la sociedad anónima denominada "Compañía de Acero del Pacifico S.A.".
+2.o Declárase legalmente instalada a la sociedad anónima antes expresada, la cual deberá iniciar el giro de sus operaciones sociales dentro del plazo de 30 días, contados desde la fecha del presente decreto.
+3.o La autorización de existencia de la citada sociedad consta del decreto de Hacienda número 2,004, de 3 de Mayo de 1946.
