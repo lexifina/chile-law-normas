@@ -1,0 +1,1 @@
+Artículo 5º: Los fondos de Bienestar serán depositados en una Cuenta Subsidiaria de la Cuenta Unica Fiscal, contra la cual girarán conjuntamente el Presidente del Consejo de Defensa del Estado o la persona que éste designe; y el Jefe de Bienestar, como titulares, y como suplentes las personas que el Consejo Administrativo designe.

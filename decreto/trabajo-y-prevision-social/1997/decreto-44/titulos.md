@@ -1,0 +1,6 @@
+2.- Apruébase el siguiente Reglamento para el Servicio de Bienestar de los funcionarios del Consejo de Defensa del Estado.
+I. COMPOSICION Y GENESIS DEL CONSEJO ADMINISTRATIVO DEL SERVICIO DE BIENESTAR
+II. RECURSOS CON QUE SE FINANCIARA
+III. BENEFICIOS QUE OTORGARA
+IV. DE LOS OTROS BENEFICIOS
+V. VARIOS
