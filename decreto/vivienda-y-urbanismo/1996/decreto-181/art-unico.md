@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº 120 (V. y U.),de 1995, en el sentido de agregar el siguiente inciso a su artículo 3º:
+"Para los efectos previstos en el artículo 12, en las copias autorizadas de la escritura pública a que se refiere el inciso anterior deberá estamparse la mención de tratarse de copias no endosables, con la sola excepción de dos de ellas, una de las cuales se entregará al arrendador promitente vendedor y la otra al arrendatario promitente comprador.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
