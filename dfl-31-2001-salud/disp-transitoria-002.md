@@ -1,0 +1,1 @@
+Artículo segundo.- La aplicación de las normas de este decreto con fuerza de ley, no constituirá, para efecto legal alguno, causal de término de servicios, ni supresión o fusión de cargos, cese de funciones o término de la relación laboral.
