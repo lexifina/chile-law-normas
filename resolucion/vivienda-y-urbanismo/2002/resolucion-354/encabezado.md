@@ -1,0 +1,4 @@
+DELEGA FACULTAD QUE INDICA
+Santiago, 13 de mayo de 2002.- Hoy se resolvió lo que sigue:
+Núm. 354.- Visto: La ley Nº 19.774, Ley de Presupuestos del Sector Público para el año 2002, Partida 18, Capítulo 02, Glosa 04, asociada al Subtítulo 31, punto I, Item 92, Viviendas Serviu, letra c) Terrenos; el inciso primero del artículo 41 de la ley Nº 18.575, Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, en su texto refundido, coordinado y sistematizado, fijado por D.F.L. Nº 1/19.653, de 2000; la resolución Nº 352, modificada por la resolución Nº405, ambas de Vivienda y Urbanismo, de 2001; el artículo 3º, Nº 20, de la resolución Nº 55, de 1992, en su texto refundido, coordinado y sistematizado fijado por resolución Nº 520, de 1996, ambas de la Contraloría General de la República, y el inciso cuarto del artículo 21 de la ley Nº 16.391, dicto la siguiente,
+R e s o l u c i ó n:
