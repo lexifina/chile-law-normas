@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese y publíquese. PATRICIO AYLWIN AZOCAR, Presidente de la República.- René Cortázar Sanz, Ministro del Trabajo y Previsión Social.- Martín Manterola Urzúa, Subsecretario de Previsión Social.
