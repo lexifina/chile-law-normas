@@ -1,5 +1,4 @@
-SUPRIME LOS DERECHOS DE INTERNACION DE LOCOMOTORAS PARA LOS
-FERROCARRILES QUE HACEN SERVICIO INTERNACIONAL
+SUPRIME LOS DERECHOS DE INTERNACION DE LOCOMOTORAS PARA LOS FERROCARRILES QUE HACEN SERVICIO INTERNACIONAL
 Núm. 236.- Santiago, 28 de Marzo de 1960.- Considerando:
 Que los ferrocarriles que hacen servicio internacional de utilidad pública no han estado en condiciones de modernizar y mejorar su equipo e instalaciones de manera adecuada, debido a que sus entradas de tráfico no les han permitido hacer las adquisiciones necesarias;
 Que por razones de índole internacional, las tarifas no se han alzado en proporción debida, ni es conveniente proceder, por ahora, en forma diferente, y que los gravámenes aduaneros encarecen la adquisición de elementos que no tienen aplicación fuera del ferrocarril;
