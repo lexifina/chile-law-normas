@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para contratar un empréstito hasta por quinientas mil libras esterlinas (L 500,000), destinado a la adquisicion de material de artillería para el Ejército.
