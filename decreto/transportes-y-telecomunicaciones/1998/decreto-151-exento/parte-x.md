@@ -1,0 +1,1 @@
+Derógase el decreto supremo exento Nº139, que autoriza al Gerente General de la Empresa Portuaria de Chile para otorgar concesión de uso sobre inmueble en recintos de la administración del Puerto de Iquique, por haberse dictado previamente el decreto correspondiente.
