@@ -1,0 +1,1 @@
+POR TANTO, y en uso de las facultades que me confieren el Artículo 32 N° 17 y 50 N° 1 de la Constitución Política, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República y que se publique copia autorizada de su texto en el Diario Oficial.
