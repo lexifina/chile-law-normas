@@ -1,0 +1,1 @@
+Desígnase por un período de dos años, a contar de esta fecha, como representante del Consejo de Rectores de las Universidades ante el H. Consejo de Calificación Cinematográfica al Sr. Isidoro Vásquez de Acuña.
