@@ -1,0 +1,1 @@
+Modifícase el mencionado decreto supremo No. 1, en el sentido que el señor Alcalde de Río Ibáñez, don Luis Ferrada Christie cesará en su cargo el día 23 de Febrero y no el 31 de Enero de 1987, como se consigna en el citado decreto.
