@@ -1,1 +1,0 @@
-Por Decreto Exento N°. 143 de fecha 25 de junio de 1991 del Ministerio de Educación, se insertó en la Resolución Exenta de Educación N°. 677, de 1987 del Centro de Formación Técnica Iquique English College, las adecuaciones introducidas a la carrera de Programación de Aplicaciones, las que podrán aplicarse a contar del año 1991.-
