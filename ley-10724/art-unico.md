@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia, y para todos los efectos legales, a don Francisco Macaya Martínez los cinco años y ocho meses en que desempeñó el cargo de Inspector a mérito en el Instituto Nacional Diego Barros Arana.
