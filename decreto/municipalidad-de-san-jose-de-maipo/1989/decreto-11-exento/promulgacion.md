@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales y archívese.- Cristián Ateaga Correa, Alcalde subrogante.- M. Consuelo Núñez Lannefranque, Secretario Municipal Subrogante.
