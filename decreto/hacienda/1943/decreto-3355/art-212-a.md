@@ -1,0 +1,1 @@
+Artículo 212° a. Para los efectos de dar cumplimiento a lo prescrito en el artículo 43°, inciso 4°, de la Ley de Alcoholes, las guías de libre tránsito serán firmadas por funcionarios del Comisariato General de Subsistencias y Precios.

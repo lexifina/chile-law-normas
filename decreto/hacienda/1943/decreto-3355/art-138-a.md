@@ -1,0 +1,5 @@
+Art. 138 A.- Prohíbese la internación, fabricación y DS 466 1966 venta de los productos llamados "estabilizadores de vino", substancias o mezclas de substancias de uso enológico, sin la autorización del Servicio de Impuestos Internos.
+Concedida la autorización por el Servicio de Impuesto Internos para usar estos productos, el Departamento de Defensa Agrícola del Ministerio de Agricultura procederá a la inscripción de ellos en el Registro respectivo.
+El Servicio de Impuestos Internos estará facultado para otorgar autorización con carácter provisional en cada caso especial en que se solicite, la que no podrá ser superior a dos años, para usar estos productos, plazo que podrá ser ampliado o suprimido por el Servicio de Impuestos Internos.
+Estos productos llevarán claramente especificados su composición cuantitativa y el número de Registro.
+La infracción a este artículo hará presumir la fabricación clandestina de los productos mencionados, los cuales caerán en comiso, sin perjuicio de las sanciones establecidas en el artículo 65° de la Ley de Alcoholes.

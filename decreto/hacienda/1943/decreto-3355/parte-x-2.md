@@ -1,0 +1,2 @@
+Artículo ... El impuesto que afecta a los comerciantes en vinos al por mayor por las ventas que hagan en envases distintos de la botella deberá ser pagado dentro de los quince primeros días del mes siguiente al de las ventas.
+La mora para el cobro de intereses penales, se contará a partir desde el día 16. No obstante, los contribuyentes que hubieren retirado de las oficinas de Impuestos Internos las órdenes de ingreso correspondientes dentro de dichos quince días, podrán pagarlas en Tesorería hasta el día 25 del mismo mes sin incurrir, por esto en intereses penales.
