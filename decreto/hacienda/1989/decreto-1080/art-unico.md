@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase la glosa de la Partida 00.25, de la Sección 0, del Arancel Aduanero, incorporada por el Decreto Supremo No. 207 del Ministerio de Hacienda, de 1989, por la siguiente:
+"Servicios considerados exportación de conformidad al artículo 17 y siguientes de la Ley No. 18.634; artículo 1° de la Ley No. 18.708 y artículos 12, letra E, No. 16) y 36, inciso 4° del Decreto Ley No. 825, de 1974".
