@@ -1,3 +1,0 @@
-FIJA NOMINA DE ESPECIES HIDROBIOLOGICAS VIVAS DE IMPORTACION AUTORIZADA. DEJA SIN EFECTO RESOLUCION QUE SEÑALA
-Núm. 1.399.- Valparaíso, 29 de Septiembre de 1995.- Visto: Lo informado por el Servicio Nacional de Pesca en Oficio N° 4786, de 14 de noviembre de 1994, por el Departamento de Acuicultura de esta Subsecretaría en Memorándum Técnico N° 290, de 18 de noviembre, N° 297, de 22 de noviembre, ambos de 1994 e Informe Técnico N° 813, de 26 de septiembre de 1995; lo dispuesto en el D.F.L. N° 5, de 1983; los D.S. N° 175, de 1980, N° 290, de 1993 y N° 604, de 1994, todos del Ministerio de Economía, Fomento y Reconstrucción; la Ley General de Pesca y Acuicultura N° 18.892 y sus modificaciones; la Resolución N° 1072, de 1994, de esta Subsecretaría.
-R e s u e l v o :
