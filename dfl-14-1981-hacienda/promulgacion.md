@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Seguel Morel, Teniente Coronel, Ministro de Hacienda subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Enrique Seguel Morel, Teniente Coronel, Subsecretario de Hacienda.
