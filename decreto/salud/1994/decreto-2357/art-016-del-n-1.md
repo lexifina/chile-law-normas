@@ -1,0 +1,1 @@
+Artículo 16: Los centros de diálisis deberán tener un equipamiento de paro cardiorrespiratorio destinado a solucionar inicialmente urgencias médicas. Dispondrá, a lo menos, de los siguientes instrumentos: Ambú, fuente de oxígeno, laringoscopio, cánulas Mayo, cánulas endotraqueales, equipo de aspiración y drogas y sueros de uso habitual en esos casos.
