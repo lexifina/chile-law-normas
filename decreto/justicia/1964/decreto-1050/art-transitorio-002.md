@@ -1,0 +1,2 @@
+ARTICULO SEGUNDO.- Los actuales propietarios, directores o impresores de diarios, revistas o escritos periódicos y concesionarios y directores de radiodifusoras o televisoras deberán hacer la declaración prescrita en el artículo 5.o de la ley N.o 15.476, dentro del plazo de 60 días contado desde la fecha de su publicación en el "Diario Oficial".
+Si no lo hicieren incurrirán en las multas que fija el artículo 6.o de ese mismo texto legal.
