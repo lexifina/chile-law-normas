@@ -1,0 +1,2 @@
+1.- Delégase en el Jefe del Departamento de Programas sobre el Ambiente de la Dirección del Servicio de Salud Libertador General Bernardo O'Higgins la atribución de emitir los informes, observaciones y/o pronunciamientos que sean necesarios y que se soliciten por los organismos competentes, referentes al Sistema de Estudio de Impacto Ambiental, normado en la ley Nº 19.300.
+2.- La presente resolución entrará en vigencia a contar de la fecha de su publicación.
