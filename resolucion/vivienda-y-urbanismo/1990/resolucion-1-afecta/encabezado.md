@@ -1,0 +1,3 @@
+MODIFICA PLAN REGULADOR COMUNAL DE ARICA Y SECCIONAL "CIUDAD ANTIGUA"
+Núm. 1 afecta.- Iquique, 02 de Enero de 1990.- Vistos: Lo dispuesto en los artículos 2° de la Ley No. 16.391 y 12° del DL No. 1.305 de 1976; los artículos 10°, 44°, y 46° del DFL No. 458/76 (V. y U.) Ley Central de Urbanismo y Construcciones; el DS No. 397 (V. y U.) del 24.11.71; lo dispuesto en el artículo único de la Ley No. 18.738 MINVU del 14.09.88; el artículo único del DS No. 224 (V. y U) del 14.01.89; la Resolución MINVU No. 014 de 15.01.88; el Decreto Alcaldicio No. 1.299/89 del 31.10.89, de la I. Municipalidad de Arica; el informe D.U.I. No. de fecha del Departamento de Desarrollo Urbano e Infraestructura y demás antecedentes que se acompañan, dicto la siguiente:
+Resolución:
