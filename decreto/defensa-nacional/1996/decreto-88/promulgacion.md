@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- EDUARDO FREI RUIZ TAGLE, Presidente de la República.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Carlos Figueroa Serrano, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Jorge Burgos Varela, Subsecretario de Guerra.
