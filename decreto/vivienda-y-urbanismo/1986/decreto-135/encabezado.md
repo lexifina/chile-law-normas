@@ -1,0 +1,5 @@
+MODIFICA DECRETOS Nº 1.276, DE 1977, Y Nº 417, DE 1979, Y FIJA SU TEXTO UNICO REFUNDIDO
+Santiago, 14 de Julio de 1986.- Hoy se decretó lo que sigue:
+Núm. 135.- Visto: El D.L. Nº 1.305, de 1976, y en especial lo previsto en su artículo 30º; el artículo 71 del D.F.L. Nº 2, de 1959; lo dispuesto en los artículos 13, 21 inciso cuarto, 34 Nºs. 6 y 12, y en el artículo 43 de la ley Nº 16.391; el inciso tercero del artículo 1º y el artículo 27, del D.S. Nº 355 (V. y U.), de 1976; el D.L. Nº 2.552, de 1979; el D.S. Nº 168 (V. y U.), de 1984, y en especial lo previsto en sus artículos 3º, 27, 36, 39, 42 y 43, y las facultades que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
+Modifícanse los decretos supremos Nº 1.276, de 1977, y Nº 417, de 1979, ambos de Vivienda y Urbanismo, que reglamentan el otorgamiento de préstamos a corto plazo por los Servicios de Vivienda y Urbanización para el financiamiento de las obras que indican, y fíjase el siguiente texto único refundido:
