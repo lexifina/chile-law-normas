@@ -1,0 +1,1 @@
+Artículo primero: Apruébense Términos de Referencia para el desarrollo y ejecución de proyectos de vinculación con el mundo del trabajo para los Centros de Educación Integrada de Adultos - CEIAS, por la Coordinación Nacional de Educación de Adultos, "Programa Chile Califica".
