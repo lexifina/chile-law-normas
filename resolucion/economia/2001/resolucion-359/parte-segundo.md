@@ -1,0 +1,1 @@
+Segundo: Apruébanse la Bases de Licitación Pública, que contienen los requisitos y condiciones para la acreditación de Entidades Auditoras que deseen participar en el programa "Certificación de las capturas y desembarques industriales".

@@ -1,0 +1,7 @@
+APRUEBA BASES DE LICITACION PUBLICA PARA LLAMADO A LICITACION DE ENTIDADES AUDITORAS PARA LA APLICACION DE LA LEY 19.713
+Núm. 359.- Valparaíso, 26 de marzo de 2001. Vistos: El DS Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el DFL Nº 5 de 1983 del Ministerio de Economía, Fomento y Reconstrucción; la resolución 520 de 1996 de la Contraloría General de la República; y artículo 10º de la ley Nº 19.713.
+Considerando:
+Que, conforme a lo establecido en el artículo 10º de la ley Nº 19.713, los armadores pesqueros industriales o quienes éstos faculten, deberán entregar la información de captura por viaje de pesca a que se refiere el artículo 63 de la Ley General de Pesca y Acuicultura, certificada por una entidad auditora acreditada por el Servicio Nacional de Pesca.
+Que, conforme al inciso segundo del artículo 10º de la ley Nº 19.713, la forma, requisitos y condiciones de la certificación y acreditación de las Entidades Auditoras, serán establecidos por resolucion del Servicio Nacional de Pesca.
+Que, es necesario establecer las Bases de Licitación Pública, que comprenden las bases administrativas y técnicas para la acreditación de las Entidades Auditoras que efectuarán la certificación que señala el artículo 10º de la ley Nº 19.713.
+R e s u e l v o:
