@@ -1,0 +1,8 @@
+ESTABLECE VEDA EXTRACTIVA PARA EL RECURSO MACHA EN EL
+AREA MARITIMA QUE INDICA
+Núm. 559 exento.- Santiago, 11 de agosto de 2003.-
+Visto: Lo informado por la División de Administración Pesquera de esta Subsecretaría de Pesca en Memorándum Técnico (R. Pesq.) Nº 67 de fecha 22 de julio de 2003; por el Consejo Zonal de Pesca de la III y IV regiones mediante el oficio Ord./Z2/Nº20/03, de fecha 18 de marzo de 2003; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 683 de 1980 y Nº 242 de 1983, ambos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 2.617 de 1999, de la Subsecretaría de Pesca; la resolución Nº 436 de 2002, del Servicio Nacional de Pesca; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que el artículo 48 letra a) de la Ley General de Pesca y Acuicultura, establece la facultad y el procedimiento para establecer vedas extractivas por especie en un área determinada.
+Que de conformidad con lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en su Memorándum Técnico y por el Consejo Zonal de la III y IV en su oficio, ambos citados en visto, existe la necesidad de recuperar el stock del recurso hidrobiológico Macha Mesodesma donacium en el área marítima correspondiente a la IV Región, lo que hace conveniente establecer una veda extractiva para el citado recurso en el área marítima antes indicada,
+D e c r e t o:
