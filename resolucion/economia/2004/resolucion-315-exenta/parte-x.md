@@ -1,8 +1,8 @@
 1º.- La distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi en la V Región para el periodo enero-diciembre de 2004 sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, se efectuará de la siguiente manera:
 1) Pesquería artesanal de Anchoveta
-a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº2510: 14.888 toneladas anuales, fraccionadas de la siguiente manera:
+a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510-8: 12.888 toneladas anuales, fraccionadas de la siguiente manera:
 - 11.166 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
-- 2.233 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
+- 233 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 1.489 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 b) Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso, Registro Sindical Unico: 05.01.37: 16 toneladas anuales, fraccionadas de la siguiente manera:
 - 12 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
@@ -28,9 +28,9 @@ e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 56 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 3) Pesquería artesanal de Jurel
-a) Asociación Gremial de Armadores artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº2510: 6.839 toneladas anuales, fraccionadas de la siguiente manera:
+a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510-8: 8.839 toneladas anuales, fraccionadas de la siguiente manera:
 - 2.737 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
-- 1.367 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
+- 3.367 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
 - 1.367 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
 - 1.368 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
 b) Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso, Registro Sindical Unico: 05.01.37: 9 toneladas anuales, fraccionadas de la siguiente manera:
