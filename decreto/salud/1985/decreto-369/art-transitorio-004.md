@@ -1,0 +1,1 @@
+Artículo 4°.- Durante los tres primeros años de vigencia de la ley N° 18.469, las credenciales a que se refiere el artículo 10° de este reglamento, deberán contener además una mención a los porcentajes de contribución que corresponde pagar al afiliado y sus beneficiarios, en el período a que se refiere el artículo 3° transitorio de dicha ley.
