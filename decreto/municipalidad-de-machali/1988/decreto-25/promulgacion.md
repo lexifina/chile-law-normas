@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional de la VI Región publíquese en el Diario Oficial y archívese.- Eladio Gálvez Rodríguez, Alcalde subrogante.- Guillermo Chacón Belloni, Secretario Municipal suplente.
