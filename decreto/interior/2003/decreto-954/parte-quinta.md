@@ -1,0 +1,1 @@
+Artículo quinto: En el cumplimiento de sus funciones de coordinación, el Ministro del Interior supervisará y evaluará las acciones específicas que los servicios, instituciones y unidades dependientes de los ministerios señalados en el artículo primero realicen en materia de seguridad ciudadana, racionalizando el uso de los recursos humanos y materiales disponibles.
