@@ -1,0 +1,1 @@
+Artículo transitorio.- Las instituciones que a la fecha de publicación en el Diario Oficial del presente Reglamento se encuentren declaradas Instituciones Oficiales de Control Técnico de Calidad de Materiales y Elementos para la Construcción, tendrán el plazo de un año para inscribirse como laboratorio en el Registro, vencido el cual caducará automáticamente dicha declaración.
