@@ -1,0 +1,1 @@
+Artículo único.- El montepío de que disfrutarán la viuda e hijos del capitan de navío de la Armada don Ramon Vidal Gormaz, será el que corresponde al empleo de contra-almirante, del cual gozarán con arreglo a la lei de 6 de agosto de 1855, i con esclusion de toda otra asignacion fiscal.
