@@ -1,0 +1,1 @@
+Artículo 4°.- El Presidente de la República, dentro del plazo de 90 días contados desde la fecha de vigencia de las nuevas plantas, encasillará discrecionalmente, a todo o parte del personal de la Dirección General del Crédito Prendario y de Martillo en funciones a esa época.
