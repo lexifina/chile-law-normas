@@ -1,0 +1,2 @@
+ARTICULO 1° El monto del derecho por cobrar en el segundo semestre del año 1980, se determinará en base a la contabilidad de costos o simple control de costos, del período 1° de enero al 31 de diciembre de 1979, el que se deberá informar al Intendente Regional respectivo antes del 31 de marzo y al Servicio de Impuestos Internos antes del 15 de abril de 1980.
+El monto del derecho se obtendrá al aplicar las normas del presente Reglamento considerando un 50% del costo total obtenido y al cual se le agregará las variaciones del I.P.C. del segundo semestre de 1979.
