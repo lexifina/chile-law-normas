@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 1.- de la Resolución Exenta Nº 538, de 10 de junio de 1986, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a incorporar a Castro en la nómina de comunas en que es obligatorio el uso del taxímetro como mecanismo de cobro tarifario en taxis básicos.
+2.- La obligación del uso de taxímetro para los taxis básicos que presten servicios en la comuna de Castro se hará exigible desde el 1 de octubre de 1997, en la ocasión que se practique la revisión técnica que le corresponda efectuar al vehículo.
