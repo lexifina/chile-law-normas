@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Asistencia Social de Acop Cámara Nacional de Servicios Inmobiliarios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de diciembre de 2000, 22 de junio y 18 de diciembre de 2001, otorgadas ante Notario Público de Santiago, don Félix Jara Cadot.
