@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION DEL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DE LA DIRECCION DE BIBLIOTECAS, ARCHIVOS Y MUSEOS
+Núm. 68.- Santiago, 28 de diciembre de 2001. Vistos: Lo dispuesto en las leyes Nºs. 11.764, artículo 134, Nº 16.395, artículo 24, y Nº 17.538, artículo único; en el D.S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social; en el D.S. Nº 19, 2001, del Ministerio Secretaría General de la Presidencia; lo informado por la Superintendencia de Seguridad Social y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile,
+D e c r e t o :
