@@ -1,0 +1,5 @@
+1.o- Derógase el decreto N.o 245, de 24 de Agosto de 1965, de la Subsecretaría de Previsión de este Ministerio.
+2.o- Introdúcese la siguiente modificación al decreto supremo N.o 576 de 1955, del ex Ministerio de Salud Pública y Previsión Social, que aprobó el Reglamento para Operaciones de Crédito de la Sección Comercial de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado y sus modificaciones posteriores:
+Agrégase el siguiente artículo nuevo transitorio:
+Artículo transitorio.- Facúltase a la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado para conceder a sus imponentes en servicio activo, durante el mes de Septiembre del año en curso, por una sola vez, un préstamo especial, con un alcance líquido a percibir de Eº 100. Este beneficio no alcanzará a los empleados de esa Institución de Previsión, beneficiados con la consolidación de sus deudas autorizada por la ley N.o 15.075.
+Dicho préstamo devengará el interés anual del 6%, una comisión del 3% y se pagará mediante descuentos por planillas en doce cuotas mensuales y vencidas, a partir del mes siguiente al de su otorgamiento.
