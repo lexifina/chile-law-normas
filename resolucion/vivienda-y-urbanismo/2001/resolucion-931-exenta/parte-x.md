@@ -47,29 +47,27 @@ Fibrocemento. Fibrocemento.
 Terminaciones: Piso 1: Flexit Flexit.
 Piso 2 Madera.
 Ventanas: Metálicas Metálicas.
-VIVIENDAS BASICAS ESTANDAR MINIMO - GESTION SERVIU
-Viviendas ofertadas:
-Nº Comuna y Nº de Super- Valor Fecha
-de la localidad: vivien- ficie promedio estimada
-oferta das: m²: viviendas de
-(UF): entrega:
-6 Victoria 100 27.03 223 Abril 2002
-7 Angol 100 27.03 223 Julio 2002
-8 Lautaro 136 43.44 223 Abril 2002
-9 Freire 80 27.00 223 Abril 2002
-10 Pitrufquén 100 28.00 223 Abril 2002
-11 Carahue 100 22.04 223 Abril 2002
-Condiciones de la oferta:
-A. Forma de pago:
+VIVIENDAS BASICAS ESTANDAR MINIMO - GESTION SERVIU VIVIENDAS OFERTADAS Nº de la Comuna y Nº de Super- Valor Fecha
+Oferta Localidad Viviendas ficie promedio estimada
+M2 viviendas de entrega
+(UF)
+6 Victoria 98 27.03 223 abril 2002
+7 Angol 98 27.03 223 julio 2002
+8 Lautaro 133 43.44 223 abril 2002
+9 Freire 78 27.00 223 abril 2002
+10 Pitrufquén 98 28.00 223 abril 2002
+11 Carahue 98 22.04 223 abril 2002
+CONDICIONES DE LA OFERTA
+A. Forma de Pago:
 Ofertas: 6 a 11
-Ahorro mínimo Para postular: 5,00 UF
+Ahorro mínimo: Para postular: 5,00 UF
 Para asignación: 10,00 UF
-Forma de pago: Ahorro: 10,00 UF
+Forma de Pago: Ahorro: 10,00 UF
 Subsidio: 213,00 UF
-B. Características de las viviendas:
+B. Características de las Viviendas:
 Ofertas: 6 a 11
 Forma agrupación: Pareos.
-Tipo de Viviendas: A: 1 piso.
+Tipo de Viviendas: A: 1 piso
 Material predominante: Madera.
 Recintos: 3 recintos:
 Estar comedor cocina.
@@ -79,11 +77,11 @@ Revestimiento: Cubierta: Zinc Al.
 Exterior: Zinc Al prepintado.
 Interior: Zona seca: Yeso cartón -
 Zona húmeda: Fibrocemento.
-Terminaciones: Piso 1: Flexit
-Piso 2 Madera.
-Ventanas: Metálicas.
-C. Requisitos especiales:
-LA OFERTA DE VIVIENDAS BASICAS ESTANDAR MINIMO SEÑALADAS PRECEDENTEMENTE ESTA LIMITADA A LOS POSTULANTES CUYO PUNTAJE DE LA FICHA CAS NO EXCEDA DE 505 PUNTOS.
+Terminaciones Ofertas 6 a 10 Madera.
+Piso: Oferta 11 Flexit.
+Ventanas: Metálicas
+C. Requisitos Especiales:
+La oferta de viviendas básicas estándar mínimo, señaladas precedentemente, está limitada a los postulantes cuyo puntaje de la Ficha CAS no exceda de 505 puntos.
 Programa de atención especial a adultos mayores 1.- Llámase a las personas mayores de 65 años, inscritas en Registros de Serviu IX Región, regulados por el D.S. Nº 62 (V. y U.), de 1984, o que se inscriban en dicho Registro para estos efectos, para optar a la asignación de viviendas del Programa de Atención Especial al Adulto Mayor, en las comunas que más adelante se indican.
 2.- El período para postular a este llamado y proporcionar a Serviu IX Región los antecedentes señalados en los artículos 10 y 27 del D.S. Nº 62 (V. y U.), de 1984, y su solicitud escrita en formulario que proporcionará gratuitamente dicho Servicio, se extenderá entre los días 3 y 17 de diciembre del año 2001, ambas fechas inclusive.
 3.- Las soluciones habitacionales ofertadas son las siguientes:
