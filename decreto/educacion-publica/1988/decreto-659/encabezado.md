@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTES A LA UNIVERSIDAD DE VALPARAISO
+Núm. 659.- Santiago, 6 de Diciembre de 1988.- Considerando: Que la Universidad de Valparaíso es una corporación de derecho público que en razón de sus múltiples funciones docentes, administrativas, de difusión y de investigación, entre otras, requiere que sus autoridades cuenten en forma permanente con vehículos motorizados que les permitan cumplir en forma segura y oportuna con las labores señaladas; y
+Visto: Lo dispuesto en el Decreto Ley N° 799, de 1974; DFL N° 12-2.345, de 1979; Dictámenes N° s. 36.835, de 1982 y 3.042, de 1983, ambos de la Contraloría General de la República; Oficio N° 381, de 1988, del Rector de la Universidad de Valparaíso; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile.
+Decreto:
