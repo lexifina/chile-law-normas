@@ -1,0 +1,1 @@
+1° Díctase la siguiente Ordenanza sobre el uso del agua potable en los espacios públicos de la comuna de Las Condes correspondientes al área geográfica abastecida por la empresa de agua potable Lo Castillo.
