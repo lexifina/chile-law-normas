@@ -1,0 +1,1 @@
+ARTICULO 13 Antejardines. Se exigirán antejardines en los predios ubicados en calles en que ellos ya existan en el mismo costado de la cuadra y en una longitud superior al 50% de ella. En estos casos las nuevas edificaciones deberán emplazarse a una distancia igual o superior que el menor de los antejardines existentes.
