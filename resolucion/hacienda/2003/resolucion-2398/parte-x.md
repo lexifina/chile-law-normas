@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 19 de diciembre de 2003 a doña Ana del Carmen Porras López, RUT 5.630.804-0, Planta de Directivos, Director Regional Tesorero grado 6º EU., para que desempeñe la función de Tesorero Regional de la Tesorería Regional de Coquimbo.
