@@ -1,0 +1,6 @@
+Por resolución Nº1.932, de 7 de Diciembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Orlando Alarcón Ascencio, R.U.T. Nº3.391.295-1, domiciliado en la ciudad de Valdivia, calle Condell Nº235, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en la ribera Norte del Río Maullín, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 50.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal Nº1910 y la Carta del Instituto Hidrográfico de la Armada Nº724:
+Vértice A Latitud 41º 36' 06.00" S Longitud 73º 37' 12.00" W
+Vértice B Latitud 41º 36' 14.00" S Longitud 73º 36' 53,00" W
+Vértice C Latitud 41º 36' 17.00" S Longitud 73º 36' 55,00" W
+Vértice D Latitud 41º 36' 09.00" S Longitud 73º 37' 14.00" W
+El alga provendrá de centros de cultivo autorizados o recolectores conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
