@@ -1,0 +1,1 @@
+Artículo único. Concédese, por el término de diez años, y a partir del 1.o de Enero de 1929, a la viuda e hijos menores del ex-Visitador de las Escuelas del II Distrito de Santiago, don Carlos A. Gac Marín, una pensión anual de seis mil pesos ($ 6,000), de que gozarán en conformidad a la Ley de Montepío Militar.
