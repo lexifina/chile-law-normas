@@ -1,0 +1,1 @@
+Postérgase hasta el día 20 de abril de 2004 el otorgamiento de los permisos que señala el artículo 130 de la Ley General de Urbanismo y Construcciones en las zonas ZE-5 y ZE-6 del actual Plan Regulador Comunal de Villarrica.
