@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese por gracia, a la viuda e hijas solteras del jeneral de division don Emilio Sotomayor, la pension de dos mil pesos, de la cual gozarán con arreglo a la lei de montepío militar.
