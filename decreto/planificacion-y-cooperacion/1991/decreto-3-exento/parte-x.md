@@ -1,0 +1,3 @@
+1° Pónese a disposición del Secretario Regional Ministerial de Planificación y Coordinación de la XI Región, la suma de hasta $ 100.000.000.- (cien millones), para que la destine al financiamiento de operaciones de emergencia en las comunas de Río Ibáñez y Chile Chico, de conformidad a las instrucciones que le imparta el Director Ejecutivo del FOSIS.
+2° El funcionario antes mencionado deberá administrar estos recursos en cuenta corriente fiscal separada, y rendir cuenta documentada de su inversión, ajustándose a las instrucciones que imparta el Director Ejecutivo del FOSIS.
+3° Impútese el gasto que demande el presente decreto al Item correspondiente del Fondo de Solidaridad e Inversión Social.
