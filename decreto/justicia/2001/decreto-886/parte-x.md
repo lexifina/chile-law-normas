@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Filadelfia", que podrá usar también el nombre "O.N.G. Filadelfia", con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 110, con fecha 27 de abril de 2001, ante el Notario Público de Vallenar, don Julio Silva Quiroga.
