@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agrupación de Pequeños Mineros de la Provincia de Petorca", con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de junio de 1995, 14 de octubre de 1996 y 15 de septiembre de 1997, otorgadas ante los Notarios Públicos de la Ligua, doña Alina Morales Tortora y de Santiago, don Rubén Galecio Gómez, las dos primeras y la última, respectivamente.
