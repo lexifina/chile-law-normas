@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional y Deportiva "Los Húsares" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por les cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 19 de Abril y 03 de Diciembre de 1984, otorgadas ante los Notarios Públicos de Santiago, doña Olimpia Schneider Moenne-Loccoz y don Félix Jara Cadot, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
