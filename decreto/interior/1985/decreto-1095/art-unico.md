@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45o, 46° y 50° del Estatuto de la Junta de Vecinos "Rosa Elena", Unidad Vecinal No. C-18, (ex-7-C), Comuna de Las Condes, aprobada por Decreto Supremo de Interior No. 901 de fecha 21 de Junio de 1972 y publicada en el Diario Oficial No. 28317 de 01 de Agosto de 1972, Expediente 7172/72, Región Metropolitana.
+Inscríbase en los registros correspondientes.
