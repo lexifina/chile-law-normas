@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de Lago Ranco, Comuna de Lago Ranco, Provincia de Valdivia, en conformidad a lo indicado en la Memoria Explicativa, Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PRC-LRA-01-95, denominado "Plan Regulador Comunal de Lago Ranco", confeccionado a escala 1:2.000, por la I. Municipalidad de Lago Ranco.
