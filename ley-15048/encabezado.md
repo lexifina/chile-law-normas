@@ -1,0 +1,4 @@
+Ley núm. 15.048
+ABONA, POR GRACIA, EN LA HOJA DE SERVICIOS DEL TENIENTE CORONEL DE EJERCITO SEÑOR VICTOR COLL ARRIAGADA EL TIEMPO SERVIDO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
