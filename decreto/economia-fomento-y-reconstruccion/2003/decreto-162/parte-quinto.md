@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión comprometida por Abastible S.A. para desarrollar el proyecto total de distribución de gas en el área solicitada de la comuna de Chillán y que se materializará en un período de 20 años será de US$3.912.254.
