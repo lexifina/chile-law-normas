@@ -1,0 +1,1 @@
+Artículo primero.- Modifícase el trazado del gasoducto de transporte de Gasoducto Nor Andino S.A., Rol Unico Tributario 78.974.730-K, en las zonas de Coloso y Tocopilla, en la Segunda Región, como se indica en los artículos precedentes.
