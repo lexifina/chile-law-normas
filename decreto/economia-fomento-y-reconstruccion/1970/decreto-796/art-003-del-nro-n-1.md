@@ -1,0 +1,2 @@
+Artículo 3º.- La Comisión tendrá amplias atribuciones para fijar el procedimiento y forma de la calificación, el que deberá ser expedito y, en lo posible verbal.
+Las notificaciones que la Comisión necesite hacer al postulante se efectuarán personalmente o mediante carta certificada y remitida al domicilio indicado en la respectiva solicitud. La notificación se entenderá hecha al quinto día hábil de despachada ésta. Podrá asimismo efectuarse otro tipo de notificación, empleándose el medio que la Comisión considere adecuado.

@@ -1,0 +1,2 @@
+2º.- Agréguese como Nº 5, del artículo 8, del decreto supremo Nº 1.205, de 27 de Octubre de 1944, lo siguiente:
+'Por no ejercer la profesión en forma personal, sino valiéndose de terceras personas, circunstancia que podrá ser denunciada ante el Ministerio de Economía, Fomento y Reconstrucción. De esta denuncia conocerá el Asesor Jurídico del Ministerio, conforme al procedimiento contemplado en el decreto 564'.
