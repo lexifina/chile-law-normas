@@ -1,7 +1,0 @@
-Por Resolución No. 1.181 de 31 de Octubre de 1988 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Universidad Austral de Chile, R.U.T. No. 81.380.500-6, domiciliada en Valdivia, para ampliar las actividades pesqueras que tiene autorizadas por Decreto No. 458, del Ministerio de Agricultura, en orden a instalar y operar un establecimiento de cultivo de los recursos Ostra chilena, Choro, Cholga y Chorito, en Canal Caicaen, Comuna de Calbuco Provincia de Llanquihue, X Región, en un área de 74.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 992 y la Carta del Instituto Hidrográfico de la Armada No. 706:
-Vértice A Latitud: 41° 46' 47,00" S Longitud: 73° 09' 17,00" W
-Vértice B Latitud: 41° 47' 00,00" S Longitud: 73° 09' 19,00" W
-Vértice C Latitud: 41° 46' 58.00" S Longitud: 73° 09' 10,00" W
-Vértice D Latitud: 41° 46' 48,00" S Longitud: 73° 09' 08,00" W
-Las semillas de Ostra, Choro y Cholga serán adquiridas de centros de cultivo autorizados. Las semillas de Chorito provendrán de colectores larvales instalados en centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
