@@ -1,5 +1,5 @@
-SEXTO: Instrumentos de Gestión Ambiental que se usarán para
-cumplir con las metas.
+SEXTO: Instrumentos de Gestión Ambiental que se
+usarán para cumplir con las metas.
 1 Introducción.
 Con el fin de cumplir con los objetivos y metas indicados en el capítulo quinto, el PPDA incorpora, por una parte, una serie de exigencias para actividades y fuentes existentes, y por otra parte, exigencias para actividades y fuentes nuevas. Para el primer caso este capítulo incluye 102 medidas, las cuales se presentan clasificadas por tipos de actividades y fuentes existentes, de acuerdo a la definición del capitulo 3, y por estrategias y líneas de acción, las que se presentan en el cuadro siguiente.
 Complementariamente, en el capítulo séptimo se presenta un programa para enfrentar los episodios críticos, con 26 medidas, y en el capítulo octavo se presenta un programa de educación y participación, integrado por 9 medidas.
@@ -76,14 +76,18 @@ Además, se incluye una serie de medidas que apunta a reparar el recurso suelo, 
 Es necesario señalar que las medidas que comprometen futuras acciones de distintos ministerios, servicios, y otras instituciones públicas, corresponden a normas programáticas, por lo cual son exigibles de acuerdo a los plazos y contenidos que en este documento se indican.
 3 Evaluación de Efectividad.
 La efectividad que se presenta a continuación corresponde al 30% de las 103 medidas presentadas en este capítulo (y que corresponden a las presentadas en las tablas 9.6 y 9.7 del capítulo noveno), principalmente incluidas en las siguientes líneas de acción :
-* Mayores exigencias para vehículos nuevos.
-* Mejora del control de los vehículos en uso.
-* Mejora de los combustibles.
-* Reducir las emisiones derivadas de la operación del sistema licitado de buses
-* Definir, de acuerdo a las singularidades de cada grupo de fuentes fijas las exigencias tecnológicas y/o de emisiones más eficientes en reducción de emisiones.
-* Reducción de emisiones fugitivas y mejora de los combustibles industriales.
-* Programa de pavimentación.
-* Exigencias para nuevas actividades y fuentes.
+. Mayores exigencias para vehículos nuevos.
+. Mejora del control de los vehículos en uso.
+. Mejora de los combustibles.
+. Reducir las emisiones derivadas de la operación del
+sistema licitado de buses
+. Definir, de acuerdo a las singularidades de cada grupo de
+fuentes fijas las exigencias tecnológicas y/o de emisiones
+más eficientes en reducción de emisiones.
+. Reducción de emisiones fugitivas y mejora de los
+combustibles industriales.
+. Programa de pavimentación.
+. Exigencias para nuevas actividades y fuentes.
 El restante corresponde principalmente a las medidas que apuntan a desincentivar el uso del transporte privado y las medidas de ordenamiento territorial, ya que por su complejidad no han podido ser evaluadas en el período de definición del PPDA. Por estas razones su evaluación se desarrollarán a partir de 1998, y serán incluidas en la actualización del año 2000 del plan.
 3.1 Efectividad en el control del Material
 Particulado
@@ -213,8 +217,7 @@ b) Buses, camiones y tracto-camiones que no cumplen los DS 82/93 y 55/94, ambos 
 c) Buses, camiones y tracto-camiones que no cumplen los DS 82/93 y 55/94, ambos del Ministerio de Transportes y Telecomunicaciones, y que cuentan con un motor con turboalimentador sin limitador de humos : coeficiente de extinción (k) de 4,2 por metro.
 d) Automóviles, camionetas, furgones, jeeps y minibuses que cumplen con los DS 211/91 y 54/94, ambos del Ministerio de Transportes y Telecomunicaciones : coeficiente de extinción (k) de 1,2 por metro.
 e) Automóviles, camionetas, furgones, jeeps y minibuses que no cumplen con los DS 211/91 y 54/94, ambos del Ministerio de Transportes y Telecomunicaciones : coeficiente de extinción (k) de 2,15 por metro.
-f) Automóviles, camionetas, furgones, jeeps y minibuses que no cumplen con los DS 211/91 y 54/94, ambos del Ministerio de Transportes y Telecomunicaciones, y que cuentan con un motor con turboalimentador sin limitador de humos:
-coeficiente de extinción (k) de 2,8 por metro.
+f) Automóviles, camionetas, furgones, jeeps y minibuses que no cumplen con los DS 211/91 y 54/94, ambos del Ministerio de Transportes y Telecomunicaciones, y que cuentan con un motor con turboalimentador sin limitador de humos: coeficiente de extinción (k) de 2,8 por metro.
 Los vehículos antes señalados en sus análisis de emisiones, ya sea en revisiones técnicas o en inspecciones en la vía pública, sólo rendirán la prueba en aceleración libre. Se exceptúan los buses que presten servicios de transporte público en la Provincia de Santiago,y en las comunas de Puente Alto y San Bernardo, de las Provincias de Cordillera y Maipo, los cuales deberán rendir ensayos en aceleración libre y/o en carga, aplicándose para esta última el equivalente técnico correspondiente.
 M3FMV 21
 Los vehículos de carga y de locomoción colectiva sólo podrán circular en la Provincia de Santiago y las comunas de Puente Alto y San Bernardo, de las Provincias de Cordillera y Maipo, respectivamente, o dar origen o término de su recorrido en dicha área geográfica, si se encuentran funcionando con combustibles cuya composición se ajuste a las exigencias fijadas por la autoridad competente para el tipo de vehículo que corresponda.
@@ -300,34 +303,40 @@ M3CMB 9
 La Comisión Nacional del Medio Ambiente coordinará un estudio tendiente a determinar las especificaciones señaladas con (a) en las medidas M2CMB4, M2CMB5, M2CMB6 y M2CMB7, para los años 2000 y 2002. Dicho estudio, que incorporará a las empresas refinadoras e importadoras de combustibles, deberá estar concluido a más tardar el 31 de diciembre de 1998 y en él se establecerá el conjunto de parámetros que aseguren iguales o mayores beneficios en reducción de emisiones de los contaminantes materia del plan, en emisiones de otros tóxicos y en el potencial de formación de ozono de las emisiones asociadas al uso de combustibles, con respecto a las especificaciones establecidas en PPDA.
 Las especificaciones de combustibles que se definan en el estudio antes mencionado, deberán entrar en vigencia en un plazo no inferior a tres años de publicada la norma, la que deberá establecerse por medio de las revisiones y/o actualizaciones del PPDA o mediante D.S. del Ministerio de Economía. Excepto, que del estudio se concluya la factibilidad de adecuar anticipadamente algunas de las especificaciones sin que se requiera modificación en las refinerías.
 Las especificaciones pendientes de la etapa 2 para el petróleo diesel grado A1, serán determinadas en base a lograr un nivel de emisiones en los motores diesel de uso en la Región Metropolitana, equivalente o inferior al obtenido utilizando un combustible de referencia con las siguientes características: porcentaje máximo de aromáticos (v/v) de 10%, porcentaje máximo de aromáticos policíclicos (v/v) 1,4%, contenido de nitrógeno 10 ppm y número de cetano 48.
-ESTRATEGIA 2. Definir políticas específicas para la reducción
-de emisiones de las actividades relacionadas con
-el transporte de pasajeros y de carga.
+ESTRATEGIA 2. Definir políticas específicas para la
+reducción de emisiones de las actividades
+relacionadas con el transporte de
+pasajeros y de carga.
 De acuerdo a lo anterior, se han definido 4 líneas de acción que agrupan las medidas que el PPDA considera para cumplir con la estrategia de definir políticas específicas para la reducción de emisiones de las actividades relacionadas con el transporte de pasajeros y de carga.
 Estas líneas de acción son las siguientes:
 Línea de acción Nombre
-1 Reducir las emisiones derivadas de la
-operación del sistema licitado de buses.
-2 Reducir las emisiones derivadas de la
-operación de los servicios de taxis
-básicos y taxis colectivos.
+1 Reducir las emisiones derivadas
+de la operación del sistema
+licitado de buses.
+2 Reducir las emisiones derivadas
+de la operación de los servicios
+de taxis básicos y taxis
+colectivos.
 3 Incentivar el uso racional del
 automóvil.
-4 Reducir las emisiones derivadas de la
-operación del transporte de carga.
-Línea de acción 1: Reducir las emisiones derivadas de la
-operación del sistema licitado de buses.
+4 Reducir las emisiones derivadas
+de la operación del transporte
+de carga.
+Línea de acción 1: Reducir las emisiones derivadas
+de la operación del sistema
+licitado de buses.
 Medidas:
 M1TTE 15
-El Ministerio de Transportes y Telecomunicaciones deberá exigir metas de emisiones para cada servicio concesionado, en los próximos procedimientos de licitación pública para la prestación de servicios de transporte público urbano remunerado de pasajeros mediante buses en vías de la ciudad de Santiago. Mediante esta exigencia, el conjunto de servicios de transporte público remunerado de la ciudad de Santiago deberá reducir emisiones de material particulado al año 2.005 en un 50% respecto de la situación actual, y sus emisiones de óxidos de nitrógeno en un 25% al año 2.005 y un 50 % al año 2.011.
+El Ministerio de Transportes y Telecomunicaciones deberá exigir metas de emisiones para cada servicio concesionado, en los próximos procedimientos de licitación pública para la prestación de servicios de transporte público urbano remunerado de pasajeros mediante buses en vías de la ciudad de Santiago.
+Mediante esta exigencia, el conjunto de servicios de transporte público remunerado de la ciudad de Santiago deberá reducir emisiones de material particulado al año 2.005 en un 50% respecto de la situación actual, y sus emisiones de óxidos de nitrógeno en un 25% al año 2.005 y un 50 % al año 2.011.
 Se contemplarán distintas alternativas de reducción de emisiones, como las siguientes :
-* optimizar las frecuencias;
-* optimizar la longitud de los recorridos;
-* optimizar la tecnología de emisión de los vehículos que
-componen las flotas;
-* incentivar el uso prioritario de vías exclusivas para
-mejorar las velocidades de circulación;
-* mejorar el estilo de conducción de los vehículos.
+. optimizar las frecuencias;
+. optimizar la longitud de los recorridos;
+. optimizar la tecnología de emisión de los
+vehículos que componen las flotas;
+. incentivar el uso prioritario de vías exclusivas
+para mejorar las velocidades de circulación;
+. mejorar el estilo de conducción de los vehículos.
 En la actualización del año 2000 del PPDA se definirá si procede la compensación de emisiones entre servicios licitados, entre estos servicios y actividades y fuentes industriales autorizadas a compensar, y entre estos servicios y otras actividades y fuentes de la región. Estas compensaciones deberán ajustarse a las condiciones que se señalan en el punto 4, donde se presentan los instrumentos de gestión para nuevas actividades y fuentes.
 M1TTE 18
 El Ministerio de Transportes y Telecomunicaciones diseñará y gestionará la implementación de un sistema de control electrónico de las frecuencias, en virtud de los procedimientos de licitación pública para la prestación de servicios de transporte público urbano remunerado de pasajeros mediante buses en vías de la ciudad de Santiago, a que se refiere la Ley Nº 18.696. El contrato entre la empresa de transporte de pasajeros concesionada y el Ministerio de Transportes y Telecomunicaciones, deberá establecer una sanción para el caso de incumplimiento de estas frecuencias.
@@ -341,12 +350,12 @@ operación de los servicios de taxis
 básicos y taxis colectivos.
 M1TTE 6 y 23
 El Ministerio de Transportes y Telecomunicaciones definirá durante 1998 una política de regulación de la operación de servicios de taxis básicos y taxis colectivos urbanos, la cual deberá contemplar las siguientes metas de reducción de emisiones:
-* Congelamiento de emisiones de CO, NOx y COV equivalentes
-al año 1997.
-* Reducción de un 25% de las emisiones de CO, NOx y COV al
-año 2005.
-* Reducción de un 60% de las emisiones de CO y un 50% de las
-emisiones de NOx y COV al año 2011.
+. Congelamiento de emisiones de CO, NOx y
+COV equivalentes al año 1997.
+. Reducción de un 25% de las emisiones de CO,
+NOx y COV al año 2005.
+. Reducción de un 60% de las emisiones de CO y
+un 50% de las emisiones de NOx y COV al año 2011.
 Para ello, el Ministerio de Transportes y Telecomunicaciones junto con la CONAMA deberán elaborar estudios en el más breve plazo, para la evaluación de los impactos en la calidad del aire de las distintas alternativas a incorporar dentro de la política, que permitan dar cumplimiento a las metas definidas.
 M1TTE 7
 Se presentará un proyecto de ley que corrija el valor del permiso de circulación de los taxis en la Región Metropolitana con el objeto de equiparar su valor al de un automóvil particular equivalente.
@@ -374,24 +383,26 @@ Se presentará un proyecto de ley que modifique la Ley de Rentas Municipales, co
 M1TTE 28
 La Comisión de Planificación en Infraestructura de Transporte (CIPIT) y la CONAMA deberán desarrollar los estudios necesarios para evaluar alternativas a incluir dentro del Plan de Desarrollo del Sistema de Transporte Urbano para el Gran Santiago en función de las metas globales de reducción de emisiones que es necesario alcanzar en el PPDA.
 Entre las alternativas a evaluar deben contemplarse:
-* Nuevas políticas de estacionamientos.
-* Nuevas políticas tarifarias e impositivas respecto al
-transporte privado que incluya la internalización de los
-costos de contaminación (tarificación vial, impuestos al
-combustible, permisos de circulación, etc.).
-* Mejoramientos de infraestructura vial y gestión de
+. Nuevas políticas de estacionamientos.
+. Nuevas políticas tarifarias e impositivas
+respectoal transporte privado que incluya la
+internalización de los costos de contaminación
+(tarificación vial, impuestos al combustible,
+permisos de circulación, etc.).
+. Mejoramientos de infraestructura vial y gestión de
 tránsito.
 M1TTE 29
 El Ministerio de Transportes y Telecomunicaciones, a través de la UOCT, en conjunto con la CONAMA elaborarán los estudios necesarios que permitan definir un Plan Operacional del Tránsito de Santiago para la reducción de emisiones, dentro del Sistema de Control Automatizado de Tránsito (SCAT), que tenga relación con los objetivos y metas de reducción de emisiones establecidas en el PPDA.
 Esta medida pretende incorporar nuevos criterios en la optimización del tránsito que apunten a reducir las emisiones derivadas de la circulación de los vehículos en la red urbana. Para ello se deberá estudiar la incorporación progresiva de distintas acciones dentro de SCAT en concordancia con las actualizaciones del PPDA, años 2000 y 2005, y en función de las metas de reducción de emisiones. Esto incluye:
-* Evaluar las actuales condiciones de operación del SCAT en
-términos de emisiones.
-* Establecer mecanismos de incorporación de nuevos criterios
-de optimización de la operación del tránsito para la
-reducción de emisiones.
-* Implementar estos criterios para las etapas de
-actualización del PPDA, años 2000 y 2005, en función de las
-metas de reducción de emisiones establecidas en el PPDA.
+. Evaluar las actuales condiciones de operación
+del SCAT en términos de emisiones.
+. Establecer mecanismos de incorporación de nuevos
+criterios de optimización de la operación del
+tránsito para la reducción de emisiones.
+. Implementar estos criterios para las etapas de
+actualización del PPDA, años 2000 y 2005, en función
+de las metas de reducción de emisiones establecidas
+en el PPDA.
 M3TTE 5
 El parque de vehículos estatales que circulen en la R.M. deberá cumplir con lo establecido en los DS 211/91, DS 54/94, y DS 55/94 del Ministerio de Transportes y Telecomunicaciones al 1 de enero del 2002.
 Esta medida consiste en renovar toda la flota de vehículos estatales de la R.M. (por ejemplo, carabineros, correos, ambulancias, automóviles de servicios, empresas estatales y Municipios) por vehículos que correspondan a modelos y/o motores certificados, es decir, que cumplan con los decretos ya mencionados del Ministerio de Transportes y Telecomunicaciones.
@@ -399,26 +410,27 @@ Línea de acción 4: Reducir las emisiones derivadas de la
 operación del transporte de carga.
 M1TTE 8
 El Ministerio de Transportes y Telecomunicaciones definirá durante 1998 una política de regulación de la operación del transporte de carga dentro del radio urbano, la cual deberá cumplir con las siguientes metas de reducción de emisiones:
-* Congelamiento de emisiones de CO y COV equivalente a
-emisiones de 1997.
-* Reducción de un 50% de las emisiones de PM10 al año 2005.
-* Reducción de las emisiones de NOx en un 25% al año 2005 y
-un 50% al 2011.
+. Congelamiento de emisiones de CO y COV equivalente
+a emisiones de 1997.
+. Reducción de un 50% de las emisiones de PM10 al
+año 2005.
+. Reducción de las emisiones de NOx en un 25% al
+año 2005 y un 50% al 2011.
 Para ello, el Ministerio de Transportes y Telecomunicaciones junto con la CONAMA deberán elaborar estudios en el más breve plazo, para la evaluación de los impactos en la calidad del aire de las distintas alternativas a incorporar dentro de la política, que permitan dar cumplimiento a las metas a definir.
 Entre las alternativas que deberán ser evaluadas están:
-* Definir ejes viales prioritarios y prohibir en ellos la
+. Definir ejes viales prioritarios y prohibir en ellos la
 circulación de camiones en horas punta.
-* Definir áreas dentro de la ciudad, de circulación exclusiva
+. Definir áreas dentro de la ciudad, de circulación exclusiva
 de vehículos de carga de emisiones certificadas, esto es,
 que cumplan con los DS 54/94 o 55/94 del Ministerio de
 Transportes.
-* Mejoramientos de la infraestructura vial para flujos de
+. Mejoramientos de la infraestructura vial para flujos de
 paso.
-* Mejoramientos de la infraestructura vial y el tránsito de
+. Mejoramientos de la infraestructura vial y el tránsito de
 camiones dentro de la red urbana, tanto para los flujos con
 origen o destino fuera de la región, como para los flujos
 internos.
-* Mejoramientos de la infraestructura y operación de
+. Mejoramientos de la infraestructura y operación de
 terminales de carga al interior de la R.M. y la vialidad
 adyacente.
 M1TTE 9
@@ -434,18 +446,18 @@ La Comisión de Planificación en Infraestructura de Transporte (CIPIT) incorpor
 Esta red deberá ser evaluada en los impactos en calidad del aire en conjunto con la CONAMA con el fin de asegurar la reducción de emisiones dentro del contexto de optimización operacional del sistema y las metas de reducción de emisiones planteadas en la medida M1TTE 15.
 M1TTE 19
 El Ministerio de Transportes y Telecomunicaciones junto con la CONAMA deberán elaborar estudios para evaluar los impactos en la calidad del aire relacionados con la operación del transporte público remunerado de pasajeros en los siguientes aspectos:
-* Influencia de las condiciones de conducción de los
+. Influencia de las condiciones de conducción de los
 vehículos en las emisiones.
-* Influencia de las condiciones de operación y localización
+. Influencia de las condiciones de operación y localización
 de terminales de buses urbanos en la calidad del aire
 regional y local.
-* Influencia de las condiciones de operación y localización
+. Influencia de las condiciones de operación y localización
 de terminales de buses interurbanos en la calidad del aire
 regional y local.
-* Nueva infraestructura de metro.
-* Alternativas de desarrollo de sistemas de pre-metro y semi-
+. Nueva infraestructura de metro.
+. Alternativas de desarrollo de sistemas de pre-metro y semi-
 metro.
-* Desarrollo de sistemas de integración tarifaria para el
+. Desarrollo de sistemas de integración tarifaria para el
 transporte público.
 Estos estudios deberán ser contemplados en el diseño de las políticas relacionadas dentro del marco del calendario de reducción de emisiones contemplado en el PPDA.
 M1TTE 24
@@ -523,8 +535,7 @@ Modifícase el DS Nº4/92, del Ministerio de Salud, estableciendo como norma de 
 Las fuentes estacionarias puntuales existentes no podrán emitir más de la cantidad calculada de acuerdo a la fórmula que a continuación se indica después del 31 de diciembre de 1999, a menos que compensen la diferencia de emisiones mayor a la autorizada, con otras fuentes puntuales existentes.
 Emisión diaria (Kg/día) = Caudal (m3/hr) x 0,000050 (Kg / m3) x
 24 (hr/día).
-50 = Corresponde a la concentración de material particulado para determinar la emisión máxima diaria permitida de acuerdo a la expresión arriba señalada.
-Unidad: miligramos por metros cúbicos (mg/m3).
+50 = Corresponde a la concentración de material particulado para determinar la emisión máxima diaria permitida de acuerdo a la expresión arriba señalada. Unidad: miligramos por metros cúbicos (mg/m3).
 Las fuentes estacionarias puntuales existentes no podrán emitir más de la cantidad calculada de acuerdo a la fórmula que a continuación se indica después del 31 de diciembre de 2004, a menos que compensen la diferencia de emisiones mayor a la autorizada, con otras fuentes puntuales existentes.
 Emisión diaria (Kg/día) = Caudal (m3/hr) x 0,000032 (Kg / m3) x
 24 (hr/día).
@@ -535,29 +546,29 @@ M3FFJ 4
 Se revisará el DS 4/92 del Ministerio de Salud, redefiniendo estrategias de control de emisiones de material particulado para el grupo de fuentes fijas categorizadas como procesos, que consideren las singularidades existentes entre ellos, de modo que signifiquen una reducción aproximada del 50%, atendidas las factibilidades técnicas.
 Los antecedentes técnicos necesarios para dicha revisión serán determinados sobre la base de un programa de caracterización de procesos, impulsado por el Servicio de Salud Metropolitano del Ambiente, el que deberá ajustarse a los siguientes plazos: en los 6 primeros meses se propondrá la mejor estrategia de control de emisión para aquellas fuentes que, a lo menos, cubran el 30% de las emisiones del sector de fuentes estacionarias puntuales aún no incorporadas al sistema de compensaciones; en los siguientes 15 meses, se ampliará al menos, a un 35% adicional, y el 35% restante, será incorporado en los 15 meses subsiguientes.
 Se deberá desarrollar soluciones específicas para cada subgrupo de procesos, de acuerdo con los siguientes criterios:
-* Cambiar la clasificación actual (fuente grupal-puntual),
+. Cambiar la clasificación actual (fuente grupal-puntual),
 estableciendo para el grupo procesos una categorización
 según tipo y magnitud de sus emisiones.
-* Para cada categorización de proceso se fijará una norma de
+. Para cada categorización de proceso se fijará una norma de
 emisión de acuerdo a la magnitud de las emisiones de la
 categoría. Esta norma deberá reconocer los esfuerzos
 hechos a la fecha en reducción de emisiones de algunos
 procesos.
-* Los procesos relevantes desde el punto de vista de
+. Los procesos relevantes desde el punto de vista de
 emisiones, se regularán mediante norma de emisión
 (Kg/día), de concentración (mg/m3), en tasa de emisión
 (Kg/Kg de producto) o en alguna otra unidad que les sea
 aplicable.
-* La emisión total del grupo procesos deberá lograr una
+. La emisión total del grupo procesos deberá lograr una
 reducción aproximada del 50% en relación a la situación
 actual.
-* Las fuentes deberán acreditar las emisiones mediante
+. Las fuentes deberán acreditar las emisiones mediante
 medición isocinética, monitoreo continuo u otra
 metodología alternativa establecida en la oficialización
 de las estrategias de control, según el tamaño de la
 fuente emisora y en conformidad a lo establecido por el
 organismo fiscalizador.
-* El cumplimiento de la reglamentación resultante de la
+. El cumplimiento de la reglamentación resultante de la
 aplicación de esta medida, será exigible en un plazo no
 inferior a un año desde la oficialización de dicha
 reglamentación, a menos que se acredite que las fuentes
@@ -568,38 +579,38 @@ Esta medida se desarrollará en paralelo con la medida M3FFJ 5 de modo que conju
 M3FFJ 6
 El Ministerio de Salud realizará los estudios pertinentes, que sirvan de antecedentes técnicos para la dictación de las normas de emisión de NOx, COVs y CO para fuentes medianas y grandes, de modo de asegurar una reducción de emisiones coherente con las metas del Plan. En este sentido, es prioritario reducir las emisiones de NOx y congelar el aumento de las emisiones de CO y COV.
 Se deberá definir la mejor estrategia para cada tipo de fuente fija relevante en emisiones, que considere las características propias de cada una de ellas. En este sentido, se deberá considerar:
-* Modificar la clasificación actual de fuentes,
+. Modificar la clasificación actual de fuentes,
 estableciendo por grupos afines una categorización según
 tipo y magnitud de sus emisiones.
-* En relación a las calderas, se mantendrá la actual
+. En relación a las calderas, se mantendrá la actual
 clasificación de fuentes puntuales y grupales, agregando
 una nueva subclasificación de acuerdo a su consumo
 energético, en puntuales pequeñas, medianas y grandes.
-* Los procesos se clasificarán, según la magnitud de sus
+. Los procesos se clasificarán, según la magnitud de sus
 emisiones, en fuentes pequeñas, medianas y grandes. Esta
 clasificación deberán mantener coherencia, en lo posible,
 con las categorías que se definan para material
 particulado, según la medida M3FFJ 4.
-* Las fuentes medianas y grandes corresponderán a aquellas
+. Las fuentes medianas y grandes corresponderán a aquellas
 que en conjunto emitan el 80% de la emisión del subgrupo
 de fuentes al que pertenezcan. Las restantes serán chicas.
-* Para cada grupo de fuentes (calderas y procesos) medianas
+. Para cada grupo de fuentes (calderas y procesos) medianas
 y grandes se fijará una norma de emisión de NOx, que
 considere la realidad nacional de adecuación tecnológica.
 Los procesos se regularán mediante norma de emisión
 (Kg/día), de concentración (mg/m3), en tasa de emisión
 (Kg/Kg de producto) o en alguna otra unidad que les sea
 aplicable.
-* Para cada grupo de fuentes (calderas y procesos) medianas
+. Para cada grupo de fuentes (calderas y procesos) medianas
 y grandes, si se estima necesario, se fijará una norma de
 emisión de CO y HC con el fin de mantener y prevenir el
 aumento de las emisiones actuales.
-* Sin perjuicio de lo anterior, en casos especiales en los
+. Sin perjuicio de lo anterior, en casos especiales en los
 cuales se detecten impactos locales importantes causados
 por determinadas fuentes, se deberán implementar las
 acciones correspondientes tendientes a minimizar dichos
 impactos.
-* El cumplimiento de las normas de emisión que se dicten en
+. El cumplimiento de las normas de emisión que se dicten en
 atención a esta medida, no podrá ser exigido antes de un
 año desde su oficialización, salvo que el Ministerio de
 Salud acredite que las fuentes afectadas cuentan con las
@@ -618,12 +629,12 @@ Tabla 23: Hornos de panadería y calderas grupales.
 VER DIARIO OFICIAL DE 06.06.1998
 Los hornos de panadería y calderas grupales deberán efectuar una mantención adecuada y periódica a los equipos de combustión. Esta mantención será registrada en forma detallada en un libro de vida que para el efecto deberán llevar y en el que se anotarán, por orden de fechas todos los datos y observaciones acerca de su funcionamiento, mantención, reparación, accidentes sufridos por el equipo como igualmente todos los exámenes, inspecciones y pruebas efectuadas por organismos particulares u oficiales. Este libro de vida acompañará el equipo durante toda su vida útil, estando obligado el propietario de la fuente a mantenerlo y conservarlo en buen estado y a disposición de la autoridad sanitaria, cuando ésta lo solicite.
 La mantención de la caldera u horno de panadería deberá realizarse con la siguiente periodicidad:
-* Calderas grupales de funcionamiento anual: Al menos
+. Calderas grupales de funcionamiento anual: Al menos
 cada 4
 meses.
-* Calderas grupales de calefacción de edificios: Una vez al
+. Calderas grupales de calefacción de edificios: Una vez al
 año.
-* Hornos de panadería: Al menos
+. Hornos de panadería: Al menos
 cada 4
 meses.
 El SESMA podrá exigir, cuando los antecedentes lo justifiquen, mantenciones en un período inferior.
@@ -672,22 +683,22 @@ B) Los estanques que se utilicen en establecimientos de expendio al público, lo
 a) Deberán asegurar la captura de al menos el 90% del total de vapores desplazados durante las actividades normales de transferencia de combustibles desde camiones estanques.
 b) Para la acreditación de cumplimiento de la eficiencia de captura anterior deberá observarse los procedimientos establecidos por la Comunidad Económica Europea u otros de similares características, previa autorización de la Superintendencia de Electricidad y Combustibles. El Ministerio de Economía Fomento y Reconstrucción podrá dictar normas complementarias para la acreditación del cumplimiento de las exigencias aquí establecidas.
 c) Los estanques que se utilicen en establecimientos de expendio al público, localizados en la Región Metropolitana, que se encuentren destinados al almacenamiento de combustibles clase I y que ya existían al momento de establecerse este PPDA, deberán cumplir con estos requisitos de acuerdo al siguiente cronograma:
-* El 1 de diciembre de 1998, las empresas distribuidoras de
+. El 1 de diciembre de 1998, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 50% del total expendido por dicha empresa,
 en la región.
-* El 1 de diciembre de 1999, las empresas distribuidoras de
+. El 1 de diciembre de 1999, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 75% del total expendido por dicha empresa,
 en la región.
-* El 1 de diciembre de 2000, las empresas distribuidoras de
+. El 1 de diciembre de 2000, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 90% del total expendido por dicha empresa,
 en la región.
-* El 1 de diciembre de 2001, las empresas distribuidoras de
+. El 1 de diciembre de 2001, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 100% del total expendido por dicha empresa,
@@ -695,22 +706,22 @@ en la región.
 d) Cada una de las empresas distribuidoras de combustibles que operen en la Región Metropolitana deberán presentar a la Superintendencia de Electricidad y Combustibles un programa anual de adecuación de los establecimientos por ellas abastecidos en la región para dar cumplimiento al cronograma anteriormente señalado y asegurar el cumplimiento de las demás obligaciones aquí establecidas. Dicho programa deberá ser presentado a más tardar los 30 de junio de los años 1998, 1999, 2000 y 2001.
 C) A contar de la oficialización del PPDA, los establecimientos de expendio al público que se instalen en la Región Metropolitana, deberán contar con sistemas de recuperación de vapores que cumplan las exigencias establecidas en el punto 6.7 del artículo 1 del D. S. 90/96.
 Los establecimientos de expendio al público localizados en la Región Metropolitana, que ya existían al momento de establecerse este PPDA, deberán cumplir con estos requisitos de acuerdo al siguiente cronograma:
-* El 1 de diciembre de 2001, las empresas distribuidoras de
+. El 1 de diciembre de 2001, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 50% del total expendido por dicha empresa,
 en la región.
-* El 1 de diciembre de 2002, las empresas distribuidoras de
+. El 1 de diciembre de 2002, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 75% del total expendido por dicha empresa,
 en la región.
-* El 1 de diciembre de 2003, las empresas distribuidoras de
+. El 1 de diciembre de 2003, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 90% del total expendido por dicha empresa,
 en la región.
-* El 1 de diciembre de 2004, las empresas distribuidoras de
+. El 1 de diciembre de 2004, las empresas distribuidoras de
 combustibles deberán acreditar el cumplimiento de la medida
 en un número de establecimientos por ellas abastecidos que
 representen el 100% del total expendido por dicha empresa,
@@ -764,14 +775,14 @@ Por otro lado, la inminente conversión a gas natural (GN) de parte importante d
 Las medidas para dar cumplimiento a lo anterior son:
 M3FFJ 1
 Las fuentes estacionarias puntuales de la RM, que se transformen a gas natural, deberán cumplir con las siguientes condiciones:
-* Los titulares de las fuentes estacionarias puntuales que se
+. Los titulares de las fuentes estacionarias puntuales que se
 hubieren transformado a GN con anterioridad a la
 publicación del decreto en que se establece el PPDA,
 deberán acreditar la concentración de sus emisiones de CO,
 COV, NOx, CO2, O2 y material particulado ante el SESMA,
 además de su caudal máximo, en un plazo no superior a seis
 meses a partir de la fecha anterior.
-* Los titulares de las fuentes estacionarias puntuales que se
+. Los titulares de las fuentes estacionarias puntuales que se
 transformen a gas natural después de la publicación del
 D.S. que establece el PPDA, deberán acreditar la
 concentración, anterior y posterior al cambio de
@@ -783,11 +794,11 @@ fuentes cuya concentración y cantidad (kg/día) de emisiones
 de CO, COV y NOx, medida en mg/m3N, ppm u otra unidad
 aplicable, sea superior a aquella que presentaban antes de
 la transformación.
-* Las calderas habilitadas para operar con uno o más
+. Las calderas habilitadas para operar con uno o más
 combustibles alternativos, lo podrán hacer sólo si
 acreditan el cumplimiento del D.S. Nº 4/92 del MINSAL con
 estos combustibles alternativos.
-* Las calderas del tipo puntuales, además de cumplir la
+. Las calderas del tipo puntuales, además de cumplir la
 reglamentación vigente según lo establecido en el D. S.
 Nº 48/84 del Ministerio de Salud, Reglamento de calderas y
 generadores de vapor, deberán presentar al SESMA un informe
@@ -795,7 +806,7 @@ técnico con las modificaciones específicas realizadas en la
 transformación, las características técnicas y capacidades
 propias de la caldera, antes y después de la
 transformación.
-* Los titulares de todas las fuentes aquí reguladas deberán
+. Los titulares de todas las fuentes aquí reguladas deberán
 declarar y acreditar condiciones de operación, tales como:
 carga, consumo de combustible, temperatura de gases a la
 salida del fogón en el caso de calderas, presiones de
@@ -807,7 +818,16 @@ Las fuentes estacionarias nuevas - medianas y grandes, de acuerdo con lo que se 
 En las actualizaciones del PPDA se establecerán los mecanismos de compensación que se autorizarán y al tamaño de las fuentes para las cuales será obligatorio, lo que deberá permitir tener un número razonable de fuentes a controlar.
 Para efectos de la aplicación de la medida, se entenderá como fuente estacionaria nueva a todas aquellas fuentes que hayan declarado sus emisiones de material particulado con posterioridad al 31 de diciembre de 1997.
 M3FFJ17
-Modifícase el artículo 7 del D. S. Nº 4/92 del Ministerio de Salud, en el sentido de aumentar la proporción que deben compensar las fuentes estacionarias puntuales nuevas, a un 120%.
+Las fuentes estacionarias puntuales nuevas deberán compensar íntegramente sus emisiones en un 150%.
+Tratándose de una fuente nueva en reemplazo de una existente, se observarán las siguientes disposiciones:
+a) Si la emisión de la fuente nueva es menor o igual que la correspondiente al cupo de emisión individual definido para el 31 de Diciembre del año 2004, entonces la compensación exigida será sólo de un 100%.
+b) Si la emisión de la fuente nueva es mayor que la correspondiente al cupo de emisión individual definido para el 31 de Diciembre del año 2004, entonces la compensación se aplicará de la siguiente forma:
+· . 100% sobre el tamaño de emisión equivalente al cupo
+individual definido para el 31 de Diciembre del año
+2004.
+· . 150% sobre el diferencial de emisiones por sobre el
+cupo individual definido para el 31 de Diciembre
+del año 2004.
 M3FFJ18
 Modifícase el artículo 9 del D. S. Nº4/92 del Ministerio de Salud, en el sentido de eliminar del registro de emisiones de material particulado a aquellas fuentes estacionarias puntuales que han dejado de existir, una vez transcurridos tres años contados desde la verificación de dicho suceso por parte del SESMA.
 Para las fuentes estacionarias puntuales existentes, que se encuentren inactivas a la fecha de la modificación del D. S. Nº 4/92 del Ministerio de Salud en virtud de este Plan, este plazo será de dos años, contados desde dicha modificación.
@@ -839,7 +859,8 @@ M3FFJ 13
 El SESMA fortalecerá la capacidad de PROCEFF para la fiscalización de las nuevas exigencias establecidas en el PPDA.
 M3FFJ15
 Las metodologías oficiales de medición de gases y material particulado serán revisadas periódicamente, según lo estime necesario el organismo fiscalizador. Los resultados de esta tarea servirán de antecedentes técnicos para las futuras revisiones de las normas de emisión, ya sea que se hagan por medio del D. S. Nº 93/95 del Ministerio Secretaría General de la Presidencia, Reglamento para la dictación de normas de calidad ambiental y de emisión, o por medio de las actualizaciones del PPDA
-Dentro de las metodologías a revisar, se deberá incluir el mecanismo de corrección por exceso de aire para los combustibles señalados, establecido en el D. S. Nº 322/91 del Ministerio de Salud.
+Dentro de las metodologías a revisar, se deberá incluir el mecanismo de corrección por exceso de aire para los combustibles señalados, establecido en el D. S.
+Nº 322/91 del Ministerio de Salud.
 M3FFJ16
 PROCEFF deberá fortalecer la gestión operacional del sistema de compensación de emisiones, especialmente en lo relativo a disponibilidad y flujo de información interna y externa.
 Esto permitirá dar cumplimiento a las medidas M3FFJ 5, M3FFJ 7 y M3FFJ 10, establecidas en el presente plan.
@@ -857,9 +878,12 @@ Determinación de Indice de Humo: Deberá realizarse de acuerdo a la norma ASTM 
 M3FFJ22
 Con el objeto de fiscalizar las emisiones de material particulado, proveniente de las fuentes estacionarias, el SESMA podrá, sin perjuicio de los otros procedimientosautorizados, controlar las emisiones de humo de dichas fuentes, mediante la Escala de Ringelmann, que es aquél método de prueba para definir la densidad aparente visual del humo.
 Las fuentes estacionarias no podrán emitir humos con densidad colorimétrica o Indice de Ennegrecimiento superior al Nº 2 de dicha Escala, salvo en las siguientes situaciones:
-a) Durante un periodo de quince (15) minutos al día, para las operaciones de calentamiento del equipo de combustión.
-b) Durante un periodo de quince (15) minutos al día, para las operaciones de partida de los procesos industriales.
-c) Durante un tiempo de tres (3) minutos consecutivos o no, en cualquier periodo de una (1) hora.
+a) Durante un periodo de quince (15) minutos al día, para las
+operaciones de calentamiento del equipo de combustión.
+b) Durante un periodo de quince (15) minutos al día, para las
+operaciones de partida de los procesos industriales.
+c) Durante un tiempo de tres (3) minutos consecutivos o no, en
+cualquier periodo de una (1) hora.
 M2CMB 8
 La Superintendencia de Electricidad y Combustibles fortalecerá su capacidad de control y fiscalización de sectores de distribución de combustibles y de la composición de éstos. En este sentido, se dará particular atención a los actores informales del sistema de distribución de combustibles y a los centros de autoabastecimiento.
 ESTRATEGIA 4. controlar las emisiones provenientes de la
@@ -904,20 +928,21 @@ Por esta razón, es necesario forestar y proteger la precordillera, las cuencas 
 Estas y otras iniciativas se traducen en las siguientes estrategias y líneas de acción definidas para cada actividad, y contenidas en la Tabla 30
 Tabla 30
 Estrategia Línea de Acción
-EST.1 Planificación del LA1-Definición de un marco territorio en una +
-zona teórico - institucional para la latente y saturada. +
-elaboración de los Instrumentos
-de Planificación Territorial
-LA2-Incorporación de la dimensión
-ambiental LA3-Extensión de la
-ciudad LA4-Distribución orgánica
+EST.1 Planificación del LA1-Definición de un marco
+territorio en una teórico - institucional para
+zona latente y saturada. la elaboración de los
+Instrumentos de Planificación
+Territorial LA2-Incorporación
+de la dimensión ambiental
+LA3-Extensión de la ciudad
+LA4-Distribución orgánica
 en el territorio
-EST.2 Manejo y repara- LA1-Promoción y protección de la ción del +
-recurso suelo forestación LA2-Desarrollo de
-parques y áreas verdes LA4-
+EST.2 Manejo y reparación LA1-Promoción y protección de
+del recurso suelo la forestación LA2-Desarrollo
+de parques y áreas verdes LA4-
 Programa de pavimentación
-ESTRATEGIA 1. Planificación del Territorio en una Zona Latente y
-Saturada.
+ESTRATEGIA 1. Planificación del Territorio en una
+Zona Latente y Saturada.
 Los instrumentos de planificación territorial, al normar el uso del territorio y la localización de las actividades, repercute sobre la contaminación del aire ya que influye sobre factores tan importantes como: a) la distribución espacial de las actividades y la extensión del territorio, lo que determina, el número y longitud de los viajes; b) la ubicación y extensión de la cobertura vegetal, indispensable para la reducción del polvo en suspensión y otros contaminantes, c) el grado de agrupación y altura de los edificios, lo que incide en efectos locales de dispersión de contaminantes, d) la prevención de impactos locales producto del conjunto de emisiones de áreas exclusivas para la industria o áreas mixtas.
 Por esta razón, las medidas que se propongan para ordenar el territorio deben sustentarse en la incorporación de la dimensión ambiental; más aún si consideramos que los instrumentos de gestión ambiental agrupados bajo esta estrategia guardan relación con todas las actividades y fuentes materia del PPDA.
 Las líneas de acción que se han definido para lograr estos objetivos, son las siguientes:
@@ -935,8 +960,7 @@ territorial
 Medidas:
 M1OTR 5
 El Gobierno Regional de la Región Metropolitana impulsará el funcionamiento del Consejo Regional de Ordenamiento Territorial (CROT), con el fin de asegurar la participación y coordinación de la acción de los servicios públicos en la elaboración de los Instrumentos de Planificación Territorial.
-El CROT deberá estar conformado, a lo menos, por el Intendente de la región, los SEREMIs de los Ministerios de Vivienda y Urbanismo, Obras Públicas, Agricultura, y de Planificación, además de un representante de CONAMA.
-La Secretaría Técnica del CROT estará radicada en el Ministerio de Vivienda y Urbanismo.
+El CROT deberá estar conformado, a lo menos, por el Intendente de la región, los SEREMIs de los Ministerios de Vivienda y Urbanismo, Obras Públicas, Agricultura, y de Planificación, además de un representante de CONAMA. La Secretaría Técnica del CROT estará radicada en el Ministerio de Vivienda y Urbanismo.
 En el ejercicio de sus funciones deberá establecer mecanismos que permitan la participación activa de la ciudadanía en el sistema de ordenamiento territorial, apoyado en un sistema de información pública sobre instrumentos de planificación territorial.
 M1OTR 21
 Las Municipalidades correspondientes podrán asociarse en una o más Asociaciones de Municipalidades con el objeto de coordinar la gestión ambiental del territorio periurbano, los cerros islas y los márgenes de los ríos Mapocho y Maipo.
@@ -998,9 +1022,51 @@ M4OTR 4
 En los próximos tres años, CONAF y las municipalidades realizarán campañas de arborización urbana tendientes a lograr la plantación de 700.000 árboles en el Área Metropolitana.
 Además se desarrollarán campañas tales como: "cada familia, un árbol", "un árbol frente a tu casa", en las que participarán las municipalidades, Organismos No Gubernamentales, etc.
 línea de acción 2: Desarrollo de parques y áreas verdes
-M4OTR 1
-Se mantendrán como Parques Metropolitanos, Parques Intercomunales, Areas Verdes Complementarias, Areas de Valor Natural y Areas de Interés Silvoagropecuario aquellas definidas como tales en los Instrumentos de Planificación Territorial, especialmente en el Plan Regulador Metropolitano de Santiago.
-Se pretende preservar grandes áreas verdes existentes, tales como La Platina, Antumapu, Parque Laguna Carén, Estadios, Clubes, Colegios, etc., por ser éstos pulmones verdes de la ciudad que oxigenan, limpian y ventilan el aire regional.
+M4OTR 1 Se fomentará la construcción y mantenimiento de las áreas verdes en la Región Metropolitana.
+Se promoverá la preservación de las áreas de valor natural y las áreas de interés silvoagropecuario establecidas en los instrumentos de planificación territorial.
+En los Parques Metropolitanos, Parques Intercomunales y Áreas Verdes Complementarias, no consolidados, se podrán destinar, concentradas en un solo paño, hasta un 20% de sus superficies originales respectivas, a las destinaciones que, al efecto, señale en cada caso la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo, cuando se reúnan las siguientes condiciones:
+1. Que otro terreno con un uso de suelo distinto, se destine a área verde, según las siguientes reglas:
+a) El nuevo terreno destinado a área verde deberá
+estar localizado dentro del territorio
+planificado por el Plan Regulador Metropolitano
+de Santiago;
+b) La superficie del nuevo terreno deberá ser
+equivalente a la porción del área verde
+intervenida.
+c) En caso que el área a intervenir sea un área
+verde de carácter público, el propietario del
+nuevo terreno, acompañará una escritura
+pública en que lo donará al FISCO sujeta al
+modo de destinarse a fines equivalentes al
+área verde que se intervendrá;
+d) Si el área a intervenir es un área verde de
+carácter privado, el propietario del nuevo
+terreno, acompañará copia de la aprobación
+municipal de un loteo o subdivisión sujeto
+al artículo 2.2.9 de la Ordenanza General
+de Urbanismo y Construcciones, en la que
+se incluya un terreno que cumpla con las
+condiciones de las letras a) y b) anteriores,
+y conste expresamente la indicación del uso
+de suelo equivalente al área verde que se
+intervendrá;
+2. Que una persona se obligue por escritura pública, a construir y mantener por un lapso de 20 años, un área verde de una cabida equivalente, como mínimo, al área que se intervendrá y, como máximo, al cuádruple de la misma más la nueva área a que se refiere el número 1 anterior, con indicación del proyecto, monto de inversión y plazo de construcción. La construcción y mantención del área verde, en el equivalente de la superficie que se interviene, deberá materializarse en el remanente de esta última.
+El excedente, en el caso de que lo hubiere, podrá materializarse en:
+i. el remanente del área verde intervenida;
+ii. la nueva área verde referida en el número
+1 anterior;
+iii. otra área verde planificada, no
+consolidada, o que ha perdido su condición
+de área verde por falta de mantenimiento;
+o
+iv. en una combinación de las anteriores.
+El interesado deberá otorgar al Secretario Regional Ministerial Metropolitano de Vivienda y Urbanismo, una garantía que caucione suficientemente el cumplimiento de las obligaciones a que se refiere el número 2 anterior.
+La determinación del porcentaje de área verde a intervenir, así como la localización de la nueva área verde y el tamaño y localización del área verde a construir y mantener, será definido por el Secretario Regional Ministerial Metropolitano de Vivienda y Urbanismo, en base a los siguientes criterios: el diseño del área; el déficit o superávit de áreas verdes comunales efectivas y/o planificadas; el impacto local de la modificación; la densidad poblacional; el grado de equipamiento existente en el entorno; el valor del terreno intervenido y el valor de los terrenos a que se refieren las letras c) y d) del número 1 anterior; la calidad del suelo, etc.
+La decisión de la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo deberá ser técnicamente fundada. La resolución en que ella conste formará parte de la escritura pública a que se refiere el número 2 anterior.
+Los terrenos a que se refiere el número 1 y aquél en que se ejecute el excedente a que se refiere el número 2, deberán servir a objetivos similares que la porción del área verde cuya destinación se modifica, de acuerdo a los criterios precedentemente señalados que sean aplicables.
+En caso que el área verde intervenida fuere de uso público, la nueva área planificada y la o las nuevas áreas verdes construidas, también deberán serlo.
+Por razones calificadas de interés público o social, la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo podrá efectuar las destinaciones señaladas en el inciso segundo de esta medida, sujeta sólo a la obligación de planificar un área verde equivalente.
+Para los efectos de esta medida, se entienden como Parques Metropolitanos, Parques Intercomunales y Áreas Verdes Complementarias, no consolidados, aquellos establecidos en el instrumento de planificación correspondiente, cuya construcción y materialización como tal aún esté pendiente.
 M4OTR 3
 El Ministerio de Vivienda y Urbanismo reasignará recursos de su presupuesto a su Programa de Parques para construir durante el año 1997 los parques de Cerro Blanco y Quebrada de Macul.
 línea de acción 3: Programa de pavimentación
@@ -1011,7 +1077,8 @@ En la actualización del PPDA que se llevará a cabo en el año 2000, se evaluar
 MEPC 2
 El Gobierno Regional de la Región Metropolitana realizará, sea mediante licitación pública o por el uso de recursos propios en colaboración con los municipios, un programa de lavado de calles pavimentadas durante los meses de abril a septiembre, ambos incluidos, de cada año. Además deberá realizar un plan de limpieza del sistema de captación de aguas lluvia.
 4.6 Condiciones para el desarrollo de nuevas
-actividades y fuentes en la Región Metropolitana.
+actividades y fuentes en la Región
+Metropolitana.
 Una adecuada implementación de las medidas identificadas en los puntos anteriores, permitirá reducir el nivel de emisiones de las actividades y fuentes existentes relacionadas con el transporte, la industria, el comercio, la construcción, la agricultura, las actividades domésticas y el polvo resuspendido.
 Sin embargo, ello no asegura el congelamiento de dichas emisiones en el tiempo, pues la incorporación de nuevas fuentes y actividades, y la ampliación de las existentes traerán consigo nuevas emisiones (ver capítulo cuarto, Línea Base de Emisiones).
 Resulta necesario, por lo tanto, definir los mecanismos y condiciones para que nuevas emisiones, asociadas al crecimiento económico de la región, sean incorporadas de una forma que no comprometan las metas de reducción de emisiones que establece el PPDA.
@@ -1022,8 +1089,8 @@ El SEIA es un instrumento ambiental de carácter preventivo. El criterio de dete
 Por otro lado, el PPDA es un instrumento de recuperación o corrección ambiental y como tal, contempla herramientas orientadas a la reducción de las emisiones a la atmósfera en la Región Metropolitana.
 La relación existente entre ambos instrumentos de gestión ambiental consiste, entonces, en que para el SEIA, el PPDA es una normativa ambiental más, y por lo tanto todo proyecto que ingrese al SEIA en la Región Metropolitana debe demostrar que cumple con las condiciones establecidas en el PPDA.
 Debido a lo anterior, es necesario que el PPDA defina las condiciones que se aplicarán a las actividades nuevas con el fin de determinar su sustentabilidad ambiental.
-4.6.2 Condiciones para las actividades o proyectos que
-se someten al SEIA.
+4.6.2 Condiciones para las actividades o
+proyectos que se someten al SEIA.
 Se impedirá el aumento de emisiones de todos los contaminantes regulados por el PPDA por efecto del crecimiento de la Región, mediante la exigencia de que las actividades emisoras que pretendan instalarse en ella deban reducir emisiones en una cantidad mayor o igual a la que incorporan (dependiendo del tipo de emisión, la precisión de las mediciones puede ser muy distinta. Para emisiones por ductos (chimeneas, tubos de escape), existen metodologías que entregan valores muy certeros. Para emisiones difusas, hay gran dificultad en sus estimaciones. Por otra parte, las actividades generan otro tipo de emisiones por nuevos viajes, movimientos de tierra, transporte de combustibles, etc.
 La medida busca compensar no sólo aquellas emisiones fáciles de medir sino también las difíciles de estimar).
 Se busca, por ende, que el efecto sobre el nivel de emisiones globales sea neutro. Esta exigencia ya es obligatoria para el contaminante material particulado respecto de las fuentes puntuales nuevas, según lo dispuesto en el DS Nº4/92 del Ministerio de Salud.
@@ -1039,34 +1106,38 @@ COV 100
 SOx 150
 (i) Los montos corresponden al 0,1 % de la emisión total anual de cada contaminante, según el inventario de emisiones de 1997, sin considerar el polvo resuspendido. Para la determinación de los puntos de corte se supuso que la distribución de las emisiones para las nuevas actividades tiene un comportamiento similar a la distribución de las emisiones de las actividades industriales existentes.
 2. Los montos anuales indicados en esta tabla se corregirán, de ser necesario, para guardar consistencia con las regulaciones que se definirán para fuentes fijas en los primeros años de implementación del PPDA. Las correcciones que se efectúen deberán indicarse en la actualización del PPDA correspondiente al año 2000.
-3. La compensación será de un 120% del monto total anual de emisiones de la actividad o proyecto para el o los contaminantes para los cuales se sobrepase el valor indicado en la Tabla 31
+3. La compensación de emisiones será de un 150% del monto total anual de emisiones de la actividad o proyecto para el o los contaminantes para los cuales se sobrepase el valor indicado en la Tabla 31. Estas emisiones corresponden a emisiones directas, es decir, las que se emiten dentro del predio o terreno donde se desarrolla la actividad, y a las emisiones indirectas, es decir, las asociadas al aumento del transporte producto de la nueva actividad.
 4. En la actualización del año 2000 del PPDA se podrá modificar este porcentaje de exigencia de compensación de emisiones.
 5. Desde la entrada en vigencia del PPDA hasta la actualización del año 2000, las condiciones que deberán cumplir las compensaciones se resolverán en la evaluación del impacto ambiental de cada proyecto o actividad.
 6. En la actualización del año 2000 del PPDA se definirá un marco de condiciones y requisitos al cual deberán ajustarse las compensaciones de los cinco contaminantes indicados en la Tabla 31. Este marco definirá, como mínimo, las alternativas de compensación y las exigencias especiales en función de las características fisicoquímicas de los contaminante y la ubicación espacial de las actividades o proyectos.
 7. Para la definición de las condiciones y requisitos para las compensaciones y la redefinición de los criterios de emisiones para exigir compensación, CONAMA encargará los siguientes estudios:
-* Definición de una metodología para determinar emisiones por
-localizaciones que generen viajes;
-* Determinación del aumento de emisiones por parte de
+. Definición de una metodología para determinar
+emisiones por localizaciones que generen viajes;
+. Determinación del aumento de emisiones por parte de
 actividades o proyectos que no pueden compensar;
-* Definición de alternativas de compensación de emisiones;
-* Condiciones espaciales, fisicoquímicas y otras, para la
-compensación de emisiones de contaminantes atmosféricos.
+. Definición de alternativas de compensación de
+emisiones;
+. Condiciones espaciales, fisicoquímicas y otras,
+para la compensación de emisiones de contaminantes
+atmosféricos.
 Otras herramientas de reducción de emisiones podrán ser incorporadas en la actualización del PPDA del 2000.
 8. Las actividades y fuentes no incluidos en la categoría anterior (indicada en el Nº1) deberán cumplir con las exigencias existentes o que a futuro se implementen como parte del PPDA, cuando correspondan.
 Las condiciones mencionadas en relación a la compensación de emisiones se entenderán sin perjuicio de las exigencias impuestas en otras normativas vigentes en la región para los contaminantes en estudio.
-4.6.3 Condiciones para las actividades o proyectos que no
-se someten al SEIA en la RM.
+4.6.3 Condiciones para las actividades o proyectos
+que no se someten al SEIA en la RM.
 Los vehículos nuevos deberán cumplir las medidas dispuestas en el PPDA, en la Estrategia 1, Línea de Acción 1: "Mayores exigencias para vehículos nuevos" de los instrumentos establecidos para las actividades y fuentes relacionadas con el transporte.
 5 Segunda etapa del Plan.
-Las medidas presentadas en la primera etapa del PPDA permitirán cumplir con las metas de reducción de emisiones planteadas para los años 2000 y 2005 incluidas en el capítulo quinto, y sentarán la base para el cumplimiento de la meta final del año 2011. Tal como se ha señalado, la primera etapa del PPDA apunta a resolver prioritariamente el problema de material particulado, debido a su mayor riesgo para la salud, y a contener y revertir las tendencias de los demás contaminantes. En la identificación y definición de los instrumentos incluidos en la primera etapa del PPDA, se ha consultado a la gran mayoría de las personas con conocimientos en el problema de contaminación del aire que existen en el país, así como profesionales internacionales destacados.
+Las medidas presentadas en la primera etapa del PPDA permitirán cumplir con las metas de reducción de emisiones planteadas para los años 2000 y 2005 incluidas en el capítulo quinto, y sentarán la base para el cumplimiento de la meta final del año 2011. Tal como se ha señalado, la primera etapa del PPDA apunta a resolver prioritariamente el problema de material particulado, debido a su mayor riesgo para la salud, y a contener y revertir las tendencias de los demás contaminantes.
+En la identificación y definición de los instrumentos incluidos en la primera etapa del PPDA, se ha consultado a la gran mayoría de las personas con conocimientos en el problema de contaminación del aire que existen en el país, así como profesionales internacionales destacados.
 Por esta razón, el conjunto de medidas incluidas en la primera etapa del Plan refleja todo lo que es posible hacer en los próximos años por descontaminar Santiago.
 El problema es que las estimaciones de efectividad indican que esto no es suficiente para alcanzar las normas de calidad del aire.
 Por lo tanto, es necesario trabajar simultáneamente a la implementación de las medidas incluidas en la primera etapa del Plan, en la identificación y definición de las medidas que a futuro deberán sumarse a aquéllas, para cumplir con las metas de reducción de emisiones indicadas para el año 2011.
 En el capítulo décimo se indica cómo se actualizará el Plan. Durante el año 2005 deberá generarse una segunda etapa que contenga el conjunto de medidas necesarias para cumplir con las metas del año 2011.
 Independiente de esto, se podrán realizar actualizaciones parciales que permitan corregir incumplimientos, principalmente en la implementación de las medidas.
 Para identificar y definir las medidas a incluir en la segunda etapa del Plan, se ha definido un programa de estudios y talleres, denominado "Programa de identificación y definición de nuevos instrumentos para la descontaminación atmosférica".
-5.1 Programa de identificación y definición de nuevos
-instrumentos para la descontaminación atmosférica.
+5.1 Programa de identificación y definición de
+nuevos instrumentos para la descontaminación
+atmosférica.
 La primera etapa del Plan incluye la realización de actividades que permitan identificar y definir las medidas que darán continuidad a las incluidas en esta primera etapa, con el fin de cumplir con la segunda etapa.
 Con este objetivo se han definido los siguientes estudios y talleres.
 a) Estudios:
