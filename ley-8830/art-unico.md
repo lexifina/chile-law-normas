@@ -1,0 +1,2 @@
+Artículo único. El Presidente de la República entregará al Liceo de Hombres de Valdivia y al Seminario de Ancud la cantidad de quinientos mil pesos ($ 500.000) a cada uno, con el objeto de que lo inviertan en la adquisición de material de enseñanza y elementos que faciliten su labor educacional. El gasto que demande la aplicación de la presente ley se imputará al rendimiento de la ley N.o 7,160 publicada en el Diario Oficial, de 21 de Enero de 1942.
+Esta ley regirá desde su publicación en el Diario Oficial.
