@@ -1,0 +1,1 @@
+Autorízase a la Empresa de Transportes y Servicios Alborada de Linares Ltda., representada por el Sr. Luis Fritz Vásquez, para usar en los costados exteriores de los vehículos adscritos al servicio, un logotipo con el nombre y número telefónico que los identifique.
