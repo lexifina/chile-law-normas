@@ -1,0 +1,1 @@
+Mediante resolución ministerial Nº 18, de fecha 4 de febrero del año 2000, se aprobó la reforma parcial al estatuto de la Cooperativa de Ahorro y Crédito Unión Aérea Limitada, en los términos que da testimonio el instrumento protocolizado bajo el Nº 652, con fecha 21 de enero del año 2000, al final de los Registros del Notario de Santiago don Eduardo Pinto Peralta.
