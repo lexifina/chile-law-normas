@@ -1,5 +1,5 @@
-FIJA NORMA TECNICA PARA EL SERVICIO PUBLICO TELEFONICO INALAMBRICO EN LA BANDA DE FRECUENCIAS 3.400-3.700 MHz
-(Resolución)
+FIJA NORMA TECNICA PARA EL SERVICIO PUBLICO TELEFONICO
+LOCAL INALAMBRICO EN LA BANDA DE FRECUENCIAS 3.400 - 3.600 MHz
 Santiago, 22 de octubre de 1999.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 1.498 exenta.- Vistos:
 a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones.
@@ -8,4 +8,4 @@ c) El decreto supremo Nº 15, de 1983, del Ministerio de Transportes y Telecomun
 d) La resolución Nº 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República y,
 Considerando: Que la normativa que se aprueba tiene por objeto introducir competencia en los medios de acceso al usuario final, de manera que éstos no se encuentren limitados a los que en la actualidad utilizan las concesionarias de servicio público telefónico.
 R e s u e l v o:
-Fíjase la siguiente norma técnica para el servicio público telefónico inalámbrico en la banda de frecuencias 3.400 - 3.700 MHz.
+Fíjase la siguiente norma técnica para el servicio público telefónico local inalámbrico en la banda de frecuencias 3.400 - 3.600 MHz.
