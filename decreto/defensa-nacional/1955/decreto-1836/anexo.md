@@ -14,8 +14,11 @@ Los Prácticos de Puerto y de Canales estarán sometidos en toda circunstancia a
 Artículo 9. En el Servicio del Litoral habrá Prácticos Oficiales con nombramiento supremo y Prácticos Autorizados con permiso especial de la Dirección del Litoral.
 Los Prácticos Oficiales desempeñarán sus funciones en forma normal y permanente para atender las faenas, tanto de puerto como de canales.
 Los Prácticos Autorizados, que serán Capitanes de la Marina Mercante u Oficiales de la Armada en servicio activo o en retiro, prestarán sus funciones en forma ocasional en reemplazo de los anteriores, a objeto de atender el servicio de Puerto o de Canales cuando, por cualquiera causa, no hubiera disponibilidad de Prácticos Oficiales para atender todas las faenas marítimas.
+Cuando un Gobernador Marítimo o Capitán de Puerto tenga que ejecutar alguna faena de practicaje previa autorización de la Dirección del Litoral, por ausencia del Práctico titular, percibirá la remuneración que corresponda en conformidad a lo establecido en el artículo 26 del decreto con fuerza de ley N.o 292, de 25- VII- 1953.
 Artículo 10. Los Prácticos Autorizados serán designados por la Dirección del Litoral y de Marina Mercante, cuando las necesidades del servicio así lo requieran y su labor será remunerada de acuerdo con la escala de porcentaje que fija este Reglamento.
 Los requisitos que deberán reunir los que van a ser designados Prácticos Autorizados son los mismos que se exigen a los Prácticos Oficiales para ingresar en la planta del Litoral.
+Todo postulante a ingresar al servicio del Litoral como Práctico Autorizado, deberá tener menos de 60 años de edad.
+Los Prácticos Autorizados dejarán de prestar servicios en el Litoral al cumplir 65 años de edad.
 Artículo 11. El Práctico que desempeña sus funciones a bordo de una nave es el asesor técnico del Capitán, en representación de quién dirigirá las maniobras de practicaje en los puertos y de pilotaje durante la navegación de Canales.
 El Capitán en todo momento mantendrá el mando de la nave; sin embargo, se someterá al Práctico en lo que se refiere a observancia da las leyes y reglamentos de la República.
 Artículo 12. El pago del 20% de las faenas ejecutadas, hasta el 50% del sueldo base que perciben los Prácticos Oficiales de Puerto o de Canales, de acuerdo con lo establecido en el artículo 26 del decreto con fuerza de ley N.o 292/953, sobre Organización de los Servicios de la Dirección del Litoral y de Marina Mercante, lo efectuarán los Capitanes de Puerto por medio de los ajustes que cobrarán mensualmente en la Tesorería respectiva. Estos ajustes se extenderán en el formulario reglamentario D.C.38 y se presentarán con las copias que corresponda, acompañando un ejemplar del Estado de Entradas y Gastos (Formulario DL. y MM. 21), al duplicado del ajuste, o sea, al ejemplar que la Tesorería debe remitir a la Contraloría de la Armada.
@@ -41,7 +44,7 @@ Artículo 17. Los contratos para la prestación de servicios de los Prácticos A
 43% en naves de 6.001 a 7:000 toneladas gruesas.
 46% en naves de 5.001 a 6.000 toneladas gruesas.
 50% en naves inferiores a 5.000 toneladas gruesas.
-Los Prácticos de Puerto, Autorizados, sólo percibirán el 60% del porcentaje anteriormente fijado.
+Los Prácticos de Puerto, Autorizados, sólo percibirán el 50% del porcentaje anteriormente fijado.
 Artículo 18. Los Capitanes de Puerto podrán desempeñar las funciones de Prácticos, siempre que reúnan los requisitos exigidos a los Prácticos Oficiales para ingresar a la planta, letra g), artículo 22 DCFL. N.o 292/953, en los siguientes casos:
 a) Cuando el Práctico Oficial o Autorizado del respectivo puerto se encuentre ausente o imposibilitado para desempeñar las faenas solicitadas.
 b) Si no ha sido designado Práctico para el puerto.
@@ -64,8 +67,10 @@ No se exigirá el empleo de Práctico dispuesto en la letra c) del presente art�
 Las naves chilenas a cargo de capitanes con más de cinco años de mando, no estarán obligadas a emplear prácticos en puertos artificiales, salvo que, por circunstancias calificadas, así lo disponga la Dirección del Litoral y de Marina Mercante.
 Los transportes y petroleros de la Armada estarán obligados a utilizar los servicios de Prácticos, cuando efectúen viajes comerciales por cuenta de empresas particulares, en los casos detallados en el presente artículo
 Artículo 27.- Estarán obligados a utilizar los servicios de Práctico Oficial, todas las naves extranjeras y las naves mercantes nacionales que no están dedicadas al Comercio de Cabotaje, aun cuando se encuentren al mando de Capitanes de Alta Mar, cuando ejecuten las siguientes maniobras en aguas interiores de la Nación:
-a) Durante toda navegación por los Canales Australes y Estrecho de Magallanes;
-No obstante lo anterior, normalmente no se exigirá el empleo de Prácticos Oficiales a las naves mercantes que naveguen el Estrecho de Magallanes, con el sólo propósito de cruzar los Océanos Pacífico y Atlántico, siempre que no naveguen ni antes ni después, algún otro estrecho o canal de las aguas territoriales chilenas. Cuando alguna circunstancia determina suspender la presente excepción temporal, la Dirección del Litoral y de Marina Mercante dispondrá las medidas convenientes para permitir que las naves mercantes puedan recibir o desembarcar Prácticos tanto en la entrada oriental como en la occidental del Estrecho de Magallanes.
+a) Durante toda la navegación por los Canales Australes;
+a-1) Durante toda la navegación por el Estrecho de Magallanes, con las siguientes excepciones transitorias:
+1.o Naves que utilicen el Estrecho de Magallanes con el único propósito de cruzarlo directamente de un océano a otro, sin recalar antes o después en algún puerto nacional y siempre que no naveguen otros estrechos o canales de las aguas jurisdiccionales chilenas.
+2.o Naves procedentes del Atlántico con destino exclusivo a Punta Arenas u otros puertos de la parte oriental del Estrecho, tanto en las navegaciones hacia esos puertos, como en las de regreso al Atlántico
 b) Al maniobrar dentro de dársenas o para atracar y desatracar a molos o espigones de puertos artificiales o a muelles fiscales o particulares;
 c) En maniobras de atraque y desatraque a buques, chatas y pontones;
 d) En maniobras de entrada y salida de diques secos o flotantes y de varaderos;
@@ -86,8 +91,8 @@ CAPITULO IV
 EL SERVICIO DE PRACTICO DE PUERTO
 Artículo 30. Los Armadores o sus Agentes solicitarán directamente a las Capitanías de Puerto respectivas el servicio de Práctico mediante la anotación que en tal sentido harán en el libro de faenas que debe existir en cada repartición marítima.
 Artículo 31.- Los servicios de Prácticos para las naves de la Armada de Chile, deberán ser solicitados por la autoridad naval correspondiente o por sus Comandantes, según sea el caso, y las naves de guerra extranjera podrán solicitarlo por intermedio del Comandante en Jefe de la Zona Naval, del Comandante de la Base Naval o de la Autoridad Marítima, de acuerdo con las circunstancias y necesidades".
-Artículo 32. En las horas extraordinarias de 12.00 a 14.00 horas, y de 18.00 a 06.00 horas, los Capitanes de Puerto autorizarán las faenas de servicio de practicaje sólo en casos calificados de urgencia.
-Los servicios realizados dentro de las horas indicadas en el inciso anterior tendrán un recargo de la tarifa base del 50% de 12.00 a 14.00 horas y de 18.00 a 24.00 horas y de un 100% de las 00.00 a 06.00 horas.
+Artículo 32. En las horas extraordinarias de 12.00 a 14.00 horas, y de 18.00 hasta la apertura del puerto, los Capitanes de Puerto autorizarán las faenas de servicio de practicaje sólo en casos calificados de urgencia.
+Los servicios realizados dentro de las horas indicadas en el inciso anterior tendrán un recargo de la tarifa base del 50% de 12.00 a 14.00 horas y de 18.00 a 24.00 horas y de un 100% de las 00.00 hasta la apertura del puerto.
 Artículo 33. Si después de haberse solicitado los servicios de Práctico a una hora determinada y la faena no se efectuare y siempre que no se haya solicitado postergación de ella con dos horas de anticipación o la nave se haya retrasado en su recalada, se recargará la tarifa base por la hora de espera, en la siguiente forma:
 a) Por la primera hora de espera 25%
 b) Por la segunda hora de espera 50%
@@ -139,7 +144,7 @@ Artículo 59. Mientras un Práctico de Canales permanezca a bordo y durante la n
 Artículo 60. Los Prácticos de Canales antes de iniciar una comisión deberán imponerse si los compases de la nave que van a pilotear tienen desvíos mayores de 5° en diferentes proas o si han sido determinados con más de seis meses a la fecha y en lugares de gran diferencia de latitud o diferente hemisferio, en cuyo caso será obligación compensar de nuevo al compás magistral. Sin este requisito el Práctico no será responsable de cualquier accidente que pueda ocurrir durante la navegación y derivado del error de los compases. De esta circunstancia se dará cuenta por escrito a la Dirección del Litoral y de Marina Mercante.
 Artículo 61.- Si no fuere posible al Práctico dar aviso por radio desde a bordo, al Departamento de Navegación e Hidrografía de la Armada, de las novedades hidrográficas observadas durante la navegación a que se refiere el artículo 50 del presente reglamento, en relación con las disposiciones pertinentes de la Armada, comunicará dichas novedades a la Capitanía del Puerto del primer puerto en que recale, la cual deberá informarlas a la Autoridad Naval correspondiente por la vía más rápida disponible.
 Artículo 62.- Los Prácticos, al efectuar el pilotaje de la navegación por aguas interiores, se ceñirán a las rutas establecidas en el artículo 83 del presente reglamento, y sólo podrán alterarlas previa autorización de la Dirección del Litoral y de Marina Mercante.
-Cuando una nave extranjera navegue por los Estrechos y Canales Australes de la República, sin llevar Práctico a bordo, pagará la tarifa de pilotaje que corresponda.
+El que una nave navegue sin hacer uso de Práctico en aquellas aguas en que su servicio es obligatorio, no la libera del pago de este servicio; y se hará acreedora a las sanciones que corresponda por esta trasgresión.
 Lo anterior es sin perjuicio de la excepción establecida en el párrafo a) del artículo 27 de este reglamento.
 Toda nave que navegue las rutas de Canales Australes, deberá estar provista de las cartas náuticas correspondientes a las zonas de navegación que utilizará.
 Estas cartas podrán ser solicitadas a los Agentes en Chile y conducidas a su destino por el Práctico designado para pilotear la nave.
@@ -163,6 +168,8 @@ Las naves nacionales que efectúen el Comercio de Cabotaje tendrán una rebaja d
 Las rebajas consultadas en el inciso anterior sólo se refieren a las naves de bandera chilena y no a naves de bandera extranjera que efectúen ocasionalmente el Comercio de Cabotaje o las arrendadas por armadores chilenos.
 Las naves extranjeras que efectúen viajes exclusivamente de turismo y los yates extranjeros tendrán una rebaja de 25% de estas tarifas y los yates nacionales un 50% de rebaja.
 Las naves que se dirijan con Práctico desde el puerto base a otras zonas situadas dentro de un radio de 20 millas de distancia pagarán 70 pesos oro por cada mil toneladas de registro grueso o fracción, debiendo considerarse incluída en esta tarifa el rubro "Fuera de los límites del puerto".
+Cuando el Capitán de una nave atracada a un Muelle Mecanizado solicite que el Práctico permanezca a bordo con el objeto de atender la faena de correrla para recibir el carguío en diferentes bodegas, pagará un 20% de estas tarifas por hora o fracción de hora.
+Las naves que solicitan los servicios de Práctico entre Punta Arenas y Bahía Gente Grande, o viceversa, tendrán una rebaja del 50% de la tarifa correspondiente.
 Artículo 71. En la tarifa consignada en el artículo 70 está considerada la faena o maniobra que ejecuta el Práctico de Puerto, con una nave desde que la saca de la gira o donde se encuentra, hasta dejarla atracada al sitio que se le tiene asignado, o a la inversa, cuando se le saca del sitio para dejarla lista a zarpar o tomar fondeadero u otro destino.
 Artículo 72. El desamarre a boyas, levar y fondear a la gira pagará el 50% de la tarifa indicada en el artículo 70.
 Artículo 73. No se exigirá el pago del fondeo a la gira a una nave extranjera, cuando ejecute esta faena sin Práctico en casos de espera, y la nave no ha sido recibida por las Autoridades respectivas.
@@ -172,8 +179,8 @@ Boyas para vapores, fondeadas con dos anclas $110.
 Boyas para remolcadores, faluchos o boyas de cables
 submarinos, fondeadas con dos anclas 53.
 Levantar o fondear extra anclas o rejeras permanentes 35.
-Cañerías petroleras u otros elementos similares, los
-diez metros lineales 2.
+El fondeo o recorrida de cañerías petroleras u otros
+elementos similares, los diez metros lineales 5.
 Artículo 75. Las naves que ocupen boyas de amarra fiscal, a cargo de las Capitanías de Puerto, pagarán una tarifa, por cada 24 horas o fracción, de 55 pesos oro.
 Articulo 76. La tarifa para los servicios de Práctico en los ríos navegables será la siguiente
 Oro
@@ -193,7 +200,7 @@ Las naves extranjeras en viajes exclusivos de turismo y los yates extranjeros te
 Las naves que se dirijan con Prácticos desde Punta Arenas a los puertos del Estrecho de Magallanes, que se encuentren situados en un radio de 10 millas de distancia, pagarán 50 pesos oro por cada mil toneladas de registro grueso o fracción.
 Artículo 78. Los servicios de Prácticos de Canales tendrán los siguientes recargos:
 a) Cuando una nave no zarpe en la fecha fijada en el respectivo contrato que solicitó los servicios del pilotaje y el Práctico se encuentre esperando en el puerto inicial de la comisión, tendrá un recargo diario de un 5% sobre la tarifa base, a contar después de 48 horas de espera.
-b) Se recargará la tarifa base con un 5%, cuando una nave desarrolle un andar promedio total de recorrido directo, desde el puerto de zarpe hasta el puerto de destino sea inferior a 7 millas por hora. No se considerará en este cómputo el tiempo que permanezca la nave fondeada en canales por mal tiempo, cerrazones o espera de marea; tampoco se computará, la permanencia en puertos por actividades comerciales.
+b) Se recargará la tarifa base con un 5%, cuando una nave desarrolle un andar promedio total de recorrido directo, desde el puerto de zarpe hasta el puerto de destino sea inferior a 7 millas por hora. No se considerará en este cómputo el tiempo que permanezca la nave fondeada en canales por mal tiempo, cerrazones o espera de marea; tampoco se computará, la permanencia en puertos por actividades comerciales. Este mismo recargo se aplicará cuando el Práctico tenga que esperar postergación de zarpe en el puerto que se firma el contrato
 c) Las naves que no desembarquen al Práctico en el puerto de destino fijado como final de la comisión en el respectivo contrato, tendrán un recargo diario del 5% de la tarifa base, a contar desde el momento que cruza el paralelo de latitud de dicho lugar hasta la fecha de regreso del Práctico al puerto indicado en el Contrato. Para los efectos de este pago, la Dirección del Litoral y de Marina Mercante certificará a la Agencia respectiva el tiempo que servirá de base para calcular este recargo en cada caso.
 d) Tendrá un recargo de un 5% de la tarifa base por cada día o fracción de día mayor de doce horas de estadía en puertos o fondeaderos que no se encuentren estipulados en el contrato, cuando ello no se deba a condiciones de pilotaje normal y siempre que dicha estadía no haya sido aconsejada por el Práctico.
 e) Tendrá una rebaja del 50% de la tarifa base cada buque que navegue en convoy siguiendo a la nave guía donde va embarcado el Práctico.
@@ -327,11 +334,11 @@ A los 051° y a 3.320 metros del Faro Isla Guacolda, dos y medio cables.
 COQUIMBO:
 A los 101° y a 1.215 metros del Faro Punta Tortuga, dos y medio cables.
 QUINTERO:
-A los 235° y a 2.500 metros del Faro Punta Liles, dos y medio cables.
+Al 055° y a 2.500 metros del Faro Punta Liles, dos y medio cables.
 VALPARAISO:
 A los 116° y a 1.830 metros del Faro de Punta Angeles, tres cables.
 SAN ANTONIO:
-A los 159° y a 1.080 metros del P. de R. (Faro Panul), un cable.
+A los 241° y a 1.850 metros del Faro Punta Panul, uno y medio cable.
 TALCAHUANO:
 A los 122° y a 1.960 metros del P. de O., dos cables.
 CORONEL:
