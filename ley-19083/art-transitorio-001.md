@@ -1,0 +1,1 @@
+Artículo 1°.- Decláranse ajustados a derecho los descuentos que hasta el 30 de junio de 1991, hayan otorgado las instituciones estatales de educación superior, incluidas las Universidades de Chile y de Santiago de Chile, a los deudores de crédito fiscal universitario por pago anticipado de sus obligaciones.

@@ -1,0 +1,1 @@
+Artículo 2°.- El pago de la primera cuota anual pactada con vencimiento al 31 de diciembre de 1991 podrá ser realizado en un máximo de dos parcialidades, con vencimiento la segunda de ellas al 31 de marzo de 1992.".
