@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial.- PATRICIO AYLWIN AZOCAR, Presidente de la República de Chile.- Germán Molina Valdivieso, Ministro de Transportes y Telecomunicaciones.- Jaime Tohá González, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Jorge Rosenblut Ratinoff, Subsecretario de Telecomunicaciones.
