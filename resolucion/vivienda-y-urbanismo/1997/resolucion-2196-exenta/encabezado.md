@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION Nº 253 EXENTA, DE 1997
+Santiago, 29 de agosto de 1997.- Hoy se resolvió lo que sigue:
+Núm. 2.196 exenta.- Visto: El D.S. Nº 62 (V. y U.), de 1984, y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas destinadas a atender situaciones de Marginalidad Habitacional; el D.S. Nº 140 (V. y U.), de 1990, y sus modificaciones, que reglamenta los Programas de Viviendas Progresivas; la resolución exenta Nº 253, de fecha 6 de febrero de 1997, publicada en el Diario Oficial del 17 de febrero de 1997, que fija menciones y datos que deberán contener las solicitudes de inscripción y de postulación a los sistemas regulados por los decretos supremos antes mencionados, documentos que deberán acompañarse a ellas o exhibirse, y su forma de presentación, dicto la siguiente
+R e s o l u c i ó n:
