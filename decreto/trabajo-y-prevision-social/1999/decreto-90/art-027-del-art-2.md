@@ -1,0 +1,1 @@
+Artículo 27°: Sin perjuicio de las facultades que competen a la Autoridad Marítima en conformidad a la ley y a este reglamento, la fiscalización del cumplimiento de las obligaciones laborales y previsionales que son de cargo de las empresas de muellaje corresponderá a la Dirección del Trabajo.

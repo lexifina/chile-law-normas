@@ -1,0 +1,1 @@
+Artículo 23°: La Autoridad Marítima efectuará el control de acceso a los puertos, a través de la verificación computacional de la información contenida en la nómina a que se refiere el artículo precedente. Además solicitará la exhibición del permiso de seguridad al trabajador portuario, o en su defecto la cédula de identidad vigente.
