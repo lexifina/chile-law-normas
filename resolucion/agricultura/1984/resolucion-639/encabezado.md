@@ -1,0 +1,12 @@
+PROHIBE LA IMPORTACION, FABRICACION, VENTA, DISTRIBUCION Y USO DEL PLAGUICIDA DDT
+Santiago, 7 de Mayo de 1984.- Hoy se resolvió lo que sigue:
+Núm, 639.- Vistos: El decreto ley N° 3.557 de 29 de Diciembre de 1980, publicado en el Diario Oficial el 9 de Febrero de 1981, la resolución N° 4 de 1983 del Servicio, y
+Considerando:
+- Que el plaguicida denominado dicloro difenil tricloro etano, o DDT, deja en los productos a que se aplica residuos que constituyen un riesgo para la salud de las personas que lo consumen;
+- Que se acumula en los tejidos grasos de los animales;
+- Que se degrada muy lentamente por los factores climáticos, biológicos o de otro orden, lo que puede ocasionar trastornos en el medio ambiente o en la fauna;
+- Que por las características señaladas la prohibición de uso de este plaguicida tiende a ser cada vez más generalizada en los diversos países;
+- Que la presencia de residuos de este plaguicida constituye una limitación para el incremento de las exportaciones de productos de origen vegetal y animal;
+- Que a pesar de las restricciones impuestas a su uso por la resolución N° 4 citada en los Vistos se ha comprobado la presencia de este plaguicida en leche y productos lácteos que se ofrecen para el consumo;
+- Que en su reemplazo pueden emplearse otros plaguicidas que no ofrecen los inconvenientes mencionados,
+Resuelvo:
