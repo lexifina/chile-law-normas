@@ -1,0 +1,1 @@
+Artículo cuarto.- Se entenderán como documentos Reservados aquellos que deban ser conocidos exclusivamente en el área de la División, Departamento o Sección a que sea remitido. Esta clasificación se extiende a los actos fundantes del acto y que tengan directa relación con ello.
