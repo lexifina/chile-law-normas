@@ -474,6 +474,12 @@ operaciones aduaneras.
 Antonio Samoré y todo tipo de
 40º42'S operaciones aduaneras.
 71º56'W
+4. Paso Carirriñe Permanente Paso de personas y
+39°47' S todo tipo de
+71°40' W operaciones aduaneras
+5. Paso Huahum Permanente Paso de personas y todo
+40°06' S tipo de operaciones
+71°41' W aduaneras
 N. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO MONTT:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Permanente Paso de personas
@@ -488,52 +494,40 @@ operaciones aduaneras.
 4.Aeropuerto Permanente Paso de personas
 Internacional y todo tipo de
 El Tepual operaciones aduaneras.
-5.Paso Carirriñe Permanente Paso de personas y
-39º47'S operaciones
-71º40'W de admisión y
-salida temporal
-de mercancías
-por turistas,
-controladas en punto
-Panguipulli.
-6.Paso Huahum Permanente Paso de personas y
-40º06'S todo tipo de
-71º40'W operaciones aduaneras,
-controladas en punto
-Panguipulli.
-7.Paso Pérez Rosales Permanente Paso de personas y
-41º04'S operaciones de admisión
-71º49'W y salida temporal de
+5.Paso Pérez Rosales Permanente Paso de personas y
+41º04'S operaciones de
+71º49'W admisión y salida
+temporal de
 mercancías por
 turistas.
-8.Paso Vuriloche Temporal Paso de personas y
+6.Paso Vuriloche Temporal Paso de personas y
 41º13'S operaciones de admisión
 71º51'W y salida temporal de
 mercancías por
 turistas.
-9.Paso Río Manso Permanente Paso de personas
+7.Paso Río Manso Permanente Paso de personas
 41º31'S y todo tipo de
 71º51'W operaciones aduaneras.
-10.Paso Río Permanente Paso de personas
+8. Paso Río Permanente Paso de personas
 Puelo Fluvial y todo tipo de
 42º06'S operaciones
 71º44'W aduaneras.
-11.Paso Futaleufú Permanente Paso de personas y todo
+9.Paso Futaleufú Permanente Paso de personas y todo
 43º11'S tipo de operaciones
 71º45'W aduaneras.
-12.Paso Río Encuentro Permanente Paso de personas y todo
+10.Paso Río Encuentro Permanente Paso de personas y todo
 43º35'S tipo de operaciones
 71º45'W aduaneras.
-13.Panguipulli Permanente Paso de personas y
+11.Panguipulli Permanente Paso de personas y
 todo tipo
 de operaciones
 aduaneras.
-14.Muelle en Permanente Paso de personas y
+12.Muelle en Permanente Paso de personas y
 Isla Quihua operaciones de
 Comuna de Calbuco exportación de
 astillas y rancho
 de naves.
-14. Paso Huahum Temporal Paso de Personas
+13. Paso Huahum Temporal Paso de Personas
 Fluvial (Rafting)"
 40°06' S
 71°40' W
@@ -726,3 +720,8 @@ Frontera y operaciones
 68°44' W de graneles
 gaseosos y
 líquidos.
+29. Paso Catalina Permanente Paso de personas
+52°41'42",3 S y operaciones de
+68°36'28",2 W importación de
+graneles gaseosos
+y líquidos.
