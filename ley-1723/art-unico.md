@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al país por el teniente-coronel asimilado don Víctor Lindholm, concédese, por una sola vez, a su viuda doña Mary S. de Lindholm i a sus menores hijas doña Lili i doña Elena Lindholm, como ausilio para su regreso a Europa, la suma de dos mil quinientos pesos ($ 2500).
