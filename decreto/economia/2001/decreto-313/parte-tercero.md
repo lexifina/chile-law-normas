@@ -1,0 +1,1 @@
+Artículo tercero: Los Certificados de Aprobación emitidos hasta la fecha mantendrán su vigencia, debiendo sus poseedores, cuando corresponda, acogerse a todas las disposiciones establecidas en este decreto.
