@@ -1,0 +1,4 @@
+DISPONE NORMAS DE EXCEPCION QUE SEÑALA PARA CASOS QUE INDICA
+Santiago, 27 de julio de 1998.- Hoy se decretó lo que sigue:
+Núm. 129.- Visto: El D.S. Nº140 (V. y U), de 1990 y sus modificaciones, que reglamenta los Programas de Viviendas Progresivas; la ley Nº16.282, cuyo texto refundido fue fijado por D.S. Nº104 (Interior), de 1977, y sus modificaciones; el D.S. Nº2.456 (Interior), de 1997, publicado Diario Oficial de 18 de octubre de 1997, que señala como zona afectada por la catástrofe derivada del terremoto ocurrido el día 14 de octubre de 1997 las comunas pertenecientes a las provincias de la IV Región de Coquimbo, que dicho decreto indica; el artículo 21, inciso cuarto, de la ley Nº16.391 y las facultades que me confiere el artículo 32 Nº 8º de la Constitución Política de la República de Chile,
+D e c r e t o:
