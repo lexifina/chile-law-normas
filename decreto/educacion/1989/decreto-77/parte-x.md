@@ -1,0 +1,1 @@
+Desígnase por un período de dos años, a contar desde esta fecha, como representante de Carabineros de Chile ante el H. Consejo de Calificación Cinematográfica, al Teniente Coronel de Carabineros señor Juan Carlos Salgado Guzmán.
