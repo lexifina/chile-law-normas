@@ -1,0 +1,8 @@
+INSTITUYE PREMIO NACIONAL DE BUENAS PRACTICAS URBANAS Y APRUEBA BASES QUE SEÑALA
+Santiago, 22 de mayo de 2002.- Hoy se resolvió lo que sigue:
+Núm. 365.- Visto: El D.L. Nº 1.305, de 1976; la ley Nº 16.391, en especial lo previsto en los artículos 2º número 9º y 21 inciso cuarto; el D.S. Nº 176, del Ministerio Secretaría General de la Presidencia de la República, de 2000, que creó la Comisión Asesora Presidencial para el Bicentenario de la República; el D.S. Nº 187 (V. y U.), de 2001, que creó el Consejo Nacional de la Reforma Urbana; la resolución exenta Nº 653 (V. y U.), de 2002, que aprobó el Protocolo Marco que creó el Directorio Ejecutivo de Proyectos Urbanos para el Bicentenario de la República, y
+Considerando:
+a) Que es función de esta Secretaría de Estado fomentar la investigación científica y el perfeccionamiento profesional y laboral en materia de vivienda y urbanismo.
+b) Que en el marco de las acciones conmemorativas a desarrollar con motivo del Bicentenario de la República de Chile y de la necesidad de impulsar un proceso de Reforma Urbana en el territorio nacional, se ha estimado de toda conveniencia promover iniciativas que doten al sistema urbano nacional de mejores estándares y condiciones, instituyendo premio destinado a reconocer proyectos, planes y programas en que se destaque el proceso completo de una iniciativa urbana, sea pública o privada, llamando a concurso público para estos efectos.
+c) Las Bases Generales del Concurso Nacional de Buenas Prácticas Urbanas y sus anexos, que regulan, entre otros aspectos, los requisitos para la participación, áreas temáticas, funciones e integración de los Jurados Regionales y del Jurado Nacional y sistema de premiación, dicto la siguiente
+R e s o l u c i ó n:
