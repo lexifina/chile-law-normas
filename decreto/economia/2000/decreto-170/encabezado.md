@@ -1,0 +1,3 @@
+NOMBRA A DON BERNARDO LEONIDAS TRONCOSO NARVAEZ COMO SECRETARIO REGIONAL MINISTERIAL DE LA XII REGION
+Núm. 170.- Santiago, 17 de abril de 2000.- Visto: Artículos N°s. 3°, 7°, 14°, 81° letra e) y 82° de la ley N° 18.834; Art. 19° de la ley N° 19.185; artículo 61° de la ley N° 19.175; DFL N° 1/18.834 de 1990, de Economía; lo dispuesto en el artículo 62 del decreto supremo del Ministerio del Interior N°291, de 20 de marzo de 1993, que fija el texto refundido de la ley N° 19.175, sobre Gobierno y Administración Regional; resolución N° 520 de 1996, de la Contraloría General de la República y antecedentes que se acompañan.
+D e c r e t o:
