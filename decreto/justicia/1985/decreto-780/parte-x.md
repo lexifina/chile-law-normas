@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Asentamiento El Melón", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 246 del Repertorio, con fecha 15 de febrero de 1985, y la escritura pública otorgada el 12 de julio del mismo año ante los Notarios Públicos de Valparaíso, doña Noris Hormaechea Solé, Suplente de don Roberto Fuentes Hurtado y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas ahcohólicas en el recinto del mencionado club.
