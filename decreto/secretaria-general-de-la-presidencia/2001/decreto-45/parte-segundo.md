@@ -1,0 +1,1 @@
+Artículo segundo: Sólo podrán declararse zonas saturadas o latentes en virtud de la norma anual de Material Particulado Respirable MP10, a partir de la información que se genere a contar del 1º de enero siguiente a la entrada en vigencia del presente decreto.
