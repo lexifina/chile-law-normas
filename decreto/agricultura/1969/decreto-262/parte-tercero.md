@@ -1,0 +1,2 @@
+Tercero.- El Parque Nacional de Turismo "Hernando de Magallanes" que se crea en el presente decreto, quedará de acuerdo con la ley, bajo la tuición y administración exclusiva del Servicio Agrícola y Ganadero, dependiente de este Ministerio, facultades que ejercerá a través de su División Forestal.
+Los terrenos que constituirán este Parque Nacional, están inscritos a nombre del Fisco a fojas 225-V, N° 810, del Registro de Propiedades del año 1960, del Conservador de Bienes Raíces de Punta Arenas.
