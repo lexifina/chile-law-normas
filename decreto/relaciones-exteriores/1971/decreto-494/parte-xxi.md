@@ -1,0 +1,4 @@
+A R T I C U L O X X I
+1.- Cualesquiera de las Partes Contratantes podrá proponer enmiendas a esta Convención.
+2.- Las proposiciones de enmienda serán consideradas por la Conferencia y su aceptación decidida por una mayoría compuesta por los dos tercios de los Países Miembros representados en la Conferencia. Una vez aprobada una proposición de enmienda, el Presidente del Comité Directivo solicitará al Gobierno del Principado de Mónaco que ella sea sometida a todas las Partes Contratantes.
+3.- La enmienda entrará en vigencia para todas las Partes Contratantes tres meses después que las notificaciones de aprobación por los dos tercios de las Partes Contratantes estén en poder del Gobierno del Principado de Mónaco. Este último deberá comunicarlo a las Partes Contratantes y al Presidente del Comité de Dirección, precisando la fecha de entrada en vigencia de dicha enmienda.
