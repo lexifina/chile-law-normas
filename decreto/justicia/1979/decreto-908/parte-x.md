@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Federación de Esquí Náutico de Chile", con domicilio en la ciudad de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 7 de Octubre de 1975, 25 de Mayo de 1978 y 14 de Mayo de 1979, otorgadas ante los notarios públicos de Santiago don Enrique Morgan Torres, don Félix Jara Cadot, suplente de don Eduardo González Abbot, y ante este último, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada corporación.
