@@ -1,0 +1,2 @@
+Modifícase el artículo 75 del D.S. Nº 212 de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a agregar el siguiente inciso tercero:
+''Facúltase a los Secretarios Regionales para disponer por resolución la obligatoriedad de portar en los taxis, por modalidad de servicio, una identificación del conductor del vehículo, como asimismo para determinar las características de ésta y su ubicación en un lugar visible del taxi, para conocimiento del usuario.''
