@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-6} Artículo 1°.- En ningún caso los encasillamientos podrán alterar el orden de antigüedad o de precedencia existente a la fecha de la presente ley, ni causar disminución de las actuales remuneraciones, y si así ocurriere, se cancelará la diferencia por planilla suplementaria.
