@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Panguipulli", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de diciembre de 1984 y 06 de marzo de 1986, otorgadas ante los Notarios Públicos de Panguipulli, don Leonardo Calderara Emaldía y de La Unión, don Emilio Osnovikoff Pizarenko, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
