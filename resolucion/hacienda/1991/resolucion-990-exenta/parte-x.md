@@ -1,0 +1,1 @@
+Asígnase, las funciones de Jefe de Departamento Regional de resoluciones de la Dirección Regional Metropolitana Santiago Oriente, a la Jefe de Departamento Regional grado 8º señora Eliana Mesías Santibáñez, Rut. No.3.274.601-2, a contar del 1º de Abril de 1991.
