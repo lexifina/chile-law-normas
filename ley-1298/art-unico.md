@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Tránsito Elgueta, viuda de Cáceres, madre de los soldados José Gabriel i Juan Cáceres, muertos en el servicio del pais, una pension vitalicia de quince pesos mensuales.
