@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Promoción de la Salud Mental y Ayuda al Paciente Psiquiátrico", que podrá usar también el nombre de ''Arca'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1997 y 18 de mayo de 1998, ambas otorgadas ante el Notario Público de Santiago, doña María Angélica Zagal Cisternas.
