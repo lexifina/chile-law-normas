@@ -1,0 +1,2 @@
+Artículo transitorio.- La facultad que se otorga al Secretario Regional Ministerial de Vivienda y Urbanismo de la IV Región de Coquimbo podrá ejercerla, asimismo, para la distribución de los recursos asignados por la resolución exenta Nº 2.930, de 12 de diciembre de 1997.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
