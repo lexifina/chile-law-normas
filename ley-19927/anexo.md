@@ -1,0 +1,3 @@
+Tribunal Constitucional
+Proyecto de ley que modifica el Código Penal, el Código de Procedimiento Penal y el Código Procesal Penal en materia de delitos de pornografía infantil
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control respecto del artículo 9º, y por sentencia de 18 de diciembre de 2003, dictada en los autos Rol Nº 399, lo declaró constitucional. Santiago, diciembre 22 de 2003.- Rafael Larraín Cruz, Secretario.
