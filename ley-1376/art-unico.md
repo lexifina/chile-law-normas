@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los importantes servicios prestados al pais, durante cuarenta años, por don Guillermo Eldred, en calidad de Cónsul Jeneral de Chile en Australia, concédese a su viuda, por una sola vez, la cantidad de cuatro mil quinientos pesos.
