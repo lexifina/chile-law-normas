@@ -1,0 +1,1 @@
+Deróganse las resoluciones exentas Nºs. 37/91 y 28/92, que establecen el porcentaje de coincidencia entre trazado troncal y el conjunto de trazados denominados variantes para la Segunda Región, Antofagasta.
