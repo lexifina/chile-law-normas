@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Mientras no se dicten y entren en vigencia las nuevas disposiciones legales sobre el contrato de los trabajadores marítimos, continuarán en vigor las normas del párrafo IX del título II y las del título V del libro I del Código del Trabajo y las demás disposiciones de ese Código o de otras leyes aplicables a estos trabajadores.
