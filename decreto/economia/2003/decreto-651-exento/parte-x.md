@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Amigos de Arellano", que podrá usar también el nombre "O.N.G. "Amigos de Arellano", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 311, con fecha 26 de diciembre de 2002 y la escritura pública de fecha 29 de mayo de 2003, otorgados en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
