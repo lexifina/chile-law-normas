@@ -1,0 +1,1 @@
+Apruébanse los acuerdos N° 458 y 459 del Honorable Directorio de la Línea Aérea Nacional-Chile, adoptado en sesión N° 45 del 25 de Septiembre de 1972, que fijaron el régimen de gratificaciones de sus empleados y el régimen de remuneraciones de su personal.
