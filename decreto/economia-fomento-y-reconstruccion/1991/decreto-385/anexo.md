@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División Jurídica
+Cursa con alcance decreto Nº385, de 1991, del Ministerio de Economía, Fomento y Reconstrucción
+Núm. 26.657.- Santiago, 6 de Noviembre de 1991.- La Contraloría General ha dado curso regular al documento de la suma, mediante el cual se otorga una ampliación de la zona de concesión definitiva de servicio público de distribución de energía eléctrica a la sociedad que indica, pero cumple con hacer presente que, según se desprende de los antecedentes adjuntos, los planos del Instituto Geográfico Militar de las zonas de Mulchén y San Carlos de Purén, a que entre otros se hace referencia en su artículo 3°, tienen los números 3730-7200 y 3730-7215, respectivamente, y no los que en su texto se señalan. Con el alcance que antecede, se ha tomado razón del acto administrativo individualizado en el epígrafe. Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Economía Fomento y Reconstrucción Presente.
