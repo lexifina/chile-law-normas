@@ -1,0 +1,2 @@
+Art. 4º. Se entenderá por casco antiguo de la ciudad, el sector central ubicado dentro del cierre perimetral limitado por las calles y lugares aludidos en la letra a).
+En cuanto a lo que se entienda por vía Troncal y vía Colectora-Distribuidora, se estará a su significado legal establecido en el artículo 5º del D.S. Nº 83 de 1986 de Subsecretaría de Transportes, Ministerio de Transportes y Telecomunicaciones.
