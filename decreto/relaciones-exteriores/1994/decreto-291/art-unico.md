@@ -1,0 +1,1 @@
+Artículo único: Apruébanse el Acuerdo para la Protección y Fomento Recíproco de las Inversiones y su Protocolo Anexo, suscritos el 2 de octubre de 1991 entre el Gobierno de la República de Chile y el Reino de España; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
