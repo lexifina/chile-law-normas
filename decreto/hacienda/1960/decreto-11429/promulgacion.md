@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- JORGE ALESSANDRI RODRIGUEZ.- Eduardo Figueroa, Ministro de Hacienda.- Ernesto Pinto.
