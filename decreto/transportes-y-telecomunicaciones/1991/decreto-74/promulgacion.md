@@ -1,0 +1,2 @@
+Anótese, comuníquese rectifíquese, tómese razón y publíquese en el Diario Oficial.- PATRICIO AYLWIN AZOCAR, Presidente de la República de Chile.- Víctor Germán Correa Díaz, Ministro de Transportes y Telecomunicaciones.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Roberto Pliscoff Vásquez, Subsecretario de Telecomunicaciones.
