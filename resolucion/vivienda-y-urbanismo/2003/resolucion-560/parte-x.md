@@ -1,0 +1,2 @@
+1º.- Compleméntase la resolución Nº423 (V. y U.), de 30 de abril de 2003, que declaró Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción a la "Sociedad Laboratorio de Suelos y Hormigones Limitada", "Controlab Limitada", en el área de Mecánica de Suelos, en el sentido de agregar la especialidad de "Estructuras".
+2º.- Se deja establecido que las demás menciones de la resolución Nº423 (V. y U.), de 30 de abril de 2003, se mantienen plenamente vigentes.
