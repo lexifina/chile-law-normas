@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica a la corporación denominada "Gota de Leche de San Carlos", con domicilio en la ciudad de San Carlos, provincia de Ñuble, Octava Región del Bío-Bío, concedida por decreto supremo N° 3.447, del Ministerio de Justicia, de fecha 28 de Diciembre de 1934.
+2.- Los bienes de la entidad disuelta pasarán al Estado, con la obligación de emplearlo en objetos análogos a los de dicha institución.
+3.- El Ministerio de Tierras y Colonización se hará cargo de los bienes y el patrimonio de la citada corporación, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que el Presidente de la República los destine en conformidad al artículo 561, del Código Civil.
