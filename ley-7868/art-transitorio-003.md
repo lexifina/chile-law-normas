@@ -1,0 +1,1 @@
+Artículo 3.o Facúltase al Presidente de la República para refundir en un solo texto las disposiciones de esta ley y las del D. F. L. N.o 254, de 20 de Mayo de 1931. Al hacerlo, indicará los nuevos derechos que corresponden conforme a la presente ley".
