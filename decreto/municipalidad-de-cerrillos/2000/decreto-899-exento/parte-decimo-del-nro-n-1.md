@@ -1,0 +1,1 @@
+Artículo décimo: Cumplidas efectivamente la totalidad de las jornadas de trabajo por las que se concede la conmutación el tribunal adoptará las medidas necesarias para dar por cumplida la sanción, informando a los organismos competentes cuando así fuere
