@@ -1,0 +1,1 @@
+Artículo segundo: La Hora Oficial que se establece en el artículo anterior, no se afectará por el adelanto anual de 60 minutos que dispone el decreto supremo N° 1.489, del Ministerio del Interior, de 1970.
