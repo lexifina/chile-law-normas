@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.- Ricardo García Rodríguez, Ministro de Relaciones Exteriores.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Manuel Concha Martínez, Brigadier General, Ministro de Economía, Fomento y Reconstrucción.- Hernán Buchi Buc, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
