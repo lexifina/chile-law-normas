@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la cantidad de cuarenta i cuatro mil libras esterlinas (L 44,000) en la adquisicion de cañones de repuesto destinados a los buques de la Armada.
