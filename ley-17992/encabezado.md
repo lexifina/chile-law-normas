@@ -1,0 +1,4 @@
+Ley núm. 17,992
+INTERPRETA, MODIFICA Y COMPLEMENTA LAS DISPOSICIONES QUE SEÑALA DEL DECRETO LEY N° 3.648, DE 1981, Y MODIFICA ARTICULOS DEL CODIGO ORGANICO DE TRIBUNALES
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
