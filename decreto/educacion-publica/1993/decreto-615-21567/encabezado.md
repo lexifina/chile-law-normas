@@ -1,0 +1,6 @@
+DENOMINA COMO INDICA ESTABLECIMIENTOS EDUCACIONALES DE LA COMUNA DE REQUINOA
+Núm. 615 exento.- Santiago, 16 de Noviembre de 1993.-
+Considerando:
+Que, los nombres propuestos para denominar diversas escuelas de la Comuna de Requínoa corresponden a personas que se destacaron por desempeñar sus funciones o realizaron las acciones que les fueron encomendadas con dedicación y entusiasmo, más allá del deber, poniendo en ello lo mejor de sí mismos y, en muchas oportunidades, pensando y queriendo lo mejor para los otros que para ellos mismos;
+Que, todos ellos constituyen vidas ejemplares que servirán de guía y norte a los estudiantes de las escuelas que llevarán sus nombres; y
+Visto: Lo dispuesto en el decreto ley N° 736, de 1974; decretos supremos de Educación N°s. 1.673, de 1979; 10.274, de 1981; 632, de 1983; 760, de 1986 y 406, de 1992; resolución N° 55, de 1992 de la Contraloría General de la República; acuerdo de sesión de 20 de septiembre de 1993 de la Comisión a que se refiere el decreto ley N° 736, de 1974; ordinarios N°s. 1.847 y 2.021, ambos de 1993 del Secretario Regional Ministerial de Educación de la VI Región del Libertador General Bernardo O'Higgins; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
