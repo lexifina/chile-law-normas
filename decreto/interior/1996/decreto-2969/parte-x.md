@@ -1,0 +1,2 @@
+1) Incorpóranse las regiones Sexta Libertador General B. O'Higgins y Séptima, del Maule, a las localidades afectas al régimen de jornada continua de trabajo para los órganos y servicios públicos que integran la Administración Civil del Estado, con sujeción a lo dispuesto en el decreto N° 1.897 de 1965, del Ministerio del Interior, sus aclaraciones y modificaciones.
+2) De la misma manera, incorpóranse a ese régimen de jornada continua las provincias de San Felipe y Los Andes, Quinta Región de Valparaíso, y de Ñuble, Octava Región del Bío Bío.
