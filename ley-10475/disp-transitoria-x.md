@@ -1,0 +1,1 @@
+Art. ... No obstante lo dispuesto en el artículo 35, la Caja otorgará pensiones de viudez, orfandad y cuota mortuoria a los beneficiarios de los imponenetes fallecidos con posterioridad al 8 de septiembre de 1952.
