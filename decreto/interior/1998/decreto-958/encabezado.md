@@ -1,0 +1,8 @@
+DISPONE ENVIO DE AYUDA QUE ESPECIFICA A LA REPUBLICA DE BOLIVIA PARA APOYO EN LA ATENCION DE CATASTROFE QUE SEÑALA. AUTORIZA COMISIONES DE SERVICIO DE PERSONAS QUE INDICA
+Santiago, 26 de mayo de 1998.- Hoy se decretó lo que sigue:
+Núm. 958.- Teniendo presente:
+Que la República de Bolivia ha sido seriamente afectada por el terremoto que el día 22 de mayo último asoló a una amplia zona de su territorio afectando gravemente a su población que ha resultado con gran parte de sus viviendas destruidas;
+Que el Gobierno de Chile, en su propio nombre y en el de su pueblo, tradicionalmente afectado por catástrofes similares, ha resuelto acudir en su auxilio como un acto humanitario de carácter internacional enviando elementos considerados como los más indispensables para atenuar las necesidades más apremiantes de la población afectada;
+Que la ayuda consistirá en especies de diversa naturaleza que se enviarán en dos vuelos de un avión Hércules C-130 de la Fuerza Aérea de Chile que saldrá los días 27 y 29 de mayo de 1997, estimándose su retorno para esos mismos días, correspondiendo a los Ministerios del Interior y de Relaciones Exteriores el financiamiento de la ayuda descrita, y
+Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; en los artículos 1º, 3º, letras g) e i), y 7º de la ley Nº 16.282, cuyo Título I, en su texto refundido, coordinado y sistematizado, fue fijado por el D.S. Nº 104, de 1977, del Ministerio del Interior, en el artículo 71 de la ley Nº 18.834, sobre Estatuto Administrativo y lo prevenido en el artículo 10 de la ley Nº 10.336, Orgánica de la Contraloría General de la República.
+D e c r e t o:
