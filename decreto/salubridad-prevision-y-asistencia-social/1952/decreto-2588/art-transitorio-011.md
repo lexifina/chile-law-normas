@@ -1,0 +1,1 @@
+Artículo 11.° Los años de servicios a que se refiere la letra b) del artículo 17.° de este reglamento gravitarán sobre la Caja y sobre el organismo auxiliar respectivo, en proporción a los años de afiliación efectiva del beneficiario en cada uno de ellos, con la sola excepción de lo que dispone el inciso 2.° del artículo 81.°.

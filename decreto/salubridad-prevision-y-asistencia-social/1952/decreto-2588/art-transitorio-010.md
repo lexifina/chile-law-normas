@@ -1,0 +1,1 @@
+Artículo 10.° Las imposiciones al Fondo de Retiro, correspondientes al mes de noviembre de 1952, podrán efectuarse sobre la remuneración imponible, limitada al máximo de seis sueldos vitales de la localidad respectiva.
