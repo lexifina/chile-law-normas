@@ -37,3 +37,8 @@ Alameda / Ruiz Tagle 1 vehículo
 (por Ruiz Tagle)
 Toro Mazote 2 Vehículos
 4. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
+4 bis.- En el período comprendido entre las 16:00 horas del 8 de febrero de 2004 y hasta el 29 de febrero de 2004, las pistas segregadas de la calzada sur de la Avenida Libertador Bernardo O'Higgins (Alameda), tendrán las siguientes características particulares:
+a) Se extenderán desde la Av. Vicuña Mackenna hasta la calle Las Achiras;
+b) No será aplicable el viraje a la derecha señalado en el Nº2 párrafo 6º del resuelvo;
+c) Los taxis en cualquiera de sus modalidades podrán circular por las pistas segregadas, pudiendo, en su caso, tomar y dejar pasajeros en los paraderos habilitados y;
+d) No se aplicará el numeral 3º del resuelvo.
