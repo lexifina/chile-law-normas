@@ -1,0 +1,2 @@
+1º.- Modifíquese la resolución Nº 134 de fecha 19 de mayo de 1999, en el Punto 4, Programas Privados de Vivienda Progresiva, Primera Etapa, Postulación Colectiva en el sentido que en la oferta 17 donde dice Puerto Aysén, como localidad, debe entenderse la comuna de Aysén.
+2º.- Déjase constancia que esta es la única modificación que sufre la referida resolución, conservando en todo lo restante su total e íntegra validez.
