@@ -1,0 +1,1 @@
+Artículo único: Deróganse los incisos cuarto y quinto del Nº 5 del artículo 63º del decreto Nº 78 de 1986, del Ministerio de Agricultura, modificados por el decreto Nº 166, de 1995, del mismo Ministerio.
