@@ -1,6 +1,6 @@
 # Ley 17.161: CREA EL COLEGIO DE BIBLIOTECARIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28806&idVersion=1969-07-10>
-- Date: 1969-07-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de julio de 1969 (1969-07-10); publicada en el Diario Oficial el 10 de julio de 1969, promulgada el 3 de julio de 1969)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28806&idVersion=1972-09-25>
+- Date: 1972-09-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de septiembre de 1972 (1972-09-25))
 - Text layer: html
 - Units: 32
