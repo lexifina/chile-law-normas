@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la presente Ordenanza a las direcciones, departamentos y oficinas municipales, archívese.- Luis Huberto Mora, Alcalde.- Flor María Muñoz Bigueras, Secretaria Municipal.
