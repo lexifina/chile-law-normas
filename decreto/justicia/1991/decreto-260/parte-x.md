@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Conductores de la Locomoción Colectiva San Cristóbal Curicó", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 1.105, de 27 de julio de 1990, y la escritura pública otorgada con fecha 1º de febrero de 1991, ambos ante el Notario Público de Curicó, don Rodrigo Domínguez Jara.
