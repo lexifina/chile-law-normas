@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a contar de esta fecha, a doña Paulina Eliana Veloso Valenzuela, RUT: N° 7.304.033-7, como Subdirectora del Servicio Nacional de la Mujer, SERNAM, grado 2 E.U.S. del Escalafón Directivo de dicho Servicio.
