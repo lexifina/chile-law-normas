@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Lago Ranco, Sector Ex Estación de Ferrocarriles, comuna de Lago Ranco, provincia de Valdivia, en conformidad a lo indicado en la ordenanza local y el Plano Código PRC-LRA-M01/001, a escala 1:1000, documento elaborado por la I. Municipalidad de Lago Ranco.

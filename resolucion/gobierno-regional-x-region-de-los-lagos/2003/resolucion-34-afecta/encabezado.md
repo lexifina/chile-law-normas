@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL LAGO RANCO,
+SECTOR EX-ESTACION FERROVIARIA
+Núm. 34 afecta.- Puerto Montt, 4 de julio de 2003.- Vistos:
+a) El decreto exento Nº 641 de 14/04/2003, de la I. Municipalidad de Lago Ranco, por el cual se aprueba la "Modificación Plan Regulador de Lago Ranco, sector Ex Estación Ferroviaria", en conformidad a lo indicado en la Modificación a la ordenanza local y el Plano Código PRC-LRA-M01/001, a escala 1:1000, confeccionado por la I. Municipalidad de Lago Ranco;
+b) La Res. Ex. Nº 443, de 07/05/03, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 05/05/03, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación al Plan Regulador Comunal de Lago Ranco Sector Ex Estación Ferroviaria;
+c) El certificado Nº 62, de 20/05/03 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 13, de 15/05/03, el Core aprobó la modificación al Plan Regulador Comunal de Lago Ranco, sector Ex Estación de Ferrocarriles;
+d) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V. y U.) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional, y en la Res. Nº 520 de 1996, de la Contraloría General de la República y el D.S. 1.219 del 26 de diciembre de 2001 de Interior, que me designa como Intendente Regional,
+R e s u e l v o:

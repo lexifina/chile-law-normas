@@ -1,0 +1,2 @@
+Artículo 2º. En todo lo no previsto expresamente por la presente Ordenanza, regirán las disposiciones de la Ley General de Urbanismo y Construcciones (D.F.L. 458 del Minvu-D.O. 13-4-76 y sus modificaciones posteriores), de la Ordenanza General de Urbanismo y Construcciones (D.S. 47 del Minvu D.O. 19-5-92) y sus modificaciones y demás disposiciones legales y reglamentarias vigentes sobre la materia.
+Límites Físicos del área del estudio " Modificación al Plan Regulador de Lago Ranco, sector Ex -Estación Ferroviaria".
