@@ -1,0 +1,1 @@
+Modifícase el decreto Nº 108, de fecha 11 de agosto de 1995, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido que: el destino del automóvil individualizado con la patente única NG-6534-7 es la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región.
