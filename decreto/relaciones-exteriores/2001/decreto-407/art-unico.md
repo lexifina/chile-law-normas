@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Conservación y Mantenimiento de las Instalaciones Técnicas de Hospitales", adoptado por cambio de notas de fechas 13 y 31 mayo de 1996; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
