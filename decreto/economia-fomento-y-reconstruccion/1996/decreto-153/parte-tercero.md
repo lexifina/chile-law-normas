@@ -1,1 +1,0 @@
-Artículo tercero: El presente decreto tendrá trámite extraordinario de urgencia, de conformidad con lo señalado en el inciso 7° del artículo 19 de la Ley N° 10.336, con el objeto de que las medidas en base a la legislación pesquera no pierdan su oportunidad.
