@@ -1,0 +1,1 @@
+Artículo vigésimo: La Subsecretaría emitirá las nuevas licencias de los postulantes aprobados, dentro de un plazo de 60 días, a contar de la fecha de recepción de los exámenes por ésta. Dicho plazo no será observado si, a la petición de terceros o de oficio, la Subsecretaría investigara un determinado proceso de exámenes.

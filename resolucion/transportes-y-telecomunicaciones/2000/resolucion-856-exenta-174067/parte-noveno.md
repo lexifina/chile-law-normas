@@ -1,0 +1,1 @@
+Artículo noveno: Sin perjuicio de lo anterior, los exámenes para optar a la clase Aspirante se tomarán dentro de los últimos 15 días de cada mes del año, en la Subsecretaría y en las Secretarías Regionales, según corresponda.

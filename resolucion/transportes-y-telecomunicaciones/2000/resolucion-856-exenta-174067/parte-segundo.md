@@ -1,0 +1,1 @@
+Artículo segundo: Los términos y expresiones técnicas empleados en esta norma y que no se definan en la misma, tendrán el significado que se les atribuye en el Reglamento o, en su defecto, en la normativa señalada en el artículo 2º del mismo.
