@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- Rabindranath Quinteros Lara, Intendente Regional, Presidente Consejo Regional.- Alberto Berndt Bahamondes, Secretario Ejecutivo, Consejo Regional.
