@@ -1,0 +1,3 @@
+Artículo único.- Abónase, por gracia, en la hoja de servicios del ex Médico 3º de Carabineros don Luis Eberhard Raurich, para todos los efectos legales, previsionales y reglamentarios, incluso trienios, el tiempo de 12 años 8 meses y 28 días servidos en la Empresa de los Ferrocarriles del Estado, asimilándosele, asimismo, al grado de Capitán de Sanidad de Carabineros.
+Otórgase, por gracia, a doña Rosa Escobar Román el derecho a reliquidar la pensión de montepío, de que disfruta en la actualidad, de acuerdo con lo dispuesto en el inciso anterior.
+El mayor gasto que implique la aplicación del presente decreto ley, se pagará con cargo al ítem de pensiones del Ministerio de Hacienda.
