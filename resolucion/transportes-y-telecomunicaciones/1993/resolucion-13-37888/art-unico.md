@@ -1,0 +1,1 @@
+Artículo único: Establécese que, a contar del 22 de Abril de 1993, se hará exigible en la VIII Región la obligatoriedad de portar en los vehículos de servicio público de locomoción colectiva interurbana el certificado de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros.
