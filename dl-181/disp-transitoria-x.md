@@ -1,0 +1,1 @@
+Artículo transitorio: Gozarán asimismo de las franquicias que otorga este decreto ley, las mercancías llegadas al país antes de su vigencia que se encuentren bajo potestad aduanera y siempre que cumplan con las demás exigencias establecidas en su artículo único.
