@@ -1,0 +1,1 @@
+Artículo primero: La Hora Oficial de Isla de Pascua y de la Isla Sala y Gómez, será la del meridiano ciento cinco grados Weste (105 W°), que corresponde al huso horario siete horas al Oeste de Greenwich (+ 7) y se denominará Hora Oficial de Chile Insular Occidental.
