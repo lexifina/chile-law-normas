@@ -1,0 +1,1 @@
+Desígnase al Abogado Señor Andrés Antonio Pinto Fraser, Rut No. 7.678.910-K, Grado 12° E.U., Nivel I, del Escalafón de Jefaturas B, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la I Región, en caso de ausencia o impedimento de la titular D. Sixta Patricia de la C. Ibarra Lizana.
