@@ -1,0 +1,1 @@
+Artículo 2º.- Las modificaciones del territorio jurisdiccional de las Cortes de Apelaciones de Valparaíso, San Miguel y Rancagua, dispuestas en el artículo 3º, no afectarán a las causas ingresadas a esas Cortes hasta la fecha de publicación de esta ley.".
