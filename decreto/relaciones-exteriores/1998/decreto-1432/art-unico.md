@@ -1,0 +1,2 @@
+Artículo único.- Promúlgase el Acuerdo Complementario entre el Gobierno de la República de Chile y el Gobierno del Reino de Bélgica para el Financiamiento de la Segunda Fase de la Construcción de la Escuela Agrícola de Lipingue, suscrito el 5 de agosto de 1998; cúmplase y llévese a efecto como Ley y publíquese copia autorizada del texto del Acuerdo en el Diario Oficial.
+El expediente técnico y financiero del Acuerdo se publicará en la forma establecida en la ley Nº 18.158.
