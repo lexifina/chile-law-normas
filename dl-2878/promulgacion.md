@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.-
+AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- FERNANDO MATTHEI AUBEL, General del Aire, Comandante en Jefe de la Fuerza Aérea.- ARTURO TRONCOSO DAROCH, Vicealmirante, Comandante en Jefe de la Armada subrogante.- MARIO MAC KAY JARAQUEMADA, General Subdirector, General Director de Carabineros subrogante.- Pedro Larrondo Jara, Capitán de Navío (AB), Ministro de Hacienda subrogante.- José Luis Federici Rojas, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo para su conocimiento.- Saluda a Ud. (US).- Carlos Villegas Lorca, Subsecretario de Transportes subrogante.
