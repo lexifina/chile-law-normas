@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Contraloría Municipal, Inspección General, Area de Operaciones, Departamento de Rentas y Finanzas, Departamento Jurídico y pase a la Secretaría Municipal para su publicación en el Diario Oficial.- Carlos Bombal Otaegui, Alcalde de Santiago.- Luis Manríquez Reyes, Secretario Abogado Municipal.
