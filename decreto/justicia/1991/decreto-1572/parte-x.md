@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de Profesores Colegiados", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 28 de enero y 11 de octubre de 1991, otorgadas ante los Notarios Públicos de Copiapó, don Eduardo Cabrera Cortés y don Hernán Cañas Valdés, respectivamente.
