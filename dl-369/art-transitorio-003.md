@@ -1,1 +1,1 @@
-Artículo 3°.- Los fondos consultados en el ítem 05/02/01/023.002, del Presupuesto de la Nación del año 1974, serán puestos a disposición de la Oficina creada por el artículo 1° del presente decreto ley.
+ARTICULO 3° Los fondos consultados en el ítem 05/02/01/023.002, del Presupuesto de la Nación del año 1974, serán puestos a disposición de la Oficina creada por el artículo 1° del presente decreto ley.
