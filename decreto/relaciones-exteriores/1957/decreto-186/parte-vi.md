@@ -1,0 +1,3 @@
+ARTICULO VI
+Los pagos correspondientes al intercambio de mercaderías entre la República de Chile y la República Popular Federativa de Yugoeslavia y los gastos y pagos accesorios relativos al mismo, excepto los correspondientes a los productos señalados en el Artículo VII, se realizarán en dólares de los Estados Unidos de América de la cuenta de "clearing" que establece el Artículo IX, en las condiciones estipuladas en el presente Convenio y conforme a las disposiciones sobre cambios vigentes en cada país.
+Las cotizaciones de los productos que intercambien ambos países, así como los contratos y las facturas respectivas, se harán en dólares de los Estados Unidos de América.

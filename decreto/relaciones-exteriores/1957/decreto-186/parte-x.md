@@ -1,0 +1,3 @@
+ARTICULO X
+El Banco Central de Chile y el Banco Nacional de la República Popular Federativa de Yugoeslavia podrán admitir, de común acuerdo y cuando lo estimen necesario, que la Cuenta arroje un saldo a favor o en contra de cualquiera de ellos, por un monto que convendrán ambos Institutos, y que no excederá de 300.000 dólares de los Estados Unidos de América.
+En caso de que el mencionado saldo llegue a sobrepasar el descubierto convenido, el Instituto acreedor podrá exigir del Instituto deudor la cancelación del exceso sobre dicho descubierto, dentro de un plazo de treinta días, en dólares de los Estados Unidos de América de libre disponibilidad, o de alguna otra manera que ambos convengan.
