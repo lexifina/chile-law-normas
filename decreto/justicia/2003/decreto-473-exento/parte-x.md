@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Voluntariado de la Esperanza", la que podrá usar también el nombre "Voluntariado de la Esperanza" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de agosto de 2001 y 25 de octubre de 2002, otorgadas en las Notarías Públicas de Santiago, de don Patricio Raby Benavente, la primera y de don José Musalem Saffie, la segunda.
