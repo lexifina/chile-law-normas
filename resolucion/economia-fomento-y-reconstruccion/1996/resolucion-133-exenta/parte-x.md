@@ -1,1 +1,0 @@
-Por Resolución Exenta Nº 133 de fecha 11 de Diciembrede 1996, del Ministerio de Economía, Fomento y Reconstrucción, se ha rechazado el Recurso de Reclamación interpuesto por la empresa Pesquera Colomba S.A., Rut: 96.530.830-K en contra de las Resoluciones Nº 1.850 y 1.851, de la Subsecretaría de Pesca, ambas del año 1996.
