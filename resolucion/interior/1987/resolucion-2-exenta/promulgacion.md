@@ -1,0 +1,1 @@
+Anótese y publíquese.- Julio Bravo Valdés, Mayor General, Intendente de la Región de Tarapacá.- Hernán Sánchez Marre, Ministro I. Corte Apelaciones Iquique.- Hugo Carmona Romo, Contralor Regional Tarapacá.
