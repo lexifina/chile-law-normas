@@ -1,0 +1,1 @@
+Artículo séptimo.- La mantención y regulación de los equipos de combustión podrá ser realizada por cualquier persona especializada, que cuente con analizador instrumental de gases. Estos analizadores deberán encontrarse en perfecto estado, y deben cumplir con las condiciones de operación señaladas en el documento indicado en el artículo cuarto.
