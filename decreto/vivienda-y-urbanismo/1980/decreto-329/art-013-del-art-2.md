@@ -1,0 +1,1 @@
+ARTICULO 13º.- Para los efectos de la aplicación de las normas sobre uso de suelo del Plan Regulador de Viña del Mar, los edificios destinados a estacionamientos, se entenderán comprendidos en el uso de Equipamiento, salvo cuando la norma de la respectiva Zona determine el tipo de Equipamiento cuya localización se permite.

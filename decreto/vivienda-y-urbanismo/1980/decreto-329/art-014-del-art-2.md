@@ -1,0 +1,1 @@
+ARTICULO 14º.- En los edificios colectivos de viviendas, localizados en las Zonas C, H-1, H-4, H-5 y H-7, el Director de Obras Municipales exigirá un 15% de estacionamientos adicionales para visitantes, de conformidad con el artículo 480 de la Ordenanza General de Construcciones y Urbanización.

@@ -1,0 +1,1 @@
+ARTICULO 15º.- Los anchos de los antejardines que contempla esta Ordenanza, sólo podrán reducirse en atención a las características topográficas que presenta el terreno. En tal caso, la autorización escrita que otorgue el Director de Obras Municipales deberá fundamentarse en los antecedentes técnicos que justifiquen plenamente dicha autorización.
