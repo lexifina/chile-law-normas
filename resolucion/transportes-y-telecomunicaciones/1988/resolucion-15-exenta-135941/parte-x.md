@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 15 de fecha 09.03.88, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones XIa. Región se autoriza a Ramón Vargas Vargas para efectuar servicio de transporte escolar dentro del territorio nacional.
