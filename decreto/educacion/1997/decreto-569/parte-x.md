@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período legal de dos años, la designación del Coronel de Carabineros Sr. Patricio Marabolí Orellana, como representante de Carabineros de Chile, ante el H. Consejo de Calificación Cinematográfica.
