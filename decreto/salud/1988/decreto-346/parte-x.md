@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Pedro Alfonso Arias Aqueveque, RUN. 8.598.046-7, en el cargo de Secretario Ministerial de Salud de la Región de Los Lagos, grado 4° E.U., 40% de asignación de responsabilidad superior y 80% de asignación profesional, correlativo 165, en calidad de titular en el Ministerio de Salud a contar del 1º de Diciembre de 1988.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con la presente designación el Dr. Arias Aqueveque cesa en el contrato Profesional Universitario grado 5° E.U., que sirve en esta Secretaría de Estado, correlativo 555.
+4.- Cárguese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Ministerio de Salud.
