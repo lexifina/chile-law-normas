@@ -1,0 +1,1 @@
+Artículo único.- Desígnase a contar del 1 de marzo de 2004, por el período legal de tres años, al escritor don José Chapochnik Dimant, como representante de la Sociedad de Escritores de Chile ante el Consejo de Monumentos Nacionales.
