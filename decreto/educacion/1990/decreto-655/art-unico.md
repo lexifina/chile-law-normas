@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 07 de agosto de 1990, la renuncia de don Benjamín Stockins Fernández, a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Frontera.
