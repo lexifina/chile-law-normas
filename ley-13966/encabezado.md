@@ -1,0 +1,3 @@
+ESTABLECE QUE EL GRUPO ESCOLAR FORMADO POR LAS ESCUELAS N.os 1 Y 2, DE HOMBRES Y MUJERES, RESPECTIVAMENTE, DE LAUTARO, SE DENOMINARA "PEDRO AGUIRRE CERDA"
+El Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
