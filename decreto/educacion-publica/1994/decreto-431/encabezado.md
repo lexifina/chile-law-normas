@@ -1,0 +1,3 @@
+NOMBRA A DON EDUARDO MORALES SANTOS COMO RECTOR DE LA UNIVERSIDAD DE SANTIAGO DE CHILE
+Núm. 431.- Santiago, 8 de Agosto de 1994.- Visto: Lo dispuesto en el D.F.L. N° 149, de 1981, de Educación; Ley N° 19.305; Decreto Supremo de Educación N° 628 de 1990; lo dispuesto en los artículos 32 N° 12 y 35 de la Constitución Política del Estado; Carta de 20 de Julio de 1994, Presidente Junta Directiva Universidad de Santiago de Chile; Carta de 19 de Julio de 1994, Presidente Junta Electoral misma Universidad; Acta Junta Electoral de 18 de Julio de 1994, citada Universidad; y Acta de apertura y recuento de sufragios para elección de Rector de la Universidad de Santiago de Chile de 19 de Abril de 1994;
+Decreto:
