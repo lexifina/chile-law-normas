@@ -1,0 +1,1 @@
+Artículo 1º.- Se aplicará a la calificación del personal de empleados de la Judicatura del Trabajo lo dispuesto en el artículo 1º transitorio del decreto ley Nº 169, publicado el 6 de Diciembre de 1973.
