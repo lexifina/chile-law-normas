@@ -1,2 +1,2 @@
-Artículo 2.6.15. Un proyecto acogido a Conjunto Armónico podrá dividirse en partes, siempre que los predios resultantes de cada parte no sean inferiores a 2.500 m2 y que cada parte cumpla individualmente con las normas de esta Ordenanza.
+Artículo 2.6.15. Un proyecto acogido a Conjunto Armónico podrá dividirse en partes, siempre que los predios resultantes de cada parte no sean inferiores a 2.500 m2 y que cada parte cumpla individualmente con las normas de esta Ordenanza, sin perjuicio de lo dispuesto en el artículo 2.6.16.
 Asimismo, podrán aprobarse proyectos acogidos a Conjunto Armónico emplazados en 2 o más predios colindantes, siempre que cada uno de ellos cumpla las condiciones indicadas en el inciso anterior.
