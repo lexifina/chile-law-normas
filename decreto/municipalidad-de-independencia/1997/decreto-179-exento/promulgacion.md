@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese a las direcciones municipales que correspondan; publíquese en el Diario Oficial de la República y, hecho, archívese.- Antonio Garrido Mardones, Alcalde I. Municipalidad de Independencia.- Gustavo Reyes Rubio, Abogado, Secretario Municipal.
