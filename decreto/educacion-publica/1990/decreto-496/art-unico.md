@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por los señores Sergio Núñez Ramírez, Tomás P. Mac Hale Espinosa y Alfredo Droppelmann Crohare, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Playa Ancha de Ciencias de la Educación.
