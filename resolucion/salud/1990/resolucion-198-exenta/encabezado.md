@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION EXENTA No. 1.718, DE 1985
+Núm. 198 exenta, Santiago, 08 de Febrero de 1990.- Visto: lo solicitado por el Sr. Director del Fondo Nacional de Salud en su Ord, 2D/N° 5.617 de fecha 20 de Noviembre de 1989; la resolución exenta No. 1.718, de 19 de Diciembre de 1985, del Ministerio de Salud, que establece menciones de la certificación para credencial de salud e instrucciones para la incorporación de los datos que señala;
+Considerando: la conveniencia y necesidad de complementar y adecuar las menciones que actualmente se encuentran incorporadas en las certificaciones para Credencial de Salud con el objeto de verificar con mayor exactitud y certeza los datos del afiliado; así como la vigencia del referido documento y
+Teniendo presente: lo dispuesto en los artículos 4° del decreto ley No. 2.763, de 1979 6° del decreto supremo No. 395, de 1979, del Ministerio de Salud; en el artículo 32 de la ley No. 18.469, y en el artículo 13 del decreto supremo N°369, de 22 de Noviembre de 1985, de esta Secretaria de Estado, dicto la siguiente
+Resolución:
