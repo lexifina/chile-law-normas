@@ -1,6 +1,6 @@
 # Resolución 3347 EXENTA de 2004, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACION NACIONAL AL SEGUNDO LLAMADO 2004 DEL SISTEMA DE SUBSIDIO HABITACIONAL EN SUS CLASES REGULADAS POR EL TITULO I, SUBSIDIO GENERAL, TITULO II, SUBSIDIO DE INTERES TERRITORIAL; TITULO III, SUBSIDIO DE REHABILITACION PATRIMONIAL Y LLAMA A POSTULACION NACIONAL EXTRAORDINARIA DEL SISTEMA DE SUBSIDIO HABITACIONAL EN SU CLASE REGULADA POR EL TITULO I EN LA ALTERNATIVA DE POSTULACION COLECTIVA CON PROYECTOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA LLAMADO, TITULO Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=229168&idVersion=2004-08-17>
-- Date: 2004-08-17 (LeyChile (BCN), versión «Texto Original» vigente desde el 17 de agosto de 2004 (2004-08-17); publicada en el Diario Oficial el 17 de agosto de 2004, promulgada el 13 de agosto de 2004)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=229168&idVersion=2004-10-22>
+- Date: 2004-10-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de octubre de 2004 (2004-10-22))
 - Text layer: html
 - Units: full text (no article headings found)
