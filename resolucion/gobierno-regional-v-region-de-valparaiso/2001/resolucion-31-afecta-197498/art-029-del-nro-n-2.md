@@ -1,0 +1,2 @@
+Artículo 29º.- Concesiones Marítimas: Considerando que el área de Juan Fernández cuenta con un importante frente litoral, el Municipio deberá definir y desarrollar un Plan Seccional del Borde Costero; su desarrollo; su vigencia; límites; plazos; las condiciones especiales que deben requerirse por su especial emplazamiento; su impacto urbano y los detalles de su aplicación.
+Lo anterior sin perjuicio de las disposiciones específicas que sobre la materia se establecen en el presente instrumento.

@@ -1,0 +1,1 @@
+Artículo 39º.- El ancho de la vía o ancho entre líneas oficiales en toda la vialidad no estructurante existente en el área urbana, será el que actualmente tienen, salvo expresa indicación contenida en el cuadro del Art. 40 de la presente ordenanza.
