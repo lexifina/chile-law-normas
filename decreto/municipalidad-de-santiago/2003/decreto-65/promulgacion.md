@@ -1,0 +1,2 @@
+Anótese y transcríbase a la Administración Municipal, Dirección de Control, Dirección de Asesoría Jurídica, Direcciones de Areas, Dirección de Obras Municipales, a todas las Direcciones Municipales, jefatura de Zona Metropolitana de Carabineros, a todas las Comisarías de Carabineros de la comuna, ventanilla única, y pase a la Secretaría Municipal para su publicación en el Diario Oficial y para que proceda de acuerdo a lo dispuesto en el punto 2º del presente decreto.
+Joaquín Lavín Infante, Alcalde de Santiago.- Alfredo Egaña Respaldiza, Secretario Municipal.
