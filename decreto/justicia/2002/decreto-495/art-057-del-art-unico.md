@@ -1,0 +1,1 @@
+ARTICULO 57º: Defensores locales. Los defensores locales están sujetos a responsabilidad administrativa de acuerdo con las normas contenidas en la ley Nº 18.834, sobre Estatuto Administrativo, sin perjuicio de la responsabilidad civil y penal que pudiere afectarles.
