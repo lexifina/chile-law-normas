@@ -1,0 +1,1 @@
+Artículo 36º.- Las naves mayores deberán tener a lo menos un sistema de comunicación de emergencia, constituido por un equipo fijo o portátil, o por ambos, para comunicaciones bidireccionales entre puestos de control de emergencias, de reunión, de embarco y otros sectores de la nave.

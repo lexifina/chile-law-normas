@@ -1,0 +1,1 @@
+Artículo 26º.- En todo momento las embarcaciones de supervivencia deberán estar operativas, y deberán cumplirse las disposiciones respecto a su mantenimiento, inspecciones y servicios periódicos a que deben someterse.
