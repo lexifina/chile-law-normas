@@ -1,0 +1,1 @@
+Artículo 3°.- El Departamento, de acuerdo con sus posibilidades presupuestarias, otorgará a los afiliados y sus cargas familiares, bonificaciones de carácter médico, por los conceptos contenidos en el artículo 15 del Reglamento General.

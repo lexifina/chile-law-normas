@@ -1,0 +1,8 @@
+Artículo 6°.- El Departamento podrá otorgar préstamos no reajustables a sus afiliados, cuando sus recursos lo permitan, por las siguientes causales:
+a) Préstamos Médicos: Se otorgarán con la finalidad de complementar el pago, por parte de los afiliados y sus cargas familiares, de las prestaciones de salud a que alude el artículo 3° del presente reglamento;
+b) Préstamos de Auxilio: Se otorgarán con la finalidad de cubrir necesidades socioeconómicas apremiantes, calificadas por el Consejo Administrativo, que enfrente el afiliado o sus cargas familiares, y c) Préstamos Personales: Se otorgarán una vez al año con el objeto de propender al mejoramiento de las condiciones familiares y, o de trabajo de los afiliados.
+Para solicitar un nuevo préstamo de auxilio o personal, será necesario haber reintegrado la totalidad del préstamo vigente por los mismos conceptos.
+Se exigirá una antigüedad de un año como afiliado del Departamento, para impetrar estos préstamos.
+Los montos máximos que se otorgarán por cada tipo de préstamo y los plazos de amortización de los mismos serán fijados anualmente por el Consejo Administrativo del Departamento de acuerdo con sus disponibilidades presupuestarias.
+Los préstamos serán amortizados a partir del mes siguiente al de su otorgamiento y el interés que devengarán será anualmente determinado por el Consejo Administrativo del Departamento, de conformidad a las disposiciones contenidas en la ley N° 18.010.
+Para conceder un préstamo, el Departamento deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además será requisito indispensable la constitución de la garantía de dos codeudores solidarios que sean afiliados al Departamento.
