@@ -1,0 +1,1 @@
+"Artículo único. Se declara que la suma de $ 1.500.000 consultada en la letra a), número 3), del ítem 08|08|11 "para iniciar la construcción de la nueva Casa de Corrección de Mujeres de Valparaíso, en Playa Ancha", debe entenderse consultada en la letra b) del mismo ítem, cantidad que será puesta a disposición de la Superiora del referido establecimiento".
