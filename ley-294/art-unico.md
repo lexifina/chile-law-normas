@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al sarjento-mayor de Ejército don Manuel Moore, para los efectos de su retiro, el abono de seis meses i cinco dias que estuvo separado del Ejército, desde el 12 de mayo hasta el 7 de noviembre de 1884.
