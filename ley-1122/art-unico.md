@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al Cuerpo de Bomberos de Taltal el permiso requerido por el art. 556 del Código Civil para que pueda conservar, hasta por treinta años, la posesion del bien raiz en que está instalado su cuartel en dicho puerto.
