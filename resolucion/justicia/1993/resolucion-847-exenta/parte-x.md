@@ -1,0 +1,1 @@
+Créase, a contar del día 30 de junio de 1993, la Oficina de Registro Civil de Lo Barnechea, con jurisdicción sobre la circunscripción del mismo nombre, creada por Decreto Exento N° 428 de 1992, del Ministerio de Justicia, la que en esa fecha se separará de la circunscripción de Las Condes, a la que estaba anexada.
