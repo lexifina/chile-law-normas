@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, la renuncia presentada al cargo de Ministro de Economía, Fomento y Reconstrucción, Minería y Presidente de la Comisión Nacional de Energía, a don José de Gregorio Rebeco.
