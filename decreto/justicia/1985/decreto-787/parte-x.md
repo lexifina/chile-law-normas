@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Federación Chilena de Polo" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+2.516, de fecha 04 de junio de 1954, en los términos de que dan testimonio las escrituras públicas de fechas 10 de septiembre de 1984 y 27 de mayo y 01 de agosto de 1985, otorgados ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
