@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO Y DECLARA INTERNACIONAL A EXPOSICION DE SERVICIOS, EQUIPOS Y TECNOLOGIA PARA LA DEFENSA NAVAL, EXPONAVAL 2004
+Núm. 65 exento.- Santiago, 5 de febrero de 2004.- Vistos: la solicitud de la Sociedad Nacional de Agricultura, de 27 de enero de 2004, el oficio MDN (M) Ord. Nº1.000/412, de 3 de febrero de 2004 y lo dispuesto en la ley Nº11.534, en el decreto Nº159, de 1979, del Ministerio de Hacienda, en el decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº520 de 1996, de la Contraloría General de la República,
+Decreto:
