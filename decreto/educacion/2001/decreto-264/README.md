@@ -1,6 +1,6 @@
 # Decreto 264 de 2001, Ministerio de Educación: APRUEBA REGLAMENTO SOBRE ASIGNACION POR DESEMPEÑO EN CONDICIONES DIFICILES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=191415&idVersion=2001-11-10>
-- Date: 2001-11-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de noviembre de 2001 (2001-11-10); publicada en el Diario Oficial el 10 de noviembre de 2001, promulgada el 20 de septiembre de 2001)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=191415&idVersion=2003-12-12>
+- Date: 2003-12-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de diciembre de 2003 (2003-12-12))
 - Text layer: html
 - Units: 30
