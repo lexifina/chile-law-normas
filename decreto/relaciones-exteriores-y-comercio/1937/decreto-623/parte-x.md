@@ -1,0 +1,2 @@
+ARTICULO X
+Ambos Gobiernos convienen en fomentar el desarrollo de las empresas navieras nacionales que hagan servicio entre las dos naciones, en preferir los barcos de uno y otro país, siempre que, por insuficiencia de la marina mercante nacional, sea necesario recurrir a naves extranjeras para la movilización de sus productos en el cabotaje de su respectivo litoral y en otorgarse el tratamiento de la nación mas favorecida en todo aquello que relacione con la navegación y facilidades portuarias.
