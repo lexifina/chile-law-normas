@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación General de Pensionados de Huachipato", con domicilio en la provincia de Concepción, Octava Región del Bío- Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 06.01.86 y de 18 de marzo y 17 de junio de 1987, otorgadas ante los Notarios Públicos de Concepción, doña Alicia González Vega, suplente de doña María Eugenia Rivera González, la primera, y ante esta última, las restantes, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
