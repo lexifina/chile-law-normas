@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese y archívese.- Ricardo L. Salles González, Intendente Regional, Servicio Gobierno Regional "Magallanes y Antártica Chilena".- Juan Poblete Silva, Jefe Depto. Jurídico, Servicio Gobierno Regional.
