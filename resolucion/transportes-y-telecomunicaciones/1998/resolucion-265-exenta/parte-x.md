@@ -1,0 +1,1 @@
+Déjese sin efecto la resolución exenta Nº264/98, publicada en el Diario Oficial de fecha 9 de abril del presente año, en cuanto a la aplicación del estado de Alerta Ambiental, decretado para el día jueves 9 de abril del año en curso.
