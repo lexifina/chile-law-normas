@@ -1,0 +1,3 @@
+FIJA VALOR DE SERVICIOS POR EXAMENES Y RECONOCIMIENTO DE ESTUDIOS
+Núm. 315.- Santiago, 5 de Junio de 1987.- Considerando que el Ministerio de Educación Pública, de acuerdo con las disposiciones legales vigentes puede fijar anualmente el valor de los servicios por exámenes de validación de estudios, autorizaciones de exámenes de equivalencia de estudios para fines laborales y de reconocimiento de estudios realizados en el extranjero, y
+Visto: Lo dispuesto en el art. 47° de la Ley N° 18.591 de 1987, Decretos Supremos de Educación N° 7.158 de 14 de Octubre de 1981, y los art. 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
