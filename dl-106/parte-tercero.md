@@ -1,0 +1,1 @@
+Artículo tercero.- El nombramiento del señor Argomedo regirá desde el 22 de Septiembre de 1973, y los nombramientos de los señores Venegas y Millán, a contar desde la fecha de vigencia del presente decreto ley.
