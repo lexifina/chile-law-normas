@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Trabajo Niño, Levántate", que podrá usar la sigla "Corporación Niño, Levántate" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas de 31 de enero y 5 de abril de 1991, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur y don José Musalem Saffie, respectivamente.
