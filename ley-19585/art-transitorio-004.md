@@ -1,0 +1,2 @@
+Artículo 4º.- La guarda a que estuviere sujeto el hijo natural expirará por la entrada en vigencia de esta ley, cuando de acuerdo con ella el hijo debiere estar sujeto a patria potestad. El respectivo padre o madre entrará de pleno derecho en el ejercicio de la patria potestad que le corresponde.
+Las emancipaciones voluntarias realizadas en conformidad al anterior artículo 265 del Código Civil, conservarán el valor y los efectos que les atribuía el texto de esa disposición.
