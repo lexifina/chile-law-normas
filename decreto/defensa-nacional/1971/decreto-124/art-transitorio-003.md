@@ -1,1 +1,0 @@
-Art. 3º transitorio.- La Tasa Operacional y los derechos aeronáuticos por las concesiones para el año 1971; se pagarán desde la vigencia del presente decreto por los montos señalados en el presente Reglamento.
