@@ -1,0 +1,1 @@
+Tendrán el carácter de ingresos propios del Servicio de Impuestos Internos, los valores que este Organismo recaude por la prestación de servicios consistentes en el otorgamiento de duplicados y copias de Cédulas de Rol Unico Tributario, cuyo monto se fija, durante el año 1986, en la suma de $ 300.- por cada ejemplar solicitado.
