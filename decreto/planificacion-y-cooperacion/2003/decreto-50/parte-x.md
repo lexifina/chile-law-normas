@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de mayo de 2003, la renuncia voluntaria presentada por don Víctor Freddy Ponce Badilla (RUT. Nº 9.384.169-7), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región Metropolitana (Santiago).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
