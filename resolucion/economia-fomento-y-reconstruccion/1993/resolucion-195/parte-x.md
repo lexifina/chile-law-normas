@@ -1,0 +1,5 @@
+Por Resolución N° 195, de 23 de Marzo de 1993, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a don LUIS RICARDO TORRES ORREGO, R.U.T. N° 9.393.851-8, para iniciar activades pesqueras de transformación, en orden a instalar una planta en Avenida San Martín N° 290, Mejillones, II Región, en las líneas de proceso que se indican, para elaborar los siguientes recursos hidrobiológicos: Fresco-refrigerado; Almeja o taca, Almeja, Caracol locate, Cholga, Lapa, Macha, Navajuela, Pulpo, Jaiba, Erizo y Piure.
+La materia prima será adquirida a pescadores artesanales de Mejillones.
+El recurso pulpo deberá referirse a individuos mayores de un kilo de peso.
+El recurso Erizo deberá provenir de zonas no afectas a restricción, lo que se acreditará mediante guías de libre tránsito emitidas por el Servicio Nacional de Pesca.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
