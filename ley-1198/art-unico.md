@@ -1,0 +1,1 @@
+Artículo único.- El Congreso Nacional aprueba la Convencion para el trasporte de paquetes postales, ajustada en 6 de Diciembre de 1898, entre el Enviado Estraordinario i Ministro Plenipotenciario de Chile en Wáshington i el Administrador Jeneral de Correos de los Estados Unidos de América.
