@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Pinta-Pueblos", que podrá usar también el nombre "O.N.G. Pinta-Pueblos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº1.253, con fecha 8 de abril de 2004, en la Notaría Pública de Santiago, de don Cosme Fernando Gomila Gatica, y la escritura pública de fecha 11 de agosto de 2004, otorgada en la Notaría Pública de Santiago, de doña Antonieta Mendoza Escalas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
