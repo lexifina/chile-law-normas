@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asamblea de Iglesias Cristianas Pentecostal Incorporadas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los término de que da testimonio la escritura pública de fecha 28 de Julio de 1980 otorgada ante el Notario público de Santiago don Rubén Galecio Gómez.
