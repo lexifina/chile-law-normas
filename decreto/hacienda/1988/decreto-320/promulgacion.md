@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Hernán Büchi Buc, Ministro de Hacienda.- Jorge Veloso Bastías, General Inspector de Carabineros, Ministro de Bienes Nacionales.- Jorge Massa Armijo, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Dante Santoni Compiano, Teniente Coronel, Subsecretario de Hacienda.
