@@ -1,0 +1,2 @@
+Art. 43: La citación, tratándose de sesiones extraordinarias, se efectuará por el secretario a lo menos con 72 horas de anticipación especificando las materias de la convocatoria.
+En este caso, enviará la carta certificada a que se refiere el primer párrafo del artículo anterior y procurará con el mayor celo asegurar la asistencia e información de los consejeros por todos los medios idóneos que sean posibles.
