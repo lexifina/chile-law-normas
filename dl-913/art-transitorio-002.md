@@ -1,1 +1,1 @@
-Artículo 2° transitorio.- Los servicios señalados en el artículo 9° deberán proponer su reestructuración interna al Ministerio de Salud dentro del plazo que éste disponga, de acuerdo con las instrucciones generales impartidas por el Supremo Gobierno y por la Comisión Nacional de Reforma Administrativa, respecto a la organización del nivel central y regional del sector Salud.
+Artículo 2°.- Derogado.-
