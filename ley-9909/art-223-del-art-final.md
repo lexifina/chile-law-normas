@@ -1,0 +1,1 @@
+Artículo 223. La instalación para producir fuerza motriz podrá hacerse en el cauce principal o en un cauce de desvío, siempre que no se perjudique el régimen de las aguas y el buen funcionamiento de la bocatoma, saques y marcos del canal principal.

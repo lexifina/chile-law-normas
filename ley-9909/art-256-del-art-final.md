@@ -1,0 +1,1 @@
+Artículo 256. En lo demás, regirán para las acciones posesorias sobre aguas las disposiciones contenidas en los Títulos XIII y XIV del Libro II del Código Civil.

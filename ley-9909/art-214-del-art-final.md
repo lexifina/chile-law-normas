@@ -1,0 +1,1 @@
+Artículo 214. La servidumbre de camino de sirga es exclusiva para las necesidades de la navegación o flotación. No podrá emplearse en otros usos.

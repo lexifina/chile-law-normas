@@ -1,0 +1,1 @@
+Artículo 19. Los derechos de ejercicio permanente facultan para usar las aguas en la proporción que corresponda, aunque el caudal matriz no contenga la cantidad suficiente para abastecer en su integridad todos los derechos constituídos sobre ellas.

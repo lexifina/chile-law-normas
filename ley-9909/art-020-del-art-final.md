@@ -1,0 +1,1 @@
+Artículo 20. Los derechos de ejercicio eventual solamente dan derecho a usar el agua en las épocas en que el caudal matriz tenga un sobrante después de abastecidos los derechos de ejercicio permanente.

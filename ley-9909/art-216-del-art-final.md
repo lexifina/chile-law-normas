@@ -1,0 +1,1 @@
+Artículo 216. El dueño del predio riberano estará obligado a consentir que se depositen en las riberas las mercaderías descargadas y salvadas en caso de avería, naufragio u otras necesidades urgentes.
