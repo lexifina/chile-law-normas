@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Susana Sepúlveda, viuda del ayudante mayor de Ejército, don Marco Aurelio Gutiérrez, derecho a disfrutar de la pension de montepío militar correspondiente al empleo de ayudante mayor.
