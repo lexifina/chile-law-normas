@@ -1,6 +1,6 @@
 # Decreto 55 de 1986, Ministerio de Agricultura: CREA COMISION QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8356&idVersion=1986-07-21>
-- Date: 1986-07-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de julio de 1986 (1986-07-21); publicada en el Diario Oficial el 21 de julio de 1986, promulgada el 13 de junio de 1986)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8356&idVersion=1994-02-05>
+- Date: 1994-02-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de febrero de 1994 (1994-02-05))
 - Text layer: html
 - Units: 7
