@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1° del Decreto Exento de Educación No. 317 de 1985 que autoriza el funcionamiento del Centro de Formación Técnica Crownliet Ltda. de Santiago, en el sentido de modificar la razón social de la Sociedad Organizadora "Correa y Pulgar Limitada" por "Ricardo Correa Soto y Compañía Limitada" a contar del 27 de Marzo de 1986.
+Téngase presente para todos los efectos legales y administrativos.
