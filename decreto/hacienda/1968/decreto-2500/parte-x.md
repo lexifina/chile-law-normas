@@ -1,0 +1,3 @@
+Rectifícase el decreto de Hacienda Nº 2.033, de 26 de Octubre de 1968, publicado en el Diario Oficial de 28 de Noviembre del presente año, que aprueba el reglamento que determina las atribuciones que competen a la Superintendencia de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio, y al Departamento de Cooperativas de la Dirección de Industria y Comercio, respecto a las Cooperativas de Seguros, en la siguiente forma:
+a) Agregar en la letra a) del artículo 3º la conjunción "y" entre las expresiones "debiendo informar de ello al Departamento de Cooperativas" y "de colocación de seguros";
+b) Reemplazar en la primera parte del inciso segundo del artículo 8º la palabra "incurrir" por "ocurrir".
