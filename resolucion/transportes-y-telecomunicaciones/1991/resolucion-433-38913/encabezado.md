@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 433 exenta.- Santiago, mayo 7 de 1991.- Vistos y Considerando: el DFL. N° 10, de 1981, de Telecomunicaciones; el Decreto de Interior N° 1082, de 1971; la Resolución Exenta N° 586, de 1990, de esta entidad; el Acuerdo de Directorio N° 12/91 adoptado en Sesión N° 2 del 16 de Enero de 1990, que aprobó la emisión postal "Centenario Encíclica Rerum Novarum", la Resolución N° 1050, de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución N° 453, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
