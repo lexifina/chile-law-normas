@@ -1,0 +1,9 @@
+A R T I C U L O V I
+1.- La Conferencia estará compuesta por representantes de los Gobiernos Miembros y se reunirá en sesión ordinaria cada cinco años. No obstante, se podrá constituir en sesiones extraordinarias a solicitud de un Gobierno Miembro o del Bureau, sujeto a la aprobación de la mayoría de dichos Gobiernos.
+2.- La Conferencia será convocada por el Bureau con seis meses de anticipación por lo menos, y a la citación se incluirá una minuta provisional.
+3.- La Conferencia elegirá a su Presidente y Více Presidente.
+4.- Cada Gobierno Miembro tendrá derecho a un voto, sin embargo, para las elecciones a qué se refiere el párrafo b) del Artículo V, cada Gobierno Miembro tendrá derecho a un número mayor de votos, que será determinado por una escala establecida en base a los tonelajes de las flotas respectivas.
+5.- Las decisiones de la Conferencia serán tomadas por simple mayoría de votos de los Gobiernos Miembros representados en ella, salvo en los casos en que esta Convención determina otra cosa.
+Cuando la votación resulte en un empate, el Presidente de la Conferencia tendrá facultad para decidir. En caso de que haya que tomar decisiones que correspondan al repertorio de las resoluciones técnicas, la mayoría para su aprobación deberá, en cualquier caso, contar con los votos afirmativos de, por lo menos, un tercio de los Gobiernos Miembros.
+6.- En los intervalos entre sesiones de la Conferencia, el Bureau podrá consultar por correspondencia a los Gobiernos Miembros cualquier asunto concerniente al funcionamiento técnico de la Organización. El procedimiento de la votación se conformará, con lo que determina el párrafo 5 anterior, calculándose la mayoría en este caso, en base al total de los miembros de la organización.
+7.- La Conferencia constituirá sus propios Comités, incluyendo el de Finanzas a que se refiere el Artículo Vil que sigue.
