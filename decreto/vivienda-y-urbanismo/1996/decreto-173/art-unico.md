@@ -34,19 +34,22 @@ e) Nombre del arquitecto.
 f) Nombre del calculista.
 g) Nombre del inspector técnico, si lo hubiere.
 h) Nombre del revisor independiente, si lo hubiere; e
-i) Nombres de los profesionales proyectistas de instalaciones domiciliarias, urbanizaciones o de especialidades, según corresponda.
+i) Nombres de los profesionales proyectistas de
+instalaciones domiciliarias, urbanizaciones o de
+especialidades, según corresponda.
 Cuando las personas antes indicadas efectúen alguna anotación, éstas deberán quedar debidamente firmadas, fechadas y plenamente individualizado el nombre de la persona que las realiza, quien deberá quedarse con una copia de respaldo. La segunda copia quedará en poder del propietario y el original del Libro de Obras se entregará a la Dirección de Obras Municipales al momento de la recepción definitiva total de las obras, para su archivo, junto con el expediente correspondiente y permitir su consulta por cualquier interesado.
 Si se requiere un nuevo tomo para continuar con las anotaciones en el Libro de Obras, cada tomo deberá numerarse en forma correlativa.
 Si en el transcurso de la obra cambiare el propietario o alguno de los profesionales competentes, se deberá dejar constancia en el Libro de Obras, sin perjuicio de cumplir con el procedimiento que contempla el artículo 5.1.23. de esta Ordenanza.
 Artículo 1.2.8. El inspector técnico será responsable de fiscalizar que las obras se ejecuten conforme a las normas de construcción aplicables en la materia y al permiso de construcción aprobado.
 Podrán ser inspectores técnicos las personas naturales o jurídicas que presten el servicio de fiscalización aludido en el inciso anterior, ejercido por o con profesionales competentes, según el caso, independientes del constructor.
 Con todo, los inspectores técnicos serán subsidiariamente responsables con el constructor de la obra.
-Artículo 1.2.9. El constructor o las empresas y los profesionales distintos del constructor contratados por el propietario serán responsables de adoptar, durante el transcurso de la obra, medidas de gestión y control de calidad para que ella se ejecute conforme a las normas de la Ley General de Urbanismo y Construcciones y de la presente Ordenanza, y se ajuste a los planos y especificaciones del respectivo proyecto. Asimismo, una vez que la obra está terminada, dichos profesionales serán responsables de informar al Director de Obras Municipales respectivo, de las medidas de gestión y control de calidad adoptadas y certificar que éstas se han cumplido.
+Artículo 1.2.9. El constructor o las empresas y los profesionales distintos del constructor contratados por el propietario serán responsables de adoptar, durante el transcurso de la obra, medidas de gestión y control de calidad para que ella se ejecute conforme a las normas de la Ley General de Urbanismo y Construcciones y de la presente Ordenanza, y se ajuste a los planos y especificaciones del respectivo proyecto. Asimismo, una vez que la obra está terminada, dichos profesionales serán responsables de informar al DirectoR de Obras Municipales respectivo, de las medidas de gestión y control de calidad adoptadas y certificar que éstas se han cumplido.
 Las personas jurídicas que presten el servicio de gestión y control mencionado en el inciso anterior, deberán realizarlo a través de profesionales competentes y serán solidariamente responsables con el constructor a cargo de la obra.
 Artículo 1.2.10. Sólo podrán ser proyectistas y constructores de las obras de urbanización, instalaciones domiciliarias y demás especialidades respecto de las obras que regula la Ley General de Urbanismo y Construcciones, las personas que legalmente estén autorizadas para ello. Estos serán responsables respectivamente de sus correspondientes proyectos y obras y, cuando corresponda, deberán registrarlos, aprobarlos y/o recepcionarlos ante los servicios o instituciones respectivas.
 Artículo 1.2.11. Las personas jurídicas constituidas como empresas proyectistas o como empresas constructoras serán solidariamente responsables con el profesional competente que actúe por ellas como proyectista o constructor, respecto de los daños y perjuicios que ocasionaren.
 Artículo 1.2.12. La responsabilidad civil a que se refieren los artículos precedentes de este capítulo, tratándose de personas jurídicas que se hayan disuelto, se hará efectiva respecto de quienes eran sus representantes legales a la fecha de celebración del contrato.
-Artículo 1.2.13. Se entenderán incorporadas al contrato de compraventa, las condiciones ofrecidas en la publicidad vigentes al momento del cierre del negocio, promesa de compraventa o compraventa, según corresponda. De concurrir en un mismo caso las tres operaciones antes mencionadas lo dispuesto en este artículo se aplicará respecto de la primera de dichas operaciones.
+Artículo 1.2.13. Se entenderán incorporadas al contrato de compraventa, las condiciones ofrecidas en la publicidad vigentes al momento del cierre del negocio, promesa de compraventa o compraventa, según corresponda.
+De concurrir en un mismo caso las tres operaciones antes mencionadas lo dispuesto en este artículo se aplicará respecto de la primera de dichas operaciones.
 Toda publicidad se entenderá que es indefinida, salvo que se señalare su plazo de vigencia.".
 4.- Reemplázase el artículo 1.3.2. por el siguiente:
 Artículo 1.3.2. De conformidad con lo dispuesto en la Ley General de Urbanismo y Construcciones, se considerarán infracciones a las normas contenidas en la presente Ordenanza, y por lo tanto quedarán sujetas a multa, las siguientes acciones, entre otras:
@@ -80,14 +83,12 @@ Artículo 3.1.4. Para solicitar al Director de Obras Municipales la aprobación 
 1. Solicitud firmada por el propietario del terreno y el arquitecto proyectista, en la cual se incluirá una declaración jurada simple del propietario como titular del dominio.
 2. Original o copia autorizada ante Notario del certificado de avalúo fiscal vigente.
 3. Fotocopia del Certificado de Informaciones Previas, salvo que en la solicitud se indique su número y fecha.
-4. Plano en que se grafique la situación actual del predio, con sus respectivos roles, a una escala adecuada para su comprensión, indicando las medidas de cada uno de los deslindes con los vecinos.
-5. Plano del anteproyecto de loteo, a escala no menor de 1:1.000, suscrito por el propietario y el arquitecto, que deberá contener:
+4. Plano en que se grafique la situación actual del predio, con sus respectivos roles, a una escala adecuada para su comprensión, indicando las medidas de cada uno de los deslindes con los vecinos. 5. Plano del anteproyecto de loteo, a escala no menor de 1:1.000, suscrito por el propietario y el arquitecto, que deberá contener:
 a) Curvas de nivel cada 1 metro para pendientes promedio de hasta 25%, y cada 5 metros para pendientes superiores. Los planos deberán señalar los cursos naturales y canales de agua, líneas de tendido eléctrico y ductos de otras instalaciones que atraviesen o enfrenten el terreno.
 b) Numeración de los nuevos lotes con sus dimensiones respectivas.
 c) Trazados geométricos de las nuevas vías que sitúen sus ejes y establezcan sus anchos, y los empalmes con vías existentes, en que se deberán definir tanto los trazados en planta como los perfiles transversales.
 d) Graficación de los terrenos correspondientes a las cesiones para áreas verdes públicas y equipamiento, con sus dimensiones y superficies.
-e) Areas de restricción o de riesgos que afecten el terreno y sus respectivas obras de protección cuando corresponda.
-f) Cuadro de superficies de los lotes resultantes y porcentajes de distribución de las superficies correspondientes a cesiones gratuitas para áreas verdes, equipamiento y vialidad, a que alude el artículo 70 de la Ley General de Urbanismo y Construcciones.
+e) Areas de restricción o de riesgos que afecten el terreno y sus respectivas obras de protección cuando corresponda. f) Cuadro de superficies de los lotes resultantes y porcentajes de distribución de las superficies correspondientes a cesiones gratuitas para áreas verdes, equipamiento y vialidad, a que alude el artículo 70 de la Ley General de Urbanismo y Construcciones.
 g) Ubicación del terreno, a escala no inferior 1:5.000, con indicación de las vías y/o espacios públicos existentes en su proximidad y de otros elementos referenciales relevantes que faciliten su identificación.
 6. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, para la densidad propuesta, emitido por la empresa de servicios sanitarios correspondiente. De no existir empresa de servicios sanitarios en el área se deberá presentar un estudio de factibilidad de dotación de dichos servicios sanitarios.
 7. Medidas de prevención de riesgos provenientes de áreas colindantes y/o del mismo terreno, cuando el Director de Obras Municipales lo exija en el certificado de informaciones previas.
@@ -99,16 +100,18 @@ Asimismo, las postergaciones de permiso de loteo a que se refiere el artículo 1
 Artículo 3.1.5. El legajo de antecedentes anexo a la solicitud de permiso de loteo y de ejecución de obras de urbanización estará constituido por los siguientes documentos:
 1. Los antecedentes señalados en el artículo 3.1.4., con excepción de los correspondientes al número 5, o anteproyecto de loteo aprobado.
 2. Plano de loteo con las características del número 5 del artículo 3.1.4.
-3. Planos de los proyectos de urbanización, debidamente firmados por los profesionales competentes, correspondientes a redes de agua potable y alcantarillado de aguas servidas y aguas lluvia, cuando corresponda; redes de electrificación, alumbrado público, de gas, de telecomunicaciones, cuando corresponda; de pavimentación y sus obras complementarias; de las plantaciones y obras de ornato, y obras de defensa del terreno, cuando corresponda.
-Deberán adjuntarse sus memorias explicativas y sus especificaciones técnicas.
+3. Planos de los proyectos de urbanización, debidamente firmados por los profesionales competentes, correspondientes a redes de agua potable y alcantarillado de aguas servidas y aguas lluvia, cuando corresponda; redes de electrificación, alumbrado público, de gas, de telecomunicaciones, cuando corresponda; de pavimentación y sus obras complementarias; de las plantaciones y obras de ornato,
+y obras de defensa del terreno, cuando corresponda. Deberán adjuntarse sus memorias explicativas y sus especificaciones técnicas.
 10.- Reemplázase el artículo 3.1.8. por el siguiente:
 Artículo 3.1.8. El Director de Obras Municipales concederá el permiso respectivo una vez que haya comprobado que los antecedentes acompañados a la solicitud cumplen con las disposiciones contenidas en el instrumento de planificación territorial que corresponda, con la Ley General de Urbanismo y Construcciones y con la presente Ordenanza, previo pago de los derechos que procedan.
 Las solicitudes de permisos para las acciones a que se refiere el presente Capítulo, deberán ser resueltas por los Directores de Obras Municipales dentro de un plazo de 30 días, contados desde la presentación de la solicitud. Dicho plazo se reducirá a 15 días si a la solicitud se acompaña informe favorable de un revisor independiente.
+11.- Sustitúyese el artículo 3.4.1. por el siguiente:.
 Artículo 3.4.1. Terminadas todas las obras que contempla un permiso de ejecución de obras de urbanización o parte de él que pueda habilitarse independientemente, se solicitará su recepción definitiva total o parcial al Director de Obras Municipales. Para estos efectos, el urbanizador deberá presentar los planos aprobados por los Servicios competentes, y los siguientes antecedentes, según sea el caso:
 1. Solicitud de recepción definitiva total o parcial de las obras de urbanización, firmada por el urbanizador de los terrenos y el arquitecto proyectista del loteo.
 2. Certificado de ejecución de la pavimentación y sus obras complementarias, emitido por el Servicio Regional de Vivienda y Urbanización (SERVIU) o por el Departamento de Pavimentación de la Municipalidad de Santiago, según corresponda.
 3. Certificado de ejecución de las redes y obras complementarias de agua potable y alcantarillado de aguas servidas y aguas lluvia cuando corresponda, emitido por la respectiva empresa de servicio público sanitario que corresponda.
-4. Certificado de ejecución de las redes y obras complementarias de electrificación y alumbrado público, emitido por la empresa de servicio público de distribución de energía eléctrica que corresponda.
+4. Certificado de ejecución de las redes y obras
+complementarias de electrificación y alumbrado público, emitido por la empresa de servicio público de distribución de energía eléctrica que corresponda.
 5. Certificado de ejecución de las redes de gas y sus obras complementarias, emitido por la empresa de servicio público de gas, cuando proceda.
 6. Certificado de ejecución de las redes de telecomunicaciones y sus obras complementarias, emitido por la empresa concesionaria de servicio público de telecomunicaciones que corresponda, cuando proceda.
 7. Planos y certificados de ejecución de las obras complementarias de urbanización, emitidos por las instituciones competentes, cuando se trate de modificaciones de los cursos de agua o de las redes de alta tensión, entre otras.
@@ -149,7 +152,8 @@ h) Frente predial mínimo.
 i) Densidades.
 j) Cierros.
 k) Exigencias de estacionamientos.
-l) Zonas de restricción y de riesgo, contempladas en el Plan Regulador.
+l) Zonas de restricción y de riesgo, contempladas en el Plan
+Regulador.
 m) Exigencias de plantaciones y obras de ornato.
 En las comunas que no estén afectas a normas previstas por los instrumentos de planificación territorial en sus niveles comunal, intercomunal o regional, en su caso, el Certificado de Informaciones Previas deberá dejar constancia de dicha situación, indicando que en tales casos se aplican las normas urbanísticas de la presente Ordenanza, sin perjuicio de informar lo relativo a los números 1, 2, 3 y 4 precedentes.
 16.- Reemplázase el artículo 5.1.5. por el siguiente:
@@ -188,8 +192,7 @@ c) Planta general de todos los pisos, con indicación del destino de los diferen
 d) Elevaciones.
 e) Cortes verticales principales; y
 f) Planta de cubiertas.
-7. Memoria de cálculo de superficies edificadas, en base a lo dispuesto en el artículo 5.1.11. de la presente Ordenanza.
-8. Planos de estructura en duplicado y cálculos de estabilidad de la construcción, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
+7. Memoria de cálculo de superficies edificadas, en base a lo dispuesto en el artículo 5.1.11. de la presente Ordenanza. 8. Planos de estructura en duplicado y cálculos de estabilidad de la construcción, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
 9. Especificaciones técnicas que incluyan todas las partidas contempladas en el proyecto.
 10. Plano de cierro definitivo, cuando corresponda.
 11. Medidas de control y de gestión de calidad.
@@ -217,8 +220,7 @@ Los planos de estructura que se acompañarán al pliego de cálculos contendrán
 1. Plantas de fundaciones y de cada piso o grupo de pisos iguales, a escala 1:100 ó 1:50.
 2. Secciones generales indispensables para definir las diversas partes de la estructura a escala 1:100 ó 1:50.
 3. Detalles de construcción de fundaciones, losas, vigas, ensambles, perfiles y otros que sean necesarios para la buena ejecución de la obra, a escala 1:10, 1:20 ó 1:50, según sea conveniente para la claridad de los planos.
-4. Detalles de juntas de dilatación o separación entre cuerpos.
-En el caso de adición de elementos que impliquen aumento de carga, se justificará por el cálculo la estabilidad de las partes afectadas. Lo mismo se hará en el caso de modificación de la estructura resistente, o de su rigidez, debiendo, además, justificarse la estabilidad del conjunto.
+4. Detalles de juntas de dilatación o separación entre cuerpos. En el caso de adición de elementos que impliquen aumento de carga, se justificará por el cálculo la estabilidad de las partes afectadas. Lo mismo se hará en el caso de modificación de la estructura resistente, o de su rigidez, debiendo, además, justificarse la estabilidad del conjunto.
 No será necesario presentar cálculos de estabilidad de los edificios de las clases C, D, E y F, siempre que se cumpla con lo dispuesto en el Título 5 Capítulo 6 de la presente Ordenanza. Sin embargo, cuando se trate de edificios en que se reúna público como ser escuelas, hospitales, salas de espectáculos, lugares de culto, será obligatoria la presentación de los cálculos correspondientes.
 19.- Reemplázase el artículo 5.1.8. por el siguiente:
 Artículo 5.1.8. Todo anteproyecto y/o proyecto deberá ser firmado por el propietario y el o los proyectistas y por el profesional competente que se responsabiliza por el cálculo estructural, en su caso, indicándose la calidad en que actúan.
@@ -228,7 +230,7 @@ El constructor a cargo de la obra, y el inspector técnico, en su caso, deberán
 Artículo 5.1.11. La superficie edificada total y el coeficiente de constructibilidad aplicables a los proyectos y construcciones se determinarán de acuerdo al cálculo señalado en los números siguientes:
 1. La superficie edificada total comprenderá la suma de las siguientes superficies parciales:
 a) El 100% de la superficie construida de cada piso, planta o nivel, cubierta y lateralmente cerrada en forma total incluyendo todos sus elementos o partes. En este cálculo se considerarán también los subterráneos, pisos parcialmente enterrados, escaleras, cajas de ascensores y ductos.
-b) El 50% de la superficie cubierta y lateralmente abierta por un lado; o abierta por dos lados que se enfrentan; o abierta por lados convergentes a un pilar; o lateralmente abierta por dos o más lados con uno o más soportes o apoyos siempre que su profundidad no sea superior al frente abierto.
+b) El 50% de la superficie cubierta y lateralmente abierta por un lado; o abierta por dos lados que se enfrentan; o abierta por lados convergentes a un pilar; o lateralmente abierta por dos o más lados con uno o más soportes o apoyossiempre que su profundidad no sea superior al frente abierto.
 En el caso de espacios habitables interiores cubiertos de doble altura o mayores se computará su superficie edificada una sola vez considerando el recinto conformado entre el pavimento y la cubierta.
 En el caso de muros exteriores inclinados la superficie edificada se determinará por el área definida en un plano paralelo al piso trazado a la altura de 1,60 m. sobre él.
 En el caso de cuerpos salientes, se computará la superficie horizontal de ellos si su altura libre interior es igual o superior a 1,60 m.
@@ -264,8 +266,7 @@ Artículo 5.1.25. El Director de Obras Municipales paralizará la ejecución de 
 1. Si la obra no tuviere un constructor autorizado que haya suscrito el proyecto, de acuerdo a lo dispuesto en el artículo 5.1.8.
 2. Si no se diere cumplimiento a lo dispuesto en el artículo 5.1.19. inciso segundo.
 3. Si se comprobare que no se ha dado cumplimiento a lo dispuesto en el artículo 5.1.23. en el evento de producirse un cambio de profesionales competentes o de propietario durante la ejecución de una obra.
-4. En los casos de riesgos no cubiertos, tales como si la obra se estuviere ejecutando sin un profesional responsable a su cargo, o si se comprobare por la Dirección de Obras Municipales que no se han adoptado medidas de seguridad y existiere peligro de daños a terceros.
-28.- Reemplázase el artículo 5.2.1. por el siguiente:
+4. En los casos de riesgos no cubiertos, tales como si la obra se estuviere ejecutando sin un profesional responsable a su cargo, o si se comprobare por la Direcciónde Obras Municipales que no se han adoptado medidas de seguridad y existiere peligro de daños a terceros. 28.- Reemplázase el artículo 5.2.1. por el siguiente:
 Artículo 5.2.1. Corresponde a la Dirección de Obras Municipales fiscalizar toda construcción que se ejecute dentro del territorio de su jurisdicción y comprobar el destino que se dé a los edificios y a sus distintas dependencias.
 29.- Reemplázase el artículo 5.2.3. por el siguiente:
 Artículo 5.2.3. Los funcionarios municipales, el revisor independiente y el inspector técnico tendrán libre acceso a las obras con el fin de verificar el cumplimiento de las disposiciones anteriores.
@@ -279,11 +280,9 @@ Artículo 5.2.6. No podrá solicitarse la recepción definitiva de una obra sino
 No podrá solicitarse ni efectuarse recepción definitiva alguna de una obra en sectores urbanos, si no estuviere recibida la urbanización del barrio o población en que estuviere ubicada.
 Junto con la solicitud en que se pida la recepción definitiva, se acompañará el legajo completo de antecedentes y los certificados de recepción de las instalaciones que hubiere, según se indica a continuación:
 1. Informe del constructor o de la empresa o profesional distinto del constructor, según corresponda, en que se detallen las medidas de gestión y de control de calidad adoptadas durante la obra y la certificación de su cumplimiento.
-2. Certificado de instalaciones de agua potable y desagües, emitido por la Empresa de Servicios Sanitarios regional que corresponda.
-3. Documentos a que se refieren los artículos 5.9.2. y 5.9.3., según se trate de instalaciones eléctricas interiores o instalaciones interiores de gas, respectivamente.
+2. Certificado de instalaciones de agua potable y desagües, emitido por la Empresa de Servicios Sanitarios regional que corresponda. 3. Documentos a que se refieren los artículos 5.9.2. y 5.9.3., según se trate de instalaciones eléctricas interiores o instalaciones interiores de gas, respectivamente.
 4. Aviso de instalación y planos correspondientes a las redes y elementos de telecomunicaciones, cuando proceda.
-5. Certificado de instalaciones de ascensores y montacargas, emitido por la autoridad que corresponda, y a falta de ella, por el instalador.
-6. Certificado de instalaciones de calefacción, agua caliente y aire acondicionado, emitido por la autoridad que corresponda, y a falta de ella, por el instalador.
+5. Certificado de instalaciones de ascensores y montacargas, emitido por la autoridad que corresponda, y a falta de ella, por el instalador. 6. Certificado de instalaciones de calefacción, agua caliente y aire acondicionado, emitido por la autoridad que corresponda, y a falta de ella, por el instalador.
 7. Certificados de ensaye de los hormigones empleados en la obra, de acuerdo con las normas oficiales.
 Además, deberá acompañarse una declaración en el sentido de si ha habido o no cambios en el proyecto aprobado. Si los hubiere habido, deberán adjuntarse, además, los respectivos documentos actualizados en los que incidan las modificaciones introducidas.
 El Director de Obras Municipales, para cursar la recepción definitiva, deberá verificar la reposición de los pavimentos y obras de ornato ubicados en el espacio público que enfrenta el predio, existentes con anterioridad al otorgamiento del permiso.
