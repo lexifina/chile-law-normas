@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto la autorización otorgada a los vehículos de Petrox S.A., para circular de acuerdo a las disposiciones del decreto ley 799, concedida en virtud del decreto exento Nº 52, de fecha 4 de octubre de 1996, del Ministerio de Minería.
