@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo B-64 Luis Cruz Martínez", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 41, con fecha 19 de Diciembre de 1984, ante el Notario Público de Santiago, don Sergio Carmona Barrales.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
