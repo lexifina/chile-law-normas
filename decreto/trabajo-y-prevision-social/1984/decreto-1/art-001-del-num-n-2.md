@@ -1,0 +1,2 @@
+Artículo 1º.- El Servicio de Bienestar de la Caja de Previsión de Empleados Particulares, en adelante "El Servicio", tiene por finalidad proporcionar a sus afiliados y cargas por las cuales perciben asignación familiar, en la medida que sus recursos lo permitan, asistencia médica, económica y social de acuerdo con las disposiciones del presente Reglamento.
+Su representación legal, judicial y extrajudicial corresponderá al Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares.

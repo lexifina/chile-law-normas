@@ -1,0 +1,1 @@
+Artículo 36º.- Se deja expresa constancia que las menciones que en el presente Reglamento se hacen al Gerente de Administración y Finanzas, al Jefe del Servicio de Bienestar, a los Agentes Zonales y a los Agentes Locales, deben entenderse referidas a las personas que desempeñan las funciones de tales, en virtud de lo dispuesto en las resoluciones dictadas al efecto.
