@@ -1,0 +1,4 @@
+FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA POSTULAR AL PRIMER LLAMADO 1992 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL Y AL LLAMADO A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA (LLAMADO 1-92); DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE; Y SU FORMA DE PRESENTACION
+Santiago, 31 de Marzo de 1992.- Hoy se resolvió lo que sigue:
+Núm. 922 exenta.- Visto: El D.S. N° 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, en especial lo dispuesto en los artículos 32, 33 y 35 número 3 y en su Título III; la resolución exenta N° 3.500, de fecha 6 de diciembre de 1991, publicada en el Diario Oficial del 7 de diciembre de 1991, modificada por resolución exenta N° 3.798, de fecha 27 de diciembre de 1991, publicada en el Diario Oficial del 30 de diciembre de 1991, dicto la siguiente
+Resolución:
