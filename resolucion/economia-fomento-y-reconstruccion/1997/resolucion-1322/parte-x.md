@@ -1,1 +1,0 @@
-Por Resolución Nº 1.322, de 14 de octubre de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a PESQUERA CONFISH S.A., para continuar desarrollando actividades pesqueras extractivas autorizadas a Pesquera Mantagua S.A., por Resoluciones Nº 654, de 1995 y Nº 573, de 1997, ambas de esta Subsecretaría.
