@@ -1,0 +1,1 @@
+Artículo 17°.- Todas las patentes otorgadas antes del 15 de Abril de 1968, serán reclasificadas a contar del segundo semestre de 1968, por una sola vez y dentro de las categorías y normas señaladas en el artículo 140.

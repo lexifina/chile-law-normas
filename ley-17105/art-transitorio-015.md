@@ -1,0 +1,2 @@
+Artículo 15°.- Los elaboradores de vinos a que hace referencia el artículo 4° de esta Ley deberán programar su acción de manera que, una vez transcurridos tres años desde el 15 de Abril de 1968, la totalidad del vino que se expenda al comercio minorista o al consumidor, sea envasado en envases susceptibles de ser sellados, como botellas, garrafas, damajuanas o chuicos.
+Además, después de cinco años contados desde la misma fecha, la totalidad de la comercialización de vinos al por mayor debe hacerse en envases de un contenido máximo de cinco litros.

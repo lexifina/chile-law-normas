@@ -1,0 +1,1 @@
+Artículo 14°.- El procedimiento especial señalado en el artículo 181 para la investigación de los delitos de manejar en estado de ebriedad causando lesiones menos graves o graves, o la muerte, comenzará a regir 60 días después del 15 de Abril de 1968.
