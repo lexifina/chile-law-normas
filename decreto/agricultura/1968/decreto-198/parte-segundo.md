@@ -1,0 +1,2 @@
+Segundo.- Declárase que los terrenos individualizados en el número anterior pasarán a formar parte de la Reserva denominada "Coyhaique", creada por decreto supremo número 1.155, de 13 de Mayo de 1948, del Ministerio de Tierras y Colonización.
+En consecuencia, los nuevos terrenos declarados Reserva Forestal quedarán, igualmente, de acuerdo con la ley, bajó la tuición y administración del Servicio Agrícola y Ganadero, facultades que ejercerá a través de su División Forestal.
