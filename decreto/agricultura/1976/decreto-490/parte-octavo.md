@@ -1,3 +1,1 @@
-Octavo: Toda infracción a las normas del presente decreto se sancionará por el Servicio Agrícola y Ganadero con una multa de hasta 3 sueldos vitales anuales de la Región Metropolitana.
-En caso de reincidencia dentro de dos años se aplicará la multa antes señalada. Asimismo, el Servicio Agrícola y Ganadero podrá disponer que los pies o individuos de la especie ilegalmente explotada, comercializada o transportada, o de sus productos, y de los medios o elementos que hubieren servido para efectuar la corta o explotación sean trasladados a sus depósitos o al lugar que el Director Ejecutivo designe.
-Las sanciones señaladas en el presente decreto se impondrán en conformidad al procedimiento establecido en los artículos 236 y siguientes de la ley Nº 16.640.
+Octavo: Las infracciones al presente decreto se sancionarán con las penas y conforme al procedimiento establecido en el decreto ley Nº 701, de 1974, y en sus reglamentos complementarios.
