@@ -1,0 +1,2 @@
+"Artículo único. Autorízase a la Caja Nacional de Empleados Públicos y Periodistas para que, por intermedio de la Subsección Imprenta de Obras, otorgue a la Sociedad Tipográfica de Valparaíso préstamos hipotecarios hasta por la cantidad de diez millones de pesos ($ 10.000.000), para la construcción y terminación de su sede social, ubicada en la calle Canciani de ese puerto.
+Para la contratación de los préstamos no regirán las disposiciones restrictivas de las leyes orgánicas y reglamentos de la referida institución."
