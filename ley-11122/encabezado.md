@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE LA COMUNA DE QUINTA DE TILCOCO PARA CONTRATAR UN EMPRESTITO EN LAS CONDICIONES Y POR LA SUMA QUE SEÑALA
+Por cuanto el H. Consejo Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
