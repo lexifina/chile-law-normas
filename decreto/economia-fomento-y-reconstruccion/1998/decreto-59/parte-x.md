@@ -1,17 +1,19 @@
 1. Apruébase las siguientes fórmulas tarifarias para obtener los precios unitarios y cargos fijos aplicables al suministro de agua potable y al servicio de alcantarillado de aguas servidas entregados por la Empresa de Servicios Sanitarios de Tarapacá S.A.:
-1.1. Cargo fijo mensual por agua potable ($/mes): CFAP CFAP = CF1 x AE x IN1
-1.2. Cargo fijo mensual por alcantarillado ($/mes): CFAL CFAL = CF2 x AE x IN2
+1.1. SUPRIMIDO
+1.2. SUPRIMIDO
 1.3. Cargo fijo mensual por cliente ($/mes): CFCL CFCL = CF3 x IN3
 1.4. Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP CVAP = CV1 x IN4 + CV4 x IN7
 1.5. Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP CVAPP = CV2 x IN5 + CV5 x IN8
 1.6. Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2 CVAPP2 = CV3 x IN6 + CV6 x IN9
 1.7. Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL CVAL = CV7 x IN10 + CV8 x IN11
 La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores al 30 de junio de 1997, son los indicados a continuación, para los grupos de sistemas que se señalan:
-a.1) Grupo 1: Comprende los sistemas de Arica, Pica y La Huayca.
+a.1) Grupo 1: Comprende los sistemas de
+Arica, Pica y La Huayca.
 Variable Definición Valor
-CF1 Cargo fijo por arranque equivalente 383
-CF2 Cargo fijo por unión domiciliaria equivalente 212
-CF3 Cargo fijo por cliente 358
+CF1 Cargo fijo por arranque equivalente Eliminado
+CF2 Cargo fijo por unión domiciliaria
+equivalente Eliminado
+CF3 Cargo fijo por cliente 346
 CV1 Cargo variable por producción de agua
 potable en período no punta 228,04
 CV2 Cargo variable por producción de agua
@@ -19,21 +21,22 @@ potable en período punta 254,13
 CV3 Cargo variable de sobreconsumo por produc-
 ción de agua potable en período punta 424,55
 CV4 Cargo variable por distribución de agua
-potable en período no punta 54,79
+potable en período no punta 72,37
 CV5 Cargo variable por distribución de agua
-potable en período punta 54,65
+potable en período punta 72,19
 CV6 Cargo variable de sobreconsumo por distribu-
-ción de agua potable en período punta 158,28
+ción de agua potable en período punta 209,08
 CV7 Cargo variable por recolección de aguas
-servidas 64,69
+servidas 75,06
 CV8 Cargo variable por disposición de aguas
 servidas 26,05
-a.2) Grupo 2: Comprende los sistemas de Iquique, Huara, Pisagua,
-La Tirana y Pozo Almonte.
+a.2) Grupo 2: Comprende los sistemas de
+Iquique, Huara, Pisagua, La Tirana y Pozo Almonte.
 Variable Definición Valor
-CF1 Cargo fijo por arranque equivalente 369
-CF2 Cargo fijo por unión domiciliaria equivalente 209
-CF3 Cargo fijo por cliente 332
+CF1 Cargo fijo por arranque equivalente Eliminado
+CF2 Cargo fijo por unión
+domiciliaria equivalente Eliminado
+CF3 Cargo fijo por cliente 346
 CV1 Cargo variable por producción de agua
 potable en período no punta 400,13
 CV2 Cargo variable por producción de agua
@@ -41,20 +44,21 @@ potable en período punta 382,02
 CV3 Cargo variable de sobreconsumo por produc-
 ción de agua potable en período punta 957,10
 CV4 Cargo variable por distribución de agua
-potable en período no punta 43,40
+potable en período no punta 58,05
 CV5 Cargo variable por distribución de agua
-potable en período punta 43,13
+potable en período punta 57,09
 CV6 Cargo variable de sobreconsumo por distribu-
-ción de agua potable en período punta 140,49
+ción de agua potable en período punta 187,92
 CV7 Cargo variable por recolección de aguas
-servidas 45,22
+servidas 54,49
 CV8 Cargo variable por disposición de aguas
 servidas 35,04
 a.3) Grupo 3: Comprende el sistema de Matilla.
 Variable Definición Valor
-CF1 Cargo fijo por arranque equivalente 896
-CF2 Cargo fijo por unión domiciliaria equivalente 275
-CF3 Cargo fijo por cliente 606
+CF1 Cargo fijo por arranque equivalente Eliminado
+CF2 Cargo fijo por unión domiciliaria
+equivalente Eliminado
+CF3 Cargo fijo por cliente 346
 CV1 Cargo variable por producción de agua
 potable en período no punta 80,00
 CV2 Cargo variable por producción de agua
@@ -62,13 +66,13 @@ potable en período punta 75,29
 CV3 Cargo variable de sobreconsumo por produc-
 ción de agua potable en período punta 141,88
 CV4 Cargo variable por distribución de agua
-potable en período no punta 6,71
+potable en período no punta 21,05
 CV5 Cargo variable por distribución de agua
-potable en período punta 6,62
+potable en período punta 20,77
 CV6 Cargo variable de sobreconsumo por distribu-
-ción de agua potable en período punta 19,96
+ción de agua potable en período punta 62,61
 CV7 Cargo variable por recolección de aguas
-servidas 9,36
+servidas 14,62
 CV8 Cargo variable por disposición de aguas
 servidas 0,00
 b) AE/UDE: Arranque Equivalente y Unión Domiciliaria Equivalente. Sus valores son los que se indican en el cuadro y están referidos al diámetro del arranque de agua potable:
@@ -91,85 +95,46 @@ Diámetro Arranques
 c) IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15, IN16 e IN17: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIRH + bi x IPMI + ci x IIPM
 donde :
-IIRH : Indice de Remuneraciones por Hora (Nominal),
-calculado como IRH/IRHo, en que IRH es el Indice
-General de Remuneraciones publicado por el INE e
-IRHo el correspondiente a mayo de 1997.
-IRHo = 168,13
-IPMI : Indice de Precios de Productos Importados calculado
-como PMI/PMIo, en que PMI es el Indice de Precios al
-por Mayor de Productos Importados publicado por el
-INE y PMIo el correspondiente a junio de 1997.
-PMIo = 126,39
-IIPM : Indice de Precios al por Mayor, calculado como
-IPM/IPMo, en que IPM es el Indice de Precios al por
-Mayor publicado por el INE y IPMo el correspondiente
-a junio de 1997.
+IIRH : Indice de Remuneraciones por Hora (Nominal), calculado como IRH/IRHo, en que IRH es el Indice General de Remuneraciones publicado por el INE e IRHo el correspondiente a mayo de 1997.
+IRHo = 168,13 IPMI : Indice de Precios de Productos Importados calculado como PMI/PMIo, en que PMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE y PMIo el correspondiente a junio de 1997.
+PMIo = 126,39 IIPM : Indice de Precios al por Mayor, calculado como IPM/IPMo, en que IPM es el Indice de Precios al por Mayor publicado por el INE y IPMo el correspondiente a junio de 1997.
 IPMo = 138,11.
 A continuación se indican los valores de ai, bi y ci para el respectivo INi:
 c.1) Grupo 1
-i ai bi ci
-1 0,55 0,00 0,45
-2 0,64 0,00 0,36
-3 0,73 0,00 0,27
-4 0,34 0,04 0,62
-5 0,35 0,04 0,61
-6 0,28 0,07 0,65
-7 0,21 0,09 0,70
-8 0,20 0,10 0,70
-9 0,20 0,10 0,70
-10 0,40 0,15 0,45
-11 0,35 0,04 0,61
-12 0,40 0,00 0,60
-13 0,70 0,20 0,10
-14 0,16 0,13 0,71
-15 0,19 0,11 0,70
-16 0,40 0,16 0,44
-17 0,23 0,12 0,65
+Polinomios de Indexación:
+INi = ai x IIRH + bi x IPMI + ci x IIPM
+Variable ai bi ci
+Asociada
+IN3 0,73 0,00 0,27
+IN7 0,29 0,07 0,64
+IN8 0,29 0,07 0,64
+IN9 0,29 0,07 0,64
+IN10 0,43 0,13 0,44
 c.2) Grupo 2
-i ai bi ci
-1 0,55 0,00 0,45
-2 0,64 0,00 0,36
-3 0,73 0,00 0,27
-4 0,13 0,06 0,81
-5 0,13 0,06 0,81
-6 0,14 0,06 0,80
-7 0,23 0,11 0,66
-8 0,23 0,11 0,66
-9 0,23 0,12 0,65
-10 0,40 0,15 0,45
-11 0,27 0,02 0,71
-12 0,40 0,00 0,60
-13 0,70 0,20 0,10
-14 0,14 0,07 0,79
-15 0,23 0,11 0,66
-16 0,41 0,15 0,44
-17 0,23 0,11 0,66
+Polinomios de Indexación:
+INi = ai x IIRH + bi x IPMI + ci x IIPM
+Variable ai bi ci
+Asociada
+IN3 0,73 0,00 0,27
+IN7 0,31 0,08 0,61
+IN8 0,31 0,08 0,61
+IN9 0,31 0,09 0,60
+IN10 0,44 0,12 0,44
 c.3) Grupo 3
-i ai bi ci
-1 0,53 0,00 0,47
-2 0,64 0,00 0,36
-3 0,73 0,00 0,27
-4 0,18 0,01 0,81
-5 0,17 0,01 0,82
-6 0,09 0,01 0,90
-7 0,27 0,08 0,65
-8 0,26 0,08 0,66
-9 0,22 0,08 0,70
-10 0,51 0,20 0,29
-11 0,44 0,38 0,18
-12 0,40 0,00 0,60
-13 0,70 0,20 0,10
-14 0,00 0,01 0,99
-15 0,19 0,09 0,72
-16 0,51 0,20 0,29
-17 0,00 0,00 1,00
+Polinomios de Indexación:
+INi = ai x IIRH + bi x IPMI + ci x IIPM
+Variable ai bi ci
+Asociada
+IN3 0,73 0,00 0,27
+IN7 0,45 0,03 0,52
+IN8 0,45 0,03 0,52
+IN9 0,43 0,03 0,54
+IN10 0,56 0,13 0,31
 2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
-2.1. Cargo fijo mensual por agua potable:
-Se cobrará CFAP pesos mensualmente por el servicio de agua potable, independientemente del consumo, incluso si no hubiere.
+2.1. SUPRIMIDO
 2.2. Cargo fijo mensual por alcantarillado:
 Se cobrará CFAL pesos mensualmente por el servicio de alcantarillado de aguas servidas, independientemente del consumo, incluso si no hubiere.
-Residuos Industriales Líquidos (Riles): Por cada control directo del efluente evacuado por las actividades económicas que se definen a continuación, el cargo CFAL se incrementará en los siguientes valores:
+Residuos Industriales Líquidos (RILES): Por cada control directo del efluente evacuado por las actividades económicas que se definen a continuación, D.O. 16.09.1999 el cargo CFCL se incrementará en los siguientes valores:
 - Para actividades económicas tipo 1, 2 y 3 86.357 pesos
 x IN2
 - Para actividades económicas tipo 4: 142.403
@@ -180,12 +145,12 @@ o hidrocarburos (petróleo) 149.238
 pesos x IN2
 El número máximo de controles anuales a cada actividad económica será determinado por la Superintendencia de Servicios Sanitarios a través de una resolución.
 La clasificación de las actividades económicas es la siguiente:
-Tipo 1 : Del rubro alimenticio
-Tipo 2 : Fertilizantes nitrogenados y fosforados
-Tipo 3 : Vidrio, Asbesto, Curtiembres, Plásticos y
+Tipo 1 : Del rubro alimenticio Tipo 2 : Fertilizantes nitrogenados y fosforados Tipo 3 : Vidrio, Asbesto, Curtiembres, Plásticos y
 Sintéticos, Vapor y Electricidad
-Tipo 4 : Metalmecánico, Fabricación de sustancias químicas,
-Refinerías e industrias derivadas del petróleo,
+Tipo 4 : Metalmecánico, Fabricación de sustancias
+químicas,
+Refinerías e industrias derivadas del
+petróleo,
 Papel, Acero y Textiles.
 2.3. Cargo fijo mensual por cliente:
 Se cobrará CFCL pesos mensualmente por cliente.
@@ -227,7 +192,15 @@ La aplicación de los factores TTk debe ser autorizada por la Superintendencia d
 2.7. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 53º del decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.8. La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua potable, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 54º del decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.9. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 55º del decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
-2.10.Los grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo, pagarán un cargo fijo correspondiente a CFAP pesos, considerando un arranque de agua potable igual a 100 mm. de diámetro.
+2.10.Los grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo, cuya fórmula tarifaria, valores y polinomios de indexación, en adelante serán los siguientes:
+a) Cargo fijo correspondiente a grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo ($/mes): CFGPR
+CFGPR = CF4 x IN1
+b) Valor de la variable incorporada en la fórmula tarifaria anterior, asociada al cargo fijo de grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo:
+Variable Grupo Tarifario Valor ($)
+CF4 Grupo Tarifario Nº 1 22.980
+CF4 Grupo Tarifario Nº 2 22.140
+CF4 Grupo Tarifario Nº 3 53.760
+pagarán un cargo fijo correspondiente a CFAP pesos, considerando un arranque de agua potable igual a 100 mm. de diámetro.
 Los grifos contra incendio, ubicados en la vía pública, de cargo de las municipalidades pagarán 1.080 x IN12 pesos por grifo.
 El índice IN12 corresponde al definido en el punto 1. de este decreto.
 2.11.En caso que la facturación se realice en períodos distintos de un mes, los cargos fijos descritos en el punto 1. de este decreto se ponderarán de acuerdo al número de meses y/o fracción contenidos en el período de facturación. De la misma forma, se ponderará el límite de consumo establecido en este decreto para efectos de la aplicación de los cargos por sobreconsumo de agua potable.
@@ -340,13 +313,15 @@ Grupo 3: 599
 6.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Tarapacá S.A. en la forma que establece el decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 7. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, exceptuándose los aportes de financiamiento reembolsables, se incrementarán en función de la tasa tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
-Tasa de Impuesto Factores
-Relevante Grupo 1 Grupo 2 Grupo 3
-0 1,000 1,000 1,000
-5 1,022 1,022 1,022
-10 1,046 1,047 1,046
-15 1,072 1,074 1,072
-20 y más 1,103 1,105 1,103
+Factor de Ajuste Unico por Impuesto para el cargo fijo por cliente (CF3)
+Tasa de Impuesto Factor de Impuesto
+Relevante Unico (Grupo 1 - Grupo 2 -
+Grupo 3)
+0 1,000
+5 1,022
+10 1,046
+15 1,073
+20 y más 1,104
 8. Los valores que resulten de la aplicación del presente decreto se modificarán de acuerdo a lo dispuesto en el artículo 11 del DFL Nº70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 5 de este decreto.
