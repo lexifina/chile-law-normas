@@ -1,0 +1,4 @@
+NOMINA DE ORGANISMOS PRIVADOS INSCRITOS PARA INTEGRAR EL COREDE IV REGION
+Núm 3.- La Serena, 21 de octubre de 1987.- Vistos Estos antecedentes, lo dispuesto en los artículos 3ro, 9°, 10° y 11° de la Ley No. 18.605, Orgánica Constitucional de los Consejos Regionales de Desarrollo; y
+Considerando: Que, mediante oficio No. 49, del 21 de octubre de 1987 el Conservador de Bienes Raíces y Archivero Judicial de La Serena, con asiento en esta ciudad don Raúl Parga Muñoz, ha puesto en conocimiento de esta Comisión, que con fecha 14 del mes en curso ha procedido a cerrar el Registro Público de Inscripciones para los Organismos Privados interesados en integrar el COREDE IV Región, y comunica la nómina de los Organismos Privados que acreditaron cumplir los requisitos legales y que en consecuencia fueron inscritos; se dicta la siguiente;
+Resolución:
