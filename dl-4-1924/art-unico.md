@@ -1,0 +1,1 @@
+Artículo único.- Estarán exentos del impuesto establecido en la 5ª categoría de la lei número 3,996, de 2 enero último, los sueldos públicos y privados, las pensiones, montepíos, salarios y jornales hasta la cantidad de cuatro mil ochocientos pesos ($ 4,800) al año.
