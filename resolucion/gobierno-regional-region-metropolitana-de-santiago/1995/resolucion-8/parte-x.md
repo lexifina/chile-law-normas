@@ -1,0 +1,1 @@
+1° Apruebase el Plan Regulador Comunal de Las Condes, constituido por la Memoria Explicativa, el Estudio de Factibilidad, la Ordenanza Local y los PRCLC-93 láminas N°s. 1, 2 y 3, planos que expresan gráficamente las disposiciones sobre Edificación, Usos de Suelo y Vialidad.
