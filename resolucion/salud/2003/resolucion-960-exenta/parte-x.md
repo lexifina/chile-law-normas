@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 769, de 21.08.2002, de este Ministerio de Salud, que aprueba el enriquecimiento del producto alimenticio "Cereal Crunch", solicitada por la empresa Nestlé Chile S.A., en el sentido de agregar en el listado de vitaminas, la vitamina B12, en una concentración de 0,26 mcg, por porción de consumo habitual, definida para este producto en 30 gramos.
