@@ -1,0 +1,2 @@
+Artículo tercero: Las asignaciones que se concedan por el presente decreto serán financiadas con recursos del Fondo Social y se imputarán al Item 05-30-01-25-37 del Presupuesto del Ministerio del Interior correspondiente al año 1996.
+La asignación de los recursos correspondientes, así como la institución o servicio que entregará este beneficio a los estudiantes favorecidos para el presente año, se ajustarán a lo dispuesto por la Resolución N° 146, de la Subsecretaría del Interior, de 11 de abril de 1996, en trámite.
