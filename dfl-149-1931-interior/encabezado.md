@@ -1,0 +1,1 @@
+Núm. 149.- Santiago, 6 de Mayo de 1931.- Visto lo informado por la Administración General de los Servicios de Agua Potable y Alcantarillado en Explotación, por oficio número 780, de 11 de Febrero de 1931, y en uso de las facultades extraordinarias que me confiere la ley número 4,945, de 6 de Febrero del presente año, Decreto:
