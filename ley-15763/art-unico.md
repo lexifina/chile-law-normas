@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, para todos los efectos legales y anótese en la hoja de servicios de doña Carmen Dahm Guiñez, cinco años, cinco meses y dieciséis días servidos como profesora ad-honorem en el Colegio "New English School", de Santiago, desde el 15 de Marzo de 1946 hasta el 31 de Agosto de 1951.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
