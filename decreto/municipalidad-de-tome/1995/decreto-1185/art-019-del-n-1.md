@@ -1,0 +1,1 @@
+Artículo 19°: Las infracciones a la presente Ordenanza serán denunciadas al Juzgado de Policía Local y sancionadas con multas de 1 a 5 U.T.M., o en la forma señalada en el artículo 102° de la Ley del Tránsito, en su caso.
