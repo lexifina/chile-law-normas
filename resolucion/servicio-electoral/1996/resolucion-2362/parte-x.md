@@ -1,2 +1,0 @@
-1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos de la entidad denominada partido "Nueva Alianza Popular", en formación.
-2.- Requiérase al señor Notario Público Titular de la Decimocuarta Notaría de Santiago don Osvaldo Pereira González, para que haga constar al margen de las escrituras de constitución y modificación del partido "Nueva Alianza Popular", en formación, de fechas 24 de octubre, 24 y 27 de noviembre de 1995, respectivamente, la caducidad declarada en el punto anterior.
