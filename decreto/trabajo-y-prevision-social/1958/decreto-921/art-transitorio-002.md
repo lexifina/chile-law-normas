@@ -1,0 +1,1 @@
+Artículo 2° Los obreros que se hayan retirado de la industria por despido o desahucio, tendrán derecho a que el Departamento les reliquide su indemnización de acuerdo al artículo 3°, que se encuentra contenido en el N° 1 del presente decreto, siempre que el despido o retiro se haya producido después del 1° de enero de 1964.
