@@ -1,0 +1,1 @@
+Anótese e infórmese al señor Intendente de la Octava Región del Bío Bío, a Contraloría Regional del Bío Bío, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales, a Carabineros de Chile y archívese.- Ulises Aedo Valdés, Alcalde (S).- Ricardo E. Soto Torres, Secretario Municipal.
