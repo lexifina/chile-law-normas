@@ -1,0 +1,7 @@
+PROMULGA EL ACUERDO CON RUMANIA, POR EL CUAL SE AUTORIZA A LOS FAMILIARES DEPENDIENTES DEL PERSONAL DIPLOMATICO, CONSULAR, ADMINISTRATIVO Y TECNICO DE LAS MISIONES DIPLOMATICAS Y CONSULARES DE AMBOS PAISES, PARA DESEMPEÑAR ACTIVIDADES REMUNERADAS EN EL ESTADO RECEPTOR, BENEFICIO QUE SE EXTIENDE A LOS FAMILIARES DEPENDIENTES DE NACIONALES CHILENOS O RUMANOS ACREDITADOS ANTE ORGANIZACIONES INTERNACIONALES CON SEDE EN CUALQUIERA DE LOS DOS PAISES
+Núm. 2.211.- Santiago, 6 de diciembre de 2000.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1), de la Constitución Política de la República.
+Considerando:
+Que por Cambio de Notas de fechas 15 y 16 de diciembre de 1999, efectuado en Bucarest, el Gobierno de la República de Chile y el Gobierno de Rumania, adoptaron el Acuerdo por el cual se autoriza a los familiares dependientes del personal diplomático, consular, administrativo y técnico de las Misiones Diplomáticas y Consulares de ambos países, para desempeñar actividades remuneradas en el Estado Receptor, beneficio que se extiende, igualmente, a los familiares dependientes de nacionales chilenos o rumanos acreditados ante Organizaciones Internacionales con sede en cualquiera de los dos países.
+Que dicho acuerdo fue aprobado por el Congreso Nacional, según consta en el oficio Nº 16.983, de 18 de octubre de 2000, del Honorable Senado.
+Que se dio cumplimiento a lo dispuesto en el párrafo segundo de la cláusula 10, del mencionado Acuerdo.
+D e c r e t o:
