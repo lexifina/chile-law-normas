@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a la Casa de Espósitos de Santiago cinco mil cuatrocientas sesenta i una una hectáreas de terreno de las que se han reservado en la subasta de tierras fiscales al norte de Cautin, entre el rio i el Quillen.
