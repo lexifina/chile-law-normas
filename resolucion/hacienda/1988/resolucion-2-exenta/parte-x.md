@@ -1,0 +1,1 @@
+Nómbrase, como Agente Oficial autorizado para la venta de boletos de Polla Chilena de Beneficencia, a doña María Eugenia Ponce de León Guillón, domiciliada en Cochrane No. 848, Valparaíso, Va. Región.
