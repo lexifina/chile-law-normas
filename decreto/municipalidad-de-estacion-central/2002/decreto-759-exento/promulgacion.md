@@ -1,0 +1,2 @@
+4º Anótese, comuníquese y transcríbase a Secretaría Municipal, Administrador Municipal, Control, Asesoría Jurídica, Administración y Finanzas, Tesorería, Secpla, Obras, Relaciones Públicas y pasen estos antecedentes al Concejo Municipal para conocimiento y fines procedentes.- Gustavo Hasbún Selume, Alcalde; Ricardo Ferrada Valenzuela, Secretario Municipal (S).
+Lo que transcribo a ustedes, para conocimiento y fines procedentes.- Les saluda, Ricardo Ferrada Valenzuela, Secretario Municipal (S).
