@@ -1,0 +1,1 @@
+Artículo único.- Se declara que el impuesto establecido por la lei número 3,482, de 4 de Febrero de 1919, debe pagarse hasta el 15 de Febrero del año 1921, en conformidad a las disposiciones de la citada lei.
