@@ -1,0 +1,8 @@
+DEJA SIN EFECTO DECRETO Nº 16, DE 2003
+Núm. 48.- Santiago, 11 de abril de 2003.- Vistos:
+Los antecedentes adjuntos; documento conductor Nº 60072.
+Considerando:
+Que, por medio de decreto Nº 16 de 2003, se complementaba Subrogancia del cargo de Subsecretaria de Bienes Nacionales.
+Que, por razones del Servicio, dicha subrogancia no se llevará a efecto en las condiciones previstas por este instrumento.
+Teniendo presente: Lo dispuesto en el artículo 75º, letra a) de la ley Nº 18.834, de 1989, Estatuto Administrativo; y el D.S. Nº 19, del Ministerio Secretaría General de la Presidencia.
+D e c r e t o:
