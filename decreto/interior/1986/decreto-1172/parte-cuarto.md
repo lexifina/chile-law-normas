@@ -1,0 +1,2 @@
+Artículo cuarto: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del estatuto del Club Deportivo "Educación", Unidad Vecinal N° 29, (ex-66), de la comuna de Cerro Navia, (ex-Pudahuel), aprobado por Decreto Supremo de Interior N° 083 de 1985, y publicado en el Diario Oficial N° 32.110 de 1985. Expediente 5709/84, Región Metropolitana.
+Inscríbase en los Registros correspondientes.
