@@ -1,0 +1,1 @@
+Declárase que las disposiciones contenidas en el decreto ley 514, de 1974, relativas a normas para proceder al pago de reajustes en contratos de obras públicas serán aplicables también a las obras de exclusivo carácter militar, regidas por la ley Nº 17.502.
