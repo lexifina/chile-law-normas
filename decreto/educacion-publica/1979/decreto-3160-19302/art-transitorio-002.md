@@ -1,0 +1,1 @@
+ARTICULO 2° TRANSITORIO Para los efectos de conferir el Premio Nacional de Educación correspondiente al año 1979, las propuestas a que se refiere el artículo 9° del decreto ley 681, de 1974, deberán formularse antes del 29 de noviembre del presente año, debiendo conferirse dicho premio el día 31 de diciembre de 1979.
