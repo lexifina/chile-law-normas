@@ -1,0 +1,1 @@
+Segundo.- Apruébase el plano de la Reserva Forestal "Lago Jeinemeni" que se encuentra acompañado entre los antecedentes de este decreto y archívese dicho plano bajo la sigla R. L. J. N° 99, en el Departamento Forestal, conjuntamente con los planos fronterizos V-9 y V-10, también acompañados.
