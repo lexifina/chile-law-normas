@@ -1,0 +1,1 @@
+Artículo quinto transitorio: Los jefes superiores de servicios donde se desempeñen Secretarios Regionales Ministeriales a la fecha de publicación en el Diario Oficial del presente decreto, deberán incorporarlos en un equipo y en los anexos del convenio de desempeño establecido para su institución para el año 2004, durante los 15 días siguientes a la fecha antes indicada.
