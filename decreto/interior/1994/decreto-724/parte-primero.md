@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar del 10 de mayo de 1994 las renuncias voluntarias de don Arturo Montes Rodríguez, doña Carmen Arthur Aránguiz, doña Elvira Bernal Fuenzalida y don Pablo Abadie Brochier, a sus cargos de Consejeros en el Consejo Central Beca Presidente de la República.
