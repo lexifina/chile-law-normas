@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de marzo de 2000, a don Mario Patricio González Astorga (5.840.117-K), como Director Administrativo grado 2º EUR en la Planta de la Presidencia de la República, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Además, percibirá la asignación de responsabilidad superior equivalente al 40% del sueldo base, en conformidad al artículo 6º del DL Nº 1.770, de 1977.
+3. Impútese el gasto correspondiente al ítem 21.01.001.00 del Presupuesto de la Presidencia de la República.
