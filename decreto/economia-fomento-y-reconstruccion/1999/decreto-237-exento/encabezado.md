@@ -1,8 +1,0 @@
-DEJA SIN EFECTO DECRETOS QUE SEÑALA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DE PROPIEDAD DE EMPRESA DE SERVICIOS SANITARIOS DE ANTOFAGASTA S.A. - ESSAN S.A.
-Núm. 237 exento.- Santiago, 28 de abril de 1999.- Vistos: artículos Nºs 1º, 2º y 3º del DL Nº 799 de 1974, modificado por el DFL Nº 12-2.345 de 1979; decreto Nº 654 de 1994 del Interior y sus modificaciones; circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la República; oficio Segpres (D. Ejec.) Nº 225 de 1994; oficio Nº 01731 del SAE y antecedentes que se acompañan.
-Considerando:
-Que, la Empresa de Servicios Sanitarios de Antofagasta S.A. -ESSAN S.A.- ha solicitado dejar sin efecto todos los decretos anteriores a éste, relacionados con la autorización para circular de los vehículos de su propiedad, en atención a que algunos de éstos han sido dados de baja y/o reasignados a nuevas Unidades de Trabajo.
-Que, por otra parte solicita autorización para circular en días sábado, domingo y festivos, de dos vehículos de su propiedad, exentos del uso del disco fiscal distintivo, por tratarse de vehículos destinados al traslado del Directorio de la Empresa y del Gerente General a actividades de gestión de ESSAN S.A.
-Que, además solicita autorización para circular en días sábado, domingo y festivos para el resto de su dotación vehicular, exento de la obligación de portar el disco fiscal distintivo, el cual será reemplazado por el logotipo de la Empresa ESSAN S.A.
-Que lo antes solicitado se fundamenta en el sentido de que estos vehículos operarán tanto en terreno como en actos relacionados directamente con gestiones propias de esta Empresa.
-D e c r e t o:
