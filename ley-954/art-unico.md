@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a doña Jertrúdis Valdivieso, viuda de Valdivieso, muerto en la batalla de Placilla, el goce de la pensión que señala el artículo 11 de la lei de 22 de Diciembre de 1881.
