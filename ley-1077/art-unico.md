@@ -1,0 +1,1 @@
+ARTICULO UNICO. Declárase, por gracia, que el teniente-coronel de Ejército don Emilio Contreras puede tramitar su espediente de invalidez en conformidad a las prescripciones de la lei de 22 de Diciembre de 1881.
