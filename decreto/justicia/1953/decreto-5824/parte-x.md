@@ -1,0 +1,3 @@
+1º Concédese personalidad jurídica a la "Asociación de Jubilados Ferroviarios de Quillota", con domicilio en Quillota.
+2º Apruébanse los estatutos por los cuales se ha de regir la citada Asociación, en los términos de que da testimonio la escritura pública otorgada ante el notario del departamento de Quillota don J. Raúl Saa Jiménez, con fecha trece de Mayo de mil novecientos cincuenta y tres, complementada por la escritura expedida ante el mismo notario, el nueve de Septiembre de mil novecientos cincuenta y tres.
+3º Declárase que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
