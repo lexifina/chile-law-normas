@@ -1,0 +1,2 @@
+Introdúcese la siguiente modificación al decreto supremo Nº 576, del ex Ministerio de Salud Pública y Previsión Social, de 1955, que aprobó el Reglamento para Operaciones de Crédito de la Sección Comercial de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado:
+Derógase en el artículo 10º, letra h), cuyo texto actual fue fijado por D.S. Nº 201 de este Ministerio, de fecha 9 de Julio de 1965, el inciso final que dice "Durante el presente año la Institución, destinará, con este objeto, la suma de Eº 350.000".
