@@ -1,0 +1,6 @@
+Por resolución No.499, de 9 de Abril de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad de Extracción, Cultivos, Procesamiento y Comercialización de Recursos Marinos Super Algas Maullín Limitada, R.U.T.
+No.79.822.620-7, domiciliada en la ciudad de Puerto Montt, para ampliar las actividades pesqueras, autorizadas por Resolución No.210, de 1990, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en Río Cariquilda, Comuna de Maullín, Provincia de Llanquihue, X Región, en una superficie de 14.400 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No.1992 y la Carta del Instituto Hidrográfico de la Armada No.702:
+Vértice: A Latitud: 41º 37' 23,08' S Longitud: 73º 35' 29,00" W
+Vértice: B Latitud: 41º 37' 23,08" S Longitud: 73º 35' 25,05" W
+Vértice: C Latitud: 41º 37' 28,00" S Longitud: 73º 35' 29,00" W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
