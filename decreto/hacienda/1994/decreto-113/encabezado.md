@@ -1,0 +1,2 @@
+DECLARA OFICIAL E INTERNACIONAL PRIMER ENCUENTRO EN SANTIAGO, DENOMINADO "SANTIAGO-FASHION"
+Núm. 113 exento.- Santiago, 4 de Agosto de 1994.- Visto: La solicitud del Presidente de la Asociación de Exportadores de Productos Manufacturados No Tradicionales, de fecha 1° de julio de 1994; y Teniendo presente: lo dipuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979; en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloria General de la República, Decreto:
