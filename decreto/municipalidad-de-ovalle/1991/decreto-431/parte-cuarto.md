@@ -1,0 +1,1 @@
+Cuarto: Las normas de la presente Ordenanza se aplicarán no sólo a los autores directos de los actos o hechos que originan el ruido, vibración o sonido molesto, sino también a los meros tenedores, poseedores o dueños del objeto con que se producen, y a los propietarios del inmueble de donde provienen, quienes serán solidariamente responsables de los daños que se causen.
