@@ -9,19 +9,20 @@ I a III Región 80°
 IV a IX Región y R.M. 70°
 X a XII Región 60°
 En cualquier caso, los edificios aislados de cinco o más pisos ubicados en zonas sin límite de altura, no podrán ocupar un volumen edificado superior al 90% del volumen teórico.
-Los distanciamientos mínimos en cada caso son los siguientes:
-Altura de la Distancia mínima
+Los distanciamientos, medidos en cada una de las alturas de la edificación que se señalan en la siguiente tabla, consideradas separadamente, serán:
+Altura de la Distanciamiento
 Edificación
 Fachada con vano Fachada sin vano
 Hasta 3,5 m 3,0 m 1,4 m
 Sobre 3,5 m y hasta 7,0 m 3,0 m 2,5 m
 Sobre 7,0 m 4,0 m 4,0 m.
-En las fachadas en que existan tramos con vanos y otros sin vanos, en diferentes planos, las distancias al medianero se aplicarán a cada tramo por separado.
+En las fachadas en que existan tramos con vanos y otros sin vanos los distanciamientos se aplicarán a cada tramo por separado.
 Los vanos incorporados a techumbres o planos inclinados deberán cumplir con los distanciamientos indicados en la tabla anterior, salvo aquellos cuyo nivel inferior esté a más de 1,8 m de altura con respecto al piso que sirven.
-En casos de edificación aislada por sobre la edificación continua, para la aplicación de la tabla anterior, la altura de la edificación se medirá a partir de la altura máxima de la edificación continua.
+Sin perjuicio del cumplimiento de las rasantes, a las techumbres de viviendas unifamiliares les serán aplicables los distanciamientos sólo respecto de los vanos.
+En casos de edificación aislada por sobre la edificación continua, para la aplicación de la tabla anterior, la altura de la edificación se medirá a partir de la altura máxima permitida para la edificación continua en el Instrumento de Planificación Territorial.
 A las antenas con sus soportes y elementos rígidos no les serán aplicables las rasantes. Sin embargo deberán cumplir con un distanciamiento mínimo de un tercio de su altura total, salvo cuando estas estructuras se instalen sobre edificios de más de 5 pisos, en cuyo caso deberán cumplir con un distanciamiento de al menos un cuarto de su altura total. En todo caso, estos distanciamientos no serán exigidos para las antenas que se instalen adosadas a las fachadas de edificios existentes.
-Los distanciamientos a que se refiere el inciso anterior tendrán un mínimo de 4 m y la altura total de las torres porta antenas, en ambos casos, se medirá desde el suelo natural.
+Los distanciamientos a que se refiere el inciso anterior tendrán un mínimo de 4 m y la altura total de las torres porta antenas, en ambos casos, se medirá desde el suelo natural, siempre que no sobrepasen su altura total.
 Además del cumplimiento de los distanciamientos señalados, dichas antenas deberán cumplir las regulaciones sectoriales que establezca el Ministerio de Transportes y Telecomunicaciones o la Subsecretaría respectiva, en virtud de la ley Nº 18.168, Ley General de Telecomunicaciones. La persona natural o jurídica responsable de la operación de las antenas deberá dar cumplimiento a dichas regulaciones, especialmente en lo que se refiere a las edificaciones cercanas a la antena, sean éstas existentes o que se construyan con posterioridad a la instalación de la misma.
 Las instalaciones y equipos que sobrepasen la altura de 2 m, tales como salas de máquinas, estanques, chimeneas, ductos, equipos de climatización y paneles solares, ubicadas sobre el terreno o incorporadas a la edificación, deberán considerarse como fachadas sin vano y cumplir con los distanciamientos y rasantes exigidos en el presente artículo.
-Las salas de máquinas, chimeneas, estanques, miradores y similares elementos exteriores ubicados en la parte superior de los edificios podrán sobrepasar la altura de edificación máxima permitida, siempre que se encuentren contempladas en el proyecto aprobado, cumplan con las rasantes correspondientes y no ocupen más del 20% de la superficie de la última planta del edificio.
+Las salas de máquinas, chimeneas, estanques, miradores y similares elementos exteriores ubicados en la parte superior de los edificios podrán sobrepasar la altura de edificación máxima permitida, siempre que se encuentren contempladas en el proyecto aprobado, cumplan con las rasantes correspondientes y no ocupen más del 20% de la superficie de la última planta del edificio. El piso mecánico no se contabilizará para la altura máxima permitida siempre que se ubique en la parte superior de los edificios y se contemplen paramentos que impidan la visión de las instalaciones desde el exterior.
 Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las regiones I, II, XI y XII, los Planes Reguladores Comunales podrán disponer menores exigencias.
