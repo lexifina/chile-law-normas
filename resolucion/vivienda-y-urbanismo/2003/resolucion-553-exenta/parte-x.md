@@ -1,0 +1,1 @@
+Modifíquese la resolución exenta Nº 469 de 11.08.03 de esta Secretaría Ministerial, en orden a que los recursos disponibles del Octavo Llamado a subsidio habitacional Programa Habitacional Nueva Básica Título VIII DS 62 (V. y U.) 1984, 24.960 UF. Esta resolución se entenderá formar parte de la resolución que modifica.
