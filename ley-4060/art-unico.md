@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para que conceda el título, rango y perrogativas de Generales de Brigada, en retiro, a los Coroneles retirados, don Alejandro Gacitúa M., don Guillermo Chaparro y don Guillermo Arroyo, sin que esto importe innovación en la pensión de que disfrutan.
