@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las Modificaciones introducidas en los artículos 1º, 45º, 46º y 50º del Estatuto de Juntas de Vecinos "Paicaví", (ex Población Obreros Municipales) Unidad Vecinal C-1, Comuna de Villa Alemana. Aprobado por Decreto Supremo 1.562 de 1970, Diario Oficial 27.788 de 1970, Exp. 1553, y Región" Inscríbase en los registros correspondientes.
