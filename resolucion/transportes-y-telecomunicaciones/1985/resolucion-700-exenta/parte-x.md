@@ -1,0 +1,2 @@
+1° Modifícanse las Resoluciones No.s. 1557 de 1984 y 77, 100, 130, 131, 231, 407, 408, 421, 491, 493, 507, 509 y 560, todas de 1975, en el sentido que el requisito de antigüedad de los vehículos con que se efectúan los servicios internacionales de transporte terrestre de pasajeros, comenzará a regir a contar del 10 de enero de 1987.
+La restricción para que determinados vehículos individualizados en las resoluciones antes citadas, efectúen servicio hasta el 31 de diciembre de 1985, se entenderá prorrogada hasta el 31 de diciembre de 1986.
