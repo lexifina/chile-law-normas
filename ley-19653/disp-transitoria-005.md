@@ -1,0 +1,1 @@
+Quinta. El inciso segundo del nuevo artículo 4º de la ley Nº 18.575, contenido en el artículo 1º, Nº 3 de esta ley, se aplicará exclusivamente a los hechos acaecidos con posterioridad a la publicación de este cuerpo legal.
