@@ -1,0 +1,1 @@
+Cancélase la personalidad jurídica de la entidad denominada "Ropero Infantil del Hospital de Niños Doctor Luis Calvo Mackenna", concedida por Decreto Supremo Nº 1.246, de 14 de diciembre de 1983, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
