@@ -1,0 +1,1 @@
+Artículo 30°.- Todas las avenidas, calles y pasajes actualmente existentes tienen la calidad de Bienes Nacionales de Uso Público y mantienen sus anchos entre líneas oficiales salvo aquellos casos en que expresamente se disponga ensanches o aperturas de nuevas vías.

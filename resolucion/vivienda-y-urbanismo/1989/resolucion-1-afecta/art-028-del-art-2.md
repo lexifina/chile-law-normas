@@ -1,0 +1,1 @@
+Artículo 28°.- Las subdivisiones de terrenos, formación de nuevos loteos y nuevas construcciones deberán cumplir con las normas, disposiciones y reglamentos de servicios sanitarios, electricidad, pavimentación y demás empresas relacionadas con la urbanización.

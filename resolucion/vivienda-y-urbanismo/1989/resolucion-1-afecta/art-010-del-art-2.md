@@ -1,0 +1,3 @@
+Artículo 10°.- Cierros exteriores Los sitios eriazos deberán disponer de un cierro que no sea de carácter provisorio, que evite se utilicen como botaderos de basura y escombros y cuyas características aprobará la Dirección de Obras Municipales.
+Cuando se consulten cierros en los sitios ya edificados o por edificarse, estos no podrán ser contrarios a su propósito de dar privacidad y protección, debiendo aprobar sus características la Dirección de Obras Municipales.
+La línea de edificación en las esquinas de pasajes y calles deberá formar ochavos previstos en los artículos 452°, 453°, 454°, 455° y 456° de la Ordenanza General de Construcciones y Urbanización.

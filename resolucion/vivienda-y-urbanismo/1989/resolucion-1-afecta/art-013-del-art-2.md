@@ -1,0 +1,2 @@
+Artículo 13°.- El equipamiento a escala comunal y regional que pueda ocasionar contaminación acústica, contaminación térmica, vibraciones, presencia de vectores o algún grado de molestia, deberá cumplir con las disposiciones establecidas en la Ordenanza General de Construcciones y Urbanización, sin perjuicio de las disposiciones establecidas para cada sector.
+El sistema de agrupamiento en este caso será aislado.
