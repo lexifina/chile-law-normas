@@ -1,0 +1,1 @@
+Artículo octavo: En atención a facultad que otorga la ley 17.105 a la Municipalidad, se dispone que los negocios que ejerzan los giros de hoteles, pensiones, restaurantes de turismo y depósitos de bebidas alcohólicas a que se refiere la letra a) del artículo 140 de la Ley de Alcoholes, quedan excluidos de la prohibición a que se refiere el artículo 1 de la presente Ordenanza.

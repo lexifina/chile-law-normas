@@ -1,0 +1,1 @@
+Artículo quinto: Si el informe solicitado por la Municipalidad a los organismos señalados anteriormente es desfavorable, la Municipalidad podrá aplicar lo dispuesto en el inciso cuarto del artículo 153 de la ley 17.105; esto es, se medirá la distancia entre los extremos más cercanos de los respectivos establecimientos.
