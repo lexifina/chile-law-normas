@@ -1,0 +1,1 @@
+Artículo único.- Se concede a doña Luisa Rives viuda de don Aurelio Semler, derecho a gozar de montepío en conformidad con lo dispuesto en la ley número 1,840, de 14 de Febrero de 1906, y con relación al sueldo que percibía en 1912, un Inspector de la Policía de Concepción.
