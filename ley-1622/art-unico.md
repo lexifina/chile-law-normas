@@ -1,0 +1,1 @@
+Artículo único. Se concede un suplemento de veinte mil pesos al ítem 11,137 de la partida 354 del Presupuesto de Hacienda, que consulta fondos para el reconocimiento de salitreras, levantamiento de planos i deslindes i para útiles de dibujo.
