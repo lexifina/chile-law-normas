@@ -1,0 +1,1 @@
+3ª Transitoria: Las licencias categoría Aspirante que a la fecha de publicación del presente cuerpo normativo se encontraren vigentes mantendrán su vigencia hasta completar el período por el cual fueron conferidas.
