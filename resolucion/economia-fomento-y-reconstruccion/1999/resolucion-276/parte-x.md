@@ -1,0 +1,6 @@
+Por resolución Nº 276 de 3 de febrero de 1999, de esta Subsecretaría, autorízase a PESQUERA FRIOSUR S.A., para ampliar las actividades pesqueras extractivas con la nave ''Friosur VIII'', matrícula 2861, en la forma y condiciones que a continuación se indican.
+La interesada podrá realizar actividades pesqueras con la nave ''Friosur VIII'' en las áreas y respecto de los recursos que a continuación se indican:
+a) Litoral de la IX Región y el paralelo 41°28,6' L.S., por fuera del área de reserva artesanal, donde podrá capturar con red de arrastre los siguientes recursos hidrobiológicos:
+Alfonsino, Anguila, Blanquillo, Cabrilla, Calamar, Fume, Jibia, Lenguado de ojos chicos, Lenguado de ojos grandes, Pejerrata, Tollo, Tollo de cachos, Merluza del sur, Congrio dorado.
+b) Litoral comprendido entre el paralelo 41°28,6' L.S. y el 48° 50'30", por fuera de las líneas de base recta, donde podrá capturar con red de arrastre, los siguientes recursos hidrobiológicos: Alfonsino, Brótula, Cabrilla, Pejerrata, Tollo, Tollo de cachos.
+Deniégase la autorización solicitada respecto de los recursos y áreas no mencionados en la presente resolución, en virtud de los informes y normas legales señaladas en visto.
