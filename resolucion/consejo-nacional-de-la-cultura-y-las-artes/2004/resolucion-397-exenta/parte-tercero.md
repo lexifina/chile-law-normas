@@ -1,0 +1,1 @@
+Artículo tercero: Convóquese a los rectores de las universidades chilenas que gocen de plena autonomía, para el día 20 de mayo de 2004, para que designen a dos académicos de reconocido prestigio en el ámbito de la música para integrar el Consejo de Fomento de la Música. Uno de estos académicos deberá pertenecer a una universidad de una región distinta a la Región Metropolitana.
