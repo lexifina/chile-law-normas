@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos lo y 3° del Estatuto de la Junta de Vecinos "Los Perales", Unidad Vecinal No. 27 (ex-68) de la Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 883 de 31 de Agosto de 1984, Diario Oficial 31.996 de 1984, Expediente 5379, Región Metropolitana.
