@@ -1,0 +1,1 @@
+Artículo 18º.- Al Departamento de Finanzas y Recursos Humanos le corresponderá organizar, dirigir y coordinar la gestión financiera del Fondo; recaudar, fiscalizar cotizaciones, autorizar transferencias y pagos, distribuir y controlar todos los recursos que administra el Fondo, de acuerdo a los convenios y presupuestos oficiales vigentes, y a la programación financiera y de caja.
