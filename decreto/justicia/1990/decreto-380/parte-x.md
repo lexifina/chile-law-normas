@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ingeniería para la Gestión, Financiamiento y Desarrollo Social", que podrá usar el nombre abreviado "Ingeniería para el Desarrollo", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 30 de noviembre de 1989, ante el Notario Público de Santiago, don Raúl Undurraga Laso.
