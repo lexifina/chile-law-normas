@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la recopilación que corresponde a la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Eugenio Suárez H.- Felipe Herrera L.
