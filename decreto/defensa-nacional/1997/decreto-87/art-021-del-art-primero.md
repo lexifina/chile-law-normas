@@ -1,0 +1,1 @@
+Art. 21º.- Sin perjuicio de las facultades que emanan de una Licencia Deportiva Náutica de Navegación, en virtud de lo dispuesto por el presente título, le serán aplicables al operador de una lancha a motor, jet, ski o moto acuática, propulsados por motores de más de 10 H.P., los requisitos exigidos por el inciso segundo del artículo 42.

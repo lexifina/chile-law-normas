@@ -1,0 +1,1 @@
+Art. 18º.- La Autoridad Marítima, de acuerdo con los resultados de los exámenes o cursos de competencia aprobados por el postulante (incluyendo las materias examinadas), podrá establecer limitaciones para el titular de una licencia deportiva náutica, referidas tanto a una embarcación a vela o a motor.
