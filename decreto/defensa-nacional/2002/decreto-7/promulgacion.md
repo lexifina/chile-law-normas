@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los boletines oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José Miguel Insulza Salinas, Ministro de Defensa Nacional Subrogante.
+Lo que se transcribe para su conocimiento.- Julio E. Fuentealba Rollat, Subsecretario de Guerra Subrogante.
