@@ -1,0 +1,3 @@
+DECLARA INTERNACIONALES A TELCOM 2003, III FERIA INTERNACIONAL DE TECNOLOGIAS Y TELECOMUNICACIONES Y EXPO MANAGEMENT, III FERIA INTERNACIONAL DE SERVICIOS Y SOLUCIONES PARA EL MANAGEMENT
+Núm. 288 exento.- Santiago, 3 de junio de 2003.- Vistos: la solicitud del Director Ejecutivo de Expotrade S.A., de fecha 11 de abril de 2003, modificada por la solicitud de fecha 26 de mayo, y sus antecedentes, lo dispuesto en el decreto Nº159 de 1979, del Ministerio de Hacienda, en el decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
