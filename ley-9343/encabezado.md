@@ -1,0 +1,4 @@
+Ley núm. 9,343
+AUTORIZA A PARTICULARES PARA PROYECTAR O EJECUTAR EN LAS CONDICIONES QUE SEÑALA INSTALACIONES DOMICILIARIAS DE ALCANTARILLADO
+Por cuanto el Honorable Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
