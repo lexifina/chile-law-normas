@@ -1,0 +1,7 @@
+ACREDITA A INSTITUTO WACKENHUT CHILE LTDA. PARA IMPARTIR CURSOS DE CAPACITACION OBLIGATORIA QUE SEÑALA
+(Resolución)
+Núm. 50 exenta.- Santiago, 13 de enero de 2000.- Vistos, lo dispuesto en las resoluciones exentas Nºs. 948/98 y 949/98, de esta Secretaría Regional Ministerial y en las Bases de Licitación de Vías 1998 aprobadas por resoluciones Nºs. 6/98 y 7/98, ambas del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+1.- Que por la resolución exenta Nº 948 aludida en el visto, se fija el primer período de capacitación obligatorio del personal de conducción de vehículos que presten servicios de transporte público, urbano, remunerado de pasajeros mediante buses en vías concesionadas de la ciudad de Santiago en el proceso denominado Licitación de Vías 1998, señalándose que las entidades interesadas en impartir los cursos de capacitación deberán encontrarse acreditadas por esta Secretaría Regional Ministerial, para cuyo efecto deberán dar cumplimiento a los requisitos que se exigen en el ''Anexo de Programa para la Capacitación de Conductores de Locomoción Colectiva Concesionada'' (1998) aprobada por resolución exenta Nº 948/98 citada.
+2.- Que la empresa que se señala en el resuelvo ha acreditado el cumplimiento de las exigencias aludidas en el número uno precedente.
+R e s u e l v o:
