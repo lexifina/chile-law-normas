@@ -1,0 +1,6 @@
+# Ley 13.490: AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR GRATUITAMENTE A LA UNIVERSIDAD DE CONCEPCION, EL DOMINIO DEL PREDIO FISCAL DENOMINADO ESCUELA AGRICOLA, CON TODOS SUS MUEBLES, ANIMALES EN INSTALACIONES, UBICADO EN LA COMUNA Y DEPARTAMENTO DE CHILLAN, CON EL FIN DE QUE SEA DESTINADO POR ESA UNIVERSIDAD A LA ENSEÑANZA, INVESTIGACION, EXPERIMENTACION Y FOMENTO AGRICOLAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27479&idVersion=1959-10-01>
+- Date: 1959-10-01 (LeyChile (BCN), versión «Única» vigente desde el 1 de octubre de 1959 (1959-10-01); publicada en el Diario Oficial el 1 de octubre de 1959, promulgada el 24 de septiembre de 1959)
+- Text layer: html
+- Units: 2
