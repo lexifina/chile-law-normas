@@ -1,0 +1,4 @@
+I.- Los establecimientos que poseen la respectiva Patente de Pool, Billarinas, Taca - Tacas, Flippers y similares juegos electrónicos, estarán impendidos de recibir y atender en sus locales a cualquier niño o joven de la Comuna estudiante de cualquier Establecimiento Educacional dentro del siguiente horario de 8,00 hrs. AM a 19,00 hrs. PM. y
+II.- Sólo habrá lugar a la excepción en cuanto a la prohibición ordenada, cuando el niño o joven, acredite con su identificación como Alumno Regular que en los momentos en que se encuentra en cualquiera de los Establecimientos indicados en el número I anterior, no tiene clases en su establecimiento.
+III.- La infracción a la presente Ordenanza será sancionada con multa de 1 UTM. que previa denuncia de Carabineros o Inspectores Municipales, será aplicada por el Juzgado de Policía Local de Ancud.
+IV.- La presente Ordenanza comenzará a regir a partir del 02 de Mayo de 1988.
