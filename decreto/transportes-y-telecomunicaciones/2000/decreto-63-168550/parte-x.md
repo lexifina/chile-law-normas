@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Rafael Mejías Parada, RUT: 5.738.584-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la VII Región, grado 4º de la E.U.S., a contar del 24 de marzo de 2000.
