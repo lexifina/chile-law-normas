@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos del Hospital Roberto del Río", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 26 de Junio de 1992 y 7 de Enero de 1993, otorgadas ante el notario Público de Santiago, don Humberto Santelices Narducci.
