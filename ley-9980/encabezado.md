@@ -1,0 +1,4 @@
+Ley núm. 9,980
+ADOPTA LAS MEDIDAS QUE INDICA, RELACIONADAS CON LA DONACION QUE LA SUCESION DE DON ADOLFO IBAÑEZ B. HACE A LA FUNCION QUE LLEVA ESE NOMBRE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
