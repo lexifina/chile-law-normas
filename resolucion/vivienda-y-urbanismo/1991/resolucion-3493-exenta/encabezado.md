@@ -1,0 +1,5 @@
+FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES PARA PARTICIPAR EN LA MODALIDAD EXTRAORDINARIA DE SELECCION PARA LA ASIGNACION Y VENTA DE VIVIENDAS QUE SEÑALA, DESTINADAS A LOS DAMNIFICADOS QUE INDICA; DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE Y OPORTUNIDAD DE SU PRESENTACION
+Santiago, 5 de Diciembre de 1991.- Hoy se resolvió lo que sigue:
+Núm. 3.493 exenta.- Visto: El D.S. N° 140 (V. y U.), de 1990, y sus modificaciones, que reglamenta los Programas de Viviendas Progresivas; el D.S. N° 86 (V. y U.), de 1991, que establece una modalidad de atención preferente a damnificados por la catástrofe acaecida en el mes de junio de 1991, en las comunas de Antofagasta y Tal Tal, para la asignación y venta de viviendas progresivas correspondientes a programas SERVIU del D.S.
+N° 140 (V. y U.), de 1990, y en especial atendido lo dispuesto en el inciso séptimo del artículo único del D.S. N° 86 (V. y U.), de 1991; la resolución exenta N° 3.783, de fecha 30 de octubre de 1990; publicada en el Diario Oficial del 5 de noviembre de 1990,
+dicto la siguiente Resolución:
