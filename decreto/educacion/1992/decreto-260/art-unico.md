@@ -1,0 +1,1 @@
+Artículo Unico: Acepta renuncia, a contar del 2 de Junio de 1992, de don José Joaquín Brunner Ried, a su designación como miembro titular del Consejo Superior de Ciencia del Fondo Nacional de Desarrollo Científico y Tecnológico.
