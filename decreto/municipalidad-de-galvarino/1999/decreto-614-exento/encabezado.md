@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 614 exento.- Galvarino, 30 de diciembre de 1999.
+D e c r e t o:
