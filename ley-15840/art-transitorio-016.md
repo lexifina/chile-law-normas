@@ -1,0 +1,2 @@
+Artículo 16.°- Suprímese la planilla suplementaria establecida en el artículo 3.° del DFL. N.° 40, de 1959, del actual personal del Ministerio de Obras Públicas y sus servicios dependientes.
+Los funcionarios en actual servicio que estuvieren gozando de remuneraciones superiores a las que les correspondan como consecuencia de la aplicación de la presente ley, percibirán la diferencia por planilla suplementaria, la que tendrá igual calidad que la indicada en la disposición legal citada en este artículo.

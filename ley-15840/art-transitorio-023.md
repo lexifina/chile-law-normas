@@ -1,0 +1,1 @@
+Artículo 23.°- Mientras se constituye el Departamento de Presupuestos y Contabilidad y en un plazo no superior a ciento ochenta días de la vigencia de esta ley, los pagos se continuarán haciendo en la forma actualmente establecida en el Ministerio de Obras Públicas.

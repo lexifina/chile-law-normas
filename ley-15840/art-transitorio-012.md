@@ -1,0 +1,1 @@
+Artículo 12.°- Los funcionarios que a la fecha de vigencia de esta ley estuvieren en alguna de las situaciones previstas en el artículo 132.° del DFL. N.° 338, de 1960, mantendrán el beneficio que dicha disposición les confiere.
