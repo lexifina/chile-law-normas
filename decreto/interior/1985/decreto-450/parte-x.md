@@ -1,0 +1,4 @@
+1.- Desígnase Jefes Titular y Suplente de Zona en Estado de Emergencia, a partir de las fechas que se indican, en las Regiones que se señalan a los siguientes Oficiales de las Fuerzas Armadas:
+I. Región Titular: Brigadier General Frez Arancibia, Daniel Gastón (RUN Nº 2.632.048-8), a partir del 27 de Abril de 1985, en reemplazo de Brigadier General Dowling Santa María, Jorge Alejandro (RUN Nº 2.610.420-3).
+IX Región Suplente: Coronel de Ejército Vargas Avendaño, Guillermo Antonio (RUN Nº 3.985.421-K), a parir del 04 de Abril de 1985, en reemplazo del Teniente Coronel Izurieta Caffarena, Ricardo Edmundo (RUN. Nº 2.633.035-1).
+2.- Todas las Fuerzas de Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile que se encuentren o lleguen al territorio jurisdiccional de estas Zonas en Estado de Emergencia, se pondrán bajo la autoridad del Jefe respectivo.
