@@ -1,0 +1,1 @@
+Artículo único.- Desígnase miembros del Consejo Nacional para el Control de Estupefacientes a los Abogados don Germán Hermosilla Arriagada, Ministro de la I. Corte de Apelaciones de San Miguel, y don Michel Diban Qanawati, del Consejo de Defensa del Estado quien se desempeñará además como Asesor Jurídico del Consejo Nacional para el Control de Estupefacientes.
