@@ -1,0 +1,6 @@
+# Decreto 311 EXENTO de 2001, Ministerio de Agricultura: DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=190369&idVersion=2001-10-10>
+- Date: 2001-10-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de octubre de 2001 (2001-10-10); publicada en el Diario Oficial el 10 de octubre de 2001, promulgada el 20 de septiembre de 2001)
+- Text layer: html
+- Units: 4
