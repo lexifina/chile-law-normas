@@ -1,0 +1,7 @@
+1º.- Déjanse sin efecto las 15 solicitudes de
+inscripción para la octava oportunidad de postulación al
+Subsidio Habitacional del Sistema de Ahorro y
+Financiamiento de la Vivienda, a que se refiere el
+artículo 1º transitorio del DS Nº 74, (V. y U.), de 1984, presentadas por las personas incluidas en la nómina que se adjunta, la cual se entenderá formar parte integrante de la presente resolución, por las causales que en cada caso se expresa en dicha nómina, y acéptanse las 19 renuncias voluntarias presentadas por los postulantes a dicho llamado, que en la misma nómina se indican.
+2º.- Déjanse asimismo sin efecto las 57 solicitudes de inscripción para postular al llamado a los cupos que quedaron disponibles, luego de efectuada la selección correspondiente a la octava oportunidad, convocado de acuerdo a lo dispuesto en el artículo 6º transitorio del DS Nº 74, (V. y U.), de 1984, agregado por DS Nº 228, (V. y U.), de 1985, y modificado por DS Nº 125, (V. y U.), de 1986, presentadas por las personas incluidas en la nómina que también se adjunta, la cual igualmente se entenderá formar parte integrante de la presente resolución, por las causales que en cada caso se expresa en dicha nómina, y acéptanse las 96 renuncias voluntarias presentadas por los postulantes a dicho llamado, que en la misma nómina se indican.
+3º.- Publíquese las nóminas completas a que se refiere la presente resolución, en un periódico de circulación nacional y exhíbanse las nóminas correspondientes en las Oficinas de los SERVIU.
