@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, remítase copia al señor Secretario Regional Ministerial de Vivienda y Urbanismo y archívese.- Ariel Ulloa Azócar, Alcalde.- Manuel Lagos Espinoza, Secretario Municipal.
