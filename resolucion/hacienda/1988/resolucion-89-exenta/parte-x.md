@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia a don Juan Hebel Weil, con domicilio comercial en calle Pedro Aguirre Cerda No. 398, L/1, Localidad de Las Animas, ciudad de Valdivia.
