@@ -1,0 +1,1 @@
+Artículo 1°- Los establecimientos de alojamiento turístico que se encuentren, funcionando a la fecha de publicación del presente Reglamento serán clasificados y calificados por el Subdirector Regional o por el Director Regional de Turismo correspondiente, según se encuentren ubicados en el Area Metropolitana o en alguna Región del país, respectivamente.
