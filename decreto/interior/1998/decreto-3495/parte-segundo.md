@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a cada una de las siguientes personas: Rosa de las Mercedes Leiva Vega, Rut. 5.638.971-2; Rodrigo Alejandro Maldonado Flores, Rut. 16.249.264-0; Ricardo Aurelio Rojas Catalán, Rut. 7.502.115-1; Alejandro Esteban Vergara Piña, Rut. 17.398.702-1, una pensión equivalente a un ingreso mínimo mensual.
