@@ -92,6 +92,7 @@ Instalaciones interiores de gas.
 Calefacción central y agua caliente.
 Ascensores y montacargas.
 Pavimentación de calzadas interiores.
+Instalaciones interiores de telecomunicaciones
 TITULO 6 REGLAMENTO ESPECIAL DE VIVIENDAS ECONOMICAS
 CAPITULO 1 DISPOSICIONES GENERALES Y DEFINICIONES
 CAPITULO 2 DE LAS NORMAS DE URBANIZACIÓN
