@@ -1,0 +1,1 @@
+Artículo único: Señala que los límites del Monumento Histórico del Palacio Bruna, de la ciudad de Santiago, declarado por decreto exento de Educación N° 481 de 1995, son los indicados en el polígono formado por las letras A,B,C,D,E,F y A, del plano que se adjunta y que forma parte del presente decreto.
