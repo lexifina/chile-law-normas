@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos lo y 4° del Club Deportivo "Pudahuel Independiente", U. Vecinal 18 (ex-57), Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 323 de 27 de Marzo de 1984, Diario Oficial 31.911 de 1984, Expediente 4.953, Región Metropolitana.
