@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Desarrollo de San Fernando'', con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de mayo y 27 de agosto de 1998, otorgadas ante los Notarios Públicos, de San Fernando, don Julio César Gálvez Mella,interino en la Primera Notaría de San Fernando y de Santiago, don Kamel Saquel Zaror, respectivamente.
