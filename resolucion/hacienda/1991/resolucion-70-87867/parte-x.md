@@ -1,0 +1,3 @@
+Nómbrase, a contar desde el 11 de Marzo de 1991, al señor Jorge Carlos Villablanca Echegoyen, RUT No. 2.851.737-8, en el cargo de Director Regional grado 5° de la planta de Directivos del Servicio de Impuestos Internos, con las funciones de Director Regional de la I Dirección Regional Iquique.
+Se deja constancia que el señor Villablanca Echegoyen conservará la propiedad del cargo de Fiscalizador grado 12° de la planta de esta Repartición.
+Por razones impostergables de buen servicio don Jorge Villablanca Echegoyen asumirá sus nuevas funciones sin esperar la total tramitación de la presente resolución. Item: 08-03-01-21-01-001.
