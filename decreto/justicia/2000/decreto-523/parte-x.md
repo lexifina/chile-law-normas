@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Bticino Chile Ltda.'', con domicilio en la provincia de Rancagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N°156, con fecha 27 de mayo de 1999, y las escrituras públicas otorgadas con fechas 18 de enero y 28 de marzo de 2000, todos ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
