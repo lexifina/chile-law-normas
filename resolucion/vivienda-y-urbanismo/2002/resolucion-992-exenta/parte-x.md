@@ -14,9 +14,9 @@ de diciembre de 2001.
 2.- Disponibilidades de ofertas del llamado:
 OFERTA Comuna : Lampa
 Nº 1 Población : Santa Inés, viviendas tipo B
-Nº de Subsidios : 167
+Nº de Subsidios : 165
 Total de recursos
-disponibles : 23.380 UF
+disponibles : 23.100 UF
 Modalidad de
 postulación : Individual y colectiva
 Requisitos
@@ -25,9 +25,9 @@ Lampa
 OFERTA Comuna : Lampa
 Nº 2 Población : Isabel Riquelme, viviendas
 tipo B
-Nº de Subsidios : 110
+Nº de Subsidios : 112
 Total de recursos
-disponibles : 15.400 UF
+disponibles : 15.680 UF
 Modalidad de
 postulación : Individual y colectiva
 Requisitos
