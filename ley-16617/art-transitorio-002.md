@@ -1,0 +1,1 @@
+Artículo 2°.- Mientras se modifican los reglamentos sobre importación, trasladado al centro del país y transferencias de vehículos motorizados, continuarán vigentes los reglamentos actuales sólo en aquellas disposiciones que no sean contrarias a lo dispuesto en la presente ley.
