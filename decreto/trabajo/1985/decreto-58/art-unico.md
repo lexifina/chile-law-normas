@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese en el decreto N° 142, de 25 de Octubre de 1982, del Ministerio del Trabajo y Previsión Social, la letra a) del artículo 25° del título VI.-Del Financiamiento-, por la siguiente:
+"a) Con el aporte mensual de sus afiliados activos, de acuerdo a las normas que sobre la materia dicte la comisión. Con todo, el aporte referido no podrá exceder del 4% de las remuneraciones imponibles.".
