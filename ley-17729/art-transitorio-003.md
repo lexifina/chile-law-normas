@@ -1,0 +1,1 @@
+Artículo 3.- Se tendrá por ausentes a los comuneros que, a la fecha de publicación de esta ley, se encuentren en el caso de los incisos primero y segundo del artículo 4 permanente y a ellos se aplicarán las normas de los artículos 4 y 5 permanentes de esta ley.

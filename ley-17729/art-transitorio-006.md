@@ -1,0 +1,1 @@
+Artículo 6.- La facultad conferida al Consejo del Instituto de Desarrollo Indígena por el artículo 17 de esta ley, podrá ser ejercida respecto del todo o parte de los terrenos sobre los cuales existiere juicio de restitución pendiente a la fecha de publicación de esta ley. En tal caso se tendrá por abandonada la instancia por ambas partes para todos los efectos legales.
