@@ -1,0 +1,3 @@
+REEMPLAZA LA GLOSA QUE INDICA DEL ITEM QUE SEÑALA DEL PRESUPUESTO DEL CONSEJO SUPERIOR DE DEFENSA NACIONAL PARA 1954
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
