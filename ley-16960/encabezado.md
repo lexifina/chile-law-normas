@@ -1,0 +1,4 @@
+LEY NUM. 16.960
+AUTORIZA LA IMPORTACION DEL VEHICULO MOTORIZADO QUE INDICA Y LO LIBERA DE LOS IMPUESTOS Y DERECHOS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
