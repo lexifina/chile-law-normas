@@ -13,5 +13,5 @@ Serviu al 31 mayo 2003.
 Oferta Nº 1 PROGRAMA VIVIENDA PROGRESIVA I ETAPA
 Alternativa de Postulación : Individual o Colectiva
 Monto del Subsidio : 150 UF
-Recursos disponibles : 139.350 UF
+Recursos disponibles : 234.600 UF
 Localización : Toda la Región del Maule
