@@ -1,0 +1,1 @@
+Artículo 3°- Las obras de riego fiscales actualmente existentes se podrán ofrecer en venta a los beneficiarios inscritos en los roles provisionales de usuarios aprobados por la Dirección General de Aguas, en la forma prevista en el artículo 14° del decreto ley N° 1.172, de 1975.
