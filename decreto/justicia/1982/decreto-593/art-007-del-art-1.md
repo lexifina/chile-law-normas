@@ -1,0 +1,1 @@
+Artículo 7°.- Son socios honorarios, aquellas personas a quienes el Directorio por sus merecimientos o destacada actuación en favor del establecimiento o del Centro de Padres, otorgue esta distinción por unanimidad, siempre que sea aceptada por el favorecido. Los socios honorarios no tendrán derechos ni obligaciones.

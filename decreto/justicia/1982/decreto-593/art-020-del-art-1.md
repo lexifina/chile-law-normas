@@ -1,0 +1,2 @@
+Artículo 20.- De las deliberaciones y acuerdos adoptados deberá dejarse constancia en un libro especial de actas que será llevado por el secretario. Las actas serán firmadas por el presidente, por el secretario o por quienes hagan sus veces, y además, por los asistentes o por dos de ellos que designe cada asamblea.
+En dicha actas podrán los socios asistentes a la asamblea estampar las reclamaciones convenientes a sus derechos por vicios de procedimientos relativos a la citación, constitución y funcionamiento de la misma.
