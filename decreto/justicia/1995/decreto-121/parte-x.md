@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Envases y Embalajes de Chile", que también podrá usar el nombre de "CENEM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de julio y 7 de diciembre de 1994, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
