@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario en Asuntos Ambientales al Convenio Básico de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos, suscrito entre los dos Gobiernos el 7 de septiembre de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
