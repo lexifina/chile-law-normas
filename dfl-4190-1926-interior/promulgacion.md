@@ -1,0 +1,1 @@
+Tómese razón, regístrese y comuníquese.- Carlos Ibáñez C.- Enrique Balmaceda.- Carlos Frodden.- Conrado Ríos Gallardo.- Aquiles Vergara V.- Arturo Alemparte.- Ortiz Vega.- Pablo Ramírez.- J. S. Salas.
