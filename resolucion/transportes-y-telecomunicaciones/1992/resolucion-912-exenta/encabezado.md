@@ -1,0 +1,3 @@
+AUTORIZA REVALORIZACION DE SELLO DE LA EMISION POSTAL QUE INDICA
+Núm. 912 exenta.- Santiago, 09.07.92.- Vistos y considerando: El DFL No. 10, de Telecomunicaciones; la Resolución Exenta No. 535, del 15.06.89, que autorizó la emisión postal ordinaria "Balsa Río Palena", de $ 45, que se requiere contar con sellos postales de valor facial de $ 60, que resulta conveniente para los intereses de la Empresa revalorizar los sellos aludidos que se encuentran en stock; la Resolución No. 55, de 1992, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, de la Empresa, dicto la siguiente:
+Resolución:
