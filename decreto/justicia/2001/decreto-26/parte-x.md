@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Deportiva de Rayuela Tejo Plano-Zona Sur'', con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1329-98, con fecha 2 de septiembre de 1998, y las escrituras públicas de fechas 4 de octubre de 1999 y 22 de agosto de 2000, todos otorgados en la Notaría Pública de Osorno, de don Cristián Sanhueza Pimentel.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Asociación.
