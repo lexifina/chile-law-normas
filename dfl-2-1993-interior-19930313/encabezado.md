@@ -1,0 +1,3 @@
+CREA CARGOS DE ADMINISTRACION MUNICIPAL EN LAS PLANTAS DE PERSONAL DE LAS MUNICIPALIDADES QUE INDICA Santiago, 26 de enero de 1993.- Hoy se decretó lo que sigue:
+Núm. 2-18.695- Visto: Lo dispuesto en el artículo 26 de la Ley N° 18.695, Orgánica Constitucional de Municipalidad, la facultad establecida en la disposición quinta transitoria de la Ley N° 19.130, de conformidad al texto refundido fijado por el Decreto Supremo N° 662, del 16 de junio de 1992, del Ministerio del Interior; y teniendo presente los acuerdos adoptados por los Concejos de las Municipalidades de Talcahuano, Diego de Almagro Peumo, Malloa, Collipulli, Timaukel, Carahue, Lolol, Calama, Temuco, Purranque, Los Andes, Pucón, Lota, San Javier y Ñiquén, dicto el siguiente:
+Decreto con Fuerza de Ley
