@@ -4,13 +4,16 @@ a) Proyectos ingresados al Banco de Proyectos hasta el 04.04.03.
 b) Debe tratarse de proyectos que cuenten con certificado de precalificación definitiva o condicionada, según definiciones del Manual de Procedimiento, antes del 30.05.03.
 c) El puntaje máximo de corte promedio de ficha CAS del grupo es hasta 553 puntos.
 d) Criterios de Selección:
-1.- Vulnerabilidad del grupo.
-2.- Habilitación social.
-3.- Condición de pobreza.
-4.- Menor monto promedio de subsidio solicitado.
-5.- Mayor monto promedio de aporte de terceros.
-6.- Puntaje jurado regional.
-Los criterios de selección del Nº 1 al 5 equivalen al 80% de la ponderación final, el otro 20% está dado por el puntaje jurado regional.
+Criterios de Puntaje Valor
+Máximo
+Vulnerabilidad del Grupo 30
+Habilitación Social 25
+Condición de Pobreza 20
+Menor monto promedio de subsidio solicitado 15
+Mayor monto promedio de aporte de terceros 10
+Subtotal 100
+Puntaje Jurado Regional 20
+Total 120
 2º.- El monto de recursos destinados para el financiamiento del subsidio directo a que se refiere la presente resolución, asciende al equivalente a 138.740 U.F.
 3º.- Decláranse como lugares hábiles para presentar la postulación los siguientes:
 Arica: 18 de Septiembre Nº 122, Oficina Operaciones Habitacionales, Delegación Provincial Serviu Arica y Parinacota.
