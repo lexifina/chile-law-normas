@@ -1,5 +1,4 @@
 APRUEBA PLAN SECCIONAL DE LA COMUNA DE LAGO VERDE
-(Resolución)
 Núm. 51 afecta.- Coyhaique, 7 de octubre de 1998.- Vistos:
 1. El informe técnico de fecha 26.12.97 emitido por el Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la XI Región, referido al proyecto ''Plan Seccional de Lago Verde''.
 2.- La resolución exenta Nº 464 de fecha 26.01.98 de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la XI Región, que aprueba el informe técnico citado precedentemente.
