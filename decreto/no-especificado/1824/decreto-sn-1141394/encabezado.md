@@ -1,0 +1,3 @@
+ENTREGA Y TRASLACION AL FISCO DE LOS BIENES DE LOS REGULARES.
+Santiago, Setiembre 6 de 1824.
+En consecuencia del art. 14 del decreto anterior relativo al modo con que debe hacerse la entrega y traslacion al fisco de los bienes de los Regulares y de los conventos cerrados por no tener el número de ocho individuos profesos, de que habla el 7.°, los Gobernadores Intendentes, sus Delegados o Jueces territoriales, donde haya conventos de aquellos, procederán bajo la mas grave responsabilidad a dar sus providencias para la enunciada entrega en la hora que juzguen mas oportuna del prefijo dia 22 del presente con arreglo a los artículos siguientes:
