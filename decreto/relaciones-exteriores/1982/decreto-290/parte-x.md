@@ -1,0 +1,1 @@
+POR TANTO, en virtud de lo dispuesto en el número 17° del artículo 32, y en el número 1), inciso segundo, del artículo 50 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República y que se publique copia autorizada de su texto en el Diario Oficial.
