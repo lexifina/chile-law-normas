@@ -1,0 +1,1 @@
+Por decreto exento Nº 558 de fecha 19 de agosto de 2003, se expropió el lote Nº 8, superficie de 1.403,46 m², Rol de Avalúo Nº 8-5, comuna de Coltauco, para el proyecto "Construcción Lotes con Servicio Coltauco Centro II Etapa", propietarias doña Irene Carmen Irribarra Guajardo y doña Juana Isabel Irribarra Guajardo, ascendente a la suma de $9.212.490.
