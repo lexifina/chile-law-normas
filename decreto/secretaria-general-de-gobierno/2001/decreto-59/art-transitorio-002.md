@@ -1,0 +1,1 @@
+Artículo 2º.- Aquellas organizaciones deportivas que no hagan adecuación de sus estatutos, conforme a lo dispuesto en el artículo anterior, no podrán tener acceso a los beneficios de la ley Nº 19.712, sin perjuicio de continuar regidas por las normas conforme a las cuales se constituyeron.
