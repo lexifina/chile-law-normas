@@ -1,0 +1,1 @@
+1°.- Un Reglamento dictado por la Junta de Gobierno determinará los deberes y atribuciones de cada uno de los empleados establecidos en el presente decreto-lei, y señalará las reglas de órden interno de las oficinas,
