@@ -1,0 +1,1 @@
+Artículo 2°.- Para las vista y fallo de las causas indicadas en el artículo 5°, que a la fecha de su vigencia se encuentren pendientes ante la Corte Suprema, regirá lo prescrito en los artículos 93 y 101 del Código Orgánico de Tribunales.".
