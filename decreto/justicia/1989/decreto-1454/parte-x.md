@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Bienestar Social de los Trabajadores de la Fundación de Salud El Teniente", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de Mayo de 1987 y 21 de Junio y 31 de Octubre de 1989, otorgadas ante el Notario Público de Rancagua, don Ricardo Valderrama Lathrop.
