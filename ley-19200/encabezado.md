@@ -1,0 +1,3 @@
+ESTABLECE NUEVAS NORMAS SOBRE OTORGAMIENTO DE PENSIONES A TRABAJADORES QUE INDICA Y DICTA OTRAS DISPOSICIONES DE CARACTER PREVISIONAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de Ley:
