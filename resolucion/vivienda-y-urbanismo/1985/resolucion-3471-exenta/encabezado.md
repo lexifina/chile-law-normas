@@ -1,0 +1,8 @@
+DEJA SIN EFECTO SOLICITUDES DE INSCRIPCION QUE INDICA, PARA EL QUINTO LLAMADO A SUBSIDIO HABITACIONAL DEL SISTEMA DE AHORRO Y FINANCIAMIENTO DE LA VIVIENDA, POR RAZONES QUE SEÑALA
+Santiago, 20 de Diciembre de 1985.- Hoy se resolvió lo que sigue:
+Núm. 3.471 exenta.- Visto: EL DS. No. 74 (V. y U.), de 1984, que reglamenta el Subsidio Habitacional para el Sistema de Ahorro y Financiamiento de la Vivienda, y en especial lo previsto en sus artículos 2°, 4°, 21 y 22 y 1° transitorio; las resoluciones exentas No. 2.674, y No. 2.675, ambas de este Ministerio de 09 de Octubre de 1985, publicadas en el Diario Oficial del 14 de Octubre de 1985; y
+Considerando:
+a) Que mediante resolución exenta No. 2.675, de este Ministerio, de 1985, se llamó a inscripción de postulantes para la quinta oportunidad de postulación al Subsidio Habitacional del Sistema de Ahorro y Financiamiento de la Vivienda, a que se refiere el artículo lo transitorio del DS No. 74 (V. y U.), de 1984;
+b) Que mediante resolución exenta No. 2.674, de este Ministerio, de 1985, se fijaron las menciones y datos que deberán contener las solicitudes de inscripción de postulantes para el Subsidio Habitacional del Sistema de Ahorro y Financiamiento de la Vivienda, los documentos que deberán acompañarse a ellas o exhibirse, y su forma de presentación;
+c) Que el DS No. 74 (V. y U.), de 1984, establece algunas inhabilidades para postular al Subsidio Habitacional del Sistema de Ahorro y Financiamiento de la Vivienda, así como las causales por las cuales este Ministerio podrá dejar sin efecto, mediante resoluciones, las solicitudes de inscripción para postular a dicho beneficio, dicto la siguiente
+Resolución:
