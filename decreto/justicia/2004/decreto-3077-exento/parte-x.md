@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Ciudadanos del Orden", que podrá usar también el nombre "O.N.G. Ciudadanos del Orden", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de diciembre de 2003, y 2 de julio de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Sergio Rodríguez Garcés.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
