@@ -1,0 +1,1 @@
+Nómbrase, a contar del 3 de diciembre de 1999, a don Alvaro Eduardo Clarke de la Cerda, RUT Nº 9.382.649-3, en el cargo de Subsecretario de Hacienda, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
