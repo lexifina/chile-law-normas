@@ -5,20 +5,13 @@ b) Informe Estadístico de Buses de la Región
 Metropolitana: 2,25 UF
 c) Informe Estadístico de Taxis de la Región
 Metropolitana: 2,25 UF
-d) Copias de datos estadísticos u otra información
-procesada por esta Subsecretaría (cada
-carilla):
-Para estos efectos se aplicará la siguiente
-fórmula:
-VALOR (en UF) = 0,036 UF x N (número de
-copias) + 0,0192 UF
-El valor de dicha información en medio
-magnético se calculará aplicando la fórmula
-anterior más un recargo de 50%
-e) Distintivos autoadhesivos para vehículos de
-servicios licitados: $1.800
-f) Cartas de colores Norma Chilena NCh 1927
-Of. 84 (cada una): $1.000
+d) Copias de datos estadísticos u otra información procesada por esta Subsecretaría (cada carilla):
+Para estos efectos se aplicará la siguiente fórmula:
+VALOR (en UF) = 0,036 UF x N (número de copias) + 0,0192 UF
+El valor de dicha información en medio magnético se calculará aplicando la fórmula anterior más un recargo de 50%
+e) Distintivos autoadhesivos para vehículos de servicios licitados: $1.800
+Sin perjuicio de lo anterior, el Subsecretario de Transportes, previo informe favorable del Secretario Regional Ministerial de Transportes y Telecomunicaciones respectivo, podrá establecer mediante resolución, valores menores al indicado respecto de los distintivos de que se trata derivados de procesos de licitación de vías que se encuentren en marcha en su región, atendidos los costos de producción involucrados.
+f) Cartas de colores Norma Chilena NCh 1927 Of. 84 (cada una): $1.000
 g) Copias fotostáticas de documentos en
 general (cada carilla): $40
 h) Manual El Conductor Seguro UF 0,25
