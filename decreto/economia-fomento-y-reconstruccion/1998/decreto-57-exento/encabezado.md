@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE
+Núm. 57 exento.- Santiago, 20 de enero de 1998.- Visto: Estos antecedentes, el Oficio Nº 13233-300 de 20 de noviembre de 1997 del Instituto Nacional de Normalización; lo informado por el Secretario Ejecutivo de la Comisión Nacional de Energía en Oficio Ord. Nº 1121/97 de 10 de diciembre de 1997; y por el señor Superintendente de Electricidad y Combustibles mediante el Ord. Nº 5535 de 29 de diciembre de 1997; el D.F.L. Nº 1 de 1982; lo dispuesto en los artículos 2º y 3º Nº 14 y Nº 26 de la Ley Nº 18.410; el Nº 16 del artículo 4º del D.F.L. Nº 88 de Hacienda de 1953; lo previsto en el Decreto Nº 654 de 1994, del Ministerio del Interior y en la Resolución Nº 55 de 1992, de la Contraloría General de la República.
+D e c r e t o:
