@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Premio Doctor J. Luis Aguilar", con domicilio en la ciudad de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que dan testimonio las escrituras públicas de fecha veintiséis de Abril y quince de Octubre de mil novecientos setenta y seis, otorgadas ante el notario de Santiago, don Alvaro Bianchi Rosas.
+3.- La fundación cuya personalidad jurídica se concede por el presente decreto deberá dar cumplimiento a las disposiciones del DL. Nº 349, de 1974, modificado por el DL. número 911, de 1975.
