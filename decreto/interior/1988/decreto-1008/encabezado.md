@@ -1,0 +1,4 @@
+APRUEBA CONVENIOS CELEBRADOS ENTRE LA INTENDENCIA DE LA IX REGION DE LA ARAUCANIA Y LOS MUNICIPIOS QUE SE INDICAN PARA LA DIFUSION Y PUBLICIDAD DURANTE EL AÑO 1988, DE LAS LABORES QUE LES CORRESPONDE ATENDER
+Santiago, 18.07.88.- Hoy se decretó lo que sigue:
+Núm. 1.008.- Visto: Lo dispuesto en el Artículo 32 No. 8 de la Constitución de la República de Chile, lo previsto en el DL No. 575, de 1975, en el DS No. 1.308, del Ministerio del Interior, de 1987, publicado DO 03.12.87, lo informado por la Contraloría General de la República en sus Dictámenes N°s. 6.995 y 30.889, de 27.02.87 y de 24 de Noviembre de ese mismo año, respectivamente y siendo necesario que los Municipios de la IX Región puedan seguir contando con un servicio de difusión y publicidad durante el año 1988, para el cumplimiento de las funciones que la ley les asigna,
+Decreto:
