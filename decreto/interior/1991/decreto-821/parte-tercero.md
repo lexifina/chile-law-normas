@@ -1,0 +1,1 @@
+Artículo tercero.- Ratifícanse todas las medidas que con motivo de la referida catástrofe hubieran adoptado, al margen de las normas legales y reglamentarias vigentes, las autoridades administrativas de la XI Región que requieran normas de excepción.
