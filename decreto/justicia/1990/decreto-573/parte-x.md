@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Isla de Pascua", con domicilio en la provincia de Isla de Pascua Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad. en los términos de que dan testimonio las escrituras públicas de fechas 16 de octubre de 1989 y 27 de marzo de 1990, otorgadas ante los Notarios Públicos de Isla de Pascua, con Jacobo Hey Paoa y doña María Cristina Núñez Martínez, ambos suplentes de don Fernando Igualt Ansted, respectivamente.
