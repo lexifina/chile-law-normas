@@ -1,0 +1,2 @@
+Artículo 1°.- Se entenderá que los actuales funcionarios que estén sirviendo a las organizaciones de trabajadores a tiempo completo, cumplen con la exigencia establecida en el artículo 11° de este Reglamento, si tenían la calidad de trabajadores agrícolas el tiempo de ser contratados por las organizaciones legales o de hecho mantenidas por los trabajadores agrícolas.
+En caso de duda, resolverá el Inspector del Trabajo que corresponda.
