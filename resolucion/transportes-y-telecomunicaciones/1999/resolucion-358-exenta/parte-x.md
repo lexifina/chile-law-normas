@@ -1,0 +1,1 @@
+Déjase sin efecto a contar de las 21:00 hrs., del día 24 de mayo de 1999, la resolución exenta Nº 357, de fecha 23 de mayo del presente año, de esta Secretaría Regional Ministerial, en cuanto a la aplicación de restricción vehicular adicional en la Región Metropolitana.
