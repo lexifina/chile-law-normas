@@ -1,0 +1,4 @@
+1º Nómbrase a doña Sonia Rojas Valdebenito, RUT 3.186.893-9, actual Jefe de la División de Atención a Víctimas y Testigos del Ministerio Público, como Fiscal Regional del Ministerio Público de la Fiscalía Regional Nº 1 de la Región Metropolitana de Santiago, incluidas todas las asignaciones que corresponden al cargo de Presidente de la I. Corte de Apelaciones de Santiago.
+2º El Fiscal Regional designado se regirá, en el desempeño de su cargo, por las disposiciones constitucionales y legales que fueren aplicables, en especial por las de la ley Nº 19.640 y por los reglamentos e instrucciones generales que dicte el Fiscal Nacional en uso de sus atribuciones que esta última ley le confiere.
+3º Devuélvase el expediente del concurso público a la I. Corte de Apelaciones de Santiago, una vez tramitada la resolución de nombramiento.
+4º Impútese el gasto correspondiente al subtítulo 21, ítem 01, asignación 001.
