@@ -1,0 +1,3 @@
+1°- Déjase sin efecto el decreto del Interior N° 1.543, de fecha 9 de Septiembre de 1974 , y fíjase nueva tarifa de conducción a domicilio por cada carta, impreso o cualquier objeto de correspondencia, su valor será de doscientos escudos (E° 200.-).
+2°- De igual manera se autoriza que el convenio entre el particular y el cartero para el pago mensual, su valor sea cuatro mil quinientos escudos (E° 4.500,-) como mínimo y de treinta mil escudos (E° 30.000), como máximo, teniendo presente el promedio mensual de correspondencia que reciba el destinatario.
+3°- El presente decreto regirá a contar de su publicación en el Diario Oficial.
