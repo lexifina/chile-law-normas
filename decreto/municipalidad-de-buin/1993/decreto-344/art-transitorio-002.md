@@ -1,0 +1,1 @@
+Artículo 2°: La Municipalidad de Buin, al aprobar esta ordenanza, obliga a los actuales concesionarios o permisionarios a que se sometan a estas normas, bastando para ello la publicación y difusión de ésta y el envío de un oficio que los notifique de las resoluciones que se determinan.
