@@ -1,0 +1,2 @@
+Artículo primero.- Prorrógase para los servicios urbanos que se encuentran inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros de la V Región la vigencia de la resolución Nº 01/02, aludida en Vistos, en el sentido que la fecha de cumplimiento de lo prescrito en el artículo 45 del D.S.
+Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, se hará exigible desde el día 1 de febrero del año 2005.
