@@ -1,0 +1,3 @@
+1°.- Acéptase la renuncia de don Emilio de Solminihac González, a su calidad de integrante titular, en representación del Presidente de la República, del Tribunal Especial de Alzada de Bienes Raíces de la I Serie (Agrícola) de Rancagua.
+2°.- Desígnase, en reemplazo de don Emilio Solminihac González, a fin de que integre el Tribunal Especial de Alzada de Bienes Raíces de la I Serie (Agrícola) de Rancagua, en calidad de titular, en representación del Presidente de la República, a don Horacio Mujica Alonso, quien se desempeñaba en calidad de Suplente.
+3°.- Este Decreto producirá sus efectos a contar desde su publicación en el Diario Oficial.
