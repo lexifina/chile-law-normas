@@ -1,0 +1,2 @@
+Sexto: El personal de empleados y obreros contratados por la Empresa que se desempeñe en las Plantas Industriales de Talcahuano y Magallanes, recibirá la gratificación de zona establecida en el Estatuto Administrativo que se fijará por medio de un porcentaje calculado sobre el sueldo o salario base que se haya estipulado en su respectivo contrato de trabajo.
+El porcentaje que corresponda aplicar será el que fija la Ley de Presupuestos.
