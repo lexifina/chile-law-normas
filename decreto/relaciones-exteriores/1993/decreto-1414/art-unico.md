@@ -1,0 +1,1 @@
+Artículo único.- Reconócese a la Organización para la Liberación Palestina como la representante del pueblo Palestino y otórgase a la Oficina de Información Palestina las inmunidades y privilegios Contemplados en la convención de Viena sobre Relaciones Diplomáticas, de 1961.
