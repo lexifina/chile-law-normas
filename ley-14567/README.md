@@ -1,0 +1,6 @@
+# Ley 14.567: AUTORIZA A LA MUNICIPALIDAD DE LAS BARRANCAS PARA CONTRATAR UNO O MAS EMPRESTITOS QUE PRODUZCAN HASTA LA SUMA DE E° 20.000 CON EL FIN DE INVERTIRLOS EN DIVERSAS OBRAS DE ADELANTO LOCAL PARA SU SERVICIO ESTABLECE UNA CONTRIBUCION ADICIONAL DE UN UNO POR MIL Y DE UN UNO Y MEDIO POR MIL ANUAL SOBRE EL AVALUO DE LOS PREDIOS URBANOS Y RURALES DE LA COMUNA, RESPECTIVAMENTE.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27771&idVersion=1961-05-27>
+- Date: 1961-05-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de mayo de 1961 (1961-05-27); publicada en el Diario Oficial el 27 de mayo de 1961, promulgada el 16 de mayo de 1961)
+- Text layer: html
+- Units: 8
