@@ -1,0 +1,1 @@
+Noveno. Si durante la emisión del FORM-DI-01 se cometen errores de escritura, éste no debe ser enmendado y se cruzará una línea diagonal para inutilizarlo o anularlo, procediendo a generar un nuevo formulario. El original del documento anulado debe ser entregado al Servicio junto con el formulario que consigne la información efectiva del desembarque.
