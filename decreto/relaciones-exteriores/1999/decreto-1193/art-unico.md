@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Especial y sus Anexos 1. y 2. entre la República de Chile y el Reino de Bélgica, relativo al Financiamiento del Centro de Esparcimiento y Formación de la Familia, de la Fundación de la Familia, en San Sebastián, Chile, suscrito el 21 de julio de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
