@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación Privada de Desarrollo Social Renace Lota", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero y 23 de diciembre de 2002, otorgadas en la Notaría Pública de Lota, de doña Mariana Cristina Abuter Game.
