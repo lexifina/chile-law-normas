@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Consejo Regional de Educación para el Trabajo. VIII Región", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de julio de 1998, 20 de junio de 2000 y 15 de enero de 2001, otorgadas en las Notarías Públicas de Concepción de don José Gerardo Bambach Echazarreta, la primera, y de don Francisco Molina Valdés, las restantes.
