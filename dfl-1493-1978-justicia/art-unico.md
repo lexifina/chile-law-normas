@@ -1,0 +1,1 @@
+Artículo único.- Créase en la Planta Directiva, Profesional y Técnica de la Secretaría y Administración General del Ministerio de Justicia un (1) cargo de Secretario Regional Ministerial de la Región Metropolitana, 2ª Categoría, Grado 4º de la Escala Unica de Remuneraciones.
