@@ -1,0 +1,1 @@
+Artículo primero: Señálase como afectadas por la catástrofe derivada de los fuertes temporales de lluvias acaecidos en la zona sur del país, en que su mayor intensidad se manifestó a contar desde el día 10 de junio del año en curso, a las comunas de Toltén, Curarrehue y Teodoro Schmidt de la provincia de Cautín de la IX Región de la Araucanía.
