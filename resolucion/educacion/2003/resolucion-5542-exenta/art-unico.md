@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Caballero" a don Pedro Ariel Olea Briones, por su destacada y reconocida trayectoria de poeta y compositor de obras musicales, destacándose las marchas e himnos de ciudades.
