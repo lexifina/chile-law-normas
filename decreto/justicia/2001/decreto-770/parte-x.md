@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto de Gestión y Liderazgo Universitario Capítulo Chileno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de octubre de 1999 y 15 de junio de 2001, otorgadas en la Notaría Pública de Osorno, de don Oscar Aníbal Henríquez Marino.
