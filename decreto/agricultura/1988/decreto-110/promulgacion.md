@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese por cuenta de la entidad interesada.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Jorge Prado Aranguiz, Ministro de Agricultura.- Ricardo García Rodríguez, Ministro de Relaciones Exteriores.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Jaime de la Sotta Benavente, Subsecretario de Agricultura.
