@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la "CORPORACION INDUSTRIAL PARA EL DESARROLLO REGIONAL DEL BIO-BIO - CIDERE BIO-BIO", con domicilio en Concepción.
+2.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas diecinueve de Diciembre de mil novecientos sesenta y seis y veintisiete de Febrero de mil novecientos sesenta y siete, otorgadas ante el notario de Concepción don Francisco Molina Valdés.
