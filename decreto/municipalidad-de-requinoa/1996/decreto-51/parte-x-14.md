@@ -1,0 +1,2 @@
+Artículo décimo cuarto: La solicitud para acogerse al beneficio señalado en el artículo anterior, deberá ser presentada ante la Dirección de Desarrollo Comunitario, unidad que deberá certificar la concurrencia de las circunstancias que ameriten la exención total o parcial.
+El plazo para presentar la solicitud antes mencionada, vencerá el 15 de abril de cada año, y para cuyo efecto las boletas de cobro serán despachadas por la Municipaliad hasta el 31 de marzo, para las cuotas N° 1 y N° 2, y hasta el 31 de agosto, para las cuotas N° 3 y 4 del año respectivo.
