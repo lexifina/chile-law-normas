@@ -1,0 +1,1 @@
+Artículo J.- El Presidente de la República entregará a las entidades, servicios, instituciones y empresas a que se refiere el artículo 13 de la ley número 17.654, las cantidades necesarias para dar cumplimiento a esta ley.
