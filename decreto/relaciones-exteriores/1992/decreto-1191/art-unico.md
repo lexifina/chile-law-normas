@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Enmienda N° 2 al Convenio entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito el 11 de enero de 1991, acordada entre ambos Gobiernos el 9 de septiembre de 1992.
