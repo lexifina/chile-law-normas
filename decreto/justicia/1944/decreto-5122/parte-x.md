@@ -1,0 +1,2 @@
+Artículo... En las notarías y Conservadores que no sean de Santiago y Valparaíso en que impere el régimen de sueldos fijos exclusivamente, éstos no podrán ser inferiores al sueldo vital de la respectiva localidad donde presten sus servicios.
+No obstante, si por carillaje, trabajos y participaciones que le correspondan al empleado, fueren éstos superiores al monto del sueldo vital, el funcionario estará obligado a pagarles el 50% de la diferencia que excediere sobre el sueldo vital.
