@@ -1,0 +1,1 @@
+Art. 86. Si ocurriese algún daño por culpa de los capitanes, patrones o de otros, el capitán de puerto determinará el monto de la indemnización para repararlo, previa información de la Administración del Puerto o repartición respectiva.

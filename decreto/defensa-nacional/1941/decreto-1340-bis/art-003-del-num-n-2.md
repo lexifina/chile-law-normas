@@ -1,0 +1,1 @@
+Art. 3º Los subdelegados marítimos, tendrán en su respectiva subdelegación la autoridad, deberes y atribuciones que inviste y tiene en la Gobernación el respectivo gobernador marítimo, a quien estarán subordinados.

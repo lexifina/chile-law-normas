@@ -1,0 +1,1 @@
+Art.22. Las naves destinadas a la pesca, deberán llevar un gallardete blanco de 2.20 metros de vuelo por 09.90 cms de vaina, con guarda azul de 0.15 cms. y con el número de su inscripción, en negro, inserto en el centro.

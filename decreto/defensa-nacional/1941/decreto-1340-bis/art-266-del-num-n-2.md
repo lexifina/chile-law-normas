@@ -1,0 +1,1 @@
+Art. 266. La resistencia, los ultrajes, las violencias o vías de hecho contra el personal de la Capitanía de Puerto, en el ejercicio de sus funciones o a causa de ellas, se considerarán como hechos a los agentes de la fuerza pública.

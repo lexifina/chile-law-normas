@@ -1,0 +1,1 @@
+Art. 12 Toda persona encargada de dar cumplimiento a alguna ley, reglamento u ordenanza, que le permita intervenir a bordo de las naves mercantes o en playas terrenos de playa y demás lugares de la jurisdicción de las Capitanías de Puerto, lo hará con conocimiento del capitán de puerto respectivo.

@@ -1,0 +1,1 @@
+Art. 13 En el orden local los capitanes de puerto deberán tener en cuenta la autoridad que corresponde a los intendentes de provincia y gobernadores de departamento, los primeros como agentes naturales e inmediatos del Presidente de la República y los segundos como representantes de Poder Ejecutivo en el departamento.

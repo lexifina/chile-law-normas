@@ -1,0 +1,1 @@
+Art. 316. Las personas que deseen obtener matrícula de bañeros, deberán solicitarlo de la respectiva Capitanía de Puerto y acreditar ante ella que saben nadar y son competentes para salvatajes, debiendo llenar además los requisitos exigidos para la gente de mar.

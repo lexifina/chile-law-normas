@@ -1,0 +1,1 @@
+Art. 237. En los casos que anteceden el capitán de puerto con su personal y elementos de auxilio tomará las providencias necesarias para aislar y extinguir el fuego, asumiendo la dirección superior de las maniobras en caso de que concurran a prestar auxilio, otros elementos oficiales o particulares.

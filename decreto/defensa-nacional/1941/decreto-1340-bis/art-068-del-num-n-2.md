@@ -1,0 +1,1 @@
+Art. 68. Se prohibe estrictamente pilotear buques a toda persona que no sea práctico oficial. El infractor, al igual que el capitán de la nave conducida serán sancionados con multas y se les responsabilizará por los daños que causaren, sin perjuicio de lo dispuesto en el artículo 64 del Reglamento antes citado.

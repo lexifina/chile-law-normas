@@ -1,0 +1,1 @@
+Art. 229. Todo vapor que se dedique al transporte de pasajeros, debe estar dotado con número suficiente de baldes y hachas de mano para el servicio contra incendio. Los baldes deberán estar siempre al alcance rápido de la tripulación.

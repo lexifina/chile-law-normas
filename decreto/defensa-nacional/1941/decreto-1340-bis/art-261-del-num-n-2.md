@@ -1,0 +1,1 @@
+Art. 261. Las construcciones particulares en ruinas, que se hallen dentro de la jurisdicción marítima, que hayan sido abandonadas por sus dueños según declaración escrita, podrán ser entregadas a cualquier persona que la solicite para extraer los materiales, previa la autorización de la Dirección del Litoral y de Marina Mercante.

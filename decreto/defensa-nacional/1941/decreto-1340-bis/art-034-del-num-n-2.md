@@ -1,0 +1,1 @@
+Art. 34. Si una nave se encontrara en malas condiciones de flotabilidad, haciendo agua y en peligro de irse a pique, el capitán de puerto requerirá a sus dueños o armadores para que tomen las medidas necesarias para evitarlo y así no lo hicieren, la removerá y varará o amarrará en sitio apropiado por cuenta de ellos, tomando las precauciones de seguridad que estime necesarias.

@@ -1,0 +1,1 @@
+Art. 5º El capitán de puerto especialmente, tendrá a su cargo la policía del mar territorial, de los puertos, bahías canales, lagos, ríos navegables e islas. Vigilará la pesca y hará observar los reglamentos a que debe sujetarse.

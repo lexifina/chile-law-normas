@@ -1,0 +1,1 @@
+Art. 160. Si de lo obrado se deduce que hay delito que perseguir, el original del sumario lo remitirá la Dirección del Litoral y de Marina Mercante, al Juzgado que corresponda para los efectos a que haya lugar.

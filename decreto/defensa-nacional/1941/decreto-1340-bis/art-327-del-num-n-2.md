@@ -1,0 +1,1 @@
+Art.327. Las infracciones del presente Reglamento. Ley de Navegación y demás disposiciones marítimas vigentes, serán multadas por los capitanes del puerto teniendo en cuenta todas las circunstancias que hayan concurrido a la comisión de las faltas, la naturaleza y grado de importancia de las mismas y muy especialmente los casos de reincidencia.

@@ -1,0 +1,1 @@
+Art.344.- Queda en vigor y fuerza las disposiciones del Tratado V, Título VII, de las Ordenanzas Navales de 1973, que trata de la policía marítima, en la parte relativa a las obligaciones de los capitanes de puerto debiendo regir el presente reglamento cómo adición a dicho título y tratado con arreglo a lo que dispone el art. 185 del mismo.

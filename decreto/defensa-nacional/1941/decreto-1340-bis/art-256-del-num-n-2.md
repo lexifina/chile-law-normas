@@ -1,0 +1,1 @@
+Art. 256. Pertenecen a la primera clase, las boyas o muertos destinados a naves que midan de dos mil toneladas para arriba; a la segunda clase, las destinadas a naves y remolcadores de menos de dos mil toneladas; a la tercera clase, las destinadas al uso de lanchas cisternas y faluchos cerrados y a la cuarta clase, las destinadas al uso de lanchas de carga abiertas y botes.

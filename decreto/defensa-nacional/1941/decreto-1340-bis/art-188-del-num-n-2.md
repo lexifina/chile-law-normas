@@ -1,0 +1,1 @@
+Art.188. Nadie podrá arrojar en las bahías y playas, escombros, basuras u otros objetos que puedan perjudicar el tránsito o el fondo de ellas o que se hagan con la intención de efectuar rellenos o avances sobre el mar, para cuyo caso se deberá contar con el decreto supremo correspondiente.
