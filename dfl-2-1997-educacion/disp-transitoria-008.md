@@ -1,10 +1,12 @@
-Artículo Octavo Transitorio: Créase, a contar del día 1º de enero de 1996, una subvención
-destinada a aumentar las remuneraciones del
-personal no docente. Este subvención se
-calculará en los términos del artículo 13, y
-con los incrementos del artículo 11 y del
-inciso primero del artículo 12, todos del
-Decreto con Fuerza de Ley Nº 5, del
+Artículo Octavo Transitorio: Créase, a
+contar del día 1º de enero de 1996, una
+subvención destinada a aumentar las
+remuneraciones del personal no docente.
+Esta subvención se calculará en los
+términos del artículo 13, y con los
+incrementos del artículo 11 y del
+inciso primero del artículo 12, todos
+del Decreto con Fuerza de Ley Nº 5, del
 Ministerio de Educación, de 1992.
 La subvención para financiar el aumento
 señalado en el inciso precedente se expresará
