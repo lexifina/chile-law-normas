@@ -1,1 +1,0 @@
-ART. 25 Si durante la investigación se detectare la existencia de un posible delito, la Dirección General de Aeronáutica Civil dará a conocer inmediatamente los antecedentes a los tribunales correspondientes sin perjuicio de continuar con la investigación.

@@ -1,1 +1,0 @@
-ART. 3 El objetivo de una investigación de accidente o incidente de aviación es determinar las causas que lo han producido, adoptar medidas tendientes a evitar su repetición y hacer efectiva la responsabilidad infraccional que existiere.

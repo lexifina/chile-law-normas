@@ -1,1 +1,0 @@
-ART. 10 Es obligación del piloto al mando o explotador de una aeronave, notificar a la DGAC, lo antes posible y por el medio más rápido, la ocurrencia de un accidente de aviación sufrido por una aeronave de matrícula chilena en el extranjero.

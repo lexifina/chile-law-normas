@@ -1,1 +1,0 @@
-ART. 26 Cuando se realice la investigación de un accidente sufrido por una aeronave de matrícula extranjera de un país contratante al Convenio de Aviación Civil en territorio nacional, podrá aceptarse la participación de representantes acreditados y/o asesores nombrados por el Estado de matrícula, del explotador o del fabricante.
