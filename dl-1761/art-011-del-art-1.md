@@ -1,0 +1,1 @@
+Artículo 11.- Los convenios celebrados con arreglo al decreto ley Nº 1.239, de 1975, tendrán vigencia, para todos los efectos legales derivados de dicho cuerpo legal, a contar del 1º de Enero de 1976.
