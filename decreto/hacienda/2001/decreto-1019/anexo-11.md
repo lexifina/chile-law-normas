@@ -1,18 +1,12 @@
 Sección XVIII
-INSTRUMENTOS Y APARATOS DE ÓPTICA, FOTOGRAFÍA O CINEMATOGRAFÍA, DE MEDIDA, CONTROL O PRECISIÓN;
-INSTRUMENTOS Y APARATOS MEDICOQUIRÚRGICOS;
-APARATOS DE RELOJERÍA; INSTRUMENTOS MUSICALES; PARTES Y ACCESORIOS DE ESTOS INSTRUMENTOS O APARATOS
+INSTRUMENTOS Y APARATOS DE ÓPTICA, FOTOGRAFÍA O CINEMATOGRAFÍA, DE MEDIDA, CONTROL O PRECISIÓN; INSTRUMENTOS Y APARATOS MEDICOQUIRÚRGICOS; APARATOS DE RELOJERÍA; INSTRUMENTOS MUSICALES; PARTES Y ACCESORIOS DE ESTOS INSTRUMENTOS O APARATOS
 CAPITULO 90
-Instrumentos y aparatos de óptica,
-fotografía o cinematografía,
-de medida, control o precisión;
-instrumentos y aparatos medicoquirúrgicos; partes y accesorios de estos instrumentos o aparatos
+Instrumentos y aparatos de óptica, fotografía o cinematografía, de medida, control o precisión; instrumentos y aparatos medicoquirúrgicos; partes y accesorios de estos instrumentos o aparatos
 Notas.
 1. Este Capítulo no comprende:
 a) los artículos para usos técnicos, de caucho vulcanizado sin endurecer (partida 40.16), cuero natural o cuero regenerado (partida 42.04) o materia textil (partida 59.11);
 b) los cinturones, fajas y demás artículos de materia textil cuyo efecto sea sostener o mantener un órgano como única consecuencia de su elasticidad (por ejemplo: fajas de maternidad, torácicas o abdominales, vendajes para articulaciones o músculos) (Sección XI);
-c) los productos refractarios de la partida 69.03;
-los artículos para usos químicos u otros usos técnicos de la partida 69.09;
+c) los productos refractarios de la partida 69.03; los artículos para usos químicos u otros usos técnicos de la partida 69.09;
 d) los espejos de vidrio sin trabajar ópticamente de la partida 70.09 y los espejos de metal común o metal precioso, que no tengan las características de elementos de óptica (partida 83.06 o Capítulo 71);
 e) los artículos de vidrio de las partidas 70.07, 70.08, 70.11, 70.14, 70.15 ó 70.17;
 f) las partes y accesorios de uso general, tal como se definen en la Nota 2 de la Sección XV, de metal común (Sección XV) y artículos similares de plástico (Capítulo 39);
@@ -1311,8 +1305,7 @@ espirales KL 7 KN-06
 9114.4000 - Platinas y puente KL 7 KN-06
 9114.9000 - Las demás KL 7 KN-06
 CAPITULO 92
-Instrumentos musicales;
-sus partes y accesorios
+Instrumentos musicales; sus partes y accesorios
 Notas.
 1. Este Capítulo no comprende:
 a) las partes y accesorios de uso general, tal como se definen en la Nota 2 de la Sección XV, de metal común (Sección XV) y artículos similares de plástico (Capítulo 39);
@@ -1321,7 +1314,8 @@ c) los instrumentos y aparatos que presenten el carácter de juguete (partida 95
 d) las escobillas y demás artículos de cepillería para limpieza de instrumentos musicales (partida 96.03);
 e) los instrumentos y aparatos que presenten el carácter de objetos de colección o antigüedades (partidas 97.05 ó 97.06).
 2. Los arcos, palillos y artículos similares para instrumentos musicales de las partidas 92.02 ó 92.06, que se presenten en número correspondiente a los instrumentos a los cuales se destinen, se clasificarán con ellos.
-Las tarjetas, discos y rollos de la partida 92.09 se clasifican en esta partida, aunque se presenten con los instrumentos o aparatos a los que estén destinados.
+Las tarjetas, discos y rollos de la partida 92.09 se clasifican en esta partida, aunque se presenten con los instrumentos o aparatos a los que estén
+destinados.
 Estad.
 Partida Código Glosa U.A. Adv. Unidad
 del S.A. Código
@@ -1548,11 +1542,7 @@ y fundas.
 Sección XX
 MERCANCÍAS Y PRODUCTOS DIVERSOS
 CAPITULO 94
-Muebles; mobiliario medicoquirúrgico; artículos de cama
-y similares; aparatos de alumbrado no expresados ni
-comprendidos en otra parte; anuncios, letreros y
-placas indicadoras luminosos y artículos
-similares; construcciones prefabricadas
+Muebles; mobiliario medicoquirúrgico; artículos de cama y similares; aparatos de alumbrado no expresados ni comprendidos en otra parte; anuncios, letreros y placas indicadoras luminosos y artículos similares; construcciones prefabricadas
 Notas.
 1. Este Capítulo no comprende:
 a) los colchones, almohadas y cojines, neumáticos o de agua, de los Capítulos 39, 40 ó 63;
@@ -1814,8 +1804,7 @@ prefabricadas.
 9406.0030 - Oficinas KB 7 KN-06
 9406.0090 - Las demás KB 7 KN-06
 CAPITULO 95
-Juguetes, juegos y artículos para recreo o deporte;
-sus partes y accesorios
+Juguetes, juegos y artículos para recreo o deporte; sus partes y accesorios
 Notas.
 1. Este Capítulo no comprende:
 a) las velas para árboles de Navidad (partida 34.06);
@@ -2070,8 +2059,7 @@ f) los artículos del Capítulo 90 (por ejemplo: monturas [armazones] de gafas [
 g) los artículos del Capítulo 91 (por ejemplo: cajas y envolturas similares de relojes o demás aparatos de relojería);
 h) los instrumentos musicales, sus partes y accesorios (Capítulo 92);
 ij) los artículos del Capítulo 93 (armas y sus partes);
-k) los artículos del Capítulo 94 (por ejemplo:
-muebles, aparatos de alumbrado);
+k) los artículos del Capítulo 94 (por ejemplo: muebles, aparatos de alumbrado);
 l) los artículos del Capítulo 95 (por ejemplo: juguetes, juegos, artefactos deportivos);
 m) los artículos del Capítulo 97 (objetos de arte o colección y antigüedades).
 2. En la partida 96.02, se entiende por materias vegetales o minerales para tallar:
@@ -2458,13 +2446,68 @@ Estad.
 Partida Código Glosa U.A. Adv. Unidad
 del S.A. Código
 GLOSAS ARANCELARIAS
-00.01 PERTRECHOS DE PROPIEDAD
-DEL ESTADO, CONSIGNADOS
-O POR CUENTA DE LAS
-FUERZAS ARMADAS,
-CARABINEROS DE CHILE Y
-DIRECCION GENERAL DE
-INVESTIGACIONES.
+00.01 Especies importadas por
+el Ministerio de Defensa
+Nacional, el Estado Mayor
+de la Defensa Nacional, las
+Fuerzas Armadas, Carabineros
+de Chile y la Policía de
+Investigaciones de Chile,
+como también por las
+instituciones y empresas
+dependientes de ellas o que
+se relacionen con el
+Presidente de la República
+por su intermedio, y que
+desarrollen funciones relativas
+a la defensa nacional,
+resguardo del orden y
+seguridad pública, siempre
+que correspondan a maquinaria
+bélica; vehículos de uso
+militar o policial, excluidos
+los automóviles, camionetas y
+buses; armamento y municiones;
+elementos o partes para
+mantenimiento, reparación y
+mejoramiento de maquinaria
+bélica o de armamentos; sus
+repuestos, combustibles y
+lubricantes, y equipos y
+sistemas de información de
+tecnología avanzada y
+emergente utilizados
+exclusivamente para sistemas
+de comando, de control, de
+comunicaciones, computacionales
+y de inteligencia.
+Nota Legal Nacional N°1. Para
+los efectos de esta
+Partida, se entiende por
+maquinaria bélica, los
+aparatos, motores y herramientas
+que se utilizan y preparan para
+la guerra, y excluye a cualquier
+otro tipo de pertrechos tales
+como equipamiento médico,
+medicamentos y vestuario. Por
+vehículo de uso militar y
+policial, se entiende los
+vehículos de guerra y
+policiales terrestres, aéreos
+y marítimos, y se excluye
+a los automóviles, camionetas
+y buses. Los equipos y
+sistemas de información de
+tecnología avanzada y emergente
+utilizados exclusivamente para
+sistemas de comando, de control,
+de comunicaciones,
+computacionales y de
+inteligencia, excluyen el
+equipamiento y programas
+computacionales de uso
+convencional.
 0001.0100 Importaciones de
 carácter reservado. KB L
 0001.9900 Otros. KB L
