@@ -13,3 +13,5 @@ Transportista : Teléfono:
 * El fondo del letrero será de color contrastante con el texto.
 * La altura de las letras con los datos del transportista y el expedidor será de 10 centímetros.
 * La altura de las letras con los datos de la carga y el destinatario será de 20 centímetros.
+En el caso de vehículos que transporten más de una sustancia peligrosa, el letrero aludido sólo indicará el nombre genérico CARGA PELIGROSA y el nombre del expedidor.
+No obstante, a los vehículos con estanques para el transporte de carga peligrosa, que cuenten con uno o más logotipos cuyas letras tengan una altura mínima de 20 cm, y que permitan identificar al expedidor o al destinatario de la carga, no se les exigirá el o los letreros antes señalados.
