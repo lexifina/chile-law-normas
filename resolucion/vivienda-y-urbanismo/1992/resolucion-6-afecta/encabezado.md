@@ -1,0 +1,3 @@
+MODIFICA PLAN REGULADOR DE ARICA EN AREA TERRITORIAL PLAN SECCIONAL "CIUDAD ANTIGUA"
+Núm. 6 afecta.- Iquique, 24 de Abril de 1992.- Vistos: Lo dispuesto en los artículos 2º de la Ley No.16.391 y 12º del D.L. No.1.305 de 1976; los artículos 43º, 44º y 46º del D.F.L. (V. y U.) No. 458/76, Ley General de Urbanismo y Construcciones; el artículo único de la Ley No.18.738; los artículos 447º y 550º de la Ordenanza General de Construcciones y Urbanización; la Resolución Afecta No.001 de 18.01.89, de esta SEREMI; el Decreto Alcaldicio No.1099/91 de 05.09.91. de la I. Municipalidad de Arica; el D.S. (V.y U.) No. 100 de 02.05.90.; el informe del Departamento de Desarrollo Urbano e Infraestructura y demás antecedentes que se acompañan, dicto la siguiente:
+Resolución:
