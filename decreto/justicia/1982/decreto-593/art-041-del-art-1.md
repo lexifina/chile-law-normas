@@ -1,0 +1,1 @@
+Artículo 41.- Para tener derecho a gozar de los beneficios sociales que determine anualmente el directorio, los interesados deberán reunir los requisitos establecidos en los reglamentos respectivos elaborados para el cumplimiento de dichas funciones específicas.
