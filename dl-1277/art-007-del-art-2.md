@@ -1,0 +1,1 @@
+Artículo 7º.- A contar del 1º de Noviembre de cada año, los saldos en moneda nacional y extranjera de los recursos presupuestarios entregados a las respectivas Instituciones que se estime que no se invertirán al 31 de Diciembre, cualquiera que sea su causa, pasarán a incrementar los fondos de las cuentas a que se refiere esta ley.
