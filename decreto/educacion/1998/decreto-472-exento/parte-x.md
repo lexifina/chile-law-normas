@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 472, de 30 de marzo de 1998, se ha aprobado a contar del año 1998, planes y programas especiales de estudio de Educación Media Humanístico-Científica para Adultos, al Liceo Experimental "Lucila Godoy Alcayaga", de Concepción, VIII Región del Bío-Bío.
