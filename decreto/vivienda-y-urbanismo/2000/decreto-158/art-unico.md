@@ -1,0 +1,4 @@
+Artículo único.- Reemplázase el artículo 9º del D.S. Nº 39 (V. y U.), de 1996, por el siguiente:
+''Artículo 9º.- La lista de proyectos priorizados se remitirá al Ministro de Vivienda y Urbanismo para la distribución regional de los recursos asignados al Programa, la que se efectuará ponderando la cartera de proyectos priorizados y el cumplimiento del gasto del año anterior de cada región.
+Con el marco presupuestario a que se refiere el inciso anterior, se definirán los proyectos beneficiados por región, quedando los proyectos restantes en lista de espera, pudiendo cada Secretaría Ministerial de Vivienda y Urbanismo conformar un Banco de Proyectos.
+La lista de los proyectos seleccionados se exhibirá en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en los Municipios respectivos.''.
