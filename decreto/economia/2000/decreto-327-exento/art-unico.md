@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto exento Nº 322 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, que estableció la cuota de captura de Merluza del sur Merluccius australis de aguas interiores para el mes de septiembre de 2000, en el sentido de reemplazar el inciso 1º de la letra b) del artículo 1º, por el siguiente:
+''b) 264 toneladas en el área marítima comprendida entre los paralelos 47° L.S. y 56° L.S., de las cuales 164 toneladas estarán reservadas a la pesca artesanal.''
