@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Cuerpo de Bomberos de San Bernardo", del departamento de La Victoria; y
+2.o Apruébanse los estatutos por que ha de rejirse dicha corporación, que constan de la escritura pública adjunta, otorgada el 26 de febrero último, ante el notario público don Luis B. Undurraga, suplente del titular de este departamento, don Ramon Bueno Espiñeira.
