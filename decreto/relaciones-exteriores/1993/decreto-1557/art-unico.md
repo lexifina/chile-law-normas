@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Complementario de Cooperación en Materia de Desarrollo Urbano y Vivenda, suscrito entre los Gobiernos de las Repúblicas de Chile y Costa Rica el 6 de marzo de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
