@@ -1,0 +1,4 @@
+Artículo único: Modifícase el DS Nº 62 (V. y U.) de 1984, en sentido de agregar al artículo 23 bis A los siguientes incisos séptimo y octavo, pasando los actuales incisos séptimo y octavo a ser noveno y décimo, respectivamente:
+"Cualquiera que sea la modalidad de operación por la que hubiere optado el beneficiario, de producirse cupos en alguna de las otras modalidades que contempla este artículo y mientras no se hubiere concretado la operación, el Director del Serviu podrá autorizar, mediante resoluciones, el cambio de opción del beneficiario, previa renuncia por parte de éste a la modalidad de operación elegida anteriormente.
+Lo dispuesto en este artículo será también aplicable a aquellos asignatarios de vivienda a los que, por razones de fuerza mayor, el Serviu no les ha otorgado el correspondiente título de dominio.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
