@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 15 de septiembre de 2003, a doña Carmen Marcela Leyton Calderón (RUT.
+Nº10.538.592-7), Profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Valparaíso (Valparaíso).
+2º.- La persona individualizada, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada de conformidad con el artículo 14 de la ley Nº18.834, sin esperar la total tramitación de este decreto.
+3º.- Impútese el gasto que demande este decreto a la partida 21-01-01, subtítulo 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación y Cooperación (Serplac V Región).
