@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Cultural de Artesanos Mapuches Chilenos", que podrá usar también el nombre "O.N.G. Talleres Artesanos y Encuentros Mapuches", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1537/2003, con fecha 11 de febrero de 2003, ante el Notario Público de Valparaíso, de don Luis Fischer Yávar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
