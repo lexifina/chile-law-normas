@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Compañía Minera Huasco S.A.'', con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de mayo de 1999 y 30 de mayo de 2000, ambas otorgadas ante el Notario Público de Vallenar, don Hernán Zúñiga Acevedo.
