@@ -1,62 +1,62 @@
 1º.- Llámase a inscripción de postulantes para el Sistema de Subsidio Habitacional para la Atención del Sector Rural (primer llamado 1997), de conformidad a las disposiciones del D.S. Nº 167, (V. y U.), de 1986, y sus modificaciones, y en especial a lo dispuesto en su Título I.
 2º.- Llámase asimismo a inscripción de postulantes para el Sistema de Subsidio Habitacional para la Atención del Sector Rural, en la modalidad de postulación para la adquisición o construcción de viviendas rurales emplazadas en asentamientos poblacionales (I llamado 1997), de conformidad a las disposiciones del D.S. Nº 167, (V. y U.), de 1986, y sus modificaciones, y en especial a lo dispuesto en su Título II.
 3º.- Llámase además a inscripción de postulantes para el Sistema de Subsidio Habitacional para la Atención del Sector Rural, en la modalidad de postulación colectiva con proyectos de saneamiento sanitario para predios rurales (llamado 1-97), de conformidad a las disposiciones del D.S. Nº 167, (V. y U.), de 1986, y sus modificaciones, y en especial a lo dispuesto en su Título III.
-4º.- Fíjase en el equivalente a 437.652 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el primer llamado 1997, dispuesto en el número 1º de esta resolución; en el equivalente a 561.328 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el I llamado 1997 a postulación para la adquisición o construcción de viviendas rurales emplazadas en asentamientos poblacionales, dispuesto en el número 2º de esta resolución; y, en el equivalente a 51.020 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el llamado 1-97 a postulación colectiva con proyectos de saneamiento sanitario para predios rurales, dispuesto en el número 3º de esta resolución.
+4º.- Fíjase en el equivalente a 495.322 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el primer llamado 1997, dispuesto en el número 1º de esta resolución; en el equivalente a 520.558 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el I llamado 1997 a postulación para la adquisición o construcción de viviendas rurales emplazadas en asentamientos poblacionales, dispuesto en el número 2º de esta resolución; y, en el equivalente a 26.620 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el llamado 1-97 a postulación colectiva con proyectos de saneamiento sanitario para predios rurales, dispuesto en el número 3º de esta resolución.
 Dichos montos se distribuirán regionalmente de la siguiente forma:
 a) Primer llamado 1997 del Sistema de Subsidio Habitacional para la Atención del Sector Rural (Título I):
-Región de Postulación Monto de Recursos Presupuestarios
-que se destinarán a la Región
+Región de Monto de recursos presupuestarios
+Postulación que se destinarán a la Región
 (U.F.)
 I 0
-II 1.440
+II 2.340
 III 2.060
 IV 25.030
 V 25.180
 VI 58.200
-VII 56.490
+VII 61.490
 VIII 52.630
-IX 82.490
-X 101.770
+IX 85.060
+X 114.170
 XI 0
-XII 2.150
-R.M. 30.212
-TOTAL 437.652
+XII 3.250
+R.M. 65.912
+Total 495.322
 b) I llamado 1997 a postulación para la adquisición o construcción de viviendas rurales emplazadas en asentamientos poblacionales (Título II):
-Región de Postulación Monto de Recursos Presupuestarios
-que se destinarán a la Región
+Región de Monto de recursos presupuestarios
+Postulación que se destinarán a la Región
 (U.F.)
 I 0
-II 200
-III 200
+II 0
+III 900
 IV 27.000
 V 31.920
 VI 39.600
 VII 48.908
 VIII 104.200
-IX 77.690
-X 31.210
+IX 75.820
+X 27.210
 XI 0
-XII 400
-R.M. 200.000
-TOTAL 561.328
+XII 0
+R.M. 165.000
+Total 520.558
 c) Llamado 1-97 a postulación colectiva con proyectos de saneamiento sanitario para predios rurales (Título III):
-Región de Postulación Monto de Recursos Presupuestarios
-que se destinarán a la Región
+Región de Monto de recursos presupuestarios
+Postulación que se destinarán a la Región
 (U.F.)
 I 0
-II 700
-III 700
+II 0
+III 0
 IV 1.400
 V 1.400
-VI 7.500
-VII 11.320
+VI 0
+VII 6.320
 VIII 17.500
-IX 700
-X 8.400
+IX 0
+X 0
 XI 0
-XII 700
-R.M. 700
-TOTAL 51.020
+XII 0
+R.M. 0
+Total 26.620
 5º.- En cada uno de estos llamados los recursos regionales podrán ser redistribuidos a nivel provincial por el respectivo Secretario Ministerial de Vivienda y Urbanismo, mediante resoluciones que se publicarán en el Diario Oficial, dentro del plazo de 30 días corridos contados desde el último día del período de postulación fijado para estos llamados, conforme a lo dispuesto en el inciso final del artículo 6º del D.S. Nº 167, (V. y U.), de 1986. En cada uno de estos llamados, los recursos regionales o provinciales, si fuere el caso, se distribuirán por tipo de postulación, cuando corresponda, atendiendo al porcentaje de postulantes que se inscriban durante el "período de postulación", en cada región, provincia y tipo de postulación (individual o colectiva), en relación al total de postulantes inscritos en la respectiva región y provincia, cuando corresponda. El número de postulantes seleccionados dentro del respectivo llamado en cada región de postulación, o provincia si procede, y tipo de postulación, alcanzará hasta el número de Certificados de Subsidio susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que, para cada caso, se fija en el número anterior, en la forma prevista en los artículos 6º y 19 del D.S. Nº 167, (V. y U.), de 1986, y sus modificaciones.
 Lo anterior es sin perjuicio de las redistribuciones que pudieren practicarse como consecuencia de lo dispuesto en el inciso tercero del artículo 20 del D.S. Nº 167, (V. y U.), de 1986.
 6º.- Los llamados a inscripción dispuestos en los números 1º, 2º y 3º de esta resolución se efectuarán por tipo de postulación en el caso señalado en el número 1º y en el número 2º, a nivel regional y provincial, cuando corresponda, y el subsidio que obtenga el postulante seleccionado deberá ser aplicado al financiamiento de una vivienda nueva y terminada, definitiva, segura e higiénica, o, en el caso a que se refiere el Título III, al saneamiento sanitario de un predio rural, en todos estos casos (Título I, II y III), emplazado en cualquier lugar del territorio nacional de la misma región o provincia de postulación, excluidas las áreas urbanas de más de 2.500 habitantes, según el Censo de Población efectuado en 1992, que corresponde al último del cual se dispone de datos publicados con anterioridad a la fecha de este llamado. No obstante lo anterior, el subsidio que obtenga el postulante en este llamado podrá aplicarse en las localidades urbanas de más de 2.500 habitantes que a continuación se indican:
