@@ -1,0 +1,1 @@
+1.- Modifícase la resolución Nº 576, del 21 de junio de 2002, que llama a postulación a subsidios de viviendas progresivas, correspondiente al tercer llamado a postulación de la Región Metropolitana, en el sentido de reemplazar los recursos disponibles para este llamado, en un total de 486.600 UF.
