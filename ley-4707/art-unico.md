@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al ex-contramaestre de máquinas de la Armada, don Remigio Pradenas Cisternas, el derecho a gozar de la pensión de retiro que le corresponde como inválido absoluto".
