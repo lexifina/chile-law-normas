@@ -1,0 +1,1 @@
+Autorízase al Sindicato de Trabajadores Independientes Taxistas de Cauquenes, para usar en los costados exteriores de los vehículos adscritos al servicio, un logotipo con el nombre que los identifique y el número telefónico donde pueden ser requeridos sus servicios, "Radiotaxis Cauquenes S.T.I.T.C.".
