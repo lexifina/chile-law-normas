@@ -1,4 +1,4 @@
-Artículo primero: Apruébase el siguiente ''Reglamento sobre Servicios de Información Aeronáutica'', que se individualizará en la reglamentación aeronáutica como DAR-15, cuyo cumplimiento corresponde a la Dirección General de Aeronáutica Civil.
+Artículo primero: Apruébase el siguiente "Reglamento sobre Servicios de Información Aeronáutica", que se individualizará en la reglamentación aeronáutica como DAR-15, cuyo cumplimiento corresponde a la Dirección General de Aeronáutica Civil.
 Preámbulo
 De acuerdo al Convenio de Aviación Civil Internacional suscrito por el Estado de Chile en Chicago, en el año 1944, nuestro país, en su calidad de Estado Contratante, convino en adoptar, en lo posible, las normas y métodos recomendados por la Organización de Aviación Civil Internacional (OACI).
 El 15 de mayo de 1953, el Consejo de la OACI adoptó como Anexo 15 al Convenio la primera serie de normas y métodos recomendados referido a materias de los Servicios de Información Aeronáutica.
@@ -10,6 +10,8 @@ Definiciones
 1.1 En el presente Reglamento Aeronáutico, los términos y expresiones indicadas a continuación, tendrán el significado que en cada caso se indica:
 Aeródromo
 Es toda área delimitada, terrestre o acuática habilitada por la autoridad aeronáutica y destinada a la llegada, salida y maniobra de aeronaves en la superficie.
+AEROPUERTO
+Aeródromo público que se encuentra habilitado para la salida y llegada de aeronaves en vuelos internacionales.
 AIRAC
 Una sigla (Reglamentación y Control de Información Aeronáutica) que significa el sistema que tiene por objeto la notificación anticipada, basada en fechas comunes de entrada en vigor, de las circunstancias que requieren cambios importantes en los métodos de operación.
 ASHTAM
@@ -83,7 +85,7 @@ Verificación
 Confirmación mediante examen y aporte de pruebas objetivas de que se han cumplimentado los requisitos especificados.
 Pruebas objetivas son aquellas informaciones que pueden demostrarse como verdaderas, basadas en hechos obtenidos mediante observaciones, mediciones, ensayos u otros medios.
 Zonas Especiales Restringidas
-Zonas determinadas del territorio nacional y espacios aéreos, en los cuales la autoridad aeronáutica podrá prohibir o restringir el vuelo y aterrizaje de aeronaves por razones de seguridad nacional o de carácter militar, tales como regimientos, polvorines, buques de guerra, puertos, plantas nucleares, hospitales, cárceles y otros.
+Zonas determinadas del territorio nacional y espacios aéreos, en los cuales la autoridad aeronáutica podrá prohibir o restringir el vuelo y aterrizaje de aeronaves por razones de seguridad nacional o de carácter militar, tales como regimientos, bases aéreas, polvorines, buques de guerra, puertos, plantas nucleares, hospitales, cárceles y otros.
 Zona Peligrosa
 Espacio aéreo de dimensiones definidas en el cual pueden desplegarse, en determinados momentos, actividades peligrosas para el vuelo de las aeronaves.
 Zona Prohibida
@@ -99,13 +101,13 @@ b) la iniciación del NOTAM,
 c) la preparación de Boletines de Información previa al Vuelo (PIB),
 d) la iniciación de Circulares de Información Aeronáutica (AIC),
 e) la preparación de Suplementos a la AIP, y
-f) la preparación de Listas de Verificación y Resúmenes de NOTAM.
+f) la preparación de Listas de Verificación de NOTAM.
 2.2 Cumplimiento del Reglamento.
 2.2.1 Las normas contenidas en el presente reglamento serán complementadas por disposiciones específicas que por su naturaleza puedan ser objeto de cambios frecuentes y se consignarán en los Procedimientos de los Reglamentos Aeronáuticos (DAP), que publica la Dirección General de Aeronáutica Civil.
 De igual modo, la autoridad aeronáutica en mérito a las facultades establecidas en su ley orgánica, podrá emitir Normas Aeronáuticas (DAN) específicas afines sobre las materias propias de este reglamento tendientes a perfeccionar su contenido.
 2.2.2 Las normas contenidas en el presente reglamento serán de aplicación a los servicios y entidades que originen información aeronáutica apropiada y oportuna para la seguridad, regularidad y eficiencia de la navegación aérea, y a los Servicios de Información Aeronáutica encargados de difundirla, de modo que su cumplimiento permita suministrar información adecuada a las necesidades:
 a) del personal de operaciones de vuelo, incluyendo a las tripulaciones, personal de planificación de vuelo y de simuladores de vuelo; y
-b) de la dependencia de Servicios de Tránsito Aéreo responsable del Servicio de Información de Vuelo y del Servicio a cargo de la información previa al vuelo.
+b) de las dependencias de los Servicios de Tránsito Aéreo responsables del Servicio de Información de Vuelo (FIS) y de la Oficina de Notificación de los Servicios de Tránsito Aéreo (ARO).
 2.2.3 Es obligación del piloto al mando de una aeronave, familiarizarse con toda la información disponible apropiada al vuelo proyectado.
 2.3 Sistema de calidad.
 2.3.1 Se deberá aplicar un sistema de calidad debidamente organizado con los procedimientos, procesos y recursos requeridos para implantar la gestión de calidad en cada una de las etapas funcionales, indicadas en 2.1.1.
@@ -114,8 +116,8 @@ b) de la dependencia de Servicios de Tránsito Aéreo responsable del Servicio d
 2.3.4 El grado de exactitud de los datos aeronáuticos estará basado en un nivel de probabilidad del noventa y cinco por ciento (95%).
 2.3.5 Los servicios responsables verificarán y coordinarán a fondo los textos que hayan de expedirse como parte de la Documentación Integrada de Información Aeronáutica, antes de presentarlos al servicio de información aeronáutica para asegurarse de que antes de su distribución se ha incluido toda la información necesaria y de que ésta es correcta en todos sus detalles.
 2.4 Intercambio de información aeronáutica entre Estados.
-2.4.1 El Servicio de Información Aeronáutica de la Dirección General de Aeronáutica Civil estará calificado para responder a peticiones de información aeronáutica originada por otros Estados, referida a Publicaciones de Información Aeronáutica, Enmiendas AIP, Suplementos AIP, NOTAM, Circulares de Información Aeronáutica, Listas de Verificación y Resúmenes NOTAM.
-2.4.2 La Oficina NOTAM Internacional del Servicio de Información Aeronáutica será la dependencia que ejecutará el intercambio de NOTAM originados por Chile y por otros Estados con los cuales existan acuerdos.
+2.4.1 El Servicio de Información Aeronáutica de la Dirección General de Aeronáutica Civil estará calificado para responder a peticiones de información aeronáutica originada por otros Estados, referida a Publicaciones de Información Aeronáutica, Enmiendas AIP, Suplementos AIP, NOTAM, Circulares de Información Aeronáutica y Listas de Verificación de NOTAM.
+2.4.2 La Oficina NOTAM Internacional será la dependencia que ejecutará el intercambio de NOTAM originados por Chile y por otros Estados con los cuales existan acuerdos.
 2.5 Especificaciones generales.
 2.5. Uso de las abreviaturas.
 2.5.1.1 El Servicio de Información Aeronáutica podrá usar abreviaturas oficiales, siempre que sean aplicables y cuya utilización facilite la difusión de la información.
@@ -127,12 +129,11 @@ b) de la dependencia de Servicios de Tránsito Aéreo responsable del Servicio d
 2.7.1 A toda zona prohibida, restringida y peligrosa establecida por la autoridad aeronáutica, se le asignará un código de identificación y se promulgarán detalles completos de cada zona.
 2.7.2 El código así asignado se empleará para identificar las zonas en todas las notificaciones posteriores correspondientes a las mismas.
 2.7.3 El código de identificación se compondrá de dos elementos de letras y cifras como sigue:
-a) La letra ''P'' para Zona Prohibida, ''R'' para Zona Restringida y ''D'' para Zona Peligrosa, según corresponda; y
+a) La letra "P" para Zona Prohibida, "R" para Zona Restringida y "D" para Zona Peligrosa, según corresponda; y
 b) Un número, no duplicado.
 2.7.4 Para evitar confusiones, los números de identificación no volverán a utilizarse durante un período de un año por lo menos, después de suprimirse la zona a que se refiere.
 2.7.5 En el código de identificación de las zonas utilizadas temporalmente no se empleará el elemento numérico.
-2.8 Identificación de zonas especiales restringidas.
-Aquellas zonas especiales prohibidas o restringidas al vuelo de las aeronaves, no utilizarán códigos de identificación.
+2.8 Identificación de zonas especiales restringidas. Aquellas zonas especiales prohibidas o restringidas al vuelo de las aeronaves, no utilizarán códigos de identificación.
 CAPITULO 3
 Publicación de Información Aeronáutica (AIP)
 3.1 Contenido.
@@ -147,18 +148,18 @@ a) GEN-1, Reglamentos y requisitos nacionales;
 b) GEN-2, Tablas y Códigos;
 c) GEN-3, Servicios;
 d) GEN-4, Derechos por el uso de aeródromos/helipuertos y servicios de navegación aérea.
-3.1.4 La AIP incluirá en la Parte 2 - ''En ruta'' (ENR), las siguientes secciones:
+3.1.4 La AIP incluirá en la Parte 2 - "En ruta" (ENR), las siguientes secciones:
 a) ENR 1 - Reglas y procedimientos generales;
-b) ENR 2 - Espacio aéreo ATS;
+b) ENR 2 - Espacio aéreo de los Servicios de Tránsito Aéreo;
 c) ENR 3 - Rutas ATS;
 d) ENR 4 - Radioayudas y sistemas para la navegación;
-e) ENR 5 - Alertas para la navegación.
-3.1.5 La AIP incluirá en la Parte 3 - ''Aeródromos'' (AD), las siguientes secciones:
-a) AD 1 - Introducción a los aeródromos/helipuertos;
-b) AD 2 - Aeródromos; planos de obstáculos Tipo A y cartas topográficas para aproximación de precisión;
-c) AD 3 - Helipuertos.
-3.1.6 La AIP-Chile se publicará en dos volúmenes. El volumen 1 contendrá lo indicado en 3.1.3, 3.1.4 y 3.1.5, y el volumen 2 lo relativo a las Cartas Aeronáuticas. Este volumen se denominará ''Manual AIP-MAP'' y será publicado en forma especial en tamaño reducido, para facilitar su consulta en cabina a las tripulaciones de vuelo.
-3.1.6.1 Las cartas aeronáuticas que se enumeran alfabéticamente a continuación, formarán parte del volumen 2 de la AIP (AIP-MAP), o podrán distribuirse por separado a quienes reciban la Publicación de Información Aeronáutica, sólo cuando estén disponibles para aeropuertos/helipuertos designados:
+e) ENR 5 - Avisos para la navegación.
+3.1.5 La AIP incluirá en la Parte 3 - "Aeródromos" (AD), las siguientes secciones:
+a) AD 1 - Introducción a los aeródromos/ helipuertos;
+b) AD 2 - Aeropuertos; planos de obstáculos Tipo A y cartas topográficas para aproximación de precisión;
+c) AD 3 - Aeródromos y Helipuertos.
+3.1.6 La AIP-Chile se publicará en dos volúmenes. El volumen 1 contendrá lo indicado en 3.1.3, 3.1.4 y 3.1.5, y el volumen 2 lo relativo a las Cartas Aeronáuticas. Este volumen se denominará "Manual AIP-MAP" y será publicado en forma especial en tamaño reducido, para facilitar su consulta en cabina a las tripulaciones de vuelo.
+3.1.6.1 Las cartas aeronáuticas que se enumeran alfabéticamente a continuación, formarán parte del volumen 2 de la AIP (AIP-MAP), o podrán distribuirse por separado a quienes reciban la Publicación de Información Aeronáutica, sólo cuando estén disponibles para aeropuertos y aeródromos designados:
 a) Carta de aproximación por instrumentos;
 b) Carta de aproximación visual;
 c) Carta de área;
@@ -168,6 +169,7 @@ f) Plano de aeródromo/helipuerto;
 g) Plano de aeródromo para movimientos en tierra;
 h) Plano de estacionamiento y atraque de aeronaves;
 i) Cartas de Navegación en Ruta.
+j) Concentración de aves en las cercanías del aeródromo.
 3.1.6.2 Cuando sea apropiado, se usarán cartas, mapas o diagramas para complementar o reemplazar las tablas o el texto de las publicaciones de información aeronáutica.
 3.2 Especificaciones relativas a las Enmiendas AIP.
 3.2.1 Las modificaciones permanentes de la AIP se publicarán como Enmiendas AIP, y las modificaciones temporales de larga duración de tres meses o más, se publicarán como Suplementos AIP.
@@ -179,7 +181,7 @@ i) Cartas de Navegación en Ruta.
 3.3.1 Las modificaciones temporales de larga duración de tres meses o más y la información de corta duración que sea extensa o que contenga gráficos se publicarán también como Suplementos AIP.
 3.3.2 Se asignará a cada Suplemento AIP un número de serie que será consecutivo y basado en el año civil.
 3.3.3 Las páginas de los Suplementos AIP se mantendrán insertadas en el primer volumen mientras permanezca la validez de todo o de parte de su contenido.
-3.3.4 Se expedirá una lista de verificación de los Suplementos AIP vigentes a intervalos de no más de un mes. Esta información se expedirá mediante el resumen mensual, impreso en lenguaje claro, de los NOTAM vigentes.
+3.3.4 Se expedirá una lista de verificación de los Suplementos AIP vigentes a intervalos de no más de un mes. Esta información se expedirá mediante la Lista de verificación de los NOTAM vigentes.
 CAPITULO 4
 NOTAM
 4.1 Iniciación.
@@ -197,28 +199,28 @@ Para los efectos de proporcionar mediante NOTAM, información de importancia que
 4.4 Especificaciones generales.
 4.4.1 Los NOTAM se clasificarán mediante un sistema alfabético de serie más un número consecutivo basado en el año civil.
 4.4.1.1 Si los NOTAM distribuidos corresponden a más de una serie, cada una se identificará por separado mediante una letra.
-4.4.1.2 Cuando se expida un NOTAM según el sistema reglamentado (AIRAC) se identificará por la sigla ''AIRAC''.
-4.4.1.3 Cada NOTAM será lo más conciso posible y se redactará de modo que se entienda claramente, sin referirse a otro documento.
+4.4.1.2 Cuando se expida un NOTAM según el sistema reglamentado (AIRAC) se identificará por la sigla "AIRAC".
+4.4.1.3 Cada NOTAM será lo más conciso posible y se redactará de modo que se entienda claramente, sin necesidad de recurrir a otro documento.
 4.4.1.4 Toda información contenida en los NOTAM y Suplementos AIP que haga necesaria la enmienda de la Publicación de Información Aeronáutica, se confirmará mediante una Enmienda o Errata de tal publicación, con el mínimo de demora.
-4.4.1.5 Cuando la información de un NOTAM haya sido incorporada mediante una Enmienda a la Publicación de Información Aeronáutica, esta situación se comunicará en la enmienda misma o en la próxima Lista de Verificación de NOTAM y Resúmenes de NOTAM.
-4.4.1.6 Cuando se expida un NOTAM que cancele, enmiende o sustituya un NOTAM anterior, se indicará el número de serie del NOTAM expedido previamente.
-4.4.1.7 Los indicadores de Lugar contenidos en el texto de todo NOTAM, corresponderán a los de la lista oficial del Servicio de Telecomunicaciones de la Dirección General de Aeronáutica Civil.
+4.4.1.5 Cuando la información de un NOTAM haya sido incorporada mediante una Enmienda a la Publicación de Información Aeronáutica, esta situación se comunicará en la enmienda misma o en la próxima Lista de Verificación de NOTAM.
+4.4.1.6 Cuando se expida un nuevo NOTAM que cancele o sustituya el que se encontraba vigente, se indicará el número de serie de este último.
+4.4.1.7 Los indicadores de Lugar contenidos en el texto de un NOTAM, corresponderán a los de la lista oficial del Servicio de Telecomunicaciones de la Dirección General de Aeronáutica Civil.
 4.4.1.8 Si el Servicio de Telecomunicaciones de la Dirección General de Aeronáutica Civil no ha asignado Indicador de Lugar en ciertas localidades, éste se escribirá en lenguaje claro.
-4.4.1.9 Se emitirá por la AFTN una Lista de Verificación de los NOTAM vigentes, a intervalos de no más de un mes. Se preparará además, con la menor demora, un resumen impreso en lenguaje claro de los NOTAM vigentes, que se despachará a intervalos de no más de un mes, por correo, a los destinatarios de los NOTAM.
+4.4.1.9 Se emitirá por la AFTN una Lista de Verificación de los NOTAM vigentes, a intervalos de no más de un mes.
 4.5 Distribución.
-4.5.1 La Oficina NOTAM internacional (NOF) determinará la distribución nacional e Internacional.
+4.5.1 La Oficina NOTAM internacional (NOF) determinará la distribución nacional e Internacional de los NOTAM.
 4.5.1.1 El intercambio internacional de NOTAM tendrá lugar por acuerdo mutuo entre las Oficinas NOTAM Internacionales interesadas.
-4.5.1.2 El intercambio de NOTAM internacionales entre Oficinas NOTAM Internacionales se limitará, en cuanto sea posible, a las necesidades de los Estados interesados que los reciben, por medio de series separadas para los vuelos internacionales y nacionales.
+4.5.1.2 El intercambio de NOTAM internacionales entre Oficinas NOTAM Internacionales se limitará, en cuanto sea posible, a las necesidades de los Estados interesados que los reciben, por medio de series separadas para los vuelos que se realizan dentro del país y los internacionales.
 4.5.1.3 La distribución de NOTAM se limitará a las necesidades de planificación del vuelo a desarrollar y a la información concerniente a las instalaciones de aeródromos importantes, a las ayudas a la navegación aérea en ruta y a los acontecimientos relevantes que pudieran afectar la operación.
 4.5.1.4 Siempre que sea posible, se empleará la red de telecomunicaciones fijas aeronáuticas (AFTN) para la distribución de NOTAM.
 4.5.1.5 Cuando de conformidad con 4.6.1.2, Chile acuerde utilizar un sistema de distribución predeterminada para los NOTAM transmitidos por la Red de Telecomunicaciones Fijas Aeronáuticas, el Servicio de Información Aeronáutica (AIS) tramitará con los países interesados la concreción de dichos acuerdos, según los procedimientos del Servicio de Telecomunicaciones Aeronáuticas de la Dirección General de Aeronáutica Civil.
-4.5.1.6 La información relativa a depósitos de nieve, hielo y agua estancada en el pavimento de los aeródromos contendrá los datos, cuando se notifiquen por medio de un SNOWTAM, en el orden indicado en el formato de los Procedimientos (DAP) del Servicio de Información Aeronáutica.
-4.5.1.7 La información relativa a un cambio de importancia para las operaciones en la actividad volcánica, erupción volcánica o nube de cenizas volcánicas contendrá los datos, cuando se notifiquen por medio de un ASHTAM, en el orden indicado en el formato de los Procedimientos (DAP) del Servicio de Información Aeronáutica.
+4.5.1.6 La información relativa a depósitos de nieve, hielo y agua estancada en el pavimento de los aeródromos contendrá los datos, cuando se notifiquen por medio de un SNOWTAM, en el orden indicado en el formato de los Procedimientos del Servicio de Información Aeronáutica.
+4.5.1.7 La información relativa a un cambio de importancia para las operaciones en la actividad volcánica, erupción volcánica o nube de cenizas volcánicas contendrá los datos, cuando se notifiquen por medio de un ASHTAM, en el orden indicado en el formato de los Procedimientos del Servicio de Información Aeronáutica.
 4.6 Especificaciones para la distribución de NOTAM.
-4.6.1 Los NOTAM se prepararán de conformidad con las disposiciones correspondientes de los procedimientos del Servicio de Telecomunicaciones Aeronáuticas.
+4.6.1 Los NOTAM para distribución se prepararán de conformidad con las disposiciones correspondientes de los procedimientos del Servicio de Telecomunicaciones Aeronáuticas.
 4.6.1.1 Cuando los NOTAM se envíen por otro medio que no sea la red de telecomunicaciones fijas aeronáuticas se empleará un grupo de 6 dígitos de fecha y hora que indique la fecha y hora de depósito del NOTAM y la identificación del remitente, que deberá preceder al texto.
-4.6.1.2 Los NOTAM transmitidos por el Servicio de Telecomunicaciones Internacionales se compondrán del Código NOTAM de la OACI, complementado mediante abreviaturas, indicadores, identificadores, designadores, distintivos de llamada, frecuencias, cifras y lenguaje claro.
-4.6.1.3 El texto de todo NOTAM contendrá la información en el orden que se indica en el Formato NOTAM que aparece en el Procedimiento pertinente (DAP), del AIS.
+4.6.1.2 La información para la distribución de los NOTAM transmitidos por el Servicio de Telecomunicaciones Aeronáuticas, estará compuesta por el código NOTAM de la OACI, complementada de abreviaturas, indicadores, identificadores, designadores, distintivos de llamadas, frecuencias, cifras y lenguaje claro.
+4.6.1.3 El texto de todo NOTAM contendrá la información en el orden que se indica en el Formato NOTAM que aparece en el Procedimiento pertinente del Servicio de Información Aeronáutica, AIS.
 4.7 Medios de Telecomunicaciones de la Oficina NOTAM Internacional (NOF).
 4.7.1 La Oficina NOTAM Internacional estará conectada por medio de la Red de Telecomunicaciones Fijas Aeronáuticas con los siguientes puntos del territorio:
 a) Centros de Control de Area; y
@@ -226,7 +228,7 @@ b) Aeródromos que proporcionan información previa y posterior al vuelo.
 CAPITULO 5
 Reglamentación y Control de Información Aeronáutica (AIRAC)
 5.1 Sistema reglamentado.
-5.1.1 La información relativa a las circunstancias mencionadas en los Procedimientos Aeronáuticos (DAP) de los Servicios de Información Aeronáutica correspondientes, se distribuirá mediante el sistema reglamentado (AIRAC), es decir, basando el establecimiento, suspensión o cambios importantes en una serie de fechas comunes de entrada en vigor a intervalos de 28 días.
+5.1.1 La información relativa a las circunstancias mencionadas en los Procedimientos Aeronáuticos de los Servicios de Información Aeronáutica correspondientes, se distribuirá mediante el sistema reglamentado (AIRAC), es decir, basando el establecimiento, suspensión o cambios importantes en una serie de fechas comunes de entrada en vigor a intervalos de 28 días.
 5.1.2 La información será distribuida por la dependencia AIS por lo menos con 42 días de antelación respecto a la fecha de entrada en vigor, de forma que los destinatarios puedan recibirla por lo menos 28 días antes de dicha fecha; y la información notificada no se modificará de nuevo por lo menos hasta 28 días después de la entrada en vigor, a menos que la circunstancia notificada sea de carácter temporal y no subsista por todo el período.
 5.1.3 Cuando no se haya presentado ninguna información para ser publicada en la fecha AIRAC, se iniciará la notificación NIL y se distribuirá mediante NOTAM, no más tarde de un ciclo antes de la fecha de entrada en vigor del AIRAC de que se trate.
 5.1.4 Deberá evitarse utilizar la fecha del ciclo AIRAC comprendida entre el 21 de diciembre y el 17 de enero inclusive, como fecha de entrada en vigor para la introducción de modificaciones importantes según el sistema AIRAC.
@@ -249,7 +251,7 @@ c) enumeración descriptiva del equipo para la limpieza de nieve.
 6.3.2 A cada AIC se asignará un número de serie que deberá ser consecutivo y basado en el año civil.
 6.3.3 Se expedirá, con la misma distribución que las AIC, por lo menos una vez al año, una lista recapitulativa de las AIC vigentes.
 CAPITULO 7
-Información Anterior y Posterior al Vuelo
+DATOS E INFORMACION ANTERIOR Y POSTERIOR AL VUELO
 7.1 Información anterior al vuelo
 7.1.1 En todos los aeropuertos y en aquellos aeródromos en que la DGAC proporcione servicios aeronáuticos, se suministrará al personal de operaciones de vuelo y a las tripulaciones, la información aeronáutica indispensable para la seguridad, regularidad y eficiencia de la navegación aérea y la relativa a las etapas que se inician en un aeródromo.
 7.1.2 La información aeronáutica facilitada para el planeamiento previo al vuelo en los aeródromos a que se refiere 7.1.1, deberá incluir:
@@ -261,10 +263,11 @@ b) partes desiguales del área de maniobras, tanto si están señaladas como si 
 c) presencia y profundidad de nieve, hielo o agua en las pistas y calles de rodaje; incluyendo su efecto en el frenado;
 d) la nieve acumulada en las pistas o en las calles de rodaje, o adyacente a las mismas;
 e) las aeronaves estacionadas u otros objetos en las calles de rodaje o junto a las mismas;
-f) la presencia de otros peligros temporales comprendidos los que ocasionan las aves;
-g) la avería o el funcionamiento irregular de una parte o de todo el sistema de iluminación del aeródromo, incluyendo las luces de aproximación, de umbral, de pista, de calle de rodaje, de obstáculos, de zonas fuera de servicio del área de maniobras y la fuente de energía eléctrica del aeródromo;
-h) las averías, el funcionamiento irregular y las variaciones en el estado operacional del ILS (incluidas las radiobalizas), así como de los siguientes elementos, DME, SSR, VOR, NDB, canales VHF del servicio móvil aeronáutico, sistema de observación del alcance visual en la pista, y fuente secundaria de energía eléctrica;
-i) el desarrollo en curso de operaciones de misiones humanitarias de socorro, tales como las emprendidas bajo los auspicios de las Naciones Unidas, junto con cualesquiera procedimientos o limitaciones que se apliquen al respecto.
+f) La presencia de aves que constituyen un peligro potencial para las operaciones aeronáuticas;
+g) la presencia de otros peligros temporales
+h) la avería o el funcionamiento irregular de una parte o de todo el sistema de iluminación del aeródromo, incluyendo las luces de aproximación, de umbral, de pista, de calle de rodaje, de obstáculos, de zonas fuera de servicio del área de maniobras y la fuente de energía eléctrica del aeródromo;
+i) las averías, el funcionamiento irregular y las variaciones en el estado operacional del ILS (incluidas las radiobalizas), así como de los siguientes elementos, DME, SSR, VOR, NDB, canales VHF del servicio móvil aeronáutico, sistema de observación del alcance visual en la pista, y fuente secundaria de energía eléctrica;
+j) el desarrollo en curso de operaciones de misiones humanitarias de socorro, tales como las emprendidas bajo los auspicios de las Naciones Unidas, junto con cualesquiera procedimientos o limitaciones que se apliquen al respecto.
 7.1.3 Se pondrá a disposición de las tripulaciones de vuelo una recapitulación de los NOTAM vigentes y demás información de carácter urgente en forma de boletines de información previa al vuelo (PIB) en lenguaje claro.
 7.2 Información posterior al vuelo
-Se deberán tomar las medidas para que en los aeródromos se pueda recibir la información respecto al estado y condiciones de funcionamiento de las instalaciones de navegación aérea que emitan las tripulaciones de las aeronaves, y para que ésta sea puesta a disposición del Servicio de Información Aeronáutica, para su distribución, según lo requieran las circunstancias.
+Se deberán tomar las medidas para que en los aeródromos se pueda recibir la información respecto al estado y condiciones de funcionamiento de las instalaciones de navegación aérea que emitan las tripulaciones de las aeronaves, y para que ésta sea puesta a disposición de la Oficina de Notificación de los Servicios de Tránsito Aéreo (ARO), para su distribución, según lo requieran las circunstancias.
