@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la viuda e hijos del ex-juez de letras de Quillota, don Ramon Araya A., una pension de gracia de seis mil pesos anuales ($ 6,000), de la que disfrutarán con arreglo a la lei de montepío militar, i desde el dia siguiente al de la muerte del señor Araya.
