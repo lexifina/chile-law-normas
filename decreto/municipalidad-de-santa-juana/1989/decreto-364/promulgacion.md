@@ -1,0 +1,1 @@
+2.- Anótese, publíquese por 1 vez en el Diario Oficial, comuníquese a Intendencia VIII Región del Bío-Bío, Gobernación Provincial, Contraloría Regional del Bío-Bío, Secretaría Municipal, Direcciones Municipales, Carabineros - Santa Juana, Juzgado de Policía Local de Santa Juana y archívese.- Hernán Mosso Cruz, Alcalde.- Víctor Reyes González, Secretario Municipal.
