@@ -1,1 +1,0 @@
-Artículo décimo: Habilítase el Feriado Judicial de 1974 para que los Tribunales Ordinarios de Justicia se aboquen al conocimiento y resolución de las acciones ejecutivas que se interpongan en virtud del presente decreto ley.

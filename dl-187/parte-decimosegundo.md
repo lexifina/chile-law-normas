@@ -1,1 +1,0 @@
-Artículo decimosegundo.- Aclárase el alcance de la ley N.o 17.899 en el sentido de que los beneficios que otorga corresponden, en el caso de las Empresas Administradoras y/o Financieras, a los planes y grupos y no a las personas inscritas por ellas.
