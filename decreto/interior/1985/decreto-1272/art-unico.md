@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las modificaciones en los artículos: lo, 3°' 45, 46° v 50°, del estatuto de la Junta de Vecinos "Milahue", Unidad Vecinal No. 6-R, (ex-5-R), comunal de Bulnes, aprobados por decreto supremo de Interior No. 102, de fecha 26 de Enero de 1979; y publicarlos en el Diario Oficial No. 30.303 de 01 de Marzo de 1979, expediente 2.076/78, VIII Región.
+Inscríbase en los registros correspondientes.
