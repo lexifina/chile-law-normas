@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica a la entidad denominada "Fundación de Arquitectos de la Universidad Católica de Chile", concedida por decreto supremo de Justicia N° 5,464 de 27 de Noviembre de 1956, y con domicilio, en la provincia de Santiago Región Metropolitana de Santiago,
+2.- Los bienes y patrimonio de la entidad disuelta pasarán, en conformidad a lo establecido en el artículo 3° de sus estatutos a la Pontificia Universidad Católica de Chile.
+3.- La entrega de los bienes a la institución que se señala en el párrafo anterior, se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado, que se levantará en Acta triplicada, debiendo remitirse copia de dicho inventario y del acta de entrega al Ministerio de Justicia.
