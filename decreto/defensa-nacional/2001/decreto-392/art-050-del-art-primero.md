@@ -1,0 +1,1 @@
+Artículo 50º.- Le corresponde a la Dirección General hacer cumplir las disposiciones del presente reglamento, ejerciendo su potestad en relación a las normas técnicas de los equipos radioeléctricos, las instalaciones y el personal, como asimismo, con respecto a los procedimientos, sanciones y cobros a que haya lugar.

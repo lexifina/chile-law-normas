@@ -1,0 +1,1 @@
+Artículo 72º.- Las estaciones de barco y terrenas de barco están sujetas a inspecciones por parte de los Inspectores designados por la Autoridad Marítima, de acuerdo con lo establecido en el Reglamento de las Comisiones de Inspección de Naves.

@@ -1,0 +1,1 @@
+Artículo 16º.- Mientras el buque esté en la mar, se dispondrá en todo momento de un suministro de energía eléctrica suficiente para hacer funcionar las instalaciones radioeléctricas y para cargar todas las baterías utilizadas como fuente de energía de reserva de las instalaciones radioeléctricas.

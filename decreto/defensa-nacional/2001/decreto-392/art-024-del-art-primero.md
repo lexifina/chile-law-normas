@@ -1,0 +1,1 @@
+Artículo 24.- Los trabajos de instalación, reparación y mantenimiento de equipos radioeléctricos a bordo de las naves nacionales serán efectuados por empresas reconocidas por la Dirección General, mediante el "Certificado de Entidad Técnica".

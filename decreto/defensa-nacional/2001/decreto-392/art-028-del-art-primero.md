@@ -1,0 +1,1 @@
+Artículo 28.- Los equipos radioeléctricos deberán ser mantenidos de modo que ofrezcan, en todo momento, la disponibilidad operacional para cumplir con las prescripciones funcionales señaladas en el artículo 3º del presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 33.- Las instalaciones radioeléctricas adicionales (equipos duplicados) que corresponda llevar a las naves que utilicen el método de duplicación de equipos, serán fijadas por resolución del Director General, en la forma señalada en el artículo 8º del presente Reglamento.
