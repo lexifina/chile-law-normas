@@ -1,0 +1,1 @@
+"Artículo único.- Denomínanse con los nombres que se indican a las calles que a continuación se señalan en la ciudad de Linares: "Avenida Presidente Ibáñez" a la actual calle Nacimiento; "Intendente Kurt Moller" a la actual calle Constitución; "Diputado Mario Dueñas" a la actual calle Carampangue.".
