@@ -1,0 +1,2 @@
+Artículo 10º Cada vez que las estipulaciones del contrato sean modificadas, ya sea por aumentos de remuneraciones, destinación a otro trabajo, traslado de sección o de lugar, etc., se dejará testimonio escrito de ellas, firmado por ambas partes al dorso del contrato o en un documento anexo especial.
+No será necesario modificar los contratos para consignar por escrito en ellos los aumentos derivados de reajustes legales de remuneraciones.

@@ -1,0 +1,3 @@
+Artículo 38º Las madres trabajadoras dispondrán para dar alimentos a sus hijos menores de dos años, de dos porciones de tiempo que en conjunto no excedan de una hora al día, las que se considerarán como efectivamente trabajadas para los efectos del pago de sueldos, cualquiera sea el sistema de remuneración. Los gastos que irrogue el traslado de la trabajadora para dar alimento a su hijo, será de cargo del Servicio.
+El permiso a que se refiere el inciso anterior se ampliará en el tiempo necesario para el viaje de ida y vuelta de la madre para dar alimento a su hijo, en cualquier lugar en que éstos se encuentren.
+El derecho a usar este tiempo con el objeto indicado, no podrá ser renunciado en forma alguna.
