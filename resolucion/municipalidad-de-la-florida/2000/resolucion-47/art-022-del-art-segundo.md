@@ -1,0 +1,1 @@
+Artículo 22. Congelamiento. Todos aquellos usos de suelo existentes que no sean compatibles con los que se establecen en el presente Plan Regulador se entenderán congelados en los términos previstos en el inciso primero del artículo 62 de la Ley General de Urbanismo y Construcciones.
