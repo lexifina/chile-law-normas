@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Sexagésima Tercera Exposición Ganadera, Agrícola e Industrial de Osorno, organizada por la Sociedad Agrícola y Ganadera de Osorno, que se realizará en la ciudad de Osorno entre los días 27 de Octubre y 03 de Noviembre de 1986, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecida en la Ley No. 11.534.
