@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para contratar un crédito en cuenta corriente, o emitir vales del Tesoro, hasta por la cantidad de dos millones de libras esterlinas, que se cancelarán con el producto del empréstito autorizado por la lei número 323, de 20 de Diciembre último.
