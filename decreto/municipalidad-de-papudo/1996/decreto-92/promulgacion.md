@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, transcríbase a las Direcciones y Departamentos que corresponda de este municipio y archívese.- Ercilia Palacios Vera, Alcalde.- Myriam Iturra Ampuero, Secretario Municipal.
