@@ -1,0 +1,2 @@
+1. Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Fondo de Asistencia Social del Personal de Sandoz Ltda.", que puede usar la sigla "F.A.S.", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 791, de fecha 4 de octubre de 1984, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana.
