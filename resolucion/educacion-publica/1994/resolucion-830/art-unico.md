@@ -1,0 +1,1 @@
+Artículo único: Cancélase la Personalidad Jurídica a la Corporación Universidad Autónoma del Norte (en formación) y elimínase del Registro de Universidades, en el cual se encuentra inscrita bajo el Folio C-N° 62 de fecha 20 de Agosto de 1992.
