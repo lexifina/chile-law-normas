@@ -1,0 +1,1 @@
+Que se aprueba la reforma de los estatutos de la Cooperativa Multiactiva de los Trabajadores del Cobre Limitada, aprobada en la Junta Nacional Extraordinaria de Socios del 15 de Junio de 1991, cuya acta fue reducida a escritura pública con fecha 03 de Julio de 1992, en la Notaría de don Víctor Manuel Correa Valenzuela, Notario Público Titular de la Décima Novena de Santiago.
