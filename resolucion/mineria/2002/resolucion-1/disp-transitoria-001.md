@@ -1,0 +1,1 @@
+Primera.- La Comisión deberá determinar los procedimientos y demás medidas necesarias para adecuar los Protocolos Adicionales Específicos correspondientes a los actuales proyectos mineros "Pascua-Lama" y "El Pachón", a las disposiciones del Tratado.
