@@ -1,0 +1,6 @@
+# Decreto 485 de 1999, Ministerio de Relaciones Exteriores: PROMULGA EL DECIMOPRIMER PROTOCOLO ADICIONAL, SUSCRITO CON LOS ESTADOS PARTE DEL MERCOSUR, POR EL CUAL SE AMPLIA EL CUPO CONJUNTO ASIGNADO A LOS ITEM NALADISA 8702.10.00 Y 8702.90.00, PARA LA APLICACION DE LAS PREFERENCIAS OTORGADAS POR CHILE AL MERCOSUR, CONTENIDAS EN EL ANEXO 7 DEL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35, EXCLUSIVAMENTE PARA VEHICULOS A GAS PARA TRANSPORTE URBANO, Y MANTENER OTRAS PREFERENCIAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=136038&idVersion=1999-05-07>
+- Date: 1999-05-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de mayo de 1999 (1999-05-07); publicada en el Diario Oficial el 7 de mayo de 1999, promulgada el 7 de abril de 1999)
+- Text layer: html
+- Units: 1
