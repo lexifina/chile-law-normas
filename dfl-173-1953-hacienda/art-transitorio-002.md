@@ -1,0 +1,1 @@
+Artículo 2.o.- Por decreto supremo se refundirán en un solo texto las disposiciones del decreto ley 520, de 30 de Agosto de 1932, y sus modificaciones posteriores, incluso el presente decreto con fuerza de ley, ordenando su articulado.
