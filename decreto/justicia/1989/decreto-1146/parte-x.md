@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Instituto Latinoamericano del Fierro y del Acero","ILAFA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+3.827 de fecha 23 de junio de 1960, en los términos de que da testimonio la escritura pública de fecha 21 de marzo de 1989, otorgada ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
