@@ -1,0 +1,2 @@
+DECLARA OFICIAL LA SEGUNDA EXPOSICION INTERNACIONAL PARA EL SECTOR SALUD DE AMERICA LATINA, EXPOSALUD'95 Nún. 2.630 exento.- Santiago, 6 de Octubre de 1994.- Visto: la solicitud formulada por la Sociedad Nacional de Agricultura con fecha 18 de Julio de 1994, lo dispuesto en la ley N° 11.534; en los artículos 4° y 6° del decreto ley N° 2.763 de 1979; en el decreto N° 654 de 1994 del Ministerio del Interior; en la resolución N° 55 de 1992, de la Contraloría General de la República y en los artículos 24, 32 N° 8 y 35 de la Constitución Política de la República,
+Decreto:
