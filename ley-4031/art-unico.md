@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para ampliar hasta la suma de ochocientos mil pesos ($ 800,000), el contrato de crédito en cuenta corriente que la Empresa de Agua Potable de Valparaiso tiene celebrado con el Banco de Chile, segun escritura otorgada en esa ciudad ante el notario señor Tomas Rios González, con fecha 9 de enero de 1922.
