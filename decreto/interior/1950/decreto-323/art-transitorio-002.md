@@ -1,0 +1,2 @@
+Artículo 2.o. Las familias del personal de la Institución que hubiere fallecido por actos del servicio o a consecuencia directa de él, con posterioridad al 1.o de Mayo de 1948, tendrá derecho a percibir el desahucio de acuerdo con las normas establecidas en el artículo 5.o de la ley N.o 9,071 y artículo 10 de este Reglamento.
+Derógase el decreto N.o 109, de 13 de Enero de 1949, de este Ministerio, en tramitación.

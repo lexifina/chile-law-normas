@@ -1,0 +1,1 @@
+Artículo 1.o. El personal de tropa que haya cumplido 25 años y el de jefes, oficiales y empleados civiles que hayan cumplido 30 años de servicios computables para el retiro, antes del 1.o de Noviembre de 1948, no tendrán derecho al pago de desahucio, pero sí a la devolución de sus descuentos hechos por este concepto, sin intereses.
