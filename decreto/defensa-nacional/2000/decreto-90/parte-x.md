@@ -1,0 +1,3 @@
+Modifícase el decreto supremo (G) Nº 87, de 15.sep.2000, que nombró, desde el 21 de septiembre al 1 de octubre de 2000, como Ministro de Defensa Nacional Subrogante al Ministro del Interior don José Miguel Insulza Salinas, en el sentido que la subrogancia de la cartera de Defensa Nacional será de la siguiente manera:
+- Desde el 21 al 26.sep.2000, como Ministro de Defensa Nacional Subrogante, el Ministro del Interior don José Miguel Insulza Salinas.
+- Desde el 27.sep. al 1.oct.2000, como Ministro de Defensa Nacional Subrogante, el Ministro Secretario General de Gobierno don Claudio Huepe García.
