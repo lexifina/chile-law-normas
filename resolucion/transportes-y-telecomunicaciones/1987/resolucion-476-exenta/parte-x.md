@@ -1,0 +1,1 @@
+Por resolución exenta No. 476, de fecha 31 de Marzo de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región, se autoriza al señor Jesús López Vidal para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
