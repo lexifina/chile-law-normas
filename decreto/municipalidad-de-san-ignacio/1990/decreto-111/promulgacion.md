@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional de la Octava Región y publíquese en el Diario Oficial de la República.- Yolanda Riquelme Matus de la Parra, Alcalde.- Waldo Rubilar Valdés, Secretario Municipal.
