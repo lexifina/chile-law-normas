@@ -1,0 +1,3 @@
+CREA COMITE EJECUTIVO DE LOS PRIMEROS JUEGOS NACIONALES QUE SE EFECTUARAN EN CONCEPCION Y CON LAS FACULTADES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
