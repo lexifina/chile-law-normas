@@ -1,0 +1,1 @@
+Artículo único. Se segrega de la subdelegacion 8.a, Tango, del departamento de la Victoria, el fundo Catemito i lo anexa al distrito núm. 1 de la subdelegacion 1.a San Bernardo del mismo departamento.
