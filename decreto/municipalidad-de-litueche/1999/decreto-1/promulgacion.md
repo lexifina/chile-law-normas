@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a las unidades municipales, regístrese y archívese. Julio Campos González, Alcalde.- Eduardo Rey Duque, Secretario Municipal.
