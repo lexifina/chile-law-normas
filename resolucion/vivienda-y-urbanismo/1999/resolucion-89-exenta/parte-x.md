@@ -2,7 +2,7 @@
 2.- Las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, mediante resoluciones, convocarán a postulación para la asistencia financiera del Programa, fijarán los períodos de postulación, los plazos correspondientes y los lugares de inscripción.
 3.- Los condominios de viviendas sociales interesados en postular a algunas de las líneas de atención del Programa, podrán hacerlo directamente en la Secretaría Regional Ministerial de Vivienda y Urbanismo o a través de la respectiva Municipalidad, acompañando al efecto los antecedentes que se señalan en el número 4 de la presente resolución. Los condominios interesados podrán postular con un solo proyecto por cada llamado, salvo en la situación de excepción señalada en el número 4. bis.
 4.- Tratándose de la postulación de proyectos de mejoramiento de condominios, las solicitudes de inscripción deberán contener los antecedentes que se detallan a continuación, los que deberán ser consignados por el administrador del condominio o a falta de éste, por el presidente del comité de administración, en el formulario que proporcionará la Secretaría Regional Ministerial de Vivienda y Urbanismo, directamente o a través de la Municipalidad correspondiente, debiendo acompañarse los documentos que al efecto se indican:
-a) Certificado del Director de Obras Municipales que acredite la calidad de condominio de vivienda social.
+a) Certificado del Director de Obras Municipales que acredite la calidad de condominio de vivienda social. Cuando el proyecto consista en la construcción de los cierres perimetrales del condominio, este certificado deberá señalar los deslindes del terreno en que éste se emplaza.
 b) Acreditación del monto del aporte que efectuará el condominio postulante, el cual no podrá ser inferior al 5% ni superior al 30% del valor total de la obra.
 c) Indicación del monto del aporte que efectuará el Municipio, que deberá corresponder como mínimo al porcentaje que se señala a continuación:
 Comuna Aporte Comunal
@@ -395,13 +395,13 @@ Si algún Municipio aporta más del mínimo que le corresponde conforme a la let
 7.4. Valor de los proyectos Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
 Los costos de los proyectos no podrán ser inferiores a 50 U.F. ni superiores a 5.000 U.F.
 El puntaje de este parámetro se calculará en forma lineal, obteniendo 0 punto el proyecto de 5.000 U.F. y 9 puntos, el proyecto de 50 U.F.
-7.5. Valor unitario del proyecto Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como
-sigue:
+7.5. Valor unitario del proyecto Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como sigue:
 Hasta 0,1 U.F./vivienda = 27 Puntos.
 15 U.F./vivienda = 0 Punto.
 7.6. Antigüedad de la postulación
 Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
-7.7. Cumplimiento del pago de la deuda de la vivienda El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
+7.7. Cumplimiento del pago de la deuda de la vivienda
+El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
 100% de deudores al día en su deuda: 15% incremento
 puntaje.
 80% de deudores al día en su deuda : 0% incremento
