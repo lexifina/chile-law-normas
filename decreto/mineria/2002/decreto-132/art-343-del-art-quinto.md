@@ -1,0 +1,1 @@
+Artículo 343.- Cuando se utilicen señaleros o coleros para dirigir el vaciado a los botaderos, éstos deben tener chalecos reflectantes e iluminación propia. Tanto los coleros como los operadores o choferes deben estar instruidos sobre la operación de descarga en botaderos, donde se incluyan las señalizaciones y ubicación para dirigir la maniobra.

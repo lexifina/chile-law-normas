@@ -1,0 +1,1 @@
+Artículo 10.- El Titular o Propietario no perderá su calidad de tal, ni pasará a ser considerado como Empresa Minera por el hecho de traspasar la faena minera o parte de ella a terceros, a título gratuito, que no sea traslaticio de dominio.

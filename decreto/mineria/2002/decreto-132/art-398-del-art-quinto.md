@@ -1,0 +1,1 @@
+Artículo 398.- En cada local o recinto destinado a contener equipos o instalaciones eléctricas energizadas, se debe mantener disponible un diagrama unilineal de los circuitos eléctricos que le son propios.

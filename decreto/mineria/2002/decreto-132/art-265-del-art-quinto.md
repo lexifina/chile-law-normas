@@ -1,0 +1,1 @@
+Artículo 265.- Se prohíbe la manipulación, disposición y traslado de cables de alimentación a palas, perforadoras y en general de alta tensión, con equipos que no sean los adecuados para esa operación.

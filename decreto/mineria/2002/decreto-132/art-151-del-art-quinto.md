@@ -1,0 +1,1 @@
+Artículo 151.- Todos los colectores de polvo, sistemas de ductos y captaciones en general, deberán ser sometidos, a lo menos cada tres meses, a un riguroso plan de mantención y control de eficiencia de los sistemas.

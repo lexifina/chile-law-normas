@@ -1,0 +1,1 @@
+Artículo 121.- Las personas que trabajen o transiten en áreas donde circulan equipos de carguío o carguío y transporte, deberán hacerlo provistas de distintivos reflectantes de alta visibilidad dispuestos de tal forma que puedan ser fácilmente visualizadas por el operador.

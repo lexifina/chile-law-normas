@@ -1,0 +1,1 @@
+Artículo 207.- Los productos inflamables y combustibles que se utilicen en las faenas mineras, deben ser almacenados en bodegas acondicionadas para ello, con murallas y puertas exteriores que resistan a lo menos dos horas de exposición al fuego.

@@ -1,0 +1,1 @@
+Artículo 470.- Las conexiones de los conductores a tierra y las conexiones a la cubierta metálica de los cables deberán ser ejecutadas con terminales adecuados, que aseguren en forma permanente la correcta conexión electromecánica.

@@ -1,0 +1,1 @@
+Artículo 450.- Deberá proveerse con pisos aislantes a ambos lados de cada tablero principal que contenga partes energizadas expuestas y accesibles. Estos pisos deberán ser de tamaño tal que imposibiliten alcanzar la parte energizada a cualquier persona que esté situada fuera del piso aislante.
