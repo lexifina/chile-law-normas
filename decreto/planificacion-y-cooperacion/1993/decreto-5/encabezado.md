@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA Santiago, 15 de Febrero de 1993.- Hoy se decretó lo que sigue:
+Núm. 5 exento.- Vistos: Lo dispuesto en la ley N° 18.989, orgánica del Ministerio de Planificación y Cooperación; lo establecido en los artículos 1° y 3° del decreto ley N° 799, de 1974, modificado por el decreto con fuerza de ley N° 12-2.345, de 1979; en el decreto supremo N° 1.407, de 1991, modificado por el decreto supremo N° 45, de 1992, ambos del Ministerio del Interior; la resolución N° 55, de 1992, de la Contraloría General de la República; y lo solicitado por el señor Jefe de la División Administrativa del Ministerio de Planificación y Cooperación en Memorándum N° 79, de 1993.
+Considerando:
+Que el vehículo que se indica más adelante fue adquirido para uso de la Secretaría Regional Ministerial de Planificación y Coordinación de la VIII Región.
+Que en atención al rango y especialidad profesional de las personas que lo usarán y las atribuciones y necesidades propias de esa Secretaría Regional Ministerial, se justifica plenamente la utilización del vehículo, en días sábados, domingos y festivos, exento de la obligación de usar el disco distintivo, de acuerdo a las normas del decreto ley N° 799, de 1974, y sus modificaciones.
+Decreto
