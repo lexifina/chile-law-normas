@@ -1,6 +1,6 @@
 # Ley 16.468: AUMENTA LA PLANTA DE CARABINEROS DE CHILE. MODIFICA LEYES Y DECRETOS CON FUERZA DE LEY RELACIONADOS CON EL SERVICIO. FONDOS PARA LA CONSTRUCCION DE CUARTELES DE CARABINEROS. AUTORIZA A LA CORPORACION DE LA VIVIENDA PARA TRANSFERIR GRATUITAMENTE UNA VIVIENDA. ASCIENDE, POR GRACIA, AL TENIENTE DE CARABINEROS DON HERNAN MERINO C. ASCIENDE, POR GRACIA, AL SARGENTO 2° MIGUEL MANRIQUEZ C. AUMENTA LA PLANTA DE LA DIRECCION GENERAL DE INVESTIGACIONES. APRUEBA NUEVAS NORMAS PARA EL SERVICIO DE INVESTIGACIONES Y MODIFICA LEYES RELACIONADAS CON EL MISMO SERVICIO.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28481&idVersion=1966-05-03>
-- Date: 1966-05-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de mayo de 1966 (1966-05-03); publicada en el Diario Oficial el 3 de mayo de 1966, promulgada el 1 de mayo de 1966)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28481&idVersion=1966-05-04>
+- Date: 1966-05-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de mayo de 1966 (1966-05-04))
 - Text layer: html
 - Units: 41
