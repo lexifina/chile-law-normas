@@ -1,0 +1,4 @@
+Ley núm. 9.859
+DECLARA DE UTILIDAD PUBLICA Y AUTORIZA A LA MUNICIPALIDAD DE RANCAGUA PARA EXPROPIAR LOS TERRENOS QUE INDICA, EN LA PROVINCIA DE O"HIGGINS, COMUNA DE RANCAGUA
+Por cuanto el H. Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
