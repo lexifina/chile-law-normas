@@ -1,0 +1,5 @@
+1. Autorízase la emisión extraordinaria de sellos postales "70° Aniversario de Radio Chilena", y su confección por Casa de Moneda de Chile, con las siguientes características: Cantidad de sello: 1 Tirada: 400.000 ejemplares Valor: $ 250 Diseño: Rodrigo Godoy Impresión: Offset Colores: Cuatricromía Dimensiones: 30 mm. de ancho por 48 mm. de alto. Papel: Engomado español Dentado: 13 1/2 Pliegos de: 50 especies Motivo: El motivo del sello es una alegoría a la Radiotelefonía, muestra un micrófono, el rostro de un locutor y ondas concéntricas.
+Leyendas: "70° AÑOS RADIO CHILENA", "CHILE", "$ 250", "LOGO CORREOS", "EMPRESA DE CORREOS DE CHILE", "CASA DE MONEDA DE CHILE 1992, "RODRIGO GODOY".
+2. Autorízase la puesta en circulación de la emisión antes indicada, desde el 22 de octubre de 1992, hasta el 31 de diciembre de 1993.
+3. Autorízase la emisión y confección de las siguientes especies filatélicas alusivas a la emisión postal extraordinaria contemplada en el No. 1 precedente. Sobre Primer Día de Emisión Precio de Venta: $ 432 más IVA.
+Carpetas Precio de Venta (vinilo): $ 2.506 más IVA Precio de Venta (cuero) : $ 2.896 más IVA
