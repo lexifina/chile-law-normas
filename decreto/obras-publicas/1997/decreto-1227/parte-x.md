@@ -1,0 +1,2 @@
+Delégase en el Ministro de Obras Públicas la facultad de firmar, bajo la fórmula "Por Orden del Presidente de la República", los decretos supremos fundados que dispongan contratos a honorarios en virtud de la autorización que contempla la Glosa 01, de la Partida 12, "Ministerio de Obras Públicas", de la Ley Nº 19.540, Ley de Presupuestos del Sector Público para el año 1998, glosa común a todos los capítulos de esa Secretaría de Estado.
+Esta delegación comprende, también, la facultad de poner término a los contratos a honorarios a que ella se refiere.
