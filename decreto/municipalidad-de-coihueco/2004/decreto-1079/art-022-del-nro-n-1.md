@@ -1,0 +1,1 @@
+Artículo 22º.- Se prohíbe pagar directamente al personal del servicio de aseo municipal, o contratados por ésta, los retiros de basuras de jardines, ramas, escombros y otros elementos. Esta acción constituirá falta gravísima a esta orde-nanza.

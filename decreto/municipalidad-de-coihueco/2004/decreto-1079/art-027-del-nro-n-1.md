@@ -1,0 +1,1 @@
+Artículo 27º.- Se prohíbe depositar en las bolsas de basuras materiales peligrosos, sean estos explosivos, tóxicos, infecciosos, contaminados, corrosivos o cortantes, incurriendo en sanciones quienes contravengan estas disposiciones.
