@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS Nº 9, (V. y U.), de 1985, en el sentido de substituir en su artículo 2º transitorio y en el inciso tercero de su artículo 3º transitorio, la locución "al día lº del mes subsiguiente al de la publicación del presente decreto", por la expresión "al 01 de Junio de 1985".
+Por razones de urgencia, la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
