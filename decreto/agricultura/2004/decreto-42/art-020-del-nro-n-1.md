@@ -1,0 +1,6 @@
+Artículo 20. Durante el período de colocación se realizarán liquidaciones periódicas parciales con cargo a los fondos adjudicados por cada institución financiera, en las cuales se capitalizarán los intereses devengados a la fecha y el porcentaje de excedentes a percibir por el fondo adjudicado.
+Asimismo, se deducirán las pérdidas de cartera efectiva imputables a dicho fondo.
+Como consecuencia de ello, deberá renovarse el depósito a plazo o instrumento financiero por el monto resultante de la operación anterior.
+Una vez terminado el período de colocación, se realizará una nueva liquidación conforme al mecanismo anterior, producto de la cual las instituciones financieras deberán devolver a Indap la diferencia que se produzca entre el monto de los fondos adjudicados y la Cartera de Colocaciones vigente en ese momento.
+Asimismo, con posterioridad al período de colocación y durante el de recuperación, se efectuarán liquidaciones periódicas bajo el mismo mecanismo, hasta que se haya extinguido la cartera o cumplido el plazo del período de recuperación.
+En las bases especiales de cada licitación se establecerán los aspectos relativos a las tasas de interés de las renovaciones, la metodología para el cálculo de las liquidaciones y los períodos de las devoluciones de los recursos del proyecto producto de las liquidaciones.
