@@ -1,0 +1,1 @@
+Renuévase, por un período de cinco años, a contar desde el 30 de Enero de 1985, el nombramiento de don Patricio Valdés Aldunate para desempeñar el cargo de Consejero de la H. Junta General de Aduanas, en representación de la Sociedad de Fomento Fabril.
