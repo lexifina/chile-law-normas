@@ -1,0 +1,1 @@
+Artículo 4° transitorio En el caso de que el personal reincorporado o vuelto al servicio no tuviere derecho a reliquidar su pensión, y por lo tanto, a obtener un nuevo desahucio, se le devolverán las sumas que hubiere reintegrado y los nuevos descuentos que se le hayan hecho para el "Fondo de Desahucio", sin intereses.

@@ -1,0 +1,1 @@
+Artículo 6° transitorio Las sumas que fueren descontadas por concepto de reintegro de desahucio, serán remitidas a la Caja de Previsión de la Defensa Nacional en la forma y modo que señala el artículo 11° del presente Reglamento.
