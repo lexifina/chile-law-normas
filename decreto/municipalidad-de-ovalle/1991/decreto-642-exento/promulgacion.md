@@ -1,0 +1,1 @@
+Comuníquese a Carabineros de Chile, a la Dirección de Obras Municipales, Dirección de Tránsito y Transporte Público, al Juzgado de Policía Local, publíquese, archívese y dese cumplimiento.- Eugenio Darrigrande Pizarro, Alcalde.- Ester Gutiérrez Zepeda, Secretaria Municipal.
