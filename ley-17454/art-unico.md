@@ -1,0 +1,1 @@
+"Artículo único.- Desígnase con el nombre de "Plaza Yugoeslavia" el paño de terreno ubicado en Avenida Bulnes, entre las calles Ovejero y Hornillas, donde se encuentra instalado el monumento al Inmigrante Yugoeslavo, en la ciudad de Punta Arenas, provincia de Magallanes.".
