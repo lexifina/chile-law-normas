@@ -1,0 +1,2 @@
+Agrégase, al final del artículo 77 del Reglamento N° 7-51/6 de Practicaje y Pilotaje para la República, aprobado por DS (M.) N° 1.836, de 20 de Julio de 1955, lo siguiente:
+"Las naves mayores de 200 metros de eslora máxima, que deban atravesar el Estrecho de Magallanes con Práctico y que no naveguen por los Canales Patagónicos, tendrán una rebaja del 40% de la tarifa base correspondiente a la Parte Occidental del Estrecho y en conformidad a su tonelaje grueso".
