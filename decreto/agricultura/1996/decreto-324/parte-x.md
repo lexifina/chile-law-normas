@@ -1,0 +1,1 @@
+Modifícase la letra a) del artículo 11° del decreto de Agricultura N° 78, de 1986, en el sentido que se agrega a continuación de la expresión "Aguardientes de frutas", la siguiente frase: "y destilados de ágaves".
