@@ -1,0 +1,2 @@
+Agrégase el siguiente No. 20 al artículo 4° de la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, aprobada por Decreto Alcaldicio No. 48 de 1987;
+No. 20.- Las obras de Construcción, ya sea que se trate de obras nuevas, ampliaciones, alteraciones, reparaciones o reconstrucciones así como sus permisos accesorios que se efectúen en las zonas que se declare de "Renovación Urbana" de acuerdo con lo dispuesto en la Ley No. 18.595, estarán exentas de derechos municipales.
