@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Mundo Nuevo", que podrá usar también el nombre "O.N.G. Mundo Nuevo", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 11, de fecha 4 de septiembre de 2001, ante Notario Público de Santiago, don Raúl Iván Perry Pefaur.
