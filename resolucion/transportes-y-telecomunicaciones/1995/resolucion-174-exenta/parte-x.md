@@ -1,0 +1,2 @@
+Modifícase la Resolución Exenta N° 173 del 21 de junio de 1995, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el siguiente tenor:
+Levántese la prohibición adicional a lo establecido en la Resolución Exenta N° 173/95, publicada en el Diario Oficial el 22 de junio de 1995, para los vehículos motorizados de cuatro o más ruedas, cuyo último dígito de su placa patente sea 3 o 9 para el día viernes 23 de junio en curso.
