@@ -1,0 +1,3 @@
+1) Auméntese la tasa vigente que se aplica a las patentes municipales del tres coma tres por mil al cinco por mil del capital propio del contribuyente, a contar del segundo semestre de 2002, de acuerdo a lo establecido en el artículo 24 del decreto ley Nº 3.063 y sus modificaciones contenidas en la ley Nº 19.704.
+2) Publíquese el presente decreto alcaldicio en el Diario Oficial, con una anticipación de a lo menos seis meses al del inicio del año calendario en que debe entrar en vigencia la nueva tasa.
+3) Notifíquese el presente decreto alcaldicio a la Subdirección de Rentas Municipales y al Depto. de Patentes Comerciales, por el Secretario Municipal.
