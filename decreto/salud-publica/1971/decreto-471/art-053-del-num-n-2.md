@@ -1,1 +1,0 @@
-Artículo 53º.- A los productos farmacéuticos a que se refiere el artículo 8º, letra f) del presente Reglamento les serán aplicables las normas contenidas en los párrafos 2º a 7º, del Título II y las disposiciones generales en todo lo que procediere.
