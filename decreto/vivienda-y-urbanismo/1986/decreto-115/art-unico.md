@@ -1,0 +1,2 @@
+Artículo único.- Otórgase un nuevo plazo de noventa días, contados desde la fecha de publicación del presente decreto en el Diario Oficial, para que los Servicios de Vivienda y Urbanización concedan a los deudores a que se refiere el D.S. N° 16 (V. y U.), de 1986, que cumplan con los requisitos que dicha norma exige, las facilidades que dicho decreto señala, en las mismas condiciones que en él se contemplan.
+No podrán acogerse a lo dispuesto en el presente decreto los deudores que ya hubieren regularizado su deuda en conformidad al D.S. N° 16 (V. y U.), de 1986.
