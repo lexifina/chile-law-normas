@@ -1,0 +1,1 @@
+1.- Apruébanse las Bases de licitación pública para la ejecución del Estudio "Análisis Detallado de Esquemas de Operación de Transporte Público", el cual pasa a conformar parte integrante del presente decreto.
