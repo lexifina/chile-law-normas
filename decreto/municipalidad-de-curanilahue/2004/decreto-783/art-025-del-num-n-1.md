@@ -1,0 +1,1 @@
+Artículo 25º: Para formalizar la entrega de la subvención a las organizaciones comunitarias regidas por la ley Nº 19.418 y demás instituciones, se suscribirá un convenio en que se establezca el monto asignado, proyecto u objetivo y la forma en que se rendirá cuenta de los recursos, convenio que elaborará la Secretaria Municipal.
