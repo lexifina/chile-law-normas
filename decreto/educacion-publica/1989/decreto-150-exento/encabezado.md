@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA EDUCATIVO PARA EL 2° NIVEL DE TRANSICION DE EDUCACION PARVULARIA
+Núm. 150 exento.- Santiago, 9 de Octubre de 1989.- Considerando:
+Que, por decreto supremo de Educación N° 187, de 1974, se aprobaron los programas para Educación Parvularia, nivel de transición, los que se aplicarán hasta el año lectivo 1989;
+Que, cumplida la aplicación y evaluación de este instrumento técnico se determinó su reformulación en atención a la necesidad de reorientar el proceso educativo de acuerdo con la concepción curricular actual, a los objetivos, principios y características de la Educación Parvularia; de las Políticas Educacionales del Supremo Gobierno y de la experiencia aportada por docentes del nivel,
+Que, con este programa educativo se pretende clarificar la definición de los niveles básicos de desarrollo deseables de alcanzar por el párvulo chileno de 5 a 6 años de edad y su inserción dentro del marco referencial en que este ocurre, estableciendo las bases de una personalidad armónica y equilibrada; y Visto: Lo dispuesto en el decreto supremo de Educación N° 2.039, de 1980; resolución N° 1.050, de 1980, de la Contraloría General de la República, y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
