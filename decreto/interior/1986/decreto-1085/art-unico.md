@@ -1,0 +1,1 @@
+Artículo único.- Prorrogase el plazo de pago de la segunda cuota del impuesto por permiso de circulación de los vehículos señalados en los Nos. 4 y 5 de la letra b) del artículo 12ø del decreto Ley Nº 3.063, de 1979, hasta el 31 de Diciembre de 1986, inclusive.
