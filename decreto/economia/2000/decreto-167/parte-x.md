@@ -1,31 +1,22 @@
 1. Apruébanse las siguientes fórmulas tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la Empresa de Obras Sanitarias de Valparaíso S.A. (Esval S.A.):
 1.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-1.2 Cargo variable por consumo de agua potable en
-período no punta ($/m3): CVAP
+1.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
-1.3 Cargo variable por consumo de agua potable en
-período punta ($/m3): CVAPP
+1.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-1.4 Cargo variable por sobreconsumo de agua potable
-en período punta ($/m3): CVAPP2
+1.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-1.5 Cargo variable por servicio de alcantarillado de
-aguas servidas ($/m3): CVAL
+1.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
-1.6 Cargo variable por servicio de alcantarillado de
-aguas servidas en período no punta ($/m3): CVALNP
+1.6 Cargo variable por servicio de alcantarillado de aguas servidas en período no punta ($/m3): CVALNP
 CVALNP = CV9 x IN10 + CV10 x IN11
-1.7 Cargo variable por servicio de alcantarillado de
-aguas servidas en período punta ($/m3): CVALP
+1.7 Cargo variable por servicio de alcantarillado de aguas servidas en período punta ($/m3): CVALP
 CVALP = CV11 x IN12 + CV12 x IN13
-1.8 Cargo variable por sobreconsumo de servicio de
-alcantarillado de aguas servidas en período punta
-($/m3): CVALP2
+1.8 Cargo variable por sobreconsumo de servicio de alcantarillado de aguas servidas en período punta ($/m3): CVALP2
 CVALP2 = CV13 x IN14 + CV14 x IN15
 }2. La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los indicados a continuación, para los grupos de sistemas que se señalan:
-2.1 Grupo 1: Comprende los sistemas de Casablanca y Gran Valparaíso con sus localidades: Quilpué, Villa Alemana, Viña del Mar, Reñaca, Con-Con, Placilla-
-Peñuelas y Valparaíso.
+2.1 Grupo 1: Comprende los sistemas de Casablanca y Gran Valparaíso con sus localidades: Quilpué, Villa Alemana, Viña del Mar, Reñaca, Con-Con, Placilla- Peñuelas y Valparaíso.
 Variable Definición Valor
 CF Cargo fijo por cliente. 456,00
 CV1 Cargo variable por producción de agua
@@ -186,9 +177,23 @@ punta. 0,00
 IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15, IN16, IN17, IN18, IN19, IN20 e IN21: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
-IIPC : Indice del Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1998 IPCo = 100.
-IIPMI : Indice del Indice de Precios al por Mayor de Productos Importados calculado como IPMI/IPMIo, en que IPMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE e IPMIo el correspondiente a diciembre de 1998 IPMIo = 132,75
-IIPMN : Indice del Indice de Precio al por Mayor de Productos Nacionales, calculado como IPMN/IPMNo, en que IPMN es el Indice de Precios al por Mayor de Productos Nacionales publicado por el INE e IPMNo el correspondiente a diciembre de 1998 IPMNo = 142,94
+IIPC : Indice del Indice de Precios al Consumidor,
+calculado como IPC/IPCo, en que IPC es el Indice
+de Precios al Consumidor, publicado por el INE e
+IPCo el correspondiente a diciembre de 1998 IPCo
+= 100.
+IIPMI : Indice del Indice de Precios al por Mayor de
+Productos Importados calculado como IPMI/IPMIo,
+en que IPMI es el Indice de Precios al por Mayor
+de Productos Importados publicado por el INE e
+IPMIo el correspondiente a diciembre de 1998
+IPMIo = 132,75
+IIPMN : Indice del Indice de Precio al por Mayor de
+Productos Nacionales, calculado como IPMN/IPMNo,
+en que IPMN es el Indice de Precios al por Mayor
+de Productos Nacionales publicado por el INE e
+IPMNo el correspondiente a diciembre de 1998
+IPMNo = 142,94
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 3.1 Grupos 1, 2, 3 y 4
 i ai bi ci
@@ -316,9 +321,7 @@ servidas para la cuenca j, y que se determinará
 considerando la siguiente fórmula:
 FCj = Sumatoria de los TTk.
 Siendo:
-j = Nombre de la cuenca a la cual pertenece la
-localidad del grupo i que cuenta con tratamiento
-de aguas servidas.
+j = Nombre de la cuenca a la cual pertenece la localidad del grupo i que cuenta con tratamiento de aguas servidas.
 Esta sumatoria incluirá sólo los valores de TTk correspondientes a las localidades k pertenecientes a la cuenca j en las cuales se realice el tratamiento de aguas servidas; y
 TTk = Factor de prorrateo por cuenca para cada
 localidad, por tratamiento de aguas servidas.
@@ -492,6 +495,14 @@ Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capac
 Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
 9.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 8.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Obras Sanitarias de Valparaíso S.A. en la forma que establece el decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+9 bis. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Tasa de impuesto vigente Factores
+15% 1,0000
+16% 1,0042
+17% 1,0085
+18% 1,0129
+19% 1,0174
+20% 1,0220
 10. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL. Nº70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 8 de este decreto.
