@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el Diario Oficial comuníquese al Sr. Intendente Regional VI Región, al Sr. Jefe Regional de Contraloría VI Región, al Juzgado de Policía Local y a los Departamentos Municipales.- Claudio Rivadeneira Correa. Alcalde.- María Eugenia Carrillo Salazar, Secretario Municipal.
