@@ -1,0 +1,1 @@
+Desígnase Ministro de Educación subrogante a la Ministro de Planificación y Cooperación Sra. Yasna Provoste Campillay desde el 16 de febrero al 20 de febrero de 2005, ambas fechas inclusive, mientras dure la ausencia del titular y de su subrogante legal.
