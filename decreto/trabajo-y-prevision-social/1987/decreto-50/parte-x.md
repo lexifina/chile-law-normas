@@ -1,0 +1,1 @@
+Otórgase el premio "Presidente de la República", a don Sergio Francisco Henríquez Obregón, de la VI (Sexta) Región, quien ha propuesto la mejor medida de seguridad destinada a la prevención de riesgos profesionales en la empresa a la que pertenece.
