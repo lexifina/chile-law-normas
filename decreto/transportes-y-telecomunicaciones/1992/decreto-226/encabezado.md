@@ -1,0 +1,1 @@
+MODIFICA ANEXO DEL DECRETO N° 20 DE 1986 Núm. 226.- Santiago, 27 de Octubre de 1992.- Visto: Lo dispuesto en el artículo 99° de la Ley N° 18.290, Ley de Tránsito, en relación con la Ley N° 18.059, Decreto:
