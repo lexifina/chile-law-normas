@@ -1,0 +1,1 @@
+Inclúyese la ciudad de Arica entre las que figuran en el número 1 del decreto número 617, de 18 de Agosto del año ppdo., de este Ministerio, que declara obligatoria la inmunización contra la fiebre tifoidea.
