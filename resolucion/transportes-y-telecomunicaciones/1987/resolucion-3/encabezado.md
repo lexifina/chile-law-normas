@@ -1,5 +1,4 @@
 SUSPENDE POR EL PLAZO DE SEIS MESES RESOLUCION No. 2, DE 1986, DE LA COMISION DEL ARTICULO 4° DEL DL No. 3.059/79 DE LA LEY DE MARINA MERCANTE
-(Resolución)
 Núm. 3.- Santiago, 31 de Marzo de 1987.- Vistos: Lo dispuesto en el artículo 4°, inciso décimo, del Decreto Ley No. 3.050, de 1079, modificado por la Ley No.
 18.454, de 1985, de Fomento a la Marina Mercante y los artículos 24, 27 y 28 del Decreto Supremo No. 24 (TT. y TT.) reglamentario de la indicada ley, publicado en el Diario Oficial con fecha 10 de Marzo de 1986, y
 Teniendo presente:
