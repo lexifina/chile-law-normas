@@ -1,0 +1,1 @@
+Modifícase la letra K), del artículo 12, del D.S. EMDN.DEAG. (R) Nº 479, de 6 de octubre de 1997, que aprobó el nuevo Reglamento General de la Cruz Roja Chilena en el sentido de reemplazar las expresiones iniciales ''prestar autorización'' por ''prestar colaboración''.
