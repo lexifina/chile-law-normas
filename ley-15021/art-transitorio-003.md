@@ -1,0 +1,1 @@
+Artículo 3°- La bonificación de E° 11,- concedida en virtud de lo dispuesto en la Ley N° 14.688, de 23 de Octubre de 1961, queda absorbida por la nueva renta que se fija como sueldo base mensual del grado 5° en el artículo 9° de la ley N° 10.223, modificado por el N° 9° del artículo 1° de la presente ley.
