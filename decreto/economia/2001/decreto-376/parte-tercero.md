@@ -12,17 +12,18 @@ Zona de Servicio
 PLZ-004010-0204 Disposición General Detalle redes
 Red Terciaria de distribución
 baja presión
-SKG-004010-0201 Mapa de ruta km Plano de
-0+000 a 7+300 servidumbre
-Escala 1:5000 aprox.
-SKG-004010-0202 Mapa de ruta km Plano de
-7+300 a 14+400 servidumbre
-Escala 1:5000 aprox.
-SKG-004010-0203 Mapa de ruta km. Plano de
-14+400 a Servidumbre
-22+500 Escala
-1:5000 aprox.
-SKG-004010-0204 Mapa de ruta km. Plano de
-22+500 a Servidumbre
-22+500 Escala
-1:5000 aprox.
+SKG-004010-0201 Mapa de ruta Km. 0+000 Plano de
+a 7+200 Escala 1:5.000 servidumbre
+aprox.
+SKG-004010-0202 Mapa de ruta Km. Plano de
+7+200 a 14+000 servidumbre
+Escala 1:5.000
+aprox
+SKG-004010-0203 Mapa de ruta Km. Plano de
+14+000 a 20+700 Servidumbre
+Escala 1:5.000
+aprox.
+SKG-004010-0204 Mapa de ruta Km. Plano de
+20+700 a 21+750 Servidumbre
+Escala 1:5.000
+aprox.
