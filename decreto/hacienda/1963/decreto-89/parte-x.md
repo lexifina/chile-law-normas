@@ -1,0 +1,1 @@
+Modifícase el decreto de Hacienda número 1.729, de 31 de Enero de 1962, en el sentido de suprimir, tanto en su considerando 1.o como en su artículo 1.o, la frase "con vigencia hasta el 31 de Diciembre de 1962", en conformidad a lo dispuesto en el artículo 4.o de la ley N.o 14.999.
