@@ -1,0 +1,4 @@
+MODIFICA "REGLAMENTO DEL AIRE" (DAR-02)
+Núm. 92.- Santiago, 6 de junio de 2002.- Vistos: la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 3º letra t) de la Ley 16.752; y
+Considerando: Que el avance de la aviación ha obligado a la Organización de Aviación Civil Internacional a efectuar enmiendas en la normativa internacional, principalmente al anexo 2 del Convenio de Aviación Civil Internacional, "Reglamento del Aire"; que la Dirección General de Aeronáutica Civil efectuó el estudio técnico correspondiente, proponiendo la incorporación de aquellas normas internacionales más relevantes; y lo propuesto por la Dirección General de Aeronáutica Civil mediante oficio ordinario Nº 05/0/12/0027 de 03.ENE.2002,
+D e c r e t o
