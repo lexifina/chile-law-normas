@@ -1,0 +1,3 @@
+1º Acéptase a contar del 1 de agosto de 1997, la renuncia voluntaria presentada por doña Juanita Gana Quiroz, R.U.T. 6.878.862-5, al cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, cargo en que fue designado por Decreto Supremo Nº 84 de 1994, del Ministerio de Minería.
+2º Desígnase a contar del 1 de agosto de 1997, al señor Jorge Santiago Berghammer Vega, R.U.T.
+8.777.318-3, en el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, quien por razones de buen servicio asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente Decreto.
