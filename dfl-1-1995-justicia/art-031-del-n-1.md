@@ -1,1 +1,0 @@
-Artículo 31.- Las medidas de retención e incautación de correspondencia, obtención de copias de comunicaciones o transmisiones, interceptación de comunicaciones telefónicas y uso de otros medios técnicos de investigación, se podrán aplicar respecto de todos los delitos previstos en esta ley, de conformidad a las disposiciones pertinentes del Código Procesal Penal.
