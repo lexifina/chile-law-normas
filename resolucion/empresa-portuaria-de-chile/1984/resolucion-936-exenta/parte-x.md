@@ -1,0 +1,2 @@
+1.- Fíjase por un período de doce meses, por concepto de transferencia de carga en sus distintas modalidades, una tarifa equivalente al 50 % de su valor normal, a aquellas mercancías que se embarquen por el puerto de Puerto Montt con destino a la XIa. Región, correspondientes a enseres y materiales debidamente acreditadas como de propiedad de los colonos que forman parte del Plan de Colonización de la Región mencionada.
+2.- La tarifa rebajada que se fija por la presente resolución comenzará a regir a contar del día siguiente al de su publicación en el Diario Oficial.
