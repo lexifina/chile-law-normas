@@ -1,0 +1,1 @@
+Artículo transitorio: Las obligaciones establecidas en el número 1 del artículo único del presente decreto, serán exigibles a partir de la primera revisión técnica a que deba someterse cada vehículo a partir del 1 de septiembre de 2001 y las del número 2, a partir del 1 de junio de 2001.
