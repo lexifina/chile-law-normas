@@ -1,0 +1,2 @@
+Apruébase como disposición complementaria obligatoria de seguridad en los puertos, naves y aguas de jurisdicción nacional, los siguientes instrumentos de la Organización Marítima Internacional, cuyo texto se encuentra depositado en la Dirección General del Territorio Marítimo y de Marina Mercante:
+- Código de Prácticas de Seguridad para buques que transporten cubertadas de madera y su suplemento. - Directrices OMI/OIT sobre la arrumazón de la carga en contenedores o vehículos.
