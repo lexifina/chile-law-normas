@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria presentada por D. Luis Vicente Pichott De La Fuente (RUTNº 6.637.582-K), al cargo de Secretario Regional Ministerial de Economía en la X Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría, a contar desde el 15 de noviembre de 1998.
+Déjase constancia que el Sr. Pichott De La Fuente no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
