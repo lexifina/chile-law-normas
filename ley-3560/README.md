@@ -1,0 +1,6 @@
+# Ley 3.560: LEI NÚM. 3,560, QUE CREA UN PUESTO DE VISTA INTERVENTOR DE ADUANAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=24069&idVersion=1919-12-29>
+- Date: 1919-12-29 (LeyChile (BCN), versión «Única» vigente desde el 29 de diciembre de 1919 (1919-12-29); publicada en el Diario Oficial el 29 de diciembre de 1919, promulgada el 28 de noviembre de 1919)
+- Text layer: html
+- Units: 1
