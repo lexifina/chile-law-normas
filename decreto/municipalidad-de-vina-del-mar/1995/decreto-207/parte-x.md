@@ -1,0 +1,1 @@
+Apruébase la siguiente Ordenanza Local de Derechos Municipales por Servicios, Concesiones y Permisos prestados u otorgados por esta Municipalidad de Viña del Mar, aplicables a partir de la fecha de publicación de este decreto.
