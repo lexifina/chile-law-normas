@@ -1,0 +1,1 @@
+Rectifíquese el decreto supremo Nº 423, de 27 de abril de 1999, aún sin publicar en el Diario Oficial, que aprobó reforma de estatutos de la entidad denominada ''Amigos del Arbol'', en el sentido que de conformidad a las reformas aprobadas la entidad se denominará en lo sucesivo ''Sociedad Amigos del Arbol''.
