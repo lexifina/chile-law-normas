@@ -1,0 +1,3 @@
+Artículo único.- Promúlgase los siguientes tratados internacionales adoptados el 25 de septiembre de 1975, en Montreal, Canadá:
+1.- El Protocolo Adicional Nº 1, que modifica el Convenio para la Unificación de Ciertas Reglas Relativas al Transporte Aéreo Internacional, firmado en Varsovia el 12 de octubre de 1929, y
+2.- El Protocolo Adicional Nº 2, que modifica el Convenio para la Unificación de Ciertas Reglas Relativas al Transporte Aéreo Internacional, firmado en Varsovia el 12 de octubre de 1929, modificado por el Protocolo hecho en La Haya el 28 de septiembre de 1955; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
