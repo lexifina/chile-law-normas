@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Patricio Rojas Saavedra, Ministro de Defensa Nacional.- Enrique Krauss Rusque, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Raúl Carvajal Davidson, Coronel, Subsecretario de Guerra Subrogante.
