@@ -1,0 +1,1 @@
+Artículo segundo: Las utilidades, producto de esta colecta, serán destinadas al auxilio de la población de Somalía, afectada por el hambre y la miseria, como acto un humanitario de solidaridad internacional.
