@@ -1,0 +1,1 @@
+Artículo único.- Declárase que la norma contenida en el Nº 2 del artículo único del decreto ley Nº 1.114, de 1975, tiene aplicación a contar del 1º de Enero de 1974, fecha de vigencia del decreto ley Nº 423.
