@@ -1,0 +1,1 @@
+Modifícase la Resolución No. 67, de 1985, de la Subsecretaría de Pesca, en el sentido de intercalar entre los vocablos "SERNAP" y "la jornada" las expresiones "con exclusión de sus Direcciones Regionales", seguidas de coma (,).
