@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Estatuto de la Comisión Latinoamericana de Aviación Civil, adoptado en la Segunda Conferencia Latinoamericana de Autoridades Aeronáuticas, celebrada en la ciudad de México, Distrito Federal, desde el 11 al 14 de Diciembre de 1973.
