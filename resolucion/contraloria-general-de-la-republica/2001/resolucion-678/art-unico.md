@@ -1,0 +1,2 @@
+Artículo único: Agrégase la siguiente disposición a la resolución Nº 520, de 1996, de la Contraloría General de la República:
+"Artículo 2º transitorio: Exímense del trámite de toma de razón los decretos suscritos por el Ministro de Educación, bajo la fórmula "Por orden del Presidente de la República", que aprueben convenios que se celebren en el marco del Fondo de Desarrollo Institucional para la Educación Superior, componente Fondo Competitivo de Proyectos".
