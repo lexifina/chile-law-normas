@@ -1,0 +1,3 @@
+POSTERGA POR PLAZO DE TRES MESES PERMISOS DE EDIFICACION QUE SEÑALA
+Núm. 1.322.- Las Condes, 15 de Septiembre de 1988.- Vistos y teniendo presente estos antecedentes: El artículo 117° de la Ley General de Urbanismo y Construcciones; la Orden de Servicio No. 61 de fecha 25 de Julio de 1988; el Ord. Alcaldicio No. 4/ 1434 de fecha 25 de Julio de 1988; el Ord No. 234a de fecha 22 de Agosto de 1988 del Secretario Ministerial Metropolitano de Vivienda y Urbanismo que informa favorablemente la postergación; y en uso de las facultades que me confieren los artículos 3°, letra c), 47° y 53° de la Ley 18.695, Ley Orgánica Constitucional de Municipalidades,
+Decreto:
