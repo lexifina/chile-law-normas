@@ -1,0 +1,2 @@
+Artículo tercero: Para los efectos de esta resolución, se entenderá por acto o documento reservado aquel que por su materia deba ser conocido únicamente en el ámbito de la Unidad o Departamento a que sea remitido.
+Del mismo modo, deberá entenderse por acto o documento secreto aquellos que deban ser conocidos sólo por las autoridades o personas a las cuales vayan dirigidos y por quienes deban intervenir en su estudio o resolución.
