@@ -1,1 +1,1 @@
-Art. 201. El decreto de "zarpe" de la licencia de salida de una nave, se solicitará a las autoridades respectivas una vez que termine sus faenas de carga y descarga. Sin embargo, los vapores mayores de 200 toneladas de registro, de carrera establecida deberán permanecer un mínimum de tiempo en los puerto para embarcar la correspondencia o pasajeros, siendo optativo del capitán de puerto, el autorizar su salida inmediata al constatar que no hay motivo de espera.
+Artículo 201° (DEL NUM. Nº2).- Derogado.

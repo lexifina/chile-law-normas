@@ -1,1 +1,1 @@
-Art. 62. Para los efectos de la recepción de las naves correspondientes a la tercera categoría, se procederá como en el caso anterior en sus incisos a) y b) y se entregará además la lista completa de pasajeros.
+Artículo 62° (DEL NUM. Nº2).- Derogado.

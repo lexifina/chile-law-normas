@@ -1,1 +1,1 @@
-Art. 220. Cuando una persona sea sorprendida a bordo, en alta mar, sin el debido pasaje extendido por la Compañía el capitán de puerto del primer puerto a que arribe la nave, siempre que el capitán lo solicitare, y dicha persona se negare a pagar el valor del pasaje en la respectiva Agencia, la pondrá a disposición del Juzgado Civil para los efectos del procedimiento que corresponde, haciéndose cargo la Agencia del denuncio.
+Artículo 220° (DEL NUM. Nº2).- Derogado.
