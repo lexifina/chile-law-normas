@@ -31,6 +31,12 @@ PARRAFO III De los Agentes Físicos
 8.- DE LAS RADIACIONES IONIZANTES
 TITULO V De los Límites de Tolerancia Biológica
 T I T U L O VI Del Laboratorio Nacional de Referencia
-T I T U L O VII De la Fiscalización y Sanciones
+TITULO VII NORMAS ESPECIALES PARA ACTIVIDADES PRIMARIAS AGRICOLAS, PECUARIAS Y FORESTALES A CAMPO ABIERTO
+1. De las Condiciones Generales
+2.- De la Provisión de Agua Potable
+3.- De los Servicios Higiénicos
+4.- De los Comedores
+5.- De las Sustancias Peligrosas y Plaguicidas
+T I T U L O VIII De la Fiscalización y Sanciones
 TITULO FINAL
 Articulos Transitorios
