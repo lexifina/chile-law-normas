@@ -1,0 +1,3 @@
+APRUEBA PLANO SECCIONAL ZONA DE CONSERVACION HISTORICA, SECTOR CENTRO DE COQUIMBO
+Núm. 4.021.- Coquimbo, 27 de septiembre de 2004. Vistos: El decreto alcaldicio Nº 1.474 de fecha 19/6/2003, en donde se decreta la realización y publicación de la Modificación y Ampliación del Plan Seccional Zona de Conservación Histórica Sector Centro de Coquimbo; el artículo 46 de la Ley General de Urbanismo y Construcciones; los artículos 2.1.13 y 2.1.14 de la Ordenanza General de Urbanismo y Construcciones; el Acuerdo Nº1 de la 144º Sesión Extraordinaria del Concejo Municipal del 14 de septiembre de 2004; la Ley Orgánica Constitucional de Municipalidades; y las atribuciones de mi cargo:
+Decreto
