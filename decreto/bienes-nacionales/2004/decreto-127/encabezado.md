@@ -1,0 +1,5 @@
+REGLAMENTA REGISTRO NACIONAL DE CONTRATISTAS DEL MINISTERIO DE BIENES NACIONALES PARA LA EJECUCION DE LOS TRABAJOS JURIDICOS Y TOPOGRAFICOS A QUE SE REFIERE LA LETRA D) DEL ARTICULO 42 DEL DECRETO LEY Nº 2.695, DE 1979
+Núm. 127.- Santiago, 27 de septiembre de 2004.- Vistos y teniendo presente:
+Lo dispuesto en el artículo 32 Nº8, de la Constitución Política del Estado; los artículos 40 incisos 2º y 3º y 42 letra d) del D.L. Nº 2.695, de 1979; el D.L. Nº 3.274, de 1981, que fija la Ley Orgánica del Ministerio de Bienes Nacionales; el D.S. Nº 386, de 1981, del Ministerio de Bienes Nacionales, que la reglamenta; la resolución exenta Nº 108, sobre delegación de facultades; el D.F.L. Nº 1/19.653; la ley Nº 18.803 y su Reglamento; la ley Nº 19.880; y la ley Nº 19.930;
+Y, que es necesario, además, señalar la forma de organización y modalidad de funcionamiento del Registro Nacional de Contratistas conformado por las personas naturales o jurídicas que se interesen en realizar los trabajos topográficos o jurídicos necesarios para el saneamiento de títulos de dominio en propiedad particular.
+Decreto:
