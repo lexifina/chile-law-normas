@@ -1,0 +1,1 @@
+Por resolución exenta No. 377 de fecha 12 de Mayo de 1986, de la Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a don Jaime Ricardo Castillo Godoy, para efectuar servido de taxi colectivo no urbano dentro del territorio nacional.
