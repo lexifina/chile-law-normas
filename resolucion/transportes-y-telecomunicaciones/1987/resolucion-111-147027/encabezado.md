@@ -1,0 +1,3 @@
+ESTABLECE OBLIGACION DE CONTAR CON FRANJAS DE MATERIAL REFLECTANTE UBICADAS EN LA PARTE TRASERA DE VEHICULOS QUE INDICA
+Núm. 111.- Santiago, 16 de Septiembre de 1987.- Visto: Lo dispuesto en el artículo 56 de la Ley de Tránsito No. 18.290,
+Resuelvo:
