@@ -1,7 +1,0 @@
-APRUEBA REGLAMENTO ORGANICO DE LA ACADEMIA DIPLOMATICA DE CHILE "ANDRES BELLO"
-Núm. 290.- Santiago, 09 de marzo de 1992.- Vistos: Los artículos No. 24 y 32 No. 8 de la Constitución Política de la República de Chile; la Ley de Bases de la Administración Pública No. 18.575, de 05 de diciembre de 1986; la ley No.
-18.834; los DFL N°s 161 de 1978 y 33 de 1979, este último del Ministerio de Relaciones Exteriores, y Considerando que el Reglamento Orgánico de la Academia Diplomática de Chile "Andrés Bello", dictado por decreto No. 734 de 27 de octubre de 1983, del Ministerio de Relaciones Exteriores, no corresponde actualmente a las necesidades y estructuras básicas de este centro de estudios; Que existe la necesidad de adecuar la Academia Diplomática a la actual din mica interna del Servicio;
-Que existe la conveniencia de profundizar las relaciones de carácter académico entre esta Academia y las Universidades y sus Institutos dependientes para los efectos de armonizar sus programas, colaboración docente y otros aspectos que inciden en su buena marcha;
-Que la profesionalización de la carrera del diplomático chileno determinada por el decreto con fuerza de ley No. 287 de 25 de julio de 1953, la ley No. 15.266, de 10 de octubre de 1963 y el decreto con fuerza de ley No. 33, de 02 de enero de 1979, deberá continuar reforzándose académicamente,
-Decreto:
-1. Apruébase el siguiente Reglamento Orgánico de la Academia Diplomática de Chile "Andrés Bello".
