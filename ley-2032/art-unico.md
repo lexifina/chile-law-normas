@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a la parroquia de Talagante, para destinarlo a las necesidades del cementerio parroquial, la propiedad de sitio fiscal anexo a dicho cementerio i que deslinda: al norte, con el cementerio; al sur, con el terreno de la propiedad; al este, con la calle pública, i al oeste, con el canal de los Cáceres.
