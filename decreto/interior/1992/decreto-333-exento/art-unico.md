@@ -1,0 +1,1 @@
+Artículo único: Complementase el Artículo 2º del Decreto Exento No. 291 de 15 de Mayo de 1992, de Interior, en el sentido de incorporar a un representante del Estado Mayor de la Defensa Nacional y a un representante de Carabineros de Chile.
