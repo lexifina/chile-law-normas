@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio comercial suscrito entre los Gobiernos de las Repúblicas de Chile y de Polonia el 15 de octubre de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
