@@ -1,0 +1,1 @@
+Artículo 21°.- Los fondos de Bienestar serán depositados en una Cuenta Corriente Bancaria, contra la cual podrán girar el Contador General de la Institución y el Director de Previsión o la persona que presida el Consejo Administrativo en su reemplazo como titulares, y como suplentes quienes sean designados por el Jefe Superior de la Entidad.
