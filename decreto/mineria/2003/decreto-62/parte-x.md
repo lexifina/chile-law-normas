@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria presentada por don Sergio Hernández Núñez, RUT Nº 7.022.095-4, al nombramiento de representante de S.E. el Presidente de la República, como integrante del Directorio de la Empresa Nacional de Minería, cargo en que fue designado por decreto supremo Nº 32, de 2003, del Ministerio de Minería.
