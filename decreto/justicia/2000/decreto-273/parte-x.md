@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Alianza y Solidaridad'', la cual podrá usar indistintamente el nomre de ''O.N.G. Alianza y Solidaridad'' con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº4, de fecha 18 de enero de 1999, ante el Notario Público de Santiago don Luis Poza Maldonado.
