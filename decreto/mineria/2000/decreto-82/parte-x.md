@@ -1,0 +1,1 @@
+Desígnase a contar del día 11 de marzo de 2000, a la señora Jacqueline Marie Saintard Vera, RUT 6.158.746-2, en el cargo de Subsecretario del Ministerio de Minería, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
