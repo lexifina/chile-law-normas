@@ -1,0 +1,3 @@
+Artículo primero.- La dirección superior de la Corporación Nacional de Reparación y Reconciliación corresponder al Consejo Superior, integrado por su Presidente y seis Consejeros.
+Existir , además, un Secretario Ejecutivo que ser designado por el Presidente de la Corporación, con acuerdo del Consejo, quien actuará como Ministro de Fe, ejecutará los acuerdos de éste y cumplirá las instrucciones del Presidente. El Secretario Ejecutivo tendrá derecho a voz en la sesiones del Consejo.
+Las sesiones ordinarias del Consejo Superior se realizarán a lo menos una vez al mes, en la oportunidad que éste determine en su primera reunión anual. Extraordinariamente se reunirá cada vez que sea convocado por su Presidente, o cuando lo soliciten a éste a lo menos tres de sus miembros.
