@@ -2,14 +2,18 @@ Artículo primero: Apruébase el siguiente Programa Sanitario Específico de Vig
 PROGRAMA SANITARIO ESPECIFICO DE VIGILANCIA ACTIVA PARA ENFERMEDADES DE ALTO RIESGO (EAR) EN PECES DE CULTIVO
 I. OBJETIVO DEL PROGRAMA
 El presente Programa tiene por objeto establecer los procedimientos que se deberán aplicar en los centros de cultivo de peces para obtener información sobre el estado sanitario de las especies, mediante la vigilancia activa de las Enfermedades de Alto Riesgo y sus agentes causales, como asimismo, establecer los procedimientos que se deberán aplicar en caso de sospecha fundada de aparición de Enfermedad de Alto Riesgo o sus agentes causales.
-II. AMBITO DE APLICACION
-El presente Programa se aplicará en todos los centros de cultivo de peces del país y en los laboratorios de diagnóstico, respecto de las enfermedades que se señalan.
+II. AMBITO DE APLICACIÓN
+El Presente Programa se aplicará en todos los centros de cultivo de peces del país y en los laboratorios de diagnóstico, respecto de las enfermedades que se señalan.
+Con todo, no se aplicará el Punto IV de este Programa, relativo a la "Vigilancia Activa" en los centros de cultivo que reúnan copulativamente las siguientes características:
+a) No importan ovas ni peces vivos,
+b) No exportan ovas ni peces, y sus productos no son exportados o vendidos a empresas que los exporten,
+c) Los peces del centro no se utilizan para actividades de repoblamiento, y
+d) No venden ovas o peces a centros que no reúnen las características establecidas en las tres letras precedentes.
 III. DEFINICIONES
 Para los efectos del presente Programa, se entenderá por:
 1. EAR: Enfermedades de alto riesgo.
 2. INF/PSEV: Informe del Programa Sanitario de Vigilancia Específico para las enfermedades de alto riesgo Lista 1 y aquellas de Lista 2 objeto de un Programa Sanitario de Vigilancia o Control específicos. Este informe es emitido por un laboratorio de diagnóstico y su contenido se describe en el PSG de Registro de Datos y Entrega de Información de Laboratorios.
-3. Laboratorio de diagnóstico o Laboratorio:
-laboratorio que realiza el diagnóstico de enfermedades de especies hidrobiológicas, acreditado por el Servicio conforme a las normas del Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas.
+3. Laboratorio de diagnóstico o Laboratorio: laboratorio que realiza el diagnóstico de enfermedades de especies hidrobiológicas, acreditado por el Servicio conforme a las normas del Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas.
 4. PSG: Programa Sanitario General.
 5. Reglamento: Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, aprobado por DS Nº 319 de 2001, del Ministerio de Economía, Fomento y Reconstrucción.
 6. Servicio: Servicio Nacional de Pesca.
@@ -17,10 +21,8 @@ laboratorio que realiza el diagnóstico de enfermedades de especies hidrobiológ
 8. Unidades de cultivo: corresponde a la infraestructura mínima dentro de un centro de cultivo en que son mantenidos ovas o peces, tales como bateas, estanques, balsas jaula, etc.
 IV. VIGILANCIA ACTIVA
 1. Aspectos Generales
-a) Todos los centros de cultivo de peces serán objeto de 2 (dos) visitas sanitarias anuales en las que se deberá confirmar la ausencia de EAR Lista 1 y evaluar la condición respecto de EAR Lista 2.
-Junto con la evaluación de la signología clínica se deberán tomar muestras para realizar exámenes en laboratorio para las EAR Lista 1 y para las siguientes EAR Lista 2: Anemia Infecciosa del Salmón / ''Síndrome Ictérico'', Síndrome producido por organismos tipo cocáceas Gram positivas y Furunculosis atípica.
-Se excluyen del grupo de enfermedades respecto de las cuales deberán efectuarse exámenes de laboratorio ECONOMIA a partir de muestras obtenidas en las dos visitas anuales previstas en el Programa, a las siguientes:
-Síndrome producido por Cocáceas Gram positivas, Furunculosis atípica y la entidad denominada Anemia Infecciosa del Salmón/Síndrome Ictérico en su presentación con ictericia.
+a) Todos los centros de cultivo de peces serán objeto de 2 (dos) visitas sanitarias anuales en las que se deberá confirmar la ausencia de EAR Lista 1 y evaluar la condición respecto de EAR Lista 2. Junto con la evaluación de la signología clínica se deberán tomar muestras para realizar exámenes en laboratorio para las EAR Lista 1 y para las siguientes EAR Lista 2: Anemia Infecciosa del Salmón / ''Síndrome Ictérico'', Síndrome producido por organismos tipo cocáceas Gram positivas y Furunculosis atípica.
+Se excluyen del grupo de enfermedades respecto de las cuales deberán efectuarse exámenes de laboratorio ECONOMIA a partir de muestras obtenidas en las dos visitas anuales previstas en el Programa, a las siguientes: Síndrome producido por Cocáceas Gram positivas, Furunculosis atípica y la entidad denominada Anemia Infecciosa del Salmón/Síndrome Ictérico en su presentación con ictericia.
 b) La presentación clásica de la enfermedad Anemia Infecciosa del Salmón, incorporada en la entidad Anemia Infecciosa del Salmón/Síndrome Ictérico, cuya descripción se reseña en el Manual de Técnicas Diagnósticas de la oficina Internacional de Epizootias, deberá ser vigilada activamente.
 c) Respecto de las enfermedades Síndrome por Cocáceas Gram positivas y Furinculosis atípica, así como la presentación con ictericia de la entidad denominada Anemia Infeccciosa del Salmón/Síndrome Ictérico, sus diagnósticos deberán informarse, a través del sistema de información INF/PVP, descrito en el programa Sanitario General de Registros de Datos y Entrega de Información de Laboratorios (PSGDL), siendo obligatorio que respecto de esas tres enfermedades los diagnósticos realizados se identifiquen por centro de cultivo y no por zona
 d) Los análisis sólo deberán desarrollarse en aquellas especies descritas como susceptibles para cada EAR.
@@ -42,20 +44,14 @@ c) Los peces que se tomen como muestra se seleccionarán de acuerdo a lo siguien
 3. Para estos efectos, aquellos peces que sólo presenten rasgos morfológicos anormales no indicativos de enfermedades transmisibles no serán considerados como enfermos.
 4. Si se emplea más de una fuente de agua para la producción, la muestra deberá incluir peces que representen a todas las fuentes.
 5. El criterio de proporcionalidad indicado previamente, podrá ser alterado si al momento de la inspección y muestreo se sospecha de la existencia de una EAR de la lista 1, en cuyo caso podrá tomarse una proporción mayor de muestras correspondiente a aquella especie más susceptible.
-d) El número de muestras a tomar en cada oportunidad de inspección, se establecerá de acuerdo a lo señalado por la Oficina Internacional de Epizootias en el Manual de Diagnóstico para Enfermedades de Animales Acuáticos, considerando como norma general una prevalencia asumida del 5% con un límite de confianza del 95%. El número de muestras por tipo de centro se indica en el Anexo.
+d) El número de muestras a tomar en cada oportunidad de inspección, se establecerá de acuerdo a lo señalado por la Oficina Internacional de Epizootias en el Manual de Diagnóstico para Enfermedades de Animales Acuáticos, considerando como norma general una prevalencia asumida del 5% con un límite de confianza del 95%, salvo en el caso de peces planos, en que la prevalencia asumida será del 10%. El número de muestras por tipo de centro se indica en el Anexo.
 e) Una vez establecida la condición sanitaria del país, luego de dos años de aplicación del presente programa se podrá reducir el número de muestras.
 f) Se deberá enviar preferentemente peces vivos o enteros. Si esto no es posible, las muestras deberán cumplir, de acuerdo al tamaño de los peces, las siguientes especificaciones:
-. Alevines y alevines con saco: pez entero
-removiendo el saco.
-. Peces de 4-6 cm: todas las vísceras, incluyendo
-el riñón. Una porción de encéfalo puede ser
-obtenida después de separar la cabeza a nivel
-del margen posterior del opérculo y presionando
-éste lateral-mente.
+. Alevines y alevines con saco: pez entero removiendo el saco.
+. Peces de 4-6 cm: todas las vísceras, incluyendo el riñón. Una porción de encéfalo puede ser obtenida después de separar la cabeza a nivel del margen posterior del opérculo y presionando éste lateral-mente.
 . Peces de más de 6 cm: riñón, bazo y encéfalo.
 . Reproductores: riñón, bazo y encéfalo.
-g) El transporte de las muestras deberá realizarse en condiciones que garanticen su integridad, embalados de modo que cualquier contaminación exterior resulte imposible (recipientes sólidos y perfectamente sellados, cajas o contenedores protectores sólidos y perfectamente cerrados), sustancia absorbente en cantidad suficiente y etiquetados con al menos la siguiente información:
-código del centro de cultivo, fecha de muestreo y números o códigos que identifiquen los grupos muestreados. Asimismo, se deberá cuidar la temperatura agregando una cantidad suficiente de hielo o de bloques de enfriamiento para garantizar la refrigeración durante su traslado al laboratorio. Se deberá evitar la congelación.
+g) El transporte de las muestras deberá realizarse en condiciones que garanticen su integridad, embalados de modo que cualquier contaminación exterior resulte imposible (recipientes sólidos y perfectamente sellados, cajas o contenedores protectores sólidos y perfectamente cerrados), sustancia absorbente en cantidad suficiente y etiquetados con al menos la siguiente información: código del centro de cultivo, fecha de muestreo y números o códigos que identifiquen los grupos muestreados. Asimismo, se deberá cuidar la temperatura agregando una cantidad suficiente de hielo o de bloques de enfriamiento para garantizar la refrigeración durante su traslado al laboratorio. Se deberá evitar la congelación.
 h) Las muestras deben ser procesadas tan pronto como sea posible.
 3. Procedimientos específicos para enfermedades virales
 a) De preferencia se enviarán peces vivos.
@@ -78,4 +74,5 @@ V. PROCEDIMIENTOS ANTE SOSPECHA FUNDADA DE EAR LISTA 1
 ANEXO
 Plan de inspección y muestreo para centros de cultivo de peces sometidos a vigilancia activa para EAR. (5% prevalencia y 95% de confianza)
 VER DIARIO OFICIAL DE 30.01.2003, PAGINA 6
-(1) Se incluyen en el número total de muestras (2) Las muestras deberán tomarse no antes de tres semanas posteriores al traslado de los peces desde agua dulce a salada.
+(1) Se incluyen en el número total de muestras
+(2) Las muestras deberán tomarse no antes de tres semanas posteriores al traslado de los peces desde agua dulce a salada.
