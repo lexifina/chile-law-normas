@@ -1,0 +1,1 @@
+Artículo 4º.- El valor tope de US$ 9.000,00 establecido en el artículo 32 de la ley N° 19.420 se reajustará, por primera vez, a partir del 1º de julio del año 2000, en la forma prevista en el citado artículo.
