@@ -1,0 +1,2 @@
+Anótese, comuníquese y archívese.- Marta Ehlers Bustamante, Alcaldesa.- José Domingo Sagues López, Secretario Abogado Municipal.
+Lo que comunico a Ud. para su conocimiento y fines consiguientes.- José Domingo Sagues López, Secretario Abogado Municipal.
