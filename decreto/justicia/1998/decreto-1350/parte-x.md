@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada ''Fundes Chile'', con domicilio en la provincia de Santiago, Región Metropolitana y personalidad jurídica concedida por decreto supremo Nº 639, de fecha 13 de mayo de 1992, en los términos que da testimonio la escritura pública de fecha 13 de marzo de 1998, otorgada ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
+Declárese que en conformidad a las reformas aprobadas por el presente decreto, la entidad se denominará en lo sucesivo ''Fundacion Emprender''.
