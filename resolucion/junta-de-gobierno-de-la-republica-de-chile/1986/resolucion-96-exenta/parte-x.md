@@ -1,0 +1,1 @@
+Déjase sin efecto la designación del Coronel de Carabineros señor Héctor Segundo Venegas Sepúlveda como Miembro de la Tercera Comisión Legislativa, efectuada mediante resolución No. 68 Ex., de esta entidad, de 03 de setiembre de 1985.
