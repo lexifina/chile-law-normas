@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES MINERAS EN LA RESERVA NACIONAL LAS VICUÑAS
+Santiago, 12 de Abril de 1988.- Hoy se decretó lo que sigue:
+Núm. 36.- Visto: La solicitud presentada por don Eduardo Alvear Fuenzalida en representación de la Sociedad Contractual Minera Vilacollo para que se le permita ejecutar labores mineras en la mina Choquelimpie, ubicada en el Cerro del mismo nombre, comuna de Putre, Provincia de Parinacota, Ia. Región, dentro de la Reserva Nacional Las Vicuñas, declarada de interés cient fico para efectos mineros; lo informado por el Ministerio de Agricultura mediante oficio No. 80, de 26 de Febrero de 1988; lo dispuesto en el No. 6 del artículo 17 del Código de Minería y en el artículo 6° del Reglamento del mismo Código, y la facultad que me concede el No. 8° del Art. culo 32 de la Constitución Política de la República,
+Decreto:
