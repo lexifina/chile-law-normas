@@ -1,0 +1,1 @@
+Reemplázase en el inciso segundo del artículo 1.o del "Reglamento para las importaciones de los funcionarios administrativos y técnicos de las Misiones Diplomáticas y Consulares de carrera acreditados ante el Gobierno de Chile", la suma de "US$ 2.500.- (dos mil quinientos dólares)", por la suma de "US$ 3.000.- (tres mil dólares)".
