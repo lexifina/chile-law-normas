@@ -1,0 +1,1 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, a doce días del mes de Junio de mil novecientos treinta y cinco.- ARTURO ALESSANDRI. - G. Ros.
