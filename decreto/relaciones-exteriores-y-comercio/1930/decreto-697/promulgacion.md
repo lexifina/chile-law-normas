@@ -1,0 +1,4 @@
+Hecho en Ginebra, el treinta de Septiembre de mil novecientos veintiuno, en un solo ejemplar depositado en las archivos de la Sociedad de las Naciones. (Siguen las firmas)".
+Y por cuanto dicha Convención ha sido ratificado por mí, previa la aprobación del Congreso Nacional y la respectiva ratificación depositada en la Secretaría de la Sociedad de las Naciones el 15 de Enero de 1929.
+Por tanto, y en uso de la facultad que me confiere el número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República.
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a 25 días del mes de Abril del año mil novecientos treinta.- C. IBAÑEZ C.- Manuel Barros C.
