@@ -1,0 +1,1 @@
+Artículo único.- Las disposiciones del decreto supremo de Educación Nº 816, de 1979, se aplicarán a los establecimientos educacionales particulares subvencionados, en todo aquello que no contravenga las normas que fija el decreto ley Nº 2.438, de 1978, sobre subvenciones a dichos establecimientos y su reglamento decreto supremo de Educación Nº 154, de 19 de Enero de 1979.
