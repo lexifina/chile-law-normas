@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese y publíquese PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Correa Ríos, Ministro Secretario General de Gobierno. Lo que transcribo a Ud. para su conocimiento.- Nelson Avila C., Director, División Administrativa.
