@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Lucila Godoi, directora y profesora del Liceo de Niñas número 6, "Teresa Prats de Sarratea", de esta ciudad, el derecho a jubilar, con goce de una pension anual de doce mil pesos ($12.000).
