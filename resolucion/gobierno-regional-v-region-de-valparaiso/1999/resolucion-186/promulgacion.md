@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- Gabriel Aldoney Vargas, Intendente Regional, Presidente Consejo Regional Valparaíso.- Rodolfo Bickell Dumas, Secretario Ejecutivo Consejo Regional Valparaíso.
