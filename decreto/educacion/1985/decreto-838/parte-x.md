@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años el nombramiento del señor Francisco Raynaud López, como representante del Ministerio de Educación Pública (representante del Subsecretario), ante el Consejo de Calificación Cinematográfica.
