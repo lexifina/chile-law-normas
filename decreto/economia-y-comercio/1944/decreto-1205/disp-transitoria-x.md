@@ -1,0 +1,1 @@
+Artículo Transitorio.- Los corredores de propiedades que actualmente estuvieren ejerciendo su profesión de tales, deberán efectuar dentro de tres meses de publicado el presente Reglamento en el Diario Oficial las diligencias establecidas en los artículos 3.o y 4.o.
