@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley número 24, de fecha 14 del presente, en cuanto dispone que las Cajas de Previsión dependan del Ministerio de Hacienda y se declara que la Caja de Seguro Obligatorio pasará a depender, en todas sus partes, del Ministerio de Salubridad Pública.
