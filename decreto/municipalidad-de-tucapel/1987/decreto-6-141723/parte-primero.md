@@ -1,0 +1,25 @@
+Artículo primero.- Introdúcese la siguiente modificación a la Ordenanza Local N° 1/87, sobre Derechos Municipales por concesiones, permisos y servicios:
+1.- Agrégase al Art. 9, lo siguiente:
+2.6.- Extracción de arena, ripio u otros materiales, de
+bienes nacionales de uso público y desde pozos lastreros de
+propiedad particular, sobre 50 m3.- 1% UTM, bajo 50 m3 2%
+UTM
+2.7.- Copias de Planos 5% UTM
+2.8.- Copias de Planos Municipales 15% UTM
+2.9.- Derechos no especialmente consultados 5% UTM 2.- Agrégase al Art. 11, lo siguiente:
+13.- Arriendo de los Teatros Municipales de Huépil, Tucapel
+y Trupán Diario 20% UTM
+14.- Derechos por concesión del Balneario Municipal de
+Tucapel, durante la temporada de verano, mensual Diciembre y
+Marzo 1 UTM
+Enero y Febrero 2 UTM
+3.- Agrégase al Art. 12, un N° 12.
+N° 12 Colocación de Jardineras 10% UTM
+4.- Agrégase al Art. 13, lo siguiente:
+4.- Informes hechos por Funcionarios Municipales a petición de particulares excepto los que la Ley o el Reglamento pertinente declare exentos 10% UTM
+5.- Certificados de cualquier naturaleza, exepto los
+que la Ley o el respectivo Reglamento declare exentos 10%
+UTM
+6.- Marca a fuego de animales 15% UTM
+7.- Derechos por permisos, concesiones o servicios no
+especialmente con templados en la Ordenanza N° 01/87 6% UTM
