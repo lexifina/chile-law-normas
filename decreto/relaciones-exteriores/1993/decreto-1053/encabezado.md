@@ -1,0 +1,7 @@
+PROMULGA EL ACUERDO ENTRE LOS GOBIERNOS DE LAS REPUBLICAS DE CHILE Y DEL PERU POR EL CUAL SE EXTIENDE EL PLAZO PARA DESARROLLAR SUS FUNCIONES A LA SUBCOMISION MIXTA DE TRABAJO CONTEMPLADA EN EL ACUERDO DE 1987, QUE CONSTITUYO LA COMISION MIXTA PERUANO-CHILENA PARA LA INSPECCION, REPARACION Y REPOSICION DE LOS HITOS DE LA FRONTERA COMUN
+Núm. 1.053.- Santiago, 6 de Septiembre de 1993.- Vistos: Los artículos 32, N° 17, y 50, N° 1), de la Constitución Política de la República.
+Considerando:
+Que por Cambio de Notas de fechas 22 de noviembre y 11 de diciembre de 1991, se concertó entre los Gobiernos de las Repúblicas de Chile y del Perú el Acuerdo por el cual se extiende a ocho años el plazo durante el cual puede desarrollar sus funciones de inspección de la frontera común la Subcomisión Mixta de Trabajo contemplada en el Acuerdo entre ambos Gobiernos, de 1987, que constituyó la Comisión Mixta Peruano-Chilena para la Inspección; Reparación y Reposición de los Hitos de la Frontera Común y estableció las Disposiciones Generales y el Plan de Trabajo de dicha Comisión Mixta, y para incorporar en el indicado plazo las actividades de reparación y reposición de los hitos resueltas como consecuencia de las labores de inspección mencionadas.
+Que dicho Acuerdo ha sido aprobado por el Congreso Nacional, según consta en el Oficio N° 1.134, de 5 de febrero de 1993, de la Honorable Cámara de Diputados.
+Que ambas Partes Contratantes se comunicaron la aprobación del mencionado Acuerdo conforme con sus respectivos procedimientos constitucionales.
+Decreto:
