@@ -1,0 +1,1 @@
+Artículo 3°- Las menciones que las leyes y otras normas vigentes hacen a la Dirección de Turismo y a los Consejos Regionales de Turismo, se entenderán referidas, a partir de la fecha de publicación de este decreto ley, al Servicio Nacional de Turismo.
