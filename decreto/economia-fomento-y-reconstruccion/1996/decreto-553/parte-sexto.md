@@ -1,0 +1,3 @@
+Artículo sexto.- Producto de la modificación solicitada por Gasoducto GasAndes S.A., se deben agregar los siguientes planos y láminas al proyecto:
+Láminas "Modificación Concesión D.S. N° 548 Min. de Economía 1995" N°s 1 de 4, 2 de 4, 3 de 4, 4 de 4; Plano Solicitud Modificación Concesión D.S. N° 548 Ministerio de Economía 1995, sector Catemito, número PLT GA 032-934 Rev. 2, que se acompañan a este decreto, los cuales son expresamente aprobados.
+Los edificios no quedarán en todo caso sujetos a estas servidumbres, al igual que los huertos, parques, jardines o patios que dependan de edificios a los que sean anexos o circundantes.
