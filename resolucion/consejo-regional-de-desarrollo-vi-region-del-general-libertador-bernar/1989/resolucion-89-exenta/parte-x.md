@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de Peumo, grado 7 de la Escala Unica Municipal, a don Mario Renato Palominos Maldonado. La persona designada por razones de buen servicio deberá asumir sus funciones el día 19 de Octubre de 1989.
