@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a su Eminencia Reverendísima el Sr. Cardenal Dr. don Raúl Silva Henríquez, Arzobispo Emérito de Santiago, la Condecoración "Servicios Meritorios a la República" en el Grado de Gran Oficial, Gran Estrella de Oro.
