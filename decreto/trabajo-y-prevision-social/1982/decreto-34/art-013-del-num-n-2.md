@@ -1,0 +1,1 @@
+Artículo 13º.- La Junta Directiva designará entre sus miembros a una persona, quien se desempeñará como Secretario de la Junta. Este deberá llevar el libro de actas de las sesiones y tendrá la obligación de citar a sus integrantes con la debida anticipación.

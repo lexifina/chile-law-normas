@@ -1,0 +1,2 @@
+Artículo 3º.- Mientras se mantenga la vigencia del decreto ley Nº 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 7º, 8º, 9º, 10º, 11º, 12º, 13º, 14º, 15º y 20º letra d) del presente Reglamento.
+Durante dicho lapso, las atribuciones y obligaciones que el artículo 14º u otras disposiciones del presente Reglamento confieren a la Junta Directiva, serán ejercidas por el Director General de Deportes y Recreación, quien podrá delegarlas en conformidad a las normas del referido decreto ley.

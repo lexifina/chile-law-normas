@@ -1,0 +1,1 @@
+Artículo 54º.- El derecho a impetrar los beneficios que concede el Servicio de Bienestar caducará en el plazo de 6 meses contados desde la fecha en que ocurrió el hecho constitutivo de la causal que se invoque para solicitarlo.

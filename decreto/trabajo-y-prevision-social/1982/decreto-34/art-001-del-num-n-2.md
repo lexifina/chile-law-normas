@@ -1,0 +1,1 @@
+Artículo 1º.- El Servicio de Bienestar de la Dirección General de Deportes y Recreación, tendrá por finalidad contribuir al perfeccionamiento humano y social de los beneficiarios mediante las prestaciones de servicios y otorgamiento de subsidios y otros beneficios que el presente Reglamento prescribe.

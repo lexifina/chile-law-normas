@@ -1,0 +1,3 @@
+Artículo 11º.- Los representantes de los afiliados en la Junta Directiva durarán un año en sus funciones y serán designados por los afiliados en votación directa, secreta y en un solo acto. Cada afiliado votará por una sola persona y se elegirán como representantes los afiliados que obtengan las tres más altas mayorías.
+Se entenderán elegidos como suplentes los afiliados que tengan las tres siguientes mayorías. Los representantes de los afiliados podrán ser reelegidos hasta por dos períodos consecutivos. Los suplentes asistirán a las sesiones de la Junta Directiva en caso de impedimentos y/o imposibilidad de actuar de los titulares.
+Los suplentes reemplazarán a los titulares de acuerdo al orden que resulte de las votaciones obtenidas por ellos.

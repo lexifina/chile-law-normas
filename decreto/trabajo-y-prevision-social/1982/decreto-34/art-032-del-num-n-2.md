@@ -1,0 +1,1 @@
+Artículo 32º.- Las diferencias que se produzcan entre las bonificaciones establecidas en los artículos 26º, 27º, 28º, 29º, 30º y 31º y el valor total de las atenciones médico-asistenciales serán solventadas mediante un préstamo asistencial que otorgará el Servicio de Bienestar.
