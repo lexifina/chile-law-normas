@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la Institución denominada "Liga Patriótica de Chile", con personalidad jurídica, la autorización necesaria para que pueda erigir, en la ciudad de Valparaíso, por subscripción popular, un monumento a las glorias del Ejército.
