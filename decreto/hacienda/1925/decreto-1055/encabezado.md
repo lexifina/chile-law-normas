@@ -1,0 +1,3 @@
+Núm. 1.055.- Santiago, 6 de mayo de 1925.- Visto lo dispuesto en el artículo 2.o de las disposiciones transitorias del decreto-lei número 292 de 6 de marzo del presente año, que autoriza al Supremo Gobierno para que redacte en un solo texto las disposiciones de dicho decreto-lei con las demas que quedan en vigor sobre impuesto de alcoholes, licores, vinos y cervezas.
+Decreto:
+El texto de las leyes números 1515 de 18 de enero de 1902; 3087 de 13 de abril de 1916; 3114 de 7 de setiembre de 1916; de los decretos-leyes números 265 y 292 de 20 de febrero y 6 de marzo de 1925, respectivamente y demas disposiciones vijentes sobre impuesto de alcoholes, licores, vinos y cervezas, será el siguiente:
