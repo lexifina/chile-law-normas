@@ -1,0 +1,1 @@
+"Artículo único.- Queda autorizada la entrada y permanencia en territorio nacional, entre los días 7 y 14 de Febrero de 1955, inclusive, del cuerpo de oficiales y tripulación con armas, del navío de guerra de Su Majestad Británica "Superb", que en las fechas mencionadas se propone desembarcar en Valparaíso, en visita oficial de confraternidad naval".
