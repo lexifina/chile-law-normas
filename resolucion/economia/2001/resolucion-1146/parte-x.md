@@ -1,0 +1,2 @@
+Por resolución Nº 1.146, de 12 de junio de 2001, de esta Subsecretaría, autorízase a MARIO GAJARDO VENEGAS, para ampliar las actividades pesqueras extractivas con la nave "Noel I", matrícula 2800, en el área marítima que a continuación se indica, donde podrá capturar con trampas, por fuera del área de reserva artesanal, los siguientes recursos hidrobiológicos: a) En el área marítima de la I Región: Camarón nailon. b) En el área marítima de las Regiones I a IV: Gamba y Langosta enana.
+c) En el área marítima de la I y II Regiones: Langostino amarillo.
