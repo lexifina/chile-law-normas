@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 7 de julio de 2004, la renuncia presentada por don Marco Colodro Hadjes, RUT Nº 4.171.576-6, al cargo de Director del Consejo Directivo del Banco del Estado de Chile y Vicepresidente de esa entidad bancaria.
+2.- Nómbrase, a contar del 7 de julio de 2004, a don Jorge Antonio Marshall Rivera, RUT Nº 6.610.662-4, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile y Vicepresidente de esa entidad bancaria.
+El señor Marshall Rivera, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación de este decreto.
