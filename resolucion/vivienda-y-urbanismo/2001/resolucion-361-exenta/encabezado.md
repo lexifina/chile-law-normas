@@ -1,0 +1,6 @@
+LLAMA A INSCRIPCION DE POSTULANTES PARA EL LLAMADO EXTRAORDINARIO 2001 A POSTULACION A SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (TITULO II), PARA ATENDER A POSTULANTES DE LA COMUNA DE LOS SAUCES, IX REGION DE LA ARAUCANIA
+(Resolución)
+Santiago, 14 de febrero de 2001.- Hoy se resolvió lo que sigue:
+Núm. 361 exenta.- Visto: El D.S. Nº 167 (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural; la resolución exenta Nº 1.106, de este Ministerio, de fecha 27 de abril de 2000, publicada en el Diario Oficial del 6 de mayo de 2000 que fija menciones y datos que deberán contener las solicitudes de inscripción para llamados a postulación del Sistema de Subsidio Habitacional para la Atención del Sector Rural; la resolución exenta Nº 3.327 de fecha 27 de diciembre de 2000, de los Ministerios de Hacienda y de Vivienda y Urbanismo; y,
+Considerando: Que existen razones calificadas que justifican y fundamentan autorizar al Secretario Regional Ministerial de Vivienda y Urbanismo de la IX Región de la Araucanía, para que pueda hacer extensiva hasta el nivel de comunas, la distribución de recursos a que se refiere el artículo 6º del D.S. Nº 167 (V. y U.), de 1986, dicto la siguiente,
+R e s o l u c i ó n:
