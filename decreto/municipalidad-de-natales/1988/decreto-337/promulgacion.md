@@ -1,0 +1,1 @@
+Anótese, transcríbase a todos los Departamentos Municipales, Intendencia Regional de Magallanes y Antártica Chilena; ordénese las publicaciones legales correspondientes y, hecho, archívese.- Gastón López Gallardo, Alcalde.- Héctor Mansilla Cárdenas, Secretario Municipal y de Alcaldía subrogante.
