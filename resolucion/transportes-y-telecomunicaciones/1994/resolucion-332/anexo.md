@@ -1,0 +1,4 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con alcance Resolución N° 332, de 1994, del Ministerio de Transportes y Telecomunicaciones Núm. 184.- Santiago, 3 de Enero de 1995.
+La Contraloría General ha tomado razón del documento del epígrafe, a través del cual se aprueba un contrato de concesión para la prestación del servicio de transporte que indica, celebrado entre el Ministerio de Transportes y Telecomunicaciones y la empresa que señala, en el entendido que lo estipulado en la clausula primera del convenio sancionado por el acto administrativo en estudio, se refiere a la resolución N° 4, de 1994, de dicha Cartera de Estado, y no como allí se expresa.- Saluda atentamente a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Transportes y Telecomunicaciones Presente
