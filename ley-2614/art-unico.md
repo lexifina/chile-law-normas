@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la señora doña Griselda Leiva, viuda del ex-archivero de la Cámara de Diputados don R. Idilio Santander i a sus hijos, derecho a percibir una pension de dos mil cuatrocientos pesos ($ 2,400) anuales, de la que gozarán en conformidad a la lei de montepío militar.
