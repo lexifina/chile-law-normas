@@ -1,0 +1,1 @@
+Artículo 14º.- Para conceder un préstamo, se deberán considerar, especialmente, las posibilidades de recuperación del dinero prestado. Además, será requisito indispensable la constitución de la garantía de dos codeudores solidarios, que sean afiliados al Servicio de Bienestar y su solvencia será calificada por el Jefe de Servicio.
