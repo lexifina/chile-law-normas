@@ -1,0 +1,1 @@
+Desígnase, como Director Ejecutivo de la Comisión Nacional de Iniciativas Científicas para el Milenio, creada por decreto supremo Nº 151/99, del Ministerio de Planificación y Cooperación, a don Claudio Guillermo Wernli Kupfer, RUT Nº 3.514.388-2.
