@@ -10,23 +10,23 @@ Nº Chassis : JTB33UNE8-W0002821
 Placa Unica : SG-4817
 I.R.V.M. : SG-4817-9
 Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : Luv Doble Cabina
-Año : 1991
+Marca : Toyota
+Modelo : Hi Lux STD 2.4
+Año : 2000
 Color : Gris
-Nº Motor : 989157
-Nº Chassis : JAATFR16HN7100355
-Placa Unica : DS-1005
-I.R.V.M. : DS-1005-1
+Nº Motor : 2RZ2374837
+Nº Chassis : JTB33UNE810008493
+Placa Unica : TE-3319
+I.R.V.M. : TE-3319-0
 Vehículo : Minibús
 Marca : Toyota
-Modelo : Hi-Ace Commuter
+Modelo : Hi Ace Commuter
 Año : 1995
-Color : Gris Oscuro
-Nº Motor : 1RZ-0656154
-Nº Chassis : RZH114-7000892
-Placa Unica : LP-6791
-I.R.V.M. : LP-6791-0
+Color : Azul Petróleo
+Nº Motor : RZH114-7000881
+Nº Chassis : 1RZ-0654274
+Placa Unica : LP-6790
+I.R.V.M. : LP-6790-2
 IQUIQUE
 Vehículo : Camioneta
 Marca : Toyota
@@ -39,13 +39,13 @@ Placa Unica : LV-1931
 I.R.V.M. : LV-1931-5
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux
-Año : 1990
-Color : Azul
-Nº Motor : 4Y-0261968
-Nº Chassis : YN106-0002265
-Placa Unica : AL-9496
-I.R.V.M. : AL-9496-4
+Modelo : Hi Lux STD 2.4
+Año : 2000
+Color : Gris
+Nº Motor : 2RZ2382188
+Nº Chassis : JTB33UNG810005322
+Placa Unica : TE-3324
+I.R.V.M. : TE-3324-7
 Vehículo : Bus
 Marca : Nielson
 Modelo : Urbanus
@@ -76,13 +76,13 @@ Placa Unica : SP-2435
 I.R.V.M. : SP-2435-8
 Vehículo : Minibús
 Marca : Toyota
-Modelo : Hi-Ace Commuter
-Año : 1995
-Color : Azul
-Nº Motor : 1RZ-0654274
-Nº Chassis : RZH114-7000881
-Placa Unica : LP-6790
-I.R.V.M. : LP-6790-2
+Modelo : Hi Ace Commuter
+Año : 1994
+Color : Blanco
+Nº Motor : 1RZO503594
+Nº Chassis : RZH114-6003491
+Placa Unica : KX-5260
+I.R.V.M. : KX-5260-9
 ANTOFAGASTA
 Vehículo : Camioneta
 Marca : Toyota
@@ -104,13 +104,13 @@ Placa Unica : SG-4818
 I.R.V.M. : SG-4818-7
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux
-Año : 1990
-Color : Azul
-Nº Motor : 4Y-0262174
-Nº Chassis : YN106-0002271
-Placa Unica : AL-9497
-I.R.V.M. : AL-9497-2
+Modelo : Hi Lux STD 2.4
+Año : 2000
+Color : Gris
+Nº Motor : 2RZ2376411
+Nº Chassis : JTB33UNE810008502
+Placa Unica : TE-3320
+I.R.V.M. : TE-3320-4
 Vehículo : Bus
 Marca : Nielson
 Modelo : Urbanus
@@ -130,15 +130,15 @@ Nº Motor : 2RZ162969
 Nº Chassis : JTB33UNE8-W0002864
 Placa Unica : SG-4819
 I.R.V.M. : SG-4819-5
-Vehículo : Minibús
-Marca : Toyota
-Modelo : Hi-Ace Commuter
-Año : 1994
-Color : Blanco
-Nº Motor : 1RZ0503594
-Nº Chassis : HRZ114-6003491
-Placa Unica : KX-5260
-I.R.V.M. : KX-5260-9
+Vehículo : Bus
+Marca : Marcopolo
+Modelo : Senior
+Año : 1991
+Color : Beige
+Nº Motor : 37490710XXX1X2
+Nº Chassis : 9BM688174MB916510
+Placa Unica : DS-1041
+I.R.V.M. : DS-1041-8
 ISLA DE PASCUA
 Vehículo : Camioneta
 Marca : Ford
@@ -151,13 +151,13 @@ Placa Unica : TF-3943
 I.R.V.M. : TF-3943-6
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux
-Año : 1990
-Color : Azul
-Nº Motor : 4Y-02611521
-Nº Chassis : YN-106-0002207
-Placa Unica : AL-9495
-I.R.V.M. : AL-9495-6
+Modelo : Hi Lux STD 2.4
+Año : 2000
+Color : Gris
+Nº Motor : 2RZ2383934
+Nº Chassis : JTB33UNG810005342
+Placa Unica : TE-3325
+I.R.V.M. : TE-3325-5
 VALLENAR
 Vehículo : Camioneta
 Marca : Ford
@@ -218,14 +218,14 @@ Placa Unica : SV-6389
 I.R.V.M. : SV-6389-3
 SANTO DOMINGO
 Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : Luv Doble Cabina
-Año : 1991
+Marca : Toyota
+Modelo : Hi Lux STD D Cab
+Año : 1997
 Color : Gris
-Nº Motor : 989537
-Nº Chassis : JAATFR16HN7100402
-Placa Unica : DS-1004
-I.R.V.M. : DS-1004-3
+Nº Motor : 22R4210369
+Nº Chassis : RN85-5169302
+Placa Unica : RE-9626
+I.R.V.M. : RE-9626-9
 SANTIAGO
 LOS CERRILLOS
 Vehículo : Camioneta
@@ -298,14 +298,14 @@ Placa Unica : SG-4833
 I.R.V.M. : SG-4833-0
 SUBDIRECCION DE AERODROMOS
 Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : Luv Doble Cabina
-Año : 1989
-Color : Violeta Metálico
-Nº Motor : 748877
-Nº Chassis : JAATFR16HL7100621
-Placa Unica : AL-9490
-I.R.V.M. : AL-9490-5
+Marca : Toyota
+Modelo : Hi Lux D Cab
+Año : 1997
+Color : Gris
+Nº Motor : 22R-4187716
+Nº Chassis : RN85-5159575
+Placa Unica : PE-6672
+I.R.V.M. : PE-6672-4
 CERRO COLORADO
 Vehículo : Camioneta
 Marca : Toyota
@@ -339,13 +339,13 @@ I.R.V.M. : TK-5383-6
 DIRECCION LOGISTICA Y DE TELECOMUNICACIONES
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux D Cab
+Modelo : Hi Lux D Cab
 Año : 1997
 Color : Gris
-Nº Motor : 22R-4187716
-Nº Chassis : RN85-5159575
-Placa Unica : PE-6672
-I.R.V.M. : PE-6672-4
+Nº Motor : 22R-4188952
+Nº Chassis : RN85-5160072
+Placa Unica : PE-6673
+I.R.V.M. : PE-6673-2
 Vehículo : Minibús
 Marca : Hyundai
 Modelo : Grace 15 Super 2.5
@@ -376,13 +376,13 @@ I.R.V.M. : DS-1041-8
 AEROPUERTO ARTURO MERINO BENITEZ
 Vehículo : Bus
 Marca : Mercedes Benz
-Modelo : OF111545
+Modelo : OF 1115 45
 Año : 1991
 Color : Beige
-Nº Motor : 37690910112385
-Nº Chassis : 9BM384091MB922722
-Placa Unica : DS-1033
-I.R.V.M. : DS-1033-7
+Nº Motor : 37690910113083
+Nº Chassis : 9BM384091MB923022
+Placa Unica : DS-1036
+I.R.V.M. : DS-1036-1
 CURICO
 Vehículo : Camioneta
 Marca : Toyota
@@ -395,14 +395,14 @@ Placa Unica : NR-7928
 I.R.V.M. : NR-7928-3
 CHILLAN
 Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : Luv Doble Cabina
-Año : 1990
-Color : Violeta Metálica
-Nº Motor : 885230
-Nº Chassis : JAATFR16HL7104822
-Placa Unica : DJ-7026
-I.R.V.M. : DJ-7026-1
+Marca : Toyota
+Modelo : Hi Lux D Cab
+Año : 1997
+Color : Gris
+Nº Motor : 22R-4186622
+Nº Chassis : RN85-5160435
+Placa Unica : PE-6675
+I.R.V.M. : PE-6675-9
 CONCEPCION
 Vehículo : Camioneta
 Marca : Toyota
@@ -443,23 +443,23 @@ Placa Unica : DS-1006
 I.R.V.M. : DS-1006-K
 TEMUCO
 Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : Luv Doble Cabina
-Año : 1990
-Color : Violeta Metálica
-Nº Motor : 884703
-Nº Chassis : JAATFR16HL7104807
-Placa Unica : DJ-7028
-I.R.V.M. : DJ-7028-8
+Marca : Toyota
+Modelo : Hi Lux 2.4
+Año : 2000
+Color : Gris
+Nº Motor : 2RZ2395978
+Nº Chassis : JTB33UNE810008613
+Placa Unica : TE-3366
+I.R.V.M. : TE-3366-2
 Vehículo : Bus
 Marca : Mercedes Benz
-Modelo : LO-809
+Modelo : OF 1115 45
 Año : 1991
 Color : Beige
-Nº Motor : 37490710-065117
-Nº Chassis : 9BM688174LB889862
-Placa Unica : CZ-5425
-I.R.V.M. : CZ-5425-5
+Nº Motor : 37690910112385
+Nº Chassis : 9BM384091MB922722
+Placa Unica : DS-1033
+I.R.V.M. : DS-1033-7
 VALDIVIA
 Vehículo : Camioneta
 Marca : Ford
@@ -472,13 +472,13 @@ Placa Unica : TF-3945
 I.R.V.M. : TF-3945-2
 Vehículo : Minibús
 Marca : Toyota
-Modelo : Hi-Ace 2.0
-Año : 1994
-Color : Blanco
-Nº Motor : 1RZ-0507475
-Nº Chassis : RZH114-6003502
-Placa Unica : KX-5259
-I.R.V.M. : KX-5259-5
+Modelo : Hi Ace Commuter
+Año : 1995
+Color : Azul Petróleo
+Nº Motor : 1RZ-O656154
+Nº Chassis : RZH114-7000892
+Placa Unica : LP-6791
+I.R.V.M. : LP-6791-0
 OSORNO
 Vehículo : Camioneta
 Marca : Ford
@@ -527,24 +527,24 @@ Nº Chassis : KMFXKD7BPWU-179243
 Placa Unica : SS-5990
 I.R.V.M. : SS-5990-6
 Vehículo : Bus
-Marca : Mercedes Benz
-Modelo : LO-608 D
-Año : 1985
-Color : Beige Café
-Nº Motor : 34391010143072
-Nº Chassis : 30830011647078
-Placa Unica : CA-6388
-I.R.V.M. : CA-6388-K
+Marca : Nielson
+Modelo : Urbanus
+Año : 1990
+Color : Beige
+Nº Motor : 376909.10.055483
+Nº Chassis : 9BM384091LB884071
+Placa Unica : DL-7049
+I.R.V.M. : DL-7049-8
 CHAITEN
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux Doble Cabina
-Año : 1991
+Modelo : Hi Lux 2.4
+Año : 2000
 Color : Gris
-Nº Motor : 4Y-0286927
-Nº Chassis : YN106-0004477
-Placa Unica : DI-8061
-I.R.V.M. : DI-8061-0
+Nº Motor : 2RZ2384593
+Nº Chassis : JTB33UNG810005356
+Placa Unica : TE-3364
+I.R.V.M. : TE-3364-6
 COYHAIQUE
 Vehículo : Camioneta
 Marca : Toyota
@@ -567,13 +567,13 @@ I.R.V.M. : CZ-5426-3
 BALMACEDA
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux
-Año : 1990
-Color : Azul
-Nº Motor : 4Y-0259569
-Nº Chassis : YN106-0002277
-Placa Unica : AL-9493
-I.R.V.M. : AL-9493-K
+Modelo : Hi Lux 2.4
+Año : 2000
+Color : Gris
+Nº Motor : 2RZ2389487
+Nº Chassis : JTB33UNG810005415
+Placa Unica : TE-3361
+I.R.V.M. : TE-3361-1
 PUERTO NATALES
 Vehículo : Camioneta
 Marca : Ford
@@ -596,13 +596,13 @@ Placa Unica : SV-6391
 I.R.V.M. : SV-6391-5
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux D Cab
+Modelo : Hi Lux STD D Cab
 Año : 1998
-Color : Gris Medio Mica
-Nº Motor : 2RZ1622061
-Nº Chassis : JTB33UNG8-W0002182
-Placa Unica : SG-4814
-I.R.V.M. : SG-4814-4
+Color : Gris
+Nº Motor : 2RZ1781577
+Nº Chassis : JTB33UNG8-X0002996
+Placa Unica : SV-6394
+I.R.V.M. : SV-6394-K
 Vehículo : Camioneta
 Marca : Toyota
 Modelo : Hi-Lux
@@ -633,20 +633,20 @@ I.R.V.M. : DS-1035-3
 PORVENIR
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux Std. D Cab
+Modelo : Hi Lux D Cab
 Año : 1998
-Color : Gris
-Nº Motor : 2RZ1781577
-Nº Chassis : JTB33UNG8-X0002996
-Placa Unica : SV-6394
-I.R.V.M. : SV-6394-K
+Color : Gris Medio Mica
+Nº Motor : 2RZ1622061
+Nº Chassis : JTB33UNG8-W0002182
+Placa Unica : SG-4814
+I.R.V.M. : SG-4814-4
 PUERTO WILLIAMS
 Vehículo : Camioneta
 Marca : Toyota
-Modelo : Hi-Lux Doble Cabina
-Año : 1991
+Modelo : Hi Lux 2.4
+Año : 2000
 Color : Gris
-Nº Motor : 4Y-0287102
-Nº Chassis : YN106-0004492
-Placa Unica : DI-8060
-I.R.V.M. : DI-8060-2
+Nº Motor : 2RZ2388409
+Nº Chassis : JTB33UNE810005402
+Placa Unica : TE-3362
+I.R.V.M. : TE-3362-K
