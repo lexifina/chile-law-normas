@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese, a costa del Municipio de Galvarino.- Oscar Eltit Spielmann, Intendente IX Región y Ejecutivo del Gobierno Regional de la Araucanía.- Adelmo Bórquez Macías, Secretario Ejecutivo del Consejo Regional del Gobierno Regional de la Araucanía.
