@@ -1,0 +1,1 @@
+ARTICULO Nº 146.- El Secretario del Tribunal comunicará por escrito al Director de Obras Municipales el nombre, cédula de identidad y domicilio del infractor condenado, como el trabajo a realizar y el rol de la causa correspondiente. Dicha información deberá ser entregada con a lo menos 2 días de anticipación a la fecha de inicio del trabajo.

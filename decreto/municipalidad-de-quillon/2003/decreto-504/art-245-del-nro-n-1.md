@@ -1,0 +1,1 @@
+ARTICULO Nº 245.- Prohíbase estrictamente la producción de música de cualquier naturaleza en la vía pública con exclusión de aquella autorizada expresamente por la municipalidad. Sólo con autorización previa del Municipio se podrá hacer uso de megáfono para transmitir proclamas, ya sea comerciales, políticas, religiosas o de cualquier otra índole,

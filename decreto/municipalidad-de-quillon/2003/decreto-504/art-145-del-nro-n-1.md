@@ -1,0 +1,1 @@
+ARTICULO Nº 145.- La Dirección de Obras Municipales, deberá llevar un libro de asistencia de las personas que realicen trabajos comunitarios ordenados por el Juez de Policía Local y registrará las observaciones que corresponda.

@@ -1,0 +1,1 @@
+ARTICULO Nº 199.- Para cada año calendario, la autoridad comunal, a propuesta del comité, definirá la cantidad de becas, tanto para la enseñanza básica, media, como superior, según la disponibilidad presupuestaria vigente.

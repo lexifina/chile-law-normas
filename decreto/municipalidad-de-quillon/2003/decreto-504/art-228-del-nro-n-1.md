@@ -1,0 +1,1 @@
+ARTICULO Nº 228.- Prohíbase la quema de papeles, hojas o desperdicios de cualquier tipo en la vía pública, casas particulares, edificios, sitios eriazos, patios o jardines, salvo autorización de la Dirección del Medio Ambiente, Aseo y Ornato.

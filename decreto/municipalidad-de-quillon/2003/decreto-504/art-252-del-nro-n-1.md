@@ -1,0 +1,4 @@
+ARTICULO Nº 252.- Existirá en la Municipalidad de Quillón un Registro Público de Personas Jurídicas receptoras de Fondos Públicos, a cargo de la Secretaría Municipal y Secretaría de Planificación (Secplan).
+Para estos efectos, se entenderán por transferencias de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca en bienes o servicios y todo subsidio que por cualquier motivo otorgue la Municipalidad de Quillón para financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos.
+Las Personas Jurídicas que postulen a obtener fondos o subvenciones municipales deberán estar inscritas en el citado Registro con anterioridad a su solicitud, de conformidad a lo dispuesto en la Ley Nº 19.862 y su Reglamento.
+Asimismo, deberán incorporarse al Registro aquellas personas jurídicas que efectúen donaciones a la Municipalidad de Quillón, sujetas a algún beneficio tributario.

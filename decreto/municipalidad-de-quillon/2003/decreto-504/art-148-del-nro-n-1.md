@@ -1,0 +1,1 @@
+ARTICULO Nº 148.- El Director de Obras Municipales informará al Juez de Policía Local correspondiente, cualquier situación de incumplimiento por parte de las personas que deban realizar trabajos en beneficio de la comunidad, al término del período fijado por el Tribunal.
