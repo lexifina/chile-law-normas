@@ -1,0 +1,1 @@
+Artículo segundo: A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos de los Estados velarán porque, en la órbita de sus atribuciones, se dé cumplimiento a lo dispuesto en la resolución Nº 1.127 del año 1997.
