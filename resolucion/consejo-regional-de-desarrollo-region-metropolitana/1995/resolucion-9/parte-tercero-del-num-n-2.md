@@ -1,0 +1,2 @@
+Artículo Tercero: Las condiciones de zonificación, uso de suelo, condiciones de subdivisión predial y de edificación del área que se incorpora al área urbana, son los mismos establecidos para la Z2 del Plan Regulador Comunal vigente.
+3° La I. Municipalidad de Isla de Maipo publicará en forma íntegra la presente Resolución en el Diario Oficial, y un extracto de la misma en algún diario de los de mayor circulación.
