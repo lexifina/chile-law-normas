@@ -1,0 +1,2 @@
+Por resolución Ex. SII Nº 34, de fecha 19 de febrero de 2004, se autoriza a los Notarios y Conservadores de Bienes Raíces, en caso que indica, para llenar el Formulario Nº 2.890 utilizando el software que suministrará el SII.
+El texto íntegro de esta resolución está publicado en el sitio Web del Servicio de Impuestos Internos (www.sii.cl) y, además, aparecerá en el Boletín del SII en febrero de 2004.
