@@ -1,0 +1,1 @@
+1.- Rectifícase, el Decreto N° 2563 del 25 de Mayo de 1981, en la parte que indica la nómina de personal docente a traspasar, en el sentido que se deben consignar 2 bienios, en la variable correspondiente de la nómina del personal docente, en favor de doña Nancy de las Mercedes Yáñez Vielma, RUN.: 5.672.881-3, docente grado 18° EUR., del Escalafón de Educación General Básica.
