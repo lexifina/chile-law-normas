@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Guglielmo Marconi", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de julio de 1993, 16 de mayo de 1996 y 05 de mayo de 1997, todas otorgadas ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
