@@ -1,0 +1,1 @@
+Artículo 13°.- Las mercancías presuntivamente abandonadas y las incautadas desde que se haya puesto término a la incautación adeudarán en caso de rescate la tarifa de almacenaje que les corresponda recargada en un 50%.
