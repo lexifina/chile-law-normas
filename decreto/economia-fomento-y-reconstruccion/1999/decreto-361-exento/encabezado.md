@@ -1,0 +1,5 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA
+Núm. 361 exento.- Santiago, 15 de septiembre de 1999.- Visto: Estos antecedentes; los oficios Nº12879-300 de fecha 15.7.97; Nº13396-300 de fecha 15.1.98; Nº13531-300 de fecha 23.3.98; 13482-301 de fecha 26.3.98; Nº13795-300 de fecha 13.7.98; Nº13918-300 de fecha 19.8.98; Nº14022-300 de fecha 24.9.98 y Nº14569-300 de fecha 1.2.99, todos del Instituto Nacional de Normalización; el oficio Nº322/98 de la Secretaría Ejecutiva de la Comisión Nacional de Energía, de fecha 21.4.98; los oficios Nº2302 de fecha 5.4.98;
+Nº4332, de fecha 31.8.98; Nº4409, de fecha 7.9.98;
+Nº4643, de fecha 21.9.98; Nº5061, de fecha 13.10.98 y Nº6032, de fecha 30.11.98, todos de la Superintendencia de Electricidad y Combustibles; los memorandum Nº624 de fecha 28.7.98 y Nº512 de fecha 17.6.99 del Departamento de Comercio Exterior; lo dispuesto en el número 16 del artículo 4º del DFL Nº88 de 1953 del Ministerio de Hacienda; el DFL Nº1, de Minería de 1978 y el decreto supremo Nº132, de 1979, del mismo Ministerio; el decreto supremo Nº654 del Interior, de 1994, y la resolución Nº55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
