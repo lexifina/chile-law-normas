@@ -1,0 +1,1 @@
+Artículo segundo.- Substitúyese el impuesto fijado en la letra B) del artículo 3º del decreto ley Nº 154, citado, al automóvil Renault 4S, por aquel que, para este mismo vehículo, prevé la letra A) del precepto indicado.
