@@ -1,0 +1,6 @@
+APRUEBA CONSTITUCION DE LA UNION POSTAL UNIVERSAL Y LAS "ACTAS DEL XVI° CONGRESO DE LA UNION UNIVERSAL"
+Núm. 678.
+SALVADOR ALLENDE GOSSENS
+Presidente de la República de Chile
+POR CUANTO, el Gobierno de la República de Chile suscribió en Viena el 10 de Julio de 1964, la Constitución de la Unión Postal Universal" y el 14 de Noviembre de 1969, en Tokio, las "Actas del XVI° Congreso de la Unión Universal";
+Y POR CUANTO, dicha Constitución y las Actas aprobadas en Tokio, las que comprenden los siguientes acuerdos principales: el Protocolo Adicional a la Constitución de la Unión Postal Universal, el Convenio Postal Universal y su Protocolo Final, el Acuerdo Relativo a Cartas y Cajas con Valor Declarado, el Acuerdo Relativo a Encomiendas Postales y su Protocolo Final, el Acuerdo Relativo a Giros Postales, el Acuerdo Relativo a Transferencias Postales, el Acuerdo Relativo a Envíos contra Reembolsos, el Acuerdo Relativo a Efectos a Cobrar, el Acuerdo Relativo al Servicio Internacional del Ahorro y el Acuerdo Relativo a Suscripciones, han sido ratificadas por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio N° 1.785, de 22 de Junio de 1972 de la Cámara de Diputados, y los Instrumentos de Ratificación correspondientes fueron depositados en Berna (Suiza), el 20 de Septiembre de 1972;
