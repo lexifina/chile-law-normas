@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Minera Los Pelambres", con domicilio en la provincia de Choapa, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio y 29 de noviembre de 2002, otorgadas en las Notarías Públicas de Illapel, de don Cosme Fernando Gomila Gatica, la primera, y de Santiago, de don Félix Jara Cadot, la segunda.
