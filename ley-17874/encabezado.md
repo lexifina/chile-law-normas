@@ -1,0 +1,3 @@
+DISPONE LA CONDONACION DE LAS DEUDAS QUE INDICA EN FAVOR DE LOS HUERTEROS DE LA COLONIA SANTA FE, DEL DEPARTAMENTO DE LA LAJA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
