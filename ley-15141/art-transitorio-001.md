@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO A los convenios colectivos, actas de avenimiento o fallos arbitrales, firmados a contar del 1° de Diciembre de 1962, no les serán aplicables las disposiciones de la presente ley y se regirán, exclusivamente, por lo acordado en ellos por las partes.
