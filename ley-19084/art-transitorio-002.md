@@ -1,0 +1,1 @@
+Artículo 2°.- La causas del trabajo que a la fecha de publicación de esta ley estuviesen sometidas al conocimiento de los Juzgados de Letras de Coquimbo, continuarán radicadas en ellos hasta su total terminación.
