@@ -1,0 +1,1 @@
+Por Decreto No. 32, de 1986, se aprobó una modificación al convenio de traspaso de la Escuela B sica F-10, de Curicó, aprobado por Decreto No. 8.389., de Educación de 1981, que incide en la cl usula sexta, relativa al bien raíz.
