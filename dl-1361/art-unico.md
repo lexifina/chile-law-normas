@@ -1,0 +1,1 @@
+Artículo único.- Suprímese desde la fecha de su vigencia, en el inciso segundo del artículo 7° del decreto ley N° 1.063, de 1975 , la expresión "demás", consignada entre la contracción "del" y la palabra "personal".
