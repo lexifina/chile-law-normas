@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Pesquero - Artesanal Golfo de Arauco Ltda. a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el Acta Constitutiva de fecha 18 de Diciembre de 1984, protocolizada ante don Carlos Larenas Munita, Notario Público de Concepción, con fecha 26 de Marzo de 1985, bajo el Nº 492 del correspondiente Repertorio.
