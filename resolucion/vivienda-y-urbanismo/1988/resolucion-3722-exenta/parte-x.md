@@ -1,0 +1,1 @@
+Modificase la resolución exenta No. 3.706, de este Ministerio, de fecha 18 de noviembre de 1988, publicada en el Diario Oficial del 19 de noviembre de 1988, en el sentido de sustituir, en su número 6° resolutivo, la expresión "07.12.88", por "16 de diciembre de 1988".
