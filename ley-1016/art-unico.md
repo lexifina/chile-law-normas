@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para conceder, por gracia, a los herederos de don Cárlos Fréraut la suma alzada de doscientos mil pesos en compensacion única i en razon de los contratos de esplotacion i demas relativos a la salitrera "Barrenechea", i hoi de propiedad del Estado.
