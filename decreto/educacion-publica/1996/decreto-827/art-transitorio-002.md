@@ -1,0 +1,1 @@
+Artículo 2° El proceso de selección correspondiente al año 1996 se llevará a efecto dentro del plazo de 30 días a contar de la fecha de publicación del presente Decreto en el Diario Oficial. La subvención correspondiente a los meses ya devengados se pagará con efecto retroactivo.
