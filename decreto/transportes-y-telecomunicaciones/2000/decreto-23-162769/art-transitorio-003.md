@@ -1,1 +1,1 @@
-Artículo 3º: Las licencias obtenidas en virtud del artículo 2º transitorio de la ley Nº 19.495 deberán siempre indicar la abreviación ''NO PROFESIONAL'' o ''No Prof.''.
+Artículo 3º.- Lo señalado en los artículos anteriores, se aplicará también, según corresponda, a las licencias de conductor que se otorguen conforme al formulario establecido por el decreto supremo Nº23/2000, del Ministerio de Transportes y Telecomunicaciones.
