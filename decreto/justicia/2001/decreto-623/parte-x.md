@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Jesmirey", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de diciembre de 2000 y 30 de mayo de 2001, otorgadas ante el Notario Público de Santiago, don Gonzalo de la Cuadra Fabres.
