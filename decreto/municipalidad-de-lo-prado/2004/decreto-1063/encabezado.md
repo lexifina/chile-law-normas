@@ -1,0 +1,5 @@
+RATIFICA CONVENIO MANDATO Y LLAMA A PROPUESTA PUBLICA "ADQUISICION AMBULANCIA CONSULTORIO CARLOS AVENDAÑO"
+Lo Prado, 13 de agosto de 2004.- La Alcaldía decretó hoy:
+Núm. 1.063.- Vistos: El convenio mandato de fecha 23 de junio de 2004, mediante el cual el Gobierno Regional Metropolitano encomienda a la I. Municipalidad de Lo Prado, la licitación, adjudicación y celebración de los contratos que procedan para la ejecución del proyecto de inversión denominado "Adquisición Ambulancia Consultorio Carlos Avendaño"; la resolución exenta Nº 184 de fecha 15 de julio de 2004 de Intendencia Región Metropolitana; las Bases Administrativas Normas Generales y Normas Especiales correspondientes a la Propuesta Pública de que trata, elaboradas por el Gobierno Regional Metropolitano; el memorándum Nº 288 de fecha 12 de agosto de 2004 de la Dirección de Secplac; el visto bueno y la orden de dictar decreto alcaldicio anotada por el Sr. Alcalde al margen de este último documento; y
+Teniendo presente: Las facultades que me confiere la Ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades.
+Decreto:
