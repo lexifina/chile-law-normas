@@ -1,0 +1,1 @@
+Artículo primero: Dése cumplimiento a la Resolución N° 918, del Consejo de Seguridad de la Organización de las Naciones Unidas, aprobada en su sesión N° 3.377, celebrada el 17 de mayo de 1994, por medio de la cual se imponen sanciones económicas a Rwanda.
