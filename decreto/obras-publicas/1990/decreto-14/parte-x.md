@@ -1,0 +1,1 @@
+Acéptase la renuncia, a contar del 11 de Marzo de 1990, a don Germán Leonel García Arriagada, RUN No. 4.825.666-K, Teniente Coronel de Ejército, al cargo de Subsecretario, de la Secretaría y Administración General de Obras Públicas, del Ministerio de Obras Públicas.
