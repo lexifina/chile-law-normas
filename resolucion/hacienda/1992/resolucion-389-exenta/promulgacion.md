@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial.- Jorge Ortega Vera, Director Regional Subrogante. Lo que transcribo a Ud. para su conocimiento y demás fines.-Saluda a Ud.- Zunilda Eriza Galdámez, Secretaria Regional.
