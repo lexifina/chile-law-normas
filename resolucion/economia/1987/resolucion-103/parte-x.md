@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Villa Comercio Limitada", de Talca, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta de la junta general constitutiva, la que se encuentra protocolizada con fecha 20 de febrero de 1987, bajo el número 17, en los registros del Notario Público de Talca don Juan Bianchi Astaburuaga.
