@@ -1,0 +1,1 @@
+Artículo único.- Desígnase al Servicio Nacional de Menores como Autoridad Central para el cumplimiento de las obligaciones que impone a dichas autoridades la Conferencia sobre Protección del Niño y Cooperación en Materia de Adopción Internacional; cúmplase y publíquese en el Diario Oficial.
