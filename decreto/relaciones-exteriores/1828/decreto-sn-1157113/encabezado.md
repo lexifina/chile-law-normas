@@ -1,0 +1,2 @@
+CONSULADO JENERAL DE S.M.B.
+Santiago, Abril 19 de 1828.
