@@ -1,0 +1,2 @@
+Publíquese, comuníquese y tómese razón AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Pedro Larrondo Jara, Contralmirante, Ministro de Economía, Fomento y Reconstrucción.- Martín Costabal Llona Ministro de Hacienda.- Jorge López Bain, Ministro de Minería.-
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Norman Bull de la Jara, Subsecretario de Economía, Fomento y Reconstrucción.
