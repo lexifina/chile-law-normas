@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden del Presidente de la República, Juan Agustín Figueroa Y var, Ministro de Agricultura.- José Pablo Arellano Marín, Ministro de Hacienda subrogante. Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Iv n Nazif Astorga, Subsecretario de Agricultura subrogante.
