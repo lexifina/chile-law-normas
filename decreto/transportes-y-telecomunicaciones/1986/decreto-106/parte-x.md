@@ -1,0 +1,1 @@
+Prorrógase hasta el 31 de Octubre de 1986, el plazo para la iniciación del servicio señalado en el Artículo 10° del Decreto Supremo No. 60 de fecha 08 de Marzo de 1985 del Ministerio de Transportes y Telecomunicaciones, que otorgó a don Pedro Vicente Amigo Anríquez, concesión de radiodifusión sonora en Frecuencia Modulada, para la ciudad de Cauquenes.
