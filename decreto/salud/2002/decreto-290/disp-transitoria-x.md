@@ -1,0 +1,1 @@
+Artículo transitorio.- La constitución inicial del Consejo no podrá exceder de tres meses contados desde la fecha de publicación de este Reglamento y se sujetará a lo dispuesto en los artículos 6º y 7º de este mismo Reglamento.
