@@ -1,0 +1,2 @@
+Anótese, regístrese en el Departamento de Abastecimiento y Remuneraciones, notifíquese, comuníquese, publíquese en el Diario Oficial y archívese.- Por orden del Presidente de la República, Sergio Vergara Larraín, Ministro de Bienes Nacionales Subrogante.- Carlos Figueroa Serrano, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Jacqueline Weinstein Levy, Subsecretaria de Bienes Nacionales Subrogante.
