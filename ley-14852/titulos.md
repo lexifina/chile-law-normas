@@ -14,6 +14,11 @@ Designación del Tribunal Calificador de Elecciones
 Cédulas electorales
 TITULO IV
 @
+@
+@
+@
+TITULO IV
+@
 Párrafo 1°
 @
 @
@@ -29,6 +34,12 @@ TITULO VIII
 Término de la votación
 Párrafo 2°
 Escrutinio por Mesas
+@
+TITULO VIII
+@
+Párrafo 7°
+@
+A) Determinación de los "votos de lista".
 TERCERA PARTE
 Procedimientos posteriores a la votación
 @
@@ -73,13 +84,6 @@ votos en blanco
 Párrafo 4°
 Presentación de los electores.- Admisión del
 sufragio
-@@@
-@@@
-@@@
-@@@
-Párrafo 7°
-Votación individual.- Señal, marca y reserva del
-voto
 @@@
 @@@
 @@@
