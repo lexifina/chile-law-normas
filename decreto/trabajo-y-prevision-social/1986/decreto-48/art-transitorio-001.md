@@ -1,0 +1,2 @@
+Artículo 1°.- Los agentes de estiba y desestiba que a la fecha de dictación de este reglamento se desempeñaren como tales, podrán continuar haciéndolo, pero deberán acreditar ante la Autoridad Marítima el cumplimiento de los requisitos legales y reglamentarios en el plazo de tres meses contados desde dicha fecha.
+Si dentro del plazo de tres meses antes referido el agente no hubiere dado cumplimiento a lo dispuesto en el inciso anterior, caducará de pleno derecho su desempeño como tal.
