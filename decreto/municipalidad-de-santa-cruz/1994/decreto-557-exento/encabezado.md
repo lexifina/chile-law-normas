@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL EN FORMA QUE SEÑALA
+Núm. 557 exento.- Santa Cruz, Diciembre 31 de 1994.- Vistos: El Artículo 42 y demás pertinentes del D.L. Nº 3063 de 1979, sobre Rentas Municipales: las Actas Nos. 98 y 99 del 14 y 21 del presente, en las cuales el Concejo Municipal aprueba modificaciones a la Ordenanza Municipal, aprobada mediante Decreto Exento Nº 210, del 31/10/90, publicado el día 28/01/91 y sus modificaciones publicadas los días 28/06/91 y 30/01/93; el Decreto Exento Nº 584 del 31/12/93, que comunica vigencia por el año 1994, publicado el 21/02/94; La Ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones.
+D e c r e t o:
