@@ -1,0 +1,1 @@
+"Artículo único.- Auméntase, por gracia, a ochenta y cinco pesos ($ 85) mensuales la pension de que disfruta doña Margarita Bustamante de Sotomayor, hija del teniente-coronel de Ejército, don Juan Pablo Bustamante, en atención a los servicios prestados por éste".
