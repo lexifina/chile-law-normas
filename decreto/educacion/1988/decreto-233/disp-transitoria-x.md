@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO: Las disposiciones a que se refieren las letras c); e) respecto de la letra a) de la letra A; f) respecto de los incisos 1°, 2°, 3°, 6° y 7° del artículo 13; u) respecto de la letra f) del inciso 4° del artículo 42; x) respecto del inciso 2° del artículo 49; z); aa) y bb) del artículo único del presente decreto, regirán a contar del 01 de enero de 1989.
