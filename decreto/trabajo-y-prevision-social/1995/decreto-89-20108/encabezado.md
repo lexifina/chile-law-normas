@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE SEÑALA Núm. 89 exento.- Santiago, Septiembre 28 de 1995.- Visto: el oficio ordinario N° 7921 de 31.07.95 de la Superientendencia de Seguridad Social; lo dispuesto en los artículos 1° y 3° del decreto ley N° 799, de 1974, y sus modificaciones, en el decreto supremo N° 654, de 1994, del Ministerio del Interior; y en la resolución N° 55, de 1992, de la Contraloría General de la República, y
+C o n s i d e r a n d o :
+Que, por la naturaleza de sus funciones el señor Superintendente de Seguridad Social debe realizar con frecuencia actividades en días sábados y festivos, derivadas de obligaciones institucionales o invitaciones inherentes al cargo que desempeña.
+Que, asimismo, las labores de fiscalización que le competen le obligan a visitar distintas entidades, tales como Mutuales, Cajas de Compensación y Servicios de Bienestar de diferentes Reparticiones Públicas, D e c r e t o :
