@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por D. Sergio Galilea Ocón, RUT Nº5.589.154-0, al cargo de Subsecretario General de la Presidencia de la República, a contar desde el 13 de agosto de 1999.
