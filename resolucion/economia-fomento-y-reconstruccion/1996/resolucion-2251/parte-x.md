@@ -1,0 +1,9 @@
+Por Resolución Nº 2.251, de 31 de diciembre de 1996, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA SARPESCA S.A., para continuar desarrollando actividades pesqueras con la nave "Tuamapu", en el litoral y respecto de los recursos hidrobiológicos que más adelante se indican.
+La nave "Tuamapu" se encuentra autorizada para desarrollar las siguientes actividades extractivas en el área de pesca correspondiente al litoral que a continuación se señala:
+Unidad de Pesquería Area de Pesca
+Merluza del Sur Paralelo 41º28,6' al 47º L.S.
+Congio dorado Paralelo 41º28,6' al 47º L.S.
+Estas áreas y recursos constituyen la pesquería señalada en las letras f) y h) del artículo 1º del D.S. Nº 354, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, la cual fue transferida por Pesca Chile S.A., R.U.T. Nº 95.023.000-2, a Pesquera Sarpesca S.A., conjuntamente con la nave "Tuamapu", de conformidad con lo dispuesto en el artículo 23 de la Ley General de Pesca y Acuicultura.
+En consecuencia, Pesquera Sarpesca S.A. podrá capturar con palangre, por fuera de la zona de reserva artesanal, en el área de pesca correspondiente al litoral comprendido entre los paralelos 41º28,6' al 47º L.S. los recursos hidrobiológicos Merluza del Sur y Congrio dorado.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
+Déjase sin efecto la Resolución Nº 640, de 1986, de esta Subsecretaría, sólo en cuanto autorizó a Sociedad Pesca Chile S.A., R.U.T. Nº 95.023.000-2, para operar la nave "Tuamapu" y la Resolución Nº 1.231, de 1992, de esta Subsecretaría que autorizó a Sociedad Pesca Chile S.A., para operar la nave "Tuamapu", en virtud de lo señalado en la escritura de transferencia.
