@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a don Roberto Aliro Sáez Rojas, para todos los efectos legales y en especial para su jubilación el tiempo servido entre el 2 de Enero y el 2 de Marzo de 1973 y desde el 7 de Marzo al 10 de Abril de 1973.
+Las imposiciones correspondientes a dichos períodos serán de cargo del interesado y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
