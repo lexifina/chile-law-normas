@@ -1,2 +1,0 @@
-1.- Déjase sin efecto, a contar desde esta fecha, la designación de don Alvaro Clarke de la Cerda, como representante suplente del Ministro de Hacienda en la Comisión Preventiva Central, creada por el decreto ley Nº211, de 1973.
-2.- Desígnase, a contar desde esta fecha, a don Claudio Juárez Muñoz, como integrante suplente de la Comisión Preventiva Central, creada por el decreto ley Nº211, de 1973, en representación del Ministro de Hacienda.
