@@ -1,2 +1,1 @@
-Artículo 26º: El vencimiento del plazo otorgado en la liquidación de los derechos a que se refieren los artículos anteriores, obliga al interesado a revalidar el permiso, sin cuyo requisito se entenderá caducada la liquidación y por no presentada la solicitud.
-Los permisos de Bien Nacional de Uso Público otorgados por la Dirección de Obras tendrán una vigencia de 07 días corridos a contar de la fecha del día siguiente de cancelados los derechos respectivos.
+Artículo 26º: Los permisos de BNUP otorgados por la Dirección de Obras Municipales tendrán una vigencia de 7 días corridos a contar de la fecha del día siguiente de cancelados los derechos respectivos. Sin perjuicio de los días otorgados para la ocupación.

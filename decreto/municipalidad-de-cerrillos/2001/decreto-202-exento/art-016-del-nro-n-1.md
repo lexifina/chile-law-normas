@@ -66,11 +66,7 @@ Los derechos por ocupación temporal de
 Bienes Nacionales de Uso Público aplicable
 a obras de infraestructura, financiados
 por el Estado tendrán una disminución de
-hasta 90%. Para optar a este beneficio,
-las empresas o personas deberán presentar
-los antecedentes que permitan al alcalde
-determinar la procedencia y monto de la
-rebaja.
+hasta 90%. INCISO SUPRIMIDO
 16. Puestos de ferias en fechas especiales,
 como navidad u otras similares, por
 puesto, mes o fracción 0,1 UTM
