@@ -1,0 +1,2 @@
+Limítase a los postulantes estratificados en los niveles socio económicos definidos por las fichas CAS - 1, CAS - 2 y CAS - 3, la participación en el proceso de selección para la asignación y venta de 140 viviendas correspondientes al programa dispuesto para el año en curso para la Comuna de Punta Arenas, XII Región de Magallanes y Antártica Chilena.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
