@@ -1,0 +1,1 @@
+Artículo 2.- Los funcionarios de la Corporación de Construcciones Deportivas que legalmente tengan la obligación de rendir cuenta por los dineros o bienes a su cargo, darán cumplimiento a lo dispuesto en la ley N° 10.336.
