@@ -1,0 +1,1 @@
+Artículo transitorio.- En tanto no se constituya el Consejo de Desarrollo Comunal de la Municipalidad de Calama de acuerdo con el artículo 109 de la Constitución Política, la aprobación a que se refiere el artículo 4° corresponderá otorgarla al Gobernador de la provincia de El Loa.
