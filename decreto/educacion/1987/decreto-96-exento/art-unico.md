@@ -1,0 +1,2 @@
+Artículo único: Modifícase el artículo único del Decreto Exento de Educación No. 169 de 1982, que autoriza el funcionamiento del Centro de Formación Técnica Centro de Estudios Superiores ICET. Instituto del Trabajador Ltda. de Santiago, en el sentido que a partir del año 1987, el Centro de Formación Técnica se denominará Instituto ICET Centro de Estudios Superiores y la razón social de la sociedad organizadora será "Instituto ICET Centro de Estudios Superiores Limitada o "ICET".
+Téngase presente para todos los efectos legales.
