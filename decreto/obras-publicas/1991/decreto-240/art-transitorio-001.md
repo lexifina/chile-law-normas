@@ -1,0 +1,2 @@
+Artículo 1° transitorio: No podrán presentarse como de iniciativa privada las siguientes obras que se indican: Túnel El Melón, Autopista Santiago-San Antonio, Acceso Norte a Concepción, Ruta Los Conquistadores, Acceso Sur a Concepción, Segundo Túnel Lo Prado, Segundo Túnel Zapata, Complejo Aduanero de Los Andes, Canal El Morro, Camino La Playa V Región, Camino Costero Algarrobo-Valparaíso.
+Esta restricción se aplica también a proyectos incluidos en los planes de obras y de inversión del MOP del año 1992 y a lo indicado en la Ley de Presupuesto del mismo año.
