@@ -1,0 +1,1 @@
+Acéptase a contar desde el 11 de marzo de 1990, la renuncia no voluntaria del señor Roberto Contreras Santander, al cargo de Secretario Regional Ministerial de Minería de la Cuarta Región Coquimbo, en el que fue designado por Decreto Supremo No. 88 de 01 de octubre de 1986.
