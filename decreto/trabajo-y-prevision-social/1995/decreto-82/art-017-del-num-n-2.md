@@ -1,0 +1,1 @@
+Artículo 17°.- Los afiliados tendrán derecho a percibir la totalidad de los beneficios médicos que otorgue el Servicio a contar desde la fecha de aprobación de la solicitud de ingreso respectiva. Los demás beneficios podrán solicitarse tres meses después que el afiliado se incorpore al Servicio.
