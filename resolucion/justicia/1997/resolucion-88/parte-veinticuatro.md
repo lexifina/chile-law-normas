@@ -1,0 +1,1 @@
+Art. Veinticuatro: El adjudicatario deberá presentar una boleta de garantía bancaria, a nombre de la Subsecretaría de Justicia, en el plazo de 5 días hábiles, después de la notificación de la adjudicación, por un monto ascendente a un 10% del total del contrato, con una vigencia de 60 días, renovable si fuere necesario.
