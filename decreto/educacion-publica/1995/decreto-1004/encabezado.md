@@ -1,0 +1,4 @@
+ESTABLECE CRITERIOS Y PROCEDIMIENTOS PARA CONCURSOS DE PROYECTOS DEL FONDO DE DESARROLLO INSTITUCIONAL Núm. 1.004.- Santiago, 22 de diciembre de 1995.-Considerando:
+Que, la Ley N° 19.430 de Presupuestos del Sector Público para el año 1996, consigna un Fondo de Desarrollo Institucional para la Educación Superior y señala las partidas que lo conforman las que, en su conjunto, ascienden a $9.755.225 miles.
+Que deben dictarse las normas en virtud de las cuales se fijen criterios y procedimientos para el o los concursos de proyectos en los que deben participar las instituciones de Educación Superior con el objeto de obtener financiamiento de dicho Fondo para su desarrollo institucional, y
+Visto: Lo dispuesto en la Ley N° 19.430 de 1995; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile; la Resolución N° 55 de 1992 de la Contraloría General de la República, Decreto:
