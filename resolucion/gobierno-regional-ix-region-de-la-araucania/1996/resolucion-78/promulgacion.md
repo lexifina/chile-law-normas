@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Oscar Eltit Spielmann, Intendente y Ejecutivo del Gobierno Regional de La Araucanía.- Adelmo Bórquez Macías, Secretario Ejecutivo del Consejo Regional del Gobierno Regional de La Araucanía.
