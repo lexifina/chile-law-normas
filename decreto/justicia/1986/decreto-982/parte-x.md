@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto supremo Nº 1.563, de fecha 25 de Septiembre de 1970, del Ministerio de Justicia, que concedió personalidad jurídica a la corporación denominada "Magnificat", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, no publicado en el Diario Oficial.
