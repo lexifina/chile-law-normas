@@ -5,7 +5,7 @@ Comuna Recursos Disponibles
 San Fernando 8.304 UF
 Por el texto:
 Comuna Recursos Disponibles
-San Fernando 7.104 UF
+San Fernando 6.384 U.F.
 b).- Modifícase Sustitúyase en el texto de Oferta 6,
 donde dice:
 Comuna Recursos Disponibles
