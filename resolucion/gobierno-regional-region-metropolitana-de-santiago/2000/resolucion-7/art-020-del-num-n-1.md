@@ -1,1 +1,4 @@
-Artículo 20.- Para los efectos de la aplicación de la presente Ordenanza, el área territorial del Plan Regulador Comunal de San Joaquín se divide en 10 Zonas, graficadas en el Plano PRSJ-1.
+Artículo 20.- El Plan Regulador Comunal se aplica
+en las zonas del área del plano PRSJ 1 y en las zonas
+indicadas en el plano PRSJ 2 que modifica el plano PRSJ
+1.
