@@ -1,0 +1,1 @@
+Artículo 1.o La licencia a que se refiere el artículo 1.o podrá ser otorgada a los médicos que, dentro del plazo de 180 días contados desde la publicación de la presente ley acrediten ante la Facultad de Medicina tener más de cinco años de práctica en la especialidad.
