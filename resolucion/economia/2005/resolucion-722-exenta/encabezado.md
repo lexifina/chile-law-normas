@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº305, DE 2005
+Núm. 722 exenta.- Valparaíso, 17 de marzo de 2005.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante memorándum (DDP) Nº98, de fecha 17 de marzo de 2005; lo dispuesto en el D.F.L. Nº5 de 1983, la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº1.016 de 2004 y Nº328 de 2005, ambos del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº305, Nº425, Nº446, Nº626 y Nº636, todas de 2005, de esta Subsecretaría,
+Resuelvo:
