@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, infórmese a la Intendencia de la Región Metropolitana, y archívese.- Fernando Sepúlveda Alamos, Alcalde subrogante.- Josefina García Trias, Secretario subrogante.
