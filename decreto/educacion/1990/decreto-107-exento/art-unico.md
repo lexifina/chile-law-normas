@@ -1,0 +1,1 @@
+Artículo único: Denomínase a la Escuela de Ciegos de la comuna de Viña del Mar, provincia de Valparaíso, y Región de Valparaíso, como Instituto de Integración del Discapacitado Visual "Antonio Vicente Mosquete".
