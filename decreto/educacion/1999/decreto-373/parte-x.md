@@ -1,0 +1,1 @@
+Nómbrase a contar del 10 de septiembre de 1999 y por período de dos años, al Teniente Coronel de Carabineros don José Manuel Hernández Vivanco, como representante de Carabineros de Chile, ante el Consejo de Calificación Cinematográfica.
