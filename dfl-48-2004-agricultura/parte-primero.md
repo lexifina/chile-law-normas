@@ -1,0 +1,1 @@
+Artículo primero.- Créase en la Planta de Profesionales del Servicio Agrícola y Ganadero tres cargos de Profesionales de grado 5º de la escala única de remuneraciones y un cargo de Profesional de grado 6º de la misma escala.
