@@ -1,0 +1,1 @@
+Artículo segundo: Determínase que el presente Decreto tendrá trámite extraordinario de urgencia atendida la inmediata necesidad de que la delegación dispuesta pueda ser próximamente aplicada a su total tramitación, para una mayor agilización de la Administración del Estado.
