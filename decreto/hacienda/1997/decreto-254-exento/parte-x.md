@@ -1,0 +1,3 @@
+1.- Confiérese el Patrocinio del Gobierno y declárase Internacional la Exposición "Primer Salón Internacional de Motos y Bicicletas, Dos Ruedas", organizada por la Asociación Nacional de Importadores de Motocicletas A.G., y que se llevará a efecto entre los días 29 de agosto y 7 de septiembre de 1997, ambas fechas inclusive.
+2.- Habilítase como Recinto Ferial en Santiago, para el desarrollo de la Exposición a que se refiere este decreto, el área exterior del Mall Plaza Vespucio, cuyos deslindes son los siguientes:
+Al Norte: Con Plaza Vespucio Al Sur: con Centro Comercial Plaza Vespucio Al Oriente: con Centro Comercial Plaza Vespucio Al Poniente: con Avenida Vicuña Mackenna
