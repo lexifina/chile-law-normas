@@ -1,0 +1,1 @@
+Artículo transitorio. El Instituto de Seguros del Estado, previo acuerdo de la Comisión Médica a que se refiere el artículo 7°, tendrá la facultad de prorrogar el plazo de 180 días de atención a que se refiere el artículo 9°, para aquellos accidentados que a la fecha del presente decreto se encuentren en tratamiento médico.
