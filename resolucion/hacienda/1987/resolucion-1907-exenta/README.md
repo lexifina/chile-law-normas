@@ -1,0 +1,6 @@
+# Resolución 1907 EXENTA de 1987, Ministerio de Hacienda: APLICA PROTOCOLO MODIFICATORIO DEL ACUERDO DE ALCANCE REGIONAL No. 4
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=142815&idVersion=1987-05-19>
+- Date: 1987-05-19 (LeyChile (BCN), versión «Única» vigente desde el 19 de mayo de 1987 (1987-05-19); publicada en el Diario Oficial el 19 de mayo de 1987, promulgada el 7 de mayo de 1987)
+- Text layer: html
+- Units: full text (no article headings found)
