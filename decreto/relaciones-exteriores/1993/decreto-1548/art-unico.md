@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Básico de Cooperación Científica, Técnica y Tecnológica, suscrito el 26 de julio de 1990 entre los Gobiernos de la República de Chile y de la República Federativa del Brasil; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
