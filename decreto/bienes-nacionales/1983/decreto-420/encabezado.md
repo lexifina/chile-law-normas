@@ -1,0 +1,8 @@
+DESAFECTA DE SU CALIDAD DE TAL RESERVA FORESTAL "TAITAO", PARTE DE LA RESERVA FORESTAL "LAS GUAITECAS" E INCORPORA A ESTA NUEVOS TERRENOS
+Núm. 420.- Santiago, 13 de Julio de 1983.- Vistos estos antecedentes; lo informado por la División de Bienes Nacionales por el Ministerio de Agricultura y por la Asesoría Ecológica del Ministerio de Bienes Nacionales, respectivamente, en oficios Nº 1.429, 172 y 83/23, de 16 de Junio, 31 de Marzo y 10 de Mayo, todos de 1983 y lo dispuesto en el artículo 21º del D.L. Nº 1.939, de 1977,
+Considerando:
+Que parte importante de los terrenos que conforman la Reserva Forestal de Taitao responde al concepto y características propias de la categoría de manejo Parque Nacional, por lo que es más conveniente integrarlos en el futuro a una unidad de ese tipo;
+Que en la parte Norte de la Reserva Forestal Las Guaitecas existe un sector donde se encuentran 15.141 hectáreas de bosques susceptibles de ser explotados con fines comerciales y que en la actual Reserva Forestal Taitao existe un sector de 27.375 Hás. de similares características, sectores ambos en que no existen valores ecológicos relevantes distintos de los que existenen el resto de las unidades;
+Que los terrenos de la parte Norte de la Reserva Forestal Taitao presentan características vegetacionales, orográficas y edafológicas muy similares a la casi totalidad de los terrenos de la Reserva Forestal Las Guaitecas; y
+Que asimismo, resulta imprescindible mantener en su actual categoría la mayor parte de la Reserva Forestal Las Guaitecas, ya que aproximadamente el 90% de los terrenos que la conforman, presenta riesgos de erosión entre niveles que van de moderado a extremo,
+Decreto:
