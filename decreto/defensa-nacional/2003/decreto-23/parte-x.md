@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante, al Ministro Secretario General de la Presidencia don Francisco Huenchumilla Jaramillo, del 24 al 25 de mayo de 2003, y al Ministro del Interior don José Miguel Insulza Salinas, del 26 de mayo al 4 de junio de 2003.
