@@ -1,0 +1,1 @@
+Artículo 16º.- Al Departamento de Operaciones le corresponderá coordinar, apoyar, planificar y evaluar la gestión de las Direcciones Regionales del Fondo, a fin de asegurar a nivel regional y local la disponibilidad y accesibilidad de los Beneficiarios a las prestaciones de salud del Régimen y que financia el Fondo.
