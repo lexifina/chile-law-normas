@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- Por orden del Presidente de la República, Ricardo Solari Saavedra, Ministro del Trabajo y Previsión Social.- Andrés Palma Irarrázaval, Ministro de Planificación y Cooperación.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Guillermo Larraín Ríos, Subsecretario de Previsión Social Subrogante.
