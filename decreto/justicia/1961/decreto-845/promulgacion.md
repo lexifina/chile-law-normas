@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese, e insértese en el Boletín de Reglamentos de la Contraloría General de la República.- J. ALESSANDRI R.- Carlos Vial I. (Ministro de Defensa Nacional y subrogante de Justicia).
