@@ -1,0 +1,1 @@
+ARTICULO 9 Cesiones Gratuitas de terrenos. Las cesiones gratuitas de terrenos originados con motivo de nuevas urbanizaciones se efectuarán en conformidad con lo dispuesto en el artículo 70 de la Ley General de Urbanismo y Construcciones.
