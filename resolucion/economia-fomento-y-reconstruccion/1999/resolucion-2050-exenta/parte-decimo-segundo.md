@@ -1,0 +1,2 @@
+Décimo segundo Cada vez que el usuario solicite el visado de documentos, la persona autorizada por la empresa para dicho trámite se deberá presentar en la oficina que le fue asignada al momento de la inscripción, acompañado de los documentos objeto de visado y el libro LIRAD, con el formulario de la sección ''Documentos Timbrados'' debidamente completado.
+Una vez utilizado al menos un 60% de los documentos visados, el usuario podrá solicitar nuevo timbraje de documentos.

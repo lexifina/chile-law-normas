@@ -1,0 +1,1 @@
+Tercero Podrán participar en el Sistema SADO todas las personas naturales y jurídicas que realicen actividades de pesca extractiva industrial, que elaboran, comercializan o almacenan productos pesqueros, y que cumplan con los requisitos establecidos en la presente resolución.
