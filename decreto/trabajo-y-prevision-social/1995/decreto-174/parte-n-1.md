@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar del Personal de la Dirección de Previsión de Carabineros de Chile, aprobado por el D.S. N° 81, de 1988, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

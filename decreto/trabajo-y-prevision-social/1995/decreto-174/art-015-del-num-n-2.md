@@ -1,0 +1,1 @@
+Artículo 15°.- El Servicio administrará también el Casino del Personal de la Dirección de Previsión de Carabineros de Chile, y otorgará a los afiliados que hagan uso del mismo una ayuda diaria, cuyo tope anual será fijado por el Consejo Administrativo.

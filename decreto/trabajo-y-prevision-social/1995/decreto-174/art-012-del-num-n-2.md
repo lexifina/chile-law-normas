@@ -1,0 +1,1 @@
+Artículo 12°.- Bienestar tendrá la administración del Refugio de Quebrada Verde, el que se destinará a la recreación y descanso de los afiliados, de los integrantes de su grupo familiar y demás personas que determine el reglamento que dicte al efecto el Consejo Administrativo. Dicho refugio se financiará con los ingresos que el mismo produzca.
