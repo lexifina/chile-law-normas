@@ -1,0 +1,1 @@
+Artículo 4.2.21. Las rampas mecánicas y los pasillos móviles podrán considerarse como parte de una vía de evacuación, cuando no sea posible su utilización por personas que trasladen carros de transporte de mercaderías y además estén provistos de un dispositivo de parada manual debidamente señalizado, sin perjuicio de su conexión a sistemas automáticos de detección y alarma.

@@ -1,1 +1,1 @@
-Artículo 4.9.3. Los establecimientos con más de 50 dormitorios deberán tener a lo menos un acceso y una escalera cuando corresponda, ambos de servicio, independientes del acceso y de la escalera principal correspondientes a los huéspedes.
+Artículo 4.9.3. Para los efectos de la aplicación de las normas contra incendio contenidas en el Capítulo 3 de este mismo Título, las habitaciones de los edificios destinados a hospedaje serán consideradas como unidades funcionales independientes sólo cuando se trate de unidades acogidas a la Ley de Copropiedad Inmobiliaria.

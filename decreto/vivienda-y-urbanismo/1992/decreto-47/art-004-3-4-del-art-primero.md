@@ -1,10 +1,9 @@
-Artículo 4.3.4. Para aplicar lo dispuesto en el artículo anterior deberá considerarse, además del destino y del número de pisos del edificio, su superficie edificada o, el máximo de ocupantes o la densidad de carga combustible, según corresponda, como se señala en las tablas 1, 2 y 3 siguientes:
+Artículo 4.3.4. Para aplicar lo dispuesto en el artículo anterior deberá considerarse, además del destino y del número de pisos del edificio, su superficie edificada, o la carga de ocupación, o la densidad de carga combustible, según corresponda, como se señala en las tablas 1, 2 y 3 siguientes:
 TABLA 1
 DESTINO DEL SUPERFICIE EDIFICADA NUMERO DE PISOS
 EDIFICIO (m2) 1 2 3 4 5 6 7
 o más
-Habitacional Unidades sobre 140 c c b b a a a
-Unidades hasta 140 d d c c b b a
+Habitacional Cualquiera d d c c b a a
 sobre 5.000 c b a a a a a
 Hoteles o sobre 1.500 y hasta 5.000 c b b b a a a
 similares sobre 500 y hasta 1.500 c c b b a a a
@@ -15,7 +14,7 @@ hasta 500 d c c b b b a
 sobre 1.500 c c b b b a a
 Museos sobre 500 y hasta 1.500 c c c b b b a
 hasta 500 d c c b b b a
-Salud (clínica, sobre 1.000 c b b a a a a
+Salud(clínica, sobre 1.000 c b b a a a a
 Hospitales y hasta 1.000 c c b b a a a
 laboratorios)
 Salud sobre 400 c c b b b b a
@@ -54,7 +53,5 @@ hasta 250 d c c b b a
 1 MJ= 0.06 kg madera equivalente de 4.000 k cal/kg
 En el caso de edificios habitacionales, la cifra indicada como superficie edificada en la tabla 1, que sirve como límite de clasificación, no contabiliza los espacios comunes de los edificios y corresponde al promedio aritmético de las superficies de todas las unidades.
 Cuando los locales comerciales a que se refiere la tabla 1, tengan una superficie edificada superior a 200 m2, se podrá destinar hasta un 25% de su superficie a bodega y cuando no tengan más de 200 m2 edificados, se podrá destinar hasta el 50% a bodega. En ambos casos, si la bodega supera el porcentaje máximo permitido, dichas edificaciones deberán tratarse como si fueran de uso mixto.
-Para los destinos indicados en la tabla 3, cuando no se justifique adecuadamente ante la Dirección de Obras Municipales el cálculo previsto para la carga combustible, conforme a la norma NCh 1916, dicha edificación deberá proyectarse y construirse de acuerdo al tipo a.
-Para los efectos del presente Capítulo, se entenderá por "Unidad" toda edificación con cualquiera de los destinos señalados en las tablas 1, 2 y 3. En los casos de edificios de uso múltiple, tales como edificios de departamentos, de oficinas, de locales comerciales, de bodegas, o mixtos, se considerará como unidad:
-1. Cada fracción que constituya propiedad separada.
-2. Cada fracción independiente dentro de una propiedad separada.
+Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de Carga Combustible, la edificación deberá proyectarse y construirse de acuerdo al tipo a.
+INCISO ELIMINADO.

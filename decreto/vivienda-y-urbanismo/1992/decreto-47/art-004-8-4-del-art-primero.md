@@ -1,1 +1,1 @@
-Artículo 4.8.4. Estos establecimientos dispondrán de una sala de atención para los primeros auxilios.
+Artículo 4.8.4. Los locales destinados a piscinas públicas se regirán por las disposiciones contenidas en el D.S. Nº 327, del Ministerio de Salud, de 1977, normado conforme a las disposiciones del Código Sanitario.

@@ -1,1 +1,5 @@
-Artículo 2.1.18. Los Seccionales correspondientes a "Zonas de Remodelación" y a "Zonas de Construcción Obligatoria" podrán establecer superficies distintas de cesión a las indicadas en los artículos 2.2.5. y 7.2.2. de la presente Ordenanza.
+Artículo 2.1.18. En los Instrumentos de Planificación Territorial que corresponda podrán definirse áreas de protección de recursos de valor natural o patrimonial cultural, cuando proceda y previo estudio fundado.
+En dichas áreas de protección se determinarán zonas no edificables o de condiciones restringidas de edificación.
+Por zonas no edificables o restringidas se entenderán aquellas definidas en el inciso tercero del artículo 2.1.17.
+Por recursos de valor natural se entenderán los bordes costeros marítimos, lacustres o fluviales, los parques nacionales, reservas nacionales, monumentos naturales, altas cumbres y todas aquellas áreas o elementos naturales específicos protegidos por la legislación vigente.
+Por recursos de valor patrimonial cultural se entenderán aquellas áreas o construcciones declaradas de conservación histórica, incluidas aquellas declaradas zonas típicas y Monumentos Nacionales.
