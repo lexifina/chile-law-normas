@@ -1,0 +1,1 @@
+Aplíquese, en la Selección de las Ofertas 2, 3, 5 y 6 del Sexto Llamado a Postulación del año 2003 del Sistema V.B.P. y del Segundo Concurso Público para el "Fondo Concursable para Proyectos Habitacionales Solidarios" del presente año, el Puntaje Máximo Nacional de 543 puntos.
