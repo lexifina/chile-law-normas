@@ -1,0 +1,1 @@
+Art. 2º. Durante el presente año el personal a que se refiere el artículo 130 de la presente ley continuará disfrutando del sueldo fijado en la Ley de Presupuesto de la Nación. En lo sucesivo la planta y sueldos serán las fijadas en el artículo ya mencionado.
