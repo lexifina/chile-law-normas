@@ -1,5 +1,0 @@
-Cursa con alcance decreto No. 290, de 1992, del Ministerio de Relaciones Exteriores
-Núm. 13.390.- Santiago, 03 de Junio de 1992. Esta Contraloría General ha tomado razón del instrumento del rubro, que aprueba el Reglamento Orgánico de la Academia Diplomática de Chile "Andrés Bello", por ajustarse a derecho, en el atendido que el llamado a concurso a que se refiere el artículo 42 del documento en estudio, se regirá por las normas del artículo 17 del Estatuto Administrativo aprobado por la ley No. 18.834, aplicable en la especie en virtud de lo dispuesto en el artículo 1° del DFL No. 33, de 1979, del Ministerio de Relaciones Exteriores, sobre Estatuto del Personal de esa Secretaría de Estado. Igualmente, cumple con señalar que entiende que la expresión "honorario" que emplea el inciso primero del artículo 40, corresponde, por ser afín a la materia de que trata, a la de "horario", debiendo en consecuencia rectificarse su texto en tal sentido.
-Con los alcances anotados, esta Entidad Fiscalizadora ha dado curso el decreto del epígrafe.
-Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
-Al Señor Ministro de Relaciones Exteriores Presente.
