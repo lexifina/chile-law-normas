@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe derivada de los fuertes temporales de lluvias acaecidos en la zona central del país, a partir del día 13 de junio del presente año, a la totalidad de las comunas de la Región Metropolitana de Santiago y V de Valparaíso.
