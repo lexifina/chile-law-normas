@@ -1,0 +1,3 @@
+Art. 9.- Todos los locales comerciales, kioscos y demás negocios deberán tener receptáculos de basuras, los cuales deberán tener una capacidad mínima de 15 lts., ser de material plástico o metal, estancos, ubicados en un lugar visible próximo al acceso e implementado de tal forma que pueda ser fijado temporalmente. Se deberá mantener pintado y en óptimas condiciones de limpieza y conservación, barrido y limpio en sus alrededores.
+Asimismo, será obligación de los propietarios de locales comerciales, kioscos y demás negocios, mantenerlos limpios, barridos y perfectamente aseados, en forma permanente.
+El no cumplimiento de esta disposición de causal de caducidad del permiso, sin perjuicio de la aplicación de la multa correspondiente.
