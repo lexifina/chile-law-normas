@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Clemencia i a doña Carmela Linacre Gormaz, hermanas del capitan de fragata de la Armada Nacional don Alberto Linacre Gormaz, fallecido en 1900, el derecho a gozar de la pension de montepío correspondiente al empleo de capitan de fragata. Las agraciadas disfrutarán de dicha pension en conformidad a la lei jeneral de montepío militar.
