@@ -1,0 +1,1 @@
+El prest del soldado será en adelante abonable por las Tesorerías desde el dia en que pase su primera revista de Comisario, i no desde su enganche. Póngase por secretaría este decreto en noticia del jefe del estado mayor, a fin de que lo comunique a los cuerpos del Ejército.-
