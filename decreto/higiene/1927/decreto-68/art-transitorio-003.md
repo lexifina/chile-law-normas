@@ -1,0 +1,2 @@
+Art. 3.o Dentro del plazo de seis meses, contados desde la dictación de este reglamento, los establecimientos privados, actualmente existentes para dementes y presuntos dementes, se someterán a las condiciones que fije la Dirección General de Asistencia Social, en conformidad con el artículo 11 de este reglamento.
+Esta disposición se cumplirá sin perjuicio de que desde luego la Dirección General de Sanidad ejerza en dichos establecimientos las atribuciones que le confiere el Código Sanitario y de que las hospitalizaciones se hagan en conformidad con este reglamento.
