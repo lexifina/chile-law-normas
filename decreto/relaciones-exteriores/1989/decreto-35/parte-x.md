@@ -1,0 +1,1 @@
+POR TANTO, en uso de la facultad que me confieren los artículos 32 N°s. 8° y 17° y 50 N° 1), inciso 2° de la Constitución Política de la República, dispongo y mando que se cumpla el referido Convenio en todas sus partes, y que se publique copia autorizada de su texto en el Diario Oficial.
