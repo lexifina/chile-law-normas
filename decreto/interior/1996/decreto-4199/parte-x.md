@@ -1,0 +1,1 @@
+Facúltase a doña Graciela Eliana Contreras Montecinos, madre del beneficiario para que perciba en su representación el beneficio concedido a don Jorge Patricio Boudon Contreras, según Decreto Supremo de Interior N° 2.144 de 14 de Mayo de 1996.
