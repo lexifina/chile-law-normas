@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- Las modificaciones al D.S. Nº 235 (V. y U.), de 1985, contenidas en el presente decreto, regirán a partir de su publicación en el Diario Oficial y no se aplicarán a convenios celebrados antes de esa fecha, los que continuarán rigiéndose por las disposiciones vigentes al momento de su suscripción.
