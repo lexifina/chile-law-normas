@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO CON EL PROGRAMA DE LAS NACIONES UNIDAS PARA EL DESARROLLO SOBRE EL PROYECTO DENOMINADO "APOYO A LA GESTION DEL FONDO DE SOLIDARIDAD E INVERSION SOCIAL" (FOSIS)
+Núm. 1.129.- Santiago, 23 de julio de 1997.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1), inciso segundo, de la Constitución Política de la República y la Ley Nº 18.158.
+Considerando:
+Que con fechas 7, 9 y 14 de julio de 1997 se suscribió entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo el Acuerdo sobre el Proyecto denominado "Apoyo a la Gestión del Fondo de Solidaridad e Inversión Social" (FOSIS).
+Que dicho Acuerdo fue adoptado en el marco del Acuerdo Básico sobre Asistencia Técnica , suscrito con las Naciones Unidas y diversas Agencias Especializadas de esa Organización y del Acuerdo suscrito con el Fondo Especial de las Naciones Unidas sobre Asistencia del Fondo Especial , ambos publicados en el Diario Oficial de 24 de octubre de 1960.
+D e c r e t o:
