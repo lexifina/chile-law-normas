@@ -1,0 +1,2 @@
+ARTICULO 2°: Facúltase a doña ... c a doña .... para que conjunta o indistintamente procedan a reducir a escritura pública el acta de la presente Asamblea de Fundación, en una Notaría, sin esperar su aprobación.
+Se confiere amplio poder al Abogado señor ... para que solicite a la autoridad correspondiente, la concesión de personalidad jurídica para esta Corporación y la aprobación de estos Estatutos facultándolo además para aceptar las modificaciones que la autoridad competente estime necesario o conveniente introducirles.
