@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION EXENTA N° 538, DE 1986 Núm. 821 exenta.- Santiago, 11 de Agosto de 1994.- Visto: El artículo 89 de la ley N° 18.290; los artículos 79, 80, 81 y 82 del D.S. N° 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el oficio N° 059/94 de la I. Municipalidad de Melipilla y el certificado N° 358/94 de la Dirección de Tránsito de la Municipalidad citada.
+Resuelvo:
