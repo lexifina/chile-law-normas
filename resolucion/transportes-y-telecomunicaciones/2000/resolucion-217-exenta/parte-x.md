@@ -1,0 +1,2 @@
+1.- Sustitúyese en el numeral 1.- de la resolución exenta Nº 693/99 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, los textos ''cursos conducentes a la obtención de licencias A1'' por ''Cursos conducentes a la obtención de licencias A1, A2 y A3'' y ''sede ubicada en San Pablo 200'' por ''sede ubicada en Av. Gabriela Mistral 505''.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
