@@ -1,2 +1,0 @@
-Artículo 26°.- La Dirección General, a través de las respectivas Administraciones Delegadas, proporcionará al Bienestar el personal, las oficinas, muebles y enseres que se requieran para el normal funcionamiento de las Unidades del Bienestar que sean habilitadas en la jurisdicción de cada Ferrocarril.
-Los útiles de escritorio, aseo y otros artículos de la misma especie, serán de cargo del Bienestar.

@@ -1,1 +1,0 @@
-Artículo 29°.- Los afiliados al Bienestar y sus cargas familiares, de acuerdo a las disponibilidades presupuestarias, tendrán derecho a gozar de los beneficios y auxilios sociales, en la forma que en cada caso se indica:

@@ -1,2 +1,0 @@
-Artículo 41°.- El Bienestar, a través de la Jefatura Superior de la Empresa, podrá celebrar convenios con empresas industriales, comerciales e instituciones de tipo médico o social para que sus afiliados puedan adquirir mercaderías y bienes al contado o al crédito y tener acceso a servicios que les permitan satisfacer sus necesidades personales o de sus causantes de asignación familiar.
-Podrá asimismo, cuando las condiciones económicas lo permitan, adquirir mercaderías de uso o consumo habitual para entregar a crédito a sus afiliados.

@@ -1,1 +1,0 @@
-Artículo 43°.- El Bienestar podrá además administrar colonias, refugios, casas de huéspedes u otras instalaciones que le sean asignadas para el uso de sus beneficiarios, quedando expresamente excluida de dicha facultad la de contratar personal, la que corresponderá a la Empresa.

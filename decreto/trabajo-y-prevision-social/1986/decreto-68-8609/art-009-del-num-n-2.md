@@ -1,1 +1,0 @@
-Artículo 9°.- El hecho que un funcionario haga uso de licencia médica, feriado legal, permiso sin goce de sueldo, o sea designado en comisión de servicio, no le exime del cumplimiento de sus obligaciones con el Bienestar ni del derecho a percibir sus beneficios.
