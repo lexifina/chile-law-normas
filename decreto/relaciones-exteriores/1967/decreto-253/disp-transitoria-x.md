@@ -1,0 +1,1 @@
+Artículo transitorio.- Al aplicarse por primera vez este Reglamento, se llenarán los espacios correspondientes a la última calificación, pero la Junta Calificadora deberá considerar las calificaciones obtenidas por el funcionario en los tres períodos inmediatamente anteriores. Para la anotación correspondiente al orden de precedencia por mérito se aplicará el escalafón vigente.
