@@ -1,0 +1,1 @@
+Por decreto exento Nº 567 de fecha 28 de diciembre de 2000 del Ministerio de Educación, se aprobaron las modificaciones introducidas a la carrera profesional de "Comunicación Audiovisual", conducente al título profesional de Comunicador Audiovisual que imparte el Instituto Profesional Incacea. Dichas modificaciones regirán a contar del año 2001.
