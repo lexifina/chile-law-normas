@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. N° 39 (V. y U.), de 1996, en el sentido de agregar a su artículo 5° el siguiente inciso:
+"Las Municipalidades, o las personas jurídicas a que se refiere el inciso anterior que tengan la calidad de concesionarios, podrán postular proyectos en bienes nacionales de uso público, tales como plazas y parques, que tengan por objeto complementar el destino recreacional y/o deportivo de los mismos.".
