@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la "Convención sobre las Misiones Especiales", celebrada en Nueva York el 16 de Diciembre de 1969, durante el XXIV período de sesiones de la Asamblea General de las Naciones Unidas.
