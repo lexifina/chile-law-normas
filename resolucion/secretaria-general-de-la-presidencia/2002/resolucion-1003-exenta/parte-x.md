@@ -1,0 +1,4 @@
+1º.- Iníciese el procedimiento de revisión de la Norma de Emisión para la Regulación de Contaminantes asociados a las Descargas de Residuos Industriales Líquidos a Sistemas de Alcantarillado, contenido en el D.S. Nº 609 de 7 de mayo de 1998, del Ministerio de Obras Públicas.
+2º.- Fórmese un expediente para la tramitación del proceso de revisión de la referida norma.
+3º.- Fíjase como fecha límite para la recepción de antecedentes sobre los contaminantes a normar, el día número 30, contado desde la fecha de publicación a que se refiere el Nº4 de la presente resolución. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia a normar.
+4º.- Publíquese la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional.
