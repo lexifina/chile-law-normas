@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Ciudad Viva'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 18 de octubre de 1999, 5 de julio, 17 de julio y 10 de agosto de 2000, otorgadas ante los notarios públicos de Santiago, don Sergio Jara Catalán, la primera, doña Nancy de la Fuente Hernández, la segunda, y don Juan San Martín Urrejola, las dos últimas.
