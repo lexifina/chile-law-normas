@@ -1,0 +1,1 @@
+Por resolución exenta Nº 175, de 22 de enero de 2002, se fijó el día 22 de enero de 2002 para la Sociedad de Revisiones Técnicas Limitada, y el día 25 de enero de 2002 para Servicios Técnicos Motrices S.A., el término definitivo de sus respectivos contratos de concesión.
