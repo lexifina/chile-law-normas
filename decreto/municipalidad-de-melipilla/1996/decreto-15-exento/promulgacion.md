@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República y en el Diario local El Labrador, transcríbase a las reparticiones municipales, regístrese y archívese.- Jorge Armijo Ugalde, Alcalde I. Municipalidad de Melipilla.- Jorge Guaico Madrid, Secretario Municipal.
