@@ -1,0 +1,4 @@
+I por cuanto dicho tratado ha sido ratificado por mí, previa la aprobacion del Congreso Nacional, i las respectivas ratificaciones se han canjeado en la ciudad de Lima a catorce del presente mes de enero, entre don Domingo Santa María, Enviado Estraordinario i Ministro Plenipotenciario de Chile en el Perú, i el señor don Toribio Pacheco, Secretario de Relaciones Esteriores de aquella República; por tanto, en virtud de las facultades que me confiere la Constitucion Política del Estado, dispongo que el tratado preinserto se cumpla i lleve a efecto en todas sus partes por todas las autoridades i ciudadanos de la República, para cuyo conocimiento se publicará en el periódico oficial.
+Dado en la Sala de mi Despacho a treinta dias del mes de enero del año de Nuestro Señor mil ochocientos sesenta i seis.
+JOSÉ JOAQUIN PÉREZ.
+Álvaro Covarrúbias.
