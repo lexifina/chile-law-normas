@@ -1,0 +1,2 @@
+1.- Declárase zona de renovación urbana, en la comuna de Arica el área definida por la poligonal delimitada por las letras A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O y A, graficada en el plano adjunto AU-09-87, de Arica.
+2.- Los inmuebles ubicados en las respectivas Zonas de Renovación Urbana y que cumplan con las normas del reglamento citado, gozarán de las franquicias otorgadas por el artículo único de la Ley No. 18.595 y con sujeción a los plazos que en esa norma se contemplan.
