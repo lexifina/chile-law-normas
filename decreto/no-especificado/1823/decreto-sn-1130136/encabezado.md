@@ -1,0 +1,2 @@
+Santiago de Chile, Febrero 12 de 1823.
+Deseando el Gobierno dar a su administracion la publicidad posible a fin de que todos los ciudadanos se hallen en estado de juzgar de sus operaciones: queriendo igualmente que sean manifiestas las tareas de los encargados de los diferentes ramos del despacho; y consultando por último a la mas pronta y efectiva circulacion de las órdenes jenerales que expidiere, decreta:
