@@ -1,0 +1,4 @@
+DENOMINA CON NOMBRES QUE SEÑALA ESTABLECIMIENTOS EDUCACIONALES QUE SE INDICAN DE LA COMUNA DE VICTORIA
+Núm. 56 exento.- Santiago, 20 de Marzo de 1987.- Considerando: El interés del Supremo Gobierno por honrar la memoria de aquellas personas chilenas o extranjeras que hayan prestado valiosos servicios al país; o a la comunidad o se hayan destacado particularmente en el desempeño de sus actividades de suerte que constituyen un ejemplo señero, y
+Visto: Lo dispuesto en el Decreto Ley No. 736 de 1974; Decretos Supremos de Educación N°s. 1.673 de 1979, 10.274 de 1981, 632 de 1983 y 760 de 1986; resolución No. 1.050 de 1980 de la Contraloría General de la República; acuerdo de sesión de 03 de febrero de 1987 de la Comisión a que se refiere el Decreto Ley No. 736 de 1974 y en los artículos 32, No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
