@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Privado del Agricultor", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de agosto de 1988 y 12 de mayo de 1989, otorgadas ante los Notarios Públicos de Rancagua, don Ricardo Valderrama Lathrop y de Santiago, don Juan Ricardo San Martín Urrejola, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
