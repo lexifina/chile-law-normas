@@ -1,0 +1,2 @@
+LIBERA DE PAGO DE LOS DERECHOS Y GRAVAMENES QUE EXPRESA LA INTERNACION DE LA ESCULTURA QUE SEÑALA Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
