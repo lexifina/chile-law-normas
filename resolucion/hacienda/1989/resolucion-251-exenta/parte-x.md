@@ -1,0 +1,1 @@
+Asígnase las funciones de Director Regional de la VI Dirección Regional Rancagua, al Directivo IV grado 5° don Claudio Evaristo Vio Henríquez, RUT. N° 2.332.496-2, a contar desde el 15 de Febrero de 1989.
