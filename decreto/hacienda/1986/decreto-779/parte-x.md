@@ -1,0 +1,1 @@
+Establécese una sobretasa arancelaria de 8% sobre el valor aduanero en la importación de mercancías que se clasifican en los Item arancelarios 40.11.01.01 a 40.11.01.11, y Subposición arancelaria 40.11.02.00, por el plazo de un año a contar del 15 de Octubre de 1986.
