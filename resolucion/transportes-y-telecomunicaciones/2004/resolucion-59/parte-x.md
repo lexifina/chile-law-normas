@@ -1,0 +1,1 @@
+Apruébanse las modificaciones a las Bases de Licitación Pública de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros mediante Buses, Licitación Transantiago 2003, Volúmenes 1, 2 y Anexos (del 1 al 16), aprobadas por la resolución Nº 117, citada en los Vistos.
