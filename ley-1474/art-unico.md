@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a cincuenta pesos la pension mensual de que actualmente disfruta el soldado Francisco González, que hizo la campaña de la Restauracion al Perú en los años 1838 i 39.
