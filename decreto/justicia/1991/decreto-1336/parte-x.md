@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Primera Iglesia Evangélica Bautista de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de 12 de junio de 1990 y 13 de agosto de 1991, otorgadas ante el Notario Público de Valparaíso, don Alfonso Díaz Sangüeza.
