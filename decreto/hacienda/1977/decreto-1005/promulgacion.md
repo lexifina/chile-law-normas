@@ -1,0 +1,2 @@
+Refréndese, tómese razón, comuníquese y publíquese.- Por orden del Presidente, Pedro Larrondo Jara, Capitán de Navío (AB), Ministro de Hacienda subrogante.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.- Raúl Vargas Miquel, General de Brigada Aérea (A), Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a U. para su conocimiento.- Saluda atentamente a U.- Pedro Larrondo Jara, Capitán de Navío (AB), Subsecretario de Hacienda.
