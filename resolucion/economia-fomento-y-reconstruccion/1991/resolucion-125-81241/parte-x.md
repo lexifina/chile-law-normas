@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Trabajo La Ciudad Educativa Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros del Notario Público Titular de la ciudad de Santiago, Hernán Blanche Sepúlveda, bajo el No. 47, con fecha 03 de abril de 1991, modificada por documento protocolizado y anotado bajo el No. 513, de los Registros del Notario antes referido, de fecha 24 de Junio de 1991.
