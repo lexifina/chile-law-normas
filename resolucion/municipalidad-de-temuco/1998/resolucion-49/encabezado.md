@@ -1,0 +1,13 @@
+PROMULGA MODIFICACION PLAN REGULADOR DE TEMUCO CONSISTENTE EN ''MODIFICACION LIMITE ZONA R-6 Y CREACION DE FRANJA DE RESTRICCION R-7''
+(Resolución)
+Núm. 49.- Temuco, 4 de septiembre de 1998.- Vistos:
+1) El Oficio Ord. Nº 731 del 10 de junio de 1998 del Sr.
+Secretario Regional Ministerial de Vivienda y Urbanismo IX Región e Informe Técnico Nº 023 del 08-06-98 de esa misma Secretaría que recomienda modificaciones al Plan Regulador Comunal de Temuco respecto de la Zona de Restricción R-6 en los términos que en este último documento se indican.
+2) El acuerdo Nº 405 adoptado por el Consejo Regional en la Sesión Extraordinaria Nº 31 celebrada el 13-08-98 que aprueba las modificaciones al Plan Regulador Comunal de Temuco en cuanto a ''Modificación Límite Zona R-6 y Creación de Franja de Restricción R-7''.
+3) El acuerdo del Concejo Municipal de Temuco, adoptado en la Sesión Extraordinaria de fecha 14-10-97, que aprueba el Proyecto de Modificación al Plan Regulador Comunal de la Comuna de Temuco Zona R-6, y el decreto alcaldicio Nº 1.643 del 31-10-97.
+4) El Certificado Especial Nº 01 del Secretario Municipal de la Municipalidad de Temuco, de fecha 30-12-95 que acredita que el citado proyecto de Modificación de Plan Regulador fue expuesto al público desde el 15 de noviembre al 14 de diciembre de 1995, habiéndose publicado los avisos los días 11 y 13 de noviembre de 1995, en un diario de los de mayor circulación en la Comuna y, además, de circulación regional; y que no se recibieron reclamaciones u observaciones por la presente modificación.
+5) El Memorándum Nº 105 del 14-08-98 del Secretario Ejecutivo del Consejo Regional del Gobierno Regional de La Araucanía, dirigido al Sr. Intendente de la IX Región y Ejecutivo del Gobierno Regional por el que adjunta Certificado de fecha 14-08-98, que acredita el acuerdo del Consejo Regional que aprobó el Proyecto de Modificaciones al Plan Regulador de Temuco sobre ''Modificación del Límite Zona R-6 y Creación de Franja de Restricción R-7''.
+6) Los artículos 20, letra f), 36 letra c) y 24 letra o) de la Ley Orgánica Constitucional de Gobierno y Administración Regional Nº 19.175.
+7) Lo dispuesto en los artículos 41, 42, 43, 44 y 45 de la Ley General de Urbanismo y Construcciones cuyo texto fue fijado por el D. S. 458 de 1976 del Ministerio de Vivienda y Urbanismo, en el Art. 2.1.7. de la Ordenanza General de la citada ley contenida en el D.S. Nº 47 de 1992 del mismo Ministerio y en la Ley Orgánica Constitucional de Municipalidades Nº 18.695.
+8) La resolución Nº 520 de 1996 de la Contraloría General de la República,
+R e s u e l v o :
