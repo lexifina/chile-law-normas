@@ -1,0 +1,1 @@
+Artículo 5.o.- Los aumentos de remuneraciones que se hubieren otorgado con anterioridad a la presente ley y que se imputen a la bonificación establecida en ella, no interrumpirán el derecho a los aumentos anuales y trienales establecidos en el artículo 20.o de la ley N.o 7,295.

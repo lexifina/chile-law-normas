@@ -1,0 +1,1 @@
+Artículo 4.o.- Las comisiones de servicio que se desempeñen en el Ministerio de Economía, Fomento y Reconstrucción, no estarán sujetas al límite máximo de duración establecido en el artículo 147.o del DFL. N.o 338, de 1960.

@@ -1,0 +1,1 @@
+Artículo 6.o.- Condónase a los empleados y obreros municipales los pagos a que los hubiere condenado la Contraloría General de la República durante los años 1959 y 1960, con motivo de reparos que se hubieren formulado por reajustes acordados por las Municipalidades.
