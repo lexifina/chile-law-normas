@@ -1,0 +1,2 @@
+Artículo 4º: La Dirección de Obras Municipales, la Dirección de Tránsito y Transporte Público y el Asesor Urbanista, deberán pronunciarse al respecto del proyecto dentro del plazo de diez días hábiles, contados desde la fecha de recepción por la Dirección de Obras Municipales.
+La Dirección de Obras Municipales remitirá los antecedentes, con los informes y el proyecto para decreto alcaldicio correspondiente.

@@ -1,0 +1,1 @@
+Artículo 16º: El Alcalde de la Comuna tendrá la facultad de rebajar, hasta en un 90% los derechos municipales correspondientes a la ocupación de Bien Nacional de Uso Público otorgado por el permiso precario, previo informe favorable de la Dirección de Desarrollo Comunitario.
