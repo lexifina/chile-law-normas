@@ -1,0 +1,1 @@
+Artículo 1°- Facúltase al Ministro de Agricultura para que, mediante decreto supremo, pueda trasladar las funciones que este decreto ley asigna, en materia de Fomento Forestal, a la Corporación Nacional Forestal al organisto del sector agrícola que aquél estime conveniente.
