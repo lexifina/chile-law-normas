@@ -1,0 +1,2 @@
+1º Compleméntase la resolución exenta Nº 921, de 2003, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, estableciéndose que desde el día 5 de febrero de 2004 y hasta el 29 de febrero de 2004, la prohibición establecida en el numeral 1º del Resuelvo de aquella resolución se extenderá desde las 7:30 horas y hasta las 22:30 horas, rigiendo en todo lo demás dicha resolución.
+2º La presente resolución comenzará a regir a partir del día 5 de febrero de 2004.
