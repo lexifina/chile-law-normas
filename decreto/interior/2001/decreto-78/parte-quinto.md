@@ -1,0 +1,1 @@
+Artículo quinto: El transporte aéreo necesario para el traslado de ida y retorno del funcionario y de los recursos materiales a que se refieren los artículos que anteceden, será proporcionado por la Fuerza Aérea de Chile.
