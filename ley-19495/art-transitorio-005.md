@@ -1,0 +1,1 @@
+Artículo 5º.- La disposición contenida en el inciso segundo del artículo 88 regirá a contar de la fecha que el Presidente de la República determine por decreto supremo y, en todo caso, dentro del plazo de un año contado desde la fecha de publicación de la presente ley.".
