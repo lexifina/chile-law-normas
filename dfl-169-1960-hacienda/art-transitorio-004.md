@@ -1,0 +1,1 @@
+Artículo 4.o Las incompatibilidades del artículo 54 del D.F.L. N.o 256 no regirán respecto de los profesionales funcionarios de esta Empresa en actual servicio que estén gozando de las franquicias contempladas en el artículo 27 del DFL. 54, de 24 de Abril de 1953.
