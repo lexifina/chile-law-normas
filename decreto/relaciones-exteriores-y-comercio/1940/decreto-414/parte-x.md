@@ -1,0 +1,3 @@
+Por cuanto la República de Chile adhirió a la Convención Internacional para salvaguardar la vida humana en el mar, suscrita en Londres el 31 de Mayo de 1939;
+Y por cuanto la mencionada Convención ha sido ratificada por mí, previa aprobación del Congreso Nacional, y la ratificación ha sido registrada en el Ministerio de Relaciones Exteriores de Gran Bretaña el 22 de Junio de 1939.
+Por tanto, y en uso de la facultad que me confiere el N.o 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República, publicándose copia autorizada de dicha Convención en el Diario Oficial.

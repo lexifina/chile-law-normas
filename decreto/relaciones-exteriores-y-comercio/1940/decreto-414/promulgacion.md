@@ -1,0 +1,1 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado del Departamento de Relaciones Exteriores, en Santiago, a dieciséis días del mes de Marzo de mil novecientos cuarenta. - P. AGUIRRE CERDA.- Cristóbal Sáenz.
