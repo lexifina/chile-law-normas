@@ -1,0 +1,2 @@
+DEROGA DECRETO SECC. 2ª Nº305, DE 1996
+(Extracto)
