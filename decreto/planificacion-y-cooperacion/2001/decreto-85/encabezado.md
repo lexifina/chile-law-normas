@@ -1,0 +1,9 @@
+APRUEBA BASES GENERALES PARA EJECUCION DEL PROYECTO INICIATIVA CIENTIFICA MILLENNIUM
+Santiago, 16 de marzo de 2001.- Hoy se decretó lo que sigue:
+Núm. 85.- Visto: El decreto supremo Nº 151, de 1999, de esta Secretaría de Estado, que crea la Comisión Nacional de Iniciativas Científicas para el Milenio; el decreto supremo Nº 514, de 1999, del Ministerio de Hacienda, que autoriza la suscripción de un convenio de crédito entre el Gobierno de Chile y el Banco Internacional de Reconstrucción y Fomento (BIRF), para financiamiento y ejecución por parte del Ministerio de Planificación y Cooperación del "Proyecto Iniciativa Científica Millennium"; el decreto supremo Nº 434, de 1991, de esta Secretaría de Estado.
+Considerando:
+Que por decreto Nº 514, de fecha 26 de abril de 1999, publicado en el Diario Oficial de 11 de junio de 1999, se autorizó la suscripción de un convenio de crédito entre el Gobierno de Chile y el Banco Internacional de Reconstrucción y Fomento para financiar el Proyecto Iniciativa Científica Millennium, y en el cual se designó como unidad ejecutora al Ministerio de Planificación y Cooperación.
+Que del convenio de crédito suscrito para el Proyecto Iniciativa Científica Millennium, forma parte el Manual de Operaciones como documento integrante del mismo.
+Que dentro del Manual de Operaciones mencionado anteriormente, se dispone que la Secretaría Ejecutiva del Programa referido preparará proformas de las bases del concurso de proyectos, las cuales serán remitidas al BIRF para su aprobación y enviadas a la Contraloría General de la República para su aprobación nacional oficial.
+Que el BIRF ha dado su aprobación a las Bases del Concurso presentadas para asignar los proyectos del año 2001, para el financiamiento de núcleos científicos milenio, a través del gerente del proyecto en cuestión.
+D e c r e t o:
