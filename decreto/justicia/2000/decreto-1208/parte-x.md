@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Laboratorio Durandin S.A.'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de diciembre de 1998, 5 de enero de 2000 y 22 de junio de 2000 otorgadas en la Notaría Pública de Santiago, de don Andrés Rubio Flores.
