@@ -1,0 +1,1 @@
+Artículo 3.o.- Las personas nacidas con anterioridad a la fecha en que entre en vigencia la presente ley podrán ejercer las acciones que confiere el nuevo artículo 280 del Código Civil, basándose aún en hechos acaecidos antes de dicha fecha.
