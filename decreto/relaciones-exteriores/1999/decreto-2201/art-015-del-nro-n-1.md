@@ -1,1 +1,0 @@
-Artículo 15º.- La Academia contará, además, con el personal administrativo que sus necesidades requieran, el que será fijado por la Dirección General Administrativa sobre la base de una proposición del Director de la Academia y podrá modificarse en la misma forma.

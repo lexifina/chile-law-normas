@@ -1,1 +1,0 @@
-Artículo Transitorio.- Los alumnos que se encuentren actualmente realizando estudios en la Academia Diplomática ingresarán a la Planta del Servicio Exterior, previo concurso público, a contar de la fecha de la total tramitación de este decreto.

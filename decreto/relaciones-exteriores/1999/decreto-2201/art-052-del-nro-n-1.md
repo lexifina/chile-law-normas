@@ -1,2 +1,0 @@
-Artículo 52º.- También son alumnos de este curso los extranjeros que hayan sido favorecidos con una beca de estudios para el mismo, la que se denominará ''Beca Andrés Bello''.
-La Dirección de la Academia aceptará además, como alumnos, a extranjeros que pertenezcan al Servicio Exterior de sus respectivos países y acrediten conocimientos suficientes del idioma español, siempre que financien su viaje y permanencia en Chile.
