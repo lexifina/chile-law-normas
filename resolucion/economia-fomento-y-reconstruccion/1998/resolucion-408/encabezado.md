@@ -1,0 +1,3 @@
+MODIFICA NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA DESARROLLAR ACTIVIDADES PESQUERAS EN UNIDAD DE PESQUERIA DE SARDINA ESPAÑOLA Y ANCHOVETA, DEL ARTICULO 1º LETRAS A) Y B), RESPECTIVAMENTE, DEL DECRETO Nº 354, DE 1993
+Núm. 408.- Valparaíso, 30 de marzo de 1998.- Visto: Lo informado por la División de Desarrollo Pesquero, de esta Subsecretaría, en Memorándum Nº157 de fecha 27 de febrero de 1998; el D.F.L. Nº5 de 1983; la resolución Nº1.853, de 1997, de esta Subsecretaría; la ley Nº18.892 sobre Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. Nº430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+R e s u e l v o:
