@@ -1,0 +1,2 @@
+DESIGNA CON EL NOMBRE DE "GENERAL RENE SCHNEIDER CH." A LAS ESCUELAS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su
