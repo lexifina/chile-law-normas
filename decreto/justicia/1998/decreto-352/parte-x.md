@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Profesionales para la Acción Comunitaria", la que podrá usar también el nombre de "O.N.G. CEPPAC", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 95, con fecha 13 de enero de 1998, ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
