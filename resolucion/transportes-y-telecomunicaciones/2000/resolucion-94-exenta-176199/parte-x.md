@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a Román y Daneri Ltda. ''Escuela de Conductores Profesionales Siglo XXI'' representada por A para impartir los cursos conducentes a la obtención de licencia profesional clases A1, A2 y A4 en la sede ubicada en Oficial Gamero 290, Rancagua.
