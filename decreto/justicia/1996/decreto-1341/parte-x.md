@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo de la Astronomía", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 18 de octubre de 1996, otorgada ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
