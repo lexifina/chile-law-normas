@@ -1,0 +1,1 @@
+Desígnase, a partir del 11 de Abril de 1985, Jefe Suplente de Zona en Estado de Emergencia de la V Región (excepto las provincias de Valparaíso, San Antonio e Isla de Pascua), al Teniente Coronel Orrego Vidal, Héctor Alfonso (RUN Nº 4.324.440-K), en reemplazo del Teniente Coronel Rojas Martínez, Francisco José (RUN Nº 4.106.303-3).
