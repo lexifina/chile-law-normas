@@ -1,0 +1,1 @@
+Artículo único.- Reconócese al Departamento de Investigaciones Científicas y Tecnológicas de la Universidad Católica de Chile, DICTUC, como Laboratorio apto para aceptar el uso de los diseños o sistemas de operación a que se refiere el numeral 1.2. del artículo l° del decreto supremo No. 278, de 1982, del Ministerio de Economía, Fomento y Reconstrucción.
