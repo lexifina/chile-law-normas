@@ -1,0 +1,1 @@
+Artículo 20 Los perfiles detallados son los establecidos para cada tramo en el plano PSM 98 dejándose calzadas de 6.00 m para los perfiles de 16.00 m y calzadas de 6.50 m. para los perfiles de 18.00 m. Los perfiles detallados se determinan a partir de la línea oficial y de acuerdo a diseño para cada tramo de las vías según plano PSM-98.

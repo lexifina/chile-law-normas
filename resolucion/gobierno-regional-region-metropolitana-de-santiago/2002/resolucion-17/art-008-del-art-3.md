@@ -1,0 +1,14 @@
+Artículo 8 Los siguientes términos tienen en esta Ordenanza el significado que se expresa de acuerdo a la Ordenanza General de Urbanismo y Construcciones:
+Porcentaje de ocupación del suelo: Se entenderá por porcentaje de ocupación del suelo a la relación porcentual entre la superficie edificada y la superficie total del terreno. La superficie edificada se determinará por la proyección del edificio sobre el terreno descontado.
+a) El 100% de la proyección de los aleros, balcones y cubiertas en voladizos.
+b) El 100% de las terrazas y pavimentos exteriores.
+c) El 100% de los cobertizos y construcciones ligeras cubiertas y abiertas por dos o más lados siempre que no excedan del 10% de la superficie del terreno. El exceso sobre dicho porcentaje se contabilizará en un 50%.
+Para determinar el porcentaje de ocupación de suelo, se considerará la superficie del terreno una vez descontada las áreas sujetas a expropiación que pudieran afectarlo por disposiciones del Plan Regulador.
+Coeficiente de Constructibilidad: Es la relación entre la cantidad total de metros cuadrados que se permite edificar en un predio, sobre el nivel de suelo natural, y la superficie de éste, descontando las áreas declaradas de utilidad pública que pudieran afectarlo por disposiciones del Plan Regulador o del presente comunal.
+Densidad Bruta: Es la relación entre la cantidad de habitantes y la superficie que ocupan (Hab/Há).
+Para los efectos de la aplicación de la densidad, se considerará como superficie, los ejes de calle y/o deslindes del polígono destinado a vivienda, incluyendo en él las áreas libres de esparcimiento establecidas en el Reglamento Especial de Viviendas Económicas (D.S. Nº 47 de Vivienda y Urbanismo de 1992, D.O. 19.05.92), y sus posteriores modificaciones.
+Para todos los efectos esta densidad se considerará siempre como densidad bruta.
+Para el cálculo de cantidad de habitantes se considerará siempre que una vivienda equivale a 5 habitantes.
+Edificación Aislada: Es la que se construye separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
+Edificación Pareada: Es la que corresponde a dos edificaciones que se construyen simultáneamente o diferidas en el tiempo, emplazadas a partir de un deslinde común, manteniendo una misma línea de fachada, altura y longitud de pareo. Las fachadas no pareadas deberán cumplir con las normas previstas para la edificación aislada.
+Edificación Continua: Es la que se construye simultáneamente o diferida en el tiempo, emplazada a partir de los deslindes laterales opuestos o concurrentes de un mismo predio y ocupando todo el frente de éste, manteniendo un mismo plano de fachada, con la edificación colindante y con la que establece el instrumento de planificación territorial.
