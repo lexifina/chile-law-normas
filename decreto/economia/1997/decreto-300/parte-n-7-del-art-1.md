@@ -1,0 +1,10 @@
+7. DETERMINACION DE LOS PARAMETROS DE LAS FORMULAS
+TARIFARIAS
+7.1 Precios de nudo de energía y potencia (Pe y Pp)
+Los precios de nudo Pe y Pp corresponderán a los precios de nudo en alta tensión de distribución, vigentes en la subestación primaria de distribución correspondiente al cliente. Estos precios serán los valores fijados de acuerdo con el artículo 103 º del DFL-1 de 1982, del Ministerio de Minería. La subestación primaria de distribución correspondiente a cada cliente será aquella que presente la menor distancia al punto de suministro. Para estos efectos, la distancia será medida a lo largo de las líneas eléctricas que puedan permitir la conexión. Las líneas a considerar son las de propiedad del concesionario y, además, las establecidas mediante concesión o que utilicen en su trazado bienes nacionales de uso público, independientemente de sus características técnicas y de si los circuitos operan o no normalmente cerrados.
+Antes de tres meses contados desde la fecha de publicación del presente decreto, los concesionarios enviarán a la Superintendencia de Electricidad y Combustibles un informe conteniendo las zonas geográficas en que se localizan los clientes asignados a cada subestación primaria de distribución para efecto de la aplicación de las tarifas correspondientes.
+La asignación del cliente a la respectiva subestación primaria de distribución se mantendrá durante el período de seis meses comprendido entre el 1º de mayo y el 1º de noviembre de cada año.
+Los concesionarios deberán informar semestralmente a la Superintendencia, en los meses de mayo y noviembre, los precios de nudo calculados para cada una de las subestaciones de distribución primaria que suministran electricidad a sus respectivos sistemas, así como los cambios de asignación que resultaran de la aplicación del criterio descrito debido a la instalación de nuevas subestaciones de distribución.
+7.2 Costos de distribución
+7.2.1 Fórmulas de costos de distribución
+Los costos de distribución en alta y baja tensión, CDAT y CDBT, respectivamente, se calcularán de la siguiente forma:
