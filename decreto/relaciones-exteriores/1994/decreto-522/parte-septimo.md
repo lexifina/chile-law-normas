@@ -1,0 +1,1 @@
+Artículo séptimo: Ambas Secretarías Ejecutivas emitirán un informe que será sometido al análisis de la Comisión, la cual, por intermedio de su Presidente lo elevará a la consideración de S.E. el Presidente de la República.
