@@ -1,0 +1,1 @@
+Anótese y transcríbase a todos los Departamentos Municipales para su conocimiento y fines pertinentes, y al Secretario Municipal para que ordene las publicaciones legales correspondientes.- América Soto Vivar, Secretaría Municipal Suplente.
