@@ -1,0 +1,2 @@
+1.- Déjase sin efecto, a contar desde esta fecha, la designación de don Pablo Piñera Echenique, Subsecretario de Hacienda, como integrante de la Comisión Resolutiva creada por el Decreto Ley No. 211, de 1973.
+2.- Desígnase, a contar desde esta fecha, a don Javier Etcheberry Celhay, Director del Servicio de Impuestos Internos, como integrante de la Comisión Resolutiva creada por el Decreto Ley No. 211, de 1973.
