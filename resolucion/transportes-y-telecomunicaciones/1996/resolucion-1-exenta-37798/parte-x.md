@@ -1,0 +1,1 @@
+Autorízase al Liceo Politécnico Salesiano de Puerto Montt, representado por su Director el Padre José López Verdugo, a que proceda a cerrar parcialmente la calle Los Laureles entre Santa Inés y San Antonio, a objeto de que en ella habilite corredores que comuniquen las instalaciones del Liceo Salesiano con las instalaciones del futuro Liceo Industrial de la misma institución.
