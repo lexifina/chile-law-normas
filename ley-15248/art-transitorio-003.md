@@ -1,0 +1,1 @@
+Artículo 3.o Mientras se efectúan las calificaciones del personal del Servicio de Gobierno Interior, Jardín Zoológico Nacional y Cerro San Cristóbal, el Ministerio del Interior cursará los ascensos correspondientes con arreglo al escalafón de antigüedad aceptado por la Contraloría General de la República."
