@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones dispuestas por la presente resolución se aplicarán asimismo a proyectos de obras de mejoramiento de espacios públicos seleccionados para el programa del presente año, por ceder en beneficio de la comunidad.
