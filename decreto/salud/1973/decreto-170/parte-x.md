@@ -1,0 +1,1 @@
+Déjase sin efecto el inciso segundo del artículo 8° en los decretos de este Ministerio N°s 178 y 490, de 11 de Abril de 1968 y 9 de Agosto de 1972, respectivamente, que aprueban el Reglamento sobre misiones de estudio o perfeccionamiento del personal de los Servicios dependiente del Ministerio de Salud Pública.
