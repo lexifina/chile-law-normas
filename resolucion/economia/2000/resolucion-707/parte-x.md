@@ -1,0 +1,1 @@
+Por resolución Nº707, de 12 de abril de 2000, de esta Subsecretaría, prorrógase hasta el 31 de julio de 2000, el plazo otorgado a don MARCELINO SIMON GONZALEZ RIVERA, para operar por sustitución una nave en construcción, autorizada por resolución Nº2.179 de 1999, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una situación de fuerza mayor.
