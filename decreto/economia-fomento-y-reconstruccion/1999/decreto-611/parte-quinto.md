@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión comprometida por Gas Sur S.A. para desarrollar el proyecto total de distribución de gas natural en el área solicitada, y que se materializará en el período de 20 años será de US$7.669.000.

@@ -1,0 +1,1 @@
+Artículo octavo.- No será afectada ninguna obra ni instalación existente en el ejercicio de esta concesión. En casos en que las tuberías deban cruzar caminos, vías férreas, líneas e instalaciones de otros servicios, las obras se ejecutarán cumpliendo estrictamente todas y cada una de las normas e instructivos establecidos por la autoridad.
