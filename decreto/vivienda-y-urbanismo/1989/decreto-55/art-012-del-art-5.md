@@ -1,0 +1,2 @@
+ARTICULO 12. Los cierros exteriores tendrán una altura máxima de 2 m medidos desde el nivel natural del terreno, y serán transparentes hacia Av. Américo Vespucio y Av. Tobalaba. Cuando se estime necesario y de acuerdo al Artículo 493 de la Ordenanza General de Construcciones y Urbanización, se podrá fijar otras características por zonas, tanto para los sitios eriazos como en los edificados o por edificarse.
+Los cierros en esquina deberán formar ochavos según lo previsto en los Artículos 452, 453, 454 y 456 de la Ordenanza General de Construcciones y Urbanización.

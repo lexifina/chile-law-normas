@@ -1,0 +1,1 @@
+ARTICULO 24. La producción de ruidos y/o trepidaciones generados en espacios abiertos o cerrados, deberán reducirse de tal manera que no sobrepasen los niveles máximos permisibles que señale el Ministerio de Salud, sin perjuicio de lo establecido en la Ordenanza General de Construcciones y Urbanización.

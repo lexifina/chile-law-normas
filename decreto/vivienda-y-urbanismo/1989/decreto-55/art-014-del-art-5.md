@@ -1,0 +1,2 @@
+ARTICULO 14. En los predios destinados a uso industrial sólo se permitirá el adosamiento de aquellos recintos complementarios a dicha actividad, tales como oficinas administrativas, salas cunas, casinos y salas de baño.
+En dichos predios la edificación destinada a la actividad industrial deberá mantener una distancia mínima de 3 m, con respecto a las edificaciones adosadas antes mencionadas y con respecto a los deslindes del predio.
