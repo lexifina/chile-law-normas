@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República, Pablo Wunderlich Piderit, Contraalmirante IM, Intendente V Región.- Marcos Schmitt Magasich, Asesor Jurídico, Intendencia V Región.
