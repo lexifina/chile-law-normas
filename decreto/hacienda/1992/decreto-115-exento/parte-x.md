@@ -1,0 +1,3 @@
+1° Declárase Oficial e Internacional la Segunda Feria Internacional de la Región de Aysén, EXPOAISEN '92, organizada por la Cámara Chilena de la Construcción, la cual se realizará en la ciudad de Coyhaique, en el recinto ferial del Gimnasio Regional, entre los días 12 al 22 de Noviembre de 1992.
+2° Habilítase como Recinto Ferial para el funcionamiento de EXPOAISEN' 92, el Gimnasio Regional ubicado en Avenida Ogana No. 1150 de la ciudad de Coyhaique, cuyos deslindes son los siguientes:
+Al Norte: en 142 m. con Ministerio de Agricultura Al Sur: en 141 m. con calle Ignacio Serrano Al Este: en 66,55 m. con terreno fiscal Al Oeste: en 70 m. con Avenida Ogana.
