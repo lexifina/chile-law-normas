@@ -1,0 +1,2 @@
+1.- Declárase Oficial la II Exposición Industrial de la Araucanía, EXPOIDA '87, organizada por la Asociación de Industriales de Malleco y Cautín y que se efectuará en el recinto denominado Campus Universitario Gabriel González Videla de la ciudad de Temuco entre el 29 de noviembre y el 06 de diciembre de 1987.
+La exposición a que se refiere este decreto gozará de las exenciones de impuestos a que se refiere la ley N° 11.534.
