@@ -1,0 +1,1 @@
+Artículo 16°: La empresa de muellaje deberá comunicar dentro de los tres días siguientes a la Autoridad Marítima y a la Inspección del Trabajo respectiva todo cambio de representantes y apoderados designados para actuar en su representación, así como de todo cambio de domicilio.

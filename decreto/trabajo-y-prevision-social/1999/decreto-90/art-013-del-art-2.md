@@ -1,0 +1,4 @@
+Artículo 13°: La garantía de resguardo de fiel cumplimiento de las obligaciones laborales y previsionales que debe otorgar la empresa de muellaje a favor de la Inspección del Trabajo en que desarrolle sus actividades podrá consistir en boleta bancaria o en póliza de seguro sin liquidador. El monto de la garantía será equivalente al total de las remuneraciones e imposiciones previsionales que son de su cargo, y que correspondan al mes del año anterior al que se acredita en que hubieren debido pagar el mayor valor por estos conceptos.
+Si la empresa de muellaje desarrollare labores en más de un lugar, la garantía deberá otorgarla por cada uno de ellos.
+La garantía deberá renovarse en el mes de marzo de cada año, para entrar a regir a partir del 1° de abril del mismo.
+En lo demás se aplicarán las normas previstas en los incisos tercero, cuarto y quinto del artículo 10.

@@ -1,0 +1,1 @@
+Artículo 28°: Las empresas de muellaje serán responsables del cumplimiento de las normas relativas a la seguridad laboral en el desarrollo de las faenas portuarias y de aquellas referidas a las condiciones sanitarias y ambientales básicas en los lugares de trabajo, contenidas en el DS 745 de 1992, del Ministerio de Salud.

@@ -1,0 +1,1 @@
+Artículo 25°: Si por razones de orden y seguridad debidamente fundadas, la Autoridad Marítima impide el acceso de un trabajador a un recinto portuario, deberá comunicarlo a la empresa de muellaje que lo hubiere contratado, antes de la iniciación del turno respectivo.
