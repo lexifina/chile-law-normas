@@ -1,0 +1,1 @@
+Artículo segundo.- La Ordenanza sobre Derechos, Permisos y Concesiones, aprobada por Decreto Alcaldicio No. 43 del 27.01.84, y sus modificaciones posteriores; seguirá vigente en todas sus disposiciones que no hayan sido modificadas o derogadas por el presente Decreto.
