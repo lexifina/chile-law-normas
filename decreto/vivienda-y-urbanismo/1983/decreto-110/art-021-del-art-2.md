@@ -1,0 +1,2 @@
+ARTICULO 21º.- Las calles que constituyen la trama vial de la comuna La Cisterna, a excepción de aquellas que conforman su estructura vial y que se indican en el artículo 22º siguiente, conservarán su actual ancho entre líneas oficiales.
+No obstante lo anterior, cuando una vía no estructurante presente un ancho irregular y a la vez no resultare fácil determinarlo, éste se definirá teniendo en consideración el ancho más representativo existente en toda la vía.
