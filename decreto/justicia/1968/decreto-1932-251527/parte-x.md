@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "CENTRO CHILENO DE PRODUCTIVIDAD EN LA CONSTRUCCIÓN "CPC", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas treinta y uno de Julio y once de Octubre de mil novecientos sesenta y ocho, otorgadas ante el Notario de Santiago don Sergio Rodríguez Garcés.
