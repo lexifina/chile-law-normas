@@ -1,0 +1,11 @@
+DECLARA EN REGIMEN DE PESQUERIAS EN DESARROLLO INCIPIENTE A
+UNIDAD DE PESQUERIA QUE INDICA
+Núm. 328.- Santiago, 26 de Junio de 1992.- Visto: Lo informado por el Departamento de Recursos de la Subsecretaría de Pesca; el Artículo 32 N 8 de la Constitución Política de la República; la Ley No. 18.892 Ley General de Pesca y Agricultura, cuyo texto refundido, coordinado y sistematizado, fue fijado por el DS No. 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL No. 5, de 1983; el DS No. 525, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley No. 10.336;
+Considerando:
+Que el recurso bacalao de profundidad, (Dissostichus eleginoides), al sur del paralelo 47° L.S. constituye una pesquería independiente de las unidades de pesquería señaladas en las letras i) y j) del artículo 1° transitorio de la Ley No. 18.982, Ley General de Pesca y Agricultura; Que sobre la especie antes referida, no se realiza explotación comercial y en todo caso el desembarque anual registrado es menor al 10% de la cuota global anual de captura que se fije.
+Que sobre la base de los resultados que se obtengan mediante la aplicación de métodos de evaluación de stock definidos, en el programa de pesca de investigación sobre el Bacalao de profundidad al sur del paralelo 47° L.S., podrá establecerse una cuota global anual de captura para esta especie en el área precitada.
+Que se ha demostrado a través de la participación en la pesca de investigación que existe un alto interés por parte de los armadores pesqueros industriales chilenos en la explotación comercial de este recurso al sur del paralelo 47° L.S.
+Que las características biológicas de la especie hacen conveniente que su explotación esté regulada desde sus inicios con el propósito de su conservación en el largo plazo;
+Que la declaración de régimen de pesquerías en desarrollo incipiente exige la consulta del Consejo Zonal de Pesca y la aprobación por la mayoría absoluta de los miembros en ejercicio del Consejo Nacional;
+Que no obstante lo anterior, dichos Consejos de Pesca no se han constituido, en cuyo caso el artículo 20 transitorio de la Ley general de Pesca y Agricultura faculta al Ministerio para su prescindencia.
+Decreto:
