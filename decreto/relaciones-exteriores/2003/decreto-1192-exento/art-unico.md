@@ -1,0 +1,2 @@
+Artículo único: Concédese el patrocinio oficial del Gobierno de Chile al Foro-Seminario Internacional "Metodologías de Organización de la Participación Ciudadana para la Inclusión Social", organizado por la Fundación Anselmo Sule, para la Inclusión Social, que se llevará a efecto entre los días 8 al 10 de octubre de 2003, en la ciudad de Rancagua, Chile.
+El patrocinio antes conferido no implicará gastos de ninguna naturaleza por parte del Estado de Chile.
