@@ -1,0 +1,1 @@
+Artículo 3.- Los actuales concesionarios deberán completar el valor de sus cauciones, de acuerdo al actual valor referencial de la U.F. El Departamento de Finanzas calculará el valor que corresponde a cada concesionario.
