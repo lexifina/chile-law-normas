@@ -1,0 +1,3 @@
+1º.- Autorízase el funcionamiento del Terminal de Buses no Urbanos, de propiedad de Buses Bío Bío Ltda., ubicado en calle Caupolicán Nº 98, de la comuna de Angol.
+2º.- El propietario del terminal individualizado, deberá dar cumplimiento a lo establecido en la ordenanza local dictada por la I. Municipalidad de Angol, conforme a lo señalado en el Art. 3º Transitorio del D.S. 94/84, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
+3º.- Manténgase el presente documento en un lugar visible en el establecimiento, para cuando sea requerido por las autoridades competentes.
