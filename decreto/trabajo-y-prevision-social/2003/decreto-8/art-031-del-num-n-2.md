@@ -1,0 +1,2 @@
+Artículo 31.- En el evento que por cualquier causa una inversión realizada con recursos de los Fondos de Pensiones, sobrepase los límites por instrumento o por emisor, el exceso deberá ser contabilizado en una cuenta especial de los Fondos afectados y la Administradora no podrá realizar nuevas inversiones en los mismos instrumentos o emisores mientras dicha situación se mantenga.
+El procedimiento y los plazos para enajenar o mantener los excesos de inversión corresponderán a los establecidos en el artículo 47 del D.L. Nº 3.500 de 1980.

@@ -1,0 +1,1 @@
+Artículo 40.- Las Administradoras mantendrán cuentas corrientes bancarias en moneda extranjera para los respectivos Fondos de Pensiones, destinadas exclusivamente a los recursos que empleen en la inversión de los títulos señalados en las letras k) y l) del artículo 45 del D.L. Nº 3.500 y en otras inversiones que se realicen en mercados internacionales.
