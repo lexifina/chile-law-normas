@@ -1,0 +1,1 @@
+1. Desígnase, a contar del 21 de Enero de 1985, Alcalde Suplente de la Municipalidad de Pichidegua, grado 6°, a don Myrthon Naour Pérez, mientras dure la ausencia del titular, 2. La persona designada, deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
