@@ -1,0 +1,1 @@
+Desígnase como representante del Ministerio de Economía, Fomento y Reconstrucción ante la Comisión creada por el artículo 4º del decreto ley Nº 3.059, de 1979, a don Juan Sebastián Sáez Contreras, RUT 8.121.036-5, Jefe del Departamento de Comercio Exterior de esta Secretaría de Estado.
