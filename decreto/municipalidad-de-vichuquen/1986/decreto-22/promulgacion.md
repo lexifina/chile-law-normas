@@ -1,0 +1,1 @@
+Anótese y transcríbase a todos los departamentos municipales, Intendencia Región del Maule y ordénase las publicaciones legales correspondientes Herman Fuenzalida Fuenzalida Alcalde.- Oscar H. Mella Pérez, Secretario Municipal.
