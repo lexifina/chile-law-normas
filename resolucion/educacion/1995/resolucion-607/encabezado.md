@@ -1,0 +1,1 @@
+EXTRACTO DE RESOLUCION N° 607 EXENTA DE 1995 Vistos: lo dispuesto en el artículo 2° de la ley N° 19.287 y en los artículos 5° y 16° del decreto supremo N° 938 de 1994, de Educación, publicado en el Diario Oficial con fecha 20 de febrero de 1995:
