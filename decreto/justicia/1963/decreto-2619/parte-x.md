@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Sociedad Mutualista Sectores Medio Camino Talcahuano", con domicilio en Talcahuano.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de once de Mayo de mil novecientos sesenta y dos y veintiuno de Agosto de mil novecientos sesenta y tres, otorgada ante el notario de Concepación don José Mateo Silva G.
