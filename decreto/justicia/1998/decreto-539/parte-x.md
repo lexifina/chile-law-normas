@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Agrupación de Jubilados y Montepiados de la Universidad de Concepción'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de mayo de 1997 y 24 de marzo de 1998, otorgadas ante los Notarios Públicos de Concepción, don Jorge Condeza Vaccaro y don Mario Patricio Aburto Contardo, respectivamente.
