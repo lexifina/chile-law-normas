@@ -1,0 +1,1 @@
+Pónese en vigencia a contar del día 19 de Enero de 1987 para el Puerto de Talcahuano/San Vicente, el DS (TT y TT) No. 150, de 1986, que modifica el DS (TT y TT) No. 198/81, el cual establece la Individualización, Reglamentación y Precios de los Servicios Portuarios.
