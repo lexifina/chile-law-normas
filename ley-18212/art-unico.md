@@ -1,0 +1,1 @@
+Artículo único.- Suprímese en el inciso primero del número 6 del artículo 21 del decreto ley N° 1.078, de 1975, la expresión: "por las compras de oro que efectúe" y reemplázase la coma (,) que antecede a dicha expresión por un punto (.)
