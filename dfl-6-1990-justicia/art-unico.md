@@ -1,4 +1,4 @@
-Artículo único.- Adécuanse las Plantas y Escalafones del personal de Fiscalía Nacional de Quiebras a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala
+Artículo único.- Adécuanse las Plantas y Escalafones del personal de Superintendencia de Quiebras a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala
 -------------------------------------------------------
 |Situación Actual |
 |Escalafón / Cargos |
