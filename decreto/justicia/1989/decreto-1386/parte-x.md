@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios Culturales Oriente - Occidente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de agosto de 1984 y 11 de febrero de 1986, otorgadas ante el Notario Público de Santiago, don Samuel Klecky Rapaport.
