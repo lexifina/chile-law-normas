@@ -1,0 +1,1 @@
+Artículo 3°: Aquellas Formas Publicitarias que no cumplan con la presente Ordenanza dentro de los plazos indicados, serán retiradas, lo que será ordenado por Decreto Alcaldicio, con el auxilio de la fuerza pública requerida a la Intendencia de la Región Metropolitana, y serán de costo del propietario los gastos que esto origine.
