@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro Cultural Miguel Grau Seminario'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 8 de octubre de 1997, 9 de septiembre de 1998, y 15 de marzo de 1999, otorgadas ante el Notario Público de Santiago don Gastón Iván Santibáñez Soto.
