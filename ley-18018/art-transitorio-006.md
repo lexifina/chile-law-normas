@@ -1,0 +1,2 @@
+Artículo 6°.- Los trabajadores afectos a la ley N° 6.242, que a la fecha de publicación de esta ley se encuentren prestando servicios, seguirán rigiéndose mientras dure su actual contrato de trabajo por el Título V del decreto ley N° 670, de 1974, sus modificaciones y normas complementarias.
+Igualmente, le será aplicable a dichos trabajadores lo dispuesto en el artículo 19 del decreto ley N° 2.200, de 1978.
