@@ -1,0 +1,1 @@
+Artículo único.- Concédese, a doña Carmen Soto, viuda del sarjento segundo don José del Rosario Martínez i madre del sarjento primero don José Victorino Soto, la pension de montepío que la lei de 22 de diciembre de 1881 asigna a la viuda de aspirante a subteniente o alférez, de la que disfrutará con arreglo a la espresada lei.
