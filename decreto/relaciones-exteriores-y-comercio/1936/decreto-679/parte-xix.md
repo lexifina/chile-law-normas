@@ -1,0 +1,3 @@
+Artículo XIX
+La disposición del artículo precedente no es aplicable a las personas que presenten su carnet de identidad o pasaporte otorgado por las autoridades correspondientes, para cuyas personas bastará un "pase avante" que les dará la aduana de frontera respectiva, dejando constancia del nombre de la persona, número del carnet o pasaporte y las especificaciones del vehículo a que se ha hecho referencia. Ambos pases serán válidos por un plazo de cinco días, renovable por una vez por la autoridad administrativa correspondiente.
+Los conductores de bestias de Silla o de carga deberán llenar los mismos requisitos e individualizarán, además, los animales por su color, sexo y marca o señales.

@@ -1,0 +1,3 @@
+Artículo V
+Desembarcados en el muelle de Arica los bultos a que se refiere el artículo anterior, se procederá por la Aduana de este puerto y por la Agencia Aduanera del Perú, representada cada una por un empleado suficientemente autorizado, a confrontar con los papeles aduaneros respectivos las marcas, números y peso, y a reconocer el estado exterior de los bultos, cada uno de estos empleados deberá llevar un libro especial en el que se anotará el detalle de la carga recibida y las observaciones a que diere lugar, firmándose inmediatamente, por ambos empleados, las constancias correspondientes.
+Los bultos en tránsito estarán exentos de todo otro reconocimiento, salvo lo convenido en el artículo siguiente.

@@ -1,0 +1,6 @@
+Artículo VIII
+Para el despacho de toda mercadería en tránsito a Tacna, los interesados se presentarán, a la Agencia Aduanera del Perú a fin de que ésta, a su vez, presente a la Aduana de Arica las guías o pólizas respectivas para el despacho de la carga, en cinco ejemplares, signados con las letras "A", "B", "C", "D" y "E", que numerará la Aduana con los números correspondientes a su serie.
+Las guías deberán expresar el nombre de la nave que conduzca los bultos a Arica, su procedencia, cantidad, marca, números, contenido y calidad, sólo con su denominación comercial; debiendo escribirse toda cantidad en letras y números sin abreviar, raspar ni enmendar palabra o cifra alguna.
+Estas guías no están afectas a impuesto y sólo podrán referirse a carga de un solo vapor.
+Cuando se tenga que movilizar de Arica para Tacna productos o manufacturas chilenas o mercaderías nacionalizadas en Chile que se hubiesen internado para el consumo de este puerto, los interesados presentarán a la Aduana de Arica una póliza de exportación en cuatro ejemplares: dos en papel sellado y dos en papel simple.
+El importe del papel sellado, derechos de exportación y demás gastos a que estuvieran afectas las mercaderías conforme a la legislación chilena, serán de cuenta del interesado.
