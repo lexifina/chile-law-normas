@@ -160,13 +160,13 @@ energía eléctrica.
 todo tipo de opera-
 ciones aduaneras.
 16.Sector Norte Permanente Paso de personas y
-Paso Jama Operaciones
-23º13'20"S de importeción
-67º03'46"w de graneles gaseosos
+Paso Jama Norte Operaciones
+23º13'S de importeción
+67º03'w de graneles gaseosos
 17.Sector Sur Permanente Paso de personas
-Paso Jama y operaciones de
-23º13'20" S importación de
-67º03'46" W graneles gaseosos
+Paso Jama Sur y operaciones de
+23º13'S importación de
+67º03'W graneles gaseosos
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y
@@ -449,6 +449,9 @@ naves.
 37º12'24" importación, exportación
 71º07'06" y tránsito de graneles
 líquidos y gaseosos.
+24. Paso de Reigolil Temporal Paso de Personas
+39°07' S (Rogativas Indígenas)
+71°25' W"
 L. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALDIVIA:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Valdivia Permanente Paso de personas y
@@ -512,9 +515,10 @@ turistas.
 9.Paso Río Manso Permanente Paso de personas
 41º31'S y todo tipo de
 71º51'W operaciones aduaneras.
-10.Paso Río Puelo Permanente Paso de personas
-42º06'S y todo tipo de
-71º44'W operaciones aduaneras.
+10.Paso Río Permanente Paso de personas
+Puelo Fluvial y todo tipo de
+42º06'S operaciones
+71º44'W aduaneras.
 11.Paso Futaleufú Permanente Paso de personas y todo
 43º11'S tipo de operaciones
 71º45'W aduaneras.
@@ -530,6 +534,10 @@ Isla Quihua operaciones de
 Comuna de Calbuco exportación de
 astillas y rancho
 de naves.
+14. Paso Huahum Temporal Paso de Personas
+Fluvial (Rafting)"
+40°06' S
+71°40' W
 Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Pampas- Permanente Paso de personas y
@@ -544,7 +552,7 @@ Appeleg todo tipo de opera-
 44º33'S ciones aduaneras.
 71º06'W
 4.Paso Pampa Alta Permanente Paso de personas y
-45º20'S todo tipo de opera-
+45º14'S todo tipo de opera-
 71º22'W ciones aduaneras.
 5.Paso Coihaique Permanente Paso de personas y
 45º31'S todo tipo de opera-
@@ -578,6 +586,14 @@ O'Higgins- todo tipo de
 San Martín operaciones
 48º31'S aduaneras.
 72º36'W
+14. Hito IV-0-B Temporal Paso de personas
+(Paso Dos Lagunas) (Expediciones y
+Turismo).
+48°57' S
+72°49' W
+15. Paso Marconi Permanente Paso de personas
+49°10' S (Expediciones
+73°07' W y Turismo).
 O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto Chacabuco Permanente Paso de personas y
@@ -663,13 +679,16 @@ Chileno)
 Bahía Catalina todo tipo de opera-
 ciones aduaneras.
 22.Isla Hornos Temporal Paso de personas.
-23.Paso Alfa Cullen Permanente Paso de personas e
-52º45'37,6'' S e importación de
-68º36'23,6'' W graneles gaseosos
-24.Paso Monte Dinero Permanente Paso de personas y
-52º20' S operaciones de
-68º25' W importación de
+23.Paso Alfa Cullen Permanente Paso de personas
+52º47'S y operaciones de
+68º36'W importación de
 graneles gaseosos
+y líquidos
+24.Paso Monte Dinero Permanente Paso de personas
+52º20' S y operaciones de
+68º34' W importación de
+graneles gaseosos
+y líquidos
 25.Muelle Capitán Permanente Paso de personas y
 Juan Guillermos operaciones
 (Asmar-Magallanes) de ingreso de
@@ -697,3 +716,14 @@ turistas, controladas
 por Carabineros de
 Chile de la XII
 Zona.
+27. Paso Daniel Permanente Paso de personas
+Posesión y operaciones de
+52°13' S importación de
+68°57' W graneles gaseosos
+y líquidos.
+28. Paso Daniel Permanente Paso de personas
+Frontera y operaciones
+52°17' S de importación
+68°44' W de graneles
+gaseosos y
+líquidos.
