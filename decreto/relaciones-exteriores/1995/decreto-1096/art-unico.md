@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo para el Establecimiento de la Comisión Binacional Permanente, adoptado entre los Gobiernos de Chile y de Canadá, por intercambio de Notas de fecha 26 de Enero de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
