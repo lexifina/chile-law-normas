@@ -1,0 +1,1 @@
+Artículo 6°.- A partir del 1° de Junio de 1979, los empleadores no podrán continuar descontando de la remuneración la cuota ordinaria de los asociados de aquellas organizaciones a que se refiere esta ley, si éstas no se ajustaren para tal efecto, al procedimiento referido en cada caso, en la presente ley.
