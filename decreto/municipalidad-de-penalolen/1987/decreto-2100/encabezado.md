@@ -1,0 +1,5 @@
+DEROGA Y APRUEBA ORDENANZA SOBRE PROPAGANDA Y/O PUBLICIDAD
+Peñalolén, 3 de Junio de 1987.- Hoy se decretó lo siguiente:
+Núm. 2100/299.- Vistos: El Decreto Alcaldicio No. 109 de 21.02.86, mediante el cual se dictó la Ordenanza sobre Propaganda y/o Publicidad en la Vía Pública y otros lugares entregados al Uso Público de la comuna de Peñalolén; las necesidades de agilizar los trámites que sobre la materia realizan los usuarios de la comunidad; el acuerdo del Consejo de Directores Extraordinario que constituyó una Comisión integrada por la Dirección de Obras Municipales, Dirección de Tránsito Municipal, Dirección de Relaciones Públicas Municipales y Secretaría Municipal, a objeto de efectuar el análisis y adecuaciones que requiere la realidad comunal sobre la materia:
+Teniendo presente: Las facultades que me confiere el Decreto Ley No. 1.289/76, Ley Orgánica de Municipalidades y Administración Comunal; y el Decreto Supremo No. 875/84 del Ministerio del Interior que nombra Alcaldesa de esta comuna,
+Decreto:

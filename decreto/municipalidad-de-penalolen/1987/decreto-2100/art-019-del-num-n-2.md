@@ -1,0 +1,1 @@
+Artículo 19°.- Todos los sistemas o formas de propaganda y/o publicidad reglamentaria por la presente Ordenanza, deberán cumplir con las normas chilenas relativas a la seguridad, resistencia y estabilidad de las mismas, considerando factores tales como: asismicidad, reacción al viento, comportamiento de materiales y sistemas eléctricos, entre otras cosas.
