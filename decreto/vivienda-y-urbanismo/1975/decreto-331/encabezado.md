@@ -1,3 +1,0 @@
-APRUEBA REGLAMENTO PARA CONTRATOS DE EJECUCION DE OBRAS DE EDIFICACION Y URBANIZACION PARA LOS SERVICIOS E INSTITUCIONES DE LA VIVIENDA
-NUM. 331.- Santiago, 12 de septiembre de 1975.- Vistos: lo dispuesto en el artículo 2°, N° 3, de la ley 16.391, y las facultades que contempla el decreto ley 602, publicado el 7 de agosto de 1974, DECRETO:
-Primero: Apruébase el siguiente texto del Reglamento para Contratos de Ejecución de obras de Edificación y Urbanización, que regirá los contratos de construcción que celebren el Ministerio de la Vivienda y Urbanismo y sus Servicios, las Instituciones que se relacionan con el Gobierno a través de aquél, y las sociedades o empresas en que cualquiera de las entidades mencionadas tengan representación o aporte de capitales:
