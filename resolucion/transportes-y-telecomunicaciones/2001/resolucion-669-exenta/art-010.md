@@ -1,0 +1,1 @@
+Artículo 10º: La presente norma será aplicable al servicio de acceso a Internet cuya conexión se realice por medio del uso de la Red Pública Telefónica Móvil, una vez que la Subsecretaría así lo determine mediante resolución fundada o dicte en su defecto la norma pertinente.

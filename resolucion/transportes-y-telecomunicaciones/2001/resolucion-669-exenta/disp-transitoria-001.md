@@ -1,0 +1,1 @@
+Artículo primero: Para los efectos previstos en la presente norma, establécese un período de prueba de 3 meses para comenzar la medición de los indicadores señalados en el artículo 2º, al término del cual comenzará la publicación oficial de dichos indicadores. Dicho plazo se contará a partir de la fecha de publicación de la presente norma en el Diario Oficial.
