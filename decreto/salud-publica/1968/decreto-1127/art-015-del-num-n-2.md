@@ -1,0 +1,2 @@
+Artículo 15º- Cualquiera persona, aún no perteneciente a la Administración Pública, podrá denunciar ante el Servicio Médico Nacional de Empleados o ante la institución empleadora los hechos de que conozca que se relacionen con el otorgamiento o goce de licencias médicas y que aparezcan como irregularidades o sospechosas.
+Estas denuncias deberán hacerse por escrito especificándose las circunstancias y hechos en que se basan y la individualización, cédula de identidad y firma del denunciante.

@@ -1,0 +1,1 @@
+Artículo 8º- Recibida por la institución empleadora la solicitud de licencia con la certificación médica debidamente extendida, procederá a proporcionar la información correspondiente al casillero "C" del formulario respectivo y remitirá la solicitud al Servicio Médico Nacional de Empleados, dentro de los dos días siguientes a su recepción.

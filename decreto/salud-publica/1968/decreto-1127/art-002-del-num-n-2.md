@@ -1,0 +1,2 @@
+Artículo 2º.- Se entiende por licencia médica el derecho que tiene el empleado a ausentarse de sus funciones durante el período que autorice el Servicio Médico Nacional de Empleados, mediante la correspondiente certificación médica, con el objeto de restablecer su salud.
+Extendida una certificación médica, la licencia deberá ser concedida por resolución del Jefe Superior del Servicio, por el Jefe Zonal o Provincial o por quien corresponda de acuerdo con las disposiciones legales que sean aplicables.
