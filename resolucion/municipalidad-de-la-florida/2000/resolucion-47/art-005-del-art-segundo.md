@@ -1,0 +1,1 @@
+Artículo 5. La inobservancia de las disposiciones contenidas en esta Ordenanza serán sancionadas de acuerdo a lo previsto en los artículos 20 al 25 del Capítulo IV del Título I de la Ley General de Urbanismo y Construcciones.
