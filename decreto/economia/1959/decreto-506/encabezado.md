@@ -1,0 +1,3 @@
+MODIFICA EL DECRETO SUPREMO NUMERO 360, DE 7 DE MARZO DE 1945
+Núm. 506.- Santiago, 4 de Mayo de 1959.- Vistos: lo dispuesto en el artículo 25, letra h), de la ley N.o 6,640, de 10 de Enero de 1941; lo establecido en el artículo 10, letra s), del decreto N.o 360, de 7 de Marzo de 1945, modificado por los decretos N.os 111 y 412, de 2 de Febrero de 1954 y 11 de Abril de 1955, respectivamente; lo solicitado por la Corporación de Fomento de la Producción por oficio N.o 3,332, de fecha 30 de Abril de 1959; el acuerdo del Consejo de dicha institución N.o 5,277, de fecha 30 de Abril de 1959, que aprobó las modificaciones al Reglamento Orgánico de la ley N.o 6,640, y lo establecido en el artículo 106 de la ley N.o 10,343, he acordado, y
+Decreto:
