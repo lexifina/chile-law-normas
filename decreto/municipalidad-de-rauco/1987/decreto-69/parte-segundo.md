@@ -1,0 +1,2 @@
+Artículo segundo: Cada Depto. municipal confeccionará la liquidación de derechos que proceda, según se establece en esta ordenanza, entregándose su giro al contribuyente, quien deberá enterar su pago en la Tesorería Municipal, en el plazo que fije la Municipalidad.
+Acreditando el pago mediante el Comprobante que otorgue la Tesorería, el Depto. Municipal correspondiente otorgará la concesión, el permiso o prestará el servicio.
