@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que invierta, por lo que resta del presente año, hasta la suma de veinte mil pesos ($ 20,000) en atender al mejoramiento de las policías marítimas de Valparaiso i Talcahuano.
