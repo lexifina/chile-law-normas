@@ -1,0 +1,2 @@
+Artículo 9.°- No se aplicarán las disposiciones contenidas en los incisos 1.°, 2.° y 3.° del artículo 4.° de la ley a las siguientes especialidades:
+Anestesiología; Dermatología; Medicina Física y Rehabilitación; Oftalmología; Otorrinolaringología; Urología; Anatomía Patológica; Medicina Legal: Tisiología; Radiología (radiodiagnóstico); Radioterapia Roetgen, Curie y Cobaltoterapia); Neurología; Neurocirugía y Laboratorio (Microbiología).

@@ -1,0 +1,1 @@
+Artículo 42.°- Los profesionales funcionarios beneficiarios de pensiones de jubilación estarán afectos al régimen de incompatibilidad de remuneraciones, de acuerdo con lo dispuesto en el artículo 20.° de la ley.

@@ -1,0 +1,1 @@
+Artículo 24.°- Las asignaciones a que se refieren los artículos siguientes serán calculadas sobre el sueldo base del grado 5.° por las horas contratadas, y serán consideradas como sueldo para todos los efectos legales.
