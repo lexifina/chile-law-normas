@@ -1,18 +1,13 @@
 1. Apruébase las siguientes fórmulas tarifarias para obtener los precios unitarios y cargos fijos aplicables al suministro de agua potable y al servicio de alcantarillado de aguas servidas entregados por la Empresa de Agua Potable y Alcantarillado Servicomunal S.A. para las localidades de Colina, Esmeralda y Lampa.
 1.1. Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-1.2. Cargo variable por consumo de agua potable en período
-no punta ($/m3): CVAP
+1.2. Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
-1.3. Cargo variable por consumo de agua potable en período
-punta ($/m3): CVAPP
+1.3. Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-1.4. Cargo variable por sobreconsumo de agua potable en
-período punta ($/m3):
-CVAPP2
+1.4. Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-1.5. Cargo variable por servicio de alcantarillado de aguas
-servidas ($/m3): CVAL
+1.5. Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores al 31 de diciembre de 1997, son los indicados a continuación, para los grupos de sistemas que se señalan:
 a1) Grupo 1: Comprende el Sistema Colina-Esmeralda
@@ -57,11 +52,20 @@ servidas 0,00
 b) IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, e IN15: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IPMI + ci x IIPM
 donde:
-IIPC : Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1997.
-IPCo = 296,67 IPMI : Indice de Precios de Productos Importados calculado como PMI/PMIo, en que PMI es el Indice de Precios al por Mayor de Productos Importados Publicado por el INE e IPMIo el correspondiente a diciembre de 1997.
+IIPC : Indice de Precios al Consumidor, calculado como
+IPC/IPCo, en que IPC es el Indice de Precios al
+Consumidor, publicado por el INE e IPCo el
+correspondiente a diciembre de 1997.
+IPCo = 296,67
+IPMI : Indice de Precios de Productos Importados calculado
+como PMI/PMIo, en que PMI es el Indice de Precios al por
+Mayor de Productos Importados Publicado por el INE e
+IPMIo el correspondiente a diciembre de 1997.
 IPMIo = 131,05
 IIPM : Indice de Precios al por Mayor, calculado como IPM/IPMo,
-en que IPM es el Indice de Precios al por Mayor publicado por el INE e IPMo el correspondiente a diciembre de 1997.
+en que IPM es el Indice de Precios al por Mayor
+publicado por el INE e IPMo el correspondiente a
+diciembre de 1997.
 IPMo = 139,97
 A continuación se indican los valores de ai, bi y ci para el respectivo INi.
 b.1) Grupo 1
@@ -178,7 +182,8 @@ CI4 Cargo variable por interconexión 11,66 0,00
 en la disposición de aguas servidas
 sin tratamiento
 CI5 Cargo variable por interconexión 32,68 80,21
-en la disposición de aguas servidas con tratamiento
+en la disposición de aguas servidas
+con tratamiento
 4. Las tarifas a cobrar a prestadores intermediarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior. Dichos cargos son los siguientes:
 4.1. Cargo variable por entrega de agua potable en período no punta.
 Se cobrará CAPI1 pesos por metro cúbico entregado al intermediario o concesionario de distribución de agua potable en el período comprendido entre el 1º de abril y 30 de noviembre de cada año.
