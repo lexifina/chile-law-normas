@@ -1,0 +1,2 @@
+ARTICULO 2.- El Area Territorial Urbana sobre la cual se aplican las presentes disposiciones corresponde a la inscrita en la poligonal signada con las letras A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-A, para el Centro Poblado de Algarrobo y en la poligonal signada con las letras T-U-V-W-X-Y-Z-T, para los Centros Poblados de Algarrobo-Norte y Mirasol.
+La descripción de los puntos y tramos de ambos polígonos se indica en el Art. 6º de la presente Ordenanza.

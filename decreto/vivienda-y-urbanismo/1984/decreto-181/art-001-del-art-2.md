@@ -1,0 +1,2 @@
+ARTICULO 1.- La presente Ordenanza contiene normas referentes a: Límite Urbano, Zonificación; Usos de Suelo, Condiciones de Subdivisión Predial y de Edificación, Urbanización y Vialidad que rigen dentro del Area Territorial Urbana del Plan Regulador Comunal de Algarrobo, graficado a escala 1:5.000 en el Plano N° PR-1, en adelante El Plano y con el cual conforma un solo cuerpo legal.
+Este Cuerpo Normativo complementa las disposiciones graficadas en el Plano.

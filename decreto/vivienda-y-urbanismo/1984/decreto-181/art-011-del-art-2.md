@@ -1,0 +1,1 @@
+ARTICULO 11.- Rasantes y Distanciamientos: En lo que respecta a la aplicación de rasantes y distanciamientos, se estará de acuerdo a lo dispuesto en el Art. 479 de la Ordenanza General de Construcciones y Urbanización y sin perjuicio de aquellas normas específicas que se determinen en la presente Ordenanza.

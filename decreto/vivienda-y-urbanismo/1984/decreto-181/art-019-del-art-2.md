@@ -1,0 +1,1 @@
+ARTICULO 19.- Los elementos complementarios a las infraestructuras de servicios domiciliarios, tales como estanques elevados a la vista de agua potable, deberán regular sus alturas por las rasantes de 60º con relación a los medianeros.
