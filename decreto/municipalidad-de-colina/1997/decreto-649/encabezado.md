@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS O SERVICIOS
+Núm. 649.- Colina, 10 de diciembre de 1997.- Vistos: Lo dispuesto en el Artículo 43 y demás pertinentes del D.L. 3.063 de 1979, sobre Rentas Municipales; la necesidad de regular los Derechos Municipales por concesiones, permisos o servicios; el Acuerdo Nº 125/97 del H. Concejo Municipal, adoptado en Sesión Extraordinaria Nº 33 de fecha 9 de diciembre de 1997; y las facultades que me confieren los artículos 5, letras d), e), y h), 8, letras c) y d), 10, 53, letra i), 58, letras c), d) y j), y demás pertinentes de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades;
+D e c r e t o:
+Promúlgase el Acuerdo Nº 125/97 ya mencionado y díctase la siguiente modificación a la "Ordenanza local sobre derechos municipales por concesiones, permisos o servicios", la cual regirá a contar del 1º de enero de 1998.
