@@ -1,0 +1,2 @@
+AUTORIZA A COMPAÑIA DE SEGUROS "GARANTIAS Y CREDITO DE CHILE S.A.", PARA EMITIR POLIZAS QUE INDICA Núm. 40.- Santiago, 16 de Enero de 1992.- Vistos: Lo informado por la Superintendencia de Valores y Seguros, en su oficio N° 005635, de 27 de Diciembre de 1991, lo dispuesto en los artículos 68 y 73, letra d) de la Ley N° 10.336 y lo preceptuado en los artículos 19 N° 22 y 32 N° 8, de la Constitución Política de la República de Chile,
+Decreto:
