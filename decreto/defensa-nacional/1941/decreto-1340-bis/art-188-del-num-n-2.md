@@ -1,1 +1,1 @@
-Art. 188. Las naves que naveguen las aguas jurisdiccionales de la República como también las que arriben a un puerto nacional conduciendo un cargamento de petróleo o sus derivados u otras materias líquidas inflamables, nocivas o peligrosas, deberán tener, entre los documentos de a bordo, una póliza de seguro contra todo riesgo de contaminación de las aguas, por efectos de derrame de hidrocarburos o de cualquier otra substancia nociva o peligrosa.
+Artículo 188° (DEL NUM. Nº2).- Derogado.
