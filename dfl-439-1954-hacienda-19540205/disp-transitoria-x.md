@@ -1,0 +1,1 @@
+Artículo transitorio. Las Sociedades Anónimas organizadas con anterioridad a la vigencia de este D.F.L., podrán acogerse a sus beneficios si reformaren sus estatutos, conformándolos a las disposiciones del presente texto legal, dentro del plazo de un año, a contar desde su publicación en el "Diario Oficial".
