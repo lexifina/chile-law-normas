@@ -1,0 +1,3 @@
+REDUCE EN $ 1.000,000 EL N.o 163, DEL ITEM 11, CAPITULO 06 DE LA PARTIDA 12 DEL PRESUPUESTO VIGENTE Y TRASPASA IGUAL SUMA AL N.o 104 DEL MISMO ITEM, CAPITULO Y PARTIDA.
+Por cuanto el Congreso Nacional ha dado su aprobación
+al siguiente Proyecto de Ley:
