@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y archívese el original de esta Resolución con los Antecedentes para su posterior control.- Domingo Ormazábal González, Administrador del Puerto, Puerto Montt.
