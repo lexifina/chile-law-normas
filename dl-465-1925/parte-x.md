@@ -1,0 +1,1 @@
+Ratifícase el Convenio Internacional, relacionado con el empleo de las mujeres ántes y despues del alumbramiento en las industrias, convenio que fué aprobado en la I Conferencia Internacional del Trabajo, celebrada en Wáshington el 28 de noviembre de 1919.
