@@ -1,6 +1,6 @@
 # Ley 15.478: INCORPORA AL REGIMEN DE PREVISION DE LA CAJA DE EMPLEADOS PARTICULARES A LOS ACTORES DE TEATRO, CINE, RADIO Y TELEVISION, ARTISTAS CIRCENSES, ANIMADORES DE MARIONETAS Y TITERES, ARTISTAS DE BALLET, CANTANTES Y CORISTAS, DIRECTORES Y EJECUTANTES DE ORQUESTAS, COREOGRAFOS, APUNTADORES, FOLKLORISTAS, TRASPUNTES Y ESCENOGRAFOS, AUTORES TEATRALES, LIBRETISTAS Y COMPOSITORES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28202&idVersion=1980-11-18>
-- Date: 1980-11-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de noviembre de 1980 (1980-11-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28202&idVersion=1980-11-19>
+- Date: 1980-11-19 (LeyChile (BCN), versión «Última Versión» vigente desde el 19 de noviembre de 1980 (1980-11-19))
 - Text layer: html
 - Units: 26
