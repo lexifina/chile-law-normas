@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica Metodista Wesleyana'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 9 de septiembre de 1996, 10 de septiembre de 1997 y 23 de enero y 13 de marzo de 1998, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
