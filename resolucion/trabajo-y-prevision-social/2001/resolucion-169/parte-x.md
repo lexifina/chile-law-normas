@@ -1,0 +1,2 @@
+Apruébase la reforma de estatutos de la Sociedad ''Santa María Internacional S.A.'', filial de Administradora de Fondos de Pensiones Santa María S.A., acordada en la segunda junta general extraordinaria de accionistas, celebrada el día 17 de enero de 2001, que consta del acta reducida a escritura pública con fecha 22 de enero de 2001, ante el Notario de Santiago, don Jorge Zañartu Squella, Suplente del Titular don Patricio Zaldívar Mackenna.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº 18.046.-
