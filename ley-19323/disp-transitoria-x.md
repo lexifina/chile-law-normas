@@ -1,0 +1,1 @@
+Artículo transitorio.- Las causas por las infracciones a que se refiere la norma mencionada en el artículo precedente de esta ley, que estuvieren en tramitación en el juzgado civil de Iquique a la fecha de vigencia de esta ley, continuarán sustanciándose en dicho tribunal hasta su terminación.".
