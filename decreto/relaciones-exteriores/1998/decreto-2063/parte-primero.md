@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de Chile decide dar el más estricto y fiel cumplimiento a la resolución Nº 1.173, de 12 de junio de 1998, del Consejo de Seguridad de la Organización de las Naciones Unidas, que decide el congelamiento de fondos pertenecientes a UNITA.

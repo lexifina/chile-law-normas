@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la resolución Nº 1.173, de 12 de junio de 1998, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial de la República de Chile.
