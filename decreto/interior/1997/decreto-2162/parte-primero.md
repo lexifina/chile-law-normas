@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores Maximiliano Xavier, Valentina Belén, Felipe Bastián y Benjamín Andrés Cataldo Luksic, Rut.
+19.739.783-7, 19.739.785-3, 19.739.786-1 y 19.739.787-K respectivamente, todos domiciliados en la comuna de Peñalolén, una pensión equivalente al 75% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
