@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutualista de Socorros San José de San Felipe", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 42, con fecha 17 de diciembre de 1985 y la escritura pública otorgada el 15 de mayo de 1987, ante los Notarios Públicos de Santiago, don Samuel Fuchs Brotfeld y doña María Gloria Acharán Toledo, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974; y sus modificaciones.
