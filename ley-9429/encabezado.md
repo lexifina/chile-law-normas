@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO DE INTERNACION A LAS MAQUINARIAS, ETC., DESTINADAS AL NUEVO FRIGORIFICO Y MATADERO MUNICIPAL DE "LO VALLEDOR"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
