@@ -1,0 +1,2 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA "FERIA TECNOLOGICA INTERNACIONAL PARA LA INDUSTRIA ALIMENTARIA Y REFRIGERACION"
+Núm. 200 exento.- Santiago, 2 de noviembre de 1995.- Vistos: las solicitudes de la Confederación de la Producción y del Comercio A.G., de fechas 21 de Septiembre y 25 de Octubre, ambas de 1995, y sus antecedentes, y lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, D e c r e t o:
