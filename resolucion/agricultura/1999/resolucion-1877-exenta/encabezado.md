@@ -1,8 +1,6 @@
 ESTABLECE PROGRAMA PARA EL DESARROLLO DE LA AGRICULTURA
 ORGANICA
-Núm. 1.877 exenta.- Santiago, 28 de Junio de 1999.-
-Vistos: Lo dispuesto en las resoluciones exentas Nº
-3.143 y Nº 3.142, del 29 de septiembre de 1998, ambas de la Dirección Nacional; el decreto supremo Nº 470, del 9 de diciembre de 1996, del Ministerio de Agricultura; el decreto exento Nº 67, del 5 de mayo de 1999, del Ministerio de Agricultura; el decreto supremo Nº 456, del 27 de septiembre de 1968, del Ministerio de Agricultura; los artículos 2º y 3º letras l) y m) de la ley 18.755, modificada por la ley 19.283, Orgánica del Servicio Agrícola y Ganadero y,
+Núm. 1.877 exenta.- Santiago, 28 de Junio de 1999.- Vistos: Lo dispuesto en las resoluciones exentas Nº 3.143 y Nº 3.142, del 29 de septiembre de 1998, ambas de la Dirección Nacional; el decreto supremo Nº 470, del 9 de diciembre de 1996, del Ministerio de Agricultura; el decreto exento Nº 67, del 5 de mayo de 1999, del Ministerio de Agricultura; el decreto supremo Nº 456, del 27 de septiembre de 1968, del Ministerio de Agricultura; los artículos 2º y 3º letras l) y m) de la ley 18.755, modificada por la ley 19.283, Orgánica del Servicio Agrícola y Ganadero y,
 Considerando:
 Que la producción orgánica es un proceso productivo que, tanto en los métodos de cultivo como en la elaboración de los productos agrícolas primarios, minimiza la utilización de compuestos de síntesis química, con el propósito de obtener alimentos carentes de sustancias que pudieren afectar al organismo humano.
 Que el referido proceso abarca toda la cadena de producción, desde la habilitación de los suelos, pasando por la selección de semillas y animales, por las prácticas de manejo y laboreo para la obtención de productos primarios.
