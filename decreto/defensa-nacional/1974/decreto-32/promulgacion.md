@@ -1,0 +1,2 @@
+Refréndese, tómese razón, comuníquese, regístrese en el Departamento de Bienes Nacionales, (M.T.) Publíquese en el Diario Oficial y Boletín Oficial de la Armada.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa.- Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Ernesto Jobet Ojeda, Capitán de Navío, Subsecretario de Marina.
