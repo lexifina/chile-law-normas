@@ -1,0 +1,1 @@
+Por tanto, oido el Consejo de Estado, promúlguese i ténganse las precedentes disposiciones como parte integrante de la Constitucion Política del Estado.- Jorge Montt.- R. Barros Luco.- (Boletin, libro LXI, pájinas 291 a 293 año 1892).
