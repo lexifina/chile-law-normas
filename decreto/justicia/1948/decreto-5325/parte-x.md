@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Cuerpo de Bomberos de Puente Alto", con domicilio en dicha localidad del departamento de Santiago, y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago don Francisco Javier Hurtado, de fecha 4 de Junio de 1948.
