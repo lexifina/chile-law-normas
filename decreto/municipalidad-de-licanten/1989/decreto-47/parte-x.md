@@ -1,0 +1,2 @@
+Prorrógase los decretos alcaldicios Nº 91 del 16.08.85; 09 del 10.02.86; 13 del 28.01.87, de esta I. Municipalidad, relativos a la Ordenanza local, sobre derechos municipales, por concesiones permisos y servicios de este Municipio.
+Respecto al título IX de la Ordenanza local decreto 91 del 16.08.85, se rebaja al grupo de las viviendas sociales rurales, el 03% del presupuesto establecido contar del mes de Enero de 1989, según circular R-005, Subsecretaría de Desarrollo Regional y Administrativo.
