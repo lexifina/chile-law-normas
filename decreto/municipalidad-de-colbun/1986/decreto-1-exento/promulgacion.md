@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia de la Región del Maule, publíquese en el Diario Oficial de la República, Transcríbase a los Deptos. y Dependencias Municipales y archívese.- Fernando Cancino Alegría, Alcalde (S).- Carlos Figueroa Richards, Secretario Municipal (S).
