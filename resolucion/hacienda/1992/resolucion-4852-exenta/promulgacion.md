@@ -1,0 +1,1 @@
+- Rancagua, 09 de Septiembre de 1992.- Claudio Vio Henríquez, Director Regional.
