@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese por una sola vez en el Diario Oficial y en un Diario de circulación nacional, y hecho, archívese.- Adolfo Ballas Azócar, Alcalde.- Hernán Dussaubat Villanueva, Secretario Abogado Municipal.
