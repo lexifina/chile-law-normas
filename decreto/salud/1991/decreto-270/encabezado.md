@@ -1,0 +1,5 @@
+DEJA SIN EFECTO DECRETO N° 386, DE 1989, Y AUTORIZA CIRCULACION SIN DISCO DISTINTIVO A VEHICULO QUE INDICA Santiago, 19 de Abril de 1991.- Hoy se decretó lo que sigue:
+Núm. 270.- Visto: Lo dispuesto en el decreto ley N° 799, de 1974, modificado por el decreto con fuerza de ley N° 12-2.345, de 1979, del Ministerio del Interior; las instrucciones impartidas por la Contraloría General de la República de Chile, en su oficio N° 9.277, de 1975; las facultades, que me confiere el artículo 32, N° 8 de la Constitución Política de la República de Chile, y
+Considerando: Lo solicitado por el Director del Servicio de Salud de San Felipe - Los Andes, en su ordinario N° 711 de 1991, la necesidad de dejar sin efecto el decreto supremo N° 386, de 1989, del Ministerio de Salud, que autorizó la circulación en días y horas no hábiles deprovisto del correspondiente disco distintivo "Estatal", al vehículo asignado a la Dirección del Servicio de Salud San Felipe - Los Andes.
+Que el servicio de Salud San Felipe - Los Andes, ha procedido a adquirir un nuevo vehículo para ser asignado a la Dirección de ese Servicio,
+Decreto:
