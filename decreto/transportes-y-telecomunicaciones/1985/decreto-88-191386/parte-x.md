@@ -1,0 +1,2 @@
+Agrégase al artículo 25 del decreto supremo Nº 163 del Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial de 4 de Enero de 1985, el siguiente inciso final:
+"Las concesiones o permisos que se otorguen a asociaciones gremiales de empresarios de locomoción colectiva de pasajeros, no importan facultarlas para fijar los precios o tarifas de los servicios, materias que es de competencia de cada uno de los asociados".
