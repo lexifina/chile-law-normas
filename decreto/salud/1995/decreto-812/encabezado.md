@@ -1,0 +1,3 @@
+COMPLEMENTA PROCEDIMIENTO DE COMPENSACION DE EMISIONES PARA FUENTES ESTACIONARIAS PUNTUALES QUE INDICA
+Núm. 812.- Santiago, 27 de Enero de 1995.- Visto: Lo establecido en los artículos 9° letra c), 67, 89 letra a) y 174 y siguientes del Código Sanitario; en los artículos 4° y 6° del decreto ley N° 2.763, de 1979; en el artículo 45 letra h) de la Ley N° 19.300; y lo dispuesto en los decretos supremos N° 4 y N° 1.583, ambos de 1992, del Ministerio de Salud, respectivamente publicados en el Diario Oficial del 2 de marzo de 1992 y 26 de abril de 1993, y:
+Considerando: que es necesario complementar el mecanismo de compensación de emisiones de material particulado establecido en los decretos supremos N° 4 y N° 1.583, ambos de 1992, del Ministerio de Salud Decreto:
