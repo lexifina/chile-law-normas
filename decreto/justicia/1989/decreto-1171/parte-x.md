@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Villa Calafquén", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de julio de 1987 y 14 de abril de 1989, otorgadas ante los Notarios Públicos de Loncoche, don Walton Hugo Pinto Tocigl y de Santiago, don Raúl Ivn Perry Pefaur, respectivamente.
