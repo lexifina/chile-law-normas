@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION N° 538 EXENTA, DE 1986 Núm. 186 exenta.- Santiago, 1 de febrero de 1996.- Visto: El artículo 89 de la ley N° 18.290; los artículos 79, 80, 81 y 82 del D.S. N° 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los oficios N°s. 1064/95 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región y 68/01/94 de la I. Municipalidad de Linares.
+Resuelvo:
