@@ -1,0 +1,1 @@
+Artículo quinto: Concédese, por gracia, a cada una de las siguientes personas: Rigoberto Antonio Colipí Salazar, RUT 17.323.395-7; Norma Julia Fajardo Barraza, RUT 4.518.439-0; Elba González Osorio, RUT 1.531.455-9; Pablo Andrés Salazar Salazar, RUT 16.551.520-K; Cristián Felipe Salazar Salazar, RUT 18.657.915-1, una pensión equivalente al 50% de un ingreso mínimo mensual.
