@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Raúl Barrionuevo, Intendente Región de Atacama.- Luisa López Troncoso, Ministro I. Corte de Apelaciones.- Alberto Vidal Gaete, Secretario Comisión.- Hernán Hernández Sánchez, Contralor Regional.
