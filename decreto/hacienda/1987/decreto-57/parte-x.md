@@ -1,0 +1,3 @@
+1. Otórgase el Patrocinio del Gobierno a la Feria Internacional Marítima de Valparaíso, FIMAR 87, organizada por la Corporación de Desarrollo de la V Región, a efectuarse en el Centro de Exposiciones de Valparaíso entre los días 02 y 19 de Octubre de 1987.
+2. Habilítase como recinto ferial para el funcionamiento de la mencionada Feria el Centro de Exposiciones a que se refiere el Decreto No. 6.964, de 17 de Diciembre de 1985, de la I. Municipalidad de Valparaíso.
+3. La feria señalada gozará de las exenciones de impuestos fiscales y municipales de conformidad a lo dispuesto en la Ley No. 11.534.
