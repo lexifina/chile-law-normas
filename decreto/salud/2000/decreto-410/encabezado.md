@@ -1,0 +1,3 @@
+PONE TERMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD IQUIQUE
+Núm. 410.- Santiago, 6 de junio de 2000.- Visto: Lo solicitado a través del ord. Nº1.895 de 2000, del Director del Servicio de Salud Iquique; lo dispuesto en el artículo 75 de la ley Nº18.834; lo establecido en el art. 18º del decreto supremo Nº42 de 1986 del Ministerio de Salud, y lo señalado en el Nº108 del artículo 1 del decreto supremo Nº654 de 1994 del Ministerio del Interior, y teniendo presente las facultades que me confieren los artículos 24, 32 Nº8 y Nº12 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
