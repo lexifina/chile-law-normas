@@ -1,0 +1,8 @@
+INTERPRETA NORMAS DEL DECRETO CON FUERZA DE LEY N° 2, DE 1971, DEL MINISTERIO DE EDUCACION PUBLICA, RELATIVAS A LA COLEGIATURA DE TECNICOS UNIVERSITARIOS Núm. 2.961.- Santiago, 20 de Noviembre de 1979.- Visto: Lo dispuesto en los decretos leyes N.os 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
+Considerando:
+1.- Que el Estado garantiza, mediante normas de rango constitucional, a todas las personas, las mismas condiciones para el desarrollo y ejercicio de sus actividades profesionales y técnicas;
+2.- Que, de acuerdo con lo establecido en el decreto con fuerza de ley N° 2, de 1971, del Ministerio de Educación Pública, que aprobó la actual Ley Orgánica de la Universidad Técnica del Estado, es de competencia exclusiva de ésta, la determinación de las exigencias necesarias para la obtención de los grados y títulos que otorgue;
+3.- Que, conforme lo establece el artículo 9° del citado cuerpo legal, los títulos otorgados por la Universidad Técnica del Estado acreditan, por el solo ministerio de la ley, la idoneidad suficiente para el ejercicio de las respectivas profesiones, principio que es igualmente aplicable tratándose de los títulos otorgados por las demás universidades del Estado o reconocidas por éste, y
+4.- Que, en consecuencia, la posesión del título de técnico habilita la inscripción en los registros del respectivo Colegio Profesional, por cuyo motivo es necesario salvar por la vía interpretativa el obstáculo derivado de la aplicación del artículo 31 de la ley número 10.259, citado en la letra a) del artículo 5° de la ley N° 12.851.
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
