@@ -1,0 +1,1 @@
+Artículo Primero.- Las compañías aseguradoras tendrán el plazo de un año para clasificar sus obligaciones con asegurados en conformidad con el artículo 20 bis del decreto con fuerza de ley N° 251, de Hacienda, de 1931.
