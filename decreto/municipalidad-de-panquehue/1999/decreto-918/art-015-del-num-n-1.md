@@ -1,0 +1,2 @@
+Art. 15: Efectuada la inscripción, el Secretario Municipal notificará, dentro de los tres días siguientes, a la organización o actividad correspondiente, su inscripción o cuando corresponda el rechazo de la solicitud.
+El Secretario Municipal rechazará la solicitud de inscripción si el interesado no cumple con los requisitos establecidos en el presente Reglamento o no acompaña los documentos que señale el decreto alcaldicio que dispone abrir el Registro.
