@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar de la total tramitación del presente decreto, la renuncia presentada por don Ernesto Rivera Reyes, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Talca, y nómbrase en su reemplazo, a contar desde la misma fecha, a don Guillermo Donoso Vergara.
