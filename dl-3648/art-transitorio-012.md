@@ -1,1 +1,1 @@
-Artículo 12.- La demanda en los casos de reclamación que se funden en causales establecidas en la ley N° 16.455, deberá interponerse dentro del plazo de treinta días hábiles contados desde la fecha de terminación de los servicios.
+ARTICULO 12° La demanda en los casos de reclamación que se funden en causales establecidas en la ley 16.455, deberá interponerse dentro del plazo de treinta días hábiles contados desde la fecha de terminación de los servicios.

@@ -1,1 +1,1 @@
-Artículo 7°- Para nombrar los relatores cuyos cargos se crean en esta ley, las Cortes de apelaciones deberán considerar a los relatores de las cortes del trabajo que a la fecha de la publicación de esta ley se encuentren desempeñando en propiedad dichas funciones.
+ARTICULO 7°.- DEROGADO.-
