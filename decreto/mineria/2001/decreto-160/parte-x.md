@@ -1,0 +1,2 @@
+1º Desígnase, a contar del 1 de septiembre de 2001 por el período que resta, es decir, hasta el 19 de marzo de 2002, Director de la Corporación Nacional del Cobre de Chile-Codelco, en representación de S.E. el Presidente de la República, a don Jorge Alfonso Navarrete Martínez, RUT 4.945.741-3.
+2º El señor Navarrete Martínez deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
