@@ -1,0 +1,3 @@
+Artículo transitorio Los presupuestos para el período 1971-1972, que hayan sido aprobados a la fecha, por la respectiva asamblea y/o Servicios del Trabajo, tendrán vigencia solamente hasta el 31 de diciembre de 1971. A partir de esa fecha regirá lo dispuesto en el artículo 82° del presente reglamento.
+Entre los antecedentes necesarios para la presentación del presupuesto correspondiente al período enero-diciembre de 1972 no se requerirá la visación del balance por la Comisión Revisora de Cuentas a que se refiere el artículo 85°, letra a), de este reglamento.
+El plazo para presentar el proyecto de presupuesto a consideración de la asamblea para el período enero-diciembre de 1972, a que se refiere el artículo 82°, en su inciso 1°, será por esta única vez, de 90 días.
