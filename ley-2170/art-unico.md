@@ -1,0 +1,1 @@
+"Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de noventa mil pesos ($ 90,000) en los gastos que orijine la concurrencia de Chile a la Esposicion que tendrá lugar en Quito el 10 de agosto de 1909.
