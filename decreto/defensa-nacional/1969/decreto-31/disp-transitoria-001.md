@@ -1,0 +1,1 @@
+Artículo Unico Transitorio Para hacer uso del derecho establecido en el artículo 3° transitorio del decreto con fuerza de ley 5, el interesado deberá tener comportamiento satisfactorio y hacer uso de él dentro del plazo de 5 días, a contar desde que ha tomado conocimiento de la existencia de horas vacantes o por vacar. El uso del derecho deberá hacerse por escrito.
