@@ -1,0 +1,1 @@
+Artículo decimoséptimo.- A objeto de efectuar un control adecuado de las obras a ejecutar, el titular de la concesión deberá informar a la Superintendencia de Electricidad y Combustibles el inicio de éstas en forma previa a su ejecución, así como remitir un cronograma detallado del proyecto.

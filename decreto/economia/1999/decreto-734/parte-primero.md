@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto Atacama Limitada, Rol Unico Tributario 78.882.820-9, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Conexión Gasoducto Atacama - Minera Cerro Dominador, en la Segunda Región.
