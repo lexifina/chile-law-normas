@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Público Buscapersonas Digital 900, otorgada mediante el decreto supremo señalado en la letra e) de los vistos, a la empresa Mtel Chile S.A., RUT 96.702.910-6, con domicilio en calle Moneda Nº 970, piso 12, comuna de Santiago, Región Metropolitana.
