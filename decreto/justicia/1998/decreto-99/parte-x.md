@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Loyola", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 21 de agosto y 19 de diciembre de 1997, otorgadas ante los Notarios Públicos de Santiago, don Hernán Rodrigo Guzmán Iturra y doña Loreto Zaldívar Grass, suplente de don Patricio Zaldívar Mackenna, respectivamente.
