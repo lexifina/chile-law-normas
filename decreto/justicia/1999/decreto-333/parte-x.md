@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Divina Esperanza Sexta Región'' con domicilio en la provincia Cachapoal, Sexta Región del Libertador General Bernardo O''Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de junio de 1998 y 23 de febrero de 1999, otorgadas ante el Notario Público de Rancagua, don Renato Astrosa Sotomayor.
