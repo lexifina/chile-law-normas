@@ -1,0 +1,1 @@
+Artículo tercero.- Dispónese que el presente decreto tendrá trámite extraordinario de urgencia atendido a que tiene como objetivo agilizar la tramitación de las resoluciones indicadas en el artículo 1°.
