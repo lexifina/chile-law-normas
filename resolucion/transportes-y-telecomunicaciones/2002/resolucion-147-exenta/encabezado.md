@@ -1,0 +1,3 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CURICO
+Núm. 147 exenta.- Talca, 29 de noviembre de 2002.- Visto: El artículo 3º de la ley Nº18.696; las resoluciones Nºs 36/91 y 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, Ord. Nº354 de fecha 20.08.02; informe Nº3 de fecha 02.07.02 ambos de la 1ª Comisaría de Carabineros de Curicó y los Ord. Nº113 de fecha 21.06.02 Director de Tránsito I. Municipalidad de Curicó y Ord. Nº1.758 de fecha 22.11.02 Alcalde de la I. Municipalidad de Curicó,
+R e s u e l v o:
