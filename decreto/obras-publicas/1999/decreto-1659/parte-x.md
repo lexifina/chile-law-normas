@@ -1,0 +1,1 @@
+Por decreto MOP No. 1.659, de 24 de junio de 1999, se expropió el lote de terreno No. 479, superficie 437,0 m2, rol de avalúo 554-477, comuna de Paillaco, para la obra "Concesión Internacional Ruta 5; Tramo Temuco - Río Bueno", Décima Región y se acordó el valor de indemnización con su propietaria Dulcelina Ceballos Baeza, ascendente a la cantidad de $ 723.132.-
