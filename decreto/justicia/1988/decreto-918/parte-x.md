@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda Comunitaria Valdivia", la que también podrá usar la sigla "CORACO", con domicilio en la provincia de Valdivia, Decima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de noviembre de 1985 y 26 de abril y 08 de agosto de 1988, otorgadas ante los Notarios Públicos de Valdivia, doña Carmen Podlech Michaud, las dos primeras. y de Santiago. don Raúl Iván Perry Pefaur, la última, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Lev No. 349, de 1974, y sus modificaciones.
