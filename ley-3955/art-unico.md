@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a las hijas solteras e hijos menores del ex-intendente de Talca, don Juan S. Prado Puelma: doña Leticia, doña Lucía, doña Graciela, doña María, don Juan y don Jorje Prado Smith, el goce de una pension anual de seis mil pesos, de que disfrutarán por partes iguales, en conformidad a la lei de montepío militar, sin derecho a acrecer.
