@@ -1,0 +1,2 @@
+Artículo 2º transitorio.- El monto de ahorro para la postulación a las diferentes alternativas de postulación que establece el presente reglamento, será exigible para los llamados que se efectúen a partir del año 2003.
+En los llamados que se realicen durante el año 2002, para las diferentes alternativas de postulación serán exigibles los siguientes montos de ahorro: postulación al Título I, el equivalente a 5 Unidades de Fomento; postulación al Título II, el equivalente a 10 Unidades de Fomento; postulación al Título III, el equivalente a 3 Unidades de Fomento.
