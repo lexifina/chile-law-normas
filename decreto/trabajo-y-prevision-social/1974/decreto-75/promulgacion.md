@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército y Presidente de la Junta de Gobierno.- Mario Mac-Kay Jaraquemada, General Inspector de Carabineros, Ministro del Trabajo y Previsión Social.- Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Raúl Medel Baldeig, Subsecretario de Previsión Social.
