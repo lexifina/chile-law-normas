@@ -1,0 +1,1 @@
+Artículo único.- Declárase el territorio de la provincia de El Loa de la II Región, en Estado de Sitio, en grado de simple conmoción interior, a contar de la publicación del presente decreto ley en el Diario Oficial.
