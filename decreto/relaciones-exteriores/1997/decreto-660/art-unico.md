@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Francesa sobre Cooperación en el Ambito de la Formación de Diplomáticos, adoptado por Cambio de Notas de fecha 10 de abril de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
