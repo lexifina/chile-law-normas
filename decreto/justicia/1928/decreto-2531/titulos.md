@@ -1,5 +1,6 @@
 DE LA DIRECCION GENERAL
 DEL CONSEJO CONSULTIVO
+DE LAS CASAS DE MENORES
 DE LOS JUECES DE MENORES Y SUS ATRIBUCIONES Y DEL PROCEDIMIENTO
 Del nombramiento de los jueces y sus atribuciones
 Del procedimiento no contencioso
