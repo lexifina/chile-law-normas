@@ -1,0 +1,1 @@
+Artículo 46.- Un decreto especial determinará las normas necesarias para la mejor organización de las funciones de los contadores y pagadores de los Ministerios y Servicios Públicos y para la fijación de su dependencia.
