@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación en Materia de Turismo entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito el 25 de noviembre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
