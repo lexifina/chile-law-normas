@@ -1,0 +1,1 @@
+Artículo 4º.- Los afiliados que estuvieron disfrutando de algún préstamo cuya amortización esté pendiente al entrar en vigencia el presente reglamento, conservarán el plazo y las condiciones que se hayan fijado.
