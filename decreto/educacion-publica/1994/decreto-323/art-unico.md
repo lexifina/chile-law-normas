@@ -1,0 +1,1 @@
+Artículo único: Confírmase, a contar de la total tramitación del presente decreto, a doña Marina del Carmen Huerta Rosales, R.U.T. N° 3.680.081-K y a don Mario Sady Rossel Contreras, R.U.T. N° 4.269.980-2 como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso, quienes continuarán desempeñándose, sin solución de continuidad.
