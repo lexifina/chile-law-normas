@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, a cien pesos ($ 100) la pension mensual de montepío militar que actualmente percibe doña Clara Dávila, viuda de Sota, madre del capitan de guardias nacionales movilizadas, don Ramon Sota Dávila.
