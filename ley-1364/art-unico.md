@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los servicios prestados al pais por el teniente coronel de Ejército, don Pablo A. Silva Prado, se le considera, por gracia, como inválido relativo para los efectos de su retiro militar, con arreglo a la lei de 22 de Diciembre de 1881.
