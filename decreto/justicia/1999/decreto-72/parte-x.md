@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Misión Pentecostal ''Cristo El Salvador'''', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de octubre de 1996, 6 de agosto de 1997 y 9 de febrero de 1998, otorgadas en la Notaría Pública de Concepción, de don Jorge Condeza Vaccaro.
