@@ -1,0 +1,1 @@
+Por resolución exenta Nº 457, de 22 de cotubre de 1984, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones IV Región, se autoriza a don Hugo Hernán Tabilo Cortés, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
