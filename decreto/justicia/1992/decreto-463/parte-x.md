@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Defensa del Niño Internacional Sección Chilena", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 12 de junio de 1991 y 16 de marzo de 1992, otorgadas ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
