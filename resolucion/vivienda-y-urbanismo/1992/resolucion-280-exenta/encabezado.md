@@ -1,0 +1,7 @@
+DISPONE LLAMADO ESPECIAL A POSTULANTES MAYORES DE 65 AÑOS PARA LA ASIGNACION DE VIVIENDAS DESTINADAS A LA ATENCION DE LA ANCIANIDAD EN LA REGION DE TARAPACA.
+Núm. 280 exenta.- Iquique 29 de octubre de 1992.- Vistos:
+a) Lo dispuesto en el título VI del DS No. 62 (V. y U.) de 1984, agregado por el No. 20 del Art. único del DS No. 89 (V. y U.) de 1987, publicado en el Diario Oficial el 21.07.87 y reemplazado por el No. 8 del Art. único del DS No. 150 (V. y U.) de 1990, publicado en el Diario Oficial el 15.10.90, que reglamentó el sistema de postulación y asignación de viviendas destinadas a la Atención Especial a la Ancianidad; b) La Resolución No. 501 del 09 de Octubre de 1992, del Sr. Ministro de Vivienda y Urbanismo, en virtud del cual modifica los requisitos exigidos para postular a este sistema, excluyendo del mismo el ahorro para los efectos del cálculo del puntaje y determinar el orden de prelación entre ellos, dado que estas viviendas se entregan en comodato o en arrendamiento, según los casos;
+c) La Resolución No. 55 de 1992, y sus modificaciones de la Contraloría General de la República;
+d) El DS No. 100 (V. y U.) del 02.05.90 que designó al suscrito Secretario Regional Ministerial de Vivienda y Urbanismo de la I Región;
+e) Las facultades que me confieren el DS No. 397 (V. y U.), de 1976, Reglamento Orgánico de las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, dicto la siguiente:
+Resolución
