@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR SERVICIOS, CONCESIONES O PERMISOS
+Núm. 813.- Hualqui, 07 de Septiembre de 1992.- Vistos: El Decreto Alcaldicio No. 19 de fecha 22 de Enero de 1987; El artículo No. 43 y demás pertinentes del DL No. 3.063 de 1979 sobre Rentas Municipales; El acuerdo No. 236 de fecha 01 de Septiembre de 1992, adoptado por el Consejo de Desarrollo Comunal; La Resolución Exenta No. 630 de fecha 24 de Agosto de 1992, del Ministerio de Transportes y Telecomunicaciones, y, las facultades que me confiere la ley No. 18.695 Orgánica Constitucional de Municipalidades y sus modificaciones,
+Decreto:
