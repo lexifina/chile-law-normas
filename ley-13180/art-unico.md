@@ -1,0 +1,2 @@
+Artículo único. Declárase para todos los efectos legales y en especial para lo establecido en el artículo 44 del decreto con fuerza de ley N.o 209, de 1953, que el fallecimiento del Coronel de Sanidad de la Fuerza Aérea de Chile, don Celso Santibáñez Duarte, ocurrió a consecuencia de un acto determinado del servicio.
+El mayor gasto que significa la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
