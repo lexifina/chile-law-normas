@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO EN LOS TERMINOS QUE SEÑALA
+Santiago, 15 de septiembre de 2004.- Hoy se decretó lo que dice:
+Núm. 1.495 exento.- Visto: El oficio ordinario Nº 2.236, de 13 de septiembre de 2004, del señor Intendente de la Región del Bío Bío; lo dispuesto en el Artículo 1º y 3º del decreto ley Nº 799, de 1974 y sus modificaciones, del Ministerio del Interior; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº 26 de abril de 2003, de Hacienda e Interior y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que, atendidas las múltiples y variadas funciones y programas de trabajo que realiza el señor Intendente del Bío Bío, tanto en terrenos urbanos como especialmente rurales de la jurisdicción regional de la citada Intendencia, como fuera de ella, las que habitualmente se extienden a días y horas inhábiles, hace necesario que dicha autoridad cuente con un vehículo de reemplazo al actualmente asignado,
+D e c r e t o:
