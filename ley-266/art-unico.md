@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que la familia de don Timoleon Lorca, muerto al servicio del pais, está comprendida en las leyes de 22 de Diciembre de 1881 i de 9 de Enero de 1892, considerándose a don Timoleon Lorca como capitan de Ejército muerto en accion de guerra.
