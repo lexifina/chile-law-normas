@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE TALCA
+Santiago, 04 de Febrero de 1985.- Hoy se decretó lo siguiente:
+Núm. 17.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391, y 12, letra i), del DL N° 1.305, de 1976; los artículos 44, 45 y 46 del DS N° 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio N° 858, de 17 de Octubre de 1984, de la I. Municipalidad de Talca; la resolución exenta N° 352, de 20 de Diciembre de 1984, del Sr. Intendente de la VII Región del Maule; el ordinario N° 611, de 27 de Diciembre de 1984, de la Secretaria Ministerial de Vivienda y Urbanismo VII Región del Maule; el ordinario N° 23, de 21 de Enero de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás, antecedentes que se acompañan,
+Decreto:
