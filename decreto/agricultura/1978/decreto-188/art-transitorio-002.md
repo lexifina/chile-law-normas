@@ -1,0 +1,1 @@
+Artículo 2°.- Las actuales inscripciones en el Registro de Estaciones Experimentales que lleva el Servicio Agrícola y Ganadero mantendrán su vigencia para todos los efectos del decreto ley N° 1.764, de 1977, y del presente reglamento.

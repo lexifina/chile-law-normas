@@ -1,0 +1,3 @@
+Artículo 7°.- Las resoluciones que deban dictarse de conformidad a lo dispuesto en el artículo 84°, inciso primero, deberán ser expedidas por el Director Ejecutivo del Servicio Agrícola y Ganadero dentro del plazo de sesenta días, contado desde la publicación de este reglamento en el Diario Oficial.
+El mismo Servicio deberá dentro del plazo de treinta días, contado desde igual fecha, establecer las listas de especies que serán consideradas como malezas prohibidas.
+No obstante, el Ministerio de Agricultura o el Director Ejecutivo del Servicio Agrícola y Ganadero podrán, transcurridos los mencionados plazos, modificar o complementar las resoluciones o circulares que se hubieren emitido.
