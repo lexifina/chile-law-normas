@@ -1,0 +1,1 @@
+Artículo segundo.- La presente Resolución se publicará en el Diario Oficial, por cargo del Instituto Nacional de Normalización. El texto íntegro de la norma será publicado en documentos oficiales del mencionado instituto.
