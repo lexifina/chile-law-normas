@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese a la I. Municipalidad de Puente Alto y publíquese.- Luis Pareto González, Intendente Regional, Presidente del COREDE Metropolitano.- Iván Páez Verdugo, secretario ejecutivo, Consejo Regional de Desarrollo Región Metropolitana.
