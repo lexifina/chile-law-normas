@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL PROYECTO DE LEY QUE CREA EL FONDO DE ESTABILIZACION DE PRECIOS DEL PETROLEO
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputados envió el proyecto de ley enunciado en el rubro a fin de que este Tribunal ejerciera el control de la constitucionalidad del inciso sexto del artículo 2°, y que por sentencia de 11 de enero de 1991, declaró que es constitucional.- Rafael Larraín Cruz, Secretario.
