@@ -1,0 +1,3 @@
+RECTIFICA DECRETO Nº 134, DE 2002, QUE FIJA PRECIOS DE NUDO PARA SUMINISTROS DE ELECTRICIDAD QUE INDICA
+Núm. 221.- Santiago, 29 de agosto de 2002.- Visto: Lo dispuesto en el artículo 103º del DFL Nº 1, de 1982, del Ministerio de Minería, el artículo Nº 290º del DS Nº 327 de 1997, del Ministerio de Minería, los decretos Nº 134 y 180 del Ministerio de Economía, Fomento y Reconstrucción, que "fija precios de nudo para suministros de electricidad que se indica", publicados en el Diario Oficial de fecha 30 de abril de 2002 y 9 de julio de 2002, respectivamente, lo establecido en la ley 10.336 y lo informado por la Comisión Nacional de Energía, en su oficio ord. CNE Nº 0942, de fecha 28 de agosto de 2002,
+D e c r e t o:
