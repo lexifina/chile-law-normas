@@ -1,0 +1,1 @@
+Artículo 6º: La Subsecretaría velará por que los indicadores publicados sean ajustados a la realidad, pudiendo implementar una plataforma de muestreo y medición de cada uno de los ISPs, y publicar dichos resultados. Los ISPs deberán otorgar a la Subsecretaría todas las facilidades necesarias para la realización de estas funciones.
