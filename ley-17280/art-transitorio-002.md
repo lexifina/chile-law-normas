@@ -1,0 +1,2 @@
+Artículo 2°- Facúltase al Banco del Estado de Chile y al Instituto de Desarrollo Agropecuario para condonar los valores adeudados por campesinos indígenas al 1° de Enero de 1969, que correspondan a créditos que no hayan podido pagar por haber sufrido una considerable disminución de los rendimientos agrícolas normales.
+Además, estas instituciones podrán otorgar nuevos créditos a los campesinos que se encuentren en la situación indicada.
