@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION DEL PLAN REGULADOR COMUNAL DE QUILPUEY DE LA ORDENANZA LOCAL RESPECTIVA
+Santiago, 23 de Abril de 1979.- Hoy se decretó lo que sigue:
+Núm. 188.- Visto: lo dispuesto en los artículos 2º y 9º de la ley Nº 16.391, y 12º letra i), del decreto ley Nº 1.305, de 1976; artículos 44º, 45º y 46º del decreto supremo Nº 458 (V. y U.), de 1975; Ley General de Urbanismo y Construcciones; artículo 550º, de la Ordenanza General de Construcciones y Urbanización, modificado por el D.S. Nº 562 (V. y U.), de 1974; decreto alcaldicio Nº 488, de 26 de Octubre de 1978, de la I. Municipalidad de Quilpué; oficio ordinario Nº 66, de 2 de Marzo de 1979, del Jefe del Departamento de Desarrollo urbano e Infraestructura de la Secretaría Ministerial de Vivienda y Urbanismo V Región, y demás antecedentes acompañados,
+Decreto:
