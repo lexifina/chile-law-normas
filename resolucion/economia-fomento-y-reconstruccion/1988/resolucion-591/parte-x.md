@@ -1,1 +1,0 @@
-Por resolución No. 591, de 15 de Junio de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía Fomento y Reconstrucción, se modifica el numeral 2 de la resolución No. 226, de 03 de marzo de 1988, en el siguiente sentido: Donde dice "un área de 10.000 m2 de fondo de río", debe decir "un área de 100.000 m2 de fondo de río".
