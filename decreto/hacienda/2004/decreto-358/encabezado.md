@@ -1,0 +1,3 @@
+NOMBRA DIRECTOR DE LA UNIDAD DE ANALISIS FINANCIERO (UAF) A VICTOR ANDRES OSSA FRUGONE
+Núm. 358.- Santiago, 16 de abril de 2004.- Vistos: La ley Nº 19.913; los artículos 4º, 7º letra c) y 14 inciso segundo, de la ley 18.834, que aprueba el Estatuto Administrativo; los artículos 24 y 32 Nº 12, de la Constitución Política de la República de Chile; el inciso segundo del artículo 40 del decreto con fuerza de ley Nº 1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y, la resolución Nº 520, de la Contraloría General de la República, de 1996; y los antecedentes adjuntos, dicto el siguiente:
+D e c r e t o:
