@@ -18,4 +18,7 @@ Ingreso: Marga Marga-Maturana-Victoria-Williamson-Av.
 Valparaíso-Manuel Montt-Ruta 62 Ch.
 Egreso : Ruta 62 Ch-Manuel Montt-Av. Valparaíso-
 Maturana-Marga Marga.
-5º.- La presente resolución comenzará a regir transcurridos 7 días desde la fecha de su publicación en el Diario Oficial.
+5º Fíjanse al interior de la zona urbana de la comuna de Villa Alemana los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural para ingresar o salir del recinto ubicado en calle Marga Marga Nº 1540, Villa Alemana:
+Ingreso: Marga Marga (Límite Comunal) - Maturana - Av. Valparaíso - San Enrique - Santa Margarita - Lourdes - Marga Marga Nº 1540.
+Salida: Marga Marga Nº 1540 - Lourdes - Santa Margarita - San Enrique - Av. Valparaíso - Maturana - Marga Marga (Límite Comunal).
+6º.- La presente resolución comenzará a regir transcurridos 7 días desde la fecha de su publicación en el Diario Oficial.
