@@ -1,0 +1,1 @@
+Artículo único: Fíjase un plazo especial de vigencia para cédulas de identidad que hayan caducado entre el 1 de enero de 1994 y el 2 de junio de 1996, ambas fechas inclusive. Este plazo regirá a partir de la publicación del presente decreto y hasta el 31 de diciembre de 1997.
