@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} ART. 1.º Los empleados que por razon de sueldos, gratificaciones o premios, perciban actualmente una renta superior a la del sueldo que le concede esta lei, continuarán gozando de su renta actual.
