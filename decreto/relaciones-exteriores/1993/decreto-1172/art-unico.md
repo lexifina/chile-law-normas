@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo entre los Gobiernos de la República de Chile y de la República Federativa de Brasil, concertado por Cambio de Notas de fecha 10 de octubre de 1980, por el cual se modifica el Convenio sobre Transporte Marítimo suscrito el 25 de abril de 1974; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
