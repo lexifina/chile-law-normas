@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hermandad de la Costa Nao de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 7 de agosto de 1996 y 3 de abril de 1997, ambas otorgadas ante el Notario Público de Valdivia, don Rafael Tejeda Naranjo.
