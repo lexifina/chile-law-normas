@@ -1,0 +1,4 @@
+MODIFICA EL REGLAMENTO DE TELECOMUNICACIONES AERONAUTICAS "DAR-10" Y EL REGLAMENTO AERONAUTICO DE SERVICIO DE BUSQUEDA Y SALVAMENTO "SAR" (DAR-12)
+Núm. 223.- Santiago, 5 de diciembre de 2002.- Vistos: lo propuesto por la Dirección General de Aeronáutica Civil en conformidad al artículo 3º letra t) de la ley 16.752; la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República y el artículo 37 del Convenio de Aviación Civil Internacional.
+Considerando: que resulta necesario mantener una adecuada concordancia y armonía entre los diversos textos reglamentarios vigentes en el país en materia aeronáutica, como también es necesario actualizar el contenido de dichos textos, de acuerdo a las Normas y Métodos Recomendados Internacionalmente por la Organización de Aviación Civil Internacional.
+D e c r e t o:
