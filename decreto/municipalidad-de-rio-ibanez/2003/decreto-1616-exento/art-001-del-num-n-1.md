@@ -1,0 +1,1 @@
+Artículo 1º.- La presente Ordenanza tiene por objeto regular el monto y cobro de los derechos municipales y multas que deben pagar las personas naturales o jurídicas, sean de derecho público o privado por concepto de infracciones a la presente normativa, y por las concesiones, permisos o servicios que obtengan de la Municipalidad de Río Ibáñez.
