@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio sobre Cooperación Financiera para el Proyecto Rehabilitación de Hospitales II, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania el 21 de octubre de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
