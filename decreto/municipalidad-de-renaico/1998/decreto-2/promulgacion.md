@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, transcríbase a los diferentes Departamentos Municipales y archívese.- Santiago Morales Velásquez, Alcalde.- Carlos Aguirre Pineda, Secretario Municipal (S).
