@@ -1,0 +1,5 @@
+Artículo 3º.- Las organizaciones de segundo nivel, esto es, federaciones y confederaciones, podrán presentar sus nominaciones a una o a ambas categorías, señaladas en el artículo 1. Dichas nominaciones, así como el apoyo de aquellas que las respalden, serán considerados siempre que cumplan con los siguientes requisitos:
+a) Que cumplan con los requisitos previstos entre las letras b) y c) del artículo anterior;
+b) Que acompañen certificado de la autoridad competente en que se señale el listado de organizaciones afiliadas a la organización de segundo nivel a diciembre del año 2000 y;
+c) Que acompañen certificado de la autoridad competente en que conste el número de los individuos afiliados a cada una de las organizaciones de base que la componen a diciembre del año 2000 y la directiva vigente a la fecha de la postulación;
+d) Que una o más de las organizaciones de base afiliadas a las de segundo nivel tenga domicilio en la región o regiones que comprenda el respectivo Consejo Zonal de Pesca, considerándose el número de individuos afiliados a aquéllas (las de base) para los efectos previstos en el artículo 5º.
