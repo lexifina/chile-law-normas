@@ -1,0 +1,1 @@
+Art. 1.- Se prohíbe la construcción de toda clase de accesos a los caminos públicos que se señalan en los siguientes artículos, en zonas urbanas e interurbanas, sin la autorización expresa de la Dirección de Vialidad, la que se otorgará en las condiciones que se expresan en los artículos siguientes.
