@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a doña Rosario de Matta, madre política de don Manuel A. Matta, i a sus tres hermanas solteras, una pension de tres mil pesos anuales, que gozarán en conformidad a la lei de montepío militar.
