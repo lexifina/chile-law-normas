@@ -1,0 +1,1 @@
+Artículo tercero.- El reglamento Orgánico y Funcional a que se refiere la presente ley, deberá dictarse por el Rector de la Universidad de Chile dentro del plazo de doce meses contados desde la publicación de la misma.
