@@ -1,0 +1,1 @@
+Artículo Séptimo: La Comisión dictará su propio reglamento interno para regular su funcionamiento, correspondiendo prestar a las autoridades y directivos de los órganos de la Administración del Estado, dentro del ámbito de sus respectivas competencias, toda la colaboración que ésta les solicite.

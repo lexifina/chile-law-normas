@@ -1,0 +1,2 @@
+Artículo Tercero: La Comisión se reunirá a lo menos una vez al mes en la fecha que al efecto determine su Presidente. Sin perjuicio de lo anterior, podrá reunirse extraordinariamente cada vez que sea necesario.
+La Comisión podrá constituir Subcomisiones formadas a lo menos por 3 integrantes para tratar materias específicas, pudiendo el Presidente, el Intendente, o sus respectivos reemplazantes, y el Secretario Ejecutivo participar por derecho propio en todas las subcomisiones que se establezcan.

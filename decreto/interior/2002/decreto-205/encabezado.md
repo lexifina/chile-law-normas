@@ -1,0 +1,10 @@
+CREA COMISION ASESORA PRESIDENCIAL PARA EL DESARROLLO DE LA CIUDAD DE VALPARAISO
+Santiago, 28 de marzo de 2002.- Hoy se decretó lo que sigue.
+Núm. 205.- Considerando:
+Los diversos problemas de carácter económico y social que afectan a los habitantes de la ciudad de Valparaíso;
+La necesidad de implementar planes, programas y proyectos orientados a fomentar el máximo desarrollo y aprovechamiento de las potencialidades de Valparaíso como ciudad portuaria, centro cultural, artístico, universitario y sede de empresas vinculadas a la tecnología informática, todo ello en conjunto con su postulación ante organismos internacionales para su reconocimiento como ciudad patrimonio de la humanidad;
+La conveniencia de dinamizar, desarrollar, mejorar y embellecer la ciudad de Valparaíso, promoviendo y haciendo atractiva la radicación en su territorio tanto de nuevos habitantes como de inversiones, instalaciones de nuevas industrias productivas y de servicios, sin perjuicio de fortalecer el turismo, la cultura y la actividad universitaria regional;
+La urgencia de aplicar medidas concretas para la ejecución coordinada de proyectos vinculados a las actividades antes señaladas;
+El deber del Estado de promover la integración armónica de todos los sectores de la población y asegurar su participación en la vida nacional con igualdad de oportunidades, y
+Visto: Lo dispuesto en los artículos 32 Nº 8 y 33 de la Constitución Política de la República de Chile; en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido fue fijado por el DFL. Nº 1/19.653, de 13 de diciembre de 2000, del Ministerio Secretaría General de la Presidencia, publicado en el D.O. de 17 de noviembre de 2001; en la ley Nº 18.359, que creó el cargo de Subsecretario de Desarrollo Regional y Administrativo; en la ley Nº 19.175, Orgánica Constitucional de Gobierno y Administración Regional, cuyo texto refundido fue fijado por el DFL. Nº 291, de Interior, de 1993.
+D e c r e t o:
