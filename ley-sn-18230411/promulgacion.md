@@ -1,0 +1,1 @@
+Fecha ut pra.- Juan Egaña, Plenipotenciario por Santiago.- Manuel Novoa, Plenipotenciario de Concepcion.- Manuel Antonio González, Plenipotenciario por Coquimbo.-(Boletín, libro año 1823, pájinas 21 a 30).
