@@ -1,0 +1,1 @@
+Artículo tercero.- A los funcionarios que actualmente estén sirviendo las jefaturas del organismo y unidades mencionadas en el numeral 4), letra b) del artículo 1º de esta ley, no les serán exigibles los requisitos ahí establecidos para los efectos de continuar desempeñando dichas jefaturas.
