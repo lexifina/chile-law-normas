@@ -1,0 +1,1 @@
+ARTÍCULO 10°.- Las exigencias respecto de obras de urbanización al interior de un predio serán las que se establece en el artículo 2.2.4. de la Ordenanza General de Urbanismo y Construcciones, sin perjuicio de lo señalado en el artículo 2.2.1 de la misma ordenanza respecto de los casos en que el propietario debe pagar el valor de las obras de pavimentación frente a su predio.
