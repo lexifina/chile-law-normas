@@ -1,0 +1,3 @@
+Modifícase las concesiones de Servicio Intermedio de Telecomunicaciones, señaladas en la letra d) de los Vistos y sus modificaciones a la empresa Telefónica del Sur Carrier S.A., RUT Nº 96.674.330-1, en el sentido que su nuevo titular es la empresa Telefónica del Sur Net S.A., RUT Nº 96.908.430-9, ambas sociedades con domicilio en San Carlos Nº 107, Comuna de Valdivia, X Región.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
