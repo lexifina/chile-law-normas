@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mauricio Braun", con domicilio en la ciudad de Punta Arenas, provincia de Magallanes, Duodécima Región de Magallanes y de la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que dan testimonio las escrituras públicas de fechas 9 de Julio de 1979 y 30 de Mayo de 1980, otorgadas ante los notarios públicos de Magallanes don Pablo Uribe Sepúlveda y de Santiago don José Valdivieso Muñoz, respectivamente.
+3.- La fundación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
