@@ -1,0 +1,2 @@
+Artículo primero: Incorpórase a continuación del N° 105, de la enumeración del Artículo 1° del Decreto Supremo N° 654, del Ministerio del Interior, de 1994, publicado en el Diario Oficial de 19 de Mayo del año en curso, modificado por el Decreto Supremo N° 720, del mismo Ministerio y año, publicado en el Diario Oficial de 3 de Junio de 1994, el siguiente N° 106, pasando el actual N° 106 a ser N° 107.
+106.- Nombramiento de Intendentes Regionales y de Gobernadores Provinciales en calidad de Suplentes.
