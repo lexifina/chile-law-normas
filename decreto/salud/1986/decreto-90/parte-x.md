@@ -1,0 +1,1 @@
+Modifícase el decreto supremo No. 263, de 29 de agosto de 1985, del Ministerio de Salud, que aprueba el Reglamento de Sanidad Marítima, Aérea y de las Fronteras, en el sentido de sustituir en el artículo 59, el guarismo "56" por "57".
