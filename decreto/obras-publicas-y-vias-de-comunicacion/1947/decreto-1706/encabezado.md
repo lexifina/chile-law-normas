@@ -1,0 +1,3 @@
+COMPLEMENTA EL REGLAMENTO DE LEY DE CAMINOS
+Núm. 1,706.- Santiago, 19 de Junio de 1947.- Vistos los oficios de la Dirección General de Obras Públicas N.ºs 5,185, de 4 de Diciembre de 1946; 361, de 29 de Enero de 1947; los decretos de este Ministerio N.º 2,190, de 21 de Agosto de 1930, que reglamentó la Ley de Caminos N.º 4,851, de 11 de Marzo del mismo año, y N.º 635, de 6 de Marzo de 1947; los reparos hechos por la Contraloría General de la República en oficio N.º 15,907, de 19 de Abril de 1947, y lo informado por la Dirección General de Obras Públicas en oficio N.º 2,534, de 2 de Junio actual,
+Decreto:
