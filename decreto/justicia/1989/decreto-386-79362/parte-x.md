@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Nacional de Tiro al Blanco Número Ciento Noventa Carabineros de Chile de Santiago", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de julio de 1987, 26 de agosto de 1988 (dos) y 13 de marzo de 1989, otorgadas ante los Notarios Públicos de Santiago, don Gastón Santibáñez Soto, la primera, don Aliro Veloso Muñoz, la segunda y tercera, y de Puerto Montt, don Edward Langlois Danks, la última.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
