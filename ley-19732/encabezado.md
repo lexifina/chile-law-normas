@@ -1,0 +1,3 @@
+SUPRIME LAS COTIZACIONES DISPUESTAS POR EL ARTICULO 2º DE LA LEY Nº 18.754, EFECTUADAS POR LOS PENSIONADOS DE LAS ENTIDADES PREVISIONALES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente.
+Proyecto de ley:
