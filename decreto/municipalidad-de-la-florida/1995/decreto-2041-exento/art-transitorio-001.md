@@ -1,0 +1,1 @@
+Artículo transitorio.- Para los efectos de la aplicación del inciso final del artículo 11° de la presente ordenanza durante el año 1995, la Dirección de Administración y Finanzas remitirá los boletines de cobro hasta el 31 de agosto de 1995, y los interesados en acogerse a las exenciones que contempla dicha norma, deberán solicitarlo hasta el 22 de septiembre de 1995.
