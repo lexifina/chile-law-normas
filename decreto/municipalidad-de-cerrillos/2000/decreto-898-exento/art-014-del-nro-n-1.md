@@ -1,0 +1,1 @@
+Artículo 14º.- La venta de alcohol a menores de edad por cualquier establecimiento comercial que cuente con la respectiva patente de alcoholes, será sancionada por el Alcalde con la caducidad de dicha patente.
