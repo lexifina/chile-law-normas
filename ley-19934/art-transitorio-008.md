@@ -1,0 +1,1 @@
+Artículo 8º.- Los afiliados que al momento de la entrada en vigor de la presente ley tengan 55 años o más de edad, en el caso de los hombres y 50 años o más en el caso de las mujeres, podrán pensionarse anticipadamente de acuerdo a los requisitos que establecían los artículos 63 y 68 del decreto ley Nº 3.500, de 1980, antes de las modificaciones introducidas por la presente ley.
