@@ -1,0 +1,1 @@
+Artículo único: Suspéndase, sólo por el presente año, la veda biológica del recurso Huepo (Ensis macha) establecida por decreto exento Nº 461, de 1998, citado en visto, hasta el 15 de noviembre de 1998, respecto del área marítima comprendida entre la VIII y XI Regiones.
