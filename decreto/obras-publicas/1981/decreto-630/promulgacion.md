@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Torres Rojas, Brigadier General, Ministro de Obras Públicas.- Rolando Ramos Muñoz, General de Brigada, Ministro de Economía.- Enrique Morel Seguel, Ministro de Hacienda subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Nidia Grossi Guaita, Secretario General.
