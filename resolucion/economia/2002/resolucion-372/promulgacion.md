@@ -1,0 +1,1 @@
+Valparaíso, 8 de febrero de 2002.- Edith Saa Collantes, Subsecretaria de Pesca (S).
