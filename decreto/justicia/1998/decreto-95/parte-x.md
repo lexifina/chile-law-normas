@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Orientación para la Educación de la Sexualidad", que podrá usar también el nombre de "O.N.G.C.O.E.S.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 4267, con fecha 13 de agosto de 1997, otorgada ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
