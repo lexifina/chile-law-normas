@@ -1,0 +1,1 @@
+Artículo 26º. El contratista sólo podrá subcontratar parte de las actividades del contrato con autorización expresa del Municipio, y hasta un máximo de un 50% del valor del contrato, salvo que las Bases Especiales fijen un porcentaje menor manteniéndose su responsabilidad respecto de todas las obligaciones contraídas, tanto con el Municipio como con terceros.

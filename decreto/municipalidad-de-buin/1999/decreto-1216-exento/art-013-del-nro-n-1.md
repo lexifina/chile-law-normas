@@ -1,0 +1,1 @@
+Artículo 13º. Las bases de licitación, no podrán modificarse, bajo ninguna circunstancia, después del llamado, sin perjuicio de las aclaraciones. Las ofertas, no podrán modificarse después de su presentación en el acto de apertura de las propuestas.

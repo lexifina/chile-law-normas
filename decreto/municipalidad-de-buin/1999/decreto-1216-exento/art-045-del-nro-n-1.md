@@ -1,0 +1,1 @@
+Artículo 45º. Una vez terminadas las actividades, el contratista solicitará por escrito al Director o Jefe respectivo, la recepción del objeto contratado. Este último verificará el fiel cumplimiento del contrato y normas pertinentes, dejando constancia de ello en un acta que se extenderá al efecto, la que remitirá a aquél, y en Libro de Obras o de Actividades, según corresponda.

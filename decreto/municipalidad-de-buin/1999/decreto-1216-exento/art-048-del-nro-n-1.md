@@ -1,0 +1,1 @@
+Artículo 48º. Cuando el contrato se liquida anticipadamente, la Municipalidad evaluará el monto y calidad de las obras ejecutadas, estudios realizados, servicios prestados o bienes entregados hasta ese momento, dejándose constancia de ello en un acta, la que se remitirá al contratista para su conocimiento y fines consiguientes.

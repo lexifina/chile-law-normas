@@ -1,0 +1,3 @@
+Artículo 38º. Los pagos se realizarán contra presentación de ''Factura'' o ''Boleta'', según corresponda, previa presentación del Estado de Pago por obra o estudio o servicio efectivamente realizado y contratado y aceptado por la Inspección Técnica, de acuerdo con los montos y oportunidad de pago indicados en las Bases de licitación.
+Los estados de pago deberán cursarse, aprobándose o rechazándose, en el curso de los 10 días hábiles posteriores a la presentación oficial por parte del contratista.
+Los estados de pago deberán llevar la firma del Inspector Técnico, de su Jefe, del Contratista y del Director o Jefe Municipal correspondiente, en su caso, quien dejará constancia de la fecha con que se aprueba el estado de pago, la que no podrá exceder el plazo antes indicado.

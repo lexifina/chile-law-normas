@@ -1,0 +1,1 @@
+Artículo 79º. El encargado de la Bodega o responsable de esa función deberá resguardar los bienes que se encuentren en dicha dependencia, debiendo llevar todos los registros y estadísticas que hagan posible conocer en forma permanente la existencia de los diversos elementos, tanto de stock, como de aquellos.

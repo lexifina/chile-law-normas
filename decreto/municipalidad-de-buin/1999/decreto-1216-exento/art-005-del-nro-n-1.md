@@ -1,0 +1,1 @@
+Artículo 5º. El llamado a licitación pública se hará en el mismo decreto alcaldicio a que se refiere el artículo anterior, una vez que se haya verificado la disponibilidad presupuestaria por la Dirección de Administración y Finanzas, y el objetivo del proyecto por la Secretaría Comunal de Planificación.

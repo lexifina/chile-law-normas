@@ -1,0 +1,1 @@
+Artículo 55º. Los decretos alcaldicios o resoluciones de adjudicación de una propuesta y todos sus antecedentes, deberán cumplir con la exigencia de ser enviados a toma de conocimiento por la Contraloría General, o Regional, en su caso, de la República, y copia de éstos a la Dirección o Unidad de Control de la Municipalidad o a aquella que cumpla tal función.
