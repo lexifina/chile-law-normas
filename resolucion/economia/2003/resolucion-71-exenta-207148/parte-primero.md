@@ -12,9 +12,10 @@ III. DEFINICIONES
 4. Alimento medicado: Aquel alimento que además contiene productos farmacéuticos que le permiten prevenir o curar enfermedades.
 III. PROCEDIMIENTOS
 1. Cada centro de cultivo deberá mantener un Manual de Calidad y Manejo del Alimento, el cual deberá incluir, al menos, el manejo del alimento, en particular el medicado, su forma de almacenaje, registros, responsables, procedimientos de monitoreo, verificación y acciones correctivas, y capacitación del personal. Deberá estar claramente definida la persona que será responsable de la correcta aplicación de los contenidos de este Manual.
-2. El centro deberá llevar un registro con las especificaciones del alimento medicado recibido, que al menos consigne el principio activo, la concentración, las empresas farmacéuticas proveedoras, las plantas elaboradoras del alimento, y las fechas de elaboración y recepción.
-3. Los alimentos medicados sólo podrán contener elementos terapéuticos, cuya comercialización como producto farmacéutico de uso veterinario, esté autorizado en el país.
-4. El uso de alimento medicado en un centro de cultivo deberá estar respaldado por prescripción médico veterinaria extendida de conformidad a la ley.
+2. El uso de alimento medicado en un centro de cultivo deberá estar respaldado por prescripción médico veterinaria extendida de conformidad a la ley.
+3. La empresa deberá llevar un registro que contenga la información del tratamiento que se especifica en el Anexo 1 del Programa Sanitario General del Manejo de Enfermedades.
+En el caso de tratamientos con antibióticos en fase de agua dulce y de todo tratamiento en fase de cultivo en mar, deberá, además, remitirse esa misma información al Servicio, por escrito o por medios electrónicos, dentro de los primeros 5 días hábiles del mes siguiente al de término del tratamiento.
+4. Los alimentos medicados sólo podrán contener elementos terapéuticos cuya comercialización como producto farmacéutico de uso veterinario esté autorizada en el país.
 5. Las jaulas, estanques o cualquier unidad de cultivo en la cual se esté efectuando un tratamiento con alimento medicado deberán estar claramente identificadas durante el período durante el cual este procedimiento se lleve a cabo.
 6. Las bolsas de alimentos deberán estar claramente diferenciadas entre aquellas que contienen antimicrobianos, otros medicamentos y aquellos no medicados, requiriendo se indique claramente el principio activo utilizado y su concentración.
 7. Previo a su distribución a los peces, todo alimento que salga de la bodega debe ser manejado de manera tal que evite la confusión de alimento medicado con el no medicado, así como el errado tratamiento de jaulas o estanques.
