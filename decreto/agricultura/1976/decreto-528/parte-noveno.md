@@ -1,1 +1,0 @@
-Noveno: Las infracciones al presente reglamento serán sancionadas por el Servicio Agrícola y Ganadero con multa de hasta diez sueldos vitales anuales pudiendo además disponer el comiso de las especies capturadas y de los elementos empleados para ese efecto, conforme lo dispone la Ley de Pesca y sus modificaciones.
