@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a don Francisco Sayago Moreno, actual administrador de la III Zona de los Ferrocarriles del Estado, el derecho a jubilar con goce de una pension anual de veinte mil pesos, equivalente al sueldo íntegro de que disfruta actualmente en el desempeño de su empleo."
