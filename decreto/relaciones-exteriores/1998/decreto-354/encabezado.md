@@ -1,4 +1,5 @@
-CONCEDE PRERROGATIVAS Y FACILIDADES A ASSOCIATED UNIVERSITIES INC.
+CONCEDE PRERROGATIVAS Y FACILIDADES A ASSOCIATED
+UNIVERSITIES INC.
 Núm. 354.- Santiago, 10 de marzo de 1998.- Vistos: Lo dispuesto en la Constitución Política de la República, artículos 24 y 32 Nº 8.
 La ley Nº 15.172, artículo único, inciso tercero, cuyo texto vigente se encuentra fijado por la ley Nº 17.318, artículo 48.
 El decreto con fuerza de ley Nº 161, del año 1978, del Ministerio de Relaciones Exteriores.
