@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº15.260 de 29 de diciembre de 2004, se ha modificado y complementado la resolución exenta de Educación Nº5.715 de 2001, que aprobó planes y programas especiales de estudio para 1º a 4º año de Enseñanza Media a la Corporación Iglesia Adventista del Séptimo Día.
