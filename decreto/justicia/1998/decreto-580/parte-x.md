@@ -1,0 +1,2 @@
+1.- Créase en San Fernando el cargo de Archivero Judicial, para el Servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras de esa ciudad.
+2.- Fusiónase el cargo de Archivero Judicial que se crea por el Nº 1 anterior, con el de Conservador de San Fernando, creado mediante Decreto Nº 1.232, de 24 de noviembre de 1982, del Ministerio de Justicia, servido actualmente por don Efrén Araya Adam.
