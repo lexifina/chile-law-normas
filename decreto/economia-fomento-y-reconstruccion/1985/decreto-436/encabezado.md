@@ -1,0 +1,7 @@
+ESTABLECE MEDIDA DE REGULACION PARA LA PESQUERIA PELAGICA EN LAS ZONAS QUE INDICA
+Núm. 436.- Santiago, 1 de Diciembre de 1985.- Visto: Lo solicitado por la Subsecretaría de Pesca; lo dispuesto en el DFL. 34, de 1931 que legisla sobre la industria pesquera y sus derivados, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL 5, de 1983; en el artículo 32 N° 8 de la Constitución Política del Estado, y
+Considerando: La conveniencia de preservar los recursos de la pesquería pelágica multiespecífica de las regiones I, II y VIII que generan relevantes beneficios sociales y económicos.
+Que la situación actual de la pesquería pelágica de las regiones mencionadas presenta una tendencia creciente de la flota y un alto nivel de capturas, Que el esfuerzo sobre los recursos pelágicos es esencialmente multiespecífico para aquellas especies como sardina, jurel, caballa y anchoveta, las que no están segregadas, espacial ni temporalmente, dentro del área de la pesquería,
+La existencia de una deseconomía, producto de externalidades negativas en la fase extractiva de estos recursos lo que impide una mayor contribución a la economía nacional.
+Que por otra parte, los probables efectos de mediano y largo plazo del fenómeno "El Niño" pueden llevar a la pesquería pelágica a una situación de inestabilidad, en ausencia de medidas de regulación oportunas, Que, en consecuencia, es preciso establecer una veda de carácter extraordinario,
+Decreto:
