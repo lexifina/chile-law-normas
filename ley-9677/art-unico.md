@@ -1,0 +1,1 @@
+Artículo único. Otórgase un nuevo plazo de cinco años para la vigencia del artículo 1.o de la ley N.o 4,972 y de la ley N.o 5,029, a contar desde el vencimiento de la ley N.o 8,133, respecto de aquellas obligaciones cuya responsabilidad no hubiere asumido la Caja Autónoma de Amortización de la Deuda Pública.
