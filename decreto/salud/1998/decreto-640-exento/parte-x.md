@@ -1,0 +1,1 @@
+1º.- Desígnese al Dr. Jorge Morales Barría, Rut. Nº 3.904.808-6, como miembro de la Comisión Nacional de Trasplante de Organos, en representación de las sociedades o corporaciones científicas relacionadas con trasplante de órganos, cargo en que se desempeñará ad honorem, por el período de cuatro años a partir de la publicación del presente decreto.
