@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Kaor'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de noviembre de 1997, 14 de enero y 12 de mayo de 1999, otorgadas ante los Notarios Públicos de Santiago, doña Laura Andrea Galecio Pesse, la primera y la segunda, y don Juan Pablo Urzúa Ortiz de Rozas, suplente de don Jaime Morandé Orrego, la última, respectivamente.
