@@ -1,6 +1,6 @@
 # Resolución 73 de 1991, Ministerio de Agricultura: DETERMINA ORDEN DE SUBROGACION DE SECRETARIO REGIONAL MINISTERIAL DE AGRICULTURA DE ATACAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=86422&idVersion=1991-12-10>
-- Date: 1991-12-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de diciembre de 1991 (1991-12-10); publicada en el Diario Oficial el 10 de diciembre de 1991, promulgada el 6 de noviembre de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=86422&idVersion=1992-11-06>
+- Date: 1992-11-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de noviembre de 1992 (1992-11-06))
 - Text layer: html
 - Units: full text (no article headings found)
