@@ -1,0 +1,2 @@
+1.- Declárase Oficial la III Feria Internacional de Exposición y Demostración de Maquinaria, Equipos y Productos Forestales, Expocorma 1991, organizada por la Corporación Chilena de la Madera A.G., que se realizará en la ciudad de Concepción, entre los días 25 de Noviembre y 01 de Diciembre de 1991, ambas fechas inclusive.
+2.- La Feria a que se refiere este decreto estará exenta de los impuestos fiscales y municipales a que se refiere la Ley No. 11.534.
