@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Puerto Nehuén'' que podrá usar también el nombre de ''O.N.G. Puerto Nehuén'', con domicilio en la provincia de San Antonio, Quinta Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 175, de fecha 16 de octubre de 1999, y la escritura pública de fecha 17 de abril de 2000, ambos instrumentos otorgados ante el Notario Público de San Antonio, doña Ximena Ricci Díaz.
