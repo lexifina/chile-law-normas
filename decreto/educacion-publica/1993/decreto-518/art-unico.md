@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Escuela Alcides Reyes Frías", a la Escuala Básica F N° 229 de Malloa, comuna de Malloa, provincia de Cachapoal y "Escuala Ignacio Carrera Pinto", a la Escuela G N° 459 de Nancagua, comuna de Nancagua, provincia de Colchagua, ambas de la VI Región del Libertador General Bernardo O'Higgins.
