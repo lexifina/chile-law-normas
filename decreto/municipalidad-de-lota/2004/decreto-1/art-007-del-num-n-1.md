@@ -1,0 +1,2 @@
+Artículo 7: Las solicitudes de subvención deberán ser firmadas por el representante legal de la institución y por el secretario y deberán ser presentadas en la oficina de partes del municipio antes del treinta y uno de agosto del año anterior para el cual se requiere, para su estudio y evaluación por parte de la Secretaría Comunal de Planificación (Secpla).
+Excepcionalmente y por motivos justificados, que evaluará el Alcalde, la Municipalidad podrá acoger a tramitación una subvención fuera del plazo señalado.
