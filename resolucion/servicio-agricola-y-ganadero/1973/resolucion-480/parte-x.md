@@ -1,0 +1,1 @@
+Los interesados que a la fecha de iniciación de la vigencia de la resolución de esta División de Alcoholes y Viñas Nº 471, de 1º de Marzo del presente año, publicada en el Diario Oficial del 12 del mismo mes y año, no hubieren alcanzado a cumplir con los trámites y exigencias que la misma establece, tendrán para hacerlo un único plazo que vencerá el 1º de Septiembre próximo.
