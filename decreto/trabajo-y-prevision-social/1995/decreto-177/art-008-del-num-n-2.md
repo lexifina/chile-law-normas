@@ -1,0 +1,1 @@
+Artículo 8°. El Jefe del Servicio de Bienestar citará a las sesiones ordinarias y extraordinarias, por escrito, señalando la agenda de materias a tratar. Las citaciones se notificarán personalmente a los miembros del Consejo Administrativo, con cuarenta y ocho horas de anticipación, a lo menos.

@@ -1,0 +1,2 @@
+Artículo 12°. El derecho a solicitar los beneficios que concede el Bienestar caducará seis meses después de la fecha en que haya acaecido el hecho constitutivo de la causal que le dé origen.
+En el caso de los funcionarios que se acogen a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y el cese de sus funciones.
