@@ -1,0 +1,1 @@
+Artículo 11º: Para la concesión de los préstamos definidos en las letras a), b), c) y e) del artículo 9º, se decidirá a través del acuerdo mayoritario de los miembros asistentes a la reunión del Consejo Administrativo que se cite para tal efecto, la cual deberá considerar, especialmente, la posibilidad de recuperación de los dineros prestados.
