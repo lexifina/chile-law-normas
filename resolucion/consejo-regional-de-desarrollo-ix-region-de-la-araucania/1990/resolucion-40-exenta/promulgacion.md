@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Vilcún y archívese.- Alejandro González Samohod, Brigadier General, Intendente Regional, Presidente COREDE IX Región de La Araucanía.- Eduardo Portilla Rodríguez, Secretario Ejecutivo COREDE IX Región.
