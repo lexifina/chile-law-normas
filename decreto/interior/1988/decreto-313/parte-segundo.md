@@ -1,0 +1,1 @@
+Artículo segundo.- Los vehículos individualizados en el artículo precedente podrán circular exentos de la obligación de usar el disco distintivo a que se refiere el artículo 3° del Decreto Ley No. 799, de 1974.
