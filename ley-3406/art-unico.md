@@ -1,0 +1,1 @@
+"Artículo único.- Se declara que el director de la Clave del Ministerio de Relaciones Esteriores está comprendido, en calidad de jefe de Sección, en la lei número 3,370, de 10 de mayo último, y debe gozar de sueldo correspondiente desde la vijencia de ella".
