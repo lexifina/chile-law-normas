@@ -1,0 +1,2 @@
+ESTABLECE ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD LIBERTADOR BERNARDO O'HIGGINS Núm. 2.306.- Santiago, 25 de Agosto de 1994.- Visto: Lo solicitado a través de Fax N° 532 de 1994, lo dispuesto en el artículo 75 de la Ley 18.834; el Decreto Supremo N° 42, de 1986, del Ministerio de Salud; y teniendo presente las facultades que me confieren los artículos 24 y 32 N°s 8 y 12 de la Constitución Política de la República,
+Decreto:
