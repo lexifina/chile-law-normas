@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de San Fernando para Atención de Menores", con domicilio en la comuna de San Fernando, provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio el instrumento protocolizado bajo el No. 42 al final del Registro de Instrumentos Públicos a cargo del Notario Público de San Fernando, doña Ester Carmona Carvajal, con fecha 26 de mayo de 1982.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
