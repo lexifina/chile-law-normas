@@ -1,0 +1,12 @@
+Artículo único.- Apruébanse los estatutos de los Clubes Deportivos que indica:
+-"Unión Salas", Unidad Vecinal No. 18-B, Comuna de La Cisterna, Expediente 6853, Región Metropolitana.
+-"Unión Tocornal", Unidad Vecinal No. 1, Comuna de Talagante, Expediente 6854, Región Metropolitana.
+-"Villa Manuel Rodríguez", Unidad Vecinal No. 8, Comuna de Talagante, Expediente 6855, Región Metropolitana.
+-"Samo Bajo", Unidad Vecinal No. 12-R-I, Comuna de Ovalle, Expediente 6847, IV Región.
+-"Rayito de Sol", Unidad Vecinal No. 5, Comuna de Yumbel, Expediente 6849, VIII Región.
+-"Diego Portales", Unidad Vecinal No. 7, Comuna de Yumbel, Expediente 6850, VIII Región.
+-"Unión Chacabuco", Unidad Vecinal No. 2-U, Comuna de Corral, Expediente 6786, X Región.
+-"Deportes Purranque", Unidad Vecinal No. 1, Comuna de Purranque, Expediente 6846, X Región.
+-"Cancura", Unidad Vecinal No. 3, Comuna de Puerto Octay, Expediente 6858, X Región.
+-"Caracol", Unidad Vecinal No. 6, Comuna de San Pablo, Expediente 6859, X Región.
+-"Estrella Austral", Unidad Vecinal No. 19, Comuna de Punta Arenas, Expediente 6852, XII Región.
