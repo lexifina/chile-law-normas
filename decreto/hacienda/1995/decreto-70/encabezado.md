@@ -1,0 +1,2 @@
+NOMBRA DIRECTOR NACIONAL DE ADUANAS SUPLENTE Núm. 70.- Santiago, 25 de Enero de 1995.- Vistos: Lo dispuesto en el inciso tercero del artículo 4°, la letra c), el artículo 7°, el inciso segundo del artículo 14 y las letras d) y e) del artículo 81 de la ley N° 18.834, que aprueba el Estatuto Administrativo; los artículos 3° y 4°, del Decreto con Fuerza de Ley N° 329, del Ministerio de Hacienda, de 1979; y, lo dispuesto en los artículos 24 y 32 N° 12 de la Constitución Política de la República, dicto el siguiente,
+Decreto:
