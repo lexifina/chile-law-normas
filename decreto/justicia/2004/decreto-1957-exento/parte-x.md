@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Hogar Español", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de julio de 2003, y 30 de marzo de 2004, ambas otorgadas en la Notaría Pública de Santiago de doña Nancy de la Fuente Hernández.
