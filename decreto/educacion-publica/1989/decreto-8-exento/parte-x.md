@@ -1,0 +1,1 @@
+Artículo único.- Autorízase el cambio de la sociedad "Centro Nacional de Estudios Paramédicos Propam S.A." por la sociedad "Corporación Santo Tomás para el Desarrollo de la Educación y la Cultura Limitada", representado por don Gerardo Rocha Vera como consta en escritura constitutiva de fecha 15 de abril de 1981 en su cláusula tercera.
