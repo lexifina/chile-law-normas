@@ -1,0 +1,7 @@
+A contar de esta fecha, interprétase los artículos 11º y 12º de la ordenanza sobre cobro de derechos de aseo de la comuna de Quinta Normal, en los términos siguientes:
+A) El término poseedor utilizado por el artículo 11º, comprende a los ocupantes de inmuebles o predios a cualquier título, sea como dueño, poseedor o mero tenedor, todos los que, cumpliendo con los presupuestos que señala este artículo, podrán acceder al beneficio de rebaja en la tasa del derecho de aseo.
+B) Por su parte, el término cancelar, debe tomarse como sinónimo del término jurídico pagar.
+C) La expresión "Solicitud Pertinente", que utiliza el artículo 12, de la ordenanza que se interpreta, debe entenderse referido a que, los vecinos que se encuentren en la situación que contempla el artículo precedente (11º), que deseen acogerse al beneficio que ahí se establece, deberán solicitarlo al alcalde a través de la Dirección de Desarrollo Comunitario, la cual deberá resolver esta solicitud en el plazo de 20 días hábiles.
+D) De darse lugar a la rebaja, ella comenzará a regir a contar de la cuota subsiguiente a aquella cuyo vencimiento esté pendiente de pago a la época en que se resuelva la solicitud de rebaja.
+E) Mientras se mantengan vigentes las condiciones que dieron lugar a la rebaja, ésta se mantendrá vigente para el año siguiente.
+F) En razón de la interpretación que se realiza a la ordenanza sobre cobro de derechos de aseo, se hace necesario establecer un plazo especial de postulación al beneficio contemplado en su artículo 11º, el cual se fijará administrativamente.
