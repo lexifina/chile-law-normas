@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo Nº 71 de 1984, del Ministerio de Transportes y Telecomunicaciones, que aprobó el Reglamento del Servicio Móvil Terrestre de Radiocomunicación que opera mediante el Sistema de Repetidora Comunitaria.
