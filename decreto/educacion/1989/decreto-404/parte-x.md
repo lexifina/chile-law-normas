@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha a don Ramón Gerardo Antonio Vidal Flores como representante del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile, en reemplazo de don Marcelo Astoreca Correa (Q.E.P.D.), por el período que le faltaba a dicho funcionario.
