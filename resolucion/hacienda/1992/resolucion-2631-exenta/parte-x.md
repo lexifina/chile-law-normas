@@ -1,0 +1,7 @@
+1°.- Dispónese el cambio de sujeto del Impuesto al Valor Agregado en el pago de comisiones o participaciones de la Compañía Nacional de Teléfonos, Telefónica del Sur S.A., a sus concesionarios de teléfonos públicos.
+2°.- La Compañía Nacional de Teléfonos, Telefónica del Sur S.A. deberá dar íntegro cumplimiento a las obligaciones que establece la Ley sobre Impuesto a las Ventas y Servicios, contenidas en el DL No. 825, de 1974, en su calidad de sujeto del impuesto, principalmente, retener, declarar y pagar los tributos pertinentes.
+Al efectuar dicha retención deberán hacer entrega al concesionario de la respectiva renta o remuneración, y además, de una factura legalmente emitida.
+3°.- El concesionario, por su parte, deberá abrir una cuenta especial en sus libros de contabilidad para registrar el monto de los ingresos percibidos por concepto de comisiones pagadas por la Compañía Nacional de Teléfonos, Telefónica del Sur S.A.
+4°.- Exímese a los concesionarios de teléfonos públicos, de la Compañía Nacional de Teléfonos, Telefónica del Sur S.A., de la obligación de emitir boletas por las ventas de fichas y por los cobros de llamadas telefónicas, establecida en el Art. 52 de la referida ley a las Ventas y Servicios.
+5°.- Se anula la Resolución No. Ex. 1460, del 24.04.92 emitida por esta Dirección.
+6°.- La presente Resolución producirá sus efectos a contar del día 01 del mes siguiente al de su publicación en el Diario Oficial, la que será íntegramente de cargo de la solicitante, previa verificación de la representación legal.
