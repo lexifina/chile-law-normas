@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Sociedad de Socorros Mutuos José Viera Magallanes, con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de agosto de 1987 y 14 de marzo y 21 de diciembre de 1989, otorgadas ante los Notarios Públicos de La Serena, doña Luz Alvarez Madariaga, la primera y Santiago, don Aliro Veloso Muñoz, las restantes, respectivamente.
