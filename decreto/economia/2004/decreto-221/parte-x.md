@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria a contar desde el 1º de septiembre de 2004, presentada por D. Víctor León Ossandón (RUT Nº 10.400.009-6), al cargo de Secretario Regional Ministerial de Economía en la I Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. León Ossandón, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
