@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Desarrollo Integral y Psicopedagogía'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de agosto de 1999 y 25 de enero de 2000, otorgadas ante los Notarios Públicos de Santiago, don Fernando Opazo Larraín y don Aliro Veloso Muñoz, respectivamente.
