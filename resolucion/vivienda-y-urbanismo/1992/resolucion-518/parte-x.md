@@ -1,0 +1,2 @@
+Fíjase la siguiente distribución para 299 viviendas básicas, construidas en las comunas que se señala:
+Comuna de Coquimbo Para atender a postulación individual, 91 unidades Para atender a postulación colectiva, 50 unidades Comuna de Ovalle Para atender a postulación individual, 133 unidades Para atender a postulación colectiva, 25 unidades Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
