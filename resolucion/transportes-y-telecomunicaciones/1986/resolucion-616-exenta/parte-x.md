@@ -1,0 +1,2 @@
+1.- Fíjase en US$ 0,35 por nave/metro de eslora/hora, la tarifa 300-Muellaje, correspondiente al Servicio de Estadía en Sitio, para las embarcaciones dedicadas exclusivamente a la actividad pesquera que operen a través del sitio de atraque No. 6 del Puerto de San Antonio.
+2.- Los usuarios de la tarifa señalada en el punto anterior, deber n ajustarse estrictamente a las normativas vigentes en esa Administración de Puerto, en lo que respecta a administración de las disponibilidades de sitios de atraque y a la limpieza de éstos.
