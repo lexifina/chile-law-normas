@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese, en su artículo 1°, la designación del Capitán de Navío Sr. Víctor Deformes Duco, RUN No. 3.948.829-9, como Jefe reemplazante de la Defensa Nacional en la V Región del país, Provincias de Valparaíso e Isla de Pascua, por el Contralmirante Sr. Gustavo Pfeifer Niedbalski, RUN No. 2.958.146-0, a quien se designa en igual calidad.
