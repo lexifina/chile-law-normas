@@ -1,0 +1,1 @@
+Artículo único.- Establécese que la subrogación del Secretario General del Consejo de Rectores, en caso de ausencia temporal, impedimento del titular o vacancia del cargo, corresponderá al Asesor Jurídico de ese mismo Consejo, Abogado, Nivel I, Grado 6° E.U.S.
