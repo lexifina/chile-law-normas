@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Estadio Español de Deportes de Curicó", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 9, con fecha 18 de octubre de 1984, y la escritura pública otorgada el 13 de agosto de 1985, ante los Notarios Públicos de Santiago don Miguel Garay Figueroa y don Félix Jara Cadot, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
