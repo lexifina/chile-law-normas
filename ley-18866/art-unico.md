@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en el artículo 1° del decreto ley N° 2.695, de 1979, las expresiones "mil doscientas o a cuatrocientas ochenta unidades tributarias" por la frase "ochocientas o a trescientas ochenta unidades tributarias".
