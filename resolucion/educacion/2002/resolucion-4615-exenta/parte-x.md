@@ -1,0 +1,2 @@
+Por resolución exenta de Educación Nº 4.615 de 15 de abril de 2002, se ha aprobado al Liceo María Auxiliadora de Santiago, un plan de estudio para 4º año de Enseñanza Media, que se aplicará a partir del año escolar 2002.
+Además, se aprueban programas de estudio para los Subsectores que se indican en la presente resolución.
