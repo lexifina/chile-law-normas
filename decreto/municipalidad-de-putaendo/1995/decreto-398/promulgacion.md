@@ -1,0 +1,1 @@
+2.- Anótese, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los Deptos. Municipales pertinentes y archívese.- Eduardo A. Muñoz Miranda, Alcalde Subrogante.- María Delgado Tapia, Secretario Municipal (S).
