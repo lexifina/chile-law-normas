@@ -1,0 +1,1 @@
+Artículo Segundo: La presente delegación estará condicionada a la disponibilidad de recursos presupuestarios de la Dirección de Seguridad Pública e Informaciones y a las autorizaciones de gastos expresados en los Items correspondientes.
