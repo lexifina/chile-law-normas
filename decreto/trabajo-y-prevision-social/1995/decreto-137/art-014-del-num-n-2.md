@@ -1,0 +1,1 @@
+Artículo 14°.- Los fondos del Servicio serán depositados en cuentas corrientes bancarias, y contra ellas sólo podrán girar, conjuntamente, el Jefe y el Contador del Servicio, o en su reemplazo, las personas habilitadas designadas por el Rector de la Institución.
