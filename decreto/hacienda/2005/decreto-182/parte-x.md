@@ -1,0 +1,2 @@
+Desígnase, a contar del 1º de marzo del año 2005, en el cargo de Director de Casa de Moneda de Chile, en calidad de subrogante, a doña Liana Leony Dupré Silva, RUT Nº 6.873.707-9, actual Jefa del Departamento de Comercialización, de la Planta Directiva, grado 4 de la Escala Unica de Sueldos de dicha Repartición.
+Por razones impostergables de buen servicio la presente designación regirá a contar desde la fecha antes señalada, sin esperar la total tramitación de este decreto.
