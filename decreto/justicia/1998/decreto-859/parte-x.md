@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el decreto supremo de Justicia Nº 609, de fecha 18 de junio de 1998, aún sin publicar en el Diario Oficial.
+2.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Pentecostal Amanecer Glorioso'', la que podrá usar indistintamente el nombre de ''Amanecer Glorioso'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio de 1997, 5 de mayo y 17 de julio de 1998, otorgadas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
