@@ -1,0 +1,1 @@
+Infórmese a Intendencia Regional del Bío Bío, publíquese en el Diario Oficial de la República, transcríbase a la repartición municipal y archívese.- Ramón Javier Saldías Aedo, Alcalde de Coihueco.- Georgina Moreno López, Secretaria Municipal.
