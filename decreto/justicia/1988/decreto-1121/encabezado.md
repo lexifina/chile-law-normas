@@ -1,0 +1,10 @@
+REAJUSTA EL MONTO DE LOS IMPUESTOS Y VALORES ADICIONALES EN LAS ACTUACIONES DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Santiago, 26 de Octubre de 1988.- Hoy se decretó lo que sigue: Núm. 1.121.- Vistos: Lo dispuesto en el Artículo 44 de la Ley No. 18.290; en el Decreto Supremo No. 421, de 1977, del Ministerio de Hacienda; en el Decreto Supremo No. 1.110, de 1984, en el Decreto Supremo No. 1.170, de 1986, en el Decreto Supremo No. 929, de 1987, todos de Justicia, y
+Considerando:
+a) Que el No. 7 del Decreto con Fuerza de Ley No.
+1.282, de 1975, del Ministerio de Hacienda, sustituido por el artículo 9° de la Ley No. 18.091, prescribe que los impuestos señalados en el No. 1 de ese Decreto y los valores adicionales establecidos en los No. s. 3, 4 y 5 del mismo y que no estén fijados en porcentajes, podrán reajustarse conforme al mecanismo que dicho precepto contempla.
+b) Que el artículo 2° del Decreto Supremo No. 1.110 dispone que los precios de las actuaciones relacionadas con, la Ley No. 18.290 se reajustarán según las normas vigentes para las demás actuaciones de Registro Civil e Identificación, debiendo entenderse en este caso, las actuaciones a que se refiere el DFL No. 1.282, de 1975, del Ministerio de Hacienda.
+c) Que de conformidad a la información oficial del Instituto Nacional de Estadísticas, el Indice de Precios al Consumidor, en el período comprendido entre el 01 de octubre de 1987 y el 30 de septiembre de 1988, varió en un 12.0%.
+d) Que los impuestos y valores adicionales que gravan a las cédulas de identidad para chilenos no se reajustan desde el 31 de octubre de 1986 y que en conformidad a la información oficial del Instituto Nacional de Estadísticas, el Indice de Precios al Consumidor, en el período comprendido entre el 01 de noviembre de 1986 y el 30 de septiembre de 1988, varió en un 33.7%, y
+e) Que de acuerdo a lo establecido en los considerandos anteriores, el Supremo Gobierno está facultado para reajustar prudencialmente el monto de los impuestos y de los valores adicionales de cada una de las actuaciones gravadas del referido Servicio, dentro de la limitación porcentual antes indicada,
+Decreto:
