@@ -1,0 +1,4 @@
+Ley núm. 7,453
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR LA SUMA DE $ 1.000.000 EN LA REGULARIZACION DEL CAUCE DEL RIO BIO-BIO EN EL TRAMO QUE SE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
