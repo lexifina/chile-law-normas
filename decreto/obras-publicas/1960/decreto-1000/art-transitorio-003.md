@@ -1,0 +1,2 @@
+Artículo 3.o Los cargos de procuradores del Departamento Legal de la Dirección de Pavimentación Urbana del Ministerio, deberán ser desempeñados por profesionales con título de abogado.
+No obstante, los funcionarios en servicio el 23 de Marzo de 1960, que se desempeñaban como tales, podrán ser nombrados en estos cargos, aun cuando a esa fecha no reunieran los requisitos de título y de Colegio exigidos por la ley para desempeñarlos, pero cesarán en el ejercicio de estos cargos el 31 de Diciembre de 1964, si en dicha fecha no reúnen los requisitos legales exigidos.
