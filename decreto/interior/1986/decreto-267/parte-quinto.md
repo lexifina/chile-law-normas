@@ -1,0 +1,1 @@
+Artículo quinto: Determinase que el presente Decreto Supremo tendra tr mite extraordinario de urgencia dada la necesidad de una inmediata ejecución que requieren los Programas de Viviendas Sociales a que se refiere la Ley No. 18.138 y de las soluciones habitacionales construidas con recursos del Fondo Social.

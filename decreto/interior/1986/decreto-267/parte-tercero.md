@@ -1,0 +1,2 @@
+Artículo tercero: Igualmente, delégase en el Subsecretario de Desarrollo Regional y Administrativo la facultad para firmar las resoluciones que debe expedir el Ministerio del Interior, por disposición del Artículo 74 de la Ley No.
+18.382, de 1984, para aplicar a las soluciones habitacionales construidas con recursos del Fondo Social, las normas sobre procedimiento de asignación y subsidios. de viviendas b sicas e infraestructuras sanitarias establecidas en la Ley No. 18.138 y en su Reglamento.
