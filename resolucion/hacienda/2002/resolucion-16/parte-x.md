@@ -1,0 +1,2 @@
+Apruébase el aumento de capital de la Agencia en Chile de BankBoston, N.A. de $60.912.153.400 a $72.531.628.400, mediante la conversión a moneda corriente del nuevo aporte de capital de US$17.500.000, y sin perjuicio de las revalorizaciones contempladas en el artículo 10 de la ley Nº 18.046.
+Inscríbase esta resolución en el Registro de Comercio de Santiago y publíquese en el Diario Oficial, todo ello dentro del plazo de sesenta días contado desde su fecha.
