@@ -1,0 +1,1 @@
+Artículo 50° Sin perjuicio de la acción que corresponda a particulares afectados, corresponderá a Carabineros de Chile, Unidad de Inspección Municipal y Dirección de Obras Municipales, debidamente acreditados, controlar el cumplimiento de las disposiciones contenidas en la presente Ordenanza y notificar su infracción al Juzgado de Policía Local.
