@@ -1,0 +1,1 @@
+Artículo 11º bis.- El Servicio de Bienestar podrá contratar seguros adicionales de salud financiándolos con cargo a sus propios recursos, a través de las Compañías de Seguros, con el objeto de otorgar mejores beneficios a sus afiliados, pudiendo incluir Seguro de Vida y Seguro que cubra enfermedades catastróficas, de acuerdo a sus disponibilidades presupuestarias.
