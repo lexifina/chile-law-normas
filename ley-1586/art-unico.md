@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de ochenta mil novecientos setenta i ocho pesos ($ 80,978), en saldar la diferencia que, por la baja del cambio, resulta en el pago de los sueldos del personal a contrata de la Armada Nacional.
