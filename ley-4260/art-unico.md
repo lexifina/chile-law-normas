@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia al ex-guardián de la policía de Tarapacá, don Luis Carrasco Escudero, el derecho a disfrutar de una pensión mensual de retiro de ochenta pesos, con exclusión de toda otra pensión o asignación fiscal".
