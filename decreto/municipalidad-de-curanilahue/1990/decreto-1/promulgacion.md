@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, transcríbase a Intendencia Región del Biobío, dése copia al Juzgado de Policía Local, 4ta. Comisarías de Carabineros de Curanilahue y Departamentos Municipales.- Patricio Tapia Rodríguez, Alcalde.- Nelson Hernández Roldán, secretario municipal.
