@@ -1,0 +1,3 @@
+Artículo Segundo.- El mayor gasto que irrogará la modificación que se aprueba, proveniente del aumento del precio del flete marítimo producido por el alza del precio del dólar, cuya procedencia estaba prevista en la cláusula 10a, del acuerdo citado, ascenderá a la suma de $ 14.777.000. (Catorce millones setecientos setenta y siete mil pesos), que se imputará al Item
+05-30-01-25-37, con cargo al Fondo Social del Presupuesto del Ministerio del Interior, para el año 1985, dispuesto por decreto supremo Nº 476, de Interior, también suscrito por el Ministerio de Hacienda, de 17 de Abril del presente año.
+Este pago sólo se efectuará una vez que se encuentre total mente tramitado el presente decreto.
