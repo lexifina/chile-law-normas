@@ -1,0 +1,1 @@
+Apruébase el Programa Ejecutivo de Cooperación e Intercambio Cultural para los años 1981, 1982 y 1983, entre los Gobiernos de las Repúblicas de Chile y Panamá, suscrito en ciudad de Panamá, el 20 de junio de 1980.
