@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- JOSE MIGUEL INSULZA SALINAS, Vicepresidente de la República.- Sergio Bitar Chacra, Ministro de Educación.- Mario Marcel Cullell, Ministro de Hacienda Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., María Ariadna Hornkohl Venegas, Subsecretaria de Educación.
