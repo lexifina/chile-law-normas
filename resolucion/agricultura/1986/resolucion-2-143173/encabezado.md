@@ -1,0 +1,6 @@
+DISUELVE COOPERATIVA CAMPESINA "SOSTOAL DEL VALLE DE LIMARI"
+Santiago, 24.11.86.- Hoy se resolvió lo que sigue:
+Núm. 2.- Visto: El oficio ordinario No. 497, de 1986, del Instituto de Desarrollo Agropecuario; el oficio ordinario No. 2.250, de 1986, del Depar tamento de Cooperativas de la Subsecretaría de Economía; el artículo 42° del DFL No. 13, de 1968, y el decreto No. 526, de 1968, del Ministerio de Agricultura; los artículos 32° No. 8 y 35° de la Constitución Política del Estado, y
+Considerando:
+Que por resolución No. 81, de 1970, de la Subsecretaría de Agricultura, se autorizó la existencia de la "Cooperativa Campesina Valle del Limarí Ltda.". Que, por resolución No. 24, de 1972, de esta Subsecretaría, se aprobó la reforma de estatutos de dicha cooperativa y se cambio su denominación por Cooperativa Campesina "Sostoal del Valle Limarí Ltda." Que por informes del Departamento de Cooperativas de la Subsecretaría de Economía y del Instituto de Desarrollo Agropecuario, se ha establecido que dicha cooperativa ha incurrido en las causales de disolución contempladas en el DFL No. 13, de 1968, artículo 42°, letra a), "Deficiente admi nistración o desorden financiero comprobado en la marcha de la cooperativa" y letra b), "Contravención grave o inobservancia de la ley o de los estatutos sociales".
+Resuelvo:
