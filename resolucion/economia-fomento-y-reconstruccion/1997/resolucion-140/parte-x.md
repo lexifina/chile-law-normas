@@ -1,3 +1,0 @@
-Por Resolución Nº 140, de 31 de enero de 1997 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase la Resolución Nº 2.253 de 1996, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones habilitados para operar en la unidad de pesquería de Jurel, señalada en el artículo primero, letra d), del D.S. Nº
-354 de 1993, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que el armador de las naves "Loa 23", "Oficina Progreso", "Oficina Tarapacá" y "Zonace
-I" es Pesquera Tarapacá S.A., y no Empresa Pesquera Tarapacá S.A. como allí se indica.
