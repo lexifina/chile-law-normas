@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase copia a la Intendencia Regional Metropolitana, publíquese en el Diario Oficial y archívese.- Hernán López Quiroz, Alcalde Subrogante.- Claudio Rivera Honorato, Secretario Abogado Municipal.
