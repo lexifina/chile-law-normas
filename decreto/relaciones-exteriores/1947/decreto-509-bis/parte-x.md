@@ -1,0 +1,2 @@
+POR CUANTO la República de Chile suscribió el 7 de Diciembre de 1944 en la Conferencia Internacional de Aviación Civil celebrada en la ciudad de Chicago, Estados Unidos de América, una Convención de Aviación Civil Internacional cuyo texto se adjunta;
+Y por cuanto la mencionada Convención ha sido ratificada por mí, después de su aprobación por el Congreso Nacional, y el respectivo Instrumento de ratificación ha sido depositado en el Departamento de Estado de los Estados Unidos de América, con fecha 11 de Marzo de 1947, en conformidad a lo dispuesto en el mismo Convenio,
