@@ -1,0 +1,8 @@
+APRUEBA REGLAMENTO SOBRE AUSPICIOS Y PATROCINIOS DEL MINISTERIO DE SALUD A ACTIVIDADES DE DIFUSION EN SALUD DE LAS PERSONAS O DEL AMBIENTE Y DISPONE SU REGULACION
+Núm. 214.- Santiago, 11 de mayo de 2001.- Visto: lo dispuesto en los artículos 9º, letra c) y Título V, sobre Divulgación y Educación Sanitaria, del Libro I del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en el decreto supremo Nº 12, del 17 de enero de 1985 de este Ministerio de Salud, que aprueba el Reglamento sobre Patrocinio Oficial del Gobierno de Chile a los eventos que se indican; en el decreto ley Nº 2.763, de 1979;
+Considerando:
+1º. La necesidad de regular el contenido de los mensajes relativos a higiene y medicina preventiva o curativa u otras áreas semejantes, destinados al público o eventuales usuarios o interesados, que dicen relación con la salud colectiva o individual, con excepción de aquellos contenidos en reglamentos sanitarios especiales.
+2º. La conveniencia de apoyar formalmente, a través del auspicio o patrocinio Ministerial, las iniciativas de personas naturales o jurídicas, de derecho público o privado, tendientes a capacitar al individuo o a grupos sociales mediante acciones educativas destinadas a compenetrarlos de su responsabilidad en los problemas de salud personal y de la comunidad y a estimular su participación en la solución de ellos, y
+Teniendo presente: las facultades que me confiere el artículo 32 Nº 8, de la Constitución Política de la República, dicto el siguiente
+D e c r e t o:
+Apruébase el siguiente Reglamento sobre concesión de auspicios o patrocinios del Ministerio de Salud a las actividades de difusión de la salud de las personas o del ambiente y dispone su regulación.
