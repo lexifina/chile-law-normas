@@ -1,1 +1,0 @@
-Anótese, comuníquese, publíquese en el Diario Oficial, infórmese a los Departamentos Municipales, regístrese y archívese.- Manuela A. Aguilera López, Alcalde (S).- María Gioconda Aranis Rodríguez, Secretaria Municipal.
