@@ -1,0 +1,1 @@
+Prorrógase hasta el 02 de Julio de 1986, el plazo para la iniciación del servicio señalado en el artículo 10° del Decreto Supremo No. 147 de fecha 07 de Noviembre de 1984 del Ministerio de Transportes y Telecomunicaciones, que otorgó a Juan Mario Fuentes Gatica e Hijo Limitada, concesión de radiodifusión sonora en Frecuencia Modulada, para la ciudad de Chillan.
