@@ -1,0 +1,1 @@
+1.- Prorrógase, por un nuevo período de dos años, el nombramiento del señor Juan Pablo Donoso Gumucio, como representante del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica.
