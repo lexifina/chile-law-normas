@@ -1,0 +1,1 @@
+Artículo sexto: Será Secretario de la Comisión don Jorge Correa Sutil. Serán funciones del Secretario, organizar y dirigir la Secretaría con el personal necesario para el cumplimiento de su cometido y desempeñar las demás funciones que le encomiende la Comisión.
