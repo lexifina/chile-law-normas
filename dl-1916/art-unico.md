@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Teresa Edith Espinoza Sánchez, para todos los efectos legales, los períodos de tiempo servidos entre el 1º de Octubre al 31 de Diciembre de 1947 y desde el 1º de Marzo al 31 de Diciembre de 1948.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por los períodos señalados, las que serán de cargo de la interesada.
