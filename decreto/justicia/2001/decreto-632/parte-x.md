@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación San Andrés Kim", que podrá usar también el nombre de "Comunidad Católica Coreana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 12 de julio de 2000 y 18 de mayo de 2001, otorgadas ante los Notarios Públicos de Santiago, don Juan Pablo Kinast Gómez y don Iván Torrealba Acevedo, respectivamente.
