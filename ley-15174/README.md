@@ -1,0 +1,6 @@
+# Ley 15.174: LIBERA DE TODO DERECHO, IMPUESTO O CONTRIBUCION, LA INTERNACION DEL MATERIAL QUE INDICA, DESTINADO A LA CONGREGACION INSTITUTO DE MARIA AUXILIADORA, Y A LA SOCIEDAD BENEFACTORA Y EDUCACIONAL DIGNIDAD, DE PARRAL ACLARA EL ARTICULO 1° DE LA LEY 14.896, DE 14 DE SEPTIEMBRE DE 1962, EN LA PARTE QUE CONCEDE FRANQUICIAS ADUANERAS A LA COMUNIDAD RELIGIOSA "LOS TESTIGOS DE JEHOVA".
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28071&idVersion=1963-04-04>
+- Date: 1963-04-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de abril de 1963 (1963-04-04); publicada en el Diario Oficial el 4 de abril de 1963, promulgada el 1 de marzo de 1963)
+- Text layer: html
+- Units: 4
