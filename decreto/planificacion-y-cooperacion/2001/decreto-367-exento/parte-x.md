@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Ejecutores y Consultores del Fosis a la sociedad "Empresa de Asesoría Educacional y Capacitación Laboral V & M Limitada", por incumplimiento contractual con el Fosis, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del Fosis.
