@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Mirta Juliana Judith Martínez Fernández viuda de Hewstone una pensión mensual ascendente a Eº 75, de la cual gozará sin perjuicio de la que actualmente percibe por concepto de montepío causado por su cónyuge don Gustavo Hewstone Aldunate.
+El mayor gasto que importe la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
