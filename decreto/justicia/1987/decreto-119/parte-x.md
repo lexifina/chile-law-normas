@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Corporación Municipal de Conchalí de Educación, Salud y Atención de Menores, CORESAM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+1.226 de fecha 07 de septiembre de 1981, en los términos de que da testimonio la escritura pública de fecha 20 de junio de 1986, otorgada ante el Notario Público de Santiago, don Roberto Mosquera Gallegos.
