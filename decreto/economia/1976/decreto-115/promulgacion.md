@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio de Castro Spikula, Ministro de Economía, Fomento y Reconstrucción.- Francisco Herrera Latoja, General de Brigada Aérea (R), Ministro de Salud Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Sergio Pérez Hormazabal, Teniente Coronel, Subsecretario de Economía, Fomento y Reconstrucción.

@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse las "Normas Básicas de Protección Radiológica", con sus anexos, elaboradas por la Comisión Chilena de Energía Nuclear y el Servicio Nacional de Salud que se contienen en el presente ejemplar, debidamente autorizado en cada una de sus hojas por el Secretario de Consejo Directivo de la citada Comisión.
