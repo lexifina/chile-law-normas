@@ -1,0 +1,6 @@
+Tribunal Constitucional
+Proyecto de ley que moderniza el sistema de remuneraciones del personal del Ministerio de Obras Públicas, de sus servicios dependientes y del Instituto Nacional de Hidráulica
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de sus artículos 1º a 8º permanentes y 2º transitorio, y que por sentencia de 28 de julio de 1998, declaró:
+1) Que los artículos 1º, 2º, 3º, 4º, 5º, 6º, 7º, 8º, permanentes y 2º transitorio del proyecto remitido son inconstitucionales.
+2) Que la referencia que el inciso primero del artículo 1º transitorio hace al artículo 6º; el inciso segundo del artículo 1º transitorio; la frase intercalada del artículo 5º, inciso primero, transitorio, que expresa: ''con excepción de quienes a esa fecha tengan derecho a percibir con efecto retroactivo la asignación por desempeño de funciones críticas contemplada en el artículo 6º'', y el inciso segundo del artículo 5º transitorio, son también inconstitucionales.
+Santiago, julio 29 de 1998.- Rafael Larraín Cruz, Secretario.
