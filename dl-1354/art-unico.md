@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, en la hoja de servicios de doña Victoria Fontaine Manríquez, para todos los efectos legales y, en especial, para los de jubilación y trienios, 5 años y 7 meses trabajados entre el 1.o de Junio de 1961 y el 31 de Diciembre de 1965, y entre el 1.o de Enero y el 31 de Diciembre de 1966, como Asistente Social en el Regimiento de Artillería Motorizado N.o 2 "Arica" y en el Instituto de Investigaciones y Control del Ejército.
+El integro de las imposiciones correspondientes será de cargo de la interesada.
