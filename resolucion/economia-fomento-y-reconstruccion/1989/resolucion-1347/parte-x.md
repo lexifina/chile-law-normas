@@ -1,6 +1,0 @@
-Por Resolución Nº 1.347, de 28 de Septiembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Sergio Rojas Marín, R.U.T No. 6.541.682-4, domiciliado en la ciudad de Puerto Montt, calle Urmeneta No. 801, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Graciliaria, en el Sector Changue, Río Maullín, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 50.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1533 y la Carta del Instituto Hidrográfico de la Armada No. 724:
-Vértice: A Latitud: 41° 36' 20,00" S Longitud: 73° 36' 02,00" W
-Vértice: B Latitud: 41° 38' 20,00" S Longitud: 73° 35' 55,00" W
-Vértice: C Latitud: 41° 36' 30,00" S Longitud: 73° 35' 55,00" W
-Vértice: D Latitud: 41° 38' 30,00" S Longitud: 73° 36' 02,00" W
-El alga provendrá de centros de cultivo autorizados o praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
