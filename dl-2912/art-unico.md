@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley Nº 2.505, de 24 de Enero de 1979, que reconoce a doña Guillermina Martínez Alvarado tiempo servido, en el sentido que es desde el 2 de Marzo de 1953 al 31 de Diciembre de 1953.
