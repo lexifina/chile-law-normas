@@ -1,0 +1,1 @@
+Autorízase al Secretario Regional Ministerial de Transportes y Telecomunicaciones de la XII Región, para estacionar extraordinariamente el vehículo patente única LF-4084, en el domicilio particular del funcionario de esa Secretaría Regional, Sr. Eduardo Adriasola Chávez, ubicado en calle 19 de Junio Nº 01907, de la ciudad de Punta Arenas.
