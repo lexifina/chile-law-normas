@@ -1,0 +1,1 @@
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago, don Luis Azocar Alvarez, con fecha 15 de Julio último.
