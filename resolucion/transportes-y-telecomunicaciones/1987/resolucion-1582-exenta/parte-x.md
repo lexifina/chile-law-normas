@@ -1,0 +1,1 @@
+Por resolución exenta No. 1.582, de fecha 22 de Septiembre de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región, se autoriza a Daniel Osvaldo Carreño Zamora para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
