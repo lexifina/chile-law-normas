@@ -1,0 +1,2 @@
+Artículo único.- Concédese un suplemento de sesenta y siete mil pesos (67,000 pesos) al ítem 3175, partida 8.a del Presupuesto del Ministerio del Interior, correspondiente al año próximo, cuyo saldo se dejó en la "Cuenta de Sueldos y Gastos por Pagar" de la Tesorería Fiscal de Santiago, por decreto Supremo de 31 de diciembre del mismo año.
+Dicho suplemento se financiará con igual suma del saldo del ítem 5181 de la misma partida y presupuesto que figura en la indicada Cuenta de Sueldos y Gastos por Pagar de dicha Tesorería.
