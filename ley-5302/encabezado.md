@@ -1,0 +1,3 @@
+CONCEDE JUBILACIÓN, POR GRACIA, A DON FRANCISCO JARAMILLO, OFICIAL DE LA 3.A CIRCUNSCRIPCION DEL REGISTRO CIVIL DE SAN FERNANDO.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
