@@ -6,3 +6,4 @@ Para la fijación y aplicación de dichos usos de suelo, éstos se agrupan en lo
 - Infraestructura.
 - Espacio Público.
 - Area Verde.
+Las antenas con sus soportes y elementos rígidos con sus elementos adicionales se entenderán complementarias a los usos de suelo residencial, equipamiento, actividades productivas, infraestructura y área verde. En el caso del uso de suelo espacio público sólo se podrán localizar donde lo autorice la respectiva Municipalidad.
