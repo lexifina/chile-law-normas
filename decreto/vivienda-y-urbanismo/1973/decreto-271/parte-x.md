@@ -1,0 +1,2 @@
+1.- Declárense vigentes en la comuna de Quellón, provincia de Chiloé, las disposiciones de la ley N° 8.946, sobre Pavimentación Comunal, de 20 de Octubre de 1949, y a contar de la fecha del presente D.S.
+2.- Los propietarios de los predios colindantes estarán obligados a costear con el carácter de contribución de pavimentación con arreglo a lo dispuesto en el inciso 2º de la letra c) del Art. 18 de la ley 8.946, los dos tercios del valor de la calzada y el total del valor de las aceras y soleras que se construyan en dicha comuna.
