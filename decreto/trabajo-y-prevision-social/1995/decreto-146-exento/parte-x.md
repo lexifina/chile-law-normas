@@ -1,0 +1,1 @@
+Modifícase, al Decreto N° 38, de fecha 21 de junio de 1993, en el sentido de dejar establecido que el vehículo Peugeot 505, año 1993, patente KS 8077-9, de propiedad de la Dirección del Trabajo es de uso exclusivo del Subdirector del Trabajo.
