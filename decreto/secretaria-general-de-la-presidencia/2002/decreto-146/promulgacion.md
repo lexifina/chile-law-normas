@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Mario Fernández Baeza, Ministro Secretario General de la Presidencia.- Osvaldo Artaza Barrios, Ministro de Salud.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atte. a Ud., Gonzalo Martner Fanta, Subsecretario General de la Presidencia.
