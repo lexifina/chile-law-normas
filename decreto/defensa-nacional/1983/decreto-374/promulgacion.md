@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Caupolicán Boisset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Alfredo Gallegos Villalobos, Capitán de Navío, Subsecretario de Marina.
