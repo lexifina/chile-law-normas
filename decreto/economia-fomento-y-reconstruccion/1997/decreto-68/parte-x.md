@@ -1,0 +1,3 @@
+Agrégase el siguiente numeral 8 al Decreto Nº 231/96, inmediatamente después de la Tabla de Factores del numeral 7, de modo que el último párrafo del mismo numeral, se convierta en un tercer inciso del numeral 8 que se introduce en este Decreto:
+8.- Los valores que resulten de la aplicación del presente decreto se modificarán de acuerdo a lo dispuesto en el artículo 11 de DFL. Nº 70, de 1988, del Ministerio de Obras Públicas.
+La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta.
