@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Casa Abaroa", que también podrá usar el nombre "Corporación Casa Abaroa", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de septiembre de 2003 y 15 de julio de 2004, ambas otorgadas en la Notaría Pública de Antofagasta, de don Vicente Castillo Fernández.
