@@ -1,0 +1,4 @@
+Artículo Primero: Introdúzcance los siguientes artículos a la Ordenanza sobre notificaciones de las resoluciones alcaldicias que produzcan efecto fuera del Municipio:
+Artículo 10: Los decretos alcaldicios que afecten a otros Servicios Públicos serán notificados mediante su transcripción efectuada por medio de un oficio dirigido al Jefe Superior del Servicio que corresponda.
+Artículo 11: Los decretos alcaldicios que contengan normas, que por disposición legal deban someterse a una publicación especial, serán publicados en la forma prescrita por la ley.
+Artículo 12: Los decretos alcaldicios que contengan llamados a propuestas o subastas públicas, se les hará publicar por la Secretaría Municipal, en algunos de los diarios de mayor circulación de la comuna, durante los días que el mismo decreto establezca.
