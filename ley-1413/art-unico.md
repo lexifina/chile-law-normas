@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia a la viuda e hijos del jeneral de division don Manuel Búlnes Pinto, una pension de dos mil cuatrocientos pesos anuales, que disfrutará con arreglo a la lei de montepío militar i con esclusion de toda otra pension fiscal.
