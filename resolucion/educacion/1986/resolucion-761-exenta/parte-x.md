@@ -1,0 +1,1 @@
+Por resolución exenta No. 761, de fecha 01 de abril de 1986, del Subsecretario de Educación Pública, se modificó la Resolución Exenta de Educación No. 733 de 1983, del Centro de Formación Técnica Instituto Politécnico Diego Portales Limitada, en su artículo 2°, en lo que respecta a normas de evaluación, promoción y titulación a partir del año 1986.-
