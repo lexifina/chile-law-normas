@@ -1,0 +1,2 @@
+1.- Amplíase el plazo establecido en la Res. Ex. N° 1.052, de 5 de abril de 1991, de este Servicio, para los fines a que se refiere dicha Resolución, hasta el 31 de enero de 1992, respecto de los contribuyentes mineros y transportistas de carga ajena referidos en el artículo 7° transitorio de la Ley N° 18.985, y hasta el 30 de abril de 1992 para los contribuyentes agricultores señalados en el artículo 4° transitorio de la citada ley.
+2.- Lo dispuesto en la presente Resolución regirá desde su fecha de publicación en el Diario Oficial.
