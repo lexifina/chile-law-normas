@@ -1,0 +1,1 @@
+1.- Rectifícase el Decreto No. 3.135 de 1981, en la parte que indica la nómina del personal docente a traspasar, en el sentido que debe excluirse a don Romilio Segundo Sandoval Silva, RUT: 6.404.921-6.
