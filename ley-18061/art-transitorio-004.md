@@ -1,0 +1,1 @@
+Artículo 4°.- Mientras no se cree el servicio de bienestar de la Presidencia de la República, el personal del Comité Asesor Presidencial podrá solicitar su ingreso al servicio de bienestar de la Junta de Gobierno, o continuar afiliado a él según el caso.
