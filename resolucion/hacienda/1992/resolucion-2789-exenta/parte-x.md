@@ -1,0 +1,5 @@
+Ha lugar a lo solicitado.
+Autorízase a Industria Bucalemu S.A., RUT No. 96.574.080-5, para ser sujeto de derecho del Impuesto al Valor Agregado, por las adquisiciones del fruto silvestre rosa mosqueta, sea en estado natural o deshidratado, que realice a toda persona sea o no contribuyente, según el régimen normativo establecido en la resolución No. Ex.750 de 1992 de la Dirección Nacional.
+El contribuyente deberá enviar por carta certificada al Servicio de Impuestos Internos, Oficina de Fiscalización Agropecuaria, Teatinos No. 120, Santiago, fotocopia de la declaración mensual donde conste la retención y pago del Impuesto al Valor Agregado Retenido.
+La presente resolución deberá ser publicada en el Diario Oficial por cuenta del peticionario y su vigencia será a contar del día de su publicación.
+El incumplimiento de las obligaciones dispuesto en la resolución No. Ex. 750 de 1992 de la Dirección Nacional producirá la caducidad de esta autorización y aplicación de las sanciones que fueren procedentes.
