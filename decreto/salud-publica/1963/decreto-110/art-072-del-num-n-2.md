@@ -1,2 +1,1 @@
-Artículo 72.°- El sorteo se efectuará separadamente para cada grupo profesional mediante cédulas que deberán contener el nombre de cada una de las personas a que se refiere el inciso 2.° del artículo 24.° de la ley, procediéndose sucesivamente a sortear, de acuerdo con sus calidades, a las personas indicadas en dicha disposición.
-En cada caso el Secretario deberá extraer dos cédulas, correspondiendo la primera de ellas a la persona que deberá desempeñarse como titular de la Comisión y, la segunda, a aquella que hará las veces de suplente, en caso de ausencia o impedimento del titular.
+Artículo 72° Las apelaciones serán resueltas a más tardar el 30 de Junio de cada año y la resolución adoptada será comunicada en la forma señalada en el artículo 68°.
