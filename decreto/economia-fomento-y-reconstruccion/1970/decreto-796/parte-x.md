@@ -1,0 +1,3 @@
+Artículo 4º.- Para la calificación del postulante, los miembros de la Comisión emitirán su voto dejándose constancia en el informe correspondiente del voto disidente si lo hubiere.
+Si concurrieren a la sesión de la Comisión sólo dos de sus integrantes, y hubiere entre ellos discrepancias respecto a la calificación del postulante, prevalecerá la opinión del representante de la Asesoría Jurídica de la Subsecretaría de Economía, Fomento y Reconstrucción.
+Si él acuerdo de la Comisión Calificadora es desfavorable al postulante, éste no podrá ser inscrito en el respectivo Registro ni podrá renovar su solicitud sino vencido el plazo de un año a contar de la fecha de la respectiva calificación.
