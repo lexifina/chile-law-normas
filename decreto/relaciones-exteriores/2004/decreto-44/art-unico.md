@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto del Gobierno de Chile, denominado "Transporte Sustentable y Calidad del Aire para Santiago", suscrito con fechas 23 de enero y 4 de febrero de 2004; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
