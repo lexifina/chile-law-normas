@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 1.408 (V. y U.), de 1996, en el sentido de suprimir en el número 1 la expresión final ''entregadas con anterioridad al 31 de diciembre de 1994.'', agregando un punto a continuación de la palabra ''sociales''.
