@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 1º de febrero de 2002 presentada por D. Orlando Olivera Calderón (RUT Nº 7.637.589-5), al cargo de Secretario Regional Ministerial de Economía en la IV Región, grado 5° E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Olivera Calderón, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
