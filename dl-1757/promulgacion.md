@@ -1,2 +1,2 @@
-Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea de Chile.- CESAR MENDOZA DURAN, General, General Director de Carabineros.- Patricio Carvajal Prado, Vicealmirante, Comandante en Jefe de la Armada subrogante.- César Benavides Escobar, General de División, Ministro del Interior.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, Subsecretario del Interior.
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE.- GUSTAVO LEIGH GUZMAN.- CESAR MENDOZA DURAN.- Patricio Carvajal.-
+César Benavides.
