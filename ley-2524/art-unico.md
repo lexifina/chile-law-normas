@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el injeniero segundo de la Armada Nacional, don Francisco Várgas, i mui especialmente a la circunstancia de haber sido uno de los sobrevivientes del combate naval de Iquique, elévase, por gracia, a treinta pesos la pension mensual de que actualmente disfruta su viuda doña Elisa Stoller.
