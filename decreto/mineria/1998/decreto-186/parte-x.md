@@ -1,0 +1,2 @@
+1.- Téngase por designado, en su reemplazo, a contar de la misma fecha, por un período de cuatro años, Director de la Corporación Nacional del Cobre de Chile, en representación del Presidente de la República, al Sr. Contraalmirante don Guillermo Valenzuela Goudie.
+2.- El Director designado, por razones de buen servicio asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
