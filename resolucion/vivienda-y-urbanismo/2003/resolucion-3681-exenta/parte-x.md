@@ -5,18 +5,18 @@
 5º.- Llámase asimismo a postulación al Sistema de Subsidio Habitacional Rural (llamado regular 2-2003 Título III), en la modalidad de postulación individual o colectiva con proyectos para el mejoramiento de la vivienda rural existente, para atender a postulantes de la V Región de Valparaíso , para atender a postulantes de la VIII Región del Bío-Bío y para atender a postulantes de la IX Región de la Araucanía, de conformidad a las disposiciones del D.S. Nº 117, (V. y U.), de 2002 y sus modificaciones.
 6º.- Podrán postular a los llamados a que se refieren los números anteriores, las personas o los cónyuges de las personas que al 30 de noviembre de 2003, se encontraren inscritas en el Registro que regula el D.S. Nº 62 ( V. y U.), de 1984.
 7º.- Fíjase en el equivalente a los montos que más adelante se indican los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en los llamados dispuestos por los números 1º, 2º, 3º, 4º y 5º de esta resolución, los que se distribuyen regionalmente según llamados y por Títulos, de la siguiente forma:
-Región llamado Título I Título II Título III
+Región Llamado Título I Título II Título III
 U.F. U.F. U.F.
-V 2º Regular 7.820 5.270 17.000
+V 2º Regular 29.940 0 17.000
 VI 2º Regular 2.550 2.200 0
-VIII 2º Regular 8.670 0 1.445
-IX 2º Regular 14.790 0 850
+VIII 2º Regular 10.030 0 850
+IX 2º Regular 12.240 0 0
 VIII 1º Extraordinario
-/Lleu-Lleu 25.000 0 2.125
+/Lleu - Lleu 29.500 0 0
 VIII 1º Extraordinario
-/Alto Bío-Bío 17.500 0 0
-IX 1º Extraordinario 102.210 0 3.400
-X 1º Extraordinario 42.500 0 0
+/ Alto Bío - Bío 23.750 0 0
+IX 1º Extraordinario 92.020 0 3.330
+X 1º Extraordinario 29.920 0 0
 8º.- En cada uno de los llamados efectuados por esta resolución, los recursos dispuestos podrán ser redistribuidos a nivel provincial o comunal, por el respectivo Secretario Regional Ministerial de Vivienda y Urbanismo, mediante resoluciones que se publicarán en el Diario Oficial, antes del inicio del "período de postulación" fijado para estos llamados, conforme a lo dispuesto en el artículo 12 del D.S. Nº 117 (V. y U.), de 2002. En cada uno de estos llamados, los recursos regionales, provinciales y comunales, si fuere el caso, se distribuirán por tipo de postulación (individual o colectiva), atendiendo al porcentaje de postulantes que se inscriban durante el "período de postulación", en cada región, provincia, comuna, tipo de postulación, según corresponda, en relación al total de postulantes de la respectiva región, provincia y comuna. El número de postulantes seleccionados dentro del respectivo llamado, en cada región de postulación, provincia, comuna y tipo de postulación, si corresponde, alcanzará hasta el número de Certificados de Subsidio susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que, para cada caso, se fija en el número 7º de esta resolución, en la forma prevista en los artículos 11 y 14 del D.S. Nº 117 (V. y U.), de 2002, y sus modificaciones.
 Lo anterior es sin perjuicio de las redistribuciones que pudieren practicarse como consecuencia de lo dispuesto en el inciso tercero del artículo 15 del D.S. Nº 117 ( V. y U.), de 2002.
 9º.- El subsidio que obtengan los postulantes seleccionados en los llamados extraordinarios dispuestos por los números 1º y 2º de esta resolución deberá ser aplicado al financiamiento de una vivienda nueva y terminada, definitiva, segura e higiénica en los casos a que se refiere el Título I y II; o al mejoramiento de la vivienda rural existente, en los casos a que se refiere el Titulo III y en todos estos casos (Títulos I, II y III), emplazada en las Areas de Desarrollo Indígena de Lleu Lleu y del Alto Bío Bío, de la VIII Región del Bío Bío; en los sectores correspondientes al Plan Regional de Desarrollo Mapuche de la IX Región de La Araucanía o correspondiente a un sector rural comprendido en el Plan de Desarrollo Indígena de la X Región de Los Lagos; o en las áreas rurales de las regiones V de Valparaíso, VI del Libertador Bernardo O'Higgins, VIII del Bío-Bío y IX de la Araucanía, en los llamados dispuestos por los números 3º, 4º y 5º de esta resolución; en todos los casos excluidas las áreas urbanas de más de 2.500 habitantes, según el Censo de Población efectuado en 1992, que corresponde al último del cual se dispone de datos a nivel de entidades pobladas, publicados con anterioridad a la fecha de estos llamados.
