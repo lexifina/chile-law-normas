@@ -1,0 +1,1 @@
+Artículo transitorio.- Las causas actualmente radicadas en los Tribunales Especiales de que trata el artículo 1° del decreto ley número 32, de 1973, continuarán siendo conocidas por el Tribunal que sea competente con arreglo a lo dispuesto en el artículo 8° del presente decreto ley.
