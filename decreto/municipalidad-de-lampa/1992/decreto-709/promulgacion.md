@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase a : Alcaldía, unidades Municipales, Unión Comunal de Juntas de Vecinos, Tenencia Lampa, Central de Documentación, Secretaría Municipal, hecho archívese.- Carlos Escobar Paredes, Alcalde de Lampa, Eduardo Araneda Muñoz, Secretario Municipal.
+Lo que transcribo a Ud., para su conocimiento y fines pertinentes.- Saluda atentamente a Ud.- Eduardo Araneda Muñoz, Secretario Municipal.
