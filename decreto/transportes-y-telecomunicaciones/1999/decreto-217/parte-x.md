@@ -1,0 +1,4 @@
+1. Modifícase la concesión de Servicio Público de Telefonía Móvil Celular, otorgada mediante decretos supremos Nº 223 de 1989 y Nº 159 de 1993, ambos del Ministerio de Transportes y Telecomunicaciones, a la empresa Entel Telefonía Personal S.A., R.U.T. Nº 79.826.760-4, con domicilio en Avenida 11 de Septiembre Nº 1901, piso 3, comuna de Providencia, Región Metropolitana, en el sentido que su nuevo titular es la sociedad Bellsouth Comunicaciones S.A., R.U.T. Nº 87.845.500-2, con domicilio en Avenida El Bosque Norte Nº 0134, comuna de Las Condes, Región Metropolitana.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3. Esta modificación comenzará a regir a partir del 01.12.99.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
