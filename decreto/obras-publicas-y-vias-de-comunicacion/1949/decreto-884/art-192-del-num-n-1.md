@@ -1,0 +1,1 @@
+Artículo 192.- Todo establecimiento que suministre comidas a sus huéspedes deberá contar con una sala de cocina de superficie equivalente a 1,50 m2. por cada uno de los primeros 20 dormitorios, más 1 m2. por cada 5 habitaciones suplementarias o fracción de esta cifra. La superficie mínima de la pieza de cocina será de 20 m2.

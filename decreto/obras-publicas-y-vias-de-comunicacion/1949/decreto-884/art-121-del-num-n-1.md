@@ -1,0 +1,1 @@
+Artículo 121.- Los locales destinados a la educación y en que se almacenen, trabajen o dispongan materias inflamables, o se emplee el fuego, como talleres, gabinetes de química, etc., deben ser construidos con materiales contra incendio y disponer de suficientes puertas para su fácil evacuación.

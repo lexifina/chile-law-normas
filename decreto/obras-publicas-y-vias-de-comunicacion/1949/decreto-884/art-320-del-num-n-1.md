@@ -1,0 +1,2 @@
+Artículo 320.- 1.- Las instalaciones de cañerías de gas dentro de los edificios deberán efectuarse de acuerdo con el reglamento de la Compañía proveedora de gas en la respectiva localidad.
+2.- La correcta ejecución de estas canalizaciones se acreditará con el certificado de inspección de la Dirección General de Servicios Eléctricos y Gas o de la empresa proveedora en caso de no existir un representante de la primera.

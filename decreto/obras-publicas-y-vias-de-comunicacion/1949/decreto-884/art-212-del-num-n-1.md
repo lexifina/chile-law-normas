@@ -1,0 +1,1 @@
+Artículo 212.- Los establecimientos industriales que ocupen más de dos pisos tendrán sus escaleras y las cajas de escaleras construidas contra incendio, y en número suficiente para que no se produzcan recorridos mayores de 40 m. para llegar a una de ellas.

@@ -1,0 +1,2 @@
+Artículo 182.- 1.- Los edificios de mas de un piso que se construyan para hoteles, residenciales y casas de pensión, con cabida para más de 20 pensionistas, deben estar provistas de escaleras y cajas de escaleras incombustibles y cuando tengan más de 3 pisos deben construirse totalmente contra incendio.
+2.- Los edificios que se habiliten o los ya destinados a estos usos deberán cumplir los requisitos que, para cada caso, indique la Dirección de Obras Municipales respectiva.

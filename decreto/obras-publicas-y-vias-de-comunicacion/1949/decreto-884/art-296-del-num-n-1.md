@@ -1,0 +1,1 @@
+Artículo 296.- La Dirección de Obras Municipales podrá aceptar otros procedimientos de fundación no especificados en este capítulo, justificados por el proyectista, si las características del terreno lo aconsejan.

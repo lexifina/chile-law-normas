@@ -1,0 +1,5 @@
+Artículo 34.- 1- Concedido el permiso, se archivará un ejemplar de los antecedentes en la Dirección de Obras Municipales y otro, certificado y firmado por el Jefe de la Oficina, se entregará al interesado, con los siguientes documentos:
+a) Una boleta de permiso en duplicado.
+b) Una libreta timbrada y foliada en duplicado, en la cual el profesional responsable de la obra anotará las autorizaciones para iniciar las diferentes etapas de la construcción y en la cual, además los funcionarios encargados de las inspecciones comprobarán si las construcciones se efectúan en conformidad a los planos y las especificaciones, a las autorizaciones y a las instrucciones del profesional encargado de la construcción y a las Ordenanzas vigentes.
+2.- El legajo de antecedentes y la boleta de permiso con la respectiva libreta deberá mantenerse en la obra durante todo el tiempo de su ejecución.
+3.- La "Libreta de la Obra" se considerará parte integrante del permiso y demás antecedentes para la recepción final de la obra.

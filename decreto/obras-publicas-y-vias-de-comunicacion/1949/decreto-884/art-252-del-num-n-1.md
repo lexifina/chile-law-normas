@@ -1,0 +1,2 @@
+Artículo 252.- 1.- La determinación del período propio de vibración de las construcciones podrá hacerse por procedimientos analíticos o experimentales, de acuerdo con las Normas Oficiales, para el cálculo de obras de hormigón armado.
+2.- La componente vertical de la onda sísmica sólo será considerada en los casos en que la naturaleza de la obra lo exija. Su amplitud y aceleración se supondrán iguales a la mitad de las de la onda horizontal correspondiente y su período igual al de dicha onda.

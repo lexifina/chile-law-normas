@@ -1,0 +1,1 @@
+Artículo 108.- Delante de las aberturas de las chimeneas o estufas y cuando el entramado del suelo no sea de material contra incendio debe consultarse un revestimiento incombustible de 0.50 m. de ancho mínimo y que sobresalga a lo menos 0.30 m. de cada lado de la abertura del hogar. Estos revestimientos deben apoyarse sobre rellenos incombustibles.

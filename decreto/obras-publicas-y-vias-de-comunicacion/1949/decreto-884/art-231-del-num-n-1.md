@@ -1,0 +1,1 @@
+Artículo 231.- Los proyectos de campos deportivos, gimnasios públicos, piscinas u otros locales públicos destinados a educación física, deberán tener la aprobación de la Dirección General de Obras Públicas, sin cuyo requisito la Dirección de Obras Municipales correspondiente no podrá autorizar su construcción.

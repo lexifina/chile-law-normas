@@ -1,0 +1,1 @@
+Artículo 85.- El claro mínimo de patio a que se refiere el artículo anterior medido horizontalmente al nivel del cielo de un piso cualquiera, en los edificios de más de un piso, no podrá ser menor que 1, 1/4, o 1/3 de la distancia vertical entre dicho cielo y el pavimento del patio, según se trate, en las zonas Norte, Central o Sur del país, respectivamente.

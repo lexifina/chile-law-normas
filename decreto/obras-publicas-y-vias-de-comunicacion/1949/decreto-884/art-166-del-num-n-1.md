@@ -1,0 +1,2 @@
+Artículo 166.- 1.- Los departamentos que se destinen a consultorios de enfermos cumplirán con las condiciones fijadas en el párrafo primero de esta capítulo.
+2.- Las secciones destinadas a hospedar enfermos cumplirán con las condiciones generales establecidas en el párrafo primero; pero el área del piso de dichos locales o podrá ser inferior a 8 m2. por enfermo en salas comunes, ni inferior a 12 m2. en piezas individuales.

@@ -1,0 +1,3 @@
+Artículo 26.- 1.- Los planos, especificaciones y presupuestos deberán ser firmados por el propietario o por su representante, por el profesional autor o autores del proyecto y por el profesional encargado de la dirección de los trabajos, en el caso de que éste no fuere el autor del proyecto, indicándose sus domicilios y matrículas en el Registro correspondiente.
+2.- Si el dueño del edificio no lo fuere del terreno, deberá exigirse la firma del propietario del suelo para el otorgamiento del permiso municipal.
+3.- El constructor deberá también firmar los documentos acompañados a la solicitud de permiso, si a la fecha de su presentación estuviere elegido. En caso contrario, deberá hacerlo antes de dar principio a la ejecución de la obra.

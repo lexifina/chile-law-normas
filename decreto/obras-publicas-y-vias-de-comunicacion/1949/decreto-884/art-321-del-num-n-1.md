@@ -1,0 +1,2 @@
+Artículo 321.- 1.- Los pavimentos de calzadas, patios y otros sitos en que puedan circular vehículos pesados, en las construcciones particulares, deberán ejecutarse de acuerdo con las Normas Oficiales.
+2.- La correcta ejecución de estas obras se acreditará con un certificado de recepción expedido por la Dirección de Pavimentación de Santiago o por la Dirección General de Pavimentación, según el caso.

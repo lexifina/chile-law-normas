@@ -1,0 +1,2 @@
+Artículo 109.- 1.- Los caños de chimeneas, de cocinas a carbón y de calderas de calefacción deben tener sus paredes de material incombustible de un espesor suficientemente aislador del calor e impermeable a los gases o humo de los hogares.
+2. Si el cielo de un local destinado a cocina es de material combustible, es obligatorio el empleo de campana de fierro protectora de incendio y extractora de aire.

@@ -1,0 +1,2 @@
+Artículo 51.- 1.- Los funcionarios encargados de la inspección tendrán libre acceso a las obras con el fin de verificar el cumplimiento de las disposiciones anteriores.
+2.- Dejarán testimonio en la "Libreta de la Obra" de las visitas que efectúen, de las observaciones que las obras les merezcan, de haber comprobado la anotación de los conformes parciales y de los resultados de la inspección final, sin perjuicio de lo estipulado en los incisos 1 y 2 del artículo 52.

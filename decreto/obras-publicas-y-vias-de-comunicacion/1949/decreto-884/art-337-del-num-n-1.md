@@ -1,0 +1,1 @@
+Artículo 337.- En edificios destinados a hospitales, la instalación de ascensores se estudiará de acuerdo con las necesidades del servicio, pero en ningún caso podrán instalarse menos de dos ascensores montacamillas, salvo que se empleen rampas.

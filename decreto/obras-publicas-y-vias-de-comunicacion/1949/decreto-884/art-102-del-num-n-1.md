@@ -1,0 +1,2 @@
+Artículo 102.- 1.- En los edificios de gran superficie y en los ocupados por diferentes arrendatarios se establecerán muros cortafuego que dividan el edificio, de acuerdo con lo que en cada caso resuelva la Dirección de Obras Municipales.
+2.- En los casos de fachada con techos saledizos, aleros o canalones y canales, los muros cortafuego que separan propiedades contiguas se prolongarán a lo menos 0.20 m. hacia delante de dichos elementos de madera.

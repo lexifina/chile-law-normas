@@ -1,0 +1,1 @@
+Artículo 151.- No se permitirán pasillos, escaleras, corredores, etc., que puedan originar corrientes encontradas de tránsito, ni instalaciones de quioscos, mostradores, mamparas giratorias o no, o cualquiera otra instalación que entorpezca la fácil y rápida desocupación de los locales en casos de incendio o pánico.

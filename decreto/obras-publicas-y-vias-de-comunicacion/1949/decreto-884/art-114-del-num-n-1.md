@@ -1,0 +1,2 @@
+Artículo 114.- 1.- No se autorizará la apertura de ningún centro o establecimiento de educación en locales existentes, sin permiso de la autoridad municipal, otorgado previa inspección de dichos locales por la Dirección de Obras Municipales y por la autoridad sanitaria o médico escolar correspondiente.
+2. El permiso determinará la capacidad escolar máxima de dichos locales y las condiciones que deben cumplirse antes de utilizarlos y durante su funcionamiento, de acuerdo con los artículos siguientes.

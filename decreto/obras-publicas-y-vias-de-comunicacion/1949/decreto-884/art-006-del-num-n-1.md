@@ -1,0 +1,1 @@
+Artículo 6.o- No podrán ser inscritos, y serán borrados del Registro en caso de haberlo sido, los constructores procesados o condenados por delitos que merezcan penas aflictivas y condenados por quiebra culpable o fraudulenta y los que hayan sido declarados en concurso forzado.

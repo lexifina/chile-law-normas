@@ -1,0 +1,1 @@
+Artículo 174.- Los establecimientos en donde se asilan enfermos infecciosos estarán provistos de un horno crematorio de basuras y desperdicios, de capacidad adecuada y modelo aceptado por la Dirección de Obras Municipales respectiva.

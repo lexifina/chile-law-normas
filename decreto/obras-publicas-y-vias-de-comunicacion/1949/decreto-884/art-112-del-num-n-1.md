@@ -1,0 +1,2 @@
+Artículo 112.- 1.- La Dirección de Obras Municipales puede exigir la colocación de dispositivos automáticos contra incendio en los locales que por su destinación o por la clase de mercaderías que en ellos se almacene están expuestos a incendio.
+2. Puede igualmente exigir la colocación y mantenimiento de aparatos extinguidores de incendio en cualquier edificio y determinar los sitios en que deben ubicarse.

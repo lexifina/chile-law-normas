@@ -1,0 +1,2 @@
+Artículo 23.- 1.- Los planos señalarán el destino de cada local, las cotas de los distintos niveles y las medidas necesarias para definir los diversos elementos, a saber: dimensiones del terreno y de los locales y patios, espesor de los muros, alturas, secciones de las vigas, pilares, etc.
+2.- En caso de alteraciones, reconstrucciones y reparaciones, se indicarán con líneas convencionales las partes no afectadas, las partes nuevas y las que deben demolerse.

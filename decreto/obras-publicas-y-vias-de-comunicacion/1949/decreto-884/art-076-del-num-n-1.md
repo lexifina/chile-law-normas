@@ -1,0 +1,1 @@
+Artículo 76.- El pavimento de los locales habitables que se halle en contacto directo con el terreno deberá ser impermeable. Si se trata de un primer piso, dicho pavimento deberá quedar a 0.10 m. a lo menos sobre el nivel de la acera o patio adyacente.

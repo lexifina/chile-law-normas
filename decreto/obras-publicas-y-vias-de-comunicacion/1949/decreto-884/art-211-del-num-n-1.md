@@ -1,0 +1,1 @@
+Artículo 211.- Las fábricas de productos alimenticios, como panaderías, confiterías, dulcerías, etc., tendrán sus muros hasta una altura no menor de 1.80 m. y el pavimento de sus suelos construidos con material impermeable unido, sin grietas y de fácil lavado; y el resto de las paredes, tratado de colores claros y de fácil aseo.

@@ -1,0 +1,1 @@
+Artículo 287.- La Dirección de Obras Municipales exigirá un reconocimiento previo para determinar el tipo de fundación, la profundidad más conveniente y la carga unitaria admisible en todos aquellos casos en que se desconozcan las condiciones geológicas e hidrológicas del subsuelo. Estos reconocimientos serán de cuenta exclusiva del propietario.

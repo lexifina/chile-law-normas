@@ -1,0 +1,1 @@
+Artículo 233.- Las construcciones correspondientes estarán separadas de las propiedades vecinas por muros contra incendio y aisladas de las casas de habitación por espacios libres a patios de 3 m. de ancho mínimo.
