@@ -1,0 +1,2 @@
+1.- Déjase sin efecto el nombramiento como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia a don Guillermo del Río López de Heredia, dispuesto en el Acuerdo No. 618, del Ministerio de Salud Pública, con fecha 13 de octubre de 1965.
+2.- Nómbrase, como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a la Soc. Guillermo del Río e Hijos Ltda., con domicilio comercial en calle Caupolicán No. 409, de la ciudad de Concepción.
