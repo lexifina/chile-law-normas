@@ -1,0 +1,3 @@
+1º.- Déjase sin efecto la designación de Presidente, titular y suplente, de las Sras. Ministros Iris González Acevedo y Carmen Salinas Guajardo, efectuada por decreto supremo de Hacienda Nº 1.061, de 1º de diciembre de 1989, publicado en el Diario Oficial de 16 de enero de 1990, en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Valparaíso, designándose en su reemplazo, en las calidades que se señalan, a los Sres. Ministros de la Ilustrísima Corte de Apelaciones de Valparaíso, que a continuación se indican:
+Presidente:
+Titular: Don Mario Gómez Montoya Suplente: Doña Gabriela Corti Ortiz
