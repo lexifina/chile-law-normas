@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Rancagua", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de Octubre de 1989 y 22 de Mayo de 1990, otorgadas ante los Notarios Públicos de Rancagua, don Ricardo Valderrama Lathrop, la primera y don Osvaldo Zapata Abarca, suplente de don Jorge Veloso Novoa, la segunda.
