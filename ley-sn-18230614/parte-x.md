@@ -1,0 +1,1 @@
+Que los alcaldes de primera eleccion sustituyan a los jefes Intendentes en ausencias, muertes y enfermedades, poniéndose esto en planta por ahora sin perjuicio de lo que se ordenare y acordare en lo sucesivo.
