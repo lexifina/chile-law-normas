@@ -1,0 +1,3 @@
+Artículo Cuarto: Para los efectos de las sesiones y reuniones de trabajo el "Directorio de Ministros", será presidido por el ministro titular de Economía, Fomento y Reconstrucción, en cuya ausencia será presidido por el ministro titular de la cartera correspondiente en el orden establecido en el artículo primero precedente.
+El "Directorio de Ministros" se reunirá trimestralmente, de acuerdo a un calendario preestablecido. No obstante, podrá reunirse de manera extraordinaria, a solicitud de alguno de sus integrantes.
+El "Directorio de Ministros" sesionará con sus integrantes titulares, en caso de ausencia de alguno, podrá ser reemplazado por el Subsecretario de la cartera correspondiente.
