@@ -1,0 +1,1 @@
+Artículo primero: Institúyase para el personal de Carabineros de Chile y Policía de Investigaciones de Chile que se haya destacado en experiencias o iniciativas de trabajo en conjunto y coordinado con la comunidad, el distintivo denominado "Buenas Prácticas Policiales", cuyo otorgamiento y uso se regulará por las disposiciones del presente decreto.

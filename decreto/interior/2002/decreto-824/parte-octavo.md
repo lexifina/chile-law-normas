@@ -1,0 +1,1 @@
+Artículo octavo: El costo de los referidos distintivos, galvanos y diplomas será de cargo del Presupuesto de Gastos del "Programa de Seguridad y Participación Ciudadana" del Servicio de Secretaría y Administración General del Ministerio del Interior.
