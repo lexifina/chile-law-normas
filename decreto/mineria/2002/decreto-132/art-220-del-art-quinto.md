@@ -1,0 +1,1 @@
+Artículo 220.- Todo tendido eléctrico en una mina subterránea debe ir ubicado en cajas, opuesto a la ubicación de las redes de agua y de aire. En caso que esto no sea factible deberá ir ubicado en el techo o en un lugar mas alto que las redes antes mencionadas.

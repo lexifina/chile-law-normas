@@ -1,0 +1,1 @@
+Artículo 50.- En todo trabajo que se ejecute en altura, donde exista el riesgo de caída a desnivel, o bien al borde de aberturas se deberá utilizar cinturón y/o arnés, con su respectiva cuerda de seguridad, debidamente afianzada a un lugar estable.

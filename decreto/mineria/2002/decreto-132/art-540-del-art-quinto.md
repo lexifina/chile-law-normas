@@ -1,0 +1,1 @@
+Artículo 540.- El uso de explosivos en áreas especiales, ajenas a las operaciones normales de producción y desarrollo minero, sólo se hará con autorización expresa del administrador de las faenas y previa confección de un procedimiento que cautele la seguridad del personal e instalaciones.

@@ -1,0 +1,1 @@
+Artículo 449.- Las estructuras utilizadas en el montaje de los tableros principales deben ser de material incombustible. Las partes metálicas que no transporten energía deben estar conectadas a tierra.

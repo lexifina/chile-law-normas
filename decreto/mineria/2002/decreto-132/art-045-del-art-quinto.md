@@ -1,0 +1,1 @@
+Artículo 45.- El personal encargado del movimiento de materiales pesados, mediante el uso de equipos mecanizados, deberá recibir un entrenamiento completo sobre el equipo que usará para su labor incluido capacidades, resistencia de materiales, y toda otra información necesaria.

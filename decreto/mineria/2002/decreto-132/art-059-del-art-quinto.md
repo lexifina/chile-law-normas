@@ -1,0 +1,1 @@
+Artículo 59.- Toda instalación utilizada como elemento calefactor de aire de ventilación en una mina subterránea, debe ser autorizada por el Servicio, previa presentación de un proyecto por parte de la Empresa Minera.

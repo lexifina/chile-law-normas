@@ -1,0 +1,1 @@
+Artículo 558.- Antes de conectar las líneas de tiros al circuito de fuerza, el Supervisor deberá asegurarse, por prueba, que no existe diferencia de potencial entre los dos alambres de la línea de disparo. Se cortocircuitarán los conductores de la línea de tiro, cada ciento cincuenta metros (150 mts) o fracción.

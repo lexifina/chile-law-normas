@@ -1,0 +1,1 @@
+Artículo 390.- Las máquinas accionadas por correa, a las cuales sea necesario detener o poner en marcha sin interferir con el funcionamiento del motor (polea loca), estarán acondicionadas en forma permanente con un dispositivo mecánico adecuado para tal efecto.

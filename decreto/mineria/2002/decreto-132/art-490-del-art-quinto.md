@@ -1,0 +1,1 @@
+Artículo 490.- Las Empresas Mineras deberán presentar su Proyecto de Plan de Cierre de Faenas Mineras, ya sea de la totalidad de las obras contempladas en la faena minera o de una parte de ella, en las oportunidades señaladas en el artículo 23 del Reglamento.

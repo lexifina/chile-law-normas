@@ -1,0 +1,1 @@
+Artículo 305.- En los diversos métodos de explotación, si no es posible arrancar la totalidad del carbón, los macizos dejados atrás deberán ser aislados por medio de relleno incombustible o por otro sistema de eficiencia equivalente.

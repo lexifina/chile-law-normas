@@ -1,0 +1,1 @@
+Artículo 178.- Los baldes, skips o carros que se encuentren suspendidos de un cable, en los piques en construcción, deberán llenarse dejando una holgura de treinta centímetros (0,30m) hasta el borde y los objetos que sobresalgan de este límite deben amarrarse al cable de tracción.
