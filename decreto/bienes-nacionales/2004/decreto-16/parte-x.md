@@ -1,0 +1,3 @@
+I.- Déjase sin efecto decreto Nº 49 de fecha 11 de abril de 2003, de este Ministerio de Bienes Nacionales.
+II.- Nómbrase como subrogante del cargo de Secretario Regional Ministerial de la Región de Magallanes y la Antártica Chilena, a Miguel Alejandro García Cuevas, RUT Nº 10.589.174-1, actual Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Magallanes y la Antártica Chilena, Grado 4º E.U.R. de la Planta Directivos del Ministerio de Vivienda y Urbanismo.
+III.- Se deja constancia que por razones de buen servicio el presente decreto comenzará a regir a partir del 1 de enero de 2004, sin esperar la total tramitación del mismo.
