@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los servicios prestados por el teniente 2.° de Marina don Avelino Rodríguez, muerto a consecuencia de heridas recibidas en la batalla de Miraflores, concédese a su hermana doña María Teresa Rodríguez el montepío correspondiente segun la lei de 22 de Setiembre de 1890.
