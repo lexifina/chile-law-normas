@@ -1,0 +1,1 @@
+Art. 6.o Mientras los fondos de que se disponga para el Asilo de Temperancia no permitan mantenerlo independiente, este funcionará como Anexo a la Casa de Orates de Santiago; pero en local completamente separado de los enajenados mentales. La independencia de ambos servicios deberá ser determinada por el Presidente de la República.
