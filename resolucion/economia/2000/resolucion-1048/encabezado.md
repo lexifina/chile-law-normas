@@ -1,0 +1,14 @@
+ESTABLECE FECHA DE EXIGENCIA DE POSICIONADOR SATELITAL A BORDO DE NAVES QUE INDICA
+(Resolución)
+Núm. 1.048.- Valparaíso, 13 de junio de 2000.- Visto: Lo informado por la División de Desarrollo Pesquero mediante memorándum Nº336, de 30 de mayo de 2000; lo dispuesto en el DFL Nº5, de 1983; la Ley General de Pesca y Acuicultura y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, la ley 19.521; el D.S. Nº139, de 1998, del Ministerio de Economía, Fomento y Reconstrucción; la resolución DGTM. y MM. Ord.
+Nº12.600/911 de 2000; las resoluciones Nº1.845, de 1999, Nº956 y 959, ambas de 2000, todas de esta Subsecretaría,
+Considerando:
+Que conforme el artículo 64 A de la Ley General de Pesca y Acuicultura, citada en Visto, habrá un sistema de posicionamiento automático de naves pesqueras y de investigación pesquera en el mar.
+Que conforme al artículo 64 B de la Ley General de Pesca y Acuicultura, citada en Visto, los armadores de las naves señaladas en dicha disposición, deberán instalar a bordo y mantener en funcionamiento un dispositivo de posicionamiento automático en el mar.
+Que conforme al artículo 64 B, citado precedentemente, la forma, requisitos y condiciones de aplicación de la exigencia contenida en él serían determinados en el reglamento, previa consulta al Consejo Nacional de Pesca.
+Que el reglamento de sistema de posicionamiento automático de naves pesqueras y de investigación pesquera fue dictado por D.S. Nº139, de 1998, citado en Visto.
+Que conforme lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría, mediante memorándum citado en Visto, se ha implementado el sistema de posicionamiento automático, el que se encuentra en condiciones de ejercer el monitoreo de la actividad de las naves de pesca en el mar.
+Que conforme al artículo 6 letra a) del D.S. Nº139, de 1998, citado en Visto, corresponde a la Dirección General del Territorio Marítimo y Marina Mercante, en su calidad de Administrador del Sistema, establecer las nóminas informativas de los proveedores de servicios y dispositivos que requiere el sistema de posicionamiento automático de naves.
+Que por resolución DGTM. y MM. Ord. Nº12.600/911 de 2000, de la Dirección General del Territorio Marítimo y Marina Mercante Nacional, publicada el 7 de junio de 2000 en el diario El Mercurio, se ha establecido el listado de proveedores de los dispositivos de posicionamiento automático certificados por dicho organismo.
+Que conforme con lo señalado precedentemente se han cumplido los requisitos legales y reglamentarios que hacen exigible la instalación y mantención a bordo de los dispositivos de posicionamiento automático en las naves señaladas en el artículo 64 B de la Ley General de Pesca y Acuicultura, citada en Visto,
+R e s u e l v o:
