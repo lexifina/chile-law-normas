@@ -1,0 +1,1 @@
+La V Dirección Regional del Servicio de Impuestos Internos, por resolución Ex. Nº 5362 de 29.10.97, excepciona, a contar del 1º del mes siguiente al de esta publicación, a Australis S.A., Rut. 96.792.010-k, del régimen de Cambio de Sujeto de I.V.A., establecido en la resolución ex. Nº 5362 de la Dirección Nacional publicada en el Diario Oficial el día 04.11.97.-
