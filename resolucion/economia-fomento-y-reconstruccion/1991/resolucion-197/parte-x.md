@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Doctor Nicolás Palacios Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébase los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Jorge Tampe Maldonado, Notario Público de la ciudad de Santa Cruz, bajo el No. 1.181, de fecha 29 de Noviembre de 1991.
