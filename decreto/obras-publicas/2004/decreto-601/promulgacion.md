@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Javier Etcheberry Celhay, Ministro de Obras Públicas.- Pedro García Aspillaga, Ministro de Salud.- Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Clemente Pérez Errázuriz, Subsecretario de Obras Públicas.
