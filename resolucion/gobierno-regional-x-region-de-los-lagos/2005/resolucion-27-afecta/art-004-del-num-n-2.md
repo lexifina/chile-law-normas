@@ -1,0 +1,2 @@
+Artículo 4.- Agrégase al final artículo 20 de la Ordenanza Local del Plan Regulador Comunal de Valdivia, el siguiente nuevo inciso:
+"Los proyectos de obras civiles por desarrollar en los terrenos afectados por alguna de las zonas de protección y que sobrepasen las restricciones de altura señaladas para las áreas precedentemente definidas deberán contar con la autorización previa de la Dirección General de Aeronáutica Civil."

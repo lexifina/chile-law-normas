@@ -1,0 +1,5 @@
+Artículo 3.- Sustitúyase el texto del artículo 15 de la Ordenanza Local del Plan Regulador Comunal de Valdivia, por lo siguiente:
+Artículo 15.- Bienes Nacionales de Uso Público.
+En las áreas que constituyan bienes nacionales de uso público, tales como vías y áreas verdes y en aquellas que les afecte declaratoria de utilidad pública por el Plan Regulador, o en las que se formen en el futuro con las urbanizaciones, sólo podrán ejecutarse construcciones referidas a mobiliario urbano que sean complementarias a su uso específico, tales como kioscos, fuentes de agua, juegos infantiles y otras similares, según corresponda.
+Sin perjuicio de lo establecido en el inciso precedente, en las áreas verdes públicas se podrán autorizar edificios de uso público y obras complementarias conforme al artículo 2.1.30 de la Ordenanza General.
+Con todo, en lo que respecta a las construcciones en el subsuelo, éstas podrán contemplarse como estacionamientos subterráneos, además de toda clase de equipamientos, previo al permiso o concesión a que se refiere la Ley 18.695.

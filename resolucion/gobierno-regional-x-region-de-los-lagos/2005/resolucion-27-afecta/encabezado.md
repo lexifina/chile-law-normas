@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE VALDIVIA, SECTOR COSTANERA-HELIPUERTO
+Núm. 27 afecta.- Puerto Montt, 18 de febrero de 2005.- Vistos:
+a) El decreto exento Nº 6.303, de 29/11/2004, de la I. Municipalidad de Valdivia, por el cual se aprueba la Modificación al Plan Regulador Comunal, de esa comuna, según el Plano Código PR VAL 01-
+2004, denominado "Modificación al Plan Regulador de Valdivia, Seccional Costanera-Helipuerto", elaborado a escala 1:5.000, por el Asesor Urbanista, de la I. Municipalidad de Valdivia;
+b) La Res. Ex. Nº87, de 27/01/05, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 26/01/05, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Valdivia, en el Sector Costanera-Helipuerto;
+c) El certificado Nº050, de 03/02/05 del Secretario Ejecutivo del CORE, que informa que en la sesión ordinaria Nº6, del día 02/02/05, el CORE aprobó la modificación al Plan Regulador Comunal de la Comuna de Valdivia, Sector Costanera-Helipuerto;
+d) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº520/96, de la Contraloría General de la República y el D.S. 1.214, del 20 de diciembre de 2004 de Interior, que me designa como Intendente Regional,
+Resuelvo :
