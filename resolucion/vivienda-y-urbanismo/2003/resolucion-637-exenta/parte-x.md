@@ -1,0 +1,1 @@
+Modifíquese la resolución exenta Nº 618 de 15.10.03 de esta Secretaría Ministerial, en orden a que en la oferta 1 el ahorro debe estar enterado al 31 de octubre de 2003; en la oferta 2 el postulante es un adulto mayor de 60 años y el Cierre del Registro es el 29 de noviembre de 2003. Esta resolución se entenderá formar parte de la resolución que modifica.
