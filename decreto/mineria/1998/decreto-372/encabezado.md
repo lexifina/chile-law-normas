@@ -1,0 +1,9 @@
+DESIGNA PERITOS MENSURADORES DE PERTENENCIAS MINERAS, PARA EL AÑO 1999
+Santiago, 28 de diciembre de 1998.- Hoy se decretó lo que sigue:
+Núm. 372.- Vistos: Las solicitudes y antecedentes que se tuvieron a la vista; lo informado y propuesto por el Servicio Nacional de Geología y Minería, en Oficio Ordinario Nº 1.839 de fecha 10 de diciembre de 1998; lo establecido en el inciso segundo del artículo 71 del Código de Minería; la resolución Nº 520 de 1996, de la Contraloría General de la República y sus modificaciones posteriores; el decreto supremo Nº 654 de 1994, del Ministerio del Interior y sus modificaciones posteriores; lo dispuesto en el Nº 8 del artículo 32 de la Constitución Política de la República, y
+Considerando:
+a) Que de acuerdo a lo dispuesto en el inciso segundo del artículo 71 de Código de Minería, la mensura debe llevarse a efecto, a elección del interesado, por un ingeniero civil de minas o por uno de los peritos que anualmente designe, para cada Región, el Presidente de la República.
+b) Que para dar cumplimiento al referido precepto legal, el Servicio Nacional de Geología y Minería ha efectuado un proceso de inscripción y selección de postulantes, para ser designados peritos mensuradores para el año 1999.
+c) Que el referido Servicio ha dado por terminado el proceso de selección, aprobando las solicitudes de una nómina de 167 (ciento sesenta y siete) postulantes, con sus correspondientes certificados de títulos, de los cuales 162 (ciento sesenta y dos) son antiguos y 5 (cinco) son postulantes nuevos.
+d) Que en consecuencia y, en cumplimiento a lo dispuesto en el inciso segundo del artículo 71 del Código de Minería, se hace imprescindible designar a los expertos seleccionados, en calidad de peritos mensuradores, para el año 1999, en las Regiones Primera a Décima Segunda y Región Metropolitana.
+D e c r e t o:
