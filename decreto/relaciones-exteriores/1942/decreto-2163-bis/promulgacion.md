@@ -1,0 +1,1 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los seis días del mes de Noviembre del año mil novecientos cuarenta y dos.- JUAN ANTONIO RIOS M.- Joaquín Fernández F.
