@@ -1,1 +1,0 @@
-Artículo 14.- En casos especiales la Dirección de Obras Municipales podrá exigir para la construcción de una obra requisitos no estipulados en esta Ordenanza, pero cuya adopción será impuesta por la técnica de la construcción.

@@ -1,1 +1,0 @@
-Artículo 241.- Las disposiciones anteriores no rigen para las construcciones destinadas a contener uno o dos animales destinados al uso del dueño de la habitación; pero, en todo caso, deberán cumplir con las disposiciones que consulte el Código Sanitario y demás que fijan sobre el particular.

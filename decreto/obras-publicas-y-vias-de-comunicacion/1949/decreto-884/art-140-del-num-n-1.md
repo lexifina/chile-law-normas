@@ -1,1 +1,0 @@
-Artículo 140.- Los locales destinados a talleres y habitaciones de cuidadores deben ser construídos contra incendio, con accesos a escaleras independientes de las destinadas a los espectadores y al escenario.

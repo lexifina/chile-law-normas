@@ -1,1 +1,0 @@
-Artículo 329.- En los casos de calderas a vapor con alimentadores automáticos de carboncillo, petróleo o gas, la caldera deberá contar con un dispositivo automático que apague el quemador tan pronto como el agua baja del nivel de seguridad.
