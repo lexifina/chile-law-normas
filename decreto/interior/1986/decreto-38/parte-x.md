@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo único del Decreto Supremo No. 950, de 1984, del Ministerio del Interior, en el sentido que la expresión "tres ingresos mínimos" se sustituye por la expresión "seis ingresos mínimos". El presente Decreto Supremo regir a contar de la fecha de su publicación en el Diario Oficial y no tendra efecto retroactivo.
