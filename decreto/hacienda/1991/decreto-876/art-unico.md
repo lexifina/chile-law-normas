@@ -1,0 +1,3 @@
+Artículo único: Introdúcense las siguientes modificaciones al Decreto Supremo N° 1.165, de 1990, de Hacienda, que autorizó la contratación de una línea de crédito con A. B. Svensk Exportkredit de Suecia, hasta por la suma total de US$ 10.000.000.-
+1. En el número 3, en lo referente a la mortización de la línea de crédito, reemplazar la frase "...venciendo la primera de ellas no antes de 4 1/2 años después de la entrada en vigencia del convenio", por la siguiente: "...venciendo la primera de ellas no antes de 4 años 4 meses después de la entrada en vigencia del Convenio".
+2. En el número 3, en lo referente al período de gracia de la línea de crédito, reemplazar la frase "No menos de 4 1/2 años", por la siguiente: "No menos de 4 años 4 meses".
