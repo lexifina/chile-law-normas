@@ -1,0 +1,1 @@
+Art. 2.o En la terna que se forme para proveer el cargo de juez de Letras de Mayor Cuantía, en cada uno de los territorios en que actualmente funciona un juez de Letras de Menor Cuantía, con nombramiento de tal, éste será incluído en ella sin necesidad de presentarse al concurso.
