@@ -1,0 +1,1 @@
+Anótese, infórmese, al Señor Intendente de la Región de Los Lagos, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Departamentos de este Municipio.- Martha Henkes Nielsen, Alcaldesa de Entre Lagos.- Heriberto Hott Contreras, Secretario Municipal.
