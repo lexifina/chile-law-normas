@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para pagar a don Lorenzo Miranda Avila, ex-subdelegado de Caracoles, el sueldo correspondiente a dicho empleo que dejó de percibir desde el 1.° de Febrero de 1892 hasta el 25 de Enero de 1893, por no haberse consultado fondos en los presupuestos respectivos.
