@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Manuel Fernando Allendes Pulgar, Rut. 7.845.170-K, grado 10º EU. Nivel II del Escalafón de Abogados, para que se desempeñe como Abogado Provincial de todas las provincias que comprende la jurisdicción de la VII Región, en caso de ausencia o impedimento del respectivo Abogado Provincial.
