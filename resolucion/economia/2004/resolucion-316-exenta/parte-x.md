@@ -1,9 +1,15 @@
 1º.- La distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta Engraulis ringens y Sardina común Strangomera bentincki en la VIII Región para el periodo enero-diciembre de 2004 sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, se efectuará de la siguiente manera:
 1) Pesquería artesanal de Anchoveta
 a) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y otras, Agremar A.G., Registro de Asociaciones Gremiales Nº 373-8: 49.500 toneladas anuales, fraccionadas de la siguiente manera:
-- 42.075 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
-- 4.950 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
-- 2.475 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
+- 42.075 toneladas a ser capturadas en el período
+comprendido entre la fecha de la presente
+resolución y el 30 de abril de 2004.
+- 4.950 toneladas a ser capturadas en el período
+comprendido entre el 1º de mayo y el 31 de
+agosto de 2004.
+- 2.475 toneladas a ser capturadas en el período
+comprendido entre el 1º de septiembre y el 31
+de diciembre de 2004.
 b) Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 5.963,108 toneladas anuales, fraccionadas de la siguiente manera:
 - 5.068,642 toneladas a ser capturadas en el
 período comprendido entre la fecha de la presente
@@ -86,8 +92,7 @@ agosto de 2004.
 - 17 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-j) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Tumbes, Registro Sindical Unico: 08.05.057: 9.000 toneladas anuales, fraccionadas de la siguiente manera:
-- 7.650 toneladas a ser capturadas en el período
+j) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Tumbes, Registro Sindical Unico: 08.05.057: 9.000 toneladas anuales, fraccionadas de la siguiente manera: - 7.650 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 900 toneladas a ser capturadas en el período
@@ -117,8 +122,7 @@ agosto de 2004.
 - 15 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-m) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (Agemapar), Registro de Asociaciones Gremiales: 376-8: 5.850 toneladas anuales, fraccionadas de la siguiente manera:
-- 4.973 toneladas a ser capturadas en el período
+m) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (Agemapar), Registro de Asociaciones Gremiales: 376-8: 5.850 toneladas anuales, fraccionadas de la siguiente manera: - 4.973 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 585 toneladas a ser capturadas en el período
@@ -138,8 +142,7 @@ agosto de 2004.
 - 157 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-ñ) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-10.236,892 toneladas anuales, fraccionadas de la siguiente manera:
+ñ) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 10.236,892 toneladas anuales, fraccionadas de la siguiente manera:
 - 8.701,358 toneladas a ser capturadas en el
 período comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
@@ -200,8 +203,7 @@ agosto de 2004.
 - 2.200 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31 de
 diciembre de 2004.
-f) Sindicato de Trabajadores Independientes de Pescadores artesanales de Caleta Coliumo, Registro Sindical Único: 08.06.27: 14.547 toneladas anuales, fraccionadas de la siguiente manera:
-- 12.365 toneladas a ser capturadas en el período
+f) Sindicato de Trabajadores Independientes de Pescadores artesanales de Caleta Coliumo, Registro Sindical Único: 08.06.27: 14.547 toneladas anuales, fraccionadas de la siguiente manera: - 12.365 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 1.455 toneladas a ser capturadas en el período
@@ -220,9 +222,9 @@ agosto de 2004.
 - 1 tonelada a ser capturada en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-h) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Buzos y Actividades Conexas Puerto Coronel, Registro Sindical Único: 08.07.183:
-135 toneladas anuales, fraccionadas de la siguiente manera:
-- 115 toneladas a ser capturadas en el período comprendido entre la fecha de la presente
+h) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Buzos y Actividades Conexas Puerto Coronel, Registro Sindical Único: 08.07.183: 135 toneladas anuales, fraccionadas de la siguiente manera:
+- 115 toneladas a ser capturadas en el período
+comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 14 toneladas a ser capturadas en el período
 comprendido entre el 1º de mayo y el 31 de
@@ -240,8 +242,7 @@ agosto de 2004.
 - 19 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-j) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Tumbes, Registro Sindical Unico: 08.05.057: 11.000 toneladas anuales, fraccionadas de la siguiente manera:
-- 9.350 toneladas a ser capturadas en el período
+j) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Tumbes, Registro Sindical Unico: 08.05.057: 11.000 toneladas anuales, fraccionadas de la siguiente manera: - 9.350 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 1.100 toneladas a ser capturadas en el período
@@ -260,8 +261,7 @@ agosto de 2004.
 - 31 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-l) Sindicato Pescadores artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único:
-08.05.178: 358 toneladas anuales, fraccionadas de la siguiente manera:
+l) Sindicato Pescadores artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único: 08.05.178: 358 toneladas anuales, fraccionadas de la siguiente manera:
 - 304 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
@@ -271,8 +271,7 @@ agosto de 2004.
 - 18 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-m) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (Agemapar), Registro de Asociaciones Gremiales: 376-8: 7.150 toneladas anuales, fraccionadas de la siguiente manera:
-- 6.078 toneladas a ser capturadas en el período
+m) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (Agemapar), Registro de Asociaciones Gremiales: 376-8: 7.150 toneladas anuales, fraccionadas de la siguiente manera: - 6.078 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
 - 715 toneladas a ser capturadas en el período
@@ -292,8 +291,7 @@ agosto de 2004.
 - 192 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el 31
 de diciembre de 2004.
-ñ) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-12.626,266 toneladas anuales, fraccionadas de la siguiente manera:
+ñ) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 12.626,266 toneladas anuales, fraccionadas de la siguiente manera:
 - 10.732,326 toneladas a ser capturadas en el
 período comprendido entre la fecha de la presente
 resolución y el 30 de abril de 2004.
@@ -304,8 +302,7 @@ de agosto de 2004.
 comprendido entre el 1º de septiembre y el 31 de
 diciembre de 2004.
 2.- Los armadores artesanales no afiliados a las organizaciones individualizadas en el numeral 1º de la presente resolución, sea que estén afiliados a otras organizaciones o no integren ninguna organización, titulares de embarcaciones de eslora igual o superior a 15 metros o que hubieren obtenido su inscripción en el Registro Pesquero Artesanal en la pesquería correspondiente en virtud de la resolución Nº 815 de 2003, de esta Subsecretaría, podrán optar, entre la fecha de la presente resolución y el 29 de febrero del presente año, por incorporarse a las organizaciones individualizadas en el numeral 1º de la presente resolución, cuya cuota asignada sea superior a 1.500 toneladas anuales de Anchoveta y Sardina común, consideradas en conjunto.
-Los armadores artesanales que ejerzan la opción indicada en el inciso anterior incrementarán la cuota asignada a la organización a que se hubieren incorporado en 700 toneladas anuales de Anchoveta y Sardina común consideradas en conjunto descontando las capturas que se hubieren efectuado a la fecha de hacer efectiva la incorporación. Dicho incremento se hará efectivo por resolución de esta Subsecretaría.
-3.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
+Los armadores artesanales que ejerzan la opción indicada en el inciso anterior incrementarán la cuota asignada a la organización a que se hubieren incorporado en 700 toneladas anuales de Anchoveta y Sardina común consideradas en conjunto descontando las capturas que se hubieren efectuado a la fecha de hacer efectiva la incorporación. Dicho incremento se hará efectivo por resolución de esta Subsecretaría. 3.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 4.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, y Sardina común y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 5.- Las fracciones asignadas de conformidad con el numeral 1º de la presente resolución se regirán por las siguientes reglas:
 a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 1º de la presente resolución, se permitirá su captura en calidad de fauna acompañante en la pesca dirigida a Sardina común hasta un 20% medido en peso por viaje de pesca, conforme lo indicado en el decreto exento Nº 825, de 2003, citado en Visto. Las capturas efectuadas en esta calidad se imputarán a prorrata a las fracciones autorizadas para los períodos siguientes. La misma regla se aplicará respecto de las fracciones autorizadas de Sardina común.
@@ -313,18 +310,21 @@ b) En el evento que las fracciones señaladas en el numeral 1º de la presente r
 c) Los excesos en la extracción de la fracción autorizada en el período respectivo, se descontarán de la fracción autorizada para el periodo siguiente.
 d) Las organizaciones de pescadores artesanales, cuya cuota asignada sea igual o inferior a 1.500 toneladas anuales de Anchoveta y Sardina común, consideradas en conjunto, podrán continuar operando una vez agotada la fracción asignada al período respectivo, imputándose sus capturas a la cuota establecida en el mismo período para los pescadores artesanales no afiliados a las organizaciones individualizadas en el numeral 1º de la presente resolución, sea que estén afiliados a otras organizaciones o no integren ninguna organización.
 e) Los remanentes no capturados dentro del periodo respectivo se someterán a las siguientes reglas:
-I. Los remanentes no capturados por las organizaciones que se señalan a continuación, correspondientes a la diferencia entre la cuota que en cada caso se indica en las tablas siguientes y la captura efectivamente realizada en el periodo respectivo, serán redistribuidos por resolución de la Subsecretaría, previo informe del Servicio:
+I. Los remanentes no capturados por las
+organizaciones que se señalan a continuación,
+correspondientes a la diferencia entre la cuota
+que en cada caso se indica en las tablas
+siguientes y la captura efectivamente realizada
+en el periodo respectivo, serán redistribuidos
+por resolución de la Subsecretaría, previo
+informe del Servicio:
 Anchoveta:
 Abril Mayo-agosto Septiembre-
 diciembre
 Agremar A.G. (numeral
 1º letra a) 43.065 5.445 990
 A.G. San Vicente (
-numeral 1º letra b) 4.320 540 540
-A. G. de Coronel
-(numeral 1º letra e) 24.165 5.917 5.917
-S.T.I. Caleta Tumbes
-(numeral 1º letra j) 7.200 900 900
+numeral 1º letra b) 4.320 540 540 A. G. de Coronel (numeral 1º letra e) 24.165 5.917 5.917 S.T.I. Caleta Tumbes (numeral 1º letra j) 7.200 900 900
 Agemapar (numeral
 1º letra m) 4.388 292 1.170
 Sardina común:
@@ -335,20 +335,13 @@ Agremar A.G.
 letra a) 52.635 6.655 1.210
 A.G. San Vicente
 (numeral 1º
-letra b) 5.280 660 660
-A. G. de Coronel
-(numeral 1º
-letra e) 29.535 7.232 7.232
-S.T.I. Caleta
+letra b) 5.280 660 660 A. G. de Coronel (numeral 1º letra e) 29.535 7.232 7.232 S.T.I. Caleta
 Tumbes (numeral
 1º letra j) 8.800 1.100 1.100
 Agemapar (numeral
 1º letra m) 5.363 357 1.430
 Anchoveta:
-abril mayo-agosto septiembre-
-diciembre
-Arpropelar 54.000 6.750 6.750
-A.G. (numeral 1º
+abril mayo-agosto septiembre- diciembre Arpropelar 54.000 6.750 6.750 A.G. (numeral 1º
 letra c)
 S.T.I. Caleta 7.920 990 990
 Coliumo (numeral
@@ -385,8 +378,7 @@ anterior, serán redistribuidos por resolución
 de la Subsecretaría, previo informe del
 Servicio. La misma regla se aplicará a los
 remanentes no capturados por los pescadores
-artesanales no afiliados a las organizaciones
-individualizadas en el numeral 1º de la
+artesanales no afiliados a las organizaciones individualizadas en el numeral 1º de la
 presente resolución, sea que estén afiliados a
 otras organizaciones o no integren ninguna
 organización.
