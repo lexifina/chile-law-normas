@@ -1,0 +1,3 @@
+DETERMINA FORMATO DE RECETA CHEQUE Y RECETA MEDICA RETENIDA Y FIJA CLAVES CORRESPONDIENTES A ESTUPEFACIENTES Y PRODUCTOS SICOTROPICOS
+Núm. 42.- Santiago, 21 de Enero de 1985.- Visto: Lo dispuesto en los artículos 23 y 26 del decreto supremo Nº 404, de 2 de Noviembre de 1983, del Ministerio de Salud, y sus modificaciones, que aprueba el Reglamento de Estupefacientes; en los artículo 23 y 25 del decreto supremo Nº 405, de 2 de Noviembre de 1983, del Ministerio de Salud, y sus modificaciones, que aprueba el Reglamento de Productos Sicotrópicos; en la resolución Nº 1.050, de 1980, de la Contraloría General de la República, y teniendo presente las facultades que me confiere el decreto ley Nº 2.763, de 1979, dicto lo siguiente,
+Resolución:
