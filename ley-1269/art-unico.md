@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de veinte mil pesos al ítem 17 de la partida 59 del Presupuesto de Instruccion Pública para fomento del servicio de escuelas públicas de instruccion primaria i fundacion de nuevas escuelas.
