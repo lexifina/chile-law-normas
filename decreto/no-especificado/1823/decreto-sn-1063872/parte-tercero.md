@@ -1,0 +1,1 @@
+Art. 3.° La duración de la Junta será por sólo el término necesario para acordar con los representantes que remitan las provincias y en la forma que ellas determinen, la instalación del Gobierno General provisorio que debe convocar al Congreso y sólo durar hasta que éste se instale.

@@ -1,0 +1,1 @@
+Art. 17. Para el mejor acierto de la Junta Gubernativa en los negocios generales y de arduidad, se establece un Consejo compuesto de los 13 ciudadanos que ella elija, y cuya duración será la misma de la Junta.

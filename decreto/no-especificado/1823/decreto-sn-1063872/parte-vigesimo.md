@@ -1,0 +1,1 @@
+Art. 20. La Junta Gubernativa consultará con el Consejo los negocios que se han indicado en otros artículos, el aumento o disminución de tropas y toda providencia relativa a la guerra de independencia.
