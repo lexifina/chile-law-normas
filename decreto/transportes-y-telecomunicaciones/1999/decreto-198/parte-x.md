@@ -1,0 +1,4 @@
+1. Modifícase la concesión de Servicio Público de Repetidora Comunitaria del tipo URC-Convencional, otorgada a la empresa Amplitel Ingeniería y Representaciones Limitada, R.U.T. Nº 84.657.700-9, con domicilio en calle Pedro León Ugalde Nº 1464, comuna de Santiago, Región Metropolitana, mediante decreto supremo Nº 46 de 1990, del Ministerio de Transportes y Telecomunicaciones, a objeto de cambiar el nombre del titular, a Mauricio Robles y Compañía Limitada, R.U.T.
+Nº 78.562.680-K, con domicilio en calle Colón Nº 125, comuna de Los Angeles, VIII Región.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
