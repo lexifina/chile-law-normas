@@ -1,0 +1,1 @@
+Artículo Transitorio: Los Directores de cada Servicio Municipal dispondrán, desde la vigencia de la presente Ordenanza, un plazo de 10 días para notificar al personal del texto de ella como asimismo de las sanciones que serán objetos aquellos que no respetasen su texto.
