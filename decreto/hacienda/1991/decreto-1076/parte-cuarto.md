@@ -1,0 +1,1 @@
+Artículo Cuarto: El Subsecretario de Hacienda determinará las modalidades de funcionamiento de la Comisión Asesora; podrá invitar a participar en ella a personas o representantes de entidades que se estime conveniente oír para el mejor cumplimiento de las funciones de la Comisión; y, facilitará los medios necesarios para que realice su labor.
