@@ -1,0 +1,1 @@
+Artículo 29. Las adquisiciones de bienes corporales e incorporales muebles podrán efectuarse por el sistema de Propuesta Privada hasta por el monto máximo fijado anualmente por el Comandante en Jefe Institucional respectivo, el que en caso alguno podrá exceder de mil Unidades Tributarias Mensuales.

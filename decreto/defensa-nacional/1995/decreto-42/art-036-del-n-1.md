@@ -1,0 +1,1 @@
+Artículo 36. Resuelta la adquisición se extenderá la respectiva "Orden de Compra" que será suscrita por la autoridad Institucional competente, registrándose en las correspondientes cuentas de la ejecución presupuestaria.

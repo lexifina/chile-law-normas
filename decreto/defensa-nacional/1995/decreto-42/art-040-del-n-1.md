@@ -1,0 +1,1 @@
+Artículo 40. Son retirados del servicio todos los bienes muebles, materiales o especies que, por el estado en que se encuentran o por no tener aplicación no pueden prestar servicios eficientes para los fines a que fueron destinados.

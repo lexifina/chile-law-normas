@@ -1,0 +1,1 @@
+Artículo 4. El presente reglamento no se aplicará a las adquisiciones y enajenaciones de material de guerra, a las de las leyes n°s. 7.144, 12.856, 12.867, 17.174, 18.476 y a las que se efectúen directamente en el extranjero u otras que se hagan en virtud de leyes especiales.

@@ -1,0 +1,1 @@
+Artículo 39. Son excluidos del servicio, todos los bienes muebles, materiales y especies que, por efectos del uso, vejez, descomposición, destrucción natural o por otros motivos pierden su valor o aplicación.
