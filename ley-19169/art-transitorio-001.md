@@ -1,0 +1,1 @@
+Artículo 1°.- Cuando no existan galardonados en las disciplinas que permitan obtener los premios que establece esta ley, el jurado faltante será designado por los demás miembros del respectivo jurado.
