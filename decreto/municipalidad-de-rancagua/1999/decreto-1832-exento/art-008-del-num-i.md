@@ -1,0 +1,2 @@
+Artículo 8º: Al momento de dejar debidamente estacionado su vehículo, el conductor deberá introducir en el parquímetro frente al cual lo ha ubicado, una o más fichas de estacionamiento, según el tiempo que va a permanecer en el lugar.
+En caso de las áreas de control de estacionamiento por máquina tiqueadora y/o tarjetas, el conductor deberá cancelar el tiempo utilizado al guardia destinado por el concesionario de acuerdo a las condiciones definidas en los contratos respectivos.

@@ -1,0 +1,1 @@
+Artículo 2º: Las áreas de control de estacionamientos se definirán principalmente, en los lugares que el Municipio determine, mediante resoluciones alcaldicias que deberán publicarse con la debida anticipación y oportunidad.

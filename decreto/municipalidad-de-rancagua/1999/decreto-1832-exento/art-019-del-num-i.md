@@ -1,0 +1,1 @@
+Artículo 19º: La fiscalización y su supervigilancia del cumplimiento de las disposiciones de la presente ordenanza corresponderán al Cuerpo de Carabineros de Chile y a los inspectores municipales que la Alcaldía designe para el efecto.

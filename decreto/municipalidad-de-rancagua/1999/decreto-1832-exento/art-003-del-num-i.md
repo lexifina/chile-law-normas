@@ -1,0 +1,1 @@
+Artículo 3º: El Municipio podrá disponer la instalación, eliminación y traslado de un determinado número de áreas de control de estacionamiento, según las circunstancias lo ameriten. En tales casos, se dictarán las correspondientes resoluciones que se informarán con la debida antelación y oportunidad.
