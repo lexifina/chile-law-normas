@@ -1,1 +1,0 @@
-Art. transitorio. Los Contratistas inscritos en más de una Región, a la fecha de la promulgación del presente Decreto podrán seguir renovando su inscripción en cada una de ellas o bien sólo en aquella que lo deseen.
