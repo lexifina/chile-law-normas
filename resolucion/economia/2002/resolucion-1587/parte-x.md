@@ -1,0 +1,1 @@
+Por resolución Nº1.587, de 1 de agosto de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº201101017 presentada por LUDWIG MAX PAUL VETTER HUBEL, para instalar y operar un centro de cultivo ubicado en Golfo Coronados, Playa La Yegua, X Región.
