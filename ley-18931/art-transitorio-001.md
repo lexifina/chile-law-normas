@@ -1,0 +1,1 @@
+Artículo transitorio.- El Registro Nacional de Conductores de Vehículos Motorizados, mediante una o más resoluciones de su Jefe Superior, eliminará. de oficio o a petición de parte, todas aquellas anotaciones que no fueren procedentes, según la modificación introducida al número 2 del artículo 211 de la ley N° 18.290.
