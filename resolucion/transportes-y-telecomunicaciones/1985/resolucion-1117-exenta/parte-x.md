@@ -1,0 +1,1 @@
+1.- Rectifícase la resolución exenta Nº 1.061, de 1985, publicada en el Diario Oficial del 16 de Mayo de 1985, en su página tercera, en el sentido de que el subtítulo del Tercer Grupo Geográfico es Asia y Oceanía, y no como señala el punto 1.- del cuadro Encomiendas Internacionales (Aéreas) de esta página.
