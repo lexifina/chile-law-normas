@@ -1,0 +1,1 @@
+Artículo 3°.- La modificación de los límites de la jurisdicción territorial de los Juzgados que se crean con competencia exclusiva para asuntos penales en el departamento Presidente Aguirre Cerda será fijada por el Presidente de la República, previo informe de la respectiva Corte de Apelaciones.
