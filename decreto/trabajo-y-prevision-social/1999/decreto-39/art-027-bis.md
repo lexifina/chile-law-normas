@@ -1,0 +1,1 @@
+Artículo 27º bis.- No existiendo los documentos referidos en el artículo precedente, respecto de los ex trabajadores señalados en los incisos tercero y cuarto del artículo 12º de la ley Nº 19.234, para la determinación de su pensión, se presumirá como renta de naturaleza imponible, la renta máxima legal imponible correspondiente a los meses exigidos para dicho cálculo.
