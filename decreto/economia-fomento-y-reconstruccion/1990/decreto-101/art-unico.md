@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha, a don Jorge Antonio Marshall Rivera en el cargo de Subsecretario de Economía, Fomento y Reconstrucción, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
