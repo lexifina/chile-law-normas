@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación La Casa del Señor", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 18 de abril de 1984 y 13 de enero de 1986, otorgadas ante, los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur y doña Elba Sanhueza Muñoz, respectivamente.
