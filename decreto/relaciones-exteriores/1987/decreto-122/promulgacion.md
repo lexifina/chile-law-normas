@@ -1,0 +1,2 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a los trece días del mes de febrero de mil novecientos ochenta y siete.- AUGUSTO PINOCHET UGARTE.- Capitán Genera], Presidente de la República.- Sergio Covarrubias Sanhueza, Ministro de Relaciones Exteriores subrogante.
+Lo que transcribo a US. para su conocimiento. Carlos Negri Chiorrini, Embajador, Director General Administrativo.
