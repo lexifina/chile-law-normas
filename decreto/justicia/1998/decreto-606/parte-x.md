@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Educacional San Juan del Castillo'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonios las escrituras públicas de fechas 5 de marzo de 1997 y 12 de mayo de 1998, ambas otorgadas ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
