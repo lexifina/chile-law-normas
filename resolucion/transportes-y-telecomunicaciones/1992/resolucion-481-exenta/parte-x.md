@@ -1,0 +1,2 @@
+Agrégase a las excepciones establecidas en el No. 5, de la Resolución No. 231 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, publicada en el Diario Oficial de fecha 25 de marzo de 1992, la siguiente letra q:
+"q.- Buses y Taxibuses de servicio público de la locomoción colectiva urbana que tengan instalado un filtro o purificador catalítico cuyos índices de emisión de contaminantes no sobrepasen los máximos permitidos.
