@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 298 DE 1996, QUE DELEGA EN AUTORIDADES Y EN EL SECRETARIO MINISTERIAL DE EDUCACION DE LA REGION METROPOLITANA LA FACULTAD DE CELEBRAR CONTRATOS SOBRE MATERIAS QUE INDICA
+Núm. 449.- Santiago, 16 de noviembre de 2001.- Visto: Lo dispuesto en los artículos 23 y 43 de la ley Núm. 18.575 - Orgánica Constitucional de Bases Generales de la Administración del Estado; artículos 1º, 4º y 14º de la ley Núm. 18.956 - Reestructura del Ministerio de Educación Pública; ley Núm. 18.803; decreto supremo de Hacienda Nº 21 de 1990; decreto ley Nº 2.879 de 1979 y la resolución Nº 520 de 1996 de la Contraloría General de la República, dicto la siguiente
+R e s o l u c i ó n:
