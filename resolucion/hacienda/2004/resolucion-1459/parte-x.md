@@ -1,0 +1,2 @@
+1.- Desígnase a la abogado doña Patricia Mabel Cavieses Pizarro, Rut 10.485.14-2, Profesional grado 11º EU, a contrata, para que ejerza la función de abogado del Servicio de Tesorerías a contar del 16 de agosto de 2004, con jurisdicción en todas las comunas de la Provincia de San Antonio.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de Valparaíso.
