@@ -1,0 +1,19 @@
+AUTORIZA SISTEMA EXCEPCIONAL DE DISTRIBUCION DE LA JORNADA DE TRABAJO Y DE DESCANSO A EMPRESAS DE MUELLAJE
+(Resolución)
+Núm. 59.- Santiago, 2 de febrero de 2001.- Vistos:
+1) La facultad que me confiere el inciso final del artículo 38 del Código del Trabajo; y
+2) La jurisprudencia administrativa dictada por este Servicio sobre la materia; y
+Considerando:
+1) Que mediante diversas solicitudes de los últimos meses, distintas empresas de muellaje han solicitado de esta Dirección autorización para establecer un sistema excepcional de distribución de la jornada de trabajo y de descansos respecto de los trabajadores portuarios permanentes cuya remuneración está compuesta por un sueldo base más un bono o asignación por turno o jornada realizado, consistente en seis o menos días de trabajo, con un día de descanso en el ciclo semanal, a lo menos, laborando sobre la base de lo que se denomina en el sector ''turno por medio'', ''turno intercalado'' o ''turno alternado'', esto es, a vía de ejemplo, laborar sucesivamente el 1º, 3º y 2º turno, con una jornada ordinaria semanal de un máximo de 48 horas, a razón de 7:30 horas máximo cada turno o jornada, con 8 horas mínimo de descanso entre turno y turno o jornada y jornada, más, según el caso, un número de horas extraordinarias que no excederá de 2 horas diarias ni de 12 horas en el ciclo semanal.
+2) Tales solicitudes se han fundamentado en las siguientes consideraciones:
+a) Que el arribo de las naves a los puertos es totalmente irregular, siendo imposible programar con precisión sus llegadas ni la duración de su atención, produciéndose flujos muy variables de trabajo.
+b) Que lo anterior impide prever o programar una dotación fija de los servicios laborales, requeridos para cubrir dicha atención.
+c) Que, contratar a los trabajadores portuarios permanentes contratados bajo esta modalidad, ha permitido brindar a éstos empleos de mayor calidad y a la vez beneficia a las empresas al poder contar en forma estable con personal más capacitado y confiable, lo que redunda en un factor de modernización y eficiencia del trabajo portuario necesario para el desarrollo del país.
+d) Que, los trabajadores portuarios permanentes a los que se refieren las solicitudes, cuentan con una remuneración adicional por laborar turnos -cualquiera sea la denominación de ésta- por lo que al laborar más turnos en el sistema indicado y, sin perjuicio de otros beneficios que pudieran percibir, obtienen una mayor remuneración, lo que explica su plena conformidad con el mismo.
+e) Que, el sistema planteado respeta el régimen de descansos contemplado en la legislación laboral vigente;
+3) Que, efectivamente, consta que diversas organizaciones de trabajadores portuarios permanentes han manifestado su conformidad con el sistema de trabajo de ''turno alternado''.
+4) Que, actualmente las labores portuarias se encuentran en un intenso proceso de cambio y reformulación, que es de público conocimiento;
+5) Que, las faenas de que se trata se encuentran expresamente consignadas en el Nº 6 del artículo 38 del Código del Trabajo;
+6) Que, por lo expuesto, cabe sostener que se está en presencia de un caso calificado, respecto del cual no es posible aplicar las normas generales, lo que faculta al Director del Trabajo para autorizar un sistema excepcional de distribución de jornada de trabajo y descansos para el personal en referencia, con las características que se señalan en la parte resolutiva de la presente resolución; y
+7) Que, de acuerdo a los principios generales de Derecho y disposiciones constitucionales es necesario que Estado y sus órganos administrativos, presten un trato igualitario a todos los ciudadanos involucrados en sus decisiones, siendo necesario dictar una resolución que fije criterios y conceptos de aplicación general para el sector portuario.
+R e s u e l v o:
