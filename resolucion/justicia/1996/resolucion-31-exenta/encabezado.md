@@ -1,0 +1,6 @@
+CREA SUBOFICINA DE REGISTRO CIVIL EN LA LOCALIDAD DE MONTE AGUILA, COMUNA DE CABRERO, DEPENDIENTE DE LA OFICINA DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION DE CABRERO
+Santiago, 9 de abril de 1996.- Hoy se resolvió lo que sigue:
+Núm. 31 exenta.- Vistos: Lo preceptuado en el artículo 348 del Decreto con Fuerza de Ley N° 2.128 de 1930, Reglamento Orgánico del Servicio de Registro Civil, lo informado por el Sr. Alcalde de la I. Municipalidad de Cabrero, por el Director Regional (S) de la VIII Región de la Araucanía y por el Instituto Nacional de Estadísticas, y lo dispuesto por el Decreto Exento N° 101 de 1996, del Ministerio de Justicia, que suprime la circunscripción de Registro Civil de Monte Aguila y anexa su territorio jurisdiccional a la de Cabrero, y
+Considerando:
+Que el Decreto Exento antes citado dispone la creación de una Suboficina de Registro Civil, dependiente de la Oficina de Cabrero, en la localidad de Monte Aguila, con el objeto de atender a la población residente en las proximidades de esa localidad, y Teniendo presente la Resolución N° 55 de 1992, de la Contraloría General de la República, y las facultades que me confieren la Ley N° 4808 y el DFL N° 2128 de 1930, dicto la siguiente:
+Resolución:
