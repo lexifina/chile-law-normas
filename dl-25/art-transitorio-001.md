@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-3} Artículo 1°.- Sin perjuicio de lo dispuesto en el artículo 2°, las personas que se desempeñen como Alcaldes continuarán sirviendo este cargo mientras las autoridades correspondientes no hayan designado a sus reemplazantes o ellos mismos hayan sido confirmados en sus cargos.
