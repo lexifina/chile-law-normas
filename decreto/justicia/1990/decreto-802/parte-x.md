@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Menonita", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 21 de abril de 1989 y 28 de marzo y 31 de mayo de 1990, otorgadas ante los Notarios Públicos de Santiago, don Max Eduardo Ordóñez Urbina, suplente de doña Gloria Cortés Escaida, la primera y ante esta última, la segunda y tercera.
