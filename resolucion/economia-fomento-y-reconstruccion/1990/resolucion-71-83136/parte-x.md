@@ -1,0 +1,2 @@
+1) Apruébase la fusión por incorporación de la Cooperativa de Vivienda y Servicios Habitacionales Olimpo Limitada a la Cooperativa de Financiamiento Construcción y Servicios Habitacionales de Vivienda Habitacoop Limitada, con la transferencia de todos sus activos y pasivos a la cooperativa subsistente, cuyo nombre y estatutos adoptarán a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2) Cancélase la personalidad jurídica de la Cooperativa de Vivienda y Servicios Habitacionales Olimpo Limitada.
