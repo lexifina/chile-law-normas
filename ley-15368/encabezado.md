@@ -1,0 +1,4 @@
+Ley núm. 15.368
+AUMENTA, POR GRACIA, LA PENSION DE DOÑA JOSEFINA ALDA SUAREZ VIUDA DE RUBIO Y LA DE SUS HIJOS INTERDICTOS JORGE, ELLENA, MARTA Y MARTIN RUBIO FLORES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
