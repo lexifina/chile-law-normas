@@ -1,0 +1,2 @@
+1º Sustitúyase la letra g) del artículo 6º de la resolución 481 de 2000 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, por la siguiente: ''Buses de transporte privado de personal y los vehículos a gas, siempre y cuando estos últimos porten la correspondiente autorización para circular como parte de proyectos pilotos aprobados en conformidad al DS 55/98, del Ministerio de Transportes y Telecomunicaciones''.
+2º Lo dispuesto en la presente resolución comenzará a regir a partir del día 1 de junio del presente año.
