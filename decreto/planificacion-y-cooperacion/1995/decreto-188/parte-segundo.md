@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto, a contar del 1° de Junio de 1995, el Decreto Supremo N° 357, de 1993, del Ministerio de Planificación y Cooperación, que designó representante del Fondo de Solidaridad e Inversión Social para la III Región de Atacama a don Plácido Osvaldo Avila Castro, Secretario Regional de Planificación y Coordinación en dicha región.
