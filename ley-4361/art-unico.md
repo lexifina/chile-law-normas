@@ -1,0 +1,1 @@
+Artículo único. Apruébase la Convención sobre Uniformidad de Nomenclatura para Clasificación de Mercaderías, acordada y subscrita en la Quinta Conferencia Panamericana de Santiago, con fecha 3 de Mayo de 1923.
