@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por el Dr. Carlos Fernández Ricci, RUN 3.950.198-8, al cargo de Director del Servicio de Salud Araucanía Norte, titular grado 2º EUS, a contar del 1 de abril de 2001.
+2.- Déjase establecido que el Dr. Fernández Ricci no se encuentra acogido a reposo preventivo, está sometido a sumario administrativo del cual no emanan antecedentes serios para ser alejado de la Institución por aplicación de medida disciplinaria de destitución.
