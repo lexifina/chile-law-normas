@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y la Comunidad Económica Europea, de Financiación del Proyecto "Programa de Desarrollo del Sector de Fundición Ferrosa", suscrito el 12 de julio de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
