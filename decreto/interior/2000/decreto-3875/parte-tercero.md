@@ -1,0 +1,4 @@
+T I T U L O I I:
+Fondo Nacional Concursable de Proyectos para el Programa
+Comuna Segura: Compromiso Cien
+Artículo Tercero: Dispónese la conformación de un sistema de postulación de proyectos y asistencia técnica y económica al que podrán acceder organismos privados del país, tales como organizaciones comunitarias, personas jurídicas de derecho privado sin fines de lucro y otras, interesados en elaborar proyectos o programas y postular a su ejecución, encaminados a la prevención del delito, el que se denominará ''Fondo Nacional Concursable de Proyectos para el Programa Comuna Segura: Compromiso Cien'', y que se financiará con cargo a los recursos consultados en la asignación 25-33-030, del Programa de Seguridad y Participación Ciudadana, de la Ley de Presupuesto del Sector Público para el año 2001, que creó dicho Programa.
