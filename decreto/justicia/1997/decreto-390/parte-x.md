@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Cultural y de Estudios Sociales "Orlando Letelier del Solar"", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 2 de junio y 9 de octubre de 1995, otorgadas ante los Notarios Públicos de Santiago, doña Olimpia Schneider Moenne-Loccoz y don Jorge Soto Troncoso, suplente de la anterior, respectivamente.
