@@ -1,0 +1,1 @@
+Artículo segundo: Sustitúyase el artículo 6º por el siguiente: "Artículo 6º: La Empresa de Correos de Chile se reserva el derecho de denegar las solicitudes del Servicio de Franqueo Convenido a aquellos usuarios que impongan una cantidad mensual de envíos inferior a la por ella fijada.
