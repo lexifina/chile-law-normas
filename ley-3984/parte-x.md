@@ -1,0 +1,1 @@
+Autorízase al Presidente de la República para invertir hasta la suma de treinta y cinco mil pesos ($35,000), en los gastos que orijine la preparación y celebracion del Segundo Congreso Panamericano de Arquitectos, que se reunirá en Santiago, en el mes de setiembre próximo.
