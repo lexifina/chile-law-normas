@@ -1,0 +1,1 @@
+Otórgase el Patrocinio Oficial del Gobierno a la Primera Exposición del Hogar y Artesanal y la Primera Exposición del Mueble organizada por la Sociedad de Fomento Agrícola de Temuco Asociación Gremial, que se celebrará entre los días 30 de Abril y 03 de Mayo próximo en el Recinto de Exposiciones que posee dicha entidad en la ciudad mencionada.
