@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo de Educación N° 159 de 1996, en el sentido de eliminar en las letras b) de las letras A.-, B.- y C.- la expresión "Petición y aceptación de renuncia y", cambiando "t" minúscula de la palabra término por "T" mayúscula.
