@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, entréguese copia a los Departamentos Municipales, Carabineros de Chile, comuníquese y archívese.- Juan Eduardo Riquelme Venegas, Alcalde.- Patricia Ivette Vergara Gómez, Secretario Municipal.
