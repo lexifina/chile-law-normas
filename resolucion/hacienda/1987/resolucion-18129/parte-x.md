@@ -1,0 +1,3 @@
+A lugar a lo solicitado
+1.- Excepciónase a la Sociedad P. Garate e Hijos Ltda., Rut. Nº 89.201.600-3, del régimen normativo establecido en la resolución Nº Ex - 1.087, de 29 de agosto de 1978, que dispone el cambio de sujeto del IVA, en las operaciones que la misma señala.
+2.- La vigencia de esta autorización es a contar del día 1º del mes siguiente al de su publicación en el Diario Oficial y se mantendrá mientras el interesado dé cabal cumplimiento a las obligaciones señaladas en el Nº 2.3 de la resolución Nº Ex - 2.301 de 1986. El incumplimiento de estas obligaciones producirá la caducidad de esta excepción y la aplicación de las sanciones que fueren procedentes.
