@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese por carta certificada a la I. Municipalidad y CODECO de Pichidegua, notifíquese y archívese.- Juan Ramón Núñez Valenzuela, Intendente Regional y Presidente, COREDE VI Región. Carlos Rojas Labra Secretario Ejecutivo, COREDE VI Región.
