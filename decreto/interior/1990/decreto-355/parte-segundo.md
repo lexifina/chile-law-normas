@@ -1,0 +1,2 @@
+Artículo segundo: En caso alguno la Comisión podrá asumir funciones jurisdiccionales propias de los Tribunales de Justicia ni interferir en procesos pendientes ante ellos. No podrá, en consecuencia, pronunciarse sobre la responsabilidad que con arreglo a las leyes pudiera caber a personas individuales por los hechos de que haya tomado conocimiento.
+Si en el ejercicio de sus funciones la Comisión recibe antecedentes sobre hechos que revistan caracteres de delito, los pondrá sin más trámite a disposición del Tribunal que corresponda.
