@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Gran Hermandad Blanca, Chelas de los Maestros Ascendidos - Chile" o "Corporación Summit", la que también podrá usar el nombre abreviado de "Corporación - Summit - Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la licitada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de noviembre de 1985 y 09 de octubre de 1986, otorgadas ante el Notario Público de Viña del Mar, doña Irma Naranjo Quaglia.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
