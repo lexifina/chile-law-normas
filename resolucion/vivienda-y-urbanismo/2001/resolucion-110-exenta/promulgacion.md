@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en un diario de circulación regional y transcríbase.- Julio Fernández M., Secretario Regional Ministerial Vivienda y Urbanismo Región de Magallanes y de la Antártica Chilena Subrogante.
