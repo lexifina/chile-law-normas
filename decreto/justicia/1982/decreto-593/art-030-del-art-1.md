@@ -1,1 +1,0 @@
-Artículo 30.- Acordado por el directorio cualquier acto relacionado con las facultades indicadas en los artículos precedentes, lo llevará a cabo el presidente o quien lo subrogue en el cargo, conjuntamente con el tesorero u otro director, si aquél no pudiere concurrir. Ambos deberán ceñirse fielmente a los términos del acuerdo del directorio o de la asamblea en su caso.

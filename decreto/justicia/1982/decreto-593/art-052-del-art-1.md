@@ -1,1 +1,0 @@
-Artículo 52.- Aprobada por el Supremo Gobierno la disolución voluntaria o decretada la disolución forzada de la corporación, sus bienes pasará a____________________ (indicar el nombre de la Corporación con personalidad juridica vigente a la cual pasarán esos bienes).

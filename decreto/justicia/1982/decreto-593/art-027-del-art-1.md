@@ -1,2 +1,0 @@
-Artículo 27.- En caso de fallecimiento, ausencia, renuncia o imposibilidad definitivas de un director para el desempeño de su cargo, el Directorio le nombrará un reemplazante que durará en sus funciones sólo el tiempo que falte para completar su período al director reemplazado.
-Se entiende por ausencia o imposibilidad definitivas en los casos en que un miembro del Directorio no asista a sesión por un período de tres meses consecutivos.
