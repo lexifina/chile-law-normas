@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia IV Región, Gobernación Provincial de Limarí; Secretaría Comunal de Planificación y Coordinación, Secretaría Municipal, Jefes de Departamentos Municipales, publíquese en el Diario Oficial de la República de Chile, archívese.- Rodrigo Sugg Pierry, Alcalde.- Andrés Palma Rojas, Secretario Municipal.
