@@ -1,0 +1,1 @@
+Artículo 246.- Toda persona que por estrictas razones de trabajo deba ingresar, transitar o permanecer en las áreas de operación del "rajo", debe hacerlo premunido de elementos distintivos de alta visibilidad que denote su presencia a los operadores de equipos.

@@ -1,0 +1,1 @@
+Artículo 488.- En todos los lugares de superficie en que sea necesario, deben colocarse pararrayos adecuados para proteger las instalaciones de las sobretensiones debidas a la electricidad atmosférica.

@@ -1,0 +1,1 @@
+Artículo 116.- Todo trabajo de mantención, reparación, control y limpieza de una correa transportadora como de los sistemas que la componen, debe hacerse con ésta totalmente detenida, y deberá tener un sistema sonoro y luminoso de advertencia que se activará antes de la puesta en marcha de ésta.

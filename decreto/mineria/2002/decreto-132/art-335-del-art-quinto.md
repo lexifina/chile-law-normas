@@ -1,0 +1,1 @@
+Artículo 335.- Tanto en el almacenamiento, como en el manejo de sustancias reactivas y de soluciones del proceso, deberán adoptarse efectivas medidas de protección a la salud e integridad de las personas.

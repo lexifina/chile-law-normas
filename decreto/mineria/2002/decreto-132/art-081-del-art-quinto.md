@@ -1,0 +1,1 @@
+Artículo 81.- Toda excavación minera, tales como piques de traspaso, debe contemplar los sistemas de protección para evitar la caída a ellas de personas, de objetos o de materiales, hacia los niveles inferiores.

@@ -1,0 +1,1 @@
+Artículo 160.- En los piques para tránsito de personal y materiales que no estén protegidos o fortificados, se deberá disponer la acuñadura permanente a través de personal instruido y preparado para tales fines.

@@ -1,0 +1,1 @@
+Artículo 231.- Se deben colocar avisos visibles o señales luminosas para prevenir la existencia de línea de contacto en los cruces y bifurcaciones de las galerías con Ferrocarril eléctrico subterráneo.

@@ -1,0 +1,1 @@
+Artículo 476.- Toda máquina eléctrica debe estar dotada de un sistema de frenos complementario con la potencia requerida para detener el móvil y poseer los correspondientes sistemas de detección y extinción de incendios.

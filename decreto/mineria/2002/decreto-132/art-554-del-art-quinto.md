@@ -1,0 +1,1 @@
+Artículo 554.- Los circuitos de disparos deberán consistir en dos conductores en perfectas condiciones. Los conductores de la fuente de energía y los de la línea de disparo deberán estar completamente aislados y mantenidos libres de contactos con cualquier otro conductor eléctrico, líneas aéreas y/o charcos de agua.

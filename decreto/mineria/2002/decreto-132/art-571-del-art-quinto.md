@@ -1,0 +1,1 @@
+Artículo 571.- Nadie podrá retornar al área de disparo mientras ello no sea permitido por el Supervisor a cargo, quien instruirá por algún medio de comunicación o señales estandarizadas para tal efecto.

@@ -1,0 +1,1 @@
+Artículo 513.- Si el tren es energizado eléctricamente, por medio de un trole, los vagones que contienen explosivos se separarán uno o más carros detrás de la locomotora, fuera del alcance de los elementos de contacto con la línea de fuerza (trole).

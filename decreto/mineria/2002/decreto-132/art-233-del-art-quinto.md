@@ -1,0 +1,1 @@
+Artículo 233.- En las galerías de tracción con Ferrocarril eléctrico subterráneo se desviará el agua procedente del techo, evitando que caiga sobre los hilos de contacto o los alimentadores. La misma medida deberá tomarse cuando existan redes eléctricas en la galería, evitando el mojado de los cables e instalaciones.

@@ -1,0 +1,1 @@
+Artículo 111.- En las vías de ferrocarril, se deberá dejar a lo menos cincuenta centímetros (0.50 m) libres entre los bordes de los carros más anchos y los costados de cualquier excavación, muro o de otro equipo ferroviario que se encuentre detenido o en movimiento en una vía adyacente.

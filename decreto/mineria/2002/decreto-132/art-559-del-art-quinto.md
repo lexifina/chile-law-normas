@@ -1,0 +1,1 @@
+Artículo 559.- Para hacer la conexión de los terminales de los conductores de los detonadores y los conductores de la línea de disparo, se deberán usar pinzas especiales que mantengan cortocircuitado, en todo momento, el sistema. Dicho dispositivo estará formado por un conductor revestido, con una pinza (caimán) en cada extremo.

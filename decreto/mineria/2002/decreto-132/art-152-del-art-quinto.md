@@ -1,0 +1,1 @@
+Artículo 152.- Para el transporte, almacenamiento y manipulación de explosivos en las faenas subterráneas serán aplicables, en lo concerniente, las disposiciones contenidas en el Título XI del presente Reglamento.

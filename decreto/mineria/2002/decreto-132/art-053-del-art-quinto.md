@@ -1,0 +1,2 @@
+Artículo 53.- Si por cualquier razón, una persona debe introducir en el interior de una máquina su cuerpo o parte de él, la maquinaria deberá estar completamente bloqueada, desenergizada e inmóvil, enclavada de tal manera que no pueda moverse y lesionar a dicha persona o a otro. Tal operación será diseñada de forma que solamente la persona introducida en la máquina pueda desenclavarlo y que para hacerlo deba salir de ella.
+Este tipo de operaciones debe ser realizado mediante un procedimiento específico de trabajo seguro.

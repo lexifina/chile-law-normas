@@ -1,0 +1,1 @@
+Artículo 114.- La pendiente máxima de trabajo de una correa transportadora, en tramos inclinados, será de catorce grados (14º) sexagesimales; si ésta es mayor, se deberán utilizar correas diseñadas con elementos para retención de material.

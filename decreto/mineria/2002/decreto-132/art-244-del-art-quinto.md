@@ -1,0 +1,1 @@
+Artículo 244.- No se permitirá el trabajo simultáneo de equipos de carguío en bancos, ubicados a diferente cota sobre una misma vertical, cuando dichos trabajos representen un peligro para la integridad de las personas y/o equipos.

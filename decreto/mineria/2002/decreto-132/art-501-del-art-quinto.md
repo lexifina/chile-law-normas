@@ -1,0 +1,1 @@
+Artículo 501.- La construcción de Almacenes de Explosivos y la adquisición de explosivos quedarán sujetas a lo dispuesto por la Ley 17.798 sobre Control de Armas y Explosivos y sus Reglamentos Complementarios del Ministerio de Defensa Nacional.

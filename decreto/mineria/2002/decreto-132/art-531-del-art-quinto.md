@@ -1,0 +1,1 @@
+Artículo 531.- En toda mina deberá existir un libro para la información de los tiros quedados y su eliminación. Los Supervisores anotarán en dicho libro los tiros quedados detectados, eliminados o sin eliminar y respaldarán esta información con su firma.

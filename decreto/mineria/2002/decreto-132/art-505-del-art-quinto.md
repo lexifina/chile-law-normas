@@ -1,0 +1,1 @@
+Artículo 505.- El transporte de explosivos y su equipamiento cumplirán, en la vía pública, con las normas del Reglamento Complementario de la Ley Nº 17.798, y con las del Instituto Nacional de Normalización.

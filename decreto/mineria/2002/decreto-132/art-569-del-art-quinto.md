@@ -1,0 +1,1 @@
+Artículo 569.- Las tronaduras se avisarán por medio de procedimientos específicos, que alerten a los trabajadores tanto la iniciación de los tiros como la cesación del peligro. Todo lo anterior, debe estar indicado en el procedimiento interno de tronaduras de la Empresa.

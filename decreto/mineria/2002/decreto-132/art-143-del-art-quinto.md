@@ -1,0 +1,1 @@
+Artículo 143.- En todo caso, en lo que se refiere a temperaturas máximas y mínimas en los lugares de trabajo deberá acatarse lo dispuesto en el "Reglamento sobre condiciones Sanitarias Ambientales Básicas en los lugares de Trabajo", del Ministerio de Salud.

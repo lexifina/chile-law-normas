@@ -1,0 +1,1 @@
+Artículo 545.- Cuando se use cordón detonante para "primar" un cebo que irá en un barreno, éste se introducirá hasta al fondo de la perforación, cortando inmediatamente la guía del carrete. El cordón, se sostendrá firmemente para mantenerlo fuera del barreno como también separado de otros explosivos en la superficie, procurando que no interfiera en la operación de carguío.

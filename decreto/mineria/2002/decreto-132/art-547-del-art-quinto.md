@@ -1,0 +1,1 @@
+Artículo 547.- La iniciación de un disparo por medios eléctricos podrá adoptarse, sólo después que la Administración haya efectuado los análisis de riesgo pertinentes y dispuesto las medidas necesarias para evitar explosiones accidentales por inducción de corrientes indeseadas a los sistemas.

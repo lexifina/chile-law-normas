@@ -1,0 +1,1 @@
+Artículo 485.- Se prohíbe la utilización de extintores, espumantes o soluciones acuosas en el combate de incendios en instalaciones, equipos y dispositivos eléctricos energizados, solo está permitido el uso de agua cuando ésta es atomizada mediante equipos especiales aprobados por el Servicio.

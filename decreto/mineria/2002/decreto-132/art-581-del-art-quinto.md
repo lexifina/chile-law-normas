@@ -1,0 +1,1 @@
+Artículo 581.- Cuando el encendido de un disparo pueda dañar a otros dentro del área vecina, todos los barrenos que han sido cargados en el entorno, deberán ser incluidos y encendidos en la tronadura.
