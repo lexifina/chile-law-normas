@@ -1,0 +1,2 @@
+Núm. 10.- Santiago, 30 de Enero de 1995.- Visto: Los antecedenes adjuntos, lo informado por el Departamento de Cooperativas de esta Subsecretaría, lo dispuesto en los arts. 13 y 132 del decreto supremo N° 502 de 1978, del Ministerio de de Economía, Fomento y Reconstrucción, en la Ley N° 16.436, en el decreto supremo N° 505, de 1966, del mismo Ministerio, y en la resolución N° 55, de 1992, de la Contraloría General de la República.
+Resuelvo:
