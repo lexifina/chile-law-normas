@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo y Promoción de la Cultura Ecológica Reserva Nativa", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de junio y 28 de noviembre de 2001, otorgadas en la notaría pública de Santiago, de don Patricio Zaldívar Mackenna.
