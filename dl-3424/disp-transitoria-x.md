@@ -1,0 +1,1 @@
+Artículo transitorio.- Las sociedades que se hayan constituido conforme a las disposiciones del título que se deroga, mantendrán su existencia como sociedades mineras mixtas y seguirán rigiéndose por las normas de sus respectivos estatutos y por las de dicho título, que mantendrá su vigencia para tales efectos.
