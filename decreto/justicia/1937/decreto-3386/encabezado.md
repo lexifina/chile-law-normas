@@ -1,0 +1,3 @@
+FIJA EL TEXTO DEFINITIVO DE LOS DECRETOS N.os 978 Y 2,58, DE 27 DE FEBRERO Y 9 DE JUNIO ULTIMOS
+Núm. 3,386.- Santiago, 27 de julio de 1937.- He acordado y
+Decreto:
