@@ -1,0 +1,6 @@
+Por resolución No. 450, de 25 de Abril de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Jaime Eduardo Zamorano Ramírez, RUT No. 4.664.072-1, domiciliado en la ciudad de Temuco, calle Panguipulli No. 01665, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del re curso alga del género Gracilaria, en Laguna Imperial de Puerto Saavedra, Comuna de Saavedra, Provincia de Cautín, en la IX Región, en un área de 31.250 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1219 y la Carta del Instituto Geográfico Militar No. 3845-7315 de 1970:
+Vértice A Latitud 38° 46' 56,00" S Longitud 73° 23' 51,00" W
+Vértice B Latitud 38° 46' 58,00" S Longitud 73° 24' 02,00" W
+Vértice C Latitud 38° 47' 02,00" S Longitud 73° 24' 00,00" W
+Vértice D Latitud 38° 47' 00,00" S Longitud 73° 23' 53,00" W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
