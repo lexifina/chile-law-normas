@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a la empresa Metrogas S.A., Rut: 96.722.460-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas natural de red, en las comunas de San Bernardo y Lo Espejo, en la Región Metropolitana.
