@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Mutual de Salud para Religiosos y Religiosas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la cita da entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de agosto de 1989 y 12 de enero de 1990, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot
