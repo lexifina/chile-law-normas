@@ -1,0 +1,2 @@
+1.- Desígnase como miembro de la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Canal Beagle Limitada, al señor Luis Antonio Díaz Gaete en reemplazo de la señora María Teresa Ojeda Ojeda, quedando en consecuencia integrada dicha comisión por la señora Ursula del Carmen González Rubio y por los señores Marcos Schmidt Magasich y Luis Antonio Díaz Gaete.
+2.- Concédese a la comisión liquidadora como plazo para el cumplimiento de sus funciones el comprendido entre el día 1º de Agosto y el 30 de Octubre de 1989.
