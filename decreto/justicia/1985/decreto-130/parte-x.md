@@ -1,0 +1,1 @@
+Derógase el decreto supremo No. 533, de 22 de Enero de 1957, de este Ministerio, que habilitó como recinto carcelario una sección de la Subcomisaría de Carabineros de Quilpué, correspondiente a la actual Segunda Comisaría de esta comuna.
