@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fraternidad Ecológica Universitaria'', la que podrá usar también el nombre de ''F.E.U. IQUIQUE'', con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de abril, 30 de septiembre, 24 de noviembre y 27 de diciembre de 1999, todas otorgadas ante el Notario Público de Iquique, don Jorge Tomás Agurto Chamorro.
