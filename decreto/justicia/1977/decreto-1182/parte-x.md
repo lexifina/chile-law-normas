@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la Fundación denominada "Hogar San Juan de Kronstat", con domicilio en la comuna de Las Condes, ciudad de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada Fundación en los términos de que da testimonio la escritura pública de fecha 25 de Mayo de 1977, otorgada ante el notario público de Santiago don Luis Contreras Delgado.
+3.- La Fundación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento al artículo 2º del decreto ley Nº 349, de 1974, modificado por el artículo 2º del decreto ley Nº 911, de 1975, y por el decreto ley Nº 1.623, de 1976.
