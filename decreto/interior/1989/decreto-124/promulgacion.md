@@ -1,0 +1,2 @@
+Anótesé, tómese razón, registrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabinems y Policía de Investigaciones de Chile.- AUGUSTO PINOCHET UCARTE, General de Ejército Presidente de la República.- Carlos Francisco Cáceres C. Ministro del Interior.
+Lo que ttanscribo a Ud. para su conocimiento.- Saluda a Ud.- Gonzalo García Balmaceda, Subsecretario del Interior.
