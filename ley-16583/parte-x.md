@@ -1,0 +1,1 @@
+Artículo 1°.- Denomínase "Carlos Alessandri Altamirano" a la "Avenida Principal" de la comuna de Algarrobo, que une al Club Deportivo Nacional con el sector denominado La Laguna. La actual calle Huanchaca, de la ciudad de Antofagasta, se denominará en lo sucesivo calle "Manuel Anabalón Aedo".
