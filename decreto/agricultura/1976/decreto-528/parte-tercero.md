@@ -1,1 +1,0 @@
-Tercero: Sólo podrán pescarse ejemplares de especies salmonídeas de un tamaño no inferior a 30 centímetros de longitud y 25 centímetros de longitud en el caso de percatruchas. Si los capturados resultaren de medida inferior, deberán ser inmediatamente liberados y restituidos al lugar desde el que se les extrajo.
