@@ -1,0 +1,2 @@
+Núm. 162.- Santiago, 9 de Mayo de 1931.- Teniendo presente que en el Presupuesto Ordinario de 1931, no se consultaron fondos para atender el servicio de provisión, de vestuario y equipo del Ejército, sin los cuales se resiente considerablemente la marcha normal del Ejército, en lo que se relaciona con ese servicio; y visto lo dispuesto en los artículos 31 y 32 de la Ley Orgánica del Presupuesto, número 4,520, de 3 de Enero de 1929, y las facultades que me confiere la ley número 4,945, de 6 de Febrero de 1931,
+Decreto:
