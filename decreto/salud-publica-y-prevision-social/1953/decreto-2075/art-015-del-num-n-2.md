@@ -1,0 +1,1 @@
+Artículo 15. Toda persona natural o jurídica que adquiera, a cualquier título, un establecimiento crenoterápico o de envase de aguas minerales, deberá comunicarlo por escrito al Jefe Zonal correspondiente y acompañará los comprobantes legales respectivos, dentro del plazo de sesenta días.
