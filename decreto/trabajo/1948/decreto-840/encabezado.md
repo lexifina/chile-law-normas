@@ -1,0 +1,3 @@
+SOBRE TEXTO DEFINITIVO DEL CODIGO DEL TRABAJO
+Núm. 840.- Santiago, 7 de Septiembre de 1948.- Vistos: la facultad que me concede el artículo 2.o transitorio de la ley N.o 8,811, de 29 de Julio de 1947, el artículo 3.o transitorio de la ley N.o 8,961, de 31 de Julio de 1948, y el inciso 2.o del artículo final de la ley N.o 8,987, de 3 de Septiembre de 1948; lo dispuesto por el decreto N.o 427, de 15 de Abril del presente año, del Ministerio del Trabajo, y lo informado por el profesor de Derecho del Trabajo de la Universidad de Chile, don Alfredo Gaete Berríos, en su comunicación de 4 de Septiembre del año en curso,
+Decreto:
