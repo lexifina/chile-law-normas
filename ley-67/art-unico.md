@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese por gracia a doña María Mercedes Frías, viuda del sarjento mayor graduado don Lorenzo Justiniano Sir, el goce de la pension de montepío a que seria acreedora si hubiera obtenido el permiso necesario para contraer matrimonio, la que gozará en conformidad a la lei de montepío militar.
