@@ -1,0 +1,2 @@
+1º Determínase, para las Elecciones Municipales que se celebrarán el domingo 31 de octubre de 2004, el funcionamiento de trescientos cincuenta y uno (351) Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en nómina anexa, ordenada por regiones, y que forma parte integrante de la presente Resolución.
+2º Corresponderá a las Juntas Electorales señalar los locales en que deberán funcionar los Colegios Escrutadores de sus respectivos territorios jurisdiccionales.
