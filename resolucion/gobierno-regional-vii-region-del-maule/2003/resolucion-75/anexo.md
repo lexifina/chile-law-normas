@@ -1,0 +1,9 @@
+CONTRALORIA GENERAL DE LA REPUBLICA CONTRALORIA REGIONAL DEL MAULE
+Cursa con alcance resolución Nº 75, de 2003, del Gobierno Regional del Maule
+Nº 91.- Talca, 13 de enero de 2004.
+Esta Contraloría Regional ha tomado razón de la resolución del rubro, mediante la cual se promulga la modificación efectuada al Plan Regulador Comunal de Curicó, que fuera aprobado por la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Maule, según el oficio Nº 1.458, de 24 de octubre de 2003 y aprobada por el Consejo Regional del Maule en su sesión ordinaria Nº 301, de 18 de noviembre del mismo año, conforme el oficio Nº 993, de 19 de noviembre de 2003, de la Secretaría Ejecutiva del Organismo.
+Sin embargo, cumple con hacer presente que dicho acto no debe aprobar "la modificación de excluir la Zona ZU-8 del Actual Plan Regulador, según consigna su parte resolutiva, sino que, conforme con lo señalado en el inciso cuarto de la Memoria Explicativa; oficio Nº 655, de 23 de octubre de 2003, del Director de Obras de la Municipalidad de Curicó; lo dispuesto en el Acuerdo Nº 187, de 23 de octubre de 2003, del Concejo Municipal de esa Municipalidad, que modificó el Acuerdo Nº 122, de 28 de julio de 2003 y, a lo indicado en el decreto (E) Nº 1.364, de 23 de octubre del mismo año, de la Municipalidad de Curicó, debe decir "Apruébase excluir la modificación de la Zona ZU-8 del actual Plan Regulador Comunal Vigente".
+Finalmente, cabe advertir que los originales del Plano (PRCU 02b) han debido ser suscritos por el Arquitecto Jefe del Departamento de Desarrollo Urbano de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Maule.
+De consiguiente, con los alcances que antecede, se ha dado curso a la resolución del epígrafe.
+Saluda atentamente a US., Luis Rebolledo Garcés, Contralor Regional, Contraloría General de la República, Región del Maule.
+Al señor Christian Suárez Crothers Intendente Regional Gobierno Regional del Maule Talca
