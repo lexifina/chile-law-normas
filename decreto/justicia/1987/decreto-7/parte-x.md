@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Metodista Pentecostal Uno en Cristo", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de septiembre de 1985 y 03 de septiembre y 11 de noviembre de 1986, otorgadas ante el Notario Público de Santa Cruz, don René Ernesto Pica Pemjean.
