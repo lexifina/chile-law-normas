@@ -1,1 +1,0 @@
-Artículo 7.o Toda fuente de agua mineral que sea declarada "fuente curativa" deberá tener un perímetro de protección que será fijado en el mismo decreto supremo que establece dicha declaración (Art. 4.o del D.F.L. N.o 237, de 15 de Mayo de 1931).

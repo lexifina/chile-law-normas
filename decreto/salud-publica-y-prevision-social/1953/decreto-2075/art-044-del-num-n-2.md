@@ -1,1 +1,0 @@
-Artículo 44. Queda prohibido el transporte de las "aguas minerales" para ser envasadas en lugares no adyacentes a las fuentes de origen, salvo que su aducción sea hecha desde la captación al punto de envase, por medio de tuberías cerradas.

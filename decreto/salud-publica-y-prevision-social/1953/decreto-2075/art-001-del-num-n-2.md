@@ -1,1 +1,0 @@
-Artículo 1.o Para los efectos del presente Reglamento se entiende por "Aguas Minerales" aquellas aguas naturales que surgen del suelo, de composición constante y que, por su constitución o propiedades físico-químicas o biológicas, son susceptibles de aplicaciones terapéuticas, higiénicas o profilácticas.
