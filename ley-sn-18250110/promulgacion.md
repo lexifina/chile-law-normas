@@ -1,0 +1,1 @@
+Por tanto, ordeno que se publique por lei, insertándose en el Boletin.-Dado en el Palacio Directorial de Santiago de Chile, a diez de enero de mil ochocientos veinticinco.- Freire.- F.A. Pinto.- (Boletin, libro II, año 1825, pájinas 85 i 86).
