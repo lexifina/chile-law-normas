@@ -1,0 +1,1 @@
+Art. 4º Mientras se dota de local apropiado a la Tesorería Fiscal de Santiago el cobro de las contribuciones sobre bienes raíces correspondiente al territorio municipal de Santiago, será hecho por la Dirección de Alcantarillado, de Santiago.
