@@ -1,0 +1,1 @@
+21. Los Ministros de Estado, en representación del Presidente de la República, son los jefes superiores de todos los servicios dependientes de su Ministerio y en consecuencia pueden impartir a los jefes, de servicios u oficinas las órdenes o instrucciones que crean convenientes para la buena marcha de las respectivas reparticiones.

@@ -1,0 +1,1 @@
+19. Los empleados civiles que en virtud de un feriado general en su ramo o por la naturaleza de sus funciones queden sin trabajo obligatorio durante 15 días o más del año, no tendrán derecho a feriado.
