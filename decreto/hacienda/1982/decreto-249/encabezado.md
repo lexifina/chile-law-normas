@@ -1,0 +1,2 @@
+REGLAMENTO DEL DECRETO LEY N° 1.328, DE 1976, MODIFICADO POR EL DECRETO LEY N° 2.559, DE 1970, Y LEY N° 18.046, SOBRE FONDOS MUTUOS
+Núm. 249.- Santiago, 7 de Abril de 1982.- Visto: Lo dispuesto en el decreto ley N° 1.328, de 1976, y sus modificaciones contenidas en el decreto ley N° 2.559, de 1979, y en la Ley N° 18.046, y, especialmente, en el artículo 141° de esta última; el Oficio Res. N° 3, de 9 de Marzo de 1982, de la Superintendencia de Valores y Seguros; y las facultades que me confiere el artículo 32°, N° 8, de la Constitución Política del estado, Decreto:
