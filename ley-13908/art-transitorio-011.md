@@ -1,0 +1,1 @@
+Artículo 11° Las solicitudes de arrendamiento de tierras fiscales, cuyas tramitaciones se encuentren pendientes en el Ministerio de Tierras y Colonización, a la fecha de la promulgación de la presente ley, seguirán su trámite ordinario hasta su definitiva resolución sin que en ello tenga intervención la Corporación de Magallanes creada por el artículo 2° de la presente ley.
