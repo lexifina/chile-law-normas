@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de siete mil quinientos pesos, en pagar a la Imprenta i Litografía "El Universo" el valor de mil ejemplares de rejistros electorales mandados confeccionar por la Comision de Presidentes i Vice-Presidentes de las Cámaras para atender a las inscripciones del presente año.
