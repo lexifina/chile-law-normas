@@ -1,0 +1,1 @@
+Artículo 7.o- La Superintendencia de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio y la Superintendencia de Bancos fiscalizarán que las instituciones sometidas a la vigilancia de cada una de ellas cumpla con los preceptos del artículo 7.o de la ley N.o 15.228 y del presente reglamento.

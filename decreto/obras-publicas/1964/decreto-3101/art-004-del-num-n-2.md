@@ -1,0 +1,1 @@
+Artículo 4.o- Las instituciones afectas a esta obligación, que posean cuotas de ahorro adquiridas voluntariamente podrán destinarlas a cumplir con lo dispuesto en el artículo 7.o de la ley N.o 15.228; pero, en tal caso, el plazo contemplado en el artículo 30, letra a), del decreto con fuerza de ley N.o 2, de 1959, se contará desde el día en que se efectúe el traspaso respectivo.
