@@ -1,0 +1,1 @@
+- Jessica Mualim Fajuri, Alcaldesa de María Pinto
