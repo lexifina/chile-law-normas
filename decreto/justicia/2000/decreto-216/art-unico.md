@@ -1,0 +1,1 @@
+Artículo único.- Suprímese el funcionamiento del Centro de Detención Preventiva de Cañete, ubicado en la calle Séptimo de Línea Nº587, en la comuna de Cañete, provincia de Arauco, en la VIII Región, cuya construcción data de fines del siglo pasado.
