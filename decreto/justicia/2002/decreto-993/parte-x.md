@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de la Salud Mental Familiar", pudiendo usar el nombre de fantasía "Codesam", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de noviembre de 2001, 6 de agosto y 3 de septiembre de 2002, otorgadas en la Notaría Pública de Santiago, de don Iván Torrealba Acevedo.
