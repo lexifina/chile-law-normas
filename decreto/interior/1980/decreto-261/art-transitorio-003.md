@@ -1,0 +1,1 @@
+ARTICULO 3° Los subsidios que se paguen al personal adscrito al Programa del Empleo Mínimo que se desempeñan en el Servicio, no serán considerados como remuneraciones para los efectos del presente Reglamento.
