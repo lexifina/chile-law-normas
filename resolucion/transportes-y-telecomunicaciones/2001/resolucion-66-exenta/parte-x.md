@@ -1,0 +1,2 @@
+1.- Apruébase los planes y programas de la Escuela de Conductores Profesionales denominada Escuela Nacional de Conductores S.A., de la ciudad de Antofagasta, representada por el Sr. Claudio Rivera Canihuante, correspondientes a los cursos conducentes a la obtención de Licencia Profesionales Clase A-1, A-2, A-3, A-4 y A-5 y;
+2.- Incorpórese los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
