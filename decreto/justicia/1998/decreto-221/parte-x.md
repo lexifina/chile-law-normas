@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Deportiva Regional de Atletismo Región del Maule'', con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 2.371, con fecha 3 de septiembre de 1997, y la escritura pública otorgada con fecha 6 de enero de 1998, ambos ante el notario público de Curicó, don Eduardo de Rodt Espinosa.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
