@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Talleres Solidarios Mujeres Artesanales Chilenas Limitada o Machi Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros del Notario Público Titular de la Tercera Notaría de Santiago, don Aliro Veloso Muñoz, bajo el Nº 10.458, con fecha 08 de Octubre de 1991.
