@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo Nº 927, de 15 de Julio de 1987, de Interior, que nombra Alcalde en la Municipalidad de Calama, en el sentido que el apellido del Alcalde es "Cantero" y no Canteros, como aparece en el mencionado decreto.
