@@ -1,0 +1,1 @@
+Santiago, 9 de julio de 1997.- Rodrigo O. Costa Aranda, Secretario General
