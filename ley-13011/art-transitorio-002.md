@@ -1,0 +1,1 @@
+Artículo 2.o El actual Consejo General del Registro Nacional de Contadores y la mesa directiva de la Sociedad Nacional de Contadores deberá dentro del término de seis meses, organizar la elección de Consejeros Generales y Provinciales y la constitución de los respectivos Consejos.
