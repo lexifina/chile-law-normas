@@ -1,0 +1,1 @@
+"Artículo único.- Rebájase el ítem 64 de la partida 1.a del Presupuesto del Interior vijente, en la cantidad de sesenta mil pesos ($ 60,000), que se destinará a atender al pago de los gastos de acuartelamiento de la tropa de la policía de Santiago durante el presente año."

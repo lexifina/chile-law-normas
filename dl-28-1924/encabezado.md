@@ -1,0 +1,2 @@
+Núm. 28.- Santiago, 8 de octubre de 1924.- Vistos estos antecedentes, teniendo presente que en la Lei de Presupuesto correspondiente al Ministerio del Interior, vijente, no hai ítem en la partida de Policías que consulte fondos suficientes para atender al pago de los gastos estraordinarios que se ocasionen en el servicio, como los de acuartelamiento del personal policial, y con lo espuesto en la adjunta nota, número 450, del señor Ministro de Hacienda,
+La Junta de Gobierno ha acordado el siguiente DECRETO-LEI:
