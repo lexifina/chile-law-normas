@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Liceo Polivalente San José de la Preciosa Sangre", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 461, con fecha 10 de febrero de 2000, ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
