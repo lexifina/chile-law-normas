@@ -1,6 +1,6 @@
 # Decreto Ley 1.121: OTORGA DEVOLUCION DE IMPUESTO A LOS EXPORTADORES DE PRODUCTOS EXENTOS DEL IVA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=222620&idVersion=1975-08-02>
-- Date: 1975-08-02 (LeyChile (BCN), versión «Texto Original» vigente desde el 2 de agosto de 1975 (1975-08-02); publicada en el Diario Oficial el 2 de agosto de 1975, promulgada el 30 de julio de 1975)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=222620&idVersion=1976-12-03>
+- Date: 1976-12-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de diciembre de 1976 (1976-12-03))
 - Text layer: html
 - Units: 4
