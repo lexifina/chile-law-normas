@@ -1,0 +1,4 @@
+1. Solicítase a la Casa de Moneda de Chile, el primer aumento de la tirada parcial de la serie "Isla de Pascua", de $ 20, ordinarios en 500.000 sellos compuestos por dos motivos en el mismo pliego de 250.000 de cada uno, con las mismas características contempladas en la Resolución No. 400, del 18 de marzo de 1988.
+2. Solicítase a la Casa de Moneda de Chile, el primer aumento de tirada parcial de la serie "Transportes Típicos Chilenos", de $ 50, con las siguientes características: Sello: d) Valor: 50 Leyenda: Barcaza - Lago Gral. Carrera Tirada: 850.000 ejemplares.
+Este sello tiene las mismas características contempladas en la Resolución No. 535, del 18 de junio de 1989, correspondientes al sello d) de dicha emisión.
+3. Autorízase la puesta en circulación de las especies indicadas a partir del 17 de agosto de 1992.

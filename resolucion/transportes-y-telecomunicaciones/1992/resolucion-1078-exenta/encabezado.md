@@ -1,0 +1,3 @@
+AUTORIZA AUMENTO DE TIRADA DE SELLOS ORDINARIOS QUE INDICA
+Núm. 1.078 exenta.- Santiago, agosto 12 de 1992.- Vistos y considerando: el DFL No. 10, de Telecomunicaciones; la Resolución Exenta No. 400, del 18 de marzo de 1988, que autoriza la emisión postal "Isla de Pascua", de $ 20 de cada sello; la Resolución Exenta No. 535, del 16 de junio de 1989, que autoriza la emisión postal "Transportes Típicos Chilenos", de valores faciales $ 35, $ 40, $ 45 y $ 50; que resulta conveniente para los intereses de la Empresa; la Resolución No. 55, de 1992, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, de la Empresa, dicto la siguiente:
+Resolución
