@@ -1,0 +1,5 @@
+Reemplázase el inciso 1.o y las letras a) y b) del
+artículo 41.o del Reglamento Orgánico de la Empresa de Transportes Colectivos del Estado, contenido en el decreto supremo N.o 88, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, del 29 de Enero de 1963, por los siguientes:
+"Artículo 41°- Las adquisiciones y ventas estarán sometidas a las siguientes normas:
+a) Deberán llevarse a cabo en propuestas públicas del presupuesto anual de la Empresa, y requerirán, además, de la aprobación del Consejo cuando sean iguales o superiores al uno por ciento (1%) de dicho presupuesto.
+b) Sin embargo, habiéndose solicitado propuesta pública y rechazado todas ellas, en casos calificados y por razones de manifiesta conveniencia, podrá el Consejo acordar las adquisiciones por compra directa. Pero, en tal caso, el acuerdo deberá tomarse con el voto favorable a lo menos de los dos tercios de los Consejeros en ejercicio y sometido a su aprobación por parte del Presidente de la República.
