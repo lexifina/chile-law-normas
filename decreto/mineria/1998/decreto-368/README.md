@@ -1,0 +1,6 @@
+# Decreto 368 de 1998, Ministerio de Minería: FIJA NUEVOS PRECIOS DE REFERENCIA PARA COMBUSTIBLES DERIVADOS DEL PETROLEO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=129935&idVersion=1999-01-16>
+- Date: 1999-01-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de enero de 1999 (1999-01-16); publicada en el Diario Oficial el 16 de enero de 1999, promulgada el 28 de diciembre de 1998)
+- Text layer: html
+- Units: 1
