@@ -1,0 +1,4 @@
+1º Nómbrase, a contar del 1 de noviembre de 1998, a don Francisco Sotomayor Elgueta, RUT Nº7.031.706-0, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Magallanes y la Antártica Chilena (Punta Arenas).
+2º La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º Déjase constancia que según lo dispuesto en al artículo 81º de la ley Nº18.834, el señor Sotomayor Elgueta, ha optado por conservar en propiedad su cargo en el Servicio de Impuestos Internos.
+4º Impútese el gasto que demande este decreto a la Partida 21-01-01 Subtítulos 21-01, ''Personal de Planta'' y 21-02, ''Sobresueldos del Personal de Planta'', del Presupuesto del Ministerio de Planificación y Cooperación (Serplac XII Región).
