@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los trece días del mes de enero del año mil novecientos setenta y seis. - AUGUSTO PINOCHET UGARTE - Patricio Carvajal.
