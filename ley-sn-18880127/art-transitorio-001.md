@@ -1,0 +1,1 @@
+Artículo 1.° Esta lei se pondrá en ejercicio en los sesenta dias siguientes a su publicacion i quedarán entónces suprimidos el Cuerpo de Injenieros Civiles, creado por lei de 17 de diciembre de 1842, i la Oficina de Arquitectura.
