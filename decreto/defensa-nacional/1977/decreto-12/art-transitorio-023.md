@@ -1,0 +1,1 @@
+Artículo 23°.- Lo dispuesto en la letra n) del artículo 46° del presente decreto con fuerza de ley se aplicará en todas sus partes al personal de Orden y Seguridad en servicio al 19 de Enero de 1974 y a aquel que se incorpore a la institución con posterioridad.
