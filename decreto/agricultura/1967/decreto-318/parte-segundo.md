@@ -1,0 +1,1 @@
+Segundo.- El Parque Nacional "Punta del Viento", creado por el presente decreto, quedará bajo la tuición y administración exclusivas de la Dirección de Agricultura y Pesca, facultades que ejercerá a través de su Departamento Forestal.
