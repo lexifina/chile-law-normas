@@ -5,11 +5,8 @@ NOTA: VER DIARIO OFICIAL DE 19.05.2001. PAGINA 5
 Notas:
 (1) Corresponde a las relaciones entre patrimonio y activos señaladas en el Título VII artículo 66 de la Ley General de Bancos.
 (2) Corresponde a los indicadores de adecuación de capital que considera las pérdidas del ejercicio, según lo señalado en los artículos 118 y 122 de la Ley General de Bancos.
-ESTRUCTURA E INDICADORES DE RIESGO DE LAS
-COLOCACIONES AL 28 DE FEBRERO DE 2001 Y
-CALIFICACIONES DEL PROCESO DE CLASIFICACION
-DE CARTERA
-NOTA: VER DIARIO OFICIAL DE 19.05.2001. PAGINA 6
+ESTRUCTURA E INDICADORES DE RIESGO DE LAS COLOCACIONES AL 28 DE FEBRERO DE 2001 Y CALIFICACIONES DEL PROCESO DE CLASIFICACION DE CARTERA
+NOTA: VER DIARIO OFICIAL DE 19.05.2001. NOTA PAGINA 6
 Notas:
 (1) La presente publicación de la estructura de riesgo asociada a las carteras de colocaciones de los bancos, corresponde a información preparada por las propias instituciones financieras en conformidad con las normas vigentes. Esta Superintendencia realiza revisiones a través de muestras selectivas de créditos, a partir de lo cual, si corresponde, instruye a las entidades la realización de ajustes a la información confeccionada de acuerdo a sus propias evaluaciones.
 Estructura de riesgo: Corresponde a la aplicación de las disposiciones establecidas para evaluar el riesgo de la cartera de colocaciones de las instituciones financieras. Se clasifican, como mínimo, los saldos de las colocaciones vigentes o vencidas, inclusive sus respectivos intereses por cobrar, tanto en moneda chilena como extranjera, contraídas por los 400 mayores deudores de las empresas, o por el número necesario para alcanzar el 75% del valor de la respectiva cartera, cualquiera que sea mayor. Adicionalmente, se incorporan los créditos de consumo y los préstamos hipotecarios para la vivienda.
