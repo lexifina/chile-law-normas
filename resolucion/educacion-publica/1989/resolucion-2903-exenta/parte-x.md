@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 2.903 de fecha 09 de noviembre de 1989 de la Subsecretaría de Educación Pública, se aprobaron las adecuaciones introducidas en la carrera de Administración Agrícola del Centro de Formación Técnica Agrícola S.N.A. de Paine, las que podrán aplicarse a contar de 1989.
