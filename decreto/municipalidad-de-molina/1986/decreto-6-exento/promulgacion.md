@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional, publíquese en el Diario Oficial de la República, comuníquese, transcríbase a los departamentos pertinentes y archívese.- Clara Neculhueque Marín, Alcaldesa Subrogante.- Miriam Sepúlveda Mora, Secretaria Municipal Subgte.
