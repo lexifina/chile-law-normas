@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO SOBRE CONDICIONES SANITARIAS Y AMBIENTALES BASICAS EN LOS LUGARES DE TRABAJO
+Núm. 594.- Santiago, 15 de septiembre de 1999.- Visto: lo dispuesto en los artículos 2°, 9 letra c) y en el Libro Tercero, Título III, en especial en el artículo 82, del Código Sanitario, aprobado por Decreto con Fuerza de Ley N° 725 de 1967, del Ministerio de Salud; en los artículos 65 y 68 de la ley N° 16.744; en los artículos 4° letra b) y 6° del decreto ley N° 2.763 de 1979; en los decretos supremos N° 18 y N° 173 de 1982; N° 48 y N° 133 de 1984 y N° 3 de 1985, todos del Ministerio de Salud, y teniendo presente las facultades que me otorgan los artículos 24 y 32 N° 8 de la Constitución Política de la República, y
+Considerando: La necesidad de actualizar las disposiciones vigentes destinadas a velar porque en los lugares de trabajo existan condiciones sanitarias y ambientales que resguarden la salud y el bienestar de las personas que allí se desempeñan, incorporando los adelantos técnicos y científicos ocurridos,
+D e c r e t o:
+Apruébase el siguiente Reglamento sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo:
