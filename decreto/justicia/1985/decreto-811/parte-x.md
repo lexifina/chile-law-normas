@@ -1,0 +1,3 @@
+1.- Concédese personalidad juídica a la entidad denominada "Club Deportivo Jadrán Jugoslavo de Tierra del Fuego", con domicilio en la provincia de Tierra del Fuego, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 64, con fecha 18 de junio de 1985, ante el Notario Público de Tierra del Fuego (Porvenir), doña Marcela Orellana Espinoza, suplente de don David Alberto Garretón Rodríguez.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
