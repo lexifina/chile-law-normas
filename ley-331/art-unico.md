@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara, por gracia, que doña Elena Disset, viuda del subteniente don Antonio Diaz, tiene todos los derechos que le otorgarían las leyes si su marido hubiera obtenido el permiso necesario para contraer matrimonio.
