@@ -1,0 +1,1 @@
+3°) Anótese, regístrese en la Contraloría General de la República, publíquese, comuníquese por carta certificada a la I. Municipalidad de Mostazal y archívese, Pedro Enrique Avilés Jasse, Intendente Regional y Presidente COREDE VI Región, Juan Carlos Bahamonde Lizasoaín. Secretario Ejecutivo (S). COREDE VI Región.
