@@ -1,0 +1,2 @@
+ASUME VICEPRESIDENCIA DE LA REPUBLICA Santiago, 27 de Julio de 1995.- Hoy se decretó lo que sigue:
+Núm. 2.178.- Visto: Este antecedente, el Decreto N° 2.177, del 27 de Julio de 1995, del Ministerio del Interior; lo dispuesto en los artículos 29° y 32°, N° 8 de la Constitución Política de la República de Chile y teniendo presente que S.E. el Presidente de la República se ausentó con esta fecha del territorio nacional, D e c r e t o:
