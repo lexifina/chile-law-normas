@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Persona y Cultura", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 06 de mayo y 28 de agosto de 1991, otorgadas ante los Notarios Públicos de Santiago, don Enrique Mira Gazmuri, suplente de don Raúl Undurraga Laso y ante este último, respectivamente.
