@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el D.S. Nº 56 de 1999 del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de eliminar en su considerando segundo en la parte relativa al sector Tirúa Sur la expresión "y B"; y de eliminar el número 4) de su artículo 1º.
