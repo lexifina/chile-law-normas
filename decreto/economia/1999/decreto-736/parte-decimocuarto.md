@@ -1,0 +1,1 @@
+Artículo decimocuarto.- Sin perjuicio de lo señalado en los artículos anteriores, el titular de la concesión deberá, según lo dispuesto en el artículo 3°, N° 8, de la ley 18.410, comunicar la puesta en servicio de las instalaciones de distribución, en forma previa a su puesta en servicio.
