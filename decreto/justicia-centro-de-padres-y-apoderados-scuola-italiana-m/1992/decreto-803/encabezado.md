@@ -1,0 +1,3 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CENTRO DE PADRES Y APODERADOS SCUOLA ITALIANA GIROLAMO LONGHI, VILLA ALEMANA".
+Santiago, 19 de Junio de 1992.- Hoy se decretó lo que sigue:
+Núm. 803.- Vistos: estos antecedentes, lo dispuesto en el artículo 29 del Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica marzo de 1979, y en el Decreto Supremo de Justicia No. 593, de 25 de Junio de 1992, y lo informado por el Sr. Gobernador Provincial de Valparaíso, por el Sr. Alcalde de la Ilustre Municipalidad de Villa Alemana y por el Sr. Subsecretario de Educación, Decreto:
