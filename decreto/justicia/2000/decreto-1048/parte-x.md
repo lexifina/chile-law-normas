@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Promoción de la Educación para el Trabajo'', que podrá usar también el nombre de fantasía ''Produal'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 20 de diciembre de 1999 y 22 de septiembre de 2000, ambas otorgadas en la Notaría Pública de Santiago, de don Iván Torrealba Acevedo.
