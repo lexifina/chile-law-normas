@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA LOCAL SOBRE INSTALACION Y FUNCIONAMIENTO DE LOCALES DE ENTRETENIMIENTO
+Núm. 100 exento.- Chimbarongo, Marzo 05 de 1993.- Considerando: La necesidad de mantener vigente la Ordenanza Local que regula la instalación y funcionamiento de los locales de entretenciones en la comuna; y
+Vistos: Las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades, publicada en el D.O. del día 31.03.88 modificada por la Ley N° 19.130 publicada en el D.O. del día 19.03.92; el acuerdo del H. Concejo Administrativo Comunal, sesión ordinaria N° 16 de 26 Enero de 1993.
+Decreto:
