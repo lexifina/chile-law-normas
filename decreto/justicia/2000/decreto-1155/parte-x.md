@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Pesquera Austral'', con domicilio en la provincia de Puerto Montt, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de octubre de 1999 y 28 de septiembre de 2000, ambas otorgadas en la Notaría Pública de Santiago, de don Pedro Ricardo Reveco Hormazábal.
