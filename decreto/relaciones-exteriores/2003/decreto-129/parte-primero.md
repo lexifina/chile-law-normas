@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de Chile decide dar estricto y fiel cumplimiento a la resolución 1.448, de 9 de diciembre de 2002, del Consejo de Seguridad de la Organización de las Naciones Unidas, por la cual quedan sin efecto las medidas relativas a la República de Angola establecidas en las resoluciones 864, de 1993, 1.127, de 1997 y 1.173, de 1998, del citado Consejo.
