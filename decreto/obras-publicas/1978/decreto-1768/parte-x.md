@@ -1,0 +1,2 @@
+Declárense que la derogación del decreto del Ministerio de Obras Públicas Nº 1.060,de 1976, dispuesta por decreto de dicha Secretaría de Estado Nº 1.162, de 1978, debe entenderse a contar del 1º de Enero de 1979.
+En consecuencia, declárese asimismo que el Reglamento de Registro de Obras Menores del Registro General de Contratistas del Ministerio de Obras Públicas, reglado por el decreto del Ministerio precitado, Nº 1.162, de 1978, regirá a contar del referido 1º de Enero de 1979.
