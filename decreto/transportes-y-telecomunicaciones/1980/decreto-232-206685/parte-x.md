@@ -1,0 +1,4 @@
+1.- Inclúyase en la nómina del Art. 1º del decreto supremo N° 500, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, de 1962, el cruce público a nivel, situado en el Km. 105,200 Ocoa, Ramal Puerto.
+2.- Autorízase la instalación de un cruce público a nivel en el Km. 6,630, del ramal Santa Fe-Santa Bárbara, e inclúyase en la nómina del artículo 2º del decreto supremo citado en el número anterior.
+3.- La Empresa de los Ferrocarriles del Estado deberá dar cumplimiento a las normas de señalización que correspondan según la naturaleza de los cruces, de conformidad con lo que establece el decreto supremo N° 500, de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, en relación con lo prescrito por el artículo 69º del DFL.
+N° 94, de 1960.
