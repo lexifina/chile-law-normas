@@ -1,1 +1,1 @@
-Extractos de Resoluciones
+EXTRACTOS DE RESOLUCIONES
