@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha, a don Guillermo Aníbal Pérez Vega, RUT 5.720.724-8, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
