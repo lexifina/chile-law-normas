@@ -1,0 +1,3 @@
+NOMBRA SUPERINTENDENTE DE SERVICIOS SANITARIOS EN CALIDAD QUE INDICA A PERSONA QUE SEÑALA
+Núm. 702.- Santiago, 30 de agosto de 1996.- Vistos: Lo dispuesto en los artículos 32 N° 12 y 35 de la Constitución Política; lo prescrito en los artículos 42, inciso 3°, y 51, inciso final, de la Ley N° 18.575; lo estipulado en los artículos 4°, 7°, letra c), 13 y 14, inciso segundo, de la Ley N° 18.834 y en el artículo 7 de la Ley N° 18.902, que fijó la planta en actual vigor de la Superintendencia de Servicios Sanitarios, y la Resolución N° 55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
