@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION N° 15 EXENTA, DE 1993 Núm. 26 exenta.- Santiago, 17 de Agosto de 1993.- Vistos: Los artículos N°s 90 y 101 de la Ley N° 18.290, el Decreto N° 69 de Mayo de 1993, Resolución Exenta N° 15 de Junio de 1993, el punto 2.3.12 de las Bases de Licitación Pública de Servicios de Transporte Público de Pasajeros mediante buses, taxibuses y trolebuses para el centro de la ciudad de Santiago, y
+Resuelvo:
