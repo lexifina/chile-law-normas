@@ -1,0 +1,1 @@
+Desígnase a contar del día 11 de marzo de 2000, en el cargo de Director Nacional del Servicio Nacional de Geología y Minería, a don Ricardo Troncoso San Martín, RUT N°5.052.582-1, Ingeniero Civil en Minas, quien por impostergables razones de buen servicio, asumirá el cargo a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
