@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio de la Reconciliación", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo de 2000 y 6 de febrero de 2002, otorgadas en la Notaría Pública de Rancagua, de don Renato Astrosa Sotomayor.
