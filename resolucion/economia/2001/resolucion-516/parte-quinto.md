@@ -1,0 +1,1 @@
+Quinto.- La Entidad Auditora podrá incrementar los valores antes señalados en un 50% cuando el servicio de certificación solicitado se realice entre las 22:00 hrs. y las 08:00 hrs. del día siguiente. Para contabilizar este horario se tomará como referencia la hora de inicio del desembarque.
