@@ -1,0 +1,1 @@
+"Artículo único.- Declárase, por gracia, incluido al ex-coronel asimilado al Ejército de Chile, don Hans Bertling, en los beneficios que acuerda la lei número 3,029, para los efectos de su pension de retiro y montepío, conforme a los oficiales del Ejército de Chile".
