@@ -7,7 +7,8 @@ Para tales efectos la Secretaría Municipal implementará el Registro de las Per
 Artículo 5º: Las instituciones que deseen recibir una subvención, deberán presentar una solicitud en la ficha que para estos efectos proporcionará la Secretaría Comunal de Planificación, indicando los siguientes datos:
 1. Antecedentes de la Institución: Nombre, domicilio, RUT, teléfono, fax, decreto que ordenó la personalidad jurídica (Nº, fecha, Ministerio, o inscripción en el Registro de Organizaciones Comunitarias, según corresponda), objetivos generales según sus estatutos y fuentes de financiamiento.
 2. Antecedentes del Representante Legal de la Institución: nombre, RUT, domicilio, teléfono, fax.
-3. Area a la cual se va a destinar la subvención: Asistencia social, educación, cultura, salud, protección al medio ambiente, deporte y recreación, capacitación, turismo u otra función municipal.
+3. Area a la cual se va a destinar la subvención:
+Asistencia social, educación, cultura, salud, protección al medio ambiente, deporte y recreación, capacitación, turismo u otra función municipal.
 4. Programas o proyectos específicos a desarrollar con la subvención: indicando el nombre, objetivos específicos, descripción breve, costos y antecedentes sobre los beneficiarios como características socio económicas, número total de ellos y el número aproximado de beneficiarios de la comuna de Conchalí.
 5. Monto de subvención solicitada: señalando el o los meses en que se desea recibir, no pudiendo ser más de tres cuotas en el año calendario, siendo la última cuota en el mes de octubre del año respectivo.
 6. Tratándose de Instituciones regidas por la ley Nº 19.418 sobre juntas de vecinos y demás organizaciones comunitarias, éstas deberán dar cumplimiento al artículo 27 de la misma ley, vale decir:
@@ -26,6 +27,7 @@ Artículo 10º: Las solicitudes una vez evaluadas por Secpla serán estudiadas p
 T I T U L O III
 Del otorgamiento de las subvenciones
 Artículo 11º: Las subvenciones aprobadas se otorgarán a partir del mes de abril de cada año, de acuerdo al flujo de caja que elabora la Secretaría de Planificación.
+En el caso de las subvenciones otorgadas a Carabineros de Chile, incluida en esta expresión la 5ª Comisaría, Investigaciones de Chile, incluida en esta expresión la Unidad de Conchalí y al Cuerpo de Bomberos de Conchalí, las subvenciones se podrán entregar en cualquier época del año.
 Artículo 12º: El Alcalde dispondrá la entrega de la subvención mediante decreto alcaldicio, en el cual se indicará:
 a) Nombre de la institución beneficiaria.
 b) Monto y objetivo de la subvención.
