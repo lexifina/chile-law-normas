@@ -13,7 +13,7 @@ b) de más de tres metros hasta seis metros 1,5 UTM
 c) de más de seis metros y menos de doce
 metros 2 UTM
 d) de más de doce metros 3 UTM
-5. Poda de árboles por mitad según altura
+5. Poda de árboles por metro según altura
 a) de uno hasta seis metros 0,25 UTM
 b) demás de seis metros 0,40 UTM
 6. Poda de árboles y disposición final.
