@@ -1,0 +1,4 @@
+FIJA PLANTA DE LA SUBSECRETARIA DE JUSTICIA (Rectificado)
+Núm. 103.- Santiago, 1.o de Junio de 1953.- Teniendo presente:
+Que la actual planta de la Subsecretaría de Justicia no satisface las necesidades del servicio, lo que ha hecho necesario recurrir durante años a la ayuda de funcionarios de otras reparticiones, práctica que debe terminar por ser inconveniente;
+Que esa planta puede reestructurarse racionalmente con empleos de los Servicios dependientes del Ministerio de Justicia, sin que se afecte el normal desempeño de esos Servicios y sin que ello importe mayor gasto, y Vistas las facultades que me confiere la ley N.o 11,151, de 5 de Febrero último, en su artículo 1.o, y lo dispuesto en el decreto N.o 1,626, de 17 de febrero de 1953, expedido por el Ministerio de Hacienda, vengo en dictar el siguiente, Decreto con fuerza de ley
