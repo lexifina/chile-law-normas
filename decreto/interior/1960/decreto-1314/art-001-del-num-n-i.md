@@ -1,0 +1,1 @@
+Artículo 1.o Para el cumplimiento de lo dispuesto en el artículo 172 de la Ley General de Servicios Eléctricos (D.F.L. número 4, de 1959), las Municipalidades deberán remitir a la Dirección General de Servicios Eléctricos y de Gas (en adelante la Dirección) una lista de los cines y teatros existentes en el territorio de su jurisdicción, o que se instalen en el futuro.

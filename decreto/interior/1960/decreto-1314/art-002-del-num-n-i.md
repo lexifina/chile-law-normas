@@ -1,0 +1,2 @@
+Artículo 2.o Corresponde a las Municipalidades denunciar a la Dirección cuando en dichos cines y teatros se ocupe personal que no esté en posesión del carnet de autorización otorgado por la Dirección, para el manejo de las máquinas de proyección y de las instalaciones eléctricas.
+La denuncia deberá indicar el nombre y ubicación del cine o teatro, el número de aposentadurías, el nombre del empresario o de su representante, la fecha de la infracción, duración de la infracción, y de más informaciones que crea necesario agregar.
