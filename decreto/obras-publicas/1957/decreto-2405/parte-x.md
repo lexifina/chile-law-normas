@@ -1,0 +1,3 @@
+1.º Autorízase la existencia de la corporación denominada Sociedad Cooperativa de Edificación de Viviendas "Marga Marga Limitada", con domicilio en la ciudad de Valparaíso.
+2.º Apruébanse los estatutos por los cuales ha de regirse dicha sociedad, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Valparaíso don Fernando Soffia Prieto, suplente del titular don Mario Farren, con fecha 8 de Agosto de 1957.
+3.º Concédese un plazo de tres meses, a contar desde la fecha del presente decreto, para que la mencionada sociedad inicie sus operaciones sociales.
