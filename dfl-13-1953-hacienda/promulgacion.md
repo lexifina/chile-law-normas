@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese en el "Diario Oficial" e insértese en la recopilación de Leyes de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- A. Parra U.- Juan B. Rossetti.- O. Latorre.
