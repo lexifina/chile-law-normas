@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República por el término de seis meses, para que pueda invertir hasta la suma de treinta i cinco mil pesos en la construccion de una línea telegráfica que una Punta Dungeness con Punta Arenas.
