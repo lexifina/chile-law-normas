@@ -1,0 +1,2 @@
+Anótese y publíquese.- Dr. Julio Montt Momberg, Ministro de Salud.- Alejandro Foxley R, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud,- Dr. Patricio Silva Rojas, Subsecretario de Salud.
