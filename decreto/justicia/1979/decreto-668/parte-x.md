@@ -1,0 +1,3 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Centro Regional de Asistencia Técnica y Empresarial", la que también podrá usar el nombre de "Fundación Crate", con domicilio en la provincia de Talca, VII Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que dan testimonio la escritura pública de fecha 27 de Marzo de 1979, otorgada ante el notario público de Santiago, don Raúl Iván Perry Pefaur.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley Nº 349 de 1974, y sus modificaciones.
