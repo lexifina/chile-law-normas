@@ -1,0 +1,2 @@
+1.- Acógese la solicitud de constitución legal del Partido Unión de Centro Centro, en las Regiones IV de Coquimbo, XI de Aysén del General Carlos Ibáñez del Campo y XII de Magallanes y Antártica Chilena.
+2.- Anótese en el Registro de Partidos Políticos la constitución legal del Partido Unión de Centro Centro en las Regiones aludidas, una vez vencido el plazo contemplado en el Artículo 14º de la Ley Nº18.603.
