@@ -1,0 +1,1 @@
+Artículo único.- Nómbrase, a contar de esta fecha, como Subsecretario del Interior a don Guillermo Pickering de la Fuente, RUN Nº7.577.744-2, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
