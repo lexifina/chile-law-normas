@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Enseñanza Técnico Profesional Ingeniero Guillermo Wheelwright", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de diciembre de 1990, 06 de abril y 14 de mayo de 1992, otorgadas ante los Notarios Públicos de Valparaíso, don Pedro Ravanal Canales, la primera, y de Santiago, don Arturo Carvajal Escobar, las restantes.
