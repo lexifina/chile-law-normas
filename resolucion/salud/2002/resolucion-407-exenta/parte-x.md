@@ -1,0 +1,2 @@
+1º La paralización de actividades, acordada por la Confederación de Funcionarios de la Salud Municipalizada a contar del día lunes 11 de marzo de 2002, ocasiona la emergencia a que se refiere el decreto Nº 2.494, de 30 de noviembre de 1995, del Ministerio de Salud, en virtud del cual los Directores de los Servicios de Salud, señalados en dicho decreto, pueden hacer uso de las facultades extraordinarias, mientras dure la paralización, su prórroga y sus efectos.
+2º Esta resolución entrará en vigencia de inmediato, sin perjuicio de su posterior publicación en el Diario Oficial.
