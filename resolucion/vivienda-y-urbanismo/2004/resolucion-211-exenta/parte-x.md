@@ -1,0 +1,1 @@
+1) Déjese sin efecto la resolución exenta Nº0089 de fecha 02.02.2004, Primer llamado a Concurso Público Regional del Programa Fondo Concursable para Proyectos Habitacionales Solidarios del año 2004, publicado en D.O. el día 07.02.2004 y publicado en diario regional el día 09.02.2004.
