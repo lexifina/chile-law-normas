@@ -1,0 +1,5 @@
+DICTA ORDENANZA LOCAL SOBRE PERMISOS Y CONCESIONES DE BIENES MUNICIPALES Y NACIONALES DE USO PUBLICO Y CONCESIONES DE SERVICIOS
+Núm. 1.088.- La Granja, 18 de Junio de 1993.- Vistos: Que es atribución esencial de la Municipalidad, la Administración de los Bienes Municipales y Nacionales de Uso Público existentes en la Comuna; que es también atribución de la Municipalidad la celebración de Convenios o contratos para el otorgamiento de Concesiones Administrativas de servicios Municipales; que es necesario dictar normas básicas generales para la ocupación de dichos Bienes y Concesión de esos servicios; y
+Teniendo presente las atribuciones que me confiere el artículo 56° de la Ley N° 18.695, Orgánica Constitucional de Municipalidades; en su letra i); el Artículo 58°, letra j) del mismo cuerpo legal, y el Acuerdo N° 103 de fecha 31 de mayo de 1993 del Concejo Municipal;
+Decreto:
+Díctase la siguiente Ordenanza sobre permisos y concesiones de bienes municipales y nacionales de uso público, y sobre concesiones de servicios municipales.
