@@ -1,0 +1,1 @@
+"Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile. Transcríbase a los Servicios Municipales, téngase presente en los lugares destacados del Municipio para el conocimiento público.- Tomás Ribba Guajardo, Secretario Municipal (S).- María Inés Soto Bradley, Alcalde (S).
