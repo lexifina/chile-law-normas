@@ -1,0 +1,1 @@
+Artículo único: La materia que a continuación se señala será suscrita por el Secretario Regional Ministerial correspondiente, con la fórmula "Por Orden del Subsecretario" Resolución que aplique lo dispuesto en los artículos 10° y 1° del Decreto Supremo de Educación No. 8.143, de 1980,
