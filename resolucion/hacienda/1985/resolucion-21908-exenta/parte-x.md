@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado. Exceptúase a la firma William Holloway y Cía. Ltda., Rut. No. 83.968.300-6, representada por don William Holloway Bretignere, Rut.
+No. 2.370.899-K, para que las retenciones efectuadas por las instituciones bancarias, por concepto del Impuesto al Valor Agregado que originan las comisiones percibidas desde el extranjero sean declaradas por la firma recurrente en forma directa y en los plazos que la ley determina.
+La presente Resolución deberá ser publicada en forma integrar en el Diario Oficial por cuenta y costa de la firma peticionaria de conformidad con lo previsto en el artículo No. 15 del Código Tributario y entrará en vigencia el día 1° del mes siguiente al de su publicación.
