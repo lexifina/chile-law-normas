@@ -1,0 +1,2 @@
+Apruébanse las exigencias higiénico sanitarias que deberán cumplir los establecimientos faenadores que postulen a exportar a Chile carne de bovino, propuestas por la División de Protección Pecuaria en oficio citado en los Vistos, las que se entiende forman parte integrante de esta resolución.
+Dichas exigencias establecen los requisitos estructurales y operacionales, tanto generales como relativos a corrales y anexos, de la playa de faena, de sala de desosado y anexos, de cámaras y vestuarios de inspección sanitaria y empaque.
