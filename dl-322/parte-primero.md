@@ -1,0 +1,1 @@
+Artículo primero.- Autorízase a la Empresa de Comercio Agrícola para pagar, con cargo a sus propios recursos, a los industriales arroceros una bonificación ascendente, en total a la suma de Eº 55.343.222,00 en la forma y condiciones que dicha Empresa determine.
