@@ -1,0 +1,3 @@
+CAMBIA EL NOMBRE DE LA POBLACION LAS REJAS DE LA COMUNA DE MAIPU, POR EL DE VILLA BERNARDO O'HIGGINS.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
