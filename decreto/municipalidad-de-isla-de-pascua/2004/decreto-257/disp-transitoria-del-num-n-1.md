@@ -1,0 +1,1 @@
+Artículo transitorio: Dentro de los 10 días siguientes a la pertinente aprobación de esta ordenanza, el Administrador Municipal remitirá carta a todas las instituciones que hayan recibido subvención o aportes de fondos municipales durante el último año, dando a conocer la creación del registro, los efectos de la inscripción y los antecedentes necesarios para hacerlo.
