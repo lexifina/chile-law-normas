@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Quilaco", con domicilio en la provincia del Biobío, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº331, con fecha 18 de julio de 2001, ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
