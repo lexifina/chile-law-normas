@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente, Hugo Rosende Subiabre, Ministro de Justicia.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- María Isabel Sessarego Díaz, Subsecretario de Justicia.
