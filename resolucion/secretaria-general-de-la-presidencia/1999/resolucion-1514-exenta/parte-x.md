@@ -1,0 +1,4 @@
+1º.- Dése inicio al procedimiento de revisión de las normas primarias de calidad de aire para anhídrido sulfuroso (SO2); partículas totales en suspensión (PTS); monóxido de carbono (CO); ozono (O3); y dióxido de nitrógeno (NO2).
+2º.- Fórmese un expediente para la tramitación del proceso de revisión de las referidas normas.
+3º.- Fíjase como fecha límite para la recepción de antecedentes sobre los contaminantes a normar, el día número 70, contado desde la fecha de publicación de la presente resolución en un diario o periódico de circulación nacional. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre las materias a normar.
+4º.- Publíquese la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional.
