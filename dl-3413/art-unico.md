@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Elsa Guillermina Báez Fredes, para todos los efectos legales y en especial para su jubilación el período comprendido entre el 15 de Septiembre y el 4 de Diciembre de 1959 y desde el 8 al 31 de Diciembre de 1959.
+Las imposiciones correspondientes a dicho período serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
