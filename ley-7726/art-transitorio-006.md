@@ -1,0 +1,1 @@
+Artículo 6º Mientras permanezcan en sus cargos los actuales Jueces del Trabajo de segunda y tercera categoría, nombrados antes de la vigencia de la ley N° 6,417, de 21 de Septiembre de 1939, podrán ejercer su profesión de abogado, quedándoles sólo prohibido ejercerla ante los Tribunales del Trabajo.

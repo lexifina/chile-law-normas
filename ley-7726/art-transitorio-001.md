@@ -1,0 +1,1 @@
+Artículo 1º La primera designación de Presidente de cada Corte del Trabajo que se haga en conformidad a la presente ley durará hasta el 31 de Diciembre del año siguiente al de la publicación de esta ley en el Diario Oficial.

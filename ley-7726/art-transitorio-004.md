@@ -1,0 +1,1 @@
+Artículo 4º Para la primera designación de vocales que se haga conforme a la presente ley, las ternas se presentarán dentro de los treinta días de la fecha de su promulgación, y por el plazo de cuarenta y cinco días contados desde la misma fecha, continuarán en funciones los vocales en actual servicio.
