@@ -1,0 +1,1 @@
+Acéptase a contar del 15 de Febrero de 1988, la renuncia voluntaria, presentada por don Orlando Isidoro Adolfo Melo Solari, Teniente de Carabineros, a su cargo de Alcalde de la Municipalidad de Colchane.
