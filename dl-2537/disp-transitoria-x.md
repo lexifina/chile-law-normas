@@ -1,0 +1,1 @@
+Artículo único.- Declárase, por gracia, que el tiempo de 25 años, 1 mes y 22 días efectivamente computados y cubiertos con las imposiciones correspondientes en la Caja de Previsión de Carabineros de Chile, por don Mario Pozo Ormeño, le es válido para los efectos de impetrar su derecho a jubilar.
