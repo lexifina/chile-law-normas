@@ -1,0 +1,3 @@
+1.- Declárase Oficial la Sexagésima Primera Exposición Ganadera, Agrícola e Industrial de Osorno y Décimo Quinta Feria Internacional "SAGO FISUR 85", organizada por la Sociedad Agrícola y Ganadera de Osorno, que se realizará en la ciudad de Osorno entre los días 12 al 14 de Abril de 1985, ambas fechas inclusive.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales establecida en la Ley No. 11.534.
+3.- Déjase constancia que la Exposición y Feria Internacional autorizada por el decreto supremo No. 83, de 1982, de este Ministerio, no se llevó a efecto en su oportunidad.
