@@ -1,1 +1,1 @@
-Artículo primero transitorio.- No obstante lo dispuesto en el artículo 18 las sociedades financieras que hayan presentado prospecto a la fecha de publicación de este decreto ley continuarán la tramitación de su autorización de existencia ante la Superintendencia de Sociedades Anónimas, sin perjuicio de la facultad de la Superintendencia de Bancos e Instituciones Financieras para conferirles la autorización que requieren para funcionar.
+Artículo primero transitorio.- DEROGADO
