@@ -1,0 +1,1 @@
+Acéptase, a contar del 6 de junio de 1997, la renuncia no voluntaria presentada a su cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena (CONADI), formulada por don Mauricio Huenchulaf Cayuqueo.
