@@ -1,1 +1,1 @@
-Artículo Segundo: Derógase el artículo 17 de la ley N° 7.747.
+Artículo segundo.- Derógase el artículo 17 de la Ley N° 7.747.
