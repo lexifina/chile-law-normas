@@ -1,0 +1,1 @@
+Art. 48: En caso de falta de quórum, el secretario dejará constancia en el acta de tal situación y por ello de la imposibilidad de celebrar la sesión, indicando además la nómina de los consejeros presentes y de quienes se excusaron de asistir.
