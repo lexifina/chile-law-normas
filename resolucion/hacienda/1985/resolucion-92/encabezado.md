@@ -1,0 +1,6 @@
+MODIFICA Y ESTABLECE TERRITORIOS JURISDICCIONALES DE DIRECCIONES REGIONALES METROPOLITANAS
+Núm. 92.- Santiago, 29 de Julio de 1985.- Visto: La facultad que me confiere la letra n) del artículo 7º, de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo 1º del DFL Nº 7, dE 1980, del Ministerio de Hacienda, y las necesidades del Servicio, y
+Considerando:
+1º Que, según resolución Nº 1986 de 18 de Diciembre de 1980, se determinaron los territorios jurisdiccionales de las Direcciones Regionales Metropolitanas en base a las comunas existentes a esa fecha en Santiago; y que fueron modificados por las resoluciones Nºs. Ex-20, de 13 de Febrero de 1981 y 142, de 24 de Octubre de 1983.
+2º Que, según el DFL Nº 1-3260 del Ministerio del Interior, de fecha 9 de Marzo de 1981, publicado en el Diario Oficial de 17 de Marzo de 1981, se fijaron límites de la Región Metropolitana y crearon nuevas comunas, estableciendo y describiendo sus límites; y 3º Que, por razones de buen servicio y con el objeto de evitar confusiones, producto de la actual división comunal de Santiago, se estima conveniente modificar y establecer nuevos territorios jurisdiccionales de las Direcciones Regionales Metropolitanas, en el sentido que se señala en la parte dispositiva de la presente resolución,
+Se resuelve:
