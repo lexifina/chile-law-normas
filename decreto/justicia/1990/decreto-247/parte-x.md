@@ -1,0 +1,2 @@
+1. - Concédese personalidad jurídica a la entidad denominada "Instituto Chileno Italiano de Cultura", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. - Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de julio y 22 de diciembre de 1989, otorgadas ante el Notario Público de Santiago, don Sergio Carmona Barrales.
