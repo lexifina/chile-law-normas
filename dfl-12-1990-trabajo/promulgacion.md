@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y regístrese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- María Teresa Infante Barros, Ministro del Trabajo y Previsión Social.- Carlos Francisco Cáceres C., Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Saluda U.- Santiago Plant Klapp, Subsecretario de Previsión Social.
