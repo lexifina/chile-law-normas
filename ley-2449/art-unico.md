@@ -1,0 +1,1 @@
+Artículo único.- Cuando por el ascenso de un oficial quedaren postergados en otra arma oficiales de mayor antigüedad, esta antigüedad les será reconocida en el grado superior, cuando ascendieren a él, siempre que figuren en la lista de seleccion para ascender por mérito.
