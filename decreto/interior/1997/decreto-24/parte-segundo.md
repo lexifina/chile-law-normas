@@ -1,0 +1,1 @@
+Artículo segundo: La Pensión de Gracia que se concede a los menores, se pagará hasta que los beneficiarios cumplan 23 años o 24 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acrediten ser alumnos regulares de un plantel educacional.
