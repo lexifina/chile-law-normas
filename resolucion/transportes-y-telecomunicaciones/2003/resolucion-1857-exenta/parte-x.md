@@ -1,0 +1,1 @@
+Derógase la resolución Ex. Nº 999/03 citada en Visto, que fijó trazados a los servicios de locomoción colectiva rural provenientes de la provincia de Quillota, desde el recinto ubicado en calle Alvares Nº 1338 de Viña del Mar.
