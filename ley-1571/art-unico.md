@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al fiscal de la Corte de Apelaciones de Santiago, don Osvaldo Rodríguez Cerda, para los efectos de su jubilacion, los cuatro años i nueve meses que desempeñó el cargo de defensor de menores de Santiago, desde octubre de 1880 hasta julio de 1885.
