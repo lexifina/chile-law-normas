@@ -1,0 +1,1 @@
+Fíjase en un 48% el reajuste de los avalúos de los bienes raíces no agrícolas gravados por la ley número 4.174 y por el artículo 116 de la ley número 11.704, durante el año 1965, para todas las comunas del país.
