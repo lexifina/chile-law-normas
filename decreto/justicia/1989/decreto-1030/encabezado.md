@@ -1,0 +1,4 @@
+DEJA SIN EFECTO DECRETO QUE INDICA Y CREA ONCE CARGOS DE CONSERVADOR PARA LAS COMUNAS QUE INDICA
+Santiago, 20 de Septiembre de 1989.- Hoy se decretó lo que sigue:
+Núm. 1.030.- Vistos: Lo dispuesto en el artículo 32 No. 8 de la Constitución Política de la República; la facultad que concede el inciso primero del artículo 447 del Código Orgánico de Tribunales; lo establecido en los artículos segundo y décimo tercero de la Ley No. 18.776 y en el Decreto Supremo No. 259, del Ministerio de Justicia, de fecha 24 de febrero de 1989, y Considerando: La necesidad de conciliar la vigencia del artículo cuarto No. 69 de la Ley No. 18.776 con la conveniencia de mantener la continuidad del servicio auxiliar que compete desarrollar a los Conservadores, especialmente en aquellas localidades en que estos cargos aún no han sido creados,
+Decreto:
