@@ -1,0 +1,21 @@
+# Encabezado
+
+Ley núm. 8,930
+
+DISPONE QUE LA CORPORACION DE
+
+RECONSTRUCCIÓN Y AUXILIO DESTI-
+
+NARA, A CONTAR DESDE EL lo DE
+
+ENERO DE 10948, LOS RECURSOS A QU£
+
+SE REFIERE LA LETRA A) DEL AR-
+
+TICULO 2.0 DE LA LEY N.o 7,552, A LOS
+FINES QUE MENCIONA
+
+Por enanto el Congreso Nacional ha dado
+su aprobación al siguiente
+
+Proyecto de ley:
