@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de Magallanes", con domicilio en la provincia de Magallanes, Décima Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 07 de abril de 2003 y 12 de enero de 2004, otorgadas en las Notarías Públicas de Punta Arenas, de don Edmundo Correa Paredes, la primera, y de Santiago, don Juan Ricardo San Martín Urrejola.
