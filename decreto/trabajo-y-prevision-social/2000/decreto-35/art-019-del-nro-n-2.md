@@ -1,0 +1,1 @@
+Artículo 19º: Los afiliados y sus causantes de asignación familiar tendrán derecho a percibir los beneficios médicos y odontológicos que otorgue el Servicio de Bienestar, a contar de la fecha en que el Consejo Administrativo apruebe la solicitud de afiliación. Los demás beneficios podrán solicitarse dos meses después de aceptada la incorporación.

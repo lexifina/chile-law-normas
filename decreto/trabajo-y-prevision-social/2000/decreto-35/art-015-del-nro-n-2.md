@@ -1,0 +1,3 @@
+Artículo 15º: El Servicio de Bienestar podrá organizar y financiar en beneficio de los afiliados y sus causantes de asignación familiar, actividades culturales, educacionales, artísticas, de recreación, convivencia social y deportiva, ya sea en forma directa o a través de convenios con otras instituciones, los que se celebrarán por la Dirección de ASMAR.
+El Servicio de Bienestar podrá organizar y financiar la celebración de la Festividad de Navidad y la entrega de regalos para los afiliados y causantes de asignación familiar.
+Asimismo, el Servicio de Bienestar podrá administrar casinos, casas de huéspedes, cabañas de veraneo, centros recreativos y cualquier otro establecimiento, recinto o instalación que cumpla con los fines de bienestar.
