@@ -1,0 +1,1 @@
+Confiérese el patrocinio del Gobierno al Encuentro Iberoamericano de Ciencia, Arte y Tecnología, organizado por la Universidad de Santiago de Chile, a través de su Vicerrectoría de Docencia y Extensión, que se llevará a efecto en Santiago, en el Salón de Exposiciones de la Universidad de Santiago de Chile entre los días 22 y 28 de Octubre de 1992, ambas fechas inclusive.
