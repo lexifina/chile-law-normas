@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial e infórmese a la Intendencia Regional y a las dependencias Municipales.- Fernando Rodríguez Vicuña, Alcalde.- Osvaldo Reyes Sánchez, Secretario Municipal (S).
