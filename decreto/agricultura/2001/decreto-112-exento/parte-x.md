@@ -6,9 +6,8 @@ Motor : 10LH020270211
 Chassis : 15007921
 Año : 2001
 Color : gris castillo
-Patente : US-4713-6
-2.- Autorízase la circulación los días sábados en la tarde, domingos y festivos sin restricción del horario de la jornada ordinaria de trabajo al vehículo asignado a la Dirección Nacional del Servicio Agrícola y Ganadero, propiedad de este organismo que se indica:
-Station Wagon
+Patente : US-4715-6
+2.- Autorízase la circulación los días sábados en la tarde, domingos y festivos sin restricción del horario de la jornada ordinaria de trabajo al vehículo asignado a la Dirección Nacional del Servicio Agrícola y Ganadero, propiedad de este organismo que se indica: Station Wagon
 Marca : Kia Motors
 Modelo : Sportage Grand 1101xA/C
 Motor : FE107222
