@@ -1,0 +1,9 @@
+ESTABLECE QUE LOS ACTOS Y DOCUMENTOS QUE SEÑALA TENDRAN EL CARACTER DE SECRETOS Y RESERVADOS
+Santiago, 27 de enero de 2003.- Con esta fecha se ha dictado la siguiente resolución:
+Núm. 162 exenta.- Vistos: Lo dispuesto en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto supremo Nº 26, del 28 de enero de 2001, del Ministerio Secretaría General de la Presidencia, que aprueba el Reglamento sobre Secreto o Reserva de los Actos y Documentos de la Administración del Estado; en la resolución Nº 520, de 1996, de la Contraloría General de la República, y en el DS Nº 291, de 1974, del Ministerio del Interior.
+Considerando:
+a) Que, el artículo 13 de la ley Nº 18.575 establece el principio de publicidad de los actos administrativos de los órganos de la Administración del Estado y de los documentos que le sirven de sustento o complemento directo y esencial, a excepción de aquellos que, en virtud de lo establecido en uno o más reglamentos, revistan el carácter de secretos o reservados.
+b) Que, el artículo 6º del decreto supremo Nº 26, de 2001, del Ministerio Secretaría General de la Presidencia, establece que se exceptúan de la publicidad antes descrita los actos administrativos, documentos y antecedentes declarados secretos o reservados en conformidad a las normas de dicho reglamento, sin perjuicio de lo establecido en leyes o reglamentos especiales.
+c) Que el artículo 9º del reglamento citado en el número anterior dispone que los órganos de la Administración del Estado deberán clasificar los actos y documentos como secretos o reservados, correspondiendo al Jefe Superior del Servicio, mediante resolución fundada, determinar los actos, documentos y antecedentes de la institución u órgano de la Administración del Estado que estarán afectos al secreto o reserva.
+d) Las facultades que me otorga la ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil,
+R e s u e l v o:
