@@ -1,0 +1,1 @@
+- Patricio Gálvez Strappa, Secretario Regional Ministerial.
