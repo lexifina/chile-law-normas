@@ -1,4 +1,5 @@
-REUNIONES PUBLICAS Santiago, 15 de Septiembre de 1983.- Hoy se decretó lo que sigue:
+REUNIONES PUBLICAS
+Santiago, 15 de Septiembre de 1983.- Hoy se decretó lo que sigue:
 Núm. 1.086.- Visto: Lo dispuesto en el artículo 32° N° 8, de la Constitución Política y lo establecido en el decreto ley número 575, de 1974 y en el D.F.L. N° 22, de 1959, de Interior, y
 Considerando:
 1°.- Que la Constitución Política del Estado, en su artículo 19, N° 13, asegura a todas las personas, el derecho a reunirse pacíficamente sin permiso previo y sin armas.
