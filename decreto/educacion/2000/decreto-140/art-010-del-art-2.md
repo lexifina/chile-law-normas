@@ -1,0 +1,1 @@
+Artículo 10º: El gasto que demande el desarrollo anual del Programa de Informática Educativa, a partir del año 1998, se imputará de conformidad a los fondos que se consulten en la Ley de Presupuestos para el Sector Público del año respectivo para dicho Programa.
