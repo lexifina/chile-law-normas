@@ -1,0 +1,3 @@
+POR CUANTO, con fecha 12 de Agosto de 1977, se suscribió en Bogotá, Colombia, el Protocolo Adicional al Convenio Constitutivo de la Corporación Andina de Fomento (CAF), cuyo texto íntegro y exacto se acompaña,
+Y POR CUANTO, dicho Protocolo ha sido aceptado por mí, previo cumplimiento de los trámites que establece la ley, y en aplicación de la facultad concedida por el decreto ley N° 2.148, de 22 de Marzo de 1978, publicado en el Diario Oficial de 21 de Abril de este mismo año.
+POR TANTO, y en uso de la facultad que me confiere el artículo 5°, del decreto ley N° 247 de 17 de Enero de 1974, dispongo y mundo que se cumpla y lleve a efecto en todas sus partos como Ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
