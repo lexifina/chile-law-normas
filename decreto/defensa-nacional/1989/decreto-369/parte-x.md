@@ -1,0 +1,4 @@
+1°.- Modifícase el artículo 15° del Decreto Supremo No. 50, de 30 de enero de 1976, del Ministerio de Defensa Nacional - Subsecretaría de Carabineros -, que determina la equivalencia de asignaturas y requisitos que deben reunir los Profesores que desempeñan labores docentes en Carabineros de Chile, en la forma que a continuación se indica:
+Intercálase, entre sus incisos segundo y tercero, el siguiente nuevo inciso:
+"En caso de no disponer de Profesores Civiles que reúnan los requisitos exigidos a su respecto en los Títulos III, IV y V, respectivamente, se podrá nombrar como tal, a la persona que se estime más idónea, atendidos los conocimientos y especialidad que posea.".
+2°.- Déjase sin efecto el Decreto Supremo (C) No. 268, de 12 de junio de 1989, del Ministerio de Defensa Nacional, sin tramitar.
