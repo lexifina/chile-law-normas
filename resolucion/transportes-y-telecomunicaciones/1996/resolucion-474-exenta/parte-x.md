@@ -1,0 +1,1 @@
+Déjanse sin efecto, a partir de las 13:00 horas del día 14 de julio del presente año, las prohibiciones adicionales a las contenidas en la Resolución Exenta N° 374/96, dispuestas por Resolución Exenta N° 473, de 12 de julio de 1996.
