@@ -1,0 +1,1 @@
+Por Decreto Exento No. 118 de fecha 10 de Junio de 1991 del Ministerio de Educación, se insertó en la resolución exenta de Educación No. 1.944 de 1989 del Centro de Formación Técnica Fundación DUOC, las adecuaciones introducidas a la carrera de Técnico Forestal, a contar del año 1990.
