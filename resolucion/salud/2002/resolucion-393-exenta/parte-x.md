@@ -32,24 +32,19 @@ Selenio mcg 25 17,5
 3º.- No se aplicarán los límites máximos que se establecen en la presente resolución a los alimentos para Regímenes Especiales, de que trata el Título XXVIII del Reglamento Sanitario de los Alimentos.
 4º.- También se exceptúan de las disposiciones de la presente resolución aquellos alimentos que el Reglamento Sanitario de los Alimentos establezca que se deben fortificar con niveles distintos de algún nutriente, con objeto de resolver un problema específico de salud pública, como asimismo, aquellos alimentos incorporados en programas de salud pública, los cuales están sujetos a normas especiales de fortificación definidas en cada caso y especificadas en el propio programa de que se trate.
 5º.- Los siguientes productos no podrán fortificarse o enriquecerse con vitaminas y minerales:
-.- Fórmulas lácteas, postres de leche, bebidas
-lácteas y sustitutos lácteos en los que las
-proteínas de leche representen menos del 35%
-de las proteínas totales del extracto seco.
-.- Productos de confitería y similares, tales como
-chocolates, bombones, caramelos, chicles, galletas
-y helados.
+.- Fórmulas lácteas, postres de leche, bebidas lácteas y sustitutos lácteos en los que las proteínas de leche representen menos del 35% de las proteínas totales del extracto seco.
+.- Productos de confitería y similares, tales como chocolates, bombones, caramelos, chicles, galletas y helados.
 .- Confituras y similares tales como dulces, jaleas
 y frutas confitadas.
 .- Azúcar, miel, jarabe.
 .- Bebidas analcohólicas carbonatadas.
-.- Té, café, hierba mate e infusiones de agrado en
-base a hierbas aromáticas.
+.- Té, café, hierba mate e infusiones de agrado en base a hierbas aromáticas.
 .- Especias, condimentos y salsas.
 .- Encurtidos.
 .- Farináceos para cóctel.
 .- Frutas procesadas.
 .- Carnes, productos cárnicos, pescados y mariscos.
+Esta limitación no será aplicable a los Alimentos para Deportistas regulados en el título XXIX del decreto supremo Nº977 de 1996, del Ministerio de Salud, que aprobó el Reglamento Sanitario de los Alimentos.
 6º.- Se autoriza la fortificación o enriquecimiento de néctares de frutas u hortalizas, bajo la siguiente condición:
 .- Los néctares de frutas y hortalizas deberán declarar en el rótulo el % m/m de sólidos solubles de la(s) fruta(s) u hortaliza(s) constituyente(s).
 7º.- Se autoriza la fortificación o enriquecimiento de "bebidas analcohólicas no carbonatadas y polvos para preparar refrescos, bajo la siguiente condición:
@@ -89,11 +84,7 @@ Zinc mg 15
 Cobre mg* 2
 Selenio mcg* 70
 Cromo+3 mcg** 35
-1 ER = Equivalente de retinol
-2 Expresado como mcg de tocoferol
-3 ET = Equivalente de alfa tocoferol
-4 EN = Equivalentes de niacina
-Ref. Directrices del Codex sobre etiquetado
+1 ER = Equivalente de retinol 2 Expresado como mcg de tocoferol 3 ET = Equivalente de alfa tocoferol 4 EN = Equivalentes de niacina Ref. Directrices del Codex sobre etiquetado
 nutricional. Rev 1 (1993), excepto en
 aquellos nutrientes que muestran
 asteriscos: *, **
