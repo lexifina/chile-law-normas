@@ -446,11 +446,11 @@ Ribera Norte de operaciones aduaneras
 13.Paso Río Mosco Permanente Paso de personas y todo tipo
 48°29'S de operaciones aduaneras.
 72°33'W
-14.Paso Lago Permanente Paso de personas y todo tipo
-O'Higgins- de operaciones aduaneras.
+14.Paso Lago Permanente Paso de personas y
+O'Higgins- todo tipo de
 San Martín
-48°52'S
-72°40'W
+48°31'S
+72°36'W
 O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
 Punto Habilitado Habilitación Operaciones aduaneras
 1. Puerto Chacabuco Permanente Paso de personas y
