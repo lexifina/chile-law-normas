@@ -1,0 +1,3 @@
+MODIFICA TARIFAS DE ALMACENAMIENTO PRIMEROS CINCO DIAS
+Núm. 617.- Valparaíso, 12 de Julio de 1991.- Vistos: El D.S. (TT. y TT.) N° 125 de fecha 31.08.90, publicado en el Diario Oficial de fecha 11.01.91; el artículo N° 4 del decreto citado en el primer visto; la resolución N° 21 de fecha 18.01.91 que establece el Reglamento para los servicios que presta la Empresa; la resolución N° 529 de fecha 24.06.91 en su punto N° 2, que fija Tarifas para los primeros cinco dias de almacenamiento; las facultades delegadas por resolución N° 250 del 21.12.81, de la Dirección de la Empresa; y en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador de Puerto de Valparaíso, dicto la siguiente:
+Resolución.
