@@ -1,1 +1,1 @@
-Artículo 6.o La Corporación de la Vivienda invertirá anualmente en la reconstrucción de las zonas devastadas una suma no inferior a la que el Presupuesto del año 1953 de la Corporación de Reconstrucción le fija para este efecto.
+Artículo 6°. La Corporación de la Vivienda invertirá anualmente en la reconstrucción de las zonas devastadas una suma no inferior a la que el Presupuesto del año 1953 de la Corporación de Reconstrucción le fije para este efecto.
