@@ -1,0 +1,1 @@
+Artículo 4.o Los viáticos e indemnizaciones por cambio de residencia, devengados con anterioridad a la fecha de publicación de la presente ley, no podrán ser reliquidadas en relación con la escala de sueldos que ésta consulta.
