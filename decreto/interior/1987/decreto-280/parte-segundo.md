@@ -1,0 +1,1 @@
+Artículo Segundo: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Centro de Madres "Santa Gemita Galgani", Unidad Vecinal No. 12, (ex-6), de la Comuna de Lo Prado, (ex-Pudahuel), aprobados por Decreto Supremo de Interior No. 722 de 1984 y publicados en el Diario Oficial No. 32.122 de 1985, Expediente 5278/84, Región Metropolitana.
