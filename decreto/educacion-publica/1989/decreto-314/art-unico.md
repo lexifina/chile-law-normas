@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a doña Gloria Delucchi Alvarez como representante del Presidente de la República ante la Junta Directiva de la Universidad Arturo Prat, en reemplazo de don Tomás Bonilla Bradanovic (Q.E.P.D.).
