@@ -1,0 +1,2 @@
+4.- Anótese, comuníquese y transcríbase el presente decreto a todas las Direcciones Municipales que corresponda, al Servicio de Correos de Chile, 46ª Comisaría de Carabineros de Chile, Juzgado de Policía Local de Macul, al Servicio de Impuestos Internos, al Cuerpo de Bomberos y a todos los organismos e instituciones que proceda.
+Sergio Puyol Carreño, Alcalde.- Sonia Pérez Sepúlveda, Secretaria Municipal.
