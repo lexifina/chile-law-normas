@@ -1,0 +1,1 @@
+Artículo 4°. Facúltase al Presidente de la República para determinar la o las fechas en que deban pagarse las sumas correspondientes a aumentos de sueldos por el período comprendido desde el 1° de Enero del presente año y la fecha de publicación de esta ley.
