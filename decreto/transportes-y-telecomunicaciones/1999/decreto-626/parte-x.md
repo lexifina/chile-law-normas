@@ -1,0 +1,10 @@
+1. Modifícase la concesión de Servicio Público Telefónico otorgada a la empresa Comunicación y Telefonía Rural S.A., RUT Nº96.756.060-K, con domicilio en calle Nueva Tajamar Nº481, Edificio World Trade Center, Torre Norte, piso 21, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para:
+2.1. Dejar sin efecto la autorización de conexión a la red pública telefónica a través del centro de conmutación local/tándem Temuco, autorizado por el decreto supremo Nº150 de 1996 del Ministerio de Transportes y Telecomunicaciones.
+2.2. Conectar teléfonos públicos y líneas de abonado a la red pública telefónica mediante medios propios y/o de terceros.
+2.3. Eliminar todos los sistemas de transmisión descritos en el punto 2.2 del decreto supremo Nº79 de 1997, del Ministerio de Transportes y Telecomunica-ciones.
+3. Apruébase el proyecto técnico base de la solicitud, presentado por la concesionaria, en lo concerniente a los sistemas y equipos de telecomunicaciones que se instalarán, operarán y explotarán, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría
+4. Asimismo el plazo para iniciar la construcción de las obras, para su término y el plazo para iniciar el servicio serán los indicados en el decreto supremo Nº79 de 1997, contados desde la publicación del presente decreto.
+5. La autorización provisoria otorgada por resolución exenta Nº1.495 de 1999, se extinguirá, al momento de la publicación del presente decreto en el Diario Oficial.
+La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la referida fecha de publicación, la Subsecretaría hubiere recibido conforme las instalaciones y obras.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
