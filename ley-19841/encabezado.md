@@ -1,0 +1,3 @@
+MODIFICA LA LEY DE TRANSITO EN LO RELATIVO AL COBRO ELECTRONICO DE PEAJES Y LA LEY Nº18.287, QUE ESTABLECE PROCEDIMIENTOS ANTE LOS JUZGADOS DE POLICIA LOCAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
