@@ -1,0 +1,10 @@
+ESTABLECE PROCEDIMIENTOS DE ENTREGA DE INFORMACION PARA EL CONTROL DE PESQUERIAS SUJETAS A MEDIDAS DE ADMINISTRACION PESQUERA
+Núm. 1.537.- Valparaíso, 28 de diciembre de 2000.- Visto: Lo dispuesto en el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.982, Ley General de Pesca y Acuicultura; el D.F.L. Nº 5 de 1983; el decreto Nº 464 de 1995, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 2.301 de 1999, Nº 309 de 2000, Nº 310 de 2000, Nº 311 de 2000 y Nº 1.132 de 2000, todas del Servicio Nacional de Pesca; y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos que existen en la Nación;
+Que corresponde al Servicio Nacional de Pesca ejecutar la política pesquera nacional y fiscalizar su cumplimiento y, en especial, velar por la debida aplicación de las normas legales y reglamentarias sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+Que el decreto exento Nº 464 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, establece procedimiento para la entrega de información para actividades pesqueras y acuicultura.
+Que es indispensable disponer de información oportuna de las actividades extractivas, de transformación y comercialización de recursos hidrobiológicos.
+Que al Servicio Nacional de Pesca le corresponde adoptar las medidas y efectuar los controles que sean necesarios, para lograr un efectivo cumplimiento de la normativa vigente, de conformidad a las atribuciones señaladas en el artículo 25 del D.F.L. Nº 5, de 1983.
+Que al Director Nacional de Pesca le corresponde dictar instrucciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+R e s u e l v o:
