@@ -1,0 +1,1 @@
+Declárase legalmente instalada a la sociedad anónima denominada "Empresa Nacional de Electricidad S. A." la cual deberá iniciar el giro de sus operaciones sociales dentro del plazo de 90 días, contados desde la fecha del presente decreto.
