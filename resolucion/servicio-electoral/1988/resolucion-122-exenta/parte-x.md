@@ -1,0 +1,2 @@
+1.- Créanse en la Comuna de San Bernardo a partir del 15 de Marzo de 1988 y hasta el día 31 de Diciembre de 1988, dos nuevas Juntas Inscriptoras una de Varones y otra de Mujeres, de carácter transitorio,- las cuales tendrán idéntico territorio jurisdiccional a las actuales existentes.
+2.- Durante dicho período estas Juntas atenderán las inscripciones en los Registros Electorales de numeración pares, mientras que las impares lo serán por las Juntas actualmente en funcionamiento.
