@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Seguridad en el Tránsito de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de diciembre de 2001, 22 de octubre de 2002 y 30 de enero de 2003, otorgadas en las Notarías Públicas de Concepción, de don Juan Espinosa Bancalari, la primera y de don Jorge Condeza Vaccaro, la segunda y la tercera.
