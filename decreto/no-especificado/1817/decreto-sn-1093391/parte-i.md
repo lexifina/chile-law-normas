@@ -1,0 +1,1 @@
+Artículo I.-Son propiedades del Estado todos los bienes, derechos i acciones de estos prófugos; a consecuencia, su ocultacion será considerada como un crimen directamente contraido a los intereses del Estado.

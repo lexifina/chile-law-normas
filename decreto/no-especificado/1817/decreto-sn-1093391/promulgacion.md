@@ -1,0 +1,1 @@
+I para que llegue a noticia de todos publíquese por bando, en los lugares acostumbrados, circúlese a los pueblos, e imprímase.-Dado en Santiago de Chile, a 19 de Febrero de 1817.- Bernardo O'Higgins.-Miguel Zañartu, secretario del Estado.
