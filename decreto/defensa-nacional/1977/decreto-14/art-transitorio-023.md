@@ -1,0 +1,2 @@
+Artículo 23º.- Los prácticos de la Armada en actual servicio tendrán derecho a computar el tiempo servido en la Marina Mercante Nacional, con anterioridad a su ingreso a la Armada, para enterar el mínimo de 15 o 20 años de servicios efectivos en la institución para tener derecho a gozar de pensión de retiro, debiendo cumplir 5 años de permanencia mínima en ella para gozar de este beneficio.
+Asimismo, les será aplicable lo dispuesta en el antepenúltimo inciso del artículo 179º.
