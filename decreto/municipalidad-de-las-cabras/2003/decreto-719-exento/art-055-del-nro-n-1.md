@@ -1,0 +1,1 @@
+Artículo 55.- Queda prohibido al permisionario o concesionario, crear embancamientos artificiales tanto en el centro como en los bordes del lecho, solamente se permitirá explotar las islas formadas en condiciones naturales.

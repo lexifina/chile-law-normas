@@ -1,0 +1,3 @@
+Artículo 14.- El permisionario deberá pagar los derechos municipales que corresponde por el ejercicio de actividad artesanal de extracción de áridos, valor que será establecido en la ordenanza de derechos municipales.
+Este permiso deberá ser cancelado en la Tesorería Municipal, previo giro de la orden de ingresos del Departamento de Rentas, antes de iniciar la explotación del permiso y renovarse dentro de los meses de enero y julio de cada año. El pago fuera de plazo del permiso, dará origen además, al pago de intereses y reajustes legales.
+No podrá ejercerse actividad alguna en el río Cachapoal sin contar con el correspondiente permiso, como tampoco, con el permiso atrasado.
