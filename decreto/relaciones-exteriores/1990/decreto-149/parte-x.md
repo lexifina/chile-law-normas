@@ -1,0 +1,1 @@
+1. Acéptase a contar del 11 de marzo de 1990, la renuncia voluntaria presentada por d señor Ramón Lautaro Valdés Rosas (RUN No. 03.745.192-4), Brigadier de Ejército, al cargo de Subsecretario de Relaciones Exteriores del Ministerio de Relaciones Exteriores.
