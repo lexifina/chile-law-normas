@@ -1,0 +1,1 @@
+Artículo 1°.- Las licencias de radioaficionados y permisos para estaciones de radioaficionados actualmente vigentes mantendrán tal vigencia después de la publicación de este decreto, hasta el vencimiento de los plazos por lo que hayan sido otorgados, según corresponda.
