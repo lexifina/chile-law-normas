@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase por un período de dos años la concesión de exploración "Calabozo", otorgada a CFG Chile S.A. por decreto supremo Nº25, de fecha 28 de enero de 2002 y publicado en el Diario Oficial con fecha 6 de agosto de 2002, a contar del término del período original de exploración, esto es, desde el día 6 de agosto de 2004.
