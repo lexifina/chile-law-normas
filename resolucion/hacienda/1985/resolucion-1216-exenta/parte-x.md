@@ -1,0 +1,3 @@
+1) Compleméntase la resolución Nº Ex. 1.108, de 03 de Mayo de 1985, publicada en el Diario Oficial del día 07 del mismo mes y año, introduciéndole las siguientes modificaciones en el Nº 1) de su parte resolutiva:
+a) En las letras f), g), i) y j) después de la palabra "embarque" que en cada una de estas letras aparece, agrégase la siguiente expresión: "o de la recepción de la liquidación final de las ventas en consignación al exterior", y
+b) En la letras c) y f) después de las palabras "embarques" que en cada una de estas letras aparece, agrégase la expresión "o de la recepción de las liquidaciones finales de las ventas en consignación al exterior".
