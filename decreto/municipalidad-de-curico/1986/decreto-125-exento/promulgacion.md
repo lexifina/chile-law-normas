@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República y remítese copia a los Departamentos Municipales y archívese.- Encarnación Avalos Cuenca, Alcalde (S).- Carlos Figueroa Vega, Secretario Municipal (S).
