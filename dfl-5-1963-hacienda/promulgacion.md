@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- Luis Mackenna S.- Carlos Martínez S.- Patricio Barros A.- Orlando Sandoval V., Ministro de Agricultura y subrogante de Defensa Nacional.- Julio Philippi I.- Hugo Gálvez G.- Joaquín Prieto C.- Sótero del Río G.- Luis Escobar C.- Ernesto Pinto L., Ministro de Obras Públicas y subrogante de Justicia.- Benjamín Cid Q.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Carlos Reed Valenzuela, Subsecretario de Hacienda.
