@@ -1,0 +1,3 @@
+1º.- Dispónese la vacunación obligatoria contra la rubéola de todas las mujeres de 10 a 29 años de edad del país, la que se llevará a efecto entre los días 12 de agosto y 10 de septiembre de 1999.
+2º.- Esta obligación afecta a toda la población femenina señalada, aun cuando hayan contraído rubéola o hayan sido vacunadas con anterioridad, con excepción de las embarazadas.
+3º.- La dosis correspondiente de vacuna será aplicada en forma gratuita en los establecimientos asistenciales del Sistema Nacional de Servicios de Salud y, a las alumnas de educación básica y media, en los propios establecimientos escolares.
