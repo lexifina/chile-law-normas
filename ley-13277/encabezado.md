@@ -1,0 +1,3 @@
+FIJA PLAZO PARA LAS DECLARACIONES DE CANDIDATURAS PARA LAS ELECCIONES DE REGIDORES QUE DEBEN TENER LUGAR EN EL MES DE ABRIL DE 1959.
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
