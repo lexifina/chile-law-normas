@@ -1,0 +1,1 @@
+ARTICULO 6° La Corporación de Servicios Habitacionales podrá condonar las deudas derivadas de créditos concedidos, con anterioridad a 1973, para dar solución a problemas habitacionales de emergencia. Podrá, asimismo, condonar los dividendos prorrogados por leyes especiales antes de la vigencia del presente reglamento.
