@@ -1,0 +1,1 @@
+12. Si el autor ó editor de una obra no quisiese gozar de este privilejio y omitiere las formalidades prescritas en el artículo décimo, el impresor estará obligado a entregar los mismos tres ejemplares a la biblioteca pública de Santiago.
