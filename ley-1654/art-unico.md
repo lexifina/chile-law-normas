@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta hasta la suma de setecientos cincuenta mil pesos ($ 750,000) en la construccion de galpones-bodegas en las estaciones de los Ferrocarriles del Estado.
