@@ -1,0 +1,2 @@
+1) Modifícase el anexo del contrato Ad-Referéndum para la prestación de servicios de revisión técnica suscrito por el concesionario Autotest Limitada, en el sentido de autorizar el alza de las tarifas TB1 y TB2 que quedarán establecidas en 0,368 UTM y 0,139 UTM respectivamente.
+2) La modificación aprobada pasará a formar parte integrante del anexo que se adjunta al respectivo contrato Ad-Referéndum.
