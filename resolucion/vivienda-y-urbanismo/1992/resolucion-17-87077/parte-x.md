@@ -1,0 +1,2 @@
+1° Apruébase la modificación al Plan Regulador Comunal de Quilpué, aprobado por DS No. 270 del 30.04.71, en el Sector (r)Zona Expansión Habitacional 1", que consta de la respectiva Memoria Explicativa, Ordenanza Local y el Plano L mina 1 confeccionado a escala 1:10.000 por la I. Municipalidad de Quilpué que se acompañan.
+2° Publíquese el texto íntegro de la presente Resolución y de la Ordenanza Local respectiva en el Diario Oficial, y además publíquese un extracto de ambos documentos en algún diario de los de mayor circulación de la comuna.
