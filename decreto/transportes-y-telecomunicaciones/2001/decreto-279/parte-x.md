@@ -1,0 +1,1 @@
+Certifíquese la extinción de la Concesión de Radiodifusión Sonora en Mínima Cobertura otorgada a la sociedad Valentina Comunicaciones Quinta Región Limitada, mediante decreto supremo Nº 726, de 28 de diciembre de 2000, señal distintiva XQB-295, para la instalación, operación y explotación de dicho servicio en la comuna de La Calera, V Región.
