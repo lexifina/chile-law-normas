@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agrupación de Amigos Católicos-Amicat-Puerto Montt", que podrá usar también el nombre "Centro Amicat Puerto Montt", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de agosto de 2000 y 11 de octubre de 2002, otorgadas en la Notaría Pública de Puerto Montt, de don Heriberto Barrientos Bahamonde.
