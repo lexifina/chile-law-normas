@@ -6,18 +6,18 @@ b) Sustitúyese el punto 7° por el siguiente:
 2°.- Compleméntase el citado decreto supremo N° 32, de 19 de febrero de 1990, del Ministerio de Salud, en la forma que a continuación se señala:
 El exceso máximo de aire (EA) para los combustibles que a continuación se indican, será el siguiente:
 Combustibles EA (%)
-Fuel Oil 2 (Diesel grados A1 y A2) 20
+Fuel Oil 2(Diesel Grados A1 y A2) 20
 Fuel Oil 5 40
 Fuel Oil 6 50
 Carbón sobre parrilla 100
 Carbón pulverizado 50
 Leña trozos y astillas 150
-Gas licuado 5
+Gas licuado 10
 Kerosene 20
 Aserrín 150
-Gas natural 5
-Biogás 5
-Gas de ciudad 5
+Gas Natural 10
+Biogás 10
+Gas de ciudad 10
 Las concentraciones de aquellas fuentes emisoras de material particulado, que presenten excesos de aire superiores a los mencionados precedentemente deberán corregirse, para efectos de lo establecido en el decreto supremo N° 32, de 1990, del Ministerio de Salud, de acuerdo a la siguiente expresión:
 C corregida = C medida x (EA medido + 100)
 _________________
