@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denomina "Asociación Cultural Chilena de Estudios Universales", que podrá usar la sigla o nombre de fantasía "A.C.C.E.U.S.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fecha 22 de mayo de 1991 y 11 de febrero de 1992, otorgadas ante el Notario Público de Santiago, don Andrés Rubio Flores.
