@@ -1,0 +1,3 @@
+MODIFICA COMPOSICION CONSEJO EDITORIAL JURIDICA DE CHILE
+Núm. 319.- Santiago, 11 de Febrero de 1974.- Vistos: el informe N° 89.772, emitido por la Contraloría General de la República, con fecha 15 de Noviembre de 1973, por el que dictamina que los representantes de la Cámara de Diputados y del Senado de la República ante el Consejo de la Editorial Jurídica de Chile han expirado en sus funciones, toda vez que las corporaciones que representaban han sido disueltas en conformidad al decreto ley número 27, de 21 de Septiembre de 1973, y la necesidad de normalizar el funcionamiento del Consejo de dicha Editorial,
+la Junta de Gobierno dicta el siguiente Decreto ley:
