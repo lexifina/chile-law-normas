@@ -1,0 +1,1 @@
+Aplíquese a contar del 15 de Marzo de 1990, por el plazo de un año, Cláusula de Salvaguardia a las importaciones de "Anhídrido Ftálico" negociado en favor de Venezuela en el Acuerdo de Alcance Parcial No. 16, debiendo acoger, en consecuencia, tales importaciones a régimen general.
