@@ -1,0 +1,2 @@
+Artículo tercero: La distancia a que se refiere el artículo primero de esta ordenanza, y que es al que se refiere el artículo 153 de la ley 17.105, deberá medirse entre las puertas de acceso habitual de público, o de personas que trabajan o estudian en los respectivos establecimientos con el negocio correspondiente, salvo las excepciones señaladas más adelante.
+La medición de esta distancia se hará tomando la línea más corta por las aceras, calles y espacios de uso público.
