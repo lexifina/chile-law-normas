@@ -1,0 +1,1 @@
+Artículo 21º: La circulación de vehículos que transportan escombros por fuera del perímetro céntrico de la ciudad, podrá realizarse en cualquier horario y durante todos los días de la semana, a excepción de aquellos días y horarios en que las autoridades competentes determinen lo contrario.
