@@ -1,0 +1,1 @@
+Artículo único: Determínanse los límites del Monumento Histórico Fuertes Ciudadela y del Este y Morro de Arica, declarado por decreto supremo de Educación N° 2.412 de 1971, al sector comprendido en el polígono señalado con las letras A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O, P, Q, R, A. del plano que se adjunta y que forma parte de este decreto.
