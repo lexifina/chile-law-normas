@@ -1,0 +1,3 @@
+Artículo 28. Los beneficiarios de los créditos deberán presentar a las instituciones financieras una solicitud de crédito y todos los demás antecedentes que aquellas les requieran.
+Los créditos podrán ser solicitados con fines de inversión, para capital de trabajo o para financiar asistencia técnica para mejorar la actividad productiva agrícola, de acuerdo a sus necesidades, sus proyectos o actividades, su capacidad de pago, garantías que disponga y demás exigencias que le imponga la entidad financiera.
+Las solicitudes de crédito serán evaluadas por las instituciones financieras, aplicando especialmente las pautas, criterios y políticas de crédito que hayan sido establecidos por ellas para el otorgamiento de los mismos.
