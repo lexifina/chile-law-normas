@@ -1,0 +1,2 @@
+NOMBRAMIENTO DE FISCAL INTERINO.
+Santiago, Noviembre 5 de 1827.
