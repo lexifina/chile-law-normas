@@ -1,0 +1,1 @@
+Artículo 2°: El monto de los derechos a cobrar en el Segundo Semestre de 1996, 3a y 4a cuota, se determinará en base a la contabilidad de costos o los gastos efectuados en el servicio de aseo entre el 1° de abril de 1995 y el 30 de abril de 1996.
