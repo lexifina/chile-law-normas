@@ -1,0 +1,1 @@
+Artículo 24.- Será obligación del laboratorio mantener un profesional responsable de hacer cumplir el "Programa de Aseguramiento de Calidad", de acuerdo con la norma técnica oficial NCh Nº 17 025 (Guía ISO/IEC 25), Requisitos Generales para la Competencia de los Laboratorios de Ensayo y Calibración.

@@ -1,0 +1,1 @@
+Artículo 12.- Para solicitar su inscripción en el Registro, los laboratorios deberán acreditarse ante el organismo acreditador designado al efecto por el Ministerio de Vivienda y Urbanismo. Dicho organismo extenderá un certificado de acreditación, que deberá adjuntarse en original a la solicitud de inscripción.

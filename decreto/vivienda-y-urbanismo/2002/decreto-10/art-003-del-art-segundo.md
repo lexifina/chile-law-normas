@@ -1,0 +1,1 @@
+Artículo 3º.- Los laboratorios inscritos en el Registro realizarán el control técnico de calidad de construcción, que estará referido a la calidad de los materiales y elementos industriales para la construcción y su condición de aplicación en obras, mediante ensayos de los mismos, en todo el territorio nacional.

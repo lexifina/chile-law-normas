@@ -1,0 +1,2 @@
+Artículo 14.- El organismo acreditador realizará ensayos de contraste entre los laboratorios acreditados, con la periodicidad y en las áreas y especialidades que éste determine, según los procedimientos preestablecidos por la Ditec.
+Los ensayos de contraste a que se refiere el inciso anterior, podrán sustituirse por inspecciones de los trabajos que el laboratorio esté realizando, en el caso de áreas cuyas peculiaridades o características particulares lo hagan de mayor conveniencia, a juicio del organismo acreditador o de la Ditec.

@@ -1,0 +1,1 @@
+Artículo 13.- Para obtener el certificado de acreditación, los laboratorios deberán cumplir con la norma técnica oficial NCh Nº 17 025 (Guía ISO/IEC 25), "Requisitos Generales para la Competencia de los Laboratorios de Ensayo y Calibración", y con los requisitos específicos que establezca el organismo acreditador.

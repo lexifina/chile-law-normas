@@ -1,0 +1,2 @@
+Artículo 2º.- La dirección del Registro comprenderá todo el territorio nacional.
+No obstante lo dispuesto en el inciso segundo del artículo anterior, podrán presentarse solicitudes de inscripción en el Registro en las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, en adelante Seremi, las que serán remitidas por dichas Secretarias Ministeriales, con todos sus antecedentes, a la Ditec para su estudio y resolución.

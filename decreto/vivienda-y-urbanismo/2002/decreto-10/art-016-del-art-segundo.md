@@ -1,0 +1,1 @@
+Artículo 16.- El organismo acreditador dejará sin efecto la acreditación por las causales constitutivas de infracciones gravísimas que se consignan en el artículo 28 del presente reglamento y lo comunicará por escrito a la Ditec.
