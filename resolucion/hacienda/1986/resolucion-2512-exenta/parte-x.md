@@ -1,0 +1,1 @@
+No estarán afectos a cobro los duplicados y copias de cédulas de Rol Unico Tributario, que soliciten los chilenos residentes en el extranjero, siempre y cuando estas peticiones se formulen a este Servicio por intermedio del Ministerio de Relaciones Exteriores, adjuntándose los respectivos antecedentes de los solicitantes.
