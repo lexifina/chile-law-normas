@@ -1,0 +1,2 @@
+Artículo único: Reconócese, por gracia, a doña Margarita Columba del Carmen Rocabado Muñoz el tiempo servido entre el 1º de Septiembre de 1954 y el 31 de Julio de 1956, los que son válidos para todos los efectos legales, y en especial para cumplir 25 años de servicios y obtener con ello la jubilación correspondiente, por intermedio de la Caja Nacional de Empleados Públicos y Periodistas.
+Las imposiciones correspondientes a dicho período serán de cargo de la interesada y la citada Caja procederá a recibirlas.
