@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Segunda Exposición Internacional de Tecnologías para los Sectores Vitivinícola y Destilados del Hemisferio Sur, Tecnovin'98, organizada por la Sociedad Nacional de Agricultura - Federación Gremial, a efectuarse en el recinto denominado Fisa-Maipú, entre los días 4 y 6 de junio de 1998, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
