@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Promoción, Difusión y Defensa de los Derechos de la Mujer'', la cual podrá usar indistintamente el nombre de ''Corporación Feminaria'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 25 de julio de 1997, otorgada ante el Notario Público de Santiago, don Kamel Saquel Zaror.
