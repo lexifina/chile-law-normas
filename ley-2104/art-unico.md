@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Isabel Goñi de Baeza, viuda del jeneral de division don Florencio Baeza, i a sus hijos menores, el derecho a gozar de una pension de montepío militar de trescientos pesos ($ 300) mensuales, en lugar de la que actualmente disfrutan.
