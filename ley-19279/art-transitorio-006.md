@@ -1,0 +1,1 @@
+Artículo 2°.- El empleador, en los casos de esta ley, podrá efectuar la declaración a que se refiere el inciso segundo del artículo 93 de la ley N°19.069, dentro de los treinta días siguientes a la fecha de inicio de vigencia de esta ley. Dicha declaración cubrirá hasta el mes de mayo siguiente a la fecha en que ésta se efectúe.
