@@ -1,4 +1,4 @@
 Artículo 24º.- Los Títulos y Licencias de Embarco de los Oficiales de Administración que se indican a continuación, facultan para desempeñarse en las siguientes funciones:
-a) Comisarios: Jefe del Departamento de los Servicios de la nave. Tendrá a su cargo al personal y material de administración y cámara de cualquier nave. También tendrá a su cargo el control de víveres a través del Mayordomo y la Administración financiera de la nave y atención de los pasajeros en general.
+a) Comisario: Jefe del Departamento de los Servicios de la nave. Tendrá a su cargo al personal y material de administración y cámara de cualquier nave. También tendrá a su cargo el control de víveres a través del Mayordomo y la Administración financiera de la nave y atención de los pasajeros en general.
 b) Sobrecargo. Oficial que secunda al Comisario en el Servicio de Administración, atiende la carga recibida o entregada por la nave en la bodega que se le destine.
 e) Aspirante a Sobrecargo. Oficial que secunda al Sobrecargo en el Servicio de Administración. Atiende la carga, pasajeros y demás obligaciones que le disponga el Comisario.
