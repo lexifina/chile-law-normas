@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Jacgues Alberto Vignau Irigoin, RUN. 2.017.803-5. en el cargo de Director del Servicio de Salud Metropolitano Norte, Nivel III, grado 4° EUS, 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de titular a contar del 02 de Septiembre de 1989.
+2.- Declárase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá sus funciones en la fecha indica, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Vignau Irigoin dio cumplimiento a los Art. 9° al 15° del DFL 338 de 1960 en el citado Servicio de Salud.
+4.- Cárguese el gasto correspondiente a los Items 21 - 01 - 001, 21 - 02 - 002 y 21 - 02 - 007 - 03 del Presupuesto del Servicio de Salud Metropolitano Norte.
