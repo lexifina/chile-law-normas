@@ -1,4 +1,4 @@
-1. Establécese la medida de gestión de tránsito en la ciudad de Santiago, denominada Vías Exclusivas para el Transporte Público, consistente en un conjunto de vías de la ciudad de Santiago, cuyo uso estará destinado únicamente a la circulación de los vehículos que a continuación se señalan, para el período comprendido entre el tercer lunes del mes de marzo y el 31 de diciembre, de cada año.
+1. Establécese la medida de gestión de tránsito en la ciudad de Santiago, denominada Vías Exclusivas para el Transporte Público, consistente en un conjunto de vías de la ciudad de Santiago, cuyo uso estará destinado únicamente a la circulación de los vehículos que a continuación se señalan, para el período comprendido entre el tercer lunes del mes de marzo y el 30 de diciembre, de cada año.
 a) Vehículos de transporte público de pasajeros urbanos, servicios de transporte público de aeropuerto (decreto supremo Nº 211/95 del Ministerio de Transportes y Telecomunicaciones), buses que efectúen transporte privado de pasajeros, vehículos de transporte escolar y taxis que porten sus placas patentes únicas del color asignado a la modalidad correspondiente al servicio que presten, de conformidad al decreto supremo Nº 267/98 de la misma Secretaría de Estado;
 b) Vehículos de transporte público de pasajeros rurales, sólo respecto de aquellas vías exclusivas para el transporte público que se encuentren expresamente contempladas en las resoluciones exentas Nº 81/2001 y Nº 253/2000, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana;
 c) Vehículos de transporte público de pasajeros interurbanos, sólo respecto de aquellas vías exclusivas para el transporte público que se encuentren expresamente contempladas en la resolución exenta Nº 82/2001 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana;
@@ -8,26 +8,9 @@ f) Vehículos de servicios funerarios, y
 g) Vehículos de carga cuyo peso bruto vehicular sea mayor a 3.860 kilos y que circulen con su respectiva guía de despacho.
 Los vehículos no contemplados en la nómina precedente, y que deban obligatoriamente utilizar vías exclusivas para el transporte público, con el único objetivo de ingresar o egresar desde sus lugares de residencia o estacionamiento, podrán circular por dichas vías siempre que acrediten la circunstancia antes indicada. Sin embargo, estos vehículos deberán abandonar las vías de restricción en el cruce más próximo al lugar en que se ubique la respectiva residencia o estacionamiento.
 2. La medida aludida en el numeral 1 anterior, operará para el año 2002 a contar del 18 de marzo, en los días, vías, sentidos, horarios, y demás condiciones que a continuación se indican:
-2.1 Estas vías funcionarán de lunes a viernes, excepto festivos, entre las 7:30 A.M. y las 10:00 A.M., según sentidos de tránsito que se indican en los cuadros siguientes, para los ocho ejes que a continuación se detallan:
+2.1 Estas vías funcionarán de lunes a viernes, excepto festivos y el día 24 de diciembre de cada año, entre las 7:30 A.M. y las 10:00 A.M., según sentidos de tránsito que se indican en los cuadros siguientes, para los cinco ejes que a continuación se detallan:
 EJE INDEPENDENCIA - GRAN AVENIDA
-Sentido Vía
-Vías Desde Hasta Exclusiva
-Independencia David Av. Santos Sólo calzada
-Arellano Dumont de N - S
-Teatinos Balmaceda Alameda Habitual
-Libertador N - S
-Bernardo
-O'Higgins
-Bandera Alameda Cardenal Habitual
-Libertador Caro S - N
-Bernardo
-O'Higgins
-San Diego Carlos Silva Alameda Habitual
-Vildósola Libertador S - N
-Bernardo
-O'Higgins
-Gran Avenida Carlos Silva El Parrón Sólo calzada
-Vildósola de S - N
+SUPRIMIDO
 EJE VICUÑA MACKENNA
 Vía Desde Hasta Sentido Vía
 Exclusiva
@@ -57,7 +40,7 @@ Ramón Freire Américo Ruta 68 Sólo calzada
 EJE SAN PABLO
 Vía Desde Hasta Sentido Vía
 Exclusiva
-San Pablo La Estrella Puente Ambas calzadas
+San Pablo La Estrella Av. Brasil Ambas calzadas
 EJE IRARRAZAVAL
 Vías Desde Hasta Sentido Vía
 Exclusiva
@@ -76,21 +59,18 @@ Exclusividad
 Gertrudis
 Echeñique
 por el Sur
-Av. Av.
-Apoquindo Tobalaba Ambas calzadas
-Av. El Golf
-por el Norte
-Av. Av. Av.
-Providencia Tobalaba Eliodoro Yáñez Habitual O - P
-Av. Av. José
-Providencia Huelén Miguel Claro Habitual P - O
-Av. 11 de Av.
-Septiembre José Miguel Av. Los Leones Habitual P - O
-Claro
-Av. Av. Av.
-Providencia Los Leones Tobalaba Habitual P - O
-Nataniel Alameda Bío-Bío Habitual N - S
-Av. Vicuña Diagonal
-Irarrázaval Mackenna Oriente Ambas calzadas
+Av. Apoquindo Av. Tobalaba Av. El Golf Ambas
+por el calzadas
+Norte
+Av. Providencia Av. Tobabala Av. Eliodoro Habitual
+Yañez O - P
+Av. Providencia Huelén Av. José Habitual
+Miguel Claro P - O
+Av. 11 de Av. José Av. Los Leones Habitual
+Septiembre Miguel Claro P - O
+Av. Providencia Av. Los Leones Av. Tobalaba Habitual
+P - O
+Av. Irarrázaval Vicuña Diagonal Ambas
+Oriente calzadas
 4. Déjase sin efecto la resolución exenta Nº 83, del 22 de marzo de 2001, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana y todas sus modificaciones.
 5. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
