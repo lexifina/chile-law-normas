@@ -1,0 +1,1 @@
+1. Modifícase el numeral 4° de la Resolución N° O-1647/91, en el sentido que la Junta Electoral de Curicó mantendrá jurisdicción sobre las Circunscripciones Electorales de Curicó, Romeral, Rauco y Teno.
