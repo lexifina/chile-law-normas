@@ -1,5 +1,5 @@
 TITULO PRIMERO Generalidades
-TITULO SEGUNDO De la Dirección General de Reclutamiento y Movilización de las Fuerzas Armadas
+TITULO SEGUNDO De la Dirección General de Movilización Nacional
 TITULO TERCERO De las obligaciones militares
 CAPITULO I Del deber militar
 CAPITULO II De las exenciones
