@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Excepciónase a la sociedad Coagro Limitada, RUT:
+79.960.580-5, del régimen normativo establecido en las Resoluciones Nºs. 3.381 y 3.593, de 1991, que disponen el cambio parcial de sujeto de derecho del impuesto al Valor Agregado, en las ventas de trigo que realice a Molinos, Fábricas de Fideos y Sémolas a otros vendedores obligados a efectuar retención parcial de IVA.
+La vigencia de esta resolución es a contar del día de su publicación en el Diario Oficial, la que deberá hacerse por cuenta y costo de la peticionaria, y se mantendrá vigente mientras se dé cabal cumplimiento a las obligaciones señaladas en las resoluciones mencionadas. El incumplimiento de estas obligaciones producirá la caducidad de esta excepción y la aplicación de las sanciones que fueren procedentes.
