@@ -1,0 +1,2 @@
+1º Determínase para el Plebiscito Comunal de Zapallar, que se celebrará el domingo 31 de agosto de 2003, el funcionamiento de un (1) Colegio Escrutador que tendrá la sede y escrutará las Mesas Receptoras de Sufragios que se señalan en la nómina anexa, que forma parte integrante de la presente resolución.
+2º Corresponderá a la Junta Electoral de Petorca señalar el local en que deberá funcionar el Colegio Escrutador de su territorio jurisdiccional.
