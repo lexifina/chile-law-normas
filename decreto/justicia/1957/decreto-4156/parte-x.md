@@ -1,0 +1,1 @@
+Inclúyese al Balneario Municipal La Lisera de la comuna de Arica entre las ciudades balnearios y lugares de turismo que enumera el artículo 14.º del decreto 265, de 1.º de julio de 1943, reglamentario del Libro II de la Ley de Alcoholes y Bebidas Alcohólicas.
