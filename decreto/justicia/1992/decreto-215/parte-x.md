@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Transportes Alka S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 5238, con fecha 31 de mayo de 1991, y la escritura pública otorgada con fecha 27 de enero de 1992, ambos ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
