@@ -1,12 +1,12 @@
 Artículo Primero.- Delégase en los Ministros de Estado la facultad de suscribir, bajo la fórmula "Por Orden del Presidente de la República", los decretos supremos relativos a las materias que a continuación se señalan:
-1.- Comisiones de servicio y de estudio en el extranjero o como beneficiarios de becas, dispuestas de conformidad al artículo 71 de la Ley 18.834, excluidas las que se refieran a funcionarios de la exclusiva confianza del Presidente de la República.
+1.- Comisiones de servicio y de estudio en el extranjero o como beneficiarios de becas, dispuestas de conformidad a los artículos 8° letra c) de la Ley N° 18.948, 52 letra n) de la Ley N° 18.961 y 71 de la Ley N° 18.834, excluídas las que se refieren a funcionarios de la exclusiva confianza del Presidente de la República.
 2.- Contratos de personal a honorarios que se pagan por mensualidades, siempre que la remuneración mensual no exceda de 10 UTM.
 3.- Contratos de personal a honorarios a suma alzada u otro sistema, siempre que éstos no representen una retribución mensual superior a 10 UTM.
 4.- Contratos a honorarios de personas jurídicas cuyo monto total no exceda de 100 UTM.
-5.- Exención del uso del Disco Fiscal y autorización para la circulación de vehículos fiscales en días sábados, domingos y festivos.
-6.- Nombramientos de empleados civiles en las plantas de las Fuerzas Armadas, Carabineros e Investigaciones.
+5.- Exención del uso del disco distintivo y autorización para la circulación en días sábados, domingos y festivos de vehículos sujetos a las disposiciones del decreto ley N° 799, de 1974.
+6.- Nombramientos de empleados civiles en las plantas de Carabineros e Investigaciones.
 7.- Llamado, prórroga y término del llamado al servicio activo en la reserva de las instituciones de las Fuerzas Armadas.
-8.- Declaración de accidente en actos de servicio del personal de las Fuerzas Armadas, Carabineros e Investigaciones, clasificación de lesiones y abonos por años de servicio como consecuencia de tales accidentes.
+8.- Abonos por años de servicio por accidente en actos de servicio o a consecuncia del mismo, del personal de las Fuerzas Armadas, Carabineros e Investigaciones.
 9.- Fijación y modificación de tarifas de peajes.
 10.- Declaración de normas oficiales.
 11.- Reajuste de la unidad de subvención educacional.
@@ -18,8 +18,7 @@ Artículo Primero.- Delégase en los Ministros de Estado la facultad de suscribi
 17.- Fijación y modificación de la lista de exención al impuesto al valor agregado establecida en el artículo 12 del D.L. 825.
 18.- Fijación de precios de paridad y de referencia a combustibles derivados del petróleo.
 19.- Reajuste del monto de las multas fijadas por los Juzgados de Policía Local y de aquéllas a que se refiere la Ley N° 18.290.
-20.- Reajuste del impuesto establecido en el D.L.
-3.475.
+20.- Reajuste del impuesto establecido en el D.L. 3.475.
 21.- Fijación de precios de referencia del cobre.
 22.- Actualización de las escalas de los artículos 23 y 24 de la ley de la renta.
 23.- Actualización de los montos a que se refiere el artículo 35 de la Ley N° 13.039.
@@ -45,12 +44,15 @@ Artículo Primero.- Delégase en los Ministros de Estado la facultad de suscribi
 43.- Otorgamiento de poder para representar extrajudicialmente al servicio.
 44.- Aprobación de procedimientos técnicos para evitar la contaminación.
 45.- Establecimiento y prórroga de períodos de veda de recursos marinos.
-46.- Declaración que da carácter de internacional a ferias y exposiciones.
+46.- Declaración que da carácter de oficial e internacional a ferias y exposiciones.
 47.- Habilitación de recintos feriales.
 48.- Patrocinio del Gobierno a congresos internacionales.
 49.- Aprobación de textos oficiales de códigos.
 50.- Rechazos de demandas de nulidad de patentes industriales.
 51.- Decretos del Ministerio de Defensa Nacional que llaman a reconocer cuartel al contingente anual.
 52.- Aprobación de convenios con salas cuna y jardines infantiles.
-53.- Otorgamiento de concesiones sobre bienes nacionales de uso público.
+53.- Otorgamiento de concesiones sobre bienes fiscales y nacionales de uso público.
 54.- Rectificación y modificación de aquellos decretos referidos a las materias anteriormente señaladas.
+55.- Petición y aceptación de renuncia y término anticipado del contrato respectos de los números 2, 3 y 4.
+56.- Calificación de las exoneraciones ocurridas entre el 11 de Septiembre de 1973 y el 10 de Marzo de 1990, conforme a lo dispuesto en los artículos 7°, 8°, 9° y 10°, de la Ley N° 19.234.
+57.- Otorgamiento de los beneficios de cargo fiscal establecidos en los artículos 3° al 18° de la Ley N° 19.234.
