@@ -1,0 +1,1 @@
+Autorízase al Banco Central de Chile para que en calidad de Agente del Fisco y por cuenta de éste, proceda a colocar los pagarés que emita la Tesorería General de la República en conformidad al decreto supremo de Hacienda Nº 1, de 1985.
