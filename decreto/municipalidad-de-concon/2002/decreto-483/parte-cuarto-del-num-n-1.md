@@ -1,0 +1,1 @@
+ARTICULO CUARTO: Reemplácese la definición de antena y, agréguese al término Torre la expresión "...o Soporte", debiendo quedar como sigue: "Torre o Soporte"; agréguese al conjunto de definiciones la de "Telecomunicación", todas contenidas en el Artículo Tercero y elimínese la definición y concepto de "Telefonía Celular", todas contenidas en el Artículo Tercero.
