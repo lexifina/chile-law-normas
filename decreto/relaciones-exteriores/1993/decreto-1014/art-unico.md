@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia sobre Cooperación en la Lucha contra el Tráfico Ilegal y el Uso Indebido de Estupefacientes y Sustancias Sicotrópicas, suscrito el 3 de junio de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.

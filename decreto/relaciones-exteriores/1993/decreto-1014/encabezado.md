@@ -1,0 +1,6 @@
+PROMULGA EL CONVENIO ENTRE EL GOBIERNO DE LA REPUBLICA DE CHILE Y EL GOBIERNO DE LA FEDERACION DE RUSIA SOBRE COOPERACON EN LA LUCHA CONTRA EL TRAFICO ILEGAL Y EL USO INDEBIDO DE ESTUPEFACIENTES Y SUSTANCIAS SICOTROPICAS
+Núm. 1.014.- Santiago, 30 de agosto de 1993.- Vistos: Los artículos 32, N°17, y 50, N°1), inciso segundo, de la Constitución Política de la República; la Convención Unica sobre Estupefacientes, de 1961, publicada en el Diario Oficial de 16 de mayo de 1968 ; la Convención sobre Sustancias Sicotrópicas, de 1971, publicada en el Diario Oficial de 3 de noviembre de 1976 , y la Convención de las Naciones Unidas, contra el Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas de 1988, publicada en el Diario Oficial de 20 de agosto de 1990 .
+Considerando:
+Que con fecha 3 de junio de 1993 se suscribió entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia el Convenio sobre Cooperación en la Lucha contra el Tráfico Ilegal y el Uso Indebido de Estupefacientes y Sustancias Sicotrópicas.
+Que este Convenio se celebró en base a lo dispuesto en la Convención sobre Estupefacientes, de 1961; en la Convención sobre Sustancias Sicotrópicas, de 1971, y en la Convención de las Naciones Unidas contra el Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, de 1988, anteriormente citadas.
+Decreto:
