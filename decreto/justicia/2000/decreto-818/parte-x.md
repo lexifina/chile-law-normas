@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cristiana Evangélica de Cristo Misionera'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de enero y 16 de octubre de 1998, 5 de mayo de 1999 y 10 de marzo de 2000, otorgadas ante los Notarios Públicos de Santiago, don Héctor Bown Ortega, la primera y la segunda, y de Puente Alto, don Eugenio Camus Mesa, las dos últimas.
