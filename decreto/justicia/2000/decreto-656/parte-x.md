@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo y Protección de las Culturas Indígenas'', que podrá usar el nombre ''O.N.G. Inti-Llanquiray'', con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 159, de fecha 21 de enero de 2000, ante el Notario Público de Temuco, don Humberto Toro Martínez-Conde.
