@@ -1,0 +1,1 @@
+Artículo 10: Para los efectos del artículo anterior, una vez que este Reglamento sea aprobado por el Concejo Comunal y publicado, el Depto. de Organizaciones Comunitarias abrirá un registro por el período de 30 días corridos para que las organizaciones, definidas en el artículo 5 de este Reglamento, que quieran postular a pertenecer al Cesco, se inscriban.

@@ -1,0 +1,4 @@
+Artículo 5: Para los efectos de este reglamento, se considerarán:
+a) Organizaciones comunitarias de carácter territorial: Las juntas de vecinos legalmente constituidas.
+b) Organizaciones comunitarias de carácter funcional: Aquellas con personalidad jurídica, sin fines de lucro, que tengan por objeto representar y promover valores e intereses específicos de la comunidad dentro del territorio de la comuna.
+c) Actividades relevantes en el progreso económico, social y cultural de la comuna: Toda aquella persona jurídica o natural, que no se encuentre dentro de las definidas en las letras a y b de este artículo, que tenga domicilio en la comuna y cuyo campo de acción repercuta directamente en el desarrollo económico, social y cultural de la comuna, como por ejemplo los colegios o corporaciones culturales, museos, etc.
