@@ -1,0 +1,3 @@
+MODIFICA TARIFAS Y DEROGA RESOLUCION QUE INDICA
+Núm. 150.- San Antonio, 15 de Marzo de 1991.- Vistos: El Decreto Supremo No.125 (TT. y TT), en su punto No.3 de fecha 01.08.90, publicado en el Diario Oficial de fecha 11.01.91; El artículo No.4 del decreto citado en el primer visto; La Resolución No.21 del 17.01.91, de la Dirección de la Empresa publicada en el Diario Oficial de fecha 08.02.91; La Resolución No.0499 de fecha 14.11.89, que fijó tarifas para esta Administración de Puerto; y en virtud del Artículo No.4 del Decreto Supremo No.125 que faculta a la Administración de Puerto para regular las tarifas de almacenaje para los primeros cinco días; y en mi calidad de Administrador del Puerto de San Antonio, dicto la siguiente:
+Resolución:
