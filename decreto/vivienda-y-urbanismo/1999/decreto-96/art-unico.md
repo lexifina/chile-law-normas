@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 138 (V. y U.), de 1998, en el sentido de agregar a su artículo único, la siguiente expresión final sustituyendo previamente el punto con que finaliza dicho artículo único, por una coma: ''contados a partir de la fecha de la resolución que otorgue el respectivo plazo adicional.''.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
