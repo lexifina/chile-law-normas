@@ -1,0 +1,3 @@
+1.- Apruébase el proyecto de Seccional Modificatorio al Plan Regulador Comunal de Antofagasta, denominado ''Cambio de Uso de Suelo de Zona E-10 a Zona C-5, sector norte de la Población René Schneider, Antofagasta''.
+2.- Publíquese por la I. Municipalidad de Antofagasta el texto íntegro de la presente resolución y la ordenanza del Plan Seccional en mención en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+3.- Archívese un ejemplar del plano respectivo en el Conservador de Bienes Raíces de Antofagasta, Dirección de Obras de la I. Municipalidad de Antofagasta, Secretaría Regional Ministerial de Vivienda y Urbanismo, Consejo Regional y otro en el Gobierno Regional de Antofagasta.
