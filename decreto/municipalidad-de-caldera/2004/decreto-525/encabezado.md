@@ -1,0 +1,3 @@
+APRUEBA APROBACION Y PUBLICACION DEL PROYECTO DENOMINADO "MODIFICACION AL PLAN REGULADOR DE CALDERA, ZONAS CD, U1D, U2D, R21E, R21F, R3", SECTOR INDUSTRIAL NORTE"
+Núm. 525.- Caldera, 7 de septiembre de 2004.- Vistos: El Memorándum Nº 248 de fecha 24 de agosto de 2004 de la Secretaría Comunal de Planificación al Honorable Concejo en el cual se solicita la aprobación y publicación del proyecto en mención, Memorándum Nº 172 de fecha 7 de septiembre de 2004 en el cual el Concejo da su aprobación y las atribuciones que me confiere la ley Nº 18.695, "Orgánica y Constitucional de Municipalidades", con sus modificaciones posteriores.
+D e c r e t o:
