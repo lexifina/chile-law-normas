@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional Sexta Región, publíquese en el Diario Oficial de la República, transcríbase a las Direcciones Municipales, regístrese y archívese.- Venancio A. Echeverría Pino, Alcalde.- Juan Arellano Olguín Secretario Municipal.
