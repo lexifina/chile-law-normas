@@ -1,0 +1,1 @@
+2.o La primera designación de los otros dos Conservadores, será hecha directamente por el Presidente de la República, sin sujeción a concurso ni a otro trámite alguno, debiendo recaer en personas que tengan el título de abogado.
