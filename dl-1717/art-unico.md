@@ -1,0 +1,1 @@
+Artículo único.- Reconócese, por gracia, en la hoja de servicios de don Abelardo Santiago Machuca, un año, tres meses y 19 días de trabajo como servicios efectivamente prestados, para el solo efecto de acreditar el tiempo necesario que le permita incorporar a su pensión de retiro el beneficio establecido en el artículo 187, del DFL. Nº 1, de 1968.
