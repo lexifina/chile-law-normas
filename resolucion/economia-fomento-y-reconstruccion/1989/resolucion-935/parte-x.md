@@ -1,7 +1,0 @@
-Por resolución No.935, de 2 de Agosto de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Exosur S.A., R.U.T.
-No.96.539.360-9, domiciliada en Santiago, para iniciar actividades pesqueras, en orden a operar la embarcación en construcción.
-Se fija como zona de operación de la nave individualizada precedentemente, el litoral de las Regiones que a continuación se indican, donde podrá extraer los siguientes recursos hidrobiológicos: a) Entre las Regiones III a VII, con espinel: Bacalao de profundidad, Congrio colorado, Congrio Dorado, Congrio negro, Cojinoba del norte, Cojinoba del sur, Corvina, Merluza común, Raya y Sierra.
-b) Entre las regiones III y VII, con cerco: Anchoa, Jurel y Sardina.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
-Se deniega la autorización para extraer en el litoral de las Regiones I, II y VIII, los recursos hidrobiológicos: Anchoa, jurel y sardina, de conformidad a lo dispuesto en el decreto No.436, de 1985, prorrogado por el decreto No.110, de 1989, ambos del Ministerio de Economía, Fomento y Reconstrucción.
-Se deniega la autorización solicitada por la peticionaria para operar en el litoral comprendido entre la VIII y IX Región y entre la X y XII Región, atendiendo el estado de plena explotación en que se encuentra la pesquería demersal de peces de la zona sur austral.
