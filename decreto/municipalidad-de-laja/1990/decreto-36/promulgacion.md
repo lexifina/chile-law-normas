@@ -1,0 +1,1 @@
+Anótese. comuníquese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia Regional del Bío Bío, dése copia al Juzgado de Policía Local y Departamentos Municipales.- Joel Rosales Guzmán, Alcalde.- Leslie Smith Clavería. Secretaria Municipal.
