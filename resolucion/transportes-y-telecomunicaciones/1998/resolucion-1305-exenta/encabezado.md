@@ -1,0 +1,4 @@
+CREA SERVICIO POSTAL INTERNACIONAL DENOMINADO SUR POSTAL
+(Resolución)
+Núm. 1.305 exenta.- Santiago, octubre 8 de 1998.- Vistos y Considerando: las actas del XII Congreso de la Unión Postal Universal, celebrado en Seúl en 1994, y aprobado por decreto del Ministerio de Relaciones Exteriores Nº 2.062, de 1998; el D.F.L. Nº 10, de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el acuerdo Nº 107/98, del H. Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Decimo Octava Extraordinaria, de 28 de septiembre de 1998, que aprobó la creación del servicio postal internacional denominado Sur Postal, y su sistema tarifario; la resolución Nº 520, de 1996, de la Contraloría General de la República, y las facultades que me otorga la resolución Nº 233, de 1994, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
