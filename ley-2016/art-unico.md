@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, al teniente-coronel graduado don José Saavedra, para los efectos de su retiro, el abono de ocho años cuatro meses ocho dias que ha servido en el cuerpo de policia de Valparaiso.
