@@ -1,0 +1,1 @@
+Modifícase la Resolución Exenta Nº 033, de 22 de enero de 1997, de esta Intendencia Regional, en el sentido de que la fecha de realización de dicha Colecta será el día 2 de septiembre del año en curso.
