@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras se dictan las modificaciones correspondientes de acuerdo con el presente decreto ley, todas las leyes y disposiciones reglamentarias que se refieran a Investigaciones, en que se mencione el Ministro o Ministerio del Interior se entenderán referidas al Ministro o Ministerio de Defensa Nacional, respectivamente,
