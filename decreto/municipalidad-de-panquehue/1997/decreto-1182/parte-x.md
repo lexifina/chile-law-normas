@@ -18,7 +18,8 @@ Derechos municipales relacionados con las patentes enroladas por el ejercicio de
 - Cambio de domicilio 50% UTM
 - Cambio de dueño 50% UTM
 - Cambio de actividad 50% UTM
-- Certificado por término de giro solicitado por el contribuyente 5% UTM.
+- Certificado por término de giro solicitado por el
+contribuyente 5% UTM.
 Ocupación del Estadio Municipal, uso por hora, más el costo de la iluminación en horario nocturno el que se deberá cancelar el 100% de la energía eléctrica:
 - Particulares 10% UTM. por hora
 - Clubes e instituciones con personalidad jurídica
@@ -206,4 +207,67 @@ Por Metro Lineal
 0.003 UTM
 - Modificación de Proyecto
 1% del presupuesto".
+T I T U L O X
+Derechos del Cementerio Municipal
+DE LAS INHUMACIONES:
+Párvulos 0,21 UTM
+Adulto a tierra 0,3 UTM
+Bóveda familiar 0,4 UTM
+Adulto s/derecho con autorización 0,45 UTM
+Párvulo s/derecho con autorización 0,3 UTM
+Cobro fuera de horario 0,09 UTM
+DE LOS ARRIENDOS:
+Nichos sencillos cada 5 años adulto 1,98 UTM
+Nichos sencillos cada 5 años párvulos 0,5 UTM
+Nicho transitorio de 1 a 6 meses 0,9 UTM
+Depósito en tránsito por plazo
+vencido 1 año 0,033 UTM
+ARRIENDO TIERRA PATIO COMUN:
+Adulto por cada 5 años 1,8 UTM
+Párvulo por cada 5 años 0,54 UTM
+Piso bodega por trabajos diario m2 0,008 UTM
+Piso comercio diario m2 0,06 UTM
+DE LAS VENTAS:
+Metro cuadrado de terreno perpetuo 2,70 UTM
+Nicho perpetuo 12,0 UTM
+VARIOS:
+Valor de una reducción adulto 0,45 UTM
+Valor de una reducción párvulo 0,21 UTM
+EXHUMACIONES Y TRASLADOS:
+Fuera del Cementerio:
+Retiro de cadáver urna 0,72 UTM
+Traslado para autopsia 0,45 UTM
+Retiro cadáver reducido 0,24 UTM
+Dentro del Cementerio:
+Traslado de Cadáver en Urna 0,45 UTM
+Traslado de Cadáver Reducido 0,21 UTM
+DE LAS CONSTRUCCIONES VALORES MINIMOS:
+Construcción menor sencilla 0,17 UTM
+Reparaciones menores 0,06 UTM
+Construcción bóveda valor inferior
+11,7 UTM 0,18 UTM
+Construcción bóveda valor superior
+11,8 UTM 1,5% Presupuesto
+Construcción mausoleo familiar valor
+inferior 69,3 UTM 2,77 UTM
+Construcción mausoleo familiar valor
+superior 69,4 UTM 4% Presupuesto
+DUPLICADO DE TITULOS Y VARIOS:
+Duplicado de título de propiedad 0,09 UTM
+Copia de comprobante de ingresos
+(estampillas) 0,012 UTM
+Certificado de cementerio
+(estampilla) 0,18 UTM
+Cambios de nombres entre familiares
+ascendentes y descendientes 0,06 UTM
+Certificados varios (otros) 0,03 UTM
+Reinscripción sepultura que no está
+registrada 0,09 UTM
+Transferencia nichos, bóveda y
+terrenos hasta un 10%
+valor tasación
+Regularización por tenencia de terreno,
+bóveda y mausoleo 50% del valor
+fijado para cada uno
+Mantención (riego, aseo del entorno) 0,10 UTM anual
 2º.- Déjese sin efecto todas las Ordenanzas anteriores correspondientes a derecho de Rentas y Obras Municipales, entre otras, el Decreto Exento Nº 2 de fecha 17.01.1983 y Decreto Exento Nº 6 de fecha 26.01.1984.
