@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Concédese a la Junta de Beneficencia de Iquique un auxilio estraordinario de treinta mil pesos ($ 30,000) a fin de que atienda a la reparacion de los perjuicios causados en el Hospital de esa ciudad, por el huracan de Junio del año en curso.
