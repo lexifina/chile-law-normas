@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club Rotario Santa Cruz de Triana'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de noviembre de 1997 y 26 de octubre de 1998, otorgadas ante el Notario Público de Rancagua, don Renato Astrosa Sotomayor.
