@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO PARA LA APLICACION DE INCREMENTO POR DESEMPEÑO COLECTIVO DEL ARTICULO 7º DE LA LEY Nº 19.553
+Núm. 983.- Santiago, 30 de octubre de 2003.- Vistos: El artículo 32 Nº 8 de la Constitución Política de la República, el artículo 7º de la ley Nº 19.553 y el artículo segundo transitorio de la ley Nº 19.882; y Considerando: La necesidad de dotar a los jefes superiores de servicio de herramientas destinadas a mejorar la gestión de su institución, que contribuyan a la política de descentralización de la gestión de los servicios públicos y que incentiven el trabajo en equipo de los funcionarios públicos en el cumplimiento de metas orientadas a brindar un mejor servicio a la ciudadanía,
+Decreto:
+Apruébase el siguiente reglamento para la aplicación de incremento por desempeño colectivo del artículo 7º de la ley Nº 19.553.
