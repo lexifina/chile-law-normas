@@ -1,0 +1,8 @@
+Modifícase la resolución exenta No. 3.935, de este Ministerio, de 1989, en el sentido de sustituir el inciso segundo del número 2° resolutivo de dicha resolución, por el siguiente:
+"Déjase constancia que se ha dispuesto imputar a este llamado, por concepto de reclamaciones acogidas correspondientes al primer llamado 1989, un total ascendente de 1.790 UF, que se descuentan del monto de recursos presupuestarios dispuestos en el párrafo anterior, conforme se expresa en las resoluciones exentas No. 3.369 y No. 3.596, ambas de este Ministerio, de 1989; por concepto de reclamaciones acogidas correspondientes al segundo llamado 1989, un total ascendente a 2.710 UF, que se descuentan del monto de recursos presupuestarios dispuestos en el párrafo anterior, tramo de valor de vivienda de más de 900 y hasta 2.000 UF, conforme se expresa en la resolución exenta No. 33, de este Ministerio, de 1990; y, un total ascendente a 390 UF para la atención de reclamaciones interpuestas por postulantes del tercer llamado 1989, que también se descuentan del monto de recursos presupuestarios aludidos precedentemente. De esta forma, el monto de recursos que efectivamente se podrá destinar, en este tercer llamado 1989, al financiamiento del subsidio directo para la atención de postulantes, ascenderá al equivalente a 1.275.110 UF, monto que se distribuirá de la siguiente forma, atendiendo al tramo de valor de vivienda a que se postule:
+Tramo te valor de Monto de recursos
+Vivienda presupuestarios que se
+destinarán al tramo.
+Hasta 400 UF 953.670 UF
+Más de 400 y hasta 900 UF 252.000 UF
+Más de 900 y hasta 2.000 UF 69.440 UF
