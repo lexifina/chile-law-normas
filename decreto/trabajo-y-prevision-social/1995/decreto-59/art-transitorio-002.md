@@ -1,0 +1,1 @@
+Artículo 2°.- Las prestaciones de las letras d), e), f), g) y h) del artículo 9° y letra e) del artículo 12°, serán aplicables una vez que se haya modificado el Presupuesto del Servicio, para el año 1995.
