@@ -1,0 +1,3 @@
+DEROGA EL DECRETO N.o 646, DE 1937, DE LOS MINISTERIOS DE RELACIONES EXTERIORES Y COMERCIO Y DE AGRICULTURA Y APRUEBA EL ACUERDO FITOSANITARIO CHILENO-ECUATORIANO
+Núm. 726.- Santiago, 22 de Abril de 1942.- Vistos estos antecedentes y lo informado por el Ministerio de Agricultura,
+Decreto:
