@@ -1,0 +1,5 @@
+1.- Acéptase, a contar del 14 de diciembre de 2004, la renuncia presentada por doña Rebeca Bulnes Rozas al cargo de Secretario Regional Ministerial de Agricultura de la Región del Maule, Directivo de grado 4º de la Escala Unica de Remuneraciones, para el cual fue nombrada por decreto Nº 173, de 2000, del Ministerio de Agricultura.
+2.- Nómbrase, a contar del 9 de febrero de 2005, como titular en la Planta de Directivos de la Subsecretaría de Agricultura, en el cargo de Secretario Regional Ministerial de Agricultura de la Región del Maule, de grado 4º de la Escala Unica de Remuneraciones a doña María Pía Alfaro Martínez.
+3.- Por necesidades de servicio, la funcionaria nombrada asumirá sus funciones a contar del 9 de febrero de 2005, sin esperar la total tramitación de este decreto.
+4.- La funcionaria nombrada deberá rendir fianza conforme a la ley.
+5.- La persona designada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Agricultura, subtítulo 21, ítem 01, asignación 001.
