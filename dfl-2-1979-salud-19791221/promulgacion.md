@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- C. Mario Jiménez Vargas, Coronel de Aviación (A), Ministro de Salud Pública.- Sergio de Castro Spikula, Ministro de Hacienda.
