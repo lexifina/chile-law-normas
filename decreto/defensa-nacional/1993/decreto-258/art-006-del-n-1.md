@@ -1,1 +1,0 @@
-Artículo 6°.- Las sanciones serán impuestas por Resolución firmada por el Director General, la que se notificará al afectado por carta certificada dirigida al domicilio que éste hubiere registrado en la Dirección General.
