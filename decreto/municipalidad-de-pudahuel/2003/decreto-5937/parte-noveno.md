@@ -1,0 +1,1 @@
+Artículo noveno: Una vez evaluadas las solicitudes se elaborará un informe al Alcalde, indicando aquellas que cumplan con los requisitos establecidos por ley y con la presente ordenanza, a objeto de que éste resuelva con las modificaciones que estime procedente, su presentación o no al Concejo Municipal.

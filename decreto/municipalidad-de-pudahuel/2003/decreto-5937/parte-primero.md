@@ -1,0 +1,3 @@
+Artículo primero: La presente ordenanza establece el procedimiento para transferencias de fondos municipales a personas jurídicas de carácter público o privado, sin fines de lucro, que colaboren directamente en el cumplimiento de las funciones municipales y su inclusión en un Registro especial creado al efecto.
+El monto total de subvenciones asignadas en el año calendario, no podrá exceder el 7% del presupuesto municipal, salvo respecto de aquellas instituciones que por ley no se encuentren sujetas a dicha limitación.
+Asimismo deberán incorporarse al Registro aquellas personas jurídicas o naturales que efectúen donaciones a la Municipalidad de Pudahuel, sujetas a algún beneficio tributario.
