@@ -1,0 +1,2 @@
+Artículo primero: Declárase Duelo Oficial, en todo el territorio de la República, durante dos días a contar de la fecha del presente decreto, con motivo del fallecimiento de la ex Diputada y Presidenta del Partido Comunista de Chile, doña Gladys Marín Millie.
+Durante estos días se izará el Pabellón Nacional a media asta en las sedes de Gobierno y en las oficinas y reparticiones públicas y en las Unidades de las Fuerzas Armadas y de Orden y Seguridad Pública, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
