@@ -1,4 +1,5 @@
-CREA COMISION ESPECIAL DE PUEBLOS INDIGENAS Santiago, Mayo 17 de 1990.- Hoy se decretó lo siguiente:
+CREA COMISION ESPECIAL DE PUEBLOS INDIGENAS
+Santiago, Mayo 17 de 1990.- Hoy se decretó lo siguiente:
 Núm. 30.- Vistos: Lo dispuesto en los incisos cuarto y quinto del artículo 1° de la Constitución Política de la República, y las atribuciones que me confieren los artículos 24° y 32° N° 8 de la Carta Fundamental, y Considerando:
 1°. Que es decidido propósito del Gobierno propender al desarrollo integral de los pueblos indígenas componentes de la sociedad chilena, a la conservación, fomento y difusión de sus expresiones y valores culturales y a la debida participación y proyección de sus miembros en la comunidad nacional, en plenitud de derechos;
 2°. Que para la consecución de estos objetivos es preciso contar con antecedentes suficientes e instrumentos institucionales eficaces y adecuados;
