@@ -1,0 +1,1 @@
+Declárase disuelta y cancélase la personalidad jurídica de la entidad denominada "Sudda Dharma Mandalam",concedida por Decreto Nº 157, de 28 de enero de 1927, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
