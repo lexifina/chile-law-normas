@@ -1,0 +1,1 @@
+Artículo 7º.- La primera diferencia de sueldo que resulte de la aplicación de la ley N° 15.021 no ingresará a la respectiva Caja de Previsión y quedará, en consecuencia, a beneficio del personal a que se refiere la presente ley.
