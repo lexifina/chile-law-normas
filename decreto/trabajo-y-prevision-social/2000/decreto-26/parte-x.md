@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 21 de marzo de 2000, la renuncia voluntaria presentada a su cargo de Superintendente de Administradoras de Fondos de Pensiones, por don Julio Ildefonso Bustamante Jeraldo, RUT. Nº6.274.505-3.
