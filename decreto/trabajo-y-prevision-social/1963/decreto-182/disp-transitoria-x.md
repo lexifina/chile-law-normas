@@ -1,0 +1,1 @@
+Artículo transitorio.- Para los efectos del pago durante 1963 de los beneficios a que se refieren los artículos 71.o y 72.o, el H. Consejo de Administración de la Caja fijará su monto, dentro del plazo de 30 días, contados desde la publicación del presente decreto en el "Diario Oficial".
