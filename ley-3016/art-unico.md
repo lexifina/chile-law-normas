@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados al pais por el primer maquinista del muelle fiscal de Valparaiso, don Alsacio Rojas, concédesele el derecho de jubilar con una pension equivalente al total de la renta asignada a su empleo por la lei número 2,764 de 28 de Enero de 1913.
