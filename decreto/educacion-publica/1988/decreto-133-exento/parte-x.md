@@ -1,4 +1,0 @@
-Por decreto exento No. 133 de 26 de julio de 1988, del Ministerio de Educación Pública se autorizó el funcionamiento del Instituto Profesional de Atacama, IPROA, cuyo domicilio legal es la ciudad de Copiapó, calle O'Higgins No. 340.
-El Instituto es organizado por la Sociedad Comercial Patricio y Luis Ortiz de Zárate Hermanos Limitada, cuyo representante legal es don Patricio Ricardo Ortiz de Zárate Araya, cuyo fin es la docencia en las profesiones del área de administración excepto aquellas que la ley reserva a las universidades.
-El reglamento a que se refiere el artículo 6° del DFL No. 5 de 1981, como asimismo el respectivo reglamento académico se inscribió bajo el No. 27 del registro correspondiente del Ministerio de Educación Pública.
-No obstante lo dispuesto en los párrafos anteriores, el Instituto Profesional no podrá iniciar actividades en tanto no tenga aprobados los planes y programas de estudios de las carreras que imparta por una entidad examinadora.-
