@@ -1,0 +1,9 @@
+DISPONE CAMBIO DE SUJETO DE DERECHO DEL IVA EN LAS VENTAS DE TRIGO, DURANTE EL PERIODO QUE SEÑALA Santiago, 5 de Noviembre de 1991.- Hoy se ha resuelto lo que sigue:
+Núm. 3.381 exenta.- Vistos: Lo dispuesto en el artículo 6°, letra A, N° 1, y artículo 88° del D.L. N° 830, de 1974, sobre Código Tributario; artículo 2° y 3° del D.L. N° 825, de 1974, sobre Impuesto a las Ventas y Servicios, y
+Considerando:
+1° Que, las ventas de trigo se encuentran afectas al Impuesto al Valor Agregado de conformidad a lo dispuesto en los artículos 1° y 2° del D.L. N° 825, de 1974.
+2° Que, según lo previsto en los artículos 2°, N° 3, 3° y 10° del D.L. N° 825, de 1974, el sujeto pasivo de derecho del Impuesto al Valor Agregado es el vendedor. No obstante, el inciso tercero del artículo 3° del citado decreto ley, prescribe que este tributo afectará al adquirente, en los casos que así lo determine la Dirección Nacional del Servicio de Impuestos Internos, a su juicio exclusivo.
+3° Que, con el objeto de cautelar los intereses fiscales, esta Dirección estima conveniente hacer uso de la facultad antes mencionada en las ventas de trigo que efectúen vendedores a Molinos, Fábricas de Fideos, de Sémolas y a otros contribuyentes señalados en el N° 1 de la parte resolutiva, en el período comprendido desde el 1° de Diciembre de 1991 y hasta el 30 de Noviembre de 1992.
+4° Que, se ha considerado para los contribuyentes la posibilidad de excepcionarse del cambio de sujeto del Impuesto al Valor Agregado, de acuerdo a lo establecido en el N° 8 de la parte dispositiva de esta resolución.
+5° Que, cabe hacer presente que las medidas señaladas precedentemente no obstan, en modo alguno, el derecho a la recuperación del crédito fiscal del IVA establecido en el artículo 27° bis del D.L. N° 825 de 1974, sobre Impuesto a las Ventas y Servicios.
+Se resuelve:
