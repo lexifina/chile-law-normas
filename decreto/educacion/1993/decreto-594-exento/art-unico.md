@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo Exento de Educación N° 311 de 1993, en el sentido de sustituir en la Provincia de Linares, Comuna de Cauquenes, "Escuela G N° 665" por "Escuela G N° 661" y "Escuela G N° 702" por "Escuela G N° 697".
