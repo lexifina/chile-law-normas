@@ -1,0 +1,1 @@
+Por resolución exenta No. 1.178, de fecha 08 de Julio de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza a Jorge Washington Reyes Farías para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
