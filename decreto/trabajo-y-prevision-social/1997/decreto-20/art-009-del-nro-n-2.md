@@ -1,0 +1,2 @@
+Artículo 9º.- Los fondos del Servicio serán depositados en una cuenta corriente subsidiaria de la Cuenta Unica Fiscal y contra ella podrán girar conjuntamente el Jefe del Servicio de Bienestar y la persona que designe el Consejo Administrativo.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso 1º, éstos serán reemplazados por los funcionarios designados por el Consejo Administrativo en calidad de suplentes.

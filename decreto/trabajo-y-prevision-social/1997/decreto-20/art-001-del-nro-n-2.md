@@ -1,0 +1,2 @@
+Artículo 1º.- El Servicio de Bienestar del Servicio de Tesorerías en adelante "El Servicio", tiene por objeto contribuir al bienestar del afiliado y sus causantes de asignación familiar, cooperando a su adaptación al medio, contribuyendo al mejoramiento de las condiciones de trabajo y elevación de los niveles de vida.
+El referido Servicio se regirá por el artículo 134 de la ley Nº11.764, la ley Nº17.538, el artículo 24 de la ley Nº 16.395, el D.S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante "El Reglamento General" y por el presente Reglamento.
