@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario, de la pensión otorgada por Gracia, mediante Decreto Supremo de Interior N° 2.856 de fecha 14 de Septiembre de 1995, en el sentido de dejar establecido que su verdadero nombre es Guillermo Juan Leal Peña y no Juan Guillermo Leal Peña, como se consignó en el citado documento.
