@@ -9,8 +9,7 @@ Durante todo el período de vida útil de un producto enriquecido o fortificado,
 3º.- No se aplicarán los límites máximos que se establecen en la presente resolución a los alimentos definidos como para regímenes especiales, de que trata el Título XXVIII del Reglamento Sanitario de los Alimentos.
 4º.- También se exceptúan de las disposiciones de la presente resolución, aquellos alimentos que el Reglamento Sanitario de los Alimentos establezca que se deben fortificar con niveles distintos de algún elemento, con objeto de resolver un problema específico de salud pública.
 Como asimismo, aquellos alimentos incorporados en programas de salud pública, los cuales están sujetos a normas especiales de fortificación definidas en cada caso y especificadas en el propio programa de que se trate.
-5º.- No podrán adicionarse vitaminas ni minerales a los siguientes productos:
-- Postres de leche con menos de 35% de proteínas de leche m/m en el extracto seco.
+5º.- Los siguientes productos no podrán fortificarse EXENTA,SALUD o enriquecerse con vitaminas o minerales: - Postres de leche con menos de 35% de proteínas de leche m/m en el extracto seco.
 - Productos de confitería y similares, tales como chocolates, bombones, caramelos, chicles, galletas, helados.
 - Confituras y similares tales como mermeladas, dulces, jaleas y frutas confitadas.
 - azúcar, miel y jarabes
@@ -22,5 +21,5 @@ frutas y hortalizas
 - caldos y sopas deshidratadas
 - frutas procesadas
 - productos cárnicos.
-6º.- El control de la adición de vitaminas y minerales a los alimentos se hará mediante un plan de inspección que contempla una muestra compuesta constituida N° 1, C) de doce muestras del producto seleccionadas al azar. A tal efecto se utilizarán los métodos de análisis del Instituto de Salud Pública de Chile, laboratorio nacional de referencia en estas materias.
+6º.- El control de la adición de vitaminas y minerales a los alimentos se hará mediante un plan de inspección que contempla una muestra compuesta constituida D.O. 17.04.2000 de doce muestras del producto seleccionadas al azar. A tal efecto se utilizarán los métodos de análisis del Instituto de Salud Pública de Chile, laboratorio nacional de referencia en estas materias.
 7º.- La presente resolución entrará en vigencia 180 días después de su publicación en el Diario Oficial.
