@@ -1,1 +1,0 @@
-Artículo único.- Apruébase el adjunto proyecto de lei orgánica de los Juzgados de Letras de menor cuantía confeccionado por la comision especial designada por decreto supremo número 1,832, de 10 de octubre de 1924, que rejirá desde la fecha que el mismo proyecto indica en su título final.
