@@ -1,0 +1,1 @@
+Artículo transitorio.- Las remuneraciones correspondientes al período comprendido entre el 12 de Diciembre de 1968 y la fecha de publicación de este Reglamento podrán considerarse como gastos por remuneraciones en la contabilidad, por la anotación global en el Libro Auxiliar de Remuneraciones de las menciones señaladas en el artículo 3º.
