@@ -1,0 +1,2 @@
+1.- Desígnase por un período de tres (3) años, al Doctor Pedro Pablo Gabriel Lobo Sotomayor, Jefe del Servicio de Medicina Nuclear del Hospital San Juan de Dios, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Ministro de Salud.
+2.- Por razones de buen servicio, el Doctor Pedro Pablo Gabriel Lobo Sotomayor, asumirá sus funciones de inmediato sin esperar la total tramitación del presente Decreto.
