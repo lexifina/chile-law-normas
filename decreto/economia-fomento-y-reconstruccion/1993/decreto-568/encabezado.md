@@ -1,0 +1,2 @@
+APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS DE LA EMPRESA DE SERVICIOS SANITARIOS DE DON AGUSTIN LUIS SAMSO SIVORI Núm. 568.- Santiago, 30 de Septiembre de 1993.- Vistos: Lo dispuesto en el Decreto con Fuerza de Ley N° 70 de 1988 del Miniterio de Obras Públicas; el Decreto Supremo N° 453 de 1989 del Ministerio de Economía, Fomento y Reconstrucción; el artículo 10° de la Ley N° 10.336; la Ley N° 18.902; y el informe de la Superintendencia de Servicios Sanitarios.
+Decreto:
