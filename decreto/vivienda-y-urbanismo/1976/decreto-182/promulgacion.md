@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Granifo Harms, Ministro de la Vivienda y Urbanismo.- Sergio de Castro Spikula, Ministro de Economía, Fomento y Reconstrucción.- Jorge Cauas Lama, Ministro de Hacienda.- Sergio Fernández Fernández, Ministro del Trabajo y Previsión Social.- Hugo León Puelma, Ministro de Obras Públicas.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Arthur Clark Flores, Comandante de Grupo (I), Subsecretario de Vivienda y Urbanismo.

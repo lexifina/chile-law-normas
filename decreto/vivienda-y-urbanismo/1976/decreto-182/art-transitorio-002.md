@@ -1,0 +1,2 @@
+Artículo 2º transitorio.- El traspaso de funcionarios a que se refiere el presente decreto implicará la extinción de sus cargos en las Plantas del Servicio de origen y su creación en las Plantas de los Servicios a que sean traspasados. Tanto la extinción como la creación de cargos referidos se harán por decretos supremos conjuntos de los Ministerios de Vivienda y Urbanismo, Obras Públicas y Hacienda.
+Se entenderá que no ha habido discontinuidad alguna de servicios respecto de los personales afectados por los traspasos referidos.
