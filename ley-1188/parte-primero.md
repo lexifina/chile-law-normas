@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autorízase al Presidente de la República para invertir hasta quinientos mil pesos en estudiar e iniciar los trabajos de un ramal de ferrocarril que una a la ciudad de Temuco con la de Carahue.
