@@ -1,0 +1,2 @@
+1°) Agrégase en el No. 1, letra F) de la resolución exenta No. 1.414, de 1978, de esta Dirección Nacional, el siguiente inciso:
+"Exclúyense de la obligación de emitir boletas de honorarios a los Directores o Consejeros de Sociedades Anónimas que residan o estén domiciliados en el extranjero, por las participaciones o asignaciones que perciban en Chile." 2°) La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.
