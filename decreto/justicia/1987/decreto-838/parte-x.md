@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio Inglés Errázuriz de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 24, con fecha 08 de octubre de 1985 y la escritura pública otorgada el 05 de agosto de 1987, ambos ante el Notario Público de Viña del Mar, don Gilberto Harris Dazarola.
+3.- La entidad cuya personalidad Jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
