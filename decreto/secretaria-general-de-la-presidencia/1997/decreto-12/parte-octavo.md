@@ -1,0 +1,2 @@
+Artículo octavo: Para el buen funcionamiento del Consejo, la Dirección Administrativa de la Presidencia de la República proporcionará el apoyo administrativo y de servicios, así como el personal que requiera para el desarrollo de sus funciones.
+Las autoridades y directivos de los órganos de la Administración del Estado deberán prestar al Consejo, dentro del ámbito de sus respectivas competencias, toda la colaboración que éste les solicite.

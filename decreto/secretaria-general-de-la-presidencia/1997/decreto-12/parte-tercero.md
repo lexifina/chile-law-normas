@@ -1,0 +1,1 @@
+Artículo tercero: Las tareas que se asignan al Consejo no podrán afectar ni interferir en modo alguno las funciones que constitucional y legalmente corresponden a la Contraloría General de la República. Asimismo, deberá el Consejo contemplar los mecanismos necesarios para facilitar una adecuada coordinación con el Organo Contralor.
