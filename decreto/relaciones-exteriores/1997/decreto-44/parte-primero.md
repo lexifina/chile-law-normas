@@ -1,0 +1,1 @@
+Artículo primero.- Dispónese la coordinación por parte del Ministro de Relaciones Exteriores de las políticas, operatoria, aplicación y supervisión de la cooperación internacional que el país reciba u otorgue.
