@@ -1,0 +1,1 @@
+Artículo transitorio.- La modificación de la tasa de interés a que se refiere el presente decreto supremo regirá 30 días hábiles después de su publicación en el Diario Oficial, y sólo para los prestamos pignoraticios que otorgue la Caja de Crédito Popular a contar desde esa misma fecha.
