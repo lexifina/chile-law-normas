@@ -1,0 +1,1 @@
+1º Téngase por aprobada la modificación del Plan Regulador de Viña del Mar, en particular Seccional Uno Oriente, aprobado por decreto supremo Nº 329 Minvu publicado en el Diario Oficial el 17 de diciembre de 1980.
