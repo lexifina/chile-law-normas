@@ -1,0 +1,2 @@
+Artículo transitorio.- A los contratistas que hubieran obtenido la adjudicación de obras durante la vigencia de las normas que se derogan en los números 2 y 3 del artículo único de este decreto, no les será exigible su cumplimiento para solicitar la recepción de la obra correspondiente.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
