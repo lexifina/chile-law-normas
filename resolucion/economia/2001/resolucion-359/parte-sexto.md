@@ -1,0 +1,1 @@
+Sexto: Las bases para postular a la licitación podrán ser adquiridas en el Departamento de Fiscalización e Inspección Pesquera del Servicio Nacional de Pesca, ubicado en Av. Victoria 2832, 3º piso en Valparaíso, entre el 2 y el 4 de abril de 2001. El precio de las bases será de quince mil pesos ($15.000).
