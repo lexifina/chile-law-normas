@@ -1,0 +1,5 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO Y DESAFECTA BIENES NACIONALES DE USO PUBLICO QUE INDICA
+Santiago, 13 de Set. de 1985.- Hoy se decretó lo que sigue:
+Núm. 158.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del D.L. Nº 1.305, de 1976; los artículos 5º y 65º del D.L. Nº 1.939, de 1977; los artículos 36º, 37º y 61º del D.F.L.
+Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 557 de la Ordenanza General de Construcciones y Urbanización; el Ordinario Nº 1818, de 28 de Julio de 1984, de la I. Municipalidad de Santiago; el Ordinario Alc. Nº 1880, de 13 de Septiembre de 1984, de la I. Municipalidad de Las Condes; el Ordinario Alc. 2.000/28, de 5 de Septiembre de 1984, de la I. Municipalidad de Providencia; el Ordinario No 1502, de 5 de Agosto de 1985, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el Ordinario Nº 826, de 23 de Agosto de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y los demás antecedentes que se acompañan.
+Decreto:
