@@ -1,0 +1,1 @@
+"Artículo único: Reemplázase en el artículo 126° de la ley N° 18.892, Ley General de Pesca y Acuicultura, modificado por la ley N° 18.977, de 1990, la expresión "1° de octubre" por "30 de noviembre"".
