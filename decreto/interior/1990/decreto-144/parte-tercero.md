@@ -1,0 +1,2 @@
+Artículo tercero: Las asignaciones que se conceden por el presente decreto, serán financiadas con recursos del Fondo Social y se imputarán al Item 05-30-01-25-37 del Presupuesto del Ministerio del Interior correspondiente al año 1990.
+La asignación de los recursos correspondientes, así como la Institución o Servicio que entregarán este beneficio a los estudiantes favorecidos se fijarán en el Decreto que apruebe la asignación de recursos correspondiente.
