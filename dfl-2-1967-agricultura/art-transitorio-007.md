@@ -1,0 +1,1 @@
+Artículo 7°- Sin perjuicio de lo dispuesto en el inciso 2.o del artículo anterior, los Tribunales Especiales de Expropiaciones Agrarias quedarán sometidos, a contar de la fecha de vigencia del presente decreto, a las normas contempladas en la ley N.o 16.640 y en este cuerpo legal.
