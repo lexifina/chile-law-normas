@@ -1,0 +1,4 @@
+Artículo 60.- Las explotaciones mecanizadas consisten esencialmente en excavaciones del fondo del lecho o sobre islas de material excedente en grandes volúmenes, éstas deben procurar un adecuado equilibrio entre el volumen total de sólido que se depositen en un determinado período de tiempo y los volúmenes de material a extraerse.
+Con este propósito de proyecto de explotación de árido deberá acompañarse de un estudio hidrológico fluvial y de las reservas y características del material sólido, además de un programa que demuestre una explotación equilibrada.
+La solicitud tipo preparada por el Departamento de Obras Fluviales de la Dirección Regional de Vialidad contendrá todos los antecedentes y exigencias que debe incluir el proyecto.
+Por otra parte, las faenas mecanizadas suponen como objetivo técnico final el mejoramiento del estado del lecho de río en cuanto a su desembanque, ensanche o rectificación.

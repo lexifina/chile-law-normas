@@ -1,0 +1,1 @@
+Artículo 28.- Al Departamento o Unidad encargada de Rentas Municipales, le corresponderá clasificar la actividad económica que desempeñará el concesionario, para los efectos de pago de patente industrial o comercial, según sea el caso o corresponda.
