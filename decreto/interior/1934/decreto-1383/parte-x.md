@@ -1,0 +1,1 @@
+Ratifícase el acuerdo adoptado con fecha 27 de Marzo último por el Consejo Técnico de la Empresa Periodística "La Nación" relativo a la formación de una sociedad anónima a la cual dicha empresa aportará los bienes de que es actualmente propietaria.
