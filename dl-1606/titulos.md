@@ -1,4 +1,4 @@
-ARTICULO PRIMERO.- Reemplázase el texto del decreto ley N° 825, de 1974, sobre Impuesto a las Ventas y Servicios, y las modificaciones posteriores que se le han incorporado, por el siguiente, manteniendo el mismo número de decreto ley: LEY SOBRE IMPUESTO A LAS VENTAS Y SERVICIOS
+ARTICULO PRIMERO.- Reemplázase el texto del decreto ley N° 825, de 1974, sobre Impuesto a las Ventas y Servicios, y las modificaciones posteriores que se le han incorporado por el siguiente, manteniendo el mismo número de decreto ley:
 TITULO I Normas Generales
 PARRAFO 1° De la materia y destino del impuesto
 PARRAFO 2° Definiciones
@@ -16,10 +16,10 @@ PARRAFO 8° De los exportadores
 TITULO III Impuestos especiales a las ventas y servicios
 PARRAFO 1° Del impuesto adicional a ciertos productos
 PARRAFO 2° Del impuesto a la venta de automóviles y otros vehículos
-PARRAFO 3° Del impuesto al gas licuado de petróleo
-PARRAFO 4° De los impuestos a la gasolina y otros productos derivados del petróleo
+PARRAFO 3° Del impuesto adicional a las bebidas alcohólicas, analcohólicas y productos similares
+PARRAFO 4º Otros impuestos específicos
 PARRAFO 5° Del impuesto a las compras de monedas extranjeras
-PARRAFO 6° De las exenciones
+PARRAFO 6° Disposiciones varias
 TITULO IV De la administración del impuesto
 PARRAFO 1° Del Registro de los Contribuyentes
 PARRAFO 2° De las facturas y otros comprobantes de ventas y servicios
