@@ -1,0 +1,2 @@
+Artículo 7º: Los fondos del Servicio de Bienestar serán depositados en cuentas corrientes bancarias y contra ellas podrán girar conjuntamente el Jefe del Servicio de Bienestar y un funcionario designado al efecto por el Consejo Administrativo.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, estos serán reemplazados por el Jefe del Departamento Administrativo y el Jefe del Subdepartamento de Personal.
