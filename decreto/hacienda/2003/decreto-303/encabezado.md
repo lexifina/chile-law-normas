@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA Y DESIGNA CONSEJERO Y PRESIDENTE DEL BANCO CENTRAL DE CHILE
+Núm. 303.- Santiago, 23 de abril de 2003.- Vistos: Lo dispuesto en los artículos 7 y 8 de la Ley Orgánica Constitucional del Banco Central de Chile, contenida en el artículo primero de la ley Nº 18.840; el decreto supremo de Hacienda Nº 1.547, de 1997; la renuncia adjunta del Sr. Carlos Massad; la aprobación previa de nombramiento del H. Senado, que ha comunicado por oficio Nº 22.025, de 15 de abril de 2003; el artículo 32 Nº 8 de la Constitución Política de la República de Chile; y, la resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente:
+D e c r e t o:
