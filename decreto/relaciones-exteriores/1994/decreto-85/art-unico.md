@@ -1,0 +1,1 @@
+Artículo único: Apruébase la Enmienda N° 3 al Convenio de Donación para el Programa de Mejoramiento Inmediato de la Atención Primaria de Salud en Chile, suscrito el 11 de enero de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
