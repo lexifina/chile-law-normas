@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1º, 4º, 45º 46º y 50º del Estatuto del Centro de Madres "Hogar Dulce Hogar", Unidad Vecinal Nº 9 (ex 17), Comuna de Pudahuel (ex Las Barrancas) aprobado por Decreto Supremo de Interior 297 de 23 de Febrero de 1972, Diario Oficial 28.215 de 1972, expediente 6057, Región Metropolitana.
