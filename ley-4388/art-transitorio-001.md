@@ -1,0 +1,1 @@
+Artículo transitorio. Autorízase al Presidente de la República para invertir de fondos generales de la Nación, hasta por la suma de setecientos mil pesos ($ 700.000) para los fines indicados en el artículo 36 de la presente ley.
