@@ -1,0 +1,1 @@
+Artículo único. Auméntase, por gracia, a seis mil pesos anuales, la pensión que actualmente disfruta doña Emilia Laing, viuda del capitán de fragata don Demetrio Eusquiza, de la que continuará gozando con arreglo a la Ley de Montepío Militar.
