@@ -1,0 +1,4 @@
+CONTRALORIA GENERAL DE LA REPUBLICA CHILE Departamento Jurídico Cursa con el alcance que indica, el decreto con fuerza de ley N° 6, de 1970, del Ministerio del Interior Núm. 28.886.- Santiago, 15 de Mayo de 1970.
+Esta Contraloría General ha tomado razón del decreto con fuerza de ley de la referencia, que modifica las Plantas del personal de la Dirección del Registro Electoral, pero debe señalar que entiende que la norma contenida en su artículo 6° debe ser complementada posteriormente en orden a precisar la imputación del mayor gasto originado por esas modificaciones al ítem respectivo del Presupuesto de dicho Servicio, una vez que él sea suplementado con los recursos que menciona el artículo 85 de la ley N° 17.272.
+Transcríbase copia de este oficio al Departamento de Toma de Razón y Registro.- Dios guarde a Usía.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro del Interior Presente.
