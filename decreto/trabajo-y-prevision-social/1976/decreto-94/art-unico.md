@@ -1,0 +1,1 @@
+Artículo único.- Fíjase, para el año 1976, en un 10% el porcentaje a que se refiere el inciso final del artículo 46º del D.S. Nº 68, de 1965, del Ministerio del Trabajo y Previsión Social, que aprobó los Estatutos de la Caja de Previsión Social de los Obreros Municipales de la República.
