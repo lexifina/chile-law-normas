@@ -1,0 +1,1 @@
+Artículo 9°: Dichos informes se enviarán al Ministerio del Interior para la expedición del decreto que se proponga al Presidente de la República, el que será suscrito, también, por los Ministros de Relaciones Exteriores y de Defensa Nacional.
