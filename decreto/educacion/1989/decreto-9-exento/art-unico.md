@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el inciso 1° del Decreto Exento No. 191 de 1988 del Ministerio de Educación Pública, en el sentido de que el representante legal de la Corporación de Educación La Araucana es actualmente don Nelson Stevenson P., y no don Eduardo Etcheverry Adan, como consta en el decreto antes individualizado.
