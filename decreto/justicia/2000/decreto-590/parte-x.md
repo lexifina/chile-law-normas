@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Educacional de la Minería'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 18 de junio de 1999 y 18 de abril de 2000, ambas otorgadas en la Notaría Pública de Santiago, de don Humberto Santelices Narducci.
