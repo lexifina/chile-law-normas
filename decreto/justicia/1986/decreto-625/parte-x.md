@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Chalaco", con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 1679 del Repertorio, con fecha 04 de diciembre de 1984 y la escritura pública otorgada el 11 de abril de 1986, ante los Notarios Públicos: de Valparaíso, doña Noris Hormaechea Solé, suplente de don Roberto Fuentes Hurtado y este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
