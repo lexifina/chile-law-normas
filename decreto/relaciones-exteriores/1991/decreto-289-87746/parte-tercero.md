@@ -1,0 +1,1 @@
+Artículo tercero: La Comisión tendrá como Coordinador General al Director de Política Multilateral del Ministerio de Relaciones Exteriores y como Secretario Ejecutivo al funcionario de dicha Dirección encargado de los asuntos de la Organización de Estados Americanos.

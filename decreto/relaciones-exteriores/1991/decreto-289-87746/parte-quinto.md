@@ -1,0 +1,1 @@
+Artículo quinto: La Comisión tendrá su sede en Santiago de Chile, en las dependencias del Ministerio de Relaciones Exteriores, pudiendo sesionar en cualesquiera otras ciudades del país si ello fuere necesario.
