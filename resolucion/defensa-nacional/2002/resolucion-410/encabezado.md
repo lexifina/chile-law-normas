@@ -1,0 +1,2 @@
+MODIFICA Y AUTORIZA TRANSFERENCIA DE CONCESION DE ACUICULTURA
+Mediante resolución (M) 0410, de 28 de febrero de 2002, se resolvió:
