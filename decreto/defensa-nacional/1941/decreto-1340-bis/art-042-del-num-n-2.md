@@ -1,0 +1,1 @@
+Art. 42. Es estrictamente prohibido a los extranjeros, ya sean particulares o comandantes de naves, hacer sondajes o levantamientos de planos de los puertos, canales, etc., de nuestra costa, sin previa autorización del capitán de puerto.

@@ -1,0 +1,1 @@
+Art. 252. Como condición esencial de estas concesiones, quedará reconocido el derecho de las naves de la Armada Nacional para ocuparlas, sin gravamen alguno, las que serán desocupadas tan pronto como los propietarios o agentes avisen al capitán de puerto la llegada de sus vapores.

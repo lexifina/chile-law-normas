@@ -1,0 +1,1 @@
+Art. 29. Queda prohibido fondearse en el centro de los canales o en parajes que impidan o dificultan la navegación. Igualmente, es prohibido amarrarse a las boyas y balizas que señalicen canales, barras, buques a pique, muertos, etc., o dañarlas en cualquier forma.

@@ -1,0 +1,1 @@
+Art. 249. El capitán de puerto, de acuerdo con la Inspección de Pesca y Caza fijará la ubicación de los depósitos ostreros, en forma que queden cómodamente situados para el propietario y en situación de que se asegure también la higiénica conservación del marisco.

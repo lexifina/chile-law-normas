@@ -1,0 +1,1 @@
+Art. 117. Asimismo, toda embarcación menor que transite con explosivos o materias inflamables en la bahía deberá llevar la misma bandera en un asta de la elevación suficiente para que se haga bastante visible y de noche un farol rojo.

@@ -1,0 +1,1 @@
+Art.342. Toda infracción a los artículos de este Reglamento en que no se especifique la pena y toda desobediencia a las órdenes del capitán de puerto en el desempeño de sus funciones, se sujetará al contraventor a una multa discrecional que le aplicará el expresado funcionario.

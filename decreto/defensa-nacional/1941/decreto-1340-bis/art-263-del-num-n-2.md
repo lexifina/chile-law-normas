@@ -1,0 +1,1 @@
+Art. 263. Queda prohibido a los capitanes y patrones de cualquier bandera y a los propietarios de embarcaciones, dar asilo u ocultar a bordo a los delincuentes nacionales o extranjeros y a los desertores del Ejército o de la Armada.

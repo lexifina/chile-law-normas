@@ -1,0 +1,1 @@
+Art. 123. Queda estrictamente prohibido embarcar fulminantes u otros productos detonantes en la mínima embarcación donde se haya recibido dinamita, goma explosiva, piroxilina, algodón pólvora u otros explosivos similares.

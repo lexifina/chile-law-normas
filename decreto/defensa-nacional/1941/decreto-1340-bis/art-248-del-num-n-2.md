@@ -1,0 +1,1 @@
+Art. 248. La explotación de los bancos de moluscos existentes dentro de los puertos habilitados para el comercio, sólo podrá efectuarse durante las horas que señala el artículo 241 de este Reglamento.

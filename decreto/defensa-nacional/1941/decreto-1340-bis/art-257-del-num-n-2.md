@@ -1,0 +1,1 @@
+Art. 257. Es prohibido, sin previa autorización del capitán de puerto rastrear anclas o cadenas u otros objetos del fondo del mar; y cuando éstas se pierdan debe dársele aviso, manifestando el peso, clase, dimensiones y demás datos que la identifiquen.

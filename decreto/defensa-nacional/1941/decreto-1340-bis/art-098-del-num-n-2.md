@@ -1,0 +1,1 @@
+Art. 98. Sólo podrán conducirse animales en pie en los entrepuentes de la nave o en las cubiertas protegidas. debiendo tener autorización escrita para ello de la Dirección del Litoral y de la Marina Mercante y en ningún caso podrá exceder el número que se le asigne a cada lugar.

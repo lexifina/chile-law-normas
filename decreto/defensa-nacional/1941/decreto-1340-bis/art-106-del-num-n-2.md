@@ -1,0 +1,1 @@
+Art. 106. En la pizarra del portalón se pegará una lista firmada por el capitán o primer piloto y delegados respectivos del personal en que estarán establecidos los permisos que se conceden en puerto al personal, indicando los nombres y horas en que pueden bajar a tierra y en que deben recogerse a bordo.

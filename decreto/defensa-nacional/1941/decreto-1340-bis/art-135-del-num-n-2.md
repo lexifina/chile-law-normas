@@ -1,0 +1,1 @@
+Art. 135. Las naves nacionales, como también las extranjeras que hagan el cabotaje en las costas de la República, estarán obligadas o pertrechase en la forma que dispone el Reglamento General de Equipo de Naves y a observar las demás disposiciones que existan al respecto.

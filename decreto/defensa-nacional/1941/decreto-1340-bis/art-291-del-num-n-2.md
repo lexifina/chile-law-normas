@@ -1,0 +1,1 @@
+Art. 291. Es estrictamente prohibido el embarco o desembarco de pasajeros o tripulantes por otras partes que no sean el muelle destinado a este objeto o parajes que designe el capitán de puerto y el jefe del Resguardo.

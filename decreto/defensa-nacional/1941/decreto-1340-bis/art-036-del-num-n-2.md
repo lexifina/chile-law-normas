@@ -1,0 +1,1 @@
+Art. 36. Ningún buque se considerará debidamente fondeado cuando tenga más de una vuelta en sus cadenas o amarras y el que tenga más de dos vueltas será anclado nuevamente, a expensas del buque, por el capitán de puerto.

@@ -1,0 +1,1 @@
+Art. 118. Los capitanes de puerto se impondrán personalmente, de que los buques hayan obtenido permiso del Supremo Gobierno para internar explosivos y que vengan provistos de Santa Bárbara, construida de acuerdo con las prescripciones del reglamento respectivo.

@@ -1,0 +1,1 @@
+Art. 24. Los dueños de todas estas embarcaciones deberán inscribir sus distintivo en la Capitanía de Puerto, la que mantendrá un registro de ellos, el cual se colocará en sitio visible del público para su conocimiento.

@@ -1,0 +1,1 @@
+Art. 224. En el sitio destinado a los pasajeros de tercera clase se colocará, en parte visible, un cuadro firmado por el capitán y el contador en el que se indicará: la clase de alojamiento a que tienen derecho, comidas, agua dulce, etc.

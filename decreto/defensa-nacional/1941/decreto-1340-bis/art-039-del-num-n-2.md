@@ -1,0 +1,1 @@
+Art. 39. En los puerto en que por su gran concurrencia de naves, estrechez del surgidero u otras circunstancias, sea necesario acoderar a los buques, el capitán de puerto podrá así disponerlo estrechando la distancia estipulada en el art. 37 determinando lo que fuere conveniente.

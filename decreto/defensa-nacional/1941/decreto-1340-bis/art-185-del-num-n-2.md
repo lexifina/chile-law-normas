@@ -1,0 +1,1 @@
+Art. 185. Queda prohibido arrojar lastres u otro objeto alguno que no boye o embarcar lastre, sin permiso del capitán de puerto, el que designará, en cada caso, el paraje donde debe efectuarse la operación.

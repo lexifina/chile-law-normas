@@ -1,0 +1,1 @@
+Art. 17 Deberán preocuparse constantemente de la conducta, las maneras y la tenida del personal a sus órdenes, a fin de que responda a su condición militar. Así- mismo, deberán educarlo y doctrinarlo en la deferencia y atención que le deben al público que con cualquier fin recurra a sus servicios.

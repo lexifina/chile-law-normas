@@ -1,0 +1,1 @@
+Art. 25. Ninguna nave o embarcación podrá recalar, ni hacer faena alguna en puertos menores, caletas o sitios no habilitados por la Aduana para el comercio, salvo que haya sido debidamente autorizada u obligada por fuerza mayor, como ser peligro inminente de naufragio o arribada forzosa legítima.

@@ -1,0 +1,1 @@
+Art. 59. Si la nave tuviere que permanecer más de 24 horas en el puerto, se procederá, si se estima necesario, al retiro de las libretas y documentos de identidad de que se habla en la categoría anterior, par ser devueltas al darle el zarpe.

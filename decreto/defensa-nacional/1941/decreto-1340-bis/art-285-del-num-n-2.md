@@ -1,0 +1,1 @@
+Art. 285. Las embarcaciones que se dediquen al transporte de carga están en absoluta libertad para trabajar con arreglo a sus convenios particulares; pero el flete del transporte no podrá exceder al de las tarifas máximas que fije el Supremo Gobierno.

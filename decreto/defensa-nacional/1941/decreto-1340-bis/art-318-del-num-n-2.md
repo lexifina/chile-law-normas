@@ -1,0 +1,1 @@
+Art. 318. Al bañero que infrinja lo establecido en el artículo anterior, por cualquier causa no justificada a juicio de la Capitanía de Puerto, deberá suspendérsele de sus funciones o retirársele definitivamente su libreta. según la gravedad del caso.

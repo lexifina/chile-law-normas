@@ -1,0 +1,1 @@
+Art. 139. Toda nave que haya de quedar en entredicho, por cualquier causa, mantendrá izada al tope del trinquete la bandera "Q" del Código Internacional, aunque permanezca en el fondeadero general; pero si el entredicho fuere por epidemia que la obligue a quedar en cuarentena, tomará el que le designe el capitán de puerto. Esta señal indicará que nadie puede acercarse a ella.

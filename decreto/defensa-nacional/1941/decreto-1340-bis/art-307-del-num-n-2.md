@@ -1,0 +1,1 @@
+Art. 307. El capitán de puerto aplicará multa a todo patrón, personal de máquinas y en general a toda tripulación de las embarcaciones del tránsito portuario que haya cometido faltas en el desempeño de su oficio o empleo.

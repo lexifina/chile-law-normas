@@ -1,0 +1,1 @@
+Art. 26. La infracción de los dispuesto en el artículo anterior, será sancionada conforme al art. 193 de la Ordenanza de Aduanas y su justificación corresponde calificarla al capitán de puerto respectivo.

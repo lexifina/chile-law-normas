@@ -1,0 +1,1 @@
+Art. 23. Las embarcaciones de los agentes de naves u otras casas comerciales, deberán llevar como distintivo un gallardete de cualquier color, de tamaño apropiado a la embarcación y con las iniciales de la firma comercial.

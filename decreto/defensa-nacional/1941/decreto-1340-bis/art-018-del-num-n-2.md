@@ -1,0 +1,1 @@
+Art. 18. Dispondrán los turnos del caso, a fin de que en todo momento sea atendida la oficina por una persona entendida en su funcionamiento normal, para responder a las necesidades o consultas del público.

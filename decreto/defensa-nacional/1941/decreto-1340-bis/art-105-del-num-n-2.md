@@ -1,0 +1,1 @@
+Art. 105. En puerto, debe permanecer a bordo en toda circunstancia tanto el turno de guardia de cubierta, como de máquinas y de cámara, lo cual constituye una obligación normal del contrato del trabajo, sin que signifique derecho a remuneración extra, aún cuando éste personal trabaje las ocho horas diarias de reglamento.

@@ -1,0 +1,1 @@
+Art. 108. Se prohibe mantener y tender alambres o espías firmes a buques boyas o muelles que intercepten el tránsito en la bahía, salvo que haya sido expresamente autorizado por la Capitanía de Puerto por ser imprescindible para la seguridad de la nave.

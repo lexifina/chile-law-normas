@@ -1,0 +1,1 @@
+Art. 167. El Capitán de puerto determinará la indemnización que los socorridos deberán abonar por los servicios prestados o por el deterioro o pérdida de los artículos que se le hubieren facilitado conforme a lo dispuesto en al Art. 1165 del Código de Comercio y 638 del Código Civil.

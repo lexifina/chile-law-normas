@@ -1,0 +1,1 @@
+Art. 142. Si la recalada se debiera al hecho de tener que hospitalizar a un enfermo grave o dejar un cadáver, además del capitán de puerto intervendrá la Sanidad, la cual constatará la índole de la enfermedad y dispondrá las medidas sanitarias que el caso aconseje.

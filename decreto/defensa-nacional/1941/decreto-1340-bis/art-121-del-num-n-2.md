@@ -1,0 +1,1 @@
+Art. 121. Las naves que no estén provistas de Santa Bárbara para transportar explosivos, no podrán entrar al fondeadero general para descargar o cargar mercaderías mientras no se haya retirado aquellos artículos.

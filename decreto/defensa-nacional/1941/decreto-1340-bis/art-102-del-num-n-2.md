@@ -1,0 +1,1 @@
+Art. 102. En ningún caso el capitán de puerto permitirá la salida de la nave, con animales en pie que vayan fuera de los corrales que establece el Reglamento respectivo, ni en otros sitios o departamentos que los autorizados por la Dirección del Litoral y de Marina Mercante.

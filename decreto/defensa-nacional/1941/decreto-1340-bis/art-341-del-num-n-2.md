@@ -1,0 +1,1 @@
+Art.341. Las multas que apliquen los capitanes de puerto por infracciones al presente Reglamento, ingresarán a las arcas fiscales en estampillas de la Dirección del Litoral y de Marina Mercante(tipo territorio marítimo) de acuerdo con la ley.

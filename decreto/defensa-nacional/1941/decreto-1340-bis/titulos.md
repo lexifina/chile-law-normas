@@ -1,0 +1,42 @@
+2º Apruébase el siguiente Reglamento General de Policía Marítima Fluvial y Lacustre : REGLAMENTO GENERAL DE POLICÍA MARÍTIMA, FLUVIAL Y LACUSTRE
+CAPITULO I Jurisdicción y atribuciones de los capitanes de puerto
+CAPITULO II Distintivos de las embarcaciones del capitán de puerto, resguardo y otras
+CAPITULO III Lugares en que deben fondear los buques y condiciones a que deben sujetarse
+CAPITULO IV Recepción de naves
+CAPITULO V Practicaje
+CAPITULO VI Carga y descarga.
+CAPITULO VII Conducción de animales
+CAPITULO VIII Tripulación de guardia y seguridad. En los buques, pontones o chatas.
+CAPITULO IX Amarras
+CAPITULO X Certificado sobre carga caída al mar u otros accidentes.
+CAPITULO XI Pertrechos de guerra
+CAPITULO XII Movilización de explosivos y materias inflamables
+CAPITULO XIII Construcción y reparación de naves
+CAPITULO XIV Comunicaciones con embarcaciones menores
+CAPITULO XV Entredicho y recalada forzosa
+CAPITULO XVI Conducción de enfermos de males epidémicos
+CAPITULO XVII Disparo y lanzamiento de materias explosivas
+CAPITULO XVIII Mal tiempo
+CAPITULO XIX Naufragios, varamientos y auxilios
+CAPITULO XX Uso de banderas y silbatos
+CAPITULO XXI Lastres, piedras, basuras, etc.
+CAPITULO XXII Embarco y desembarco de navegantes
+CAPITULO XXIII Salida de buques
+CAPITULO XXIV Transporte de pasajeros
+CAPITULO XXV Incendios
+CAPITULO XXVI Apertura y clausura de los puertos
+CAPITULO XXVII Pesca y caza marina
+CAPITULO XXVIII Boyas y muertos
+CAPITULO XXIX Anclas, cadenas, especies náufragas o abandonadas
+CAPITULO XXX Policía de los puertos
+CAPITULO XXXI Crímenes, delitos o faltas cometidas a bordo
+CAPITULO XXXII Embarcaciones del tránsito interior de los puertos, lanchas, botes, vapores de pesca, remolcadores y embarcaciones de recreo
+CAPITULO XXXIII Muelles y apostaderos de embarcaciones menores
+CAPITULO XXXIV Fleteros y patrones de lanchas de combustión interna, de remolcadores y pailebotes y de pesca.
+CAPITULO XXXV Playas balnearias.
+CAPITULO XXXVI Bañeros
+CAPITULO XXXVII Buzos
+CAPITULO XXXVIII Venteros y vendedores ambulantes
+CAPITULO XXXIX MULTAS
+CAPITULO XXXX Falta sin pena expresa y notificación de este Reglamento
+ARTÍCULO TRANSITORIO

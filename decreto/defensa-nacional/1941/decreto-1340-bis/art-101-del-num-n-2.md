@@ -1,0 +1,1 @@
+Art. 101. No podrán conducirse animales en pie en los entrepuentes, donde no haya una perfecta ventilación y entrada de luz natural o artificial durante el día; y para su atención en la noche deben existir los faroles o lámparas de alumbrado que sean necesarias al objeto.

@@ -1,0 +1,1 @@
+Art. 301. Para tomar el mando de los remolcadores, vapores de pasajeros de los ríos y pailebotes, se deberá estar en posesión del título de patrón, expedido por la Dirección del Litoral y de Marina Mercante, conforme al Reglamento respectivo.

@@ -1,0 +1,1 @@
+Art. 87. Tratándose de averías en obras o elementos de movilización marítima de propiedad de particulares, el capitán de puerto acogerá el reclamo que pueda presentarse, determinando el pago en igual forma que lo indicado en el artículo anterior.

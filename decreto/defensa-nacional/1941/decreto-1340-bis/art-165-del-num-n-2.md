@@ -1,0 +1,1 @@
+Art. 165. El capitán de toda nave que en estado de inminente peligro arribe a alguno de los puertos de la República, lo pondrá en conocimiento del capitán de puerto, para que se faciliten los auxilios necesarios.

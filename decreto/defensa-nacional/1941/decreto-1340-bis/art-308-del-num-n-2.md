@@ -1,0 +1,1 @@
+Art. 308. Es del resorte de las Capitanías de Puerto la reglamentación de los establecimientos llamados balnearios, de los bañeros y de las playas que el público ocupe para bañarse y velarán por la seguridad de las personas que los frecuentan.

@@ -1,0 +1,1 @@
+Art. 175. Tanto los buques nacionales como los extranjeros podrán usar libremente las banderas que correspondan a los puertos de su matrícula, a sus compañías, empresas o casas armadoras y también las de su nombre.

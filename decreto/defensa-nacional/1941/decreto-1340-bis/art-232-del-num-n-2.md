@@ -1,0 +1,1 @@
+Art. 232 Los vapores de pasajeros cuando carguen en cubierta materiales de fácil combustión, los cubrirán totalmente con buenas lonas o telas enceradas. El pasto seco, el algodón y el cáñamo deben recibirse en fardos aprensados.

@@ -1,0 +1,1 @@
+Art. 15 Si se produjeren desacuerdos entre la autoridad civil y los capitanes de puerto, en asuntos en que ella se crea con derecho a intervenir, estos deberán consultar a la Dirección del Litoral y Marina Mercante o a las autoridades navales, acerca del procedimiento que corresponda adoptar.

@@ -1,0 +1,1 @@
+Art.343.- Los capitanes de puerto entregarán en préstamo a los buques que arriben a los puertos, un ejemplar de este reglamento si no lo tuvieren en el acto de la visita exigiendo el recibo en el libro que se llevará al efecto.

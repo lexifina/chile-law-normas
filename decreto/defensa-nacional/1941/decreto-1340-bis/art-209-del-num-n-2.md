@@ -1,0 +1,2 @@
+Art. 209. Los capitanes de puerto no permitirán la salida de puerto de nave alguna que se comprueben va mal estibada, o lleva exceso de pasajeros de cámara o cubierta o conduzca animales, carga o pacotilla fuera de los lugares asignados para ello.
+La Capitanía de Puerto verificará que toda nave que conduzca correspondencia la haya entregado o recibido, no dando el zarpe a aquellos que no lo hicieren.

@@ -1,0 +1,1 @@
+Art. 131. Ninguna nave podrá entrar en reparaciones o trabajos de importancia en el casco, departamentos, cubiertas, máquinas o calderas ni tampoco entrar al dique para carenarse o efectuar recorridas al casco, arboladura o trabajos de revisión o recorridas de sus máquinas, calderas, etc., sin haber obtenido antes la licencia del capitán de puerto correspondiente.

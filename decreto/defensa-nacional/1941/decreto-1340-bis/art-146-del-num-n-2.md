@@ -1,0 +1,1 @@
+Art. 146. Los que infrinjan esta disposición serán sancionados con multas por el capitán de puerto y si no fueren habidos, la responsabilidad caerá sobre el capitán de la nave o embarcación o el que haga sus veces al tiempo de suceder el hecho.

@@ -1,0 +1,1 @@
+Art. 119. La carga o descarga de explosivos sólo podrá hacerse en la boya destinada a este objeto y en los puertos donde no la hubiere, en el fondeadero, suficientemente alejado de la población, designado por el capitán de puerto.
