@@ -1,6 +1,6 @@
 # Decreto 1897 de 1965, Ministerio del Interior: REGLAMENTA IMPLANTACION DE JORNADA UNICA O CONTINUA DE TRABAJO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=18710&idVersion=1965-11-27>
-- Date: 1965-11-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de noviembre de 1965 (1965-11-27))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=18710&idVersion=1979-03-16>
+- Date: 1979-03-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de marzo de 1979 (1979-03-16))
 - Text layer: html
 - Units: full text (no article headings found)
