@@ -1,0 +1,1 @@
+Suspéndese el otorgamiento de nuevas autorizaciones de pesca, durante el año 1992, para aquellas unidades de pesquería en régimen de plena explotación señaladas en los artículos 4° y 7° transitorios de la Ley N° 18.892 y sus modificaciones contenidas en las Leyes N°s. 19.079 y 19.080, que constituyen la Ley General de Pesca y Acuicultura.
