@@ -1,0 +1,2 @@
+Agrégase a continuación del inciso 1° del artículo 6° del decreto N° 333, de 19 de Marzo de 1965, del Ministerio de Obras Públicas y Transportes, reglamentario del artículo 41 de la ley N° 15.840, el siguiente inciso:
+"No obstante, el personal que carezca de calificación por haber ingresado al Servicio con posterioridad al 1° de Enero de cada año, tendrá derecho a percibir mensualmente durante ese año, a título de asignación de estímulo, y a contar desde la fecha en que asuma su cargo, un 20% de su sueldo base mensual."
