@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Metro", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 5.567, con fecha 28 de Agosto de 1989 y la escritura pública otorgada con fecha 14 de Febrero de 1990, ante los Notarios Públicos de Santiago don Mario Baros González y don Juan Alberto Muñoz Barahona, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
