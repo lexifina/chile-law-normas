@@ -1,0 +1,3 @@
+RENUEVA LA VIGENCIA DE LOS ARTICULOS 1° Y 2° DEL DECRETO LEY N° 139, DE 1973
+Núm. 493.- Santiago, 27 de Mayo de 1974.- Vistos: lo dispuesto en los decretos leyes N° 1, de 11 de Septiembre de 1973, que constituye la Junta de Gobierno de la República de Chile, y N° 50, de 1° de Octubre de 1973, que nombra Rectores Delegados de la misma Junta en todas las Universidades del país, y teniendo presente la necesidad de dotar a esas autoridades de suficientes facultades que les permitan normalizar las actividades docentes y de investigación de estos Institutos de Educación Superior,
+la Junta de Gobierno viene en dictar el siguiente Decreto ley:
