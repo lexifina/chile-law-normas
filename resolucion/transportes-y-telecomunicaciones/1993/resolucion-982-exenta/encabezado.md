@@ -1,0 +1,2 @@
+AUTORIZA EMISION DE SELLOS ORDINARIOS QUE INDICA Núm. 982 exenta.- Santiago, julio 13 de 1993.- Vistos y Considerando: la necesidad de la Empresa de cubrir la demanda de sellos postales de diversos valores faciales, teniendo presente lo dispuesto en el DFL. N° 10, de 1981, de Telecomunicaciones, y en uso de las atribuciones que me confiere la Resolución N° 453, de 1985, dicto la siguiente:
+Resolución:
