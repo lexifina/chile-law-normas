@@ -1,0 +1,3 @@
+NORMA CONCURSOS DE ANTECEDENTES PARA CARGOS QUE INDICA
+Núm. 64.- Rancagua, 12 de Febrero de 1991.- Vistos: Estos antecedentes; la necesidad de reglamentar llamados a Concurso para proveer cargos en propiedad de profesionales funcionarios de la Ley 15.076, en el Servicio de Salud Libertador General Bernardo O`Higgins; lo establecido en la citada Ley; Reglamento contenido en D.S. (S) N° 110 del año 1963; Resolución 1.050/80 de la Contraloría General de la República; y en uso de las facultades legales y reglamentarias que me confiere el D.L. 2763/79 y D.S. N°s. 42/86 y 83/90 ambos del Ministerio de Salud, dicto la siguiente,
+Resolución:
