@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a La entidad denominada "Corporación Municipal de Educación, Salud y Atención de Menores de Puente Alto", con domicilio en la comuna de Puente Alto, provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que da testimonio la escritura pública de fecha 5 de Mayo de 1981, otorgada ante el notario público de Puente Alto, don Carlos Jiménez Arratia.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
