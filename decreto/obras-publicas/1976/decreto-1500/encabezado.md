@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DE RENDICIONES DE CUENTAS DEL MINISTERIO DE OBRAS PUBLICAS, SUS DIRECCIONES GENERALES Y SUBSECRETARIA DEPENDIENTES
+Santiago, 23 de Diciembre de 1976.- El Presidente de la República decretó hoy lo que sigue:
+Núm. 1.500.- Vistos: lo dispuesto en los Arts. 35º al 94º, inclusive y 103º de la ley N° 10.336, del 10 de Julio de 1964, de la Contraloría General de la República; Arts. 11º, letra d), 19º, letra d) y 28º de la ley N° 15.840, de 9 de Noviembre de 1964; Arts. 12º, 19º, 24º, 25º, 26º y 27º del decreto reglamentario N° 533, de fecha 4 de Mayo de 1965, y la ley N° 17.299, de fecha 10 de Marzo de 1970, del Ministerio de Obras Públicas; decretos leyes Nos. 573 y 575, de 1974, y los decretos Nos. 904 y 75, de fecha 29 de Agosto de 1975 y 21 de Enero de 1976, respectivamente, del Ministerio de Obras Públicas, y decreto ley N° 1.263, de 1975; el oficio N° 70.490, de fecha 6 de Octubre de 1976, de la Contraloría General de la República,
+Decreto:
