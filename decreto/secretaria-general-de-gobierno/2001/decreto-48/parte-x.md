@@ -1,0 +1,1 @@
+Nómbrase, a contar del 14 de agosto de 2001 como Presidente del Directorio de Televisión Nacional de Chile a don Marco Colodro Hadjes, RUT Nº4.171.576-6, quien por razones de buen servicio, asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
