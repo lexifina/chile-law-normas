@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Ricardo Miranda Garbarini, Coronel, Subsecretario de Guerra subrogante.
