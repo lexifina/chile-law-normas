@@ -1,0 +1,1 @@
+Artículo 10: El Registro de Personas Jurídicas Receptoras de Fondos Públicos deberá establecerse durante el año 2004, para tener plena vigencia a contar de la fecha de su publicación en el Diario Oficial, fecha a partir de la cual la Municipalidad podrá iniciar la entrega de subvenciones.
