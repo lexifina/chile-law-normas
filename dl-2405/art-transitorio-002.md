@@ -1,1 +1,1 @@
-Artículo 2° transitorio.- El pago de las tierras a que se refiere el artículo 10° de este decreto ley podrá ser enterado, durante 1979, y mientras no se emitan los correspondientes giros por el Servicio de Tesorería, en la Oficina de Normalización Agraria.
+Artículo 2° transitorio.- El pago de las tierras a que se refiere el artículo 10 de este decreto ley podrá ser enterado, durante 1979, y mientras no se emitan los correspondientes giros por el Servicio de Tesorería, en la Oficina de Normalización Agraria.
