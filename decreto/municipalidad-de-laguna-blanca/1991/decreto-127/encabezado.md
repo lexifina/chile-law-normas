@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CON CESIONES, PERMISOS Y SERVICIOS
+Núm. 127 (sección "B" ).- Laguna Blanca, Septiembre 16 de 1991.- Vistos: Lo dispuesto en el Art. No. 43 del Decreto Ley No. 3.063 de 1979 sobre Rentas Municipales; los acuerdos del CODECO, en sus Sesiones Ordinarias Nos. 3 y 18 de fechas 20.02.91 y 16.09.91 respectivamente; en uso de las atribuciones que me confiere la Ley No. 18.695 Orgánica Constitucional de Municipalidades y Resolución Exenta No. 26 del 02 de Octubre de 1989 del Consejo Regional de Desarrollo, XIIa. Región "Magallanes y Antártica Chilena".
+Decreto:
+Apruébase la siguiente "Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios", la cual comenzará a regir para la Comuna de Laguna Blanca al momento de su publicación en el Diario Oficial.
