@@ -1,8 +1,0 @@
-MODIFICA REGULACION CUARENTENARIA PARA EL TRANSPORTE DE TOMATE DESDE LA PROVINCIA DE ARICA, I REGION Santiago, 5 de Enero de 1995.- Hoy se resolvió lo que sigue:
-Núm. 7 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3557 de 1980, sobre Protección Agrícola, la Resolución N° 1179 de 1981 que establece el control obligatorio de la plaga denominada mosca del Mediterráneo, Ceratitis capitata W. en el territorio nacional, los antecedentes proporcionados por los especialistas del Proyecto de "Supresión, Erradicación y Exclusión de las Moscas de la Fruta de Chile", evaluados a través de un Análisis de Riesgo de esta plaga para tomate procedente de la provincia de Arica, y, Considerando:
-- Que con la aplicación de la "Técnica del Insecto Estéril" (TIE) se ha logrado mantener un nivel de supresión de la mosca del Mediterráneo, Ceratitis capitata W., en la provincia de Arica, I Región, durante el año 1994;
-- Que en el Valle de Azapa existe una gran gama de hospederos de Ceratitis capitata, que son preferentemente infestados por la plaga;
-- Que en el área del Valle de Azapa, el tomate está determinado entre éstos, como un hospedero de infestación accidental;
-- Que efectuado el Análisis de Riesgo para evaluar la potencial dispersión de la plaga, a través del fruto del tomate los resultados permiten modificar las actuales regulaciones para esta especie cuarentenaria, manteniendo la protección del resto del territorio nacional, reconocido a nivel mundial como "Area Libre de Ceratitis capitata W.";
-- Que el Servicio tiene la facultad de establecer la regulaciones cuarentenarias adecuadas para la protección de la fitosanidad del país y modificarlas de acuerdo al criterio del "riesgo mínimo" para la agricultura;
-Resuelvo:
