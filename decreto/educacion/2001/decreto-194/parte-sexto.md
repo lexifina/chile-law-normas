@@ -1,0 +1,1 @@
+Artículo sexto: El Ministerio de Educación administrará y supervisará el presente programa. Los fondos serán traspasados desde el nivel Central del Ministerio a las distintas Secretarías Regionales Ministeriales de Educación.
