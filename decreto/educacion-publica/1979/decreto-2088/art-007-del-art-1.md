@@ -1,0 +1,2 @@
+Artículo 7º- Durante el proceso enseñanza aprendizaje, deberán realizarse actividades de reforzamiento permanente, con el fin de atender las dificultades individuales que presentan los alumnos en determinados aprendizajes.
+Al término del segundo semestre, con posterioridad a la Prueba Global, habrá un período de nivelación, destinado a aquellos alumnos que precisen de esta actividad para alcanzar los niveles de progreso deseables, previamente establecidos.

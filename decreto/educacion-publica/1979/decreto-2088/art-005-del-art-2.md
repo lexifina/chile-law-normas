@@ -1,0 +1,3 @@
+Artículo 5º- Para los efectos de una adecuada orientación de los alumnos, el profesor jefe elaborará un informe anual sobre el desarrollo alcanzado por el alumno en el año escolar, tanto en relación a su rendimiento como a rasgos de personalidad, intereses, aptitudes y habilidades manifestadas en el trabajo escolar.
+Este informe deberá entregarlo a los apoderados antes de finalizar el segundo semestre y dejará copia en el establecimiento.
+Las Secretarías Regionales Ministeriales de Educación elaborarán las pautas correspondientes e impartirán las instrucciones para la aplicación y evaluación del mencionado informe, en conformidad a las normas que imparta la Dirección de Educación.
