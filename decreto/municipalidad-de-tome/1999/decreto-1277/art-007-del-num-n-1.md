@@ -1,0 +1,1 @@
+Artículo 7º: En el caso de incurrir por tercera vez en infracciones a la presente ordenanza, en un año calendario, se procederá a la clausura definitiva del negocio, previo acuerdo del Concejo Municipal, sin perjuicio de la multa establecida en el artículo 5º.

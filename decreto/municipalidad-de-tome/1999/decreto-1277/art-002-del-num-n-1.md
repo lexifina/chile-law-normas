@@ -1,0 +1,4 @@
+Artículo 2º: Los negocios de expendio de bebidas alcohólicas, clasificados en las categorías A), F) y J), tendrán un horario de funcionamiento, de lunes a jueves de 10:00 a 22:00 hrs; los días viernes, sábado y vísperas de festivos de 10:00 a 24:00 hrs.; y los días domingo y festivos de 10:00 a 14:00 hrs.
+Los negocios clasificados en la categoría de la letra H), tendrán un horario de funcionamiento de 08:30 a 24:00 hrs. de lunes a domingo.
+Los establecimientos de expendio de bebidas alcohólicas clasificados en la categoría de la letra C) tendrán un horario de funcionamiento de 10:00 A.M. a 03:00 hrs. de la madrugada del día siguiente.
+Los establecimientos de expendio de bebidas alcohólicas clasificados en la categoría de la letra D) tendrán un horario de funcionamiento de 19:00 hrs. a 06:00 hrs. de la madrugada del día siguiente, de lunes a sábado; y los días domingo y festivos de 19:00 hrs. a 24:00 hrs.
