@@ -1,0 +1,5 @@
+APRUEBA ARSENAL FARMACOLOGICO BASICO DE LOS CONSULTORIOS GENERALES DE ATENCION PRIMARIA, SERVICIO DE SALUD COQUIMBO
+Núm. 59 exenta.- La Serena, 15 de octubre de 1997.- Vistos: Lo dispuesto en los artículos 43 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado y 4º, 6º y 14º del decreto ley Nº 2.763 de 1979; en la resolución Nº 1.717 de 1985 del Ministerio de Salud y Nº 55 de 1992 de la Contraloría General de la República; en la resolución exenta Nº 757 con fecha 2 de mayo de 1997 del Ministerio de Salud.
+Considerando: La necesidad de determinar los productos farmacológicos que deben estar disponibles en las atenciones de salud que otorgan los consultorios de atención primaria, situados en el territorio de competencia del Servicio de Salud Coquimbo; y
+Teniendo presente: Lo dispuesto en el oficio ordinario 4C Nº 4088 del 7 de Agosto de 1997 del Sr. Subsecretario de Salud y lo propuesto en oficio ordinario Nº 1.427 del 26 de Agosto de 1997 del Director Servicio de Salud Coquimbo, dicto la siguiente:
+R e s o l u c i ó n:
