@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de La Unión, comuna de La Unión, provincia de Valdivia, en conformidad a lo indicado en la Memoria Explicativa, el Estudio de Factibilidad de Agua Potable y Alcantarillado, la ordenanza local y el Plano Código PRC-LUN 01, PRC-LUN 02, PRC-LUN 03, PRC-LUN 04, confeccionado a escala 1:2.000, por la I. Municipalidad de La Unión.
