@@ -1,0 +1,1 @@
+Artículo 91°.- Todas las naves mayores de 25 TRG y aquellas naves que de acuerdo a este reglamento estén obligadas a llevar una radioestación, deberán llevar una RLS en su sector del puente magistral, libre de interferencias que puedan entorpecer su libre flotabilidad en caso de siniestro repentino.
