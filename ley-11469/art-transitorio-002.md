@@ -1,1 +1,0 @@
-Artículo 2.o Los cargos que fueron declarados técnicos por las Municipalidades en virtud de la facultad que les otorgaba el artículo 10 de la Ley sobre Estatuto de los Empleados Municipales, seguirán gozando del aumento que establece el inciso 2.o del artículo 27 de la presente ley, mientras los ocupen los actuales titulares.
