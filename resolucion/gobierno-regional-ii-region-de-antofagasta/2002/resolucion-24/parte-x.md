@@ -1,0 +1,3 @@
+1. Promúlguese el "Plan Regulador Comunal de la ciudad de Antofagasta" presentado par la I.
+Municipalidad de Antofagasta.
+2. Archívense los originales de los planos, memoria explicativa, estudio de factibilidad y ordenanza local correspondientes en el Gobierno Regional, una copia autorizada en el Conservador de Bienes Raíces de Antofagasta, y una copia autorizada con planos aptos para ser reproducidos, en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en la Dirección de Obras Municipales de Antofagasta, sin perjuicio de la venta de todos los antecedentes a cualquier interesado y efectúense las publicaciones legales.
