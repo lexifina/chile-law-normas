@@ -1,0 +1,3 @@
+1°.- Decláranse Normas Oficiales de la República de Chile, las normas ténicas que se indican a continuación: NCH 1789. Hormigón - Determinación de la Uniformidad obtenida en el mezclado del hormigón fresco.
+NCH 1974. Prevensión de incendio en edificios - Pinturas -Determinación del retardo al fuego.
+2°.- Las normas aprobadas en el número primero deber n ser publicadas integramente en la revista u órgano de difusión del Instituto Nacional de Normalización, el que deberá enviar tres ejemplares de estas normas debidamente certificadas su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que trata.
