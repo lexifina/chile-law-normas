@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de treinta mil pesos ($ 30,000), moneda corriente, al ítem 702 del Presupuesto de Marina, con el objeto de atender a la construcción de un taller destinado a confeccionar cargas para los tubos lanza-torpedos i de pólvora algodon, como tambien un laboratorio para pruebas reglamentarias de esplosivos.
