@@ -1,0 +1,3 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Organización no Gubernamental de Apoyo Social Indígena Folilmapu", que podrá usar también el nombre, "O.N.G. Folilmapu", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de junio de 2000 y 27 de junio de 2002, otorgadas en las Notarías Públicas de Santiago de don Raúl Iván Perry Pefaur, la primera, y de don Iván Torrealba Acevedo, la segunda.
+Comuníquese y publíquese.- Por orden del Presidente de la República, José Antonio Gómez Urrutia, Ministro de Jus-ticia.
