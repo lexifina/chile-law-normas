@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 10 de septiembre 1999, la renuncia voluntaria presentada por don Marcio Tala López (RUT 8.938.618-7), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Antofagasta (Antofagasta).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
