@@ -125,7 +125,8 @@ Comisaría Nº 37 Puerto Rico 7905
 Tenencia Vitacura Av. Sta. María 5554
 18º Compañía
 de Bomberos Las Hualtatas 7390
-7.- U-Ee2 Uso Equipamiento Especial Nº 2 Parques Metropolitanos Los usos permitidos para la zona U-Ee2 corresponden a los establecidos en la Ordenanza del Plan Regulador Metropolitano de Santiago, artículo 5.2.2.
+7.- U-Ee2 Uso Equipamiento Especial Nº 2 Parques Metropolitanos
+Los usos permitidos para la zona U-Ee2 corresponden a los establecidos en la Ordenanza del Plan Regulador Metropolitano de Santiago, artículo 5.2.2.
 En el territorio Comunal se establecen los siguientes: Parque Metropolitano San Cristóbal Parque del Río Mapocho
 8.- U-Ee3.- Uso Equipamiento Especial Nº 3 Parques Intercomunales Los usos permitidos y condiciones técnicas para la zona U-Ee3 corresponden a los establecidos en la Ordenanza del Plan Regulador Metropolitano de Santiago, artículo 5.2.3.1 y 5.2.3.2.
 En el territorio Comunal se establecen los siguientes:
@@ -149,4 +150,4 @@ Los usos permitidos para la zona U-Ee4 corresponden a lo establecidos en la Orde
 - Estadio Colegio Santa Ursula Nva. Costanera 4190
 - Club de Oficiales
 del Ejército Gran Vía 9006
-- Club de Campo Av. Las Condes 12160
+-
