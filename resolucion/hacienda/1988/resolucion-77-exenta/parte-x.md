@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a doña Elva del Carmen Pasten Tapia, domiciliada en Calle Libertad No. 115, de la ciudad de Ovalle, IV Región.
