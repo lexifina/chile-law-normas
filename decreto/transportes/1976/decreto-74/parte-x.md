@@ -1,0 +1,15 @@
+Suprímense los Roles Cargos de la Planta del Departamento de Salud de la Empresa de los Ferrocarriles del Estado que a continuación se indican:
+-Médico Regional y Tisiorradiólogo en Illapel, con 11 horas semanales de trabajo y 25% de Asignación de Responsabilidad, Rol cargo Nº 27.
+-Médico Domiciliario en Santiago, con 11 horas semanales de trabajo, Rol cargo Nº 66.
+-Médico Medicina General en Rancagua, con 11 horas semanales de trabajo, Rol cargo Nº 118.
+-Médico Regional en Lebu, con 11 horas semanales de trabajo y 25% de Asignación de Responsabilidad, Rol Cargo Nº 128.
+-Médico Regional en Puerto Montt, con 11 horas semanales de trabajo, Rol cargo Nº 167.
+-Químico Farmacéutico en Arica, con 33 horas semanales de trabajo y 20% de Asignación de Responsabilidad, Rol cargo Nº 169.
+-Farmacéutico Zonal con Residencia en Iquique, con 33 horas semanales de trabajo, Rol cargo Nº 170.
+-Farmacéutico Zonal para la Red Central Norte con residencia en Coquimbo, con 44 horas semanales de trabajo y 35% de Asignación de Responsabilidad, Rol cargo Nº 171.
+-Farmacéutico en Barón, con 44 horas semanales de trabajo y 40% de Asignación de Responsabilidad, Rol cargo Nº 172.
+-Farmacéutico en Santiago, con 44 horas semanales de trabajo y 35% de Asignación de Responsabilidad, Rol cargo Nº 173.
+-Farmacéutico en Alameda, con 44 horas semanales de trabajo y 35% de Asignación de Responsabilidad, Rol cargo Nº 175.
+-Farmacéutico del Almacén General en Santiago, con 33 horas semanales de trabajo, Rol cargo Nº 176.
+-Farmacéutico Zonal en Concepción, con 44 horas semanales de trabajo y 35% de Asignación de Responsabilidad, Rol cargo Nº 177.
+-Farmacéutico Zonal con Residencia en Valdivia, con 33 horas semanales de trabajo, Rol cargo Nº 178.
