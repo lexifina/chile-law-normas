@@ -1,0 +1,2 @@
+1.- Acéptase a contar desde el 1 de mayo de 2003, la renuncia voluntaria presentada por don Alvaro Clarke de la Cerda, al cargo de Superintendente de Valores y Seguros.
+2.- Nómbrase, a contar desde el 1 de mayo de 2003, en el cargo de Superintendente de Valores y Seguros, a don Alejandro Ferreiro Yazigi, R.U.T. Nº 6.362.223-0. El señor Ferreiro Yazigi, por razones impostergables de buen servicio, deberá asumir en la fecha que se señala las funciones del cargo en que se le nombra, sin esperar la total tramitación de este decreto.
