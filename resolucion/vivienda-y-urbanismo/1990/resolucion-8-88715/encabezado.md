@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE QUILLOTA
+Núm. 8.- Valparaíso, 24 de Agosto de 1990.- Vistos: Lo dispuesto en los artículos 2° de la Ley No. 16.391 y 12° del DL No. 1.305 de 1976; el DS No. 397 (V. y U.) de 1977; los artículos 4°, 43°, 44° y 45° del DFL No. 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones: el DS No. 88 (V. y U.) del 02 de Mayo de 1990 que nombra Secretario Regional Ministerial de Vivienda y Urbanismo en la Vª Región; los Decretos Nos. 409 y 410 del 30 de Marzo de 1990; el Ordinario No. N-22 del 14 de Agosto de 1990 de la unidad de Desarrollo Urbano e Infraestructura y los demás antecedentes que se acompañan,
+Resuelvo:
