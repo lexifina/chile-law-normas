@@ -17,7 +17,8 @@ Para los efectos de aplicación de esta resolución, los términos empleados tie
 3.- SISTEMAS DE CERTIFICACION
 3.1 Cualesquiera sea el origen de los productos de gas y el sistema de certificación empleado, la Superintendencia velará porque los fabricantes e importadores entreguen dichos productos para su despacho en los niveles de seguridad y calidad establecidos.
 3.2 Los certificados de aprobación de los productos de gas sólo se podrán obtener mediante cualquiera de los siguientes sistemas de certificación:
-3.2.1.- Certificación de Tipo Seguida de Verificación de Muestras Tomadas en la Fábrica. Este es un sistema de certificación basado en la certificación de tipo, pero combinado con intervenciones posteriores para verificar que la producción sigue siendo conforme. La verificación de las muestras tomadas en la fábrica implica un control regular de las muestras del mismo modelo que se sometió a la certificación de tipo, seleccionadas de la producción del fabricante antes de su expedición.
+3.2.1 Certificación de Tipo Seguida de Verificación de Muestras Tomadas en la Fábrica.
+Este es un sistema de certificación basado en la certificación de tipo, pero combinado con intervenciones posteriores para verificar que la producción sigue siendo conforme. La verificación de las muestras tomadas en la fábrica implica un control regular de las muestras del mismo modelo que se sumetió a la certificación de tipo, seleccionadas de la producción del fabricante antes de su expedición.
 3.2.2 Certificación por lotes. Este procedimiento es la certificación de una determinada cantidad de unidades de un producto de características previamente establecidas y que se designa como lote. Los análisis y/o ensayos, se efectúan a una o más muestras del lote y se emite un certificado de conformidad del lote como un todo, si la o las muestras cumplen los requisitos especificados, según los principios estadísticos establecidos.
 3.3 Todo producto de gas que se comercialice en el país deberá ser marcado conforme lo establezcan las normas y/o especificaciones técnicas asignadas para su certificación. Además, deberán estar identificados con algún distintivo que permita establecer la correspondencia entre cada unidad del producto y el certificado que lo ampara.
 4.- PROCEDIMIENTO GENERAL DE CERTIFICACION
@@ -27,21 +28,29 @@ La certificación se efectuará de acuerdo con uno de los sistemas indicados en 
 4.1.1 La certificación establecida para los productos de gas en el artículo 3º No. 14 de la Ley No. 18.410, deberá ser efectuada por cualquier laboratorio o entidad de control de seguridad y calidad, nacional o extranjero, con domicilio en el país, que cumpla los requisitos establecidos en la presente resolución.
 4.1.2 Corresponde a la Superintendencia ejercer las funciones de autorización y supervisión de dichos laboratorios o entidades de certificación en lo que tenga relación con las actividades que éstos se comprometan a realizar, conforme a lo dispuesto en la presente resolución.
 4.1.3 A los productos de gas se le efectuarán los análisis y/o ensayos que establezca la Superintendencia para cada producto o línea de productos, independientemente de su origen o marca, y estarán basados en las consideraciones siguientes:
-a) Grado de complejidad de fabricación o uso, y b) Antecedentes de control de calidad y seguridad que obren en poder de la Superintendencia.
+a) Grado de complejidad de fabricación o uso, y
+b) Antecedentes de control de calidad y seguridad que obren en poder de la Superintendencia.
 4.1.4 Los laboratorios o entidades de certificación autorizados por la Superintendencia elaborarán las pautas de ensayos (facsímiles de los protocolos de ensayos) correspondientes a las normas o especificaciones técnicas asignadas a cada producto de gas.
 4.2 De la inscripción y obligaciones de los laboratorios o entidades de certificación.
 4.2.1 Los laboratorios o entidades de certificación interesados en desarrollar actividades de certificación de productos de gas, deberán solicitar la autorización respectiva a la Superintendencia, proporcionando al menos la información señalada en el facsímil del Anexo A, que forma parte de la presente resolución.
 4.2.2 Los laboratorios o entidades de certificación que subcontraten los servicios de laboratorios de análisis y/o ensayos de productos de gas, deberán remitir a la Superintendencia para su autorización, los antecedentes establecidos en los puntos 1, 2, 5.1, 5.2, 5.3, 6.1, 6.2 y 10 del Anexo A, correspondientes a dichos laboratorios de análisis y/o ensayos.
-4.2.3 Los requisitos generales que se deberán cumplir para actuar como laboratorio o entidad de certificación de productos de gas, serán los siguientes:
+4.2.3 Los requisitos y obligaciones generales que se deberán cumplir para actuar como Laboratorio o Entidad de Certificación de productos de gas, ya sea para autorizaciones iniciales o para ampliación de autorizaciones, serán los siguientes:
+4.2.3.1 Requisitos
 a) Estar legalmente constituido, acreditándose documentalmente, según sea el caso.
 b) Acreditar la personería jurídica del representante legal.
-c) Tener a su disposición todos los instrumentos, equipos, maquinarias, dispositivos, artefactos y medios materiales para realizar los ensayos de los productos que les interese certificar, conforme lo determine la Superintendencia en su caso.
-d) Contar con los servicios de profesionales idóneos y con experiencia suficiente, que garanticen que las actividades de ensayo y certificación serán realizadas en forma estricta de acuerdo a los métodos normativos establecidos.
-e) Remitir a la Superintendencia una copia de cada certificado, y una copia o fotocopia del respectivo informe de los análisis y/o ensayos, para los efectos de control y estadística, en un plazo no superior a cinco días hábiles desde su otorgamiento.
-f) Comunicar a la Superintendencia, dentro de cinco días hábiles, la identificación técnica de todo producto que fuere rechazado de acuerdo a los análisis y/o ensayos correspondientes, indicando las causas del rechazo.
-g) Informar por escrito a la Superintendencia de cualquier situación, prevista o imprevista, que impida temporalmente desarrollar sus actividades en forma total o parcial, dentro del plazo de 10 días hábiles contados desde el momento que quede impedido de desarrollar tales actividades.
-h) Proporcionar toda información que la Superintendencia solicite por escrito o con motivo de las visitas inspectivas que hagan funcionarios autorizados.
-i) Mantener un libro de inspecciones técnicas donde se registrarán los resultados de las inspecciones que efectúe personal de la Superintendencia.
+c) Tener acreditación vigente en el sistema nacional de acreditación, administrado por el Instituto Nacional de Normalización o, en su defecto, la acreditación que en el futuro establezca la autoridad competente. Esta acreditación deberá ser válida para certificar cada uno de los productos de gas cuya autorización se solicita a la Superintendencia.
+d) Tener a su disposición todos los instrumentos, equipos, maquinarias, dispositivos, artefactos y medios materiales para realizar los ensayos de los productos que les interese certificar.
+e) Contar con los servicios de profesionales idóneos y con experiencia suficiente, que garanticen que las actividades de ensayo y certificación serán realizadas en forma estricta de acuerdo a los métodos normativos establecidos.
+f) No encontrarse involucrados, tanto la empresa como su representante legal o profesionales responsables de la certificación, en procesos penales pendientes ni con protestos de instrumentos mercantiles no aclarados de ninguna especie. Se deberá adjuntar una declaración jurada al respecto.
+g) No ser filial o coligada de empresas de gas o comercializadoras de productos de gas que requieran certificación, o, tratándose de sus socios, no participar por sí, o a través de terceros, en la propiedad de esas sociedades, ni ser socios de ellas su cónyuge o sus consanguíneos en la línea recta o sus colaterales hasta el 2º grado, incluso por afinidad.
+4.2.3.2 Obligaciones
+a) Remitir a la Superintendencia, cuando expresamente así lo solicite, una copia de cada certificado, y una copia o fotocopia del respectivo informe de los análisis y/o ensayos. No obstante, los Laboratorios o Entidades de Certificación deberán mantener archivos actualizados de dichos certificados e informes.
+b) Comunicar a la Superintendencia, dentro de quince días hábiles, la identificación técnica de todo producto que fuere rechazado de acuerdo a los análisis y/o ensayos correspondientes, indicando las causas del rechazo. Los Laboratorios o Entidades de Certificación deberán abstenerse de participar en el proceso de diseño y consolidación definitivo del producto a certificar, a través de ensayos informales.
+c) Remitir, con la periodicidad y forma que lo determine la Superintendencia, un resumen de la actividad de certificación realizada durante el período correspondiente.
+d) Informar por escrito a la Superintendencia de cualquier situación, prevista o imprevista, que impida temporalmente desarrollar sus actividades en forma total o parcial, dentro del plazo de 15 días hábiles contados desde el momento que quede impedido de desarrollar tales actividades.
+e) Informar a la Superintendencia los cambios que sufra la entidad en su constitución, organización o infraestructura y solicitar la habilitación de nuevos profesionales para firmar certificados cuando sea menester.
+f) Presentar a la Superintendencia, cada tres años, un certificado de vigencia de la acreditación para certificar los productos de gas autorizados, ante el sistema nacional de acreditación establecido por la autoridad competente.
+g) Proporcionar toda información que la Superintendencia solicite por escrito o con motivo de las visitas inspectivas que hagan funcionarios autorizados.
 4.2.4 Se rechazará de plano la solicitud de aquel laboratorio o entidad de certificación que con anterioridad hubiese sido sancionado con la suspensión definitiva de autorización.
 4.2.5 La Superintendencia dictará la correspondiente resolución para autorizar al laboratorio o entidad de certificación solicitante, cuya publicación en el Diario Oficial será de cargo del interesado.
 4.2.6 Para los efectos de un adecuado control, la Superintendencia abrirá un registro, donde se consignará la inscripción y autorización de cada laboratorio o entidad de certificación aceptado y la información que se estime útil y necesaria.
@@ -49,9 +58,7 @@ i) Mantener un libro de inspecciones técnicas donde se registrarán los resulta
 4.2.8 En general, todos los certificados deberán considerar como mínimo los aspectos siguientes:
 a) Nombre legal completo del laboratorio o entidad de certificación, logotipo y siglas si las hubiese. En caso de adoptar algún nombre de fantasía, deberá consignarse.
 b) En forma destacada y en lugar adecuado deberá ir la frase:
-Autorizado por la Superintendencia de Electricidad y Combustibles según Resolución Nº
-......................................................
-de fecha..............................................
+Autorizado por la Superintendencia de Electricidad y Combustibles según Resolución Nº ...................................................... de fecha..............................................
 c) Tipo de certificado que se otorga y número. La numeración irá codificada en un recuadro, como se explica más adelante, a la cual se antepondrá la letra G.
 La primera serie de dígitos corresponderá al número correlativo del certificado de cada laboratorio o entidad de certificación; la segunda serie, de dos dígitos, corresponderá al número de inscripción del laboratorio o entidad de certificación en la Superintendencia y la tercera serie, de dos dígitos, identificará a la región donde está ubicado el laboratorio o entidad de certificación.
 Ejemplo: El Código 00048-17-05 corresponderá al número correlativo del certificado 48, extendido por el laboratorio o entidad de certificación registrado en la Superintendencia con el número 17, y que está ubicado en la Quinta Región. La Región Metropolitana quedará definida por los dígitos 00.
@@ -81,7 +88,7 @@ Los productos de gas que cuenten con certificado de conformidad o marca de confo
 Los productos de gas que cuenten con sello de calidad otorgado por un Laboratorio o Entidad de Certificación deberán ser sometidos a lo menos a los análisis y/o ensayos necesarios para verificar el cumplimiento de los defectos críticos contemplados en las normas o especificaciones técnicas respectivas y los análisis y/o ensayos básicos estipulados en el punto 6 de la presente resolución.
 5.2 Reconocimiento de la certificación de origen.
 5.2.1 Organismos Nacionales de Normalización.
-Se reconocerá sin trámite previo a todos los Organismos Nacionales de Normalización, miembros de la Organización Internacional de Normalización, ISO. En esta caso, SEC a petición del interesado sólo procederá a homologar las normas y a notificar al organismo, de acuerdo a lo señalado en el punto 5.3 y 5.4 respectivamente.
+Se reconocerá sin trámite previo a todos los Organismos Nacionales de Normalización, miembros de la Organización Internacional de Normalización, ISO. En este caso, SEC a petición del interesado sólo procederá a homologar las normas y a notificar al organismo, de acuerdo a lo señalado en el punto 5.3 y 5.4 respectivamente.
 5.2.2 Laboratorios o Entidades de Certificación.
 Para su reconocimiento en Chile, éstos deberán presentar en SEC los antecedentes que se detallan a continuación:
 a) Reconocimiento de su actividad de certificación en el país de origen;
@@ -113,7 +120,9 @@ N n A R n A R
 151 - 500 3 0 1 8 0 1
 501 - 3200 5 0 1 13 0 1
 3201 - 35000 5 0 1 20 0 1
-n = tamaño de muestra A = acepta R = rechaza
+n = tamaño de muestra
+A = acepta
+R = rechaza
 No obstante lo anterior, deberá hacerse una inspección visual a una muestra representativa del lote para comprobar su correspondencia física con las muestras extraídas.
 5.5.3 Extracción de muestras.
 Las muestras que resulten de los planes de muestreo indicados en 5.5.2, deben ser extraídas al azar según NCh 43.
@@ -131,11 +140,14 @@ a) Por suspensión de actividades, sin haber comunicado por escrito a la Superin
 b) Por disminución o deterioro de los recursos materiales o humanos, que por cualquier causa se haya producido y que impidan o limiten el cumplimiento de las obligaciones contraídas con la Superintendencia y/o usuarios.
 c) Por irregularidades en el otorgamiento de los certificados.
 d) Por comprobarse errores reiterados en los cálculos de los valores estampados en los certificados, sea en la forma o en el fondo, y que se presten para dudas interpretativas.
+e) Por no presentación del certificado de vigencia de la acreditación para certificar productos de gas, según se establece en la letra f) del punto 4.2.3.2.
 DISPOSICIONES TRANSITORIAS
 1.- A los productos de gas con certificado de aprobación otorgado por la Superintendencia de Servicios Eléctricos y de Gas, y cuyo vencimiento se produzca durante el año 1985, se les podrá prorrogar el certificado de tipo mediante los análisis y/o ensayos básicos indicados en 6 de la presente resolución, y además se le exigirá al solicitante del certificado una declaración jurada ante notario, donde manifieste que el producto presentado es de idénticas características al que anteriormente fue certificado por la Superintendencia de Servicios Eléctricos y de Gas.
 2.- Durante 1985, los laboratorios o entidades de certificación autorizados por SEC podrán otorgar certificados de tipo mediante el procedimiento de realizar sólo los análisis y/o ensayos estipulados en el punto 6 de la presente resolución, a los productos de gas que posean alguna de las siguientes marcas de conformidad: AGA, D.V.G.W., IMQ, JIS, NF y UL.
 3.- El período de vigencia de los certificados de aprobación otorgados a los productos de gas indicados en los puntos precedentes será de 1 año, contado de la fecha de emisión de dicho certificado.
 4.- Una vez que esta resolución entre en vigencia se iniciará un período de transición hasta el 31 de Diciembre de 1986, durante el cual también se aceptará la comercialización de productos de gas con la sola certificación de tipo efectuada por la Superintendencia de Servicios Eléctricos y de Gas, o por un laboratorio o entidad de certificación autorizado por SEC, según lo indicado en los puntos 1 y 2 precedentes. Terminado dicho período de transición, sólo se podrá comercializar productos de gas certificados conforme a los sistemas señalados en la presente resolución.
+5.- Los Laboratorios o Entidades de Certificación de
+Productos de Gas autorizados por la Superintendencia de Electricidad y Combustibles con anterioridad a la fecha de publicación de esta resolución modificatoria, dispondrán del plazo de seis meses para iniciar el proceso de acreditación en el sistema nacional de acreditación, y de 18 meses, a contar de la misma fecha, para encontrarse efectivamente acreditado para certificar productos de gas, conforme a lo establecido en la letra c) del punto 4.2.3.1.
 ANEXO A
 SOLICITUD DE AUTORIZACION COMO LABORATORIO O ENTIDAD DE CERTIFICACION DE PRODUCTOS DE GAS
 1.- IDENTIFICACION DEL LABORATORIO O ENTIDAD DE CERTIFICACION
@@ -149,15 +161,16 @@ SOLICITUD DE AUTORIZACION COMO LABORATORIO O ENTIDAD DE CERTIFICACION DE PRODUCT
 legal :.........................
 2.- RECONOCIMIENTO LEGAL
 Adjuntar a la presente solicitud, bajo el título de ANEXO No. l, los documentos necesarios que permitan acreditar su constitución legal y la personaría jurídica de su representante legal.
-3.- EXPERIENCIA DEL LABORATORIO O ENTIDAD DE CERTIFICACION
-EN EL AREA DE GAS
+3.- EXPERIENCIA DEL LABORATORIO O ENTIDAD DE CERTIFICACION EN EL AREA DE GAS
 3.1 Actividades anteriores y presentes relativas a análisis y/o ensayos de productos de gas.
 3.2 Actividades anteriores y presentes relativas a control estadístico de calidad
 3.3 Actividades anteriores y presentes relativas a verificación y calibración de instrumentos de medida.
 4.- DEFINICION DEL CAMPO DE ACCION
-4.1 Actividades por realizar. (Marque lo que corresponda) 4.1.1 Certificación de productos.
+4.1 Actividades por realizar. (Marque lo que corresponda)
+4.1.1 Certificación de productos.
 4.1.2 Certificación de productos y verificación y calibración de equipos de medida.
-4.2 Areas de acción. (Marque lo que corresponda) 4.2.1 Artefactos.
+4.2 Areas de acción. (Marque lo que corresponda)
+4.2.1 Artefactos.
 4.2.2 Materiales de instalación.
 4.2.3 Cilindros y estanques.
 4.2.4 Instrumentos.
@@ -224,8 +237,7 @@ Autorizado por la Superintendencia de Electricidad y Combustibles, según Resolu
 CERTIFICADO DE TIPO No. G .
 NORMAS O ESPECIFICACIONES TECNICAS DE CERTIFICACION.........................
 FECHA DE EMISION:.......................
-Se certifica el siguiente tipo de producto de gas, presentado según Solicitud de aprobación
-No........................... de fecha.........................
+Se certifica el siguiente tipo de producto de gas, presentado según Solicitud de aprobación No........................... de fecha.........................
 1.- IDENTIFICACION GENERAL DEL PRODUCTO:
 1.1 DENOMINACION:
 1.2 MARCA:
@@ -264,7 +276,8 @@ ANEXO C
 SOLICITUD DE CERTIFICACION DE PRODUCTOS DE GAS
 (Nombre legal completo del laboratorio o entidad de certificación)
 Autorizado por la Superintendencia de Electricidad y Combustibles, según Resolución No................... de fecha..........................
-SOLICITUD Nº FECHA:
+SOLICITUD Nº
+FECHA:
 Por la presente solicito certificado:
 - De aprobación de fabricación (Marque lo que corresponda)
 - De aprobación por lotes.....
