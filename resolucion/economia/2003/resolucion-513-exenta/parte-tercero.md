@@ -1,0 +1,1 @@
+Artículo tercero: Las cooperativas que mantuvieren un fondo de revalorización del capital propio acumulado, proveniente de ejercicios anteriores, deberán regularizar dicha situación efectuando la distribución proporcional, en un plazo de 5 días contados desde la publicación de esta resolución.
