@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Comercial y de Cooperación Económica entre el Gobierno de la República de Chile y el Gobierno del Estado Español, suscrito en Madrid, España, el 9 de Marzo de 1977.
