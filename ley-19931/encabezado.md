@@ -1,0 +1,4 @@
+LEY NUM. 19.931
+ESTABLECE BENEFICIOS A CONCESIONARIOS Y OCUPANTES DEL BORDE COSTERO DE LA ISLA ROBINSON CRUSOE DE LA COMUNA DE JUAN FERNANDEZ
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
