@@ -1,0 +1,1 @@
+1° La internación de frutas seca, desecada y/o deshidratada sólo se autorizará cuando la partida venga amparada por un Certificado Fotosanitario Oficial del país de origen, en la cual se consigne que la partida viene fumigada desde el país de procedencia, indicando expresamente el producto utilizado, dosis, temperatura y tiempo de exposición.
