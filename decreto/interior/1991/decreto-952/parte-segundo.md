@@ -1,0 +1,1 @@
+Artículo segundo: La autorización antes conferida faculta al Alcalde individualizado, para que finalizada la jornada diaria de trabajo, de Lunes a Viernes y en días Sábados, Domingos y festivos pueda guardarlo en su domicilio particular.
