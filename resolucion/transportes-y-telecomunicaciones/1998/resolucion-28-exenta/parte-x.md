@@ -1,0 +1,3 @@
+1.- Adiciónase los vistos de la resolución exenta Nº1 del 31.01.98 de la siguiente manera:
+"Vistos además la resolución Nº596 del 28.01.98 del Director Nacional de Aduanas, el reservado Nº03 de 27.01.98 del Gerente General de la Empresa Portuaria de Chile y el ordinario Nº10 del 29.01.98 del Gerente General de la Empresa Portuaria de Chile." Que se intercalan entre la palabra República, seguida por una coma y la frase, dicto la siguiente resolución.
+2.- Elimínase de los vistos de la resolución exenta Nº1 del 31.01.98, la frase: "la resolución Nº142 del 21.10.93 T.R.C. el 26.10.93, que delega facultades en materias de Operaciones".
