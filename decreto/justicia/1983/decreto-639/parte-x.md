@@ -1,0 +1,1 @@
+Renuévase por un período de tres años a contar desde la extinción de su mandato que fuera renovado por Decreto de Justicia N° 859 , de 25 de Junio de 1980, la designación de don Juan Antonio Coloma Correa como integrante del Consejo de Estado en representación de la juventud, cuyo primer nombramiento se efectuó por Decreto de Justicia N° 915 , de 29 de Julio de 1977.
