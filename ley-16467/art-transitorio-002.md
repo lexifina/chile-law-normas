@@ -1,0 +1,1 @@
+Artículo 2°- Las contribuciones del segundo semestre de 1965, de los bienes raíces ubicados en la zona del sismo indicada en el artículo 1° transitorio de la ley N° 16.282, se podrán cancelar sin intereses ni sanciones, hasta el 28 de Febrero de 1966.
