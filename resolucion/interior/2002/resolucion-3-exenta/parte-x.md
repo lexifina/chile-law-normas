@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 126, del 7 de marzo 2001, de esta Intendencia Regional, en el sentido de dejar establecido que se autoriza suspender la Rifa del Rotary Club Chillán, por única vez, fijando nueva fecha para el día jueves 31 de enero de 2002.
