@@ -1,0 +1,3 @@
+Artículo Cuadragésimo Sexto: La Corporación podrá disolverse voluntariamente por acuerdo de una Asamblea General Extraordinaria adoptada por los dos tercios de los socios activos presentes, con las mismas formalidades establecidas en el Artículo Cuadragésimo Quinto.
+Será también causal de disolución de la Corporación si el número de sus socios activos disminuyere del número de miembros necesarios para constituir los diversos órganos que se comprenden en ella.
+Aprobada por el Supremo Gobierno la disolución voluntaria o decretada la disolución forzada de la Corporación, sus bienes pasarán a la Institución, sin fin de lucro, con personalidad jurídica vigente denominada "___________________________".

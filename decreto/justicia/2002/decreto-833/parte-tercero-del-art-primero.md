@@ -1,0 +1,1 @@
+Artículo Tercero: La Corporación no persigue ni se propone fines sindicales o de lucro, ni de aquellos de las entidades que deban regirse por un estatuto legal propio. Estará prohibida toda acción de carácter político partidista.
