@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia V Región y Gobernación Provincial de Quillota, publíquese en el Diario Oficial de la República, transcríbase a quienes corresponda.- José Antonio Rebolar Rivas, Alcalde.- Roberto Barrios Valdés, Secretario Municipal.
