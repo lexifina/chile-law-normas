@@ -1,0 +1,1 @@
+Artículo único. Agrégase en el artículo 44 del Código Orgánico de Tribunales, a continuación de las palabras "Villa Alemana", la frase "y el de Casablanca, que comprenderá también la comuna de Algarrobo".
