@@ -1,0 +1,4 @@
+1°- Los niveles de tarifas máximas fijadas para los servicios de buses y autobuses de locomoción colectiva particular. Municipal y de 1a Empresa de Transportes Colectivos del Estado por el decreto supremo número 196/79, de la Subsecretaría de Transportes, serán los siguientes:
+2°- Los niveles de tarifas máximas fijadas para los servicios de taxibuses de locomoción colectiva particular por el decreto supremo N° 196/79. de la Subsecretaría de Transportes, serán los siguientes:
+3°- El valor que la Casa de Moneda cobrará por cada 100 boletos tipo talonario será de $ 36.60 (incluido IVA ).
+4°- Las disposiciones del decreto supremo N° 270/80, de la Subsecretaría de Transportes del Ministerio de Transportes y Telecomunicaciones, dictado el 26 de Septiembre de 1980, continuarán vigentes en todo lo que no sean incompatibles con las del presente decreto supremo.
