@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Los responsables de los registros o bancos de datos personales que comuniquen información sobre las obligaciones a que se refiere el artículo 17 de la ley Nº 19.628 eliminarán todos los datos relacionados con créditos concedidos por el Instituto Nacional de Desarrollo Agropecuario a sus usuarios.
