@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION DE REGLAMENTO DE VALIJA COMERCIAL
+Núm. 1.420 exenta.- Santiago, 9 de diciembre de 1998.- Vistos y considerando: El DFL Nº 10, de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de modificar el Reglamento de Valija Comercial aprobado por resolución exenta Nº 1.376, de 1992, de la Empresa de Correos de Chile; el Acuerdo Nº 129/98 del H. Directorio de esta Empresa, adoptado en la sesión Vigésima Segunda Extraordinaria, de 11 de noviembre de 1998; la resolución Nº 520, de 1996, de la Contraloría General de la República; y, en uso de las facultades que me confiere la resolución Nº 233, de 1994, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
