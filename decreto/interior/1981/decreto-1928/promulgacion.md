@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.- Sergio de Castro Spikula, Ministro de Hacienda.- Alfonso Serrano Spoerer, Ministro del Trabajo y Previsión Social subrogante.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, General de Brigada Aérea (J), Ministro Subsecretario del Interior.

@@ -1,0 +1,1 @@
+Artículo tercero: La Comisión especial estará facultada para solicitar tanto del peticionario como de entidades u organismos estatales o particulares los antecedentes o informes que estime convenientes para el mejor desempeño de sus funciones, en especial, aquellos tendientes a formarse un buen juicio sobre la procedencia y méritos de la gracia que se solicita.
