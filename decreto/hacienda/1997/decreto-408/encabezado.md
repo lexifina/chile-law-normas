@@ -1,0 +1,4 @@
+REEMPLAZA INTEGRANTES QUE INDICA EN TRIBUNALES ESPECIALES DE ALZADA DE LOS BIENES RAICES DE LA PRIMERA Y SEGUNDA SERIE, DE PUNTA ARENAS
+Núm. 408.- Santiago, 22 de abril de 1997.- Vistos: Lo dispuesto en el artículo 121 del Código Tributario; el oficio Nº 541, de 1º de abril de 1997, de la Ilustrísima Corte de Apelaciones de Punta Arenas que remite al Servicio de Impuestos Internos el Acuerdo de Pleno Nº 04-97, de 4 de enero de 1997, y
+Considerando: Que de acuerdo a los antecedentes citados en los vistos del presente Decreto Supremo, se hace necesario reemplazar los Sres. Ministros designados como Presidentes, titulares y suplentes, de los Tribunales Especiales de Alzada de los Bienes Raíces de la Primera y de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Punta Arenas,
+D e c r e t o:
