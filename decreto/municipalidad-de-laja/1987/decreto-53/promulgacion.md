@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional. Gobernación Provincial, transcríbase a los departamentos Municipales y Archívese.- Pedro Veloso Zambrano, Alcalde S.- Leslie Smith Clavería, Secretaria Municipal I.
