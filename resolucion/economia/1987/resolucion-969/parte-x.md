@@ -1,0 +1,5 @@
+Por resolución No. 969 de 20 de Agosto de 1987 de esta Subsecretaría de Pesca del Ministe: río de Economía, Fomento y Reconstrucción, se autoriza a don Krunoslav Iván Papic García, R.U.T. No. 7.439.523-6, domiciliado en la Comuna de Valdivia, calle Pedro Aguirre Cerda No. 2280, Casa No. 47, para instalar y operar un establecimiento de algas Gracilaria, en un sector de la Ensenada de San Juan, Comuna de Corral, Provincia de Valdivia, X Región, en un área de 92.000 m2. de fondo de mar, cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el SERNAP con el No. Ordinal 563:
+Vértice A. Lat. 39° 55' 28,00" S. Long. 73° 22' 47,00" W.;
+Vértice B. Lat. 39° 55' 25,01" S. Long. 73° 22' 39,05" W.;
+Vértice C. Lat. 39° 55' 38,00" S. Long. 73° 22' 30,08" W.;
+Vértice D. Lat. 39° 55' 40,09" S. Long 73° 22' 37,09" W. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
