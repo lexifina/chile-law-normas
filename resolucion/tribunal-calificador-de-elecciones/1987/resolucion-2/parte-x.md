@@ -1,0 +1,1 @@
+Nómbrase a contar desde el 28 de Agosto del presente año a doña Lily Carmen Gloria Valladares Moyano, para que sirva el cargo DO. Primero del Tribunal Calificador de Elecciones, con las remuneraciones asignadas al grado 9° Jefatura de la Escala Unica de Sueldos de la Administración Pública.
