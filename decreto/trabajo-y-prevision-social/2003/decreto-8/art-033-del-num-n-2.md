@@ -1,0 +1,1 @@
+Artículo 33.- Corresponderá al Banco Central de Chile determinar los requisitos que deberán cumplir las instituciones extranjeras encargadas de custodiar los títulos representativos de inversiones de la letra k) del artículo 45 del D.L. 3.500, que sean susceptibles de ser adquiridos con recursos de los Fondos de Pensiones.
