@@ -1,0 +1,1 @@
+Apruébase mantener la Tarifa del Servicio de Aseo Domiciliario vigente durante el año 1998, la cual asciende a la cantidad de $23.884 (veintitrés mil ochocientos ochenta y cuatro pesos) anuales, para el año 1999.
