@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que pague la deuda hipotecaria de quince mil pesos contraida por la Municipalidad de la Victoria a favor del Banco Agrícola, en 22 de enero de 1902.
