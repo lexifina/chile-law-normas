@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y públiquese.- Por orden del Presidente de la República, Rabindranath Quinteros Lara, Intendente Regional, X Región "Los Lagos".- Marcia Yurgens Raimann, Intendencia Regional.
