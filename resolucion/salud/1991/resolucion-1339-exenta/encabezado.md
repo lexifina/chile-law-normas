@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION EXENTA N° 42, DE 1985, QUE DETERMINA FORMATO DE RECETA CHEQUE Y OTROS
+Núm. 1.339 exenta.- Santiago, 27 de Septiembre de 1991.- Visto: lo dispuesto en los artículos 23 de los decretos supremos N°s. 404 y 405 ambos de 1983 y del Ministerio de Salud, que aprobaron respectivamente los Reglamentos de Estupefacientes y de Productos Psicotrópicos, modificados por los decretos supremos N°s. 364 y 365, de 1984, también del Ministerio de Salud; lo establecido en la resolución N° 1.050 de 1980, de la Contraloría General de la República y teniendo presente las facultades que me confiere el decreto ley N° 2.763 de 1979,
+dicto la siguiente Resolución:
