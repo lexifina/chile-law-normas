@@ -1,0 +1,10 @@
+REFUNDE MEDIDAS SANITARIAS PARA EL CONTROL DE LA HIDATIDOSIS Y LA EQUINOCOCOSIS, EN LA REGION DE AYSEN
+(Resolución)
+Núm. 91 exenta.- Coyhaique, 18 de marzo de 1998.- Vistos: Lo señalado en el decreto supremo Nº 299, de 9 de octubre de 1979, que declara en todo el territorio nacional a la Hidatidosis como enfermedad infecto-contagiosa; lo indicado en las resoluciones Nº 95, de 24 de agosto de 1982;
+Nº 111, de 9 de septiembre de 1983 y Nº 218, de 17 de diciembre de 1987, todas de esta Dirección Regional del S.A.G.; lo dispuesto en los artículos 2º, 3º letras a) y d), 4º, 5º y 8º inciso 3º de la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero de 7 de enero de 1989 y sus modificaciones; lo indicado en los artículos 8º, 9º y 14º del decreto con fuerza de ley R.R.A. Nº 16 de 1963 y sus modificaciones, que fija el texto de las disposiciones legales sobre salud y protección animal; la resolución Nº 520, de 15 de octubre de 1996 de la Contraloría General de la República, que fijó el texto refundido y actualizado de la resolución de igual procedencia Nº 55, de 24 de enero de 1992; y la resolución Nº 388 de 15 de diciembre de 1995 del Director Nacional del Servicio, que me designó Director Regional Subrogante del Servicio Agrícola y Ganadero en la Región de Aysén.
+Considerando:
+1. Que desde 1982 el Servicio Agrícola y Ganadero, lleva a efecto acciones de Control de la Hidatidosis-Equinococosis en la Región de Aysén, con el cofinanciamiento del Gobierno Regional.
+2. Que las citadas acciones deben ser respaldadas jurídicamente en lo relativo a medidas sanitarias obligatorias por parte de los propietarios y tenedores de especies animales de importancia en la epidemiología de la Hidatidosis y Equinococosis.
+3. Que es necesario perfeccionar la flexibilidad y utilidad de la legislación que debe amparar las acciones de control del Servicio en el caso de la Hidatidosis y Equinococosis.
+4. Que corresponde al Servicio fiscalizar el cumplimiento de la legislación y sancionar a los infractores de las disposiciones vigentes,
+R e s u e l v o:
