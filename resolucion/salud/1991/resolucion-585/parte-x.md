@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. Isidoro Horwitz Campos, RUN 3.318.326-7, Director del Servicio de Salud Metropolitano Norte, como Secretario Regional Ministerial de Salud Metropolitano, en segundo orden de subrogancia, a contar del 17 de Diciembre de 1990, en ausencia o impedimento del titular o del primer subrogante.
+2.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de esta resolución.
