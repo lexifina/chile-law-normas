@@ -1,0 +1,3 @@
+1.- Pónese término a contar del 26 de abril de 2000, a la subrogancia establecida a través del decreto N°379 de 1992, del Ministerio de Salud.
+2.- Desígnase a contar del 26 de abril de 2000, al Dr. Jorge Flies Añon, RUN 10.818.357-8, Director del Servicio de Salud Magallanes, grado 2° EUS., titular, como Secretario Regional Ministerial de Salud de la XII Región, en calidad de subrogante, en ausencia o impedimento de la titular.
+3.- Declárase que el Secretario Regional Ministerial de Salud Subrogante, asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
