@@ -1,0 +1,3 @@
+FIJA TARIFAS POR ANALISIS DE LABORATORIO DEL SERVICIO AGRICOLA Y GANADERO EN PRODUCTOS BIOLOGICOS Santiago, 23 de Septiembre de 1992.- Hoy se decretó lo que sigue:
+Núm. 46 exento.- Visto: lo dispuesto en los artículos 7° de la Ley N° 18.196 y 7°, letra ñ) de la Ley N°18.755; artículo 6° del DFL. N°294, de 1960, del Ministerio de Agricultura, lo propuesto por el Servicio Agrícola y Ganadero en su oficio N°4.063, de 1993: el Oficio N°27 de 1991, de la División de Administración y Finanzas de esa Institución; el decreto N°1.407, de 1991, del Ministerio del Interior; el artículo 32°, N°8 de la Constitución Política de la República y los demás antecedentes del caso.
+Decreto:
