@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO Las mercaderías actualmente depositadas en los Almacenes de la Aduana de Valparaiso i cuya descarga haya sido costeada por sus dueños, pagarán por su despacho la mitad de la tarifa que fije el Presidente de la República, con arreglo a lo dispuesto en el artículo 2.°
