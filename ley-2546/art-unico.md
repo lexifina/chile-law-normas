@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Isabel Walch, viuda del capitan de fragata de la Armada Nacional don Domingo Salamanca, derecho a percibir la pension de montepío militar correspondiente al empleo de capitan de navío, en vez de la que actualmente disfruta.
