@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo de Cooperación Comercial y Financiera entre el Gobierno de la República de Chile y el Gobierno del Reino de España, suscrito en Santiago, Chile, el 7 de Junio de 1977.
