@@ -5,8 +5,7 @@ b) El Ministerio de Salud, por medio del Jefe de la División de Salud Ambiental
 c) El Ministerio de Minería, por medio del Jefe de la Unidad Ambiental del Ministerio de Minería, dependiente del Subsecretario de este Ministerio;
 d) La Comisión Chilena del Cobre, por medio de su Vicepresidente Ejecutivo, quien la presidirá, y de dos funcionarios de la misma institución que éste designe;
 e) La Comisión Nacional del Medio Ambiente (Conama), por medio de su Director Ejecutivo o por quien éste designe en su reemplazo;
-f) La Corporación Nacional del Cobre de Chile (Codelco-
-Chile), por medio de su Gerente de Medio Ambiente y el Gerente de Desarrollo Comercial;
+f) La Corporación Nacional del Cobre de Chile (Codelco-Chile), por medio de su Gerente de Medio Ambiente y el Gerente de Desarrollo Comercial;
 g) El Centro de Investigación Minera y Metalúrgica (CIMM), por medio de su Director Ejecutivo o su representante;
 h) El Instituto de Nutrición y Tecnología de los Alimentos (INTA) de la Universidad de Chile, por medio de su Director o su representante;
 i) El Centro Chileno de Promoción del Cobre (Procobre), por medio de su Director Ejecutivo;
@@ -16,7 +15,8 @@ k) Por tres miembros destacados de la comunidad académica, empresarial o de Gob
 a) Asesorar en la presentación y negociación de la solicitud de revisión de la referida Guía de la Organización Mundial de la Salud, en lo referente al contenido de cobre en el agua potable, con los ministerios y servicios del Estado e instituciones de derecho público o privado.
 b) Preparación de una estrategia general, un programa de trabajo a mediano plazo y un presupuesto general en cumplimiento de los objetivos señalados;
 c) Estar informada y hacer proposiciones para otras acciones que, en organismos internacionales y a nivel bilateral, deban conducirse, sobre los posibles efectos en la salud por la presencia del cobre en el agua potable y otros elementos, debido a las implicaciones que de ellas se deriven en las negociaciones con la Organización Mundial de la Salud;
-d) Preparar sugerencias relacionadas con la forma de operación e integración de los grupos de expertos de la Organización Mundial de la Salud, criterios y bases de información que lo alimentan, y e) Proponer estudios y/o asistir a visitas, seminarios y/o talleres sobre el tema, a nivel nacional e internacional, y utilizar la información que resulte de éstos.
+d) Preparar sugerencias relacionadas con la forma de operación e integración de los grupos de expertos de la Organización Mundial de la Salud, criterios y bases de información que lo alimentan, y
+e) Proponer estudios y/o asistir a visitas, seminarios y/o talleres sobre el tema, a nivel nacional e internacional, y utilizar la información que resulte de éstos.
 f) Constituirá, también, función específica de la Comisión Técnica Asesora asesorar al Gobierno de Chile en las negociaciones en que participe, especialmente, respecto del agua en su relación con la salud y el medio ambiente (de carácter ecotoxicológico) que fortalezcan estratégicamente o limiten potencialmente los usos del cobre, aportando para ello antecedentes técnicos y científicos.
 4.- Los diferentes ministerios y servicios del Estado, embajadas y representaciones en el exterior, municipalidades y organismos descentralizados, prestarán su colaboración a las funciones de la Comisión que por el presente decreto se crea.
 5.- Radícase la Secretaría Ejecutiva de la Comisión Técnica Asesora que por el presente decreto se crea, en la Comisión Chilena del Cobre.
