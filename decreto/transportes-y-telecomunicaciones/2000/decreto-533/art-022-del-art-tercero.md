@@ -1,0 +1,3 @@
+Artículo 22º: Cuando el reclamo tenga por objeto la impugnación de una o más llamadas telefónicas contenidas en la cuenta única telefónica y siempre que se pague el saldo no impugnado, no procederá el corte del servicio, sin perjuicio de lo que en definitiva se resuelva.
+El pago del saldo no impugnado no se considerará como un pago parcial para los efectos del inciso 1º del artículo 53º del decreto supremo Nº425 de 1996, del Ministerio de Transportes y Telecomunicaciones, Reglamento del Servicio Público Telefónico.
+En caso que el reclamo no se haya interpuesto directamente ante la compañía telefónica, para los efectos de pagar el saldo no impugnado, el reclamante deberá acreditar su interposición a través del comprobante escrito respectivo.
