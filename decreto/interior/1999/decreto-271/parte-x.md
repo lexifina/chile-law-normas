@@ -1,0 +1,1 @@
+Entre el 16 y el 17 de febrero de 1999 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República, el Sr. Ministro de Relaciones Exteriores don José Miguel Insulza Salinas.
