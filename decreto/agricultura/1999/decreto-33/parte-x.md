@@ -8,9 +8,7 @@ b) El Director de la Dirección de Promoción de Exportaciones, ProChile;
 c) El Director de la Oficina de Estudios y Políticas Agrarias -Odepa- o el representante que éste designe;
 d) Un representante del Ministerio de Hacienda designado a petición del Subsecretario de Agricultura.
 e) El Jefe del Departamento Gerencia de Alimentos de ProChile y,
-f) Cinco integrantes titulares del Sector Privado
-vinculados al sector agropecuario y sus respectivos
-suplentes, designados por el Ministro de Agricultura.
+f) Ocho integrantes titulares del Sector Privado vinculados al sector agropecuario y sus respectivos suplentes, designados por el Ministro de Agricultura.
 Actuará como Secretario Ejecutivo del Consejo el Jefe del Departamento Gerencia del Fondo Agropecuario, designado por el Director de Promoción de Exportaciones, ProChile.
 Cuando se estimare necesario, el Consejo podrá invitar a funcionarios públicos, expertos, académicos y a personeros del sector privado de reconocida versación en las materias de que se trate.
 3.- El Consejo determinará en su primera sesión la periodicidad en la que deberá reunirse en forma ordinaria. Podrán celebrarse sesiones extraordinarias las veces que sea necesario y a solicitud de a lo menos tres de sus miembros.
