@@ -1,0 +1,2 @@
+1.- Declárase oficial la Exposición Expovalle - Limarí, 1990, organizada por la Asoc. Grem. Minera de Ovalle en conjunto con la Ilustre Municipalidad de Ovalle, que se efectuará entre los días 18 y 22 de mayo en curso, ambas fechas inclusive, en el Estadio W. González, en la ciudad de Ovalle.
+2.- La Exposición a que se refiere este decreto, gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley No. 11.534.
