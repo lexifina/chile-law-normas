@@ -1,0 +1,1 @@
+Reemplázase en el artículo 103, letra d), del Reglamento Complementario del DFL. Nº 1, de 1968 -Estatuto del Personal de las Fuerzas Armadas- aprobado por D/S. Nº 204, de 1969, el guarismo "21" por "18".
