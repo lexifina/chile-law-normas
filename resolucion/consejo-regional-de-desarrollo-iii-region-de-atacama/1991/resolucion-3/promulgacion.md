@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Raúl Barrionuevo Barrionuevo, Intendente Regional y Presidente Comisión.- Luisa López Troncoso, Ministro I Corte de Apelaciones Copiapó.- Hernán Hernández Sánchez, Contralor Regional de Atacama.- Alberto Vidal Gaete. Secretario Comisión.
