@@ -1,0 +1,2 @@
+Artículo 3°.- Mientras se mantengan en vigencia las disposiciones contenidas en el Decreto Ley N° 49, de 1973, no tendrán aplicación las disposiciones contenidas en el Título III del presente Reglamento.
+Durante dicho período, las atribuciones y obligaciones que otorga el presente Reglamento a la Comisión Administrativa, serán ejercidas por el Superintendente de Electricidad y Combustibles, quien podrá delegar estas funciones, conforme a las disposiciones legalas en vigencia.
