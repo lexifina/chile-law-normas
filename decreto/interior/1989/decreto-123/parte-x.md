@@ -1,0 +1,1 @@
+Artículo único.- Designase, como miembro del Consejo Económico y Social, a contar del 01 de enero de 1989 y hasta el 30 de abril del mismo año, a don Ignacio Juan Pérez Walker, en reemplazo de don Arturo Venegas Palacios.
