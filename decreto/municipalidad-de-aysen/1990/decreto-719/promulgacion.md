@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial comuníquese a Intendencia Regional, Gobernación Provincial, Departamentos Municipales y Juzgado de Policía Local.- René D. Guerrero Aguirre, Alcalde.- Selim A. Muñoz Arias, Secretario Municipal.
