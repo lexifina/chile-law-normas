@@ -1,0 +1,5 @@
+Modifícase la Ordenanza de Aseo de la Comuna de La Reina, contenida en el Decreto Alcaldicio Nº530, de 25 de Agosto de 1986, de la siguiente manera:
+a) Reemplázanse en el artículo 1º, a continuación del punto seguido, las palabras "aguas servidas" por "aguas de riego, servidas o de cualquier naturaleza";
+b) Intercálase en el artículo 3º inciso tercero, a continuación de la palabra "Acueducto", la frase "sean asociaciones de canalistas u otras personas".
+c) Reemplázase en el artículo 3º el inciso cuarto por el siguiente: EI cumplimiento de estas obligaciones y de las instrucciones que haya impartido la Dirección General de Aguas del Ministerio de Obras Públicas será de responsabilidad de dueño u ocupante a cualquier título del predio desde donde escurre el agua. Cuando el escurrimiento se origine en los cauces u obras de arte ubicadas en bienes nacionales de uso público, la responsabilidad será del dueño del acueducto, sea éste la asociación de canalistas respectiva u otra persona".
+d) Reemplázase en el artículo 3°, inciso final, el guarismo "31" por "27".
