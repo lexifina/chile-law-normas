@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde 01 de Septiembre de 1989, la renuncia voluntaria presentada por D. Carlos Francisco Nicolás Galeb (RUT No. 7.967.711-6), Ingeniero Civil Industrial, al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la IIIa. Región, grado 5° eus., del Escalafón Directivos de Secretarios Regionales Ministeriales de Economía, dispuesto por Decreto No. 238 de 1987.
+Déjase constancia que el Sr. Nicolás G., no se encuentra sometido a sumario administrativo ni a investigación sumaria en trámite.
