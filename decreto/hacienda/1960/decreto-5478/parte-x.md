@@ -1,0 +1,1 @@
+Prorrógase, hasta el 30 de Junio de 1960, el plazo para el pago de la contribución a los bienes raíces en las comunas del departamento de Parral, con motivo del sismo ocurrido en los días 21 y 22 del mes de Mayo en curso.
