@@ -1,0 +1,1 @@
+Artículo tercero: Los fondos necesarios para financiar los beneficios otorgados por el presente decreto, como, también los concedidos por los artículos 24° y 25° del decreto supremo N° 1.500, de 1980, de Interior, se imputarán al ítem respectivo de la partida Tesoro Público y los administrará el Ministerio del Interior, a través del "Programa Beca Presidente de la República".
