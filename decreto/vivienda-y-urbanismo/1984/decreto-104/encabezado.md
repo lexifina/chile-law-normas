@@ -1,1 +1,5 @@
-(sin texto)
+MINISTERIO DE LA VIVIENDA Y URBANISMO DECRETO N° 104, DE 25 DE JUNIO DE 1984 REGLAMENTA SISTEMA DE REGULARIZACION Y REPROGRAMACION DE DEUDAS QUE INDICA Y DE SUBVENCIONES QUE SEÑALA
+(Publicado en el "Diario Oficial" N° 31.910, de 30 de junio de 1984)
+NUM. 104.- Santiago, 25 de junio de 1984.- Visto: El decreto ley 539, de 1974, y en especial lo dispuesto en su artículo 17°; el decreto ley 1.506, de 1976; el decreto ley 1.305, de 1976; el decreto supremo 355 (V. Y U.), de 1976; el artículo 16° bis del decreto supremo 268 (V.y U.), de 1975, agregado por decreto supremo 578 (V. y U.), de 1978; el artículo 1° de la ley 14.140, reemplazado por la ley 17.227; la ley 18.092, y en especial su Título II; el artículo 21° inciso 4° de la ley 16.391, y las facultades que me confiere el N° 8 del artículo 32° de la Constitución Política de la República de Chile,
+DECRETO:
+Apruébase el siguiente reglamento del sistema de regularización y reprogramación de deudas y del sistema de subvenciones, que aplicarán los Servicios de Vivienda y Urbanización:
