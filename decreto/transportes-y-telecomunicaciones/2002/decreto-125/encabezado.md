@@ -1,0 +1,17 @@
+MODIFICA CONCESION DE RADIODIFUSION SONORA EN FRECUENCIA MODULADA A IBEROAMERICAN RADIO HOLDINGS UNO CHILE S.A.
+Santiago, 13 de marzo de 2002.- Con esta fecha se ha decretado lo que sigue:
+Núm. 125.- Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones;
+b) La ley Nº 18.168, de 1982, Ley General de Telecomunicaciones, en adelante la ley;
+c) El número 1º del artículo 3º del párrafo III de la resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520 de 1996, ambas de la Contraloría General de la República;
+d) El decreto supremo Nº 126 de 01.04.1997, del Ministerio de Transportes y Telecomunicaciones que aprobó el Reglamento de Radiodifusión Sonora; y,
+e) El decreto supremo Nº 631 de 15.11.2000, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+Considerando:
+a) La solicitud de autorización previa para transferir la concesión, otorgada mediante el decreto supremo indicado en la letra e) de los Vistos, Ingreso Subtel Nº 15.701 de 27.03.2001, rectificada por la solicitud Ingreso Subtel Nº 20.416 de 30.05.2001;
+b) La resolución exenta Nº 1.620 de 07.12.2001, de la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría, que autorizó previamente la transferencia de la concesión;
+c) La escritura pública de fecha 29.01.2002, celebrada ante don Mario Farren Cornejo, Notario Público Titular de Santiago, que da cuenta material de la transferencia de la concesión, así como de la inserción en la misma de la resolución que dispuso la autorización previa a que se refiere el inciso tercero del artículo 21º de la ley;
+d) La solicitud de modificación, por cambio de titular, de la concesión objeto de la transferencia, Ingreso Subtel Nº 12.600 de 01.02.2002;
+e) Que los representantes de la Persona Jurídica adquirente son chilenos y no se encuentren sometidos a proceso o condenados por delito que merezca pena aflictiva;
+f) El ordinario Nº 34.594 de 13.09.2001, de la Subsecretaría, por cuyo intermedio se solicitó informe previo a la Comisión Preventiva Central, de conformidad a lo dispuesto en el artículo 38º de la ley Nº 19.733 de 2001;
+g) Que, la Comisión Preventiva Central, no evacuó el informe indicado en la letra anterior dentro del plazo dispuesto en el artículo ya citado, encontrándose éste vencido; y en uso de mis atribuciones,
+D e c r e t o:
