@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente Decreto a los Departamentos Municipales, Tesorería Municipal, Juzgado de Policía Local; publíquese en el Diario Oficial los primeros días de enero de 1995, hecho archívese.- Omar Raúl Bello Canario, Alcalde.- James Patricio Aravena San Martín, Secretario Municipal.
