@@ -1,0 +1,4 @@
+DISTRIBUYE RECURSOS ASIGNADOS POR RESOLUCION Nº 1.349 EXENTA, DE 1997
+Puerto Montt, 27 de junio de 1997.- Con esta fecha se ha dictado la siguiente:
+Núm. 353 exenta.- Vistos: a) El D.S. Nº 167 (V. y U.) de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la atención del Sector Rural; la Resolución Exenta Nº 1.349 de 7 de marzo de 1997 del Minvu; la Resolución Exenta Nº 1.507, de fecha 23 de mayo de 1996, publicada en el Diario Oficial de 27 de mayo de 1996 y Resolución Exenta Nº 1.350, de 7 de mayo de 1997, publicada en el Diario Oficial de 12 de mayo de 1997, ambas del Señor Ministro de Vivienda y Urbanismo y el D.S. Nº 65 (V. y U.) del 28 de marzo de 1994 que nombra al infrascrito Secretario Regional Ministerial para la X Región, dicto la siguiente:
+R e s o l u c i ó n:
