@@ -1,0 +1,2 @@
+1º.- Declárase la caducidad de la resolución Nº 348, de 23 de Octubre de 1981, de la Subsecretaría de Pesca, que autorizó a don Luis Lagos Flores, RUN 8.528.758-3, domiciliado en el sector Las Coloradas, Río Tornagaleones, provincia de Valdivia, para instalar y operar un establecimiento de cultivo de chorito y choro en un área del río Tornagaleones, por haber incurrido en la causal establecido en el artículo 7º del decreto de Economía Nº 175, de 1980.
+2º.- Transcríbase copia de la presente resolución a la Subsecretaría de Marina del Ministerio de Defensa Nacional.
