@@ -1,0 +1,4 @@
+DEJA SIN EFECTO DESIGNACION DEL CORONEL DE CARABINEROS SEÑOR JORGE EDUARDO YAÑEZ VILLEGAS COMO MIEMBRO DE LA TERCERA COMISION LEGISLATIVA
+Núm. 80 Ex.- Santiago, 04 de Marzo de 1986.- Visto: Lo dispuesto en los artículos 5°, 7° y 12 de la ley No.
+17.983, de 28 de marzo de 1981,
+Resuelvo:
