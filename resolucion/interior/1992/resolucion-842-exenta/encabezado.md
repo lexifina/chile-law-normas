@@ -1,0 +1,2 @@
+AUTORIZA RIFA A BENEFICIO DE LA CORPORACION DE FOOT-BALL PROFESIONAL "CLUB DEPORTES CONCEPCION" Núm. 842 exenta.- Concepción, 11 de Noviembre de 1992.- Visto: Lo dispuesto en el Decreto N° 955 del Ministerio del Interior, publicado en el Diario Oficial de 24.06.74; modificado por el Decreto N° 1.309 del Ministerio del Interior, publicado en el Diario Oficial del 23.09.74; el Decreto N° 969 del Ministerio del Interior, publicado en el Diario Oficial de 15.12.75 y solicitud de 28.10.92 del Sr. Presidente del Club de Deportes Concepción.
+Resuelvo:
