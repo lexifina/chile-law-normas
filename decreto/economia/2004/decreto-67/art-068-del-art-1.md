@@ -1,0 +1,3 @@
+Artículo 68: Toda empresa deberá llevar un registro con todas las interrupciones de suministro a sus clientes o consumidores, independientemente de la causa que las origine. Para cada interrupción se deberá consignar su fecha, duración, número de consumidores afectados, área afectada y la causa de la interrupción.
+Este registro estará permanentemente a disposición de la Superintendencia, la que podrá solicitar en cualquier momento la información e instruir la investigación que estime conveniente.
+La Superintendencia elaborará anualmente un informe público con información estadística comparativa de interrupciones de cada empresa, utilizando los datos de los registros señalados.

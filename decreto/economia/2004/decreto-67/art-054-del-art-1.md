@@ -1,0 +1,2 @@
+Artículo 54: El valor de la factura o boleta se expresará en pesos enteros, redondeándolo al número entero superior cuando la fracción de peso exceda de 50 centavos y al número entero inferior cuando la fracción sea igual o inferior a 50 centavos.
+La empresa podrá efectuar en cada factura o boleta un ajuste por sencillo al múltiplo de 10, 50 ó 100 pesos más cercano, superior o inferior. Sin embargo, en cada período siguiente de facturación deberá incluir expresamente el saldo correspondiente a la facturación anterior dentro del valor total a pagar.

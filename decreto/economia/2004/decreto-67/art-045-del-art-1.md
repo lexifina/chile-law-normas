@@ -1,0 +1,2 @@
+Artículo 45: Los consumidores deberán dar facilidades y acceso para que se pueda hacer la lectura de los medidores en cualquier día hábil del mes entre las 8:00 y 20:00 horas, salvo casos calificados en que la lectura de los medidores se realizará de acuerdo al día y horario convenido por escrito con el consumidor. En casos calificados, la Superintendencia podrá autorizar otros horarios respecto de consumidores determinados.
+El consumidor o cliente no podrá encerrar los medidores ni ocultarlos en cualquier forma que impida o dificulte su acceso o lectura.
