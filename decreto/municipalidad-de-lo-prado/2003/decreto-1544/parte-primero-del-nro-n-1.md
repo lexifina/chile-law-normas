@@ -1,0 +1,1 @@
+PRIMERO: El presente reglamento regirá a las comunidades de comodatarios a quienes el municipio les haya entregado un inmueble sea de propiedad municipal o bien nacional de uso público en comodato; comodato precario o simple precario.
