@@ -1,4 +1,5 @@
-ESTABLECE MEDIDA SANITARIA PARA CONTROL DE BRUCELOSIS BOVINA
+ESTABLECE MEDIDA SANITARIA PARA CONTROL DE
+BRUCELOSIS BOVINA
 (Resolución)
 Núm. 3.114 exenta.- Santiago, 29 de septiembre de 1998.- Visto: el D.F.L. RRA Nº16, de 1963 sobre Sanidad Animal; la ley Nº 18.755, orgánica del Servicio Agrícola y Ganadero; el decreto 318, de 1925, y 664, de 1937, que declaran objeto de medidas sanitarias la Brucelosis Bovina (aborto infeccioso); el decreto Nº 56, de 1983, Reglamento de Ferias de Animales y;
 Considerando:
