@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados por el jefe de la estación del Mercado de Santiago, don Amador Ramírez, se le concede, por gracia, derecho de jubilar con arreglo a la lei de 20 de agosto de 1857, tomando por base el setenta i cinco por ciento del sueldo de que disfruta.
