@@ -1,0 +1,1 @@
+4.- Se deja constancia que mediante la presente resolución se deroga expresamente el Decreto Supremo Nº 3374 de Interior del 22 de Julio de 1936, que fijó su actual Plano del Límite Urbano de la localidad de Corral.
