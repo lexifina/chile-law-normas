@@ -1,0 +1,1 @@
+Artículo único: Desígnase como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción de la Región de Antofagasta Subrogante al Secretario Regional Ministerial de Minería de la misma región, don Antonio Sánchez Espinoza, el cual asumirá dicho cargo cada vez que no esté desempeñado efectivamente por el titular o suplente.
