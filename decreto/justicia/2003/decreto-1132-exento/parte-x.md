@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Corporación Educacional Colegios Concepción - Ñuble", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 329, de fecha 10 de julio de 2003, ante el Notario Público de Chillán, don Sergio Condeza Neuber.
