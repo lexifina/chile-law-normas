@@ -1,0 +1,1 @@
+Art. 2.° "Las respectivas valuaciones i reparticion de este impuesto se harán por comisionados especiales que el Presidente de la República nombrará para cada departamento, proporcionando el número de empleados necesarios a la estension de los lugares i a la complicacion de operaciones que se les cometieren."
