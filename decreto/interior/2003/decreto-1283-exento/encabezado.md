@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN LOS TERMINOS QUE SEÑALA
+Santiago, 7 de agosto de 2003.- Hoy se decretó lo que sigue:
+Núm. 1.283 exento.- Visto: El oficio ordinario Nº 1.061, de fecha 25 de julio de 2003 de Sr. Intendente II Región; lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, y sus modificaciones; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en la letra e) del oficio Nº A 0779, de 5 de diciembre, del Ministro del Interior; en el Nº 5 del oficio circular Nº 26, de 15 de abril de 2003, del Ministro de Hacienda e Interior y en la resolución Nº520, de 1996, que fijó el texto refundido de la resolución Nº55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que para el mejor cumplimiento de las funciones propias, inherentes al quehacer Gobierno Regional de Antofagasta y atendidas razones relativas al desempeño de dichas funciones, en especial en apoyo de los diversos organismos y entidades que concurren a esa provincia en el desempeño de diversos cometidos de su competencia,
+D e c r e t o:
