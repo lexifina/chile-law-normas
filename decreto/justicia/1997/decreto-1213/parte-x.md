@@ -1,0 +1,2 @@
+denominada "Corporación de Bienestar de los Trabajadores del Banco Sud Americano", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de febrero de 1994, 3 de abril de 1995 y 30 de septiembre de 1997, otorgadas en las Notarías Públicas de Santiago, de don Enrique Morgan Torres, de don Fernando Opazo Larraín y de don Juan Ricardo San Martín Urrejola, respectivamente.
