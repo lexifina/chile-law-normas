@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante, por 03 días, del 7 y hasta el 9 de noviembre de 1997, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas a don Edmundo Pérez Yoma, Ministro de Defensa Nacional.
