@@ -1,0 +1,2 @@
+1º Determínase para la elección Parlamentaria que se celebrará el Jueves 11 de Diciembre de 1997, el funcionamiento de doscientos setenta y dos Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en la nómina anexa ordenada por Regiones y que forma parte integrante de la presente Resolución.
+2º Corresponderá a las Juntas Electorales señalar los locales en que deberán funcionar los Colegios Escrutadores de sus respectivas jurisdicciones.
