@@ -1,0 +1,3 @@
+CREA LOS ITEM, QUE INDICA, EN EL CONSEJO NACIONAL DE TELEVISION
+Núm. 372.- Santiago, 14 de Mayo de 1976.- Vistos: Lo dispuesto en el decreto ley N° 1, de 11 de Septiembre de 1973; el D.L. N° 1.263, de 21 de Noviembre de 1975; el D.L. N° 1.278, de 28 de Noviembre de 1975, que aprueba el Presupuesto del Sector Público para 1976; el oficio Ord. número 1.546 de 22 de Diciembre de 1975, del Sr. Ministro de Educación, que comunica el Presupuesto del Consejo Nacional de Televisión para 1976; el D.L. N° 1.086, que creó el Fondo de la Televisión Chilena, de 2 de Julio de 1975; el D.L. N° 1.624, de 1975, que da normas sobre modificaciones presupuestarias para el año 1976, y los acuerdos del H. Consejo, de fechas 21 de Enero y 4 de Mayo del año en curso,
+Decreto:
