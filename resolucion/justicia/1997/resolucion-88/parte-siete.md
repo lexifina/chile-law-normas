@@ -1,0 +1,4 @@
+Art. Siete: La propuesta puede ser pública o privada:
+1.- Propuesta Pública: Es el acto por el cual la administración invita a participar en una licitación, mediante avisos publicados en medios de comunicación escrita de circulación nacional, y en los cuales puede participar cualquier persona natural o jurídica, que se interese y cumpla con los requisitos establecidos, tanto en las Bases Generales como en las bases técnicas o especiales.
+Una de estas publicaciones debe ser hecha en el Diario Oficial.
+2.- Propuesta Privada: Es el procedimiento que consiste en invitar a participar en una licitación a lo menos a tres entidades de derecho privado, personas naturales o jurídicas y/o proveedores, según el caso y de preferencia de los registros de la Subsecretaría, para que hagan sus ofertas de acuerdo tanto a estas bases administrativas como a las especificaciones técnicas.

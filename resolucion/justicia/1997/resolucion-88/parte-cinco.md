@@ -1,0 +1,1 @@
+Art. Cinco: Tanto los procedimientos relativos a las adjudicaciones como a las adquisiciones deberán ceñirse a las disposiciones legales vigentes en materia de toma de razón por parte de la Contraloría General de la República.

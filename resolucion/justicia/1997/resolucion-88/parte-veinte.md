@@ -1,0 +1,1 @@
+Art. Veinte: Toda oferta será mantenida por el tiempo que señalen las bases especiales y por un mínimo de 40 días corridos, contados desde la apertura de la propuesta, salvo que el proponente señale otro, el cual no podrá ser inferior a 15 días hábiles.
