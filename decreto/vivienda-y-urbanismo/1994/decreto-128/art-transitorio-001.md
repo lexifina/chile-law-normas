@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Las modificaciones introducidas por el presente decreto a los decretos supremos N° 127, (V. y U.), de 1977 y N° 29, (V. y U.), de 1984, empezarán a regir 60 días después de su publicación en el Diario Oficial.
