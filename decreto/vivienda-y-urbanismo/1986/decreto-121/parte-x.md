@@ -1,0 +1,1 @@
+Artículo 3°.- Establécese para los terrenos que se incorporan al área urbana de Frutillar, los usos de suelo, condiciones de subdivisión predial y de edificación que para la Zona H-2 fija la Ordenanza Local del Plan Regulador Comunal de Frutillar.
