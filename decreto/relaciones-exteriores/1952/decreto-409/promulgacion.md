@@ -1,0 +1,1 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los 16 días del mes de Agosto de mil novecientos cincuenta y don GABRIEL GONZALEZ VIDELA. - Fernando García Oldini.
