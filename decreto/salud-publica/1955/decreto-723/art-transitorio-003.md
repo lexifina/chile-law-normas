@@ -1,0 +1,1 @@
+Artículo 3º Las personas que soliciten su autorización como Laboratoristas Dentales dentro del plazo de doce meses, contados desde la promulgación de este decreto, podrá autorizárseles, si acreditan como estudios solamente sexto año primario rendido.
