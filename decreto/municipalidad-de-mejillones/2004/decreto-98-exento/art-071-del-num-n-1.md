@@ -1,0 +1,1 @@
+Artículo 71º: En general, las infracciones a la presente Ordenanza serán denunciadas al Juzgado de Policía Local, el cual aplicará la multa correspondiente, cuyo monto fluctuará entre una U.T.M. y un máximo de cinco U.T.M. según lo establece el artículo 10º de la ley 18.695.

@@ -1,0 +1,1 @@
+Artículo 62º: Autorízase, al Jefe de Departamento de Tránsito y Transporte Públicos, para que en caso de emergencia, adopte las medidas pertinentes, modificando el recorrido establecido en el presente Título.
