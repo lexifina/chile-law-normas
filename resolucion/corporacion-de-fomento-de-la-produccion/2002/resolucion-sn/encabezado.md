@@ -1,0 +1,10 @@
+DOCUMENTOS SECRETOS Y RESERVADOS
+Hoy se resolvió lo que sigue: Visto:
+1. Que el artículo 11 bis, de la ley 18.575, agregados por la ley 18.653, dispone la publicidad de los actos administrativos y de los documentos que le sirven de sustento o complemento directo o esencial.
+2. Que el decreto supremo Nº 26, de 2001, del Ministerio Secretaría General de la Presidencia, reglamenta la materia; fija los criterios en que debe apoyarse la declaración de Secreto o Reservado de los documentos de cada Institución y dispone que el Jefe del Servicio, por resolución fundada, determine las limitaciones a la publicidad de ellos.
+3. Que por disposición del Estatuto Administrativo, los documentos de los procesos disciplinarios, deben sustraerse al dominio público, como asimismo, los antecedentes médicos que sirvan de apoyo a resoluciones del Jefe del Servicio.
+4. Que por su propia naturaleza, tampoco pueden ser de público conocimiento, las materias que dicen relación con la seguridad interna de la Institución.
+5. Que, asimismo, también requieren de especial tratamiento, los antecedentes confidenciales aportados por los beneficiarios de los distintos instrumentos de Corfo; los que digan relación con secretos industriales, informaciones económicas y estrategias comerciales, y la evaluación de los mismos en los procesos concursales y de licitaciones públicas y privadas o de trato directo.
+6. Que, finalmente, también es necesario sustraer del conocimiento público, los estudios sobre los instrumentos de Fomento antes que se pongan en vigencia, ya que su incidencia en la economía puede provocar distorsiones.
+7. Lo dispuesto en el artículo 11 bis de la ley 18.575, agregado por la ley 19.653; el decreto supremo Nº 26, de 2001, del Ministerio Secretaría General de la Presidencia y la resolución Nº 55, de 1992, de la Contraloría General de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520, de 1996, modificada por resolución Nº 488, de 1997, ambas del mismo organismo.
+R e s u e l v o:
