@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al teniente-coronel retirado de Ejército, don Hermójenes Cámus, para los efectos de su retiro, el abono de tiempo servido como Intendente de las provincias de Llanquihue i Curicó, desde el 4 de diciembre de 1897 hasta el 2 de octubre de 1901.
