@@ -1,0 +1,1 @@
+Artículo 49. Las normas para el Registro de Obras Mayores a que se refieren los artículos anteriores, regirán también para el Registro de Obras Menores, en lo que no se oponga a lo prescrito especialmente para este Registro.

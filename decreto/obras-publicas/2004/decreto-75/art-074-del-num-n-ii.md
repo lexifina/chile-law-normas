@@ -1,0 +1,2 @@
+Artículo 74. Con la venta de las bases de la licitación se proporcionará el formulario especial, para la oferta económica.
+En caso de que el formulario se altere como resultado de las preguntas y aclaraciones a la licitación, el MOP entregará hasta tres días hábiles antes de la fecha de apertura de la licitación un nuevo formulario. El retiro o cambio de formulario, se podrá efectuar hasta 24 horas antes de la apertura.

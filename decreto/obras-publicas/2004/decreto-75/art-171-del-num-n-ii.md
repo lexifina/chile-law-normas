@@ -1,0 +1,1 @@
+Artículo 171. Durante el plazo de garantía el Ministerio usará o explotará la obra como estime conveniente. El contratista será responsable de todos los defectos que presente la obra por él ejecutada, a menos que se deban a un uso o a una explotación inadecuada, o bien a errores de diseño no imputables al contratista, en cuyo caso se aplicará lo establecido en el artículo 150.
