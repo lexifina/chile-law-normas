@@ -1,0 +1,2 @@
+1.- Autorízase la existencia de la Cooperativa de Vivienday Servicios Habitacionales El Pehuenche Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva al final de los registros del Notario Público, titular de la Ciudad de Talca, don Mario Bravo Ramírez, bajo el No. 173, con fecha 25 de Octubre de 1991, y en documento protocolizado ante el mismo Notario, bajo el No. 210, con fecha 22 de Noviembre de 1991.
