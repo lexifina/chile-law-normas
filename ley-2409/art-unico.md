@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Félix María Santiago, hija del herrero primero de la Armada, don Francisco Santiago, que falleció en el combate naval de 21 de mayo de 1879, una pension mensual de treinta pesos, de que disfrutará con arreglo a la lei de montepío militar.
