@@ -1,0 +1,1 @@
+Artículo décimo cuarto.- En la zona de parquímetros, aquélla demarcada en la calzada más el espacio físico del parquímetro sobre la vereda, queda estrictamente prohibido toda clase de comercio en la vía pública, estacionada o ambulante, permitiéndose únicamente el de los kioskos de diarios y revistas debidamente autorizados.
