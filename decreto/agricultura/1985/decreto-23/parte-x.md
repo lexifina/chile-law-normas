@@ -1,0 +1,4 @@
+1.- Autorízase, a la Corporación Nacional Forestal para:
+1) Contratar personal a jornal en carácter transitorio para faenas de temporada, durante los meses de Enero a Diciembre de 1985. El número total de personal que se contraten en virtud de la presente autorización, no podrá exceder el equivalente de 287.727 jornadas de trabajo anual.
+b) Contratar personal a jornal de carácter transitorio para faenas de temporada del Programa de Plantaciones Forestales, durante los meses de Enero a Diciembre de 1985. El número total de personas que se contraten en virtud de la presente autorización, no podrá exceder al equivalente de 611.190 jornadas de trabajo anual.
+2.- De conformidad a lo dispuesto en el artículo 26° del decreto ley N° 1.445, de 1976, este personal no será considerado para los efectos de la determinación de la dotación máxima de personal de la Corporación Nacional Forestal.
