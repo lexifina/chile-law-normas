@@ -1,2 +1,1 @@
-Artículo 7º.- Sin perjuicio de lo establecido en el artículo anterior se prohíbe el funcionamiento de los locales señalados en el artículo precedente a menos de cien metros de Ferias Libres o Persas, mientras éstas se encuentren en funcionamiento, esto es, entre las 8:00 horas y las 16:00 horas del día de funcionamiento de la Feria Libre o Persa respectiva.
-La distancia referida precedentemente se tomará considerando la línea más corta, por aceras, calles y espacios de uso público, entre el eje de acceso principal del establecimiento y el punto más cercano de la Feria Libre o Persa.
+Artículo 7º.- DEROGADO
