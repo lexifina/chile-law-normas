@@ -1,0 +1,6 @@
+Artículo 11°- El precio de venta de las viviendas que el Servicio venda a sus imponentes será fijado por la Corporación de la Vivienda y aceptado por su
+Consejo.
+El precio de venta de las viviendas construidas por mandato, esto es, en terrenos de propiedad del Servicio, será fijado en la forma establecida en el inciso anterior, aumentado en el valor que la Corporación de la Vivienda haya asignado al terreno. Este valor del terreno podrá ser aumentado o disminuido en un 5%.
+El precio de venta de las viviendas se recargará en un 2%, conforme a lo establecido en el decreto supremo N° 278 del Ministerio del Trabajo y Previsión Social, publicado en el Diario Oficial del 9 de Octubre de 1965.
+Determinado el precio de venta de las viviendas, será reducido a unidades reajustables según el valor que éstas tengan al día en que el Consejo Directivo acepte los valores fijados para ellas por la Corporación de la Vivienda o acepte la estimación efectuada de los terrenos en que se hubieren construido.
+En la escritura de compraventa, el precio será expresado en el número de unidades reajustables que se hubieren determinado con arreglo a los incisos anteriores, debiendo consignarse su equivalente en moneda nacional.

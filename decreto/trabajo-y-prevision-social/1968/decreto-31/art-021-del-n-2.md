@@ -1,0 +1,2 @@
+Artículo 21°- Los deudores hipotecarios por compra de las viviendas a que se refiere este Reglamento deberán acogerse a los seguros de incendio y desgravamen establecidos en el artículo 81° del D.S. 1.101, de 18 de Julio de 1960, que fija el texto definitivo del DFL. N° 2 de 1959.
+El seguro de desgravamen es obligatorio para los adquirentes que no sean mayores de 60 años a la fecha del pago del primer dividendo y que tengan salud compatible con este beneficio.

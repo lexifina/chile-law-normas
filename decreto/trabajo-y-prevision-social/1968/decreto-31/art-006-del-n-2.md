@@ -1,0 +1,1 @@
+Artículo 6°- Se considerarán como seleccionados a los postulantes que encabecen la lista a que se refiere el artículo anterior, hasta completar la cantidad de viviendas por distribuir, y como seleccionados reemplazantes al resto.
