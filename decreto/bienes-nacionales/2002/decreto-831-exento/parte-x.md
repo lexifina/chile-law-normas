@@ -1,0 +1,7 @@
+I.- Modifícase el decreto (exento) Nº 624, de 7 de agosto de 2002, del Ministerio de Bienes Nacionales, en el siguiente sentido:
+a) En el primer párrafo de los considerandos, se debe agregar a continuación de las palabras cincuenta años, la oración "para destinarlo al mantenimiento de Canchas de Almacenamiento de Nitrato de Amonio".
+b) En el numerando IV de la parte dispositiva del decreto antes individualizado, a continuación de la frase Proyecto acompañado debe reemplazarse por: "cual es la habilitación de una plataforma estabilizada de 74,00 metros de ancho por 148,00 metros de largo (10.952,00 m²), para futura ampliación de las canchas de almacenamiento;
+construcción de una plataforma estabilizada para rotonda de movimiento de camiones; y el mejoramiento de las infraestructuras para el control de incendios, con la instalación de un nuevo estanque de agua con una bomba diesel y red húmeda para canchas de Nitrato de Amonio".
+III.- Modifícase el numerando V del decreto antes señalado en el sentido que "el contrato deberá suscribirse con el representante legal de la sociedad dentro del plazo de 30 (treinta) días, contado desde la fecha de publicación en el Diario Oficial, en extracto, del presente decreto".
+IV.- Los gastos notariales, inscripciones y anotaciones serán de cargo íntegro de la sociedad concesionaria.
+V.- El presente decreto debe entenderse parte integrante del que parcialmente se modifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
