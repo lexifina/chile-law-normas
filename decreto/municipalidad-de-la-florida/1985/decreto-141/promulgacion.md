@@ -1,0 +1,1 @@
+Anótese, comuníquese, ermitas copia a la Intendencia Regional Metropolitana, publíquese en el Diario Oficial y archívese.- Walton Ojeda Vargas, Alcalde.- Iris Castillo González, Secretario Abogado Municipal Suplente.
