@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Clemencia Calderon v. de Delgadillo, el derecho de disfrutar de la pension que el artículo 11 de la lei de 22 de diciembre de 1881 asigna a la familia de un jeneral de Division."
