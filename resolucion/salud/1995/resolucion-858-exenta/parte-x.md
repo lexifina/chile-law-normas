@@ -1,0 +1,2 @@
+1°.- Modifícase la resolución exenta N° 1291, de 28 de Diciembre de 1994, del Ministerio de Salud, publicada en el Diario Oficial del 31 de Diciembre de 1994, que establece "Normas técnico administrativas para la aplicación del Arancel del Régimen de Prestaciones de Salud de la ley N° 18.469 en la Modalidad de Libre Elección", eliminando en su párrafo I, punto 16, correspondiente a "Cirugía (Grupo 11 al 21)" la letra g).
+2°.- Esta modificación entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
