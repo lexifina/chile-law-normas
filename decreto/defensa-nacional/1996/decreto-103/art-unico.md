@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase el plazo establecido en el artículo 6º del Decreto Supremo (G) Nº 91, de 30 de diciembre de 1994, para que la Comisión cumpla su cometido y emita los informes pertinentes, por tres meses, a contar del 30 de noviembre de 1996.
