@@ -1,0 +1,1 @@
+Art. 37. Las Municipalidades que no cumplieren con las obligaciones que les impone esta lei, entregarán al Estado el quince por ciento de sus entradas de todas clases para el fomento de la educacion primaria.
