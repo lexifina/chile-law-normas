@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO Las reducciones de los miembros de las Cortes indicadas i la de las plazas de un fiscal, dos relatores, un secretario, un oficial primero, un oficial segundo i un escribiente de Secretaría de la Corte de Apelaciones de Concepcion, se efectuará cuando ocurran las vacantes respectivas.
+La Corte de Apelaciones de Talca seguirá funcionando dividida en dos salas, miéntras no se efectúe la reduccion en su personal.
