@@ -1,0 +1,1 @@
+Anótese, Comuníquese, Publíquese y Remítase al Sr. Intendente Regional, Décima Región Los Lagos, a la Gobernación Provincial de Llanquihue, a los Departamentos Municipales, a la Tenencia de Carabineros de Fresia.- Bernardo Espinoza Villalobos, Alcalde.- Rodrigo Guarda Barrientos, Secretario Municipal.
