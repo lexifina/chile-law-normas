@@ -1,0 +1,3 @@
+PROMULGA MODIFICACION DEL TEXTO DE LA ORDENANZA LOCAL DEL PLAN REGULADOR COMUNAL DE SANTIAGO
+Núm. 601, Sec. 2ª.- Santiago, 12 de mayo de 2004.- Vistos: Antecedentes Nº 1770/02; decretos Secc. 2ª Nºs. 201 y 39 de 17 de diciembre de 2001 y 4 de abril de 2003, respectivamente; resolución Nº 26, de 7 de diciembre de 1989, de la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo; Acuerdo Nº 78, de 14 de abril de 2004, del Concejo de Santiago; Ord. Nº 342, de 27 de abril del mismo año, de Asesoría Urbana; y en ejercicio de las atribuciones que me confiere la ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades,
+Decreto:
