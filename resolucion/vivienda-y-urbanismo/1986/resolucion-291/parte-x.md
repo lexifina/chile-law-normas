@@ -1,0 +1,1 @@
+Rectifícase el DS Nº 205, (V. y U.), de 1986, en el sentido de corregir el error numérico manifiesto contenido en su artículo único, reemplazando la cita del "DS Nº 104, (V. y U.), de 1986", por "DS Nº 104, (V. y U.), de 1984".
