@@ -1,6 +1,0 @@
-Por resolución No. 739, de 30 de Junio de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Víctor Rolando De Solminihac Oelckers, R.U.T. No. 8.015.894-7, domiciliado en Fundo El Rincón, Comuna Los Muermos, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria spp., en Río Quenuir, Sector Piedra Blanca, Comuna de Los Muermos, Provincia de Llanquihue, en la X Región, en un área de 150.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1314 y la Carta del Instituto Hidrográfico de la Armada No. 702:
-Vértice A Latitud 41° 32' 29,64" S Longitud 73° 40' 08,87" W
-Vértice B Latitud 41° 32' 29,64" S Longitud 73° 39' 58,00" W
-Vértice C Latitud 41° 32' 49,10" S Longitud 73° 40' 08,87" W
-Vértice D Latitud 41° 32' 49,10" S Longitud 73° 39' 58,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
