@@ -1,0 +1,4 @@
+DESIGNA DIRECTOR DE LA SOCIEDAD CONSTRUCTORA DE ESTABLECIMIENTOS EDUCACIONALES S.A. A DON RAUL MARTIN MOHR ARAY
+Núm. 167.- Santiago, 06 de Mayo de 1986.- Visto y Considerando, lo dispuesto en:
+La Ley No. 16.436, El Art. 12° de la Ley No. 7.869, El Art. 23° del Estatuto de la Sociedad Constructora de Establecimientos Educacionales S.A., La Ley No. 18.046, Art. 31° La Resolución No. 1.050 de 1980, de la Contraloría General de la República,
+Decreto:
