@@ -1,0 +1,1 @@
+Artículo 5.o- El Ministerio de Justicia remitirá la solicitud y sus antecedentes al Ministerio del Trabajo y Previsión Social para ser informados, quien lo hará, a * su vez previa audiencia de la Superintendencia de Segu ridad Social.

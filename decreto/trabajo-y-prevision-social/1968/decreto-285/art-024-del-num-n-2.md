@@ -1,0 +1,1 @@
+Artículo 24°.- El Fondo de Reserva de Eventualidades señalado en el artículo 22° deberá invertirse en valores reajustables, de fácil liquidación, calificados como tales por la Superintendencia de Seguridad Social.
