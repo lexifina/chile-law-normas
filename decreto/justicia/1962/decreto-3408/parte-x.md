@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Cuerpo de Bomberos de El Tabo", con domicilio en El Tabo, del departamento de San Antonio.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos en que da testimonio la escritura pública de fecha veintiséis de Julio de mil novecientos sesenta y dos, otorgada ante el notario de Santiago Fernando Escobar Vivian.
