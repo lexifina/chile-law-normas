@@ -1,0 +1,38 @@
+1º Prohíbese la circulación de los vehículos motorizados de cuatro o más ruedas, de acuerdo al último dígito de su placa patente única. Esta restricción regirá desde el día 3 de marzo hasta el 30 de diciembre de 2003, de lunes a viernes, excepto los días festivos y el día 24 de diciembre de 2003, entre las 7:30 y las 21:00 horas, en toda la provincia de Santiago y en las comunas de San Bernardo y Puente Alto, de acuerdo al siguiente calendario:
+Ultimos dígitos placa patente única
+Lunes Martes Miércoles Jueves Viernes
+7-8 9-0 1-2 3-4 5-6
+2º Respecto de los vehículos y tipos de servicios que a continuación se indican, la restricción mencionada en el resuelvo Nº 1, se modificará en los siguientes aspectos:
+a) Transporte de carga: La restricción regirá en el área interior del perímetro delimitado por la circunvalación Américo Vespucio, entre las 10:00 y las 18:00 horas.
+b) Buses licitados, buses rurales, buses urbanos no licitados, buses interurbanos y los buses de transporte privado de pasajeros: La restricción regirá entre las 10:00 y las 16:00 horas.
+c) Transporte escolar: La restricción regirá entre las 21:00 y las 6:30 horas del día siguiente.
+3º Los fines de semana tendrán prohibición de circulación los servicios de transporte escolar, los buses licitados, buses urbanos no licitados y buses de transporte privado de pasajeros, entre las 00:00 y las 24:00 horas, en toda la provincia de Santiago y en las comunas de San Bernardo y Puente Alto, de acuerdo al siguiente calendario:
+Ultimos dígitos placa patente única
+Período año 2003 Sábado Domingo
+03 al 30 de marzo Pares Impares
+(0-2-4-6-8) (1-3-5-7-9)
+31 de marzo al 27 de abril Impares Pares
+(1-3-5-7-9) (0-2-4-6-8)
+28 de abril al 01 de junio Pares Impares
+(0-2-4-6-8) (1-3-5-7-9)
+02 al 29 de junio Impares Pares
+(1-3-5-7-9) (0-2-4-6-8)
+30 de junio al 27 de julio Pares Impares
+(0-2-4-6-8) (1-3-5-7-9)
+28 de julio al 31 de agosto Impares Pares
+(1-3-5-7-9) (0-2-4-6-8)
+01 al 28 de septiembre Pares Impares
+(0-2-4-6-8) (1-3-5-7-9)
+29 de septiembre al Impares Pares
+02 noviembre (1-3-5-7-9) (0-2-4-6-8)
+03 al 30 de noviembre Pares Impares
+(0-2-4-6-8) (1-3-5-7-9)
+01 al 30 de diciembre Impares Pares
+(1-3-5-7-9) (0-2-4-6-8)
+4º Las prohibiciones señaladas en los resuelvos anteriores no regirán respecto de los siguientes vehículos:
+a) Vehículos que crucen la provincia de Santiago y la comuna de San Bernardo, utilizando las avenidas Presidente Jorge Alessandri Rodríguez y Presidente Eduardo Frei Montalva y el eje Avenida Cerrillos - Avenida General Velásquez - Avenida Joaquín Walker Martínez - Avenida Apóstol Santiago, siempre que porten la respectiva boleta o comprobante de pago del peaje del mismo día.
+b) Los vehículos eléctricos y los vehículos motorizados livianos, medianos y pesados que cuenten con el autoadhesivo de color verde a que se refieren los DS Nº211/91, DS Nº 54/94 y DS Nº 55/94 respectivamente, todos del Ministerio de Transportes y Telecomunica-ciones.
+c) Vehículos pertenecientes a Carabineros de Chile, Investigaciones, Cuerpo de Bomberos y Gendarmería de Chile, ambulancias de las instituciones fiscales o de los establecimientos particulares, vehículos de centros de rehabilitación, hospitales, clínicas y consultorios destinados al transporte de enfermos minusválidos y vehículos acondicionados para personas lisiadas a que se refiere el art. 6º de la ley 17.238, los móviles adscritos al Departamento de Fiscalización del Ministerio de Transportes y Telecomunicaciones, que se encuentren desempeñando labores de control y, los vehículos municipales destinados a cumplir funciones de seguridad ciudadana, que se encuentren debidamente identificados.
+d) Vehículos particulares destinados al transporte de enfermos minusválidos u otros vehículos que trasladen a personas que, por las patologías de que adolezcan, deban concurrir con frecuencia a algún centro asistencial de la Región Metropolitana, siempre que se obtenga autorización por escrito de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, de la Región Metropolitana, la que deberá portarse en el vehículo.
+e) Vehículos a gas que cumplan con el DS Nº 55/98, del Ministerio de Transportes y Telecomunicaciones y que posean revisión técnica autorizando su circulación con ese combustible; y aquellos vehículos autorizados a circular como parte de planes pilotos aprobados por esta Secretaría Regional Ministerial, siempre que porten la correspondiente autorización.
+f) Vehículos que presten servicios de transporte público de pasajeros de conformidad a la modalidad establecida en el artículo 6º letra c) del citado decreto supremo Nº 212/92, siempre que den cumplimiento a lo dispuesto en la resolución exenta Nº 82, de 2001, de esta Secretaría Regional Ministerial.
