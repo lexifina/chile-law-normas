@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION DE MONTEPIADAS Y PENSIONADAS FERROVIARIAS DE SANTIAGO", con domicilio en Santiago, y
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha asociación en los términos en que da testimonio la escritura pública de fecha treinta y uno de Marzo de mil novecientos sesenta y siete otorgada ante el Notario de Santiago don Diego Guzmán Latorre, suplente del titular don Enrique Morgan Torres.
