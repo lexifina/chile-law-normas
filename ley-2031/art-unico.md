@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cincuenta i seis mil pesos al ítem 30 de la partida 5.a del presupuesto del Ministerio de Relaciones Esteriores vijente, i uno de cien mil pesos al ítem 97 de la partida 17 del mismo presupuesto.
