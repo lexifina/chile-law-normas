@@ -1,0 +1,1 @@
+Segunda: Dentro del plazo de 60 días, contado desde la fecha de publicación de este decreto con fuerza de ley, deberá quedar constituida la Junta Directiva, y dentro de los 120 días siguientes, los demás Cuerpos Colegiados.
