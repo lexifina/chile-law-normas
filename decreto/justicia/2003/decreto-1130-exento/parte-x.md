@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asamblea Cristiana Universal", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de abril de 2002 y 21 de agosto de 2003, otorgadas ante los Notarios Públicos de Santiago, don Alberto Mozó Aguilar, la primera y don Gabriel Ogalde Rodríguez, la segunda.
