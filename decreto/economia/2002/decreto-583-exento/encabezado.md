@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº305 EXENTO, DE 2002
+Núm. 583 exento.- Santiago, 26 de julio de 2002.- Visto: Lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5 de 1983; la ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº19 del 2001, del Ministerio Secretaría General de la Presidencia; los decretos exentos Nº115 de 1998, Nº921 de 2001, Nº243, Nº305 y Nº495, todos del 2002, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº520, de 1996, de la Contraloría General de la República; la comunicación previa al Consejo Zonal de Pesca de la V a la IX Regiones e Islas Oceánicas.
+D e c r e t o:
