@@ -1,0 +1,1 @@
+1.- Nómbrase, a contar del 13 de marzo de 2003, a don Alvaro Varela Walker, RUT Nº 6.017.650-7, Abogado, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el señor Presidente de la República.
