@@ -1,1 +1,1 @@
-Tómese razón, comuníquese y publíquese.- C. IBAÑEZ C.- Osvaldo Sainte-Marie S.- Oscar Herrera P.
+Tómese razón, comuníquese y publíquese.- CARLOS IBAÑEZ DEL CAMPO.- Osvaldo Sainte Marie.- Oscar Herrera.
