@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA EN TERMINOS QUE SEÑALA Y DISPONE SU USO PRIVATIVO Santiago, 18 de Octubre de 1993.- Hoy se decretó lo que sigue:
+Núm. 1.643.- Visto: La solicitud del Sr. Alcalde de la I. Municipalidad de Estación Central, contenida en Oficios N°s. 2200/112 y 2200/126 de fechas 16 de Septiembre y 07 de Octubre de 1993; lo dispuesto en los artículos 1°, 2°, 3° y 6° del decreto ley N° 799 de 1974 y sus modificaciones; y lo previsto en el artículo 32 N° 8 de la Constitución Política del Estado, y Teniendo presente: Que la naturaleza de las funciones que debe cumplir la autoridad comunal hace recomendable que el vehículo que a continuación se individualiza pueda circular en forma continua y sin restricciones,
+Decreto:
