@@ -1,0 +1,4 @@
+Inclúyese en la Lista de Mercancías que pueden descargarse e importarse en forma permanente por el puerto de San Antonio, las que a continuación se indican:
+1.- Mercancías que constituyan equipaje y efectos personales a que se refieren las partidas 00.09 y 00.10 del Arancel Aduanero, como asimismo los "menajes" en la forma prescrita en la sesión N°. 530/68, del Banco Central de Chile;
+2.- Efectos personales, menaje y/o automóvil, de los personales y funcionarios a que se refiere la partida 00.04 del Arancel Aduanero;
+3.- Mercancías comprendidas en las partidas 00.05 y 00.07 del Arancel Aduanero; las regidas por el decreto N°. 403, de 1968, del Ministerio de Relaciones Exteriores, y las que lleguen al país al amparo de Convenios Especiales de Asistencia Técnica, Cultural, Educacional, de Cooperación u otras similares".
