@@ -1,0 +1,2 @@
+Artículo 7°.- Traspásanse los recursos presupuestarios del Comité Asesor Presidencial a los Presupuestos de la Presidencia de la República y del Ministerio del Interior, en conformidad con lo dispuesto en el inciso siguiente.
+Por decreto expedido por intermedio del Ministerio del Interior, el que deberá llevar también la firma del Ministro de Hacienda, se indicará el monto de los recursos que se traspasen, y la forma en que ellos se distribuirán entre las respectivas entidades.
