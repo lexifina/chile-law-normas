@@ -1,0 +1,1 @@
+Artículo único.- Concédese al teniente-coronel don José Agustín Fraga, para los efectos de su retiro, el abono de tiempo que medió entre su retiro del Ejército el 18 de Junio de 1888 y su reincorporación á él, que fue el 22 de Febrero de 1891.
