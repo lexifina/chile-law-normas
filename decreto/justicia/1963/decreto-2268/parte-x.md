@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "Iglesia Misionera Pentecostal", con domicilio en San Fernando.
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de veintiuno de Marzo de mil novecientos sesenta y tres, otorgada ante el notario de San Fernando, don Isaac Echegaray Miranda y de treinta de Julio último, otorgada ante el notario de Santiago don Pablo Silva Almarza.
