@@ -1,109 +1,94 @@
-ANEXO Nº 8
+ANEXO N° 8
 PROFESIONES DE NIVEL UNIVERSITARIO DE UTILIDAD PARA
-LAS INSTITUCIONES DE LAS FF.AA.
-ESCALAFON DE RECLUTAMIENTO
-Profesión Ejército Armada Fuerza
-Aérea
-Abogado Justicia Justicia Justicia
-Administración
-de Personal Ayudantía No tiene Técnico
-General
-Administración
-Pública No tiene No tiene Técnico
-Administración
-de Empresas No tiene No tiene Técnico
-Analista Químico Sanidad o Mat. No tiene Técnico
-de Guerra
-Arquitectura Ingenieros Serv. Cons- Ingenie-
-trucciones ros
-Cartografía Ingenieros No tiene Técnicos
-Constructor
-Civil Ingenieros Serv. Cons- Ingenie-
-tracciones ros
-Contador Público Intendencia No tiene Finanzas
-Contador Auditor Intendencia Abasteci- Finanzas
-miento
-Educación Parvu-
-Laria Serv. Aux. No tiene No tiene
-Femenino
-Enfermera Uni-
-versitaria Enfermera de Enfermera Enfermera
-Guerra de Guerra de Guerra
-Física Nuclear Material de No tiene No tiene
-Guerra
-Geógrafo Ingenieros No tiene Técnicos
-Ingeniería Civil Ingenieros Ingenieros Ingenie-
-ros
-Ingeniero
-Comercial Intendencia Abasteci- Ingenie-
-miento ros
-Ingeniería de
-Transporte Transporte No tiene Ingenie-
-ros
-Ing. de Ejec.
-en Proc. de la
-Inf. Intendencia o No tiene Técnico
-Mat. Guerra
-Ing. de Ejec. en
-Comp. e Informá-
-tica Intendencia o No tiene Técnico
-Mat. Guerra
-Ingeniería Elec-
-trónica Telecomunica- Ingenieros Ingenie-
-ciones ros
-Ingeniería Mecá-
-nica Material de Ingenieros Ingenie-
-Guerra ros
-Ingeniería
-Química Material de Ingenieros Ingenie-
-Guerra ros
-Ingeniería Bio-
-química No tiene Ingenieros No tiene
-Ingeniería de
-Energía Nuclear Material de Ingenieros Ingenie-
-Guerra ros
-Ing. en Manejo
-Suelos y Aguas Ingenieros No tiene Ingenie-
-ros
-Ingeniería Meta-
-lúrgica Material de Ingenieros Ingenie-
-Guerra ros
-Ingeniería en
-Electricidad Telecom. o Ingenieros Ingenie-
-Ingenieros ros
-Ingeniería
-Industrial Material de Ingenieros Ingenie-
-Guerra ros
-Medicina Sanidad Sanidad Sanidad
-Meteorología Artillería No tiene Técnico
-Nutrición y
-Dietética Sanidad Auxi- No tiene Técnico
-liar
-Odontología Sanidad Dental Sanidad Den- Sanidad
-tal Dental
-Periodismo Ayudantía Ge- Relaciones Técnico
-neral Públicas
-Química y
-Farmacia No tiene Sanidad Q.F. No tiene
-Servicio Social Serv. Aux. Fem. No tiene Técnico
-Topógrafo Artillería o No tiene Técnico
-Ingeniero
-Veterinaria Veterinaria No tiene Técnico
+LAS INSTITUCIONES DE LAS FF. AA.
+ESCALAFON DE ENCUADRAMIENTO
+-------------------------------------------------------
+Profesión Ejército
+-------------------------------------------------------
+Abogado_______________________ | Justicia
+Administración de Personal____ | Ayudanía General
+Administración Pública________ | No tiene
+Administración de Empresas____ | No tiene
+Analista Químico______________ | Sanidad o Mat. de
+| Guerra
+Arquitectura__________________ | Ingenieros
+Cartografía___________________ | Ingenieros
+Constructor Civil_____________ | Ingenieros o Técnico
+Contador Público______________ | Intendencia
+Contador Auditor______________ | Intendencia
+Educación Parvularia__________ | Serv. Aux. Femenino
+Enfermera Universitaria_______ | Enfermera de Guerra
+Física Nuclear________________ | Ingeniero o Técnico
+Geógrafo______________________ | Ingenieros
+Ingeniería Civil______________ | Ingenieros
+Ingeniero Comercial___________ | Intendencia
+Ingeniería de Transporte______ | Transporte
+Ing. de Ejec. en Proc. de la__ |
+Inf.__________________________ | Intendencia o Mat.
+| Guerra
+Ing. de Ejec. en Comp. e |
+Informática___________________ | Intendencia o Mat.
+| Guerra
+Ingeniería Electrónica________ | Telecomunicaciones
+Ingeniería Mecánica___________ | Ingenieros
+Ingeniería Química____________ | Material de Guerra
+Ingeniería Bioquímica_________ | No tiene
+Ingeniería de Energía |
+Nuclear_______________________ | Material de Guerra
+Ing. en Manejo Suelos y Agua__ | Ingenieros
+Ingeniería Metalúrgica________ | Material de Guerra
+Ingeniería en Electricidad____ | Telecom. o Ingenieros
+Ingeniería Industrial_________ | Material de Guerra
+Medicina______________________ | Sanidad
+Meteorología__________________ | Artillería
+Nutrición y Dietética_________ | Sanidad Auxiliar
+Odontología___________________ | Sanidad Dental
+Periodismo____________________ | Ayudantía General
+Química y Farmacia____________ | No tiene
+Servicio Social_______________ | Serv. Aux. Fem.
+Topógrafo_____________________ | Artillería o
+| Ingeniero
+Veterinaria___________________ | Veterinaria
+-------------------------------------------------------
+Armada Fuerza Aérea
+-------------------------------------------------------
+Justicia | Justicia
+No tiene | Técnico
+No tiene | Técnico
+No tiene | Técnico
+No tiene | Técnico
+Serv. Construcciones | Ingenieros
+No tiene | Técnico
+Serv. Construcciones | Técnico
+No tiene | Finanzas
+Abastecimiento | Finanzas
+No tiene | No tiene
+Enfermera de Guerra | Enfermera de Guerra
+Ingeniero o Técnico | Ingeniero o Técnico
+No tiene | Técnico
+Ingenieros | Ingenieros
+Abastecimiento | Finanzas
+No tiene | Ingenieros
+No tiene | Técnico
+No tiene | Técnico
+Ingenieros | Ingenieros
+Ingenieros | Ingenieros
+Ingenieros | Ingenieros
+Ingenieros | No tiene
+Ingenieros | Ingenieros
+No tiene | Ingenieros
+Ingenieros | Ingenieros
+Ingenieros | Ingenieros
+Ingenieros | Ingenieros
+Sanidad | Sanidad
+No tiene | Técnico
+No tiene | Técnico
+Sanidad Dental | Sanidad Dental
+Relaciones Públicas | Técnico
+Sanidad Q. F. | No tiene
+No tiene | Técnico
+No tiene | Técnico
+No tiene | Técnico
 NOTAS:
-1.- Los reservistas de la Fuerza Aérea que además de
-la profesión indicada estén en posesión del título
-de piloto privado otorgado por la Dirección de
-Aeronáutica, serán asimilados al Escalafón del
-Aire, sin perjuicio de prestar servicios en el
-área que la Institución lo requiera.
-2.- Los reservistas profesionales con títulos que no
-tengan, dentro de su institución Escalafón de
-Encuadramiento, no podrán optar al título de
-Oficiales de Reserva a través del procedimiento
-establecido en el Art. 158, del Reglamento
-Complementario.
-3.- Aún cuando existan Escalafones de Encuadramiento,
-las instituciones podrán no dar curso a
-solicitudes de nombramiento, en casos
-determinados, por exceso de personal de reserva
-en sus Escalafones u otras causales.
+1.- Los reservistas de la Fuerza Aérea que además de la profesión indicada estén en posesión del título de piloto privado otorgado por la Dirección de Aeronáutica; serán asimilados al Escalafón del Aire, sin perjuicio de prestar servicios en el área que la Institución lo requiera.
+2.- Aún cuando existan Escalafones de Encuadramiento, las instituciones podrán no dar curso a solicitudes de nombramientos, en casos determinados, por exceso de personal de reserva en sus Escalafones u otras causales.
