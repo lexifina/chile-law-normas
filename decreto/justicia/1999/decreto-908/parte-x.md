@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Federación Chilena de Kendo'' con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 75, con fecha 17 de octubre de 1997, en la Notaría Pública de Santiago, de don Gastón Iván Santibáñez Soto, y la escritura pública otorgada con fecha 17 de marzo de 1999, ante el Notario Público de Santiago, don Osvaldo Pereira González, respectivamente.
