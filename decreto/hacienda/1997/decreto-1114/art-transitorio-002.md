@@ -1,0 +1,1 @@
+Artículo 2º Transitorio: Para los efectos del presente reglamento, se entenderá que cumplen con la obligación de superficie unitaria dispuesta en la letra a), del artículo 12 del presente reglamento, los recintos de depósito licitados en actual operación que cuenten con áreas discontinuas, debidamente autorizada por el Servicio Nacional de Aduanas.
