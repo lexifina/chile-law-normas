@@ -1,0 +1,2 @@
+Artículo único.- Agrégase a la letra a) del Nº 1 del artículo 1º del Decreto Exento Nº 68, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, que estableció la cuota de captura para el recurso Merluza del Sur en las zonas de aguas interiores en los períodos que indica, el siguiente inciso segundo:
+"No obstante lo anterior, la cuota de junio se extraerá entre los días 23 y 30 del señalado mes".
