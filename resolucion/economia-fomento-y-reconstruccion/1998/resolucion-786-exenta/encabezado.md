@@ -1,5 +1,4 @@
 ESTABLECE PROCEDIMIENTOS PARA EL CONTROL DE LA PESQUERIA DEL RECURSO JUREL DURANTE PERIODO DE VEDA
-(Resolución)
 Núm. 786 exenta.- Valparaíso, 14 de abril de 1998.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura, Nº18.892 y sus modificaciones; el D.F.L. Nº 5, de 1983 y sus modificaciones; el decreto exento Nº192, de 1998, del Ministerio de Economía, Fomento y Reconstrucción; la Resolución Nº520, de 1996, de la Contraloría General de la República.
 Considerando:
 Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos que existen en la Nación;
