@@ -1,0 +1,1 @@
+Modifícase el número uno del decreto Nº 112, de 2001, del Ministerio de Agricultura, en el sentido de establecer que la patente única del vehículo Peugeot 2001, asignado al Director Nacional del Servicio Agrícola y Ganadero, es US-4715-6.
