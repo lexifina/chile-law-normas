@@ -1,0 +1,2 @@
+Artículo 3.o No sufrirá alteración el cómputo de los plazos de vigencia de los permisos de que eran titulares los extranjeros a la fecha de publicación de la citada ley N.o 13,353.
+En caso de que dichos permisos hayan caducado en el lapso comprendido entre la fecha de publicación de dicha ley y la de este reglamento, los interesados deberán regularizar su situación, con sujeción a las disposiciones contendidas en el artículo 5.o transitorio.
