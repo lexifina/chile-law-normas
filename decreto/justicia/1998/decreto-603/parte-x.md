@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Apostólica Evangélica Cristiana'' con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de marzo de 1997, 9 de febrero y 5 de abril de 1998, todas otorgadas ante el Notario Público de Nacimiento, don Mario Bustamante Pérez.
