@@ -1,0 +1,1 @@
+Anótese, remítase copia a la Intendencia Región del Maule, comuníquese a los Departamentos Municipales, publíquese en el Diario Oficial de la República de Chile, cúmplase y archívese.- Octavio Fredes Serrano, Alcalde-. Luis Arturo Flores Cabrera, Secretario Municipal.
