@@ -1,0 +1,1 @@
+Artículo 4.o Los actuales funcionarios de la Planta Auxiliar del Servicio de Registro Civil e Identificación que se hubieren desempeñado como escribientes deberán ser encasillados en la Planta Administrativa, siempre que acrediten 4.o año de Humanidades o estudios equivalentes.
