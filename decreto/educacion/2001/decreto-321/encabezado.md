@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL A LA MUSICA CHILENA "PRESIDENTE DE LA REPUBLICA-2001", GENERO POPULAR, AL GRUPO INTI ILLIMANI
+Núm. 321.- Santiago, 11 de diciembre de 2001.- Visto: Lo dispuesto en la ley Nº 19.702, de Presupuesto del Sector Público para el año 2001; decreto supremo de Educación Nº 270 de 4 de octubre de 2001; Acta de Sesión de Jurado para discernir el Premio a la Música Chilena "Presidente de la República" género Música Popular, de 3 de diciembre de 2001; resolución Nº 520, de 1996, de la Contraloría General de la República, y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
