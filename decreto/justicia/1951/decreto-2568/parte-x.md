@@ -1,0 +1,2 @@
+1. o Concédese personalidad jurídica a la corporación denominada "Sociedad Filantrópica Bené Berith "Pacífico", con domicilio en la cuidad de Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da constancia la escritura pública otorgada ante el notario del departamento de Santiago don Luis Azocar Alvarez, con fecha catorce de Noviembre de mil novecientos cincuenta, con declaración de que el artículo tercero terminará en la palabra "Santiago".
