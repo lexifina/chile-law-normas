@@ -1,0 +1,1 @@
+Modifícase la fecha de subrogancia de la Ministra de Defensa Nacional, dispuesta mediante el decreto supremo (G) Nº 31, de 27.SEP.2002, en el sentido que ésta se realizó desde el 05 al 12 de octubre de 2002.
