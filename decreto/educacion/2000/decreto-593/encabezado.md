@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 220, DE 1998, QUE APRUEBA OBJETIVOS FUNDAMENTALES Y CONTENIDOS MINIMOS OBLIGATORIOS PARA LA ENSEÑANZA MEDIA
+Núm. 593.- Santiago, 20 de octubre de 2000.- Considerando:
+Que, el Ministerio de Educación aprobó los Objetivos Fundamentales y Contenidos Mínimos Obligatorios para la Enseñanza Media, ambas modalidades, a través del decreto supremo de Educación Nº 220 de 1998;
+Que, se ha considerado necesario incorporar algunos ajustes a dichos Objetivos Fundamentales y Contenidos Mínimos Obligatorios, con el fin de que ellos respondan a los requerimientos de los establecimientos de enseñanza media, tanto humanístico-científicos como técnico-profesionales;
+Que, el Consejo Superior de Educación se ha pronunciado favorablemente respecto de los cambios propuestos por el Ministerio de Educación, en el Acuerdo Nº 080/2000 adoptado en la sesión ordinaria de 6 de julio del año 2000, comunicado a la Ministra de Educación, a través del oficio Nº 366 de 7 de agosto de 2000, y
+Visto: Lo dispuesto en los artículos Nºs 18, 37 letra e) y 86 de la ley Nº 18.962, Orgánica Constitucional de Enseñanza; ley Nº 18.956; Acuerdo Nº 080/2000 del Consejo Superior de Educación; decretos supremos de Educación Nºs 220, 300 y 397, todos de 1998; 3 y 242, ambos de 1999; y las facultades que me conceden los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
