@@ -1,1 +1,0 @@
-Por resolución Nº665, de 28 de marzo de 2002, de esta Subsecretaría, autorízase a INVERSIONES ERRAZURIZ LIMITADA para continuar desarrollando las actividades pesqueras de transformación autorizadas por resoluciones Nº234 de 1989 y Nº1.077 de 1992, ambas de esta Subsecretaría de Pesca, en una planta industrial ubicada en Janequeo s/n, Chonchi.
