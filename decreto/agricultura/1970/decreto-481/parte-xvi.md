@@ -1,0 +1,1 @@
+Artículo XVI.- El C.N.C. convocará ordinariamente cada semestre y extraordinariamente cuando lo estime conveniente a una asamblea Nacional Campesina con el objeto de analizar planes, programas, presupuestos, como asimismo el resultado de la acción del Gobierno en materia agraria o cualquier otra relacionada con los problemas campesinos.
