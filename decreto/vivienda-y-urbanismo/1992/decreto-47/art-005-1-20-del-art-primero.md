@@ -1,0 +1,4 @@
+Artículo 5.1.20. El permiso de edificación caduca a los tres años de concedido si no se hubieren iniciado las obras correspondientes.
+Asimismo, la Dirección de Obras Municipales declarará caducado el permiso y archivará los antecedentes de toda obra que permaneciere sin trabajo durante más de tres años.
+La caducidad de los permisos consagrada en los incisos anteriores, deberá ser declarada por resolución del Director de Obras Municipales, previa inspección y constancia del estado en que se encuentre la obra.
+La caducidad declarada no impedirá iniciar o reanudar los trabajos, debiendo mediar una nueva solicitud de permiso y el pago de los correspondientes derechos, pudiendo al efecto aprovecharse el expediente original. En estos casos, serán aplicables íntegramente las normas vigentes a la fecha de presentación de la nueva solicitud de permiso.

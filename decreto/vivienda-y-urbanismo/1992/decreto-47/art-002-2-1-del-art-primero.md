@@ -1,0 +1,1 @@
+Artículo 2.2.1. El crecimiento urbano por extensión y/o densificación requerirá previamente de la dotación o incremento de la respectiva urbanización, en relación; la densidad que establezca el instrumento de planificación territorial respectivo.

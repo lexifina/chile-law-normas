@@ -1,0 +1,2 @@
+Artículo 6.1.6. Los pasillos comunes que sirvan una superficie no mayor de 300 m2 de oficinas o 500 m2 de departamentos, tendrán un ancho mínimo de 1,40 m. Este ancho se aumentará en 10 cm por cada 100 m2 o fracción de oficinas, o por cada 150 m2 o fracción de departamentos.
+Las galerías de los Centros Comerciales, deberán cumplir con la norma de ancho establecida en el artículo 4.10.2. de esta Ordenanza.

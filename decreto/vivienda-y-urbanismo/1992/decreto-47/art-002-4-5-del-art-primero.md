@@ -1,0 +1,1 @@
+Artículo 2.4.5. Los recintos y áreas, a que alude el artículo anterior, podrán emplazarse frente a Vías Expresas sólo cuando sus accesos y salidas no lo puedan comunicar directamente con vías de menor categoría, en cuyo caso deberán cumplir con los mismos requisitos como si estuvieran emplazados frente a Vías Troncales o Colectoras.

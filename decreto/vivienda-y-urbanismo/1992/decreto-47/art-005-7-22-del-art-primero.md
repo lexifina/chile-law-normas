@@ -1,0 +1,1 @@
+Artículo 5.7.22. La Dirección de Obras Municipales podrá aceptar otros procedimientos de fundación no especificados en este Capítulo, justificados por el proyectista, si las características del terreno lo aconsejan.

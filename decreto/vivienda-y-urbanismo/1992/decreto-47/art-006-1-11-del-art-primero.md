@@ -1,0 +1,3 @@
+Artículo 6.1.11. Las fachadas de un mismo edificio, cuyos vanos se enfrentan, deberán conservar una distancia mínima de 6 m. Cuando los vanos enfrentan una fachada sin vanos, dicha distancia podrá reducirse hasta 3 m.
+Esta última posibilidad también será aplicable cuando se enfrentan fachadas con vanos, siempre que estos últimos no se enfrenten entre sí y estén distanciados en proyección horizontal en una medida a lo menos igual al ancho menor de los vanos citados.
+Para los efectos del presente artículo, se entenderá como fachada con vano la superficie vertical exterior de cada elevación, la que incluye entrantes y salientes, tales como puertas, ventanas, bow-window, balcones, terrazas, azoteas, loggias y pasillos exteriores.

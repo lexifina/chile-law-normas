@@ -1,0 +1,5 @@
+Artículo 7.1.2. Para los efectos del presente Título se entiende por:
+- Vivienda económica: la que se construye en conformidad a las disposiciones del D.F.L. N° 2, de 1959, cuya superficie edificada no supere 140 m2 y reúna los requisitos, características y condiciones que se fijan para ella en el presente Título.
+- Vivienda social: la vivienda económica de carácter definitivo, destinada a resolver los problemas de la marginalidad habitacional, cuyo valor de tasación no sea superior a 400 Unidades de Fomento y cuyas características técnicas se señalan en este Título.
+- Vivienda progresiva: la definida en el D.S. N° 140, (V. y U.), de 1990, Diario Oficial de fecha 22 de Octubre de 1990.
+- Infraestructura sanitaria: La etapa inicial, que forma parte de un proyecto de vivienda social, constituida por una unidad sanitaria consistente en cocina y un baño con inodoro, lavamanos y ducha, emplazada en un sitio de una superficie mínima de 100 metros cuadrados si corresponde a un proyecto de vivienda en un piso, o de 60 metros cuadrados si corresponde a un proyecto de vivienda en dos o más pisos.

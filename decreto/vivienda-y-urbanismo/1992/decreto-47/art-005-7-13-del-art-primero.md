@@ -1,0 +1,3 @@
+Artículo 5.7.13. En terrenos húmedos, o en los que existan aguas subterráneas a poca profundidad, se dispondrán capas aislantes a prueba de capilaridad o se construirán drenes, si la Dirección de Obras Municipales lo estimase necesario, para impedir que la humedad ascienda por los muros de los edificios o que el agua subterránea socave las fundaciones.
+No se permitirá construir edificios que se apoyen en suelos movedizos, de tierra vegetal o pantanosos.
+La Dirección de Obras Municipales podrá aceptar, sin embargo, la formación de un suelo artificial o la consolidación del existente, si se justificare debidamente la solución propuesta para las condiciones locales correspondientes.

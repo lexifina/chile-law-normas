@@ -1,0 +1,1 @@
+Artículo 2.5.5. En los casos en que las esquinas tengan un ángulo menor de 75º o mayor de 105º, el Director de Obras Municipales podrá fijar ochavos menores que los señalados en el artículo 2.5.3., y aún suprimirlos cuando el ángulo sea mayor de 135º, siempre que a su juicio se obtengan en esa forma las facilidades y garantías de seguridades impuestas por el tránsito.

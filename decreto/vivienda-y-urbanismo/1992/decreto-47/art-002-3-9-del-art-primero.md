@@ -1,0 +1,1 @@
+Artículo 2.3.9. Los proyectistas darán cumplimiento a las Normas Oficiales que existieran sobre la materia. Podrán usarse en forma complementaria, en lo que no se contraponga con lo dispuesto en la presente Ordenanza, el Manual de Vialidad Urbana a que alude el artículo 2.3.6. y el Manual de Carreteras del Ministerio de Obras Públicas.

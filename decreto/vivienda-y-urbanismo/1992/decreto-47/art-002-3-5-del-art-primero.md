@@ -1,0 +1,1 @@
+Artículo 2.3.5. Se podrán aceptar predios gravados con servidumbres de tránsito, siempre que la franja afecta al gravamen tenga un ancho mínimo de 4 m para circulación peatonal y de 6 m cuando se contemple tránsito eventual de vehículos.

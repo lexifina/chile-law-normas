@@ -1,0 +1,2 @@
+Artículo 5.5.7. Las normas del Instituto Nacional de Normalización, relacionadas con la seguridad y con el trabajo en la construcción en general, que el Presidente de la República declare normas oficiales, se considerarán incorporadas a esta Ordenanza.
+La aplicación y cumplimiento de las mencionadas normas oficiales, será de responsabilidad de los profesionales competentes y del propietario de la obra.

@@ -1,0 +1,1 @@
+Artículo 4.7.8. Los camarines de los artistas no tendrán menos de 4 m2 por persona; podrán alumbrarse y ventilarse artificialmente, y estarán provistos de servicios higiénicos completos y separados para ambos sexos.

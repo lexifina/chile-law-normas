@@ -1,0 +1,1 @@
+Artículo 5.1.15. El Director de Obras Municipales, antes de conceder el permiso de edificación, podrá ordenar al interesado que efectúe el reconocimiento del subsuelo para determinar la calidad de éste, y asimismo, podrá ordenar un informe de riesgos provenientes de áreas colindantes y/o del mismo terreno.

@@ -1,0 +1,1 @@
+Artículo 7.2.6. En las viviendas sociales la puerta de acceso de los edificios colectivos o individuales, no podrá distar más de 30 m de una vía de tránsito público, o espacio público medida desde el correspondiente deslinde del terreno común.

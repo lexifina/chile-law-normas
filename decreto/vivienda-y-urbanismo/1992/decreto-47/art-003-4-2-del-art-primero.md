@@ -1,0 +1,1 @@
+Artículo 3.4.2. Será de responsabilidad del urbanizador, la tramitación y obtención de las aprobaciones y la certificación de la ejecución de las obras que contemplen los proyectos, ante los servicios, empresas u organismos técnicos competentes, en forma previa a la solicitud de recepción.

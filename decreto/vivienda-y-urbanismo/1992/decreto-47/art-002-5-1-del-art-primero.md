@@ -1,0 +1,1 @@
+Artículo 2.5.1. Los sitios eriazos deberán tener, cierros de acuerdo a las normas fijadas por el instrumento de planificación territorial, levantados en los deslindes que enfrentan espacios públicos y será responsabilidad de los propietarios mantenerlos en buen estado.

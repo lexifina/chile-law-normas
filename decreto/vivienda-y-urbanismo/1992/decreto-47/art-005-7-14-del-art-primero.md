@@ -1,0 +1,1 @@
+Artículo 5.7.14. El proyecto de fundación de edificios de carácter definitivo en terrenos formados por rellenos artificiales deberá basarse en una investigación especial del subsuelo, aceptada por la Dirección de Obras Municipales.
