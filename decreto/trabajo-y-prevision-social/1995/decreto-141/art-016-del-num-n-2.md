@@ -1,0 +1,1 @@
+Artículo 16°: Los fondos del Servicio de Bienestar serán depositados en cuentas corrientes bancarias que el Consejo Administrativo determine, y contra ella podrán girar, conjuntamente, el Gerente Administrativo de la Empresa y el Jefe del Servicio de Bienestar y, en caso de ausencia o impedimento de éstos, las personas que los subroguen en los respectivos cargos.
