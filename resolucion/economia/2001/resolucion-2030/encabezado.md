@@ -1,0 +1,7 @@
+INFORMA ANTECEDENTES ARTICULO 6° LEY N° 19.713 PARA UNIDAD DE PESQUERIA MERLUZA DE COLA, XI Y XII REGIONES, LETRA G) DEL ARTÍCULO 2º DE ESE CUERPO LEGAL
+Núm. 2030.- Valparaíso, 25 de Septiembre de 2001.- Visto: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría mediante Memorándum Nº 891, de fecha 25 de septiembre de 2001; lo dispuesto en el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº 19.713.
+Considerando:
+1.Que las unidades de pesquería individualizadas en el artículo 2º de la Ley Nº 19.713 deben someterse a la medida de administración denominada límite máximo de captura por armador, conforme al procedimiento establecido en la mencionada ley.
+2. Que la unidad de pesquería de Merluza de cola Macruronus magellanicus, en el área marítima de la XI y XII Regiones, se encuentra individualizada en la letra g) del artículo 2º, por lo que corresponde determinar el límite máximo de captura por armador conforme al procedimiento establecido en los artículos 4° y siguientes del mismo cuerpo legal.
+3. Que para estos efectos, y de conformidad con el procedimiento antes señalado, corresponde a esta Subsecretaría dictar una Resolución, conteniendo la información de la captura total anual desembarcada por cada nave con autorización vigente en dicha unidad de pesquería, en el período a que se refiere el artículo 4°.
+R e s u e l v o :
