@@ -1,0 +1,2 @@
+Desígnase primer subrogante en el cargo de Director Regional de la IV Dirección Regional La Serena al señor René Alejandro Cerda Espinoza, RUT No. 7.460.060-3, Jefe del Departamento Regional Jurídico grado 10°.
+Déjase sin efecto la resolución No. 160 de 20 de Abril de 1989, en la parte que se refiere a la designación del señor Eduardo Escare Castillo como primer subrogante en el cargo de Director Regional de la IV Dirección Regional La Serena. Por razones impostergables de buen servicio, la presente resolución producirá sus efectos antes de su total tramitación.
