@@ -1,6 +1,6 @@
 # Ley 4.808: REFORMA LA LEY SOBRE EL REGISTRO CIVIL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=24928&idVersion=1962-07-28>
-- Date: 1962-07-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de julio de 1962 (1962-07-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=24928&idVersion=1964-09-22>
+- Date: 1964-09-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de septiembre de 1964 (1964-09-22))
 - Text layer: html
 - Units: 91
