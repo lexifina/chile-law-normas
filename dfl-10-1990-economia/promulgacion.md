@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, publíquese y comuníquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de República.- Carlos Francisco Cáceres C., Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.- Pedro Larrondo Jara, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Norman Bull de la Jara, Subsecretario de Economía, Fomento y Reconstrucción.
