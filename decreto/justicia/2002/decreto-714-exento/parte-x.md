@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Crear", que podrá usar también el nombre "O.N.G. Crear", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 123- 2000, con fecha 29 de abril de 2002, ante el Notario Público de La Granja, don Juan José Veloso Mora.
