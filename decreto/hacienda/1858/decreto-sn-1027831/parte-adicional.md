@@ -1,0 +1,1 @@
+Artículo adicional.- La Junta Jeneral e Inspectora i los empleados de la Administracion se arreglarán para los procedimientos que no estuvieren prescritos en el presente Reglamento, a las disposiciones orgánicas de los estatutos de la Caja.
