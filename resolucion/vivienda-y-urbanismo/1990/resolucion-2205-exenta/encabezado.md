@@ -1,0 +1,4 @@
+APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL PRIMER LLAMADO 1990 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL; Y FIJA DISTRIBUCION POR TRAMOS Y POR REGIONES
+Santiago, 05 de Julio de 1990.- Hoy se resolvió lo que sigue:
+Núm. 2.205 exenta.- Visto: El D.S. Nº 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, y en especial lo dispuesto en sus artículos 15, 16, 17, 35 números 5 y 11, y en sus artículos 2° y 5° transitorios, este último agregado por el artículo único del DS No. 36, (V. y U.), de 1990; las resoluciones exentas No. 615 y No. 616, ambas de este Ministerio, de fecha 09 de febrero de 1990, publicada en el Diario Oficial del 13 de febrero de 1990, la segunda de ellas modificada por resolución exenta No. 1.117, también de este Ministerio, de fecha 21 de marzo de 1990, publicada en el Diario Oficial del 24 de marzo de 1990, dicto la siguiente
+Resolución:
