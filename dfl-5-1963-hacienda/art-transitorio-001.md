@@ -1,0 +1,3 @@
+Artículo 1°- En tanto no se pongan en práctica los procedimientos para la realización del registro centralizado de ingresos y la simplificación de la distribución de ellos y de las rendiciones de cuentas, de acuerdo con la facultad que para el Tesorero General consulta la letra i) del artículo 5° permanente de este Estatuto, las funciones del Departamento Administrativo serán desempeñadas en la siguiente forma:
+a) Las que correspondan a la Sección Materiales y Locales, y las de la Sección Control y Presupuesto, por la Secretaría General;
+b) Las que correspondan a la Sección Equipos Mecanizados, por la Tesorería Provincial de Santiago, y c) Las que correspondan a la Sección Registros y Estadísticas, por el Departamento de Control de Ingresos y Egresos.
