@@ -1,0 +1,2 @@
+Artículo único.- Autorízase a las empresas o sociedades que mantengan en sus activos monedas extranjeras debidamente contabilizadas, para liquidarlas libremente, antes del 31 de Marzo de 1974, a través de las instituciones autorizadas, al tipo de cambio del mercado bancario.
+Las diferencias en moneda corriente que se produzcan para la empresa o sociedad entre el valor de la adquisición o contabilización de las divisas y el de liquidación de las mismas, estará exenta del impuesto a la renta, exención que beneficiará exclusivamente a la empresa o sociedad.
