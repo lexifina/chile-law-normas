@@ -1,0 +1,1 @@
+Artículo único.- Se aumenta, por gracia, a la cantidad de tres mil pesos ($ 3,000) la pensión anual que percibe la viuda e hija del contralmirante de la Armada, don Javier Molina, las cuales disfrutarán de esta nueva pensión con arreglo a la lei de montepío militar.
