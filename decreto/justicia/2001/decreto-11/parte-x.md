@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación para el Desarrollo Productivo de la Araucanía'', la cual podrá usar también el nombre de ''Corparaucanía'', con domicilio en la provincia de Temuco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de noviembre de 1999, 8 de junio y 14 de agosto de 2000, otorgadas ante el Notario Público de Temuco, don Juan Antonio Loyola Opazo.
