@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 458° de la Ordenanza General de Construcciones y Urbanización, contenida en el DFL. N° 345, de 1931, sustituyéndose el punto final por una coma y agregándose la siguiente nueva frase:
+"salvo autorización expresa del Ministro de Vivienda y Urbanismo, el cual podrá permitir alturas mayores en los casos en que trate de construcciones destinadas a ser acogidas como "Conjuntos Armónicos", cuando se estime que no se afecta el asoleamiento mínimo y privacidad de las construcciones colindantes."
