@@ -1,0 +1,1 @@
+Artículo 3.o No obstante lo establecido en el artículo 15.o al personal a que se refiere dicha disposición, que esté desempeñando horas de clases no le será aplicable la incompatibilidad de funciones sino a partir del 1.o de Enero de 1964."
