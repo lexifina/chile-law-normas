@@ -1,0 +1,1 @@
+Art. 4º El personal de las Direcciones de Impuestos y de Contabilidad, tendrá pase libre por los Ferrocarriles del Estado, de acuerdo con el recorrido que fije el Director correspondiente según las necesidades del servicio y dentro de las disposiciones de fiscalizacion que establezca el reglamento.
