@@ -1,0 +1,2 @@
+Artículo tercero.- Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 44°, 45° y 49° del Estatuto del Club Deportivo Cultural "Olímpico Agrícola", Unidad Vecinal No. 11, Comuna de Macul, (ex-Club Deportivo "Olímpico Agrícola", Unidad Vecinal No. 37, Comuna de Ñuñoa) aprobado por Decreto Supremo de Interior 2.022 de 11 de Diciembre de 1970, Diario Oficial 27.885, de 1971, Expediente 2.087, Región Metropolitana.
+Inscríbase en los registros correspondientes.
