@@ -1,0 +1,1 @@
+Artículo quinto. La especificación establecida mediante el presente decreto estará sujeta a evaluación por el Ministerio de Transportes y Telecomunicaciones, por el período de un año desde su entrada en vigencia. Transcurrido dicho período, este organismo podrá proponer al Ministerio de Economía, Fomento y Reconstrucción su modificación.
