@@ -1,0 +1,7 @@
+SEÑALA COMO ZONA AFECTADA POR CATASTROFE LA PROVINCIA DE PETORCA, V REGION DE VALPARAISO
+Santiago, 26 de mayo de 1999.- Hoy se decretó lo que sigue:
+Núm. 3.144.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; en el decreto supremo Nº 104, de 29 de enero de 1977 de Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282, sobre ''Disposiciones Permanentes para Casos de Sismos o Catástrofes'' y sus modificaciones; y en el artículo 10 de la ley Nº 10.336, Orgánica de la Contraloría General de la República, en la ley Nº 19.061 y los decretos supremos números 306 y 466, de 1996, del Ministerio de Agricultura,
+Considerando:
+Que la sequía que afecta a diversos sectores del territorio nacional se ha manifestado con particular intensidad en algunas comunas, sectores de las mismas y provincia de Petorca de la V Región de Valparaíso. Que, como consecuencia del fenómeno climático descrito, se han producido daños de consideración que afectan seriamente a la agricultura, a la ganadería y a la disponibilidad de agua, tanto para el riego como para la bebida de las personas y, en general, a las actividades que realizan los habitantes de las zonas indicadas.
+Que la ocurrencia de los hechos reseñados reviste los caracteres de catástrofe lo que determina la necesidad de que los organismos competentes dispongan medidas urgentes ante esta emergencia, a fin de paliar los efectos de los perjuicios ya acaecidos y evitar nuevos daños.
+D e c r e t o:
