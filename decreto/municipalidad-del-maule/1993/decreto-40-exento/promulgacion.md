@@ -1,1 +1,0 @@
-Anótese, comuníquese a la Intendencia Regional Séptima Región, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones Municipales, regístrese y archívese.- José Sebastián Parra Zúñiga Alcalde.- Roberto Toledo Sepúlveda, Secretario Municipal.
