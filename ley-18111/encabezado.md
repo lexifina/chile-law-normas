@@ -1,0 +1,3 @@
+FIJA NUEVA FECHA DE ENTRADA EN VIGENCIA DEL SEGURO OBLIGATORIO PARA ACCIDENTES DEL TRANSITO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+PROYECTO DE LEY:
