@@ -1,0 +1,4 @@
+Artículo 10°- Para tener derecho a adquirir una vivienda, el asegurado y su grupo familiar deberán haber percibido un salario imponible, determinado como lo establece el artículo anterior, de una cuantía tal que el 35% de éste sea suficiente para cubrir el monto del interés de la amortización de la deuda, más los seguros de incendio y desgravamen y las respectivas contribuciones a los bienes raíces.
+Cuando el seleccionado sea pensionado de la Institución a la pensión podrán arroparse, en caso necesario, las rentas personales no imponibles que éste o su grupo familiar perciba.
+La efectividad de dichas rentas será comprobada por el Departamento de Asistencia Social del Servicio de Seguro Social.
+Lo dispuesto en los artículos 9° y 10° se entenderá sin perjuicio de lo establecido en el artículo 55 de la ley N° 16.391 y en su Reglamento.
