@@ -1,0 +1,1 @@
+Artículo 38.- La Subcomisión "Problemas Socioeconómicos y de Estudios" estará integrada por un Capitán o Grado equivalente, con los Oficiales o Clases que sean necesarios y por la Asistente Social que actuará como Asesora.

@@ -1,0 +1,1 @@
+Artículo 2.- Los Directores de Escuelas, Comandantes de Unidades y Jefes de Reparticiones a los cuales corresponde actividades en el proceso de Selección de Contingente, deberán dictar en cada oportunidad, las disposiciones particulares pertinentes, para la aplicación de las normas generales que contiene el presente Reglamento.

@@ -1,0 +1,2 @@
+Artículo 51.- Realizada la selección de los ciudadanos que se acuartelarán, el Jefe de la Comisión dejará en la categoría de "Disponibles" a los aptos no acuartelados.
+Estos ciudadanos no serán despachados hasta que, si es del caso, la Comandancia Local de la Defensa Civil efectúe la selección de los ciudadanos que prestarán servicios en esa Institución, conforme cuota e instrucciones resueltas por la Dirección General.

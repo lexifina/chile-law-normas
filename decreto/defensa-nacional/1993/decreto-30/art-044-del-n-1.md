@@ -1,0 +1,2 @@
+Artículo 44.- Las Unidades de Ejército, Armada y Fuerza Aérea, que guarnecen las Regiones IV - V - VI - VII - VIII - IX - X y Metropolitana, podrán aceptar sólo hasta un 10% de voluntarios aptos en su cuota de acuartelamiento.
+Las Unidades de las Regiones I - II - III - XI - XII podrán aceptar en su cuota de acuartelamiento el total de voluntarios domiciliados en sus respectivas jurisdicciones, siempre que ello no signifique eliminar ciudadanos llamados, aptos y sin problemas.
