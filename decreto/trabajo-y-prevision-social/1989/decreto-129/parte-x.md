@@ -1,0 +1,1 @@
+Fusiónase a contar del 31 de diciembre de 1989 en el Instituto de Normalización Previsional creado por el D.L N 3.502, de 1980, la Sección Especial de Previsión para los Empleados de la Compañía de Cervecerías Unidas.
