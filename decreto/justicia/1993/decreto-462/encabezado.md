@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CENTRO PARA VACUNAS EN DESARROLLO, CHILE", DE SANTIAGO Santiago, 23 de Abril de 1993.- Hoy se decretó lo que sigue:
+Núm. 462.- Vistos: estos antecedentes, lo dispuesto en el Artículo 23, inciso tercero del Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, lo informado por el Sr. Intendente de la Región Metropolitana, por el Sr. Subsecretario de Salud, por el Sr. Subsecretario de Relaciones Exteriores y por el Consejo de Defensa del Estado,
+Considerando: Que el director de la entidad don Myron Leviene, tiene calidad de extranjero transeúnte en el país, se le exime del trámite señalado en el artículo 8°, inciso primero, del citado Decreto Supremo N° 110, de 1979,
+Decreto:
