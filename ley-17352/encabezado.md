@@ -1,0 +1,2 @@
+MODIFICACION LEY N° 17.146, QUE CREO EL COLEGIO DE TECNICOS AGRICOLAS
+Por cuanto el Congreso Nacional ha dado su
