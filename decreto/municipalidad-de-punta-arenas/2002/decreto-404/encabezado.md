@@ -1,0 +1,2 @@
+ESTABLECE ORDENANZA SOBRE TRABAJOS EN BENEFICIO DE LA COMUNIDAD PARA CUMPLIR SENTENCIAS
+Por decreto alcaldicio Nº 404, de fecha 11 de marzo de 2002, la Ilustre Municipalidad de Punta Arenas estableció la siguiente Ordenanza Municipal sobre Trabajos en Beneficio de la Comunidad para Cumplir Sentencias dictadas por los Jueces de Policía Local, de la comuna de Punta Arenas, que comenzará a regir a contar del 1 de abril de 2002:
