@@ -1,0 +1,9 @@
+Apruébase la modificación del Plan Regulador Comunal de Santiago, aprobado por resolución Nº 26, de 7 de diciembre de 1989, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, en el sentido de modificar la letra e) de la Zona D, del artículo 22° de la Ordenanza Local del citado Plan Regulador en la forma que se indica:
+Agregar a continuación del inciso primero, substituyendo el actual punto aparte por un punto seguido, el siguiente nuevo párrafo:
+''Esta mayor altura de la edificación aislada sobre la continua, no se permitirá en el sector comprendido entre los fondos de predios de la acera norte de la calle Rosas, por el norte; los fondos de predio de la acera sur de calle Moneda, por el sur; el costado poniente de Avda. Ricardo Cumming, por el oriente, y los fondos de predio de la acera oriente de calle Chacabuco, por el poniente''.
+Agregar a continuación del inciso primero el siguiente nuevo inciso segundo, pasando el actual inciso segundo a ser tercero y así sucesivamente.
+''En el sector señalado no será aplicable esta disposición, manteniéndose en consecuencia las condiciones establecidas para la Zona ''D'', cuando se cumplan las siguientes condiciones:
+- Superficie predial mínima: 5.000 m² - Distancia mínima de 300 m., respecto de una Zona Típica o de un Sector de Conservación, medida desde el frente predial más cercano a dichas áreas.
+- Habilitación en subsuelo de la cuota de estacionamientos que determine la presente Ordenanza.
+- Destinar el 40% de la superficie a nivel de terreno a uso de área verde, considerando una profundidad de tierra mínima de 1,5 m. para posibilitar la plantación de especies arbóreas''.
+2º La Municipalidad de Santiago publicará en forma íntegra la presente resolución en el Diario Oficial y un extracto de la misma en un diario de los de mayor circulación en la comuna.
