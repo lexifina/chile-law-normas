@@ -1,0 +1,10 @@
+CREA LA RESERVA NACIONAL ROBLERIA DEL COBRE DE LONCHA, DE LA COMUNA DE ALHUE,
+Santiago, 25 de julio de 1996.- Hoy se decretó lo que sigue:
+Núm. 62 exento.- Visto: lo solicitado por la Corporación Nacional Forestal en oficio N° 693, de 23 de Julio de 1996; lo dispuesto en el decreto supremo N° 531, de 1967, del Ministerio de Relaciones Exteriores que, previa aprobación del Congreso Nacional, ordenó cumplir como Ley de la República la Convención para la Protección de la Flora, la Fauna y las Bellezas Escénicas Naturales de América, firmada en Washington el 12 de Octubre de 1940, lo prescrito por los artículos 19 N° 8 y 32 N° 8 de la Constitución Política de la República; el DFL. N° 294, de 1960, orgánico del Ministerio de Agricultura; el decreto N° 186, de 1994, del Ministerio de Agricultura; el comodato otorgado por la División El Teniente de la Corporación Nacional del Cobre a la Corporación Nacional Forestal, en terrenos ubicados en la Hacienda Loncha; y
+Considerando:
+Que es deber del Estado preservar la naturaleza;
+Que de acuerdo con lo establecido en el decreto supremo N° 531, del Ministerio de Relaciones Exteriores, se pueden crear Reservas Nacionales, con el objeto de preservar y aprovechar racionalmente las riquezas naturales y dar a la flora y fauna toda protección compatible con esos fines;
+Que las 5.870 hectáreas de la Hacienda Loncha otorgadas en comodato, contienen especies de flora y fauna que se encuentran en la categoría Vulnerable en la VI Región, la mayoría de ellas de carácter endémico, entre las que se encuentran el peumo (Cryptocarya alba), el boldo (Peumus boldus), el quillay (Quillaja saponaria), el hualo (Nothofagus glauca), y la palma chilena (Jubaea chilensis), especies que es necesario proteger en resguardo del disfrute y bienestar de toda la comunidad;
+Que la única vía de acceso a los terrenos otorgados en comodato se emplaza en la comuna de Doñihue, VI Región.
+Que la Institución que otorgó los terrenos en comodato tiene su sede administrativa en la ciudad de Rancagua, VI Región;
+D e c r e t o:
