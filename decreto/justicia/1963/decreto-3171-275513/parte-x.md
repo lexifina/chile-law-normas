@@ -1,0 +1,3 @@
+1.o- Apruébanse las reformas introducidas a los estatutos de la sociedad anónima denominada 'W. Schaub Sociedad Anónima Industrial y Comercial', autorizada por decreto supremo de Hacienda N.o 2.506, de 7 de Marzo de 1957, que constan de la escritura pública de fecha 30 de Marzo de 1962, otorgada ante el notario de Concepción don José Mateo Silva G., modificada por la escritura pública de fecha 17 de Junio de 1963, extendida ante el mismo notario.
+2.o- Las operaciones que efectúe la sociedad destinadas a cubrir el aumento de capital, estarán afectas a las disposiciones legales que rijan cuando ellas se realicen.
+Dese cumplimiento a las solemnidades establecidas en el artículo 440 del Código de Comercio.
