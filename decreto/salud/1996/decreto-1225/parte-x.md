@@ -1,4 +1,65 @@
 1º.- Califícase para 1997, los siguientes establecimientos de atención primaria de salud municipal como establecimientos de Desempeño Difícil, cuyas dotaciones corresponden al 24,91% del total nacional de dotaciones, el que asciende a 191.868 horas semanales. Ellos darán derecho a la asignación correspondiente en los porcentajes que a continuación se indica:
+30% de Asignación de desempeño dificil
+2,47% del total nacional de dotaciones= 19.016
+Región Comuna Establecimiento Sapu Tipo Jornadas
+8 Florida Cancha Los Monteros PSR 96
+9 Curarrehue Curarrehue CGR 732
+9 Lonquimay Lolén PSR 59
+9 Lonquimay Pedregoso PSR 12
+9 Lonquimay Icalma PSR 75
+9 Lonquimay Liucura PSR 75
+9 Curarrehue Reigolil PSR 60
+9 Lonquimay Troyo PSR 64
+5 Cartagena Cartagena CGU 1176
+1 General Lagos Alcérreca PSR 48
+1 General Lagos Visviri PSR 192
+9 Curarrehue Quiñenahuín PSR 192
+1 Colchane Enquelga PSR 44
+10 Mariquina Chan-Chan PSR 44
+9 Lonquimay Contraco PRS 54
+10 Quemchi Quemchi CGR 1012
+9 Curarrehue Maite PSR 56
+10 San Juan de la Bahía Mansa CGR 512
+10 Valdivia Curiñanco PSR 44
+7 Parral Los Canelos PSR 60
+9 Carahue La Cabaña PSR 109
+10 Lago Ranco Calcurrupe PSR 44
+1 Colchane Colchane PSR 132
+10 Lago Ranco Rupumeica PSR 44
+9 Lonquimay Sierra Nevada PSR 54
+10 Quinchao Apiao PSR 68
+9 Lonquimay Pichipehuenco PSR 49
+10 Cochamó Paso El León PSR 47
+9 Curarrehue Catripulli PSR 54
+10 Chaitén Villa Santa Lucía PSR 44
+10 Chonchi Chanquín PSR 44
+10 Quinchao Quenac PSR 68
+9 Lumaco Chanco PSR 60
+10 Purranque Bahía San Pedro PSR 109
+1 Camarones Codpa PSR 92
+10 Panguipulli Pirihueico PSR 66
+10 San Juan de la Aleucapi PSR 44
+1 Pica Cancosa PSR 44
+9 Lumaco Manzanar PSR 48
+9 Saavedra Deume PSR 205
+9 Saavedra Puaucho PSR 109
+5 Valparaíso Reina Isabel II CGU 1984
+8 Contulmo Los Huapes PSR 44
+9 Lumaco Pichi Pellahuén PSR 12
+10 Quinchao Cahuach PSR 68
+1 Putre Putre CGR 308
+8 Santa Juana Purgatorio PSR 80
+10 Mariquina Tripayante Centro PSR 44
+9 Melipeuco Alto Carén PSR 54
+10 Lago Ranco Illahuapi PSR 76
+7 Romeral Los Queñes PSR 68
+9 Carahue Matte y Sánchez PSR 49
+10 Lago Ranco Pocura PSR 44
+8 Tirúa Casa de Piedra PSR 44
+8 Santa Juana La Generala PSR 136
+10 Mariquina Alepue PSR 44
+9 Angol Vegas Blancas PSR 92
+10 Curaco de Vélez Huyar Alto PSR 44
 10 Chaitén Ayacara PSR 44
 5 Los Andes Río Blanco PSR 88
 10 Mariquina Mississippi PSR 44
@@ -34,7 +95,8 @@ Santa María PSR 88
 10 Lago Ranco Juan Santa María B. CGR 728
 10 San Pablo Pucopio PSR 144
 9 Traiguén Temulemu PSR 64
-4 La Serena Pedro Aguirre Cerda SAPU CGU 1243
+4 La Serena Pedro Aguirre
+Cerda SAPU CGU 1243
 10S San Juan de la Purrehuin PSR 86
 4 Río Hurtado Las Breas PSR 44
 9 Carahue Alto Yupehue PSR 49
@@ -80,7 +142,8 @@ Santa María PSR 88
 9 Galvarino Rucatraro PSR 62
 10 Osorno Juan Antonio Ríos CGU 1427
 5 Los Andes Municipal Nº 1 CGU 1155
-8 Coronel Puerto Norte Isla Sta. María PSR 88
+8 Coronel Puerto Norte Isla
+Sta. María PSR 88
 10 Puerto Varas Peulla PSR 44
 1 Huara Chiapa PSR 44
 4 Vicuña Huanta PSR 44
@@ -303,7 +366,8 @@ Santa María PSR 88
 10 Ancud Linao PSR 44
 10 Valdivia Las Animas CGU 1331
 13 La Pintana San Rafael SAPU CGU 4169
-2 San Pedro San Pedro de Atacama PSR 308
+2 San Pedro San Pedro de
+Atacama PSR 308
 8 Portezuelo Portezuelo CGR 849
 9 Carahue Puyangue PSR 54
 10 Fresia Las Cruces PSR 44
@@ -392,7 +456,8 @@ Santa María PSR 88
 4 Ovalle Mantos de Hornillos PSR 44
 5 Olmué Olmué CGR 1012
 7 Constitución Pellines PSR 98
-8 Tirúa Isabel Jiménez Riquelme CGR 1048
+8 Tirúa Isabel Jiménez
+Riquelme CGR 1048
 9 Pucón San Pedro PSR 54
 10 Quellón Candelaria PSR 79
 9 Imperial Alto Boroa PSR 68
@@ -418,7 +483,8 @@ Santa María PSR 88
 2 Calama Montt CGU 1848
 6 Navidad Pupuya PSR 40
 6 Navidad Rapel PSR 40
-6 Navidad San Vicente de Pucal PSR 40
+6 Navidad San Vicente de
+Pucal PSR 40
 7 Linares Los Hualles PSR 100
 7 Retiro Camelia PSR 143
 7 San Clemente Vilches PSR 103
@@ -441,10 +507,12 @@ Santa María PSR 88
 8 Los Alamos Los Alamos CGR 1452
 9 Imperial Bochoco PSR 68
 13 Cerro Navia Cerro Navia SAPU CGU 3201
-13 Conchalí Dr. Lucas Sierra SAPU CGU 2821
+13 Conchalí Dr. Lucas
+Sierra SAPU CGU 2821
 7 Yerbas Buenas Maitencillo PSR 113
 8 Tomé Rafael PSR 264
-9 Melipeuco Santa María de Llaima PSR 54
+9 Melipeuco Santa María de
+Llaima PSR 54
 9 Saavedra Ranco PSR 100
 9 Vilcún Codinhue PSR 64
 10 Ancud Quetalmahue PSR 44
@@ -456,12 +524,14 @@ Santa María PSR 88
 13 Colina Colina SAPU CGR 5103
 2 Calama Chiu Chiu PSR 44
 6 Chimbarongo Codegua PSR 120
-6 Pichilemu Cardonal de Panilongo PSR 110
+6 Pichilemu Cardonal de
+Panilongo PSR 110
 8 Tomé Coliumo PSR 44
 9 Saavedra Puerto Domínguez PSR 214
 4 Canela Jabonería PSR 44
 6 Paredones Bucalemu PSR 89
-6 Pichidegua San José de Marchigüe PSR 61
+6 Pichidegua San José de
+Marchigüe PSR 61
 7 Pelarco Pelarco CGR 647
 8 Cañete Pucuno PSR 76
 9 Collipulli Maica PSR 98
@@ -480,7 +550,8 @@ Santa María PSR 88
 5 Petorca Pedegua PSR 122
 10 Chonchi Rauco PSR 44
 8 Los Alamos Pangue PSR 64
-9 Angol Colonia Manuel Rodríguez PSR 92
+9 Angol Colonia Manuel
+Rodríguez PSR 92
 9 Perquenco Pitraco PSR 56
 10 Chonchi Los Petanes PSR 44
 10 Los Muermos Los Muermos SAPU CGR 972
