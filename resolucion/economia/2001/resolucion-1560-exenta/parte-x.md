@@ -1,0 +1,7 @@
+1º Autorízase a Inspectorate Griffith Chile S.A., RUT 96.577.690-7, representada legalmente por el Sr. José Luis Valdés Jaque, RUT 7.507.415-8, ubicado en Avda. Los Leones Nº 1871, Providencia, Santiago, como Laboratorio o Entidad de Certificación e Inspección de los Productos de Combustibles que se indican en la tabla del considerando 1º de la presente resolución.
+2º La presente autorización sólo será válida para ejercer con la infraestructura física y humana evaluada por SEC, en la dirección individualizada anteriormente y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente R. Ex. y lo establecido en los protocolos SEC indicados en la tabla del considerando 1º de la presente resolución.
+3º Los profesionales habilitados para firmar los certificados de aprobación correspondientes a dicho laboratorio o entidad de certificación, y que cumplen con los requisitos establecidos en la normativa legal vigente, serán los siguientes:
+Sr. Juan Antonio Méndez Morales, RUT 8.598.328-8, y
+Sr. Marco Antonio Olivares Barahona, RUT 5.780.210-3.
+4º Establécese como número de inscripción del Laboratorio o Entidad de Certificación el Código 25.
+5º La presente resolución exenta entrará en vigencia a partir de la fecha de publicación en el Diario Oficial, trámite que será de cuenta de Inspectorate Griffith Chile S.A.
