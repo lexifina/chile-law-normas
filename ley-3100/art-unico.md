@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para vender al señor Tomas S. Capella una estension de terrenos fiscales que mide ochocientos setenta i tres metros sesenta i cinco centímetros cuadrados de superficie, situados en la última manzana sur-poniente de la calle Baquedano del puerto de Iquique, previa retasacion de dichos terrenos, que deberá verificarse por una Comision que designará el Presidente de la República.
+Para la retasacion, la Comision tomará como base el promedio de los precios de venta efectuados durante los últimos cinco años.
