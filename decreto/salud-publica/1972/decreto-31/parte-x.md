@@ -1,0 +1,1 @@
+"La prórroga de los contratos del personal civil de los Servicios Fiscales, dispuesta en el decreto supremo Nº 2.268, publicado en el Diario Oficial de 21 de Enero último, se hará extensivamente a los profesionales funcionarios de los referidos Servicios, regidos por la ley Nº 15.076."
