@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA N° 1 SOBRE DERECHOS MUNICIPALES Núm. 621.- La Serena, 23 de noviembre de 1995.- Vistos y Considerando: La Ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios, aprobada con fecha 23 de enero de 1995; los acuerdos del Concejo Comunal de La Serena, de fecha 25 de octubre de 1995 y 8 de noviembre de 1995, y las facultades inherentes a mi cargo otorgada por la Ley N° 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
