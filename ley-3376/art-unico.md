@@ -1,0 +1,2 @@
+Artículo único.- Autorízase al Presidente de la República para adquirir, prévia tasacion de peritos i por un precio que no exceda de veinte pesos el metro cuadrado, el sitio de propiedad de doña Hortensia Bascuñan de Fernández, ubicado en la calle 6 Oriente, esquina de Alameda, de la ciudad de Talca, a fin de completar el terreno fiscal colindante para poder destinarlo, en esta forma, a la construccion de un edificio para escuela pública.
+El gasto se deducirá de los fondos destinados a edificación escolar por la lei núm. 3,069, de 21 de Marzo de 1916.
