@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los importantes servicios prestados al pais por el señor don Amado Pissis, concédese a su viuda, la señora Emilia Vicuña, viuda de Pissis, i a su hija la señorita Enriqueta Pissis Vicuña, una pension anual de dos mil pesos, de que gozarán con arreglo a la lei de montepío militar.
