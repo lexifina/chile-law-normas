@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Refinería de Petróleo Concón S.A.", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 22 de enero, 5 de julio y 17 de octubre de 1996, otorgadas ante el Notario Público de Viña del Mar, doña Irma Naranjo Quaglia.
