@@ -1,1 +1,1 @@
-Art. 205. Las naves que zarpen durante el día y hasta la hora de clausura del puerto indicada en el Art. 241, serán despachadas por el funcionario marítimo respectivo, dos horas antes de la fijada para salida. Las naves que zarpen durante la noche, entre la hora de clausura y de la apertura del Puerto, serán despachadas en el momento de su salida, de acuerdo con el Art. 242 de este Reglamento.
+Artículo 205° (DEL NUM. Nº2).- Derogado.

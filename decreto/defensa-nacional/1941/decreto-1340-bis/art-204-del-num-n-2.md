@@ -1,1 +1,1 @@
-Art. 204. Si de la confrontarán se dedujere el desembarco de alguno de los tripulantes o pasajeros, procederá a hacer las indagaciones del caso y cuando se trate de alguno de los detenidos a que se refieren los artículos 52 y 53. hará efectiva la responsabilidad del capitán, poniendo los hechos en conocimiento del representante consular y de la Autoridad Administrativa. Mientras tanto, suspenderá el zarpe de la nave hasta la aprehensión y restitución a bordo del o de los prófugos o resolución de la expresada autoridad.
+Artículo 204° (DEL NUM. Nº2).- Derogado.

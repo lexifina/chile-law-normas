@@ -1,1 +1,1 @@
-Art. 64. Si en la inspección de recepción de una nave, aparecieran individuos embarcados que no figuren en los documentos de la nave (rol y lista de pasajeros) su capitán incurrirá en multa, salvo que lo hubiere denunciado al capitán de puerto, quien lo comunicará a su vez al capitán de puerto del puerto de salida de la nave, para que se corrija la lista de pasajeros o rol dejados, con fines estadísticos.
+Artículo 64° (DEL NUM. Nº2).- Derogado.
