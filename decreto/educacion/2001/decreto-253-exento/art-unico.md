@@ -1,0 +1,1 @@
+Artículo único: Declárase monumento histórico la iglesia de Santo Domingo, ubicada en calle Gregorio Cordovez Nº 235, de La Serena, comuna de La Serena, provincia de Coquimbo, IV Región, cuyos límites están demarcados según polígono A, B, C, D, E, F, G, H, I, J, K, A, en plano adjunto que forma parte del presente decreto.
