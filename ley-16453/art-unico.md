@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, en la hoja de servicios de don Oscar Eduardo Aranda Ross, 14 años y 4 meses que sirvió como profesor de la Escuela Agrícola de Laguna Verde, de la Fundación "Domingo Otaegui", desde el 1.o de Marzo de 1940 hasta el 31 de Julio de 1954.
+El gasto que demande la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
