@@ -1,0 +1,2 @@
+APRUEBA CONVENCIÓN SOBRE EL ESTATUTO DE LOS REFUGIADOS
+NUM. 287.- Santiago, 8 de junio de 1972.- SALVADOR ALLENDE GOSSENS, Presidente de la República de Chile.
