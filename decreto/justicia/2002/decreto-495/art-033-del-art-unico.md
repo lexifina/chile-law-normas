@@ -1,0 +1,1 @@
+ARTICULO 33º: Cambio de defensor. El imputado o acusado tendrá derecho a solicitar en cualquier momento, con fundamento plausible, el cambio de su defensor penal público, petición sobre la cual se pronunciará el Defensor Regional. El reemplazante será designado por el imputado o acusado en la forma indicada en el artículo anterior.

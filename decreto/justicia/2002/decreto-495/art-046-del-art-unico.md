@@ -1,0 +1,1 @@
+ARTICULO 46º: Balance final. Las personas naturales y jurídicas que presten defensa penal pública en conformidad a la ley deberán entregar, al término del período para el que fueron contratadas, un informe en el cual se contenga el balance final de su gestión.

@@ -1,0 +1,2 @@
+ARTICULO 11º: Ponderación. Las bases deberán contener la ponderación de cada uno de los criterios y factores que se evaluarán. Además, deberán señalar la forma en que asignarán los puntajes; las puntuaciones máximas y mínimas para cada criterio, factor, subcriterio y subfactor que se determinen.
+Las bases podrán establecer puntajes mínimos de calificación por grupos de criterios o factores, así como etapas en la evaluación.
