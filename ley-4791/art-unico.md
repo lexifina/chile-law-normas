@@ -1,0 +1,1 @@
+Artículo único. Apruébase el contrato y el contrato suplementario celebrado entre el Gobierno y la Chile Telephone Company Ltd. y que consta de las escrituras extendidas ante el notario don Pedro N. Cruz, con fecha 7 de Diciembre de 1929.
