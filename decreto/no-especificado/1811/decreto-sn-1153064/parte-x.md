@@ -1,0 +1,1 @@
+Guárdese i cúmplase lo contenido en el presente reglamento; i, respecto de haberse publicado ya por bando de órden de S. A. en la mañana de este dia, tómese razon en los tribunales, oficinas i cuerpos militares, sáquense prontamente por la escribanía los testimonios necesarios para circular a todo el Reino, i archívese orijinal en la secretaría.
