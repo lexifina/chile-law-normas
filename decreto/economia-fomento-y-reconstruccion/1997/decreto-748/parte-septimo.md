@@ -1,6 +1,8 @@
 Artículo séptimo.- Las propiedades fiscales, municipales y particulares que se verán afectadas por el servicio predial de la servidumbre, así como los bienes nacionales de uso público que se ocuparán, producto de la ruta seguida por el gasoducto, se individualizan a continuación:
-Listado de Bienes Fiscales, Municipales y Particulares Lateral Valparaíso
-NOTA: Ver listado en Diario Oficial N° 36.012 del día miércoles 11 de marzo de 1998 página 5
+Listado de Bienes Fiscales, Municipales y
+Particulares Lateral Valparaíso
+NOTA: Ver listado en Diario Oficial N° 36.012 del
+día miércoles 11 de marzo de 1998 página 5
 Listado de Bienes Nacionales de Uso Público Lateral Valparaíso
 Nº Rol Comuna Nombre Propietario Nombre Predio
 SR Viña del Mar Fisco Estero Laja
@@ -9,7 +11,8 @@ SR Viña del Mar Fisco Camino Pav. Quilpué-
 Reñaca
 SR Viña del Mar Fisco Estero Reñaca
 Listado de Bienes Fiscales, Municipales y Particulares Lateral Quintero
-NOTA: Ver listado en Diario Oficial N° 36.012 del día miércoles 11 de marzo de 1998 página 5
+NOTA: Ver listado en Diario Oficial N° 36.012 del día miércoles 11
+de marzo de 1998 página 5
 Listado de Bienes Nacionales de Uso Público Lateral Quintero
 Nº Rol Comuna Nombre Propietario Nombre Predio
 SR Limache Fisco Canal
@@ -44,7 +47,8 @@ SR Quintero Fisco Ruta F-216 S/Pav.
 Quintero
 SR Puchuncaví Fisco Ruta F-180 S/Pav.
 Ventanas
-Listado de Bienes Fiscales, Municipales y Particulares Lateral La Calera
+Listado de Bienes Fiscales, Municipales y Particulares Lateral La
+Calera
 Nº Rol Comuna Nombre Propietario Nombre Predio
 332-257 Limache Coop. Los Laureles B C E N 3 (Válvula,
 Intersección)
@@ -208,7 +212,8 @@ SR La Calera Fisco Ruta F-310 S/Pav. La Calera
 SR La Calera Fisco Canal Calle Larga
 SR La Calera Fisco Camino Internacional CH-60
 SR La Calera Fisco FF.CC. Valparaíso-Santiago
-Listado de Bienes Fiscales, Municipales y Particulares Lateral Concón
+Listado de Bienes Fiscales, Municipales y Particulares Lateral
+Concón
 Nº Rol Comuna Nombre Propietario Nombre Predio
 5001-10 Limache Muencke Schneidewing Fundo Con-Con Alto
 Jorge (Intersección)
@@ -220,7 +225,8 @@ Alberto L
 5001-4 Viña del Mar No identificado
 5001-4 Viña del Mar No identificado
 SR Viña del Mar ENAP Oleoducto Petróleo
-Listado de Bienes Nacionales de Uso Público Lateral Concón
+Listado de Bienes Nacionales de Uso Público Lateral
+Concón
 Nº Rol Comuna Nombre Nombre Predio
 Propietario
 SR Viña del Mar Fisco Ruta F-128 S/Pav.
