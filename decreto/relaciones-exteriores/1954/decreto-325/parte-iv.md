@@ -1,0 +1,2 @@
+ARTICULO IV
+Durante la vigencia del presente Acuerdo y de no establecerse condiciones más favorables aplicables en virtud del Artículo I, Chile concederá a los vinos españoles que vengan provistos de certificados expedidos por el Consejo Regulador de la denominación de origen Jerez-Xerez-Sherry, los actuales derechos convenidos de 4 pesos chilenos por litro. En el mencionado documento se certificará que los vinos cuya relación figura en el mismo son productos genuinos de la Zona Jerez-Xere/r Sherry.
