@@ -1,1 +1,0 @@
-Artículo séptimo transitorio. Mientras exista el Instituto de Investigaciones Geológicas, corporación de derecho privado, cuya personalidad jurídica le fue concedida por decreto N.o 5,453, del Ministerio de Justicia, de 26 de Noviembre de 1957, el Servicio de Minas del Estado podrá valerse de él, mediante los convenios del caso, para cumplir sus fines.
