@@ -1,0 +1,3 @@
+1º.- Declárase Norma Oficial de la República de Chile, la norma técnica confeccionada por el Instituto Nacional de Normalización que se indica a continuación:
+NCh 997. Of. 77. Andamios - Terminología y Clasificación.
+2º.- La norma aprobada en el número anterior deberá ser publicada íntegramente en la revista u órgano de difusión del Instituto Nacional de Normalización, el que deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionará gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que se trata.
