@@ -1,0 +1,2 @@
+Y teniendo presente que el Congreso Nacional ha rechazado las observaciones formuladas por el Ejecutivo al proyecto que modifica la ley N.o 5,427, sobre Impuesto a las Herencias, Asignaciones y Donaciones, e insistido en la aprobación del proyecto de ley que precede de acuerdo con el artículo 54.o de la Constitución Política; por tanto, publíquese y llévese a efecto como ley de la República.
+Santiago, a veinte de Julio de mil novecientos cincuenta y nueve.- JORGE ALESSANDRI RODRIGUEZ.- Eduardo Figueroa G.
