@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Guillermo Barrios Vargas", a la Escuela Básica G No. 372 (Ex-Escuela No. 11) de la localidad de Arboleda Grande, comuna de Salamanca, provincia de Choapa, IV Región de Coquimbo.
