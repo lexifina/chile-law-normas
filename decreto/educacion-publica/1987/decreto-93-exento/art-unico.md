@@ -1,0 +1,3 @@
+Artículo único.- Modificase el artículo único del decreto exento de Educación No. 81 de 1983 que autoriza el funcionamiento del Centro de Formación Técnica SOEDUC de Santiago y Sede Viña del Mar y el artículo lo del decreto exento de Educación No. 115 de 1984, que autoriza el funcionamiento de la Sede San Felipe, en el sentido de trasladar la casa central de la institución y redistribuir el número de inscripción de las sedes, quedando como sigue: V Región: Sede Central, Ciudad San Felipe, Registro No. 95. V Región: Sede No. I del Registro No. 95, Ciudad Viña del Mar.
+Reg. Metropolitana: Sede No. 2 del Registro No. 95 Ciudad Santiago.
+Téngase presente para todos los efectos legales y administrativos.
