@@ -1,0 +1,6 @@
+PROMULGA ACUERDO INTERPRETATIVO, SUPLEMENTARIO Y MODIFICATORIO DEL CONVENIO CON LA ORGANIZACION EUROPEA PARA LA INVESTIGACION ASTRONOMICA EN EL HEMISFERIO AUSTRAL (ESO) PARA EL ESTABLECIMIENTO DE UN OBSERVATORIO ASTRONOMICO EN CHILE
+Núm. 1.766.- Santiago, 3 de diciembre de 1996.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1), de la Constitución Política de la República.
+Considerando: Que con fecha 18 de abril de 1995 se suscribió en Garching, República Federal de Alemania, entre el Gobierno de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral (ESO) el Acuerdo, y sus Anexos A y B, Interpretativo, Suplementario y Modificatorio del "Convenio entre el Gobierno de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral para el Establecimiento de un Observatorio Astronómico en Chile", suscrito el 6 de noviembre de 1963 y publicado en el Diario Oficial de 4 de abril de 1964 .
+Que dicho Acuerdo fue aprobado por el Congreso Nacional, según consta en el oficio Nº 1263, de 10 de septiembre de 1996, de la Honorable Cámara de Diputados.
+Que con fecha 2 de diciembre de 1996 se efectuó, en Santiago, el Canje de los Instrumentos de Ratificación y de Aprobación del mencionado Acuerdo.
+D e c r e t o:
