@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase por un período de dos años la concesión de exploración "La Torta", otorgada a Geotérmica del Norte S.A. por decreto supremo 167, de fecha 10 de octubre de 2001 y publicado en el Diario Oficial con fecha 8 de febrero de 2002, a contar del término del período original de exploración, esto es, desde el día 8 de febrero de 2004.
