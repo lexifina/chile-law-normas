@@ -1,0 +1,1 @@
+Artículo 2.o Atendida su naturaleza las aguas son muebles, pero destinadas al uso, cultivo o beneficio de un inmueble, se reputan inmuebles.

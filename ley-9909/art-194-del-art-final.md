@@ -1,0 +1,1 @@
+Artículo 194. El que tiene a beneficio un acueducto en su heredad, puede oponerse a que se construya otro en ella, ofreciendo paso por el suyo a las aguas de que otra persona quiera hacer uso, con tal que de ello no se siga un perjuicio notable al que quiera abrir el nuevo acueducto.

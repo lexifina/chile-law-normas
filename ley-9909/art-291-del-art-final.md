@@ -1,0 +1,1 @@
+Artículo 291. Comprobada la existencia de aguas subterráneas, el interesado deberá solicitar la merced respectiva con arreglo a lo dispuesto en el Título precedente y a lo prevenido en el artículo 52.
