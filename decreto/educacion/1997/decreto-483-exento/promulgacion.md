@@ -1,1 +1,1 @@
-Santiago, 22 de mayo de 1977.- Jaime Pérez de Arce Araya, Subsecretario de Educación.
+Santiago, 22 de mayo de 1997.- Jaime Pérez de Arce Araya, Subsecretario de Educación.
