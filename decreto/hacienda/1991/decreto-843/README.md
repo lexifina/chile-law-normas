@@ -1,6 +1,6 @@
 # Decreto 843 de 1991, Ministerio de Hacienda: DEFINE LOCALIDADES PARA EFECTOS DEL PAGO DE VIATICOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=15903&idVersion=1991-10-09>
-- Date: 1991-10-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de octubre de 1991 (1991-10-09); publicada en el Diario Oficial el 9 de octubre de 1991, promulgada el 24 de septiembre de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=15903&idVersion=1992-02-27>
+- Date: 1992-02-27 (LeyChile (BCN), versión «Última Versión» vigente desde el 27 de febrero de 1992 (1992-02-27))
 - Text layer: html
 - Units: 1
