@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Libro de la Defensa del Estado de Chile, como informe que explicita aspectos esenciales de la política de defensa nacional, cuyo contenido se adjunta en documento anexo que forma parte integrante de este decreto.
