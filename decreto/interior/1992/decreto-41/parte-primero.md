@@ -1,0 +1,2 @@
+Artículo Primero: Sustitúyese la letra c) del artículo 19 del Decreto Supremo N° 1.500 de 1980, del Ministerio del Interior, por la siguiente:
+-"c) A los hijos en edad escolar de cualquier nivel de la enseñanza educacional, de los funcionarios de las Fuerzas Armadas muertos en un atentado terrorista, de Carabineros de Chile, de Policía de Investigaciones de Chile y de Gendarmería de Chile, muertos en acto de servicio, sea por atentado terrorista o un hecho delictual común, y"
