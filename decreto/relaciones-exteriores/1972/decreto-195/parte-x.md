@@ -1,0 +1,1 @@
+POR TANTO, y en uso de la facultad que me confiere el N° 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleven a efecto en todas sus partes, como leyes de la República, publicándose copias autorizadas de sus textos en el Diario Oficial.
