@@ -1,0 +1,5 @@
+Cursa con alcance resolución Nº 146 de 1998, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones X Región
+Núm. 39.- Puerto Montt, 7 de enero de 1999.
+Esta Contraloría Regional de Los Lagos ha tomado razón del documento del rubro - en virtud del cual se prorrogan doce contratos de concesión para la operación de establecimientos que practiquen revisiones técnicas de vehículos motorizados y sus remolques en la Región de Los Lagos, aprobados por las resoluciones que indica el mismo documento - en atención a las razones de interés público expuestas en la parte considerativa de la resolución de la especie y en el entendido que esa Secretaría Regional Ministerial adoptará todas las medidas conducentes a que en el más breve plazo se inicie el nuevo proceso de licitación para la concesión de operación de los establecimientos ya mencionados.
+Saluda atentamente a Ud., Raúl Roa Sandoval, Contralor Regional de Los Lagos Subrogante.
+Al señor Secretario Regional Ministerial de Transportes y Telecomunicaciones X Región de Los Lagos Puerto Montt.
