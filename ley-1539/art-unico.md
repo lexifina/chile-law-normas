@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Sociedad denominada "Union Universal de Señoras i socorros Mútuos de Iquique", el permiso requerido por el artículo 556 del Código Civil para que pueda conservar, durante treinta años, la posesion de un bien raiz que tiene adquirido en la calle de Amunátegui de la ciudad de Iquique.
