@@ -1,5 +1,4 @@
 SUSPENDE LA IMPORTACION, FABRICACION, VENTA, DISTRIBUCION Y APLICACION DEL PENTACLOROFENOL
-(Resolución)
 Santiago, 27 de julio de 1999.- Hoy se resolvió lo que sigue:
 Núm. 2.226 exenta.- Vistos: El decreto ley Nº 3.557 de 1980 sobre Protección Agrícola, la ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero, el decreto Nº470 de Agricultura del 9 de diciembre de 1996, y lo informado por el Programa Conjunto FAO/PNUMA para la aplicación del Procedimiento de Consentimiento Informado Previo-PICP en Documentos de Orientación para la Aplicación de Decisiones, Roma-Ginebra 1992 y 1996, y las facultades que invisto como Director Nacional de la Institución,
 Considerando:
