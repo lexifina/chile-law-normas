@@ -1,0 +1,7 @@
+Artículo primero: Autorízase, según lo dispuesto por el Artículo 7° del D.L. N° 1.939, de 1977, modificado por la Ley N° 19.256, a la persona natural, de nacionalidad argentina que más adelante se individualiza, para adquirir el dominio del inmueble que se singulariza a continuación, mediante su compra a su propietaria doña Luisa del Tránsito Santander Emmott:
+Solicitante Lucrecia Faraldo-Victorica, D.N.I. N° 12.777.987, con permiso de Permanencia Definitiva en el país. C.I.E.
+N° 9.546.819-5, domiciliada en Punta Arenas y casada en régimen de sociedad conyugal con don René Miguel Venegas Olmedo, médico, de nacionalidad chilena y también residente en Punta Arenas.
+Inmueble Propiedad ubicada en radio urbano, calle Manantiales N° 103, que corresponde al lote N° 10 de la manzana N° 26 de la Población Gobernador Viel.
+Comuna/Región Comuna de Punta Arenas, Provincia de Magallanes, XII Región, de Magallanes y Antártica Chilena.
+Inscripción Inmueble inscrito a fs. 1856 vta. N° 1239 en el Registro de Propiedad del Conservador de Bienes Raíces de Punta Arenas, correspondiente al año 1989.
+Déjase establecido que la materialización de la adquisición en dominio del inmueble referido, por la persona natural antes individualizada, deberá regirse, en todo, por las normas legales chilenas vigentes en materia de sociedad conyugal, por no haber acreditado la solicitante ejercer o desempeñar una profesión u oficio separados de los de su cónyuge.
