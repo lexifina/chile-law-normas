@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en diarios de circulación regional y transcríbase.- Rodrigo Gómez Peña, Secretario Regional Ministerial de Vivienda y Urbanismo, Región de Aysén.
