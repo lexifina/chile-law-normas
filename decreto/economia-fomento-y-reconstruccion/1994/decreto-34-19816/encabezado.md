@@ -1,0 +1,9 @@
+ESTABLECE VEDA BIOLOGICA PARA EL RECURSO SARDINA ESPAÑOLA EN LAS AREAS DE PESCA CORRESPONDIENTES A LAS REGIONES QUE INDICA
+Núm. 34 exento.- Santiago, 11 de Febrero de 1994.- Visto: Lo informado por la Subsecretaría de Pesca en Memorándum Técnico N°061, de 1994 del Departamento de Pesquerías; lo informado por el Instituto de Fomento Pesquero; lo establecido en el artículo 32 N° 8 de la Constitución Política de la República; la Ley N°18.892 y sus modificaciones; el DFL N° 5, de 1983; el Decreto N°1.407, de 1991, del Ministerio del Interior; las Resoluciones N°55, y N°456, ambas de 1992, de la Contraloría General de la República; los Oficios N°092 y N°093 ambos de 1994, de la Subsecretaría de Pesca, dirigidos a los Consejos Zonales de Pesca de la I y II Región y de la III y IV Región, respectivamente;
+Considerando:
+Que corresponde al Estado establecer medidas de conservación y de administración tendientes a lograr una efectiva protección y un aprovechamiento integral de los recursos hidrobiológicos.
+Que es necesario establecer una veda biológica para el recurso Sardina Española (Sardinops sagax musica) que se encuentra en estado crítico, con el objeto de proteger esta especie durante el período de desove principal, época en que experimenta congregación reproductiva costera y modificaciones en su conducta que la hacen más vulnerable a los artes de pesca.
+Que los antecedentes aportados por el Instituto de Fomento Pesquero permiten limitar el área sujeta a veda biológica en términos longitudinales, sin descuidar la debida protección al stock desovante de esta especie.
+Que este período de veda podrá ser modificado de conformidad a la evolución del proceso de desove que presente la especie.
+Que se ha comunicado previamente a los Consejos Zonales de pesca de la I y II Región y III y IV Región, según se establece en el artículo 3° del D.S. N°430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Decreto:
