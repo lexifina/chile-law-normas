@@ -1,0 +1,2 @@
+Anótese y publíquese.- Sergio Gaete Rojas, Ministro de Educación Pública.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted.- René Salamé Martín, Subsecretario de Educación Pública.
