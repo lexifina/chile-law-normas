@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Derecho Privado de Adelanto y Desarrollo de Curanilahue'', la cual podrá usar indistintamente la sigla ''CORPOCHUE'', con domicilio en la provincia de Arauco, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de diciembre de 1997, y 30 de diciembre de 1998, ambas otorgadas ante el Notario Público de Curanilahue, don Nazael Hernán Riquelme Espinoza.
