@@ -1,3 +1,0 @@
-MODIFICA DECRETO Nº 235 EXENTO, DE 2000
-Núm. 252 exento.- Santiago, 28 de junio de 2000.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el decreto exento Nº 235 de 2000, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 654, de 1994, del Ministerio del Interior; la resolución Nº 520, de 1996, de la Contraloría General de la República; la comunicación previa al Consejo Zonal de Pesca de la I y II Regiones.
-D e c r e t o:
