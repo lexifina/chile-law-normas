@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese y archívese.- Fermín Fierro Luengo, Alcalde.- Aldo E. Sanhueza Aguayo, Secretario Municipal.
