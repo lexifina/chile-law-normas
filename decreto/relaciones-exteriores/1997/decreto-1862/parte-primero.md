@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile, decide dar estricto y fiel cumplimiento a la resolución Nº 1.132, de 1997, del Consejo de Seguridad de las Naciones Unidas, por la cual adopta diversas medidas en contra de la República de Sierra Leona.
