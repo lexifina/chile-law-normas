@@ -1,0 +1,1 @@
+Artículo Sexto: Los beneficiar de esta ley deberán presentar para solicitar esta asignación los siguientes documentos: finiquito autorizado por la Inspección del Trabajo y declaración jurada, en la que manifiesten y declaren reunir los requisitos de la Ley N° 19.040.
