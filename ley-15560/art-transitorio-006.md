@@ -1,0 +1,1 @@
+Artículo 6.o- El funcionario que actualmente sirve el cargo de Oficial de Presupuestos en la Dirección de Industria y Comercio, será encasillado en la 5a. Categoría de la Planta Directiva Profesional y Técnica, como Contador Oficial de Presupuestos, sin necesidad de nuevo nombramiento."

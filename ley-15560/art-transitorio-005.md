@@ -1,0 +1,1 @@
+Artículo 5.o- La primera diferencia de sueldo que resulte del encasillamiento a que se refiere la presente ley, no ingresará a las respectivas Instituciones de Previsión, sino que será de beneficio del personal.
