@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese el decreto supremo Nº 846, de Hacienda de 1989, en su texto reemplazado por el decreto supremo Nº 1.074, de Hacienda, de 1991; y modificado por los decretos supremos Nº 496, de Hacienda, de 1992, Nº 188, de Hacienda de 1993, y Nº 690, de Hacienda, de 1996, por el siguiente texto:
