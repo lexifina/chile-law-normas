@@ -1,0 +1,1 @@
+1° Promúlgase el Acuerdo N° 122 del Concejo Municipal de Estación Central de fecha 12 de Septiembre de 1995, mediante el cual acordó Aprobar la Ordenanza Municipal N° 22 sobre el Cobro de los Derechos de Aseo para los predios exentos del impuesto territorial y cuyo texto es el siguiente:
