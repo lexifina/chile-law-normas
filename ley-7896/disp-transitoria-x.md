@@ -1,0 +1,1 @@
+Artículo Transitorio. Mientras exista en el país el racionamiento de vehículos motorizados, sus repuestos, combustible, cemento y en general, de todos aquellos artículos indispensables para la instalación y funcionamiento de la industria siderúrgica, se le dará preferencia a éste en su distribución".
