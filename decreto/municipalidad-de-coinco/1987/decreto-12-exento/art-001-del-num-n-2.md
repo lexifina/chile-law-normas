@@ -1,0 +1,1 @@
+ARTICULO 1°.- La presente Ordenanza tiene por objeto regular la forma de girar los derechos municipales y el monto de los mismos que deben pagar las personas naturales o jurídicas sean de derecho público o privado, que obtengan de la I. Municipalidad de Coínco, una concesión, un permiso o reciban un servicio.
