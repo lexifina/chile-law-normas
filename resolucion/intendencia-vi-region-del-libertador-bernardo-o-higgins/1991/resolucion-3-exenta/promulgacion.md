@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese según indica el texto y archívese.- Juan Ramón Núñez Valenzuela, Intendente de la Sexta Región.- Pedro Soto Díaz, Contralor Regional Sexta Región.- Juan Rivas Larraín, Ministro I.C. Apelaciones Rancagua.- Carlos Rojas Labra, Secretario Comisión.
