@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa.
+Lo que se transcribe para su conocimiento.- Aníbal F. Labarca Ricci, Coronel, Subsecretario de Guerra Nacional.
