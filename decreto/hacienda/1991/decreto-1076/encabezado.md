@@ -1,0 +1,7 @@
+CONSTITUYE COMISION ASESORA PARA COORDINAR LA EJECUCION DEL SEGUNDO PROYECTO DE GESTION DEL SECTOR PUBLICO, TAL 2
+Núm. 1.076.- Santiago, 13 de Noviembre de 1991.- Vistos: Lo dispuesto en el artículo 32 N° 8, de la Constitución Política de la República de Chile; el N° 5, letra A, del artículo 6° de la Resolución N° 600, de la Contraloría General de la República, de 31 de julio de 1980, y
+Considerando:
+Que se ha suscrito un Convenio de Préstamo para la Realización del Segundo Proyecto de Gestión del Sector Público, Tal 2, entre el Banco Mundial y el Gobierno de Chile, cuyas entidades nacionales participantes son: Congreso Nacional, Comités Interministeriales, Ministerio de Economía, Fomento y Reconstrucción, Ministerio de Hacienda, Servicio de Impuestos Internos, Servicio de Tesorerías y Servicio Nacional de Aduanas. Se considera la ejecución de dicho convenio a través del Ministerio de Hacienda, con excepción de la parte relativa al Congreso Nacional, cuya ejecución se efectuará por esa Corporación, en coordinación y asistencia con la Cartera de Hacienda;
+Que es necesario para la ejecución por parte del Ministerio de Hacienda, el establecimiento de una Comisión Asesora de dicha Secretaría de Estado, para la coordinación del referido proyecto con las diversas entidades participantes; y,
+Que el Banco Mundial recomienda el establecimiento formal de ese tipo de comisión con el objeto de que se coordinen en forma orgánica y sistemática las diversas acciones derivadas del convenio de préstamo aludido, dicto el siguiente,
+Decreto:
