@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por 30 días la aplicación de las fechas que se indican en la resolución exenta N° 771 de 3 de octubre de 1991, de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, publicada en el Diario Oficial de 11 de octubre de 1991.
