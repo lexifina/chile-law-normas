@@ -1,0 +1,1 @@
+Artículo 1°.- Condónanse los intereses y las multas adeudadas hasta la publicación en el Diario Oficial de esta ley por la empresa Radio Nacional de Chile, con motivo de las obligaciones tributarias que mantiene con el Fisco.
