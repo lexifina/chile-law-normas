@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 257, de 2005, que fijó los porcentajes máximos de desembarque de fauna acompañante en la pesca dirigida en las unidades de pesquería de Anchoveta y Sardina común en el área marítima de la V a la X Región para el año 2005, en el sentido de reemplazar en el inciso 2º de su numeral 3º el guarismo "20" por "40".
