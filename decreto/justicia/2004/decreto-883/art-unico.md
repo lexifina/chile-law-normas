@@ -1,0 +1,1 @@
+Artículo único: Prorrógase hasta el 1 de noviembre de 2004, inclusive, la fecha de vencimiento de las cédulas de identidad para chilenos que se encuentren vencidas o que caduquen antes de la fecha indicada.
