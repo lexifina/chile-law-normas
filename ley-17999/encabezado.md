@@ -1,3 +1,0 @@
-DECLARA QUE LAS ACTAS QUE INDICA TENDRAN EL MERITO QUE SEÑALA, PARA LOS EFECTOS DE LA LEGITIMACION DE UN HIJO O EL RECONOCIMIENTO DE HIJO NATURAL
-La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
-Proyecto de ley:
