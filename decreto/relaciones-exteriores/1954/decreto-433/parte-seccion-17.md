@@ -1,0 +1,2 @@
+SECCION 17.
+Las personas que, sin ser funcionarios de la CEPAL, son miembros de las misiones de la CEPAL, o son invitadas por la CEPAL, a la sede de la CEPAL, para asuntos oficiales, gozarán de las prerrogativas e inmunidades especificadas en la Sección 13 del articulo VII, con la excepción de la establecida en la letra i) de dicha Sección y siempre que las personas indicadas no tengan la nacionalidad chilena.

@@ -1,0 +1,3 @@
+SECCION 16.
+a) Las prerrogativas e inmunidades acordadas en las disposiciones del presente Convenio se confieren en el interés de la CEPAL y no para ventaja personal de los interesados. El Director Principal levantará la inmunidad de cualquier funcionario en todo caso en que, a su juicio, dicha inmunidad impida el curso de la justicia y siempre que pueda ser levantada sin perjuicio de los intereses de la CEPAL.
+b) La CEPAL y sus funcionarios cooperarán en todo momento con las autoridades chilenas para facilitar la buena administración de la justicia, asegurar la observancia de los reglamentos de policía y evitar cualquier abuso en el ejercicio de las prerrogativas e inmunidades reconocidas en el presente Convenio.
