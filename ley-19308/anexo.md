@@ -1,0 +1,5 @@
+Tribunal Constitucional Proyecto de ley que normaliza las plantas de personal del sector salud
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad de su artículo 2°, y que por sentencia de 10 de mayo de 1994, declaró:
+1. Que las disposiciones contenidas en los incisos primero y segundo, y la frase ", los que serán provistos en la forma señalada en los incisos primero y segundo de este artículo." del inciso cuarto, del artículo 2° del proyecto remitido, son constitucionales.
+2. Que no corresponde pronunciarse a este Tribunal sobre las disposiciones contenidas en los incisos tercero, y cuarto, excepto su oración ", los que serán provistos en la forma señalada en los incisos primero y segundo de este artículo.", por versar sobre materias que no son propias de ley orgánica constitucional.
+Santiago, mayo 12 de 1994.- Rafael Larraín Cruz, Secretario.
