@@ -1,0 +1,1 @@
+1.- Acéptase la renuncia voluntaria presentada por el Dr. Ricardo Triviño Medina, Run. 9.408.345-1, al cargo de Director del Servicio de Salud Coquimbo, titular grado 2º EUS., a contar del 1 de abril de 1999, 2.- Déjase establecido que el Dr. Triviño Medina, no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo.
