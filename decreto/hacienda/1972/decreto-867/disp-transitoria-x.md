@@ -1,0 +1,3 @@
+Artículo transitorio.- Fíjase, durante el presente año, en la suma de Eº 205 (doscientos cinco escudos) el viático a que tendrán derecho por cada día de ausencia los trabajadores a quienes se aplica este Reglamento, con las excepciones antes mencionadas.
+En las situaciones previstas en el inciso cuarto del artículo tercero precedente, los trabajadores percibirán, durante el presente año, un subsidio de Eº 80 (ochenta escudos) diarios.
+Los viáticos devengados entre el 1.o de Enero de 1972 y la fecha en que entre en vigencia este decreto, se reliquidarán de acuerdo con los montos fijados en los incisos anteriores.
