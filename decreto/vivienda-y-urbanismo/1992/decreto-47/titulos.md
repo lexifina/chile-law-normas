@@ -16,7 +16,7 @@ CAPITULO 1 DE LOS PERMISOS DE LAS OBRAS Y SUS TRAMITES
 Crecimiento urbano por densificación
 Aperturas de nuevas vías de tránsito público en subdivisiones o loteos existentes.
 CAPITULO 2. DE LA EJECUCION DE LAS OBRAS
-De las obras de agua potable y aguas servidas.
+De las obras de agua potable, aguas servidas y aguas lluvias.
 De las obras de electrificación, alumbrado público y de gas
 De las obras de Telecomunicaciones
 De la pavimentación y sus obras complementarias.
