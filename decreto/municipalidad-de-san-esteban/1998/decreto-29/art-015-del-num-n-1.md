@@ -1,0 +1,2 @@
+Artículo 15º.- La Municipalidad, Empresa o Contratista por ella contratada se hará cargo de la recolección de la basura domiciliaria doméstica, entiéndase por tal, la que resulta de la permanencia de las personas en locales habilitados, como los residuos de la vida casera y los productos del aseo de las veredas, bandejones o aceras.
+Igualmente retirará los residuos provenientes de los establecimientos comerciales o industrias, que no excedan los 200 litros por evento. Los que sobrepasen esa cantidad deberán utilizar otro sistema de eliminación, previa autorización municipal.

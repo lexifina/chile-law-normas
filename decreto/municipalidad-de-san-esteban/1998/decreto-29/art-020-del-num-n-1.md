@@ -1,0 +1,2 @@
+Artículo 20º.- La basura domiciliaria sólo podrá depositarse en bolsas de material plástico, confeccionadas de acuerdo con la Norma Oficial de la República de Chile NCh 1812, contemplada en el Decreto Supremo Nº 206 de 1980 del Ministerio del Interior, publicado en el Diario Oficial del día 23 de abril de 1980.
+El lugar de acopio y almacenamiento de las basuras deberá ser inaccesible a los animales.
