@@ -1,0 +1,1 @@
+Artículo 4.10.7. Desde cualquier punto de una galería del centro comercial deben contemplarse 2 vías de evacuación independientes, con excepción de los pasillos sin salida, cuya profundidad no podrá exceder más de 4 veces su ancho libre.

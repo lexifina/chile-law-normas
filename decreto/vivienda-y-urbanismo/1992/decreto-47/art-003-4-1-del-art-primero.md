@@ -10,3 +10,4 @@ complementarias de electrificación y alumbrado público, emitido por la empresa
 8. Certificado de ejecución de las plantaciones y obras de ornato, emitido por la Municipalidad respectiva.
 A la solicitud de recepción definitiva deberá adjuntarse además el plano de loteo definitivo, que incluirá todas las modificaciones que se hayan introducido al plano aprobado durante la ejecución de las obras y que incluirá las servidumbres que hayan considerado las obras por recibirse.
 En caso de cumplirse los requisitos exigidos se cursará la recepción definitiva solicitada y se levantará un acta firmada por el Director de Obras Municipales, el propietario y el arquitecto.
+Los plazos dispuestos en el artículo 118 de la Ley General de Urbanismo y Construcciones serán aplicables al caso de las recepciones definitivas parciales o totales.

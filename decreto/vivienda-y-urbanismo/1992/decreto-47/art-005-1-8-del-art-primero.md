@@ -1,3 +1,3 @@
-Artículo 5.1.8. Todo anteproyecto y/o proyecto deberá ser firmado por el propietario y el o los proyectistas y por el profesional competente que se responsabiliza por el cálculo estructural, en su caso, indicándose la calidad en que actúan.
-En el caso que un proyecto sea informado por un revisor independiente, en los planos de arquitectura deberá consignarse por dicho revisor, la fecha y el número del informe correspondiente.
-El constructor a cargo de la obra, y el inspector técnico, en su caso, deberán suscribir el Libro de Obras al dar inicio a la ejecución de la obra.
+Artículo 5.1.8. Todo anteproyecto o proyecto deberá ser firmado conforme a lo dispuesto en el artículo 1.2.2. Cada profesional que intervenga en los proyectos y obras será responsable por los documentos y planos que suscriba, en sus respectivos ámbitos de competencia.
+Desde el inicio de la obra, el constructor a cargo deberá mantener en la misma el Libro de Obras a que se refiere el artículo 1.2.7. de esta Ordenanza y disponer de las medidas de control y gestión de calidad a que se refiere el artículo 1.2.9. Ambos documentos deberán presentarse ante la Dirección de Obras Municipales al momento de la recepción de las obras.
+El constructor y el inspector técnico, en su caso, deberán suscribir el Libro de Obras al dar inicio a los trabajos de construcción del proyecto.
