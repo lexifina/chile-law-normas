@@ -1,0 +1,3 @@
+1. Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada ''Centro Abierto Italiano Las Viñas de Pudahuel'', que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 1.361, de fecha 28 de diciembre de 1988, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Los bienes y el patrimonio de la entidad disuelta pasarán a la Fundación de Beneficencia Hogar de Cristo.
+3. La entrega de los bienes a la institución señalada en el párrafo anterior se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario al Ministerio de Justicia.
