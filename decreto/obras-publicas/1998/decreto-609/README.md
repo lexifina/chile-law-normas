@@ -1,6 +1,6 @@
 # Decreto 609 de 1998, Ministerio de Obras Públicas: ESTABLECE NORMA DE EMISION PARA LA REGULACION DE CONTAMINANTES ASOCIADOS A LAS DESCARGAS DE RESIDUOS INDUSTRIALES LIQUIDOS A SISTEMAS DE ALCANTARILLADO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121486&idVersion=1998-07-20>
-- Date: 1998-07-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de julio de 1998 (1998-07-20); publicada en el Diario Oficial el 20 de julio de 1998, promulgada el 7 de mayo de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121486&idVersion=2000-09-26>
+- Date: 2000-09-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de septiembre de 2000 (2000-09-26))
 - Text layer: html
 - Units: full text (no article headings found)
