@@ -1,0 +1,1 @@
+Artículo único.- Intercálase, en el inciso primero del artículo 6° del decreto ley N° 1.770, de 1977, entre las palabras "modificaciones" y "que ocupen", la siguiente frase entre comas: "ubicados en grado 4° o superiores".
