@@ -1,0 +1,1 @@
+Artículo 6°. Para ser elegido representante de los afiliados se requiere, además de los requisitos establecidos en el artículo 20 del Reglamento General, ser afiliado con una antigüedad no inferior a dos años.

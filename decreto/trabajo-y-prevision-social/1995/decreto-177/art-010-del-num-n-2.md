@@ -1,0 +1,1 @@
+Artículo 10°. Los fondos del Bienestar se depositarán en una cuenta corriente subsidiaria de la Cuenta Unica Fiscal y contra ella podrán girar conjuntamente el Jefe de Bienestar y la persona que determine el Consejo Administrativo. En caso de ausencia o impedimento de ellos, serán reemplazados por las personas que el Consejo Administrativo haya designado para ese efecto.
