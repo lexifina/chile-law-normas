@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea de Chile.- CESAR L. MENDOZA DURAN, General, Director General de Carabineros.- César Benavides Escobar, General de División, Ministro del Interior.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Hosmán A.
+Pérez Sepúlveda, Subsecretario de Carabineros.
