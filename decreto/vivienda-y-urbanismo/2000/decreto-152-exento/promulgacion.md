@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Por orden del Presidente de la República, Claudio Orrego Larraín, Ministro de Vivienda y Urbanismo.- José Miguel Insulza Salinas, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Sonia Tschorne Berestesky, Subsecretaria de Vivienda y Urbanismo.
