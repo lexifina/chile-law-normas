@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente Decreto a los Departamentos Municipales, Tesorería Municipal, Juzgado de Policía Local; publíquese en el Diario Oficial los primeros días del mes de Enero de 1991, hecho archívese.- María Antonieta Saa Díaz, Alcaldesa de Conchalí.- Virginia Corral Olea, Secretaria Municipal Subrogante.
