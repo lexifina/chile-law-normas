@@ -1,1 +1,0 @@
-Art. 5. El presente Estatuto Administrativo o Lei Orgánica de los Funcionarios Civiles del Estado, empezará a rejir desde el 1.o de febrero próximo, a escepción de los sueldos que fijan los artículos 5.o y 6.o, cuya vijencia comenzará el 1.o de enero de 1927.

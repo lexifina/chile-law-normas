@@ -1,1 +1,0 @@
-Art. 3.o La clasificacion definitiva que formule dicha Comision de los empleos y del personal de cada Ramo o Servicio, será acordada por decreto supremo espedido por el Ministerio respectivo, y no podrá modificarse sino en la misma forma y prévio el acuerdo del Consejo de Ministros.
