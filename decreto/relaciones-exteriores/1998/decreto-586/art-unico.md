@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República Portuguesa para la Concesión de Licencias para Radioaficionados, adoptado por Cambio de Notas de fechas 9 y 14 de junio de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
