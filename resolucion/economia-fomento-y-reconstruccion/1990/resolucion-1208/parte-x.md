@@ -1,0 +1,6 @@
+Por resolución No. 1.208 de 09 de Octubre de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción. se autoriza a doña ELMA RUTH MESSER VELASQUEZ, R.U.T. No. 7.790.493-K, domiciliada en Isla Tenglo, dirección postal Casilla No. 29, Puntilla Tenglo, Puerto Montt, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en la ribera Sur de Isla Tenglo, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, con un área de 5.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2.314 y la Carta del Instituto Hidrográfico de la Armada No. 707:
+Vértice A Latitud 41° 29' 49,80" S Longitud 72° 57" 49,00" W
+Vértice B Latitud 41° 29' 48,40" S Longitud 72° 57" 45,50" W
+Vértice C Latitud 41° 29' 50,40" S Longitud 72° 57" 48,40" W
+Vértice D Latitud 41° 29' 49,00" S Longitud 72° 57" 44,90" W
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
