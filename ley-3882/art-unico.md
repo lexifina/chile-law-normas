@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a la viuda e hijas solteras de don Malaquías Concha, una pension anual de doce mil pesos ($ 12,000), la que gozarán por partes iguales y sin derecho a acrecer".
