@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica División de Toma de Razón y Registro Cursa con alcance DFL. N° 2, de 1990, del Ministerio de Minería
+N° 10.135.- Santiago, 3 de Abril de 1990.-
+Mediante el decreto con fuerza de ley del epígrafe, documento que ha sido dictado por el Presidente de la República en virtud de la facultad que le otorga el artículo 1° transitorio de la ley N° 18.834, se adecuan la planta y escalafones de la Comisión Nacional de Energía a las plantas establecidas en el artículo 5° permanente de la ley citada.
+Esta Contraloría General ha tomado razón de dicho cuerpo legal, pero cumple con hacer presente que el texto en estudio debe entenderse complementado por el artículo 61 de la ley N° 18.827, en lo referente a los cargos de Presidente y Secretario Ejecutivo de la Comisión Nacional de Energía, toda vez que tales plazas integran la planta de ese organismo, contenida en el precepto recién citado. Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Minería Presente
