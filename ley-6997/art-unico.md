@@ -1,0 +1,1 @@
+"Artículo único. Reemplázase por "1925" el "1935" que figura al final del primer inciso del artículo 5° de la Ley N° 6,884, promulgada en el Diario Oficial, de fecha 30 del mes de Abril próximo pasado".
