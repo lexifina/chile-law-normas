@@ -76,6 +76,37 @@ máximo será de 50 m. en el sentido paralelo al mar y el
 distanciamiento entre los edificios no menor de 30 m.
 b.4 Estacionamientos: Regirá lo dispuesto en los
 artículos 8° y 9° de la presente Ordenanza.
+Zona A3.1
+a) Condiciones de uso de suelo:
+a.1 Usos permitidos:
+. Tipo Equipamiento: Clases: Culto y Cultura;
+Científico; Comercio; Deporte; Esparcimiento;
+Servicios;
+. Tipo Residencial: Hoteles y servicios conexos (bares, restaurantes y otros).
+. Tipo Infraestructura: De transporte ferroviario, portuario, pesquero y sus servicios.
+. Espacios públicos y áreas verdes.
+a.2 Usos prohibidos
+Todos los no especificados anteriormente y en especial;
+Tipo Residencial: Vivienda, Tipo actividades productivas Tipo Infraestructura: aeroportuaria; sanitaria de mayor envergadura conforme a Art. 2.1.29 OGU y C.
+Tipo Equipamiento: Clase Seguridad; clase Social;
+clase Educación y clase Salud.
+Clase Comercio: Estaciones de servicios o centros de servicio automotor.
+b.1. Subdivisión predial mínima: 2.000 m²
+b.2. Alturas máximas: según Areas V que correspondan b.3. Sistema de agrupamiento y ocupación suelo:
+Continuidad: 80% Aislado a nivel de suelo: 50%.
+No se acepta edificación aislada sobre la continuidad.
+b.4. Distanciamientos: Las edificaciones que enfrenten Avenida España, deberán emplazarse perpendiculares a la Avenida, con un distanciamiento mínimo entre ellas de 15 m.
+Las edificaciones que enfrenten a la Bodega Simón Bolívar deberán distanciarse de ella en la siguiente forma:
+* paralelamente a la Bodega: 10 m (salvo en los sectores donde se proyecten atraviesos que la comuniquen con las edificaciones cercanas y que requieran adosamientos, los que deberán ser justificados por la memoria de intervención);
+* transversalmente entre ellas y en sentido perpendicular al mar. 15 m.
+Las edificaciones que enfrenten el Paseo Costanera deberán distanciarse 25 m mínimo a los ejes de las calles entre Edwards y Freire.
+b.5. Estacionamientos: Serán obligatoriamente subterráneos tanto bajo los espacios de uso privado como de uso público y cumplirán los estándares del Art. 8 de la Ordenanza local del Plan Regulador Comunal.
+c) Edificaciones sobre espacios públicos: Podrán permitirse edificaciones sobre el Paseo Costanera y hasta el mar y en terrenos ganados al mar siempre que estas edificaciones tengan por objeto:
+habilitar equipamientos relacionados con el uso del mar o con las actividades culturales que conformen el Parque urbano Marítimo;
+- tengan una altura de 6 m sobre el Paseo;
+- mantengan la altura permitida, y
+- permitan el acceso público a dichos
+equipamientos.
 Zona B.1.
 a. Condiciones de Uso del Suelo.
 a.1 Usos Permitidos: Vivienda; Comercio; Oficinas; Areas
@@ -129,6 +160,34 @@ sobre la vialidad estructurante, aprobado por la
 Dirección del Tránsito, que considere el carácter
 comercial y peatonal de dichas vías, además del carácter
 patrimonial de las edificaciones que las conforman.
+Zona B1-1
+a) Condiciones de uso de suelo:
+a.1 Usos permitidos:
+Tipo Residencial: Hoteles, hospedajes y servicios conexos;
+La vivienda sólo se permitirá a partir del segundo nivel, siendo obligatorio en primer nivel el comercio y equipamientos de servicios relacionados con ella, tales como parvularios, servicios profesionales, artesanales, y otros de nivel menor.
+Tipo Equipamiento: Educación; Culto y Cultura;
+Científico; Comercio; Servicios profesionales;
+Deporte; Esparcimiento; Social.
+Infraestructura: Portuaria, ferroviaria y estaciones, de transporte terrestre y marítimo, helipuertos;
+Espacios públicos y áreas verdes.
+a.2. Usos prohibidos:
+Tipo Residencial: vivienda en 1er. piso;
+Tipo actividades productivas molestas y peligrosas;
+Tipo infraestructura aeroportuaria y sanitaria mayor conforme a lo descrito en el Art. 2.1.29 O.G.U. y C.;
+Tipo Equipamiento: Clase Salud; clase Seguridad;
+clase Educación: básica, media, especial;
+b) Condiciones de edificación y subdivisión:
+b.1. Condiciones de subdivisión predial mínima: 1.000 m²
+b.2. Alturas máximas: según Areas V que correspondan
+b.3. Sistema de Agrupamiento y ocupación suelo:
+Continuo: 80%
+Aislado a nivel de suelo: 50%.
+No se acepta la edificación aislada sobre la continuidad.
+b.4. Distanciamientos
+Las edificaciones que enfrenten la Avenida Errázuriz deberán mantener, paralelamente a la línea imaginaria resultante de la prolongación de los ejes de las calles de la trama del Almendral, una distancia de 15 metros como mínimo entre ellas y emplazarse en forma perpendicular a dicha avenida.
+b.5. Estacionamientos: Serán obligatoriamente subterráneos tanto bajo los espacios de uso privado como de uso público y cumplirán los estándares del Art. 8 PRV.
+No obstante lo anterior podrán permitirse estacionamientos interiores sobre nivel de suelo sin frente a la calle; el frente a la calle deberá ser utilizado obligatoriamente por comercio.
+b.6. Densidad: neta máxima: 1200 Habs/Há.
 Zona B.2
 a.- Condiciones de Uso del Suelo:
 a.1. Usos Permitidos: Vivienda; Comercio; Oficinas;
