@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION PSICOANALITICA CHILENA", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas diecisiete de Abril de mil novecientos sesenta y nueve, otorgada ante el Notario de Santiago don Eliseo Peña Abos-Padilla, y treinta de Abril de mil novecientos setenta, otorgada ante la Notario de esta misma ciudad doña Norma López González, Suplente del mencionado Titular.
