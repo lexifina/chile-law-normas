@@ -1,0 +1,1 @@
+Artículo Segundo: En orden a lo dispuesto precedentemente, las Autoridades y Organos Públicos competentes velarán porque se adopten todas aquellas acciones que tiendan a dar cumplimiento a las citadas resoluciones.
