@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para invertir hasta la suma de cinco mil pesos ($ 5 000), en las fiestas de inauguracion del monumento a don Manuel Montt i a don Antonio Varas.
