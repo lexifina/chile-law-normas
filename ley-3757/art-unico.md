@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los servicios prestados al pais por el Ministro de la Corte de Apelaciones de Tacna, don Pedro Roberto Vega, concédese, por el plazo de diez años, a su viuda doña Orfelina Baeza, y a sus menores hijos, hasta que alcancen la mayor edad, una pension anual de tres mil pesos".
