@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Tratado entre la República de Chile y la República Argentina sobre Controles Integrados de Frontera, suscrito el 8 de agosto de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
