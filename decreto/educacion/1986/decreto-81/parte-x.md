@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar de la total tramitación del presente decreto la renuncia presentada por don Carlos Mercado Schuler, a su designación como Integrante de la Junta Directiva de la Universidad de La Serena, en representación del Presidente de la República.
