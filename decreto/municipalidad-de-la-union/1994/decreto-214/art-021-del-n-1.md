@@ -1,0 +1,1 @@
+Art. 21: Previa autorización Municipal, la basura se podrá depositar en contenedores cuando éstos cumplan las normas sanitarias vigentes y se cuente con los vehículos adecuados para el transporte íntegro de éstos al vertedero de basuras para su evacuación.

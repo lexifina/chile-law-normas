@@ -1,0 +1,1 @@
+Art. 19: La basura domiciliaria deberá depositarse en receptáculo de material lavable con tapa o bolsas plásticas de color oscuro y de una densidad que asegure la contención de la basura. La capacidad de los receptáculos no podrá ser superior a 60 lts. y las bolsas plásticas a 30 lts. Quedan excluidos como receptáculos cajas de cartón, maderas o papel.
