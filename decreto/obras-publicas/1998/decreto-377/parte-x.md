@@ -1,0 +1,1 @@
+Por decreto MOP. No 377, de 31 de marzo de 1998, se expropió el lote de terreno No 3-A, superficie 5.046 m2, rol de avalúo 159-96, comuna de Pemuco, para la obra Proyecto Laja Diguillín, Area de Riego Pemuco, Canal Valle Hermoso Prolongación y se acordó precio de indemnización con su propietario Carlos Palma Quezada, ascendente a la cantidad de $1.539.796.-
