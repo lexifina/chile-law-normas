@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Regional de Tenis Lagos del Sur X Región - Valdivia con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 105, con fecha 21 de agosto de 1985, y la escritura pública otorgada el 30 de octubre de 1985, ante los Notarios públicos de Valdivia, don Conrad Zülch Herrmann, suplente de doña Carmen Podlech Michaud, y ante esta última, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado Club.
