@@ -1,0 +1,1 @@
+Artículo Primero: Apruébase el Convenio entre el Ministerio de Planificación y Cooperación y el Programa de las Naciones Unidas para el Desarrollo para un Programa de Apoyo al Desarrollo Regional (PADERE), suscrito el 24 de agosto de 1992, y sus Anexos I, II y III.
