@@ -15,9 +15,7 @@ SERVIU V REGION * Unidad Postulaciones Bellavista
 COMUNA DE SAN ANTONIO
 Población Horizontes de Bellavista
 Ubicación final calle Nueva Bruselas
-Postulación destinada exclusivamente a inscritos que
-tengan ficha CAS y domicilio en la Provincia de San
-Antonio.
+Postulación destinada exclusivamente a inscritos que tengan ficha CAS y domicilio en la Provincia de San Antonio.
 OFERTA Nº 1
 Nº Viviendas 176
 Tipología de viviendas (B)
@@ -35,8 +33,7 @@ Régimen de Asignación En arriendo o comodato
 COMUNA DE ALGARROBO
 Población Los Claveles II
 Ubicación Av. 18 de Septiembre al final
-Postulación destinada exclusivamente a inscritos que
-tengan ficha CAS y domicilio en la Comuna de Algarrobo.
+Postulación destinada exclusivamente a inscritos que tengan ficha CAS y domicilio en la Comuna de Algarrobo.
 OFERTA Nº 3
 Nº Viviendas 62
 Tipología de viviendas (B)
@@ -54,9 +51,7 @@ Régimen de Asignación En arriendo o comodato
 COMUNA DE LIMACHE
 Población sin denominación
 Ubicación sector calle San Alfonso
-Postulación destinada exclusivamente a inscritos que
-tengan ficha Cas y domicilio en la Provincia de
-Quillota.
+Postulación destinada exclusivamente a inscritos que tengan ficha Cas y domicilio en la Provincia de Quillota.
 OFERTA Nº 5
 Nº Viviendas 184
 Tipología de viviendas (B)
@@ -71,3 +66,4 @@ Superficie construida 37,62 m2
 Proceso selección Por puntaje
 Alternativa Postulación Individual
 Régimen de Asignación En arriendo o comodato
+NOTA: La Res 1244 Exenta, Vivienda y Urbanismo, publicada en el D.O. DEL 30.12.2003, modifica la presente norma en el sentido de ampliar el plazo de acreditación de antecedentes al 10 de Diciembre de 2003, para el solo efecto de ingreso de la información CAS II, de las personas que postularon a las ofertas Nº 3 y Nº 4 Llamado 2003.
