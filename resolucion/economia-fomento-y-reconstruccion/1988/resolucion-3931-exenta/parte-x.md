@@ -1,0 +1,2 @@
+1. Restitúyese a contar del 18 de Agosto de 1988,1a preferencia arancelaria de 100% al producto clasificado en la posición NALADI 23.04.0.99 "Las demás tortas y residuos de la extracción de aceites vegetales con exclusión de las borras o heces (tortas de soya)" del Acuerdo de Alcance Parcial No. 27, suscrito con Bolivia.
+2. La importación del citado producto, estará limitada a un cupo anual de 2.500 toneladas.
