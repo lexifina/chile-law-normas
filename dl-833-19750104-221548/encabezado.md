@@ -1,0 +1,3 @@
+FIJA NUEVAS PLANTAS Y ESTABLECE UBICACION EN LA ESCALA UNICA DE LA SECRETARIA EJECUTIVA PARA LOS ASUNTOS DE LA ASOCIACION LATINOAMERICANA DE LIBRE COMERCIO
+Núm. 833.- Santiago, 30 de Diciembre de 1974.- Vistos: el DFL. Nº 451/2, de 1963; los decretos leyes N.os 1 y 6, de fecha 11 y 12 de Septiembre de 1973; el decreto ley Nº 60, de 1º de Octubre de 1973; el decreto ley Nº 200, de 10 de Diciembre de 1973; el decreto ley Nº 249, de 31 de Diciembre de 1973; el decreto ley Nº 626, de 26 de Agosto de 1974; la Junta de Gobierno de la República de Chile ha acordado y dictado el siguiente
+Decreto ley:
