@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Nueva Hammerfest", con domicilio en la provincia de Aysén, Undécima Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de marzo y 12 de agosto de 1997, ambas otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
