@@ -1,5 +1,0 @@
-Artículo 41º.- La fórmula de composición de los componentes activos debe expresarse en forma exacta en peso o volumen de sistema métrico decimal o en unidades, según sea el caso.
-Se indicará, además, la equivalencia del o de los principios activos en su droga base, cuando proceda.
-Las fórmulas de composición se expresarán en porcentajes tratándose de jarabes, soluciones, emulsiones, polvos, pomada, etc., o por cada unidad de la forma farmacéutica que constituye el producto, tratándose de ampollas, cápsulas, comprimidos, grageas, óvulos, supositorios, etc.
-Aquellas formas farmacéuticas medicinales, sean sólidas o líquidas, que no se presenten en unidades del tipo de tabletas, comprimidos, grageas, óvulos u otras, expresarán, además, los principios activos contenidos en las medidas de administración corriente y usuales por cucharadas, número de gotas, etc.
-Cada componente se indicará con la denominación que le corresponda en las Farmacopeas oficinales vigentes, en el orden de precedencia señalado en el decreto supremo aprobatorio de ellas, o en otros documentos científicos debidamente acreditados.

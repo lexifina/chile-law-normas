@@ -1,1 +1,0 @@
-Artículo 57º.- Alimento de uso médico es todo aquel que, por haber sido sometido a procesos que modifican la concentración relativa de los diversos nutrientes de su constitución o la calidad de los mismos o por incorporación de substancias ajenas a su composición, adquieren propiedades terapéuticas.

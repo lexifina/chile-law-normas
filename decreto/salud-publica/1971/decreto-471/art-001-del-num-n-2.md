@@ -1,1 +1,0 @@
-Artículo 1º.- Producto farmacéutico es toda substancia de origen natural o sintético, o mezcla de ellas, que se destine a la administración, al hombre o a los animales con fines de curación, atenuación, tratamiento, prevención o diagnóstico de las enfermedades o de sus síntomas.
