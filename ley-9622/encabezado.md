@@ -1,0 +1,3 @@
+DECLARA QUE EL ARTICULO 13 DE LA LEY 9,311 ES APLICABLE AL PERSONAL QUE DETALLA DE LOS ESTABLECIMIENTOS HOSPITALARIOS QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
