@@ -1,0 +1,2 @@
+Artículo único.- Concédesele a don Sergio Vildósola Goycoolea el derecho a reliquidar su pensión de jubilación en base a la renta asignada al cargo del grado 3.o de la Planta Técnica del Servicio de Tesorerías por el que hizo imposiciones a la Caja Nacional de Empleados Públicos y Periodistas por espacio de treinta años.
+El mayor gasto que signifique el cumplimiento de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
