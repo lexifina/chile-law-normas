@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la "Corporación de Educación Popular", con domicilio en Santiago.
+2°.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que da testimonio la escritura pública de fecha treinta y uno de Agosto de mil novecientos sesenta y cuatro, otorgada ante el notario de Santiago don Fernando Escobar Vivian, modificada por escritura pública de fechas cuatro de Junio y tres de Agosto de mil novecientos sesenta y cinco, otorgadas ante el notario de esta ciudad don Juan G. Calderón Paul.
