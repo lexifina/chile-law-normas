@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el N° 1) del artículo 1° del Decreto Exento N° 256, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que el remanente de 1.050 toneladas de la cuota global anual de captura de Merluza del sur, Merluccius australis, se fraccionará de la siguiente manera:
+a) Entre el 15 y el 31 de marzo: 50 toneladas b) Entre el 1 y el 30 de abril: 200 toneladas c) Entre el 1 y el 31 de mayo: 200 toneladas d) Entre el 1 y el 30 de junio: 200 toneladas e) Entre el 1 de septiembre y el 31 de diciembre: 400 toneladas.
