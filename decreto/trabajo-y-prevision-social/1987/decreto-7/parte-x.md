@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar del Personal del Instituto de Desarrollo Agropecuario, aprobado por Decreto Supremo No. 115, de 1969, del Ministerio del Trabajo y Previsión Social, modificado por Decreto Supremo No. 251, de 1981, del Ministerio del Trabajo y Previsión Social.
