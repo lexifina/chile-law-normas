@@ -1,0 +1,2 @@
+1.- Agrégase el siguiente inciso segundo, nuevo, pasando los siguientes a ser tercero y cuarto respectivamente, al numeral 1 del párrafo primero del decreto supremo Nº 45 de 1989, de los Ministerios de Economía, Fomento y Reconstrucción y de Transportes y Telecomunicaciones:
+"Exceptúase de lo señalado precedentemente a los estudiantes de Enseñanza Media, Técnica y Superior de la Región Metropolitana, respecto de los cuales el porcentaje a cobrar por viajes urbanos y no urbanos de hasta 50 Km., será de 35%."
