@@ -1,0 +1,1 @@
+"Artículo único.- El mayor retirado de Ejército e inválido absoluto, don Romilio Pamplona, edecan y jefe de la guardia del Honorable Senado, gozará del rango, prerrogativas, honores y sueldo correspondientes al empleo de teniente-coronel de Ejército, como si estuviera en servicio activo".
