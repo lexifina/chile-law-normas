@@ -1,0 +1,1 @@
+Artículo único. Reconócese, por gracia y para todos los efectos legales, a don Manuel Prendez Mancilla, 6 años, 3 meses y 6 días que sirvió como empleado meritorio en el Tercer Juzgado de Letras de Menor Cuantía de Santiago.
