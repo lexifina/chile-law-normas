@@ -1,0 +1,1 @@
+Desígnase a contar desde el 01 de Enero de 1987, como Vice Director Nacional de la Central Nacional de Informaciones, al Brigadier de Ejército Don Humberto Leiva Gutiérrez, (RUN N° 3.949.615-1), quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
