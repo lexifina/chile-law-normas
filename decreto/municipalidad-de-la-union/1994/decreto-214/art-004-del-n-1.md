@@ -1,0 +1,1 @@
+Art. 4: Las personas que ordenen o hagan cargas o descargas de mercaderías en la vía pública serán responsables de hacer barrer y retirar los residuos que hayan quedado en el suelo. En caso que no se conozca el responsable, se hará responsable el ocupante del inmueble donde se produzca la operación.

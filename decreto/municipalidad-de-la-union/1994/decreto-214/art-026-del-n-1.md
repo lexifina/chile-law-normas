@@ -1,0 +1,1 @@
+Art. 26: Los residuos sólidos o líquidos que no sean retirados por la Municipalidad podrán ser llevados al vertedero previa autorización Municipal, debiendo además cancelar los derechos que corresponda.

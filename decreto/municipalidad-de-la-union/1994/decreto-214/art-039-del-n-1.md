@@ -1,0 +1,1 @@
+Art. 39: Se prohíbe el estacionamiento de vehículos, acoplados o colosos de carga superior a 1.750 Kgs. y buses en las avenidas, calles, pasajes y aceras de poblaciones y en general en sectores residenciales, salvo que cuenten con una autorización especial.
