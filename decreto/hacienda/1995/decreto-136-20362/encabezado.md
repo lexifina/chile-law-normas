@@ -1,0 +1,2 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA SEGUNDA FERIA INTERNACIONAL DE MAQUINARIA PARA TRABAJAR LA MADERA Y ACCESORIOS PARA LA INDUSTRIA DEL MUEBLE "TECNOMADERA "96"
+Núm. 136 exento.- Santiago, 2 de agosto de 1995.- Vistos: la solicitud de la Sociedad Nacional de Agricultura A.G., de fecha 26 de julio de 1995, y Teniendo presente: lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, D e c r e t o:
