@@ -1,0 +1,3 @@
+3° Publíquese el presente Decreto Sección 2da. en el Diario Oficial a lo menos 30 días antes de la fecha de la entrada en vigencia del adelanto del reavalúo a que se refieren los puntos 1° y 2°.
+4° Anótese y transcríbase a Alcaldía, Secretaría Municipal, Secretaría Comunal de Planificación y Coordinación a las Direcciones de Control, Asesoría Jurídica, Administración y Finanzas, Desarrollo Comunitario y pasen estos antecedentes a la Dirección de Obras para conocimiento y fines procedentes.- Cristián Pareto Vergara, Alcalde.- Agustín Carricajo Castro, Secretario Municipal.
+Lo que transcribo a ustedes para conocimiento y fines procedentes.- Les saluda, Agustín Carricajo Castro, Secretario Municipal.
