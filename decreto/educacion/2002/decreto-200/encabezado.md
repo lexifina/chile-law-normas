@@ -1,0 +1,3 @@
+NOMBRA A DON RAUL RENE AGUILAR GATICA COMO RECTOR DE LA UNIVERSIDAD DE LOS LAGOS
+Núm. 200.- Santiago, 29 de agosto de 2002.- Visto: Lo dispuesto en el DFL Nº 1, de 1994, de Educación; ley Nº19.305; decreto supremo de Educación Nº 425 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; extracto acta de fecha 19 de agosto de 2002, suscrita por la Secretaria Consejo Superior de la Universidad de Los Lagos, referida a de la Quinta Sesión Ordinaria del Consejo Superior de la Universidad de Los Lagos, efectuado el 6 de agosto de 2002; y acta de escrutinio de la Comisión Especial Electoral de fecha 24 de julio de 2002, de la misma Universidad,
+D e c r e t o:
