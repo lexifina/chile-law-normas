@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Internacional sobre la Utilización de Estaciones Terrenas de Barco de INMARSAT en el Mar Territorial y en los Puertos, adoptado el 16 de octubre de 1985; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
