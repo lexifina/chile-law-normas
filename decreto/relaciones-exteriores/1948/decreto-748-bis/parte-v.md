@@ -1,0 +1,2 @@
+Artículo V
+Para las finalidades del presente Convenio, otros servicios públicos prestados a una Parte Contratante y aceptados por ella en reemplazo de servicios en sus Fuerzas Armadas, serán considerados por la otra Parte Contratante, como equivalentes a servicios en las Fuerzas Armadas de la primera, siempre que los servicios similares prestados a dicha otra Parte sean aceptados por la primera en reemplazo de servicios en sus Fuerzas Armadas.
