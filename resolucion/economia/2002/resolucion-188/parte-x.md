@@ -1,0 +1,4 @@
+Por resolución Nº 188, de 22 de enero de 2002, de esta Subsecretaría, autorízase a PESCA CHILE S.A., para ampliar las actividades pesqueras extractivas con la nave "Tuamapu", en la forma y condiciones que a continuación se indican.
+La interesada podrá realizar actividades pesqueras con la nave señalada precedentemente, con palangre, en el área marítima de la Zona Económica Exclusiva de las Islas Oceánicas (Isla de Pascua, Sala y Gómez, Archipiélago de Juan Fernández e Islas Desventuradas), por fuera del área de reserva artesanal, sobre: Atún aleta azul, Atún aleta larga, Atún aleta amarilla, Atún ojos grandes, Atún chauchera, Azulejo, Barrilete o Cachurreta, Marrajo o tiburón, Tiburón sardinero, Palometa, Vidriola, Marlin rayado, Marlin trompa corta, Pejezorro.
+Se actualizan las características náuticas de la nave "Tuamapu", en los términos que se indican:
+Manga 8 m.
