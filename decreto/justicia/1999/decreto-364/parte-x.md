@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociacion Chilena de Deportes para Discapacitados Mentales'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 218, con fecha 24 de noviembre de 1997, ante el Notario Público de Santiago, don Francisco Rosas Villarroel.
