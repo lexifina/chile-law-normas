@@ -1,0 +1,1 @@
+1º.- Desígnese a D. Jorge Kaplán Meyer, RUT. Nº 2.231.135-2, como presidente de la Comisión Nacional de Trasplante de Organos, cargo en que se desempeñará ad honorem, por el período de cuatro años a partir de la publicación del presente decreto.
