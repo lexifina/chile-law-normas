@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada al organismo técnico de "Servicios de Educación y Capacitación Summit Limitada", RUT Nº 77.168.300-2, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Notifíquese la presente resolución al organismo sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
