@@ -1,1 +1,0 @@
-Artículo 2°: Existirán dos categorías de Miembros Honorarios: una de carácter regional, en reconocimiento de méritos o servicios distinguidos prestados en una Región; y otra de carácter o proyección nacional.
