@@ -1,0 +1,1 @@
+ARTICULO 12º.- Sin perjuicio del cumplimiento de las normas de la presente Ordenanza y de la Ordenanza General de Construcciones y Urbanización, los proyectos y las construcciones destinadas a Equipamiento Educacional, Salud, Turismo, Recreacional, Deportivo, Seguridad, Justicia e Industrias, deberán observar las normas y reglamentos técnicos de los Organismos competentes.

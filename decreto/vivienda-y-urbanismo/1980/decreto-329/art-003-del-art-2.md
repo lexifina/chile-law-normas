@@ -1,0 +1,1 @@
+ARTICULO 3º.- Corresponderá a la Dirección de Obras Municipales de Viña del Mar la responsabilidad de la aplicación del Plan Regulador, y a la Secretaría Ministerial de Vivienda y Urbanismo de la V Región de Valparaíso, la supervigilancia de su cumplimiento y la interpretación de sus disposiciones y normas técnicas.
