@@ -1,0 +1,1 @@
+Artículo 2º.- Para el establecimiento de las metas de gestión para el año 1998, los plazos establecidos en los artículos 2º y 5º de este reglamento se extenderán al 30 de junio de 1998. El plazo del artículo 6º se extenderá al 15 de julio de 1998.
