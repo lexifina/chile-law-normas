@@ -1,3 +1,0 @@
-Por Resolución Nº 404, de 14 de marzo de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción; autorízase a SOCIEDAD PESQUERA LANDES S.A., para iniciar actividades de pesca, con la nave "Ballena".
-Fíjase como zona de operación de la nave individualizada en el numeral precedente el litoral de la X Región, por fuera del área de reserva artesanal, donde podrá extraer los recursos hidrobiológicos: Agujilla, Anchoveta, Caballa, Jurel, Merluza de cola, Sardina española y Sardina común.
-Deniégase la autorización solicitada por la peticionaria respecto de las áreas de pesca y recursos hidrobiológicos no contemplados en la presente Resolución, en virtud de los informes técnicos y normas legales y reglamentarias.
