@@ -1,0 +1,3 @@
+DECLARA DE UTILIDAD PUBLICA Y AUTORIZA LA EXPROPIACION A FAVOR DE LA MUNICIPALIDAD DE TENO DEL TERRENO QUE SE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
