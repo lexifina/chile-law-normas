@@ -1,0 +1,4 @@
+ESTABLECE QUE LOS FOLLETOS DE INFORMACION AL PACIENTE DE TODOS LOS PRODUCTOS FARMACEUTICOS DEBERAN SEÑALAR LA DOSIS RECOMENDADA
+Núm. 10.324 exenta.- Santiago, 29 de noviembre de 2004.- Visto estos antecedentes: Las Actas Nºs 1 y 2, de fechas 8 y 27 de octubre de 2004, correspondientes a la 2ª y 3ª Sesión de la Comisión de Folleto de Información al Paciente, respectivamente, las que estuvieron representadas por profesionales del Instituto de Salud Pública de Chile y de las empresas farmacéuticas;
+Considerando: La necesidad de que los pacientes usuarios de productos farmacéuticos tengan conocimiento acerca de las dosis usuales recomendadas de aquellos; y Teniendo presente: Lo dispuesto en los Arts. 94º y 102º del Código Sanitario, 2º y 15º letra a) del D.S. Nº 1.876/95 y los Arts. 37º letra b) y 39º letra b) del decreto ley Nº 2.763, de 1979, dicto la siguiente,
+Resolución:
