@@ -1,1 +1,1 @@
-Artículo 2.5.6. Cuando se proyecte reemplazar la recta del ochavo por una curva, polígono o ángulo entrantes, sus contornos quedarán inscritos en la poligonal formada por la línea de edificación.
+Artículo 2.5.6. Los ochavos se podrán suprimir en el caso que se establezcan obligatoriamente jardines entre la vía pública y el edificio o se trate del cruce de avenidas o de éstas con calles de 15 o más metros de ancho.

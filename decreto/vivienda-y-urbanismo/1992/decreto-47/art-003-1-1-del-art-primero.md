@@ -1,1 +1,1 @@
-Artículo 3.1.1. El proceso de subdivisión y urbanización del suelo se origina del crecimiento urbano por extensión y del crecimiento urbano por densificación.
+Artículo 3.1.1. La subdivisión, el loteo, el crecimiento urbano por densificación y las aperturas de nuevas vías de tránsito público en subdivisiones o loteos existentes, requerirán de permiso de la Dirección de Obras Municipales.

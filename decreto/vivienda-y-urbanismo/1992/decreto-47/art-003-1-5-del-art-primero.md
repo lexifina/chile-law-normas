@@ -1,11 +1,9 @@
-Artículo 3.1.5. Para la obtención del permiso, la Dirección de Obras Municipales exigirá que se acompañen los siguientes documentos:
-1. Solicitud de subdivisión predial, firmada por el propietario del terreno y por los profesionales competentes.
+Artículo 3.1.5. Cuando se proyecte incrementar la densidad de ocupación del suelo mediante la ejecución de una obra de edificación nueva o de ampliación de una existente, originando crecimiento urbano por densificación, y, previa calificación del Director de Obras Municipales, fuere necesario reforzar la urbanización periférica existente, para satisfacer los requerimientos de la nueva densidad propuesta, deberán acompañarse los siguientes antecedentes:
+1. Solicitud de permiso de ampliación de la capacidad de las obras de urbanización, firmada por el propietario del terreno afecto y los profesionales competentes.
 2. Declaración jurada del propietario de ser titular del dominio del predio.
-3. Certificado de avalúo fiscal vigente o fotocopia autorizada ante notario del boletín de pago de contribuciones cancelado, correspondiente al último trimestre.
-4. Certificado de informaciones previas.
-5. Certificado de factibilidad de dación de servicio de agua potable y alcantarillado para la densidad propuesta, emitido por el Servicio Sanitario regional que corresponda.
-6. Informe de riesgos provenientes de áreas colindantes y/o del mismo terreno, cuando la Dirección de Obras Municipales lo exija por escrito.
-7. Plano general de subdivisión a escala no menor a 1:1.000, con curvas de nivel cada 2 m dimensiones de los deslindes del terreno; singularización de los lotes resultantes y sus acotamientos; cuadro de superficies de los lotes resultantes y sus dimensiones; indicación de zonas de restricción y de riesgos que pudieren afectarlo; número de rol de los predios colindantes y otras menciones que se estimen necesarias.
-8. Plano de ubicación del terreno a escala no inferior a 1:5.000, con indicación de las vías o espacios de uso público existentes en su proximidad y de otros elementos referenciales relevantes del lugar, que faciliten su identificación.
-9. Plano con graficación de la subdivisión predial existente y la propuesta.
-Los planos indicados en los números 8. y 9. de este artículo, podrán omitirse si la información correspondiente se incluye en el plano general de subdivisión señalado en el número 7.
+3. Certificado de informaciones previas.
+4. Memoria explicativa que deberá contener los antecedentes esenciales que permitan tener una visión global del proyecto de edificación que se pretende desarrollar y su impacto sobre la urbanización existente por el aumento de la densidad prevista, cuando el Director de Obras Municipales lo exija por escrito.
+5. Plano de ubicación del terreno a escala no inferior a 1:1.000, con indicación de las vías o espacios de uso público existentes en su proximidad y de otros elementos referenciales relevantes que faciliten su identificación, pudiéndose incorporar en el anteproyecto de edificación o ampliación.
+6. plano de anteproyecto de la edificación o ampliación, cuando corresponda, debidamente aprobado por el Director de Obras Municipales.
+7. Planos con los proyectos de reforzamiento de la urbanización existente, debidamente firmados por los profesionales competentes, correspondientes a redes de agua potable y alcantarillado, redes de electrificación, alumbrado público, y de gas; redes de telecomunicaciones, cuando corresponda; de pavimentación y sus obras complementarias; de las plantaciones y obras de ornato; y de obras de defensa del terreno, cuando corresponda.
+Deberán adjuntarse sus memorias explicativas y especificaciones técnicas.
