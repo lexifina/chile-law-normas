@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago de Chile, a los veinte y cinco días del mes de Agosto del año de un mil novecientos sesenta.- J. ALESSANDRI R.- Sótero del Río.
