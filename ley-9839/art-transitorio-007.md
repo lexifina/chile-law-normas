@@ -1,0 +1,1 @@
+Artículo 7°.- Los actuales empleados que fueren contratados en el nuevo Consejo Nacional de Comercio Exterior y que sean imponentes de la Caja Nacional de Empleados Públicos y Periodistas, seguirán gozando de los beneficios de las leyes N°s 6,606 y 6,742.
