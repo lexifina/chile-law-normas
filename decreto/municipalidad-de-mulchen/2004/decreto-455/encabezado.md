@@ -1,0 +1,5 @@
+APRUEBA ORDENANZA SOBRE REGISTRO MUNICIPAL DE PERSONAS JURIDICAS RECEPTORAS DE FONDOS PUBLICOS
+Núm. 455.- Mulchén, 23 de marzo de 2004.- Vistos: La necesidad de establecer formas de inscripción de entidades receptoras de fondos públicos y donaciones con franquicias tributarias; lo dispuesto en la ley Nº 19.862, de 2003, que establece Registro de las Personas Jurídicas Receptoras de Fondos Públicos; el decreto supremo Nº 375, de 2003, que Aprueba Reglamento de la Ley en comento, ambos del Ministerio de Hacienda; el acuerdo adoptado por el Honorable Concejo Municipal, según consta en certificado anexo, extendido por el señor Secretario Municipal y del Concejo Municipal; y, teniendo presente las facultades que me confiere la ley Nº 18.695, de 1988, Ley Orgánica Constitucional de Municipalidades, cuyo texto refundido fuera aprobado por decreto con fuerza de ley Nº 1-19.704, de 2001, ambos del Ministerio del Interior,
+D e c r e t o:
+1.- Apruébase la siguiente:
+ORDENANZA SOBRE REGISTRO MUNICIPAL DE PERSONAS JURIDICAS RECEPTORAS DE FONDOS PUBLICOS
