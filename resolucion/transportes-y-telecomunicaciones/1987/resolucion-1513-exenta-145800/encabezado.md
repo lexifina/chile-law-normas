@@ -1,0 +1,3 @@
+AUTORIZA SEPTIMO AUMENTO DE TIRADA DE AEROGRAMAS (Resolución)
+Núm. 1.513 exenta.- Santiago, septiembre 09 de 1987.- Visto: La resolución exenta No. 1.581 de 1986, que autorizó la emisión y confección de Aerogramas y considerando la aceptación que ha tenido el nuevo producto por parte de los usuarios, lo que exige un séptimo aumento de tirada; en conformidad con lo dispuesto en la resolución No. 1.050 de 1980, de la Contraloría General de la República; y, en uso de las atribuciones que me confieren las resoluciones N°s. 453, de 1985 y 98 de 1987, ambas de la Empresa, dicto la siguiente:
+Resolución:
