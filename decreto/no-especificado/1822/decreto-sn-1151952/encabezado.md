@@ -1,0 +1,2 @@
+El Director Supremo del Estado de Chile, etc.:
+Para establecer un sistema jeneral de resguardos, aduanas i arancel de derechos en toda la estension del Estado, que evite el fraude i contrabando, simplifique la administracion, asegure el recaudo de impuestos, aliente el cultivo i manufacturas propias i ponga en fin a los comerciantes todos naturales i estranjeros sobre el mismo nivel de equidad i justicia: la Honorable Convencion ha decretado i el Gobierno manda observar el Reglamento siguiente:
