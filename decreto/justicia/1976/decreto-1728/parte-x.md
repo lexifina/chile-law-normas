@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación de Ayuda al Menor", con domicilio en la ciudad de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por las cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras publicas de fechas 4 de Agosto y 17 de Septiembre de 1976, otorgadas ante el notario público de Santiago, don Alfredo Astaburuaga Gálvez.
+3.- La corporación cuya personalidad jurídica se concede por el presente decreto, deberá dar cumplimiento a las disposiciones del decreto ley N.o 349, de 1974, modificado por el decreto ley N.o 91l, de 1975.
