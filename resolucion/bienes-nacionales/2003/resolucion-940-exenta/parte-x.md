@@ -1,0 +1,2 @@
+I.- Compleméntese la resolución (exenta) Nº1.917, de 5 de noviembre de 1996, de la Subsecretaría de Bienes Nacionales, en el sentido que se delegan todas las facultades que el D.L. Nº2.695, de 1979, y su Reglamento confieren al Ministerio de Bienes Nacionales, en el jefe de la Oficina Provincial de Bienes Nacionales de Chaitén, con jurisdicción en la provincia de Palena.
+II.- La presente resolución formará parte integrante de la que se complementa, para todos los efectos legales, la que mantendrá su vigencia en todo lo demás.
