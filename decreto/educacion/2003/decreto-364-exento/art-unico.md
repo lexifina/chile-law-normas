@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica el sector ubicado entre las calles Serrano, Avenida Manuel Antonio Matta y Copiapó, de la comuna y provincia de Santiago, Región Metropolitana, demarcado por el polígano A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O, P, Q, R, S, A, según consta del plano que se adjunta y que forma parte del presente decreto.
