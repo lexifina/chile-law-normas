@@ -1,0 +1,4 @@
+1.- Sólo se autorizará la internación al territorio nacional de productos de origen vegetal exportados desde Chile, cuando hayan sido rechazados en el puerto de ingreso del país importador por la autoridad fitosanitaria correspondiente.
+2.- Para los efectos indicados en el número anterior, deberá presentarse al Servicio el certificado fitosanitario oficial que amparó la exportación, en original o copia; y, el documento oficial emitido por la autoridad fitosanitaria del país importador en que conste el rechazo.
+3.- Los productos a que se refiere esta Resolución deberán ser presentados al Servicio, para inspección fitosanitaria, pudiendo captarse muestras para análisis cuando fuere menester.
+4.- Si se comprueba la presencia de plagas en los productos, el Servicio podrá disponer la destrucción de los mismos o la aplicación del tratamiento técnicamente procedente.
