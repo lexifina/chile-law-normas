@@ -1,0 +1,2 @@
+DECRETO - NOMBRANDO MINISTRO.
+Santiago, Abril 6 de 1830.
