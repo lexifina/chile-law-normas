@@ -1,0 +1,4 @@
+LEY NUM. 17.704
+CONCEDE PENSION DE GRACIA POR FALLECIMIENTO OBREROS CHILENOS VICTIMAS DERRUMBE EN TERRITORIO ARGENTINO
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
