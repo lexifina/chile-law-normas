@@ -1,0 +1,4 @@
+MODIFICA TRANSITORIAMENTE CALENDARIO PARA PRACTICAR REVISIONES TECNICAS QUE INDICA
+Núm. 124.- Santiago, 30 de julio de 1997.- Visto: el artículo 94 de la ley 18.290, de Tránsito, y el artículo 7º del Decreto Nº 156 de 1990, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y
+Considerando: las demoras que se han evidenciado en la atención de los vehículos que deben practicar anualmente su revisión técnica en las plantas revisoras comúnmente denominadas de la Clase B, motivadas por las condiciones climáticas que prevalecieron en gran parte del país durante el pasado mes de junio, a lo que se suma, en el caso de Santiago, la implantación de un nuevo sistema de revisiones técnicas que, a la fecha, se encuentra operando con once plantas revisoras de la denominada clase B, de un total previsto de dieciséis de estos establecimientos,
+R e s u e l v o:
