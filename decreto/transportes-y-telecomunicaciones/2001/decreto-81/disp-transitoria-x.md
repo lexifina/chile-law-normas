@@ -1,0 +1,1 @@
+Artículo transitorio.- Sin perjuicio de lo expresado en el artículo décimo, aquellos vehículos inscritos en el Registro Nacional de Vehículos Motorizados, en la categoría "minibús" y de color "amarillo", con anterioridad a la fecha de publicación de esta norma, podrán realizar su primera revisión como transporte escolar hasta el 30 de septiembre de 2001.
