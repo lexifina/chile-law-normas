@@ -1,0 +1,1 @@
+ARTICULO 6°.- En las condiciones señaladas en el artículo 30° transitorio, inciso primero, el personal que a la fecha de su retiro acredite 24 o más años de servicios efectivos tendrá derecho a gozar del máximo de desahucio señalado en el artículo 210° del presente Estatuto.
