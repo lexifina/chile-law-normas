@@ -1,0 +1,2 @@
+Substitúyese el inciso 3.o del artículo 53 del Reglamento aprobado por decreto número 790, de 6 de Octubre de 1936, originario del Ministerio del Trabajo, por el siguiente:
+"Los Consejeros durarán tres años en sus funciones y se renovarán anualmente por parcialidades. Cada renovación corresponderá a una minoría equivalente a un tercio respecto de la cifra total de consejeros. En las dos primeras renovaciones se sortearán los consejeros que deban cesar en sus cargos".
