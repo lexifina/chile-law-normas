@@ -1,0 +1,7 @@
+DISPONE EL ENVIO DE AYUDA QUE INDICA A LA REPUBLICA DE MEXICO PARA APOYO EN LA ATENCION DE CATASTROFE QUE SEÑALA. AUTORIZA COMISION DE SERVICIO DE PERSONA QUE INDICA. TRAMITE EXTRAORDINARIO DE URGENCIA
+Santiago, 2 de diciembre de 1999.- Hoy se decretó lo que sigue:
+Núm. 7.776.- Teniendo presente: Que la República Mexicana ha sido afectada por una serie de cataclismos naturales (movimientos telúricos, lluvias persistentes, desbordamiento de ríos) situación que ha dejado miles de damnificados, refugiados y sobre 200 mil hectáreas de cultivo completamente dañados.
+Que el Gobierno de Chile, en su propio nombre y en el de su pueblo, ha resuelto acudir en su auxilio como un acto humanitario de solidaridad internacional, enviando elementos considerados indispensables para atenuar las necesidades más apremiantes de las poblaciones afectadas.
+Que la ayuda consiste en especies de diversa naturaleza que se enviarán en un avión Hércules C130 de la Fuerza Aérea de Chile que saldrá durante el mes de octubre de 1999 y cuyo costo total será financiado en partes iguales por los Ministerios del Interior y Relaciones Exteriores, y
+Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; en los artículos 1º, 3º, letras g) e i), y 7º del Título I de la ley Nº 16.282, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo Nº 104, de 1977, del Ministerio del Interior; artículo 71 de la ley Nº 18.834; y en el artículo 10 de la ley Nº 10.336, Orgánica de la Contraloría General de la República.
+D e c r e t o:
