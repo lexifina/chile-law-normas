@@ -1,0 +1,27 @@
+1. Modifícase la concesión de Servicio Público Telefónico otorgada a la Compañía de Teléfonos de Coyhaique S.A., RUT. No. 92.047.000-9, representada por don Daniel Torres Rossi, Chileno, casado, ingeniero, cédula de identidad nacional y RUT. No. 6.056.215-6, ambos con domicilio en la ciudad de Coyhaique calle Simón Bolívar No. 191, en adelante la concesionaria, por Decreto Supremo del Ministerio del Interior No. 1.508, de 1962, y modificado para estos efectos por el Decreto Supremo del Ministerio de Transportes y Telecomunicaciones No. 77, de 1986, con el objeto de instalar, operar y explotar, en reemplazo del actual Centro de Conmutación Telefónica, un Centro Local Automático en la localidad rural de Chile Chico, conforme a lo dispuesto en el Decreto Supremo del Ministerio de Transportes y Telecomunicaciones No. 50, de 1987, que reglamenta las condiciones técnicas y de explotación para la prestación de servicio público telefónico en zonas rurales.
+2. Apruébase el proyecto técnico base de la solicitud (SLAM-89/85), presentado por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+3. Autorízase a la concesionaria para:
+A) Retirar el centro de conmutación telefónica autorizado por el Decreto Supremo No. 77, de 08 de Abril de 1986, del Ministerio de Transportes y Telecomunicaciones, individualizado a continuación:
+PROVINCIA GENERAL CARRERA
+CENTRO TELEFONICO
+Nombre o Dirección Sistema Capacidad
+Localidad Ampliación Final
+Chile Chico Bdo. O'Higgins Crossbar 150Ls. 200Ls.
+Nº 454 SEL-XCITOMAT 79
+B) Instalar, operar y explotar un centro de conmutación telefónico automático, cuyas características técnicas se indican a continuación:
+Centro Local Chile Chico
+Capacidad Inicial : 255 Líneas.
+Capacidad Final : 400 Líneas.
+Sistema : Goldstar, modelo STAEX-IMS-IR.
+Ubicación : Calle Bernardo O'Higgins No. 454, de
+la localidad de Chile Chico,
+Provincia General Carrera, XI Región.
+Zona de Servicio : Zona urbana de la localidad de Chile
+Chico.
+El Presidente de la República, previo informe de la Subsecretaría, podrá disponer que la concesionaria modifique las características técnicas antes señaladas, por razones de orden técnico, de interés público o en cumplimiento de Acuerdos o Convenios Internacionales obligatorios para el Estado, sin que por ello, la concesionaria pueda formular reclamo alguno.
+4. La presente modificación de concesión se otorga, sin perjuicio del derecho de terceros legalmente adquirido, en conformidad con lo dispuesto en la Ley General de Telecomunicaciones y sus Reglamentos y con sujeción a las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+5. La construcción de las obras se iniciará inmediatamente después de publicado el presente Decreto en el Diario Oficial y se terminarán en un plazo de tres meses a contar de la misma fecha. Asimismo, los servicios con el nuevo Centro se iniciarán 4 meses después de la fecha de la referida publicación.
+6. Facúltase a la concesionaria para tender y cruzar líneas aéreas o subterráneas en calles, plazas, parques, caminos y otros bienes nacionales de uso público, sólo para los fines específicos de la presente modificación de concesión. Estos derechos se ejercerán de modo que no se perjudique el uso principal de los bienes nacionales ocupados y de acuerdo con las disposiciones legales vigentes o que en el futuro se establezcan por la Subsecretaría y/o Municipalidades.
+7. La construcción de las obras deberá ejecutarse con sujeción estricta al proyecto técnico aprobado y en conformidad a las leyes, reglamentos y ordenanzas pertinentes. Facúltase a la Subsecretaría para que ordene o autorice las modificaciones de orden técnico que procedieren, de acuerdo a las normas técnicas pertinentes, siempre y cuando éstas no alteren elementos de la esencia de la concesión.
+8. Antes de iniciar los servicios, la concesionaria debe solicitar a la Subsecretaría, por carta certificada, la verificación de que las obras e instalaciones se encuentran correctamente ejecutadas y corresponden al proyecto técnico aprobado.
+9. Es obligación de la concesionaria, el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus reglamentos y sus modificaciones, en lo que le sean aplicables.
