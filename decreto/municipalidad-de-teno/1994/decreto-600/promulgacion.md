@@ -1,0 +1,1 @@
+Anótese, comuníquese el presente decreto a las unidades municipales, publíquese en el Diario Oficial, cúmplase y archívese.- Elva del T. Muñoz García, Alcaldesa.- Manuel E. Villar Fuentes, Secretario Municipal.
