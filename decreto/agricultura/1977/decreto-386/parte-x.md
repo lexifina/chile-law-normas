@@ -1,0 +1,2 @@
+1.- Prohíbese indefinidamente arrojar en el curso del Río Claro, afluente del Río Simpson, ubicado en la provincia de Aysen, XI Región, basuras o desechos de origen casero, industrial o agrícola y, en general, cualquier agente de contaminación para sus aguas.
+2.- El incumplimiento de lo establecido en el presente decreto será sancionado en conformidad con lo dispuesto en el DFL. Nº 34, de 1931, Ley de Pesca, modificado por la ley Nº 17.286, de 1970, y de acuerdo al procedimiento contemplado en la ley Nº 16.640, de 1967.
