@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese, conjuntamente con el texto de la Ordenanza Local que se aprueba por el presente decreto, por cuenta da la I. Municipalidad de Zapallar.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Granifo Harms, Ministro de Vivienda y Urbanismo.- Raúl Benavides Escobar, General de División, Ministro del Interior.
+Lo que transcribo a U, para su conocimiento.- Dios guarde a U.- Arthur Clark Flores, Comandante de Grupo (I), Subsecretario de Vivienda y Urbanismo.
