@@ -1,0 +1,1 @@
+Artículo 3°.- En caso de que antes de entrar en vigencia el Registro, sea necesario llamar a concurso público o privado para la realización de trabajos topográficos o jurídicos, éste se resolverá de acuerdo con lo dispuesto en el inciso final del artículo 16° del D.L. 1.608 de 1977.
