@@ -1,0 +1,1 @@
+Artículo 2º.- Lo dispuesto en el Nº 7º que esta ley agrega al artículo 196 del Código Tributario, será también aplicable en el caso de querellas respecto de las cuales no se haya dictado sentencia de término ejecutoriada al momento de entrar en vigencia la referida modificación.
