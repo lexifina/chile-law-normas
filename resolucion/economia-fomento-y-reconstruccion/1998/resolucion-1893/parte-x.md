@@ -1,0 +1,138 @@
+Por resolución Nº 1.893, de 30 de diciembre de 1998, de esta Subsecretaría y de conformidad con lo dispuesto en el artículo 22 del D.S. Nº 430 de 1991, en relación con el artículo 1º, letras a) y b) respectivamente, del D.S. Nº 354, de 1993, ambos del Ministerio de Economía, Fomento y Reconstrucción, la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Jurel Trachurus murphyi, declarada en estado de plena explotación y sometidas a dicho régimen de administración, en el litoral de la I y II Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 1998, es la siguiente:
+BRAC S.A. PESQUERA : Buenaventura
+BRAC S.A. PESQUERA : La Victoria
+CAMANCHACA S.A. CIA. PESQUERA : Collen
+CAMANCHACA S.A. CIA. PESQUERA : Esturión
+CAMANCHACA S.A. CIA. PESQUERA : Gabriela I
+CAMANCHACA S.A. CIA. PESQUERA : Huara
+CAMANCHACA S.A. CIA. PESQUERA : Huelén
+CAMANCHACA S.A. CIA. PESQUERA : Lingueral
+CAMANCHACA S.A. CIA. PESQUERA : Oficina Germania
+CAMANCHACA S.A. CIA. PESQUERA : Oficina San José
+CAMANCHACA S.A. CIA. PESQUERA : Oficina Vigo
+CAMANCHACA S.A. CIA. PESQUERA : Ralún
+CAMANCHACA S.A. CIA. PESQUERA : Rauco
+COLOSO S.A. SOC. PESQUERA : Alerce
+COLOSO S.A. SOC. PESQUERA : Audaz
+COLOSO S.A. SOC. PESQUERA : Aventurero
+COLOSO S.A. SOC. PESQUERA : Bandurria
+COLOSO S.A. SOC. PESQUERA : Bío Bío
+COLOSO S.A. SOC. PESQUERA : Costa Grande 5
+COLOSO S.A. SOC. PESQUERA : Huayquique
+COLOSO S.A. SOC. PESQUERA : Huracán
+COLOSO S.A. SOC. PESQUERA : Intrépido
+EPERVA S.A. EMP. PESQUERA : Mar del Norte
+EPERVA S.A. EMP. PESQUERA : Mar del Plata
+EPERVA S.A. EMP. PESQUERA : Mar del Sur
+EPERVA S.A. EMP. PESQUERA : Mar Tirreno
+EPERVA S.A. EMP. PESQUERA : Marbella
+EPERVA S.A. EMP. PESQUERA : Pachica
+EPERVA S.A. EMP. PESQUERA : Parinacota
+EPERVA S.A. EMP. PESQUERA : Patillos
+EPERVA S.A. EMP. PESQUERA : Pucará
+EPERVA S.A. EMP. PESQUERA : Puchuldiza
+EPERVA S.A. EMP. PESQUERA : Sagasca
+EPERVA S.A. EMP. PESQUERA : Tambo
+EPERVA S.A. EMP. PESQUERA : Toconao II
+GERMANIA S.A. PESQUERA : BEC Nº 1170/98
+GUANAQUEROS S.A. PESQUERA : Guanaqueros
+HORIZONTE LTDA., SOC. PESQUERA : Don Peter
+IQUIQUE-GUANAYE S.A. PESQUERA : Aguila Real
+IQUIQUE-GUANAYE S.A. PESQUERA : Barracuda IV
+IQUIQUE-GUANAYE S.A. PESQUERA : Blanquillo
+IQUIQUE-GUANAYE S.A. PESQUERA : Carmen
+IQUIQUE-GUANAYE S.A. PESQUERA : Cormorán
+IQUIQUE-GUANAYE S.A. PESQUERA : Don Edmundo
+IQUIQUE-GUANAYE S.A. PESQUERA : Don Ernesto Ayala Máfil
+IQUIQUE-GUANAYE S.A. PESQUERA : Don Gino
+IQUIQUE-GUANAYE S.A. PESQUERA : Dorado
+IQUIQUE-GUANAYE S.A. PESQUERA : Gavilán
+IQUIQUE-GUANAYE S.A. PESQUERA : Guanaye
+IQUIQUE-GUANAYE S.A. PESQUERA : Guanaye 4
+IQUIQUE-GUANAYE S.A. PESQUERA : Guanaye 5
+IQUIQUE-GUANAYE S.A. PESQUERA : Halcón
+IQUIQUE-GUANAYE S.A. PESQUERA : Icalma
+IQUIQUE-GUANAYE S.A. PESQUERA : Joseph M. Hamwee
+IQUIQUE-GUANAYE S.A. PESQUERA : Juan Manuel
+IQUIQUE-GUANAYE S.A. PESQUERA : Kenmor
+IQUIQUE-GUANAYE S.A. PESQUERA : Marlin
+IQUIQUE-GUANAYE S.A. PESQUERA : Mero
+IQUIQUE-GUANAYE S.A. PESQUERA : Nebraska
+IQUIQUE-GUANAYE S.A. PESQUERA : Parina I
+IQUIQUE-GUANAYE S.A. PESQUERA : Reñaca
+IQUIQUE-GUANAYE S.A. PESQUERA : Salmón
+IQUIQUE-GUANAYE S.A. PESQUERA : San Jorge I
+IQUIQUE-GUANAYE S.A. PESQUERA : Squa
+ITATA S.A., PESQUERA : Calcurrupe
+LA PENINSULA S.A. PESQUERA : Loa 1
+LA PENINSULA S.A. PESQUERA : Loa 2
+LA PENINSULA S.A. PESQUERA : Loa 4
+COLOSO S.A. SOC. PESQUERA : Manuel Rojas
+COLOSO S.A. SOC. PESQUERA : Marga Marga
+COLOSO S.A. SOC. PESQUERA : Raulí
+COLOSO S.A. SOC. PESQUERA : Relámpago
+COLOSO S.A. SOC. PESQUERA : Roble
+COLOSO S.A. SOC. PESQUERA : Seattle
+COLOSO S.A. SOC. PESQUERA : Tiltil
+COLOSO S.A. SOC. PESQUERA : Tongoy
+COLOSO S.A. SOC. PESQUERA : Tornado
+COLOSO S.A. SOC. PESQUERA : Trueno I
+COLOSO S.A. SOC. PESQUERA : Yumbel
+COLOSO S.A. SOC. PESQUERA : Yungay
+DE LA VEGA PROESTAKIS ANDRES S. : Arkhos
+DELGADO DIAZ OLEGARIO : Aries I
+ECHEVERRIA LTDA. SOC. PESQUERA : América II
+ECHEVERRIA LTDA. SOC. PESQUERA : Tacoma
+EPERVA S.A. EMP. PESQUERA : Angamos 1
+EPERVA S.A. EMP. PESQUERA : Angamos 2
+EPERVA S.A. EMP. PESQUERA : Angamos 3
+EPERVA S.A. EMP. PESQUERA : Angamos 4
+EPERVA S.A. EMP. PESQUERA : Angamos 9
+EPERVA S.A. EMP. PESQUERA : BEC Nº 405/98
+EPERVA S.A. EMP. PESQUERA : Camiña
+EPERVA S.A. EMP. PESQUERA : Colchane
+EPERVA S.A. EMP. PESQUERA : Eperva 44
+EPERVA S.A. EMP. PESQUERA : Eperva 45
+EPERVA S.A. EMP. PESQUERA : Eperva 46
+EPERVA S.A. EMP. PESQUERA : Eperva 48
+EPERVA S.A. EMP. PESQUERA : Eperva 49
+EPERVA S.A. EMP. PESQUERA : Eperva 50
+EPERVA S.A. EMP. PESQUERA : Eperva 51
+EPERVA S.A. EMP. PESQUERA : Eperva 52
+EPERVA S.A. EMP. PESQUERA : Eperva 56
+EPERVA S.A. EMP. PESQUERA : Eperva 57
+EPERVA S.A. EMP. PESQUERA : Eperva 58
+EPERVA S.A. EMP. PESQUERA : Eperva 60
+EPERVA S.A. EMP. PESQUERA : Eperva 61
+EPERVA S.A. EMP. PESQUERA : Eperva 62
+EPERVA S.A. EMP. PESQUERA : Eperva 63
+EPERVA S.A. EMP. PESQUERA : Eperva 64
+EPERVA S.A. EMP. PESQUERA : Eperva 65
+EPERVA S.A. EMP. PESQUERA : Eperva 66
+EPERVA S.A. EMP. PESQUERA : Guallatire
+EPERVA S.A. EMP. PESQUERA : Isluga
+EPERVA S.A. EMP. PESQUERA : La Huaica
+EPERVA S.A. EMP. PESQUERA : Livilcar
+LA PENINSULA S.A. PESQUERA : Loa 5
+LA PENINSULA S.A. PESQUERA : Loa 7
+LANGEVELD LTDA., SOC. PESQUERA : Chacabuco III
+LITORAL LTDA. PESQUERA : Loreto III
+MAR Q y M. LTDA. PESQUERA : Coray II
+MARBELLA S.A. PESQUERA : Costa Grande 1
+MARBELLA S.A. PESQUERA : Costa Grande 2
+MARBELLA S.A. PESQUERA : Costa Grande 3
+MARBELLA S.A. PESQUERA : Costa Grande 4
+MOLINA FOCACCI ARTURO : Ike II
+MOLINA FOCACCI ARTURO : Tritón II
+NEPTUNO LTDA, PESQUERA : Pica
+PACIFICO NORTE LTDA. PESQUERA : Granada
+PACIFICO NORTE LTDA. PESQUERA : Mar Caribe
+PACIFICO NORTE LTDA. PESQUERA : Valencia
+PESCA Y SERVICIOS MARITIMOS LTDA.: BEC Nº 1556/98
+SALAMANCA SOTOMAYOR, MANUEL : Pompeya II
+SAN JOSE S.A. PESQUERA : Ventisquero
+SAN JOSE S.A., PESQUERA : Purén
+SERVICIOS MARINOS S.A. : Bucanero
+TORRES CARVAJAL LUIS FRANCISCO : Guayacán
+La nave Sirius Star autorizada a PESCA Y SERVICIOS MARITIMOS LTDA. PESERMA LTDA., podrá continuar operando hasta el mes de agosto de 1999 o hasta que entre en operaciones la nave en construcción autorizada por resolución Nº 1.556 de 1998, de esta Subsecretaría.
+Déjase sin efecto la resolución Nº 1.167 de 1998, de esta Subsecretaría, en virtud de lo dispuesto en la presente resolución.
