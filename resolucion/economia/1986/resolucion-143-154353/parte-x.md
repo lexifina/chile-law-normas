@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Volcán Osorno Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º.- Apruébase el estatuto de la mencionada entidad, en los términos de que dan cuenta los documentos protocolizados en los registros de don Gonzalo Alejandro Martin Iglesias, Notario Público de Osorno, bajo los Nºs. 358 y 298, con fechas 21 de abril y 11 de agosto de 1986, respectivamente.
