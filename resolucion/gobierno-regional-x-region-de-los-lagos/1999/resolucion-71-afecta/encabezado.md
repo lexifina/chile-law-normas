@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE PUERTO VARAS
+Núm. 71 afecta.- Puerto Montt, 29 de octubre de 1999.- Vistos:
+a) El decreto exento Nº 1.081, de 16/06/99, de la I. Municipalidad de Puerto Varas, por el cual se aprueba la Modificación del Plan Regulador Comunal de esta comuna, elaborado por la I. Municipalidad de Puerto Varas;
+b) La Res. Ex. Nº 548, de 29/07/99, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 27/07/99, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Puerto Varas, sector Plaza de Armas;
+c) El oficio Nº 1.000 de 30/07/99, del Seremi de Vivienda y Urbanismo de esta Región, por el que remite el Informe Técnico indicado en el vistos b) de esta resolución;
+d) El certificado Nº 0103, de 22/10/99 del Secretario Ejecutivo del CORE, que informa que en la sesión ordinaria del 20/10/99, el CORE aprobó la modificación del Plan Regulador Comunal de Puerto Varas, Sector Plaza de Armas (Sub zona T1);
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7. y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por DS Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra ''o'' y 36 letra ''c'' de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en las Res. Nºs. 55 y 456 de 1992, de la Contraloría General de la República y el DS 219 del 11 de marzo de 1990, de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
