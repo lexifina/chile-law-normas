@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Marta Inés Castro Farías, el tiempo efectivamente servido comprendido entre el 1º de Enero de 1952 al 31 de Diciembre de 1953, en la Universidad de Chile, para todos los efectos legales y, en especial, para su jubilación.
+La Caja Nacional de Empleados Públicos y Periodistas, procederá a la recepción de las imposiciones por el período señalado, las que serán de cargo de la interesada.
