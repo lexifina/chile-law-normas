@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Escuela Carlos Alberto Fernández Castillo", a la Escuela Básica F No. 605 (Ex-Escuela No. 007) de Talcamávida, comuna de Hualqui, provincia de Concepción, VIII Región del Bío-Bío.
