@@ -1,0 +1,1 @@
+Artículo final. El presente decreto con fuerza de ley empezará a regir desde su publicación en el Diario Oficial; pero el funcionamiento del Conservador en conformidad a las prescripciones del presente decreto con fuerza de ley, empezará el primero de Julio próximo.
