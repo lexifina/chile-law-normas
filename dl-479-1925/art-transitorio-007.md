@@ -1,0 +1,1 @@
+Art. 7.o La gratificacion establecida en la lei número 3,774, de julio de 1921, se suprimirá, respecto de los empleos a que se refiere el número 3.o del artículo anterior, a contar desde el 1.o de enero de 1926.
