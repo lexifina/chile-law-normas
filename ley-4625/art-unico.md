@@ -1,0 +1,1 @@
+"Artículo único. Concédese, por gracia, a doña María Luisa Sepúlveda, viuda del ex-intendente de Colchagua, don Rubén Bustos S., y a sus hijos menores, el derecho a gozar de una pensión anual de tres mil seiscientos pesos".
