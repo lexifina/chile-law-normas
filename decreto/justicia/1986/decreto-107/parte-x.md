@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Aldeas de Niños SOS Antofagasta", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de febrero y 22 de noviembre de 1985, otorgada ante los Notarios Públicos de Antofagasta, don Vicente Castillo Fernández y don Juan Siglic Mazzalin, suplente del anterior, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
