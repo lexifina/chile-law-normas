@@ -1,0 +1,2 @@
+Artículo único . Se autoriza al Presidente de la República para invertir hasta la cantidad de doscientos ochenta mil cuatrocientos setenta i cuatro pesos treinta i nueve centavos ($ 280,474.39) en el pago de forraje para el ganado de las policías fiscales.
+Se le autoriza, asimismo, para invertir hasta la suma de quince mil pesos ($ 15,000) en el pago de viáticos del personal de las policías, fletes i embalajes de artículos para el servicio de las mismas.
