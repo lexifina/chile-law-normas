@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Corporación de Cooperación Internacional", que podrá usar la sigla "C C I", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 09 de marzo de 1990, otorgada ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
