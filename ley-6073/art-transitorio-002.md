@@ -1,0 +1,1 @@
+Art. 2.° Los servicios prestados en los cargos de Secretarios, Relatores y empleados del Escalafón Secundario y del Especial del personal subalterno durante el régimen de arancel, serán considerados como servicios públicos para todos los efectos legales.
