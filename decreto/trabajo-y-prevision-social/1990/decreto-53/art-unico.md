@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don Eduardo Jovino Loyola Osorio RUT. 6.104.880-4, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
