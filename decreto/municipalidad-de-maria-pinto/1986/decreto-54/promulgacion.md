@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese a la Intendencia de la Región Metropolitana, transcríbase a los Departamentos Municipales. Y archívese.- Francisco Costabal Echenique, Alcalde de María Pinto.- Carlos Farfán Rojas, Secretario Municipal.
