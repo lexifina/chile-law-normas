@@ -1,0 +1,1 @@
+Por resolución exenta No. 1.390, de fecha 22 de Oc tubre de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a doña Juana Angélica Anguita Codoy para efectuar servicio de turismo dentro del territorio nacional.
