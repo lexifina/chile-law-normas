@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 02 de Mayo de 1989, la renuncia presentada por el Brigadier General don Sergio Rigoberto Pérez Hormazábal, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, en el que fue designado por Decreto Supremo No. 38 de 17 de Abril de 1986.
+2.- Desígnase, a contar desde el 02 de Mayo de 1989, al señor Luis Valenzuela Muñoz, RUT. No.
+4.014.730-6, Contador Auditor, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
