@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Impresora y Editora Ograma S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No.3.219, con fecha 15 de julio de 1991, y la escritura pública de 08 de enero de 1992, ambos ante Notario Público de Santiago, don Alvaro Bianchi Rosas.
