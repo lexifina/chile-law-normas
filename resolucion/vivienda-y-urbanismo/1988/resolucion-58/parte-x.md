@@ -1,0 +1,2 @@
+Compleméntase la resolución Nº 444 (V. y U.), de 1987 publicada en el Diario Oficial de 12 de Enero de 1988, en el sentido de agregar en el número 2, a la letra a) de la categoría A y al inciso segundo de la letra a) de la categoría B, como asimismo en el número 3, entre el sustantivo "Vivienda" y la preposición "a", la expresión "o Libreta de Ahorro".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
