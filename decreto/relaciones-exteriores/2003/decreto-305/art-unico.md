@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo contenido en las Notas de Interpretación sobre Algunas Disposiciones del Capítulo G - Inversión, del Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de Canadá, adoptadas el 31 de octubre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
