@@ -1,0 +1,1 @@
+Artículo 24: Sólo se autorizará la venta de productos alimenticios que cuenten con la respectiva resolución sanitaria y del Servicio de Impuestos Internos. Los comerciantes ambulantes sólo serán autorizados a ejercer su actividad desde la localidad de Pinto hasta el puente Marchant.

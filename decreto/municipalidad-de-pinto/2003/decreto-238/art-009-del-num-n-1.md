@@ -1,0 +1,1 @@
+Artículo 9º: Los vecinos de la comuna de Pinto tienen la obligación de mantener permanentemente aseadas las veredas o áreas de todo el frente de los sitios o predios que ocupan, incluyendo los espacios de tierra destinados a los céspedes y/o jardines, barriéndolas diariamente y lavándolas si fuere necesario.
