@@ -1,0 +1,2 @@
+1.- Establécese, a contar del 5 de febrero de 1991, un derecho compensatorio provisorio de 20%, exclusivamente a las importaciones de leche en polvo originarias de Polonia y que se clasifican en las Subposiciones arancelarias 0402.1000, 0402.2110, 0402.2120 y 0402.2130.
+2.- Lo dispuesto en el No. 1 de este decreto regirá hasta la fecha en que se adopte la resolución definitiva, conforme lo establece el inciso sexto del artículo 11 de la Ley No. 18.525.
