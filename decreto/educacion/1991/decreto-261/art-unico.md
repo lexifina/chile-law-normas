@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la total tramitación del presente decreto, la renuncia voluntaria presentada por don Julio Aníbal Miranda Lillo, al cargo de Rector de la Universidad Arturo Prat.
