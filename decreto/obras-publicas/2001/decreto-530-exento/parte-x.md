@@ -1,0 +1,1 @@
+Por decreto exento MOP Nº 530, de fecha 30 de abril de 2001, se expropió el lote de terreno Nº 45, superficie 3.262 M2, Rol de avalúo 524-358, comuna de La Unión, para la obra "Camino Ruta T-80, Sector La Unión-Las Trancas, km. 0,900 al 10,99034" y se acordó el valor de indemnización con su propietario Beraldo Segundo Briceño Carrasco, ascendente a la cantidad de $1.077.091.-
