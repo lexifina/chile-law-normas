@@ -1,0 +1,3 @@
+1.- Desígnase a la abogado doña Daniela Patricia Núñez Pino, RUT 11.529.425-3, profesional grado 9º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 22 de junio de 2004, con jurisdicción en todas las comunas de la provincia de Colchagua y Cardenal Caro, con asiento en la Tesorería Provincial de Colchagua.-
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la VI Región.
+3.- Déjase sin efecto la resolución interna Nº 3.020, de 22 de octubre de 1999.
