@@ -1,0 +1,4 @@
+RENUEVA AUTORIZACION CONCEDIDA A LA FIRMA ALMACENES GENERALES DE DEPOSITO ALMACHILE S.A. PARA OPERAR CON EL GIRO DE ALMACEN GENERAL QUE INDICA
+Núm. 9.- Santiago, 15 de Enero de 1980.- Visto: La solicitud de la firma Almacenes Generales de Depósito ALMACHILE S.A., representada por don Héctor Pardo Valdebenito, en la que pide autorización para renovar al almacén Nº 10 - A - B - C - D - E - F - G y H, ubicado en Santiago, calle Bellavista Nº 0401 al 0481, arrendado a la firma Frigorífico San Cristóbal S. A.
+Teniendo presente que los antecedentes acompañados no merecen objeciones de orden legal ni técnico, y En conformidad a lo establecido en el artículo 4º del D.F.L. Nº 345, de Abril 5 de 1960, modificado por el D.L. Nº 1.818, de Junio 15 de 1977, el Comité de Almacenes Generales de Depósito, en sesión celebrada el día Viernes 11 de Enero del año en curso,
+Resuelve:
