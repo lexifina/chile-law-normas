@@ -1,0 +1,1 @@
+II. Déjase sin efecto la resolución Nº 1.748, de 17.05.2002, con excepción del artículo 2º de la parte I, la parte II, relativa a Modificaciones al Compendio de Normas Aduaneras, los acápites primero y segundo de la parte IV, la parte V y VI, todos los que se mantienen sin modificación.
