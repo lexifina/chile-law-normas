@@ -1,0 +1,1 @@
+Rectifícase, el Decreto N° 382 del 17 de junio del año en curso, en el sentido que la renuncia de don Juan Barrientos Vidaurre, Coronel de Ejército (R), como Rector Delegado de la Universidad de La Frontera, es voluntaria y no como se indicó en el Decreto N° 382/85.
