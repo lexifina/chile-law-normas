@@ -1,0 +1,2 @@
+Nómbrase, a contar del 02 de Enero de 1991, Ministro Integrante de la Segunda Sala de la Ilustrísima Corte Marcial, como integrante de libre designación del Presidente de la República en representación del Ejército, al Teniente Coronel (O.S.J.M.) Correa Meléndez, Samuel Arturo (RUN. No.
+4.513.204-8), en reemplazo del Teniente Coronel (O.S.J.M.) Blanco Jaramillo, Edwin (RUN. No. 4.592.676-1) quien fuera nombrado mediante Decreto Supremo No. 1, de 03 de Enero de 1989, del Ministerio de Defensa Nacional (Guerra).
