@@ -1,0 +1,1 @@
+Los Administradores de las imprenta de esta capital, en el momento de darse al público cuanto papel salga de sus prensas, sea de la pertenencia que fuere, depositarán un ejemplar en la Biblioteca nacional, otro en la Intendendencia de policía, otro en el Ministerio Fiscal, y otro en la Secretaría del Gobierno.
