@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente decreto a todas las Direcciones Municipales, al Juzgado de Policía Local, que corresponda, y a la Intendencia Región Metropolitana; Publíquese en el Diario Oficial, cúmplase y hecho, archívese.- Juan Pablo Goycoolea Gana, Alcalde Subrogante.- Carlos Astudillo Hernández, Secretario Municipal Interino.
+Lo que comunico a Ud. para su cumplimiento y fines a que haya lugar.- Saluda atentamente a Ud.- Carlos Astudillo Hernández, Secretario Municipal (I).
