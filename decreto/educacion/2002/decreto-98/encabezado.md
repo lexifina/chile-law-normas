@@ -1,0 +1,9 @@
+MODIFICA EN FORMA QUE INDICA DECRETO Nº220, DE 1998, QUE APRUEBA OBJETIVOS FUNDAMENTALES Y CONTENIDOS MINIMOS OBLIGATORIOS PARA LA ENSEÑANZA MEDIA Y FIJA NORMAS GENERALES PARA SU APLICACION
+Núm. 98.- Santiago, 20 de marzo de 2002.- Considerando:
+Que, la ley Nº 18.962, Orgánica Constitucional de Enseñanza establece que el Ministerio de Educación debe elaborar y aprobar Objetivos Fundamentales y Contenidos Mínimos Obligatorios para Enseñanza Básica y Media, ambas modalidades;
+Que, mediante decreto supremo de Educación Nº 220 de 1998 el Ministerio de Educación aprobó los Objetivos Fundamentales y Contenidos Mínimos Obligatorios y organización curricular para la Enseñanza Media, ambas modalidades;
+Que, se ha considerado necesario realizar adecuaciones al Marco Temporal de la modalidad Humanístico-Científica, agregando una hora a la Formación General en 3º y 4º Medio para impartir el Subsector de Filosofía en 3 horas semanales;
+Que, asimismo, es preciso modificar los Objetivos Fundamentales Terminales de la Especialidad "Atención de Enfermos" del Sector Programas y Proyectos Sociales de la Modalidad Técnico-Profesional, la que se denominará "Atención de Enfermería";
+Que, el Consejo Superior de Educación, mediante acuerdos Nos. 114 y 117 de 2001, adoptados en sesiones ordinarias del 22 de noviembre de 2001 y del 6 de diciembre del mismo año, respectivamente, acordó informar favorablemente las proposiciones de modificación antes señaladas presentadas por el Ministerio de Educación; y
+Visto: Lo dispuesto en los artículos Nos 18, 37 letra e) y 86 de la ley Nº 18.962 Orgánica Constitucional de Enseñanza; ley Nº 18.956; oficios Nos 491 de 2001 y 004 de 2002 del Consejo Superior de Educación; decretos supremos de Educación Nos 220, 300 y 397 todos de 1998; 3 y 242 ambos de 1999; 593 de 2000, y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
