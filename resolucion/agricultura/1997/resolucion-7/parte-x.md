@@ -9,11 +9,11 @@ a) Las actividades de una misma naturaleza a realizar en labores de inspección 
 a.1. Profesionales y Supervisores
 a.2. Técnicos
 a.3. y los demás prestadores de servicios.
-b) Los valores fijados para la asignación por Horas Extraordinarias realizadas por los participantes, mencionados anteriornente, en actividades fuera del horario normal en el Servicio Agrícola y Ganadero, serán las siguientes:
+b) Los valores fijados para la asignación por Horas Extraordinarias realizadas por los participantes, mencionados anteriormente, en actividades fuera del horario normal en el Servicio Agrícola y Ganadero, serán los siguientes:
 Categorías C.J. N.F.
-a.1 Profesionales y Supervisores $3.760 $4.460
-a.2 Técnicos $2.680 $3.240
-a.3 Administrativos y Auxiliares $2.210 $2.630
+a.1 Profesionales y Supervisores $3.950 $4.680
+a.2 Técnicos $2.819 $3.400
+a.3 Administrativos y Auxiliares $2.320 $2.760
 c) Para todos los efectos de debe entender por:
 Valores C.J.: Aquellos correspondientes a horas extraordinarias realizadas a continuación de la jornada normal y hasta las 21:00 horas.
 Valores N.F.: Aquellos correspondientes a horas extraordinarias realizadas a continuación de las 21:00 horas y la hora de inicio de las labores ordinarias del día hábil siguiente o las realizadas en días sábados, domingos y festivos.
