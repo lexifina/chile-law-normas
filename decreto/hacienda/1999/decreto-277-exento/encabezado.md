@@ -1,0 +1,4 @@
+DECLARA VACANTE CARGO PROFESIONAL DE LISTA DE PERITOS
+PARA XII REGION ''MAGALLANES Y ANTARTICA CHILENA''
+Núm. 277 exento.- Santiago, 21 de septiembre de 1999.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del decreto ley Nº 2.186, de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo de Hacienda Nº 734, de 1992; el decreto supremo de Interior Nº 976, de 1995, que modificó el decreto supremo Nº 654, de 1994, de ese mismo Ministerio; la resolución Nº 520, de 1996, de la Contraloría General de la República, que fijó el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992, de esa Contraloría General; el oficio Ord. Nº 502, de 20 de agosto de 1999, del Secretario Regional Ministerial de Obras Públicas XII Región; y el oficio Ord. Nº 1.097, de 2 de septiembre de 1999, del señor Intendente de la XII Región ''Magallanes y Antártica Chilena''.
+D e c r e t o:
