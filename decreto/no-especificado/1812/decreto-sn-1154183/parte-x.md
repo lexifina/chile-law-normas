@@ -1,0 +1,2 @@
+Santiago, 7 de Noviembre de 1812.
+Contéstese al Ilustre Cabildo que ha cesado la necesidad de las bestias de carga i carretas para las obras públicas i por consiguiente el motivo que indica de la escasez de conductores de trigo. Que se hará la prevencion que solicita a los subdelegados que indica para que velen sobre el monopolio de granos que rezela, escusándose por ahora la minoracion de derechos por los inconvenientes que producirá necesariamente i comuníquese al redactor de la Aurora para que se publique.
