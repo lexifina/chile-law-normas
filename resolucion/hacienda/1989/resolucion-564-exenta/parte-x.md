@@ -1,1 +1,0 @@
-Desígnase al Abogado señor Miguel Alfredo Cruz Valdés Rut. 3.749.274-4, grado 9° EU. Nivel I del Escalafón de Jefaturas A, para que se desempeñe como Abogado Provincial de todas las provincias que comprende la jurisdicción de la VII Región, en caso de ausencia o impedimento del respectivo Abogado Provincial.
