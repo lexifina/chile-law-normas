@@ -1,0 +1,4 @@
+1°) El Sector de veranada que a continuación se indica, deberá permanecer libre de animales biangulados durante el período de noventa días, a contar de esta fecha, prorrogable en forma automática y sucesiva por igual espacio de tiempo:
+Provincia de Colchagua: Desde la veranada de Herrera inclusive al paso de Las Damas, incluyendo el Cajón de Pincheira. Esta franja despoblada involucra todas las veranadas ubicadas en ambas riberas del Río Las Damas.
+2°) Los propietarios de animales biungulados deberán abstenerse de usar y ocupar el Sector ordenado mantener libre por esta resolución, bajo apercibimiento de las sanciones contempladas en la legislación vigente, sin perjuicio de la aplicación de las medida sanitarias que procedan, incluso la de sacrificio de los animales.
+3°) Los interesados deberán prestar la cooperación necesaria a los funcionarios del Servicio Agrícola y Ganadero para el cumplimiento de las tareas de vigilancia e inspección.
