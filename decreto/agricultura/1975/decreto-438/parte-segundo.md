@@ -1,0 +1,2 @@
+Segundo: No obstante lo dispuesto en el artículo anterior, la Corporación Nacional Forestal podrá autorizar la corta de árboles dentro de los límites fijados precedentemente, cuando dichas faenas tengan por objeto despejar terrenos para la construcción o la realización de obras de beneficio público o la puesta en marcha de planes de manejo.
+La autorización que se conceda para los efectos señalados en el inciso anterior, deberá señalar la forma y condiciones en que se realizará el aprovechamiento.
