@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 27 de junio de 1995, la renuncia voluntaria presentada por don Pablo Risopatrón Garmendia, al cargo de Síndico Privado de Quiebras, para la Región Metropolitana.
+2.- Exclúyase de la Nómina Nacional de Síndicos, fijada por Decreto Supremo de Justicia N° 1071, publicado en el Diario Oficial de fecha 10 de diciembre de 1983, a don Pablo Risopatrón Garmendia, por haber renunciado voluntariamente al cargo.
