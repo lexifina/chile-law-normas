@@ -1,0 +1,1 @@
+Anótese y transcríbase el presente decreto a la 18ª y 33ª Comisarías de Carabineros, a los Jueces de Policía Local y a las Direcciones Municipales.- Cúmplase y hecho, archívese.- Pedro Sabat Pietracaprina, Alcalde; Miguel Angel Ponce de León González, Secretario Municipal.
