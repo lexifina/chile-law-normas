@@ -1,0 +1,1 @@
+1.- Declárase Internacional la Segunda Feria Internacional EXPO IQUIQUE 99, organizada por la Corporación Municipal de Desarrollo Social de Iquique, Rut. Nº70.938.800-2, que se llevará a efecto en Iquique, entre los días 8 y 17 de octubre de 1999.
