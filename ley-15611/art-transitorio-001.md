@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- Lo dispuesto en la letra a) del artículo 3.o de la presente ley regirá desde el 1.o de Enero de 1957. Los beneficiarios de los imponentes fallecidos entre esa fecha y la de vigencia de la presente ley, tendrán el plazo de un año para solicitar el beneficio".
