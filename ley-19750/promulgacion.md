@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del artículo 82 de la Constitución Política de la República y por cuanto el H. Congreso Nacional ha rechazado las observaciones formuladas por el Ejecutivo e insistido en la aprobación del proyecto de ley precedente, de acuerdo con lo establecido en el inciso final del artículo 70 de la Constitución Política de la República; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 8 de agosto de 2001.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José Antonio Gómez Urrutia, Ministro de Justicia.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Jaime Arellano Quintana, Subsecretario de Justicia.
