@@ -1,5 +1,4 @@
 ESTABLECE PROCEDIMIENTO PARA LA INSPECCION PERIODICA DE LAS INSTALACIONES DE GAS
-(Resolución)
 Núm. 768 exenta.- Santiago, 22 de septiembre de 1998.- Vistos:
 1º Las facultades que confieren a esta Superintendencia los artículos 2º, y 3º Nºs. 22, 23 y 24 de la Ley Nº 18.410.
 2º Lo dispuesto en el Art. 55º del DFL Nº 323, de 1931, del Ministerio del Interior.
