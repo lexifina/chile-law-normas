@@ -1,0 +1,1 @@
+Artículo 12°.- El personal en actual servicio y los actuales alumnos aspirantes a Oficiales de la Escuela de Carabineros, mantendrán el beneficio establecido en el artículo 16° del decreto con fuerza de ley 299, de 1953.
