@@ -1,0 +1,1 @@
+Reemplázanse en el enunciado del inciso segundo del numeral 7, en su texto actual reemplazado por el resuelvo b) de la resolución Nº 1.199 ex. de 9 de mayo de 2000, publicada en el Diario Oficial de 16 de mayo de 2000, las fechas ''10 de octubre'' y ''15 de octubre'' por ''25 de mayo'' y ''31 de mayo'', respectivamente.
