@@ -1,0 +1,1 @@
+Artículo 28. En todo proyecto total y parcial de urbanización, subdivisión o loteo se exigirá obligatoriamente canalización subterránea de redes de electricidad, corrientes débiles, telecomunicaciones, energéticas, agua potable, alcantarillado, de aguas servidas y aguas lluvias con solución de su disposición final.

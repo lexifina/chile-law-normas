@@ -1,0 +1,1 @@
+Artículo 11. Para todos los efectos de la aplicación de la norma sobre Altura máxima de la Edificación medida en metros y número de pisos establecida para cada zona en el presente artículo, las mansardas y los pisos zócalos siempre se considerarán como pisos.

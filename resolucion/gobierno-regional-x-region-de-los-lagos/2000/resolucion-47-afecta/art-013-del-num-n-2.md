@@ -1,0 +1,1 @@
+Artículo 13. Para las construcciones que se acojan al artículo 2.6.5. y siguientes de la Ordenanza General de Urbanismo y Construcciones sobre Conjuntos Armónicos, el incremento sobre el coeficiente máximo de constructibilidad será de 20% y el incremento sobre la altura máxima de edificación será también de un 20%.
