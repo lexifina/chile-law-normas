@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº399, de 25 de abril de 2001, en el sentido de dejar establecido que don Andrés Guzmán Devoto (RUN Nº7.036.622-3), Síndico Privado de Quiebras, ejercerá sus funciones en las Regiones Metropolitana, Cuarta, Quinta, Sexta, Séptima, Novena y Décima.
