@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- José de Gregorio Rebeco, Ministro de Economía y Fomento Reconstrucción, Minería y Presidente de la Comisión Nacional de Energía.
+Lo que transcribo a Us. para su conocimiento.- Alberto Yoacham Soffia, Embajador, Director General Administrativo
