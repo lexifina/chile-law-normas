@@ -1,0 +1,1 @@
+Art. 38. Durante el lapso de seis meses fijado en el Art. 15 transitorio de la Ley, el desahucio establecido en el Art. 166 del Código del Trabajo, cuando sea dado por el empleador, se entenderá substituido por el señalado en el artículo 15 transitorio antes citado y se pagará sobre la base de la renta ajustada al sueldo vital o la escala, en su caso.

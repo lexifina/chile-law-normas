@@ -1,0 +1,1 @@
+Art. 40. Reglamentos especiales, determinarán las normas de aplicación de los artículos de la Ley N.o 6,020 relativos a la asignación familiar, fondo especial de cesantía y fondo de indemnización por año servido y de los referentes a la situación de los intermediarios profesionales en el ramo de seguros.
