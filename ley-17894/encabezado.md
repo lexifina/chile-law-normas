@@ -1,0 +1,4 @@
+LEY NUM. 17.894
+CONCEDE PENSION, POR GRACIA, A DOÑA NORMA GONZALEZ M., A SUS HIJOS MENORES; A DOÑA ELBA ALMONACID Y A SUS HERMANOS MENORES EN LA FORMA QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
