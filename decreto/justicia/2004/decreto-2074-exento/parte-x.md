@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar de Trabajadores de Colbún S.A. y Filiales", que podrá actuar también indistintamente bajo el nombre de "Bienestar Colbún y Filiales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de enero de 2003 y 26 de abril de 2004, ambas otorgadas ante el Notario Público de Santiago, don Armando Ulloa Contreras.
