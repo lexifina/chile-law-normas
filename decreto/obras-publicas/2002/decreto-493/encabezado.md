@@ -1,0 +1,20 @@
+ADJUDICA CONTRATO DE CONCESION PARA LA EJECUCION, CONSERVACION Y EXPLOTACION DE LA OBRA PUBLICA FISCAL DENOMINADA "SISTEMA AMERICO VESPUCIO NOR-PONIENTE, AV. EL SALTO - RUTA 78"
+Núm. 493.- Santiago, 5 de marzo de 2002.- Vistos:
+- El artículo 87 del DFL MOP Nº 850, de 1997, que fija el texto refundido, coordinado y sistematizado de la ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos;
+- El D.S. MOP Nº 900, de 1996, que fija el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas;
+- El D.S. MOP Nº 956, de 1997, Reglamento de la Ley de Concesiones de Obras Públicas;
+- El oficio Nº 359/350, de 1 de abril de 1997, del Sr. Ministro de Hacienda, que aprueba las Bases de Precalificación del Registro Especial Internacional para el "Primer Programa de Concesiones Urbanas";
+- Las resoluciones DGOP Nº 257, de 15 de abril de 1997 y Nº 649, de 5 de septiembre de 1997, que aprueban las Bases de Precalificación y las circulares aclaratorias Nºs. 1, 2, 3, 4, 5, 6, 7, 8, 9 y 10 del Registro Especial Internacional para el "Primer Programa de Concesiones Urbanas"; las resoluciones DGOP Nº 180, de 5 de marzo de 1998 y Nº 408, de 27 de mayo de 1998, que aprueban las circulares aclaratorias Nºs. 11 y 12, de las Bases de Precalificación mencionadas, la resolución DGOP Nº 179, de 8 de junio de 1999, que aprueba la circular aclaratoria Nº 13 de las Bases de Precalificación, la resolución DGOP Nº 244, de 19 de julio de 1999, que aprueba la circular aclaratoria Nº 14 de las Bases de Precalificación y la resolución DGOP Nº 352, de 15 de noviembre de 2000, que aprueba la circular aclaratoria Nº 15 de las Bases de Precalificación referidas;
+- El oficio Gab. Pres. Nº 012, de 29 de junio de 2001, de Su Excelencia el Presidente de la República, que aprueba la ejecución de la obra pública fiscal denominada "Sistema Américo Vespucio Nor-Poniente, Av. El Salto - Ruta 78", por el sistema de concesiones;
+- El oficio Ord. Nº 613, de 22 de junio de 2001, del Sr. Ministro de Hacienda, que aprueba el Prospecto de Inversión y Bases de Licitación de la obra pública fiscal denominada "Sistema Américo Vespucio Nor - Poniente, Av. El Salto - Ruta 78";
+- El llamado a Licitación Pública Internacional para la concesión de la obra pública fiscal denominada "Sistema Américo Vespucio Nor-Poniente, Av. El Salto - Ruta 78", publicado en el diario "El Mercurio" con fecha 24 de junio de 2001;
+- El llamado a Licitación Pública Internacional para la concesión de la obra pública fiscal denominada "Sistema Américo Vespucio Nor-Poniente, Av. El Salto - Ruta 78", publicado en el Diario Oficial con fecha 5 de julio de 2001;
+- La resolución DGOP Nº 236, de 29 de junio de 2001, que aprueba las Bases de Licitación de la obra pública fiscal denominada "Sistema Américo Vespucio Nor-Poniente, Av. El Salto - Ruta 78";
+- Las resoluciones DGOP Nº 276, de 7 de septiembre de 2001; Nº 341, de 5 de noviembre de 2001; Nº 352, de 20 de noviembre de 2001 y Nº 367, de 28 de noviembre de 2001, que aprueban las circulares aclaratorias Nº 1, 2, 3, 4 y 5, de las Bases de Licitación de la obra pública fiscal denominada "Sistema Américo Vespucio Nor-Poniente, Av. El Salto - Ruta 78";
+- El Acta de Apertura de la Licitación, de fecha 29 de noviembre de 2001;
+- El oficio DGOP Nº 1.739, de fecha 13 de diciembre de 2001, mediante el cual se solicitó a los Licitantes y Grupos Licitantes, las aclaraciones y rectificaciones que se indicaron y la carta de respuesta del Grupo Licitante Adjudicatario de la licitación de fecha 17 de diciembre de 2001, ingresada en la Oficina de Partes de la Dirección General de Obras Públicas, con fecha 17 de diciembre de 2001;
+- El Acta de Evaluación de las Ofertas Técnicas, de fecha 19 de diciembre de 2001;
+- El Acta de Apertura de las Ofertas Económicas, de fecha 21 de diciembre de 2001;
+- El Acta de Calificación de las Ofertas Económicas, de fecha 27 de diciembre de 2001;
+- El Acta de Adjudicación del Director General de Obras Públicas de fecha 14 de enero de 2002.
+D e c r e t o:
