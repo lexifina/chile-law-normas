@@ -1,0 +1,1 @@
+Artículo 6°: Los locales donde se produzcan ruidos o trepidaciones se someterán a las disposiciones especiales que determinen los Inspectores de la Dirección de Obras Municipales, después de una inspección previa a dichos locales, con el fin de evitar o aminorar y no transmitir ruidos molestos a las propiedades vecinas o adyacentes, ni hacia el exterior.

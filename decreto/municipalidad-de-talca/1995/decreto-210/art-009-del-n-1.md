@@ -1,0 +1,1 @@
+Artículo 9°: Se sancionará a los dueños de los vehículos que posean alarmas de 70 decibeles o más que se encuentren en mal estado y provoquen molestias en el radio adyacente a la ubicación del vehículo.
