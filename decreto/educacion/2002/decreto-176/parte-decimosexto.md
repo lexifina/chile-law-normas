@@ -1,0 +1,1 @@
+Artículo Decimosexto: Las autoridades y directivos de los órganos de la administración del Estado deberán prestar, dentro del ámbito de sus respectivas competencias, la colaboración que el "Directorio de Ministros" les solicite, para el cumplimiento satisfactorio de sus funciones.
