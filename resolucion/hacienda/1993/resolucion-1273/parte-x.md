@@ -1,1 +1,0 @@
-Compleméntase la Resolución Exenta de Tesorerías N° 267, de 1991, en el sentido que la designación de D. Margarita Ercilia Burgos Jara, Rut 8.821.799-3 como Abogado Provincial de San Felipe de Aconcagua, también se hace extensiva al cumplimiento de esta función en la provincia de Quillota.
