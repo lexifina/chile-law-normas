@@ -1,0 +1,4 @@
+Tribunal Constitucional
+Proyecto de ley que modifica la Ley Nº18.290, Ley del Tránsito, en lo relativo a la obtención de licencias de conducir
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de las siguientes disposiciones contempladas en el artículo 1º de dicho proyecto: Inciso tercero del artículo 14 bis, contenido en el numeral 11; Inciso tercero del artículo 31 B e inciso segundo del artículo 31 D, contenidos en el numeral 20; Inciso segundo del artículo 32, contenido en el numeral 21; y que por sentencia de 27 de enero de 1997, las declaró constitucionales.
+Santiago, enero 28 de 1997.- Rafael Larraín Cruz, Secretario.
