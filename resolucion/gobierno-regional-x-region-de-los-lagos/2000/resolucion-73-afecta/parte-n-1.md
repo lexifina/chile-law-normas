@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Puerto Montt, Comuna de Puerto Montt, Provincia de Llanquihue, en conformidad a lo indicado en el plano PMO-M-03-97, denominado ''Modificación al Plan Regulador Comunal de Puerto Montt-Sector Población Fresia'', a escala 1:5000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Puerto Montt.
