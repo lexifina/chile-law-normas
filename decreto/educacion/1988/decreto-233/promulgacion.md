@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en le Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Juan Antonio Guzmán Molinari, Ministro de Educación Pública.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted.- René Salamé Martin, Subsecretario de Educación Pública.
