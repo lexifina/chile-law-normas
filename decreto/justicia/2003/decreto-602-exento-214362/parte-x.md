@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Metodista Pentecostal Eben - Ezer", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de febrero de 2001 y 30 de abril de 2003, otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
