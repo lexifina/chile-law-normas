@@ -1,0 +1,2 @@
+1° Créase en la Comuna de Calama a partir del día 04 de Enero de 1988, una Junta Inscriptora de Mujeres, de carácter transitorio y hasta el día 31 de Diciembre de 1988, ésta tendrá idéntico territorio jurisdiccional a la actual existente.
+2° La Junta transitoria que se crea atenderá la inscripción en los Registros Electorales de Mujeres, en tanto que la de Varones será efectuada por la Junta Inscriptora actual.
