@@ -1,0 +1,1 @@
+Fíjese las 00:00 del día 26 de octubre de 1999 la fecha de puesta en marcha del servicio de transporte público remunerado de pasajeros en vías de la ciudad de Santiago (Licitación de Vías 1998-II) Nº 661 denominado ''Tejas de Chena-Peñalolén'' de responsabilidad de la Sociedad de Transportes Longaví Limitada.
