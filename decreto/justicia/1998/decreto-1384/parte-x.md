@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Golf Valle Escondido'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 26 de diciembre de 1997 y 19 de noviembre de 1998, otorgadas ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
