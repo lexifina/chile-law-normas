@@ -1,0 +1,1 @@
+Artículo 3º.- Los antecedentes que el Departamento del Personal y Bienestar deberá poner a disposición de los Jefes directos y de la Junta Calificadora, de conformidad a lo señalado en el artículo 7, en lo que dice relación con el proceso calificatorio correspondiente al año 1968, sólo serán exigibles en la medida en que la información registrada en dicho Departamento lo permita.

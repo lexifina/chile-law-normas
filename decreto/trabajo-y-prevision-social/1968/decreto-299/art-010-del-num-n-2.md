@@ -1,0 +1,3 @@
+Artículo 10º.- Para la precalificación, el Jefe directo deberá considerar los siguientes antecedentes:
+a) Las anotaciones registradas en la Hoja de Vida del funcionario, y a las cuales se hace referencia en el artículo 7º;
+b) Las apreciaciones contenidas en el Formulario de Evaluación de Antecedentes respectivo. Este tiene por objeto que el precalificador cuente con antecedentes del funcionario a través del año y que a la vez constituya un nuevo elemento de juicio para la Junta Calificadora. El formulario señalado deberá ser informado por el Jefe directo a más tardar el último día hábil de los meses de Abril y Septiembre de cada año.
