@@ -1,0 +1,1 @@
+Artículo transitorio.- La modificación al artículo 150° del decreto con fuerza de ley N° 1, de 1982, del Ministerio de Minería, dispuesta en esta ley, entrará en vigencia 30 días después de su publicación en el Diario Oficial.
