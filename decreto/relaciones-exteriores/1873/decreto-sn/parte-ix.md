@@ -1,0 +1,2 @@
+ARTÍCULO IX.
+Los dos Gobiernos convienen en seguir negociando pacífica i amigablemente con el objeto de revisar i abrogar el tratado de 10 de agosto de 1866, sustituyéndolo con otro que consulte mejor los recíprocos intereses de las dos Repúblicas hermanas, a fin de quitar todo motivo de cuestiones futuras, i bajo la base inamovible del grado 24 y de las altas cumbres de la gran cordillera de los Andes.

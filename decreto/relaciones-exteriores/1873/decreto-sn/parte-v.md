@@ -1,0 +1,3 @@
+ARTÍCULO V.
+La intervencion fiscal de Chile establecida en Mejillones por el tratado de límites de 1866 queda autorizada para examinar los libros i demas comprobantes de las demas aduanas establecidas o por establecerse dentro del grado 23, no pudiendo en ningun caso negarse las autoridades bolivianas a suministrar los datos i documentos que se les pida en virtud de este artículo.
+De la misma manera Bolivia no podrá establecer dentro del grado 24, sino una intervencion fiscal, con las mismas autorizaciones i condiciones que las espresadas para la intervencion fiscal de Chile dentro del grado 23.
