@@ -1,0 +1,3 @@
+1.- Pónese término, a contar del 01 de Agosto de 1991, a la subrogancia de Secretario Regional Ministerial de Salud de la IV Región, dispuesta por decreto supremo No. 258 de 1980.
+2.- Desígnase a contar del 01 de Agosto de 1991, en calidad de Secretario Regional Ministerial de Salud subrogante de la IV Región, al Dr. Sergio Pescio Campos, RUN. 1.771.165-2, Director del Servicio de Salud Coquimbo, en ausencia o impedimento del titular:
+3.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de esta resolución.
