@@ -1,0 +1,1 @@
+Certifícase, por la renuncia de su titular, la extinción de las concesiones de servicio público de telecomunicaciones otorgadas a Comercial e Importadora Kuhn Limitada, R.U.T. Nº 84.691.700-4, mediante los decretos supremos del Ministerio de Transportes y Telecomunicaciones individualizados en las letras e, f y g de los vistos.
