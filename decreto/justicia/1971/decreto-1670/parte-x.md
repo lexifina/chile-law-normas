@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada RADIO CLUB VALDIVIA, con domicilio en la ciudad de Valdivia, del Departamento del mismo nombre.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas primero de julio de mil novecientos sesenta y nueve y veintidós de julio de mil novecientos setenta, otorgadas ante el Notario de Valdivia, don Roberto Goldenberg Godoy.
