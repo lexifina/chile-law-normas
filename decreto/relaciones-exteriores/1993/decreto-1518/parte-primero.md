@@ -1,0 +1,1 @@
+Artículo Primero: El Gobierno de la República de Chile decide dar el más estricto y fiel cumplimiento de la Resolución N° 883, de 11 de noviembre de 1993, del Consejo de Seguridad de la Organización de las Naciones Unidas, que impone Sanciones Económicas a Libia.
