@@ -1,0 +1,1 @@
+Artículo quinto: La documentación correspondiente a la deuda de CORFO deberá ser refrendada por el Contralor General de la República, en virtud de lo dispuesto en el artículo 46 del D.L. Nº1.263 de 1975.
