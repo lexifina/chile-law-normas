@@ -1,4 +1,5 @@
-Introdúcense las siguientes modificaciones en el cuadro de frecuencias y potencias a que se refiere el artículo 4.o del decreto de Interior N.o 693, de 15 de Marzo de 1962:
+Introdúcense las siguientes modificaciones en el
+cuadro de frecuencias y potencias a que se refiere el artículo 4.o del decreto de Interior N.o 693, de 15 de Marzo de 1962:
 Ciudad Frecuencia Potencia
 máxima
 A B C
@@ -99,3 +100,5 @@ LIII. COYHAIQUE. 110a. Agregar 690
 Kc/seg. 1 Kw.
 LV. PUNTA ARENAS 113a. Agregar 1.120
 Kc/seg. 1 Kw.
+Osorno (localidad de
+Rahue) 900 Kc/s. 1 Kw.
