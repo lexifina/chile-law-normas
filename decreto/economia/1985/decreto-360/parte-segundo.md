@@ -1,0 +1,1 @@
+Artículo segundo.- Las áreas territoriales y las condiciones de aplicación de los precios de nudo indicados en el artículo primero ser n los establecidos en el Decreto No. 273, de 1984, del Ministerio de Economía, Fomento y Reconstrucción.
