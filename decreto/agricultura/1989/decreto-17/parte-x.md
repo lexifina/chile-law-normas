@@ -1,0 +1,2 @@
+1.- Declárase Oficial la LIX Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco y la XIV Feria Internacional de la Frontera, organizada por la Sociedad de Fomento Agrícola de Temuco, que tendrá lugar en la ciudad de Temuco entre los días 13 y 19 de Noviembre de 1989.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales establecida en la ley N° 11.534.
