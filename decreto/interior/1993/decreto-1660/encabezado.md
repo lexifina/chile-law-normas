@@ -1,0 +1,2 @@
+CONCEDE PENSION POR GRACIA, A DON ROBINSON ANTONIO CHAMORRO LETELIER
+Santiago, 22 de Octubre de 1993.- Hoy se decretó lo que sigue:
