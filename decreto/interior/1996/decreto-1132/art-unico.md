@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese en el inciso segundo del artículo 162 del Decreto Supremo N° 597, de 1984, del Ministerio del Interior, la oración final a continuación del punto seguido, que comienza con las palabras "Para tal efecto..." por la siguiente:
+"Para tal efecto, podrán emitirse órdenes de pasajes, para el transporte de dichos extranjeros a su país de origen o a un tercer país en el que tengan autorización de ingreso.".
