@@ -1,0 +1,9 @@
+Por Resolución Nº 61, de 17 de enero de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA CONFISH S.A., para continuar desarrollando actividades pesqueras con la nave en construcción que se individualiza, autorizada por Resolución Nº 1.874 de 1996, de esta Subsecretaría, en el litoral de la V, VI,
+VII y IX Regiones, respecto del recurso hidrobiológico Jurel.
+Esta área y recurso constituye parte de la pesquería señalada en la letra d) del artículo 1º del D.S. Nº 354 de 1993,
+del Ministerio de Economía, Fomento y Reconstrucción, derechos que fueron transferidos por Pesquera Catalina S.A., R.U.T. Nº 84.196.200-1, a Pesquera Confish S.A., conjuntamente con el contrato de construcción de nave celebrado con el Astillero Marco Chilena, de conformidad con lo dispuesto en el artículo 23
+de la Ley General de Pesca y Acuicultura, según da cuenta la escritura pública de compraventa.
+En consecuencia, Pesquera Confish S.A. podrá capturar con la nave en construcción individualizada, precedentemente, los siguientes recursos hidrobiológicos en el área de pesca que se indica a continuación: a) Litoral de la V, VI, VII y IX Regiones, por fuera del área de reserva artesanal, con red de cerco: Jurel; b) Litoral de la V, VI, VII y IX Regiones, por fuera de la línea imaginaria trazada a una distancia de 60 millas marinas, medidas desde las líneas de base normales, con red de arrastre de media agua pelágica: Jurel.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
+Déjase sin efecto la Resolución Nº 1.874 de 1996, de esta Subsecretaría, que autorizó a Pesquera Catalina S.A. para operar
+una nave en construcción, en virtud de lo señalado en la escritura de transferencia.
