@@ -1,0 +1,1 @@
+Artículo 12°: Se prohíbe el tráfico de vehículos deportivos motorizados de competencia en calles y caminos, salvo con autorización expresa del Municipio. Se prohíbe el tráfico y aparcamiento de vehículos de carga y movilización colectiva en los Pasajes. Se prohíbe el aparcamiento nocturno de vehículos de carga y movilización colectiva en las vías y espacios públicos.

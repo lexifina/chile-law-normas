@@ -1,0 +1,1 @@
+Artículo 4°: Para todo trabajo que se ejecute en las Vías Públicas y que signifique un peligro o molestia para los transeúntes, deberá solicitarse previamente un permiso especial a la Dirección de Obras Municipales, en el cual se señalará al otorgamiento las condiciones en que pueda llevarse a efecto a fin de evitar molestias o peligros.
