@@ -1,0 +1,1 @@
+Artículo Transitorio: Las facilidades explícitas para peatones y ciclistas provistas con anterioridad a la fecha de vigencia de este decreto y que no cumplan con las nuevas disposiciones, conservarán su plena validez hasta que sean modificadas o eliminadas, lo que en ningún caso podrá exceder del 1º de junio del 2004.
