@@ -1,0 +1,1 @@
+Modifícase para las viviendas básicas emplazadas en las comunas de San Javier, Retiro, Villa Alegre, Parral y Linares de la VII Región del Maule (Modalidad Serviu), el monto máximo del subsidio habitacional a que se refiere la letra b) del artículo 21 del DS Nº62 (V. y U.), de 1984, en el sentido de aumentarlo al equivalente a 171 Unidades de Fomento.
