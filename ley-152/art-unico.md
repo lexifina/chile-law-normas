@@ -1,0 +1,1 @@
+Artículo único.- Concédese la suma de veintitrés mil ochocientos catorce pesos cincuenta y cuatro centavos para pagar al contratista de las obras de albañilería y carpintería de la Escuela de Artes y Oficios, y de carpintería de la cárcel de esta capital el importe de las retenciones del diez por ciento que se le hicieron para garantir la buena ejecución de dichas obras.
