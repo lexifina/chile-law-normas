@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Artistas del Acero", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 02 de marzo y 13 de noviembre de 1989, otorgadas ante los Notarios Públicos de Concepción, don Selim Parra Fuentealba, Interino en la Notaría de don Humberto Enríquez Frödden y don Mario Patricio Aburto Contardo, respectivamente.
