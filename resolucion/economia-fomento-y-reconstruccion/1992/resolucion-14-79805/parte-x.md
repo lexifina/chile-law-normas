@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Santa Adela Limitada, de Buin, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de doña Gloria Cortés Escaida, Notario Público de la Comuna de Santiago bajo el No. 26, con fecha 06 de Enero de 1992.
