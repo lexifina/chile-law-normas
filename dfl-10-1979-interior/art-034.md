@@ -1,0 +1,1 @@
+Artículo 34°.- Para los efectos de ingresar los fondos provenientes de la subasta y de efectuar los pagos a que se refiere el artículo anterior, el Administrador de Aduana respectivo, deberá abrir una cuenta corriente en el Banco del Estado, previa autorización de la Contraloría General de la República.
