@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION MUNICIPAL DE SALUD DE ARICA"
+Santiago, 17 de Julio de 1987.- Hoy se decretó lo que sigue:
+Núm. 704.- Vistos: Estos antecedentes, lo dispuesto en el decreto supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Gobernador Provincial de Arica y por el señor Alcalde de la Ilustre Municipalidad de Arica, y
+Considerando: Que la entidad denominada "Corporación Municipal de Salud de Arica", que podrá usar la sigla "CORMUSA", debe contar a la brevedad con el beneficio de personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas a coadyuvar, promover, impulsar, fomentar, patrocinar, auspiciar y en general, emprender cualquier tipo de acciones que por su naturaleza u objetivos propendan al desarrollo de la salud en la comuna, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
