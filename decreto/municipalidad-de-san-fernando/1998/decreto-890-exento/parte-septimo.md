@@ -1,0 +1,1 @@
+Artículo séptimo: La Municipalidad no podrá otorgar patente para ningún negocio de alcoholes de los señalados en el artículo 153 de la ley 17.105, sin contar con un informe favorable y por escrito de los departamentos fiscalizadores, en que se establezca fehacientemente que se encuentra fuera de la distancia prescrita por la ley.
