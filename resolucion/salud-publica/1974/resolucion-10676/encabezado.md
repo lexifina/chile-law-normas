@@ -1,0 +1,6 @@
+INCLUYE LAS DROGAS QUE INDICA EN EL ARTICULO 2º, DEL REGLAMENTO DE ESTUPEFACIENTES, DECRETO SUPREMO Nº 137, DE 1960
+Núm. 10.676.- Santiago, 26 de Diciembre de 1974.- Vistos: Que el Reglamento de Estupefacientes, decreto supremo Nº 137, de 12 de Marzo de 1960, señala en su Art. 2º las substancias que se consideran estupefacientes, y en su Art. 4º faculta al Director General de Salud para incluir en dicho Art. 2º, mediante resolución que debe publicarse en el Diario Oficial, toda nueva droga o preparado de acción terapéutica semejante;
+Que en la nómina contenida en el mencionado Art. 2º del reglamento citado y en las resoluciones complementarias dictadas con posterioridad, no están contenidas todas las drogas que actualmente se califican como estupefacientes;
+Que entre éstas últimas cabe considerar las substancias que la Junta Internacional de Fiscalización de Estupefacientes de las Naciones Unidas tiene sometidas a control internacional en virtud de las Convenciones correspondientes y en particular de la Convención Unica de Estupefacientes del año 1961, aprobada por el Congreso Nacional de Chile y mandada cumplir como ley de la República por decreto supremo Nº 35, de 5 de Enero de 1968, y
+Vistos: además, lo dispuesto en los Arts. 9º y 106º, del Código Sanitario y 72 de la ley Nº 10.385, dicto la siguiente:
+Resolución:
