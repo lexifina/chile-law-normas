@@ -1,0 +1,1 @@
+Artículo cuarto: Corresponderá a Carabineros de Chile y a los Inspectores Municipales, fiscalizar el cumplimiento de la presente ordenanza, quienes denunciarán las infracciones al Juzgado de Policía Local.

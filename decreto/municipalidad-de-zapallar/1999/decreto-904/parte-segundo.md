@@ -1,0 +1,1 @@
+Artículo segundo: Los establecimientos que exploten alguna de las patentes señaladas precedentemente, en conjunto con otras patentes comerciales o de alcoholes, sólo quedarán sujetos al horario establecido en los artículos anteriores, en lo que respecta a dicha actividad.

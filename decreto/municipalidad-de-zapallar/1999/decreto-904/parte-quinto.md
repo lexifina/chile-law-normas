@@ -1,0 +1,1 @@
+Artículo quinto: Toda infracción a la presente ordenanza será sancionada con multa de dos a cuatro unidades tributarias mensuales. En caso de reincidencia, la multa podrá ser de tres a cinco unidades tributarias mensuales.
