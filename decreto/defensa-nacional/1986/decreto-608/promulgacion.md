@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial de la Fuerza Aérea. AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República. Patricio Carvajal Prado, Ministro de Defensa Nacional. Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción.- Hernán Büchi Buc, Ministro de Hacienda.- Enrique Escobar Rodríguez, General de Aviación (A), Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Carlos Infante Araneda, Coronel de Aviación (A), Subsecretario de Aviación.
