@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que, al cancelar al Banco de Chile la cuenta corriente de crédito autorizada por la ley número 4,068, de 9 de Julio de 1926, proceda también a la cancelación de los intereses correspondientes.
