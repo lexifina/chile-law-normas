@@ -1,0 +1,1 @@
+Por tanto, en virtud de la facultad que me confiere el artículo 73, parte 19 de la Constitucion Política del Estado, dispongo i mando que se cumplan i lleven a efecto en todas sus partes como leyes de la República.
