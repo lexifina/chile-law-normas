@@ -1,0 +1,1 @@
+Tercero: Todo proyecto al interior del Parque Municipal que se desarrolle en una superficie de 5.000 m2 (cinco mil metros cuadrados) o más, que contemple la corta de vegetación nativa catalogada como "bosque" según el DL. 701 citado, deberá contar, previo inicio de las obras, con un Plan de Manejo Forestal aprobado por Conaf.
