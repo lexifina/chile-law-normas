@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Trabajo para un Hermano - Atacama'', que también podrá usar el nombre ''TPH - Atacama'', con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de octubre de 1999 y 6 de junio y 18 de agosto de 2000, respectivamente, otorgadas en la Notaría Pública de Copiapó, de don Luis Alberto Contreras Fuentes.
