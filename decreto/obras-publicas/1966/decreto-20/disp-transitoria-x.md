@@ -1,0 +1,1 @@
+Artículo transitorio: No obstante lo dispuesto en este Reglamento, durante la vigencia de los preceptos de los Arts. 18º y 62º y siguientes de la ley 16.406, sobre Presupuestos para 1966, se aplicarán éstos en lo concerniente a la adquisición y enajenación de los vehículos y otros bienes muebles.
