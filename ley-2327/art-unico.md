@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de ciento setenta mil pesos ($ 170,000), en la adopcion de medidas para combatir las enfermedades infecciosas i en atender a los demas gastos que orijine el servicio sanitario del pais.
