@@ -1,0 +1,1 @@
+Artículo 2º Transitorio.- Una vez efectuados los nombramientos y designaciones señalados en el artículo 3º del presente Reglamento, el Presidente del Consejo Nacional de la Cultura y las Artes procederá a convocar a la sesión constitutiva del Consejo del Arte y la Industria Audiovisual.
