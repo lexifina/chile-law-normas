@@ -1,0 +1,3 @@
+Anótese, tómese razón, publíquese insértese en la Recopilación de Leyes y
+Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alfredo Prieto Bafalluy, Ministro de Educación Pública.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Manuel J, Errázuriz Rozas, Subsecretario de Educación.
