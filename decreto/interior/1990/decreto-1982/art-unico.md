@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos que indica:
+"Nueva Carmen" (ex - Carlos Cortez Díaz), Unidad Vecinal No. 26 (Ex - 33), Comuna de San Joaquín (Ex - San Miguel), aprobada por Decreto Supremo de Interior No. 1.592, de 1971, y publicada en el Diario Oficial No. 28.114, de 1971, cambió nombre por resolución No. 56, de 1976, Diario Oficial 29.495, de 1976, Exp. 5.199/71, Región Metropolitana. Inscríbase en los registros correspondientes.
