@@ -1,0 +1,2 @@
+FIJA LAS PLANTAS PERMANENTES DE OFICIALES Y EMPLEADOS CIVILES DE LAS FUERZAS ARMADAS Y DE LAS SUBSECRETARIAS DEL MINISTERIO DE DEFENSA NACIONAL Núm. 98.- Santiago, 24 de Febrero de 1960.- El Presidente de la República, de acuerdo con las atribuciones que le confiere el Título VIII, de la ley N.o 13,305, publicada en el "Diario Oficial" N.o 24,311, de 6/IV/1959, dicta el siguiente
+Decreto con fuerza de ley:
