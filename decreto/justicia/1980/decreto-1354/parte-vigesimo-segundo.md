@@ -1,0 +1,3 @@
+Artículo Vigésimo Segundo: En la Asamblea General en que se elija el Directorio o dentro de los 15 días siguientes a ella, deberá elegirse de entre sus miembros un Presidente, un Vicepresidente, un Secretario y un Tesorero. El resto de los miembros tendrán la calidad de simples Directores.
+El presidente del directorio lo será también de la Corporación, la representará judicial y extrajudicialmente y tendrá las demás atribuciones que los estatutos señalen.
+Si por cualquier causa no se realizaran las elecciones de Directorio en la oportunidad que establece el artículo 11, el Directorio continuará en funciones hasta que sea reemplazado en la forma prescrita por los Estatutos.
