@@ -1,1 +1,0 @@
-Valparaíso, 20 de septiembre de 1999.- Edith Saa Collantes, Subsecretario (S) de Pesca.
