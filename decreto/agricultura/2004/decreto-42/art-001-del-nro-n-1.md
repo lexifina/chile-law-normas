@@ -1,0 +1,1 @@
+Artículo 1. El presente reglamento tiene por objeto regular la operación del Fondo creado por Indap, con cargo a los recursos consultados en la Ley de Presupuestos, en el Subtítulo 32, ítem 80, asignación 008, glosa 11.
