@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 10 de enero de 2005 a don José Edemir Jara Ormeño (RUT Nº 9.972.322-K), Profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Antofagasta (Antofagasta).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- El señor Jara Ormeño tendrá derecho a percibir las Asignaciones de Responsabilidad Superior y Profesional, respectivamente, a contar del 10 de enero de 2005.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01, "Sueldos y Sobresueldos Personal de Planta" del presupuesto del Ministerio de Planificación y Cooperación. (Serplac II Región).
