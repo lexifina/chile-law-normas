@@ -1,0 +1,2 @@
+Art. 5º: Corresponderá también a la Secretaría Municipal, remitir oportunamente a la Subsecretaría de Desarrollo Regional los antecedentes requeridos para la formación del Registro Central a cargo de esa Subsecretaría, de las personas jurídicas que reciban fondos municipales de Graneros o que efectúen donaciones a ésta.
+Una vez formado el Registro Comunal, se deberán remitir a la Subdere, las nuevas incorporaciones, dentro del mes siguiente al ingreso.

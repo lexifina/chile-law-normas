@@ -1,0 +1,1 @@
+Art. 3º: Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Graneros, toda variación que se produzcan en algunos de los datos contenidos en el Registro.
