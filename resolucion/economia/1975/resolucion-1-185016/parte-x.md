@@ -1,0 +1,3 @@
+1.- Apruébase la disolución de la Cooperativa de Viviendas y Servicios Habitacionales "Magisterio" Limitada, de Los Andes.
+2.- La Comisión Liquidadora está integrada por doña Eva Torres Vásquez, Juan Tobar Nanjarí y Adriano Mendoza Fuenzalida, quienes con el carácter de mandatarios de la entidad procederán a liquidar el Activo y Pasivo de la misma, dentro de un plazo de dos meses, a contar de la publicación en el Diario Oficial de la presente resolución.
+3.- Las autoridades de la cooperativa cesan en sus funciones debiendo poner a disposición de la Comisión Liquidadora toda la documentación, bienes, útiles y enseres que se encuentran a su cargo mediante inventario, ante ministro de fe.
