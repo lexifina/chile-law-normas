@@ -1,0 +1,2 @@
+Artículo primero: Sustitúyese el N° 50 del Artículo 1° del Decreto Supremo N° 654, del Ministerio del Interior, de 1994, publicado en el Diario Oficial de 19 de Mayo del año en curso, modificado por el Decreto Supremo N° 720, del mismo Ministerio y año, publicado en el Diario Oficial de 3 de Junio de 1994, por el siguiente:
+"50.- Fijación de cuotas anuales de captura por especie contempladas por la Ley N° 18.892, Ley General de Pesca y Acuicultura y sus modificaciones.".
