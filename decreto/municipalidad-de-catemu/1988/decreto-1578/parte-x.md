@@ -1,0 +1,3 @@
+Procédase, a la aplicación del Art. 24, del DL 3.063 de 1979 de la Ley de Rentas Municipales, que dice relación con el valor anual de patentes. Esta Municipalidad procederá, a contar del primer semestre de 1989, a cobrar un cinco por mil del Capital Propio declarado por cada contribuyente.
+Cabe hacer notar el extracto del artículo aludido:
+"El valor por doce meses de la patente será de un monto equivalente entre el dos y medio por mil y el cinco por mil del Capital Propio de cada contribuyente, el que no podrá ser inferior a una unidad tributaria mensual ni superior a mil unidades tributarias mensuales".
