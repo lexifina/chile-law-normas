@@ -1,0 +1,3 @@
+1°.- Apruébase la nómina de 19.000 postulantes seleccionados para el goce del Subsidio Habitacional, conforme al duodécimo llamado efectuado por resolución exenta No. 1.341, de este Ministerio, de 1986, nómina que se entenderá formar parte integrante de la presente resolución.
+2°.- Déjase constancia que la nómina que se aprueba mediante la presente resolución es inferior al 80% de las postulaciones válidas, las cuales alcanzaron a 26.517, una vez deducidas de las 26.697 solicitudes presentadas, las correspondientes a 180 postulantes eliminados por infracciones reglamentarias.
+3°.- Publíquese la nómina completa que se aprueba por la presente resolución, en un periódico de circulación nacional y exhíbase dicha nómina en las oficinas de los SERVIU.
