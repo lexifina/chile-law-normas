@@ -1,0 +1,5 @@
+1.- Incorpórase a la Ordenanza Local sobre Derechos Municipales de la I. Municipalidad de Las Condes, contenida en el texto refundido que se fijó por decreto alcaldicio sección 1ª Nº 675 de 2 de marzo de 1998 y en el decreto alcaldicio sección 1ª Nº 998 de 14 de abril de 1998, lo siguiente en el artículo 7º, al final:
+ESTACIONAMIENTO RESERVADO PARA RESIDENTES:
+El monto a pagar por el derecho de uso del estacionamiento reservado, será de 0,25 U.T.M. anuales por beneficiario/vehículo.
+Los derechos indicados deberán ser pagados por anticipado, como máximo hasta el tercer día hábil anterior al mes que se paga, a la U.T.M. vigente. El Alcalde otorgará este derecho previo informe técnico de la Dirección de Tránsito y Transporte Público y aprobación del Concejo Municipal.
+2.- Publíquese el presente decreto en un diario de mayor circulación de la comuna para su entrada en vigencia conforme a la disposición del artículo 42 inciso 3º de la Ley de Rentas Municipales, sin perjuicio de su posterior publicación en el Diario Oficial.
