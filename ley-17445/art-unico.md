@@ -1,0 +1,3 @@
+"Artículo único.- Dentro del plazo de 90 días, contado desde la publicación de esta ley, la Corporación de Servicios Habitacionales transferirá gratuitamente a doña Ana Millalonco el dominio de la vivienda que actualmente ocupa en la Población "Eduado Frei", de Puerto Aysen.
+Dentro del mismo plazo, la referida Corporación devolverá a la beneficiaria las cantidades de dinero que ésta hubiere pagado, a cualquier título, por la vivienda.
+Asimismo, la Corporación de Servicios Habitacionales transferirá gratuitamente, dentro del plazo de noventa días, una vivienda económica ubicada en la provincia de Cautín, a los padres adoptivos de don Rolando Matus Castillo, don Elías Matus y doña María Teresa Castillo".
