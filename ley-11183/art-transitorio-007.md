@@ -1,0 +1,1 @@
+Artículo 7.o- Las plazas de Oficiales Terceros de la Corte de Apelaciones de Santiago a que se refiere el artículo 8.o serán ocupadas por los seis Oficiales Cuartos del mismo Tribunal que cuenten con mayor antigüedad en el servicio judicial.

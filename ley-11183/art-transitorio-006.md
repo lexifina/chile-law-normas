@@ -1,0 +1,1 @@
+Artículo 6.o.- Las causas de que actualmente conocen los Juzgados de Letras de Mayor y de Menor Cuantía en lo Civil y Criminal de Santiago y que de acuerdo con las disposiciones de esta ley serán de la competencia de otros Tribunales, pasarán al conocimiento de estos últimos una vez instalados.
