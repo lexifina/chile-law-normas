@@ -1,23 +1,28 @@
 ARTICULO TERCERO.- Fíjase la siguiente planta de personal afecto a la ley número 15.076, del Servicio de Salud: Arica.
 -------------------------------------------------------
-Denominación Horas semanales Número de cargos
+Escalafones/Cargos Horas Semanales Número Cargos
 -------------------------------------------------------
-A MEDICOS CIRUJANOS
-Médico Cirujano -- 28 20
-Médico Cirujano 22 -- 24
-Médico Cirujano 33 -- 8
-----
-52
-B ODONTOLOGOS
-Odontólogo 22 -- 14
-Odontólogo 33 -- 4
-Odontólogo 44 -- 1
-----
-19
-C QUIMICOS FARMACEUTICOS
-Químico
-Farmacéutico 33 -- 1
-----
+A Médicos Cirujanos
+Médico Cirujano 22 30
+Médico Cirujano 28 35
+Médico Cirujano 33 10
+Médico Cirujano 44 2
+------
+77
+B Odontólogos o Cirujanos
+Dentistas
+Odontólogo o Cirujano 22 4
+Dentista
+Odontólogo o Cirujano 33 3
+Dentista
+Odontólogo o Cirujano 44 1
+Dentista
+-------
+8
+C Químicos Farmacéuticos
+Químico Farmacéutico 33 1
+------
 1
-----
-TOTAL CARGOS______ 72
+------
+Total Cargos 86
+-------------------------------------------------------
