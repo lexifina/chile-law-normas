@@ -1,0 +1,6 @@
+Artículo decimoséptimo.- El titular de la concesión deberá:
+a) Informar a la Superintendencia de Electricidad y Combustibles, SEC, del inicio de la construcción del gasoducto en forma previa a su ejecución.
+b) Remitir a la SEC un cronograma detallado de los trabajos a realizar.
+c) Comunicar bimensualmente a la SEC del grado de avance y desviaciones del proyecto.
+d) Contar con un informe de auditoría técnica independiente relativo a la ejecución de las obras, de acuerdo a lo señalado en el artículo 5º del D.S. 254, de 1995, de Economía.
+e) Sin perjuicio de lo señalado anteriormente, y según lo dispuesto en el artículo 3º de la ley 18.410, informar a la Superintendencia de Electricidad y Combustibles, mediante una comunicación previa, de la puesta en servicio del gasoducto, acompañando, cuando corresponda, el informe de auditoría técnica independiente señalado en la letra d) anterior.

@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a Gasoducto del Pacífico S.A., Rol Unico Tributario 96.762.250-8, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta San Miguel - Charrúa, en la Octava Región.
