@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a doña Candelaria Riveros v. del sarjento mayor don José Gabriel Salas, e hija del teniente coronel de la Independencia, don José Antonio Riveros el goce de una pension correspondiente al montepío de coronel, la que disfrutará con arreglo a la lei respectiva i con esclusion de otra asignacion análoga.
