@@ -1,0 +1,2 @@
+3º.- Publíquese, anótese y transcríbase a los departamentos de Control, Secretaría Municipal, Tránsito, Finanzas, Tesorería, Sub-Departamento de Rentas y Comunicaciones Municipales para conocimiento y fines procedentes.- Raúl Alonso Mahn, Alcalde.- Agustin Carricajo Castro, Secretario Municipal.
+Lo que informo a usted para su conocimiento y fines procedentes._ Atentamente.- Agustín Carricajo Castro, Secretario Municipal
