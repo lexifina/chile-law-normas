@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a doña Carolina i doña Virjinia Teresa Vivar, hermanas del teniente coronel don Bartolomé i del capitan don Pedro Antonio Vivar, muertos en servicio del pais, el goce de la pension que se concedió por lei de 30 de Setiembre de 1890 a su hermana doña María Vivar, de la que disfrutarán con arreglo a la lei de montepío militar.
