@@ -1,0 +1,6 @@
+1º.- Derógase el decreto supremo Nº 353, de 27 de Febrero de 1979, del Ministerio de Obras Públicas, por haber sido reasignado el vehículo respectivo al Director de la Dirección Eléctrica, dependiente de la Dirección General de Metro.
+2º.- Declárase que el señor Director General de Metro y los señores directores de la Dirección Eléctrica y Mecánica, mantienen su derecho a usar vehículo fiscal para las funciones inherentes a sus cargos, individualizándose a continuación los vehículos que se les asignan:
+NOTA: Ver Diario Oficial Nº 31.813, del día Sábado 3 de Marzo de 1984, página cuatro.
+3º.- Autorízase para no pintar disco de identificación en dichos vehículos, como asimismo, para guardarse en sitios particulares; su área de acción comprende todo el territorio nacional y podrán circular, sin restricción, los días Sábados, Domingos y festivos y ser conducidos por la autoridad a la cual está asignado.
+4º.- Una copia del presente decreto deberá llevarse en cada uno de los vehículos individualizados para ser presentados a las autoridades competentes cuando así lo requieran.
+5º.- Pónese término, a contar de esta fecha, a las condiciones de uso excepcional otorgadas a los vehículos individualizados en el decreto MOP. Nº 866, de 1974 y asignados en esa oportunidad a los señores directores de la Dirección Eléctrica y Mecánica de la Dirección General de Metro.
