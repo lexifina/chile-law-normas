@@ -1,0 +1,3 @@
+1.- Todo establecimiento, institución, dependencia o lugar que cuente con baños de acceso al público, deberá proveer y dotar de dispositivo de jabón líquido para lavarse las manos, de medios higiénicos desechables para secárselas, tales como toallas de papel o aire caliente y de papel higiénico en cantidad necesaria para el uso de los excusados.
+2.- Esta resolución entrará a regir en un plazo de 60 días corridos contados desde su publicación en el Diario Oficial.
+3.- Para el debido cumplimiento de la presente resolución, funcionarios del Servicio de Salud ejercerán la función fiscalizadora en terreno y en caso de infracción podrán dar inicio a los procedimientos sancionatorios establecidos en el Libro Décimo del Código Sanitario.
