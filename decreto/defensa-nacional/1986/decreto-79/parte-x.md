@@ -1,0 +1,1 @@
+Desígnase al Coronel Fariña Marchant, Nelson, RUN No. 4.250.218-0, integrante del H. Consejo Superior de las F bricas y Muestranzas del Ejército, como representante de la Dirección de Operaciones del Ejército, en reemplazo del Brigadier Saldes Irarrázabal, Hernán, quien fuera nombrado en dicho cargo por Decreto Supremo (G) No. 24, de 13.03.86.
