@@ -1,0 +1,1 @@
+Tercero: El Presidente de la comisión, por intermedio del Secretario de la misma, deberá presentar informes quincenales de todo lo obrado a la Asesoría Jurídica del Ministerio de Agricultura, acompañando al efecto el estado de avance en que se encuentren los Reglamentos en estudio.
