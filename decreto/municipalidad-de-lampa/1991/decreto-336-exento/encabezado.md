@@ -1,0 +1,2 @@
+MODIFICA DECRETO N° 211 DE 1987 Lampa, 28 de Junio de 1991.- La Alcaldía decretó hoy: Núm. 336/91 exento.- Vistos y teniendo presente: La necesidad de modificar los cobros sobre la propaganda del comercio establecido en la Comuna; lo dispuesto en los artículos Nro. 41 y siguientes del decreto ley N° 3.063 sobre Rentas Municipales; el decreto exento Nro. 211 del 27 de Octubre de 1987; y las facultades que me confiere la ley N° 18.695 Orgánica Constituciona de Municipalidades.
+decreto:
