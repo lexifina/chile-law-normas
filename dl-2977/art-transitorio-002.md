@@ -1,0 +1,1 @@
+Artículo 2.- Corresponderá al Presidente de la República designar al primer Secretario Ejecutivo del Consejo Directivo del Cuerpo Arbitral, pudiendo recaer esta designación en un funcionario del Ministerio del Trabajo y Previsión Social o de sus servicios dependientes.
