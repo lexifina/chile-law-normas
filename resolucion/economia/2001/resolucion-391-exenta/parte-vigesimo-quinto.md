@@ -1,0 +1,1 @@
+Vigésimo Quinto. Tanto los usuarios como los certificadores inscritos y operando en el Programa C.C.D. deberán observar y cumplir las indicaciones de fiscalización que sean impartidas por los funcionarios del Servicio.
