@@ -1,0 +1,4 @@
+Ley núm. 7,395
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR AL CUERPO DE BOMBEROS DE SAN BERNARDO EL DOMINIO DE UN TERRENO FISCAL EN DICHA CIUDAD
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
