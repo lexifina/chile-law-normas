@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Amigos de los Autistas de Valdivia", que podrá utilizar la sigla "Cepaut", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de septiembre de 2000 y 16 de abril de 2001, otorgadas en la Notaría Pública de Valdivia de doña Carmen Podlech Michaud.
