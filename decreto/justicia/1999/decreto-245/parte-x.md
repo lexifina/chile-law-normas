@@ -1,0 +1,1 @@
+1.- Rectifíquese el decreto supremo Nº942, de 7 de septiembre de 1998, que concedió personalidad jurídica a la entidad denominada ''Fundación para la Infancia Ronald MacDonald'', en el sentido de que el nombre de la entidad citada es ''Fundación para la Infancia Ronald McDonald'',y no MacDonald.
