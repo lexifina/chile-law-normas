@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de la Ilustre Municipalidad de El Bosque'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N°1.852, con fecha 17 de junio de 1999, ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
