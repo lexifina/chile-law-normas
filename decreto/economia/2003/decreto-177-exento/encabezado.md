@@ -1,0 +1,7 @@
+DEJA SIN EFECTO DECRETO Nº 208 EXENTO DE 1999, EN CUANTO ASIGNA Y AUTORIZA LA CIRCULACION EN DIAS SABADO, DOMINGO Y FESTIVOS DE VEHICULOS QUE INDICA DEL SERVICIO NACIONAL DE PESCA
+Núm. 177 exento.- Santiago, 10 de febrero de 2003.- Visto: Artículos Nºs. 1º, 2º, 3º y 6º, del DL Nº 799 de 1974 y sus modificaciones; decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; circular Nº35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la República; decreto Nº 209 de 1999, de Economía; oficio Segpres (D. Ejec.) Nº 225 de 1994; Res. Ex. Nº 752, 753, 754, 2.436, 2.437, 2.438 y 2.439 de 1999; 246 y 624 de 2000; 389 y 465 de 2001; 547, 549, 1.171, 1.246 y 1.247 de 2002, todas del Servicio Nacional de Pesca y antecedentes que se acompañan.
+Considerando:
+Que, mediante decreto exento Nº 208 de 1999, de Economía, se asignó y autorizó la circulación en días sábado, domingo y festivos, a los vehículos de propiedad del Servicio Nacional de Pesca.
+Que, mediante resoluciones Exs. Nºs. 752, 753, 754, 2.436, 2.437, 2.438 y 2.439 de 1999; 246 y 624 de 2000; 389 y 465 de 2001; 547, 549, 1.171, 1.246 y 1.247 de 2002, se aprobó la baja de dieciséis vehículos del Servicio Nacional de Pesca.
+Que, se hace necesario dejar sin efecto el decreto exento Nº 208 de 1999, en cuanto se asignó y autorizó para circular en días sábado, domingo y festivos, a los 16 vehículos antes mencionados, los cuales han sido dados de baja,
+D e c r e t o:
