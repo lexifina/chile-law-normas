@@ -1,0 +1,2 @@
+1º Prohíbese la circulación de vehículos motorizados pesados (camiones), de tres o más ejes, desde el 1 al 8 de junio de 2000, en la ruta 57-Ch, en el tramo comprendido entre el kilómetro 0,500 (Cruce Américo Vespucio) hasta el kilómetro 19,316 (comuna de Colina).
+2º El Ministerio de Obras Públicas dispondrá de las medidas necesarias que aseguren el buen desplazamiento de peatones y vehículos así como los desvíos necesarios para ello y el cumplimiento de las disposiciones contenidas en la presente resolución.
