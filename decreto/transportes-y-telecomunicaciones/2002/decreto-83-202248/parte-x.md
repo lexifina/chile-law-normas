@@ -1,0 +1,1 @@
+Exclúyese a la Planta Revisora de Vehículos Motorizados AB 0510, de la Comuna de Isla de Pascua, de la Quinta Región de Valparaíso, de la obligación establecida en el artículo 1º del decreto supremo Nº 68/2001, del Ministerio de Transportes y Telecomunicaciones.
