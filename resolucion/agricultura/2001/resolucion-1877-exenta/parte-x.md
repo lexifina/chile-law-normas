@@ -235,18 +235,7 @@ estado de desarrollo de la
 plaga.
 . Bromelia spp. Sin declaraciones adicionales
 . Butia spp. Sin declaraciones adicionales
-. Cactus spp. La partida ha sido tratada
-por inmersión contra
-Brevipalpus russulus (Acari.,
-Tenuipalpidae)
-La partida ha sido tratada
-contra Rhizoecus falcifer
-(Hem., Pseudococcidae) y se
-encuentra libre de cualquier
-estado de desarrollo de la
-plaga.
-La partida se encuentra libre
-de Cactodera cacti
+. ELIMINADA
 . Calathea spp. La partida se encuentra libre
 de Radopholus similis.
 . Camellia spp. La partida se encuentra libre
