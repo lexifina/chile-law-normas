@@ -1,0 +1,2 @@
+Artículo 3°.. La Subsecretaría de Telecomunicaciones, dentro de un año, contado de la fecha de publicación en el Diario Oficial del presente plan, con la información del artículo precedente, informará a todos los concesionarios sobre la numeración existente y la numeración asignada a cada centro.
+En la elaboración del programa mencionado en el párrafo anterior, las empresas concesionarias deben considerar los demás Planes Técnicos Fundamentales, a objeto de compatibilizar la aplicación coordinada de ellos.
