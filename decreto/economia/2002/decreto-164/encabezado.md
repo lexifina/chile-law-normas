@@ -1,0 +1,11 @@
+CREA COMISION NACIONAL PARA EL DESARROLLO DE LA BIOTECNOLOGIA
+Núm. 164.- Santiago, 21 de junio de 2002.- Vistos: Lo dispuesto en los artículos 24 y 32 N°8 de la Constitución Política de la República de Chile.
+Considerando:
+1.- La necesidad de disponer de una visión de futuro sobre los impactos que hasta ahora ha tenido y que en un futuro previsible podría tener en nuestro país el desarrollo y la utilización de la biotecnología, particularmente en el ámbito productivo.
+2.- La conveniencia de consultar visiones expertas y ponderadas acerca de las oportunidades y desafíos, problemas e incertidumbres que supone la generación y la absorción de estas nuevas tecnologías por la sociedad chilena.
+3.- La importancia de conocer y analizar las fortalezas, debilidades, oportunidades y eventuales amenazas que Chile enfrenta para generar, absorber, difundir y aprender a usar las nuevas herramientas que provee la biotecnología.
+4.- Los beneficios de contar con una visión estratégica y orientadora acerca de las acciones que Chile debe impulsar para generar y fortalecer una adecuada infraestructura tecnológica y de investigación en el campo de las ciencias biológicas aplicadas.
+5.- La urgente necesidad de contar con una propuesta respecto del rol y las acciones que el Estado debe asumir para impulsar la investigación y desarrollo, la transferencia de tecnología y la utilización de la biotecnología y de los productos derivados de las nuevas biotecnologías en el país, especialmente en el sector productivo.
+6.- La conveniencia de contar con un marco sistémico y metodológico de leyes y normas, con fundamento ético y científico, sobre el cual basar el abordaje de materias tales como los efectos sobre la salud de los alimentos modificados genéticamente, los eventuales efectos sobre el medio ambiente de estos cultivos, la investigación y desarrollo de esta tecnología, la información al público, el acceso de los pequeños productores a los beneficios de la biotecnología y la regulación de la propiedad intelectual en estos ámbitos.
+7.- El evidente beneficio de identificar un conjunto de acciones prioritarias y de gran impacto en el corto y mediano plazo, que permitan el despegue de la biotecnología como herramienta de desarrollo productivo y social.
+D e c r e t o:
