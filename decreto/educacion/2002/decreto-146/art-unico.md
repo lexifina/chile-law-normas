@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar de esta fecha, por el período legal de dos años, la designación de doña Paulina del Carmen León Manfredini, como representante del Ministerio de Educación ante el Consejo de Calificación Cinematográfica.
