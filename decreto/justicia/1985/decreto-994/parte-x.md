@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Escuela Particular No. 13 Colegio Chile Enseñanza B sica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 23, con fecha 22 de junio de 1984, ante el Notario Público de Presidente Aguirre Cerda, don Iv n Tamargo Barros.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974.
