@@ -1,0 +1,2 @@
+1. Modifícase el decreto supremo MDN (Guerra) Nº64, de 8 de octubre de 1999, que designó Jefes de Plaza, Titulares y Reemplazantes en las regiones y provincias del Territorio Nacional, en el sentido que en la XII Región el mayor general (Ejército) Martin Junemann, Alejandro José (RUN Nº 5.054.443-5) se desempeñará como Jefe de Plaza Reemplazante, en lugar del oficial general designado en el decreto que se modifica.
+2. El resto de los puntos del citado decreto supremo no sufrirá modificaciones.
