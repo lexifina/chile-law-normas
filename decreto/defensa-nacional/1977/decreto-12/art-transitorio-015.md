@@ -1,0 +1,1 @@
+Artículo 15°.- El personal en actual retiro con goce de pensión y sus beneficiarios de montepío, que tengan derecho a pensión íntegra o que hayan acreditado 30 o más años de servicios válidos para el retiro, tendrán derecho a la bonificación profesional en la forma señalada en los artículos 4° y 6° del decreto con fuerza de ley 3 de 31 de Agosto de 1968, según corresponda.
