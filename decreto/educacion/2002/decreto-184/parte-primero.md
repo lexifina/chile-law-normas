@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el artículo 9º del decreto supremo de Educación Nº 225 de 10 de junio de 1999, en el sentido de extender la fecha de funcionamiento de la Comisión de Evaluación de la Calidad de Programas de Postgrado de Universidades Autónomas hasta el 31 de diciembre del año 2003.
