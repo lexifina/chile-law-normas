@@ -1,0 +1,2 @@
+Artículo 14º.- El plazo para constituir los Registros en el artículo 1º de la presente ordenanza vencerá el 29/02/2004 y se constituirán sobre la base de las transferencias o donaciones con franquicias tributarias efectuadas durante el año 2003.
+A partir del 1º de enero del año 2004, sólo se podrán entregar recursos públicos o conceder franquicias tributarias a las entidades o personas que se encuentren inscritas en los Registros correspondientes.
