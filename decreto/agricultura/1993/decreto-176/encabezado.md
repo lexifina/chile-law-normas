@@ -1,0 +1,3 @@
+ASIGNA VEHICULOS QUE INDICA A FUNCIONARIOS DEL INSTITUTO DE DESARROLLO AGROPECUARIO QUE SEÑALA Santiago, 19 de Julio de 1993.- Hoy se decretó lo que sigue:
+Núm. 176.- Visto: Lo solicitado por el Instituto de Desarrollo Agropecuario en su oficio N° 715, de 1993; lo dispuesto en el Dcto. Ley N° 799, de 1974 y sus modificaciones; en la Ley N° 18.910; el artículo 32 y N° 8 de la Constitución Política de la República, y Considerando: Que para el adecuado desempeño de las tareas inherentes a sus respectivos cargos, los funcionarios del Instituto de Desarrollo Agropecuario que se señalan necesitan utilizar en forma permanente un vehículo de propiedad del referido servicio.
+Decreto:
