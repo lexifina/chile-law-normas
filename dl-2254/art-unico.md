@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Cooperación Cultural y Científica entre el Gobierno de la República de Chile y el Gobierno de la República Federativa del Brasil, suscrito en Brasilia, el 23 de Diciembre de 1976.
