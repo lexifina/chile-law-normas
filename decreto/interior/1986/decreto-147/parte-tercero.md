@@ -1,0 +1,1 @@
+Artículo tercero: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 44°, 45° y 49° del estatuto del Club Deportivo "Juventud La Paz", Unidad Vecinal No. 9 (ex-17), Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 1.244, de 23.09.82, Diario Oficial 31.406, de 1982, Expediente 4.011/82, Región Metropolitana.
