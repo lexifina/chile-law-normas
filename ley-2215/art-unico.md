@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que la subvencion consignada en el ítem 3,477 de la partida 12 del presupuesto de Instruccion Pública vijente, debe figurar en el párrafo 5.° de la misma partida, bajo el rubro "Asignaciones Varias".
