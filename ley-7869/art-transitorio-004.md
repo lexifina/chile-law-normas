@@ -1,0 +1,1 @@
+Art. 4.o (Ley 7,824). Un año después de la fecha en que empiece a regir la presente Ley, se aplicará lo dispuesto en los artículos 20 y 21 a aquellos fondos que se encontraren en las condiciones señaladas en esos artículos.
