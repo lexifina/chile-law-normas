@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Extendiendo el Reino de Dios", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de julio y 10 de diciembre de 1996, otorgadas ante los Notarios Públicos de Temuco, don Alfredo Ismael Salas Altamirano y don Alberto Guerrero Urrutia, ambos suplentes del titular, don Raúl González Bécar, respectivamente.
