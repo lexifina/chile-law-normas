@@ -1,0 +1,3 @@
+EXCEPTUA VEHICULOS QUE INDICA ASIGNADOS AL SERVICIO DE IMPUESTOS INTERNOS DE OBLIGACION DE LLEVAR DISCO DISTINTIVO
+Núm. 914.- Santiago, 19 de Octubre de 1989.- Vistos: El Oficio Res. No. 480, de 10 de octubre de 1989, del Servicio de Impuestos Internos, lo dispuesto en los artículos 1° y 3° del Decreto Ley No. 799, de 1974 y Teniendo presente que, por la naturaleza de las funciones que realiza el personal del área de Fiscalización de este servicios es necesario que los vehículos de dicho Servicio, que más adelante se indican, puedan mantenerse en funcionamiento los días sábados en la tarde, domingos y festivos y asimismo exceptuarlos de la obligación de llevar pintado el respectivo distintivo estatal.
+Decreto:
