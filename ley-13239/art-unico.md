@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a los asignatarios legítimos de don Luis Omar Page Rivera, el derecho a disfrutar de una pensión de montepío equivalente al sueldo base íntegro asignado al empleo de Comandante de Grupo de la Rama del Aire, pensión que se regirá por las normas establecidas en el decreto con fuerza de ley N.o 209, de 1953, y leyes que lo modifiquen o complementen.
+El gasto que demande esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
