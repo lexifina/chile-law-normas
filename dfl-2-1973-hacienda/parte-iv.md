@@ -1,0 +1,1 @@
+Artículo IV.- Al personal que se encasille en las plantas fijadas no se les exigirá los requisitos de estudios establecidos en el DFL. 338, de 1960, siempre que hubieren estado desempeñándose el 31 de Diciembre de 1972.
