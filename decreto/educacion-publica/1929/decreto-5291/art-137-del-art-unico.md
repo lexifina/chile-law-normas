@@ -1,0 +1,1 @@
+Art. 137. El presente decreto tendrá fuerza de ley y regirá desde su publicación en el Diario Oficial, con excepción de los artículos 17, 18, 54 y 57, que quedan subordinados a la aprobación legislativa, rigiendo entretanto las disposiciones correlativas de la ley número 3,654, de 26 de Agosto de 1920.

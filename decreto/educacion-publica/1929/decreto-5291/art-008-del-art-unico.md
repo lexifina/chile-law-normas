@@ -1,0 +1,1 @@
+Art. 8.o El impedimento físico o mental excusa de hecho la asistencia a las escuelas primarias de niños normales; pero este impedimento dejará de ser causa de excepción cuando en la localidad haya escuelas o cursos especiales para anormales.

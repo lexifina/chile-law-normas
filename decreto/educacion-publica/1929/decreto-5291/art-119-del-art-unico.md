@@ -1,0 +1,1 @@
+Art. 119. La enseñanza será obligatoria para los sordomudos de ambos sexos, desde los seis hasta los dieciséis años, debiendo en todo caso completar el plan de estudios respectivos; la asistencia al jardín infantil será facultativa para los sordomudos y ciegos de cinco a seis años de edad.

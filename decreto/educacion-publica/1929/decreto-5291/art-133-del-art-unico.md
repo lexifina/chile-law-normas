@@ -1,0 +1,1 @@
+Art. 133. Cada escuela deberá ser visitada, por lo menos una vez al año, por las autoridades educacionales inmediatas, las que deberán revisar sus inventarios, estadísticas y recoger los demás datos que se relacionen con la marcha del establecimiento.

@@ -1,0 +1,1 @@
+Art. 67. Las disposiciones sobre la edad de la obligación escolar son aplicables a las escuelas particulares y ninguna de éstas podrá recibir niños menores de siete años, a menos que cuente con secciones especiales para párvulos.

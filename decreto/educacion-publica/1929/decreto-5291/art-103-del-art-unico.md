@@ -1,0 +1,1 @@
+Art. 103. Los Cursos de Experimentación se destinarán a la resolución de problemas didácticos especiales y funcionarán en las escuelas ordinarias que se designen, paralelos a los cursos de igual grado del plan común, los cuales podrán ser empleados, dentro del proceso investigador, como grupos de control.

@@ -1,0 +1,1 @@
+Art. 80. Habrá una Junta Calificadora de Méritos para el personal de Educación Primaria, formada por el Ministro que la presidirá; el Director General; los Visitadores Generales; el Jefe del Departamento del Personal y los demás funcionarios que indique el Reglamento.

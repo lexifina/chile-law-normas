@@ -1,0 +1,1 @@
+Art. 34. El Director Provincial será subrogado, en caso de ausencia o de imposibilidad temporal, por el Inspector Provincial más antiguo de la jurisdicción, y si no hubiere Inspectores Provinciales, por el Inspector Local del sector más próximo a la cabecera de la provincia.
