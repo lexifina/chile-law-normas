@@ -1,1 +1,0 @@
-Art. 2.o La planta de los funcionarios de la Superintendencia de Educación Pública será fijada por un decreto con fuerza de ley el cual consultará, además, los fondos necesarios para dar cumplimiento a lo establecido en la letra j) del Art. 4.o.
