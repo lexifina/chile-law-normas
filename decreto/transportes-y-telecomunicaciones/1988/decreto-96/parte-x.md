@@ -1,0 +1,3 @@
+1.- Autorízase a don Francisco Javier Miranda Munizaga, para transferir a la Sociedad "Radio Viva Limitada", la concesión de Radiodifusión Sonora en Frecuencia Modulada para la ciudad de Santiago, que le fuera otorgada por Decreto Supremo No. 66, de 18 de Agosto 1983, del Ministerio de Transportes y Telecomunicaciones, modificado por los Decretos Supremos citados en la letra f) de Vistos.
+La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que la concesionaria primitiva.
+3.- Será obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que le sean aplicables, atendida la calidad de concesionaria que adquirirá.
