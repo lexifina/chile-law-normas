@@ -1,0 +1,3 @@
+Habilítase como Recinto Ferial en la ciudad de Santiago, el denominado "Parque Cerrillos" para el funcionamiento de la XXX Feria Internacional de Santiago, "Fisa '92", declarada Oficial por Decreto del Ministerio de Agricultura No. 1, del 20 de Mayo de 1992, que se llevar a efecto entre el 28 de Octubre y el 08 de Noviembre de 1992, ambas fechas inclusive.
+Los deslindes del "Parque Cerrillos" son los siguientes: Al Norte: en 150 metros con Avda. 5 de Abril Al Sur: en 696,3 metros con Camino a Melipilla Al Oriente: en 607,7 metros con propiedad de General Motors Chile Ltda.
+Al Poniente: en 887,5 metros con propiedad de Industrias Pizarreño S.A.
