@@ -1,0 +1,2 @@
+ELIMINA DE LA NOMINA DEL ARTICULO 1° DEL DECRETO N° 500, DE 1962; EL CRUCE PUBLICO QUE INDICA, Y LO INCORPORA A A NOMINA DEL ARTICULO 2° DEL MISMO DECRETO Núm. 89.- Santiago, 24 de Abril de 1991.- Visto: Lo informado por la Empresa de los Ferrocarriles del Estado en Oficio DG.DJ. N° 1.580 de 4 de abril de 1991; lo prescrito por el D.F.L. N° 94, de 1960 y sus modificaciones; Ley General de Ferrocarriles y Ley N° 16.436,
+Decreto:
