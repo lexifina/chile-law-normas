@@ -1,0 +1,1 @@
+Artículo único.- Abónase al Ministro de la Corte de Apelaciones de Valdivia, don Marco A. Vallejo Garcés, 8 años, 7 meses y 4 días, durante los cuales sirvió en propiedad los cargos de Secretario Judicial, Notario y Conservador de Bienes Raíces, del departamento de Puchacay, y el de Notario Público y Conservador del departamento de Coelemu.
