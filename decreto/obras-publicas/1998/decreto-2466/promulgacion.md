@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese por orden del Presidente de la República. Jaime Tohá González. Ministro de Obras Públicas. Este decreto fue reducido a escritura pública con fecha 2 de febrero de 1999 ante el Notario Público de Santiago, don Winston Alburquenque Troncoso, suplente de la titular, doña Elena Torres Seguel.
