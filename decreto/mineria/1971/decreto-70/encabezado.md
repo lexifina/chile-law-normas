@@ -1,0 +1,8 @@
+TOMA POSESION MATERIAL Y FIJA NORMAS SOBRE ADMINISTRACION TRANSITORIA DE LA COMPAÑIA MINERA EXOTICA S. A.
+Santiago, 16 de Julio de 1971. - S. E. decretó hoy lo que sigue:
+Núm. 70.- Considerando; Que el inciso primero de la disposición décimo séptima transitoria de la Constitución Política del Estado nacionalizó y declaró incorporadas al pleno y exclusivo dominio de la Nación las empresas que constituyen la Gran Minería del Cobre y, además, la Compañía Minera Andina;
+Que de acuerdo con el inciso segundo de esa disposición transitoria, pasan, al dominio del Estado todos los bienes de dichas empresas y los de sus filiales que determine el Presidente de la República;
+Que es de absoluta conveniencia y urgencia que el Estado de Chile, tome posesión material inmediata de esos bienes, en los términos del inciso tercero de la disposición décimo séptima transitoria, y se haga cargo de su administración;
+Que los artículos 60 y 71 de la Carta Fundamental radican en el Presidente de la República las facultades de gobernar y administrar el Estado de acuerdo con la Constitución y las leyes y, por lo tanto, en ejercicio de esas atribuciones y en representación del Estado de Chile, le corresponde tomar posesión material inmediata de los bienes de las empresas mencionadas y, en consecuencia, proveer a su administración, en tanto no se dé cumplimiento a lo dispuesto en la letra j) del inciso cuarto de la disposición décimo - séptima transitoria; y
+Vistos; Los artículos 60 y 71 permanentes y la disposición décimo - séptima transitoria de la Constitución Política del Estado, incorporado por la ley N.o 17.450, de 16 de Julio de 1971.
+Decreto:
