@@ -1,1 +1,0 @@
-Por resolución Nº 670, de 7 de mayo de 1998, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica la resolución Nº 567 de 1998 de esta Subsecretaría, en el sentido de agregar en su numeral 2, para la línea de elaboración Seco y Seco-Salado, el recurso Gigartina, Gigartina Radula.
