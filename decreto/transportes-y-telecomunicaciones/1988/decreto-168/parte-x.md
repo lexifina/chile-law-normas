@@ -1,0 +1,1 @@
+Suprímese en el inciso primero del artículo 17 del Decreto Supremo No. 748, de 21 de Marzo de 1962, del Ministerio del Interior, la oración intercalada que comienza con la expresión "Estos contratos" y finaliza con el vocablo "término.".
