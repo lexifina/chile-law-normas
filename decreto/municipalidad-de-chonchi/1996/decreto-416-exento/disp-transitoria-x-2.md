@@ -1,0 +1,1 @@
+Artículo Segundo: Este municipio para el año 1996 aplicará la cobranza del Servicio de Aseo de los predios destinados a vivienda o unidades habitacionales, por períodos trimestrales y a contar del cuarto trimestre del presente año. El primer vencimiento corresponderá al día 30 de noviembre y comprenderá los meses de octubre, noviembre y diciembre de 1996.
