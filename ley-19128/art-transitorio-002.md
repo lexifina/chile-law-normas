@@ -1,1 +1,1 @@
-Artículo 2° transitorio.- Los exiliados políticos deberán acogerse a los beneficios de esta ley dentro del plazo señalado por el artículo 2° transitorio de la ley N° 18.994.".
+Artículo 2° transitorio.- Los exiliados políticos sólo podrán acogerse a los beneficios de esta ley al momento de retornar al país y hasta el 20 de agosto de 1994, siempre que, hasta el 1° de marzo de 1994, ante Cónsul chileno, hayan manifestado expresamente su decisión de retornar a Chile.
