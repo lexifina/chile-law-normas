@@ -1,0 +1,3 @@
+1.- Apruébase la modificación y actualización del Plan Regulador de Punta Arenas, localidad de Punta Arenas, destinado a actualizar el instrumento de planificación urbana comunal incorporando los estudios Seccional Nor Poniente y Seccional Río de la Mano, además de establecer nuevas zonificaciones y condiciones de edificación, subdivisión y uso de suelo para todo el radio urbano de Punta Arenas.
+2.- Archívese el plano denominado "Plan Regulador Comunal Punta Arenas", Código PR-PA-0392 en el Conservador de Bienes Raíces respectivo.
+3.- La presente Resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la Comuna.
