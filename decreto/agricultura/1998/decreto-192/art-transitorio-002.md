@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Lo dispuesto en el artículo 9º de este reglamento no regirá para las solicitudes de pago de bonificación respecto de actividades bonificables realizadas con anterioridad a la publicación de la ley Nº 19.561.
