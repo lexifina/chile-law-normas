@@ -1,0 +1,1 @@
+Derógase la aplicación de la norma contenida en el punto 1.3 de la resolución No. Ex. 1.661, de 1985, que ordena el uso de tinta sensitiva para la impresión del fondo de las facturas, facturas de compra, guías de despacho, liquidaciones, liquidaciones - factura, notas de débito y notas de crédito.
