@@ -1,0 +1,1 @@
+Artículo 1º- Durante los años 1974 y 1975, la Corte Suprema podrá efectuar por sí misma, si lo estima conveniente, la calificación de los empleados de cualquier Tribunal del país, requiriendo, para ello, informe de todas las autoridades que estime conveniente y comunicando su decisión al Tribunal respectivo.
