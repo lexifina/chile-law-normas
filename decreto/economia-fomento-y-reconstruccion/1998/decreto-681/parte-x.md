@@ -1,0 +1,1 @@
+Nómbrase Subsecretario Suplente de Economía, Fomento y Reconstrucción por el plazo de 6 meses a contar del 30 de noviembre de 1998, a don Luis Aurelio Sánchez Castellón (Rut: Nº 6.579.043-2), quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes indicada, sin esperar la total tramitación al presente decreto.
