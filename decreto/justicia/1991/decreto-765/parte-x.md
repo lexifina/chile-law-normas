@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Martín Luther King", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de marzo de 1987 y 30 de noviembre de 1990, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot y don Kamel Saquel Zaror, respectivamente.
