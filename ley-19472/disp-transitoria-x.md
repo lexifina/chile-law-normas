@@ -1,0 +1,10 @@
+Artículo transitorio.- La presente ley comenzará a regir noventa días después de su publicación.
+Las modificaciones que se introducen por esta ley al decreto con fuerza de ley N° 458, de 1975, Ley General de Urbanismo y Construcciones, sólo se aplicarán a los permisos que se otorguen con posterioridad a su vigencia.".
+Habiéndose cumplido con lo establecido en el N° 1 del Artículo 82 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 4 de septiembre de 1996.- CARLOS FIGUEROA SERRANO, Vicepresidente de la República.- Edmundo Hermosilla Hermosilla, Ministro de Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Sergio Galilea Ocon, Subsecretario de Vivienda y Urbanismo
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica diversos artículos del D.F.L. N° 458, de 1975, Ley General de Urbanismo y Construcciones, con objeto de favorecer la calidad de la construcción
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este tribunal ejerciera el control de constitucionalidad respecto de las disposiciones contenidas en el numeral 6 del artículo único, y que por sentencia de 20 de agosto de 1996, declaró:
+1. Que las disposiciones contempladas en el inciso segundo del artículo 19, sustituido por el numeral 6 del artículo único del proyecto remitido, son constitucionales.
+2. Que las disposiciones contenidas en los artículos 20 y 21, reemplazados por los numerales 7 y 8 del artículo único del proyecto remitido, son constitucionales.
+3. Que el Tribunal no se pronuncia sobre las disposiciones contenidas en el inciso primero del artículo 19, sustituido por el numeral 6 del artículo único del proyecto remitido, por versar sobre materias que no son propias de ley orgánica constitucional.
