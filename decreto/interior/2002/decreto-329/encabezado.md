@@ -1,0 +1,3 @@
+APRUEBA NUEVO REGLAMENTO ESPECIAL DE CALIFICACIONES PARA EL PERSONAL DE LA SECRETARIA Y ADMINISTRACION GENERAL Y DEL SERVICIO DE GOBIERNO INTERIOR Y DEROGA DS Nº850 DE 17.08.2001, DE INTERIOR
+Núm. 329.- Santiago, 29 de mayo de 2002.- Visto: Lo dispuesto en el artículo 47 del DFL 1/19.653 que fija el texto refundido, coordinado y sistematizado de la ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, los artículos 27 al 47 de la ley Nº18.834, y la facultad que me confiere el artículo 32 Nº8 de la Constitución Política de la República de Chile.
+D e c r e t o :

@@ -1,0 +1,1 @@
+Artículo Segundo: Derógase el D.S. Nº850, de 17 de agosto de 2001 del Ministerio del Interior, mediante el cual se aprobó el reglamento de calificaciones para el personal de la Secretaría y Administración General y del Serivico de Gobierno Interior.
