@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir hasta la suma de cinco millones ochocientos mil pesos ($ 5.800,000) en el mantenimiento de los actuales albergues para obreros cesantes, en pagar cuentas pendientes de estos servicios i en la movilizacion de obreros desocupados.
