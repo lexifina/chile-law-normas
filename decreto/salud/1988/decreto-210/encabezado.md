@@ -1,0 +1,5 @@
+MODIFICA DECRETO No. 211, DE 1984
+Santiago, 29 de Julio de 1988.- Hoy se decretó lo que sigue:
+Núm. 210.- Visto: Estos antecedentes; el decreto supremo No. 211 de fecha 22 de Julio de 1988, del Ministerio de Salud lo dispuesto en el decreto ley No. 799, de 1974, modificado por el decreto con fuerza de ley No. 12-2345 de 1979, del Ministerio del Interior; las instrucciones impartidas por la Contraloría General de la República en Oficio No. 9.277, de 1975; el Oficio No. 1345/1293 del Ministerio de Hacienda; las facultades que me confiere el artículo 32, No. 8 de la Constitución Política de la República de Chile, y
+Considerando: La necesidad de modificar el decreto supremo No. 211, de 1984 de este Ministerio, que autoriza la circulación, desprovisto del correspondiente disco distintivo, a dos vehículos de la dotación del Servicio de Salud Metropolitano Sur Oriente, asignados a la Dirección del citado Servicio. por cuanto uno de ellos ha debido ser reemplazado por otro vehículo, de acuerdo a lo informado en Ord. No. 5.861 de 22 de Julio de 1988 del Director de dicho Servicio,
+Decreto:
