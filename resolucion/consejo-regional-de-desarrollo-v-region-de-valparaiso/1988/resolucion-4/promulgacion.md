@@ -1,0 +1,1 @@
+2.- Publíquese en el Diario Oficial y Diario El Mercurio de Valparaíso, archívese.- Mariano A. Sepúlveda Mattus, Intendente y Región.- Julio Torres Allu, Ministro I. Corte de Apelaciones de Valparaíso.- Juan de Dios Ruiz Reyes, Contralor Regional Valparaíso.
