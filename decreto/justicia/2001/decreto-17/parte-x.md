@@ -1,0 +1,1 @@
+Desígnase como miembro del Consejo Directivo de la Fundación "Adriana Cousiño", con domicilio en la provincia de Santiago y personalidad jurídica concedida por Decreto Supremo de Justicia Nº 366, de 25 de enero de 1939, al Sr. Carlos Figueroa Serrano.
