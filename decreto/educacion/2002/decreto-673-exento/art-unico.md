@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Edificio Sede de la Embajada de la República Argentina, ubicado en la Avenida Vicuña Mackenna Nº 45, de la comuna y provincia de Santiago, Región Metropolitana, cuyo polígono se encuentra delimitado con las letras A, B, C, D, A, según plano adjunto que forma parte del presente decreto.
