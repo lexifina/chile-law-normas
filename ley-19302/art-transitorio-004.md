@@ -1,1 +1,1 @@
-Artículo 4° transitorio.- Para los efectos del servicio público telefónico, excluida la telefonía móvil, el país se dividirá en las veinticinco áreas primarias contempladas en el actual Plan Fundamental de Encaminamiento Telefónico.
+Artículo 4° transitorio.- Para los efectos del servicio público telefónico, excluida la telefonía móvil, el país se dividirá en las veinticuatro zonas primarias, contemplándose a este objeto las existentes según el Plan Fundamental de Encaminamiento Telefónico, con excepción de las zonas primarias de Santiago y Peñaflor, que se fusionan.
