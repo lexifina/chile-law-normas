@@ -1,0 +1,2 @@
+Nómbrase, a contar desde la fecha del presente decreto y por un período de dos años, al señor Domingo Eulogio Romero Cortés, R.U.T. Nº 3.400.258-4, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de Su Excelencia el Presidente de la República.
+Por razones impostergables de buen servicio, el señor Romero Cortés asumirá sus funciones sin esperar la total tramitación del presente decreto.
