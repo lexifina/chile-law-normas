@@ -1,0 +1,1 @@
+Artículo 12º.- Se constituirán los Consejos de Escuelas por primera vez y bajo la presidencia de los encargados provisionales, con el objeto de elegir la terna respectiva de cada Escuela para la designación del Director por parte del Consejo Superior, una vez constituido éste.
