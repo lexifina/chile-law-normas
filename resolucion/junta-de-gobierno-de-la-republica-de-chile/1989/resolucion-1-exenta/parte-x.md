@@ -1,0 +1,1 @@
+1.- Pónese término, a contar del 30 de diciembre de 1988, a la designación del Capitán de Navio JT señor Jorge Beytía Valenzuela como Miembro de la Primera Comisión Legislativa, por haber sido designado representante de la Armada en la Secretaría de Legislación de la H. Junta de Gobierno.
