@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, por una vez en el Diario Oficial y en su oportunidad archívese.- Gonzalo Lizasoaín Mitrano, Coronel, Alcalde.- María Paulina Díaz Oddo, Secretaria Municipal y Alcaldía.
