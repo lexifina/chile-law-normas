@@ -1,0 +1,1 @@
+Artículo 5° La primera diferencia de sueldo que resulte del encasillamiento a que se refiere la presente ley y la primera asignación especial que se pague a los no funcionarios ingresarán a las respectivas instituciones de previsión, sino que serán de beneficio del personal.
