@@ -1,0 +1,1 @@
+Artículo 1°.- El Consejo Nacional de Menores asumirá los derechos y obligaciones emanados de los convenios suscritos por la Comisión Interministerial de Menores o que se encuentren pendientes para su suscripción, a la fecha de vigencia de la presente ley.
