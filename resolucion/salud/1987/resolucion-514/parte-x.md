@@ -1,0 +1,2 @@
+Modifícase el decreto supremo No. 466 de 1984, del Ministerio de Salud, que aprueba el Reglamento de Farmacias, Droguerías, Almacenes Farmacéuticos, Botiquines y Depósitos Autorizados, en la forma que a continuación se indica:
+-Agrégase al inciso segundo del artículo 84 después del punto final, el que pasa a ser una coma, la siguiente frase: "el cual deberá ejercer su cargo durante el horario indispensable y compatible con la complejidad del establecimiento".
