@@ -1,0 +1,2 @@
+1.- Cancélase la inscripción en el Registro Nacional de Organismos Técnicos de Capacitación, a las entidades que se indican en nómina anexa, que forma parte integrante de la presente resolución, por haber dejado de prestar servicios al sistema por más de tres años.
+2.- Notifíquese la presente resolución a los Organismos Técnicos de Capacitación revocados por esta resolución, mediante la publicación del extracto de la misma en el Diario Oficial, dentro del plazo de treinta días, contados desde la fecha.
