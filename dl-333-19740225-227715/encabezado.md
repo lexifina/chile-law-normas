@@ -1,0 +1,8 @@
+FIJA CONDICIONES PARA QUE LAS EMPRESAS QUE SEÑALA NORMALICEN SU SITUACION DEUDORA CON LOS ORGANISMOS QUE INDICA.
+Núm. 333.- Santiago, 18 de Febrero de 1974.- Visto: lo dispuesto en el decreto ley Nº 1, de 11 de Septiembre de 1973, y
+Considerando:
+1º.- Que durante el Gobierno anterior, las empresas privadas requisadas, intervenidas o en cualquier forma controladas en su administración por el Estado, las empresas adquiridas por el Estado, y las empresas creadas por ley o de propiedad del Estado, cualquiera sea el origen de esa propiedad, contrajeron importantes deudas con el sistema bancario, con entidades estatales tales como el Banco Central de Chile, el Banco del Estado de Chile, con entes estatales autónomos, o semiautónomos, fiscales, semifiscales o de administración autónoma, o con el propio Estado.
+2º.- Que es de conveniencia pública y el interés nacional exige que esta situación deudora se normalice en condiciones tales que, junto con resguardar los intereses de los entes acreedores, ofrezca condiciones a las empresa deudoras que hagan posible el servicio de sus débitos sin poner en riesgo su subsistencia o desenvolvimiento normal necesario para la comunidad.
+3º.- Que en el caso de las empresas privadas sometidas a requisición o intervención que en conformidad al decreto ley Nº 88 fueron devueltas a sus propietarios, éstos han reconocido y hecho suyos los pasivos contraídos por interventores o administradores designados por el Estado, por exigirlo así el superior interés de la Nación,
+El Gobierno de la República de Chile ha dado su aprobación al siguiente
+Decreto ley:
