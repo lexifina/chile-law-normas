@@ -1,0 +1,1 @@
+Anótese, transcríbase y publíquese, previa visación de los Ministerios de Economía, Fomento y Reconstrucción y de Hacienda.- Felipe Sandoval Precht, Ministro Vicepresidente Ejecutivo.- Raúl Donckaster Fernández, Fiscal.- Oscar Celis Rozzi, Secretario General.

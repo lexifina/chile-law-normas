@@ -1,0 +1,5 @@
+C. FORMA DE OPERAR DEL FONDO
+Las empresas interesadas en postular proyectos para su financiamiento deberán presentar una solicitud de Financiamiento, la que previamente evaluada se presentará al Comité Directivo de Fontec, quien se pronunciará en sesiones periódicas sobre los distintos proyectos para los que se pida. En caso de aprobación, se celebrará un Contrato entre Fontec y la Empresa beneficiaria, que considerará los Términos de Referencia, las actividades a realizar, el equipo ejecutor de profesionales, los plazos de ejecución, los valores de aporte de Fontec y la Empresa, como asimismo, las garantías y demás situaciones generales a convenir.
+Las empresas nuevas deberán presentar certificado de Iniciación de Actividades, con indicación del capital inicial de la sociedad, incluyendo, también, documentación que justifique la actual capacidad financiera de las empresas y sus socios.
+Excepcionalmente, Fontec podrá solicitar otros antecedentes de la empresa y de sus socios principales.
+Documentación legal de la empresa o entidad solicitante, de acuerdo a la naturaleza jurídica del postulante.
