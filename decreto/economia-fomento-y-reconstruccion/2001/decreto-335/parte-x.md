@@ -14,7 +14,11 @@ CVAPP2= CV3 x IN4 + CV6 x IN7
 a.5 Cargo variable por servicio de alcantarillado
 de aguas servidas ($/m3): CVAL
 CVAL= CV7 x IN8 + CV8 x IN9
-b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
+b) La descripción de las variables incorporadas
+en las fórmulas tarifarias anteriores y sus
+respectivos valores, al 31 de diciembre de
+1999, son los indicados a continuación, para
+los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende los sistemas de las
 localidades de: Curicó y Linares.
 Variable Definición Valor
@@ -92,18 +96,18 @@ por producción de agua potable
 en período punta 238,47
 CV4 Cargo variable por distribución
 de agua potable en período no
-punta 139,07
+punta 130,49
 CV5 Cargo variable por distribución
 de agua potable en período
-punta 125,10
+punta 127,88
 CV6 Cargo variable de sobreconsumo
 por distribución de agua potable
-en período punta 281,46
+en período punta 292,15
 CV7 Cargo variable por recolección
-de aguas servidas 163,28
+de aguas servidas 142,68
 CV8 Cargo variable por disposición
 de aguas servidas sin
-tratamiento 27,72
+tratamiento 24,30
 c. Polinomios de Indexación
 IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15, IN16: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi= ai x IIPC + bi x IIPMN + ci x IIPMI
@@ -262,10 +266,10 @@ Variable Definición Valor ($/m3)
 CCP Costo de capacidad del
 sistema de producción de
 agua potable sin
-floururación. 130,50
+floururación. 130,58
 CCD Costo de capacidad del
 sistema de distribución
-de agua potable. 753,06
+de agua potable. 751,97
 CCR Costo de capacidad del
 sistema de recolección
 de aguas servidas. 776,74
@@ -278,10 +282,10 @@ Variable Definición Valor ($/m3)
 CCP Costo de capacidad del
 sistema de producción
 de agua potable sin
-floururación. 263,19
+floururación. 263,33
 CCD Costo de capacidad del
 sistema de distribución
-de agua potable. 1.056,73
+de agua potable. 1.055,98
 CCR Costo de capacidad del
 sistema de recolección
 de aguas servidas. 817,72
@@ -294,10 +298,10 @@ Variable Definición Valor ($/m3)
 CCP Costo de capacidad del
 sistema de producción
 de agua potable sin
-fluoruración. 967,04
+fluoruración. 980,81
 CCD Costo de capacidad del
 sistema de distribución
-de agua potable. 1.363,47
+de agua potable. 1.373,25
 CCR Costo de capacidad del
 sistema de recolección
 de aguas servidas. 1.395,81
@@ -309,7 +313,7 @@ Los índices IN13, IN14, IN15 e IN16, corresponden a los definidos en el punto 1
 4. El aporte de financiamiento reembolsable a cobrar al interesado corresponderá al valor resultante de aplicar las fórmulas respectivas, definidas en el punto anterior. Dichos aportes son los siguientes:
 4.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRP pesos por metro cúbico de capacidad de producción de agua potable.
-En caso que los sistemas de producción incorporen la fluoruración del agua potable, el costo de capacidad del sistema de producción se incrementará en 19,14 pesos por metro cúbico en el grupo 1, en 8,23 pesos por metro cúbico en el grupo 2 y en 13,14 pesos por metro cúbico en el grupo 3.
+En caso que los sistemas de producción incorporen la fluoruración del agua potable el costo de capacidad del sistema de producción se incrementará en 19,13 pesos por metro cúbico en el grupo 1, en 8,23 pesos por metro cúbico en el grupo 2 y en 14,20 pesos por metro cúbico en el grupo 3.
 4.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 4.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3).
