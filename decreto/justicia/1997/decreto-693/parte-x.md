@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados de la Escuela Especial Particular Número Mil Trescientos Cuarenta y Tres Centro de Desarrollo del Lenguaje", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de julio de 1996, 14 de abril y 17 de julio de 1997, todas otorgadas ante el Notario Público de San Miguel, don Bernardo Hojman Pezoa.
