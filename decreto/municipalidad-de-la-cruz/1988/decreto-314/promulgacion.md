@@ -1,0 +1,1 @@
+Anótese, comuníquese a Tesorería Municipal, publíquese en el Diario Oficial, comuníquese a quienes corresponda, regístrese y archívese.- Sergio Rojas Bustamante, Alcalde.- Andrés Cárdenas Pérez, Secretario Municipal.
