@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile dispone dar cumplimiento a las resoluciones Nºs. 1.267, 1.333 y 1.390, adoptadas por el Consejo de Seguridad de las Naciones Unidas el 15 de octubre de 1999; 19 de diciembre de 2000; y 16 de enero 2002, respectivamente.

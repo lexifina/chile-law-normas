@@ -1,0 +1,1 @@
+Artículo tercero.- A los efectos de lo dispuesto en los artículos precedentes, las autoridades y organismos públicos velarán para que, en la esfera de sus atribuciones, se cumpla con lo dispuesto en las mencionadas resoluciones.

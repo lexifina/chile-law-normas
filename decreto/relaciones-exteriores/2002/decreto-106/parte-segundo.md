@@ -1,0 +1,1 @@
+Artículo segundo.- Formará parte de las respectivas resoluciones indicadas en el artículo anterior la Nueva Lista Consolidada del Consejo de Seguridad en conformidad a las mismas resoluciones, actualizada al 15 de marzo de 2002.
