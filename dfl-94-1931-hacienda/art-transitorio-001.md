@@ -1,0 +1,2 @@
+Artículo 1.o La disposición del inciso final del artículo 4.o, se aplicará también a los contratos vigentes en cuanto a los intereses penales que se devenguen desde la fecha de la promulgación de la presente ley.
+Los intereses penales devengados con anterioridad a la misma fecha podrán ser liquidados a la tasa del 12 por ciento anual siempre que los respectivos deudores pongan al día sus obligaciones dentro del plazo de tres meses a contar desde la fecha de la promulgación de esta ley.
