@@ -1,0 +1,1 @@
+Artículo 31°.- Los gastos de la destrucción de mercancías se cancelarán con cargo al producido de la subasta. Será obligación de los administradores de Aduana incluir en las deducciones de los gastos a que se refiere el artículo siguiente, las sumas requeridas para estas operaciones.
