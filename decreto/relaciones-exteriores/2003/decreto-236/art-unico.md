@@ -1,0 +1,1 @@
+Artículo único:.- Promúlgase el Convenio Básico de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de la República del Perú, suscrito el 22 de junio de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
