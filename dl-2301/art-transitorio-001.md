@@ -1,0 +1,1 @@
+Artículo 1°- Las concesiones de servicio público de que goza la Compañía de Teléfonos de Chile se mantendrán durante los 18 meses que siguen al término de la intervención, período dentro del cual deberá solicitar su renovación, conforme a las pertinentes normas legales y reglamentarias.
