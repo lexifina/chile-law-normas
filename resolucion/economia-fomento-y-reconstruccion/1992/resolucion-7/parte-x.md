@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "El Tránsito" Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros de Don Mario Patricio Aburto Contardo, Notario Público de la Agrupación de comunas de Concepción, Penco y Hualqui, bajo el No. 3.693, con fecha 03 de Diciembre de 1991.-
