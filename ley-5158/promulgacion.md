@@ -1,0 +1,1 @@
+Y por tanto, de acuerdo con el artículo 55 de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.- Santiago, doce de Abril de mil novecientos treinta y tres.- ARTURO ALESSANDRI.- Domingo Durán.
