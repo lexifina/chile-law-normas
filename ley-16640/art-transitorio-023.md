@@ -1,1 +1,0 @@
-Artículo 23°.- Declárase que las transferencias que haya hecho la Corporación de la Reforma Agraria a sus colonos y cooperativas, de semillas, abonos, desinfectantes, animales, etcétera, en cumplimiento de los créditos que les haya otorgado, no están ni han estado afectas a los impuestos establecidos en la ley N° 12.120.
