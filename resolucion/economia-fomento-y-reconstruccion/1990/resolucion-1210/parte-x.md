@@ -1,0 +1,6 @@
+Por resolución No. 1.210 de 09 de Octubre de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don LEOPOLDO FRANCISCO SALAZAR CISTERNAS, R.U.T. No. 7.781.156-7, domiciliado en la ciudad de Puerto Montt, Ayacara No. 416, Población A. Varas, para iniciar actividades pesqueras, en orden a operar un vivero de los recursos almeja, (Ameghinomya antiqua) (Protothaca thaca), chorito, choro y ostra, en el sector denominado Chinquihue, Km. 7, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 2.405 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2319 y la Carta del Instituto Hidrográfico de la Armada No. 704:
+Vértice A Latitud 41° 30' 56,70" S Longitud 72° 00 ' 55,50" W
+Vértice B Latitud 41° 30' 56,70" S Longitud 72° 00" 54,00" W
+Vértice C Latitud 41° 30' 54,50" S Longitud 72° 00" 54,00" W
+Vértice D Latitud 41° 30' 54,50" S Longitud 72° 00" 55,50" W
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
