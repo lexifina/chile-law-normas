@@ -1,0 +1,1 @@
+Artículo segundo.- El control de las mercancías que sean trasladadas al resto del país desde la provincia de Tarapacá se efectuará en el Resguardo Aduanero de Quillagua, el que dependerá de la Aduana de Iquique.
