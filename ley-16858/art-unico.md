@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Marta Burmeister, viuda del ex Ministro de Salubridad doctor Miguel Etchebarne Riol, el derecho a gozar de una pensión equivalente a trescientos escudos mensuales, sin perjuicio del montepío de que actualmente disfruta en virtud de las disposiciones legales vigentes.
+El mayor gasto que irrogue la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
