@@ -1,0 +1,2 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la cantidad de ocho millones novecientos cuarenta i seis mil doscientos cuarenta i ocho pesos ($8.946,248), oro de dieciocho peniques, en la adquisicion de carbón para los Ferrocarriles del Estado durante el año 1914.
+El gasto que consulta el inciso anterior se cubrirá de preferencia con el alza de los fletes i pasajes de los ferrocarriles, i el saldo con el sobrante de las rentas jenerales sobre los gastos del ejercicio financiero para el año 1914.
