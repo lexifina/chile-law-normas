@@ -1,3 +1,0 @@
-NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA REALIZAR ACTIVIDADES PESQUERAS EN LA UNIDAD DE PESQUERIA DE CAMARON NAILON DEL ARTICULO 1° DEL D.S. N° 611 DE 1995
-Núm. 1.010.- Valparaíso, 28 de mayo de 1996.- Visto: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría en Memorándum N° 134 de 19 de Abril de 1996; lo dispuesto en el D.F.L. N° 5, de 1983; el D.S. N° 611 de 1995, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 22 del D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido de la Ley 18.892 sobre Pesca y Acuicultura;
-Resuelvo:
