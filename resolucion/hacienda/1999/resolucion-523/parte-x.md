@@ -1,0 +1,3 @@
+Desígnase al Abogado don Miguel Arnoldo Medel Mondaca, Rut. 8.654.648-5, profesional grado 11º EU., a contrata, para que desempeñe la función de Abogado del Servicio de Tesorerías en todas las comunas de la provincia de El Loa.
+Establécese la subrogación recíproca entre don Miguel A. Medel Mondaca y la Abogado doña Norma Elena Carvajal Godoy, Rut. 7.431.452-K, Planta de Directivos, Jefe Sección grado 8º EU.
+Las personas individualizadas podrán ejercer indistintamente, como Abogado del Servicio de Tesorerías en las provincias de Antofagasta, Tocopilla y El Loa en caso de ausencia o impedimento del respectivo Abogado titular.
