@@ -1,0 +1,1 @@
+Artículo 5°- El Presidente de cada Tribunal Especial de Expropiaciones Agrarias remitirá al Presidente del Tribunal Agrario Provincial que corresponda, los autos, libros, documentos y todos los demás antecedentes de las reclamaciones de que estuvieren conociendo.
