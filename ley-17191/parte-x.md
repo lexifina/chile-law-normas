@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, y para todos los efectos legales, en la Hoja de Servicios de don Luis Vásquez Gangas, seis años, un mes y veintidós días de servicios efectivamente prestados, entre el 22 de Enero y el 31 de Julio de 1920, y entre el 5 de Enero de 1937 y el 22 de Agosto de 1942".
