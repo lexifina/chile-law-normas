@@ -1,0 +1,1 @@
+Artículo 4.o No será obligatorio el aporte a que se refiere el artículo 85 del presente D.F.L. a los predios cuya expropiación se hubiere solicitado o decretado con anterioridad al 30 de Junio de 1959 fundada en la letra f) del artículo 44.o de la ley N. 7,747.
