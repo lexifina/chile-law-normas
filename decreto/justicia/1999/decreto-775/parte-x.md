@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Educación y Protección a los Animales'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de septiembre de 1998 y 13 de julio de 1999, ambas otorgadas ante el Notario Público de Viña del Mar, doña María Victoria Lucares Robledo.
