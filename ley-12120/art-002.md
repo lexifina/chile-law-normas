@@ -1,0 +1,1 @@
+Artículo 2.o El mismo impuesto establecido en el artículo anterior, en la tasa que corresponda, deberá pagarse por las convenciones a que se refiere dicho artículo celebradas en el extranjero cuando versen sobre bienes situados en Chile.
