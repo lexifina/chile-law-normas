@@ -1,0 +1,5 @@
+Artículo único.- Introdúcese las siguientes modificaciones en el Plan General de Uso del Espectro Radioeléctrico, aprobado por Decreto Supremo N° 15, de 1983, del Ministerio de Transportes y Telecomunicaciones:
+1. Reemplázase en el Artículo 4°, sección IV, "Cuadro de Atribución de Bandas de Frecuencias", la atribución de la banda 905 - 942 MHz, por la siguiente:
+"905 - 942 FIJO-MOVIL salvo móvil aeronáutico Radiolocalización"(58).
+2. Reemplázase en el artículo 4°, sección V, "Notas de atribución de bandas de frecuencias", la nota 58 por la siguiente:
+"58.- La banda 902 - 928 MHz (frecuencia central 915 MHz) está designada para aplicaciones industriales, científicas y médicas (ICM). Los servicios fijos y móviles que funcionen en esta banda deben aceptar la interferencia perjudicial resultante de estas aplicaciones, sin embargo, deberá adoptarse cuantas medidas prácticas sean necesarias para que las radiaciones de los equipos (ICM) sea mínima y para que, fuera de las bandas destinadas a estos equipos, el nivel de dicha radiación sea tal que no cause interferencia perjudicial a otros servicios de radiocomunicaciones.".
