@@ -1,0 +1,2 @@
+ART. 11. Conforman el Area Rural, el resto de los territorios comprendidos entre los límites de extensión urbana, los límites del Area de Restricción y los límites político - administrativos de las Comunas de Colbún y San Clemente.
+Para los efectos de la aplicación del presente Plan, en el Area Rural regirán las disposiciones del artículo 55° de la Ley General de Urbanismo y Construcciones y del Decreto Ley No. 3.516, de Agricultura, sin perjuicio de las demás normas que proceda, según sea el caso.

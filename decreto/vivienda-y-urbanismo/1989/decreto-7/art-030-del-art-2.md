@@ -1,0 +1,4 @@
+ART. 30. Zona ZR2.
+Son terrenos de eventual inundación y de preservación a la ribera de los Embalses, comprendidos entre las cotas máximas de inundación y la línea paralela 5 m. tierra adentro de la cota de seguridad, correspondiente a la cota 441 m.s.n.m. en Embalse Colbún y 260 m.s.n.m. en Embalse Machicura.
+Comprende además, terrenos ribereños del Embalse Colbún que presentan fuertes pendientes iguales o superiores al 50%, fajas graficadas contiguas a las quebradas pronunciadas y esteros de amplia hoya hidrográfica, sin perjuicio de las de restricción genérica que procede aplicar; todos ellos de grave riesgo para asentamientos humanos y que deben ser preservados a la erosión, desmoronamiento y contaminación.
+Esta Zona no es edificable y en ella sólo se permitirán las plantaciones agrícolas y forestales, el Equipamiento de Areas Verdes de Parques y Santuarios de la Naturaleza, jardines botánicos, zoológicos, viveros, de nivel Regional y Comunal.

@@ -1,0 +1,1 @@
+ART. 14. Los permisos municipales correspondientes a la ejecución de obras de urbanización y de edificación en las Zonas Intercomunales deberán ceñirse a lo dispuesto en el artículo 116° de la Ley General de Urbanismo y Construcciones.
