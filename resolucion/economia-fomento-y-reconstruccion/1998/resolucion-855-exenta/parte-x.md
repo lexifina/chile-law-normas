@@ -1,0 +1,3 @@
+1.- Cadúcase, a partir del 30.04.99, los carnés de instaladores de gas, eléctricos y de electricistas de recintos de espectáculos públicos expedidos hasta esta fecha.
+2.- Cámbiese los carnés indicados en el punto precedente por el actual formato que contempla fotografía y firma del titular digitalizados.
+3.- Los instaladores que no hayan obtenido oportunamente el cambio de carné de la licencia, a partir de la fecha que se señala en el resuelvo Nº 1 de esta resolución, quedarán impedidos de efectuar cualquier trámite ante la Superintendencia de Electricidad y Combustibles que requiera estar en posesión de una licencia de instalador.
