@@ -1,0 +1,1 @@
+"Artículo único.- Concédese a la viuda e hijos del injeniero tercero de la Armada don Augusto Marzarez, muerto a causa de la esplosion de uno de los calderos del Huáscar, ocurrida el 1.º de abril de 1896, el montepío correspondiente al empleo de teniente primero de la Armada".
