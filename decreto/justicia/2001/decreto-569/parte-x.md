@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Pentecostal Unida "El Pequeño Remanente de Luz", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de febrero de 1999 y 31 de enero de 2001, otorgadas en la Notaría Pública de Valparaíso, de don Ricardo Maure Gallardo.
