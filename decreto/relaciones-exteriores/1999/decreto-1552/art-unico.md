@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación en Materia de Salud entre el Gobierno de la República de Chile y el Gobierno de la República Argentina, suscrito el 26 de abril de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
