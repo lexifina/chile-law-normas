@@ -1,0 +1,1 @@
+Deróganse las resoluciones de este origen Nºs 224 y 736, ambas del año 2001, sobre la disposición de medidas fitosanitarias para la erradicación de la avispa de la madera del pino Sirex noctilio Fabricius de la V Región.
