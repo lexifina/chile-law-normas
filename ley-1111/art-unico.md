@@ -1,0 +1,1 @@
+Artículo único.- En atencion a la edad avanzada i al tiempo que permaneció sin recibir pension alguna, elévase, por gracia, a cien pesos mensuales la pension de retiro que corresponde al soldado servidor de la Independencia, Antonio Hernández.
