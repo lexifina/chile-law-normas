@@ -1,0 +1,1 @@
+Artículo 5°.- Otórgase el plazo de un año para que las beneficiarias afectas a lo dispuesto en el artículo 3° del presente decreto ley, puedan ejercer tales derechos, los cuales regirán desde la fecha de presentación de la solicitud correspondiente.
