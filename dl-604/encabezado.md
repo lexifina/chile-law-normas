@@ -1,4 +1,5 @@
 PROHIBE EL INGRESO DE PERSONAS AL TERRITORIO NACIONAL EN LOS CASOS QUE INDICA
+D E R O G A D O.-
 Núm. 604.- Santiago, 9 de Agosto de 1974.- Considerando:
 1.- Que uno de los postulados esenciales de la acción restauradora que se ha impuesto la Junta de Gobierno es la preservación y acentuación de la chilenidad, la devoción a la Patria, a sus emblemas sacros y a sus tradiciones historicas;
 2.- Que toda persona extranjera o chilena, que desde el exterior deshonre, difame o desprestigie vilmente al país, a su Gobierno y su pueblo, está atentando gravemente contra los intereses esenciales del Estado y, en el caso de los chilenos, renegando de su patria;
