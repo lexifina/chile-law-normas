@@ -1,6 +1,0 @@
-Por resolución No. 260, de 11 de Marzo de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza á don Víctor Claudio Villegas Canquil R.U.T. No. 6.523.435-l,domiciliadoen calle Sargento Aldea No. 0398, Comuna y Provincia de Aysén, XI Región, para instalar y operar un establecimiento de algas del género Gracilaria en un sector denominado Estero Weste de Isla Ester - Las Huichas, Comuna de Aysén, Provincia de Aysén, XI Región, en un área de 77.000 m2 de fondo de mar cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el No. Ordinal 555:
-Vértice A Lat. 45°05'51,00" S Long. 73°25'14,00" W
-Vértice B Lat. 45°05'55,00" S Long. 73°25'20,00" W
-Vértice C Lat. 45°06'02,00" S Long. 73°25'16,00" W
-Vértice D Lat. 45°05'58,00" S Long. 73°25'11,00" W
-El alga procederá de centros de cultivo autorizados o de terceros conforme a la legislación vigente. Declárase la caducidad de la resolución No. 887, de 1987, de esta Subsecretaría conforme al articulo 6° del Decreto No. 175, de 1980, del Ministerio de Economía, Fomento y Reconstrucción. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
