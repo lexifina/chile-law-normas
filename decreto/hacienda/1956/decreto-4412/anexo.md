@@ -1,0 +1,5 @@
+Extracto de la reforma de estatutos de la sociedad anónima denominada "Empresa Periodística La Nación S.A.".
+Según consta de escritura pública otorgada con fecha 12 de Abril de 1956, ante el notario de Santiago don Jorge Gaete Rojas, la sociedad anónima denominada "Empresa Periodística La Nación S.A." acordó reformar sus estatutos en Junta General Extraordinaria de Accionistas verificada el 28 de Marzo de 1956.
+La reforma tiene por objeto establecer que los directores tendrán una remuneración equivalente al 10% del sueldo vital mensual que rija para la provincia de Santiago, por cada sesión a que asistan, la que no excederá de medio sueldo vital al mes. Además, el presidente recibirá todos los meses una asignación equivalente a medio sueldo vital mensual de la provincia de Santiago para gastos de representación.
+Certifico que el extracto que precede ha sido aprobado por esta Superintendencia, para los efectos del Art. 440 del Código de Comercio.
+Santiago, cuatro de Julio de mil novecientos cincuenta y seis.- Mario Lizana, p. Julio Chaná Cariola, Superintendente.
