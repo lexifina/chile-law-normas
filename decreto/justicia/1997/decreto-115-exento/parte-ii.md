@@ -1,1 +1,0 @@
-II.- Declárase que por razón de seguridad los siguientes vehículos e individualizados precedentemente, podrán circular exentos de la obligación de usar disco distintivo fiscal a que se refiere el art. 3º del Decreto Ley Nº 799, de 1974, éstos son los signados con la Placa Unica Fiscal Nºs. LL-9252-5, LR 9223-5, DG 3475-K, LB 7317-3, PE 9595-3, NV 6069-4, DL 4189-7 y LN 4967-5.
