@@ -7,8 +7,7 @@ Segundo llamado a postulacion año 2002:
 4.- El Registro de Inscripciones (Registro Unico de Inscritos), se mantendrá cerrado entre los días 16 y 17 de abril del año 2002, ambas fechas inclusive.
 5.- El ahorro mínimo señalado para cada oferta deberá estar enterado en alguna de las cuentas a que se refiere la letra b) del inciso tercero del Art. 10 del DS (V. y U.) Nº 62, al día 28 de marzo del año 2002, dicha fecha inclusive y a la que se referirá dicha información.
 6.- Las viviendas ofertadas son las siguientes:
-VIVIENDA SOCIAL DINAMICA SIN
-DEUDA
+VIVIENDA SOCIAL DINAMICA SIN DEUDA
 Ofertas:
 1 2 3
 Viviendas ofertadas:
@@ -34,7 +33,8 @@ Zona húmeda: Fibrocemento
 Terminaciones de piso: Flexit Madera Madera
 Ventanas: Metálica Aluminio Aluminio
 Requisito especial:
-La oferta de vivienda social dinámica sin deuda está limitada a los postulantes cuyo puntaje de la ficha CAS no exceda de 505 puntos.
+La oferta de vivienda social dinámica sin deuda
+está limitada a los postulantes cuyo puntaje de la ficha CAS no exceda de 543 puntos.
 PROGRAMA DE ATENCION ESPECIAL A ADULTOS MAYORES
 1.- Llámase a las personas mayores de 65 años, inscritas en Registros de Serviu IX Región (Registro Unico de Inscritos), regulados por el D.S. Nº 62 (V. y U.), para optar a la asignación de viviendas del Programa de Atención Especial al Adulto Mayor, en las comunas que más adelante se indican.
 2.- El período para postular a este llamado y proporcionar a Serviu IX Región, los antecedentes señalados en los artículos 10 y 27 del D.S. Nº 62 (V. y U.), de 1984, y su solicitud escrita en formulario que proporcionará gratuitamente dicho Servicio, se extenderá entre los días 1º y 15 de abril del año 2002, ambas fechas inclusive.
