@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en el Ministerio de Bienes Nacionales y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Edmundo Pérez Yoma, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento, Pablo Cabrera Gaete, Subsecretario de Marina.
