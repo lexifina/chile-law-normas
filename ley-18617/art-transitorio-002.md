@@ -1,0 +1,1 @@
+Artículo 2°.- Para la aplicación de esta ley, durante el año 1987, en la partida presupuestaria Tesoro Público, increméntase el ítem de ingresos 50-01-01-01-02 en $ 800.000 miles y créase el ítem de gastos 50-01-02-25-31.012 "Indemnizaciones por sacrificio de animales biungulados para control de la fiebre aftosa" con $ 800.000 miles.
