@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Francesa relativo a la Supresión de Visa Temporal Obligatoria para Titulares de Pasaportes Diplomático, Oficial, de Servicio o Especial, suscrito el 10 de abril de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
