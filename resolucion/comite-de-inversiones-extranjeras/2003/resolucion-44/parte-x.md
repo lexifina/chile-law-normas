@@ -1,0 +1,4 @@
+1. Elevar en el caso de proyectos nuevos de inversión extranjera, de US$1.000.000.- (un millón de dólares de los Estados Unidos de América) a US$5.000.000.- (cinco millones de dólares de los Estados Unidos de América), por inversionista, el monto mínimo de las operaciones que puedan realizarse al amparo de la normativa establecida en la letra a) del artículo 2º del D.L. 600, y
+2. Elevar en el caso de proyectos nuevos de inversión extranjera, de US$25.000.- (veinticinco mil dólares de los Estados Unidos de América) a US$250.000.-
+(doscientos cincuenta mil dólares de los Estados Unidos de América) el monto mínimo para las demás modalidades de aportes, esto es, bienes físicos, tecnología, capitalización de créditos y capitalización de utilidades.
+3. La presente resolución producirá efectos a partir de su notificación en el Diario Oficial.
