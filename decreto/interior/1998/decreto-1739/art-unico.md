@@ -1,0 +1,1 @@
+Artículo único: Concédese, por gracia, a don Luis Felipe Croce Pinochet, Rut 9.001.236-3 domiciliado en la comuna de Ñuñoa, una pensión equivalente a 2 ingresos mínimos mensuales, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
