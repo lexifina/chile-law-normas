@@ -1,0 +1,1 @@
+Artículo 5° Los actuales personales de las Juntas de Auxilio Escolar y Becas tendrán derecho a impetrar los diversos beneficios que otorga la Caja Nacional de Empleados Públicos y Periodistas a sus imponentes y familiares a partir de la fecha de publicación de la presente ley.
