@@ -1,0 +1,5 @@
+1.- Acéptase a contar desde esta fecha, la renuncia no voluntaria presentada por don Germán Nery Aracena Díaz (Run. 3.904.699-7), al cargo de Secretario Regional Ministerial de la IV Región de Coquimbo, Grado 5° EUR., de la Planta de Directivos de este Ministerio de Bienes Nacionales.
+2.- Nómbrase a contar de igual fecha, a don Sergio Puig Catalá (Run. 1.825.527-8), actual Profesional, Grado 7° EUR., de este Servicio, con residencia en La Serena, como Secretario Regional Ministerial de Bienes Nacionales de la IV Región de Coquimbo, Grado 6° EUR., de la Planta de Directivos de esta Repartición.
+3.- La persona antes indicada, tendrá derecho a percibir un 80% de la asignación profesional establecida en el DL No. 479 de 1974, y sus modificaciones posteriores.
+4.- El Sr. Puig Catalá, asumirá sus funciones de inmediato, por razones impostergables de buen servicio y deberá rendir caución conforme a lo dispuesto en el artículo 68 de la Ley No. 10.336 de 1964.
+5.- El gasto que demande este nombramiento, deberá imputarse al ITEM: 14 0101 2101001 "Personal de Planta", del Presupuesto del Ministerio de Bienes Nacionales vigente para el año 1990.
