@@ -1,0 +1,15 @@
+1.- Déjase sin efecto Resolución N° 274, del 25.04.95 del Servicio de Salud Aysén.
+2.- Prohíbese a contar de hoy, 22 de marzo de 1996, la extracción del recurso Loco (Concholepas concholepas) en todo el litoral de Aysén, con excepción del área comprendida desde los 44°0' Sur al Norte que incluye el sector de Melinka (I. Gran Guaitecas, I. Ascensión, I. Betecoi, I. Clotilde, I. Julia, I. Bajas, I. Mercedes, I. Cuervo entre otras) y sector de Raúl Marín Balmaceda (Parte Norte I. Refugio Pto. Santo Domingo, Bahía Mala, Pto. Raúl Marín Balmaceda entre otras); Jurisdicción del Servicio de Salud Aysén.
+3.- Para los efectos de transporte del recurso señalado, desde el área autorizada los Capitanes de las embarcaciones deberán presentar ante los Encargados de las Postas de Salud Rural de Melinka y Raúl Marín Balmaceda, una declaración, en la que señalen:
+a) Nombre del Capitán de la embarcación; Rut; Firma b) Nombre y Matrícula de la Embarcación c) Cantidad de Producto que transporta
+d) Lugar de extracción
+e) Lugar de destino final.
+4.- Copia de la declaración señalada en el punto precedente será visada por el Encargado de la Posta respectiva, previa verificación de la carga, y deberá ser presentada por el Capitán de la embarcación, ante la Autoridad Marítima y Sanitaria a su arribo al puerto de destino.
+5.- La Autorización de Comercialización de productos provenientes de áreas autorizadas quedará sujeta a la negatividad del examen del Veneno Paralizante de los Mariscos (VPM), el que será efectuado en el Laboratorio de Marea Roja del Servicio de Salud Aysén.
+6.- Para los efectos de transporte terrestre y/o aéreo y posterior comercialización del recurso Loco, los interesados deberán solicitar una guía de libre tránsito en el Departamento Programas sobre el Ambiente, Oficina Puerto Aysén, la cual será otorgada en concordancia al resultado del examen antes señalado.
+7.- Autorízase como únicos puertos para la descarga del recurso Loco (Concholepas concholepas), los lugares que a continuación se señalan: Puerto Chacabuco, Aguas Muertas y Rampa Hospital en Puerto Aysén.
+8.- La prohibición anterior se entiende, que no afecta en manera alguna los recursos en veda o restricción contemplada en otras normas de carácter general o especial.
+9.- Los infractores a lo establecido en la presente Resolución, serán sancionados de conformidad a lo prescrito en el Libro X del Código Sanitario, sin perjuicio de otras sanciones que en derecho pudieren corresponder.
+10.- El Control y Fiscalización de lo dispuesto en esta Resolución, corresponderá a Personal del Departamento Programas sobre el Ambiente, sin perjuicio de la colaboración que preste Carabineros de Chile, Armada de Chile y Sernap.
+11.- Comuníquese la presente Resolución a los Servicios de Salud Llanchipal y Punta Arenas, a fin de que adopten las medidas sanitarias que estimen procedentes en sus respectivas jurisdicciones.
+12.- Transcríbase la presente Resolución a los medios de comunicación de la región para su más amplia difusión y publicación, como así también, su publicación en el Diario Oficial.
