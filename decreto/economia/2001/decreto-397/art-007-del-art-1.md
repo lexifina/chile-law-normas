@@ -1,0 +1,1 @@
+ARTICULO 7º.- Para el caso en que una organización del sector pesquero artesanal presente nominaciones a ambas categorías señaladas en las letras b) y c) del artículo 1º, se considerará para el cálculo del apoyo a cada una de ellas, el número total de individuos afiliados a las organizaciones de base que la componen.
