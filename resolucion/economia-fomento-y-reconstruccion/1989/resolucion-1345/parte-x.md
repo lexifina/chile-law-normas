@@ -1,6 +1,0 @@
-Por Resolución Nº 1.345 de 28 de Septiembre de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Luis Eugenio Jaramillo Schwerter, R.U.T. No. 4.263.523-5, domiciliado en la ciudad de Puerto Montt calle Buin No. 750, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Graellarh, en el Sector La Pasada, Río Maullin, Comuna de Maullin, Provincia de Llanquihue, X Región, en un área de 50.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1539 y la Carta del Instituto Hidrográfico de la Armada No. 724:
-Vértice A Latitud 41° 36' 18,00" S Longitud 73° 36' 16, 00" W
-Vértice B Latitud 41° 36' 21,00" S Longitud 73° 36' 10,00" W
-Vértice C Latitud 41°36'29,00" S Longitud 73° 36' 18,00" W
-Vértice D Latitud 41° 36' 26,00" S Longitud 73° 36' 24,00" W
-El alga provendrá de centros de cultivo autorizados o praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
