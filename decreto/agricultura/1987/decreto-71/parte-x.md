@@ -1,1 +1,0 @@
-Modifícase el decreto No. 130, de 1985, del Ministerio de Agricultura, en el sentido de que, en caso de ausencia o impedimento transitorio del Subsecretario de Agricultura, será subrogado por don Arturo Venegas Palacios, Director de la Oficina de Planificación Agrícola, grado 2° de la escala única de remuneraciones.
