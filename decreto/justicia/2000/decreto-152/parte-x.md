@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Deportiva Escolar Adecop de la Región de Valparaíso'', que también podrá usar el nombre ''Corporación Adecop'' o la sigla ''Adecop'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de septiembre de 1998, 14 de abril y 11 de noviembre de 1999, otorgadas ante el Notario Público de Valparaíso, don Eduardo Bravo Ubilla.
+3.- Prohíbase el expendio de bebidas alcohólicas dentro del recinto de la mencionada corporación.
