@@ -1,1 +1,1 @@
-1º Fíjase el día cinco de junio del año 2003, como fecha para la puesta en marcha de la Planta de Revisión Técnica clase AB de la Sociedad "Cristián Romero y Compañía Limitada" ubicada en el Lote 22 B, Parcela 22, Camino Público a Quebradilla, comuna de La Ligua.
+1º Fíjase el día 21 de julio del año 2003, como fecha para la puesta en marcha de la Planta de Revisión Técnica clase AB de la Sociedad "Cristián Romero y Compañía Limitada" ubicada en el Lote 22 B, Parcela 22, Camino Público a Quebradilla, comuna de La Ligua.
