@@ -1,0 +1,43 @@
+ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35 CELEBRADO ENTRE LOS GOBIERNOS DE LOS ESTADOS PARTES DEL MERCOSUR Y EL GOBIERNO DE LA REPUBLICA DE CHILE
+Trigésimo Octavo Protocolo Adicional
+Los Plenipotenciarios de la República Argentina, de la República Federativa del Brasil, de la República del Paraguay y de la República Oriental del Uruguay, en su condición de Estados Partes del Mercado Común del Sur (Mercosur) por una parte, y de la República de Chile por la otra, acreditados por sus respectivos Gobiernos según poderes que fueron otorgados en buena y debida forma, depositados oportunamente en la Secretaría General de la Asociación Latinoamericana de Integración (Aladi),
+VISTO La Resolución MCS-CH Nº 02/2003,
+CONVIENEN:
+Artículo 1º.- Modificar los términos en que está expresado el cupo de la preferencia otorgada por Brasil a Chile, en el Anexo II del Trigésimo Protocolo Adicional al ACE 35, para el ítem Naladisa 2008.70.10 "duraznos (melocotones)* en agua con adición de azúcar u otro edulcorante, o en jarabe", sustituyendo la expresión "cupo anual para cajas de 24 latas de 850 gramos" por la siguiente:
+"cupo anual equivalente a cajas de 24 latas de 850 gramos en cualquier formato de envase"
+Artículo 2º.- El presente Protocolo entrará en vigor bilateralmente, en la fecha en que la República Federativa del Brasil y la República de Chile lo hayan incorporado a su derecho interno, en los términos de sus respectivas legislaciones.
+Las Partes signatarias comunicarán a la Secretaría General de la Aladi el cumplimiento de los trámites correspondientes.
+La Secretaría General de la Asociación será depositaria del presente Protocolo, del cual enviará copias debidamente autenticadas a los Gobiernos signatarios.
+En Fe de lo Cual, los respectivos Plenipotenciarios suscriben el presente Protocolo en la ciudad de Montevideo, a los nueve días del mes de julio dos mil tres, en un original en los idiomas español y portugués, siendo ambos textos igualmente válidos.
+Por el Gobierno de la República Argentina: Juan Carlos Olima.
+Por el Gobierno de la República Federativa del Brasil: Bernardo Pericás Neto.
+Por el Gobierno de la República del Paraguay: José María Casal.
+Por el Gobierno de la República Oriental del Uruguay: Agustín Espinosa.
+Por el Gobierno de la República de Chile: Héctor Casanueva Ojeda.
+INCORPORACION AL ORDENAMIENTO JURIDICO DE CHILE DEL TRIGESIMO OCTAVO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35
+Montevideo, 22 de setiembre de 2003
+Nº 068/03
+La Representación Permanente de Chile ante la Asociación Latinoamericana de Integración saluda atentamente al señor Secretario General de la Aladi y tiene el honor de comunicarle, para efecto previsto en el Artículo 2º del Trigésimo Octavo Protocolo Adicional al Acuerdo de Complementación Económica Nº 35, suscrito con los Estados Parte del Mercosur, el 9 de julio de 2003, que dicho Protocolo Adicional, con la corrección relativa a la fecha de su suscripción, fue aprobado conforme a los procedimientos constitucionales chilenos.
+La Representación Permanente de Chile se vale de esta oportunidad para reiterar al señor Secretario General de la Aladi las seguridades de su más alta y distinguida consideración.
+A la Secretaria General de la
+Asociación Latinoamericana de Integración
+Presente
+Nota de la Secretaría:
+El Trigésimo Octavo Protocolo Adicional al Acuerdo de Complementación Económica Nº 35 fue publicado en eI documento Aladi/AAP.CE/35.38.
+TRADUCCION AUTENTICA
+I-086/04
+DELEGACION PERMANENTE DE BRASIL
+ANTE ALADI Y MERCOSUR
+Calle Andes 1365/Piso 6 - 11100 - Montevideo - Uruguay -
+Teléfono: (5982) 902 0510/902 0777/902 8451
+Fax: (5982) 902 1312
+Fax Nº 007
+Fecha: 02/02/2004 - Páginas: 01
+De: Delegación Permanente de Brasil ante Aladi y
+Mercosur
+A: Representación Permanente de Chile ante Aladi
+Asunto: ACE-35 (Acuerdo de Complementación Económica Nº
+35) Trigésimo Octavo Protocolo Adicional. Vigencia en
+Brasil.
+La Delegación Permanente de Brasil ante Aladi y Mercosur saluda atentamente a la Representación Permanente de Chile ante Aladi y, en respuesta a la Nota Nº 001/04, tiene el honor de informar que con fecha de hoy se está enviando una nota a la Secretaría General de Aladi, en la que se informa la vigencia en Brasil del Trigésimo Octavo Protocolo Adicional al ACE-35 (Mercosur-Chile), mediante el Decreto Legislativo Nº 4.974 de 30 de enero de 2004, publicado en el Diario Oficial Federal de 2 de febrero.
+Montevideo, 2 de febrero de 2004.
