@@ -1,0 +1,1 @@
+Artículo 1.° Los cargos específicamente denominados en la planta a que se refiere el artículo 1.° de esta ley, serán provistos con los funcionarios de planta o a contrata que se encuentren sirviéndolos al entrar ella en vigencia.
