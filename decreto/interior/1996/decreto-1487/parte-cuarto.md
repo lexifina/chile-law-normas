@@ -1,0 +1,2 @@
+Artículo cuarto.- El gasto que origina la presente ayuda al Ministerio de Relaciones Exteriores, se imputará al Item 06-01-01-22 "Bienes y Servicios de Consumo" del Presupuesto vigente de ese Ministerio.
+El gasto que origina la presente ayuda al Ministerio del Interior se imputará al Item 05-01-01-25-33-030 "Transferencias a Entidades y Organismos del Sector Público", recursos que se transferirán a la Oficina Nacional de Emergencia, Onemi, para la reposición de los elementos antes referidos.

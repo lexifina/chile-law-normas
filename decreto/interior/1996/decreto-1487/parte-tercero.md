@@ -1,0 +1,1 @@
+Artículo tercero.- La entrega de los bienes referidos en nombre del Gobierno de Chile y de su pueblo, se efectuará por el Sr. Subsecretario de Relaciones Exteriores don Mariano Fernández Amunátegui, RUT 4.461.172-4.
