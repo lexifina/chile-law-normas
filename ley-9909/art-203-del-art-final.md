@@ -1,1 +1,0 @@
-Artículo 203. Las mismas reglas se aplicarán a las aguas provenientes de las lluvias o filtraciones que se recojan en los fosos de los caminos para darles salida a cauces vecinos. Para este fin, los predios vecinos quedan sujetos a servidumbre.

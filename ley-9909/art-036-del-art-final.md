@@ -1,1 +1,0 @@
-Artículo 36. Sin perjuicio de derechos adquiridos, el Presidente de la República podrá fijar y reservar cuotas para la concesión de mercedes de las diversas clases a que se refiere este Código y destinar exclusivamente a la concesión de ciertos usos, determinadas cantidades de agua.
