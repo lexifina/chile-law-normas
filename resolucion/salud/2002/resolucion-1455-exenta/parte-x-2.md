@@ -1,0 +1,1 @@
+2.- Déjanse sin efecto, a contar de esta fecha, la resolución exenta 5A/Nº 2.011, de 8 de agosto de 2001, la resolución exenta 1A/Nº 3.358, de 28 de noviembre de 2001, y la resolución exenta 1A/Nº 3.674, de 28 de diciembre de 2001, todas del Fondo Nacional de Salud.
