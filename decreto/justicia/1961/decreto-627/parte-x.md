@@ -1,0 +1,1 @@
+Derógase el decreto N.o 94, de 7 de Enero del presente año, que incluyó entre las ciudades balnearios y lugares de turismo el lugar denominado "Caleta de Pichicuy", ubicado en la provincia de Aconcagua, comuna de La Ligua.
