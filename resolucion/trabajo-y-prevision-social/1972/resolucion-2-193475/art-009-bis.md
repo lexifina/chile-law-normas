@@ -1,0 +1,2 @@
+Artículo 9º Bis.- Las empresas estarán obligadas a descontar por planillas en favor de los Sindicatos Profesionales Provinciales o Interprovinciales, Comités Sindicales Provinciales o Interprovinciales, las cuotas ordinarias y extraordinarias que éstos acuerden. Igual derecho tendrán las organizaciones internas, Sindicatos o Comités Sindicales de Taller.
+Los organismos antes mencionados requerirán por escrito a cada Empresa el descuento a los sueldos o salarios de sus asociados con 7 días de anticipación a lo menos.
