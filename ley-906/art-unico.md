@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de diez mil pesos ($ 10,000) en pagar gastos de conduccion de reos, i hasta la de cincuenta mil pesos ($ 50,000) en gastos estraordinarios de alimentacion de reos, verificados en el año 1896
