@@ -1,0 +1,1 @@
+ARTICULO UNICO._ Autorízase al Presidente de la República para fijar dia, dentro de los treinta siguientes a la fecha de la publicacion de la presente lei en el Diario Oficial, para que se verifiquen elecciones de municipales en la Comuna de Galvarino, departamento de Llaima.
