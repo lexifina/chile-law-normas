@@ -1,0 +1,2 @@
+Artículo décimo: Para caucionar el cumplimiento de las obligaciones señaladas en las Lits. a), b), c), d), e) y f) del artículo anterior, el becario suscribirá ante Notario Público una letra de cambio o pagaré en favor del Fisco de Chile - Ministerio de Salud, por el monto total que le haya sido asignado.
+Si el becario faltare gravemente a las obligaciones consignadas en las Lits. a) y b) del artículo anterior, se podrá decretar la suspensión del pago de los beneficios a él acordados.

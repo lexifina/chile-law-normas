@@ -1,0 +1,5 @@
+REGLAMENTA PROGRAMA DE CAPACITACION Y PERFECCIONAMIENTO DE FUNCIONARIOS QUE INDICA
+(Resolución)
+Núm. 95.- Santiago, 12 de mayo de 2000.- Visto: Lo dispuesto en la ley Nº 19.651 de Presupuestos del Sector Público para el año 2000; en el artículo 17 de la ley Nº 18.575; en el párrafo 2º, título II de la ley Nº 18.883; en los artículos 31, 38 Lit. b), 42 y 43 de la ley Nº 19.378; en el decreto ley Nº 2.763, de 1979; en las resoluciones Nº 528 de 1998 y Nº 257 de 1999, ambas del Ministerio de Salud; teniendo presente lo establecido en la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando: Que la ley Nº 19.651, de Presupuestos del Sector Público para el año 2000, contempla en su Partida 16, correspondiente al Ministerio de Salud, glosa 05, asociada al subtítulo 25, ''Transferencias Corrientes'', letra b), la asignación de $674.866.000 para iniciativas extraordinarias de capacitación y perfeccionamiento de los funcionarios de las diversas categorías señaladas en el artículo 5º de la ley Nº 19.378, que se desempeñen en los establecimientos señalados en el artículo 2º de dicho cuerpo legal, dicto la siguiente
+R e s o l u c i ó n:
