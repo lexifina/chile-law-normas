@@ -1,0 +1,1 @@
+Artículo 69º: Corresponderá al personal de Carabineros de Chile, al personal fiscalizador, a los Inspectores municipales, debidamente acreditados, controlar el cumplimiento de las disposiciones contenidas en la presente Ordenanza y notificar su infracción al Juzgado de Policía Local de Mejillones.

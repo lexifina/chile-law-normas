@@ -1,0 +1,1 @@
+Artículo 24º: Sin perjuicio de lo establecido en el artículo anterior, la empresa contratada para este fin o el municipio, podrá retirar la basura que exceda de la cantidad señalada, previa solicitud a la Dirección de Obras Municipales y pago de los derechos correspondientes en la Tesorería Municipal.

@@ -1,0 +1,2 @@
+Artículo 8º: Se prohíbe botar basuras, o desperdicios de cualquier tipo en terrenos de particulares sin permiso expreso del propietario, quien estará obligado a contar con la autorización del Servicio de Salud y de la I. Municipalidad de Mejillones.
+No obstante lo anterior, la Municipalidad puede prohibir dicha acción o uso por alteración del entorno natural al producirse contaminación visual y/o generación de malos olores.

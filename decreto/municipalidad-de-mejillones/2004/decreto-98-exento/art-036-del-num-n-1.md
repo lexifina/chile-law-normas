@@ -1,0 +1,1 @@
+Artículo 36º: Serán responsables del cumplimiento de estas normas los propietarios, arrendatarios u ocupantes, a cualquier título, de los inmuebles receptivos y locales comerciales e industriales de la comuna.
