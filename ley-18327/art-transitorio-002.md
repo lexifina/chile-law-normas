@@ -1,0 +1,1 @@
+Artículo 2°.- El exceso del impuesto territorial correspondiente al año 1984 que resulte por efecto de la rebaja de avalúos establecida en el artículo 1°, se descontará de las dos últimas cuotas que corresponde pagar en el año 1984.
