@@ -1,0 +1,5 @@
+CREA CONSEJO TECNICO ASESOR EN POLITICA DE MEDICAMENTOS
+Núm. 659.- Santiago, 14 de septiembre de 2000.- Visto: lo dispuesto en los Libros Cuarto y Sexto del Código Sanitario, decreto con fuerza de ley Nº 725 de 1968 del Ministerio de Salud; lo establecido en los artículos 4° y 6° del decreto ley Nº 2.763 de 1979 y 6°, 7° y 9° del Reglamento Orgánico de este Ministerio, decreto supremo Nº 395/79 de esta Secretaría de Estado; lo señalado en el artículo 2° Nº 98 del decreto supremo Nº 654 de 1994, del Ministerio del Interior y en la resolución Nº 520 de 1996 de la Contraloría General de la República.
+Considerando: La necesidad de contar con un apoyo técnico especializado para la formulación de un Plan Nacional de Medicamentos basado en la ratificación previa de la Política Nacional de Medicamentos, aprobada por resolución exenta Nº 1.248, de 6 de agosto de 1996, de esta Secretaría de Estado, y
+Teniendo presente: lo dispuesto en el artículo 36 de la Constitución Política del Estado,
+D e c r e t o:
