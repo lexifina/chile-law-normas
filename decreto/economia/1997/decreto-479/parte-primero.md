@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Electrogas S.A., Rol Unico Tributario 96.806.130-5, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural para la ruta denominada "Conexión Plantas Generadoras Eléctricas", entre la comuna de Limache y Quillota, en la Quinta Región.
