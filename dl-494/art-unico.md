@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Juan Jorge Rodríguez Aliaga, condenado por el Primer Juzgado del Crimen de Magallanes a las penas de sesenta y un días de presidio menor en su grado mínimo y a la accesoria de suspensión de cargo u oficio público durante el tiempo de la condena, por el delito de homicidio frustrado, en el proceso rol Nº 34.811, de 1972".
