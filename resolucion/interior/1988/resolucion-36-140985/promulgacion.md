@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Julio Bravo Valdés, Mayor General, Intendente Regional de Tarapacá.- Gloria Parada Zamorano, Secretaria Abogado, Intendencia Regional.
