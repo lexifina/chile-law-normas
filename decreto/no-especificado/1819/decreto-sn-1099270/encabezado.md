@@ -1,0 +1,3 @@
+Servicio de correos
+El Director Supremo del Estado de Chile:
+Se hace ya escandaloso el abuso en la conduccion clandestina de cartas i comunicaciones de diversos puntos a esta capital por conductores llamados vulgarmente propios, o por pasajeros, ejecutándose lo mismo de esta capital para otras partes, i de unos pueblos a otros. Con tal infraccion, no solo se quebrantan los reglamentos establecidos para el mejor réjimen de las administraciones de correos, sino que se defraudan los ingresos que forman la masa con que se mantienen sus empleados, i se facilita un medio de que los enemigos introduzcan i esparzan especies i noticias contrarias al sistema americano. Para evitar unos males de tanta trascendencia, ordeno lo siguiente:
