@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Región del Bio-Bío, publíquese en el Diario Oficial, transcríbase y archívese.- Carmen V. Hinrichsen Ehlenfeld, Alcalde.- Oscar M. San Martín Alvarez, Secretario Municipal.
