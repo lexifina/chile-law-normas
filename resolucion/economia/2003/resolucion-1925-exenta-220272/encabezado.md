@@ -1,0 +1,8 @@
+APRUEBA PROGRAMA SANITARIO GENERAL DE CONTROL DE RESIDUOS (PSGRES)
+Núm. 1.925 exenta.- Valparaíso, 29 de diciembre de 2003.- Visto: Lo informado por el Comité Técnico; lo dispuesto en el DFL Nº 5, de 1983 y sus modificaciones; el D.S. Nº 430 de 1991, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el D.S. Nº 319 de 2001, modificado por el D.S. Nº 192 de 2003, todos del Ministerio de Economía, Fomento y Reconstrucción, y en la resolución Nº 520 de 1996, de la Contraloría General de la República;
+Considerando:
+Que el Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, aprobado por D.S. Nº 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, encargó al Servicio Nacional de Pesca el establecimiento de programas sanitarios generales y específicos, aplicables a todas las actividades sometidas a ese Reglamento.
+Que a través de los programas sanitarios generales se determinarán las medidas sanitarias adecuadas de operación, según la especie hidrobiológica utilizada o cultivada, con el fin de promover, entre otros, un adecuado uso de productos farmacéuticos registrados o autorizados en las especies hidrobiológicas.
+Que el D.S. Nº 192, de 2003, modificó el mencionado Reglamento, incorporando dentro de las materias a ser reguladas a través de programas sanitarios generales el procedimiento de control de los tratamientos terapéuticos y profilácticos, incluyendo las respectivas metodologías de análisis.
+Que conforme al Reglamento antes citado, se efectuó la reunión del Comité Técnico con fecha 10 de diciembre de 2003.
+Resuelvo:
