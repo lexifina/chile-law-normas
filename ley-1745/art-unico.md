@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, el montepío correspondiente al empleo de teniente-coronel a doña Margarita Sepúlveda, viuda del sarjento-mayor de Ejército don Guillermo Throup, i a los hijos de ambos, del cual gozarán con arreglo a la lei de 6 de agosto de 1855 i con esclusion de toda otra asignacion fiscal".
