@@ -1,0 +1,1 @@
+Artículo 17º: En el caso que el proyecto se ejecute directamente por las Juntas de Vecinos, los dirigentes y/o sus familiares que participaren, no podrán recibir, a ningún título dineros entregados para el financiamiento de dicho proyecto, en consecuencia su aporte voluntario será gratuito.
