@@ -1,0 +1,1 @@
+FIJA PORCENTAJES DE LOS VALORES DE LA SUBVENCION ADICIONAL ESPECIAL ARTICULO 13 DE LA LEY N° 19.410 Núm. 7.- Santiago, 9 de enero de 1996.- Visto: Lo dispuesto en las Leyes N°s. 19.398; 19.410 y 19.429, artículo 23; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, D e c r e t o:
