@@ -1,0 +1,3 @@
+Artículo único: Modifícase el artículo 1° del D.S.
+N° 44 (V. y U.), de 1988, en el sentido de intercalar entre el inciso segundo y el inciso tercero el siguiente nuevo inciso;
+"Sin embargo, la restricción de 8 meses que establece el artículo anterior, no regirá para la aplicación de subsidios obtenidos en conformidad al Título I de este reglamento, a la adquisición de viviendas usadas en comunas de menos de 10.000 habitantes, que hayan experimentado un crecimiento poblacional igual o inferior a cero durante el último período intercensal y que no hayan sufrido una reducción de su área jurisdiccional.".
