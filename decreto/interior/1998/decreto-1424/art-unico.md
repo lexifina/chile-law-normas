@@ -1,0 +1,5 @@
+Artículo único: Concédese, por gracia, a cada una de las siguientes personas: Ricardo Lorenzo Alaniz Godoy, R.U.T. 6.309.560-5, Eleazar del Rosario Araya Godoy, R.U.T. 6.079.721-8, Andrés del Tránsito Carmona Zapata, R.U.T. 6.801.295-3, Pedro Alfonso Carmona Zapata, R.U.T. 6.404.426-5, Carlos Enrique Cortés Castillo, R.U.T. 6.566.417-8, Luis Pascual Cortés Castillo, R.U.T. 7.117.203-1, Víctor Inocencio Cortés Palma, R.U.T. 6.810.444-0, Hugo Hernán Dorador Marín, R.U.T. 6.600.766-9, Jorge Sady Marín Paredes, R.U.T.
+5.941.798-3, Rojelio del Carmen Rojas Ordenes, R.U.T.
+6.710.591-5, Orlando Segundo Sosa Puño, R.U.T.
+6.517.100-7, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º, del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al ítem ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
