@@ -1,0 +1,2 @@
+Artículo único. Abónase, por gracia, en la hoja de servicios del Teniente 2.o de Mar don Heriberto 2.o Miguel Pino Pino, 10 meses y 24 días que le faltan para jubilarse con el sueldo del grado inmediatamente superior y concédesele el derecho para que se reajuste su jubilación, tomando por base el sueldo que corresponda a este último grado.
+El mayor gasto que importa esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
