@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA REINCORPORAR AL CUERPO DE CARABINEROS AL EX OFICIAL DON DIOCLES MENDOZA B.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
