@@ -4,7 +4,7 @@ Por la índole de las necesidades que satisfacen o por el grave perjuicio públi
 1º En las empresas ferroviarias: todos los servicios y trabajos necesarios para el movimiento de trenes de pasajeros y de carga; y la recepción y entrega de correspondencia, encomiendas, equipajes y cargas susceptibles de deterioro;
 2º Las empresas de tranvías, en cuanto a los servicios y trabajos inherentes al trasporte de pasajeros;
 3º Las empresas de bicicletas, automóviles, coches, carretelas y carruajes de alquiler;
-4º Los servicios y empresas de navegacion marítima e interior;
+4º Los servicios y empresas de navegacion marítima, aérea e interior;
 5º En los puertos: el embarco y desembarco de pasajeros, correspondencia, equipajes y carga de fácil deterioro; la carga y descarga de mercancías, pero solo en caso de aglomeracion; en las empresas de vapores, lanchas y botes de recreo;
 6º Los servicios o empresas de correos, teléfonos, telégrafos y cables submarinos;
 7º Las empresas de produccion y distribucion de fuerza motriz;
