@@ -1,0 +1,3 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL EN LA UNDECIMA REGION DE AYSEN A DON SEGISMUNDO ORDENES GONZALEZ
+Núm. 57.- Santiago, 29 de abril de 2002.- Visto: El oficio Nº 044/2002 de la señora Intendenta de la XI Región de Aysén; lo establecido en el decreto ley Nº 575 de 1974, del Ministerio del Interior y sus modificaciones posteriores; en la ley Nº 18.834 Estatuto Administrativo; en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de Administración del Estado; en el D.F.L. Nº 6 de 1990, del Ministerio de Minería; en la resolución Nº 520 de 1996 y sus modificaciones posteriores, de la Contraloría General de la República, y en uso de las facultades que me confiere el artículo 32, Nº 12, de la Constitución Política de la República.
+D e c r e t o:
