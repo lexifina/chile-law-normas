@@ -1,0 +1,1 @@
+Anótese, comuníquese, trascríbase a todos los departamentos municipales, publíquese en forma legal, cúmplase y hecho, archívese.- Desiderio Moya Peña, Alcalde.- Mónica V. Pino Muñoz, Secretaria Municipal.
