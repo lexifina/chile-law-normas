@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo "Fundación de Desarrollo Comunitario del Sur", que podrá usar también el nombre de "O.N.G. "FUNDEC del Sur", con domicilio en la provincia de Arauco, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 965, con fecha 12 de septiembre de 1995, ante el Notario Público de Cañete, don Pedro Aruta Cunazza.
