@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con alcance Resolución N° 30, de 1991, del Ministerio de Transportes y Telecomunicaciones N° 15.217.- Santiago, 26 de Junio de 1991.
+Esta Contraloría General ha dado curso al documento del rubro, por medio del cual se dispone que la revisión técnica especial a que se refiere el numeral 3, de la resolución N° 157, de 1990, del Ministerio de Transportes y Telecomunicaciones se efectuará de acuerdo con el "Manual de Instrucciones para la Revisión Técnica", elaborado por esa Secretaría de Estado, por ajustarse a derecho.
+No obstante, considerando lo señalado en el Resuelvo N° 2, estima necesario hacer presente que a contar de la vigencia del D.S. N° 156, de 1990, del Ministerio de Transportes y Telecomunicaciones, "Reglamento de las Revisiones Técnicas..." operó una derogación tácita de las disposiciones del Manual aludido en todo lo que resulte incompatible con lo dispuesto en aquél, entre las cuales cabe consignar la relativa al resultado de las revisiones técnicas que a partir del 29 de noviembre de 1990, fecha de publicación en el Diario Oficial del referido Reglamento, sólo puede ser "aprobado" o "rechazado".
+Con el alcance señalado se da curso a la resolución del epígrafe.
+Saluda atentamente a US.- Jorge Reyes Riveros, Contralor General de la República Subrogante.
+Al señor Ministro de Transportes y Telecomunicaciones Presente
