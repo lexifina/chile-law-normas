@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército y Presidente de la Junta de Gobierno.- Mario Mac-Kay Jaraquemada, General Inspector de Carabineros, Ministro del Trabajo y Previsión Social.- Alberto Spoerer Covarrubias, Coronel de Aviación (S), Ministro de Salud Pública.
+Lo que transcribo a U. para su conocimiento.- Saluda atentamente a Ud.-Raúl Medel Baldeig, Subsecretario de Previsión Social.
