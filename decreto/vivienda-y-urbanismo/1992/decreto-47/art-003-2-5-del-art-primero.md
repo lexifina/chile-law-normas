@@ -1,6 +1,6 @@
 Artículo 3.2.5. La pavimentación de las vías de tránsito público y sus obras complementarias vinculadas a la urbanización de un terreno, serán de cargo del urbanizador y se ejecutarán en conformidad a las normas y especificaciones técnicas de diseño y construcción aprobadas por el Ministerio de Vivienda y Urbanismo, sin perjuicio del cumplimiento de las demás exigencias que sobre la misma materia se deriven de la aplicación de la Ley de Pavimentación Comunal, de la presente Ordenanza y demás disposiciones complementarias.
 La naturaleza de los pavimentos de las calzadas y aceras y sus respectivos anchos, los determinará en definitiva el Servicio Regional de Vivienda y Urbanización (SERVIU), o la Municipalidad de Santiago en su territorio jurisdiccional.
-No obstante, el ancho mínimo exigible para las calzadas y aceras de los distintos tipos de vías, no podrá ser inferior al que se indica para cada caso, en la tabla siguiente:
+No obstante, el ancho mínimo exigible para los pavimentos de las calzadas y aceras de los distintos tipos de vías, no podrá ser inferior al que se indica para cada caso en la tabla siguiente:
 DESPLAZAMIENTO TIPO DE VIA CALZADA ARCERA
 Vehicular Vía expresa 21 m 2 m
 Vía Troncal 14 m 2 m

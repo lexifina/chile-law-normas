@@ -9,3 +9,4 @@ Junto con la solicitud en que se pida la recepción final, se acompañarán los 
 6. Certificado de instalaciones de calefacción, agua caliente y aire acondicionado emitido por la autoridad que corresponda, y, a falta de ella, por el instalador.
 7. Certificados de ensaye de los hormigones empleados en la obra, de acuerdo con las normas oficiales.
 No se aceptarán certificados emitidos por instaladores que no estén inscritos en el registro correspondiente.
+Además, deberá acompañarse una declaración en el sentido de si ha habido o no cambios en el proyecto aprobado. Si los hubiere habido, deberán adjuntarse, además, los respectivos documentos actualizados en los que incidan las modificaciones introducidas.
