@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar del día 7 de agosto de 2001, la renuncia de don Francisco Fernández Fredes, al cargo de Fiscal Nacional Económico, que fuera dispuesto por decreto Nº 145, de 5 de abril de 2000, del Ministerio de Economía, Fomento y Reconstrucción.
