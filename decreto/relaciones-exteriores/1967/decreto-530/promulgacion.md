@@ -1,0 +1,4 @@
+Y POR CUANTO, el H. Congreso Nacional ha prestado su aprobación a la adhesión de Chile a la mencionada Convención, según consta en el Oficio N.o 2.719 de 25 de Julio de 1967.
+POR TANTO, vengo en aceptarla y ratificarla y en uso de la facultad que me confiere la Parte 16 del Artículo 72º de la Constitución Política del Estado, dispongo y mando que se cumpla y se lleve a efecto en todas sus partes como Ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Relaciones Exteriores, en Santiago de Chile a los 23 días del mes de Agosto del año un mil novecientos sesenta y siete.- E. FREI M.- Gabriel Valdés S.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Mario Silva Concha, Director de los Servicios Centrales.
