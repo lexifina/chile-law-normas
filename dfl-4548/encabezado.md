@@ -1,0 +1,1 @@
+DETERMINA COMPOSICION CONSEJO DE SUPERINTENDENCIA Santiago, 22 de Agosto de 1930.- Teniendo presente lo dispuesto en el decreto N.o 5,336, de 2 de Noviembre de 1928, y en uso de las facultades que me confiere la Ley N.o 4,795, de 22 de Febrero del presente año, Decreto:
