@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República y en el periódico Local "El Labrador", transcríbase a las reparticiones municipales, regístrese y archívese.- Alvaro Gutiérrez Rodríguez, Alcalde, I. Municipalidad de Melipilla.- Jorge Felipe García Rioseco, Secretario Municipal Abogado.
