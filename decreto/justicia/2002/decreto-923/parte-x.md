@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Planeadores de Vitacura", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de enero de 1999, 17 de julio de 2001, 22 de enero y 27 de junio de 2002, otorgadas en las Notarías Públicas de Santiago, de don Alvaro Bianchi Rosas, la primera y la segunda, y de don Hugo Leonardo Pérez Pousa, la tercera y la cuarta.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
