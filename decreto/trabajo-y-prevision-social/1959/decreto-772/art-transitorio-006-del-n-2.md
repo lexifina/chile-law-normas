@@ -1,0 +1,1 @@
+Artículo 6.o El precio de venta de las casas entregadas a los imponentes con anterioridad al 12 de Agosto de 1958, sin que el Consejo les hubiese señalado precio, será fijado por éste en su valor de reposición a la fecha de la entrega material, según lo establezca la Corporación de la Vivienda en informe técnico.
