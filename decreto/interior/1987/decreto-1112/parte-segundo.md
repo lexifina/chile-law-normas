@@ -1,0 +1,4 @@
+Artículo segundo: El gasto que ocasiona el convenio que se aprueba asciende a la suma de $ 45.250.000.-
+(cuarenta y cinco millones doscientos cincuenta mil pesos) que se financiarán con recursos del Fondo Social, asignados por Decreto No. 788, de 22 de Junio de 1987, del Ministerio del Interior y se imputarán al Item 05-30-01-25-37 Fondo Social Financiamiento Programas y Proyectos del Presupuesto vigente.
+La referida cantidad se pagará dividida en 3 cuotas iguales que ascenderá cada una a la suma de $ 15.083.333.- (quince millones ochenta y tres mil trescientos treinta y tres pesos), postergándose el pago de la primera de ellas hasta que se encuentre totalmente tramitado el presente decreto.
+De la inversión de estos recursos, se deberá rendir cuenta documentada directamente a la Contraloría General de la República con copia a esta Secretaría de Estado.
