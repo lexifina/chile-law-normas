@@ -1,1 +1,0 @@
-Apruébanse las siguientes bases administrativas generales, cuyo texto se entenderá formar parte integrante del presente decreto, para la adquisición por licitación pública de viviendas terminadas precalificadas, aplicable a los Servicios de Vivienda y Urbanización, para operar por mandatos de los Comités Habitacionales Comunales.
