@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la "Sociedad Francesa de Beneficencia de Iquique" el requerido por el artículo 556 del Código Civil, para que pueda conservar, durante treinta años, la posesion del bien raiz que tiene adquirido en la calle Ramiréz de la ciudad de Iquique.
