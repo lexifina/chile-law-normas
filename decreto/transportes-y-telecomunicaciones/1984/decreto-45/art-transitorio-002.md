@@ -1,0 +1,1 @@
+Artículo 2°.- No obstante lo dispuesto en el artículo anterior, la renovación de una licencia o el cambio de una licencia de mayor jerarquía, obligará al radioaficionado a ceñirse en todo, a las disposiciones del presente Reglamento y a sus normas complementarias, cuando hayan sido dictadas.
