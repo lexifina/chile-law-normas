@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Relaciones Exteriores, en Santiago de Chile a los treinta días del mes de noviembre de mil novecientos sesenta y ocho. - EDUARDO FRE MONTALVA. - Gabriel Valdés.
