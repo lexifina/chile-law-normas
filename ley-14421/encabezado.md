@@ -1,0 +1,4 @@
+Ley núm. 14,421
+RECONOCE AL SEÑOR ALFONSO CONCHA ACUÑA LA QUINTA CATEGORIA EN EL ESCALAFON PROFESIONAL DE SUELDOS DE LA ADMINISTRACION PUBLICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
