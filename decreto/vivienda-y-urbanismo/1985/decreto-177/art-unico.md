@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS No. 153, V. y U. de 1983, en el sentido de agregar en el punto III de su artículo 1° el siguiente número 3.3:
+"3.3 Aprobación de convenios con personas naturales o jurídicas que involucren la prestación de servicios personales, para la realización de estudios de desarrollo urbano de carácter regional o comunal, cuya cuantía no exceda de mil quinientas unidades tributarias mensuales".
