@@ -1,0 +1,2 @@
+1.- Suspéndase por el plazo de seis años, contados a partir de la fecha de publicación de la presente resolución en el Diario Oficial, la inscripción en el Registro Artesanal de la I a la XI Regiones, en todas sus categorías, en la sección pesquería del recurso Lapa (Fissurella spp.), por haber alcanzado el estado de plena explotación en dicha área de pesca.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
