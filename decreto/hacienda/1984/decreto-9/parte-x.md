@@ -1,0 +1,2 @@
+Reemplázase en el párrafo primero del decreto supremo de Hacienda, N° 509, de 1° de Agosto de 1983, publicado en el Diario Oficial del 24 del mismo mes, la palabra "Notarios" por la expresión "Notarios, Conservadores de Bienes Raíces y Archiveros Judiciales".
+Lo dispuesto en los párrafos segundo y tercero del referido decreto supremo N° 509, será aplicable tanto a los Notarios como a los Conservadores de Bienes Raíces y Archiveros Judiciales.
