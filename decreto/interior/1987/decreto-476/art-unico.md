@@ -1,0 +1,3 @@
+Artículo único: Concédese, por gracia, a doña Sylvia Monti Rojas y a su hijo don Carlos Andrés de Costa Nora Monti, una pensión equivalente a seis ingresos mínimos mensuales de la Región Metropolitana de Santiago a cada uno.
+La pensión que se otorga a den Carlos Andrés de Costa Nora Monti, la percibirá el beneficiario hasta que cumpla 25 años de edad y siempre que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional de estudios superiores.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
