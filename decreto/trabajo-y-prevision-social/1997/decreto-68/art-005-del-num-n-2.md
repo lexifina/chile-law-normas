@@ -1,0 +1,2 @@
+Art. 5º.- Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, serán elegidos por los afiliados en votación directa, secreta y ampliamente informada con la debida anticipación.
+Durarán 2 años en sus funciones, pudiendo ser reelegidos por un período similar. Quienes obtengan la segunda mayoría serán representantes suplentes, que actuarán en caso de ausencia o impedimento de los titulares. El Consejo Administrativo impartirá las instrucciones necesarias para llevar a efecto dicha elección.

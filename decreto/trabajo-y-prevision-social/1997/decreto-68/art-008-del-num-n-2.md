@@ -1,0 +1,2 @@
+Art. 8º.- Los fondos del Bienestar deberán depositarse en una cuenta corriente subsidiaria de la Cuenta Unica Fiscal y contra ella sólo podrán girar conjuntamente el Subdirector Nacional de Pesca y el Jefe del Servicio de Bienestar.
+En caso de ausencia o impedimento de estos giradores, serán reemplazados, para estos efectos, el primero por el Jefe del Departamento Administrativo y el segundo por el Jefe de la Sección Personal.
