@@ -1,0 +1,5 @@
+1. Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a VTR Net S.A., R.U.T. Nº 96.792.320-6, con domicilio en calle Galvarino Gallardo Nº 1535, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para cambiar la ubicación del nodo denominado Maipú a la siguiente dirección, calle Segunda Transversal Nº 3226, Población General Santiago Bueras, comuna de Maipú, Región Metropolitana, individualizado en el decreto supremo Nº 125 de 1997, del Ministerio de Transportes y Telecomunicaciones.
+El nodo Maipú se instalará, operará y explotará dentro del plazo indicado en el decreto supremo Nº 125 de 1997, que otorgó la concesión.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
