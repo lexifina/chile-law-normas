@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Michelle Bachelet Jeria, Ministra de Defensa Nacional.- José Miguel Insulza Salinas, Ministro del Interior.
+Lo que se transcribe para su conocimiento.- Roberto Lazo Pozzi, Subsecretario de Guerra Subrogante.
