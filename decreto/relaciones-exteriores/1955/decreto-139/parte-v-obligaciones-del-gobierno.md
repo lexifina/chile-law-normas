@@ -1,0 +1,20 @@
+ARTICULO V
+OBLIGACIONES DEL GOBIERNO
+1. El Gobierno asumirá con respecto al CIB las obligaciones siguientes:
+(a) Facilitar los servicios de un profesional, a propuesta del Comité Directivo, quien actuará como Secretario Ejecutivo del CIB.
+(b) Proveer los servicios del personal profesional, técnico y de secretaría necesarios para el desarrollo del programa dentro de los organismos chilenos que participen en el CIB, a cuyo efecto estos últimos podrán nombrar, sin mayor remuneración personal en comisión.
+(c) Aportar el uso de las facilidades de la Escuela de Salubridad y de la Escuela de Medicina para la realización de las actividades de capacitación del CIB.
+(d) Incorporar en el programa regular de la Escuela de Salubridad a partir de 1955, en consulta con el Jefe de la Oficina de Coordinación del CIB, cursos anuales de capacitación en estadísticas vítales y sanitarias para las personas que estudien dentro del programa de entrenamiento.
+(e) Permitir la utilización de los datos de trabajo de la Dirección General de Estadística, de los diversos servicios estadísticos dentro de la órbita del Ministerio de Salubridad y del Servicio del Registro Civil para fines de demostración y de enseñanza práctica dentro de esos servicios.
+(f) Hacer los arreglos necesarios para admitir, a partir de 1922, en los servicios mencionados en el aporte (e) más arriba a las personas de otros países de la América Latina que reciban capacitación dentro de este programa.
+(g) Suministrar transporte local en los casos siguientes:
+(i) Funcionarios del Gobierno de Chile que viajan con motivo de investigaciones, conferencias técnicas, seminarios, cursos y otras actividades del CIB, a pedido de los organismos chilenos que participen en el CIB, y
+(ii) Estudiantes del CIB mientras efectúen viajes de estudio en grupos.
+(h) Proporcionar local adecuado - si es necesario, por medio de reparación, mejoramiento, alquiler o construcción de edificios- para los proyectos mencionados en el párrafo 2 (a), (b), (c) del Artículo I, asumiendo su mantenimiento y proporcionando los muebles, equipo y material (exceptuados el equipo y materiales que deberán suministrar las Organizaciones) que se requieran para el desarrollo y normal funcionamiento de esos proyectos.
+(i) Proporcionar local adecuado, muebles y materiales de oficina (exceptuados el equipo y materiales que deberán suministrar las Organizaciones), para la Oficina de Coordinación del CIB y asumir su mantenimiento.
+2. También correrán por cuenta del Gobierno:
+(a) El valor de las comunicaciones postales, telegráficas y telefónicas dentro del país relacionadas con asuntos sociales del CIB.
+(b) El valor del transporte dentro del país del personal de las Organizaciones que viaje por razón del servicio a pedido de cualquiera de los organismos chilenos que participen en el CIB.
+(c) El costo del tratamiento médico y hospitalización del personal de las Organizaciones (exceptuando el personal contratado localmente) y de sus dependientes inmediatos que los acompañen, siempre que estas personas tuvieren estos servicios gratuitos en el país de su procedencia.
+3. Habiéndose adherido Chile a la Convención sobre Prerrogativas e Inmunidades de las Naciones Unidas con fecha 15 de Octubre de 1948 y a la Convención sobre Prerrogativas e Inmunidades de los Organismos Especializados con fecha 21 de Septiembre de 1951, el Gobierno extenderá a las Organizaciones, a su personal, fondos, bienes y haberes las disposiciones pertinentes de esas Convenciones. El personal de las Organizaciones, incluyendo los expertos contratados por ellas como miembros de su personal con el propósito de ejecutar los objetivos de este acuerdo, serán considerados como funcionarios dentro de los términos de dichas Convenciones.
+4. El Gobierno deberá tomar todas las medidas necesarias para asegurar el progreso de los proyectos del CIB y la máxima utilización posible de sus resultados, así como para la continuación de dicho progreso y utilización después de terminado el periodo de asistencia técnica proporcionada por las Organizaciones.
