@@ -1,1 +1,0 @@
-Apruébase el adjunto Acuerdo Fitosanitario chileno ecuatoriano suscrito en Guayaquil, el 9 de Enero del presente año y, en consecuencia, se tomarán las medidas necesarias para poner en vigencia las conclusiones del referido acuerdo.
