@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Regional, publíquese en Diario Oficial de la República, transcríbase a las reparticiones municipales, archívese.- Fernando Correa Guzmán, Alcalde.- Claudio Zuloaga Gómez, Secretario Municipal.
