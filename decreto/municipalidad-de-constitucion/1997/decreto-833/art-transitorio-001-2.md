@@ -1,0 +1,1 @@
+Artículo 1º A: No regirá lo dispuesto en el artículo 16º letras b) y c), toda vez que las fechas de vencimiento de las indicadas cuatro cuotas corresponden a los meses de Junio (primera y segunda), septiembre y noviembre.
