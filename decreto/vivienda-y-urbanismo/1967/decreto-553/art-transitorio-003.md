@@ -1,0 +1,2 @@
+Artículo 3.o- La Corporación de Servicios Habitacionales llamará preferentemente a los actuales postulantes a sitios y viviendas indicados en el artículo precedente a incorporarse en los planes de ahorro previstos en este Reglamento, sirviéndoles para enterar el ahorro mínimo o parte de él, las cuotas de ahorro acumuladas hasta la fecha de su respectiva incorporación.
+Atendidas las circunstancias de que hay urgencia en que el presente decreto entre vigencia a la mayor brevedad, la Contraloría General de la República tomará razón de él en el término de 5 días.
