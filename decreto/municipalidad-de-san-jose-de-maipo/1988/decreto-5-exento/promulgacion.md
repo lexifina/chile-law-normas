@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial, transcrílbase a las reparticiones municipales y archívese.- Adriana Gaete de Vial, Alcaldesa.- Orlando Hasbún Tarud, Secretario Municipal Abogado.
