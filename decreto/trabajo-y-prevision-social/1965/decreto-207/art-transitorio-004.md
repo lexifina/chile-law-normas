@@ -1,0 +1,1 @@
+Artículo 4.o- Los imponentes que se incorporen al régimen de la Caja en virtud de la ley número 15.722 podrán acogerse, dentro del plazo de un año, contado desde la fecha de su vigencia, a los beneficios de la ley N.o 10.986 y sus modificaciones posteriores.
