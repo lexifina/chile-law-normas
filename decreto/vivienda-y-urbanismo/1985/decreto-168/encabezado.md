@@ -1,0 +1,5 @@
+MODIFICA PLAN REGULADOR COMUNAL DE ANTOFAGASTA EN CONFORMIDAD SECCIONAL AV. ANGAMOS - RUINAS DE HUANCHACA Y DESAFECTA BIEN NACIONAL DE USO PUBLICO
+Santiago, 30 de Septiembre de 1985.- Hoy se decretó lo que sigue:
+Núm. 168.- Visto: Lo dispuesto en los artículos 2° y 9° de la ley No. 18.391 y 12° letra i) del DL No.
+1.305 de 1976: los artículos 5° y 65° del DL No. 1.939 de 1977; los artículos 44°, 45°, 46° y 61° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio No. 087/85, de 28 de Febrero de 1985, de la I. Municipalidad de Antofagasta; el Ordinario No. 0740, de 06 de Junio de 1985, del Sr. Intendente II Región; el Ordinario No. 356/85, de 07 de Agosto de 1985, de la Secretaria Ministerial de Vivienda y Urbanismo II Región de Antofagasta; el Ordinario No. 303, de 04 de Septiembre de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
