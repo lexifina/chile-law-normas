@@ -1,0 +1,3 @@
+1. Establécese por el plazo de un año, un valor aduanero mínimo de US$ 2,95 por K.N. en la importación de las telas de osnaburgo que se clasifican en la subposición arancelaria 5208.1200 y los sacos de osnaburgo de tejido plano que se clasifican en la subposición arancelaria 6305.2000.
+Este valor aduanero mínimo se utilizará cuando sea superior a la base imponible que resulte de la aplicación de las reglas generales, partiendo del valor de transacción.
+2. Establécese por el plazo de un año, una sobretasa arancelaria de 8% sobre el valor aduanero en la importación de los productos mencionados en el No. 1 de este decreto.
