@@ -1,0 +1,1 @@
+1. Derógase el D.S. Nº 160, de 1995, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento para el Servicio de Bienestar del Personal de la Universidad Metropolitana de Ciencias de la Educación.
