@@ -1,0 +1,9 @@
+CREA COMISION NACIONAL PREPARATORIA DE CELEBRACION DE 50° ANIVERSARIO DE LA ORGANIZACION DE LAS NACIONES UNIDAS
+Núm. 406.- Santiago, 5 de Abril de 1994.- Vistos: Los Artículos 24 y 32 N° 8 de la Constitución Política del Estado; el DFL N° 161 del año 1978, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 31 de marzo de 1978, y la Carta de la Organización de las Naciones Unidas, suscrita en San Francisco, el 26 de junio de 1945.
+Considerando:
+Que nuestro país forma parte de la Organización de las Naciones Unidas y como miembro fundador adhiere plenamente a sus propósitos y objetivos;
+Que la Carta de las Naciones Unidas fue firmada en San Francisco el 26 de junio de 1945 y entró en vigor el 24 de octubre de ese mismo año, fecha a partir de la cual se ha venido celebrando el Día de las Naciones Unidas;
+Que en el año 1995 se celebra el Quincuagésimo Aniversario del establecimiento de la Organización de las Naciones Unidas, lo que constituye una fecha histórica para la misma;
+Que la Organización de las Naciones Unidas, en la 76a sesión plenaria de su Cuadragésimo Sexto Período de Sesiones, celebrada el 17 de diciembre de 1991, decidió incluir en su programa el tema "Celebración del Cincuentenario de las Naciones Unidas en 1995";
+Que el Gobierno de Chile respaldó la Resolución 46/472, adoptada en la 84a sesión plenaria de la Asamblea General de la Organización de las Naciones Unidas, celebrada el 13 de abril de 1992, mediante la cual se decidió establecer un Comité Preparatorio para dicha ocasión, así como el Informe A/47/48, de 3 de diciembre de 1992, del Comité Preparatorio del Cincuentenario de las Naciones Unidas, a través del cual se señaló que la creación de comités nacionales entre los Estados Miembros contribuiría al logro de los objetivos del Aniversario.
+Decreto:
