@@ -1,0 +1,1 @@
+Artículo 29º: Las rendiciones de cuenta deben presentarse a más tardar el 15 de diciembre de cada año, salvo aquellas subvenciones otorgadas en el mes de diciembre, cuyas rendiciones podrán entregarse hasta el último día hábil de ese mes.

@@ -1,0 +1,1 @@
+Artículo 11º: En el evento que una institución no actualizare de oficio la información contenida en el registro, o a requerimiento de la Secretaría Comunal de Planificación, quedará inhabilitada para recibir transferencias.

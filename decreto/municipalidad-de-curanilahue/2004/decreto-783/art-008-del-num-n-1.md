@@ -1,0 +1,2 @@
+Artículo 8º: La entidad receptora que no se encuentre debidamente inscrita en el registro y que reciba fondos municipales, deberá restituir los valores percibidos reajustados conforme a la variación que haya experimentado el IPC, en el lapso que medie entre la recepción de los mismos y aquella en que se efectúe la devolución, más el interés máximo convencional.
+Sin perjuicio de lo anterior, se aplicará a los funcionarios que otorgaren los recursos indebidamente, la sanción que corresponda de acuerdo a la ley 18.883 "Estatuto Administrativo para Funcionarios Municipales".
