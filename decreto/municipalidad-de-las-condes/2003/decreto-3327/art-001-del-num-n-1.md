@@ -1,0 +1,1 @@
+Artículo 1: Establécese en la Municipalidad de Las Condes, de acuerdo a lo señalado en la ley Nº 19.862 publicada en el Diario Oficial con fecha 8 de febrero de 2003, el Registro Público de Personas Jurídicas Receptoras de Fondos Públicos y el Registro Público de Donaciones con Franquicias Tributarias, ambos a cargo de la Secretaría Municipal.
