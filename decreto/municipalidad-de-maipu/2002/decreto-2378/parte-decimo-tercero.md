@@ -1,0 +1,1 @@
+Artículo décimo tercero.- En el caso de las calles o pasajes que a la fecha de entrada en vigencia de esta ordenanza, se encuentren cerrados, se otorgará a sus residentes un plazo de un año que se contará a partir de la entrada en vigencia del presente texto normativo, para que obtengan el correspondiente permiso de acuerdo a las disposiciones contenidas en este documento.
