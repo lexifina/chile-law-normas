@@ -1,0 +1,2 @@
+1.o.- Concédese personalidad jurídica a la corporación denominada "Asociación de Padres de Familia y Apoderados del Instituto Santa María", con domicilio en Santiago.
+2.o.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas treinta y uno de Agosto de mil novecientos sesenta y cuatro y cinco de Abril de mil novecientos sesenta y cinco, otorgadas ante el notario de Santiago, don Enrique Morgan Torres.
