@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Alex Figueroa Muñoz, Ministro de Salud.- Juan Villarzú Rohde, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud., Juan Lobos Díaz, Subsecretario de Obras Públicas Subrogante.

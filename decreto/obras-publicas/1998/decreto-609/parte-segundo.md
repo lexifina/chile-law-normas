@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el decreto supremo Nº 1.065 de 12 de diciembre de 1996 de Obras Públicas que declara Norma Oficial de la República de Chile la NCh2280: Residuos Industriales Líquidos-Descarga a servicios públicos de recolección de aguas servidas, a contar de la entrada en vigencia de la norma de emisión establecida en el artículo anterior.
