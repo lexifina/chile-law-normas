@@ -1,0 +1,6 @@
+APRUEBA CANCELACION DE SUCURSAL DEL BANCO DO ESTADO DE SAO PAULO S.A. EN CHILE
+Núm. 49.- Santiago, 30 de mayo de 2001.- Vistos:
+1. La solicitud presentada por el Agente de la Sucursal en Chile del Banco do Estado de Sao Paulo S.A. y la escritura pública de 29 de mayo de 2001, otorgada en la Notaría de Santiago de don Enrique Morgan Torres, en que manifiesta que viene en cancelar la referida sucursal y poner término a sus operaciones en Chile.
+2. Que la referida sucursal ha efectuado un programa de cesión de sus activos y de pago de sus pasivos.
+Y lo dispuesto en el artículo 32, inciso cuarto, de la Ley General de Bancos,
+R e s u e l v o:
