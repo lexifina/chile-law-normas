@@ -1,0 +1,1 @@
+Art. 92. Los casos de imprevisión, como los que demuestren incompetencia profesional en los capitanes y principalmente, los relacionados con el artículo anterior, serán puestos en conocimiento de la Dirección del Litoral y de Marina Mercante para la sanción que corresponda y anotación en la hoja de servicios del capitán culpable.

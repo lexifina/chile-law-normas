@@ -1,0 +1,1 @@
+Art. 38. El buque que llegue a un puerto durante la noche y que no alcance a ser recibido por el capitán a puerto deberá fondearse, por lo menos, a la distancia que prescribe el art. anterior. Si sobreviene mal tiempo y causarse averías a otros buques por estar mal fondeado, su capitán será responsable de ellas.

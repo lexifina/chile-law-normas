@@ -1,0 +1,1 @@
+Art. 137. El capitán de un buque que se dejara abordar antes de que el buque sea puesto en "libre plática" y no diere parte inmediatamente al capitán de puerto, diciendo el número y señales de la embarcación y de sus tripulantes, será multado de acuerdo con la gravedad del caso.

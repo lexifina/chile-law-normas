@@ -1,0 +1,1 @@
+Art. 97. Todo animal debe mantenerse en su corral debidamente amarrado de la cabeza o el pescuezo, de manera que no sufra y pueda permanecer en posición de babor a estribor para evitar el mal trato que le pueda ocasionar el balance en ese sentido.

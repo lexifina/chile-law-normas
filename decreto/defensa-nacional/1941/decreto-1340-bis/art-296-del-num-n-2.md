@@ -1,0 +1,1 @@
+Art. 296. A la puesta del sol, todas las embarcaciones del tránsito interior del puerto deberán tomar el fondeadero que les haya sido designado por la Capitanía de Puerto. Las embarcaciones destinadas al servicio de las lanchas de carga podrán permanecer hasta que éstas regresen al fondeadero.

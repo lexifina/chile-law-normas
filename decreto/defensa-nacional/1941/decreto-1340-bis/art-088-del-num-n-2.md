@@ -1,0 +1,1 @@
+Art. 88. Las reclamaciones contra lo dispuesto por el capitán de puerto, ya sea tratándose de perjuicios al Estado o a particulares, no podrán suspender los efectos del pago de dicha indemnización, que sólo se devolverá por orden o sentencia de la Justicia Ordinaria.

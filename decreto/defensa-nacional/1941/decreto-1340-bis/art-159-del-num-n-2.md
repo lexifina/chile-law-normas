@@ -1,0 +1,1 @@
+Art. 159. Estos sumarios se harán en original y dos copias, dejando una de ellas para el archivo de la respectiva Capitanía de Puerto y la otra copia y el original se remitirán a la Dirección del Litoral y de Marina Mercante.

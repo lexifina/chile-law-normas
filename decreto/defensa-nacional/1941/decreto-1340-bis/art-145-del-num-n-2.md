@@ -1,0 +1,1 @@
+Art. 145. Se prohibe estrictamente disparar armas de fuego; arrojar explosivos al mar y cazar en los puertos del litoral. En los puertos salitreros se prohibe, además quemar fuegos artificiales y disparar voladores, aun en día de celebraciones públicas.

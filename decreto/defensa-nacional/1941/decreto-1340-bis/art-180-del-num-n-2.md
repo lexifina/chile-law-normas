@@ -1,0 +1,1 @@
+Art. 180. La Capitanía de Puerto tomará nota de los barcos extranjeros que se asocien a nuestras manifestaciones y enviará a cada uno de ellos, a su ayudante con la misión de agradecer a su nombre, su gentil comportamiento.

@@ -1,0 +1,1 @@
+Art. 35. Si sobre el ancla o cadenas de un buque debidamente fondeado echare otro su ancla o cadena, el capitán de este deberá inmediatamente o tan pronto como sea avisado de ello, hacer levantar y aclarar dicha ancla o cadena.

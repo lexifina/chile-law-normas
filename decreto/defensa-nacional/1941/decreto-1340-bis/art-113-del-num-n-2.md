@@ -1,0 +1,1 @@
+Art. 113. El capitán de puerto tomará declaración juramentada a los testigos y demás personas que creyere conveniente y una vez que se haya formado conciencia de lo ocurrido, expedirá el certificado correspondiente.
