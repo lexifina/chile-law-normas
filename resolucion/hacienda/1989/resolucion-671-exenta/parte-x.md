@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia a la Soc. Yanulaque y Cía. Ltda., con domicilio comercial en calle 21 de Mayo esq. Colón, de la ciudad de Arica, I Región.
