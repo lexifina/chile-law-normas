@@ -1,0 +1,1 @@
+Anótese y comuníquese el presente decreto a las Direcciones y los Departamentos Municipales que correspondan. Cumplido y hecho, archívese.- Sergio Puyol Carreño, Alcalde.- Sonia Pérez Sepúlveda, Secretario Municipal.
