@@ -1,0 +1,6 @@
+1.° Luego que se reconquiste Talca, se levantará en medio de la Plaza Mayor de aquella Ciudad una pirámide con esta inscripcion: La Patria agradecida al héroe de Talca, Spano.
+2.° Se grabará tambien su nombre en la Pirámide de la Fama con la distincion de que sea inscrito con letras de oro.
+3.° En todos los Cabildos del Estado se rejistrará este decreto.
+4.° Luego que se concluya la guerra, el Estado hará, donacion a su apreciable familia de un fundo cuyos productos sean suficientes para que se sostenga: i en el entre tanto, se asignará a su viuda una pension de cien pesos mensuales.
+5.° Se celebrarán en esta Capital a costa del Estado exequias fúnebres por su alma con asistencia mia i de todos los Cuerpos Públicos, i con la mayor pompa i solemnidad.
+Tal es el premio que la Patria dispensará a los virtuosos ciudadanos que siguiendo los pasos de este benemérito oficial, no dejen, a los tiranos esperanzas de subyugar el Pais que ha proclamado su libertad, i que tiene hijos esforzados que morirán ántes de ver ultrajados sus derechos: i la gratitud Pública será mayor con la preciosa porcion de Europeos que contrarios a la opinion jeneral de sus feroces paisanos, miran como su Patria el suelo que les ha distinguido i colocado en un grado de fortuna que jamas pudieron esperar.-
