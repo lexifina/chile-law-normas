@@ -1,0 +1,7 @@
+1.- Exprópiese en razón de utilidad pública con el objeto de dotar a la ciudad del equipamiento urbano necesario para su mejor funcionamiento mediante expropiación pactada y de acuerdo a los usos de suelo establecida en el Plano Regulador, una superficie de terreno de 2.028,73 M2 perteneciente a la empresa de los Ferrocarriles del Estado que forma parte del inmueble de mayor cabida inscrito a su nombre a fs. 451 No. 521 del año 1963 del registro de propiedades del Conservador de Bienes Raíces de Quillota.
+2.- La superficie expropiada se individualiza como Lote No. 7 en el plano de expropiación confeccionado por la Dirección de Obras Municipales con fecha Junio de 1986.
+3.- Los deslindes especiales del Lote No. 7 son:
+Norte: En 38,36 mts, con calle Estrella de Chile Sur: En 36,97 mts. con Lote No. 6 Oriente: En 49,75 mts. con parte del Lote No. 3 Poniente: En 60,00 mts. con calle Arturo Prat Superficie total: 2.028,73 M2
+4.- El valor de la superficie total expropiada individualizada en el punto anterior es de $ 1.014.365.-
+(Un millón catorce mil trescientos sesenta y cinco pesos), cantidad fijada de común acuerdo con la Empresa de los Ferrocarriles del Estado que será pagada al contado a la firma de la escritura del convenio expropiatorio.
+5.- Impútese el gasto de esta expropiación a los ítems correspondientes del presupuesto municipal en vigencia e inscríbase el predio respectivo a nombre de la I. Municipalidad de Quintero, Escuela No. D-199 para "Gimnasio Escolar techado" y otras actividades deportivas comunales.
