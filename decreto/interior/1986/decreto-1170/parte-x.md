@@ -1,0 +1,1 @@
+Rectifíquese el Decreto Supremo de Interior Nº 238, de 1984, publicado en el Diario Oficial de fecha 16 de Abril de 1984, en el sentido que el Club Deportivo "Cocauque" pertenece a la Comuna de Quellón y no a la que en dicho Decreto se señala.
