@@ -1,0 +1,1 @@
+Artículo primero.- El nombramiento de miembros de las Juntas Receptoras que han de funcionar en la próxima eleccion de Municipalidades de Santiago se hará entre los electores del territorio municipal sin sujecion a los requisitos exijidos por los artículos 48, 49, 50 i 51 de la lei de Elecciones.
