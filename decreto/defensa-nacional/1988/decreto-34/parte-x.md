@@ -1,0 +1,6 @@
+1.- Fíjase para regir en el Primer Semestre de 1988 las mismas tasas de Derechos a las solicitudes y diligencias relacionadas con la Ley No. 17.798 sobre Control de Armas y Explosivos y Productos Químicos que fueron establecidas por el DS SSG. Depto. IV/2 No. 70 de 28 de Julio de 1987 para regir en el Segundo Semestre de 1987.
+2.- Fíjase para el Primer Semestre de 1988 las mismas tasas de Derechos a las solicitudes y actuaciones relacionadas con el Decreto Ley No. 2.306, de 1978, que fueron establecidas por el DS SSG. Depto. IV/2 No. 71 de 28 de Julio de 1987.
+3.- Fíjase para el año 1988 las mismas tarifas para los permisos y diligencias relacionadas con la Ley No. 18.356 que dispone el Control de las Artes Marciales que fueron establecidas por DS SSG. Depto. IV/2 No. 5 de 10 de Enero de 1986, rebajándose el Item que se indica cuyo valor será el siguiente:
+Item Permiso Tasa
+01 Permiso para el alumno de Artes Marciales $ 500
+4.- Las tasas de los Derechos y tarifas indicadas preeedentemente, regirán desde la publicación del presente Decreto Supremo en el Diario Oficial. Su vigencia expirará con la publicación del Decreto Supremo que las reemplace correspondientes al período siguiente.
