@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Víctor Henríquez Garat, Alcalde.- Omer Viñales Sorich, secretario municipal. Lo que comunico a Ud. para su conocimiento y fines correspondientes.- Saluda a usted.- Secretario
