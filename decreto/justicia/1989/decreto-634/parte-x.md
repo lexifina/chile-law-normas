@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Unión de Ornitólogos de Chile", la que podrá usar la sigla "UNORCH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de agosto de 1988 y 2 de febrero de 1989, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash y don Roberto Bennett Urzúa, suplente del anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
