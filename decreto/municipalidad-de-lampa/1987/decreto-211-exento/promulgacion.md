@@ -1,2 +1,0 @@
-Anótese, comuníquese y transcríbase el presente Decreto a los Departamentos Municipales, Tesorería Municipal, Juzgado de Policía Local; publíquese en el Diario Oficial los primeros días del mes de Enero de 1988, hecho archívese.- Mario José Aguilera Valenzuela, Alcalde de Lampa.- Carmen Leiva Acuña, Secretaría Municipal.
-Lo que transcribo a Ud. para su conocimiento y fines pertinentes.- Saluda atentamente a Ud.- Carmen Leiva Acuña, Secretaría Municipal.
