@@ -1,1 +1,0 @@
-Por resolución Nº 905, de 9 de mayo de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 96104098, presentada por RAMON ARTURO QUINTUY HUENTEN, para un centro de cultivo ubicado en Canal Quihua, X Región.
