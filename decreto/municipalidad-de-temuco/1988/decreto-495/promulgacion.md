@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, transcríbase a Intendencia IX Región, Gobernación Provincial de Cautín, Juzgados de Policía Local, Carabineros de Chile, Secretaría Municipal, Departamentos Municipales y archívese.- José García Ruminot, Alcalde.- Guillermo Caballero Pineda, Secretario Municipal.
