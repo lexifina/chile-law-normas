@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese, fíjese cartel para conocimiento de los usuarios y público en general, archívese.- Mario Palominos Maldonado. Alcalde.- Juan Martínez Lira. Secretario Municipal.
