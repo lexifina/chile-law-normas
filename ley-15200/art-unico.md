@@ -1,0 +1,3 @@
+"Artículo único. Agréganse al artículo único de la ley 15.182, los siguientes incisos:
+"Los inquilinos, medieros y trabajadores agrícolas que acrediten haber laborado, durante cinco años, como mínimo, en los predios afectados por las expropiaciones a que se refiere el inciso 1° de este artículo, tendrán preferencia absoluta para ser reubicados por la Corporación de Reforma Agraria.
+Además, los propietarios y mejoreros mencionados podrán usar gratuitamente los bienes que les fueron expropiados y las aguas con que se cultivan, mientras, a juicio de la Dirección de Riego, dicho uso no entorpezca la construcción o explotación de la obra".
