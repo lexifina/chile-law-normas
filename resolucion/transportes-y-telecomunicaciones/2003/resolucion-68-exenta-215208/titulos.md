@@ -1,0 +1,1 @@
+1º Modifícase, a contar desde esta fecha, la resolución exenta Nº 102, de fecha 26 de septiembre del año 2000, de la Empresa de Correos de Chile que creó y reglamentó el servicio postal Encaminamiento Internacional de Correspondencia, como a continuación se indica:
