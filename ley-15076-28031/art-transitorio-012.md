@@ -1,0 +1,1 @@
+Artículo 12º.- Declárase que el desempeño de Profesionales Funcionarios del Servicio Nacional de Salud en el Hospital Sala-Cuna de Viña del Mar, debe entenderse como efectuado en el establecimiento para el cual se decretó su designación.
