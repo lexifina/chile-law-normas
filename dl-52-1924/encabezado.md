@@ -1,0 +1,2 @@
+Núm. 52. - Santiago, 20 de octubre de 1924.- Vistos estos antecedentes, y teniendo presente que el ítem 170 de la Lei de Presupuestos correspondiente al Ministerio de Relaciones Esteriores, no consulta los fondos suficientes para atender el servicio cablegráfico de este Departamento, durante el año en curso, servicio que las exijencias del momento actual ha debido incrementar, La Junta de Gobierno ha acordado y dicta el siguiente
+DECRETO-LEI:
