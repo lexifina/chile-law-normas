@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Juan Irarrázaval Covarrubias, como Director de Libre Elección de S.E. el Presidente de la República, en la Empresa Nacional de Minería, nombramiento que fue designado por decreto supremo Nº 89, de 1997 del Ministerio de Minería.
