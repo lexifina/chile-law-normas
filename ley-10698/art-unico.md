@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para todos los efectos legales, en la hoja de servicios de doña Emma Arellano Campos, actual funcionaria del Juzgado de San Fernando, el tiempo transcurrido entre el 1.o de Junio de 1935 hasta el 16 de Julio de 1939, época en que se desempeñó como oficial agregado del Juzgado de Letras de San Javier de Loncomilla.
