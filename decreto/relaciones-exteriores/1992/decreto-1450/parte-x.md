@@ -1,0 +1,2 @@
+1. Apruébanse las Medidas de Conservación adoptadas por la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos, N°s 44/XI; 45/XI; 46/XI, 47/XI; 48/XI; 49/XI; 50/XI; 51/XI; 52/XI; 53/XI; 54/XI; 55/XI; 56/XI; 57/XI; 58/XI; 59/XI; 60/XI, 61/XI, 62/XI y 29/XI.
+2. El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Medidas de Conservación a que se refiere el número 1 del presente Decreto.
