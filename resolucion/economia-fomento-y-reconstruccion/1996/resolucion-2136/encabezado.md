@@ -1,4 +1,0 @@
-MODIFICA NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA DESARROLLAR ACTIVIDADES PESQUERAS EN LA UNIDAD DE PESQUERIA DE CONGRIO DORADO DEL ARTICULO 1º LETRA I) DEL DECRETO NUMERO 354, DE 1993
-(Resolución)
-Núm. 2.136.- Valparaíso, 23 de diciembre de 1996.- Visto: Lo solicitado por Pesquera Friosur S.A.; lo informado por la División de Desarrollo Pesquero de esta Subsecretaría en Memorando Nº 281 de 14 de agosto y Nº 306, de 26 de agosto de 1996; lo dispuesto en el D.F.L. Nº 5, de 1983; el D.S. Nº 354, de 1993, del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Resolución Nº 1.191, de 1996, de esta Subsecretaría.
-R e s u e l v o:
