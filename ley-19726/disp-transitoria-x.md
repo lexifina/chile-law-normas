@@ -1,0 +1,1 @@
+Artículo Transitorio.- La agrupación de comunas establecida en el artículo 2º de esta ley, así como todos los efectos legales, administrativos y presupuestarios que se deriven de la administración conjunta, entrarán en vigencia el 1 de enero del año siguiente al de publicación de la presente ley.".
