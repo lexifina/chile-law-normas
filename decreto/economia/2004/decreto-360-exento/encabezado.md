@@ -1,0 +1,8 @@
+ESTABLECE CUOTA GLOBAL ANUAL DE CAPTURA PARA EL RECURSO GAMBA EN AREA QUE INDICA, AÑO 2004
+Núm. 360 exento.- Santiago, 11 de mayo de 2004.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 17, de fecha 23 de abril de 2004; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política del Estado; el D.F.L. Nº 5 de 1983; la Ley General de Pesca Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 19.713; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520, de 1996, de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la I y II Regiones, III y IV Regiones, V a IX Regiones e Islas Oceánicas y X y XI Regiones.
+Considerando:
+Que la información disponible respecto a los niveles de abundancia del stock y los niveles de desembarque del recurso Gamba Haliporoides diomedeae, observados durante los últimos años, dejan en manifiesto la urgente necesidad de implementar medidas de regulación para la pesquería.
+Que conforme lo anterior, la División de Administración Pesquera de la Subsecretaría de Pesca ha recomendado fijar una cuota global anual de captura para el mencionado recurso en el área marítima comprendida entre la I y la X Regiones.
+Que el artículo 3º letra c) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para fijar cuotas globales anuales de captura por especie en un área determinada.
+Que se ha comunicado previamente esta medida de administración a los Consejos Zonales de Pesca correspondientes.
+Decreto:
