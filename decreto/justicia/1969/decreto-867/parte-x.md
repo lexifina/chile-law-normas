@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "SOCIEDAD DE VERANEANTES DE CAMPING DE LLO-LLEO", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas veintiuno de Octubre de mil novecientos sesenta y ocho y veintiséis de Marzo de mil novecientos sesenta y nueve, otorgadas ante el Notario de Santiago don Eliseo Peña Abos-Padilla.
