@@ -1,0 +1,1 @@
+Artículo Octavo: Volverán al dominio del Cementerio aquellos terrenos o cuyos título daten por más de 30 años y se encuentren abandonados, en los cuales no registra ninguna sepultación, y que no presenten ningún tipo de construcción.
