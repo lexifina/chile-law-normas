@@ -1,0 +1,1 @@
+Artículo 1.o Los cargos consultados en la presente ley seguirán siendo desempeñados por los funcionarios en actual servicio y éstos podrán optar a los puestos superiores aunque no reunan los requisitos exigidos por esta ley.
