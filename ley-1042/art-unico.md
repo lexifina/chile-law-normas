@@ -1,0 +1,1 @@
+Artículo único. Concédese a la Iglesia Evanjélica Alemana de Valparaiso el permiso requerido por el artículo 556 del Código Civil para que pueda conservar, hasta por treinta años, la posesion de un bien raiz que posee en el cerro de la Concepcion de dicha ciudad.
