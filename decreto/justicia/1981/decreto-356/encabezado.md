@@ -1,0 +1,7 @@
+DECLARA DISUELTA Y CANCELA PERSONALIDAD JURIDICA A LA ENTIDAD QUE INDICA
+Santiago, 19 de Marzo de 1981.- Hoy se decretó lo que sigue:
+Núm. 356.- Visto: estos antecedentes, lo dispuesto en los artículos 545 y siguientes del Título XXXIII del Libro I del Código Civil, en el artículo 25 del decreto supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, lo informado por el Intendente de la Región Metropolitana y por el Consejo de Defensa del Estado, y
+Considerando:
+1°.- Que la corporación denominada "Confederación Nacional de Empleados Particulares de Chile, CEPCH", con personalidad jurídica concedida por decreto supremo N° 716, de Justicia, de 9 de Mayo de 1972, y domicilio en la provincia de Santiago, Región Metropolitana de Santiago, no ha dado cumplimiento a la obligación de presentar al Ministerio de Justicia semestralmente, en los meses de Junio y Diciembre de cada año, un balance de sus ingresos y egresos y une memoria explicativa de sus actividades, de acuerdo a lo previsto por el artículo 3° del decreto ley N° 1.183, de 1975, modificado por el decreto ley N° 1.382, de 1976, y
+2°- Que el articulo 4° del mencionado decreto ley N° 1.183 establece que comprobado por el Ministerio de Justicia el incumplimiento de las normas de ese decreto ley, se procederá a la inmediata cancelación de la personalidad jurídica de la institución infractora.
+Decreto:
