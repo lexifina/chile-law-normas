@@ -1,0 +1,1 @@
+Segundo.- La corta de vegetación arbactiva o arbórea solo podrá realizarse previa autorización del Servicio Agrícola y Ganadero. En consecuencia, aquellos propietarios, arrendatarios, concesionarios o usuarios de terrenos ubicados en dichas fajas deberán ceñirse estrictamente a las normas que dicho Servicio impusiere.
