@@ -512,3 +512,4 @@ Antártico Chileno)
 21.Nuevo Puerto de Permanente Paso de personas y todo tipo
 Bahía Catalina de operaciones aduaneras.
 22.Isla Hornos Temporal Paso de personas''.
+23.Paso Monte Dinero Permanente Paso de personas y 52°20'S operaciones de 68°25'W importación de graneles gaseosos
