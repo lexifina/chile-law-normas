@@ -1,0 +1,2 @@
+Artículo transitorio: La modificación al D.S. Nº 40 (V. y U.), de 2004, dispuesta por el presente decreto, regirá a partir de la fecha de su publicación en el Diario Oficial, pudiendo aplicarse al llamado efectuado por resolución exenta Nº 811, de Vivienda y Urbanismo, de fecha 19 de marzo de 2004, publicada en el Diario Oficial de 20 de marzo de 2004, por resultar más favorable para los postulantes a ese llamado.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
