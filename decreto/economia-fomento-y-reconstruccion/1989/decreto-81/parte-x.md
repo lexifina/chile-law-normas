@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 17 de Octubre de 1988, la renuncia voluntaria presentada por D. Rodrigo Zavala Illanes (RUT. Nº 3.535.285-6), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción - Subrogante en la Xa. Región, del país, dispuesto por Decreto Nº 292 de 1986, de Economía.
