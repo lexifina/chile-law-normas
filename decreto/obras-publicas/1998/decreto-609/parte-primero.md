@@ -1,8 +1,7 @@
 Artículo primero: Establécese la siguiente norma de emisión para la regulación de contaminantes asociados a las descargas de residuos industriales líquidos a sistemas de alcantarillado, cuyo texto es el siguiente:
 1. Objetivos de Protección Ambiental y Resultados Esperados
 1.1 La presente norma de emisión tiene por objetivo mejorar la calidad ambiental de las aguas servidas crudas que los servicios públicos de disposición de éstas, vierten a los cuerpos de agua terrestres o marítimos mediante el control de los contaminantes líquidos de origen industrial, que se descargan en los alcantarillados. Con lo anterior se logra que los servicios públicos de disposición de aguas servidas dispongan aguas residuales con un bajo nivel de contaminación, protegiendo así los cuerpos de agua receptores. Corresponderá a la norma que regula las descargas de residuos líquidos a las aguas superficiales determinar la calidad del efluente del servicio público de disposición de aguas servidas.
-1.2 Asimismo la presente norma está orientada a proteger y preservar los servicios públicos de recolección y disposición de aguas servidas mediante el control de las descargas de residuos industriales líquidos, que puedan producir interferencias con los sistemas de tratamiento de aguas servidas, o dar lugar a la corrosión, incrustación, u obstrucción de las redes de alcantarillado o a la formación de gases tóxicos o explosivos en las mismas, u otros fenómenos similares.
-Esta norma, al proteger los sistemas de recolección de aguas servidas, evita que los contaminantes transportados por éstos puedan eventualmente ser liberados sin tratamiento, al medio ambiente urbano (calles, suelo, aire entre otros), por efecto de roturas u obstrucciones del sistema, pudiendo afectar la calidad de éste, y la salud de las personas.
+1.2 Asimismo la presente norma está orientada a proteger y preservar los servicios públicos de recolección y disposición de aguas servidas mediante el control de las descargas de residuos industriales líquidos, que puedan producir interferencias con los sistemas de tratamiento de aguas servidas, o dar lugar a la corrosión, incrustación, u obstrucción de las redes de alcantarillado o a la formación de gases tóxicos o explosivos en las mismas, u otros fenómenos similares. Esta norma, al proteger los sistemas de recolección de aguas servidas, evita que los contaminantes transportados por éstos puedan eventualmente ser liberados sin tratamiento, al medio ambiente urbano (calles, suelo, aire entre otros), por efecto de roturas u obstrucciones del sistema, pudiendo afectar la calidad de éste, y la salud de las personas.
 2. Disposiciones Generales
 2.1 La presente norma de emisión establece la cantidad máxima de contaminante permitida para los residuos industriales líquidos, descargados por los establecimientos industriales en los servicios públicos de recolección de aguas servidas de tipo separado o unitario.
 2.2 La norma de emisión se aplicará en todo el territorio nacional.
@@ -17,22 +16,17 @@ La masa o volumen de un parámetro corresponde a la suma de las masas o volúmen
 .
 en que:
 ____
-DBO5 = promedio ponderado de las descargas de DBO5
-(g/L), calculado de acuerdo a 3.11;
-VDDi = volumen de descarga diario en un día de
-autocontrol (L/día).
+DBO5 = promedio ponderado de las descargas de DBO5 (g/L), calculado de acuerdo a 3.11;
+VDDi = volumen de descarga diario en un día de autocontrol (L/día).
 3.3 Carga mensual de DBO5 (g/mes), CM: suma de las cargas diarias de DBO5 (g/día), CD, dividido por el número de días de control, multiplicado por el número de días en que efectivamente hubo de descargas de residuos industriales líquidos (día/mes).
 .
 en que:
-CDi = carga diaria de DBO5 de cada día de control
-(g/día);
-M = número de días de control en el mes, obtenidos en
-6.3.1 inciso i).
-ND = número de días del mes en que efectivamente hubo
-descargas del residuo industrial líquido.
+CDi = carga diaria de DBO5 de cada día de control (g/día);
+M = número de días de control en el mes, obtenidos en 6.3.1 inciso i).
+ND = número de días del mes en que efectivamente hubo descargas del residuo industrial líquido.
 3.4 CIIU: Clasificación Industrial Uniforme de Todas las Actividades Económicas, Informes Estadísticos, Serie M Nº 4, Rev.2 (Publicación de las Naciones Unidas), Nueva York, 1969, o su equivalente.
 3.5 DBO5: Demanda bioquímica de oxígeno a los 5 días y a 20 °C.
-3.6 Establecimiento Industrial: Aquel en el que se realiza una actividad económica donde se produce una transformación de la materia prima o materiales empleados, dando origen a nuevos productos, o bien en que sus operaciones de fraccionamiento, manipulación o limpieza, no produce ningún tipo de transformación en su esencia. Este concepto comprende a industrias, talleres artesanales y pequeñas industrias que descargan efluentes con una carga contaminante media diaria, medida antes de toda forma de tratamiento, superior al equivalente a:
+3.6 Establecimiento Industrial: Aquel en el que se realiza una actividad económica donde se produce una transformación de la materia prima o materiales empleados, dando origen a nuevos productos, o bien en que sus operaciones de fraccionamiento, manipulación o limpieza, no produce ningún tipo de transformación en su esencia. Este concepto comprende industrias, talleres artesanales y pequeñas industrias que descargan afluentes con una carga contaminante media diaria, medida en condiciones de máxima generación de carga contaminante y antes de toda forma de tratamiento, superior al equivalente a:
 a) Si el establecimiento industrial descarga sus Riles a una red de alcantarillado, la cual corresponde a un servicio sanitario con población abastecida inferior o igual a 100.000 habitantes, deberá someterse al cumplimiento de esta norma si sus descargas de residuos industriales líquidos tienen una carga media diaria superior al equivalente a las aguas servidas de una población de 100 personas (*), en uno o más de los parámetros señalados en la tabla Nº 1:
 Tabla Nº 1: Caracterización de aguas servidas domésticas
 correspondientes a 100 habitantes.
@@ -61,8 +55,7 @@ Sulfatos (disueltos) 300 (mg/L) 4.800 (g/día)
 Sulfuro 3 (mg/L) 48 (g/día)
 Temperatura 20°C 20°C (**)
 Zinc 1 (mg/L) 16 (g/día)
-(*) Se considera una dotación de agua potable de 200 L/hab/día y un coeficiente de recuperación de 0,8.
-(**) Expresados en valor absoluto y no en términos de carga.
+(*) Se considera una dotación de agua potable de 200 L/hab/día y un coeficiente de recuperación de 0,8. (**) Expresados en valor absoluto y no en términos de carga.
 b) Si el establecimiento descarga sus Riles a una red de alcantarillado, la cual corresponde a un servicio sanitario con población abastecida superior a 100.000 habitantes, entonces deberá someterse al cumplimiento de esta norma si sus descargas de residuos industriales líquidos tienen una carga media diaria superior al equivalente a las aguas servidas de una población de 200 personas (*) para los parámetros orgánicos (DBO5, fósforo, nitrógeno amoniacal y sólidos suspendidos) y una población de 100 personas para el resto de los parámetros, en uno o más de los parámetros señalados en la siguiente tabla Nº 2:
 Tabla Nº 2: Caracterización de aguas servidas domésticas
 correspondientes a 200 habitantes.
@@ -89,8 +82,7 @@ Sulfatos (disueltos) 300 mg/L 4.800 (g/día)
 Sulfuro 3 (mg/L) 48 (g/día)
 Temperatura 20°C 20°C (**)
 Zinc 1 (mg/L) 16 (g/día)
-(*) Se considera una dotación de agua potable de 200 L/hab/día y un coeficiente de recuperación de 0,8.
-(**) Expresados en valor absoluto y no en términos de carga.
+(*) Se considera una dotación de agua potable de 200 L/hab/día y un coeficiente de recuperación de 0,8. (**) Expresados en valor absoluto y no en términos de carga.
 3.7 Fuentes Existentes: Son los Establecimientos Industriales que disponen de Certificado de dotación de Servicios, con fecha previa a la entrada en vigencia de la presente norma.
 3.8 Fuentes Nuevas: Son los Establecimientos Industriales que disponen de Certificado de dotación de Servicios, con fecha posterior a la entrada en vigencia de la presente norma.
 3.9 Muestreo de Autocontrol: Es el muestreo realizado directamente o por cuenta y cargo del establecimiento industrial destinado a controlar la calidad y cantidad de sus efluentes en conformidad a lo dispuesto en el artículo 22 del D.S. Nº 351 de 1992 del Ministerio de Obras Públicas, Reglamento Para la Neutralización y Depuración de los RILES a que se refiere la ley Nº 3.133 de 1916.
@@ -101,13 +93,18 @@ en que:
 Vi = volumen de cada descarga del establecimiento industrial, realizada en un día de autocontrol (L);
 (DBO5)i = valor de la DBO5 de cada descarga del establecimiento industrial, correspondiente a un día de autocontrol (g/L).
 3.12 RIL - riles: Residuo(s) industrial(les) líquido(s) descargados por un establecimiento industrial.
-3.13 Servicio público de disposición de aguas servidas: Es aquel cuyo objeto es disponer las aguas servidas de un servicio público de recolección.
-3.14 Servicio público de recolección de aguas servidas:
-Es aquel cuyo objeto es prestar dicho servicio, a través de las redes exigidas por la urbanización conforme a la ley, a usuarios finales obligados a pagar un precio por dicha prestación.
-3.15 Superintendencia: La Superintendencia de Servicios Sanitarios.
-3.16 Volumen de descarga diario (m3/día), VDD: volumen de residuos industriales líquidos que descarga el establecimiento industrial en un día de autocontrol. Se estimará este volumen de dos maneras:
-. Si VDD > 30 m3/día, entonces será lo indicado de la lectura de un caudalímetro de tipo portátil o fijo.
-. Si VDD < 30 m3/día, entonces es el consumo de agua potable que suministra el prestador de servicio sanitario más el consumo de las fuentes del establecimiento industrial de un día de autocontrol, multiplicado por el factor 0,8.
+3.13 Servicio público de disposición de aguas servidas: Aquel definido en el artículo 5º del D.F.L. Nº 382, de 1988, Ley General de Servicios Sanitarios.
+3.14 Servicio público de recolección de aguas servidas: Aquel definido en el artículo 5º del D.F.L. Nº 382, de 1988, Ley General de Servicios Sanitarios.
+3.15 Sistema de Tratamiento de Aguas Servidas, Planta de Tratamiento de Aguas Servidas: Conjunto de operaciones y procesos secuenciales físicos, químicos, biológicos, o combinación de ellos, naturales o artificiales, posibles de controlar, que se desarrollan en instalaciones diseñadas y construidas de acuerdo a criterios técnicos específicos para este tipo de obras y cuyo propósito es reducir la carga contaminante de las aguas residuales para adecuarla a las exigencias de descarga al cuerpo receptor. Bajo este concepto se incluyen, entre otros, lagunas de estabilización, lodos activados, y emisarios submarinos aprobados por la autoridad competente.
+3.16 Superintendencia: La Superintendencia de Servicios Sanitarios.
+3.17 Volumen de descarga diario (L/día), VDD: Es el volumen diario que descarga el establecimiento industrial. Se determinará en base al consumo de agua potable del establecimiento industrial, durante el período de un día, más el consumo de agua de fuentes propias de dicho establecimiento durante el mismo período, multiplicados por el factor 0,8, u otro procedimiento alternativo aprobado por la empresa sanitaria o la Superintendencia.
+VDD = CA x 0,8
+en que:
+CA corresponde al consumo de agua potable que suministra el prestador del servicio sanitario más el consumo de agua de fuentes propias del establecimiento industrial, durante el período de un día.
+3.18 Volumen de descarga mensual (L/mes), VDM: Es el volumen mensual que descarga el establecimiento industrial. Se determinará en base al consumo de agua potable del establecimiento industrial durante el período de un mes, más el consumo de agua de fuentes propias del mismo establecimiento durante dicho período, multiplicados por el factor 0,8, u otro procedimiento alternativo aprobado por la empresa sanitaria o la Superintendencia.
+VDM = CA x 0,8
+en que:
+CA corresponde al consumo de agua potable que suministra el prestador del servicio sanitario más el consumo de agua de fuentes propias del establecimiento industrial, durante el período de un mes.''.
 4. Límites Máximos Permitidos para las Descargas de Residuos Industriales Líquidos a las Redes de Alcantarillado de los Servicios Públicos de Recolección de Aguas Servidas
 4.1 Los límites máximos permitidos están referidos a unidades de concentración y corresponderán al valor promedio diario de la concentración del correspondiente parámetro, excepto en lo referido al parámetro DBO5, que corresponderá a la carga mensual de este último.
 4.2 Las descargas de efluentes que se efectúen a redes de alcantarillado que no cuenten con plantas de tratamiento de aguas servidas deberán cumplir con los límites establecidos en la Tabla Nº 3:
@@ -203,30 +200,30 @@ en que:
 VDM = volumen de descarga mensual (L/mes);
 VDMmáx = volumen de descarga mensual máximo de 1995
 (L/mes);
-FAC = volumen expreso, asociado a la factibilidad
-otorgada por el prestador del servicio público de
-recolección de aguas servidas (L/mes).
+FAC = volumen expreso, asociado a la factibilidad otorgada por el prestador del servicio público de recolección de aguas servidas (L/mes).
 b) La carga mensual de DBO5, CM (g/mes), debe ser menor o igual a 0,3 g/L, multiplicado por el volumen de descarga mensual, VDM (L/mes):
-4.6 Los establecimientos industriales que descargan en la red de alcantarillado los parámetros: DBO5, Fósforo, nitrógeno amoniacal y sólidos suspendidos totales (siempre que tales sólidos no provoquen obstrucción a la red colectora), podrán solicitar al prestador de servicios sanitarios autorización para descargar efluentes con una concentración media diaria superior a los valores máximos permitidos en la Tabla Nº 4 para los parámetros: fósforo, nitrógeno amoniacal y sólidos suspendidos totales y una carga mensual de DBO5 y/o VDM (volumen de descarga mensual) superior a lo dispuesto en el punto 4.4 de esta norma, conforme a lo dispuesto en el inciso 2º del art. 21 del D.F.L. MOP Nº 70 del año 1988, sobre Fijación de Tarifas de Servicios de Agua Potable y Alcantarillado.
+.
+4.6 Los establecimientos industriales que descargan en la red de alcantarillado los parámetros: DBO5, Fósforo, nitrógeno amoniacal y sólidos suspendidos totales (siempre que tales sólidos no provoquen obstrucción a la red colectora), podrán solicitar al prestador de servicios sanitarios autorización para descargar efluentes con una concentración media diaria superior a los valores máximos permitidos en la Tabla Nº 4 para los parámetros: fósforo, nitrógeno amoniacal y sólidos suspendidos totales y una carga mensual de DBO5 y/o VDM (volumen de descarga mensual) superior a lo dispuesto en el punto 4.4 de esta norma, conforme a lo dispuesto en el inciso 2º del art. 21 del D.F.L. MOP Nº 70 del año 1988, sobre Fijación de Tarifas de Servicios de Agua Potable y Alcantarillado. Dicha autorización deberá constar en un convenio celebrado entre el establecimiento industrial y el prestador de servicios sanitarios.
 5. Plazo de Cumplimiento de la Norma
 5.1 Las fuentes nuevas deberán cumplir con los requisitos de emisión establecidos en la presente norma a partir de su entrada en vigencia.
 5.2 Las fuentes existentes deberán cumplir con los requisitos de emisión establecidos en la presente norma, en los siguientes plazos:
-5.2.1 Las fuentes existentes que descarguen a una red de alcantarillado que cuenta con planta de tratamiento de aguas servidas al entrar en vigencia la presente norma, deberán cumplir con los requisitos de emisión en el plazo de un (1) año a contar de la entrada en vigencia de la misma.
-5.2.2 Las fuentes existentes que descarguen a una red de alcantarillado que no cuenta con planta de tratamiento de aguas servidas deberán cumplir con los requisitos de emisión establecidos en la Tabla Nº 3 de la presente norma, en el plazo de dos (2) años a contar de la entrada en vigencia de la misma.
-5.2.3 Las fuentes existentes que descarguen a una red de alcantarillado que no cuenta con planta de tratamiento de aguas servidas deberán cumplir con los requisitos de emisión establecidos en la Tabla Nº 4 de la presente norma, en los siguientes plazos:
-5.2.3.1 En caso de que el prestador de servicios sanitarios inicie la puesta en marcha de una planta de tratamiento de aguas servidas antes de dos (2) años de entrada en vigencia de la presente norma, las fuentes existentes deberán cumplir con los límites máximos permitidos establecidos en la Tabla Nº 4 en el plazo de un (1) año a contar de la entrada en vigencia de la misma.
-5.2.3.2 En caso de que el prestador de servicios sanitarios inicie la puesta en marcha de una planta de tratamiento de aguas servidas después de dos (2) años de entrada en vigencia de la presente norma, una vez que entre en operaciones la mencionada planta de tratamiento. Para lo anterior, el ente fiscalizador comunicará al establecimiento industrial la fecha en que entrará en operaciones la planta de tratamiento, de acuerdo a las instrucciones que dicte la Superintendencia para tal efecto.
+5.2.1 Las fuentes existentes que descarguen a una red de alcantarillado que cuente con planta de tratamiento de aguas servidas al entrar en vigencia la presente norma, deberán cumplir con los requisitos de emisión establecidos en la Tabla Nº 4, en el plazo de un (1) año contado desde el 19 de agosto de 1998.
+5.2.2 Las fuentes existentes que descarguen a una red de alcantarillado que, a la fecha de entrada en vigencia de esta norma, no cuente con planta de tratamiento de aguas servidas, deberán cumplir con los requisitos de la Tabla Nº 3 de esta norma, en el plazo de cinco (5) años a contar de la fecha de entrada en vigencia de esta norma. Lo dispuesto anteriormente sólo tendrá aplicación mientras la empresa sanitaria no ponga en operación su planta de tratamiento de aguas servidas, momento en que el establecimiento industrial deberá cumplir con los requisitos establecidos en la Tabla Nº 4.
+5.2.3 Las fuentes existentes que descarguen a una red de alcantarillado que, a la fecha de entrada en vigencia de esta norma, no cuente con planta de tratamiento de aguas servidas, para la que el decreto de formalización de la concesión establezca un plazo para realizar la inversión en planta de tratamiento, deberán cumplir con los requisitos de la Tabla Nº 4 en los plazos que a continuación se indican:
+5.2.3.1 Si la planta de tratamiento de aguas servidas de la empresa sanitaria debe entrar en servicio antes del 20 de agosto del año 2000, el establecimiento industrial deberá cumplir con la norma en el plazo de dos (2) años contado desde el 19 de agosto de 1998.
+5.2.3.2 Si la planta de tratamiento de aguas servidas de la empresa sanitaria debe entrar en servicio con posterioridad al 20 de agosto del año 2000, el establecimiento industrial deberá dar cumplimiento a la presente norma cuatro (4) meses antes de la fecha de puesta en servicio de la planta de tratamiento de la empresa sanitaria.
+5.3 Para efectos de lo señalado en el punto 5.2, la empresa sanitaria comunicará al establecimiento industrial si tiene o no contemplada la construcción de una planta de tratamiento de aguas servidas, y la fecha de su puesta en servicio en los casos que corresponda, con un (1) año de antelación, en la forma que establezca la Superintendencia de Servicios Sanitarios.
 6. Procedimientos de Medición y Control de los Parámetros
 6.1 Control de la norma
 El control de la presente norma se regirá por lo establecido en el Título III y demás disposiciones contenidas en el Reglamento para la neutralización y/o depuración de los residuos líquidos provenientes de establecimientos industriales a que se refiere la ley Nº 3.133, contenido en el decreto supremo Nº 351, de Obras Públicas del 26 de noviembre de 1992. Las inspecciones que deba o pueda realizar el ente fiscalizador y los muestreos de autocontrol deberán someterse a lo establecido en los puntos 6.2 y siguientes de esta norma.
 6.2 Consideraciones Generales para el Muestreo de Autocontrol
-6.2.1 Los parámetros que deben ser considerados en los análisis de las muestras serán los señalados a modo referencial en la Tabla Nº 5, según la actividad económica detallada en la Tabla Nº 6. Sin perjuicio de lo anterior, la Superintendencia o el ente fiscalizador, para los efectos del análisis de las muestras y del informe periódico respectivo exigido por el D.S. Nº 351 de 1992 del Ministerio de Obras Públicas, podrá eliminar algunos o agregar otros parámetros, de acuerdo a los antecedentes disponibles. Respecto de aquellas actividades económicas no incluidas en la Tabla Nº 6, la Superintendencia o el ente fiscalizador podrá establecer los parámetros a considerar en los análisis de las muestras.
-Tabla Nº 5: Parámetros según actividad económica 5
+6.2.1 Los contaminantes a considerar en los análisis de las muestras serán los señalados a modo referencial en la Tabla Nº 5, según la actividad económica detallada en la Tabla Nº 6. Sin perjuicio de lo anterior, la Superintendencia o el ente fiscalizador, para los efectos del análisis de las muestras y del informe periódico respectivo exigido por el D.S. Nº 351, de 1992, del Ministerio de obras Públicas, podrá adecuar las exigencias de información en conformidad con los antecedentes disponibles. Respecto de aquellas actividades económicas no incluidas en la Tabla Nº 6, la Superintendencia o el ente fiscalizador podrán determinar los contaminantes a considerar en los análisis de las muestras, siempre que se encuentren considerados en la presente norma.
+Tabla N°5: Contaminantes según actividad económica
 .
-(1) No se incluyen los metales pesados si la empresa obtiene solamente pulpa y/o no realiza reciclaje de papel y/o cartón.
-(2) Se considera análisis de metales pesados solamente para Industria Química Inorgánica.
-(3) Si la empresa realiza procesos de galvanoplastía se incluyen los metales pesados como parámetros a analizar.
-**) Agrupaciones.
+(1) No se incluyen los metales pesados si la empresa obtiene solamente pulpa de madera y/o no realiza reciclaje de papel y/o cartón.
+(2) Se considera análisis de metales pesados solamente para industria química de productos inorgánicos.
+(3) Si la empresa realiza procesos de galvanoplastía se incluyen los metales pesados como contaminantes a analizar.
+(**)Agrupaciones.
 Tabla Nº 6: Descripción de actividades según código CIIU.
 CIIU Descripción
 11121 Cría de ganado bovino
@@ -393,30 +390,55 @@ Cada muestra compuesta debe estar constituida por la mezcla homogénea de al men
 Tres (3) muestras puntuales, en los casos en que la descarga tenga una duración inferior a cuatro (4) horas.
 Muestras puntuales obtenidas a lo más cada dos (2) horas, en los casos en que la descarga sea superior a cuatro (4) horas.
 En cada muestra puntual se debe registrar el caudal del efluente.
-La muestra puntual debe estar constituida por la mezcla homogénea de dos submuestras de igual volumen, extraídas en lo posible de la superficie y del interior del fluido, debiéndose cumplir con las condiciones de extracción de muestras indicadas en el punto 6.3.2 de esta norma.
+La muestra puntual debe estar constituida por la mezcla homogénea de dos submuestras de igual volumen, extraídas en lo posible de la superficie y del interior del fluido, debiéndose cumplir con las condiciones de extracción de muestras indicadas en el punto 6.3.2 de
+esta norma.
 iv) Medición de caudal y tipo de muestra
-Volumen de Metodología de medición de Tipo de muestras
-descarga caudal
+Volumen de Metodología de Tipo de muestras
+Medición de caudal
+descarga
 m3/día
-< 30 Estimación por el consumo compuesta proporcional
-del agua potable y de al tiempo de duración de
-las fuentes propias la descarga.
-30 - 300 Medición del caudal con compuesta proporcional
-equipo portátil con al caudal.
-registro
-300 - 1.000 Cámara de medición y compuesta proporcional
-caudalímetro con registro al tiempo de duración de
-diario la descarga.
+<30 Estimación por el
+consumo del agua
+potable que suministra
+la empresa Compuesta
+proporcional al
+caudal
+sanitaria o una fuente de la descarga.
+propia, u otra
+metodología autorizada
+por el prestador de
+servicios
+sanitarios o la
+Superintendencia.
+30 - 300 Medición del caudal
+con equipo
+portátil con registro
+u otra metodología
+autorizada por el
+prestador de servicios
+sanitarios o la
+Superintendencia.
+>300 - 1.000 Cámara de medición
+y caudalímetro
+con registro diario
+u otra metodología
+autorizada por el
+prestador de
+servicios
+sanitarios o la
+Superintendencia.
 6.3.2 Condiciones para la extracción de muestras
 Las condiciones sobre el lugar de análisis, el tipo de envase, la preservación de las muestras y el tiempo máximo entre la toma de muestra y el análisis se indican en la tabla siguiente, de acuerdo al parámetro a analizar.
-Condiciones de extracción de muestra
 .
 1) P = polietileno de alta densidad, sin carga, o
 politetrafluoretileno;
 V = vidrio;
 VB = vidrio al borosilicato.
-2) De preferencia agregar el preservante en terreno sobre la muestra.
-3) Todos los reactivos deberán ser de calidad p.a. (para análisis).
+2) De preferencia agregar el preservante en terreno sobre
+la muestra.
+3) Todos los reactivos deberán ser de calidad p.a.
+(para
+análisis).
 4) Tiempo comprendido entre la toma de la muestra y el análisis.
 6.3.3 Volúmenes de muestra
 En la siguiente tabla se indican los volúmenes mínimos de muestra que deben extraerse, de acuerdo al tipo de parámetros a analizar.
@@ -579,8 +601,7 @@ A.6.4 Si se van a determinar elementos volátiles, asegurar que la temperatura n
 A.6.5 Disolver la ceniza en una mínima cantidad de ácido nítrico concentrado y agua tibia.
 A.6.6 Filtrar la muestra diluida y ajustar a un volumen conocido, preferentemente para que la concentración final de ácido nítrico sea de 1% aproximadamente.
 A.6.7 Ajustar las condiciones de acidez de la solución, de acuerdo a lo especificado en 7.2.1.
-a) La digestión con ácido sólo es adecuado para muestras claras o con materiales fácilmente oxidables.
-Este tipo de digestión tiene la ventaja de entregar una matriz sin interferencia por la incorporación de ácidos o compuestos relativamente difíciles de volatilizar en el plasma y tampoco afectar la viscosidad de la solución.
+a) La digestión con ácido sólo es adecuado para muestras claras o con materiales fácilmente oxidables. Este tipo de digestión tiene la ventaja de entregar una matriz sin interferencia por la incorporación de ácidos o compuestos relativamente difíciles de volatilizar en el plasma y tampoco afectar la viscosidad de la solución.
 b) La digestión con ácido nítrico-ácido clorhídrico es adecuada para muestras con materia orgánica fácilmente oxidable. Tiene las mismas ventajas que la digestión con ácido nítrico solamente.
 c) La digestión con ácido nítrico-ácido sulfúrico es adecuado para muestras con materia orgánica de más difícil oxidación. Tienen la desventaja de incorporar un ácido poco volátil lo que puede producir interferencias en la cuantificación de los elementos en el plasma y obliga a la preparación de estándares con una matriz similar.
 d) La digestión con ácido nítrico-ácido perclórico y eventualmente ácido fluorhídrico es necesaria para muestras con materia orgánica difícilmente oxidable o con minerales con alto contenido de sílice. Adolece de las mismas desventajas que la digestión con ácido sulfúrico.
@@ -610,9 +631,7 @@ b) Preparar una dilución apropiada y acidificar la muestra, de realizar una lec
 9.1 Interferencias espectrales
 9.1.1 Elementos de la matriz pueden presentar emisiones de líneas características a longitudes de onda próximas a la del elemento a determinar, o bien pueden dar origen a emisiones continuas no específicas que se superponen a la línea del elemento. Este tipo de interferencia puede presentarse en matrices complejas, y puede solucionarse empleando lectura en líneas secundarias y/o corrección por ruido de fondo.
 9.1.2 La presencia de un alto contenido de sólidos disueltos pueden generar emisión no específica debido a la dispersión de la radiación por las partículas presentes. Ese tipo de interferencia puede reducirse mediante dilución de la muestra, siempre que el límite de detección lo permita.
-9.2 Interferencias físicas
-La presencia de un alto contenido de sólidos disueltos puede provocar una variación en la velocidad de transportes de la muestra respecto de los estándares.
-Estas interferencias pueden ser compensadas reproduciendo las condiciones de la matriz en los estándares de calibración o mediante la técnica de adiciones estándares.
+9.2 Interferencias físicas La presencia de un alto contenido de sólidos disueltos puede provocar una variación en la velocidad de transportes de la muestra respecto de los estándares. Estas interferencias pueden ser compensadas reproduciendo las condiciones de la matriz en los estándares de calibración o mediante la técnica de adiciones estándares.
 10 Informe
 El informe de análisis debe contener la información siguiente:
 a) identificación precisa de la muestra, incluyendo lugar, día y hora de muestreo y fecha de análisis.
@@ -622,7 +641,7 @@ c) cualquier desviación del procedimiento especificado en esta metodología, o 
 La determinación de la DBO5 debe incluir el ensayo de toxicidad (anexo B de la norma NCh 2313/5 Of 96), hasta que a lo menos 24 muestras distribuidas uniformemente en el tiempo, en al menos 1 año de operación, no presenten efectos de toxicidad. Asimismo se recomienda efectuar ensayos de biotoxicidad en paralelo con dichos ensayos de toxicidad. Lo anterior para efecto de corregir los resultados del análisis de la DBO5, producto de interferencias de elementos tóxicos.
 7. Fiscalización
 Corresponderá a los prestadores de servicios sanitarios la fiscalización del cumplimiento de esta norma, sin perjuicio de las facultades de inspección y supervigilancia que corresponden a la Superintendencia de Servicios Sanitarios. Para los efectos del artículo 64 de la ley Nº 19.300, el organismo competente será la Superintendencia de Servicios Sanitarios.
-A los Servicios de Salud les corresponderán las atribuciones de orden general que en materia de salud pública les confiere la ley y a las Municipalidades ejercer las atribuciones que le otorga la ley Nº 3.133.
-Lo dispuesto en esta norma es sin perjuicio de la facultad que el artículo 45 del D.F.L. 382 de 1988 otorga a los prestadores del servicio sanitario para suspender la prestación del servicio de recolección de aguas servidas en el caso que las descargas de Riles comprometan la continuidad o calidad del servicio público de recolección y/o disposición y de lo establecido en el inciso final de dicho artículo.
+A los Servicios de Salud les corresponderán las atribuciones de orden general que en materia de salud pública les confiere la ley y a las Municipalidades ejercer las atribuciones que le otorga la ley Nº 3.133. Lo dispuesto en esta norma es sin perjuicio de la facultad que el artículo 45 del D.F.L. 382 de 1988 otorga a los prestadores del servicio sanitario para suspender la prestación del servicio de recolección de aguas servidas en el caso que las descargas de Riles comprometan la continuidad o calidad del servicio público de recolección y/o disposición y de lo establecido en el inciso final de dicho artículo.
 8. Vigencia
 La presente norma entrará en vigencia treinta días después de su publicación en el Diario Oficial.
+Artículo transitorio.- Aquellos establecimientos industriales que cuenten con sistema de neutralización y depuración aprobado por decreto supremo, de acuerdo a la ley Nº 3.133 y su Reglamento, continuarán sometidos a dichos decretos, en tanto no deban adecuar los sistemas de tratamiento para cumplir con lo dispuesto en la presente norma. Para ello dispondrán de los plazos previstos en el punto 5.2 de la presente norma. Lo anterior no obsta a que dichos establecimientos soliciten la modificación del respectivo decreto o resolución a fin de someterse a la presente norma.
