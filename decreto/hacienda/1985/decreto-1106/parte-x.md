@@ -1,0 +1,3 @@
+Habilítase como Recinto Ferial para el funcionamiento de la XIV Feria Exposición de la Región del Bío-Bío, de carácter Internacional, organizada por la Corporación FERBIO, el recinto ubicado en la Comuna de Talcahuano, con una superficie total de 117.874,92 metros cuadrados y cuyos deslindes generales son:
+Al Norte: En 80 metros con terrenos destinados a Servicentro, de dominio de D. Carlos Krumm y en 618 metros con autopista Concepción-Talcahuano.
+Al Sur Oriente: En 542 metros con frente al camino de acceso al puente nuevo o puente Bío-Bío N° 2; y Al Sur Poniente: En 925 metros, en parte con propiedad de S. Ruby Ebensperger, y en la parte restante, con propiedad de sucesión Carlos Carlín.
