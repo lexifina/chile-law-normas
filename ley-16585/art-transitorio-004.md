@@ -1,0 +1,1 @@
+Artículo 4°.- El cargo de Director del Hospital Barros Luco-Trudeau del Servicio Nacional de Salud tendrá un horario de ocho horas diarias. Facúltase al Director General de Salud para modificar la planta de ese Servicio con el fin de dar cumplimiento a lo dispuesto en el presente artículo, conservando su actual titular el cargo sin necesidad de nuevo concurso.
