@@ -4,4 +4,5 @@ Nº 799, de 1974, y sus modificaciones; decreto Nº 19 de 2001, de la Secretarí
 Considerando:
 Que, por decreto exento Nº 111, de 1997, de este Ministerio, se asignó para uso privativo del Director Nacional del Servicio Nacional del Consumidor el vehículo automóvil Subaru, año 1997, placa única RD 1176-5, autorizándolo para circular en días sábado, domingo y festivos, exento del uso del disco fiscal distintivo, sin restricción de horarios y además para ser estacionado en el domicilio particular del Director Nacional de ese Servicio.
 Que, por decreto exento Nº 122, de 2000, se solicitó la modificación en la parte relacionada con el domicilio particular de estacionamiento del automóvil citado en el primer considerando.
-Que, por lo anterior expuesto, se solicita se deje sin efecto el decreto exento Nº 122, de 2000, y modificar el decreto exento Nº 111, de 1997, en la parte correspondiente del domicilio particular del Director Nacional del Servicio Nacional del Consumidor, Decreto:
+Que, por lo anterior expuesto, se solicita se deje sin efecto el decreto exento Nº 122, de 2000, y modificar el decreto exento Nº 111, de 1997, en la parte correspondiente del domicilio particular del Director Nacional del Servicio Nacional del Consumidor,
+Decreto:
