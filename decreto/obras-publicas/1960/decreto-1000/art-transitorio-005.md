@@ -1,0 +1,1 @@
+Artículo 5.o La limitación a que se refiere la letra c) del Art. 43 no se aplicará a las contrataciones que sea menester efectuar, siempre que ellas se realicen dentro de los 90 días siguientes al 23 de Marzo de 1960.
