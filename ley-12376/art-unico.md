@@ -1,0 +1,2 @@
+Artículo único. Autorízase al Presidente de la República para enajenar, en venta directa, a doña Sara Ayala viuda de Hidalgo, la propiedad fiscal de calle Pelantaro N° 856, de Concepción, inscrita a fojas 43 vuelta, N° 36, del Registro de Propiedades de esa ciudad, del año 1948.
+El precio de la venta no podrá ser superior al avalúo vigente de la propiedad a la fecha del otorgamiento de la escritura respectiva, la que deberá ser suscrita por el Jefe del Departamento de Bienes Nacionales, dependiente del Ministerio de Tierras y Colonización.
