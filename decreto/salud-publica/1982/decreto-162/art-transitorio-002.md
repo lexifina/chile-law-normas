@@ -1,0 +1,1 @@
+ARTICULO 2º.- Asimismo, la exigencia establecida en la letra a) del artículo 28º de este reglamento no afectará a quienes a la fecha de su vigencia hayan sido autorizados para desempeñarse como Auxiliares de 1er. o 2º grado, de acuerdo con el decreto supremo Nº 428, de 1975 y sus modificaciones posteriores.
