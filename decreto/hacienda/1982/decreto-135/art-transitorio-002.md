@@ -1,0 +1,1 @@
+Artículo 2º.- Durante dicho lapso, las atribuciones y obligaciones que el artículo 18º u otras disposiciones del presente reglamento, confieren a la Directiva del Servicio serán ejercidas por el Subsecretario de Hacienda, quien podrá delegarlas en conformidad a las normas del referido decreto ley.
