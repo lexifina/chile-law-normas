@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Volantes de Porvenir - Tierra del Fuego", con domicilio en la provincia de Tierra del Fuego, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio el instrumento protocolizado bajo el No. 65, con fecha 28 de junio de 1985, ante el Notario Público de Tierra del Fuego, doña Marcela Orellana Espinoza, suplente de don Daniel Alberto Carretón Rodríguez.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
