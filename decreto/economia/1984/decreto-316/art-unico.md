@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo l°, N° 2 del decreto de Economía, Fomento y Reconstrucción N° 235, de 1984, que designó una Comisión de Hombres Buenos, en el sentido de reemplazar a don Horacio Primero Castro Salas, ingeniero agrónomo, por don Manuel Aníbal Cubillos Larenas, ingeniero agrónomo.
