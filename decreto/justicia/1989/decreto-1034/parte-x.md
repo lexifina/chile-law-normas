@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Investigación para el Desarrollo Rural", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de enero de 1988 y 04 de agosto de 1989, otorgadas ante los Notarios Públicos de Curicó, don Andrés Gaete Fuenzalida, suplente de don Rodrigo Domínguez Jara, y ante este último, respectivamente.
