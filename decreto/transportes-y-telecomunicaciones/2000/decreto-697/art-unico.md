@@ -1,0 +1,3 @@
+Artículo único: Apruébanse las siguientes modificaciones al Reglamento del Servicio Público Telefónico, aprobado por decreto supremo Nº 425 de 1996, del Ministerio de Transportes y Telecomunicaciones:
+1. Sustitúyase en el inciso primero del artículo 39º la expresión "anualmente", por la siguiente: "cada dos años".
+2. Agrégase a continuación del inciso primero del artículo 39º, el siguiente nuevo inciso: "Los años en que no corresponda distribuir la guía telefónica, la compañía telefónica local deberá distribuir a cada uno de sus suscriptores un anexo que actualice la información contenida en la misma. Las formalidades y contenido de este anexo serán determinados por la Subsecretaría de Telecomunicaciones.".
