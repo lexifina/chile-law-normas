@@ -1,0 +1,1 @@
+Artículo tercero: Toda nave cuyos tonelajes de arqueo o artefacto naval cuyo desplazamiento liviano, hubiere sido calculado sobre la base de los preceptos del reglamento que se deroga por el artículo precedente, mantendrá la validez de su certificado, mientras no se le realicen modificaciones que hagan variar su arqueo o desplazamiento liviano, según corresponda.

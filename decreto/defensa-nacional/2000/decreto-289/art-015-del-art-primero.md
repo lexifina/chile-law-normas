@@ -1,0 +1,1 @@
+Artículo 15.- Los certificados otorgados conforme al presente reglamento, conservarán su validez mientras la nave o artefacto naval a que pertenezcan, no sufra alteraciones que hagan variar su arqueo o su tonelaje, y se confeccionarán según modelos establecidos en los anexos ''A'' y ''B'' del presente reglamento.

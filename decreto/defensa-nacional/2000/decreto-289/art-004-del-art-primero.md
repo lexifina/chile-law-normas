@@ -1,0 +1,1 @@
+Artículo 4º.- La determinación de los arqueos bruto y neto de las naves mayores afectas al presente reglamento, será efectuada por la Dirección General. La determinación de los arqueos bruto y neto de las naves menores, será efectuada por la Autoridad Marítima competente.
