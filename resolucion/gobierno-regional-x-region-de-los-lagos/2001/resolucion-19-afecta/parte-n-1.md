@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Puerto Montt, Comuna de Puerto Montt, Provincia de Llanquihue, en conformidad a lo indicado en el plano PRC-PMO-M-01-99, denominado "Modificación al Plan Regulador Comunal de Puerto Montt, Sector La Paloma Oriente", a escala 1:500, documento elaborado por la Dirección de Obras de la I. Municipalidad de Puerto Montt.
