@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de Chile decide dar estricto y fiel cumplimiento a la Resolución N° 820, de fecha 17 de abril de 1993, del Consejo de Seguridad de la Organización de las Naciones Unidas, por la cual se adoptan diversas medidas en contra de Yugoslavia.
