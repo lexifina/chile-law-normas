@@ -1,0 +1,1 @@
+Artículo 19º: Recibido o no el informe, la Subsecretaría resolverá dentro del plazo de 20 días contados desde la fecha de ingreso del informe a que se refiere el inciso anterior, o desde la fecha en que venció el plazo para su recepción en este organismo de Estado.
