@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Maule", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº56, con fecha 31 de julio de 2002 y la escritura pública de fecha 15 de diciembre de 2003 otorgados ante los Notarios Públicos de Talca, don Mario Bravo Ramírez, el primero, y de don Héctor Manuel Ferrada Escobar, la segunda.
