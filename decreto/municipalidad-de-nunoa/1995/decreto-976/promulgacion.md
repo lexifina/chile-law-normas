@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente Decreto a las Direcciones Municipales respectivas, a los Juzgados de Policía Local y a la 18° Comisaría de Carabineros.- Cúmplase y hecho, archívese.- Pablo Vergara Loyola, Alcalde.- Miguel Angel Ponce de León González, Secretario Municipal.
