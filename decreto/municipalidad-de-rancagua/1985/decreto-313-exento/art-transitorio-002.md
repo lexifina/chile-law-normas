@@ -1,0 +1,1 @@
+Artículo 2º.- Las asociaciones con emplazamiento autorizado en actual vigencia, tendrán un plazo de 30 días a contar desde el 01 de Junio de 1985, para instalar el cartel previsto en los artículos 32 y 33.
