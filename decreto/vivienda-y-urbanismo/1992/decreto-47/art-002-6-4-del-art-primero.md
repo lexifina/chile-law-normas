@@ -1,4 +1,4 @@
-Artículo 2.6.4. Para los efectos previstos en los artículos 107, 108 y 109 de la Ley General de Urbanismo y Construcciones, se considerará que un proyecto tiene la calidad de Conjunto Armónico, cuando cumple con alguna de las condiciones que se señalan a continuación y con las exigencias que para cada caso se establecen:
+Artículo 2.6.4. Para los efectos previstos en los artículos 107, 108 y 109 de la Ley General de Urbanismo y Construcciones, se considerará que un proyecto tiene la calidad de Conjunto Armónico, cuando cumple con alguna de las condiciones que se señalan a continuación y con las exigencias que para cada caso se establecen, sin perjuicio de lo prescrito en los artículos 2.6.15. y 2.6.16. de este mismo Capítulo:
 1.- Condición de dimensión:
 a) Estar emplazado en un terreno cuya superficie total sea igual o superior a 5 veces la superficie predial mínima establecida por el Plan Regulador respectivo, siempre que la superficie total no sea inferior a 5.000 m2.;
 b) Estar emplazado en un terreno que constituya en sí una manzana existente, resultante o no de una fusión predial, cualquiera sea la superficie total de ésta;

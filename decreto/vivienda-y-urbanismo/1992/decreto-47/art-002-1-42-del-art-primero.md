@@ -1,0 +1,1 @@
+Artículo 2.1.42. Los decretos supremos correspondientes a "Zonas de Remodelación" y a "Zonas de Construcción Obligatoria" podrán establecer superficies menores de cesión a las indicadas en los artículos 2.2.5. y 6.2.1. de la presente Ordenanza.
