@@ -1,6 +1,6 @@
 # Ley 4.113: MODIFICA DECRETO-LEY 755, DE 1925 Y OTORGA FACULTADES EXTRAORDINARIAS AL EJECUTIVO PARA REORGANIZAR FINANZAS.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=24482&idVersion=1927-01-25>
-- Date: 1927-01-25 (LeyChile (BCN), versión «Texto Original» vigente desde el 25 de enero de 1927 (1927-01-25); publicada en el Diario Oficial el 25 de enero de 1927, promulgada el 25 de enero de 1927)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=24482&idVersion=1981-06-07>
+- Date: 1981-06-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de junio de 1981 (1981-06-07))
 - Text layer: html
-- Units: 4
+- Units: 20
