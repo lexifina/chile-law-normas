@@ -1,0 +1,1 @@
+Artículo segundo: El pasaje Central, ubicado en la Población 21 de Mayo y Cooperativa San Ramón, de la misma comuna y Región indicadas en el artículo anterior, pasará a denominarse "Samuel Escobar", por ser continuación o prolongación de aquella que recibe dicha denominación.
