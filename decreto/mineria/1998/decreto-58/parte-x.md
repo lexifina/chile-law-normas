@@ -1,0 +1,1 @@
+1.- Renuévase, por un nuevo período de dos (2) años, a contar del 21 de abril de 1998, el nombramiento del Abogado don Gilberto Villablanca Collado R.U.T. Nº2.303.717-3, como miembro integrante del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el señor Presidente de la República.
