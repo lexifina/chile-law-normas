@@ -1,0 +1,1 @@
+Artículo 2.o transitorio. Mientras la Confederación Nacional de Cooperativas Lecheras obtiene personalidad jurídica, el representante que ella y las Sociedades Ganaderas tienen en el Consejo de la Corporación, señalado en el artículo 1.o, número 23, de este decreto, lo designará el Presidente de la República en forma libre.

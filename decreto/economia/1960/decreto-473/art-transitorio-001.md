@@ -1,0 +1,1 @@
+Artículo 1.o transitorio. En el proyecto de Presupuesto Anual para el año 1961, el Consejo de la Corporación destinará fondos globales al Comité Ejecutivo, sin necesidad de que éste cumpla con lo dispuesto en el artículo 34 del presente decreto supremo.
