@@ -1,0 +1,1 @@
+ARTICULO QUINTO.- La dotación autorizada del Servicio de Salud Viña del Mar-Quillota, para 1980, estará constituida por los cargos de planta creados por los artículos precedentes, más 834 empleos a contrata afectos al decreto ley número 249, de 1973 y 84 empleos a contrata afectos a la ley número 15.076.
