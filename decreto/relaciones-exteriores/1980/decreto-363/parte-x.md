@@ -1,0 +1,1 @@
+Y en uso de la facultad que me confiere el artículo 5° del decreto ley N° 247, de 17 de Febrero de 1974 dispongo y mando que cumpla y lleve a efecto en todas sus partes como Ley de la República, publicándose copia autorizada de su texto en al Diario Oficial.
