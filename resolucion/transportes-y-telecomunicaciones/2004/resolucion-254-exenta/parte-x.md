@@ -1,0 +1,6 @@
+1º Prohíbese a partir del día 1 de marzo de 2004 y hasta el día 30 de junio de 2004 por el Camino Troncal en el tramo Limonares - Baker, en los horarios y sentidos que se indican a continuación:
+a) La circulación de todo tipo de vehículo motorizado, de lunes a viernes (excepto festivos) entre las 07:00 Hrs. y 09:30 Hrs. en el sentido poniente a oriente (dirección Quilpué).
+b) La circulación de todo tipo de vehículo motorizado, de lunes a viernes (excepto festivos) entre las 18:30 Hrs y las 20:30 Hrs. en el sentido de tránsito poniente a oriente (dirección Quilpué), exceptuando aquellos vehículos que presten servicios de transporte público de pasajeros.
+Los vehículos, afectos a esta prohibición deberán utilizar la alternativa de desvío Av. Uno Norte, Troncal Sur y vía Las Palmas (dirección Quilpué).
+2º Se exceptúan de las prohibiciones anteriores, los vehículos pertenecientes a residentes de lugares inmediatamente cercanos y cuya única alternativa de circulación sea ésta, en cuyo caso Carabineros de Chile dispondrá las medidas que aseguren su desplazamiento.
+3º Carabineros de Chile, Inspectores Fiscales y Municipales fiscalizarán el estricto y fiel cumplimiento de la presente resolución.
