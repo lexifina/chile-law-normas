@@ -1,0 +1,1 @@
+Nómbrase a contar del 26 de mayo de 1997, y por un período de dos años, al señor Fiscal de la Corte de Apelaciones de Santiago, don Rubén Ballesteros Cárcamo, como representante del Poder Judicial ante el H. Consejo de Calificación Cinematográfica.
