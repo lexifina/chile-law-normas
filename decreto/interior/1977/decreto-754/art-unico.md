@@ -1,0 +1,1 @@
+Artículo único: Suprímese la letra b) del artículo único del decreto supremo Nº 1.110, de 1976, del Ministerio del Interior, agregándose a la letra a) del mismo artículo las palabras "y del Abuelo", después de la frase "del Anciano".
