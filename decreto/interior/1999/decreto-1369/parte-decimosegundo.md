@@ -1,0 +1,1 @@
+Artículo décimo segundo: El Ministerio del Interior publicará en un diario de circulación nacional el resultado de las postulaciones y comunicará por escrito a los organismos o a entidades la aprobación de sus respectivos proyectos, cuando correspondan a la modalidad de concurso público.
