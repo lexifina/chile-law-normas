@@ -1,0 +1,1 @@
+Artículo único.- Para los efectos de la aplicación en la Empresa Portuaria de Chile, de lo dispuesto en el artículo 132 del decreto con fuerza de ley Nº 338, de 1960, se considerará a los funcionarios que ocupen los cinco primeros grados de la Planta de dicha Empresa.
