@@ -1,0 +1,1 @@
+ART. 104.- Será obligación del Capitán o Patrón, según corresponda, y Oficiales de cargo, asistir a la revista de inspección y tener listos sus respectivos cargos, suministrando la información que solicite el inspector designado por la Autoridad Marítima.

@@ -1,0 +1,1 @@
+ART. 204.- Además de las marcas, luces y aparatos sonoros que figuran en este Reglamento, todas las naves de la Marina Mercante Nacional y Especiales deberán dar fiel cumplimiento a las disposiciones técnicas establecidas en el Reglamento Internacional para prevenir los Abordajes.

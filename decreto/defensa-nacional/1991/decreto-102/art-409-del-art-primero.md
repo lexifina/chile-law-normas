@@ -1,0 +1,1 @@
+ART. 409.- El Capitán o Patrón llevará un libro de Registro en el que anotará las fechas de cambio, recorrido, fallas, etc., de los elementos de fondeo y, en forma especial, las cadenas de leva, en lo que respecta a su examen de desgaste y resistencia. Este libro será mostrado al inspector cada vez que el buque entre a dique o cada vez que el inspector lo requiera.

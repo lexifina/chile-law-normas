@@ -1,0 +1,1 @@
+Artículo Segundo: Derógase el "Reglamento para el Equipo en los Cargos de Navegación y Maniobras de las Naves y Embarcaciones de la Marina Mercante Nacional y Especiales", aprobado por el Decreto Supremo N° 960, de 21 de Noviembre de 1963, del Ministerio de Defensa Nacional, Subsecretaría de Marina.

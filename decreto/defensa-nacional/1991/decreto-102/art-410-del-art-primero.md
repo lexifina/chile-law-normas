@@ -1,0 +1,1 @@
+ART. 410.- Todos los elementos que constituyen la maniobra muerta y de labor, tales como plumas, grúas, aparejos, pinzotes, catalinas, obenques, estayes, burdas, etc., se mantendrán constantemente engrasados y en buenas condiciones, debiendo el Capitán o Patrón anotar en el Libro de Registro de Maniobras la fecha del cambio de estos elementos y cuándo fueron recorridos.
