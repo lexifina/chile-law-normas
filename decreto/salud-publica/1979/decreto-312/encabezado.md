@@ -1,0 +1,4 @@
+MODIFICA EL REGLAMENTO DE FARMACIAS, DROGUERIAS, ALMACENES FARMACEUTICOS Y BOTIQUINES AUTORIZADOS, APROBADO POR DECRETO SUPREMO Nº 428, DE 1975
+Santiago, 24 de Septiembre de 1979.- Hoy se decretó lo que sigue:
+Núm. 312.- Visto: la presentación del Consejo Nacional del Registro Nacional de Empleados de Farmacia; la proposición del Sindicato Profesional de Empleados de Farmacia de la provincia de Cachapoal; el oficio Ord. Nº 395, de 27 de Marzo de 1979, de la Dirección de Salud de la Región de Magallanes y Antártica Chilena; el oficio Ord. Nº 1.811, de 31 de Agosto de 1979, del Departamento de Apoyo a los Programas; lo dispuesto en el decreto con fuerza de ley Nº 725, de 1968, y en el decreto supremo Nº 428, de 1975, del Ministerio de Salud; teniendo presente los decretos leyes Nºs 1, de 1973; 527, de 1974, y 2.763, de 1979, y en uso de la facultad que me confiere el Nº 2 del artículo 72º de la Constitución Política del Estado,
+Decreto:
