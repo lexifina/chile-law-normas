@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 453, de 23 de mayo de 1997, en el sentido de dejar establecido que don Ricardo Alfredo Abuauad Dagach (RUN Nº 7.149.127-7), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
