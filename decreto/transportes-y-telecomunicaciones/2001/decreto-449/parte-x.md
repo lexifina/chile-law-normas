@@ -1,0 +1,6 @@
+1. Modifícase la concesión de Servicio Público de Telefonía Móvil Celular, otorgada a la empresa Bellsouth Comunicaciones S.A., RUT Nº 87.845.500-2, con domicilio en Avenida El Bosque Sur Nº 90 piso 12, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1.1 Eliminar la estación base denominada Centro, autorizada por decreto supremo Nº 121 de 12.05.1992, del Ministerio de Transportes y Telecomunicaciones.
+1.2 Eliminar los radioenlaces denominados Centro- Pudahuel, Vizcachas-Río Maipo (ex San Bernardo) y Providencia-Barnechea, autorizados por decreto supremo Nº 130 de 09.05.1991, del Ministerio de Transportes y Telecomunicaciones.
+1.3 Eliminar el radioenlace denominado Vicuña Mackenna-Miguel Claro, autorizado por decreto supremo Nº 423 de 17.08.1995, del Ministerio de Transportes y Telecomunicaciones.
+1.4 Eliminar el radioenlace denominado Brasil-Centro, autorizado por decreto supremo Nº 397 de 27.11.1996, del Ministerio de Transportes y Telecomunicaciones.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
