@@ -50,10 +50,13 @@ a.2.3) Bombas de bencina y centros de Servicio Automotriz (Excepto en subterrán
 a.2.4) Transporte (excepto terminales ferroviarios y helipuertos).
 b) Superficie Predial Mínima 500 m2.
 c) Frente Predial Mínimo: 18 m.
-d) Porcentaje Máximo de Ocupación de Suelo: 100% e) Sistema de grupamiento, Alturas y Distanciamientos: Aislado, pareado o continuo. Con excepción del sector comprendido entre Santo Domingo por el norte Av. Libertador Bemardo O'Higgins por el sur; Miraflores por el oriente; y Teatinos por el poniente, en que el sistema de agrupamiento será continuo.
+d) Porcentaje Máximo de Ocupación de Suelo: 100%
+e) Sistema de grupamiento, Alturas y Distanciamientos: Aislado, pareado o continuo.
+Con excepción del sector comprendido entre Santo Domingo por el norte Av. Libertador Bemardo O'Higgins por el sur; Miraflores por el oriente; y Teatinos por el poniente, en que el sistema de agrupamiento será continuo.
 Dentro del sector señalado, en terrenos de una superficie superior a los 1.600 m2., con un frente mínimo de 40 m., se permitirá la edificación aislada con una separación mínima de 5 m. a todos los deslindes.
 A las nuevas construcciones que se ejecuten contiguas a edificaciones que fueron aprobadas como cuerpos retirados, se les permitirá la construcción de un piso retirado sobre la altura máxima, el que se inscribirá dentro de la rasante de 60 grados, respecto del borde exterior de la fachada.
-La altura mínima de la edificación continua será 9 m. y la máxima 41,50. Sobre la edificación continua se permitirá la construcción aislada, cuya altura máxima será la resultante de aplicar las rasantes a que se refiere el artículo 479 de la Ordenanza General de Construcciones y Urbanización a partir de los 41,50 m. de altura en los deslindes laterales y de fondo y en el eje de la calle que enfrente el predio. Este mismo procedimiento se aplicará para definir la altura máxima de la edificación aislada y pareada.
+La altura mínima de la edificación continua será 9 m.
+y la máxima 41,50. Sobre la edificación continua se permitirá la construcción aislada, cuya altura máxima será la resultante de aplicar las rasantes a que se refiere el artículo 479 de la Ordenanza General de Construcciones y Urbanización a partir de los 41,50 m. de altura en los deslindes laterales y de fondo y en el eje de la calle que enfrente el predio. Este mismo procedimiento se aplicará para definir la altura máxima de la edificación aislada y pareada.
 En los casos en que se sobrepase la altura máxima de la edificación continua deberá consultarse espacios libres a nivel de la acera y adyacentes a ella de una superficie equivalente al 5% del área total del terreno.
 Cuando por el sistema de agrupamiento utilizado queden a la vista muros divisorios, será obligación del propietario del nuevo edificio dar una terminación acorde con las fachadas a dichos muros, la cual se estipulará en la solicitud de permiso de edificación respectiva.
 f) Condiciones de excepción para las Zonas de las Areas Especiales de la Zona A:
@@ -90,11 +93,7 @@ de 12 m. y la máxima de 30 m.
 iii) Los límites de la zona típica serán los
 establecidos en el DS No. 1679 de 14 de
 Abril de 1982, Ministerio de Educación.
-Sector Especial A-6.- Avda. Libertador
-Bernardo O'Higgins entre calle Morandé y Avda.
-Vicuña Mackenna (excluyendo los predios
-correspondientes a los Sectores Especiales
-A3, A4, y A5)
+Sector Especial A-6.- Avda. Libertador Bernardo O'Higgins entre calle Morandé y Avda. Vicuña Mackenna (excluyendo los predios correspondientes a los Sectores Especiales A3, A4, y A5)
 i) El sistema de agrupamiento será continuo.
 ii) La altura mínima de la edificación será
 de 12 m y la máxima de 35 m.
@@ -125,21 +124,13 @@ ii) De escala comunal y vecinal
 Seguridad
 Deportes
 a.1.3) Almacenamiento Inofensivo
-No se permitirá almacenamiento ni estacionamiento
-en los recintos que enfrenten fachadas a la
-calle en primero y segundo nivel.
-El uso de almacenamiento deberá localizarse en
-vías de ancho mínimo de 20 m., entre líneas
-oficiales, y en una superficie predial mínima
-de 2.000 m2.
-La Superficie Predial mínima para el uso de
-almacenamiento es de 2.000 m2.
-Para los efectos antes señalados, la superficie
-mínima edificada deberá ser 60%.
+No se permitirá almacenamiento ni estacionamiento en los recintos que enfrenten fachadas a la calle en primero y segundo nivel.
+El uso de almacenamiento deberá localizarse en vías de ancho mínimo de 20 m., entre líneas oficiales, y en una superficie predial mínima de 2.000 m2.
+La Superficie Predial mínima para el uso de almacenamiento es de 2.000 m2.
+Para los efectos antes señalados, la superficie mínima edificada deberá ser 60%.
 a.1.4) Bombas de bencina y Centros de Servicio Automotriz.
 a.1.5) Vialidad
-Transporte: Terminales rodoviarios sólo de nivel
-comunal, terminales ferroviarios y helipuertos.
+Transporte: Terminales rodoviarios sólo de nivel comunal, terminales ferroviarios y helipuertos.
 a.2) Usos prohibidos
 a.2.1) Equipamiento:
 i) De escala metropolitana y comunal.
@@ -150,47 +141,22 @@ Deportes: medialunas.
 Esparcimiento y turismo: hipódromos.
 Comercio minorista: terminales de distribución,
 ferias libres.
-a.2.2) Industria talleres, y actividades de servicio
-de carácter similar al industrial
+a.2.2) Industria talleres, y actividades de servicio de carácter similar al industrial
 a.2.3) Almacenamiento molesto o insalubre.
-a.2.4) Transporte: Terminales rodoviarios de nivel
-interurbano e interprovincial.
+a.2.4) Transporte: Terminales rodoviarios de nivel interurbano e interprovincial.
 b) Superficie predial Mínima: 500 m2.
 c) Frente Predial Mínimo: 18 m.
 d) Porcentaje Máximo de Ocupación de Suelo: 100.
-e) Sistema de Agrupamiento, Alturas y
-Distanciamientos:
-Aislado, Pareado o Continuo. Estos dos últimos
-sistemas de agrupamiento se permitirán hasta una
-altura máxima de 35 m. Por sobre esta altura sólo
-se permitirá la edificación aislada, cuya altura
-y distanciamiento se delimitarán de acuerdo al
-Artículo 479 de la Ordenanza General de
-Construcciones y Urbanización.
-En el sector al poniente de la Av. Pdte. Jorge
-Alessandri R., se permitirá una altura máxima de
-20 m., para todo sistema de agrupamiento.
-Dentro de este sector no se permitirá la
-edificación aislada sobre la continua.
+e) Sistema de Agrupamiento, Alturas y Distanciamientos:
+Aislado, Pareado o Continuo. Estos dos últimos sistemas de agrupamiento se permitirán hasta una altura máxima de 35 m. Por sobre esta altura sólo se permitirá la edificación aislada, cuya altura y distanciamiento se delimitarán de acuerdo al Artículo 479 de la Ordenanza General de Construcciones y Urbanización.
+En el sector al poniente de la Av. Pdte. Jorge Alessandri R., se permitirá una altura máxima de 20 m., para todo sistema de agrupamiento.
+Dentro de este sector no se permitirá la edificación aislada sobre la continua.
 f) Condiciones de excepción para las Areas
 Especiales de la Zona B.
-En las Areas Especiales de la Zona B que se
-indican a continuación graficadas en el
-Plano PRS-02 se aplicarán todas las normas de
-la Zona 8 teniendo presente además, con
-respecto a los cambios de destino lo dispuesto
-en los incisos 2° 3° y 4° del Art. 19.
+En las Areas Especiales de la Zona B que se indican a continuación graficadas en el Plano PRS-02 se aplicarán todas las normas de la Zona 8 teniendo presente además, con respecto a los cambios de destino lo dispuesto en los incisos 2° 3° y 4° del Art. 19.
 Sector de Conservación B1.- Santa Ana.
-Las normas de uso ocupación y subdivisión del
-suelo y de edificación serán las establecidas
-para los sectores 2 y 3 del Seccional del
-Areas de Conservación Plaza de Armas -
-Congreso Nacional - Iglesia Santa Ana DS
-No. 82 del 28 de Mayo de 1987, MINVU.
-Sector de Conservación B2.- Avda. Libertador
-Bernardo O'Higgins entre Avda. Norte Sur y
-Calle Teatinos excluyendo los predios incluidos
-en los sectores A3 y B7.
+Las normas de uso ocupación y subdivisión del suelo y de edificación serán las establecidas para los sectores 2 y 3 del Seccional del Areas de Conservación Plaza de Armas - Congreso Nacional - Iglesia Santa Ana DS No. 82 del 28 de Mayo de 1987, MINVU.
+Sector de Conservación B2.- Avda. Libertador Bernardo O'Higgins entre Avda. Norte Sur y Calle Teatinos excluyendo los predios incluidos en los sectores A3 y B7.
 i) El sistema de agrupamiento será continuo.
 ii) La altura mínima de edificación será de 9
 m. y la máxima de 35 m., por sobre esta
@@ -202,8 +168,7 @@ Construcciones.
 iii) Los límites de la zona típica serán los
 establecidos en el DS No. 126 del 7 de
 Febrero de 1983, Ministerio de Educación.
-Sector de Conservación B3.- Calle Concha y
-Toro y Calle Cienfuegos.
+Sector de Conservación B3.- Calle Concha y Toro y Calle Cienfuegos.
 i) El sistema de agrupamiento será continuo.
 ii) La altura mínima de edificación será de
 9 m y la máxima de 14 m.
@@ -257,16 +222,9 @@ ii) La altura mínima de la edificación será de
 12 m. y la máxima de 18 m.
 g) Los cambios de destino de los edificios deberán
 cumplir con las siguientes condiciones:
-Sólo se autorizará el cambio de destino para usos
-de Equipamiento de Servicios Públicos, Servicios
-Profesionales, Educacionales, Comercio Minorista,
-Esparcimiento y Turismo.
-Sólo se permitirá la instalación de actividades
-correspondientes a los usos de suelo expresamente
-autorizados por la respectiva Resolución Municipal.
-Se deberá habilitar en el interior del predio el
-número de estacionamientos que determine el
-Artículo 25 de la presente Ordenanza.
+Sólo se autorizará el cambio de destino para usos de Equipamiento de Servicios Públicos, Servicios Profesionales, Educacionales, Comercio Minorista, Esparcimiento y Turismo.
+Sólo se permitirá la instalación de actividades correspondientes a los usos de suelo expresamente autorizados por la respectiva Resolución Municipal.
+Se deberá habilitar en el interior del predio el número de estacionamientos que determine el Artículo 25 de la presente Ordenanza.
 Zona C:
 a) Usos de Suelo
 a.1) Usos Permitidos:
@@ -288,72 +246,31 @@ Servicios profesionales
 Servicios artesanales
 a.1.3) Industria Inofensiva, Talleres Inofensivos y Almacenamiento Inofensivo No se permitirá almacenamiento en los recintos que enfrenten fachadas a la calle en primero y segundo nivel.
 En estos recintos podrán localizarse actividades distintas o complementarias al almacenamiento.
-La Superficie Predial mínima para el uso de
-almacenamiento es de 2.000 m2.
-Para los efectos antes señalados, la superficie
-mínima edificada deberá ser 60%.
+La Superficie Predial mínima para el uso de almacenamiento es de 2.000 m2.
+Para los efectos antes señalados, la superficie mínima edificada deberá ser 60%.
 a.1.4) Bombas de bencina y Centros de Servicio Automotriz.
-a.1.5) Vialidad y Transporte (Ver Capítulo V de la
-presente Ordenanza).
+a.1.5) Vialidad y Transporte (Ver Capítulo V de la presente Ordenanza).
 a.2) Usos prohibidos
 a.2.1)Industria y Almacenamiento Molesto.
 b) Superficie Predial Mínima: 300 m2.
 c) Frente Predial Mínimo: 12 m.
-d) Porcentaje Máximo de Ocupación del Suelo: 80%
-Se permitirá una ocupación del suelo del 100% para las construcciones destinadas a equipamiento de comercio minorista, industria inofensiva y almacenamiento inofensivo, cuando estén emplazadas
-en manzanas con una concentración superior al 50%,
-de estas actividades.
-Esta mayor ocupación del suelo no podrá afectar
-las condiciones de seguridad contra incendio,
-ni las de asoleamiento y privacidad de las
-propiedades vecinas.
+d) Porcentaje Máximo de Ocupación del Suelo: 80% Se permitirá una ocupación del suelo del 100% para las construcciones destinadas a equipamiento de comercio minorista, industria inofensiva y almacenamiento inofensivo, cuando estén emplazadas en manzanas con una concentración superior al 50%, de estas actividades.
+Esta mayor ocupación del suelo no podrá afectar las condiciones de seguridad contra incendio, ni las de asoleamiento y privacidad de las propiedades vecinas.
 e) Sistema de Agrupamiento, Alturas y Distanciamientos:
 Aislado, pareado o contínuo. En estos los últimos
-sistemas de agrupamiento se Permitirá hasta una
-altura máxima de 14 m. Por sobre esta altura
-sólo se permitirá la edificación aislada cuya
-altura total se delimitará de acuerdo al Artículo
-479 de la Ordenanza General de Construcciones y
-Urbanización.
-Para los usos de industria inofensiva,
-almacenamiento y talleres, la edificación deberá
-ser aislada en relación a los predios vecinos,
-cuando el inmueble colindante tenga destino actual
-de vivienda.
-No será aplicable esta disposición a los
-recintos destinados a usos complementarios de
-estas actividades.
-Respecto a los distanciamientos regirá lo indicado
-en el Artículo 479 de la Ordenanza General de
-Construcciones y Urbanización, con excepción de
-los terminales de transportes rodoviario, los
-establecimientos de venta minorista de
-combustibles líquidos y centros de servicio
-automotriz a los que se aplicará lo dispuesto en
-los artículos 26 y 27 de la Presente Ordenanza.
-f) Condiciones de Excepción para las Areas Especiales
-de la Zona C:
-En las Areas Especiales de la Zona C que se indican a
-continuación, graficadas en el Plano No. PRS-02, se
-aplicarán todas las normas de la Zona C, con las
-siguientes excepciones:
+sistemas de agrupamiento se Permitirá hasta una altura máxima de 14 m. Por sobre esta altura sólo se permitirá la edificación aislada cuya altura total se delimitará de acuerdo al Artículo 479 de la Ordenanza General de Construcciones y Urbanización.
+Para los usos de industria inofensiva, almacenamiento y talleres, la edificación deberá ser aislada en relación a los predios vecinos, cuando el inmueble colindante tenga destino actual de vivienda.
+No será aplicable esta disposición a los recintos destinados a usos complementarios de estas actividades.
+Respecto a los distanciamientos regirá lo indicado en el Artículo 479 de la Ordenanza General de Construcciones y Urbanización, con excepción de los terminales de transportes rodoviario, los establecimientos de venta minorista de combustibles líquidos y centros de servicio automotriz a los que se aplicará lo dispuesto en los artículos 26 y 27 de la Presente Ordenanza.
+f) Condiciones de Excepción para las Areas Especiales de la Zona C:
+En las Areas Especiales de la Zona C que se indican a continuación, graficadas en el Plano No. PRS-02, se aplicarán todas las normas de la Zona C, con las siguientes excepciones:
 Sectores Especiales C1 y C2
 Av. Independencia y Av. Recoleta
 i) El sistema de agrupamiento será Continuo.
-ii) La altura mínima de la edificación continua
-será de 9 m. y la máxima de 14 m.
-Sector de Conservación C3-Población Huemul.
-Los usos de suelo, condiciones de edificación y
-subdivisión predial serán los establecidos en el
-Plan Seccional Huemul, aprobado por Resolución
-Nº 01 de 4 de enero de 1995, Gobierno Regional.
+ii) La altura mínima de la edificación continua será de 9 m. y la máxima de 14 m.
+Sector de Conservación C3-Población Huemul. Los usos de suelo, condiciones de edificación y subdivisión predial serán los establecidos en el Plan Seccional Huemul, aprobado por Resolución Nº 01 de 4 de enero de 1995, Gobierno Regional.
 Sector Especial C4 - Avda. Isabel Riquelme.
-Los usos de suelo y condiciones de edificación y
-subdivisión predial son los establecidos para
-esta Zona C, con excepción de la altura de
-edificación, en que se permitirá una altura
-máxima de 35 m. No se permitirá la edificación
-aislada por sobre la continua.
+Los usos de suelo y condiciones de edificación y subdivisión predial son los establecidos para esta Zona C, con excepción de la altura de edificación, en que se permitirá una altura máxima de 35 m. No se permitirá la edificación aislada por sobre la continua.
 Zona D:
 a) Usos de Suelo
 a.1) Usos Permitidos:
@@ -374,10 +291,8 @@ Comercio Minorista
 Servicios públicos
 Servicios profesionales
 Servicios artesanales
-a.1.3) Talleres: se permitirán exclusivamente en el
-sector localizado al oriente de la Avda.
-Presidente Jorge Alessandri R., y siempre que
-los usos correspondan al listado siguiente:
+a.1.3) Talleres: se permitirán exclusivamente en el sector localizado al oriente de la Avda.
+Presidente Jorge Alessandri R., y siempre que los usos correspondan al listado siguiente:
 1. Envasado y conservación de fruta y legumbres
 - Envasado de pasas, frutos y legumbres secas
 - Elaboración de dulces, mermeladas y jaleas
@@ -393,8 +308,7 @@ los usos correspondan al listado siguiente:
 5. Fabricación de envases y cajas de papel y cartón.
 6. Fabricación de tarjetas, sobres y papeles de escribir con membrete, calendarios, afiches y etiquetas.
 7. Editoriales.
-8. Fabricación de productos farmacéuticos y
-medicamentos.
+8. Fabricación de productos farmacéuticos y medicamentos.
 9. Fabricación y reparación de máquinas y equipos de computación.
 10. Fabricación de aparatos fotográficos e instrumentos de óptica.
 11. Optica, fotografía y artículos oftalmológicos.
@@ -404,16 +318,28 @@ a.1.4) Bombas de bencina y Centros de Servicio Automotriz.
 a.1.5) Vialidad
 a.2) Usos prohibidos
 a.2.1) Equipamiento:
-i) De nivel metropolitano Salud: hospitales, cementerios.
+i) De nivel metropolitano
+Salud: hospitales, cementerios.
 Seguridad: bases militares, cuarteles y cárceles.
 Cultura: zoológicos.
-Deportes: grandes estadios, centros deportivos, medialunas, coliseos.
-Esparcimiento y turismo: hipódromos, parques de entretenciones y moteles.
-Comercio minorista: terminales de distribución, casa de remate o consignaciones; reciclajes de papeles, cartones, fierro, plásticos y botellas;
-venta de materiales de construcción, barracas de fierro, aluminio y madera; venta de casas prefabricadas y rodantes; venta de maquinaria pesada; venta de vehículos motorizados.
+Deportes: grandes estadios, centros deportivos,
+medialunas, coliseos.
+Esparcimiento y turismo: hipódromos, parques de
+entretenciones y moteles.
+Comercio minorista: terminales de distribución,
+casa de remate o consignaciones; reciclajes de
+papeles, cartones, fierro, plásticos y botellas;
+venta de materiales de construcción, barracas
+de fierro, aluminio y madera; venta de casas
+prefabricadas y rodantes; venta de maquinaria
+pesada; venta de vehículos motorizados.
 ii) De nivel comunal.
-Salud: cementerios, plantas y botaderos de basuras y estaciones de transferencia.
-a.2.2) Industria, Talleres (todos los no indicados como permitidos en el punto a.1.3) y actividades de servicio de carácter similar al industrial
+Salud: cementerios, plantas y botaderos
+de basuras y estaciones de transferencia.
+a.2.2) Industria, Talleres (todos los no indicados
+como permitidos en el punto a.1.3) y
+actividades de servicio de carácter similar
+al industrial
 a.2.3) Almacenamiento.
 a.2.4) Transporte:
 Terminales rodoviarios.
@@ -422,30 +348,36 @@ c) Frente Predial Mínimo: 10 m.
 d) Porcentaje Máximo de ocupación de suelo:
 Vivienda y Equipamiento: 60%
 Otros usos en primer nivel: 100%
-e) Sistema de Agrupamiento, Alturas y
-Distanciamientos:
-Aislado, Pareado o Continuo. Estos dos últimos sistemas de agrupamiento se permitirán hasta una altura máxima de 12 m. Por sobre esta altura sólo se permitirá la edificación aislada, cuya altura total se delimitará de acuerdo al Artículo 479 de la Ordenanza General de Construcciones y Urbanización. Esta mayor altura de la edificación aislada sobre la continua, no se permitirá en el sector comprendido entre los fondos de predios de la acera norte de la calle Rosas, por el norte; los fondos de predio de la acera sur de calle Moneda, por el sur; el costado poniente de Avda. Ricardo Cumming, por el oriente, y los fondos de predio de la acera oriente de calle Chacabuco, por el poniente.
-En el sector señalado no será aplicable esta disposición, manteniéndose en consecuencia las condiciones establecidas para la Zona "D", cuando se cumplan las siguientes condiciones:
-- Superficie predial mínima: 5.000 m²
-- Distancia mínima de 300 m., respecto de una Zona Típica o de un Sector de Conservación, medida desde el frente predial más cercano a dichas áreas.
-- Habilitación en subsuelo de la cuota de estacionamientos que determine la presente Ordenanza.
-- Destinar el 40% de la superficie a nivel de terreno a uso de área verde, considerando una profundidad de tierra mínima de 1,5 m. para posibilitar la plantación de especies arbóreas
-Para el uso de talleres, señalados en el Artículo 22, Zona D, punto a.1.3, la edificación deberá ser aislada en relación a los predios vecinos, cuando el inmueble colindante tenga destino actual de vivienda.
-No será aplicable esta disposición a los recintos destinados a usos complementarios de estas actividades
-Respecto a distanciamientos, regirá lo indicado en el Artículo 479 de la Ordenanza General de Construcciones y Urbanización, con excepción de las bombas de bencina y centros de servicio automotriz, donde se aplicará lo indicado en el Artículo 27 de la presente Ordenanza.
-f) Condiciones de Excepción para el Area Especial de la Zona D:
-En el Area Especial, graficada en el Plano No. PRS-02, se aplicarán todas las normas de la Zona D, con las siguientes excepciones:
-Sectores de Conservación D1 Calle Compañía (Museo Pedagógico)
+e) Sistema de Agrupamiento, Altura y Distanciamientos:
+Aislado, Pareado o Continuo.
+Estos dos últimos sistemas de agrupamiento se
+permitirán hasta una altura máxima de 12 m.
+Por sobre esta altura sólo permitirá la edificación
+aislada, cuya altura total se delimitará de acuerdo
+al artículo 2.6.3. de la Ordenanza General de
+Urbanismo y Construcciones.
+En el sector comprendido entre los fondos de
+predios de la acera norte de la calle Rosas, por el
+norte; los fondos de predios de la acera sur de
+calle Moneda, por el sur; el costado poniente de
+Avda. Ricardo Cumming, por el oriente y los fondos
+de predios de la acera oriente de calle Chacabuco,
+por el poniente, se permitirá una altura máxima de
+12 m., para todo sistema de agrupamiento. Dentro
+de este sector no se permitirá la edificación
+aislada sobre la continua.
+f) Condiciones de Excepción para el Area Especial
+de la Zona D:
+En el Area Especial, graficada en el Plano No.
+PRS-02, se aplicarán todas las normas de la Zona
+D, con las siguientes excepciones:
+Sectores de Conservación D1 Calle Compañía (Museo
+Pedagógico)
 i) El sistema de agrupamiento será Continuo.
-ii) La altura mínima de la edificación continua
-será de 4 m. y la máxima de 12 m., sobre esta
-altura sólo se permitirá la edificación
-aislada, cuya altura total se delimitará de
-acuerdo al Artículo 479 de la Ordenanza
-General de Construcciones y Urbanización.
-iii) El distanciamiento mínimo para la edificación
-aislada sobre la continua será de 5 m. a la
-línea oficial; y a otros deslindes.
+ii) La altura mínima de edificación continua será
+de 4 m. y la máxima de 12 m. No se permitirá
+construcción aislada sobre la continua.
+iii) ELIMINADO
 g) Los cambios de destino de los edificios, deberán
 cumplir con las siguientes condiciones:
 Sólo se permitirá la instalación de actividades
@@ -455,7 +387,8 @@ presente Ordenanza.
 Se deberá habilitar en el interior del predio el
 número de estacionamientos que determine el
 Artículo 25 de la presente Ordenanza
-Zona E: SUPRIMIDA Zona F:
+Zona E: SUPRIMIDA
+Zona F:
 a) Usos de Suelo
 a.1) Usos Permitidos:
 a.1.1) Equipamiento:
@@ -471,7 +404,8 @@ Zona G:
 a) Usos de Suelo
 a.1) Usos Permitidos:
 a.1.1) Equipamiento:
-i) De nivel metropolitano, esparcimiento y turismo. Hipódromos.
+i) De nivel metropolitano, esparcimiento y turismo.
+Hipódromos.
 a.2) Usos prohibidos: Todos los no indicados.
 b) Superficie Predial Mínima: No se permitirá subdivisión predial.
 c) Porcentaje Máximo de Ocupación del Suelo: 5%
