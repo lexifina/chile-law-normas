@@ -1,4 +1,5 @@
-AUTORIZA TRANSITORIAMENTE ACTIVIDAD PESQUERA INDUSTRIAL EN AREA DE RESERVA ARTESANAL QUE SEÑALA DE LA IV REGION
+AUTORIZA TRANSITORIAMENTE ACTIVIDAD PESQUERA INDUSTRIAL
+EN AREA DE RESERVA ARTESANAL QUE SEÑALA DE LA IV REGION
 Núm. 314.- Valparaíso, 5 de marzo de 1998.- Visto: Lo dispuesto en el D.F.L. Nº5, de 1983; la ley Nº18.892 y sus modificaciones cuyo texto fue fijado por el D.S Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el informe técnico del Consejo Zonal de Pesca de la III y IV Regiones.
 Considerando:
 Que la Ley General de Pesca y Acuicultura, en su artículo 47º, reserva a la pesca artesanal el ejercicio de las actividades pesqueras extractivas en una franja del mar territorial de cinco millas medidas desde las líneas de base normales, a partir del límite norte de la República y hasta el paralelo 41°28,6' L.S., y alrededor de las islas oceánicas, así como también las aguas interiores del país.
