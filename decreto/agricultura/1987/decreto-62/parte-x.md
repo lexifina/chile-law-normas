@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Sexagésima Cuarta Exposición Ganadera, Agrícola e Industrial de Osorno, organizada por la Sociedad Agrícola y Ganadera de Osorno, que se realizará en la ciudad de Osorno entre los días 01 al 09 de Noviembre de 1987, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecida en la ley No. 11.534.
