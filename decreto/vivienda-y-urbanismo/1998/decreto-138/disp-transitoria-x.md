@@ -1,0 +1,2 @@
+Artículo transitorio.- La facultad dispuesta por el presente decreto regirá por el plazo de un año contado desde la fecha de su publicación en el Diario Oficial, pudiendo aplicarse a partir de esa fecha, incluso a beneficiarios de llamados efectuados con anterioridad, por ser más favorable para ellos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
