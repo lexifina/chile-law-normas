@@ -1,0 +1,2 @@
+1. Acéptase la renuncia voluntaria presentada por el Brigadier General señor Ernesto Videla Cifuentes (RUN: 3.423.156-7) a su designación como Secretario Ejecutivo de la Secretaría Ejecutiva de Cooperación Económica e Integración Física con la República Argentina y a la Presidencia de la Representación Nacional en la Comisión Binacional chileno - argentina.
+2. Los efectos del presente Decreto, rigen a contar del 07 de noviembre de 1988.
