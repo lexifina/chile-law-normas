@@ -1,0 +1,1 @@
+Artículo segundo.- Durante los ciento veinte días siguientes a la publicación de esta ley, los pescadores artesanales de la Primera y Segunda Regiones que se encuentran actualmente en lista de espera, podrán inscribirse en el Registro Regional Artesanal que lleva el Servicio Nacional de Pesca, en las pesquerías de anchoveta y sardinas.
