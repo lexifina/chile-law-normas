@@ -1,0 +1,1 @@
+Por cuanto ordeno que se publique por lei, insertándose en el Boletín.- Dado en el Palacio Directorial de Santiago, a 24 de julio de 1823.- Freire.- Mariano de Egaña.- (Boletín, Libro I, año 1823, pájina 134).
