@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 01 de Agosto de 1989, la renuncia voluntaria presentada a su cargo por el Dr. Jorge Gerardo Bartolucci Johnston, RUN. 5.743.609-3, Secretario Ministerial de Salud de la y Región, grado 4° E.U., correlativo 60 titular del Ministerio de Salud.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo.
