@@ -1,0 +1,2 @@
+AUTORIZA AL MINISTERIO DE OBRAS PUBLICAS PARA INTEGRAR Y PARTICIPAR EN LA FORMACION Y CONSTITUCION DEL COMITE NACIONAL CHILENO DE GRANDES PRESAS
+Núm. 172.- Santiago, 21 de marzo de 1996.- Vistos: Lo establecido en la Ley N° 19.367, de 02.02.95; la Ley 19.430, de presupuesto para el año 1996, de 11.12.95, y la facultad que me confiere el artículo 32 N° 8 de la Constitución Política de la República de Chile, D e c r e t o:
