@@ -1,0 +1,1 @@
+Apruébase el Reglamento de Funcionamiento Interno del Consejo Ecónomico Social y Comunal de la Ilustre Municipalidad de Arica, que se agrega como anexo al presente decreto y que se entiende forma parte integrante del mismo.
