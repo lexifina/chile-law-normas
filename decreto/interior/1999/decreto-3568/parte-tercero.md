@@ -1,0 +1,1 @@
+Artículo tercero: Concédese, por gracia, a cada una de las siguientes personas: Manuel Alejandro Arriagada Avila, Rut. 15.987.294-7, María Victoria Oyarce Carvajal, Rut. 18.968.851-2; Matías Iván Toledo Avila, Rut. 18.847.790-9, una pensión equivalente a un ingreso mínimo mensual.
