@@ -1,0 +1,7 @@
+REGLAMENTA EMISION DE DOCUMENTO QUE INDICA Santiago, 23 de Enero de 1992.- Hoy se ha resuelto lo que sigue:
+Núm. 188 exenta.- Vistos: Lo dispuesto en el artículo 6°, letra A, N° 1, y en el artículo 88, del Código Tributario, contenido en el artículo 1° de Decreto Ley N° 830, de 1974, y en las Resoluciones Exentas N° 551, y N° 1.414, de 29 de Mayo de 1975 y de 27 de Octubre de 1978 de este Servicio, respectivamente, y
+Considerando:
+Que, en relación a la actividad de transporte de carga ajena desarrollada por contribuyentes obligados a declarar la renta efectiva, según contabilidad completa, se generan una serie de prestaciones de servicios ocasionales, que no exceden del máximo de días establecido en el inciso tercero del artículo 88 del Código Tributario, y que son efectuados por contribuyentes de difícil fiscalización, quienes prácticamente no están en condiciones de emitir correctamente la boleta por servicios personales exigibles en estos casos;
+Que, no se considera suficiente en esta situación disponer que la boleta respectivamente sea emitida por el beneficiario del servicio, toda vez que dicho documento no contiene toda la información que se requiere para un adecuado control de este tipo de operaciones, y
+Que, en relación a lo anterior resulta conveniente que el documento que reemplace dicha boleta contenga una serie de antecedentes relacionados con los gastos que en general se efectúan durante el transporte de carga ajena, a fin de poder identificar debidamente este tipo de desembolsos.
+Se resuelve:
