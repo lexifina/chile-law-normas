@@ -1,0 +1,1 @@
+Artículo 3.o Los actuales funcionarios del Ministerio de Relaciones Exteriores que se encuentren ocupando un cargo que de acuerdo a las normas vigentes requiere de requisitos especiales, podrán ser designados para desempeñar esos mismos cargos aun cuando no estuvieren en posesión de dichos requisitos.
