@@ -324,25 +324,46 @@ CPI: Consumer Price Index (USA), correspondiente al tercer
 mes anterior al cual se aplique la indexación.
 CPIo: Consumer Price Index (USA), correspondiente al mes de
 enero de 1998 (161,6).
-(: Coeficiente que multiplica el precio de la energía para tomar en cuenta la desviación que presente la energía embalsada en el lago Laja más el embalse Colbún y más el embalse de central Canutillar respecto de 2130,37 GWh, energía embalsada esperada al 1º de julio de 1998.
+(: Coeficiente que multiplica el precio de la energía
+para tomar en cuenta la desviación que presente la
+energía embalsada en el lago Laja más el embalse
+Colbún y más el embalse de central Canutillar
+respecto de 2130,37 GWh, energía embalsada esperada
+al 1º de julio de 1998.
 Valores de (:
-Período abril a junio de 1998: 1,0
-Desde el 1º de julio de 1998 en adelante: 1,0207 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.7.98 es inferior a 1726,793 GWh; 0,9852 si esa energía embalsada es superior a 2555,992 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
+Período abril a junio de 1998: 1,0 Desde el 1º de julio de 1998 en adelante: 1,0207 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.7.98 es inferior a 1726,793 GWh; 0,9852 si esa energía embalsada es superior a 2555,992 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
 PPDA, PPDC, PPDPA, PPDPN, PPDPP: Precio del petróleo Diesel en Antofagasta, Coyhaique, Punta Arenas, Puerto Natales y Puerto Provenir, respectivamente (en $/m3).
-PPDAo: Precio del petróleo Diesel en Antofagasta vigente 71.241$/m3.
-PPDCo: Precio del petróleo Diesel en Coyhaique vigente 82.091$/m3.
-PPDPAo: Precio del petróleo Diesel en Punta Arenas vigente 74.831$/m3.
-PPDPNo: Precio del petróleo Diesel en Puerto Natales vigente 103.828$/m3.
-PPDPPo: Precio del petróleo Diesel en Puerto Porvenir vigente 103.907$/m3.
-GNo: Precio del gas natural en Punta Arenas, Puerto Natales y Puerto Porvenir vigente en $/m3 (23,8492).
+PPDAo: Precio del petróleo Diesel en Antofagasta vigente
+71.241$/m3.
+PPDCo: Precio del petróleo Diesel en Coyhaique vigente
+82.091$/m3.
+PPDPAo: Precio del petróleo Diesel en Punta Arenas vigente
+74.831$/m3.
+PPDPNo: Precio del petróleo Diesel en Puerto Natales vigente
+103.828$/m3.
+PPDPPo: Precio del petróleo Diesel en Puerto Porvenir vigente
+103.907$/m3.
+GNo: Precio del gas natural en Punta Arenas, Puerto
+Natales y Puerto Porvenir vigente en $/m3 (23,8492).
 PFOA: Precio del Fuel Oil Nº 6 en Antofagasta (en $/ton).
-PFOAo: Precio del Fuel Oil Nº 6 en Antofagasta vigente 43.953 $/ton.
-PIFOC: Precio del IFO 180 en Coyhaique, en $/ton, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo.
-PIFOCo: Precio del IFO 180 en Coyhaique incluidos los efectos del Fondo de Estabilización de Precios del Petróleo vigente 94.988 $/ton.
-d1: Tasa arancelaria aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique.
-d1o: Tasa arancelaria vigente aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique (6%).
-d2: Tasa arancelaria aplicable a equipos electromecánicos en el resto del país.
-d2o: Tasa arancelaria vigente aplicable a equipos electromecánicos en el resto del país (11%).
+PFOAo: Precio del Fuel Oil Nº 6 en Antofagasta vigente
+43.953 $/ton.
+PIFOC: Precio del IFO 180 en Coyhaique, en $/ton, incluidos
+los efectos del Fondo de Estabilización de Precios
+del Petróleo.
+PIFOCo: Precio del IFO 180 en Coyhaique incluidos los efectos
+del Fondo de Estabilización de Precios del Petróleo
+vigente 94.988 $/ton.
+d1: Tasa arancelaria aplicable a equipos electromecánicos
+en las zonas francas de extensión de Punta Arenas e
+Iquique.
+d1o: Tasa arancelaria vigente aplicable a equipos
+electromecánicos en las zonas francas de extensión de
+Punta Arenas e Iquique (6%).
+d2: Tasa arancelaria aplicable a equipos electromecánicos
+en el resto del país.
+d2o: Tasa arancelaria vigente aplicable a equipos
+electromecánicos en el resto del país (11%).
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
 Las fórmulas de indexación se aplicarán en las condiciones establecidas en el artículo Nº 104 del DFL Nº 1 de 1982, del Ministerio de Minería.
 2. CONDICIONES DE APLICACION
@@ -369,9 +390,9 @@ en que:
 PNET: Precio de nudo de la energía en la subestación
 principal más cercana en nivel de voltaje igual o
 superior a 154 KV.
-PNTP: Precio de nudo de la potencia de punta en la
-subestación principal más cercana en nivel de voltaje
-igual o superior a 154 KV.
+PNPT: Precio de nudo de la potencia de punta en la
+subestación principal más cercana en nivel de
+voltaje igual o superior a 154 KV.
 DEM: Suma de todas las demandas máximas en horas de punta
 vigentes para fines de facturación en nivel de
 voltaje de alta tensión de distribución y superiores,
@@ -444,8 +465,7 @@ e) Energía reactiva comprendida entre 6,917
 el 50% y el 80% de la energía activa, se
 cobrará por cada kVArh.
 f) Exceso de energía reactiva sobre el 8,643
-80% de la energía activa, se cobrará por
-cada kVArh.
+80% de la energía activa, se cobrará por cada kVArh.
 3.1.2 Durante las horas de punta, se medirán la energía activa y reactiva, aplicándose los siguientes cargos a la energía reactiva consumida durante dicho período en el Sistema Interconectado Central.
 Precio
 $/kVArh
@@ -511,8 +531,7 @@ CBTPi : Cargo por transformación de potencia de punta desde
 la subestación troncal de generación-transporte i
 hasta el nivel de distribución, explicitado en
 1.2. ($/kW/mes).
-CBLP : Cargo por transporte de potencia a nivel de
-distribución, explicitado en 1.2. ($/kW/mes/km).
+CBLP : Cargo por transporte de potencia a nivel de distribución, explicitado en 1.2. ($/kW/mes/km).
 n : Número de subestaciones troncales de
 generación-transporte consideradas en la
 determinación de los precios Pe y Pp
