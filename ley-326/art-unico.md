@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse los tratados de Paz i Amistad, de Trasferencia de Territorio i de Comercio, firmados en Santiago el 18 de Mayo del corriente año, entre los Plenipotenciarios de Chile i de Bolivia i los Protocolos complementarios de 28 del mismo mes.
