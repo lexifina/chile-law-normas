@@ -1,1 +1,0 @@
-2° Anótese, publíquese en el Diario Oficial, comuníquese a Depto. de Finanzas, Sub Depto. Tránsito y Rentas Municipales y archívese.- Guillermo Pérez de Arce Letelier, Alcalde.- María Gioconda Aranis Rodríguez, Secretaría Municipal.
