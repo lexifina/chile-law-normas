@@ -1,0 +1,1 @@
+Artículo cuarto: Concédese por Gracia, a cada una de las siguientes personas: Eufemia Celinda Mardones Lagos, RUT 15.628.810-1; Carlos Alberto Mardones Mardones, RUT 17.591.362-9; Cinforiano Alejandro Salazar Mardones, RUT 18.099.970-1; una pensión equivalente al 25% de un ingreso mínimo mensual.
