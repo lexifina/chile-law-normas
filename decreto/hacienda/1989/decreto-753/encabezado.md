@@ -1,0 +1,3 @@
+EXCEPTUA VEHICULO DE OBLIGACION QUE INDICA Y LO AUTORIZA PARA CIRCULAR EN DIAS QUE SEÑALA
+Núm. 753.- Santiago, 30 de Agosto de 1989.- Vistos: El Oficio Ord. No. 2.791, de 21 de agosto de 1989, de Polla Chilena de Beneficencia lo dispuesto en los artículos 1° y 3° del Decreto Ley No. 799, de 1974 y Teniendo presente que, por la naturaleza de las funciones de Polla Chilena de Beneficencia, es necesario que el vehículo de dicha Empresa, que más adelante se indica, pueda mantenerse en funcionamiento los días sábados en la tarde, domingos y festivos y, asimismo, exceptuarlo de la obligación de llevar pintado el respectivo distintivo estatal.
+Decreto:
