@@ -1,6 +1,6 @@
 # Decreto 249 EXENTO de 1991, Municipalidad de Galvarino: MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=96298&idVersion=1992-01-21>
-- Date: 1992-01-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de enero de 1992 (1992-01-21); publicada en el Diario Oficial el 21 de enero de 1992, promulgada el 30 de diciembre de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=96298&idVersion=1993-01-30>
+- Date: 1993-01-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de enero de 1993 (1993-01-30))
 - Text layer: html
 - Units: full text (no article headings found)
