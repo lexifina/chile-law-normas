@@ -1,1 +1,0 @@
-1º Desígnase, por un nuevo período de dos años, a contar del 31 de marzo de 2002, a don Sergio Cristián Palma Arancibia, RUT Nº 7.016.527-9, Director del Servicio Nacional de Aduanas, como integrante de la Comisión Resolutiva creada por el decreto ley Nº 211, de 1973.
