@@ -1,1 +1,0 @@
-Artículo 309.- Antes de iniciarse estas excavaciones, el constructor dará cuenta a las empresas de alumbrado, agua potable, alcantarillado, teléfonos, y demás que tengan servicios subterráneos, de los trabajos que va a ejecutar, a fin de que éstas tomen las precauciones necesarias para evitar entorpecimientos en sus servicios.
