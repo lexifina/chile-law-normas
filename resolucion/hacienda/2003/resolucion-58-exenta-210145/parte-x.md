@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado.
+Certifícase la calidad de agente retenedor de chatarra del Impuesto al Valor Agregado en la adquisición de chatarra, de acuerdo a las disposiciones de la resolución exenta Nº 7 de 28 de enero de 2003, publicada en el Diario Oficial de fecha 3 de febrero de 2003, a Productos Chilenos de Acero Ltda., RUT Nº 78.803.130-0.
+La presente resolución deberá ser publicada en el Diario Oficial por cuenta y costo del peticionario, dentro de los quince días corridos siguientes a la fecha de su emisión y entrará en vigencia a contar del día primero del mes siguiente al de su publicación.
