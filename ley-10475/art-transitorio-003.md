@@ -1,4 +1,1 @@
-Artículo 3°. Durante los primeros años de vigencia de esta ley la rebaja a que se refieren los artículos 22 y 24 se hará de acuerdo con las normas que a continuación se indican: respecto de las pensiones señaladas en los letras a), c) y d) del artículo 8°.
-Las pensiones que se concedan hasta el 31 de Diciembre de 1953 se disminuirán en el 10% de la tasa de rebaja que habría resultado de aplicar el artículo 22; este porcentaje de disminución se aumentará en 10% en cada año siguiente, de manera que desde el 1° de Enero de 1962 se aplicará íntegramente la tasa de rebaja del mencionado artículo.
-En los casos de reliquidación de pensión de acuerdo con lo establecido en el inciso cuarto del artículo 23, se mantendrá el porcentaje original de disminución que tenía la pensión, aplicada a la nueva tasa de rebaja que resulte de la reliquidación.
-No tendrán derecho a disfrutar del régimen que establece este artículo, los imponentes o sus beneficiarios que opten por no hacer el reintegro que establecen los artículos 20 y 24.
+Art. 3° Derogado.
