@@ -1,0 +1,1 @@
+ARTICULO Nº 118.- Los extintores se ubicarán en sitios de fácil acceso y clara identificación, y estarán en condiciones de funcionamiento máximo. Ninguno de ellos, deberá estar a más de 23 metros del lugar habitual de algún trabajador. Se colocarán a una altura máxima de 1.30 metro, medido desde el suelo hasta la base del extintor.

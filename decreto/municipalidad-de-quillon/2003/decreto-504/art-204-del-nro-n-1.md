@@ -1,0 +1,1 @@
+ARTICULO Nº 204.- La limpieza de acequias, canales, cursos de agua y desagües de aguas lluvias que atraviesan los sectores urbanos y de expansión urbana, corresponden prioritariamente a sus dueños, sin perjuicio de la obligación municipal de concurrir a la limpieza de los mismos cuando estén obstruidos por basuras, desperdicios y otros objetos arrojados a ellos.

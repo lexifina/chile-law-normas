@@ -1,0 +1,1 @@
+ARTICULO Nº 100.- Las paredes interiores, los cielos rasos, puertas y ventanas y demás elementos estructurales, serán mantenidos en buen estado de limpieza y conservación y serán pintados, cuando el caso lo requiera, de acuerdo a la naturaleza de las labores que se ejecuten.

@@ -1,0 +1,1 @@
+ARTICULO Nº 109.- Donde laboren hombres y mujeres, deberán existir servicios higiénicos independientes y separados. Será responsabilidad del empleador, mantenerlos protegidos del ingreso de vectores de interés sanitarios, y del buen estado de funcionamiento y limpieza de sus artefactos.

@@ -1,0 +1,1 @@
+ARTICULO Nº 181.- El comité evaluará excepcionalmente a aquellos postulantes que sin cumplir con las exigencias de rendimiento académico anteriores, cuenten con informes educacionales y/o diagnósticos de dificultad en el aprendizaje, los que deberán ser debidamente acreditados.

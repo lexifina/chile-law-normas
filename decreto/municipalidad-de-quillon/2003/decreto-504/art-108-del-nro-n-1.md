@@ -1,0 +1,2 @@
+ARTICULO Nº 108.- Todo lugar de trabajo deberá contar con servicios higiénicos, que dispondrán como mínimo de excusado y lavatorio. Cada excusado se colocará en un compartimiento con puerta, separados por medio de divisiones permanentes.
+Cuando el trabajo implique contacto con sustancias tóxicas o cause suciedad corporal, deberá disponer de duchas con agua fría y caliente para los trabajadores afectados. Si se utiliza un calentador de agua a gas, éste deberá estar instalado en el exterior al igual que la chimenea de descarga de los gases de combustión.

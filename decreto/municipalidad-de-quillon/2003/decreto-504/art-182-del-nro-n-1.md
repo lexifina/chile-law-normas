@@ -1,0 +1,2 @@
+ARTICULO Nº 182.- En cada año, se abrirá un proceso ordinario de postulaciones a becas, el que será comunicado oportunamente por el Departamento Social de la Municipalidad de Quillón y que procurará difundirlo de tal forma que todos aquellos puedan ser beneficiados tengan noticia del mismo.
+Sin perjuicio de lo anterior, frente a casos calificados, y cuyas causas o circunstancias se verifiquen con posterioridad al proceso ordinario de postulación, podrán solicitar extraordinariamente que su situación sea evaluada, a fin de determinar si puede ser objeto de un beneficio.

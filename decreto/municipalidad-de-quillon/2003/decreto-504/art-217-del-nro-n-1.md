@@ -1,0 +1,1 @@
+ARTICULO Nº 217.- Queda prohibido botar escombros, y en general, toda clase de objetos y desechos sólidos en los bienes nacional de uso público, los cuales sólo podrán depositarse temporalmente en la vía pública bajo circunstancias de catástrofes y permisos de construcción previa autorización de la Dirección de Obras Municipales.

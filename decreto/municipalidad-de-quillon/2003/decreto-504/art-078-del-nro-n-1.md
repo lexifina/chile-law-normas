@@ -1,0 +1,2 @@
+ARTICULO Nº 78.- No se otorgará Patente de Alcohol para el funcionamiento de Cabarés, Peñas Folclóricas, Cantinas, Bares, Pubs, Tabernas, Salones de Bailes y Discotecas, que estén ubicados a menos de cien metros de establecimientos Educacionales, de Salud, penitenciarios, de recintos militares o policiales, de terminales y garitas de la movilización colectiva. ( Art. 8 de la Ley de Alcoholes)
+La distancia se medirá entre los extremos más próximos de los respectivos establecimientos, tomando la línea de acceso principal más corta, por aceras, calles y espacio de uso público.

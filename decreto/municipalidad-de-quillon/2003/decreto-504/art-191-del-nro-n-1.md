@@ -1,0 +1,3 @@
+ARTICULO Nº 191.- Quienes son beneficiarios de becas, y pretendan mantener y/o renovar dicho beneficio deberá acreditar ante la Municipalidad que su situación académica y económico social no ha variado respecto de aquella que presentaban en el momento de la asignación del beneficio.
+Dicha acreditación deberá efectuarse, a lo menos, una vez por semestre académico, sin perjuicio que la Municipalidad pueda recabar o exigir al beneficiario información relevante para mantener o modificar el beneficio concedido.
+Con todo, será obligatorio del beneficiario, acreditar su rendimiento académico y su asistencia escolar.

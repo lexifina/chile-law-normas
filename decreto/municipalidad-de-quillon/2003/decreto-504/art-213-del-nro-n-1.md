@@ -1,0 +1,1 @@
+ARTICULO Nº 213.- Se prohíbe hacer cualquier tipo de modificación de las riberas de los ríos, lagos, lagunas u humedales que signifiquen ganancia pérdidas de ellas, sin la debida certificación de estudios técnicos y su evaluación de Impacto Ambiental.

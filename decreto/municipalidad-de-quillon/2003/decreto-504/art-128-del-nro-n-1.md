@@ -1,0 +1,1 @@
+ARTICULO Nº 128.- La ocupación de un bien de uso público mediante concesión u otra modalidad, en conformidad a lo establecido en el número cuatro del artículo Nº 41 de la Ley Nº3.060 de Rentas Municipales, pagará semestralmente por ocupación del suelo o del subsuelo, por m2 o fracción la suma de 0,003 UTM.

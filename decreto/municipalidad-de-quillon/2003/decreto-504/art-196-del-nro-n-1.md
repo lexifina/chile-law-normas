@@ -1,0 +1,2 @@
+ARTICULO Nº 196.- Las becas de enseñanza superior, consistirán en el pago de matrícula o un porcentaje de ella, sea que ésta se otorgue en una Universidad Estatal o privada o Instituto Formación Técnico o profesional, siempre y cuando cuente la institución y la carrera referida con el reconocimiento del Ministerio de Educación.
+Asimismo, con cargo a la beca, se podrá financiar total o parcialmente el arancel de la misma, esto es, el valor total que la casa de estudios superiores cobra anualmente al becario conforme a sus políticas y disposiciones internas.

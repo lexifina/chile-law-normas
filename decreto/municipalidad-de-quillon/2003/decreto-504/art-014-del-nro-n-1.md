@@ -1,0 +1,1 @@
+ARTICULO Nº 14.- Se norma sobre la determinación del costo real del servicio de aseo domiciliario que corresponde cancelar a cada vivienda o unidad habitacional, local, oficina, kiosco y sitio eriazo.

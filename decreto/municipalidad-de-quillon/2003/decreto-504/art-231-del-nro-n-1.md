@@ -1,0 +1,1 @@
+ARTICULO Nº 231.- La Municipalidad o empresa por ella contratada será responsable de retirar la basura domiciliaria entendiéndose por tal la que resulte de la permanencia de las personas en casas habitaciones, establecimientos educacionales y de salud municipalizados, y los productos de aseo de los locales comerciales y barridos de calles.
