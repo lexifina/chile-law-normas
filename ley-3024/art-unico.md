@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Restablécese en la suma de trece mil novecientos pesos ($ 13,900) la asignacion que consulta para el Hospital de Castro, el ítem 2,129 del Presupuesto vijente del Ministerio del Interior.
+El mayor gasto de ocho mil novecientos pesos ($ 8,900) que importa este establecimiento, se imputará a la suma que consulta el ítem 3,543 del espresado Presupuesto, la que quedará reducida a la cantidad de $ 87,100.
