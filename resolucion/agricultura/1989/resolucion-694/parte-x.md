@@ -1,2 +1,0 @@
-Dispónese requisitos fitosanitarios necesarios de cumplir para autorizar la internación de semillas de Citrus spp, Poncirus trifoliata e híbridos desde Estados Unidos de N.A. y Nueva Zelandia que a continuación se señalan:
-Venir amparadas por un Certificado Fitosanitario Oficial del país de origen en que se consigne que las semillas han sido sometidas a un tratamiento en agua caliente a 125º F por 10 minutos, posteriormente tratamiento de inmersión en solución de hipoclorito de sodio (200 ppm) por un minuto y lavado posterior en agua corriente y secado.
