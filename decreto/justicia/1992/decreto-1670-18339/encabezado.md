@@ -1,0 +1,2 @@
+DEJA SIN EFECTO DECRETO N° 1057, Y RECTIFICA DECRETO N° 217, AMBOS DE 1992, EN EL SENTIDO QUE INDICA Santiago, 10 de diciembre de 1992.- Hoy se decretó lo que sigue:
+Núm. 1.670.- Vistos: lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y en los decretos supremos N° 217, de 10 de febrero de 1992 y N° 1057, de 24 de agosto de 1992, todos del Ministerio de Justicia y habida consideración que se incurrió en un error de hecho, Decreto:
