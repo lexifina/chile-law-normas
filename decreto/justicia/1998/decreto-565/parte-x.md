@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Valparaíso'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de febrero y 8 de mayo de 1998, otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín, y de Valparaíso, don Manuel Jordán López.
