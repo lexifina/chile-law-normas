@@ -1,0 +1,1 @@
+Artículo 66.- Los locales no habitables mencionados en la letra b) del artículo 65 deberán tener por lo menos una ventana que permita la entrada de aire y luz del exterior. El área de esta ventana no será inferior a 75% del límite señalado en el artículo 64.

@@ -1,0 +1,1 @@
+Artículo 12.- Los constructores especialistas podrán ejecutar directamente trabajos de su ramo, de cualquier valor, sin más limitaciones que las que fija en cada caso la Dirección de Obras Municipales.

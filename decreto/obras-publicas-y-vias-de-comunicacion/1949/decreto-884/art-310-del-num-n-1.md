@@ -1,0 +1,1 @@
+Artículo 310.- Las excavaciones deberán entibarse convenientemente en las partes en que la Dirección de Obras Municipales lo estime indispensable, sobre todo en el plano al costado de la vía pública. En este plano deberá colocarse, además, un cierro resistente que proteja a los transeúntes.

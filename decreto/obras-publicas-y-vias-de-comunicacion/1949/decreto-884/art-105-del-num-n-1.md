@@ -1,0 +1,2 @@
+Artículo 105.- Los caños de chimeneas deben sobresalir a lo menos 1.50 m. de la cubierta de la techumbre, midiéndose esta altura para los caños adosados a muros medianeros o divisorios, desde el nivel de la cubierta más alta que quede dentro de un círculo de radio igual a dos metros.
+La Dirección de Obras Municipales podrá exigir un aumento en la altura fijada en el inciso anterior, cuando se trate de chimeneas de calderas de calefacción y otros similares.

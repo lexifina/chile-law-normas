@@ -1,0 +1,1 @@
+Artículo 156.- Ningún teatro, sala de baile o de reunión podrá abrirse al uso público sin la inspección y aprobación previas de la construcción del edificio como de sus instalaciones eléctricas, de calefacción, de higiene y demás, por la Dirección de Obras Municipales.

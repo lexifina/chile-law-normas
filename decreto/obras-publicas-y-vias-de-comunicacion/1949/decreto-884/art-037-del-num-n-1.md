@@ -1,0 +1,2 @@
+Artículo 37.- 1.- La Dirección de Obras Municipales declarará caducado el permiso y archivará los antecedentes de toda obra que permaneciere sin trabajo durante más de seis meses, previa inspeccion y constancia del estado en que se encuentra.
+2.- La autorización para reanudar los trabajos se tramitará mediante una nueva solicitud que se tramitará en la forma reglamentaria y aprovechando el expediente que se había archivado.

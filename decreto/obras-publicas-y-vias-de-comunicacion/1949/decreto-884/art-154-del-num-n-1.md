@@ -1,0 +1,1 @@
+Artículo 154.- Las salas destinadas a los espectadores estarán provistas de dispositivos eficaces o de instalaciones mecánicas de ventilación y de calefacción, proyectadas en consideración a las condiciones climatéricas locales.

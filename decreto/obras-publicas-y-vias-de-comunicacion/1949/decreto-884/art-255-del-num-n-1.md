@@ -1,0 +1,1 @@
+Artículo 255.- Las disposiciones de este capítulo no se aplican a las construcciones que puedan quedar sometidas a la acción de cargas extraordinarias o de fuerzas repetidas o vibratorias. Las dimensiones de las diversas partes constitutivas de tales construcciones deberán justificarse por el cálculo.

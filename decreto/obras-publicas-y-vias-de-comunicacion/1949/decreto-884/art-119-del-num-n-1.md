@@ -1,0 +1,2 @@
+Artículo 119.- Los edificios de la zona Central del país que se destinen a externado y no dispongan de corredores o galerías amplios para la permanencia de los alumnos fuera de las horas de clases deben tener patios cubiertos de superficie adecuada.
+En la zona Norte del país, los edificios educacionales deberán tener parte de sus patios dispuesto con sombreadero o telones que protejan a los alumnos de la acción directa de rayos solares.

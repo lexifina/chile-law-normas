@@ -1,0 +1,1 @@
+Artículo 277.- Las presiones máximas admisibles podrán aumentarse hasta en un 20% en el caso de considerarse conjuntamente, y en su posición más desfavorable, las cargas verticales, la acción del viento y las fuerzas sísmicas, sin que puedan adoptarse dimensiones inferiores a las requeridas por las cargas estáticas actuando solas.

@@ -1,0 +1,2 @@
+Artículo 315.- 1.- Se deberá consultar un estanque de volumen calculado para asegurar la regulación del máximo horario de consumo en los edificios colectivos de habitaciones, en los edificios comerciales de oficinas y demás edificios de uso público, y de capacidad equivalente al consumo diario en los edificios industriales.
+2.- Este estanque deberá alimentarse con bomba elevadora cuando la altura del edificio lo exija. La bomba tomará el agua de un estanque auxiliar alimentado por la cañería matriz y estará provisto de válvula de cierre automático.

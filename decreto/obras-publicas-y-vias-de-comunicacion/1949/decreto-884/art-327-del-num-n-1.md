@@ -1,0 +1,1 @@
+Artículo 327.- Toda caldera de agua caliente deberá estar provista de una cañería de expansión de un diámetro de 25,4 mm. libre de válvula y que comunique con el exterior a un nivel más alto que el del estanque de expansión.

@@ -1,0 +1,1 @@
+Artículo 335.- En edificios destinados a departamentos que tengan más de 6 pisos, se instalarán por lo menos dos ascensores de pasajeros, o un ascensor de pasajeros y uno de servicio, siempre que este último sea fácilmente accesible por los ocupantes cuando aquél esté fuera de servicio.

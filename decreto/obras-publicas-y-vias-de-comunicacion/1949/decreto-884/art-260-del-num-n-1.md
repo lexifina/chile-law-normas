@@ -1,0 +1,1 @@
+Artículo 260.- Todo piñón antetecho o saliente que sobrepase más de 1 metro sobre la cadena colocada bajo el envigado del cielo del último piso, o del envigado de la techumbre, deberá limitarse superiormente con una cadena provista de una armadura no inferior a 5 cm2. de sección. Los pilares de los muros deberán empotrarse en ella.

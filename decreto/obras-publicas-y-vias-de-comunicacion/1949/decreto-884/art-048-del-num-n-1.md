@@ -1,0 +1,3 @@
+Artículo 48.- Cuando se trate de subdividir en lotes un sitio colindante con una vía pública, se acompañará a la solicitud:
+a) Memoria explicativa del proyecto;
+b) Plano de ubicación del terreno a escala no menor de 1:500, que abarque toda la propiedad que se propone subdividir o de la cual se proyecta segregar sitios, con indicación de los propietarios colindantes, líneas de deslinde de los lotes proyectados y sus dimensiones principales (frente a la vía pública, profundidad, ancho en el fondo y superficie calculada). Deberá cumplirse con lo dispuesto en las leyes 7,747, y 8,121, sobre subdivisión de predios.

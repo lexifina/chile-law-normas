@@ -1,0 +1,1 @@
+Artículo 92.- Son construcciones contra incendio, para los efectos de esta Ordenanza, las de hormigón armado, las de estructura metálica protegida y revestida que tengan suelos de hormigón armado y las de albañilería con losas de hormigón armado, siempre que no existan otros elementos combustibles que pavimentos, puertas, ventanas, zócalos y revestimientos interiores.

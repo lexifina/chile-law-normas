@@ -1,0 +1,1 @@
+Artículo 133.- Si la estructura del suelo de un teatro no es de material contra incendio, no podrá proyectarse en subterráneo o bajo la sala ningún depósito, maquinaria o instalación que pueda originar incendio.

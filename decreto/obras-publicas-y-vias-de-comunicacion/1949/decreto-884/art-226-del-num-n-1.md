@@ -1,0 +1,1 @@
+Artículo 226.- Los edificios que se construyan o destinen a establecimientos de baños, piscinas de natación o locales para educación física deben satisfacer, en cuanto les sean aplicables, las condiciones relativas a edificios públicos y las referentes a seguridad, higiene y fácil evacuación de los locales, en caso de incendio y pánico.

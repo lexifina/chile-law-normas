@@ -1,0 +1,1 @@
+Artículo 90.- No se permitirá techar los patios o pozos de luz, con excepción de lo dispuesto en la letra c) del artículo 81. Se exceptúan, además, los pozos de ventilación de que trata el artículo 88, en los cuales se podrá construir linternas con aberturas permanentes de no menos de 1/3 de área del pozo de ventilación.

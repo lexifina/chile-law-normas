@@ -1,0 +1,9 @@
+REEMPLAZA ORDENANZA GENERAL DE CONSTRUCCIONES
+Núm 884.- Santiago, 13 de Junio de 1949.- Vistos estos antecedentes, lo establecido en el artículo 91 del D.F.L. N.o 345, de 20 de Mayo de 1931, lo informado por la Dirección General de Obras Públicas en oficios N.os 5,715, de 24 de Octubre de 1947, 4, 209, de 23 de Agosto ppdo., y 0,876, de 5 de Marzo último, y lo informado por el Colegio de Arquitectos;
+Teniendo presente:
+Que por decreto N.o 942, de 23 de Mayo de 1945, del Ministerio de Obras Públicas y Vías de Comunicación, se designó una Comisión encargada de estudiar y proponer al Gobierno las modificaciones que deben introducirse a la Ordenanza General de Construcciones y Urbanización;
+Que dicha Comisión elaboró un proyecto que significaba una modificación de la Ley de Construcciones y Urbanización y posteriormente circunscribió su estudio a aquellos asuntos que no son materia de ley;
+Que la referida Comisión ha estudiado una nueva reglamentación relacionada con los asuntos que debe contener la Ordenanza General de Construcciones, sin innovar las actuales disposiciones sobre Urbanización;
+Que mientras se estudian las modificaciones a la Segunda Parte de la Ordenanza General de Construcciones y Urbanización, o sea, la relativa a la Urbanización, conviene dictar las normas reglamentarias que, de acuerdo con las actuales modalidades de las construcciones y las ideas fundamentales de las recomendaciones de la mencionada comisión, deban ponerse en práctica en lo futuro con el objeto de promover, en lo posible, economías en los trabajos de construcciones, tanto públicos como privados;
+Que las nuevas disposiciones constituirán un texto armónico que facilitará la consulta, estudio y aplicación de las normas sobre construcciones, y Considerando la facultad que me confiere la parte segunda del artículo 72 de la Constitución Política del Estado,
+Decreto:

@@ -1,0 +1,1 @@
+Artículo 91.- Cuando dos o más propietarios establezcan servidumbres legales o contractuales recíprocas para formar patios de luz o de ventilación comunes, éstos se considerarán como si pertenecieran a un predio único formado por el conjunto de los terrenos y edificios colindantes.

@@ -1,0 +1,1 @@
+Artículo 283.- Si el terreno de fundación está formado por capas de material suelto de poco espesor, sobre superficies irregulares de rocas o conglomerados, será necesario excavar aquéllas y establecer la fundación sobre terreno firme, tomando las debidas precauciones contra posibles empujes del material suelto sobre los cimientos por efecto sísmico.

@@ -1,0 +1,1 @@
+Artículo 41.- La formación de un nuevo barrio o población, la apertura de una calle o la subdivisión de todo o parte de una propiedad en sitios sólo puede llevarse a cabo con permiso de la autoridad municipal.

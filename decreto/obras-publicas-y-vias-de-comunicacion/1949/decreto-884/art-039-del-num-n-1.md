@@ -1,0 +1,1 @@
+Artículo 39.- Si se cambiare el constructor o algún profesional a cargo de la obra, el propietario o su representante dará aviso a la Dirección de Obras Municipales. Esta dejará constancia en la "Libreta de la Obra" del estado en que esta última se encontraba a la fecha de ser avisada del cambio.

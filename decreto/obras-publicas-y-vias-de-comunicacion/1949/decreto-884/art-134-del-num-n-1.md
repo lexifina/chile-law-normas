@@ -1,0 +1,6 @@
+Artículo 134.- Los teatros que no tengan su sala principal en primer piso deberán cumplir los requisitos siguientes:
+a) El edificio debe construirse en su totalidad de las clases A o B de la presente Ordenanza.
+b) Los vestíbulos, pasadizos y escaleras que conduzcan a las salas de espectáculos y demás destinadas al público deben ser independientes de los locales situados en el primer piso, y construídos con materiales contra incendio.
+c) No podrán consultarse departamentos bajo o encima del recinto ocupado por la sala del teatro, que puedan destinarse a depósito o para la venta de productos o materiales inflamables, o que puedan originar incendios.
+d) Las escaleras que den acceso a los departamentos del piso principal del teatro serán de tramos rectos separados por descansos y tendrán un ancho no inferior a 2 metros. No habrá más de 16 gradas por tramo y la altura de éstas no será mayor de 0.16 m. y el ancho no inferior a 0.30 m., debiendo mantenerse la condición: 2 h -/- a = 0.62 si se adoptaren cifras distintas de esos límites.
+e) El ancho total de los pasillos o zaguanes de salida, así como el de las puertas de acceso a los departamentos para el público, será equivalente a 1 m. por cada 125 espectadores que puedan transitar por ellos.

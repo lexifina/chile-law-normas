@@ -1,0 +1,1 @@
+Artículo 318.- Se deberá consultar sistema automático de elevación de las aguas residuales para los pisos que, por su nivel, no alcancen a evacuar por simple gravedad al colector público. La cañería deberá estar provista de una válvula de retención que impida la circulación en sentido contrario al normal.

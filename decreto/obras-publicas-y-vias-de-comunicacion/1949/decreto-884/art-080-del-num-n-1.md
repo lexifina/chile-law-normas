@@ -1,0 +1,1 @@
+Artículo 80.- Los Municipios dictarán las Ordenanzas locales relativas a las exigencias mínimas en materia de patios y otros espacios libres en los edificios, de acuerdo con las características de cada región; pero tales disposiciones no podrán establecer exigencias menos estrictas que las especificadas en los artículos siguientes:

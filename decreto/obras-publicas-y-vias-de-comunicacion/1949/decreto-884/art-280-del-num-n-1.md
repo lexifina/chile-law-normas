@@ -1,0 +1,1 @@
+Artículo 280.- En terrenos húmedos, o en los que existan aguas subterráneas a poca profundidad, se dispondrán capas aislantes a prueba de capilaridad o se construirán drenes, si la Dirección de Obras Municipales lo estimase necesario, para impedir que la humedad ascienda por lo muros de los edificios o que el agua subterránea socave las fundaciones.

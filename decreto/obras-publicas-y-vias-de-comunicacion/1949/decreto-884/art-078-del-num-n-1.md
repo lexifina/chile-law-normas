@@ -1,0 +1,1 @@
+Artículo 78.- No se permitirá construír sótanos habitables en lugares en que la napa de agua subterránea aflore a la superficie del suelo, a menos que se efectúe el drenaje del terreno, la impermeabilización perfecta del piso y de los muros, y se restablezca una ventilación adecuada.

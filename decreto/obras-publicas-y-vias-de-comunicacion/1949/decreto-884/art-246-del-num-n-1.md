@@ -1,0 +1,3 @@
+Artículo 246.- 1.- Las cifras señaladas en el artículo anterior son aplicables únicamente cuando las solicitaciones provengan del uso normal por personas, muebles, utensilios o cantidades pequeñas de mercaderías.
+La solicitación especial que pueda producirse por acumulación de libros, mercaderías, máquinas, cajas de fondos, vehículos, etc., se deberá considerar adicionalmente.
+2.- La Dirección de Obras Municipales, resolverá acerca de las sobrecargas que hayan de adoptarse para el cálculo en los talleres, bodegas o locales con maquinarias pesadas y cuando haya cargas que produzcan trepidaciones, teniendo en cuenta, al mismo tiempo, el recargo que haya de aplicarse para considerar las acciones dinámicas.
