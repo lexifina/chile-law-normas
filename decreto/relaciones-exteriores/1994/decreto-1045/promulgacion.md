@@ -1,0 +1,2 @@
+Regístrese, tómese razón y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Figueroa Serrano, Ministro de Relaciones Exteriores.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Eduardo Aninat Ureta, Ministro de Hacienda.- Narciso Irureta Aburto, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a US., para su conocimiento.- Raúl Orellana Ramírez, Embajador, Director General Administrativo.
