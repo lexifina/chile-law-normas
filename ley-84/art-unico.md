@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese la suma de diez mil pesos ($ 10,000) para el sostenimiento i demas gastos que demanden las reformas que se atienden en la clínica de matronas establecida en la Casa de Maternidad de Santiago.
