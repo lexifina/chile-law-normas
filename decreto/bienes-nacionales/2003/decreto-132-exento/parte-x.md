@@ -1,5 +1,5 @@
-Núm. 132 exento.- Santiago, 6 de marzo de 2003.- Adjudícase concesión onerosa directa a la sociedad "Petróleos Transandinos S.A." (YPF Petrans), R.U.T.
-96.720.740-3, del inmueble fiscal ubicado en Caleta Palillos, comuna y provincia de Iquique, I Región de Tarapacá, de una superficie de 278,08 hás (doscientas setenta y ocho coma cero ocho hectáreas), Plano Nº I-2-7883 C.R., Rol SII 2450-2, inscrito a Fs. 785 vta., Nº 1.003 Registro de Propiedad de 1979, CBR de Iquique. Deslindes:
+Núm. 132 exento.- Santiago, 6 de marzo de 2003.-
+Adjudícase concesión onerosa directa a la sociedad "Petróleos Transandinos S.A." (YPF Petrans), R.U.T. 96.720.740-3, del inmueble fiscal ubicado en Caleta Palillos, comuna y provincia de Iquique, I Región de Tarapacá, de una superficie de 278,08 hás (doscientas setenta y ocho coma cero ocho hectáreas), Plano Nº I-2-7883 C.R., Rol SII 2450-2, inscrito a Fs. 785 vta., Nº 1.003 Registro de Propiedad de 1979, CBR de Iquique. Deslindes:
 Norte: Terrenos fiscales en 1.592,25 ms. desde vértice PT1 a vértice PT2;
 Este: Camino público ruta A1 de Iquique a Tocopilla en 2.209 ms, desde vértice PT2 a vértice PT3;
 Sur: Camino proyectado en 243,20 ms. desde vértice PT3 a vértice PT4, que lo separa de propiedad de Antonio Segundo Sciaraffia Aedo, y
