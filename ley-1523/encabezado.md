@@ -1,0 +1,1 @@
+Lei de Presupuestos para 1902 Por cuanto el Congreso Nacional ha aprobado el proyecto de Lei de Presupuestos de gastos de la Administracion Pública para el año 1902, ascendente a la cantidad de cien millones trescientos sesenta i siete mil novecientos siete pesos cuarenta i cuatro centavos, suma que ha quedado distribuida en la forma que se manifiesta en el cuadro siguiente:
