@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese en el Diario Oficial e insértese en la recopilación de leyes y decretos de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Jorge Muñoz D.- Felipe Herrera.
