@@ -1,0 +1,2 @@
+Artículo único: Modifícase el Artículo Transitorio del Decreto Supremo de Educación Nº 548, de 1988, que "aprueba normas para la planta física de los locales educacionales que establecen las exigencias mínimas que deben cumplir los establecimientos reconocidos como cooperadores de la función educacional del Estado, según el nivel y modalidad de la enseñanza que impartan", de la siguiente forma:
+"Sustitúyese el guarismo 8 por 10".
