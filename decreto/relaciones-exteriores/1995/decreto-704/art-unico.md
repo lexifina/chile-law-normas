@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Cultural entre los Gobiernos de las Repúblicas de Chile y de India, suscrito el 13 de enero de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
