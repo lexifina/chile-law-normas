@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº 7, DE 1997
+(Resolución)
+Núm. 188.- Santiago.- Vistos: Lo dispuesto en el artículo 10º de la ley Nº 17.286; lo señalado en los artículos 1, 2, 3, 6 y 7 letras d), f), ñ), o) y r) de la ley Nº 18.755; lo indicado en la resolución Nº 7 de fecha 17 de enero de 1997, del Director Nacional del Servicio Agrícola y Ganadero y sus modificaciones; lo señalado en el decreto supremo Nº 165, de 28 de mayo de 1998, del Ministerio de Agricultura y la resolución Nº 36 de 23 de enero de 1995, de este Servicio; lo establecido en la resolución Nº 55, de 24 de enero de 1992, cuyo texto refundido, coordinado y sistematizado se fijó por resolución Nº 520, de 15 de noviembre de 1996, ambas de la Contraloría General de la República, y las facultades que invisto como Director Nacional Subrogante de la Institución.
+Considerando: La necesidad de adecuar el sistema de pago a quienes efectúan horas extraordinarias habilitadas para cumplir tareas de inspección en el territorio nacional.
+R e s u e l v o:
