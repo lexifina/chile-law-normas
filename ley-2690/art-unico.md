@@ -1,0 +1,1 @@
+Artículo único.- Concédese al mayor don José Antonio Monreal el abono de once meses i dieciocho dias que estuvo separado del Ejército por disolucion de la Escuela Militar i por reduccion del cuerpo en que servia.
