@@ -1,0 +1,1 @@
+Anótese, e infórmese, publíquese en el Diario Oficial de la República de Chile, Transcríbase a los Servicios Municipales, téngase presente en lugares destacados del Municipio para el conocimiento público. -Eduardo Araya Gálvez, Alcalde (S).- Víctor Escudero Failla, Secretario Municipal ( S) .
