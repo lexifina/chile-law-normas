@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir por lo que resta del presente año, hasta la cantidad de $ 3,555,55 oro de 18 d. en el pago del sueldo de un Secretario de Legacion en Méjico, quien no gozará de ninguna asignacion si fuere acreditado como Encargado de Negocios.
