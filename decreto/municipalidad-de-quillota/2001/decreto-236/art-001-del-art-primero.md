@@ -1,0 +1,1 @@
+Art. 1º.- La presente ordenanza regula la instalación de antenas tradicionales, parabólicas o de cualquier tipo. Torres y elementos para el servicio de radio, televisión, telefonía celular o personal y cualquier otro tipo de señales electromagnéticas o de comunicaciones en la comuna de Quillota.
