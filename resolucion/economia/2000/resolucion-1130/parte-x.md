@@ -1,3 +1,0 @@
-Por resolución N°1.130, de 21 de junio de 2000, de esta Subsecretaría, modifícase el numeral 1° de la resolución N°97 de 2000, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Jurel Trachurus murphyi, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral comprendido entre la III y IV regiones, señalada en el DS N°608 de 1997, del Ministerio de Economía, Fomento y Reconstrucción, en el área señalada en sus respectivas autorizaciones, en el sentido de agregar lo siguiente:
-Armador Nave
-ARAUCANIA DOS S.A. PESQUERA Tucano
