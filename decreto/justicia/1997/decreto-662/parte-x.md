@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Nuestra Señora de los Dolores", que podrá usar también el nombre de "O.N.G. Nuestra Señora de los Dolores", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 37, con fecha 24 de enero de 1997, en la Notaría Pública de Santiago, de don Raúl Iván Perry Pefaur.
