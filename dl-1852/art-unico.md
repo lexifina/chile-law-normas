@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Mantenimiento de los Caminos Internacionales de Vinculación entre la República de Chile y la República Argentina, suscrito en Buenos Aires, el 3 de Septiembre de 1976.
