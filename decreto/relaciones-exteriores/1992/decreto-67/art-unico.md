@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Tratado sobre Medio Ambiente y sus Protocolos Específicos Adicionales sobre Protección del Medio Ambiente Antártico y Recursos Hídricos Compartidos, suscritos entre la República de Chile y la República Argentina, en Buenos Aires, el 2 de agosto de 1991.
