@@ -1,0 +1,1 @@
+Artículo 2º: El Premio a la Excelencia Docente tiene como objeto dar un reconocimiento público a docentes cuyo desempeño profesional sea calificado de excelente por su comunidad, dando énfasis al valor de la función social que cumplen estos profesionales.
