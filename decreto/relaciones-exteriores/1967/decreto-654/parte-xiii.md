@@ -1,0 +1,2 @@
+Artículo XIII Franquicia Postal.
+Las Altas Partes Contratantes acuerdan hacer extensivo al Instituto Indigenista Interamericano, desde luego, en sus correspondientes territorios y entre unos y otros, la franquicia postal establecida por el Convenio de la Unión Postal, celebrada en la ciudad de Panamá el 22 de diciembre de 1936, y pedir a los miembros de dicha Unión que no suscribieren la presente Convención le hagan igual concesión.
