@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudio, Desarrollo y Capacitación a Todo Sur", que también podrá usar el nombre "Corporación a Todo Sur", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de diciembre de 2002 y 3 de octubre de 2003, otorgadas en la Notaría Pública de Concepción, de don Jorge Condeza Vaccaro.
