@@ -1,0 +1,2 @@
+Agrégase el siguiente Artículo tercero transitorio al decreto supremo Nº 789, de 1992, de Educación.
+''Artículo tercero transitorio: Durante el año 1999, los empleadores deberán pagar el perfeccionamiento realizado en el transcurso de los años 1996, 1997 y 1998, cuyos certificados de aprobación fueron reconocidos hasta el 31 de diciembre de 1998. En forma excepcional, podrán pagar el perfeccionamiento que se reconozca en el curso del presente año que se haya realizado y aprobado durante los años 1996, 1997 y 1998.''.
