@@ -1,0 +1,1 @@
+FIJA PLANTA DEL CONSEJO DE DEFENSA DEL ESTADO D.F.L N° 173.- Santiago, 25 de Enero de 1980.- Vistos: La facultad que me confiere el artículo 1° transitorio del decreto ley N° 2.573, de 1979, dicto el siguiente Decreto con fuerza de ley:
