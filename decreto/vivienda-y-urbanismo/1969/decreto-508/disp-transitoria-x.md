@@ -1,0 +1,2 @@
+Artículo transitorio.- No obstante las disposiciones de este reglamento, primarán sobre ellas las normas especiales que sobre adquisiciones contempla el artículo 71.o de la ley N.o 17.072, o las que posteriormente se contemplen en futuras leyes sobre esta materia.
+Por razones de urgencia, de acuerdo a lo previsto en el artículo 21.o, inciso 4, de la ley número 16.391 el presente decreto tendrá un trámite de toma de razón de 5 días.
