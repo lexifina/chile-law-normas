@@ -1,0 +1,1 @@
+Quinto.- Los Parques Nacionales de Turismo creados mediante este decreto quedarán bajo la exclusiva tuición y administración del Ministerio de Agricultura, el que ejercerá tales facultades a través del Departamento Forestal de la Dirección de Agricultura y Pesca, y no podrán ser destinados a otro objeto sin que así lo autorice una ley especial.
