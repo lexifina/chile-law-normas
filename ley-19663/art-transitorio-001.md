@@ -1,0 +1,1 @@
+Artículo 1°.- Las asignaciones de control y de responsabilidad, a que se refieren los artículos 1° y 2° de esta ley, se pagarán en el 33% de su valor a contar del 1° de enero del año 2000, y en el 100%, a partir del 1° de enero del año 2001.
