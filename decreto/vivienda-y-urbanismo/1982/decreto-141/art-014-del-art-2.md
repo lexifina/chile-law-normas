@@ -1,1 +1,3 @@
-Artículo 14º.- Los cierros exteriores podrán ser transparentes hasta un 100% u opacos hasta un 50% y de una altura máxima de 2 m.
+Artículo 14º.- En todas las esquinas de calles y pasajes, los muros de fachada o cierros opacos, ubicados en las líneas oficiales formarán ochavos, de una longitud de 4,00 metros, perpendicular a la bisectriz del ángulo que forman las líneas oficiales.
+Los cierros exteriores deberán ser, transparentes hasta en un 100% u opacos hasta en un 50%, excepto en el área del ochavo en que deben ser transparentes en un 100%, y de una altura máxima de 2,00 metros.
+En el sector S-13 todos los cierros deberán ser transparentes en un 100% y de una altura máxima de 2 m. o cercos vivos de una altura máxima de 1 m.
