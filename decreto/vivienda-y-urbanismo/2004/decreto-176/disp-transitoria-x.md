@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones a los decretos supremos Nº 62, de 1984; Nº 140, de 1990; Nº 117, de 2002 y Nº 40, de 2004, todos ellos de Vivienda y Urbanismo, contenidas en el presente decreto, regirán a partir de la fecha de su publicación en el Diario Oficial.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
