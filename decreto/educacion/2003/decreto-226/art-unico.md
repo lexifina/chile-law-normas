@@ -1,0 +1,1 @@
+Artículo único: Prorrógase la designación de don Alfredo Etcheberry Orthusteguy (cédula nacional de identidad Nº 2.926.560-7), como representante del Gobierno ante el Consejo de la Editorial Jurídica de Chile o Editorial "Andrés Bello", desde el 23 de junio de 2002 y hasta el 15 de julio de 2003.
