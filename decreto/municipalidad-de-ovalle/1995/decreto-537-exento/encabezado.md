@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DEL SISTEMA DE ESTACIONAMIENTO POR TIEMPO LIMITADO
+Núm. 537 exento.- Ovalle, 24 de Marzo de 1995.- Considerando: Las modificaciones efectuadas al Contrato de concesión del Sistema de Estacionamientos por tiempo limitado, celebrado con la Empresa E.C.M. Ingeniería S.A., adjudicataria de la Propuesta Pública No. 16/94, y Vistos: El Decreto Exento No. 1.845 de 25 de Octubre de 1994, publicado en Diario Oficial de 04 de Noviembre de 1994, lo dispuesto en los artículos 3º y 163º de la Ley 18.290 de Tránsito, lo prescrito por el DL 3.063 sobre Rentas Municipales y en uso de las facultades que me otorga la Ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
