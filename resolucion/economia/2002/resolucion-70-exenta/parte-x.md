@@ -1,0 +1,6 @@
+1º Autorízase a 5M S.A., RUT 96.720.950-3, representada legalmente por el Sr. Orlando Luis Encalada Holman, con domicilio en calle Av. España Nº 326, comuna de Talcahuano, VIII Región, como Laboratorio o Entidad de Certificación de los productos de gas y de combustibles líquidos que se indican en la Tabla del considerando 1º de la presente resolución.
+2º La presente autorización sólo será válida para ejercer con la infraestructura física y humana evaluada por SEC, en la dirección individualizada anteriormente y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente Res. Ex. y lo establecido en los protocolos SEC indicados en la Tabla, del considerando 1º, de la presente resolución.
+3º Establécese como número de inscripción de la Entidad de Certificación el Código 26.
+4º El profesional habilitado para firmar los certificados de aprobación correspondientes a dicho Laboratorio o Entidad de Certificación, y que cumple con los requisitos establecidos en la normativa legal vigente, será el siguiente:
+Sr. Moisés Elías Bravo Bravo, RUT 8.929.113-5
+5º La presente resolución exenta entrará en vigencia a partir de la fecha de publicación en el Diario Oficial, trámite que será de cuenta de 5M S.A.
