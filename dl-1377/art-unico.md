@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico de Cooperación Científica y Técnica, suscrito en Santiago, entre los Gobiernos de la República de Chile y la República Oriental del Uruguay, el 20 de Septiembre de 1975.
