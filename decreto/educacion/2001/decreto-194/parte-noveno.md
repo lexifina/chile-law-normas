@@ -1,0 +1,1 @@
+Artículo noveno: El gasto que demanda al Ministerio de Educación para el año 2001 el pago del subsidio del arancel de la Prueba de Aptitud Académica, se imputará de la siguiente forma: 09.01.01.25.31.198 ley Nº 19.702 de Presupuestos del Sector Público para el año 2001.
