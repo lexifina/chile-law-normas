@@ -1,0 +1,1 @@
+A contar desde esta fecha, delégase en el Ministro del Trabajo y Previsión Social la facultad para firmar "Por orden del Jefe Supremo de la Nación" los decretos que declaran disueltos, cancelan personalidad jurídica y traspasan bienes de los sindicatos, federaciones y confederaciones de trabajadores del sector privado.
