@@ -1,0 +1,5 @@
+1º.- Créanse en la comuna de Cauquenes, dos juntas inscriptoras, una en Sauzal y otra en Pocillas, cuyos territorios jurisdiccionales se determinan en el número siguiente;
+2º.- En mérito de lo resuelto, en las comunas de la Provincia de Cauquenes funcionarán las siguientes juntas inscriptoras, con jurisdicción en los respectivos territorios comunales, salvo en los casos en que expresamente se señala:
+CAUQUENES: una en Cauquenes con jurisdicción en el territorio comunal, excepto los sectores correspondientes a Sauzal y Pocillas; una en Sauzal con jurisdicción en el territorio de la Circunscripción Civil del mismo nombre, y otra en Pocillas con jurisdicción en el sector limitado al Norte desde confluencia Río Perquilauquén con el Estero Piedras Amolar en línea recta con las altas cumbres de los Cerros del Gualve, prolongada en línea recta hacia el Oeste hasta el Estero Liucur ; al Sur, Límite Regional; al Este, Límite con Provincia de Linares, entre el Estero Piedras de Arnolar y el Río Riquén; y el Oeste, el Estero Liucurá desde el límite Norte hasta el Límite Regional.
+PELLUHUE: una en Curanipe.
+CHANCO: una en Chanco,
