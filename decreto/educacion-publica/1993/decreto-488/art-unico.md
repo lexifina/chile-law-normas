@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la total tramitación del presente decreto, por un período de dos años, a don Arturo Navarro Ceardi como representante del Gobierno ante el Consejo de la Editorial Jurídica de Chile o Editorial "Andrés Bello".
