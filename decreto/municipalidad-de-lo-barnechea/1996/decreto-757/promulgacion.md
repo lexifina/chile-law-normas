@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese en el Diario Oficial por la Secretaría Municipal, de acuerdo a las normas de la Ordenanza N° 1 de 8 de noviembre de 1992.- Marta Ehlers Bustamante, Alcaldesa.- Luis E. Valenzuela Candela, Secretario Abogado Municipal.
+Lo que comunico a Ud., para su conocimiento y fines consiguientes.- Saluda atentamente a Ud., Luis E. Valenzuela Candela, Secretario Abogado Municipal.
