@@ -1,0 +1,1 @@
+Anótese, Regístrese en la Contraloría General de la República, Regional Tarapacá, Publíquese, Comuníquese a la Ilustre Municipalidad de General Lagos y Archívese.- Hernán Sudy Pinto, Intendente Regional Tarapacá y Presidente del Consejo Regional de Desarrollo La Región.- Erika Briones Gálvez, Secretaría Ejecutiva Consejo Regional de Desarrollo Ia. Región Tarapacá.
