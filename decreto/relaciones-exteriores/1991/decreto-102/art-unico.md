@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo de Cooperación para la Reducción del Consumo, Prevención del Uso Indebido y Combate a la Producción y el Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito en Brasilia, Brasil, el 26 de Julio de 1990, entre los Gobiernos de la República de Chile y la República Federativa del Brasil.
