@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, publíquese en el Diario Oficial, comuníquese y archívese.- Por orden del Presidente de la República, René Edgardo Vásquez Pineda, Jefe Provincial Bienes Nacionales Valdivia.
