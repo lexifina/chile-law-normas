@@ -1,0 +1,2 @@
+1.- Establécese que la Planta del Personal de la Dirección General de Aeronáutica Civil para 1987, a contar de la fecha de publicación en el Diario Oficial del presente Decreto, será con los mismos Cargos, Escalafones y Grados aprobados por DS (Av.) Nº 1.107 de 18.11.86.
+2.- Cárguese el gasto que demande el cumplimiento del presente Decreto, al Subtítulo 21, Item 01, Asignación 001 del Presupuesto en moneda nacional de la Dirección General de Aeronáutica Civil para 1987.
