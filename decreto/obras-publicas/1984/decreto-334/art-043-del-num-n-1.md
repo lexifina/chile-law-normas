@@ -1,1 +1,0 @@
-Artículo 43°.- Toda discrepancia entre distintos documentos del contrato así como toda diferencia de interpretación de su contenido, será resuelta sin ulterior recurso por el Director General respectivo, sin perjuicio de las atribuciones correspondientes al Ministro de Obras Públicas y al Contralor General de la República.
