@@ -1,0 +1,1 @@
+Artículo 9º.- En la zona en que opere el Sistema de Regulación de Estacionamientos o de Parquímetros, todo vehículo deberá estacionarse correctamente en el respectivo espacio demarcado, de manera que no sobresalga ni ocupe parte alguna de otro lugar de estacionamiento.
