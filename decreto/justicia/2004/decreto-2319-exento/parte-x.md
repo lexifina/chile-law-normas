@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Atakkama - Chile", que podrá usar también el nombre "O.N.G. Atakkama - Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 25931-2002, con fecha 15 de octubre de 2002, ante el Notario Público de Santiago, don René Benavente Cash.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
