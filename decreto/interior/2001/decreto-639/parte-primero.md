@@ -1,0 +1,1 @@
+Artículo primero: Señálase como afectadas por la catástrofe derivada del fuerte movimiento telúrico acaecido en la zona norte del país, que en su mayor intensidad se manifestó el día 23 de junio del año en curso, a las comunas de Arica y Camarones de la provincia de Arica de la I Región de Tarapacá.
