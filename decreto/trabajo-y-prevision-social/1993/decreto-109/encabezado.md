@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DE LA AGENCIA DE COOPERACION INTERNACIONAL Núm. 109.- Santiago, 16 de Noviembre de 1993.- Vistos: los antecedentes adjuntos; lo dispuesto en el artículo 134 de la Ley N° 11.764 y su Reglamento, contenido en el decreto N°722, de 1955, del ex Ministerio de Salud Pública y Previsión Social; en la Ley N°18.989, Orgánica del Ministerio de Planificación y Cooperación; en el decreto ley N°249, de 1973, artículo 23, y sus modificaciones y la facultad que me confiere el artículo 32 N°8 de la Constitución Política de la República,
+Decreto:
+Apruébase el siguiente Reglamento del Servicio de Bienestar del Personal de la Agencia de Cooperación Internacional;
