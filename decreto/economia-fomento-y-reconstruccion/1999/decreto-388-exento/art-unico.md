@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 461 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la veda biológica del recurso Huepo (Ensis macha) establecida para la VIII Región, regirá durante la presente temporada de pesca, entre el 1 y el 30 de noviembre de 1999, ambas fechas inclusive.
