@@ -1,0 +1,4 @@
+Artículo único: Concédese, por gracia, a cada una de las siguientes personas: Héctor Evaldo Astete Concha, R.U.T.
+1.912.456-8, Alberto Coñian Carrillo, R.U.T. 6.118.957-2, Juan Chacón Sáez, R.U.T. 7.765.668-5, Carlos Raúl González, R.U.T. 2.164.091-3, Julio René Montiel 2.234.866-3, Jermán Segundo Oliva Molina, R.U.T. 2.137.710-4, Alfredo Rehel Molina, R.U.T. 3.964.284-0, José Aristeo Rosas Rosas, R.U.T.
+1.521.390-6, una pensión equivalente a 1,25 ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º, del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al Item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
