@@ -1,0 +1,1 @@
+Rectifícase el decreto N.o 6, de 16 de Septiembre de 1973, de este Ministerio, publicado en el Diario Oficial de fecha 20 del mismo mes, en el sentido de que el nombre correcto de la persona designada como Gerente General de la Sociedad Química y Minera de Chile S.A. (SOQUIMICH) es Sergio Maldonado Boggiano, y no como se indicaba en el mencionado decreto.
