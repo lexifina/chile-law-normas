@@ -1,2 +1,1 @@
-Artículo 4.o Los derechos al sueldo del grado superior que, al efectuarse los encasillamientos derivados de la aplicación de la presente ley, tuviere reconocidos el personal del Servicio, sólo procederán conforme a las escalas de sueldos del decreto con fuerza de ley N.o 40, de 1959, los que se ajustarán automáticamente a sus nuevos sueldos.
-La disposición establecida en el inciso segundo del artículo 10 sólo será aplicable con posterioridad a la fecha de vigencia de la presente ley,
+Artículo 4.o DEROGADO
