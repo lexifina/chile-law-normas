@@ -1,0 +1,1 @@
+Desígnase, a contar del día 11 de marzo de 2000, en el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, a don Patricio Alberto Cartagena Díaz (RUT Nº 9.901.947-6), abogado, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente decreto.
