@@ -1,0 +1,1 @@
+Artículo 26º bis: Las obras financiadas o patrocinadas por el municipio, en el caso de ocupación temporal del espacio público, quedarán exentas del pago de derechos por estos conceptos, sin perjuicio de los permisos correspondientes que debe otorgar la Unidad respectiva.
