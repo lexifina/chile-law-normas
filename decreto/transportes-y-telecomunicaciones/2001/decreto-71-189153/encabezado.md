@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON RIGOBERTO SANCHEZ FUENTES AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA I REGION DE TARAPACA
+Núm. 71.- Santiago, 5 de julio de 2001.- Vistos: La Constitución Política de la República de Chile, artículos 32º Nº 12; los artículos 7º, 141º y 142º de la ley Nº 18.834, y el artículo 62º de la ley Nº 19.175.
+Considerando: La carta de renuncia presentada por don Rigoberto Sánchez Fuentes, al cargo de Secretario Regional Ministerial de Transportes, grado 4 de la EUS, de la Planta Directiva de la Subsecretaría de Transportes,
+D e c r e t o:
