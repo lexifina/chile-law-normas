@@ -1,0 +1,2 @@
+Artículo primero: Autorízase al Sr. Guillermo Torres Moraga, Jefe del Departamento de Deportes y Recreación de la I. Municipalidad de Las Condes, para usar privativamente en el desempeño de las funciones inherentes a su cargo, el vehículo de dotación de la I. Municipalidad: Tipo Vehículo: Camioneta Marca: Chevrolet Modelo: KB28LM
+Año: 1985 Color: Blanco Motor: 890042 Chassis: 1913 Placa Fiscal: HR.1628-6 Rol Contraloría: 16206
