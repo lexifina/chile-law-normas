@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de septiembre de 2003, la renuncia voluntaria presentada por don Karl Dietert Reyes (RUT. Nº 8.920.832-7), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación de la Secretaría Regional Ministerial de Planificación y Coordinación Región de Valparaíso (Valparaíso).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo ni tiene cargos pen-dientes.
