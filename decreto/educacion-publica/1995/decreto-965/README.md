@@ -1,0 +1,6 @@
+# Decreto 965 de 1995, Ministerio de Educación Pública: OTORGA "PREMIO NACIONAL DE PERIODISMO 1995", A DON JULIO MARTINEZ PRADANOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=16381&idVersion=1995-12-09>
+- Date: 1995-12-09 (LeyChile (BCN), versión «Única» vigente desde el 9 de diciembre de 1995 (1995-12-09); publicada en el Diario Oficial el 9 de diciembre de 1995, promulgada el 1 de diciembre de 1995)
+- Text layer: html
+- Units: 1
