@@ -1,0 +1,1 @@
+Art. 102. Luego que estén preparadas las oficinas del Registro Conservatorio y hechos los respectivos nombramientos, se determinará la época desde la cual deba regir el presente Reglamento; y desde entonces, comenzará también a regir el artículo 696 del Código Civil.

@@ -1,0 +1,1 @@
+Art. 100. Las inscripciones referentes a inmuebles situados en un departamento en que desde luego no pueda establecerse el Registro Conservatorio, se harán en el departamento que designare el Presidente de la República, debiendo el Conservador abrir libros separados para las inscripciones del departamento agregado.
