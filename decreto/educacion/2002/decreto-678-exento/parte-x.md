@@ -1,0 +1,2 @@
+Por decreto exento Nº678 de fecha 26 de julio de 2002 del Ministerio de Educación, se aprueban las adecuaciones al plan y programas de estudios de la carrera de Programación en Computación del Centro de Formación Técnica Instituto Intec, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, la resolución exenta de Educación Nº744 del 12 de abril de 1983, en el sentido de incorporar las actuales adecuaciones.
+Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar del año 2002.
