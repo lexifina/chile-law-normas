@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín oficial de Minería de Santiago.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- José Piñera Echeñique, Ministro de Minería.- José Toro Hevia, Ministro de Agricultura.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.-. Hervé Dilhan Boisier, Capitán de Fragata, Subsecretario de Minería.
