@@ -1,0 +1,1 @@
+Artículo 6º- Se entiende que se encuentran plenamente vigentes las disposiciones del decreto supremo Nº 492, de 1966, de la Vivienda y Urbanismo, publicado en el Diario Oficial de 23 de Septiembre de 1966, decreto que regirá para la Corporación de Obras Urbanas como sucesora legal de la Dirección de Servicios Sanitarios.
