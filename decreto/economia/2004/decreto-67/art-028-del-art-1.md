@@ -1,0 +1,5 @@
+Artículo 28: Los medidores podrán ser proporcionados por el cliente o consumidor o por la empresa. En todo caso, deberán ser instalados por la empresa o por terceros de la clase o categoría correspondiente, con licencia vigente de la Superintendencia, contratados o autorizados por ella.
+Si la empresa proporciona el medidor, podrá exigir al cliente o consumidor el valor del medidor instalado o renunciar a ello, lo que deberá ser informado previamente por escrito al cliente o consumidor al que se le entrega el servicio de gas.
+Si la empresa renuncia, total o parcialmente, a cobrar el valor del medidor, deberá informar al cliente o consumidor sobre quien será el propietario del medidor.
+Si la empresa decide exigir el total del valor del medidor, éste será del cliente o consumidor. La empresa tendrá un registro de los medidores y sus propietarios, que deberá estar a disposición de la Superintendencia y de los clientes y consumidores.
+Si la empresa decide dar en arriendo un medidor de su propiedad, o renunciar temporalmente a ello, deberá informar previamente y por escrito al cliente o consumidor, quien deberá manifestar su conformidad.

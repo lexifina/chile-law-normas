@@ -1,0 +1,1 @@
+Artículo 2º: Dentro del plazo de un año desde la entrada en vigencia de este Reglamento, la Superintendencia revisará las zonas de servicio de las concesiones que estén en explotación, de acuerdo a lo definido en el artículo 5º y lo estipulado en el artículo 10º, e informará al Ministerio para realizar las modificaciones que correspondan.

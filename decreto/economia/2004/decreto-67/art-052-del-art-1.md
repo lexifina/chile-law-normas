@@ -1,0 +1,8 @@
+Artículo 52: La reliquidación se efectuará para cualquier período previo en que se haya incurrido en error en el proceso de facturación o en que se conozca el origen del desperfecto del medidor y la fecha de su acaecimiento, hasta por un plazo máximo de seis meses.
+En aquellos casos en que no existan indicios suficientes para determinar el periodo total en que el medidor ha estado descompuesto, la reliquidación se hará por el período menor entre:
+a) Un período que se extienda a la mitad del tiempo transcurrido desde la fecha de la última verificación del medidor; o
+b) Dos períodos de facturación.
+El monto reliquidado se calculará aplicando la tarifa vigente en cada período previo a la diferencia entre el consumo corregido según este artículo y el consumo ya facturado en dichos períodos.
+El abono al cliente o consumidor de los montos reliquidados se imputará a los consumos futuros, de una vez y hasta agotarlos, salvo que el cliente o consumidor pida su devolución en efectivo en cualquier oficina comercial de la empresa o por otro medio que ésta habilite para ello, y será incluido en la siguiente boleta o factura indicando expresamente su carácter de consumo reliquidado.
+El cargo por parte de la empresa de los montos reliquidados se hará en un plazo mínimo de 6 períodos de facturación para facturaciones mensuales y 3 períodos para las bimensuales, salvo acuerdo entre las partes, y será incluido en las siguientes boletas o facturas, indicando expresamente su carácter de consumo reliquidado.
+Si el cliente o consumidor estima que la reliquidación debiese comprender un período mayor que 6 meses, deberá reclamar directamente ante la Superintendencia la que resolverá sobre el plazo máximo para la reliquidación.

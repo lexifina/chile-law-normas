@@ -1,0 +1,4 @@
+Artículo 78: El cliente o consumidor imputado de un acto o hecho irregular comprobado podrá reclamar a la Superintendencia por el monto de los consumos no registrados que le cobre la empresa.
+En estos casos, la Superintendencia pedirá a la empresa los antecedentes del servicio en que se comprobó el acto o hecho irregular, incluyendo la lista de consumos pasados; artefactos instalados en el momento de la investigación, con su respectiva capacidad de consumo; la naturaleza del acto o hecho irregular comprobado y todo otro dato que sirva para calcular el consumo probablemente sustraído.
+La empresa tendrá un plazo de veinte días para informar, contados desde la fecha en que la Superintendencia solicite los antecedentes.
+Si vencido el plazo, la empresa no hubiere contestado, la Superintendencia podrá dictar una resolución con los antecedentes que le haya presentado el cliente o consumidor y los que ésta hubiere reunido.

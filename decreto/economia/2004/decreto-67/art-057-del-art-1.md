@@ -1,0 +1,1 @@
+Artículo 57: Todas las boletas o facturas serán exigibles y pagaderas a la fecha del vencimiento establecida en éstas. Las empresas podrán implementar sistemas de pago tales como débito automático, pago electrónico o telefónico, giros postales u otros, además de sus oficinas comerciales, de manera de facilitarles la gestión.
