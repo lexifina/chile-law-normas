@@ -1,0 +1,6 @@
+Por resolución No.502, de 9 de Abril de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza al Sindicato de Trabajadores Independientes, Pescadores Artesanales Algueros "Quenuir Bajo, domiciliado en Maullín, para iniciar actividades pesqueras en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en el Sector denominado Río Quenuir Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 100.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No.2127 y la Carta del Instituto Hidrográfico de la Armada No.724:
+Vértice: A Latitud: 41º 35' 14,00" S Longitud: 73º 40' 45,00" W
+Vértice: B Latitud: 41º 34' 56,00" S Longitud: 73º 40' 12,00" W
+Vértice: C Latitud: 41º 34' 59,00" S Longitud: 73º 40' 10,00" W
+Vértice: D Latitud: 41º 35' 17,00" S Longitud: 73º 40' 43,00" W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
