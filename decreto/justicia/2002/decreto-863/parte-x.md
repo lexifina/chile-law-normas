@@ -1,0 +1,1 @@
+Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Club Social Casablanca", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº2.865, de fecha 31 de diciembre de 1929, con domicilio en la provincia de Valparaíso, Quinta Región.
