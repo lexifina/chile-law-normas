@@ -1,0 +1,1 @@
+Por tanto, en uso de la facultad que me confiere la parte 19 del artículo 73 de la Constitucion Política del Estado, dispongo i mando que dichos Convenio, Protocolo Final i Reglamento, se cumplan i lleven a efecto en todas sus partes como lei de la República.
