@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Bordadoras de Cachagua", con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 01 de agosto de 1988 y 29 de diciembre de 1989, otorgadas ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
