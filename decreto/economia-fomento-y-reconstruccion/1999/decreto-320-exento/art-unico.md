@@ -1,0 +1,1 @@
+Artículo único.- Déjase sin efecto los decretos exentos Nº 244 y Nº 249, ambos de 1999, del Ministerio de Economía, Fomento y Reconstrucción, a partir de la fecha de publicación del presente decreto en el Diario Oficial.
