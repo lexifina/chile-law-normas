@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Bienestar del Sindicato de Trabajadores Número Dos del Saint George's College", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de octubre de 1995 y 27 de noviembre de 1996 ambas otorgadas ante el Notario Público de Santiago, doña Nancy de la Fuente H.
