@@ -1,0 +1,1 @@
+Anótese y comuníquese y publíquese.- "Por orden del Presidente de la República. Hernán Sudy Pinto, Intendente Regional de Tarapacá.- Rosa A. Theoduloz D., Secretaria Abogado, Intendencia I Región, Lo que transcribo a Ud. para su conocimiento y fines consiguientes Rosa Amelia Theoduloz Dell'Aquila, Secretaria-Abogado. Intendencia Regional de Tarapacá.
