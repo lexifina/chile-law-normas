@@ -1,0 +1,3 @@
+1.- Declárase disuelta la corporación denominada "Sociedad de Ahorros y Socorros Mutuos de Obreros del Ferrocarril de Taltal", y cancélase su personalidad jurídica, concedida por Decreto Supremo N° 1.622, del Ministerio de Justicia, de fecha 18 de abril de 1902 y domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Secretario Regional Ministerial de Bienes Nacionales de la Segunda Región, se hará cargo de los bienes existentes a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
