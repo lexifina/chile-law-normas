@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "IGLESIA UNIDA METODISTA PENTECOSTAL", con domicilio en Valparaíso.
+2°.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fecha veinte de Abril de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago don Javier Echeverría Vial y treinta y uno de mayo de mil novecientos sesenta y siete otorgada ante el Notario de esta ciudad don Gustavo Infante Lecaros, suplente del funcionario antes mencionado.
