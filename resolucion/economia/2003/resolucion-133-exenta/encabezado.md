@@ -1,0 +1,5 @@
+DECLARA COMO SECRETOS O RESERVADOS ACTOS Y DOCUMENTOS QUE INDICA
+Núm. 133 exenta.- Valparaíso, 13 de febrero de 2003.- Visto: Lo dispuesto en la ley Nº18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por DFL Nº1/19.653, del Ministerio Secretaría General de la Presidencia, publicado en el Diario Oficial de 17 de noviembre de 2001; el decreto supremo Nº26, de 2001, de ese mismo Ministerio; el DFL Nº5, de 1983 y sus modificaciones, del Ministerio de Economía, Fomento y Reconstrucción; y la resolución Nº520 de 1996, de la Contraloría General de la República.
+Considerando: Que se hace necesario, basado en la protección de intereses públicos o privados, dar carácter secreto o reservado a determinados actos y documentos, de conformidad a lo dispuesto en el D.S.
+Nº26, de 2001, del Ministerio Secretaría General de la Presidencia, que reglamentó el Secreto o Reserva de los Actos y Documentos de la Administración del Estado,
+R e s u e l v o:
