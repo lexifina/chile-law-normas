@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica el entorno de la Oficina Salitrera Pedro de Valdivia, ubicada en la comuna de María Elena, provincia de Tocopilla, II Región de Antofagasta, en el área demarcada en el plano adjunto y que forma parte del presente decreto.
