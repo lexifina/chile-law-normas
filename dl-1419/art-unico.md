@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, en la hoja de servicios de doña Gloria Valdés Aldunate, como servicios efectivamente prestados en la administración pública, el lapso en que se desempeñó como Adicto Cultural ad honorem de las Embajadas de Chile en Italia, Francia y Egipto, entre el 27 de Agosto de 1947 y el 1º de Marzo de 1964.
+El integro de las imposiciones por el período indicado, será de cargo de la interesada.
