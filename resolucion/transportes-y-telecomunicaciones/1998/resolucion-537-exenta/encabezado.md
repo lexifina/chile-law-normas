@@ -1,3 +1,0 @@
-IMPLEMENTA PRODUCTO INTRA-REGIONAL EN LA QUINTA REGION Y COMPLEMENTA SISTEMA TARIFARIO
-Núm. 537 exenta.- Santiago, abril 14 de 1998.- Vistos: El D.F.L. Nº 10 de 1981 y el artículo Nº 5 del decreto Nº 91 de 1998, ambos del Ministerio de Transportes y Telecomunicaciones, la necesidad de fijar tarifas a un producto de carácter intra-regional en la Quinta Región, el Acuerdo de Directorio Nº 079 de 1997, la resolución exenta Nº 520 de 1996 de la Contraloría General de la República y las facultades que me confieren las resoluciones Nº 233 de 1994 y Nº 1.861 del año 1995, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-R e s o l u c i ó n:
