@@ -1,0 +1,1 @@
+Artículo 50.- Los ciudadanos sindicados como elementos inconvenientes desde el punto de vista de la Seguridad Militar, figurarán en el Informe de Selección para Acuartelamiento entre los "Disponibles", pero se codificará DS (Disponible por Seguridad).
