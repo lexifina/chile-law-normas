@@ -1,0 +1,1 @@
+Artículo 7°.- Los trabajadores que al 1º de enero de 1986 se encuentren acogidos a reposo preventivo de acuerdo a la ley N° 6.174, continuarán gozando de dicho reposo y de los demás beneficios anexos a él, de acuerdo a la normativa complementaria de la citada ley, hasta la recuperación de la afección a su declaración de irrecuperabilidad.
