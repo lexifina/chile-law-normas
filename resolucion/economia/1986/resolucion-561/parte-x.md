@@ -1,2 +1,0 @@
-Por resolución No. 561, de 30 de Julio de 1986, de la Subsecretaria de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Algas Chile S.A., domiciliada en Santiago, para ampliar la superficie que tiene autorizada por resolución No.
-90, de 1984, de la Subsecretaria de Pesca, para cultivar alga Gracilaria sp. en un Sector del Rio Quenuir, Comuna de Maullín, Provincia de Llanquihue, X Región, de 397.037 m2 a 576.250 m² Además se dejan establecidas las coordenadas geográficas del total del rea señalada.
