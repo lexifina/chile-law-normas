@@ -1,0 +1,1 @@
+Anótese, tómese razón, comunlquese y publíquese.- Enrique Krauss Rusque, Vicepresidente de la República.- Carlos Hurtado Ruiz-Tagle, Ministro de Obras Públicas.- Belisario Velasco Baraona, Ministro del Interior Subrogante. Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Juan Enrique Miquel Muñoz, Subsecretario de Obras Públicas.
