@@ -1,0 +1,1 @@
+Declárase monumento histórico la Estación del Ferrocarril de Iquique a Pueblo Hundido, comprendiendo la Estación de Iquique con su andén, el edificio de la administración y las casas del Ingeniero de Tracción y Maestranza y del Administrador, con los jardines que rodean a éstas.
