@@ -1,0 +1,2 @@
+Por tanto, y en uso de las facultades que me confiere la parte 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, a partir del 28 de Mayo de 1950.
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los dos días del mes de Mayo del año mil novecientos cincuenta. - PEDRO ENRIQUE ALFONSO B. - J. Méndez A.
