@@ -1,0 +1,6 @@
+Por resolución Nº 2.137, de 10 de octubre de 2001, de esta Subsecretaría autorízase a PESCA CHILE S.A. para ampliar las actividades pesqueras extractivas con la nave "Boston Beverly", matrícula 2246, autorizada por resoluciones citadas en Visto, en la forma y condiciones que a continuación se indican.
+La interesada podrá realizar actividades pesqueras con la nave señalada precedentemente, con arrastre y en el área marítima que se indica, por fuera del área de reserva artesanal, sobre los siguientes recursos hidrobiológicos:
+a) En el área marítima comprendida entre los paralelos 37º LS al 41º28,6' LS, sobre: Cojinoba moteada, Cojinoba negra, Pejerrata, Camarón rojo, Langosta quelada o zigala.
+b) En el área marítima comprendida entre la IX Región y el paralelo 41º28,6' LS, sobre: Langosta enana, Langostino amarillo, Langostino colorado, Camarón manchado, Camarón acorazado.
+c) En el área marítima comprendida entre los paralelos 41º28,6 LS a 47º LS, sobre: Gamba, Langostino colorado, Langosta enana, Camarón nailon, Pejerrata, Langostino amarillo, Camarón acorazado, Camarón manchado, Camarón rojo, Langosta quelada o zigala.
+d) En el área marítima comprendida entre la XI Región y el paralelo 47º LS, sobre: Pampanito, Blanquillo, Róbalo.
