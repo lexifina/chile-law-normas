@@ -1,0 +1,2 @@
+ART. X
+Siempre que durante el curso del trimestre se encontrare que el importe de los jiros hechos por una Administracion contra la otra, excede de la cantidad de cinco mil pesos en moneda de los Estados Unidos, o de cinco mil quinientos pesos en moneda chilena, la Administracion deudora remitirá a la otra el total aproximado de la diferencia que resulte existir, haciéndolo en sumas redondas i en la forma de un pago a cuenta.
