@@ -1,0 +1,2 @@
+1. A contar del 18 de Octubre de 1992 y por un plazo de un año, aplíquese una Cláusula de Salvaguardia a la concesión otorgada por Chile para los "Desbastes en rollo para chapas (bobinas para relaminación)" comprendidos en el ítem Naladi 73.08.0.01, negociado en favor de Brasil en el Acuerdo de Alcance Parcial No. 3, debiendo, en consecuencia, tales importaciones acogerse a régimen general.
+2. No obstante, debe mantenerse el tratamiento preferencial otorgado en el Acuerdo de Alcance Parcial No. 3, para el cupo fijado de 30.000 toneladas anuales.
