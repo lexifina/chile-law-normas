@@ -1,0 +1,3 @@
+Artículo 4°: Queda prohibido botar escombros y otros materiales en los Bienes Nacionales de Uso Público, los cuales sólo podrán depositarse temporalmente en la vía pública, previo permiso municipal obtenido en la Dirección de Obras Municipales, y pago de los derechos correspondientes.
+Los papeles sólo podrán botarse en los recipientes instalados con este fin.
+Queda también prohibido almacenar basura y desperdicios en los predios particulares, sin dar estricto cumplimiento a las normas de salud; como arrojar basuras o desperdicios de cualquier tipo a terrenos particulares, sin el permiso estricto del Servicio de Salud.

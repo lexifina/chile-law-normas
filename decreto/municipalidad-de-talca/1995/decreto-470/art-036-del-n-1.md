@@ -1,0 +1,1 @@
+Artículo 36°: El control de peste de los árboles y arbustos ubicados en la vía pública y de las áreas verdes, será realizado por la Dirección a través de su personal especializado, o por aquellas personas o empresas a quien la Dirección haya entregado y/o autorizado esta labor.
