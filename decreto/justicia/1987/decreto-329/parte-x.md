@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hogar de Menores Dame tu Mano", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de agosto de 1985 y 14 de agosto y 01 de diciembre de 1986, otorgadas ante los Notarios Públicos de Osorno, don Gonzalo Alejandro Martin Iglesias, la primera y la última, y ante don Jorge Ellenberg Navarrete, suplente del anterior, la segunda, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
