@@ -1,0 +1,1 @@
+Artículo 1.5.- De conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales de la Comuna de Recoleta la responsabilidad en la aplicación y observancia de las normas de la presente Ordenanza, sin perjuicio de las facultades legales de la Secretaria Regional Ministerial de Vivienda y Urbanismo de la Región Metropolitana.

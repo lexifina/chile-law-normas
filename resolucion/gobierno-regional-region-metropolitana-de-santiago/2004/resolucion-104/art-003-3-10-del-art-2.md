@@ -1,0 +1,4 @@
+Artículo 3.3.10.- Subterráneos.
+Para la construcción de subterráneos, se permitirá un porcentaje máximo de excavaciones de un 100% del terreno, descontando el distanciamento mínimo al deslinde que se señalan en el próximo párrafo, cuando la ocupación permitida en 1er piso sea de un 80% o 100%; y un máximo del 80 %, cuando la ocupación en 1er. piso sea menor a este porcentaje.
+Las excavaciones deberán mantener un distanciamiento mínimo de 1 mt. a los deslindes. Sin perjuicio de lo anterior, cuando en los pisos superiores se autoriza la construcción continua, se podrán considerar excavaciones adosadas a los deslindes para efecto de la construcción de las fundaciones. Ello con las precauciones y responsabilidades que se establecen el Art. 5.8.11 y Art. 5.8.12 de la OGU y C.
+No se permitirá la construcción de subterráneos bajo las franjas de antejardín definidas en el Capítulo IV de la presente Ordenanza.

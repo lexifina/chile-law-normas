@@ -1,0 +1,1 @@
+Artículo 5.2.1.- Sin perjuicio de las disposiciones legales sobre la materia, las edificaciones que se construyan, habiliten o regularicen en los distintos sectores de la comuna, deberán cumplir con las normas y estándares mínimos sobre estacionamientos que se señalan en el presente párrafo.
