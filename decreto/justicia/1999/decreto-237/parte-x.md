@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Mutual de los Trabajadores Operadores de Cines de la Región Metropolitana'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº7910-98, con fecha 13 de agosto de 1998, y la escritura pública otorgada con fecha 16 de noviembre de 1998, ambos ante el Notario Público de Santiago, don Félix Jara Cadot.
