@@ -1,1 +1,0 @@
-Quinto Cuando el desembarque esté compuesto por más de una nave perteneciente a un mismo armador u organización y sean descargadas en forma paralela, deberán comunicarlo en la activación para determinar el número de certificadores que se necesitarán.

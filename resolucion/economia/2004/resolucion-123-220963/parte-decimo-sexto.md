@@ -1,1 +1,0 @@
-Décimo sexto Una vez completado el FORM-DA y certificado conforme a la normativa vigente, el Patrón o persona habilitada lo distribuirá de la siguiente manera: formato original para el Servicio y manteniendo en su poder la copia.
