@@ -1,0 +1,1 @@
+Artículo 7º.- Será responsabilidad del capitán de la nave o artefacto naval, mantener a bordo el ''Certificado de Dotación Mínima de Seguridad'', que deberá exhibir a la autoridad marítima cada vez que le sea requerido.

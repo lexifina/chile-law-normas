@@ -1,0 +1,9 @@
+Artículo 1º: Para la aplicación del presente Reglamento se entenderá por:
+a) Autoridad marítima Competente: El Director General del Territorio Marítimo y de Marina Mercante, que será la autoridad superior, los Gobernadores Marítimos y los Capitanes de Puerto. Los Cónsules, en los casos que la ley determine, y los Alcaldes de Mar, de acuerdo con las atribuciones específicas que les asigne el Director, se considerarán autoridades marítimas para los efectos del ejercicio de ellas.
+b) Convenio Internacional para la Seguridad de la Vida Humana en el Mar: El Convenio Internacional para la Seguridad de la Vida Humana en el Mar, de 1974, y sus modificaciones posteriores, vigente en el país.
+c) Convenio Internacional sobre Normas de Formación, Titulación y Guardia para la Gente de Mar: El Convenio Internacional sobre Normas de Formación, Titulación y Guardia para la Gente de Mar, vigente en el país.
+d) Dirección General: La Dirección General del Territorio Marítimo y de Marina Mercante.
+e) Gente de Mar: El personal embarcado que mediando contrato de embarco, ejerce profesiones, oficios u ocupaciones a bordo de naves o artefactos navales.
+f) Nave de Para: Aquella nave impedida de navegar por sus propios medios y cuya seguridad descansa en su maniobra de fondeo o amarre.
+g) Organización Marítima Internacional: La Organización Marítima Internacional establecida por la convención suscrita en Ginebra el 6 de marzo de 1948, aprobada por decreto supremo Nº 148, de 1972, del Ministerio de Relaciones Exteriores.
+h) Título: El documento válido, expedido por la autoridad marítima competente, en virtud del cual se faculta al titular de dicho documento a desempeñar el cargo allí indicado, en la calidad estipulada y desempeñando las funciones previstas para el nivel de responsabilidad especificado, en una nave del tipo, arqueo, potencia y medios de propulsión pertinentes.
