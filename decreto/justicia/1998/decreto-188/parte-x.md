@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Círculo de Profesionales Universitarios -R- de Carabineros de Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 16 de octubre de 1996, 2 de abril, 16 de junio y 22 de diciembre de 1997, todas otorgadas en la Notaría Pública de Santiago, de don Aliro Veloso Muñoz.
