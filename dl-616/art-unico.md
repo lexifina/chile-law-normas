@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico suscrito entre Chile y el Programa Mundial de Alimentos de la Organización de las Naciones Unidas para la Agricultura y la Alimentación, con fecha 2 de Abril de 1974, en la ciudad de Santiago, sobre Asistencia del Programa Mundial de Alimentos.
