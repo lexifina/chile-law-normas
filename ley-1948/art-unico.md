@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijas solteras del señor José Antonio Almarza, ex-Inspector de la Tercera Seccion de los Ferrocarriles del Estado, una pension anual de tres mil pesos ($ 3,000), de la que gozarán con arreglo a la lei de montepío militar.
