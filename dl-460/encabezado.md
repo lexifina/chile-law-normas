@@ -1,0 +1,3 @@
+CREA COMITE ASESOR DE LA JUNTA DE GOBIERNO Núm. 460.- Santiago, 13 de Mayo de 1974.- Visto lo dispuesto en los decretos leyes Nos. 1 y 128, de 1973, y Considerando la necesidad del Gobierno de disponer al más alto nivel, de un organismo asesor de carácter técnico y permanente, que le asegure una acción coordinada en cada uno de los campos de la actividad nacional mediante la centralización del estudio y proposición de los proyectos y programas alternativos, que le permitirán formular las políticas básicas sectoriales correspondientes,
+La Junta de Gobierno ha acordado y dicta el siguiente
+Decreto ley:
