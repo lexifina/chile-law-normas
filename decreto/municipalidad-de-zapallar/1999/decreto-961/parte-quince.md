@@ -1,0 +1,1 @@
+Artículo quince: La persona que rescate algún animal deberá pagar los costos por alimentación y medidas sanitarias que se hayan adoptado o se adopten para su salud y la multa respectiva, para lo cual deberá ser citada al Juzgado de Policía Local.
