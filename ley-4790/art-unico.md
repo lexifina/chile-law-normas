@@ -1,0 +1,1 @@
+Artículo único. Auméntase, por gracia, a la suma de tres mil seiscientos pesos anuales la pensión de que disfruta la hija del servidor de la Independencia, don Guillermo Douglas Chrisp, doña Ana María Chrisp v. de Talavera.
