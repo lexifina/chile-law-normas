@@ -1,0 +1,2 @@
+1. Modifícase, sólo para el año 2004, el período ordinario de funcionamiento de las Juntas Inscriptoras de Juan Fernández, V Región, y Río Verde, XII Región, dispuesto en la resolución O Nº 004/2002, en el sentido que dichas Juntas Inscriptoras funcionarán ordinariamente en los meses de febrero, marzo y abril del año 2004, sin perjuicio de los períodos extraordinarios que contempla la ley.
+2. Publíquese la presente resolución en el Diario Oficial, y en un períodico de las regiones respectivas.
