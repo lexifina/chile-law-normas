@@ -1,0 +1,2 @@
+1. Declárase que el agente de la sucursal chilena de The Chase Manhattan Bank ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con Morgan Guaranty Trust Company of New York, con lo cual el banco resultante de la fusión pasa a denominarse JP Morgan Chase Bank.
+2. Apruébase el cambio de nombre de la sucursal en Chile de The Chase Manhattan Bank, la que pasará a denominarse JP Morgan Chase Bank.
