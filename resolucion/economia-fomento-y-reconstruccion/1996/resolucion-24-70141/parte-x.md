@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Artesanal San Pedro Limitada, de sigla Ar Sapecoop Ltda. de Illapel, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública ante don Eduardo Pinto Peralta, Notario Público de la ciudad de Santiago, bajo el Nº de Repertorio 1.873, con fecha 29 de noviembre de 1995.
