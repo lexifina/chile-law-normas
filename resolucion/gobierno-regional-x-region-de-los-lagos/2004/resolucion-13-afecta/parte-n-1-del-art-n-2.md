@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Queilen, comuna de Queilen, provincia de Chiloé; en conformidad a lo indicado en el plano QEI-M-01, denominado "Modificación Plan Regulador Comunal de Queilen, cuatro sectores", a escala 1:2000, mediante convenio de Cooperación Técnica entre la I. Municipalidad de Queilen y la Seremi Minvu X Región.
