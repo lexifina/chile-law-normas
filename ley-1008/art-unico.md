@@ -1,0 +1,1 @@
+Artículo único.- Dispénsase, por gracia, al capitan de Ejército don José Manuel Latorre, el año de servicio en cuerpo que la lei de 23 de setiembre de 1890 exije, para que pueda ser ascendido al empleo inmediatamente superior, cuando por su antigüedad le corresponda.
