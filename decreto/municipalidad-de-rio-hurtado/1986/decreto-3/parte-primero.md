@@ -1,0 +1,1 @@
+Art. 1ero.- Prorrógase, por todo el año 1986, la vigencia del Decreto Alcaldicio N° 6 del 24 de Enero de 1985, que fija la Ordenanza Local sobre derechos por concesiones, permisos y servicios prestados por la I. Municipalidad de Río Hurtado publicado en el DO de la República el día 07 de Febrero de 1985.
