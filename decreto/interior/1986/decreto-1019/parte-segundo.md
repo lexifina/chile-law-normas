@@ -1,0 +1,3 @@
+Artículo segundo: Déjanse sin efecto, sólo en relación con los vehículos estatales individualizados precedentemente y que en ellas se señalen, las autorizaciones para circular con el disco correspondiente los días Sábados en la tarde, Domingos y festivos, contenidas en los siguientes decretos:
+a) Decreto Supremo N° 904, de Interior, publicado en el Diario Oficial N° 30.764, de fecha 12 de Septiembre de 1980;
+b) Decreto Supremo N° 361, de Interior, publicado en el Diario Oficial N° 30.948, de fecha 24 de Abril de 1981, y c) Decreto Supremo N° 738, de Interior, publicado en el Diario Oficial N° 31.398, de fecha 22 de Octubre de 1982.
