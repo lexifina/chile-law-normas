@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 9 de marzo de 2000, como Subsecretario del Interior a don Jorge Burgos Varela (RUT 6.489.806-K), quien por razones impostergables de buen servicio, deber asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Los antecedentes personales de la citada persona, se encuentran registrados en la Contraloría General de la República.
