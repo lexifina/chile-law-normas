@@ -1,0 +1,1 @@
+Anótese, remítase copia a la Intendencia IV Región Coquimbo, comuníquese a los diferentes Departamentos Municipales, publíquese en el Diario Oficial de la República, cúmplase y archívese.- Víctor Carvajal Villarroel, Alcalde (S).- Victoria Díaz Araya, Secretario Municipal (S).
