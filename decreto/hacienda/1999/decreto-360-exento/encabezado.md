@@ -1,0 +1,4 @@
+DECLARA INTERNACIONAL LA 26ª FERIA INTERNACIONAL AGRICOLA, INDUSTRIAL, MINERA Y ARTESANAL DE LOS ANDES, FILAN 2000
+Núm. 360 exento.- Santiago, 6 de diciembre de 1999.-
+Vistos: la solicitud de la Asociación de Comerciantes e Industriales de los Andes A.G., y sus antecedentes, y lo dispuesto en el decreto de Hacienda Nº 159, de 1979, en el decreto de Interior Nº 654, de 1994, y en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+D e c r e t o:
