@@ -1,0 +1,6 @@
+# Decreto 341 de 1992, Ministerio de Educación: DECLARA MONUMENTO HISTORICO EL INMUEBLE DEL MUSEO NACIONAL BENJAMIN VICUÑA MACKENNA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=85401&idVersion=1992-08-07>
+- Date: 1992-08-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de agosto de 1992 (1992-08-07); publicada en el Diario Oficial el 7 de agosto de 1992, promulgada el 1 de julio de 1992)
+- Text layer: html
+- Units: 1
