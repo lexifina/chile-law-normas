@@ -1,0 +1,6 @@
+MODIFICA ASIGNACION Y AUTORIZACION DE VEHICULOS DISPUESTOS POR DECRETOS N° 193 Y 223 DE 1985, 93 DE 1988, 34 DE 1990
+Santiago, 31 de Diciembre de 1992.- Hoy se decretó lo que sigue:
+Núm. 1.575.- Vistos: Estos antecedentes; los Decretos Supremos N° 193, de fecha 20 de Junio de 1985, 223 de 1985, 93 de fecha 28 de Marzo de 1988, 34 de fecha 19 de Febrero de 1990, del Ministerio de Salud; lo dispuesto en el D.L. N° 799 de 1974, modificado por el Decreto con Fuerza de Ley N° 12-2345 de 1979, del Ministerio del Interior; las instrucciones impartidas por la Contraloría General de la República en Oficio N° 9277, de 1975; la Resolución N° 55 de 1992, de la Contraloría General de la República, las facultades que me cofiere el Art. N° 32, N° 8 de la Constitución Política de la República de Chile, y
+Considerando: La necesidad de modificar los D.S.
+N°s. 193 y 223 de 1985; 93 de 1988 y 34 de 1990 publicados en los diarios Oficiales de los días 10.09.85, 26.10.85, 14.07.88, 11.04.90, respectivamente, que autorizan a las autoridades de este Ministerio de Salud la circulación de vehiculos en días Sábados en la tarde, Domingos y Festivos, desprovistos del correspondiente distintivo, fundado en que los que se indican en dichos decretos, han sido reemplazados por otros vehículos;
+Decreto:
