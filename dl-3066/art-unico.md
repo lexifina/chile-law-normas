@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a don Moisés Hernán Vallejos Muñoz, para todos los efectos legales y en especial para su jubilación el tiempo servido entre el 5 de Enero y el 31 de Marzo de 1949 y desde el 30 de Enero al 28 de Febrero de 1950.
+Los imposiciones correspondientes a dichos períodos serán de cargo del interesado y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
