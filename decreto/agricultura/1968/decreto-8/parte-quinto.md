@@ -1,0 +1,1 @@
+Quinto.- El presente decreto tendrá trámite extraordinario de urgencia, de acuerdo con lo que dispone el artículo l0°, inciso 7°, de la ley N° 10.336, orgánica de la Contraloría General de la República.
