@@ -1,0 +1,3 @@
+ESTABLECE LAS NORMAS EN VIRTUD DE LAS CUALES EL DIRECTOR NACIONAL DE ADUANAS PODRA AUTORIZAR A LOS DESPACHADORES DE ADUANAS PARA FORMALIZAR SUS DECLARACIONES MEDIANTE UN SISTEMA DE TRANSMISION ELECTRONICA DE DATOS
+Núm. 1.015.- Santiago, 19 de Octubre de 1994.- Vistos: Lo dispuesto en el inciso segundo del artículo 93 de la Ordenanza de Aduanas, contenida en el decreto con fuerza de ley N° 213, de 1953, según texto fijado por el decreto con fuerza de ley N° 30, de Hacienda, de 1982, y las facultades que me confiere el N° 8, del artículo 32, de la Constitución Política de la República de Chile, dicto el siguiente,
+Decreto:
