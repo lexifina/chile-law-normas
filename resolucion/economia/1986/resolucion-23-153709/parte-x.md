@@ -1,0 +1,3 @@
+1°.- Autorízase la transferencia de las concesiones de servicio público de distribución, otorgadas mediante los Decretos mencionados en el considerando lo, solicitada por la Empresa Eléctrica Melipilla S.A. (EMEL S.A.).
+2°.- EMEL S.A., dentro del plazo de seis meses, contado desde la fecha de reducción a escritura pública de este documento, deberá cumplir con todas las condiciones que el DFL No. 1, de 1982, ya citado, fija para ser concesionario.
+3°.- La presente Resolución deberá ser reducida a escritura pública por el interesado antes de treinta días contados desde su publicación en el Diario Oficial, en una Notaría Pública del Departamento de Santiago.
