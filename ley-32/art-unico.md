@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Junta de Alcaldes de Tacna para rebajar los impuestos de mojonazgo y sisa y de peaje en la cantidad que acuerde, pudiendo suprimir estos impuestos o fijar las tarifas que determine.
