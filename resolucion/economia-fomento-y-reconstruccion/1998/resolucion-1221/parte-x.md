@@ -1,0 +1,2 @@
+Por resolución Nº 1.221 de 24 agosto 1998, de esta Subsecretaría, autorízase a PESQUERA EL GOLFO S.A., para continuar desarrollando actividades pesqueras con la nave denominada ''Loa 25'', que se individualiza, autorizada por resolución Nº 843 de 1997, de esta Subsecretaría, en el litoral de la V, VI y VII Regiones, respecto del recurso hidrobiológico Jurel.
+Déjase sin efecto la resolución Nº 843 de 1997, de esta Subsecretaría, que autorizó a Pesquera San Miguel S.A. para operar la nave denominada ''Loa 25'' en virtud de lo señalado en la escritura de transferencia.
