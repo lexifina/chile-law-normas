@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, al menor Sebastián Ignacio Sepúlveda Ñancucheo, RUT.
+17.954.128-9, domiciliado en la comuna de Pedro Aguirre Cerda, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
