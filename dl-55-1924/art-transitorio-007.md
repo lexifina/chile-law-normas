@@ -1,0 +1,1 @@
+Artículo 7.° Los derechos que por otras leyes militares se concedian a los empleados especiales del Ejército, que por la presente lei se denominan empleados civiles y militares, se entenderán concedidos a éstos.
