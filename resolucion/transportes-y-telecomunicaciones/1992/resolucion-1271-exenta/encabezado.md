@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLO POSTAL Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm.1.271 exenta.- Santiago, Septiembre 25 de 1992- Vistos y considerando: El DFL No.10, de 1981, de Telecomunicaciones; el decreto de Interior No.1.082, de 1971; la resolución exenta No.586 de 1990, de esta Entidad; el acuerdo de directorio No.119/91, adoptado en Sesión No.21, del 18 de diciembre de 1991, que aprobó la emisión postal "Monumentos Nacionales", la resolución No.55, de 1992, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las resoluciones Nos. 112, de 1990 y 453, de 1985, dicto la siguiente,
+Resolución:
