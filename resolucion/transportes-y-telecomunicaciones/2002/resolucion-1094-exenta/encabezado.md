@@ -1,0 +1,6 @@
+APRUEBA CONTRATOS DIRECTOS DE CONCESION DE SERVICIOS QUE INDICA CONFORME LICITACION DE VIAS 1998 DE LA CIUDAD DE SANTIAGO
+Núm. 1.094 exenta.- Santiago, 9 de agosto de 2002.- Visto: Lo dispuesto en el artículo 3º de la ley 18.696, las resoluciones Nºs. 1/98, 6/98 y 7/98, todas del Ministerio de Transportes y Telecomunicaciones, los puntos 3.10.3 y 3.10.4 de las Bases de Licitación para la prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros en Vías de la Ciudad de Santiago 1998 (Licitación de Vías 1998) y la resolución exenta Nº272/2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+Considerando:
+1.- Que, mediante resolución exenta Nº272/2002, citada en el Visto, se canceló la inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros de la empresa "Inversiones y Administradora Canal San Carlos S.A." responsable de los servicios urbanos licitados Nºs. 235, 342 y 344, quedando por ende, vacantes los recorridos asignados a estos, lo que hace necesario adoptar medidas para asegurar a la población afectada la continuidad en la prestación de estos servicios.
+2.- Que este Ministerio puede contratar en forma directa los servicios aludidos en las condiciones establecidas en las mencionadas Bases de Licitación.
+R e s u e l v o:
