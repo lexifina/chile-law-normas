@@ -1,0 +1,1 @@
+Denomínase con el nombre "Senador Jaime Guzman Err zuriz", (Q.E.P.D.) a la calle Circunvalación, en toda su extensión, conforme a lo establecido en el plano vial de la comuna. Procédase a la publicación en el Diario Oficial del presente decreto y a la señalización a la citada arteria.
