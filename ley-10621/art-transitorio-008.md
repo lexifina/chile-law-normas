@@ -1,1 +1,1 @@
-Artículo 8.o Los corresponsales a que se refiere el artículo 9.o tendrán derecho a que se les reconozcan sus años de servicios anteriores al 4 de Agosto de 1944, mediante el reintegro correspondiente de sus imposiciones, en la forma y condiciones generales.
+Artículo 8.° Los corresponsales a que se refiere el artículo 9.° tendrán derecho a que se les reconozcan sus años de servicios anteriores al 4 de agosto de 1944, mediante el reintegro correspondiente de sus imposiciones, en la forma y condiciones generales.
