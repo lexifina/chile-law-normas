@@ -25,4 +25,5 @@ Diámetro AE
 Se entenderá como sobreconsumo al exceso de consumo sobre 30 metros cúbicos mensuales o sobre el promedio de los consumos mensuales facturados que provienen de las lecturas obtenidas en el período comprendido entre el 1° de Abril y el 30 de Noviembre, en caso que dicho promedio sea superior.
 2. Indexación: Las tarifas modificadas considerarán una reajustabilidad en relación a las variaciones del Indice de Precios al Consumidor (IPC), con la base a diciembre de 1995. Esta reajustabilidad operará cada vez que se demuestre una variación, a lo menos, de un tres por ciento del citado índice.
 Cada vez que se reajuste la tarifa conforme a esta norma, el prestador deberá comunicar previamente los nuevos valores a la Superintendencia de Servicios Sanitarios y publicarlos, por una vez, en un diario de publicación regional.
+A estos valores debe agregárseles el impuesto al valor agregado I.V.A.
 3. Las tarifas a que se refiere este decreto, se aplicarán a los consumos que se determinen de las lecturas realizadas a contar de la fecha del mismo en el Diario Oficial.
