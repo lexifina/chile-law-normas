@@ -1,0 +1,1 @@
+Artículo único.- Complementa decreto ley Nº 2.298 de 26 de Julio de 1978, que reconoce, por gracia, tiempo servido por doña Carmen Patricia Moller Rodríguez, en el sentido que dicho período le es válido para trienios.
