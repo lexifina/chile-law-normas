@@ -1,0 +1,1 @@
+1º Apruébanse las Bases Generales del Concurso Público "Fondo Concursable para Proyectos Habitacionales Solidarios", elaboradas por el Ministerio de Vivienda y Urbanismo con fecha enero de 2004, las que se entenderán formar parte integrante de la presente resolución.
