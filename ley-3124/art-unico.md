@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Incluyése en la glosa del ítem 562 de la partida 4.a del Presupuesto de Instruccion Pública la palabra "Iquique" i auméntase el monto del ítem en cinco mil pesos ($ 5,000); elimínase del ítem 563 la palabra "Iquique", i disminúyese el monto del ítem en cuatro mil doscientos pesos ($ 4,200).
