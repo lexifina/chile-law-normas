@@ -1,0 +1,1 @@
+Artículo único.- Suprímese al final del artículo segundo del decreto ley N° 1877, de 1977, el punto y agrégase la siguiente frase: "y a la disposición vigésima cuarta transitoria de la Constitución Política de la República de Chile que regirá a partir del día 11 de Marzo de 1981.".
