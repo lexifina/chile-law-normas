@@ -1,0 +1,1 @@
+Artículo 2°.- Se deja expresa constancia que mientras no se contemple en la Planta del Servicio Electoral los cargos mencionados en el art. 12° las referencias que este Reglamento hace a aquellos, deberán entenderse efectuadas a quienes se asignen dichas funciones.
