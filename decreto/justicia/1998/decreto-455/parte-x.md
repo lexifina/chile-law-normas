@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación para la Investigación Multidisciplinaria y el Desarrollo Sustentable de la Flora Nacional'', que podrá usar también el nombre de ''Corporación Lawen'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 7 de mayo de 1997, y 14 de enero y 21 de abril de 1998, otorgadas ante el Notario Público de Santiago, don Raúl Undurraga Laso.
