@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Cisnes", con domicilio en la provincia de Aysén, Décimo Primera Región del General Carlos Ib ñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de Marzo de 1985 y 06 de Marzo de 1986, otorgadas ante los Notarios Públicos de Coyhaique y Puerto Aysén, don Julio Angulo Matamala y don Julio Enrique Pizarro Maggio, respectivamente.
+3.- La entidad cuya personalidad Jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
