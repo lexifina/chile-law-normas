@@ -1,0 +1,10 @@
+APRUEBA LAS MEDIDAS ADOPTADAS POR LA COMISION PARA LA CONSERVACION DE LOS RECURSOS VIVOS MARINOS ANTARTICOS EN SU DECIMOTERCERA REUNION
+Núm. 1.973.- Santiago, 30 de Diciembre de 1994.- Vistos: Lo dispuesto en los artículos 32, números 8 y 17, y 50 N° 1, inciso segundo, de la Constitución Política de la República y el Decreto con Fuerza de Ley N° 161, de 1978, Estatuto Orgánico del Ministerio de Relaciones Exteriores.
+Considerando:
+1. Que la Convención sobre la Conservación de los Recursos Vivos Marinos Antárticos, de fecha 20 de mayo de 1980, ratificada por el Gobierno de Chile el 22 de julio de 1981, y promulgada por Decreto Supremo N° 662 de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial del 13 de octubre de 1981 , tiene por objetivo la conservación de los recursos vivos marinos antárticos.
+2. Que dicha Convención en su artículo VII establece una Comisión para la Conservación de los Recursos Vivos Marinos Antárticos, cuya función es llevar a efecto el objetivo antes indicado.
+3. Que el artículo IX, letra f), de la referida Convención dispone que para el cumplimiento de ese propósito, la Comisión deberá formular, adoptar y revisar medidas de conservación sobre la base de los datos científicos más exactos disponibles.
+4. Que la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos en su Decimotercera Reunión, celebrada entre el 26 de octubre y el 4 de noviembre de 1994 en Hobart, Australia, aprobó las Medidas de Conservación N°s 18/XIII; 29/XIII; 76/XIII;
+77/XIII; 78/XIII; 79/XIII; 80/XIII; 81/XIII; 82/XIII; 84/XIII; 85/XIII; 86/XIII, y 87/XIII, las cuales son obligatorias de conformidad con lo dispuesto en el artículo IX de la Convención.
+5. Que el artículo XXI de la Convención establece que cada una de las Partes Contratantes adoptará las medidas adecuadas, dentro de su competencia, para asegurar el cumplimiento de la Convención y de las medidas de conservación adoptadas por la Comisión que sean obligatorias para las Partes.
+Decreto:
