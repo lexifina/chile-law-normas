@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial.- Por O. del Presidente de la República, Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Carlos Figueroa Serrano, Ministro del Interior.- Mario Fernández Baeza, Subsecretario de Guerra.
