@@ -1,0 +1,2 @@
+Modifícase, a contar desde el 15 de septiembre de 1998, la tasa de interés corriente para operaciones reajustables en moneda nacional, determinada en el Certificado Nº 1998/9, publicado en el Diario Oficial de 5 de septiembre de 1998, en cuanto dicha tasa queda reemplazada por la de 21% anual.
+En consecuencia, desde la misma fecha, la tasa de interés máximo convencional para operaciones reajustables en moneda nacional es de 31,5% anual.
