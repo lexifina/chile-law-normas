@@ -1,0 +1,1 @@
+Artículo 30º: El incumplimiento en la presentación de las rendiciones de cuenta de la subvención otorgada dentro de los plazos establecidos, o en el caso de existir reparos en su rendición, faculta a la Municipalidad al cobro administrativo o judicial con el fin de obtener la restitución de los montos correspondientes.
