@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Parenacop" Limitada a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don J. Patricio Saa Díaz, Notario Público titular bajo el No. 29, con fecha 28 de Julio de 1992, actuando como suplente don Javier Solís Uribe.
