@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara, por gracia, que doña Carmela Huppeinbauer, viuda del capitan de fragata don Manuel Antonio Riofrío, tiene derecho a la pension de montepío que le conceden las leyes como si su marido hubiere obtenido el permiso necesario para contraer matrimonio.
