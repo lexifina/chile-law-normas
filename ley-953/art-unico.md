@@ -1,0 +1,1 @@
+ARTICULO UNICO. Desde la fecha de la promulgacion de esta lei, rejirán respecto de la Corte Suprema i de todas las Cortes de Apelaciones de la República las prescripciones de los artículos 6.°, 7.° i 9.° de la lei de 19 de Enero de 1889, relativa a la division en Salas de la Corte Suprema i de la Corte de Apelaciones de Santiago.
