@@ -1,0 +1,3 @@
+DESIGNA PERITOS MENSURADORES PARA EL AÑO 2004
+Núm. 118.- Santiago, 23 de diciembre de 2003.- Visto: Las solicitudes y antecedentes que se acompañan; lo informado y propuesto por el Servicio Nacional de Geología y Minería en su oficio ordinario Nº 2.104, de fecha 11 de diciembre de 2003; lo establecido en el inciso 2º del artículo 71 del Código de Minería; lo dispuesto en el artículo 32, Nº 8, de la Constitución Política de la República de Chile; la resolución Nº 520, de 1996, de la Contraloría General de la República. Considerando: Que para el efecto de realizar las operaciones de mensuras ordenadas por el Código de Minería es necesario designar peritos mensuradores para el año 2004.
+Decreto:
