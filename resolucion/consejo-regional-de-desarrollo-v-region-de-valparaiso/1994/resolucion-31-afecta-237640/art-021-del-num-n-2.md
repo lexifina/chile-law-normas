@@ -1,0 +1,1 @@
+Artículo 21.- El actual uso agrícola o forestal, en cualquier Zona del Plan, se entenderá permitido mientras los terrenos no se destinen a alguno de los usos establecidos para la respectiva Zona, según lo indicado en el Capítulo IV de la presente Ordenanza.
