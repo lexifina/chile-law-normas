@@ -1,0 +1,3 @@
+ACLARA LA LEY N.o 10.485, DE 30 DE SEPTIEMBRE DE 1952, QUE ABONO TIEMPO DE SERVICIOS, PARA TODOS LOS EFECTOS LEGALES; A DON RICARDO DAVILA BUDGE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
