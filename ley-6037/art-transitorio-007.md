@@ -1,0 +1,1 @@
+Art. 7° Respecto de los servicios prestados por los empleados afectos a esta Ley, con anterioridad a la vigencia de la misma, regirá la indemnización por años de servicios establecida para los empleados particulares en el Código del Trabajo.
