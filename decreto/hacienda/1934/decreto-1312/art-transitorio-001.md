@@ -1,0 +1,1 @@
+Artículo 1º. Las infracciones a las leyes anteriores a la presente, que aun se tramiten, serán juzgadas de acuerdo con las disposiciones de esta ley, siempre que las sanciones no sean superiores a las que corresponderían conforme a las leyes anteriores.
