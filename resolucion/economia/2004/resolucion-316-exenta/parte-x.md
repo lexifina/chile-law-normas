@@ -4,10 +4,10 @@ a) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las I
 - 42.075 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 4.950 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 2.475 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
-b) Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 5.400 toneladas anuales, fraccionadas de la siguiente manera:
-- 4.590 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
-- 540 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
-- 270 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
+b) Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 5.963,108 toneladas anuales, fraccionadas de la siguiente manera:
+- 5.068,642 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
+- 596,311 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
+- 298,155 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 c) Asociación de Armadores y Productores Pelágicos Artesanales VIII Región, Arpropelar A.G., Registro de Asociaciones Gremiales Nº 353-8: 67.500 toneladas anuales, fraccionadas de la siguiente manera:
 - 61.425 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 4.050 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
@@ -21,7 +21,11 @@ e) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociac
 - 30.600 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 3.600 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 1.800 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
-f) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Coliurno, Registro Sindical único: 08.06.27: 9.900 toneladas anuales, fraccionadas de la siguiente manera:
+f) Sindicato de Trabajadores Independientes de
+Pescadores Artesanales de Caleta Coliurno,
+Registro Sindical único: 08.06.27: 9.900
+toneladas anuales, fraccionadas de la siguiente
+manera:
 - 8.415 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 990 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 495 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
@@ -61,19 +65,19 @@ n) Sindicato de Trabajadores Independientes Buzos, Pescadores Artesanales, Algue
 - 315 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 157 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 ñ) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-10.800 toneladas anuales, fraccionadas de la siguiente manera:
-- 9.180 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
-- 1.080 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
-- 540 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
+10.236,892 toneladas anuales, fraccionadas de la siguiente manera:
+- 8.701,358 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
+- 1.023,689 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
+- 511,845 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 2) Pesquería artesanal de Sardina común
 a) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras, Agremar A.G., Registro de Asociaciones Gremiales Nº 373-8: 60.500 toneladas anuales, fraccionadas de la siguiente manera:
 - 51.425 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 6.050 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 3.025 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
-b) Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 6.600 toneladas anuales, fraccionadas de la siguiente manera:
-- 5.610 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
-- 660 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
-- 330 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
+b) Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 7.173,734 toneladas anuales, fraccionadas de la siguiente manera:
+- 6.097,674 toneladas a ser capturas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
+- 717,373 toneladas a ser capturadas en el período comprendido entre 1º de mayo y el 31 de agosto de 2004.
+- 358,687 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 c) Asociación de Armadores y Productores Pelágicos Artesanales VIII Región, Arpropelar A.G., Registro de Asociaciones Gremiales Nº 353-8: 82.500 toneladas anuales, fraccionadas de la siguiente manera:
 - 75.075 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 4.950 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
@@ -126,10 +130,10 @@ n) Sindicato de Trabajadores Independientes Buzos, Pescadores Artesanales, Algue
 - 385 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 192 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 ñ) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-13.200 toneladas anuales, fraccionadas de la siguiente manera:
-- 11.220 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
-- 1.320 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
-- 660 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
+12.626,266 toneladas anuales, fraccionadas de la siguiente manera:
+- 10.732,326 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
+- 1.262,627 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
+- 631,313 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 2.- Los armadores artesanales no afiliados a las organizaciones individualizadas en el numeral 1º de la presente resolución, sea que estén afiliados a otras organizaciones o no integren ninguna organización, titulares de embarcaciones de eslora igual o superior a 15 metros o que hubieren obtenido su inscripción en el Registro Pesquero Artesanal en la pesquería correspondiente en virtud de la resolución Nº 815 de 2003, de esta Subsecretaría, podrán optar, entre la fecha de la presente resolución y el 29 de febrero del presente año, por incorporarse a las organizaciones individualizadas en el numeral 1º de la presente resolución, cuya cuota asignada sea superior a 1.500 toneladas anuales de Anchoveta y Sardina común, consideradas en conjunto.
 Los armadores artesanales que ejerzan la opción indicada en el inciso anterior incrementarán la cuota asignada a la organización a que se hubieren incorporado en 700 toneladas anuales de Anchoveta y Sardina común consideradas en conjunto descontando las capturas que se hubieren efectuado a la fecha de hacer efectiva la incorporación. Dicho incremento se hará efectivo por resolución de esta Subsecretaría.
 3.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
