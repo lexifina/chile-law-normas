@@ -1,0 +1,1 @@
+Artículo único.- Incorpórese en la eximición a que hace referencia el artículo 1° del Decreto Supremo de Hacienda No. 439, de 1987, las sumas de dinero que manejan los municipios, por cuenta de terceros.
