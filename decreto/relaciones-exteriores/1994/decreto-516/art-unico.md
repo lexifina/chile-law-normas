@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo Complementario al Acuerdo Básico de Cooperación Científica, Técnica y Tecnológica, que establece el Programa de Cooperación Bilateral en el Area Espacial, suscrito con el Gobierno de la República Federativa del Brasil el 26 de marzo de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
