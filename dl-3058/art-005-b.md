@@ -1,4 +1,4 @@
-Artículo 5º B.- El personal de los juzgados de garantía y de los tribunales orales en lo penal que en seguida se menciona tendrán los grados de la Escala de Sueldos Bases Mensuales del Personal de Empleados del Poder Judicial, que se indican a continuación:
+Artículo 5º B.- El personal de los juzgados de garantía y de los tribunales de juicio oral en lo penal que en seguida se menciona tendrán los grados de la Escala de Sueldos Bases Mensuales del Personal de Empleados del Poder Judicial, que se indican a continuación:
 a) Los encargados de sala de juzgados o tribunales asiento de Corte de Apelaciones, grado XI.
 b) Los encargados de sala de juzgados o tribunales asiento de capital de provincia y administrativos 1º de juzgados o tribunales asiento de Corte de Apelaciones, grado XII.
 c) Los encargados de sala de juzgados o tribunales asiento de comuna o agrupación de comunas, administrativos 1º de juzgados o tribunales asiento de capital de provincia y administrativos 2º de juzgados o tribunales asiento de Corte de Apelaciones, grado XIII.
