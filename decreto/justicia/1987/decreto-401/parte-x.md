@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Informática y Documentación-CID", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fecha 27 de junio de 1985, y 08 de abril, 06 de octubre y 18 de diciembre de 1986, otorgadas ante el Notario Público de Santiago, don Horacio Soissa Batifoulie.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
