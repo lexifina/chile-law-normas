@@ -1,0 +1,3 @@
+APRUEBA ARANCEL DEL REGIMEN DE PRESTACIONES DE SALUD DE LA LEY N° 18.469.
+Núm. 1290 Exenta.- Santiago, 28 de Diciembre de 1994.- Visto: Lo propuesto por el Director del Fondo Nacional de Salud, en Oficio Reservado 1A N° 4.294 del 1 de Diciembre de 1994, lo establecido en el artículo N° 28 de la Ley N° 18.469 y lo dispuesto por dicha normativa para la determinación del valor de las prestaciones del Régimen de Salud que se otorguen por la Modalidad de Atención Institucional y de Libre Elección que ella regula; lo dispuesto en el artículo 4° letra b) del Decreto Ley N° 2.763, de 1979, dicto la siguiente
+Resolución:
