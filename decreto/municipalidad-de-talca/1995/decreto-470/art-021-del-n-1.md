@@ -1,0 +1,2 @@
+Artículo 21°: La basura domiciliaria podrá depositarse en recipientes de metal, de plástico, de caucho o en bolsas de plástico o de papel impermeabilizado, prohibiéndose el uso de paquetes envueltos en papel corriente.
+Los recipientes no podrán exceder de una cantidad de 100 litros y su forma deberá permitir su manipulación cómoda y segura, o bien tendrán manillas adecuadas para poder tomarlos. Por ningún motivo se permitirán que tengan aristas o rebordes cortantes o peligrosos.

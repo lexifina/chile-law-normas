@@ -1,0 +1,2 @@
+Artículo 20°: Ningún particular podrá dedicarse al transporte o aprovechamiento de basuras domiciliarias sin previa autorización de la Municipalidad, de acuerdo con el Servicio de Salud, imponiéndose en el permiso las condiciones que deberán cumplirse para asegurar que tal labor se efectuará en forma sanitaria y limpia.
+Asimismo, se prohíbe la recolección y transporte de basura, restos de jardines, etc., en carretones de mano o en vehículos menores, (bicicletas, triciclos, etc.).
