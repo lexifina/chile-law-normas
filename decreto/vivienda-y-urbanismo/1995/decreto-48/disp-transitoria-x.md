@@ -1,0 +1,2 @@
+Artículo transitorio.- La modificación al D.S. N° 167 (V. y U.), de 1986, dispuesta por el presente decreto, se aplicará igualmente a los certificados de subsidio correspondientes a llamados efectuados con anterioridad a la fecha de su publicación, por ser más conveniente para sus beneficiarios.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
