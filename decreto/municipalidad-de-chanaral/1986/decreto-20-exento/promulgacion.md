@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, distribúyase a las dependencias Municipales que correspondan y archívese.- Luis Valdés Barriga, Alcalde I. Municipalidad de Chañaral.- Tomás Pozo Moreno, Secretario Municipal.
