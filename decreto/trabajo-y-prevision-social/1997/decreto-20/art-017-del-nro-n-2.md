@@ -1,0 +1,2 @@
+Artículo 17º.- El reintegro de los préstamos señalados en el artículo 15º deberá hacerse en cuotas mensuales, iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que devengarán estos préstamos será determinada anualmente por el Consejo Administrativo y corresponderá a un porcentaje del interés corriente para operaciones no reajustables fijado por la Superintendencia de Bancos e Instituciones Financieras, vigente al día primero del mes que se otorga el préstamo.
