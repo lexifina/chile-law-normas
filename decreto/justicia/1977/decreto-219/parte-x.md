@@ -1,0 +1,3 @@
+Fíjanse los siguientes grados de la Escala Unica de Sueldos del Poder Judicial a los Cargos de las Plantas de los Juzgados de Letras de Menores que se indican:
+A) Juzgado de Letras de Menores de Talcahuano Juez (Grado 6) Secretario (Grado 9) Asistente Social (Grado 15) Oficial 1° (Grado 17) Receptor Visitador (Grado 17) Oficial 2° (Grado 18) Inspectora de Niñas (Grado 19) Oficial de Sala (Grado 27)
+B) Juzgado de Letras de Menores de Santiago (Sexto) Juez (Grado 4) Secretario (Grado 6) Asistente Social (Grado 13) Receptor Visitador (Grado 15) Oficial 1° (Grado 15) Oficial 2° (Grado 16) Oficial 3° (Grado 17) Inspectora de Niñas (Grado 17) Oficial de Sala (Grado 24)
