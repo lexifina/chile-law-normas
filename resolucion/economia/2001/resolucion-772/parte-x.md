@@ -1,0 +1,1 @@
+Por resolución Nº 772, de 20 de abril de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 99103236, presentada por INVERTEC PESQUERA MAR DE CHILOE S.A., para instalar y operar el centro de cultivo ubicado al Noreste de Punta Mesa de Piedra, Isla Chulín, Comuna de Chaitén, Provincia de Palena, X Región.
