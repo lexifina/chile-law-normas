@@ -1,0 +1,4 @@
+Aprueba Acuerdo Complementario del Convenio Básico de Asistencia Técnica Chileno-Español en el Campo de la Informática
+NUM. 498.- Santiago, 28 de julio de 1978.- Visto: lo dispuesto en los decretos leyes 1 y 9, de 1973; 247 y 527, de 1974, y lo previsto en el Acuerdo Básico sobre Asistencia Técnica celebrado entre el Gobierno de la República de Chile y el Gobierno del Reino de España, suscrito el 28 de abril de 1969, promulgado por decreto 853, publicado en el Diario Oficial de 11 de enero de 1971, y
+Considerando: Que el propósito del presente Acuerdo Complementario es el de estimular el común interés en el fomento de la utilización de la Informática, para lo cual se requiere un intenso intercambio de información, y una estrecha cooperación internacional que facilite la asistencia técnica mutua,
+D E C R E T O:
