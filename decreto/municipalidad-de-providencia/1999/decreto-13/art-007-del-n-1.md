@@ -1,0 +1,1 @@
+Artículo 7: Cada estamento elegirá a tres miembros titulares que lo represente, debiendo elegirse, además, dos miembros suplentes por cada uno, quienes deberán en el orden en que han sido elegidos, reemplazar a los consejeros titulares de sus respectivos estamentos que cesaren en el cargo.

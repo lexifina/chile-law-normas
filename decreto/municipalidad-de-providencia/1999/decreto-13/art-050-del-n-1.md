@@ -1,0 +1,1 @@
+Artículo 50: En caso de citaciones a sesiones extraordinarias, éstas se efectuarán por el Secretario Municipal normalmente con cinco días de anticipación, a cada consejero. En todo caso, tratándose de una sesión extraordinaria de carácter urgente, la citación se efectuará personalmente o telefónicamente o por otro medio de carácter personal.

@@ -1,0 +1,2 @@
+Artículo 70: Adoptado un acuerdo o rechazada una proposición, éstos no podrán ser revisados sino en virtud de nuevos antecedentes que no se hubieren invocado o de los que no se hubiere tenido conocimiento al tiempo en que se adoptó el acuerdo.
+La revisión deberá ser solicitada a lo menos por un tercio de los miembros en ejercicio del Consejo. Será incluida en la tabla de la sesión siguiente o, si así lo acordare el Consejo, se convocará a una sesión extraordinaria para este efecto, dependiendo de la trascendencia o urgencia de la materia a revisar.
