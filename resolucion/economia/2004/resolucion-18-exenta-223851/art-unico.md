@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese el texto del número 2) de la resolución ministerial exenta Nº 4, de 2004, del Ministerio de Economía, Fomento y Reconstrucción por el siguiente: "La presente resolución entrará en vigencia el 1 de octubre de 2004.".
