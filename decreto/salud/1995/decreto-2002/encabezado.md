@@ -1,0 +1,2 @@
+ESTABLECE ORDEN DE SUBROGACION DE DIRECTOR DEL FONDO NACIONAL DE SALUD
+Núm. 2.002.- Santiago, 31 de agosto de 1995.- Visto: lo dispuesto en los artículos 73 y 75 de la ley N° 18.834, sobre Estatuto Administrativo; decreto supremo N° 300, de 1986, de Salud, Reglamento del Fondo Nacional de Salud; artículo 1° numerando 108 del decreto supremo N° 654, de 1994, del Ministerio del Interior; y teniendo presente las facultades que me confiere el artículo 32 de la Constitución Política de la República de Chile, D e c r e t o:
