@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Francisco José Folch Verdugo, Ministro de Justicia subrogante.- Enrique Seguel Morel, Teniente Coronel, Ministro de Hacienda Subrogante.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Daniel Munizaga Munita, Subsecretario de Justicia subrogante.
