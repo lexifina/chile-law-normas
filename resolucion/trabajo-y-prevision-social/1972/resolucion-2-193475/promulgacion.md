@@ -1,0 +1,3 @@
+FIRMAN LOS MIEMBROS DE LA COMISION, SEGUN LA REPRESENTACION QUE INVISTEN:
+Acordado en Santiago, a veintinueve de Septiembre de mil novecientos setenta y dos, por la unanimidad de los miembros de la Comisión señores: César González Samohod, Eduardo López Mezquita y Carlos Marinetti Margozzini, en representación de los empleadores; Guillermo Gutiérrez Zamorano, Jorge Orellana Orellana y Rubén Molina Vera, en representación de los trabajadores, y Duhamel Aravena Astudillo (presidente), Ricardo León Espinoza y Salvador Hassard Caudrón, en representación del Gobierno (Ministerio del Trabajo y Previsión Social).
+Comuníquese, publíquese y archívese.- Rafael Venegas Cortés, Secretario.
