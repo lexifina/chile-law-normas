@@ -1,0 +1,3 @@
+1. Incorpórese a la nómina de talleres habilitados para efectuar las operaciones de reparación/calibración de la bomba inyectora de los buses que presten servicios de locomoción colectiva en la ciudad de Santiago, a que se refiere el numeral 1º de la resolución Nº20 de 1994 de esta Secretaría Regional, el siguiente taller de inyección Diesel.
+-Taller de propiedad de don Leonel Francisco Soriano Torres, ubicado en Avda. Diego Portales Nº795 y cuyo representante legal es el mismo don Leonel Soriano, RUT 09.876.996-K.
+2. La operación del taller individualizado en el numeral 1º anterior, se regirá por las disposiciones de la resolución Nº 15 de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
