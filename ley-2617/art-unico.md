@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, a doña Concepcion Larrain, v. de Gana, esposa del sarjento-mayor de Ejército don Luis Víctor Gana C., la pension de que actualmente disfruta, a mil doscientos pesos anuales ($ 1,200).
