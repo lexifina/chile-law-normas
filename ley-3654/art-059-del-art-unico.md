@@ -1,0 +1,1 @@
+Art. 59. Los ascensos de los profesores serán otorgados por decreto del Presidente de la República, a pedido del Consejo de Educacion Primaria, a principios del año escolar, despues de vacaciones, en virtud de las listas que forme el referido Consejo.

@@ -1,0 +1,1 @@
+Art. 2.o Los padres o guardadores están obligados a hacer que sus hijos o pupilos frecuenten, durante cuatro años a lo ménos, y ántes que cumplan trece años de edad, un establecimiento de educacion primaria fiscal, municipal o particular.

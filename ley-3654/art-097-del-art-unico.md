@@ -1,0 +1,1 @@
+Art. 97. La enseñanza del trabajo manual deberá iniciarse en las escuelas primarias de primer grado dentro del plazo de dos años, y deberá estar definitivamente implantado en las escuelas de los demas grados dentro del plazo de seis años, contado desde la promulgacion de esta lei.
