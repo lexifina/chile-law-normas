@@ -1,0 +1,2 @@
+1º .- Promúlgase la Fijación del Límite Urbano de la localidad de El Molle, comuna de Vicuña en los mismos términos en que fue aprobado por Acuerdo Nº 1111, adoptado por el Consejo Regional del Gobierno Regional de Coquimbo en la Sesión Extraordinaria Nº 92, celebrada el 13 de julio de 1999.
+2º .- La Municipalidad de Vicuña deberá publicar en el Diario Oficial el texto íntegro de esta resolución y de la Ordenanza Local pertinente, además de un extracto de ambos documentos en algún diario de los de mayor circulación en su comuna.
