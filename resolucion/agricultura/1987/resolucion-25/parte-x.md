@@ -1,0 +1,1 @@
+Designase como Ministro de Fe para actuar en las localidades de la IX Región en que no haya Notario ni Oficiales del Registro Civil, al funcionario del Instituto de Desarrollo Agropecuario don Hipólito Huircapán Dumuihual, Técnico Agrícola, grado 20 EUR., Rolín No. 05403200-5, con residencia en la IX Región.
