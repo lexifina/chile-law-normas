@@ -1,0 +1,1 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar 18 de Septiembre, acordada por su H. Directorio en Sesión Extraordinaria Nº 391, de 29 de diciembre de 2000, reducida a escritura pública con fecha 8 de enero de 2001, ante el Notario Público de Santiago don Juan Ricardo San Martín Urrejola.
