@@ -1,5 +1,0 @@
-Artículo 56°.- El Ministerio proporcionará oportunamente al consultor toda información y asistencia que haya sido estipulada en las bases del concurso.
-La información proporcionada deberá ser revisada y analizada por el consultor, quien deberá hacer presente los aspectos dudosos que en ella encuentre, dentro de los quince días siguientes a su entrega.
-Si esta comunicación no existe, se supondrá que el consultor aceptó la información como correcta y se hace responsable de su empleo en el trabajo contratado.
-En el caso de existir observaciones por parte del consultor, éstas deberán ser dirigidas por escrito al inspector respectivo, quien establecerá el procedimiento a seguir.
-Si estas observaciones fueren de importancia suficiente como para obstaculizar la marcha normal del trabajo, la situación respectiva deberá ser resuelta por el Jefe del Departamento o Jefe Regional quien estudiará las consecuencias de plazo y costo involucradas, informando a la autoridad correspondiente, la que resolverá los puntos planteados sometiéndose a su procedimiento que corresponda.

@@ -1,2 +1,0 @@
-Artículo 58°.- El Ministerio pagará oportunamente las cantidades en la forma y en los plazos estipulados en el contrato respectivo, previo cumplimiento por parte del consultor de las formalidades en la presentación de los estados de pago.
-Será responsabilidad del inspector respectivo solicitar la intervención de los organismos pertinentes del Ministerio para la solución de los problemas que pudieran presentarse y, en especial, para la provisión de los fondos necesarios.

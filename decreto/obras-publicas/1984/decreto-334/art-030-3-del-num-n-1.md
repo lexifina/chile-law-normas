@@ -1,2 +1,0 @@
-Artículo 30.3.- En el caso de concursos de asesoría de Inspección, no podrán participar los consultores que tengan vinculación con los proyectos presentados por el contratista o con la construcción de la obra misma, ni aquellos que tengan o hayan tenido relación contractual en materias profesionales con el contratista a cargo de la obra, hasta un año antes del llamado a la licitación respectiva.
-La falta de vinculación exigida comprende también a los socios de la firma consultora y al personal del consultor y se acreditará mediante declaración jurada.

@@ -1,4 +1,0 @@
-Artículo 62.1.- Durante el desarrollo del trabajo de consultoría, el inspector emitirá informes periódicos, que serán remitidos al Jefe del Departamento que corresponda, en los cuales dejará constancia de su juicio sobre el comportamiento del consultor en los aspectos por calificar señalados en el artículo 77°.
-En los trabajos de consultoría de duración superior a seis meses, el inspector emitirá los informes periódicos cada dos meses, y al final del estudio.
-En trabajos de duración inferior o igual a seis meses, se emitirán a lo menos dos informes: uno transcurrido el 50% del plazo y otro al término de la consultoría.
-Copias de estos informes serán entregados al consultor dentro de los 14 días siguientes de ser remitidos al Jefe del Departamento. El consultor podrá aportar todos los antecedentes aclaratorios que estime necesarios, los cuales serán agregados al informe y formarán parte integrante de él.
