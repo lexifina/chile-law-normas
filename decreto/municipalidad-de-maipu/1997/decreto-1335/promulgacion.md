@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a las Direcciones de Control, Operaciones, Jurídico, Administración y Finanzas; D.O.M., Secretaría Municipal, RR.PP. y archívese.- Herman Silva Sanhueza, Alcalde; Alejandro Robles Squella, Secretario Abogado Municipal.
