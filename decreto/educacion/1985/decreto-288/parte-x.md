@@ -1,0 +1,1 @@
+Por decreto N° 288, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica F-483, de Nancagua, aprobado por decreto N° 5.460, de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
