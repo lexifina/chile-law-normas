@@ -1,0 +1,7 @@
+Núm. 35.-Santiago, 10 de octubre de 1924.-Vistos estos antecedentes y considerando:
+Que por decreto número 39, de 17 de enero último, se autorizó la inversion de $ 5.000,000 en los trabajos de construccion de los canales Maule, Melado, Laja, Perquilauquen, Tipaume y embalse de las lagunas del Planchon;
+Que este decreto se dictó excediendo las autorizaciones concedidas por las leyes, en virtud de las cuales se emitieron bonos para el pago de los trabajos, las que se hallaban ya agotadas y, entretanto, se presentó a las Cámaras el mensaje de 31 de octubre de 1923, por el cual se solicitó autorizacion para emitir bonos que produjeran la cantidad de $ 18.300,000, necesarios para terminar dichas obras;
+Que, no habiéndose despachado el referido proyecto de lei, se hace necesario regularizar la situacion creada a la Contabilidad y a la Caja Fiscal por el citado decreto en cuanto a la imputacion del gasto ya efectuado y del gasto por efectuarse en dichas obras ya contratadas y en actual ejecucion;
+Que, en consecuencia, debe arbitrarse el medio de imputar a gastos jenerales la suma de $ 3.637,843.45, ya invertido con cargo a los fondos del decreto número 39, y la que puede destinarse a los mismos trabajos en lo que resta del presente año; y
+Que en el Presupuesto de Obras Públicas para el año en curso pueden hacerse reducciones por la cantidad de $ 4.155,000, a fin de destinarla al espresado objeto, La Junta de Gobierno ha acordado y dicta el siguiente
+DECRETO-LEI:
