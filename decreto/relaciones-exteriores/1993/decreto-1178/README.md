@@ -1,6 +1,6 @@
 # Decreto 1178 de 1993, Ministerio de Relaciones Exteriores: ESTABLECE REAJUSTE QUE INDICA A FUNCIONARIOS QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=17129&idVersion=1993-11-18>
-- Date: 1993-11-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de noviembre de 1993 (1993-11-18); publicada en el Diario Oficial el 18 de noviembre de 1993, promulgada el 28 de septiembre de 1993)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=17129&idVersion=1995-01-09>
+- Date: 1995-01-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de enero de 1995 (1995-01-09))
 - Text layer: html
 - Units: 1
