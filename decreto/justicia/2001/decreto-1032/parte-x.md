@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de los Colegios Andrés Bello", con domicilio en la Provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 226, con fecha 6 de junio de 2001, y la escritura pública de fecha 27 de agosto de 2001, otorgados ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
