@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden Sr. Presidente de la República, Jaime Lavín Fariña, General de Brigada Aérea, Intendente X Región.- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional.
