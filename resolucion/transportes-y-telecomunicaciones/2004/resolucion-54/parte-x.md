@@ -1,0 +1,1 @@
+Apruébanse las Bases Técnicas y Administrativas y sus Anexos que forman parte integrante de esta resolución, sobre "Licitación de Vías de acceso a la Ciudad de Rancagua a Servicios Rurales de Transporte Público Remunerado de Pasajeros Prestado con Buses-Proceso II" (Licitación de Vías de Acceso a Rancagua 2004-Proceso II).
