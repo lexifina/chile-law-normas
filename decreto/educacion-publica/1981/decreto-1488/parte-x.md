@@ -1,0 +1,1 @@
+Desaféctase de su calidad de Monumento Histórico, al edificio denominado "Antigüo Resguardo Marítimo, ubicado entre la calle Aníbal Pinto, y el Mar, de la ciudad de Antofagasta, declarado tal por Decreto Supremo de Educación N° 980, de 12 de Septiembre de 1978 .
