@@ -1,0 +1,2 @@
+Tómese razón comuníquese, publíquese e insértese en la Recopilación correspondiente de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Enrique Seguel Morel, Teniente Coronel, Ministro de Hacienda subrogante.- José Luis Federici Rojas, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Francisco José Folch Verdugo, Subsecretario de Justicia.
