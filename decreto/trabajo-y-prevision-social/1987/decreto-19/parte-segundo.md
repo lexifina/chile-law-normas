@@ -1,0 +1,1 @@
+Artículo segundo: Las modificaciones que el presente Decreto Supremo introduce al Decreto Supremo No. 35 (Previsión Social) de 1985, entrarán en vigencia el día siguiente a su publicación en el Diario Oficial.
