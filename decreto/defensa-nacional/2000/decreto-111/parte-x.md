@@ -1,0 +1,1 @@
+Nómbrase, a contar desde esta fecha, a don Patricio Luis Cristián Morales Aguirre (RUN N°9.056.930-9), en el cargo de Subsecretario de Carabineros del Ministerio de Defensa Nacional, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
