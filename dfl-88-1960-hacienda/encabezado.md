@@ -1,0 +1,1 @@
+MODIFICA EL ARTICULO 36 DE LA LEY N.o 11,824, DE 5 DE ABRIL DE 1955, Y EL D. F. L. N.o 63, DE 1960 Núm. 88.- Santiago, 23 de Febrero de 1960.- Vistas: las facultades que me confiere la ley N.o 13,305, de 6 de Abril de 1959, vengo en dictar el siguiente Decreto con fuerza de ley:
