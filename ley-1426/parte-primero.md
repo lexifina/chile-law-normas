@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se faculta a la Municipalidad de Valdivia para contratar i conceder por treinta años, los servicios de alumbrado, fuerza i traccion eléctricas de la ciudad, pudiendo eximir al empresario de todo gravámen i contribucion municipal no estipulado en dicho contrato.
