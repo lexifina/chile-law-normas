@@ -1,0 +1,1 @@
+Artículo único.- Compleméntase el decreto ley Nº 1.735, de 11 de Marzo de 1977, en el sentido que el tiempo reconocido por gracia a don Mario Quintana Mayorga, tendrá efecto retroactivo para los efectos de su jubilación actualmente en trámite en la Caja Nacional de Empleados Públicos y Periodistas, a partir de la fecha en que cesaron sus funciones.
