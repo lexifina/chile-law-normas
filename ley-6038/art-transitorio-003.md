@@ -1,0 +1,1 @@
+Artículo 3.o Por el presente año, la designación del representante de los empleados para las Juntas de escalafón y de reclamo de calificación de que tratan los artículos 21 y 25, se hará previa convocatoria del Alcalde, dentro del mes siguiente a la vigencia de esta Ley.
