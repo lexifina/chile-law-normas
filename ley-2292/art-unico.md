@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Mercedes Ramírez v. de Corbalan, madre-viuda de los soldados Antolin i Adolfo Corbalan, muertos, el primero en la batalla de Tacna i el segundo en la de Miraflores, el goce de la pension que corresponde al montepío de subteniente de Ejército.
