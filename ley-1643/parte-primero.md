@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Créase una Tesorería Fiscal anexa a la Legacion de Chile en Inglaterra, que se rejirá por las disposiciones de la lei de 20 de enero de 1883 i demas resoluciones supremas que se hayan dictado para reglamentar la materia.
