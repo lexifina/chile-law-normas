@@ -1,5 +1,6 @@
 1. Apruébanse las siguientes fórmulas tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección de aguas servidas para la empresa Agua Potable Villa Los Dominicos S.A.
-1.1 Cargo fijo mensual por cliente ($/mes): CFCL CFCL = CF x IN1
+1.1 Cargo fijo mensual por cliente ($/mes): CFCL
+CFCL = CF x IN1
 1.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
 1.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
@@ -34,9 +35,23 @@ Los cargos CV1, CV2 y CV3 (Costo de producción de agua potable no punta, punta 
 Los términos IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, representan los factores (polinomios) de indexación de tarifas y se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
-IIPC : Indice del Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1998 IPCo = 100.
-IIPMI : Indice del Indice de Precios al por Mayor de Productos Importados calculado como IPMI/IPMIo, en que IPMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE e IPMIo el correspondiente a diciembre de 1998 IPMIo = 132,75.
-IIPMN : Indice del Indice de Precios al por Mayor de Productos Nacionales, calculado como IPMN/IPMNo, en que IPMN es el Indice de Precios al por Mayor de Productos Nacionales publicado por el INE e IPMNo el correspondiente a diciembre de 1998 IPMNo = 142,94.
+IIPC : Indice del Indice de Precios al Consumidor,
+calculado como IPC/IPCo, en que IPC es el Indice
+de Precios al Consumidor, publicado por el INE e
+IPCo el correspondiente a diciembre de 1998 IPCo
+= 100.
+IIPMI : Indice del Indice de Precios al por Mayor de
+Productos Importados calculado como IPMI/IPMIo,
+en que IPMI es el Indice de Precios al por Mayor
+de Productos Importados publicado por el INE e
+IPMIo el correspondiente a diciembre de 1998
+IPMIo = 132,75.
+IIPMN : Indice del Indice de Precios al por Mayor de
+Productos Nacionales, calculado como IPMN/IPMNo,
+en que IPMN es el Indice de Precios al por Mayor
+de Productos Nacionales publicado por el INE e
+IPMNo el correspondiente a diciembre de 1998
+IPMNo = 142,94.
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 i ai bi ci
 1 0,740 0,000 0,260
@@ -139,6 +154,14 @@ Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capac
 Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
 7.4. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por el prestador en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+7 bis. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Tasa de impuesto vigente Factores
+15% 1,0000
+16% 1,0066
+17% 1,0134
+18% 1,0204
+19% 1,0275
+20% 1,0348
 8. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL Nº 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos.
