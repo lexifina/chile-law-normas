@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para invertir hasta la suma de veinte mil pesos en la adquisicion de la propiedad situada en la calle de Carrion de esta capital, perteneciente a la señora María Barrientos v. de Ortiz, i actualmente ocupada por la 10.a Comisaría de Policía de Santiago.
