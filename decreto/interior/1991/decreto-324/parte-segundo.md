@@ -1,0 +1,1 @@
+Artículo segundo: La denominación Isla "Salas y Gómez", deberá utilizarse en todo documento oficial que se refiera a dicha Isla, debiendo, además, entenderse rectificados, en el mismo sentido, los documentos anteriores que le dieron una denominación errónea.
