@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto N° 318, de 26 de Julio de 1991, para excluir al vehículo patente CF-3266-1 de la autorización para circular sin el Disco Distintivo Fiscal, manteniéndose vigente la autorización para circular en Sábados, Domingos y Festivos.
