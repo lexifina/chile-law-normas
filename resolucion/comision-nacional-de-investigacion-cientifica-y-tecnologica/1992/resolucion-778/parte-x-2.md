@@ -1,0 +1,1 @@
+Artículo 11.- Los investigadores cuyos proyectos sean aprobados deberán entregar informes anuales, sean de avance o final, de los mismos. La continuidad de los proyectos dependerá de la aprobación de dichos informes y de la disponibilidad presupuestaria que exista anualmente.
