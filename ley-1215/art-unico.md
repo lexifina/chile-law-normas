@@ -1,0 +1,1 @@
+ARTICULO UNICO. Declárase de utilidad pública el terreno necesario para unir las dos partes en que ha quedado dividido el camino que une la comuna de Pichidegua con la estacion de San Vicente, en el departamento de Caupolican, en conformidad a los planos que ha formado la Direccion de Obras Públicas.
