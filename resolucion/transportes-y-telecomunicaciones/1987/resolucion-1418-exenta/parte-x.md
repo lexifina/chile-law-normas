@@ -1,0 +1,4 @@
+1°.- Los vehículos de los concesionarios de servicios públicos no urbanos de locomoción colectiva de pasajeros de la Región Metropolitana, cuyo origen sea de cualquier parte de la Comuna de San José de Maipo, Provincia Cordillera, con destino Provincia de Santiago, para llegar y salir de ésta podrán utilizar el siguiente trazado:
+Circunvalación: De su recorrido por Camino a San José de Maipo, continuarán por Av. Camilo Henríquez -
+Av. La Florida - Rotonda Departamental Av. Departamental - Av. José Joaquín Prieto (lateral oriente) - San Ignacio - Bío-Bío - Nataniel - Placer - Roberto Espinoza - Franklin - San Ignacio - Isabel Riquelme - Av. José Joaquín Prieto (lateral poniente) - Av. Departamental - Rotonda Departamental - Av. La Florida Av. Camilo Henríquez a su recorrido.
+2°.- La presente resolución regirá desde la fecha de su publicación en el Diario Oficial.
