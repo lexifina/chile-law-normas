@@ -1,0 +1,1 @@
+Artículo único.- Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Hugo Yeager Jiménez, los dos años, siete meses y veintiún días que sirvió como Inspector a mérito en la Escuela de Artes y Oficios.
