@@ -1,0 +1,1 @@
+Artículo cuarto: Las personas cuyos casos hubieren sido rechazados o declarados sin convicción podrán, desde la fecha de publicación del presente decreto, y hasta el 30 de marzo de 2005, solicitar la reconsideración de su solicitud de calificación, aportando los nuevos antecedentes de que dispongan y que sirvan a tal propósito.
