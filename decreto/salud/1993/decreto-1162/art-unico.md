@@ -1,0 +1,1 @@
+Artículo único: Declárase zona saturada por material particulado respirable la zona delimitada por las siguientes coordenadas: por el Norte latitud 22° 15', por el Sur latitud 22° 45', por el Este longitud 69° 30' y por el Oeste longitud 69° 45'; con el objeto de proteger la salud de la población que reside en dicha área.
