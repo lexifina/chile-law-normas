@@ -7,8 +7,7 @@ Instalaciones de Gas 7.300
 iii) Ayudantes de Inspección de
 Instalaciones de Gas 7.300
 Duplicados de cada documento $1.000---
-b) Registro de Declaración de Instalaciones
-Interiores:
+b) Registro de Declaración de Instalaciones Interiores:
 b.1. De carácter domiciliario de Gas y/o
 Electricidad exigibles a un inmueble,
 propiedad o instalación individual,
@@ -16,11 +15,11 @@ destinadas a vivienda, oficinas u otro
 fin semejante 3.450
 b.2. De carácter comercial o industrial
 de Gas
-i) Instalaciones de gas Tipo 1
+i) Instalaciones de gas Tipo 3
 (instalaciones interiores
 hasta 60 kW) 3.450
 ii) Instalaciones de gas Tipo 2 16.809
-iii) Instalaciones de gas Tipo 3 33.168
+iii) Instalaciones de gas Tipo 1 33.168
 b.3. De carácter comercial o industrial
 de Electricidad
 i) Empalme de Nivel Básico menor
