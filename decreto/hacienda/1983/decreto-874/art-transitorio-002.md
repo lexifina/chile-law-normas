@@ -1,0 +1,1 @@
+Artículo 2º.- A las personas que se encuentren afiliadas a la Oficina de Bienestar de la Dirección de Presupuestos a la fecha de vigencia del presente Reglamento les servirá el tiempo de afiliación anterior a fin de completar la antigüedad necesaria para invocar sus beneficios.
