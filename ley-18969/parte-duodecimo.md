@@ -1,0 +1,1 @@
+Artículo duodécimo.- El mayor gasto que origine la presente ley, se imputará, según las disponibilidades del erario nacional, a la provisión de fondos para la elevación de categoría y creación de tribunales, que se consulten anualmente en el Presupuesto del Poder Judicial.

@@ -1,0 +1,1 @@
+Artículo octavo.- Créanse en cada una de las Cortes de Apelaciones de Arica, Iquique, Temuco y Coihaique, un cargo de relator, tercera categoría del Escalafón Primario, grado V, de la Escala de Sueldos Bases Mensuales del Poder Judicial.
