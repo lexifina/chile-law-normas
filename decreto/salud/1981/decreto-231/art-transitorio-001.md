@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO Para el período calificatorio correspondiente al año 1981, deberán considerarse las actuaciones de mérito o demérito de los funcionarios, aunque no hayan sido registradas en sus informes de calificación en el plazo establecido en el artículo 12°, inciso segundo de este Reglamento.
