@@ -1,0 +1,1 @@
+Artículo único.- En el artículo tercero, letra L, número 8, del Decreto N° 1.230, de 1989, del Ministerio de Hacienda, relativo al punto Paso Pehuenche, reemplázase las operaciones aduaneras "Paso de personas y operaciones de admisión y salida temporal de ganado" por "Paso de personas y todo tipo de operaciones aduaneras".
