@@ -1,0 +1,2 @@
+Artículo segundo: Modifícase el DS. No. 1.142, de 1980, de Interior, en el siguiente término:
+El adelanto de la hora oficial de Chile Insular Occidental, establecido en el Art. 2° del DS. 1.142, de 1980, de Interior, reemplazado por la letra b) del artículo único del decreto supremo 61, de 1982, de igual Ministerio se efectuará para el año 1998, a contar de las 24 horas del cuarto sábado del mes de septiembre.
