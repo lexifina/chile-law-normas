@@ -1,0 +1,1 @@
+Artículo único.- Trasládase la sede de la Circunscripción del Registro Civil de Isluga, situada en la Comuna de Colchane, Provincia de Iquique, I Región, desde la localidad de Cariquima a la de Colchane, ambas dentro del mismo territorio jurisdiccional, y cámbiase su denominación por la de Circunscripción del Registro Civil de Colchane.
