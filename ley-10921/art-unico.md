@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Luis A. Lorca Meléndez, ocho años, tres meses y once días que sirvió en la Municipalidad de Santiago, desde el 27 de Julio de 1909 hasta el 8 de Noviembre de 1917.
