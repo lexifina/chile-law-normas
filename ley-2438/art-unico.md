@@ -1,0 +1,1 @@
+Artículo único.- Concédese al ítem 257, de la partida 10.a del Presupuesto de Guerra vijente, para atender a la adquisicion de forraje, talaje i sal para el ganado del Ejército, etc., la cantidad de doscientos noventa i siete mil trescientos treinta i ocho pesos ($ 298,338).
