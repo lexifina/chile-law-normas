@@ -1,0 +1,1 @@
+Comuníquese a la Contraloría General de la República y publíquese en el Diario Oficial.- CESAR MENDOZA DURAN, General Director de Carabineros, Miembro de la Junta de Gobierno, Presidente de la Tercera Comisión Legislativa.
