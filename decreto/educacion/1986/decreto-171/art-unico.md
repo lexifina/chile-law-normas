@@ -1,0 +1,1 @@
+Artículo único.- Acéptase a contar de la total tramitación del presente decreto, la renuncia presentada por don Mamerto León Leiva como representante del Presidente de la República, ante la Junta Directiva del Instituto Profesional de Valdivia y nómbrase en su reemplazo desde la misma fecha a la señora Patricia Estrada Iturra.
