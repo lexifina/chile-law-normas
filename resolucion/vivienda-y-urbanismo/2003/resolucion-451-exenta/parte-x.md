@@ -1,0 +1,1 @@
+Rectifíquese la resolución exenta Nº 386 de 8 de julio de 2003, en orden a que los recursos disponibles del llamado son 7.800 UF. Esta resolución se entenderá formar parte de la resolución que rectifica.
