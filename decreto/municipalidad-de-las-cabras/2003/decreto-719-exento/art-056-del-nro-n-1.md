@@ -1,0 +1,1 @@
+Artículo 56.- Las faenas en islas de sedimentación o calicheras deberán localizarse en las zonas que a este efecto delimite el Ministerio de Obras Públicas para la explotación de áridos en forma artesanal.

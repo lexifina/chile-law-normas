@@ -1,0 +1,4 @@
+Artículo 20.- El tramo que se proponga para la concesión considerará necesariamente los siguientes aspectos:
+1.- El tramo de concesión tendrá, como máximo una longitud de 500 metros y el ancho estará dado por ambas riberas del río Cachapoal; No obstante, la extracción de áridos se realizará en torno al eje proyectado en el plano de zonificación, en un ancho de 100 metros a ambos lados del eje o según se indique en el proyecto aprobado.
+Eventualmente, la concesión podrá otorgarse en un tramo superior a 500 metros cuando desde el punto de vista técnico sea beneficioso para el cauce, y no exista otra concesión solicitada continua, situación que será evaluada previamente por el Departamento de Obras Fluviales de la Dirección Regional de Vialidad y la Dirección de Obras Municipales.
+2.- Los tramos se licitarán en forma consecutiva y se adjudicarán según lo determine la Municipalidad y el Ministerio de Obras Públicas.

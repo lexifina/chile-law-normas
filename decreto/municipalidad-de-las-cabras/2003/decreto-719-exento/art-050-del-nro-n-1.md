@@ -1,0 +1,1 @@
+Artículo 50.- La explotación en islas laterales adyacentes a la ribera, se encontrará en sus centros y los bordes próximos al eje del río. En ningún caso se extraerá material del borde ribereño pues contribuirá a debilitar su compactación y su estabilidad.

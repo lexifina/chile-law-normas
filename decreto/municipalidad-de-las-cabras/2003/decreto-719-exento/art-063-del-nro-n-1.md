@@ -1,0 +1,3 @@
+Artículo 63.- Toda infracción a lo dispuesto en la presente Ordenanza y/o a lo dispuesto en el correspondiente Contrato de Concesión será multada a beneficio del municipio, cuyos montos máximos serán de cinco (5) Unidades Tributarias Mensuales.
+Las denuncias serán formuladas por Inspectores Municipales, Inspectores de Obras Públicas y Carabineros de Chile; y será competente para aplicar las sanciones el Juez de Policía Local.
+Sin perjuicio de señalado respecto al monto de estas multas, la reiteración o incumplimiento de las determinaciones judiciales dará lugar al término de la concesión por parte del municipio.
