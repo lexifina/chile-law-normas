@@ -1,0 +1,1 @@
+Nómbrase, como titular y a contar desde el 1º de julio de 2004 a D. Carlos Eduardo Alvarez Voullieme (RUT Nº8.970.274-7) en el cargo de Subsecretario de Economía, Fomento y Reconstrucción, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
