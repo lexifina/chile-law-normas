@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Acción Comunitaria Evangélica", la cual podrá usar indistintamente el nombre "O.N.G. Acción Comunitaria Evangélica", con domicilio en la provincia de Santiago, Región Metropolitana, de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 171, con fecha 19 de febrero de 1997, ante el Notario Público de Santiago, don Osvaldo Pereira González.
