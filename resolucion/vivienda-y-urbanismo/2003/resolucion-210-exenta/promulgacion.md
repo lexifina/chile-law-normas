@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en extracto en el Diario Oficial e íntegramente en el diario de mayor circulación regional.- Fernando Velásquez Brozvic, Secretario Regional Ministerial (S) de Vivienda y Urbanismo Región de Coquimbo.- Pablo Saleh Halabi, Ministro de Fe.
