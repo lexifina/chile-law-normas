@@ -1,0 +1,4 @@
+1.- Acéptase a contar desde esta fecha, la renuncia no voluntaria presentada por don Jaime Salas Llona (RUN No. 2.895.349-6), al cargo de Secretario Regional Ministerial de la VI Región del Libertador Bernardo O'Higgins, Grado 4° EUR., de la Planta de Directivos de este Ministerio de Bienes Nacionales.
+2.- Nómbrase a contar de igual fecha, a doña Nora Brunilda Maluenda Manríquez (RUN. No. 2.939.479-2), como Secretaria Regional Ministerial de Bienes Nacionales de la VI Región del Libertador Bernardo O'Higgins, Grado 5° EUR., de la Planta de Directivos de esta Repartición.
+3.- La Srta. Maluenda Manríquez, asumirá sus funciones de inmediato, por razones impostergables de buen servicio y deberá rendir caución conforme a lo dispuesto en el artículo 68 de la Ley No. 10.336 de 1964.
+4.- El gasto que demande este nombramiento, deberá imputarse al ITEM: 14 01 01 21 01 001 "Personal de Planta", del Presupuesto del Ministerio de Bienes Nacionales vigente para el año 1990.
