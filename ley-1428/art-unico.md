@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de doscientos setenta i seis mil pesos en el arreglo i limpia de los cauces, aseo de la ciudad de Valparaiso i en el pago de la cuenta que se adeuda a don Tomas Oyarzun por estraccion de arenas del estado de las Delicias de dicha ciudad.
