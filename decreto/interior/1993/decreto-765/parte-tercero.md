@@ -1,0 +1,1 @@
+Artículo tercero: Ratifícanse todas las medidas que se hubieren adoptado con motivo de la referida catástrofe, al margen de las disposiciones reglamentarias vigentes, que hubieren requerido normas de excepción.
