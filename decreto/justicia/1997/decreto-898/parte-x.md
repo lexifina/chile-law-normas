@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Requínoa", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 4 de diciembre de 1996 y 12 de agosto de 1997, ambas otorgadas ante el Notario Público de Santiago, don Gonzalo Hurtado Morales.
