@@ -1,0 +1,6 @@
+# Decreto 239 de 2001, Ministerio de Educación: DELEGA EN LOS SECRETARIOS REGIONALES MINISTERIALES DE EDUCACION LA FACULTAD DE SUSCRIBIR Y APROBAR LOS CONTRATOS DE HIPOTECAS Y PROHIBICIONES DE ENAJENAR CONSTITUIDAS EN FAVOR DEL MINISTERIO DE EDUCACION, EN EL MARCO DE EJECUCION DE LOS PROYECTOS DE LA LINEA DE APOYO A LA FORMACION DE TECNICOS DE NIVEL SUPERIOR, DEL FONDO COMPETITIVO DEL PROGRAMA DE MEJORAMIENTO DE LA EQUIDAD Y CALIDAD DE LA EDUCACION SUPERIOR
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=190289&idVersion=2001-10-06>
+- Date: 2001-10-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de octubre de 2001 (2001-10-06); publicada en el Diario Oficial el 6 de octubre de 2001, promulgada el 20 de agosto de 2001)
+- Text layer: html
+- Units: 1
