@@ -1,0 +1,1 @@
+Artículo 11.o Los actuales Jueces de Policía Local de las Municipalidades a que se refiere el artículo 14.o de esta ley, no podrán ser obligados a desempeñar los cargos conjuntos en la forma establecida en la disposición mencionada.
