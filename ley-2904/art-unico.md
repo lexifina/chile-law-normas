@@ -1,0 +1,1 @@
+Artículo único.- Autorízase la inversion de las sumas de un millon de pesos ($ 1.000,000), oro de dieciocho peniques, i de un millon quinientos mil pesos ($ 1.500,000), moneda corriente, en estudios de captaciones, en espropiaciones, gastos de inspeccion técnica i en pagos de obras ejecutadas en las instalaciones de agua potable de la ciudad de Iquique durante el presente año.
