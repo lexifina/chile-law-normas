@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se autoriza al Presidente de la República para invertir hasta la suma de diez mil libras esterlinas en la adquisicion de dragas destinadas al servicio de los puertos de la República.
