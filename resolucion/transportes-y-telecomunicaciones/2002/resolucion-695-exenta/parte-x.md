@@ -1,0 +1,2 @@
+1º Prohíbese a partir del 1º de enero de 2003 la circunvalación de los servicios de locomoción colectiva rural al interior de la zona urbana de la Comuna de Viña del Mar.
+2º Establécese a partir del 1º de enero de 2003 en la Comuna de Viña del Mar la obligatoriedad de que los servicios de locomoción colectiva rural prestados con buses, taxibuses y taxis colectivos inicien o terminen su recorrido desde recintos especialmente habilitados fuera de la vía pública.
