@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Mutual Lagos de Chile'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº2.656, de fecha 10 de mayo de 1999, y la escritura pública de fecha 18 de febrero de 2000, ambos otorgados en la Notaría Pública de Concepción, de don Mario Patricio Aburto Contardo.
