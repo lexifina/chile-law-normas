@@ -1,0 +1,1 @@
+Artículo transitorio.- Los proyectos adjudicados del Primer y Segundo Concurso del Fondo de Mejoramiento del Patrimonio Sanitario del Servicio Agrícola y Ganadero continuarán regidos, hasta su terminación, por las normas de los decretos supremos y de las bases del concurso respectivo, bajo cuya vigencia se formalizaron.
