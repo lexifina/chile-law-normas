@@ -1,0 +1,1 @@
+Artículo primero: Fíjase en 218 US$ /m3 el precio de referencia superior de la gasolina 93 y en 202 US$ /m3 el precio de referencia superior de la gasolina 81. Este nuevo precio entrará en vigencia el 30 de diciembre de 1991.
