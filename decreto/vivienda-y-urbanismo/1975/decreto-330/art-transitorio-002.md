@@ -1,0 +1,1 @@
+Art. 2°- La vigencia de las inscripciones de los contratistas en los Registros que mantienen las distintas Instituciones, durará hasta un año, contado desde la fecha de publicación del presente Reglamento.

@@ -1,0 +1,1 @@
+Art. 3° - El material que se conserve en los registros de las instituciones que hagan uso del Registro se traspasará a la Coordinadora Nacional, donde se determinará el destino que se dará al mismo, incluyendo su devolución a los contratistas o su desecho.
