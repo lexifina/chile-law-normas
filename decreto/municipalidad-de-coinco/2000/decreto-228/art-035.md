@@ -1,0 +1,1 @@
+Art. 35: El Consejo deberá contar con el debido financiamiento y con los recursos humanos y físicos, para su funcionamiento, el cual se establecerá anualmente en el presupuesto municipal. En todo caso, los cargos de consejeros no darán lugar a ningún tipo de estipendio por su desempeño.
