@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos lo y 4° del Estatuto del Centro de Madres "San Francisco", Unidad Vecinal No. 7, Comuna de Lo Prado (ex-Unidad Vecinal No. 14, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 305 de 21 de Marzo de 1984, Diario Oficial 31.879 de 1984, Expediente 4924, Región Metropolitana.
