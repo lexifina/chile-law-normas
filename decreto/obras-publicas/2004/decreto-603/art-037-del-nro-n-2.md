@@ -1,0 +1,3 @@
+Artículo 37º Las trabajadoras, y en su caso los trabajadores, tendrán derecho a dejar a sus hijos menores de dos años en las salas cuna que el Servicio de Bienestar del MOP administra en cada región.
+Con todo en aquellas localidades en donde el Servicio no administre salas cuna, la madre trabajadora o el padre trabajador en su caso, tendrá derecho a que el Servicio pague los gastos de sala cuna directamente al establecimiento al que lleven a sus hijos menores de dos años.
+El Servicio designará la sala cuna a la que se refiere el inciso anterior, de entre aquellas que cuenten con la autorización de la Junta Nacional de Jardines Infantiles.
