@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir la suma de ochenta i un mil ochocientos nueve pesos setenta i nueve centavos ($ 81,809.79) i la de doce mil setecientos sesenta i un pesos setenta i un centavos ($ 12,761.71) en el pago de las cuentas pendientes del Ministerio de Industria i Obras Públicas correspondientes a los años 1904, 1905 i 1906.
