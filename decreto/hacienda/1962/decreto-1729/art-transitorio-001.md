@@ -1,0 +1,1 @@
+Artículo 1º Establécese, con vigencia hasta el 31 de Diciembre de 1962, un impuesto fiscal de treinta escudos (E° 30), que deberán pagar los chilenos y extranjeros domiciliados en Chile o que hayan residido por más de un año en el país, que viajen a los países de Latinoamérica, y de sesenta escudos (E° 60), que gravará a las personas antes indicadas que viajen a los demás países.
