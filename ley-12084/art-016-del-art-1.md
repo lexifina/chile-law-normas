@@ -1,0 +1,1 @@
+Artículo 16. Los contribuyentes sometidos a las disposiciones del artículo 6.o declararán y pagarán los impuestos establecidos en el mencionado artículo dentro de los dos meses siguientes a aquel en que se hayan efectuado las operaciones gravadas.
