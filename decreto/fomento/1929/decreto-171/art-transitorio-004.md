@@ -1,0 +1,1 @@
+Art. 4.o Sin perjuicio de las facultades que confiere esta ley al Departamento de Tierras y Colonización, el Presidente de la República, creará en las ciudades que estime convenientes, Comisiones Provinciales para la aplicación de esta ley, cuyo funcionamiento y atribuciones se determinarán en el Reglamento respectivo.
