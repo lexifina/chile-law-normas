@@ -1,0 +1,1 @@
+Artículo único.- Auméntase la planta de oficiales jenerales i oficiales superiores del Ejército en dos jenerales de division, dos jenerales de brigada, cuatro coroneles, cinco tenientes-coroneles i diez sarjentos-mayores, que se proveerán en conformidad i de acuerdo con la lei de ascensos vijente.
