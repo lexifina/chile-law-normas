@@ -1,0 +1,1 @@
+SEGUNDA. El requisito de antigüedad establecido por el número 1) del artículo 8° no será exigible a quienes integren la Junta en representación de los afiliados durante los dos primeros años posteriores a la instauración del Bienestar.

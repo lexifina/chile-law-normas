@@ -1,0 +1,1 @@
+DISPOSICIONES TRANSITORIAS {ARTS. 1-2TRANS) PRIMERA. Mientras no se contemple en la planta de AGCI el cargo de Jefe de Bienestar, las referencias que el presente reglamento hace a éste deberán entenderse efectuadas a quien se asigne esta función, de acuerdo a las normas vigentes.
