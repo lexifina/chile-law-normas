@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley Nº 2.616, de 19 de Abril de 1979 que abona, por gracia, a don Temístocles Crisóstomo Sepúlveda dos días, a objeto de cumplir con lo prescrito en el artículo 44 Nº 2 del D.F.L. Nº 2, de 1968 en el sentido que debe decir artículo 44 Nº 1 del D.F.L. Nº 2, de 1968.
