@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y archívese el original de esta resolución con los antecedentes que corresponde para su control posterior.- Leonel Pérez Pérez, Administrador del Puerto Iquique.
