@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el inciso 1º del artículo único del decreto exento Nº 84, de 8 de febrero de 2002, en el sentido que el reajuste de las multas expresadas en pesos de los artículos de la ley 18.290 que allí se señalan, rige a contar del 1º de marzo de 2002.
