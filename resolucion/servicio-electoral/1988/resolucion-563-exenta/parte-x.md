@@ -1,0 +1,1 @@
+Créase en la Circunscripción de Río Ibáñez, una Junta Inscriptora de carácter transitorio y Mixta, denominada Rio Ibáñez-Río Tranquilo, a partir del 23 de Mayo de 1988 y hasta el 31 de Diciembre de 1988, que tendrá idéntico territorio jurisdiccional a la ya existente y su Sede en la localidad de Rio Tranquilo.
