@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo Ignacio Carrera Pinto", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 1043, con fecha 04 de noviembre de 1986 y la escritura pública otorgada el 29 de julio de 1987, ante los Notarios Públicos de Santiago, don Aliro Veloso Muñoz y doña Leonor Etcheberry Court, suplente de don Víctor Manuel Correa Valenzuela, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
