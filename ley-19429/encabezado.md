@@ -1,0 +1,3 @@
+OTORGA REAJUSTE DE REMUNERACIONES A TRABAJADORES DEL SECTOR PUBLICO, CONCEDE AGUINALDOS QUE SEÑALA Y OTROS BENEFICIOS DE CARACTER PECUNIARIO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
