@@ -1,0 +1,4 @@
+ADOPTA MEDIDAS CONDUCENTES A PREVENIR INUNDACIONES Y DAÑOS PRODUCIDOS EN LOS CAMINOS PUBLICOS
+Calera de Tango, 29 de Abril de 1988.- Esta Alcaldía decreta hoy lo que sigue:
+Núm. 22-88 exento.- Vistos: La necesidad de adoptar medidas conducentes a prevenir inundaciones y daños producidos en los caminos públicos con motivo de temporales y falta de precauciones de parte de los propietarios de predios colindantes que vacían sus aguas lluvias de regadío a la vía pública para evitar aniegos interiores; las facultades que me confiere la Ley Orgánica de Municipios No. 1.289 de 1976, en su artículo 6ø letra a), b), c), y e), y artículo 12 letra a), las instrucciones impartidas por Ministerio del Interior e Intendencia de la Región Metropolitana, en cuanto a las medidas de prevención que deben adoptar los Alcaldes en sus respectivas comunas; y atendiendo además las disposiciones contenidas en la Ley de Caminos No. 206 de 1960.
+Decreto:
