@@ -1,0 +1,2 @@
+Artículo 1.-
+Apruébase la "Fijación del Límite Urbano Sector Pajaritos, Comuna de Puyehue" en el sentido de establecer el área urbana en que funciona el Complejo Aduanero Fronterizo Cardenal Antonio Samoré, en el área delimitada por la línea poligonal cerrada 1-2-3-4-5-6-7-8-1 todo de acuerdo a lo graficado en el plano Nº PA-01 denominado "Fijación Límite Urbano Villa Pajaritos" confeccionado a escala 1:750, por la Dirección de Obras Municipales.
