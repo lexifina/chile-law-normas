@@ -1,0 +1,3 @@
+Artículo único: Modifícase el decreto supremo exento de Educación Nº 64, de 9 de febrero del año 2000, que fija aranceles por los servicios de educación superior, en el sentido de agregar entre las letras g) y h) del artículo 1º del citado decreto, una nueva letra h), pasando a ser i), j), k) y l), las actuales h), i), j) y k):
+''h) Análisis de modificaciones a carreras y/o a títulos aprobados para Centros de Formación Técnica, y a carreras técnicas y liberadas de entidad examinadora en Institutos Profesionales y Universidades. 6 U.T.M.
+En caso de adecuaciones menores al currículum de los Centros de Formación Técnica. 3 U.T.M.''
