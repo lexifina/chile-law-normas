@@ -1,0 +1,1 @@
+Artículo 16º: La organización territorial beneficiada deberá desarrollar su proyecto ajustándose estrictamente a las características definidas en el formato de postulación y a los requisitos adicionales que la Municipalidad pudiera agregar para su implementación.

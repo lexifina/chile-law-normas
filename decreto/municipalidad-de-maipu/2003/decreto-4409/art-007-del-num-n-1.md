@@ -1,0 +1,1 @@
+Artículo 7º: El Departamento de Organizaciones Comunitarias difundirá los objetivos del FONDEVE y los requisitos de postulación a los vecinos de la comuna y en especial a todas las organizaciones sociales territoriales vigentes identificadas en el registro correspondiente, proporcionando a aquellas que lo solicitan, los antecedentes y los documentos pertinentes.

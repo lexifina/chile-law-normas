@@ -1,0 +1,1 @@
+Artículo 19º: Los dineros aprobados para la ejecución de los proyectos serán entregados en una o más cuotas dependiendo del tipo de proyecto y serán depositados en la libreta de ahorro o instrumento bancario con que cuente la organización beneficiada, siendo el presidente y el tesorero los unicos autorizados a girar fondos en forma conjunta.
