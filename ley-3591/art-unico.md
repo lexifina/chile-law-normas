@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al Sub-Secretario de Estado en el Departamento de Justicia, don Alvaro Casanova Zenteno, derecho a jubilar con una pension anual equivalente al sueldo íntegro asignado a su empleo.
