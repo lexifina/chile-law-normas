@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Círculo de Maniobra Naval'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 97, con fecha 22 de julio de 1997, y las escrituras públicas otorgadas con fechas 11 de mayo de 1998 y 25 de octubre de 1999, todos en la Notaría Pública de Valparaíso, de doña Sonia Ravanal Toro.
