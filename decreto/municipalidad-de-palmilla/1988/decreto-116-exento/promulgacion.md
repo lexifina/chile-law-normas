@@ -1,0 +1,1 @@
+Anótese, publíquese una sola vez en el Diario Oficial, comuníquese al Sr. Intendente Sexta Región, al Sr. Jefe Regional de Contraloría Sexta Región, al Juzgado Policia Local y a los departamentos municipales.- José María Hurtado Ruiz Tagle, Alcalde.- Osvaldo Berríos Balestra, Secretario Municipal.
