@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 01 de Septiembre de 1989, la renuncia no voluntaria presentada por don José Bravo Timossi, R.U.T No. 4.486.913-6, al cargo de Fiscal del Servicio Nacional de Capacitación y Empleo, Nivel III, Grado 4° E.U.S., del Escalafón Directivo Superior.
+2.- Déjase constancia que el citado funcionario no tiene cargos pendientes de naturaleza alguna en este Servicio y su responsabilidad no se encuentra comprometida por investigaciones o sumarios administrativos pendientes.
