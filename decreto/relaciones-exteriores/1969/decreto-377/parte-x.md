@@ -1,0 +1,1 @@
+El estatuto de los funcionarios diplomáticos residentes y los privilegios e inmunidades que se les otorgue a fin de facilitar su eficaz desempeño, se rigen por la Convención de Viena sobre relaciones diplomáticas que tiene fuerza legal en Chile.
