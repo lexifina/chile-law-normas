@@ -1,0 +1,1 @@
+Art. único. Las resoluciones del Gobierno que se publicaren en el período titulado el Araucano se tendrán como auténticas y oficialmente comunicadas, para que obligue su cumplimiento a las personas y cuerpos a quienes tocasen.
