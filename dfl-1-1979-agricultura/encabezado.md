@@ -1,4 +1,5 @@
-DICTA NORMAS SOBRE EL DERECHO DE APROVECHAMIENTO Santiago, 24 de Julio de 1979.- Hoy se decretó lo que sigue:
+DICTA NORMAS SOBRE EL DERECHO DE APROVECHAMIENTO
+Santiago, 24 de Julio de 1979.- Hoy se decretó lo que sigue:
 D.F.L. N° 1-2.603.- Vistos: Lo dispuesto en el D.L.
 N° 527, de 1974, artículo 5° transitorio, de la ley N° 16.640, y en virtud de la facultad que me confiere el artículo 2° del D.L. N° 2.603, de 1979, y teniendo presente:
 1.- Que es necesario dictar normas objetivas, que permitan establecer el sistema, por medio del cual se podrá enajenar y dar en garantía los derechos de aprovechamiento, mientras se dicta el texto definitivo del Código de Aguas.
