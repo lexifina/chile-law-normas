@@ -1,8 +1,0 @@
-ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA
-Núm. 111 exento.- Santiago, 12 de marzo de 1997.- Visto: Artículos Nºs 1º, 2º. 3º y 6º, del D.L. Nº 799 de 1974, modificado por el DFL. Nº 12-2.345 de 1979; Artículo 1º Número 7 del Decreto Supremo Nº 654 de 1994, del Interior y sus modificaciones; Circular Nº 35.593 de 1995 y Resolución Nº 520 de 1996, de la Contraloría General de la República; Oficio Segpres (D. Ejec.) Nº 225 de 1994; Oficios Nºs 1579 y 1740 de 1997, del SERNAC y antecedentes que se acompañan.
-Considerando:
-Que, el Servicio Nacional del Consumidor -SERNAC-, ha solicitado la asignación para uso privativo del Director Nacional de ese Servicio, de un vehículo recientemente adquirido, autorizándolo para circular en días Sábados, Domingos y Festivos, sin sujeción a la jornada ordinaria de trabajo y exento del uso del disco fiscal distintivo, a que se refiere el artículo 3º del D.L. Nº 799 de 1974.
-Que, es función del Sr. Director la representación externa del Servicio Nacional del Consumidor.
-Que, en el desempeño de tales funciones es necesario que se desplace a cualquier punto del país, en días Sábados, Domingos y Festivos a objeto de atender requerimientos de la comunidad organizada e instituciones públicas y privadas en los temas de su competencia.
-Que, el vehículo identificado es de propiedad fiscal y será asignado al Director Nacional, para que pueda hacer uso de él, en forma permanente en las labores propias de las funciones de su cargo, siendo necesario que se faculte, asimismo, para que por la naturaleza de las funciones que cumple en la institución, haga uso privativo de dicho vehículo pudiendo, además consecuencialmente estacionarlo en su domicilio particular.
-D e c r e t o:
