@@ -1,0 +1,2 @@
+Artículo Segundo: La autorización a que se refiere el artículo anterior no se requerirá para la celebración de funciones, representaciones, exhibiciones y demás espectáculos q u e se realicen en locales públicos ordinariamente destinados a ese fin y siempre que se lleven a cabo habitualmente en ellos.
+Tampoco se requerirá autorización par a reuniones de carácter familiar, social o de esparcimiento, que se realicen en casas particulares o recintos privados.
