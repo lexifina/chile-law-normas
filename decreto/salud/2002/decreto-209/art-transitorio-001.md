@@ -1,0 +1,1 @@
+Artículo 1°.- Las piscinas en actual funcionamiento podrán mantener las instalaciones que posean de vestuarios, baños y excusados aun cuando no cumplan con los requisitos que se refiere el artículo 40 si a juicio del Servicio de Salud ellos son aceptables para su normal funcionamiento.
