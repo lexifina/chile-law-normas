@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Gestión de Residuos Peligrosos" adoptado por Cambio de Notas de fechas de 5 de enero y 25 de febrero de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
