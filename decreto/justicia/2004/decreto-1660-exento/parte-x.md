@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Regional para la Integración y Desarrollo Social", que también podrá usar el nombre de "Crides", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de septiembre de 2003 y 12 de marzo de 2004, otorgadas en la Notaría Pública de Talca, de don Adolfo Pino Parra.
