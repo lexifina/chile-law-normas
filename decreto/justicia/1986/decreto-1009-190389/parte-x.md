@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Colegio Andrés Bello de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la atada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 361, con fecha 31 de Agosto de 1984, y la escritura pública otorgada con fecha 30 de Septiembre de 1985, ante los Notarios Públicos de Osorno, don Gonzalo Martín Iglesias y don Oscar Aníbal Henríquez Marino, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
