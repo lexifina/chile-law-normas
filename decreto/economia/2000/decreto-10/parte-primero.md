@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Energas S.A., RUT 96.813.520-1, concesión definitiva, para establecer, operar y explotar el servicio público de distribución de gas natural de red en la comuna de Hijuelas, de la Quinta Región, en las zonas que se definen más adelante.
