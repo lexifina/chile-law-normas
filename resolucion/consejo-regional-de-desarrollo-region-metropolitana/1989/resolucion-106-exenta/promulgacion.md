@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese a la I. Municipalidad de Maipú y publíquese.- Carlos Carvallo Yañez, Brigadier General, Intendente Regional Presidente del Corede Metropolitano.- Magdalena Palumbo Ossa, Secretaria Ejecutiva, Consejo Regional de Desarrollo Región Metropolitana.
