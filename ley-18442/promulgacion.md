@@ -3,4 +3,4 @@ Por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en
 Llévese a efecto como Ley de la República.
 Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.
 Santiago, 27 de septiembre de 1985.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Büchi Buc, Ministro de Hacienda.
-Lo que trancribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Manuel Concha Martínez, Coronel de Ejército, Subsecretario de Hacienda.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Manuel Concha Martínez, Coronel de Ejército, Subsecretario de Hacienda.
