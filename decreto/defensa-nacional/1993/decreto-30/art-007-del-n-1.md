@@ -1,0 +1,1 @@
+Artículo 7.- La Comisión de Selección del Contingente es una organización de carácter permanente, cuya función principal es la selección del contingente que la Dirección General entrega a las Unidades Institucionales, en cumplimiento de las disposiciones del Decreto Ley N° 2.306 de 1978 y su Reglamento Complementario.

@@ -1,0 +1,1 @@
+Artículo 65.- Tanto los "Informes de Selección para Acuartelamiento" como las "Fichas de Antecedentes Militares", serán remitidos por los Comandantes de Unidades o Jefes de Reparticiones dentro de los 30 días siguientes al Alta o Baja que los motiva.

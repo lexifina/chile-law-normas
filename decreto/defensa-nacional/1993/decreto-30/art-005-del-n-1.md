@@ -1,0 +1,1 @@
+Artículo 5.- En los problemas de transportes no interviene la Dirección General, salvo en cuanto a comunicar a las respectivas Instituciones la distribución por Cantones y Unidades de destino de los ciudadanos convocados.

@@ -1,0 +1,2 @@
+Artículo 22.- La Selección de Contingente es el proceso mediante el cual se valoran las capacidades físicas, morales, intelectuales y socioeconómicas del contingente llamado al Servicio Militar Obligatorio, a fin de elegir el personal más idóneo para cubrir las dotaciones de las Fuerzas Armadas.
+El proceso de selección de los llamados debe realizarse dentro de un plazo máximo de 30 días, contados desde la fecha de presentación fijada en la Lista de Llamados.

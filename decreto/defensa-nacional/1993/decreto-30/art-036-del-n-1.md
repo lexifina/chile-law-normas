@@ -1,0 +1,2 @@
+Artículo 36.- Los certificados de médico particulares no serán válidos para acreditar causal de exclusión o aplazamiento del Servicio Militar y sólo se les otorgará el carácter de antecedentes informativos.
+En caso que el profesional militar sorprenda certificados de médicos, dentistas, psicólogos particulares o de otros Servicios Asistenciales, que acrediten causales de exclusión o aplazamiento inexistentes deberá informar, por escrito, al Jefe de la Comisión para las acciones que procedan.

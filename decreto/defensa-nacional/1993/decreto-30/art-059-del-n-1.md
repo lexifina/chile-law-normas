@@ -1,0 +1,1 @@
+Artículo 59.- Cumplido el plazo precedente, todos los ciudadanos disponibles en los procesos de selección de contingente de las Instituciones de las Fuerzas Armadas pasarán a depender de la Dirección General, para ser empleados en futuras convocatorias o reemplazos de contingente.

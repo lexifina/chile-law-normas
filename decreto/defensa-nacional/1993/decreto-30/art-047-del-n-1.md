@@ -1,0 +1,2 @@
+Artículo 47.- Las unidades ubicadas en las Regiones mencionadas en el inciso segundo del Artículo 44, deberán acuartelar el máximo posible de los ciudadanos clasificados como aptos que le entreguen los Cantones de sus jurisdicciones.
+Si dichas Unidades tuvieren exceso de estos ciudadanos, después de haber completado su cuota por acuartelar, los pondrán a disposición del Cantón de Reclutamiento para su destinación a otra Unidad cercana, de la misma o diferente Institución.
