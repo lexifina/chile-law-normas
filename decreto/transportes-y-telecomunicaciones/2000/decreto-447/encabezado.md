@@ -1,4 +1,5 @@
-MODIFICA CONCESION DE SERVICIO DE RADIODIFUSION SONORA A INVERSIONES SEGUEL LIMITADA
+MODIFICA CONCESION DE SERVICIO DE RADIODIFUSION SONORA
+EN FRECUENCIA MODULADA A INVERSIONES SEGUEL LIMITADA
 Santiago, 17 de agosto de 2000.- Con esta fecha se ha decretado lo que sigue:
 Núm. 447.- Vistos:
 a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones.
