@@ -1,0 +1,1 @@
+Por resolución exenta No. 799, de fecha 08 de Julio de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a doña María Filomena Araya Araya, para efectuar servicio de transporte escolar dentro del territorio nacional.
