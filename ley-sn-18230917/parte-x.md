@@ -1,0 +1,1 @@
+, Se prohíbe a los actuales Representantes puedan solicitar empleo alguno directa o indirectamente durante el directorio que han elejido, so pena de inhabilitacion o destitucion en caso de haberlo obtenido."
