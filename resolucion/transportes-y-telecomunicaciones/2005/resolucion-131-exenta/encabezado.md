@@ -1,0 +1,6 @@
+ESTRUCTURA EL REGISTRO NACIONAL DE SERVICIOS DE TRANSPORTE PUBLICO DE PASAJEROS DE LA REGION METROPOLITANA
+Núm. 131 exenta.- Santiago, 24 de enero de 2005.- Visto: las Leyes Nºs 18.059, 18.290 de Tránsito y N° 18.575; los artículos 11º y 12º de la Ley 19.040; los artículos 2º, 3º, 5º y 6° del D.S. 212 de 1992; la Resolución Nº19 de 1999, ambos del Ministerio de Transportes y Telecomunicaciones; la Resolución Exenta Nº106 de 1995, del Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana y la demás normativa aplicable en la materia.
+Considerando:
+1.- Que la gran cantidad de vehículos que deben inscribirse en el Registro Nacional de Servicios de Transporte Público de Pasajeros de la Región Metropolitana dificulta su administración, de modo que deben adoptarse medidas que faciliten y agilicen dicha actuación.
+2.- Que los diversos requisitos que deben cumplir los vehículos con los cuales se prestan los diferentes servicios de transporte público de pasajeros hacen aconsejable estructurar el Registro Nacional de Servicios de Transporte Público de Pasajeros de la Región Metropolitana distinguiendo entre los diversos tipos de servicio que se encuentran reconocidos en el D.S. 212/92 del Ministerio de Transportes y Telecomunicaciones.
+Resuelvo:
