@@ -1,0 +1,2 @@
+Modifícase la resolución Nº197, de este Ministerio, de 1992, en el sentido de sustituir en su parte resolutiva la expresión: "reglamentados por los decretos supremos Nº44, de 1988 y Nº167, de 1986, ambos de Vivienda y Urbanismo", por la locución "reglamentados por los decretos supremos Nº44, de 1988; Nº 167, de 1986 y Nº117, de 2002, todos ellos de Vivienda y Urbanismo".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
