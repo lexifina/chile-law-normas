@@ -1,0 +1,1 @@
+Desígnase como representante del Consejo Superior de Seguridad Nacional, ante el Honorable Consejo Superior de las Fábricas y Maestranzas del Ejército, al Subsecretario de Guerra, Coronel IZURIETA Caffarena, Ricardo, R.U.N. No. 2.633.035-1, en reemplazo del Coronel MORENO Saravia, Sergio.
