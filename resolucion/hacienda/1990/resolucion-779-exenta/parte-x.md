@@ -1,0 +1,1 @@
+Desígnase al Abogado don Jorge Luis Gatica Silva, RUT 7.102.749-K, grado 11° EU. Planta de Directivos, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la IV Región.
