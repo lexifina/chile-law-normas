@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de la Comisión Chilena del Cobre, en adelante el Servicio de Bienestar, aprobado por Decreto Supremo N° 63, del 27 de julio de 1983, del Ministerio del Trabajo y Previsión Social.
