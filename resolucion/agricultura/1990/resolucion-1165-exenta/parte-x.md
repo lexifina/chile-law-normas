@@ -1,1 +1,0 @@
-La importación de granos destinados al consumo e industrialización, será autorizada, en cada caso particular, por resolución de la División de Protección Agrícola, en la que se especificará los requisitos cuarentenarios que deberá cumplirse, indicando las declaraciones adicionales que deberán constar en el Certificado Fitosanitario Oficial del país origen, que ampare la partida.
