@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.- Hugo León Puelma, Ministro de Obras Públicas.- Carlos Granifo Harms, Ministro de la Vivienda y Urbanismo.- Tucapel Vallejos Reginato, General de Carabineros, Ministro de Agricultura.
+Lo que transcribo a US. para su conocimiento.- Rigoberto Torres Astorga, Director General Administrativo interino.
