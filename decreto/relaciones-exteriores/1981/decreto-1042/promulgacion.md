@@ -1,0 +1,2 @@
+DADO EN LA SALA de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, Chile, a los veintiséis días del mes de noviembre de mil novecientos ochenta y uno.
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Fernando Arancibia Reyes, Brigadier General, Ministro de Relaciones Exteriores, subrogante.- Tomás Amenábar Vergara, Embajador, Director General Administrativo.
