@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 34 exento.- Santiago, 19 de febrero de 1996.- Visto: Los antecedentes que se acompañan, lo informado por el Instituto Nacional de Normalización; lo señalado en el Oficio 0500 de 6 de Febrero de 1996 de la Superintendencia de Electricidad y Combustibles y el Oficio N° 58-96 de 18 de Enero de 1996, de la Comisión Nacional de Energía; lo dispuesto en el artículo 6° del D.F.L. N° 1 de Minería de 1982, lo dispuesto en los artículos 2° y 3° N° 14 y N° 26 de la Ley N° 18.410; el D.F.L. N° 88 de Hacienda N° 1953; lo previsto en el Decreto N° 654 de 1994, del Ministerio del Interior y en la Resolución N° 55 de 1992, de la Contraloría General de la República.
+Decreto:
