@@ -1,0 +1,1 @@
+1.- Apruébanse las Bases de licitación privada para la ejecución del Estudio "Diseño Conceptual de Elementos de Infraestructura de Transporte Asociados a la Puesta en Marcha del Nuevo Sistema de Transporte Público - Licitación 2003", el cual pasa a conformar parte integrante del presente decreto.
