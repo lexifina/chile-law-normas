@@ -1,0 +1,6 @@
+# Ley 8.937: FIJA LA PLANTA DEL SERVICIO DE CORREOS Y TELEGRAFOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=258942&idVersion=1947-12-31>
+- Date: 1947-12-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de diciembre de 1947 (1947-12-31); publicada en el Diario Oficial el 31 de diciembre de 1947, promulgada el 29 de diciembre de 1947)
+- Text layer: html
+- Units: 23
