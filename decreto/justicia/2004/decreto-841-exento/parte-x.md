@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación El Barco de los Pobres", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de enero de 2003 y 9 de enero de 2004, otorgadas ante los Notarios Públicos de Valdivia, doña Carmen Podlech Michaud, la primera, y de Santiago, don Max Ringeling Hunger, suplente del titular don René Benavente Cash, la segunda.
