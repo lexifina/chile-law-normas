@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cultural Pro Civilización Cristiana'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de julio de 1999 y 7 de junio de 2000, ambas otorgadas ante el Notario Público de Santiago, don Sergio Carmona Barrales.
