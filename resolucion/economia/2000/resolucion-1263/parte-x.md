@@ -1,1 +1,0 @@
-Por resolución Nº 1.263, de 30 de junio de 2000, de esta Subsecretaría, modifícase el numeral 3 de la resolución Nº 200 del 2000, de esta Subsecretaría, que autorizó a SOCIEDAD PESQUERA COLOSO S.A., para ampliar actividades pesqueras extractivas con la nave ''Aventurero'', en el sentido de sustituir la expresión ''Pesquera Coronel S.A.'' por ''Sociedad Pesquera Coloso S.A.''.
