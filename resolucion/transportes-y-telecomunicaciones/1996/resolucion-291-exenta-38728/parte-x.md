@@ -1,0 +1,11 @@
+Incorpórase en la ciudad de San Carlos las siguientes vías por las cuales podrán circular los vehículos que prestan servicios de locomoción colectiva urbana:
+- El Avellano, entre La Lenga y La Araucaria.
+- El Canelo, entre El Peumo y La Lenga.
+- El Alerce, desde Las Araucarias al poniente.
+- La Araucaria, entre El Avellano y El Alerce.
+- Camino Nabueltoro, entre Ruta 5 y Agroindustrial Frisac.
+- Freire, entre Tomás Yávar y Las Rosas
+- Los Claveles, entre Las Rosas y Los Andes.
+- El Manzano, entre La Lenga y El Peumo.
+- La Lenga, entre Los Magnolios y El Mañío, y entre El Alamo y El Copihue.
+- El Copihue, en toda su extensión.
