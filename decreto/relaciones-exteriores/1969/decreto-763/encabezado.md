@@ -1,0 +1,6 @@
+CONVENIO SOBRE ESTATUTOS DEL CONSEJO INTERGUBBRNAMENTAL DE PAISES EXPORTADORES DE COBRE
+Santiago, 22 de Diciembre de 1969.- Hoy se decretó lo que sigue:
+Núm. 763.-
+EDUARDO FREI MONTALVA
+POR CUANTO, el Gobierno de la República de Chile suscribió en París el 3 de Mayo de 1968, conjuntamente con los Gobiernos de la República Democrática del Congo, la República del Perú y la República de Zambia, los Estatutos del Consejo Intergubernamental de Países Exportadores de Cobre, cuyo texto se acompaña.
+Y POR CUANTO, dicho Convenio ha sido ratificado por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio N° 330, de fecha 19 de Noviembre de 1969 de la Cámara de Diputados, cuya copia fotostática debidamente autenticada se acompaña y la notificación al Gobierno de la República de Zambia se hizo por intermedio de la Embajada de Chile en Lusaka, con fecha 24 de Noviembre de 1969, dando así cumplimiento al artículo 32 de los citados Estatutos. En dicha notificación se hizo expresa mención de que ni el Artículo 30 ni ninguna otra de las disposiciones de esos Estatutos podrán ser entendidos o invocados en un sentido contrario o no previsto en la Constitución o en la legislación vigente o futura.
