@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en algún diario de los de mayor circulación de esta ciudad.- José Peña Meza, Secretario Regional Ministerial de Vivienda y Urbanismo IX Región.
