@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la corporación denominada "FEDERACION CHILENA DE AUTOMOVILISMO DEPORTIVO, FADECH", con domicilio en Santiago.
+2°.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas dieciocho de Octubre y treinta de Diciembre de mil novecientos sesenta y ocho, otorgadas ante el Notario de Santiago don Alfredo Astaburuaga Gálvez.
