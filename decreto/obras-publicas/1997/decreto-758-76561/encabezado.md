@@ -1,4 +1,8 @@
-ADJUDICA CONTRATO DE CONCESION PARA LA EJECUCION, CONSERVACION Y EXPLOTACION DE LAS OBRAS PUBLICAS FISCALES COMPRENDIDAS ENTRE LOS KM. 718,30 Y 890,00, DE LA RUTA 5 SUR, DENOMINADA: "CONCESION INTERNACIONAL RUTA 5 TRAMO TEMUCO - RIO BUENO"
+ADJUDICA CONTRATO DE CONCESION PARA LA EJECUCION,
+CONSERVACION Y EXPLOTACION DE LAS OBRAS PUBLICAS
+FISCALES COMPRENDIDAS ENTRE LOS KM. 718,30 Y 890,00, DE
+LA RUTA 5 SUR, DENOMINADA: "CONCESION INTERNACIONAL RUTA
+5 TRAMO TEMUCO - RIO BUENO"
 Núm. 758.- Santiago, 14 de agosto de 1997.- Vistos:
 - El Artículo 87º del DS MOP Nº 294 de 1984, el DFL MOP Nº 164 de 1991 contenido en el DS MOP Nº 900 de 1996 que fija el Texto Refundido, Coordinado y Sistematizado de la Ley de Concesiones, y el DS MOP Nº 240 de 1991;
 - El Oficio de la SEGPRES Nº 607 de fecha 03 de mayo de 1996 por el que el Presidente de la República aprueba el proyecto de ejecución de la Concesión de la Ruta 5 La Serena - Puerto Montt por el sistema de concesión;
