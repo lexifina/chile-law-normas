@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, para los efectos de su jubilación, al doctor don Maximiliano González Pérez, veinte años, diez meses y veinticuatro días que sirvió en los cargos de médico municipal de Calama, Unión y Sierra Gorda.
