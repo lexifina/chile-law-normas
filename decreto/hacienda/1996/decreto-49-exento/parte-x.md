@@ -1,0 +1,1 @@
+Confiérese el patrocinio del Gobierno a la Feria de Material Didáctico y Equipamiento Escolar, Fermadi'96, organizada por la Federación de Institutos de Educación, que se llevará a efecto entre los días 12 al 15 de septiembre de 1996, ambas fechas inclusive, en el Centro Cultural Estación Mapocho, Santiago.
