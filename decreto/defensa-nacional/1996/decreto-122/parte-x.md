@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Subsecretario de Guerra, al Sr. Mario Adolfo del Carmen Fernández Baeza, RUN N° 4.822.724-4, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
