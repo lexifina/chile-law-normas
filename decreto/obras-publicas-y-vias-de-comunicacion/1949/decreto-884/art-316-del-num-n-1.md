@@ -1,0 +1,1 @@
+Artículo 316.- Los grifos para el servicio contra incendio podrán derivarse de la cañería matriz del servicio doméstico, si éste tiene un diámetro de 100 mm. o más, o de una cañería independiente de diámetro no inferior a 100 mm.

@@ -1,0 +1,1 @@
+Artículo 160.- No se concederá permiso para la habilitación de los locales a que se refiere el presente capítulo, sin la aprobación de la Dirección General de Sanidad. La autorización sólo podrá acordarse cuando los locales cumplan con las condiciones de seguridad e higiene establecidas para los edificios similares del Estado y con las disposiciones de la presente Ordenanza.

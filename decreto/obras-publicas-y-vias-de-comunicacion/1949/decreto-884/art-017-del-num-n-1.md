@@ -1,0 +1,2 @@
+Artículo 17.- 1.- El permiso no es necesario cuando se trata de construcciones interiores de carácter ligero, como pabellones de jardín, garitas y, en general, pequeños locales aislados que sólo requieren cimientos superficiales, o bien cuando se trata de obras menores de escasa importancia en edificios existentes.
+2.- Tampoco es necesario el permiso para obras ubicadas en el interior de predios rústicos; pero en su ejecución deberán cumplirse las demás disposiciones de la presente Ordenanza y darse aviso anticipado a la Dirección de Obras Municipales respectiva.

@@ -1,0 +1,1 @@
+Artículo 311.- Si a pesar de las precauciones establecidas en el artículo anterior, se notare que existe peligro para los transeúntes, el conductor estará obligado a informar por escrito y oportunamente a la Dirección de Obras Municipales, a fin de que se adopten las medidas adecuadas para evitarlo.

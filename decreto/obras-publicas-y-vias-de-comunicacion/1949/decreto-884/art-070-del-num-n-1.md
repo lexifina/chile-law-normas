@@ -1,0 +1,2 @@
+Artículo 70.- 1.- La altura mínima libre de los locales habitables será de 2,40 m., entendiéndose por tal la distancia comprendida entre el pavimento y el borde inferior de la viga más saliente del cielo.
+2.- Sin embargo, la altura libre de los locales habitables en que trabajen constantemente más de 20 personas, como almacenes, bodegas, talleres industriales, etc., será por lo menos de 3.20 m. en el primer piso y de 3 m. en los pisos que sigan hacia arriba, salvo que tengan una ventilación especial.

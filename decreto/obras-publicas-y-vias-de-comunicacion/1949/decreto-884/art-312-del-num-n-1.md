@@ -1,0 +1,1 @@
+Artículo 312.- Cuando las excavaciones alcancen a un nivel igual o inferior al de los cimientos de las propiedades vecinas, el constructor deberá adoptar las precauciones necesarias para evitar cualquier perjuicio y dar aviso oportuno a la Dirección de Obras Municipales.

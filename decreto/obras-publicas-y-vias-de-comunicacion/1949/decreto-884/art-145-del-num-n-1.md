@@ -1,0 +1,1 @@
+Artículo 145.- Las puertas exteriores del frente principal y las de acceso a las salas de espectáculos de los teatros, cualquiera que sea su cabida, tendrán un ancho no inferior a 2 m. y la suma total de sus anchos deberá cumplir con lo dispuesto en el artículo anterior.
