@@ -1,35 +1,36 @@
 ARTICULO SEGUNDO.- Créanse los siguientes cargos en la Planta de Personal del Servicio de Salud: Talcahuano, los que podrán remunerarse y desempeñarse indistintamente bajo el régimen del decreto ley número 249 de 1973, o de la ley número 15.076.
 -------------------------------------------------------
-Denominación D.L. 249 Ley 15.076 N°
-Nivel Grado Hrs. Sem. cargos
+D.L. 249 Ley 15.076
+Denominación Nivel Grado Hrs. Sem. N° cargos
 -------------------------------------------------------
-Dirección Servicio de Salud
+Dirección Servicio
+de Salud
 DIRECTIVOS
 Jefe Depto. Programa de
-las Personas___________ III 07 33 1
+las Personas_ _ _ _ _ _ III 07 33 1
 ---
 1
 Dirección Hospital
 DIRECTIVOS
-Director_______________ I 05 33 1
-Subdirector Médico_____ II 06 33 1
+Director_ _ _ _ _ _ _ _ I 05 33 1
+Subdirector Médico _ _ II 06 33 1
 ---
 2
 JEFATURAS A
 Jefatura Unidades de
-Apoyo__________________ II 10 33 7
+Apoyo _ _ _ _ _ _ _ _ _ II 10 33 7
 Jefatura Servicios
-Clínicos_______________ II 10 33 6
-----
+Clínicos _ _ _ _ _ _ _ II 10 33 6
+---
 13
 Dirección Atención Periférica
 DIRECTIVOS
-Director_______________ III 08 33 1
+Director_ _ _ _ _ _ _ _ III 08 33 1
 ---
 1
 JEFATURAS A
-Director Consultorio___ II 10 33 1
-Director Consultorio___ II 11 33 1
+Director Consultorio_ _ II 10 33 1
+Director Consultorio_ _ II 11 33 1
 ---
 2
 TOTAL CARGOS 19
