@@ -1,0 +1,2 @@
+Artículo 21° Los vecinos deberán hacer entrega de la basura domiciliaria sólo en el momento de pasar el vehículo recolector, en los recipientes permitidos que cumplan lo establecido en el Capítulo III. Se prohíbe, en consecuencia, mantener los receptáculos en la vía pública antes del paso del camión. Los recipientes deberán guardarse inmediatamente después de vaciados.
+Los vehículos recolectores de basuras deberán, previa visa municipal, anunciar su presencia a través de la emisión de una señal característica tal, que no ocasione molestias a los vecinos.

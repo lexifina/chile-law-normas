@@ -1,0 +1,2 @@
+Artículo 36° Se prohíbe estrictamente la producción de música de cualquier naturaleza en la vía pública, con exclusión de aquella autorizada expresamente por la Municipalidad y, de un modo absoluto, el uso de difusores o amplificadores y todo sonido que altere la tranquilidad, quietud o reposo del vecindario, a cualquier hora del día.
+Queda también prohibido el uso de megáfonos para transmitir cualquier clase de proclama, sea de índole comercial, religiosa, política, etc.

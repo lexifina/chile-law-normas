@@ -1,0 +1,1 @@
+Artículo 44° Se tendrá presente, en todas sus partes la Ley N° 18.290 y sus modificaciones, con especial atención a los artículos 76, 78 y 82, haciéndolos extensivos a todo tipo de vehículos, pudiendo ser, los infractores a ellos, sancionados además, en virtud de la presente Ordenanza.
