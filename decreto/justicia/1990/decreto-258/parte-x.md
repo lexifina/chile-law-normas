@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mis Amigos", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 17 de agosto de 1989 y 08 de enero de 1990, otorgadas ante el Notario Público de Santiago don Humberto Quezada Moreno.
