@@ -1,0 +1,3 @@
+Franquicias a emigrantes mineros
+El Excmo. Supremo Director del Estado de acuerdo con el Excmo. Senado.
+Deseoso de promover en todos los ramos el adelantamiento i mejora del pais, i sobre todo la esplotacion de minas i fundicion de metales de que abunda; i teniendo en consideracion lo espuesto por don Juan Adan de Graaner, mayor del Estado Mayor Jeneral de S.M. el Rei de Suecia i Noruega, caballero de la real orden de la Espada, etc., sobre la remision que puede hacer a este pais de hábiles mineros, mineralójicos, maquinistas, fundidores i otros hombres intenjentes en todos los ramos de la minería, he venido en decretar lo que sigue:
