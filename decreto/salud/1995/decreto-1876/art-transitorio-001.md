@@ -1,0 +1,1 @@
+Artículo 1º: Los pesticidas de uso sanitario y doméstico quedarán sometidos a las disposiciones del presente reglamento, en todo lo que fuere pertinente. En un plazo de 360 días contados desde la publicación de este decreto, deberá dictarse la reglamentación especial para los mencionados productos.
