@@ -1,1 +1,0 @@
-Artículo único: Amplíase el Decreto Exento de Educación No. 250 de 1981, modificado por Decretos Exentos No. 30 y No. 73 ambos de 1985 y No. 112 de 1987 en el sentido de que el Instituto Profesional Educares funcionará a contar de 1988 en la sede Rancagua ubicada en Campus La Sanchina comunal de Machalí, Sexta Región.
