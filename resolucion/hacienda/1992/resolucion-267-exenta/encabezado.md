@@ -1,4 +1,0 @@
-AUTORIZA A LOS CONTRIBUYENTES DE LA XVI DIRECCION REGIONAL METROPOLITANA SANTIAGO SUR PARA LLEVAR LIBROS DE CONTABILIDAD Y/O AUXILIARES EN HOJAS SUELTAS San Miguel, 22 de Enero de 1992.- Hoy se ha resuelto lo que sigue:
-Núm. 267 Ex.- Vistos: Las facultades contempladas en los artículos 6°, letra B, N° 5 y 17°, inciso 4°, del Código Tributario; lo dispuesto en la Resolución Ex. N° 042 del 8 de Enero de 1992 del Servicio de Impuestos Internos, publicada en el D.O. de 11 de Enero de 1992; y Considerando:
-La facultad concedida al Director Regional, en el Art. 17° del Código Tributario, para autorizar la sustitución de libros de contabilidad y/o auxiliares en hojas sueltas escritas a mano o en otra forma, consultando las garantías necesarias para el resguardo de los intereses fiscales.
-Se resuelve:
