@@ -1,0 +1,1 @@
+Entre el 15 y el 20 de octubre de 1998 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don Raúl Troncoso Castillo.
