@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión estimada por Gasvalpo S.A. para desarrollar el Proyecto completo de Distribución de Gas Natural en la V Región y que se materializará en el período señalado en el artículo siguiente, será de US$5.208.000, con un TIR de 13,21%.
