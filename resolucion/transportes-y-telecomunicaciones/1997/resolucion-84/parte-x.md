@@ -1,0 +1,1 @@
+Declárase desierta la licitación pública de concesiones para la operación de plantas de revisión técnica de vehículos motorizados, remolques y semirremolques, en las comunas de Punta Arenas, Puerto Natales y Porvenir, XII Región, a que se refiere la Resolución Nº 13/96, citada.
