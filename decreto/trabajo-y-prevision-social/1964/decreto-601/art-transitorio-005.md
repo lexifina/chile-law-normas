@@ -1,0 +1,1 @@
+Artículo 5º.- El monto de los subsidios por enfermedad, accidente o embarazo que otorgue el Servicio Médico Nacional de Empleados correspondiente a los años 1965 y 1966 será el 75% de la renta declarada por el imponente, calculado por días de enfermedad, accidente o embarazo.
