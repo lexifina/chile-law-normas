@@ -1,0 +1,1 @@
+Artículo único.- Retírase la reserva formulada al artículo 30, párrafo 1, de la Convención Contra la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes, contenida en el literal e) del decreto Nº 808, del Ministerio de Relaciones Exteriores, de 7 de octubre de 1988, que promulgó dicha Convención, publicado en el Diario Oficial de 26 de noviembre de 1988 .
