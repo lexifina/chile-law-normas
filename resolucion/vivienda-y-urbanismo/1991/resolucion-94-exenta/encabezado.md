@@ -1,0 +1,8 @@
+LLAMA A POSTULANTES INSCRITOS EN EL REGISTRO DE LA XII REGION PARA OPTAR A LA ASIGNACION DE VIVIENDAS EN LA COMUNA DE PUNTA ARENAS
+Punta Arenas, 29 de Noviembre de 1991.- Con esta fecha se ha dictado la siguiente: Núm. 94 exenta.- Vistos: Lo dispuesto en el Título VI del D.S. N° 62 (V. y U.) de 1984 agregado por el N° 20 del Artículo Unico del D.S. N° 89 (V. y U.) de 1987, publicado en el Diario Oficial el 21.07.87 y reemplazado por el N° 8 del Art. Unico del D.S. 150 (V. y U.) de 1990, publicado en el Diario Oficial el 15.10.90 que reglamentó el sistema de postulación, asignación de viviendas destinadas a la Atención Especial a la Ancianidad;
+La resolución N° 186 del 24 de Mayo de 1991, del señor Ministro de Vivienda y Urbanismo, tomada razón por la Contraloría General de la República con fecha 04.06.91, en virtud de la cual modifica los requisitos exigidos para postular a este sistema excluyendo del mismo el ahorro para los efectos del cálculo del puntaje y de determinar el orden de prelación entre ellos, dado que estas viviendas se entregan en arriendo o comodato, según los casos.
+El Oficio Ordinario N° 1.723 de fecha 27.11.91 del Director del SERVIU XIIa Región en virtud del cual solicitó la reserva del 2% en la Comuna indicada para la atención a postulantes mayores de 65 años.
+El D.S. N° 103 de fecha 02.05.90 que nombró al suscrito Secretario Regional Ministerial de Vivienda y Urbanismo.
+Las facultades que me confiere el D.S. N° 397, Reglamento orgánico de las Secretarías Regionales Ministeriales, en especial el art. 9° del mismo cuerpo legal,
+dicto la siguiente:
+Resolución
