@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Regimiento Simbólico Infantes de la Patria", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 25 de Julio de 1978 y 22 de Marzo de 1979, otorgadas ante el notario público de Santiago don Orlando Godoy Reyes.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
