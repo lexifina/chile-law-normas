@@ -1,0 +1,1 @@
+Artículo 83º.- La clasificación de las actividades a que se refiere este título, se regirá por las normas contempladas en la ordenanza comunal sobre condiciones sanitarias mínimas, sin perjuicio de las normas sanitarias que dieta el servicio de salud del ambiente y las normas del plan regulador comunal.

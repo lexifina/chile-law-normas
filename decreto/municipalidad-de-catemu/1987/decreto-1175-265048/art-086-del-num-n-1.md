@@ -1,0 +1,1 @@
+Artículo 86º.- Toda industria, bodega y taller deberá renovar su clasificación cada dos años, con el objeto de controlar si se mantienen las condiciones de operación originales o si se han producido cambios que exijan su reclasificación.
