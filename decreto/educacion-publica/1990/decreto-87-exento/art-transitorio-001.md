@@ -1,0 +1,1 @@
+Artículo transitorio: No obstante de lo establecido en el artículo primero del presente decreto, en planes aprobados podrán aplicarse gradualmente durante el primer semestre del presente año escolar hasta alcanzar su plena vigencia en el segundo semestre.
