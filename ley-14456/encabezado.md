@@ -1,0 +1,4 @@
+LEY NUM. 14,456
+RECONOCE, POR GRACIA, PARA TODOS LOS EFECTOS LEGALES, EN LA HOJA DE SERVICIOS DE DON GABRIEL ZAPATA MELLA, EL TIEMPO SERVIDO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:

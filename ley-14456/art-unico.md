@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia, y para todos los efectos legales, en la hoja de servicios de don Gabriel Zapata Mella, 7 años y 7 meses servidos como Juez del Trabajo y Juez de Menores de Limache, desde el 22 de Noviembre de 1945 hasta el 25 de Junio de 1953, y 3 años servidos como profesor del Instituto Comercial y Liceo Nocturno de Iquique.
+El gasto que demande la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
