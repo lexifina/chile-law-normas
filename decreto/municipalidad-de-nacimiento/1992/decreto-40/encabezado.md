@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA MUNICIPAL POR SERVICIOS QUE INDICA
+Nacimiento, 4 de Diciembre de 1992.- La Alcaldía con esta fecha decreta lo siguiente:
+Núm. 40.- Vistos: La Ley Nro. 18.096, del 25 de Enero de 1982, que dispuso el traspaso de los Cementerios a las Municipalidades, el Art. 43 y demás pertinentes del decreto ley 3.063 de 1979, sobre Rentas Municipales, el decreto alcaldicio Nro. 7 de fecha 25.01.85, en el cual se publicó la Ordenanza sobre Derechos Municipales en el Diario Oficial de fecha 24.02.85. El acuerdo adoptado en Acta Nro. 9 de Sesión del Concejo Municipal de fecha 16.11.92, en la cual se aprueba modificar y complementar la Ordenanza sobre los Derechos Municipales por Servicios que se prestan en el Cementerio Municipal de Nacimiento, las facultades que me confiere la ley Nro. 18.695, "Orgánica Constitucional de Municipalidades", y la ley Nro. 19.130 que modifica la anterior.
+Decreto:
