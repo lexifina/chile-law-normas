@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Exento N° 145, de 27 de Marzo de 1996, de Interior en el sentido que el vehículo indicado en el artículo primero podrá circular exento de la obligación de usar el disco distintivo a que se refiere el artículo 3° del Decreto Ley N° 799, de 1974.
