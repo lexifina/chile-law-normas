@@ -1,0 +1,2 @@
+FIJA VIAS DE INGRESO Y SALIDA A VEHICULOS DE LOCOMOCION COLECTIVA RURAL EN LA CIUDAD DE LONQUIMAY Núm. 94 exenta.- Temuco, 23 de Junio de 1995.- Visto: El Art. 53° del Decreto Supremo N° 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 445, de fecha 20.09.94, de la Subcomisaría de Carabineros de Lonquimay, y el oficio Ord. N° 318, del 5 de Junio de 1995, de la I. Municipalidad de Lonquimay,
+R e s u e l v o:
