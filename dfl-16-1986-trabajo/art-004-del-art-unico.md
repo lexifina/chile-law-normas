@@ -29,8 +29,8 @@ DFL. 263 de 1953. Prendario podrá, por intermedio
 Art. 38 DFL. de sus funcionarios especialmente
 33 de 1983. designados para este objeto,
 adquirir una o más de las especies
-que se subasten en conformidad a lo
-dispuesto en el Título VI, con el
-objeto de venderlas directamente al
-público, a través de sus
-Almacenes de Ventas.
+que se subasten en conformidad a
+lo dispuesto en el Título VI, con
+el objeto de venderlas
+directamente al público, a través
+de sus Almacenes de Ventas.
