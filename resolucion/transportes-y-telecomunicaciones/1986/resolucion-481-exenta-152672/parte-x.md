@@ -1,0 +1,1 @@
+Por resolución exenta No. 481, de 04 de Junio de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región Metropolitana, se autoriza a don Alejandro Enrique Silva Durán para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
