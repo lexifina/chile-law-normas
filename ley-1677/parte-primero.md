@@ -1,0 +1,1 @@
+Artículo primero.- Concédese permiso, por el término de cinco años, para que puedan prestar sus servicios a las órdenes del Gobierno del Ecuador, a los tenientes don Ismael Gómez i don Ricardo Olea Rivas.
