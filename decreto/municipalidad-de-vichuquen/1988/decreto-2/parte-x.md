@@ -1,0 +1,1 @@
+Prorrógase para el año 1988 la vigencia del Decreto Alcaldicio Nº 22, del 13 de Febrero de 1986, publicado en el Diario Oficial, que contiene la Ordenanza Local sobre Derechos por Concesiones, Permisos y Servicios de la Municipalidad de Vichuquén.
