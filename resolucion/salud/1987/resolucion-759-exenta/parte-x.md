@@ -1,0 +1,1 @@
+Apruébase el Manual que contiene las Normas Técnicas y Administrativas para el Control y Manejo del Síndrome Inmuno Deficiencia Adquirida, SIDA, el que estará a disposición de todos los establecimientos asistenciales del Sector Salud.
