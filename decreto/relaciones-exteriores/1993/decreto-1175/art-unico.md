@@ -1,0 +1,1 @@
+Artículo Unico: Apruébase el Convenio de Cooperación Turística Chileno-Uruguaya, suscrito el 22 de marzo de 1991 entre los Gobiernos de la República de Chile y de la República Oriental del Uruguay; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
