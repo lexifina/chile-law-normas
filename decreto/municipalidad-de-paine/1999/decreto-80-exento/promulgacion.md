@@ -1,0 +1,1 @@
+Anótese, comuníquese y remítase el presente decreto a los departamentos municipales que correspondan. Hecho Archívese.- Florinda Millán Villagra, Alcalde (S).- Mauricio Jara Barrera, Secretario Municipal (S).
