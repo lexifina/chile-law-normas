@@ -1,0 +1,1 @@
+Artículo cuarto.- La aplicación del presente decreto con fuerza de ley, no podrá significar eliminación del personal en actual servicio, disminución de sus remuneraciones, pérdida del régimen previsional o de los beneficios establecidos en el artículo N.o 132.o, del DFL. 338, de 1960.

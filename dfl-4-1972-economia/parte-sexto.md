@@ -1,0 +1,1 @@
+Artículo sexto.- Para los efectos del encasillamiento no se exigirá los requisitos de estudios establecidos por el DFL. 338, de 1960, respecto del personal que estaba trabajando al 31 de Diciembre de 1971, en calidad de contratados o a jornal.
