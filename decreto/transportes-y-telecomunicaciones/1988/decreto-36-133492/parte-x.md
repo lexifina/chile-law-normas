@@ -1,0 +1,3 @@
+Agréganse al artículo 34° del Decreto Supremo No. 163, de 14 de diciembre de 1984, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, los siguientes incisos segundo y tercero:
+"Las personas naturales o jurídicas extranjeras habilitadas para efectuar transporte internacional en el territorio de Chile, no podrán realizar transporte local ni convenir a ningún título el uso o goce, gratuito o remunerado, de los vehículos individualizados en el documento de habilitación, para la prestación de servicios de transporte local en Chile.
+"La contravención a las prohibiciones establecidas en el inciso anterior será sancionada con la cancelación del permiso otorgado al infractor, previo procedimiento administrativo que permita su defensa."
