@@ -1,0 +1,2 @@
+Autorízase al Presidente de la República, para invertir hasta la suma de ciento cincuenta mil pesos ($ 150,000), en los festejos que demande la visita a Chile del Presidente Electo de los Estados Unidos de Norteamérica, Excmo. señor Herbert C. Hoover.
+Este gasto constituirá un "ítem extraordinario" de la Ley de Presupuestos correspondiente a 1928, en conformidad al artículo número 31 de la Ley Orgánica de Presupuestos.
