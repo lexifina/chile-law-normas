@@ -1,0 +1,2 @@
+Tómese razón, regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Valdés Puga, General de Brigada de Ejército, Viceministro de Relaciones Exteriores.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo a US. para su conocimiento.- Enrique Melkonian Cadi, Ministro Consejero, Director General Administrativo
