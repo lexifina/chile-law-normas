@@ -1,0 +1,4 @@
+1.° Desde esta fecha la cantidad de ocho reales será el precio fijo de cada mazo de la existencia de tabacos de la Administracion Jeneral, de las particulares de la comprension i de todos los estancos de ella, ínterin se consigue provea al Estado con ventaja, de un ramo tan preciso, en cuya consecucion se empeñará a toda costa.
+2.° El administrador interino de la renta por dependiente de confianza hará vender en el interior de ella por mayor, esto es, de dos mazos inclusive hasta veinte, en la Tercera al menudeo, i de mazo en mazo, cuidando que el producto no exceda del precio asignado.
+3.° A los estanqueros, durante la escasez que ha obligado a esta involuntaria medida, no se proveerá de tabaco.
+4.° Por muerte, separacion o suspension de cualquiera de estos empleados, se declara suprimido el estanco que sirve.

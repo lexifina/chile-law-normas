@@ -1,0 +1,3 @@
+Espendio de Tabacos
+Santiago i Abril 29 de 1814.
+En los mayores apuros de la Patria, i sin arbitrios para llenar deberes de primera necesidad, ha resistido el Gobierno protejer los fondos públicos alterando el precio en artículos de preciso consumo con sensible gravámen de los conciudadanos; pero habiendo averiguado de un modo indudable que por este medio no se escusa el perjuicio de éstos; que el Erario se priva de un seguro lucro cuando clama mas por él la pública utilidad, i que éste refluye en monopolistas o revendedores, que siempre hallan abrigo para hacerse de las mas especies de mas negada i prohibida enajenacion, ha venido en decretar lo que sigue:
