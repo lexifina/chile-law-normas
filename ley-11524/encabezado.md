@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE CORRAL PARA CONTRATAR UNO O MAS PRESTAMOS QUE PRODUZCAN HASTA LA CANTIDAD QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
