@@ -1,0 +1,1 @@
+Art. 1º: El establecimiento municipal destinado a terminal de locomoción colectiva no urbana, se regirá por la siguiente ordenanza y por lo dispuesto en la Política Nacional de Terminales para Servicios de Locomoción No Urbana y la Ordenanza General de Urbanismo y Construcción.
