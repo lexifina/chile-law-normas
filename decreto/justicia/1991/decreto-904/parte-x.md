@@ -1,0 +1,1 @@
+Rectifícase el Decreto Nº586 de fecha 29 de mayo de 1991, en el sentido de establecer que don Simón González de Groote, renuncia al cargo de Síndico Privado de Quiebras, para la IX y VIII Región y no para IV y VIII Región como se señala en el referido decreto.
