@@ -1,4 +1,5 @@
-APRUEBA PLAN REGULADOR COMUNAL DE LAS CONDES Núm. 08/95.- Santiago, 30 de Mayo de 1995.- Vistos:
+APRUEBA PLAN REGULADOR COMUNAL DE LAS CONDES
+Núm. 08/95.- Santiago, 30 de Mayo de 1995.- Vistos:
 a) El Ord. N° 1.157/05.05.95, del Secretario Ministerial Metropolitano de Vivienda y Urbanismo, que remite e informa favorablemente los antecedentes y documentos que conforman la modificación al Plan Regulador Comunal de Las Condes, con las adecuaciones y rectificaciones hechas para salvar las observaciones formuladas por la Contraloría General de la Rep#blica;
 b) El Ord. N° 668/09.03.95, del Secretario Ministerial Metropolitano de Vivienda y Urbanismo al Alcalde de Las Condes;
 c) El Acuerdo N° 46, del 07.03.95, del Concejo Municipal de Las Condes, que modifica el Acuerdo N° 159 de 1993;
