@@ -1,0 +1,1 @@
+Artículo Tercero: Apruébanse las modificaciones introducidas en los artículos: 3º, 45º, 46º y 50º del Estatuto de la Junta de Vecinos "Mejoreros", Unidad Vecinal Nº 62, de la Comuna de Valparaíso, aprobada por Decreto Supremo de Interior Nº 827 de 1971, y publicada en el Diario Oficial Nº 27.986 de 1971, Expediente 3.669/71, V Región.
