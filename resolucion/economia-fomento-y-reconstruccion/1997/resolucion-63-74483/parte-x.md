@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Ahorro y Crédito Ferrosur Ltda., de la ciudad de Concepción, VIII Región, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Jorge Condeza Vaccaro, Notario Público de la ciudad de Concepción, bajo el Nº 405, con fecha 14 de mayo de 1997.
