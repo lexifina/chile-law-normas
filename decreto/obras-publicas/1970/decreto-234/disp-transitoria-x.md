@@ -1,0 +1,1 @@
+Artículo transitorio.- Las calificaciones y demás diligencias correspondientes a éstas por el año calendario 1969, se efectuarán dentro de los 30 días siguientes a la publicación del presente decreto, y en conformidad a ellas se pagará la asignación de estímulo durante el año 1970.
