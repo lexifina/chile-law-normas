@@ -1,0 +1,2 @@
+Artículo IV
+Comisiones de técnicos, oportunamente designadas, realizarán cada diez años inspecciones conjuntas de los hitos fronterizos y procederán a rectificar la posición de los removidos, a reparar los deteriorados y, a reponer los destruídos, así como a colocar otros intermediarios que materialicen la línea divisoria. La primera inspección conjunta se realizará diez años después de determinación del trabajo de la Comisión Mixta a que se refiere el artículo I del presente Protocolo.
