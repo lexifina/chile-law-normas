@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por orden del Presidente de la República, Dr. Jorge Jiménez de la Jara, Ministro de Salud; Enrique Krauss Rusque, Ministro del Interior. Lo que transcribo a Ud. para suconocimiento.- Saluda a Ud., Dr. Luis Martínez Oliva, Subsecretario de Salud (S).
