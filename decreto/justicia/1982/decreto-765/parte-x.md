@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Docencia en Salud del Niño -FUDOC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de Mayo y 21 de Julio de 1982, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur y don Horacio Soissa Batifoulie, respectivamente.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
