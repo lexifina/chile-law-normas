@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- "Por orden del Director", Claudio Vio Henríquez, Director Regional. Lo que comunico a Ud. para su conocimiento.- Saluda a Ud.- Pilar Poblete Díaz, Secretaria Regional.
