@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cuarenta mil pesos ($ 40,000), en satisfacer los gastos que exija el funcionamiento del IV Congreso Panamericano del Niño, que próximamente se celebrará en esta capital.
