@@ -1,0 +1,1 @@
+Artículo 4.o El requisito de Curso de Perfeccionamiento para los Tenientes de Sanidad Dental y de Veterinaria del Ejército, empezará a regir para los Oficiales que a la fecha de vigencia del presente D.F.L., tengan menos del 50% del tiempo mínimo de permanencia en el grado.

@@ -1,0 +1,1 @@
+Artículo 14.o La planta del Escalafón de "Oficiales Técnicos" quedará formada por los Oficiales que a la fecha de la vigencia del presente D.F.L. ocupen plazas de la Rama de Defensa Antiaérea, establecido en el Reglamento Complementario del D.F.L. N.o 148, de 1953.
