@@ -1,0 +1,1 @@
+FIJA PLANTA Y LA DOTACION MAXIMA DE PERSONAL DE LA SUPERINTENDENCIA DE INSTITUCIONES DE SALUD PREVISIONAL Santiago, 11 de Junio de 1990.- Hoy se decretó lo que sigue: D.F.L. Núm. 35.- Visto: lo establecido en el artículo 32 N° 3 de la Constitución Política del Estado y en los artículos 15 y 18 de la ley N° 18.933, dicto el siguiente Decreto con Fuerza de Ley:
