@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese en el Diario Oficial e insértese en la recopilación oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Büchi Buc, Ministro de Salud subrogante, Rolf Lüders Schwarzenberg, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud._ Dr. Augusto Schuster Cortés, Subsecretario de Salud subrogante.
