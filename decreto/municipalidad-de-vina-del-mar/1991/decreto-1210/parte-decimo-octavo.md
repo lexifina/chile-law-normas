@@ -1,0 +1,1 @@
+Artículo décimo octavo.- El incumplimiento de las disposiciones de la presente Ordenanza se sancionara conforme a lo dispuesto en la Ley de Tránsito, artículo 153, 156, 159, No. 1, 160, 163 y el Título XVII que señala las infracciones y su clasificación y penalidad.
