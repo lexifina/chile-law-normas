@@ -1,0 +1,4 @@
+LEY NUM. 17.491
+ASCIENDE, POR GRACIA, AL GRADO DE PREFECTO DE INVESTIGACIONES AL PERSONAL QUE INDICA, MUERTOS EN EL CUMPLIMIENTO DE SU DEBER
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
