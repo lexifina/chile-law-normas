@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de ciento viente mil pesos a la partida 37 del Presupuesto de Hacienda con el fin de atender a los gastos que demanda el servicio de la Delegacion Fiscal de Salitreras.
