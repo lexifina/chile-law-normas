@@ -1,0 +1,2 @@
+CONFIERE EL PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA EXPOSICION "SEGUNDO SALON INTERNACIONAL METALMECANICO EN CHILE, EXPOMETAL '96"
+Núm. 183 exento.- Santiago, 9 de Octubre de 1995.- Vistos: la solicitud de la Asociación Gremial de Medianos y Pequeños Industriales Metalúrgicos, "Cormetal" de fecha 21 de agosto de 1995, y sus antecedentes, y lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, D e c r e t o:
