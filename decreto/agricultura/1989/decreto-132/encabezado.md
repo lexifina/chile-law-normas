@@ -1,0 +1,9 @@
+DECLARA "LUGAR DE INTERES CIENTIFICO PARA EFECTOS MINEROS" PARQUE NACIONAL FRAY JORGE MONUMENTO NATURAL PICHASCA, UBICADOS EN LA IV REGION
+Santiago, 29 de Agosto de 1989.- Hoy se decretó lo que sigue:
+Núm. 132.- Visto: Lo solicitado por el Ministerio de Agricultura en Oficio Ordinario N° 405, de 14 de Agosto de 1989; lo dispuesto en el artículo 17° del Código de Minería; lo prescrito en los artículos 19° N°s. 8 y 24 y 32 N° 8, de la Constitución Política de la República; y Considerando:
+1) Que es deber constitucional del Estado, tutelar la preservación de la naturaleza.
+2) Que con el fin de dar cumplimiento a estos deberes, las áreas que se individualizan más adelante, han sido declaradas -entre otras- bajo alguna de las distintas categorías de manejo que comprende el Sistema Nacional de Areas Silvestres Protegidas del Estado.
+3) Que, por otra parte, el Gobierno de Chile ha adquirido compromisos internacionales, en orden a preservar los elementos y las áreas del territorio nacional que constituyen su patrimonio natural.
+4) Que entre tales áreas, se encuentra el Parque Nacional Fray Jorge, unidad que por sus importantes valores científicos, ha sido declarada "Reserva de la Biósfera" por la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO), a solicitud del Gobierno chileno, lo que determina que el propósito esencial de dicha área sea la conservación de la naturaleza y la investigación científica.
+5) Que tanto la mencionada unidad de manejo, como el Monumento Natural Pichasca, también de gran valor ecológico y científico, constituyen áreas de relevancia, incluso a nivel internacional, condición que justifica su declaración como "lugar de interés científico" y, en caso que se estime indispensable autorizar en ellos la ejecución de labores mineras, el permiso correspondiente sea otorgado por el Presidente de la República.
+Decreto:
