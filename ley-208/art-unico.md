@@ -1,0 +1,1 @@
+Artículo único. En atencion a los servicios del ex-Superintendente de Aduana don José Manuel Moya, se asigna a su viuda e hijas solteras una pension anual de dos mil pesos, de que disfrutarán conjuntamente durante sus dias, acreciendo la parte de las que murieren a las sobrevivientes.
