@@ -1,0 +1,2 @@
+1º.- Autorízase a la Empresa de los Ferrocarriles del Estado, para suprimir el cruce público a nivel del Km. 185,900 (Edwards), ubicado entre las estaciones Barón y Puerto, del Ramal Mapocho-Puerto.
+2º.- Exclúyase dicho cruce público a nivel de la nómina establecida en el artículo 1º del decreto supremo N° 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes.
