@@ -1,0 +1,1 @@
+Anótese y comuníquese el presente decreto a todas las Direcciones Municipalidades y al Juzgado de Policía Local. Cúmplase, y hecho, archívese.- Sergio Puyol Carreño, Alcalde.- Sonia Pérez Sepúlveda, Secretaria Municipal.
