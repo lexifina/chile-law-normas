@@ -1,1 +1,0 @@
-Por resolución Nº 555, de 26 de Noviembre de 1984, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Coloso S.A., domiciliada en Santiago, para operar una embarcación actualmente en construcción, en el litoral comprendido entre la I, II, III y IV Región, en la extracción de jurel, sardina española, caballa y anchoa.
