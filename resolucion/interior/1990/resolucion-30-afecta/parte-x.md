@@ -1,0 +1,2 @@
+1.- Autorizase, la circulación en días sábados, domingos y festivos, al vehículo asignado a la I. Municipalidad de Quemchi y que a continuación se individualiza: Vehículo: Camioneta Marca: Nissan Modelo: Doble cabina 1.800 c.c.- 1990 Color: Gris Motor: M8ZOJ0359 Inscripción R.N.V .M.: HC.5954 Rol Contraloría: 17.348
+2.- El vehículo referido estará exento de la obligación de circular provisto del disco distintivo a que se refiere el Art. 3° del DL No. 799 de 1974.
