@@ -1,0 +1,4 @@
+PROHIBE CIRCULACION DE VEHICULOS POR RUTA 68 EN DIAS, HORARIOS Y SENTIDOS QUE INDICA
+Núm. 46 exenta.- Santiago, 9 de enero de 1997.- Visto: Lo dispuesto en la Ley Nº 18.059; la Ley Nº 18.290, artículo Nº 118, y la Resolución Nº 59/85, del Ministerio de Transportes y Telecomunicaciones.
+Considerando: El oficio Nº 17/97 del Departamento de Servicios de Tránsito, Dirección de Tránsito y Carreteras de Carabineros de Chile, en que se solicita suspender el tránsito de vehículos motorizados por la Ruta 68, con motivo del aumento de flujos vehiculares durante los fines de semana en la temporada estival, que históricamente ha generado severas congestiones vehiculares, principalmente en los accesos del Túnel Lo Prado, ubicado en dicha Ruta, para dar mayor seguridad y comodidad a los usuarios de la vía;
+R e s u e l v o:
