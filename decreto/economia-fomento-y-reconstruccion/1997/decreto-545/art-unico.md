@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el artículo 1º del D.S.
+Nº 108, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, que fija la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la I y II Regiones, de conformidad al artículo 152 de la Ley General de Pesca y Acuicultura, en el numeral que a continuación se indica:
+Numeral III Nº 2: El cargo de los representantes de los armadores industriales de productos para la alimentación humana directa será ejercido por don José Carreño Zamora, R.U.T. Nº 6.750.538-7, en calidad de titular y por don Jaime Veillón Moreau, R.U.T. Nº 6.606.067-5, en calidad de suplente.
