@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos de la entidad denominada "Partido Izquierda Veintiuno", en formación, cuya sigla es "I XXI" y su actual Directiva Central provisional es presidida por el señor Mario Francisco Rivas Silva.
+2.- Requiérase al señor Notario Público Titular de la Primera Notaría de Maipú-Santiago don Manuel C. P. Cammas Montes, para que haga constar al margen de las escrituras de constitución y modificación del "Partido Izquierda Veintiuno", en formación, la caducidad declarada en el número anterior.
