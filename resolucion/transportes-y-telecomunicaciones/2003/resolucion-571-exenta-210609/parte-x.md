@@ -1,0 +1,2 @@
+1.- Apruébase el Contrato Directo de Concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses, en Combinación con Metro y sus respectivos anexos, asociados a la Unidad de Negocio Nº5, "Bellavista Oriente", el cual fuera suscrito con fecha 23 de mayo de 2003, entre el Ministerio de Transportes y Telecomunicaciones y la empresa concesionaria Redbus S.A.
+2.- El contrato aludido y sus anexos se entenderá que forma parte integrante de la presente resolución.
