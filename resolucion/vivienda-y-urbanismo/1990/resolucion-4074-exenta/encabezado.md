@@ -1,0 +1,10 @@
+DEJA SIN EFECTO SOLICITUDES DE INSCRIPCION QUE INDICA, PARA EL SEGUNDO LLAMADO 1990 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL, POR LAS RAZONES QUE SEÑALA
+Santiago, 20 de Noviembre de 1990.- Hoy se resolvió lo que sigue:
+Núm. 4.074 exenta.- Visto: El DS No. 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, en su texto aplicable al segundo llamado 1990, efectuado por resolución exenta No.
+2.617, de fecha 03 de agosto de 1990, publicada en el Diario Oficial del 10 de agosto de 1990, y en especial lo previsto en sus artículos 1°, 3°, 4°, 6°, 7°, 8°, 9°, 10, 12, 14, 32, 33, 34, 35, 37, y en sus artículos 2° y 5° transitorios, este último agregado por el artículo único del DS No. 36, (V. y U.), de 1990; las resoluciones exentas No. 2.617 y No.
+2.618, ambas de este Ministerio, de fecha 03 de agosto de 1990, publicadas en el Diario Oficial del 10 de agosto de 1990; y,
+Considerando:
+a) Que mediante resolución exenta No. 2.617, de este Ministerio, de 1990, se dispuso el llamado a inscripción de postulantes al Sistema General Unificado de Subsidio Habitacional (segundo llamado 1990), fijándose el monto de los recursos que se destinarían para el financiamiento del subsidio directo correspondiente; su distribución por tramos de valor de vivienda y su forma de distribución a nivel regional.
+b) Que mediante resolución exenta No. 2.618, de este Ministerio, de 1990, se fijaron las menciones y datos que deberán contener las solicitudes de inscripción para postular al segundo llamado 1990 del Sistema General Unificado de Subsidio Habitacional, indicando los documentos que deberán acompañarse a ellas o exhibirse, y su forma de presentación;
+c) Que el DS No. 44, (V. y U.), de 1988, en su texto aplicable a dicho llamado, establece algunas inhabilidades para postular al Sistema General Unificado de Subsidio Habitacional, así como las causales por las cuales este Ministerio podrá dejar sin efecto, mediante resoluciones, las solicitudes para postular a dicho beneficio, dicto la siguiente
+Resolución:
