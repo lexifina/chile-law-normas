@@ -1,0 +1,1 @@
+Artículo único: Los ISP que suministren el servicio de acceso a Internet a la fecha de entrada en vigencia de la presente norma, deberá solicitar las conexiones que les permitan dar cumplimiento a lo dispuesto en el artículo 2º precedente, dentro de los treinta días siguientes a la fecha de su publicación.
