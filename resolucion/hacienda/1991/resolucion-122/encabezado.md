@@ -1,0 +1,4 @@
+DESIGNA SEGUNDO SUBROGANTE DEL DIRECTOR REGIONAL DE II DIRECCION REGIONAL DE ANTOFAGASTA, A FUNCIONARIO QUE INDICA
+Santiago, 09 de Abril de 1991.- Esta Dirección Nacional con fecha de hoy, ha dictado la siguiente Resolución:
+Núm. 122.- Vistos: Las facultades que me confiere la letra k), del artículo 7°, de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo primero del DFL No. 7, de 1980, del Ministerio de Hacienda, y lo establecido en la Resolución No. 600, de 1977, de la Contraloría General de la República, según texto refundido y actualizado por la Resolución No. 1.050, de 1980, del mismo Organismo, y Considerando: Que, por razones de buen servicio es necesario actualizar la subrogación en el cargo de Director Regional de la II Dirección Regional de Antofagasta,
+Resuelvo:
