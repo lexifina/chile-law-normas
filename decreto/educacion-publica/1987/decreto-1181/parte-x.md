@@ -1,0 +1,1 @@
+Prorrógase a contar desde esta fecha, por el plazo de dos años, el nombramiento de doña Ana Llona Cruchaga y don Juan Pablo Donoso Gumucio, como representantes del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica.
