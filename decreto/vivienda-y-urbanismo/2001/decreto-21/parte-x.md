@@ -1,10 +1,7 @@
 1º.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
 NCh 2122. Of.2000 Maderas - postes de pino radiata -
 Especificaciones y dimensiones.
-NCh 2457. Of.2000 Materiales de construcción y
-aislación - Determinación de la
-permeabilidad al vapor de agua
-(humedad).
+NCh 2457. Of.2000 DEROGADA
 NCh 2551. Of.2000 Películas de polietileno para
 aplicaciones en construcción -
 Requisitos generales.
