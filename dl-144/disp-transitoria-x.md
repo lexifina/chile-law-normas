@@ -1,0 +1,1 @@
+Artículo transitorio.- A los sumarios administrativos en actual tramitación, incoados para investigar las circunstancias previstas en el artículo 1°, se les aplicará la norma contemplada en el artículo 2° del presente decreto ley."
