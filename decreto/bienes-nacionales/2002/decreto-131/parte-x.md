@@ -1,0 +1,2 @@
+Que, la subrogación del cargo de Secretario Regional Ministerial de Bienes Nacionales de la IX Región de la Araucanía será ejercida por don Hernán Robinson Calderón, Secretario Regional Ministerial de Vivienda y Urbanismo IX Región de la Araucanía.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá ente el 9 y el 27 de mayo de 2002, sin esperar la total tramitación del mismo.
