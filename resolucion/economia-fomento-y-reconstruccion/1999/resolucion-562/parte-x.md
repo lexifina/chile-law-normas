@@ -1,3 +1,0 @@
-Por resolución Nº 562, de 9 de abril de 1999, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA COLOSO S.A., para ampliar las actividades de pesca autorizadas por resoluciones Nº 629 de 1976, Nº 323 de 1980, Nº 536, de 1991 y Nº 971 de 1993, todas de esta Subsecretaría.
-La interesada podrá realizar actividades pesqueras con la nave ''Seattle'', en el litoral de la I y II Regiones, respecto de los recursos Anchoa blanca y Vinciguerria.
-La solicitante deberá empezar a operar dentro del plazo de un año, contado desde la fecha del último desembarque registrado ante el Servicio Nacional de Pesca, por la nave ''Seattle'', a la fecha de la presente resolución. Si no diera cumplimiento a esta obligación, quedará sin efecto la autorización otorgada.
