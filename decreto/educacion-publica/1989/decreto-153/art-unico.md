@@ -1,0 +1,1 @@
+Artículo único.- Declárase válida la aplicación de los planes y programas de estudio aprobados por decreto supremo exento de Educación No. 300, de 1981, durante 1987 y 1988 para los alumnos de 1° y 2° año medio, sin la modificación introducida por decreto supremo exento de Educación No. 3, de 1984, en el Colegio Superior Cambridge, de Santiago.
