@@ -1,0 +1,7 @@
+AUTORIZA CAPTURA DE JUREL DESTINADA A CONSUMO HUMANO DIRECTO DURANTE VIGENCIA DE VEDA BIOLOGICA
+Núm. 94 exento.- Santiago, 17 de febrero de 2000.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el decreto exento Nº 56 del año 2000 del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 654 de 1994, del Ministerio del Interior; la resolución Nº 520 de 1996, de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la III y IV Regiones, V a IX Regiones e Islas Oceánicas y X y XI Regiones.
+Considerando:
+Que el decreto exento Nº 56 del año 2000, del Ministerio de Economía, Fomento y Reconstrucción, estableció una veda biológica de reclutamiento para el recurso Jurel (Trachurus murphyi), en el área marítima comprendida entre el límite norte de la III Región y el límite sur de la X Región, desde la fecha de su publicación y hasta el 15 de abril del año en curso.
+Que el artículo 3º letra a) de la Ley General de Pesca y Acuicultura establece la facultad para exceptuar de la prohibición antes señalada la captura de especies pelágicas pequeñas destinadas a la elaboración de productos de consumo humano directo.
+Que la excepción antes señalada se ha comunicado previamente a los Consejos Zonales de Pesca correspondientes.
+D e c r e t o:
