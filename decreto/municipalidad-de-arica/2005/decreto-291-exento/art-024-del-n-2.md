@@ -1,0 +1,2 @@
+Artículo 24º: Los casos expresamente calificados por el Alcalde y previa autorización de éste, se podrán efectuar pagos de remuneraciones con cargo a la subvención, para lo cual se deberá acompañar los documentos que respalden el íntegro pago de remuneraciones (liquidaciones de sueldos) y el cumplimiento de las leyes sociales (copias de los respectivos pagos previsionales y de salud).
+No se aceptarán boletas de prestación de servicios a terceros emitidas por la misma institución.

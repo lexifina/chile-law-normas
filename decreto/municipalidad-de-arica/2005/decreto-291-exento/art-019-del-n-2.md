@@ -1,0 +1,4 @@
+Artículo 19º: Las rendiciones de cuenta deben presentarse al Municipio dentro del año calendario correspondiente al otorgamiento de la subvención.
+No se cursarán nuevos pagos de subvenciones, ya sea del todo o parte, a las instituciones que no hayan presentado su rendición de cuentas oportunamente.
+En el caso de subvenciones entregadas mediante el pago de cuotas periódicas, las respectivas rendiciones de cuenta deberán efectuarse antes del otorgamiento de la nueva cuota.
+No se aceptarán nuevas solicitudes de subvención conforme al artículo 6º de la presente Ordenanza a las instituciones que tengan rendiciones pendientes del año o años precedentes, salvo que se hubiere pagado la totalidad de la subvención a la institución y aún no hubiere sido invertida por ésta, para lo cual deberá acompañar un certificado bancario o copia de un comprobante bancario en que conste que se encuentra disponible el saldo aún no rendido.
