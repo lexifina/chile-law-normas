@@ -1,2 +1,0 @@
-Tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR Presidente de la República.- Juan Agustín Figueroa Yávar, Ministro de Agricultura.- Enrique Krauss Rusque, Ministro del Interior.- Carlos Ominami Pascual, Ministro de Economía.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Carlos Enrique Hurtado Ruiz Tagle, Ministro de Obras Públicas.- Juan Hamilton Depassier, Ministro de Minería.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Hugo Ortega Tello, Subsecretario de Agricultura, Subrogante.
