@@ -1,0 +1,4 @@
+Para los efectos de determinar la reestructuración de la Superintendencia de Servicios Eléctricos, de Gas y de Telecomunicaciones, desígnase una Comisión asesora presidida por el Ingeniero Superintendente de dicho servicio e integrada, además, por un representante de cada uno de los siguientes organismos: Ministerio de Economía, Fomento y Reconstrucción, Ministerio de Minería, Colegio de Ingenieros, Corporación de Fomento de la Producción, Empresa Nacional de Telecomunicaciones, Empresa Nacional de Electricidad S.
+A., Dirección Nacional de Correos Y Telégrafos y Compañía de Teléfonos de Chile.
+La Comisión podrá requerir a los Servicios Públicos los antecedentes e informes que estime necesarios para la mejor realización de su cometido.
+El informe final de la Comisión, con las correspondientes proposiciones para efectuar la reestructuración, deberá ser presentado al Ministerio del Interior antes del 31 de Diciembre del año en curso.
