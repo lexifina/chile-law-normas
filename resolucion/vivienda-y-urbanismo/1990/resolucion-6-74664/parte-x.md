@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese, archívese en el Conservador de Bienes Raíces de Puerto Montt y publíquese en el Diario Oficial.- Humberto Yañez Serrano, Secretario Regional Ministerial MINVU Décima Región.
