@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Cultural y Social Aurora de Italia", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de mayo y 10 de septiembre de 1997, otorgadas ante los Notarios Públicos de Santiago, don Alfredo Ulloa Parra, la primera, y doña Vesna Lolic Zárate, la segunda, respectivamente.
