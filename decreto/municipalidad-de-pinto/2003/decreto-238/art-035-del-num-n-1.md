@@ -1,0 +1,1 @@
+Artículo 35: Funcionarios municipales y Carabineros de Chile velarán por el fiel cumplimiento de la presente Ordenanza y, en caso de contravención, los infractores serán denunciados y sancionados con 1 a 3 UTM aplicadas por el Juzgado de Policía Local, a beneficio municipal.
