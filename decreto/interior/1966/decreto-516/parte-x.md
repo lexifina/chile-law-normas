@@ -1,0 +1,6 @@
+Reemplázase el N.° 4 del decreto reglamentario N.° 1.897, de 1965, de este Ministerio, reemplazado por los decretos 2.058, de 1965 y 149, de 1966, de esta Secretaría de Estado, por el siguiente:
+"4.- La jornada de trabajo se interrumpirá en las actividades mencionadas en el número anterior por un intervalo de 30 minutos.
+Dicho intervalo no se imputará a la jornada efectiva de trabajo en las actividades privadas regidas por el Código del Trabajo. En el resto de las actividades el intervalo será de cargo de los empleadores y se imputará a la jornada de trabajo.
+En todo caso, se podrá otorgar al personal un intervalo hasta de 45 minutos, siempre que éste, en cuanto exceda de 30 minutos se sume, necesariamente, a la jornada diaria de trabajo.
+No tendrán derecho a la interrupción de la jornada continua de trabajo con cargo a los empleadores, los trabajadores que tengan una jornada inferior a 8 horas diarias.
+La oportunidad para fijar dicho intervalo se determinará, en cada caso, en consideración a las características del respectivo trabajo. Sin embargo, cuando los trabajadores deban almorzar fuera del lugar de su desempeño, se concederá el intervalo antes mencionado, estableciendo necesariamente un sistema hasta de tres turnos, a partir de las 12 horas".
