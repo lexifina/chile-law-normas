@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1º, 3º, 45º, 46º y 50º del Estatuto de la Junta de Vecinos "Los Talaveras", Unidad Vecinal Nº 12 - R - II (ex - 11) de la Comuna de Melipilla, aprobado por Decreto Supremo de Interior 1.213 de 1970, Diario Oficial 27.737 de 1970, Exp. 1153, Región Metropolitana.
