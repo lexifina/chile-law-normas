@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a dos mil cuatrocientos pesos ($ 2,400) al año la pension que la lei de 12 de setiembre de 1884 asigna a doña Josefa Carrera de Lira i a su hija soltera doña Cármen Lira i Carrera.
