@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "CORPORACION DE REFORESTACION", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas dos de Febrero de mil novecientos setenta, otorgada ante el Notario de Santiago don Arturo Carvajal Escobar, y veintitrés de Abril del mismo año, otorgada ante el Notario de esta misma ciudad don Luis Azócar Alvarez.
