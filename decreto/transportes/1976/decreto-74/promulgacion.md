@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Rosalino Fuentes Silva, Coronel de Carabineros, Subsecretario de Transportes, Ministro de Tranaportes subrogante.- Pedro Larrondo Jara, Ministro de Hacienda subrogante.- Sergio de Castro Spikula, Ministro de Economía, Fomento y Reconstrucción.- Nicanor Díaz Estrada, General de Brigada Aérea, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Juan R. Vargas Pérez, Jefe Administrativo subrogante.
