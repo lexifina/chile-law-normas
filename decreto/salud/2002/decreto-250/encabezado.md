@@ -1,0 +1,5 @@
+REGLAMENTO PARA PETICIONES, CRITICAS Y SUGERENCIAS DE LOS USUARIOS DEL CENTRO DE REFERENCIA DE SALUD DE PEÑALOLEN CORDILLERA ORIENTE
+Núm.250.- Santiago, 14 de octubre de 2002.- Visto: Lo establecido en el artículo 6º de la ley Nº19.650, que perfecciona normas de área de salud; en los artículos 4º y 6º del decreto ley Nº2.763 de 1979; en el artículo 11 del decreto con fuerza de ley Nº30 de 19 de diciembre de 2000, del Ministerio de Salud; en el artículo 32 Nº8 de la Constitución Política de la República y lo dispuesto en la resolución Nº520 de 1996, de la Contraloría General de la República.
+Considerando: Que el conocimiento de la opinión de la población usuaria del Centro de Referencia de Salud de Peñalolén Cordillera Oriente tiene por finalidad última mejorar la gestión y la calidad de la atención por parte de las unidades correspondientes, las cuales deben responder responsablemente frente a cada petición, crítica o sugerencia presentada formalmente por los usuarios,
+D e c r e t o:
+Apruébase el siguiente Reglamento para peticiones, críticas y sugerencias de los usuarios del Centro de Referencia de Salud de Peñalolén Cordillera Oriente:
