@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Económico y Cultural de la Provincia de Valdivia", que podrá usar también el nombre "O.N.G. para el Desarrollo Económico y Cultural de la Provincia de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 47, con fecha 14 de enero de 2002 y las escrituras públicas de fechas 2 de julio de 2002 y 19 de noviembre de 2003, otorgados ante el Notario Público de Valdivia, doña Carmen Podlech Michaud.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
