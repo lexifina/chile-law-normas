@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase y dése cuenta a todos los Departamentos Municipales, publíquese en el Diario Oficial.- Jaime Amar Amar, Alcalde.- Guillermo Orellana Castillo, Secretario Municipal (S).
