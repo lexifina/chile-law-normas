@@ -1,0 +1,13 @@
+PROTOCOLO
+Al firmar el Acuerdo sobre la Promoción y Protección Recíprocas de las Inversiones entre el Gobierno de la República de Chile y el Gobierno de la República de Corea, los suscritos han acordado, además, las siguientes disposiciones, las cuales se considerarán parte integrante del referido Acuerdo.
+En relación con el Artículo 1, párrafo 3), letra b):
+Cada Parte Contratante denegará a cualquier persona jurídica de la otra Parte Contratante los beneficios de este Acuerdo si dicha persona jurídica no tuviera actividades económicas reales en el territorio de la otra Parte Contratante y fueran controladas por nacionales de un tercer país. El requisito de tener una actividad económica real en el territorio de la misma Parte Contratante podrá probarse mediante la presentación de un certificado de constitución o registro de persona jurídica y las cuentas auditadas o las cuentas de liquidación de impuestos que hubiese presentado la compañía.
+En relación con el Artículo 6:
+1) El capital sólo podrá transferirse un año después de que sea internado en el territorio de la República de Chile, salvo que sus leyes y regulaciones estipulen un trato más favorable.
+Se entenderá que el capital ha sido internado en el territorio de la República de Chile cuando haya sido vendido a una entidad que esté autorizada para operar en el mercado cambiario formal, en conformidad con su legislación.
+2) Se considerará que una transferencia se ha efectuado sin demora, si se lleva a cabo dentro del período que normalmente se exija para completar los trámites de transferencia. Dicho período se iniciará en aquella fecha en que se haya presentado debidamente la solicitud pertinente, y no excederá en ningún caso de quince (15) días.
+3) "Moneda de libre uso" significa el dólar estadounidense, la libra esterlina, el marco alemán, el franco francés, el yen japonés o cualquier otra moneda que sea ampliamente usada para efectuar pagos de operaciones internacionales y que sea ampliamente cotizada en los principales mercados cambiarios internacionales.
+4) En materia de transferencias, los inversionistas, en ningún caso, serán tratados en forma menos favorable que los inversionistas de cualquier tercer Estado.
+En testimonio de lo cual, los infrascritos, debidamente autorizados para tal efecto por sus respectivos Gobiernos, han firmado el presente Acuerdo.
+Hecho en duplicado, en Santiago, a los seis días del mes de septiembre de mil novecientos noventa y seis, en los idiomas español, coreano e inglés, siendo todos los textos igualmente auténticos. En caso de cualquier divergencia de interpretación, prevalecerá el texto en inglés.
+Por el Gobierno de la República de Chile.- Por el Gobierno de la República de Corea.
