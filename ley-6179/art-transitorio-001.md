@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-8} Art. 1.o Los negocios actualmente establecidos en contravención a los artículos 128 y 129 podrán continuar en sus respectivos locales sólo hasta el 31 de Diciembre de 1938.
