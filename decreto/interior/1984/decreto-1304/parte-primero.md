@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1° 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "Freirina Centro" (ex-"Centro"), U.V. 3 comuna de Freirina, D.S. N° 1.025 de 17 de Septiembre de 1980, Exp. 2.986/80 III Región.
