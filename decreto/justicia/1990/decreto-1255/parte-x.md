@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Chileno - Alemán de Cultura de Temuco" con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 06 de noviembre de 1989 y 16 de agosto de 1990, otorgadas ante el Notario Público de Temuco, don Juan Antonio Loyola Opazo.
