@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante el período que media entre la publicación de esta resolución en el Diario Oficial y su vigencia, se permitirá un límite máximo de residuos de 5 ug/kg respecto de lo dispuesto en el Nº 64 de la nómina.
