@@ -1,0 +1,6 @@
+Artículo 3º.- Condiciones de Edificación:
+a) Agrupamiento: Las edificaciones serán aisladas y deberán cumplir con las normas sobre rasantes y distanciamientos establecidas en la Ordenanza General de Construcciones y Urbanización.
+No obstante lo anterior, se aceptarán edificaciones continuas de hasta 10 metros de altura en el 100% de los deslindes, debiendo las construcciones que sobrepasen dicha altura ajustarse a las normas sobre edificación aislada indicadas en el inciso anterior; sin perjuicio de lo establecido en el artículo 4º de la presente Ordenanza.
+b) Rasantes y Distanciamientos: Se aplicarán las normas contenidas en la Ordenanza General de Construcciones y Urbanización.
+c) Capacidad máxima de Edificación: La capacidad máxima de edificación quedará regulada por la estricta aplicación de las normas sobre agrupamiento de los edificios, distanciamientos, rasantes, superficie mínima de patios, etc., establecidas por la presente Ordenanza Especial y por la Ordenanza General de Construcciones y Urbanización, en aquellos aspectos que la presente Ordenanza no contempla.
+d) En todos los demás aspectos se aplicarán las normas de edificación vigentes contenidas en la citada Ordenanza General.
