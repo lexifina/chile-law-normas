@@ -1,0 +1,1 @@
+Artículo 11° Los asegurados que gozan pensión de vejez o de invalidez, concedidas por la Caja de Seguro Obligatorio, inferiores a mil pesos mensuales, tendrán derecho a que sean elavadas hasta esa suma desde la vigencia de la ley 10.383.

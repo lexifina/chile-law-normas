@@ -1,0 +1,1 @@
+Artículo 8° Los asegurados de la ley 4.054 gozarán de los beneficios de la ley 10.383 en los términos establecidos por esta última. Las imposiciones efectuadas de acuerdo con la ley 4.054 se computarán para determinar los beneficios de la ley 10.383.
