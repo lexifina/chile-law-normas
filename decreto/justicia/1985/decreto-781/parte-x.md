@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Deportivo Municipal Aysén", con domicilio en la provincia de Aysén, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 40, con fecha 29 de Agosto de 1984, y la escritura pública otorgada el 15 de Mayo de 1985, ante los Notarios Públicos de Puerto Aysén, don Humberto A. Bravo Navarrete, Interino en la Notaría de don Manuel Aburto Contardo, y don Julio Enrique Pizarro Maggio respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada corporación.
