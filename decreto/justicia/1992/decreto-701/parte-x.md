@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 1° de junio de 1992, la renuncia voluntaria presentada por don Juan Carlos Méndez González (RUN No. 4.402.519-1), al cargo de Síndico Privado de Quiebras, para las Regiones V, Metropolitana y VIII.
+2.- Exclúyase de la primera Nómina Nacional de Síndicos, fijada por Decreto No. 183, de 1° de febrero de 1983, a don Juan Carlos Méndez González, por haber renunciado voluntariamente a su cargo.
