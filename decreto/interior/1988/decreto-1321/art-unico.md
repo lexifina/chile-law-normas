@@ -1,0 +1,1 @@
+Artículo único: Rectíficase el artículo único del Decreto Supremo No. 1.031, de 20 de Julio de 1988, de Interior, en el sentido de dejar establecido que el nombre del beneficiario es Santos Daladier Rubio Morales.
