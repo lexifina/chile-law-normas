@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia IV Región, Gobernación Provincial de Limarí, Secretaría Comunal de Planificación y Coordinación, Secretaría Municipal, Jefes de Departamentos Municipales.- Publíquese en el Diario Oficial de la República de Chile.- Archiveros.- Gladys Barrios Cortés, Alcaldesa.- John Patrick Mc Nab Martin, Secretario Municipal.
