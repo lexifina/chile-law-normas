@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho, y refrendado por el Ministro de Estado, en el Departamento de Relaciones Exteriores en Santiago, a veintiocho días del mes de Julio del año mil novecientos veintinueve.- C. Ibáñez C.- Conrado Ríos Gallardo.
