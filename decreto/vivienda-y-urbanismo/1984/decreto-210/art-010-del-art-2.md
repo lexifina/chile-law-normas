@@ -1,0 +1,1 @@
+ARTICULO 10.- En las áreas verdes sólo se permiten las construcciones complementarias a su uso específico, tales como fuentes de agua, juegos infantiles u otro de esa naturaleza. En ellas no se permite la subdivisión predial y las condiciones de edificación para las construcciones complementarias, serán determinadas en los proyectos específicos.
