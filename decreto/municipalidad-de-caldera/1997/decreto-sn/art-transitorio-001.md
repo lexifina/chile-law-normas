@@ -1,0 +1,3 @@
+Artículos Transitorios de esta Ordenanza
+Artículo 1º: Para los efectos de la aplicación de la presente Ordenanza para el año 1997, la I. Municipalidad de Caldera, a través de las unidades que correspondan, deberá remitir a los usuarios un único formulario con la primera, segunda, tercera y cuarta cuotas de boleta de pago siendo las fechas de cancelación de ellas el 05 de abril, 05 de julio, 05 de octubre y 05 de diciembre del año en curso, las que serán correspondientes a los pagos de Aseo por concepto de cada trimestre del año en mención.
+Por concepto del costo del servicio de recolección de residuos domiciliarios de la Comuna de Caldera en el año 1997, se calculó un valor de 12.500 pesos equivalente al 100% por predio.
