@@ -1,0 +1,3 @@
+DEROGA RESOLUCIONES SOBRE PRODUCTOS INTRA-REGIONALES
+Núm. 139 exenta.- Santiago, 20 de diciembre de 2001.- Vistos y Considerando: El DFL Nº 10 de 1981, y el artículo 5º del decreto Nº 69 de 2000, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de racionalizar los productos comerciales existentes en esta Empresa; el acuerdo Nº 234/2001 de la Sesión Décimo Octava Ordinaria de 27 de noviembre de 2001 del Directorio de la Empresa; la resolución Nº 520 de 1996 de la Contraloría General de la República y en uso de las atribuciones que me confieren la resoluciones Nº 5, de 2000 y Nº 20 de 2001, dicto la siguiente:
+R e s o l u c i ó n:
