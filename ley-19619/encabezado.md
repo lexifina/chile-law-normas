@@ -1,0 +1,5 @@
+APRUEBA PROYECTO DE LEY QUE MODIFICA ASPECTOS RELATIVOS
+AL FONDO DE CONTINGENCIA DE LAS MUTUALIDADES DE
+EMPLEADORES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
