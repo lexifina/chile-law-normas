@@ -1,0 +1,1 @@
+2° Las Escuelas Especiales de Adultos del Ministerio de Educación traspasadas a las Municipalidades, podrán adscribirse a la modalidad de Educación Técnica Elemental de Adultos e impetrar el beneficio de la subvención correspondiente.
