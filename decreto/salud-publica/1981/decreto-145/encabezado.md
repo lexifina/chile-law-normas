@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DE FARMACIAS, DROGUERIAS, ALMACENES FARMACEUTICOS Y BOTIQUINES AUTORIZADOS; REGLAMENTO PARA LOS ESTABLECIMIENTOS DE OPTICA; REGLAMENTO PARA EJERCER LA PROFESION DE PODOLOGISTAS Y REGLAMENTO PARA EJERCER LAS ACTIVIDADES DE COSMETOLOGIA
+Santiago, 22 de Mayo de 1981.- Hoy se decretó lo que sigue:
+Núm. 145.- Visto: Lo dispuesto en los decretos supremos Nº 428 de 1975; número 742 de 1959; Nº 951 de 1968 y 88 de 1980, todos de este Ministerio, lo establecido en los Libros IV, V y VI del Código Sanitario, DFL. Nº 725 de 1967; la necesidad de armonizar las disposiciones reglamentarias vigentes con las normas contenidas en los decretos leyes Nºs 2763 de 1979 y 3621 de 1981 y teniendo presente las facultades que me confiere el artículo 32º número 8 de la Constitución Política de la República de Chile,
+Decreto:
