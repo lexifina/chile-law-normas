@@ -1,0 +1,4 @@
+1.- Anótese que se presentaron observaciones a la "Enmienda al Plan Regulador Comunal Zona de Restricción de Playas y Equipamiento Menor, Localidad de Maitencillo".
+2.- Modifíquese el proyecto de "Enmienda al Plan Regulador Comunal Zona de Restricción de Playas y Equipamiento Menor, Localidad de Maitencillo", documento archivado en el Libro de Registro de Documentos del Concejo Nº 04, bajo los números 08, 09 y 10.
+3.- Apruébase la "Enmienda al Plan Regulador Comunal Zona de Restricción de Playas y Equipamiento Menor, Localidad de Maitencillo" con sus modificaciones, documento archivado en el Libro de Registro de Documentos del Concejo Nº 04, bajo los números 30, 31 y 32.
+4.- Publíquese en el Diario Oficial el presente decreto alcaldicio junto con el acuerdo del Concejo Municipal y la ordenanza respectiva.
