@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República de Bolivia sobre Transporte Aéreo Internacional, suscrito el 15 de marzo de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
