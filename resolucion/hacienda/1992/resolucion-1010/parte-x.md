@@ -1,0 +1,1 @@
+Déjase sin efecto la designación de D. Arnoldo Mora Vásquez, Rut. 4.931.144-3, grado 7° EU., de la Planta de Directivos, como Abogado Provincial de las provincias que comprende la jurisdicción de la IX Región, reconocida por Resolución Interna No. 457, de 20 de Agosto de 1986.
