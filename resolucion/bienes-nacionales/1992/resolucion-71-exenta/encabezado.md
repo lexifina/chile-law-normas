@@ -1,0 +1,1 @@
+DEROGA RESOLUCION (EXENTA) N° 1.186, DE 1991 Núm. 71 exenta.- Santiago, 21 de Enero de 1992.- Vistos: estos antecedentes y teniendo presente lo dispuesto en el D.L. N° 3274 de 1980; y, en virtud de la facultad que se me confiere mediante D.S. N° 386, de 1981, modificado y complementado por D.S. N° 596, de 1982, ambos del Ministerio de Bienes Nacionales, Resuelvo:
