@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- José Miguel Insulza Salinas, Ministro del Interior.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.-
+Lo que transcribe para su conocimiento.- Saluda atentamente a Usted, Alvaro Díaz Pérez, Subsecretario de Economía, Fomento y Reconstrucción.
