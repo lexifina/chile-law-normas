@@ -1,0 +1,3 @@
+PREMIO A LOS OFICIALES Y TROPA QUE SE HALLARON EN LA SORPRESA DEL PARRAL.
+Santiago, Diciembre 16 de 1825.
+Si no siempre corresponden los resultados en la guerra a los esfuerzos y medios de que se usa para obtenerlos, no por eso dejan de apreciarse en su justo valor las acciones heroicas; y S. E. el Consejo Directorial que estima tal la defensa de la compañía de cazadores del batallon núm. 3 de linea, que contaba poco mas de treinta hombres, e igual número de Guardias nacionales del Parral, en la sorpresa y ataque que de Pincheira el 27 de noviembre último, quiere manifestar a estos bravos, que el Gobierno, ejerciendo sus altas atribuciones, siente el mas vivo placer cuando con tan justo motivo puede premiar el valor; por tamo ha acordado y decreta:
