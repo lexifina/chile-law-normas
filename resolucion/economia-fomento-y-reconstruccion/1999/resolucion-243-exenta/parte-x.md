@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución del Servicio Nacional de Pesca N° 2.030 del 21 de septiembre de 1998, en la que se establecen restricciones al movimiento de especies salmónidas vivas desde las Regiones V y Metropolitana.
