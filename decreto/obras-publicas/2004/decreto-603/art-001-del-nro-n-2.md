@@ -1,0 +1,1 @@
+Artículo 1º. Trabajador afecto a este Reglamento, es aquel cuyos servicios son contratados por la Dirección General de Obras Públicas y sus Servicios Dependientes en virtud de un Contrato de Trabajo regido por las normas del Código del Trabajo.
