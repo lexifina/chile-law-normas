@@ -1,6 +1,8 @@
-Artículo 7º: La distribución de los recursos del Programa, de acuerdo a las actividades establecidas en el artículo 2º del presente decreto, es la siguiente:
-a) Equipamiento Escuelas Básicas: Monto total de hasta: M$3.600.000.
-b) Capacitación y Asistencia Técnica a las Escuelas Básicas: Monto total de hasta: M$300.000.
-c) Equipamiento computacional para los Centros Zonales: Monto total de hasta: M$4.826.
-d) Coordinación Nacional y supervisión del Programa: Monto total de hasta: M$14.000.
-A partir del año 1998, los recursos contemplados en las Leyes de Presupuestos respectivas para la ejecución del Programa, se destinarán en forma global al desarrollo de las actividades señaladas en el artículo segundo precedente.
+Artículo 7º: El Ministerio de Educación, con cargo a los recursos del Programa, podrá proveer el financiamiento, mediante la entrega de bienes o fondos a los sostenedores de los establecimientos o a quienes éstos deleguen facultades conforme al marco legal vigente, para que las escuelas beneficiarias renueven o amplíen sus recursos informáticos, esto es, configuración computacional, mobiliario y asistencia técnica (capacitación y asistencia técnica pedagógica).
+Por renovación se entiende el reemplazo, reparación o actualización de los recursos informáticos recibidos por el establecimiento; en tanto que por ampliación, se entiende el aumento de la dotación de recursos informáticos.
+El Ministerio de Educación escogerá a los establecimientos educacionales para la renovación y/o ampliación mediante un proceso de selección, considerando los siguientes criterios:
+a) Deben ser escuelas beneficiarias del Programa.
+b) Se dará preferencia a las escuelas beneficiarias de mayor riesgo social-educativo, con necesidades de renovar y/o ampliar sus recursos informáticos y que cuenten con la infraestructura que les permita instalar y utilizar el equipamiento computacional y mobiliario que recibirán o adquirirán.
+c) Se seleccionará a aquellas escuelas beneficiarias que presenten los mejores proyectos de desarrollo educativo que contemple el uso de los recursos informáticos a recibir o adquirir a través del financiamiento para renovación y/o ampliación.
+La selección de los establecimientos será de responsabilidad de las Secretarías Regionales Ministeriales de Educación, de conformidad con los cupos y criterios definidos por el Ministerio de Educación.
+Será responsabilidad de los sostenedores de los establecimientos seleccionados, el uso, mantención y destino de los recursos informáticos a recibir o adquirir a través del financiamiento para renovación y/o ampliación.
