@@ -1,0 +1,1 @@
+Anótese, comuníquese y remítase el presente decreto a los departamentos municipales que correspondan, hecho, archívese.- Enrique Canales Canales, Alcalde.- Herma Verdugo Pizarro, Secretario Municipal.
