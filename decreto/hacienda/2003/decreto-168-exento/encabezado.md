@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA XII EXPOSICION INTERNACIONAL DE MAQUINARIAS, EQUIPOS, MATERIALES Y SISTEMAS DE CONSTRUCCION "EDIFICA 2003"
+Núm. 168 exento.- Santiago, 4 de abril de 2003.- Vistos: el oficio Ord. Nº913, de 3 de abril de 2003, del Ministerio de Obras Públicas, Transportes y Telecomunicaciones, y sus antecedentes, y lo dispuesto en la ley Nº11.534, en el decreto Nº159, de 1979, del Ministerio de Hacienda, en el decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº520, de 1996, de la Contraloría General de la República.
+D e c r e t o:
