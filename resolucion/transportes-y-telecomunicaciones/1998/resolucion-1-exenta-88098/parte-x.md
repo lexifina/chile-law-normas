@@ -1,0 +1,5 @@
+R e s u e l v o:
+1º) Prohíbese el ingreso y circulación de los vehículos inscritos en el Registro Nacional de Transporte de Pasajeros que presten servicios especiales en conformidad al aludido D.S. 237/92, por las calles que se encuentran comprendidas al interior del área circunscrita por las siguientes vías, todas pertenecientes a la comuna de Estación Central:
+- Avda. General Velásquez - Avda. Ecuador - San Borja - 5 de Abril - General Velásquez (se excluye de esta área de restricción la Avda. Libertador Bernardo O'Higgins por la cual los vehículos que prestan servicios especiales sólo se encuentran autorizados para circular).
+2º) Ofíciese al Departamento de Fiscalización del Ministerio de Transportes y Telecomunicaciones, a la Dirección de Tránsito de la Municipalidad de Estación Central y a Carabineros de Chile a fin de que se adopten las medidas y se efectúen los controles necesarios para dar eficaz cumplimiento al presente acto administrativo.
+3º) Sin perjuicio de la publicación del presente acto administrativo éste comenzará a producir plenos efectos desde la fecha de su dictación.
