@@ -1,0 +1,2 @@
+Las Juntas Inscriptoras de todo el país funcionarán a contar del 2 de mayo de 1996 y hasta el cierre del período de inscripciones electorales, en horarios de 9:00 a 13:00 hrs.
+Sin embargo, si al término del horario de funcionamiento se encontraren aún presentes personas que requieran su inscripción, las juntas continuarán funcionando pero no más allá de las 20:00 hrs., salvo el día sábado en que no excederá de las 14:00 hrs.
