@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cofradía Hombres del Litoral", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de octubre de 1999, 2 de octubre de 2000 y 18 de julio de 2002, todas otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
