@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Decláranse de utilidad pública los terrenos necesarios para la prolongacion de la Avenida 21 de Mayo de la ciudad de Quillota, hasta unirla con las de Freire i Chorrillos, en conformidad al plano que apruebe el Presidente de la República.
