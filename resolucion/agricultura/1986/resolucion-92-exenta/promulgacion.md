@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Jorge Prado Ar nguiz, Ministro de Agricultura. Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Jaime de la Sotta Benavente, Subsecretario de Agricultura.
