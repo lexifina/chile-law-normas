@@ -1,0 +1,3 @@
+Artículo IX
+El Administrador de la Aduana, de Arica, después de firmar los cinco ejemplares de la guía de tránsito, remitirá el ejemplar "A" con las razones de embarque de los vagones, etc., de que trata el artículo VIII, al Administrador de la Aduana del Perú en Tacna; la guía "B" al Agente Aduanero del Perú en Arica, y conservará los ejemplares "C", "D" y "E".
+En cuanto a las pólizas de exportación los ejemplares principal y duplicado, extendidos en papel sellado, quedaran en poder de la Aduana; y los triplicados ya cuadruplicados, en papel simple, serán remitidos a la Aduana de Tacna y la Agencia Aduanera del Perú en Arica, respectivamente.
