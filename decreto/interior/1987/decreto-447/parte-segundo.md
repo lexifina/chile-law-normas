@@ -1,0 +1,1 @@
+Artículo segundo: Las Municipalidades delegatarias ejercerán dicha facultad en el período en que se ejecute el Programa Nacional de Agua Potable Rural en la respectiva localidad, previa autorización del Gobernador Provincial.
