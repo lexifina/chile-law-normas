@@ -20,5 +20,4 @@ Carrera: Comercio internacional.
 Cambia por:
 Carrera: Comercio Exterior.
 Título: Técnico en Comercio Exterior.
-Asimismo, se insertó en las resoluciones exentas correspondientes, las adecuaciones introducidas en los planes y programas de estudio de las carreras de Contabilidad, Control Industrial y Secretariado Ejecutivo Bilingüe y se reemplazaron las normas de evaluación, promoción y titulación, aprobadas por Resolución Exenta No.
-2.937/82, 767/83 y 2.410/85, las que podrán aplicarse a contar del año 1989.
+Asimismo, se insertó en las resoluciones exentas correspondientes, las adecuaciones introducidas en los planes y programas de estudio de las carreras de Contabilidad, Control Industrial y Secretariado Ejecutivo Bilingüe y se reemplazaron las normas de evaluación, promoción y titulación, aprobadas por Resolución Exenta No. 2.937/82, 767/83 y 2.410/85, las que podrán aplicarse a contar del año 1989.
