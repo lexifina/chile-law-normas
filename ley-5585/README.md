@@ -1,0 +1,6 @@
+# Ley 5.585: AUMENTA EN LAS SUMAS QUE SE INDICAN, LA AUTORIZACION CONCEDIDA AL PRESIDENTE DE LA REPUBLICA EN LOS INCISOS 1.o Y 2.o DEL ARTICULO 1.o DE LA LEY 5,408, DE 9 DE FEBRERO DE 1934; AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA CONVENIR CON LAS EMPRESAS CONSTRUCTORAS DE LOS PUERTOS DE IQUIQUE Y ANTOFAGASTA EN LA FORMA DE PAGO QUE SE EXPRESA; Y AUMENTA LA AUTORIZACION A QUE SE REFIERE EL ARTICULO 2.o DE LA LEY N.o 4,932, DE 19 DE ENERO DE 1931
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=258891&idVersion=1935-02-06>
+- Date: 1935-02-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de febrero de 1935 (1935-02-06); publicada en el Diario Oficial el 6 de febrero de 1935, promulgada el 1 de febrero de 1935)
+- Text layer: html
+- Units: 4
