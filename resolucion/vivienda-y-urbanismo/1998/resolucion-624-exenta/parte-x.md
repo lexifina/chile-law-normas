@@ -5,27 +5,21 @@ Subsidio Habitacional Programa Viviendas Básicas y Progresivas:
 3.- El período para postular a este llamado, se extenderá entre los días 1º y 15 de septiembre de 1998, ambas fechas inclusive.
 Deberán acompañar además, en esta oportunidad, los siguientes antecedentes:
 a) Fotocopia de la colilla de inscripción en el
-Registro. En caso de su extravío, cartola de
-inscripción.
+Registro. En caso de su extravío, cartola de inscripción.
 b) Fotocopia de cédula de identidad.
 c) Acreditar ahorro:
 - En Banco del Estado: Con fotocopia de
-Libreta
-de Ahorro para la Vivienda.
+Libreta de Ahorro para la Vivienda.
 - En otros bancos: Certificado de
-mantención de
-cuenta.
+mantención de cuenta.
 d) Acreditar entrega de mandato para solicitar
-la
-información, el bloqueo y giro del ahorro,
-con la
+la información, el bloqueo y giro del ahorro, con la
 colilla correspondiente.
 e) Los señalados en cada oferta del Llamado.
 4.- El Registro de Inscripciones se mantendrá cerrado entre los días 16 y 17 de septiembre de 1998, ambas fechas inclusive.
 5.- El ahorro mínimo señalado para cada oferta deberá estar enterado en la Libreta de Ahorro para la Vivienda correspondiente, antes del 31 de agosto de 1998, fecha a la que se referirá dicha información.
 6.- Los subsidios habitacionales ofertados, son los siguientes:
-A.- SUBSIDIO PARA VIVIENDAS BASICAS - GESTION
-PRIVADA
+A.- SUBSIDIO PARA VIVIENDAS BASICAS - GESTION PRIVADA
 Oferta Nº 1:
 Recursos disponibles: 42.000 Unidades de
 Fomento.
@@ -40,15 +34,14 @@ Fomento.
 (acreditar)
 Fecha acreditación ahorro: 31 de agosto de 1998.
 Localización: Toda la IX Región.
-B.- SUBSIDIO PARA VIVIENDAS PROGRESIVAS - GESTION
-PRIVADA
+B.- SUBSIDIO PARA VIVIENDAS PROGRESIVAS - GESTION PRIVADA
 Oferta Nº 2:
 Viviendas Progresivas - Primera Etapa:
-Recursos disponibles: 100.000 Unidades de
+Recursos disponibles: 175.380 Unidades de
 Fomento.
 Monto Subsidio Habitacional:
-- General: Hasta 132 Unidades de
-Fomento.
+- General: Hasta 132 Unidades
+de Fomento.
 - Con declaración de no postulación
 a Segunda Etapa: Hasta 150 Unidades de
 Fomento.
@@ -58,22 +51,18 @@ Reglamento.
 Ahorro previo mínimo:
 - De postulación: 3 Unidades de Fomento.
 - Para entrega del certificado: 8 Unidades de Fomento.
-Si el sitio propio está totalmente pagado, se entiende
-cumplido el requisito de ahorro.
-Si hay saldo de precio pendiente, se debe acreditar un
-ahorro previo equivalente a la diferencia que se produce
-entre los valores señalados (3 UF u 8 UF) y la parte de
-precio ya pagada.
+Si el sitio propio está totalmente pagado, se entiende cumplido el requisito de ahorro.
+Si hay saldo de precio pendiente, se debe acreditar un ahorro previo equivalente a la diferencia que se produce entre los valores señalados (3 UF u 8 UF) y la parte de precio ya pagada.
 Localización: Toda la IX Región.
 Oferta Nº3:
 Viviendas Progresivas - Segunda Etapa:
-Recursos disponibles: 4.500 Unidades de Fomento.
-Monto Subsidio Habitacional: Hasta 35 Unidades de Fomento.
+Recursos disponibles: 28.000 Unidades de
+Fomento.
+Monto Subsidio Habitacional: Hasta 35 Unidades de
+Fomento.
 Requisitos:
-- Ser beneficiario de primera etapa o ser propietario o
-asignatario de un lote con servicio o de una infraestructura
-sanitaria o de una solución similar, estando al día en el
-servicio de la deuda por el saldo de precio.
+- Ser beneficiario de primera etapa o ser propietario o asignatario de un lote con servicio o de una infraestructura sanitaria o de una solución similar, estando al día en el servicio de la deuda por el saldo
+de precio, acreditando sitio propio en las condiciones señaladas en el Reglamento.
 Ahorro previo mínimo: 5 Unidades de Fomento.
 Crédito Hipotecario Serviu: Hasta 47 Unidades de Fomento.
 - Dividendo crédito 47 UF a 15 años.
