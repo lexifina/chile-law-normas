@@ -1,7 +1,7 @@
 Reemplázase el Anexo N° 1 del Reglamento Complementario del Decreto Ley N° 2.306 de 1978, aprobado por D.S. (G) N° 244 de fecha 1 de Marzo de 1979, por el texto siguiente en que se han incluido fusiones y nuevos Cantones de Reclutamiento impuestos por necesidad del correcto fucionamiento del servicio:
 ANEXO N° 1
-RELACION DE ZONAS Y CANTONES DE RECLUTAMIENTO RECTIF.D.OF.
-Cantón Comunas Sede Observaciones 16-OCT-91
+RELACION DE ZONAS Y CANTONES DE RECLUTAMIENTO
+Cantón Comunas Sede Observaciones
 Zona Norte Reclutamiento (Antofagasta)
 ARICA Arica Arica
 General Lagos
