@@ -1,0 +1,4 @@
+PRORROGA PLAZO PARA EL PAGO DEL IMPUESTO DE CIRCULACION DE VEHICULOS QUE INDICA
+Santiago, 01 de Octubre de 1986.- Hoy se decretó lo que sigue:
+Núm. 1.085.- Vistos: La facultad conferida por el artículo 14ø de la Ley Nº 7.200, de 1942, para fijar o modificar los plazos en que deben pagarse los diversos impuestos fiscales o municipales, y lo dispuesto en el artículo 32ø, Nº 8 de la Constitución Política de la República y, Considerando, que de acuerdo con lo dispuesto en el artículo 15ø del decreto ley Nº 3.063, de 1979, sobre rentas municipales, según texto sustituido por el artículo 72ø de la Ley Nº 18.382, el impuesto por permiso de circulación que corresponde pagar a los vehículos señalados en los Nos. 4 y 5 de la letra b) del artículo 12ø del mismo cuerpo legal, puede satisfacerse en dos cuotas iguales, la primera, dentro del plazo ordinario de renovación y la segunda, dentro del mes de Octubre de cada año,
+Decreto:
