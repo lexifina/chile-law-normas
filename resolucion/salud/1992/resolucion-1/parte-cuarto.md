@@ -1,0 +1,2 @@
+Artículo cuarto.- En caso de impedimento o ausencia del Presidente, será subrogado por el Consejero que corresponda según el orden de precedencia señalado en el artículo único transitorio. Dicha ausencia o impedimento no será necesario acreditarla ante terceros.
+En caso de fallecimiento o imposibilidad absoluta de cualquiera de los miembros del Consejo, será reemplazado en la misma forma prevista en la ley para su designación.
