@@ -1,1 +1,1 @@
-Artículo 13.- Los juicios criminales por los delitos penados en el artículo anterior sólo podrán ser iniciados por querella o denuncia del Consejo de Defensa del Estado, una vez concluida la investigación preliminar a que se alude en los artículos siguientes.
+Artículo 13.- DEROGADO

@@ -1,1 +1,1 @@
-Artículo 47.- Las faltas a que alude el artículo 41 serán de conocimiento del juez del crimen competente, de acuerdo con las reglas generales, sin que proceda su acumulación a otros procesos criminales instruidos respecto del mismo hechor.
+Artículo 47.- DEROGADO
