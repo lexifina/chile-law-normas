@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2000, la renuncia voluntaria presentada por don Ernesto Nicolás Livacic Rojas, RUT Nº7.165.623-3, al cargo de Superintendente de Bancos e Instituciones Financieras.
