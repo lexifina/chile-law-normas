@@ -1,0 +1,1 @@
+Artículo 5°.- Los derechos y obligaciones de la Sindicatura Nacional de Quiebras, se traspasarán, por el ministerio de la ley, a la Fiscalía Nacional de Quiebras, transcurrido un año desde la vigencia de esta ley.
