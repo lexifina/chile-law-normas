@@ -7,4 +7,5 @@ b) Por causar grave daño de palabra o por escrito a los intereses de la corpora
 c) Por haber sufrido por dos veces consecutivas en un año, la pena de suspensión de su calidad de socio, propuesta por la comisión de disciplina y acordada por el directorio;
 d) Por haber sido declarado reo o condenado por sentencia ejecutoriada por crimen o simple delito que merezca pena aflictiva;
 e) Por haber ingresado a la institución valiéndose de datos y/o antecedentes falsos;
-f) Por arrogarse la representación de la institución con el objeto de obtener beneficios personales, y que con su actitud causen daño a la institución, y g) Tratándose de miembros del directorio, por extralimitarse en sus funciones o que en uso de sus atribuciones comprometan gravemente la integridad social y/o económica de la institución.
+f) Por arrogarse la representación de la institución con el objeto de obtener beneficios personales, y que con su actitud causen daño a la institución, y
+g) Tratándose de miembros del directorio, por extralimitarse en sus funciones o que en uso de sus atribuciones comprometan gravemente la integridad social y/o económica de la institución.
