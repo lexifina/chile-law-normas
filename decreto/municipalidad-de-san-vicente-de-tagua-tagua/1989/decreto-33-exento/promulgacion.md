@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional Sexta Región, publíquese en el Diario Oficial de la República, transcríbase a las Direcciones Municipales, regístrese y archívese.- Augusto Rodríguez Ruiz de Gamboa, Alcalde.- Carlos Alvarado Araya, Secretario.
