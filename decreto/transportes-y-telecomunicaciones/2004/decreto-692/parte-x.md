@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra d) de los vistos, otorgada a la empresa Chile 189 S.A., antes denominada The Telephone Company S.A., RUT
+Nº96.841.670-7, con domicilio en avenida Isidora Goyenechea Nº3365, piso 16, comuna de Las Condes, Región Metropolitana, en el sentido que su nuevo titular es la empresa Ridercom S.A., RUT Nº99.543.800-3, con domicilio en avenida Luis Pasteur Nº5842, oficina 302, comuna de Vitacura, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
