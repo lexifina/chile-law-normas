@@ -1,0 +1,3 @@
+Artículo Segundo: Las pensiones de gracia que se conceden, se pagarán hasta que las beneficiarias cumplan 18 años o 23 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acrediten ser alumno regular de un plantel educa cional.
+Facúltase a doña Berta Isolina Medina Henríquez, madre de las menores para cobrar las pensiones en su representación, hasta que las beneficiarias cumplan 18 años de edad.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
