@@ -1,0 +1,3 @@
+CREA CARGOS PARA EL FUNCIONAMIENTO DE LAS SECRETARIAS REGIONALES MINISTERIALES DEL MINISTERIO SECRETARIA GENERAL DE GOBIERNO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
