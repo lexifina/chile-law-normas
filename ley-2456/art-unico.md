@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se hacen estensivos a los Consejeros de Estado los derechos i prerrogativas de que gozan los miembros del Congreso Nacional por las leyes de Tribunales i Procedimientos Civil i Criminal, i por otras leyes administrativas secundarias.
