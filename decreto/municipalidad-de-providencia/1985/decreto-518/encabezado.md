@@ -1,0 +1,2 @@
+EXTRACTO
+(Expropiación)
