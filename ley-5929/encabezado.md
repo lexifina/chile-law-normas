@@ -1,0 +1,3 @@
+CREA UN CARGO DE PROSECRETARIO DE COMISIONES EN LA SECRETARIA DEL SENADO, Y OTRO EN LA SECRETARIA DE LA CAMARA DE DIPUTADOS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
