@@ -1,0 +1,2 @@
+1.- Establécese que en caso de ausencia del Jefe de División grado 4º de la Subsecretaría del Trabajo, del Director del Trabajo y del Director Nacional de Servicio Nacional de Capacitación y Empleo (Sence), el Subsecretario del Trabajo será subrogado por el Jefe del Depto. Administrativo grado 6º de la Subsecretaría del Trabajo.
+2.- Por razones impostergables de buen servicio, el presente decreto surtirá su efecto antes de su total tramitación y será habilitante respecto al cargo en el que subroga.
