@@ -1,0 +1,1 @@
+Artículo 2°: El almacenamiento de mercancías en los recintos de depósito aduanero a cargo del Servicio de Aduanas se regirá por las disposiciones del Decreto del Ministerio de Hacienda No. 450, de 1978.
