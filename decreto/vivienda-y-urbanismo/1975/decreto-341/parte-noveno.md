@@ -1,0 +1,1 @@
+Artículo noveno.- El presente decreto, después de publicado en el Diario Oficial, deberá reducirse a escritura pública, conjuntamente con el decreto supremo Nº 206, de 15 de Abril de 1974, la que será suscrita por el Gerente de la División de Servicios Sanitarios de la efectuó los pagos y constituyó las garantías a que se refieren los artículos 3, 4, 5 y 6 del presente decreto.

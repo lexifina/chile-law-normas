@@ -1,0 +1,1 @@
+Artículo séptimo.- La concesionaria no podrá ejecutar extensiones de la red ni conceder arranques domiciliarios fuera de la zona de concesión ampliada por el presente decreto, sin previa autorización por decreto supremo. Las solicitudes respectivas deberán ser presentadas a la División del Servicios Sanitarios de la Corporación de Obras Urbanas.
