@@ -1,0 +1,1 @@
+Artículo 2°- Los cargos consultados en los grados 9° y superiores requerirán, para su desempeño, de título profesional universitario, sin perjuicio de que, por una sola vez, puedan ellos ser provistos por personas que acrediten otros requisitos de idoneidad, que los habiliten para su desempeño.
