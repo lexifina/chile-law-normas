@@ -1,0 +1,2 @@
+Pronunciada por los señores José Luis Pérez Zañartu, Ministro de la Excma. Corte Suprema, Presidente de la Comisión; Sergio Espejo Yaksic, Superintendente de Electricidad y Combustibles; Eduardo Jacquin Navarrete, subrogando al Director del Servicio Nacional de Aduanas; y Patricio Rojas Ramos, Decano de la Facultad de Ciencias Económicas y Administrativas de la Universidad Finis Terrae.
+Autoriza, Jaime Barahona Urzúa, Secretario Abogado Comisión Resolutiva.
