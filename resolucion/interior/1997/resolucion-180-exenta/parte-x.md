@@ -1,0 +1,3 @@
+1.- Autorízase a la Corporación de Ayuda al Limitado Visual, para realizar una Colecta el día martes 4 de noviembre de 1997, en las comunas de Concepción, San Pedro de la Paz, Chiguayante, Talcahuano, Penco, Tomé, Hualqui, Santa Juana, Coronel, Lota, Arauco, Curanilahue, Lebu, Cañete, Bulnes, Chillán, San Carlos, Los Angeles, Yumbel y Mulchén.
+2.- Las erogaciones deberán ser solicitadas y recibidas en alcancías numeradas por personas debidamente acreditadas.
+3.- La apertura de las alcancías se hará en una sola oportunidad en un acto presidido por la Srta. Gobernadora Provincial de Concepción, o por la persona que ella designe en su representación.
