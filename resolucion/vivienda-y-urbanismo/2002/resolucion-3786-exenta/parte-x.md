@@ -14,6 +14,7 @@ X 514
 XI 508
 XII 542
 RM 564
+Sin perjuicio de lo señalado en el inciso anterior, fíjase en 543 el puntaje máximo promedio nacional de la ficha CAS, pudiendo el respectivo Secretario Ministerial de Vivienda y Urbanismo determinar, mediante resoluciones publicadas a lo menos en un periódico de circulación nacional o regional, con anterioridad al respectivo período de postulación, si a las selecciones se aplicará el puntaje máximo CAS Regional de Corte o el puntaje máximo promedio CAS Nacional.
 Dichos límites se aplicarán a quienes deseen postular a las denominadas Viviendas Sociales Dinámicas sin Deuda a que se refiere el DS Nº 62 (V. y U.), de 1984, como a quienes deseen postular al otorgamiento de subsidios habitacionales mediante la modalidad Fondo Concursable para Proyectos Habitacionales Solidarios a que se refiere el DS Nº 155 (V. y U.), de 2001, con la salvedad que se señala en la letra c) del inciso segundo del artículo 1º del DS Nº 62 (V. y U.) de 1984 o en el párrafo quinto del número 4.1 del manual aprobado por resolución exenta Nº 2.587, de los Ministerios de Vivienda y Urbanismo y de Hacienda, de 2002, según corresponda, para el caso de postular en forma colectiva.
 2º.- Déjase sin efecto la resolución exenta Nº 900, de los Ministerios de Vivienda y Urbanismo y de Hacienda, de 2002.
 Disposición transitoria.- No obstante lo dispuesto en el número 2º de la presente resolución, para los llamados a postulación que a continuación se indican, se procederá conforme se señala para cada caso:
