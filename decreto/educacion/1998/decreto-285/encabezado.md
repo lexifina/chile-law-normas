@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS ADOLFO TAPIA ITURRIETA COMO RECTOR DE LA UNIVERSIDAD DE TARAPACA
+Núm. 285.- Santiago, 15 de junio de 1998.- Visto: Lo dispuesto en el D.F.L. Nº150, de 1981, de Educación; ley Nº19.305; decreto supremo de Educación Nº358 de 1994; lo dispuesto en los artículos 32 Nº12 y 35 de la Constitución Política del Estado; oficio H.J.D. Nº81/98 de 1º de junio de 1998 del Presidente de la Junta Directiva de la Universidad de Tarapacá; decreto exento Rector Universidad de Tarapacá Nº557/94 de 9 de mayo de 1994; acuerdo Nº804 de mayo de 1998 de la Junta Directiva de la Universidad de Tarapacá y Oficio Tricel de dicha Universidad Nº098/98 de 27 de mayo de 1998,
+D e c r e t o:
