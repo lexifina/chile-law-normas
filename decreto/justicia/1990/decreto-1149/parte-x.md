@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Nacional de Cueca de Chile", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de marzo de 1989 y 11 de enero y 29 de marzo de 1990, otorgadas ante el Notario Público de Rancagua, don Ricardo Valderrama Lathrop.
