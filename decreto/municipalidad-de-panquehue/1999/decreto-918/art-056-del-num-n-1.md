@@ -1,0 +1,1 @@
+Art. 56: En la hora de incidentes podrán formularse las observaciones, comentarios y proyectos nuevos que deseen someterse al Consejo. También podrán sugerirse materias para ser tratadas en otras sesiones.
