@@ -1,0 +1,6 @@
+# DFL 5336, de 2 de noviembre de 1928
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5650&idVersion=1928-11-02>
+- Date: 1928-11-02 (LeyChile (BCN), versión «Única» vigente desde el 2 de noviembre de 1928 (1928-11-02))
+- Text layer: html
+- Units: 1
