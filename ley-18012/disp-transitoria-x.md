@@ -1,0 +1,1 @@
+Artículo transitorio.- No podrá solicitarse los beneficios establecidos en el Título II del decreto ley N° 2.885, de 1979, respecto de aquellos terrenos sobre los cuales, hasta el día 7 de Noviembre de 1980, se hubieren presentado solicitudes con tal objeto, a menos que éstas sean rechazadas en conformidad a la ley.
