@@ -1,0 +1,4 @@
+DECLARA MONUMENTO HISTORICO LOS TRES PUENTES UBICADOS SOBRE EL RIO MAULE, EN EL LIMITE DE LAS COMUNAS DE SAN JAVIER Y MAULE
+Núm. 635.- Santiago, 10 de Septiembre de 1993.- Considerando:
+Que, los tres puentes ubicados sobre el Río Maule, uno ferroviario y dos carreteros, constituyen un sobresaliente conjunto, que durante muchos decenios aseguraron las comunicaciones terrestres entre el norte y el sur del país;
+Que, los puentes señalados, con sus férreas y excepcionales estructuras, han sido un símbolo de progreso, del esfuerzo creador del siglo pasado y son un verdadero legado del talento de nuestros ingenieros; y, Visto: Lo dispuesto en la Ley N° 17.288 de 1970; acuerdo de sesión de 4 de agosto de 1993 del Consejo de Monumentos Nacionales; Ord. N° 177 de 1993 del Alcalde de la comuna de San Javier y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
