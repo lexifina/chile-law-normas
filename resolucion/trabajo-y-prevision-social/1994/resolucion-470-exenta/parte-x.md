@@ -1,0 +1,1 @@
+Postérgase la entrada en vigencia de los sistemas de control establecidos mediante la Resolución Exenta N° 311, de 8 de abril de 1994, publicada en el Diario Oficial de fecha 16 de abril del presente año, por 90 días, contados desde la publicación de la presente en el mismo.
