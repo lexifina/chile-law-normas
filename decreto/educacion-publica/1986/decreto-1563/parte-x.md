@@ -1,0 +1,2 @@
+1°.- Pónese término, a contar desde el 10 de Diciembre de 1986 al nombramiento de Rector de la Universidad de Talca, que en calidad de interino sirve D. Jorge Ossandón Gaete, según Decreto N° 1.029 del presente año.
+2°.- Desígnase, a contar desde el 10 de Diciembre de 1986, a D. Guillermo Monsalve Mercadal Licenciado en Ciencias Jurídicas y Sociales, como Rector de la Universidad de Talca, cargo vacante según lo dispuesto en el párrafo 1° del presente decreto.
