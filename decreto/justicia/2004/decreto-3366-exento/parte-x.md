@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Casa del Pueblo", que podrá usar también el nombre "O.N.G. Casa del Pueblo", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 2.088, con fecha 16 de junio de 2004, y la escritura pública de fecha 23 de julio de 2004, ambos otorgados en la Notaría Pública de Talca, de don Héctor Manuel Ferrada Escobar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
