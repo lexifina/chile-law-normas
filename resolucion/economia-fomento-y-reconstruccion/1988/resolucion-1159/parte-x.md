@@ -1,4 +1,0 @@
-Por Resolución No. 1.159, de 28 de Octubre de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña Jacqueline Chauvaud Corbeaux, R.U.T. No. 4.381.903-8, domiciliada en San Crescente No. 113, Las Condes, Santiago, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Trucha arco iris, en un sector situado en Hijuela Poniente, ex Fundo Las Vegas de Peñaflor, Comuna de Peñaflor, Región Metropolitana. Las coordenadas UTM son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1.053 a y b:
-6.281. 250 N 326.200 E
-Los alevines del recurso Trucha arco iris deberán provenir de centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
