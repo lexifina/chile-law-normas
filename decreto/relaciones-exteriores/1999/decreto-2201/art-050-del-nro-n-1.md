@@ -1,2 +1,0 @@
-Artículo 50º.- Los postulantes que resulten aprobados en el examen de admisión a la Academia Diplomática ingresarán a la Planta del Servicio Exterior en la 7ª Categoría Exterior, Terceros Secretarios de Segunda Clase.
-El Presidente de la República por decreto supremo fundado, podrá eximir del requisito exigido en el artículo 12º la letra a) del decreto con fuerza de ley Nº33 de 1979 del Ministerio de Relaciones Exteriores.

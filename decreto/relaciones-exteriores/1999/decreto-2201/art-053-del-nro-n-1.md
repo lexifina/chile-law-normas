@@ -1,1 +1,0 @@
-Artículo 53º.- Del mismo modo, serán alumnos aquellos funcionarios del Ministerio de Relaciones Exteriores que asistan a cursos o seminarios como requisito de ascenso y aquellos que sigan cursos u otras actividades de perfeccionamiento o especialización profesional.
