@@ -1,0 +1,2 @@
+Destínase en la XI Región los recursos para 123 subsidios habitacionales correspondientes a la segunda etapa de viviendas progresivas, en la modalidad de Programa Privado, de un monto m ximo de 35 Unidades de Fomento cada uno, para atender a postulación individual.
+Por razones de urgencia, la Contraloría General de la República se servir tomar razón de la presente resolución en el plazo de cinco días.
