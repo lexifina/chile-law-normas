@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Decreto Supremo Exento de Educación N° 80 de 1992, en el sentido que la carga horaria de la asignatura de Ciencias Naturales de los cursos de 5°, 6°, 7° y 8° años de enseñanza básica, es de tres (3) clases semanales, corrigiéndose en la misma forma los horarios totales para los cursos señalados.
