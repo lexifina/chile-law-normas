@@ -1,0 +1,4 @@
+1º.- Declárase Norma Oficial de la República de Chile la Norma Técnica confeccionada por el Instituto Nacional de Normalización, que se indica a continuación:
+NCH 999 Of. 78 Andamios de madera de doble pie derecho - Requisitos.
+2º.- Con el presente decreto se anula y reemplaza la norma NCH 348 Of. 53, declarada Oficial de la República de Chile por decreto Nº 2.017, de Ministerio de Obras Públicas, de fecha 10 de Noviembre de 1953.
+3º.- La norma aprobada en el artículo 1º precedente deberá ser publicada íntegramente en la revista u órgano de difusión del Instituto Nacional de Normalización, el que deberá enviar tres ejemplares de esta norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República, y, además, proporcionará gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que trata.
