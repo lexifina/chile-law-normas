@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- E. FREI M.- Hugo Trivelli F.- Andrés Zaldívar L.- Carlos Figueroa S.- Gabriel Valdés S.- Patricio Rojas S.- Máximo Pacheco G.- Gustavo Lagos M.- Sergio Ossa P.- Eugenio Celedón S.- Víctor González M.- Eduardo León V.- Alejandro Hales J.- Ramón Valdivieso D.- Andrés Donoso L.- Raúl Troncoso C.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Para su conocimiento.- Saluda atentamente a Ud.- Felipe Amunátegui Stewart, Subsecretario de Agricultura.
