@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica a la entidad denominada "Corporación Nacional Universitaria de Deportes", concedida por decreto supremo de Justicia N° 424, de 6 de Abril de 1977 , y con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes de la entidad disuelta pasarán, en conformidad a lo establecido en el artículo 19 de sus estatutos, al Consejo de Rectores de las Universidades Chilenas, creado por Ley N° 11.575, de 1954.
+3.- La entrega de los bienes a la entidad que se señala en el párrafo anterior se hará por el Intendente de la Región Metropolitana, bajo inventario valorado, que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario y del acta de entrega al Ministerio de Justicia.
