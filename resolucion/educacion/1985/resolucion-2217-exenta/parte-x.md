@@ -1,0 +1,4 @@
+Por resolución exenta No. 2.217 de fecha 08 de Agosto de 1985 del Subsecretario de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica Instituto Politécnico Diego Portales Limitada, en sus sedes Central de Concepción, No. 1 de Santiago, No. 2 de Viña del Mar y No. 3 de Chillán a contar del año 1985, de la carrera y título técnico que se indica:
+Carrera: Asistente del Educador Diferencial c/m Deficiencia Mental y/o Trastornos específicos de Aprendizaje.
+Título: Asistente Técnico del Educador Diferencial c/m en Deficiencia Mental y/o Trastornos específicas de Aprendizaje.
+Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por resolución exenta de Educación No. 733 de 1983 para el centro mencionado.-
