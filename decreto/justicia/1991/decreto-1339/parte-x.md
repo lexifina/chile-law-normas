@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Emigdio Caviglia Bruzzone', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de 29 de abril y 08 de octubre de 1991, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
