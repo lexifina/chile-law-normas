@@ -1,0 +1,3 @@
+ESTABLECE DOBLE SENTIDO DE TRANSITO, EN CALLES QUE INDICA
+Secc. 1ª Núm. 1.826.- Las Condes, 14 de mayo de 2004.- Vistos y teniendo presente: La construcción del paseo Apoquindo entre San Pascual y Cruz del Sur, la necesidad de mejorar la accesibilidad a los residentes de Evaristo Lillo entre Apoquindo y Del Inca y Félix de Amesti, entre Nevería y Del Inca; Inf. Trans. Nº 5/148 y 5/149 de fecha 6 de mayo del 2004 de la Dirección de Tránsito; lo dispuesto en el decreto Nº 3228 de fecha 07.12.2000, lo dispuesto en decreto Nº 3257 de fecha 15.12.2000, lo dispuesto en el D.F.L. Nº 1/19.704 de fecha 27 de diciembre de 2001 del Ministerio del Interior que fija el texto refundido de la ley Nº 18.695 de la Ley Orgánica Constitucional de Municipalidades,
+Decreto:
