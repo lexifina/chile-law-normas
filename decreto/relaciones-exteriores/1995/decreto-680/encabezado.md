@@ -1,0 +1,7 @@
+PROMULGA EL ACUERDO REGIONAL DE COOPERACION CIENTIFICA Y TECNOLOGICA (CONVENIO MARCO) ENTRE LOS PAISES MIEMBROS DE LA ASOCIACION LATINOAMERICANA DE INTEGRACION (ALADI)
+Núm. 680.- Santiago, 1 de Junio de 1995.- Vistos: Los artículos 32, N° 17, y 50, N° 1), inciso segundo, de la Constitución Política de la República, y el Tratado de Montevideo de 1980, que creó la Asociación Latinoamericana de Integración, publicado en el Diario Oficial de 24 de Agosto de 1981 .
+Considerando:
+Que con fecha 19 de octubre de 1993 se suscribió el Acuerdo Regional de Cooperación Científica y Tecnológica (Convenio Marco) entre los Gobiernos de la República de Chile, de la República Argentina, de la República de Bolivia, de la República Federativa del Brasil, de la República de Colombia, de la República del Ecuador, de los Estados Unidos Mexicanos, de la República del Paraguay, de la República del Perú, de la República Oriental del Uruguay y de la República de Venezuela.
+Que dicho Acuerdo fue adoptado en base a lo dispuesto en el artículo 14 del Tratado de Montevideo de 1980, que creó la Asociación Latinoamericana de Integración (Aladi).
+Que mediante el Protocolo suscrito el 10 de febrero de 1995 por los Países Miembros de la Asociación Latinoamericana de Integración y por la República de Cuba se formalizó la Adhesión de dicho país al aludido Acuerdo Regional de Cooperación Científica y Tecnológica, según lo previsto en su artículo 12.
+Decreto:
