@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Por el término de un año se autoriza al Presidente de la República para que por medio de propuestas públicadas i en conformidad a los planos que aprobará al efecto, contrate la construccion de desagües i la provision de agua potable para la ciudad de Concepcion.
