@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional VIII Región del Bío Bío, publíquese en el Diario Oficial de la República y transcríbase a los diferentes departamentos municipales.- José Campos Orellana, Alcalde.- Francol Pedreros Guenante, Secretario Municipal.
