@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el decreto supremo de Justicia Nº 39, de 11 de enero de 2001, sin publicar, que concedió personalidad jurídica a la entidad denominada ''Worlwide Technical College''.
+2.- Concédese personalidad jurídica a la entidad denominada ''Worldwide Technical College'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de febrero, 3 de octubre y 17 de noviembre de 2000 y 9 de febrero de 2001, otorgadas en las Notarías Públicas de Viña del Mar, de doña Eliana Gabriela Gervasio Zamudio, las tres primeras y de don Raúl Tavolari Vásquez, la última.
