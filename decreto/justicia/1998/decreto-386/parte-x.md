@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Hogar Familia del Sagrado Corazón de Jesús'', la que podrá usar también la sigla ''Sacoje'' con domicilio en la provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 28 de julio y 30 de diciembre de 1997 y 29 de enero y 24 de marzo de 1998, otorgadas en la Notaría Pública de Los Angeles, de don Raúl Hernán Morales Adriasola.
