@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXIII Feria Internacional Agrícola, Industrial, Minera y Artesanal de Los Andes, en la Región de Valparaíso, organizada por la Asociación Gremial de Agricultores San Esteban, que se realizará desde el 26 de Marzo al 6 de abril de 1997, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecida en la Ley Nº 11.534.
