@@ -7,6 +7,7 @@ Del Presidente de la Junta Directiva
 Del Secretario de la Junta Directiva
 De los Comités
 @@@
+Del Rector
 Del Contralor
 Del Vice-Rector Académico
 Del Vice-Rector de Administración y Finanzas y del Director de Asuntos Estudiantiles
