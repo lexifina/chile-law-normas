@@ -1,0 +1,1 @@
+Confiérese el patrocinio oficial del Gobierno a la Tercera Feria Exposición del Cuero y del Calzado, organizada por la Asociación Gremial de Artesanos Pequeños y Medianos Industriales del Calzado, APICAL, que se realizará en el Centro de Exposiciones del Crown Plaza Hotel de la ciudad de Santiago entre los días 02 y 06 de Octubre de 1990, ambas fechas inclusive.
