@@ -1,0 +1,1 @@
+Artículo 16º.- La deuda total mensual máxima que el afiliado tenga con el Servicio de Bienestar, no podrá exceder del 15% mensual de la renta imponible para pensiones o de su pensión, según corresponda. No se considerarán deuda con el Servicio los descuentos por concepto de Jardín Infantil.
