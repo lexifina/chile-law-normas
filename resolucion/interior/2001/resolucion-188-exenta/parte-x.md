@@ -1,0 +1,3 @@
+1.- Autorízase a la Agrupación de Padres y Amigos por la Integración del Trisómico, A.P.A.I.T. 21, para realizar una colecta el día 21 de agosto de 2001, en las comunas de Concepción y Talcahuano, a fin de reunir fondos para la mantención del centro de atención dirigido a los menores con Síndrome de Down de la Región.
+2.- Las erogaciones deberán ser solicitadas y recibidas en alcancías numeradas por personas debidamente acreditadas.
+3.- La apertura de las alcancías se hará en una sola oportunidad en un acto presidido por la Sra. Gobernadora Provincial de Concepción, o por la persona que ella designe en su representación.
