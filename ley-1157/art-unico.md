@@ -1,0 +1,1 @@
+Artículo único.- El Congreso Nacional aprueba las convenciones i reglamentos acordados en el Congreso de la Union Postal Universal celebrado en Washington en el año 1897, i suscritos en representacion de Chile por don Ramon L. Irarrázabal, delegado especial a aquel Congreso.
