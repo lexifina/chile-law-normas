@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jorge Correa Sutil, Ministro del Interior (S).- María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- Francisco Huenchumilla Jaramillo, Ministro Secretario General de la Presidencia.- Andrés Palma Irarrázaval, Ministro de Planificación y Cooperación.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted, Adriana Delpiano Puelma, Subsecretaria de Desarrollo Regional y Administrativo.

@@ -1,0 +1,3 @@
+Artículo único.- Declárase, aclarando el decreto supremo Nº 368, de 2002, del Ministerio del Interior, que creó la Comisión Asesora Presidencial para la Promoción y Fortalecimiento de la Cooperación Internacional en Regiones:
+a) Que las funciones calificadas por el artículo 4º como ad honorem son exclusivamente las que corresponden a la integración como miembros de la Comisión Asesora Presidencial.
+b) Que, en consecuencia, tal calificación de ad honorem no se ha conferido a las funciones que el artículo 5º del mismo decreto encomienda al Director Ejecutivo y que, por lo tanto, éstas han podido desempeñarse a título oneroso, cuando así lo disponga la autoridad administrativa competente.
