@@ -1,0 +1,5 @@
+1.- Modifícase la concesión de servicio intermedio de telecomunicaciones otorgada a la empresa Transam Comunicaciones S.A., RUT Nº96.652.650-5, con domicilio en calle Santo Domingo Nº1894, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2.- En el punto 2.1 del decreto supremo Nº562 de 1998, de este Ministerio, elimínese el término "fijo".
+3.- En el punto 4, sustitúyanse los plazos del proyecto por los siguientes: 14 meses para el inicio de obras, 22 meses para el término de obras, y 24 meses para el inicio de servicios. Estos plazos se contarán a partir de la publicación del presente decreto en el Diario Oficial.
+4.- La publicación del presente decreto de modificación deberá efectuarse en el Diario Oficial, dentro del plazo de 30 días hábiles, contados desde la notificación del mismo a la concesionaria.
+5.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
