@@ -1,1 +1,0 @@
-Por resolución Nº 565, de 12 de abril de 1999, de esta Subsecretaría, déjase sin efecto la resolución Nº 963, de 1996, de esta Subsecretaría, que autorizó a CHRISTIAN LEONARDO LEIVA GALLARDO, para instalar y operar el centro de cultivo ubicado en Bahía Huelmo, comuna de Puerto Montt, X Región.
