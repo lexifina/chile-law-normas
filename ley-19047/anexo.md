@@ -1,0 +1,5 @@
+TRIBUNAL CONSTITUCIONAL PROYECTO QUE MODIFICA DIVERSOS TEXTOS LEGALES CON EL FIN DE GARANTIZAR EN MEJOR FORMA LOS DERECHOS DE LA PERSONA
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad de los artículos 2°, N°s. 1, 2, 3, 4, 5 y 6; 3°, N° 5; 7° y 1° transitorio, y que por sentencia de 30 de enero de 1991 declaró:
+1°.- Que las disposiciones contenidas en el artículo 2°, N°s. 1, 2, 3, 4, 5 y 6; artículo 3°, N° 5; artículo 7°, e incisos tercero, cuarto, séptimo, octavo y décimo del artículo 1° transitorio del proyecto remitido, son constitucionales, y
+2°.- Que no corresponde a este Tribunal pronunciarse sobre las disposiciones contenidas en los incisos primero, segundo, quinto, sexto, noveno y undécimo del artículo 1° transitorio del proyecto de ley remitido, por versar sobre materias que no son propias de ley orgánica constitucional, sino de ley común.
+Santiago, enero 30 de 1991.- Rafael Larraín Cruz, Secretario.
