@@ -1,0 +1,1 @@
+1. Incorpórase a las Notas Explicativas del Arancel Aduanero la actualización Nº 17, del mes de febrero de 1995, emitidas por la Organización Mundial de Aduanas, conforme a la traducción efectuada por la Autoridad Aduanera de España.
