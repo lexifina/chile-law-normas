@@ -1,0 +1,1 @@
+Artículo cuarto: Autorízase al Ministro de la Vivienda y Urbanismo para que por sí mismo, o a través de la Corporación de la Vivienda, proporcione los fondos para dar término a las obras señaladas. El gasto correspondiente se imputará al Item 18-01-01-055-002 del Presupuesto de Capital del Ministerio de la Vivienda y Urbanismo.
