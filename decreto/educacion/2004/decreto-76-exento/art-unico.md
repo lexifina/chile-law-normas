@@ -1,0 +1,1 @@
+Artículo único: Desafecta de la calidad de Monumento Histórico los portalones de la nave peruana "La Unión", que se encuentran inventariados en el Museo Histórico Nacional, según Nº 553 la pieza izquierda y Nº 557 la pieza derecha.
