@@ -1,0 +1,4 @@
+EXTRACTOS DE RESOLUCIONES Nºs. 6.171, 6.172, 6.173 Y 6.174 EXENTAS, DE 1997
+A) El SII, de acuerdo a las facultades contenidas en el Código Tributario y Ley Orgánica, textos legales contenidos en el artículo 1º del D.L.
+Nº 830, de 1974 y D.F.L. Nº 7, de 1980, del Ministerio de Hacienda, ha dictado las Resoluciones Exs. Nºs. 6.171, 6.172, 6.173 y 6.174, de fecha 9 de diciembre de 1997, mediante las cuales, por una parte, ha introducido algunas modificaciones a las Resoluciones que contienen las Declaraciones Juradas al Servicio y Modelos de Certificados a entregar a los contribuyentes, y por otra, establece nuevas Declaraciones Juradas a presentar al Servicio y nuevos Modelos de Certificados a emitir a las personas beneficiarias de ciertas rentas y créditos.
+Dichas Resoluciones dicen relación con las siguientes materias:
