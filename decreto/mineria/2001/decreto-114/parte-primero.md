@@ -1,0 +1,3 @@
+Artículo primero: Establécese en forma especial el siguiente orden de subrogación, en caso de ausencia o impedimento de la Secretaria Ejecutiva de la Comisión Nacional de Energía, señora Vivianne Blanlot Soza:
+1.- Al profesional nivel I planta de la Comisión Nacional de Energía, don José Antonio Ruiz Fernández, RUT 6.575.059-7, ingeniero comercial, cuyo nombramiento consta en resolución Nº 21 de 11 de marzo de 1994.
+2.- Al profesional nivel II planta de la Comisión Nacional de Energía, don Rodrigo Iglesias Acuña, RUT 8.510.167-6, ingeniero civil, cuyo nombramiento consta en resolución Nº 16 de 18 de abril de 1995.
