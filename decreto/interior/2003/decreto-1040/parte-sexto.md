@@ -1,0 +1,1 @@
+Artículo Sexto: La Comisión deberá elaborar un informe lo más completo posible de las personas que sufrieron privación de libertad y torturas por razones políticas, reuniendo los antecedentes aportados por los interesados que permitan acreditar de manera fehaciente dichas circunstancias.
