@@ -6,6 +6,8 @@ Período de suspensión: 24 de junio del 2000.
 Oferta Nº1
 Programa de Vivienda Básica
 Modalidad : Serviu
+Podrán participar los
+Chile Barrio
 Postulación : Individual y colectiva
 Valor de la vivienda : 270 U.F.
 Monto Subsidio Habitacional : 140 U.F.
