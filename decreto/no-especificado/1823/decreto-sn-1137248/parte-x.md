@@ -1,0 +1,1 @@
+Desde hoi en adelante ni los gobernadores Intendentes de las provincias, ni los jefes políticos de las delegaciones remitirán individuo alguno para el servicio de la marina que no tenga la robustez necesaria y sea menor de cuarenta años. Insértese en el Boletin.
