@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el artículo único del Decreto Supremo No. 1.931, de 19 de Diciembre de 1989, de Interior, en el sentido de dejar establecido que el nombre de la beneficiaria es Margarita Aurelia Avendaño Baltra.
