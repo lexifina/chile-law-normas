@@ -1,0 +1,1 @@
+Sustitúyese, en el artículo transitorio del decreto supremo Nº 859, de 1974, de Hacienda, agregado por el decreto Nº 61, de este Ministerio, de 1977, la fecha "31 de Diciembre de 1977" por "31 de Diciembre de 1978".
