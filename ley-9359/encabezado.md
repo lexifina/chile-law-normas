@@ -1,0 +1,3 @@
+FIJA SUMA QUE LA CORPORACION DE RECONSTRUCCION DESTINARA AL ADELANTO DE NINHUE EN HOMENAJE A LA MEMORIA DE DON ARTURO PRAT
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
