@@ -1,0 +1,3 @@
+POSTERGA PERMISOS DE CONSTRUCCIONES PARA EDIFICACIONES QUE INDICA, EN ZONAS QUE SEÑALA
+Núm. 1.081.- Valparaíso, 26 de Noviembre de 2003.- Vistos: El acuerdo Nº 4 del Concejo Municipal de Valparaíso adoptado en su Cuarta Sesión Extraordinaria celebrada el 30 de julio de 2003; el ordinario Nº 20-1308/1882 de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso de 13 de noviembre de 2003; el artículo 117 de la Ley General de Urbanismo y Construcciones; la ley Nº 18.695; la resolución Nº 55 de 31 de enero de 1992 de la Contraloría General de la República; el decreto alcaldicio Nº 1.313 de 6 de diciembre de 2000 y en mi calidad de Alcalde de Valparaíso,
+D e c r e t o:
