@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- CARLOS FIGUEROA SERRANO, Vicepresidente de la República.- Marcelo Schilling Rodríguez, Ministro del Interior Subrogante.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores Subrogante.- Genaro Arriagada Herrera, Ministro de Defensa Nacional Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Francisco Javier Pinto Larenas, Subsecretario del Interior Subrogante.
