@@ -1,0 +1,1 @@
+Art. Seis: Para todos los efectos que se deriven de la aplicación de las presentes normas, la cuantía de los convenios, de los contratos o de las adquisiciones deberá determinarse considerando el gasto total que involucre el convenio, contrato o acto respectivo, teniendo presente su plazo total de duración en aquellos contratos de tracto sucesivo.
