@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Ex-Trabajadores de Codelco- Chile, Oficina Central", que podrá usar también la sigla "Asetco", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de mayo y 1 de octubre de 2001, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
