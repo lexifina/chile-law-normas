@@ -1,0 +1,7 @@
+1.- Fíjanse Areas Apropiadas para el ejercicio de la Acuicultura (A.A.A.), en la II Región de Antofagasta, los espacios marítimos comprendidos entre las latitudes 21° 25'34" Sur y 26°03'30" Sur y circunscritas por las coordenadas geográficas, que se indican en las cartas náuticas editadas por el Servicio Hidrográfico y Oceanográfico de la Armada (Shoa), que a continuación se señalan:
+_____________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 35.600 DEL DIA SABADO |
+| 14 DE DICIEMBRE DE 1996, PAGINAS 4 Y 5 |
+|_____________________________________________________|
+2.- Se entenderán, asimismo, que están operando en áreas apropiadas para el ejercicio de la acuicultura, de conformidad a lo establecido en el artículo 5° transitorio de la Ley N° 18.892, General de Pesca y Acuicultura, los titulares de Concesiones Marítimas que a la fecha de su entrada en vigencia, se encontraban debidamente autorizados para desarrollar actividades de acuicultura y que hicieron uso de la opción que la referida norma legal establece.
+3.- Del mismo modo, se entenderán operando en áreas apropiadas para el ejercicio de la acuicultura, aquellas concesiones que se encontraban en tramitación a la fecha de publicación de la Ley N° 19.079, y contaban con Resolución vigente de la Subsecretaría de Pesca para desarrollar actividades de acuicultura, solicitud en trámite y con permiso de ocupación anticipada otorgado por la Autoridad Marítima.
