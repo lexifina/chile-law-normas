@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación José Venturelli'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de abril de 1997, 5 de octubre de 1998, 25 de enero de 1999, todas otorgadas en la Notaría Pública de Santiago de don Enrique Tornero Figueroa.
