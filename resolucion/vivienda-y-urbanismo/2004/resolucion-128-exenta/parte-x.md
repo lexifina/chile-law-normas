@@ -10,7 +10,7 @@ Ahorro Mínimo Postulación 10 UF.
 Fecha Acreditación Ahorro 29 de febrero del 2004
 Características de Vivienda Tipo B, 35,39 M2
 Localización San Fernando
-Disponibilidad 154 Viviendas
+Disponibilidad 132 Viviendas
 Obras de Equipamiento Plaza y Area
 Recreacional
 Deportiva y Sala
@@ -21,7 +21,7 @@ Ahorro Mínimo Postulación 10 UF.
 Fecha Acreditación Ahorro 29 de febrero del 2004
 Características de Vivienda Tipo A, 29,62 M2
 Localización Doñihue
-Disponibilidad 58 Viviendas
+Disponibilidad 39 Viviendas
 Obras de Equipamiento Plaza y Area
 Recreacional
 Deportiva
