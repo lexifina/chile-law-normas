@@ -1,9 +1,12 @@
-Artículo 7°.- La dirección y administración del Departamento corresponderá a un Consejo Administrativo integrado de acuerdo al D.L. 1438 de 1976, por los siguientes miembros:
-a) Un Ministro de la Corte Suprema, designado por ésta, que lo presidirá;
-b) Un Ministro de la Corte de Apelaciones de Santiago, que ella designará;
-c) El Juez Letrado de Mayor Cuantía más antiguo que ejerza sus funciones en la misma ciudad;
-d) El Juez más antiguo, en Santiago, de la Judicatura del Trabajo;
-e) Dos de entre los Notarios, Receptores o Procuradores del Número más antiguos en Santiago, que serán designados por la Corte de Apelaciones de Santiago;
-f) Los dos empleados más antiguos, en Santiago, del Escalafón del Personal de Secretaría del Poder Judicial;
-g) Un empleado del Escalafón del Trabajo que sea más antiguo en Santiago, y
-h) El empleado de Notaría, de receptor o procurador del número que elija la Corte de Apelaciones de Santiago.
+Artículo 7°.- La dirección y administración del Departamento corresponderá a un Consejo Administrativo integrado de acuerdo al D.S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social, y estará constituido por seis miembros titulares, tres por la entidad empleadora y tres representantes de los afiliados. Por cada uno de los miembros titulares habrá uno suplente.
+Los integrantes del Consejo Administrativo serán los siguientes:
+a) Un ministro de la Corte Suprema, designado por el Pleno de la Excma. Corte Suprema, que lo presidirá y actuará como Presidente del Departamento de Bienestar del Poder Judicial. Un Ministro de la Corte Suprema designado por el Pleno de la Excma. Corte Suprema, en calidad de suplente.
+b) Un Ministro de la Corte de Apelaciones de Santiago, designado por el Pleno de la Corte de Apelaciones de Santiago. El suplente será designado de igual forma.
+c) El Subdirector de la Corporación Administrativa del Poder Judicial. Como suplente del Subdirector se designa al Jefe del Departamento de Recursos Humanos de dicha Corporación.
+lo dispuesto en el inciso tercero del artículo Nº 18 del Reglamento General.
+De acuerdo al artículo Nº 30 del D.S. Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social, el Jefe del Departamento de Bienestar será el secretario del Consejo Administrativo."
+Para ser elegido representante de los afiliados se requiere, además de los requisitos indicados en el artículo Nº 20 de Reglamento General:
+1. Ser afiliado al Departamento de Bienestar con una antigüedad no inferior a dos años, y
+2. Residir en la Región Metropolitana.
+Cada afiliado votará por una sola persona y se elegirán como representantes, los afiliados que obtengan las más altas mayorías. Se entenderán elegidos suplentes los afiliados que tengan las siguientes mayorías. Los suplentes reemplazarán a los titulares de acuerdo al orden de las votaciones obtenidas por ellos.
+Los representantes titulares y suplentes de los afiliados en Consejo Administrativo durarán dos años en sus funciones y no podrán ser reelectos.
