@@ -1,0 +1,1 @@
+1. Establécese el siguiente "Reglamento para el Otorgamiento de la Asignación de Traslado de Menaje de Casa y Efectos Personales", a que alude el artículo 46 del DFL 33 de 2 de enero de 1979, sobre Estatuto del Personal del Ministerio de Relaciones Exteriores, la cual no está sujeta a rendición de cuenta:
