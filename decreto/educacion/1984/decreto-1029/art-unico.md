@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar del 0l de Diciembre de 1984, la renuncia voluntaria presentada por don Fernando Campos Harriet, al cargo de Director de la Junta Directiva de la Universidad de Santiago de Chile como representante del Presidente de la República.
