@@ -1,0 +1,2 @@
+Por resolución N° 38, de 23 de Enero de 1985 de la Subsecretaria de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Pedro Vega Aguirre, R.U.T.
+6.706.416-K, domiciliado en Antofagasta, calle Dagoberto Godoy 7029, Los Pinares, para operar la embarcación denominada "Elizabeth", en el litoral comprendido entre la Ia y la IIa Región, en labores extractivas de los siguientes recursos: jurel, sardina española, caballa y anchoa.
