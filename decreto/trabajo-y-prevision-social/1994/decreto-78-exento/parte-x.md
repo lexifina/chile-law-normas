@@ -1,0 +1,11 @@
+1.- Autorízase al vehículo del Instituto de Normalización Previsional, que más adelante se singulariza, para circular los días sábados, domingos y festivos, en atención a las funciones que desarrolla, tanto de difusión e información, como Oficina Móvil, como los dirigidos en beneficio de los usuarios más necesitados de la citada Institución:
+- Vehículo ____________________ Furgón
+- Marca _______________________ Renault
+- Modelo ______________________ Furgón Trafic TA-1C
+- Año _________________________ 1994
+- Motor _______________________ 5540070
+- Serie _______________________ 2749
+- Color _______________________ Blanco
+- Inscripción R.N.V.M _________ LH-9110-1
+- Placa Unica _________________ LH-9110-1
+- Rol Estatal D.A.E. N°. ______ LH-9110-1
