@@ -1,0 +1,1 @@
+Artículo décimo: En el caso que la recalada se efectúe en puerto extranjero, el armador deberá informar por escrito al Departamento de Fiscalización del Servicio, con 15 días de anticipación a objeto de coordinar la aplicación de los procedimientos adoptados en las resoluciones Nº 507 de 2001 y Nº 738 de 2003, establecidos para estos casos.
