@@ -1,0 +1,6 @@
+CANCELA INSCRIPCION EN EL REGISTRO NACIONAL A LOS ORGANISMOS TECNICOS DE CAPACITACION QUE SE INDICAN
+Núm. 5.572 exenta.- Santiago, 14 de mayo de 2002.- Considerando:
+1.- Que de conformidad con lo dispuesto en el inciso primero del artículo 12 de la ley Nº 19.518, sobre Estatuto de Capacitación y Empleo, las acciones de capacitación se realizarán directamente por las empresas o a través de los organismos técnicos de capacitación, universidades, institutos profesionales y centros de formación técnica, registrados para este efecto en el Servicio Nacional, en conformidad a los artículos 19 y 21 del mismo cuerpo legal.
+2.- Lo dispuesto en la letra e) del artículo 77 de la ley antes citada, que faculta a este Servicio Nacional para cancelar la inscripción en el Registro Nacional de Organismos Técnicos de Capacitación, cuando dichas entidades dejaren de prestar servicios al sistema por más de tres años.
+Visto: La resolución exenta Nº 7.654 de fecha 15 de septiembre de 1998, de este Servicio Nacional, que delega facultades en el suscrito y la resolución Nº 520, de 1996, de la Contraloría General de la República, que establece normas sobre exención del trámite de toma de razón,
+R e s u e l v o:
