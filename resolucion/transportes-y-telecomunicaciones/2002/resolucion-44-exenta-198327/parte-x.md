@@ -1,0 +1,1 @@
+Autorízase la inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros, de minibuses, para prestar servicios rurales en localidades de la provincia de Iquique, exceptuadas Pozo Almonte, Pica y Colchane.
