@@ -1,0 +1,3 @@
+CREA UN ÍTEM EXTRAORDINARIO, DESTINADO A SUBVENCIONAR DIVERSAS JUNTAS DE BENEFICENCIA.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
