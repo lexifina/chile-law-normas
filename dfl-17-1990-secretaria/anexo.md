@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica División de Toma de Razón y Registro Cursa con alcance DFL. N° 17, de 1990, del Ministerio Secretaría General de Gobierno
+N° 11.363.- Santiago, 16 de Abril de 1990.
+Mediante el decreto con fuerza de ley del epígrafe, documento que ha sido dictado por el Presidente de la República en virtud de la facultad que le otorga el artículo 1° transitorio de la Ley N° 18.834, se adecuan la planta y escalafones del Ministerio Secretaría General de Gobierno a las plantas establecidas en el artículo 5° permanente de la Ley citada.
+Esta Contraloría General ha tomado razón de dicho cuerpo legal, pero cumple con hacer presente que los tres cargos de Jefe de División y los doce de Secretarios Regionales Ministeriales forman parte de la planta de Directivos, expresión que se ha omitido en el documento adjunto.
+Por otra parte, es necesario expresar que las plantas de Profesionales, de Administrativos y de Auxiliares deben entenderse complementadas, respectivamente, con un empleo del grado 12°, uno del grado 22° y uno del grado 21°, de acuerdo con las creaciones de cargos y traslados de personal dispuestos por el DFL. N° 50, de 1989, del Ministerio del Trabajo y Previsión Social, publicado en el Diario Oficial de 23 de marzo del presente año.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro Secretario General de Gobierno Presente
