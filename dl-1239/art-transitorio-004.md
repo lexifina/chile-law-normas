@@ -1,1 +1,0 @@
-Artículo 4° transitorio.- Las disposiciones del presente decreto ley y los convenios a que se refiere el Art. 1° deberán adaptarse en el futuro a los Acuerdos Internacionales que lleguen a ser obligatorios en Chile en materia automotriz.
