@@ -1,0 +1,1 @@
+1. Otórgase un nuevo plazo, hasta el 22 de Octubre de 1986, para que la Compañía de Teléfonos de Chile S.A., inicie los servicios con las instalaciones autorizadas en los artículos 2° y 3° del decreto supremo de Transportes y Telecomunicaciones N° 95 del 30 de Julio de 1984.
