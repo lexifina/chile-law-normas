@@ -1,0 +1,1 @@
+2.- Anótese, comuníquese y publíquese en el Diario Oficial, dése copia al Servicio de Impuestos Internos VII Región del Maule y archívese.- Jaime Enrique Muñoz González, Alcalde.- Nora Belén Fell Orellana, Secretario Municipal (S).
