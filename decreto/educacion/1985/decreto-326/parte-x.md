@@ -1,0 +1,1 @@
+Por decreto N° 326, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica F-202, de Panguipulli, aprobado por decreto N° 2.100, de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
