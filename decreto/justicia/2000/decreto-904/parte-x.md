@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Privada de Desarrollo de San Carlos'', que podrá usar también el nombre ''Cordesan'', con domicilio en la Provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de julio de 1999 y 29 de mayo de 2000, ambas otorgadas en la Notaría Pública de San Carlos, de doña Blanca Cristina Aqueveque Castro.
