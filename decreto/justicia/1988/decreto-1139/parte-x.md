@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Congregación Evangélica de Cristo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de mayo de 1987 y 04 de mayo y 02 de agosto de 1988, otorgadas ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto, la primera y don Mario Baros González, las dos últimas, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
