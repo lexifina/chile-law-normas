@@ -1,0 +1,1 @@
+Créase una nueva Notaría en Santiago, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil con asiento en esa comuna, asignándosele el número quincuagésimo primero.
