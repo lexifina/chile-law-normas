@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES MINERAS EN LAS COVADERAS QUE SEÑALA
+Santiago, 04 de Julio de 1989.- Hoy se decretó lo que sigue:
+Núm. 53.- Visto: La solicitud presentada por don Luis Reinaldo Avila Quiroga, en representación de la Sociedad Guano Rojo S.A., para que se le permita ejecutar labores mineras en las covaderas cubiertas por las pertenencias mineras denominadas Pozo Tollo 1 al 3, Barranco 1 al 10 y Punta de Lobos 1 al 12, ubicadas en la Comuna de Iquique, Provincia de Iquique, I Región; lo informado por el Ministerio de Agricultura mediante oficio No. 301 de 16 de Junio de 1989, lo dispuesto en el No. 6 del Artículo 17 del Código de Minería y en el artículo 6° del Reglamento del mismo Código, en la letra e) del artículo 3° del Decreto con Fuerza de Ley No. RRA. No. 25 de 1963, modificado por el Decreto Ley No. 3.557 y la facultad que me concede el No. 8° del Artículo 32 de la Constitución Política de la República,
+Decreto:
