@@ -1,0 +1,1 @@
+Por resolución Nº 552, de 30 de Marzo de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95101032 presentada por RUBEN HAROLDO VERA DIAZ, para instalar y operar un centro de cultivo ubicado en la ribera norte del río Maullín, comuna de Maullín, provincia de Llanquihue, X Región.
