@@ -1,0 +1,6 @@
+# Ley S/N: Fundacion de poblaciones en el territorio de los indíjenas
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1045956&idVersion=1866-12-04>
+- Date: 1866-12-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de diciembre de 1866 (1866-12-04); publicada en el Diario Oficial el 4 de diciembre de 1866, promulgada el 4 de diciembre de 1866)
+- Text layer: html
+- Units: 11
