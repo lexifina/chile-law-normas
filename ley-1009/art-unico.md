@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al Cuerpo de Bomberos de Antofagasta el permiso requerido por el artículo 556 del Código Civil para poder conservar durante 30 años la propiedad del bien raiz que posee en dicha ciudad
