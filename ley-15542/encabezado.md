@@ -1,0 +1,4 @@
+LEY NUM. 15.542
+RECONOCE PARA TODOS LOS EFECTOS LEGALES LOS AÑOS SERVIDOS EN LA IMPRENTA UNIVERSO A DON CARLOS ALBERTO MARTINEZ MARTINEZ
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
