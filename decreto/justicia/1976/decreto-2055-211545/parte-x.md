@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Club Naval de Campo Río de los Ciervos", con domicilio en Punta Arenas, Décimosegunda Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 2 de Septiembre de 1975 y 7 de Julio de 1976, otorgadas ante los notarios públicos de Punta Arenas don Jorge Beytia Valenzuela y don René Bobadilla López, suplente del titular don Patricio Javier del Campo Ruiz, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por el presente decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, modificado por el decreto ley N° 911, de 1975.
