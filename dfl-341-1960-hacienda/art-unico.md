@@ -1,0 +1,1 @@
+Artículo único.- Aclárase que, el nombre del funcionario grado 11.o, Héctor Smith Vergara, del Servicio de Explotación de Puertos, suprimido en el artículo 2.o del decreto con fuerza de ley N.o 132 es Héctor Smith Vargas.
