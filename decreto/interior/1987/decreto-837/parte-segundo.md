@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos: 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "Los Almendros", Unidad Vecinal No. 11 (ex-12) de la Comuna de Maipú, aprobados por Decreto Supremo de Interior No. 157 de 1972, y publicados en el Diario Oficial No. 28.189 de 1972. Expediente 6022/72, Región Metropolitana.
+Inscríbase en los registros correspondientes.
