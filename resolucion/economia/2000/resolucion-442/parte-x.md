@@ -1,0 +1,1 @@
+Por resolución N°442, de 1 de marzo de 2000, de esta Subsecretaría, autorízase a TOMAS HUGO QUEZADA BERNAL, para ampliar las actividades pesqueras extractivas con la nave ''Tío Tomás'', con espinel, en el litoral de la V Región, por fuera del área de reserva artesanal, sobre el recurso hidrobiológico Reineta.
