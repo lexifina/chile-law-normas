@@ -1,0 +1,1 @@
+Artículo primero: Créase a contar de la fecha de vigencia de esta ley la Universidad de Bío-Bío, institución de Educación Superior del Estado, independiente, autónoma, con personalidad jurídica propia. Su representante legal, será el Rector.
