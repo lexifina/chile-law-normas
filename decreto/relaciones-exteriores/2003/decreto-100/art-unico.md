@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre las Repúblicas de Chile y de Argentina sobre el Control Integrado de Frontera "Sistema Cristo Redentor", por el cual se extiende su aplicación a todo el año 2003, suscrito el 15 de abril de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
