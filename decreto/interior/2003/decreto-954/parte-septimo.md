@@ -1,0 +1,1 @@
+Artículo séptimo: Para el adecuado cumplimiento de las tareas de coordinación que se le encomiendan, el Ministro del Interior contará con la colaboración de los Gobernadores Provinciales, en cuyo caso éstos efectuarán las coordinaciones con los servicios públicos que ejecuten acciones en materia de seguridad ciudadana en la respectiva provincia.

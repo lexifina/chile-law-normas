@@ -1,0 +1,1 @@
+Artículo primero: Desígnase como Ministro coordinador de las tareas que, en el ámbito de la seguridad ciudadana, correspondan a los Secretarios de Estado de las Carteras de Interior, Defensa, Hacienda, Planificación y Cooperación, Educación, Justicia, Salud y Vivienda y Urbanismo, al Ministro del Interior.
