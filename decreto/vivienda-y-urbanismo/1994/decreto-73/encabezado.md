@@ -1,0 +1,4 @@
+ESTABLECE ATENCION PREFERENTE EN SISTEMAS HABITACIONALES QUE SEÑALA Y DISPONE OTORGAMIENTO DE PRESTAMOS Y SUBVENCIONES EN FAVOR DE DAMNIFICADOS QUE INDICA
+Santiago, 15 de Abril de 1994.- Hoy se decretó lo siguiente:
+Núm. 73.- Visto: El D.S. N° 62 (V. y U.), de 1984; el D.S. N° 140 (V. y U.), de 1990; el D.S. N° 235 (V. y U.), de 1985; el D.S. N° 44 (V. y U.), de 1988; la ley N° 16.282, cuyo texto refundido fue fijado por D.S. N° 104, de Interior, de 1977, y sus modificaciones; el artículo 17 del decreto ley N° 539, de 1974; el decreto supremo N° 765, de Interior, de 1993, publicado en el Diario Oficial de 16 de Junio de 1993; el artículo 21 inciso cuarto de la ley N° 16.391 y las facultades que me confiere el artículo 32 número 8° de la Constitución Política de la República de Chile,
+Decreto:
