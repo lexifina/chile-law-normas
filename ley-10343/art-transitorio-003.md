@@ -1,0 +1,1 @@
+Artículo 3°. Los beneficios establecidos en el artículo 57 de la presente ley, se aplicarán también a los Jefes del Departamento de Identificación y Pasaportes, retirados, siempre que comprueben 25 o más años de servicios efectivos.
