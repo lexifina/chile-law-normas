@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica División de Toma de Razón y Registro Cursa con alcance DFL. N° 16, de 1982, del Ministerio de Hacienda
+N° 14.915.- Santiago, 12 de Mayo de 1982.
+Esta Contraloría General ha dado curso al decreto con fuerza de ley del epígrafe, que sustituye los escalafones que indica de la planta nacional de cargos del Ministerio de Vivienda y Urbanismo, sus Secretarías Ministeriales y los Servicios Regionales y Metropolitano de Vivienda y Urbanización y de la Subplanta del personal en comisión de servicios en la Junta Nacional de Jardines Infantiles, en el entendido de que el referido documento será publicado en el Diario Oficial antes de la fecha de vigencia que señalan sus artículos 1° y 2°, de acuerdo con lo que previene el artículo 34 del DL. 3.551, de 1980.
+Por otra parte, cumple con manifestar que el mayor gasto que represente la aplicación de este decreto con fuerza de ley debe financiarse con los recursos consultados en los subtítulos 18-01-00-21 y 18-10-00-21, según se trate del personal del Ministerio de Vivienda y Urbanismo o del personal de los Servicios Regionales y Metropolitano de Vivienda y Urbanización y no solamente con los del primero de los subtítulos mencionados, como señala su artículo 5°.
+Con los alcances que anteceden, esta Entidad Fiscalizadora ha tomado razón del documento del rubro.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz Contralor General.
+Al señor Ministro de Hacienda Presente
