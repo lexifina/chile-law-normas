@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Permítese la internacion, en tránsito, de lanas, crin i pieles al natural por los boquetes denominados Antuco, Lonquimai, Pucon i Nahuelhuapi, dependientes de la Aduana de Talcahuano los dos primeros, i de las de Valdivia i Melipulli, respectivamente, los dos últimos.
