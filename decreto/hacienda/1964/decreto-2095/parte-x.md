@@ -1,0 +1,1 @@
+Prorrógase, hasta el 27 de Junio de 1964, en todo el territorio nacional, el plazo para el pago de la primera cuota del recargo a beneficio fiscal que autoriza cobrar el artículo 31 transitorio de la ley número 15.575, fijado por decreto de Hacienda número 1.596, de 18 de Mayo del año en curso, publicado en el "Diario Oficial" de 4 de Junio del mismo año.
