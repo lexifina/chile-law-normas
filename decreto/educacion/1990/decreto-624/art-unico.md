@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar de la total tramitación del presente decreto, la renuncia voluntaria de don Raúl Mario Archibald Smith Fontana, al cargo de Rector de la Universidad de Santiago de Chile.
