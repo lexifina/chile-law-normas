@@ -1,0 +1,1 @@
+ARTICULO UNICO. Declárase de utilidad pública la estension de terreno que sea necesario espropiar para el camino que la Municipalidad de Pelarco ha proyectado abrir entre la estacion de Camarico i Las Casas de Cumpeo, en conformidad al plano levantado en Junio último por la Direccion de Obras Públicas.
