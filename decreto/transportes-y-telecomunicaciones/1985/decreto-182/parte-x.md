@@ -1,0 +1,1 @@
+1º Modifícase el artículo 4º, Sección IV, del Decreto Nº 15 del 24 de Marzo de 1983, del Ministerio de Transportes y Telecomunicaciones, subdividiéndose una porción de la banda 890-942 MHz, Fijo - Radiolocalización (58) 903-905 MHz Fijo - Móvil salvo móvil aeronáutico (58) 905-942 MHz Fijo - Radiolocalización (58)
