@@ -1,0 +1,3 @@
+PROHIBE EN LA REGION METROPOLITANA A CONTAR DE ESTA FECHA LA ELABORACION Y EXPENDIO DE ALIMENTOS" QUE INDICA
+Núm. 3.806.- Santiago, 22 de Abril de 1991.- Vistos: La amenaza de un brote epidémico de cólera en la Región Metropolitana; las facultades extraordinarias sanitarias que el Decreto Supremo No. 256, de 17 de abril de 1991, del Ministerio de Salud, publicado en el Diario Oficial de 20 de abril de 1991, que otorga al Servicio de Salud Metropolitano del Ambiente; y teniendo presente lo dispuesto en la Resolución No. 350/83 y Resolución No. 3717/91, ambas de este Servicio; el art. 36, Libro X, Títulos I, II y III del Código Sanitario; y las facultades que me concede el DL No. 2763/79; la Ley No. 18.122 y su Reglamento Orgánico, dicto lo siguiente:
+Resolución:
