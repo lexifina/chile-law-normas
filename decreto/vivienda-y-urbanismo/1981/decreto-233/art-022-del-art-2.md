@@ -1,0 +1,1 @@
+ARTICULO 22.- Los edificios destinados a estacionamientos u otros usos no especificados, se entenderán incluidos en el uso de Equipamiento, salvo cuando las normas de los respectivos subsectores determine explícitamente el tipo de equipamiento cuya localización se permite en ellos.
