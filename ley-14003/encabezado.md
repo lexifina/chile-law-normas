@@ -1,0 +1,3 @@
+DECLARA DE UTILIDAD PUBLICA Y AUTORIZA LA EXPROPIACION EN FAVOR DEL SERVICIO NACIONAL DE SALUD, DE LAS PROPIEDADES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
