@@ -1,0 +1,1 @@
+Artículo tercero.- Una copia íntegra y autorizada de la resolución 1372, de 28 de septiembre de 2001, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial de la República de Chile.
