@@ -1,0 +1,1 @@
+1.- Apruébase, el adelanto de la vigencia del Reavalúo de los Bienes Raíces no Agrícolas de la comuna de Pemuco a partir del 2º Semestre de 1997, de conformidad a lo dispuesto en el Art. 2º de la Ley Nº 19.380.
