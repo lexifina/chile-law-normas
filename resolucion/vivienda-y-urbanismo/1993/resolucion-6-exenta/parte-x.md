@@ -1,0 +1,2 @@
+1°.- Prorrógase por un plazo de tres meses, a contar del 26 de Diciembre de 1992 y hasta el 26 de Marzo de 1993 inclusive, la postergación de los permisos de subdivisión, Loteo o Urbanización Predial y de Construcción en el Sector que aparece determinado en el considerando a) de la presente Resolución.
+2°.- La I. Municipalidad de Santiago deberá publicar, en forma íntegra, el texto de esta Resolución en el Diario Oficial y en un diario de los de mayor circulación en la comuna.
