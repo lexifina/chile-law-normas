@@ -1,0 +1,1 @@
+Prorrógase hasta el 31 de diciembre de 1987, la vigencia de la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, contenida en los decretos alcaldicios números 13/82, de 1982; 04/83 y 065/83, de 1983; 06/84, de 1984; 05/85, de 1985; y 16/86 y 23/86, de 1986.
