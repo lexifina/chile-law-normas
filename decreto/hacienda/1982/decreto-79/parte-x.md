@@ -1,0 +1,1 @@
+Sustitúyese, en el Nº 3 del artículo 2º del decreto supremo Nº 871, de Hacienda, publicado en el Diario Oficial de 18 de Enero de 1982, la frase "timbrado por la Tesorería Comunal respectiva," por la siguiente: "timbrado por el Servicio de Impuestos Internos,".
