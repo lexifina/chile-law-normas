@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha y por un período de dos años, al Sr. Alejandro Korolkov Bernard (Coronel de Aviación), como representante de la Fuerza Aérea de Chile ante el H. Consejo de Calificación Cinematográfica.
