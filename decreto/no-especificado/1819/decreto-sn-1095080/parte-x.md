@@ -1,0 +1,1 @@
+Se ha visto con placer la cancion que V.E. acompaña i justamente merece el nombre de Cancion Nacional de Chile con que el Senado la titula, i puede V.E. mandarla imprimir repartiendo en todo el Estado ejemplares, i al Instituto i escuelas para que el 28 del presente saluden el dia feliz en que Chile dió el primer majestuoso paso de su libertad.
