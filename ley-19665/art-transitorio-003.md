@@ -1,0 +1,1 @@
+Artículo 3º.- El asistente social que actualmente pertenece al Primer Juzgado de Letras de Coihaique, pasará a desempeñar sus funciones, sin necesidad de nuevo nombramiento, en el juzgado de letras de menores de esa ciudad, a partir de la fecha de su instalación.
