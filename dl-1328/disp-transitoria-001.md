@@ -1,0 +1,1 @@
+Artículo Unico.- Las disposiciones de este decreto ley regirán desde su publicación en el Diario Oficial. Con todo, las sociedades administradoras existentes a esa fecha tendrán plazo de un año para ajustarse a sus disposiciones, sean en cuanto a su propia organización como a los Fondos Mutuos que administren.
