@@ -1,0 +1,2 @@
+1°.- Compleméntase la Resolución 2.149 de 20 de octubre de 1987, en el sentido de hacer efectiva su vigencia a contar del 15 de enero de 1988.
+2°.- Para estos efectos, todos los productos citados en la mencionada Resolución y que deban cumplir con requisitos adicionales de fumigación, serán inspeccionados en los puertos de entrada por inspectores del Servicio, quienes ante cualquier problema fitosanitario detectado, dispondrán las medidas cuarentenarias correspondientes.
