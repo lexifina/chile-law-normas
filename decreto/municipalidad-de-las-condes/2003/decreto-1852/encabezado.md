@@ -1,0 +1,3 @@
+APRUEBA BASES ADMINISTRATIVAS Y TECNICAS QUE INDICA
+Núm. 1.852.- Las Condes, 18 de junio de 2003.- Vistos y teniendo presente: La necesidad de habilitar el edificio de oficinas municipales que se construye en Avenida Apoquindo Nº 3384; el Certificado de Disponibilidad Presupuestaria Nº 48 de 13 de junio de 2003 del Departamento de Finanzas; el decreto alcaldicio sección 1ª Nº 2.459 de 24 de septiembre de 1999 que aprobó el Reglamento de Contrataciones y Adquisiciones de la Municipalidad de Las Condes; lo dispuesto en el decreto alcaldicio sección 1ª Nº 3.228 de 2000 y en uso de las facultades que me han sido delegadas por decreto alcaldicio sección 1ª Nº 3.257 del 15 de diciembre del 2000,
+D e c r e t o:
