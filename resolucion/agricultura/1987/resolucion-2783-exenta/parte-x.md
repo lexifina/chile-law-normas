@@ -1,5 +1,0 @@
-1.- Dispónese las siguientes regulaciones para el ingreso en tránsito de las mercaderías que a continuación se indican:
-- Insectos muertos: deberán venir fumigados desde el país de origen, lo que se consignará adicionalmente en el Certificado Fitosanitario que ampare cada partida. Además, deberán movilizarse desde su origen en contenedores herméticos y sellados, no pudiendo éstos abrirse durante el tránsito ni en faenas de embarque.
-2.- La permanencia máxima en Aduana chilena de los productos a que se refiere esta resolución será de 12 días, definiéndose como tal, el período en que estas mercaderías se acopien en recinto primario del puerto de salida.
-3.- El ingreso, traslado y embarque de estos productos por territorio nacional sólo podrá efectuarse por los puertos de la I y II Regiones.
-4.- Los inspectores del Servicio destacados en puerto, verificarán la documentación y condición de cada una de las partidas y determinarán las medidas cuarentenarias que correspondan de no cumplirse las condiciones estipuladas en la presente resolución.
