@@ -1,0 +1,1 @@
+Artículo único: Derógase el D.S. (M) Nº 273 de fecha 13 de agosto de 1999, del Ministerio de Defensa Nacional, Subsecretaría de Marina, que fija procedimiento para determinar la línea de la playa de mar o la línea de las más altas mareas.
