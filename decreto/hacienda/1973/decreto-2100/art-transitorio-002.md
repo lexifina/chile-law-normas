@@ -1,0 +1,1 @@
+2° El postulante a Vista de Aduanas podrá ajustar su promedio de notas obtenidas en el curso de los estudios profesionales, adecuándolo al actual sistema de calificaciones mínimas, siempre que durante sus estudios hubiese estado sometido a sistemas de evaluación o regímenes docentes que hubieren exigido como mínimo una nota tres.
