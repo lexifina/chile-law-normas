@@ -1,0 +1,1 @@
+Publicación ordenada en virtud de lo establecido en el Auto Acordado del Tribunal Calificador de Elecciones, de fecha 27 de junio de 1988, por Resolución O - Nº 0011 de fecha 25 de febrero de 1997.- Santiago, 25 de febrero de 1997.- Andrés Merino Espiñeira, Director (S).
