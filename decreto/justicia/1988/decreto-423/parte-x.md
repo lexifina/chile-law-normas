@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Médica de Aysén", con domicilio en la provincia de Coyhaique, Décimo Primera Región Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de octubre de 1984 y 03 de marzo de 1986, otorgadas ante el Notario Público de Coyhaique, don Julio Angulo Matamala.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
