@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto supremo No. 75, de fecha 31 de julio de 1985, que exceptúa al vehículo citado en párrafo precedente, de la obligación contenida en el artículo 3° del decreto ley No. 799, de 1974, sobre uso de disco distintivo.
