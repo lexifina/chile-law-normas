@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "El Camino: Corporación de Investigación, Enseñanza y Comunión Bíblicas - Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 05 de febrero de 1988 y 23 de octubre de 1989, otorgadas ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar y don Juan Ricardo San Martín Urrejola, respectivamente.
