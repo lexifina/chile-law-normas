@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados a la Nacion por el jeneral de la Independencia, don Juan Gregorio de las Heras, concédese, por gracia, a su nieta doña María Teresa G. de las Heras, una pension mensual de treinta pesos de que gozará con arreglo a la lei de montepío militar.
