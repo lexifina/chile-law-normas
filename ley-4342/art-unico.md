@@ -1,0 +1,1 @@
+Artículo único. Concédese de abono al piloto de corbeta, don José Caro Bach, para los efectos de su retiro, los diez años cuatro meses y veinticuatro días que sirvió como empleado a contrata en la Armada Nacional.
