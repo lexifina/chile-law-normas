@@ -1,0 +1,1 @@
+Elimínese del Art.10, letra j) la parte final referente a la Oficina de Personal, la que dependerá orgánica y funcionalmente de la Dirección de Administración y Finanzas, como lo establece el Art. 27, de este Reglamento.
