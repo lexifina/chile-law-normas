@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijos menores del ex-inspector jeneral de telégrafos de los Ferrocarriles del Estado, don Benjamin López Vega, una pension de dos mil cuatrocientos pesos ($ 2,400) anuales, que percibirá en conformidad a la lei de montepío militar.
