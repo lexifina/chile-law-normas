@@ -1,0 +1,1 @@
+Artículo único.- Intercálase en el artículo 2° del decreto ley N° 1.878, de 1977, entre las expresiones "Oficial General" y "o Superior en servicio activo", la siguiente frase: "en servicio activo o en retiro".
