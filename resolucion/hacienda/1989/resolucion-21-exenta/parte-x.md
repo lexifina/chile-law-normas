@@ -1,0 +1,1 @@
+Nómbrase, como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a la Soc. Socomar S.A., con domicilio comercial en calle Valentín Letelier No. 694, de la ciudad de Villarrica, IX Región.
