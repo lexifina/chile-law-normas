@@ -1,1 +1,0 @@
-Artículo 40°.- La Comisión Administrativa podrá autorizar de acuerdo a las disponibilidades financieras y presupuestarias del Servicio de Bienestar, la entrega de otras ayudas médicas diferentes a las señaladas en el artículo 22°, de este Reglamento, manteniendo como contexto las prestaciones asistenciales contempladas en el sistema de Medicina Curativa vigente en el país.

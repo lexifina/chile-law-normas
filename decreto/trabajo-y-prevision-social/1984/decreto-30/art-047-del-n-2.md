@@ -1,3 +1,0 @@
-Artículo 47°.- Para los efectos de las condiciones requeridas en la presentación de las solicitudes de los diferentes tipos de préstamos que otorgue el Servicio de Bienestar, se entenderá por los conceptos de Remuneración Neta y Remuneración Líquida lo siguiente:
-Remuneración Neta.- Corresponderá al monto que resulte de la diferencia entre el total de haberes de la remuneración, menos los descuentos legales de la liquidación mensual correspondiente.
-Remuneración Líquida.- Corresponderá al monto que resulte de la diferencia entre el total de haberes de la remuneración, menos los descuentos legales y descuentos varios de la liquidación mensual correspondiente.

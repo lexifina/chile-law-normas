@@ -1,2 +1,0 @@
-Artículo 26°.- El Jefe del Servicio de Bienestar en casos calificados podrá ampliar los plazos de los préstamos establecidos en las letras a) y b) del artículo 25°, previo informe de una Asistente Social del Servicio, que justifique el estado de necesidad del afiliado.
-En aquellas Direcciones Regionales que no exista una Asistente Social, el informe será evaluado por el Jefe de División Administrativa correspondiente.

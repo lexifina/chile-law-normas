@@ -1,1 +1,0 @@
-Artículo 45°.- Corresponderá a la Comisión Administrativa, determinar los procedimientos y documentos que los afiliados deberán presentar para la obtención de cualquier beneficio establecido en este Reglamento.
