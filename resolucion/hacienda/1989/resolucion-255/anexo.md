@@ -1,0 +1,3 @@
+EXTRACTO DE LA MODIFICACION DE ESTATUTOS DE LA CASA MATRIZ DEL BANCO EXTRANJERO QUE OPERA EN CHILE CON EL NOMBRE DE THE HONGKONG AND SHANGHAI BANKING CORPORATION
+Certifico que la reforma de estatutos de la sociedad anónima extranjera "The Hongkong and Shanghai Banking Corporation", que consta del documento protocolizado en la Notaría de Santiago de don Victor Manuel Correa Valenzuela, con fecha 29 de noviembre de 1989, consiste en cambiar el nombre de la sociedad por el siguiente: "The Hongkong and Shanghai Banking Corporation Limited".
+Santiago, 13 de Diciembre de 1989.- Guillermo Ramírez Vilardell, Superintendente de Bancos e Instituciones Financieras.
