@@ -1,0 +1,3 @@
+1°) Delégase en el Subdirector Jurídico la facultad de firmar los Oficios Ordinarios, Reservados o Secretos, y cualquier otro tipo de comunicaciones que se dirija a las autoridades Judiciales y Administrativas y a los particulares, referidos a materias inherentes a las funciones de la mencionada Subdirección Jurídica.
+2°) La documentación que firme el Subdirector Jurídico en virtud de la facultad que se le delega, deberá consignar, antes de la firma del delegado, la frase "Por orden del Director".
+3°) Quedan excluidos de esta delegación de firma los Oficios de cualquier naturaleza y todo otro tipo de comunicación cuyo destinatario sea el Presidente de la República, Ministros de Estado, Presidente de la Corte Suprema o Contralor General de la República.
