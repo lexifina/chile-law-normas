@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada 'Asociación de Jubilados, Pensionados y Montepiados de los Ferrocarriles del Estado, Comité Iquique', con domicilio en la ciudad de Iquique del departamento del mismo nombre.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 27 de Enero de 1972, 20 de Agosto de 1973 y 14 de Febrero de 1974, otorgadas ante el notario de Iquique don Audilio Jimenes Gamonal.
