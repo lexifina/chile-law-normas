@@ -1,0 +1,2 @@
+Art. 29º.- El Registro de personas jurídicas receptoras de fondos públicos se llevará y estará disponible a través de medios electrónicos. No obstante, la citada información también podrá ser llevada y requerida en forma manual.
+Cualquier persona podrá solicitar a la Municipalidad la información contenida en dicho Registro, el cual tiene el carácter de público, conforme con las normas generales sobre la materia.

@@ -1,0 +1,1 @@
+Art. 20º.- Podrán efectuarse revisiones en forma aleatoria, por parte de la Dideco, Dirección de Administración y Finanzas y la Dirección de Control, respecto de las rendiciones de gastos y del cumplimiento de las acciones efectuadas por las instituciones objeto de la subvención.

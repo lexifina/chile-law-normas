@@ -1,0 +1,1 @@
+Art. 14º.- Una nueva subvención sólo se podrá otorgar a un determinado organismo, habiendo éste cumplido con la rendición anterior. Si el aporte total se efectúa en parcialidades, las respectivas rendiciones deben efectuarse antes de la entrega de la nueva cuota.
