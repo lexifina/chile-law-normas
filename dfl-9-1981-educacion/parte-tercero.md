@@ -1,0 +1,1 @@
+Artículo Tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de las Sedes de Arica de la Universidad de Chile, continuarán siéndolo del Instituto Profesional de Arica.
