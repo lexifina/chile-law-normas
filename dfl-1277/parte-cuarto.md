@@ -1,0 +1,1 @@
+Artículo cuarto.- El Jefe del Departamento de Previsión Social será nombrado por el Presidente de la República. El demás personal será designado por el Presidente de la República, a propuesta del Jefe del Departamento de Previsión Social, y tendrá las obligaciones que le señale el reglamento.

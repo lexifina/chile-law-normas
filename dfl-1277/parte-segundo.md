@@ -1,0 +1,1 @@
+Artículo segundo.- Para los efectos del presente decreto, se entenderá por "Previsión Social" la que prevé las necesidades de las personas que vivan de su trabajo y les asegura los beneficios para satisfacerlas, sin fines de lucro.
