@@ -1,1 +1,0 @@
-Artículo transitorio: Las solicitudes para el bienio 2002-2003 deberán presentarse en un plazo máximo de 30 días contados desde la fecha de publicación del presente decreto en el Diario Oficial, debiendo las Secretarías Regionales Ministeriales de Educación dictar las resoluciones a que se refiere el artículo 27 del presente decreto, a más tardar el 28 de febrero de 2002.
