@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Colegio Padre Enrique" o "Colegio Padre Enrique" con domicilio en la provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 2001 y 25 de septiembre de 2003, otorgadas ante los Notarios Públicos de Santiago, don Hugo Leonardo Pérez Pousa, la primera, y don Patricio Jory Walker, suplente del titular don Fernando Opazo Larraín, la segunda.
