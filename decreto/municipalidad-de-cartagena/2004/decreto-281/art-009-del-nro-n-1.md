@@ -1,0 +1,1 @@
+Artículo 9º El Registro de Personas Jurídicas Receptoras de Fondos Públicos se llevará y estará disponible a través de medios electrónicos. No obstante lo anterior, dicha información también podrá ser llevada y requerida en forma manual. Los plazos para su elaboración sean legales y con todo, estarán disponibles a partir de la publicación.
