@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el período de la veda biológica contemplada en el artículo 1º del decreto exento Nº115, de 1998, sólo en el sentido que en el presente año calendario dicho período se extenderá desde el 15 de julio al 15 de agosto de 1998, ambas fechas inclusive.
