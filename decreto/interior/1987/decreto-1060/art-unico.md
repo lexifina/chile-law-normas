@@ -1,0 +1,2 @@
+Artículo único: Agrégase al artículo 1° del decreto supremo No. 149, de 1980, del Ministerio del Interior, la siguiente letra ñ):
+"ñ) Localidad de Las Cabras y ribera del lago Rapel desde Seminario a los Quillayes, que comprende los sectores mencionados y Llallauquén, Las Balsas, El Estero y El Manzano, de la comuna de Las Cabras, provincia de Cachapoal, de la VI Región del Libertador General Benardo O'Higgins Riquelme.
