@@ -1,9 +1,0 @@
-Artículo 24°.- Las solicitudes presentadas serán calificadas y resueltas por una Comisión de Inscripción del Registro, constituida, a lo menos, por cuatro (4) Directores de Servicio, presidida por el Director General de Obras Públicas.
-El Jefe de Registro actuará como secretario e informante de la Comisión.
-La Comisión podrá solicitar al consultor postulante aclaraciones sobre su presentación, aporte de nuevos antecedentes o nuevos certificados, además de los ya presentados. Estos nuevos antecedentes y aclaraciones deberán ser entregados a más tardar quince días después de solicitados.
-La Comisión examinará y evaluará, según su criterio, todos los antecedentes entregados por el consultor en el formulario de inscripción y resolverá, sin ulterior apelación, la clasificación en las distintas categorías de las especialidades en las cuales solicita la inscripción.
-La resolución de la comisión será comunicada por escrito al interesado.
-En caso de ser aceptada la solicitud de inscripción, el jefe del registro extenderá el certificado de inscripción correspondiente.
-En caso de ser rechazada la solicitud de inscripción, el consultor podrá efectuar una nueva presentación aportando nuevos antecedentes y/o limitando el número de especialidades en que solicita inscribirse. Esta nueva solicitud se presentará en igual forma y seguirá el mismo trámite que la solicitud original.
-La Comisión estudiará la nueva solicitud y resolverá en forma definitiva sobre su aceptación o rechazo. Si la solicitud es nuevamente rechazada, el consultor sólo podrá elevar otra solicitud, transcurrido por lo menos un año desde la fecha en que fue comunicado el rechazo de su inscripción por parte de la Comisión de Inscripción.
-La Comisión resolverá las solicitudes por Mayoría de votos; en caso de empate decidirá el Director General de Obras Públicas.

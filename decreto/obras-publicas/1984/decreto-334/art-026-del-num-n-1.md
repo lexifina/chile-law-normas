@@ -1,1 +1,0 @@
-Artículo 26°.- Los consultores podrán solicitar certificados que acrediten su inscripción en el Registro. Estos certificado sólo podrán ser emitidos por el Jefe del Registro y tendrán un plazo de validez máxima de noventa días.
