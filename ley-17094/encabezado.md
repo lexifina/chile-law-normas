@@ -1,0 +1,3 @@
+FIJA EN 8 HORAS DIARIAS, CON EL LIMITE QUE SEÑALA, LA JORNADA DEL PERSONAL QUE INDICA DE LA EMPRESA DE LOS FERROCARRILES DEL ESTADO
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
