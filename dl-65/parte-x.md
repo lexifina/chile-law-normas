@@ -1,0 +1,1 @@
+Declárase que, mientras no se constituya legalmente el Directorio de la Empresa Nacional de Distribución Ltda., ENADI, sus facultades serán ejercidas por el Presidente de dicho Directorio, el Sr. Ministro de Minería, quien podrá delegarlas en el Sr. Gerente General que designe.
