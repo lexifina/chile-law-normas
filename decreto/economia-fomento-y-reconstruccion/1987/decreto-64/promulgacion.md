@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción.- Ricardo García Rodríguez, Ministro del Interior.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo a Ud. para su concimiento.- Saluda atentamente a Ud.- Roberto Cabezas Bello, Subsecretario de Pesca.
