@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la "Fundación La Frontera", con domicilio en Temuco.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación, en los términos en que da testimonio la escritura pública de fecha veinticuatro de Septiembre de mil novecientos sesenta y dos, otorgada ante el notario de Temuco don Sergio Merino Jarpa, suplente del titular don Francisco Santibáñez Muñoz.
