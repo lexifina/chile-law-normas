@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Destínase hasta la cantidad de cuarenta mil pesos ($ 40,000) a los gastos que orijine la publicacion de las sesiones del Senado en la prensa diaria de Santiago, en la forma que determine la Comision de Policía Interior de esta Cámara.
