@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese, a Contraloría General de la República, Servicio de Impuestos Internos D.R.M. Santiago Poniente, Intendencia, Gobernación, Alcaldía, Secretaría Municipal, D.O.M., Secplac, Dpto. Adm. y Fzas., Dpto. Social, Dpto. Educación, Dpto. Salud y hecho archívese.- Alcalde.- Secretario Municipal.
