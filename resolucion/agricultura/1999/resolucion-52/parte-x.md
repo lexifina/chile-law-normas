@@ -1,0 +1,2 @@
+1.- Apruébase la modificación de los estatutos de la Cooperativa Campesina Regional Trinidad Limitada, de la comuna de Casablanca, de la V Región, acordada por la Asamblea General Extraordinaria de Socios, celebrada el día 15 de noviembre de 1997, cuyo texto se encuentra registrado en esta Subsecretaría.
+2.- La presente resolución deberá publicarse gratuitamente en el Diario Oficial, de acuerdo con lo dispuesto en el artículo 8º del DFL Nº 13, de 1968, del Ministerio de Agricultura.
