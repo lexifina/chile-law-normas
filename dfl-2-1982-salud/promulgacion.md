@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese, publíquese en el Diario Oficial de la República e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Rivera Calderón, Contralmirante, Ministro de Salud.- Sergio de la Cuadra Fabres, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Augusto Schuster Cortés, Subsecretario de Salud subrogante.
