@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA CONSTRUIR EL SECTOR DE TOCONCE A CALAMA, DE LAS OBRAS DE AGUA POTABLE DE TOCOPILLA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
