@@ -1,0 +1,1 @@
+Anótese, infórmese, transcríbase a la Intendencia Regional de Atacama III Región, publíquese en el Diario Oficial de la República de Chile, dése copia al Juzgado de Policía Local, Comisarías de Carabineros de Diego de Almagro, El Salvador y Potrerillos y a todas las direcciones y delegaciones municipales.- Hernán Páez Cerda, Alcalde.- Raúl Espejo Paredes, Secretario Municipal.
