@@ -1,0 +1,1 @@
+Prorrógase para el año 1988 la Ordenanza Local fijada por Decreto exento Nº 6 de fecha 21 de enero de 1985. Decreto exento Nº 12 de fecha 21 de enero de 1986 y Decreto exento Nº 2 del 13 de enero de 1987.
