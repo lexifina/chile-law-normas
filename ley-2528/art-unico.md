@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el sarjento mayor don Juan Agustin Torres i por el aprendiz mecánico don Juan Agustin 2.º Torres, muerto en el combate de Iquique, elévase, por gracia, a ochenta pesos ($ 80) la pension mensual de que actualmente disfruta doña Mercedes Mendoza v. de Torres.
