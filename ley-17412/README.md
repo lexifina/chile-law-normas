@@ -1,6 +1,6 @@
 # Ley 17.412: DISPONE EL OTORGAMIENTO DE TITULOS DEFINITIVOS DE DOMINIO A LOS OCUPANTES DE LAS POBLACIONES QUE MENCIONA; DECLARA DE UTILIDAD PUBLICA Y AUTORIZA LA EXPROPIACION DE LOS INMUEBLES QUE SEÑALA; CONCEDE NUEVO PLAZO PARA ACOGERSE A LOS BENEFICIOS DEL ARTICULO 4° DE LA LEY 16.742 Y MODIFICA DICHA LEY
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28995&idVersion=1974-10-30>
-- Date: 1974-10-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de octubre de 1974 (1974-10-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28995&idVersion=1974-12-21>
+- Date: 1974-12-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de diciembre de 1974 (1974-12-21))
 - Text layer: html
 - Units: 15
