@@ -1,2 +1,0 @@
-2.- Declárase modificado, a contar de la fecha de publicación del presente Reglamento en el Diario Oficial, el decreto supremo N° 674, de 20 de Octubre de 1969, del Ministerio del Trabajo y Previsión Social, y sus modificaciones, en la forma antes mencionada.
-Las menciones que se efectúen al decreto supremo N° 674, antes citado, se entender n referidas a dicho decreto, y a sus modificaciones posteriores.
