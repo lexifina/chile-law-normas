@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República remite copia a las Direcciones Municipales y archívese.- Patricio Ponce Alvarez Alcalde de Curicó.- Encarnación Avalos Cuenca, Secretario Municipal (S).
