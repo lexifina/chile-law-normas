@@ -1,10 +1,11 @@
 1.- Crear el Comité Asesor para la Liberación de Transgénicos (CALT) del Servicio Agrícola y Ganadero, que tendrá por función asesorar al Director Nacional del Servicio Agrícola y Ganadero, en materia de evaluación de riesgos de las liberaciones reguladas a campo y posterior uso como insumo agrícola y pecuario de organismos genéticamente modificados. Será presidido por el Director Nacional titular o subrogante o por quien reciba la delegación correspondiente.
 2.- El Comité Asesor estará formado por las siguientes personas:
-· El Director del Departamento de Semillas o quien lo subrogue.
+El Director del Departamento de Semillas o quien lo subrogue.
 · El Jefe del Departamento de Protección Agrícola o quien lo subrogue.
 · El Jefe del Departamento de Protección Pecuaria o quien lo subrogue.
 · El Jefe del Departamento de Protección de los Recursos Naturales Renovables o quien lo subrogue.
 · Los especialistas internos o externos al Servicio que sean invitados o designados por el Director Nacional.
+Un representante del Ministerio de Salud y otro de la Comisión Nacional del medio Ambiente, quienes serán designados por las autoridades de sus respectivas instituciones y actuaran en calidad de voceros de las mismas.
 3.- El Comité Asesor tendrá las siguientes funciones:
 1.- Elaborar un Proyecto Anual de Trabajo que asegure la participación de todas las instancias institucionales, que consigne objetivos, productos, metodología, indicadores, seguimiento y evaluación. Además, proponer al Director Nacional cada vez que éste lo solicite un documento que explicite la política del Servicio en este tema, que exprese la posición oficial del Servicio en la materia y que podrá ser actualizado y revisado cuando sea necesario.
 2.- Analizar los expedientes en su totalidad, incluyendo los aspectos confidenciales, consignando las posiciones de mayoría y de minoría con sus respectivas fundamentaciones para que el Director Nacional resuelva en definitiva.
@@ -16,8 +17,7 @@
 8.- Observar en terreno el desarrollo de las recomendaciones de bioseguridad establecidas.
 9.- Mantener absoluta confidencialidad de la información que tenga ese carácter.
 4.- Crear la Secretaría Técnica del Comité Asesor, cuya composición la determinará el Director Nacional y que tendrá las siguientes funciones:
-· Mantener una base de datos con la información respectiva.
-· Preparar expedientes, actas, citaciones, etc.
+· Mantener una base de datos con la información respectiva. · Preparar expedientes, actas, citaciones, etc.
 · Citar al Comité Asesor al menos a tres reuniones ordinarias al año.
 · Citar al Comité Asesor a reuniones extraordinarias para el análisis de los expedientes, según necesidades.
 · Llevar las actas oficiales de las reuniones.
