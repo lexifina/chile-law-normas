@@ -1,0 +1,1 @@
+Artículo 2º.- Facúltase al Presidente de la República para fijar el texto definitivo de la ley Nº 9.618, que conservará su número original, incluyendo las modificaciones introducidas por el presente decreto ley.
