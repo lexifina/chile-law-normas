@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA DE SOCIEDAD COMERCIALIZADORA DE TRIGO S.A.
+Núm. 68.- Santiago, 09 de Marzo de 1987.- Visto: Artículos 1° y 3° del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1970 del Ministerio del Interior; Circular No. 9.277 de 1075 y Resoluciones N°s. 600 de 1077 y 1050 de 1980, todos de la Contraloría General de la República; carta No. 83 de 16 de Febrero del año en curso, de la Comercializadora de Trigo S.A. que se acompaña;
+Considerando: Que, la Comercializadora de Trigo S.A., ha solicitado autorización para que el vehículo, de su propiedad, Automóvil Peugeot, año 1987, Patente EP.9843, pueda circular en días sábados en la tarde, domingos y festivos, exento de la obligación de usar disco distintivo, por la caturaleza de las funciones que debe desarrollar esta Sociedad,
+Decreto:
