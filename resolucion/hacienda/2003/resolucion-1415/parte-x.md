@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 16 de julio de 2003 a doña Olga del Carmen Zurita López, RUT 6.476.097-1, Planta de Directivos, Jefe de Oficina grado 12º EU., para que desempeñe la función de Tesorero Provincial de la Tesorería Provincial de Arauco.
