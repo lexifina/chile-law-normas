@@ -1,4 +1,4 @@
-Artículo tercero transitorio.- Traspásase la cantidad de $ 126.921,00 desde el Item 11/05/00/55/52 a los Item
+ARTICULO 3° Traspásase la cantidad de $ 126.921,00 desde el Item 11/05/00/55/52 a los Item.
 11/05/00/11/01/001 $ 55.465,00
 11/05/00/11/02/002 30.506,00
 11/05/00/11/02/004 2.696,00
