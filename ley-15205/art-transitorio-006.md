@@ -1,0 +1,1 @@
+Artículo 6° Los empleados en actual servicio que se desempeñen en cargos de Químicos para cuya provisión, de acuerdo con las normas establecidas en la presente ley, se requiere el cumplimiento de requisitos especiales, podrán ser encasillados en ellos aunque no reúnan dichos requisitos.

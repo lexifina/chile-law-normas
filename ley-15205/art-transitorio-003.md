@@ -1,0 +1,1 @@
+Artículo 3° Se declara que los funcionarios del Ministerio de Agricultura y de sus Servicios dependientes, continuarán percibiendo, en todo caso, las remuneraciones adicionales al sueldo de que gozan en la actualidad.
