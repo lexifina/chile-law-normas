@@ -4,4 +4,4 @@ TITULO III De los beneficios y servicios
 TITULO IV De los bienes
 TITULO V Del personal
 TITULO VI Presupuesto y Finanzas
-ARTICULO TRANSITORIO
+ARTICULOS TRANSITORIOS
