@@ -1,0 +1,2 @@
+DECLARA EN REORGANIZACION Y FIJA NUEVAS PLANTAS DE FUNCIONARIOS DEL MINISTERIO DE OBRAS PUBLICAS Núm. 116.- Santiago, 25 de Febrero de 1960.- Vistos: lo dispuesto en la ley N.o 13,305, de 6 de Abril próximo pasado; lo establecido en el decreto con fuerza de ley N.o 150, de 3 de Agosto de 1953, y la necesidad de reorganizar y fijar las nuevas Plantas del Ministerio de Obras Públicas,
+Vengo en dictar el siguiente Decreto con fuerza de ley:
