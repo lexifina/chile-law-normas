@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a doña Yalena Nicklitschek Barria, RUT. N° 5.242.537-9, domiciliada en San José N° 341, Puerto Varas, X Región.
