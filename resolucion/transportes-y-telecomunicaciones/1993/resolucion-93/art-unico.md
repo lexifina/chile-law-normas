@@ -1,0 +1,1 @@
+Artículo único.- Prohíbese el tránsito de camiones en el Camino Cauquenes-Pelluhue-Curanipe y Chanco, los días domingos y festivos, entre las 17:00 y 22:00 Hrs., desde el 03 de Enero hasta el 07 de Marzo de 1994.
