@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de Ley que modifica la Ley N° 19.130 El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 23 de Junio de 1992, declaró que las disposiciones contenidas en el proyecto remitido, son constitucionales.
+Santiago, Junio 23 de 1992.- Rafael Larraín Cruz, Secretario.
