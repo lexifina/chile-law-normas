@@ -1,0 +1,3 @@
+RECTIFICA VALORES QUE INDICA
+Núm. 155 exento.- Chimbarongo, 12.03.90.- Considerando: El reestudio de los valores consignados en la Ordenanza Local sobre Derechos Municipales por concesiones, permisos y servicios; la necesidad de modificar el contenido del Decreto Exento No. 030 de 12.01.90, y Vistos: Las facultades que me confiere la Ley No. 18.695, Orgánica Constitucional de Municipalidades, publicada en el Diario Oficial del día 31.03.88; el Art. 42° y demás pertinentes del Decreto Exento No. 3.063 de 1979, sobre Rentas Municipales; el acuerdo del H. Consejo de Desarrollo Comunal de fecha 08 de Marzo de 1990; los Decretos Exentos No. 18, de 02.01.89 y 030 de 12.01.90.
+Decreto:
