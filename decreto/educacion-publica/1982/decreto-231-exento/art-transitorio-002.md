@@ -1,0 +1,1 @@
+Artículo 2º.- Fíjase un período de cinco años a contar de la vigencia del presente decreto para que los alumnos de los establecimientos estatales y particulares egresados con anterioridad a esta fecha, puedan optar al título correspondiente.
