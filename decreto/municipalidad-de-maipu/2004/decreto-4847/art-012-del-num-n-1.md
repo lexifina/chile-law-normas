@@ -1,0 +1,1 @@
+Artículo 12: En caso de fallecimiento y enfermedad grave o inhabilitante del titular, el Sr. Alcalde podrá transferir dicho permiso a algunos de los familiares directos del permisionario, los cuales deberán solicitarlo por escrito, adjuntando la documentación respectiva que certifique el motivo de la solicitud.
