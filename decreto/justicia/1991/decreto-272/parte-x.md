@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación San Alfonso", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de fechas 6 de Abril y 2 de Octubre de 1990 y 14 de Enero de 1991, otorgadas ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto, la primera y tercera, y don Hernán Eduardo Barahona Flores, suplente del anterior, la segunda, respectivamente.
