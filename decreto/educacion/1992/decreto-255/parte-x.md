@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha, y por un período de dos años, a doña Paulina del C. León Manfredini, como representante del Ministerio de Educación ante el H. Consejo de Calificación Cinematográfica.
