@@ -1,0 +1,1 @@
+Artículo 2.o- Facúltase al Director de Arquitectura para fijar y publicar el texto definitivo del Reglamento Especial de Viviendas Económicas, incorporando las modificaciones que se introducen por el presente decreto.
