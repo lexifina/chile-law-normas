@@ -1,0 +1,4 @@
+1º Nómbrase, a contar del 17 de junio de 2003, al señor Iván Siminic Morales, RUT Nº 3.953.940-3, en el cargo de Secretario Regional Ministerial de Minería de la III Región de Atacama, grado 4º de la E.U.S.; de la Planta Directiva de la Secretaría y Administración General del Ministerio de Minería.
+2º Que el funcionario que se nombra, reúne la experiencia en la Administración Pública, por lo que sus antecedentes constan en la Contraloría General de la República y cuenta con los requisitos exigidos al efecto por las normas legales y reglamentarias.
+3º Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha señalada, en conformidad a lo dispuesto en el artículo 14 de la ley 18.834.
+4º Impútese el gasto correspondiente al Subtítulo 21, Item 01, Asignación 001, del presupuesto vigente de la Secretaría y Administración General del Ministerio de Minería.
