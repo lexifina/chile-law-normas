@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-6} Artículo 1°- Las pensiones de retiro vigentes a la fecha de publicación de la presente ley estarán afectas a revalorización sin considerar el límite de 50 años de edad.
