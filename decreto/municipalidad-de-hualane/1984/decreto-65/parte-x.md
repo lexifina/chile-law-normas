@@ -1,0 +1,1 @@
+Revalídese el decreto Nº 2 de. 20 1.83 que dictó la Ordenanza Local sobre Derechos Municipales por Concesión y Servicios a contar del 1.1.85 al 31.12.85 publicado en el Diario Oficial No. 31.478 del 28.1.83 pág. No. 514.
