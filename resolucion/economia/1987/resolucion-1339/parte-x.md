@@ -1,0 +1,5 @@
+Por Resolución No. 1.339 de 20.11.87 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Fernando Angulo Santibáñez, R.U.T. No. 5.838.212-4, domiciliado en 18 de Septiembre No. 1337, Osorno, para ampliar las actividades pesqueras autorizadas por Resolución No. 650, de 1987, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo de algas Gracilaria, en un área de 100.000 m2 de fondo de río, ubicado en el Río Quempillén, Comuna de Ancud, Provincia de Chiloé, X Región, cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el No. Ordinal 695:
+Vértice A Lat. 41° 52' 47,31" S Long. 73° 46' 41,92" W
+Vértice B Lat. 41° 52' 42,12" S Long. 73° 46' 33,53" W
+Vértice C Lat. 41° 52' 52,17" S Long. 73° 46' 22,06 ' W
+Vértice D Lat. 41° 52' 57,19" S Long. 73° 46' 30,45" W La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
