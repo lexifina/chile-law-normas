@@ -1,0 +1,1 @@
+ART. 36.- Los Blancos deben ser ubicados de tal modo que enfenten el desplazamiento de la luz natural, su accionamiento debe permitir la fácil marcación de los impactos y ofrecer seguridad a los marcadores.

@@ -1,0 +1,1 @@
+ART. 4.- Las FF.AA y Carabineros constituirán un factor principal en el desarrollo de la difusión del Tiro Nacional; para este fin, sus miembros deberán ser los cooperadores más eficaces de los Clubes. Cuando corresponda, las Autoridades Militares concederán facilidades especiales al Personal de sus Unidades que tomen parte activa en los servicios inherentes al Tiro Nacional.

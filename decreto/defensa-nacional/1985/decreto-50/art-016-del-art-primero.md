@@ -1,0 +1,1 @@
+ART. 16.- Los Clubes Nacionales de Tiro al Blanco existentes y los que se establezcan en lo sucesivo en el territorio de la República, deberán llevar para su identificación: Número correlativo que le corresponda y el nombre propio que deberá tomarse de personalidades de figuración destacada en la Historia Patria.
