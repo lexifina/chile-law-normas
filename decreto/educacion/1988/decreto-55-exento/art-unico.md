@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo Exento de Educación Nº 284, de 1986, que denominó entre otros al Liceo A Nº 1 de Chañaral con el nombre de "Alexander Von Humbolt", en el sentido de que cambia su denominación a "Federico Varela".
