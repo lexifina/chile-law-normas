@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Leones Achao-Quinchao'', con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de marzo de 1995 y 31 de enero de 1997, ambas otorgadas en la Notaría Pública de Achao, de doña Eliana Spotorno Oyarzún.
