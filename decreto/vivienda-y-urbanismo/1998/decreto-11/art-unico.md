@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 167 (V. y U.), de 1986, en el sentido de reemplazar en el inciso sexto de su artículo 31 bis, agregado por la letra c) del artículo único del D.S. Nº 72 (V. y U.), de 1995, y modificado por el D.S. Nº 142 (V. y U.), de 1995, la expresión "1º de enero de 1995", por la locución "1º de enero de 1997".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
