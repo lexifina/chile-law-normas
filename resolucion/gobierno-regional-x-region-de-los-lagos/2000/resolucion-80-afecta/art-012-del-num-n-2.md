@@ -1,0 +1,1 @@
+Artículo 12.- En todo lo no previsto expresamente en la presente ordenanza, regirán las disposiciones de la Ley y Ordenanza General de Urbanismo y Construcciones, del Plan Regulador Comunal vigente de Valdivia, y demás disposiciones legales y reglamentarias vigentes sobre la materia.
