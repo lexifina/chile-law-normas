@@ -1,0 +1,4 @@
+1°.- Confiérese el Patrocinio del Gobierno y declárase Internacional a la 29° Feria Internacional de la Región del Maule "FITAL '93", organizada por la Fundación FIMAULE, en conjunto con la Asociación Gremial de Industriales del Centro, ASICENT, que se realizará en la ciudad de Talca, entre los días 25 de marzo y 04 de abril de 1993.
+2°.- Habilítase como Recinto Ferial para el funcionamiento de "FITAL '93", el ubicado en Avenida Bernardo O'Higgins No.
+99, en la ciudad de Talca, cuyos deslindes generales son: Al Norte: en 368 metros con Camino Público al Balneario Río Claro.
+Al Sur: en 310 metros con Asociación Agrícola Central y otros, y en 93 metros con Avenida Bernardo O'Higgins. Al Oriente: en 248 metros con Estadio Fiscal de Talca. Al Poniente: en 260 metros con Cancha del Ministerio de Bienes Nacionales y Balneario Río Claro.
