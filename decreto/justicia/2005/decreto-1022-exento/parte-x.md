@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Protección de los Derechos de los Ciudadanos" o "Fundación Chile Ciudadano", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de mayo y 4 de julio de 2002, y 23 de noviembre de 2004, otorgadas en la Notaría Pública de Santiago de don Jaime Morandé Orrego.
