@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº2.582 EXENTA, DE 2004
+Núm. 375 exenta.- Valparaíso, 8 de marzo de 2005.- Visto: El D.S Nº212 de 1992 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la Res. Ex. Nº2.582/04 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones; el oficio Nº824/2004 del Sr. Alcalde de la I. Municipalidad de San Felipe, y la carta entregada al Subsecretario de Transportes por los vecinos de la Unidad Vecinal Nº 15, perteneciente a las Villas Cordillera, San Camilo y Bernardo Cruz de la comuna de San Felipe, de fecha 7 de marzo de 2005,
+Resuelvo:
