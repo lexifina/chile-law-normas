@@ -2,7 +2,7 @@
 2. La presente emisión, adicional a la establecida por la letra b) del artículo 71 de la Ley No. 18.591, de 1986, se distribuirá del siguiente modo:
 Monto Total Año Vencimiento
 (Miles de Pesos)
-1.516.080 1988
+1.561.080 1988
 516.400 1989
 739.600 1990
 806.000 1991
