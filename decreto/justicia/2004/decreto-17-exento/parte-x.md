@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social y Cultural Pilar de Conchalí", que podrá usar también el nombre "O.N.G. Pilar de Conchalí", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 646, con fecha 1 de septiembre de 2003, en la Notaría Pública de Santiago, de don Roberto Mosquera Gallegos.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
