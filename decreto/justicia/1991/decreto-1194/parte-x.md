@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva Caza, Pesca y Lanzamiento de Cauquenes", con domicilio en la provincia de Cauquenes, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 43, con fecha 25 de abril de 1991, ante el Notario Público de Cauquenes, don Alberto Rojas López.
+3.- La Corporación cuya personalidad jurídica se concede por este decreto, deberá dar estricto cumplimiento a las normas que regulan el ejercicio de la Pesca y Caza deportiva, como asimismo a las disposiciones sobre protección de la Flora y Fauna Silvestre y del Medio Ambiente en general, y a las normas de la Ley No. 17.798, sobre Control de Armas.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
