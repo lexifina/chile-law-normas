@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización no Gubernamental de Desarrollo Centro de Educación Humana'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo Nº 8640-99, con fecha 8 de julio de 1999, ante el Notario Público de Santiago, doña María Loreto Zaldívar Grass, suplente de don Patricio Zaldívar Mackenna.
