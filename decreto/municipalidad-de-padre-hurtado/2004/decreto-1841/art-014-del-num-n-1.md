@@ -1,0 +1,1 @@
+Artículo 14º: Todo perro, sin distinción de raza y tamaño, que se encuentre suelto en la vía pública, sin estar refrenado por su amo con algún medio de sujeción, aun contando con algún tipo de identificación, será considerado abandonado, para los efectos legales, pudiendo ser recogido por funcionarios de la Municipalidad y conducido a caniles municipales.

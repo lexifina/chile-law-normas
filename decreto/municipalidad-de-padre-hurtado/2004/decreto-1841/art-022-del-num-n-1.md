@@ -1,0 +1,1 @@
+Artículo 22º: El animal que fuese retirado desde la vía pública por funcionarios de la Municipalidad y llevado a caniles municipales y no fuese reclamado por su propietario o tenedor dentro de los 3 días hábiles siguientes al día de su captura, podrá ser donado o eutanasiado humanitariamente.
