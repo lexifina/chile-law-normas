@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cultural de Putaendo'', con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de enero de 1996 y 20 de marzo de 1998, otorgadas ante los Notarios Públicos de Putaendo y Viña del Mar, don Jorge Elías Tadres Hales y doña Eliana Gervasio Zamudio, respectivamente.
