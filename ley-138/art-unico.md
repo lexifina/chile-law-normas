@@ -1,0 +1,1 @@
+Artículo único.- Concédese a doña Eulalia del Cármen ydoña Eugenia Rosa Plaza, nietas legítimas del sarjento mayor graduado de la independencia don José Plaza, el montepío correspondiente al empleo de sarjento mayor, que gozarán en conformidad al montepío militar.
