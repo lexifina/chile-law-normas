@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, las renuncias presentadas por doña Alia Faride Zerán Chelech, RUN 6.268.255-8, don Bernardo Eduardo Matte Larraín, RUN 6.598.728-7 y don Teodoro Ribera Neumann, RUN 7.837.945-6, al cargo de directores de la empresa Televisión Nacional de Chile.
