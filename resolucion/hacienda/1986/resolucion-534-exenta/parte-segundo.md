@@ -1,0 +1,1 @@
+Segundo.- El Impuesto retenido, deberá ser declarado y pagado, tratándose de mercaderías importadas, mediante ingreso en dinero en Tesorería o Banco autorizado, debiendo solucionarse o efectuarse antes que los Tabacos Manufacturados en cualquier forma, sean retirados del recinto de Zona Franca Primaria.
