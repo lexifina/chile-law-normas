@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio Apoquindo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de agosto de 1996 y 27 de marzo de 1997, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash y don Gonzalo de la Cuadra Fabres, respectivamente.
