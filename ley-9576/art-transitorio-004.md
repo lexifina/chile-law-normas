@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} Artículo 1°.- Las personas favorecidas con lo dispuesto en la letra a) del artículo 1° de esta ley gozarán de esos beneficios sólo a contar desde la publicación de la presente reforma en el Diario Oficial.
