@@ -1,0 +1,2 @@
+Anótese, tómese razón y comuníquese.- Iván Nazif Astorga, Subsecretario de Agricultura subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Maximiliano Cox Balmaceda Subsecretario de Agricultura.
