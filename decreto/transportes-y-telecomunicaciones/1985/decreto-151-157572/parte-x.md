@@ -1,0 +1,2 @@
+1°.- Asígnase al Director General de la Empresa de los Ferrocarriles del Estado, el automóvil marca Peugeot, año 1985, motor N° 000280, chassis N° 2315245, Rol DAE, 19.613, inscrito en el Registro de Vehículos Motorizados del Servicio de Registro Civil e Identificación bajo la sigla CA.5231-4.
+2°.- Exceptúase de la prohibición de circular los días Sábados en la tarde, Domingos y Festivos, eximiéndosele también de la obligación de portar el distintivo estatal a que se refieren, los artículos lo y 3° del Decreto Ley N° 799, de 1974.
