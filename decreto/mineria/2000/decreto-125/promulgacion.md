@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José de Gregorio Rebeco, Ministro de Minería.- María Soledad Alvear Valenzuela, Ministro de Relaciones Exteriores.- Michelle Bachelet Jeria, Ministro de Salud.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Alfonso Laso Barros, Jefe División Jurídica, Ministerio de Minería.
