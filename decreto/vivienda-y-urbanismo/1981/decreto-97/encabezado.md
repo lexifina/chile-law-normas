@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR DE LA COMUNA DE QUILPUE
+Santiago, 26 de Mayo de 1981.- Hoy se decretó lo que sigue:
+Núm. 97.- Visto: Lo dispuesto en los artículos 2º y 9º de la ley Nº 16.391, y 12º letra i) del D.L. Nº 1.305, de 1976; los artículos 44º, 45º y 46º del D.F.L. Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio Nº 1044, de 10 de Diciembre de 1980, de la I. Municipalidad de Quilpué; el Ordinario Nº 0279, de 21 de Abril de 1981, de la Secretaría Ministerial de Vivienda y Urbanismo V Región de Valparaíso; el Ordinario Nº 124, de 8 de Mayo de 1981, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
