@@ -1,0 +1,2 @@
+Anòtese, tòmese razòn y publìquese.- AUGUSTO PINOCHET UGARTE, General de Ejèrcito, Presidente de la Repùblica.- Miguel A. Poduje Sapiaìn. Ministro de Vivienda y Urbanismo.- Juan Carlos Dèlano Ortùzar, Ministro de Economìa, Fomento y Reconstrucciòn.- Hernàn Buchi Buc, Ministro de Hacienda.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Luis Salas Romo Subsecretario de Vivienda y Urbanismo.
