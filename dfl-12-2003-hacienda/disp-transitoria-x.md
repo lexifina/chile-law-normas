@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que demande lo dispuesto en el presente decreto con fuerza de ley durante el año 2003, se financiará de acuerdo a lo dispuesto en el inciso primero del artículo 4º transitorio y en el artículo 5º transitorio de la ley Nº 19.863.
