@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS DE LA EMPRESA DE OBRAS SANITARIAS DE VALPARAISO S.A.
+Núm. 414.- Santiago, 24 de Septiembre de 1991.- Visto: Artículos 1° y 3° del D.L. N° 799 de 1974, modificado por el DFL N° 12-2.345 de 1979, del Ministerio del Interior; Circular N° 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980, todas de la Contraloría General de la República, lo solicitado por la Corporación de Fomento de la Producción, y antecedentes que se acompañan.
+Considerando: Que, el Gerente Generalde la Empresa de Obras Sanitarias de Valparaíso S.A., ESVAL, filial de la Corporación de Fomento de la Producción, solicitó la autorización para que los vehículos de esa Empresa puedan circular los días sábados en la tarde, domingos y festivos sin el disco distintivo, debido a las necesidades de la Empresa.
+Decreto:
