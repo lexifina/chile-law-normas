@@ -1,0 +1,2 @@
+Artículo 1°: Esta Ordenanza regirá para todos los ruidos producidos en la vía pública, calles, plazas, paseos públicos, en el espacio aéreo, en las salas de espectáculos, centro de reuniones, casas o locales de comercio de todo género, iglesias y casas religiosas, y en todos los inmuebles y lugares en que se desarrollen actividades, públicas o privadas, así como en las casas habitación, individuales o colectivas.
+Se aplicará especialmente a restaurantes, bares, discoteques, quintas de recreo, fuentes de soda y salas de juego electrónicos.
