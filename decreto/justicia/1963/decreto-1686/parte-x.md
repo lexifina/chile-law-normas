@@ -1,0 +1,3 @@
+1.o- Concédese personalidad jurídica a la corporación denominada 'Círculo de Suboficiales y Carabineros en Retiro de San Vicente de Tagua - Tagua', con domicilio en San Vicente.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos en que dan testimonio las escrituras públicas de veintidós de Octubre de mil novecientos sesenta y dos, otorgada ante el notario de San Vicente, don Elías Faúndez Hidalgo, suplente del titular don Luis Bravo Jofré, y de tres de Abril del año en curso, otorgada ante este último funcionario.
+3.o.- Se declara que podrá permitirse el expendio de bebidas alcohólicas dentro del recinto social únicamente a los socios de dicho Círculo.
