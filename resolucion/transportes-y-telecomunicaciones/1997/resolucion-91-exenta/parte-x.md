@@ -1,0 +1,1 @@
+Derógase Resolución Exenta Nº 131 del 15 de septiembre de 1995, publicada en el Diario Oficial del 24 de noviembre de 1995, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la X Región.
