@@ -1,0 +1,1 @@
+Segundo.- Créase el Parque Nacional de Turismo "Los Pingüinos" que estará formado por los islotes "Santa Marta" y "Magdalena", situados en la parte nororiental del Estrecho de Magallanes, comuna, departamento y provincia de Magallanes. Los terrenos que forman el Parque Nacional indicado tienen una cabida aproximada de 97 hectáreas.
