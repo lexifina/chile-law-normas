@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica, Cristo Nos Hizo Libres", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de diciembre de 2002 y 21 de octubre de 2003, otorgadas en las Notarías Públicas de Puerto Varas, de don Orlando Vásquez Schwencke, la primera y de don Sergio Benedicto Elgueta Barrientos, la segunda.
