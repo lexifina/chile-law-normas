@@ -1,0 +1,4 @@
+1º Apruébase como texto Oficial del Código Penal el que se contiene en la presente edición:
+2º Un ejemplar de dicho texto autorizado con las firmas del Presidente de la República y del Ministro de Justicia y signado con el Sello del Ministerio de Justicia, se depositará en este Departamento de Estado, otro en la Secretaría de ambas ramas del Congreso Nacional y un último en la Contraloría General de la República:
+Dicho texto se tendrá por el auténtico del Código Penal y a él deberán conformarse las demás ediciones y publicaciones que del expresado Código se hagan; y
+3º La Editorial Jurídica de Chile procederá a dar cumplimiento a la obligación que le impone el artículo 4.o del Decreto Reglamentario Nº 4.862, de 1959, con respecto a todas las ediciones del Código Penal, que a virtud de dicho Reglamento y del presente Decreto tengan carácter Oficial.
