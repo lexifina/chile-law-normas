@@ -1,0 +1,1 @@
+Artículo 4.o- Si, por cualquier montivo, algún funcionario de los Servicios a que se refiere el artículo 1.o permanente, no tuviere vigente una calificación se tendrá por tal, para los efectos de lo dispuesto en el artículo 10.o, la última que le hubiere sido aplicada.
