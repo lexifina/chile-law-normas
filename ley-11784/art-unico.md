@@ -1,0 +1,3 @@
+"Artículo único.- Facúltase al Presidente de la República para disponer hasta la suma de seis millones de pesos ($ 6.000.000) con cargo al ítem 04/05/04/i/2 del presupuesto vigente del Ministerio del Interior.
+Esta suma se invertirá en la atención de los gastos que ocasione el viaje del Presidente de la República de Chile y su comitiva oficial a la ciudad de Arica, con motivo de la entrevista con el Presidente de la República de Bolivia, y en los gastos en que se incurra con motivo de los festejos programados.
+Deberá rendirse cuenta documentada a la Contraloría General de la República de las inversiones hechas con cargos a estos fondos".
