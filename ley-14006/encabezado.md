@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE VALPARAISO PARA DONAR A LA SOCIEDAD UNION MUTUALISTA DE AMBOS SEXOS, EL TERRENO DE SU PROPIEDAD QUE SEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
