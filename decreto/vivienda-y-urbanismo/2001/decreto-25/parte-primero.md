@@ -1,0 +1,6 @@
+Artículo primero: Modifícase el D.S. Nº 62 (V. y U.), de 1984, en la siguiente forma:
+a) Reemplázase el inciso tercero de su artículo 23, por el siguiente:
+"Durante el mismo plazo señalado en el inciso primero de este artículo, no podrá dársele a la vivienda otro destino que no sea habitacional. No se considerará cambio de destino para estos efectos la instalación en ella de un pequeño taller artesanal o de un pequeño comercio, o el ejercicio de una actividad profesional, siempre que subsista su principal destinación habitacional. Todo lo anterior es sin perjuicio de las enajenaciones que pudieren autorizarse de acuerdo a lo señalado en el artículo siguiente.".
+b) Suprímese el inciso segundo de su artículo 25, pasando sus actuales incisos tercero y cuarto a ser incisos segundo y tercero, respectivamente.
+c) Sustitúyese en el inciso tercero de su artículo 25, que ha pasado a ser inciso segundo, conforme a lo dispuesto en la letra anterior, la expresión "la infracción a las obligaciones señaladas", por la locución "la infracción a la obligación señalada".
+d) Sustitúyese en el inciso cuarto de su artículo 25, que ha pasado a ser inciso tercero, de acuerdo a lo dispuesto en la letra b) de este artículo, la expresión "la contravención a lo dispuesto en los incisos precedentes" por la locución "la contravención a lo dispuesto en el inciso primero".
