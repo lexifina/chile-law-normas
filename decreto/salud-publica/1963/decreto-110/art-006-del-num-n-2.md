@@ -1,0 +1,2 @@
+Artículo 6.°- Todo empleo a contrata de un profesional en un Servicio Público tendrá asignado el grado 5.° y, en consecuencia, le corresponderá el sueldo de ese grado, sin perjuicio de las asignaciones y demás beneficios a que tenga derecho por el cargo o función desempeñada.
+No obstante el profesional que ya pertenece a la planta y se le contrata además en otro cargo, estará sujeto a lo dispuesto en el artículo 14.° de este Reglamento.

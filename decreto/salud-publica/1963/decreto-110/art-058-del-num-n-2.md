@@ -1,0 +1,1 @@
+Artículo 58.°- En la calificación de la salud del profesional no representará motivo de disminución de nota el hecho de que en el período de trabajo haya sufrido una enfermedad, cualquiera que fuese su duración; pero las faltas habituales al trabajo por motivos de salud deberán disminuir esta nota.

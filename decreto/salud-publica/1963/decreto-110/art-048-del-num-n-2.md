@@ -1,0 +1,3 @@
+Artículo 48.°- El Jefe directo deberá poner en conocimiento del interesado, antes del 5 de Enero, la precalificación.
+Antes del 10 de Enero, el profesional podrá agregar los antecedentes que, en su opinión, puedan hacer que la Comisión Calificadora modifique la precalificación, antecedentes que se acumularán a ella y serán remitidos, junto con la misma, a la Comisión Calificadora antes del 15 de Enero.
+La precalificación de un profesional que haya servido bajo las órdenes de dos o más jefes directos, será efectuada por el último de ellos, siempre que haya servido bajo sus órdenes más de tres meses, en caso contrario, deberá precalificar el Jefe anterior.

@@ -1,0 +1,2 @@
+Artículo 79.°- Cuando por necesidades del Servicio un profesional estuviere imposibilitado, total o parcialmente, de hacer uso de su feriado anual, el Jefe correspondiente deberá dejar constancia escrita de este hecho.
+En tal caso, el profesional tendrá derecho a gozar o completar ese feriado al año siguiente, sin que pueda, nuevamente, negársele esta vez su derecho al feriado ordinario más la acumulación que corresponda, si prefiere efectuar esa acumulación.

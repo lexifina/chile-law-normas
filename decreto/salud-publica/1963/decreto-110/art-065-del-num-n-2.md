@@ -1,0 +1,1 @@
+Artículo 65.°- Las Comisiones Calificadoras iniciarán su labor en la segunda quincena del mes de Enero y darán término a su cometido antes del 15 de Febrero de cada año, debiendo dentro de este lapso notificar su calificación al profesional, quien deberá expresar su conformidad o disconformidad.

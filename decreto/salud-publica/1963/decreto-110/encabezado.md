@@ -1,0 +1,4 @@
+DEROGA LOS DECRETOS QUE SEÑALA Y APRUEBA EL REGLAMENTO PARA LA APLICACION DE LA LEY NUMERO 15.076, QUE FIJA EL NUEVO ESTATUTO PARA LOS MEDICO-CIRUJANOS, FARMACEUTICOS O QUIMICO-FARMACEUTICOS, BIOQUIMICOS Y CIRUJANOS DENTISTAS
+Santiago, 26 de Junio de 1963.- Hoy se decretó lo que sigue:
+Núm. 110.- Vista la facultad que me confiere el N.o 2 del artículo 72, de la Constitución Política del Estado.
+Decreto:

@@ -1,0 +1,1 @@
+Artículo 75.°- Cesará en el cargo el profesional que fuere calificado tres veces consecutivas en la Lista N.° 3, dos veces consecutivas en la Lista N.° 4 o que figurare tres años consecutivos en las Listas N.° 3 y 4.

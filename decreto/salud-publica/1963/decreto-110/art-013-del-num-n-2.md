@@ -1,0 +1,7 @@
+Artículo 13.°- Los profesionales funcionarios que desempeñen un cargo en propiedad, serán encasillados en el respectivo Servicio Público en un escalafón de cinco grados para cada profesión y en la siguiente proporción:
+En el grado 1.°, hasta el 10 % del total de los médico-cirujanos, cirujanos dentistas, farmacéuticos o químico-farmacéuticos o bio-químicos en funciones, según corresponda;
+En el grado 2.°, hasta el 15 %;
+En el grado 3.°, hasta el 20 %, En el grado 4.°, hasta el 30 %; y En el grado 5.°, hasta el 25 % restante.
+Estas proporciones deberán ser ajustadas al 31 de Diciembre de cada año en relación a los profesionales en funciones a esa fecha y no podrá significar disminución de los grados de que gocen.
+En el caso de producirse una disminución de las disponibilidades correspondientes a cada grado, no podrá efectuarse ascenso alguno a ese o a esos grados hasta tanto no se alcance nuevamente la igualdad entre el número de grados correspondientes y de profesionales en él, menos uno, a lo menos. Por ejemplo, si aplicando las normas sobre proporcionalidad, resulta que en un año corresponden 100 profesionales en grado 1.° y existen 120 en el mismo grado, no se producirán ascensos a ese grado hasta que el número de profesionales en él haya disminuido a 99.
+Anualmente los Servicios remitirán a la Contraloría General de la República las nóminas de los profesionales funcionarios que han dejado de pertenecer a ellos y que no hayan producido vacantes de grado en razón de lo expresado en el inciso anterior.

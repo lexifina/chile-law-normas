@@ -1,0 +1,2 @@
+ARTICULOS TRANSITORIOS {Arts. 1-7} Artículo 1.°- Para el debido control de las incompatibilidades horarias, los Servicios Públicos y los Empleadores Particulares remitirán a los Colegios Profesionales correspondientes, dentro de sesenta días, contados desde la publicación del presente Reglamento, una nómina de los decretos de nombramiento o de los contratos de trabajo de sus profesionales en actual servicio.
+Dentro del mismo plazo, los Empleadores Particulares, deberán, además cumplir igual obligación respecto de la Contraloría General de la República.

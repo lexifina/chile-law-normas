@@ -1,0 +1,1 @@
+Artículo 2.°- Para los efectos de la confección de los Escalafones de Mérito, correspondientes al año 1963, los Servicios Públicos se atendrán a los Reglamentos de Calificaciones vigentes respecto de ellos en el año 1962.

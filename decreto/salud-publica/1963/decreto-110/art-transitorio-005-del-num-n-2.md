@@ -1,0 +1,2 @@
+Artículo 5.°- Tendrán derecho al reconocimiento del tiempo servido como becario, de conformidad con lo dispuesto en el artículo 2.° transitorio de la ley, para todos los efectos legales y previsionales, los médicos que a la fecha de publicación de la ley N.° 15.021, tuvieron o tenían la calidad indicada.
+Asimismo, tendrán derecho al pago de los quiquenios que se les reconozcan, a contar desde la fecha de publicación de la ley N.° 15.021.

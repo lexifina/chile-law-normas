@@ -1,0 +1,1 @@
+Artículo 6.°- Para la calificación hasta 1962 inclusive, y para los efectos de lo dispuesto en el artículo 66.° del presente Reglamento la determinación del promedio se hará por vía administrativa en la Jefatura Superior del Servicio Público correspondiente.

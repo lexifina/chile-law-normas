@@ -1,0 +1,2 @@
+Artículo 53.°- Para apreciar el criterio médico-social, cuando se trate de funciones curativas, se considerará la solicitud con que el profesional atiende habitualmente a los pacientes, así como la oportunidad y prontitud en el diagnóstico y tratamiento, que den lugar a una reintegración rápida del paciente a sus ocupaciones, sin dispendio innecesario para la Institución.
+En las demás actividades funcionarias, este criterio se apreciará en la forma que para cada una de ellas establezca la respectiva institución.
