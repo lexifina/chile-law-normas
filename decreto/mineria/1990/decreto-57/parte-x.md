@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de Marzo de 1990 la renuncia presentada por el señor Feruccio Barison Roberts, a las funciones que como Secretario Regional Ministerial de Minería, desempeñaba en la Quinta Región de Valparaíso, para las cuales fue designado por el Decreto Supremo No. 18 de 06 de Marzo de 1989.
