@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Special Olympics Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de julio y 16 de diciembre de 2004, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo Hurtado Morales, la primera, y don Jaime Bernales Larraín, suplente del titular don Jaime Bernales Valenzuela, la segunda.
