@@ -1,0 +1,1 @@
+Artículo decimoctavo.- Con el fin de resguardar la seguridad de las instalaciones y de acuerdo a lo señalado en el artículo 5° del D.S. N°254, de 1995, de Economía, el titular de la concesión deberá contar con un informe de auditoría técnica independiente.
