@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese por gracia, a doña Eulalia Ruiz, viuda de Salcedo, madre del capitan don Guillermo Salcedo, muerto en servicio del pais, una pension equivalente a lo que señala la lei de 22 de Diciembre de 1881 a la viuda del capitan muerto en accion de guerra.
