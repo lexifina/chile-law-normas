@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Tripulantes Jubilados de Alta Mar para Buques Tanques, Petroleros, Gaseros, Metaleros, Graneleros y Cargueros, SINTRIPET, ex SONAP", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 14 de Octubre de 1983 y 20 de Septiembre, 15 de Octubre, y 29 de Noviembre de 1984, otorgadas ante el Notario Público de Valparaíso, don Eduardo Bravo Ubilla.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
