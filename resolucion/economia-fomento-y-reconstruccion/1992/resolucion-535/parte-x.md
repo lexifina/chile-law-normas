@@ -1,3 +1,0 @@
-Por Resolución Nº 535 de 5 de Junio de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA EL GOLFO S.A., R.U.T.
-Nº 96.237.000-4, domiciliada en la ciudad de Talcahuano, calle Colón Nº 2400, para ampliar actividades pesqueras, que tiene autorizada por Resolución Nº 1150, de 1988, de esta Subsecretaría, en orden a operar la embarcación "Queilén" en el litoral de la V a VII y IX a X Región, con cerco, donde podrá extraer los siguientes recursos hidrobiológicos: Agujilla, Cabinza, Merluza de cola.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
