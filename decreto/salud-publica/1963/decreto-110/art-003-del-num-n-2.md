@@ -1,0 +1,6 @@
+Artículo 3.°- Para las Universidades del Estado o reconocidas por éste, sólo regirán las normas siguientes:
+a) Las contenidas en el artículo 15.° de la ley, sobre horario de tabajo. Para los efectos de las incompatibilidades horarias se entenderá que una hora a la semana de docencia o de investigación universitaria equivale a una hora de trabajo profesional a la semana, y
+b) Las contempladas en la ley sobre remuneraciones. No obstante, las Universidades del Estado, con autorización del Presidente de la República, podrán establecer un régimen especial que, dentro de sus disponibilidades presupuestarias, contemple remuneraciones superiores para los profesionales que se acojan a dedicación exclusiva.
+En consecuencia, los profesionales funcionarios dependientes de las Universidades del Estado se regirán por los reglamentos que aprueben sus respectivos Consejos, en uso de la potestad reglamentaria que les corresponde de conformidad a sus Leyes Orgánicas y la que se le concede por el inciso final del artículo 2.° de la ley.
+Con todo, las disposiciones reglamentarias que aprueben las Universidades del Estado estarán sujetas a los límites legales establecidos en el citado artículo 2.° de la ley, respecto de las materias que allí se señalan.
+Para las Universidades del Estado regirán además, las disposiciones contenidas en el Título VII de la ley.

@@ -1,0 +1,1 @@
+Artículo 12.°- Los profesionales funcionarios que durante veinte años presten servicios de guardia nocturna o en días festivos, tendrán preferencia para ocupar cargos vacantes de su misma especialidad y horario pero que no impliquen esa modalidad de trabajo; mientras tanto, el empleador tomará las medidas necesarias para liberarlos de aquella obligación.

@@ -1,0 +1,2 @@
+Artículo 32.°- El decreto o contrato de nombramiento deberá señalar las asignaciones que le correspondan al profesional.
+La no determinación de las asignaciones señaladas por parte del empleador dará derecho al profesional para exigir el pago de una asignación equivalente al término medio de los porcentajes señalados en los artículos anteriores, salvo cuando esté establecido un tanto por ciento automáticamente determinable, en cuyo caso podrá exigir el pago de la asignación que le corresponda.

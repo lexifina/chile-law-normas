@@ -1,0 +1,1 @@
+Artículo 73.°- Se entenderá por Jefes Superiores Médico, Dental o Químico-Farmacéutico las personas que hayan desempeñado en la institución de que se trate los cargos de más alta autoridad dentro de las respectivas profesiones.

@@ -1,0 +1,2 @@
+Artículo 19.°- Los escalafones deberán confeccionarse con los antecedentes reunidos hasta el 30 de Marzo, una vez terminado el proceso de calificación, y deberán publicarse anualmente en el mes de Mayo.
+Los escalafones definitivos deberán remitirse a la Contraloría General de la República antes del 30 de Junio de cada año, y regirán por todo el año calendario en que fueron confeccionados, esto es, desde el 1.° de Enero al 31 de Diciembre de dicho año.

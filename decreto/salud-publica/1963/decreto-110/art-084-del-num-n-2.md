@@ -1,0 +1,2 @@
+Artículo 84.°- Deberán ser de jornada completa los cargos de farmacéuticos o químico-farmacéuticos cuya función implique inspeccionar el ejercicio profesional de otros farmacéuticos o químico-farmacéuticos o farmacias o establecimientos productores o distribuidores de productos farmacéuticos o alimentos, ya sea directamente o por la realización de exámenes de laboratorios de control de productos.
+Estos funcionarios quedarán inhabilitados para el ejercicio de la profesión, tanto libremente como en otros cargos o empleos públicos o particulares.

@@ -1,0 +1,1 @@
+Artículo 7.°- Los aumentos de asignaciones que se produzcan como consecuencia de la aplicación de la ley o del presente Reglamento, no significará modificación de los cargos que sirven los profesionales funcionarios.

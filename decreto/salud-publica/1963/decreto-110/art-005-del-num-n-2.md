@@ -1,0 +1,6 @@
+Artículo 5.°- Para la provisión de los cargos se considerarán las siguientes especialidades:
+a) Para Medicina: Anatomía Patológica; Cirugía; Anestesiología; Cancerología; Cirugía del Tórax; Cirugía Infantil; Dermatología y Veneorología; Enfermedades Infecciosas; Ginecología y Obstetricia; Laboratorio (Microbiología); Medicina General; Medicina Interna; Medicina Física y Rehabilitación; Medicina Legal; Neurocirugía; Oftalmología; Ortopedia y Traumatología; Otorrinolaringología; Pediatría; Psiquiatría; Neurología; Radiología (Radiodiagnóstico); Radioterapia (Roentgen, Curie y Cobaltoterapia); Salud Pública; Tisiología; Transfusiones y, Urología.
+b) Para Dentística: Odontología General; Odonto-Pediatría; Ortodoncia; Prótesis; Radiología Dental y, Cirugía Máxilo-Facial.
+c) Para Farmacia: Farmacia; Laboratorio
+Químico-Farmacéutico de producción; Laboratorio Clínico; Laboratorio Bromatológico; Laboratorio de Análisis; Laboratorio Toxicológico y, Laboratorio de Investigación o Experimentación.
+d) Para Bio-Química: Laboratorio Clínico; Laboratorio de Productos Biológicos; Laboratorio Bromatológico; Laboratorio de Análisis; Laboratorio Toxicológico y, Laboratorio de Investigación o Experimentación.

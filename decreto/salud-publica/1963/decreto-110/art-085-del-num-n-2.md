@@ -1,0 +1,1 @@
+Artículo 85.°- Se entenderá por beca, para los efectos de la ley, el conjunto de beneficios otorgados a un profesional, que a su vez contrae determinadas obligaciones, para que perfeccione sus conocimientos en una rama de su profesión.

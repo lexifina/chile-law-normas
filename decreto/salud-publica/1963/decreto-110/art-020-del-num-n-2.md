@@ -1,0 +1,2 @@
+Artículo 20.°- Los profesionales funcionarios gozarán del sueldo base mensual del grado 5.° por cada doce horas semanales de trabajo, el que será equivalente a un tercio del sueldo mensual asignado a la 7a. categoría de la Escala Directiva, Profesional y Técnica establecida en el DFL. N.° 40, de 1959. Además, gozarán de una asignación no imponible de E° 15,- mensuales, por cada seis horas semanales de trabajo.
+Toda hora semanal de trabajo o fracción de hora, será pagada en proporción al sueldo señalado en el inciso anterior.
