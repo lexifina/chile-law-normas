@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación contra la Epilepsia Valdivia", con domicilio en la Provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de Junio de 1989 y 25 de Mayo de 1990, otorgadas ante el Notario Público de Valdivia, doña Carmen Podlech Michaud.
