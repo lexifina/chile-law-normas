@@ -1,0 +1,3 @@
+1º Declárase que el Agente de la Sucursal en Chile del Republic National Bank of New York, ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con HSBC Bank USA, con lo cual el banco resultante de la fusión pasó a denominarse HSBC Bank USA.
+2º Apruébase el cambio de nombre de la Sucursal en Chile del Republic National Bank of New York, la que pasará a denominarse HSBC Bank USA.
+Inscríbase en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de sesenta días contados desde la fecha de esta resolución.-
