@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Carlos Gallagher Agüero, 2 años, 8 meses y 29 días que prestó servicios como profesor especial de agricultura en las Escuelas Primarias de la provincia de Santiago, durante el lapso comprendido entre 2 de Abril de 1922 y el 31 de Diciembre de 1924.
