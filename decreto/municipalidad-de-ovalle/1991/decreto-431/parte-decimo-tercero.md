@@ -1,0 +1,1 @@
+IV. DE OTROS RUIDOS MOLESTOS. {ARTS. 13-14} Décimo Tercero: La ferias de diversiones carrouseles o cualquier otro entretenimientos semejantes podrán usar aparatos musicales siempre que sus parlantes sean orientados hacia el interior del recinto, a volumen moderado y sólo entre las 10,00 y las 23,00 hrs.
