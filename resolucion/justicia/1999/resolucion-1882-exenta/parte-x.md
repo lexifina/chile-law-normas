@@ -1,0 +1,1 @@
+Créase, a contar del día 16 de agosto de 1999, la Oficina de Registro Civil e Identificación de Los Cerrillos, con jurisdicción sobre la circunscripción del mismo nombre, creada por decreto exento Nº428 de 1992, del Ministerio de Justicia, la que se separará de la circunscripción de Maipú, a la que se encuentra actualmente anexada.
