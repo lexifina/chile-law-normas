@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Cristiana de Jóvenes de Iquique", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 05 de junio de 1984 y 23 de Julio de 1990 otorgadas ante el Notario Público de Iquique, don Jorge Tomás Agurto Chamorro.
