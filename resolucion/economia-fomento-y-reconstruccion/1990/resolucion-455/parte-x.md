@@ -1,0 +1,6 @@
+Por Resolución No. 455, de 09 de Marzo de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Rudecindo del Carmen Merino Fernández, RUT No. 7.418.178 - 3, domiciliado en la ciudad de Puerto Varas, calle Capitán Gallardo No. 100, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Bancos de Coihuin, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 30.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Na cional de Pesca con el Ordinal No. 2138 y la Carta del Instituto Hidrográfico de la Armada No. 704:
+Vértice A Latitud 41° 31' 13,22" S Longitud 72° 51' 25,13" W
+Vértice B Latitud 41° 31' 15,10" S Longitud 72° 51' 21,67" W
+Vértice C Latitud 41° 31' 06,70" S Longitud 72° 51' 14,10" W
+Vértice D Latitud 41° 31' 04,86" S Longitud 72° 51' 17,56" W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
