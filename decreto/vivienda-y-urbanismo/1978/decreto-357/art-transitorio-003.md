@@ -1,3 +1,0 @@
-Artículo 3°.- Durante el año 1975, se aplicará el artículo 5°. a todos los contratos de arrendamiento que celebren como arrendatarios, sobre cualquier bien raíz urbano, los servicios, instituciones y empresas del sector público.
-Lo anterior se aplicará también a las convenciones que tengan por objeto obtener el uso o goce de un inmueble.
-No obstante lo dispuesto en los incisos precedentes por resolución fundada del Subsecretario correspondiente, previo informe del Jefe del Servicio interesado, en el caso de los servicios fiscales, o del Jefe Superior respectivo, en el caso de las instituciones y empresas descentralizadas, se podrá pactar por el año 1975 una renta de arriendamiento superior.
