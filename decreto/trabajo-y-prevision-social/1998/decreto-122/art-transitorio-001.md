@@ -1,0 +1,2 @@
+Artículo 1º Transitorio: A los remanentes que se produjeren al final del ejercicio correspondiente al año 1998, les será aplicable lo dispuesto en el artículo 15 del presente reglamento.
+Si al final del ejercicio del año 1999 quedaren remanentes en las cuentas de excedentes, éstos deberán destinarse necesariamente al programa de becas de capacitación a que se refiere el artículo transitorio siguiente.
