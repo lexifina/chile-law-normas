@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Ilustre Municipalidad de Curepto, a la Intendencia de la Región del Maule y a la División de Gobierno Interior; y publíquese en el Diario Oficial.- Emilia del Picó Fiedler, Gobernadora Provincial Talca.- Carlos Williams Fuentes, Asesor Jurídico Gobernación Provincial Talca.
