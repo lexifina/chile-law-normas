@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Club Deportivo de Rayuela "Unión La Higuera", Unidad Vecinal No.
+28, Comuna de Cerro Navia (ex Club Deportivo "Unión La Higuera", Unidad Vecinal No. 59, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1.168 de 31 de Octubre de 1984, Diario Oficial 32.047 de 1984, Expediente 5.492, Región Metropolitana.
