@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 1.411 de fecha 11 de mayo de 1989, de la Subsecretaria de Educación Pública, se aprobaron las adecuaciones introducidas en las carreras de Programación de Aplicaciones y Administración mención Finanzas del Centro de Formación Técnica CPEC de Temuco, las que podrán aplicarse a contar del año 1989.
