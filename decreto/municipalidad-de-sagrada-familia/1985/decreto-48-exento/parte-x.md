@@ -1,0 +1,6 @@
+1.- Agrégase al Art. 5° de la Dirección de Obras, de la Ordenanza Local, sobre derechos municipales por concesiones, permisos y servicios, promulgados a través del decreto alcaldicio No. 78 del 29.10.80, publicado en el Diario Oficial con fecha 22 de Enero de 1981, lo siguiente:
+A) Exímese del pago de derechos municipales de edificación a la reconstrucción de viviendas que hubieren de ser demolidas debido a los daños sufridos a consecuencia del sismo del 3 de Marzo de 1985 y ubicadas en esta comuna.
+B) Para acogerse a esta disposición bastará un certificado otorgado por la Dirección de Obras Municipales en el que se acredite que la propiedad se encuentra inhabitable o deteriorada como resultado de dicho sismo.
+C) La exención contemplada en la letra A) del pte. decreto tendrá una vigencia de 3 años a contar del 04.03.85.
+D) Lo dispuesto en el pte. decreto alcaldicio debe entenderse referido también al pago de derechos municipales que deben efectuarse para reparar las viviendas dañadas por dicho fenómeno sísmico, exención que tendrá la misma vigencia y que empezará a regir a contar de lo establecido en la letra C) del pte. decreto alcaldicio.
+E) A lo anterior se deberá agregar también, un Informe del Depto. Social Comunal.
