@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Viviendas y Servicios Habitacionales Villa Caicaen Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, los que se contienen en el documento protocolizado con fecha 20 de noviembre de 1991, ante el Notario Público de Santiago don Humberto Santelices Narducci, bajo el número 599.
