@@ -1,0 +1,3 @@
+DESIGNA AL DR. MANUEL ADRIAN INOSTROZA PALMA COMO DIRECTOR DEL "CENTRO DE REFERENCIA DE SALUD DE PEÑALOLEN CORDILLERA ORIENTE"
+Núm. 8.- Santiago, 24 de enero de 2002.- Visto: lo dispuesto en el artículo 6º de la ley Nº 19.650; en los artículos 5º, 13º, 14º, 20º, 21º y 5º transitorio del decreto con fuerza de ley Nº 30, de 2000, del Ministerio de Salud; en los artículos 4º inciso primero, 7º letra c) y 14º de la ley Nº 18.834; en los artículos 4º y 6º del decreto ley Nº 2.763 de 1979 y teniendo presente las facultades que me confiere el artículo 32, Nº 12 de la Constitución Política de la República de Chile.
+D e c r e t o:
