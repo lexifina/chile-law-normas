@@ -1,0 +1,3 @@
+Artículo 4: Es obligación de los vecinos y comerciantes, mantener en forma permanente el aseo de las veredas en todo el frente de los predios que ocupan a cualquier título, de los espacios de tierra destinados a jardines que se encuentran en ellos y así mismo tomar todas medidas necesarias para evitar estancamientos de aguas y mantenerlas libre de todo tipo de malezas.
+Las obligaciones anteriores deberán cumplirse diariamente o cuando las circunstancias lo ameriten, adoptando en todo momento las medidas pertinentes que involucren el mínimo de molestias a los transeúntes, suspendiéndolas a su paso.
+El producto de la limpieza deberá recogerse y almacenarse junto con los demás residuos domiciliarios a fin de que sean retirados por los vehículos del servicio de aseo.

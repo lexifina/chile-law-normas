@@ -1,0 +1,1 @@
+Artículo 14: Los establecimientos comerciales podrán hacer uso del servicio de aseo domiciliario siempre y cuando sus residuos no excedan los 200 litros diarios en promedio. Los que sobrepasen esta cantidad deberán utilizar sistemas propios de eliminación, previa autorización municipal.
