@@ -1,0 +1,1 @@
+Artículo 1.° Las disposiciones reglamentarias en actual vigencia de las ex Direcciones Generales de Obras Públicas, de Pavimentación y de Agua Potable y Alcantarillado, seguirán rigiendo hasta que se modifiquen o reemplacen, siempre que no sean contrarias a los preceptos del presente decreto con fuerza de ley.
