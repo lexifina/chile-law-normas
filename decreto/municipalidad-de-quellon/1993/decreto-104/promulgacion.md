@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Us., Intendente Regional X Región de Los Lagos, transcríbase a las unidades municipales y hecho archívese.- Osvaldo I. Haro Uribe, Alcalde.- Ricardo Pacheco Morales, Secretario Municipal.
