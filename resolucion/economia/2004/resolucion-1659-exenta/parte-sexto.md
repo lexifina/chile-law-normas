@@ -1,0 +1,2 @@
+Sexto: Una vez aceptada la solicitud por parte del Servicio Nacional de Pesca, se deberá presentar el formulario, con la aceptación debidamente firmada y timbrada a la autoridad marítima correspondiente al puerto de recalada, para solicitar la recepción de la nave pesquera extranjera.
+Si la solicitud es rechazada, el Servicio devolverá al solicitante el formulario, debidamente firmado y timbrado en la sección "Rechazo".

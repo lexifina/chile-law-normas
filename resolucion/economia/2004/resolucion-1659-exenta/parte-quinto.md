@@ -1,0 +1,2 @@
+Quinto: Las naves autorizadas a ingresar a puerto serán inspeccionadas a su recalada, en cuanto a la verificación de la información proporcionada en el formulario de solicitud de acceso. Para este efecto, se deberán dar las facilidades para que los inspectores realicen dicha inspección.
+Si como resultado de la inspección se comprueba que la información proporcionada a través del formulario de solicitud de acceso a puerto, o parte de ella, es falsa, las autoridades nacionales podrán dejar sin efecto la autorización otorgada, y exigir la salida del puerto de la nave.
