@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- E. FREI M.- Eduardo León Villarreal.- Ramón Valdivieso Delaunay.
+Lo que comunico a U. para su conocimiento.- Saluda a U.- Alvaro Covarrubias B., Subsecretario de Previsión Social.-

@@ -1,0 +1,1 @@
+Artículo 19°.- El personal de la municipalidades que desempeñe funciones médicas y sanitarias pasará a la planta del Servicio Nacional de Salud y la corporación podrá eliminarlo de la planta de su personal.
