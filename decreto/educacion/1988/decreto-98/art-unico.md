@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 20 de enero del presente año, a don Manuel Florencio Achondo Guzmán, R.U.T. No. 5.441.816-5, Ingeniero de Ejecución en Electrónica, Magister en Ciencias, como Rector de la Universidad de Antofagasta.
