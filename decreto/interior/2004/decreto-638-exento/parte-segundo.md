@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase al señor Gobernador de Cachapoal para que en el desempeño de sus funciones, pueda guardar en su domicilio particular, ubicado en La Calera s/n el vehículo asignado a su uso, adoptando los resguardos procedentes.
