@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República de Chile, transcríbase a las Unidades Municipales que corresponda y archívese.- Manuel Rojas del Río, Alcalde.- Vivianne Galle Arroyo, Secretaria Municipal.
