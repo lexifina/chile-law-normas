@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Marambio Henríquez", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 28 de abril de 2004, otorgada en la Notaría Pública de Santiago de don Sergio Carmona Barrales.
