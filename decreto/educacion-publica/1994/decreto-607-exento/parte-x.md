@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación N° 607 de 13 de diciembre de 1994, se han aprobado planes especiales de estudio para el Colegio "The Antofagasta British School" de Antofagasta, los que se aplicarán a partir de 1995.
