@@ -1,0 +1,7 @@
+Por resolución Nº 420, de 25 de Abril de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Miguel Alvaro Rivera Pizarro, R.U.T. Nº 7.246.350-1, domiciliado en la localidad de Guanaqueros, calle Brisas Marinas Nº F-14, Coquimbo, para ampliar las actividades pesqueras que tiene autorizadas por resolución Nº 96, de 1985, de esta Subsecretaría, en orden a operar un establecimiento de cultivo de Ostión del Norte, en un sector de Bahía Guanaqueros, Comuna de Coquimbo, Provincia de Elqui, IV Región, en porciones de agua ubicadas dentro de un área de 230.000 m2., cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Nº Ordinal 715 a y b:
+Vértice A Lat. 30º 11' 12,00"S Long. 71º 26'15,60"W.
+Vértice B Lat. 30º 11' 12,00"S Long. 71º 26'00,00"W.
+Vértice C Lat. 30º 11' 28,00"S Long. 71º 26'15,60"W.
+Vértice D Lat. 30º 11' 28,00"S Long. 71º 26'00,00"W.
+Las semillas del recurso deberán provenir de centros de cultivo autorizados en la Región o mediante la instalación de colectores larvales en las Bahías de Tongoy y Guanaqueros, previa autorización de esta Subsecretaría.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo con las disposiciones legales o reglamentarias vigentes o que se establezcan.
