@@ -1,0 +1,3 @@
+AUTORIZA A LA I. MUNICIPALIDAD DE LONCOCHE PARA CONTRATAR DIRECTAMENTE UNO O MAS EMPRESTITOS QUE PRODUZCAN HASTA LA SUMA DE $ 10.000.000
+Por cuanto el H. Congreso Nacional ha dado su aprobación siguiente
+Proyecto de ley:
