@@ -1,0 +1,3 @@
+SUPLEMENTA PRESUPUESTO CORRIENTE DE ENTRADAS Y GASTOS DE LA JUNTA NACIONAL DE JARDINES INFANTILES Núm. 438.- Santiago, 4 de Junio de 1976.- Vistos: El decreto ley N° 1.278, de fecha 28 de Noviembre de 1975, que aprobó la Ley de Presupuesto vigente.
+El oficio circular N° 29, de fecha 25 de Mayo de 1976, del señor Ministro de Hacienda.
+Los antecedentes proporcionados por la Junta Nacional de Jardines Infantiles, lo dispuesto en la ley N° 17.301 y demás disposiciones legales vigentes, las necesidades del Servicio que hacen necesario suplementar el Presupuesto Corriente de Entradas y Gastos y efectuar los traspasos de fondos correspondientes al año 1976, Decreto:
