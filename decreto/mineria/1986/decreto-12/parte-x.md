@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del 28 de Febrero de 1986, la renuncia presentada por el General (I) de Carabineros don Rubén Schindler Contardo (RUT 2.251.462-8), al cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, en el cual fue designado por decreto No. 64 de 12 de Abril de 1979.
+2°.- Desígnase, a contar desde el 28 de Febrero de 1986, Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, a don Patricio Jarpa Yáñez (RUT 1.702.877-4), quien asumirá sus funciones en la fecha indicada.
