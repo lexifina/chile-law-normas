@@ -1,0 +1,1 @@
+1. Otórgase Reconocimiento Oficial a la Escuela de Conductores Profesionales Automóvil Club de Chile Ltda., representada por Fernando Araya Granifo, para impartir los cursos conducentes a la obtención de licencia profesional, en la sede ubicada en Ibieta Nº09, Rancagua.
