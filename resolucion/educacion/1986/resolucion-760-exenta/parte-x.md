@@ -1,0 +1,3 @@
+Por Resolución Exenta No. 760, de fecha 01 de Abril de 1986, del Subsecretario de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica CEPA de la III Región, de la carrera y título técnico que se indica para impartirse a contar del año 1986:
+Carrera: Técnico en Auditoría. Título: Técnico en Auditoría.
+Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por Resolución Exenta de Educación No. 2.573 de 1982, para el Centro mencionado.
