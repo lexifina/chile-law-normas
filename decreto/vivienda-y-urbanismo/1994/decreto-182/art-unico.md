@@ -1,0 +1,4 @@
+Artículo único.- Modifícase la Ordenanza General de Urbanismo y Construcciones, en su texto fijado por D.S.
+N° 47 (V. y U.), de 1992, en el sentido de reemplazar el número 2. de su artículo 7.3.3. por el siguiente:
+"2. Alcantarillado: conexión a red pública si ésta existe. En su defecto, redes colectivas conectadas a baterías de fosas sépticas y drenes. Excepcionalmente se aceptarán sistemas de alcantarillado domiciliario unitario en predios de una superficie mínima de 1.000 m2, la que se podrá disminuir hasta 300 m2 si se cuenta con un suministro de agua potable a través de redes públicas. Todas las soluciones deberán ser aprobadas por el Ministerio de Salud.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
