@@ -1,11 +1,8 @@
 1.- Modifícase la Ordenanza Local sobre Derechos Municipales de la I. Municipalidad de Las Condes, contenida en el texto refundido que se fijó por decreto alcaldicio sección 1ª Nº 774 de 13 de marzo de 2001, modificada por el decreto alcaldicio sección 1ª Nº 1.573 de 12 de junio de 2001, en los siguientes términos:
 I.- Modifícase el artículo sexto en lo siguiente:
 a) Reemplázase el Nº 4 por el siguiente:
-U.T.M.
-4.- Los servicios de bodegaje de letreros,
-atriles, vehículos de vendedores
-ambulantes o demás especies encontradas
-en la vía pública, diario por m3 o
+U.T.M. 4.- Los servicios de bodegaje de letreros,
+atriles, vehículos de vendedores ambulantes o demás especies encontradas en la vía pública, diario por m3 o
 fracción ocupado 0,05
 b) Agrégase el siguiente Nº 5 nuevo
 5.- Servicios de bodegaje de elementos retirados
@@ -27,39 +24,38 @@ capacidad, de estacionamiento de
 vehículos (por vehículo mensual) 1,0
 iv) Motocicletas, motonetas, bicimotos y
 otros similares, por vehículo anual 1,0
-Estarán exentos de pago de los derechos establecidos en el presente artículo, los permisos que se otorguen al Cuerpo Diplomático y Consular acreditado ante el Gobierno de Chile y las Corporaciones que no persiguen fines de lucro.
+Estarán exentos de pago de los derechos
+establecidos en el presente artículo, los
+permisos que se otorguen al Cuerpo Diplomático
+y Consular acreditado ante el Gobierno de
+Chile y las Corporaciones que no persiguen
+fines de lucro.
 c) En el acápite estacionamiento reservado para taxis agrégase el siguiente inciso final nuevo.
 El beneficiario podrá pagar el valor espacio/vehículo/semestral en una cuota o dividida en cuotas mensuales. En caso de pagar en una cuota el valor semestral, por anticipado, tendrá un descuento del 40% de su valor.
 Se incorpora inciso primero
 d) Acápite estacionamiento Reservado para residentes se reemplazan los siguientes incisos primeros y segundo nuevos.
-El monto a pagar por el derecho de uso de estacionamiento reservado, será de 0,42 U.T.M. semestrales por beneficiario/vehículo.
+El monto a pagar por el derecho de uso de estacionamiento reservado, será de 0,42 U.T.M.
+semestrales por beneficiario/vehículo.
 Los derechos indicados deberán ser pagados semestralmente, por anticipado, como máximo hasta el tercer día hábil anterior al semestre que se paga, a la U.T.M. vigente.
 III.-Modifícase el artículo 9º, en los siguientes términos siguientes:
 a) Elimínanse los números 18 y 26, pasando los actuales números 24, 25, 30, 31, 32 y 33, a ser los números 20, 21, 25, 26, 27 y 28, respectivamente.
 b) Reemplázase el Nº 4 por el siguiente:
-U.T.M.
-4.- Cambio de clase o extensión a otras
-clases adicionales a las ya autorizadas
-a conductores que están en posesión de
-licencias conforme a la ley Nº 18.290 o
+U.T.M. 4.- Cambio de clase o extensión a otras
+clases adicionales a las ya autorizadas a conductores que están en posesión de licencias conforme a la ley Nº 18.290 o
 ley Nº 19.495 0,25
 c) Reemplázase el Nº 6 por el siguiente:
 6.- Repetición de examen teórico o práctico
-o nuevo examen para controles si existe
-mejora en la patología que se manifestó
+o nuevo examen para controles si existe mejora en la patología que se manifestó
 en 1er. examen 0.20
 d) Reemplázase el Nº 7 por el siguiente:
-7.- Cambio de domicilio en licencia de conducir
-u otro dato que no signifique examinar al
-conductor (cambio de nombre por sentencia
+7.- Cambio de domicilio en licencia de conducir u otro dato que no signifique examinar al conductor (cambio de nombre por sentencia
 judicial o cambio de otra información) 0,10
 e) Reemplázase el Nº 15 por el siguiente:
 15.- Control semestral para conductores con
 licencias clase A1, A2, B, C, D, ley
 Nº 18.290 y clase A1, A2, A3, A4, A5, B,
 C, D, F, ley Nº 19.495 0,10
-U.T.M.
-f) Reemplázase el Nº 16 por el siguiente:
+U.T.M. f) Reemplázase el Nº 16 por el siguiente:
 16.- Control anual para conductores con
 licencia clase A1, A2, B, C, D, ley
 Nº 18.290 y clase A1, A2, A3, A4,
@@ -79,19 +75,14 @@ con licencia clase B, C, D, F y clases
 A1, A2, A3, A4, A5, ley Nº 18.290,
 modificada por ley Nº 19.495 0,25
 j) Reemplázase el Nº 23 por el siguiente:
-23.- Control cada cuatro años para conductores
-con licencia clase B, C, D, F y clases A1,
-A2, A3, A4, A5, ley Nº 18.290 modificada
+23.- Control cada cuatro años para conductores con licencia clase B, C, D, F y clases A1, A2, A3, A4, A5, ley Nº 18.290 modificada
 por ley Nº 19.495 0,30
 k) Reemplázase el Nº 24 por el siguiente:
-24.- Control cada cinco años para conductores
-con licencia clase B, C, D, F, ley Nº
+24.- Control cada cinco años para conductores con licencia clase B, C, D, F, ley Nº
 18.290 modificada por ley Nº 19.495 0,35
 U.T.M.
 l) Incorpórase el Nº 29 nuevo siguiente:
-29.- Prórroga de licencias profesionales clase
-A1 y A2 otorgadas de acuerdo al decreto
-supremo Nº 25/2000 del Ministerio de
+29.- Prórroga de licencias profesionales clase A1 y A2 otorgadas de acuerdo al decreto supremo Nº 25/2000 del Ministerio de
 Transportes y Telecomunicaciones 0,10
 IV.- Agréganse los siguientes incisos finales al artículo 10º
 El Alcalde podrá rebajar hasta en un 100% (cien por ciento) los derechos municipales establecidos en este artículo, previo Informe socioeconómico del propietario del vehículo emitido por una Asistente Social de la Municipalidad correspondiente al domicilio de este último e Informe favorable de la Dirección de Tránsito y Transporte Público.
@@ -111,7 +102,7 @@ VI.- Modifícase en el artículo 17 en lo siguiente:
 a) Elimínase el número 16,
 b) Incorpórase el siguiente inciso final :
 El Alcalde podrá rebajar a la mitad los derechos municipales señalados en el número 9 del artículo 16º, cuando se trate de viviendas sociales construidas según convenio celebrado entre la Municipalidad de Las Condes y el Serviu Metropolitano.
-VII.-Modifícase el artículo 29 en la siguiente forma:
+VII.-Modifícase el artículo 19 en la siguiente forma:
 a) Reemplazase el Nº 3 por el siguiente:
 U.T.M.
 a) Estudio de anteproyecto de edificación 4
@@ -126,8 +117,7 @@ anteproyecto
 presentado.
 El monto de los derechos pagados en el caso de la tabla b3 se descontará del pago del permiso definitivo en conformidad al inciso final del art. 126 de la Ley General de Urbanismo y Construcciones.
 c) Agrégase el siguiente número 7, en el artículo 19 nuevo:
-U.T.M.
-7. Aprobación de habilitación parcial de
+U.T.M. 7. Aprobación de habilitación parcial de
 viviendas:
 a) Hasta 20 m2 de habilitación parcial 0,5
 b) Entre 20 m2 y 40 m2 de habilitación
@@ -152,7 +142,9 @@ Lunes a Domingo, diurno, luz natural $15.000
 Lunes a Domingo, nocturno, luz artificial $20.000
 b) Incorpórese la letra c) siguiente:
 c) Baños terapéuticos, por hora $4.000
-IX.- Rebájese el monto de todos los derechos establecidos en el decreto alcaldicio Nº2.761 de 9 de octubre de 2001 para los letreros de propaganda o publicidad comercial, de 1 a 0,6 UTM.
+IX.- Rebájese el monto de todos los derechos
+establecidos en el decreto alcaldicio
+Nº2.761 de 9 de octubre de 2001 para los letreros de propaganda o publicidad comercial, de 1 a 0,6 UTM.
 Incorpórese los señalados derechos en la Ordenanza Local de Derechos Municipales de la Ilustre Municipalidad de Las Condes
 Disposiciones Finales
 Autorízase al Alcalde para que, mediante decreto alcaldicio, fije el texto refundido de la Ordenanza Local sobre Derechos Municipales de la I. Municipalidad de Las Condes.
