@@ -1,0 +1,1 @@
+1°.- Apruébase la modificación del Plan Regulador Comunal de Quillota, aprobado por D.S. N° 317 (V. y U.) de 15.06.66 en los sectores denominados "Yungay esquina Pinto" y "Oriente", que consta de las respectivas Memorias Explicativas, Ordenanzas y los planos MPRQ N° 1 y MPRQ N° 2 confeccionados a escala 1:5.000 por la I. Municipalidad de Quillota que se acompañan.
