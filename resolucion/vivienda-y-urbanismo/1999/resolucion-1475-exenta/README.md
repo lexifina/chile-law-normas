@@ -1,6 +1,6 @@
 # Resolución 1475 EXENTA de 1999, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (LLAMADO TITULO I 1999; LLAMADO TITULO II 1999 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; LLAMADO TITULO III 1999 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y LLAMADO TITULO II/III 1999 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=137425&idVersion=1999-06-08>
-- Date: 1999-06-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de junio de 1999 (1999-06-08); publicada en el Diario Oficial el 8 de junio de 1999, promulgada el 2 de junio de 1999)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=137425&idVersion=1999-08-31>
+- Date: 1999-08-31 (LeyChile (BCN), versión «Última Versión» vigente desde el 31 de agosto de 1999 (1999-08-31))
 - Text layer: html
 - Units: full text (no article headings found)
