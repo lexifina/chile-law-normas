@@ -1,0 +1,1 @@
+Artículo 12º.- En las zonas de implementación del Sistema de Regulación de Estacionamientos o de Parquímetros (calzadas), queda estrictamente prohibido toda clase de comercio en la vía pública, estacionado o ambulante.

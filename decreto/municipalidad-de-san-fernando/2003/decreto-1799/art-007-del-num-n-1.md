@@ -1,0 +1,1 @@
+Artículo 7º.- El valor por el tiempo de Estacionamiento, regulado por Tarjetas de Control o Parquímetros, será determinado oportunamente mediante decreto alcaldicio, previa aprobación del concejo municipal. El valor deberá incluir los impuestos respectivos.
