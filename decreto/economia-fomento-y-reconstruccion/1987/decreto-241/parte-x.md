@@ -1,0 +1,7 @@
+1.- Acéptase, a contar desde el 10 de Agosto de 1987, la renuncia voluntaria presentada por D. Pedro Contreras Briceño (RUT 4.612.951-2) al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XI Región, Coyhaique, dispuesto por Decreto de Economía No. 265 de 1986.
+2.- Acéptase, a contar desde el 10 de Agosto de 1987, la renuncia voluntaria presentada por D. Doris X. Carrasco Hauenstein (RUT 6.379.374-4) al cargo de Secretario Regional Ministerial, Subrogante de Economía, en la XI Región, dispuesto por Decreto de Economía No. 392 de 1982.
+3.- Nómbrase, a contar desde el 10 de Agosto de 1987, a D. Luis Alejandro Flores Cornejo (RUT 5.678.538-8), Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XI Región Coyhaique, grado 5° eus., del Escalafón Directivos de Secretarios Regionales Ministeriales de Economía, con-derecho a un 80% de Asignación profesional y la Asignación de Zona correspondiente.
+4.- Desígnase, a contar desde el 10 de Agosto de 1987, a D. Pedro Contreras Briceño (RUT 4.612.951-2), como Secretario Regional Ministerial, Subrogante, de Economía, Fomento y Reconstrucción, en la XI Región, Coyhaique.
+Déjase constancia que:
+- El Sr. Flores C., deberá asumir sus funciones, en la fecha señalada, por razones de servicio. - El Sr. Flores C., deberá rendir la Póliza de Fidelidad Funcionaria pertinente.
+Impútese el gasto que demande el nombramiento de D. Luis Flores C., al Item 07.01.01.21.01.001 del Presupuesto de la Subsecretaria de Economía.
