@@ -1,0 +1,1 @@
+Aclárase el decreto de Justicia N° 12, de 5 de Enero de 1983, en el sentido de que el nombre de la corporación a la cual se concedió personalidad jurídica es "Club de Deportes y Recreación de la. Asociación Chilena de Seguridad" y no como allí se indica.
