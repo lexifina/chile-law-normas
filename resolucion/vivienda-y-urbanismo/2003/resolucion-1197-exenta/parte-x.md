@@ -3,58 +3,62 @@
 3º.- Llámase además a postulación para el Sistema de Subsidio Habitacional Rural, en la modalidad de postulación individual o colectiva, para el mejoramiento de la vivienda rural existente (llamado 1-2003), de conformidad a las disposiciones del D.S. Nº 117 (V. y U.), de 2002, y en especial a lo dispuesto en su Título Preliminar y en su Título III.
 4º.- Podrán postular a los llamados a que se refieren los números anteriores, las personas o los cónyuges de las personas que, al 30 de abril de 2003, se encontraren inscritas en el Registro que regula el D.S.
 Nº 62 (V. y U.), de 1984.
-5º.- Fíjase en el equivalente a 1.108.696 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el primer llamado 2003, dispuesto en el número 1º de esta resolución; en el equivalente a 350.291 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el I llamado 2003 a postulación colectiva para la construcción de viviendas rurales emplazadas en asentamientos poblacionales, dispuesto en el número 2º de esta resolución; y en el equivalente a 135.775 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el llamado 1-2003 a postulación individual y colectiva para el mejoramiento de la vivienda rural existente, dispuesto en el número 3º de esta resolución.
+5º.- Fíjase en el equivalente a 1.190.900 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el primer llamado 2003, dispuesto en el número 1º de esta resolución; en el equivalente a 240.240 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el I llamado 2003 a postulación colectiva para la construcción de viviendas rurales emplazadas en asentamientos poblacionales, dispuesto en el número 2º de esta resolución; y en el equivalente a 115.622 Unidades de Fomento (U.F.) el monto de los recursos presupuestarios que se destinarán para el financiamiento del subsidio directo en el llamado 1-2003 a postulación individual y colectiva para el mejoramiento de la vivienda rural existente, dispuesto en el número 3º de esta resolución.
 Los montos correspondientes a los llamados dispuestos por los números 1º, 2º y 3º de esta resolución, se distribuirán regionalmente de la siguiente forma:
 a) Primer llamado 2003 a postulación (individual o colectiva) al Sistema de Subsidio Habitacional Rural para la adquisición o construcción de viviendas rurales singulares (Título I):
-Monto de Recursos
-Presupuestarios que se
-Región de Destinarán a la Región
-Postulación (U.F.)
-I 10.880
-II 25.670
-III 21.740
-IV 55.420
-V 51.000
-VI 107.950
-VII 249.790
-VIII 239.876
-IX 117.000
-X 117.200
-XI 24.450
-XII 2.720
-R.M. 85.000
-Total 1.108.696
+REGION DE MONTO DE RECURSOS PRESUPUESTARIOS
+POSTULACION QUE SE DESTINARAN A LA REGION
+(U.F)
+I 2.550
+II 6.630
+III 39.710
+IV 94.380
+V 94.380
+VI 157.960
+VII 258.170
+VIII 273.360
+IX 56.270
+X 136.850
+XI 4.080
+XII 1.530
+R.M 65.030
+TOTAL 1.190.900
 b) I llamado 2003 a postulación colectiva al Sistema de Subsidio Habitacional Rural para la adquisición o construcción de viviendas rurales emplazadas en asentamientos poblacionales (Título II):
-Monto de Recursos
-Presupuestarios que se
-Región de Destinarán a la Región
-Postulación (U.F.)
-I 7.920
-III 31.680
-IV 37.840
-V 28.600
-VI 48.620
-VII 90.430
-VIII 44.000
-X 44.000
-R.M. 17.201
-Total 350.291
+REGION DE MONTO DE RECURSOS PRESUPUESTARIOS
+POSTULACION QUE SE DESTINARAN A LA REGION
+(U.F)
+I 0
+II 0
+III 4.400
+IV 0
+V 5.280
+VI 63.140
+VII 43.120
+VIII 28.380
+IX 16.280
+X 0
+XI 0
+XII 0
+R.M 79.640
+TOTAL 240.240
 c) Llamado 1-2003 a postulación (individual o colectiva) al Sistema de Subsidio Habitacional Rural con proyectos para el mejoramiento de la vivienda rural existente (Título III):
-Monto de Recursos
-Presupuestarios que se
-Región de Destinarán a la Región
-Postulación (U.F.)
-III 2.380
-IV 5.440
-V 28.730
-VI 23.375
-VII 32.840
-VIII 8.840
-IX 4.250
-X 23.800
-XII 2.635
-R.M 3.485
-Total 135.775
+REGION DE MONTO DE RECURSOS PRESUPUESTARIOS
+POSTULACION QUE SE DESTINARAN A LA REGION
+(U.F)
+I 0
+II 0
+III 2.720
+IV 10.200
+V 14.327
+VI 32.160
+VII 33.095
+VIII 4.590
+IX 850
+X 17.000
+XI 0
+XII 680
+R.M 0
+TOTAL 115.622
 6º.- En cada uno de los llamados a que se refiere la presente resolución, los recursos regionales dispuestos podrán ser redistribuidos a nivel provincial o comunal, por el respectivo Secretario Regional Ministerial de Vivienda y Urbanismo, mediante resoluciones que se publicarán en el Diario Oficial, antes del inicio del período de postulación fijado para estos llamados, conforme a lo dispuesto en el artículo 12 del D.S. Nº 117 (V. y U.), de 2002. En cada uno de estos llamados, los recursos regionales, provinciales y comunales, si fuere el caso, se distribuirán por tipo de postulación, cuando corresponda, atendiendo al porcentaje de postulantes que se inscriban durante el "período de postulación", en cada región, provincia, comuna, tipo de postulación (individual o colectiva), según corresponda, en relación al total de postulantes de la respectiva región, provincia y comuna. El número de postulantes seleccionados dentro del respectivo llamado en cada región de postulación, provincia o comuna y tipo de postulación, si corresponde, alcanzará hasta el número de Certificados de Subsidio susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que, para cada caso, se fija en el número anterior, en la forma prevista en los artículos 11 y 14 del D.S. Nº 117 (V. y U.), de 2002.
 Lo anterior es sin perjuicio de las redistribuciones que pudieren practicarse como consecuencia de lo dispuesto en el inciso tercero del artículo 15 del D.S. Nº 117 (V. y U.), de 2002.
 7º.- Los llamados a postulación dispuestos en los números 1º, 2º y 3º de esta resolución se efectuarán por los tipos de postulación en los casos señalados en el número 1º y en el número 3º a nivel regional, provincial y comunal, cuando corresponda, y el subsidio que obtenga el postulante seleccionado deberá ser aplicado en los casos señalados en el número 1º y en el número 2º al financiamiento de una vivienda nueva y terminada, definitiva, segura e higiénica, o, en el caso a que se refiere el Título III, al mejoramiento de la vivienda rural existente, en todos estos casos (Títulos I, II y III), emplazada en cualquier lugar del territorio nacional de la misma región, provincia o comuna de postulación, excluidas las áreas urbanas de más de 2.500 habitantes, según el Censo de Población efectuado en 1992, que corresponde al último del cual se dispone de datos a nivel de localidades pobladas, publicados con anterioridad a la fecha de estos llamados. No obstante lo anterior, el subsidio que obtenga el postulante que resulte seleccionado en los llamados dispuesto en los números 1º, 2º y 3º de esta resolución podrá aplicarse en las localidades urbanas de más de 2.500 habitantes que a continuación se indican:
@@ -117,6 +121,15 @@ Yumbel Estación Yumbel
 Negrete Negrete
 El Carmen El Carmen
 Pemuco Pemuco
+Tomé Unidad Vecinal
+El Santo
+Quillón Quillón
+X de los Lagos Chaitén Chaitén
+Corral Corral
+San Pablo San Pablo
+Chonchi Chonchi
+Máfil Máfil
+Los Muermos Los Muermos
 IX de la Araucanía Nueva Imperial Chol Chol
 Lonquimay Lonquimay
 Los Sauces Los Sauces
