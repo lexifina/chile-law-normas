@@ -1,0 +1,2 @@
+Artículo transitorio.- Lo dispuesto en este decreto será asimismo aplicable a los préstamos que se otorguen con posterioridad a la fecha de publicación del presente decreto, a las empresas constructoras a las cuales ya se hubiere adjudicado la propuesta respectiva o con las cuales ya se hubiere suscrito el contrato de construcción correspondiente.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
