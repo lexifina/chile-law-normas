@@ -1,0 +1,1 @@
+Autorízase la internación de carnes bovinas al territorio nacional, procedentes de la República de Argentina, de acuerdo a lo establecido en el resuelvo 3 y siguientes de la resolución de este Servicio Nº833 de 2002.
