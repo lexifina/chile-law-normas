@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir la suma de nueve mil cuatrocientos diez pesos ($ 9,410) moneda corriente, en la cancelacion de los gastos ocurridos por los funerales i exequias verificados en la inhumacion de los restos de los Vice-Almirantes, señores Luis Uribe i Lindor Pérez Gacitúa.
