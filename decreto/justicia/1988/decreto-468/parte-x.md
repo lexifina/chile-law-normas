@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo Industrial A-65 I,os Angeles", con domicilio en la provincia de Bío-Bío, Octava Región del BíoBío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 272 del Repertorio, con fecha 12 de junio de 1984, ante el Notario Público de La Laja (Los Angeles), don Raúl Morales Adriasola.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
