@@ -1,0 +1,1 @@
+A contar del 01 de Agosto de 1991 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación, con el título de Vicepresidente de la República, el Ministro del Interior don Enrique Krauss Rusque.
