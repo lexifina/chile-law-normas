@@ -1,0 +1,2 @@
+Artículo tercero.- Facúltase a doña Ana María Faúndez Orellana, madre de los menores, para cobrar las pensiones de sus hijos Lucía del Carmen, Eduardo Antonio Valdés Faúndez y Jessica Alejandra y Viviana Andrea Rojas Faúndez hasta que los beneficiarios cumplan 18 años de edad.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
