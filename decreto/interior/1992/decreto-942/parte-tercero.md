@@ -1,0 +1,1 @@
+Artículo Tercero: Determínase que el presente decreto tendrá trámite extraordinario de urgencia atendida la necesidad inmediata de no paralizar la ejecución de los programas de emergencia que se están llevando a cabo.
