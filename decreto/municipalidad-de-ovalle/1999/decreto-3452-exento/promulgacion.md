@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile y transcríbase la modificación de la presente Ordenanza a todas las Direcciones, Jefaturas y Departamentos Municipales.- Archívese.- Alberto Gallardo Flores, Alcalde.- Claudio Rentería Larrondo, Secretario Municipal.
