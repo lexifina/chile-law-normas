@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Baile Tamayino Francisco Lizardi M.", con domicilio en la provincia de Limarí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 6 de septiembre de 1989 y 18 de junio de 1990, otorgadas ante los Notarios Públicos de Ovalle, don Oscar Fernández Mora, y de Santiago, don Humberto Santelices Narducci, respectivamente.
