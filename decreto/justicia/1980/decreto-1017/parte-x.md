@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la denominada "Corporación de Bienestar de Personal e La Araucana C.C.A.F.", también podrá usar nombre "Bienestar La Araucana", con domicilio el Area Metropolitana de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de techas 2 de Enero y 14 de Julio de 1980, otorgadas ante el notario público de Santiago don Alvaro Bianchi Rosas.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
