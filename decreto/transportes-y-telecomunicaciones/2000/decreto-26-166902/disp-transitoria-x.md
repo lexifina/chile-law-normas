@@ -1,0 +1,1 @@
+Artículo transitorio: A contar de tres meses de la publicación de este decreto, los modelos de vehículos que se adecuen a su normativa, podrán someterse al proceso de homologación, en que se considerarán los elementos descritos, o sus equivalentes.
