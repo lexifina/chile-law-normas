@@ -1,0 +1,1 @@
+Déjase sin efecto a contar de las 12:00 hrs., del día 31 de diciembre de 1998, la resolución exenta Nº 738, de fecha 19 de agosto de 1998 de esta Secretaría Regional Ministerial, en cuanto a la aplicación de restricción vehicular permanente en la Región Metropolitana.
