@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1º de octubre de 2000, a don Andrés Ricardo Lerdón Tonk, RUT Nº 4.079.007-1, en el cargo de Gerente, Grado 4º, del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa. El Sr. Lerdón Tonk asumirá sus funciones en la fecha indicada, sin que sea necesario esperar la total tramitación de este decreto.
