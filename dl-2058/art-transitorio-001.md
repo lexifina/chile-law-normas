@@ -1,0 +1,1 @@
+Artículo transitorio.- Las reclamaciones que a la fecha de entrada en vigencia del presente decreto ley, se encontraren en tramitación ante los tribunales del Trabajo, seguirán sustanciándose con arreglo a las normas contenidas en el decreto ley N° 1.228, de 1975, hasta su total resolución.
