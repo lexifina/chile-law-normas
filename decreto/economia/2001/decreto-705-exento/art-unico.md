@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese la recepción de solicitudes y el otorgamiento de nuevas autorizaciones de pesca, referidas a las unidades de pesquería individualizadas en los D.S. Nº 611 de 1995, Nº 577 de 1997, Nº 683 y Nº 686, ambos de 2000, todos del Ministerio de Economía, Fomento y Reconstrucción, por el término de un año contado desde el 1º de noviembre de 2001.
