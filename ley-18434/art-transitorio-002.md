@@ -1,0 +1,1 @@
+Artículo 2°.- Los alumnos de la Academia Superior de Ciencias Pedagógicas de Valparaíso conservarán igual calidad respecto de la Universidad de Playa Ancha de Ciencias de la Educación, sin perjuicio de quedar sometidos a las normas que establezcan sus estatutos y reglamentos.

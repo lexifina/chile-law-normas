@@ -1,0 +1,1 @@
+Artículo 3°.- Las personas tituladas por la Academia Superior de Ciencias Pedagógicas de Valparaíso, podrán canjear su Diploma por el Diploma de Título homólogo que otorgue la Universidad de Playa Ancha de Ciencias de la Educación.
