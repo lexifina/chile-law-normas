@@ -1,0 +1,1 @@
+Artículo tercero: Concédese por gracia, a cada una de las siguientes personas: Santiago Ladino Ñancuvilo, RUT 1.099.561-2; Jorge Maripán Huentecura, RUT 3.357.733-8; Carlos Antonio Morales Bello, RUT 6.049.554-8; Rosa del Carmen Morales Bulboa, RUT 3.521.006-7; Roberto Osvaldo de Jesús Muñoz Garrido, RUT 15.675.497-8; una pensión equivalente al 75% de un ingreso mínimo mensual.
