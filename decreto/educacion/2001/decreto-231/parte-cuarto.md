@@ -1,0 +1,1 @@
+Artículo cuarto.- De conformidad a lo dispuesto en la ley Nº 19.702, ítem 09-08-01-025-033-163, glosa 09, Explora-Conicyt podrá efectuar todo tipo de gastos de administración a objeto de cumplir con el propósito de la asignación presupuestaria, incluido el gasto en personal hasta $68.600 miles.
