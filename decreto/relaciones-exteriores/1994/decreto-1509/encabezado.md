@@ -1,0 +1,7 @@
+PROMULGA EL CONVENIO CON ARGENTINA SOBRE PREVENCION DEL USO INDEBIDO Y REPRESION DEL TRAFICO ILICITO DE ESTUPEFACIENTES Y SUSTANCIAS SICOTROPICAS
+Núm. 1.509.- Santiago, 17 de octubre de 1994.- Vistos: Los artículos 32, N° 17, y 50, N° 1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que con fecha 29 de agosto de 1990 se suscribió entre los Gobiernos de las Repúblicas de Chile y Argentina el Convenio sobre Prevención del Uso Indebido y Represión del Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas.
+Que dicho Convenio fue suscrito en el marco de la Convención Unica de Estupefacientes, de 30 de marzo de 1961, publicada en el Diario Oficial de 16 de mayo de 1968 y enmendada por el Protocolo de Modificación, de 25 de marzo de 1972, publicado en el Diario Oficial de 20 de marzo de 1976; de la Convención sobre Sustancias Sicotrópicas, de 21 de febrero de 1971, publicada en el Diario Oficial de 3 de noviembre de 1976 ; del Acuerdo Sudamericano sobre Estupefacientes y Sicotrópicos, de 27 de abril de 1973, publicado en el Diario Oficial de 3 de abril de 1981 , y en la Convención de las Naciones Unidas contra el Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, de 20 de diciembre de 1988, publicada en el Diario Oficial de 20 de agosto de 1990 .
+Que se ha dado cumplimiento a lo dispuesto en el artículo VII del mencionado Convenio.
+Decreto:
