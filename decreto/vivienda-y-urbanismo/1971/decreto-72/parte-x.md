@@ -1,0 +1,3 @@
+Modifícase el artículo 27, de la Ordenanza General de Construcciones y Urbanización, puesto en vigencia por el decreto supremo Nº 884, de 1949, del Ministerio de Obras Públicas, en su parte primera, en el sentido de agregar, a continuación del inciso 4º, un inciso nuevo del tenor siguiente:
+"Sin perjuicio de lo anterior, las Corporaciones de la Vivienda y de Servicios Habitacionales podrán ejecutar programas de viviendas de superficie hasta de 100 m2. en las provincias de Maule al Sur cuando las condiciones climáticas aconsejen un tipo de vivienda de naturaleza diferente."
+El presente decreto deberá tramitarse con carácter de urgencia dentro del plazo de 5 días, por la Contraloría General de la República, de acuerdo a lo prescrito en el artículo 21 de la ley 16.391.
