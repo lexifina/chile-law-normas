@@ -1,0 +1,1 @@
+Art. 2.o La falta de cumplimiento de estas obligaciones en el plazo señalado en el artículo anterior, será penada con una multa a benficio fiscal hasta de cinco mil pesos, que impondrá administrativamente el Inspector de Sociedades Anónimas y que seguirá aplicándose por cada tres meses de retardo.
