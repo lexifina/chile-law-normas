@@ -1,0 +1,1 @@
+Artículo Transitorio.- Los pasaportes ordinarios expedidos con anterioridad a la vigencia del presente Reglamento, mantendrán su validez hasta la fecha de vencimiento que en ellos se señale, y a su vencimiento no podrán ser revalidados, debiendo otorgarse un nuevo pasaporte válido por diez años en caso de ser requerido.
