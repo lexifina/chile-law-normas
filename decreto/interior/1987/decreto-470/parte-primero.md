@@ -1,0 +1,2 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 20° de los estatutos de las Juntas de Vecinos que indica: - "Sector Remulcao", Unidad Vecinal No. 14, Comuna de Parral, aprobado por Decreto Supremo de Interior 127, de 14 de Febrero de 1078, Diario Oficial 30.027, de 1978, Expediente 1565, VII Región.
+- "Castillo", Unidad Vecinal No. 15, Comuna de Parral, aprobado por Decreto Supremo de Interior 768 de 22 de Julio de 1977, Diario Oficial 29.851, de 1977, Expediente 1142, VII Región.
