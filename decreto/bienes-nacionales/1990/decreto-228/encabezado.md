@@ -1,0 +1,7 @@
+DEROGA DECRETO No. 636, DE 1983
+Núm. 228.- Santiago, 07 de Mayo de 1990.- Vistos estos antecedentes, lo manifestado por el Departamento Administrativo y por el Departamento de Presupuesto, en informes adjuntos;
+Considerando:
+Que, mediante decreto de Hacienda No. 188, del 19 de Marzo de 1981, se asignó a la Subsecretaría de Bienes Nacionales el automóvil Datsun 200-L, Rol D.A.E. No. 17.345; Que, por DS No. 636, del 07 de Octubre de 1983, de este Ministerio, publicado en el "Diario Oficial" de fecha 30 de Noviembre de 1983, se autorizó la circulación, en días Sábados en la tarde, Domingos y festivos, del vehículo Station Wagon Peugeot 504 ST/8, asignado como vehículo alternativo para el Ministro y Subsecretario de Bienes Nacionales;
+Que, mediante Resolución (Exenta) No. 169, de 11 de Noviembre de 1988, de la Secretaría Regional Ministerial de Bienes Nacionales de la Región Metropolitana se destinó, para uso del Ministro de Bienes Nacionales, el vehículo fiscal Peugeot, modelo 305 S.R.;
+Que, debido a la carencia de recursos para reemplazar algunos de éstos o de adquirir otro tipo de vehículo con el objeto de dotar al Servicio con los elementos necesarios para el buen desempeño de sus funciones y de la implementación para las nuevas tareas que emprenderá, se ha estimado necesario readecuar la asignación de vehículos a las Autoridades Superiores y destinar otros al Servicio para atender las necesidades de esta Secretaría de Estado; y, Teniendo presente, lo dispuesto en el DL No. 799, de 1974, modificado por DFL No. 12-2345, de 1979,
+Decreto:
