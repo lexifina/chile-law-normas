@@ -1,0 +1,3 @@
+ESTABLECE TAMAÑO MINIMO DE EXTRACCION PARA LA ESPECIE CULENGUE EN EL AREA QUE INDICA
+Núm. 1.102.- Valparaíso, 25 de Agosto de 1995.- Visto: Lo informado por el Departamento de Pesquerías en Memoranda Técnicos N° 055, de fecha 7 de abril de 1995 y N° 343, de fecha 28 de noviembre de 1994; la consulta de esta Subsecretaría a los Consejos Zonales de Pesca de la I y II Regiones, III y IV Regiones, V a IX Regiones e Islas Oceánicas, X y XI Regiones y XII Región y las respuestas de éstos contenida en Oficios N° 05, N° 08, N° 11, N° 27 y N° 70, todos de 1995; el D.F.L. N° 5, de 1983; la Ley N° 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+R e s u e l v o:
