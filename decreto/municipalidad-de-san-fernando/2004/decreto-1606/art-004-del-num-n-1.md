@@ -1,0 +1,1 @@
+Artículo 4°: Se deberá tener en consideración que el Presupuesto Municipal es una estimación de ingresos y gastos, por lo cual en su oportunidad la Municipalidad de San Fernando, en conformidad con sus facultades y atribuciones evaluará la entrega de la subvención, en armonía con el comportamiento de los ingresos reales que tenga la Municipalidad.

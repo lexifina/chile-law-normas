@@ -1,0 +1,1 @@
+Artículo 3º: Las subvenciones no podrán exceder en conjunto al 7% del presupuesto municipal, exceptuándose de este límite las subvenciones destinadas a los Cuerpos de Bomberos, así como los aportes que el Municipio destine a las áreas de Educación, Salud y Menores que les hayan sido traspasadas.
