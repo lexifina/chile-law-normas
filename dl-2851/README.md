@@ -1,0 +1,6 @@
+# Decreto Ley 2.851: CREA JUZGADO DE LETRAS EN EL DEPARTAMENTO DE LOS ANDES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=171529&idVersion=1979-09-22>
+- Date: 1979-09-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de septiembre de 1979 (1979-09-22); publicada en el Diario Oficial el 22 de septiembre de 1979, promulgada el 22 de agosto de 1979)
+- Text layer: html
+- Units: 6
