@@ -1,0 +1,2 @@
+1º Desígnase, a contar del 6 de abril de 2000, al señor Vicealmirante don Miguel Vergara Villalobos, como Director de la Corporación Nacional del Cobre-Chile, en representación de la Armada de Chile, por el período que resta al Director que reemplaza, es decir, hasta el 11 de marzo de 2002.
+2º El Vicealmirante, señor Vergara Villalobos, debe asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
