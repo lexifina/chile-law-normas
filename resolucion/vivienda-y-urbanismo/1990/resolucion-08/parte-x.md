@@ -1,0 +1,3 @@
+1) Apruébase el Plan Regulador Comunal de Los Alamos, de conformidad a lo indicado en la Memoria Explicativa, en el Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PR-01 denominado "Plan Regulador Comunal de Los Alamos", confeccionado a escala 1:5.000, documentos que se acompañan y que se aprueban por la presente resolución.
+2) Archívese el plano PR-01 denominado "Plan Regulador Comunal de Los Alamos" en el Conservador de Bienes Raíces respectivo.
+3) La presente resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la comuna.
