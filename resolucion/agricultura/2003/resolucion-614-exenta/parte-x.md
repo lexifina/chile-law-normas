@@ -1,0 +1,2 @@
+1. Compleméntese la resolución Nº2.677, de 1999, incorporando el origen Estados Unidos de Norteamérica para importar granos de arroz paddy (Oryza sativa), para consumo, los que deberán venir amparados por un Certificado Fitosanitario oficial, del país de origen, sin declaraciones adicionales. Debiendo cumplir además con el resto de las disposiciones contenidas en la resolución Nº2.677, de 1999.
+2. Esta resolución entrará en vigencia inmediatamente después de su publicación en el Diario Oficial.
