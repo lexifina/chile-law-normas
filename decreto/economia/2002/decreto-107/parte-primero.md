@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Aysengas S.A., RUT Nº96.958.890-0, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red para gas propano vaporizado diluido en la ciudad de Coyhaique, XI Región, en la zona definida en el artículo cuarto de este decreto.
