@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial comuníquese a la Intendencia IV Región y archívese.- Juan Carlos Osses Novoa Alcalde de La Serena, subrogante.- María Loreto Silva Rebeco, Secretario Municipal subrogante.
