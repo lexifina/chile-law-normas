@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Damas Peruanas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de junio de 1995 y 17 de abril de 1996, otorgadas ante los Notarios Públicos de Santiago, don Julio García Encina, suplente del titular don Jaime Morandé Orrego y ante este último, respectivamente.
