@@ -1,0 +1,1 @@
+Déjase sin efecto la designación del Coronel de Carabineros señor Jorge Eduardo Yañez Villegas como Miembro de la Tercera Comisión Legislativa, efectuada mediante resolución No. 39 Ex., de esta entidad, de 18 de abril de 1983.
