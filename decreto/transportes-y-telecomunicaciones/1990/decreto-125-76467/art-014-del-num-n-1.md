@@ -1,5 +1,4 @@
-Art.14º. Las tarifas fijadas no sufrirán más recargos que los que expresamente contempla este Decreto, por lo tanto, los clientes estarán obligados a pagarlas en los términos que aquí se establecen.
-CAPITULO III
+Art.14º. Las tarifas fijadas no sufrirán más recargos que los que expresamente contempla este Decreto, por lo tanto, los clientes estarán obligados a pagarlas en los términos que aquí se establecen. CAPITULO III
 Precios Máximos de los Servicios
 Puerto: Arica
 TITULO I
@@ -15,19 +14,11 @@ TARIFA DE ALMACENAJE
 T-600 Carga general depositada
 en almacenes Según Tabla
 T-610 Carga a granel depositada
-en almacenes "
-T-620 Carga general depositada
-en sitio descubierto "
-T-630 Carga a granel depositada
-en sitio descubierto "
-T-640 Carga clasificada como de
-retiro directo o como
-peligrosa depositada en almacén "
-T-650 Carga clasificada como de
-retiro directo o como
-peligrosa depositada en
-sitio descubierto "
-TITULO III
+en almacenes " T-620 Carga general depositada
+en sitio descubierto " T-630 Carga a granel depositada
+en sitio descubierto " T-640 Carga clasificada como de
+retiro directo o como peligrosa depositada en almacén " T-650 Carga clasificada como de
+retiro directo o como peligrosa depositada en sitio descubierto " TITULO III
 TARIFA DE ACOPIO DE CARGA
 T-700 En áreas cubiertas Tarifa convenida.
 T-701 Carga General.
@@ -1479,6 +1470,12 @@ b) Camión simple,
 buses de pasajeros. 2.50 p.vehículo
 c) Vehículos menores
 (autos, camionetas). 1.50 p.vehículo
+T-330 Para las naves graneleras en
+Bahía Catalina
+T-331 A la nave 0,78 p. nave metro.
+esl./hora
+T-332 A la carga a granel 1,43 p.
+tonelada o volumen.
 TITULO II
 TARIFA DE ALMACENAJE
 T-600 Carga general depositada Según Tabla
