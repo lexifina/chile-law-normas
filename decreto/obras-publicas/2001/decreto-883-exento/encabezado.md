@@ -1,0 +1,4 @@
+DEROGA DECRETO Nº 37 DE 1992, Y AUTORIZA CIRCULACION DE VEHICULO FISCAL ASIGNADO A SEREMI DE IV REGION
+Núm. 883 exento.- Santiago, 29 de junio de 2001.- Vistos: Las necesidades del Servicio, el D.L. Nº 799 de 1974, el D.F.L. Nº 12-2345 de 1979 y el D.S. Nº 654 de 1994, ambos del Ministerio del Interior, el oficio Nº 810 del 12-06-2001, emitido por el Secretario Regional Ministerial de Obras Públicas, IV Región de Coquimbo, lo dispuesto en la resolución Nº 520 de 1996, de la Contraloría General de la República y
+Considerando: Que, la Secretaría Regional Ministerial de Obras Públicas de la IV Región, ha determinado hacer un cambio respecto al vehículo que cuenta con autorización para circular los días sábado, domingo y festivos, sin contar además con el disco estatal distintivo, a que se refiere el artículo 3º del D.L. Nº 799 de 1974.
+D e c r e t o:
