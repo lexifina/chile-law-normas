@@ -1,0 +1,3 @@
+AUTORIZA SORTEO A BENEFICIO DEL CUERPO DE BOMBEROS DE LOS ANGELES
+Núm. 490 exenta.- Concepción, 26 de Septiembre de 1989.- Considerando El Of. Ord. No. G. 1.861, de fecha 08 de Septiembre de 1989, del Sr. Director División de Gobierno Interior: y Vistos: Lo dispuesto en el decreto del Ministerio del Interior No. 955, publicado en el Diario Oficial del 24 de Junio de 1974, modificado por el decreto del, Ministerio del Interior No. 1.309, publicado en el Diario Oficial del 21 de Septiembre de 1974: y en el decreto del Ministerio del Interior No. 969, publicado en el Diario Oficial del 22 de Agosto de 1975:
+Resuelvo:
