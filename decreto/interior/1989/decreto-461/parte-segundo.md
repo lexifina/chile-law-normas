@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébase las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "San Patricio", Unidad Vecinal No. 4 (ex - 5), Comuna de Vilcún, aprobada por Decreto Supremo de Interior No. 1.218 de 1977, Diario Oficial No. 29.952 de 1978, Exp. 1.387/77, IX Región.
