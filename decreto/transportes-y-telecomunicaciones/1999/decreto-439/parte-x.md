@@ -1,0 +1,4 @@
+1. Modifícase la concesión de servicio público telefónico otorgada a la Cooperativa Rural Eléctrica Llanquihue Limitada, Rut. Nº 81.106.900-0, con domicilio en calle Estación esquina Decher s/n, comuna de Puerto Varas, X Región, en adelante la concesionaria, en el sentido que se indica a continuación.
+2. Autorízase a la concesionaria para cambiar el plazo de inicio de servicio autorizado por decreto supremo Nº 4, de 1998. El nuevo plazo de inicio de servicio será de 12 meses, contados desde la publicación del presente decreto en el Diario Oficial.
+3. Apruébase la solicitud, presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
