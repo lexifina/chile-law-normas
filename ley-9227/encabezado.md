@@ -1,0 +1,3 @@
+LIBERA A LA CAJA DE COLONIZACION AGRICOLA DE LA DEUDA DE REGADIO DEL EMBALSE "CARITAYA", UBICADO EN EL DEPARTAMENTO DE ARICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
