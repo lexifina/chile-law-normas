@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Memorándum para la Cooperación Internacional en el Area del Desarrollo de Micro y Pequeñas Empresas, suscrito entre los Gobiernos de la República de Chile y de la República Oriental del Uruguay el 23 de marzo de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
