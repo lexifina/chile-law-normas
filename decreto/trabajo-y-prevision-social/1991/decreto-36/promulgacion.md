@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- René Cortázar Sanz, Ministro del Trabajo y Previsión Social.- V. Germán Correa Díaz, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a U., para su conocimiento.- Saluda a U.- Martín Manterola Urzúa, Subsecretario de Previsión Social.
