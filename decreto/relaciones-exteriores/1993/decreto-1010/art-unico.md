@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Básico de Cooperación Técnica y Científica entre los Gobiernos de las Repúblicas de Chile y de Kenya, suscrito el 19 de febrero de 1991; cúmplase y llévese como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
