@@ -1,0 +1,2 @@
+Tómese razón, regístrese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia de la República.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Tegualda Peña Reyes, Directora Administrativa.
