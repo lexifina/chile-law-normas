@@ -1,0 +1,6 @@
+CONCEDE AL CENTRO DE MADRES ''LAS CAMELIAS'', EN USO GRATUITO INMUEBLE EN LA V REGION
+Núm. 1.671 exenta.- Valparaíso, 22 de noviembre de 2000.- Vistos y considerando:
+Estos antecedentes; lo solicitado por el Centro de Madres ''Las Camelias'', en expediente Nº 056CU00000020 y consultada la opinión de la Sra. Intendenta Regional de Valparaíso en su calidad de Presidenta del Consejo Regional, mediante Ord. Nº 4.111 de 5 de septiembre de 2000 y la respuesta favorable remitida con fecha 12 de septiembre de 2000 mediante Ord. Nº 31/4/1334,
+Que la institución recurrente es una organización sin fines de lucro entre cuyos objetivos se encuentra el propender a la superación personal de sus socias en los aspectos físico, intelectual, cultural, artístico, social y técnico y la solución de los problemas inherentes a su estado y sexo dentro del ámbito vecinal, Que en su presentación ha manifestado que requiere el inmueble para la mantención y funcionamiento de la sede social,
+Teniendo presente: Las normas contenidas en el DL Nº 1.939 de 1977 y sus modificaciones; la resolución Nº 520 de 1996 de la Contraloría General de la República y el DS Nº 511 de 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999,
+R e s u e l v o:
