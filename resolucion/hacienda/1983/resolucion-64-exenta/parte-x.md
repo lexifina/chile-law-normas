@@ -1,0 +1,1 @@
+1.- Amplíase la designación de don Bernardo Gaete Ahumada, Nivel I, grado 7º de la Escala Unica de Sueldos, del Escalafón de Abogados, dispuesta por resolución exenta Nº 347, de 28 de Mayo de 1982, en el sentido que podrá desempeñarse como Abogado Provincial de todas las provincias que comprende la jurisdicción de la Octava Región.
