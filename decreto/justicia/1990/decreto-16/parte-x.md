@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia del Señor Misionera", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de diciembre de 1981 y 28 de febrero y 27 de julio de 1989, otorgadas ante los Notarios Públicos de Valdivia, don Jaime Jaramillo Adriazola y de Puerto Montt, don Julio Lara Suazola y don Egidio Cáceres Cerpa, suplente del anterior, respectivamente.
