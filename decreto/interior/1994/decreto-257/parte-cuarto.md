@@ -1,0 +1,2 @@
+Artículo cuarto: Facúltase a doña Aurora Yolanda Soto Ojeda, tía de las menores Rosa María Alejandra y Paulina Angela Andrea Soto Mella, para cobrar las pensiones en su representación hasta que las beneficiarias cumplan 18 años de edad.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
