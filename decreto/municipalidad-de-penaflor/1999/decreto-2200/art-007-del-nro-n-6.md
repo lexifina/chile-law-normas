@@ -1,0 +1,1 @@
+Artículo 7.- Se entiende por inscripción vigente (artículo 2) de contratista y/o consultor, aquella que ha sido aceptada por la Municipalidad y tenga pagado el derecho anual de inscripción definido en la Ordenanza Local sobre Derechos Municipales; de igual modo que aquella inscripción actualizada, sin sanciones en el registro.

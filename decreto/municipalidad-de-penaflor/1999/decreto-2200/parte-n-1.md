@@ -1,0 +1,1 @@
+1.- Créase el Registro Comunal de Contratistas y Consultores de la I. Municipalidad de Peñaflor, a cargo de la Secretaría de Planificación Comunal, en adelante ''el Registro'' y ''Secplac'', respectivamente.

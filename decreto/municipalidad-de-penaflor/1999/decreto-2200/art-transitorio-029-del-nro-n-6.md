@@ -1,0 +1,2 @@
+Artículo 29.- Se efectuará un llamado extraordinario a los interesados a ingresar en el Registro Comunal de Contratistas y Consultores de la I. Municipalidad de Peñaflor, por un lapso comprendido entre el 29 de noviembre y el 31 de diciembre de 1999, mediante publicación a efectuar en un diario de circulación nacional que se determine, el domingo 28 de noviembre de 1999.
+Las inscripciones aceptadas cancelarán sólo el 40% del Derecho Anual de Inscripción, dado que dichas inscripciones deberán ser renovadas en el mes de mayo del 2000, según se establece en el artículo 5.

@@ -1,0 +1,1 @@
+4.- La jurisdicción del registro abarca el territorio de la comuna de Peñaflor; pero, a él pueden acceder personas naturales o jurídicas nacionales o extranjeras con residencia en cualquier región del país.
