@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 6 de mayo de 2002 a doña Inés Nora Ravanal Farías, RUT 5.394.732-8, Planta de Directivos, Jefe Departamento grado 5º EU, para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la VIII Región-Concepción.
