@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese un suplemento de cien mil pesos al ítem 1691, partida 7.a del presupuesto de Justicia, que consulta fondos para atender al mayor gasto que se ocasione en los diferentes servicios de los establecimientos penales.
