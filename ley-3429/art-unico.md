@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Tránsito, doña Juana Cruz y doña Delfina Araneda Carrasco, hermanas del coronel de Ejército, don José Luis Araneda, una pension mensual de ciento cincuenta pesos ($ 150), de que disfrutarán por iguales partes, sin derecho a acrecer".
