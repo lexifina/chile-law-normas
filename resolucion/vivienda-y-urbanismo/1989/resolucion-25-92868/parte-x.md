@@ -1,0 +1,3 @@
+1.- Apruébase el Plan Seccional Termas de Chillán, de conformidad a lo indicado en la Ordenanza Especial y Plano PS-09; denominado "Plan Seccional Termas de Chillán - Comuna de Pinto", láminas A y B, confeccionadas a escala 1:20.000 y 1:4.000, respectivamente, documentos que se acompañan y que se aprueban por la presente resolución.
+2.- Archívese el Plano PS-09 denominado "Plan Seccional Termas de Chillán - Comuna de Pinto" en el Conservador de Bienes Raíces respectivo.
+3.- La presente resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la Comuna.
