@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir hasta la suma de setenta mil pesos ($ 70,000) en el pago del material de herraje para el Ejército adquirido durante el segundo semestre del año 1916.
