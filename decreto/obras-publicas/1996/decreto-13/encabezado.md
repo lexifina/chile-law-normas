@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA EN DIAS SABADOS, DOMINGOS Y FESTIVOS, EXIMIENDOLO DE OBLIGACIONES QUE INDICA
+Núm. 13 exento.- Santiago, 24 de mayo de 1996.- Vistos: Las necesidades del Servicio; el Art. 32° N° 8 de la Constitución Política de la República de Chile; el Decreto Ley N° 799/74, modificado por el D.F.L. N° 12-2.345 de 1979; la Resolución N° 55/92, de la Contraloría General de la República, lo dispuesto en el Decreto Supremo N° 654 de 1994, del Ministerio del Interior, y
+Considerando: Que se hace necesario asignar un vehículo al Sr. Director Nacional de Riego del Ministerio de Obras Públicas y, atendidas las características propias de su cargo, eximir a dicho vehículo de la prohibición de circular durante los días sábados, domingos y festivos, como asimismo de la obligación de llevar disco estatal pintado.
+D e c r e t o
