@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Los Lagos", con domicilio en la provincia de Llanquihue, Decima Región de Los Lagos.
+2.- Apruébese los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio la escritura pública de fecha 13 de enero de 1989 otorgada ante el Notario Público de Puerto Montt, don Hernan Tike Carrasco, suplente del titular don Edward Langlois Danks.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
