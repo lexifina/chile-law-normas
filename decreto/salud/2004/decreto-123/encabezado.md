@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO QUE REGULA EL OTORGAMIENTO DEL COMPONENTE ASOCIADO AL CUMPLIMIENTO ANUAL DE METAS SANITARIAS Y MEJORAMIENTO DE LA ATENCION PROPORCIONADA A LOS USUARIOS DE LAS ASIGNACIONES DE DESARROLLO Y ESTIMULO AL DESEMPEÑO COLECTIVO, Y DE ACREDITACION INDIVIDUAL Y ESTIMULO AL DESEMPEÑO COLECTIVO, CONFORME A LO SEÑALADO LOS ARTICULOS 63 Y 67 DEL DECRETO LEY Nº 2.763 DE 1979
+Núm. 123.- Santiago, 20 de agosto de 2004.- Visto: Lo dispuesto en los artículos 61, 62, 63, 64, 65, 67, 71 y 79 del decreto ley Nº 2.763 de 1979, en los artículos segundo y cuarto transitorios de la Ley Nº 19.937 y en el artículo 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
+Apruébase el siguiente reglamento dictado en conformidad con lo dispuesto en el inciso final del artículo 63 y en el artículo 67 del decreto ley Nº 2.763 de 1979.
