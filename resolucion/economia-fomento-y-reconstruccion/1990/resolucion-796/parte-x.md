@@ -1,6 +1,0 @@
-Por resolución No. 796, de 27 de Junio de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Eugenio Raúl Yokota Beuret, R.U.T. No. 6.856 865-K, domiciliado en la ciudad de Calbuco, Avda. Brasil No. 543, para ampliar actividades pesqueras que tiene autorizadas por Resolución No. 1329, de 1988, de esta Subsecretaría, en orden a aumentar el área autorizada por la Resolución citada precedentemente, para el cultivo del recurso alga del género Gracilaria, en el sector de fondo de mar ubicado en Poza Llaicha en extremo SW de la Isla Puluqui, Comuna de Calbuco, Provincia de Llanquihue, X Región, de 20.000 m2 a un total de 75.000 m2. Las coordenadas geográficas del área total resultante son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2253 y la Carta del Instituto Hidrográfico de la Armada No. 706:
-Vértice A Latitud 41° 51' 19,00" S Longitud 73° 02' 25,00' W
-Vértice B Latitud 41° 51' 18,00" S Longitud 73° 02' 07,00" W
-Vértice C Latitud 41° 51' 25,00" S Longitud 73° 02' 25,00" W
-Vértice D Latitud 41° 51' 25.00" S Longitud 73° 02' 12,00" W
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
