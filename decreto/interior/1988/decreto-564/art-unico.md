@@ -1,0 +1,1 @@
+Artículo único: El Programa "Becas Presidente de la República", alcanzará en el año 1988 a un máximo de 14.00.-Beneficios. La distribución de ellos entre los alumnos de la enseñanza media y superior se hará conforme a lo propuesto por el consejo central al Presidente de la República.
