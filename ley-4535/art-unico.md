@@ -1,0 +1,1 @@
+Artículo único.- La actual Legación de Chile en Francia, lo será en lo sucesivo en Francia y Suiza; y trasládase a Bélgica la actual legación de la República en Suiza, servida por un Ministro Residente.
