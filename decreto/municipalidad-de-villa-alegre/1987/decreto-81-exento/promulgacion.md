@@ -1,0 +1,1 @@
+"Anótese, comuníquese, publíquese en el Diario Oficial, remítase copia a la Secretaría Regional Ministerial de la Vivienda y Urbanismo, dése copia a subsistencia, Dirección de Obras Municipales, Tesorería Municipal y archívese".- María Teresa Astorquiza Fabry, Alcaldesa.- Jaime González Colville, Secretario Municipal.
