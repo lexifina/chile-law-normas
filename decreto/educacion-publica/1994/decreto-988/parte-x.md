@@ -1,0 +1,1 @@
+Apruébase las normas sobre criterios y procedimientos de los concursos para financiar proyectos de desarrollo institucional, financiados con cargo a parte del Fondo de Becas y Desarrollo de la Educación Superior, constituido en la Ley N° 19.356 de Presupuestos del Sector Público para 1995.
