@@ -1,0 +1,1 @@
+1. Solicítese a la Casa de Moneda de Chile un primer aumento de tirada de sellos "Chile Exporta" de $ 10, según las características señaladas en la Resolución Exenta No. 338, de 1989, de 250.000 ejemplares.
