@@ -1,0 +1,1 @@
+Artículo Unico.- Sustitúyese en el número 2° del decreto de Hacienda No. 1.009, de 1978, renovado para el año 1992, por el decreto de Hacienda No. 966, de 1991, la frase "fletamento a casco desnudo, con o sin opción de compra" por "contratos de transporte o de fletamento de cualquier clase".
