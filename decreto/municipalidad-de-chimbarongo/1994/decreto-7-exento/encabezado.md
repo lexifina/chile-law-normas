@@ -1,0 +1,2 @@
+APRUEBA ORDENANZA LOCAL RELATIVA A RUIDOS MOLESTOS Núm. 7 exento.- Chimbarongo, Enero 04 de 1994.- Considerando: La necesidad de mantener actualizada la Ordenanza Local relativa a Ruidos Molestos; y Vistos: Las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades, publicada en el D.O. del día 31.03.88 modificada por la Ley N° 19.130 publicada en el D.O. del día 19.03.92; el acuerdo de sesión extraordinaria N° 7 de 29. Diciembre 1993.
+Decreto:
