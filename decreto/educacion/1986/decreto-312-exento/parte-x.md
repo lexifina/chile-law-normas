@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 312 de 11 de diciembre de 1986 se ha aprobado un plan de estudio especial al Liceo A No. 4, de Santiago, "Isaura Dinator de Guzmán", para la Educación Media Humanístico - Científica. La aplicación del presente plan de estudio se iniciará en 1987 desde 1° a 3° año y se hará extensiva hasta 4° año, inclusive, en 1988.
