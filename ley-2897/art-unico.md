@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el señor don José Domingo Amunátegui Rivera, concédese, por gracia, a su viuda e hija soltera una pension de cuatro mil pesos ($ 4,000) anuales, de que gozarán por el término de diez años con arreglo a la lei de montepío militar.
