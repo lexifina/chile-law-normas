@@ -1,0 +1,2 @@
+1º.- Reemplázase en el cuadro inserto en el Nº 2 de la resolución exenta Nº 812, de este Ministerio, de 2004, sustituido por el número 1º resolutivo de la resolución exenta Nº 2.622, de este Ministerio, de 2004, en la VI Región, en la columna "Total Recursos UF" donde dice "189.227" debe decir "232.627".
+2º.- Rectifícase la nómina de seleccionados aprobada por el resolutivo 2º de la resolución exenta Nº 2.622 (V. y U.), de 2004, en concordancia con el aumento de los recursos dispuesto en el número anterior.
