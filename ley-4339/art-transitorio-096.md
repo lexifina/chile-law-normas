@@ -1,1 +1,1 @@
-Art. 96. En la provisión de los cargos de la Dirección de Pavimentación Rural, se preferirá al personal que actualmente presta sus servicios en los trabajos de pavimentación que están a cargo de la Dirección del Alcantarillado de Santiago. Para este personal no regirá lo dispuesto en el artículo 50 de la presente ley.
+Art. 96.o DEROGADO
