@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia X Región, remítase al Sr. Gobernador Provincial de Palena, publíquese en el Diario Oficia de la República, transcríbase y dése cuenta a Secretaría Municipal; Departamentos Municipales, Juzgado de Policía Local y Carabineros de Palena y archívese.- Rolando Montejo Lemus, Alcalde. Mauricio Kesternich Matamala, Secretario Municipal
