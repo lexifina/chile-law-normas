@@ -1,0 +1,1 @@
+1º Modifícase la cantidad de viviendas disponibles para asignar indicadas en Oferta Nº 1 de la resolución Nº 307, en el sentido de que las viviendas disponibles para la comuna de Talca, Población Las Américas VI etapa, son Ciento Veinte viviendas y no ochenta y ocho como dice la resolución que se modifica.
