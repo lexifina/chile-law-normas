@@ -1,0 +1,1 @@
+Artículo 5°.- Facúltase al Presidente de la República para que, dentro del plazo de ciento ochenta días, dicte las normas estatutarias que, además de las contenidas en esta ley, regularán la organización, atribuciones y funcionamiento de la Universidad de Playa Ancha de Ciencias de la Educación.
