@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE MIEMBRO DE LA CUARTA COMISION LEGISLATIVA PRESENTADA POR DON HERMOGENES PEREZ DE ARCE IBIETA
+Núm. 2 exenta.- Santiago, 29 de septiembre de 1989.- Visto: Lo dispuesto en los artículos 5°, 7° y 12 de la Ley Nº 17.983,
+Resuelvo:
