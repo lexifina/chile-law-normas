@@ -1,0 +1,6 @@
+Primero.- Créase el Parque Nacional 'Bernardo O'Higgins' formado por el conjunto de terrenos fiscales situados en la comuna de Natales, departamento de Ultima Esperanza, de la provincia de Magallanes, con una extensión aproximada de un millón setecientos sesenta y un mil hectáreas (1.761.000 Hás.) y con los siguientes deslindes generales:
+Norte: Una línea que, partiendo de la Punta Hammick, frente al Canal Messier, sigue al fondo del fiordo Tempano, continuando por el límite interprovincial Aysen-Magallanes en una línea recta hasta el cerro Chantel o Fitz Roy.
+Este: Línea que, desde el cerro Chantel, continúa por las fronteras chileno- argentina hasta el deslinde de los lotes fiscales N.os 18, 23 y 24 individualizados en el plano Nº 10, del Ministerio de Tierras en la provincia de Magallanes, departamento de Ultima Esperanza.
+Sur: Línea recta que siguiendo la latitud 51º 30' llega al litoral continental por el oriente de la península Staines.
+Oeste: Línea que sigue hacia el norte por el litoral continental de la provincia de Magallanes hasta la punta Hammick.
+Los terrenos que comprenden este Parque Nacional de encuentran inscritos a nombre del Fisco, a fojas 225-V, Nº 810, del Registro de Propiedades del año 1906, del Conservador de Bienes Raíces de Punta Arenas.
