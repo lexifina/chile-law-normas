@@ -1,0 +1,2 @@
+QUINTO:
+Las reasignaciones a que se refiere el resuelvo tercero y las transferencias entre generadores del resuelvo noveno, deberán ser ratificadas o ajustadas conforme los antecedentes técnicos que aporte la o las empresas transportistas señaladas en esta resolución, en consideración a los volúmenes efectivos de inyección, a las disponibilidades del line pack físico en los ductos y a las posibilidades de intercambio de puntos de entrega de gas natural.
