@@ -1,0 +1,1 @@
+Cadúcase la concesión de radiodifusión sonora en frecuencia modulada otorgada a don Mario Osman Aguirre Soto, otorgada por Decreto Supremo Nº 58, de 27 de febrero de 1991, del Ministerio de Transportes y Telecomunicaciones.
