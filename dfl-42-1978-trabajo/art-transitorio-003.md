@@ -1,1 +1,0 @@
-Artículo 3°.- El término mínimo de un año de afiliación que establece el artículo 24° para que las empresas puedan solicitar su desafiliación, se contará para las actuales empresas afiliadas desde la fecha de vigencia de este decreto.
