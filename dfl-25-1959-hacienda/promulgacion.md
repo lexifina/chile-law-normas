@@ -1,2 +1,1 @@
-Tómese razón, regístrese, comuníquese y públiquese.-
-J. ALESSANDRI R.- Educardo Gomien Díaz.- Roberto Vergara Herrera.
+Tómese razón, regístrese, comuníquese y plublíquese.- JORGE ALESSANDRI RODRIGUEZ.- Eduardo Gomien.- Roberto Vergara.
