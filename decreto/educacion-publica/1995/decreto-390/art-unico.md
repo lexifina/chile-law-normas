@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al Artículo 7° del Decreto Supremo N° 68, de 1988, el siguiente inciso 7° nuevo, pasando el actual inciso 7° a ser 8°:
+"En todo caso, el Comité a que se refiere el presente Artículo deberá ponderar, al momento de discernir el otorgamiento de las becas, la circunstancia de encontrarse el postulante que cumple con los requisitos que exige este Artículo, en posesión de una de ellas, o bien, el hecho de haberla obtenido con anterioridad, para los efectos de asegurar el término de su programa de estudios."
