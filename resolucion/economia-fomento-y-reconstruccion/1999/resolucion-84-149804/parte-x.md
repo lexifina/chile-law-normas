@@ -1,0 +1,2 @@
+1.- Apruébase la reforma parcial del estatuto de la Cooperativa de Vivienda y Servicios Habitacionales Proa al Sol Limitada, de la ciudad de Valparaíso en los términos que da testimonio la escritura pública suscrita con fecha 27 de septiembre de 1999, ante la Notario Público de la ciudad de Valparaíso, doña Sonia Ravanal Toro.
+2.- La autorización de existencia fue concedida por resolución Nº 21, de fecha 29 de febrero de 1996, del Ministerio de Economía, Fomento y Reconstrucción, publicada en el Diario Oficial de fecha 28 de marzo de 1996.
