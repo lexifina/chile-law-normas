@@ -1,0 +1,3 @@
+Rectifícase el Decreto Alcaldicio No.60 de fecha 28 de enero de l991, que aprueba "Ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales" comuna de Villa Alemana, según se indica a continuación:
+TITULO II Letra S: Exenciones No 2 Dice: "...empresas sin fines de lucro..." Debe decir: "...empresas de utilidad pública..." No 3 Dice: "...subdivisiones con loteos resultantes..." Debe decir: "...subdivisiones con lotes resultantes...
+TITULO III No 16 Dice: "$ 25.- media hora" Debe decir: "$ 35.- media hora
