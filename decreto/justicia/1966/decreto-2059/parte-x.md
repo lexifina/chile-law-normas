@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "INSTITUTO DE JUECES DE POLICIA LOCAL", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas nueve de Julio y nueve de Agosto de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago don Maximiliano Concha Rivas.
