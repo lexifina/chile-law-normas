@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Origen", que podrá usar el nombre "Fundación Origen", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de junio de 2003, 24 de agosto y 7 de septiembre de 2004, otorgadas en las notarías públicas de Santiago, de don Enrique Morgan Torres, la primera, y de don Félix Jara Cadot, las restantes.
