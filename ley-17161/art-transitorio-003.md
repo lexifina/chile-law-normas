@@ -1,0 +1,1 @@
+Artículo 3°.- Los bibliotecarios que a la fecha de publicación de esta ley fueren socios activos de la Asociación de Bibliotecarios de Chile, quedarán exentos del pago de derechos de inscripción en el Registro del Colegio.
