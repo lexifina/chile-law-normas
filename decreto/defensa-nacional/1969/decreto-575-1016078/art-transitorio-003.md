@@ -1,1 +1,0 @@
-Artículo 3°- En las actuales Empresas Pesqueras en actividad normal podrán continuar desempeñándose como Jefes de Bahía o Ayudantes de Jefe de Bahía, aquellos empleados que acrediten contaban como mínimo con 5 años de servicios en dicha actividad pesquera a la fecha de vigencia de este Reglamento.
