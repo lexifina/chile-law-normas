@@ -1,0 +1,1 @@
+Artículo cuarto.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de la presente norma, debidamente certificada su conformidad con el texto oficial a la Contraloría General de la República, y además proporcionar gratuitamente, el mismo número de ejemplares al Ministerio que la declara Norma Chilena Oficial de la República.
