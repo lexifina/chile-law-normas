@@ -1,0 +1,1 @@
+Por resolución N° 11, de 08 de Enero de 1985 de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad "Agrícola y Forestal Naguilán Limitada", para instalar y operar una planta deshidratadora de algas de los géneros Gracilaria e Iridaea, en el Fundo El Toro, ubicado en la comuna de Corral, Provincia de Vaidivia, X Región.
