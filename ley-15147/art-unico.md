@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, y para todos los efectos legales, la pensión de que actualmente disfruta doña Rosa Ester Alvarez viuda de Torrealba, en su calidad de viuda del ex Senador de la República, don Zenón Torrealba Ilabaca, a la cantidad de Eº 200 mensuales.
+El mayor gasto que demande el cumplimiento de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
