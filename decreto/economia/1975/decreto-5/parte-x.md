@@ -1,0 +1,1 @@
+Prorrógase hasta el 31 de Marzo de 1975 el plazo otorgado a las cooperativas que cerraron balance al 30 de Junio de 1974, para dar cumplimiento a la cancelación del aporte al fondo de asistencia técnica y educación cooperativa.
