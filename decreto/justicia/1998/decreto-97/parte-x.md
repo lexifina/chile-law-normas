@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Centro de Estudios, Servicios y Asesoría Universidad Diego Portales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fecha 8 de mayo y 26 de diciembre de 1997, otorgadas ante los Notarios Públicos de Santiago, don Kamel Saquel Zaror y don Juan Ricardo San Martín Urrejola, respectivamente.
