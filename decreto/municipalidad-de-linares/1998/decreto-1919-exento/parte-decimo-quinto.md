@@ -1,0 +1,1 @@
+Décimo Quinto: El Alcalde de la comuna tendrá la facultad de rebajar, hasta en un 90%, los derechos municipales correspondientes a la ocupación de Bien Nacional de uso público otorgada por el permiso precario, previo informe favorable de la Dirección de Desarrollo Comunitario y de la Dirección de Obras Municipales.
