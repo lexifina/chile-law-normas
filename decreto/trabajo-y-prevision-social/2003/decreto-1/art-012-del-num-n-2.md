@@ -1,0 +1,8 @@
+Artículo 12º.- El Servicio de Bienestar podrá conceder los préstamos no reajustables que a continuación se señalan, cuando sus recursos financieros lo permitan:
+a) Préstamos Médicos: Se otorgarán como complemento de las ayudas económicas a que se refiere el artículo 8º de este reglamento;
+b) Préstamos de Auxilio: Se otorgarán por problemas económicos y otras causas justificadas, calificadas por la Asistente Social del Personal;
+c) Préstamos Escolares: Se otorgarán una vez al año y estarán orientados a solventar gastos de matrícula, útiles y vestuario escolar de los hijos estudiantes que sean cargas familiares o bien para los propios afiliados;
+d) Préstamos Habitacionales: Se otorgarán para ayudar a financiar la compra de vivienda social. El Servicio de Bienestar depositará directamente en la institución correspondiente, a indicación escrita del afiliado, la cantidad solicitada y aprobada por el Consejo, sin perjuicio de aplicar la disposición legal vigente sobre descuento máximo mensual.
+El monto máximo de los préstamos antes señalados, será determinado anualmente por el Consejo Administrativo; y su reintegro deberá efectuarse en un plazo no superior a 24 meses en las letras a) y d) y 12 meses en las letras b) y c), respectivamente.
+Los plazos indicados en el inciso anterior podrán ser reducidos a solicitud del afiliado, en cuyo caso los intereses correspondientes se devengarán hasta la fecha de los pagos respectivos.
+Sin perjuicio de lo anterior, el plazo de reintegro de los préstamos indicados en las letras a) y d) precedentes, podrá ser aumentado a un total de 36 meses, en casos calificados por el voto unánime del Consejo Administrativo.

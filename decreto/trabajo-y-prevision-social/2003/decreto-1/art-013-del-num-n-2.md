@@ -1,0 +1,2 @@
+Artículo 13º.- Para conceder un préstamo, será requisito indispensable la constitución de la garantía de dos codeudores solidarios, cada uno de ellos con, a lo menos, tres meses de afiliación al Servicio de Bienestar y con una remuneración similar o superior al avalado.
+Para solicitar cualquier tipo de préstamo el afiliado deberá tener a lo menos tres meses de afiliación ininterrumpida al Servicio de Bienestar.
