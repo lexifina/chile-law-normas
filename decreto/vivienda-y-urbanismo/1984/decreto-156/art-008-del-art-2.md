@@ -1,0 +1,1 @@
+Artículo 8.- Rasantes y Distanciamientos: Se regirán por lo dispuesto en la Ordenanza General de Construcciones y Urbanización y por el Art. 17 de la presente ordenanza, en lo que se refiere a rasantes.

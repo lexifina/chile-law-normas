@@ -1,0 +1,1 @@
+Artículo 4.- En conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales la aplicación de las disposiciones de la presente ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo V Región, la supervigilancia de su cumplimiento y la interpretación técnica de las mismas.
