@@ -1,0 +1,1 @@
+Artículo 2º.- Las personas que, cumpliendo los requisitos establecidos en el artículo 17 Nº 2 letras a), b), c) y d), de este decreto, no cuenten con el curso de formación de instructores y/o habilitación pedagógica a que se refiere la letra a), podrán ser instructores de conducción por el plazo de 1 año, a contar del 8 de marzo de 1999.
