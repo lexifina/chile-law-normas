@@ -1,0 +1,1 @@
+Artículo 4º: Las actividades de perfeccionamiento que se programen para los años 1999 y siguientes hasta el año 2002 inclusive, en el marco de los recursos disponibles, abarcarán las distintas regiones del país.
