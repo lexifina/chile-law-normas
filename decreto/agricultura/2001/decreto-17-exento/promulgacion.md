@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden del Presidente de la República, Jaime Campos Quiroga, Ministro de Agricultura.- María Eugenia Wagner Brizzi, Ministro de Hacienda (S).
