@@ -1,0 +1,2 @@
+1.- Suspéndese desde el 1º de enero del año 2000 hasta el 31 de diciembre del año 2004, ambas fechas inclusive, la inscripción en el Registro Artesanal de la I a la XI Regiones, en todas sus categorías, en la sección pesquería del recurso Macha Mesodesma donacium.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
