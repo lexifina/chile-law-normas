@@ -1,0 +1,2 @@
+Artículo 2º.- La audiencia pública es la sesión en la que el Concejo Municipal, recibe a una persona natural o jurídica, o un grupo de ellas, con el objeto de que expongan sobre un tema determinado.
+Las audiencias públicas se llevarán a efecto a solicitud de las personas interesadas, o bien, por iniciativa del Concejo, el que podrá invitar a personas naturales o jurídicas, o grupo de ellas, para que expongan materias de interés.
