@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Mercedes Arce, viuda de Merino, madre del cirujano militar don Ismael Merino, que murió de fiebre amarilla en Chiclayo, durante la campaña contra el Perú i Bolivia, una pension equivalente al montepío de capitan de Ejército."
