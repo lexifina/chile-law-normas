@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Gladys Isabel Iturriaga Castro, para todos los efectos legales, los períodos de tiempo servidos entre el 19 de Enero de 1962 al 30 de Noviembre de 1962; 6 de Junio al 21 de Junio de 1966, y día 24 de Marzo de 1975.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por los períodos señalados, las que serán de cargo de la interesada.
