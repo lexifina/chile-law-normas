@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Juvenil Kolping Chile", con domicilio en la provincia de Cautín, Novena de Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de enero y 5 de septiembre de 1997, ambas otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
