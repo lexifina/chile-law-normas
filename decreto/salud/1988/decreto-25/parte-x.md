@@ -1,0 +1,1 @@
+Modifícase el Decreto No. 610 de 1987, del Ministerio de Salud, por el cual se designa a D. Mario Albornoz Moraga, RUN. 6.853.338-4, como Director del Servicio de Salud Nuble, en tercer orden de subrogancia, a contar del 01 de Octubre de 1987, en el sentido que la citada designación debe ser en segundo orden y no como se indicó en el documento en referencia.
