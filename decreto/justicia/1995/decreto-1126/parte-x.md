@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el Decreto Supremo N° 962, de Justicia, de fecha 27 de septiembre de 1995.
+2.- Concédese personalidad jurídica a la entidad denominada "Iglesia Universal del Reino de Dios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad religiosa, en los términos de que dan testimonio las escrituras públicas de fechas 15 de junio de 1992, 10 de febrero de 1994 y 1° de septiembre de 1995, otorgadas ante los Notarios Públicos de Santiago, don Fernando Opazo Larraín, don Arturo Carvajal Escobar, don Juan Luis Saiz del Campo, suplente de doña Elena Torres Seguel, respectivamente.
