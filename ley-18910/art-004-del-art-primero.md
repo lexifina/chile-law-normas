@@ -1,0 +1,1 @@
+Artículo 4°.- La Dirección superior y la administración del Instituto corresponderán al Director Nacional, quien tendrá la representación judicial y extrajudicial del mismo y será el Jefe Superior del Servicio.

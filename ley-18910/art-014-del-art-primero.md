@@ -1,0 +1,1 @@
+Artículo 14°.- Todas las menciones que se hacen al Vicepresidente Ejecutivo del Instituto de Desarrollo Agropecuario en leyes, decretos, reglamentos, resoluciones o contratos vigentes, se entenderán referidas, en lo sucesivo, al Director Nacional de dicho Servicio.".
