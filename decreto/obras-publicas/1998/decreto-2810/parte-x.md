@@ -1,1 +1,0 @@
-Por decreto MOP. No. 2.810, de 30 de diciembre de 1998, se expropió el lote de terreno No. 43-A, superficie 925,5 m2., rol de avalúo 434-48, comuna de Gorbea, para la obra Concesión Internacional Ruta 5, Tramo Temuco - Río Bueno y se acordó el valor de indemnización con su propietaria I. Municipalidad de Gorbea, ascendente a la cantidad de $ 570.515.-
