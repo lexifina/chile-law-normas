@@ -1,5 +1,5 @@
-Artículo 9º: Los postulantes seleccionados tendrán derecho durante el presente año a alguna de las siguientes modalidades de perfeccionamiento:
-I.- Pasantía: Es la modalidad de perfeccionamiento que consiste en una estadía breve en el extranjero de aproximadamente dos meses, destinada a que los profesionales de la educación conozcan experiencias vinculadas al trabajo educativo de otros países, con la finalidad de optimizar su desempeño profesional en las instituciones en las que laboran.
+Artículo 9º: Los postulantes podrán optar a alguna de las siguientes modalidades de perfeccionamiento:
+I.- Pasantía: Es la modalidad de perfeccionamiento que consiste en una estadía breve en el extranjero de hasta dos meses, destinada a que los profesionales de la educación conozcan experiencias vinculadas al trabajo educativo de otros países, con la finalidad de optimizar su desempeño profesional en las instituciones en las que laboran.
 La institución ejecutora del perfeccionamiento deberá otorgar el certificado respectivo.
 En cuanto al número de beneficiarios, éste será determinado en el llamado público que se efectúe, atendiendo a la oferta existente y al perfeccionamiento al cual se postule, el que en todo caso en la presente modalidad no podrá exceder de 900 beneficiarios.
 II. Diplomado: Es la modalidad de perfeccionamiento que consiste en el estudio sistemático de carácter teórico-práctico de un ámbito específico de acción de un profesional de la educación. Esta modalidad tendrá una duración de hasta diez meses.

@@ -1,1 +1,0 @@
-Artículo 13º: El gasto que demande la aplicación y ejecución del presente decreto se financiará con cargo a la asignación 09.01.04.25.31.200, "Perfeccionamiento en el Exterior para Profesionales de la Educación", del presupuesto de la Subsecretaría del Ministerio de Educación.
