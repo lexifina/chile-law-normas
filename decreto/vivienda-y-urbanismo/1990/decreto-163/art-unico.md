@@ -1,0 +1,2 @@
+Artículo único.- Agrégase el siguiente artículo 5° transitorio al DS No. 167 (V. y U.), de 1986:
+"Artículo 5° transitorio.- En la postulación al llamado que se efectúe durante el año 1990, el Certificado a que se refiere el inciso segundo del artículo 10 del presente reglamento podrá ser extendido con la información referida al último día del mismo mes de inicio del período de postulación a que se refiere el artículo 7°.". Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
