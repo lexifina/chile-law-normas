@@ -1,0 +1,1 @@
+4.- Infórmese al Señor Intendente de la VIII Región del Bío Bío. Publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las reparticiones municipales.- Rosa Melo Betancur, Alcalde (S).- Isidora Ortega Meza, Secretario Municipal (S).
