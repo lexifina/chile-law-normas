@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. lntendetente de la Región del Bío-Bío, publíquese, transcríbase a los Departamentos Municipales y Archívese.- Sergio A. Valenzuela Benavente, Alcalde.- Juan E. Bustos Carrasco, Secretario Municipal.
