@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Integración de las Personas Discapacitadas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que da testimonio la escritura pública de fecha 08 de marzo de 1989, otorgada ante el Notario Público de Santiago, don Alberto Herman Montauban.
