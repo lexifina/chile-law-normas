@@ -1,0 +1,1 @@
+Aplíquese a contar del 30 de Junio de 1991, el Décimoprimer Protocolo Adicional del Acuerdo de Alcance Parcial No. 3 suscrito entre Chile y la República de Brasil. Copia de las Actas autenticadas se encuentran depositadas en la Dirección Económica de Asuntos Bilaterales del Ministerio de Relaciones Exteriores.
