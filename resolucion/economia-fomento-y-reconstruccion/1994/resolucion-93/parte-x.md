@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Mallén Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública con fecha 27 de Mayo de 1994, ante doña Sonia Ravanal Toro, Notario Público de Valparaíso, y anotada en el repertorio con el número 998.
