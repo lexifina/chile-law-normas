@@ -1,0 +1,1 @@
+6. Al establecerse el Banco Central de Chile, quedará suprimida la Oficina de Emisión; y las funciones que actualmente ejerce esta oficina quedarán a cargo del Banco Central, salvo en aquello en que rijan disposiciones dictadas en contrario.
