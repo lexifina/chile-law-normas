@@ -1,0 +1,1 @@
+Artículo segundo.- Para los efectos del control del cumplimiento de este Reglamento, el Ministerio de Economía, Fomento y Reconstrucción se valdrá de la Superintendencia de Servicios Eléctricos y de Gas, de acuerdo a la legislación vigente.
