@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con alcance la resolución No. 26, de 1989, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo
+N° 636.- Santiago, 10 de Enero de 1990.
+La Contraloría General ha dado curso regular al documento indicado en la suma, que aprueba el nuevo Plan Regulador Comunal de Santiago y su Ordenanza Local y que deroga, al mismo tiempo, los actos administrativos que señala, por ajustarse a derecho. No obstante lo anterior ha estimado necesario hacer presente en torno al texto de dicha Ordenanza Local, que el artículo 15°, inciso tercero, se refiere indebidamente a "líneas oficiales de edificación", en circunstancias que lo correcto es aludir a las líneas oficiales; a su vez el artículo 18° invoca equivocadamente al artículo 489 de la Ordenanza General de Construcciones y Urbanización, puesto que, atendidas las materias allí tratadas, debió mencionar el artículo 487 de ese cuerpo reglamentario, debiendo agregar, por último, que cuando en el artículo 24, inciso segundo, se expresa que las vías de la red comunal local mantendrán su actual ancho de acuerdo a las líneas oficiales existentes, entiende que ello ha recibido la correspondiente sanción a través de un acto administrativo totalmente tramitado.
+Con el alcance que antecede la Entidad Fiscalizadora ha tomado razón de la resolución No. 26, de 1989, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo.
+Saluda atentamente a Ud.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Secretario Ministerial Metropolitano de Vivienda y Urbanismo Presente

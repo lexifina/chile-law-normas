@@ -1,0 +1,1 @@
+ARTICULO 20 Los Monumentos Históricos y Zonas Típicas graficados en el mismo Plano PRS-02 son los declarados como tales de acuerdo a la Ley No. 17.288 de Monumentos Nacionales, debiendo por lo tanto aplicarse en ellos las normas de protección establecidas por dicha Ley.
