@@ -1,0 +1,3 @@
+Artículo 1º Transitorio Las disposiciones contenidas en esta norma serán incorporadas en lo que corresponda a los planes de prevención o descontaminación por material particulado que se encuentren vigentes o en trámite a la fecha de su entrada en vigencia, adelantando para estos efectos los plazos de revisión de dichos planes si fuere necesario.
+En el caso de que exista una diferencia en cuanto a la denominación de los distintos niveles de episodios críticos, se entenderán modificados por esta norma sin necesidad de revisión posterior.
+En cualquier caso, el uso de la metodología de pronóstico establecida en esta norma estará sujeta a la oficialización de su aplicación concreta para un caso particular.
