@@ -1,0 +1,1 @@
+Artículo único: Desígnase por el período legal de tres años, a contar de la total tramitación del presente decreto, en el Consejo Superior de Ciencia de la Comisión Nacional de Investigación Científica y Tecnológica a don Rafael Sagredo Baeza y a don Carlos Jerez Guevara, en las vacantes dejadas por doña Sol Serrano Pérez y don Sergio Lavandero González, respectivamente.
