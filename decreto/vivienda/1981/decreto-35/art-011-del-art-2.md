@@ -1,0 +1,1 @@
+Artículo 11º.- Los proyectos de subdivisión y loteo que se realicen en el área reglamentada por la presente Ordenanza, deberán consultar vías de acceso que permitan llegar libremente a la ribera de la Laguna Chica de San Pedro, en conformidad a lo establecido en el artículo 13º del D.L. N° 1.939, de 1977.

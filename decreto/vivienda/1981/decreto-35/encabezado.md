@@ -1,0 +1,4 @@
+APRUEBA PLAN SECCIONAL "LAGUNA CHICA DE SAN PEDRO", COMUNA DE CONCEPCION
+Santiago, 2 de Marzo de 1981.- Hoy se decretó lo que sigue:
+Núm. 35.- Visto: Lo dispuesto en los artículos 2º y 9º de la ley número 16.391, y 12º letra i) del D.L. N° 1.305, de 1976; el artículo 46º del D.S. N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización, modificado por el D.S. Nº 562, (V. y U.) de 1974; el decreto alcaldicio N° 1046, de 12 de Diciembre de 1980, de la I. Municipalidad de Concepción; el ordinario N° 101, de 4 de Febrero de 1981, de la Secretaría Ministerial de Vivienda y Urbanismo de la VIII Región del Bío-Bío; el ordinario N° 40, de 13 de Febrero de 1981, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan.
+Decreto:
