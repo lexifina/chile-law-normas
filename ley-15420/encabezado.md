@@ -1,0 +1,3 @@
+DESTINA FONDOS PARA LA REPAVIMENTACION DE LA CALLE QUE INDICA DE LA COMUNA DE BARRANCAS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
