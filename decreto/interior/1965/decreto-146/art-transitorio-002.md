@@ -1,0 +1,1 @@
+Art. 2.o transitorio.- Respecto de las mismas elecciones señaladas en el artículo anterior, la publicación que se menciona en el inciso segundo del Art. 5.o se efectuará dentro del plazo de 3 días a contar de la publicación de este Reglamento en el "Diario Oficial".
