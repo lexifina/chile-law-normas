@@ -1,0 +1,1 @@
+Artículo único: Las facultades que otorgan los números 7 y 8 del artículo 1° del decreto supremo de Educación No. 415, de 1976, podrán ser ejercidas por los Secretarios Regionales Ministeriales de Educación fuera de la región y dentro del país.
