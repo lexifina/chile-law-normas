@@ -1,0 +1,3 @@
+Reemplázase el inciso 2.o del artículo 3.o del Reglamento de Asignación Familiar, aprobado por decreto supremo N.o 1,216, de 17 de Diciembre de 1942, por el siguiente;
+"Los imponentes de la Caja de Previsión de Empleados Particulares, con un sueldo inferior al vital, tienen derecho, desde la fecha en que hubieren hecho imposiciones, a asignación familiar en la cuota que determine la proporción existente entre el sueldo inferior al vital imponible y el sueldo vital.
+La Caja de Previsión de Empleados Particulares fijará anualmente el monto numérico de la asignación familiar correspondiente a los sueldos imponibles inferiores al vital".
