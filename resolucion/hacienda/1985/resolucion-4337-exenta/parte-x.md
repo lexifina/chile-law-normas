@@ -1,0 +1,2 @@
+1.- Suprímese la Aduana Mayor de Los Cerrillos, ubicada en Santiago, a contar del día 01.12.85.-
+2.- El Director Regional de Aduana, Arca Metropolitana, mantendrá en el aeropuerto de Los Cerrillos el personal de su dependencia, suficiente para cumplir las labores inherentes al Servicio de Aduanas, respecto del control de ingreso y salida de personas y mercancías por ese puerto aéreo y para la custodia de las mercancías que allí se depositen.
