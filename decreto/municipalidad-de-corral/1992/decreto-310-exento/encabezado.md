@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 310 exento.- Corral, 14 de mayo de 1992.- Vistos: La necesidad de modificar la Ordenanza Local sobre derechos municipales por concesiones, permisos y servicios, a fin de incorporar derechos no contemplados; el acuerdo del Consejo de Desarrollo Comunal adoptado en sesión ordinaria celebrada el día 04 de mayo de 1992; lo dispuesto en los Art. 42º y 43º del DL No. 3063, de 1979 sobre Ley de Rentas Municipales; y lo estipulado en los Art. 53º letra i), 55º letra c) y 78º letra c) de la Ley No. 18.695, de 1988, y sus modificaciones posteriores, sobre Ley Orgánica Constitucional de Municipalidades,
+Decreto:
