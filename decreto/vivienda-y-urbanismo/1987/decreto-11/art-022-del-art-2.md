@@ -1,0 +1,2 @@
+Artículo 22.- Los datos y menciones que deberán proporcionar los postulantes, sea que concurran individualmente o a través de cooperativas, se contendrán en formularios en los que éstos deberán dejar constancia, bajo juramento, de que son efectivos.
+Si las solicitudes contuvieren información que no fuere efectiva, serán dejadas sin efecto de inmediato mediante resoluciones del Ministro de Vivienda y Urbanismo, y en el evento que tal inexactitud se detectare con posterioridad a la entrega del Certificado de Subsidio se aplicará lo dispuesto en el artículo 17.
