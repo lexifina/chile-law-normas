@@ -1,0 +1,2 @@
+Introdúcese la siguiente modificación al decreto Nº 63, de 11 de Mayo de 1969, de esta Subsecretaría, que creó cargos en las Plantas del Personal del Servicio de Seguro Social para incorporar a dicha Institución, de conformidad a la ley Nº 16.744, a los funcionarios y ex agentes oficiales de la ex Caja de Accidentes del Trabajo y a los ex empleados de las Compañías de Seguros:
+Elimínase de la Planta Administrativa un cargo de Oficial grado 5º creado a contar del 1º de Mayo de 1968; y créase un cargo de oficial 7ª Categoría en la misma Planta y a contar desde igual fecha.
