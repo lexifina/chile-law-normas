@@ -1,0 +1,2 @@
+1° Prorrógase hasta el 21 de Noviembre de 1990 la vigencia de las Resoluciones 1.279 y 1.284 de fecha 21 y 22 de Noviembre de 1988, respectivamente, emitidas por esta Dirección Regional.
+2° Sin perjuicio de lo dispuesto en el número precedente, el Servicio podrá restringir o prohibir el uso de otros campos de pastoreo no contemplados en la Resolución No. 1.279 del 21 de Noviembre de 1988, precedentemente prorrogada atendido las condiciones sanitarias presentes en territorios extranjeros limítrofes.
