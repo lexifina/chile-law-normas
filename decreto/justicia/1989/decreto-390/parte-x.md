@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Turismo Cortubio de Bío-Bío", con domicilio en la provincia de Bío-Bío. Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de octubre de 1987, 22 de agosto y 31 de diciembre de 1988 y 13 de enero de 1989 otorgadas ante el Notario Público de Los Angeles, don Raúl Hernán Morales Adriasola.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
