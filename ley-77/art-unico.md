@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al Club Concepcion el permiso requerido por el artículo 556 del Código Civil para que pueda conservar por treinta años la propiedad del sitio que posee en la calle de O'Higgins de la ciudad de Concepcion.
