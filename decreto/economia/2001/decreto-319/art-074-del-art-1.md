@@ -1,0 +1,1 @@
+Artículo 74º. En caso de escapes de especies hidrobiológicas desde los centros de cultivo o de experimentación al medio natural, deberá notificarse al Servicio, dentro de las 48 horas siguientes, informando el estado sanitario de los ejemplares.

@@ -1,0 +1,1 @@
+Artículo 19º. En virtud de la zonificación, el Servicio podrá dictar los programas sanitarios específicos de control o erradicación para la enfermedad o zona determinada, en caso que éstos no existan.
