@@ -1,0 +1,1 @@
+Artículo transitorio Nº 3: Desde la fecha de publicación del presente Reglamento y por un período de seis meses, no se otorgarán las prestaciones señaladas en los artículos 9º al 15º de este Reglamento.
