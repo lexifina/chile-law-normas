@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Rotary Club de Curacautín'', con domicilio en la provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de octubre de 1998 y 8 de noviembre de 1999, ambas otorgadas ante el Notario Público de Curacautín, doña María Elena Pezoa Contreras.
