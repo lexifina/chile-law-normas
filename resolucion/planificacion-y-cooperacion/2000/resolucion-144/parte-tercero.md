@@ -1,0 +1,1 @@
+Tercero: Se confirma en su calidad de integrante del Consejo Asesor a don Roberto Fantuzzi Hernández, Cédula Nacional de Identidad Nº 4.336.860-5 designado por D.S. Nº 96, del 15 de marzo de 1996, del Ministerio de Planificación y Cooperación.
