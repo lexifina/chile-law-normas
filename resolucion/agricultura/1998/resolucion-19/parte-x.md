@@ -1,0 +1,3 @@
+1.- Ratifica la designación de la Comisión Liquidadora de la Cooperativa Campesina San Fernando Limitada, de la VI Región, establecida en la resolución Nº 13, de 1996, de la Subsecretaría de Agricultura, integrada por los señores Luis Rodolfo Moreno Lagos, Fernando Moraga Araya y Raúl Jofré Díaz.
+2.- Concédese un nuevo plazo de funcionamiento de la Comisión Liquidadora indicada, por 180 días, a contar de la publicación de esta resolución en el Diario Oficial, para que ponga fin a la liquidación del patrimonio de dicha organización social.
+3.- La referida Comisión deberá dar cuenta bimestralmente de la labor realizada a la subsecretaría de Agricultura.
