@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Empresa de los Ferrocarriles del Estado, por el término de un año, para cobrar en moneda corriente las tarifas de la Red Central, siempre que el cambio internacional exceda de diez peniques por peso.
