@@ -1,0 +1,1 @@
+Artículo único.- En el artículo 1º del decreto supremo Nº 924 de 1981, del Ministerio de Justicia, Título I Ministro de Justicia, Párrafo 3º Otras materias, agrégase el siguiente numeral "3.5.- Ejecución de las penas a que dieren lugar las conmutaciones que se concedieren en leyes de indulto general.".
