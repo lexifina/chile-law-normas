@@ -1,0 +1,1 @@
+"Artículo único.- Apruébase la Convención sobre la Prevención y el Castigo de Delitos contra Personas Internacionalmente Protegidas, inclusive los Agentes Diplomáticos, contenida en la resolución Nº 3.166, adoptada el 14 de Diciembre de 1973, por la Vigésima Octava Asamblea General de las Naciones Unidas."
