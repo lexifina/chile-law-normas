@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Regional de Fútbol Amateur de la Duodécima Región'', con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de abril de 1997 y 26 de julio de 1999, otorgadas ante los Notarios Públicos de Punta Arenas, don Horacio Silva Reyes, y de Santiago, don Humberto Santelices Narducci, respectivamente.
