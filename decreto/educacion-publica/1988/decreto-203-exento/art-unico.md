@@ -1,0 +1,2 @@
+Artículo único: Modifícase el artículo único del Decreto Exento de Educación N° 85 de 1983, que autoriza el funcionamiento del Centro de Formación Técnica Instituto Politécnico Diego Portales Ltda., en el sentido que a partir del año 1988, el centro de formación técnica se denominará Instituto Diego Portales y su organizador será la Sociedad Francisco Beltrán y Compañía Limitada o Instituto Diego Portales Limitada.
+Téngase presente para todos los efectos legales y administrativos.
