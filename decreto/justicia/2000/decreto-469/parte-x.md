@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Socios Amigos Cuerpo de Bomberos de Ñuñoa'' con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 8 de septiembre de 1999 y 27 de marzo de 2000, ambas otorgadas en la Notaría Pública de Santiago, de don René J.T. Martínez Miranda.
