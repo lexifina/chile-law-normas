@@ -4,6 +4,7 @@ PARRAFO 2º: Requisitos para impetrarla
 PARRAFO 3º: De los montos de la subvención
 PARRAFO 4º: De los incrementos a la subvención
 PARRAFO 5º: De la subvención mensual
+PARRAFO 6º: De la subvención anual de apoyo al mantenimiento
 PARRAFO 7º: Del procedimiento de pago
 TITULO II De la subvención a establecimientos educacionales de financiamiento compartido y del Sistema de Becas.
 TITULO III Normas Generales
