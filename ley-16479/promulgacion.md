@@ -1,0 +1,2 @@
+Santiago, a catorce de Mayo de mil novecientos sesenta y seis.- EDUARDO FREI MONTALVA.- Sergio Molina S.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Andrés Zaldívar Larraín, Subsecretario de Hacienda.
