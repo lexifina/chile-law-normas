@@ -1,0 +1,1 @@
+Artículo 3º: Todas las entidades que sean susceptibles de recibir recursos municipales como subvenciones, transferencias o donaciones, deberán incorporarse al Registro indicado en el artículo 1º; debiendo hacerlo obligatoriamente, en todo caso, aquellas instituciones que reciban transferencias, subvenciones o donaciones en el curso del año 2003.
