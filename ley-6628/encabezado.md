@@ -1,0 +1,4 @@
+Ley núm. 6,628
+DECLARA EN VIGENCIA PARA LA COMUNA DE VALPARAISO LAS DISPOSICIONES DE LA LEY 5,757, SOBRE PAVIMENTACION, CON LAS MODIFICACIONES QUE SE INDICAN
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
