@@ -1,0 +1,2 @@
+Anótese y transcríbase a todas las reparticiones municipales, Departamento de Relaciones Públicas, y pase a la Dirección de Rentas y Finanzas, para su conocimiento y fines consiguientes.- Patricio Cordero Barrera, Alcalde de Santiago (S).- Alfredo Egaña Respaldiza, Secretario Municipal.
+Lo que transcribo a Uds. para los fines consiguientes.- Saluda atentamente, Alfredo Egaña Respaldiza, Secretario Municipal.
