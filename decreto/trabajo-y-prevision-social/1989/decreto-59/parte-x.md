@@ -1,0 +1,1 @@
+Otórgase el premio al mérito de la relación laboral a la Empresa "Sociedad Química y Minera de Chile S.A." de la II Región, en homenaje a las acciones emprendidas por parte empleadora y trabajadora en pro del logro de óptimas relaciones de trabajo.
