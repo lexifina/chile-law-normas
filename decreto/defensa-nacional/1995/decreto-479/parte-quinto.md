@@ -1,0 +1,2 @@
+Artículo quinto: Agréguese en el artículo 57° el siguiente párrafo:
+"Las líneas aéreas tendrán derecho a instalar sobre los espacios de counter otorgados en concesión, un letrero identificatorio de hasta 0,75 m2, el cual estará exento de derecho aeronáutico. Toda superficie adicional a los 0,75 m2 señalada, se considerará publicidad o propaganda, quedando ésta afecta al derecho aeronáutico correspondiente".
