@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Administrativo para la Implementación del Convenio de Seguridad Social, suscrito entre la República de Chile y la República Checa el 3 de noviembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
