@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada ''Asociación Canal de Cocalán'', con domicilio en Santiago; y
+2º.- Apruébanse los estatutos por los cuales ha de rejirse dicha corporación, en los términos de que dan testimonio las escrituras públicas adjuntas, otorgadas ante los Notarios don Manuel Gaete Fagalde i don César Jimenez Fuenzalida, subrogante del anterior, el seis i el 23 del mes en curso, respectivamente.
