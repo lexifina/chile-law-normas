@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a las unidades municipales, regístrese y archívese.- Tulio Campos González, Alcalde.- Juan Arellano Olguín, Secretario Municipal.
