@@ -1,4 +1,5 @@
-MODIFICA NORMAS PARA INTERNACION DE MADERAS Santiago, 11 de Noviembre de 1991.- Hoy se resolvió lo que sigue:
+MODIFICA NORMAS PARA INTERNACION DE MADERAS
+Santiago, 11 de Noviembre de 1991.- Hoy se resolvió lo que sigue:
 Núm. 1.834 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557 de 1980 sobre Protección Agrícola, la Resolución N° 39 de 1981 que delega facultades al Director de División de Protección Agrícola del Servicio Agrícola y Ganadero, la Resolución N° 350 de 1981 que establece normas para el ingreso de mercaderías vegetales peligrosas, y la Resolución N° 14 de 1990, que establece normas para internación de maderas, todas del Servicio Agrícola y Ganadero, y
 Considerando:
 1.- Que existen plagas forestales exóticas, cuyo ingreso al país puede provocar graves daños a la economía nacional.
