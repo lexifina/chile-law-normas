@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Octavio Jara Wolff", con domicilio en la provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de marzo y 26 de diciembre de 2003, otorgadas en la Notaría Pública de Los Angeles, de don Selim Parra Fuentealba.
