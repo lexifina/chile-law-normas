@@ -1,0 +1,1 @@
+Fusiona el Instituto de Economía Agrícola y el Instituto de Comercio Exterior en una Empresa comercial autónoma, que se denominará Instituto Nacional de Comercio, que tendrá personalidad jurídica y patrimonio propio; modifica el artículo 1° del decreto con fuerza de ley 45, de 2 de abril de 1953
