@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los servicios prestados al pais por el capitan de guardias nacionales movilizadas, don Otto Federico Herbage, concédese, por gracia, y por el plazo de diez años, a su viuda e hijos, una pension de mil pesos anuales ($ 1,000) de que disfrutarán con arreglo a la lei de montepío militar y con esclusion de toda otra asignacion fiscal".
