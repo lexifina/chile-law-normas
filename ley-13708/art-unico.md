@@ -1,0 +1,1 @@
+Artículo único. Reconócese, por gracia, para todos los efectos legales y abónese en la hoja de servicios de don Luis Arriagada Soto cinco años y siete meses que prestó servicios en el Cuerpo de Carabineros de Chile.
