@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre Traslado de Personas Condenadas, adoptado por el Consejo de Europa, en Estrasburgo, el 21 de marzo de 1983; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
