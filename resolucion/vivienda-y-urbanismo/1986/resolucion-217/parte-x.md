@@ -1,0 +1,1 @@
+Limítase a los postulantes estratificados en el nivel socio económico definido por la Ficha CAS-1 la participación en el proceso de selección para la asignación y venta de 20 viviendas de la Población "11 de Septiembre" de la comuna de Freire, IX Región de la Araucanía.
