@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Egresados de la Escuela de Ingeniería Comercial, de la Universidad Católica de Valparaíso'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo y 23 de diciembre de 1999, ambas otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
