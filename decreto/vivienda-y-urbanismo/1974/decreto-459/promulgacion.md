@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Arturo Troncoso Daroch, Contraalmirante, Ministro de la Vivienda y Urbanismo.- Sergio Figueroa Gutiérrez, General de Brigada Aérea, Ministro de Obras Públicas.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Gastón Etcheverry Orthous, Subsecretario de vivienda y Urbanismo.
