@@ -1,0 +1,3 @@
+REGLAMENTA PROCEDIMIENTO Y CRITERIOS DE SELECCION DE POSTULANTES DE BECAS INDIGENAS PARA EL AÑO 1992 Núm 109.- Santiago, 27 de Febrero de 1992.- Considerando: Que el Supremo Gobierno ha decidido impulsar un Programa Nacional de Becas Indígenas, orientado a jóvenes pertenecientes a Pueblos y Comunidades Indígenas del país.
+Visto: Lo dispuesto en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile de 1980; artículos 1°, 2° letras a) y g) y 4° de la Ley 18.956, de 1990; artículo 2° de la Ley 18.962, de 1990, Glosa 03 del Programa 06 de la Subsecretaría de Educación de la Ley 19.103, que fija el Presupuesto para el año 1992 y la Resolución N° 1050, de 1980 de la Contraloría General de la República.
+Decreto:
