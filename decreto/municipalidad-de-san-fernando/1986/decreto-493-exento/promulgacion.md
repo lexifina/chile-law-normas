@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las Unidades Municipales, dese difusión, fíjese cartel, aplíquese y archívese. Gustavo Valderrama Calvo, alcalde. Ignacio Landeros Hernández, Secretario Municipal.
