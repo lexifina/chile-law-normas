@@ -1,2 +1,0 @@
-Anótese, tómese razón, regístrese en la Contraloría General de la República, comuníquese, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Luis Givovich Mercier, Ministro de Salud Pública subrogante.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- M. Eliana Gutiérrez, Jefe Administrativo.
