@@ -1,0 +1,1 @@
+Nómbrase a doña María Ariadna Julia Hornkohl Venegas, RUT Nº 6.379.339-6, como Subsecretaria de Educación, a contar desde el 13 de marzo de 2003, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
