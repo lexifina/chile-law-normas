@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los departamentos municipales que corresponda, al Juzgado de Policía Local de Colina; publíquese en el Diario Oficial.- Cúmplase y, hecho, archívese.- Manuel Rojas del Río, Alcalde, Jaime Laso Aroca, Secretario Municipal.
