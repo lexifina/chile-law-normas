@@ -1,0 +1,1 @@
+Artículo 41.o- En el caso de cartuchos de procedencia importada deberá presentarse una relación de sus características principales, dentro de las cuales es indispensable que estén incluidas las características balísticas.

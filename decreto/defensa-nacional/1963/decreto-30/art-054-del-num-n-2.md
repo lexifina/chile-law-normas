@@ -1,0 +1,1 @@
+Artículo 54.o- La prueba de funcionamiento y control de incidencias en el tiro se realizará disparando series de 10 tiros, y mediante ella se verificará el funcionamiento normal de las armas, teniendo presente que no se aceptarán aquellos incidentes que puedan originar lesiones al tirador.
