@@ -1,0 +1,1 @@
+Artículo único.- Concédese a los señores Angelo Filipponi Copari y Giovanni Cecioni Franchini, la nacionalidad chilena, en reconocimiento a sus valiosos servicios prestados al país en el campo de la investigación científica y docencia universitaria.
