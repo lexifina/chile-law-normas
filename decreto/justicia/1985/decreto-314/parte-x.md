@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Linares", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 26 de Octubre de 1983, 25 de Mayo y 26 de Noviembre de 1984 y 18 de Marzo de 1985, otorgadas ante los Notarios Públicos de Linares, don Julio Enrique Pizarro Maggio, la primera, don Arturo Castro Salgado, suplente del anterior, la segunda, y don Hernán Cuadra Gazmuri, las dos últimas.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
