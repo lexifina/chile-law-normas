@@ -1,6 +1,0 @@
-Por resolución No. 953 de 19 de Agosto de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña MARIA DEL CARMEN PEREZ BARRIENTOS, R.U.T. No. 8.575.052-6, domiciliada en Quiquel (rural), Comuna de Dalcahue, dirección postal Correo de Dalcahue, Chiloé, X Región, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga género Gracilaria, al Sur de Punta Chocomó, Sector Quetalco, Comuna de Dalcahue, Provincia de Chiloé, X Región, en un área de 30.226 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio NacionaI de Pesca con el ordinal No. 2325 y la Carta del Instituto Hidrográfico de la Armada No. 709:
-Vértice A Latitud 42° 21' 13,78" S Longitud 73° 34' 20,86" W
-Vértice B Latitud 43° 21' 07,96" S Longitud 73° 34' 13,04" W
-Vértice C Latitud 42° 21' 11.13" S Longitud 73° 34' 10,08" W
-Vértice D Latitud 42° 21' 16.95" S Longitud 73° 34' 17,90" W
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
