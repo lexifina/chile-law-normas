@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Promoción e Integración Socio-Cultural" o "Queñua", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de julio de 2003, 3 de febrero, 28 de junio, 26 de octubre y 1 de diciembre de 2004, todas otorgadas en la Notaría Pública de Arica de don Víctor Warner Sarria.
