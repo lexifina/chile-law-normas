@@ -1,0 +1,1 @@
+1.- Apruébese la fijación del límite urbano de la localidad de Quellón, comuna de Quellón, provincia de Chiloé, en conformidad a lo indicado en la Memoria Explicativa y en el QUE-LIM, denominado "Límite Urbano de ciudad de Quellón, comuna de Quellón", a escala 1:5000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Quellón;
