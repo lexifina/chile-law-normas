@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad de Socorros Mutuos Cemento El Melón, Sección Reparaciones", con domicilio en la ciudad de La Calera.
+2.o Apruébanse los estatutos por los cuales ha de regirse la citada corporación, en los términos de que dan constancia las escrituras públicas otorgadas ante don J. Raúl Saa Jiménez, notario del departamento de Quillota, con fechas ocho de Mayo y veintiocho de Julio, ambas de mil novecientos cincuenta y dos.
