@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al Ministro de la Corte Suprema de Justicia, don Eleazar Donoso Vildosola, para los efectos de su jubilacion, el tiempo que le falta para enterar cuarenta años de servicios.
