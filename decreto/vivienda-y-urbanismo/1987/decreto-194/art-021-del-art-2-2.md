@@ -1,0 +1,1 @@
+ARTICULO 21 Las calles, pasajes, y en general, todas las vías públicas del Plan Regulador son las actualmente existentes, manteniendo sus anchos entre líneas oficiales, salvo las expresamente señaladas en el artículo 23 de esta Ordenanza.

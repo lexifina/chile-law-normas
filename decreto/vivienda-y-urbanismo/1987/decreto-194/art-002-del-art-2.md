@@ -1,0 +1,1 @@
+ARTICULO 2 El área de aplicación del Plan corresponde al área urbana de Puerto Williams, definida por la poligonal A, B, C, D, E, F, G, H, I, A, graficada en el Plano, cuyos puntos y tramos se describen en el artículo 6 de esta Ordenanza.
