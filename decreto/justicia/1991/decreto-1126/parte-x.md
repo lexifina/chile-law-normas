@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Asociación Mutualista de Jubilados de las Fuerzas Armadas Arturo Prat", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por Decreto Supremo No.
+57, de fecha 8 de enero de 1954, en los términos de que dan testimonio las escrituras públicas de fechas 6 de julio de 1988, 11 de enero de 1990 y 2 de mayo de 1990, otorgadas ante el Notario Público de Valparaíso, don Manuel Jordán López.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto el nuevo nombre de la entidad será "Asociación Mutualista de Jubilados y Personal Activo de las Fuerzas Armadas, Arturo Prat".
