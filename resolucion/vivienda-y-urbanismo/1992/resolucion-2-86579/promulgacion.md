@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y regístrese en el Ministerio de Bienes Nacionales.- Francisco Pinto Madariaga, Secretario Regional Ministerial, Minvu I Región. Lo que transcribo a usted para su conocimiento y fines consiguientes.- Luis García Porras, Ministro de fe.
