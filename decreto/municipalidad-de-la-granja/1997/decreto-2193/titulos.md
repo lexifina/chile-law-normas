@@ -8,4 +8,4 @@ T I T U L O VII Derechos relativos a la propaganda
 T I T U L O VIII Derechos por comercio ambulante
 T I T U L O IX Derechos relativos a urbanización y construcción
 Derechos municipales por servicios relativos a la Unidad de Higiene Ambiental
-T I T U L O IX Derechos varios
+T I T U L O XI Derechos varios
