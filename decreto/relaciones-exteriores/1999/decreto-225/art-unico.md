@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Tratado entre la República de Chile y la República Federativa del Brasil sobre Transferencia de Presos Condenados, suscrito el 29 de abril de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
