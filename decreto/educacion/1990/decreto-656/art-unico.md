@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar de la total tramitación del presente decreto, a don Jorge Alberto Peralta Hidalgo, Profesor de Castellano y Magister Artium en Literatura, R.U.T. No. 3.692.619-8, como Rector de la Universidad de Antofagasta.
