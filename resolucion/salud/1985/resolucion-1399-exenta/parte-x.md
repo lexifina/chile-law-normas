@@ -1,0 +1,2 @@
+1°. Habilítase a la Empresa "Cinco y Compañía de Ingeniería y Computación Limitada", para que realice actividades de dosimetría personal.
+2°. En el desarrollo de dichas funciones, la empresa habilitada deber remitir trimestralmente al Instituto de Salud Pública de Chile la información a que se refiere el artículo 9° del decreto supremo N° 3, de 03.01.85, de esta Secretaría de Estado, sin perjuicio del cumplimiento de todas las normas y exigencias contenidas en el decreto supremo antes indicado.
