@@ -1,0 +1,1 @@
+Artículo 23°: Las Comisiones deberán sesionar con la totalidad de sus miembros, de modo que si alguno de ellos está ausente o impedido de participar por cualquier causa, se integrará de inmediato el respectivo suplente, señalado en la resolución dictada al efecto.

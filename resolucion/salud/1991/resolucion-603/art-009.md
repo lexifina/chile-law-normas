@@ -1,0 +1,1 @@
+Artículo 9°: Vencido el plazo de postulación, los oponentes no podrán agregar nuevos antecedentes ni retirar documentos entregados, salvo que se desistan de participar en el Concurso, lo que se deberá comunicar mediante una presentación escrita al Director del Servicio de Salud.
