@@ -1,1 +1,2 @@
 Artículo 4.8.1. Los edificios que se construyan o destinen a establecimientos de baños, piscinas o locales para educación física, deben satisfacer, en cuanto le sean aplicables, las condiciones relativas a edificios públicos y las referentes a seguridad, higiene y fácil evacuación de los locales, en caso de incendio y pánico.
+En los edificios a que se refiere este Capítulo, se deberá consultar áreas para personas en sillas de ruedas, equivalentes como mínimo al 1% de la respectiva cabida.

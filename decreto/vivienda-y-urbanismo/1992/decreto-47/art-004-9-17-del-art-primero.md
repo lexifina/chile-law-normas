@@ -1,0 +1,1 @@
+Artículo 4.9.17. Todo edificio destinado a hotel con capacidad para más de 50 camas, deberá consultar al menos un dormitorio con acceso a un baño habilitado para el uso de personas con discapacidad en sillas de ruedas.
