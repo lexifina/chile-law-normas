@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las. modificaciones introducidas en los artículo y 30 del estatuto de la Junta de Vecinos "Vista Hermosa", Unidad Vecinal No. B-13, Comuna de Puente Alto, (ex - "Campamento Vista Hermosa", Unidad Vecinal No. D-13, de la misma comuna) aprobado por Decreto Supremo de Interior 337 de 15 de Marzo de 1983, Diario Oficial 31.581, de 1983, Expediente 4241, Región Metropolitana.
+Inscríbase en los registros correspondientes.
