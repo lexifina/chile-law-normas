@@ -1,0 +1,1 @@
+A contar desde el 1.o de Junio del año en curso la Dirección General del Crédito Popular y Casas de Martillo y sus dependencias, pasará al Ministerio de Bienestar Social, dejando de pertenecer al Ministerio de Hacienda.
