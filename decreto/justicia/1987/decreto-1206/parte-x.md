@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex-Alumnos de la Facultad de Derecho de la Pontificia Universidad Católica de Chile", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de enero y 02 de noviembre de 1987, otorgadas ante los Notarios Públicos de Santiago, don Roberto Mosquera Gallegos y don Patricio Raby Benavente, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
