@@ -1,0 +1,2 @@
+Artículo único.- Los deslindes a que se refiere la lei número 2,258, de fecha 3 de febrero de 1910, que limitan la propiedad otorgada a la Prefectura Apostólica de la Araucanía, deben entenderse en la forma siguiente:
+Al norte, el Río Bueno; al poniente, el rio Contra; al sur, el camino público; al oriente, las propiedades de los señores Alberto Münich, Mauricio Rettig, Castello i C.ª i la Plaza Misional que da a la calle del Comercio.
