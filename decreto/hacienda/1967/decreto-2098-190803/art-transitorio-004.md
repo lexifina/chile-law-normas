@@ -1,0 +1,1 @@
+Art. 4.- Los requisitos que para ser clasificados agentes profesionales, exigen los artículos 32 y 35, deberán ser cumplidos por los productores, durante el ejercicio comprendido entre el 1º de Julio de 1967 y el 30 de Junio de 1968.
