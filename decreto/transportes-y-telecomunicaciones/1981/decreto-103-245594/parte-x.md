@@ -1,0 +1,2 @@
+1º Modifícase la frecuencia de operación de la emisora de frecuencia modulada en la ciudad de Concepción otorgada a la señora Olga Olivieri Aste, mediante decreto de Transportes y Telecomunicaciones Nº 142 de fecha 3 de Septiembre de 1979, de 91,700 MHz por la de 98,100 MHz.
+2º Autorízase al Subsecretario de Telecomunicaciones para que suscriba en representación del Fisco, la escritura pública a que deberá reducirse este decreto en Notaría Pública del departamento de Santiago.
