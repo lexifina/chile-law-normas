@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CONSTITUCION Núm. 41 exenta.- Talca, 7 de febrero de 1996.- Visto: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, el Of. Ord. N° 204/7 de 25.01.96 de la I. Municipalidad de Constitución y el Of. N° 78 de 16.01.96 de la 2a Comisaría de Carabineros de Constitución.
+Resuelvo:
