@@ -1,0 +1,4 @@
+ORDENANZA QUE FIJA HORARIO DE FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS EN LA COMUNA DE COQUIMBO
+Núm. 4.748.- Coquimbo, 31 de diciembre de 2002.- Vistos: Lo dispuesto en la Constitución Política de la República, los artículos 5 letra D), artículo 12 y artículo 65 letra N) y Ñ) de la ley Nº 18.695 Orgánica Constitucional de Municipalidades, la ley 17.105 de Alcoholes, acuerdo Nº 1 de la Sesión Extraordinaria Nº 76 de fecha 31 de diciembre de 2002, del Honorable Concejo Municipal de la I. Municipalidad de Coquimbo.
+Considerando: las múltiples consultas e inquietudes de la comunidad, medios de comunicación y propietarios de restaurantes diurnos y nocturnos respecto a publicación de decreto alcaldicio Nº 4.722 de fecha 30 de diciembre de 2002, y las atribuciones de mi cargo:
+D e c r e t o:
