@@ -1,0 +1,1 @@
+Primero.- Modifícase la resolución Nº Ex. 838 de 11 de octubre de 2001, en el sentido de eliminar en la letra B) Nº 2, del resolutivo primero, a la funcionaria Jenny Zúñiga Olivares, Fiscalizador Grado 14º.

@@ -1,0 +1,1 @@
+Segundo.- Incorpórese en la letra B) del resolutivo primero, de la resolución ya referida, a las funcionarias Claudia Segovia López, Fiscalizador Grado 15º, y a Bapsy Arias Gaete, Fiscalizador Grado 15º, respetando la numeración correlativa.
