@@ -1,0 +1,2 @@
+Acéptase la renuncia no voluntaria, a contar desde el 22 de enero de 2002, presentada por D. Alejandro Corvalán Quiroz (RUT Nº 4.844.403-2), al cargo de Secretario Regional Ministerial de Economía en la V Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Corvalán Quiroz no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
