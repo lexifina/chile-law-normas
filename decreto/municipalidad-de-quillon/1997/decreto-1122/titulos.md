@@ -1,0 +1,1 @@
+1.- Modifíquese la "Ordenanza Local sobre Derechos Municipales", aprobada por Decreto Alcaldicio Nº 499 de 1993, en los Artículos que a continuación se indican: DERECHOS MUNICIPALES SOBRE TRANSPORTE, TRANSITO Y VEHICULOS DE ALQUILER, FLETEROS Y OTROS
