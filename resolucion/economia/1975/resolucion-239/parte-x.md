@@ -1,0 +1,2 @@
+1°- Delégase, por el término de un año, a contar de esta fecha, en la Dirección de Industria y Comercio, la facultad de fijar precio de venta al aceite comestible, al arroz y al azúcar elaborados, y a la leche en envases desechables.
+2°- La presente resolución entrará en vigencia desde su publicación en el Diario Oficial, por tratarse, de una medida que perdería su oportunidad si no sé aplicare de inmediato, cumpliéndose posteriormente con el trámite de toma de razón en la Contraloría General de la República.
