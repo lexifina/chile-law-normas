@@ -1,0 +1,1 @@
+Artículo 19º.- Derógase el ''Reglamento de Sobresueldos y Gratificaciones Especiales para el Personal de Carabineros'' aprobado por decreto del Ministerio del Interior Nº 1.606, de 1970 y sus modificaciones posteriores, como asimismo, cualquier otra disposición que sea contraria o incompatible con el presente Reglamento.
