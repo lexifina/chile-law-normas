@@ -1,0 +1,6 @@
+# Ley 18.979: REHABILITA EN FORMA POSTUMA EN SU NACIONALIDAD A DON ORLANDO LETELIER DEL SOLAR
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30347&idVersion=1990-05-11>
+- Date: 1990-05-11 (LeyChile (BCN), versión «Única» vigente desde el 11 de mayo de 1990 (1990-05-11); publicada en el Diario Oficial el 11 de mayo de 1990, promulgada el 9 de mayo de 1990)
+- Text layer: html
+- Units: 1
