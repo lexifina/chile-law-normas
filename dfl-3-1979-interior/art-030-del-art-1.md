@@ -1,1 +1,1 @@
-Artículo 30°.- Presentada la declaración, la Aduana verificará que ésta contenga todos los datos y menciones que contempla el formulario repectivo. En caso afirmativo, procederá a aceptarla a trámite otorgándole un número correlativo de aceptación a trámite.
+Artículo 30°- Presentada la declaración, la Aduana verificará que ésta contenga todos los datos y menciones que contempla el formulario respectivo. En caso afirmativo, procederá aceptarla a trámite otorgándole un número correlativo de aceptación a trámite.

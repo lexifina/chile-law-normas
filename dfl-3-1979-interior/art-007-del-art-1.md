@@ -1,1 +1,1 @@
-Artículo 7°.- Los manifiestos de carga y la guía de correos deberán ser presentados dentro de un plazo máximo de 24 horas desde la fecha del arribo o salida dell vehículo. Las listas de pasajeros y tripulación deberán ser presentadas antes de abordar o de abandonar el vehículo.
+Artículo 7°- Los manifiestos de carga y la guía de correos deberán ser presentados dentro de un plazo máximo de 24 horas desde la fecha del arribo o salida del vehículo. Las listas de pasajeros y tripulación deberán ser presentadas antes de abordar o de abandonar el vehículo.
