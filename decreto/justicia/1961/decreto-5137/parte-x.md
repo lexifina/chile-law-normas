@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Federación Nacional de Instituciones de Enseñanza Primaria Dependiente de la Autoridad Eclesiástica" o "Fide Primaria", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras publicas de fechas doce de Abril y quince de Noviembre de mil novecientos sesenta y uno, otorgadas ante el notario de Santiago don Maximiliano Concha Rivas.
