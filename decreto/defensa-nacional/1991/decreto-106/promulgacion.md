@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros de Chile.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro de Defensa Nacional Subrogante.- Martita Wörner Tapia, Ministro de Justicia Subrogante.
+Lo que se transcribe para su conocimiento.- Angel Campos Quiroga, Comandante de Grupo (A), Subsecretario de Aviación Subrogante.
