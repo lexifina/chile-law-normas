@@ -1,3 +1,0 @@
-Modifícase la Ordenanza Municipal sobre ruidos molestos en la siguiente forma:
-1° Agrégase en la letra b) del art. 4° después del punto seguido la siguiente frase: "En todo caso, sólo estar permitido trabajar en días hábiles en jornada de Lunes a Viernes de 08:00 a 20:00 horas y los días Sábados de 08:00 a 14:00 Hrs.
-2° Agrégase en el Artículo 4° el siguiente párrafo: El movimiento de camiones, betoneras, etc., para las faenas de construcción en calles y avenidas donde se realicen dichas obras, se hará desde las 09.30 a las 17:00 hrs. de Lunes a Viernes y de 09:30 a 14:00 horas los días Sábados, no permitiéndose camiones estacionados frente a las construcciones antes ni después de dicho horario.
