@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario Oficial e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- Por la Junta de Gobierno, AUGUSTO P1NOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, presidente de la Junta de Gobierno.- Hugo Castro Jiménez, Contraalmirante, Ministro de Educación Pública.
+Saluda atentamente a Ud.- Rene del Villar L., Subsecretario de Educación.
