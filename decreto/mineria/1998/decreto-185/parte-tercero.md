@@ -1,0 +1,1 @@
+Artículo tercero: De acuerdo a lo establecido en el Nº6 del artículo 17 del Código de Minería y en virtud de lo declarado en el artículo primero del presente decreto, corresponderá al Presidente de la República otorgar el o los permisos respectivos para ejecutar labores mineras dentro de los terrenos singularizados en este decreto.
