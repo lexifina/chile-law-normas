@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese la letra b) del artículo 8° del Decreto Supremo No. 64, del Ministerio de Justicia, de fecha 05 de Enero de 1960, por la siguiente:
+"b) Cuando se ha dictado sobreseimiento definitivo a favor del reo por resolución ejecutoriada, salvo que se haya pronunciado en causa terminada por sentencia condenatoria y se hubiese fundado en la extinción de la responsabilidad penal por el cumplimiento de la condena, indulto o prescripción de la pena;".
