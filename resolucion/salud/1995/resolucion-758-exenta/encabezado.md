@@ -1,0 +1,9 @@
+DETERMINA REGIMEN DE CONTROL APLICABLE A PRODUCTOS QUE INDICA
+Núm. 758 exenta.- Santiago, 13 de Junio de 1995.- Visto: lo dispuesto en el Libro Cuarto del Código Sanitario, aprobado por decreto con fuerza de ley N° 725, de 1968 de este Ministerio de Salud; en el artículo 68 del decreto supremo N° 435, de 1981, de esta misma Secretaría de Estado, que aprobó el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, Alimentos de Uso Médico y Cosméticos;
+Considerando:
+1.- El catastro nacional efectuado de los denominados productos naturales, suplementos o complementos alimenticios que exhiben en sus envases, rótulos o publicidad, indicaciones para el tratamiento de las enfermedades o sus síntomas y cuya presentación corresponde a una forma farmacéutica;
+2.- Lo informado por el Instituto de Salud Pública de Chile respecto de los antecedentes aportados por los importadores, fabricantes y envasadores de tales productos;
+3.- La necesidad de establecer un criterio uniforme de aplicación del artículo 68 del Reglamento aludido en los Visto, en orden a determinar el régimen de control aplicable a productos que por su composición especial y/o finalidad se asemejan en algunos casos a productos farmacéuticos y en otros a alimentos;
+4.- La prohibición contemplada en el artículo 23 del decreto supremo N° 60 de 1982 de este Ministerio, que aprobó el Reglamento Sanitario de los Alimentos, relativa a emplear en los envases, envoltorios, etiquetas, rótulos o leyendas y en la publicidad respectiva, referencias, consejos, advertencias, opiniones o indicaciones que puedan sugerir que las substancias tienen propiedades medicinales preventivas o curativas o que son recomendables para determinados tratamientos terapéuticos; y
+Teniendo presente: las facultades que me confieren los artículos 4° y 6° del decreto ley N° 2.763, de 1979, dicto la siguiente
+Resolución:
