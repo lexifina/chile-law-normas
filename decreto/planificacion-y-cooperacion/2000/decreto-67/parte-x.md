@@ -1,0 +1,1 @@
+1º Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2000, a doña Natacha Molina García, RUT 5.892.547-0, al cargo de Subdirectora del Servicio Nacional de la Mujer, Grado 2º, E.U.S., del Escalafón Directivo de dicho Servicio.
