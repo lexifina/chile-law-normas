@@ -1,0 +1,1 @@
+1º.- Inclúyase en la nómina de cruces públicos a nivel de la Red Sur (Puerto a Puerto Montt y Ramales), establecida en el N° 2 del decreto N° 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, el cruce ubicado en el kilómetro 3.790 del Ramal de Temuco a Carahue.
