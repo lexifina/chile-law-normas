@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se faculta a la Ilustre Municipalidad de Concepcion para vender al Fisco, sin subasta pública, los terrenos contiguos a los ocupados actualmente por la Estacion i Maestranza de los Ferrocarriles del Estado de aquella ciudad.
