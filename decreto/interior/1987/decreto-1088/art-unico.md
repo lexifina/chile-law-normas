@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los estatutos del Club Deportivo "Juventud Raúl Orellana", Unidad Vecinal No. 17, Comuna de Lo Prado (ex "Juventud Santa Marta" Unidad Vecinal No. 54, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1261, de 28 de Octubre 1983, Diario Oficial 31.734 de 1983, expediente 4600/83, Región Metropolitana.
+Inscríbase en los registros correspondientes.
