@@ -1,0 +1,1 @@
+Artículo único: Disminúyase en dos la dotación máxima de vehículos autorizada en la Glosa 01 del Programa 09.01.01. de la Subsecretaría de Educación e increméntese en dos la dotación máxima de vehículos autorizada en la Glosa 01 del Programa 09.05.01 de la Dirección de Bibliotecas, Archivos y Museos.
