@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Los gastos que se deriven de la aplicación del Programa Especial-Educación Básica de Trabajadores, se imputarán en el año 1999 al ítem 09-01-01-25-33-098, Glosa 18 de la Subsecretaría de Educación.
