@@ -1,0 +1,1 @@
+ARTICULO 61°: Los pescados deberán transportarse solamente en cajones de madera "para un uso" o cajones plásticos debidamente acondicionados con hielo, trozado o en escamas. La porción de hielo no será inferior a 0.5 kgrs. por cada kilogramo de pescado.

@@ -1,0 +1,1 @@
+ARTICULO 127°: La presentación exterior arquitectónica de los locales de venta y exhibición de vehículos, deberá reunir condiciones que a juicio de la Dirección de Obras Municipales sean adecuadas y cumplan con el Plan Regulador.

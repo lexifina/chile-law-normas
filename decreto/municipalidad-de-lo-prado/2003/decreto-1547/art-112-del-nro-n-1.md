@@ -1,0 +1,1 @@
+ARTICULO 112°: Los depósitos de bebidas alcohólicas a que se refiere el artículo anterior, sólo podrán fijar libremente su horario de atención al público en festividades tales como Fiestas Patrias, Navidad y Año Nuevo.
