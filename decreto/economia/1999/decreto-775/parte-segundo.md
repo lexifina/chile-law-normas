@@ -1,0 +1,1 @@
+Artículo segundo: Reconócese como patrón nacional de medición, en la magnitud de masa, el juego de patrones de un milígramo a diez kilogramos clase E1, según la norma de clasificación R111 de la Organización Internacional de Metrología Legal OIML, fabricada por Häfner Geweichte GmbH e identificado mediante el número de serie 112091/98.
