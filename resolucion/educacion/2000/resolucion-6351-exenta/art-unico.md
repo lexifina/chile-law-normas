@@ -1,0 +1,1 @@
+Artículo único: Declárase que el Consejo de la Orden al Mérito Docente y Cultural ''Gabriela Mistral'', ha concedido la Condecoración Orden al Mérito Docente y Cultural ''Gabriela Mistral'' en el Grado de ''Lazo de Dama'' a doña Hyesun Ko de Carranza; y en el Grado de ''Caballero'' a don Angel Tuset Ros, personalidades destacadas en el ámbito cultural.
