@@ -1,0 +1,3 @@
+1° Autorízase al Ministro de Hacienda y Gobernador por Chile ante el Banco Interamericano de Desarrollo para que, en representación de la República de Chile, suscriba el Contrato Modificatorio N°. 2, correspondiente a los Contratos de Préstamos BID N°. 170/IC - CH y 505/OC - CH, suscritos el 19.06.86.
+2° Las Modificaciones que se introducen en los Contratos señalados en el número anterior, se encuentran detallados en los Anexos N°. 1 y N°. 2, los cuales debe entenderse que forman parte integrante del presente Decreto.
+3° En Virtud de los artículos 45° y 46° del DL N°. 1.263 de 1975, los documentos a que se refiere el artículo 1° antes señalado deberán ser suscritos además por el Tesorero General de la República y refrendados por el Contralor General de la República.
