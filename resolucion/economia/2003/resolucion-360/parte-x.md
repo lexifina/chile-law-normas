@@ -19,5 +19,5 @@ Los límites antes señalados acrecerán o disminuirán, de conformidad con las 
 2.- Las fracciones mensuales asignadas a cada área se regirán por las siguientes reglas:
 a) En el caso que la fracción mensual sea extraída antes del período autorizado se deberán suspender las actividades extractivas sobre merluza común.
 b) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados.
-c) Los excesos en la extracción de la fracción autorizada, se descontarán de la fracción autorizada para el periodo siguiente. Los remanentes no capturados acrecerán a la fracción autorizada para el período siguiente.
+c) Los excesos en la extracción de la fracción autorizada, se prorratearán en cada uno de los meses del período mayo-diciembre. Los remanentes no capturados acrecerán a la fracción autorizada para el período siguiente."
 3.- Los excesos en que se hubiere incurrido en las capturas efectuadas a la fecha de la presente resolución se prorratearán en cada uno de los meses del período febrero-diciembre asignado al área correspondiente.
