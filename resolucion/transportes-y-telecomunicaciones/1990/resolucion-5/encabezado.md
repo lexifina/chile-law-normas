@@ -1,0 +1,4 @@
+PROHIBE EN BUSES DE LOCOMOCION COLECTIVA NO URBANA EL TRANSPORTE DE CARGA SOBRE EL TECHO EN EL CASO QUE INDICA
+Núm. 5.- Santiago, 15 de Enero de 1990.- Visto: Los artículos 56°, 88° y 89° de la Ley No. 18.290; la Ley No.
+18.059; el DL 557, de 1974,
+Resuelvo:
