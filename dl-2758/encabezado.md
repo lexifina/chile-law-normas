@@ -1,4 +1,5 @@
-ESTABLECE NORMAS SOBRE NEGOCIACION COLECTIVA Núm. 2.758.- Santiago, 29 de Junio de 1979.- Visto: Lo dispuesto en los decretos leyes N°s 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
+ESTABLECE NORMAS SOBRE NEGOCIACION COLECTIVA
+Núm. 2.758.- Santiago, 29 de Junio de 1979.- Visto: Lo dispuesto en los decretos leyes N°s 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
 Considerando:
 1. Que el Acta Constitucional N° 3 dispone que la ley establecerá los mecanismos adecuados para lograr una solución equitativa y pacífica de las negociaciones colectivas.
 2. Que la ley debe propender al establecimiento de un proceso de negociación colectiva que, debidamente regulado, permita a las partes ejercer los derechos que les son propios.
