@@ -1,0 +1,1 @@
+Artículo 3°.- La transferencia que se autoriza efectuar por el artículo 24° de la presente ley a la Caja de Retiro y Previsión Social de los Ferrocarriles del Estado no podrá llevarse a efecto sino cuando la Federación Industrial Ferroviaria de Chile haya obtenido personalidad jurídica."
