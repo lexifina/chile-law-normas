@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Francisco Cumplido Cereceda, Ministro de Justicia. Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente.- Bernardo Espinosa Bancalari, Subsecretario de justicia subrogante.
