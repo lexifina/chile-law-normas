@@ -1,0 +1,1 @@
+Inclúyese a la ciudad de La Serena y sus alrededores entre las ciudades balnearios y lugares de turismo que enumera el artículo 14.o del decreto N.o 265, de 1.o de Julio de 1943, reglamentario del Libro II de la Ley de Alcoholes y Bebidas Alcohólicas.
