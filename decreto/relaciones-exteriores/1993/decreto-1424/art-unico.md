@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Básico de Cooperación Económica, Industrial, Científico-Tecnológica, Técnica y Cultural suscrito entre los Gobiernos de la República de Chile y de la República Italiana el 08 de noviembre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
