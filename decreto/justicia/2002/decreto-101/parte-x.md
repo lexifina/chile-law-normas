@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Apostólica Tierra Joven'', con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1999 y 1 de octubre de 2001, otorgadas ante el Notario Público de Curicó don Eduardo de Rodt Espinosa.
