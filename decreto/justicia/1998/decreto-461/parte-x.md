@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cuelche-Lincoqueo'', con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de julio de 1997 y 16 de marzo de 1998, otorgadas ante los Notarios Públicos de Temuco, doña Carmen Gladys Balboa Carrera, suplente de don Raúl González Bécar, y don Daniel Mackinnon Roehrs, respectivamente.
