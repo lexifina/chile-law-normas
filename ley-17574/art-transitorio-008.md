@@ -1,0 +1,1 @@
+Artículo 8.- Declárase, para el sólo efecto de lo dispuesto en el artículo 512 del Código del Trabajo, que los actuales Secretarios de Juzgados del Trabajo de primera categoría podrán desempeñar las funciones a que dicho artículo se refiere.".
