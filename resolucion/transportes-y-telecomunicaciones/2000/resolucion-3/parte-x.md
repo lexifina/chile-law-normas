@@ -1,0 +1,1 @@
+Clasifícanse como servicios interurbanos de transporte público de pasajeros, aquellos que sin exceder los 200 km. de recorrido, unen la ciudad de Santiago con cualquier ciudad o localidad que se encuentre fuera del límite de la Región Metropolitana.
