@@ -1,0 +1,1 @@
+2°.- Apruébase el presente Reglamento Interno de los Trabajadores de los Servicios dependientes del Ministerio de Obras Públicas afectos al Decreto Ley No. 2200, de 1978, y sus normas complementarias:
