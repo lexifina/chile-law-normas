@@ -1,0 +1,6 @@
+Amplíase, con los siguientes profesionales, la lista de peritos de la VIII Región, del Bío Bío, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio, aprobada por decreto supremo de Hacienda Nº 692, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+Arquitectos Miguel Angel Corrales Valdivieso Rosa María Lama Lama Karin Alicia Ernst Elizalde Ricardo Sergio Carvallo Rodríguez Mario Fabrizio Bellolio Bosticca Marcos Heriberto Araya Rodríguez María Cristina Adriana Alvarado Ulloa
+Ingenieros Agrónomos Alvaro Jiordano Rozas Ganga Roberto Gerardo Cruz Fernández
+Iván Octavio Franco Pazols Juan Andrés Tepper Lavanderos Juan Benedicto Salgado Mella Francisco Javier Aguirre Berguecio Pablo Alberto Venegas Fuentes
+Constructores Civiles Judith Brígida Burgos González Juan Pablo Cuevas Castillo Omar Andrés Aspé Neira Ruth Irene Rivas Andres Marcelo Rodrigo Trujillo Padrón Marcelo Andrés Riquelme Salazar
+Ingenieros Civiles Miguel Angel Gutiérrez Figueroa Aris Sergio Drapela Alvarez Guillermo Olegario Ortega Mondaca Oscar Enrique Araos Guzmán Johana Karina Bruning Cereceda Claus Gerald Bruning Cereceda Marcelo Eduardo Puentes Garrido
