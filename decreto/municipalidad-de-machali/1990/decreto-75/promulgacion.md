@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese a la Intendencia VI Región y transcríbase a las Direcciones Municipales y al Juzgado de Policía Local de Machalí, cúmplase y hecho, archívese.- Alejandro Mejía Correa, Alcalde.- Guillermo Chacón Belloni, Secretario Municipal.
