@@ -1,0 +1,1 @@
+Artículo transitorio. Las cantidades correspondientes a las diferencias por los meses calendarios anteriores al de publicación de la presente ley en el "Diario Oficial", se pagarán en cuatro cuotas mensuales iguales."
