@@ -1,0 +1,1 @@
+Artículo 9°.- Para los efectos de lo dispuesto en el inciso sexto del artículo 4° de la Ley N° 17.798, el Ministerio de Defensa Nacional deberá proceder a la dictación del reglamento especial de explosivos para las faenas mineras, en un plazo máximo de noventa días.
