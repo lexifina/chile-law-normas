@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la nueva Política Nacional para la participación del Estado de Chile en operaciones de paz, cuyo contenido, objetivos y funciones se adjuntan en documento anexo, que forma parte integrante de este decreto.
