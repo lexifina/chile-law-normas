@@ -1,0 +1,1 @@
+Artículo único: Declárase Santuario de la Naturaleza el bosque denominado "Las Petras de Quintero" y su entorno, que comprende pajonal, lagunas y aguas abiertas, conchal y pradera silvestre, de aproximadamente 42 hás., ubicadas al sureste de la Base Aérea de Quintero, comuna de Quintero, provincia de Valparaíso, V Región; según planos que se adjuntan.
