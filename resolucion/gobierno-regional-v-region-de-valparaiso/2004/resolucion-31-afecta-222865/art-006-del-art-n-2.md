@@ -1,0 +1,2 @@
+Artículo 6º.- Agrégase en la letra H Art. 10-C, en Zona de Restricción indicada en el Plan Intercomunal aprobado por D.S. Nº 30 del año 1965, modificado por resolución 31/4-35 del 1º de agosto de 1996 Plan Intercomunal Borde Costero Norte letra b), zona restricción Faja Costera (playa) a continuación de inciso 2º lo siguiente:
+"Sólo se permitirá en esta zona para el área graficada en plano MPIV / MAEU-4 "Sector Costero Comuna de Puchuncaví Zona AEU-4" los equipamientos antes mencionados correspondientes a la escala de equipamiento menor".
