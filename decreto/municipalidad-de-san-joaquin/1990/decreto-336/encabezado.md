@@ -1,0 +1,4 @@
+MODIFICA NUMERACION DOMICILIARIA DE CALLES QUE INDICA
+San Joaquín, 04 de Mayo de 1990.- La Alcaldía de San Joaquín decretó hoy lo siguiente:
+Núm. 336.- Vistos: El memorándum 209/90 del 20 de abril de 1990 de DOM; el Oficio 34 del 16 de octubre de 1989 del Comité de Adelanto Unidad Vecinal No. 17; la Providencia 2005/107 de la Alcaldía; los planos de loteo que enfrentan Avenida Vasconia entre Avenida Vicuña Mackenna y Avenida Vecinal; el Listado de Roles del Servicio de Impuestos Internos; lo encomendado en la Providencia de fecha 20 de abril de 1990, Considerando: La necesidad de regularizar y rectificar la numeración domiciliaria existente que adolece de errores y repeticiones en Avenida Vasconia entre Avenida Vicuña Mackenna y Avenida Vecinal y Teniendo presente: Las facultades que me confiere la Ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
