@@ -1,0 +1,8 @@
+DISPONE MEDIDAS APLICABLES A BUSES DE LOCOMOCION COLECTIVA QUE PRESTEN SERVICIOS EN CIUDADES QUE INDICA DE LA V REGION
+Núm. 168.- Santiago, 17 de Septiembre de 1993.- Visto: Lo dispuesto por los artículos 1° y 19° números 8, 21 y 24 de la Constitución Política de la República de Chile; 56, 88, 89 y 98 de la ley N°18.290; la Resolución N°157, de 1990, del Ministerio de Transportes y Telecomunicaciones; el artículo 3° de la ley N°18.696, y
+Considerando:
+a) Que, la Resolución N°157, de 1990, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, estableció, entre otras materias, un programa de retiro por antigüedad de buses y taxibuses destinados al servicio de transporte público remunerado de pasajeros;
+b) Que no obstante la vigencia de las disposiciones anteriores, se ha estimado conveniente, por razones de seguridad, establecer un programa especial de retiro para buses de locomoción colectiva que prestan servicios en algunas ciudades de la V Región;
+c) Que por su antigüedad y uso, los buses, que operan en el conglomerado urbano conformado por las ciudades de Valparaíso, Viña del Mar, Quilpué y Villa Alemana, dada las especiales características topográficas de éstas, se ven afectados mayormente en sus condiciones de seguridad por agotamiento de material, no detectables en un proceso habitual de revisión técnica; y
+d) Que por la razón anterior deben adoptarse medidas de resguardo respecto de los vehículos que se incorporen en las ciudades aludidas a la prestación de los servicios señalados, como asimismo en relación con su antigüedad máxima,
+Decreto:
