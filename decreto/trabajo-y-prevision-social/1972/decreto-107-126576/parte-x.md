@@ -1,0 +1,1 @@
+Declárase legalmente constituido, concédese personalidad jurídica y apruébanse los estatutos del "Sindicato Profesional de Dueños de Camiones de Tocopilla", con domicilio en la comuna de El Toco, departamento del mismo nombre, en los términos de que da constancia el texto que se acompaña.
