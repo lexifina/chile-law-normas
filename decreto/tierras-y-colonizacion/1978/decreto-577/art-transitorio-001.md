@@ -1,0 +1,1 @@
+Artículo 1º- Fíjase un plazo de 90 días, contado desde la publicación del presente Reglamento, para que los Jefes de Servicio comuniquen a la Dirección de Tierras y Bienes Nacionales las Unidades Operativas de su dependencia.

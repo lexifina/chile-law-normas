@@ -1,0 +1,1 @@
+Artículo 2º- Señálase un plazo de 90 días, contado desde la fecha mencionada en el artículo anterior, para que los Jefes de Servicio remitan a la Dirección de Tierras y Bienes Nacionales una relación completa de las obras valiosas a que se refiere el artículo 11º, que figuren en sus respectivos inventarios, por Unidad Operativa.
