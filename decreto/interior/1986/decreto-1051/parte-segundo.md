@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1º, 3º, 45º 46 y 50º del Estatuto de la Junta de Vecinos "Apalta", Unidad Vecinal Nº 19, Comuna de Santa Cruz, (ex Unidad Vecinal 4, Comuna de Palmilla) aprobado por Decreto Supremo de Interior 218 de 13 de Marzo de 1978, Diario Oficial 30.027 de 1978, expediente 1639, VI Región.
