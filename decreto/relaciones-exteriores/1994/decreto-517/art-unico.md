@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo de Cooperación Científica y Tecnológica entre los Gobiernos de la República de Chile y de la República Italiana, suscrito el 18 de abril de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
