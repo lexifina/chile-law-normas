@@ -1,0 +1,5 @@
+AUTORIZA A VEHICULOS DE LA CORPORACION DE FOMENTO DE LA PRODUCCION PARA CIRCULAR EN DIAS INHABILES Núm. 35.- Santiago, 27 de Enero de 1981.- Considerando:
+Que la Corporación de Fomento de la Producción por la naturaleza propia de sus funciones, requiere que un reducido número de vehículos de los que conforman su dotación autorizada, sea destinado a cumplir cometidos en días Sábados en la tarde, Domingos y festivos.
+Que dichos vehículos serán usados por funcionarios que, en razón de sus funciones, se ven obligados a participar, dentro de las muchas tareas que tienen, en recepciones oficiales y atender representaciones nacionales y extranjeras, siendo además necesario, por razones de seguridad y representatividad, que se les libere de la obligación de llevar disco distintivo.
+Visto: Los decretos leyes N°s 1 y 128 de 1973, 527, 799 y 806 de 1974; el DFL N° 12 - 2.345, de 22 de Junio de 1979; la circular N° 9.277, de 1975, de la Contraloría General de la República; el decreto de Hacienda N° 851, de 1980, y lo solicitado por la Corporación de Fomento de la Producción en su oficio Ord. N° 343, de 19 de Enero de 1981,
+Decreto:
