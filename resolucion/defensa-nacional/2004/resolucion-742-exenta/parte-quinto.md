@@ -1,0 +1,1 @@
+Artículo quinto.- El acceso a los documentos secretos será resuelto sólo por el Subsecretario de Guerra, y a los documentos reservados, además, por los Jefes de Departamentos encargados de tramitar estos documentos o antecedentes.

@@ -1,0 +1,1 @@
+Artículo segundo.- Se entenderá por documentos y antecedentes Secretos, aquellos que deben ser conocidos sólo por las autoridades o personas a quienes vayan dirigidos y por quienes deben intervenir en su estudio o resolución. En este último caso, la clasificación señalada alcanzará a los informes que respaldan la actuación administrativa y que tengan directa relación con ésta.
