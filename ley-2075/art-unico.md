@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a don Luis R. Mora, el derecho a jubilar con la pension de doce mil pesos ($ 12,000) anuales a que asciende la asignacion que corresponde al cargo de Ministro de la Corte de Apelaciones de Santiago, que desempeña en la actualidad.
