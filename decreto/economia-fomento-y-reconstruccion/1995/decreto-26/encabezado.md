@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 26 exento.- Santiago, 17 de Enero de 1995.- Vistos: Estos antecedentes: Los oficios N°s. 11015-400, 11016-400 y 11017-400 todos de fecha 30.11.94 del Instituto Nacional de Normalización; lo informado por el Sr. Superintendente de Electricidad y Combustibles mediante el Ord. N° 0019 de fecha 3.1.95, el D.F.L. N° 1, de Minería de 1978; el D.F.L. N° 88, de Hacienda de 1953, y lo previsto en el Decreto N° 654, de 1994, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Decreto:
