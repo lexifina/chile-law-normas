@@ -1,0 +1,7 @@
+ADOPTA MEDIDAS DE APOYO EN ATENCION DE CATASTROFE QUE AFECTA A LA REPUBLICA DE ARGENTINA
+Santiago, 24 de enero de 1996.- Hoy se decretó lo que sigue:
+Núm. 222.- Teniendo presente:
+Que la localidad de San Carlos de Bariloche, provincia de Río Negro, de la República de Argentina está siendo afectada por una grave situación de emergencia derivada de un incendio forestal de gran magnitud que ha pasado a tener el carácter de catástrofe, produciendo daños de consideración y que amenaza con extenderse a centros poblados.
+Que el Gobierno de Chile, en su nombre y en el de su pueblo, atendiendo a la solicitud verbal del Sr. Ministro del Interior de la República de Argentina formulada al Embajador de nuestro país, ha resuelto acudir en auxilio como un acto humanitario de solidaridad internacional, prestando apoyo con recursos humanos, integrados por especialistas en combate de incendios forestales, y trasladando los vehículos que se individualizan en la parte resolutiva del presente acto administrativo, todo ello considerado indispensable para controlar y superar la situación de desastre de que se trata.
+Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República; en los artículos 1°, 3° letra g) y 4° de la ley N° 16.282, cuyo texto refundido, coordinado y sistematizado fue fijado por el Decreto Supremo N° 104, de 1977, de Interior; en la ley N° 18.834, Estatuto Administrativo; en el D.S. N° 1, de Hacienda, de 1991; y lo prevenido en el artículo 10° de la ley N° 10.336, Orgánica de la Contraloría General de la República.
+Decreto:
