@@ -1,0 +1,1 @@
+- Artículo 8º: La Dirección de Administración y Finanzas podrá solicitar en cualquier momento a las instituciones inscritas en el Registro alguna información relacionada con éste, siendo obligación de la institución entregarla en un plazo de diez días hábiles. La negativa de una institución a entregar la información requerida la inhabilitará para recibir fondos municipales.
