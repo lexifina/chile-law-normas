@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO Los contratos de publicidad vigentes a la fecha de publicación de este reglamento que no se conformen con lo dispuesto en el artículo 15°, no serán renovados a su vencimiento sino de conformidad a lo que dicho precepto dispone. Esta norma regirá incluso para aquellos contratos que contemplen la prórroga automática.
