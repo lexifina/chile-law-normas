@@ -1,0 +1,2 @@
+Reemplázase la Metodología de Reajustabilidad de Tarifas contenidas en el Anexo Nº 3 de las Bases de Licitación de los procesos 1998 y 1998-II, aludidas en los Vistos de la presente resolución, en lo que se refiere al capítulo 3.4, por aquel establecido en el anexo que se adjunta y que forma parte integral de este acto administrativo.
+La presente resolución regirá desde la fecha de su publicación en el Diario Oficial.
