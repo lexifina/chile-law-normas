@@ -1,0 +1,1 @@
+Artículo 2.- Autorízase a construir sobre la calle Uno Oriente entre 14 Norte y 15 Norte en las condiciones establecidas por el artículo 2.7.2., de la Ordenanza General de Urbanismo y Construcciones, exclusivamente para ser destinado a los usos comercial y de esparcimiento.
