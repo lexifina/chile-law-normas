@@ -1,0 +1,5 @@
+FIJA PRECIO AL NUEVO FORMATO DEL TITULO DE VIAJE PARA EXTRANJERO QUE EXPIDE EL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Santiago, 31 de mayo de 1999.- Hoy se decretó lo que sigue:
+Núm. 513.- Vistos: Lo dispuesto en el artículo 7º del decreto ley Nº 1.268 de 1975; en el decreto supremo Nº 421 de 1977, del Ministerio de Hacienda; en el artículo 1º y 7º letra n) de la ley Nº 19.477; Orgánica del Servicio de Registro Civil e Identificación; en el artículo 1º Nº 52 del decreto supremo Nº 654 de 1994, del Ministerio del Interior; lo establecido en la resolución Nº 520 de 1996, de la Contraloría General de la República, y
+Considerando: Las nuevas características y medidas de seguridad que ha sido necesario incorporar en los documentos denominados: ''Título de Viaje para Extranjero'' que el Servicio de Registro Civil e Identificación expide de acuerdo con lo dispuesto en el inciso primero del artículo 11 del decreto supremo Nº 1.010 de 1989, del Ministerio de Justicia, que aprobó el Reglamento de Pasaportes Ordinarios, y de Documentos y Títulos de Viaje para Extranjeros,
+D e c r e t o:
