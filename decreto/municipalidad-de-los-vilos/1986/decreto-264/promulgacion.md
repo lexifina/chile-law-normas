@@ -1,0 +1,1 @@
+2.- Anótese, infórmese a Intendencia IV Región publíquese en el Diario Oficial de la República. Transcríbase a los Departamentos Municipales, cúmplase y archívese.- Pedro Urrechaga Gac, Alcalde.- René Rojas Jaime, Secretario Municipal.
