@@ -1,0 +1,3 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 50 exento.- Palena, Septiembre 14 de 1994.- Vistos: El Decreto Ley N° 3.063, de 1979, sobre Rentas Municipales. El Decreto Exento N° 47/01.08.81, que dicta la Ordenanza local sobre derechos municipales por Concesiones, Permisos y Servicios. El Decreto Exento N° 5/27.02.84, que modifica la Ordenanza local sobre derechos municipales. Los acuerdos del Concejo Municipal, aprobados en Reuniones Ordinarias, celebradas los días 09.08.94, 22.08.94 y 23.08.94. Y las atribuciones que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
