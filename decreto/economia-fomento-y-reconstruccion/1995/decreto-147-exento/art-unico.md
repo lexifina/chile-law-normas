@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyase el literal a) del artículo 1° del Decreto Exento N° 126, de 10 de Julio de 1995, del Ministerio de Economía, Fomento y Reconstrucción, por el siguiente:
+"a) Area de mar exterior comprendida entre los paralelos 44°00' L.S. y 47°00' L.S. desde el límite Este fijado por las líneas de base recta, hasta el límite Oeste correspondiente a la línea imaginaria trazada a una distancia de 60 millas marinas medidas desde dichas líneas".
