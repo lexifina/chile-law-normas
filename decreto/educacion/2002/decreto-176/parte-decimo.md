@@ -1,0 +1,1 @@
+Artículo Décimo: El "Comité Asesor" se reunirá al menos una vez al mes, de acuerdo a un calendario preestablecido. No obstante podrá reunirse de manera extraordinaria a solicitud del "Directorio de Ministros" y será convocado a través del Director Ejecutivo del Programa.

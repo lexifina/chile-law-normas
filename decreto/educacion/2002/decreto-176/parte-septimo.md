@@ -1,0 +1,1 @@
+Artículo Séptimo: El "Consejo Consultivo" sesionará al menos dos veces en el año, de acuerdo a un calendario previamente establecido. No obstante podrá reunirse de manera extraordinaria a solicitud del "Directorio de Ministros", la que se efectuará a través del Director Ejecutivo del Programa.
