@@ -1,0 +1,2 @@
+Anótese, comuníquese, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Pablo Piñera Echenique, Ministro de Hacienda Subrogante.- Jorge Marshall Rivera, Ministro de Economía, Fomento y Reconstrucción Subrogante.- Enrique Krauss Rusque, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Pablo Piñera Echenique, Subsecretario de Hacienda.
