@@ -1,0 +1,1 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe del Ejército, al Coronel don Julio Baeza Von Bohlen (RUT 6.504.538-9), Director del Centro de Estudios Nucleares del Ejército, por un nuevo período de tres años a contar del 15 de julio de 2000.
