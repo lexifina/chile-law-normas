@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Cunco y archívese.- J. Fernando Chuecas Muñoz, Intendente Regional, Presidente COREDE IX Región de La Araucanía.- Osvaldo Ramírez Castro, Secretario Ejecutivo COREDE IX Región.
