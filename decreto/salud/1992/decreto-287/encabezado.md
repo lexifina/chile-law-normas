@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA SIN DISCO DISTINTIVO
+Núm. 287.- Santiago, 01 de Abril de 1992.- Visto: lo solicitado por ordinario No. 800, de 19 de Marzo de 1992, del Director Subrogante del Servicio de Salud Talcahuano; lo dispuesto en el decreto ley No. 799, de 1974, modificado por el decreto con fuerza de ley No. 12-2345, de 1979, del Ministerio del Interior; las instrucciones impartidas por la Contraloría General de la República en su oficio No. 9277, de 06 de febrero de 1975, sobre uso de circulación de vehículos estatales; las facultades que me confiere el Decreto No. 1.407 de 1991 y
+Considerando: que para el mejor cumplimiento de las funciones propias del Departamento Higiene Ambiental del Servicio de Salud Talcahuano, se requiere que el vehículo asignado pueda circular en horario y días no hábiles sin el disco distintivo a que se refiere el artículo 3° del decreto ley No. 799 de 1974,
+Decreto:
