@@ -1,0 +1,1 @@
+Artículo 1.°- Las farmacias y sus respectivos empleados tendrán un plazo de 90 días, contado desde la instalación del Consejo Directivo Nacional, para adaptarse a las exigencias contenidas en la presente ley.
