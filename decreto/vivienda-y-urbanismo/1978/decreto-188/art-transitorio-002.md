@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Durante el plazo de un año, contado desde la publicación a que se refiere el artículo 9º, el subsidio se aplicará exclusivamente a la construcción o adquisición de viviendas nuevas.
