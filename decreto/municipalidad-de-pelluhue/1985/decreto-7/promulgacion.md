@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las diferentes unidades municiples, dése difusión, fíjese cartel, aplíquese y archívese.- Iván Valdés Yáñez, Alcalde.- Fernando Peñailillo Covarrubias, Secretario Municipal.
