@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACION ORTODOXA SAN NECTARIO PARA EFECTUAR COLECTA PUBLICA
+Núm. 803 exenta.- Santiago, 27 de mayo de 1996.- Vistos: estos antecedentes, lo solicitado por la entidad denominada Fundación Ortodoxa San Nectario, mediante presentaciones de enero, abril y mayo de 1996, Ord. N° G-1.258, de 27.11.95 del Sr. Director de División de Gobierno Interior, y teniendo presente lo dispuesto en el D.S. N° 955, de 1974, modificado por el D.S. N° 1.309 del mismo año, en relación con el D.S. N° 969 de 1975, todos del Ministerio del Interior, art. 2° letra p) de la Ley N° 19.175 y Resolución N° 55/92, de la Contraloría General de la República,
+Resuelvo:
