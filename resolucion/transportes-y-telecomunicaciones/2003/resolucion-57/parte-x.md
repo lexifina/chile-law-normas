@@ -1,0 +1,1 @@
+1. Apruébanse las Bases de Licitación Pública para la ejecución del estudio "Análisis Desarrollo y Seguimiento Proceso de Licitación de Vías Santiago-2003", documento que forma parte de la presente resolución.
