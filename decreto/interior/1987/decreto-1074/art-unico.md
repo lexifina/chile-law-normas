@@ -1,0 +1,1 @@
+Artículo único.- Desígnase a don Raúl Lecaros Zegers, como miembro de la Comisión Asesora creada por Decreto Supremo No. 363, de Interior, de 1983 con el fin de proponer al Presidente de la República los anteproyectos de leyes orgánicas que determina la Constitución Política del Estado.
