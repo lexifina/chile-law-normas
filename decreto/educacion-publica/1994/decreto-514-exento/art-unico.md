@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica el sector ubicado entre las calles Eleodoro Yáñez, Manuel Montt, Alberto Magno y General del Canto, de la comuna de Providencia, Provincia de Santiago, Región Metropolitana.
