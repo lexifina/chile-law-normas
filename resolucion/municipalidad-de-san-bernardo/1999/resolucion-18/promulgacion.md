@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase la presente ordenanza a las Direcciones, Departamentos y Oficinas Municipales, quedando una copia de éste en Secretaría Municipal a disposición del público, y archívese.- Luis Navarro Avilés, Alcalde.- América Soto Vivar, Secretaria Abogado Municipal.
