@@ -1,0 +1,1 @@
+Artículo único: Modifícase el inciso 3° del artículo 6° de la Ordenanza precedentemente citada, el que en lo sucesivo quedará como sigue: "Estos convenios establecerán la obligatoriedad del pago al contado de a lo menos el 10% de la deuda".
