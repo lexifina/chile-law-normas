@@ -1,0 +1,2 @@
+Regístrese en la Contraloría General de la República, comuníquese y publíquese en el Diario Oficial e insértese en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros, Investigaciones y en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE.- JOSE TORIBIO MERINO.- GUSTAVO LEIGH GUZMAN.- CESAR MENDOZA DURAN.- Ismael Huerta D.- Lorenzo Gotuzzo B.
+Lo que transcribo a Us., para su conocimiento.- Claudio Collados Núñez, Capitán de Navío (IM), Subsecretario de Relaciones Exteriores.
