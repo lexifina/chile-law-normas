@@ -1,0 +1,1 @@
+Exímense a los vehículos del Serviu XI Región, de la obligación de llevar pintado el disco fiscal a que se refiere el artículo 3º del DL. Nº 799, de 1974, los cuales se identificarán en su reemplazo, con el logotipo institucional.
