@@ -1,0 +1,3 @@
+1°.- Los comprobantes de ingreso o entrada, de egreso o salida, de traspaso u otros, denominados comúnmente "vouchers", que se emplean para el registro abreviado de las anotaciones contables o auxiliares de la contabilidad que se emitan en el período comprendido entre el 01 de enero de 1988 y el 30 de junio de ese mismo año, podrán consignar mediante timbre de goma o similar, todos o algunos de los datos exigidos en el No. 3° dispositivo de la Resolución No.
+Ex. 2.301, publicada en el Diario Oficial de 20 de Octubre de 1986.
+2°.- cuanto a la numeración correlativa, que debe cumplirse a partir del 01 de Enero de 1988, los contribuyentes que ya numeraban correlativamente sus "vouchers", podrán optar por continuar con la actual numeración o comenzar con el No. 001.
