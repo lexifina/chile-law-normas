@@ -1,2 +1,0 @@
-Agréguese en el numeral trece (13) de la Resolución Exenta Nº 2.004 de 6 de noviembre de 1992, de este origen, un literal h) del siguiente tenor:
-"h) Se exceptúa de las exigencias referente a la grasa de cobertura señalada en el literal f) de este numeral, las carnes procedentes de países o áreas que han alcanzado niveles de supresión de la enfermedad y que mantienen programas de vacunación sistemáticos".
