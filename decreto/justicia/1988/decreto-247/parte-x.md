@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Desarrollo Social de Pica", con domicilio en la provincia de Iquique. Primera Región de Tarapaca.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad. en los términos de que da testimonio el instrumento protocolizado con fecha 27 de marzo de 1987. ante el Oficial del Registro Civil e Identificación de Pica, doña Olga Camila Vargas P., ejerciendo funciones de Notario.
+3.- La entidad cuya personalidad jurídica se concede por este decreto. deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
