@@ -1,0 +1,3 @@
+Artículo único: Concédese, por gracia, a los Sres.
+Elías de las Rosas Valenzuela Pino, Juan Vega Segura, Elisardo Antonio Vilches Sepúlveda, Manuel Antonio Villablanca Jara, Eliseo Segundo Villagra Pino, Juan de Dios Villarroel Mella, Elías del Carmen Villegas Quezada, una pensión equivalente a 1,25 ingreso mínimo mensual a cada uno de ellos, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
