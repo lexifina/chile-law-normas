@@ -1,0 +1,1 @@
+AUTORIZA PACTAR ESTIPULACIONES QUE INDICA Núm. 181.- Santiago, 13 de Marzo de 1991.- Vistos: El artículo 32 número 8 de la Constitución Política de la República de Chile y el D.L. N° 2.349 de 1978, Decreto:
