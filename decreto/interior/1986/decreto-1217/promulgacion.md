@@ -1,0 +1,2 @@
+Tómese razón, comuníque y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejercito, Presidente de la República.- Picardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.-
