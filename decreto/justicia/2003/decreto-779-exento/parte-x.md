@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Instituto Mujeres del Sur", que podrá usar también el nombre "O.N.G. Mujeres del Sur", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 114, con fecha 19 de marzo de 2002, y la escritura pública de fecha 24 de abril de 2003, otorgados en las Notarías Públicas de Concepción, de don Jorge Condeza Vaccaro, el primero, y de don Francisco Molina Valdés, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
