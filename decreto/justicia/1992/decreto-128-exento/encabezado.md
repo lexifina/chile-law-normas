@@ -1,0 +1,4 @@
+CREA LAS CIRCUNSCRIPCIONES DEL REGISTRO CIVIL DE SAN JOAQUIN, PEDRO AGUIRRE CERDA Y EL BOSQUE; CAMBIA LA DENOMINACION DE LA CIRCUNSCRIPCION DE CARDENAL CARO POR LA DE LO ESPEJO, Y ADECUA LOS LIMITES DE ESTAS CIRCUNSCRIPCIONES Y LAS DE SAN MIGUEL Y LA CISTERNA, A LOS DE LAS COMUNAS DEL MISMO NOMBRE DE LA PROVINCIA DE SANTIAGO
+Santiago, 6 de Mayo de 1992.- Hoy se decretó lo que sigue:
+Núm. 128 exento.- Vistos: Lo informado por la Dirección General del Servicio de Registro Civil e Identificación y por el Instituto Nacional de Estadísticas; lo preceptuado en los artículos 33 y 34 del DFL No. 2.128, de 1930, Reglamento Orgánico del Servicio de Registro Civil, lo dispuesto en el artículo 13 del DFL No. 3-18.715, de 1989 y en el DFL No. 37-18.992, de 1991, la resolución No. 55, de 1992, de la Contraloría General de la República, y las facultades que me concede el decreto supremo No. 924, de 1981, del Ministerio de Justicia,
+Decreto:
