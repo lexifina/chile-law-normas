@@ -1,0 +1,1 @@
+Undécimo.- En lo no previsto por la presente Ordenanza de Registro Municipal de Entidades Receptoras de Transferencias de la Municipalidad de Tomé, la entrega y recepción de fondos se regirá por lo dispuesto en la ley 19.862 y el decreto supremo N° 375 de 2003 del Ministerio de Hacienda, los que en caso de contraposición primarán sobre ésta.
