@@ -1,0 +1,1 @@
+Prorrogase, a contar desde el 04 de Abril de 1988, y por el lapso legal de cinco años, la designación como Representante de la Cámara de Comercio de Chile ante la Honorable Junta General de Aduanas, de don José Antonio Oyarzún Marin, Abogado.
