@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Empleados Municipales de San Bernardo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de diciembre de 1986 y 28 de julio y 26 de septiembre de 1988, otorgadas ante el Notario Público de San Bernardo, doña Lylian Jacques Parraguez.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349 de 1974, y sus modificaciones.
