@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese y publíquese.- Carlos Figueroa Serrano, Ministro de Relaciones Exteriores. Lo que transcribo a Us. para su conocimiento.- Raúl Orellana Ramírez, Embajador, Director General Administrativo.
