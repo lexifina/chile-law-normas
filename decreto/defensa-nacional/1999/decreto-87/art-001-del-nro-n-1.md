@@ -1,0 +1,1 @@
+Artículo 1º.- Las asignaciones, los sobresueldos, las gratificaciones especiales y otros derechos establecidos en el Estatuto del Personal de Carabineros de Chile, en adelante el ''Estatuto'', se regularán por las normas del presente Reglamento.
