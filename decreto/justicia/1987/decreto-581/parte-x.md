@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club del Rodeo Chileno de Rocas de Santo Domingo", con domicilio en la provincia de San Antonio, V Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 113 con fecha 27 de abril de 1984 y la escritura pública otorgada el 16 de agosto de 1986, ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar y de San Antonio, doña Ximena Ricci Díaz, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
