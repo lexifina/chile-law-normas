@@ -1,0 +1,5 @@
+CONCEDE PENSION, POR GRACIA, A DON SATURNINO CALDERON MENA
+Santiago, 6 de julio de 1998.- Hoy se decretó lo que sigue:
+Núm. 1.318.- Visto: Lo dispuesto en el Art. 32 Nº13, de la Constitución Política de la República de Chile, en la ley Nº18.056, el Informe favorable emitido en reunión de fecha 19 de marzo de 1998, de la Comisión Especial, creada por decreto supremo Nº1.298, de 1981, de Interior, y
+Considerando: Que don Saturnino Calderón Mena, se encuentra en la situación prevista por el Art. 2º, letra c), de la ley Nº18.056,
+D e c r e t o:
