@@ -1,0 +1,2 @@
+1°.- Desígnase tercer subrogante en el cargo de Director Regional de la III Dirección Regional Copiapó, al señor Guillermo Whittaker Rojas, R.U.T. N° 2.118.331-8, Directivo grado 10, Jefe de la División de Avaluaciones de la expresada Dirección Regional.
+2°- La presente resolución será habilitante respecto del cargo en el que se subroga y, por razones impostergables de buen servicio, producirá sus efectos antes de su total tramitación.
