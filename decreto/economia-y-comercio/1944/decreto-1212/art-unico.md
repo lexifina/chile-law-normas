@@ -1,0 +1,1 @@
+Art. único. Modifícase el Art. 116 del Reglamento sobre Sociedades Cooperativas, establecido por decreto N.o 790, de 6 de Octubre de 1936, intercalándose después de la frase "deberán hacerlo los pagadores correspondientes" lo siguiente: "y los Tesoreros Fiscales cuando se trate de cooperados que perciban rentas fiscales".
