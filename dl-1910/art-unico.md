@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Elena Quiñones Alfaro, para todos los efectos legales y, en especial para su jubilación, los períodos de tiempo comprendidos entre el 22 de Enero al 20 de Febrero de 1951; 15 de Marzo al 18 de Octubre de 1951, y 1º de Diciembre de 1951 al 31 de Enero de 1952.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones, las que serán de cargo de la interesada.
