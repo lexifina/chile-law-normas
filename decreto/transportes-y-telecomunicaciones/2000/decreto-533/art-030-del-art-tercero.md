@@ -1,0 +1,1 @@
+Artículo 30º: Respecto de los reclamos o insistencias carentes de fundamento plausible, o que se refieran a materias manifiestamente ajenas a la competencia de la Subsecretaría, podrá ésta desecharlos de plano, sin darles tramitación.

@@ -1,0 +1,1 @@
+Artículo 23º: En todo caso, interpuesto un reclamo, la Subsecretaría podrá impartir, en el marco de sus atribuciones, las órdenes que estime pertinentes para la protección de los derechos de los usuarios.
