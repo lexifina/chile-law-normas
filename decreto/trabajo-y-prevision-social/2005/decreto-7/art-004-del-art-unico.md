@@ -1,0 +1,2 @@
+Artículo 4º: El Consejo celebrará a lo menos, una sesión ordinaria al mes, a la que se citará por escrito con indicación de día, hora, lugar y tabla. La citación se realizará quince días antes de la fecha que fijen sus integrantes y se publicará en los diarios murales de todas las sedes de la Institución.
+Las sesiones extraordinarias deberán ser citadas por escrito con veinticuatro horas de anticipación, a lo menos, y con indicación de la tabla.
