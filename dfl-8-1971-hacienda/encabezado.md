@@ -1,0 +1,9 @@
+ESTABLECE IMPUESTO UNICO A LAS BEBIDAS ANALCOHOLICAS Y A LAS AGUAS MINERALES Y MINERALIZADAS
+Santiago, 2 de Septiembre de 1971. Hoy se decretó lo que sigue:
+Núm. 8.o Vistos; lo dispuesto en el artículo 77.o, de la ley N.o 17.416, de 9 de Marzo de 1971, y las facultades que me confieren el artículo 72.o, de la Constitución Política del Estado y el artículo 36° del Código Tributario, y
+Considerando;
+1.o Que el artículo 77.o de la ley N.o 17.416, publicada en el Diario Oficial de fecha 9 de Marzo de 1971, faculta al Presidente de la República para que, dentro del plazo de 180 días, refunda los diferentes impuestos o tasas que afecten a uno o más productos determinados en sus sucesivas etapas de producción o comercialización, sin más limitaciones que la de no aumentar el gravamen total que afecte al o a los productos respectivos ni de modificar la distribución del rendimiento establecido en las leyes vigentes al 9 de Marzo de 1971;
+2.o Que de conformidad con la disposición legal citada en el considerando precedente, el tributo refundido que se establece en uso de la facultad en referencia puede ser incorporado a cualquiera de las leyes que resulten afectadas, pudiéndose, además, introducir en las mismas todas las modificaciones que sean necesarias para armonizar sus disposiciones;
+3.o Que las bebidas analcohólicas y las aguas minerales y mineralizadas se encuentran afectas en sus sucesivas transferencias a diversas tasas diferentes dentro de la ley N.o 12.120, sobre impuestos a las compraventas y servicios, sin perjuicio del tributo específico por botella establecido en la letra k) del artículo 4.o del mismo texto legal, y
+4.o Que la circunstancia anterior crea condiciones que entorpecen la normal percepción de los tributos, lo que hace aconsejable, por lo tanto, consolidar los gravámenes en referencia, refundiéndolos en un impuesto único al nivel de las empresas productoras.
+Decreto con fuerza de ley:
