@@ -1,0 +1,2 @@
+1º Declárase de emergencia las obras de mejoramiento y reparaciones necesarias a efectuar en el edificio de la aduana, bodega y muelle al servicio del Perú, situados en el Malecón de Atraque (muelle norte) y del edificio del Ferrocarril Arica-Tacna, que se encuentran ubicadas en la ciudad de Arica, I Región de Tarapacá.
+2º Déjase constancia que el monto estimado de las obras a ejecutar ascendería aproximadamente a la suma de $150.400.000.- (ciento cincuenta millones cuatrocientos mil pesos).
