@@ -1,5 +1,4 @@
 ESTABLECE CONTROL OBLIGATORIO DEL GORGOJO DEL EUCALIPTUS (GONIPTERUS SCUTELLATUS)
-(Resolución)
 Núm. 1.293 exenta.- Santiago, 4 de mayo de 1998.- Vistos: Lo dispuesto en el decreto ley Nº3.557 de 1980, sobre Protección Agrícola y la ley Nº18.755, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº19.283,
 Considerando:
 1.- Que se ha detectado en las provincias de Los Andes y San Felipe, la presencia de ejemplares inmaduros y adultos del Gorgojo del Eucalipto (Gonipterus scutellatus), sobre cortinas cortavientos y árboles aislados de eucalipto.
