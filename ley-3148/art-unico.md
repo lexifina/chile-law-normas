@@ -1,0 +1,1 @@
+ARTICULO UNICO.-Autorízase al Presidente de la República para invertir la cantidad de setenta i un mil ciento noventa pesos ($ 71,190) en atender a los gastos jenerales del servicio de mensura de tierras i colonizacion.
