@@ -1,0 +1,1 @@
+Toda correspondencia entre el vice-almirante lord Cochrane i los oficiales de la marina, es, i debe tenerse por oficial, libre por tanto de portes de correo. El administrador jeneral de la renta dispondrá se devuelvan los portes que hasta aquí se hayan cobrado.
