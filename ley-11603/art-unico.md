@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios del señor Edmundo Sir Sepúlveda, un año, un mes y ocho días que sirvió como secretario privado del Embajador de Chile, en la República del Perú.
