@@ -1,0 +1,1 @@
+1°. Derógase el "Reglamento para el Departamento de Bienestar del Personal de la Presidencia de la República", aprobado por el D.S. N° 115, de 1981, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
