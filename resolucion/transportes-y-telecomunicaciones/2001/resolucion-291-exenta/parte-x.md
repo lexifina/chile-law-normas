@@ -1,0 +1,2 @@
+1º Prohíbese, entre el 25 de agosto de 2001 y hasta el 31 de enero de 2004, la circulación de todo tipo de vehículo motorizado por calle Catedral, entre las calles Matucana y Chacabuco.
+2º Carabineros de Chile dispondrá de las medidas y desvíos necesarios, que aseguren el buen desplazamiento de peatones y vehículos, así como el cumplimiento de las disposiciones contenidas en la presente resolución.
