@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones de Santiago - Cañadilla", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 04 de octubre de 1983 y 02 de Noviembre de 1984, otorgadas ante el Notario Público de Santiago, don Raúl Undurraga Laso.
+3.- La entidad cuya personalidad Jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
