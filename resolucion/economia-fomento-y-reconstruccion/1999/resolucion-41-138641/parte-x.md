@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa Eléctrica de Metahue Limitada, de la localidad de Metahue, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 4 de marzo de 1999, al final de los Registros del Notario Fernando Opazo Larraín, de la ciudad de Santiago, bajo el Nº 38.
