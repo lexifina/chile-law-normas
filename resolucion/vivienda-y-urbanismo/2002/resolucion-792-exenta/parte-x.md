@@ -1,0 +1,2 @@
+1. Postérgase el período de postulación para las Ofertas Nº1 y Nº2 del Cuarto Llamado a Postulación, del presente año, contenidas en el resuelvo Nº6, de la resolución (E) Nº752, de fecha 22/10/2002, período que en definitiva queda comprendido entre los días 16 al 30 de diciembre del año 2002, ambas fechas inclusive.
+2. Modifícase el resuelvo 5º de la señalada resolución en orden a que el ahorro mínimo para cada oferta debe estar enterado al día 29 de noviembre del año 2002, dicha fecha inclusive.
