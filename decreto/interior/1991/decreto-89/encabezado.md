@@ -1,0 +1,4 @@
+CONCEDE PENSION, POR GRACIA, A DOÑA BEATRIZ ISABEL, DON CARLOS IVAN Y DOÑA ROSA SOLEDAD LOBOS MORALES, Y TAMBIEN AL HIJO EN GESTACION DE DOÑA ROSA ELENA MORALES RIQUELME
+Santiago, 1º de Febrero de 1991.- Hoy se decretó lo que sigue:
+Núm. 89.- Visto: Lo dispuesto en el Art. 32 No. 13, de la Constitución Política de la República de Chile, en la Ley No. 18.056, el informe favorable emitido en reunión de fecha 17 de Julio de 1990, de la Comisión Especial, creada por Decreto Supremo No. 1.928, de 1981, de Interior, y Considerando: Que los menores, doña Beatriz Isabel, don Carlos Iván y doña Rosa Soledad Lobos Morales, y también el hijo en gestación de doña Rosa Elena Morales Riquelme, se encuentran en la situación prevista en el Art. 6°, de la Ley No. 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere.
+Decreto:
