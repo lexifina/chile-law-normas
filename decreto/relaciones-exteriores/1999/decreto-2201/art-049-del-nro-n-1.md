@@ -1,0 +1,1 @@
+Artículo 49º.- Ingresarán a la Academia Diplomática los postulantes que obtengan los primeros lugares del examen de admisión, ubicación que se determinará de acuerdo con el promedio de las notas obtenidas en las pruebas mencionadas en el artículo 44º.
