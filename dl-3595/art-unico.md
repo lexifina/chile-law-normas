@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el decreto ley Nº 3239, de 12 de Febrero de 1980 que reconoce el tiempo servido por don Edmundo Jara Villalobos, en el sentido que el período a reconocer, para todos los efectos legales y en especial para su jubilación es el comprendido entre el 16 de Mayo de 1959 y el 5 de Febrero de 1962.
