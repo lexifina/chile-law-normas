@@ -1,0 +1,4 @@
+1.- Fíjase para el año 1990, la lista de valores de automóviles y otros vehículos motorizados usados, según anexo adjunto a la presente Resolución, cuyo contenido formará parte integrante de ésta;
+2.- Para los efectos de lo establecido en el Decreto Ley No. 825, de 1974, la lista anexa regirá desde el 01 de Febrero de 1990;
+3.- Publíquese esta Resolución y la lista anexa en el Diario Oficial dentro del mes de Enero de 1990 en cumplimiento de lo ordenado en el artículo 12, letra a) del Decreto Ley No.
+3.063 de 1979.
