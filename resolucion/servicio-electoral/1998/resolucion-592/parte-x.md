@@ -1,0 +1,1 @@
+La cantidad mínima necesaria de patrocinantes de candidaturas independientes para la elección para Presidente de la República que se celebrará el día domingo 12 de diciembre de 1999, será de 35.232 ciudadanos.
