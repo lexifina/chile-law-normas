@@ -1,0 +1,1 @@
+Artículo 5º transitorio.- En tanto no se efectúe la modificación correspondiente al Título Final de la ley Nº 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, sobre distritos electorales y circunscripciones senatoriales, continuará vigente para todos los efectos legales su actual conformación territorial.
