@@ -1,0 +1,3 @@
+AUTORIZA AL DIRECTOR GENERAL DE FERROCARRILES DEL ESTADO PARA VENDER LA PROPIEDAD QUE INDICA, SITUADA EN VALPARAISO.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
