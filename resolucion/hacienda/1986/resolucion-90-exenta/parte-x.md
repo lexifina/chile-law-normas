@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a doña Sandra. Bozinovich Rokich, domiciliada en José Nogueira No. 1455, Punta Arenas, XII Región.
