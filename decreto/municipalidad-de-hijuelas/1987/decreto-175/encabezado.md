@@ -1,0 +1,3 @@
+REBAJA TASAS DE DERECHOS MUNICIPALES POR SUBDIVISIONES Y LOTEOS
+Núm. 175.- Hijuelas, Mayo 19 de 1987.- Vistos: Los artículos 42 y 43 del Decreto Ley No. 3.063, Ley de Rentas Municipales; Decreto Administrativo No. 61 del 23 de Junio de 1980, Ordenanza Local sobre Derechos Municipales, publicado en el Diario Oficial de fecha 30.06.80; Circular L-37 del 22 de Septiembre de 1986 del Ministerio del Interior; Oficio Ord. No. 603 de la Dirección de Obras Municipales del 30 de Abril de 1987; las facultades que me otorga el Decreto Ley No. E289, Ley Orgánica de Municipios y Administración Comunal,
+Decreto:
