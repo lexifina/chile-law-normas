@@ -1,0 +1,1 @@
+Autorízase a la entidad denominada "World Vision International" con domicilio en la provincia de Santiago, Región Metropolitana, que desarrolla actividades en el país en virtud del Decreto Supremo de Justicia No. 69, de 24 de enero de 1985, para que en lo sucesivo pueda usar también, y en forma indistinta, el nombre "Visión Mundial Internacional".
