@@ -1,0 +1,1 @@
+Créase a partir del 15 de Marzo de 1988, una Junta Inscriptora transitoria, hasta el día 31 de Diciembre de 1988, denominada Machalí-Coya con sede en la localidad de Coya y con idéntico territorio jurisdiccional a la Junta Inscriptora actual.
