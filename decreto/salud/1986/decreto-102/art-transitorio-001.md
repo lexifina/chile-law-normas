@@ -1,0 +1,2 @@
+Artículo Transitorio.- Los establecimientos autorizados para la fabricación de los productos a que se refiere el artículo 1° de este decreto y que dispongan de envases ya elaborados en forma diferente a la que se indica en el artículo 2° podrán continuar con su distribución y venta hasta el 31 de Agosto de 1986.
+Con todo, a contar del 1° de Enero de 1987, no podrán expenderse productos de este tipo con otro envase que no tenga las características señaladas en los artículos pertinentes de este decreto supremo.
