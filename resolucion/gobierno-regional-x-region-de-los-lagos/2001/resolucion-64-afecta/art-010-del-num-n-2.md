@@ -1,0 +1,1 @@
+Artículo 10.- Cierros exteriores: Los sitios eriazos deberán disponer de un cierro que no sea de carácter provisorio, el que deberá tener una altura máxima de 2,50 m y una transparencia mínima de un 80%, debiendo aprobar sus demás características la Dirección de Obras Municipales.

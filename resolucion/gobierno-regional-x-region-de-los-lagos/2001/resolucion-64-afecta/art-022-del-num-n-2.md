@@ -1,0 +1,1 @@
+Artículo 22.- Las avenidas, calles, pasajes y, en general, todas las vías públicas del presente Plan Seccional, serán definidas por medio de los respectivos proyectos de loteos, seccionales y estudios o proyectos de vialidad, según corresponda, en todo lo referente a perfiles geométricos viales, ancho de calzadas, diseño de empalmes, cruces a nivel y demás elementos viales.
