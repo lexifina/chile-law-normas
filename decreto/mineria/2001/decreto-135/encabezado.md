@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA QUE INDICA Y DESIGNA MIEMBRO EN EL DIRECTORIO DE LA CORPORACION NACIONAL DEL COBRE DE CHILE AL SEÑOR ALEJANDRO ROSA LEIGHTON
+Núm. 135.- Santiago, 11 de julio de 2001.- Visto: Lo informado en oficios C.J.A. Ordinario Nº 6863/14 M.D.N. y Nº 6863/13 S.E. el P. de la R.; lo dispuesto en el artículo único de la ley Nº 18.958, de 1990, modificatorio del artículo 8º del D.L. Nº 1.350; en el decreto supremo Nº 114 de 2000, del Ministerio de Minería; en el artículo 32 Nº 8, de la Constitución Política de la República de Chile, y en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+D e c r e t o:
