@@ -1,0 +1,1 @@
+Artículo 37°: Las plantaciones o reposiciones de árboles de la vía pública, solamente serán realizadas por la Dirección, por sí o por las Empresas que ésta haya autorizado, quedando prohibida esta actividad a los vecinos, salvo casos excepcionales en que sean autorizados por la Dirección, quienes se ceñirán a las normas técnicas que aquella les imparta.
