@@ -1,0 +1,1 @@
+Artículo 4°.- Durante el horario normal de clases, no se permitirá el ingreso de escolares con uniforme a este tipo de establecimientos. Se entiende como horario normal de clases el comprendido entre las 8:00 a 18:00 horas.

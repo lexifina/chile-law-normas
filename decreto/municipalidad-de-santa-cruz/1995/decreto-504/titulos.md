@@ -1,0 +1,1 @@
+1.- Fíjese la siguiente Ordenanza para funcionamiento de Locales de Entretenimientos Electrónicos y otros como: flippers, salas de video, salas de billares y pool, juegos de taca-tacas y otros de la misma especie.
