@@ -1,0 +1,3 @@
+Artículo 2º. Modifícase la Ordenanza del Plan Regulador Comunal de Lo Barnechea en la siguiente forma:
+Modifícase, en el cuadro c.- Vías Estructurantes Metropolitanas, Vías Intercomunales, contenido en el artículo 11º del Título III Vialidad reemplazando los anchos mínimos entre Líneas Oficiales indicados para la Vía C38O Dos Poniente (Padre Alfredo Arteaga) en el tramo Comandante Malbec-Avda. El Rodeo y Vía C38O Camino El Huinganal en el tramo Avda. El Rodeo-Vía Panorámica, por los anchos mínimos entre Líneas Oficiales que a continuación se indican:
+NOTA: VER DIARIO OFICIAL DE 25.11.2004. PAGINA 5
