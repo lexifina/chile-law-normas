@@ -1,0 +1,1 @@
+Reemplázase, en el numerando 4° de la resolución Nº 1.241, de 28 de junio de 1989, de la Dirección del Trabajo, publicada en Diario Oficial de 19 de Julio de 1989, los términos "30 de septiembre" por "31 de octubre", y "30 de octubre" por "30 de noviembre".
