@@ -1,0 +1,8 @@
+APRUEBA ACUERDO DE DISOLUCION Y CANCELA PERSONALIDAD
+JURIDICA A UNION ESPAÑOLA DE DEPORTES
+Santiago, 10 de Mayo de 1994.- Hoy se decretó lo que sigue:
+Núm. 732.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 34.904 DEL DIA SABADO |
+| 02 DE JULIO DE 1994, PAGINA 4. |
+|_____________________________________________________|
