@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que la autorización para comprar que se otorga por el presente decreto a las personas antes individualizadas, sólo les habilitará para destinar el inmueble a las finalidades que fundamentan la solicitud.
