@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica de la entidad denominada "Asociación de Criadores Ovejeros Alemanes de Chile", concedida por Decreto Supremo de Justicia No. 1236, de 21 de abril de 1964, con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine en conformidad con lo dispuesto en el artículo 561 del Código Civil.
+3.- La Secretaría Regional Ministerial de Bienes Nacionales de la Quinta Región se hará cargo de los bienes y patrimonio existente, bajo inventario valorado debiendo remitirse copia de dicho inventario al Ministerio de Justicia.
