@@ -1,0 +1,1 @@
+Artículo cuarto: Dispónese que la concesión del beneficio referido, así como la asignación de los recursos pertinentes, para los años venideros, se decretarán con sujeción al procedimiento señalado en el art. 6° del D.S. N° 3.860, de 1995, del Ministerio del Interior hoy Reglamentario para la Administración e Inversión de recursos del Fondo Social.
