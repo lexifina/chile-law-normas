@@ -1,0 +1,1 @@
+Apruébanse las Modificaciones a las Bases de Licitación Pública del Contrato de Prestación de los Servicios Complementarios de Administración Financiera de los Recursos del Sistema de Transporte Público de Pasajeros de Santiago y sus Anexos, como asimismo las Respuestas a las Consultas presentadas en el proceso de licitación en referencia.
