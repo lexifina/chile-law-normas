@@ -1,0 +1,1 @@
+Artículo único.- Elévase a ciento cuarenta pesos ($ 140) al mes la pension de gracia otorgada por la lei de 2 de agosto de 1883 a favor de doña Avelina Echánez, viuda de Orella, i de sus hijas solteras doña Celmira i doña Celia Orella.
