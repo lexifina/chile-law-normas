@@ -1,0 +1,2 @@
+1°.- Pónese término al nombramiento de don Sorvando Jordán López, como Presidente del Tribunal Especial de Alzada de los Bienes Raíces de la II Serie de Santiago, dispuesto por Decreto Supremo de Hacienda N° 863, de 20 de Septiembre de 1977.
+2°.- Desígnase al Ministro de la Iltma. Corte de Apelaciones de Santiago, don Efrén Araya Vergara, como Presidente Titular del referido Tribunal Especial de Alzada.
