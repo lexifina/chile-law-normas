@@ -73,7 +73,7 @@ se ha considerado como referencia el valor de
 ingesta adecuada (IA).
 **: Betacaroteno no cuenta con DDR ni IA.
 3. Las vitaminas o minerales que no tengan límites definidos, para su uso en suplementos alimentarios, no podrán agregarse a este tipo de productos.
-4. Los suplementos alimentarios no podrán adoptar la forma de los siguientes tipos productos:
+4. Los siguientes productos no podrán formularse como suplementos alimenticios:
 - Fórmulas lácteas, postres de leche, bebidas lácteas y sustitutos lácteos con menos de 35% de proteínas de leche m/m en el extracto seco.
 - Productos de confitería y similares, tales como chocolates, bombones, caramelos, chicles, galletas, helados.
 - Confituras y similares, tales como mermeladas, dulces, jaleas y frutas confitadas.
