@@ -104,5 +104,5 @@ Párrafo V De los alimentos para regímenes de bajo contenido en sodio
 Párrafo VI De los alimentos para regímenes exentos de gluten
 Párrafo VII De los alimentos para regímenes de control de peso
 Párrafo VIII De los alimentos con bajo contenido de grasas y calorías
-TITULO XXVII De las Sanciones
+TITULO XXIX De las Sanciones
 TITULO FINAL
