@@ -1,0 +1,6 @@
+Modifícase la resolución exenta 387 de fecha 11 de abril de 2002 en el sentido de dejar establecido que el valor de la emisión de los documentos en ella indicados, a contar del 1 de noviembre del presente año, son los siguientes:
+1.- Certificado de cumplimiento de la legislación laboral y previsional, $2.500 (dos mil quinientos pesos) y $2.200 (dos mil doscientos pesos) en el evento de realizarse mediante la modalidad electrónica (vía internet), teniendo presente el menor costo involucrado en su otorgamiento.
+2.- Resoluciones exentas que autorizan o deniegan la solicitud de centralización de documentación laboral, $5.000 (cinco mil pesos).
+3.- Resoluciones exentas que autorizan o deniegan solicitudes de sistemas excepcionales de distribución de jornadas de trabajo, $6.000 (seis mil pesos).
+Fíjase, a contar del 1 de octubre del presente año en la suma de $4.400 (cuatro mil cuatrocientos pesos) el valor que se cobrará por la emisión de las resoluciones que autoricen o denieguen las solicitudes para fijación de lugar de mantención de documentación laboral.
+Los valores que se recauden por este concepto constituirán ingresos propios de este Servicio, en conformidad con las instrucciones presupuestarias vigentes y se imputarán a la cuenta 01.03.
