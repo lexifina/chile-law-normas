@@ -1,0 +1,1 @@
+Artículo 2º.- Todo el personal que hubiese obtenido u obtenga, de acuerdo a lo consignado en el artículo anterior, el título de especialista por permanencia, tendrá derecho a percibir el respectivo sobresueldo, pero no podrá descongelarlo.
