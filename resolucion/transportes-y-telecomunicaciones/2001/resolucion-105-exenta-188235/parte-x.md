@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 60 de 1996 de esta Secretaría Regional, en el sentido de reemplazar la fecha "31 de julio de 2001" por "31 de diciembre de 2003".
+2. Para las ciudades de Osorno y Puerto Montt, los servicios de locomoción colectiva urbana que se inscriban en el Registro Nacional de Servicios de Transporte de Pasajeros a contar de la fecha de publicación de la presente resolución, deberán contar a lo menos con un terminal, según las exigencias del artículo 45º del D.S. 212 de 1992, citado.
