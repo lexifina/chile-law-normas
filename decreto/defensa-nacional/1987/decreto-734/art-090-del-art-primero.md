@@ -1,0 +1,1 @@
+Artículo 90°.- Sin perjuicio de la obligación establecida en el artículo 91°, todas las naves mayores de 50 TRG deberán llevar una RLS por cada bote salvavidas y una, a lo menos, incorporada en el equipamiento de una balsa salvavidas.
