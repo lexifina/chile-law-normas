@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Minera Rayrock Ltda. Faena Mina Ivan'', con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 260, con fecha 24 de abril de 1997 y la escritura pública, otorgada con fecha 25 de febrero de 1998, ambas en la Notaría Pública de Antofagasta, de doña Elvira Mary Brady Roche.
