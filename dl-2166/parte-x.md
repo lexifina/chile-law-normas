@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Amalia del Carmen Lagos Espinoza, para todos los efectos legales, el tiempo efectivamente servido entre el 28 de Octubre de 1965 al 30 de Junio de 1966; 1º de Agosto de 1966 al 2 de Noviembre de 1966; 2 de Enero de 1967 al 4 de Febrero de 1967; 2 de Mayo de 1967 al 31 de Diciembre de 1967; 1º de Abril de 1968 al 30 de Junio de 1968.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a la recepción de las imposiciones por los períodos señalados, las que serán de cargo de la interesada.
