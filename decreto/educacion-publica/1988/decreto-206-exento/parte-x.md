@@ -1,1 +1,0 @@
-Por decreto supremo exento de Educación N° 206, de 29 de diciembre de 1988, se ha aprobado, a partir del año escolar 1989, un plan especial de estudio para el Colegio Argentino del Sagrado Corazón. de Santiago, para 1° y 2° año de Educación Media Humanístico-Científica.
