@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a don Héctor Aguilar Camín, escritor y periodista mexicano, por sus indiscutibles méritos y su aporte a la cultura y la docencia.
