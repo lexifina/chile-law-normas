@@ -181,13 +181,13 @@ PUNTO LATITUD S. LONGITUD W.
 14 42° 17' 53,00" 73° 04' 22,00"
 Sector: Norweste Península Huequi.
 PUNTO LATITUD S. LONGITUD W.
-1 42° 19' 24,00" 73° 50' 20,00"
-2 42° 19' 39,00" 73° 50' 20,00"
-3 42° 19' 29,00" 73° 51' 02,00"
-4 42° 17' 31,00" 73° 51' 10,00"
-5 42° 12' 42,00" 73° 44' 45,00"
-6 42° 12' 15,00" 73° 42' 15,00"
-7 42° 13' 33,00" 73° 42' 15,00"
+1 42° 19' 24,00" 72° 50' 20,00"
+2 42° 19' 39,00" 72° 50' 20,00"
+3 42° 19' 29,00" 72° 51' 02,00"
+4 42° 17' 31,00" 72° 51' 10,00"
+5 42° 12' 42,00" 72° 44' 45,00"
+6 42° 12' 15,00" 72° 42' 15,00"
+7 42° 13' 33,00" 72° 42' 15,00"
 Sector: Isla Chulin.
 PUNTO LATITUD S. LONGITUD W.
 1 42° 38' 00,00" 73° 02' 55,00"
@@ -245,8 +245,7 @@ Carta de referencia vigente:
 Carta SHOA Nº 7370, escala 1:50.000, 1ª ed. Diciembre 1999, Datum WGS-84.
 Cartas y planos de referencia anteriores:
 Carta SHOA Nº 709: Golfo de Ancud, escala 1:150.000, 1ª ed. 1951, Datum Local (Plano Nº 15).
-Plano Nº 17, Canal Dalcahue: Carta SHOA Nº 711:,
-escala 1:20.000, 5ª ed. 1948, Datum Local.
+Plano Nº 17, Canal Dalcahue: Carta SHOA Nº 711:, escala 1:20.000, 5ª ed. 1948, Datum Local.
 Plano Nª 29: Carta SHOA Nº 716, Islas Desertores a Islas Guaitecas (Sector Llucura a Pta. Detif), escala 1:200.000, 2ª ed. 1988, Datum Local.
 Plano Nº 18, Estero Castro: Carta SHOA Nº 712, escala 1:40.000, 2ª ed. 1953, Datum Local.
 Plano Nº 19, Pto. Chonchi: Carta SHOA Nº 712, escala 1:8.000, 2ª ed. 1953, Datum Local.
@@ -477,8 +476,7 @@ PUNTO LATITUD S. LONGITUD W.
 7 42° 15' 51,30" 72° 24' 51,30"
 3.5.- AREA: Estero Comau (Plano Nº 15-D).
 Carta de referencia vigente:
-Carta SHOA Nº 7350, escala 1:50.000, 1ª ed.
-Diciembre 1999, Datum WGS-84.
+Carta SHOA Nº 7350, escala 1:50.000, 1ª ed. Diciembre 1999, Datum WGS-84.
 Carta de referencia anterior:
 Carta Golfo de Ancud: Carta SHOA Nº 709, escala 1:150.000, 1ª ed. 1951, Datum Local (Plano Nº 15).
 Sector: Este Península Huequi.
