@@ -11,7 +11,7 @@ Estación Dirección, Reg. Depen- C. Geográficas
 Base comuna dencia Lat. Sur Long. O.
 Rancagua Avda. La 6 RAMSC01 34°09'10" 70°42'22"
 Oriente Compañía
-Nº 01182,
+Nº 1169,
 Rancagua
 Se conectarán a la red existente, a través de medios propios o arrendados a terceros.
 2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
