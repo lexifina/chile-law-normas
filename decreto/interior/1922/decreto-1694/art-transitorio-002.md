@@ -1,0 +1,1 @@
+Art. 2.o El uniforme de Prefecto que el presente Reglamento establece, podrá ser usado solamente por los Prefectos de Santiago y Valparaíso. Los prefectos de Iquique, Antofagasta y Concepcion, usarán el uniforme de Sub-prefecto; los de las demas cabeceras de provincia, de Comisario, y los de las cabeceras de departamento, de Sub-comisario.
