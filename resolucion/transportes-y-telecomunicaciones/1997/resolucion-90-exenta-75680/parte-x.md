@@ -1,1 +1,0 @@
-Aclárase la Resolución exenta Nº 58, de 1997, de esta Secretaría Regional, en orden a establecer que su normativa es aplicable sólo a los servicios que no se han acogido o no han podido acogerse por cualquier causa a la excepción del artículo 47º del D.S. citado en Visto.
