@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION DE ESTUDIOS SOCIALES LEON XIII", DE ANTOFAGASTA
+Santiago, 18 de febrero de 1992.- Hoy se decretó lo que sigue:
+Núm. 261.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, y lo informado por el Sr. Gobernador Provincial de Antofagasta, por el Sr. Subsecretario de Educación y por el Consejo de Defensa del Estado,
+Decreto:
