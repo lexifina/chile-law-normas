@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Luisa Ríos, viuda del ex diputado don Germán Domínguez Echenique, una pensión de Eº 80 mensuales, y a sus hijos Irene, Pilar y Ernesto Domínguez Ríos una pensión de Eº 50 mensuales para cada uno, con derecho a acrecer entre ellos, de la que disfrutarán las hijas mientras permanezcan solteras y el hijo hasta su mayoría de edad.
+El gasto que demande esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
