@@ -1,0 +1,1 @@
+Artículo Cuarto: Con el objeto de realizar una real y efectiva fiscalización de los áridos extraídos por los titulares de permisos y concesiones, éstos deberán confeccionar mensualmente una Guía Municipal de Transporte de Aridos según formato que entregará el Municipio, las cuales deberán ser timbradas en la Tesorería Municipal.
