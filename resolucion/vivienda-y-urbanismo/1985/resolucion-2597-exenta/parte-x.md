@@ -1,0 +1,1 @@
+1°.- Modifícase la resolución exenta No. 2.030, del Ministerio de Vivienda y Urbanismo, de fecha 30 de julio de 1985, publicada en el Diario Oficial del 31 de julio de 1985, en el sentido de sustituir en su número 2 resolutivo la expresión "500 (quinientos)", por "1.850 (un mil ochocientos cincuenta)" y en el número 3 resolutivo, el guarismo "500" por "1.850".
