@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangelística Unión Pentecostal de Cristo", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de junio de 1998 y 12 de abril de 1999, otorgadas ante los Notarios Público de Talcahuano, doña Martita Wörner Tapia, y don Juan Roberto Arias Garrido, respectivamente.
