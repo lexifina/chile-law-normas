@@ -1,0 +1,1 @@
+Artículo segundo: Compleméntase el decreto supremo Nº 350, de fecha 30 de diciembre de 1999, del Ministerio de Minería, en el sentido de adicionar a la lista de 163 peritos mensuradores para el año 2000, designados en su artículo primero, el nombre de las personas designadas en la misma calidad en el artículo primero del presente decreto.
