@@ -1,0 +1,1 @@
+Art. 43. El Estado ayudará, tambien, con una subvencion de veinticinco pesos por alumno de asistencia media, pagadera en la forma establecida en el artículo 42, a los propietarios y a los industriales a que se refiere el párrafo anterior, para el sostenimiento de las escuelas que la lei les obliga a mantener.
