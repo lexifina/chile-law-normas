@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CORONEL Núm. 110 exenta.- Concepción, 10 de Agosto de 1995.- Vistos: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 436/13.07.95 de la I. Municipalidad de Coronel y el Oficio N° 1351/16.07.95. de la Prefectura de Carabineros de Concepción.
+Resuelvo:
