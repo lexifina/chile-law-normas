@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE OSORNO EN EL SECTOR CENTRO BARRIO CIVICO
+Santiago, 10 de Enero de 1986.- Hoy se decretó lo que sigue:
+Núm. 4.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391 y 12° letra i) del DL N° 1.305 de 1976; los artículos 44°, 45° y 46° del DFL N° 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio N° 370, de 14 de Agosto de 1985, de la I. Municipalidad de Osorno; el Ordinario N° 1.209, de 15 de Noviembre de 1985, de la Secretaría Ministerial de Vivienda y Urbanismo X Región de Los Lagos; el Ordinario N° 446, de 18 de Diciembre de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
