@@ -1,0 +1,1 @@
+Artículo 11.- Las vías y tramos de vías no incluidas en el artículo 10 anterior, mantendrán sus anchos entre líneas oficiales y sentidos de sus ensanches definidos en el artículo 27 de la ordenanza local y en los planos del Plan Regulador Comunal vigente de Valdivia.

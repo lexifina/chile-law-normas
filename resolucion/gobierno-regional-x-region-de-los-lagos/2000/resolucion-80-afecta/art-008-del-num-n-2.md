@@ -1,0 +1,1 @@
+Artículo 8.- En las zonas ZB-1 y ZB-2 se podrá permitir que en el deslinde, al que concurran espacios comunes abiertos de dos o más propiedades acogidas a Ley de Venta por Pisos, no existan muros divisorios; en caso de haberlos, éstos deberán ser transparentes.
