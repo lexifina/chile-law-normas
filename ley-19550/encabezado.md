@@ -1,0 +1,5 @@
+MODIFICA LA LEY Nº 19.464, QUE ESTABLECE NORMAS Y
+CONCEDE AUMENTO DE REMUNERACIONES PARA EL PERSONAL NO
+DOCENTE DE ESTABLECIMIENTOS EDUCACIONALES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o de l e y:
