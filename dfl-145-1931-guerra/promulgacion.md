@@ -1,0 +1,1 @@
+Refréndese, tómese razón, regístrese, comuníquese, insértese en el Boletín de Leyes y Decretos del Gobierno y publíquese en el Boletín Oficial del Ejército.- C. IBAÑEZ C.- P. Charpin.- C. O. Froedden.- Carlos Castro Ruiz.
