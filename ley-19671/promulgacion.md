@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y téngase por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 119 de este cuerpo constitucional.
+Santiago, 19 de Abril de 2000.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Eduardo Dockendorff Vallejos, Subsecretario General de la Presidencia.
