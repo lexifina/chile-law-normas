@@ -1,0 +1,2 @@
+Modifícase la resolución N° 184, de Vivienda y Urbanismo, de 1984, en el sentido de sustituir en su número 2° la frase "Estos créditos se otorgarán en Unidades de Fomento,", per la frase "Estos créditos se otorgarán en Unidades de Fomento o en Indice de Valor Promedio,".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
