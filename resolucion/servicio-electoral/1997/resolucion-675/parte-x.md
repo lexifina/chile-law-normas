@@ -1,0 +1,2 @@
+1º Créase en las circunscripciones de Maipú, Apoquindo, El Golf, Providencia y Puente Alto, una Junta Inscriptora de carácter temporal, con sede en cada una de las circunscripciones señaladas, a partir del 7 de julio de 1997 y hasta el cierre del período extraordinario de inscripciones electorales. Estas Juntas tendrán idéntico territorio jurisdiccional a las ya existentes.
+2º Las Juntas que se crean atenderán la inscripción en los Registros Electorales de Mujeres mientras que las de Varones lo serán por las Juntas Inscriptoras permanentes.
