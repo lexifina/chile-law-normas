@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- Gustavo Flores Santibáñez, Intendente Regional (S), Presidente (S) Consejo Regional X Región.- Alberto Berndt Bahamondes, Secretario Ejecutivo, Consejo Regional X Región.
