@@ -46,4 +46,3 @@ V- RECLAMOS
 VI REHABILITACIONES
 VII - VARIOS
 CAPITULO XXXX Falta sin pena expresa y notificación de este Reglamento
-ARTÍCULO TRANSITORIO.- Derogado.
