@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Liga Protectora de Estudiantes de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de febrero de 1987 y 20 de enero de 1988, otorgadas ante los Notarios Públicos de Osorno, don Oscar Aníbal Henríquez Marino y doña Patricia Arntd Herrero, suplente del anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
