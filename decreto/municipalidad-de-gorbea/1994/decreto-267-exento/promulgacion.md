@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todas las Unidades Municipales y a la Intendencia IX Región de la Araucanía, publíquese en el Diario Oficial de la República y archívese.- Dagoberto Cid Baeza, Alcalde.- Mario Navarrete Massi, Secretario Municipal.
