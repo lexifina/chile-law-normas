@@ -1,0 +1,5 @@
+FIJA TEXTO ACTUALIZADO DEL REGLAMENTO ESPECIAL DE VIVIENDAS ECONOMICAS A QUE SE REFIERE EL ARTICULO 1° DEL D.F.L. N° 2, DE 1959
+Santiago, 17 de Octubre de 1984.- Hoy se decretó lo que sigue:
+Núm. 168.- Visto: Lo dispuesto en el D.S. N° 83, de Vivienda y Urbanismo, publicado en el Diario Oficial del 8 de Septiembre de 1982, que actualizó y fijó el texto definitivo del Regalmento Especial de Viviendas Económicas; las modificaciones introducidas por los decretos supremos N° 19, N° 28 y N° 103, de Vivienda y Urbanismo, publicados, respectivamente, en el Diario Oficial de 9 de Abril de 1983, del 5 de Abril de 1984 y del 21 de Julio de 1984; y la facultad que me confiere el número 8° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
+Apruébase el siguiente texto actualizado del D.S. N° 83, de Vivienda y Urbanismo, publicado en el Diario Oficial de 8 de Septiembre de 1982, que contiene el Reglamento Especial de Viviendas Económicas a que se refiere el artículo 1° del D.F.L. N° 2, de 1959:
