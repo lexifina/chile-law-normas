@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 8 de abril de 2003, la renuncia voluntaria presentada por don Orlando Castillo Espinoza (RUT Nº 10.026.814-0), Profesional, Secretario Regional Ministerial, Grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Antofagasta (Antofagasta).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
