@@ -1,1 +1,1 @@
-Artículo 4°.. Dado que algunos de los centros en operación no cuentan con la capacidad de almacenamiento y retransmisión de dígitos necesarios para establecer una comunicación Internacional, se permite dentro del plazo señalado en el Artículo 1° Transitorio, que dichos centros utilicen un segundo tono de invitación a marear para el establecimiento de comunicaciones internacionales.
+Artículo 4°.- DEROGADO.-
