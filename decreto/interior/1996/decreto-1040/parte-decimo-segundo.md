@@ -1,0 +1,2 @@
+Artículo décimo segundo: Los organismos ejecutores, con excepción de los Ministerios y entidades públicas, deberán acreditar una experiencia de dos años en el desarrollo de los trabajos orientados a la prevención y/o al tratamiento y rehabilitación del consumo de drogas y contemplar en el equipo de trabajo a cargo del desarrollo de cada proyecto, profesionales o técnicos que posean a lo menos 2 años de experiencia en dichas actividades y cuatro tratándose de expertos.
+Las organizaciones comunitarias deberán acreditar una experiencia en tales trabajos de a lo menos un año.

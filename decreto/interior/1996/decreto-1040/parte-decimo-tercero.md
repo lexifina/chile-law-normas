@@ -1,0 +1,1 @@
+Artículo décimo tercero: El Ministerio del Interior publicará en un diario de circulación nacional el resultado de las postulaciones y comunicará por escrito a los organismos o entidades la aprobación de sus respectivos proyectos.
