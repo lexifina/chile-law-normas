@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo para el Establecimiento del Instituto Internacional para la Democracia y la Asistencia Electoral, adoptado en la Conferencia Internacional de Estocolmo, Suecia, el 27 de febrero de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
