@@ -1,0 +1,3 @@
+MODIFICA DECRETO CON FUERZA DE LEY N° 5, DE 1968, DEL MINISTERIO DE AGRICULTURA, QUE CONTIENE LA NORMATIVA LEGAL SOBRE LAS COMUNIDADES AGRICOLAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
