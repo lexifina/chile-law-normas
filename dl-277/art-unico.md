@@ -1,0 +1,1 @@
+"Artículo Unico.- Concédese un nuevo plazo, hasta el 21 de Enero de 1974, para el encasillamiento de los funcionarios de la Planta del Servicio Exterior y de la Secretaría y Administración General del Ministerio de Relaciones Exteriores y de las Plantas de los Servicios dependientes del mismo Ministerio."
