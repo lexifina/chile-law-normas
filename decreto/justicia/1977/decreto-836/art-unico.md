@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase el Nº 6 del artículo 6º del decreto supremo de Justicia Nº 33, de 1977, por el siguiente: "Nº 6.- Ejercer, a nivel regional, las facultades que corresponden al Director General de Gendarmería de Chile en relación con las autorizaciones para la salida de los reclusos al medio libre, que se concedan de acuerdo al Reglamento Carcelario".
