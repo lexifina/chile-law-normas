@@ -1,0 +1,2 @@
+1.- Declárase infecto contagiosa e incorpórase al decreto Nº 249, de 1996, de este Ministerio, a las enfermedades de los ovinos y de los caprinos denominadas Adenomatosis Pulmonar Ovina, Agalaxia Contagiosa y Brucelosis Caprina (B. melitensis).
+2.- Para la prevención, control y erradicación de las enfermedades a que se refiere el número anterior, se aplicarán las normas contenidas en el DFL RRA Nº 16, de 1963, y las medidas sanitarias y técnicas que al efecto determine el Servicio Agrícola y Ganadero.
