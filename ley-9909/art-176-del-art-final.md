@@ -1,1 +1,0 @@
-Artículo 176. Si el Repartidor de Agua maliciosamente alterare en forma indebida el turno de agua, o permitiere cualquiera substracción de aguas por las bocatomas establecidas o por otros puntos de los cauces, incurrirá en la pena que señala el artículo 459 del Código Penal.

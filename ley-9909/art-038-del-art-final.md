@@ -1,1 +1,0 @@
-Artículo 38. Las mercedes de agua para la bebida de los habitantes, usos domésticos y saneamiento de poblaciones, podrán concederse tanto a los particulares como a las Municipalidades que las soliciten.
