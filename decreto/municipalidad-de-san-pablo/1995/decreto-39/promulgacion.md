@@ -1,0 +1,1 @@
+Anótese, transcríbase a los Departamentos Municipales que corresponda, comuníquese.- Publíquese en el Diario Oficial, cúmplase y archívese en su oportunidad.- Omar Alvarado Aguero, Alcalde, Comuna de San Pablo.- José Solís González, Secretario Municipal.
