@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros de Chile e Investigaciones y en la recopilación oficial de la Contraloría General de la República.
+JUNTA DE GOBIERNO DE LAS FUERZAS ARMADAS Y CARABINEROS DE CHILE.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe.- CESAR MENDOZA DURAN, General Director, Director General.- Sergio Crespo Montero, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud. atentamente.- Julio Salas Romo, Subsecretario de Agricultura.
