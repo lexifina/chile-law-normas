@@ -1,0 +1,2 @@
+Artículo único: Decláranse Monumentos Históricos los edificios, ubicados en calle Washington N° 491 y el colindante que retorna en la calle Bolívar de la ciudad de Antofagasta, II Región.
+Los edificios mencionados como una sola unidad tienen los siguientes límites: al Noreste, la calle Bolívar; al Sureste, la calle Washington; al Suroeste, el muro exterior lateral del edificio de la calle Washington N° 491 y al Noroeste, con el pasaje Sargento Aldea.
