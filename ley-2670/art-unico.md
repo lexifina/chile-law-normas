@@ -1,0 +1,1 @@
+Artículo único.- Auméntase a mil ochocientos pesos ($ 1,800) la pensión de gracia de que disfrutan cada una de las señoras Atala Rosa i Esilda Prat Chacon, a virtud de lo dispuesto en la lei número 930, de 8 de julio de 1897, i de que continuarán gozando en conformidad a la lei de montepío militar.
