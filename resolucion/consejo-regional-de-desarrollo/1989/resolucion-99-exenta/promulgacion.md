@@ -1,0 +1,1 @@
+Carlos Carvallo Yáñez Brigadier General, Intendente Regional, Presidente del COREDE Metropolitano.- María Magdalena Palumbo Ossa, Secretaria Ejecutiva Consejo Regional de Desarrollo Región Metropolitana.
