@@ -1,5 +1,0 @@
-CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes Subdivisión Jurídica Cursa con alcance Decreto N° 513, de 1995, del Ministerio de Economía, Fomento y Reconstrucción Núm. 36.635.- Santiago, 16 de Noviembre de 1995.
-La Contraloría General ha dado curso regular al documento de la suma, que aprueba fórmulas tarifarias de agua potable y alcantarillado de aguas servidas para el sector Parque Industrial Coronel de la Octava Región - Aguacor S.A., por estimarlo ajustado a derecho.
-Sin embargo, cumple con hacer presente que dado que se han introducido cambios en relación al texto primitivo del acto administrativo en cuestión, que fuera publicado en el Diario Oficial el 29 de agosto del año en curso, se hace necesaria una nueva inserción en dicho periódico que comprenda el contenido íntegro del decreto sometido a la toma de razón en esta oportunidad.
-Saluda atentamente a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
-Al Señor Ministro de Economía, Fomento y Reconstrucción, Presente
