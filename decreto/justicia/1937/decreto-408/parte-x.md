@@ -1,0 +1,1 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sindicato Profesional de Obreros Fleteros Fluviales", con domicilio en Valdivia; y 2.o Apruébanse los estatutos adjuntos por los cuales ha de regirse dicha corporación.
