@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo El Roble", que podrá usar también el nombre "O.N.G. El Roble", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 37, con fecha 17 de septiembre de 2002, y la escritura pública de fecha 11 de febrero de 2003, otorgados en las Notarías Públicas de San Felipe, de doña Rosemarie Mery Ricci, el primero, y de don Marco Aurelio Perales Martínez, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
