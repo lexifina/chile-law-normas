@@ -1,0 +1,1 @@
+Déjase sin efecto la sobretasa arancelaria, aplicada como medida de salvaguardia a la importación de "Las demás fructosas y jarabes de fructosa, con un contenido de fructosa, sobre producto seco superior al 50% en peso", clasificadas en el código arancelario 1702.6090, establecida por el decreto de Hacienda Nº522 exento, de 2002.
