@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2000, la renuncia voluntaria presentada por don Juan Bernardo Pérez Pereira, RUT Nº 5.651.644-1, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la VIII Región de Concepción.
