@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 44°; 45° y 49° de los estatutos del Club Rehabilitador de Alcohólicos "Lo Prado", Unidad Vecinal No. 7 comuna de Lo Prado (ex Unidad Vecinal No. 14, comuna de Pudahuel ex Las Barrancas), aprobado por Decreto Supremo de Interior No. 2.023 de 2 de Diciembre de 1974, Diario Oficial No. 29.042 de 1975, expediente No. 438, Región Metropolitana.
+Inscríbase en los registros correspondientes.
