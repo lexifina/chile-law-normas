@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al Sr. Intendente Regional de la Xa. Región, publíquese en el Diario Oficial y archívese.- Miriam Patricia Aguila Rosas, Secretaria Municipal.- Sonia Ester Mendoza Muñoz, Alcalde.
