@@ -1,0 +1,2 @@
+Artículo 17º: Los establecimientos de expendio de bebidas alcohólicas deberán mantener en forma visible y clara, al interior del local, el horario de funcionamiento, con la siguiente leyenda: ''Este local de Expendio de Bebidas Alcohólicas atenderá público sólo en el siguiente horario: Desde las..hrs. y hasta las....hrs.''.
+Además deberán mantener en un lugar visible una copia de la presente ordenanza.
