@@ -1,0 +1,1 @@
+Artículo único.- Denominase "Raúl Ramírez Mayol", a la Escuela Básica Municipal G No. 249, de la localidad de Puente Alta, comuna de Quinta de Tilcoco, provincia de Chachapoal, VI Región del Libertador General Bernardo O'Higgins.
