@@ -1,0 +1,3 @@
+DEROGA DECRETO-LEY QUE CREO DENTRO DE LA CONTRALORIA, EL DEPARTAMENTO DEL PERSONAL DE LA ADMINISTRACION PUBLICA
+Núm. 643.- Santiago, 22 de Septiembre de 1932.-
+He acordado y dicto el siguiente Decreto-ley:
