@@ -1,0 +1,1 @@
+Artículo 2°.- Los nuevos cargos que se crean en los artículos 2°, 3° y 4° se proveerán antes del 31 de diciembre de 1988, para que las personas designadas sólo puedan asumir sus funciones a contar del 1° de enero de 1989.
