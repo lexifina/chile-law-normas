@@ -1,0 +1,7 @@
+FIJA FECHA DE EXCLUSION DE CIRCULACION DE VEHICULOS DE SERVICIOS NO ADJUDICADOS EN LICITACION QUE SE INDICA
+Núm.708.- Santiago, 25 de Septiembre de 1992.- Visto: Lo dispuesto en el artículo 3º de la Ley No.18.696, sustituido por la Ley No. 19.011; por el artículo 118 de la ley No.18.290 y por las resoluciones 59-85 y 80-91, del Ministerio de Transportes y Telecomunicaciones, y
+Considerando:
+1º.- Que el punto 2.3.1 de las Bases para la Licitación Pública para la Prestación de Servicios de Transporte Público Remunerado de Pasajeros mediante Buses, Taxibuses y Trolebuses en el Centro de la Ciudad de Santiago, aprobadas por resolución No.118 de 1991, dispone que el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana deberá fijar la fecha en que los servicios de transporte público remunerado de pasajeros mediante los vehículos referidos, que no hayan sido adjudicados en el proceso citado, no podrán circular por las vías o tramos de ella del párrafo 1.1 de las mismas Bases, término que no podrá exceder de tres meses a contar de la aprobación de los primeros contratos por la Contraloría General de la República, lo que ocurrió el 17 de Julio pasado;
+2º.- Que, desde la misma fecha, deben cumplirse en plenitud los contratos de adjudicación de las propuestas respectivas, y
+3º.- Que, sin perjuicio de lo anterior y por motivos de circulación y aprovechamiento racional de las calles de la ciudad, es necesario fijar un área de exclusión en que queden incorporadas tales vías o tramos de ellas.
+Resuelvo:
