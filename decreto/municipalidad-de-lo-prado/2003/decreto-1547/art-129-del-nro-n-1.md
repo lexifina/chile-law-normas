@@ -1,0 +1,1 @@
+ARTICULO 129°: Donde haya antejardines, ellos deberán mantenerse como tales según lo dispuesto en la Ordenanza Local sobre Construcciones y Urbanismo. Sólo en casos calificados podrá mantenerse un vehículo en exhibición por cada 10 metros lineados del frente de la propiedad, sin considerar fracciones para el cálculo.

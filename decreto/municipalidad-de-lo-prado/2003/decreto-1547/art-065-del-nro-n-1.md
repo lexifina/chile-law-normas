@@ -1,0 +1,1 @@
+ARTICULO 65°: Los carros de subproductos, pescados, mariscos, aves y huevos y los locales que expendan mote, no podrán funcionar si no cuenta con vitrinas protectoras, expendedora de vidrio o acrílico que aísle la mercadería del medio ambiente.

@@ -1,0 +1,1 @@
+ARTICULO 110°: Tanto el traslado como la transferencia de las patentes de alcoholes se efectuará sujetándose en todo procedimiento establecido para su otorgamiento en el Título 1° Capítulo V de esta Ordenanza; debiendo considerar especialmente que el nuevo establecimiento o local deberá necesariamente reunir las condiciones exigidas por la normativa vigente.
