@@ -1,0 +1,1 @@
+Valparaíso, 12 de Marzo de 1985.- Hernán Vásquez Wacquez, Capitán de Navío, Secretario Regional Ministerial de Transportes y Telecomunicaciones V Región.
