@@ -1,0 +1,1 @@
+Artículo 7º.- Los avisos de propaganda se clasifican en: adosados, sobresalientes o colgantes, marquesina y vitrinas o vidrieras; sobretechos, avisos colocados en la vía pública, murales o sueltos; avisos camineros, avisos en antejardín.

@@ -1,0 +1,1 @@
+Artículo 25º.- Una vez instalado el aviso, el profesional responsable del mismo solicitará por escrito a la Municipalidad el certificado de recepción final, trámite que se efectuará en un plazo de 6 días hábiles, otorgando el permiso definitivo que corresponda, previo pago de los derechos municipales de propaganda de acuerdo a la Ley de Rentas Municipales.
