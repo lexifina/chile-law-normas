@@ -1,0 +1,4 @@
+DESIGNA SUBROGANCIAS DEL SEÑOR SUBSECRETARIO DE TELECOMUNICACIONES
+Núm. 21.- Santiago, 24 de enero de 2003.- Vistos: Lo dispuesto por el artículo 32, Nos. 9 y 12 de la Constitución Política de la República de Chile; el artículo 75 de la ley Nº18.834, de 1989, sobre Estatuto Administrativo; la resolución Nº55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº520, de 1996, ambas de la Contraloría General de la República; decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia; decreto Nº40 de 31.01.2002, del Ministerio de Transportes y Telecomunicaciones; y
+Considerando: Que es necesario modificar la actual subrogancia del Sr. Subsecretario de Telecomunicaciones en caso de ausencia o impedimento transitorio del Titular, para una adecuada agilización del Servicio,
+D e c r e t o:
