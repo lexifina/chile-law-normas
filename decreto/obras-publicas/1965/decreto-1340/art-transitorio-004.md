@@ -1,1 +1,0 @@
-Art. 4°- Deróganse todas las disposiciones reglamentarias preexistentes que se refieran a contratos de obras públicas, sin perjuicio de que continúen en vigor respecto de los contratos celebrados, en ejecución y aquéllos cuyo llamamiento a propuesta se hubiere hecho con anterioridad a la vigencia del presente Reglamento y de los cuales formen parte integrante.
