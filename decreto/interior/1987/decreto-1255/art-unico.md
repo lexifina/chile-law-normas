@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los estatutos de la Junta de Vecinos "Unión y Progreso", Unidad Vecinal No. 22, Comuna de San Ramón (ex "Primavera y Santa Ana", Unidad Vecinal No. 20 Comuna de La Granja), aprobado por Decreto Supremo de Interior 345 de 05 de Marzo de 1971, Diario Oficial 27.912 de 1971, Expediente 3.000, Región Metropolitana.
+Inscríbase en los registros correspondientes.
