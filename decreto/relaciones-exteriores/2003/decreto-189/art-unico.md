@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Programa de Intercambio Cultural para los años 2003-2005, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de la India el 24 de abril de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
