@@ -1,0 +1,4 @@
+Por Resolución Nº401 de 7 de mayo de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a AGUAS CLARAS S.A., R.U.T.
+Nº96.509.550-0, domiciliada en Avda. 11 de Septiembre Nº1480, Piso 1214 Santiago, para ampliar actividades pesqueras de transformación, autorizadas por Resolución Nº151, de 1989, de esta Subsecretaría, en orden a elaborar en la línea de proceso de Ahumado, en la planta industrial ubicada en camino Caicaén s/nº, Comuna de Calbuco, X Región, autorizada para operar por la Resolución citada, los siguientes recursos hidrobiológicos: Trucha arcoiris, Salmón del Atlántico y Salmón del Pacífico.
+Los recursos deberán provenir de centros de cultivo autorizados propios o de terceros.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
