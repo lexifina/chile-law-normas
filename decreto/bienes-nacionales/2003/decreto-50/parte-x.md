@@ -1,0 +1,2 @@
+Establécese que la subrogación del cargo de Secretario Regional Ministerial de Bienes Nacionales de la VI Región Libertador Bernardo O'Higgins será ejercida por doña Beatriz Valenzuela Van Treek (RUT 9.649.470-K), actual Secretaria Regional Ministerial de Vivienda y Urbanismo.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar del 1 de abril de 2003, sin esperar su total tramitación.
