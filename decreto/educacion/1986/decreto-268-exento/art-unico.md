@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar de la total tramitación del presente decreto, la renuncia presentada por don Juan Frontaura Gómez, como representante del Consejo de Defensa del Estado ante el Consejo de Monumentos Nacionales y nómbrase en su reemplazo, a contar desde la misma fecha y por un período legal de tres (3) años, a don Manuel Antonio Riveros Izquierdo.
