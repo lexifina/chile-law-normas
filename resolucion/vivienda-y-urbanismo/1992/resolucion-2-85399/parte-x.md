@@ -1,0 +1,3 @@
+1.- Apruébase la modificación al Plan Regulador de Porvenir, localidad de Porvenir en el sentido de ampliar la Zona ZV1 incorporando una parte de la Zona ZV2 sin cambiar los Usos de Suelo de conformidad a la proposición de modificación en el plano denominado "Plan Seccional Puerto Porvenir" graficado y confeccionado escala 1:2500 No. PSMLZPOR-92-01.
+2.- Archívese el Plano denominado "Plan Seccional Puerto Porvenir" en el Conservador de Bienes Raíces respectivo.
+3.- La presente Resolución, deber publicarse en el Diario Oficial de la República de Chile y en algún Diario de los de mayor circulación en la Comuna.
