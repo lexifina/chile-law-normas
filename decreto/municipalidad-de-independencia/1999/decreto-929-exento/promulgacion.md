@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todas las Direcciones y Departamentos que correspondan e interesados y, hecho, archívese.- Antonio Garrido Mardones, Alcalde.- Gustavo Reyes Rubio, Abogado Secretario Municipal.
