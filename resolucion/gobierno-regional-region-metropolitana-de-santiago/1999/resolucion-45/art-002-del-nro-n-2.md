@@ -1,0 +1,1 @@
+Artículo 2. El territorio en que se aplicarán estas normas, comprende el área delimitado por la poligonal abierta que une los puntos 5a al 5e, cuya descripción se indica en el Artículo 4º de la presente Ordenanza.

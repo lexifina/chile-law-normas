@@ -1,0 +1,1 @@
+Artículo 8. Zonificación Para los efectos de aplicar la presente Ordenanza, el territorio comprendido en la Ampliación del Límite Urbano del Plan Regulador, se divide en Area Urbana y Area de Restricción, las que se encuentran graficadas en el Plano PSPA-02/97.
