@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Cirugía Sexta Región, República de Chile", con domicilio en la provincia de Cachapoal , Sexta Región del Libertador General Bernardo OéHiggins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 25 de enero y 06 de noviembre de 1991, otorgadas ante el Notario Poblico de Rancagua, don Claudio Sepolveda Delaigue, suplente de don Jorge Veloso Novoa.
