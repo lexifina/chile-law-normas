@@ -1,1 +1,0 @@
-nótese, comuníquese, infórmese a al Intendencia Regional de la VI Región, publíquese en el Diario Oficial y Archivese.- Rodolfo Cortés Ferrada, Alcalde de Rancagua.- José Ignacio Iriondo Salaya, Secretario Municipal (S)
