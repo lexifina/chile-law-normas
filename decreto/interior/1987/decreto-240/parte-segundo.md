@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1° 4°, 44°, 45° y 49° del estatuto del Club Deportivo "Los Buenos Amigos", Unidad Vecinal No. 7, Comuna de Cerro Navia (ex-Unidad Vecinal No. 27, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 142 de 01 de Febrero de 1980, Diario Oficial 30.604 de 1980, Expediente 2.755, Región Metropolitana.
+Inscríbase en los registros correspondientes.
