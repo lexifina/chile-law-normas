@@ -1,4 +1,4 @@
-1) Asígnense los siguientes ruteos de llegada y salida para las empresas de buses que operan en los rodoviarios ubicados en la comuna de Estación Central:
+1) Asígnase los siguientes ruteos de llegada y salida para las empresas que operan en los rodoviarios ubicados en las comunas de la Provincia de Santiago :
 TERMINAL DE BUSES:
 - SAN BORJA
 Empresas con servicios al norte
@@ -95,5 +95,28 @@ Empresas con servicios al sur
 LLEGADA : Panamericana 5 Sur - General Velásquez - Arica -
 Nicasio Retamales - Federico Reich - Thompson -
 Terminal.
-SALIDA : Terminal - Thompson - Nicasio Retamales - Coronel
-Souper - General Velásquez - Panamericana 5 Sur.
+SALIDA : Terminal - Thompson - Nicasio Retamales -
+Coronel Souper - General Velásquez -
+Panamericana 5 Sur.
+TERMINAL LOS HEROES
+a) Empresas con servicios al Norte.
+Llegada : Panamericana 5 Norte, Panamericana Norte Sur,
+Subida Sazié, Olivares, Dieciocho, Tucapel
+Jiménez, Terminal Los Héroes.
+Salida : Terminal Los Héroes, Tucapel Jiménez, Bajada
+Agustinas, Panamericana Norte Sur,
+Panamericana 5 Norte.
+b) Empresas con servicios al Sur.
+Llegada : Panamericana 5 Sur, Panamericana Norte Sur,
+Dieciocho, Tucapel Jiménez, Terminal Los
+Héroes.
+Salida : Terminal Los Héroes, Tucapel Jiménez,
+Agustinas, Manuel Rodríguez, Panamericana
+Norte Sur, Panamericana 5 Sur.
+c) Empresas con servicios a Terminal Santiago.
+Llegada : Terminal Los Héroes, Tucapel Jiménez, Moneda,
+Manuel Rodríguez, Alameda, Ruiz-Tagle,
+Thompson, Terminal Santiago.
+Salida : Terminal Santiago, Thompson, Nicasio
+Retamales, Alameda, Tucapel Jiménez, Terminal
+Los Héroes.
