@@ -1,0 +1,1 @@
+Artículo único.- Autorízase, por gracia, a don Gastón Fernando Merani Balanda para que reintegre en la Caja de Previsión de Empleados Particulares las imposiciones correspondientes al período 1º de Agosto de 1947 al 30 de Septiembre de 1948.
