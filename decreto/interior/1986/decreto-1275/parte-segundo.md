@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos lo, 3o' 45o' 46° y 50° del estatuto de la Junta de Vecinos "Yugoeslavia", Unidad Vecinal N 7, Comuna de Cerro Navia (ex-Unidad Vecinal No. 27, Comuna de Pudahuel, ex-Las Barrancas) aprobado por Decreto Supremo de Interior 898 de 01 de Julio de 1970, Diario Oficial 27.712 de 1970, Expediente 761, Región Metropolitana.
+Inscríbase en los registros correspondientes.
