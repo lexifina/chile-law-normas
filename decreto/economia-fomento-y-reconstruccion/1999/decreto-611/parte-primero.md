@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gas Sur S.A., RUT 96.853.490-4, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas natural en la comuna de Los Angeles, Octava Región.
