@@ -1,0 +1,1 @@
+Artículo 21º: Prohíbese lanzar, verter o depositar desperdicios de cualquier índole en las vías públicas, cauces, alcantarillas, resumideros de aguas lluvias, cunetas, y en general en todo lugar que no esté expresamente autorizado por el Municipio.
