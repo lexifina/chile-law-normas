@@ -1,0 +1,1 @@
+Artículo tercero: Los Centros de Padres y Apoderados de los establecimientos educacionales de Enseñanza Media Técnico Profesional administrados por las normas del decreto ley Nº3.166, de 1980, podrán solicitar aportes voluntarios de hasta 0.5 UTM anuales.
