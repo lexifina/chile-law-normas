@@ -1,0 +1,1 @@
+Artículo Vigésimo Tercero: Podrá ser elegido miembro del Directorio, de la Comisión Revisora de Cuentas, del Tribunal de Disciplina y de la Comisión de Elecciones, cualquier socio activo mayor de 21 años y 2 años de antigüedad en la Corporación, siempre que al momento de la elección no se encuentre suspendido en sus derechos, conforme a lo dispuesto en a Artículo 9°.
