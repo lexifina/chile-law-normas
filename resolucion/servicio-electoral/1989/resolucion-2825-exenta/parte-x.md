@@ -1,0 +1,2 @@
+1°.- Introdúcese a la Resolución Exenta No. 0-2821 de fecha 28 de Septiembre de 1989, publicada en el Diario Oficial con fecha 02 de Octubre de 1989, la siguiente modificación: En Anexo 8), reemplázase el guarismo "0830" por "0834" en el Colegio Escrutador con sede en Talcahuano y que le corresponde escrutar las Mesas de Hualpencillo mujeres.
+2°.- Por un error de transcripción, en la misma Resolución antes señalada, en el Colegio Escrutador 1374 de Lo Valledor agrégase lo siguiente: "Mujeres: Lo Valledor, 63. Total 123 Mesas.".
