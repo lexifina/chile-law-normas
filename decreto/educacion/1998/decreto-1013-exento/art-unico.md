@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el inmueble que ocupa el Museo Municipal y Casa de la Cultura de Villa Alegre, ubicado en calle Abate Molina Nº 413, comuna de Villa Alegre, provincia de Linares, VII Región del Maule.
