@@ -1,0 +1,1 @@
+Artículo 304.- La Autoridad Marítima respectiva calificará los antecedentes del postulante, en caso de que éste se encuentre médicamente apto y en caso que su documentación no haya merecido observaciones, lo someterá a un examen teórico-práctico de conocimientos relativos a la categoría de la matrícula a la que postula.
