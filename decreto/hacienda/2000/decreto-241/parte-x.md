@@ -1,0 +1,1 @@
+Acéptase, a contar del 1º de marzo del 2000, la renuncia voluntaria presentada por don Miguel Sánchez Sánchez, RUT Nº 6.421.511-6, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la I Región de Tarapacá.
