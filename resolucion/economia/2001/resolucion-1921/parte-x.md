@@ -1,0 +1,3 @@
+Por resolución Nº 1.921 de 11 de septiembre de 2001 de esta Subsecretaría, autorízase a PESQUERA NUÑEZ LIMITADA, para ampliar actividades pesqueras de transformación, autorizadas por las resoluciones Nº 943 de 1996, Nº 125 de 1997 y Nº 1.573 de 1997, todas de esta Subsecretaría, en orden a incorporar a la planta ubicada en Costanera s/nº, Carelmapu, comuna de Maullín, X Región, en las líneas de proceso de Cocido, Fresco-Refrigerado, Congelado y Ahumado el recurso hidrobiológico Pejerrey.
+La materia prima deberá provenir de pescadores artesanales, debidamente autorizados.
+Déjase sin efecto la resolución Nº 2.129 de 2000, de esta Subsecretaría, en virtud de lo dispuesto en el artículo 6º del DS Nº 175 de 1980, del Ministerio de Economía, Fomento y Reconstrucción.
