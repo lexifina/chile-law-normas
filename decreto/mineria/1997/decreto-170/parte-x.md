@@ -1,0 +1,3 @@
+1º Acéptase a contar del 1 de agosto de 1997, la renuncia voluntaria presentada por don Claudio Andrés Agostini González, R.U.T. 8.547.104-K, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, cargo en que fue designado por Decreto Supremo Nº 88 de 1994, del Ministerio de Minería.
+2º Desígnase a contar del 1 de agosto de 1997, al señor Patricio Valentín Artiagoitía Alti, R.U.T.
+7.517.685-6, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, quien por razones de buen servicio asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente Decreto.
