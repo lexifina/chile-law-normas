@@ -1,0 +1,3 @@
+1°.- Acéptase a contar desde el 01 de Agosto de 1985, la renuncia voluntaria presentada por el señor José Luis Cousiño Espinoza, como Secretario Regional Ministerial de Minería de la III Región - Atacama -, cargo para el que fue designado por el decreto N° 110 de 03 de Octubre de 1963, del Ministerio de Minería.
+2°.- Desígnase, a contar desde el 01 de Agosto de 1985 al señor Guillermo Canales Pastuszyk von Poetsch, actual funcionario de la Secretaría Regional de Planificación y Coordinación en Atacama, para que se desempeñe como Secretario Regional Ministerial de Minería de la III Región.
+3°.- Por razones de servicio, el Sr. Canales asumirá de inmediato sus funciones; sin esperar la total tramitación del presente decreto.
