@@ -1,0 +1,6 @@
+Artículo 10°: La Comisión podrá sancionar a todo afiliado que proporcione maliciosamente datos, antecedentes o documentos falsos o adulterados para impetrar benerficios o haga uso indebido de ellos, con la suspensión de sus derechos hasta por un año.
+Durante el período de suspensión, el afiliado deberá continuar cumpliendo con los compromisos económicos contraídos con el Servicio.
+En caso de reincidencia, incumplimiento de los compromisos contraídos u otros hechos graves que afecten al patrimonio o al prestigio del Bienestar, la Comisión podrá acordar la expulsión del afiliado. Los acuerdos de suspensión y/o expulsión, deberán ser adoptados por los dos tercios de los integrantes de la Comisión. Los cargos serán formulados por escrito al afectado, quien tendrá un plazo de 10 días hábiles para hacer sus descargos.
+Una vez acordadas las sanciones, la Comisión las comunicará por escrito al afiliado. Asimismo, informará también por escrito al Jefe directo del afiliado.
+En todo caso, la sanción no exime al infractor de la obligación de reembolsar en forma inmediata e íntegra las sumas indebidamente percibidas, reajustadas conforme a la variación del Indice de Precios al Consumidor.
+El reajuste regirá desde la fecha de obtención indebida del beneficio o ayuda, hasta el momento del reembolso o del acuerdo acerca de la forma en que éste se hará.
