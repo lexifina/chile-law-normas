@@ -1,0 +1,1 @@
+ARTICULO UNICO. Derógase la lei de 17 de Diciembre de 1894, que concedió a los señores T. D. Witelegg, John Harold i Luis Vergara i Vergara permiso para construir un ferrocarril entre el canton de Huara i el puerto de Iquique, i se deja sin efecto el referido permiso i libres a los concesionarios del pago de la garantía fijada en el art. 5.° de la referida lei.
