@@ -1,0 +1,2 @@
+Artículo 1.o Los empleados municipales fundadores de la Caja jubilarán en conformidad a las disposiciones de los actuales Estatutos; pero el cómputo de su jubilación se hara en conformidad al último sueldo y asignación permanente de que hubiere disfrutado.
+Determinados, en conformidad al inciso anterior los anos servidos y la jubilación que correspondiere, la diferencia entre éstos y la que habría correspondido al imponente de acuerdo con estos Estatutos, será de cargo de la I. Municipalidad.
