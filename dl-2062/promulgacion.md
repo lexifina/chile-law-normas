@@ -1,0 +1,2 @@
+AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- CESAR MENDOZA DURAN, General Director de Carabineros.- José Berdichewsky Scher, General de Aviación, Comandante el Jefe de la Fuerza Aérea subrogante.- Sergio Fernández Fernández, Ministro del Trabajo y Previsión Social.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Mario Duvauchelle Rodríguez, Capitán de Navío, JT, Secretario de Legislación de la Junta de Gobierno.
