@@ -1,0 +1,1 @@
+Primero: Autorízase la caza y captura de Zorro gris, Chilla, Zorro chico o Zorro pampero (Dusicyon griseus) y de Zorro culpeo o Zorro rojo (Dusicyon culpaeus) en la XI Región del General Carlos Ibáñez del Campo, como asimismo la tenencia, posesión, transporte y comercialización de sus pieles, en las condiciones que se establecen en los números siguientes.
