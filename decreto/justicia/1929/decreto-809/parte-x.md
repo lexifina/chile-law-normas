@@ -1,0 +1,1 @@
+Apruebanse las reformas de los estatutos porque se rige la corporación denominada "Federación de Box de Chile", con domicilio en esta ciudad, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el Notario de Santiago don Humberto Valenzuela Vargas, el 7 de Diciembre último.
