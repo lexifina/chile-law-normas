@@ -1,0 +1,1 @@
+Las funciones de Secretario de Desarrollo y Asistencia Social a que se refiere el Artículo 4° del decreto supremo N° 78, de 1985, de Interior, serán ejercidas por doña Patricia Matte Larraín, a quien se designa al, efecto por el presente decreto;
