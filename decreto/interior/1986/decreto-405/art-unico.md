@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Artículo Unico del Decreto Supremo No. 1.020, de 05 de Agosto de 1985, de Interior, en el sentido de dejar establecido que el nombre de la beneficiaria es Carmela Salamanca Tabia.
