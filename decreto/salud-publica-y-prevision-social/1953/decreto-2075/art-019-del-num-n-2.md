@@ -1,0 +1,1 @@
+Artículo 19. Los establecimientos hidroterápicos deberán contar con las instalaciones necesarias para el mejor aprovechamiento científico y médico que la naturaleza del agua requiera. El Servicio Nacional de Salud fijará un minimun de instalaciones especiales para cada establecimiento.
