@@ -1,6 +1,6 @@
 # Resolución 87 de 1998, Ministerio de Economía, Fomento y Reconstrucción: APRUEBA REFORMA DE ESTATUTO A COOPERATIVA DE AHORRO Y CREDITO EL LOA, DE CALAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121467&idVersion=1998-07-18>
-- Date: 1998-07-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de julio de 1998 (1998-07-18); publicada en el Diario Oficial el 18 de julio de 1998, promulgada el 18 de junio de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121467&idVersion=1998-10-09>
+- Date: 1998-10-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de octubre de 1998 (1998-10-09))
 - Text layer: html
 - Units: full text (no article headings found)
