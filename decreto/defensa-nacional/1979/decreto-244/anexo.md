@@ -1,397 +1,366 @@
-ANEXO Nº 1
-RELACION DE CANTONES POR REGIONES
-Nº Cantón Provincia Comunas Sede Observaciones
-I.- REGION DE TARAPACA
-1 ARICA ARICA Arica Arica
-General
-Lagos
+ANEXO N° 1
+RELACION DE ZONAS Y CANTONES DE RECLUTAMIENTO
+Cantón Comunas Sede Observaciones
+Zona Norte de Reclutamiento (Antofagasta)
+-
+ARICA Arica Arica
+General Lagos
 Putre
-Belén
-Codpa
-2 PISAGUA IQUIQUE Piragua Iquique Anexado
-C. 3.
-Iquique
-3 IQUIQUE IQUIQUE Iquique Iquique
-Pozo
-Almonte
+Camarones
+IQUIQUE Iquique Iquique
+Pozo Almonte
 Pica
-Lagunas
 Huara
-Chiapa
 Camiña
-Los Cón-
-dores
-II.- REGION DE ANTOFAGASTA
-4 TOCOPILLA TOCOPILLA Tocopi-
-lla Tocopilla
-Toco
-5 CALAMA EL LOA Calama Calama
-6 ANTOFAGASTA ANTOFAGASTA Antofa- Antofa-
-gasta gasta
-Aguas Blancas
+Colchane
+TOCOPILLA Tocopilla Tocopilla
+María Elena
+CALAMA Calama Calama
+Ollague
+San Pedro de Atacama
+ANTOFAGASTA Antofagasta Antofagasta
 Mejillones
 Sierra Gorda
-7 TALTAL ANTOFAGASTA Taltal Taltal
-Catalina
-III.- REGION DE ATACAMA
-8 CHAÑARAL CHAÑARAL Chañaral Copiapó Anexado
-Diego de C. 9
-Almagro Copiapó
-9 COPIAPO COPIAPO Copiapó Copiapó
+CHAÑARAL Chañaral Chañaral
+Diego de
+Almagro
+Taltal
+COPIAPO Copiapó Copiapó
 Caldera
 Tierra
 Amarilla
-10 VALLENAR HUASCO Vallenar Vallenar
-11 FREIRINA HUASCO Freirina Vallenar Anexado
-Huasco C. 10
-Vallenar
-IV.- REGION DE COQUIMBO
-13 LA SERENA ELQUI La Sere-
-na La Serena
-La Higue-
-ra
-14 VICUÑA ELQUI Vicuña Vicuña
+VALLENAR Vallenar Vallenar
+Alto del Carmen
+Freirina
+Huasco
+-
+Zona Central Norte de Reclutamiento (Santiago)
+-
+LA SERENA La Serena La Serena
+La Higuera
+Vicuña
 Paihuano
-15 COQUIMBO ELQUI Coquimbo La Sere-
-Andaco- na Anexado
-llo C. 13 La
-Serena
-16 OVALLE LIMARI Ovalle Ovalle
-Monte
-Patria
+Coquimbo
+Andacollo
+OVALLE Ovalle Ovalle
+Monte Patria
 Punitaqui
-Samo Alto
-17 COMBARBALA LIMARI Combar- Combar-
-balá bala
-18 ILLAPEL CHOAPA Illapel Illapel
+Río Hurtado
+Combarbalá
+ILLAPEL Illapel Illapel
 Mincha
 Salamanca
 Los Vilos
-V.- REGION DE VALPARAISO
-12 ISLA DE ISLA DE Isla de Isla de
-PASCUA PASCUA Pascua Pascua
-19 LA LIGUA PETORCA La Ligua La Ligua
+LA LIGUA La Ligua La Ligua
 Petorca
 Cabildo
 Papudo
 Zapallar
-20 SAN FELIPE SAN FELIPE San Fe- San Fe-
-lipe lipe
+SAN FELIPE San Felipe San Felipe
 Putaendo
+Llay Llay
 Panquehue
 Catemu
-Santa
-María
-21 LOS ANDES LOS ANDES Los An- Los Andes
-des
-Calle
-Larga
-Rincona-
-da
-San Es-
-Teban
-22 QUILLOTA QUILLOTA Quillota Quillota
+Santa María
+LOS ANDES Los Andes Los Andes
+Calle Larga
+Rinconada
+San Esteban
+QUILLOTA Quillota Quillota
 Nogales
 Hijuelas
 Calera
-Llay-Llay
 La Cruz
-Puchuncaví
 Limache
 Olmué
-23 VALPARAISO VALPARAISO Valpa- Valparaíso
-raíso
-24 VIÑA DEL VIÑA DEL Viña del Viña del Mar
-MAR MAR Mar
-Quintero
-Quilpue
+VALPARAISO Valparaíso Valparaíso
 Casablanca
+Juan Fernández
+Isla de Pascua
+VIÑA DEL MAR Viña del Viña del Mar
+Quintero
+Quilpué
+Villa Alemana
+Puchuncaví
+SAN ANTONIO San Antonio San Antonio
 Algarrobo
 El Quisco
-Villa Ale-
-Mana
-32 SAN ANTONIO SAN ANTONIO San An- San Antonio
-tonio
+El Tabo
 Cartagena
 Navidad
-Santo Do-
-mingo
-El Tabo
-REGION METROPOLITANA DE SANTIAGO
-25 SANTIAGO SANTIAGO Conchalí Santiago
-Quinta
-Normal
-Renca
-Quilicura
-Tiltil
-Colina
-Lampa
-Pudahuel
-Curacaví
-26 SANTIAGO SANTIAGO Santiago Santiago
-Maipú
-27 SANTIAGO SANTIAGO Provi- Santiago
-dencia
-Ñuñoa
-Las Condes
-La Florida
-La Reina
-28 SAN MIGUEL SANTIAGO San Mi- Santiago
-guel
-La Cisterna
-La Granja
-29 PUENTE ALTO SANTIAGO Puente Puente Alto
-Alto
-San José
-de Maipo
-Pirque
-30 TALAGANTE SANTIAGO Talagan- Talangante
-te
-Peñaflor
-Isla Maipo
-31 MELIPILLA SANTIAGO Melipi- Melipilla
-lla
-María
-Pinto
-Alhué
-San Pedro
-El Monte
-33 SAN BERNAR- SANTIAGO San Ber- San Ber-
-nardo nardo
-Calera
-de Tango
-34 BUIN SANTIAGO Buin San Ber- Anexado
-Paine nardo C. 33 San
-Bernardo
-VI.- REGION DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
-36 RANCAGUA CACHAPOAL Rancagua Rancagua
+Santo
+Domingo
+RANCAGUA Rancagua Rancagua
 Machalí
 Graneros
 Mostazal
 Doñihue
 Coltauco
-37 PEUMO CACHAPOAL Peumo San Vi- Anexado
-Las Ca- cente C. 38 San
-bras Vicente
-38 SAN VICENTE CACHAPOAL San Vi- San Vicente
-cente
+Codegua
+SAN VICENTE San Vicente San Vicente
 Pichidegua
-39 RENGO CACHAPOAL Rengo Rengo
-Requinta
+Peumo
+Las Cabras
+RENGO Rengo Rengo
+Requínoa
 Olivar
 Malloa
 Quinta de
 Tilcoco
 Coínco
-40 SANTA CRUZ COLCHAGUA Santa Santa Cruz
-Cruz
+SANTA CRUZ Santa Cruz Santa Cruz
 Lolol
 Chépica
 Pumanque
 Paredones
 Palmilla
-Rosario
 Pichilemu
 Marchigüe
 La Estrella
 Peralillo
-41 SAN FERNAN- COLCHAGUA San Fer- San Fernando
-DO nando
+Litueche
+SAN FERNANDO San San
+Fernando Fernando
 Chimbarongo
 Nancagua
 Placilla
-VII.- REGION DEL MAULE
-42 CURICO CURICO Curicó Curicó
+-
+Zona Metropolitana de Reclutamiento (Santiago)
+-
+QUINTA NORMAL Quinta Normal Quinta Normal
+Curacaví
+Lo Prado
+Pudahuel
+Cerro Navia
+CONCHALI Conchalí Conchalí
+Independencia
+Recoleta
+Renca
+Huechuraba
+Quilicura
+COLINA Colina Colina
+Lampa
+Tiltil
+SANTIAGO Santiago Santiago
+Estación Central
+MAIPU Maipú Maipú
+Cerrillos
+PROVIDENCIA Providencia Providencia
+Ñuñoa
+Macul
+LA REINA La Reina La Reina
+Peñalolén
+LAS CONDES Las Condes Las Condes
+Vitacura
+Lo Barnechea
+SAN MIGUEL San Miguel San Miguel
+San Joaquín
+Pedro Aguirre
+Cerda
+Lo Espejo
+La Cisterna
+San Ramón
+PUENTE ALTO Puente Alto Puente Alto
+San José
+de Maipo
+Pirque
+TALAGANTE Talagante Talagante
+Peñaflor
+Isla de
+Maipo
+El Monte
+MELIPILLA Melipilla Melipilla
+María Pinto
+Alhué
+San Pedro
+SAN BERNARDO San Bernardo San Bernardo
+Calera de
+Tango
+El Bosque
+Buin
+Paine
+LA FLORIDA La Florida La Florida
+La Granja
+La Pintana
+-
+Zona Central Sur de Reclutamiento (Concepción)
+-
+CURICO Curicó Curicó
 Romeral
 Teno
 Rauco
-43 LICANTEN CURICO Licantén Licantén
+Licantén
 Hualañé
 Vichuquén
-44 TALCA TALCA Talca Talca
+Molina
+Sagrada Familia
+TALCA Talca Talca
 San Clemente
-Pelarlo
+Pelarco
 Río Claro
 Pencahue
 Maule
-45 MOLINA CURICO Molina Anexado
-Vald. de C. 42
-Lontué Curicó
-46 CUREPTO TALCA Curepto Licantén Anexado
-C. 43
-Licantén
-47 CONSTITUCION TALCA Consti- Constitución
-tución
+Curepto
+CONSTITUCION Constitución Constitución
 Empedrado
-48 CHANCO LINARES Chanco Cauque- Anexado
-quenes C. 49
-Cauquenes
-49 CAUQUENES LINARES Cauque- Cauquenes
-quenes
-50 SAN JAVIER TALCA San Ja- San Javier
-viernes
-Villa
-Alegre
-51 LINARES LINARES Linares Linares
-Yerbas
-Buenas
+CAUQUENES Cauquenes Cauquenes
+Pelluhue
+Chanco
+Parral
+Retiro
+LINARES Linares Linares
+Yerbas Buenas
 Colbún
 Longaví
-52 PARRAL LINARES Parral Parral
-Retiro
-VIII.- REGION DEL BIO-BIO
-53 QUIRIHUE ÑUBLE Quirihue Quirihue
+San Javier
+Villa Alegre
+CHILLAN Chillán Chillán
+Coihueco
+Pinto
+Quirihue
 Portezuelo
 Ninhue
 Cobquecura
-54 SAN CARLOS ÑUBLE San Car- San Carlos
-los
+Treguaco
+San Carlos
 San Fabián
 Ñiquén
 San Nicolás
-55 CHILLAN ÑUBLE Chillán Chillán
-Coihueco
-Pinto
-56 BULNES ÑUBLE Bulnes Bulnes
+Bulnes
 San Ignacio
 Quillón
-57 YUNGAY ÑUBLE Yungay Yungay
-Pemuco
-El Carmen
-Tucapel
-59 TOME CONCEPCION Tomé Tomé
-Coelemu
-Ranquil
-60 TALCAHUANO CONCEPCION Talca- Talcahuano
-huano
-61 TALCAHUANO CONCEPCION Concep- Concepción
-ción
+TALCAHUANO Talcahuano Talcahuano
+CONCEPCION Concepción Concepción
 Penco
 Florida
 Hualqui
-62 CORONEL CONCEPCION Coronel Coronel
-Lota
 Santa Juana
-63 YUMBEL BIO-BIO Yumbel Yumbel
-Cabrero
+Tomé
+Coelemu
+Ranquil
+CORONEL Coronel Coronel
+Lota
+CABRERO Cabrero Cabrero
+Yumbel
 San Rosendo
-64 ARAUCO ARAUCO Arauco Carampangue
-Curanilahue
-65 LEBU ARAUCO Lebu Lebu
+Yungay
+Pemuco
+El Carmen
+Tucapel
+LEBU Lebu Lebu
 Los Alamos
-66 CAÑETE ARAUCO Cañete Lebu Anexado
-Contulmo C. 65
-Lebu
-67 LOS ANGELES BIO-BIO Los An- Los Angeles
-geles
+Arauco
+Curanilahue
+Cañete
+Contulmo
+Tirúa
+LOS ANGELES Los Angeles Los Angeles
 Santa Bárbara
 Laja
 Quilleco
-68 NACIMIENTO BIO-BIO Naci- Los An- Anexado
-miento geles C. 67
-Negrete Los
-Angeles
-69 MULCHEN BIO-BIO Mulchén Mulchén
-Quillaco
-IX.- REGION DE LA ARAUCANIA
-70 ANGOL MALLECO Algol Algol
+Antuco
+Nacimiento
+Negrete
+Mulchén
+Quilaco
+-
+Zona Sur de Reclutamiento (Valdivia)
+-
+ANGOL Angol Angol
 Purén
 Los Sauces
 Renaico
-71 COLLIPULLI MALLECO Colli- Algol Anexado
-pulli C. 70
-Ercilla Algol
-72 TRAIGUEN MALLECO Traiguén Traiguén
+Collipulli
+Ercilla
+TRAIGUEN Traiguén Traiguén
 Lumaco
-73 VICTORIA MALLECO Victoria Victoria
-74 CURACAUTIN MALLECO Curacau- Curacautín
-tín
+VICTORIA Victoria Victoria
+CURACAUTIN Curacautín Curacautín
 Lonquimay
-75 LAUTARO CAUTIN Lautaro Lautaro
+LAUTARO Lautaro Lautaro
 Galvarino
 Perquenco
-76 NUEVA IMPE- CAUTIN Nueva Nueva Imperial
-RIAL Imperial
+NUEVA IMPERIAL Nueva Imperial Nueva Imperial
 Carahue
 Saavedra
-77 TEMUCO CAUTIN Temuco Temuco
+Teodoro Schmidt
+TEMUCO Temuco Temuco
 Cunco
 Freire
 Vilcún
-78 PITRUFQUEN CAUTIN Pitruf- Pitrufquén
-quén
+Melipeuco
+Pitrufquén
 Toltén
 Gorbea
-79 LONCOCHE CAUTIN Loncoche Loncoche
+LONCOCHE Loncoche Loncoche
 Villarrica
 Pucón
-X.- REGION DE LOS LAGOS
-80 PANGUIPULLI VALDIVIA Pangui- Valdivia Anexado
-pulli C. 81
-Valdivia
-81 VALDIVIA VALDIVIA Valdivia Valdivia
+Curarrehue
+VALDIVIA Valdivia Valdivia
 Corral
 Los Lagos
 Mariquina
 Lanco
 Futrono
-82 LA UNION VALDIVIA La Unión La Unión
+Malfil
+Panguipulli
+LA UNION La Unión La Unión
 Paillaco
-83 RIO BUENO VALDIVIA Río La Unión Anexado
-Bueno C. 82
-Lago Ranco La Unión
-84 OSORNO OSORNO Osorno Osorno
+Río Bueno
+Lago Ranco
+OSORNO Osorno Osorno
 San Pablo
-Puerto Octal
-85 RIO NEGRO OSORNO Río Ne- Río Negro
-gro
+Puerto Octay
+San Juan de la
+Costa
+Entre Lagos
+RIO NEGRO Río Negro Río Negro
 Purranque
-86 PUERTO VARAS LLANQUIHUE Puerto Puerto Anexado
-Varas Montt C. 88
-Fresia Pt. Montt
-Frutillar
-87 MAULLIN LLANQUIHUE Maullín Maullín
-Los Muermos
-88 PUERTO LLANQUIHUE Puerto Puerto Montt
-MONTT Montt
+PUERTO MONTT Puerto Montt Puerto Montt
 Cochamó
-89 CALBUCO LLANQUIHUE Calbuco Calbuco
-90 ANCUD CHILOE Ancud Ancud
+Hualaihué
+Puerto Varas
+Fresia
+Frutillar
+Llanquihue
+Maullín
+Los Muermos
+Calbuco
+ANCUD Ancud Ancud
 Dalcahue
 Quemchi
-91 CASTRO CHILOE Castro Castro
+CASTRO Castro Castro
 Chonchi
-Quellén
+Queilén
 Quellón
 Puqueldón
-92 ACHAO CHILOE Achao Castro Anexado
-Curaco de C. 91
-Vélez Castro
-93 A CHAITEN CHILOE Chaitén Chaitén
+Quinchao
+Curaco de Vélez
+Chaitén
 Futaleufú
-94 B PALENA CHILOE Palena Palena
-Corcovado
-XI.- REGION DE AYSEN DEL GENERAL CARLOS IBAÑEZ DEL CAMPO
-94 AYSEN AYSEN Aysen Coyhai- Anexado
-Cisnes que C. 95
-Coyhaique
-95 COYHAIQUE AYSEN Coyhai- Coyhaique
-que
+Palena
+-
+Zona Austral de Reclutamiento (Punta Arenas)
+-
+COIHAIQUE Coihaique Coihaique
 Río Ibáñez
-96 CHILE CHICO GRAL. CARRE- Chile Coyhai- Anexado
-RA Chico que C. 95
-Coyhaique
-XII.- REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA
-97 PUERTO NATALES ULTIMA Puerto Puerto
-ESPERAN- Natales Natales
-ZA Cerro
-Castillo
-98 PUNTA ARENAS MAGALLENES Magalla- Punta Arenas
-nes
+Lago Verde
+Aisén Coihaique
+Cisnes
+Guaitecas
+Chile Chico
+Cochrane
+Tortel
+O'Higgins
+PUERTO Puerto Natales Puerto Natales
+NATALES
+Torres del Paine
+PUNTA ARENAS Punta Arenas Punta Arenas
 Río Verde
-Morro Chico
 San Gregorio
-99 PORVENIR TIERRA DEL Porvenir Punta Anexado
-FUEGO Primave- Arenas C. 98
-ra Pta.
-Bahía Inútil Arenas
+Laguna Blanca
+Navarino
+Antártica
+Porvenir
+Primavera
+Timaukel
