@@ -1,0 +1,1 @@
+Artículo 72.o- El B.P.Ch. dispondrá y comunicará a la Dirección General de Reclutamiento y Estadística de las Fuerzas Armadas y a los interesados, a los tres días después de recibidas las informaciones indicadas en el artículo precedente, las condiciones en que se efectuará el control de calidad.

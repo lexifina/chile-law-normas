@@ -1,0 +1,1 @@
+Artículo 17.o- Las armas de procedencia importada se presentarán a pruebas definitivas, sin modificación alguna, con las marcas originales de fábricas y Bancos de Pruebas extranjeros. El B.P.Ch. calificará si es necesario efectuar pruebas o simplemente reconocer las pruebas efectuadas en el Banco de Pruebas de su país de origen.

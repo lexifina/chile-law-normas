@@ -1,0 +1,1 @@
+Artículo 16.o- Las armas fabricadas en el país se presentarán a pruebas provisorias y definitivas, según su categoría, antes de ser entregadas al comercio. Las primeras serán facultativas. Las fabricadas con anterioridad a la dictación del presente reglamento, se presentarán en sus actuales condiciones, a pruebas definitivas.

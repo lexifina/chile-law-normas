@@ -1,0 +1,2 @@
+Artículo 47.o- La medición de presión máxima se efectuará por medio de series de 10 tiros, los que se dispararán en los cañones probetas disponibles en el B.P.Ch. El número de series dependerá de la cantidad de unidades por lote de cartuchos y se establecerá en particular para cada caso.
+Esta prueba tendrá por objeto verificar que las presiones máximas no excedan de aquellos valores que se consideran normales para las armas que emplearán los cartuchos.

@@ -1,0 +1,1 @@
+Artículo 1.o- El presente Reglamento contiene las disposiciones generales para el funcionamiento del Banco de Pruebas de Chile (B.P.Ch.) en cumplimiento a lo dispuesto en el D/S. (Reservado) S.1. número 241, de 7.XI.1961, del Ministerio de Defensa Nacional.

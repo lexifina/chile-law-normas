@@ -1,0 +1,1 @@
+Artículo 63.o- Los fabricantes o importadores deberán presentar los explosivos a revisión en los envases dispuestos en la Norma INDITECNOR 52-12 (Instituto Nacional de Investigaciones Tecnológicas y Normalización).
