@@ -1,0 +1,1 @@
+Artículo segundo.- A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán porque, en la órbita de sus atribuciones, se dé cumplimiento a lo dispuesto en la Resolución N°864.
