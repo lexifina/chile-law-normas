@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la corporación denominada "Club Aéreo Chonchi", con domicilio en la ciudad de Chonchi, del departamento de Castro.
+2º Apruébanse los estatutos por los cuales ha de regirse la citada corporación, en los términos de que da testimonio la escritura pública otorgada ante el notario del departamento de Castro, don Audilio Jiménez Gamonal, con fecha tres de Junio de mil novecientos cuarenta y nueve.
