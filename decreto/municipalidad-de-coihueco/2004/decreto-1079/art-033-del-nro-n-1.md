@@ -1,0 +1,1 @@
+Artículo 33º.- Se prohíbe botar basura domiciliaria en los recipientes para papeles situados en la vía pública, igualmente, se prohibe entregarla a los funcionarios encargados del barrido en la vías públicas.
