@@ -1,0 +1,1 @@
+Artículo 29º.- Durante el transcurso de la carrera profesional, los oficiales deberán aprobar los cursos de perfeccionamiento profesional, de capacitación, exámenes y otros requisitos que establece el convenio, o la legislación y reglamentación nacional.

@@ -1,0 +1,1 @@
+Artículo 7º.- La Dirección General y la Capitanía de Puerto competente, según corresponda, llevarán registros de títulos, refrendos, revalidaciones y permisos de embarco, del personal embarcado afecto al presente Reglamento.
