@@ -1,0 +1,3 @@
+CONCEDE AL PRESIDENTE DE LA REPUBLICA FACULTADES PARA REORGANIZAR LAS DIFERENTES RAMAS DE LA ADMINISTRACION PUBLICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
