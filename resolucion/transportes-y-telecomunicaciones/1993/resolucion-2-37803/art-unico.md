@@ -1,0 +1,1 @@
+Artículo único: A contar del 15 de marzo de 1993, en la Región Metropolitana, será exigible a los vehículos que prestan servicios interurbanos portar el certificado de Inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros.
