@@ -1,0 +1,2 @@
+Artículo único: Otórgase por gracia al Sargento 1° (R) don Eufrasio Cruz González, el grado de Sub Oficial Mayor (R) en mérito a su trayectoria profesional en la Fuerza Aérea de Chile.
+El grado jerárquico que otorga la presente ley, no significará incremento alguno en la pensión de retiro que actualmente percibe y no causará perjuicio en su contra ante otras disposiciones que puedan otorgarle beneficios.
