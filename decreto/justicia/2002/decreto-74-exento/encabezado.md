@@ -1,0 +1,9 @@
+DETERMINA CENTROS DE TRANSITO Y DISTRIBUCION, CENTROS DE OBSERVACION Y DIAGNOSTICO Y ESTABLECIMIENTOS DESTINADOS A LA ATENCION DE PERSONAS MENORES DE EDAD EN LA OCTAVA REGION
+Santiago, 5 de febrero de 2002.- Hoy se decretó lo que sigue:
+Núm. 74 exento.- Vistos: Las atribuciones previstas en el artículo 32º, número 8 de la Constitución Política de la República de Chile; lo dispuesto en los artículos 16º y 71º de la ley Nº16.618; en el artículo 3º, número 4 del decreto ley Nº2.465, de 1979, Ley Orgánica del Servicio Nacional de Menores; en los artículos 1º y 2º del decreto supremo de Justicia Nº356, de 1980; en el artículo 1º letra d) de la ley Nº19.343; en la resolución Nº520, de 1996, de la Contraloría General de la República y sus modificaciones; y
+Considerando:
+1º Que, es propósito del actual Gobierno adecuar sustantivamente la legislación a las disposiciones de la Convención sobre los Derechos del Niño, Ley de la República de Chile;
+2º Que, es, asimismo, política del Gobierno propender a la erradicación definitiva de las personas menores de edad de los establecimientos penitenciarios de adultos;
+3º Que de conformidad al artículo 71º de la ley Nº16.618, agregado por el artículo 1º letra d) de la ley Nº19.343, el Presidente de la República, mediante decreto supremo expedido a través del Ministerio de Justicia, determinará los Centros de Tránsito y Distribución, residenciales o ambulatorios y, en ningún caso, privativos de libertad; los Centros de Observación y Diagnóstico y los establecimientos en que podrán ser ingresados los adolescentes que pudieren ser sometidos a examen de discernimiento, en aquellos lugares en que no existan Centros de Observación y Diagnóstico, y;
+4º Que, aparece de alta conveniencia actualizar el decreto supremo dictado conforme a lo dispuesto en el artículo 71º de la ley Nº16.618, relativo a la Octava Región,
+D e c r e t o:
