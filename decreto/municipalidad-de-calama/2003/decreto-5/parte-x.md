@@ -1,0 +1,4 @@
+1º.- Postérganse, por el término de 3 meses, a contar desde la fecha de su publicación en el Diario Oficial, los permisos de subdivisión, loteo o urbanización predial y de construcción, en las siguientes zonas del proyecto de actualización del Plan Regulador Comunal de Calama:
+- Zona SR1, actual zona de restricción agrícola. - Zona SR2, desde la calle Teniente Merino hacia el oriente.
+- Todos los sectores del cajón del río Loa, tomando en consideración franjas de 50 metros mínimo variable, a ambos lados, usando como referencia el eje del río y en toda la extensión de la ciudad. - Toda el área rural de la comuna de Calama, definidas como zonas ZR-1A y ZR-1B.
+2º.- Publíquese el presente decreto en el Diario Oficial para su entrada en vigencia, trámite que se encomienda a la Oficina de Gabinete de este Municipio.
