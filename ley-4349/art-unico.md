@@ -1,0 +1,1 @@
+Artículo único. Declárase incluídas en la ley número 2,550, de 5 de Septiembre de 1911, a doña Lastenia y doña Mercedes, doña Domitila Gómez del Fierro, hijas legítimas del mayor de Ejército, don Luis Enrique Gómez.
