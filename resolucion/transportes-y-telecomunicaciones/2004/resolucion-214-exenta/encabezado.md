@@ -1,4 +1,0 @@
-MODIFICA RESOLUCION EXENTA Nº 530, DE 1995
-Núm. 214 exenta.- Santiago, 26 de abril de 2004.- Visto: Lo dispuesto en el artículo 78 del decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones y en la resolución exenta Nº 530, de 1995, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
-Considerando: Que las avanzadas tecnologías disponibles actualmente permiten contar con sistemas de posicionamiento geográfico, botones de pánico y otros elementos que cumplen de mejor forma los requerimientos de seguridad de los vehículos de transporte público de pasajeros, objetivo que se ha pretendido satisfacer a través de la obligación establecida en la resolución exenta Nº 530, citada en el Visto, relativa a la identificación de los caracteres de la placa patente en el techo de los mismos.
-Resuelvo:
