@@ -1,0 +1,9 @@
+APRUEBA CONVENIO COMPLEMENTARIO QUE MODIFICA CONTRATO DE CONCESION DE LA OBRA PUBLICA FISCAL DENOMINADA ''CONCESION INTERNACIONAL RUTA 5 TRAMO SANTIAGO TALCA Y ACCESO SUR A SANTIAGO''
+Núm. 4.629.- Santiago, 27 de octubre de 2000. Vistos: El artículo 87º del DFL MOP Nº 850 de 1997, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos.
+- El D.S. MOP Nº 900 de 1996, que fijó el Texto refundido, coordinado y sistematizado del DFL MOP Nº 164 de 1991, Ley de Concesiones de Obras Públicas, y en particular el artículo 20º.
+- El D.S. MOP Nº 956 de 1997, Reglamento de Concesiones.
+- El decreto supremo MOP Nº 859 de 30 de junio de 1998, que adjudicó el contrato de concesión para la ejecución, conservación y explotación de las obras públicas fiscales comprendidas entre los Km. 29,014 y 219,490 de la Ruta 5 Sur, incluyéndose las obras correspondientes al Acceso Sur a Santiago comprendidas entre los Km. 0,0 y 46,586 de la Autopista Acceso Sur a Santiago, que comprende, además, las obras correspondientes al by pass a la ciudad de Rancagua, comprendidas entre los km. 66,76 y 94,829 de la Ruta 5 Sur denominadas ''Concesión Internacional Ruta 5 Tramo Santiago Talca y Acceso Sur a Santiago''.
+- El DS MOP Nº 1.810 de 15 de julio de 1999 que modifica el contrato de concesión y aprueba el convenio complementario de fecha 22 de junio de 1999.
+- El DS MOP Nº 1.894 de 16 de mayo de 2000 que modificó el régimen jurídico del contrato, para hacerle aplicable las normas establecidas en el decreto supremo MOP Nº 956 de 1997, Reglamento de la Ley de Concesiones.
+- La resolución Nº 520 de 1996 de la Contraloría General de la República, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55 de 1992.
+D e c r e t o:
