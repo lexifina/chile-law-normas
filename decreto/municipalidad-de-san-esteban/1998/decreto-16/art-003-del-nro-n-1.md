@@ -1,0 +1,3 @@
+Artículo Nº 3.- La limpieza de las aguas corrientes se mantendrá mediante la instalación por cuenta del interesado, de un sistema de enrejado o similar, ubicado en los extremos de canal o acequia que corresponda a cada predio.
+Con todo, prohíbese descargar residuos industriales, líquidos o sólidos, en los canales, desagües, acequias y cualquier otro viaducto, sin que antes se proceda a su depuración o tratamiento, todo ello conforme al artículo 73 del Código Sanitario y Ley Nº 3.133 sobre neutralización de los residuos provenientes de establecimientos industriales.
+Lo dicho es sin perjuicio de la correspondiente autorización de descargue que debe hacer la Asociación de Canalistas correspondiente.
