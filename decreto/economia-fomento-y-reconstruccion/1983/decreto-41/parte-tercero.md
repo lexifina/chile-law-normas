@@ -1,0 +1,8 @@
+Artículo tercero: Las condiciones de aplicación de las tarifas definidas en el artículo primero de este decreto, serán las establecidas en la resolución N° 9- de 1981 del Ministerio de Economía, Fomento y Reconstrucción, modificada por la resolución N° 220 de 1981 de ese mismo Ministerio; con las siguientes modificaciones:
+1. Sustitúyese en el punto 1 del artículo 2° de la resolución N° 220 de 1981, lo establecido para "recargo por distancia" por lo siguiente:
+RECARGO POR DISTANCIA: Las empresas concesionarias; de distribución podrán aplicar un recargo por distancia a sus clientes en alta y baja tensión en las condiciones que se establecen a continuación:
+- Los consumos cuyo punto de suministro se encuentre a una distancia inferior a 10 km. de una subestación de bajada a niveles de tensión de 23 kV o menos, pero más de 400 Volts, no estarán afectos a recargos. La distancia se considerará a lo largo de las líneas de distribución.
+- Los consumos cuyo punto de suministro se encuentre a una distancia superior a 10 km. de una subestación como la definida anteriormente, estarán afectos a un recargo por cada km. de distancia, a lo largo de las líneas de distribución, medida desde la subestación. Este recargo será de 0,5% por km. para los suministros en alta tensión, y de 0,25% por km. para los suministros de baja tensión.
+Sustitúyese en el punto 1 del artículo 2° de la resolución N° 220 de 1981, lo establecido para "ADMINISTRACION DE TARIFAS", por lo siguiente:
+La tarifa BT1 podrá aplicarse sin limitación.
+3. Sustitúyese en el punto 1 del artículo 2° de la resolución N° 220 de 1981, en la parte que se refiere a "OPCIONES TARIFARIAS PARA CLIENTES EN BAJA TENSION", la frase "200 kWh/mes durante dicho período" por "250 kWh/mes durante dicho período".
