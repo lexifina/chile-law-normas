@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese en extracto en el Diario Oficial.- Claudio Salcedo Alemparte, Secretario Regional Ministerial Vivienda y Urbanismo Región de Coquimbo.- Pablo Saleh Halabi, Ministro de Fe.
