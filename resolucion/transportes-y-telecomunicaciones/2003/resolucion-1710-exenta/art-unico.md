@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo 1º de la resolución exenta Nº 1.469/87 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones V Región, en orden a agregar en la categoría vial Autopista la vía "Troncal Sur", entre el límite comunal de Villa Alemana y el límite comunal de Viña del Mar.
