@@ -1,0 +1,2 @@
+Artículo tercero: Concédese, por gracia, a cada una de las siguientes personas: Lady Noris Campos Luengo, Rut.
+7.563.518-4; Enrique Jacinto Antonio Coll Soler, 1.135.498-K; Olga González Inostroza, Rut 2.322.639-1; María Justina Loaiza Vivar, Rut. 18.750.608-5; Dulcelina Mardones Mardones, Rut. 8.683.374-3; Julia del Carmen Medina Núñez, Rut. 4.132.728-6, una pensión equivalente al 50% de un ingreso mínimo mensual.
