@@ -1,0 +1,2 @@
+Artículo quinto: Presentado el Plan de Manejo de Residuos, se requerirá un informe técnico del Encargado del Programa de Administración Pesquera del Servicio. Si el informe es favorable, se aprobará el Plan de Manejo de Residuos, mediante resolución.
+De acuerdo a la prelación existente, el Director Regional de Pesca correspondiente, enviará a la Dirección Nacional la solicitud de acuicultura, junto con sus respectivos Antecedentes Técnicos y una copia de la resolución que aprobó el Plan de manejo de Residuos.
