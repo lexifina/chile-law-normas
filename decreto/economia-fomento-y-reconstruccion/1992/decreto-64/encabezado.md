@@ -1,0 +1,3 @@
+ESTABLECE REQUISITOS PARA LA SUSTITUCION O REEMPLAZO DE NAVES EN UNIDADES DE PESQUERIA DECLARADAS EN ESTADO DE PLENA EXPLOTACION; DEROGA DECRETO QUE INDICA. DEJA SIN EFECTO DECRETO QUE SEÑALA
+Núm. 64.- Santiago, 29 de Enero de 1992.- Visto: Lo informado por la Subsecretaría de Pesca; el Acta de la reunión de la Comisión Nacional de Pesca, efectuada con fecha 21 de octubre de 1991; lo dispuesto en el Art. 32 N° 8 de la Constitución Política de la República; en las Leyes N° 18.892, N° 19.079 y N° 19.080; en el D.F.L. N° 5, de 1983; en el D.S. N° 137, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; y en la Ley N° 10.336; en el D.S. 113, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Decreto:
