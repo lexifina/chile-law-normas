@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Mario Arnoldo Quiñones Duarte, RUT: 10.535.228-K, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región del Bío-Bío, a contar del 09 de enero de 2001.
