@@ -1,1 +1,0 @@
-Artículo Segundo: Los aportes y retiros al Fondo deberán efectuarse en dólares de los Estados Unidos de América, por el Servicio de Tesorerías, de acuerdo a lo previsto en los artículos 3° y 4° de la Ley. Para el manejo y control del Fondo se deberá crear las cuentas presupuestarias que sean necesarias.
