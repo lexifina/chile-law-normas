@@ -1,0 +1,3 @@
+DEROGA EL ARTICULO 43 DE LA LEY DE CAMINOS, QUE INCORPORO EL CAMINO PLANO DE VALPARAISO A VIÑA DEL MAR, AL CAMINO NACIONAL LONGITUDINAL NORTE
+Por cuanto el Congreso Nacional, ha prestado su aprobación al siguiente
+Proyecto de ley
