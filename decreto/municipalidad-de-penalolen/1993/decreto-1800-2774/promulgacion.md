@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los departamentos municipales, al Juzgado de Policía Local de Peñalolen, y la Intendencia de la Región Metropolitana; publíquese en el Diario Oficial, cúmplase y hecho archívese.- Carlos Echeverría Muñoz, Alcalde.- Luz Marina Román Duk, Secretario Municipal (S).
