@@ -1,0 +1,1 @@
+"Artículo único.- Se autoriza al Presidente de la República, por el término de un año, para invertir hasta la suma de treinta mil pesos en una Esposicion Industrial de productos i artefactos nacionales, i hasta diez mil pesos en la adquisicion de los objetos espuestos que puedan servir de base a un Museo Industrial.
