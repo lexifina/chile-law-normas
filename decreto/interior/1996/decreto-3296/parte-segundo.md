@@ -1,0 +1,2 @@
+Artículo segundo: Nómbrase, a contar de esta fecha, en carácter de titular, como Ministro de Salud, a don Alex Adolfo Figueroa Muñoz.
+El señor Figueroa Muñoz deberá por razones impostergables de buen servicio, asumir sus funciones en la fecha antes señalada sin esperar la total tramitación del presente Decreto. Además, los antecedentes personales se encuentran registrados en la Contraloría General de la República.
