@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado
+1.- Excepciónase a Comercial, Industrial y Agrícola Coinagra S.A., del régimen normativo establecido en la Resolución Nº Ex. 3381, de 05.11.91, que dispone el cambio de sujeto del IVA en las operaciones que la misma señala.
+2.- La vigencia de esta autorización es a contar del día de su publicación en el Diario Oficial y se mantendrá mientras el interesado en lo que sea pertinente dé cabal cumplimiento a las obligaciones señaladas en el Nº 2.3 de la Resolución Nº Ex. 2301, de 1986 y resolución Nº Ex. 3381 de 1991. El incumplimiento de estas condiciones producirá la caducidad de esta excepción y la aplicación de las sanciones que fueren procedentes.
