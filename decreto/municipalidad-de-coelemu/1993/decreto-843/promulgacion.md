@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, remítase copia a Contraloría Regional, Intendencia Regional del Bío Bío y Gobernación Provincial de Ñuble, Subcomisaría de Carabineros Coelemu, trancríbase y archívese.- Roberto Marcelo Díaz Rabanal, Alcalde.- Patricia Ivette Vergara Gómez, Secretaria Municipal.
