@@ -1,0 +1,1 @@
+Complementase el inciso 2° del artículo 12° del D.S. N° 671, de Vivienda y Urbanismo, de fecha 25 de Septiembre de 1968, publicado en el Diario Oficial del 10 de Enero de 1969 bajo número de ley número 16.959, en el sentido de agregar la conjunción "o" entre las expresiones "Habitacionales" y "a Sociedades".
