@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE LOS ARTICULOS 1°, 2°, INCISO 1° y 5° DE LA LEY N° 19.083, QUE ESTABLECIO LAS NORMAS SOBRE REPROGRAMACION DEL CREDITO FISCAL UNIVERSITARIO Núm. 411.- Santiago, 31 de Octubre de 1991.- Considerando:
+Que, la Ley N° 19.083 aprobó las normas sobre reprogramación del Crédito Fiscal Universitario para los beneficiarios de dicho Crédito y que al 12 de septiembre de 1991 sean deudores del Fisco, de las instituciones de educación superior a que se refiere el D.F.L. N° 4 de 1981 del Ministerio de Educación o de ambos;
+Que, en cumplimiento del mandato legal es necesario reglamentar las disposiciones pertinentes para los efectos que los deudores reprogramen mediante un procedimiento objetivo, común y expedito; y, Visto: Lo dispuesto en las Leyes N°s. 18.591;
+19.083; D.F.L. N° 4 de 1981 del Ministerio de Educación, Resolución N° 1.050 de 1980 de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
+Apruébanse el Reglamento del artículo 1°, inciso 1° del artículo 2° y artículo 5° de la Ley N° 19.083.
