@@ -1,0 +1,1 @@
+Artículo único: Apruébanse las modificaciones introducidas en los Art. 3°, 45°, 46° y 50° de los estatutos de la Junta de Vecinos "Castro, Colonia y Serrano", U.V. N° 7, comuna de Quilicura, Exp. 363, R.M., aprobado por decreto supremo de Interior N° 723, de 19 de Mayo de 1970. Inscríbase en los registros correspondientes.-
