@@ -1,0 +1,1 @@
+Prorrógase hasta el 30 de Abril de 1986, el plazo establecido en el No. 1 del artículo 15 del Decreto Ley 3.063, de 1979, para el pago del impuesto por permisos de circulación correspondiente al año 1986 en curso.
