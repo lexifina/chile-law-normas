@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA LOCAL DE DERECHOS MUNICIPALES Núm. 636.- Ñipas, 19 de Agosto de 1993.- Vistos: Decreto ley 3.063, de 1979, sobre Rentas Municipales; Decreto Alcaldicio N° 110, del 12/03/90, Acta de Sesión Ordinaria del Concejo Municipal, de fecha 13.07.93, en la cual consta la aprobación de la modificación y considerando las facultades que me confiere la Ley N° 18.695, Ley Orgánica Constitucional de Municipalidades y Decreto N° 662, de fecha 27.08.92, que fija su texto refundido de la Ley 18.695.-
+Decreto:
