@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda a los Niños con Fibrosis Quística El Almendro", pudiendo además funcionar con el nombre de "Corporación El Almendro", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de enero y 26 de mayo de 2004, ambas otorgadas en la Notaría Pública de Valparaíso, de don Manuel Jordan López.
