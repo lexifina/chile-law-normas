@@ -1,0 +1,1 @@
+Artículo 4°- Para los efectos de los artículos 1° y 2° transitorio del presente decreto ley, no se aplicará lo dispuesto en el artículo 39°, inciso octavo, de la ley N° 16.640, en los casos en que la Corporación de la Reforma Agraria ejerza las facultades que le otorgan las normas de este decreto ley.
