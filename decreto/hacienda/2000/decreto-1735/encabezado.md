@@ -1,0 +1,3 @@
+FIJA PORCENTAJE EN QUE DEBERAN REAJUSTARSE, A CONTAR DEL 1 DE DICIEMBRE DEL AÑO 2000, LAS PENSIONES DE REGIMENES PREVISIONALES
+Núm. 1.735.- Santiago, 11 de diciembre de 2000.- Vistos: lo dispuesto en el artículo 32, Nº 8, de la Constitución Política de la República de Chile, en los artículos 14 del decreto ley Nº 2.448 y 2º del decreto ley Nº 2.547, ambos de 1979, y en la ley Nº 18.694, y Teniendo presente: Que el Indice de Precios al Consumidor determinado por el Instituto Nacional de Estadísticas alcanzó, al 30 de noviembre de 1999, a 102,04 y, al 30 de noviembre del año 2000, llegó a la cantidad de 106,82, lo que representa una variación de 4,68 entre las fechas señaladas.
+D e c r e t o:
