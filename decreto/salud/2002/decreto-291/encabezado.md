@@ -8,5 +8,4 @@ vacunación obligatoria de todas las personas que
 provengan de áreas en que la fiebre amarilla tenga el
 carácter de enfermedad endémica, y que por cualquier
 razón se dirijan a la Isla de Pascua.
-D.O. 11.01.2003
 D e c r e t o:
