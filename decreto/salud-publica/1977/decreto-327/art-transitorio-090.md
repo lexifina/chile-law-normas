@@ -1,1 +1,0 @@
-Artículo 90º.- Los requisitos relativos a vestuarios, baños y excusados a que se refiere el artículo 42º se darán por cumplidos cuando éstos ya se hallen instalados a la fecha de publicación de este Reglamento en el Diario Oficial, y siempre que a juicio de la autoridad sanitaria sean aceptables para el normal funcionamiento de la piscina.
