@@ -1,0 +1,1 @@
+Artículo transitorio: Facúltase a los Servicios dependientes del Ministerio de Salud Pública para otorgar las prestaciones señaladas en el presente decreto, a contar de la iniciación del año académico 1972.
