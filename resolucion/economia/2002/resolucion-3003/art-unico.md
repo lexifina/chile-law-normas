@@ -1,0 +1,1 @@
+Artículo único.- Suspéndase transitoriamente, a contar del 1 de enero del 2003 y hasta el 30 junio del año 2008, la inscripción en el Registro Artesanal de las Regiones VIII y X, en todas sus categorías, en la sección pesquería de la especie Huepo (Ensis macha), por haber alcanzado el estado de plena explotación en dichas Regiones.
