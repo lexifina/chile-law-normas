@@ -1,0 +1,1 @@
+Autorízase el cambio de local de la Planta de Revisión Técnica Clase AB Nº 0701 del concesionario Middleton y Cía. Ltda., desde su actual ubicación en Longitudinal Sur Km. 250 de la comuna de Talca, a la nueva ubicación, Ruta 115 CH, Km. 5 Sitio Nº 44 ''Loteo La Obra'', de la comuna de Talca.
