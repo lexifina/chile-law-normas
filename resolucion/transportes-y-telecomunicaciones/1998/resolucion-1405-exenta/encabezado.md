@@ -1,3 +1,0 @@
-RECTIFICA RESOLUCION Nº 1.396 EXENTA, DE 1998
-Núm. 1.405 exenta.- Santiago, 26 de noviembre de 1998.- Vistos: El D.F.L. Nº 10 de 1981, de Telecomunicaciones, la resolución exenta Nº 1.396, del 23 de noviembre de 1998, de la Empresa de Correos de Chile, que autoriza la emisión postal extraordinaria ''19 Jamboree Scout Mundial'', la necesidad de corregir la citada resolución exenta en lo relativo al punto 2º; la resolución Nº 520, de 1996, de la Contraloría General de la República y en uso de las atribuciones que me confieren las resoluciones Nº 233 de 1994 y Nº 1.861 de 1995 ambas de la Empresa de Correos de Chile, dicto la siguiente:
-R e s o l u c i ó n:
