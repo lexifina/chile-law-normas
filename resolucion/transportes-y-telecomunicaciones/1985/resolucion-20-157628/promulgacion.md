@@ -1,0 +1,2 @@
+Anótese, tómese razón, refréndese, regístrese, comuníquese y publíquese.- Enrique Yávar Martín, Coronel de Ejército, Ministro de Transportes y Telecomunicaciones subrogante.- Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Italo Seccatore Gómez, Coronel, Subsecretario de Telecomunicaciones.
