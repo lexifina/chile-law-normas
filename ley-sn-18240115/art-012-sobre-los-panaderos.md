@@ -1,0 +1,1 @@
+Art. 12. Celará el Juez de Abastos el cumplimiento exactísimo de este reglamento, teniendo presenta que cualquier disimulo en materia tan interesante al público le hará reo justamente de sus clamores, y autor de las lágrimas de los miserables.

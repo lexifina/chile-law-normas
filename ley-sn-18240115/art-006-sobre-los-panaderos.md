@@ -1,0 +1,1 @@
+Art. 6.° Cuando el precio corriente y comun de las harinas no suba el de doce reales, se darán por medio real seis panes de a ocho onzas cada uno, en lugar de las diez que debia tener conforme a los reglamentos citados en el artículo precedente, resultando en favor del gremio doce onzas de rebaja en cada medio real.
