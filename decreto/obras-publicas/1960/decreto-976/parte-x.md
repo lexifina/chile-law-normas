@@ -1,0 +1,1 @@
+Amplíase en cuatro meses, hasta el 26 de Septiembre de 1960, el plazo concedido a la Corporación de la Vivienda para efectuar las tasaciones de los inmuebles de propiedad de las Cajas de Previsión, a que se refiere el artículo 1.o del mencionado decreto con fuerza de ley N.o 39.
