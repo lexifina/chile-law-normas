@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial de la República, comuníquese y archívese.- Víctor Hugo Vásquez Rogat, Alcalde.- Guillermo Vásquez Garay, Secretario Municipal.
