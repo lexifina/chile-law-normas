@@ -1,0 +1,12 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con Alcance Decreto Nº 198, de 1981, del Ministerio de Transportes y Telecomunicaciones.
+Nº 33.026.- Santiago, 18 de Noviembre de 1981.
+Por Oficio Nº 033.703, de 1981, esta Contraloría General devolvió, sin tramitar el documento del rubro, que autoriza al Director de la Empresa Portuaria de Chile para establecer una individualización, reglamento, precios de los servicios que presta, por los motivos que en él se indican. En esta oportunidad se ha remitido nuevamente el acto en análisis para su toma de razón y ha sido cursado por este Organo de Control en atención a las explicaciones formuladas por el Servicio respectivo y a correcciones efectuadas, pero se permite hacer presente que, como en el periodo que va desde la fecha de expedición del decreto en examen a su toma de razón se publicó la ley Nº 18.042, en el Diario Oficial de 15 de Octubre de este año, en cuyo artículo 12 se exime a las naves de la Armada de Chile y a las naves públicas y extranjeras invitadas por el Gobierno, del pago de derechos por ocupación de sitios de atraque, deben entenderse modificadas las normas del acto en cuestión relativas al cobro por atraque en sitios de dichas embarcaciones, así como la del artículo 31 del DS. 91/78 (TT), que fijó el texto definitivo de la Ley Orgánica de Empresa.
+Además, cabe hacer presente que en consideración a lo dispuesto en el artículo 13 de la ley Nº 18.042, antes citada, que suprime el término "exclusivamente" del artículo 5º del D.S. 91/78 la norma del artículo 96 del documento en análisis tuvo al momento de su dictación un carácter meramente programático, que a partir de la vigencia de aquella disposición legal puede llegar a concretarse.
+Finalmente, cumple con reiterar lo señalado en el Oficio Nº 033.703, de 1981, comentado, en orden a que lo prescrito en la parte final del artículo 91 del acto en examen es sin perjuicio de la responsabilidad legal de la Empresa por todo daño o pérdida ocasionados en los bienes o mercancías entregadas en depósito en sus recintos, en la forma establecida en la Ordenanza de Aduanas y en el artículo 27º del DS. 91/78, de manera que las acciones pertinentes deben dirigirse contra ella.
+Saluda atentamente a US.- Miguel Solar Mandiola, Contralor General subrogante.
+Al Señor
+Ministro de Transportes y
+Telecomunicaciones
+Presente.
