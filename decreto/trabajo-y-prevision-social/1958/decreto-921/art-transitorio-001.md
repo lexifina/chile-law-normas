@@ -1,0 +1,1 @@
+Artículo 1° El Departamento reconocerá el tiempo servido en la industria molinera con posterioridad al 1° de enero de 1956 y hasta la fecha de publicación del presente decreto, a todos los obreros que se han reincorporado con posterioridad a aquella fecha.

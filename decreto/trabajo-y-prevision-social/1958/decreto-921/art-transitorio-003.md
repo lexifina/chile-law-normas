@@ -1,0 +1,1 @@
+Artículo 3° Prorrógase por el plazo de un año, contado desde la publicación del presente decreto en el "Diario Oficial", la disposición contenida en el artículo 39°, del decreto 921, de 1958, de este Ministerio.
