@@ -1,0 +1,5 @@
+DESIGNA SECRETARIOS TITULAR Y SUPLENTE DEL TRIBUNAL ESPECIAL DE ALZADA DE LOS BIENES RAICES DE LA SEGUNDA SERIE, DE ANTOFAGASTA
+Santiago, 16 de Abril de 1991.- Hoy se ha resuelto lo que sigue:
+Núm. 131.- El Oficio Ordinario N° 461, de fecha 6 de marzo de 1991, de la II Dirección Regional de Antofagasta; la Resolución N° 311, de 26 de octubre de 1989 de esta Dirección Nacional, el Decreto con Fuerza de Ley N° 7 del Ministerio de Hacienda, de 1980, que contiene la Ley Orgánica del Servicio de Impuestos Internos; lo establecido en el artículo 121 del Código Tributario; la Resolución 600 de la Contraloría General de la República, cuyo texto fue refundido y actualizado se fijó por Resolución N° 1.050, de 1980 del mismo Organismo Contralor, y
+Considerando: Que el Secretario Titular del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, No Agrícola, de Antofagasta, don Manuel Faúndez Martínez, fue trasladado a otra Dirección Regional.
+Resuelvo:
