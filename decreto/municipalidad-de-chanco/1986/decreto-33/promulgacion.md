@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario de la República. Transcríbase a los distintos Departamentos Municipales, téngase a mano en los lugares destacados del Municipio para el conocimiento público, comuníquese y hecho, archívese.- Enrique Ramírez Fuenzalida, Alcalde de Chanco Angélica Meza Parra, Secret. Municipal.
