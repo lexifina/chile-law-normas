@@ -1,0 +1,1 @@
+Artículo transitorio.- Las causas que hubieren comenzado a tramitarse con anterioridad a la entrada en vigencia de esta ley, continuarán sustanciándose por el procedimiento con el que se iniciaron hasta su completa tramitación, ante el mismo tribunal que está conociendo de ellas.".
