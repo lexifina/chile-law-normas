@@ -1,0 +1,5 @@
+1- Fusiónanse los Fondos de Pensiones de A.F.P. Aporta S.A. y de A.F.P. Fomenta S.A., conformando el Fondo de Pensiones de A.F.P. Aporta S.A.
+2- Declárase que dicha fusión tiene plenos efectos a contar de esta fecha 1º de octubre de 1998, fecha en que se disuelve A.F.P. Fomenta S.A.
+3- Cancélase la autorización de existencia de A.F.P. Fomenta S.A., otorgada por resolución Nº E-065 de fecha 12 de junio de 1992, de este Organismo, según consta del Certificado otorgado por esta Superintendencia con igual fecha, publicado en el Diario Oficial del día 25 de junio de 1992, ejemplar Nº 34.300 y cuya inscripción rola a fs. 19.304 Nº 9.986 del Registro de Comercio del año 1992.
+4- Déjase establecido que las comisiones que se aplican a los afiliados que se incorporan a A.F.P. Aporta S.A., como consecuencia de la fusión de los Fondos de Pensiones referidos, corresponden a las comisiones de A.F.P. Aporta S.A. actualmente vigentes.
+La presente resolución deberá publicarse en el Diario Oficial dentro de 15 días siguientes a la fecha de su dictación.
