@@ -1,4 +1,5 @@
-PROHIBE EL USO DE CAMPOS DE PASTOREO DE CORDILLERA Santiago, 28 de noviembre de 1995.- Hoy se resolvió lo que sigue:
+PROHIBE EL USO DE CAMPOS DE PASTOREO DE CORDILLERA
+Santiago, 28 de noviembre de 1995.- Hoy se resolvió lo que sigue:
 Núm. 861 exenta.- Vistos: Lo dispuesto en los artículos 8° y siguientes del DFL. RRA. N° 16 de 1963, sobre Sanidad y Protección Animal; el artículo 12 del Decreto Supremo N° 46 de 1978 del Ministerio de Agricultura, modificado por el D.S. N° 142 del mismo origen; artículo 8° de la Ley N° 18.755 de 1989, orgánica del Servicio Agrícola y Ganadero, y C o n s i d e r a n d o:
 1.- Que, el uso indiscriminado de campos de pastoreo de cordillera, constituye un alto riesgo de introducción de enfermedades exóticas y emergentes al territorio nacional.
 2.- Que, el Decreto de Agricultura N° 142 de 1984, que modificó el Art. 12, del Decreto de Agricultura N° 46 de 1978, el Art. 8° de la Ley N° 18.755, faculta a los Directores Regionales del Servicio para disponer el despoblamiento de animales biungulados en las zonas de su jurisdicción que considere expuestas a riesgo de contagio y la prohibición del ingreso a ellas de tales animales, sin perjuicio de prohibir o restringir el transporte de animales, productos y especies que puedan ser vehículo de contagio de la fiebre aftosa y establecer barreras sanitarias en caminos y vías públicas.
