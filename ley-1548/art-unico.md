@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, a cien pesos mensuales la pension de que actualmente disfrutan doña Mercedes Figueroa i doña Lastenia Valdivieso, viuda e hija, respectivamente, del teniente-coronel de la independencia don Agustin Valdivieso, de la cual gozarán, con esclusion, de toda otra asignacion fiscal i con arreglo a la lei de montepío militar.
