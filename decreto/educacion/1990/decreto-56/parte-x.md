@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar del 10 de Marzo de 1990, la renuncia voluntaria presentada por doña Gloria Delucchi Alvarez, como representante del Presidente de la República ante la Junta Directiva de la Universidad Arturo Prat.
