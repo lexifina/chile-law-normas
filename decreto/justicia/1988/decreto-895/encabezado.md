@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS AL "CUERPO DE BOMBEROS DE LOS SAUCES", DE MALLECO, Y APRUEBA REFORMAS DE ESTATUTOS, DECLARA DISUELTA, CANCELA PERSONALIDAD JURIDICA Y DESTINA BIENES DE "PRIMERA COMPAÑIA DE BOMBEROS DE LOS SAUCES"
+Santiago, 08 de Agosto de 1988.- Hoy se decretó lo que sigue:
+Núm. 895.- Vistos: Estos antecedentes y lo dispuesto en °s artículos 545 y siguientes del Título XXXIII del Libro I del Código Civil, y en el Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por el Sr. Gobernador Provincial de Malleco, por el Sr. Alcalde de la Ilustre Municipalidad de Los Sauces, por la Junta Nacional de Cuerpos de Bomberos, por el Consejo Coordinador de Cuerpos de Bomberos de la Novena Región y por el Consejo de Defensa del Estado,
+Decreto:
