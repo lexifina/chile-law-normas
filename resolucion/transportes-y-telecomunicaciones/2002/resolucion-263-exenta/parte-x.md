@@ -1,0 +1,3 @@
+1º Prohíbese la circulación de todo vehículo motorizado, por la Avda. Matucana entre las calles Santo Domingo y Compañía, desde el día 22 de marzo de 2002 y hasta el día 18 de mayo de 2002, en horario de 10:30 AM a 17:30 PM.
+2º El ejecutor de la obra deberá dar estricto cumplimiento a los planes de desvíos aprobados por las distintas instituciones, pudiendo únicamente modificarla con la autorización expresa de esta Secretaría Regional.
+3º Carabineros de Chile dispondrá de las medidas necesarias que aseguren el buen desplazamiento de peatones y vehículos, así como el cumplimiento de las disposiciones contenidas en la presente resolución.
