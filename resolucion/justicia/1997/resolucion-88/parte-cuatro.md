@@ -1,0 +1,1 @@
+Art. Cuatro: La celebración de dichos convenios o contratos podrá ser con Municipalidades, con otras entidades públicas, con entidades de derecho privado, con personas jurídicas o con personas naturales, según el caso.
