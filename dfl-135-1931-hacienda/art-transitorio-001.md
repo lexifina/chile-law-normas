@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-7} Artículo 1. Las sociedades anónimas actualmente establecidas conformarán sus Estatutos a las disposiciones de la presente ley dentro del plazo de un año a contar de la vigencia de ella. El Superintendente por motivos calificados podrá ampliar este plazo.

@@ -1,0 +1,1 @@
+Art. 2. La facultad que el artículo 132 otorga al Superintendente podrá ser ejercida a su arbitrio, durante el término del presente año, en aquellas sociedades que se encuentren en liquidación con anterioridad a la vigencia de esta ley.
