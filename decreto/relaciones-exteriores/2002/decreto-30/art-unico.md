@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto del Gobierno de Chile denominado "Educación y Desarrollo Humano", suscrito con fechas 14 y 15 de enero de 2002; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
