@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República".- Arsenio Fernández Calatayud, Intendente XIA. Región Aysén (S).- Christian Voigt de la Guarda, Secretario Abogado Intendencia.
