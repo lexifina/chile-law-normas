@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Alcántara de Peñalolén'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº939/99, con fecha 1 de abril de 1999, ante el Notario Público de Santiago, doña Antonieta Mendoza Escalas.
