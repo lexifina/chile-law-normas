@@ -1,0 +1,2 @@
+1.- Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada Escuela de Conductores Automóvil Club de Chile Ltda., ubicada en calle 1 Norte Nº 901 de Viña del Mar, representada por don Fernando Araya Granifo para impartir los cursos conducentes a la obtención de licencia profesional Clase A-1; A-2; A-3; A-4 y A-5.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
