@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios y Proyectos de Desarrollo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de julio de 1999 y 19 de junio de 2002, otorgadas ante los Notarios Públicos de San Miguel, don Esteban Ejsmentewicz Figueroa, la primera y de Santiago, don Félix Jara Cadot, la segunda.
