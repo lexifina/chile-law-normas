@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a todos los Departamentos Municipales y a la Intendencia Regional, cúmplase y archívese.- Arturo Antonio Gil Pino, Alcalde.- Emilio Quezada Salamanca, Secretario Municipal.
