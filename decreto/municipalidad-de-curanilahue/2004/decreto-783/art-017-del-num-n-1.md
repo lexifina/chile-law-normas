@@ -1,0 +1,1 @@
+Artículo 17º: A contar del 1º de enero de 2004 sólo se entregarán subvenciones a las instituciones inscritas en el Registro de Personas Jurídicas Receptoras de Fondos Públicos, de acuerdo al Título II de la presente ordenanza.
