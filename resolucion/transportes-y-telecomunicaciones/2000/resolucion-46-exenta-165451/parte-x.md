@@ -1,0 +1,1 @@
+1.- Prorróguese la obligatoriedad de exhibir identificación del conductor, establecida en resolución exenta Nº30, de 14 de febrero de 2000, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región de Antofagasta, en tres (3) meses adicionales.
