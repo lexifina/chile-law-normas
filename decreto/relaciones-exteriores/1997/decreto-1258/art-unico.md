@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario del Acuerdo sobre Coordinación de Apertura y Cierre de Pasos Fronterizos, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Argentina el 8 de agosto de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
