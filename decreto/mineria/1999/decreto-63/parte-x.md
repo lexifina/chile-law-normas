@@ -1,0 +1,1 @@
+Desígnase a contar del 9 de marzo de 1999 y mientras se provee el cargo de Titular, como Secretario Ejecutivo Suplente, al señor José Antonio Ruiz Fernández (Rut 6.575.059-7), quien por razones de impostergable buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
