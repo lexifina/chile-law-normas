@@ -1,0 +1,1 @@
+Artículo 4°- Al personal señalado en la presente ley, que sea encasillado en las plantas de la Dirección de Aeronáutica le será válido, para todos los efectos legales, el tiempo servido en sus actuales empleos.
