@@ -1,0 +1,1 @@
+Tómese razón en el Tribunal mayor de cuentas que lo circulará a todas las oficinas de Hacienda i en el Estado Mayor Jeneral por cuyo conducto se comunicará a los cuerpos del Ejército, proveedores, asentistas, contralores de hospitales, maestranza i laboratorio de mistos: Transcríbase a los Intendentes i Gobernadores e imprímase.- O'Higgins.- Dr. Rodríguez.
