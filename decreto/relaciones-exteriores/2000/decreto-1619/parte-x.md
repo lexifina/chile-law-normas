@@ -1,0 +1,4 @@
+1.- De conformidad con lo resuelto por el Consejo de Seguridad de la Organización de las Naciones Unidas, el Gobierno de Chile dispone otorgar estricto y total cumplimiento a la resolución de dicho Organo contenida en la Declaración S/PRST/1999/10, de su Presidente de fecha 8 de abril de 1999.
+2.- A los efectos de lo dispuesto en el número precedente las Autoridades y Organos del Estado velarán para que, en el ámbito de sus atribuciones, se otorgue el más completo y estricto acatamiento a la resolución contenida en la Declaración S/PRST/1999/10 (1999), del Presidente del Consejo de Seguridad.
+3.- Una copia íntegra y autorizada del texto de dicha resolución, de 8 de abril de 1999, se publicará en el Diario Oficial de la República de Chile.
+4.- Deróganse los decretos supremos Nºs 554 y 1.518 , de 4 de mayo de 1992 y 9 de diciembre de 1993, respectivamente, ambos del Ministerio de Relaciones Exteriores.
