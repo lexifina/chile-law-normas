@@ -1,0 +1,3 @@
+1.- Aprobar la norma NSEG 6 Gp80 "Instalaciones interiores de gas. Aprobación, Recepción y Puesta en servicio. Procedimiento General", que se aplicará en todo el territorio nacional, quedando a cargo del Ingeniero Superintendente controlar su aplicación, interpretar sus disposiciones y resolver los casos especiales no contemplados en ella.
+2.- Su texto establece el procedimiento general a seguir respecto de las instalaciones de gas, para la factibilidad de suministro, aprobación del proyecto, inscripción de iniciación de obra, recepción y puesta en servicio.
+3.- La norma NSEG 6 Gp80 regirá a contar de la fecha de publicación de la presente Resolución Exenta en el Diario Oficial.
