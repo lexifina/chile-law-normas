@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA A CARGO QUE INDICA Y NOMBRA A DON ROBERTO OMAR LABRA CAMPOS EN CARGO QUE SEÑALA
+Núm. 749.- Santiago, 12 de Septiembre de 1988.- Vistos: La renuncia no voluntaria presentada por don Jorge Torres Rojas; las necesidades del Servicio; el DFL No. 260 de 1981, que fija la planta de personal del Ministerio de Bienes Nacionales; en virtud de lo dispuesto en el DFL No. 338 de 1960, Estatuto Administrativo; en el DFL No. 90 de 1977, del Ministerio de Hacienda y sus modificaciones posteriores; en el articulo primero transitorio del DL No. 3.551 de 1981; en los DL N°s. 575 de 1974 y 937 de 1975.
+Decreto:
