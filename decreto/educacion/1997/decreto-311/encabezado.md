@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES AL DECRETO Nº 53, DE 1995, QUE REGLAMENTA PROGRAMA DE BECAS ESPECIALES PARA ALUMNOS DE ENSEÑANZA MEDIA
+Núm. 311.- Santiago, 18 de abril de 1997.- Visto: Lo dispuesto por los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile; por las leyes Nº 19.486, 15.720, Decreto Supremo Nº 53, de 1995, del Ministerio de Educación y sus modificaciones, y Considerando: Que, la Ley Nº 19.486 de Presupuesto de la Nación para el año 1997 consigna un Fondo destinado a financiar Becas Especiales para Alumnos de Enseñanza Media, el que se entregará durante los meses del año lectivo de conformidad al Decreto Supremo Nº 53 de 1995, del Ministerio de Educación y sus modificaciones,
+D e c r e t o:
