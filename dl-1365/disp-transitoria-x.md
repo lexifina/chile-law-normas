@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones del artículo 216, del Código Orgánico de Tribunales, en la parte que se refiere a las Cortes de Copiapó y Coyhaique, regirán desde la fecha en que se extienda la respectiva acta de instalación.
