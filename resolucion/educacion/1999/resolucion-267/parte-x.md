@@ -1,0 +1,1 @@
+Por resolución Nº 267, de fecha 8 de octubre de 1999, del Ministerio de Educación, se canceló la personalidad jurídica a la Corporación Universidad San Francisco de Talca (en formación) y se eliminó del Registro de Universidades C-Nº76 de fecha 3 de agosto de 1998.-
