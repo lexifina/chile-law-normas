@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, como representantes del Presidente de la República ante el Consejo Universitario de la Universidad de Chile a doña María Pilar Armanet Armanet, R.U.T. No. 5.809.729-2 y a don Alfredo Etcheberry Orthusteguy, R.U.T. No. 2.926.560-7.
