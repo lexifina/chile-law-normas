@@ -1,0 +1,1 @@
+Art. 6.o El derecho a montepío que se otorga a las familias de los veteranos de la guerra del Pacífico, según el artículo 5.o letra b) de esta lei, no aprovechará a la viuda, cuyo matrimonio se hubiese celebrado después de seis meses siguientes a la fecha de la presente lei.
