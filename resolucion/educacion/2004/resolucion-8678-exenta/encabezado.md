@@ -1,0 +1,7 @@
+APRUEBA TERMINOS DE REFERENCIA PARA DESARROLLO Y EJECUCION DE PROYECTOS DE MEJORAMIENTO DE LOS CENTROS DE EDUCACION INTEGRADA DE ADULTOS CEIAs, PROGRAMA DE EDUCACION Y CAPACITACION PERMANENTE
+"CHILE CALIFICA", AÑO 2004
+Núm. 8.678 exenta.- Santiago, 29 de junio de 2004.- Considerando: Que, el Ministerio de Educación, a través del Programa de Educación y Capacitación Permanente, "Chile Califica", se encuentra ejecutando un componente denominado "Educación de Adultos", en el que participan, además, los Ministerios de Economía, Fomento y Reconstrucción y del Trabajo y Previsión Social, a través del Servicio Nacional de Capacitación y Empleo (Sence).
+Que, en el marco de la ejecución del Programa, la Coordinación Nacional de Educación de Adultos tiene contemplado desarrollar, entre otros, Proyectos de Mejoramiento de los Centros de Educación Integrada de Adultos, en adelante CEIAs.
+Que, por el presente acto administrativo se aprueban los Términos de Referencia referidos a la postulación de tales proyectos, y
+Visto: Lo dispuesto en la Ley Nº 18.962 Orgánica Constitucional de Enseñanza; artículo 4º Ley Nº 18.956 que Reestructura el Ministerio de Educación; Ley Nº 19.915; Acuerdo de Préstamo Nº 7106-CH de fecha 20 de junio de 2002 suscrito entre la República de Chile y el Banco Internacional de Reconstrucción y Fomento (BIRF) y la resolución Nº 520 de 1996 y sus modificaciones, de Contraloría General de la República, dicto la presente,
+Resolución:
