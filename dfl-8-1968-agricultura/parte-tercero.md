@@ -1,0 +1,1 @@
+ARTICULO TERCERO.- Deróganse los siguientes artículos de la ley N.o 11.256: 8, 14, 35, 46, 64, 66, 68, 77, 78, 88, 88 bis, 89, 90, 91, 98, 99, 100, 101, 102, 146, 151, 163, 186, 187, 188, 189, 190, 191, 192 y 193.
