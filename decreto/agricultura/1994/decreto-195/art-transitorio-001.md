@@ -1,0 +1,1 @@
+Artículo transitorio.- Las exigencias establecidas en el inciso tercero del artículo 10, que se agrega por este decreto, comenzarán a regir después de un año a contar de su publicación en en el Diario Oficial.
