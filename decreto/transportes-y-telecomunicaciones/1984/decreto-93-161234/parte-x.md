@@ -1,0 +1,1 @@
+1.- Déjese sin efecto por renuncia voluntaria, la concesión de radiodifusión de libre recepción en onda larga, actual onda media, otorgada por decreto supremo No. 1.695, de 29 de Octubre de 1970, para la ciudad de Pitrufquén, a don Jorge Figueroa Miranda.
