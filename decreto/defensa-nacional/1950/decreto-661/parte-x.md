@@ -1,0 +1,1 @@
+Modifícase el artículo 3.o del Reglamento de Fabricación y Comercio de Armas de Fuego, Municiones, Explosivos y Productos Químicos, aprobado por D/S. N.o 1,130, de 4 de Septiembre de 1948, intercalando la expresión "o limitar" entre las palabras "prohibir" y "temporalmente".
