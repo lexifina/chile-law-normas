@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Debra Chile, Corporación de Investigación de Epidermolisis Bulosa", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de mayo de 1999, 30 de marzo y 24 de abril de 2001, otorgadas ante los Notarios Públicos de Santiago, don Fernando Opazo Larraín, la primera, y don Patricio Zaldívar Mackenna, las restantes.
