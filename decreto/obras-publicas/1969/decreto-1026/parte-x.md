@@ -1,0 +1,2 @@
+1º.- Resérvase en favor del Fisco un caudal de 200 lts/seg. de la napa subterránea de la zona de la Concordia, departamento de Arica, provincia de Tarapacá, para destinarlo a la bebida, saneamiento y usos domésticos de los habitantes de la ciudad de Arica.
+2º.- El agua se captará en la zona comprendida entre la Línea de la Concordia por el Norte, el Aeropuerto de Chacalluta por el Sur, la vía férrea del Ferrocarril de Arica a Tacna por el Oriente y el Océano Pacífico por el Poniente.
