@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados al pais por el teniente-coronel de Ejército, retirado absolutamente, don Francisco Pérez, concédesele, por gracia i para los efectos de su retiro, un abono de diez años de servicios.
