@@ -1,0 +1,1 @@
+Artículo octavo: Cualquiera de las disposiciones de la presente Ordenanza podrá ser alterada, cuando así lo determinen, en conjunto, los Directores de Obras y de Tránsito, fundamentando la medida, la que deberá, en todo caso, contar previamente con la aprobación del Concejo Municipal.
