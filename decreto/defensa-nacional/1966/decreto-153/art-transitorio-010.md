@@ -1,0 +1,1 @@
+Artículo 10° La Gente de Mar actualmente matriculada que no pueda inscribirse en los Registros Electorales o no cumplen el requisito de Instrucción Primaria podrá seguir matriculada hasta su extinción.
