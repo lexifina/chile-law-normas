@@ -1,0 +1,2 @@
+"Artículo único.- Concédese, por gracia, a doña Rosa Ester Muñoz Sepúlveda viuda del ex Regidor de la Municipalidad de Lautaro, don Septimio Vallejos Gallegos, una pensión de ciento cincuenta escudos mensuales, y, concédese, asimismo, una pensión de cincuenta escudos mensuales a cada uno de sus hijos menores, don Septimio Severo y don Haroldo Alberto Vallejos Muñoz.
+El gasto que demande esta ley, se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
