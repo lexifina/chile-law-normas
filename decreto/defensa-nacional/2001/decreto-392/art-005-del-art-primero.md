@@ -1,0 +1,1 @@
+Artículo 5º.- Ninguna nave será autorizada para hacerse a la mar si no está en condiciones de llevar a cabo todas las funciones de socorro y seguridad especificadas en los números 1 a 8 del artículo 3º del presente Reglamento, independientemente del o los métodos de mantenimiento utilizados.

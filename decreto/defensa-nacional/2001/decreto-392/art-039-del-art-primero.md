@@ -1,0 +1,1 @@
+Artículo 39.- Las estaciones costeras privadas y las estaciones base deberán llevar un registro radioeléctrico de formato aprobado, en donde se anotarán resumidamente los enlaces con estaciones de barco, con indicación de fecha y hora y los sucesos de importancia para el servicio de radiocomunicaciones.

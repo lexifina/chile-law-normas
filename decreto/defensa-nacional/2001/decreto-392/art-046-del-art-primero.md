@@ -1,0 +1,2 @@
+Artículo 46.- Las naves, según las zonas en que naveguen, mantendrán una escucha de las emisiones sobre información de seguridad marítima, en la frecuencia o frecuencias apropiadas en que se transmita tal información.
+La escucha continua se mantendrá incluso mientras el buque permanezca en puerto en condiciones de tiempo variable o de mal tiempo decretado por la autoridad del puerto y, en todo caso, con a lo menos cuatro horas de anticipación al zarpe.

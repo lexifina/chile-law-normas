@@ -1,0 +1,4 @@
+Artículo 45.- Durante la navegación, las naves equipadas con instalación de ondas métricas, mantendrán una escucha continua en el canal 70 de LSD.
+Si la nave está equipada con una instalación de ondas hectométricas, efectuará la escucha en la frecuencia de socorro y seguridad para LSD de 2.187,5 KHz.
+Si la nave está equipada con una instalación hectométrica/decamétrica, efectuará la escucha en las frecuencias de socorro y seguridad para LSD de 2.187,5 KHz. y 8.414,5 KHz y también al menos en una de las frecuencias de socorro y seguridad para LSD de 4.207,5 KHz, 6.312 KHz, 12.577 KHz, o 16.804,5 KHz, que sea apropiada, considerando la hora del día y la situación geográfica de la nave. Esta escucha se efectuará mediante un receptor de exploración limitado a seis frecuencias de socorro y seguridad en LSD.
+Si la nave está equipada con una estación terrena de buque de INMARSAT, mantendrá la escucha de la señal de alerta de socorro costera-buque por satélite.

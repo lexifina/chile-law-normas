@@ -1,0 +1,8 @@
+Artículo 21.- El emplazamiento e instalación de las baterías de acumuladores que constituyan la fuente de energía de reserva, deberá cumplir los siguientes requisitos:
+1.- Garantizar el más alto grado de servicio posible;
+una vida útil y seguridad razonable; que la temperatura de las baterías se mantenga dentro de los límites especificados por el fabricante, tanto bajo carga como en reposo; y, que estando a plena carga, proporcionen, a lo menos, el mínimo de horas de operación requeridas bajo cualquier condición meteorológica.
+2.- Se ubicarán en la parte más alta del buque que sea practicable, en un compartimiento seguro, ventilado y protegido de las inclemencias del tiempo, de acceso expedito, y debidamente marcado con la expresión "Baterías de Radio".
+3.- Contará con un sistema de carga exclusivo conectado a la red o generador del buque y provisto de indicadores de corriente de carga, descarga y de tensión, claramente visibles desde el puesto de operación de la instalación radioeléctrica.
+4.- La conexión a la fuente de energía eléctrica de los equipos radioeléctricos y el alumbrado prescrito en el número 4 del artículo 4º, se efectuará a través de un tablero de distribución independiente, provisto de un interruptor automático de seguridad para cada equipo conectado.
+5.- Se indicará en las baterías la marca del fabricante, el modelo o tipo, la capacidad en Ampéres Hora y la fecha de instalación.
+6.- No podrán mezclarse en un mismo banco, baterías de diferentes características, tales como de modelos o tipos diversos, de diferente construcción de celdas o de distintas capacidades o fabricantes.

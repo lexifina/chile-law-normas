@@ -1,0 +1,2 @@
+Artículo 69º.- Las pruebas o ajustes de equipos radioeléctricos que forman parte del SMSSM, se efectuarán tomando cuanta medida sea necesaria para evitar la emisión de falsos alertas en dicho sistema.
+En caso de producirse la emisión involuntaria de un alerta de socorro, se procederá de inmediato a su cancelación, siguiendo las instrucciones para cancelar un falso alerta emitidas para tal efecto por la Dirección General.
