@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº597 EXENTO, DE 1998
+Núm. 153 exento.- Santiago, 12 de marzo de 1999.- Visto: Lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República, el D.F.L. Nº5, de 1983; la Ley General de Pesca y Acuicultura Nº18.892, y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº654 y Nº2.012, ambos de 1994, del Ministerio del Interior; la resolución Nº520 de 1996, de la Contraloría General de la República; el decreto exento Nº597 de 1998, del Ministerio de Economía, Fomento y Reconstrucción; la comunicación previa al Consejo Zonal de Pesca de la X y XI Regiones,
+D e c r e t o:
