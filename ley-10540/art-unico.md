@@ -1,0 +1,2 @@
+"Artículo único. Autorízase al Presidente de la República para pagar a la Caja de la Habitación la suma de $ 81.484.33, monto del saldo insoluto del precio de la casa adquirida por don Pedro Gibert Latham en la Población Carlos Condell 2.o".
+"El gasto que demande la aplicación de esta ley, se cargará al sobrante del ítem 15|02|01, Sueldos Fijos, del Presupuesto vigente de la Dirección General del Trabajo, con motivo de vacantes que se encuentran sin proveer".
