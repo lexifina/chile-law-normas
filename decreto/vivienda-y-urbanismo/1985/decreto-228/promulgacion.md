@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel A. Poduje Sapiain, Ministro de Vivienda y Urbanismo.- Hernán Büchi Buc, Ministro de Hacienda.- Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Luis Salas Romo, Subsecretario de Vivienda y Urbanismo.
