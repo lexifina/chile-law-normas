@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cuatro mil quinientos pesos ($ 4,500) al ítem 413 de la partida 16 del presupuesto del Ministerio de Justicia, que asigna quinientos pesos ($ 500) para el servicio de la cárcel de Mariluan.
