@@ -1,0 +1,1 @@
+Artículo 21º: Como documento de respaldo de los gastos sólo se aceptarán boletas o facturas en original debidamente registradas ante el Servicio de Impuestos Internos a través del timbre reglamentario. No se aceptarán otros tipos de documentos a los señalados o que presenten alteraciones o remarcaciones.
