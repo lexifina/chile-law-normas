@@ -1,0 +1,1 @@
+Artículo 2º.- Lo dispuesto en la letra l) del artículo 1º, regirá desde el 1º de enero del año 2002. No obstante, sólo se podrá solicitar información de los créditos otorgados y garantías constituidas con anterioridad a esta fecha si se encuentran vigentes.
