@@ -1,0 +1,6 @@
+ASIGNA VEHICULOS QUE INDICA Y LOS EXCEPTUA DE PROHIBICION DE CIRCULAR EN DIAS QUE SEÑALA Y DE OBLIGACION DE USAR DISCO DISTINTIVO
+Núm. 221 exento.- Santiago, 30 de abril de 1997.- Vistos: Lo dispuesto en los artículos 1º y 3º del Decreto Ley Nº 799, de 1974, modificado por el Decreto con Fuerza de Ley Nº 12-2.345, de 1979, del Ministerio del Interior; lo dispuesto en el Decreto Supremo Nº 654, de 17 de mayo de 1994, modificado por el Decreto Supremo Nº 976, de 20 de abril de 1995, ambos del Ministerio del Interior; y lo dispuesto en la Resolución Nº 55, de 1992, de la Contraloría General de la República, y
+Considerando:
+1.- Que, se hace necesario asignar vehículos a los señores Secretarios Regionales Ministeriales del Trabajo y Previsión Social de la III Región y del Area Metropolitana.
+2. Que, entre las labores propias de los Secretarios Regionales Ministeriales se encuentran las de realizar visitas a empresas e industrias dentro de las respectivas regiones, como asimismo, asistir a encuentros y reuniones en diversas localidades, por lo que se hace necesario eximir a los vehículos del uso del disco distintivo y prohibición de circular en días sábado en la tarde, domingo y festivos.
+D e c r e t o:
