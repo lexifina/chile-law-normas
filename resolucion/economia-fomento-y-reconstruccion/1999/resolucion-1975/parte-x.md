@@ -1,2 +1,0 @@
-Por resolución Nº 1.975, de 6 de octubre de 1999, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.467 de 1999, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Jurel Trachurus murphyi, declarado en estado de plena explotación y sometido a dicho régimen de administración, en el litoral de la X Región, en el área señalada en sus respectivas autorizaciones, en orden a incorporar en el numeral 1º, lo siguiente:
-NACIONAL DE PESCA S.A. EMPRESA: Rafael.
