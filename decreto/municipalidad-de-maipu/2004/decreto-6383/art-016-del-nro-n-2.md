@@ -1,0 +1,3 @@
+ARTÍCULO 16º
+Arborización, Calidad Paisajística y Ambiental: En los planos de planta de los proyectos de subdivisión, loteo o edificación deberá incluirse la ubicación, tamaño y especie de los árboles existentes al interior del predio y en la acera que enfrenta el predio.
+Los proyectos de edificación (ya se trate de obras nuevas o modificaciones) ubicarán el acceso de vehículos respetando la posición de los árboles existentes, los cuales deberán protegerse durante la construcción de la obra. Se podrá relocalizar árboles con la autorización de la Dirección de Obras Municipales, previo V°B° a la Dirección de Aseo y Ornato.

@@ -1,0 +1,6 @@
+ARTÍCULO 22º.- Los estacionamientos tendrán una superficie mínima de 12,5 m2 (por unidad), con 2,5 metros de ancho mínimo y una profundidad mínima de 5 m.. Los estacionamientos para discapacitados tendrán un ancho mínimo de 3,6 m. y una profundidad mínima de 5m..
+Las áreas destinadas a circulación, cuyo ángulo en relación al pasillo corresponda a 90°, deberán considerar como ancho mínimo 6,00 m, tanto para rampas de acceso como para pasillos con doble sentido de circulación. Los proyectos que consulten accesos y salidas independientes, con un sentido de circulación, podrán reducir el ancho mínimo de las rampas a 3,50 m.
+Para estacionamientos habilitados en piso zócalo o en superficie, en que se disponga de estacionamientos cuyo ángulo en relación al pasillo sea inferior a 90°, los anchos mínimos en el pasillo con un sentido de circulación, podrán disminuirse siempre que se consideren accesos y salidas independientes o que se disponga de áreas de retorno, y sus dimensiones mínimas serán las siguientes:
+Ángulo en relación al pasillo 45° 30° 0°
+Ancho en metros 4,00 3,50 3,00
+Para el cambio de destino de viviendas existentes, que habiliten estacionamientos en superficie, se podrá autorizar disminuir el ancho de accesos y pasillos de circulación a 3,00 m.

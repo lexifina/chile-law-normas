@@ -1,0 +1,1 @@
+ARTÍCULO 21º.- Cuando en un mismo proyecto se consulten dos o más destinos, el número total de estacionamientos que se exija será el que resulte de aplicar los estándares correspondientes a cada uno de ellos.

@@ -1,0 +1,1 @@
+ARTÍCULO 33º.- Los usos existentes a la entrada en vigencia del presente Plan Regulador Comunal que funcionen en predios de dimensiones menores a los indicados para cada zona, se autorizarán siempre que cumplan con las demás normas exigidas y que dicho uso se permita en la zona en la que se emplaza.
