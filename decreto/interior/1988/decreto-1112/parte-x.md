@@ -1,0 +1,1 @@
+Modifícase el Decreto Supremo No. 1.204, de 23 de Septiembre de 1985, de Interior, en el sentido de sustituir la expresión "renuncia voluntaria", por "renuncia no voluntaria", atendidos los antecedentes anexos al citado Oficio No. J-197.
