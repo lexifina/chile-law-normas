@@ -1,0 +1,1 @@
+1.- Derogase el Reglamento del Servicio de Bienestar de la Caja de Previsión de Empleados Particulares, aprobado por decreto supremo Nº 51, de 4 de Febrero de 1971, del Ministerio del Trabajo y Previsión Social.
