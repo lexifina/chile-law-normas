@@ -1,0 +1,220 @@
+Artículo único: Adécuanse las plantas y escalafones del personal de Secretaría y Administración General del Ministerio de Relaciones Exteriores a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala:
+MINISTERIO DE RELACIONES EXTERIORES
+PLANTA DE SECRETARIA Y ADMINISTRACION GENERAL
+PLANTA "B" PRESUPUESTO EN MONEDA NACIONAL
+____________________________________________________
+SITUACION ACTUAL
+____________________________________________________
+Grado N° de
+Escalafón del (HDA.)90/77 Nivel E.U.S. Cargos
+Cargos
+____________________________________________________
+AUTORIDADES DE GOBIERNO
+Ministro B 1
+Subsecretario C 1
+DIRECTIVOS SUPERIORES
+Director General de Política
+Exterior II 3 1
+(Rango de Embajador)
+Director General
+Administrativo II 3 1
+(Rango Embajador)
+Director de Planificación II 3 1
+(Rango de Embajador)
+Director de Asuntos Jurídicos II 3 1
+(Rango de Embajador)
+Director Academia Diplomática II 3 1
+(Rango de Embajador)
+___
+TOTAL 5
+ESCALAFONES DE DIRECTIVOS Y JEFATURAS "A" y "B"
+Directores de Departamentos I 5 2
+Jefes de Departamentos I 5 3
+Jefes de Departamentos II 6 5
+Jefes de Departamentos III 7 3
+Subjefatura de Departamentos III 8 7
+Jefaturas "A" Jefes de Sección I 9 7
+Jefaturas "B"
+Jefes de Sección I 11 2
+Jefes de Sección I 12 4
+Jefes de Sección II 13 22
+____
+TOTAL 55
+ESCALAFONES DE PROFESIONALES Y TECNICOS/BIBLIOTECARIOS
+Profesionales I 4 3
+Profesionales I 5 10
+Profesionales I 6 10
+Profesionales I 7 3
+Profesionales II 8 7
+Profesionales II 10 3
+Profesionales III 12 5
+Profesionales III 14 9
+Bibliotecarios I 16 4
+____
+TOTAL 54
+ESCALAFON DE CONTADORES, PROGRAMADORES, PROFESIONALES Y TECNICOS UNIVERSITARIOS
+Contadores I 10 2
+Programador "B" 11 1
+Contadores I 12 2
+ESCALAFON DE PROFESIONAL Y TECNICO UNIVERSITARIO
+Técnico Universitario I 14 1
+Programador "C" 14 1
+Contadores II 16 2
+___
+TOTAL 9
+SECRETARIOS EJECUTIVOS, OFICIALES TECNICOS,
+SECRETARIOS Y OFICIALES ADMINISTRATIVOS
+Secretarios Ejecutivos I 10 5
+Secretarios Ejecutivos I 12 7
+Secretarios Ejecutivos II 14 9
+Secretarios I 14 16
+Oficiales Administrativos I 14 16
+Secretarios Ejecutivos II 16 6
+Secretarios II 16 21
+Oficiales Administrativos II 16 19
+OFICIALES TECNICOS
+Operador de Clave I 17 4
+Secretarios II 18 22
+Oficiales Administrativos II 18 20
+OFICIALES TECNICOS
+Operador de Clave II 18 4
+Secretarios III 20 10
+Oficiales Administrativos III 20 7
+Secretarios III 22 6
+Oficiales Administrativos III 22 7
+Oficiales Administrativos IV 25 1
+TOTAL -------
+180
+ESCALAFON DE AUXILIARES
+Mayordomos I 19 2
+ARTESANOS GRAFICOS
+Artesano Gráfico I 19 1
+Mayordomo I 20 1
+Choferes I 20 5
+ARTESANOS GRAFICOS
+Artesano Gráfico I 20 1
+Auxiliares I 21 8
+Auxiliar Especialidad
+Calderero I 21 1
+Electricista I 21 1
+Choferes I 21 6
+ARTESANOS GRAFICOS
+Artesano Gráfico I 21 1
+Mayordomos II 22 1
+Auxiliares I 22 10
+Auxiliar Especialidad
+Calderero I 22 1
+Electricista I 22 1
+Gasfiter I 22 1
+Gasfiter II 23 1
+Choferes II 23 2
+Auxiliares II 24 15
+Auxiliares II 25 5
+Auxiliares de Casino I 25 6
+Auxiliares de Casino I 26 4
+Auxiliares II 27 4
+Auxiliares de Casino I 27 4
+____
+TOTAL 82
+______________________________________________________
+Adecuación según Artículo 5° LEY N° 18.834
+______________________________________________________
+Cargos Grado N° de
+E.U.S. Cargos
+______________________________________________________
+AUTORIDADES DE GOBIERNO
+Ministro B 1
+Subsecretario C 1
+CARGOS DE EXCLUSIVA CONFIANZA
+Director General de Política
+Exterior 3 1
+(Rango de Embajador)
+Director General Administrativo 3 1
+(Rango de Embajador)
+Director de Planificación 3 1
+(Rango de Embajador)
+Director de Asuntos Jurídicos 3 1
+(Rango de Embajador)
+Director Academia Diplomática 3 1
+(Rango de Embajador)
+___
+TOTAL 5
+Para todos los efectos legales los cargos de Directores Generales y Directores tienen la calidad de Jefes de División conforme lo establece el artículo 7° de la Ley N° 18.834.
+PLANTA DE DIRECTIVOS
+CARGOS DE EXCLUSIVA CONFIANZA
+Jefes de Departamentos 5 5
+Jefes de Departamentos 6 5
+Jefes de Departamentos 7 3
+Jefes de Departamentos 8 7
+Jefes de Departamentos 9 2
+CARGOS DE CARRERA
+Jefes de Sección 9 5
+Jefes de Sección 11 2
+Jefes de Sección 12 4
+Jefes de Sección 13 22
+____
+TOTAL 55
+PLANTA DE PROFESIONALES
+Profesionales 4 3
+Profesionales 5 10
+Profesionales 6 10
+Profesionales 7 3
+Profesionales 8 7
+Profesionales 10 3
+Profesionales 12 5
+Profesionales 14 9
+Profesionales 16 4
+____
+TOTAL 54
+PLANTA DE TECNICOS
+Técnicos 10 2
+Técnico 11 1
+Técnicos 12 2
+Técnicos 14 2
+Técnicos 16 2
+___
+TOTAL 9
+PLANTAS DE ADMINISTRATIVOS
+Administrativos 10 5
+Administrativos 12 7
+Administrativos 14 41
+Administrativos 16 46
+Administrativos 17 4
+Administrativos 18 46
+Administrativos 20 17
+Administrativos 22 13
+Administrativo 25 1
+_____
+TOTAL 180
+PLANTA DE AUXILIARES
+Auxiliares 19 3
+Auxiliares 20 7
+Auxiliares 21 17
+Auxiliares 22 14
+Auxiliares 23 3
+Auxiliares 24 15
+Auxiliares 25 11
+Auxiliares 26 4
+Auxiliares 27 8
+____
+TOTAL 82
+Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indica:
+PLANTA DE PROFESIONALES:
+1.- Los cargos requerirán alternativamente:
+a) Título profesional de una carrera otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste; o
+b) Grado académico de licenciado, magister o doctor, otorgado por una Universidad del Estado o reconocida por éste.
+2.- Para ocupar los cargos grados 10 y superiores, se requerirá estar en posesión de título profesional de una carrera universitaria con currículum de a lo menos 9 semestres de duración.
+PLANTA DE TECNICOS:
+1.- Título de Técnico, otorgado por un instituto o establecimiento de Educación Superior del Estado o reconocido por éste; o
+2.- Título de Técnico, otorgado por un instituto o establecimiento de Educación Media Técnico-Profesional.
+PLANTA DE ADMINISTRATIVOS:
+1.- Los cargos de esta planta requerirán Licencia de Educación Media o equivalente.
+2.- Adicionalmente, para ocupar el grado 18°, se requerirá acreditar a lo menos, 40 horas de capacitación y para ocupar el grado 12° y superiores, se requerirá acreditar curso de Secretariado de a lo menos 500 horas.
+PLANTA DE AUXILIARES:
+Los cargos de esta planta requerirán haber aprobado la Educación Básica.
+B.- Adicionalmente, para ocupar los grados 19 y 20, se requerirá haber desempeñado funciones de Auxiliar durante los últimos 2 años, y
+Los cargos que se indican, deberán proveerse con personal que disponga de licencia para conducir vehículos motorizados, clase A y experiencia de, a lo menos, dos años como chofer:
+Grado 20 E.U.S 4 cargos
+Grado 21 E.U.S 5 cargos
+Grado 23 E.U.S 2 cargos
+Grado 25 E.U.S 2 cargos
