@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION EN DIAS QUE SEÑALA Y EXCEPTUA USO DISTINTIVO ESTATAL A VEHICULOS QUE INDICA, DEL SERVICIO DE IMPUESTOS INTERNOS
+Núm. 194 exento.- Santiago, 2 de julio de 1997.- Vistos: El decreto ley Nº 799, de 1974; la Resolución Nº 520 de 1996, de la Contraloría General de la República; el Nº 7 del artículo primero del Decreto Supremo de Interior Nº 654, de 1994; el oficio Ord. Nº 001143, de 02 de junio de 1997, del Servicio de Impuestos Internos.
+Considerando: Que, atendida la naturaleza de las funciones propias del Servicio de Impuestos Internos, se hace necesario que algunos de sus vehículos puedan mantenerse en circulación los días sábados en la tarde, domingos y festivos, como asimismo, puedan circular sin el uso distintivo a que se refiere el artículo 3º del decreto ley Nº 799, de 1974,
+D e c r e t o:
