@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 410 exento.- Santiago, 19 de diciembre de 2000.- Visto: Estos antecedentes, el oficio del Instituto Nacional de Normalización Nº 14973-300 de fecha 8.7.99; el Memorándum Nº 445 de fecha 7.12.00, del Departamento de Comercio Exterior; lo dispuesto en el número 16 del artículo 4º del decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; el decreto con fuerza de ley Nº 1, de 1982, del Ministerio de Minería; el decreto Nº 654, de 1994, del Ministerio del Interior, y la resolución Nº 55, de la Contraloría General de la República,
+D e c r e t o:
