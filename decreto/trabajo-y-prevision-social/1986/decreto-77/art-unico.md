@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo N° 29, de 05 de junio de 1986, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento de Bienestar Social para el Personal de Gendarmería de Chile, en el sentido de sustituir en su artículo 26°, letra a), las expresiones "económicas" por "médicos y dentales" y el guarismo "24" por "23".
