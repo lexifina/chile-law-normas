@@ -1,0 +1,1 @@
+Artículo Unico.- Concédese permiso a la Sociedad Comercial Epple Rebolledo y Compañía Limitada, para ejecutar labores mineras en la covadera cubierta por las pertenencias denominadas Selsa 1 al 28, ubicada en la comuna de Mejillones Provincia y Región de Antofagasta, exceptuando los terrenos ocupados por la pertenencia superpuesta Morro 1 al 151.
