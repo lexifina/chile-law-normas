@@ -362,6 +362,8 @@ i) ELIMINADA
 4.bis.- Los condominios que postulen a la formalización del reglamento de copropiedad conforme al artículo 41 letra b) de la ley Nº 19.537, sobre Copropiedad Inmobiliaria, deberán hacerlo conjuntamente con un proyecto de mejoramiento o seguridad.
 5.- Los montos de los aportes definidos en las letras b) y c), del número 4 anterior, se calcularán en base al valor total de la obra según el valor referencial del metro cuadrado de construcción de equipamiento a que se refiere el número 6 siguiente.
 6.- Anualmente, el Serviu correspondiente confeccionará una tabla donde se señalarán los valores referenciales de costos por metro cuadrado de construcción de obras de mejoramiento de condominios, tales como reparación de techumbres, pinturas, instalaciones eléctricas, reparación de instalaciones sanitarias y de gas, pavimentos exteriores y cierros exteriores, entre otras. Esta tabla deberá estar a disposición de los interesados en postular a estas obras de mejoramiento, en la Secretaría Regional Ministerial de Vivienda y Urbanismo, en el Serviu y en el Municipio respectivo.
+Con todo, los condominios interesados en postular para la ejecución de obras de mejoramiento que no hayan sido consideradas en la tabla de valores referenciales a que alude el inciso anterior, deberán acompañar como antecedente, a lo menos, tres presupuestos elaborados por empresas inscritas en el Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo, que deberán incluir las partidas de obras a ejecutar y sus cantidades estimadas, los gastos generales, utilidades e impuestos que correspondan. Estos presupuestos serán estudiados por Serviu para analizar su correspondencia y validar su estimación de costos.
+La nómina de empresas inscritas en el Registro de Contratistas del Ministerio de Vivienda y Urbanismo estará a disposición de los interesados en postular a obras de mejoramiento, en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en el Serviu respectivo.
 7.- La Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, informará técnicamente los proyectos que se postulen, luego de lo cual éstos se priorizarán por la Comisión Calificadora Regional, a que se refiere el artículo 8º del D.S. Nº 127, (V. y U.), de 1998.
 Los proyectos postulados deberán ser priorizados hasta el día 25 de meyo de cada año inclusive, o el día hábil siguiente si éste fuere festivo. El listado priorizado de proyectos deberá ser enviado al nivel central hasta el día 31 de mayo de cada año inclusive o el día hábil siguiente si éste fuera festivo, para dar inicio a la distribución regional de fondos.
 La priorización de proyectos deberá efectuarse teniendo en consideración los siguientes parámetros, obteniendo los puntajes que en cada caso se indican:
@@ -397,7 +399,8 @@ Hasta 0,1 U.F./vivienda = 27 Puntos.
 15 U.F./vivienda = 0 Punto.
 7.6. Antigüedad de la postulación
 Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
-7.7. Cumplimiento del pago de la deuda de la vivienda El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
+7.7. Cumplimiento del pago de la deuda de la vivienda
+El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
 100% de deudores al día en su deuda: 15% incremento
 puntaje.
 80% de deudores al día en su deuda : 0% incremento
