@@ -1,0 +1,4 @@
+1º.- Nómbrase, a contar del 10 de febrero de 1997, a doña Marcela Paz Rodríguez Clerc, Rut Nº 10.031.451-7, Profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana.
+(Santiago).
+2º.- La persona individualizada, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, de conformidad con el artículo 14º de la Ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulos 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del Presupuesto del Ministerio de Planificación y Cooperación. (Serplac Región Metropolitana).
