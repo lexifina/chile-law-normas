@@ -1,0 +1,2 @@
+Artículo 7.- Exención: El Alcalde estará facultado para otorgar la exención total con igual vigencia (3 años), a aquellas personas que declaran padecer enfermedades catalogadas como catastróficas y/o terminales, las que serán avaladas con los correspondientes informes médicos e informe social emitido por el profesional del Municipio.
+De las personas beneficiadas el Alcade deberá informar en la próxima sesión del concejo que se realice una vez otorgado el beneficio.
