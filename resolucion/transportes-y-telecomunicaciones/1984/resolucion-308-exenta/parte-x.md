@@ -1,0 +1,1 @@
+Por resolución exenta Nº 308, de 29 de junio de 1984, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones IV Región, se autoriza a don Pedro S. Pinto López, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
