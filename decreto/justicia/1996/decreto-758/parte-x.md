@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Corporación Municipal de Peñalolén "Serbicop", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 24, con fecha 29 de septiembre de 1995, y la escritura pública de fecha 4 de julio de 1996, ambas ante el Notario Público de Peñalolén, don Felipe Gómez-Lobo Somavía.
