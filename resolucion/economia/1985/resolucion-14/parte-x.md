@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Servicios de Veraneo Villa Beatriz Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébase el estatuto de la mencionada entidad, que se contiene en el Acta Constitutiva, celebrada el día 28 de Abril de 1984 y reducida a escritura pública con fecha 06 de Diciembre de 1984, ante don Enrique Morgan Torres, Notario de Santiago, bajo el N° 72 del Repertorio.
