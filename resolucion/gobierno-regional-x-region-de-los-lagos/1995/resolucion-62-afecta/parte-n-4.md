@@ -1,0 +1,1 @@
+4.- Se deja constancia que mediante la presente resolución se deroga expresamente la Resolución N° 13 de la SEREMI del MINVU, X Región, de fecha 13 de Noviembre de 1990, publicada en el Diario Oficial del 07 de Marzo de 1991, que fijó el límite urbano de la localidad de Lago Ranco.
