@@ -1,0 +1,1 @@
+Asígnase las funciones de Director Regional de la IV Dirección Regional La Serena, al Directivo IV grado 5° don Ernesto Horst Reinhardt Arancibia, RUT. N° 3.553.073-8, a contar desde el 27 de Febrero de 1989.
