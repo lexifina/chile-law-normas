@@ -1,0 +1,4 @@
+"Artículo único.- Reemplázase el inciso primero del
+artículo 71 de la ley N° 19.300, sobre Bases Generales del Medio Ambiente, por el siguiente:
+"Artículo 71.- La Dirección Superior de la Comisión corresponderá a un Consejo Directivo integrado por el Ministro Secretario General de la Presidencia, quien lo presidirá con el título de Presidente de la Comisión Nacional del Medio Ambiente, y por los Ministros de Relaciones Exteriores; Defensa Nacional; Economía, Fomento y Reconstrucción; Planificación y Cooperación; Educación; Obras Públicas; Salud; Vivienda y Urbanismo; Agricultura; Minería; Transportes y Telecomunicaciones, y Bienes Nacionales.".".
+Habiéndose cumplido con lo establecido en el N° 1° del Artículo 82 de la Constitución Política de la República, y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
