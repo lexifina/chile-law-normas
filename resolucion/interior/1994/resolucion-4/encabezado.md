@@ -1,0 +1,1 @@
+PROMULGA PLAN REGULADOR DE LA COMUNA DE PUCON Núm. 4.- Temuco, 18 de Febrero de 1994.-
