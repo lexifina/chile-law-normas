@@ -1,0 +1,1 @@
+Artículo 2º: El domicilio de la Corporación será la comuna de...................................provincia de ..........., Región......................, sin perjuicio de poder desarrollar sus actividades en otros puntos del país.
