@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados al pais por don Benjamin Videla, concédese a cada una de sus hijas doña Jertrúdis i doña Cármen Rosa Videla, miéntras permanezcan solteras, una pension anual de seiscientos pesos.
