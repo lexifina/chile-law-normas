@@ -1,0 +1,1 @@
+Por decreto MOP. No 376, de 31 de marzo de 1998, se expropió el lote de terreno No 4-A, superficie 1.644 m2, rol de avalúo 160-110, comuna de Pemuco, para la obra Proyecto Laja Diguillín, Area de Riego Pemuco, Canal San Miguel PalPal Bajo y se acordó precio de indemnización con su propietario Lorenzo Contreras Valenzuela, ascendente a la cantidad de $919.235.-
