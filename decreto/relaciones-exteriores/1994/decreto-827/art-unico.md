@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Comunidad Europea Acerca del Acceso de las Manzanas y Peras Chilenas al Mercado Comunitario, adoptado por Cambio de Notas de fecha 25 de mayo de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
