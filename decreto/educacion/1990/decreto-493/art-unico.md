@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por los señores José Pedro Undurraga Izquierdo, Lumie Zúñiga García-Huidobro y Esteban Domic Mihovilovic, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Atacama.
