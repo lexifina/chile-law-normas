@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Embotelladoras Chilenas Unidas S.A. Ecusa, Planta Talcahuano'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N°5.804, con fecha 8 de septiembre de 1999, ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
