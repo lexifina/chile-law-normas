@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese en el Diario Oficial por cuenta de la Subsecretaria de Pesca.- Roberto Verdugo Gormaz, Subsecretario de Pesca.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Rosa Feijoo Guzmán, Jefe Administrativo.
