@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Industria Nacional de Cemento S.A., División Curicó y Minera del Fierro S.A.", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 320, con fecha 11 de mayo de 2001 y la escritura pública de fecha 6 de septiembre de 2001, otorgados en la Notaría Pública de Curicó, de don René León Manieu.
