@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación Cultural, Educativa y Científica, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Hungría el 26 de abril de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
