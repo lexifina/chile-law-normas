@@ -1,0 +1,7 @@
+ESTABLECE NORMAS PARA LA APLICACION DEL IMPUESTO QUE SEÑALA
+Núm. 949.- Santiago, 30 de Mayo de 1968.- Vistos: Lo dispuesto en el artículo 72 de la Constitución Política del Estado, y las facultades que me confiere el artículo 9° de la ley N° 16.723 y el artículo 36 del Código Tributario, y
+Considerando:
+1° Que el artículo 9° de la ley N° 16.723 faculta al Presidente de la República para que, dentro del plazo de 180 días, refunda los diferentes impuestos o tasas que afectan a uno o más productos o tipos de productos en sus sucesivas etapas de producción o comercialización;
+2° Que para estos efectos se podrán refundir diferentes hechos gravados con distintos impuestos a las diferentes tasas de un mismo impuesto, con la única limitación de que no podrá aumentarse el gravamen total que afecta a un producto;
+3° Que de conformidad a la disposición legal citada, el Presidente de la República podrá aplicar el tributo que resulte a cualquier transferencia que experimente el producto gravado; además, podrá modificar las diferentes leyes tributarias que resulten afectadas en uso de estas facultades con el solo propósito de armonizar las disposiciones e incorporar el tributo refundido en cualquiera de ellas;
+4° Que con el objeto de mejorar la administración de los impuestos de la ley N° 12.120 que afectan la producción y comercialización de los receptores de televisión nuevos, se ha estimado de conveniencia refundir dichos impuestos al nivel del productor, Decreto:
