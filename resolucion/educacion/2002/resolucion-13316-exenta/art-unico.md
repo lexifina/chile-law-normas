@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al economista señor Flavian Levine Bawden, por su valiosa trayectoria en el ámbito de las Ciencias Económicas y su permanente apoyo a las actividades culturales nacionales y latinoamericanas.
