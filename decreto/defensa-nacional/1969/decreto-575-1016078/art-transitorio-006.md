@@ -1,0 +1,1 @@
+Artículo 6°- Los Radiotelegrafistas Terceros que actualmente tienen sus Títulos vigentes y que se hayan desempeñando como tales o en grados superiores. se les ascenderá a Radiotelegrafistas Segundos. Los que no contaren con este requisito deberán rendir el examen correspondiente.

@@ -1,0 +1,1 @@
+Artículo 51.o- Cuando un Ingeniero se desempeñe en el cargo de refrigeración, sólo se le computará la mitad del tiempo exigido en su grado en estos cargos para los efectos de requisitos que exige el presente Reglamento, debiendo cumplir la otra mitad del tiempo en la planta de propulsión.
