@@ -1,0 +1,3 @@
+1º.- Derógase el decreto supremo Nº67, de 31 de enero de 2000, del Ministerio de Salud, con vigencia diferida al 31 de diciembre de este año, que modifica el decreto supremo Nº466 de 1984, de la misma Secretaría de Estado, Reglamento de Farmacias, Droguerías, Almacenes Farmacéuticos, Botiquines y Depósitos Autorizados.
+2º.- Modifícase el artículo primero transitorio del decreto supremo Nº855 de 1998, del Ministerio de Salud, que modifica los decretos supremos Nºs. 1.876 de 1995 y 977 de 1996, modificado por los decretos supremos Nºs. 66 y 559, ambos del año 2000, todos de este Ministerio, reemplazando el numeral ''diecisiete'' por
+''veintitrés''.
