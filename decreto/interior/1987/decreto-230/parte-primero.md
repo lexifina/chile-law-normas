@@ -1,0 +1,3 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los estatutos de los Clubes Deportivos que indica:
+- "Tevito", Unidad Vecinal No. 21, Comuna de Cerro Navia (ex - Unidad Vecinal No. 41, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior No. 1.261, de 28.10.83, Diario Oficial 31.734, de 1983, Expediente 4.597, Región Metropolitana.
+- "Hamburgo", Unidad Vecinal No. 22, Comuna de Cerro Navia (ex- Unidad Vecinal No. 42, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 1.260 de 20.11.84, Diario Oficial 32.071 de 1985, Expediente 5.438, Región Metropolitana.
