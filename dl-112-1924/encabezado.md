@@ -1,0 +1,5 @@
+Núm. 112.-Santiago, 20 de noviembre de 1924.-Teniendo presente:
+1.o Que, segun informe de la Inspeccion de Agua Potable y Desagües, la distribucion de los fondos consultados en el ítem 4393, partida 13, del Presupuesto del Departamento del Interior, fué acordada en circunstancias normales y sin que se previesen las dificultades que, con motivo de la prolongada sequía, habrian de presentarse en algunas rejiones del país;
+2.o Que, a fin de salvar este inconveniente, se hace necesario modificar dicha distribucion en términos que guarden relacion con las exijencias actuales; y 3.o Que, para el efecto de vijilar la marcha correcta de los servisios de agua potable y desagües, la Inspeccion del ramo ha confiado a algunas administraciones la fiscalizacion de otras de menor importancia, lo que contribuye al mejor servicio, pero significa para aquéllas un aumento de trabajo y obligaciones, que es equitativo remunerar e importa, en cambio, una apreciable economía en viáticos y gastos de trasporte que demandaria una fiscalizacion centralizada en Santiago,
+La Junta de Gobierno ha acordado y dicta el siguiente
+DECRETO-LEI:
