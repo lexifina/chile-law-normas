@@ -1,0 +1,1 @@
+Artículo único: Desígnase a don Claudio Javier Gómez Papic, RUT. 9.956.289-7, Conservador del Archivo Regional de Isla de Pascua, como representante del Ministerio de Educación ante la Comisión de Desarrollo de Isla de Pascua.
