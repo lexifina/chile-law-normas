@@ -1,0 +1,1 @@
+Art. 2º.- Decláranse sin valor legal las inscripciones realizadas el año 1932, en conformidad al decreto con fuerza de ley número 320, de 20 de Mayo de 1931, para formación del Registro Municipal de Electores.
