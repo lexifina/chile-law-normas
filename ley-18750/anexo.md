@@ -1,0 +1,3 @@
+Tribunal Constitucional
+Proyecto de ley que crea cargos que indica en el Poder Judicial e introduce modificaciones al Código Orgánico de Tribunales.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal Constitucional ejerciera el control de su constitucionalidad, y que por sentencia de 1° de septiembre de 1988, declaró que los artículos 1° al 4°, 5° y 1° y 2° transitorios del proyecto remitido son constitucionales, y que no corresponde a este Tribunal pronunciarse sobre el artículo 6° del proyecto referido, por cuanto versa sobre materia propia de ley ordinaria o común.- Rafael Larraín Cruz, Secretario.
