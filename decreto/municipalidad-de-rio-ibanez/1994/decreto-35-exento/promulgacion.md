@@ -1,0 +1,1 @@
+Anótese, infórmese a Intendencia XI. Región Aisén, Gobernación Provincia General Carrera, comuníquese y transcríbase a todas la unidades municipales y archívese.- José Armando Godoy Bórquez, Alcalde.- Luis Emilio Alarcón Escobar, Secretario Municipal.
