@@ -1,2 +1,0 @@
-1°.- Modifícase el decreto supremo No. 338 de 1989, de este Ministerio de Salud, publicado en el Diario Oficial de fecha 27.11 del mismo año, que fija el calendario de vacunación obligatoria para los niños de hasta seis años de edad de todo el país en contra de las enfermedades inmunoprevenibles que se indica en su texto, sustituyendo la vacunación correspondiente al 4° año Básico de "VAS (Sarampión)", por "Sarampión Rubeola".
-2°.- Esta modificación comenzará a regir a contar del 01 de marzo de 1991.
