@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE LANCO PARA TRANSFERIR A SUS OCUPANTES LOS TERRENOS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
