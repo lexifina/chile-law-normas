@@ -1,3 +1,2 @@
-§ IX
-Artículos transitorios
-Art. 1.º Mientras se establece el Rejistro Civil, subsistirá la vijencia de las leyes actuales en lo concerniente a las formalidades para la celebración del matrimonio.
+9. Artículos transitorios
+Artículo 1° Mientras se establece el Registro Civil, subsistirá la vigencia de las leyes actuales en lo concerniente a las formalidades para la celebración del matrimonio.
