@@ -1,0 +1,2 @@
+Modifícase, a contar desde el 14 de abril de 1989, la tasa de interes corriente para operaciones no reajustables en moneda nacional a menos de noventa días, determinada en Certificado No. 1989 - 4, de esta Superintendencia, publicado en el Diario Oficial de la misma fecha, en cuanto dicha tasa queda reemplazada por la de 26,16% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones no reajustables en moneda nacional, a menos de noventa días, es de 39,24% anual.
