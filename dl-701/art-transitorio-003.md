@@ -1,0 +1,1 @@
+Artículo 3°- El Jefe Supremo de la Nación, a través de un decreto conjunto de los Ministerios de Agricultura y de Economía, Fomento y Reconstrucción, fijará el texto definitivo de la Ley General de Bosques.
