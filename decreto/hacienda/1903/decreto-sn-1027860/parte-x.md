@@ -1,0 +1,2 @@
+Los empleados i funcionarios de las oficinas fiscales dependientes del Ministerio de Hacienda no podrán desempeñar, a la vez, los puestos de administrador o de miembros de la Junta de Vijilancia de la Caja de Ahorros de Empleados Públicos.
+Para los efectos de este decreto el administrador de dicha Caja pasará al Ministerio de Hacienda una nómina de las personas que sirven los indicados puestos i de las que fueren nombradas para desempeñarlos en lo sucesivo.
