@@ -1,0 +1,1 @@
+Fíjase en un 14,56% el porcentaje en que deberán reajustarse, a contar del 1º de Octubre de 1982, las pensiones de regímenes previsionales por aplicación de lo dispuesto en el artículo 33 de la Ley 18.073, modificado por el artículo 5º de la Ley Nº 18.134.
