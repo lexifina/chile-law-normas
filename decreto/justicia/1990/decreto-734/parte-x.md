@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fuente de Vida", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de mayo de 1989 y 21 de febrero de 1990, otorgadas ante los Notarios Públicos de Santiago, don Aliro Veloso Muñoz y don Benjamín García González, suplente del anterior, respectivamente.
