@@ -1,0 +1,4 @@
+Artículo sexto: Estarán exentos totalmente del pago de derechos municipales por construcción las siguientes obras:
+Las construcciones correspondientes a ampliaciones, obras nuevas y regularizaciones cuyos propietarios acreditan un ingreso familiar inferior a 6.0 UTM, previo informe del Departamento Social.
+Las edificaciones y obras de urbanización ejecutadas por la Municipalidad de Camarones, o por cuenta de ésta en todo el Territorio Comunal.
+El Alcalde, previo informe de la Unidad Técnica Municipal y del Departamento Social, podrá rebajar los derechos establecidos en los puntos 1 al 16 artículo séptimo de la presente ordenanza, hasta un porcentaje equivalente al 50% de los mismos, cuando se trate de proyectos relativos a viviendas sociales, viviendas progresivas o infraestructura sanitaria.
