@@ -1,0 +1,2 @@
+Artículo 6°.- El Consejo Administrativo celebrará sesiones ordinarias y extraordinarias.
+Las sesiones ordinarias se celebrarán una vez al mes, en el día y hora que fije el Consejo Administrativo, y se citará a ellas por escrito por el Jefe del Bienestar, lo que también regirá respecto de las sesiones extraordinarias, debiendo efectuarse la citación en este último caso con una anticipación de 48 horas.
