@@ -1,0 +1,14 @@
+MODIFICA DECRETO LEY N° 574, DE 1974, Y LA LEY N° 13.908, SOBRE ARRENDAMIENTO Y VENTA DE TERRENOS FISCALES EN MAGALLANES
+Núm. 956.- Santiago, 31 de Marzo de 1975.-
+Vistos: lo dispuesto en los decretos leyes N°s 1 y 128, de 1973, y 527, de 1974, y
+Considerando:
+Que, en el Diario Oficial de 11 de Octubre de 1974, se publicó el decreto ley N° 574, mediante el cual se fijó el texto refundido del D.F.L. N° 336, de 1953, de la ley N° 6.152, sobre arrendamiento de tierras fiscales en Magallanes y diversas otras leyes sobre administración, tuición y disposición de bienes del Estado;
+Que, tanto las normas refundidas del citado decreto ley 574, en lo tocante al arrendamiento de tierras fiscales en la provincia de Magallanes, como los preceptos de la ley N° 13.908, sobre ventas de tierras en la citada provincia, corresponden a la realidad económico-social de la XII Región vigente a la fecha de promulgación de las dos leyes 6.152 y 13.908, esto es, a los años 1938 y 1959, respectivamente, en circunstancias que dicha realidad ha variado sustancialmente;
+Que por esta razón es necesario adecuar sus normas para que las tierras rústicas del Estado puedan aprovecharse en las mejores condiciones, utilizándose las grandes potencialidades ganaderas que posee en beneficio de la región y de la economía general del país;
+Que se estimó necesario unificar y simplificar el sistema de arrendamiento de los lotes y unificar la fijación de las rentas sin distinguir entre los lotes a), b) y c). Asimismo, se agregó una disposición que establece los reajustes de las rentas insolutas y un interés para el caso de retardo en el pago de éstas;
+Que el procedimiento judicial que contemplan estas leyes se mejora, aprovechándose la experiencia que el Consejo de Defensa del Estado recogió desde la vigencia de esta disposición, procurándose hacer más expeditas y simples la tramitación de los juicios, de acuerdo con las recomendaciones de ese organismo;
+Que se consideró de utilidad establecer una Comisión de Tierras que asesorara al Ejecutivo en todas las materias relacionadas con el arrendamiento y venta de lotes de terrenos fiscales, Comisión que responde, en su formación y atribuciones, a la política de regionalización del país;
+Que, en este mismo orden de ideas, se disminuyeron las limitaciones impuestas por la ley vigente a los compradores de lotes de terrenos fiscales, lo que permitirá mas libertad en la enajenación de las tierras, incentivándose la libre competencia entre los empresarios agrícolas;
+Que se contemplaron disposiciones transitorias destinadas a posibiltar a los arrendatarios de lotes que no hubieren solicitado oportunamente la compra, la adquisición de estos lotes, si cumplieren los demás requisitos legales;
+La Junta de Gobierno de la República de Chile acuerda dictar el siguiente
+Decreto ley:
