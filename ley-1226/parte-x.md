@@ -1,0 +1,1 @@
+Considérase, por gracia, retirado absolutamente del servicio al capitan de navío don Juan E. López, a partir desde el 1.° de Marzo de 1892 i comprendido en la disposicion del núm. 3 del art. 1.° de la lei de 7 de Febrero de 1895.
