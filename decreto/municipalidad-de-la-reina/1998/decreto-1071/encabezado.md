@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 1.071.- La Reina, diciembre 23 de 1998.- Vistos: El decreto alcaldicio Nº 41 de fecha 20 de enero de 1995, que fija el texto refundido, coordinado y actualizado de la Ordenanza de la comuna de La Reina sobre Derechos, Concesiones, Permisos y Servicios; el acuerdo Nº 559 de fecha 22 de diciembre de 1998, del Concejo Municipal de La Reina; el decreto alcaldicio Nº 111 de fecha 7 de febrero de 1997, sobre subrogancias; y en uso de las atribuciones que me confieren los artículos 17 y 56, de la ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+D e c r e t o:
