@@ -1,0 +1,4 @@
+División de Municipalidades - Departamento Legal Cursa con alcance resolución 125, de 1990, del Ministerio de Transportes y Telecomunicaciones
+No. 32.983.- Santiago, 03 de Diciembre de 1990. Esta Contraloría General ha tomado razón del documento mencionado en el epígrafe, que aprueba el Gabinete Técnico de la Municipalidad de Cartagena y la autoriza para otorgar Licencias de Conductor, haciendo presente que de acuerdo con los antecedentes proporcionados por la Contraloría Regional de Valparaíso el decreto 637 de 1990, que aprueba el contrato de médico del Gabinete Sicotécnico fue devuelto sin registrar por esa Oficina. Por lo tanto, el Municipio en referencia deberá proceder, a la brevedad posible, a subsanar la observación de que fue objeto dicho documento. Transcríbase a la Municipalidad de Cartagena.
+Saluda atentamente a Ud.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones Presente
