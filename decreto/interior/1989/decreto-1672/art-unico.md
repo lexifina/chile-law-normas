@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse los estatutos de la Unión Comunal de Juntas de Vecinos de la Comuna de Purén, de la Comuna del mismo nombre, expediente 9.960, IX Región. Inscríbase en los registros correspondientes.
