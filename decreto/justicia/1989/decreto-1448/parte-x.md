@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones de San Fernando", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de Septiembre de 1988 y 06 de Octubre de 1989, otorgadas ante los Notarios Públicos de San Fernando, don Hugo Olate Vásquez y de Santiago, don Arturo Carvajal Escobar, respectivamente.
