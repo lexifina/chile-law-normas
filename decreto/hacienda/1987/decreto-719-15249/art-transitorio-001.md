@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante la derogación dispuesta por el artículo precedente, la devolución del impuesto establecido en el artículo 3° del decreto ley N° 3.475, de 1980, respecto de operaciones acogidas al decreto ley N° 1.226, de 1975, continuarán rigiéndose por el texto reglamentario que se deroga.
