@@ -1,0 +1,3 @@
+Artículo primero.- Apruébase la modificación del Plan Regulador Comunal de Quilpué‚, contenido en el DS.
+Nº 270 (V. y U.), de 28 de Mayo de 1971, y de su correspondiente Ordenanza Local, en el sentido de estructurar y definir el uso del suelo; modificar los límites de la Zona Industrial I-2 y de Equipamiento Industrial Zona 2; definir las áreas verdes formales y parque urbano; suprimir partes de la Vía C-3, y de la Vía 4-9 Poniente; fijar trazado y características de la Vía 2-10, de conformidad al Plano Seccional
+"Modificaciones en Zona Industrial I-2, Barrio Industrial El Belloto", de la comuna de Quilpué.
