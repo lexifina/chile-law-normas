@@ -1,0 +1,1 @@
+Apruébase la reforma del estatuto de la Cooperativa de Ahorro y Crédito del Clero de Chile Juan Veintitrés Limitada, de sigla CLEROCOOP Ltda., en los términos que da testimonio la escritura pública suscrita con fecha 17 de septiembre de 1986 ante don Arturo Carvajal Escobar, Notario Público de Santiago, y anotada en el correspondiente Repertorio con el número 2775.
