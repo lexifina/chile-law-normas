@@ -1,1 +1,0 @@
-Anótese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia IXa. Región, Gobernación Provincial de Cautín, Secretaría Municipal, Departamentos Municipales, Juzgado de Policía Local y archívese.- Horst Krumbach Kroneberg, Alcalde.- Benedicto Zambrano Candia, Secretario Municipal (S).
