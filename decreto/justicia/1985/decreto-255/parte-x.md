@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio Patmos", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 1.124, con fecha 25 de Julio de 1984, ante el Notario Público de Valparaíso don Roberto Fuentes Hurtado.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
