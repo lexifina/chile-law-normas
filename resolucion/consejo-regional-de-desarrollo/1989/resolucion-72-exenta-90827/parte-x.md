@@ -1,0 +1,1 @@
+1) Nómbrase Alcalde titular de la I. Municipalidad de Romeral a don Asterio Segundo Contardo Galdames, grado 7°, R.U.T. No. 5.454.502-9. La persona designada deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
