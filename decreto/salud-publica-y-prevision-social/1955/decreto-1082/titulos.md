@@ -10,3 +10,4 @@ TITULO VII DEL PROCEDIMIENTO EN CASOS DE RECLAMOS E INFRACCIONES
 Párrafo I Del procedimiento en casos de reclamos
 INFRACCIONES Párrafo II
 Párrafo III Del procedimiento en caso de las infracciones señaladas en el artículo 12° de la ley 6.174
+TITULO VIII DE LOS FONDOS DE MEDICINA PREVENTIVA
