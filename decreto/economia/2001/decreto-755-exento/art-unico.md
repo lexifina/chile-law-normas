@@ -1,0 +1,5 @@
+Artículo único.- Modificase el decreto exento Nº 579 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que las fracciones de cuota de captura de Merluza común (Merluccius gayi) a ser extraída por la flota artesanal durante el mes de noviembre se modificarán de la manera siguiente manera:
+a) En el artículo 4º letra a), disminuir en 150 toneladas la cuota de captura asignada a la Zona Centro de la IV Región, la que en consecuencia podrá capturar 68,2 toneladas de merluza común.
+b) En el artículo 4º letra b), disminuir en 24 y 40 toneladas las cuotas de captura asignadas para la Zona Norte y la Zona Centro de la V Región, respectivamente.
+En consecuencia, la Zona Norte y la Zona Centro de la V Región podrán capturar 302,4 toneladas y 759,4 toneladas de merluza común, respectivamente.
+Los descuentos autorizados en las letras a) y b) del presente artículo, incrementarán la fracción autorizada para la Zona Sur de la V Región, en 214 toneladas, la que en consecuencia podrá capturar 601 toneladas de merluza común.
