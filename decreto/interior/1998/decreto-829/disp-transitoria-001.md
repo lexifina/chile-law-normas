@@ -1,0 +1,1 @@
+Artículo Transitorio: Los proyectos que, a la fecha de entrada en vigencia del presente Reglamento, se encuentren adjudicados, se regirán por el Reglamento Operativo del Programa Mejoramiento de Barrios, BTD número 771/OC-CH Subprograma B de la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior.
