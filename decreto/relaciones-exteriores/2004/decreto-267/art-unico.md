@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo y sus Anexos, del proyecto denominado "Diseño e Implementación de un Programa de Gestión de Proyectos Urbanos", suscrito el 24 de noviembre de 2004; cúmplanse y publíquese en la forma establecida en la ley Nº 18.158.
