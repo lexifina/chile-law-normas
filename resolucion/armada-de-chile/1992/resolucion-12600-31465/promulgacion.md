@@ -1,0 +1,1 @@
+2.- Anótese y comuníquese a quienes corresponda, para su conocimiento y cumplimiento, y publíquese la presente resolución en el Diario Oficial de la República de Chile.- Juan Carlos Toledo de la Maza, Vicealmirante, Director General.
