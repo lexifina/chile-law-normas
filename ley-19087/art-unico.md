@@ -1,0 +1,1 @@
+"Artículo único.- Denomínase "Base Luis Risopatrón" a las instalaciones del Instituto Antártico Chileno, ubicadas en Caleta Coppermine de la Isla Robert, en latitud 62° 22`55" S y longitud 59°39`50" O, Islas Shetland del Sur, en el Territorio Chileno Antártico, como homenaje en memoria del destacado geógrafo chileno Luis Risopatrón Sánchez.".
