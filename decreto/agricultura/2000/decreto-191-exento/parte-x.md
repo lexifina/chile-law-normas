@@ -1,0 +1,2 @@
+1.- Declárase enfermedad infecto contagiosa, de denuncia obligatoria y por consiguiente objeto de medidas sanitarias, la denominada Síndrome Disgenésico y Respiratorio de Cerdo o PRRS, con cuya sigla se conoce internacionalmente, que es producida por el virus del mismo nombre o sigla.
+2.- Serán aplicables en la prevención, control y erradicación de esta enfermedad, las normas contenidas en el DFL RRA Nº 16, de 1963, y las medidas que para el efecto emita el Servicio Agrícola y Ganadero.
