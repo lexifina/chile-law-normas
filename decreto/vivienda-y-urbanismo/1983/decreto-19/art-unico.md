@@ -1,0 +1,1 @@
+Artículo único: Modíficase el D.S. Nº 83 (V. y U.), de 1982, en el sentido de reemplazar en el inciso primero del artículo 16, la expresión "División de Política Habitacional", por la locución "División Técnica de Estudio y Fomento Habitacional".
