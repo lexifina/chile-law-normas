@@ -1,0 +1,1 @@
+Artículo 3.o-El tiempo servido en calidad de Comandante del Cuerpo de Veteranos de Chile es computable para el goce de quinquenios, en conformidad a lo dispuesto en la ley N.o 12.428, de 19 de Enero de 1957."
