@@ -1,0 +1,3 @@
+APRUEBA BASES DE POSTULACION A FONDOS CONCURSABLES 2005 PARA LA ENTREGA DE SUBVENCIONES MUNICIPALES
+Sección 1ª Nº 2.818.- Las Condes, 19 de julio de 2004.- Vistos y teniendo presente: La Política Comunal de subvenciones; lo dispuesto en el artículo 5º letra g) del D.F.L. Nº1/19704 del año 2001 del Ministerio del Interior de fecha 27 de diciembre de 2001, publicado en el Diario Oficial de fecha 3 de mayo de 2002, que fija el Texto Refundido, Coordinado, Sistematizado y Actualizado de la Ley 18.695 Orgánica Constitucional de Municipalidades; lo dispuesto en el decreto alcaldicio sección 1ª Nº3.228 de 7 de diciembre de 2000 y en uso de las facultades que me confiere el decreto alcaldicio sección 1ª Nº3.257 del 15 de diciembre de 2000.
+Decreto:
