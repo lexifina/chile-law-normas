@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia. a doña María Luzvina Mello Vergara, RUT No. 6.746.295-5. domiciliada en Maipú No. 5. Talcahuano, VIII Región.
