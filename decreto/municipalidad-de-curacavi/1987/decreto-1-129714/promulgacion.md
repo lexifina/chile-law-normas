@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República y en lugares visibles de la Comuna, transcríbase a las reparticiones municipales, regístrese y archívese.- Julio E. Sagredo Sagredo, Alcalde, I. Municipalidad de Curacaví.- Ana María Contreras Varela, Secretaria Municipal y de Alcaldía.
