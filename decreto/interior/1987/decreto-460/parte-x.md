@@ -1,0 +1,1 @@
+Déjase sin efecto el artículo único del Decreto Supremo No. 1.490, de 12 de Diciembre de 1980, de Interior, que autorizó, la circulación en días Sábados en la tarde, Domingos y festivos para el vehículo marca Toyota, año 1980, motor 2T4897460 destinado a la I. Municipalidad de Paine.
