@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Jaime Cortés Arcos, con domicilio comercial en calle Irarrázaval No. 3793, Ñuñoa, Santiago, Región Metropolitana.
