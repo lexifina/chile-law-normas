@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese y remítase este decreto con los antecedentes que correspondan a la Contraloría General de la República para su registro y control posterior. Por orden de S.E. el Presidente de la República.- Belisario Velasco Baraona, Ministro del Interior Subrogante.- Germán Molina Valdivieso, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo para su conocimiento saluda a Ud.- Patricia Muñoz Villela, Jefe Depto. Administrativo.
