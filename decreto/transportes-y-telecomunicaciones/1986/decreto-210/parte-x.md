@@ -1,0 +1,1 @@
+Déjase sin efecto, por renuncia voluntaria de su titular, la concesión de radiodifusión sonora en Frecuencia Modulada para la ciudad de Puerto Montt, otorgada a Don Abel Vázquez Azócar, por Decreto Supremo No. 53 de fecha 28 de Julio de 1983, del Ministerio de Transportes y Telecomunicaciones.
