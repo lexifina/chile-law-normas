@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Jesus Rondizzoni, hija del jeneral, servidor de la Independencia, don José Rondizzoni, una pension anual de tres mil pesos ($ 3,000), de que disfrutará con esclusion de toda otra pension fiscal."
