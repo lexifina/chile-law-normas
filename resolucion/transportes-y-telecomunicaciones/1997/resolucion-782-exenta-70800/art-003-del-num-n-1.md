@@ -1,2 +1,1 @@
-Artículo 3º Cobertura
-El producto Ultracom tiene una cobertura nacional.
+Artículo 3º Cobertura El producto Ultracom Operaciones Especiales tiene una cobertura nacional.

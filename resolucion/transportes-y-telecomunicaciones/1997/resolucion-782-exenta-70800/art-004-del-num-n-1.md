@@ -1,5 +1,5 @@
-Artículo 4º Admisión
-La admisión se podrá realizar de las siguientes formas:
-· En agencias autorizadas para realizar este servicio.
-· En unidades de paquetería de la Empresa de Correos de Chile.
-· En domicilio, a clientes institucionales.
+Artículo 4°, Admisión.
+La admisión se realizará en :
+* En unidades de paquetería de la Empresa de Correos de Chile.
+* En el domicilio del cliente.
+* En las Agencias de la Empresa de Correos
