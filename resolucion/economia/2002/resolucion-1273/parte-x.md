@@ -1,0 +1,5 @@
+1.- Modifícase la resolución Nº 735 de 2002, de esta Subsecretaría, en el sentido de reemplazar el numeral 2 bis por el siguiente:
+"2 bis.- Autorízase transitoriamente, por el plazo que en cada caso se indica, la actividad pesquera extractiva de embarcaciones industriales, que utilicen como arte de pesca la red de arrastre, para la especie Langostino colorado (Pleuroncodes monodon) en las zonas de mar comprendidas en el área de reserva para la pesca artesanal de la III Región, que a continuación se indican:
+a) Al oeste de 2 millas marinas, medidas desde las líneas de base normales entre Punta Carrizalillo (26°03'30" S.) e Isla Pan de Azúcar (26°08'53" S.), durante el plazo de 4 meses a contar de la fecha de publicación de la presente resolución.
+b) Al oeste de 2 millas marinas, medidas desde las líneas de base normales entre Punta Las Animas (26°23'25" S.) y Punta Salado (26°30'20" S.), entre la fecha de la publicación de la presente resolución hasta el 31 de agosto de 2002, ambas fechas inclusive.
+2.- Transcríbase copia de esta resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
