@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre los Gobiernos de la República de Chile y de la Federación de Rusia sobre el Comercio y la Cooperación Económica, suscrito el 3 de junio de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
