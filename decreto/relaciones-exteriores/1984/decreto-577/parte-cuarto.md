@@ -1,0 +1,1 @@
+Artículo cuarto.- Verificada la existencia de las circunstancias referidas en el artículo precedente, el Ministerio de Relaciones Exteriores otorgará a los vehículos favorecidos, el respectivo distintivo o placa en la forma que se señala en los artículos siguientes.

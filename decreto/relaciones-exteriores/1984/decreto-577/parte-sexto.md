@@ -1,0 +1,1 @@
+Artículo sexto.- La franquicia establecida en el presente reglamento, caducará automáticamente al momento de enajenarse el vehículo oportunidad en que deberá retirarse el distintivo o placa especial respectiva.
