@@ -1,0 +1,1 @@
+Artículo 14º.- La descarga y entrega de las mercancías en tránsito, transbordo y redestinación, así como las aclaraciones al manifiesto de éstas, se harán de conformidad con lo dispuesto en la Ordenanza de Aduanas.
