@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta la suma de cuatro mil francos o su equivalente en moneda chilena en pagar al maestro relojero de la Escuela de Artes i Oficios don Pablo Lebas, el sueldo correspondiente al presente año.
