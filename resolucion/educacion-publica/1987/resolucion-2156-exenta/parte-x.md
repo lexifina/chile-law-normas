@@ -1,0 +1,4 @@
+Por resolución exenta N° 2.156, de fecha 29 de septiembre de 1987, del Subsecretario de Educación Pública, se aprobó el plan y programas de estudio de la carrera que se indica, a partir del año 1987, al término de la cual se otorgará el título que se señala, para el Centro de Formación Técnica Centro Agrícola S.N.A. de Paine, cuyo funcionamiento fue autorizado por decreto exento de Educación N° 20 de 1987, modificado por decreto exento de Educación N° 178 de 1987, inscrito en el Registro correspondiente bajo el N° 147:
+Area : Servicios
+Carrera : Administración Agrícola.
+Título : Técnico en Administración Agrícola. Para obtener el título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudios y cumplir con las normas de evaluación, promoción y titulación, aprobadas por la citada resolución para el centro mencionado.
