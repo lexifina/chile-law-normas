@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir hasta la cantidad de treinta i cinco mil pesos ($ 35 000) en el reconocimiento de salitreras i guaneras, levantamiento de planos i deslindes, i adquisicion de útiles de dibujo.
