@@ -1,0 +1,14 @@
+DECRETO N° 2.100, DE 9 DE NOVIEMBRE DE 1973 MINISTERIO DE HACIENDA Aprueba el reglamento sobre instrucción del personal del Servicio de Aduanas y sobre la obtención del título de Vista de Aduanas; deroga los decretos 4.309, de 4 de junio de 1956 y 1.903, de 9 de febrero de 1959, de Hacienda
+(Publicado en el "Diario Oficial" N° 28.779, de 16 de febrero de 1974)
+NUM. 2.100.- Santiago, 9 de noviembre de 1973.- Vistos: lo dispuesto en los párrafos N° 1 y N° 2 del Título VI del Libro I del decreto con fuerza de ley 213, de 1953, y sus modificaciones, sobre el ingreso e instrucción del personal del Servicio de Aduanas; lo dispuesto en los artículos 86° y 87° de la ley 16.464, de 22 de abril de 1966, y el acuerdo adoptado por la H. Junta General de Aduanas en sesión N° 2.185, de 27 de julio de 1973.
+Considerando:
+Que es necesaria la racionalización de la Administración Pública;
+Que es condición previa a esta racionalización preparar adecuadamente al personal que debe atender las funciones públicas;
+Que es indispensable la planificación de una instrucción gradual y progresiva del personal del Servicio de Aduanas, lo cual puede obtenerse solamente con una buena organización administrativa y una dirección ágil y ejecutiva;
+Que las medidas que se adopten para esos efectos deberán armonizarse teniendo presente las condiciones y necesidades propias de las diferentes categorías y funciones que desempeñe el personal durante el transcurso de su carrera funcionaria;
+Que el Gobierno ordenó la creación de la Escuela de Ciencias Políticas y Administrativas, por decreto del Ministerio de Educación 6.388, de 12 de agosto de 1954, y, a su vez, la Universidad de Chile dispuso la creación del Instituto de Ciencias Políticas y Administrativas, por decreto 2.178, de 14 de julio de 1954, ambos dependientes de la Facultad de Ciencias Jurídicas y Sociales de la Universidad de Chile;
+Que es necesario coordinar los esfuerzos que realizan los organismos mencionados de la Universidad de Chile y la Superintendencia de Aduanas, y
+Que es preciso reglamentar lo dispuesto en los párrafos 1 y 2 del Título VI del Libro I del decreto con fuerza de ley 213 y sus modificaciones sobre el ingreso e instrucción del personal del Servicio de Aduanas, como asimismo lo establecido en los artículos 86° y 87° de la ley 16.464, la Junta de Gobierno dicta el siguiente
+DECRETO:
+1. Deróganse los decretos del Ministerio de Hacienda 4.309, de 4 de junio de 1956 y 1.903, de 9 de febrero de 1959, publicados en el Diario Oficial de 26 de junio de 1956 y de 11 de marzo de 1959, respectivamente, sus modificaciones y todas las disposiciones generales y particulares que fueren contrarias a las contenidas en el presente Reglamento.
+2. Apruébase el siguiente Reglamento sobre Instrucción del Personal del Servicio de Aduanas y sobre la obtención del título de Vista de Aduanas:
