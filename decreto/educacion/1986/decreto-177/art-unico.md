@@ -1,0 +1,1 @@
+Artículo único: Desaféctase de la calidad de Monumento Histórico las fachadas del edificio denominado "Portal Edwards", ubicado en la Avda. Libertador Bernardo O'Higgins entre las calles Unión Americana y Bascuñán Guerrero, de la ciudad de Santiago, Región Metropolitana. Calidad que le fue otorgada por decreto Supremo de Educación No. 175 de 1978.
