@@ -1,2 +1,0 @@
-1.- Sustitúyese el N° 8 de la Resolución N° 1.018 de 1997 de este Servicio, por el siguiente:
-"8.- Se prohíbe a los viveristas vender patrones susceptibles de ser injertados con especies afectas a este control obligatorio, así como los injertos de estas especies frutales, salvo que el adquirente sea viverista. La guía de despacho o factura correspondiente deberá detallar la cantidad, tipo de material, especie y variedad a la que pertenece. Estos documentos deberán estar a disposición de los inspectores del Servicio cuando sean requeridos".
