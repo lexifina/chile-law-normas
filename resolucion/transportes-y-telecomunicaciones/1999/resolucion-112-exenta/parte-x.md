@@ -142,15 +142,14 @@ Chile, Av. Chacabuco, Av. Independencia,
 Esmeralda, Membrillar, O'Higgins, Av.
 Independencia, Av. Argentina, Av.
 Hermanos Clark, Puente David García.
-5º Fíjanse al interior de la zona urbana de la comuna de Los Andes, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva interurbana o rural que no utilizan terminal o recinto para iniciar y/o finalizar el servicio en la comuna de Los Andes:
+5º Fíjanse al interior de la zona urbana de la comuna de Los Andes, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural que no utilizan terminal o recinto para iniciar y/o finalizar el servicio en la comuna de Los Andes:
 a) Servicios desde y hacia Valparaíso:
 Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Santa Teresa de Los Andes, Esmeralda Poniente, Pedro Aguirre Cerda, San Rafael, Ruta 60 Ch.
 b) Servicios desde y hacia San Felipe:
 Ruta 60 CH, San Rafael, Av. Argentina Poniente, Av. Argentina, Rancagua, Esmeralda, Av. Santa Teresa, Av. Argentina Poniente, San Rafael, Ruta 60 CH.
 c) Servicios desde el sector poniente hacia el sector sur-poniente de la comuna de Los Andes y viceversa.
 Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Santa Teresa de Los Andes, Ruta 57 Ch y viceversa.
-d) Servicios desde y hacia Santiago:
-Ruta 57 Ch, Av. Santa Teresa de Los Andes, Av. Chacabuco, Av. Independencia, Av. Argentina, Av. Santa Teresa de Los Andes, Ruta 57 Ch.
+d) ELIMINADO
 e) Servicios desde y hacia la comuna de Calle Larga:
 Ruta 57 CH, Av. Santa Teresa de los Andes, Av. Argentina, Rancagua, Esmeralda, Av. Santa Teresa de los Andes, Ruta 57 CH.
 f) Servicios desde y hacia el sector de San Vicente:
@@ -160,7 +159,9 @@ Ruta 60 Ch, General Del Canto, Av. Argentina Oriente, Av. Argentina, Membrillar,
 h) Servicios desde y hacia la comuna de San Esteban:
 Puente David García, Av. Hermanos Clark, Av. Argentina, Rancagua, Esmeralda, Santa Rosa, O'Higgins, Av. Independencia, Av. Argentina, Av. Hermanos Clark, Puente David García.
 i) Servicios desde y hacia la comuna de Rinconada: (continúen o no hacia San Felipe)
-Camino Los Villares, Esmeralda Poniente, Balmaceda, Rodríguez, Av. Santa Teresa de los Andes, Av.
-Argentina, Rancagua, Esmeralda, Esmeralda Poniente, Camino Los Villares.
-6º La presente resolución entrará en vigencia transcurridos 60 días de la fecha de su publicación en el Diario Oficial.
-7º Carabineros de Chile e inspectores fiscales y municipales fiscalizarán el fiel cumplimiento de la presente resolución.
+Camino Los Villares, Esmeralda Poniente, Balmaceda, Rodríguez, Av. Santa Teresa de los Andes, Av. Argentina, Rancagua, Esmeralda, Esmeralda Poniente, Camino Los Villares.
+6º Fíjanse al interior de la zona urbana de la comuna de Los Andes, los siguientes trazados que deberán utilizar TRANSPORTES los servicios de locomoción colectiva rural, para ingresar N° 1, c) o salir del recinto ubicado en Av. Argentina Nº131 de Los Andes:
+Acceso: Ruta 60 CH, San Rafael, Av. Argentina, Av. Argentina Oriente, hasta el recinto.
+Salida: Desde el recinto continúa por Av. Argentina Oriente, Av. Argentina, San Rafael, Ruta 60 CH.'',
+7º La presente resolución entrará en vigencia transcurridos 60 días de la fecha de su publicación en el Diario Oficial.
+8º Carabineros de Chile e inspectores fiscales y municipales fiscalizarán el fiel cumplimiento de la presente resolución.
