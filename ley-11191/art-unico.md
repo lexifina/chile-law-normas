@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese en el artículo 21 de la ley N.o 10,509, de fecha 12 de Septiembre de 1952, en los grados 4.o y 5.o de la Superintendencia de Aduanas, los términos "asesores jurídicos (2)" por "oficiales primeros de tribunales aduaneros (2) y "asesor jurídico (1)" por "oficial primero de tribunales aduaneros (1)", respectivamente".
