@@ -1,0 +1,1 @@
+Artículo 2º.- Mientras en la planta de la Universidad de Tarapacá no se contemplen los cargos de Jefe del Departamento o Servicio de Bienestar y de Jefe del Departamento de Finanzas, las menciones que hace el presente Reglamento a ellos, deben entenderse referidas a quienes realicen tales funciones.
