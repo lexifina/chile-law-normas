@@ -1,0 +1,1 @@
+Artículo único.- Elimínase en el artículo 7º del decreto supremo de Educación Nº 721, de 29 de Septiembre de 1977 , la frase final: "previa aprobación del proyecto correspondiente por el señor Subsecretario de Educación", sustituyendo la coma (,) por un punto final (.).
