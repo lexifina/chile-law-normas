@@ -1,0 +1,3 @@
+Artículo 29° transitorio Las viviendas que se adquieran en conformidad con los artículos 25° y 26° transitorios de este reglamento, estarán sujetas a la prohibición de gravar y enajenar durante cinco años contados desde la respectiva resolución de asignación, y, en todo caso, mientras no se haya pagado la totalidad del precio.
+Asimismo, para garantizar el pago de las deudas por los precios y por los saldos de precios a que se refieren tales artículos, se deberá constituir primera hipoteca sobre la vivienda en favor de la Caja.
+El alzamiento y/o cancelación de la referida garantía procederá una vez que el asignatario pague la totalidad del precio y las demás obligaciones contraídas en la correspondiente operación hipotecaria.

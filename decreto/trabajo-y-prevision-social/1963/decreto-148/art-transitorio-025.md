@@ -1,0 +1,7 @@
+Artículo 25° transitorio Facúltase al Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares, por el término de cinco años, para vender las viviendas de la Institución que no hayan sido asignadas o que hubieren sido devueltas o restituidas por sus asignatarios.
+Podrán optar a la compra de las viviendas los imponentes activos o pasivos que resulten individual y definitivamente seleccionados y cumplan con los requisitos establecidos en las letras a), b) y c) del artículo 5° del presente reglamento.
+El Vicepresidente Ejecutivo, en las fechas que estime pertinentes, llamará a concurso para los fines señalados en el inciso primero mediante avisos que se publicarán en la prensa.
+Las solicitudes se seleccionarán por el puntaje que obtengan, aplicando: a) las causales señaladas en los N°s. 1, 2 y 3 de la tabla de prioridades del artículo 14° del presente reglamento, y b) 10 puntos por cada Unidad de Fomento de aporte de dinero al contado.
+Las listas de selección se publicarán en la prensa, indicándose por cada vivienda las cinco solicitudes que obtengan el puntaje más alto ordenadas correlativamente.
+Los interesados podrán reclamar de los defectos que observen en el cómputo de sus puntajes o de toda anomalía que pudiera haberse producido en el proceso de selección correspondiente, conforme al inciso séptimo del artículo 13° del presente reglamento.
+Las deudas por los precios o saldos de precios se servirán en un plazo que no podrá exceder de 20 años.

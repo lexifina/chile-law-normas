@@ -1,0 +1,2 @@
+Artículo 1° Las disposiciones del presente Reglamento General sólo regirán las solicitudes de préstamos hipotecarios que se presenten en las Instituciones a que se refiere el artículo 1° a partir desde la fecha de su vigencia.
+No obstante lo anterior, las Instituciones quedan expresamente facultadas para aplicar las normas que se establecen sobre financiamiento de las operaciones hipotecarias a solicitudes presentadas con anterioridad a su vigencia.

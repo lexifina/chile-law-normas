@@ -1,0 +1,1 @@
+Artículo 7° Para los efectos del cómputo de la antigüedad, derivada de las causales números 1 y 2 del artículo 14° del presente Reglamento, en el caso de imponentes de la Caja de Previsión de Empleados Particulares, sólo se considerará el período comprendido a partir desde el 1° de enero de 1935.
