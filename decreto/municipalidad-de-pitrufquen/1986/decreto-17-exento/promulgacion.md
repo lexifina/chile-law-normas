@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las dependencias municipales y archívese.- Walter Jacobi Baumann, Alcalde (S).- María T. Ríos Rivas, Secretaria Municipal (S).
