@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional, Gobernación Provincial de Bío Bío, transcríbase a los Departamentos Municipales, publíquese en el Diario Oficial de la República y archivese.- María del Carmen Montecinos Soazo, Alcaldesa.- Raquel Salazar Vergara, Secretaria Municipal.
