@@ -1,0 +1,2 @@
+DEVUELVE AL DOMINIO DE LA MUNICIPALIDAD DE CHILLAN LOS TERRENOS QUE SEÑALA
+aprobación al siguiente Proyecto de ley:
