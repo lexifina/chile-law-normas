@@ -1,0 +1,1 @@
+Artículo 3°.- Las actuales pensiones de montepío afectas al descuento establecido por la ley N° 8,895, cesarán de estar gravadas con ese descuento a contar desde la fecha de vigencia de la presente ley.
