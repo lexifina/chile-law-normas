@@ -1,0 +1,1 @@
+3.- Anótese, publíquese en el Diario Oficial, comuníquese al Servicio de Impuestos Internos, Dirección de Asesoría Jurídica y Control, Departamento de Administración y Finanzas, dése la publicidad necesaria y hecho, archívese.- Patricio Andrade Yáñez, Secretario Municipal.- Tolentino Soto España, Alcalde.
