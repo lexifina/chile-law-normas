@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir, en el resto del presente año, hasta la suma de diecinueve mil pesos en atender al servicio de mensura é hijuelación de los terrenos fiscales en la provincia de Llanquihue.
