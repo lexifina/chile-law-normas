@@ -1,0 +1,2 @@
+Artículo 5. Las disposiciones contenidas en el D.F.L. N° 353, de 05 de Abril de 1960, del Ministerio de Hacienda, Ley Orgánica de la Dirección de Aprovisionamiento del Estado, no serán obligatorias para las Instituciones y Servicios dependientes del Ministerio de Defensa Nacional.
+Las Fuerzas Armadas están exentas de la obligación de efectuar las adquisiciones y enajenaciones de bienes por intermedio de la Dirección de Aprovisionamiento del Estado. Sin embargo, las adquisiciones que efectúen por intermedio de ese Servicio no requerirán de la intervención de su Consejo.

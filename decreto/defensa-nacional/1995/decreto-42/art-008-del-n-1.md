@@ -1,0 +1,1 @@
+Artículo 8. En toda Propuesta Pública o Privada se deberá incorporar a las Bases Administrativas Generales de Presentación a la Propuesta y de Especificaciones Técnicas una norma que establezca que la adquisición se perfeccionará una vez que la Institución respectiva extienda la orden de compra al proponente favorecido, suscrita por la autoridad institucional competente.

@@ -1,0 +1,1 @@
+Artículo 26. Las ofertas a Propuestas Públicas deberán presentarse de acuerdo con lo que se establezca en las Bases Administrativas Generales de presentación a la Propuesta y de Especificaciones Técnicas e ir acompañadas de una boleta de garantía de seriedad de la oferta, emitida por un Banco, por un monto mínimo equivalente al tres por ciento del valor de la propuesta.
