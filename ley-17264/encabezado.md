@@ -1,0 +1,3 @@
+ESTABLECE NORMAS SOBRE PREVISION DE EMPLEADOS DE NOTARIAS, CONSERVADORES DE BIENES RAICES Y ARCHIVOS JUDICIALES
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
