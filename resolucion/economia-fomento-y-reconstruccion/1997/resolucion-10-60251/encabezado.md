@@ -1,0 +1,3 @@
+PROPONE AREAS AUTORIZADAS PARA EL EJERCICIO DE LA ACUICULTURA EN CUERPOS DE AGUA CONTINENTALES DE LA PROVINCIA DE TIERRA DEL FUEGO, EN LA XII REGION
+Núm. 10.- Valparaíso, 9 de enero de 1997.- Vistos: Lo dispuesto en el Artículo 67º de la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones; lo informado por el Servicio Nacional de Pesca, la Corporación Nacional Forestal, la Intendencia de la XII Región, por la Capitanía de Puerto de Tierra del Fuego, la Gobernación Provincial de Tierra del Fuego, por las Municipalidades de Porvenir, Primavera, y Timaukel, la Dirección Regional de Turismo XII Región, el Informe Técnico Nº 1126, de fecha 19 de noviembre de 1996, del Departamento de Acuicultura de la Subsecretaría de Pesca.
+R e s u e l v o:
