@@ -1,0 +1,3 @@
+APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS PARA LA EMPRESA DE AGUA POTABLE Y ALCANTARILLADO SERVICOMUNAL S.A.
+Núm. 701.- Santiago, 23 de septiembre de 1996.- Visto: Lo dispuesto en el Decreto con Fuerza de Ley N° 70 de 1988, del Ministerio de Obras Públicas; en el Decreto Supremo N° 453, del 12 de diciembre de 1989 y el Decreto Supremo N° 182 del 31 de marzo de 1995, ambos del Ministerio de Economía, Fomento y Reconstrucción, el Art. N° 10 de la ley N° 10.336, la ley N° 18.902, el estudio tarifario realizado por la Superintendencia de Servicios Sanitarios y estos antecedentes.
+D e c r e t o:
