@@ -1,0 +1,2 @@
+Art. 4º.- Todas las disposiciones del Plan Intercomunal de Valparaíso (PIV), D. S. Nº 30, del 12 de Enero de 1965, y publicado en el Diario Oficial Nº 26.078, del 1º de Marzo de 1965, vigente sólo en la parte sur de la comuna de Puchuncaví, se harán extensivas al resto del territorio comunal, contemplado en la presente Ordenanza y Plano del Uso del Suelo.
+Una vez aprobados el Plano y su Ordenanza, deberá quedar incorporada al texto definitivo del Plan Intercomunal Valparaíso, decreto 30/65, M.O.P.T.
