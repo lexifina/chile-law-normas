@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia de la X Regíon de "Los Lagos", a la Goebernación Provincial de Chiloé, Transcríbase a los departamentos municipales, al Retén de Carabineros de Curaco de Vélez y publíquese en el Diario Oficial de la República de Chile y archívese.- Ramón Sotomayor González, Alcalde.- Mariano Cárdenas Cárdenas, Secretario Municipal.
