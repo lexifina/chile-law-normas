@@ -1,0 +1,3 @@
+Artículo 2° transitorio Para los efectos del artículo anterior, el personal deberá cumplir además las siguientes obligaciones:
+a) Reintegrar el desahucio anteriormente percibido en 180 cuotas mensuales (15 años) iguales, seguidas y vencidas. Estas cuotas se calcularán agregando el 6% del interés técnico según la Tabla respectiva;
+b) Efectuar desde el momento de su reincorporación, imposiciones del 5% de su nuevo sueldo de actividad y demás remuneraciones computables para el nuevo retiro. Obtenida su nueva pensión de retiro, deberá imponer el 5% de ella y de los reajustes posteriores que obtuviere hasta completar la devolución total del nuevo desahucio percibido, sin perjuicio de cancelar las cuotas mensuales a que se refiere la letra a).
