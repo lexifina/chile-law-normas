@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 15 de abril de 2002 a don Juan Alfredo Santander Concha, RUT 5.161.130-6, Planta de Directivos, Director Regional Tesorero grado 6º EU, para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la IV Región-Coquimbo.
