@@ -1,0 +1,1 @@
+Artículo 19: Los gastos con cargo a la subvención deberán realizarse a partir de la fecha de su otorgamiento (decreto alcaldicio aprobatorio) y dentro del año calendario correspondiente, por consiguiente no se aceptarán gastos efectuados antes o después del período indicado.

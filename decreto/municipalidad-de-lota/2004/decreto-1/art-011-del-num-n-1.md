@@ -1,0 +1,1 @@
+Artículo 11: Las subvenciones aprobadas se otorgarán a partir del mes de enero del año siguiente, de acuerdo a disponibilidad financiera y presupuestaria que acreditará mediante el certificado respectivo la Dirección de Administración y Finanzas.
