@@ -1,0 +1,1 @@
+Artículo único: Compleméntase el Decreto Supremo N° 589, de 1995, del Ministerio de Relaciones Exteriores, en el sentido de que la publicación del Convenio se hará en la forma establecida en la ley N° 18.158.
