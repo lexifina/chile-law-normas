@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio Internacional para la Represión de los Atentados Terroristas Cometidos con Bombas, adoptado el 15 de diciembre de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
