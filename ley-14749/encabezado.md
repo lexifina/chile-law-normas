@@ -1,0 +1,4 @@
+LEY NUM. 14,749
+CONCEDE PENSION, POR GRACIA, A DOÑA RAQUEL DEL POZO ORELLA VIUDA DE VERGARA Y A DOÑA ANA MARIA CRUZ VERGARA VIUDA DE VERGARA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
