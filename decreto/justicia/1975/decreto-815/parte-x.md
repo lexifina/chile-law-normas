@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Junta Coordinadora Nacional de Cuerpos de Bomberos", con domicilio en la ciudad de Santiago, del departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que da testimonio la escritura pública de fecha 19 de Mayo de 1975, otorgada ante el notario de Santiago don Luis Azócar Alvarez.
