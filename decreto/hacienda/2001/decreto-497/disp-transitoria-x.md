@@ -1,0 +1,1 @@
+Artículo transitorio.- La Asociación de Funcionarios deberá designar al representante titular y suplente de los afiliados en la Directiva dentro del plazo de 60 días contado desde la fecha de publicación del presente decreto y asumirán a contar del 1º del mes siguiente a aquél en que se efectúe la designación.
