@@ -1,0 +1,1 @@
+Artículo cuarto. El presente decreto con fuerza de ley regirá, a contar del 1º de enero de 2005 o del primer día del mes siguiente a la de su publicación en el Diario Oficial, si esta fecha es posterior.
