@@ -1,0 +1,3 @@
+1.- Créase a partir del 01 de Abril de 1988 en la Comuna de Vichuquén, localidad de Llico de Mataquito, una Junta Inscriptora que tendrá territorio jurisdiccional el que se establece en el número segundo.
+2.- En mérito a lo resuelto, en la Comuna de Vichuquén funcionarán dos Juntas Inscriptoras con las jurisdicciones que se indican:
+Una en Vichuquén con jurisdicción en todo el territorio comunal excepto sobre el sector correspondiente a la Junta de Llico de Mataquito; y una en Llico de Mataquito con jurisdicción sobre el sector de la comuna correspondiente a la Circunscripción Civil del mismo nombre.
