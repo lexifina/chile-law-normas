@@ -1,5 +1,0 @@
-ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA A EMPRESA ELECTRICA PEHUENCHE S.A. - FILIAL CORFO
-Núm. 155.- Santiago, 3 de Junio de 1987.- Visto: Artículo 3° del DL 799 de 1974, modificado por el DFL No.
-12-2.345 de 1979 del Ministerio del Interior; Decreto de Economía No. 380 de 1986; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; lo solicitado por la Corporación de Fomento de la Producción, en su Oficio Ord. 03345 de 11 de Mayo del año en curso.
-Considerando: Que, la Empresa Eléctrica Pehuenche ha solicitado se exima de la obligación de usar disco distintivo el vehículo Station ST. 8 Peugeot 1986 Patente Unica EP-8531-4 autorizado para circular mediante decreto de Economía No. 380 de 1986 y además, se asigne para uso del Gerente Construcción de esa Empresa; y ha solicitado autorización para que el Auto Toyota Corolla 1985, Patente Unica CA-2095-5, asignado al Jefe de Seguridad, pueda circular los días Sábados, Domingos y Festivos, exento de la obligación de usar disco, por la naturaleza de las funciones que realiza.
-Decreto:
