@@ -1,0 +1,1 @@
+Artículo 2°. El monto de los derechos a cobrar en el primer semestre de 1996, se determinará en base a la contabilidad de costos o simple planilla de ingresos y egresos, control de costos real de período 1° de noviembre de 1994 al 31 de octubre de 1995, el que se deberá informar al Alcalde y al Concejo para su aprobación, antes del 30 de Noviembre de 1995.
