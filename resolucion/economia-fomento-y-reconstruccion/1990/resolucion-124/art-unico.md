@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la resolución de esta Subsecretaría No. 304, de 1979, excluyéndose de su artículo 1° las normas técnicas NCh 1545.of 79 Legumbres Terminología, NCh 521.of79 Legumbres-Lentejas-Requisitos y NCh 538.of 79 Legumbres-Frejoles-Requisitos.
