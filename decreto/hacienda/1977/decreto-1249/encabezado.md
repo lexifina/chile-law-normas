@@ -1,0 +1,4 @@
+FIJA NORMAS Y MODALIDADES DE OPERACION RESPECTO DE LOS FONDOS QUE LOS SERVICIOS DEL SECTOR PUBLICO PONEN A DISPOSICION DE DAE, MOP Y EMPRESAS DE TRANSPORTES DEL ESTADO
+Santiago, 16 de Diciembre de 1977.- Hoy se decretó lo que sigue:
+Núm. 1.249.- Visto: lo dispuesto en el artículo 5º del decreto ley Nº 1.819, de 1977,
+Decreto:
