@@ -1,0 +1,1 @@
+Art. 10° La unidad de cobro para el almacenamiento de carga general y el almacenamiento para mercancías o cosas catalogadas como de retiro inmediato o peligrosas será la tonelada. En cambio la unidad de cobro para el almacenamiento de mercancías o cosas a granel será el metro cuadrado.

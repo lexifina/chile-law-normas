@@ -1,0 +1,1 @@
+Art. 17° Las tarifas correspondientes a los servicios portuarios, podrán ser pagadas en dólares de los Estados Unidos de Norteamérica o en su equivalente en moneda nacional, de acuerdo al factor de conversión que fija el Banco Central de Chile o el Organismo que cumpla tal función, vigente en el momento de su facturación.
