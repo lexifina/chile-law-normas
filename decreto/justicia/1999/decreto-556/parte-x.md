@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Centro de Educación y Promoción de Acción Solidaria Cepas'', la cual podrá usar también el nombre de ''Fundación Cepas'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de septiembre de 1997 y 31 de agosto de 1998, ambas otorgadas ante el Notario Público de Concepción don Jorge Condeza Vaccaro.
