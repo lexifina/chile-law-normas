@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado
+1.- Excepciónase a don Luis José Forno Bissi, del régimen normativo establecido en la resolución No. Ex-328, de fecha 04.03.77, que dispone el cambio de sujeto del I.V.A., en las operaciones que la misma señala.
+2.- La vigencia de estas autorización es a contar del día primero del mes siguiente al de su publicación en el Diario Oficial y se mantendrá mientras el interesado dé cabal cumplimiento a las obligaciones señaladas en el No. 2.3. de la resolución No. 230, de 1986.- El incumplimiento de estas obligaciones producirá la caducidad de esta excepción y la aplicación de las sanciones que fuesen procedentes.
