@@ -1,0 +1,1 @@
+Artículo primero.- Acéptase, a contar de esta fecha, la renuncia presentada por el Brigadier General de Ejército, don Humberto Leiva Gutiérrez (RUN. 3.949.615-1), como Director de la Central Nacional de Informaciones (C.N.I.).
