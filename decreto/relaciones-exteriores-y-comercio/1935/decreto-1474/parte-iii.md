@@ -1,0 +1,1 @@
+Art. III. Los abonos naturales que se produzcan en el Perú podrán importarse a Chile libres de todo impuesto y su comercio gozará allí de amplia libertad. En las mismas condiciones se realizará en el Perú la importación y comercio de los abonos naturales que se produzcan en Chile.

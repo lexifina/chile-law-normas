@@ -1,0 +1,1 @@
+Art. XVII. La exportación con destino al territorio de una de las partes de productos de la otra, no estará sujeta en el país de origen a derechos diferentes de los que se apliquen a los mismos productos cuando son exportados a cualquiera otro país.

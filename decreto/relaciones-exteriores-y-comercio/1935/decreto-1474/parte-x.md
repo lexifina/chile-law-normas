@@ -1,0 +1,1 @@
+Art. X. Las frutas y hortalizas frescas y secas, el afrecho, el ají y la semilla de alfalfa, originario de cualquiera de los países, que se introduzca en el otro, serán admitidos libres de todo derecho fiscal de importación. Gozará del mismo beneficio el trigo producido en Chile que se importe al Perú, hasta el cincuenta por ciento (50%) de la cuota determinada en el artículo II.

@@ -1,0 +1,1 @@
+Art. XXIII. La Comisión Mixta que se crea por los artículos anteriores deberá presentar a los Gobiernos de Chile y del Perú, seis meses antes de la expiración del plazo señalado para la vigencia de este Tratado, el proyecto del que deba substituirlo;

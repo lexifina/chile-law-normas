@@ -1,0 +1,1 @@
+Art. IX. Los cueros enteros de becerro al pelo secos o salados, sin curtir, con un peso mínimo de seis kilos, originarios de Chile, serán admitidos en el Perú con una rebaja del cincuenta por ciento (50%) sobre todos los derechos fiscales de importación y adicionales de los mismos.

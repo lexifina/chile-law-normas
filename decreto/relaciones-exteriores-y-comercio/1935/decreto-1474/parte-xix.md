@@ -1,0 +1,1 @@
+Art. XIX. En armonía con lo establecido en el artículo primero de este Tratado, se declara el propósito de ambos Gobiernos de fomentar el desarrollo de sus empresas navieras y de preferir los buques de uno u otro país, siempre que, por insuficiencia de la marina mercante nacional, se estimare necesario admitir naves extranjeras en el cabotaje de su respectivo litoral.
