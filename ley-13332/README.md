@@ -1,0 +1,6 @@
+# Ley 13.332: MODIFICA EL ARTICULO 1° Y LAS LETRAS A), C) Y F) DEL ARTICULO 5° DE LA LEY 12.420, DE 25 DE ENERO DE 1957, QUE AUTORIZO A LA MUNICIPALIDAD DE PURRANQUE PARA CONTRATAR PRESTAMOS PARA ATENDER A DIVERSAS OBRAS DE ADELANTO LOCAL DESAFECTA DE SU CALIDAD DE BIEN NACIONAL DE USO PUBLICO LA PARTE DE TERRENO QUE INDICA, DE LA PLAZA PUBLICA DE PURRANQUE Y AUTORIZA SU TRANSFERENCIA GRATUITA LA MUNICIPALIDAD CITADA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27423&idVersion=1959-07-06>
+- Date: 1959-07-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de julio de 1959 (1959-07-06); publicada en el Diario Oficial el 6 de julio de 1959, promulgada el 16 de junio de 1959)
+- Text layer: html
+- Units: 2
