@@ -1,0 +1,3 @@
+Artículo Unico.- Reemplázase el inciso primero del número 1° de la Resolución N° 1129/81, de la Subsecretaría de Transportes y Telecomunicaciones, por el siguiente:
+"En los buses, autobuses y taxibuses se podrá instalar un letrero exterior de publicidad, adherido o pintado en cada uno de los costados de su carrocería, ubicado entre la parte inferior de las ventanas, 0,05 m. bajo la franja en que va anunciado el nombre de la línea y el borde inferior de la carrocería".
+Anótese, tómese razón y publíquese.- Caupolicán Boisset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
