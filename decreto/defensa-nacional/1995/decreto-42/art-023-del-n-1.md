@@ -1,0 +1,1 @@
+Artículo 23. Para cada Propuesta Pública deberán elaborarse las Bases Administrativas Generales de Presentación a la Propuesta y de Especificaciones Técnicas, las que serán obligatorias para los oferentes.

@@ -1,0 +1,1 @@
+Artículo 18. La devolución de la garantías se efectuará sólo en aquellos casos en que el proveedor o vendedor haya dado cumplimiento total y sin observaciones a la entrega de lo adquirido, o cuando las partes pacten resciliar la adquisición que se ha garantizado.

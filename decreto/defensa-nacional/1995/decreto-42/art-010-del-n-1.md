@@ -1,0 +1,1 @@
+Artículo 10. Una vez seleccionado el proveedor, por cualesquiera de los tres procedimientos aquí establecidos, se emitirá la orden de compra, cuyo monto se registrará en las cuentas correspondientes en la contabilidad institucional. De igual modo se hará respecto de las instancias de devengamiento y pago de las adquisiciones concretadas.
