@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo Tecnológico, Asistencia Técnica y Capacitación Universitaria", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 04 de abril de 1990 y 23 de abril de 1991, otorgadas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
