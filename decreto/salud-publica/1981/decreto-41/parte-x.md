@@ -1,0 +1,2 @@
+Modifícase el decreto supremo Nº 281, de 30 de Julio de 1980, del Ministerio de Salud, que aprobó el Reglamento Orgánico de los Servicios de Salud, en el sentido de agregar a continuación de su artículo 214, sustituyendo el punto final, por punto y coma (;), las siguientes disposiciones:
+"p) En general, cumplir las demás funciones de carácter médico administrativo que otras normas legales o reglamentarias asignen al Servicio de Salud o que delege su Director".
