@@ -1,0 +1,1 @@
+Aplíquese a contar del 15 de Junio de 1990 el Décimocuarto Protocolo Adicional del Acuerdo Regional de Apertura de Mercados (Acuerdo Regional No. 2), suscrito en el ámbito de la ALADI entre las Repúblicas de Chile y Ecuador. Copia de las Actas Autenticadas se encuentran depositadas en la Dirección Económica de Asuntos Bilaterales del Ministerio de Relaciones Exteriores.
