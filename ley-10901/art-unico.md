@@ -1,0 +1,2 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Raúl Villagrán Cabrera, los 5 años y 9 meses servidos como ayudante de gabinetes en el Liceo de Hombres de Concepción y los 4 años y 11 meses servidos como Defensor Público del departamento de Lebu.
+El mayor gasto que importa esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
