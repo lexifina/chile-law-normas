@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase el presente decreto a los De partamentes Municipales respectivos, cúmplase y hecho, archívese.- Luis Navarrete Carvacho, Alcalde, I. Municipalidad de Nuñoa.- Pedro Sabat Pietracaprina, Secretario Municipal.
