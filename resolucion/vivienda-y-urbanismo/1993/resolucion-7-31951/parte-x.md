@@ -1,0 +1,4 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Lota, aprobado por D.S. N° 111 (V. y U.) de 29.07.83., modificado por Resolución N°03 de 31.01.90 de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío y publicadas en los Diarios Oficiales de fecha 01.09.83 y 06.03.90, respectivamente, en el sentido de crear un Sector S-3 y un Sector S-2, de conformidad a lo graficado en el Plano MPR-22, denominado "Modificación Plan Regulador Comunal de Lota, Sector Playa-Población La Playa", confeccionado a escala 1:5.000 por la Dirección de Obras Municipales de Lota, documento que por la presente Resolución se aprueba.
+2.- Archívese el Plano MPR-22 denominado "Modificación Plan Regulador Comunal de Lota, Sector Playa-
+Población La Playa", en el Conservador de Bienes Raíces respectivo.
+3.- Publíquese la presente Resolución en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la comuna.
