@@ -1,0 +1,1 @@
+1.- Establécese en cuarto orden de subrogancia en el cargo de Subsecretario de Salud, al Dr. Rodrigo Soto Rojas, RUN 6.343.034-K, Jefe Departamento Atención Primaria, grado 3º titular, a contar del 1 de enero de 2004.
