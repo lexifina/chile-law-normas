@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón y publíquese.- Hernán Felipe Errázuriz, Ministro de Relaciones Exteriores. Lo que transcribo a US. para su conocimiento.- Carlos Derpsch Bartsch, Embajador, Director General Administrativo.
