@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cien mil cuatrocientos veinte pesos, ochenta centavos ($ 100,420.80) en cancelar los gastos ocasionados con motivo de la concentracion de carabineros efectuada en este capital en los meses de Febrero a Junio del presente año.
