@@ -1,0 +1,1 @@
+1°.- Déjanse sin efecto las solicitudes de inscripción para postular al décimo llamado del Sistema Nacional de Subsidio Habitacional para la Atención del Sector Rural, presentadas por las personas incluidas en la nómina de postulantes rechazados por las causales que en cada caso se señalan en la misma nómina, la que se entenderá formar parte integrante de la presente resolución.
