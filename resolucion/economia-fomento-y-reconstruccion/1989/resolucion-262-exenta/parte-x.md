@@ -1,0 +1,1 @@
+Concédese un nuevo plazo, a contar del 01 de Enero de 1990 y hasta el 31 de Marzo de 1990, para que la comisión liquidadora, integrada por los señores José Varo Recabarren, Rigoberto Plaza Oyanedel y la señora Brenda Lorena Lillo Guerra, cumpla su cometido en conformidad a las atribuciones y derechos señalados en la resolución ministerial No. 70, de 1986, ya citada.
