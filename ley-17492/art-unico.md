@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, el grado de General de Brigada Aérea, de Línea, de Armas, del Aire, de la Fuerza Aérea de Chile, al Comandante de Grupo (R) don Roberto Herrera Ramírez, sin perjuicio de los beneficios especiales que se le hayan concedido por leyes anteriores".
