@@ -1,0 +1,8 @@
+REGLAMENTA EJECUCION PRESUPUESTARIA DEL PROGRAMA EXPLORA/CONICYT
+Núm. 231.- Santiago, 23 de julio de 2001.- Vistos: Lo dispuesto en el artículo 35 de la Constitución Política de la República de Chile; artículo 21 de la ley Nº 19.702; artículo 70 del DL Nº 1.263; DS Nº 491 (Educación) de 1971; DL Nº 668 de 1974, y
+Considerando:
+i. La ley Nº 19.702, ítem 09-08-01-025-033-163, glosa 09, que fija el marco de referencia de los recursos correspondientes a la asignación 163 ''Programa Explora'', disponiendo que podrá ejecutarse todo tipo de gastos, en la forma que establezca el reglamento;
+ii. Los objetivos globales que persigue el Programa Explora, entre los cuales cabe destacar: i) promover el interés en los temas científicos y tecnológicos a nivel de público general; ii) aumentar la comprensión y valoración social de los avances científicos y tecnológicos como elementos fundamentales para el mejoramiento de la calidad de vida; iii) promover el conocimiento de la ciencia y tecnología en niños y jóvenes; iv) dar a conocer modelos y crear espacios que incentiven y canalicen las vocaciones científicas y tecnológicas en niños y jóvenes, y v) promover el uso de un pensamiento crítico y de aplicación tecnológica por parte de la sociedad;
+iii. La creación de la asignación ''Programa Explora'' en el presupuesto de Conicyt, lo cual implica establecer un mecanismo de asignación de recursos objetivo, imparcial y de aplicación general, y
+iv. La obligatoriedad de dictar un reglamento de ejecución presupuestaria en la materia por mandato de la Ley de Presupuestos del Sector Público,
+D e c r e t o:
