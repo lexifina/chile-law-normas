@@ -1,0 +1,3 @@
+DENOMINA MANUEL ANTONIO MATTA LA LOCALIDAD DE SAN FERNANDO, DEL DEPARTAMENTO DE COPIAPO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
