@@ -1,0 +1,1 @@
+4.o AÑO HUMANIDADES LICEO DE NIÑAS DE LOS ANGELES Núm. 329.- Santiago, 29 de Julio de 1932.- Teniendo presente que por un error se consulta en 07|03|04á) un cuarto Año de Humanidades para el Liceo de Niñas de Angol, y que el funcionamiento de ese curso no es necesario en dicho colegio, se dicta el siguiente, Decreto-ley:
