@@ -89,7 +89,8 @@ Sistemas de comunicaciones para coordinar inspecciones y mediciones dentro de ed
 3.5 Organización Funcional del Equipo de Trabajo:
 En la postulación se deberá presentar la organización formal que tendrá el equipo de trabajo del inspector, en la que deberán detallarse como mínimo los aspectos relacionados con administración general (gerencia, secretaría, contabilidad, etc.) y otras funciones operativas y de apoyo (contacto con clientes, atención de reclamos, niveles de supervisión, inspecciones, mediciones, etc.).
 Lo anterior se deberá presentar en un organigrama que contenga los cargos o responsabilidades y los nombres de las personas asociadas.
-3.6 Procedimientos de Programación y Organización de la Inspección Periódica de Instalaciones de Gas:
+3.6 Procedimientos de Programación y Organización de
+la Inspección Periódica de Instalaciones de Gas:
 El correcto desarrollo de la inspección depende en gran medida de una adecuada organización previa del trabajo y coordinación con la comunidad; por lo mismo, el postulante deberá presentar un procedimiento que permita enfrentar lo anterior, el que deberá contemplar aspectos tales como: comunicación con la comunidad; aspectos contractuales con los usuarios, que establezcan claramente las condiciones económicas involucradas si la instalación es aceptada, rechazada o pendiente de certificación; etc.
 3.7 Sello Característico (Verde, Amarillo y Rojo):
 Poseer sellos, de forma circular, con un radio de 5 cm. para las instalaciones interiores y un radio 10 cm. para el conjunto de las instalaciones tanto colectivas como interiores (edificios, condominios, cités, etc., que sean alimentados por una red), que contengan:
@@ -117,7 +118,8 @@ La Superintendencia pondrá a disposición del público en general un registro d
 La primera autorización otorgada por la Superintendencia a un Inspector quedará en calidad de condicional durante un período de seis meses, período durante el cual se evaluará el desempeño de los Inspectores y de su equipo de acuerdo con los procedimientos que defina la Superintendencia.
 Los resultados de dicha evaluación podrán significar la suspensión definitiva o transitoria del Inspector, la exigencia de modificaciones o adaptaciones para seguir operando, confirmación de la autorización, u otra disposición de la Superintendencia.
 En el caso que se constaten deficiencias en las competencias y condiciones del Inspector, la Superintendencia podrá ordenar que se adopten medidas y que se inicien acciones para asegurar que los trabajos desarrollados por el Inspector y su equipo han sido correctamente ejecutados. Entre las medidas se contemplan nuevas inspecciones, totales o parciales, inspecciones independientes u otras, cuyo costo será de cargo del Inspector.
-3.11 Incompatibilidad de la Actividad de Inspección y la de Reparación:
+3.11 Incompatibilidad de la Actividad de
+Inspección y la de Reparación:
 Los Inspectores acreditados para efectuar la inspección periódica a que se refiere la presente resolución exenta, no podrán ejecutar ni declarar instalaciones de gas. Además, no podrán efectuar reparaciones y/o mantenciones de instalaciones, tener participación o relación con sociedades o instituciones que las hagan, ni efectuar la inspección periódica de instalaciones en las cuales ellos hayan tenido participación, en trabajos de construcción, mantención o reparación.
 Por lo tanto, al momento de recibir la credencial de Inspector, deberá entregar a la Superintendencia su licencia de instalador. Sin embargo, podrá volver a desempeñarse como instalador una vez que haya renunciado a su condición de inspector para lo cual deberá entregar la licencia respectiva. En ningún caso se podrá ser instalador de una instalación inspeccionada por el mismo y viceversa.
 3.12 Cambio de Operadores:
@@ -128,21 +130,21 @@ La comunicación deberá ser hecha por el Inspector según el formulario present
 3.13 Duración y Renovación de la Autorización:
 La condición de Inspector deberá ser renovada cada dos años, para lo cual éste deberá someterse a un proceso de evaluación y, si corresponde, de capacitación. Estas exigencias recaen tanto en el Inspector como en su equipo.
 La Superintendencia definirá estos procedimientos y, si fuese necesario, podrá definir períodos extraordinarios de evaluación y capacitación.
-3.14 Obligación de la Presencia del Inspector durante la Inspección:
+3.14 Obligación de la Presencia del
+Inspector durante la Inspección:
 Dado que el Inspector firma el certificado de inspección, debe estar presente en todo momento durante el desarrollo de los trabajos de inspección. En ningún caso se podrán realizar trabajos de certificación, en las que éste participe en forma simultánea en más de una instalación.
 Antes de realizar una inspección, deberá comunicarse por escrito a la SEC de acuerdo con el formulario ''Programa de Inspección'' definida en los anexos.
 4.- Procedimiento de Inspección
 Se reitera que, al aplicar el procedimiento de inspección periódica, deberá tenerse en consideración que una de las principales variables para el cumplimiento del objetivo de la inspección, radica en la adecuada coordinación entre los Inspectores y los usuarios (administración, junta de vigilancia, comité de administración, residentes, etc).
 Por lo anterior, previo al proceso de inspección, deberá informárseles claramente las condiciones de la inspección, los posibles resultados de ella, los aspectos económicos involucrados y las acciones o trabajos que deberán desarrollarse, dependiendo si la instalación es aprobada, rechazada o queda pendiente su certificación.
 La inspección de las instalaciones comprenderá las etapas siguientes:
-4.1 Estudio de Antecedentes y Verificación del Proyecto:
+4.1 Estudio de Antecedentes y Verificación del
+Proyecto:
 a) Estudio de Antecedentes:
 En términos generales, la inspección se inicia con la recopilación de los antecedentes de la instalación a inspeccionar.
 Será responsabilidad del Inspector solicitar a los propietarios del inmueble o a la Junta de Vigilancia o Administración, según corresponda, el proyecto de la instalación de gas y del sistema de evacuación de gases producto de la combustión. Esta solicitud debe efectuarla por escrito, con el fin de registrar la totalidad de la documentación relacionada con el proceso de inspección.
 Será responsabilidad de los usuarios entregar a los inspectores todos los antecedentes relacionados con la instalación.
-b) Generación de Antecedentes de Reemplazo:
-En aquellos casos en los cuales el propietario no tenga los antecedentes solicitados, será responsabilidad del Inspector generar la documentación de reemplazo que permita planificar la inspección. Copia de esta documentación deberá entregarse a la Administración y Junta de Vigilancia o al propietario según corresponda.
-Para los efectos de generar la documentación de reemplazo, el Inspector podrá solicitar los antecedentes de la instalación en las oficinas de la Superintendencia. Si el proyecto no se encontrara en estos registros, se podrá recurrir a la inmobiliaria, la empresa constructora, la municipalidad o la empresa distribuidora de gas que entrega suministro a la instalación.
+b) Generación de Antecedentes de Reemplazo: En aquellos casos en los cuales el propietario no tenga los antecedentes solicitados, será responsabilidad del Inspector generar la documentación de reemplazo que permita planificar la inspección. Copia de esta documentación deberá entregarse a la Administración y Junta de Vigilancia o al propietario según corresponda. Para los efectos de generar la documentación de reemplazo, el Inspector podrá solicitar los antecedentes de la instalación en las oficinas de la Superintendencia. Si el proyecto no se encontrara en estos registros, se podrá recurrir a la inmobiliaria, la empresa constructora, la municipalidad o la empresa distribuidora de gas que entrega suministro a la instalación.
 Si no fuera posible encontrar antecedentes del proyecto, el Inspector deberá efectuar un levantamiento de la instalación, cuidando de seguir los siguientes pasos:
 1) Obtener o dibujar los planos de todas las plantas de la edificación. Para estos efectos se recomienda el uso de planos de arquitectura o la confección de un plano simplificado que contenga la información mínima para poder efectuar la inspección.
 2) Realizar una visita ocular a todas las dependencias existentes, indicando en el plano los arranques para artefactos de gas que observe.
@@ -174,75 +176,25 @@ La verificación se realiza mediante inspección visual directa y conductoscopí
 En términos generales, la conductoscopía se realiza mediante la introducción de una sonda de televisión, conectada a un videograbador, por el extremo de salida de los gases, por el sombrerete o a través de una tapa de registro del conducto que se inspecciona, registro que deberá encontrarse en el extremo del conducto. Si es necesario, puede removerse el sombrerete, cuidando de reinstalarlo según las condiciones originales utilizando los medios de fijación correspondientes.
 La cinta de video que registra la conductoscopía deberá ser en formato VHS para reproducción según sistema NTSC, deberá llevar registrada la fecha de inspección y la identificación de la instalación inspeccionada. Una copia de la cinta deberá conservarse en archivo del usuario, para consulta pública (SEC, residente, inspectores municipales, empresa distribuidora y personal autorizado en la reparación y/o mantención de dichas instalaciones), y otra copia deberá conservarla el Inspector. Estas copias deberán estar disponibles hasta la realización de una nueva conductoscopía.
 4.2.1.1 Observación Visual Directa:
-Se entiende por observación visual directa a aquella
-que no requiere de ningún tipo de equipamiento para
-su realización.
+Se entiende por observación visual directa a aquella que no requiere de ningún tipo de equipamiento para su realización.
 a) Verificación de Sombrerete:
-En la revisión del sombrerete el Inspector deberá
-verificar que aquél cumpla con las especificaciones
-establecidas en el artículo 45° del Decreto de
-Economía Nº 222/95, ''Reglamento de Instalaciones
-Interiores de Gas''.
+En la revisión del sombrerete el Inspector deberá verificar que aquél cumpla con las especificaciones establecidas en el artículo 45° del Decreto de Economía Nº 222/95, ''Reglamento de Instalaciones Interiores de Gas''.
+La inspección del sombrerete debe considerar que esté bien ubicado, bien afianzado, no presente oxidación o daños, no presente sus áreas de evacuación de los gases de la combustión con obstrucciones y que esté perfectamente sellado al conducto de evacuación de los gases.
+En términos generales, se definirá que la instalación queda con observaciones (sello amarillo) si el sombrerete no cumple las disposiciones vigentes, pero no se detectan problemas de tiro. La instalación se rechaza (sello rojo) si el sombrerete no cumple con las disposiciones vigentes y se detectan anomalías en la medición del tiro.
 4.2.1.2 Observación Mediante Conductoscopía:
 a) Estado del Conducto:
-Esta observación se realiza mediante conductoscopía,
-método que consiste en ingresar al interior del
-conducto con una cámara de video, filmando todo el
-recorrido.
-El equipo usado para la observación permite detectar
-fisuras, roturas, obstrucciones, estrangulamientos y
-discontinuidades. Por otro lado, la sola posibilidad
-de realización de esta prueba permite determinar si
-el conducto colectivo de evacuación cumple con los
-requisitos de verticalidad.
-Especial cuidado se debe tener en observar aquellos
-puntos donde hay contacto con materiales diferentes
-a los del conducto, buscando minuciosamente el sello
-de uniones entre tramos del conducto, zonas de
-ingreso de conductos secundarios y posibles
-discontinuidades en su trayectoria.
-La detección de fisuras, roturas, obstrucciones,
-discontinuidades o estrangulamientos que dejen una
-sección por debajo de la establecida en las
-disposiciones vigentes, será motivo de rechazo
-(sello rojo) al existir problemas de tiro, y quedará
-en calidad de ''pendiente con observaciones'' (sello
-amarillo), si no hubiera problemas de tiro. (Los
-resultados de esta prueba deben ser considerados
-para los efectos de su aceptación o rechazo, en
-directa relación con la prueba de CO (Ver 4.3.4.))
+Esta observación se realiza mediante conductoscopía, método que consiste en ingresar al interior del conducto con una cámara de video, filmando todo el recorrido.
+El equipo usado para la observación permite detectar fisuras, roturas, obstrucciones, estrangulamientos y discontinuidades. Por otro lado, la sola posibilidad de realización de esta prueba permite determinar si el conducto colectivo de evacuación cumple con los requisitos de verticalidad.
+Especial cuidado se debe tener en observar aquellos puntos donde hay contacto con materiales diferentes a los del conducto, buscando minuciosamente el sello de uniones entre tramos del conducto, zonas de ingreso de conductos secundarios y posibles discontinuidades en su trayectoria.
+La detección de fisuras, roturas, obstrucciones, discontinuidades o estrangulamientos que dejen una sección por debajo de la establecida en las disposiciones vigentes, será motivo de rechazo (sello rojo) al existir problemas de tiro, y quedará en calidad de ''pendiente con observaciones'' (sello amarillo), si no hubiera problemas de tiro. (Los resultados de esta prueba deben ser considerados para los efectos de su aceptación o rechazo, en directa relación con la prueba de CO (Ver 4.3.4.))
 b) Verificación de Obstrucciones:
-La conductoscopía permite verificar la existencia de
-obstrucciones en el conducto.
-Al detectar obstrucciones, el Inspector deberá
-informarlas, de manera que los usuarios las hagan
-retirar.
-Se entenderá por obstrucción cualquier elemento, de
-cualquier material, que dificulte o impida la
-evacuación de gases.
-A la comunidad, se le otorgará un plazo de 15 días
-para retirar las obstrucciones detectadas, a través
-de los servicios de un instalador autorizado por la
-SEC. Transcurrido dicho plazo, se verificará si
-éstas han sido retiradas y se repetirá la prueba; en
-caso de no haberse retirado, se dejará la
-certificación en carácter de ''pendiente'' (sello
-amarillo), informando de esta situación a
-Superintendencia, a la Distribuidora y a los
-usuarios.
-c) Verificación de los Materiales del Conducto
-Colectivo:
-Se deberá comprobar en terreno el material con el
-cual está fabricado el conducto colectivo de
-evacuación de gases producto de la combustión, el
-que deberá cumplir con las exigencias reglamentarias
-y normas respectivas.
-Como criterio de aceptación se deberá verificar que
-el conducto colectivo esté construido de material no
-quebradizo y resistente al fuego, según la clase que
-corresponda, como asimismo que tenga una superficie
-de baja rugosidad y no tenga estrangulaciones a lo
-largo de su trayectoria.
+La conductoscopía permite verificar la existencia de obstrucciones en el conducto.
+Al detectar obstrucciones, el Inspector deberá informarlas, de manera que los usuarios las hagan retirar.
+Se entenderá por obstrucción cualquier elemento, de cualquier material, que dificulte o impida la evacuación de gases.
+A la comunidad, se le otorgará un plazo de 15 días para retirar las obstrucciones detectadas, a través de los servicios de un instalador autorizado por la SEC. Transcurrido dicho plazo, se verificará si éstas han sido retiradas y se repetirá la prueba; en caso de no haberse retirado, se dejará la certificación en carácter de ''pendiente'' (sello amarillo), informando de esta situación a la Superintendencia, a la Distribuidora y a los usuarios.
+c) Verificación de los Materiales del Conducto Colectivo:
+Se deberá comprobar en terreno el material con el cual está fabricado el conducto colectivo de evacuación de gases producto de la combustión, el que deberá cumplir con las exigencias reglamentarias y normas respectivas.
+Como criterio de aceptación se deberá verificar que el conducto colectivo esté construido de material no quebradizo y resistente al fuego, según la clase que corresponda, como asimismo que tenga una superficie de baja rugosidad y no tenga estrangulaciones a lo largo de su trayectoria.
 4.2.2 Inspección Dimensional:
 La inspección dimensional debe ser efectuada con instrumentos adecuados para este fin y debe considerar la verificación de las secciones interiores de los conductos, sombreretes, además de la verticalidad y relación de lados. La verticalidad podrá verificarse mediante conductoscopía o mediante una plomada.
 Las dimensiones a verificar deben ser aquellas vigentes en el momento de la declaración de la instalación y en caso de duda respecto de esa fecha, aquellas vigentes 60 días antes del Permiso Municipal de Obras.
@@ -264,8 +216,7 @@ El procedimiento requiere la presencia de dos operadores, uno en cada extremo de
 Nota: El cartucho fumígeno puede reemplazarse por un sistema productor de humo, el que se inyecta por el orificio inferior del conducto, aplicando una presión positiva en el conducto, equivalente al tiro proyectado.
 · Observar el primer operador el comportamiento del humo y, cuando aparece por la salida superior, tapar la salida con la placa.
 · Así, mantener tapado el conducto por un tiempo de 10 min. durante los cuales cada operador vigila los orificios de entrada y de salida del aire de ventilación, con el objeto de detectar las posibles fugas de humo.
-· Completado este tiempo considerar terminado el ensayo;
-destapar el extremo superior del conducto para permitir la evacuación del humo acumulado y luego destapar el orificio en la base de la tubería.
+· Completado este tiempo considerar terminado el ensayo; destapar el extremo superior del conducto para permitir la evacuación del humo acumulado y luego destapar el orificio en la base de la tubería.
 · Es el momento de comprobar que se ha completado la combustión del cartucho fumígeno, hecho lo cual puede volverse a comenzar el ensayo.
 Considerar que el ensayo es satisfactorio (sello verde) si no se ha detectado ninguna fuga de humo en el sistema de evacuación, a lo largo del conducto, de lo contrario se rechaza la certificación (sello rojo).
 Tabla para Determinar el Cartucho Fumígeno a Usar
@@ -292,7 +243,8 @@ Para verificar el tiro del conducto de evacuación de gases producto de la combu
 La verificación de tiro requiere que toda la línea esté con sus artefactos funcionando; sin embargo, en consideración al hecho que es probable que algunos consumidores no estén presentes al momento de su realización, se aceptará como mínimo que un 75% de los artefactos estén efectivamente operando simultáneamente, siempre que los productos de la combustión recorran todo el conducto. Es decir, el artefacto del primer piso funcionando. Será responsabilidad del inspector efectuar las mediciones individuales de funcionamiento a los artefactos faltantes.
 Si por alguna causa no se pudiera contar con al menos el 75% del total de los artefactos que se conectan al conducto colectivo de evacuación de los gases producto de la combustión, la inspección debe ser suspendida y reprogramada.
 El inspector tiene un plazo de 15 días, contados desde la fecha programada originalmente, para reprogramar la inspección de los artefactos faltantes. Si transcurrido dicho plazo no se ha programado una nueva inspección, el inspector informará por escrito a la Superintendencia, a la Distribuidora de Gas, al usuario y a la Administración de la situación.
-Conjuntamente con la verificación del tiro a través del método anteriormente detallado, se verificará el tiro en forma cualitativa, a través del método siguiente (BS 5440): Los equipos a gas conectados a un conducto deberán hacerse funcionar durante varios minutos y deberán verificarse que los productos de combustión ascienden adecuadamente por la chimenea o el conducto de gas pasando un fósforo o una mecha encendida alrededor del borde del cortatiro. Si la chimenea o el conducto de gas están tirando adecuadamente, la llama del fósforo se verá tirada hacia el interior del cortatiro. Si los productos de la combustión estuvieran escapando a través del cortatiro, la certificación de la instalación quedará reprobada (sello rojo).
+Conjuntamente con la verificación del tiro a través del método anteriormente detallado, se verificará el tiro en forma cualitativa, a través del método siguiente (BS 5440):
+Los equipos a gas conectados a un conducto deberán hacerse funcionar durante varios minutos y deberán verificarse que los productos de combustión ascienden adecuadamente por la chimenea o el conducto de gas pasando un fósforo o una mecha encendida alrededor del borde del cortatiro. Si la chimenea o el conducto de gas están tirando adecuadamente, la llama del fósforo se verá tirada hacia el interior del cortatiro. Si los productos de la combustión estuvieran escapando a través del cortatiro, la certificación de la instalación quedará reprobada (sello rojo).
 4.2.4 Modelo de Informe:
 La evaluación de los conductos colectivos se informará de acuerdo con el formulario que se acompaña en los anexos ''Declaración de Inspección'' (formulario Nº 05).
 4.3 Inspección de Artefactos:
@@ -408,8 +360,7 @@ Esta información deberá contener a lo menos lo siguiente:
 · Cantidad de conductos colectivos.
 · Cantidad e identificación de artefactos por tipo.
 · Potencia instalada total.
-· Identificación del Inspector que efectuó la inspección.
-(Nombre, Nº de Registro y teléfono).
+· Identificación del Inspector que efectuó la inspección. (Nombre, Nº de Registro y teléfono).
 · Detalle de los defectos e informe.
 5.3 Informe Mensual a la Autoridad de las Inspecciones y Controles Realizados:
 Además de lo señalado en el punto 5.2, los inspectores remitirán a la Superintendencia un resumen mensual, en un medio computacional y en un formato que definirá la Superintendencia, del total de edificios inspeccionados, indicando la calidad de aprobados, rechazados o pendientes de certificación.
@@ -423,7 +374,8 @@ Producto de la evaluación correspondiente, la Superintendencia podrá ordenar l
 Si los defectos detectados son mayores o menores, los usuarios y la Administración deberán comunicar a la Superintendencia dentro de un plazo de 15 días, contados desde la fecha de inspección, la solución que adoptarán para corregir las deficiencias, identificando al instalador que ejecutará las obras, las cuales deberán estar concluidas dentro de un plazo máximo de seis meses. Dentro de este plazo, el edificio se considerará con su certificación pendiente (sello amarillo).
 En caso de que se prevea incumplimiento de dicho plazo, los usuarios y la Administración, asesorados por un instalador, deberán comunicar anticipadamente el problema a la Superintendencia, solicitando una prórroga para poder realizar las reparaciones, justificándola y estableciendo una fecha de término de las reparaciones.
 Lo anterior será evaluado por la Superintendencia, quien adoptará las medidas que se estimen pertinentes, pudiendo ordenarse el corte de suministro si fuese necesario.
-5.6 Solicitud de Nueva Inspección -Certificación Post- Reparación:
+5.6 Solicitud de Nueva Inspección -Certificación Post-
+Reparación:
 Una vez reparada la instalación, se deberá solicitar una nueva certificación.
 Antes de la realización de cualquier inspección, el usuario debe estar en conocimiento de los posibles resultados de la inspección (sello verde, sello amarillo o sello rojo) y que en caso de no aprobar la certificación, deberá solicitar un nuevo servicio de inspección, una vez que se hayan realizado las reparaciones respectivas.
 El inspector deberá comunicar lo anterior en forma escrita a los usuarios y a la Administración, distinguiendo claramente una inspección de otra y los costos asociados.
@@ -438,7 +390,7 @@ Las instalaciones aprobadas, rechazadas o pendientes (sello verde, rojo o amaril
 Los sellos asociados a las instalaciones interiores (sello de radio de 5 cm.) deberán ser colocados en un lugar de fácil acceso que identifique la instalación respectiva, por ejemplo en los medidores de gas de los departamentos inspeccionados. El sello que representa el conjunto de las instalaciones interiores y comunes (sello de radio de 10 cm.) deberá quedar en un lugar visible y de fácil acceso, por ejemplo en la entrada del edificio (puerta o ventanal de acceso).
 El marcado deberá permanecer en su lugar y no podrá ser removido, mientras no se realice una nueva inspección y persistan las condiciones que lo originaron.
 8.- Discrepancias Técnicas
-Las discrepancias que se produzcan entre los instaladores y los usuarios serán resueltas por la Superintendencia, en aquellas materias que sean de su competencia.
+Las discrepancias que se produzcan entre los inspectores y los usuarios serán resueltas por la Superintendencia, en aquellas materias que sean de su competencia.
 9.- Control y Fiscalización del Sistema
 9.1 Control recíproco de los Inspectores:
 Cada veinte (20) trabajos de inspección realizados (independientemente del resultado), el inspector deberá verificar o controlar un trabajo de inspección realizado por otro inspector.
