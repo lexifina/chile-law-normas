@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese a la División Económica y a la Asesoría Jurídica del Ministerio del Interior, a la Fundación Nacional de Ayuda a la Comunidad y Publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Francisco Cáceres C., Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Gonzalo García Balmaceda, Subsecretario del Interior.
