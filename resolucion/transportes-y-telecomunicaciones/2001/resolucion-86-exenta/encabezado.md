@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 57 EXENTA, DE 2001
+Núm. 86 exenta.- Santiago, 22 de marzo de 2001.- Visto: Lo dispuesto en los artículos 1° y 19 N° 8 de la Constitución Política de la República de Chile; los artículos 113° y 118° de la ley N° 18.290; el decreto supremo N°16/98 del Ministerio Secretaría General de la Presidencia, sobre Plan de Prevención y Descontaminación de la Región Metropolitana; la resolución exenta N° 59 de 1985 del Ministerio de Transportes y Telecomunicaciones; y la resolución exenta N° 57 de 2001 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+R e s u e l v o:
