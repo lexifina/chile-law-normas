@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Sergio René Rivera Segovia, RUT. 7.496.736-1. grado 9° E.U.. Nivel II, del Escalafón de Abogados, para que se desempeñe como Abogado Provincial de todas las provincias que comprende la III Región.
