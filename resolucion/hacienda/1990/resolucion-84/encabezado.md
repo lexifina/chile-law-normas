@@ -1,0 +1,4 @@
+DESIGNA A PERSONAS QUE INDICA COMO SUBROGANTES DEL DIRECTOR DEL SERVICIO DE IMPUESTOS INTERNOS
+Santiago, 05 de Abril de 1990.- Esta Dirección Nacional con fecha de hoy, ha dictado la siguiente resolución:
+Núm. 84.- Vistos: Las necesidades del Servicio, lo establecido en el artículo 6° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo 1° del Decreto con Fuerza de Ley No. 7, de 1980, del Ministerio de Hacienda, y las facultades que se me confieren en la letra k) del artículo 7° del mismo cuerpo legal; y teniendo presente, además, lo establecido en la Resolución No. 600, de 1977, según texto refundido y actualizado por la Resolución No. 1.050, de 1980, ambas de la Contraloría General de la República, y Considerando: Que es necesario designar a los funcionarios que deberán subrogar al Director infrascrito, en caso de ausencia o impedimento,
+Resuelvo:
