@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Progas S.A., RUT Nº 96.905.700-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas natural de red en la ciudad de Calama, comuna de Calama, II Región, en la zona definida en el artículo cuarto de este decreto.
