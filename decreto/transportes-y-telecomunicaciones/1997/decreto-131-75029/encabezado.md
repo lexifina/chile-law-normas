@@ -1,0 +1,3 @@
+SUSTITUYE INCISO PRIMERO DEL ARTICULO 34 DEL DECRETO Nº 163, DE 1984
+Núm. 131.- Santiago, 3 de julio de 1997.- Visto: El Decreto con Fuerza de Ley Nº 279 de 1960; el Decreto Ley Nº 557 de 1974; el Decreto Supremo Nº 257 de 1991, del Ministerio de Relaciones Exteriores; el artículo 34 del Decreto Supremo Nº 163 de 1984, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Acta de la IV Reunión Bilateral Bolivia-Chile de los Organismos Nacionales Competentes de Aplicación del Convenio sobre Transporte Internacional Terrestre y el artículo 32 Nº 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
