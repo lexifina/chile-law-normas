@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Alianza Francesa de la Quinta Región", con domicilio en la provincia de Valparaiso, Quinta Región de Valparaiso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 03 de Febrero y 15 de Noviembre de 1984, otorgadas ante los Notarios Públicos de Viña del Mar, doña Rosa Berríos Chamorro, suplente del titular don Gilberto Harris Dazarola y don Raúl Tavolari Vásquez, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
