@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia presentada por el Contralmirante Sr. Gerardo Covacevich Castex, RUN Nº 6.234.436-9 al cargo de consejero del Instituto Nacional de Deportes, a contar del 17 de diciembre de 2003.
+2.- Nómbrase consejero del Instituto Nacional de Deportes de Chile, a contar del día 26 de enero de 2004, en la vacante generada por la renuncia aceptada en el numeral anterior, al General de Brigada Aérea (A) Sr. Wolfram Celedón Mecketh, RUN Nº 7.062.811-2, por el período que restaba al renunciado para completar los 4 años de su designación.
+Se deja expresa constancia que por razones de servicio, el General Celedón asumió sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
