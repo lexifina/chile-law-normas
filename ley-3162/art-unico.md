@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Leonor Dueñas Látuz, hermana del capitan del batallon Naval movilizado, don Pedro A. Dueñas, una pension mensual de veintiseis pesos sesenta y tres centavos ($ 26.63).
