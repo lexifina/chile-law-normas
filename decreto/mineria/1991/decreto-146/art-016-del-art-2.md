@@ -1,0 +1,2 @@
+ARTICULO 16° Al Presidente Ejecutivo le corresponde la administración de la Empresa y será nombrado por el Directorio, permaneciendo en el cargo mientras cuente con su confianza, de acuerdo con lo dispuesto en la letra b) del artículo décimo quinto de estos Estatutos.
+En caso de ausencia del Presidente Ejecutivo será reemplazado por un ejecutivo superior de la Empresa, según el orden que señale el Directorio.
