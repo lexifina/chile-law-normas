@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 1º de Marzo de 1989, Alcalde de la Municipalidad de Sierra Gorda, grado 7°, en carácter de titular, a don Eduardo Ahumada Mandiola, en razón de encontrarse vacante dicho cargo, que servía el nombrado en calidad de Suplente.
+2. Déjase constancia que don Eduardo Ahumada Mandiola, que asumió el cargo al designársele suplente, permanece desempeñándolo sin solución de continuidad.
