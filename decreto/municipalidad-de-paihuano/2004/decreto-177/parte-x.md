@@ -1,0 +1,1 @@
+Por decreto alcaldicio Nº 177 de fecha 28 de diciembre de 2004, se aprobó la Ordenanza de Registro de Personas Jurídicas Receptoras de Fondos Públicos. La que puede ser consultada en la Secretaría Municipal de Paihuano.
