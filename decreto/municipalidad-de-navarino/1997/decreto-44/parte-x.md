@@ -1,0 +1,3 @@
+1.- Modifícase el Decreto Exento Nº 515 de fecha 15-12-95, en su artículo 14º, números 1, 2, 10 y 11, quedando de la siguiente forma:
+1.- Letreros, carteles o avisos no luminosos, mínimo y anual por metro cuadrado o fracción ocupado...........0,05 UTM 2.- Letreros, carteles o avisos luminosos, mínimo y anual por metro cuadrado o fracción ocupado...............0,05 UTM 10.- Letreros luminosos o iluminados en techumbre o azoteas por metro cuadrado, anual.......................0,10 UTM 11.- Carteles adosados a vitrinas de locales comerciales por metro cuadrado, inferior a un metro cuadrado será proporcional semestral......................... 0,05 UTM
+2.- En lo todo lo no modificado continúa vigente el Decreto Alcaldicio Exento Nº 515, de fecha 15 de diciembre de 1995.
