@@ -1,0 +1,1 @@
+Artículo transitorio.- Facúltase al Presidente de la República para dictar el texto definitivo del Estatuto Orgánico de los Funcionarios de la Administración Civil del Estado, refundiendo las disposiciones de la presente ley con las contenidas en las leyes números 8,282 y 8,283.
