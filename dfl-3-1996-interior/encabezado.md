@@ -1,0 +1,8 @@
+ESTABLECE FORMA DE INSTALACION Y PLANTA DE PERSONAL DE LA MUNICIPALIDAD DE SAN RAFAEL
+Santiago, 6 de agosto de 1996.- Hoy se decretó lo que sigue:
+Núm. 3-19.435.- Vistos: Lo dispuesto en el artículo 61 y en el inciso 2° del artículo 88 de la Constitución Política de la República y las facultades que me confieren los artículos 3° y 4° transitorios, de la Ley N° 19.435, que crea la comuna de San Rafael, y
+Considerando:
+1.- Que la Ley N° 19.435 otorga facultades al Presidente de la República para regular la forma de instalación de la Municipalidad de San Rafael para fijar la planta de personal de la misma y los requisitos de ingreso y promoción de los cargos, y para determinar la proporción de los cargos de planta de las Municipalidades de Pelarco, Talca y Río Claro que deberá ser adscrita a la planta de la Municipalidad de San Rafael.
+2.- Que para la determinación de la proporción de cargos de planta de las municipalidades de las comunas originarias, que deberá adscribirse a la planta de la Municipalidad de San Rafael, corresponde ponderar la proporción de la población aportada a la comuna de San Rafael, por cada una de las comunas originarias, y que, además la señalada proporción deberá determinarse, cuando sea procedente, respecto de cada una de las plantas reguladas en la Ley N° 18.883.
+3.- Que para el ejercicio de la facultad antes mencionada, deben considerarse necesariamente los requerimientos de personal de las Municipalidades de las comunas originarias tanto respecto al total de cargos que componen su planta de personal, como a la estructura de las plantas que la integran, para asegurar de tal forma un adecuado y oportuno cumplimiento de las funciones que les competen.
+Decreto con fuerza de Ley:
