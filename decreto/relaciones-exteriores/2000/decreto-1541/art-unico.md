@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Transporte Aéreo y su Anexo, suscrito el 21 de octubre de 1997 entre el Gobierno de la República de Chile y el Gobierno de la República de Panamá; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
