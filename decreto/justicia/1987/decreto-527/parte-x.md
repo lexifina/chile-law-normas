@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica de la entidad denominada "Asociación Nacional de Productores de Trigo y Cereales", concedida por Decreto Supremo de Justicia No. 2.105, de 2 de abril de 1952, y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Ministerio de Bienes Nacionales se hará cargo de los bienes que existan a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
