@@ -1,0 +1,1 @@
+Artículo 3°: El personal del Servicio Nacional de Obras Sanitarias podrá pertenecer al Servicio de Bienestar del Ministerio de Obras Públicas, mientras no se cree el mismo Servicio para dicho personal.
