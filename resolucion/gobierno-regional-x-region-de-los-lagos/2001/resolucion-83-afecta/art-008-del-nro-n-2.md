@@ -1,0 +1,1 @@
+Artículo 8º. La clasificación de los usos de suelo que se permiten o prohiben en cada zona descrita en el artículo 19 de la presente Modificación, corresponderá a lo establecido en las tipologías de usos de suelo descrita en el artículo 24 de la Ordenanza Local vigente del Plan Regulador Comunal de Puerto Montt
