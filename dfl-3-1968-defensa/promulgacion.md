@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros de Chile.- E. FREI M.- Tulio Marambio Marchant, Ministro de Defensa Nacional.- Edmundo Pérez Zujovic, Ministro del Interior. Andrés Zaldívar Larraín, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Carlos Gardeweg Costa, Subsecretario de Guerra.
