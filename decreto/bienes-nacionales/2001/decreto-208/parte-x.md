@@ -1,0 +1,2 @@
+La subrogación del cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región Metropolitana, será ejercida por don Eduardo Correa Martínez (RUN. 11.844.763-8), actual Fiscal grado 3º EUR; de la Planta de Directivos de este Ministerio de Bienes Nacionales.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá entre el 23 y el 27 de agosto de 2001, ambas fechas inclusive.
