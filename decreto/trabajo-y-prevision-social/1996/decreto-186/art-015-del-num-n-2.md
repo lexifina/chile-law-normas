@@ -1,0 +1,1 @@
+Artículo 15.- El Bienestar podrá poseer y/o administrar colonias, refugios, casas de huéspedes, casinos, jardines infantiles, policlínicos, postas dentales, u otras instalaciones que sean destinadas al uso de sus beneficiarios, quedando expresamente excluida de dicha facultad, la contratación de personal.

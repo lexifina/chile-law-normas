@@ -1,0 +1,1 @@
+Artículo 24.- Las cuotas que el afiliado adeude mensualmente al Bienestar por préstamos o por concepto de créditos de cualquier índole, no podrán en ningún caso exceder el 25% de la remuneración mensual imponible para pensiones o de su pensión según corresponda.
