@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriel Mistral" en el Grado de "Gran Oficial", a don Roberto Matta Echaurren, por su destacada y reconocida contribución al Arte, tanto a nivel nacional como internacional.
