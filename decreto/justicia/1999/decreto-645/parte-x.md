@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio Médico de Empleados C.S.H.'', que podrá usar también la sigla ''Sermecap'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de septiembre de 1997, 10 de junio de 1998 y 23 de abril de 1999, todas otorgadas en la Notaría Pública de Talcahuano, de don Ernesto Valenzuela Norambuena.
