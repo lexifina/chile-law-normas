@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de cien mil pesos ($ 100,000) en la terminacion de los trabajos de la Esposicion Internacional de Agricultura a que se refieren las leyes 2,249 i 2,353.
