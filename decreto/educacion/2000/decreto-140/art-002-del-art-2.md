@@ -12,10 +12,11 @@ i) Soporte Técnico Informático:
 ii) Soporte Pedagógico:
 * Asesoría en la integración de la informática como apoyo a la labor de docencia y administración de los establecimientos educacionales.
 * Asesoría en el diseño y ejecución de proyectos de informática educativa.
-c) Dotar de equipamiento computacional a la Red Nacional de Informática Educativa, a las universidades e instituciones de que trata la letra b) del presente artículo, para efectuar la capacitación correspondiente, bajo la condición de utilizar dicho equipamiento para esta finalidad y restituirlo al término de sus funciones.
-d) Coordinar y supervisar la aplicación del Programa en los liceos, a nivel nacional. Contempla la ejecución de iniciativas que deben realizarse en forma centralizada, entre las cuales destacan la coordinación de los siguientes procesos:
+c) El Ministerio podrá disponer la entrega de fondos orientados a la contratación de servicios de conexión a Internet, de conformidad a lo indicado en el artículo 8º del presente reglamento. Considera el aporte de fondos a los sostenedores de establecimientos o a quienes éstos deleguen facultades conforme al marco legal vigente, para el pago de los servicios referidos precedentemente.
+d) Dotar de equipamiento computacional a la Red Nacional de Informática Educativa, a las universidades e instituciones de que trata la letra b) del presente artículo, para efectuar la capacitación correspondiente, bajo la condición de utilizar dicho equipamiento para esta finalidad y restituirlo al término de sus funciones.
+e) Coordinar y supervisar la aplicación del Programa en los liceos, a nivel nacional. Contempla la ejecución de iniciativas que deben realizarse en forma centralizada, entre las cuales destacan la coordinación de los siguientes procesos:
 * Diseño, adquisición y distribución de equipamiento computacional;
 * supervisión y monitoreo de las actividades de capacitación y asistencia técnica;
 * diseño e implementación de estrategias y actividades para incentivar y facilitar la donación de recursos privados a liceos que deseen incorporarse al Programa con equipamiento propio, y
 * administración y coordinación de los procesos de selección, incorporación y permanencia de los liceos en el Programa.
-e) Proporcionar, a los liceos beneficiarios, asistencia técnica pedagógica y en gestión, a objeto que éstos puedan ofrecer a la comunidad educativa, la capacitación necesaria para acceder y utilizar las tecnologías de información.
+f) Proporcionar, a los liceos beneficiarios, asistencia técnica pedagógica y en gestión, a objeto que éstos puedan ofrecer a la comunidad educativa, la capacitación necesaria para acceder y utilizar las tecnologías de información.
