@@ -1,1 +1,0 @@
-Desígnase a doña Alejandra Cristina Marinovic Guijón, RUT Nº 8.348.694-5, como representante del Ministro de Hacienda, en calidad de subrogante del titular, ante la Comisión creada por el artículo 11, de la ley Nº 18.525, encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas, en reemplazo de doña Catalina Bau Aedo.
