@@ -1,0 +1,3 @@
+ARTICULO 32°.- Los Agentes que se designen de conformidad al artículo precedente y aquellos que teniendo actualmente tal calidad sean especialmente autorizados por Polla para recibir apuestas, deberán rendir una caución para responder del correcto y oportuno cumplimiento de sus obligaciones.
+Esta caución podrá ser real o personal y podrá se otorgada por cada Agente individualmente o en forma colectiva por dos o más de ellos.
+La calificación de la naturaleza y la regulación del monto de la caución corresponderá a Polla Chilena de Beneficencia, quien la establecerá en relación a los promedios de ventas por Agente y por los períodos que determine.
