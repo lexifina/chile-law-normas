@@ -1,0 +1,2 @@
+Establécese que el Jefe Departamento Legal de Transportes será subrogado por la señora Ximena Robles Zúñiga, RUT 4.130.445-6, abogado, grado 4º de E.U.S., de la Planta Profesional, de la Subsecretaría de Transportes.
+Por razones impostergables de buen servicio, la persona señalada asumirá de inmediato sus funciones, en caso de producirse algún impedimento para que el Jefe Departamento Legal de Transportes desempeñe sus funciones.
