@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia, VI Región del Libertador General don Bernardo O'Higgins Riquelme, Publíquese en el Diario Oficial. Archívese.- Carlos Chamorro Parra, Alcalde de Coinco.- Francisco Astete Mancilla, Secretario Municipal.
