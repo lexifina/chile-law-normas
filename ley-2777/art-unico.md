@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese al Capitan don Carlos Sáez M. el permiso necesario para que pueda prestar sus servicios a las órdenes del Gobierno de Colombia, hasta el 15 de Febrero de 1915, conservando su empleo i antigüedad en el Ejército de Chile.
