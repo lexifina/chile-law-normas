@@ -1,0 +1,1 @@
+Artículo 1.° El personal del Ejército y de la Armada que actualmente se encontrare en posesion de un rango superior o gozando de un sueldo mayor a los que les señala la presente lei, lo conservará mientras continúe en el desempeño de sus cargos respectivos.
