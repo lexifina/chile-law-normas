@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese y comuníquese.- ENRIQUE KRAUSS RUSQUE, Vicepresidente de la República.- Enrique Correa Ríos, Ministro Secretario General de Gobierno. Lo que transcribo a Ud.- para su conocimiento.- Edgardo Riveros Marín, Subsecretario General de Gobierno.
