@@ -1,3 +1,0 @@
-APRUEBA REGLAMENTO QUE FIJA REQUISITOS MINIMOS DE SEGURIDAD PARA LA INSTALACION DE ARTEFACTOS DE GAS
-Núm. 189.- Santiago, 18 de Junio de 1990.- Visto: Lo informado por la Superintendencia de Electricidad y combustibles, SEC, mediante oficio N° 343 de fecha 29 de Enero de 1990; la conformidad otorgada por el Ministerio de Vivienda y Urbanismo a través del oficio N° 1.201 de fecha 25 de Mayo de 1990, lo dispuesto en el DFL N° 323 de 1931 Ley de Servicios de Gas; modificado por la Ley N° 18.856; en la Ley N° 18.410 y en el artículo 32° N° 8 de la Constitución Política de la República de Chile.
-Decreto:
