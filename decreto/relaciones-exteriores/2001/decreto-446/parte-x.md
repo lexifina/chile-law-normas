@@ -1,0 +1,1 @@
+1. Desígnase en calidad de Subrogante por el término de 4 días, a contar del 27 y hasta el 30 de julio del año 2001, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Mario Fernández Baeza, Ministro de Defensa Nacional.
