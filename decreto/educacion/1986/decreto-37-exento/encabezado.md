@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA DE LATIN PARA 7° Y 8° AÑO BASICO, COMO SEGUNDO IDIOMA EXTRANJERO AL COLEGIO SAN BENITO, DE LAS CONDES, DE SANTIAGO
+Núm. 37 exento.- Santiago, 19 de Marzo de 1986. Considerando:
+Que el decreto supremo exento de Educación No. 300, de 1981, establece que el Idioma Extranjero 1 -Inglés- y el Idioma Extranjero 2 -Francés- podran ser sustituidos por otros, en función de las particulares características del plantel; Que el Colegio San Benito, de Las Condes, establecimiento declarado cooperador de la función educacional del Estado, ha solicitado sustituir en 7° y 8° año un idioma extranjero e impartir Latín, para cuya enseñanza pide se apruebe el programa para dichos cursos;
+Que la Dirección del mencionado colegio ha fundamentado su petición en la necesidad de aplicar en su establecimiento los Idiomas Extranjeros adecuados a los intereses y características de la población escolar que atiende; Que la petición del establecimiento se ajusta al criterio de flexibilidad curricular que propicia el Ministerio de Educación Pública; y Visto: Lo dispuesto en el Decreto Supremo de Educación No.
+2.039 de 1980; decretos Supremos Exentos de Educación N°s. 6 y 42 ambos de 1984; resolución No. 1.050 de 1980 de la Contraloría General de la República y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
