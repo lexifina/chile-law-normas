@@ -1,1 +1,0 @@
-Artículo 20º.- El Subsecretario, como colaborador del Secretario General, desempeñará sus actividades en forma complementaria y coadyuvante en la gestión del Secretario General, de acuerdo a sus instrucciones. En ausencia del Secretario General será el encargado de elaborar actas de Asamblea Nacional, Comité Central y Junta Ejecutiva.
