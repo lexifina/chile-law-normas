@@ -1,0 +1,1 @@
+1. Créase en la comuna de Dalcahue, una Junta Inscriptora de carácter temporal, denominada Tenaún, a partir del 01 de Julio de 1993 y hasta el 12 de Agosto de 1993, que tendrá idéntico territorio jurisdiccional a la ya existente y su Sede será en la localidad de Tenaún.
