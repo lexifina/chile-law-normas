@@ -1,0 +1,1 @@
+Artículo 39º.- El personal en retiro al 31 de Diciembre de 1973 y sus asignatarios de montepío tendrán derecho a la reliquidación de sus pensiones en el caso de hallarse en la situación prevista en el inciso 3º del artículo 187, a contar desde el 1º de Enero de 1974.

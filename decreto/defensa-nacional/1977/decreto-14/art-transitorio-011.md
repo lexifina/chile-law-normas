@@ -1,0 +1,1 @@
+Artículo 11º.- Al personal de la Policía Marítima y de Artillería de Costa que haya prestado servicios en calidad de pilotos asimilados, se les computará el tiempo de dichos servicios para los efectos de su retiro.

@@ -1,0 +1,1 @@
+Artículo 16º.- Lo dispuesto en los artículos 187º y 197° en cuanto a reajustabilidad de las pensiones de retiro y montepíos, se aplicará también en las liquidaciones o reliquidaciones de pensiones concedidas o que se concedan en el futuro de acuerdo con los artículos 13º de la ley 8.087, 12º de la ley 8.762 y 56º de la ley 10.343.

@@ -1,0 +1,1 @@
+Artículo 38º.- No obstante lo dispuesto en el artículo 55, el requisito de tiempo mínimo de permanencia en el grado para el ascenso de los Empleados Civiles que conforman los actuales Escalafones en extinción, será de 4 años.
