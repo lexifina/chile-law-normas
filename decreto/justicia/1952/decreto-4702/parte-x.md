@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club de Tennis de La Serena", con domicilio en La Serena.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan constancia las escrituras públicas otorgadas ante don Angel Campos Díaz, suplente del notario del departamento de La Serena don Eliseo Peña-Abos-Padilla, con fecha diecisiete de Marzo de mil novecientos cincuenta y dos, y ante don Luis A. Barrera Cortés, notario del departamento de La Serena, con fecha trece de Agosto de mil novecientos cincuenta y dos.
+3.o Declárase que queda prohibido el expendio de bebidas alcohólicas en el local social.
