@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- En el decreto que se dicte, para la renovación de las concesiones que han sido solicitadas de acuerdo a lo prescrito en el artículo 9° de la ley N° 16.438, de 1966, se fijará el respectivo capital inmovilizado debidamente actualizado de cada concesión, conforme a lo establecido en el articulo 4° del presente reglamento.
