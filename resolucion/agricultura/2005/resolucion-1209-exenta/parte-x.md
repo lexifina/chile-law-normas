@@ -1,0 +1,3 @@
+1. Compleméntase la resolución Nº 1.781 del año 2002, en el sentido de incorporar el ingreso de corteza, hojas, raíces y tallos secos de las siguientes especies de plantas destinadas al consumo que a continuación se detallan, procedentes de Perú, las que deben venir amparadas por un Certificado Fitosanitario Oficial:
+Arenaria pycnophylloides Calliandra carbonaria Maytenus macrocarpa Melissa officinalis Psoralea glandulosa Tabernaemontana sp.
+2. A su arribo al país la mercadería deberá someterse a la inspección de los profesionales del SAG destacados en el puerto de ingreso, quienes verificarán la condición fitosanitaria y con la documentación adjunta resolverán la internación.
