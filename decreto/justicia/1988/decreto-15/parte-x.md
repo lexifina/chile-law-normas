@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Pro Defensa de la Flora Nativa Región del Bio-Bío", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 9 de noviembre de 1984 y 3 de diciembre de 1987, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974 y sus modificaciones.
