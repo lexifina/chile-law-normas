@@ -1,0 +1,2 @@
+Artículo segundo: La ayuda mencionada proviene de la disponibilidad existente en la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, entidad a la que se le faculta para efectuar la donación antes indicada.
+El costo de reposición de los insumos médicos y artículos sanitarios señalados en la disposición anterior será asumido por los Ministerios del Interior, de Relaciones Exteriores y de Salud.
