@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados de la Escuela Particular Número Siete, Alberto Pérez", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de agosto de 1990 y 21 de agosto de 1991, otorgada ante los Notarios Públicos de Santiago, doña Elba Sanhueza Muñoz y doña Gloria Patricia Cortés Escaida, respectivamente.
