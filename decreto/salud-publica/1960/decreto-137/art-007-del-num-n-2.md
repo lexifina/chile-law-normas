@@ -1,0 +1,2 @@
+Artículo 7.o Sólo en farmacias, laboratorios, droguerías con laboratorio anexo y fábricas de productos medicinales legalmente establecidos podrá llevarse a efecto la producción de estupefacientes.
+Afectarán las siguientes disposiciones de este Título solamente a la extracción y fabricación de los estupefacientes en sustancia, quedando subordinada la confección de los preparados farmacéuticos con estupefacientes a lo dispuesto en el Título VI.

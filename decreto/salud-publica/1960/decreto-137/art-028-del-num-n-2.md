@@ -1,0 +1,1 @@
+Artículo 28.o Para atender al despacho de estupefacientes, las farmacias estarán obligadas a contar con las cantidades mínimas de estos medicamentos que fijará el Petitorio especial de estupefacientes.

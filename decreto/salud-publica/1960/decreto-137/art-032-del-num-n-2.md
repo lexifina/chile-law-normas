@@ -1,0 +1,4 @@
+Artículo 32.o Sólo las farmacias, droguerías, laboratorios y fábricas de productos medicinales podrán, en sus respectivos casos, exportar estupefacientes con autorización expresa de la Dirección General del Servicio Nacional de Salud (licencia). Para este objeto el exportador acreditará, previamente, que la adquisición del producto ha sido autorizada al destinatario por las autoridades competentes del país importador.
+Las exportaciones se llevarán a efecto únicamente por las Aduanas indicadas en el inciso primero del artículo 14.o de este reglamento, debiendo acompañar, en cada caso, el exportador, la respectiva licencia otorgada por el Director General del Servicio Nacional de Salud.
+Constatará la Aduana la salida efectiva del estupefaciente al extranjero y comunicará el hecho a la Dirección General del Servicio Nacional de Salud.
+Toda licencia de exportación caducará si no se hiciere uso de ella en un plazo de seis meses.
