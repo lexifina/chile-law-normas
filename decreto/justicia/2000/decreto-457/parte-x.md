@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Manuel José Irarrázaval'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 22, con fecha 6 de enero de 1999, ante el Notario Público de Santiago, doña María Gloria Acharán Toledo.
