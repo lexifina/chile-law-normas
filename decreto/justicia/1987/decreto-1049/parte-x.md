@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Iglesia Pentecostés", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de diciembre de 1985 y 6 de febrero de 1987, otorgadas ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto y don Andrés Sabal Tuma, suplente de don Sergio Carmona Barrales, respectivamente.
