@@ -1,0 +1,6 @@
+Por Resolución No. 616 de 29 de Mayo de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Félix Enrique Hojas Gutiérrez, R.U.T. No. 4.856.322-8, domiciliado en la ciudad de Antofagasta, calle Santa Marta No. 0677, Sector Coviefi, para iniciar actividades pesqueras en orden a instalar y operar un establecimiento de cultivo del recurso alga Gracilaria spp., en Bahía Mejillones del Sur, Comuna de Mejillones, Provincia de Antofagasta, II Región, en un área de 104.500 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el ordinal No. 1266 y la Carta del Instituto Hidrográfico de la Armada No. 133:
+Vértice A Latitud 23° 02' 45,30" S Longitud 70° 29' 49,00" W
+Vértice B Latitud 23° 02' 45,30" S Longitud 70° 29' 44,80" W
+Vértice C Latitud 23° 03' 21,80" S Longitud 70° 29' 54,00" W
+Vértice D Latitud 23° 03' 21,80" S Longitud 70° 29' 57,60" W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
