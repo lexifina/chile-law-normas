@@ -1,0 +1,1 @@
+Desígnase a D. María Soledad Rodríguez Whipple, RUT. Nº 6.580.094-2, como Coordinadora Ejecutiva de la Comisión Nacional de Trasplante de Organos, cargo en que se desempeñará ad honorem, por el período de cuatro años a partir de la publicación del presente decreto.
