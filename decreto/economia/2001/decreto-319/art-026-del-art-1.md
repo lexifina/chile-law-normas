@@ -1,0 +1,1 @@
+Artículo 26º. Los ensayos de adaptación de nuevas especies hidrobiológicas, quedarán sometidos a las normas de este reglamento y a las disposiciones establecidas para la internación de especies de primera importación.

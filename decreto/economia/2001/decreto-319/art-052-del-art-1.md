@@ -1,0 +1,1 @@
+Artículo 52º. El transporte de muestras y de material patológico de especies hidrobiológicas, deberá realizarse en condiciones que garanticen su integridad y asepsia hasta su destino final, conforme a los programas sanitarios generales, sin perjuicio de la acreditación de procedencia conforme a lo establecido en la normativa vigente.

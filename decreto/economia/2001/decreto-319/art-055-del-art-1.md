@@ -1,0 +1,1 @@
+Artículo 55º. Sólo podrán utilizarse productos farmacéuticos de uso exclusivamente veterinario registrados o autorizados para su aplicación en especies hidrobiológicas, conforme a la normativa vigente.

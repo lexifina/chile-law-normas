@@ -1,0 +1,1 @@
+Artículo 3. Los programas generales y los programas de vigilancia para las enfermedades de alto riesgo clasificadas en Lista 1 conforme al artículo 1º transitorio, deberán dictarse en el plazo de un año contado desde la publicación del presente Reglamento.

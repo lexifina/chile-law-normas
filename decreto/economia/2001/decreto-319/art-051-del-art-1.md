@@ -1,0 +1,3 @@
+Artículo 51º. No obstante lo indicado en el artículo 48, se requerirá autorización previa del Servicio en el caso de transporte y traslado de material de alto riesgo sanitario, proveniente de las actividades sometidas a las disposiciones del presente reglamento, cualquiera sea su destino.
+Asimismo, para el transporte de especies hidrobiológicas provenientes de zonas sometidas a un programa sanitario específico, podrá requerirse autorización previa del Servicio, según se establezca en el programa correspondiente.
+En los casos indicados, la autorización del Servicio sólo podrá otorgarse previa acreditación del estado sanitario de los ejemplares.

@@ -1,0 +1,1 @@
+Artículo 41º. La importación de especies hidrobiológicas vivas, sus ovas y gametos se someterá a las normas específicas contenidas en el Párrafo 3º del Título II de la Ley General de Pesca y Acuicultura y a las disposiciones del presente reglamento.

@@ -1,0 +1,2 @@
+Artículo 75º. En todos los casos en que se requiera acreditar el estado sanitario de las especies hidrobiológicas, los análisis correspondientes deberán ser realizados en los laboratorios de diagnóstico acreditados por el Servicio, a fin de que éste emita la certificación respectiva.
+La certificación del estado sanitario que sea emitida por el Servicio para los efectos del presente reglamento, expirará en el plazo de 3 días contado desde la fecha de su emisión.

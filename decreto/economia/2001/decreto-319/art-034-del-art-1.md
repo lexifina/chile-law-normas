@@ -1,0 +1,1 @@
+Artículo 34º. Las instalaciones que utilicen como materia prima especies hidrobiológicas, sus productos, subproductos o desechos, cualquiera sea el lugar desde donde provienen, deberán contar con un sistema de registro actualizado que indique la fecha, origen y medio de transporte de la materia prima recepcionada.

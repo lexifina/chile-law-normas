@@ -1,0 +1,1 @@
+Artículo 65º. El Servicio elaborará programas y procedimientos generales de buenas prácticas de laboratorio y de control de calidad para los laboratorios de diagnóstico de enfermedades de especies hidrobiológicas.

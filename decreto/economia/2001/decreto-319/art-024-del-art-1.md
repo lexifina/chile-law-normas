@@ -1,0 +1,1 @@
+Artículo 24°. Los centros indicados en el artículo precedente, deberán disponer de un sistema de tratamiento de afluentes o efluentes en los casos en que los programas sanitarios generales y específicos así lo requieran.
