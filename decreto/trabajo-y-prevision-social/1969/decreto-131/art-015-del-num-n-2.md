@@ -1,0 +1,1 @@
+Artículo 15º.- Los Consejos de las respectivas instituciones de previsión fijarán anualmente los recursos que, con cargo al presupuesto de ellas, se destinarán a los préstamos contemplados en el presente Reglamento.
