@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL GOBIERNO REGIONAL - REGION DE COQUIMBO, APROBADO POR D.S. Nº 35 DE 1999, DEL MINISTERIO DEL TRABAJO Y PREVISION SOCIAL
+Núm. 61.- Santiago, 29 de diciembre de 2003. Visto: Lo dispuesto por las leyes Nºs. 11.764, artículo 134; 16.395, artículo 24; 17.538, artículo único; en el decreto supremo Nº 28 de 1994 y decreto supremo Nº 35 de 1999, ambos del Ministerio del Trabajo y Previsión Social; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile,
+Decreto:
