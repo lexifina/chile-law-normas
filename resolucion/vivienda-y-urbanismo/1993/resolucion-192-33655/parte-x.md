@@ -1,0 +1,1 @@
+Compleméntase la resolución N° 255, de 1984, modificada por resolución N° 266, de 1986, ambas de este Ministerio, en el sentido de hacer extensivo el límite máximo de subsidio habitacional que allí se determina a las viviendas emplazadas en las comunas de la Provincia de Palena de la X Región de Los Lagos.
