@@ -1,0 +1,9 @@
+ESTABLECE ESCALA DE TASAS CONFORME AL PRECIO INTERNACIONAL DE LOS MINERALES QUE INDICA Y PARA LOS EFECTOS QUE SEÑALA
+Núm. 836 exenta.- Santiago, 14 de Marzo de 1989.- Vistos: La facultad que me confiere el artículo 6°, letra A, N° 1, del DL N° 830, de 1974, sobre Código Tributario, y lo dispuesto en los incisos tercero del artículo 23° y quinto del N° 1 del artículo 34° de la Ley de la Renta y teniendo presente el Oficio Ord. N° 13 de 1989, del Ministerio de Minería, y
+Considerando:
+1°) Que el artículo 23° de la Ley de la Renta establece un impuesto único a los pequeños mineros artesanales por las rentas provenientes de dicha actividad minera y que se aplica en relación a una escala de tasas conformada en base al precio internacional del cobre.
+2°) Que por otra parte, el N° 1 del artículo 34° de la Ley de la Renta, presume de derecho una renta líquida imponible de Primera Categoría determinada de acuerdo a una escala de tasas según el precio promedio de la libra de cobre en el año o ejercicio respectivo para los mineros de mediana importancia, que no sean pequeños mineros artesanales y con excepción de las sociedades anónimas y en comandita por acciones.
+3°) Que mediante el decreto supremo del Ministerio de Hacienda N° 130, de 13 de Febrero de 1989, se reactualizan las escalas de tasas a que se refieren los artículos 23° y 34° N° 1 de la Ley de la Renta.
+4°) Que, asimismo, las disposiciones legales anteriormente citadas establecen que el Servicio de Impuestos Internos, previo informe del Ministerio de Minería, debe determinar la equivalencia que corresponda respecto del precio internacional del oro y la plata, a fin de hacer aplicable las escalas mencionadas a las ventas de dichos minerales y a las combinaciones de esos minerales con cobre.
+5°) Que habiendo informado el Ministerio de Minería por oficio N° 13, de 18 de Enero de 1989, respecto de la equivalencia del oro y la plata.
+Se resuelve:
