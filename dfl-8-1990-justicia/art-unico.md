@@ -371,7 +371,9 @@ ___
 ADMINISTRATIVOS
 Administrativo 13° 1
 Administrativo 14° 3
-Administrativo 15° 5 Administrativo 19° 1 Administrativo 19° 1
+Administrativo 15° 5
+Administrativo 19° 1
+Administrativo 19° 1
 Administrativos 20° 4
 Administrativos 21° 2
 Administrativo 22° 1
@@ -382,7 +384,9 @@ ____
 AUXILIARES
 Auxiliares 19° 2
 Auxiliares 20° 2
-Auxiliar 22° 1 Auxiliares 23° 2 ___
+Auxiliar 22° 1
+Auxiliares 23° 2
+___
 7
 TOTAL PLANTA REGIONAL 120
 ____
