@@ -1,0 +1,1 @@
+Artículo 26º: La Municipalidad dispondrá a través de la Dirección de Obras Municipales de un servicio de aseo extraordinario, del que podrán hacer uso los vecinos para el retiro de ramas, malezas y escombros, previo pago de los derechos Municipales.

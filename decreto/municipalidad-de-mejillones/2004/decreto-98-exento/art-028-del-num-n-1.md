@@ -1,0 +1,1 @@
+Artículo 28º: Ningún particular, industria, fábrica o empresa podrá dedicarse al transporte y/o disposición de residuos peligrosos, sin previa autorización del departamento respectivo dependiente Servicio de Salud de Antofagasta, imponiéndose en el permito las condiciones que deberán cumplirse al efecto, y el tipo e identificación del vehículo autorizado para tal efecto.

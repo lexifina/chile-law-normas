@@ -1,0 +1,1 @@
+Artículo 40º: No se permitirá la mantención de pintura en mal estado de murallas, casas o cierres de propiedades. Se comunicará la falta al propietario, otorgándole un plazo de 30 días corridos contados desde la fecha de notificación para realizar las reparaciones correspondientes.

@@ -1,0 +1,1 @@
+Artículo 68º: Se eximen del cobro y pago de los derechos de aseo los servicios o establecimientos municipales. Las instituciones públicas, organizaciones sin fines de lucro, que requieran eximirse de dichos cobros y pagos deberán contar con la visación del honorable Concejo Municipal de Mejillones.
