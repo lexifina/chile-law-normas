@@ -1,0 +1,1 @@
+Artículo segundo: Nombra a contar de la misma fecha como Rector de la Universidad de Atacama a don Mario Juan Maturana Claro, R.U.T. No. 5.330.140-1, de profesión Abogado, el que asumirá de inmediato sus funciones sin esperar la total tramitación del presente Decreto.

@@ -1,0 +1,1 @@
+Artículo primero: Acepta a contar de la fecha del presente Decreto la renuncia de don Vicente Rodríguez Bull al cargo de Rector de la Universidad de Atacama en el cual fue designado por Decreto Supremo de Educación No. 7.731 de 26 de Octubre de 1981.
