@@ -1,0 +1,1 @@
+Artículo 9º.- El transbordo, puede ser marítimo, aéreo o terrestre, según sea la vía por la cual ingresan las mercancías extranjeras al país o por el primer vehículo utilizado en el caso de mercancías nacionales o nacionalizadas.
