@@ -1,0 +1,3 @@
+FIJA HORARIO PARA FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS
+Núm. 383 exento.- Curaco de Vélez, 4 de junio de 1999.- Vistos: El Art. Nº77 de la ley Nº18.883 del Ministerio del Interior, la ley Nº17.105 de Alcoholes, Bebidas Alcohólicas y Vinagres. El D.L. Nº3.063 de Rentas Municipales y sus modificaciones. El acuerdo del Concejo Municipal tomado en sesión extraordinaria Nº13 de fecha 28 de mayo de 1999 y las facultades que me confiere el Art. 58 letra ñ) de la ley Nº19.602/99, que modifica la ley Nº18.695 ''Orgánica Constitucional de Municipalidades''.
+D e c r e t o:
