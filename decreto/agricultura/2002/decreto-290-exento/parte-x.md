@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la Exposición Nacional de Pequeñas Empresas Agrícolas "Expo Mundo Rural 2002", organizada por el Movimiento de Campesinos y Etnias de Chile (MUCECH), a efectuarse en el Centro Cultural de la Estación Mapocho, entre los días 27 de noviembre al 1 de diciembre de 2002, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición y feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº11.534.
