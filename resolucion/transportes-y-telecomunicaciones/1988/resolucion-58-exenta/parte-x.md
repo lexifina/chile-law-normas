@@ -1,0 +1,2 @@
+1º.- Dispónese que los servicios de locomoción colectiva de pasajeros que transitan por calle Benavente - Pedro Montt - Antonio Tirado y por Benavente - Antofagasta - Maestranza - Libertad, de la ciudad de Ovalle, deberán efectuar sus recorridos por "Benavente - Maestranza - Libertad", a sus recorridos habituales.
+2º.- La presente resolución regirá a contar de la fecha de su publicación en el Diario Oficial.
