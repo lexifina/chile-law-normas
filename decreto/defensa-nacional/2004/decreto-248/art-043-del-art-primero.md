@@ -1,0 +1,1 @@
+Artículo 43º.- Las inspecciones o reconocimientos de las naves y artefactos navales, estarán sujetas al pago de los derechos y tarifas que se establecen en el reglamento a que se refiere el Art. 169 del D.L. Nº2.222 de 1978.

@@ -1,0 +1,1 @@
+Artículo 30º.- Cuando a una nave o artefacto naval le sea concedida una exención, en virtud de lo dispuesto en la normativa nacional o internacional vigente en Chile, se le otorgará un "Certificado de Exención".

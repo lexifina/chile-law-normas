@@ -1,0 +1,5 @@
+Artículo 24º.- El período durante el cual deberán efectuarse los reconocimientos, dependiendo del tipo de inspección o reconocimiento y del certificado de que se trate, será el siguiente:
+a) El período para renovar los certificados de las naves de pasaje, carga, especiales y de los artefactos navales, será de tres meses, debiendo la inspección efectuarse antes de la fecha de expiración del certificado existente.
+b) El período para refrendar los certificados de las naves de carga, especiales y de los artefactos navales, será de seis meses, debiendo la inspección efectuarse dentro de los tres meses anteriores o posteriores a cada fecha de vencimiento anual del certificado.
+c) El período para renovar los certificados de las naves y artefactos navales menores, será de un mes, debiendo la inspección efectuarse antes de la fecha de expiración del certificado existente.
+d) El período para efectuar los reconocimientos adicionales será de dos meses, debiendo la inspección efectuarse dentro del mes anterior o posterior a cada fecha fijada para efectuar esa inspección o reconocimiento.
