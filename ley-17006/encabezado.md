@@ -1,0 +1,3 @@
+CONCEDE AMINISTIA PARA TODOS LOS EFECTOS LEGALES A DON LAUTARO ORMAZABAL CABRERA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente,
+PROYECTO DE LEY:
