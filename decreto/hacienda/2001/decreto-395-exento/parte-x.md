@@ -1,0 +1,1 @@
+Modifícase el decreto exento de Hacienda Nº 131, de 4 de mayo de 2001, publicado en el Diario Oficial de fecha 21 de junio de 2001, en el sentido de establecer que el funcionamiento de la "Feria Industrial de Santiago 2001" será entre el 16 al 20 de octubre de 2001, ambas fechas inclusive y no en el mes de noviembre como se indica en el aludido decreto.
