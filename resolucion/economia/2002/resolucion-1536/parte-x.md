@@ -1,0 +1,1 @@
+Por resolución Nº 1.536, de 25 de julio de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200111267 presentada por INVERSIONES CONCOTO LIMITADA, para un centro de cultivo ubicado en Canal Pérez Norte, Sector Este de Isla Valverde, XI Región.
