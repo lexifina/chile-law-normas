@@ -1,0 +1,1 @@
+Déjase sin efecto el Decreto Supremo Nº 1.695, de Justicia, de fecha 26 de diciembre de 1994, publicado en el Diario Oficial de fecha 12 de enero de 1995, por medio del cual se declaró disuelta y canceló la personalidad jurídica de la entidad denominada "Iglesia Cristiana de Chile".
