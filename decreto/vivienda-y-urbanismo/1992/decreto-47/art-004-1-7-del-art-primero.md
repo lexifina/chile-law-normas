@@ -1,11 +1,21 @@
-Artículo 4.1.7. Con el objeto de establecer requisitos mínimos de accesibilidad y desplazamiento en las edificaciones, o parte de ellas, para ser utilizadas adecuadamente por personas discapacitadas, los edificios de uso público que se construyan o destinen a tal fin, deberán cumplir con las siguientes disposiciones mínimas:
-1. A lo menos, una puerta de acceso al edificio deberá tener un rasgo de un ancho libre mínimo de 0,85 m y no podrá ser giratoria. Esta puerta deberá ser fácilmente accesible a nivel de acera correspondiente, o proveerse de rampa antideslizante o elemento mecánico, cuando el área de ingreso esté a desnivel con dicha acera.
-2. Los desniveles que se produzcan entre el recinto de acceso al edificio y los recintos de uso del público o entre recinto destinados al uso del público al interior del edificio, se salvarán mediante rampas antideslizantes o elementos mecánicos, las que serán opcionales únicamente cuando existan ascensores o montacargas que cumplan con la misma función.
-3. Las rampas y elementos mecánicos a que se refieren los números 1. y 2. de este artículo, deberán tener una pendiente no mayor de un 8%, un ancho libre mínimo de 0,90 m y deberán estar provistas de a lo menos un pasamano continuo a 0,90 m de altura cuando su longitud sea mayor de 1,50 m.
-El pasamano deberá prolongarse en 0,30 m horizontalmente en ambos extremos y su sección deberá ser tal, que se amolde a la mano, permitiendo la sujeción fácil y segura.
-4. Los pasillos que conduzcan a recintos de atención o de uso del público tendrán un ancho mínimo de 1,50 m.
-5. Cuando se consulten ascensores, al menos uno de ellos deberá tener su puerta con rasgo mínimo de 0,85 m y su plataforma mínima será de 1,40 m de profundidad por 1,10 m de ancho.
-6. En los edificios donde se realicen espectáculos públicos, como cines, teatros y otros similares, y en recintos deportivos, en ambos casos con capacidad para más de 500 espectadores deberán cumplirse con las siguientes condiciones:
-a) Consultar áreas para personas en sillas de ruedas equivalente a lo menos al 1% de las localidades.
-b) Ubicar en la zona de los servicios higiénicos públicos, un baño independiente unisex para personas discapacitadas de ambos sexos, de dimensión tal, que permita consultar un inodoro y un lavamanos y además el ingreso y evolución de una silla de ruedas.
-7. Tanto los ascensores, como los servicios higiénicos públicos para uso de los discapacitados, deberán señalizarse con el símbolo internacional.
+Artículo 4.1.7. Con el objeto de facilitar la accesibilidad y desplazamiento de personas con discapacidad, todo edificio acogido a la Ley de Propiedad Horizontal o que consulte atención de público, deberá cumplir con los siguientes requisitos mínimos:
+1. Al menos una puerta de acceso al edificio deberá ser fácilmente accesible desde el nivel de la vereda; consultar un ancho libre mínimo de 0,90 m; un peinazo resistente al impacto de una altura no inferior a 0,30 m, y no podrá ser giratoria.
+2. Cuando el área de ingreso se encuentre a desnivel con la vereda, se deberá consultar una rampa antideslizante o un elemento mecánico.
+3. Los desniveles que se produzcan entre los recintos de uso público se salvarán mediante rampas antideslizantes o elementos mecánicos, los que serán opcionales sólo cuando existan ascensores o montacargas que cumplan la misma función.
+4. Las rampas antideslizantes deberán contar con un ancho libre mínimo de 0,90 m sin entrabamientos para el desplazamiento y consultar una pendiente máxima de 12% cuando su desarrollo sea de hasta 2 m. Cuando requieran de un desarrollo mayor, su pendiente irá disminuyendo hasta llegar a 8% en 8 m de largo.
+La pendiente máxima que la rampa deberá consultar en función de su longitud se calculará según la siguiente fórmula:
+i% = 13,14 - 0,57L
+i% = pendiente máxima expresada en porcentaje L = longitud de la rampa
+En caso de requerir mayor desarrollo, el largo deberá seccionarse cada 8 m, con descansos horizontales de un largo libre mínimo de 1,50 m.
+Cuando la longitud sea mayor que 2 m, las rampas deberán estar provistas al menos de un pasamanos continuo a 0,90 m de altura.
+Cuando se requiera de juntas de dilatación, éstas no podrán ser superiores a dos centímetros.
+5. Las rampas y las terrazas que tengan diferencias de nivel de piso de al menos 1 m respecto de los espacios que los rodean deberán consultar una solera de borde con una altura mínima de 0,30 m.
+6. La superficie de piso que enfrenta a las escaleras deberá tener una franja con una textura distinta, de aproximadamente 0,50 m de ancho, que señale su presencia al no vidente.
+7. En los accesos principales, espacios de distribución y pasillos no se permitirá alfombras o cubrepisos no adheridos al piso, y los desniveles entre los pisos terminados no podrán ser superiores a dos centímetros.
+8. Los pasillos que conduzcan a recintos de uso o de atención de público tendrán un ancho mínimo de 1,40 m.
+9. Cuando se consulten ascensores, la puerta de al menos uno de ellos deberá ser de un ancho libre mínimo de 0,85 m y las dimensiones mínimas de la plataforma serán de 1,40 m de profundidad por 1,10 m de ancho.
+10. La separación entre el piso de la cabina del ascensor y el piso del vestíbulo no deberá ser superior a dos centímetros, debiendo estar al mismo nivel.
+11. El área que enfrente a un ascensor deberá tener una dimensión mínima de 1,40 m por 1,40 m, lo que deberá compatibilizarse con lo establecido en el artículo 6.1.7. de esta Ordenanza respecto de los espacios que enfrenten las escaleras comunes.
+12. Los botones de comando del ascensor para personas con discapacidad deberán estar ubicados a una altura que fluctúe entre 1 m y 1,40 m como máximo. La numeración y las anotaciones requeridas deberán ser sobrerrelieve. El tiempo de detención deberá ser suficiente para permitir el paso a una persona con discapacidad en silla de ruedas o a un no vidente.
+13. Tanto los ascensores como los servicios higiénicos públicos para uso de las personas con discapacidad deberán señalizarse con el símbolo internacional correspondiente.
+14. Cuando existan teléfonos de uso público, al menos 1 de cada 5 de ellos, con un mínimo de 1, deberá permitir el uso por personas en sillas de ruedas.
