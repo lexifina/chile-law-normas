@@ -1,0 +1,1 @@
+1.- Apruébase, el adelanto de la vigencia del reavalúo de los Bienes Raíces no Agrícolas de la comuna de Hualqui a partir del Segundo Semestre de 1995, de conformidad a lo dispuesto en el artículo 2° de la Ley N° 19.380.
