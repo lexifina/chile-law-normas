@@ -1,0 +1,1 @@
+Art. transitorio. Durante el presente año, 1945, ingresarán a rentas las cantidades que se indican en el cálculo de entradas de la Ley de Presupuestos. El valor de las multas ingresará, durante el presente año, directamente a Rentas Generales de la Nación.
