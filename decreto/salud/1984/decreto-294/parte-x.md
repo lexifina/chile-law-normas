@@ -1,0 +1,1 @@
+Modifícase el decreto supremo N° 362, de 28 de Septiembre de 1983, del Ministerio de Salud, que aprueba el Reglamento sobre Enfermedades de Transmisión Sexual, incorporándose al artículo 2°, a continuación de la expresión "el linfogranuloma venéreo", la siguiente frase "el síndrome de inmuno deficiencia adquirida (SIDA),".
