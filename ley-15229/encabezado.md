@@ -1,0 +1,3 @@
+MODIFICA LAS LEYES QUE SEÑALA Y FIJA LAS PLANTAS DE FUNCIONARIOS DE LA DIRECCION GENERAL DEL CREDITO PRENDARIO Y DE MARTILLO
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
