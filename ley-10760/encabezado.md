@@ -1,0 +1,4 @@
+Ley núm. 10,760
+RECONOCE EL TIEMPO QUE INDICA A DON AUGUSTO ZAÑARTU P., PARA LOS EFECTOS DEL MONTEPIO DE QUE DISFRUTA DOÑA RAQUEL CARTAGENA VIUDA DE ZAÑARTU
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
