@@ -1,0 +1,11 @@
+Artículo 9º: Para poder acceder a la Beca de Estudios de la Municipalidad de Maipú, se deberán presentar los siguientes documentos:
+- Fotocopia de cédula de identidad.
+- Certificado de estudios del año o semestre académico anterior al que postula. Certificado o Concentración de Notas.
+- Certificado de matrícula correspondiente al año que postula.
+- Declaración jurada municipal de gastos mensuales de grupo familiar que conforma o liquidaciones de sueldo si es trabajador dependiente.
+- Certificado médico en caso de enfermedades que generen un gasto extraordinario al grupo familiar.
+- Documento que acredite el puntaje de la prueba PSU si corresponde.
+- Certificado de Alumno Regular del 2° semestre académico, para continuidad de beca, cada vez que sea necesario.
+- Ficha CAS.
+- Libreta de ahorro a nombre del postulante.
+- Formulario de postulación visado por asistente social.
