@@ -1,0 +1,3 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 150 exenta.- Santiago Febrero 21de 1991.- Vistos: El DFL No. 10/81 y el artículo No. 5 del Decreto No. 29 de 1991, ambos del Ministerio de Transportes y Telecomunicaciones Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias; las Resoluciones Exentas N°s. 2041 de 1987 y Sus modificaciones posteriores y 1094, de 1987, modificada por la 678, de 1989, todas de la Empresa el Acuerdo de Directorio No. 133/90 del 05 de diciembre de 1990; la Resolución No. 1050 de 1980, de la Contraloría General de la República y en uso de las atribuciones que me confiere la Resolución No. 453 de 1985 de la Empresa de Correos de Chile vengo en dictar la siguiente:
+Resolución:
