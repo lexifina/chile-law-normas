@@ -1,0 +1,1 @@
+Artículo Segundo.- Dependerá directamente de este Subsecretario el Comité de Asesoría y Coordinación Jurídica de la Junta de Gobierno, creado por decreto supremo N° 668, de 12 de Septiembre de 1973, del Ministerio de Defensa Nacional.
