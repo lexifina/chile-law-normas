@@ -1,5 +1,4 @@
 DELEGA FACULTAD DE CAMBIO DE SUJETO DE DERECHO DEL IMPUESTO A LOS TABACOS MANUFACTURADOS, EN OPERACIONES REALIZADAS EN ZONA FRANCA
-(Resolución)
 Santiago, 03 de Febrero de 1986.- Hoy se ha resuelto lo que sigue:
 Núm. 435 Ex.- Vistos: Lo dispuesto en el artículo 6°, letra A), N°s 1 y 3 y Art. 15° del Código Tributario; en el artículo 7°, letras b) e i), de la Ley Orgánica del Servicio de Impuestos Internos contenida en el artículo 1° del DFL N° 7, de 1980; en el artículo 3°, inciso sexto, del decreto ley N° 825, de 1974; la modificación introducida por el artículo 11° de la Ley N° 18.489, al artículo 8° del decreto ley N° 828, de 1974, y
 Considerando:
@@ -9,7 +8,7 @@ Considerando:
 3°.- Que, por su parte, el citado artículo 3° del decreto ley N° 825, de 1974, que se refiere a los contribuyentes de los impuestos a las ventas y servicios, en su inciso sexto dispone:
 "Asimismo, la Dirección a su juicio exclusivo, podrá imponer a los vendedores o prestadores de servicios exentos, la obligación de retener, declarar y pagar el tributo que corresponda a los adquirentes afectos o a determinadas personas que importen desde los recintos de Zonas Francas."
 4°.- Que el impuesto del decreto ley N° 828, de 1974 afecta a los elaboradores, fabricantes e importadores de cigarros, cigarrillos y tabacos elaborados, como sujetos de derecho del mismo.
-5°.- Que las operaciones que se realizan en Zonas Francas est n amparadas por presunción de extraterritorialidad aduanera, circunstancia que dificulta la aplicación del impuesto del rubro, que se soluciona mediante esta resolución, en virtud de la disposición modificatoria del artículo 8° del decreto ley N° 828, de 1974.
+5°.- Que las operaciones que se realizan en Zonas Francas están amparadas por presunción de extraterritorialidad aduanera, circunstancia que dificulta la aplicación del impuesto del rubro, que se soluciona mediante esta resolución, en virtud de la disposición modificatoria del artículo 8° del decreto ley N° 828, de 1974.
 6°.- Que para la mejor aplicación de las normas administrativas contenidas en el decreto ley N° 828, de 1974, su Reglamento e instrucciones del Servicio, hacen aconsejable que sean los Directores Regionales quienes deban hacer uso de esta atribución concedida en el inciso 2° del artículo 8° de la ley citada.
 7°.- Que, en consecuencia, esta Dirección Nacional estima conveniente delegar en los Directores Regionales de la Primera y Duodécima Región del país, la facultad que me confiere el artículo 8°, inciso segundo, del decreto ley N° 828, por tanto,
 Se resuelve:
