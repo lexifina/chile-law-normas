@@ -1,0 +1,8 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES PARA EL PERSONAL DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Núm. 962.- Santiago, 26 de octubre de 2001.- Vistos: La facultad que me confiere el artículo 32, Nº 8 de la Constitución Política de la República de Chile, lo dispuesto en los artículos Nºs. 45, 47 y 49 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, los artículos 27º al 47º de la ley Nº 18.834, Estatuto Administrativo, el decreto Nº 1.825 de 1998, del Ministerio del Interior que aprueba Reglamento de Calificaciones del personal afecto al Estatuto Administrativo, la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+Que, en el marco de la modernización del Estado, las políticas y programas impulsadas por el Gobierno tienen como objetivo central, entre otros, el fortalecimiento de las políticas de Recursos Humanos, para posibilitar de esta manera un mayor desarrollo personal y técnico de todos los funcionarios.
+Que, el mejoramiento de las remuneraciones se vincula necesariamente con una adecuada evaluación de desempeño, por lo que se requiere perfeccionar el sistema de Calificaciones existente.
+Que por lo anterior, se requiere elaborar un Reglamento Especial de Calificaciones aplicable a los funcionarios del Servicio de Registro Civil e Identificación, considerando las necesidades de este Servicio y ajustándose a la actual legislación vigente sobre la materia,
+D e c r e t o:
+Apruébase el siguiente Reglamento Especial de Calificaciones para el personal del Servicio de Registro Civil e Identificación, cuyo texto es el siguiente:
