@@ -1,6 +1,6 @@
 # Resolución 2615 EXENTA de 2004, Ministerio de Economía, publicado el 20 de septiembre de 2004
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=230444&idVersion=2004-11-09>
-- Date: 2004-11-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de noviembre de 2004 (2004-11-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=230444&idVersion=2005-03-04>
+- Date: 2005-03-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de marzo de 2005 (2005-03-04))
 - Text layer: html
 - Units: full text (no article headings found)
