@@ -1,0 +1,1 @@
+Inclúyese en la planta de la Subsecretaría de Relaciones Exteriores del Ministerio de Relaciones Exteriores y Comercio, a contar del 1.o de Julio de 1930, el cargo ad-honorem de Intérprete y Traductor Oficial de dicho Ministerio, y nómbrase para que lo desempeñe, a partir de la fecha indicada, a don Mariano Puga Vega.
