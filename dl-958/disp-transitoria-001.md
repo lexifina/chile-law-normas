@@ -1,1 +1,0 @@
-Artículo único transitorio.- La bonificación establecida en el Título II, que corresponda al mes de Marzo, deberá pagarse dentro del plazo de 10 días, contados desde la publicación del presente decreto ley.
