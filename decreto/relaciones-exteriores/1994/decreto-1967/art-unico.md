@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Complementación Económica para el Establecimiento de un Espacio Económico Ampliado, suscrito entre los Gobiernos de las Repúblicas de Chile y Ecuador el 20 de diciembre de 1994; cúmplase y llévese a efecto como Ley y publíquese en la forma establecida en la Ley N° 18.158.
