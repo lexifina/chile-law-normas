@@ -1,0 +1,1 @@
+Artículo único: Desígnase por el período legal de tres años, a contar de la total tramitación del presente decreto, en el Consejo Superior de Desarrollo Tecnológico de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt) a don Germán Antonio Reinhardt Vater, en la vacante dejada por expiración del plazo de nombramiento de don Alejandro Buschmann Rubio.
