@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION Nº 1.820 EXENTA, DE 2003, QUE FIJA PROCEDIMIENTO PARA APLICACION PRACTICA DEL PROGRAMA DE PAVIMENTACION PARTICIPATIVA
+Santiago, 24 de junio de 2004.- Hoy se resolvió lo que sigue:
+Núm. 2.646 exenta.- Visto: El D.S. Nº 114 (V. y U.), de 1994, y sus modificaciones, que reglamenta el Programa de Pavimentación Participativa, en especial lo dispuesto en su artículo 9º; la resolución exenta Nº 1.820 (V. y U.), de 2003 y sus modificaciones, que Fija Procedimiento para Aplicación Práctica del Programa de Pavimentación Participativa; la glosa presupuestaria 02 asociada al Subtítulo 31, II. Item 96 Programas Concursables, a) Pavimentos Participativos, y la resolución Nº 55, de 1992, en su texto refundido fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República, dicto la siguiente,
+Resolución:
