@@ -1,0 +1,1 @@
+Modifícase la resolución Nº254, (V. y U.), de 1999, que declaró Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción al laboratorio Dictuc S.A., en el sentido de incorporar a don Carlos Videla Cifuentes, ingeniero civil, como profesional responsable del Area Hormigón y Mecánica de Suelos.
