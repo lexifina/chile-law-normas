@@ -1,0 +1,1 @@
+Artículo único. Se declara que la falta de permiso para contraer matrimonio del teniente de Ejército, don Manuel Vargas Ravanal, no obsta para que su viuda, doña Olivia Reyes v. de Vargas, pueda gozar del montepío militar, con arreglo a la ley.
