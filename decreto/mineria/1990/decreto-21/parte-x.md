@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la Exposición-Latinoamericana de Minería, EXPOMIN'90, organizada por la Sociedad Nacional de Agricultura, a efectuarse en el recinto del Parque Cerrillos, Santiago, entre los días 15 y 20 de Mayo de 1990, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley No. 11.534.
