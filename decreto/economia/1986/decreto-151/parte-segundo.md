@@ -1,0 +1,1 @@
+Artículo segundo.- Las reas territoriales y las Condiciones de aplicación de los precios de nudo indicados en el artículo primero seran los establecidos en el Decreto No. 273, de 1984, del Ministerio de Economía, Fomento y Reconstrucción.
