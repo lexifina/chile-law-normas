@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las Modificaciones introducidas en los artículos: 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "La Castrina Salomón Sack", Unidad Vecinal No. 1, (ex-45), Comuna de San Joaquín (Ex San Miguel), aprobada por Decreto Supremo de Interior No. 841 de 1971, Diario Oficial 27.986 de 1971, Exp. 3746/71, Región Metropolitana.
+Inscríbase en los registros correspondientes.
