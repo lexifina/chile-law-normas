@@ -1,0 +1,1 @@
+ARTICULO 2°- Las personas que a la fecha de entrada en vigencia del presente Reglamento se encuentren afiliadas al Servicio de Bienestar, de conformidad con el Decreto Supremo N° 310, de 18 de Diciembre de 1972, del Ministerio del Trabajo y Previsión Social, conservarán la calidad de tal y la antigüedad que tenían para todos los efectos reglamentarios.
