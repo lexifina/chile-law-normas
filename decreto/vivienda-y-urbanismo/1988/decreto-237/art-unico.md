@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS No. 35, (V. y U.), de 1988, en el sentido de sustituir en el inciso primero de su artículo 1° reemplazado por DS No. 198, (V. y U.), de 1988, el vocablo "del Indice de Precios al Consumidor", por la expresión "de la variación del Indice de Precios al Consumidor".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
