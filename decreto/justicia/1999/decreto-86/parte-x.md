@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Comité Chileno de Museos, ICOM - Chile Corporación Cultural'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de marzo, 20 de octubre, y 30 de diciembre de 1998, otorgadas ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
