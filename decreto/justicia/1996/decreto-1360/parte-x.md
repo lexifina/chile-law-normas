@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Social y Cultural "Araucaria Número Ciento Treinta y Uno" de Curacautín", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de marzo de 1994 y 29 de octubre de 1996, otorgadas ante el Notario Público de Curacautín, doña María Elena Pezoa Contreras.
