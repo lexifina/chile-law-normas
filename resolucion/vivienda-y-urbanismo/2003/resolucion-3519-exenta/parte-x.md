@@ -1,0 +1,2 @@
+1. Fíjase, a contar del día 1º del mes siguiente a la fecha de publicación de la presente resolución en el Diario Oficial, en la cantidad de $2.000.- (dos mil pesos), IVA incluido, el valor de los Certificados de No Expropiación que otorgue la Secretaría Ministerial de Vivienda y Urbanismo de la Novena Región.
+2. Los valores que la Seremi IX Región recaude por este concepto, constituirán ingresos propios de la Subsecretaría de Vivienda y Urbanismo.
