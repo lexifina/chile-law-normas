@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 1.459, de junio de 2003, en el sentido que se sustituye el Nº 1 por el siguiente:
+"1. Reconócese el sistema de inspección aplicado por el Servicio de Inspección y Seguridad Alimentaria, del Departamento de Agricultura de los Estados Unidos de Norteamérica, en relación con el faenamiento de carnes bovina, ovina, porcina y productos cárnicos procesados de estas especies, destinadas al mercado de Chile."
