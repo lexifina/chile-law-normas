@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la "Fundación Manuel de Salas", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada Fundación en los términos en que dan testimonio las escrituras públicas de fechas veintitrés de Octubre de mil novecientos sesenta y dos y veinte de Agosto de mil novecientos sesenta y tres, otorgadas ante el notario de Santiago don Luis Azócar Alvarez.
