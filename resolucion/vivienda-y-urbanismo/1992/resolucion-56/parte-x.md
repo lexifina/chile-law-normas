@@ -1,0 +1,2 @@
+1°.- Prorrógase por un plazo de noventa días, a contar del 10 de Julio de 1992 y hasta el 07 de Octubre de 1992, inclusive, la postergación de los Permisos de Subdivisión Loteo o Urbanización Predial y de Construcción en el sector comprendido entre el Río Mapocho, calle Mapocho, Avda. Norte Sur y Avda. Matucana, para los usos de talleres de todo tipo, bodegas y hoteles que no sean de turismo.
+2°.- La presente Resolución deberá ser publicada en el DO y en un Diario de los de mayor circulación en la Comuna.
