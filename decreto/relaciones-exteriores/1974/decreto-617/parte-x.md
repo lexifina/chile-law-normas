@@ -1,0 +1,2 @@
+1.- Apruébase la Garfa-Convenio que establece las bases de cooperación entre el Gobierno de la República de Chile y la Organización Panamericana de la Salud/Organización Mundial de la Salud, para llevar a cabo un curso para la- capacitación de personal en planificación regional de la salud y en planificación regional Intersectorial para la República de Chile, suscrita el 26 de Agosto de 1974,
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio a que se refiere el número 1 del presente decreto.
