@@ -1,0 +1,6 @@
+# Resolución 1742 EXENTA de 2004, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACION A SUBSIDIO HABITACIONAL RURAL (PRIMER LLAMADO 2004, I LLAMADO 2004 A POSTULACION COLECTIVA PARA LA CONSTRUCCION DE VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES Y LLAMADO 1-2004 A POSTULACION CON PROYECTOS DE MEJORAMIENTO DE LA VIVIENDA RURAL EXISTENTE). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION REGIONAL Y POR TIPO DE POSTULACION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=225192&idVersion=2004-05-17>
+- Date: 2004-05-17 (LeyChile (BCN), versión «Texto Original» vigente desde el 17 de mayo de 2004 (2004-05-17); publicada en el Diario Oficial el 17 de mayo de 2004, promulgada el 12 de mayo de 2004)
+- Text layer: html
+- Units: full text (no article headings found)
