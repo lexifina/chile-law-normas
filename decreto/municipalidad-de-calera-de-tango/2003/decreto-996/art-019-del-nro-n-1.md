@@ -1,0 +1,2 @@
+Artículo 19: Los vecinos deberán hacer entrega de los residuos en receptáculos, depósitos, recipientes, contenedores o bolsas que cumplan con lo establecido en los artículos 11 y 18 de la presente ordenanza, en los horarios fijados por la municipalidad para su retiro por parte del servicio de aseo.
+En consecuencia, los receptáculos o bolsas se deberán dejar en la vía pública a la hora fijada para el paso del camión recolector. En el caso de usar depósitos para basura, éstos deben ser guardados una vez vaciados, salvo excepciones debidamente calificadas por el municipio.

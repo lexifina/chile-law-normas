@@ -1,0 +1,1 @@
+Artículo 2: La presente ordenanza tiene por objetivo incentivar a quienes viven, laboran o visitan esta comuna a que conozcan y respeten sus disposiciones, contribuyendo así en el mantenimiento del aseo de las vías y lugares de uso público y de la comuna en general.
