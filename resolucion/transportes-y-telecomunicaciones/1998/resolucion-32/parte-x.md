@@ -1,0 +1,2 @@
+1.- Pónese en vigencia a contar del 1º de noviembre de 1998, las tarifas autorizadas fijar por D.S. (T.T. y T.T.) Nº 273, de 26 de diciembre de 1997, publicado en el Diario Oficial el 2 de marzo de 1998, para el Puerto de Chacabuco.
+2.- Las tarifas que se ponen en vigencia por la presente resolución, se aplicarán sólo a los servicios que comiencen a prestarse a partir de esa fecha, debiendo cobrarse aquellos que comenzaron a prestarse antes de su vigencia, de acuerdo con la tarifa que les era aplicable en ese momento.
