@@ -1,0 +1,1 @@
+1. Póngase término a la Concesión de Uso Gratuito en favor de la Corporación ''Las Asambleas de Dios de Chile'', otorgada mediante resolución exenta Nº 159, de fecha 10 de mayo de 2000, por esta Secretaría Regional Ministerial, sobre el inmueble fiscal ubicado en Av. La Palmilla Nº 4140, comuna de Conchalí, provincia de Santiago, Región Metropolitana.
