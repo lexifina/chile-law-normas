@@ -1,0 +1,2 @@
+Artículo 8º.- Agrégase al final del Art. 22 del Plan Intercomunal aprobado por D.S. 30 del año 1965, el siguiente nuevo inciso:
+"Los proyectos que se emplacen en la Zona AEU-2 pertenecientes al borde costero de la comuna de Puchuncaví, deberán contemplar una vía de penetración hacia el borde costero de acuerdo a las condiciones geográficas que presente cada sector, considerando en el remate de los accesos vehiculares un área de estacionamientos dimensionados en relación a la jerarquía de la vía correspondiente."
