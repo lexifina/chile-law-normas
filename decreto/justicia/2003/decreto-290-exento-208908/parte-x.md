@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo para la Integración y el Intercambio Cultural con los Chilenos y Extranjeros en el Mundo y sus Etnias", que podrá usar también el nombre "O.N.G. Reencuentro", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº1940, con fecha 13 de septiembre de 2002 y la escritura pública de fecha 5 de noviembre de 2002, otorgados ante el Notario Público de Santiago, don Cosme Fernando Gomila Gatica.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
