@@ -1,0 +1,1 @@
+Artículo 4.° Los encasillamientos de los funcionarios que se efectúen de acuerdo con la presente ley, no significarán ascenso para los efectos de lo dispuesto en el artículo 74.°, del Estatuto Administrativo.
