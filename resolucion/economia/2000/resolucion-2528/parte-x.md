@@ -1,0 +1,2 @@
+Por resolución Nº 2.528, de 17 de noviembre de 2000, de esta Subsecretaría, autorízase a PESQUERA APOSTOL SANTIAGO S.A. y Armador ApOstol S.A. para continuar desarrollando actividades pesqueras con la nave ''Kofuku Maru Nº58'', en el área marítima comprendida entre la I y XI Regiones, por fuera del área de reserva artesanal, donde podrá capturar con red de enmalle el recurso Pez espada.
+Déjase sin efecto las resoluciones Nº 1.429 de 1987 y Nº 528 de 1992, ambas de esta Subsecretaría, que autorizaron a Pesquera Montemar Norte S.A. para operar dicha nave.
