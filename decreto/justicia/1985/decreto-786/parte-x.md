@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir, a sus estatutos la entidad denominada "Club Alem n de Excursionismo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+2.500 de fecha 18 de noviembre de 1929, en los términos de que dan testimonio las escrituras públicas de 07 de octubre de 1983 y 01 de abril y 08 de julio de 1985, otorgadas ante el Notario Público de Santiago, don Enrique Morgan Torres.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, en lo sucesivo la corporación se denominará "Club Alemán Andino", que también podrá usar el nombre de "Deutscher Andeuverein".
