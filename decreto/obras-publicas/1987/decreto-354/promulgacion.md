@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese y tómese razón.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Bruno Siebert Held, Mayor General, Ministro de Obras Públicas.- Norman Bull de la Jara, Ministro de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Nidia Grossi Guaita, Secretario General.
