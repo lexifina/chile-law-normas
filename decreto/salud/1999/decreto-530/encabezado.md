@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 47, DE 1984
+Núm. 530.- Santiago, 23 de agosto de 1999.- Visto: Lo dispuesto en los artículos 1º, 2º, 3º, 32, 34, 77 letras e) y f) y en el Libro Décimo del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en los artículos 1º, 4º, 16 y 17 del decreto ley Nº 2.763 de 1979 y teniendo presente las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República, y
+Considerando: La necesidad de regular la circulación pública de los perros guías de personas ciegas que, por la función que cumplen, incluye ámbitos no habituales para estos animales, como espacios cerrados, lugares públicos, etc., de modo de permitirles la capacidad de desplazamiento que requiere el cumplimiento de su función cautelando que ello se haga en condiciones de seguridad sanitaria para la población,
+D e c r e t o:
