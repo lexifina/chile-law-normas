@@ -1,0 +1,1 @@
+Artículo transitorio. Dentro de quinto día de la promulgación de la presente ley, deberán volver a los cargos que tenían al 1.o de agosto de 1946, los empleados que hubieren sido alejados de ellos por cualquier motivo, siempre que no haya sido por comisión de delito.
