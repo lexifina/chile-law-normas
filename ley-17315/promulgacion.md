@@ -1,0 +1,2 @@
+Santiago, a veinticuatro de Julio de mil novecientos setenta.- EDUARDO FREI MONTALVA.- Andrés Zaldívar L.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Victoria Arellano S., Subsecretaria de Hacienda suplente.
