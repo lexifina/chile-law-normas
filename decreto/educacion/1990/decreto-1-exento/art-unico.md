@@ -1,0 +1,1 @@
+Artículo único: Autorízase al Instituto Profesional de Ciencias y Artes "Incacea", organizado por la Sociedad de Responsabilidad Limitada "Sociedad de Educación y Cultura Incacea Limitada", a impartir carreras profesionales en el área de Ciencias Sociales, sin perjuicio de las anteriormente autorizadas por Decreto Exento Nº 10, de 1989 del Ministerio de Educación Pública.
