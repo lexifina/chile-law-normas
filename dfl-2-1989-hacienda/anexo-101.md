@@ -646,51 +646,14 @@ N° 6. Se comprenderá
 en la denominación
 "equipaje" de la
 subpartida 0009.01:
-a) Los artículos de
-viaje, prendas
-de vestir,
-artículos eléctricos
-de tocador y
-artículos de uso
-personal o de adorno,
-gastados y usados,
-y que sean
-apropiados al uso y
-necesidad ordinarios
-de la persona
-que los importe y
-no para su venta.
-Quedan expresamente
-excluidos de la
-enumeración
-anterior el
-mobiliario de casa
-de todo orden,
-servicio de
-mesa, mantelería,
-lencería, cuadros,
-instrumentos
-musicales, aparatos
-o piezas de
-radiotelegrafía o
-telefonía,
-instrumentos o
-aparatos para
-reproducir la
-voz, la música y
-la visión, las
-instalaciones de
-oficinas, repuestos y
-artefactos eléctricos
-y, en general,
-todo aquello que
-pueda reputarse
-como mercancía
-susceptible de vender,
-como las piezas
-enteras de
-cualquier tejido
-u otros artículos.
+a) Los artículos, nuevos
+o usados, que porte un
+viajero para su uso
+personal o para obsequios,
+con exclusión de mercancías
+que por su cantidad o valor
+hagan presumir su
+comercialización.
 b) Los objetos de
 uso exclusivo para
 el ejercicio de
@@ -709,9 +672,22 @@ puros y 2.500
 centímetros
 cúbicos de
 bebidas alcohólicas.
-N° 7. Las
-mercancías de la
-subpartida 0009.03,
+El Director Nacional de
+Aduanas determinará,
+mediante una resolución
+de aplicación general,
+los objetos que pueden
+ser incluidos dentro del
+concepto de equipaje,
+cuando son portados por
+residentes o no residentes,
+tales como prismáticos,
+teléfonos celulares o móviles,
+cámaras fotográficas u otros
+objetos que habitualmente
+portan los viajeros.
+N° 7. Las mercancías de
+la subpartida 0009.03,
 deberán consistir
 en productos
 alimenticios,
