@@ -1,0 +1,1 @@
+Artículo 14.- El certificado nacional de arqueo y el de desplazamiento liviano para las naves y artefactos navales mayores, será otorgado por el Director General o el Oficial designado para el efecto por aquél. Para las naves y artefactos navales menores, el certificado pertinente será otorgado por el Capitán de Puerto competente.
