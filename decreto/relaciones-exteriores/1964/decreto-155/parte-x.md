@@ -1,0 +1,10 @@
+1.- Apruébase el "Programa de Asistencia Técnica Chile - California", de acuerdo con el Convenio suscrito, con fecha 6 de Diciembre de 1963, por el Embajador de Chile en los Estados Unidos de América y el Administrador de la Agency for International Development (A. I. D.) de los Estados Unidos, para la realización de Proyectos de Asistencia Técnica a Organizaciones del Gobierno de Chile;
+2.- Declárase que el Director de Presupuestos del Ministerio de Hacienda está facultado para firmar los acuerdos complementarios que, dentro del contexto del Convenio a que se refiere el número anterior, deberá perfeccionarse con el objeto de especificar en detalle los proyectos de Asistencia Técnica que habrán de realizarse.
+3.- La declaración a que se refiere en el número anterior comprenderá los siguientes proyectos, cuyo desarrollo será de responsabilidad de los Organismos que se indican:
+a) Planificación y preparación de Proyectos, a cargo de la Dirección de Presupuestos;
+b) Extensión agrícola, a cargo de la Dirección de Agricultura y Pesca del Ministerio de Agricultura;
+c) Desarrollo integral de la hoya hidrográfica del río Maulé, a cargo de la Secretaría General del Consejo Superior de Fomento Agropecuario;
+d) Recursos humanos y Planificación de la Educación a cargo de la Comisión de Planeamiento Integral de la Educación;
+e) Planificación y Diseño de Caminos, a cargo de la Dirección de Vialidad del Ministerio de Obras Públicas;
+4.- Autorízase, al Director General de Agricultura y Pesca, al Secretario General del Consejo Superior de Fomento Agropecuario, presidente de la Comisión de Planeamiento Integral de la Educación y al Director de Vialidad y en su caso, para firmar, conjuntamente con el Director de Presupuestos, los proyectos específicos en que le cabe participación; y
+5.- Los gastos que demande la realización del "Programa de Asistencia Técnica Chile - California" en Chile se financiarán durante el año 1964 con los fondos consultados en los Item 08/02/23 y 13/04/112 del Presupuesto Fiscal vigente.
