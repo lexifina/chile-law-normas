@@ -1,0 +1,2 @@
+1º.- Compleméntase el punto 7 de la resolución Nº 1.179 de 1981, citada precedentemente, agregándose lo siguiente como párrafo último:
+"Autorízase el transporte al Sur de las Barreras Fitosanitarias de productos hortofrutícolas producidos en la I Región, amparados por una Guía de Libre Tránsito otorgada por el SAG que consigne que han sido sometidos a los tratamientos cuarentenarios aprobados por la División de Protección Agrícola de dicho Servicio para el control de Ceratitis capitata.
