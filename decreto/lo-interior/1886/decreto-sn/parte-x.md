@@ -1,0 +1,1 @@
+Se prohibe desde esta fecha toda comunicacion con la República Arjentina por la cordillera de los Andes. Solo la correspondencia será recibida en los resguardos e introducida previa las medidas de precaucion que el Ministerio de lo Interior determine.
