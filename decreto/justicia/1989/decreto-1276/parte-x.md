@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada Círculo de Amigos de Carabineros la que podrá también usar el nombre de Círculo de Alguaciles de Río Negro Purranque con domicilio en la provincia de Osorno, Décima, Región de Los Lagos.
+2.- Apruébanse los estatutos para los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 05 de septiembre de 1988 y 16 de mayo y 07 de septiembre de 1989, otorgadas ante el Notario Público de Río Negro, doña María Lidia Díaz Díaz.
+Tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República.- Hugo Rosende Subiabre, Ministro de Justicia.
