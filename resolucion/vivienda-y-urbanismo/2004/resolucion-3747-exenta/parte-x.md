@@ -1,0 +1,20 @@
+1º.- Declárese a contar de la fecha de publicación en el Diario Oficial de la presente resolución, como reservados los actos y documentos que a continuación se indican:
+I. DECLARACION DE RESERVADO BASADO EN LA PROTECCION DE INTERESES PUBLICOS.
+Actos y documentos reservados:
+1.- Actos relativos a la administración de cuentas
+de administradores de la plataforma de la red
+informática del sector vivienda.
+2.- Documentos de respaldo de procesos de
+licitación o contratación, hasta su
+adjudicación o formalización del contrato.
+3.- Peritajes, estudios e informes técnicos e
+informes en derecho, respecto de materias cuyo
+conocimiento pueda impedir u obstaculizar
+gravemente el ejercicio de la acción
+administrativa.
+II. DECLARACION DE RESERVA BASADA EN LA PROTECCION DE INTERESES PRIVADOS DE LOS ADMINISTRADOS.
+Actos y documentos reservados:
+1. Antecedentes de funcionarios que son custodiados en el Departamento de Administración y/o en la Unidad de Personal.
+2. Informes y documentos relativos a antecedentes personales de los postulantes a los programas habitacionales del Sector y de su grupo familiar.
+3. Antecedentes personales de los participantes en concursos públicos de selección de personal.
+4. Carpetas de antecedentes personales y de salud de menores que asistan al Jardín Infantil.
