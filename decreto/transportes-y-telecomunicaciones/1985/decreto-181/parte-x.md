@@ -1,0 +1,1 @@
+Prorrógase hasta el 05 de Junio de 1986, el plazo para la iniciación del servicio señalado en el Artículo 10° del Decreto Supremo N° 161 de fecha 27 de Noviembre de 1984 del Ministerio de Transportes y Telecomunicaciones, que otorgó a don Freddy Arancibia Fern ndez concesión de radiodifusión sonora en Onda Media para la ciudad de Copiapó.
