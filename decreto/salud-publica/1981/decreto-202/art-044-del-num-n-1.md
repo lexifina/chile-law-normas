@@ -1,0 +1,1 @@
+Artículo 44°.- En caso de renuncia del profesional en la entrega de los antecedentes que se refiere la letra d) del artículo 21°, el Servicio de Salud o la Comisión de Medicina Preventiva e Invalidez, decidirá sin ellos sobre la licencia.

@@ -1,0 +1,1 @@
+Artículo 17°.- A la Comisión de Medicina Preventiva e Invalidez del Servicio de Salud respectivo, competerá el estudio y autorización de las licencias médicas a que se refiere el artículo 30° de este reglamento.

@@ -1,0 +1,3 @@
+Artículo 33°.- El profesional deberá mantener un registro de los pacientes a los cuales ha otorgado licencias médicas, con los antecedentes que le dieron origen. El profesional deberá verificar la identidad del paciente al extender la licencia.
+Del mismo modo, deberá informar a los Servicios de Salud o a las Comisiones de Medicina Preventiva e Invalidez, de los antecedentes clínicos que obren en su poder, en caso que éstos los requieran para el dictamen de autorización de la licencia, dentro de las 48 horas siguientes a dicho requerimiento.
+En caso que el profesional no otorgue la información requerida, el Servicio de Salud o la Comisión decidirá sin dicho antecedente.
