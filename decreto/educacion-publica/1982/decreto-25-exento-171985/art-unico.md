@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por los años lectivos 1983 y 1984, la vigencia del decreto supremo de Educación N° 187, de 1974, que aprobó los programas de estudio para la Educación Parvularia, Nivel de Transición.
