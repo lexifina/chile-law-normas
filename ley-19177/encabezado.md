@@ -1,0 +1,3 @@
+MODIFICA DECRETO LEY N° 3.500, DE 1980, EN MATERIA DE EXIGIBILIDAD DEL BONO DE RECONOCIMIENTO, CONSIDERANDO REALIZACION DE TRABAJOS PESADOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
