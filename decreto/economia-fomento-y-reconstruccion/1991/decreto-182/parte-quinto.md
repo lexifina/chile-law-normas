@@ -1,0 +1,1 @@
+Artículo 5º.- Copias de los planos de servidumbres, de los planos generales de las obras, de la memoria explicativa de las mismas y de los demás antecedentes técnicos, que pasan a formar parte del presente decreto, quedarán archivadas en la Superintendencia de Electricidad y Combustibles.
