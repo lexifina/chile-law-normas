@@ -1,0 +1,3 @@
+1.- Desígnase a la señora Carmen Luz Guarda Andersch, RUT;
+6.066.775-6, Director Grado 4° del Escalafón Directivo de la Dirección General de Relaciones Económicas Internacionales y a la señora Lilia Rodríguez Pizarro RUT; 4.770.298-4, Profesional Grado 5° del Escalafón profesional de la Dirección General de Relaciones Económicas Internacionales, como integrantes en calidad de titular y subrogante, respectivamente, de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, en representación del Ministerio de Relaciones Exteriores.
+2.- Déjanse sin efecto las Resoluciones del Ministerio de Relaciones Exteriores N°s 43 y 285, de 1990 y 1991, respectivamente.
