@@ -12,4 +12,4 @@ Avda. Canal de la Luz 21 Norte - 20 Norte
 31 Sur Avda. Colín - 4 Poniente
 111/2 Sur 33 Oriente - 34 Oriente
 34 Oriente 111/2 Sur - 12 Sur
-311/2 Oriente 8 Sur - 6 Sur
+311/2 Oriente B 8 Sur - 6 Sur
