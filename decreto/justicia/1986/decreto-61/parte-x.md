@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Villa Arenas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de enero, 08 de noviembre y 09 de diciembre de 1985, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera y la última, y ante don Fernando Ureta Alamos, suplente del anterior, la segunda.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
