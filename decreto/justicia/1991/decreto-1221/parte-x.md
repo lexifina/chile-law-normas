@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de San Javier", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 81, con fecha 06 de diciembre de 1990 y la escritura pública de 20 de agosto de 1991, ambos ante el Notario Público de San Javier de Loncomilla, don Gerardo Navarro Escala.
