@@ -1,0 +1,5 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO EN SENTIDO QUE INDICA
+Santiago, 10 de Febrero de 1986.- Hoy se decretó lo que sigue:
+Núm. 27.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No. 1.305 de 1976; los artículos 36° y 37° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 557 de la Ordenanza General de Construcciones y Urbanización; el Ordinario No. 1440, de 04 de Septiembre de 1985, de la I. Municipalidad de La Florida; el Ordinario No. 942, de 12 de Septiembre de 1985, de la I. Municipalidad de San Bernardo; el Ordinario No. 1519, de 20 de Septiembre de 1985, de la I. Municipalidad de Puente Alto; el Ordinario No.
+23/1036, sin fecha, de la I. Municipalidad de La Pintana; el Ordinario No. 243, de 28 de Enero de 1986, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el Ordinario No. 050, de 04 de Febrero de 1986, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
