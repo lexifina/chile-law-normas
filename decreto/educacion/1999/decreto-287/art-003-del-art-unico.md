@@ -1,0 +1,1 @@
+Artículo 3º: La coordinación del Programa de Perfeccionamiento Fundamental de Docentes, en el marco del presente reglamento, estará a cargo de un Coordinador Nacional, quien será asesorado por un Comité Técnico Ministerial designado por el Ministro de Educación, de carácter consultivo, que participará en la programación, puesta en marcha, desarrollo y evaluación del programa.
