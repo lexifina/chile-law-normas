@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Diego de Almeyda" a la Escuela Particular No. 135, ubicada en la calle Santiago No. 1244 de la localidad de Tierras Blancas, comuna de Coquimbo, provincia de Elqui, IV Región de Coquimbo.
