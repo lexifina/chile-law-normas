@@ -1,0 +1,2 @@
+Artículo 10º: El Registro se llevará y estará disponible a través de medios electrónicos. No obstante la citada información también podrá ser llevada y requerida en forma manual.
+Cualquier persona podrá solicitar a la Municipalidad, la información contenida en el Registro, el cual tiene el carácter de público, conforme a las normas generales sobre la materia. En todo caso el citado registro estará siempre a disposición de la Contraloría General de la República, para los fines de fiscalización.
