@@ -1,0 +1,4 @@
+DICTA ORDENANZA PARA EL HORARIO DE FUNCIONAMIENTO DE LOS NEGOCIOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS
+Núm. 694 exento.- Quellón, 28 de abril de 1999.- Vistos: La necesidad de fijar normas básicas sobre el horario de funcionamiento de expendio de bebidas alcohólicas; las facultades que otorgan a las municipalidades las normas del artículo Nº 58 letra ñ) de la ley 18.695 vigente; el acuerdo del Concejo Municipal adoptado en sesión extraordinaria Nº 7/99 de fecha 4 de abril de 1999 y en sesión ordinaria Nº 11/99 de fecha 22 de abril de 1999; lo dispuesto en la ley 17.105 sobre alcoholes y las facultades que confiere la ley 18.695, Orgánica Constitucional de Municipalidades, vigente, y en ejercicio de las atribuciones que me confiere la citada ley,
+D e c r e t o:
+ORDENANZA PARA EL HORARIO DE FUNCIONAMIENTO DE LOS NEGOCIOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS DE LA COMUNA
