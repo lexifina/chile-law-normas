@@ -1,8 +1,0 @@
-Por resolución No. 628, de 16 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Jaime Luis Bravo Quezada, R.U.T. No. 7.834.981-6, domiciliado en la ciudad de Puerto Montt, calle Las Lumas No. 169, Población Techo para Todos, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Sector Bancos de Coihuín, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 24.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1743 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice: A Latitud: 41° 29' 57,00" S Longitud: 72° 52' 48,00" W
-Vértice: B Latitud: 41° 29' 56,00" S Longitud: 72° 52' 45,00" W
-Vértice: C Latitud: 41° 30' 01 00" S Longitud: 72° 52' 12,00" W
-Vértice: D Latitud: 41° 30' 06,00" S Longitud: 72° 52' 42,00" W
-Vértice: E Latitud: 41° 30' 04,00" S Longitud: 72° 52' 48,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
-Se declara la caducidad de la resolución No. 1452, de 1989, de esta Subsecretaría, que autorizó al peticionario para iniciar actividades pesqueras, de conformidad a lo dispuesto en el Artículo 6° del Decreto Supremo No. 175, de 1980, del Ministerio de Economía, Fomento y Reconstrucción.
