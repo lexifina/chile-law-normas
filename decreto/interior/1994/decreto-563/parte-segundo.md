@@ -1,0 +1,1 @@
+Artículo segundo: En el cumplimiento de la labor antes referida, el Sr. Intendente Regional indicado podrá actuar con la colaboración del funcionario de esa Intendencia que él designe y acordar los actos que sean necesarios para dicho fin.
