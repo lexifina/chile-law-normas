@@ -1,0 +1,4 @@
+MODIFICA DECRETO No. 683, DE 1970
+Núm. 1.166.- Santiago, 26 de Diciembre de 1985.- Vistos: Lo dispuesto en el artículo 32 No. 8 de la Constitución Política del Estado; el artículo 48 de la ley No. 17.318, publicada en el Diario Oficial de 01 de Agosto de 1970, que fija el texto actual del artículo único de la ley No. 15.172; el Convenio suscrito entre Carnegie Institution of Washington y la Universidad de Chile, de fecha 31 de Julio de 1969; el Convenio celebrado con fecha 06 de Noviembre de 1963, entre el Gobierno de Chile y la Organización Europea para la Investigación Astronómica del Hemisferio Austral (E.S.O.), publicado en el Diario Oficial de 04 de Abril de 1964, Decreto No. 2.940, de 1965, modificado por los Decretos No. 455, de 1984, y 25 de 1985, y
+Considerando: La necesidad de precisar adecuadamente las franquicias de índole tributaria que favorecen a la Carnegie Institution of Washington en el desarrollo de su actividad en el país,
+Decreto:
