@@ -1,0 +1,1 @@
+Artículo Primero: La bonificación por estímulo correspondiente a los años 1996 y 1997, se cancelará de una vez, acumulada a la cuota o cuotas correspondientes de 1998, en el mes siguiente más próximo, una vez concluido el trabajo de la Junta Calificadora Central convocada especialmente para estos efectos.
