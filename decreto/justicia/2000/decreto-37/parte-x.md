@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Hermanos Apostólicos del Nombre de Jesús en Chile'' con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de agosto de 1998 y 11 de agosto de 1999, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
