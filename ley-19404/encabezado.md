@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES AL DECRETO LEY N° 3.500, DE 1980, Y DICTA NORMAS RELATIVAS A PENSIONES DE VEJEZ, CONSIDERANDO EL DESEMPEÑO DE TRABAJOS PESADOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
