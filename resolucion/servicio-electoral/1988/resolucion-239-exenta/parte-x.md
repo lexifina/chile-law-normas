@@ -1,0 +1,2 @@
+1. Créase a partir del 01 de Abril de 1988, en la Comuna de Lumaco, localidad de Capitán Pastene, una Junta Inscriptora, que tendrá territorio jurisdiccional el que se establece en el número segundo.
+2. En mérito a lo resuelto, en la actual Circunscripción Electoral de Lumaco funcionarán dos Juntas Inscriptoras con la jurisdicción que se indica: Una en Lumaco con jurisdicción sobre el territorio correspondiente a la Circunscripción Civil del mismo nombre; y una en Capitán Pastene con idéntico territorio jurisdiccional a la Circunscripción Civil de idéntico nombre.
