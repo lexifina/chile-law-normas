@@ -1,0 +1,3 @@
+MODIFICA DECRETO (M) N° 680, DE 1985, QUE APROBO EL "REGLAMENTO DE TITULOS PROFESIONALES Y PERMISOS DE EMBARCO DE OFICIALES DE LA MARINA MERCANTE Y DE NAVES ESPECIALES".
+Núm. 823.- Santiago, 5 de Noviembre de 1991.- Visto: Lo manifestado por la Comandancia en Jefe de la Armada en su Oficio Reservado N° 12600/B-764, de 29 de Agosto de 1991; lo dispuesto en el Título V del decreto ley N° 2.222 de 1978, Ley de Navegación, y en el artículo 3° del D.F.L. N° 292, de 1953, modificado por ley 18.011; y las atribuciones que me confiere el N° 8 del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
