@@ -1,0 +1,1 @@
+Anótese, comuníquese, tómese razón, regístrese y publíquese.- Por orden de S.E. el Presidente de la República, Luis Pareto González, Intendente Región Metropolitana.- Carlos Guzmán Baigorria, Ministro de Fe.
