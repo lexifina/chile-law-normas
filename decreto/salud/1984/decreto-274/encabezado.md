@@ -1,0 +1,4 @@
+APRUEBA RESOLUCION N° 425, DE 1984, DEL SERVICIO DE SALUD MAULE, QUE CONCEDE ASIGNACION DE ESTIMULO POR TRABAJO EN CONSULTORIO A PROFESIONALES FUNCIONARIOS QUE SEÑALA
+Santiago, 30 de Agosto de 1984.- Hoy se decretó lo que sigue:
+Núm. 274.- Visto: Lo establecido en los artículos 9° letra b) de la Ley N° 15.076 y 27 letra A) de su reglamento, aprobado por decreto supremo N° 110, de 1963, del Ministerio de Salud; en el artículo 2° del decreto con fuerza de Ley N° 68, de 1960; en la resolución N° 5, de 09 de Enero de 1984, del Ministerio de Salud; en la resolución N° 425, de 31 de Julio de 1984, del Servicio de Salud Maule; en el artículo 62 del decreto ley N° 2.763, de 1979,y teniendo presente las facultades contempladas en ese mismo decreto ley y las que me otorga el artículo 32 N° 8, de la Constitución Política del Estado,
+Decreto:
