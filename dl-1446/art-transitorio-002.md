@@ -1,0 +1,1 @@
+Artículo 2°.- Los reglamentos a que se refiere el presente decreto ley serán sometidos a la aprobación del Presidente de la República antes del 1° de Noviembre de 1976, por el Ministro del Trabajo y Previsión Social.
