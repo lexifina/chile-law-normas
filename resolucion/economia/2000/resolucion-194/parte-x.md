@@ -1,3 +1,0 @@
-1.- Modifícase el numeral 1 de la resolución Nº 2.228 de 1999, de esta Subsecretaría, que autorizó a Sociedad Pesquera Coloso S.A., RUT Nº 93.065.000-5, domiciliada en la ciudad de Santiago, Avenida El Bosque Norte Nº 0440, Piso 10, Las Condes, en el sentido de señalar que el arqueo autorizado a la nave "Llay Llay" ha sido efectuado bajo metodología nacional y por un valor de T.R.G. 209, y no como allí se indica.
-2.- La presente resolución deberá publicarse en extracto en el Diario Oficial dentro del plazo de 30 días contados desde su fecha y quedará sin efecto si no se publica en el plazo señalado.
-3.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
