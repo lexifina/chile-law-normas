@@ -1,0 +1,2 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVAS SUBROGANCIAS DE DIRECTOR DE SERVICIO DE SALUD QUE INDICA Núm. 1.148.- Santiago, 26 de Abril de 1994.- Visto: lo dispuesto en los Arts. 4° inciso séptimo, 14° y 75° letra a) de la Ley N° 18.834, Decreto Supremo N° 1.438 de 1992 del Ministerio de Salud y las facultades que me confiere el Art. 32 N° 12 de la Constitución Política de la República de Chile;
+Decreto:
