@@ -1,0 +1,1 @@
+Rectifícase el nombre de la facultada para cobrar la pensión de doña Alejandra Emma Merino Ojeda, otorgada por gracia, mediante decreto supremo de Interior Nº1.826, de 19 de abril de 1999, en el sentido de dejar establecido que el nombre correcto es Ema Isabel Ojeda Moyano, y no Olga Isabel Ojeda Moyano como se consignó en el citado documento.
