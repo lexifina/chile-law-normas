@@ -1,0 +1,1 @@
+Apruébase el Plano N° 93.003, confeccionado por el Departamento de Mensura de la Dirección de Tierras y Bienes Nacionales, de este Ministerio, que se refiere al plano de la Población "Villa Vista Hermosa", de la comuna y departamento de Puerto Montt, provincia de Llanquihue.
