@@ -1,0 +1,9 @@
+Todos aquellos salarios, beneficios, conquistas y/o regalías contenidos en convenios colectivos, contratos colectivos, actas de avenimiento o fallos arbitrales que hayan vencido o continúen venciendo con posterioridad al 21 de Abril de 1972, se reajustarán por el período comprendido entre la fecha de vencimiento respectiva y el 31 de Diciembre de 1972, de acuerdo a la siguiente modalidad:
+a) Los salarios al día y/o a trato vigente al 9 de Abril de 1972, se reajustarán en un 4% (cuatro por ciento) por cada mes contado desde la fecha de vencimiento del convenio colectivo, contrato colectivo, acta de avenimiento o fallo arbitral, hasta el 31 de Diciembre de 1972.
+Los días que excedan a los meses completos incrementarán el porcentaje total de reajuste en forma proporcional a la fracción de mes correspondiente.
+b) Los beneficios, conquistas y/o regalías que, establecidos de los referidos documentos, se expresen en cantidades de dinero se reajustarán en un porcentaje igual al que resulte de acuerdo con lo indicado en la letra a).
+Aquellos beneficios que fueron establecidos o reajustados con motivo de la resolución N° 1, se mantendrán hasta el 31 de Diciembre de 1972. Sin embargo, si al aplicarse el porcentaje de reajuste establecido en esta resolución los beneficios, conquistas y/o regalías resultaren superiores a los señalados en la resolución N° 1, deberá otorgarse el beneficio más alto.
+Firman los miembros de esta Comisión, según la representación que invisten, señores:
+Representantes de los empleadores: Víctor Valech Sarquis, Pedro Stein Fleischi, Gonzalo López Samaniego.
+Representantes de los trabajadores: Luis Navarro Vásquez, Joaquín Farías Aliste, Rubén Bravo Vera.
+Representantes del Gobierno: Antonio González Budinich, Omer Williamson González y Fernando Goreux Millán.
