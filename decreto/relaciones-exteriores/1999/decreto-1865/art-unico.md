@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo en Materia de Seguridad Social entre Chile y Quebec, suscrito el 21 de febrero de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
