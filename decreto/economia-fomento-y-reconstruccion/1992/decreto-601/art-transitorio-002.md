@@ -1,0 +1,1 @@
+Artículo 2°: No se podrá efectuar inscripciones en el Registro de Organismos de Certificación que lleva el Ministerio de Economía, Fomento y Reconstrucción, en tanto no entre en vigencia este decreto y se haya publicado la resolución a que se refiere el artículo 4°.
