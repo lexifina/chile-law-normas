@@ -1,0 +1,8 @@
+APRUEBA REFORMA DE ESTATUTOS DE COOPERATIVA DE
+AHORRO PARROQUIAL CINCO DE ABRIL LIMITADA, EN ADELANTE
+COOPERATIVA DE AHORRO Y CREDITO 5 DE ABRIL LIMITADA
+Núm. 30.- Santiago, 18 de marzo de 1994.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 34.886 DEL DIA VIERNES |
+| 10 DE JUNIO DE 1994, PAGINA 5. |
+|_____________________________________________________|
