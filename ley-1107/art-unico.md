@@ -1,0 +1,1 @@
+Artículo único.- El Congreso Nacional aprueba el Protocolo celebrado en Santiago el dia 11 de Mayo próximo pasado con el representante de S. M. el Rei de Italia, para transijir las reclamaciones italianas provenientes de la guerra civil de 1891 i anteriores a esa fecha.
