@@ -1,0 +1,1 @@
+Artículo 8.- Dentro del plazo de un año contado desde la fecha de publicación de esta ley, el Presidente de la República, mediante uno o más decretos con fuerza de ley, establecerá el texto refundido, coordinado y sistematizado de la ley Nº19.039.
