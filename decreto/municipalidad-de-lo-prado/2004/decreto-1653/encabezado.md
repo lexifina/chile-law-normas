@@ -1,0 +1,5 @@
+RATIFICA CONVENIO MANDATO Y LLAMA A PROPUESTA PUBLICA "INSTALACION DE ILUMINACION EN CENTRO CIVICO COMUNAL"
+Lo Prado, 17 de diciembre de 2004.- La alcaldía decretó hoy:
+Núm. 1.653.- Vistos: El convenio mandato de fecha 8 de noviembre de 2004, mediante el cual la Intendencia de la Región Metropolitana de Santiago encomienda a la I. Municipalidad de Lo Prado, la licitación, adjudicación y celebración de los contratos que procedan para la ejecución del proyecto denominado "Instalación de Iluminación en Centro Cívico Comunal"; la resolución Nº 3.890 de 23 de agosto de 2004 de Intendencia Región Metropolitana; las bases administrativas especiales correspondientes a la propuesta pública de que se trata; los memorándum Nºs. 460 y 462 de la Dirección de Secplac, ambos de fecha 16 de diciembre de 2004; el visto bueno anotado por el Sr. Alcalde al margen de este último documento; y
+Teniendo presente: Las facultades que me confiere la ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades,
+Decreto:
