@@ -1,0 +1,2 @@
+1.- Concédese porsonalidad jurídica a la entidad denominada "Iglesia Evangélica Pentecostés Cristo Vive", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de noviembre de 1984 y 15 de julio de 1985, otorgadas ante los Notarios Públicos de Santiago, don Patricio Zaldívar Mackenna y doña Elba Sanhueza Muñoz, respectivamente.
