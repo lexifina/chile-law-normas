@@ -1,0 +1,4 @@
+LLAMA A PROPUESTA PUBLICA PARA "REPARACION MANTENIMIENTO VIAL URBANO"
+Lo Prado, 4 de noviembre de 2004.- La Alcaldía decretó hoy:
+Núm. 1.434.- Vistos: El decreto alcaldicio Nº 1.150 de fecha 3 de septiembre de 2004 que ratificara convenio mandato suscrito con el Gobierno Regional Metropolitano con fecha 24 de junio de 2004 para la ejecución del proyecto de inversión denominado "Reparación Mantenimiento Vial Urbano; Las Bases Administrativas, Normas Generales y Normas Especiales correspondientes a la Propuesta Pública de que trata; el oficio Nº 02467 de fecha 21 de octubre de 2004 de Intendente Región Metropolitana de Santiago; la providencia Nº 253 de fecha 3 de noviembre de 2004 de Director de Secplac mediante la cual solicita decreto alcaldicio respectivo; el visto bueno anotado por el Sr. Alcalde; y Teniendo presente: Las facultades que me confiere la ley Nº18.695, de 1988, Orgánica Constitucional de Municipalidades.
+Decreto:
