@@ -1,0 +1,2 @@
+Artículo único.- Se autoriza al Presidente de la República para devolver al Presidente del club musical "Sarjento Aldea" de socorros mútuos de Talcahuano, la suma de un mil doscientos dos pesos, ochenta i un centavos ($ 1,202.81), moneda corriente, enterados en la Aduana de Talcahuano, por pagos de derechos de internacion de las pólizas números 3,176 i 3,172, correspondientes a un cajon de instrumentos para banda de músicos i un cajon de sombreros, para el club musical "Sarjento Aldea" de socorros mútuos de Talcahuano.
+Se deroga la lei núm. 3,141, de 27 de Noviembre de 1916.
