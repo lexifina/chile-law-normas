@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Libre Tránsito de Turistas, sus Equipajes y Vehículos, suscrito en Santiago, entre los Gobiernos de la República de Chile y la República Oriental del Uruguay, el 20 de Septiembre de 1975.
