@@ -1,0 +1,2 @@
+Agrégase al artículo 6º del decreto de Hacienda Nº 450, de 1978, modificado por el decreto de Hacienda Nº 334, de 1979, el siguiente inciso:
+"Cuando se trate de mercancías que lleguen al país por vía aérea manifestadas en transbordo para otras regiones del país, no pagarán tarifas de depósitos y custodia durante los primeros 15 días. Después quedarán gravadas con las tarifas correspondientes al 16º día en adelante".
