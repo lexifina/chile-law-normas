@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL No. 1, DE 1988
+Núm. 69 exento.- La Florida, 26.01.90.- Vistos: Los oficios ordinarios N°s. 13 de 24 de enero de 1990 del Jefe del Departamento de Patentes Municipales, el informe No. 36 de 23 de enero de 1990 de la Directora de Obras; el Ord. No. 39 de 24 de enero de 1990 de la Dirección Jurídica, lo dispuesto en el artículo 43 del DL No. 3.063 Ley de Rentas Municipales; el acuerdo No. 03 del Consejo de Desarrollo Comunal, de sesión ordinaria No. 02 de fecha 25 de enero de 1990; y las facultades que me confiere la ley No. 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
