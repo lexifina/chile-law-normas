@@ -1,0 +1,1 @@
+Artículo único.- Los préstamos anuales para gastos de operación y los préstamos de la sequía que recibieron los asentamientos y las Cooperativas de Reforma Agraria de la provincia de Coquimbo durante la sequía, serán imputados al saldo a pagar en el valor de la tierra asignada.
