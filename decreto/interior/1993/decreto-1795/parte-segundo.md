@@ -1,0 +1,1 @@
+Artículo segundo: El representante del Ministro del Interior que presida la Comisión Especial a que se refiere el artículo 7° de la Ley N° 18.056, coordinará, asimismo, el funcionamiento de las Comisiones Regionales que se designen en conformidad con el artículo primero precedente.
