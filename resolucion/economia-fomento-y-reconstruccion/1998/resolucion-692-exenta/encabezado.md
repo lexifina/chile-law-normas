@@ -1,0 +1,7 @@
+DELEGA FACULTAD DE FIRMAR, BAJO LA FORMULA ''POR ORDEN DEL SUPERINTENDENTE'', LOS DOCUMENTOS QUE INDICA, EN LAS JEFATURAS DE DEPARTAMENTOS DE INGENIERIA, ADMINISTRACION Y FINANZAS, COORDINADOR REGIONAL, DIRECCIONES REGIONALES Y OFICINAS PROVINCIALES
+(Resolución)
+Núm. 692 exenta.- Santiago, 31 de agosto de 1998.- Vistos: Lo dispuesto en el inciso final del artículo 43º de la ley Nº 18.575, sobre Bases de la Administración del Estado; las atribuciones que otorgan al Superintendente los artículos 3º, números 17, 18, 22, 23, 7º letras a), e), f) y g), 11º de la ley Nº 18.410; lo previsto en los artículos 29º, inciso final y 131º números 9 y 10 del D.F.L. Nº 1/82, de Minería; lo establecido en los números 2, 6, 7, 8, del artículo 9º y 59º del D.S. Nº 174, de 1986, del Ministerio de Economía, Fomento y Reconstrucción; en la resolución exenta Nº 520, de 1996, de Contraloría General de la República.
+Considerando:
+1.- Las necesidades del Servicio de otorgar mayores atribuciones a los Jefes de Departamentos de Ingeniería, Jefe de Departamento de Administración y Finanzas, Coordinador de Direcciones Regionales y Directores Regionales, a fin de agilizar procedimientos y propender a la descentralización del mismo, desarrollando una acción expedita y eficaz en el cumplimiento de la gestión que le son propias;
+2.- Que la ley Nº 18.410, en su artículo 17º, inciso 2º, faculta a los Sres. Directores Regionales para aplicar por sí mismos multas de hasta 50 UTM.
+R e s u e l v o:
