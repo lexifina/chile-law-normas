@@ -1,0 +1,1 @@
+Prorrógase hasta el 31 de Diciembre de 1985 la vigencia de la Ordenanza Local sobre Derechos Municipales por "Concesiones, Permisos y Servicios" de este municipio, aprobada por el decreto alcaldicio No. 22, de fecha 25 de Enero de 1983, y publicado en el Diario Oficial de fecha 02 de Febrero de 1983.
