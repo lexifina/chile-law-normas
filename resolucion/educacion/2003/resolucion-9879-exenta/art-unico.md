@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Comendador" a la señora María Isabel Pavisic Soler, Cónsul Honoraria de Chile en Ecuador, por su constante labor de difusión de la cultura de Chile y su permanente contribución al fortalecimiento de los vínculos de amistad, solidaridad y cooperación entre Chile y Ecuador.
