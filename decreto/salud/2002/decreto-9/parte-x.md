@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Ernesto Behnke Gutiérrez, RUN 4.467.123-9, en el cargo de Director, Primer Nivel de la Planta Directiva de Personal de Exclusiva Confianza, del establecimiento de salud de carácter experimental "Hospital Padre Alberto Hurtado", en calidad de titular, a contar del 1º de febrero de 2002.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Dr. Behnke Gutiérrez se desempeñará hasta el 31 de enero de 2002, como profesional afecto a ley Nº 19.664, en el Servicio de Salud Metropolitano Sur- Oriente.
+4.- Impútese el gasto correspondiente al presupuesto del establecimiento de salud de carácter experimental "Hospital Padre Alberto Hurtado".
