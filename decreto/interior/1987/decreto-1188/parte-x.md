@@ -1,0 +1,2 @@
+1.- Déjase sin efecto a contar del 01 de Agosto de 1987, la designación del señor Gustavo Alessandri Valdés como miembro del Consejo Económico y Social, efectuada mediante Decreto Supremo (I) No. 737, de fecha 08 de Junio de 1987.
+2.- Desígnase como miembro del Consejo Económico y Social, al Señor Carlos Bombal Otaegui, por el período comprendido entre el 01 de Agosto de 1987 y el 30 de Abril de 1988.
