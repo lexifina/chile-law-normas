@@ -1,0 +1,2 @@
+1.- Créase en las circunscripciones electorales de Chillán, Concepción Centro, Talcahuano y Los Angeles, una Junta Inscriptora de carácter temporal, con sede en cada una de las circunscripciones señaladas, a partir del 1 de junio y hasta el 28 de junio de 2000, cierre del período extraordinario de inscripciones electorales. Estas Juntas tendrán idéntico territorio jurisdiccional a las ya existentes.
+2.- Las Juntas que se crean atenderán la inscripción en los Registros Electorales de Mujeres mientras que las de Varones lo serán por las Juntas Inscriptoras permanentes.
