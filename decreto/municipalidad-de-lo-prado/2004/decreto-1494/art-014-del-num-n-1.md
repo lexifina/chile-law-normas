@@ -1,0 +1,1 @@
+Artículo 14º: Las ordenanzas y decretos alcaldicios que deban ser publicados en el Diario Oficial, deberán así disponerlo en sus respectivos textos. No obstante, si ello se hubiera omitido el Secretario Municipal deberá igualmente proceder a su publicación.
