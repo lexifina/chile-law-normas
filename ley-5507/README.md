@@ -1,0 +1,6 @@
+# Ley 5.507: MODIFICA ARTICULOS 436, 446, 467, 494 N° 19 Y 495 N°S 21 Y 22 DEL CODIGO PENAL ESTABLECE LA APRECIACION DE LA PRUEBA EN CONCIENCIA PARA DETERMINADOS DELITOS, MODIFICA COMPETENCIA DE LOS JUECES DEL CRIMEN EN CUANTO A DETERMINADAS FALTAS Y ESTABLECE LA JURISDICCION DE LOS JUECES DEL CRIMEN EN SANTIAGO POR TERRITORIOS DEROGA ARTICULO 443 Y RESTABLECE VIGENCIA DEL INCISO 2° DEL ARTICULO 449 DEL MISMO CODIGO.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25121&idVersion=1934-12-07>
+- Date: 1934-12-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de diciembre de 1934 (1934-12-07); publicada en el Diario Oficial el 9 de noviembre de 1934, promulgada el 7 de noviembre de 1934)
+- Text layer: html
+- Units: 9
