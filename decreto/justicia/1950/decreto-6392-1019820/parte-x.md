@@ -1,0 +1,2 @@
+l.o Concédese personalidad jurídica a la corporación denominada "Yachting Club de Tongoy", con domicilio en el departamento de Ovalle.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan constancia las escrituras públicas otorgadas ante el notario del departamento de Ovalle, don Alfredo Miranda Aguirre, con fecha veinte de Diciembre de mil novecientos cuarenta y ocho, y ante el notario del departamento de Santiago don Pedro Avalos Ballivián, con fecha diecinueve de Diciembre de mil novecientos cincuenta.
