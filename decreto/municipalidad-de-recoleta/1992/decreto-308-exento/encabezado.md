@@ -1,0 +1,3 @@
+COMPLEMENTA ORDENANZA DE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Núm. 308 exento.- Recoleta, 01.04.92.- Vistos y teniendo presente: Las necesidades del mejor servicio para la comunidad; la Ordenanza de derechos municipales por permisos, concesiones y servicios municipales vigentes para el año 1992, aprobada por decreto exento No. 49 de fecha 27 de enero de 1992, y publicada en el Diario Oficial de fecha 30 de enero de 1992; la necesidad de incorporar y ajustar derechos allí establecidos; artículos 10 y 10 bis letra d) y 55 letra j) de las leyes N°s. 18.695 y 19.130 de 1988 y 1992, respectivamente, Orgánica Constitucional de Municipalidades.
+Decreto
