@@ -8,7 +8,8 @@ Pavimentación
 Asfalto y Mezclas
 Asfálticas
 2º.- La sociedad Laboratorio de Control Técnico Llay-Llay Limitada, se constituyó por escritura pública de fecha 22 de julio de 1998, ante Notario Público de Santiago don Fernando Opazo Larraín, e inscrito su extracto a fs. 107 vuelta Nº 70 del Registro de Comercio del Conservador de Bienes Raíces de San Felipe del año 1998 y publicado en el Diario Oficial de fecha 29 de julio de 1998.
-3º.- Tendrá la calidad de responsable de la institución el Sr. José Aguilera Lobos, constructor civil y serán responsables de las distintas áreas los siguientes profesionales:
+Posteriormente fue modificada por escritura pública de fecha 19 de marzo de 2002, ante el Notario Público de Llay Llay doña Marcela Tavolari Oliveros, cuyo extracto rola inscrito a fs. 38 Nº 43 del Registro de Comercio del Conservador de Bienes Raíces de San Felipe del año 2002, publicado en el Diario Oficial de fecha 2 de abril de 2002.
+3º.- Tendrá la calidad de representante legal de la sociedad el señor Enrique Fernando Estay Varas y serán responsables de las distintas áreas los siguientes profesionales:
 Area Profesional Profesión
 Hormigón José Antonio Silva García Constructor Civil
 Aridos
