@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo N° 1258, de 23 de Septiembre de 1980, del Ministerio de Justicia, en el sentido de que en la cláusula primera debe reemplazarse la mención "Corporación Apostólica de Chile" por "Confraternidad Apostólica de Chile".
