@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase la presente ordenanza a las Unidades Municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público; hecho, archívese.- José Pinto Albornoz, Alcalde.- Jaquelina González Díaz, Secretaria Municipal.
