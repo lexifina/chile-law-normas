@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Sotto Il Monte'' con domicilio en la provincia de Llanquihue, Décima Región de los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de junio de 2000 y 25 de enero de 2001, otorgadas ante los Notarios Públicos de Puerto Montt, don Edward Langlois Danks, la primera y don Hernán Tike Carrasco, la segunda respectivamente.
