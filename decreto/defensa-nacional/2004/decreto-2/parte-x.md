@@ -1,0 +1,3 @@
+1. Sustitúyase el artículo 17 del decreto supremo (G) Nº 77 de 29.ABR.1982, que designa Autoridades Fiscalizadoras de la ley Nº 17.798, sobre Control de Armas y Elementos Similares a las Comandancias de Guarnición de las Fuerzas Armadas y Carabineros de Chile, en la forma que a continuación se indica:
+NOTA: VER DIARIO OFICIAL DE 18.02.2004. PAGINAS 5-7
+2. Estas Autoridades dependerán directamente de la Dirección General de Movilización Nacional, para sus fines específicos. Las Autoridades Fiscalizadoras Regionales tendrán tuición sobre las Autoridades Fiscalizadoras Locales de su jurisdicción, para los efectos de control y asesoría en relación con las actuaciones derivadas de la ley Nº 17.798 y su Reglamento Complementario.
