@@ -1,0 +1,2 @@
+Artículo 2.- La elección de los integrantes del Consejo Administrativo de este Servicio de Bienestar deberá efectuarse dentro del plazo de 30 días contado desde la fecha de publicación en el Diario Oficial del presente Reglamento.
+Dentro del mismo plazo indicado en el inciso anterior, la Asociación de Funcionarios que corresponda, cuando proceda en conformidad al inciso tercero del artículo 18 del Reglamento General, deberá designar a uno de los representantes de los afiliados y a su suplente.
