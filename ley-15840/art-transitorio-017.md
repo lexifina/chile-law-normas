@@ -1,0 +1,1 @@
+Artículo 17.°- Para los efectos de esta ley, el personal con título de ingeniero industrial, mecánico, militar, naval, aeronáutico o geodesta, se encasillará en la Planta de Ingenieros de Especialidades.

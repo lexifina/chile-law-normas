@@ -1,0 +1,1 @@
+Artículo 15.°- Las diferencias de sueldos que afecten al personal de Obras Públicas en virtud de la aplicación de la presente ley y que deban ser depositados en las Cajas de Previsión, serán integradas en seis cuotas mensuales.
