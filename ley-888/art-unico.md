@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de treinta mil ochocientos pesos al ítem 6 de la partida 7.a del presupuesto del Ministerio de Relaciones Exteriores, que consulta fondos para gastos de la Comision Internacional de Límites.
