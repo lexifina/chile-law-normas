@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Criadores de Perros Ovejeros Alemanes", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 22 de junio y 14 de noviembre de 1988, y 11 de enero de 1989, otorgadas ante los Notarios Públicos de Santiago, don Patricio Raby Benavente la primera y don Horacio Soissa Batifoulie, las dos últimas.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
