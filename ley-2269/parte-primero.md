@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Cuando se integre algun Tribunal con persona que no forma parte de él, se pondrá testimonio en el respectivo proceso i en el libro de actas, de las causas calificadas por el Tribunal, que hubieren motivado la ausencia de los miembros que faltan.
