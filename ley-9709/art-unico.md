@@ -1,0 +1,1 @@
+Artículo único. Concédese amnistía al ex carabinero don Luis Armando Vergara Torres por el delito de primera deserción simple en tiempo de paz, cometido en Junio de 1942, a que fué condenado por los Tribunales Militares.
