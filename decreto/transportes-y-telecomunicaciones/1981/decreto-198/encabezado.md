@@ -1,0 +1,4 @@
+AUTORIZA AL DIRECTOR DE LA EMPRESA PORTUARIA DE CHILE PARA ESTABLECER INDIVIDUALIZACION, REGLAMENTO Y PRECIOS DE LOS SERVICIOS QUE PRESTA LA EMPRESA
+Núm. 198.- Santiago, 10 de Septiembre de 1981.- Vistos: los oficios Nº 3.413, de 31 de Agosto de 1976 y 1.531, de 20 de Mayo de 1977, que proponen la implantación de un nuevo sistema tarifario para la Empresa Portuaria de Chile; lo previsto en el Nº 1, del artículo 14º del decreto con fuerza de ley Nº 290, de 1960, cuyo texto refundido fue fijado por decreto supremo (TT. y TT.) Nº 91, de 1978, y el número 8 del artículo 32º de la Constitución Política de la República de Chile,
+D e c r e t o:
+Autorízase al Director de la Empresa Portuaria de Chile para establecer Individualización, Reglamento y Precios de los Servicios que presta la Empresa, en la forma que se señala a continuación:
