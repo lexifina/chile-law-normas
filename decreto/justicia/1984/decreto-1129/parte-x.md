@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agrupación de Jubilados de la Compañía Manufacturera de Papeles y Cartones de Puente Alto Luis Matte Larraín", con domicilio en la provincia Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 26 de Julio y 05 de Noviembre de 1984, otorgadas ante el Notario Público de Puente Alto, don Carlos Jiménez Arratia;
+3.- La agrupación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
