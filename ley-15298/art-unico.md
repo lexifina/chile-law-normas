@@ -1,0 +1,1 @@
+Artículo único.- Concédese a don Víctor Sergio Mena Vergara, para todos los efectos legales, amnistía por el delito a que fue condenado por sentencia de la Corte de apelaciones de Santiago de 10 de Noviembre de 1959, que confirmó la de primera instancia pronunciada, con fecha 21 de Septiembre del mismo año, por un Ministro de dicho Tribunal.
