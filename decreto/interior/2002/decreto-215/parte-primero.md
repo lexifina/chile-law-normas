@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe, derivada de presencia del fenómeno de la Marea Roja, las comunas de Quellón, Queilén, Ancud y Dalcahue, de la provincia de Chiloé X Región.
