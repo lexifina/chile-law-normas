@@ -1,0 +1,1 @@
+Octavo: Las especies mencionadas en el N° 5, del presente decreto se capturarán en la cuota solicitada por la aludida sociedad excepto el recurso erizo del que sólo se autoriza extraer 400 Ton./año, pudiendo la interesada completar la cuota solicitada comprando dicho recurso a pescadores artesanales de la zona.
