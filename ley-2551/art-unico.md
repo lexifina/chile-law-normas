@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados en la enseñanza por doña Cármen Aguirre, auméntase, por gracia, a la cantidad de mil doscientos pesos ($ 1,200) la pension anual de jubilacion de que disfruta.
