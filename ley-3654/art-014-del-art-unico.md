@@ -1,0 +1,1 @@
+Art. 14. La misma pena señalada en el inciso primero del artículo precedente sufrirá el director de fábrica o taller que acepte como trabajadores a menores de dieciseis años que no hayan cumplido la obligacion escolar.

@@ -1,0 +1,1 @@
+Art. 90. Ningun empleado puede ser trasladado de una escuela a otra fuera del lugar donde reside, si no acepta la traslacion, o si no es oido previamente en el caso de que dicha traslacion se imponga como medida disciplinaria.

@@ -1,0 +1,1 @@
+Art. 41. Los dueños de fundos, industria, etc., que estén obligados, por las disposiciones de esta lei, a mantener escuelas y que no cumplieren esta obligacion, pagarán al Fisco una multa anual de un mil pesos.

@@ -1,0 +1,2 @@
+Art. 13. El director de la escuela particular o municipal que no envie, en la forma requerida por esta lei, los datos exijidos en el artículo 10, será penado con veinticinco pesos de multa por cada infracción.
+El director de escuela fiscal que no cumpliere con esta obligacion, será denunciado por la Junta Comunal de Educacion ante el visitador escolar respectivo, a fin de que el Consejo de Educacion Primaria le aplique las sanciones que, para este caso, se establezcan en los reglamentos especiales.

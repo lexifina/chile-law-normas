@@ -1,0 +1,1 @@
+Art. 99. Dentro del plazo de seis años, contados desde el 1.o de enero de 1920, quedarán suprimidos los cursos preparatorios que funcionen actualmente en los Liceos y para ingresar a éstos bastará un certificado de asistencia a todos los cursos de una escuela superior.

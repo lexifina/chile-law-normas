@@ -1,0 +1,1 @@
+Art. 38. Todo dueño de propiedad agrícola avaluada en mas de quinientos mil pesos, con una estension no menor de dos mil hectáreas cuadradas, con una poblacion escolar mayor de veinte alumnos, estará obligado a mantener, por su cuenta, una escuela elemental.

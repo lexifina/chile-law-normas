@@ -1,0 +1,1 @@
+Art. 33. En las escuelas comunales se dará la enseñanza que corresponda a las escuelas fiscales de su clase; y en la educacion práctica se preferirá la que consulte las necesidades industriales de la comuna.

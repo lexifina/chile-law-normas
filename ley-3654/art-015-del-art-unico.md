@@ -1,0 +1,1 @@
+Art. 15. Las penas establecidas en este título serán aplicadas a solicitud de la Junta de Educacion, por el alcalde respectivo, en conformidad a la Lei de Organizacion y Atribuciones de las Municipalidades, y las multas serán cobradas por el tesorero municipal y destinadas al fomento de la educacion primaria en la comuna.

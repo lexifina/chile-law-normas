@@ -1,0 +1,1 @@
+Art. 5.o La Direccion de la Educacion Primaria podrá comprobar por medio de los visitadores si se cumple debidamente, respecto de los menores que frecuentan los establecimientos particulares de educacion, la obligacion en lo que se refiere a la estension de la enseñanza que les corresponda recibir.

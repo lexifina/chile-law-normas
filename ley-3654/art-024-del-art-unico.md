@@ -1,0 +1,2 @@
+Art. 24. El director jeneral de Educacion Primaria tendrá la direccion y vijilancia inmediatas, en todo el pais, de la educacion primaria y normal, de acuerdo con las resoluciones del Consejo de Educacion Primaria, y dependerá del Presidente de la República.
+El director jeneral de Educacion Primaria tendrá bajo su dependencia las secciones de administracion e inspeccion que se establezcan por la lei y por los reglamentos respectivos.

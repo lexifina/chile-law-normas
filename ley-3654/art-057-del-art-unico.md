@@ -1,0 +1,1 @@
+Art. 57. Los normalistas que hubieren obtenido alguna de las dos notas mas altas señaladas en el reglamento de promocion de las Escuelas Normales, serán incorporados en la penúltima categoría de su escalafon.

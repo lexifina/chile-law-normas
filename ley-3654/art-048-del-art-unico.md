@@ -1,0 +1,1 @@
+Art. 48. Podrán ser suspendidos de sus funciones o separados de ellas los que no cumplan con regularidad sus deberes profesionales, o demuestren incapacidad para la enseñanza de las asignaturas a su cargo, o ejecuten actos de indisciplina contra sus superiores jerárquicos.

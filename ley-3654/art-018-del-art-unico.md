@@ -1,0 +1,1 @@
+Art. 18. La educacion primaria estará a cargo del Ministerio de Instruccion Pública y su vijilancia y direccion inmediata serán ejercidas por el Consejo de Educacion Primaria en la forma que determina esta lei.

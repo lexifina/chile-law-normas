@@ -1,0 +1,1 @@
+Art. 54. Los que tengan el título de normalista otorgado por el Estado, ingresarán al servicio en el escalafon de profesores de segunda clase en cualquiera categoría de escuela y para su nombramiento el Consejo de Educacion Primaria formará listas por provincias, segun la nota final que hubieren obtenido en el exámen de graduacion.

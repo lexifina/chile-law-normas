@@ -1,0 +1,2 @@
+Art. 64. El sueldo señalado en el artículo anterior al director jeneral aumentará en un diez por ciento por cada cinco años de servicios en el empleo, hasta completar el máximum de un veinte por ciento.
+Los demas sueldos estabecidos en el artículo anterior aumentarán en un diez por ciento sobre el sueldo inicial, por cada cinco años de servicios efectivos en la instruccion pública del Estado, hasta enterar los veinte años y se tomará en cuenta para computar este aumento el tiempo servido ántes de la vijencia de la presente lei.

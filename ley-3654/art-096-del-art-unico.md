@@ -1,0 +1,1 @@
+Art. 96. Dentro del año siguiente a la promulgacion de esta lei, el Presidente de la República aprobará los programas de los diversos grados de la enseñanza primaria y dispondrá su publicacion en el Diario Oficial.
