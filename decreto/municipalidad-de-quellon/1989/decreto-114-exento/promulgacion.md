@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al señor Intendente Regional X Región, transcríbase a las unidades municipales y hecho, archívese.- Juan Cárdenas Quenti, Alcalde.- Ricardo Pacheco Morales, Secretario.
