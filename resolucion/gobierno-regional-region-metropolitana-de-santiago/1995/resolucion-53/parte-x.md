@@ -3,8 +3,7 @@ I,1.- Apruébase el nuevo plano PRS-01B a escala 1:10.000 y las planchetas 1-2-3
 Déjanse sin efecto los planos PRS-01 y PRS-01A referidos a las mismas materias que contiene el plano PRS-01B, que por la presente Resolución se aprueba.
 I,2.- Apruébase la modificación de la Ordenanza Local del Plan Regulador de Santiago en los términos siguientes:
 1.- Reemplázase el texto del Artículo 2 por el siguiente nuevo texto:
-"Artículo 2.- El área territorial de aplicación de la presente Ordenanza es el Area Urbana de la Comuna de Santiago, cuyos límites coinciden con los de esta última.
-Dicha área se inscribe en las poligonales cerradas determinadas por los siguientes puntos: 1-2-3-4-5-6-7-8-9 -10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-1.
+"Artículo 2.- El área territorial de aplicación de la presente Ordenanza es el Area Urbana de la Comuna de Santiago, cuyos límites coinciden con los de esta última. Dicha área se inscribe en las poligonales cerradas determinadas por los siguientes puntos: 1-2-3-4-5-6-7-8-9 -10-11-12-13-14-15-16-17-18-19-20-21-22-23-24-25-26-1.
 La descripción de los puntos y tramos de las poligonales indicadas aparecen consignadas en el Artículo 6 de esta Ordenanza, graficada en el Plano PRS-01B".
 2.- Reemplázase el texto del Artículo 6 por el siguiente nuevo texto:
 "Artículo 6.- El área de aplicación de la presente Ordenanza aparece graficada en el Plano PRS-01B mediante los puntos y tramos siguientes:
@@ -312,9 +311,9 @@ Dentro de este sector no se permitirá la edificación aislada sobre la continua
 Los usos de suelo, condiciones de edificación y subdivisión predial serán los establecidos en el Plan Seccional Huemul, aprobado por Resolución Nº 01 de 4 de enero de 1995, Gobierno Regional."
 20. Reemplázase en el Artículo 22, Zona D, el texto del punto a.1.3, por el siguiente:
 "Talleres: se permitirán exclusivamente en el sector localizado al oriente de la Av. Presidente Jorge Alessandri R., hasta una ocupación máxima del 40% de la superficie total de la manzana y siempre que los usos correspondan al listado siguiente.".
-1. Envasado y conservación de fruta y legumbres
-- Envasado de pasas, frutos y legumbres secas
-- Elaboración de dulces, mermeladas y jaleas 2. Fabricación de productos de panadería
+1. Envasado y conservación de fruta y legumbres - Envasado de pasas, frutos y legumbres secas
+- Elaboración de dulces, mermeladas y jaleas
+2. Fabricación de productos de panadería
 - Fabricación de pan y demás productos de panadería
 - Pastelerías
 3. Artículos confeccionados de materiales textiles y tejidos de punto.
@@ -323,11 +322,11 @@ Los usos de suelo, condiciones de edificación y subdivisión predial serán los
 para la industria.
 - Fabricación de acabado de puntos
 - Medias y calcetines
-4. Confección de sombreros, guantes y otros accesorios
-5. Fabricación de envases y cajas de papel y cartón.
+4. Confección de sombreros, guantes y otros accesorios 5. Fabricación de envases y cajas de papel y cartón.
 6. Fabricación de tarjetas, sobres y papeles de escribir con membrete, calendarios, afiches y etiquetas.
 7. Editoriales.
-8. Fabricación de productos farmacéuticos y medicamentos.
+8. Fabricación de productos farmacéuticos y
+medicamentos.
 9. Fabricación y reparación de máquinas y equipos de computación.
 10. Fabricación de aparatos fotográficos e
 instrumentos de óptica.
@@ -382,8 +381,8 @@ Preescolar (1) 1/60 alumn.
 1 En los edificios colectivos de habitación se exigirá un 15% adicional de estacionamientos para uso de visitas. Estos estacionamientos deberán tener un acceso directo desde el espacio público y podrán emplazarse ocupando hasta un máximo del 30% de la superficie del respectivo antejardín, si corresponde.
 Destino Zona A, B, C, D
 DEPORTIVO
-Casa Club Gimnasio
-(m² sup. útil) 1/80 m²
+Casa Club, Gimnasio 1/80 m²
+(m² sup. útil)
 Graderías
 (Estac. Nº de espectador) 1/25 espect.
 Cancha Tenis, Bowling
@@ -473,8 +472,7 @@ pesquero (3)
 o
 (m² de recinto) 1/500 m²
 3 Adicionalmente los terminales de distribución agropecuaria y/o pesquero deberán consultar un estacionamiento de 30 m², para camiones o similares, por cada 200 m² edificados o 500 m² de recinto.
-Dentro de la Zona A, definida en Artículo 21, en el área comprendida entre las calles Santo Domingo, por el Norte; Avda. Libertador Bernardo O'Higgins, por el Sur; Mac-Iver, por el Oriente y Teatinos, por el Poniente, ambos frentes de calle incluidos, no se permitirán edificios y recintos destinados a estacionamientos. En esta área sólo se admitirá la construcción de estacionamientos que se habiliten con el objeto de satisfacer la demanda que generen las actividades que se instalen, con un estándar correspondiente al de la Zona A del Plan Regulador Metropolitano, graficada en plano
-RM-PRM-92-1 A 1".
+Dentro de la Zona A, definida en Artículo 21, en el área comprendida entre las calles Santo Domingo, por el Norte; Avda. Libertador Bernardo O'Higgins, por el Sur; Mac-Iver, por el Oriente y Teatinos, por el Poniente, ambos frentes de calle incluidos, no se permitirán edificios y recintos destinados a estacionamientos. En esta área sólo se admitirá la construcción de estacionamientos que se habiliten con el objeto de satisfacer la demanda que generen las actividades que se instalen, con un estándar correspondiente al de la Zona A del Plan Regulador Metropolitano, graficada en plano RM-PRM-92-1 A 1".
 30. Reemplázase el inciso segundo del Artículo 3º de la Resolución S.M.M.-Minvu Nº 26, de 7 de diciembre de 1989, que aprobó el Plan Regulador Comunal de Santiago, por el siguiente nuevo texto:
 "No obstante lo anterior, quedan vigentes los siguientes planes seccionales:
 - D.S. Nº 3.424 (MOP), de 1937 que aprobó el
