@@ -1,0 +1,1 @@
+Artículo primero: Concédese por gracia, a cada una de las siguientes personas: Nivia del Carmen Salazar Pino, RUT. 6.213.735-5; Marcos Antonio Gajardo Cornejo, RUT. 15.497.249-8; una pensión equivalente a uno y medio ingreso mínimo mensual.
