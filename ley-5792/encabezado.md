@@ -1,0 +1,2 @@
+MODIFICA EL D. F. L. N.o 178, DE 13 DE MAYO DE 1931 Por cuanto el Congraso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
