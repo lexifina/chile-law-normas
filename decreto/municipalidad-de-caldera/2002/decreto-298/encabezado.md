@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION Y PUBLICACION AL ESTUDIO "MODIFICACION PLAN REGULADOR COMUNAL, ZONAS U2H, CH, U2E, R21A, R22, SECTOR BAHIA INGLESA, CALDERA"
+Núm. 298.- Caldera, 16 de julio de 2002.- Vistos: El decreto Nº 1.380 de fecha 24.06.02, el cual aprueba Acta de fecha 23.08.01 del Concejo Comunal, en la cual se aprueba Estudio proyecto Modificación Plan Regulador Comunal, ZONAS U2H, CH, U2E, R21A, R22, Sector Bahía Inglesa, el Ord. Nº 727 de fecha 24.06.02 Minvu, en el cual se informa favorablemente del proyecto en mención, y las atribuciones que me confiere la ley Nº 18.695 Orgánica y Constitucional de Municipalidades, con sus modificaciones posteriores.
+D e c r e t o:
