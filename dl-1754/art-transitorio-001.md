@@ -1,0 +1,1 @@
+Artículo 1°- Por el año 1977 los contribuyentes podran pagar elimpuesto territorial y los derechos por servicio de aseo domiciliario contemplado en el artículo 18° de la ley número 11.704, en cuatro cuotas, en los meses de Abril, Junio, Septiembre y Noviembre.
