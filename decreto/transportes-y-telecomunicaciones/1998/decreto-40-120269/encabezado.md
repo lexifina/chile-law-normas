@@ -1,5 +1,4 @@
-FIJA DELIMITACION DE RECINTO PORTUARIO DEL PUERTO DE
-VALPARAISO
+FIJA DELIMITACION DE RECINTO PORTUARIO DEL PUERTO DE VALPARAISO
 Núm. 40.- Santiago, 12 de marzo de 1998.- Vistos: El oficio Nº09, de fecha 29 de enero de 1998 de la Empresa Portuaria de Chile; las inscripciones de fs. 9614 vta. Nº10936; fs. 3.858 Nº4.360; fs. 9.662 Nº12.222; fs. 4.287 Nº5.191; fs. 3.682, Nº5.096; fs. 5.816 Nº8.319; fs. 7.495 vta. Nº12.231; y fs. 160 Nº312 del Registro de Propiedad del Conservador de Bienes Raíces de Valparaíso, correspondientes a los años 1980, 1981, 1982, 1983, 1986, 1987, 1988 y 1997, respectivamente.
 Considerando:
 1. Que, el Directorio de la Empresa Portuaria de Chile ha propuesto al Presidente de la República la delimitación del recinto portuario del Puerto de Valparaíso, a fin de que sean determinados mediante decreto supremo expedido por el Ministerio de Transportes y Telecomunicaciones.
