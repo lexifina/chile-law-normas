@@ -1,0 +1,6 @@
+# Decreto 1456 de 2002, Ministerio de Obras Públicas: DECLARA FORMALIZADAS LAS CONCESIONES DE PRODUCCION Y DISTRIBUCION DE AGUA POTABLE Y DE RECOLECCION Y DISPOSICION DE AGUAS SERVIDAS DE EMPRESA DE SERVICIOS SANITARIOS DE LOS LAGOS S.A. (ESSAL S.A.), PARA LA CIUDAD DE PUERTO MONTT Y OTORGA AMPLIACION DE LAS CONCESIONES DE PRODUCCION Y DISTRIBUCION DE AGUA POTABLE Y DE RECOLECCION Y DISPOSICION DE AGUAS SERVIDAS A DICHA EMPRESA, PARA LAS AREAS A1 "SECTOR CAYENEL" Y A2 "SECTOR QUINTA TERRAZA", AMBAS UBICADAS EN LA CIUDAD Y COMUNA DE PUERTO MONTT, X REGION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=204181&idVersion=2002-11-02>
+- Date: 2002-11-02 (LeyChile (BCN), versión «Única» vigente desde el 2 de noviembre de 2002 (2002-11-02); publicada en el Diario Oficial el 2 de noviembre de 2002, promulgada el 30 de agosto de 2002)
+- Text layer: html
+- Units: full text (no article headings found)
