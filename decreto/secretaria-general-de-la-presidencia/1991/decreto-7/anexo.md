@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica CURSA CON ALCANCES DECRETO N° 7, DE 1991, DEL MINISTERIO SECRETARIA GENERAL DE LA PRESIDENCIA DE LA REPUBLICA
+N° 26.925.- Santiago, 08 de Noviembre de 1991.-
+La Contraloría General ha dado curso regular al documento de la suma, mediante el cual se aprueba el Reglamento Orgánico del Ministerio Secretaría General de la Presidencia de la República, dictado con arreglo a lo dispuesto en el artículo 14 de la ley N° 18.993, que crea dicha Secretaría de Estado, por cuanto se ajusta a derecho.
+Sin perjuicio de lo anterior, cumple con hacer presente que entiende que la consulta previa al Ministro del Interior a que se refiere la letra a) del artículo 9° del instrumento en examen - relativo a las funciones de la División Jurídico-Legislativa-, sólo será requerida, de conformidad con el artículo 6° de la citada ley N° 18.993, en lo que dice relación con la proposición de opciones legislativas al Presidente de la República.
+Asimismo, estima que las funciones de la División de Relaciones Políticas e Institucionales mencionadas en los literales d) y e) del artículo 11 del documento en estudio, serán desarrolladas - de acuerdo con el artículo 8° de la referida ley - mancomunadamente con el Ministerio Secretaría General de Gobierno, y sin que ello afecte las funciones que la legislación vigente otorga a este último Ministerio.
+Con los alcances que preceden, se ha tomado razón del acto administrativo individualizado en el epígrafe.
+Dios guarde a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro Secretario General de la Presidencia de la República Presente.

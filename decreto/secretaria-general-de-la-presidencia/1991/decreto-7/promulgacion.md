@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación de reglamentos de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Edgardo Boeninger Kausel, Ministro Secretario General de la Presidencia de la República.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Pedro Correa Opaso, Subsecretario Subrogante, Ministerio Secretaría General de la Presidencia de la República.
