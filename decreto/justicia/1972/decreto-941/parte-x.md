@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación de Empleados Portuarios Jubilados y Montepiados "Asporju", con domicilio en la ciudad de Santiago, del Departamento del mismo nombre.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 11 de febrero de 1972 y 19 de mayo de 1972, otorgadas ante el Notario de Valparaíso don Julio Lavín Ahumada y el Notario de Santiago don Eduardo Quezada Roldán, respectivamente.
