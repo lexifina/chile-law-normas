@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo para la Conservación y Administración de las Areas Marinas y Costeras Protegidas del Pacífico Sudeste, adoptado en Paipa, Colombia, el 21 de septiembre de 1989; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
