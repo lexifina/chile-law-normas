@@ -1,0 +1,1 @@
+Art. 7º (12 R) El cumplimiento de la presente lei estará a cargo de la Direccion de Impuestos Internos y su atencion inmediata será encomendada a la seccion de esta Direccion que designe el reglamento.

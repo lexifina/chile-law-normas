@@ -1,0 +1,1 @@
+Art. 5º (10 R) El impuesto establecido en la lei número 3,852, de 10 de febrero de 1922, no se aplicará a los minerales de hierro que quedan gravados con el impuesto establecido en el artículo 27 (26 R) de la presente lei.

@@ -1,0 +1,1 @@
+Art. 10. (7 R) La calidad de mayor contribuyente para los efectos de la Lei Electoral se determinará por el monto del impuesto fijado en la primera categoría de la Lei sobre Impuesto a la Renta, es decir, por la suma de las cuotas fiscal y municipal.

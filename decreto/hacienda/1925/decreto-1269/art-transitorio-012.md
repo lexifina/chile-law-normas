@@ -1,0 +1,1 @@
+Art. 12. Esta lei comenzará a rejir desde su publicacion en el Diario Oficial, y el cumplimiento de las disposiciones dictadas en ella, se harán efectivas desde el 1º de junio del presente año y será calculado, para el segundo semestre del año 1925, sobre la mitad de todas las rentas percibidas durante el año 1924, previas las deducciones legales.
