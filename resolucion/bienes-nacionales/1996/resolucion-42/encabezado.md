@@ -1,0 +1,10 @@
+DEROGA PARCIALMENTE LA RESOLUCION N° 18, DE 1981, Y SUS MODIFICACIONES. DELEGA ATRIBUCIONES DEL SUBSECRETARIO DE BIENES NACIONALES EN AUTORIDAD REGIONAL QUE SEÑALA
+Núm. 42.- Santiago, 29 de mayo de 1996.- Vistos: Estos antecedentes; lo solicitado por la Secretaría Regional Ministerial de Bienes Nacionales de la III Región de Atacama, mediante Oficios N°s. 252 de 4 de marzo y 470, de 17 de abril, ambos de 1996; lo informado por la División Jurídica mediante Oficio N° 63, de 22 de marzo de 1996 y lo ordenado por el señor Subsecretario de Bienes Nacionales, mediante Providencia Int. N° 389, de 29 de abril de 1996.
+Considerando:
+Que, la Secretaría Regional Ministerial de Bienes Nacionales de la III Región de Atacama, se encuentra impulsando un proyecto de catastro que alcanzará toda la III Región de Atacama;
+Que, para lograr dicho proyecto, éste se ha dividido en tres (3) etapas. La primera abarcará la provincia de Copiapó y la segunda y tercera, las provincias de Chañaral y Huasco, respectivamente.
+Que, la Secretaría Regional Ministerial antes señalada, mediante el procedimiento establecido en la Ley N° 18.803, llamó a licitación pública relativa a la provincia de Copiapó;
+Que, al momento de tomar razón de la resolución respectiva, la Contraloría Regional de Copiapó, manifestó que la Secretaría Regional no contaba con atribuciones para aprobar convenios con empresas particulares y por esa única vez tomaba razón de la resolución que aprobaba la ejecución de la etapa relativa a la provincia de Copiapó, a fin de no entrabar ni perjudicar las actividades del Ministerio en la Región;
+Que, para continuar con el proyecto de catastro es conveniente otorgarle a la Secretaría Regional Ministerial de Bienes Nacionales antes señalada, las atribuciones necesarias para el solo efecto de desarrollar el estudio de Diagnóstico Catastral de Bienes Raíces Fiscales, III Región de Atacama, en su parte relativa a las provincias de Chañaral y Huasco.
+Teniendo presente: Lo establecido en el artículo 13° del D.L. N° 3.274, de 1980, y en el artículo 43 de la Ley 18.575,
+R e s u e l v o :
