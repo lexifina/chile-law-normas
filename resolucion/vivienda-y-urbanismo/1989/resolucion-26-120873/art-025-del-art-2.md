@@ -4,7 +4,7 @@ Los espacios antes señalados deberán indicarse en un plano de planta a escala 
 Cuando el estándar se refiera a "superficie útil construida", se entenderá por tal lo que resulte de descontar a la superficie total construida un 10% por concepto de muros estructurales y periféricos. En los casos de edificios acogidos a la Ley de Propiedad Horizontal se descontará la superficie común destinada a circulaciones (accesos, halls, pasillos, rampas, escaleras, ascensores, montacargas), la ocupada por instalaciones (salas de máquinas, ductos, recintos de medidores, botaderos y receptores de basuras) y la superficie de las bodegas correspondientes a las viviendas, cuando las hubiere.
 Para la determinación de la superficie mínima de los estacionamientos, regirá lo dispuesto en el Artículo 4.11.9 de la Ordenanza General de Urbanismo y Construcciones.
 Los estacionamientos deberán tener acceso directo desde las calles interiores de circulación, se prohíbe estacionar más de un vehículo por estacionamiento.
-Las rampas de entrada y salida de los estacionamientos situados a distinto nivel que el de la calzada, tendrán un ancho mínimo de 3,5 m. y deberán consultar dentro del predio particular a partir de la línea oficial un tramo horizontal a nivel de acceso, de un largo no inferior a 5 m. tratándose de automóviles, o de 10 m. cuando se trate de buses, camiones y similares.
+Las rampas de entrada y salida de los estacionamientos situados a distinto nivel que el de la calzada, tendrán un ancho mínimo de 3,5 m. y deberán consultar dentro del predio particular a partir de la línea oficial un tramo horizontal a nivel de acceso, de un largo no inferior a 5 m. tratándose de automóviles, o de 10 m. cuando se trate de buses, camiones y similares. En los casos de rampas rectas y de una vía podrán tener un ancho mínimo de 2,8 m.
 En los edificios destinados a estacionamiento de vehículos o de otros usos, que incluyan estacionamientos, no se permitirá que éstos enfrenten las fachadas a la calle en primero y segundo nivel.
 Los proyectos destinados a equipamiento de uso público y actividades relacionadas con el transporte de pasajeros que consulten más de 100 estacionamientos de automóviles, deberán contar con el 1% de los estacionamientos, como mínimo, para discapacitados. Estos estacionamientos deberán estar señalizados con el símbolo internacional. Las aceras deberán tener soleras rebajadas en la entrada del estacionamiento. Los pavimentos no podrán ser de materiales sueltos, tales como gravilla, ripio o similares.
 Con frente a las vías intercomunales, cuyos flujos vehiculares sean iguales o superiores a 300 vehículos por hora y por pista, el emplazamiento de proyectos que generen la obligación de 50 o más unidades de estacionamientos, sólo se autorizará si junto con la respectiva solicitud de aprobación se acompaña un estudio técnico que justifique y resuelva las entradas y salidas de vehículos con sus respectivos flujos, debidamente dimensionados y compatibilizados con los flujos de la red vial pública en que se insertan.
@@ -12,10 +12,10 @@ Los estándares de estacionamiento que deberán adoptarse en los proyectos, seg�
 Destino Zona A Zona B, C, D
 VIVIENDA (1)
 - Social No se exige No se exige
-- Colectiva o Ley 19.537 RES 19,
-de 0 a 50 m2. 1/5 Viv. 1/5 Viv. GOB. REG. METROP.
-de 50 a 100 m2. 1/5 Viv. 1/5 Viv. Nº 5
-de 100 a 150 m2. 1/ Viv. 1/ Viv. D.O. 27.04.1999
+- Colectiva o Ley 19.537
+de 0 a 50 m2. 1/5 Viv. 1/5 Viv.
+de 50 a 100 m2. 1/5 Viv. 1/5 Viv.
+de 100 a 150 m2. 1/ Viv. 1/ Viv.
 más de 150 m2. 2/ Viv. 2/ Viv.
 EQUIPAMIENTO:
 Salud
@@ -31,12 +31,7 @@ Establ. de Enseñanza
 Media y Básica 1/80 Alumnos 1/80 Alumnos
 Establ. de Enseñanza
 Preescolar 1/60 Alumnos 1/60 Alumnos
-(1) En los edificios colectivos de habitación, se
-exigirá un 15% adicional de estacionamientos para uso de
-visitas. Estos estacionamientos deberán tener un acceso
-directo desde el espacio público y podrán emplazarse
-ocupando hasta un máximo de 40% de la superficie del
-respectivo antejardín, si corresponde.
+(1) En los edificios colectivos de habitación, se exigirá un 15% adicional de estacionamientos para uso de visitas. Estos estacionamientos deberán tener un acceso directo desde el espacio público y podrán emplazarse ocupando hasta un máximo de 40% de la superficie del respectivo antejardín, si corresponde.
 Destino Zona A Zona B, C, D
 DEPORTIVO
 Casa Club, Gimnasio
@@ -64,10 +59,7 @@ Restaurante, Discoteca
 Entretenciones al aire
 libre, zonas de picnic
 (m2. de recinto) 1/200 m2. 1/200 m2.
-(2) Adicionalmente se consultará estacionamientos RES 19,
-de buses, camiones u otros similares, según los GOB. REG. METROP.
-siguientes tramos de superficie útil construida en Nº 5
-el proyecto: D.O. 27.04.1999
+(2) Adicionalmente se consultará estacionamientos de buses, camiones u otros similares, según los siguientes tramos de superficie útil construida en el proyecto:
 - Hasta 1.000 m2 1 estac. de 30 m2.
 - de 1.000 a 3.000 m2. 2 estac. de 30 m2. c/u.
 - de 3.000 a 6.000 m2. 3 estac. de 30 m2. c/u.
@@ -144,17 +136,11 @@ Terminal Agropecuario y/o
 Pesquero (3)
 (m2. sup. útil) 1/200 m2. 1/200 m2.
 o (m2. de recinto) 1/500 m2. 1/500 m2.
-PARRAFO SUPRIMIDO RES 19,
-(2) Adicionalmente se consultará estacionamientos GOB. REG. METROP.
-de buses, camiones u otros similares, según los Nº 5
-siguientes tramos de superficie útil construida en D.O. 27.04.1999
-el proyecto:
+PARRAFO SUPRIMIDO
+(2) Adicionalmente se consultará estacionamientos de buses, camiones u otros similares, según los siguientes tramos de superficie útil construida en el proyecto:
 - Hasta 1.000 m2. 1 estac. de 30 m2.
 - de 1.000 a 3.000 m2. 2 estac. de 30 m2. c/u.
 - de 3.000 a 6.000 m2. 3 estac. de 30 m2. c/u.
 - de 6.000 a 12.000 m2. 4 estac. de 30 m2. c/u.
 - más de 12.000 m2. 5 estac. de 20 m2. c/u.
-(3) Adicionalmente los terminales de distribución
-agropecuaria y/o pesquero deberán consultar un
-estacionamiento de 30 m2. para camiones o similares,
-por cada 200 m2. edificados o 500 m2 de recinto.
+(3) Adicionalmente los terminales de distribución agropecuaria y/o pesquero deberán consultar un estacionamiento de 30 m2. para camiones o similares, por cada 200 m2. edificados o 500 m2 de recinto.
