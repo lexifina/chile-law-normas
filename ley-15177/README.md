@@ -1,6 +1,6 @@
 # Ley 15.177: CREA LA CONFEDERACION MUTUALISTA DE CHILE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28072&idVersion=1963-03-22>
-- Date: 1963-03-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de marzo de 1963 (1963-03-22); publicada en el Diario Oficial el 22 de marzo de 1963, promulgada el 6 de marzo de 1963)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28072&idVersion=1980-05-10>
+- Date: 1980-05-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de mayo de 1980 (1980-05-10))
 - Text layer: html
 - Units: 17
