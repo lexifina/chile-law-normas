@@ -1,0 +1,2 @@
+FIJA TRAZADOS A UTILIZAR POR LOS SERVICIOS RURALES E INTERURBANOS AL INTERIOR DE LA ZONA URBANA QUE INDICA Núm. 37 exenta.- Talca, 31 de Marzo de 1995.- Visto: Los artículos 53° y 57° del D.S. N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; El Of. Ord. N° 534/7 de 15.03.95 del Sr. Alcalde de Constitución y el Of. N° 112 de 27.01.95 del Sr. Comisario de Carabineros 2a Comisaría de Constitución;
+R e s u e l v o:
