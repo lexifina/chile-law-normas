@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 35 exenta.- Santiago, 12 de Marzo de 1993.- Visto: Los antecedentes que se acompaña, lo informado por el Instituto Nacional de Normalización, lo señalado en el oficio N° 2.502, de 1992, del señor Superintendente de Electricidad y Combustibles; y lo dispuesto en el número 16 del artículo 4° del decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda, en el número 3 del párrafo VI del artículo 1° de la Ley 16.436, en el nímero 14 del artículo 3° de la Ley 18.410, y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Resolición:
