@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el Decreto Supremo No. 163, de 1981, del Ministerio de Defensa Nacional, Subsecretaría de Marina, que aprobó el "Reglamento de Naves y Artefactos Navales", sustituyendo el inciso primero del artículo 33, texto fijado por Decreto Supremo No. 757, de 06 de Julio de 1988, del mismo Ministerio, por el siguiente:
+"Lo previsto en los artículos 26 al 31 inclusive del presente reglamento, es aplicable en lo pertinente, a este Registro".
