@@ -1,0 +1,2 @@
+Artículo 2° El monto de los derechos a cobrar en el primer semestre de 1996, se determinará en base a la contabilidad de costos o simple planilla de ingresos y egresos, control de costos reales del período 1° de Noviembre de 1994 y el 31 de Octubre de 1995, el que deberá informar al Alcalde y al Concejo, para su aprobación antes del 30 de Noviembre de 1995.
+El monto del derecho aseo a cobrar en el segundo semestre de 1996, se tomará como base el valor del primer semestre, reajustado según la variación experimentada por el Indice de Precios al Consumidor de este período.
