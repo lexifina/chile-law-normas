@@ -1,0 +1,1 @@
+Artículo 12. Estacionamientos: Tratándose de construcciones destinadas a equipamiento, deberán consultar dentro de los predios los espacios necesarios para efectuar las labores propias del uso antes mencionado, como asimismo, los estacionamientos que deban ocupar los usuarios.

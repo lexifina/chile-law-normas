@@ -1,0 +1,1 @@
+Artículo 5. Cualquier transgresión a las normas dispuestas en la presente Ordenanza, será sancionada en conformidad con lo previsto en los artículos 20º al 26º, ambos inclusive, del DFL Nº 458 (V. y U.), de 1975.
