@@ -1,1 +1,1 @@
-Artículo 4.- La Tesorería General de la República deberá pedir la suspensión de los remates de bienes raíces hasta el 1° de Enero de 1972, en las provincias de Coquimbo, Aconcagua y Valparaíso y en los departamentos de Melipilla y San Antonio de la provincia de Santiago.
+ARTICULO 4° La Tesorería General de la República deberá pedir la suspensión de los remates de bienes raíces hasta el 1° de enero de 1972, en las provincias de Coquimbo, Aconcagua y Valparaíso y en los departamentos de Melipilla y San Antonio de la provincia de Santiago.
