@@ -1,0 +1,3 @@
+1.- Concédese personalidad juridica a la entidad denominada "Fundación Hogar de Menores Domingo Savio", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada institución, en los términos de que dan testimonio las escrituras públicas de fechas de Mayo y 26 de Noviembre de 1984, otorgadas ante los Notarios Públicos de Santiago don Hernán Felipe Cornejo Loyola y don Manuel Almarza Varas respectivamente
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
