@@ -1,0 +1,4 @@
+1° Agrégase en el dispositivo N°2 después de la palabra "Becas", lo siguiente "los contribuyentes que hayan celebrado con el Instituto de Desarrollo Agropecuario (INDAP) contratos de crédito para la operación y puesta en marcha de poderes compradores de legumbres,"
+2° En el dispositivo N°12 inciso primero, agrégase entre las palabras "producto," y "deberán" lo siguiente, "los contribuyentes que hayan celebrado con el Instituto de Desarrollo Agropecuario (INDAP) contratos de crédito para la operación y puesta en marcha de poderes compradores de legumbres,"
+3° En el dispositivo N°12 inciso segundo, agrégase entre las palabras "métricas," y "dictará", lo siguiente, "la acreditación de haber celebrado con INDAP contrato de crédito según las condiciones indicadas en el inciso anterior,"
+4° La presente resolución regirá únicamente en el período comprendido desde la fecha de publicación en el Diario Oficial y hasta el 30 de Noviembre de 1994.
