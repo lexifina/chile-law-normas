@@ -1,0 +1,1 @@
+Artículo 2°- Las universidades actualmente existentes mantendrán su carácter de tales; podrán continuar otorgando los títulos profesionales y grados académicos que actualmente confieren y tendrán el carácter de universidad examinadora, para todos los efectos legales, respecto de los títulos y grados académicos que otorguen.
