@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años, el nombramiento de la señora Ana Rosa Romo y los señores Rodolfo Arenas Romero y Marcelo Sandoval Cáceres, como representantes del Colegio de Periodistas de Chile A.G., ante el Consejo de Calificación Cinematográfica, a contar del 23 de agosto de 2000.
