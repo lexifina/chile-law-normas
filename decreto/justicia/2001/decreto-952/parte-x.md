@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Punta Arenas", con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes y Antártica Chilena,
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de mayo de 2000, 3 de marzo y 5 de julio de 2001, otorgadas en la Notaría Pública de Punta Arenas, de don Horacio Silva Reyes.
