@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 6 de febrero de 2004 a don Enrique Fernando Cruz Olivares, RUT 6.196.103-8, Profesional grado 8º EU., contratado, para que desempeñe la función de Tesorero Provincial en la Tesorería Provincial de Malleco.
+2.- Desígnase a contar del 6 de febrero de 2004, a don Pedro Ricardo Gajardo Reyes, RUT 9.097.391-6, Planta de Profesionales grado 9º EU., para que desempeñe la función de Tesorero Provincial en la Tesorería Provincial de San Antonio.
