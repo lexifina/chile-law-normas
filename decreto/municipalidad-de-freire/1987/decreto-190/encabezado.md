@@ -1,0 +1,4 @@
+FIJA ORDENANZA MUNICIPAL
+Núm. 190.- 28 de Diciembre de 1987.- Vistos: Lo dispuesto en el Art. No. 42 del DL No. 3.063, de 1979, sobre Rentas Municipales, el Decreto Municipal No. 45 de fecha 02 de Noviembre de 1983, el Decreto Municipal No. 26, del 21 de Junio de 1984, el Dcto. Municipal No. 96, de 31 de Diciembre de 1984, el Dcto. Municipal No. 167, del 31 de Diciembre de 1985, las facultades que me confiere el DL No. 1.289, de 1975, Ley Orgánica de Municipalidades y Administración Comunal, la resolución No. 1.050, de 1980, de la Contraloría General de la República, que fija el texto refundido sobre la Exención de la Toma de Razón.
+Decreto:
+Fíjanse los siguientes valores por los Derechos Municipales por servicios municipales, concesiones o permisos otorgados por la I. Municipalidad de Freire, para el año 1988.
