@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Dalila Fuentealba Concha, para todos los efectos legales, el tiempo servido entre el 20 de Mayo y el 31 de Julio de 1945; desde el 4 de Agosto de 1945 al 30 de Abril de 1946; entre el 1º de Junio y el 30 de Noviembre de 1946; desde el 1º de Enero de 1947 al 30 de Noviembre de 1948 y entre el 1º de Enero y el 30 de Junio de 1949.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
