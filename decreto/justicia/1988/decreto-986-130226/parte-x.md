@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Caza, Pesca y Lanzamiento Codornices", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 14, con fecha 02 de diciembre de 1984 y la escritura pública otorgada el 17 de agosto de 1987, ante los Notarios Públicos de Victoria, don Federico Antonio Oyarce Birchmeier y don Radame Rivas Medina, suplente del anterior, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar estricto cumplimiento a las normas que regulan el ejercicio de la pesca y caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
