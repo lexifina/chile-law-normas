@@ -1,0 +1,2 @@
+Artículo único . Autorízase a la Municipalidad de San Javier de Loncomilla para conceder hasta por treinta años el uso de las vias públicas, sin perjuicio del tráfico, que debe ocupar el ferrocarril a que se refiere el contrato celebrado con don Cárlos V. Ramírez i aprobado por dicha corporacion en sesion de 31 de agosto de 1905.
+Esta autorizacion no tendrá efecto si el ferrocarril no estuviere terminado i entregado al tráfico público dentro del plazo estipulado en el contrato.
