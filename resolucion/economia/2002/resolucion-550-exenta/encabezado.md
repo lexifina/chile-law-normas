@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 550 exenta.- Santiago, 16 de diciembre de 2002.- Visto: Estos antecedentes; los oficios Nº 3000-0662-2002 y Nº 3000-0658-2002, ambos de fecha 03.10.02; Nº 3000-0806-2002, de fecha 18.11.02; Nº 3000-0815-2002, de fecha 26.11.02 y Nº 3000-0847-2002, de fecha 02.12.02, todos del Instituto Nacional de Normalización; el DFL Nº 88, de 1953, del Ministerio de Hacienda; lo previsto en el párrafo VI, del artículo 1º, de la ley Nº 16.436 y en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+R e s u e l v o:
