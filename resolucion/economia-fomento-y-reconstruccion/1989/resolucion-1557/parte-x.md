@@ -1,7 +1,0 @@
-Por resolución No. 1.557, de 27 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don José Carlos Leiva Villarroel, R.U.T. No. 5.187.179-0, domiciliado en Puerto Montt, pasaje Las Lumas No. 76, Población Presidente Ibáñez, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del genero Gracilaria, en el Sector Piedra Azul, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 22.500 m2. Las coordenada geográficas son las siguientes de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1654 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41° 31' 03,00" S Longitud 72° 47' 34,00" W
-Vértice B Latitud 41° 31' 09,00" S Longitud 72° 47' 24,00" W
-Vértice C Latitud 41° 31' 06,00" S Longitud 72° 47' 21,00" W
-Vértice D Latitud 41° 31' 03,00" S Longitud 72° 47' 26,00" W
-Vértice E Latitud 41° 31' 05,00" S Longitud 72° 47' 28,00" W
-Vértice F Latitud 41° 31' 02,00" S Longitud 72° 47' 33,00" W El alga provendrá de centro de cultivos autorizados o de praderas naturales conforme la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
