@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Iglesias Visión Misionera Siglo XXI", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de julio de 1999, 27 de diciembre de 2000 y 12 de septiembre de 2001, todas otorgadas en la Notaría Pública de Talagante, de doña María Eugenia Le-Bert Acheritogaray.
