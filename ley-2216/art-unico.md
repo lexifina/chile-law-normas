@@ -1,0 +1,1 @@
+Artículo único.- Concédese a doña Anjela Osorio, viuda de Escanilla, nieta lejítima del coronel de la Independencia don Agustin López Alcázar, una pension de cuarenta pesos ($ 40) al mes, de que gozará con arreglo a la lei de montepío militar.
