@@ -1,0 +1,1 @@
+Artículo transitorio.- Los funcionarios que se desempeñaban como titulares en los cargos que se suprimen por la letra b) del artículo 1º, serán encasillados en los que se crean por el artículo 2º, sin solución de continuidad.
