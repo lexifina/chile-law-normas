@@ -1,0 +1,2 @@
+Artículo primero.- Modifícase el D.S. Nº 44 (V. y U.), de 1988, en el sentido de agregar el siguiente inciso a su artículo 3º:
+"Con todo, los montos máximos de subsidio indicados en las tablas insertas en las letras A y B del inciso primero de este artículo, podrán ser modificados por resoluciones fundadas del Ministro de Vivienda y Urbanismo, cuando existan razones calificadas que así lo justifiquen, resoluciones que deberán ser visadas por la Dirección de Presupuestos del Ministerio de Hacienda.".
