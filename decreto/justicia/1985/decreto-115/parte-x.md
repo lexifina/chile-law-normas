@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Congregación de la Iglesia Presbiteriana Coreana de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de Septiembre de 1982 y 17 de Enero de 1984, otorgadas ante los Notarios Públicos de Santiago, don Sergio Carmona Barrales y don Andrés Adriazola Lema, suplente de don Samuel Klecky Rapaport.
