@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional VI Región, Regístrese y Publíquese en el Diario Oficial de la República de Chile.- Arturo Campos Astete, Alcalde (s).- Nora Venegas Núñez, Secretario Municipal (s).
