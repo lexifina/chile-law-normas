@@ -1,0 +1,5 @@
+Artículo 30º: El Ministerio de Educación supervisará y evaluará el desarrollo y cumplimiento del convenio celebrado con cada institución a través de los órganos de su dependencia: Secretarías Regionales Ministeriales de Educación y Departamentos Provinciales de Educación, a quienes les corresponderá:
+a) Velar por el estricto cumplimiento de los compromisos contraídos;
+b) Recibir y verificar el informe de ejecución de cada etapa del proceso que presenten las instituciones adjudicatarias;
+c) Autorizar eventuales modificaciones a la propuesta original, sólo en cuanto a aspectos administrativos y siempre que no alteren los objetivos del curso. Así, entre otros, podrá autorizar el reemplazo de miembros del equipo de trabajo en casos de fuerza mayor y, en general atender y resolver situaciones emergentes no consideradas, lo que se comunicará a las instituciones de educación superior que participaron en el concurso.
+Sólo en casos de fuerza mayor debidamente calificados por el Secretario Regional Ministerial de Educación que corresponda, se podrá modificar la fecha de ejecución de las acciones de perfeccionamiento.

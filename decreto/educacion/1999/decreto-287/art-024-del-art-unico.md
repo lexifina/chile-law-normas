@@ -1,0 +1,1 @@
+Artículo 24º: Las acciones de perfeccionamiento adjudicadas deberán ser inscritas por las instituciones seleccionadas en el Registro Público Nacional de Perfeccionamiento del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas, según la reglamentación vigente.
