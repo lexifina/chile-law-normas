@@ -1,0 +1,6 @@
+Núm. 168.- Santiago, 26 de diciembre de 1924.- Considerando:
+Que la aplicacion de las disposiciones que próximamente deberán ponerse en vijencia sobre guías de tránsito de ganado y sobre control en la venta de abonos, demanda gastos no contemplados en el presupuesto vijente y que conforme a los estudios hechos y compromisos ya contraidos por propuestas públicas, se estiman en ciento setenta y cinco mil pesos ($ 175,000).
+Que entra en los propósitos del Gobierno saldar las cuentas existentes por suministros y trabajos en años anteriores, cuya provision o ejecucion, se ha justificado como necesaria para el servicio, como asimismo las cuentas que por insuficiencia del presupuesto vijente no será posible cancelar con cargo a sus partidas;
+Que para atender a los referidos gastos y pagos es necesario suplementar el presupuesto de Industria, indicándose como fuente de recursos los fondos depositados en la Tesorería Fiscal de Santiago por derechos de estraccion de guanos en conformidad al contrato de esplotacion de las covaderas fiscales, y actualmente ascendentes a cuatrocientos sesenta y dos mil trescientos veintinueve pesos noventa y seis centavos ($ 462,329.96),
+la Junta de Gobierno ha acordado y dicta el siguiente:
+DECRETO-LEI:
