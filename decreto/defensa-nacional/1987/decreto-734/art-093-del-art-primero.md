@@ -1,0 +1,1 @@
+Artículo 93°.- Toda nave menor de 50 TRG de construcción de madera, ferrocemento o fibra sintética, deberá ir equipada con un reflector de radar eficaz, de las características que fije la Dirección General y en los lugares que ésta indique.
