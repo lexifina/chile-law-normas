@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Deportes Otri, Población Juanita Aguirre, de Conchalí", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 22, con fecha 12 de Junio de 1985 y la escritura pública otorgada el 24 de Diciembre del mismo año, ambos ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
