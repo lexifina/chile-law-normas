@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Leonardo Augusto Medeiros Soux, RUN. 5.927.394-9, en el cargo de Director del Servicio de Salud Aysén del General Carlos Ibáñez del Campo, grado 5° EUS., 80% de asignación profesional, en calidad de titular, a contar del 24 de Junio de 1989.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Con la presente designación el Dr. Medeiros Soux, cesa en el cargo de Médico de Cirugía, 44 horas semanales que sirve en calidad de titular en el Hospital de Coyhaique.
+4.- Cárguese el gasto correspondiente a los Items 2-103-003 y 21-02-002 del Presupuesto del Servicio de Salud Aysén del General Carlos Ibáñez del Campo.
