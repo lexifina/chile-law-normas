@@ -1,0 +1,1 @@
+Artículo primero: Establécese que el verdadero nombre de la Isla conocida como "Sala y Gómez", ubicada en la latitud 26º 28' 17" S. y longitud 105º 21' 55" W., comuna de Isla de Pascua, Provincia del mismo nombre, V Región de Valparaíso, es Isla "Salas y Gómez".
