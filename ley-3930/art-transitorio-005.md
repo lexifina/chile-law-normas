@@ -1,0 +1,1 @@
+ART. 5.° Se autoriza al Presidente de la República para que, con cargo a esta misma lei, invierta hasta la suma de cien mil pesos, en los gastos que demande su cumplimiento, no pudiendo invertirse parte alguna de estos fondos en el pago de nuevos empleos o gratificaciones.
