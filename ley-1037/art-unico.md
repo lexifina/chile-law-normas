@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para pagar los gastos que han quedado sin cubrirse en el año 1897 i que debieron imputarse al ítem 7 de la partida 33 del presupuesto de Industria i Obras Públicas de ese año, no pudiendo exceder dichos pagos de la cantidad de veinte mil pesos.
