@@ -1,0 +1,1 @@
+Artículo 1º.- Los afiliados inscritos durante la vigencia del Reglamento aprobado por decreto supremo Nº 281 de 1971, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, mantendrán su calidad de tales y por ende mantendrán su antigüedad.

@@ -1,0 +1,1 @@
+Artículo 10º.- El quórum de sesión de la Junta Directiva será de tres de sus miembros y los acuerdos se adoptarán por mayoría de votos, salvo las excepciones contenidas en este Reglamento. En caso de empate, decidirá la votación de la persona que actúa como Presidente.
