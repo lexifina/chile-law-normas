@@ -1,0 +1,9 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL A COLEGIO DE ABOGADOS DE BIO BIO A.G., EN COMUNA DE LOS ANGELES
+Núm. 472 exenta.- Concepción, 18 de junio de 2001.- Vistos: estos antecedentes; lo solicitado por la representante del Colegio de Abogados de Bío Bío A.G., Región del Bío Bío, Sra. Magina Zegpi Pons, con fecha 11 de octubre de 2000; lo informado por el Jefe de la Unidad de Administración de la Secretaría Regional Ministerial de Bienes Nacionales de la Región del Bío Bío;
+Teniendo presente: El DS Nº 53, de 1978; las disposiciones contenidas en los Art. 57 y ss. del DL 1.939, de 1977, orden ministerial Nº 2, de fecha 26 de junio de 1995; la resolución Nº 520, de fecha 15 de noviembre de 1996 de la Contraloría General de la República, publicada en el Diario Oficial, el 14 de diciembre de 1996, decreto supremo Nº 511, de fecha 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999 y decreto supremo Nº 98, del 29 de marzo de 2000,
+Considerando:
+1.- Que, la institución recurrente es una entidad que no persigue fines de lucro y que en su presentación ha manifestado la necesidad de utilizar la oficina del 3º piso del inmueble fiscal, para desarrollar una función social acercando la justicia a la comunidad.
+2.- El certificado Nº 4, de fecha 10 de enero de 2001, de la Secretaría Regional Ministerial de Bienes Nacionales de la Región del Bío Bío, que certifica la tramitación de la concesión de uso gratuito en favor del Colegio de Abogados de Bío Bío A.G., Región del Bío Bío.
+3.- El oficio ordinario Nº 1.131, de fecha 19 de abril de 2001 de la Secretaría Regional Ministerial, que remite al Sr. Intendente Regional de la Región del Bío Bío; informe de Solicitud de Concesión de Uso Gratuito del Inmueble Fiscal con Propuesta de Adjudicación, y
+4.- El Ord. Jur. Nº 1.258, de fecha 14 de mayo de 2001, del Sr. Intendente Regional de la Región del Bío Bío que aprueba el otorgamiento de la Concesión de Uso Gratuito.
+R e s u e l v o:
