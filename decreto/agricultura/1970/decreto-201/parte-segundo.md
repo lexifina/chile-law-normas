@@ -1,0 +1,1 @@
+Segundo.- Apruébase el plano de la Reserva Forestal "Cerro Castillo" y los planos de los sectores "Lago La Paloma" y "Lago Elizalde". Archívense dichos planos en la División Forestal del Servicio Agrícola y Ganadero y en la XIV Zona de dicho servicio.
