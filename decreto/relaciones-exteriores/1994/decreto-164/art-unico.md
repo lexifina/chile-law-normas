@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio Básico de Cooperación y Amistad entre el Gobierno de la República de Chile y el Gobierno del Reino de Suecia, suscrito el 19 de noviembre de 1991; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
