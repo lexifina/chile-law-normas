@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese y publíquese en el Diario Oficial y en el Boletín Oficial de la Armada.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional.- René Rojas Galdames, Ministro de Relaciones Exteriores.
+Lo que se transcribe para su conocimiento.- Emilio Vivanco Miranda, Capitán de Fragata, Subsecretario de Marina subrogante.
