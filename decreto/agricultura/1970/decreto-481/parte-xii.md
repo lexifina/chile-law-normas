@@ -1,0 +1,2 @@
+Artículo XII.- Para la renovación del Consejo, los consejeros permanecerán en sus funciones aún después de expirado su período mientras su respectiva organización no les designe reemplazante. No obstante, transcurridos 45 días después de expirado el mandato del consejero, sin que su organización les haya designado reemplazante se entenderá automáticamente prorrogado su mandato por otro período.
+Las nuevas designaciones serán enviadas al presidente y al secretario del C.N.C.
