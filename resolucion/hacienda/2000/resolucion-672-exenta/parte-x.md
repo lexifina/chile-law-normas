@@ -1,1 +1,2 @@
-Certifícase que, entre el 1º de enero de 1999 y el 31 de diciembre de 1999, el Arancel Aduanero Medio ha resultado ser de 7,36% y que la disminución porcentual experimentada por el Arancel Aduanero Medio durante el período ya indicado, ha resultado ser de 4,022%.
+1. Certifícase: que, entre el 1 de enero de 1999 y el 31 de diciembre de 1999, el Arancel Aduanero Medio ha resultado ser de 7,36% y que la disminución porcentual experimentada por el Arancel Aduanero Medio durante el período ya indicado ha resultado ser de 12,75%.
+2. Fíjase, a contar del 1 de abril de 2000 en un 4,4% la tasa del impuesto establecido en el inciso primero del artículo 11º de la ley 18.211.
