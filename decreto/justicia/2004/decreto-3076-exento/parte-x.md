@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Diabéticos de la Quinta Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de noviembre de 2003 y 6 de agosto de 2004, ambas otorgadas en la Notaría Pública de Valparaíso, de don Eduardo Bravo Ubilla.
