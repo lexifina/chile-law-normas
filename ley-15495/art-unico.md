@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, para todos los efectos legales, en la hoja de servicios de doña Luisa Duco Dunoguier, 3 años y 15 días servidos como Oficial Supernumerario del Tercer Juzgado del Trabajo de Valparaíso, desde el 1.o de Octubre de 1930 hasta el 15 de Octubre de 1933.
+El gasto que demande la aplicación de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
