@@ -1,0 +1,1 @@
+Artículo segundo: Los propietarios de los Ascensores declarados Monumento Histórico, podrán seguir realizando las labores normales y habituales de mantención y reparación, que no impliquen modificación estructural o de diseño, sin necesidad de autorización expresa del Consejo de Monumentos Nacionales.
