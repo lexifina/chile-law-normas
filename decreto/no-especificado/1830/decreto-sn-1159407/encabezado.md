@@ -1,0 +1,3 @@
+BATALLON CONSTITUCION.
+Santiago, Febrero 1.° de 1830.
+No pudiendo la Junta Gubernativa desentenderse del estado indefeso a que ha quedado reducida la provincia de Santiago con ocasion de haberse embarcado los batallones 1, 7 y 8 al mando del Capitan jeneral D. Ramon Freire despues de haber destrozado el armamento y municiones que no pudieron llevarse; y teniendo al mismo tiempo entendido que estas tropas, alucinadas hoi por jefes insubordinados y enemigos del órden intentarían acaso amagar esta capital, envolviéndola en sangre y desastres, ha venido a decretar interin se reunen los Plenipotenciarios:
