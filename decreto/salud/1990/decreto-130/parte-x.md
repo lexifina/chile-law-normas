@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Carlos Edison Vergara Quezada, RUN. 7.219.831-K, Director del Servicio de Salud Aysén del General Carlos Ibáñez del Campo, grado 5° EUS., 80% de asignación profesional, en calidad de Titular, a contar del 17 de Abril de 1990.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Con la presente designación el Dr. Vergara Quezada, cesa en los contratos de Medicina Integral 33 horas y 28 horas AP., que sirve en el citado Servicio de Salud.
+4.- Impútese el gasto que irrogue el presente nombramiento a los Item respectivos del Sub Título 21. gastos en personal del Presupuesto del Servicio de Salud Aysén del General Carlos Ibáñez del Campo.
