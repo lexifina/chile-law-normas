@@ -1,0 +1,1 @@
+Por resolución Nº 1.837, de 18 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95101131 presentada por JOSE ARISTIDES RIVAL CARDENAS, para instalar y operar un centro de cultivo ubicado en lote K, parcela Nº 5, ribera norte del río Maullín, comuna de Maullín, provincia de Llanquihue, X Región.
