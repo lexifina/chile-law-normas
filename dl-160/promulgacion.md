@@ -1,0 +1,2 @@
+Regístrese en la Contraloría General de la República y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director General de Carabineros.- Gonzalo Prieto Gándara, Ministro de Justicia.
+Lo digo a U. para su conocimiento.- Dios guarde a U.- Max Silva del Campo, Subsecretario de Justicia.
