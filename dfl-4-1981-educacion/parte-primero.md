@@ -1,0 +1,1 @@
+Artículo primero: El Estado contribuirá al financiamiento de las universidades e instituciones de educación superior mediante aportes fiscales cuyo monto anual y distribución se determinarán conforme a las normas del presente Título.
