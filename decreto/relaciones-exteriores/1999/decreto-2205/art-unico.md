@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Aplicación del Convenio de Seguridad Social, suscrito entre la República de Chile y la República de Austria el 19 de junio de 1997; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
