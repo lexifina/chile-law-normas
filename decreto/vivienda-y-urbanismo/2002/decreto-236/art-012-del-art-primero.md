@@ -1,0 +1,1 @@
+Artículo 12.- El Serviu queda expresamente autorizado para usar los derechos y patentes del proyecto y el o los sistemas constructivos contratados a través del concurso oferta, con el exclusivo objeto de dar término a las obras en casos de liquidación anticipada del contrato.

@@ -1,0 +1,1 @@
+Artículo 25.- El Director del Serviu, a petición del interesado, podrá, mediante resolución fundada, aceptar que un contratista participe en una propuesta que, por su monto, corresponda a una categoría superior de aquella en que se encuentre inscrito en el Renac, de acuerdo a lo dispuesto en el artículo 8º del D.S. Nº 127 (V. y U.), de 1977.

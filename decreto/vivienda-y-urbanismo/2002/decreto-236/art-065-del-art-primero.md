@@ -1,0 +1,2 @@
+Artículo 65.- La I.T.O., se preocupará especialmente de que el avance de las obras se desarrolle en proporción al plazo de ejecución estipulado en el contrato, para cuyo objeto controlará el avance real en relación con el avance contractual y deberá exigir al contratista las medidas necesarias para mantener el normal desarrollo de las obras.
+Corresponderá a la I.T.O., formular los correspondientes estados de pago.
