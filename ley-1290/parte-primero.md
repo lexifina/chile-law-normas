@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. El Congreso Nacional acepta el legado de ocho mil libras esterlinas (L 8,000) hecho por disposicion testamentaria del señor don Agustin R. Edwards para erijir en Santiago un monumento que conmemore los grandes servicios prestados a la administracion pública por los señores don Manuel Montt i don Antonio Varas.
