@@ -1,0 +1,1 @@
+Apruébase el documento denominado Metodología para Elaborar y Evaluar Estudios de Impacto sobre el Sistema de Transporte Urbano, de proyectos habitacionales, centros comerciales, industrias y otros, copia del cual se acompaña y se entenderá formar parte integrante de la presente resolución.
