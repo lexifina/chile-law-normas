@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y la Organización para la Liberación de Palestina relativo a la Cooperación Científica, Técnica, Cultural y Educativa Chileno-Palestina, suscrito el 28 de junio de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
