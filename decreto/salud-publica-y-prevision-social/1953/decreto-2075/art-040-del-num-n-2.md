@@ -1,1 +1,0 @@
-Artículo 40. La industrialización, importación, exportación, envase, expendio o distribución, a cualquier título, de las aguas minerales o no minerales, se regirán por las disposiciones del presente reglamento, siempre que no queden comprendidas en el Reglamento sobre Especialidades Farmacéuticas.

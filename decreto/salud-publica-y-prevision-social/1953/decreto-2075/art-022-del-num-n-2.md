@@ -1,2 +1,0 @@
-Artículo 22. Las piscinas pertenecientes a los establecimientos de que trata el presente Reglamento, que sean alimentadas con agua natural, reconocida o no como mineral, deberán contar con un régimen de alimentación continua que permita la renovación permanente de la respectiva agua, debiendo encontrarse el punto de salida en el costado opuesto al punto de entrada.
-El régimen de alimentación de las piscinas con agua mineral deberá hacerse directamente por tuberías cerradas y de material adecuado, desde las mismas vertientes o de los estanques de almacenamiento.
