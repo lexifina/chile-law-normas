@@ -1,0 +1,3 @@
+DECLARA QUE EL TIEMPO QUE SE LE ABONO EN LA HOJA DE SERVICIOS DE DON JUAN ALBERTO CACERES ULLOA SERA VALIDO PARA TODOS LOS EFECTOS LEGALES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
