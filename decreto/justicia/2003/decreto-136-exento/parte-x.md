@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos "Fundación Aló Eli", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto supremo de Justicia Nº 1.151, de fecha 7 de diciembre de 2000, en los términos que da testimonio la escritura pública de fecha 6 de junio de 2002, otorgada en la Notaría Pública de Santiago, de don Iván Torrealba Acevedo.
+2.- Declárese que de conformidad a las reformas aprobadas por este decreto la entidad en lo sucesivo se denominará "Fundación Eli De Caso".
