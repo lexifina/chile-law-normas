@@ -1,0 +1,1 @@
+Artículo 1º: La fecha de vigencia del presente Reglamento de Calificaciones del Personal del Servicio Administrativo del Gobierno Regional de la Región del Libertador General Bernardo O'Higgins será a partir del período de calificación que se inicia el 1º de septiembre de 2002.
