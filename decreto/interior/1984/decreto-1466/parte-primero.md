@@ -1,0 +1,1 @@
+Artículo primero.- Déjase sin efecto en el decreto N° 325, de 27 de Marzo de 1984, la aprobación del estatuto del Club Deportivo "Juventud Villa Neptuno", U.V. 25, comuna de Pudahuel Exp. 4.972, R.M., publicado en el Diario Oficial 31.911, de 02 de Julio del mismo año.

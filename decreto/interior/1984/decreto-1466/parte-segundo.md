@@ -1,0 +1,2 @@
+Artículo segundo.- Déjase sin efecto en el decreto N° 306, de 21 de Marzo de 1984, la aprobación de los estatutos de los Clubes Deportivos "Juventud Esperanza", U.V. 8 U, comuna de Rancagua, Exp. 4.546, VI Región, y "Villa San Martin", U.V. 32 B, comuna de Talcahuano, Exp. 4.547, VIII Región; publicado en el Diario Oficial N° 31.879, de 15 de Junio del mismo año.
+Inscríbase en los registros corresponaientes.
