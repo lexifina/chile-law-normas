@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones al D.S. Nº 140 (V. y U.), de 1990, que se contienen en el presente decreto, regirán a partir de su publicación en el Diario Oficial y no se aplicarán a las selecciones que se efectúen conforme a cierres de registro efectuados antes de esa fecha, las cuales se regirán por las disposiciones vigentes al momento del cierre.
