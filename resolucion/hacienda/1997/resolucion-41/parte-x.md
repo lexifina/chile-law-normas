@@ -1,0 +1,2 @@
+Declárase que el Agente de la sucursal en Chile del Banco Exterior S.A. (Uruguay) hoy Banco Exterior de América S.A. ha puesto en conocimiento de esta Superintendencia el mencionado cambio de nombre.
+Inscríbase esta Resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de 60 días contado desde la fecha de esta Resolución, anotándose al margen de la inscripción de la Resolución que autorizó la instalación de la sucursal.-
