@@ -1,0 +1,11 @@
+PROMULGA MODIFICACION PLAN REGULADOR INTERCOMUNAL VILLARRICA-PUCON
+Núm. 17.- Temuco, 8 de mayo de 1996.- Vistos:
+01) Los Oficios Ords. N° 00395 y 00457, del 12 y 29 de abril de 1996, respectivamente, ambos de la Secretaría Regional Ministerial de Vivienda y Urbanismo IX Región que aprueban las modificaciones al Plan Regulador Intercomunal Villarrica-Pucón consignadas en el Oficio Ord. N° 0283 del 29 de marzo de 1996 del Sr. Jefe de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo.
+02) El acuerdo N° 600 adoptado por el Consejo Regional en la Sesión Ordinaria N° 72 celebrada el 2 de mayo de 1996 que aprueba las modificaciones al Plan Regulador Intercomunal Villarrica-Pucón.
+03) El acuerdo del Concejo Municipal de Villarrica de fecha 23 de abril de 1996 adoptado en la Sesión Extraordinaria N° 27 que aprueba el Proyecto de Modificación al Plan Regulador Intercomunal Villarrica-Pucón lo que consta del Certificado N° 36 emitido por el Sr. Secretario Municipal con fecha 30 de abril de 1996.
+04) El acuerdo del Concejo Municipal de Pucón de fecha 23 de abril de 1996 adoptado en la Sesión Ordinaria N° 160 que aprueba el Proyecto de Modificación al Plan Regulador Intercomunal Villarrica-Pucón lo que consta del Certificado s/n emitido por el Sr. Secretario Municipal con fecha 25 de abril de 1996.
+05) El Memorándum N° 053 del 03.05.96 del Secretario Ejecutivo del Consejo Regional del Gobierno Regional de La Araucanía, dirigido al Sr. Intendente de la IX Región y Ejecutivo del Gobierno Regional por el que adjunta un Certificado de fecha 3.5.96 que acredita el acuerdo del Consejo Regional que aprobó el Proyecto de Modificaciones al Plan Regulador Intercomunal Villarrica-Pucón.
+06) Los artículos 20, letra f), 36 letra c) y 24 letra o) de la Ley Orgánica Constitucional de Gobierno y Administración Regional N° 19.175.
+07) Lo dispuesto en los artículos 34 a 38 de la Ley General de Urbanismo y Construcciones cuyo texto fue fijado por el D.S. 458 de 1976 del Ministerio de Vivienda y Urbanismo, en los artículos 2.1.3 y 2.1.4 de la Ordenanza General de la citada ley contenida en el D.S. N° 47 de 1992 del mismo ministerio.
+08) La Resolución N° 55 de 1992 de la Contraloría General de la República.
+R e s u e l v o:
