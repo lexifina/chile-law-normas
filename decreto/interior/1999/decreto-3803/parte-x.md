@@ -1,0 +1,2 @@
+Rectíficase el nombre de la facultada para cobrar la pensión del menor Mario Esteban Valenzuela Cabrera, Rut.
+16.858.073-8; otorgada, por gracia, mediante decreto supremo de Interior Nº 1.829, de 19 de abril de 1999, en el sentido de dejar establecido que el nombre correcto es Marisa Andrea Cabrera Becerra, Rut. 9.165.673-6, y no Marisa Andrea Becerra Cabrera, como se consignó en el citado documento.
