@@ -1,0 +1,3 @@
+1.- Declárese disuelta la corporación denominada "Centro de Estudios Tibetanos, CET", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y cancélase su personalidad jurídica concedida por decreto supremo Nº 902, del Ministerio de Justicia, de fecha 10 de agosto de 1988.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Secretario Regional Ministerial de Bienes Nacionales de la Quinta Región, se hará cargo de los bienes existentes, a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
