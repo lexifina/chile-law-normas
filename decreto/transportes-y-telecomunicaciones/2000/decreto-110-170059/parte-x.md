@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 5 de mayo de 2000, a don Guillermo Pickering de la Fuente, RUT 7.577.744-2, como Director de la Empresa de los Ferrocarriles del Estado quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
