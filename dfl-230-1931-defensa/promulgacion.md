@@ -1,0 +1,1 @@
+Tómese Razón, regístrese, comuníquese, insértese en el Boletín de las Leyes y Decretos del Gobierno y publíquese en los boletines oficiales del Ejercito y de la Armada. - C. IBAÑEZ C.- P. Charpin.- Carlos Castro Ruiz.- H. Marchant.
