@@ -1,0 +1,1 @@
+Cuatrigésimo primero.- El retiro definitivo del Sistema por cualquiera de las causales antes señaladas, da derecho al Servicio para hacer efectivo el cobro de los documentos en garantía entregados por la Entidad Auditora para el fiel cumplimiento de la tarea encomendada. Estas Entidades quedarán impedidas de participar en futuras licitaciones de este programa.

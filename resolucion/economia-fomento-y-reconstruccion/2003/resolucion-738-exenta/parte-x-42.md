@@ -1,0 +1,1 @@
+Cuatrigésimo tercero.- Tanto los usuarios, las entidades, como los certificadores inscritos y operando en el Programa C.D.I., deberán observar y cumplir las indicaciones de fiscalización que sean impartidas por los funcionarios del Servicio.
