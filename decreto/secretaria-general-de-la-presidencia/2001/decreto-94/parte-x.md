@@ -1,0 +1,1 @@
+Desígnase en calidad de Presidente de la Comisión Asesora Presidencial para la Protección de los Derechos de las Personas, creada por decreto supremo Nº 65 de 2001, del Ministerio Secretaría General de la Presidencia, a D. Francisco Fernández Fredes, RUT Nº 4.488.063-6, a contar del 10 de agosto de 2001.
