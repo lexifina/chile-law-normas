@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- José Miguel Insulza Salinas, Ministro de Relaciones Exteriores.- Belisario Velasco Baraona, Ministro del Interior Subrogante.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Eduardo Aninat Ureta, Ministro de Hacienda.- Alex Figueroa Muñoz, Ministro de Salud.
+Lo que transcribo a US. para su conocimiento.- Cristián Barros Melet, Embajador, Director General Administrativo.
