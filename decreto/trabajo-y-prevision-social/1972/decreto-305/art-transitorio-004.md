@@ -1,0 +1,1 @@
+Artículo 4º- El Centro de Rehabilitación Profesional deberá ajustar su primer programa de actividades al plan de acción inmediata elaborado por la Comisión Nacional de Rehabilitación Profesional creada por decreto supremo Nº 580, de 1969, del Ministerio de Salud Pública.
