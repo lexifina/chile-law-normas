@@ -1,6 +1,7 @@
 Artículo 1º.- La instalación de los nuevos tribunales de juicio oral en lo penal y de los juzgados de garantía y de los nuevos juzgados o tribunales que señala el artículo 2º se efectuará con, a lo menos, treinta días de antelación a la fecha que señala para la correspondiente región el artículo 4º transitorio de la Ley Orgánica Constitucional del Ministerio Público. Con este objeto, la Corporación Administrativa del Poder Judicial deberá ejercer la atribución a que se refiere el artículo 26 del Código Orgánico de Tribunales y poner a disposición de las respectivas Cortes de Apelaciones los locales destinados al funcionamiento de estos tribunales.
 La designación de los jueces que habrán de servir en dichos juzgados y tribunales se regirá por las reglas comunes, en lo que no sean modificadas o complementadas por las normas siguientes:
-1) Los jueces del crimen y los jueces de letras con competencia criminal cuyos tribunales son suprimidos por esta ley podrán optar a los cargos de juez de tribunal de juicio oral en lo penal o juez de juzgado de garantía, dentro de su mismo territorio jurisdiccional. Este derecho deberá ser ejercido, en su caso, con una anticipación de a lo menos trescientos días respecto de la fecha a que se alude en el inciso primero. Con todo, los jueces del crimen de Temuco podrán optar dentro del plazo de diez días, contado desde la publicación de esta ley.
+1) Los jueces del crimen y los jueces de letras con competencia criminal cuyos tribunales son suprimidos por esta ley podrán optar a los cargos de juez de tribunal de juicio oral en lo penal o juez de juzgado de garantía, dentro de su mismo territorio jurisdiccional.
+Este derecho deberá ser ejercido, en su caso, con una anticipación de a lo menos trescientos días respecto de la fecha a que se alude en el inciso primero. Con todo, los jueces del crimen de Temuco podrán optar dentro del plazo de diez días, contado desde la publicación de esta ley.
 Si nada expresaren dentro de dicho plazo, pasarán a ejercer, por el solo ministerio de la ley, el cargo de juez de juzgado de garantía dentro de su mismo territorio jurisdiccional.
 2) La Corte de Apelaciones respectiva deberá determinar el juzgado y la oportunidad en que cada juez pasará a ocupar su nueva posición de acuerdo con las necesidades de funcionamiento del sistema.
 3) Con, a lo menos, doscientos setenta días de antelación a la fecha de entrada en vigencia de la reforma procesal penal en la Región respectiva, las Cortes de Apelaciones efectuarán el llamado a concurso para proveer sólo los cargos de jueces de garantía que se indican, con la finalidad de que asuman en los meses señalados en la tabla siguiente:
@@ -58,8 +59,8 @@ Castro 1 0
 Ancud 1 0
 Total 4 0
 Total 45 9
-AÑO 2004
-Juzgados de Garantía Mayo de 2004 Diciembre de 2004
+AÑO 2004-2005
+Juzgados de Garantía Noviembre de 2004 Junio de 2005
 CORTE DE APELACIONES DE SANTIAGO
 1º de Santiago 3 0
 2º de Santiago 3 4
@@ -88,7 +89,7 @@ Total 19 2
 Total 53 24
 Las Cortes de Apelaciones llamarán a concurso para proveer los cargos de jueces de garantía que no sean llenados en virtud de las reglas anteriores de este numeral, con la antelación necesaria para que quienes sean nombrados asuman en los meses siguientes:
 Juzgados de garantía correspondientes a las Cortes de Apelaciones de Valparaíso, Rancagua, Chillán, Concepción, Valdivia y Puerto Montt: diciembre de 2004.
-Juzgados de garantía correspondientes a las Cortes de Apelaciones de Santiago y de San Miguel: diciembre de 2005.
+Juzgados de garantía correspondientes a las Cortes de Apelaciones de Santiago y de San Miguel: junio de 2006.
 4) Una vez nombrados los jueces de garantía que asumirán en mayo del año correspondiente, las Cortes de Apelaciones efectuarán el llamado para el nombramiento de cuatro jueces de tribunal de juicio oral en lo penal, que constituirán una sala, con la finalidad de que asuman en los meses señalados en la tabla siguiente:
 AÑO 2003
 Tribunales de Juicio Oral en lo Penal Diciembre de
@@ -99,14 +100,14 @@ Corte de Apelaciones de Chillán 4
 Corte de Apelaciones de Concepción 4
 Corte de Apelaciones de Valdivia 4
 Corte de Apelaciones de Puerto Montt 4
-AÑO 2004
-Tribunales de Juicio Oral en lo Penal Diciembre de
-2004
+AÑO 2005
+Tribunales de Juicio Oral en lo Penal Junio de
+2005
 Corte de Apelaciones de Santiago 4
 Corte de Apelaciones de San Miguel 4
 Las Cortes de Apelaciones llamarán a concurso para proveer los cargos de jueces de tribunal de juicio oral en lo penal que no sean llenados en virtud de las reglas anteriores de este numeral, con la antelación necesaria para que quienes sean nombrados asuman en los meses siguientes:
 Tribunales de juicio oral en lo penal correspondientes a las Cortes de Apelaciones de Valparaíso, Rancagua, Chillán, Concepción, Valdivia y Puerto Montt: diciembre de 2005.
-Tribunales de juicio oral en lo penal correspondientes a las Cortes de Apelaciones de Santiago y de San Miguel: diciembre de 2006.
+Tribunales de juicio oral en lo penal correspondientes a las Cortes de Apelaciones de Santiago y de San Miguel: junio de 2007.
 4 bis) La sala, constituida de acuerdo al inciso primero del numeral anterior, actuará como itinerante dentro del territorio jurisdiccional correspondiente, ejerciendo, para todos los efectos legales, la competencia de los tribunales de juicio oral en lo penal de la Región o jurisdicción de la Corte respectiva, según sea el caso, que no estén instalados, hasta que todos se encuentren en funcionamiento por aplicación de dicho numeral.
 Dicha sala funcionará, para todos los efectos administrativos, en el juzgado de garantía de la misma localidad. Para su funcionamiento, se nombrará sólo un encargado de sala, un administrativo 1º y un ayudante de audiencia, de conformidad al procedimiento previsto en el artículo 2º transitorio, en lo que resulte aplicable, dentro de los treinta días siguientes a la asunción en sus cargos por los jueces integrantes de la sala. El juez presidente del comité de jueces hará las propuestas respectivas sin necesidad de que se encuentre nombrado el administrador del tribunal.
 4 bis A) La Corte Suprema, con el informe previo de la Corporación Administrativa del Poder Judicial y de acuerdo a la disponibilidad presupuestaria correspondiente, en junio y diciembre de cada año, o excepcionalmente con anterioridad, comunicará al Presidente de la República si resultare necesario anticipar el nombramiento de nuevos jueces de garantía o de tribunal de juicio oral en lo penal, en relación con las fechas previstas en los párrafos finales de los numerales 3) y 4).
