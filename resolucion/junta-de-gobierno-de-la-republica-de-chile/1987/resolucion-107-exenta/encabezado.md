@@ -1,0 +1,3 @@
+DEJA SIN EFECTO DESIGNACION DEL CORONEL DE CARABINEROS SEÑOR RICARDO HERNANDEZ CACERES C0M0 MIEMBRO DE LA TERCERA COMISION LEGISLATIVA
+Núm. 107 Exenta.- Santiago, 29 de julio de 1987.- Visto: Lo dispuesto en los artículos 5°, 7° y 12 de la ley No. 17.983, de 28 de marzo de 1981,
+Resuelvo:
