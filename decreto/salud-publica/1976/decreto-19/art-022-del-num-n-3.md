@@ -1,2 +1,0 @@
-Artículo 22º.- Corresponderá a la Autoridad Sanitaria fiscalizar la aplicación de las disposiciones contenidas en el presente reglamento en todo lugar de trabajo, sin excepción.
-Le competerá, además, otorgar las autorizaciones sanitarias de nuevas industrias, la calificación de insalubridad de lugares de trabajo, la supervisión de las medidas de control de riesgos que se adopten de cualquier ambiente laboral, como también verificar que se cumplan las disposiciones sobre control médico de expuestos.
