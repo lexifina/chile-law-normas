@@ -1,0 +1,1 @@
+Artículo 44°.- El Colegio favorecerá la formación de organismos colaboradores que agrupen a los colegiados, de acuerdo con sus actividades y funciones, los que se regirán, además, por sus propios estatutos, que deberán ser aprobados por el Consejo General.

@@ -1,0 +1,1 @@
+Artículo 36°.- El Servicio Nacional de Salud enviará al Consejo General y al Consejo Regional correspondiente toda resolución o sentencia ejecutoriada que contenga sanciones que afecten directa o indirectamente al ejercicio profesional de los colegiados.
