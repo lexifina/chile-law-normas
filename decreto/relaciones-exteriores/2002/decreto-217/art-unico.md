@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en Materia de Turismo entre el Gobierno de la República de Chile y el Gobierno de la República del Paraguay, suscrito el 19 de julio de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
