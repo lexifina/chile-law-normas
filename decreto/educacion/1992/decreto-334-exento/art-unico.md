@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Gustavo Adolfo Bisquert Susarte" a la Escuela Básica F No. 203 (Ex-Escuela No. 35) ubicada en la localidad de Popeta, comuna de Rengo, provincia de Cachapoal, VI Región del Libertador Bernardo O'Higgins.
