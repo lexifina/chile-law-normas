@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo N° 434, de 06 de Mayo de 1986, de Interior, en el sentido que el grado de la Escala Municipal, del cargo de Alcalde de la Municipalidad de Andacollo, en que se nombró a la señora Marcelina Yolanda Cortés Gallardo, es de 7° y no 8°, como en dicho decreto se señala.
