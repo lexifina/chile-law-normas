@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA, CONFECCION Y PUESTA EN CIRCULACION DE SELLO POSTAL Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 762 exenta.- Santiago, abril 30 de 1996.- Vistos y Considerando: el DFL. N° 10, de 1981, de Telecomunicaciones, el Decreto de Interior N° 1.082, de 1971, la Resolución Exenta N° 586, de 1990, de esta entidad, el Acuerdo de Directorio N° 014/96, de fecha 1 de febrero de 1996, que aprobó la emisión postal "Centenario de la Inauguración del Dique Seco N° 1 de Asmar-Talcahuano", la Resolución N° 55, de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confieren las Resoluciones N° 233, de 1994, N° 1.861, de 1995 y N° 11, de fecha 17 de abril de 1996, en trámite, dicto la siguiente:
+Resolución:
