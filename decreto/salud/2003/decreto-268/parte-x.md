@@ -1,0 +1,2 @@
+1°.- Califícase como establecimientos de desempeño difícil, para el año 2004, los establecimientos de atención primaria de salud municipal que se señalan a continuación. Sus dotaciones suman 239.885 horas semanales, lo que constituye el 24,91% del total de horas de la dotación nacional, ascendente a 962.987 horas semanales. Ellos darán derecho a la asignación correspondiente, en los porcentajes que a continuación se indica:
+NOTA: VER D.O. DEL 02.02.2004, PAGINAS 4 A 9
