@@ -1,0 +1,4 @@
+Firman los miembros de la Comisión, según la representación que invisten, señores:
+Representantes de los trabajadores: Luis Navarro Vásquez, Joaquín Farías Aliste y Rubén Bravo Vera. Representantes de los empleadores: Víctor Valech Sarquis, Gonzalo López Samaniego y Daniel Sánchez Caballero. Representantes del Gobierno: Antonio González Budinich, Omer Williamson González y Mario Yáñez Riffo.
+Acordada en Santiago, a 22 de Enero de 1973, por la unanimidad de los miembros de la Comisión Tripartita para la Industria Textil, señores: Luis Navarro Vásquez, Joaquín Farías Aliste y Rubén Bravo Vera, en representación de los trabajadores; Víctor Valech Sarquis, Gonzalo López Samaniego y Daniel Sánchez Caballero, en representación de los empleadores, y Antonio González Budinich, Omer Williamson González y Mario Yáñez Riffo, en representación del Gobierno.
+Comuníquese, archívese y publíquese.- Rafael Venegas Cortés, Secretario.
