@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1° y 4° inciso primero del Estatuto del Club Deportivo de Rayuela "Arturo Prat", Unidad Vecinal 1, Comuna de Cerro Navia (ex Club Deportivo "Arturo Prat" Unidad Vecinal 21, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 1.456 de 05 de Diciembre de 1984, Diario Oficial 32.122, de 1985, Exp. 5.579, Región Metropolitana.
+Inscríbase en los registros correspondientes.
