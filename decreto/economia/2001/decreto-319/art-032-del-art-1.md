@@ -1,0 +1,1 @@
+Artículo 32º. Las especies hidrobiológicas sometidas a actividades de experimentación que determinen riesgos sanitarios para la salud animal, sólo podrán ser comercializadas o destinadas a consumo humano o animal, con autorización de la Subsecretaría de Pesca, previo informe técnico del Servicio.

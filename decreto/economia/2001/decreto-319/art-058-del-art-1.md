@@ -1,0 +1,1 @@
+Artículo 58º. Los centros de cultivo deberán almacenar adecuadamente los medicamentos y el alimento medicado utilizados en las especies hidrobiológicas, manteniendo el envase y la etiqueta originales.

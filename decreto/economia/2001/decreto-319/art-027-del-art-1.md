@@ -1,0 +1,1 @@
+Artículo 27º. El centro de experimentación deberá establecer procedimientos de limpieza y desinfección de las estructuras, el personal, los utensilios y los vehículos utilizados. Asimismo, deberá contemplar sistemas de disposición de aguas, mortalidades y desechos de acuerdo a la normativa vigente.
