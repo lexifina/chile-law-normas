@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Concédese permiso para que puedan prestar sus servicios, durante tres años, a las órdenes del Gobierno del Ecuador, al capitan de fragata don Cárlos Fuenzalida, al teniente I.° don David Puyol i a los tenientes segundos don Osvaldo Ferrari P. i Victor M. Cabiéses S.
