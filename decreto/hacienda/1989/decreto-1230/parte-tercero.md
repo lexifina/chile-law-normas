@@ -210,6 +210,10 @@ de Ventillo de admisión y salida temporal
 17.Paso Quebrada Fría Temporal Paso de personas y operaciones
 32°05'S de admisión y salida temporal
 70°21'W de ganado.
+18.Muelle Punta Permanente Paso de personas,
+Chungo Bahía de exportación de mine
+Conchalí Comuna rales y rancho de
+de Los Vilos naves
 G. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALPARAISO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Quintero Permanente Paso de personas y
