@@ -1,0 +1,1 @@
+Modifícanse los límites urbanos de la localidad de Gorbea, comuna de Gorbea, provincia de Cautín, aprobado por D.S. Nº 4.828, del 17 de Octubre de 1935, de acuerdo al plano y descripción que se adjunta.
