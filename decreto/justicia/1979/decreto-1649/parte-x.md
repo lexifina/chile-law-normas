@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de la Cultura y de la Educación Personalizada, Abierta y Comunitaria", que podrá usar la sigla "C.E.P.A.C.", con domicilio en la ciudad de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 29 de Diciembre de 1978 y 15 de Noviembre de 1979, otorgadas ante los notarios públicos de Santiago don Demetrio Gutiérrez y don Patricio Zaldívar Mackenna, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
