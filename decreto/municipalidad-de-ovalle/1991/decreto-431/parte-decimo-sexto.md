@@ -1,0 +1,1 @@
+Décimo Sexto: En general, las infracciones a lo dispuesto en la presente Ordenanza, serán sancionadas con una multa que va desde 0.5 U.T.M. hasta el monto máximo permitido, atendido la gravedad y duración del ruido y al hecho de haber o no reincidencia.

@@ -1,0 +1,1 @@
+Artículo Transitorio: Sin perjuicio de lo dispuesto en el artículo 10°, los dueños de aquellos establecimientos comprendidos en el Título "De los Ruidos producidos por Industrias, Talleres o Locales Comerciales" tendrán el plazo máximo de 12 meses, a contar de la fecha de la publicación en el Diario Oficial, para adecuarlos a la presente Ordenanza.

@@ -1,0 +1,1 @@
+Décimo Cuarto: La Municipalidad podrá suspender, por días determinados los efectos de estas disposiciones reglamentarias con motivo de aniversarios patrios, fiestas o celebraciones extraordinarias o tradicionales.
