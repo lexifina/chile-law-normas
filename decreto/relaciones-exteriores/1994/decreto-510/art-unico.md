@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio Comercial entre el Gobierno de la República de Chile y el Gobierno de la República Federativa Checa y Eslovaca, suscrito el 7 de noviembre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
