@@ -1,1 +1,0 @@
-Artículo 23º.- Para todos los efectos legales, el Instituto de Higiene del Trabajo y Contaminación Atmosférica del Servicio Nacional de Salud tendrá el carácter de laboratorio Oficial y le corresponderá aprobar los métodos de análisis, procedimientos de muestreo y técnicas de medición que deberán emplearse.
