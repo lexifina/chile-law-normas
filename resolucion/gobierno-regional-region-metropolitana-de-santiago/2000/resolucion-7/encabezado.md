@@ -1,5 +1,4 @@
 APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE SAN JOAQUIN
-(Resolución)
 Núm. 7.- Santiago, 3 de marzo de 2000.- Vistos:
 a) Los Ords. Nºs. 414 de fecha 03.02.2000; 5769/23.11.99 y Nº 3799-02.09.99, todos del Secretario Ministerial Metropolitano de Vivienda y Urbanismo, que remite la proposición de modificación del Plan Regulador Comunal de San Joaquín;
 b) Oficio Nº 1676 de fecha 17 de enero de 2000 de la Contraloría General de la República;
