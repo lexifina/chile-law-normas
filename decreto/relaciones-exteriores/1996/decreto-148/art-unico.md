@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación entre el Gobierno de la República de Chile y el Fondo de las Naciones Unidas para la Infancia, referente a la aplicación de un Programa de "Corta Duración" para los años 1995-1996, suscrito el 23 de enero de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
