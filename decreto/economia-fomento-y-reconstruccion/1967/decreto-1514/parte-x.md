@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la "Cooperativa de Vivienda y Servicios Habitacionales Cumbres del Futuro Limitada", de Maipú;
+2º.- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en el documento privado protocolizado en el Registro del notario de Santiago, don Gustavo Infante Lecaros, suplente del titular, don Javier Echeverría Vial, con fecha 4 de Septiembre de 1967, y
+3º.- Concédese un plazo de tres meses, contados desde la publicación del presente decreto para que la "Cooperativa de Vivienda y Servicios Habitacionales Cumbres del Futuro Limitada", de Maipú, inicie sus operaciones sociales.
