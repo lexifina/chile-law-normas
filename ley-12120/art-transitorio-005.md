@@ -1,0 +1,1 @@
+Artículo 5.o transitorio.- Las instituciones que actualmente pueden recargar el impuesto de cifra de negocios y retenerlo en su beneficio mantendrán esta franquicia aun cuando en esta ley se les declare expresamente exentas del tributo.
