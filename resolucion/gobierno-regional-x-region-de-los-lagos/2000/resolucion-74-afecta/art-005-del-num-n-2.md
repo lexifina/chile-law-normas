@@ -1,0 +1,1 @@
+Artículo 5.- Todo hallazgo de ruinas, yacimientos, piezas u objetos de carácter histórico, antropológico, arqueológico o paleontológico, deberá ser informado inmediatamente al Consejo Provincial de Monumentos Nacionales o a alguna otra autoridad competente, en los términos que establece el artículo 26 de la ley 17.288 sobre Monumentos Nacionales.
