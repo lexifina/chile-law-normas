@@ -1,0 +1,1 @@
+Amplíase, el decreto No. 136 de fecha 10 de abril del presente año, que designa a la señora María Piedad Ruiz Ferreras como Directora de Educación Secundaria a fin de dejar establecido que tiene derecho a percibir la asignación de responsabilidad superior estipulada en el Art. 6° del Decreto Ley No. 1.770 de 1977.
