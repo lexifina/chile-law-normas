@@ -1,0 +1,2 @@
+1º- Concédese personalidad jurídica a la corporación denominada CLUB DE SUB-OFICIALES MAYORES DE LA FUERZA AEREA DE CHILE, con domicilio en la ciudad de Santiago del Departamento del mismo nombre.
+2º- Apruébanse los estatutos por los cuales se ha de regir la mencionada corporación, en los términos que dan testimonio las escrituras públicas de fechas diez de agosto de mil novecientos setenta, otorgada ante el Notario de esta ciudad, don Enrique Morgan Torres, y treinta de julio de presente año, otorgada ante el Notario don Maximiliano Concha Rivas, también de esta ciudad.
