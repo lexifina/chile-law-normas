@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad Chilena para Prótesis y Ortesis Ispo Chile'', con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de 3 de diciembre de 1997 y 15 de diciembre de 1998, ambas ante el Notario Público de Santiago, doña Nancy de la Fuente Hernández.
