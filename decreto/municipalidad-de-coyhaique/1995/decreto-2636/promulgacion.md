@@ -1,0 +1,1 @@
+3° Anótese, publíquese el presente Decreto Alcaldicio en el Diario Oficial, a más tardar el 31 de mayo, comuníquese a quien corresponda y archívese.- Eduardo Santelices Puelma, Alcalde.- Juan Carmona Flores, Secretario Municipal.
