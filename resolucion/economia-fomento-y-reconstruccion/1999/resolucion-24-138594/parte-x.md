@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo Artesanos del Licor de Oro de Chonchi Limitada, de Chonchi, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada con fecha 10 de noviembre de 1998, al final de los Registros del Notario Público de la ciudad de Castro, don Arcadio Pérez Bórquez, bajo el número 2.751-98.
