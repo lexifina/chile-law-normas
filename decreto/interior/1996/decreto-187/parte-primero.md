@@ -1,0 +1,1 @@
+Artículo primero: Autorízase al Sr. Intendente de la Región Metropolitana para usar privativamente en el desempeño de sus funciones el vehículo individualizado en el Decreto Exento N° 412, de fecha 28 de Abril de 1994, de Interior, el cual podrá guardar en su domicilio particular adoptando los resguardos procedentes.
