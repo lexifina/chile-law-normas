@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Iglesia Cristiana de Dios Pentecostal'', con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de abril y 27 de agosto de 1999, ambas otorgadas ante el Notario Público de Santiago, don René Antonio Santelices Gamboa.
