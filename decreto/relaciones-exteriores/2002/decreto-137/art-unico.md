@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Acuerdo entre el Gobierno de la República de Chile y la Confederación Suiza sobre la Promoción y la Protección Recíproca de Inversiones y su Protocolo, suscritos el 24 de septiembre de 1999; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
