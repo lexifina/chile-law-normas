@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 641 EXENTO, DE 2002
+Núm. 337 exento.- Santiago, 7 de mayo de 2003.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones posteriores, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el decreto exento Nº 641 del 2002 del Ministerio de Economía, Fomento y Reconstrucción; y el memorándum (DCP) Nº 260 de 27 de marzo del 2003 del Departamento de Coordinación Pesquera de la Subsecretaría; el D.S. Nº 19 del 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996 de la Contraloría General de la República.
+Considerando:
+Que el artículo 1º, numerales 5) y 6) del decreto exento Nº 641 del 2002 del Ministerio de Economía, Fomento y Reconstrucción estableció áreas de manejo y explotación de recursos bentónicos en los sectores denominados respectivamente Chaiguaco y Cullinco, ambos de la X Región.
+Que se incurrió en un error tipográfico en la transcripción de las coordenadas geográficas de los sectores señalados anteriormente,
+D e c r e t o:
