@@ -17,4 +17,4 @@ a) Nombre y Número del Rol del predio.
 b) Número de parcela resultante.
 c) Superficie de las parcelas.
 d) Copia del plano certificado.
-2.- En aquellas Regiones que por razones geográficas o de distancia sea gravoso para los interesados acceder a las direcciones regionales, para obtener este certificado, los Directores Regionales podrán, previa consulta al Director Nacional, delegar a los Jefes de Oficina, de acuerdo al artículo 43 de la Ley N° 18.575, las facultades que en estas materias a ellos compete.
+2.- Los Directores Regionales podrán autorizar, en aquellos casos en que a su juicio por razones geográficas o de distancia sea gravoso para los interesados acceder a las Direcciones Regionales, que estos certificados sean otorgados por los Jefes de Oficina respecto de los predios ubicados dentro de las respectivas jurisdicciones.
