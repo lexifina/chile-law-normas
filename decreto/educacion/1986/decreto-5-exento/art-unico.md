@@ -1,0 +1,1 @@
+Artículo único: Desígnase, por el período legal de tres (3) años, integrante del Consejo de Monumentos Nacionales a don Armando Moreno Martin, como representante de la Sociedad Chilena de Historia y Geografía.
