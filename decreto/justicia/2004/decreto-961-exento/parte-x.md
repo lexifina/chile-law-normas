@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Lo Espejo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de mayo de 2003 y 8 de enero de 2004, otorgadas en la Notaría Pública de La Cisterna, de don Gonzalo Hurtado Peralta.
