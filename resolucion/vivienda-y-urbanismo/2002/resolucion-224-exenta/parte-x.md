@@ -1,0 +1,1 @@
+1.- Distribúyase los recursos asignados al Llamado Extraordinario a postulación al sistema de Subsidio Habitacional para la atención del Sector Rural (Título I), destinado a la atención de damnificados de la III Región de Atacama, en 33.900 Unidades de Fomento para la comuna de Copiapó y 9.600 Unidades de Fomento para la comuna de Tierra Amarilla.
