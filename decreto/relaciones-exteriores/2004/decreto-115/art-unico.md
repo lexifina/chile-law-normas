@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Socialista de Vietnam sobre Cooperación en Materia de Cuarentena y Protección Fitosanitaria, suscrito el 8 de octubre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
