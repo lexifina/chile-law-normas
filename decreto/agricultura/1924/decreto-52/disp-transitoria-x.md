@@ -1,0 +1,1 @@
+Artículo transitorio. Mientras se resuelve el procedimiento que deba adoptarse respecto a la aplicación de la lei número 4.023 y de este Reglamento, en el Territorio de Magallanes, no rejirán en él dicha disposiciones.
