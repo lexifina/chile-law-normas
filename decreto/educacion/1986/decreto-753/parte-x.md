@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 1° de agosto del presente año, la renuncia no voluntaria presentada por don Alvaro Arriagada Norambuena, Rut. No. 4.227.776-2, al cargo de Rector de la Academia Superior de Ciencias Pedagógicas de Santiago, actual Universidad Metropolitana de Ciencias de la Educación, cargo otorgado por Decreto No. 191/85.
