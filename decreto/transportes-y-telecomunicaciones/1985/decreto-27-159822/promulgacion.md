@@ -1,0 +1,2 @@
+Anótese, publíquese y tómese razón.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Italo Seccatore Gómez, Coronel, Ministro de Transportes y Telecomunicaciones subrogante.- Jorge Valenzuela Durán, Coronel de Ejército, Ministro de Economía, Fomento y Reconstrucción Subrogante.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricio Muñoz Villela, Jefe Dpto. Administrativo.
