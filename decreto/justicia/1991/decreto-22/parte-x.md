@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Promoción Social de Valdivia", la que podrá usar la sigla "CPS", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 19 de julio y 6 de diciembre de 1990, otorgadas ante los Notarios Públicos de Valdivia, don Harry Winter Aguilera, suplente de doña Carmen Podlech Michaud, y ante esta última, respectivamente.
