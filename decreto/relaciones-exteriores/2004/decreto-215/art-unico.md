@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en Materia de Seguridad Ciudadana y Prevención de la Criminalidad, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador el 22 de abril de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
