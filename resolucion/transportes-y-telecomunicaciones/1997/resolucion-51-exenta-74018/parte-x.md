@@ -1,0 +1,1 @@
+Revócase la Resolución Nº 287, de 20 de septiembre de 1995, publicada en Diario Oficial de 13 de octubre de 1995, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la II Región de Antofagasta.
