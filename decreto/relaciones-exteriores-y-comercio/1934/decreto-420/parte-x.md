@@ -1,0 +1,3 @@
+Por cuánto la República de Chile firmó en Londres el 5 de Julio de 1930, por medió de Plenipotenciarios debidamente autorizados, una Convención sobre la Línea de Carga de los Barcos Mercantes.
+Y por cuanto dicha Convención ha sido ratificada por mí, previa la aprobación del Congreso Nacional, y las respectivas ratificaciones depositadas en los Archivos del Ministerio de Relaciones Exteriores Británico el 24 de Mayo de 1933;
+Por tanto, y en uso de la facultad que me confiere el número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose una copia autorizada de dicha Convención en el Diario Oficial.
