@@ -1,0 +1,3 @@
+APRUEBA DISTRIBUCIONES DE FONDOS PARA CAMINOS Y PUENTES DEL PLAN DE OBRAS PUBLICAS PARA 1948
+Núm. 584. - Santiago, 25 de Marzo de 1948. - Vistos estos antecedentes; lo dispuesto en los rubros b-1 y b-4 del Plan de Obras Públicas para 1948, aprobado por decreto N.o 42, de 2 de Enero último, modificado por decreto N.o 524 de ll de Marzo del presente año, y teniendo presente que por decreto N.o 529, de 15 del citado mes de Marzo, se autoriza a la Dirección General de Obras Públicas para girar hasta concurrencia de los cuatro quintos de los fondos distribuidos por dicho Plan, por lo cual es indispensable modificar el plan de obras de caminos y puentes para ajustarlo a la disponibilidad correspondiente a los referidos cuatro quintos de $ 375.000.000,
+Decreto:
