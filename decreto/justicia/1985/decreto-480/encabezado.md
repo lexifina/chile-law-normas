@@ -1,0 +1,4 @@
+APRUEBA REFORMAS DE ESTATUTOS A "FUNDACION DE COMUNICACIONES DEL AGRO" DE SANTIAGO
+Santiago, 28 de Mayo de 1985.- Hoy se decretó lo que sigue:
+Num. 480.- Vistos: Estos antecedentes, lo dispuesto en el decreto supremo Nº 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979 y lo informado por el Subsecretario de Agricultura y el Consejo de Defensa del Estado,
+Decreto:
