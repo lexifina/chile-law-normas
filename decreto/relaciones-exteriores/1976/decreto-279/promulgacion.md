@@ -1,0 +1,1 @@
+En fe de lo cual, los Representantes infrascritos firman este Acuerdo en español, inglés, portugués y francés, en la Unión Panamericana, Washington, o. C., en nombre de sus respectivos Gobiernos, en las fechas que aparecen al píe de sus firmas.
