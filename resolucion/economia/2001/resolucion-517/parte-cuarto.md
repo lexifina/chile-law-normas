@@ -1,0 +1,1 @@
+Cuarto.- La captura por especie se calculará mediante la multiplicación de los kilogramos de producto desembarcado por el factor de rendimiento correspondiente, que en cada caso se indica en la columna D de las tablas señaladas en los numerales anteriores.
