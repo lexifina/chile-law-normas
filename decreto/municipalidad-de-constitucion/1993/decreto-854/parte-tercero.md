@@ -1,0 +1,3 @@
+Tercero: En el evento de comprobarse alguna diferencia entre lo declarado por el titular de un permiso o concesión y lo efectivamente extraído, la Municipalidad podrá cobrar la diferencia aumentada hasta en un 50%.
+Cuando un titular de un permiso o concesión se retrasare en la declaración de los volúmenes extraídos durante el mes anterior, deberá pagar a título de multa la cantidad de 0,5 unidad tributaria por cada día de atraso.
+Si, además del atraso en la declaración, ésta es incompleta en los temimos del inciso primero de este artículo, la multa por cada día de atraso será una suma equivalente a 5 unidades de fomento por cada día de atraso.
