@@ -41,8 +41,7 @@ olla y tetera (capacidad nominal
 Lavadora de alfombras y/o
 tapices de uso doméstico
 y similares IEC 335-2-10
-Ventilador (tipo de sobremesa,
-de pedestal, de cielo raso,
+Ventilador (tipo de sobremesa, de pedestal, de cielo raso,
 de distribución y de ventilación
 (extracción)), para tensión
 nominal de 220 V, de uso
