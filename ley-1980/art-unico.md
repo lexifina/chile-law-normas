@@ -1,0 +1,1 @@
+Artículo único.- Se eleva, por gracia, a la suma de un mil ochocientos pesos anuales el montepío de que disfruta la viuda e hijos del capitan de fragata don Demetrio Eusquiza, a contar desde la fecha de la promulgación de la presente lei.
