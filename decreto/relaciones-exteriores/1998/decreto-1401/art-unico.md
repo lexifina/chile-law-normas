@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse los Estatutos del Consejo Iberoamericano del Deporte, adoptados el 4 de agosto de 1994, por los que se crea el Consejo Iberoamericano del Deporte; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
