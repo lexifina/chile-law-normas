@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20.04 y 10 de julio de 1990, otorgadas ante los Notarios Públicos de Valdivia, don Rafael Tejeda Naranjo y don Harry Winter Aguilera, suplente de la titular, doña Carmen Podlech Michaud.
