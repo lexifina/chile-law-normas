@@ -1,0 +1,1 @@
+Confiérese el Patrocinio del Gobierno a la Feria Expovalle Limarí 2000, organizada por la Asociación de Productores Caprinos A.G., RUT Nº 73.383.300-9, que se llevará a efecto en la ciudad de Ovalle, desde el día 8 al 13 de febrero del presente año 2000.
