@@ -1,0 +1,1 @@
+Artículo 5°: Los programas y proyectos que postulan a financiamiento del Fondo Social serán informados por la Subsecretaría del Interior y presentados por el Subsecretario a S.E. el Presidente de la República quien aprobará o rechazará las solicitudes.
