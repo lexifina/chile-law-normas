@@ -1,0 +1,1 @@
+"Artículo único. El gravamen que establece la ley N.o 8,733 se aportará semestralmente como erogación, en conformidad a lo establecido en el artículo 28 de la ley N.o 4,851, con el objeto de terminar la construcción de los túneles de Lo Prado, Chacabuco y Zapata y los caminos definitivos, a base de concreto, de Santiago a Valparaíso y de Santiago a Los Andes".
