@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese, por gracia , a don Enrique S. Nef el derecho de jubilar con una pension equivalente a las treinta cuarentavas partes del sueldo que actualmente percibe como Redactor 2.° de Sesiones de la Cámara de Diputados.
