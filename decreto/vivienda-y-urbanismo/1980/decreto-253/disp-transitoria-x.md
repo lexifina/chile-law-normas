@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo preceptuado en los artículos precedentes se entenderá que forma parte integrante de los seguros ya convenidos y vigentes a la fecha sin que se requiera para ello modificar los contratos ya celebrados.
