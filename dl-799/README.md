@@ -1,6 +1,6 @@
 # Decreto Ley 799: DEROGA LEY N° 17.054 Y DICTA EN SU REEMPLAZO DISPOSICIONES QUE REGULAN USO Y CIRCULACION DE VEHICULOS ESTATALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6359&idVersion=1974-12-19>
-- Date: 1974-12-19 (LeyChile (BCN), versión «Texto Original» vigente desde el 19 de diciembre de 1974 (1974-12-19); publicada en el Diario Oficial el 19 de diciembre de 1974, promulgada el 6 de diciembre de 1974)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6359&idVersion=2002-07-26>
+- Date: 2002-07-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de julio de 2002 (2002-07-26))
 - Text layer: html
 - Units: 13
