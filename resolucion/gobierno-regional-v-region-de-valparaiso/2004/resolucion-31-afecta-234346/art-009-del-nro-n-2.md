@@ -1,0 +1,1 @@
+Artículo 9º. Modifícase en el artículo 19 del Plan Intercomunal de Valparaíso, el listado de las vías de 2º grado, eliminando el punto 3.4 Camino La Pólvora que pasa a tener la calidad de Ruta Nacional 60 CH conforme a DS MOP 1.464/2002.
