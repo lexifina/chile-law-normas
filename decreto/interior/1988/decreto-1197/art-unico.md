@@ -1,0 +1,1 @@
+Artículo único: Pónese término, a contar de la fecha de publicación del presente decreto en Diario Oficial, el estado de emergencia declarado en el territorio nacional por el decreto supremo Nº782, de 1988, del Ministerio del Interior.
