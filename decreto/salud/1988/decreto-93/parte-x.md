@@ -1,3 +1,0 @@
-1°.- Asignase al Jefe de la Oficina de Planificación y Presupuesto para el cumplimiento de las actividades propias de su cargo, el vehículo que a continuación se detalla, de propiedad de esta Secretaria de Estado:
--Automóvil marca Chevrolet, modelo Monza 1.8, año 1988, color café arizona metálico, Motor 18LVH3100025, No. Chassis 98GJK69VVJHB012240, R.N.V.M. No. HX.5582-1.
-2°.- Autorizase para circular durante los días sábados en la tarde, domingos y festivos, desprovisto del correspondiente disco distintivo a que se refiere el artículo 3° del decreto ley No. 799, de 1974, al vehículo señalado en el No. 2 del presente decreto.
