@@ -1,1 +1,0 @@
-Anótese, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los departamentos pertinentes y archívese.- Silvia Horn Lemp, Alcaldesa.- Clara Neculhueque Marín, Secretaria Municipal.
