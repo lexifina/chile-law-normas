@@ -47,7 +47,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Estudio de riesgos": documento técnico elaborado por un equipo interdisciplinario de profesionales especialistas, cuyo objetivo es advertir sobre los peligros reales o potenciales para el emplazamiento de los asentamientos humanos.
 "Informe de riesgos": documento técnico elaborado por profesionales especialistas, cuyo objetivo es constatar y advertir posibles riesgos yacentes sobre o bajo el terreno o provenientes de áreas colindantes.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
-"Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre la propiedad particular y los bienes de uso público.
+"Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
 "Mediana": isla continua, realzada altimétricamente mediante soleras, que separa flujos vehiculares.
 "Muro cortafuego": el construido con estabilidad estructural, que cumple con el tiempo mínimo de resistencia al fuego señalado para él en la tabla del artículo 4.3.3. de esta Ordenanza, y que separa totalmente dos partes de un mismo edificio o dos edificios contiguos.
@@ -87,6 +87,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Taller": todo o parte de un edificio destinado a trabajos industriales.
 "Teatro": local destinado a espectáculos públicos.
 "Terminal de locomoción colectiva": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva.
+"Terminal de locomoción colectiva urbana": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva que prestan servicios urbanos de transporte público de pasajeros.
 "Urbanizar": dotar a una superficie territorial que experimenta crecimiento urbano por extensión o por densificación, de infraestructura vial, sanitaria y energética, con sus obras de alimentación y desagües; de plantaciones y obras de ornato; obras de defensa y servicio del terreno; equipamiento y áreas verdes, proporcionales a las densidades fijadas por el instrumento de planificación territorial.
 "Vereda": parte pavimentada de la acera.
 "Vía": espacio destinado al tránsito.
