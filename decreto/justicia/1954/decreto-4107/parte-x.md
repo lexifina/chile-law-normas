@@ -1,0 +1,2 @@
+1.º Concédese personalidad jurídica a la corporación denominada "Club de Golf Cachagua", con domicilio en Santiago.
+2.º Apruébanse los estatutos por los cuales se ha de regir la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario don Eliseo Peña Abos Padilla, con fecha treinta y uno de Marzo de mil novecientos cincuenta y cuatro, complementada por la escritura de fecha veinte de Septiembre de mil novecientos cincuenta y cuatro, expedida ante el mismo notario.
