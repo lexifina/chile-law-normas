@@ -1,0 +1,1 @@
+Con motivo del fallecimiento del señor Samuel Matus Matzke, déjase sin efecto, a contar del 13 de marzo de 1988, su designación como Miembro de la Tercera Comisión Legislativa efectuada mediante resolución Nº 1 exenta, de 01 de abril de 1981, de esta entidad.
