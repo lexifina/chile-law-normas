@@ -1,0 +1,1 @@
+Artículo 8°: En los concursos de carácter general a realizarse en 1996, se asignarán, a lo menos, $2.034.250 miles para reforzar la infraestructura académica o de gestión de las universidades regionales ubicadas fuera de la Región Metropolitana.
