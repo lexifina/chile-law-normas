@@ -1,0 +1,6 @@
+Artículo 7º. La Comisión, dentro del plazo de 15 días contados desde la fecha de recepción del informe expedido por la D.P. del CDEC correspondiente, dictará una resolución administrativa exenta que contendrá:
+1. La parte del costo total del Estudio que deberá soportar cada sistema interconectado, calculado sobre la base del total de pagos y cobros por concepto de peajes en ambos sistemas; y
+2. La proporción en que los participantes deben concurrir al financiamiento del guarismo de contribución asignado a cada sistema interconectado.
+La referida resolución deberá publicarse en el Diario Oficial dentro del plazo de 5 días contados desde la fecha de su dictación.
+Las bases técnicas y administrativas definitivas del proceso de licitación del Estudio deberán señalar la suma bruta que se recaudará por concepto de costo del referido Estudio, de acuerdo a lo señalado en el artículo 4º de este reglamento.
+Dentro de los 10 días siguientes a la resolución que establece las bases técnicas y administrativas definitivas, conforme al inciso final del artículo 71º - 14 de la ley, la Comisión deberá establecer por resolución administrativa exenta el monto exacto a pagar por cada participante conforme a los porcentajes establecidos en la resolución a que se refiere el inciso segundo.

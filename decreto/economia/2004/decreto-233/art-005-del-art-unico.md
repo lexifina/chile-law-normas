@@ -1,0 +1,1 @@
+Artículo 5º. Las empresas generadoras, transmisoras, concesionarias de servicio público de distribución y usuarios no sometidos a fijación de precios de cada sistema interconectado, en adelante, indistintamente, los "participantes", deberán concurrir al pago del Estudio en la forma, proporciones y plazos que a continuación se indica.
