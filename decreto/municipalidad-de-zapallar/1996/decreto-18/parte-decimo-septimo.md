@@ -1,0 +1,2 @@
+Artículo Decimoséptimo: La reincidencia en las infracciones establecidas en los títulos primero y segundo de la presente Ordenanza, será sancionada hasta con el doble de la multa impuesta a la primera infracción, con un tope de 5 U.T.M.
+Sin perjuicio de lo anterior, y en uso de las facultades que les concede su Ley Orgánica, el Juzgado de Policía Local podrá decretar la clausura del establecimiento infractor, si de los antecedentes se desprende mérito suficiente.

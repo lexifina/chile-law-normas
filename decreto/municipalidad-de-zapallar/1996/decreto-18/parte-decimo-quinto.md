@@ -1,0 +1,1 @@
+Artículo Decimoquinto: Las infracciones a las normas contenidas en el título primero de la presente Ordenanza, serán sancionadas con multa mínima de una unidad tributaria mensual y hasta un máximo de cinco unidades tributarias mensuales, y será de competencia del Juzgado de Policía Local.
