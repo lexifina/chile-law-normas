@@ -1,0 +1,1 @@
+ARTICULO 5.- Se entiende por límite urbano de la ciudad de Iquique, para los efectos de la presente Ordenanza, la línea imaginaria que delimita el área urbana que conforma el centro poblado diferenciándolo del resto del área comunal, de acuerdo al artículo 52º de la Ley General de Urbanismo y Construcciones.
