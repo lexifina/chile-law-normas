@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 1.422. Exenta.- Santiago, octubre 27 de 1992.- Vistos y Considerando: El DFL. N° 10, de 1981, de Telecomunicaciones; el Decreto de Interior N° 1.082, de 1971; la Resolución Exenta N° 586, de 1990, de esta Entidad; el Acuerdo de Dirección N° 119/91, adoptado en Sesión N° 21, del 18 de Diciembre de 1991, que aprobó la emisión postal "Claudio Arrau Insigne Pianista Chileno"; la Resolución N° 55, de 1992, de la Contraloría General de la República y, en uso de las atribuciones que me confiere la Resolución N° 453, de 1985, dicto la siguiente:
+Resolución:
