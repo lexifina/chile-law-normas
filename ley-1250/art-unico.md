@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para que de fondos fiscales invierta hasta la suma de treinta mil pesos en la adquisicion para el Fisco del cuartel construido por la Municipalidad de Antofagasta i que actualmente ocupa la policía de dicha ciudad.
