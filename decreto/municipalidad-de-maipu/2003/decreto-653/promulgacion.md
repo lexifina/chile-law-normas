@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a las Direcciones de Control, Asesoría Jurídica, Administración y Finanzas, Secretaría Municipal y archívese.- Felipe Munizaga Carrión, Alcalde (S); Patricio Mancilla Sanfuentes, Secretario Municipal (S).
