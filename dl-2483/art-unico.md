@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Liliana Jara Díaz, para todos los efectos legales, el tiempo servido entre el 16 de Diciembre de 1953 al 25 de Marzo de 1954; del 26 de Diciembre de 1954 al 28 de Marzo de 1955; del 2 de Enero de 1956 al 28 de Marzo de 1956; del 30 de Julio de 1957 al 15 de Agosto de 1957, y desde el 16 de Diciembre de 1957 al 22 de Marzo de 1958.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a la recepción de las imposiciones por el período señalado, las que serán de cargo de la interesada.
