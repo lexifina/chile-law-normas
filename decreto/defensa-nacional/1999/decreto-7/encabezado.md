@@ -1,0 +1,6 @@
+DESIGNA DIRECTOR GENERAL DE LA DEFENSA CIVIL DE CHILE
+Núm. 7.- Santiago, 29 de enero de 1999.- Visto:
+a) El artículo 32 Nº 8, de la Constitución Política de la República,
+b) El artículo 42 de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, c) El artículo 7º de la ley Nº 18.834, Estatuto Administrativo, d) El artículo 2º de la ley Nº 8.059, Orgánica de la Defensa Civil de Chile,
+e) El decreto supremo (G) Nº 1.250, de 1947, que aprobó el Reglamento Complementario de la ley Nº 8.059, f) La resolución Nº 55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
