@@ -1,7 +1,6 @@
 Llámese a postular en la Región del Bío Bío a todo interesado que cumpla con los requisitos y exigencias establecidos en la reglamentación vigente, de acuerdo a las siguientes condiciones y ofertas que a continuación se indican:
 OFERTAS SUBSIDIOS PROGRAMAS PRIVADOS
-VER DIARIO OFICIAL DE 30.03.2001, PAGINA 5.
-REQUISITOS Y CONDICIONES GENERALES DEL LLAMADO
+VER DIARIO OFICIAL DE 30.03.2001, PAGINA 5. REQUISITOS Y CONDICIONES GENERALES DEL LLAMADO
 1. Acreditar Inscripción en el Registro de Postulantes de Marginalidad Habitacional con colilla de inscripción. En caso de extravío, cartola de inscripción.
 2. Encuestas CAS II al día.
 3. Fotocopia de cédula de identidad del postulante.
