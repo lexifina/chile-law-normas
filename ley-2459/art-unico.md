@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados por don Benigno Cruzat en las policías municipales de la Victoria, Santiago i Puente Alto, concédesele por gracia, i por una sola vez, mil quinientos pesos ($ 1,500).
