@@ -1,1 +1,1 @@
-Artículo Segundo Transitorio: Refúndase por el Ministerio del Trabajo en un solo texto el decreto N.o 931, de fecha 25 de Octubre de 1946 y todos los decretos que lo modifican o complementan, pudiendo dar a sus preceptos la relación necesaria para coordinarlos y la respectiva enumeración.
+Artículo Segundo Transitorio: Refúndase por el Ministerio del Trabajo en un solo texto el decreto 931, de fecha 25 de octubre de 1946, y todos los decretos que lo modifican o complementan, pudiendo dar a sus preceptos la relación necesaria para coordinarlos y la respectiva enumeración.
