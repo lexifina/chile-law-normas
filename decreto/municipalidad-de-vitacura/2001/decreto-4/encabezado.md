@@ -1,0 +1,6 @@
+APRUEBA ORDENANZA DE INSTALACION DE ANTENAS DE TELEFONIA MOVIL
+Núm. 4/344.- Vitacura, 13 de febrero de 2001.- Vistos: La necesidad de regular la instalación de antenas correspondientes al servicio público de telefonía móvil en el territorio jurisdiccional de la Comuna de Vitacura, con el fin de velar por los intereses de la comunidad local, la salud de sus habitantes, la preservación del medio ambiente y la armonía urbana de la Comuna.
+Considerando: La ley 18.168 General de Telecomunicaciones y su normativa complementaria; la resolución 505 exenta de la Subsecretaría de Telecomunicaciones del Ministerio de Transportes y Telecomunicaciones, publicada en el Diario Oficial de fecha 08.05.2000, que fijó normas técnicas sobre requisitos de seguridad aplicables a las instalaciones de servicios de telecomunicaciones que generan ondas electromagnéticas; el D.F.L. Nº 458 de 1976 del Ministerio de Vivienda y Urbanismo, Ley General de Urbanismo y Construcciones; el Acuerdo Nº 958 de la sesión ordinaria Nº 381 del Concejo Municipal adoptado con fecha 25.01.2001, y las atribuciones que me otorgan los artículos 56, 63 y 65 de la ley 18.695 Orgánica Constitucional de Municipalidades.
+D e c r e t o:
+Apruébase lo siguiente:
+ORDENANZA DE INSTALACION DE ANTENAS DE TELEFONIA MOVIL
