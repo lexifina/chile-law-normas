@@ -1,0 +1,1 @@
+Por resolución Nº 969, de 16 de mayo de 2002 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200111380 presentada por COMERCIAL E INDUSTRIAL AQUA SMOLT CHILOE S.A., para un centro de cultivo ubicado en sector sur de Islas Rhone, XI Región.
