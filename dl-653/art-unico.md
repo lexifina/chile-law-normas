@@ -1,0 +1,1 @@
+Artículo único.- Los notarios y el Conservador de Bienes Raíces del Departamento Presidente Aguirre Cerda tendrán en el Escalafón Secundario del Poder Judicial la tercera categoría de la Primera Serie, indicada en el artículo 269 del Código Orgánico de Tribunales.
