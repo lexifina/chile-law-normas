@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 30 de marzo de 1990, la renuncia voluntaria presentada por don Juan Raffo Sivori, a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad del Bío-Bío.
