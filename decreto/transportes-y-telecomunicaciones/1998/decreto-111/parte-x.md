@@ -1,0 +1,1 @@
+Cadúcase la concesión de radiodifusión sonora en frecuencia modulada otorgada a don Hugo Hernán Joaquín Andrades Moya, otorgada por decreto supremo Nº77 de 7 de marzo de 1990, del Ministerio de Transportes y Telecomunicaciones.
