@@ -1,0 +1,3 @@
+Y teniendo presente que el Congreso Nacional ha aprobado la observación formulada por S.E. el Presidente de la República al artículo 1° y rechazado la fórmula al artículo 2°, en cuya aprobación ha insistido, del proyecto de ley que precede, de acuerdo con el artículo 54 de la Constitución Política del Estado, publíquese y llévese a efecto como ley de la República.
+Santiago, a diecisiete de Marzo de mil novecientos sesenta y seis.- EDUARDO FREI MONTALVA.- Edmundo Pérez Zujovic.
+Lo que transcribo a Ud. para su conocimiento.- Dios guarde a Ud.- Carlos Valenzuela R., Subsecretario de Obras Públicas.
