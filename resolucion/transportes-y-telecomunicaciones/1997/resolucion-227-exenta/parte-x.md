@@ -1,0 +1,19 @@
+1. Aplíquese la siguiente estructura tarifaria a las prestaciones tanto del ámbito nacional como del ámbito internacional, que se señala a continuación:
+2. Considérense las siguientes disposiciones generales a la estructura y valores tarifarios definidos en los puntos anteriores:
+a) El servicio de "Entrega en Domicilio", deberá ser solicitado por el remitente del envío.
+b) El Servicio de "Certificación"es opcional para todos los envíos de correspondencia.
+c) El servicio especial "Entrega en Lista Sobrante"no se cobrará en las agencias donde no exista distribución domiciliaria.
+d) La "Prestación a la Aduana"se aplicará a los envíos de correspondencia y Encomienda que estén sujetos a intervención aduanera y según la legislación vigente del Servicio Nacional de Aduanas.
+Cuando se presenten a la Aduana de destino envíos de correspondencia de un mismo destinatario y contenidos en una valija (Saca M), se considerará esta Valija como único envío.
+e) Por aviso complementario se entenderá aquel que procese la Empresa como complemento de otra prestación. Si este implicara una comunicación distinta a la postal (telegrama, telex, etc.) deberá el usuario pagar el importe vigente de esa comunicación.
+f) Para los servicios de Petición de Devolución, Modificación de dirección y Reexpedición, el usuario podrá optativamente, utilizar la vía telegráfica, en cuyo caso deberá cancelar adicionalmente el valor de un telegrama ordinario de veinte palabras.
+g) El valor del Almacenaje no podrá exceder de 20 francos oro para el Servicio de Encomiendas Internacionales.
+h) En el caso de los envíos destinados a Instituciones Benéficas, Embajadas y Fuerzas Armadas y de Orden, que gozan de Liberación de derechos de Aduana, se cobrará el valor de Almacenaje Diario transcurridos 5 días hábiles, contados desde la fecha del documento que acredite que el bulto ha quedado a libre disposición del destinatario.
+i) El cobro de Almacenaje Diario para aquellos envíos que los destinatarios optan por su entrega en los recintos de Zona Franca, regirá a contar del quinto día hábil siguiente al de la presentación del destinatario en la Oficina de Cambio respectiva, para iniciar el trámite pertinente.
+j) Están exentos de pago de almacenaje los envíos de correspondencia menores de 500 gramos del ámbito nacional y del ámbito internacional no sometidos a intervención aduanera.
+k) Todas las solicitudes de rescate desde rezago, de envíos postales, pagarán "Petición de Devolución". Al momento de la entrega del envío o pago del Giro al peticionario, éste deberá pagar la tarifa vigente del servicio originario, a menos que solicite a su respecto un nuevo servicio, en cuyo caso pagará la que corresponda a esa prestación.
+Tratándose de un envío de correspondencia, el valor de la entrega por rescate no podrá ser inferior al servicio de Certificación Nacional, y en el caso de Encomiendas, dicho valor será el mismo pagado al momento del depósito.
+l) Las entregas de envíos de correspondencia multados pagarán dos veces el valor del franqueo faltante.
+m) Los valores tarifarios que se establecen en esta Resolución expresados en Deg. se convertirán en moneda nacional en idénticos términos a los enunciados en el Artículo 4 del Decreto Nº 21 del 21 de enero de 1997 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones.
+Para expresar en Moneda Nacional el aerograma, se aplicará idéntica regla de conversión a excepción de la aproximación, la que se hará al múltiplo de "10" más cercano.
+3. Derógase la Resolución Exenta Nº 124 de 1996 de la Empresa de Correos de Chile, salvo en lo relativo a las Resoluciones Exentas Nº 181 de 1997 de Valija Comercial, Nº 02 de 1997 de Apartados Postales, Nº 1.304 de 1996 de Encomiendas Nacionales, Nº 1.737 de 1993 de Embalaje y las Resoluciones Exentas de tarifas de productos intraregionales.
