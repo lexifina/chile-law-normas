@@ -1,0 +1,1 @@
+Por resolución exenta No. 843, de fecha 20 de Julio de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a doña Sofía Amelia Saavedra Moncada, para efectuar el servicio de transporte escolar dentro del territorio nacional.
