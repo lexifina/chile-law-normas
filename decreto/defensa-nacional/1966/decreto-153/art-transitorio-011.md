@@ -1,0 +1,1 @@
+Artículo 11° A los actuales Jefes de Bahía y sus Ayudantes, Jefes de Cubierta, de Descarga y Ayudantes de Valparaíso con matrícula exclusiva se les otorgará su matrícula definitiva como tales. Los actuales Jefes de Bahía, de los demás puertos, matriculados como tales que no cuenten con los nuevos requisitos, seguirán con sus matrículas hasta su extinción.
