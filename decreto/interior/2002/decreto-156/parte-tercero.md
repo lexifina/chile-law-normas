@@ -1,0 +1,1 @@
+Artículo tercero: El Ministerio del Interior adoptará las medidas tendientes a obtener la integral y oportuna aplicación del Plan Nacional de Protección Civil, mediante la coordinación que, conforme a su Ley Orgánica, corresponde ejecutar a la Oficina Nacional de Emergencia.

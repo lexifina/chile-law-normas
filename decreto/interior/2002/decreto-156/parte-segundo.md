@@ -1,0 +1,1 @@
+Artículo segundo: Los Ministerios y los Servicios, Instituciones y organismos dependientes o relacionados con el Estado y las empresas del Estado, conformarán su acción a las directrices indicativas que se imparten en el plan aprobado y darán estricto cumplimiento a las tareas que a ellos se les asignan, de acuerdo con sus respectivas atribuciones y competencias.
