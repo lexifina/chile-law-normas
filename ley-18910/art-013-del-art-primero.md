@@ -1,7 +1,9 @@
 Artículo 13°.- Para los efectos de la acción del Instituto serán aplicables las siguientes definiciones:
 Pequeño Productor Agrícola: Es aquel que explota una superficie no superior a las 12 hectáreas de Riego Básico, cuyos activos no superen el equivalente a 3.500 Unidades de Fomento, que su ingreso provenga principalmente de la explotación agrícola, y que trabaje directamente la tierra, cualquiera sea su régimen de tenencia.
+Campesino: La persona que habita y trabaja habitualmente en el campo, cuyos ingresos provengan fundamentalmente de la actividad silvoagropecuaria realizada en forma personal, cualquiera que sea la calidad jurídica en que la realice, siempre que sus condiciones económicas no sean superiores a las de un pequeño productor agrícola, y las personas que integran su familia.
 Hectárea de Riego Básico: La Superficie equivalente a la potencialidad de producción de una hectárea física, regada de clase I de capacidad de uso, del Valle del Río Maipo.
-Para determinar las hectáreas de Riego Básico de cada productor, se deberá multiplicar el total de hectáreas físicas que tenga o posea por los diferentes coeficientes de conversión que corresponda, según la "Tabla de Equivalencia de Hectáreas Físicas o Hectáreas de Riego Básico", que se señala a continuación: TABLA DE EQUIVALENCIA DE HECTAREAS FISICAS A HECTAREAS
+Para determinar las hectáreas de Riego Básico de cada productor, se deberá multiplicar el total de hectáreas físicas que tenga o posea por los diferentes coeficientes de conversión que corresponda, según la "Tabla de Equivalencia de Hectáreas Físicas o Hectáreas de Riego Básico", que se señala a continuación:
+TABLA DE EQUIVALENCIA DE HECTAREAS FISICAS A HECTAREAS
 DE RIEGO BASICO
 COEFICIENTES DE CONVERSION A H.R.B.
 I REGION DE TARAPACA
