@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIONES DE BASES TECNICAS Y ADMINISTRATIVAS, ACLARACIONES Y RESPUESTAS A CONSULTAS PRESENTADAS EN PROCESO DE LICITACION PUBLICA DE USO DE VIAS DE LA CIUDAD DE SANTIAGO PARA PRESTACION DE SERVICIOS URBANOS DE TRANSPORTE PUBLICO REMUNERADO DE PASAJEROS MEDIANTE BUSES, EN COMBINACION CON METRO (LICITACION METROBUS 2002)
+Núm. 17.- Santiago, 24 de mayo de 2002.- Visto: Lo dispuesto en el artículo 3º de la ley Nº 18.696, las Bases adjuntas y sus Anexos, aprobadas por resolución Nº 6, de 2002, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y lo dispuesto en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+R e s u e l v o:
