@@ -1,0 +1,2 @@
+DA NOMBRES A LOS LICEOS DE HOMBRES N° 2 DE VALPARAISO Y DE HOMBRES DE VIÑA DEL MAR "ALFREDO NAZAR FERES" Y "GUILLERMO RIVERA COTAPOS", RESPECTIVAMENTE Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
