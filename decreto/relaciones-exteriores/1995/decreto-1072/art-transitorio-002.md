@@ -1,1 +1,0 @@
-Artículo segundo.- Para el primer proceso calificatorio a realizarse bajo el imperio del presente Reglamento, se excluye al Precalificador de la obligación contenida en el artículo 20. Bastará con que presente un solo informe anual, al 30 de septiembre de 1995.
