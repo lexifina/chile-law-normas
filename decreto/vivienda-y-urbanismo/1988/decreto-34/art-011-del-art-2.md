@@ -1,0 +1,3 @@
+ARTICULO 11.- Antejardines. No obstante lo señalado en la normativa de cada zona respecto a la opcionalidad de establecer antejardines, en el caso en que en un mismo costado de una cuadra ya existiera un 50% o más de ellos, se exigirá antejardín de una profundidad a lo menos igual a la mínima predominante. Para el cálculo del porcentaje señalado precedentemente se contará en número de metros y no de predios.
+Sus profundidades mínimas se fijan en cada zona, pudiendo aumentarse a voluntad del propietario.
+En los loteos superiores a una hectárea con construcción simultánea, habrá libertad para establecer o no antejardines. En todo caso si se opta por establecer antejardines, éstos no podrán tener una profundidad menor de 2.00 m.

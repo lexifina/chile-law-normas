@@ -1,0 +1,1 @@
+ARTICULO 14.- En el área reglamentada por el presente Plan Regulador no se permitirá el emplazamiento de actividades y de instalaciones de carácter peligroso. Se prohíbe expresamente la localización de talleres artesanales industrias y almacenamiento peligrosos como asimismo las plantas de procesamiento, almacenamiento o distribución de combustible.
