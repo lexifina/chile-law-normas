@@ -1,0 +1,1 @@
+Artículo único.- Desígnase como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción de la Región del Bío Bío Subrogante al Secretario Regional Ministerial de Hacienda de la misma región, don Nelson Islas Soto, el cual asumirá dicho cargo cada vez que no esté desempeñado efectivamente por el titular o suplente.
