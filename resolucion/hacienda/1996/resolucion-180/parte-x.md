@@ -1,0 +1,3 @@
+1. Declárase que el Agente de la sucursal en Chile de The Chase Manhattan Bank (National Association) ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con Chemical Bank, con lo cual el banco resultante de la fusión pasa a denominarse The Chase Manhattan Bank.
+2. Apruébase el cambio de nombre de la Sucursal en Chile de The Chase Manhattan Bank (National Association), la que pasará a denominarse The Chase Manhattan Bank.
+Inscríbase esta Resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de 60 días contado desde la fecha de esta Resolución.-
