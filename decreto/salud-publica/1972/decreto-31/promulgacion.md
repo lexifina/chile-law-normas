@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- S. ALLENDE G.- Juan Carlos Concha G.- Américo Zorrilla Rojas.- Clodomiro Almeida Medina.- Pedro Vuskovic B.- Mario Astorga G.- Lisandro Cruz P.- Pascual Barraza B.- Jacques Chonchol Ch.- Orlando Cantuarias Z.- José Oyarce J.- Julio Benitez.- Humberto Martones M.- Alejandro Ríos Valdivia.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Carlos Molina Bustos, Subsecretario de Salud Pública.
