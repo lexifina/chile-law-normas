@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Carlota Gálvez v. de Sánchez, madre del soldado Agustin 2.º Sánchez, muerto en el combate de la Concepcion, una pension de treinta pesos mensuales, de la que disfrutará con arreglo a la lei de montepío militar.
