@@ -1,0 +1,2 @@
+Artículo único: Agrégase a la letra a) del artículo 11° del D.S. N° 386, de fecha 16 de Julio de 1981, la siguiente oración, a continuación del punto y coma (;), que se reemplaza por una coma (,): "como asimismo calificar la suficiencia de las garantías que deben rendir éstos y suscribir los instrumentos que sean necesarios para su perfeccionamiento".
+El presente decreto formará parte integrante del que se modifica, para todos los efectos legales.
