@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 22 de Agosto de 1986, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones en los términos y en el rea que se indica en el Decreto Alcaldicio Sección 1ª. No. 68, de 22 de Enero de 1986, de la I. Municipalidad de Las Condes.
