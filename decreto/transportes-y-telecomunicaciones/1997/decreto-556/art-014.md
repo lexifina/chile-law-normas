@@ -1,0 +1,3 @@
+Artículo 14º: Sin perjuicio de lo dispuesto en el artículo precedente, de estimarlo necesario, podrá la Subsecretaría recibir testimonios u otras probanzas de oficio o a petición de parte.
+Los testimonios serán escuchados y dejados en acta por el Jefe de la División Jurídica de la Subsecretaría, o por quien desempeñe sus funciones o por el o los funcionarios que éste designe. En caso de reclamantes domiciliados fuera de la Región Metropolitana, los testimonios se rendirán ante el Secretario Regional Ministerial de Transportes y Telecomunicaciones correspondiente o quien cumpla sus funciones o por los funcionarios que éste designe.
+No se requerirá presentar nómina de testigos, oyéndose un máximo de dos por cada parte.
