@@ -1,0 +1,1 @@
+Artículo tercero: El Ministerio de Educación a través de los Departamentos Provinciales de Educación, distribuirá un ejemplar del manual ''Plan de Seguridad Escolar'' a cada una de las Unidades Educativas de su jurisdicción y supervisará la aplicación del mismo.
