@@ -1,0 +1,1 @@
+Art. 23. La Ley de Presupuestos no podrá alterar los gastos acordados en leyes de efectos permanentes. Ni el Presidente de la República, ni otra autoridad alguna podrán por decreto modificar los sueldos y retribuciones fijados en la Ley de Presupuestos.

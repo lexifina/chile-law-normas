@@ -1,0 +1,1 @@
+Art. 2.o El proyecto de presupuestos con_endrá en un mismo documento el cálculo de todas las entradas presuntas y el cómputo de todos los gastos que verosímilmente se presuma requerirá la Administración Pública, durante el próximo año fiscal. Las entradas y los gastos serán indicados íntegramente en dicho proyecto, sin deducciones de ninguna especie.

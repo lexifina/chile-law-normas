@@ -1,0 +1,1 @@
+Art. 32. No se aplicará la limitación de tiempo establecida por el artículo 30, a los ítem extraordinarios a que se refiere el artículo 21, ni a los suplementos de gastos que se concedan por medio de traspasos de fondos de acuerdo con el artículo 21.

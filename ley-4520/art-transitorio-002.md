@@ -1,0 +1,1 @@
+Art. 2.o En el proyecto de Ley de Presupuestos correspondiente al año 1930, el Ejecutivo deberá proponer las plantas definitivas y la clasificación de gastos, conforme a la presente ley de los servicios que, en el Presupuesto correspondiente a 1928, han sido clasificados en el ítem de Presupuestos Globales.

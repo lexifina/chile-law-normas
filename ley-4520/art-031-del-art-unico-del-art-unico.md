@@ -1,0 +1,1 @@
+Art. 31. Serán "ítem extraordinarios", los concedidos en caso de conmoción interna, disturbios, agresión exterior, epidemia u otra calamidad pública, o de una necesidad nueva e imprevista y para los cuales no se hayan incluído fondos en la Ley de Presupuestos.

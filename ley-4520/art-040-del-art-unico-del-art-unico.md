@@ -1,0 +1,1 @@
+Art. 40. Los superávit obtenidos al final de un ejercicio, se incluirán en el presupuesto de entradas ordinarias del año siguiente. El superávit presupuestario, si existiere, se destinará, en primer término, al financiamiento del presupuesto extraordinario.
