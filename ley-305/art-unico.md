@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese amnistía por los delitos que estando sometidos, segun la lei, al conocimiento de los jueces i tribunales militares hubiesen sido cometidos durante la última guerra contra el Perú i Bolivia.
