@@ -1,2 +1,0 @@
-Artículo 43. Los establecimientos destinados a envasar las aguas minerales o no minerales, que se mencionan en el artículo 39 de este Reglamento, deberán contar con la autorización de instalación y funcionamiento otorgados por el Servicio Nacional de Salud.
-La solicitud en que pide dicha autorización deberá acompañar, además de los documentos indicados en el artículo 14, facísimiles de los envases, tapas y etiquetas que se propone utilizar.

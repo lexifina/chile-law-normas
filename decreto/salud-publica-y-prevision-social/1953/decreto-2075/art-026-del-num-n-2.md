@@ -1,1 +1,0 @@
-Artículo 26. Prohíbese descargar los desagües de alcantarillados de los establecimientos crenoterápicos en ríos, esteros, lagos o lagunas o en cualquier otra fuente que sirva para proporcionar agua potable a alguna población o para regadío, sin que antes se proceda a depurarlas, de acuerdo con las disposiciones del Servicio Nacional de Salud.

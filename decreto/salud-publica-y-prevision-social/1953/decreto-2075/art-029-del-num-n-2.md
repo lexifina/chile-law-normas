@@ -1,1 +1,0 @@
-Artículo 29. Los establecimientos crenoterápicos, de reconocida importancia, deberán estimular y proponer a la creación de Laboratorios, a cargo de médicos experimentados, con el objeto de investigar la acción biológica de las respectivas aguas minerales.

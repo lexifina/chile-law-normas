@@ -1,2 +1,0 @@
-Artículo 3.o El Presidente de la República, previo informe favorable del Servicio Nacional de Salud, declarará como "fuente curativa" las aguas minerales de que trata el artículo 1.o del Reglamento, que hubieren sido ya reconocidas o que en adelante se descubran en el territorio nacional.
-No podrán explotarse las aguas minerales que no hayan sido declaradas "fuentes curativas", de acuerdo con el inciso anterior.

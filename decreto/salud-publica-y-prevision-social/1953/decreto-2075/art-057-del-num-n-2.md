@@ -1,2 +1,0 @@
-Artículo 57. Las aguas calificadas como "medicinales", llevarán, en la etiqueta o rótulo del envase o en cualquier otro medio de publicidad o propaganda, las indicaciones terapéuticas y contraindicaciones correspondientes que autorice, previamente, el Director del Servicio Nacional de Salud.
-Queda prohibido toda especie de propaganda acerca de las propiedades medicinales de las aguas minerales expendidas en envases que no sea autorizada por el Servicio Nacional de Salud.
