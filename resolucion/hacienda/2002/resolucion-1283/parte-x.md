@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 15 de abril de 2002 a don Mario Fernando Fuentes Espinoza, RUT 10.064.112-7, Planta de Directivos, Director Regional Tesorero grado 6º EU, para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la VII Región-Talca.
