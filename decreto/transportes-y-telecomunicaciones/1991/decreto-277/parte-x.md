@@ -1,0 +1,2 @@
+Declárase extinguida de conformidad a lo dispuesto en el
+Artículo 23° letra c) de la Ley 18.168, de 1982, la concesión de Radiodifusión Sonora en Frecuencia Modulada, para la ciudad de Chañaral, otorgada a la Ilustre Municipalidad de Chañaral, mediante Decreto Supremo No. 29, de 09.05.83 del Ministerio de Transportes y Telecomunicaciones, por haber alterado, sin permiso previo, elementos de la esencia de la concesión, como son la ubicación de los estudios, la ubicación de la planta transmisoras y frecuencia de operación.
