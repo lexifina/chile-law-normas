@@ -1,0 +1,1 @@
+Artículo Primero: Rectifícase el Decreto Supremo No. 1.096, de Interior, de 1983, publicado en el DO de 15 de Noviembre de 1983 en el sentido que el Club Deportivo "La Unión Pencahue", pertenece a la VI Región y no a la que en ese Decreto se señala.
