@@ -1,0 +1,2 @@
+1.- Autorízase el funcionamiento del terminal de buses para servicio no urbano, de propiedad de Mireya Pincheira y Cía. Limitada, ubicado en calle Manuel Matta entre Brasil y Serrano, en la comuna de San Carlos, a contar de la fecha de publicación en el Diario Oficial de la presente resolución.
+2.-La propietaria del terminal anteriormente individualizado, deberá dar cumplimiento a lo establecido en la Ordenanza Municipal No.6 de fecha 25 de Junio de 1990.
