@@ -1,0 +1,2 @@
+Artículo 35º El plazo para la instalación de un elemento de publicidad y/o propaganda será de 45 días corridos, a contar de la fecha del decreto que otorgue el permiso respectivo. Previo a la instalación, se deberá solicitar a la Dirección de Obras y a la Dirección de Tránsito y Transporte Público, la ubicación exacta del elemento.
+El incumplimiento del plazo señalado en el inciso anterior acarreará el término inmediato del permiso. En el caso de las concesiones, el plazo para la instalación de los elementos se regirá por lo dispuesto en las bases y contratos respectivos.
