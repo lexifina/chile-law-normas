@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 23, DEL AÑO 2002, QUE FIJO EL TEXTO REFUNDIDO DEL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL MINISTERIO SECRETARIA GENERAL DE GOBIERNO
+Núm. 22.- Santiago, 12 de junio de 2003.- Visto: Lo dispuesto en el artículo 134, de la ley Nº 11.764; artículo 24 de la ley Nº 16.395; ley Nº 17.538; y D.S. Nº 28, de 1994; D.S. Nº 138, de 1995; D.S. Nº 50, de 2000 y D.S. Nº 18, de 2001, del Ministerio del Trabajo y Previsión Social; el D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile,
+D e c r e t o:
