@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº49, DE 1999, QUE REGLAMENTA CURSO BASICO DE SEGURIDAD EN FAENAS PORTUARIAS
+Núm. 88.- Santiago, 24 de junio de 2004.- Vistos: Lo dispuesto en el decreto con fuerza de ley Nº1 que fija el texto refundido, coordinado y sistematizado del Código del Trabajo, en su artículo 133 inciso 3º, el decreto con fuerza de ley Nº1 de 1967, Orgánico del Ministerio del Trabajo y Previsión Social; el artículo 32 Nº8 de la Constitución Política de la República de Chile, y la resolución Nº520 de 1996, de la Contraloría General de la República.
+Considerando: La necesidad de no exigir actualización de conocimientos respecto del curso básico de seguridad de que trata el artículo 133 del Código del Trabajo a los trabajadores portuarios que se han mantenido en el sector y demostrado sus habilidades en el trabajo práctico,
+D e c r e t o:
