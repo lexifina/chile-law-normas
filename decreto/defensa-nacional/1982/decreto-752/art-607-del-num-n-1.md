@@ -1,0 +1,1 @@
+Artículo 607.- En lugares aislados los Capitanes de Lanchas de Patrullaje Costero y los Comandantes de Unidades de la Armada de Chile, podrán suspender las faenas de buceo que a su juicio contravengan las disposiciones que emanan del presente Reglamento, dando aviso posteriormente a la Autoridad Marítima Local.
