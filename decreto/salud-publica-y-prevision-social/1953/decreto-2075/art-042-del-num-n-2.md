@@ -1,0 +1,1 @@
+Artículo 42. Prohíbese someter las aguas minerales a otras manipulaciones que no sean las siguientes: desferrización, filtración, gasificación, decantación, las cuales deberán ser autorizadas previamente por el Servicio Nacional de Salud.
