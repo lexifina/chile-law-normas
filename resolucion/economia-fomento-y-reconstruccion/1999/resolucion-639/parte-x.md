@@ -1,0 +1,2 @@
+Por resolución Nº 639, de 22 de abril de 1999, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº1.901, de 1998, de esta Subsecretaría que fijó la nómina de armadores y embarcaciones habilitados para operar en la unidad de pesquería de Camarón nailon, en el litoral de la II a la VIII Regiones, señalado en el artículo 1º, del D.S.
+Nº 611 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de excluir de la nómina a la nave ''Gendarme I'', del armador PESQUERA ISABELLA LTDA.
