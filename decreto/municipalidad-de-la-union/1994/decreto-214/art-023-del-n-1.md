@@ -1,0 +1,1 @@
+Art. 23: La basura se deberá entregar a los vehículos recolectores en el momento de su pasada, quienes avisará n su presencia mediante un sonido característico que no ocasione molestias al vecindario. Los recipientes deberán guardarse inmediatamente después de vaciados.

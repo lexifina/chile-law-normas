@@ -1,0 +1,2 @@
+Art. 30: Prohíbese todo ruido que por su duración o intensidad ocasione molestias al vecindario, sea de día o de noche, que se produzcan en la vía pública o locales destinados a la habitación, al comercio, a la industria a diversiones o pasatiempos.
+Queda prohibido causar, producir, estimular o provocar ruidos molestos, cualquiera sea su origen, cuando por razones de la hora y lugar o grado de intensidad, se perturben o puedan perturbar la tranquilidad o reposo de la población o causar cualquier perjuicio material, moral y/o físico.
