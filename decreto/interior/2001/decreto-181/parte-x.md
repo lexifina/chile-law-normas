@@ -1,0 +1,2 @@
+1) Incorpórase a la Segunda Región de Antofagasta a las localidades afectas al régimen de jornada continua de trabajo para los órganos y servicios públicos que integran la Administración Civil del Estado, con sujeción a lo dispuesto en el decreto Nº 1.897, de 1965, del Ministerio del Interior, sus aclaraciones y modificaciones.
+2) De la misma manera, incorpórese a ese régimen de jornada continua a la provincia de Petorca, Quinta Región de Valparaíso.
