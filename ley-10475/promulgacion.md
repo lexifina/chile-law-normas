@@ -1,2 +1,2 @@
 Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
-Santiago, a veintiséis de Agosto de mil novecientos cincuenta y dos.- GABRIEL GONZALEZ VIDELA.- Sótero del Río.- Juan Atala.
+Santiago, a veintiséis de agosto de mil novecientos cincuenta y dos.- GABRIEL GONZALEZ VIDELA.- Sótero del Río.- Juan Atala.
