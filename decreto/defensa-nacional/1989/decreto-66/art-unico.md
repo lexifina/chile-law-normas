@@ -1,0 +1,1 @@
+Artículo único.- Los nombramientos y término de servicios de los profesores civiles y militares de las Fuerzas Armadas y Carabineros, serán firmados "Por Orden del Presidente", por los Directores del Personal del Ejército y de la Armada, por el Comandante del Comando de Personal de la Fuerza Aérea y por el Director del Personal de Carabineros, según corresponda.
