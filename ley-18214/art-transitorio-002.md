@@ -1,0 +1,1 @@
+Artículo 2°.- Mientras se dicta la norma reglamentaría a que se refiere el artículo 9°, se mantendrá vigente el Reglamento aprobado por decreto supremo N° 786, de 5 de Octubre de 1960, del Ministerio del Trabajo y Previsión Social.
