@@ -1,0 +1,3 @@
+Agrégase al artículo 3° del decreto supremo No. 275, de 1980, sustituido por el decreto supremo No. 31, de 1982, del Ministerio de Transportes y Telecomunicaciones, el siguiente inciso:
+El Secretario Regional Metropolitano de Transportes y Telecomunicaciones, en los mismos casos del inciso anterior, será subrogado por el profesional del Ministerio de Transportes y Telecomunicaciones de mayor grado que se desempeñe en la respectiva Secretaria Regional. En caso de No. existir profesional en esa situación, será subrogado por el profesional de mayor grado de la Subsecretaría de Transportes que se desempeñe en el Departamento de Transporte Terrestre.
+Derógase el Decreto Supremo No. 103, de 1981; del Ministerio de Transportes y Telecomunicaciones.
