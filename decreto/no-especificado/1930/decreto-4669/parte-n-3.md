@@ -1,0 +1,1 @@
+3.° Deróganse los Decretos 5.291 y 6.039, de 22 de Noviembre y 10 de Diciembre de 1920, respectivamente, en todas las partes que sean contrarias a las disposiciones del presente decreto, asimismo, el Decreto 4.518, de 21 del actual, en la parte que fija la planta y sueldos del servicio de inspección.
