@@ -1,0 +1,2 @@
+ESTABLECE COMO SE DENOMINARAN EL LICEO DE LIMACHE Y LA ESCUELA SUPERIOR N° 13 DE MUJERES, DE TENO Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
