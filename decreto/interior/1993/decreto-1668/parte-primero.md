@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por Gracia, a doña Julia Andrea y doña Saray Esnilda Rojas Céspedes, una pensión equivalente a un ingreso mínimo mensual, a cada una, debiendo considerarse que el monto del ingreso para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
