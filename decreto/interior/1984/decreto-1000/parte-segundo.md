@@ -1,0 +1,1 @@
+Artículo Segundo: El Ministerio de Bienes Nacionales arbitrará las medidas necesarias para que el bien raíz individualizado en el artículo anterior sea transferido, a título gratuito, a la Municipalidad de Angol, para que ésta lo destine a la habilitación y construcción de un campo deportivo, incluyendo un estadio que sea de beneficio comunitario.
