@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Corporación de Deportes y Recreación Club de Campo Granadilla", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por Decreto Supremo No.
+1.320, de fecha 05 de octubre de 1981, en los términos de que da testimonio la escritura pública de fecha 10 de agosto de 1990, otorgada ante el Notario Público de Viña del Mar, doña Irma Naranjo Quaglia.
