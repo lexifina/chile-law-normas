@@ -1,0 +1,1 @@
+Artículo único . Concédese a los capitanes señores Arturo Ahumada i Diego Guillen, permiso para que puedan prestar sus servicios a las órdenes del Gobierno de la República de Colmbia, conservando sus empleos i antigüedades en el ejército de Chile.
