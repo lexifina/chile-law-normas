@@ -1,0 +1,1 @@
+"Artículo único.- Concédese por el plazo de diez años, a la viuda e hijas solteras del fiscal de la Corte de Apelaciones de Valparaiso, don Juan Bautista Vásquez, una pension de dos mil cuatrocientos pesos anuales ($ 2,400)".
