@@ -1,0 +1,4 @@
+Cursa con alcance decreto Nº 299, de 1998, del Ministerio de Obras Públicas
+Nº 23.463.- Santiago, 28 de junio de 1999.
+La Contraloría General ha dado curso regular al instrumento de la suma, a través del cual se otorga a Servicios de Agua Potable Barnechea S.A. ampliación de las concesiones de producción y distribución de agua potable y recolección y disposición de aguas servidas para el loteo Mirador de La Dehesa, por encontrarse ajustado a derecho. No obstante, se hace presente que las menciones efectuadas tanto en la parte considerativa, como resolutiva, al decreto Nº 590, de 1997, del Ministerio de Obras Públicas, deben entenderse referidas al de Nº 2.466, de 1998, de la misma Secretaría de Estado. Saluda atentamente a US., Arturo Aylwin Azócar, Contralor General de la República.
+Al Señor Ministro de Obras Públicas Presente
