@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº48, DE 1996 QUE APRUEBA REGLAMENTO SOBRE TRABAJO PORTUARIO
+Núm. 60.- Santiago, 25 de Junio de 1999.- Vistos: Lo dispuesto en el Decreto con Fuerza de Ley Nº1 que fija el texto refundido, coordinado y sistematizado del Código del Trabajo, en su párrafo 2º, Título II, Libro I, el Decreto con Fuerza de Ley Nº1 de 1967, Orgánico del Ministerio del Trabajo y Previsión Social; el Decreto Ley Nº292 de 1953 que aprueba la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante, la ley Nº19.542 de Modernización Portuaria, el Artículo 32 Nº8 de la Constitución Política del Estado, y la Resolución Nº520 de 1996, de la Contraloría General de la República.
+Considerando:
+1. Que es prioridad del Supremo Gobierno concretar el proceso de modernización portuaria impulsado con la dictación de la Ley Nº19.542, mejorando, en dicho contexto, las condiciones del trabajo portuario, a través de la promoción de un mayor respeto de los derechos laborales y previsionales en el sector.
+2. Que desde esta perspectiva se plantea la necesidad de adecuar la normativa de carácter reglamentario sobre el trabajo portuario a fin de hacerla funcional al proceso de modernización impulsado en el sector.
+3. Que se hace necesario, garantizando el principio de libertad de trabajo, contar con un permiso de seguridad portuario que facilite el control de acceso a los puertos y recintos portuarios con el fin de salvaguardar el orden y seguridad en ellos.
+D e c r e t o:
