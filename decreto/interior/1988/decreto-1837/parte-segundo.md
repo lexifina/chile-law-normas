@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1º, 4º, 45º, 46º y 50º de los Estatutos del Centro de Madres "Parque Alameda", Unidad Vecinal 19, comuna de Lo Prado (ex Unidad Vecinal 3, comuna de Pudahuel, ex Las Barrancas), aprobado por Decreto Supremo 117 de 1972, Diario Oficial 28189, de 1972, Exp. 6046, Región Metropolitana.
