@@ -1,0 +1,3 @@
+CREA PENITENCIARIAS Y PRESIDIOS QUE INDICA Y SEÑALA NUEVA DISTRIBUCION DE LA POBLACION PENAL DEL PAIS
+Núm. 3,094.- Santiago, 20 de Julio de 1961.- Vistos estos antecedentes y teniendo presente la necesidad de proceder a una nueva distribución de la población penal del país, en forma más adecuada a la capacidad de los establecimientos penales y a los lugares en que el recluso mantenga su centro familiar, y lo dispuesto en el decreto Nº 805, de 30 de Abril de 1928, sobre Reglamento Carcelario, y decreto con fuerza de ley Nº 189, de 25 de Marzo de 1960, que fija el Estatuto Orgánico del Servicio de Prisiones,
+Decreto:
