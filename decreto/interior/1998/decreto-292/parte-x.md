@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada por gracia, mediante decreto supremo de Interior Nº2.585 de 29 de octubre de 1997, en el sentido de dejar establecido que su verdadero nombre es Manuela del Carmen Hilda Muñoz Reyes, y no Marcela del Carmen Hilda Muñoz Reyes, como se consignó en el citado documento.
