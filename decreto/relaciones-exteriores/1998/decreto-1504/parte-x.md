@@ -1,0 +1,1 @@
+1.- Desígnase, en calidad de subrogante a contar del 13 y hasta el 15 de septiembre de 1998, a don John Henry Biehl del Río, Ministro Secretario General de la Presidencia, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas.
