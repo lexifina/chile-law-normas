@@ -1,1 +1,1 @@
-Artículo 5°.- DEROGADO.-
+Artículo 5°. DEROGADO
