@@ -1,6 +1,0 @@
-MODIFICA NOMINACION DE LOS MIEMBROS TITULARES Y SUPLENTES DEL CONSEJO NACIONAL DE PESCA
-Núm. 560.- Santiago, 15 de Septiembre de 1995.- Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República; la Ley N° 18.892 y sus modificaciones, cuyo texto refundido se halla contenido en el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. N° 548, de 1992, del Ministerio de Economía, Fomento y Reconstrucción; la Carta de la Federación Gremial de Industriales Pesqueros de la Macro Zona X, XI, XII Regiones del 16 de Junio de 1995.
-C o n s i d e r a n d o:
-Que, en virtud de lo previsto en el artículo 146 de la Ley General de Pesca y Acuicultura, los Consejos Nacionales de Pesca estarán integrados por los titulares de los cargos que se mencionan y por los representantes de las organizaciones y entidades que se señalan, correspondiendo al Presidente de la República oficializar la nominación definitiva de estos últimos, tanto en calidad de titulares como suplentes.
-Que, el artículo N° 4 del Reglamento para la elección de Consejeros del Consejo Nacional de Pesca establece la facultad y el procedimiento para proveer los cargos vacantes, tanto titulares como suplentes.
-D e c r e t o:
