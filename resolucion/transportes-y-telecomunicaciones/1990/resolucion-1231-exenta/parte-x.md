@@ -1,0 +1,1 @@
+1. Solicítese a la Casa de Moneda de Chile, un primer aumento de tirada de 50.000 carteritas Sello Clip Navidad '90 DS No. 20 de $ 350, con las características señaladas en la Resolución Exenta No. 932, de 1990.
