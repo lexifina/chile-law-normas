@@ -1,0 +1,1 @@
+Artículo único.- Otórgase el patrocinio oficial del Gobierno a la exposición "Expoverano '87", organizada por la Asociación Gremial de Industriales del Centro "ASICENT", que se realizará en la ciudad de Talca entre los dias 27 de Noviembre y 08 de Diciembre de 1987, ambas fechas inclusive.
