@@ -1,0 +1,3 @@
+Artículo XI Retirada de los Estados miembros.
+1. Cada Estado miembro podrá notificar su retirada del Centro en cualquier momento, después de haber transcurrido cuatro años, contados desde la fecha en que el Estado en cuestión haya entrado a ser parte en el presente acuerdo. Esta notificación se considerará efectiva un año después del día en que ella fue comunicada al Director General de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura.
+2. El Director General de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura comunicará dicha notificación a todos los Estados miembros y al Director del Centro.
