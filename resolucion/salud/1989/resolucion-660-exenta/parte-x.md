@@ -1,0 +1,5 @@
+1°.- Modifícase la resolución exenta No. 202, de 26 de febrero de 1988, del Ministerio de Salud, que establece normas Técnico-Administrativas para la aplicación del Arancel del Régimen de Prestaciones de Salud de la ley No. 18.409 en la Modalidad de Libre Elección, sustituyendo el párrafo segundo del punto No.
+8) por los siguientes párrafos segundo y tercero:
+"En el caso de exámenes de laboratorio y de anatomía patológica, el cobro de las prestaciones por los inscritos en la Modalidad de Libre Elección, podrá efectuarse indistintamente, previo convenio entre ellos, por la entidad que realizó la toma de muestra o por el laboratorio al cual fue remitido el examen para su ejecución. De los convenios antes indicados deberá darse cuenta al Fondo Nacional de Salud, mediante presentación escrita por los interesados, efectuada a lo menos con cinco días de anticipación a la ejecución del convenio".
+"En los informes respectivos deberá constar quien tomó la muestra y/o realizó efectivamente el examen".
+2°.- Esta modificación empezará a regir a partir de la fecha de publicación de la presente resolución en el Diario Oficial.
