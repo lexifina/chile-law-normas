@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo de Pesca Caza y Lanzamiento de Rinconada de Los Andes", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 627, del Repertorio, con fecha 07 de noviembre de 1986, ante el Notario Público de Los Andes, don Jorge Rodríguez Gaete, suplente de doña Marta Rivas Schulz.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar estricto cumplimiento a las normas que regulen el ejercicio de la pesca y caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
