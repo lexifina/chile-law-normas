@@ -1,0 +1,1 @@
+Quedan abolidos desde esta fecha en todas sus partes el decreto y reglamento de carga y descarga, y en lo sucesivo se harán estas operaciones y las demas que abrazan sus artículos, del modo que se hacian antes de su publicación.
