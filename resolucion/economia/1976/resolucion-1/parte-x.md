@@ -1,0 +1,2 @@
+A) Déjase sin efecto la resolución 169, de 4 de Mayo de 1976.
+B) Fíjase un nuevo plazo, por el término de diez meses, a contar del 16 de Enero de 1976, para que la Comisión Liquidadora de la Cooperativa señalada, integrada por los señores Juan Tobar Nanjarí, Adriano Mendoza Fuenzalida y Eva Torres Vásquez, cumpla su cometido en las mismas condiciones, atribuciones señaladas en la resolución número 1-257, ya citada.
