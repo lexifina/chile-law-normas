@@ -1,0 +1,1 @@
+Artículo 5°- Los préstamos otorgados a los empleados u obreros por el obligado en conformidad a lo dispuesto en la ley número 16.959, seguirán rigiéndose hasta el total pago de éstos, por las mismas normas legales y reglamentarias, en virtud de las cuales fueron concedidos.
