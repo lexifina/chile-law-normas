@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Los Canelos", con domicilio en la provincia de Cautín, Novena Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de agosto de 1998, 4 de abril y 28 de noviembre de 2001, todas otorgadas en la Notaría Pública de Temuco, de don Juan Antonio Loyola Opazo.
