@@ -1,0 +1,2 @@
+ARTICULO IX
+Los productos o artículos chilenos y ecuatorianos, especifica, dos en el presente Convenio, que, respectivamente, se introduzcan en Ecuador y Chile, no serán colocados, en lo que concierne a gravámenes, en condiciones de inferioridad con respecto a las otorgadas a terceros países por las Altas Partes Contratantes. Gozarán de la cláusula de la Nación más favorecida y no serán afectados por gravámenes internos mayores que aquellos que afectan o pudieren afectar a las mercaderías nacionales.

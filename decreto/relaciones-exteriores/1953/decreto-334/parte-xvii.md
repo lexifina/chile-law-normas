@@ -1,0 +1,2 @@
+ARTICULO XVII
+En caso de que el Gobierno de una de las Partes Contratantes hiciere reclamaciones a la otra Parte con respecto a la aplicación del presente Convenio o del Acuerdo de Pagos, ésta prestará consideración amistosa a tales reclamaciones y si dentro de los treinta días posteriores a la entrega formal de aquéllas no se hubiere llegado a un acuerdo, el Gobierno que las formula, dentro de los treinta días posteriores a la expiración del período antedicho, podrá dar por terminado este Convenio, previo aviso por escrito a la otra Parte, con sesenta días de anticipación.
