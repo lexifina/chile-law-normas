@@ -1,0 +1,2 @@
+1. Déjase sin efecto la Resolución No. 52, de 04 de Mayo de 1992, sin tramitar.
+2. Modifícase la concesión de radiodifusión televisiva en la banda de UHF, otorgada a don Andrés Navarro Haeussler, para la ciudad de Santiago, Región Metropolitana, mediante Resolución No. 24, de 1990, en el sentido de ampliar por 18 meses el inicio de servicio, contado desde el 02 de Agosto de 1992, fecha de vencimiento de acuerdo a la Resolución original.
