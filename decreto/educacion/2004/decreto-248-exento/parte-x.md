@@ -1,0 +1,1 @@
+Por decreto exento Nº248, de fecha 15 de abril de 2004, de Educación, se modifica el decreto exento Nº663 de 16 de junio de 1997, correspondiente al Reglamento Académico del Instituto Profesional Hogar Catequístico. Santiago, 30 de abril de 2004.-
