@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Formación, Educación y Beneficencia Monte Tabor", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 05 de enero de 1988 y 09 de mayo y 09 de agosto de 1989, otorgadas ante el Notario Público de Viña del Mar, don Gilberto Harris Dazarola.
