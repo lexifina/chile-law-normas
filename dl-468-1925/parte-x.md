@@ -1,0 +1,1 @@
+Ratifícase el Convenio Internacional relacionado con el reconocimiento de los Derechos de Asociación y de Coalición a los trabajadores de la agricultura, Convenio que fué aprobado en la Conferencia Internacional del Trabajo celebrada en Jinebra entre el 25 de octubre y el 19 de noviembre de 1921.
