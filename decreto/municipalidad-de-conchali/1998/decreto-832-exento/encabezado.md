@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS POR PERMISOS, CONCESIONES Y SERVICIOS MUNICIPALES VIGENTES
+Conchalí, 27 de noviembre de 1998.- La Alcaldía decretó hoy:
+Núm. 832 exento.- Vistos: El artículo 41º y siguientes del D.L. Nº 3.063 de 1979, Ley de Rentas Municipales, modificada por decreto Nº 2.385 del 30.05.96, y publicado en el Diario Oficial el 20 de noviembre de 1996; el decreto exento Nº 127 del 27 de febrero de 1997; que fija texto refundido y sistematizado de la ordenanza respectiva; y sus modificaciones dispuestas por decretos exentos Nº 935 y Nº 136 del 24.12.97 y 23.02.98, respectivamente; el acuerdo adoptado por el Concejo Municipal en Sesión Ordinaria celebrada el 18.11.98; y teniendo presente las facultades y atribuciones que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+D e c r e t o:
