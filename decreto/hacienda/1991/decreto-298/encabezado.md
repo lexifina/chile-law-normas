@@ -1,0 +1,2 @@
+INTRODUCE MODIFICACIONES QUE INDICA AL DECRETO N° 1.167, DE 1990
+Núm. 298.- Santiago, 24 de Abril de 1991.- Vistos: el artículo 32 número 8 de la Constitución Política de la República de Chile; el Decreto Ley N° 1.263 de 1975; el Decreto Supremo N° 551 de 1982; el Decreto Ley N° 2.349 de 1978; la Ley N° 18.869 de 1989; la Ley N° 18.869 de 1989; la Ley N° 18.840 de 1989; el Decreto Ley N° 2.079 de 1977 y el Decreto Supremo N° 1.167 de 1990, Decreto:
