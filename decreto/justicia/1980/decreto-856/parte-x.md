@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda, al Niño Quemado", con domicilio en el Area Metropolitana de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 27 de Septiembre de 1979 y 24 de Abril de 1980, otorgadas ante el notario público de Santiago, don Víctor Manuel Correa Valenzuela.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
