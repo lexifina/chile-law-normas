@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en diarios de circulación regional y transcríbase.- Boris López Bravo, Secretario Regional Ministerial de Vivienda y Urbanismo (S) Región de Aysén.
