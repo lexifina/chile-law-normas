@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Formación Técnica de los Establecimientos Nacionales de Educación Caritas - Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1991 y 07 de abril de 1992, otorgadas ante los Notarios Públicos de Santiago, don Orlando Godoy Reyes y don René Benavente Cash, respectivamente.
