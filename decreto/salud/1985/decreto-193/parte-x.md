@@ -1,4 +1,0 @@
-1°.- Déjase sin efecto el decreto supremo No. 187, de fecha 02 de Julio de 1981, de este Ministerio, en la parte que asigna para uso del Sr. Ministro un vehículo marca Oldsmobile, modelo Cutlas Brougaam, año 1981, motor No. 2441692, color celeste, rol DAE 17496, inscrito en el Conservador de Bienes Raíces de Santiago, con el No. C.9986-2.
-2°.- Asígnase al Sr. Ministro de Salud para el cumplimiento de las actividades propias de su cargo, el vehículo que a continuación se detalla, de propiedad de esta Secretaría de Estado:
-Automóvil, marca Mazda, modelo 929.200 cc., año 1985, color azul motor No. FE602948, chassis IMZHB122400546604, rol DAE 19735, I.R.G.M. CA.9685-0, No. de inventario: 3915.
-3°.- Autorízase para circular durante los días Sábados en la tarde, Domingos y festivos, desprovistos del correspondiente disco distintivo a que se refiere el artículo 3° del decreto ley No. 799, de 1974, al vehículo señalado en el No. 2 del presente decreto.
