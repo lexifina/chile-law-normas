@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegio San Anselmo", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de octubre de 2000 y 7 de agosto de 2003, otorgadas en las Notarías Públicas de Santiago, de don Mario Farren Cornejo, la primera, y de don Patricio Zaldívar Mackenna, la segunda.
