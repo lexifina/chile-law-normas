@@ -1,0 +1,1 @@
+A las Droguerías de Segunda Clase que expendan exclusivamente productos veterinarios les será aplicable lo dispuesto para los Depósitos Dentales en el artículo 66 del Reglamento de Farmacias, Droguerías y Establecimientos Similares, modificado por el decreto N.o 1,046, de 13 de Julio de 1943.
