@@ -1,0 +1,2 @@
+1°.- La calle actualmente denominada "República Arabe Unida", ubicada en el sector de Avda. Apoquindo de la Comuna de Las Condes, entre las calles Rosario Sur y Mar de los Sargazos, según Plano de Loteo aprobado por la Dirección de Obras Municipales con el No. L-464, de 07 de Abril de 1964, pasará a denominarse "República Arabe de Egipto".
+2°.- El Departamento de Relaciones Públicas y Prensa, publicará el presente decreto, por una vez, en un periódico de reconocida circulación en el país y por una vez en el Diario Oficial.
