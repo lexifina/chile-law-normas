@@ -1,0 +1,2 @@
+1.- Apruébase el complemento al documento denominado ''Respuestas a las Consultas y Aclaraciones sobre las Bases de Licitación'' relativas a la licitación de vías 1998-II, y que se entiende formar parte de la presente resolución.
+2.- Apruébase el complemento al documento denominado ''Modificaciones y Rectificaciones a las Bases de Licitación de Vías 1998-II'' y que se entiende formar parte de la presente resolución.
