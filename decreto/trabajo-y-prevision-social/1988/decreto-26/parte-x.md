@@ -1,0 +1,1 @@
+Acéptase a contar desde el 29 de Febrero de 1988, la renuncia voluntaria que doña Adriana Moreno Olivos formula a su cargo de Jefe Unidad Administrativa, grado 8° E.U.S. del Instituto de Normalización Previsional.
