@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- Por orden del Presidente de la República. Jaime Estrada Leigh, General de Brigada, Ministro de Vivienda y Urbanismo.- Patricio Torres Rojas, General de Brigada, Ministro de Obras Públicas.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Bernardo Garrido Valenzuela, ministro de fe.
