@@ -1,0 +1,2 @@
+AUTORIZA A EMPRESA DE LOS FERROCARRILES DEL ESTADO PARA SUPRIMIR CRUCES PUBLICOS A NIVEL QUE INDICA Núm. 163.- Santiago, 23 de Junio de 1995.- El Oficio G.G. GSL. N° 853, de 6 de junio de 1995 de la Empresa de los Ferrocarriles del Estado y teniendo presente lo dispuesto por la Ley General de Ferrocarriles, por el D.F.L. N° 1, de 1993, del Ministerio de Transportes y Telecomunicaciones, y lo prescrito por la Ley N° 16.436.
+Decreto:
