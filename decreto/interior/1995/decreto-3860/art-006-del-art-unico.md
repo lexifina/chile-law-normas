@@ -1,0 +1,1 @@
+Artículo 6°: La identificación de los programas y proyectos será dispuesta por el Presidente de la República mediante Resoluciones que serán firmadas por el Subsecretario del Interior, bajo la fórmula "Por orden del Presidente de la República", visadas por la Dirección de Presupuestos.
