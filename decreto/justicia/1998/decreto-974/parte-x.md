@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Tramaca'', con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 6 de agosto de 1997 y 9 de julio de 1998, otorgadas ante el Notario Público de Antofagasta, don Luis Horacio Chávez Zambrano.
