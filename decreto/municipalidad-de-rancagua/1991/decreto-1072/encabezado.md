@@ -1,0 +1,3 @@
+RECTIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS, VIGENTES PARA EL AÑO 1991
+Rancagua, 28 de Agosto de l991.- Con esta fecha la Alcaldía decretó lo siguiente:
+Núm. 1.072 exento.-
