@@ -1,0 +1,1 @@
+1.- Apruébase la modificación del Plan Regulador Comunal de Valdivia, Comuna de Valdivia, Provincia de Valdivia, en conformidad a lo indicado en la Memoria Complementaria y los Planos Código PRC-VAL 12/M a escala 1:2000, denominado Sector Huachocopihue, PRC-VAL 13/M a escala 1:5000, denominado Sector Isla Teja, ambos confeccionados por la I. Municipalidad de Valdivia;
