@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3° 46° y 50° del estatuto de la Junta de Vecinos "Isabel Riquelme" (ex "ORVAL") Unidad Vecinal No. 9 (ex-35), comuna de Limache, aprobados por Decreto Supremo de Interior No. 1.701, de fecha 21 de Noviembre de 1972 y publicados en el Diario Oficial No. 28441 de 02 de Enero de 1973, Expediente 8.228/72, V Región.
+Inscríbase en los registros correspondientes.
