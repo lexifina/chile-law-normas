@@ -1,0 +1,1 @@
+Art. Catorce: Las ofertas serán presentadas en el lugar y plazo indicado en las bases especiales, mecanografiadas o impresas, en duplicado, debidamente firmadas, en sobre cerrado y señalándose el nombre y la razón social.

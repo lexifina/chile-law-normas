@@ -1,0 +1,1 @@
+Art. Veintiséis: Notificando el proponente adjudicatario, se procederá a efectuar el contrato de rigor de acuerdo a lo establecido en las Bases Generales, Bases Especiales y normativa legal aplicable al contrato de que se trate.
