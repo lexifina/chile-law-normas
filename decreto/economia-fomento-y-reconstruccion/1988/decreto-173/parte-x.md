@@ -1,0 +1,5 @@
+1.- Acéptase, a contar desde el 02 de Mayo de 1988, la renuncia voluntaria presentada por D. Alberto Cooper Valencia (RUT. No. 2.576.842-6), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la IV Región, dispuesto por Decreto de Economía No. 176 de 1975.
+2.- Nómbrase, a contar desde el 02 de Mayo de 1988, a D. José Alberto Jullian Finlay (RUT. No. 5.479.551-3), Ingeniero Agrónomo y Forestal, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la IV Región, Serena, grado 5º Eus., del Escalafón Directivos, de Secretarios Regionales Ministeriales de Economía, con derecho a un 80% de Asignación Profesional y a la Asignación de Zona correspondiente.
+Déjase constancia que la persona antes señalada, asumirá sus funciones en la fecha indicada, por razones de servicio.
+El Sr. Jullian F., deberá rendir la Póliza de Fianza pertinente.
+Impútese el gasto que demande el presente nombramiento al Item 07.01.01.21.01.001, del Presupuesto de la Subsecretaria de Economía.
