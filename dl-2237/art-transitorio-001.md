@@ -1,0 +1,1 @@
+Artículo transitorio.- El decreto que se dicte en uso de la autorización concedida en este decreto ley, regirá a contar del 1° de Junio de 1978, respecto del porcentaje que se fije por primera vez durante el curso de dicho año.
