@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE QUILLON PARA CONTRATAR DIRECTAMENTE CON EL BANCO DEL ESTADO UN PRESTAMO HASTA POR LA CANTIDAD QUE INDICA.
+Por cuanto el Honorable Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
