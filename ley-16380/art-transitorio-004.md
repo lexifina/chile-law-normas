@@ -1,0 +1,1 @@
+Artículo 4°.- Condónanse al personal señalado en el artículo 3° de esta ley, los saldos deudores que mantengan en la Fábrica, por adquisición de víveres y otras especies de su Almacén de Ventas y, asimismo, el saldo deudor de la obligación establecida por la ley N° 16.044. Esta condonación será del 25% de la deuda para el personal comprendido en los artículos 1° y 2°.
