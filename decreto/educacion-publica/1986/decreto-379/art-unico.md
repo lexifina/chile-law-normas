@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el edificio de la Ex Escuela de Artes y Oficios, ubicada en la Avenida Ecuador de la ciudad de Santiago, Región Metropolitana, perteneciente a la Universidad de Santiago de Chile.
