@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Federación de Cooperativas Abiertas de Vivienda FAVICOOP, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros de don Félix Jara Cadot, Notario Público de la Cuadragésima Primera Notaría de Santiago, bajo el No. 631, con fecha 25.02.92.
