@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar del Servicio Nacional de Geología y Minería, aprobado por el D.S. N° 120, de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
