@@ -1,0 +1,1 @@
+Artículo 6.° La Empresa de Comercio Agrícola, aun cuando no se encuentren comprendidos dentro de sus finalidades, podrá ejecutar todos los actos y celebrar todos los contratos conducentes a la liquidación de aquellos negocios iniciados por el Instituto Nacional de Comercio y que, a este fecha, se encuentren pendientes.
