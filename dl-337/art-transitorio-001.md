@@ -1,0 +1,1 @@
+Artículo transitorio.- Declárase que los bienes y servicios pertenecientes al Departamento de Bienestar de Carabineros de Chile, serán aquellos que dentro de noventa días, a contar de la publicación del presente decreto ley, sean asignados a su patrimonio de afectación, por decreto o resolución interna."
