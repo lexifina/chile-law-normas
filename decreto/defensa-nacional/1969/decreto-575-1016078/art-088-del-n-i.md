@@ -1,0 +1,1 @@
+Artículo 88.o- Los armadores arbitrarán las medidas necesarias para que a los oficiales que les corresponda rendir examen de primeros auxilios y seguridad industrial puedan realizar sin tropiezos los cursos correspondientes.

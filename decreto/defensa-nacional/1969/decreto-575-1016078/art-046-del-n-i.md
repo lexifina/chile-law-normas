@@ -1,0 +1,1 @@
+Artículo 46°- Los ramos sobre que versarán los exámenes que en cada caso deberán rendir los Oficiales de Naves Especiales, tanto para el ingreso como para los ascensos serán los que determina el título XIII de este Reglamento.

@@ -1,0 +1,1 @@
+Artículo 9°- En las zonas de Puerto Montt o Punta Arenas (IV ó V Zona), los actuales Guardieros Regionales podrán continuar desempeñándose como tales, en esta misma clase de buques y en las zonas indicadas.

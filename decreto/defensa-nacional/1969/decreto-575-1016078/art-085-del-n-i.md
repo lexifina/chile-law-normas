@@ -1,0 +1,1 @@
+Artículo 85°- Las Licencias de Embarco de Oficiales de los Servicios, exceptuando a los Comisarios que hayan sido retirados por dejar de desempeñarse en una Empresa, podrán ser revalidadas siempre que el interesado presente carta de ésa u otra Compañía, en que acredite que le dará colocación en sus naves.

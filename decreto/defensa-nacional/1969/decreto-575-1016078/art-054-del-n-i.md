@@ -1,0 +1,1 @@
+Artículo 54.o- Normalmente los exámenes se rendirán en la segunda quincena de los meses de Marzo, Julio y Noviembre de cada año; la fecha la fijará anticipadamente el Director por resolución. Dicho examen se rendirá ante la Comisión nombrada por la Dirección en la resolución a que se refiere este artículo.

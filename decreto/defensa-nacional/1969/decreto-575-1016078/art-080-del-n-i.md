@@ -1,0 +1,1 @@
+Articulo 80°- La autoridad marítima podrá disponer la suspensión provisoria del embarco de Oficiales, en conformidad al Reglamento de Orden, Seguridad y Disciplina, a solicitud escrita del Capitán de la nave, cuando se haya Comprobado una falta grave. De lo obrado dará cuenta por radio a la Dirección, a la cual remitirá los antecedentes del caso con los descargos del afectado.

@@ -1,0 +1,1 @@
+Artículo 53.o- Los Oficiales de la Marina Mercante Nacional, de Naves Regionales y Especiales que deban presentarse a examen, ya sea de admisión o promoción, elevarán una solicitud en papel sellado al Director, para rendirlo en el período que corresponda. Esta solicitud se elevará adjuntando la libreta de embarco respectiva.
