@@ -1,0 +1,2 @@
+Artículo transitorio.- Dentro del término de 30 días, contados desde la fecha de publicación de este decreto en el Diario Oficial, la Federación de Obreros del Ministerio de Obras Públicas y sus Servicios dependientes, deberá remitir a la Dirección General la nómina actual de dirigentes nacionales y provinciales.
+Del mismo modo, deberá comunicar dentro del plazo señalado cualquier cambio o renovación que se produzca sobre la materia.
