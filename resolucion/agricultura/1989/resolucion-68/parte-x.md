@@ -1,0 +1,1 @@
+Desígnase como Ministro de Fe para actuar en las localidades de la VIII Región en que no haya Notario ni Oficial del Registro Civil, al funcionario del Instituto de Desarrollo Agropecuario, señor: - Luis Gabriel Fernández Arroyo.
