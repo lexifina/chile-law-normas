@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Enfermos Renales de Chile", que podrá usar también el nombre de "ASERCH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de agosto de 1999 y 26 de noviembre de 2003, otorgadas en las Notarías Públicas de Santiago de don Aliro Veloso Muñoz, la primera, y de don Gabriel Ogalde Rodríguez, la segunda.
