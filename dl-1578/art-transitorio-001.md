@@ -1,0 +1,1 @@
+Artículo transitorio.- Declárase que para los efectos de la aplicación del artículo 5° del decreto ley N° 1.147, de 1975, incluyendo los excesos de tiempo a que se refiere su inciso penúltimo, debe y ha debido considerarse la totalidad del tiempo servido efectivamente en Investigaciónes.
