@@ -1,0 +1,1 @@
+Artículo 6.o- El orden de subrogación de los funcionarios a que se refieren los artículos 30 y 37, letra c), de la Ley Orgánica del Banco Central de Chile, deberá ser señalado por el Directorio del Banco, por una vez, dentro de los treinta días siguientes a la fecha de publicación de la presente ley en el Diario Oficial.
