@@ -1,0 +1,3 @@
+ESTABLECE NORMAS Y CONCEDE AUMENTO DE REMUNERACIONES PARA PERSONAL NO DOCENTE DE ESTABLECIMIENTOS EDUCACIONALES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
