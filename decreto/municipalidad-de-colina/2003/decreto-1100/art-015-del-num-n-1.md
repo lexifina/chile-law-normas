@@ -1,0 +1,1 @@
+Artículo 15º: Los convenios a que se refiere el artículo precedente serán redactados por la Asesoría Jurídica y una copia de ello será distribuida a la Secretaría Comunal, Dirección de Administración y Finanzas, Secretaría Municipal, y Oficina de Partes para su archivo.

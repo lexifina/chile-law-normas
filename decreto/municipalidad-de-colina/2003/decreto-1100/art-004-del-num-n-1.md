@@ -1,0 +1,2 @@
+Artículo 4º: A contar del 1º de enero de 2004 sólo se entregará subvención a aquellas instituciones inscritas en el Registro de Personalidad Jurídicas receptoras de Subvenciones que establecerá la Municipalidad, en conformidad a lo dispuesto en la ley Nº 19.862 de fecha 8 de febrero de 2003.
+Para tales efectos la Secretaría Comunal de Planificación implementará el registro de las personas jurídicas receptoras de fondos públicos.

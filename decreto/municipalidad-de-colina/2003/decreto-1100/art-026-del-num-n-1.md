@@ -1,0 +1,1 @@
+Artículo 26º: Formarán parte de la rendición de cuentas los documentos o recibos mediante los cuales las instituciones subvencionadas acreditan la ayuda directa entregada a las personas beneficiarias de los programas correspondientes.
