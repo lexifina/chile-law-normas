@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Asociación de Inspectores, Visitadores y Funcionarios de la Empresa de los Ferrocarriles del Estado", y
+2.o Apruébase los estatutos por los cuales ha de regirse dicha corporación, en los términos de que dan testimonio las escrituras publicas adjuntas, de fecha 11 de Febrero, 17 de Mayo y 21 de Junio del presente año, otorgadas ante los notarios públicos de Santiago don Antonio Cabieses Serrano, suplente del titular don Carlos Figueroa Unzeta, la primera, y ante este último las dos restantes.
