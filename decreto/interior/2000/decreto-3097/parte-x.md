@@ -1,0 +1,1 @@
+1.- Déjase sin efecto, el tope de edad de 18 ó 23 años y el requisito de acreditar ser alumno regular de un plantel educacional, para pagar la pensión de gracia otorgada al menor Marcelo Antonio Fuentes Fuentes, RUT 18.247.540-8.
