@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y téngase por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del artículo 119 de este cuerpo constitucional.
+Santiago, 9 de junio de 1999.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- María Soledad Alvear Valenzuela, Ministra de Justicia.- María Josefina Bilbao Mendezona, Ministra Directora Servicio Nacional de la Mujer.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., José Antonio Gómez Urrutia, Subsecretario de Justicia.
