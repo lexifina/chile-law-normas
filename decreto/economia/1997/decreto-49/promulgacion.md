@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Leyes y Reglamentos de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Oscar Landerretche Gacitúa, Ministro de Economía, Fomento y Reconstrucción (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Oscar Landerretche Gacitúa, Subsecretario de Economía, Fomento y Reconstrucción.
