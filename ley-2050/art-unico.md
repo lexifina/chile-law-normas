@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Lucrecia, doña Mercedes, doña Zoila Rosa i doña Julia Marzan, hermanas del coronel de Ejército don David Marzan, derecho a disfrutar de la correspondiente pension de montepío militar, con arreglo a las leyes de 6 de agosto de 1855 i 22 de setiembre de 1890.
