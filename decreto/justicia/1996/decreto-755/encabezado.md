@@ -1,0 +1,3 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CLUB NACIONAL DE TIRO N° 21 VICE ALMIRANTE MONTT", DE VALPARAISO
+Santiago, 29 de julio de 1996.- Hoy se decretó lo que sigue:
+Núm. 755.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y el Decreto Supremo de Justicia N° 1.448, de 5 de noviembre de 1981, y lo informado por el Sr. Gobernador Provincial de Valparaíso, por el Sr. Alcalde de la Ilustre Municipalidad de Valparaíso y por la Dirección General de Deportes y Recreación, D e c r e t o:
