@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia Nº 1.296, de 4 de mayo de 1965, que aprobó reformas de estatutos de la "Sociedad Slava de Socorros Mutuos de Antofagasta", en el sentido de establecer que en lo sucesivo se denominará "Sociedad Yogoslava de Socorros Mutuos"
