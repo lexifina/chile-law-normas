@@ -1,4 +1,4 @@
-MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Núm. 99 exento.- San José de Maipo, abril 26 de 1996.- Vistos:
+ACLARA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Núm. 99 exento.- San José de Maipo, abril 26 de 1996.- Vistos:
 1.- El Decreto Exento N°235 de fecha 28 de diciembre de 1995, que dicta la "Ordenanza Local sobre Derechos Municipales", publicado en el Diario Oficial el día sábado 30 de diciembre de 1995.
 2.- Lo acordado por el Concejo Municipal en Sesión Ordinaria N°154, celebrada el día 10 de abril de 1996, en el sentido de aclarar el Artículo 13 Título VI del Decreto Exento señalado precedentemente.
 3.- El documento de fecha 26 de abril de 1996, mediante el cual el Sr. Secretario Municipal, en su calidad de Ministro de Fe del Concejo Municipal, certifica el acuerdo señalado precedentemente.
