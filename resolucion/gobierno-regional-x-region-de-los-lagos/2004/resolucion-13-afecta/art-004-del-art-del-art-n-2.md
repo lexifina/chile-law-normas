@@ -1,0 +1,1 @@
+Artículo 4: Desaféctese de la Zona ZRA los terrenos adyacentes al costado poniente del aeródromo indicados en el polígono de estudio E-F-G-H-E e incorpórense dichos terrenos a la Zona ZT del Plano Regulador vigente de Queilen.
