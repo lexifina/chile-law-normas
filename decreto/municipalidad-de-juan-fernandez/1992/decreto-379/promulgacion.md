@@ -1,0 +1,1 @@
+Anótese; comuníquese, infórmese a la Intendencia Regional; publíquese en el Diario Oficial de la República; transcríbase a las Direcciones y Departamentos Municipales y archívese. Claudio R. Israyy Araya, Alcalde Suplente. René Mieres Cáceres, Secretario Municipal.
