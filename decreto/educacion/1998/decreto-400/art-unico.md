@@ -1,0 +1,1 @@
+Artículo único: Prorrógase por un período de dos años, a contar del 23 de agosto de 1998, el nombramiento del señor Ministro don Luis Correa Bulo, como representante del Poder Judicial ante el Consejo de Calificación Cinematográfica.
