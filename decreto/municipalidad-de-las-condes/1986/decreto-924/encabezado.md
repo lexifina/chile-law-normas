@@ -1,0 +1,4 @@
+DICTA ORDENANZA SOBRE CONTROL Y VIGILANCIA DE LOS CAUCES NATURALES Y CANALES DE LA COMUNA DE LAS CONDES
+Núm. 924.- Las Condes, 15 de Julio de 1986.- Vistos y teniendo presente: La necesidad de reglamentar el cumplimiento de las normas que establece el Código de Aguas sobre el control y vigilancia de los cauces naturales y canales de la Comuna, y ejercer sobre aquellos las facultades de administración de los Bienes Nacionales de Uso Público que compete al Municipio; lo dispuesto en los artículos 30 y siguientes, 41, 92 y 304, 305 y 306 del DFL 1.122, de 13 de Agosto de 1981, texto del Código de Aguas, y los artículos 3° letra A), No. 4), 5°, 6°, 13° del Decreto Ley No. 1.289, Ley Orgánica de Municipios y Administración Comunal, y en uso de las facultades que me confiere el artículo 12 del citado cuerpo legal,
+Decreto:
+Dictase la siguiente "Ordenanza sobre Control y Vigilancia de los Cauces Naturales y Canales de la Comuna de Las Condes".
