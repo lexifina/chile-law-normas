@@ -1,0 +1,2 @@
+Artículo único. abónanse, por gracia, para todos los efectos legales, e incluso para el goce de trienios, en la hoja de servicios del Guardián 2.o del Senado, don Francisco Elías Lizama González los 4 años, 5 meses y 29 días servidos en la Compañía Manufacturera de Papeles y Cartones.
+El gasto que demande la aplicación de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
