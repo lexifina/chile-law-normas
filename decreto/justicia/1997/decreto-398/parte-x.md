@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comité de Servicio Chileno", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de diciembre de 1992, 29 de marzo de 1996 y 7 de abril de 1997, otorgadas en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
