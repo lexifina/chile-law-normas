@@ -1,0 +1,6 @@
+ARTICULO 21.- De acuerdo a su grado de consolidación, el presente Plan Regulador contempla las siguiente áreas:
+Area Consolidada. Es el área urbana que cuenta con urbanización completa, entendiéndose por tal la que habilita al suelo para ser dividido y para recibir edificación, debidamente conectada a las redes de los servicios de utilidad pública, o que cuenten con otros sistemas autorizadas por la reglamentación vigente.
+El límite exterior de esta área se denomina "Límite de Consolidación" y se señala en el plano PR. Ca 02.
+Area de Extensión Urbana. Son las áreas planificadas, externas a las áreas consolidadas, aptas para recibir el crecimiento en extensión previsto para el centro poblado en los 30 años siguientes a la aprobación del presente Plan Regulador, de acuerdo a las prioridades fijadas.
+Areas Especiales. Son las áreas planificadas que, en razón de su destino o naturaleza, están sujetas a restricciones de diverso grado en cuanto a su urbanización y edificación, se consideran como tales en el presente Plan Regulador Comunal: el regimiento, las áreas inundables, las fajas de protección de caminos nacionales y de tendidos eléctricos y el cementerio.
+Los límites de dichas áreas se señalan en el plano PR. Ca 02.
