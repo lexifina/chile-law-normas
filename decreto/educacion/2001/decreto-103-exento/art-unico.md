@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el edificio de la Intendencia de la Región del Maule, ubicado en la calle Uno Oriente Nº 1190 de la ciudad de Talca, que corresponde al polígono A, B, C, D, E, F, A, según plano adjunto y que forma parte del presente decreto.
