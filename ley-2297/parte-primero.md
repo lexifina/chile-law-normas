@@ -1,0 +1,1 @@
+ARTÍCULO PRIMERO. La construcción de edificios i la apertura, ensanche, unión, prolongación o rectificación de calles, avenidas i plazas, en la ciudad de Valdivia se sujetarán a las disposiciones de la presente lei.
