@@ -1,0 +1,1 @@
+Artículo 168.- Las atribuciones que este Reglamento entrega a la Dirección General en materia de contaminación, lo son sin perjuicio de aquellas que las leyes o reglamentos confieren a otros organismos o servicios del Estado.
