@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural y de Acción Social Luz y Trabajo Número Treinta y Dos", que podrá usar también el nombre, "Corporación Luz y Trabajo Número Treinta y Dos", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de mayo de 2001 y 6 de febrero de 2002, otorgadas en la Notaría Pública de Valdivia, de don Rafael Tejeda Naranjo.
