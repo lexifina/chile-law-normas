@@ -1,0 +1,1 @@
+Artículo 4º bis.- Una vez completada la cuota global anual de captura de Merluza del sur en las áreas de pesca señaladas en el artículo 1º del presente decreto sólo se permitirá la captura de este recurso como fauna acompañante de la pesca dirigida a Congrio dorado (Genypterus blacodes) en un porcentaje de hasta un 20% medido en peso, por viaje de pesca.
