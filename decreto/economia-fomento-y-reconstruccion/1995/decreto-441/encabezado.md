@@ -1,0 +1,2 @@
+MODIFICA DECRETOS N°s. 240 Y 315, AMBOS DE 1995 Núm. 441.- Santiago, 19 de Julio de 1995.- Visto: Lo informado por la Contraloría General de la República, en su Oficio N° 020119, de fecha 04 de julio de 1995, el Informe Técnico N° 439/95 de la Comisión Nacional de Energía; oficio CNE Ord. N° 616, de 1995; lo establecido en la Ley 10.336 y en el D.F.L. N° 1, de 1982, del Ministerio de Minería.
+D e c r e t o:
