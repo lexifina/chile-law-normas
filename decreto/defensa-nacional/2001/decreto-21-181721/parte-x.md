@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 08 de febrero de 2001, la renuncia voluntaria al cargo de Director General de Deportes y Recreación, presentada por don José Emilio Dollenz Briceño, RUN Nº 5.436.710-4.
+2. Nómbrase, a contar del 08.Feb.2001, Director General de Deportes y Recreación Suplente, al Subdirector de esa entidad don Nolberto Arcid Salinas Rebolledo, RUN Nº 10.064.223-9, quien por razones de buen servicio asumirá de inmediato sus funciones.
