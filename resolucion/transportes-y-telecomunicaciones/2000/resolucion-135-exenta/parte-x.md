@@ -1,0 +1,2 @@
+1.- Apruébanse los planes y programas presentados por la Escuela de Conductores Profesionales, denominada Automóvil Club de Chile Ltda., representada por Fernando Araya Granifo, correspondientes a la obtención de licencia profesional clases A1, A2, A3, A4 y A5.
+2.- Incorpórense los planes y programas aprobados al registro, que para estos efectos llevará la Secretaría Regional Ministerial de Transportes y Telecomunica-ciones.
