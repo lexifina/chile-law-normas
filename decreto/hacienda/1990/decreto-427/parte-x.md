@@ -1,0 +1,1 @@
+El Fondo de Garantía para Exportadores No Tradicionales establecido en la Ley No. 18.645, podrá caucionar un monto máximo de obligaciones que, en su conjunto, equivalgan al doble del patrimonio del Fondo.
