@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada ASOCIACION DE CHOFERES DEL MINISTERIO DE OBRAS PUBLICAS Y TRANSPORTES, con domicilio en Santiago,
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas quince de junio y ocho de octubre de mil novecientos setenta y uno, otorgadas ante los Notarios de Santiago, don Arturo Carvajal Escobar y Víctor de la Fuente Otte, suplente del anterior, respectivamente.
