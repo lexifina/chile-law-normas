@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Exento No. 3 de 1983, en lo relacionado al domicilio legal del Instituto Profesional "DUOC, autorizándose a funcionar en su nuevo domicilio ubicado en Avenida Antonio Varas No. 666, Providencia.
