@@ -144,7 +144,9 @@ IPCo 261,61 Noviembre 1995
 IPMNo 134,55 Octubre 1995
 IRHo 139,28 Octubre 1995
 IPCuo 54.721,27 Octubre 1995
-Las empresas deberán aplicar los índices D, IPCu, IRH e IPMN en las condiciones establecidas en el artículo 114º del DFL Nº 1 de 1982 del Ministerio de Minería.
+Las empresas deberán aplicar los índices D, IPCu, IRH e
+IPMN en las condiciones establecidas en el artículo 114º
+del DFL Nº 1 de 1982 del Ministerio de Minería.
 7.7 Factor de corrección por aportes de terceros
 EMPRESA B
 Emelari 0,955
