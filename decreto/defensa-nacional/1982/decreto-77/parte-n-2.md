@@ -1,0 +1,1 @@
+2.- Derógase el "Reglamento Complementario de la ley 17.798 sobre Control de Armas y Explosivos", aprobado por decreto S.S.G. Depto. II/3 N° 50, de 09 Feb. 1973, y toda otra disposición contraria a las del presente Reglamento.
