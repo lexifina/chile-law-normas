@@ -1,0 +1,2 @@
+Desígnase primer subrogante en el cargo de Director Regional de la VI Dirección Regional Rancagua, al señor Héctor Alejandro Fuenzalida Cordero, RUT No. 3.995.822-8, Jefe de Departamento Regional de Fiscalización grado 10°, de la expresada Dirección Regional.
+La presente resolución será habilitante respecto del cargo en el que se subroga, y por razones impostergables de buen servicio, producirá sus efectos antes de su total tramitación.
