@@ -1,0 +1,1 @@
+Certifícase, por vencimiento del plazo de publicación del decreto supremo Nº 126 de 13.03.2002, del Ministerio de Transportes y Telecomunicaciones, de conformidad con lo dispuesto en el artículo 23º, de la ley, la extinción de la modificación de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQC-76, para la ciudad de Curicó, VII Región.
