@@ -1,0 +1,1 @@
+Artículo 159. No se podrá retener, embargar ni ceder a terceros las boletas de garantía u otros documentos o valores dados por el contratista para responder del cumplimiento del contrato o del anticipo contemplado en el artículo 157, ni las retenciones hechas en los estados de pago.

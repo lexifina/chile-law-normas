@@ -1,0 +1,1 @@
+Artículo 92. Dentro de los primeros 30 días del inicio del contrato, las bases administrativas, de prevención de riesgos, ambientales, especificaciones técnicas, planos y demás antecedentes que han servido de fundamento al contrato, deberán ser suscritos por el contratista, o su representante legal, y depositados en el archivo especial de la Dirección correspondiente.

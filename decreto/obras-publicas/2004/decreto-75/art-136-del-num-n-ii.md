@@ -1,0 +1,1 @@
+Artículo 136. El incumplimiento por parte del contratista, de las disposiciones contenidas en la legislación y reglamentación ambiental vigente y de las normas que regulan los efectos sobre el medio ambiente, será especialmente considerado por el inspector fiscal al emitir sus informes que servirán de base para calificación.

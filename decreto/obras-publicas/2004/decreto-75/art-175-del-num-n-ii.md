@@ -1,0 +1,1 @@
+Artículo 175. En los contratos de explotación, conservación, mantención o emergencia, se podrá con autorización de quien corresponda de acuerdo al Reglamento de Montos, establecer en las bases administrativas que las obras sean recibidas a través de una recepción única, por la comisión establecida en el artículo 166.
