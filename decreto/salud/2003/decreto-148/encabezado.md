@@ -1,0 +1,10 @@
+APRUEBA REGLAMENTO SANITARIO SOBRE MANEJO DE RESIDUOS PELIGROSOS
+Núm. 148.- Santiago, 12 de junio de 2003.- Vistos: las facultades que me confieren los artículos 24 y 32 N° 8 de la Constitución Política de la República y lo dispuesto en los artículos 2, 67, 68, 78, 79, 80,81 y 90 del Código Sanitario, aprobado por Decreto con Fuerza de Ley N°725 de 1967, del Ministerio de Salud, en los artículos 4° letra b) y 6° del Decreto Ley N° 2763 de 1979 y en la Resolución N° 520 de 1996, de la Contraloría General de la República.
+Considerando:
+1.- Que al Estado le corresponde velar que se haga efectivo el derecho de las personas a vivir en un medio ambiente libre de contaminación así como garantizar su derecho a la protección de la salud.
+2.- Que el crecimiento de la actividad económica ha multiplicado la generación de residuos peligrosos, con el consiguiente aumento de los riesgos que amenazan la salud humana y el medio ambiente.
+3.- Que para cumplir cabalmente los compromisos del Estado y enfrentar el peligro creciente que representan los residuos peligrosos, es indispensable regular el proceso completo de su manejo, desde que se generan y hasta que se eliminan, en términos que permitan su adecuado control y seguimiento, en un marco de certeza jurídica necesario para el desenvolvimiento de la actividad económica, que sirva también de garantía para la comunidad en su conjunto.
+4.- Que un adecuado marco normativo puede inducir a la incorporación de una gestión de los residuos más eficientes, que ayude a minimizar la generación de residuos peligrosos.
+5.- Que como resultado de la implementación de este reglamento se dispondrá de información relativa a los residuos peligrosos que se generan en el país, cuyo procesamiento y análisis será de utilidad para la autoridad sanitaria, la comunidad y las actividades productivas, en los que respecta al conocimiento de los residuos peligrosos y las mejores alternativas para su manejo, entre otros posibles usos de la información,
+Decreto:
+Apruébase, el siguiente Reglamento Sanitario sobre Manejo de Residuos Peligrosos:
