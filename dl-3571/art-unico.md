@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo para la Supresión de Visas en Pasaportes Diplomáticos, Oficiales y Especiales, suscritos en Santiago, el 19 de Julio de 1979, entre los Gobiernos de la República de Chile y de la República Oriental del Uruguay.
