@@ -1,8 +1,8 @@
 I.- Otórgase en concesión gratuita al Servicio Nacional de la Mujer, R.U.T. 60.107.000-6, parte del inmueble fiscal "Edificio Gobernación Provincial Llanquihue" ubicado en calle San Martín Nº 80, segundo piso, comuna de Puerto Montt, provincia Llanquihue, X Región de Los Lagos, Rol SII 73-1, inscrito a Fs. 38 vta. Nº 58 y Fs. 38 vta. Nº 59, Registro de Propiedad de 1878, CBR de Puerto Montt, de una superficie de 184,44 m2, Plano Nº X-3-10840 CU.
 Deslinda:
-Norte : Correos de Chile (lote Nº 8), separado
-por muro y Fisco, patio de luz en 7,50
-ms.;
+Norte : Correos de Chile (lote Nº 8) en 8,00 metros,
+separado por muro y Fisco, Patio de luz, en
+7,50 metros;
 Este : Fisco, patio de luz en 3,85 ms.; lote Nº
 5, en 4,65 ms.; pasillo en línea
 quebrada de tres parcialidades de 7,40
