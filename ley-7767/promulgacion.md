@@ -1,0 +1,1 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; promúlguese y llévese a efecto como Ley de la República. Termas de Puyehue, treinta y uno de Enero de mil novecientos cuarenta y cuatro.- JUAN ANTONIO RIOS M.- Osvaldo Hiriart.
