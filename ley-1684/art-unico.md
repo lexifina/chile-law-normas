@@ -1,0 +1,1 @@
+Artículo único. Concédense al ítem 2840, "Para fomento del servicio de Instruccion Primaria", de la partida 165 del presupuesto de Instruccion Pública un suplemento de noventa mil catorce pesos cuarenta i un centavos ($ 90 014,41).
