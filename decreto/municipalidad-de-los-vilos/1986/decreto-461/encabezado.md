@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA SOBRE ENTREGA DE LOS VEHICULOS RETENIDOS AL CONCESIONARIO PARA BODEGAJE Y CUSTODIA EN RECINTO PARTICULAR
+Núm. 461.- Los Vilos, 11 de Noviembre de 1986.- Vistos: Los ordinarios No. 71 de 1986 de Tenencia de Carreteras Choapa; No. 376/86 de Alcaldía; No. 200, 220 y 846 de Gobernación Provincial Choapa, se refieren a la necesidad de tener un Reglamento para recinto donde se albergan los vehículos retenidos, lo resuelto por el Alcalde infrascrito, las facultades que me confiere el Decreto Ley No. 1.980 de 1976, Orgánica de Municipalidades y Administración Comunal; Ley No. 18.290 de Tránsito, los artículos No. 161, 170 y 180; Circular No. 11 de Intendencia Regional de fecha 25 de Septiembre de 1986;
+Decreto:
