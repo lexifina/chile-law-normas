@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Protocolo de 1988 relativo al Convenio Internacional de Líneas de Carga, de 1966 , adoptado el 11 de noviembre de 1988 en la Conferencia Internacional sobre Sistema Armonizado de Reconocimientos y Certificación; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la ley Nº 18.158.
