@@ -1,0 +1,1 @@
+Artículo 13° Los beneficiarios de pensiones elevadas u otorgadas en conformidad a las disposiciones precedentes y los de las pensiones iguales o superiores a un mil pesos concedidas en virtud de la ley 4.054, tendrán las obligaciones y derechos que fija la ley 10.383.
