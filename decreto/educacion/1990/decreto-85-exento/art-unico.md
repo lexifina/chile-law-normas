@@ -1,0 +1,1 @@
+Artículo único: Amplíase el Decreto Exento No. 121 de 1989, en el sentido de que el Instituto Profesional AIEP podrá funcionar a contar de 1990 en una sede en la ciudad de Antofagasta, calle Baquedano No. 108, sin perjuicio de la autorización anterior.
