@@ -1,6 +1,0 @@
-Por Resolución No. 1.341 de 28 de Septiembre de 1989 de esta Subsecretaria de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña María Hechenleitner Kaschel, R.U.T. No. 5.835.258-6 domiciliada en la ciudad de Frutillar, calle Vicente Pérez Rosales No. 180, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Sector denominado la Pasada, Río Maullín, Comuna de Maullín, Provincia de Llanquihue, en la X Región, en un área de 50.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1.510 y la Carta del Instituto Hidrográfico de la Armada No. 724:
-Vértice A Latitud 41° 36' 04,00" S Longitud 73° 36' 32,00" W
-Vértice B Latitud 41° 36' 06,00" S Longitud 73° 36' 29,00" W
-Vértice C Latitud 41° 36' 19,00" S Longitud 73° 36' 42,00" W
-Vértice D Latitud 41° 36' 17,00" S Longitud 73° 36' 45,00" W
-El alga será adquirida de centros de cultivo autorizados o praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
