@@ -1,0 +1,3 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en el artículo 3° de los estatutos de la Junta de Vecinos "Rinconada de Chena", Unidad Vecinal N° 14, comuna de San Bernardo, aprobado por Decreto Supremo de Interior N° 204, de 1985, Diario Oficial N° 32.146, de 198S, Exp. 5.851, Región Metropolitana.
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "San Joaquín", Unidad Vecinal N° 20-D, Comuna de San Bernardo (ex-Unidad Vecinal N° 13, Comuna de La Cisterna), aprobado por Decreto Supremo de Interior N° 1.128 de 1971, Diario Oficial N° 28.039 de 1971, Exp. 4.299, Región Metropolitana.
+Inscríbase en los registros correspondientes.
