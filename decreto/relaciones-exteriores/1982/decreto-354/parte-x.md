@@ -1,0 +1,1 @@
+Reemplázase en el decreto supremo N° 23, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial del 23 de Enero de 1961 , en la parte anterior al preámbulo, la frase que dice: "El Colegio de Abogados de Chile", por la siguiente: "La Corporación de Asistencia Judicial de la Región Metropolitana de Santiago".
