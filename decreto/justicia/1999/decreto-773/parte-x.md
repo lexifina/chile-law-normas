@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Wenlock School'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4 con fecha 6 de abril de 1998 y escritura pública otorgada con fecha 30 de marzo de 1999, ante los Notarios Públicos de Santiago, doña Lidia Poza Matus, Suplente del Titular don Luis Poza Maldonado, y don Aliro Veloso Muñoz, respectivamente.
