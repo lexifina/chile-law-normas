@@ -1,0 +1,1 @@
+Infórmese al señor Intendente Región del Bío-Bío, publíquese en el Diario Oficial de la República, transcríbase al señor Gobernador Provincial de Bío-Bío y las reparticiones municipales.- Arturo Antonio Gil Pino, Alcalde.- Raúl Neira Fuentealba, Secretario Municipal.
