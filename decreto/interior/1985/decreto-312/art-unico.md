@@ -1,0 +1,1 @@
+Artículo único.- Desígnase Presidente del Consejo Económico y Social al señor Beltrán Urenda Zegers y Vicepresidentes del mismo Consejo a doña Elsa Adriana Gardeweg Baltra y a don Mario Torreblanca Guerrero.
