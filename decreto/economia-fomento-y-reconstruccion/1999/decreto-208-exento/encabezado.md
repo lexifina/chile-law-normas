@@ -1,0 +1,4 @@
+DEROGA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DEL SERVICIO NACIONAL DE PESCA
+Núm. 208 exento.- Valparaíso, 12 de abril de 1999.- Vistos: Lo dispuesto en los artículos Nº 1º, 2º y 3º del DL Nº 799 de 1974, modificado por el DFL Nº 12-345 de 1979; Art. Nº 1 y 7 del DS Nº 654 de 1994, del Ministerio del Interior; y sus modificaciones; circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando: Que, el Servicio Nacional de Pesca, ha solicitado la asignación y autorización para circular en días sábado, domingo y festivos, sin restricción de horarios a los vehículos de su propiedad con el fin de efectuar las labores de fiscalización de la Ley de Pesca y Acuicultura, cuya función se debe cumplir de lunes a domingo y festivos, en horario diurno y nocturno, en diferentes localidades del país.
+D e c r e t o:
