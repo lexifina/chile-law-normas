@@ -1,0 +1,4 @@
+DESIGNA MIEMBRO DE LA TERCERA COMISION LEGISLATIVA AL CORONEL DE CARABINEROS "SEÑOR HECTOR SEGUNDO VENEGAS SEPULVEDA
+Núm 68 Ex.- Santiago, 03.09.85.- Vistos: Lo dispuesto en los artículos 5° 7° y 12 de la Ley No.
+17.983, de 28 de Marzo de 1981,
+Resuelvo:
