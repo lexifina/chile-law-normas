@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Arturo Troncoso Daroch, Contraamirante, Ministro de Educación Pública.
+Saluda a Ud.- Miguel Retamal Salas, Subsecretario de Educación Pública.
