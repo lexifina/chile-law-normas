@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Addéndum Nº 1 al Convenio entre el Gobierno de Chile y la Comunidad Europea de Financiación Específico del "Fondo de Aplicación del Acuerdo de Asociación entre la Unión Europea y Chile", suscrito el 29 de octubre y 25 de noviembre de 2004 en Bruselas y Santiago, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
