@@ -1,0 +1,1 @@
+Primero.- Mientras se dictan las nuevas disposiciones en conformidad al presente decreto ley, Gendarmería de Chile continuará rigiéndose por las normas de estructura, organización, finalidades y recursos vigentes para el ex Servicio de Prisiones.
