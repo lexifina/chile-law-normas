@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "IGLESIA CRISTIANA PENTECOSTAL", con domicilio en Linares.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada Corporación, en los términos de que dan testimonio las escrituras públicas de fechas veintisiete de Diciembre de mil novecientos sesenta y nueve y treinta de Septiembre de mil novecientos setenta, otorgados ante el Notario de Linares don Jaime Morandé Orrego.
