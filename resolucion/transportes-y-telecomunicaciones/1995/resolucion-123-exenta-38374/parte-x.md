@@ -1,2 +1,0 @@
-1°.- Modifícase la Resolución Exenta N° 35 del 26 de diciembre de 1991, publicada en el Diario Oficial el 04 de enero de 1992 y modificada por Resolución Exenta N° 50 del 14 de diciembre de 1992, publicada en el Diario Oficial el 04 de enero de 1993, en el sentido que las variantes de los trazados troncales de los servicios urbanos de locomoción colectiva de la VII Región, deben coincidir con éstos en un porcentaje no inferior a un 80%.
-2°.- La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.
