@@ -1,0 +1,2 @@
+1.- Antorízase a la Dirección de Instrucción de Escuelas de la Armada para conceder la Licencia Secundaria Naval y la credencial correspondiente a los cadetes aprobados satisfactoriamente en el Tercer Año Ejecutivo de la Escuela Naval "Arturo Prat".
+2.- Esta credencial será refrendada con las firmas del Director de la Escuela Naval "Arturo Prat" y del Director de Instrucción de Escuelas de la Armada.
