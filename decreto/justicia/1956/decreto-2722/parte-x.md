@@ -1,0 +1,2 @@
+1.º Concédese personalidad jurídica a la "Iglesia Cristiana Pentecostal de Chile", con domicilio en la ciudad de Santiago.
+2.º Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública otorgada ante el notario de Santiago don Roberto Arriagada Bruce, con fecha veinticinco de Julio de mil novecientos cincuenta y cinco, complementada por escritura pública otorgada ante el notario de Santiago don Eliseo Peña Abos-Padilla, con fecha dieciséis de Abril de mil novecientos cincuenta y seis.
