@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE
+Núm. 532 exento.- Santiago, 18 de abril de 2000.- Visto: Lo solicitado por el Instituto Nacional de Normalización en su oficio N°15.170-300, de 9 de septiembre de 1999, lo informado por memorándum N°9A2/282, de 31 de marzo de 2000, del Jefe de División de Salud Ambiental del Ministerio de Salud; lo establecido en el artículo 1° N°30, del decreto supremo N°654 de 1994 del Ministerio del Interior; en la resolución N°520 de 1996, de la Contraloría General de la República; las atribuciones que me confieren los artículos 4° y 6° del decreto ley N°2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 N°8 de la Constitución Política de la República,
+D e c r e t o:
