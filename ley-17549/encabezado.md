@@ -1,0 +1,3 @@
+LEY NUM. 17.549 CONDONA DEUDAS DEL CUERPO DE BOMBEROS Y DEL CLUB DE LEONES DE COYHAIQUE CON LA CORPORACION DE SERVICIOS HABITACIONALES
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
