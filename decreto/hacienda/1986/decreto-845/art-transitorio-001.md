@@ -1,0 +1,1 @@
+Artículo 1°: Las disposiciones del presente Reglamento empezarán a regir a partir de su publicación en el Diario Oficial, en lo que concierne a los recintos de depósito aduanero explotados por particulares.
