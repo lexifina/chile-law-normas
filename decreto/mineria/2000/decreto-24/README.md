@@ -1,0 +1,6 @@
+# Decreto 24 de 2000, Ministerio de Minería: APRUEBA LOS TERMINOS, CONDICIONES Y MODALIDADES PARA EL OTORGAMIENTO DE LOS ACTOS Y CONTRATOS, DE EXPLORACION Y EXPLOTACION, DE ASOCIACION Y DE PROMESA DE SOCIEDAD CONTRACTUAL MINERA, ENTRE CODELCO-CHILE Y RIO ALGOM EXPLORATION (CHILE) LIMITADA, RESPECTO DE LAS PERTENENCIAS MINERAS, DE PROPIEDAD DE CODELCO-CHILE, DIVISION CHUQUICAMATA, UBICADAS EN LA PROVINCIA DE IQUIQUE, I REGION DE TARAPACA. PROSPECTO AGUILA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=160913&idVersion=2000-03-15>
+- Date: 2000-03-15 (LeyChile (BCN), versión «Texto Original» vigente desde el 15 de marzo de 2000 (2000-03-15); publicada en el Diario Oficial el 15 de marzo de 2000, promulgada el 25 de enero de 2000)
+- Text layer: html
+- Units: 6
