@@ -9,3 +9,4 @@ TITULO IV La participación y las organizaciones comunitarias
 TITULO V De las encuestas o sondeos de opinión
 TITULO VI Del Consejo Comunal de la Cultura
 TITULO VII Del Consejo Comunal de Turismo
+TITULO VIII Del Fondo de Desarrollo Vecinal y Fondos Concursables
