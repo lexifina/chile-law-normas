@@ -1,0 +1,3 @@
+1. Modifícase la concesión de servicio intermedio de telecomunicaciones, a la empresa Sur Comunicaciones S.A., RUT. Nº 96.806.790-7, con domicilio en calle Román Díaz Nº 1015, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para ampliar el plazo de inicio de los servicios a 210 días, contabilizados a contar desde el 11.01.2000, fecha de la publicación en el Diario Oficial del decreto supremo Nº 524 de 1999, que otorgó la concesión.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
