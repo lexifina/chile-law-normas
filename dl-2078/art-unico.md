@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Cooperación Económica entre el Gobierno de la República de Chile y el Gobierno de la República Argentina, suscrito en Santiago de Chile el 13 de Noviembre de 1976.
