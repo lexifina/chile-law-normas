@@ -1,0 +1,1 @@
+Artículo Transitorio.- El beneficio que se concede a los asegurados en el presente decreto se entenderá que forma parte integrante de los seguros ya pactados y actualmente vigentes a la fecha, sin que para ello sea necesario modificar los contratos ya celebrados.
