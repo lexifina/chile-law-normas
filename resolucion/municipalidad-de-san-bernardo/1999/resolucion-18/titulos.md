@@ -14,6 +14,7 @@ A) De las formalidades
 B) Del tratamiento del reclamo
 C) De los plazos
 e) De las respuestas
+F) Del tratamiento administrativo
 TITULO V
 Capitulo V
 e) Participación y las organizaciones comunitarias
