@@ -1,0 +1,3 @@
+CONDONA LAS RENTAS DE ARRENDAMIENTO QUE SEÑALA, ADEUDADAS POR LOS COLONIZADORES DE AGUA FRESCA Y LAGUNA DE LOS CISNES, EN MAGALLANES.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
