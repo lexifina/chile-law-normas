@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social y Cultural Casa Abierta", la que también podrá llamarse "O.N.G. Casa Abierta", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de febrero y 17 de noviembre de 2004, ambas otorgadas en la Notaría Pública de Iquique, de doña María Antonieta Niño de Zepeda Parra.
