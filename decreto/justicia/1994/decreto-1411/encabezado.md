@@ -1,0 +1,5 @@
+DECLARA DISUELTA Y CANCELA PERSONALIDAD JURIDICA A "CORPORACION DE DESARROLLO COMUNITARIO EL ABANICO DE PEÑALOLEN", DE SANTIAGO
+Santiago, 14 de Octubre de 1994.- Hoy se decretó lo que sigue:
+Núm. 1.411.- Vistos: estos antecedentes, lo dispuesto en los artículos 545 y siguientes del Título XXXIII del Libro I del Código Civil, y en el artículo 25° del Decreto Reglamentario N° 110, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el Sr. Intendente de la Región Metropolitana, por el Sr. Subsecretario del Interior y por el Consejo de Defensa del Estado, y
+Considerando: Que la entidad "Corporación de Desarrollo Comunitario El Abanico de Peñalolén", no cumple con los fines para que fue constituída; ha abandonado la atención del consultorio, que funcionaba en un local proporcionado por la I. Municipalidad de Peñalolén; que la institución estaría acéfala por renuncia del Presidente y que no ha presentado memoria ni balance, lo que constituye infracción grave a los estatutos.
+Decreto:
