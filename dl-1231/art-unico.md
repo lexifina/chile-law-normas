@@ -1,0 +1,1 @@
+Artículo único.- Dispónese el cambio de Institución, en la Reserva, del Subteniente de Reserva de la Armada, don León Avayú Beresi, a la Fuerza Aérea de Chile, con el grado de Subteniente de Reserva, de Línea, de Armas, del Aire.
