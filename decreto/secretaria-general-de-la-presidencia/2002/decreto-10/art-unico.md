@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por D. Eduardo Dockendorff Vallejos, RUT Nº6.260.047-0, al cargo de Subsecretario General de la Presidencia de la República, a contar desde el 14 de enero de 2002.
