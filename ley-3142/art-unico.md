@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el coronel graduado de Ejército, don Demófilo Fuenzalida, concédese, por gracia, a su hija política doña Lucrecia Zañartu de Fuenzalida, una pension mensual de cincuenta y tres pesos ($ 53), que disfrutará con arreglo a la lei de montepío militar.
