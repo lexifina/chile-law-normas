@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese. Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General dc Ejército, Comandante, en Jefe del Ejército, Presidente de la Junta de Gobierno. - Ismael Huerta Diez, Contralmirante, Ministro de Relaciones Exteriores. - Hugo Castro Jiménez, Contralmirante, Ministro de Educación Pública. - Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento. - Mario Darrigrandi Valdés, Director General Administrativo.

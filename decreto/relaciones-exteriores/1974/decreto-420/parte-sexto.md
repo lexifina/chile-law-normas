@@ -1,0 +1,1 @@
+Sexto: Los gastos de administración que requiera el funcionamiento del Comité Nacional del Programa "MAB" se cargarán al Presupuesto de la Comisión Nacional de Investigación Científica y Tecnológica. Los que demanden los proyectos o anteproyectos de Investigación serán de cuenta de las Universidades u organismos que actúen o soliciten actuar como contraparte.
