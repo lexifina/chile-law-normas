@@ -1,0 +1,1 @@
+Artículo primero: Modifíquese y actualícese la Ordenanza Local No. 1 sobre derechos municipales, por concesiones, permisos y servicios, publicada en el Diario Oficial No. 30.875 de fecha 27 de Enero de 1981, en la forma que a continuación se señala:
