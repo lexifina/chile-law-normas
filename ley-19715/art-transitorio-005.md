@@ -1,0 +1,1 @@
+Artículo 5º.- A todos los profesionales de la educación que perciban indemnización en virtud de lo establecido en esta ley, les será aplicable lo señalado en el artículo 74 del decreto con fuerza de ley Nº 1, de 1996, de Educación.
