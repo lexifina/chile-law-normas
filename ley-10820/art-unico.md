@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, a don Valentín Zeballos Ramírez, el tiempo comprendido entre el 21 de Junio de 1909 y el 25 de Enero de 1916, que sirvió en la notaria y Conservador de Minas en la ciudad de La Serena.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem respectivo de pensiones del Presupuesto del Ministerio de Hacienda.
