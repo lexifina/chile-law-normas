@@ -1,0 +1,1 @@
+1.- Déjase sin efecto la Resolución exenta Nº 353 de 1997, de esta Secretaría Ministerial, publicada en el Diario Oficial el 4 de julio de 1997, correspondiente a la Distribución de Recursos del Sistema de Subsidio Habitacional para la Atención del Sector Rural de la X Región.
