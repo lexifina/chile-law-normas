@@ -1,0 +1,1 @@
+Artículo 25º: Formarán parte de las rendiciones de cuentas los documentos o recibos mediante los cuales las instituciones subvencionadas acrediten la ayuda directa entregada a las personas beneficiarias de los programas correspondientes.
