@@ -1,0 +1,3 @@
+DETERMINA COBRANZA CREDITO FISCAL UNIVERSITARIO
+Núm. 41 exenta.- Santiago, 13 de Enero de 1984.- Vistos: Las facultades que me confieren los artículos 2º y 5º del D.F.L. Nº 5, de 1963, Orgánico de Servicio de Tesorerías y el artículo 3º letra b) del D.F.L. Nº 178, de 1981, ambos del Ministerio de Hacienda. El D.F.L. Nº 4, de 1981, del Ministerio de Educación Pública, Título II "Del Crédito Fiscal Universitario", el artículo 9º del decreto supremo Nº 720, de 1982, del mismo Ministerio que reglamenta el citado Título II, y el decreto ley Nº 1.263 de 1975 sobre Ley de Administración Financiera del Estado,
+Resuelvo:
