@@ -1,1 +1,1 @@
-Artículo 6°- Los obreros tarjadores del Servicio de Explotación de Puertos, en funciones al 6 de Abril de 1960, que ingresaron a la planta de empleados de la Empresa, han conservado el régimen previsional que tenían a esa fecha.
+Artículo 6°.- Los obreros tarjadores del Servicio de Explotación de Puertos, en funciones al 6 de Abril de 1960, que ingresaron a la planta de empleados de la Empresa, han conservado el régimen previsional que tenían a esa fecha.

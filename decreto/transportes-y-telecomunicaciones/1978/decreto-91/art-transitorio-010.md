@@ -1,1 +1,1 @@
-Artículo 10°- No se aplicarán a los personales de la Empresa Portuaria de Chile en servicio al 22 de Septiembre de 1964, las disposiciones del artículo 14° del decreto con fuerza de ley N° 338, de 1960.
+Artículo 10°.- No se aplicarán a los personales de la Empresa Portuaria de Chile en servicio al 22 de Septiembre de 1964, las disposiciones del artículo 14° del decreto con fuerza de ley N° 338, de 1960.
