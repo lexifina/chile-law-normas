@@ -1,0 +1,1 @@
+Autorízase a la Empresa Portuaria de Chile, para facturar con cargo al Fisco de Chile, los servicios que preste en el Recinto de Transferencia y Acopios de Sustancias Peligrosas y/o Contaminantes, ubicado en Portezuelo, comuna y provincia de Antofagasta, a los minerales y metales pesados bolivianos en tránsito.
