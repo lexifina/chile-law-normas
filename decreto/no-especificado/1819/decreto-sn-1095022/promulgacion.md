@@ -1,0 +1,1 @@
+Dado en el Palacio Directorial de Santiago de Chile, sellado con las armas del Estado, i refrendado por el infrascrito secretario del despacho de Marina a 20 dias del mes de Abril de 1819 años, 2.° de la Independencia.- Bernardo O'Higgins.- José Ignacio Zenteno, secretario.
