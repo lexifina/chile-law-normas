@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a la señora Ester Abé, viuda del Archivero del Senado, don Eduardo Pérez R., i a sus hijos menores, una pension mensual de doscientos pesos de que disfrutarán con arreglo a la Lei de Montepío Militar.
