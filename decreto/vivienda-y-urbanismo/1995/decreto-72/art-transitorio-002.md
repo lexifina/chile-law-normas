@@ -1,0 +1,2 @@
+Artículo 2° transitorio.- Las modificaciones al D.S.
+N° 167 (V. y U.), de 1986, dispuestas en las letras b) y c) del presente decreto, se aplicarán exclusivamente a beneficiarios del subsidio que lo hubieren destinado al financiamiento de viviendas emplazadas en la Región Metropolitana, hasta que, mediante resoluciones del Ministro de Vivienda y Urbanismo, se disponga su aplicación en otra u otras regiones del país.
