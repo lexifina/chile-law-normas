@@ -47,7 +47,7 @@ Rancagua, VI Región.
 70°44'00" Longitud Oeste.
 - Dirección de la planta
 transmisora y sistema
-radiante : Cerro Orocoipo, Rancagua,
+radiante : Cerro Orocoipo, Requínoa,
 VI Región.
 - Coordenadas Geográficas : 34°13'20" Latitud Sur.
 70°43'19" Longitud Oeste.
