@@ -1,0 +1,3 @@
+I Autorízase como Organismo de Inspección de Instalaciones de Gas a la sociedad Teknogas Ltda., Rut 77.836.490-5, domiciliada en Irarrázaval Nº 884, comuna de Ñuñoa, representada legalmente por el Sr. Luis Salazar Carvajal, Rut 7.984.873-5 para que mediante la normativa vigente certifique instalaciones de gas hasta el 12 de marzo de 2007.
+II La entidad autorizada deberá dar cumplimiento a todas las disposiciones de la R.E. Nº 489/99 y sus modificaciones, en especial a lo establecido por el punto 3.3.3. de la R.E. Nº 1.073 del 12 de julio de 2002 "Incompatibilidad de las Entidades de Certificación de Instalaciones Interiores de Gas".
+III La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
