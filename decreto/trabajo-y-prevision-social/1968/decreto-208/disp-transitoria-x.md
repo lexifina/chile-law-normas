@@ -1,0 +1,1 @@
+Artículo transitorio.- En atención a lo previsto en el Nº 6 del decreto supremo Nº 120, de 31 de Mayo de 1968, del Ministerio del Trabajo y Previsión Social, el Consejo Directivo del Servicio de Seguro Social no podrá fijar, para el curso del presente año de 1968, pensiones asistenciales de un monto superior a los mínimos contemplados en la ley y en este reglamento.
