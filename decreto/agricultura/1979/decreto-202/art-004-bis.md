@@ -1,0 +1,2 @@
+Artículo 4° bis Las etiquetas de los envases deberán estar impresas sin corecciones y contener pie de imprenta. La indicación del nombre del producto contenido deberá señalarse en forma destacada tanto individualmente como en relación a las demás menciones que contenga la etiqueta.
+En aquellos productos que de acuerdo a la ley debe complementarse el nombre con otra determinación, ésta deberá señalarse en iguales caracteres que el nombre.
