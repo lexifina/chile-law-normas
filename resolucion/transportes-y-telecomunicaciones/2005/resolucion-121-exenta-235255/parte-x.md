@@ -1,0 +1,3 @@
+1.- Agrégase a la letra e) de la Resolución Exenta Nº 618, de 1998, de la Subsecretaría de Transportes, el siguiente párrafo segundo:
+"Sin perjuicio de lo anterior, el Subsecretario de Transportes, previo informe favorable del Secretario Regional Ministerial de Transportes y Telecomunicaciones respectivo, podrá establecer mediante resolución, valores menores al indicado respecto de los distintivos de que se trata derivados de procesos de licitación de vías que se encuentren en marcha en su región, atendidos los costos de producción involucrados"
+2.- La presente resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficial.
