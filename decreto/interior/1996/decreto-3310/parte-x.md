@@ -1,0 +1,2 @@
+1.- Rectifícase el nombre de la menor beneficiada con Pensión de Gracia, mediante Decreto Supremo de Interior N° 1.608 de 13 de septiembre de 1994, en el sentido de dejar establecido que su verdadero nombre es Daniela Catalina Zúñiga Martínez y no Daniela Catalina España Martínez, como se consignó en el citado documento.
+2.- Déjase expresa constancia que queda facultada para cobrar las pensiones que corresponde a los menores doña María Zunilda Martínez Garcés.
