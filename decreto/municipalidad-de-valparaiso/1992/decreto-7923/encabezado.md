@@ -1,0 +1,2 @@
+APRUEBA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Núm. 7.923.- Valparaíso, 31 de diciembre de 1992.- Vistos: La ley 18.695; el Acuerdo N° 67 de fecha 30 de Diciembre de 1992, del Concejo Municipal de Valparaíso; la Resolución 55 del 31 de Enero de 1992, de la Contraloría General de la República; el Decreto Alcaldicio N° 5710 del 26 de Septiembre de 1992; y en mi calidad de Alcalde de Valparaíso.
+Decreto Aprobar la siguiente "Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios", en los términos que a continuación se indican:
