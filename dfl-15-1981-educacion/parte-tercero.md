@@ -1,1 +1,0 @@
-Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de la sede de Chillán de la Universidad de Chile, continuarán siéndolo del Instituto Profesional de Chillán.
