@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios "Cooperativa de Transporte de Carga Talagante Limitada" o Cootratal Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva al final de los registros de don Ramón Peña Jensen, Notario Público de la ciudad de Talagante bajo el No. 7, con fecha 04 de Marzo de 1992.
