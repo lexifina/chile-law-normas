@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la Novena Región, al señor Gobernador Provincial de Malleco, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Gastón Mella Arzola, Secretario Municipal.- Nelda Gallegos Pereira, Alcalde.
