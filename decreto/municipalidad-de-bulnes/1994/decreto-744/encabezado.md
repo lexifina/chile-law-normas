@@ -1,6 +1,0 @@
-DEJA SIN EFECTO DECRETO ALCALDICIO N° 530, DE 1993, Y APRUEBA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS O SERVICIOS
-Núm. 744.- Bulnes, Julio 13 de 1994.-
-_____________________________________________________
-| NOTA: VER DIARIO OFICIAL N° 34.925 DEL DIA MIERCOLES|
-| 27 DE JULIO DE 1994, PAGINA 3 a 4 |
-|_____________________________________________________|
