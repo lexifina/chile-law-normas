@@ -1,0 +1,1 @@
+Derógase el decreto N.o 2.810, de 12 de Julio de 1956, del Ministerio del Interior, que modificó el Reglamento de Estaciones de Radiocomunicaciones, aprobado por decreto N.o 3.375, de 28 de Agosto de 1944, de la misma Secretaría de Estado.
