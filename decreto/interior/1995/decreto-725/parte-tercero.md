@@ -1,0 +1,1 @@
+Artículo tercero: El otorgamiento de los beneficios de cargo fiscal establecidos en los Artículos 3° a 18° a que se refiere el texto legal antes citado, será igualmente dispuesto por el Presidente de la República en la misma forma antes decretada.
