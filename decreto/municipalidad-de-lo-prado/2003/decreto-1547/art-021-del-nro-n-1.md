@@ -1,0 +1,2 @@
+ARTICULO 21°: Sólo se admitirá en la vía pública el comercio que se ejerza en los kioskos y ferias, expresa y particularmente autorizadas por el Municipio, en conformidad al Plan Regulador Comunal y previo cumplimiento de los requisitos señalados en la presente Ordenanza.
+Los permisos otorgados en la vía pública son personales, intransferibles e instransmisibles y serán concedidos por la Alcaldía y otorgados por la Dirección de Subsistencias y Patentes.
