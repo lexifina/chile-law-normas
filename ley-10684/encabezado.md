@@ -1,0 +1,3 @@
+PRORROGA LA LIBERACION DE IMPUESTO DE EMBARQUE Y DESEMBARQUE PARA EL CEMENTO NACIONAL DESTINADO A LA EXPORTACION.
+Por cuanto el Congreso Nacional ha dado su aprobación
+al siguiente Proyecto de ley:
