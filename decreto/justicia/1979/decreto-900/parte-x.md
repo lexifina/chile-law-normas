@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Fundación Nacional de Ayuda a la Comunidad", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio la escritura pública de fecha 8 de Junio de 1979, otorgada ante el notario público de Santiago, don Camilo Valenzuela Riveros.
