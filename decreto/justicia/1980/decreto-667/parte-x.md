@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Portuario de Campo", con domicilio en la Provincia de Valparaíso, Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 6 de Junio de 1979 y 31 de Marzo de 1980, otorgadas ante los notarios públicos de Valparaíso don Carlos Prieto Masoli, suplente del titular don Alfonso Díaz Sangüeza, y ante este último, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
