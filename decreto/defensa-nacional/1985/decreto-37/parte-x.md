@@ -1,0 +1,1 @@
+Derógase, a partir de la total tramitación del presente decreto, el decreto supremo (G) Nº 147, de 08 de Septiembre de 1983, y sus modificaciones posteriores, que estableció el funcionamiento de las Jefaturas de Plaza a lo largo del país.
