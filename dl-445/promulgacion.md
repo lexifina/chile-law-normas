@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría Genera1 de la República y publíquese. AUGUSTO PINOCHET UGARTE, General dé Ejército, Comandante en Jefe del Ejército.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director General de Carabineros.- Fernando Léniz Cerda; Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Héctor Bórquez Rojas, Subsecretario de Economía, Fomento y Reconstrucción.
