@@ -1,0 +1,1 @@
+Anótese, comuníquese y tómese razón por la Contraloría Regional y publíquese.- Luis Roberto Araneda Aranda, Intendente Regional y Presidente Gobierno Regional VI Región.- Renato Valenzuela Horta, Secretario Ejecutivo Gobierno Regional, Ministro de Fe.
