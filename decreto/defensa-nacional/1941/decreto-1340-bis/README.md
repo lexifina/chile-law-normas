@@ -1,6 +1,6 @@
 # Decreto 1340 BIS de 1941, Ministerio de Defensa Nacional: DEROGA EL DECRETO Nº 211, DE 1924, QUE APROBÓ EL REGLAMENTO GENERAL DE ORDEN, SEGURIDAD Y DISCIPLINA EN LAS NAVES Y LITORAL DE LA REPÚBLICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121668&idVersion=1955-08-24>
-- Date: 1955-08-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de agosto de 1955 (1955-08-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121668&idVersion=1955-11-03>
+- Date: 1955-11-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de noviembre de 1955 (1955-11-03))
 - Text layer: html
-- Units: 345
+- Units: 346
