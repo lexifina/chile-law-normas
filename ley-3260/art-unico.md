@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta hasta la suma de $ 50,000 en indemnizar al ex-contratista, don Alberto Baeza Espiñeira, los perjuicios orijinados en la provision del rancho de los Cuerpos de la II Division Militar, durante el año 1914.
