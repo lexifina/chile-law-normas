@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención General de Cooperación Económica Comercial, Científica, Técnica, Social y Cultural entre el Gobierno de la República de Chile y el Consejo Ejecutivo de la República de Zaire, suscrito el 20 de marzo de 1981; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
