@@ -1,0 +1,7 @@
+Por resolución No. 286, de 17 de Marzo de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña Carmen Gloria Marín Fuentes, R.U.T. No. 6.056.055-2, domiciliada en calle Almirante Latorre No. 1199, Ancud, Chiloé, X Región, para ampliar actividades pesqueras de cultivo autorizadas por resolución No. 273, de 1982, No. 395, de 1985 y No. 126, de 1986, todas de esta Subsecretaría, en orden a instalar y operar un centro productor de semilla del recurso hidrobiológico ostión del norte, en las instalaciones que posee en Ensenada Rilán, Comuna de Castro, Provincia de Chiloé, X Región. El área total de trabajo donde operará la peticionaria para todos los cultivos que tiene autorizados es de aproximadamente 700.000 m2.; que deslinda al Poniente con la línea de playa; sus coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el No. Ordinal No. 692:
+Vértice A Lat. 42° 31'24,00" S Long. 73° 37'46,00" W.
+Vértice B Lat. 42° 31'51,30" S Long. 73° 37'46,00" W.
+Vértice C Lat. 42° 32'04,30" S Long. 73° 37'30,00" W.
+Vértice D Lat. 42° 32'13,00" S Long. 73° 37'46,00" W.
+Vértice E Lat. 42° 31'24,00" S Long. 73° 37'56,00" W
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo con las disposiciones legales o reglamentarias vigentes o que se establezcan.
