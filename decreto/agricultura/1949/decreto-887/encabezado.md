@@ -1,0 +1,3 @@
+REGLAMENTA LOS INCISOS 3.o Y 4.o DEL ARTICULO 3.o DE LA LEY 9,321, DE 1949, SOBRE ALCOHOLES Y BEBIDAS ALCOHOLICAS
+Núm. 887.- Santiago, 30 de Junio de 1949.- Vistos estos antecedentes, el oficio N.o 4,811, de 12 de Mayo ppdo., de la Dirección General de Impuestos Internos; lo informado por la Defensa Fiscal de la Ley de Alcoholes en oficio N.o 217, de 25 de Mayo del presente año; lo dispuesto en los incisos 3.o y 4.o del artículo 3.o de la ley 9,321, de 15 de Febrero del presente año, sobre Alcoholes y Bebidas Alcohólicas, y de acuerdo con las facultades que me confiere el N.o 2 del artículo 72 de la Constitución Política del Estado,
+Decreto.
