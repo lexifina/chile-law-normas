@@ -1,0 +1,1 @@
+ARTICULO 4.- De acuerdo a lo dispuesto en la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales de Cauquenes la responsabilidad en la aplicación de las normas de la presente Ordenanza; y a la Secretaría Ministerial de Vivienda y Urbanismo VII Región del Maule, la supervigilancia de su cumplimiento y la interpretación técnica de ellas.
