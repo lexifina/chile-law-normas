@@ -1,0 +1,1 @@
+Artículo 6° La primera diferencia de sueldo que resulte del encasillamiento del personal de la Dirección del Trabajo y de las Subsecretarías de Previsión Social y del Trabajo no ingresará a la Caja Nacional de Empleados Públicos y Periodistas, sino que será de beneficio de los funcionarios.

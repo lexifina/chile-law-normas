@@ -1,0 +1,1 @@
+Artículo 5° Concédese amnistía en favor del personal de la Dirección del Trabajo que paralizó sus funciones en el mes de Marzo de 1963, con relación a las sanciones administrativas y penales que por este hecho se les haya aplicado o pudiera aplicárseles.
