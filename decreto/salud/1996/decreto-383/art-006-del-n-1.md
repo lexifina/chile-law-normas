@@ -1,0 +1,1 @@
+Artículo 6°: El nombramiento se entregará a los agraciados indistintamente los días 3 de agosto o 3 de octubre de cada año, conmemorativos del "Día del Sistema Nacional de Servicios de Salud" y "del Hospital", respectivamente, según lo determine la autoridad que confiere la distinción, o bien en una fecha próxima a las señaladas.
