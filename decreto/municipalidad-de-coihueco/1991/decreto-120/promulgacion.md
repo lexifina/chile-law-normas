@@ -1,0 +1,1 @@
+Infórmese a Intendencia Regional del BíoBío, publíquese en el Diario Oficial de la República, transcríbase a la repartición municipal y archívese.- Raúl H. Martínez Gallardo, Alcalde de Coihueco. Juan A. Etcharren White, Secretario Municipal(S).
