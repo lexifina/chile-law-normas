@@ -1,0 +1,3 @@
+LINEAS DE TRANVIAS ELECTRICOS POR EL CAMINO DE SANTA ROSA-ESPROPIACIONES
+Lei núm. 171.-Por cuanto el Congreso Nacional ha aprobado el siguiente
+PROYECTO DE LEI:
