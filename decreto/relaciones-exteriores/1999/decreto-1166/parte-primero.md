@@ -1,0 +1,36 @@
+Artículo primero: Desaféctanse del régimen legal de Zona Fronteriza las áreas correspondientes de las comunas que se indican que actualmente están sometidas a dicho régimen:
+1. Pozo Almonte, ubicada en la I Región de Tarapacá;
+2. Taltal, ubicada en la II Región de Antofagasta;
+3. Vallenar, ubicada en la III Región de Atacama;
+4. Andacollo, ubicada en la IV Región de Coquimbo;
+5. Ovalle, ubicada en la IV Región de Coquimbo;
+6. Punitaqui, ubicada en la IV Región de Coquimbo;
+7. Canela, ubicada en la IV Región de Coquimbo;
+8. Cabildo, ubicada en la V Región de Valparaíso;
+9. San Felipe, ubicada en la V Región de Valparaíso;
+10. Santa María, ubicada en la V Región de Valparaíso;
+11. Teno, ubicada en la VII Región del Maule;
+12. Río Claro, ubicada en la VII Región del Maule;
+13. Talca, ubicada en la VII Región del Maule;
+14. Pelarco, ubicada en la VII Región del Maule;
+15. San Rafael, ubicada en la VII Región del Maule;
+16. Chillán, ubicada en la VIII Región del Bío Bío;
+17. El Carmen, ubicada en la VIII Región del Bío Bío;
+18. Pemuco, ubicada en la VIII Región del Bío Bío;
+19. Yungay, ubicada en la VIII Región del Bío Bío;
+20. Chillán Viejo, ubicada en la VIII Región del Bío Bío;
+21. Tucapel, ubicada en la VIII Región del Bío Bío;
+22. Quilleco, ubicada en la VIII Región del Bío Bío;
+23. Mulchén, ubicada en la VIII Región del Bío Bío;
+24. Quilaco, ubicada en la VIII Región del Bío Bío;
+25. Curacautín, ubicada en la IX Región de la Araucanía;
+26. Vilcún, ubicada en la IX Región de la Araucanía;
+27. Freire, ubicada en la IX Región de la Araucanía;
+28. Cunco, ubicada en la IX Región de la Araucanía;
+29. Villarrica, ubicada en la IX Región de la Araucanía;
+30. Pucón, ubicada en la IX Región de la Araucanía;
+31. Máfil, ubicada en la X Región de Los Lagos;
+32. Los Lagos, ubicada en la X Región de Los Lagos;
+33. Paillaco, ubicada en la X Región de Los Lagos;
+34. Puerto Octay, ubicada en la X Región de Los Lagos;
+35. Frutillar, ubicada en la X Región de Los Lagos.
