@@ -1,0 +1,1 @@
+Artículo 33º.- Al término de cada uno de los Cursos de Perfeccionamiento Profesional y/o exámenes, se extenderá un Certificado, en la mención correspondiente, a quienes lo hubieren aprobado, que quedará consignado en la Libreta de Embarco.
