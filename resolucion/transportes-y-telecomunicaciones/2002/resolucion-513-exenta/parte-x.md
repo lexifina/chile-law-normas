@@ -1,0 +1,4 @@
+1.- Fíjase en las ciudades de la Región Metropolitana, a los servicios urbanos de transporte público de pasajeros prestados mediante taxis colectivos, un máximo de una variante por recorrido troncal.
+2.- El trazado de la variante de dichos servicios, deberá coincidir en a lo menos un 85% con el correspondiente troncal.
+3.- Los servicios de taxis colectivos urbanos, actualmente inscritos en el Registro Nacional de Servicios de Transportes de Pasajeros de esta Secretaría Regional, mantendrán el número de variantes que tengan inscritas antes de la entrada en vigencia de la presente resolución, sin embargo, cualquier modificación del trazado de éstas, deberá ajustarse a las nuevas exigencias.
+4.- Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
