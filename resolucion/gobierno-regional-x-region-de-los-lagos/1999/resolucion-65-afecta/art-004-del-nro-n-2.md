@@ -1,0 +1,1 @@
+Artículo 4.- De conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales de Chonchi la responsabilidad en la aplicación de las normas de la presente Ordenanza Local y a la Secretaría Ministerial de Vivienda y Urbanismo de la X Región de Los Lagos, la supervisión de su cumplimiento y la interpretación técnica de ellas.
