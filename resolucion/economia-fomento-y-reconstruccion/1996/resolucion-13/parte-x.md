@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo y Desarrollo Sustentable de la X Región Ltda., de sigla "Crisol Ltda.", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Arturo Carvajal Escobar, Notario Público de la ciudad de Santiago, bajo el Nº 174, con fecha 26 de octubre de 1995.
