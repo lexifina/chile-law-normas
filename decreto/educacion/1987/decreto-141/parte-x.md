@@ -1,0 +1,1 @@
+Por Decreto No. 141, de 1987, se aprobó una modificación al convenio de traspaso de la Escuela Básica E-777, de San Bernardo, aprobado por Decreto No. 957, de 1982, que incide en la cláusula sexta, relativa al bien raíz.
