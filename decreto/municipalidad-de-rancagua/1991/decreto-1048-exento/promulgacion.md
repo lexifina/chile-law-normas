@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese; Rodolfo Cortés Ferrada, Alcalde de Rancagua.- Lo que transcribo a usted para su conocimiento y fines pertinentes.- Saluda a usted, Carlos Morales Lara Secretario Municipal.
