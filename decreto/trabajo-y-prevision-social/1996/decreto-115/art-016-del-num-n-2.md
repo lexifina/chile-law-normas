@@ -1,1 +1,0 @@
-Artículo 16°.- El porcentaje máximo de descuento mensual que se haga al afiliado por concepto de préstamos, créditos en casas comerciales u otro compromiso económico de cualquier índole, no podrá exceder, en caso alguno, del 30% de la remuneración imponible para pensiones del afiliado o de su pensión, según corresponda.

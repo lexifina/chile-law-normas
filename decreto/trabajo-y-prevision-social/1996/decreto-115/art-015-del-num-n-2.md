@@ -1,2 +1,0 @@
-Artículo 15°.- Los afiliados al Servicio tendrán derecho a percibir los beneficios médicos que otorgue el Servicio de acuerdo a lo señalado en el artículo 7° precedente, a contar de la fecha de aprobación de su solicitud de incorporación por parte del Consejo Administrativo.
-Los demás beneficios contemplados en los artículos 8°, 9° y 10° de este Reglamento, podrán solicitarse tres meses después de que el afiliado haya sido incorporado al Servicio o en los plazos especiales que se establecen en el presente Reglamento.
