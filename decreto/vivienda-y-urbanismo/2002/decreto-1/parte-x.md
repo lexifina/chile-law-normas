@@ -1,0 +1,2 @@
+1. Establécese que, a contar de la fecha del presente decreto, en caso de ausencia o impedimento del Director Ejecutivo del Programa Chile Barrio, será subrogado por el señor Marcelo Carvallo Ceroni, arquitecto, Asesor Ministerial grado 2 EUR del Ministerio de Vivienda y Urbanismo; quien desempeñará este rol ad honorem.
+2. Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato sin esperar el término de su total tramitación.
