@@ -39,8 +39,9 @@ requiere, por mes o fracción 0,5 UTM
 13. Venta de celulares por módulo, el
 mes o fracción 1 UTM
 14. Venta en carros: cabritas, pasteles,
-algodones, confites en general
-en centros comerciales, por mes o fracción 0,1 UTM
+algodones confites en general en el
+interior de centros comerciales o
+gimnasios, por mes o fracción 0,1 UTM
 15. Actividad transitoria en carpas anexas
 a un centro comercial, por día 0,25 UTM
 Todo ello sin perjuicio de los derechos por uso de bienes de uso público que correspondan.
