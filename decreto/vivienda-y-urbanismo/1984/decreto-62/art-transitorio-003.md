@@ -1,1 +1,1 @@
-Artículo 3°.- Durante el primer año de vigencia de este reglamento, el ahorro se podrá acreditar, asimismo, mediante Certificado de Aporte de Capital expedido por una Cooperativa Abierta de Vivienda de la cual es socio el postulante.
+ARTICULO 3° Durante el primer año de vigencia de este reglamento, el ahorro se podrá acreditar, asimismo, mediante Certificado de Aporte de Capital expedido por una Cooperativa Abierta de Vivienda de la cual es socio el postulante.
