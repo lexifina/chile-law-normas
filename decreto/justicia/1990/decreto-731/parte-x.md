@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Senda Unidad de Integración Social de Ciegos y Videntes", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 21 de octubre de 1987 y 27 de abril de 1990, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash y don Raúl Undurraga Laso.
