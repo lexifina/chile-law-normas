@@ -1,0 +1,1 @@
+Artículo 4.- Los espacios libres a nivel de terreno, generados por antejardines, distanciamientos o limitantes de ocupación de suelo, deberán tener, en los casos indicados en la presente ordenanza, el carácter y tratamiento de jardín, debiendo subordinarse a esa característica cualquier uso paralelo.
