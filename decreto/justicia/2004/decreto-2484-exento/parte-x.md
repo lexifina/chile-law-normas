@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Submarinistas de Chile, Neptuno", con domicilio en la provincia Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de octubre de 2003 y 1 de junio de 2004, otorgadas ante los notarios públicos de Talcahuano, don Renato Laemmermann Monsalves, la primera, y de Concepción, don Mario Patricio Aburto Contardo, la segunda.
