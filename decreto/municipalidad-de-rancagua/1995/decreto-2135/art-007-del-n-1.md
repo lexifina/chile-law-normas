@@ -1,0 +1,1 @@
+Artículo 7°: En consecuencia, el Concesionario tendrá la administración del Hangar Comercial, debiendo por tanto todos los arrendatarios y ocupantes de locales acatar y someterse a sus instrucciones, sin perjuicio de las facultades de Carabineros, Inspectores Municipales, Fiscales y Sanitarios.
