@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de la República Federal de Alemania sobre el proyecto ''Protección de los Consumidores-Sernac'', adoptado por Cambio de Notas de fechas 22 de julio y 20 de agosto de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
