@@ -1,0 +1,1 @@
+Nómbrase Subsecretario de Economía, Fomento y Reconstrucción, a contar del 31 de mayo de 1999, a D. Luis Aurelio Sánchez Castellón (RUT Nº6.579.043-2), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes indicada, sin esperar la total tramitación al presente decreto.
