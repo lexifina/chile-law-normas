@@ -1,0 +1,1 @@
+Artículo único.- Auméntase por gracia, a setecientos veinte pesos ($ 720) anuales la pension de jubilacion de cuatrocientos treinta y siete pesos cuarenta centavos ($ 437.40) que actualmente percibe el ex-mayordomo de la Cámara de Diputados, don Benito Vera.

@@ -1,0 +1,6 @@
+# Ley 3.514, de 8 de julio de 1919
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=146399&idVersion=1919-07-08>
+- Date: 1919-07-08 (LeyChile (BCN), versión «Única» vigente desde el 8 de julio de 1919 (1919-07-08); publicada en el Diario Oficial el 8 de julio de 1919, promulgada el 30 de junio de 1919)
+- Text layer: html
+- Units: 1
