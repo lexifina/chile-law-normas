@@ -1,0 +1,1 @@
+- Santiago, 1º de agosto de 2004.- Juan Eduardo Saldivia Medina, Superintendente de Servicios Sanitarios.
