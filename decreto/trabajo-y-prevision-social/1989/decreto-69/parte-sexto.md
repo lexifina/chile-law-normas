@@ -1,0 +1,1 @@
+Artículo sexto: Los saldos insolutos adeudados por los imponentes pasivos de las ex-Instituciones de Previsión mencionadas en el artículo primero de este decreto, seguirán siendo recaudadas por éstas.
