@@ -1,0 +1,1 @@
+Tercero: La Dirección de Obras Municipales analizará el proyecto presentado y se pronunciará sobre él en un plazo no superior a 15 días. En caso que fuere procedente, la Dirección de Obras Municipales informará favorablemente los antecedentes al Alcalde, solicitando la dictación del respectivo decreto de permiso precario.
