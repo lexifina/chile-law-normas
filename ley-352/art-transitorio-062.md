@@ -1,1 +1,0 @@
-ART. 62. El Presidente de la República dictará, dentro del plazo de dos meses, los reglamentos necesarios para la ejecución de esta lei i hará imprimir i repartir los rejistros, certificados i formularios que para este efecto se necesiten.
