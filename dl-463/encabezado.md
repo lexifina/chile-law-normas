@@ -1,0 +1,9 @@
+DISPONE QUE LOS ORGANISMOS, INSTITUCIONES Y ENTIDADES DE LOS SECTORES PUBLICO Y PRIVADO, INCLUIDAS LAS MUNICIPALIDADES, DEBERAN SOLICITAR A LA OFICINA CENTRAL DE IDENTIFICACION DE SANTIAGO LOS ANTECEDENTES QUE INDICA
+Santiago, 20 de Mayo de 1974.- Hoy se decretó lo que sigue:
+Núm. 463.- Vistos: Lo dispuesto en los decretos leyes N.os 1 y 128, de 1973, y
+Considerando:
+1.o- Que el Servicio de Registro Civil e Identificación no está en condiciones de absorber el gran número de requerimientos de certificados de antecedentes hecho por el público, lo que obliga a las personas que solicitan dichos documentos a formar largas filas en la vía pública;
+2.o- Que en el decreto de Interior N.o 1.257, de 30 de Agosto de 1966, ya se adoptaron medidas tendientes a aliviar excesiva exigencia de documentos hecha a los postulantes o concursantes a la Administración Pública, limitando dicha exigencia a los ya seleccionados con ese objeto, lo que habría significado una enorme reducción de documentación pedida si los organismos y servicios públicos hubieren cumplido con dicha norma, lo que hasta la fecha no han hecho;
+3.o- Que en la mayor parte de los casos los certificados de antecedentes pueden ser reemplazados por informes en que los organismos o instituciones públicas o privadas requieran directamente a la Oficina Central de Identificación de Santiago los antecedentes de las personas que postulen su ingreso a las mismas o del personal que ya preste sus servicios en ella, lo que beneficiaría al país ya que se impediría la gran pérdida de horas de trabajo de las personas a quienes se les exige la presentación de certificados de antecedentes y que se ven impedidas a formar filas para su obtención, y se reducirían al mínimo estas últimas.
+La Junta de Gobierno ha acordado dictar el siguiente,
+Decreto ley:
