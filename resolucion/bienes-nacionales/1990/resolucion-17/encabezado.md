@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA A CARGO QUE INDICA Y NOMBRA A DON JUAN MANUEL MIÑO AVILA EN CARGO QUE SEÑALA
+Núm. 17.- Santiago, 20 de Abril de 1990.- Vistos: Estos antecedentes; la renuncia no voluntaria presentada por don Alberto Florentino Bórquez Alvarez; las necesidades del Servicio; el DFL No. 71 de 1990, del Ministerio de Bienes Nacionales; en virtud de lo dispuesto en la Ley No. 18.834 de 1989, que aprueba el Estatuto Administrativo y en los DL N°s. 575 de 1974 y 937 de 1975; el cargo vacante de Secretario Regional Ministerial, Grado 6° EUR., quedado al término del interinato de don Héctor Véjar Jiménez.
+Resuelvo:
