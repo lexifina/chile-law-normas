@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Cristiana de Jóvenes de Temuco", la que podrá usar para todos los efectos legales la sigla "YMCA TEMUCO" con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 15 de julio y 20 de diciembre de 1996, otorgadas en la Notaría Pública de Temuco, de don Raúl González Bécar.
