@@ -1,0 +1,1 @@
+Artículo 1.o- Los requisitos de tiempo señalados en el N.o 2 del artículo 5.o, en el artículo 8.o y en el N.o 2 del artículo 32.o del presente reglamento, se reducirán, durante el año 1974, a veintiséis semanas o seis meses de imposiciones o servicios dentro del año anterior a la fecha de la cesantía.

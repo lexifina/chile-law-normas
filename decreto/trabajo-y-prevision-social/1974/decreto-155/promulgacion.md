@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Nicanor Díaz Estrada, General del Trabajo y Previsión So- del Trabajo y Previsin Social.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Humberto Pizarro Birón, Subsecretario de Previsión Social.
