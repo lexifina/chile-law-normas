@@ -1,0 +1,1 @@
+Artículo 3°.- Facúltase al Presidente de la República para que, mediante decreto supremo del Ministerio respectivo, fije el texto refundido, coordinado y sistematizado del decreto con fuerza de ley N° 5, de 1968, del Ministerio de Agricultura.".
