@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, en la hoja de servicios del ex capitán de Carabineros, don Raúl Dinator Dinator, los siete años, cinco meses y quince días servidos en el Servicio Nacional de Estadística y Censo, Dirección General de Investigaciones y Gabinete de Identificación.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
