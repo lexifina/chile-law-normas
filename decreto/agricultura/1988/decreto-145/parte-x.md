@@ -1,0 +1,1 @@
+1.- Nómbrase, a contar del 26 de Octubre de 1988, Subsecretario de Agricultura a don Arturo Venegas Palacios, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada.
