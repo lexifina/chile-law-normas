@@ -1,0 +1,1 @@
+Nómbrase como agente oficial autorizado para la venta de boletos de los sorteos de Polla Chilena de Beneficencia, a don Fernando Alfredo Ceardi Janett, domiciliado en calle Covadonga No. 530, de San Bernardo.
