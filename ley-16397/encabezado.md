@@ -1,0 +1,4 @@
+LEY NUM. 16.397
+ESTABLECE NORMAS PARA EL PERSONAL AFECTADO CON OCASION DEL NAUFRAGIO DEL REMOLCADOR DE ALTA MAR "JANEQUEO"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
