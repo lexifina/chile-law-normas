@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- Durante el plazo a que se refiere el artículo 11 de la presente ley, las tarifas eléctricas, serán fijadas por el Ministerio de Economía, Fomento y Reconstrucción, previo informe de la Comisión Nacional de Energía.
