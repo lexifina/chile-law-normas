@@ -1,0 +1,6 @@
+# Decreto 692 EXENTO de 2004, Ministerio de Bienes Nacionales: COMPLEMENTA DECRETO Nº 833 EXENTO, DE 2001
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=232511&idVersion=2004-11-13>
+- Date: 2004-11-13 (LeyChile (BCN), versión «Única» vigente desde el 13 de noviembre de 2004 (2004-11-13); publicada en el Diario Oficial el 13 de noviembre de 2004, promulgada el 29 de octubre de 2004)
+- Text layer: html
+- Units: full text (no article headings found)
