@@ -1,0 +1,1 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar La Araucana, acordada en sesión ordinaria de su Directorio celebrada con fecha 16 de diciembre de 1999 y reducida a escritura pública con fecha 26 de enero de 2000, ante la Notaría de Santiago de don Eduardo Diez Morello.
