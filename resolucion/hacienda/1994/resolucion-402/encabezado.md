@@ -1,0 +1,10 @@
+DISPONE EXCEPCION DEL CAMBIO PARCIAL DEL SUJETO DEL IMPUESTO AL VALOR AGREGADO EN VENTAS DE ESPECIES HIDROBIOLOGICAS A DON ROQUE MASSERA UNGERER
+Santiago, 28 de Enero de 1994.- Hoy se ha resuelto lo que sigue:
+Núm. 402 exenta.-
+Vistos: La solicitud presentada el 08 de Febrero de 1993, por el señor Roque Massera Ungerer, Rut. N° 5.248.899-0, con domicilio para este efecto en Longitudinal 5 Sur N° 0700, Ciudad de Rancagua, en la que pide excepcionarse del cambio parcial del sujeto del Impuesto al Valor Agregado en las ventas de especies hidrobiológicas dispuesto por Resolución N° Ex. 3.664, de 15 de junio de 1993, publicada en el Diario Oficial del 17 de junio del mismo año;
+Lo dispuesto en el artículo 6°, letra A N° 1 del Decreto Ley N° 830, de 1974 sobre Código Tributario, artículos 2° y 3° del Decreto Ley N° 825 de 1974, sobre impuesto a las Ventas y Servicios,
+Con lo relacionado, y Considerando:
+1° Que, de acuerdo al dispositivo N° 6 de la Resolución N° Ex. 3.664, de 15 de junio de 1993, publicada en el Diario Oficial de 17 de junio de igual año, la Dirección del Servicio de Impuestos Internos, a su juicio exclusivo, podrá excepcionar del cambio parcial del sujeto del Impuesto al Valor Agregado a aquellos vendedores de especies Hidrobiológicas que lo soliciten y que cumplan con los requisitos de llevar contabilidad completa, declarar en Primera Categoría en base a renta base a renta efectiva y poseer un capital propio de $100 millones o más a la fecha de presentación de la solicitud.
+2° Que, consta en autos, que el solicitante cumple con los requisitos establecidos en el dispositivo N° 6 de la Resolución N° Ex. 3.664 de 15 de junio de 1993 y ha acompañado los antecedentes exigidos en el numeral 9.1, en relación con el numeral 10.1 de la Circular N° 55, de 22 de noviembre de 1993.
+3° Que, analizando el informe emitido por la Dirección Regional de Rancagua, Departamento de Fiscalización, agregado en autos, y teniendo presente además que la facultad de otorgar la excepción es a juicio exclusivo de la Dirección, según se señaló en el considerando número 1,
+Se resuelve:
