@@ -1,0 +1,4 @@
+DESIGNA SECRETARIOS REGIONALES MINISTERIALES DE MINERIA, DE LAS REGIONES QUE INDICA
+Santiago, 12 de abril de 2000.- Hoy se decretó lo que sigue:
+Núm. 118.- Visto: La nota adjunta del señor Intendente de la II Región de Antofagasta, el oficio Nº 021/2000 del señor Intendente de la IV Región de Coquimbo; el oficio Nº 16/2000 del señor Intendente de la VI Región del Libertador Bernardo O'Higgins y el oficio Nº 11/2000 del señor Intendente de la VIII Región del Bío-Bío; lo establecido en el decreto ley Nº 575 de 1974, del Ministerio del Interior y sus modificaciones posteriores; en la ley Nº 18.834 Estatuto Administrativo; en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el DFL Nº 6 de 1990, del Ministerio de Minería; en la resolución Nº 520 de 1996, de la Contraloría General de la República y en uso de las facultades que me confiere el artículo 32, Nº 12, de la Constitución Política de la República.
+D e c r e t o:
