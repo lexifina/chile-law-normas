@@ -1,0 +1,1 @@
+Autorízase al Instituto "Sub-Teniente Luis Cruz Martínez" de Talagante, para que imparta Instrucción Pre-Militar, ajustándose a las disposiciones del Nº 2 del D.S. Nº 859, de 15 Diciembre 1970, en que los Programas de Instrucción serán visados por la Dirección General de Reclutamiento y Estadística de las FF. AA. y aprobados por el Sr. Ministro de Defensa Nacional.
