@@ -1,0 +1,1 @@
+Declárase, que don Jorge Santiago Berghammer Vega (Q.E.P.D.), Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, ha cesado en el cargo a contar del día 20 de julio de 1999, por fallecimiento acaecido el día 19 del mismo mes.
