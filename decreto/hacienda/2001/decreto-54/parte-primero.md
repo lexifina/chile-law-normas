@@ -1,0 +1,3 @@
+Artículo primero: Fíjase como política de adquisiciones del Sector Público el ahorro en los costos de los procesos de contratación de los organismos públicos, a través de la asociación de entidades y la agregación de sus demandas aumentando los volúmenes de compra y rebajando los precios de los bienes.
+Para ello se hace necesario la coordinación en materia de procedimientos de contratación para la adquisición de bienes muebles, especialmente bajo la modalidad de contratos marcos, en los que se pactarán con los proveedores condiciones especiales de precio, plazo y demás especificaciones necesarias para la correcta individualización de lo contratado.
+Dicha coordinación estará a cargo de la Dirección de Aprovisionamiento del Estado.
