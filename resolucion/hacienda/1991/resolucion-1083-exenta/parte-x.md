@@ -1,0 +1,1 @@
+Asígnase las funciones de Jefe del Departamento Regional de Fiscalización de la XI Dirección Regional Coyhaique, al Jefe de Departamento Regional Grado 10° señor Luis Osvaldo Picarte Díaz, RUT. No. 3.981.379-3, a contar desde el 22 de Abril de 1991.
