@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado, en el Departamento de Relaciones Exteriores, en Santiago, Chile, a los catorce días del mes de noviembre de mil novecientos setenta y nueve. - AUGUSTO PINOCHET UGARTE. - Hernán Cubillos.
