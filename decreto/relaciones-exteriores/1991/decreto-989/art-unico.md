@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito el 4 de diciembre de 1990, por el cual este último Gobierno efectúa una donación para ayudar al Financiamiento de los Estudios Técnicos del Proyecto de Mejoramiento de los Servicios de Salud en Chile.
