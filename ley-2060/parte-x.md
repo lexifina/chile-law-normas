@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Suspéndese por el término de dos años, contados desde la fecha de esta lei, para los animales que se internen por la cordillera, el impuesto que grava la internacion de ganado vacuno i ovino.
