@@ -1,0 +1,1 @@
+Artículos Transitorios {ARTS. 1-3} Artículo 1°.- El primer presupuesto del Fondo Común será propuesto por la Superintendencia al Ministerio del Trabajo y Previsión Social dentro de los treinta días siguientes a la fecha de vigencia establecida en el artículo 3°.
