@@ -1,0 +1,4 @@
+Ley núm. 10,757
+CONCEDE LOS DERECHOS QUE EXPRESA A LOS OFICIALES DE CARABINEROS EN RETIRO SEÑORES JOSE M. ARLEGUI LABARCA Y ABELARDO MELLA MOLINA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
