@@ -1,0 +1,2 @@
+Y por cuanto dicho Protocolo y el Estatuto Anexo han sido ratificados por mí, previa la aprobación del Congreso Nacional, y el instrumento de ratificación correspondiente fué depositado en el Secretariado de la Sociedad de las Naciones el 20 de Julio de 1928;
+Por tanto, y en uso de la facultad que me confiere el N.o 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República.-
