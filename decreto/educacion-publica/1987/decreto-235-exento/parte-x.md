@@ -1,0 +1,3 @@
+Por decreto exento de Educación Nº 235, de 24 de Noviembre de 1987, del Ministerio de Educación Pública, se autorizó el funcionamiento del Instituto Profesional VIPRO, cuyo domicilio legal es la ciudad de Santiago.
+El Instituto es organizado por la sociedad Instituto Profesional VIPRO Ltda. o VIPRO Ltda., representada por Mónica Bernardita Herrera Ponce y Karin Crethe Riedemann Hall, cuyo fin es la docencia en todas las profesiones del área de tecnología, arte y arquitectura, ciencias sociales y salud excepto aquellas que la ley reserva a las universidades.
+Asimismo, el decreto mencionado aprobó el reglamento a que se refiere el art. 6º DFL Nº 5 de 1981 y las condiciones para el otorgamiento de los títulos profesionales y técnicos.-
