@@ -1,0 +1,1 @@
+Santiago, Febrero 9 de 1821.- Conformado.-Tómese razon, imprímase i circúlese, para que los compradores i los militares i viudas de estos beneméritos agraciados, ocurran al Gobernador-Intendente de esta capital que perfeccionará las ventas ajustadas por el Intendente de la obra del Canal de Maipo, don Domingo de Eyzaguirre.-O'Higgins.-Doctor Rodríguez.
