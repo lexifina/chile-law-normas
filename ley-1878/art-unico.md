@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al teniente-cononel don Cruz Daniel Ramírez, el goce de los beneficios que acuerda la lei de 9 de octubre de 1883, a favor de los jefes de Ejército, señores Leon, Fuenzalida, Zilleruelo i Necochea.
