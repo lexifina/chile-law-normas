@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Suboficiales Mayores de Carabineros de la Provincia de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de febrero y 12 de octubre de 2000 y 6 de febrero de 2001, otorgadas en la Notaría Pública de Valdivia, de doña Carmen Podlech Michaud.
