@@ -1,0 +1,1 @@
+Artículo único: Cancélase la personalidad jurídica de la Corporación Universidad de La Araucanía (en formación) y elimínase del Registro de Universidades en el cual se encuentra inscrita bajo El Folio C-N° 66 de fecha 3 de Mayo de 1993.
