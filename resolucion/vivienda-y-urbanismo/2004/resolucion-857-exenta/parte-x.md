@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 89 (V. y U.), de 1999, en el sentido de agregar a la letra a), de su número 4., a continuación del punto aparte que pasa a ser punto seguido, lo siguiente: "Cuando el proyecto consista en la construcción de los cierres perimetrales del condominio, este certificado deberá señalar los deslindes del terreno en que éste se emplaza.".
