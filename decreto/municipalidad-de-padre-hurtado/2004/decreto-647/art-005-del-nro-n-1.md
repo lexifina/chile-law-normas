@@ -1,0 +1,1 @@
+Artículo 5º: La Secretaría Municipal deberá remitir oportunamente a la Subsecretaría de Desarrollo Regional, los antecedentes de las personas jurídicas que reciban fondos de la Municipalidad o efectúen donaciones. Las nuevas incorporaciones deberán ser informadas a la misma Subsecretaría, dentro de los diez días siguientes al acto de registro.
