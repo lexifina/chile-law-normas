@@ -1,0 +1,2 @@
+Por Resolución N° 953, de 18 de octubre de 1994, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase la Resolución N° 662, de 1994, que autorizó a PESQUERA IKE S.A., R.U.T.
+N° 96.639.000-K, domiciliada en Arica, calle Barros Arana N° 3141, para continuar desarrollando actividades pesqueras, en el sentido de sustituir en el texto de los numerales 2 y 3 la expresión "Sardina común Clupea bentincki" por "Sardina española Sardinops sagax".
