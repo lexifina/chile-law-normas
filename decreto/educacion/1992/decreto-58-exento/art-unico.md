@@ -1,0 +1,1 @@
+Artículo Unico: Denomínase "Centro Educacional Municipal Enrique Bernstein Carabantes", al Centro Educacional Municipal (Ex-Liceo Municipal C No. 132) de Paine, comuna de Paine, provincia de Maipo, Región Metropolitana.
