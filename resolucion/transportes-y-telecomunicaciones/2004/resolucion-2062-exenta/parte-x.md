@@ -1,0 +1,2 @@
+1.- Apruébanse los respectivos contratos de concesión suscritos entre este Ministerio de Transportes y Telecomunicaciones y aquellos proponentes adjudicados en el proceso de licitación de uso de vías denominado "Licitación de Vías de Acceso a la Ciudad de Rancagua a Servicios Rurales de Transporte Público Remunerado de Pasajeros prestado con Buses - Proceso II", y sus respectivos anexos.
+2.- Los contratos aludidos y sus anexos, que por este acto se aprueban, se entenderá que forman parte integrante de la presente resolución.
