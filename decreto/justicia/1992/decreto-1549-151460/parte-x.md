@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Mujeres de Negocios y Profesionales de Concepción Chile", con domicilio en la provincia de Concepción, Octava Región del Bio - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 27 de agosto de 1991 y 22 de octubre de 1992, otorgadas ante los Notarios Públicos de Concepción, doña María Eugenia Rivera González y don Samuel Muñoz Vera, suplente del anterior, respectivamente.
