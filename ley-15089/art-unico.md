@@ -1,0 +1,1 @@
+Artículo único.- Reconócese, por gracia, y para todos los efectos legales, el tiempo servido por doña Laura Durán Contreras, como portera de la Escuela de Niñas N.o 12 de Temuco, entre el 1.o de Enero de 1931 y el 31 de Diciembre de 1937.
