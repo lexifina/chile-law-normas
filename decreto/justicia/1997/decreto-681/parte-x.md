@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva Santiago de Hockey, Patinaje y Carreras sobre Ruedas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 48, con fecha 10 de diciembre de 1996, y la escritura pública otorgada con fecha 02 de julio de 1997, ante los Notarios Públicos de Santiago, don Jaime Morandé Orrego y doña Gladys Pizarro Pizarro, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Asociación.
