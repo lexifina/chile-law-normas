@@ -1,0 +1,1 @@
+Artículo segundo.- Todas las Fuerzas Armadas y de Orden y Seguridad Pública que se encuentren o lleguen al territorio jurisdiccional de estas Zonas de Estado de Emergencia, se pondrán bajo la autoridad del Jefe respectivo.
