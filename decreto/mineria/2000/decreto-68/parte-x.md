@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo del año 2000, la renuncia voluntaria presentada por don Ricardo Troncoso San Martín, RUT Nº5.052.582-1, al cargo de Director Nacional del Servicio Nacional de Geología y Minería, cargo en que fue designado por decreto supremo Nº107, de 1994 del Ministerio de Minería.
