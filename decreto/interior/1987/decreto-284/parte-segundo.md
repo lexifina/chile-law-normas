@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Centro de Madres "Las Rosas", Unidad Vecinal No. 13, Comuna de Lo Prado (ex-Unidad Vecinal 2, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 305 de 21 de Marzo de 1984, Diario Oficial 31.897 de 1984, Expediente 4923, Región Metropolitana.
+Inscríbase en los registros correspondientes.
