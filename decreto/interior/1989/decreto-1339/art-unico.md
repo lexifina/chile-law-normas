@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos 1º, 3º, 45º, 46º y 50º de los Estatutos de la Junta de Vecinos "La Laja", Unidad Vecinal No.14, Comuna de Alto del Carmen (ex Unidad Vecinal No.12, Comuna de Vallenar), aprobados por Decreto Supremo de Interior 1.250 de 1972, Diario Oficial 28.367 de 1972, Exp.7639, III Región.
+Inscríbase en los registros correspondientes.
