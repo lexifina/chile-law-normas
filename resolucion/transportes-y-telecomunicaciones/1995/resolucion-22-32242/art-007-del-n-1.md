@@ -1,2 +1,0 @@
-Artículo 7°.- Las presentes normas generales empezarán a regir a contar de la fecha de la publicación de esta resolución en el Diario Oficial.
-Déjanse sin efecto a contar de la fecha de entrada en vigencia de las presentes normas generales, las resoluciones N°s. 203 de 1988 y 82, de 1989, ambas de la Empresa de Correos de Chile y la Resolución N° 16, de 1995, también de esta Empresa, sin tramitar.
