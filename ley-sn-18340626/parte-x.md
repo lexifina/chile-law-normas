@@ -1,0 +1,1 @@
+"El escudo de armas de la República de Chile presentará en campo cortado de azul y de gules una estrella de plata; tendrá por timbre un plumaje tricolor de azul, blanco y encarnado; y por soportes un Huemul a la derecha, y un Condor a la izquierda, coronado cada uno de estos animales con una corona naval de oro."
