@@ -1,0 +1,1 @@
+Artículo décimo sexto: Todas las instituciones que reciban una subvención de la Municipalidad, deberán rendir cuenta documentada y detallada de los gastos efectuados, con cargo a ésta, ante la Dirección de Control, la que llevará un archivo actualizado de todas ellas.

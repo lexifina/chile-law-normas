@@ -1,0 +1,1 @@
+Artículo décimo octavo: Los gastos que se hagan con cargo a la subvención deberán efectuarse a partir de la fecha del decreto alcaldicio que apruebe el aporte o subvención y dentro del mismo año calendario. No se aceptarán gastos efectuados con anterioridad, ni después de la época fijada para la rendición.
