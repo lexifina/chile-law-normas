@@ -1,0 +1,3 @@
+ORDENA A LA CORPORACION DE LA VIVIENDA CONSULTAR EN SU PRESUPUESTO DEL AÑO 1955 LA CANTIDAD QUE INDICA CON LOS FINES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
