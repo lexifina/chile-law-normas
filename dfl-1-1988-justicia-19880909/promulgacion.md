@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hugo Rosende Subiabre, Ministro de Justicia.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Luis Manríquez Reyes, Subsecretario de Justicia.
