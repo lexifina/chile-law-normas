@@ -1,0 +1,1 @@
+Artículo tercero: Concédese, por gracia, a cada una de las siguientes personas: Leonardo Andrés Cereceda Valencia, Rut 12.005.121-0; Daniel Andrés Salazar Silva, Rut 16.547.389-2; Albino Hernán Delgado González, Rut 3.173.267-0; una pensión equivalente al 75% de un ingreso mínimo mensual.
