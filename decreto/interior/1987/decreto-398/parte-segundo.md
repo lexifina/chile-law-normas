@@ -1,0 +1,1 @@
+Artículo segundo: La calle denominada Primera Norte, en el tramo que se inicia en la Avenida Cardenal Antonio Samoré hacia el Oriente, ubicada en el mismo sector, Comuna, Provincia y Región citadas en el Artículo anterior, pasará a denominarse "Segunda: Norte": por ser continuación de aquélla que recibe dicha denominación.
