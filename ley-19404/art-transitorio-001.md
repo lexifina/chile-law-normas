@@ -1,0 +1,1 @@
+Artículo 1°.- Las solicitudes de rebaja de edad para pensionarse por vejez considerando el desarrollo de trabajos pesados, que se encuentren pendientes a la fecha de vigencia de esta ley, continuarán tramitándose conforme a la legislación bajo la cual fueron presentadas.
