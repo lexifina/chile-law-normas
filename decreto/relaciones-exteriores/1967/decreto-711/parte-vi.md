@@ -1,0 +1,15 @@
+Articulo VI Consejo Directivo
+1. El Consejo Directivo está constituido por cinco miembros calificados en ciencias físicas, elegidos por la Asamblea General y no necesariamente entre los representantes que la integran, por un representante de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura y otro del "Centro Brasileiro de Pesquisas Físicas", estos dos últimos sin derecho a voto.
+2. Entre los cinco miembros elegidos por la Asamblea General no puede haber más de un miembro de la misma nacionalidad.
+3. La Asamblea General elige también cinco miembros suplentes del Consejo Directivo. Estos miembros suplentes son convocados por el presidente del Consejo Directivo, según el orden en que fueron elegidos, para reemplazar un miembro titular, en caso de ausencia o de incapacidad del mismo. Cuando el primer suplente es de la misma nacionalidad que uno de los miembros que figuran en el Consejo Directivo, el presidente convocará al segundo suplente y así sucesivamente.
+4. El mandato de los miembros titulares y suplentes del Consejo Directivo se inicia a partir de la clausura de la reunión en la que han sido elegidos y se termina al fin de la segunda sesión ordinaria subsiguiente. En cada sesión ordinaria de la Asamblea General vendrán sucesivamente a expiración los mandatos de dos y tres miembros titulares del Consejo Directivo. La Asamblea General cubre igualmente en cada sesión ordinaria las vacantes que existan de miembros suplentes,
+5. Los miembros titulares y suplentes del Consejo Directivo pueden ser inmediatamente reelegidos para un segundo mandato, pero no podrán continuar en el desempeño de sus funciones por más de dos períodos consecutivos.
+6. El Consejo Directivo actuando bajo la autoridad de la Asamblea General, tiene las siguientes atribuciones:
+a) Examinar y aprobar los informes y programas anuales establecidos por el Director del Centro, así como las modificaciones eventuales de estos programas, propuestos por el Director, emitir su opinión sobre el informe bianual de las actividades llevadas a cabo, informe que será presentado a la Asamblea General.
+b) Proponer a la Asamblea General las líneas generales del programa y las bases presupuestarias del Centro.
+c) Fiscalizar las actividades y situación financiera del Centro, y fijar el presupuesto anual.
+d) Decidir sobre los acuerdos referentes a la colaboración científica que deberán ser firmados por el Centro.
+e) El Elegir el Director del Centro.
+7. El Consejo Directivo elige de entre sus miembros, en cada sesión ordinaria, su presidente y un vicepresidente que continuarán en funciones hasta la elección siguiente. Son reelegibles.
+8. El Consejo Directivo determina su régimen interno. Sus decisiones son tomadas por mayoría de los miembros presentes y votantes. Cada miembro designado por la Asamblea General dispone de un voto.
+9. El Consejo Directivo se reúne en sesión ordinaria una vez al año, y en sesión extraordinaria cuando sea convocado por su presidente a petición de tres de sus miembros.

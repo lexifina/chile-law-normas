@@ -1,0 +1,2 @@
+Artículo IX Relaciones con la UNESCO.
+El Centro firmará con la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura un acuerdo para reglamentar las modalidades de una colaboración estrecha y efectiva entre las dos instituciones, principalmente en lo que concierne a la ayuda a la investigación, intercambio de personal científico y de informaciones y concesión de recíprocas facilidades.

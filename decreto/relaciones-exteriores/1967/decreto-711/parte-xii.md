@@ -1,0 +1,2 @@
+Artículo XII Enmiendas.
+El presente acuerdo puede ser modificado por la Asamblea General, a propuesta de un Estado miembro. Los proyectos de enmiendas deben ser comunicados a los Estados Miembros por lo menos seis meses antes de ser sometidos al examen de la Asamblea General. Las Propuestas de enmiendas se aprobarán tan sólo si reúnen un número de votos igual, por lo menos, a los dos tercios del número de Estados miembros.
