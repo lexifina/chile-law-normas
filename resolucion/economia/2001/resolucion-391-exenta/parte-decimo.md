@@ -1,0 +1,1 @@
+Décimo. Una vez completado el FORM-DI-01 y certificado conforme a la normativa vigente, el usuario los distribuirá de la siguiente manera: formato original para el Servicio, la primera copia para el usuario y la segunda copia para la Entidad Auditora.

@@ -1,0 +1,2 @@
+Tercero. Con el objeto de designar a los certificadores que efectuarán la certificación de un determinado desembarque, los usuarios del Programa C.C.D. deberán informar, vía facsímil o e-mail, a la Entidad Auditora de su jurisdicción, con al menos dos (2) horas de anticipación, la hora exacta de recalada de cada una de sus naves.
+Una vez recepcionada la hora de una recalada, la Entidad Auditora confirmará al usuario, vía fax o e-mail, la recepción de la petición con copia al Servicio y deberá atender a cada una de las naves que recalan.

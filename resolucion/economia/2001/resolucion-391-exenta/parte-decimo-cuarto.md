@@ -1,0 +1,2 @@
+Décimo Cuarto. Cada vez que el usuario requiera de nuevos formularios FORM-DI-01, la persona autorizada por el usuario para dicho trámite se deberá presentar en la oficina del Servicio de su jurisdicción, acompañando una solicitud de nuevos documentos, debidamente completada, que encontrará al final del talonario de FORM-DI-01 en uso.
+Una vez utilizado al menos un 60% de los formularios, los usuarios podrán solicitar nuevos talonarios. Será responsabilidad del usuario no quedar desabastecidos de los documentos FORM-DI-01 para certificar.
