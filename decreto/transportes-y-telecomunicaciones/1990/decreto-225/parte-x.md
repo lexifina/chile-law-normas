@@ -1,0 +1,4 @@
+1.- Autorízase a don Juan Antonio Maureira Gálvez, para transferir en favor de don Marcelo Omar Díaz Flores, R.U.T.
+Nº 5.705.809-9, la concesión de Radiodifusión sonora en Frecuencia Modulada, para la ciudad de Puerto Varas, que le fuera otorgada por Decreto Supremo Nº 207, de 14 de Diciembre de 1979 y modificado por el Decreto supremo Nº 218, de 14 de Octubre de 1981, ambos del Ministerio de Transportes y Telecomunicaciones.
+2.- El nuevo concesionario gozará de los mismos derechos y estará afecto a las mismas obligaciones que el concesionario primitivo.
+3.- Será obligación del nuevo concesionario el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que le sean aplicables, atendida la calidad de concesionario que adquirirá.
