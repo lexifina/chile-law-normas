@@ -1,0 +1,1 @@
+ARTICULO 2 : El área de aplicación del Plan corresponde al área urbana comprendida en la línea poligonal cerrada que une los puntos 1 al 21, correlativos, ambos incluidos y que constituye el límite urbano, graficado en el Plano, cuyos puntos y tramos se describen en el artículo 6 de la presente Ordenanza Local.
