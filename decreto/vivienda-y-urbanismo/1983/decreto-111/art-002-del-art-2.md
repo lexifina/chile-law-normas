@@ -1,0 +1,1 @@
+ARTICULO 2º.- El área territorial reglamentada por la presente Ordenanza está definida por la poligonal A, B, C, D, E, F, G, H, I, J, K, L, M y A, que se encuentra graficada en el Plano PR-12 y cuyos puntos y tramos se describen en el artículo 6º de esta Ordenanza.
