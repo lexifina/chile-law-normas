@@ -1,2 +1,0 @@
-Artículo 30°.- En caso de que la suma depositada conforme al artículo anterior, no fuere utilizada para los fines solicitados, en el plazo de dos años a contar de la fecha del depósito, será devuelta al Servicio de Bienestar directamente por la Institución depositaria.
-El Servicio de Bienestar restituirá al afiliado las sumas amortizadas, quedando a beneficio del Servicio los reajustes e intereses correspondientes.

@@ -1,1 +1,0 @@
-Artículo 38°.- Los afiliados en servicio activo que se acojan a jubilación mantendrán su calidad de tales, a menos que por escrito manifiesten su voluntad en contrario, dentro de los treinta días siguientes a la fecha en que dejaron de pertenecer al Servicio de Impuestos Internos.

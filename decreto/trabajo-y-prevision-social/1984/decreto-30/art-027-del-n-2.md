@@ -1,4 +1,0 @@
-Artículo 27°.- El reintegro de los Préstamos señalados en el artículo 25°, deberá hacerse en cuotas mensuales iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
-La tasa de interés y la reajustabilidad de estos préstamos serán fijadas semestralmente por la Comisión Administrativa del Servicio de Bienestar. En todo caso, los intereses y la reajustabilidad que se fijen deberán ajustarse a las disposiciones de la Ley N° 18.010.
-Para solicitar un nuevo Préstamo de aquellos señalados por las letras c), d) e i) del artículo 25°, será necesario haber servido como mínimo el 75% de la deuda por el mismo concepto.
-Toda solicitud de los Préstamos establecidos en el artículo 25°, deberán ser avaladas por dos codeudores solidarios que tengan más de seis meses de afiliados al Servicio de Bienestar, y una remuneración líquida a lo menos tres veces la mensualidad que deba servir al préstamos solicitado por el afiliado.
