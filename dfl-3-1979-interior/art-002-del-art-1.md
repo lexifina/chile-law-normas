@@ -1,4 +1,4 @@
-Artículo 2°.- Para los efectos del presente párrafo se entenderá:
+Artículo 2°- Para los efectos del presente párrafo se entenderá:
 a) Por "Vehículo" cualquier medio de transporte de carga o personas.
 b) Por "Conductor" la persona a cargo de un vehículo.
 c) Por "Manifiesto de Carga", el documento que contiene la relación completa de los bultos de cualquier clase a bordo del vehículo con exclusión de los efectos postales y de los efectos de las tripulaciones y pasajeros. Este documento deberá ser suscrito por el conductor.

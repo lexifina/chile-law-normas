@@ -1,1 +1,1 @@
-Artículo 22°.- Cuando en una determinada destinación se declaren mercancías de distinta naturaleza cuyos fletes y seguros hayan sido facturados en forma global se procederá a distribuirlos proporcionalmente de acuerdo al valor de las mercancías.
+Artículo 22°- Cuando en una determinada destinación se declaren mercancías de distinta naturaleza cuyos fletes y seguros hayan sido facturados en forma global, se procederá a distribuirlos proporcionalmente de acuerdo al valor de las mercancías.
