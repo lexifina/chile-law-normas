@@ -1,0 +1,3 @@
+MODIFICA LA LEY QUE FIJO EL PRESUPUESTO DE ENTRADAS Y GASTOS ORDINARIOS DE LA ADMINISTRACION PUBLICA DE CHILE EN LA FORMA QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
