@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Los aportes fiscales y el crédito fiscal Universitario que corresponderán a la Universidad de La Serena, se determinarán en conformidad a los establecido en los artículos 1°, 4° y 5° transitorios del D.F.L. N° 4, de 1981.
