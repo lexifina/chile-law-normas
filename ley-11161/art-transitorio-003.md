@@ -1,0 +1,1 @@
+Artículo 3.o El Consejo General que se elija en conformidad al artículo 1.o transitorio organizará y presidirá las elecciones de los Consejos Regionales, dentro de los 30 días siguientes a su constitución. Para tal efecto, podrá designar delegadas a algunas de sus miembros.
