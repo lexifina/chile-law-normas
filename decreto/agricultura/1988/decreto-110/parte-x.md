@@ -1,0 +1,2 @@
+1.- Declárase Oficial la II Feria Internacional de Maquinarias y Equipos Forestales EXPOCORMA, organizada por la Corporación Chilena de la Madera A.C., que se realizará en la ciudad de Concepción, en el recinto ubicado en calle Los Cartelos con Avenida Pedro Aguirre Cerda, entre los días 23 y 28 de Noviembre de 1989, ambas fechas inclusive.
+2.- La Feria a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley No. 11.534.
