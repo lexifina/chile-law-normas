@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 106 EXENTO, DE 1996
+Núm. 136 exento.- Santiago, 4 de julio de 1996.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en Memorándum Técnico (R. Pesq.) N° 29, de fecha 2 de julio de 1996; lo dispuesto en el artículo 32 N° 8, de la Constitución Política de la República; lo dispuesto en el D.F.L. N°5, de 1983; la Ley N°18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. N° 654, de 1994, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; la comunicación previa de la Subsecretaría de Pesca al Consejo Zonal de Pesca de la X y XI Regiones.
+D e c r e t o:
