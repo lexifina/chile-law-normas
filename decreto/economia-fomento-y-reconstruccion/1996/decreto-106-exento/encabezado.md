@@ -1,0 +1,6 @@
+ESTABLECE VEDA BIOLOGICA DE RECLUTAMIENTO PARA LA ESPECIE MERLUZA DEL SUR EN EL AREA Y PERIODO QUE INDICA Núm. 106 exento.- Santiago, 10 de junio de 1996.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en Memorándum Técnico (R. Pesq.) N° 9, de fecha 16 de abril de 1996; lo dispuesto en el artículo 32 N° 8, de la Constitución Política de la República; lo dispuesto en el D.F.L. N° 5, de 1983; la Ley N° 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. N° 654, de 1994, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; la comunicación previa de la Subsecretaría de Pesca al Consejo Zonal de Pesca de las X y XI Regiones.
+Considerando:
+Que es necesario establecer una veda biológica de reclutamiento para la especie Merluza del sur en el área de aguas interiores de la X Región con el objeto de proteger la fracción juvenil del stock.
+Que el artículo 3° letra a) del D.S. N° 430, de 1991, establece la facultad y el procedimiento para decretar vedas biológicas por especie para un área determinada.
+Que se ha comunicado previamente esta medida de conservación al Consejo Zonal de Pesca de las X y XI Regiones.
+Decreto:
