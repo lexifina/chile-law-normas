@@ -1,0 +1,3 @@
+HACIENDA EEL BAJO Y ESPEJO
+Santiago, Julio 31 de 1824.
+La grande estension de las propiedades rurales perjudica a la agricultura y prosperidad del pais, mucho mas si están a la inmediacion de populosas ciudades, y pertenecen a corporaciones o manos impedidas para trabajarlas. En Chile no se andan dos leguas sin palpar esta verdad, y sin ver hermosas campiñas yermas, porque la única mano que las posée, no alcanza a cultivarlas. Deseando el Gobierno remover los obstáculos que impiden la prosperidad nacional, y formar la Hacienda pública, y usando de las facultades extraordinarias que inviste ha acordado y decreta:
