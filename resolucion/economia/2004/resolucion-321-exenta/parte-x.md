@@ -1,0 +1,2 @@
+1.- Prorrógase por 30 días el plazo otorgado en el número 4.- de la resolución Nº 3.544 de 2003, de esta Subsecretaría, que autorizó a Pesquera del Norte S.A., RUT Nº 87.913.200-2, con domicilio en Las Condes, calle Reyes Lavalle Nº 3340, oficina 1103, Región Metropolitana, para sustituir la nave "Valdivia IV", por una nave en construcción, individualizada en la citada resolución.
+2.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
