@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE VIÑA DEL MAR
+Viña del Mar, 8 de marzo de 2002.- Esta alcaldía decretó hoy lo que sigue:
+Núm. 2.506.- Vistos: Estos antecedentes; los decretos alcaldicios Nº 776/2001, 6058/2001 y Nº 4919/2001; el oficio ordinario Nº 0198/2002 Seremi Minvu V Región, la resolución Nº019/2002 de la Corema, Región de Valparaíso, el Acuerdo del Concejo Municipal Nº 4978 adoptado en sesión ordinaria de fecha de 5 de junio de 2001, el memorándum Nº89/2002, de la señora Asesor Urbanista (S); el Ingreso Secretaría Municipal Nº 53/2002; la providencia del señor Secretario Municipal (S), de fecha 6 de marzo de 2002; el ingreso secretaría abogado Nº 560/2002; lo dispuesto en la ley y Ordenanza General de Urbanismo y Construcciones, las facultades establecidas en los Art. 56 y 63 de la ley Nº18.695,
+D e c r e t o:

@@ -1,0 +1,1 @@
+Artículo 1º.- La presente ordenanza contiene normas referentes a zonificación, uso de suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad que rigen dentro del área territorial del presente Plan Seccional graficado en el plano A2, con el cual conforma un solo cuerpo legal.
