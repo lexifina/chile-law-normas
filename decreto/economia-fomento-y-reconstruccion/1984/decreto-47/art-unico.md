@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el inciso primero del artículo 1º del decreto supremo N° 176, de 1983 , en el sentido de sustituir la frase "el 1º de Noviembre de cada año y el 31 de Enero del año siguiente" por la que a continuación se indica: "el 1º de Noviembre y el 31 de Diciembre de cada año".
