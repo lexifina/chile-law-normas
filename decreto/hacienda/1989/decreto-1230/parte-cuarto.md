@@ -1,0 +1,1 @@
+Artículo cuarto.- La operación relativa al paso de personas que autoriza el artículo anterior respecto de los puntos habilitados que se indican, comprende, además, las destinaciones y operaciones aduaneras que pueden cursar los turistas y arrieros.
