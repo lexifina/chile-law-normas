@@ -1,0 +1,1 @@
+Artículo 2°- Los plazos de prescripción para cobrar premios establecidos en el artículo 9° del decreto con fuerza de ley N° 120, de 1960, que se encontraren pendientes al 1° de Enero de 1979, se entenderán extinguidos al cumplirse los 180 días contados desde el respectivo sorteo.
