@@ -5,6 +5,7 @@ ULTIMOS DIGITOS PLACA PATENTE UNICA
 Lunes Martes Miércoles Jueves Viernes
 5-6 7-8 9-0 1-2 3-4
 La prohibición señalada regirá de lunes a viernes, entre las 07:30 y las 21:00 horas en el caso de los taxis básicos y a contar de las 10:00 y hasta las 17:00 en el caso de los taxis colectivos.
+Exceptúanse de esta prohibición los vehículos que utilicen gas natural comprimido (GNC), o gas licuado de petróleo (GLP), como combustible, siempre que cumplan con el D.S. Nº55/98 del Ministerio de Transportes y Telecomunicaciones y que hayan aprobado su revisión técnica para el uso de cualquiera de dichos combustibles.
 b) Buses licitados, buses no licitados y buses rurales.
 ULTIMOS DIGITOS PLACA PATENTE UNICA
 Período Lunes Martes Miércoles Jueves Viernes
