@@ -1,0 +1,2 @@
+Artículo único: Modifícase el D.S. Nº62 (V. y U.), de 1984, en el sentido de agregar a la letra b) del inciso tercero de su artículo 10, la siguiente oración final:
+"También se podrá inscribir acreditando ser titular de una cuenta de ahorro mantenida en alguna Cooperativa de Ahorro y Crédito sometida a la fiscalización de la Superintendencia de Bancos e Instituciones Financieras, siempre que la respectiva Cooperativa suscriba previamente un convenio con el Ministerio de Vivienda y Urbanismo para estos efectos."
