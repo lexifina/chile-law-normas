@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno.- Sergio Figueroa Gutiérrez, General de Brigada Aérea (A), Ministro de Obras Públicas y Transportes.- Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Juan Cuevas A., Jefe Administrativo.
