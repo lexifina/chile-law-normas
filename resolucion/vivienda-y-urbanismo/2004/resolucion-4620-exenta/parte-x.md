@@ -1,0 +1,7 @@
+1º.- Déjanse sin efecto las 968 solicitudes de postulación para el segundo llamado 2004 del Sistema de Subsidio Habitacional, conforme a los Títulos I, II y III, efectuados por el número 1º de la resolución exenta Nº 3.347, de este Ministerio, de 2004, presentadas por las personas individualizadas en las nóminas que se acompañan (páginas 1 a 18), las cuales se entenderán formar parte integrante de la presente resolución, por las causales que en cada caso se expresan en dichas nóminas, entre las que se incluyen 13 renuncias voluntarias presentadas después de postular y antes de efectuarse el proceso de selección respectivo:
+TITULO SOLICITUDES DEJADAS SIN EFECTO
+I 906
+II 60
+III 2
+2º.- Déjanse sin efecto las 333 solicitudes de postulación para el llamado nacional extraordinario Título I, alternativa de postulación colectiva con proyectos, efectuado por el número 2º de la resolución exenta N° 3.347, de este Ministerio, de 2004, presentadas por las personas individualizadas en las nóminas que se acompañan (páginas 1 a 6), las cuales se entenderán formar parte integrante de la presente resolución, por las causales que en cada caso se expresan en dichas nóminas, entre las que se incluyen 3 renuncias voluntarias presentadas después de postular y antes de efectuarse el proceso de selección respectivo:
+3º.- Publíquense las nóminas completas a que se refiere la presente resolución, en un periódico de circulación nacional y exhíbanse dichas nóminas en las oficinas de los Serviu.
