@@ -1,0 +1,1 @@
+Artículo 1º: Las solicitudes de subvención para el año 2004 deberán ser presentadas en la Secretaría Comunal de Planificación antes del 31 de diciembre de 2003, para su estudio y evaluación, y para su aprobación hasta el 31 de enero de 2004.
