@@ -1,0 +1,3 @@
+1.- Elimínense de la nómina del artículo 1° del Decreto Supremo No. 500, de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes, los cruces públicos ferroviarios a nivel situados en los kms.
+58.650 del ramal Concepción - Curanilahue, al poniente de Estación Carampangue, y 21.803 del ramal Santa Fe a Los Angeles y Santa Bárbara, entre estaciones Los Angeles y Cuñibal.
+2.- Incorpórense los cruces indicados en el número precedente a la nómina del artículo 2° del Decreto Supremo No. 500, de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes.
