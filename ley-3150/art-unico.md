@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza a la Municipalidad de Providencia para hacer obligatoria la pavimentacion de la Avenida de ese mismo nombre en el espacio comprendido entre las Avenidas Condell i Pedro de Valdivia, en conformidad a las disposiciones de la lei número 1,463 , de 11 de Junio de 1901.
