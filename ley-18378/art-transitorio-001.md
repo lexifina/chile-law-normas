@@ -1,0 +1,1 @@
+Artículo 1°.- Las contravenciones a lo dispuesto en los artículos 55 y 56 de la ley N° 15.020 que se hubieren cometido con anterioridad a la entrada en vigor de la presente ley, serán sancionadas conforme a las normas legales que regían al tiempo de su perpetración.
