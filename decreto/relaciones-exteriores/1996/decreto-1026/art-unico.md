@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación Científica y Técnica, suscrito entre los Gobiernos de las Repúblicas de Chile y de Corea el 21 de noviembre de 1994; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
