@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Hogar de Niños San Ambrosio", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 20 de junio de 1985 y 10 de abril y 15 de septiembre de 1986, otorgadas ante les Notarios Públicos de Santiago, don Alejandro Jara Lazcano, suplente de don Eduardo Avello Arellano, la primera, y ante este último, las restantes.
+3.- La corporación cuya personadad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
