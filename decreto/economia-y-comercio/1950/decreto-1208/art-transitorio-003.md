@@ -1,0 +1,1 @@
+Artículo 3.° Las adquisiciones, estudios, obras y, en general, todos los derechos, acciones y obligaciones emanados de los actos y contratos celebrados o ejecutados por la Corporación de Fomento de la Producción, en el desarrollo de sus actividades petroleras, serán transferidos a la empresa.
