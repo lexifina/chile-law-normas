@@ -1,0 +1,4 @@
+LEY NUM 19.912
+ADECUA LA LEGISLACION QUE INDICA CONFORME A LOS ACUERDOS DE LA ORGANIZACION MUNDIAL DEL COMERCIO OMC SUSCRITOS POR CHILE
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
