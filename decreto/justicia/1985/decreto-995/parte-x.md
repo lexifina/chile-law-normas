@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Médica de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 06 de Julio de 1984 y 18 de Julio de 1985, otorgadas ante el Notario Público de Osorno, don Gonzalo Alejandro Martin Iglesias.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
