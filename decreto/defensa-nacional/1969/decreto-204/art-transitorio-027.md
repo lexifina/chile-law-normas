@@ -1,0 +1,1 @@
+Artículo 27º.- La Dirección General del Personal será el Organismo encargado de reestructurar al personal de Gente de Mar en los nuevos Escalafones determinados en los artículos 21º y 23º del presente Reglamento.

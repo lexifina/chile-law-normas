@@ -1,0 +1,1 @@
+Artículo 39º.- A los Oficiales que invistiendo los grados de Coronel o Comandante de Grupo se hayan desempeñado como Jefe de la Agrupación del Comando del Material o como Jefe del Servicio Aerofotogramétrico, les servirá este tiempo como requisito de mando para el ascenso al grado superior, en los grados de Coronel y Comandante de Grupo, respectivamente.
