@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en amplitud modulada para la ciudad de Temuco, señal distintiva CD-160, individualizada en el acto administrativo señalado en la letra e) de los Vistos, cuyo titular es doña Isidora Hoecker Nordenflycht.
