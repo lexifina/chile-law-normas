@@ -1,0 +1,1 @@
+Artículo 15º: Sin perjuicio de las prohibiciones establecidas en el artículo precedente, en las áreas de control de estacionamiento deberán respetarse estrictamente todas y cada una de las prohibiciones de detención y/o estacionamiento contempladas en la ley Nº 18.290 de Tránsito, como asimismo, las contenidas en el Capítulo V de esta ordenanza.

@@ -1,0 +1,2 @@
+Artículo 11º: El conductor deberá retirar su vehículo del lugar en que lo tenga aparcado, o bien, colocar más fichas antes que el parquímetro señale infracción, por haber transcurrido el tiempo cubierto por el número de fichas introducidas.
+En caso que el conductor estacione el vehículo en un área controlada por un guardia, este último será el encargado de efectuar el cobro por el tiempo efectivamente ocupado.

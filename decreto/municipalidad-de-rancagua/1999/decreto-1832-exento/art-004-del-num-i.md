@@ -1,0 +1,1 @@
+Artículo 4º: Las relaciones con el concesionario del servicio de las áreas de control de estacionamiento se regirán por las estipulaciones pactadas en las respectivas Escrituras Públicas que rijan los contratos de concesiones.

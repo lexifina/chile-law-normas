@@ -1,0 +1,3 @@
+Artículo 7º: Todo conductor que deseara estacionar su vehículo en la zona de parquímetros deberá estar provisto de fichas para el funcionamiento del mecanismo de estos aparatos, o en su defecto, podrá adquirirlas en cantidad suficiente en los lugares especialmente habilitados, o directamente al personal de ficheros de que disponga el concesionario.
+Previa aprobación alcaldicia, el concesionario podrá establecer los lugares y/o locales donde los usuarios podrán adquirir estas fichas.
+En caso de las áreas de control de estacionamiento por máquina tiqueadora y/o tarjetas, el conductor deberá cancelar el tiempo al guardia destinado por el concesionario de acuerdo a las condiciones en los contratos respectivos.
