@@ -1,0 +1,1 @@
+Artículo 3º.- Mientras en la Planta de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado no se contemple el cargo de Jefe del Servicio de Bienestar, las menciones que hace el presente Reglamento a él, deben entenderse referidas a quien se encomiende tal función.

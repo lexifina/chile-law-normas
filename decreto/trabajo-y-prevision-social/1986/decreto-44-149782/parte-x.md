@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado aprobado por DS Nº 445, de 02 de septiembre de 1975, del Ministerio del Trabajo y Previsión Social.
