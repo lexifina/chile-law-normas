@@ -1,0 +1,3 @@
+1.- Modifícase la resolución Nº 2.758 de 2004, de esta Subsecretaría, que fijó la nómina de especies hidrobiológicas vivas de importación autorizada, en el sentido de incorporar el siguiente inciso final en la letra a) del número II. de su numeral 2.-:
+"Asimismo las especies abalón rojo y abalón japonés podrán ser importadas para su cultivo en circuitos abiertos y semicerrados, sujetas a las limitaciones que establezca el respectivo reglamento, en la zona de aguas marítimas comprendida entre las latitudes 26°03'30" y 30°20'00", correspondientes respectivamente al límite norte de la III Región y límite sur de la bahía de Tongoy, en la IV Región".
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y al Servicio Nacional de Aduanas.
