@@ -1,0 +1,1 @@
+Y POR TANTO, en uso de la facultad que me confieren los artículos 32 N° 17 e inciso segundo del número 1) del artículo 50 de la Constitución Política de la República, dispongo y mando que esta Enmienda se cumpla en todas sus partes y que se publique copia autorizada de su texto en el Diario Oficial.
