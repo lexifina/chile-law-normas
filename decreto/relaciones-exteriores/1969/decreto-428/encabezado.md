@@ -1,0 +1,12 @@
+DECRETO N° 428, DE 30 DE JULIO DE 1969
+Dispone la aplicación y cumplimiento del Acuerdo de Integración Subregional entre los Gobiernos de Bolivia, Colombia, Chile, Ecuador y Perú, suscrito en la ciudad de Colombia el 26 de mayo de 1969
+(Publicado en el "Diario Oficial" N° 27.431, de 27 de agosto de 1969)
+Núm. 428.- Santiago, 30 de julio de 1969.- Considerando:
+Que por decreto 269, de mayo de 1961, del Ministerio de Relaciones Exteriores, se promulgó como Ley de la República el Tratado de Montevideo que instituyó la Asociación Latinoamericana de Libre Comercio;
+Que la estructura jurídica, sustantiva y adjetiva de la Asociación comprende el Tratado de Montevideo, los protocolos, las Actas que registran el resultado de las negociaciones que se realizan en cumplimiento del programa de liberación y las Resoluciones dictadas por la Conferencia o el Comité Ejecutivo Permanente en el ejercicio de sus respectivas competencias;
+Que la Conferencia de las Partes Contratantes, por resolución 202, de su Sexto Período de Sesiones Extraordinarias, y por Resolución 222, de su Séptimo Período de Sesiones Ordinarias, aprobó los principios y las normas a las que deben someterse los acuerdos subregionales de integración;
+Que la Conferencia de las Partes Contratantes, por Resolución 203, de su Sexto Período de Sesiones Extraordinarias, aprobó las bases de un Acuerdo Subregional presentadas por Colombia, Chile, Ecuador, Perú y Venezuela;
+Que la Conferencia en las tres Resoluciones citadas delegó en el Comité Ejecutivo Permanente la facultad de aprobar los acuerdos subregionales y declarar su compatibilidad con la estructura jurídica de la Asociación;
+Que el Comité Ejecutivo Permanente, por Resolución 179, de 9 de julio de 1969, declaró que el acuerdo de Integración Subregional suscrito en Bogotá el 26 de mayo de 1969, por los Plenipotenciarios de Bolivia, Colombia, Chile, Ecuador y Perú, es compatible con el Tratado de Montevideo y se ajusta a los principios generales enunciados en la Resolución 202 (CM-II/VI-E), a las bases aprobadas por la Resolución 203 (CM-II/VI-E) y las normas consagradas en la Resolución 202 (VII), por lo que le impartió su aprobación;
+Vistos: las facultades que me confieren el Tratado de Montevideo, por Resolución 202 (CM-II/VI-E), 203 (CM-II/VI E) y 222 (VII) de la Conferencia de las Partes Contratantes: la Resolución 179, del Comité Ejecutivo Permanente,
+D E C R E T O:
