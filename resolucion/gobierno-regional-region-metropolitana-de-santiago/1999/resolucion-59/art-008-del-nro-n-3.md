@@ -1,0 +1,1 @@
+Artículo 8.- Los antejardines mínimos no establecidos en los planos de loteo y/o seccionales, ni en las disposiciones que se fijan sobre esta materia para las diferentes áreas de edificación serán de 5 mts. para los predios que enfrentan calles, y de 3 mts. para los predios que enfrentan pasajes y/o áreas verdes sin una vía pública de por medio.
