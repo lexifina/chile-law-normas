@@ -1,6 +1,0 @@
-MODIFICA NOMINACION DE LOS MIEMBROS TITULARES Y SUPLENTES DEL CONSEJO ZONAL DE PESCA DE LA XII REGION Y ANTARTICA CHILENA
-Núm. 765.- Santiago, 15 de Diciembre de 1995.- Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República; la Ley N° 18.892 y sus modificaciones, cuyo texto refundido se halla contenido en el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. N° 453 y N° 683, ambos de 1992, del Ministerio de Economía, Fomento y Reconstrucción; la Carta de la Asociación de Productores de Salmón y Trucha de Magallanes y Antártica Chilena (A.G.) de fecha 31 de agosto de 1995.
-Considerando:
-Que, en virtud de lo previsto en el artículo 152 de la Ley General de Pesca y Acuicultura, los Consejos Zonales de Pesca estarán integrados por los titulares de los cargos que se mencionan y por los representantes de las organizaciones y entidades que se señalan, correspondiendo al Presidente de la República oficializar la nominación definitiva de estos últimos, tanto en calidad de titulares como suplentes.
-Que, el artículo N° 8 del Reglamento para la elección de Consejeros de los Consejos Zonales de Pesca, establece la facultad y el procedimiento para proveer los cargos vacantes, tanto titulares como suplentes.
-Decreto:
