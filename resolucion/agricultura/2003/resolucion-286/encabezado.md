@@ -1,0 +1,5 @@
+APRUEBA "REGLAMENTO GENERAL DE CREDITOS DE INDAP"
+Núm. 286.- Santiago, 23 de julio de 2003.- Vistos: El Reglamento General de Créditos de INDAP, texto aprobado por resolución Nº 181, de 21 de noviembre de 1990, tomado razón por la Contraloría General de la República el día 7 de marzo de 1991; la resolución exenta Nº 1.209, de 28 de diciembre de 1993, que modifica el Reglamento General de Créditos; la resolución exenta Nº 075, de 7 de febrero de 2003, que aprueba nueva organización administrativa del Instituto de Desarrollo Agropecuario; la resolución Nº 520/96 de la Contraloría General de la República y sus modificaciones; la ley Nº 18.010 que establece normas para las operaciones de crédito y otras obligaciones y las facultades que me confiere la ley Nº 18.910, Orgánica del Instituto de Desarrollo Agropecuario, modificada por la ley Nº 19.213.
+Considerando: Que se hace necesario modernizar los servicios de crédito de INDAP,
+Resuelvo:
+Aprobar el documento denominado "Reglamento General de Créditos de INDAP", cuyo texto es el siguiente:
