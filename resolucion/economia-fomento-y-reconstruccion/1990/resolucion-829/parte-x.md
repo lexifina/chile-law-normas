@@ -1,6 +1,0 @@
-Por resolución No. 829, de 04 de Julio de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Armando Dagoberto Hormazábal Marre, R.U.T. No. 5.113.118-5, domiciliado en Puerto Montt, San Martín No. 167, Depto. No. 402, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Río Quenuir, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 60.516 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2264 y Ia Carta del Instituto Hidrográfico de la Armada No. 702:
-Vértice: A Latitud: 41° 33'36,00" S Longitud: 73° 40'16,00" W
-Vértice: B Latitud: 41° 33'36,00" S Longitud: 73° 40'12,00" W
-Vértice: C Latitud: 41° 33'52,00" S Longitud: 73° 40'16,00" W
-Vértice: D Latitud: 41° 33'52,00" S Longitud: 73° 40'12,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autorida des, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
