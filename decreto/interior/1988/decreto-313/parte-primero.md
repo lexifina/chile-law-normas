@@ -1,6 +1,5 @@
 Artículo primero.- Autorízase la circulación en días Sábados en la tarde, Domingos y festivos, de los vehículos asignados a las Direcciones Regionales del Servicio Electoral y que se individualizan a continuación:
 A) DIRECCION REGIONAL I, II y III REGIONES:
-B)
 Vehículo : Camioneta LUV doble cabina,
 Marca : Chevrolet
 Modelo : LUV KB26LW
@@ -21,7 +20,6 @@ Chassis : KB26LWZ0786
 I.R.C. de Recoleta : HX.2045-9
 Rol D.A.E. : HX.2045-9
 C) DIRECCION REGIONAL VI y VII REGIONES:
-D)
 Vehículo : Camioneta LUV doble cabina
 Marca : Chevrolet
 Modelo : LUV KB26LW
