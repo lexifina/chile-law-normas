@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese en el "Diario Oficial". Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Boletín Oficial de Carabineros de Chile.- C. IBAÑEZ C.- Abdón Parra U.- Guillermo del Pedregal. - Humberto Martones.
