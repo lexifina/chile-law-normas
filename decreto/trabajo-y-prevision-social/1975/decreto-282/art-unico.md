@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 17º transitorio del D.S. Nº 101, de 1968, del Ministerio del Trabajo y Previsión Social, introducido por el D.S. Nº 26, de 1974, de esta misma Secretaría de Estado, en cuanto se sustituye la expresión "el año 1974" por "los años 1974 a 1975".
