@@ -1,0 +1,3 @@
+RECONOCE SERVICIOS PRESTADOS COMO PROFESORES EN ESTABLECIMIENTOS EDUCACIONALES QUE INDICA A PERSONAL QUESEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
