@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la "FUNDACION DE BENEFICENCIA AYUDA Y ESPERANZA" con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir dicha fundación en los términos en que dan testimonio las escrituras públicas de fechas tres de junio y diecinueve de octubre de mil novecientos sesenta y seis, otorgadas ante el Notario de Santiago don Arturo Carvajal Escobar.
