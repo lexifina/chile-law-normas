@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- José Arévalo Medina, Secretario Ejecutivo Consejo Regional Metropolitano.- Alex Figueroa Muñoz, Intendente y Presidente Consejo Regional Metropolitano.
