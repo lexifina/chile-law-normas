@@ -1,0 +1,2 @@
+Artículo 8º.-El personal en actual servicio y que tuvo derecho a comprobar un mínimo de 10 o 15 años de servicios efectivos en las Fuerzas Armadas para gozar de pensión de retiro afecto al régimen de la Caja de Previsión de la Defensa Nacional, en virtud de lo dispuesto en los decretos con fuerza de ley 3 y 8, de Guerra, de 1966, continuará gozando de este derecho.
+Para los efectos del presente artículo será considerado como personal en actual servicio a los alumnos del 2º curso Militar de la Escuela Militar y último año de las Escuelas Naval y de Aviación.
