@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el artículo único del decreto supremo Nº 1.445, de 30 de Noviembre de 1984, de Interior, en el sentido de dejar establecido que el nombre correcto de la beneficiaria es Irene Gabriela Perón Rival.
