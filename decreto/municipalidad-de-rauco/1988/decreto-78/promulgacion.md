@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, transcríbase al Sr. Intendente Regional y en su oportunidad, archívese.- Sergio del Campo Lira, Alcalde.- Ana M. Gutiérrez Marchant, Secretario Municipal.
