@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar de las 21:00 horas, del día 5 de junio de 1999, la resolución exenta Nº387, de fecha 4 de junio del presente año, de esta Secretaría Regional Ministerial, en cuanto a la aplicación de restricción vehicular adicional en la Región Metropolitana.
