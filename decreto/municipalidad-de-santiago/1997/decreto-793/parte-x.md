@@ -1,0 +1,2 @@
+1.- Derógase el inciso final del artículo 19º, de la ordenanza Nº 73, de fecha 23 de diciembre de 1997, Sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales, que establecía:
+- ''Derechos de reposición de pavimentos y ornamentación, paseos peatonales o semipeatonales de la comuna de Santiago, desde el 50% del costo de la obra será financiado por los propietarios, de acuerdo a los metros cuadrados de la mitad del eje de la calle o paseo que equivaldría a metros lineales frente a sus locales o entradas de galerías, pasajes y accesos a edificios''.
