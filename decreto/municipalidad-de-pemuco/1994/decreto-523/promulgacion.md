@@ -1,0 +1,1 @@
+Anótese, comuníquese, envíese copia a todas las unidades municipales, publíquese en el Diario Oficial y archívese.- Isabel Troncoso Rozas, Alcaldesa.- Fernando Herrera Sepúlveda, Secretario Municipal.
