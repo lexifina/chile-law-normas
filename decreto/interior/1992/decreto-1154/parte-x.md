@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la pensión otorgada por gracia, mediante decreto supremo No.913 de fecha 30 de Julio de 1992, de Interior, en el sentido de dejar establecido que su verdadero nombre es Iván Ojier Contreras Puente y no como erróneamente se consignó en el citado documento.
