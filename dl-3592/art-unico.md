@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto ley 3236, 12 Febrero de 1980, que reconoce tiempo servido por Don Raúl Montenegro Gamboa, en el sentido que el período a reconocer, para todos los efectos legales y en especial para su jubilación es el comprendido entre el 1º de Agosto de 1959 al 31 de Octubre de 1960.
