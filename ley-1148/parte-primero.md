@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autorízase al Presidente de la República para invertir hasta la cantidad de cuarenta i cinco mil cuatrocientos cuarenta i siete pesos cuarenta i cinco centavos en el pago de los servicios que se adeudan desde el año de 1896, para la construccion del fuerte "Vergara" en la Punta Sirena de la bahía de Valparaiso.
