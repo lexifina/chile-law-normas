@@ -1,0 +1,1 @@
+Artículo 8º: Los trabajos de mantención y reposición de áreas verdes y mantención de especies vegetales que no respondan a los vecinos y cuyo servicio soliciten a la Municipalidad, pagarán por concepto de derecho Municipal 0,05 de una Unidad Tributaria Mensual, por cada hora - hombre de trabajo que ellos demanden.
