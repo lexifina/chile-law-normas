@@ -1,0 +1,1 @@
+Artículo 9º: Los estacionamientos reservados deberán estar debidamente señalizados y en esta señalización además deberán individualizarse el o los vehículos que podrán servir de éstos y los días y horas en que regirá la reserva.
