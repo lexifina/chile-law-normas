@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIONES QUE INDICA
+Santiago, 27 de noviembre de 1996.- Hoy se ha resuelto lo que sigue:
+Núm. 5.534 exenta.- Vistos: Lo dispuesto en los artículos 1° y 7° de la Ley Orgánica del Servicio de Impuestos Internos; en el artículo 6°, letra A, N° 1 del Código Tributario y en los artículos pertinentes de la Ley de la Renta, textos legales contenidos en el artículo 1° del D.F.L. N° 7 del Ministerio de Hacienda, de 1980; artículo 1° del D.L. 830, de 1974 y artículo 1° del D.L. 824, de 1974, respectivamente.
+Considerando:
+1.- Que, mediante las Resoluciones N°s. Exs. 4085, publicada en el D.O. del 28-12-90, modificada por la Resolución N° Ex. 260, D.O. 28.01.94; 064, D.O. del 18.01.93; 6835, D.O. del 06.01.94; 6836, D.O. del 06.01.94, modificada por la Resolución N° Ex 4571, D.O. del 31.10.94; 1139, D.O. del 14.03.94; 4497, D.O. del 24.10.94; 4847, D.O. del 17.10.95, modificada por la Resolución N° Ex. 5266, D.O. del 08.11.95; 5111, D.O.
+31.10.95; 4846, D.O. del 17.10.95 y 4845, D.O. del 17.10.95, modificada por la Resolución N° Ex. 6138, D.O. del 29.12.95, se ha establecido la obligación que tienen los contribuyentes de presentar al Servicio las declaraciones juradas sobre las materias que en ellas se indica, en la forma que se señala.
+2.- Que, en procura de un mejor ordenamiento en la entrega de esta información por parte de los contribuyentes y de una mayor eficiencia en su manejo por parte del Servicio, se ha estimado necesario redefinir, a través de Circular que se emitirá al efecto, la forma y los medios en que ella deberá ser proporcionada, por lo que es preciso modificar las actuales resoluciones.
+R e s u e l v o:
