@@ -1,0 +1,3 @@
+Artículo 93.- Los requerimientos de pago de la garantía del Estado señalados en el artículo anterior, se harán a la Tesorería General de la República a través de la Superintendencia.
+La Superintendencia podrá exigir a las Administradoras y a las Compañías de Seguros toda la información necesaria para justificar el hecho de que la garantía estatal se devengará por agotamiento de las respectivas cuentas de capitalización individual o se haya efectivamente devengado, según corresponda.
+Una vez aprobado el requerimiento de la Administradora o de la Compañía de Seguros, en su caso, la Superintendencia procederá a remitir los antecedentes a la Tesorería General de la República.

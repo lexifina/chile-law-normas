@@ -1,0 +1,4 @@
+Artículo 44.- Para el solo efecto de que la Administradora pueda determinar el grupo a que pertenece el afiliado se entenderá por ingreso mensual:
+a. El promedio mensual de las remuneraciones imponibles percibidas en los tres meses anteriores a la fecha de la solicitud de pensión de invalidez, para los trabajadores dependientes que se encuentren prestando servicios, y
+b. El promedio mensual de las rentas declaradas cuyas cotizaciones se encuentran registradas en la cuenta de capitalización individual en los últimos seis meses anteriores a la fecha de la solicitud de pensión de invalidez, para los trabajadores independientes.
+Los afiliados carentes de recursos acreditarán esa calidad mediante el último comprobante de pago del subsidio de cesantía si se encontraren acogidos a éste, o con un informe social de la Municipalidad correspodiente a su domicilio, o de la Administradora, en caso de no encontrarse acogido a subsidio de cesantía.

@@ -1,0 +1,2 @@
+Artículo 79.- Para optar por una de las modalidades señaladas en las letras a) o b) del artículo 61 de la Ley, deberá existir acuerdo de la totalidad de los beneficiarios.
+Para estos efectos, la Administradora deberá exigir una declaración jurada simple firmada por los beneficiarios, o sus representantes legales, en la que se establezca la modalidad de pensión acordada y en la que simultáneamente se declare que se desconoce la existencia de otros beneficiarios.

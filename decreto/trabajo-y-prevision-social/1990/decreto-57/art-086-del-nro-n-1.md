@@ -1,0 +1,1 @@
+Artículo 86.- Los afiliados al sistema cuya invalidez se hubiere producido antes de la fecha de afiliación, tendrán derecho a percibir pensiones de invalidez parciales o totales definitivas conforme a las disposiciones establecidas en este párrafo.

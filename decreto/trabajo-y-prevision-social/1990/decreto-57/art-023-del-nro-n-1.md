@@ -1,0 +1,1 @@
+Artículo 23.- Para la reevaluación del grado de invalidez que deben realizar las Comisiones conforme lo señalan los incisos tercero, quinto y sexto del artículo 4° de la Ley, se aplicará el procedimiento señalado en el artículo anterior.

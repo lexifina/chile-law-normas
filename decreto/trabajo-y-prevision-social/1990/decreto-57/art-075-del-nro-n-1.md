@@ -1,0 +1,1 @@
+Artículo 75.- Las pensiones de invalidez que establece la Ley serán incompatibles con los subsidios por incapacidad laboral que el afiliado pudiese generar por las mismas causas que produjeron la invalidez.
