@@ -1,0 +1,8 @@
+DEROGA PARCIALMENTE RESOLUCION N° 18, DE 1981, Y SUS MODIFICACIONES Y DELEGA ATRIBUCIONES DEL SUBSECRETARIO EN AUTORIDAD REGIONAL QUE SEÑALA
+Núm. 53.- Santiago, 18 de junio de 1996.- Vistos: Estos antecedentes; lo solicitado por el Secretario Regional Ministerial de Bienes Nacionales de la VI Región del Libertador General Bernardo O'Higgins, mediante Oficio N° 468 de 7 de junio de 1996; lo informado por la División Jurídica mediante Oficio N° 122, de 17 de junio de 1996 y lo dispuesto en Providencia Int. N° 532, de 19 de junio de 1996, de la Jefe de Gabinete del señor Subsecretario de Bienes Nacionales.
+Considerando: Que, la Intendencia Regional de la VI Región, mediante Resolución N° 41, de 11 de abril de 1996, aprobó la realización, a través de la Secretaría Regional Ministerial de Bienes Nacionales de la VI Región, la ejecución del Proyecto "Diagnóstico Situación Bienes Raíces Fiscales VI Región";
+Que, para lograr dicho Proyecto, se llamó a licitación siendo seleccionada la empresa postulante Higesa S.A.;
+Que, para materializar el señalado Proyecto, se deberá suscribir un contrato entre la adjudicataria y la Unidad Técnica, el que debe ser aprobado mediante resolución emitida por la Secretaría Regional Ministerial antes señalada;
+Que, la Secretaría Regional Ministerial de Bienes Nacionales de la VI Región, no cuenta con las facultades para suscribir contratos, motivo por el cual, para continuar con el proyecto, es conveniente otorgarle las atribuciones necesarias para el solo efecto de desarrollar el Proyecto "Diagnóstico Situación Bienes Raíces Fiscales Sexta Región".
+Teniendo presente: Lo establecido en el artículo 13° del D.L. N° 3.274, de 1980, y en el artículo 43 de la Ley 18.575,
+R e s u e l v o:
