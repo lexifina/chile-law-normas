@@ -1,12 +1,18 @@
 Sección XVIII
-INSTRUMENTOS Y APARATOS DE ÓPTICA, FOTOGRAFÍA O CINEMATOGRAFÍA, DE MEDIDA, CONTROL O PRECISIÓN; INSTRUMENTOS Y APARATOS MEDICOQUIRÚRGICOS; APARATOS DE RELOJERÍA; INSTRUMENTOS MUSICALES; PARTES Y ACCESORIOS DE ESTOS INSTRUMENTOS O APARATOS
+INSTRUMENTOS Y APARATOS DE ÓPTICA, FOTOGRAFÍA O CINEMATOGRAFÍA, DE MEDIDA, CONTROL O PRECISIÓN;
+INSTRUMENTOS Y APARATOS MEDICOQUIRÚRGICOS;
+APARATOS DE RELOJERÍA; INSTRUMENTOS MUSICALES; PARTES Y ACCESORIOS DE ESTOS INSTRUMENTOS O APARATOS
 CAPITULO 90
-Instrumentos y aparatos de óptica, fotografía o cinematografía, de medida, control o precisión; instrumentos y aparatos medicoquirúrgicos; partes y accesorios de estos instrumentos o aparatos
+Instrumentos y aparatos de óptica,
+fotografía o cinematografía,
+de medida, control o precisión;
+instrumentos y aparatos medicoquirúrgicos; partes y accesorios de estos instrumentos o aparatos
 Notas.
 1. Este Capítulo no comprende:
 a) los artículos para usos técnicos, de caucho vulcanizado sin endurecer (partida 40.16), cuero natural o cuero regenerado (partida 42.04) o materia textil (partida 59.11);
 b) los cinturones, fajas y demás artículos de materia textil cuyo efecto sea sostener o mantener un órgano como única consecuencia de su elasticidad (por ejemplo: fajas de maternidad, torácicas o abdominales, vendajes para articulaciones o músculos) (Sección XI);
-c) los productos refractarios de la partida 69.03; los artículos para usos químicos u otros usos técnicos de la partida 69.09;
+c) los productos refractarios de la partida 69.03;
+los artículos para usos químicos u otros usos técnicos de la partida 69.09;
 d) los espejos de vidrio sin trabajar ópticamente de la partida 70.09 y los espejos de metal común o metal precioso, que no tengan las características de elementos de óptica (partida 83.06 o Capítulo 71);
 e) los artículos de vidrio de las partidas 70.07, 70.08, 70.11, 70.14, 70.15 ó 70.17;
 f) las partes y accesorios de uso general, tal como se definen en la Nota 2 de la Sección XV, de metal común (Sección XV) y artículos similares de plástico (Capítulo 39);
@@ -1542,7 +1548,11 @@ y fundas.
 Sección XX
 MERCANCÍAS Y PRODUCTOS DIVERSOS
 CAPITULO 94
-Muebles; mobiliario medicoquirúrgico; artículos de cama y similares; aparatos de alumbrado no expresados ni comprendidos en otra parte; anuncios, letreros y placas indicadoras luminosos y artículos similares; construcciones prefabricadas
+Muebles; mobiliario medicoquirúrgico; artículos de cama
+y similares; aparatos de alumbrado no expresados ni
+comprendidos en otra parte; anuncios, letreros y
+placas indicadoras luminosos y artículos
+similares; construcciones prefabricadas
 Notas.
 1. Este Capítulo no comprende:
 a) los colchones, almohadas y cojines, neumáticos o de agua, de los Capítulos 39, 40 ó 63;
@@ -1804,7 +1814,8 @@ prefabricadas.
 9406.0030 - Oficinas KB 7 KN-06
 9406.0090 - Las demás KB 7 KN-06
 CAPITULO 95
-Juguetes, juegos y artículos para recreo o deporte; sus partes y accesorios
+Juguetes, juegos y artículos para recreo o deporte;
+sus partes y accesorios
 Notas.
 1. Este Capítulo no comprende:
 a) las velas para árboles de Navidad (partida 34.06);
@@ -2050,7 +2061,8 @@ Manufacturas diversas
 Notas.
 1. Este Capítulo no comprende:
 a) los lápices de maquillaje o tocador (Capítulo 33);
-b) los artículos del Capítulo 66 (por ejemplo: partes de paraguas o bastones);
+b) los artículos del Capítulo 66 (por ejemplo:
+partes de paraguas o bastones);
 c) la bisutería (partida 71.17);
 d) las partes y accesorios de uso general, tal como se definen en la Nota 2 de la Sección XV, de metal común (Sección XV) y artículos similares de plástico (Capítulo 39);
 e) los artículos del Capítulo 82 (útiles, artículos de cuchillería, cubiertos de mesa) con mangos o partes de materias para tallar o moldear. Cuando se presenten aisladamente, estos mangos y partes se clasificarán en las partidas 96.01 ó 96.02;
@@ -2058,7 +2070,8 @@ f) los artículos del Capítulo 90 (por ejemplo: monturas [armazones] de gafas [
 g) los artículos del Capítulo 91 (por ejemplo: cajas y envolturas similares de relojes o demás aparatos de relojería);
 h) los instrumentos musicales, sus partes y accesorios (Capítulo 92);
 ij) los artículos del Capítulo 93 (armas y sus partes);
-k) los artículos del Capítulo 94 (por ejemplo: muebles, aparatos de alumbrado);
+k) los artículos del Capítulo 94 (por ejemplo:
+muebles, aparatos de alumbrado);
 l) los artículos del Capítulo 95 (por ejemplo: juguetes, juegos, artefactos deportivos);
 m) los artículos del Capítulo 97 (objetos de arte o colección y antigüedades).
 2. En la partida 96.02, se entiende por materias vegetales o minerales para tallar:
@@ -3320,6 +3333,14 @@ fotográficas u otros
 objetos que
 habitualmente portan
 los viajeros.
+El concepto de equipaje
+de esta nota es
+aplicable tanto a los
+viajeros que provengan
+del extranjero, como
+a aquellos que provengan
+de zona franca o zona
+franca de extensión.
 Nº 7. Las mercancías de
 la subpartida 0009.03,
 deberán consistir en
