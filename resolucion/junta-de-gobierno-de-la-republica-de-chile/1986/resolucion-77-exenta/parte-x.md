@@ -1,0 +1,1 @@
+Pónese término a la designación del señor Juan Morgado Portales como Consultor de la Tercera Comisión Legislativa, efectuada mediante Resolución N° 60 Ex., de esta entidad, con fecha 18 de Marzo de 1985.
