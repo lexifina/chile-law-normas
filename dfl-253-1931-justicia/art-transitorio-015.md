@@ -1,0 +1,1 @@
+Art. 15. Los actuales receptores de mayor cuantía de los departamentos de Iquique y Antofagasta podrán actuar ante los Juzgados de Mayor Cuantía de esos departamentos y ante los Juzgados de Letras de Menor Cuantía que se crean para las comunas de esos respectivos nombres.
