@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Fundación denominada ''Corporación Privada de Desarrollo Regional ''El Libertador'', la que podrá usar también la sigla ''Codeser'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de noviembre de 1996 y 24 de noviembre de 1997, ambas otorgadas ante el Notario Público de Rancagua, don Renato Astrosa Sotomayor.
