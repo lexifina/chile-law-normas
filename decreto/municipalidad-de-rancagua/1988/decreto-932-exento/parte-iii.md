@@ -1,0 +1,1 @@
+III.- Publíquese por una sola vez en el Diario Oficial de la República de Chile y en el Diario "El Rancaguino", de conformidad con lo dispuesto en el art. 2° del Decreto Exento No. 673, de fecha 30 de Septiembre de 1986.
