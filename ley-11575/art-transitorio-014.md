@@ -1,0 +1,1 @@
+Artículo 14.- Para los efectos de la ley 8.419, los dueños de predios agrícolas podrán declarar las rentas efectivas comprobadas por contabilidad fidedigna que obtengan de sus predios hasta tanto surte todos sus efectos legales el reavalúo general ordenado por la presente ley.
