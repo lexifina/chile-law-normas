@@ -1,0 +1,4 @@
+CREA PLAZA DE DEFENSOR PUBLICO EN QUINTERO
+Santiago, 29 de enero de 1999.- Hoy se decretó lo que sigue:
+Núm. 152.- Vistos: Estos antecedentes, lo dispuesto en el artículo 32 N°8 de la Constitución Política de la República, en los artículos 400 y 447 del Código Orgánico de Tribunales y lo informado por la Ilma. Corte de Apelaciones de Valparaíso, mediante oficio N°374 pp, de 16 de junio de 1998,
+D e c r e t o:
