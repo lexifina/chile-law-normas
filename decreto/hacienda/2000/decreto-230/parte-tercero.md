@@ -1,0 +1,1 @@
+Tercero: Los recursos correspondientes a la contraparte nacional del referido convenio, señalados en el punto sexto de las Condiciones Especiales de Operación del mismo, no determinarán aportes adicionales, actuales y/o futuros, al presupuesto del servicio aprobado en cada ejercicio presupuestario.
