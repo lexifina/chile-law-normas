@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Específico entre el Gobierno de la República de Chile y el Gobierno del Reino de Suecia para Implementar la Cooperación Horizontal y la Cooperación Económica al Desarrollo, suscrito el 5 de enero de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
