@@ -1,0 +1,1 @@
+Artículo 10. La importación de especies hidrobiológicas requerirá la presentación de los certificados sanitarios de origen emitidos por la Autoridad Oficial que cumplan con los requisitos que en cada caso se indican en el presente Título, sea que requieran o no de certificación complementaria.

@@ -1,0 +1,13 @@
+Artículo 13º. La importación, en cualquier estado de desarrollo, con excepción de lo señalado en el artículo 10º, de peces, moluscos y crustáceos, provenientes de países cuya Autoridad Oficial hubiere sido reconocida por el Servicio, conforme a las normas del Título IV de este reglamento, requerirá la presentación de certificados sanitarios emitidos por dicha autoridad, los que deberán cumplir con las siguientes condiciones:
+1º. Acreditar que las especies susceptibles se encuentran libres de enfermedades de alto riesgo clasificadas en Lista 1, y de sus agentes causales, conforme a las siguientes alternativas:
+a) La Autoridad Oficial reconoce el país de origen como libre de las respectivas enfermedades conforme a un programa de vigilancia epidemiológica oficial reconocido por el Servicio.
+b) La Autoridad Oficial reconoce la zona de origen como libre de las respectivas enfermedades conforme a un programa de vigilancia epidemiológica oficial reconocido por el Servicio.
+c) La Autoridad Oficial reconoce el centro de cultivo de origen como libre de las respectivas enfermedades conforme a un programa de vigilancia epidemiológica oficial reconocido por el Servicio.
+2º. Acreditar que las especies susceptibles se encuentran libres de enfermedades de alto riesgo clasificadas en Lista 2, y de sus agentes causales, conforme a las siguientes alternativas:
+a) La Autoridad Oficial reconoce el país de origen como libre de las respectivas enfermedades conforme a un programa de vigilancia epidemiológica oficial reconocido por el Servicio.
+b) La Autoridad Oficial reconoce a la zona de origen como libre de las respectivas enfermedades conforme a un programa de vigilancia epidemiológica oficial reconocido por el Servicio.
+c) La Autoridad Oficial reconoce al centro de cultivo de origen como libre de las respectivas enfermedades conforme a un programa de vigilancia epidemiológica oficial reconocido por el Servicio.
+d) La Autoridad Oficial acredita que el lote a importar ha sido analizado en base a un muestreo con un 95% de confianza, para una prevalencia asumida del 2%, cuyos resultados han sido negativos.
+3º. Acreditar que en los centros de cultivo de origen durante los tres meses previos al envío, no se han detectado signos de enfermedad ni se ha presentado caso alguno de mortalidad no explicada.
+4º. Declarar que al momento de la inspección de los ejemplares, realizada para efectos de la certificación sanitaria, éstos no presentaron ningún signo clínico de enfermedad.
+5º. Acreditar que, previo a la importación, los ejemplares no han sido sometidos a una terapia farmacológica que pudiese enmascarar signos clínicos de una enfermedad.
