@@ -1,0 +1,1 @@
+Artículo 13°: Los laboratorios de medición y análisis deberán dar fiel cumplimiento al Manual del Sistema de Aseguramiento de Calidad aprobado por el Servicio de Salud. Toda modificación de este Sistema y su Manual, deberá ser autorizada previamente por éste.
