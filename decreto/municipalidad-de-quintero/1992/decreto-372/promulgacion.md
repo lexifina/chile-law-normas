@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese a Intendencia Regional y a los Departamentos Municipales pertinentes y Archívese.- Nolberto Rivera Balloqui, Alcalde (S).- Mario Molinet Sepúlveda, Secretario Municipal.
