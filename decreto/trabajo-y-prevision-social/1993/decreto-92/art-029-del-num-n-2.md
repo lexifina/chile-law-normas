@@ -1,0 +1,5 @@
+Artículo 29°: El Servicio podrá conceder préstamos a sus afiliados si su disponibilidad económica lo permite. Los préstamos podrán ser los siguientes:
+a) Préstamos de Auxilio: Se concederá sin requisito previo, a solicitud del afiliado, por un monto que no exceda a un ingreso mínimo. Cada afiliado podrá solicitar 2 préstmaos de auxilio al año, con un período de devolución máximo de 3 meses.
+b) Préstamo Médico: Se concederá exclusivamente como complemento de los beneficios médicos señalados en el Art. 27. Su monto dependerá de la situación que afecte al afiliado y de su capacidad de descuento, y no podrá exceder a 10 ingresos mínimos. Su plazo de reintegro podrá alcanzar hasta 10 meses.
+c) Préstamo Personal: Se concederá por causas debidamente calificadas y comprobadas por el Servicio de Bienestar, con el objeto de propender el mejoramiento de las condiciones de vida del afiliado. Su monto máximo ascenderá a 5 ingresos mínimos y su plazo de reintegro podrá alcanzar hasta 12 meses.
+Para solicitar un nuevo préstamo de aquellos señalados en las letras a) y c), será necesario haber servido el 100% de la deuda por el mismo concepto.

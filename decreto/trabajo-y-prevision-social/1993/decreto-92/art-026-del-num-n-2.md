@@ -1,0 +1,1 @@
+Artículo 26°: La Comisión Administrativa determinará anualmente, de acuerdo a las disponibilidades económicas del Servicio de Bienestar, los porcentajes de las prestaciones y el monto tope anual para cada uno de los beneficios.
