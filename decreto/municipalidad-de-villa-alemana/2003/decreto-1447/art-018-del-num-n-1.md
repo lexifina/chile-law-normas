@@ -1,0 +1,1 @@
+Artículo 18º. Para el sacrificio de los perros se utilizarán los métodos permitidos por la "Sociedad Mundial para la Protección Animal" (WSPA). Se sacrificarán sólo animales que tengan un mínimo de setenta y dos horas de haber sido capturados y después de que se hayan agotado todas las instancias de ubicación de sus amos, o de donación a terceros, en el caso que ello sea posible.

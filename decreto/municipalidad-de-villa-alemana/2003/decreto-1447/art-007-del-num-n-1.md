@@ -1,0 +1,1 @@
+Artículo 7º. Todo perro que no cuente con su collar identificatorio con al menos el número de registro canino, será considerado vago y/o abandonado, por lo que será materia de la aplicación de los procedimientos establecidos en esta ordenanza.
