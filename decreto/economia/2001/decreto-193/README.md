@@ -1,6 +1,6 @@
 # Decreto 193 de 2001, Ministerio de Economía: OFICIALIZA NOMINACION DE LOS MIEMBROS DEL CONSEJO ZONAL DE PESCA DE LA I Y II REGIONES. DEJA SIN EFECTO DECRETOS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=184985&idVersion=2001-05-12>
-- Date: 2001-05-12 (LeyChile (BCN), versión «Texto Original» vigente desde el 12 de mayo de 2001 (2001-05-12); publicada en el Diario Oficial el 12 de mayo de 2001, promulgada el 16 de abril de 2001)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=184985&idVersion=2003-01-10>
+- Date: 2003-01-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de enero de 2003 (2003-01-10))
 - Text layer: html
 - Units: 5
