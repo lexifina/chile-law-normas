@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios Fortaleza de Mujer Limitada, de sigla Fortamu Ltda., de la ciudad de Santiago, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada al final de los registros de doña Elba Sanhueza Muñoz, Notario Público de la ciudad de Santiago, bajo el Nº 975, con fecha 10 de agosto de 1997.
