@@ -1,0 +1,1 @@
+Artículo 32º.- Las presentaciones que revistan carácter de materia de interés comunal serán conocidas por el Alcalde, el cual podrá disponer que sean conocidas por el Concejo y/o el Consejo Económico Social Comunal, con el objeto de absolver la consulta o responder al solicitante.

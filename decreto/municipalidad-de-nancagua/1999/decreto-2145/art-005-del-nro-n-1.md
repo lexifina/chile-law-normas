@@ -1,0 +1,3 @@
+Artículo 5º.- Son asociaciones u organizaciones formales la agrupación de personas que, domiciliadas en la comuna, gozan de personalidad jurídica y se han constituido de acuerdo a las leyes vigentes.
+Son asociaciones u organizaciones informales aquellas agrupaciones de personas que, domiciliadas en la comuna, ejercen el derecho constitucional de asociaciones, carecen de personalidad jurídica y se han constituido con un fin social lícito.
+Estas asociaciones u organizaciones pueden tener el carácter de transitorias, cuando se han constituido con un fin social, que una vez cumplido, es causal de disolución, o permanentes, cuando se han constituido con un fin social de duración indefinida.

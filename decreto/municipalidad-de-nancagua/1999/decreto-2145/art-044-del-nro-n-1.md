@@ -1,0 +1,1 @@
+Artículo 44º.- La competencia del Consejo comprenderá el derecho a ser informado por el Alcalde acerca de los presupuestos de inversión, el plan de desarrollo comunal y del plan regulador, frente al cual el Consejo dispondrá de quince días para formular observaciones a dicho informe.

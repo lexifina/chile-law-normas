@@ -1,0 +1,1 @@
+Artículo 39º.- La solicitud deberá acompañarse de las firmas de respaldo correspondiente, contener los fundamentos de la materia sometida a conocimiento del concejo. Además se deberá identificar a las personas que en un número no superior a cinco, representarán a los requirentes en la audiencia pública que al efecto se determine.

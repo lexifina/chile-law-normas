@@ -1,0 +1,1 @@
+Artículo 34º.- Frente a los reclamos, el Alcalde responderá otorgando una copia al reclamante personalmente en el plazo de 10 días hábiles, a través de la oficina de partes y reclamos. La respuesta deberá contener una síntesis de la decisión del Alcalde respecto a la materia o persona reclamada.

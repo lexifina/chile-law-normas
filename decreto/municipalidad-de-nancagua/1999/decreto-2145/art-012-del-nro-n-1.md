@@ -1,0 +1,1 @@
+Artículo 12º.- La Municipalidad incluirá disposiciones para la participación que garanticen el acceso a la información, de manera que se otorgue acceso público a datos, documentos y otros, los cuales deberán ser solicitados a través de carta certificada al Alcalde quien evaluará la pertinencia de la solicitud.

@@ -1,0 +1,1 @@
+Artículo 10º.- La Municipalidad desarrollará mecanismos para recopilar y entregar la información necesaria desde y hacia la comunidad sobre materias de interés público, políticas de desarrollo y otras de interés comunal.

@@ -1,0 +1,1 @@
+Artículo 40º.- La solicitud de audiencia para el Consejo Municipal se debe hacer por escrito, en carta dirigida al Alcalde y Concejo Municipal de Nancagua con 5 días hábiles de anticipación a lo menos.
