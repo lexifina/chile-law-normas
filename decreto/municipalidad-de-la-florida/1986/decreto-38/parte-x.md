@@ -1,0 +1,1 @@
+Artículo 5°: Las modificaciones y demás normas contenidas en el presente decreto rigen a contar del 01 de Enero de 1986, en lo demás no modificado, rige la Ordenanza Local N° 2 de 1984 y su modificación contenida en el decreto N° 60 del año 1985, en todas sus partes.
