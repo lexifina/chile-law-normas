@@ -1,0 +1,1 @@
+1.- Postérgase por un plazo de 3 meses a contar de esta fecha los permisos de subdivisión, loteo o urbanización predial y de construcciones, en las zonas urbanas ZR-1, Z-7E, Z-9E y Z-3 y las vías estructurantes colindantes, del actual Plan Regulador de Pucón, en trámite de modificación.
