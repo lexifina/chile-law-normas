@@ -1,0 +1,1 @@
+Los vehículos de locomoción colectiva de servicios rurales que ingresan desde Melipilla a lugares ubicados en otros puntos de la Región Metropolitana, exceptuando la Provincia de Santiago, como así también de los servicios urbanos de Melipilla, podrán efectuar sus revisiones técnicas, hasta el 31 de diciembre de 1997, en las plantas ubicadas en la Quinta Región.
