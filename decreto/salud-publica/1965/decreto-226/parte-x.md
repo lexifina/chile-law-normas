@@ -1,0 +1,1 @@
+Agrégase la enfermedad denominada "Psitacosis" entre aquellas que deben ser comunicadas obligatoriamente a las autoridades sanitarias y que se señalan en el decreto supremo N.o 357, de 30 de Marzo de 1932, de este Ministerio.
