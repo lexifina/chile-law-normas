@@ -1,0 +1,3 @@
+1.o Apruébanse los adjuntos Reglamentos del Código de Minería y del decreto-ley N.o 491 , sobre concesión de yacimientos auríferos.
+Dos ejemplares de una edición correcta y esmerada, autorizada por el Presidente de la República y signados con el sello del Ministerio de Justicia y el del Ministerio de Fomento, se depositarán en la Secretaría de ambas Cámaras, uno en el Archivo de cada uno de esos Ministerios y otros dos en la Biblioteca Nacional.
+2.o El texto de estos ejemplares se tendrá por el texto auténtico del Reglamento del Código de Minería y del decreto-ley N.o 491 y a él deberán conformarse las demás ediciones y publicaciones que de los expresados Reglamentos se hicieren.
