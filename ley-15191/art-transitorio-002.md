@@ -1,0 +1,1 @@
+Artículo 2.o- Se declara que los funcionarios del Ministerio de Tierras y Colonización y de sus Servicios dependientes, continuarán percibiendo, en todo caso, las remuneraciones adicionales al sueldo de que gozan en la actualidad.
