@@ -1,0 +1,1 @@
+ARTICULO UNICO. El departamento de Valdivia se considerará como de tercera clase, para los efectos del cobro del impuesto sobre patentes industriales i profesionales, establecido por lei de 22 de Diciembre de 1866.
