@@ -1,0 +1,1 @@
+Por Decreto N° 742, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica D-470 de Temuco, aprobado por Decreto de Educación N° 7.527, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
