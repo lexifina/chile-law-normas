@@ -1,0 +1,7 @@
+APRUEBA LAS OCHO RECOMENDACIONES ADOPTADAS EN LA DECIMA REUNION CONSULTIVA DEL TRATADO ANTARTICO Y LAS RECOMENDACIONES N°s. 4 Y 9, ADOPTADAS EN LA SEPTIMA REUNION CONSULTIVA DEL TRATADO ANTARTICO
+Núm. 90.- Santiago, 22 de Enero de 1981.- Visto: Lo dispuesto en los decretos leyes N°s. 1 y 9 de 1973, y Considerando:
+1°.- Que el Tratado Antártico de 1° de Diciembre de 1959, aprobado por la República de Chile mediante decreto N° 361 de 14 de Julio de 1961 , tiene por finalidad principal la preservación del Continente Antártico para fines pacíficos y desarrollar la cooperación internacional en el campo de la investigación científica y tecnológica.
+2°.- Que dicho Tratado, en su artículo IX párrafo primero, establece que los representantes de las partes consultivas se reunirán a intervalos con el fin de intercambiar informaciones sobre asuntos de interés común relacionados con la Antártica y formular, considerar y recomendar a sus Gobiernos medidas para promover los principios y objetivos del Tratado Antártico.
+3°.- Que en la Décima Reunión Consultiva del Tratado Antártico celebrada en Washington D.C., se adoptaron ocho Recomendaciones y que en la Séptima Reunión Consultiva Antártica celebrada en Wellington, Nueva Zelandia, se adoptaron nueve Recomendaciones.
+4°.- Que es del interés del Gobierno de la República de Chile aprobar las ocho Recomendaciones adoptadas en la Décima Reunión Consultiva, y las Recomendaciones N°s. 4 y 9 adoptadas en la Séptima Reunión Consultiva Antártica.
+Decreto:
