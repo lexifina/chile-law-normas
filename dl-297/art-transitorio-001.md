@@ -1,0 +1,1 @@
+Artículo 1° Transitorio.- Las disposiciones del presente decreto ley regirán a contar de la fecha de su publicación, salvo la modificación contenida en el artículo 2°, la que se entenderá regir a contar del 1° de Enero de 1974.
