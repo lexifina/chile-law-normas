@@ -1,0 +1,1 @@
+"Artículo único.- Concédese por gracia a doña Rosario Corvalán, nieta del teniente-coronel de la Independencia don Jose Mateo Corvalan, el goce de la respectiva pensión, de la que disfrutará con arreglo a la lei de montepío militar."
