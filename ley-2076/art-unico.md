@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que conceda una gratificacion al personal a contrata del Dique de Talcahuano hasta el 31 de Diciembre de 1908, en la forma i condiciones que se establecen en la lei núm. 2,033, de 9 de Setiembre de 1907.
