@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE QUILLOTA EN CONFORMIDAD AL PLAN SECCIONAL DE VIALIDAD URBANA SECTOR CENTRO COMUNAL
+Santiago, 18 de Enero de 1980.- Hoy se decretó lo que sigue:
+Núm. 28.- Visto: Lo dispuesto en los artículos 2º y 9º de la ley N° 16.391, y 12º letra i) del DL. N° 1.305, de 1976; los artículos 44º, 45º y 46º del DS. N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550º de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio N° 173, de 11 de Junio de 1979, de la I. Municipalidad de Quillota; el ordinario N° 716, de 16 de Noviembre de 1979, de la Secretaría Ministerial de Vivienda y Urbanismo V Región de Valparaíso; el ordinario N° 19, de 10 de Enero de 1980, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+Decreto:
