@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la IX Región de La Araucanía, publíquese en el Diario Oficial de la República, transcríbase a las Oficinas Municipales y archívese.- María Antonieta Regeasse Cartes, Alcalde.- María Teresa Ríos Rivas, Secretaria Municipal.
