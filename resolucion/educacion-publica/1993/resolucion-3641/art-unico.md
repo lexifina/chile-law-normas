@@ -1,0 +1,1 @@
+Artículo único: Declárase que el Consejo de la Orden al Mérito Docente y Cultural "Gabriela Mistral", ha concedido la Condecoración Orden al Mérito Docente y Cultural "Gabriela Mistral" en el Grado de "Lazo de Dama", a doña Margarita Sobarzo, no docente de la Escuela Básica "Río Bueno", Ex N° 303 de la comuna de Río Bueno, provincia de Valdivia, X Región de Los Lagos.
