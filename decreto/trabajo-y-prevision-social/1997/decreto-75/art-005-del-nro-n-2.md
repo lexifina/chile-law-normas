@@ -1,0 +1,1 @@
+Artículo 5º Los afiliados no podrán, en ningún caso, adquirir compromisos en el Servicio de Bienestar que les signifiquen descuentos mensuales superiores al 30% de sus remuneraciones imponibles para pensiones o pensiones, según corresponda.

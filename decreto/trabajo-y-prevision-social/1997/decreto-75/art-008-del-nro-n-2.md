@@ -1,0 +1,2 @@
+Artículo 8º El funcionario que ingrese al Servicio de Bienestar no tendrá derecho a percibir los beneficios de los números 2 y 4 del artículo 2º sino una vez transcurridos por lo menos tres meses desde la fecha de su afiliación.
+Respecto de los beneficios contemplados en los números 1 y 3 letra a) del artículo 2º podrá percibirlos en cuanto goce de la calidad de afiliado. Los beneficios contemplados en el número 3 letra b) y c) del artículo 2º podrá percibirlos una vez que haya transcurrido un año desde su afiliación.
