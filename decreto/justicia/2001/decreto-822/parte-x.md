@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Santiago Watt de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de mayo de 2000 y 21 de junio de 2001, otorgadas en las Notarías Públicas de Valdivia, de doña Carmen Podlech Michaud, y de Santiago, de don Arturo Carvajal Escobar, respectivamente.
