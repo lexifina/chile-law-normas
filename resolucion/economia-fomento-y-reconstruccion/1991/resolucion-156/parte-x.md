@@ -1,0 +1,2 @@
+Téngase por aceptada la renuncia voluntaria, a contar desde el 25 de Septiembre de 1991, de D. Alfredo Castillo Ramírez (RUT Nº1.867.531-5), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, grado 5º eus., de la Planta de Directivos de la Subsecretaría de Economía.
+Déjase constancia que el Sr. Castillo R., no se encuentra sometido a sumario administrativo, ni a investigación sumaria en trámite.
