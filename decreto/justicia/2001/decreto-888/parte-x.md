@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Ayuda Mutua" Coamu, con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de julio de 2000, 26 de marzo y 19 de julio de 2001, otorgadas ante el Notario Pública de Osorno, don Cristián Sanhueza Pimentel.
