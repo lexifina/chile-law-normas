@@ -1,0 +1,1 @@
+Artículo 43° bis. Los certificados de licencias, permisos provisionales, copias de reglamentos de sanciones por infracciones a la legislación y disposiciones aeronáuticas, y copias del decreto con fuerza de ley 221, "Navegación Aérea", tendrá un valor de $ 10.
