@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Capacitación y Recreación Radomiro Tomic'', con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio la escrituras públicas de fechas 25 de enero y 24 de octubre de 2000, otorgadas ante los Notarios Públicos de Calama, don Víctor Antonio Varas Plaza, y de Santiago, don Sergio Rodríguez Garcés, respectivamente.
