@@ -1,0 +1,4 @@
+LEY N.° 12.089
+Libera de todo impuesto, derecho o contribución la internación de las especies que indica, destinadas al Liceo de Hombres de Concepción, a la Empresa Eléctrica Fiscal de Constitución y a la Municipalidad de Villarrica; reemplaza el inciso 1.° del artículo único de la ley 11.866, de 24 de agosto de 1955, que liberó de todo impuesto, derecho o contribución la internación de diversos elementos, destinados a la Municipalidad de Quinta Normal, para el servicio de aseo de esta comuna.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
