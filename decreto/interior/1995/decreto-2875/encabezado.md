@@ -1,0 +1,4 @@
+CONCEDE PENSION, POR GRACIA, A LAS MENORES VALENTINA ELISA, ISABEL MARGARITA, ANTONIA COSMICA Y GABRIELA DE LA LUZ DE LUNA ORELLANA GUARELLO
+Santiago, 14 de septiembre de 1995.- Hoy se decretó lo que sigue:
+Núm. 2.875.- Visto: Lo dispuesto en el Art. 32 N° 13, de la Constitución Política de la República de Chile, en la Ley N° 18.056, el Informe favorable emitido en reunión de fecha 31 de Agosto de 1995, de la Comisión Especial, creada por Decreto Supremo N° 1.928, de 1981, de Interior, y
+Considerando: Que las menores Valentina Elisa, Isabel Margarita, Antonia Cósmica y Gabriela de la Luz de Luna Orellana Guarello, se encuentran en la situación prevista por el Art. 6°, de la Ley 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere, Decreto:
