@@ -1,0 +1,1 @@
+Artículo tercero: Desígnase Consejeros del Consejo Nacional para el Control de Estupefacientes, a doña María Luisa Sepúlveda Edwards, RUT 3.820.728-8 y a la abogado doña Andrea Muñoz Sánchez, RUT 8.192.059-1, quien además se desempeñará como Asesor Jurídico del citado Consejo.
