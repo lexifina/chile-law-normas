@@ -1,0 +1,1 @@
+Suspéndase, por el plazo de 90 días a contar del 10 de abril de 1999, las operaciones, servicios de transporte aéreo y toda otra clase de servicios de aeronavegación realizados por empresas de aeronavegación comercial chilenas, que se prestan entre el territorio de la República de Chile y las Islas Malvinas (Falkland Islands).
