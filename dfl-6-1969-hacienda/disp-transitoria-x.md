@@ -1,0 +1,1 @@
+Artículo transitorio.- La Junta de Vigilancia podrá reunirse en la Intendencia de la provincia de Tarapacá, quien dará las facilidades necesarias para que ésta cumpla con sus funciones, mientras el concesionario construya las oficinas de su administración de la Zona Franca, donde se seguirán reuniendo periódicamente.
