@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa Pesquera Los Verdes a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta de la Junta General Constitutiva de fecha 14 de Agosto de 1993, protocolizada al final de los registros de don Néstor Araya Blazina, Notario Público de Iquique, bajo el No. 77 con fecha 21 de Octubre de 1993.
