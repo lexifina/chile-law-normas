@@ -1,0 +1,2 @@
+Artículo 14°: Todo cambio de equipos e instrumentos de medición o análisis deberá ser autorizado previamente por el Servicio de Salud. Sin esta autorización no podrán utilizar estos equipos y las prestaciones realizadas con ellos no serán aceptadas como válidas.
+Toda otra modificación de los antecedentes a que se refiere el artículo 6°, deberá ser informada por escrito al Servicio de Salud con anterioridad a su ocurrencia, que los evaluará de acuerdo a lo dispuesto en el artículo 7°.

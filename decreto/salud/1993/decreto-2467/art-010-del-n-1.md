@@ -1,0 +1,1 @@
+Artículo 10°: Los laboratorios de medición y análisis deberán elaborar un informe de cada medición de emisiones que realicen en las fuentes estacionarias. Dicho documento expresará los resultados de la medición y toda la información relativa a la misma.
