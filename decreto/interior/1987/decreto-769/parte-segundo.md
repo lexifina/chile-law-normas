@@ -1,0 +1,1 @@
+Artículo segundo: Atendido el proceso de inscripción electoral masivo que vive el país y requiriéndose que el material necesario para ello, sea distribuido con la debida anticipación a los organismos pertinentes, se hace necesario que el presente decreto tenga trámite extraordinario de urgencia.
