@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Fomento a Organizaciones que Trabajan con la Juventud en Zonas Desfavorecidas", adoptado por Intercambio de Notas de fechas 5 de junio y 31 de julio de 1998; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
