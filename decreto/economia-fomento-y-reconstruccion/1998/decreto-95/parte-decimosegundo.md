@@ -1,0 +1,1 @@
+Artículo decimosegundo.- Copia de los planos de servidumbres señalados en el artículo sexto de este decreto, como asimismo de los planos generales de las obras, de la memoria explicativa de las mismas y de los demás antecedentes técnicos, que pasan a formar parte del presente decreto, quedarán archivados en la Superintendencia de Electricidad y Combustibles.
