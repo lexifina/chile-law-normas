@@ -1,0 +1,4 @@
+APRUEBA LIMITES URBANOS A LAS LOCALIDADES DE NUEVA TOLTEN Y QUEULE, DE LA COMUNA DE TOLTEN
+Santiago, 18 de Noviembre de 1976.- Hoy se decretó lo que sigue:
+Núm. 390.- Vistos: Lo dispuesto en los artículos 2° y 9° de la ley N° 16.391 y 12°, letra i), del DL. N° 1.305; de 1976; los artículos 41°, 42°, 45°, 52° y 53° del DS. N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; artículo 550° de la Ordenanza General de Construcciones y Urbanización, modificado por el DS. N° 562 (V. y U.), de 1974; el decreto alcaldicio N° 22, de 3 de Mayo de 1976, de la I. Municipalidad de Toltén, dictado en virtud de la facultad conferida por el DL. N° 25, de 1973; el oficio ordinario N° 970, de 15 de Octubre de 1976, de la División de Desarrollo Urbano, y los demás antecedentes que se acompañan.
+Decreto:
