@@ -1,0 +1,8 @@
+DETERMINA ACTOS Y DOCUMENTOS QUE TENDRAN LA CALIDAD DE SECRETOS O RESERVADOS
+Núm. 105.- Santiago, 29 de enero de 2003.- Vistos:
+El decreto Nº 491, de 1971, del Ministerio de Educación; DL Nº 668, de 1974; decreto Nº 26, de 2001, Ministerio Segpres, los artículos 13 y 14 de la ley Nº 18.575, cuyo texto fue refundido, coordinado, sistematizado por el DFL Nº 1 (19.653), año 2000, del Ministerio Segpres; resolución Nº 520, de 1996, y sus modificaciones de Contraloría General de la República; y
+Considerando:
+i. Lo dispuesto en el art. Nº 13 de la ley Nº 18.575, en cuanto establece el principio de publicidad de los actos administrativos emanados de los órganos de la Administración del Estado y de los documentos que le sirven de sustento o complemento directo y esencial, sin perjuicio de las excepciones taxativas establecidas al respecto, una de las cuales dice relación con la calificación de actos y documentos en la categoría de secretos o reservados por vía reglamentaria;
+ii. El art. 6º del decreto supremo Nº 26, de 2001, del Ministerio Segpres que regula expresamente la excepción al principio general de publicidad, en cuanto la calificación de los actos administrativos, documentos y antecedentes que se declaren secretos o reservados, de acuerdo a los criterios establecidos en este decreto reglamentario, sin perjuicio de la existencia de leyes o reglamentos especiales, y
+iii. La obligación que asiste a los órganos de la Administración del Estado, de acuerdo a lo señalado en el art. 9 del decreto supremo Nº 26 antes mencionado, en cuanto determinar los actos y documentos que estarán sometidos a secreto o reserva, correspondiendo al Presidente de Conicyt, por resolución fundada, materializar lo expuesto, y
+R e s u e l v o:
