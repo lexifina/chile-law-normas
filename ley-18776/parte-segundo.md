@@ -1,0 +1,2 @@
+Artículo segundo.- En los casos que las leyes, reglamentos y decretos se refieren al Departamento como territorio jurisdiccional de un tribunal o de los auxiliares de la administración de justicia, dicha referencia se entenderá hecha a la comuna o agrupación de comunas que constituyan el respectivo territorio jurisdiccional.
+Asimismo, tratándose de disposiciones que aludan a la palabra "periódico" para los efectos de avisos o notificaciones, dicha expresión se entenderá sustituida por la palabra "diario".
