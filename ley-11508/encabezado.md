@@ -1,0 +1,3 @@
+CREA UN IMPUESTO ADICIONAL POR LITRO DE BENCINA QUE SE EXPENDA EN EL PAIS Y UN IMPUESTO ADICIONAL SOBRE EL AVALUO DE LA PROPIEDAD RAIZ
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
