@@ -1,0 +1,1 @@
+Artículo 2°- El cumplimiento de la exigencia de haber sido aprobado en los cursos de capacitación a que se refiere el artículo 31° permanente de este decreto, se hará efectivo una vez que hayan egresado de la Escuela los alumnos aprobados en los primeros cursos que al efecto se establezcan.
