@@ -1,0 +1,1 @@
+Artículo único. Se declara que el accidente sufrido en actos del servicio por el teniente coronel de Ejército en retiro, don Víctor Larenas Benavente, debe ser considerado como de segunda clase en segundo grado, válido para todos los efecto legales y del montepío militar.
