@@ -1,0 +1,4 @@
+Artículo 24.o Las farmacias sólo podrán expender al público estupefacientes, mediante receta médica u órdenes evacuadas por el Servicio Nacional de Salud y en las condiciones y requisitos especificados en los artículos 18.o, 19.o, 20.o, 21.o, 22.o y 23.o de este reglamento.
+Las recetas u órdenes serán válidas para su despacho en las farmacias desde la fecha de su extención y hasta un máximo de diez días quedando nula con posterioridad.
+Las farmacias particulares del país deberán disponer de un formulario oficial de emergencia en los cuales los médicos cirujanos previa individualización, podrán prescribir estupefacientes, pero en cantidades que no sobrepasen a las equivalentes a tres dosis máximas diarias.
+Toda receta que indique estupefacientes se despachará por una sola vez y en la cantidad total prescrita, quedando prohibida su repetición o fraccionamiento. Estas recetas deberán ser archivadas por orden de fecha.

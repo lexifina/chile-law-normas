@@ -1,0 +1,2 @@
+Artículo 23.o Quedarán exceptuadas del uso del recetario oficial las prescripciones de suma urgencia en que el médico podrá prescribir morfina inyectable en la cantidad de una dosis máxima simple (0,02 grs.).
+Se exceptuarán, asimismo, del uso del recetario oficial, las prescripciones de estupefacientes que se formulen en los establecimientos o Servicio Médico de Instituciones Estatales o particulares destinadas al Servicio Interno de Hospitales, Clínicas y Maternidades reconocidas o autorizadas por el Servicio Nacional de Salud.
