@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de la Superintendencia de Bancos e Instituciones Financieras, aprobado por el D.S. N° 44, de 1970, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
