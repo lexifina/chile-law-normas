@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CURANILAHUE Núm. 128 exenta.- Concepción, 28 de mayo de 1996.- Visto: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 526/326 de fecha 15.04.96 de la I. Municipalidad de Curanilahue y el Oficio N° 262/08.04.96 de la Prefectura de Carabineros Arauco N° 19.
+Resuelvo:
