@@ -1,0 +1,1 @@
+Artículo décimotercero.- La Secretaría Técnica y Administrativa podrá realizar programas y contar con equipos especiales de trabajo dentro de las posibilidades presupuestarias y conforme a las normas administrativas y estatutarias vigentes.
