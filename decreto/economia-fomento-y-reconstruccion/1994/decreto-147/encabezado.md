@@ -1,0 +1,4 @@
+ACEPTA RENUNCIAS Y NOMBRA SECRETARIOS REGIONALES MINISTERIALES EN LAS REGIONES QUE SE INDICAN
+Núm. 147.- Santiago, 31 de marzo de 1994.- Visto: Artículos N°s 3°, letra b), 7° letra b), 14, Art 93° letra d), 140 letra a) y 141 de la Ley N° 18.834; Ley N° 19.175; Artículos N°s 2 letra k) y 62° inciso segundo del Decreto N° 291 de 1993, del Interior; DFL. N° 1/18.834 de 1990; R.M. N°s. 81 y 97, ambas de 1990; Decreto N° 452 de 1993, de Economía, Art. 3° del D.L. N° 479 de 1974 y sus modificaciones, Arts. N°s. 17 y 19 de la Ley N° 19.185; Resolución N° 55 de 1992, de la Contraloría General de la República, y antecedentes que se acompañan.
+Considerando: Que es necesario dar curso a las renuncias presentadas por los Secretarios Regionales Ministeriales de Economía, Fomento y Reconstrucción, y realizar los nombramientos correspondientes.
+Decreto:
