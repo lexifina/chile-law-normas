@@ -1,0 +1,1 @@
+Primero. Habiendo el Ilustre Cabildo depositado sus facultades respecto de las escuelas públicas de esta ciudad en el protector jeneral don Domingo de Eyzaguirre, quedarán bajo su inmediata direccion las comprendidas en el territorio de su comision.
