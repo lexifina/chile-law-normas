@@ -1,0 +1,1 @@
+ARTICULO UNICO.- La lei sobre gratificacion a los empleados públicos se aplicará, en las proporciones que ella establece, a los sub-oficiales, soldados i asimilados del Ejército i Armada i a los guardianes de las cárceles i policías.
