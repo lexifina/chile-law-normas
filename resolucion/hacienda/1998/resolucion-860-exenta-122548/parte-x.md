@@ -1,2 +1,0 @@
-La VII Dirección Regional del SII, por resolución Nº Ex. 860, de 25 de junio de 1998, otorga, a contar del 1º del mes siguiente al de esta publicación, a Soc. Feria Agrícola Linares Ltda., Rut. Nº82.304.700-2, la calidad de agente retenedor del Impuesto al Valor Agregado del cambio de sujeto en las operaciones de ganado vivo, establecido en la resolución Nº Ex.
-2.379/98 de la Dirección Nacional, publicada en el Diario Oficial del 24.04.98.
