@@ -1,0 +1,3 @@
+1 A contar del 05 de Septiembre de 1988, aplíquese el vigesimotercer Protocolo Adicional del A.A.P. N° 26 suscrito entre Chile y Argentina, para el producto "Pellets de Soya" del ítem Naladi 23.04.0.03, con un cupo anual de 20.000 toneladas.
+2 La contabilización del cupo anual asignado en este Protocolo, será desde el 05 de Septiembre de 1988 hasta el 04.09.1989, siendo este cupo renovable automáticamente una vez cumplido el plazo antes indicado.
+3 Copia de las Actas Autenticadas que registren la negociación del producto señalado precedentemente, se encuentran depositadas en la Dirección de Asuntos Económicos Bilaterales del Ministerio de Relaciones Exteriores.
