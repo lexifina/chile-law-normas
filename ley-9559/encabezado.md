@@ -1,0 +1,3 @@
+AUTORIZA ENTREGA, EN CALIDAD DE MUTUO, A LA EMPRESA NACIONAL DE TRANSPORTES COLECTIVOS S. A., DE LA SUMA QUE SEÑALA PARA LOS FINES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
