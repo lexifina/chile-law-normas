@@ -1,0 +1,2 @@
+Por decreto exento Nº 186 de fecha 9 de julio de 1999 del Ministerio de Educación, se autorizó el funcionamiento de la carrera modificada que se indica y el otorgamiento de los títulos que se señalan, la que podrá impartirse en el Instituto Profesional Alpes, a contar del año 1999:
+Carrera: Comunicación Gráfica, conducente al título profesional de Comunicador Gráfico y título intermedio de Técnico de Nivel Superior en Diseño Gráfico (Certificado Nº 1222 del 19 de octubre de 1990). Liberada por decreto supremo de Educación Nº 972, de 1987.
