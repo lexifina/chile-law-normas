@@ -1,0 +1,1 @@
+Modifícase el Artículo Segundo del Decreto Supremo N° 612, de fecha 10 de Mayo de 1994, de Interior, en el sentido de dejar establecido que se faculta a doña Adriana Rosa Muñoz Olmedo, hermana de los beneficiarios, para cobrar las pensiones en su representación y no como se consignó en el citado documento.
