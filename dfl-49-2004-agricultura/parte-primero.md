@@ -1,0 +1,1 @@
+Artículo primero.- Créanse en la Planta de Profesionales del Instituto de Desarrollo Agropecuario siete cargos de Profesionales de grado 5º de la escala única de remuneraciones y tres cargos de Profesionales de grado 6º de la misma escala.
