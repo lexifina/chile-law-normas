@@ -1,0 +1,3 @@
+Artículo 21º: Edificaciones y Cambios de Destino en Predios Existentes. Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación que se emplacen en predios existentes que no cumplan con las superficies y frentes prediales mínimos establecidos en esta Ordenanza, se aprobarán observando el cumplimiento a las demás normas que se establecen en ella.
+Esta excepción no regirá para las actividades productivas de todo tipo, excepto Servicios artesanales, usos que deberán cumplir con las exigencias que para ellos se establezcan en cada zona.
+Los cambios de destino de la edificación existente, sólo podrán autorizarse previo cumplimiento de lo dispuesto en los Artículos 57º, 58º y 59º de la Ley General de Urbanismo y Construcciones.
