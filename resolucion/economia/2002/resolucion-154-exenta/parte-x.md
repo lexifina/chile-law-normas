@@ -1,4 +1,5 @@
-Establécese, de conformidad a lo dispuesto en el artículo 5º transitorio del Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las especies hidrobiológicas, aprobado por D.S. 319 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, el siguiente listado de laboratorios acreditados para la realización de los análisis que se exigen en ese Reglamento:
+Establécese, de conformidad a lo dispuesto en el
+artículo 5º transitorio del Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las especies hidrobiológicas, aprobado por D.S. 319 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, el siguiente listado de laboratorios acreditados para la realización de los análisis que se exigen en ese Reglamento:
 - ADL Diagnostic Chile Ltda., Castro.
 - Alitec S.A., Puerto Montt.
 - Aquatic Health Ltda., Puerto Montt.
@@ -11,6 +12,8 @@ Establécese, de conformidad a lo dispuesto en el artículo 5º transitorio del 
 - Diagnotec S.A., Puerto Montt.
 - Especialidades Técnicas Marinas S.A., Castro.
 - Fundación Chile, Puerto Montt.
+- Fundación Chile, Santiago.
+- Fundación Chile, Puerto Chacabuco.
 - Instituto de Fomento Pesquero, Coyhaique.
 - Laboratorio de Bioquímica y Virología, Facultad de
 Ciencias, Universidad de Valparaíso, Valparaíso.
