@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Emilia Leal v. de Letelier, madre del teniente de Ejército don Miguel Emilio Letelier, muerto a consecuencia de heridas que recibió en la batalla de Miraflores, derecho a disfrutar de la correspondiente pension de montepío militar.
