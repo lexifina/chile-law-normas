@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Fútbol Bajos de Mena, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 51, con fecha 10 de Octubre de 1990, ante el Notario Público de Santiago, don Kamel Saquel Zaror, y la escritura pública de fecha 04 de Junio de 1991, otorgada ante el mismo Notario Público.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación deportiva.
