@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR HASTA LA SUMA DE $ 5.000,000 EN LA CONSTRUCCION DE LA ESCUELA DE ARTESANOS DE IQUIQUE
+El Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
