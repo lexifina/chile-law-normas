@@ -1,0 +1,5 @@
+MODIFICA PLAN REGULADOR COMUNAL DE PROVIDENCIA EN CONFORMIDAD AL PLANO SECCIONAL MONSEÑOR SOTERO SANZ DE VILLALBA
+Santiago, 20 de Abril de 1987.- Hoy se decretó lo siguiente:
+Núm. 55.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No. 1.305, de 1976; los artículos 44°, 45° y 46° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550, de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio Ex. No. 375, de 19 de Febrero de 1987, de la I. Municipalidad de Providencia; el Ordinario No. 1900 1172, de 10 de Abril de 1987, del Sr. Intendente Región Metropolitana; el Ordinario No. 675, de 13 de Abril de 1987, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; la Resolución No.
+1, de 20 de Octubre de 1980, del Sr. Secretario Ministerial Metropolitano; el Ordinario No. 166, de 16 de Abril de 1987, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
