@@ -1,38 +1,37 @@
 1. Se entenderá como cultivo de tejido in vitro el cultivo de órganos, tejidos o células bajo condiciones totalmente artificiales, asépticos, en un medio nutritivo conocido y en un ambiente controlado.
 2. La propagación de cultivo de tejido vegetal in vitro, comprende los siguientes tipos de cultivos asépticos:
-* Micropropagación Cultivo y desarrollo de
+. Micropropagación Cultivo y desarrollo de
 yemas o meristemas
 (apicales o radicales) y
 posterior multiplicación
 mediante excisiones del
 tejido desarrollado.
-* Cultivo de embriones Cultivo de embriones
+. Cultivo de embriones Cultivo de embriones
 vegetales inmaduros
 aislados o diferenciados
 a partir de células
 somáticas.
-* Cultivo de gametos Cultivos de órganos
+. Cultivo de gametos Cultivos de órganos
 reproductivos aislados
 (androceos y gineceos).
-* Cultivo de callos Cultivo de tejido vegetal
+. Cultivo de callos Cultivo de tejido vegetal
 compuesto de células
 indiferenciadas y sin la
 manifestación de
 organogénesis alguna.
-* Cultivo de células
+. Cultivo de células
 aisladas Crecimiento de células
 individuales obtenidas de
 un tejido, callo o cultivo
 en suspensión.
-* Cultivo de protoplastos Cultivo de células
+. Cultivo de protoplastos Cultivo de células
 desprovistas de pared
 celular, por digestión
 enzimática.
 3. No se considerará en esta resolución plántulas u otros órganos colocados en agar u otro substrato, ni cualquier otro material que no presente signos evidentes de haber sido desarrollado in vitro.
 4. La internación al país de material vegetal producido mediante la técnica de cultivo de tejido in vitro deberá cumplir con los siguientes requisitos:
 4.1 El material vegetal debe estar amparado por un Certificado Fitosanitario Oficial otorgado por la autoridad fitosanitaria competente del país de origen, en que se consigne como Declaración Adicional, que el material a internar ha sido producido mediante la técnica de cultivo de tejido in vitro, señalando el tipo de técnica utilizada, de acuerdo a lo indicado en el número 2 de esta resolución.
-4.2 Debe venir en envases transparentes, cerrados, en condiciones asépticas y que contengan un medio de cultivo estéril. Los envases deben contar con la hermeticidad requerida para asegurar las condiciones fitosanitarias.
-Se aceptará el ingreso de material in vitro sin medio de cultivo cuando el material a importar se hubiere producido en medio líquido, mediante las técnicas de Inmersión Temporal o biorreactores, entre otras, situación que deberá ser consignado en el Certificado Fitosanitario. En esta condición el envío también deberá venir en envases herméticos y asépticos.
+4.2 Debe venir en envases transparentes, cerrados, en condiciones asépticas y que contengan un medio de cultivo estéril. Los envases deben contar con la hermeticidad requerida para asegurar las condiciones fitosanitarias. Se aceptará el ingreso de material in vitro sin medio de cultivo cuando el material a importar se hubiere producido en medio líquido, mediante las técnicas de Inmersión Temporal o biorreactores, entre otras, situación que deberá ser consignado en el Certificado Fitosanitario. En esta condición el envío también deberá venir en envases herméticos y asépticos.
 4.3. En el Certificado Fitosanitario deberá consignarse además, como Declaración Adicional, que los materiales proceden de plantas madres que han sido analizadas mediante técnicas analíticas adecuadas y encontradas libres de las plagas que se detallan a continuación para cada especie, indicando la técnica utilizada para el diagnóstico de cada organismo:
 FRUTALES:
 Especie Fitopatógenos a Certificar
@@ -216,17 +215,18 @@ Rubus idaeus Cherry leaf roll virus (CLRV)
 (Frambueso rojo) Raspberry leaf curl virus
 (RLCV)
 Rubus procerus Raspberry ring spot virus
-(RpRSV)
-Rubus fruticosus Raspberry leaf curl virus
-(Mora europea) (RLCV)
+RpRSV)
+Rubus fruticosus Cherry leaf roll virus (CLRV)
+(Mora europea) Raspberry leaf curl virus
+(RLCV)
 Rubus occidentalis
 (Frambueso negro)
 Rubus ursinus
 (Mora californiana)
 Rubus neglectus
 Rubus phoenicolasius
-Rubus sachalinensis Raspberry ring spot virus
-(RpRSV)
+Rubus sachalinensis Cherry leaf roll virus (CLRV)
+Raspberry ring spot virus (RpRSV)
 Vaccinium corymbosum Blueberry leaf mottle virus
 (Arándano Alto) (BLMV)
 Blueberry stunt phytoplasma
@@ -254,6 +254,23 @@ disease
 (Rupestris stem pitting;
 Kober stem grooving; LN33
 stem grooving y Corky bark)
+Xylella fastidiosa
+Juglans californica,
+Juglans Sin Declaración Adicional
+cinerea, Juglans
+hindsii,
+Juglans major,
+Juglans nigra.
+Prunus cerasus X
+Prunus Cherry leaf roll virus (CLRV)
+canescens Peach latent mosaic viroid (PLMVd)
+Plum pox virus (PPV)
+Peach X disease phytoplasma
+Prunus persica
+X Prunus Peach X disease phytoplasma
+davidiana Plum pox virus (PPV)
+(Nemaguard) Peach yellows phytoplasma
+Peach latent mosaic viroid (PLMVd)
 Xylella fastidiosa
 CULTIVOS Y HORTALIZAS:
 Especie Fitopatógenos a Certificar
@@ -356,6 +373,18 @@ Hydrangea spp.
 aethiopica (Cala)
 Impatiens spp.
 (Alegría del Hogar)
+Agastache spp. Otocanthus spp.
+Ageratum
+houstonianum Pentas lanceolata
+Aruncus spp. Peperomia spp.
+Calibrachoa spp. Philodendron spp.
+Diascia spp. Potentilla nepalensis
+Heuchera spp. Tagetes patula
+Heucherella spp. Tiarella spp.
+Lantana spp. Verbena spp.
+Nolana humifusa,
+N. paradoxa Viola spp. (excepto V. arvensis)
+Osteospermun spp. Zantedeschia aethiopica
 5. En caso de envíos que procedan de países que se encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
 6. El ingreso de aquellas especies no incluidas en la presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
 7. Los híbridos interespecíficos no señalados expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
@@ -368,7 +397,7 @@ Para aquellos híbridos en que al menos una de las especies que lo constituyen n
 11. El envío deberá ser remitido al Depósito Particular debidamente sellado y bajo responsabilidad del importador, debiendo ser abierto solamente en presencia de un inspector del Servicio.
 12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del envío al país.
 13. Al momento de la recepción en el Depósito Particular, los profesionales de la Oficina del Servicio procederán a captar muestras por especie y variedad/clon, para ser analizadas en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de las plagas establecidas como Declaración Adicional. Para tal objeto se tomará como base la siguiente tabla logarítmica de muestreo:
-* TABLA DE MUESTREO PARA MATERIAL IN VITRO, POR ESPECIE Y VARIEDAD O CLON.
+. TABLA DE MUESTREO PARA MATERIAL IN VITRO, POR ESPECIE Y VARIEDAD O CLON.
 Número de Número de
 plántulas plántulas
 del envío a captar
