@@ -1,0 +1,3 @@
+1. Concédese personalidad jurídica a la entidad denominada "Club Deportivo El Cacique de Buin", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 12, con fecha 3 de febrero de 1984 y las escrituras públicas otorgadas el 22 de noviembre de 1985 y el 13 de agosto de 1986, todos ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
+3. Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
