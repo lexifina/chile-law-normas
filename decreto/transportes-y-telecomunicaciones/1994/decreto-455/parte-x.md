@@ -1,0 +1,5 @@
+1. Modifícase la concesión de Servicio Público de Repetidora Comunitaria URC-convencional, otorgada a doña María Patricia Mackenney Schmauk, chilena, casada, licenciada en química, cédula de identidad y RUT. N° 6.213.672-3, con domicilio en calle José Menéndez N° 177, Comuna de Punta Arenas, XII Región, en adelante la concesionaria, mediante el Decreto Supremo N° 146 de 1986, del Ministerio de Transportes y Telecomunicaciones, en el sentido que se indica en el numerando siguiente.
+2. La modificación de concesión tiene por objeto reemplazar las frecuencias individualizadas en el Decreto Supremo N° 146 de 1986, del Ministerio de Transportes y Telecomunicaciones, con la finalidad de evitar interferencias entre el Sistema de Repetidora Comunitaria y el canal 7 de televisión de Chilevisión, en la ciudad de Punta Arenas.
+Frecuencias que se eliminan (Tx, Rx) 168,225 - 173,200 MHz.
+Frecuencias nuevas (Tx, Rx) 149,175 - 154,150 MHz.
+La peticionaria tendrá un plazo de 6 meses para realizar los cambios técnicos. Plazo que será contado desde la fecha de publicación en el Diario Oficial del presente Decreto.
