@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional de la VI Región, publíquese en el Diario Oficial y archívese.- Alejandro Mejía Correa, Alcalde.- Guillermo Chacón Belloni, Secretario Municipal.
