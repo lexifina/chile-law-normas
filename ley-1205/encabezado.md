@@ -1,0 +1,2 @@
+Lei de Presupuestos para 1899 Lei núm. 1,205.-
+Por cuanto el Congreso Nacional ha prestado su aprobacion al proyecto de lei de presupuestos de gastos de la Administracion Pública para el presente año, ascendente a sesenta i cinco millones doscientos cincuenta i nueve mil quinientos setenta i tres pesos i nueve centavos en moneda corriente, i a veintinueve millones doscientos cuarenta i seis mil setecientos treinta i nueve pesos setenta i seis centavos, en moneda de oro de dieziocho peniques, distribuido en la forma siguiente:
