@@ -1,0 +1,1 @@
+1.- Rectifíquese la resolución ministerial No. 45 de fecha 16 de Marzo de 1992, en el sentido de cambiar la fecha de la junta general extraordinaria de socios que aprobó la reforma de los estatutos de la Sociedad Cooperativa de Ahorro "Somnaval Ltda.", por 20 de Febrero de 1992, sustituyéndose la expresión "20 de Enero de 1992" por "20 de Febrero de 1992".
