@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al visitador de escuelas jubilado, don Pedro P. Morales Vera el aumento de su pension de jubilacion hasta el monto íntegro del sueldo de que gozaba a la fecha de su jubilacion. El aumento rejirá desde la publicacion de esta lei en el Diario Oficial.
