@@ -1,0 +1,1 @@
+Artículo único: Declárase Santuario de la Naturaleza la "Capilla de Mármol", con una superficie aproximada de 50 hectáreas, ubicada en la comuna de Río Ibáñez, Pronvicia del General Carrera, XI Región de Aysén.
