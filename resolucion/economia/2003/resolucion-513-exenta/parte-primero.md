@@ -1,0 +1,1 @@
+Artículo primero: El fondo de revalorización del capital propio, generado por la aplicación de las normas de corrección monetaria que regulan al sector cooperativo, deberá distribuirse en el mismo ejercicio en que este se determinó, lo que deberá registrarse en el balance respectivo.
