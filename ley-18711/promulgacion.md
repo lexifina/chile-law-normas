@@ -1,0 +1,6 @@
+JOSE TORIBIO MERINO CASTRO, Almirante, Comandante en Jefe de la Armada, Miembro de la Junta de Gobierno.- FERNANDO MATTHEI AUBEL, General del Aire, Comandante en Jefe de la Fuerza Aérea, Miembro de la Junta de Gobierno.- RODOLFO STANGE OELCKERS, General Director de Carabineros, Miembro de la Junta de Gobierno.- HUMBERTO GORDON RUBIO, Teniente General, Miembro de la Junta de Gobierno.
+Por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en señal de promulgación.
+Llévese a efecto como ley de la República.
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.
+Santiago, 25 de Mayo de 1988.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Rodolfo Ugarte Ugarte, Coronel de Aviación (A), Subsecretario de Aviación.
