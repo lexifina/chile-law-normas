@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo Comercial A - 29", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento profocolizado bajo el Nº 40, con fecha 11 de noviembre de 1986 y la escritura pública otorgada el 01 de septiembre de 1987, ante los Notarios Públicos de Santiago, don Hernán Blanche Sepúlveda y don Alberto Herman Montauban, suplente de don Gonzalo de la Cuadra Fabres, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Deceto Ley Nº 349, de 1974, y sus modificaciones.
