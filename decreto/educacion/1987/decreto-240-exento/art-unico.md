@@ -1,0 +1,1 @@
+Artículo único: Denomínase "José Miguel Carrera y Verdugo" a la Escuela Básica G No. 46 de Bahía Chilota, comuna de Porvenir, provincia Tierra del Fuego, XII Región de Magallanes y La Antártica Chilena.
