@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comité Chileno del Consejo Económico de la Cuenca del Pacífico" que también podrá usar la sigla "CHPBEC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de diciembre de 1989 y 22 de junio de 1990, otorgadas ante el Notario Público de Santiago, don José Musalem Saffie.
