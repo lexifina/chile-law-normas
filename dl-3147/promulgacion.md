@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- CESAR MENDOZA DURAN, General Director de Carabineros.- RAUL LOPEZ SILVA, Vicealmirante, Comandante en Jefe de la Armada y Miembro de la Junta de Gobierno subrogante.- JAVIER LOPETEGUI TORRES, General de Aviación, Comandante en Jefe de la Fuerza Aérea y Miembro de la Junta General de Gobierno subrogante.-
+Mónica Madariaga Gutiérrez, Ministro de Justicia.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Francisco José Folch Verdugo, Subsecretario de Justicia.
