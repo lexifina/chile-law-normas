@@ -1,0 +1,3 @@
+NOMBRA A DON MARIO DAVID MEZA MALDONADO COMO RECTOR DE LA UNIVERSIDAD DE ATACAMA
+Núm. 565.- Santiago, 26 de octubre de 1998.- Visto: Lo dispuesto en el D.F.L. Nº 151, de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 879 de 1994; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; oficio Segpres Nº 1.034, de 19 de octubre de 1998; Carta de 14 de octubre de 1998 del Presidente de la H. Junta Directiva de la Universidad de Atacama; decreto exento Nº 638 de 28 de agosto de 1998 de Rector de la Universidad de Atacama; Acta Comité Electoral de 28 de agosto de 1998 de la misma Universidad,
+D e c r e t o:
