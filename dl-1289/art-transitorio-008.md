@@ -1,1 +1,0 @@
-Artículo 8º.- La presente ley regirá desde la fecha de su publicación. Sin embargo, la incorporación de los Municipios al nuevo régimen se hará por decreto supremo, sin que este proceso pueda extenderse a una fecha posterior al 1º de Enero de 1977.
