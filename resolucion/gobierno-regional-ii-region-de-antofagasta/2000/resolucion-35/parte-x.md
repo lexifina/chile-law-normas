@@ -1,0 +1,3 @@
+1.- Promúlguese el ''Seccional Modificatorio al Plan Regulador de Tocopilla - Proyecto Emisario Submarino de Essan Cambio de Uso de Suelo Planta Elevadora Sur - de Tocopilla''.
+2.- Publíquese por la I. Municipalidad de Tocopilla, el texto íntegro de la presente resolución y la ordenanza del Plan Regulador en mención en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+3.- Archívese un ejemplar del plano respectivo en el Conservador de Bienes Raíces de Antofagasta, Dirección de Obras de la I. Municipalidad de Tocopilla, Secretaría Regional Ministerial de Vivienda y Urbanismo, Consejo Regional y otro en el Gobierno Regional de Antofagasta.
