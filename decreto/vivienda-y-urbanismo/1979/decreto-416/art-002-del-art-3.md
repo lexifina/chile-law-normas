@@ -1,0 +1,1 @@
+Artículo 2º.- Deróganse las disposiciones de la Ordenanza Local del Plan Seccional "Chinchorro Norte", aprobado por DS. Nº 614 (V. y U.), de 1971, que sean contrarias o incompatibles con las disposiciones de la presente Ordenanza Local.

@@ -1,0 +1,1 @@
+Artículo 3º.- Límites del Plano Seccional: Los límites del Plano Seccional "Chinchorro Norte SVUT-129", están indicados en el plano SVUT-129 y quedan definidos por el polígono a, b, c, d, e, f, g, h y a.
