@@ -1,0 +1,1 @@
+ARTICULO 16. Las bombas bencineras y las estaciones de servicio automotriz podrán localizarse en todas las Zonas establecidas por el presente Plan Regulador, con la excepción de las zonas Z.1 y Z.2 y deberán cumplir con las disposiciones de la Ordenanza del Plan Intercomunal de Santiago, D.S. Nº 81 de fecha 28 de Mayo de 1987.

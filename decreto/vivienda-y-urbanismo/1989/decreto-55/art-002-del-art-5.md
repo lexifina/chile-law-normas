@@ -1,0 +1,1 @@
+ARTICULO 2° El área territorial en que se aplicará el Plan corresponde al área urbana de la comuna de Peñalolén delimitada por la poligonal cerrada que une los puntos 1 al 8 graficados en el Plano, cuya descripción se indica en el Artículo 6 de la presente Ordenanza.
