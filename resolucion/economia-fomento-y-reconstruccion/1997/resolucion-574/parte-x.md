@@ -1,3 +1,0 @@
-Por Resolución Nº 574, de 22 de abril de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA GERMANIA S.A., para ampliar las actividades de pesca, con la nave "Costa Grande 7".
-Fíjase como zona de operación de la nave individualizada en el numeral precedente el litoral de la X Región, por fuera del área de reserva artesanal, donde podrá extraer los siguientes recursos hidrobiológicos: Anchoveta, Caballa, Jurel, Sardina común y Sardina, mediante red de cerco.
-Deniégase la autorización solicitada por la peticionaria respecto de las áreas de pesca y recursos hidrobiológicos no contemplados en la presente Resolución, en virtud de los informes técnicos y normas legales y reglamentarias.
