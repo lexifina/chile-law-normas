@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Comercial suscrito el 2 de septiembre de 1992 entre los Gobiernos de las Repúblicas de Chile y de Indonesia; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
