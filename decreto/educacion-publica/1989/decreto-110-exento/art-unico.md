@@ -1,0 +1,1 @@
+Artículo único: Amplíase la autorización de funcionamiento al Instituto Profesional DUOC, otorgada por Decreto Exento No. 3 de 1983, a la sede que los organizadores mantienen en la ciudad de Viña del Mar, calle Libertad No. 342. Se hace extensivo para esta sede el reglamento y las condiciones para el otorgamiento de los títulos profesionales aprobados por el Decreto mencionado.
