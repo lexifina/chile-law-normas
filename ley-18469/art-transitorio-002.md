@@ -1,0 +1,1 @@
+Artículo 2°.- Los trabajadores que a la fecha de vigencia de esta ley se encuentren acogidos a reposo preventivo, de acuerdo con la ley N° 6.174, continuarán gozando de dicho reposo en la forma y por el plazo otorgado.
