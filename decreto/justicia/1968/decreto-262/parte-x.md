@@ -1,0 +1,3 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "CLUB DE LEONES DE RENCA", con domicilio en la comuna de Renca del departamento de Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas diecisiete de Agosto de mil novecientos sesenta y siete y veintitrés de Enero de mil novecientos sesenta y ocho, otorgadas ante el notario de Santiago don Herman Chadwick Valdés.
+3.o- Se declara que la corporación de que se trata quedará sometida a las facultades inspectivas que correspondan al Ministerio de Educación respecto de la educación que se imparta y establecimientos educacionales que se creen.
