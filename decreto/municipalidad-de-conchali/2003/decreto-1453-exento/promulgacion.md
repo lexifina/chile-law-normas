@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a los Departamentos Municipales y Tesorería Municipal. Hecho, archívese.- Carlos Sottolichio Urquiza, Alcalde.- Adela Fuentealba Labbé, Abogada, Secretaria Municipal.
