@@ -1,13 +1,11 @@
 1º.- Déjase sin efecto el DS Nº 833, de 28 de agosto de 2001, de este Ministerio, devuelto sin tramitar por la Contraloría General de la República.
 2º.- Déjanse sin efecto los nombramientos de presidentes titulares y suplentes, en los Tribunales Especiales de Alzada de los Bienes Raíces de la Primera y de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Punta Arenas, efectuadas por decreto supremo de Hacienda Nº 369, de 14 de mayo de 2002, publicado en el Diario Oficial de 6 de julio del 2002, designándose en su reemplazo en las calidades que se señalan a los señores Ministros de la Ilustrísima Corte de Apelaciones de Punta Arenas que a continuación se indican:
-Tribunal Especial de Alzada de los Bienes Raíces de la
-Primera Serie:
+Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie:
 Presidente:
 Titular: Don Hugo Faúndez López RUT Nº 4.015.863-4
 Suplente: Doña Virginia Bravo
 Saavedra RUT Nº 3.187.914-0
-Tribunal Especial de Alzada de los Bienes Raíces de la
-Segunda Serie:
+Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie:
 Presidente:
 Titular: Don Renato Campos
 González RUT Nº 5.145.437-5
