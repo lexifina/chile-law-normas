@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, al Ministro de la Corte de Apelaciones de Santiago, don José Toribio Marin, para los efectos de su jubilacion, diez años, dos meses, trece dias durante los cuales desempeño el cargo de Defensor de Menores, Ausentes y Obras Pías de Curicó".
