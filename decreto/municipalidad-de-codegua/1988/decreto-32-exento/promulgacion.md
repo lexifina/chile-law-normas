@@ -1,1 +1,0 @@
-2°.- Anótese, publíquese en el Diario Oficial, comuníquese a Depto. Finanzas, Sub - Depto. Tránsito y Rentas Municipales, archívese.- Guillermo Pérez de Arce Letelier, Alcalde.- Carlos Enrique Correa Ríos, Secretario Municipal.
