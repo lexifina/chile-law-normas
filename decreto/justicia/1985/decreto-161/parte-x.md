@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Rotary Club de Loncoche.", con domicilio en la provincia de Cautín, de la Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 14 de Mayo y 03 de Noviembre de 1984, otorgadas ante los Notarios Públicos de Temuco, don Venancio Lisboa Echeverría y don Sergio Cantuarias Vivian, suplente del anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
