@@ -1,0 +1,1 @@
+Artículo 2°.- Para dar cumplimiento a lo dispuesto en el decreto ley y en este Reglamento, se entenderán modificados y/o suplementados los presupuestos de las instituciones afectadas por ellos, sin sujeción a las limitaciones que establece el decreto con fuerza de ley N.o 47, de 1959.
