@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en el artículo 3° de la ley N° 13.678, de 19 de Noviembre de 1959, la frase: "en la construcción del edificio municipal", por la siguiente: "en la adquisición o construcción de un edificio destinado a la Municipalidad".
