@@ -1,0 +1,1 @@
+1º- Modifícase la resolución exenta Nº 4.586, de este Ministerio, de 2002, en el sentido de reemplazar en su número 12 resolutivo, las fechas establecidas para el "período de postulación" respectivo, el que en definitiva se extenderá "desde el 2 y hasta el 20 de diciembre de 2002, ambas fechas inclusive".
