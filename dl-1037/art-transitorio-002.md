@@ -1,0 +1,1 @@
+Artículo 2º.- Las partidas de los presupuestos vigentes que correspondan al Servicio de Agua Potable El Canelo, se considerarán en lo sucesivo como formando parte del presupuesto de la Empresa de Agua Potable de Santiago.
