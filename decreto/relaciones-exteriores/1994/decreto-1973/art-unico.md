@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las Medidas de Conservación de los Recursos Vivos Marinos Antárticos N°s 18/XIII; 29/XIII; 76/XIII; 77/XIII; 78/XIII; 79/XIII; 80/XIII; 81/XIII; 82/XIII; 84/XIII; 85/XIII; 86/XIII, y 87/XIII, adoptadas por la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos en su Decimotercera Reunión, celebrada en Hobart, Australia, entre el 26 de octubre y el 4 de noviembre de 1994.
+El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Medidas de Conservación señaladas en este artículo.
