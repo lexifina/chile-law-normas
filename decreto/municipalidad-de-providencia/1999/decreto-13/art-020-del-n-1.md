@@ -1,0 +1,3 @@
+Artículo 20: Efectuada la solicitud de inscripción, el Secretario Municipal notificará, dentro de los tres días hábiles siguientes, a la organización correspondiente su inscripción o cuando corresponda el rechazo de la solicitud.
+Tratándose de entidades de los estamentos señalados en las letras c), d) y e) del artículo 5 de este Reglamento, se notificará dentro de los 3 días hábiles de efectuada la calificación por el Concejo de su inscripción o rechazo de la misma.
+El Secretario Municipal rechazará la solicitud de inscripción si el interesado no cumple con los requisitos establecidos en el presente Reglamento o no acompaña los documentos que señale el decreto alcaldicio que dispone abrir el registro.

@@ -1,0 +1,1 @@
+Artículo 34: En la Asamblea Constitutiva el Secretario Municipal procederá a dar lectura a las actas de las respectivas asambleas en que se eligieron los consejeros de los respectivos estamentos, se elegirá al vicepresidente del Consejo de entre sus miembros.

@@ -1,0 +1,1 @@
+Artículo 8: Los integrantes del Consejo Económico y Social Comunal se denominarán consejeros, durarán cuatro años en sus cargos y se elegirán en conformidad a las normas y procedimientos que se establecen en los artículos siguientes. Los cargos de consejeros no darán lugar a ningún tipo de estipendio por su desempeño.
