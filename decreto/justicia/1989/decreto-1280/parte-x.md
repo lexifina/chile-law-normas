@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Norte Grande", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de julio de 1987, 02 de mayo de 1988 y 16 de junio y 30 de agosto de 1989, otorgadas ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández.
