@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha, a don José Martín Manterola Urzúa en el cargo de Subsecretario de Previsión Social, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
