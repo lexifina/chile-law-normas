@@ -1,0 +1,2 @@
+Artículo 11 bis: Los vehículos comerciales livianos cuya primera inscripción en el Registro de Vehículos Motorizados se solicite a contar del 1º de septiembre de 1998, sólo podrán circular en la Región Metropolitana, si son mecánicamente aptos para cumplir con los niveles máximos de emisión señalados en el artículo 4º, considerando un nivel máximo de emisión para NOx de O,75.
+Les serán además aplicables las normas de rotulación, revisiones, distintivos y demás de este decreto.
