@@ -1,0 +1,1 @@
+Exclúyese de la Primera Nónima Nacional de Síndicos, fijada por Decreto Supremo de Justicia No. 138, de 1983, a don Juan Manuel Casanueva Prendez, por haber sido nombrado como Agregado Comercial en la Embajada de Chile en París, Francia, según Decreto No. 500, de fecha 03 de junio de 1985, del Ministerio de Relaciones Exteriores.
