@@ -1,0 +1,2 @@
+Artículo cuarto.- Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° del Estatuto del Centro de Madres "Amor y Esperanza" (cambió de nombre por resolución 54 de 1976, Diario Oficial 29.495 de 1976), Unidad Vecinal No. 13 (ex - 19), Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 759 de 11 de Junio de 1973, Diario Oficial 28.613 de 1973, Expediente 9.316, Región Metropolitana.
+Inscríbase en los registros correspondientes.
