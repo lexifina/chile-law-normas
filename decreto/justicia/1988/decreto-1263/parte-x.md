@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de la Ciencia Cristiana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de junio de 1987 y 08 de agosto y 02 de noviembre de 1988, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera, y don Eduardo Pinto Peralta, las dos últimas.
