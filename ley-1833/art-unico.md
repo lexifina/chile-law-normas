@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por una sola vez, una gratificacion de treinta por ciento, sobre los sueldos percibidos durante el año de 1905, a los empleados de la Secretaría i Redaccion de Sesiones del Senado i de la Cámara de Diputados i a los de la Biblioteca del Congreso.
