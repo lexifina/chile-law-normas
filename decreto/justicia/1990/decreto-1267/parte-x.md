@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Rocas de Santo Domingo", "Cordesando", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 03 de agosto de 1989 y 18 de julio de 1990, otorgadas ante los Notarios Públicos de Santiago, don Aliro Veloso Muñoz y don Fernando Opazo Larraín, respectivamente.
