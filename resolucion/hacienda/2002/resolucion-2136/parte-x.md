@@ -1,0 +1,1 @@
+1.- Rectifícase la resolución interna Nº 1.980 de 2 de julio de 2002, publicada en el Diario Oficial de 13 de julio de 2002, sobre designación de Abogado del Servicio de Tesorerías, en el sentido que el nombre correcto de la persona en ella designada, es Eduardo Horacio Solís Grau, RUT 7.710.035-0.
