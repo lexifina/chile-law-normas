@@ -1,0 +1,1 @@
+Segundo.- Apruébase el Plano de la Reserva Forestal "Lago Cochrane" que se encuentra acompañado entre los antecedentes de este decreto, plano que deberá archivarse en el Departamento Forestal bajo el N° 103.
