@@ -1,0 +1,3 @@
+1°.- Concédese personalidad jurídica a la corporación denominada "Club Internacional", con domicilio en la comuna de Las Condes, del departamento de Santiago.
+2°.- Apruébanse los estatutos por los cuales se ha de regir dicho club, en los términos en que dan testimonio las escrituras públicas de fechas cinco de Diciembre de mil novecientos sesenta y dos y treinta y uno de Marzo de mil novecientos sesenta y cuatro, otorgadas ante el notario de Santiago don José Valdivieso Muñoz.
+3°.- Se declara que podrá permitirse el expendio de bebidas alcohólicas dentro del recinto social únicamente a los socios de dicho club.
