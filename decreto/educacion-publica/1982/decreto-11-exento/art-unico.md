@@ -1,0 +1,1 @@
+Artículo Unico.- Eliminase en el artículo único del Decreto Exento N° 290, de 10 de Diciembre de 1981, la siguiente frase: "dependiente de la Corporación de Fomento de la Producción y el Servicio de Cooperación Técnica".
