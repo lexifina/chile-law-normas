@@ -1,0 +1,9 @@
+ESTABLECE LIMITES DE DESEMBARQUE DEL RECURSO JUREL DESTINADO A CONSUMO HUMANO DIRECTO DURANTE VIGENCIA DE VEDA BIOLOGICA
+Núm. 303.- Valparaíso, 21 de marzo de 2000.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones; el DFL Nº5, de 1983 y sus modificaciones; los decretos exentos Nºs. 56 y 101, de 2000, ambos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº520, de 1996, de la Contraloría General de la República; la resolución Nº302, de 2000, del Servicio Nacional de Pesca.
+Considerando:
+Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos que existen en la nación.
+Que el decreto exento Nº56, del 25 de enero de 2000, del Ministerio de Economía, Fomento y Reconstrucción, estableció una veda biológica de reclutamiento para el recurso Jurel (Trachurus murphyi), en el área comprendida entre el límite norte de la III Región y el límite sur de la X Región, la que rige desde las 00:00 horas del día 25 de enero de 2000 hasta las 24 horas del día 15 de abril de 2000.
+Que el decreto exento Nº101, de fecha 21 de marzo de 2000, del Ministerio de Economía, Fomento y Reconstrucción, autoriza las actividades extractivas de procesamiento y elaboración del recurso Jurel (Trachurus murphyi) para consumo humano directo, durante el período de vigencia de la veda biológica establecida en el decreto exento antes señalado.
+Que la resolución Nº302, de fecha 21 de marzo de 2000, del Servicio Nacional de Pesca, establece procedimientos para el control de las actividades extractivas, procesamiento y elaboración del recurso Jurel para el consumo humano directo.
+Que corresponde al Servicio Nacional de Pesca establecer los procedimientos y mecanismos de control, que permitan el cumplimiento de la normativa vigente.
+R e s u e l v o:
