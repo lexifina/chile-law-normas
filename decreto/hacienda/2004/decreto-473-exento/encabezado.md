@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA SEGUNDA FERIA INMOBILIARIA Y TECNOLOGICA DE LA CONSTRUCCION "FINTEC 2004"
+Núm. 473 exento.- Santiago, 30 de julio de 2004.- Vistos: el oficio Ord. Nº 1.509, de 26 de julio de 2004, del Ministerio de Vivienda y Urbanismo, la solicitud del Presidente del Consejo Regional Temuco, de la Cámara Chilena de la Construcción, y lo dispuesto en la ley Nº 11.534, en el decreto Nº 159, de 1979, del Ministerio de Hacienda, en el decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
