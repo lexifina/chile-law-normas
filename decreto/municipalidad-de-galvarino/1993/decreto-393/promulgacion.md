@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los departamentos pertinentes y archívese.- Eduardo Quilodrán Sepúlveda, Alcalde.- Clara Neculhueque Marín, Secretaria Municipal.
