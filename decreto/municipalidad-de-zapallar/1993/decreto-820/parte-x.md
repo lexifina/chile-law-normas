@@ -1,0 +1,2 @@
+Prorrógase por tres meses la postergación de Permisos de Subdivisión, Loteo o Urbanización Predial y Construcciones en el sector de Cachagua indicado en el Decreto Alcaldicio N° 875/92, afectado por estudios sobre modificaciones del Plan Regulador Comunal de Zapallar, a contar de la fecha de Toma de Razón por Contraloría.
+Publíquese el presente Decreto, en un diario de circulación de la Comuna y en Diario Oficial.
