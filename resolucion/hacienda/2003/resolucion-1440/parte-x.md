@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Diego Lazen Jofré, RUT 7.048.335-1, Profesional grado 9º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías a contar del 14 de julio de 2003, con competencia en todas las comunas de la Región Metropolitana.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la Región Metropolitana.
