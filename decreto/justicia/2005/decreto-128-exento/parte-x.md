@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social Cautín", que podrá usar también el nombre "O.N.G. Cautín", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº66, con fecha 23 de marzo de 2004, y las escrituras públicas de fecha 17 de mayo y 26 de octubre de 2004, todos otorgados, en la Notaría Pública de Temuco, de don Jorge Elías Tadres Hales.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
