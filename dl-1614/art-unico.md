@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en el inciso segundo del artículo 76 de la ley N° 10.383, modificado por el N° 2 del artículo único del decreto ley N° 1.384, de 1976, la frase "de las imposiciones efectuadas" por la siguiente: "de los salarios respectivos".
