@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 1.356, DE 1975 Santiago, 25 de Octubre de 1991.- Hoy se decretó lo que sigue:
+Núm. 1.059.- Visto: Lo dispuesto en el artículo 2° del Decreto Ley N° 1.080, de 1975, en el Artículo 3° del Decreto Supremo N° 1.088, de Interior, de 1975, Reglamentario del texto legal citado; en el Decreto Ministerial N° 1.356, de 1975, del Ministerio del Interior, publicado en el Diario Oficial de 29 de Enero de 1976 y considerando la necesidad de compatibilizar en mejor forma las normas sobre administración y manejo del Fondo de Solidaridad Nacional con las normas de regionalización del país,
+vengo en dictar el siguiente Decreto:
