@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo Financiero suscrito entre los Gobiernos de las Repúblicas de Chile y Francia el 25 de semptiebre de 1991, para financiar la compra en Francia de bienes y servicios franceses.
