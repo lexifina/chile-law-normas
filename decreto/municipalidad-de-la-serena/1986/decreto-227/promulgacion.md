@@ -1,0 +1,1 @@
+Anótese, publíquese e infórmese al señor Intendente de la IV Región Coquimbo, comuníquese a quienes corresponda y archívese.- Lowry Bullemore Castro, Alcalde de La Serena.- Adriana Valeria Peñafiel Villafañe, Secretario Municipal.
