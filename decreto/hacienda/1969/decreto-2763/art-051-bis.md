@@ -1,0 +1,2 @@
+ARTICULO 51 bis.- Las cantidades que correspondan a pagos indebidos o en exceso, a título de impuestos, podrán ser imputadas de oficio por el Servicio a la cancelación de cualquier impuesto del mismo período cuyo pago se encuentre pendiente, en los casos que se dicte una ley que modifique la base imponible o los elementos necesarios para determinar un tributo, y ella dé lugar a la rectificación de las declaraciones ya presentadas por los contribuyentes.
+La imputación podrá efectuarse con la sola emisión de las notas de créditos que extienda dicho Servicio.
