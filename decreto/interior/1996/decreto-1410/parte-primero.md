@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a don Renato de Jesús Millas Correa, una Pensión equivalente a un y medio ingresos mínimos mensuales, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
