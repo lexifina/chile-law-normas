@@ -1,0 +1,1 @@
+Artículo primero: Declárase como afectada por la catástrofe derivada de los fuertes temporales de lluvias acaecidos en la zona central del país a la comuna de Placilla de la VI Región del Libertador General Bernardo O'Higgins.
