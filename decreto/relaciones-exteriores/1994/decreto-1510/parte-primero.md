@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de Chile decide dar estricto y fiel cumplimiento a la resolución 944, de 29 de septiembre de 1994, del Consejo de Seguridad de la Organización de las Naciones Unidas, por la cual se anulan las medidas relativas a Haití establecidas en las Resoluciones 841, de 1993; 873, de 1993, y 917, de 1994, del citado Consejo.
