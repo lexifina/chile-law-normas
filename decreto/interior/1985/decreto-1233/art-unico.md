@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos lo, 3°' 45°' 46° y 50° del Estatuto de la Junta de Vecinos "Juan Papic", Unidad Vecinal No. 23, (ex-22), Comuna de Antofagasta aprobados por DS de Interior No. 1.574, de fecha 16 de Octubre de 1970 y publicado en el Diario Oficial No. 27.786, de 02 de Noviembre de 1970, expediente No. 1683/70, II Región.
+Inscríbase en los registros correspondientes.
