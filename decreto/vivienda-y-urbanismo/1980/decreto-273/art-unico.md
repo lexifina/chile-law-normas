@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº 268, (V. y U.), de 1975, en el sentido de reemplazar el texto de la letra b) del artículo 8º por el siguiente nuevo texto:
+"b) Que ni él ni su cónyuge han sido ni son propietarios de una vivienda, dejándose constancia del cumplimiento de este requisito en la escritura de compraventa. No se aplicará lo anterior en el caso de viviendas objeto de expropiaciones o de demoliciones ordenadas por la autoridad pública y siempre que ni el postulante ni su cónyuge fueren propietarios de otra vivienda, y".
+Por razones de urgencia, la Contraloría General de la República tramitará el presente decreto en el plazo de cinco días.
