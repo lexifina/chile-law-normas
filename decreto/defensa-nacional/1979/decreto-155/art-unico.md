@@ -1,0 +1,1 @@
+Artículo único.- A contar del 20 de Agosto de 1979, los restos mortales del Libertador, General don Bernardo O'Higgins Riquelme, permanecerán en el sitio denominado "Plaza del Libertador, General O'Higgins, Altar de la Patria".
