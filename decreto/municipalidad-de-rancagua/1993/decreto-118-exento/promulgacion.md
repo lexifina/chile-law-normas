@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional de la VI Región, publíquese en el Diario Oficial y archívese.- Esteban Valenzuela Van Treek, Alcalde de Rancagua.- Carlos Morales Lara, Secretario Municipal.
