@@ -1,0 +1,2 @@
+1°.- Modifícanse las resoluciones exentas N° 1.506 y N° 1.507, ambas de este Ministerio, de 1996, en sus partes correspondientes, en el sentido de que el "período de postulación" para los llamados mencionados en los considerandos a) y b) de esta resolución, se extenderá desde el 27 de mayo de 1996 hasta el 12 de julio de 1996, ambas fechas inclusive".
+2°.- Déjase constancia que al efectuar esta modificación, dichas resoluciones, en sus restantes partes, mantienen su vigencia.
