@@ -1,0 +1,1 @@
+Artículo 5.o Se faculta al Presidente de la República para refundir en un solo texto, dándole numeración de ley, las disposiciones contenidas en la presente ley y las que sean atinentes a los sueldos, gratificaciones y demás remuneraciones del personal de Carabineros de Chile".
