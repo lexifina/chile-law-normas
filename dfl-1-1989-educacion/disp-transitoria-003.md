@@ -1,0 +1,1 @@
+TERCERO: Los nombramientos de funcionarios superiores que estuvieren vigentes a la fecha en que entre a regir el presente Estatuto, subsistirán por todo el tiempo que falte para completar el período de duración en el cargo respectivo que establecen estos Estatutos.
