@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la viuda e hijas solteras de don Francisco Sayago Moreno, ex-Administrador de la Tercera Zona de los Ferrocarriles del Estado, una pensión de ocho mil pesos al año, que le será pagada por dicha Empresa, con arreglo a la Ley de Montepío Militar.
