@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de diezisiete mil cuatrocientos ochenta i tres pesos noventa i siete centavos en la terminacion de una escuela pública en Quirihue.
