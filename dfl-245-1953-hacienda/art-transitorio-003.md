@@ -1,1 +1,1 @@
-Artículo 3.o.- Aquellos patrones que en virtud de convenios colectivos u otros pactos conceden derecho a asignación familiar por beneficiarios distintos de los indicados en el artículo 2.o de este decreto con fuerza de ley, deberán atenerse a lo estipulado en esos convenios.
+Artículo 3° Aquellos patrones que en virtud de convenios colectivos y otros pactos conceden derecho a asignación familiar por beneficiarios distintos de los indicados en el artículo 2° de este decreto con fuerza de ley, deberán atenerse a lo estipulado en esos convenios.
