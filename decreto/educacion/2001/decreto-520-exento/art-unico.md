@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el decreto exento de Educación Nº 253 de 16 de mayo de 2001, que declaró Monumento Histórico la Iglesia de Santo Domingo, ubicada en calle Gregorio Cordovez Nº 235, de La Serena, en el sentido que la provincia correcta es Elqui, y no como se consigna en dicho decreto.
