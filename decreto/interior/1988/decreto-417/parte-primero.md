@@ -1,0 +1,1 @@
+Artículo primero: Apmébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° del Estatuto de la Junta de Vecinos "Concha y Toro", Unidad Vecinal 4, Comuna de Pirque, aprobado por Decreto Supremo de Interior 1.454 de 1979, Diario Oficial 30579 de 1980, Exp. 2601, Región Metropolitana.
