@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Deportes y Recreación ELECMETAL", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los No.s. 1 y 34, con fecha 1 de Febrero y 17 de Mayo de 1985, ante los Notarios Públicos de Santiago, don Jaime Morandé Miranda, suplente de don Jaime Morandé Orrego, y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
