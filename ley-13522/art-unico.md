@@ -1,0 +1,2 @@
+"Artículo único. Reconócese, por gracia y para todos los efectos legales como servicios públicos a doña Mercedes Perez Davis y a doña Rosa Venegas Donoso, los 17 años servidos por cada una de ellas en la Junta de Auxilio Escolar de Santiago, desde el año 1941 hasta el año 1958.
+El gasto que demande la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
