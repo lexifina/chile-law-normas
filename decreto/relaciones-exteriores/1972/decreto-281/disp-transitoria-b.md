@@ -1,0 +1,1 @@
+Artículo b).- Antes del 30 de Noviembre de 1972, la Comisión, a propuesta de la Junta, aprobará las condiciones a las que deberán sujetarse las empresas multinacionales que se establezcan en el sector de servicios, especialmente banca, instituciones financieras, seguros y reaseguros, turismo, transporte, consultoría y asistencia técnica.
