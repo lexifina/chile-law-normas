@@ -1,0 +1,1 @@
+Artículo único.- Desígnase, a contar de esta fecha, a Don Juan Pablo Piñera Echenique en el cargo de Subsecretario de Hacienda, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
