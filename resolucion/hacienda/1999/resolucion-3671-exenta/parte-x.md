@@ -1,9 +1,0 @@
-1. Antes de proceder a la importación de un plaguicida autorizado, deberá realizarse un análisis de composición cuali-cuantitativo a cada lote, de cada envío de producto formulado o ingrediente activo que solicite importación al país, el que será de cargo del impor-tador.
-2. Los productos formulados en el país deberán ser analizados antes de su comercialización. El análisis será de cargo del formulador.
-3. Sin perjuicio de lo anterior, se realizará el muestreo aleatorio establecido en cualquier etapa de la comercialización, que será de cargo de este Servicio.
-4. Los muestreos y los análisis serán realizados por los laboratorios acreditados por el Servicio Agrícola y Ganadero y supervisados por éste, en el recinto primario portuario, o bien en el depósito particular autorizado. En cualquier caso deberá avisar al Servicio la fecha y características de estas acciones.
-5. Las tareas de muestreo deberán realizarse de acuerdo con lo indicado por la NCh44 sobre técnicas de muestreo por variable.
-6. Los resultados de los análisis serán enviados al Servicio. Una vez que el Servicio cuente con el resultado del análisis, de acuerdo con las tolerancias establecidas por FAO, y si éste corresponde con lo autorizado, se procederá a la importación del producto o su liberación al proceso de comercialización. Si el resultado no corresponde a lo indicado en la autorización respectiva, el producto no podrá importarse ni comercializarse, calificando el Servicio la medida a adoptar, que será de cargo del importador o del formulador, según corresponda.
-7. Los laboratorios deberán mantener, para fines de supervisión y auditoría, copia de los boletines de análisis, por un período de dos años.
-8. Las infracciones a esta resolución se sancionarán en la forma prevista en el decreto ley N° 3.557 citado.
-9. Esta resolución entrará en vigencia 180 días después de su publicación en el Diario Oficial.
