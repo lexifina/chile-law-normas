@@ -1,6 +1,0 @@
-Por Resolución No. 1.507, de 25 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña María Irma Cabrera Beroiz, R.U.T. No. 5.366.753-8, domiciliada en la ciudad de Puerto Montt, calle Andrés Bello No. 1010, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Sector Bancos de Coihuin, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 60.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1641 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice: A Latitud: 41° 30' 32,80" S Longitud: 72° 52' 02,70" W
-Vértice: B Latitud: 41° 30' 35,20" S Longitud: 72° 52' 51,60" W
-Vértice: C Latitud: 41° 30' 51,50" S Longitud: 72° 52' 02.80" W
-Vértice: D Latitud: 41° 30' 48,90" S Longitud: 72° 52' 07,30" W
-El alga provendrá de centros de cultivos autorizados o de praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
