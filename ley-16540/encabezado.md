@@ -1,0 +1,3 @@
+CONCEDE A DON MAXIMILIANO SERDIO CORDERO AMNISTIA POR LOS CASI DELITOS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
