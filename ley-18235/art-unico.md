@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 31 de diciembre de 1984, el plazo contemplado en el artículo transitorio de los decretos con fuerza de ley N°s. 6 a 32, ambos inclusive, del Ministerio de Salud, de 1980.
