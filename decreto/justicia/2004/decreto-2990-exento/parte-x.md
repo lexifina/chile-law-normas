@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Salvador Maluk y Mary Jury de Maluk", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de abril y 28 de julio de 2004, otorgadas ante el Notario Público de Viña del Mar, don Luis Enrique Tavolari Oliveros.
