@@ -1,0 +1,1 @@
+Por tanto, ordeno que se guarde i ejecute por todas las personas a quienes toque su cumplimiento, publicándose por lei e insertándose en el "Boletin".-Dado en el Palacio Directorial de Santiago de Chile, a 10 de abril de 1824.- Errázuriz.- Diego José de Benavente.- (Boletin, libro I, año 1824, pájinas 295 i 296).
