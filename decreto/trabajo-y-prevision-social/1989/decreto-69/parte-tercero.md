@@ -1,0 +1,2 @@
+Artículo tercero: El Fondo Nacional de Salud requerirá del empleador la retención de la cantidad que proceda de la remuneración del trabajador, quedando aquél obligado a enterar su valor en el Fondo dentro de los 10 primeros días del mes siguiente a aquél en que se devengaron las remuneraciones sujetas al descuento o al día siguiente hábil, si este plazo venciere el día sábado, domingo o festivo.
+Tratándose de trabajadores independientes el Fondo Nacional de Salud requerirá directamente a éstos la cantidad que corresponda, la que deberán enterar en el plazo antes señalado.
