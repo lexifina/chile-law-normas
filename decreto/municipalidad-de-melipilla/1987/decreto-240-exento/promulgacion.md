@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial y en el periódico local El Labrador, comuníquese y archívese.- Andrés Vicuña Videla, Alcalde I. Municipalidad de Melipilla.- Hernán Gutiérrez Castillo, Secretario Municipal.
