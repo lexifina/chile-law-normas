@@ -1,1 +1,1 @@
-Artículo único.- Sin perjuicio de lo dispuesto en el artículo 24 de la ley sobre el efecto retroactivo de las leyes, los procedimientos judiciales iniciados en conformidad al D. F. L. R. R. A. N.o 19, de 1963, y que se encontraren suspendidos, continuarán tramitándose de acuerdo a lo establecido en el artículo 11.o del presente texto legal.
+Artículo único.- DEROGADO
