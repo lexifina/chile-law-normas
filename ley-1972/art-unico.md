@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para invertir hasta la suma de cinco mil pesos para terminar i dotar del mobiliario i útiles necesarios la "Escuela Modelo i Jimnasio O'Higgins", de la ciudad de Chillan.
