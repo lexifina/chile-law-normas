@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO CURSO BASICO DE SEGURIDAD DE FAENAS PORTUARIAS
+Núm. 49.- Santiago, 31 de mayo de 1999.- Vistos: Lo dispuesto en el Decreto con Fuerza de Ley Nº 1 que fija el texto refundido, coordinado y sistematizado del Código del Trabajo, en su artículo 133 inciso 3º, del Decreto con Fuerza de Ley Nº 1 de 1967, Orgánico del Ministerio del Trabajo y Previsión Social; la ley Nº 19.518 de 1997, del Ministerio del Trabajo y Previsión Social, que fija el Nuevo Estatuto de Capacitación y Empleo, el artículo 32 Nº 8 de la Constitución Política del Estado, y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando: La necesidad de dictar una norma de carácter reglamentario destinada a establecer los requisitos y la duración del curso básico de seguridad para faenas portuarias.
+D e c r e t o:
+Apruébase el siguiente reglamento para la aplicación del inciso 3º del artículo 133 del Decreto con Fuerza de Ley Nº 1 que fija el texto refundido, coordinado y sistematizado Código del Trabajo, que establece el curso básico de seguridad en faenas portuarias.
