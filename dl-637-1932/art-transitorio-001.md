@@ -1,0 +1,1 @@
+Artículo transitorio. Las causas actualmente en tramitación ante los tribunales especiales, creados por los decretos-leyes N.os 100 y 314, seguirán substanciándose con arreglo al presente decreto-ley y por los tribunales que éste establece.
