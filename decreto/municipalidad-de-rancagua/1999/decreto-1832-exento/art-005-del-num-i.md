@@ -1,0 +1,1 @@
+Artículo 5º: El horario del sistema de áreas de control de estacionamiento se regirá entre las 09:00 y las 20:00 Hrs. de los días lunes a viernes y entre las 09:00 y 14:00 horas los días sábado. No regirán los días domingo y festivos.
