@@ -1,0 +1,2 @@
+"Artículo único.- Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Osvaldo Flores Weber, 7 años, 5 meses y 1 día de servicios prestados como Inspector del Internado Nacional Barros Arana, desde el 15 de Marzo de 1948 hasta el 16 de Agosto de 1955.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
