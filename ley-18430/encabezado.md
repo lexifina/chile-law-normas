@@ -1,0 +1,3 @@
+FACULTA AL BANCO CENTRAL DE CHILE PARA ADQUIRIR ACTIVOS Y ASUMIR PASIVOS DE EMPRESAS BANCARIAS ACTUALMENTE A CARGO DE DELEGADOS
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
