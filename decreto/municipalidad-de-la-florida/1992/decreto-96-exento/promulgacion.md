@@ -1,1 +1,0 @@
-Anótese, comuníquese, publíquese en el Diario Oficial conjuntamente con el No. 1.del decreto exento No. 1.670 de 29 de noviembre de 1990 y hecho,archívese.- Gonzalo Duarte Leiva, Alcalde.- Dina Castillo González, Secretaria Municipal.
