@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA DE REGISTRO DE PERSONAS JURIDICAS RECEPTORAS DE FONDOS PUBLICOS
+Sección 1ª Núm. 1.776.- Lo Barnechea, 5 de diciembre de 2003.
+Vistos y teniendo presente, la necesidad de abrir un registro de personas jurídicas receptoras de fondos públicos de la Municipalidad de Lo Barnechea, de acuerdo a lo prescrito por la ley Nº 19.862 de 8 de febrero de 2003; el decreto sección 1ª Nº 830 de 30 de agosto de 2000; lo dispuesto en los artículos 5º letra g) y 65, letra j) de la ley Nº 18.695, Orgánica Constitucional de Municipalidades; el acuerdo del Concejo Municipal adoptado en sesión ordinaria Nº 423 de fecha 2 de diciembre de 2003, que dio su aprobación a la presente ordenanza; y en uso de las facultades y atribuciones que me confieren los artículo 56 y 63 de la citada Ley Orgánica Constitucional de Municipalidades,
+Decreto:
