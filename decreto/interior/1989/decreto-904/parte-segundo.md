@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1° y 3° de los Estatutos de la Junta de Vecinos "Tauco". Unidad Vecinal No. 6 (ex-8), de la Comuna de Trehuaco, aprobados por Decreto Supremo de Interior 554 de 1984, Diario Oficial 31923 de 1984, Exp. 5081, VIII Región.
