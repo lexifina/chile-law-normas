@@ -1,0 +1,2 @@
+Desígnase a contar del 19 de mayo de 1997 a don José Luis Castro Montecinos, RUT: 8.803.280-2, como Director de la Empresa Portuaria de Chile, en calidad de suplente por razones impostergables de buen servicio, y mientras se designe un titular.
+El Sr. Castro Montecinos deberá rendir la fianza respectiva, y, asumirá de inmediato sus funciones, sin esperar la total tramitación del presente documento.
