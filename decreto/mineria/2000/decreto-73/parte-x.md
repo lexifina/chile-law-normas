@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Patricio Valentín Artiagoitía Alti, RUT N°7.517.685-6, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, cargo en que fue designado por decreto supremo N°170, de 1997 del Ministerio de Minería.
