@@ -1,0 +1,1 @@
+Compleméntase la Ordenanza sobre mantención de Arcas Verdes y Especies Vegetales en la Vía Pública de fecha 05 de Septiembre de 1985, en el sentido de hacer aplicable sus disposiciones a todos los árboles que sean colindantes o tengan acceso a vías públicas. Estos árboles no podrán ser podados, cortados o desarraigados sin autorización del Municipio.
