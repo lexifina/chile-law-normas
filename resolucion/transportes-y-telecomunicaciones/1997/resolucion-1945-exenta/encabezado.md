@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE INDICA
+Núm. 1.945 exenta.- Santiago, septiembre 23 de 1997.- Vistos y Considerando: el DFL Nº 10 de 1981, de Telecomunicaciones, el Decreto de Interior Nº 1.082, de 1971, la Resolución exenta Nº 586, de 1990, de esta entidad, el Acuerdo de Directorio Nº 093/96, que aprobó la emisión postal extraordinaria, América UPAEP - "El Cartero", y en uso de las atribuciones que me confieren las Resoluciones Nº 233, de 1994 y Nº 11, de 1996, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n :
