@@ -1,0 +1,1 @@
+Artículo 1°.- Se designa provisionalmente Presidente del Consejo al Director General de Obras Públicas, quien dentro del plazo de sesenta días a contar de la vigencia del presente decreto, deberá constituir el Consejo, para los efectos de designar al Director Ejecutivo de acuerdo con lo establecido en la letra d) del Art. 10°.
