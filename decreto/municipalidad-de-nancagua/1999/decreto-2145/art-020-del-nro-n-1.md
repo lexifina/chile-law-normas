@@ -1,0 +1,1 @@
+Artículo 20º.- Según lo dispuesto en el artículo Nº 45 de la ley Nº 19.418, se establece el Fondo de Desarrollo Vecinal (Fondeve) para las juntas de vecinos, como mecanismo de financiamiento independiente y flexible para proyectos de desarrollo que promuevan la participación pública en la solución de los problemas de la comunidad.

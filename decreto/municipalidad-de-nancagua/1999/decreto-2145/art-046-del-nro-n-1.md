@@ -1,0 +1,1 @@
+Artículo 46º.- La integración, organización, competencia y funcionamiento de estos Consejos Económicos y Sociales, serán determinados por la Municipalidad de Nancagua, en un reglamento que el Alcalde someterá a la aprobación del Concejo Municipal.

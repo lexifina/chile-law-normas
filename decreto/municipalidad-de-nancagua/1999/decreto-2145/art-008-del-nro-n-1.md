@@ -1,0 +1,1 @@
+Artículo 8º.- La Municipalidad apoyará programas formales e informales de educación, a través de talleres, cursos, encuentros, seminarios, etc., con la finalidad de construir la capacidad de todos los ciudadanos de participar activamente en el proceso de toma de decisiones para el desarrollo local.

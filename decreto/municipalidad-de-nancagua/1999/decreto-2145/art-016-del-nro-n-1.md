@@ -1,0 +1,1 @@
+Artículo 16º.- La Municipalidad realizará reuniones de consulta con las organizaciones comunitarias para conocer su opinión sobre la marcha del Plan de Desarrollo Comunal (Pladeco), a lo menos una vez al año, y para su elaboración cada 4 años.
