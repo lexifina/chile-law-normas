@@ -1,0 +1,1 @@
+Artículo Transitorio.- Durante la vigencia de los Decretos Leyes 1 y 527, suspéndese la aplicación de lo establecido en el artículo 5o respecto de los Comandantes en Jefe de las Fuerzas Armadas y el General Director de Carabineros.
