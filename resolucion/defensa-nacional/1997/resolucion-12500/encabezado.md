@@ -1,0 +1,7 @@
+DETERMINA TARIFAS GLOBALES DEL SERVICIO DE PRACTICAJE
+(Resolución)
+DGTM. y MM. Ord. Núm. 12500/245.- Valparaíso, 24 de diciembre de 1997.- Visto: El artículo 169 del Decreto ley Nº 2.222 del año 1978 y lo dispuesto en el artículo 303 del Decreto Supremo (M) Nº 427 de 25 de junio de 1979, modificado por el Decreto Supremo (M) Nº 110 de 17 de abril de 1995, correspondiente al Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante;
+Considerando:
+Que las diferentes zonas marítimas del país presentan condiciones propias que afectan las faenas de practicaje en sus respectivos puertos y terminales, como son la meteorología y estados de mar, maniobrabilidad de los diferentes tipos de buques y su duración, lo que conlleva la variabilidad de la aplicación de los recargos en la estructura tarifaria vigente, dificultando el conocimiento oportuno con cierto grado de certeza del costo que tienen los servicios de practicaje.
+Que de acuerdo al análisis estadístico y estudios efectuados por la Dirección General, teniendo en cuenta las características operacionales y la vecindad de los puertos y terminales a que se hace referencia en el punto uno de la presente resolución, se ha visto la necesidad de agruparlos fijándole tarifas globales homogéneas y ponderadas a las cuales podrán optar los armadores o sus agentes en conformidad al artículo 303 del DS. 427 de 1979, con lo cual se facilitará al usuario la elección de sitios o terminales,
+R e s u e l v o:
