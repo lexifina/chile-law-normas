@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de la Comunicación Joaquín de los Andes", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de marzo y 28 de agosto de 1996, otorgadas ante los Notarios Públicos de Puerto Montt, don Heriberto Barrientos Bahamonde, la primera y de Santiago, don Pedro Ricardo Reveco Hormazábal, la segunda, respectivamente.
