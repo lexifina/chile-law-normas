@@ -1,0 +1,1 @@
+Artículo único.- Desígnase como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción de la Región del Bío Bío subrogante al Director Regional de la Corporación de Fomento de la Producción, don Iván Armando Sierralta Zúñiga, el cual asumirá dicho cargo cada vez que no esté desempeñado efectivamente por el titular o suplente.
