@@ -1,4 +1,0 @@
-ASIGNA VEHICULO Y AUTORIZA CIRCULACION EN DIAS QUE INDICA, AL INSTITUTO NACIONAL DE ESTADISTICAS
-Núm. 206.- Santiago, 24 de Mayo de 1888.- Visto: Artículos 1° y 3° del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y resoluciones N°s 600 de 1977 y 1050 de. 1880, todos de la Contraloría General de la República; lo solicitado por el Instituto Nacional de Estadísticas, en su Oficio Ord. No. 1033 de 1888 y antecedentes que se acompañan:
-Considerando: Que, el Instituto Nacional de Estadísticas ha adquirido un vehículo para el cual solicita autorización para circular durante días Sábados en la tarde, Domingos y festivos, y que éste sea asignado al Sr. Director del Instituto, para el desempeño de continuas labores que debe realizar tanto en terreno, como asimismo, de otras que le obligan concurrir ante autoridades diversas,
-Decreto:
