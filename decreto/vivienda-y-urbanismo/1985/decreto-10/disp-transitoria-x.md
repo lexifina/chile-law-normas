@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el número 1 del artículo único del presente decreto, no regirá respecto de las solicitudes de subsidio de 200 Unidades de Fomento que se encuentren en tramitación a la fecha de publicación de este decreto, a menos que el contribuyente exprese por escrito que desea acogerse a él.
