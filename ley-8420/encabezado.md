@@ -1,0 +1,4 @@
+Ley núm. 8,420
+COMPLETA LA LEY N.o 7,869, QUE FIJA EL TEXTO DEFINITIVO DE LA LEY N.o 5,989, POR LA CUAL SE ESTABLECE LA SOCIEDAD CONSTRUCTORA DE ESTABLECIMIENTOS EDUCACIONALES
+El Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
