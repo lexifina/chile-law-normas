@@ -1,0 +1,4 @@
+1.- Declárase en situación irregular el sector denominado "Autoconstrucción" del loteo denominado "Achupallas", ubicado en el fundo Achupallas, de la comuna de Viña del Mar, provincia de Valparaíso, formado por la Confederación Nacional de Sindicatos, el Sindicato Industrial de la Compañía Refinería de Azúcar de Viña del Mar, la Sociedad Promotora de Viviendas Económicas Limitada y Compañía C.P.A. y Provien Limitada.
+2.- La declaración de irregularidad se funda en la causal indicada en el N.o 1 del artículo 2 de la ley N.o 16.741.
+3.- La inscripción de dominio del terreno a que se refiere el N.o 1 de este decreto corre inscrito a fojas 2.235 vta., N.o 2.538 del Registro de Propiedades del Conservador de Bienes Raíces de Valparaíso, correspondiente al año 1959.
+4.- El presente decreto deberá tramitarse en el plazo de cinco días de acuerdo con el artículo 3.o de la ley N.o 16.741.
