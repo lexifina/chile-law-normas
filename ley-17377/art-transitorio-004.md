@@ -1,1 +1,1 @@
-Artículo 4°.- Las Corporaciones a que se refiere el inciso segundo del artículo 2° deberán estar constituidas e iniciar sus actividades dentro de 180 días contados desde la fecha en que la presente ley se publique en el Diario Oficial. Durante el tiempo intermedio podrán las Universidades seguir operando y explotando directamente sus Canales.".
+Artículo 4° DEROGADO.-
