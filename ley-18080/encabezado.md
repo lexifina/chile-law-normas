@@ -1,3 +1,4 @@
-ESTABLECE NORMAS SOBRE SEGUROS DE DEPOSITOS Y CAPTACIONES
-La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
-PROYECTO DE LEY:
+LEY N° 18.080 DEROGADA
+Establece normas sobre seguros de depósitos y
+captaciones
+(Publicada en el Diario Oficial del 16 de diciembre de 1981)
