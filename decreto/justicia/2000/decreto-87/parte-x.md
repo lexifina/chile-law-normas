@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Instituto Chileno Alemán de Cultura, de Magallanes'', con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de abril y 5 de noviembre de 1999, otorgadas ante el Notario Público de Punta Arenas, don Luis Enrique Tavolari Oliveros.
