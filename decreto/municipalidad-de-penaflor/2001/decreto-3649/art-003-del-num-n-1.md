@@ -1,0 +1,1 @@
+Artículo 3: La Dirección de Tránsito abrirá un libro de inscripción y registro de las líneas de taxis colectivos en el cual se consignará: tipo de servicio, número de la línea, color base del letrero y número de variantes, además, nombre del representante legal y domicilio comercial.

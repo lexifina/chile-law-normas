@@ -1,0 +1,1 @@
+Artículo único transitorio: En el plazo de treinta días contados de la fecha de aprobación de la presente ordenanza el Municipio deberá dictar los correspondientes decretos alcaldicios que sancionarán los recorridos o servicios que actualmente existen en la comuna y los colores distintivos de ellos.
