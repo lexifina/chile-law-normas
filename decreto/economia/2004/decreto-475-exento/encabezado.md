@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 824 EXENTO, DE 2003
+Núm. 475 exento.- Santiago, 23 de junio de 2004.- Visto: lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en Informe Técnico (R. Pesq.) Nº 43/2004; por el Consejo Zonal de Pesca de la III y IV Regiones mediante oficio Ord./Z2/Nº 56, de fecha 17 de junio de 2004; por el Consejo Nacional de Pesca mediante carta (CNP) Nº 33, de fecha 21 de junio de 2004; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política del Estado; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el decreto exento Nº 824 de 2003, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que mediante decreto exento Nº 824 de 2003, del Ministerio de Economía, Fomento y Reconstrucción, se fijaron las cuotas globales anuales de captura de las unidades de pesquería de anchoveta y sardina española en el área marítima comprendida entre la III y la IV Regiones.
+Que el artículo 26 de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para modificar las cuotas globales anuales de captura.
+Que el informe técnico de la Subsecretaría de Pesca ha recomendado aumentar la cuota global anual de captura de la unidad de pesquería de anchoveta en el área marítima de la III y IV Regiones.
+Que se ha consultado previamente esta medida de conservación al Consejo Zonal de Pesca de la III y IV Regiones y se ha obtenido la aprobación del Consejo Nacional de Pesca,
+D e c r e t o:
