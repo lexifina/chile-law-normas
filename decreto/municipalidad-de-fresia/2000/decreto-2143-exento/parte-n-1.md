@@ -1,0 +1,1 @@
+1.- Modifícase y refúndase, la Ordenanza Local sobre Derechos Municipales, por Concesiones, permisos o pagos de servicios de la I. Municipalidad de Fresia, promulgada por decreto alcaldicio N°149 de fecha 27 de enero de 1993, en la forma que se indica:
