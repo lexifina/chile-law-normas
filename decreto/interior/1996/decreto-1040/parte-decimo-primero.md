@@ -1,0 +1,1 @@
+Artículo décimo primero: La selección y posterior aprobación de los proyectos presentados por las instancias técnicas correspondientes, será dispuesta por S.E. el Presidente de la República mediante Resoluciones que serán suscritas por el Subsecretario del Interior, bajo la fórmula "Por Orden del Presidente de la República".
