@@ -1,0 +1,4 @@
+EXPROPIA INMUEBLE QUE INDICA
+Maipú, 20 de Noviembre de 1986.- Con esta fecha se decreta lo que sigue:
+Núm. 937.- Vistos: El Decreto Alcaldicio Nº 697, de 26 de Agosto de 1986; el informe de la Comisión Tasadora, de 03 de Octubre pasado; lo dispuesto en el DL Nº 2.186, de 1978; la resolución Nº 72/86, de 22 del presente año, de la Dirección de Obras Municipales; y las facultades que me confiere el art. 12º del DL Nº 1.289, de 1975,
+Decreto:
