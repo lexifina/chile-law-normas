@@ -1,0 +1,2 @@
+Artículo 3º.- El proceso de selección para esta Beca de Complementación se iniciará inmediatamente después de recibidos oficialmente los resultados del proceso de selección de la Beca Presidente de la República.
+La directora de Desarrollo Comunitario, con la asesoría profesional correspondiente, procederá a elegir entre los postulantes que no fueron beneficiados con dicha beca, los doce mejores puntajes, entre aquellos que cursen al menos tercer semestre de educación superior.
