@@ -1,0 +1,1 @@
+Segundo: Apruébase el siguiente Reglamento que regirá para las promociones de los cargos de carrera de las Plantas Directiva, de Profesionales y de Fiscalizadores de la Superintendencia de Servicios Sanitarios:
