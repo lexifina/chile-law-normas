@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES MINERAS EN LAS COVADERAS QUE SEÑALA
+Santiago, 02 de Septiembre de 1988.- Hoy se decretó lo que sigue:
+Núm. 99.- Visto: La solicitud presentada por don Germán Solís Bravo para que se le permita ejecutar labores mineras en la covadera denominada Islote Los Pájaros No. 2, donde ha constituido las pertenencias del mismo nombre, ubicada en la IV Región, Provincia de Elqui, Comuna de La Higuera, lo informado por el Ministerio de Agricultura mediante oficio No. 368, de 28 de julio de 1988, lo dispuesto en el No. 6 del Artículo 17 del Código de Minería y en el artículo 6º del Reglamento del mismo Código, en la letra e) del artículo 3º del Decreto con Fuerza de Ley No. RRA No. 25 de 1963, modificado por el Decreto Ley No. 3.557 y la facultad que me concede el No. 8 del artículo 32 de la Constitución Política de la República,
+Decreto:
