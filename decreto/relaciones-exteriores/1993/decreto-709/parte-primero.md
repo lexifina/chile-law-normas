@@ -1,1 +1,0 @@
-Artículo primero: El Gobierno de Chile decide dar estricto y fiel cumplimiento a la Resolución N° 841, del Consejo de Seguridad de la Organización de las Naciones Unidas, de fecha 16 de junio de 1993, por la cual se adoptan diversas medidas de orden económico en contra de la República de Haití.
