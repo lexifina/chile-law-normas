@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese la letra a) del artículo 73° del D.S. N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, por la siguiente:
+"a) Ser vehículos de una antigüedad no superior a un año, al solicitar su incorporación al Registro Nacional por primera vez. La antigüedad se calculará como la diferencia entre el año en que se solicita la inscripción y el año de fabricación o modelo del vehículo anotado en el Registro de Vehículos Motorizados;".
