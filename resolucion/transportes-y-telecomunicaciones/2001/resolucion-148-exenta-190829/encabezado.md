@@ -1,0 +1,3 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE LINARES
+Núm. 148 exenta.- Talca, 10 de octubre de 2001.- Visto: El artículo 3º de la ley Nº 18.696; las resoluciones Nºs 36/91 y 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, los Ord. Nºs 3.022 de fecha 20.09.01, 1.127 de fecha 27.09.01; 988 de fecha 31.06.01 y 1.146 de fecha 08.10.01 todos de la I. Municipalidad de Linares y Ord. Nºs 850 de fecha 24.09.01; 774 de fecha 27.08.01; 772 de fecha 29.06.01 y 1.161 de fecha 05.10.01 de Carabineros de Chile de Linares,
+R e s u e l v o:
