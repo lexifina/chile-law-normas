@@ -1,1 +1,0 @@
-Artículo transitorio.- El porcentaje a que se refiere el artículo 1 de la presente ley será del 7% mientras no sea fijado por la Superintendencia de Seguridad Social en la forma señalada en el inciso segundo de dicho artículo.".
