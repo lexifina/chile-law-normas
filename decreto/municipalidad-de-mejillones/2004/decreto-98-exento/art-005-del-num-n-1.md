@@ -1,0 +1,1 @@
+Artículo 5º: Se prohíbe botar papeles, basura de cualquier tipo y en general, toda clase de objetos, utensilios, desechos y sustancias en bienes nacionales de uso público de la comuna, tales como, vías públicas, parques, jardines, borde costero y medio ambiente marino en la comuna de Mejillones.

@@ -1,0 +1,1 @@
+Artículo 47º: Los vehículos de combustión interna no podrán transitar con el tubo de escape libre o en malas condiciones; deberán estar provistos de un silenciador eficiente y quedarán sujetos a sanción cuando produzcan emanaciones tóxias, de acuerdo a la normativa de transporte vigente, o derrames de aceites combustibles en las vías públicas.

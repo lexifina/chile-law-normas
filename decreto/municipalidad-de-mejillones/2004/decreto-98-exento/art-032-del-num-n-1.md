@@ -1,0 +1,1 @@
+Artículo 32º: El personal Municipal o de la empresa concesionaria procederá a retirar junto con la basura, todos los receptáculos para desechos que no cumplan con las exigencias de la presente Ordenanza.

@@ -1,0 +1,2 @@
+Artículo 9º: Se prohíbe en el área urbana, quemar papeles, hojas y desperdicios en bienes nacionales de uso público. Cuando se trate de sitios eriazos, patios y jardines de particulares, deberá contarse con permiso de departamento respectivo dependiente Servicio de Salud de Antofagasta.
+En el área rural, la quema de estos elementos deberá contar con la autorización de la CONAF, SAG, y del Servicio de Salud de Antofagasta.
