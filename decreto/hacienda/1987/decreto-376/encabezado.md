@@ -1,0 +1,4 @@
+FIJA PORCENTAJES EN QUE DEBERAN REAJUSTARSE A CONTAR DEL 01 DE MAYO DE 1987 LAS PENSIONES DE LOS REGIMENES PREVISIONALES
+Núm. 376.- Santiago, 05 de Mayo de 1987.- Vistos: Lo dispuesto en el artículo 32, No. 8, de la Constitución Política de la República de Chile, en los artículos 14 del decreto ley No. 2.448 y 2° del decreto ley No. 2.547, ambos de 1979, cuyos textos vigentes fueron fijados por el artículo 3° de la ley No. 18.549 y modificados por el artículo 9°, letra d) de la ley No. 18.611, y en el artículo 4° de la ley No. 18.549 y
+Teniendo presente: Que el índice de precios al consumidor determinado por el Instituto Nacional de Estadísticas alcanzó, al 30 de junio de 1986, a la cantidad de 502,28 y, al 30 de abril de 1987, llegó a la cantidad de 584,70, lo que representa una variación de 16,41% entre las fechas señaladas,
+Decreto:
