@@ -1,0 +1,1 @@
+Artículo único.- Denomínanse "Liceo Industrial Oscar Corona Barahona", al Liceo Industrial A N° 16 de La Calera, comuna de La Calera, provincia de Quillota y "Escuela Básica Delfina Alarcón Henríquez" a la Escuela Básica G N° 433 de Colliguay, comuna de Quilpué, Provincia de Valparaíso, ambas de la V Región de Valparaíso.
