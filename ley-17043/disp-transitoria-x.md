@@ -1,0 +1,1 @@
+Artículo transitorio.- Los Registros Electorales de la actual comuna de Panguipulli serán entregados al Conservador de Bienes Raíces del nuevo departamento, para la formación del correspondiente "Archivo Electoral", por el Conservador de Bienes Raíces del departamento de Valdivia, tan pronto como aquél asuma sus funciones."
