@@ -1,0 +1,1 @@
+Tómese razon de esta resolucion en el Tribunal de Cuentas, i en la aduana jeneral, i para que llegue a noticia de las demas del Estado, i de la justicia con que se ha procedido, imprímase en la Gaceta.- Quintana.- Dr. Villegas.
