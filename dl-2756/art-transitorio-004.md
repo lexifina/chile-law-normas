@@ -1,0 +1,1 @@
+Artículo 4°- Los directores sindicales elegidos por aplicación del decreto ley N° 2.376, de 1978, permanecerán en sus cargos por el periodo establecido en dicho cuerpo legal, salvo lo dispuesto en el artículo 31.
