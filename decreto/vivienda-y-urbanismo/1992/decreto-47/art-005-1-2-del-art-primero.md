@@ -1,1 +1,5 @@
-Artículo 5.1.2. El permiso no es necesario cuando se trata de construcciones interiores de carácter ligero, como pabellones de jardín, garitas y, en general, pequeños locales aislados que sólo requieren cimientos superficiales, o bien cuando se trate de obras de mantención de escasa importancia en edificios existentes.
+Artículo 5.1.2. El permiso no será necesario cuando se trate de:
+a) Construcciones interiores de carácter ligero.
+b) Elementos exteriores sobrepuestos que no requieran cimientos.
+c) Cierros interiores.
+d) Obras de mantención.

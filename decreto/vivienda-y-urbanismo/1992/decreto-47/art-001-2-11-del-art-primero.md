@@ -1,0 +1,1 @@
+Artículo 1.2.11. Las personas jurídicas constituidas como empresas proyectistas o como empresas constructoras serán solidariamente responsables con el profesional competente que actúe por ellas como proyectista o constructor, respecto de los daños y perjuicios que ocasionaren.
