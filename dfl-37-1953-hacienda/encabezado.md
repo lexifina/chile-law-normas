@@ -1,0 +1,9 @@
+AUTORIZA A LA EMPRESA DE LOS FERROCARRILES DEL ESTADO PARA REAJUSTAR ANUALMENTE LAS REMUNERACIONES DEL PERSONAL QUE INDICA Y LAS PENSIONES DEL QUE SEÑALA
+Núm. 37.- Santiago, 27 de marzo de 1953.- Teniendo presente:
+Que el artículo 132 de la ley N.o 10,343, de 28 de mayo de 1952, autoriza a las Empresas de Administración Autónoma para reajustar anualmente los salarios de sus servidores, sean de planta, a contrata o a jornal, de conformidad a lo dispuesto en los incisos 2.o y 3.o de dicho artículo, reajustes que serán de cargo de las respectivas entidades;
+Que entre las reparticiones mencionadas en encuentra la Empresa de los Ferrocarriles del Estado, la cual, en atención a la naturaleza de sus funciones, tiene modalidades propias en cuanto al régimen de remuneraciones de su personal, totalmente diferentes de la del resto de la Administración Pública;
+Que en atención a lo anterior, para la aplicación en la Empresa del reajuste de sueldos y salarios, se estima absolutamente necesario facultarla para que determine los reajustes de su personal;
+Que la ley N.o 10,343 omitió considerar la situación del personal jubilado de la Empresa de los Ferrocarriles del Estado y las pensiones qué se pagan a los deudos de los empleados fallecidos a causa de accidentes del servicio, no obstante haber sido su intención reajustar anualmente todas estas pensiones a fin de ponerlas en relación con las fluctuaciones del costo de la vida, tal como lo hizo respecto a las demás pensiones y montepíos de la Administración Pública;
+Que, en consecuencia, es necesario considerar una norma que permita a la referida Empresa atender al reajuste de tales beneficios;
+Vista la facultad que me confiere el artículo 1.o de la ley N.o 11,151, de 5 de Febrero de 1953, vengo en dictar el siguiente
+Decreto con fuerza de ley:
