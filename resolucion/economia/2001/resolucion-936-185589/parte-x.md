@@ -1,0 +1,1 @@
+Por resolución Nº 936, de 15 de mayo de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95105031, presentada por DOMINGO MALDONADO BARRIA, para instalar y operar un centro de cultivo ubicado en sector Punta Nagle, estero Quetalmahue, comuna de Ancud, provincia de Chiloé, X Región.
