@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo, hasta el 22 de Octubre de 1986, para que la empresa "Servicios de Telecomunicaciones ATM S.A.", inicie el servicio Intermedio en la Región Metropolitana, ciudad de Santiago, que le fuera concedido por decreto supremo N° 105, de fecha 29 de Agosto de 1984 del Ministerio de Transportes y Telecomunicaciones.
