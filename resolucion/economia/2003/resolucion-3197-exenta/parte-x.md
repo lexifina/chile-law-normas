@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.197, de 2 de diciembre de 2003, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 201111800 presentada por Grieg Seafood Chile S.A., hoy CHILE SEAFOOD S.A., para instalar y operar un centro de cultivo ubicado en estero sin nombre, sur de isla Victoria, XI Región.
