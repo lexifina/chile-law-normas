@@ -1,0 +1,1 @@
+Artículo 5° Lo dispuesto en el inciso 3° del artículo 16° no será aplicable a los ocupantes de tierras fiscales mencionados en los artículos transitorios del presente decreto con fuerza de ley, que estén pagando impuesto territorial a la fecha en que entre éste en vigor.
