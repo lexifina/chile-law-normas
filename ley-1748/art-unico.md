@@ -1,0 +1,1 @@
+"Artículo único.- Se autoriza al Presidente de la República para que invierta hasta la cantidad de cincuenta mil pesos en ausiliar el funcionamiento del Congreso i de la Esposicion Industrial i Agrícola que se celebrarán en la ciudad de Talca en el presente año".
