@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República por exijirlo así el interes nacional, para que pueda prohibir la esportacion de los siguientes metales viejos o usados: hierro, cobre, plomo i zinc o sus aleaciones.
