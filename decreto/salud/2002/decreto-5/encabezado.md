@@ -1,0 +1,9 @@
+CREA REGISTRO POBLACIONAL DEL CANCER
+Núm. 5.- Santiago, 23 de enero de 2002.- Visto: lo dispuesto en los artículos 3º, 9º, letra e) y 47 del Código Sanitario, decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; lo dispuesto en los artículos 2º, letras a), e) y k), 7º, 9º y 20, de la ley Nº 19.628, sobre Protección de Datos de Carácter Personal.
+Considerando:
+1º.- Que el cáncer es la segunda causa de muerte en el país, experimentando el número de muertes por esta causa un aumento considerable derivado del envejecimiento y generándose aproximadamente 36.000 hospitalizaciones anuales por esta causa y un diagnóstico de 30.000 casos nuevos al año.
+2º.- Que es indispensable contar con datos estadísticos acerca de la incidencia y prevalencia de esta enfermedad ya que en la actualidad se invierte una importante cantidad de recursos económicos en la prevención, tratamiento y soporte de los casos de cáncer.
+3º.- Que internacionalmente el cáncer es considerado un importante problema de salud pública, razón por la cual la Organización Mundial de Salud, a través de su Agencia Internacional de Investigación del Cáncer (IARC) ha promocionado la creación de Registros Poblacionales de Cáncer en sus países miembros.
+4º.- Que estos registros constituyen su información sobre la base de la localización de datos en los lugares en los que se estudian, diagnostican o tratan a las personas enfermas, cuidando la confidencialidad de la información, con miras a hacer más eficiente la inversión de los recursos destinados a otorgarles los beneficios de salud que son indispensables para su recuperación o necesarios para la prevención de este daño.
+Teniendo presente: Lo establecido en los artículos 4º y 6º del decreto ley Nº 2.763 de 1979 y las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política del Estado, dicto lo siguiente:
+D e c r e t o:
