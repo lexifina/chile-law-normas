@@ -1,0 +1,1 @@
+Artículo 27° transitorio Para los efectos indicados en los dos artículos anteriores, se entenderá que por el solo hecho de haber sido restituida o devuelta una vivienda por su anterior asignatario, ha quedado sin efecto el respectivo Acuerdo o Resolución de asignación.
