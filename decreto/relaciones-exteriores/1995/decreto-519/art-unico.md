@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Complementario de Cooperación Científica y Tecnológica, suscrito entre los Gobiernos de las Repúblicas de Chile y Costa Rica el 6 de marzo de 1992; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
