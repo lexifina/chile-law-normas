@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Freire y archívese.- Alejandro González Samohod, Intendente Regional, Presidente COREDE IX Región de la Araucanía.- Fernando Portilla Rodríguez, Secretario Ejecutivo, COREDE IX Región.
