@@ -1,1 +1,0 @@
-ARTICULO 22°.- El premio asignado a cada apuesta ganadora dentro de su categoría será el resultado de dividir el total del monto destinado a premios para esa categoría por el número de apuestas ganadoras en ella.
