@@ -1,0 +1,3 @@
+l.o Apruébanse las reformas introducidas a los estatutos de la sociedad anónima denominada "Chile Films-Estudios Cinematográficos de Chile S. A.", las cuales constan de la escritura pública otorgada ante el notario de Santiago, don Luis Cousiño Mac-Iver, suplente del titular don Luis Cousiño Talavera, con fecha 12 de Diciembre de 1944, y
+2.o Se deja establecido que todas las acciones que representan el aumento de capital deberán encontrarse íntegramente suscritas y pagadas en dinero efectivo dentro del plazo de un año, contado desde la fecha del presente decreto.
+Cúmplase con lo dispuesto por el Art. 440 reformado del Código de Comercio.
