@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada para el Desarrollo de Aisén", que podrá usar la sigla "Codesa", con domicilio en la provincia de Coyhaique, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 1º de junio y 17 de octubre de 1990, otorgadas ante el Notario Público de Coyhaique, don Julio Mario Angulo Matamala.
