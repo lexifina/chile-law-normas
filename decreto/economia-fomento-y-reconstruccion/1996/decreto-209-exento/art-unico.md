@@ -1,0 +1,1 @@
+Artículo único.- Compleméntase el artículo 3° del Decreto Ex. N° 164, de 1996, de Economía, en el sentido de dejar establecido que estos vehículos están autorizados para circular en días sábado, domingo y festivos.
