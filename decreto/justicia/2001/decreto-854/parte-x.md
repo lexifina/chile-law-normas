@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Facultades y Escuelas de Arquitectura", que podrá usar la sigla "Asfar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de marzo de 2000 y 23 de julio de 2001, otorgadas ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto, la primera, y don Iván Torrealba Acevedo, la segunda, respectivamente.
