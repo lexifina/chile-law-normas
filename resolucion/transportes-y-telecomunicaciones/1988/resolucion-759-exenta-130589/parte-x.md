@@ -39,8 +39,10 @@ Balmaceda
 COLECTORAS DISTRIBUIDORAS:
 José Miguel Carrera Av. Providencia -
 Av. Los Aromos
-Av. Los Aromos José Miguel Carrera -
+Av. Los Aromos Av. Chile -
 Baquedano
+Francisco Paula Av. Aromos -
+de Ginebra Av. Chile.
 Sauce Av. Los Aromos -
 Julio Letelier
 Hurtado de Mendoza José Miguel Carrera -
