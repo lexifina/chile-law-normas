@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el ''Reglamento de Arqueo de los Buques de Comercio'' aprobado por D.S. (M) Nº 1811, de 2 de junio de 1960, del Ministerio de Defensa Nacional, Subsecretaría de Marina, publicado en el Diario Oficial con fecha 5 de agosto de 1960.
