@@ -1,0 +1,4 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE
+INDICA
+Núm. 2.152 exenta.- Santiago, octubre 16 de 1997.- Vistos el D.F.L. Nº 10 de 1981, y el artículo 5º del Decreto Nº 21, de 1997, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la Resolución exenta Nº 1.939, de 1997, de la Empresa de Correos de Chile, que creó el Servicio Postal "Mailing de Elecciones"; la necesidad de fijar tarifas a las prestaciones postales complementarias; el Acuerdo Nº 81/97 del H. Directorio de la Empresa de Correos de Chile, adoptado en la sesión Séptima Extraordinaria de 12 de agosto de 1997; la Resolución Nº 520, de 1996, de la Contraloría General de la República, y en uso de las atribuciones que me confiere la Resolución Nº 233, de 1994, de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+R e s o l u c i ó n
