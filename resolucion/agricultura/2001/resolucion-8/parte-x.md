@@ -1,0 +1,2 @@
+1.- Apruébase la modificación de los estatutos de la Cooperativa Campesina La Viñita de Marquesa Limitada, de la comuna de Vicuña, de la IV Región, acordada por las Asambleas Generales Extraordinarias de Socios, celebradas el día 1 de agosto de 1999 y el 7 de mayo de 2000. El texto de los estatutos se encuentra registrado en esta Subsecretaría.
+2.- La presente resolución deberá publicarse gratuitamente en el Diario Oficial, de acuerdo con lo dispuesto en el artículo 8º del DFL Nº 13, de 1968, del Ministerio de Agricultura.
