@@ -1,0 +1,1 @@
+ARTICULO 5°.- En el Reglamento de Sociedades Anónimas se introducirán las modificaciones que sean necesarias para conformar sus preceptos con los de la presente ley y para la debida ejecución de sus disposiciones.
