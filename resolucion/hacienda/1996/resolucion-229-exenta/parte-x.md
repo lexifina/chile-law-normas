@@ -1,0 +1,3 @@
+Certifícase la calidad de Agente Retenedor, solicitada por don Luis Badilla Moraga, RUT N° 7.589.812-6, con domicilio en calle Arturo Prat N° 1391, Linares, por las adquisiciones de legumbres que efectúe.
+Deberá presentar en la Unidad de Linares dentro de los primeros 15 días del mes siguiente de efectuadas las retenciones, fotocopia del formulario 29 "Declaración y Pago Simultáneo Mensual" y los triplicados de las facturas de compras emitidas en el mes respectivo. El incumplimiento a lo anterior, le hará perder la calidad de Agente Retenedor.
+La presente resolución deberá ser publicada en el Diario Oficial por cuenta y costo de la empresa peticionaria y su vigencia será a contar del día de su publicación y hasta el 30 de noviembre de 1997.
