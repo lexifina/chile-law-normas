@@ -1,0 +1,1 @@
+Artículo Segundo.- Facúltase al Presidente de la República para que, mediante decreto expedido a través del Ministerio de Economía, Fomento y Reconstrucción, fije el texto refundido, coordinado y sistematizado de la Ley General de Pesca y Acuicultura.".
