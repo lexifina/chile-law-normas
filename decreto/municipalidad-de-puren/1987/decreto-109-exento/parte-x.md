@@ -1,0 +1,1 @@
+1°.- Modifícase la actual Ordenanza Municipal vigente en su artículo No. 4, respecto a los derechos municipales que son girados por el Departamento de Obras y, establécese a contar de esta fecha la supresión de los Items correspondientes.
