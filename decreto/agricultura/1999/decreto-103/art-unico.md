@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto Nº 464, de 1994, del Ministerio de Agricultura, que establece la zonificación vitícola y fija normas para su utilización, en el sentido de agregar en el artículo 3º letra b), al final de la nómina de cepajes de uva de variedades blancas, la siguiente: ''Pedro Jiménez''.
