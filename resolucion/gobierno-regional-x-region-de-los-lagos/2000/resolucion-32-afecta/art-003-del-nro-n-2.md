@@ -1,0 +1,1 @@
+Artículo 3.- Manténgase la zona ZE-3B del polígono 1-B-C-D-3-2-1 graficado en el Plano Modificatorio PR VAL 16/M, en el sector Las Mulatas-Angachilla, y cuyos usos de suelo permitidos, prohibidos, y normas específicas se encuentran establecidas en el artículo 22 de la Ordenanza Local del Plan Regulador Comunal de Valdivia.

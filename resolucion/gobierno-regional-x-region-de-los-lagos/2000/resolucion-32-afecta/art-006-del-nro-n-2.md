@@ -1,0 +1,1 @@
+Artículo 6.- Remítanse todos los antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo X Región de Los Lagos, para su revisión e informe Técnico favorable de acuerdo a lo previsto en la letra c), Art. 36 de la ley Nº19.175, ''Orgánica Constitucional sobre Gobierno y Administración Regional'', y la prosecución del proceso de tramitación a nivel regional.

@@ -1,0 +1,1 @@
+Artículo 5.- Elimínase el último párrafo del artículo 23 de la Ordenanza Local del Plan Regulador Comunal de Valdivia que establece: ''Las plantas de tratamiento de aguas servidas sólo podrán emplazarse en la Zona de Restricción ZR-2''.
