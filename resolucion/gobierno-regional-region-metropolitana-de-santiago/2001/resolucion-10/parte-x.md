@@ -1,0 +1,9 @@
+1°.- Modifícase la zonificación establecida en el Plan Regulador Comunal de Renca, en el sentido de desagregar de la Zona Industrial (I) y agregar a la Zona Residencial (RM) el área territorial comprendida por la poligonal 1,2,3,4,5,1 graficada en el Plano MPRR-99-01, denominado ''Modificación Plan Regulador Comunal de Renca, Sector Calle Cabo de Hornos'' confeccionado a escala 1:5000, por la Dirección de Obras de la Ilustre Municipalidad de Renca, que por la presente Resolución se aprueba.
+En el territorio que se desagrega de la Zona Industrial y se incorpora a la Zona Residencial Mixta, regirán los usos de suelo y las condiciones de subdivisión predial y de edificación establecidas para esta última zona en la Ordenanza del actual Plan Regulador de Renca.
+ZONA RESIDENCIAL MIXTA
+Usos Permitidos : Vivienda, Oficina, Comercio,
+Equipamiento, Talleres Artesanales
+Inofensivos, Areas Verdes y Vialidad.
+VER D.O. 29.03.2001, PAGINA 5
+2º.- Intercálase en el artículo 24 de la Ordenanza del Plan Regulador Comunal de Renca, entre las expresiones ''Cierros exteriores: según art. 18 de la presente Ordenanza'' y ''Zona ZM'', el siguiente párrafo: ''En el área territorial definida por la poligonal 1,2,3,4,5,1 graficado en el plano MPRR-99-01 denominado ''Modificación Plan Regulador Comunal de Renca, sector Cabo de Hornos'' para la aprobación de cualquier proyecto que se contemple, se requerirá acompañar la presentación de un estudio de mecánica de suelo específico, en conformidad a lo dispuesto en informe Nº 215.477 de mecánica de suelo y estudio fundado de riesgos, elaborado por Dictus S.A., de fecha 15 de mayo de 2000''.
+3º.- La Municipalidad de Renca publicará en forma íntegra la presente resolución en el Diario Oficial y un extracto de la misma en un diario de los de mayor circulación en la comuna.
