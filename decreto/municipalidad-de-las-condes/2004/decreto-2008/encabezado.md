@@ -1,0 +1,3 @@
+APRUEBA BASES ADMINISTRATIVAS Y TECNICAS PARA LLAMAR A PROPUESTA PUBLICA QUE INDICA
+Sección 1ª Nº 2.008.- Las Condes, 26 de mayo de 2004.- Vistos y teniendo presente: Las Elecciones Parlamentarias a efectuarse el día 31 de octubre de 2004; la necesidad de habilitar los locales asignados para dicho acto; las Bases Administrativas y Especificaciones Técnicas, el Certificado de Disponibilidad Presupuestaria Nº27 de fecha 24 de mayo de 2004; el decreto Alc. Secc. 1ª Nº 3.228 de fecha 7 de diciembre de 2000 y las facultades establecidas en el decreto Alc. Secc. 1ª Nº 3.257 de fecha 15 de diciembre de 2000,
+D e c r e t o:
