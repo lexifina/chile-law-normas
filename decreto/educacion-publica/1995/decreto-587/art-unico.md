@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por el período legal de tres años, a don Gastón Fernández Montero, como miembro del Consejo de Monumentos Nacionales, en representación de la Sociedad Chilena de Historia y Geografía.
