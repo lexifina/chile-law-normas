@@ -1,0 +1,1 @@
+ARTICULO 2° El Conservador continuará, en el nuevo Registro de Propiedad Intelectual, la numeración correlativa de las inscripciones que tenía el Registro Conservatorio de Propiedad Intelectual, creado por el decreto 1.063, de 19 de marzo de 1925, de acuerdo a lo dispuesto en el decreto ley 345, de 17 de marzo de 1925.
