@@ -1,0 +1,1 @@
+Artículo 150. Si el número de comuneros es superior a cinco se elegirá el Directorio de la Comunidad. En caso contrario, se designarán uno o más Administradores con las mismas facultades que los Directores.

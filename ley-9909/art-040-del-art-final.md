@@ -1,0 +1,1 @@
+Artículo 40. Cuando se necesitaren aguas para los menesteres domésticos de un pueblo, se podrá pedir la expropiación de las destinadas a otros usos en conformidad a lo dispuesto por el artículo 10, N.o 10, de la Constitución y leyes respectivas; pero en este caso se dejará una parte al dueño de las aguas expropiadas y se le indemnizará de todo perjuicio.

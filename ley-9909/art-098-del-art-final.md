@@ -1,0 +1,2 @@
+Artículo 98. La Asociación deberá llevar un Registro de Accionistas, en que se anotarán los derechos de aguas de cada uno de los asociados, las mutaciones de dominio que se produzcan y los gravámenes que se constituyan.
+No se podrán inscribir estas mutaciones ni los gravámenes mientras no se hagan previamente en el Registro de Aguas del Conservador de Bienes Raíces las inscripciones correspondientes.

@@ -1,0 +1,1 @@
+Artículo 147. El domicilio de la Comunidad será la capital del departamento en que se encuentre la bocatoma del canal principal, salvo que los interesados, por mayoría de derechos de agua, acuerden otro.

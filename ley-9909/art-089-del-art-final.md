@@ -1,0 +1,1 @@
+Artículo 89. Son miembros de la Asociación los dueños de derechos de aprovechamiento de aguas que la constituyen y los que a cualquier título les sucedan en sus derechos, sin que valga estipulación en contrario.

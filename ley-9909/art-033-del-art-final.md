@@ -1,0 +1,2 @@
+Artículo 33. Todo solicitante de una merced deberá ser persona natural o jurídica y dar seguridades respecto del aprovechamiento efectivo de la merced dentro del plazo que fije el respectivo decreto de concesión.
+Así, el solicitante de una merced de agua para regadío deberá acreditar la inscripción vigente en el Conservador de Bienes Raíces del predio que desee regar, y el de una merced para usos industriales o de fuerza motriz, la forma especial de su aprovechamiento.

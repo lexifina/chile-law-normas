@@ -1,0 +1,1 @@
+Artículo 285. Con el mérito de los antecedentes que se hagan valer, y previo informe de la Dirección General de Aguas, el Presidente de la República concederá o denegará el permiso de exploración. La concesión durará dos años, contados desde la fecha de su otorgamiento.

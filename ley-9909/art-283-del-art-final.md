@@ -1,0 +1,1 @@
+Artículo 283. La solicitud deberá ser acompañada de un estudio de las obras de sondaje, el cual contendrá un croquis de situación, una memoria explicativa, un presupuesto aproximado y los demás datos que el interesado crea conveniente agregar.

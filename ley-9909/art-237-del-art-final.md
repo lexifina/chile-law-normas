@@ -1,0 +1,1 @@
+Artículo 237. Se perfeccionarán por escritura pública los actos y contratos traslaticios de dominio de derechos de aprovechamiento, como también la constitución de derechos reales y los actos y contratos traslaticios de los mismos.

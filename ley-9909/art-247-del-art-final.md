@@ -1,0 +1,1 @@
+Artículo 247. Las aguas no podrán darse en garantía de obligaciones independientemente del inmueble, salvo que se constituya para caucionar obligaciones estipuladas por la correspondiente Asociación o Junta de Vigilancia.

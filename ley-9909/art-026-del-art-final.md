@@ -1,0 +1,1 @@
+Artículo 26. Las aguas concedidas para un fin determinado no podrán aplicarse a otro diverso sin la autorización correspondiente, la que se otorgará como si se tratara de una nueva merced y salvas las excepciones legales.

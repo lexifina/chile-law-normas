@@ -1,0 +1,1 @@
+Artículo 258. Los Gobernadores llevarán un registro en que anotarán todas las peticiones de mercedes de agua, con indicación de la fecha y hora de recepción. Deberán, además, otorgar un recibo al interesado, con testimonio de dichos pormenores.

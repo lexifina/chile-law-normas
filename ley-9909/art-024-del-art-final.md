@@ -1,0 +1,1 @@
+Artículo 24. Las mercedes serán de ejercicio permanente o eventual, continuo o discontinuo o alternado entre varias personas, y se concederán sin perjuicio ni menoscabo de los derechos anteriormente adquiridos.

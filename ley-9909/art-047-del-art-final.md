@@ -1,0 +1,1 @@
+Artículo 47. La extracción y restitución de las aguas se hará siempre en forma que no se perjudiquen los derechos de terceros constituídos sobre las mismas aguas, ya sea sobre su cantidad, calidad o substancia y demás particulares.

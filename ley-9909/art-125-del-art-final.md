@@ -1,0 +1,1 @@
+Artículo 125. Si por cualquiera causa no se eligiere oportunamente el Directorio, continuará en funciones el Directorio anterior. Este deberá citar a la mayor brevedad a Junta General para proceder a esa designación.

@@ -1,0 +1,1 @@
+Artículo 163. El total de los derechos de aprovechamiento constituídos en Junta de Vigilancia se entenderá dividido en acciones que se distribuirán entre los canales en proporción a los derechos de aprovechamiento que se extraen por cada uno de ellos.

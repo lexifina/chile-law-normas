@@ -1,0 +1,1 @@
+Artículo 28. La concesión de una merced de agua lleva aparejada por el ministerio de la ley la imposición de todas las servidumbres necesarias para su ejercicio, previas las indemnizaciones correspondientes.
