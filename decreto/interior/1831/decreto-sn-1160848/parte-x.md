@@ -1,0 +1,1 @@
+El profesor de filosofía don José Miguel Varas continuará gozando por via de pension la renta de quinientos pesos que tiene en el Instituto nacional, acreditando ante el Gobierno cada seis meses, con el certificado de dos médicos, su imposibilidad.
