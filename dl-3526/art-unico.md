@@ -1,0 +1,1 @@
+Artículo único.- Declárase que el nombre del funcionario que figura como "Videla Saldivar, Manuel", en el acápite "Administrativos" del artículo 4º del decreto con fuerza de ley Nº 1.009, de 1979, del Ministerio de Justicia , es "Videla Videla, Manuel de la Cruz".
