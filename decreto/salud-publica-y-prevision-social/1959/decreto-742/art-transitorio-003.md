@@ -1,0 +1,1 @@
+Artículo 3.o A las personas que soliciten su reconocimiento como óptico dentro de un plazo de cinco años, contados desde la promulgación de este reglamento, sólo se les exigirá tercer año de humanidades rendido, o estudios equivalentes reconocidos por el Estado.
