@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo Nº 354, de 1998, de esta Secretaría de Estado, en el sentido de establecer que la expresión "Millimeter Array" indicada en el referido decreto corresponde "a la fracción del Atacama Large Millimeter Array (ALMA) perteneciente a la Associated Universities Inc. (AUI) en Chile."
