@@ -1,0 +1,3 @@
+1.- Promúlgase, la aprobación de la modificación del Plan Regulador de Requínoa, para las localidades de Requínoa y El Abra, según consta en ordenanza local y memoria explicativa.
+2.- Remítase copia autorizada de la presente resolución, a la Municipalidad de Requínoa, para que junto a la ordenanza local correspondiente, sea íntegramente publicada por una vez en el ''Diario Oficial'' de la República de Chile y publicada en extracto, en algún diario de mayor circulación de la comuna.
+3.- Remítase los planos correspondientes a la Municipalidad de Requínoa a fin de que ésta proceda a archivarlos en el Conservador de Bienes Raíces correspondiente. Asimismo, remítase copia de resolución y de los planos a la Secretaría Ministerial de Vivienda y Urbanismo Sexta Región.
