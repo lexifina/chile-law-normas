@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Héctor Manuel Viera Alvarez, domiciliado en Los Carrera No. 1179, Quilpué, V Región.
