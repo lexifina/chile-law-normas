@@ -1,0 +1,1 @@
+Artículo 2º.- El Rector Provisional, las autoridades que emanen de él, y el Contralor Provisional, continuarán ejerciendo sus cargos hasta que se elijan las autoridades definitivas, de acuerdo a lo que disponen los artículos transitorios que siguen.
