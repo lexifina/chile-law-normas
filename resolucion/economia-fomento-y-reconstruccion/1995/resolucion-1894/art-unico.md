@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese transitoriamente, a contar del 1° de enero de 1996 y hasta el 31 de diciembre de 1997, ambas fechas inclusive, la inscripción en el Registro Artesanal de la X, XI y XII Regiones, en todas sus categorías, en las secciones correspondientes a las pesquerías de los recursos Merluza del sur (Merluccius australis) y Congrio dorado (Genypterus blacodes).
