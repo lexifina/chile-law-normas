@@ -1,0 +1,1 @@
+Artículo 18°.- Las notificaciones que deban practicarse durante la tramitación se efectuarán por carta certificada, dirigida al domicilio que el afectado hubiere registrado en la Dirección General de Aeronáutica Civil.

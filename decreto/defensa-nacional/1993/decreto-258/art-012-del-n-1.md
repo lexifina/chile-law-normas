@@ -1,0 +1,1 @@
+Artículo 12°.- La investigación se iniciará de oficio, cuando en el ejercicio de sus funciones y sin que medie denuncia formal al respecto, la Dirección General tome conocimiento de la existencia de infracciones al Código Aeronáutico, a las leyes, reglamentos y normas técnicas sobre aeronáutica, como asimismo, a las disposiciones que hubiere impartido esa organización.

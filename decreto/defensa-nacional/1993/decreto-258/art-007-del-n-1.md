@@ -1,0 +1,1 @@
+Artículo 7°.- La Resolución que imponga una multa tendrá mérito ejecutivo, sirviendo de título suficiente una copia de la misma, autorizada por el Director General, la que será remitida a la Tesorería General de la República para los efectos de su cobro judicial, si fuese el caso. Además, en tanto no se pague la multa quedará ipso facto suspendido el permiso o la licencia.
