@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al músico peruano don Celso Garrido-Lecca, por su significativo y trascendente aporte a la música clásica hispanoamericana y chilena, en su calidad de compositor y docente en el Conservatorio de la Universidad de Chile.
