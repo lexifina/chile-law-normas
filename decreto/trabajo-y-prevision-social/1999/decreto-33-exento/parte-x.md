@@ -1,0 +1,1 @@
+Desígnase a las Superintendencias de Seguridad Social y de Administradoras de Fondos de Pensiones para que cumplan las funciones que competen a la autoridad competente, previstas en los artículos 7 y 11 del decreto supremo Nº 1.378, de 4 de noviembre de 1993, del Ministerio de Relaciones Exteriores.
