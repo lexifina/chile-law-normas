@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de Toma de Razón y Registro Universidades
+Cursa con alcance decreto N° 1.563, de 1986, del Ministerio de Educación Pública.
+N° 3.949.- Santiago, 23 de Enero de 1987.- El infrascrito ha dado curso al decreto del rubro, en el entendido de que don Jorge Ossandón Gaete, deja de servir el cargo de Rector, interino, de la Universidad de Talca, a contar del 10 de Diciembre de 1986, por haber sido nombrado en dicho cargo y a contar de la misma fecha indicada don Guillermo Monsalve Mercadal, en el carácter de titular, ello de acuerdo con lo dispuesto en el artículo 21° del DFL N° 338, de 1960 y sus modificaciones posteriores.
+Además, es necesario dejar establecido que el señor Monsalve Mercadal, al aceptar expresamente el cargo de Rector de la citada Casa de Estudios, a contar desde el 10 de Diciembre de 1986, debe cesar por el solo ministerio de la Ley, desde la misma fecha indicada, en el cargo de Contralor que servía en la señalada Universidad de Talca, de acuerdo con lo dispuesto en el Art. 169° del DFL N° 338, de 1960.
+Saluda Atte. a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Educación Pública Presente
