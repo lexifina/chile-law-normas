@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educación Católica Arturo Edwards", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de noviembre de 1994 y 15 de mayo de 1995, otorgadas ante el Notario Público de Valparaíso, don Eduardo Bravo Ubilla.
