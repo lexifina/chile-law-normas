@@ -1,0 +1,1 @@
+"Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cincuenta mil pesos ($ 50,000) en los gastos que demande la atencion oficial de las Embajadas Especiales estranjeras que visitarán el país en regreso de Bolivia y de paso para sus respectivos paises".
