@@ -1,0 +1,1 @@
+Artículo Transitorio: Las exigencias establecidas en el inciso final del artículo 3º del D.S. Nº 53 de 1984, en el caso de los vehículos a que se refiere el inciso segundo del artículo 2º transitorio de la ley 19.872, deberán ser cumplidas, dentro del plazo de un año a contar de la fecha de entrada en vigencia de esa misma ley.
