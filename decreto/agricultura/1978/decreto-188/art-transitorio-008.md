@@ -1,0 +1,3 @@
+Artículo 8°.- Las Direcciones regionales del Servicio Agrícola y Ganadero procederán a abrir los Registros de Comerciantes de Semillas dentro del plazo de quince días, contados desde la publicación de este reglamento en el Diario Oficial.
+Todas las personas naturales o jurídicas que actualmente se dedican al comercio de semillas deberán presentar su solicitud para inscribirse en este Registro dentro del plazo de sesenta días, contados desde la publicación de este reglamento en el Diario Oficial.
+Las inscripciones en el Registro de Comerciantes comenzarán a exigirse treinta días después de transcurrido el lapso señalado en el inciso precedente.

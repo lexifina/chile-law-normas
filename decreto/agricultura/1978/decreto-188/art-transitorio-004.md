@@ -1,0 +1,1 @@
+Artículo 4°.- La Unidad Técnica del Servicio Agrícola y Ganadero reinscribirá en el Registro de Variedades Aptas para la Certificación, a que se refiere el artículo 63° de este reglamento, todas las especies y variedades actualmente inscritas en el Registro creado por el decreto supremo de Agricultura N° 927, de 1961.
