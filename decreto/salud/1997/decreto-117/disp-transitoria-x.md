@@ -1,0 +1,1 @@
+Artículo Transitorio.- Para el pago de la bonificación no imponible prevista en el artículo 3º transitorio de la Ley Nº 19.490, los empates serán resueltos por las Juntas Calificadoras respectivas aplicando, cuando corresponda, los procedimientos y criterios fijados en los artículos 2º y 4º de este Reglamento.
