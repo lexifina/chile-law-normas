@@ -1,0 +1,1 @@
+4.o Las condiciones de trabajo y remuneraciones fijadas por la Comisión Tripartita mediante la presente resolución serán obligatorias para todos los trabajadores y patrones que expenden combustible y/o lubrican del Sector Privado del país, los que deberán estarse a lo que aquí se establece.

@@ -1,0 +1,2 @@
+Artículo 2º.- Asignación por Fallecimiento.- En el caso de fallecimiento de un operario se cancelará la cantidad de Eº 7.000 a la cónyuge sobreviviente, o a sus descendientes legítimos o a sus ascendientes legítimos o a sus ascendientes o descendientes naturales, o a quien acredite haberse hecho cargo de los funerales del obrero.
+En el caso de fallecimiento de una carga familiar, reconocida como tal por el Servicio de Seguro Social, se pagará la cantidad de Eº 7.000 al operario contra la presentación del respectivo certificado de defunción.
