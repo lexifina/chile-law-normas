@@ -1,0 +1,1 @@
+Fíjase el 6 de noviembre de 2002 como fecha para la puesta en marcha de la Planta de Revisión Técnica clase AB de la Sociedad Automotora Villa Alemana Limitada ubicada en calle Los Morenos Nº 792, Sector Centenario, Los Andes.
