@@ -1,0 +1,1 @@
+Artículo 10º: Las subvenciones aprobadas se otorgarán a partir del mes de mayo del año siguiente, de acuerdo al flujo de caja que elabore la Secretaría Comunal de Planificación en conjunto con el Departamento de Administración y Finanzas.

@@ -1,0 +1,1 @@
+Artículo 1º: La presente Ordenanza regula el procedimiento para el otorgamiento de subvenciones que la Municipalidad pueda entregar para fines específicos, a personas jurídicas de carácter público o privado sin fines de lucro que colaboren directamente en el cumplimiento de sus funciones.
