@@ -1,4 +1,0 @@
-DEROGA DECRETO QUE INDICA Y ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO AL INSTITUTO DE INVESTIGACIONES TECNOLOGICAS
-Núm. 124 exento.- Santiago, 29 de Diciembre de 1992.- Visto: Artículos N°s. 1° y 3° del DL. N° 799 de 1974, modificado por el DFL. N° 12-2.345 de 1979; Decreto N° 1.407 de 1991, modificado por el Decreto N° 45 de 1992, todos del Interior; Circular N° 9.277 de 1975, Resolución N° 55 de 1992 de la Contraloría General de la República; Oficio N° 1.280.92 de INTEC: ord. N° 12854 de 1992 de CORFO, y antecedentes que se acompañan.
-Considerando: Que, el Instituto de Investigaciones Tecnológicas, ha procedido a dar de baja el automóvil Nissan, año 1989, placa única FZ-4978-1, asignado mediante Decreto N° 52 de 1989 de Economía, y en su reemplazo ha adquirido un nuevo vehículo, para el cual solicita autorización para circular los días Sábados, Domingos y Festivos, exento de la obligación de usar el disco distintivo por razones de representatividad.
-Decreto:
