@@ -9,3 +9,4 @@ d) Que el Directorio de Codelco-Chile en sesión ordinaria N° 1, de 19 de enero
 e) Que el Directorio de la Empresa Nacional de Minería, por Acuerdos Nros. 0107 y 388, de 5 de marzo y 28 de mayo, ambos de 1993, respectivamente, ha dado su conformidad y aceptado los términos, condiciones y modalidades del contrato de compraventa que suscribiría respecto de las pertenencias mineras antes individualizadas, y
 f) Que el Ministerio de Hacienda ha autorizado a la Empresa Nacional de Minería, de acuerdo al artículo 3° del Decreto Ley N° 1.056, de 1975, para efectuar el aporte de capital a una sociedad que forme parte, para desarrollar y explotar el yacimiento "Altamira",
 Decreto:
+LD>
