@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del día 11 de marzo de 2000 a don Domingo Ricardo Fuenzalida Fernández (RUT Nº 7.497.191-1), en el cargo de Director General de la Dirección General del Crédito Prendario, grado 3º de la E.U.S. del Escalafón Superior del Servicio, en calidad de titular.
