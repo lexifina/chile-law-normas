@@ -1,0 +1,3 @@
+Artículo único.- En los establecimientos educacionales del país que sean sede de las próximas votaciones populares y/o de las pruebas de ingreso a las Universidades, se podrá reducir el año lectivo 1989 en la cantidad de días que sea necesario, cautelando su normal finalización.
+Sin perjuicio de lo anterior, en los establecimientos educacionales que fueron sede de votación del plebiscito del 30 de julio recién pasado, se deberá procurar que se prolongue el presente año lectivo para permitir la recuperación del referido período de suspensión.
+Los Secretarios Regionales Ministeriales de Educación adoptarán las medidas pertinentes para el cumplimiento de lo señalado en los incisos anteriores.
