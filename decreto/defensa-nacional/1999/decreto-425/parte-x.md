@@ -1,1 +1,0 @@
-Prorrógase, por el plazo de 180 días a contar del 10 de julio de 1999, la suspensión de las operaciones, servicios de transporte aéreo y toda otra clase de servicios de aeronavegación realizados por empresas de aeronavegación comercial chilenas, que se prestan entre el territorio de la República de Chile y las Islas Malvinas.
