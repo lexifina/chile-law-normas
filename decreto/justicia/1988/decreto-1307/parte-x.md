@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Evangélica Fundada por Jesucristo", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19.05.86, 02.09.87 y 04.11.88, otorgadas ante el Notario Público de Temuco, don René Ramírez Molina.
