@@ -1,0 +1,2 @@
+Artículo 23º. El adjudicatario previamente a firmar el contrato, deberá presentar a la orden de la Ilustre Municipalidad de Buin los instrumentos de garantía del fiel cumplimiento de éste, por la cantidad que hubiere determinado las Bases de licitación y cuya vigencia será el plazo que al efecto éstas señalen.
+La no entrega de dichos documentos en la oportunidad indicada, dará derecho a la Municipalidad a hacer efectiva la garantía de seriedad establecida en los artículos anteriores.

@@ -1,0 +1,4 @@
+Artículo 82º. El pago de toda compra se ceñirá al siguiente procedimiento:
+a) El proveedor remitirá la factura, adjuntando la respectiva orden de compra, a la Dirección de Administración y Finanzas, quien verificará que la factura corresponda a los elementos que se hayan recepcionado.
+b) La referida Unidad verificará que el total de los valores indicados en la factura coincidan con el total de lo señalado en la orden de compra. Inmediatamente, se comunicará a la Unidad o Encargado de Inventario las adquisiciones de bienes muebles, con copia de la documentación correspondiente.
+c) Una vez cumplida la verificación, se enviará la factura y la documentación correspondiente a la Unidad solicitante para su VºBº. Luego se procederá a dictar el correspondiente decreto de pago y a realizar las rebajas presupuestarias pertinentes, según la imputación consignada en el propio documento. La Unidad o Encargado del Control Interno procederá a su visación.

@@ -1,0 +1,1 @@
+Anótese, y transcríbase, el presente Reglamento a las direcciones, departamentos y oficinas municipales, quedando una copia de éste en la Secretaría Municipal.- Angel Bozán Ramos, Alcalde.- Evangelina Alegría Olave, Secretaria Municipal.

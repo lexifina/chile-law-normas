@@ -1,0 +1,2 @@
+Artículo 81º. La distribución de los elementos o materiales recibidos se hará tan pronto como éstos sean anotados en el correspondiente registro y emitida la orden de entrega firmada por el Jefe o Encargado de la Bodega y por el funcionario autorizado para retirar el material a que está destinado, acreditando este último su recepción conforme.
+El registro del material o elementos y su respectiva distribución se efectuarán en el menor tiempo posible.
