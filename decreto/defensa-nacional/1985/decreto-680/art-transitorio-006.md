@@ -1,0 +1,1 @@
+ARTICULO 6° Los oficiales que se encuentren comprendidos en las situaciones a que se refieren las disposiciones precedentes, deberán solicitar el canje de su título profesional, dentro del plazo de dos años a contar desde la fecha de vigencia del presente reglamento.
