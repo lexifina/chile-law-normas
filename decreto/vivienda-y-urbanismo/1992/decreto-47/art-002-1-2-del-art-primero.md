@@ -1,4 +1,8 @@
-Artículo 2.1.2. El Plan Regional de Desarrollo Urbano, para efectos de su aprobación y aplicación, estará conformado por los siguientes documentos:
-1. Diagnóstico regional, que contenga los objetivos del plan; el análisis sobre el medio físico y sus recursos naturales, en especial los territorios de atributos singulares para el desarrollo y/o vulnerables a los fenómenos naturales; antecedentes de carácter histórico, social, cultural, económico, político-administrativo y otros, y la proposición de alternativas de desarrollo urbano regional.
-2. Lineamientos estratégicos, de acuerdo con las políticas de desarrollo socio económico regionales, en relación a la determinación de los grados de habitabilidad del territorio; estructuración y jerarquía de los sistemas y subsistemas de centros poblados; sus áreas de influencia recíproca, sus relaciones gravitacionales, sus metas de crecimiento; prioridades y oportunidades de inversión en infraestructura sanitaria, vial, energética, de comunicaciones, de equipamiento, u otros.
-3. Planos, que grafiquen los contenidos del plan señalados en los puntos anteriores, confeccionados sobre bases aerofotogramétricas, topográficas, o similares, a escalas adecuadas a las respectivas temáticas, según lo determine la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva.
+Artículo 2.1.2. Los Instrumentos de Planificación Territorial, ordenados según su ámbito de acción, son los siguientes:
+- Plan Regional de Desarrollo Urbano
+- Plan Regulador Intercomunal o Metropolitano
+- Plan Regulador Comunal con sus planos
+seccionales que lo detallen
+- Plan Seccional
+- Límite Urbano
+Las áreas no reguladas por Instrumentos de Planificación Territorial se regirán por las normas de la Ley General de Urbanismo y Construcciones y de esta Ordenanza.

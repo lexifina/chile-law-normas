@@ -1,0 +1,1 @@
+Artículo 1.1.5. Las Secretarías Regionales Ministeriales de Vivienda y Urbanismo deberán interpretar las disposiciones de los instrumentos de planificación territorial en conformidad con las reglas generales de interpretación.

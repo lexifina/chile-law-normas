@@ -1,2 +1,2 @@
-Artículo 1.1.1. La presente Ordenanza reglamenta la Ley General de Urbanismo y Construcciones.
-Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones que la presente Ordenanza requiera para mantenerla al día con el avance tecnológico y desarrollo socio-económico, las que se aprobarán por decreto supremo.
+Artículo 1.1.1. La presente Ordenanza reglamenta la Ley General de Urbanismo y Construcciones, y regula el procedimiento administrativo, el proceso de planificación urbana, el proceso de urbanización, el proceso de construcción, y los estándares técnicos de diseño y de construcción exigibles en los dos últimos.
+Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones que la presente Ordenanza requiera. Para este fin podrá consultar a las asociaciones gremiales e instituciones ligadas al ámbito del urbanismo y la construcción, llevando un registro de su participación en esta materia.

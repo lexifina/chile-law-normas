@@ -1,0 +1,1 @@
+Artículo 2.1.34. Los Planes Reguladores Comunales o los Planes Seccionales determinarán la ubicación y clase de equipamiento en cada caso, en concordancia con las disposiciones que al respecto se señalan en este Capítulo.

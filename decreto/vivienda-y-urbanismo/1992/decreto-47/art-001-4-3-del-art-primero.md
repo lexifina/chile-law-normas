@@ -1,0 +1,1 @@
+Artículo 1.4.3. Las Direcciones de Obras Municipales entregarán a los interesados que lo requieran el formulario único nacional de solicitud que corresponda, el que deberá contener un listado de todos los antecedentes que deben acompañarse en cada caso conforme a las normas legales y reglamentarias vigentes.

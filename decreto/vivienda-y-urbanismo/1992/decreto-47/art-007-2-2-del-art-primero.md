@@ -1,1 +1,0 @@
-Artículo 7.2.2. Para satisfacer las necesidades de áreas verdes, equipamiento y circulación que se generen por el crecimiento urbano, sea por extensión y/o por densificación, se cederán gratuitamente las superficies de terreno que resulten de la aplicación de lo dispuesto en el artículo 2.2.5.

@@ -1,1 +1,1 @@
-Artículo 4.9.2. Las escaleras de hoteles, residenciales y pensiones deberán cumplir con los requisitos exigidos en el artículo 6.1.7.
+Artículo 4.9.2. Para los efectos de la aplicación de las normas de evacuación contenidas en el Capítulo 2 de este mismo Título, las habitaciones de los edificios destinados a hospedaje que contemplen 4 o más pisos serán consideradas como unidades funcionales independientes.
