@@ -1,0 +1,1 @@
+Por decreto exento Nº 1.284, de fecha 27 de diciembre de 2002, del Ministerio de Educación, se reemplazan a contar del año 2003, las normas de evaluación, promoción y titulación del Centro de Formación Técnica San Agustín de Talca, que fueran aprobadas por resolución exenta Nº 1.748 del 1 de julio de 1988.
