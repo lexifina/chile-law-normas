@@ -1,0 +1,2 @@
+1º) Declárase legalmente existente el Partido Acción Popular Independiente;
+2º) Inscríbase en el Protocolo de los Partidos Políticos la presente resolución, la Declaración de Principios, los Estatutos y el nombre de los componentes de la primera Mesa Directiva Central o Comité Nacional Ejecutivo de dicha colectividad que constan en el Acta Constitutiva autorizada por el notario del departamento de Santiago, don Eduardo Quezada Roldán, de fecha 25 de Mayo de 1971.
