@@ -1,0 +1,2 @@
+1.- Apruébanse los planes y programas de la Escuela de Conductores Profesionales denominada ''Centro de Formación Profesional Limitada (Servus Ltda.)'', representada por Jesús Benito Diez González, María Purísima Diez González, María Soledad Diez González y Rafael Manuel Diez González, correspondientes a los cursos conducentes a la obtención de licencia profesional clases A1, A2 y A3.
+2.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
