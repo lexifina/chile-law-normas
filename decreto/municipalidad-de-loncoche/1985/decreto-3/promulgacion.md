@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la Novena Región de La Araucanía, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Horts Krumbach Kroneberg, Alcalde.- Alberto Coronado Quezada, Secretario Municipal.
