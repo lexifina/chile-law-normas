@@ -1,0 +1,6 @@
+Artículo 34.°- El trabajo profesional realizado en turnos nocturnos y días Domingos y festivos se remunerará con un sobresueldo ascendente al 50 % del valor imponible de cada hora trabajada en estas condiciones.
+Se considerará como trabajo nocturno el efectuado entre las 21 y las 8 horas del día siguiente y, como trabajos en días Domingos y festivos el comprendido entre las 8 y las 21 horas de esos días.
+El valor de la hora de trabajo de cada profesional se obtendrá de dividir el total mensual de la remuneración imponible de su cargo por el número de horas trabajadas en el mes.
+Se considerará que un profesional funcionario realiza trabajo nocturno sólo cuando éste se lleva a efecto en servicios de urgencia y maternidades. Los profesionales que perciban por la misma función la asignación contemplada en la letra d) del artículo 11.° de la ley, no gozarán de este beneficio.
+El trabajo realizado en estos Servicios no queda sometido a la limitación horaria de trabajo, pero en ningún caso podrá exceder de la jornada máxima semanal.
+Para estos efectos, se entiende por Servicio de Urgencia y de Maternidades los servicios de este tipo siempre que presten atención permanente e impostergable y en los cuales se encuentre, en forma continuada día y noche, por lo menos un profesional en vigilia.

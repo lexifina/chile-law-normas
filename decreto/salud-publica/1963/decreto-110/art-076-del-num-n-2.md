@@ -1,0 +1,2 @@
+Artículo 76.°- Para los efectos del feriado legal la antigüedad se determinará considerando todo el tiempo servido en cualquier carácter por el profesional funcionario en los Servicios Públicos y en las Empresas Particulares que ejerzan funciones delegadas de un Servicio Público, incluso el servido con anterioridad a la obtención del título profesional.
+Para tener derecho al primer feriado se requiere, en todo caso, haber cumplido un año de servicios.

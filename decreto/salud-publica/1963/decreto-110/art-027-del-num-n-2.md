@@ -1,0 +1,6 @@
+Artículo 27.°- Para los efectos de conceder la asignación del 10 al 20% a que se refiere la letra c) del artículo 11.° de la ley, se considerará que son especialidades peligrosas o nocivas para la salud:
+a) Fisiología; Enfermedades del Tórax y cualquiera especialidad médica, dental, farmacéutica o química farmacéutica y bioquímica ejercida habitualmente en Servicios de Tuberculosis;
+b) Las que significan manipulación habitual de cadáveres, a saber: Anatomía Normal, Anatomía Patológica y Autopsia Médico Legal;
+c) Tisioradilogía y las que representan exposición habitual a la acción nociva de los Rayos X o Gama de Substancias radioactivas, a saber: Radiología, Radioterapia, Radiumterapia, trabajos con isótopos radioactivos y otras especialidades ejercidas en servicios en que se esté expuesto a radiaciones ionizantes, y
+d) Las que representen exposición habitual al contagio de las enfermedades infecto-contagiosas agudas en establecimientos o dependencias dedicados exclusivamente a la atención de estos enfermos y en laboratorios especializados en que se manipula con material contagiante.
+El monto de esta asignación será del 15% para los profesionales funcionarios contemplados en las letras a) y b) y del 20% para los restantes.

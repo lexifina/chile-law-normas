@@ -1,0 +1,1 @@
+Artículo 7.°- Para proveer los cargos a que se refiere el inciso 4.° del artículo 3.° de la ley, podrá llamarse a concurso externo simultáneamente con el concurso interno y sólo surtirá efecto aquel en el caso que no se presente ningún oponente al concurso interno.
