@@ -1,0 +1,3 @@
+Primero.- Modifícase el artículo 13.o del decreto supremo N.o 373, de 1959, de este Ministerio de Agricultura, en la forma que a continuación se indica:
+Substitúyese su inciso final por el siguiente:
+"El Ministerio de Agricultura podrá reajustar, anualmente, los derechos que se paguen en dinero, en una proporción no superior a la variación que experimente el índice de precio al consumidor, determinado por la Dirección de Estadísticas y Censos, salvo que se trate de concesiones madereras de plazos inferiores a un año. El reajuste anual se empezará a contar desde la fecha de la escritura pública que otorgó la concesión".
