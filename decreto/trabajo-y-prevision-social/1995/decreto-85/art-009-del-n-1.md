@@ -1,0 +1,1 @@
+Artículo 9°.- Para solicitar los beneficios señalados en las letras a), b), c), d), e y h) del artículo 8° del presente Reglamento, el afiliado deberá presentar una solicitud de ayuda, acompañada del certificado respectivo emitido por la Oficina del Registro Civil e Identificación y/o el Establecimiento Educacional, según corresponda.
