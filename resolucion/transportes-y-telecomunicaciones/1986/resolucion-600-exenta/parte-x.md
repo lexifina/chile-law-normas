@@ -1,0 +1,1 @@
+Por resolución exenta Nº 600, del 07 de Noviembre de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la I Región, se autoriza a Alfredo Juan Terán Calle para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.-
