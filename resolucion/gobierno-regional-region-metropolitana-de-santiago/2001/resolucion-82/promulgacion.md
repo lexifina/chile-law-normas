@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Sergio Galilea Ocon, Intendente y Presidente Consejo Regional Metropolitano.- Francisco Fernández Muena, Secretario Ejecutivo, Consejo Regional Metropolitano.
