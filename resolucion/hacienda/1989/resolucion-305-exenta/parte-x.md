@@ -1,0 +1,1 @@
+Desígnase a la abogado doña Rosa del Carmen Villalón Morales, RUT: 7.031.900-4, grado 8° EU., Nivel III, del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en la provincia de Cachapoal - Rancagua.
