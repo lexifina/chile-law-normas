@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de cien mil pesos en la adquisicion de un edificio para la Intendencia Jeneral del Ejército, i en la instalacion de sus oficinas.
