@@ -1,1 +1,0 @@
-Por Resolución Nº 87, de 17 de enero de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA CAZADOR S.A., para continuar desarrollando las actividades pesqueras autorizadas a Pacific Fisheries S.A., en virtud de la escritura pública y disposiciones legales citadas.
