@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Monumento Histórico Mercado Central Municipal de Talca'', con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1998 y 29 de abril de 1999, ambas otorgadas en la Notaría Pública de Talca, de don Ignacio Vidal Domínguez.
