@@ -1,0 +1,4 @@
+1) Reemplázase el inciso 2º del artículo 9º transitorio del reglamento complementario del decreto con fuerza de ley 1, "Estatuto del Personal de las Fuerzas Armadas", establecido en el decreto supremo (Res.) 93, de 10 de febrero de 1970, por el siguiente:
+"El requisito de mando y permanencia en tropa para el ascenso a teniente coronel para los oficiales especialistas en Estado Mayor e ingenieros politécnicos, regirá para aquellos oficiales que asciendan al grado de Mayor con posterioridad al 31 de diciembre de 1969".
+2) Agrégase como artículo 42º transitorio, el siguiente:
+"Artículo 42º El requisito establecido en el artículo 188º, letra c), de estar en posesión del título de "Técnico" en una de las especialidades que fija el decreto supremo 261, de 6 de septiembre de 1963, de la Subsecretaría de Aviación, que deben llenar los capitanes de bandada (T) para ascender al grado de Comandante de Escuadrilla, sólo será exigible a partir del 1º de enero de 1971".
