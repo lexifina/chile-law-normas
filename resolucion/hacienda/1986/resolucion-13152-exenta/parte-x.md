@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Autorízase a la Empresa Comercial de Representaciones Ltda., Rut. N° 89.860.700-3, representada por don Diego P. Fajardo Contreras, Rut. N° 3.029.796-2 para excepcionarse de las normas contenidas en la Resolución N° 328, de 1977, de este Servicio, modificada por Resolución N° Ex. 1.031 publicada en el Diario Oficial del 05.08.79.
+La recurrente volverá a ser objeto de derecho del Impuesto al Valor Agregado y deberá declarar en forma directa y en los plazos que la Ley determina el Impuesto correspondiente.
+La presente Resolución deberá ser publicada en forma íntegra en el Diario Oficial por cuenta y costas de la firma peticionaria de conformidad con lo previsto en el Art. N° 15 del Código Tributario y entrará en vigencia el día 01 del mes siguiente al de su publicación.
