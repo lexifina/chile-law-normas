@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Gonzalo Eduardo Townsend Pinochet, domiciliado en Calle Rivas No. 722, Comuna de San Miguel, ciudad de Santiago.
