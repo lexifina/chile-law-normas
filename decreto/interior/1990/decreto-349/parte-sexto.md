@@ -1,0 +1,1 @@
+Artículo sexto.- La Comisión podrá establecer comités de coordinación técnica destinados a asegurar una adecuada vinculación entre la Secretaría y las unidades específicas pertenecientes a los otros organismos integrantes de aquella, para todos los efectos de preparación de los Planes y Programas y su posterior implementación.
