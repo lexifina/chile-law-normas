@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DEL SELLO POSTAL Y ESPECIES FILATELICAS QUE INDICA
+Núm. 522 exenta.- Santiago, Abril 13 de 1995.- Vistos y considerando: El DFL N° 10, de 1981 de Telecomunicaciones, el Decreto de Interior N° 1082 de 1971, la Resolución Exenta N° 586 de 1990 de esta entidad, el Acuerdo de Directorio N° 9/95 adoptado en sesión primera extraordinaria del 31 de enero de 1995, que aprobó la emisión postal "Cumbre Mundial sobre el Desarrollo Social", la Resolución N° 55 de 1992 de la Contraloría General de la República de Chile; y en uso de las atribuciones que me confiere la Resolución N° 233 de 1994, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
