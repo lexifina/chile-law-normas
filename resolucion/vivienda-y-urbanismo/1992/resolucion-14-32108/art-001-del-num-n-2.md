@@ -1,0 +1,3 @@
+Artículo 1: Incorpórese en el Capítulo III Definiciones y Normas Generales del Artículo 7°, de la Ordenanza Local, a continuación de Ampliación, la siguiente nueva definición:
+Altura de Edificación: Distancia vertical entre el suelo natural y un plano paralelo al mismo que corresponderá al cielo del local habitable más elevado; si éste no fuera horizontal, se trazará una línea imaginaria paralela al suelo natural por el punto más elevado del último recinto habitable.
+Se entenderá por suelo natural, el estado en que se encuentra el terreno al momento de proponer una construcción en él, no considerando excavaciones, rellenos u otras obras de carácter artificial.
