@@ -1,0 +1,1 @@
+Por decreto No. 421, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica F-489, de Doñihue, aprobado por decreto de Educación No. 5.305, de 1981, que incide en la cláusula sexta, relativa al bien raíz.-
