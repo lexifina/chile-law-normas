@@ -1,0 +1,1 @@
+Por resolución Nº 1.381, de 13 de julio de 1999, de esta Subsecretaría, se rechaza la solicitud de concesión de acuicultura Nº 96110124, presentada por GONZALO ALEJANDRO CAMACHO SANTIBAÑEZ, para operar un centro de cultivo en Punta Camello, Seno Aysén, comuna de Aysén, provincia de Aysén, XI Región.
