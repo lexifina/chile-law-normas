@@ -1,0 +1,1 @@
+Artículo único: Reemplázase, en el inciso segundo del artículo 16° del Decreto Supremo No. 210, de fecha 30 de Marzo de 1983, del Ministerio de Bienes Nacionales publicado en el "Diario Oficial de la República de Chile" No. 31.579, de fecha 30 de Mayo de 1983, que "Aprueba el Reglamento del Artículo 42° del Decreto Ley No. 2.695, de 1979", la palabra "Octubre" por "Noviembre".
