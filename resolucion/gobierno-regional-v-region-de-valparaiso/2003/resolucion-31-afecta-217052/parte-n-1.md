@@ -1,0 +1,1 @@
+1.- Téngase por aprobada la actualización del Plan Regulador Comunal de Santo Domingo, aprobado por resolución Nº 3 de fecha 31 de enero de 1989, de la Secretaría Regional Ministerial de Vivienda y Urbanismo V Región, publicada en el Diario Oficial de 17 de marzo de 1989.
