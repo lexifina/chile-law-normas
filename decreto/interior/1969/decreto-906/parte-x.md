@@ -1,0 +1,1 @@
+Modificase el artículo N.o 218 , del decreto de Interior N.o 1,481, de 4 de Noviembre de 1968 , en el sentido que en dicho artículo, debe sustituirse la palabra "promulgación" por el vocablo "publicación".
