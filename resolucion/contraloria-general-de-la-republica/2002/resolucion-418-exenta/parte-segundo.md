@@ -1,0 +1,1 @@
+Artículo Segundo.- Sin perjuicio de las modificaciones y adecuaciones introducidas por el artículo anterior, la Resolución Exenta N° 01556, de 2000, mantendrá su vigencia en lo no modificado. Para el sólo efecto de su mejor comprensión y aplicación, se elaborará un texto refundido de la aludida Doctrina Institucional.
