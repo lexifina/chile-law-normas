@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios de Veraneo El Diamante Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública en la Notaría de don Fernando Opazo Larraín, Notario Público titular de la Novena Notaría de Santiago, con fecha 11 de Mayo de 1992.
