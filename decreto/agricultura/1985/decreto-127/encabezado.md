@@ -1,0 +1,8 @@
+CREA RESERVA NACIONAL "RIO DE LOS CIPRESES" EN PREDIO FISCAL EN LA COMUNA DE MACHALI DE LA VI REGION Santiago, 17 de Octubre de 1985.- Hoy se decretó lo que sigue:
+Núm. 127.- Visto: El oficio ordinario N° 1.192, de 1985, de la Corporación Nacional Forestal; lo dispuesto en el decreto supremo N° 531, de 1967, del Ministerio de Relaciones Exteriores que, previa aprobación del Congreso Nacional, ordenó cumplir como Ley de la República la Convención para la Protección de la Flora, la Fauna y las Bellezas Escénicas Naturales de América, firmada en Washington el 12 de Octubre de 1940; lo prescrito por el artículo 32, N° 8, de la Constitución Política del Estado; el DFL. N° 294, de 1960, y Considerando:
+Que es función del Estado tutelar la preservación de la naturaleza.
+Que de acuerdo con lo establecido en el decreto supremo N° 531, de 1967, del Ministerio de Relaciones Exteriores, se pueden crear Reservas Nacionales con el objeto de preservar y aprovechar racionalmente riquezas naturales y dar a la flora y fauna toda protección compatible con estos fines.
+Que el sector N° 2 del inmueble denominado "Los Chacayes", ubicado en la comuna de Machalí, Provincia de Cachapoal, reúne características y recursos naturales de gran relevancia.
+Que la unidad conformada por dicho predio constituye una excelente representación ecológica de las especies y ambientes típicos del sector cordillerano de Chile Central, tanto en lo que respecta a flora y fauna como a geomorfología, los cuales es preciso proteger, en resguardo del bienestar de toda la comunidad.
+Que estos terrenos, por su accesibilidad, cercanía a centros poblados y las aptitudes de sus recursos naturales, presentan grandes perspectivas de recreación y educación.
+Decreto:
