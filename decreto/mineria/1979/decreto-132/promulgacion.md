@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Quiñones López, Contraalmirante, Ministro de Minería.- Roberto T. Kelly V., Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Bonifacio Arturo Neira Moraga, Teniente Coronel (I) de Carabineros, Subsecretario de Minería.
