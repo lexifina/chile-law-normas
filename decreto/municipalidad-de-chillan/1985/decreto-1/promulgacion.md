@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional de la Octava Región del Bío-Bío y publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- Héctor Canahuate Marzuca, Alcalde de Chillán. Carlos Bustamante Muñoz, Secretario Municipal (s) .
