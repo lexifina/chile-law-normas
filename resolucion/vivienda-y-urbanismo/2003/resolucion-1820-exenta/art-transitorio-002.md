@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Durante el año 2004, si después de efectuada la selección correspondiente al "Decimocuarto Proceso de Selección", resultaren excedentes de fondos sectoriales, éstos podrán aplicarse a los proyectos postulados y en lista de espera de acuerdo al orden de prioridad que corresponda según su puntaje.
