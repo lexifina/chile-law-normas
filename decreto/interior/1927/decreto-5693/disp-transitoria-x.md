@@ -1,0 +1,1 @@
+Art. Transitorio.- Durante el presente mes de Agosto, se mantendrá como Hora Oficial de la República la del meridiano del "Observatorio Astronómico de Lo Espejo", en uso actualmente, en razón de ser sólo de diecisiete minutos i quince segundos la diferencia entre la hora actual i la nueva hora de invierno que se establece.
