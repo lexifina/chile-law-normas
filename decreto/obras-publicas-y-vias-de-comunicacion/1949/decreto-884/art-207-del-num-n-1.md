@@ -1,1 +1,0 @@
-Artículo 207.- Ningún establecimiento industrial podrá establecer faenas en subterráneos o pisos bajo el nivel de las calles, a menos que los locales correspondientes cumplan con las condiciones establecidas para los locales habitables en el Capítulo VI del Título 2.o de esta Ordenanza.
