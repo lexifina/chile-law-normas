@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Asociación de Canalistas Canal Pencahue, domiciliada en la comuna de Pencahue, provincia de Talca, Séptima Región, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Talca, don Mario Bravo Ramírez, de fecha 14 de junio de 2002.
