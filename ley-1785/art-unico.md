@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese un suplemento de veinte mil pesos ($20 000) al ítem 2805 de la partida 81 del presupuesto del Ministerio del Interior para la Construccion de una doble línea entre Antofagasta i Pueblo Hundido.
