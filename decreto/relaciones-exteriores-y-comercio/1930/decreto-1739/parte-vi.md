@@ -1,0 +1,4 @@
+ART. VI
+En caso de que cualquiera de las Altas Partes Contratantes se viere impedida por sentencia judicial o resolución legislativa, de dar pleno cumplimiento a las disposiciones del presente Convenio, éste caducará automáticamente, y en tal caso la caducidad o cuando quiera que este Convenio deje de regir, cada una de las Altas Partes Contratantes disfrutará de todos los derechos que habría poseído si el Convenio no se hubiere celebrado.
+El presente Convenio será debidamente ratificado por las Altas Partes Contratantes, de acuerdo con sus respectivos métodos constitucionales y las ratificaciones se canjearán en la ciudad de Washington, tan pronto como sea posible.
+En testimonio de lo cual, los respectivos Plenipotenciarios han firmado el presente Convenio en duplicado en los idiomas español e inglés y puestos sus sellos respectivos.
