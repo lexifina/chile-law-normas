@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, comuníquese a todos los Departamentos Municipales, Carabineros de Chile y demás instituciones comunales y posteriormente archívese.- Alejandro Briones Lea-Plaza, Alcalde.- María Teresa Bonilla Olid, secretaria municipal.
