@@ -1,0 +1,1 @@
+1º Modifícanse las resoluciones exentas Nº 2.648 y Nº 2.649, ambas de este Ministerio, de 1999, en el sentido de establecer que el ''período de postulación'' al que se refiere el considerando b) de esta resolución, se extenderá hasta el 29 de octubre de 1999.
