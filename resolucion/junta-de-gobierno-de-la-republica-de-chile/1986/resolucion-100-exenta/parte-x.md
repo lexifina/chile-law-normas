@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar del 01 de noviembre de 1986, la designación del Mayor de Carabineros señor Emilio Patricio Sajuria Alvear como Miembro de la Tercera Comisión Legislativa, efectuada mediante resolución Nº 40 Ex., de esta entidad, de fecha 04 de octubre de 1983.
