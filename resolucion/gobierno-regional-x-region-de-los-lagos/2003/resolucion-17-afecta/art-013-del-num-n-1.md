@@ -1,0 +1,2 @@
+Artículo 13º: En las calles circundantes a las plazas, parque, vías parque y áreas verdes en general, la postación eléctrica deberá ubicarse al costado opuesto del área verde, en la acera colindante con las áreas construidas.
+Se prohíbe la instalación de estanques de gas en las áreas verdes señaladas en el Plano de la presente Modificación al Plan Regulador, o de aquellas resultantes de los proyectos de loteo que se realicen en el área, los que deberán ubicarse en recintos exclusivamente destinados a estos fines.
