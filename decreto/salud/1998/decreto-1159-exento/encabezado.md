@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE
+Núm. 1.159 exento.- Santiago, 31 de diciembre de 1998.- Visto: lo solicitado por el Instituto Nacional de Normalización en su oficio Nº 13920-300, de 18 de agosto de 1998; lo informado por el Jefe de la División de Inversiones y Desarrollo de la Red Asistencial del Ministerio de Salud mediante memorándum Nº 3 A/427, de 3 de diciembre de 1998; lo establecido en los artículos 4º letra f) y 6º del decreto ley Nº 2.763 de 1979; en el artículo 1º Nº 30 del decreto supremo Nº 654 de 1994, del Ministerio del Interior; en la resolución Nº 520 de 1996, de la Contraloría General de la República y teniendo presente lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
