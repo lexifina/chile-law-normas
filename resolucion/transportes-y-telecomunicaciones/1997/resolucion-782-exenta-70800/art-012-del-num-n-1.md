@@ -1,0 +1,2 @@
+Artículo 12º Indemnizaciones
+Cuando un envío Ultracom se extravíe, sufra averías o sea despojado de su contenido o parte de él, el remitente, o a falta de éste el destinatario, tendrá derecho a que la Empresa le cancele una indemnización en las condiciones y monto establecido en el Decreto de Interior Nº 1.507 de 1968 Reglamento de Indemnizaciones para el Servicio de Encomiendas y Certificados o el reglamento o sistema de indemnizaciones vigente al momento de ocurrir el hecho.
