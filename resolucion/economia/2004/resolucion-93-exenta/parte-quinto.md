@@ -1,0 +1,1 @@
+Artículo quinto: Una vez realizada la primera entrega de información, las cooperativas tienen la obligación de remitir los antecedentes requeridos con la periodicidad indicada en el cuadro del artículo tercero de esta resolución.
