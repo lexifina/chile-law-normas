@@ -1,0 +1,1 @@
+SEGUNDA. Prorrógase, por el solo ministerio de la ley, hasta la instalación del Tribunal de Defensa de la Libre Competencia, el período de duración en sus cargos de los integrantes de la Comisión Resolutiva y de las Comisiones Preventivas que venza a partir de la publicación de esta ley en el Diario Oficial.
