@@ -1,1 +1,0 @@
-ART. 9 Es obligación del comandante de la aeronave, piloto al mando, propietario o explotador, notificar a la Autoridad Aeronáutica Competente, la ocurrencia de un accidente o incidente de aviación acaecido dentro del territorio nacional, lo antes posible y por el medio más rápido que se disponga, sin perjuicio del aviso que debe darse a la autoridad policial.

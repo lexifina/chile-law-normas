@@ -1,1 +1,0 @@
-ART. 28 Cuando ocurra un accidente de aviación de una aeronave de matrícula chilena en otro Estado contratante, la Dirección General de Aeronáutica Civil nominará un Representante Acreditado y los asesores que considere, quienes participarán en la investigación y actuarán según corresponda.
