@@ -1,0 +1,1 @@
+ART. 60. Los individuos que ántes de la promulgacion de esta lei hubieren pertenecido al Ejército o a la Armada o a la Guardia Nacional movilizada, no podrán ser obligados a servir en un puesto inferior al que hubieren desempeñado.
