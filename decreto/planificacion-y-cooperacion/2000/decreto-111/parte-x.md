@@ -1,0 +1,2 @@
+1º Nómbrase Director Nacional Suplente de la Corporación Nacional de Desarrollo Indígena (Conadi), grado 2º EUR, a don Edgardo Jacinto Lienlaf Nahuelñir, RUT Nº8.539.852-0, actual Subdirector Nacional Temuco de la Corporación, a contar del 24 de marzo de 2000, y mientras se designe al titular, plazo que no podrá exceder de seis meses.
+2º El funcionario indicado asumirá sus funciones de Director Nacional Suplente de inmediato, por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
