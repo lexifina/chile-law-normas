@@ -1,0 +1,3 @@
+Artículo cuarto.- Modalidades de postulación.- La postulación se hará en dos etapas, siendo la primera en la forma de preproyecto. Los preproyectos serán evaluados con el objeto de seleccionar aquellos que tengan mayor mérito respecto de su contenido académico e impacto para la región. Los preproyectos que no resultaren seleccionados, se entenderán definitivamente rechazados.
+Los preproyectos seleccionados deberán ser formulados integralmente, en calidad de proyectos, siendo sometidos nuevamente a evaluación para los efectos de su adjudicación o no, según su nivel de excelencia.
+Las demás condiciones y modalidades de participación de los postulantes a concurso serán reguladas en las bases concursales anuales que se fijen al efecto, a través de resolución de Conicyt.
