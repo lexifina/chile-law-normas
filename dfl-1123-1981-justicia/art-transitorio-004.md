@@ -1,0 +1,1 @@
+Artículo 4°- Respecto a las actuales obras de riego que continúen en el patrimonio fiscal, se procederá en la forma indicada en el artículo anterior, pero la oferta consistirá en el derecho a usar las obras de riego y los derechos de agua mediante el pago de una cuota anual por el uso y gastos de explotación.
