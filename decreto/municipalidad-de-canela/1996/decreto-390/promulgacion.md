@@ -1,0 +1,1 @@
+3.- Anótese, comuníquese y publíquese el presente Decreto en el Diario Oficial de la República; remítase copia a la Dirección de Administración y Finanzas, para su conocimiento.- Hecho, archívese.- Norman Araya Araya, Alcalde.- Ramiro Cuevas Olivares, Secretario Municipal.
