@@ -1,5 +1,4 @@
 ESTABLECE PROCEDIMIENTOS PARA CONTROL DE LA PESQUERIA DEL RECURSO MERLUZA DEL SUR, DE AGUAS INTERIORES
-(Resolución)
 Núm. 59 exenta.- Valparaíso, 27 de enero de 1999.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº18.982 y sus modificaciones; el D.F.L.
 Nº5, de 1983, y sus modificaciones; el decreto exento Nº597, de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
 Considerando:
