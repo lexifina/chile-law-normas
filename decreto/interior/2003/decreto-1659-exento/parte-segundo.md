@@ -1,0 +1,1 @@
+Artículo segundo.- Autorízase al Gobernador de San Antonio para el uso privativo del vehículo individualizado en el artículo anterior en el desempeño de sus funciones, el cual podrá guardar en su domicilio particular adoptando los resguardos procedentes.
