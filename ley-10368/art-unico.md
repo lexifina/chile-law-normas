@@ -1,0 +1,1 @@
+"Artículo único. Libérase de todo impuesto la expedición de los pasaportes y otros documentos que se extiendan a los miembros de la Delegación Deportiva del Comité Olímpico de Chile que concurrirá a la Olimpiada de Helsinki 1952.
