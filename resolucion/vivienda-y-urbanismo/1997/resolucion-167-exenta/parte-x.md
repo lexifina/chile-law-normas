@@ -6,7 +6,7 @@ Modifícase la Resolución exenta Nº 139 de 15 abril 1997 de esta Secretaría R
 DEL PROGRAMA DE VIVIENDAS PROGRESIVAS - I ETAPA
 3a) Comuna de Molina
 - Población Lontué
-Son 58 viviendas progresivas
+Son 56 viviendas progresivas
 Costo Unitario 148 U.F.
 Superficie Edificada-c/viv. 16,31 m2
 Ahorro mínimo 8 U.F.
@@ -28,22 +28,22 @@ Ahorro mínimo 10 U.F.
 Crédito Hipotecario - máximo 94.5 U.F.
 3d) Comuna de Talca
 - Población Las Américas III
-Son 30 deptos. en 1º, 2º y 3º piso
+Son 20 deptos. en 1º, 2º y 3º piso
 Superficie edificada - c/viv. 42,24 m2
-Costo Unitario 244, 256 y 231 U.F.
-Ahorro mínimo 10.00 U.F.
-Subsidio MINVU 140.00 U.F.
+Costo Unitario 244, 256 y 231
+Ahorro mínimo 10.00
+Subsidio MINVU 140.00
 Crédito Hipotecario máximo 106.00 U.F.
 3e) Comuna de Molina
 - Población Central
-Son 150 viviendas básicas en dos pisos
+Son 144 viviendas básicas en dos pisos
 Superficie edificada - c/viv. 38,32 m2
-Costo unitario 251.00 U.F.
+Costo unitario 251.00 U.F
 Ahorro mínimo 10.00 U.F.
 Crédito Hipotecario SERVIU-máximo 101.00 U.F.
 3f) Comuna de Colbún
 - Población - Callejón S. Koppers
-Son 86 viviendas básicas en dos pisos
+Son 83 viviendas básicas en dos pisos
 Superficie edificada - c/viv. 38,39 m2
 Costo unitario 241.00 U.F.
 Ahorro mínimo 10.00 U.F.
