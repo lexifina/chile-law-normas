@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Mutual Unión Social", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 280, con fecha 19 de marzo de 2002 y la escritura pública de fecha 18 de agosto de 2003, otorgados ante los Notarios Públicos de San Antonio, doña María de la Luz Torres Azócar, el primero y doña Ximena Ricci Díaz, la segunda.
