@@ -1,0 +1,2 @@
+EXTRACTO DE RESOLUCION No. 2.391 DE 1986
+(Modifica Resolución No. 74, de 1984)
