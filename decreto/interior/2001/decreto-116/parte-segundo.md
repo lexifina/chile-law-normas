@@ -59,7 +59,7 @@ La Ligua 5 0,0020352 0
 Petorca 5 0,0033002 0
 Cabildo 5 0,0036046 0
 Zapallar 5 0,0028517 42.078
-Papudo 5 0,0024980 1 2.567
+Papudo 5 0,0024980 2.567
 Los Andes 5 0,0040051 0
 San Esteban 5 0,0027591 0
 Calle Larga 5 0,0016778 17.997
@@ -325,7 +325,7 @@ Punta
 Arenas 12 0,0070377 0
 Río Verde 12 0,0029726 31.277
 Laguna
-Blanca 12 0,0036613 3.490
+Blanca 12 0,0036613 13.490
 San
 Gregorio 12 0,0022036 0
 Porvenir 12 0,0034403 54.052
