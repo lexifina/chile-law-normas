@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del S.E. el Presidente de la República, Angélica Peñaloza Serrano, Intendente Región del Maule.- M. Cecilia Aguilera Santelices, Abogado Intendencia Regional.
