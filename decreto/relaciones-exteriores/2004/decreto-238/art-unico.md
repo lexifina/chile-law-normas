@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de India sobre Exención de Visa para los Titulares de Pasaportes Diplomáticos y Oficiales, suscrito el 24 de abril de 2003; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
