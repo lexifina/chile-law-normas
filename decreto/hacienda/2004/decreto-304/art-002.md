@@ -1,0 +1,2 @@
+Artículo 2.- La Junta Calificadora Central estará compuesta por los cinco funcionarios del más alto nivel jerárquico, con excepción del Jefe Superior, y por un representante del personal elegido por éste, según estamento a calificar.
+Las Juntas Regionales y de la Dirección Grandes Contribuyentes estarán compuestas por los tres funcionarios del más alto nivel jerárquico y por un representante del personal elegido por éste, según estamento a calificar.
