@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA A MIEMBRO DE LA SEGUNDA COMISION LEGISLATIVA DON RICARDO VENTURA-JUNCA TOBAR
+Núm. 47 exenta.- Santiago, 14.01.86.- Visto: Lo dispuesto en el artículo 12 de la Ley N° 17.983,
+Resuelvo:
