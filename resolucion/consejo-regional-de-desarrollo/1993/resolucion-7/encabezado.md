@@ -1,0 +1,1 @@
+PROMULGA PLAN REGULADOR DE LA COMUNA DE PICA Núm. 7/87.- Iquique, 29 de Noviembre de 1993.-
