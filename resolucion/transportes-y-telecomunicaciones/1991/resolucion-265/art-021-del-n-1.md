@@ -1,0 +1,1 @@
+Artículo 21°.- Cuando se requiera el retiro de mercancías o cosas y éstas no puedan entregarse por razones de la exclusiva responsabilidad de la Empresa Portuaria, no se considerará para el cómputo de los períodos de almacenamiento el tiempo que dure este impedimento.

@@ -1,0 +1,2 @@
+Artículo 24°.- Las disposiciones tarifarias y reglamentarias contenidas en la presente resolución y aquellas que en el futuro se dicten se entenderán aplicables en los puertos de Arica y Antofagasta, de tal modo que, para estos efectos, los Administradores de Puerto constituirán la Autoridad Portuaria.
+En consecuencia, salvo las excepciones definidas en esta resolución, toda actividad portuaria deberá ejecutarse previo consentimiento del Administrador del Puerto, con personal y equipos dependientes de la Empresa Portuaria de Chile o por contratistas por cuenta de la misma.

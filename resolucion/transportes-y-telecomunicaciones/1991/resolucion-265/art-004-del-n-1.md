@@ -1,0 +1,3 @@
+Artículo 4°.- Las mercancías provenientes de los desembarques que se depositen eventualmente en los sitios no destinados al almacenamiento de mercancías en tránsito a Bolivia, devengarán la tarifa de traslado correspondiente cuando se trasladen definitivamente a los almacenes o sitios asignados para el depósito de carga boliviana.
+No se aplicará esta tarifa cuando el traslado de estas mercancías se realice simultáneamente con su desembarque.
+Las mercancías destinadas a embarcarse también devengarán esta tarifa cuando deban trasladarse para los efectos de su embarque a un sitio distinto del que fueron depositadas.
