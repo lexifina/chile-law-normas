@@ -1,0 +1,3 @@
+Artículo 5º: Los beneficiarios, una vez otorgado el permiso, tendrán un plazo de sesenta días corridos, contados desde la fecha de la notificación del decreto que lo autoriza, para ejecutar e instalar el cierro del respectivo pasaje de acuerdo al proyecto.
+Los beneficiarios, una vez terminados los trabajos, deberán informar por escrito a la Dirección de Obras Municipales, a fin de que se proceda a la recepción de los mismos.
+La no instalación del cierro dentro del plazo señalado podrá ser sancionada con el término inmediato del permiso de conformidad al artículo décimo segundo de esta ordenanza.
