@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Puerto Varas, Comuna de Puerto Varas, Provincia de Llanquihue, en el sentido de alterar, incorporar y reemplazar el texto de la Ordenanza Local vigente, de esa comuna.
