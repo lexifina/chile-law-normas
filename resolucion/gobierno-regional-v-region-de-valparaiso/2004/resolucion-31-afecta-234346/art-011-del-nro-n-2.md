@@ -1,0 +1,5 @@
+Artículo 11º. Modifícase el número 1) "Puerto Marítimo de Valparaíso", del artículo 24º "Puertos" (PIV/65, Modificado el 14 de junio de 1999), el párrafo que se encuentra a continuación de la letra d) desde la expresión "No obstante" hasta el punto seguido que se encuentra al final de los usos prohibidos, quedando lo siguiente: "No obstante lo establecido precedentemente, en el tramo de la franja costera comprendida entre calle Edwards por el poniente, límite comunal por el oriente, el mar por el norte y la Avenida España y Avenida Errázuriz por el sur y oriente, se permitirán además del uso portuario, los siguientes usos de suelo:" (actualizado según DS Nº47/92 del 24 de agosto de 2001):
+"Usos Permitidos:
+Tipo Residencial, Equipamiento, Actividades Productivas, Infraestructura, Seguridad, Espacios Públicos y Areas verdes.
+Usos Prohibidos:
+Vivienda en 1º piso, Actividades Productivas calificadas como molesta o peligrosa, infraestructura aeroportuaria, toda obra de infraestructura de mayor envergadura según las detalladas en artículo 2.1.29 OGU y C, cárceles, centros de detención, estadios y clase salud.".
