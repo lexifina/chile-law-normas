@@ -1,0 +1,1 @@
+POR TANTO, y en uso de la facultad que me confiere la Parte 16 del Artículo 72, de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todos sus partes como Ley de la República, con la reserva de la no aplicación por parte de Chile del Anexo 1º de dicha Convención, publicándose copia autorizada de su texto en el "Diario Oficial".
