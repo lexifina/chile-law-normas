@@ -1,0 +1,1 @@
+Cancélase, como consecuencia de su fallecimiento, la designación como Agente Oficial autorizado para la venta de boletos de los sorteos de Polla Chilena de Beneficencia, conferida a don Ernesto Piwonka Gunther, domiciliado en la ciudad de Osorno.
