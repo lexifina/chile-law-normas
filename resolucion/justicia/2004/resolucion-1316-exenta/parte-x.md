@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Hualpén", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de septiembre de 2002, 21 de julio de 2003 y 28 de enero de 2004, otorgadas ante el Notario Público de Talcahuano, don Renato Laemmermann Monsalves.
