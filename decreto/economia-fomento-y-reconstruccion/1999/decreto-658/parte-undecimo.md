@@ -1,0 +1,1 @@
+Artículo undécimo.- En lo no modificado por el presente decreto, se mantienen plenamente vigentes las restantes disposiciones del decreto supremo 584, de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
