@@ -1,0 +1,4 @@
+1. En el artículo 6º de la resolución Nº 18, de 1997, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, agrégase una letra g), del siguiente tenor:
+"g) Otro letrero
+Inmediatamente debajo de la señal indicada en el inciso primero de la letra e) anterior, deberá ubicarse un letrero autoadhesivo de 30 cm. de ancho y 13 cm. de alto, de fondo blanco y caracteres negros, el que se dividirá en dos secciones: en la primera ubicada en la parte superior del mismo, que tendrá 6 cm. de alto, se inscribirá la leyenda "EXIJA", con un margen de 10 cm. respecto de los bordes derecho e izquierdo de la sección; en la segunda, constituida por el resto del letrero deberá inscribirse la leyenda "PUERTAS CERRADAS" manteniendo un margen de 0,5 cm. de los bordes referidos. Los caracteres del letrero serán de 3 cm. de alto, en letras mayúsculas."
+2. La disposición anterior regirá después de treinta días de publicado esta resolución en el Diario Oficial.
