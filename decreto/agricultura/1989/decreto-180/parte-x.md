@@ -1,0 +1,2 @@
+1.- Declárase Oficial la 120° Exposición Agrícola, Ganadera y Forestal, organizada por la Sociedad Nacional de Agricultura -Federación Gremial- a efectuarse en el recinto del Parque Cerrillos, Santiago entre los días 02 y 08 de Abril de 1990, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la ley No. 11.534.
