@@ -1,0 +1,8 @@
+DISPONE QUE LA DIRECCION TECNICA DE LA LUCHA ANTITUBERCULOSA ESTARA A CARGO DE UN COMITE COORDINADOR, INTEGRADO POR LOS FUNCIONARIOS QUE SE INDICAN
+Número 807.- Santiago, 1.o de Junio de 1943.
+El desarrollo de la tuberculosis en el país constituye uno de los más graves problemas de carácter nacional. Los estudios epidemiológicos demuestran que Chile se halla en la llamada etapa de tuberculización masiva de la población, es decir, que la enfermedad tiene los caracteres de una verdadera epidemia.
+El Supremo Gobierno desea que este problema médico-social sea abordado en la forma más completa posible y con la urgencia que su importancia reclama.
+El Código Sanitario en el Párrafo II del Título III del Libro II, estipula que la dirección técnica de la lucha antituberculosa estará a cargo de un organismo especial creado por el Supremo Gobierno con este objeto. Por lo tanto, corresponde crear este organismo para que dicte las normas técnicas por las cuales debe regirse la lucha antituberculosa, establezca las coordinaciones necesarias entre las instituciones fiscales, semifiscales y particulares que hagan obra antituberculosa, y dé carácter efectivo a las resoluciones que dictamine.
+El Gobierno, consciente de que la realización de esta iniciativa debe ser orientada con un criterio técnico uniforme, ha estimado prudente encomendar la dirección de la lucha antituberculosa a un Comité dependiente del Ministerio de Salubridad, integrado por representantes técnicos de las diversas instituciones que efectúan en la actualidad una obra positiva contra este mal, y
+Visto lo dispuesto en los artículos 60 y 72, N.o 2 de la Constitución Política del Estado,
+Decreto:
