@@ -1,0 +1,1 @@
+Artículo 29°.- Los Consejos Regionales celebrarán reuniones generales ordinarias y extraordinarias dentro de sus respectivas jurisdicciones, aplicando en todo lo que sea pertinente, lo establecido para el Consejo General en los artículos precedentes.
