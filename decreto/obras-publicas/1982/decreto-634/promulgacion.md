@@ -1,0 +1,2 @@
+Tómese razón, regístrese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Bruno Siebert Held, Brigadier General, Ministro de Obras Públicas. Enrique Montero Marx, General de Brigada Aérea (J), Ministro del Interior.- Rolf Luders Schwarzenberg, Ministro de Hacienda y de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Nidia Grossi Guaita, Secretario General.
