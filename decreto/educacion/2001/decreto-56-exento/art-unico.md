@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y hasta el 4 de marzo del 2002 al arquitecto don René Morales Morales, como representante del Colegio de Arquitectos de Chile ante el Consejo de Monumentos Nacionales.
