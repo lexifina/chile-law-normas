@@ -1,0 +1,3 @@
+Artículo 16°.- Antes del 1° de Julio de 1968, el Presidente de la República deberá practicar la fijación del número de patentes a que se refieren los artículos 147 y 164, inciso sexto, de esta Ley, y desde esa fecha empezará a contarse el plazo de cinco años para la próxima determinación.
+En ningún caso las fijaciones antes referidas podrán afectar a las patentes que se hubieren otorgado con anterioridad al 15 de Abril de 1968. (6)
+(6) Véanse el artículo 11 de la Ley N° 17.044, de 19 de Diciembre de 1968 y el artículo 5° de la Ley N° 17.081, de 18 de Enero de 1969, que modifican y sustituyen, respectivamente, esta disposición.
