@@ -1,0 +1,2 @@
+Modifícase el Decreto Supremo del Ministerio de Defensa Nacional (G) No. 2 de 13 de Enero de 1989, en el sentido de que se desempeñará como Jefe de Plaza Reemplazante de las Provincias de Llanquihue y Chiloé el Capitán de Navío BERARDI Gaete, Eduardo (RUN. No. 4.201.124-K), en lugar del Coronel de Aviación (A) SANDOVAL Bravo, Jorge (RUN. No.
+5.428.253-2), quien fuera nombrado por el Decreto Supremo antes señalado.
