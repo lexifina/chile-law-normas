@@ -1,0 +1,12 @@
+MODIFICA RESOLUCION N° 4.062 EXENTA, DE 2003
+Núm. 4.696 exenta.- Valparaíso, 29 de octubre de 2004.- Vistos:
+Lo dispuesto en el artículo 1º de la ley Nº 19.772, que establece un contingente arancelario, libre de derechos de aduana, para las importaciones de azúcar.
+Lo dispuesto en el artículo segundo transitorio de la ley Nº 19.897, en el decreto Nº 981 de 29 de octubre de 2003 y en el decreto N° 567 de 8 de junio de 2004, ambos del Ministerio de Hacienda.
+Lo dispuesto por la Resolución Exenta N° 4.062 de 29 de octubre de 2003, de esta Dirección Nacional.
+Considerando:
+Que, por decreto N° 567 de 8 de junio de 2004, del Ministerio de Hacienda, publicado en el Diario Oficial de 29 de septiembre de 2004, se eliminaron los contingentes establecidos en favor de Bolivia, Costa Rica y El Salvador, a partir del año 2005, por decreto N° 981 de 29 de octubre de 2004.
+Que, de conformidad con el artículo segundo transitorio de la ley Nº 19.897, el Presidente de la República, en el marco de profundización de acuerdos comerciales, se encuentra facultado para establecer preferencias arancelarias con cargo a los contingentes señalados en el articulo 3º de la misma ley.
+Que, por Oficio Ordinario Nº 1.028 de 28 de octubre de 2004, el Ministerio de Hacienda ha instruido a este Servicio para que adopte las medidas correspondientes tendientes a permitir el otorgamiento de preferencias arancelarias durante el año 2005 con cargo al contingente arancelario de 15.000 toneladas anuales libres de derechos de aduana, según le solicitara el Ministro de Relaciones Exteriores a través de Oficio Nº 4.517, de fecha 25 de octubre de 2004, por instrucciones del Presidente de la República.
+Que, de acuerdo a lo expresado precedentemente, se hace necesario modificar la Resolución Exenta N° 4.062 de 29 de octubre de 2003, de esta Dirección Nacional, que establece normas para la administración de los contingentes de azúcar establecidos en el artículo 1° de la ley N° 19.772;
+Teniendo presente: Lo dispuesto en el inciso quinto del artículo 1º de la ley N° 19.772, incorporado por el artículo 3° de la ley Nº 19.897; en el decreto Nº 981 de 29 de octubre de 2003 y en el decreto N° 567 de 8 de junio de 2004, ambos del Ministerio de Hacienda; y las facultades que me confieren los números 7 y 8 del artículo 4° del D.F.L. N° 329/79, Ley Orgánica del Servicio Nacional de Aduanas, dicto la siguiente:
+Resolución:
