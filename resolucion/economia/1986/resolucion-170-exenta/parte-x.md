@@ -1,0 +1,5 @@
+1.- Reemplázase la comisión liquidadora de la Cooperativa Agrícola Norte Verde Ltda,, de Chañaral Alto, Provincia de Coquimbo, a los señores José Agustín Montero Ferreira, Gabriel del Carmen Valdivia Araya y Braulio del Tránsito Araya Araya, quedando en adelante la comisión Liquidadora integrada por, los señores Braulio del Tránsito Araya Araya, Abdón Alvarez Alfaro y señora Ninette Victoria Aro Gálvez.
+2.- Concédese un nuevo plazo a contar de la fecha de publicación de la presente resolución en el Diario Oficial y hasta el 30 de junio de 1987, fecha en la cual cesarán todas las facultades.
+3.- La liquidación se practicar conforme a las normas establecidas en la resolución exenta N° 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía.
+4.- Los miembros de la comisión liquidadora estarán sujetos en el ejercicio de su mandato a las responsabilidades civiles y penales que legalmente corresponda.
+5.- Los miembros de la comisión liquidadora se someterán a lo dispuesto en el decreto supremo N° 232, de este Ministerio, publicado en el Diario Oficial de 24 de septiembre de 1982.
