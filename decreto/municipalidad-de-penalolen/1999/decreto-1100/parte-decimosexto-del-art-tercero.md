@@ -1,0 +1,6 @@
+Artículo Décimo Sexto: El registro se abrirá con tres meses de anticipación a la fecha en que corresponda renovar a los miembros del Consejo Económico y Social Comunal y será cerrado con quince días hábiles de antelación a la antedicha fecha.
+Sólo podrán solicitar su inscripción en el registro aquellas organizaciones y personas que acrediten:
+a.- Personalidad Jurídica vigente o copia de la escritura social vigente con sus pertinentes inscripciones.
+b.- Domicilio en el sector de la comuna que le corresponda, con antigüedad no inferior a un año a la fecha de solicitud de la inscripción.
+c.- Demás requisitos señalados en el presente Reglamento.
+El Secretario Municipal deberá realizar un examen de admisibilidad de las inscripciones, debiendo velar por el cumplimiento de los requisitos señalados precedentemente. En caso de rechazarse la inscripción, deberá dentro de tercero día, notificar esta resolución mediante una comunicación escrita a los interesados, otorgando un plazo perentorio para corregir los defectos y reformular la solicitud para su correspondiente inscripción. En caso de no corregirse la solicitud en el término otorgado o cumplido el plazo de cierre del registro sin haberla realizado se perderá el derecho a integrar la nómina.

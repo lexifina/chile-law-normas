@@ -1,0 +1,1 @@
+Artículo Vigésimo: En esta sesión se procederá a dar lectura, por parte del Secretario Municipal, del Acta de Instalación que de cuenta de la nómina definitiva de consejeros; además, tomará a los consejeros el juramento o promesa de observar la Constitución y las Leyes y de cumplir con fidelidad las funciones propias de su cargo.
