@@ -1,0 +1,2 @@
+Fíjase en la I Región la siguiente distribución para 165 viviendas básicas, construidas en las comunas que se señalan:
+Comuna de Arica Para atender a postulación individual, 131 Unidades. Para atender a postulación colectiva, 6 Unidades. Comuna de Pica Para atender a postulación individual, 28 Unidades. Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
