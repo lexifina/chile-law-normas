@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Capellanía Protestante de Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de mayo de 1999 y 27 de junio de 2000, otorgadas ante los Notarios Públicos de Santiago, don Sergio Carmona Barrales, y doña Gladys Pizarro Pizarro, respectivamente.
