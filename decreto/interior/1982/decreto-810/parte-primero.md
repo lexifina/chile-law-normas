@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, una pensión equivalente a dos ingresos mínimos mensuales de la Región Metropolitana de Santiago a las siguientes personas:
+Juana María Vera González Nancy González Asmuru Cecilia Ubilla Labbé Ana María Navarro Hernández Donatila del Carmen Pérez Fernández María Margarita Navarro Antillanca Doralisa Rojas Esquella Ana Pukart Martínez Rosa del Carmen Riveros León
