@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO, IMPUESTO O CONTRIBUCION LA INTERNACION DE LA MAQUINARIA QUE INDICA, DESTINADA A LA MUNICIPALIDAD DE CHAÑARAL.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
