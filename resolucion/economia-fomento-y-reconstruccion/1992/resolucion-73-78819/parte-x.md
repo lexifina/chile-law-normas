@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa de Reforma Agraria Asignataria "Santa Amalia Limitada", de Requinoa, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesarán en sus funciones, a contar de la fecha señalada en el número 1 y deberán entregar, mediante la suscripción de un acta ante Ministro de Fe, toda la documentación y demás bienes que se encuentren bajo su responsabilidad a la comisión designada en la Junta General de Socios en que se acordó la disolución de la entidad.
