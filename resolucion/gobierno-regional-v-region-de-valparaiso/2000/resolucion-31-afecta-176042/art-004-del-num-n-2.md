@@ -1,0 +1,1 @@
+Artículo 4.- No obstante, lo dispuesto en los artículos 2 y 3 precedentes, cabe señalar que el tramo de calle Uno Oriente entre Catorce y Quince Norte mantendrá su calidad de bien nacional de uso público.
