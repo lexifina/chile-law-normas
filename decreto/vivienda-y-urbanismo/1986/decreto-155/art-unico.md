@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS No. 20, (V. y U.), de 1986, en el sentido de reemplazar en el inciso primero de su artículo único la locución "la construcción de viviendas básicas", por las expresiones "la construcción de viviendas básicas o la ejecución de obras de vialidad urbana".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
