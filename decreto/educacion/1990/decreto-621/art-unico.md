@@ -1,0 +1,1 @@
+Artículo único.- Declárase Zona Típica el sector que incluye la Iglesia, la vieja casa - escuela, casa de fundo vecina a la plazoleta y tumba de la poetisa "Gabriela Mistral", del pueblo de Montegrande, IV Región de Coquimbo.
