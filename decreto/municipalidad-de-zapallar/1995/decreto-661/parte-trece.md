@@ -1,0 +1,1 @@
+Artículo trece: Los propietarios en cuyas veredas existan estas especies para ser podadas, en la época correspondiente, solicitarán su poda a la Dirección de Obras Municipales, la que así lo dispondrá previo pago de un derecho Municipal, que será fijado en la Ordenanza respectiva.
