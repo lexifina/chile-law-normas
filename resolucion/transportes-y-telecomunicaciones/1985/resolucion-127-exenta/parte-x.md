@@ -1,0 +1,1 @@
+Por resolución exenta No. 127, de Julio 19 de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región, se autoriza al señor Juan Guillermo Sepúlveda Fuentes, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
