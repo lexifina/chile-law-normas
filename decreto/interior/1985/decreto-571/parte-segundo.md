@@ -1,0 +1,1 @@
+Artículo segundo.- Atendido lo dispuesto en el artículo anterior, mantiénese la vigencia de las medidas adoptadas por medio de los decretos supremos Nºs. 1.216 y 1.217, ambos de 07 de Noviembre de 1984, del Ministerio del Interior, hasta el 04 de Agosto de 1985.
