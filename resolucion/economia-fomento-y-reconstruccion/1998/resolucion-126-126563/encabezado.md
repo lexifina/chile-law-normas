@@ -1,0 +1,6 @@
+DECLARA DISUELTA LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES VILLA ALMAGRO LTDA., DE OSORNO
+Núm. 126.- Santiago, 16 de septiembre de 1998.- Visto: Los antecedentes adjuntos, lo informado por el Departamento de Cooperativas de esta Subsecretaría, lo dispuesto en los arts. 13, 51, 53 y 132, de la Ley General de Cooperativas, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción, en la ley Nº 16.436; en el decreto ley Nº 3.511, de 1980; en el decreto supremo de Economía Nº 505, de 1966, y Nº 148, de 1990, ambos de este Ministerio; y en la resolución Nº 55, de 1992, de la Contraloría General de la República.
+Considerando:
+Que la Cooperativa de Vivienda y Servicios Habitacionales Villa Almagro Ltda., obtuvo su autorización de existencia legal y la aprobación de su estatuto, mediante la resolución Nº 1-348, de 1982, de la Subsecretaría de Economía, Fomento y Reconstrucción, la que fue publicada en el Diario Oficial de fecha 3 de marzo de 1983.
+Que la Cooperativa ha incurrido en las causales de disolución contempladas en las letras a) y b) del artículo 51º de la Ley General de Cooperativas, según consta en el Memorandum Nº 68 de fecha 31 de agosto de 1998, de esta Subsecretaría.
+R e s u e l v o:
