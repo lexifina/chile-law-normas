@@ -1,0 +1,2 @@
+1°.- Declárase que la Resolución No. 280, de 1980, de la Subsecretaría de Pesca, que autorizó a la "Sociedad Pesquera Comercial Vermon Limitada", para instalar y operar un criadero de ostras, de choro zapato y de almejas y para mantener un vivero, de mariscos en Bahía Manao, Ancud, ha quedado sin efecto, por cuanto la titular del permiso paralizó la ejecución del proyecto y no lo reanudó dentro del plazo correspondiente.
+2°.- Trancríbase copia de la presente Resolución a la Subsecretaría de Marina del Ministerio de Defensa Nacional.
