@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones municipales.- Eugenio Muñoz Bustos, Alcalde.- Ana Cifuentes Buchholz, Secretaria Municipal (S).
