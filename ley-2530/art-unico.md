@@ -1,0 +1,1 @@
+Artículo único.- Abónese, por gracia, al capitan de Ejército, don Nefatlí Beytía, los cuatro años dos meses i veintitres dias que, desde el 2 de febrero de 1882 hasta el 26 de abril de 1886, sirvió el empleo de contador cuarto de la Direccion de Contabilidad.
