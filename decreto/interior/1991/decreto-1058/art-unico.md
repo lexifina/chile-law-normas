@@ -1,0 +1,1 @@
+Artículo único.- Exímese de la obligación de crear las Oficinas de Información, que dispone el decreto supremo N° 680 de 10 de Octubre de 1990, de Interior, al Ministerio de Defensa Nacional y a las Subsecretarías que de él dependen, atendida la naturaleza de las funciones que a éste compete.
