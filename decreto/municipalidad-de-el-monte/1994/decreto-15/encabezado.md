@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Núm. 15.- El Monte, 24 de Enero de 1994.- Vistos: El artículo 43 y demás pertinentes del D.L. N° 3.063 de 1979, sobre Rentas Municipales, acuerdo N° 104 de fecha 14 de Enero de 1994 del Concejo Municipal de El Monte, y teniendo presente las facultades que me confiere la Ley N° 18.695 modificada por la Ley N° 19.130 "Orgánica Constitucional de Municipalidades".
+Decreto
