@@ -1,0 +1,3 @@
+RESTABLECE A BENEFICIO FISCAL, POR EL TIEMPO QUE INDICA, LOS IMPUESTOS Y RECARGOS TRANSITORIOS CONTEMPLADOS EN LA LEY NUMERO 11,575
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
