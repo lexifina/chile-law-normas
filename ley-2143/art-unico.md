@@ -1,0 +1,1 @@
+ARTICULO UNICO. Ratifícase el contrato celebrado el 16 de Abril de 1902, entre la Municipalidad de Iquique i la Compañía del Ferrocarril Urbano de esa ciudad, en cuanto concede a dicha Empresa el uso de las calles de la poblacion por el término de veintiocho años.
