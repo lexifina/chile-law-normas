@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO GENERAL DE ALCANTARILLADOS PARTICULARES Y OTRAS NORMAS SOBRE LA MATERIA
+Santiago, 14 de Diciembre de 1987.- Hoy se decretó lo que sigue:
+Núm. 685.- Visto: Lo solicitado por el Jefe del Departamento Programas sobre el Ambiente del Ministerio de Salud en su Memorándum No. 3H/660, de 26 de noviembre de 1987: lo dispuesto en los artículos 60 y 70 del decreto supremo No. 236, de 30 de abril de 1926 del ex Ministerio de Higiene, Asistencia y Previsión Social (Bienestar Social), que aprobó el Reglamento General de Alcantarillados Particulares; lo dispuesto en los artículos 9° , 69 y siguientes, 71, 73 del Código Sanitario; en el artículo 19 del decreto supremo No. 395, de 1979, que aprobó el Reglamento Orgánico del Ministerio de Salud; y teniendo presente las facultades contempladas en el artículo 32 No. 8 de la Constitución Política de la República de Chile, dicto el siguiente,
+Decreto:
