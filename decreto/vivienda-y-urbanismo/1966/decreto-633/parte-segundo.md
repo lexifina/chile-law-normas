@@ -1,0 +1,2 @@
+Artículo segundo: La Comisión especial establecida en el artículo 14º de la ley 8.412 modificada por el artículo 8º de la ley 9.895 dependerá del Ministerio de la Vivienda y Urbanismo y las facultades ejecutivas a que se refiere el mismo precepto serán ejercidas por la Corporación de Mejoramiento Urbano.
+La Comisión especial será presidida por el Ministro de la Vivienda y Urbanismo y las funciones que en dicha Comisión correspondían al Director General de Obras Públicas serán ejercidas por el Vicepresidente Ejecutivo de la Corporación de Mejoramiento Urbano.

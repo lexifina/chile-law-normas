@@ -1,0 +1,1 @@
+Artículo primero: Corresponderá a la Corporación de Mejoramiento Urbano la aplicación de la ley Nº 8.412, de 9 de Febrero de 1946, y sus modificaciones posteriores, función que la ley Nº 15.840 había entregado al Ministerio de Obras Públicas.
