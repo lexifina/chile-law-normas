@@ -1,0 +1,5 @@
+REGLAMENTA SUSTITUCION DE SISTEMA DE REAJUSTABILIDAD, BONIFICACIONES Y REGULARIZACIONES PARA DEUDAS QUE INDICA
+Santiago, 29 de Febrero de 1988.- Hoy se decretó lo que sigue.
+Núm. 35.- Visto: El artículo 17 del D.L. N° 539, de 1974; el D.L. N° 1.506, de 1976; el D.L. N° 1.305, de 1976; el inciso final del artículo 4° bis del D.L. N° 539, de 1974, agregado por la letra b) del artículo 43 de la Ley N° 18.482; la Ley N° 18.182; el D.S. N° 355, (V. y U.), de 1976; el D.S. N° 268, (V. y U.), de 1975; el Título II del D.S. N° 92, (V. y U.), de 1984; la Ley N° 16.391, y en especial lo dispuesto en su artículo 21 inciso cuarto; y las facultades que me confiere el número 8° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
+Apruébase el siguiente reglamento para la sustitución de sistema de reajustabilidad de deudas habitacionales, bonificaciones por el servicio oportuno o anticipado y regularizaciones de dichas deudas, que aplicarán los Servicios de Vivienda y Urbanización:
