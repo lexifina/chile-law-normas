@@ -1,0 +1,3 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de las Juntas de Vecinos que indica:
+- "La Dehesa" Unidad Vecinal No. B-2, Comuna de Lo Barnechea (ex-Unidad Vecinal No. 14, Comuna de Las Condes), aprobados por Decreto Supremo de Interior No. 1.364, de 1971, Diario Oficial No. 28.064, de 1971, Exp. 4.350, Región Metropolitana.
+- "Villa Frontera", Unidad Vecinal No. 60 (ex "Gallinazo". Unidad Vecinal No. 33), Comuna de Arica, aprobados por Decreto Supremo de Interior 1.207 de 1970. Diario Oficial 27.760, de 1970, Exp. 1.209, I Región.
