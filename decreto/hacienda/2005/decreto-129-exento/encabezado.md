@@ -1,0 +1,4 @@
+ESTABLECE COMO MEDIDA DE SALVAGUARDIA DEFINITIVA UNA SOBRETASA ARANCELARIA AD-VALOREM DE 17% A LA IMPORTACION DE HARINA DE TRIGO QUE INDICA
+Núm. 129 exento.- Santiago, 23 de febrero de 2005.- Vistos: el oficio reservado Nº CD 164, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de 18 de febrero de 2005, el acta de la sesión Nº 272 de la misma Comisión celebrada con fecha 10 de febrero de 2005, y sus antecedentes, el oficio Res. Nº 1, del Vicepresidente de la República, de 22 de febrero de 2005, y
+Teniendo presente: lo dispuesto en el artículo 9 de la ley Nº 18.525; en el decreto supremo Nº 909, del Ministerio de Hacienda, de 1999; en el Nº 1 de la Parte VI del artículo primero del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001; y en la resolución Nº 520, de la Contraloría General de la República, dicto el siguiente:
+Decreto:
