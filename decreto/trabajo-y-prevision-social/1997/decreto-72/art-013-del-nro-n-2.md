@@ -1,0 +1,1 @@
+Artículo 13º: Tanto los montos máximos, plazos, intereses y otras condiciones que regirán para la concesión de cada tipo de préstamo y que no han sido especificadas en el presente Reglamento, serán determinados anualmente por el Consejo Administrativo, de acuerdo con lo dispuesto en la Ley Nº 18.010.
