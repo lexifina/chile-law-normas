@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos l°, 4°, 45°, 46° y 50°, de los estatutos del Centro de Madres "Alborada Bellavista", U.V. 13 ( ex 9, 6ª Agrupación Santiago) comuna de Providencia, Exp. 4.201, R.M.
