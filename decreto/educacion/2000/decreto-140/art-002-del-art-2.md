@@ -1,5 +1,6 @@
 Artículo 2º: El Programa de Informática Educativa en los liceos se centrará en la ejecución de las siguientes acciones principales:
-a) Dotar de configuración computacional (equipamiento, programas e insumos computacionales) y mobiliario a establecimientos educacionales subvencionados que imparten educación media. Esta dotación se refiere tanto a la configuración computacional y mobiliario que reciben los establecimientos de que se trata, como asimismo a los fondos para la renovación y ampliación de los recursos informáticos de dichos establecimientos, de conformidad a lo indicado en el artículo 7º del presente Reglamento.
+a) Dotar de configuración computacional
+(equipamiento, programas e insumos computacionales) y mobiliario a establecimientos educacionales subvencionados que imparten educación media. Esta dotación se refiere tanto a la configuración computacional y mobiliario que reciben los establecimientos de que se trata, como asimismo a los fondos para la renovación y ampliación de los recursos informáticos de dichos establecimientos, de conformidad a lo indicado en el artículo 7º del presente Reglamento.
 b) Proporcionar a los liceos beneficiarios, capacitación y asistencia técnica pedagógica en el uso de la tecnología computacional, a partir del momento en que se integren al Programa y conexión a la red Internet.
 Esta capacitación y asistencia técnica pedagógica será otorgada a través de la Red Nacional de Informática Educativa a que se refiere el artículo 4º, universidades u otras instituciones dedicadas, entre otros fines, al desarrollo de la educación, que cumplan con los estándares de calidad exigidos para estos efectos por el Ministerio de Educación.
 La capacitación se enfocará al uso del computador como recurso pedagógico y administrativo para profesores de los liceos.
@@ -17,3 +18,4 @@ d) Coordinar y supervisar la aplicación del Programa en los liceos, a nivel nac
 * supervisión y monitoreo de las actividades de capacitación y asistencia técnica;
 * diseño e implementación de estrategias y actividades para incentivar y facilitar la donación de recursos privados a liceos que deseen incorporarse al Programa con equipamiento propio, y
 * administración y coordinación de los procesos de selección, incorporación y permanencia de los liceos en el Programa.
+e) Proporcionar, a los liceos beneficiarios, asistencia técnica pedagógica y en gestión, a objeto que éstos puedan ofrecer a la comunidad educativa, la capacitación necesaria para acceder y utilizar las tecnologías de información.
