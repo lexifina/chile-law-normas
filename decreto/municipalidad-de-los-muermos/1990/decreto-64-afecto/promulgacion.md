@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República e infórmese al Consejo de Desarrollo Comunal de Los Muermos.- Arnoldo Gerardo Karachon Haller, Alcalde.- Luis Humberto González García, Secretario.
