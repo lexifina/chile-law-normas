@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Colegio San Mateo'', con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de enero de 1999 y 15 de junio de 2000, otorgadas en la Notaría Pública de Osorno, de don Oscar Aníbal Henríquez Marino.
