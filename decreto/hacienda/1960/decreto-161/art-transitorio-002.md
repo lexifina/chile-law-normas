@@ -1,0 +1,1 @@
+Artículo 2.o transitorio.- Los cargos de Jefe del Departamento Extranjería y de Jefe Sección Confidencial, deberán ser desempeñados por abogados, una vez que cesen en sus funciones los empleados en actual servicio que fueren encasillados en dichos cargos.
