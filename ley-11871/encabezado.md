@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., A LOS VITREAUX QUE SEÑALA, DESTINADOS A LOS PADRES PASIONISTAS DE LOS ANDES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
