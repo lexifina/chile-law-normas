@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jorge Valenzuela Durán, Coronel de Ejército, Ministro de Economía, Fomento y Reconstrucción Subrogante.- Hernán Büchi Buc, Ministro de Hacienda.- Samuel Lira Ovalle, Ministro de Minería.
+Lo que transcribe a Ud. para su conocimiento.- Saluda atentamente a Ud.- Jorge Valenzuela Durán, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción.
