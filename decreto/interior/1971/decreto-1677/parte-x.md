@@ -1,0 +1,3 @@
+1º.- A contar de la fecha de publicación de este decreto en el Diario Oficial, ningún servicio público de la Administración Civil del Estado, ni las Instituciones Fiscales, Semifiscales y de Administración Autónoma, podrá adquirir equipos de telecomunicaciones sin un informe favorable previo de la Superintendencia de Servicios Eléctricos, de Gas y Telecomunicaciones.
+2º.- El Banco Central de Chile y la Dirección de Aprovisionamiento del Estado adoptará todas las medidas que sean pertinentes para el debido cumplimiento de este decreto.
+3º.- Este decreto no será aplicable a las adquisiciones de equipos de radiocomunicaciones que efectúen las Fuerzas Armadas, Carabineros e Investigaciones.
