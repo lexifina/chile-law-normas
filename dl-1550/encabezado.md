@@ -1,0 +1,6 @@
+DECLARA EL TERRITORIO NACIONAL EN ESTADO DE SITIO EN GRADO DE SEGURIDAD INTERIOR
+Santiago, 6 de Septiembre de 1975.- La H. Junta de Gobierno de la República de Chile ha acordado hoy lo que sigue:
+Núm. 1.550.- Vistos: lo dispuesto en los decretos leyes Nºs. 1 y 128, de 1973; 527 y 640, de 1974; 991 y 1.369, de 1976, y
+Considerando que a la fecha aún subsisten las condiciones que motivaron la Declaración de Estado de Sitio, en grado de Seguridad Interior, por decreto ley Nº 1.369, de 1976,
+La Junta de Gobierno ha acordado dictar el siguiente
+Decreto ley:
