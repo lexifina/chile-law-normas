@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional, Publíquese en el Diario Oficial de la República y Archívese.- Ramón Castro González, Alcalde (S).- Harry Ordenes Pfannschmidt, Secretario Municipal (S).
