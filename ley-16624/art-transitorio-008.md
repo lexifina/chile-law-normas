@@ -1,0 +1,1 @@
+Artículo 8°.- Las disposiciones de la ley N° 16.425, publicada en el Diario Oficial de 25 de Enero de 1966, que se refunden en el presente texto, rigen conforme a lo dispuesto en el artículo 8° transitorio de la citada ley.
