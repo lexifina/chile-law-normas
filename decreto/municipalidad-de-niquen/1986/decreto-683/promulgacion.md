@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional, Juzgado de Policía Local de Ñiquén, Oficinas y Departamentos Municipales, publíquese en el Diario Oficial de la República y Archívese.- Jack Behar Saravia, Alcalde.- Idilio Gastón Soto Grossi, Secretario Municipal.
