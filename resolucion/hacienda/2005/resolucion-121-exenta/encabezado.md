@@ -1,0 +1,5 @@
+DELEGA FACULTADES QUE INDICA, EN JEFE DE UNIDAD DE LA FLORIDA
+Núm. 121 exenta.- Providencia, 28 de marzo de 2005.- Vistos:
+La resolución Ex. Nº 31, de 11.3.2005, del Sr. Director Nacional, mediante la que se crea la Unidad de La Florida dependiente de esta Dirección Regional; las facultades establecidas en la letra n) del Art. 7 y Arts. 18, 19 letra c) y 20 de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Art. 1º del DFL Nº 7, de 1980, del Ministerio de Hacienda; el artículo 6º letra B) Nº 7 del Código Tributario; la resolución Nº 520, de 1996, de la Contraloría General de la República; lo prescrito por la ley 18.575, sobre Bases Generales de Administración del Estado y la resolución Ex. Nº 968 de 11.3.1992, del Sr. Director y,
+Considerando: Que con la creación de la Unidad de La Florida, por razones de buen servicio, se hace indispensable y necesario proceder a la dictación de la resolución Ex. delegatoria de facultades en el Jefe de la mencionada Unidad, de suerte que éste cuente con las atribuciones requeridas para el eficaz desempeño del cargo;
+Resuelvo:
