@@ -1,0 +1,3 @@
+DECLARA OFICIAL LA PRIMERA EXPOSICION INTERNACIONAL PARA EL SECTOR SALUD DE AMERICA LATINA, EXPOSALUD'94 Santiago, 17 de Septiembre de 1993.- Hoy se decretó lo que sigue:
+Núm. 1.758 exento.- Visto: la solicitud formulada por la Sociedad Nacional de Agricultura con fecha 5 de mayo de 1993, lo dispuesto en la Ley N° 11.534, en los artículos 4° y 6° del decreto ley N° 2763 de 1979; en los decretos N° 1407 de 1991 y 45 de 1992, del Ministerio del Interior; en la resolución N° 55 de 1992, de la Contraloría General de la República y en los artículos 24, 32 N° 8 y 35 de la Constitución Política de la República,
+Decreto:
