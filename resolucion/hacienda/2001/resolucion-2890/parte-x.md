@@ -1,0 +1,2 @@
+Desígnase al abogado don José Luis Clark García, RUT 6.636.203-5, Planta de Directivos, Tesorero Provincial grado 8º EU, para que se desempeñe como Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la provincia de Maipo, Región Metropolitana, a contar del 8 de octubre de 2001.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados de la Región Metropolitana.
