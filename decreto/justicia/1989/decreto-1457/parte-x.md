@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Parral", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de Febrero y 26 de Octubre de 1981, otorgadas ante el Notario Público de Parral, don Mario Ruiz González.
