@@ -1,1 +1,0 @@
-Art. 38. El proyecto de Ley de Presupuestos será aprobado por el Congreso antes de iniciarse el año fiscal a que dicho proyecto se refiera. Si no hubiere sido aprobado por el Congreso antes de dicha fecha, se convertirá automáticamente, en conformidad con lo dispuesto en la Constitución Política, en Ley de Presupuestos para el año referido.
