@@ -1,1 +1,0 @@
-Por Decreto Exento No. 286 de fecha 26 de octubre de 1990 del Ministerio de Educación, se encargó al Instituto Profesional de Santiago la función de entidad examinadora para las carreras de Auditoría y Administración de Empresas del Instituto Profesional de ENAC, para lo cual deberán suscribir un convenio en el que establecerán los derechos y obligaciones entre ambas partes.
