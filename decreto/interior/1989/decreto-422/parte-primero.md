@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las Modificaciones Introducidas en los artículos 1°, 45°, 46° y 50° de los Estatutos de la Junta de Vecinos "Glorias de Chile" (ex 26 de Julio), Unidad Vecinal No. 6, Comuna de Quinta Normal, aprobados por Decreto Supremo de Interior No. 498 de 1971, Diario Oficial No. 27.936 de 1971, Exp. 3.236, Región Metropolitana.
