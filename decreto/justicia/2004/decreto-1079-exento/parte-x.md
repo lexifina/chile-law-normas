@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Humano Cotra", que podrá usar también el nombre "O.N.G. Cotra", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 17, con fecha 7 de octubre de 2003, en la Notaría Pública de Viña del Mar, de don Luis Enrique Tavolari Oliveros.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
