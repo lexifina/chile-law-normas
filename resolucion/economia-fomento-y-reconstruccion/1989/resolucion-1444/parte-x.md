@@ -1,6 +1,0 @@
-Por Resolución No. 1.444, de 13 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Benicio Ernesto García Vargas, R.U.T. No. 7.827.846-3, domiciliado en la ciudad de Puerto Montt, calle Pedro Aguirre Cerda No. 32 esquina Las Nevadas. Población Los Alerces, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Río Quenuir, Comuna de Maullín, X Región, en un área de 30.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1698 y la Carta del Instituto Hidrográfico de la Armada No. 700:
-Vértice: A Latitud: 41° 33' 09,00" S Longitud: 73° 41' 06,00" W
-Vértice: B Latitud: 41° 33' 08,00" S Longitud: 73° 40' 56,00" W
-Vértice: C Latitud: 41° 33' 12,00" S Longitud: 73° 41' 06,00" W
-Vértice: D Latitud: 41° 33' 11,00" S Longitud: 73° 40' 56,00" W
-El alga provendrá de centros de cultivos autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
