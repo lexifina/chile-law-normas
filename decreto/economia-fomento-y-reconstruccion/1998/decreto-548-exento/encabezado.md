@@ -1,6 +1,4 @@
-DEJA SIN EFECTO DECRETOS EXENTOS Nºs. 758 DE 1997 Y 254
-DE 1998 Y ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DE
-ESTA SUBSECRETARIA
+DEJA SIN EFECTO DECRETOS EXENTOS Nºs. 758 DE 1997 Y 254 DE 1998 Y ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DE ESTA SUBSECRETARIA
 Núm. 548 exento.- Santiago, 10 de diciembre de 1998.- Vistos: Artículos Nºs. 1º, 2º, 3º y 6º del DL. Nº 799, de 1974, modificado por el DFL. Nº 12-2.345, de 1979; decreto Nº 654, de 1994 del Interior y sus modificaciones; circular Nº 35.593, de 1995 y resolución Nº 520, de 1996, de la Contraloría General de la República; oficio Segpres (D. Ejec.) Nº 225, de 1994 y antecedentes que se acompañan,
 Considerando:
 Que, para la Subsecretaría de Economía, se hace necesario dejar sin efecto los decretos exentos Nºs. 758, de 1997 y 254, de 1998, ambos de Economía, mediante los cuales se asignaron y autorizaron para circular a los vehículos destinados a los Secretarios Regionales Ministeriales de esta Secretaría de Estado, en atención a que algunos de éstos fueron dados de baja.
