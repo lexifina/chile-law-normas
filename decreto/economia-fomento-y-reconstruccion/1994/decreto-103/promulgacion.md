@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Jaime Thoá González, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Andrés Couve Rioseco, Subsecretario de Pesca.
