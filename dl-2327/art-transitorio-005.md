@@ -1,0 +1,1 @@
+ARTICULO 5° La exigencia de capacitación pedagógica establecida en el inciso tercero del artículo 11 y las de tiempo mínimo de permanencia en el grado y de clasificación en determinadas listas de clasificación a que se refieren las letras a) y b) del artículo 16 se harán efectivas dos años después de la vigencia del presente decreto ley.
