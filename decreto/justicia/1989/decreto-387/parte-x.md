@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grupo de Transferencia Tecnológica Chahuilco", que podrá usar la sigla "G.T.T. Chahuilco", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de julio y 20 de diciembre de 1988 y 25 de enero de 1989, otorgadas ante los Notarios Públicos de Río Negro, doña María Lidia Díaz Díaz la primera, y doña Bríjida Alicia Roullet Salas, suplente de la anterior, las dos últimas.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349 de 1974, y sus modificaciones.
