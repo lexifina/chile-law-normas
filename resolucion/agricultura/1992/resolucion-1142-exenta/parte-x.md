@@ -1,0 +1,3 @@
+1.- Modíficase la Resolución No. 1465 de 1981, en el sentido de autorizar la internación al territorio nacional de estacas del género Salix (sauce) manteniendo la prohibición de internación de plantas.
+2.- Cada partida de estacas de Salix deberá venir amparada por el certificado Fitosanitario Oficial del país de origen, en el que se señale el cumplimiento de las declaraciones adicionales y tratamientos dispuestos por cada caso por el Servicio mediante Resolución Exenta.
+3.- El material vegetal deberá someterse a régimen de cuarentena de post-entrada por mínimo de dos períodos vegetativos, establecida en invernadero y cumplir con las condiciones generales dispuestas en la Resolución No. 350 de 1981.
