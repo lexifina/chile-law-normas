@@ -1,0 +1,1 @@
+Acéptase, a contar del 30 de noviembre de 1989, la renuncia voluntaria presentada por don Raúl Jorge Helmke Bornscheuer, a su cargo de Secretario Regional Ministerial de Hacienda, de la X Región de Los Lagos.
