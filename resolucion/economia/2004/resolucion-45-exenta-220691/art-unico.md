@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución administrativa exenta Nº 202, de fecha 4 de junio de 2003, de esta Subsecretaría, en el solo sentido de reemplazar la frase "doña María Eugenia Diez Valenzuela, ambas abogadas" por las expresiones "don Miguel Edwards Gana, ambos abogados".
