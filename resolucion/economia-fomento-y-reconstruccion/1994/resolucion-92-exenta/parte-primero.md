@@ -1,0 +1,1 @@
+Artículo primero: Derógase la resolución ministerial exenta N° 30, de 1989, del Ministerio de Economía, Fomento y Reconstrucción. Por lo tanto, el horario de punta será entre las 18 y las 23 horas, para las áreas de concesión de la Sociedad Austral de Electricidad S.A. ubicadas tanto en las provincias de Cautín, Valdivia, Osorno y Llanquihue como en la de Chiloé.
