@@ -1,0 +1,1 @@
+Artículo 5°.- El Consejo Administrativo sesionará ordinariamente cada tres meses, en el día y hora que fijen sus miembros en la primera sesión del año, y las citaciones tanto para las sesiones ordinarias como extraordinarias se realizarán por escrito a través del jefe del Servicio.
