@@ -1,0 +1,3 @@
+Artículo 4º: Los decretos alcaldicios que afecten a particulares serán notificados personalmente o por cédula; dicha notificación será practicada por el funcionario municipal designado al efecto por el director de servicio o jefe del departamento municipal que deba velar por su cumplimiento.
+Cuando expresamente lo dispongan en su texto, los decretos alcaldicios serán notificados mediante carta certificada, dirigida por el Secretario Municipal con indicación clara de su naturaleza y contenido y timbrada por el municipio.
+Transcurridos cinco días corridos desde la fecha de despacho de la carta certificada se entenderá válidamente notificado el respectivo decreto.
