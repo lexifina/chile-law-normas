@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a don Agustin Ross o a quien sus derechos represente, permiso para construir i esplotar un ferrocarril a vapor entre el establecimiento carbonífero conocido bajo el nombre de Mina Loreto i a ciudad i puerto de Punta Arenas.
