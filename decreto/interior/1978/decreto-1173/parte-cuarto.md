@@ -1,0 +1,1 @@
+Artículo cuarto: Exceptúanse de las disposiciones anteriores los establecimientos que proporcionen atención médica, los Servicios Asistenciales y de Salud Pública y los Servicios Hospitalarios y de Urgencia, los que adoptarán las modalidades especiales de trabajo que fije el Ministerio de Salud Pública.

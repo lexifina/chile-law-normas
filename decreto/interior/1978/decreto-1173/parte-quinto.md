@@ -1,0 +1,1 @@
+Artículo quinto: Los Jefes de Servicio deberán determinar las Oficinas de sus respectivas dependencias que atenderán al público, entre las que se comprenderán necesariamente las Oficinas de Partes e Informaciones.
