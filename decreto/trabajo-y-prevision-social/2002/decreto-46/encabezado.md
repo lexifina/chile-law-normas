@@ -1,0 +1,6 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL MINISTERIO DE PLANIFICACION Y COOPERACION
+Núm. 46.- Santiago, 5 de julio de 2002.- Visto: Lo dispuesto en las leyes Nº 18.989, Orgánica del Ministerio de Planificación y Cooperación; Nº 11.764, artículo 134; Nº 16.395, artículo 24 y Nº 17.538 en su artículo único; en el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; en los decretos supremos Nº 28, de 1994 y Nº 76, de 1995, ambos del Ministerio del Trabajo y Previsión Social; en la resolución Nº 520, de 1996, de la Contraloría General de la República y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile.
+Considerando:
+Que por decreto supremo Nº 76, de 1995, del Ministerio del Trabajo y Previsión Social, se aprobó el Reglamento del Servicio de Bienestar del Ministerio de Planificación y Cooperación.
+Que para proporcionar un mejor funcionamiento y la prestación de una asistencia más completa y efectiva a los funcionarios afiliados al Servicio de Bienestar del Ministerio de Planificación y Cooperación, se hace necesario introducir al mencionado cuerpo reglamentario las modificaciones que se indican a continuación:
+D e c r e t o:
