@@ -1,0 +1,1 @@
+Artículo 11: Los decretos alcaldicios que contengan llamados a propuestas o subastas públicas, se les hará publicar por el Secretario Municipal, en alguno de los diarios de mayor circulación de la comuna, las veces que el mismo decreto establezca.

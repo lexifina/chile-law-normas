@@ -1,0 +1,1 @@
+Artículo 3º: Las ordenanzas municipales entrarán en vigencia desde el día siguiente hábil del término del plazo señalado en el inciso 4º del artículo precedente, salvo que en ellas se establezca una fecha distinta de vigencia.

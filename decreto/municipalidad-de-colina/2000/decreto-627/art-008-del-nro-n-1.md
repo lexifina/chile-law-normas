@@ -1,0 +1,1 @@
+Artículo 8º: Los decretos alcaldicios que se dicten con motivo de la interposición de un reclamo de ilegalidad contra alguna resolución municipal, serán notificados personalmente o por cédula, por el Secretario Municipal o por el funcionario municipal que expresamente se designe para el efecto.
