@@ -1,0 +1,3 @@
+Autorízase la realización de hasta cuatro Concursos Extraordinarios del Sistema de Pronósticos Deportivos en el año 1988, en las fechas que se determine conjuntamente por la Polla Chilena de Beneficencia y la Dirección General de Deportes y Recreación a proposición de la Federación rectora del respectivo deporte.
+Se entiende por concurso extraordinario el que se programa para realizarse en un solo día, que no sea sábado ni domingo, en forma adicional a los concursos ordinarios.
+Se regirá por las disposiciones de los concursos ordinarios del Sistema de pronósticos y apuestas relacionado con competencias deportivas, salvo en los aspectos expresamente diferenciados.
