@@ -32,7 +32,7 @@ y previo acuerdo de las juntas
 extraordinarias de accionistas.
 Domicilio : Ciudad de Santiago.
 Duración : Indefinida.
-Capital : $56.624.053.394, dividido en 9.681.142
+Capital : $56.624.053.394, dividido en 9.781.142 AVI S/N, HACIENDA
 acciones ordinarias, nominativas, de igual
 serie y sin valor nominal, íntegramente
 suscritas y pagadas.
