@@ -1,0 +1,1 @@
+Modifícase el decreto Nº172, de Economía, del año 2002, publicado en el Diario Oficial de fecha 6 de agosto del mismo año, en el sentido de señalar en el primer orden de subrogación, a la Directora Regional del Servicio de Cooperación Técnica en la V Región, doña Cristina Orellana Quezada.
