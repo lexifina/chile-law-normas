@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, y para los efectos de su jubilación a la actual directora del Liceo de Niñas de Rancagua, doña Amalia Espina Alvarez, los cuatro años que sirvió en el Liceo de Niñas de Chillán, cuando este establecimiento era particular".
