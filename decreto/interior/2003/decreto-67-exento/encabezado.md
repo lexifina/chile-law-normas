@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN LOS TERMINOS QUE SEÑALA
+Santiago, 13 de enero de 2003.- Hoy se decretó lo que sigue:
+Núm. 67 exento.- Visto: Los oficios ordinarios Nº 2.086, de 10 de octubre de 2003 y 012, de 07 de enero de 2004 del señor Intendente Región Metropolitana de Santiago; lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19, de 2001 del Ministerio Secretaría General de la Presidencia; en el oficio Nº A 0779, de 05 de diciembre del Ministro del Interior; en el oficio circular Nº 26, de 15 de abril de 2003, del Ministro de Hacienda e Interior, y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que para el mejor cumplimiento de las diversas tareas de servicio en terreno propias del quehacer del Gobierno Regional de la Región Metropolitana de Santiago las que se extienden frecuentemente más allá de los horarios y días hábiles,
+D e c r e t o:
