@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y por el plazo legal de tres años, al Coronel don Eduardo Quiroga Jofré, como representante del Ministerio de Defensa Nacional ante el Consejo de Monumentos Nacionales.
