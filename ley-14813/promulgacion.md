@@ -1,0 +1,2 @@
+Y teniendo presente que el Congreso Nacional ha desechado las observaciones formuladas por el Presidente de la República a los artículo 3.o, 4.o y 5.o del proyecto de ley que precede, e insistido en la aprobación de los mismos, de acuerdo con el artículo 54.o de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
+Santiago, dieciocho de Diciembre de mil novecientos sesenta y uno.- JORGE ALESSANDRI RODRIGUEZ.- Hugo Gálvez Gajardo.
