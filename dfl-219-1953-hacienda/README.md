@@ -1,6 +1,6 @@
 # DFL 219: SUPRIME LA DIRECCION GENERAL DE PREVISION SOCIAL Y CREA LA SUPERINTENDENCIA DE SEGURIDAD SOCIAL, DEPENDIENTE DEL MINISTERIO DE SALUD PUBLICA Y PREVISION SOCIAL FIJA LA PLANTA DE SU PERSONAL INTERVENCION FISCALIZADORA DE LA CONTRALORIA GENERAL DE LA REPUBLICA EN LOS INSTITUTOS DE PREVISION.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5089&idVersion=1958-11-21>
-- Date: 1958-11-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de noviembre de 1958 (1958-11-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5089&idVersion=1958-11-22>
+- Date: 1958-11-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de noviembre de 1958 (1958-11-22))
 - Text layer: html
 - Units: 9
