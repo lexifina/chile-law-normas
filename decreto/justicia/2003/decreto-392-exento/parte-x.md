@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro Ambiental Pro - Desarrollo Sustentable", que podrá usar también el nombre "O.N.G. Vitae -Cades", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 166, con fecha 2 de agosto de 2002, y la escritura pública de fecha 13 de febrero de 2003, otorgados ante el Notario Público de San Bernardo, don Lionel Rojas Meneses.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
