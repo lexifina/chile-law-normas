@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA MUNICIPAL DE ADMINISTRACION CONJUNTA DE PERMISOS Y CONCESIONES PARA LA EXTRACCION DE ARIDOS DESDE EL RIO CACHAPOAL
+Rancagua, 16 de septiembre de 1999.- Con esta fecha la Alcaldía decretó lo siguiente:
+Núm. 1.349 exento.
+D e c r e t o:
