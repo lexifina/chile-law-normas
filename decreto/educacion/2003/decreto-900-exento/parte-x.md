@@ -1,0 +1,1 @@
+Por decreto exento se autoriza a la Universidad de Aconcagua el cambio de entidad examinadora para la carrera de Ingeniería de Ejecución en Agronomía, plan regular y especial. La nueva entidad examinadora de la mencionada carrera será la Universidad Católica del Maule.
