@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la I. Municipalidad de Pencahue y archívese.- Manuel Gamboa Valenzuela, Intendente Región del Maule.- Juan Carlos Mosca González, Secretario Ejecutivo
