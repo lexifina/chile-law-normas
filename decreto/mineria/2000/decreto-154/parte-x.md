@@ -1,0 +1,1 @@
+1.- Desígnase Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación de S.E. el Presidente de la República, al doctor Roberto Hojman Guiñerman (RUT Nº 6.227.269-4), por un período de tres años, a contar del 10 de mayo de 2000.
