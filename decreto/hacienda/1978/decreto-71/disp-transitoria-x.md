@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo 2º, las personas que actualmente estén desempeñando cargos de jefaturas podrán ser designadas en el Escalafón Directivo, Profesional y Técnico, aún cuando no reúnan los requisitos exigidos.
