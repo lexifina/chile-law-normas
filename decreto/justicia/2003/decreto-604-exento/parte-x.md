@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Investigación y Estudios para el Desarrollo Humano", que podrá usar también el nombre "O.N.G. Corporación Ciedeh", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 4562, de diciembre de 2002 y la escritura pública de fecha 1 de abril de 2003, otorgados ante el Notario Público de Talca, don Héctor Manuel Ferrada Escobar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
