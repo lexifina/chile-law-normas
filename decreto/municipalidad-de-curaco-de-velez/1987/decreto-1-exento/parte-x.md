@@ -1,0 +1,1 @@
+Prorróguese por todo el año 1987 la vigencia del Decreto Alcaldicio No. 5 del 17 de Enero de 1986 Ordenanza Local sobre Derechos por Concesiones, Permisos y Servicios de la I. Municipalidad de Curaco de Veléz, publicado en el Diario Oficial del 29 de Enero de 1986.
