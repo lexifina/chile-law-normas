@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de la película ''El Húsar de la Muerte'', para ser llevada a los Estados Unidos de Norteamérica, con la finalidad de continuar el trabajo de restauración, bajo la responsabilidad y supervisión directa de don Marcos de Aguirre Hoffa.
