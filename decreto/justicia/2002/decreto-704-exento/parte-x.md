@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Alianza Chile-Quebec", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de mayo y 17 de agosto de 2001 y 27 de marzo de 2002, otorgadas en la Notaría Pública de Curicó, de don Eduardo de Rodt Espinosa.
