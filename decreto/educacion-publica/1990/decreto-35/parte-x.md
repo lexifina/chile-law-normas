@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de Marzo de 1990, la Renuncia No Voluntaria presentada por doña María Sixtina Barriga Guzmán RUN 4.465.847-K, al cargo de Subsecretaria de Educación Pública, Autoridad de Gobierno, Grado C, con residencia en Santiago.
