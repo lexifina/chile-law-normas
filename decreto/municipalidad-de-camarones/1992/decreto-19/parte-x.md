@@ -1,0 +1,3 @@
+Modifícase, la Ordenanza Local sobre Derechos Municipales, de Camarones; de la siguiente forma;
+Agrégase, el número 09 al artículo 5° Título III; por permiso para ocupar, instalar y construir en bien nacional de uso público, se pagarán los derechos municipales que se señalan; sin perjuicio de la contribución que por patentes municipales u otro permiso correspondiere Instalación de Kioscos 0,50 UTM mensual.
+La Secretaría Municipal, el Depto. de Administración y Finanzas y la totalidad de los Departamentos y secciones municipales, tendrán presente esta modificación a la Ordenanza, para los fines administrativos que correspondan.
