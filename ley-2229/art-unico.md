@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cien mil pesos ($ 100,000), oro de dieciocho peniques, al ítem 1,004 de la partida 9.a del Presupuesto de Marina, para atender en el resto del presente año a los gastos que demanden las reparaciones que se efectúan en el "Prat", "Esmeralda", "Thompson", "Merino Jarpa" y "O'Brien".
