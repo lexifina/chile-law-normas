@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, la renuncia de don Daniel Eduardo Albarrán Ruiz-Clavijo (RUN 6.022.851-5), al cargo de Subsecretario de Pesca, dispuesto por decreto Nº 103, de 13 de marzo de 2000, del Ministerio de Economía, Fomento y Reconstrucción.
