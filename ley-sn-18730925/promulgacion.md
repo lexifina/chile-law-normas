@@ -1,0 +1,1 @@
+I por cuanto, oido el Consejo de Estado, he tenido a bien aprobarlo i sancionarlo; por tanto, promúlguese i cumplase como disposicion constitucional de la República i en reemplazo del artículo 54 de nuestra Constitucion política.- Federico Errázuriz.- Eulojio Altamirano.- (Boletin, libro XLI, pájina 122, año 1873).
