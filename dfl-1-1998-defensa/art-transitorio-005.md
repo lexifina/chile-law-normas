@@ -1,0 +1,1 @@
+Artículo 5º.- Las modificaciones introducidas al Estatuto por el presente Decreto con Fuerza de Ley, se aplicarán también al personal en servicio que a la fecha de vigencia de ellas, ocupe plazas no contempladas en la Ley Nº 18.291, y que por tal motivo se encuentran declaradas en extinción.
