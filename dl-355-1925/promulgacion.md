@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese insértese en el Boletin de las Leyes y Decretos del Gobierno.- Emilio Bello C.- C. A. Ward.- Pedro P. Dartnell E.- J. S. Salas.
