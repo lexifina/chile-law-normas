@@ -1,0 +1,1 @@
+Artículo único: Agréguese en el inciso cuarto del artículo 13° del Decreto Supremo N° 1.074, del Ministerio de Hacienda, de 1991, a continuación de la palabra "especiales" la frase siguiente: "o para promover las ventas".
