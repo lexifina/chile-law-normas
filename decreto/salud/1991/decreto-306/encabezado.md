@@ -1,0 +1,3 @@
+COMPLEMENTA DECRETO N° 256, DE 1991 Santiago, 2 de Mayo de 1991.- Hoy se decretó lo que sigue:
+Núm. 306.- Visto: Lo establecido en el artículo 36 del Código Sanitario; en los artículos 16, 17 y 20 letra j) del decreto ley N° 2.763, de 1979; en el artículo 10° de la ley N° 10.336, y l informado por la División de Programación del Ministerio de Salud: Considerando: La necesidad de complementar las facultades extraordinarias otorgadas a los Directores de los Servicios de Salud del país, por decreto N° 256, de 1991, de Salud, para evitar la propagación del cólera, y
+Teniendo presente: Lo dispuesto en los artículos 24 y 32 de la Constitución Política del Estado, Decreto:
