@@ -1,0 +1,3 @@
+Artículo 11º: Aprobada una inscripción en la forma indicada en el artículo 10º, el Departamento de Contabilidad y Finanzas procederá anotar los antecedentes indicados en el artículo 4º en el registro computacional. Sin perjuicio de lo cual abrirá una carpeta física individual para cada institución.
+Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Río Verde toda variación que se produzca en los datos ahí contenidos.
+Sólo una vez que se encuentren debidamente inscritas en el registro se les podrá cursar la transferencia de fondos públicos a las entidades receptoras señaladas en la presente ordenanza.
