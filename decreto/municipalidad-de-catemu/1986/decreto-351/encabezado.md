@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DE DERECHOS MUNICIPALES
+Núm. 351.- Catemu, Junio 13 de 1986.- Vistos: Estos antecedentes, la necesidad de modificar la Ordenanza Municipal No. 2 de fecha 19 de Enero de 1981 y teniendo presente lo dispuesto en el Art. 43 del DL. 3.063 de 1979 y en uso de las facultades y atribuciones que me confieren los Art. No. 06, 12 y 13 de la Ley Orgánica de Municipios y Administración Comunal, lo previsto en los Decretos Leyes No. 25 y 34 de la H. Junta de Gobierno; lo dispuesto en el Decreto Supremo No. 531/76 del Ministerio del Interior; Resolución No. 1.050 de 1980 del Sr. Contralor General de la República; Decreto Nombramiento No. 622 del 08 de Mayo de 1985 y en mi calidad de Alcalde de la I. Municipalidad de Catemu,
+Decreto:
