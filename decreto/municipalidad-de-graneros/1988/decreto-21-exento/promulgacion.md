@@ -1,0 +1,1 @@
+Infórmese a la Intendencia VI Región, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales, cúmplase y archívese.- Sylvia Aravena Derpich, Alcaldesa.- Oscar L. Fuentes Román, Secretario Municipal.
