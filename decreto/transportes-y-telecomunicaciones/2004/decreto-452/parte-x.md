@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular Difusión y Comunicaciones S.A., RUT Nº78.255.320-8, la extinción de la concesión de radiodifusión sonora en Frecuencia Modulada para la localidad de Cayucupil, VIII Región, señal distintiva XQC-375, de conformidad a lo dispuesto en el artículo 23º Nº2 de la Ley.
