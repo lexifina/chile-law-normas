@@ -1,0 +1,1 @@
+Artículo 5°.- La inscripción será ordenada mediante Resolución del Subsecretario del Ministerio de Planificación y Cooperación. Igual trámite se seguirá en caso de rechazo de la solicitud de inscripción, o para eliminar a un consultor del Registro, cualquiera sea la causa que la origine. La respectiva Resolución surtirá sus efectos desde que se encuentre totalmente tramitada.
