@@ -1,0 +1,1 @@
+Artículo 6º.- La altura mínima del follaje en las partes bajas de las copas de los árboles que pende sobre veredas y calzadas, será de 2 metros 50 centímetros, contados desde el nivel del suelo, salvo casos extraordinarios, los cuales deberán ser calificados por la Municipalidad.

@@ -1,0 +1,2 @@
+Artículo 14º.- El departamento de aseo y ornato velará por la manutención, ya sea directamente o por terceros con los cuales haya contratado este servicio, de los sifones de riego por acequias y la manutención de los cursos de agua.
+El personal municipal o contratado que realice esta labor, atenderá, además, los cortes y reposiciones de las aguas de riego, según sea el caso. Además, denunciará a quien vierta aguas servidas a dichos cursos de agua.
