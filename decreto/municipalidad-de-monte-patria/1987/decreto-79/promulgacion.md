@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a Intendencia IV Región Coquimbo, publíquese en el Diario Oficial, archívese.- Mario Villagra Mendoza. Alcalde.- Víctor Lara Ramírez, Secretario Municipal y de Alcaldía.
