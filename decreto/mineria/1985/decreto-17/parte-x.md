@@ -1,0 +1,1 @@
+Desígnanse peritos mensuradores para que en tal calidad, efectúen mensuras de pertenencias maneras, durante el año 1985 en todas las Regiones del país, a los señores Carlos Espinoza Vergara, Víctor Bavestrello Butron, Miguel Fortt Fortt y Mario Medina Mejías.
