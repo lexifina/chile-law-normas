@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Instituto Cultural Indígena - Chile", la cual podrá usar indistintamente el nombre de "O.N.G. Instituto Cultural Indígena - Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2668, con fecha 15 de octubre de 1999, ante el Notario Público de Valparaíso, doña María Ester Astorga Lagos.
