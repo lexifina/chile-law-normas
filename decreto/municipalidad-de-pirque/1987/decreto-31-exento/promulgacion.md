@@ -1,0 +1,1 @@
+Anótese, comuníquese y trasncríbase el presente decreto a todos los Departamentos Municipales, al Juzgado de Policía Local y a la Intendencia Región Metropolitana. Publíquese en el diario de mayor circulación en la Comuna. Cúmplase y hecho archivese.- Sergio Santander Fantini, Alcalde.- César Frigerio Castaldi, Abogado, Secretario Municipal.
