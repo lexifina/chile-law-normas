@@ -1,0 +1,3 @@
+CONCEDE AMNISTIA A INFRACTORES QUE INDICA DE LA LEY N° 18.700, ORGANICA CONSTITUCIONAL SOBRE VOTACIONES POPULARES Y ESCRUTINIOS
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
