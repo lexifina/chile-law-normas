@@ -1,0 +1,5 @@
+OFICIALIZA DESIGNACION CONJUNTA DE LOS CONSEJEROS TITULARES Y SUPLENTES REPRESENTANTES DE LOS PESCADORES ARTESANALES DEL CONSEJO DE FOMENTO DE LA PESCA ARTESANAL
+(Resolución)
+Núm. 11 exenta.- Santiago, 20 de febrero de 1997.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones contenidas en las Leyes Nº 19.079 y Nº 19.080 cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430, de 1991 y el D.S. Nº 456, de 1992, ambos del Ministerio de Economía, Fomento y Reconstrucción; la Resolución Nº 55, de 1992, de la Contraloría General de la República; el Informe de Cómputos de las votaciones efectuadas por el sector pesquero artesanal, y
+Considerando: Que, en el artículo 7º, letra f) y artículo 8º del D.S. Nº 456, de 1992, Reglamento del Fondo de Fomento para la Pesca Artesanal, se establece, respectivamente, la designación conjunta de los Consejeros titulares y suplentes representantes de los pescadores artesanales del Consejo de Fomento de la Pesca Artesanal, y su oficialización mediante una Resolución del Ministerio de Economía, Fomento y Reconstrucción.
+R e s u e l v o:
