@@ -88,6 +88,14 @@ LEVANFETAMINA 1-alfa-metilfenetilamina
 RACEMATO DE
 METAMFETAMINA (±) -N,a-dimetilfene
 tilamina
+ANFEPRAMONA
+(Dietilpropión) 2-(dietilamino)-propiofenona
+FENPROPOREX dl-3{(&-metilfenetil)amino}
+propionitrilo
+FENTERMINA &,&-dimetilfenetilamina
+MAZINDOL 5-(p-clorofenil)- 2,5 -
+dihidro-3H-imidazo
+{2,1-&} isoindol-5-ol
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
 DROGAS: LISTA III
@@ -142,7 +150,7 @@ pavina
 Las sales de las sustancias enumeradas en esta Lista.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE".
 DROGAS: LISTA IV
-ANFEPRAMONA (dietilpropion)
+ELIMINADA
 ACECARBROMAL N-acetil-N- bromodietilacetil-urea
 BENZ0FETAMINA N-bencil-N,alfa-dimetifenetilamina
 BROMISOVAL alfa-bromo-beta-dimetil-
@@ -169,11 +177,7 @@ CARBAMATO Etil-bencil-carbamato
 HEPTABARBO Acido 5-ciclo-hep-1-enil-5-etil-
 barbitúrico
 HIDRATO DE CLORAL 2-2-2-tricloroetano 1-1-diol
-FEMPROPOREX (+-)alfa metilfeneti
-larmino)-3 propiomitrilo
-FENTERMINA alfa-alfa-dimetilfenetilamina
-MAZINDOL 5-(4-clorofenil)-2,5-dihidro-3H-
-imidazo (2,1-alfa)isoindol-5-ol
+ELIMINADO
 METILPENTINOL 3-metil-1-pentil-3-ol
 METIPRILONA 3,3-dietil-5-metil-2,4-piperidino-
 diona
