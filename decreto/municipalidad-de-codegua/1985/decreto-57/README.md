@@ -1,6 +1,6 @@
 # Decreto 57 de 1985, Municipalidad de Codegua: DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=159646&idVersion=1985-03-08>
-- Date: 1985-03-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de marzo de 1985 (1985-03-08); publicada en el Diario Oficial el 8 de marzo de 1985, promulgada el 29 de enero de 1985)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=159646&idVersion=1994-01-31>
+- Date: 1994-01-31 (LeyChile (BCN), versión «Última Versión» vigente desde el 31 de enero de 1994 (1994-01-31))
 - Text layer: html
 - Units: 17
