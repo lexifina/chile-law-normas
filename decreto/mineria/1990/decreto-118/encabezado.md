@@ -1,0 +1,9 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A EMPRESA ALMACENADORA DE COMBUSTIBLES LIMITADA
+Santiago, 17 de Julio de 1990.- Hoy se decretó lo que sigue:
+Núm. 118.- Visto: El Oficio No. 672, de 29 de Mayo de 1980, de la Empresa Almacenadora de Combustibles Ltda., Artículos 1 y 3 del Decreto Ley No. 799, de 1974, modificada por el DFL No. 12-2.345 de 1979, y las atribuciones que me confiere el No. 8 del Artículo 32 de la Constitución Política de la República de Chile, y
+Considerando:
+Que las Plantas de la Empresa Almacenadora de Combustibles Limitada (EMALCO) constituyen los principales centros de almacenamiento de combustibles en las Regiones en que están situadas.
+Que por la naturaleza de sus funciones dichas Plantas deben desarrollar sus actividades en forma continua y sin que sea posible, por consiguiente, interrumpirlas en días sábados, domingos y festivos.
+Que en las Plantas en referencia se realizan múltiples actividades conexas con el almacenamiento de combustibles tales como inspección del oleoducto de propiedad del Petrox, de la descarga de combustibles desde buques-tanques; la recepción semanal, por cuenta de ENAP, de buques gaseosos en Terminal, funciones todas que tienen un carácter que no puede suspenderse o diferirse en días sábados, domingos y festivos.
+Que la circulación de los vehículos asignados a esas Plantas, debe adaptarse y acondicionarse tanto a las actividades propias de ellas, como a las emergencias que deban afrontarse derivadas del manejo de combustibles altamente inflamables, y Que la dotación de vehículos asignados a esas Plantas o Terminales, que administra la Empresa Almacenadora de Combustibles Ltda., ha experimentado considerables variaciones, lo que hace necesario autorizar la circulación en días sábados, domingos y festivos de los nuevos vehículos adscritos a las funciones referidas.
+Decreto:
