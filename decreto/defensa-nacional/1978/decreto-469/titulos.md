@@ -6,9 +6,10 @@ Gabinete de Subsecretario
 Ayudantía
 Secretaría
 Sección Confidencial
-DEPARTAMENTO I. DECRETOS
-DEPARTAMENTO II. ADMINISTRATIVO
-DEPARTAMENTO III. JURIDICO
+Departamento Administrativo.
+Departamento Decretos
+Departamento Presupuestos y Finanzas
+Departamento Jurídico
 Oficinas de Partes
-Archivo General
+Oficina Archivo General
 Personal
