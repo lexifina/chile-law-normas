@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION Y ASIGNA VEHICULOS QUE INDICA A EMPRESA DE TRANSPORTES DE PASAJEROS METRO S.A.
+Núm. 107 exento.- Santiago, 13 de Julio de 1993.- Visto: Arts. N°s. 1° y 3° del DFL N° 799 de 1974; Decreto N° 1.407 de 1991; Circular N° 9.277 de 1975, Resolución N° 55 de 1992, de la Contraloría General de la República; Ord. N° 03636 de 1993, de Corfo; Ord. N° 182 de 1993, de Metro S.A. y Ord. N° 1733 de 1993, de Economía, y antecedentes que se acompañan.
+Considerando:
+Que, la Corporación de Fomento de la Producción, ha solicitado autorización para que los vehículos de propiedad de la Empresa de Transportes de Pasajeros Metro S.A., filial de esa Corporación, puedan circular durante los días Sábados, Domingos y Festivos, en cumplimiento de las funciones propias de esa empresa, como labores de fiscalización, mantención y prevención, entre otras, que son imprescindibles para el buen servicio que otorga, el que se mantiene en funciones las 24 horas del día, durante todo el año.
+Que, por la naturaleza de las funciones que deben cumplir estos vehículos, y por razones de representatividad, se ha requerido dejar exento de la obligación del uso del disco reglamentario, debiendo circular con el correspondiente distintivo dos de éstos.
+Decreto:
