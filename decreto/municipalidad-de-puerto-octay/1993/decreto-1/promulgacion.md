@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia de la Décima Región de Los Lagos, a la Gobernación Provincial de Osorno, transcríbase a los departamentos Municipales, a la Tenencia de Carabineros de Puerto Octay, publíquese en el Diario Oficial de la República de Chile y archívese.- Daniel Barría Sánchez, Alcalde.- Liliana Araya Castillo, Secretaria Municipal y Alcaldía.
