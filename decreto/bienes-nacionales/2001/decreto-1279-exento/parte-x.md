@@ -1,39 +1,20 @@
 I.- Adjudícase la concesión onerosa directa a la sociedad Maderas de Aysén S.A., RUT 96.558.410-2, domiciliada en Camino Aeródromo Teniente Vidal s/nº, Coyhaique, el inmueble fiscal ubicado en el lugar denominado Río Ibáñez-Río Cajón, enrolado en el Servicio de Impuestos Internos con los Nºs. 231-106, 231-107 y 231-108, compuesto por los lotes A, B y C; individualizados en el Plano Nº XI-3-1017 C.R., comuna de Río Ibáñez, provincia de General Carrera, XI Región Aysén del General Carlos Ibáñez del Campo, con una superficie total de 30.312 hás. (treinta mil trescientas doce hectáreas), inscrito a nombre del Fisco, en mayor cabida, a fs. 17 Nº 16, en el Registro de Propiedad de 1962, del Conservador de Bienes Raíces de Chile Chico, y cuyos deslindes particulares son:
 Lote "A" - Superficie: 24.638 Hás.
 Norte : Terreno Fiscal, separado por línea imaginaria;
-Este : Terreno Fiscal, separado por línea imaginaria
-y terreno particular, separado por faja; línea
-de las aguas máximas del Estero Norte; faja;
-línea de las aguas máximas del Río Ibáñez;
-faja; línea de las aguas máximas del Río
-Chiflón; faja; línea de las aguas máximas
-del Río Chiflón; y faja;
+Este : Terreno Fiscal, separado por línea imaginaria y terreno particular, separado por faja; línea de las aguas máximas del Estero Norte; faja; línea de las aguas máximas del Río Ibáñez; faja; línea de las aguas máximas del Río Chiflón; faja; línea de las aguas máximas del Río Chiflón; y faja;
 Sur : Terreno Fiscal, separado por línea imaginaria;
-y terreno particular, separado por faja; línea
-de las aguas máximas del Río Cajón y faja, y
-Oeste : Terreno Fiscal, separado por línea imaginaria;
-línea de las aguas máximas del Estero
-Pichimahuida; línea imaginaria; línea de las
-aguas máximas del Estero El Frío; línea
-imaginaria; línea de las aguas máximas del
-Río Ibáñez; y línea imaginaria.
+y terreno particular, separado por faja; línea de las aguas máximas del Río Cajón y faja, y
+Oeste : Terreno Fiscal, separado por línea imaginaria; línea de las aguas máximas del Estero Pichimahuida; línea imaginaria; línea de las aguas máximas del Estero El Frío; línea imaginaria; línea de las aguas máximas del Río Ibáñez; y línea imaginaria.
 Lote "B" - Superficie: 2.458,00 Hás.
-Norte : Terreno particular, separado por faja y
-terreno particular, separado por línea
-imaginaria;
+Norte : Terreno particular, separado por faja y terreno particular, separado por línea imaginaria;
 Este : Terreno particular, separado por faja;
-Sur : Línea de las aguas máximas del Río Ibáñez,
-y terreno particular, separado por faja, y
+Sur : Línea de las aguas máximas del Río Ibáñez, y terreno particular, separado por faja, y
 Oeste : Terreno particular, separado por faja.
 Lote "C" - Superficie: 3.216,00 Hás.
-Norte : Línea de las aguas máximas de la Laguna Los
-Coigües y terreno particular, separado por
-faja;
+Norte : Línea de las aguas máximas de la Laguna Los Coigües y terreno particular, separado por faja;
 Este : Terreno fiscal, separado por línea imaginaria;
-Sur : Terreno fiscal, separado por línea imaginaria,
-y
-Oeste : Terreno particular, separado por faja y línea
-de las aguas máximas de la Laguna Los Coigües.
+Sur : Terreno fiscal, separado por línea imaginaria, y
+Oeste : Terreno particular, separado por faja y línea de las aguas máximas de la Laguna Los Coigües.
 II.- La presente concesión onerosa directa se otorga por un plazo de 30 (treinta) años, que comprende sólo el componente suelo, contado desde la fecha de suscripción de la escritura pública de concesión.
 III.- La renta anual de la concesión del inmueble será durante el período de explotación, año 1 al 16, el equivalente en moneda nacional a U.F. 2.076.- (dos mil setenta y seis Unidades de Fomento) al valor vigente que ésta tenga a la fecha del pago efectivo, que se efectuará dentro de los diez (10) primeros días del mes de enero, del respectivo año contractual.
 La renta anual de la concesión del terreno, que comprende sólo el componente suelo, será, durante el período de explotación, año 17 al 30, el equivalente en moneda nacional a U.F. 1.038.- (un mil treinta y ocho Unidades de Fomento) al valor vigente que ésta tenga a la fecha del pago efectivo, que se efectuará dentro de los diez (10) primeros días del mes de enero, del respectivo año contractual.
