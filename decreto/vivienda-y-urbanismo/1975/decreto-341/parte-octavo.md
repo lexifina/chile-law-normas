@@ -1,0 +1,1 @@
+Artículo octavo.- La concesionaria no podrá colocar arranques en sitios provenientes de subdivisiones, salvo expresa autorización de la División de Servicios Sanitarios de la Corporación de Obras Urbanas.

@@ -1,0 +1,1 @@
+Artículo tercero.- La concesionaria deberá constituir garantía de plazo definido por la suma de Eº 146.340 para responder de la correcta ejecución las obras, la que se devolverá al interesado una vez que se dicte la resolución que aprueba el Acta de Recepción de las obras.
