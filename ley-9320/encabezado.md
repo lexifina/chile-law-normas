@@ -1,0 +1,4 @@
+Ley núm. 9,320
+FIJA PLANTA PARA EL PERSONAL DEPENDIENTE DEL MINISTERIO DE EDUCACION PUBLICA, QUE GOZARA DEL SUELDO BASE ANUAL QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
