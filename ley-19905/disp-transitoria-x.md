@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que represente la aplicación del artículo único de esta ley, durante el año 2003, se financiará mediante transferencias del ítem 50-01-03-25-33.104 de la Partida Presupuestaria Tesoro Público de la Ley de Presupuestos de dicho año. Para estos efectos se podrá poner fondos a disposición con imputación directa a ese ítem.".
