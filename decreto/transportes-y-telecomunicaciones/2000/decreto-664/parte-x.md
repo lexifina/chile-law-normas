@@ -1,0 +1,3 @@
+1. Modifícase la concesión de servicio intermedio de telecomunicaciones, otorgada a la sociedad Globus 120 S.A., RUT Nº 96.887.420-9, con domicilio en Nueva de Lyon Nº72, piso 15, oficina 1501, comuna de Providencia, Región Metropolitana, en el sentido que indican los numerandos siguientes.
+2. Déjese sin efecto el decreto supremo Nº 455 de 1995, publicado en el Diario Oficial Nº 35.289 del 23/10/95, por renuncia voluntaria del titular.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
