@@ -1,1 +1,0 @@
-Artículo 13. La autorización de instalación y funcionamiento de los establecimientos crenoterápicos o de envase de aguas minerales serán otorgados por el Director del Servicio Nacional de Salud, por intermedio del Jefe Zonal correspondiente.

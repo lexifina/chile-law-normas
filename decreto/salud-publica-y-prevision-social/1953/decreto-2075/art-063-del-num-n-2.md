@@ -1,1 +1,0 @@
-Artículo 63. Las infracciones a cualquiera de las disposiciones del presente Reglamento serán sancionadas por el Servicio Nacional de Salud de acuerdo con lo dispuesto en los artículos 188 y 189 y Título VI del Libro IV del Código Sanitario.

@@ -1,2 +1,0 @@
-Artículo 30. Todo establecimiento crenoterápico tendrá un botiquín, en conformidad a lo prescrito en el artículo 217 del Código Sanitario y en el Título IX del Reglamento de Farmacias, Droguerías y Establecimientos Similares.
-Si el establecimiento crenoterápico instalare un servicio susceptible de ser considerado como farmacia, deberá ser autorizado previamente por el Servicio Nacional de Salud y, en consecuencia, deberá contar con un farmacéutico regente.

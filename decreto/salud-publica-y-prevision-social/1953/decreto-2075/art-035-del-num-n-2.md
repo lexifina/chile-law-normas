@@ -1,2 +1,0 @@
-Artículo 35. Cuando el médico director se ausente de sus funciones, por un lapso menor de quince días, podrá hacerse reemplazar por cualquier médico residente en el establecimiento, dejando constancia de ello en el Libro de Registro.
-El cambio de médico director o su reemplazo por un período mayor de quince días deberá comunicarse, por escrito, al Jefe Zonal respectivo, dentro de los tres días siguientes. Estos hechos deberán también anotarse en el Libro de Registro.

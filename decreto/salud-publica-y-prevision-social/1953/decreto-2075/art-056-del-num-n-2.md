@@ -1,1 +1,0 @@
-Artículo 56. El agua mineral, que se envasa al natural y sin reforzar el gas con que vierte de la fuente, llevará impresa en la etiqueta o en la tapa, con carácter bien visible, la palabra "natural". Aquella a la cual se haya incorporado gas carbónico a presión llevará impreso en la etiqueta o en la tapa la palabra "gasificada".
