@@ -1,0 +1,1 @@
+Artículo transitorio: Lo dispuesto en el presente decreto se entenderá incorporado al D.S. Nº29 (V. y U.), de 1984, aplicándose en consecuencia a los contratos celebrados con anterioridad a su publicación en el Diario Oficial.
