@@ -1,0 +1,1 @@
+Artículo primero: Créase una Comisión asesora del Presidente de la República, denominada Comisión Nacional de Seguridad de Tránsito, de carácter interministerial, en adelante, la Comisión, cuyos objetivos, composición, organización y funciones se especifican en los artículos siguientes.
