@@ -1,0 +1,1 @@
+Artículo segundo: Dicho beneficio que tendrá la duración de 10 meses, regirá a contar desde el 01 de Marzo de 1990 y será compatible con cualquier otra subvención, préstamo, beca o beneficio en general.
