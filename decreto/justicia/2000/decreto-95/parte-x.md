@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Automotores Franco Chilena S.A'', con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº37, con fecha 9 de noviembre de 1998 y la escritura pública otorgada con fecha 24 de noviembre de 1999, ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar, y don Raúl Iván Perry Pefaur, respectivamente.
