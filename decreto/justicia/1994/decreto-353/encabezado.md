@@ -1,0 +1,5 @@
+CREA ESTABLECIMIENTO PENAL EN COMUNA DE SANTIAGO CON LA DENOMINACION DE UNIDAD ESPECIAL DE ALTA SEGURIDAD
+Santiago, 25 de Febrero de 1994.- Hoy se decretó lo que sigue:
+Núm. 353.- Vistos: Lo dispuesto en los artículos 32 N° 8 de la Constitución Política de la República de Chile; artículo 2° letra l) del D.L. 3.346, de 1980, artículo 16 del Decreto Ley N° 2.859, de 1979; artículos 11 y 20 del Decreto de Justicia N° 1.771, de 1992 y lo informado por el Director Nacional de Gendarmería de Chile.
+Considerando: Que la Sección de Alta Seguridad, ubicada en el Centro de Detención Preventiva Santiago Sur, destinada para internos calificados de peligrosidad extrema, según el artículo 27 del Reglamento de Establecimientos Penitenciarios por sus características de construcción, elementos de seguridad que posee y las posibilidades de régimen especial que otorga, reúne las condiciones necesarias para ser transformada en una Unidad Penal independiente destinada a reclusos calificados de alta peligrosidad sometidos a la guarda de Gendarmería de Chile,
+Decreto
