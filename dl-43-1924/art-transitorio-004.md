@@ -1,0 +1,1 @@
+Art. 4.o Por decreto supremo se determinarán las partidas e ítem, o parte de ellos del Presupuesto vijente que corresponderá invertir en el presente año a los Departamentos de Hijiene, Asistencia y Prevision Social, de Obras y Vias Públicas y de Agricultura, Industria y Colonizacion.
