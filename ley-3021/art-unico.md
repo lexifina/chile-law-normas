@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al ex-subteniente del Ejército, don Agustin A. García G., para los efectos de su retiro, los cuatro años diez meses i seis dias que sirvió como empleado de los Ferrocarriles del Estado i en la policía de Valparaiso.
