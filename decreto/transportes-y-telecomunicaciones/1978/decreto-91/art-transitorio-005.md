@@ -1,1 +1,0 @@
-Artículo 5°.- Queda suprimido, a contar desde el 6 de Abril de 1960, el Servicio de Explotación de Puertos, y todas las funciones, obligaciones, facultades y derechos que las leyes le otorgan, se entenderán radicados en la Empresa.
