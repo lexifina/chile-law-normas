@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Director Nacional del Servicio Nacional del Adulto Mayor al señor Manuel Pereira López, RUT 4.069.427-7, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto, titular, grado 2º de la E.U.S.
