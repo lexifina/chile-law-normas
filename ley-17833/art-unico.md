@@ -1,0 +1,1 @@
+"Artículo único.- Autorízase al Presidente de la República para transferir a título gratuito, a sus actuales ocupantes, los terrenos y viviendas fiscales que forman la población "Pueblo Nuevo", de la comuna de Punitaqui".
