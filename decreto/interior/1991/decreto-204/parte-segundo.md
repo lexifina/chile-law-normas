@@ -1,0 +1,1 @@
+Artículo segundo.- Las personas designadas podrán asumir esas funciones, en caso de ser necesario y en el orden establecido, a contar de la fecha del presente decreto sin esperar su total tramitación.
