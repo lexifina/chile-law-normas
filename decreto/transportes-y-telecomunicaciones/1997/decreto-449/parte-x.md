@@ -1,0 +1,1 @@
+Cadúcase la concesión de radiodifusión sonora en frecuencia modulada de don Luis Hernán Arancibia Carrizo, otorgada por Decreto Supremo Nº 178, de 1 de julio de 1991, del Ministerio de Transportes y Telecomunicaciones.
