@@ -1,0 +1,4 @@
+DESIGNA REPRESENTANTE DEL GOBERNADOR PROVINCIAL DE CONCEPCION, EN COLECTA PUBLICA A "FUNDACION CIUDAD DEL NIÑO RICARDO ESPINOZA"
+Núm. 459 exenta.- Concepción, 28 de julio de 2004.- Vistos: Lo dispuesto en el decreto supremo Nº 955, del Ministerio del Interior, "Reglamento sobre realización de Rifas, Sorteos y Colectas", publicado en el Diario Oficial de 24 de junio de 1974; Art. 4º letra i), de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional y resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520 de 1996, ambas de la Contraloría General de la República.
+Considerando: Resolución exenta Nº 496 del 19 de julio del 2004 del Ministerio del Interior, a través del cual autoriza a la entidad denominada "Fundación Ciudad del Niño Ricardo Espinoza", para realizar una colecta pública el día 28 de septiembre del 2004.
+R e s u e l v o:
