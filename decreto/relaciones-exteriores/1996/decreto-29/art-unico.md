@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre los Gobiernos de la República de Chile y del Reino Unido de Gran Bretaña e Irlanda del Norte sobre Asistencia Mutua en Materia de Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito el 1 de noviembre de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
