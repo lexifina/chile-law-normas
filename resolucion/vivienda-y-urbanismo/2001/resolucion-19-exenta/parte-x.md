@@ -4,18 +4,23 @@ Período de postulación : 5 al 16 febrero 2001.
 Cierre registro VBP : 19 al 28 febrero 2001.
 Fecha acreditación ahorro: 31 enero 2001.
 2.- Requisitos del llamado para presentarse a postular
-1.- Acreditar inscripción en Registro Serviu: DS Nº62 (V. y U.).
+1.- Acreditar inscripción en Registro Serviu: DS Nº62
+(V. y U.).
 2.- Encuesta CAS II al día.
 3.- Fotocopia cédula de identidad.
 4.- Acreditar ahorro al 31 de enero 2001
-- En Banco del Estado: Fotocopia Libreta de Ahorro para la Vivienda.
-- En otros Bancos: Certificado de mantención de cuenta.
-5.- Acreditar entrega de mandato para solicitar la información, el bloqueo y giro del ahorro, con la colilla correspondiente.
+- En Banco del Estado: Fotocopia Libreta de Ahorro
+para la Vivienda.
+- En otros Bancos: Certificado de mantención de
+cuenta.
+5.- Acreditar entrega de mandato para solicitar la
+información, el bloqueo y giro del ahorro, con la
+colilla correspondiente.
 3.- Ofertas de postulación para asignación y venta de viviendas
 OFERTA Nº 1.- COMUNA: CURICO
 Población : Licantén
-Nº viv. disponibles : 82 viv. en albañilería
-reforzada
+Nº viv. disponibles : 68 viv. en albañilería
+Reforzada
 Superf. c/viv. : 46,13 m² en dos pisos
 Valor promedio : 340 U.F. aprox.
 Ahorro promedio : 8 U.F. mínimo
