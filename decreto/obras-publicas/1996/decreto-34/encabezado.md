@@ -1,0 +1,2 @@
+DECLARA ZONA DE ESCASEZ A REGION QUE INDICA Núm. 34.- Santiago, 26 de enero de 1996.- Vistos: El Oficio N° 85 de 25 de enero de 1996, del Director General de Aguas; la Resolución D.G.A. N° 39, de 9 de febrero de 1984; la facultad que me concede el artículo 314 del Código de Aguas, y
+Considerando: Que, la V Región de Valparaíso se encuentra actualmente afectada por una sequía de carácter extraordinario, de acuerdo a la calificación previa realizada por la Dirección General de Aguas, D e c r e t o:
