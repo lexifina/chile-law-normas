@@ -1,5 +1,0 @@
-Desígnase al abogado don Fernando Pinto Miranda, grado 9º de la Escala Unica de Remuneraciones, Nivel I, del Escalafón de Jefaturas "A", para desempeñarse como abogado provincial de todas las provincias que comprende la jurisdicción de la Décimo Segunda Región.
-Desígnase al abogado don Alvaro Martínez Vargas, grado 8º de la Escala Unica de Remuneraciones, Nivel III, del Escalafón Directivos, para desempeñarse como abogado provincial de las provincias de Llanquihue y Chiloé de la Décima Región.
-Desígnase a la abogado doña Susana Urbina Pinto, grado 10º de la Escala Unica de Remuneraciones, Nivel II, del Escalafón de Abogados, para desempeñarse como abogado provincial de la provincia de Concepción, de la Octava Región.
-Desígnase al abogado don Osvaldo Brahm Arce, grado 10º de la Escala Unica de Remuneraciones, Nivel II, del Escalafón de Abogados, para desempeñarse como abogado provincial de Valdivia, de la Décima Región.
-Desígnase al abogado don Eugenio Ortiz Torres, grado 10º de la Escala Unica de Remuneraciones, Nivel II, del Escalafón de Abogados, para desempeñarse como abogado provincial de la provincia de Bío Bío, de la Octava Región.
