@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por una vez en el Diario oficial, a costa del interesado.- Por orden del Presidente de la República, Julio Maiers Pardo, Intendente de la Xª Región "Los Lagos".- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional.
