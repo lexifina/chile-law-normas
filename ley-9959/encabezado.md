@@ -1,0 +1,3 @@
+CONCEDE AL TENIENTE CORONEL DE SANIDAD DENTAL DEL EJERCITO (R) DON CARLOS SILVA CAMPOS, EL DERECHO A DISFRUTAR DE LA PENSION QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
