@@ -1,0 +1,1 @@
+Artículo 1.o- El pago de la cantidad con que el Estado contribuirá a la formación de los capitales de la Caja con arreglo a lo dispuesto en el artículo 56, deberá iniciarse con los fondos que al efecto consulte la Ley General de Presupuestos para 1926.
