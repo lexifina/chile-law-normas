@@ -1,0 +1,1 @@
+ARTICULO 1º: Ambito del reglamento. El presente reglamento tiene por objeto regular el mecanismo de licitaciones para seleccionar abogados y personas jurídicas que presten defensa penal pública, los mecanismos de control y evaluación de la defensa, y la responsabilidad de las personas que ejercen tal defensa.
