@@ -1,0 +1,2 @@
+1º Determínase para las Elecciones Municipales que se celebrarán el 29 de octubre de 2000, el funcionamiento de trescientos treinta y un Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en la nómina anexa ordenada por Regiones y que forma parte integrante de la presente resolución.
+2º Corresponderá a las Juntas Electorales señalar los locales en que deberán funcionar los Colegios Escrutadores de sus respectivos territorios jurisdiccionales.
