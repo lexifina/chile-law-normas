@@ -1,0 +1,2 @@
+1º Acéptase a contar del 25 de febrero de 2004, la renuncia de don Gianni López Ramírez, RUN 9.805.238-0, al cargo de Director Ejecutivo de la Comisión Nacional del Medio Ambiente.
+2º Nómbrase, a contar del 25 de febrero de 2004, como Directora Ejecutiva de la Comisión Nacional del Medio Ambiente a doña María Paulina Saball Astaburuaga, RUN 6.068.431-6, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
