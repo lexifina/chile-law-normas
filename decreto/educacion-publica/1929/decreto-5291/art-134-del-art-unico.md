@@ -1,0 +1,1 @@
+Art. 134. El personal de educación primaria, lo mismo que el personal inspector, que preste sus servicios en el departamento de Arica y en las provincias de Tarapacá, Antofagasta y Territorios de Aysen y Magallanes, tendrán sobre los sueldos iniciales fijados a sus respectivos empleos, una asignación de 40%.

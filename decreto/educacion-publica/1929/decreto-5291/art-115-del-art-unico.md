@@ -1,0 +1,1 @@
+Art. 115. La Educación de los ciegos, sordomudos y débiles mentales se dará respectivamente en las Escuelas de Ciegos, de Sordomudos y de Débiles Mentales, establecimientos que, en conformidad al artículo 1.o de esta ley estarán bajo la dirección y vigilancia de la Dirección General de Educación Primaria.

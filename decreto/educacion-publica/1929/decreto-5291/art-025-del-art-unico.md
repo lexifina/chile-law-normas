@@ -1,0 +1,1 @@
+Art. 25. Los sacerdotes que se ofrecieren para enseñar gratuitamente la doctrina y moral cristianas en una escuela, podrán hacerlo con la autorización del Ministerio de Educación Pública, en conformidad al decreto número 1,039, de 1929.
