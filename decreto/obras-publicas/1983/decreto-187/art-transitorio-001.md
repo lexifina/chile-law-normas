@@ -1,0 +1,1 @@
+Artículo Transitorio.- Las Organizaciones de Usuarios que existen a la fecha de publicación del presente decreto, y que se encuentran con su situación legal regularizada, se anotarán en el Libro Registro que corresponda, sin mayores trámites.
