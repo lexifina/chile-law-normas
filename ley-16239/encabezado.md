@@ -1,0 +1,3 @@
+CONCEDE AMNISTIA A TODOS LOS PERIODISTAS QUE SE ENCUENTREN PROCESADOS O HAYAN SIDO CONDENADOS POR INFRACCIONES A LA LEY N° 15.576, DE 1964
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
