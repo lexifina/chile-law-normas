@@ -1,0 +1,1 @@
+Artículo 12º.- El personal docente de la Academia será nominado por concurso público de entre los profesores de las universidades y enseñanza superior, funcionarios y ex funcionarios del Ministerio de Relaciones Exteriores y funcionarios técnicos de otras reparticiones del Estado.

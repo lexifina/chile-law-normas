@@ -1,0 +1,1 @@
+Artículo 41º.- El examen de admisión para ingresar como alumno del curso regular de la Academia Diplomática se realizará anualmente. Tendrá lugar en la primera quincena del mes de marzo, previo llamado a concurso de antecedentes y oposición.
