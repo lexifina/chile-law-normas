@@ -1,6 +1,6 @@
 1. Otórgase una concesión de radiodifusión sonora en frecuencia modulada para la localidad de La Ligua, V Región, a Inversiones Sahara S.A., RUT Nº 96.881.920-8, con domicilio en calle Santa Rosa Nº 17, Oficina Nº 42, 4º piso, Santiago, Región Metropolitana, en adelante la concesionaria.
 2. Apruébase el proyecto técnico, base de la solicitud, presentado por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
-3. Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión sonora en frecuencia modulada, señal distintiva XWB-255, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de la radioemisora se indican a continuación:
+3. Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión sonora en frecuencia modulada, señal distintiva XQB-255, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de la radioemisora se indican a continuación:
 Elementos de la esencia de la concesión
 - Tipo de servicio : Radiodifusión sonora en frecuencia
 modulada.
