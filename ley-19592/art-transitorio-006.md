@@ -1,0 +1,1 @@
+Artículo 6º.- El mayor gasto que signifique la aplicación de esta ley se financiará con los recursos asignados al Poder Judicial en la ley de Presupuestos del Sector Público del año correspondiente.".
