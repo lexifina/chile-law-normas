@@ -1,0 +1,1 @@
+Artículo transitorio: Las disposiciones del presente decreto, en cuanto modifican las normas vigentes, comenzarán a regir desde el día 1º del mes siguiente a aquel en que se publique en el "Diario Oficial".
