@@ -1,0 +1,1 @@
+Artículo Vigésimo: Todo el que desee instalar propaganda en el territorio comunal deberá solicitar la autorización de la Dirección de Obras Municipales. Las solicitudes se presentarán en formularios impresos ad-hoc, que se entregarán en esa Dirección y serán acompañadas de los antecedentes que procedan, sin perjuicio de lo dispuesto en el artículo 28.

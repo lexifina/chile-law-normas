@@ -1,0 +1,2 @@
+Artículo Octavo: Todo propietario de un aviso de propaganda está obligado a mantenerlo en buenas condiciones de limpieza, conservación y mantención, siendo responsable de los daños que por incumplimiento de esta causal, pudiese ocasionar a terceros.
+En subsidio del propietario, esta obligación recaerá sobre la persona que administre a cualquier título el local en que se encuentre instalado el aviso.

@@ -1,0 +1,1 @@
+Artículo Duodécimo: Los fabricantes, proyectistas, constructores e instaladores de avisos de propaganda, serán responsables, respectivamente, de la calidad de los materiales, de los errores de diseño, de los vicios de construcción o de instalación en las obras en que hubieren intervenido, y de los perjuicios que con ellos causaren a terceros.

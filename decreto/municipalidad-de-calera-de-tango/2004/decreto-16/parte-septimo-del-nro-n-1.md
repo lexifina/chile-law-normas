@@ -1,0 +1,1 @@
+Artículo Séptimo: La Municipalidad procederá al inmediato retiro de la propaganda efectuada en contravención a la norma precedente, sin perjuicio de formular la denuncia correspondiente al Juzgado de Policía Local, cuando se identifique al infractor.

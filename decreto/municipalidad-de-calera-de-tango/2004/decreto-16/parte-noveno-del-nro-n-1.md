@@ -1,0 +1,1 @@
+Artículo Noveno: El traslado de ubicación de un aviso de propaganda, como asimismo la alteración de su estructura, diseño o características se entenderá como nuevo aviso y requerirá de autorización municipal y nuevo pago de derechos municipales.
