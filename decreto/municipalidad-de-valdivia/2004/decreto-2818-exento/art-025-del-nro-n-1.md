@@ -1,0 +1,1 @@
+Artículo Nº 25: Se establece acción pública para formular denuncios al Municipio o a la Autoridad Sanitaria de la presencia en las calles u otros bienes nacionales de uso público de perros vagos, abandonados o perdidos, o que no siéndolo sean mantenidos en condiciones que signifiquen sufrimiento animal, peligro para la salud pública o molestias y riesgo físico de las personas.
