@@ -1,0 +1,2 @@
+Artículo 1. El presente reglamento tiene por objeto establecer las normas y procedimientos generales para efectuar adquisiciones y enajenaciones de bienes corporales e incorporales muebles, contratar y convenir servicios, y celebrar contratos de arrendamiento, comodato u otros que permitan el uso y goce de dichos bienes por la Institución Armada correspondiente.
+Este reglamento también se aplicará a todo lo relacionado con las adquisiciones con cargo a recursos presupuestarios y cuentas de depósito del Fondo Rotativo de Abastecimiento del Ejército, Armada y Fuerza Aérea.
