@@ -1,0 +1,2 @@
+1.- Apruébanse los planes y programas de la Escuela de Conductores Profesionales denominada Escuela de Conductores Profesionales e Instituto de Capacitación Profesional y Asesorías Ltda. ''El Conductor Defensivo'', representada por Miguel Arnoldo Pérez Caamaño, correspondientes a los cursos conducentes a la obtención de licencia profesional clase A1.
+2.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
