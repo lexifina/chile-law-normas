@@ -1,0 +1,2 @@
+1.- Autorízase la existencia de la Cooperativa Abierta de Vivienda Huachipato Limitada, "HUACHICOOP", de Concepción a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, los que se contienen en el Acta Constitutiva protocolizada bajo el Nº 66 del Repertorio de Instrumentos Públicos y Documentos Protocolizados de doña María Eugenia Rivera González, Notario Público de Concepción, con fecha 24 de Mayo de 1983.
