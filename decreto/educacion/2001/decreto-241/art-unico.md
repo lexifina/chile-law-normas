@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo de Educación Nº 548, de 1988, en el sentido de sustituir en su artículo 6º la expresión "Subsecretario de Educación", por "Secretario Regional Ministerial de Educación que corresponda".
