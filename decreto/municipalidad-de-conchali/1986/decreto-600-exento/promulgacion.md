@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente Decreto a los Departamentos Municipales, Tesorería Municipal, Juzgado de Policía Local; publíquese en el Diario Oficial los primeros días del mes de enero de 1987, hecho archívese.- Fernando Alvarez Gálvez, Alcalde de Conchalí.- Neftalí Pastén Ibarra, Secretario Municipal.
+Lo que transcribo a Ud. para su conocimiento y fines consiguientes.- Saluda atentamente a Ud.- Neftalí Pastén Ibarra, Secretario Municipal.
