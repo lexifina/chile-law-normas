@@ -1,0 +1,1 @@
+Artículo 3.o En la próxima elección presidencial no será indispensable el requisito de que la cédula lleve el sello con marca de agua indeleble de la Dirección del Registro Electoral a que se refiere el artículo 19, si dicha Dirección tuviere impedimento para cumplirlo.
