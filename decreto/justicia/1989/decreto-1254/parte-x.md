@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Suboficiales Mayores de Carabineros en Retiro de Ñuble", con domicilio en la provincia de Ñuble, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 150, con fecha 18 de abril de 1988 y las escritura pública otorgadas el 15 de septiembre de 1989, ambos ante el Notario Público de Chillán, don Carlos Cervantes Lazo.
