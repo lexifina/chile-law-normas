@@ -1,0 +1,1 @@
+Comuníquese esta resolucion al Ministerio de la Guerra para su cumplimiento insertándose en la Gaceta Ministerial con el auto del juzgado de la alta policía, devolviéndose el proceso para su ejecucion. - O'Higgins. - Echeverría.
