@@ -1,0 +1,3 @@
+Artículo único.- Agrégase el siguiente inciso al artículo transitorio del D.S. Nº 149 (V. y U.), de 2000:
+''Las modificaciones introducidas al inciso segundo de la letra c) del artículo 26 y al inciso primero del artículo 33 del D.S. Nº 120 (V. y U.), de 1995, por los números 4 y 5 del artículo único de este decreto, que impiden postular nuevamente al Subsidio Habitacional a los que hubieren restituido al Serviu el subsidio directo y el subsidio implícito recibidos, no serán aplicables a las personas que hubieren efectuado esa restitución con anterioridad a la fecha de entrada en vigencia de dicha modificación.''.
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
