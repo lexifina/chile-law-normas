@@ -1,0 +1,2 @@
+"Declarada la insubsistencia de la Constitucion del año de 1823 es necesario llenar este vacío, para que los pueblos no se encuentren sin las LL. necesarias, principalmente en el orden judicial; pero no pudiendo ser esta subrogacion la obra de momento, el Congreso ha acordado i decreta:
+Entre tanto se dictan las LL. que sirvan de base, i organicen la República i su administracion, obsérvese el órden actualmente existente".
