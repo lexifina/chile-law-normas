@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE VIÑA DEL MAR PARA QUE ERIJA UN MONUMENTO AL FUNDADOR DE ESA CIUDAD DON JOSE FRANCISCO VERGARA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
