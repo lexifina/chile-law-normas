@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Sr. Intendente de la Región del Bío Bío, transcríbase a todas las Direcciones Municipales y a Carabineros Tenencia Santa Bárbara, Retén de Villucura, Retén Alto Bío Bío, y hecho archívese.- Victoria Hermosilla Silva, Alcalde.- Edith Medina Cáceres, Sec. Municipal Subrogante.
