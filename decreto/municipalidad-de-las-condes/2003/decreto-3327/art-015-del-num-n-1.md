@@ -1,0 +1,1 @@
+Artículo 15: Los Registros de Personas Jurídicas Receptoras de Fondos Públicos y de Donaciones con Franquicias Tributarias deberán establecerse durante el año 2003, para tener plena vigencia a contar del 1º de enero de 2004.

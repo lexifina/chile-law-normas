@@ -1,0 +1,1 @@
+Artículo 6: En concordancia con lo señalado en el Artículo anterior, el decreto alcaldicio que otorga la subvención, deberá incorporar, dentro de su articulado, la mención expresa de que la persona jurídica receptora se encuentra inscrita en el Registro. Asimismo, si se tratare de una Organización Comunitaria, deberá señalar también, la mención de que ésta se encuentra vigente.
