@@ -1,0 +1,2 @@
+1.- Desígnase a don Jaime Alvarez Castillo como representante del Presidente de la República en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Rancagua.
+2.- Déjase sin efecto el nombramiento de don Edmundo Domínguez Medina, como representante del Presidente de la República en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Rancagua, ordenado por Decreto Supremo de Hacienda No. 864, de 20 de Septiembre de 1977.
