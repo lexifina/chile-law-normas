@@ -1,0 +1,6 @@
+Tribunal Constitucional Proyecto de ley que crea los fondos de inversión internacional
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de las disposiciones contenidas en el N° 5 del artículo 1° y en el N° 3 del artículo 5°, y que por sentencia de 5 de agosto de 1996, declaró:
+1. Que, las disposiciones contempladas en el artículo 6° bis agregado a la Ley 18.815, por el N° 5 del artículo 1°, del proyecto de ley sometido a control, son constitucionales.
+2. Que, las disposiciones contenidas en los incisos tercero y cuarto del numeral 9 del artículo 13 del Decreto Ley N° 1.328, de 1976, reemplazado por el numeral 3 del artículo 5° del proyecto de ley sometido a control, son constitucionales.
+3. Que, no corresponde a este Tribunal pronunciarse sobre las disposiciones contempladas en los incisos primero y segundo del numeral 9 y numeral 10 del artículo 13 de la Ley N° 18.815, sustituidos por el N° 3 del artículo 5° del proyecto sometido a control, por versar sobre materias que no son propias de la ley orgánica constitucional.
+Santiago, agosto 9 de 1996.- Rafael Larraín Cruz, Secretario.
