@@ -1,0 +1,3 @@
+Artículo único.- Compleméntase el DS No. 62 (V. y U.), de 1984, en el sentido de agregarle el siguiente artículo 25:
+"Artículo 25.- El asignatario deber ocupar efectivamente la vivienda asignada dentro de los 15 días corridos siguientes a la fecha en que se le hubiere hecho entrega de las llaves respectivas.
+Si el asignatario aún no hubiere obtenido su título de dominio, la infracción a la obligación indicada en el inciso anterior autorizar al SERVIU para dejar sin efecto la respectiva asignación, en cuyo caso se aplicar lo previsto en el inciso segundo del artículo 18. Para los efectos de lo dispuesto en el presente artículo, el asignatario suscribir el correspondiente recibo, en el cual se dejara constancia del apercibimiento señalado en el inciso anterior.".
