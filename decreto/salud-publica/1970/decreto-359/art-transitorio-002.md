@@ -1,0 +1,1 @@
+Artículo 2.o.- La Comisión podrá nombrar Comisiones Regionales, de hasta cinco aprendices, auxiliares o prácticos de farmacia, de su absoluta confianza, en las ciudades indicadas en el artículo 5.o de este Reglamento, con excepción de Santiago, para los objetivos ya señalados.
