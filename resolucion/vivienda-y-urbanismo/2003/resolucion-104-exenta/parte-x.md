@@ -1,0 +1,1 @@
+Modifícase, en el punto 1.- de los resuelvos de la resolución 63, de fecha 19/02/03, la expresión "Llámase a las personas mayores de 65 años" por la expresión "Llámase a las personas mayores de 60 años".
