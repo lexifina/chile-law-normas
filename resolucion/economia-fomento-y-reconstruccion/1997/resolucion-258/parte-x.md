@@ -1,1 +1,0 @@
-Por Resolución Nº 258, de 19 de febrero de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA DEEP SEA FOOD LIMITADA, para continuar desarrollando las actividades pesqueras autorizadas a Empresa Pesquera Palacios Limitada.
