@@ -1,0 +1,1 @@
+Desígnase como miembro de la Comisión encargada del estudio, elaboración y proposición de un anteproyecto de nueva Constitución Política del Estado y de sus leyes complementarias, al abogado don Juan de Dios Carmona Peralta.
