@@ -1,0 +1,8 @@
+MODIFICA BASES PARA EL OTORGAMIENTO DE PREMIOS DE RECONOCIMIENTO A LOS MEJORES PROYECTOS HABITACIONALES DE CARACTER SOCIAL, APROBADAS POR DECRETO No. 41, DE 1989
+Santiago, 28 de Agosto de 1991.- Hoy se decretó lo que sigue:
+Núm. 104.- Visto: Lo dispuesto en las letras b) y d) del artículo 8° del DL No. 1.305, de 1976; la Ley No. 16.391, y en especial lo previsto en su artículo 2° N°s. 9 y 11 y en su artículo 21 inciso cuarto; los decretos supremos No. 41, de 1989 y No. 147, de 1990, ambos de Vivienda y Urbanismo; la facultad que me confiere el No. 8° del artículo 32 de la Constitución Política de la República de Chile, y
+Considerando:
+a) Que por DS No. 41, (V. y U.), de 1989, publicado en el Diario Oficial de 04 de Mayo de 1989, se instituyeron premios de reconocimiento a los mejores proyectos habitacionales contratados por los Servicios de Vivienda y Urbanización o por Entidades Organizadoras de Programas Especiales de Viviendas, y se aprobaron las Bases para efectuar la correspondiente selección;
+b) Que las Bases a que se refiere el considerando anterior establecen que participarán en cada selección todos los proyectos a que alude el considerando anterior, contratados durante el período comprendido entre el 01 de Julio del año anterior y el 30 de Junio del año en que se efectúe la respectiva selección;
+c) Que por razones de índole presupuestarias se hace necesario posponer para el próximo año la selección para el otorgamiento de premios de reconocimiento correspondientes a proyectos habitacionales contratados desde el 01 de Julio de 1990 hasta el 30 de Junio de 1991, y establecer para las sucesivas selecciones períodos de dos años,
+Decreto:
