@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO CON EL ORGANISMO INTERNACIONAL DE ENERGIA ATOMICA PARA LA APLICACION DE SALVAGUARDIAS EN RELACION CON EL TRATADO PARA LA PROSCRIPCION DE LAS ARMAS NUCLEARES EN LA AMERICA LATINA Y EL CARIBE (TRATADO DE TLATELOLCO)
+Núm. 539.- Santiago, 4 de mayo de 1995.- Vistos: Los artículos 32, N° 17, y 50, N° 1), inciso segundo, de la Constitución Política de la República; el Tratado para la Proscripción de las Armas Nucleares en la América Latina y El Caribe, suscrito el 14 de febrero de 1967 y publicado en el Diario Oficial de 14 de diciembre de 1974, y el Estatuto del Organismo Internacional de Energía Atómica, adoptado el 26 de octubre de 1956 y publicado en el Diario Oficial de 20 de octubre de 1960.
+C o n s i d e r a n d o:
+Que con fecha 5 de abril de 1995 se suscribió en Viena, Austria, entre el Gobierno de la República de Chile y el Organismo Internacional de Energía Atómica el Acuerdo para la Aplicación de Salvaguardias en Relación con el Tratado para la Proscripción de las Armas Nucleares en la América Latina y El Caribe.
+Que dicho Acuerdo fue adoptado en el marco del mencionado Tratado para la Proscripción de las Armas Nucleares en la América Latina y El Caribe.
+D e c r e t o:
