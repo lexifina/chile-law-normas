@@ -1,0 +1,1 @@
+Derógase la resolución Nº 390, del 27 de julio de 1999 de este Ministerio, publicada en el Diario Oficial de 18 de agosto de 1999, que declara Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción, al Laboratorio Selaef, con domicilio en 5 Oriente Nº 1893, de la ciudad de Talca.
