@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de setenta i cinco mil pesos ($ 75,000) en las instalaciones de los Hospitales de Niños i del Díaz Muñoz, de esta capital.
