@@ -1,0 +1,3 @@
+OTORGA PATROCINIO OFICIAL DEL GOBIERNO A LA EXPOSICION INDUSTRIAL DEL NORTE, EXPOIN '88 Y LE CONCEDE EL CARACTER DE FERIA INTERNACIONAL
+Núm. 53.- Santiago, 01 de Febrero de 1988.- Visto: Lo solicltado por el Presidente de la Asociación de Industriales de Antofagasta Asociación Gremial, entidad que goza de personalidad jurídica desde el 13 de Mayo de 1981, la que se encuentra vigente; el oficio ordinario No. 74, de 19 de Enero de 1988, del Sr. Intendente Regional Subrogante de la II Región de Antofagasta; lo dispuesto en la Ley No. 11.534 y en el Decreto Supremo de Hacienda No. 159, de 1979,
+Decreto:
