@@ -20,17 +20,10 @@ Deberán Acompañar además, los siguientes Antecedentes:
 a) Comprobante de Inscripción
 b) Fotocopia de Cédula Nacional de Identidad
 c) Encuesta CAS al día
-d) Fotocopia de Libreta de Ahorro para la Vivienda con
-el saldo de ahorro a la fecha indicada (30.04.99)
-e) Acreditar solvencia y capacidad de pago de crédito
-hipotecario si se solicita (Vivienda Básica privada).
-f) Entrega de Mandato para solicitar la información, el
-bloqueo y giro del ahorro del Banco respectivo.
-g) Certificado que acredite su Erradicación de Playa
-Norte. Dicho documento sólo será exigible a los
-inscritos en el Programa Chile Barrio, Vivienda Básica,
-Título VII D.S. 62 (V. y U.), de 1984, correspondiente a
-la erradicación de la Avenida Costanera, Punta Arenas.
+d) Fotocopia de Libreta de Ahorro para la Vivienda con el saldo de ahorro a la fecha indicada (30.04.99)
+e) Acreditar solvencia y capacidad de pago de crédito hipotecario si se solicita (Vivienda Básica privada).
+f) Entrega de Mandato para solicitar la información, el bloqueo y giro del ahorro del Banco respectivo.
+g) SUPRIMIDA
 ALTERNATIVAS OFRECIDAS
 REGION: XII
 OFERTA 1
@@ -50,41 +43,8 @@ la XII Región.
 Recursos disponibles : 48.000 UF. equivalente a
 200 Certificados de
 subsidio.
-COMUNA : PUNTA ARENAS
-OFERTA 2
-ERRADICACION COSTANERA, PUNTA ARENAS, TITULO VII D.S. Nº 62 (V. y U.), DE 1984
-PROGRAMA CHILE BARRIO, VIVIENDA BASICA
-Nº de Viviendas : 24 Viviendas aisladas de un piso
-sector población Pedro Aguirre
-Cerda, sector surponiente.
-Modalidad : Serviu
-Altva. de Postulación : Individual
-Valor Vivienda : 362 UF
-Monto de Subsidio
-Habitacional : 180 UF
-Ahorro Mínimo de
-Postulación : 7 UF
-Ahorro para Asignar : 15 UF
-Crédito Hipotecario
-Serviu : Hasta 167 UF
-Dividendo Mínimo : 1,8871 UF
-Forma de Acreditar Ahorro : Libreta de Ahorro para la
-Vivienda
-Fecha de Acreditación
-Del Ahorro : 30 de abril de 1999.
-Localización : Martínez de Aldunate, Sector
-Población Pedro Aguirre Cerda,
-surponiente.
-Tipo de Vivienda : 1 piso, aislada, pavimento
-radier terminado con flexit en
-zonas húmedas y resto con
-cubrepiso, estructura perimetral
-de madera, cubierta zinc-alum,
-revestimiento exterior tinglado
-PVC.
-Superficie : 49,43 M2
 COMUNA DE PORVENIR
-OFERTA 3
+OFERTA 2
 PROGRAMA DE VIVIENDA BASICA NORMAL D.S. Nº 62/84
 Nº de Viviendas : 19 de un piso pareadas,
 construidas en calle Fco.
@@ -112,7 +72,7 @@ cubierta de zinc-alum y rev.
 exterior de fierro en ''V''.
 Superficie : 39,58 M2.
 COMUNA DE NAVARINO
-OFERTA 4
+OFERTA 3
 PROGRAMA DE VIVIENDA BASICA NORMAL D.S. 62/84
 Nº de Viviendas : 19 viviendas de un piso pareadas
 ubicadas en el costado sur de
