@@ -1,0 +1,1 @@
+Artículo 4.- Todas las comisiones municipales creadas por la presente ordenanza deberán ser formalizadas a través de una resolución del Alcalde y deberá redactarse un reglamento interno para su funcionamiento en un plazo no superior a 60 días."
