@@ -1,1 +1,0 @@
-Artículo transitorio. Con cargo a la cuota de los fondos del cobre que conforme al artículo 33° de la ley N° 11.828, se asignan a la provincia de Atacama para el presente año, se cubrirá el gasto que signifique la aplicación del artículo 1° durante el presente año presupuestario."
