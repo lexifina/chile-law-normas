@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA COMUNAL SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS MUNICIPALES
+Núm. 528 exento de fecha 31 de Octubre de 1988.- La Alcaldía de Conchalí decretó hoy lo siguiente:
