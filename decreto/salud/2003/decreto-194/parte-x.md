@@ -1,0 +1,4 @@
+1.- Desígnase a D. Ernesto Wladimir Jorquera Flores, RUN 8.784.411-0, en el cargo de Director del Servicio de Salud Coquimbo, Grado 2º EUS., 40% de asignación de responsabilidad superior, 45% de asignación de dirección superior, más la asignación profesional correspondiente, de acuerdo al Art. 19º de la ley Nº 19.185, en calidad de titular, a contar del 18 de agosto de 2003.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Sr. Jorquera Flores se desempeñó hasta el 30 de abril de 2003 en el Instituto Nacional de la Juventud.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Servicio de Salud Coquimbo.
