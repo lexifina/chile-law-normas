@@ -1,0 +1,3 @@
+1º Prohíbese, desde la fecha de su publicación de la presente resolución, la circulación de todo tipo de vehículos por el puente Bambach de la comuna de Coelemu, Octava Región.
+2º La prohibición impuesta por la presente resolución se mantendrá hasta que por este medio, y previo informe técnico de la Secretaría Regional Ministerial de Obras Públicas sobre la capacidad estructural del citado puente, se resuelva abrir el viaducto al tránsito público en las condiciones que dicho informe determine.
+3º El cumplimiento de la presente resolución deberá ser fiscalizada por Carabineros de Chile, Inspectores Fiscales y Municipales.
