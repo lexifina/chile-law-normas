@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DE REGISTRO DE CONSULTORES EXTERNOS ESPECIALIZADOS PARA LA PREPARACION Y EJECUCION DE LOS CONCURSOS ESTABLECIDOS EN LAS LEYES Nos 18.834 Y 19.882
+Núm. 382.- Santiago, 23 de abril de 2004.- Vistos: El artículo 32 Nº 8 de la Constitución Política de la República, el artículo 16 de la ley Nº 19.886, el artículo 19 bis de la ley Nº 18.834, el artículo cuadragésimo segundo, letra b) de la ley Nº19.882, el decreto supremo Nº 1.258 del Ministerio de Hacienda, de 2003 y el artículo segundo de la Ley Orgánica de la Dirección Nacional del Servicio Civil.
+D e c r e t o:
+Apruébase el siguiente reglamento para el registro de consultores externos especializados en selección de personal para brindar asistencia técnica en la preparación y ejecución de los concursos o para preparar y realizar directamente los mismos, en los procesos de selección de personas del Sistema Alta Dirección Pública y en los establecidos en la ley Nº 18.834:
