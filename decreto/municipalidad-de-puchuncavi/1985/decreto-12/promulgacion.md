@@ -1,0 +1,1 @@
+Anótese, comuníquese para su conocimiento al Sr. Intendente Regional V Región, al Sr. Gobernador Provincial Valparaíso y al Sr. Contralor Regional Valparaíso, publíquese y archívese.- Osvaldo A. Urrutia Soto, Alcalde.- Fernando García Ladrón de Guevara, Secretario Municipal.
