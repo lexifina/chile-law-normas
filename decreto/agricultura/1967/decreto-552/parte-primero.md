@@ -1,0 +1,1 @@
+Primero.- Prohíbese la corta de los árboles situados en quebradas u otras áreas, no susceptibles de aprovechamiento agrícola o ganadero, existentes dentro del fundo denominado "La Vacada de Huelquén", de propiedad de doña Carmen García Huidobro de Rodríguez, ubicado en la comuna de Paine, departamento de Maipo, provincia de Santiago.
