@@ -1,0 +1,1 @@
+Desígnase al Abogado don Luis Fernando Yudilevich Korenblit, Rut. 4.875.777-4, Planta de Directivos, Jefe Sección grado 6º EU., para que realice funciones de asesor del Tesorero General de la República y Director Regional Tesorero Metropolitano.
