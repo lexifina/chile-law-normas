@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Las normas del presente Reglamento prevalecerán sobre las disposiciones de los actuales reglamentos particulares de copropiedad en lo que éstas fueren contrarias a aquéllas, mientras los respectivos comuneros no modifiquen sus reglamentos adecuándolos a dichas normas, y las mismas, además, regirán en todo lo no previsto en dichos reglamentos.
