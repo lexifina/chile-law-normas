@@ -1,0 +1,1 @@
+Quinto: Pónese término a la designación de Don Fernando Schmidt Ariztía (RUN 06854560-9) como Comisario General de la Exposición Universal de Sevilla dispuesta por decreto Supremo N° 511, de 7 de julio de 1989, del Ministerio de Relaciones Exteriores.

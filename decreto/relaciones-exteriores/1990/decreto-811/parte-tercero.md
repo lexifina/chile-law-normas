@@ -1,0 +1,1 @@
+Tercero: La Comisión Especial que se cree en virtud de este decreto, dependerá de la Comisión Nacional Preparatoria de la Celebración del Quinto Centenario de la llegada de Cristóbal Colón a América y dará cuenta a ella periódicamente de los avances alcanzados.
