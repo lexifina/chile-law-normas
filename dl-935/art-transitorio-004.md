@@ -1,0 +1,1 @@
+Artículo 4°- Las normas del artículo 11°, del presente cuerpo legal, se aplicarán a contar del 1° de Enero de 1975, en el caso de viviendas o locales ocupados o entregados con anterioridad a dicha fecha.
