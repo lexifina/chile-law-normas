@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la XI Feria Internacional Forestal, Celulosa y Papel, Expocorma'2001, organizada por la Corporación Chilena de la Madera A.G., que se realizará en la ciudad de Coronel, del 14 al 17 de noviembre de 2001, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
