@@ -1,0 +1,7 @@
+Artículo Segundo: La Comisión dispondrá del plazo de tres meses, contado desde la publicación del presente decreto, para estudiar y redactar el proyecto de ley cuya preparación constituye su objetivo, el que deberá considerar, entre otras, las siguientes materias:
+a) Un procedimiento expedito y menos oneroso de obtención de personalidad jurídica para las entidades evangélicas congruente con su naturaleza y fines;
+b) La creación de un registro nacional, en que se inscribirán las entidades que obtengan su personalidad jurídica o adapten sus estatutos a las disposiciones del proyecto;
+c) La organización de un Comité Nacional de Asuntos Evangélicos, con integración de los Ministerios del Interior, de Justicia y Secretaría General de Gobierno y una representación de las Asociaciones y Federaciones de Entidades Evangélicas del país, que será el órgano de coordinación, enlace y asesoría al Gobierno en todas las materias comprendidas en el proyecto:
+d) El otorgamiento de franquicias especiales de orden tributario, aduanero o de otra índole a las Entidades Evangélicas constituidas de acuerdo con las disposiciones del proyecto o que se adecuen a ellas, en el plazo que se fije su efecto:
+e) El reconocimiento de prerrogativas, facilidades y protección especiales para los Ministros de las entidades y los lugares de ejercicio del culto evangélico:
+f) Facilidades para la asistencia religiosa evangélica en establecimientos penitenciarios, hospitales y otros centros análogos.
