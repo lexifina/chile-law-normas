@@ -1,0 +1,1 @@
+- Juan w. Flaquer Hernández, Secretaría Regional Ministerial de Transportes y Telecomunicaciones 1ra. Región Tarapacá.
