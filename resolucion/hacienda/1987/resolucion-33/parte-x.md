@@ -1,0 +1,2 @@
+Desígnase tercer subrogante del Director Regional de la Dirección Regional Metropolitana Santiago Sur al señor Luis Hernán Garcés Urrutia, RUT No. 1.616.731-2, Directivo grado 8°, Jefe de la División de Avaluaciones de la expresada Dirección Regional.
+La presente resolución será habilitante respecto del cargo en el que se subroga y, por razones impostergables de buen servicio, producirá sus efectos antes de su total tramitación.
