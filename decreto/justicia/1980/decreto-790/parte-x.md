@@ -1,0 +1,2 @@
+Modifícase el decreto de Justicia N° 1.724 de 15 de Diciembre de 1978, publicado en el Diario Oficial de 23 de Marzo de 1979, en la forma que se indica:
+Sustitúyese en la letra c) del número 4 del artículo 3° la frase "asignadas al grado 16° y siguientes de la Escala Unica de Sueldos" por "asignadas al grado XV y siguientes de la Escala de Sueldos del poder Judicial (Escalafón del Personal de Empleados)".
