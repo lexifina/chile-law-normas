@@ -1,0 +1,1 @@
+Apruébanse, para su aplicación por los Servicios de Vivienda y Urbanización, las Bases Administrativas Generales Reglamentarias de Licitación Pública para la Adquisición de Viviendas Terminadas con Proyectos Precalificados, cuyo texto se entenderá formar parte integrante del presente decreto.
