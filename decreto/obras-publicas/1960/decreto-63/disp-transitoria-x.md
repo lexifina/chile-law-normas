@@ -1,1 +1,0 @@
-Artículo Transitorio.- Los mutuos hipotecarios ya celebrados por la Corporación de la Vivienda con Sociedades Cooperativas de Vivienda, en que no se ha contratado el Seguro de Desgravamen, deberán ser completados pactándose dicho seguro en la forma establecida en el presente decreto. El pago de la prima se hará desde la fecha de contratación de ese Seguro.
