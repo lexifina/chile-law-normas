@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Declárase que la Comuna de Antofagasta está comprendida en la clasificacion hecha en el inciso 2.° del artículo único de la lei número 2,988 , de 1.° de Marzo último i, en consecuencia, el impuesto adicional fiscal será de dos por mil.
