@@ -1,0 +1,2 @@
+1.- Rectifícase el decreto exento de Justicia Nº 1.319, de 20 de abril de 2004, que aprobó reforma de estatutos de la entidad denominada "Club de Atletas Seniors Sporting de Viña del Mar", en el sentido de agregar el siguiente numeral 2:
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto la entidad en lo sucesivo se denominará "Club Deportivo de Atletismo Masters Sporting de Viña del Mar".
