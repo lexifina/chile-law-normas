@@ -1,0 +1,3 @@
+1. Apruébase el aumento de capital de la Agencia en Chile de The First National Bank of Boston de $26.361.864.250 a $38.139.223.424 mediante la conversión a moneda corriente del nuevo aporte de capital de US$28.500.000, y sin perjuicio de las revalorizaciones contempladas en el artículo 10 de la Ley 18.046.
+2. El aumento de capital deberá quedar contabilizado en el plazo de un año contado desde la fecha del Contrato de Inversión Extranjera.
+Inscríbase esta Resolución en el Registro de Comercio de Santiago y publíquese en el Diario Oficial, todo ello dentro del plazo de 60 días contado desde su fecha.-
