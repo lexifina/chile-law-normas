@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio subscrito por el Gobierno de Chile, en 29 de de Febrero de 1920, con los Gobiernos de Argentina, Bolivia, Brasil, Paraguay, Perú y Uruguay, en la Conferencia Internacional Sudamericana de Policía, celebrada en la ciudad de Buenos Aires.
