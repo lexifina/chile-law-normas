@@ -1,4 +1,4 @@
-Artículo 52.- Las Administradoras serán sociedades anónimas cuyo objeto único y exclusivo será la administración de dos Fondos, que se denominarán Fondo de Pensiones Tipo 1 y Fondo de Pensiones Tipo 2, respectivamente y otorgar y administrar los beneficios y prestaciones establecidos en la Ley.
+Artículo 52.- Las Administradoras serán sociedades anónimas cuyo objeto único y exclusivo será la administración de los Fondos de Pensiones, señalados en el artículo 23 de la ley y otorgar y administrar los beneficios y prestaciones establecidos en la Ley.
 SUPRIMIDO
 Las Administradoras existen en virtud en virtud de una resolución de la Superintendencia de Administradoras de Fondos de Pensiones que las autoriza y aprueba sus estatutos y gozan de personalidad jurídica desde que se les otorgue el certificado a que se refiere el inciso segundo del artículo 131 de la Ley N° 18.046.
 Serán aplicables a estas sociedades las normas del D.L. N° 3.500, de 1980, y supletoriamente las disposiciones de la Ley N° 18.046 y del D.L. N° 3.538, de 1980, y sus modificaciones y reglamentos o la legislación que corresponda.
