@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de doscientos cincuentas mil pesos ($ 250,000) en la reconstruccion de un edificio destinado a la Escuela Normal de Preceptoras de Santiago.
