@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la ''Cooperativa de Servicios de Comités de Agua Potable Rural y Otros de la IX Región'', de sigla Cosapru, de la ciudad de Temuco, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva de 28 de mayo de 1998, protocolizada al final de los registros de don Carlos Ramdohr Janssen, Notario Público de la ciudad de Temuco, bajo el Nº 172, con fecha 4 de agosto de 1998.
