@@ -1,0 +1,1 @@
+1.- Apruébase el acuerdo de disolución y cancélese la personalidad jurídica de la entidad "Fundación Gildemeister", concedida por decreto supremo Nº1.045, de fecha 21 de febrero de 1947, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
