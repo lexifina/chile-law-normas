@@ -1,0 +1,1 @@
+Artículo séptimo.- Créanse en la Corte de Apelaciones de Santiago, cuatro cargos de relator, de la tercera categoría del Escalafón Primario, grado V, de la Escala de Sueldos Bases Mensuales del Poder Judicial.

@@ -1,0 +1,5 @@
+TRIBUNAL CONSTITUCIONAL
+Proyecto de ley que introduce modificaciones al Código Orgánico de Tribunales
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que este Tribunal ejerciera el control de su constitucionalidad y que por sentencia de 5 de marzo de 1990 declaró:
+1. Que las disposiciones contenidas en los N°s. 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 33 y 44 del artículo Primero; Artículos Tercero, Cuarto, Quinto, Sexto, Séptimo, Octavo, y Artículos 1° y 2° transitorios del proyecto de ley remitido, son constitucionales.
+2. Que no corresponde a este Tribunal pronunciarse sobre las disposiciones contenidas en los N°s. 16, 30, 31, 32, 34, 35,36, 37, 38, 39, 40, 41, 42, 43 y 45 del Artículo Primero; Artículos Segundo, Noveno, Décimo, Undécimo y Duodécimo del proyecto de ley remitido, por versar sobre materias que no son propias de ley orgánica constitucional, sino de ley común.- Rafael Larraín Cruz, Secretario.
