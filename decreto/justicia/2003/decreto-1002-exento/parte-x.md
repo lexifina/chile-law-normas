@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación de las Fuerzas Armadas en Retiro de la Zona Sur", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de julio, 23 de agosto de 2001 y 21 de octubre de 2002, otorgadas en las Notarías Públicas de Angol de don Jorge Elías Tadres Hales, la primera y la segunda, y de Temuco, de don Marcelo Emilio Gay Pasche, la tercera.
