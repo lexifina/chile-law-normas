@@ -1,0 +1,1 @@
+Créase en la Circunscripción de Natales, una Junta Inscriptora de carácter transitorio y Mixta, denominada Natales - Puerto Edén, a partir del 15 de Julio de 1988 y hasta el 31 de Diciembre de 1988, que tendrá idéntico territorio jurisdiccional a la ya existente y su Sede en la localidad de Puerto Edén.
