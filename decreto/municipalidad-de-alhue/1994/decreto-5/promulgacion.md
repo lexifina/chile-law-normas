@@ -1,0 +1,1 @@
+Infórmese, anótese y publíquese, el presente Decreto a Contraloría General de la República, Secretaría Municipal, Dirección de Adm. y Fzas. Hecho, archívese.- René Vargas Yáñez, Alcalde de Alhué.- Juan Carlos Simpson Carvajal, Secretario Municipal.
