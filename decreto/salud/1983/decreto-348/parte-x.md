@@ -1,0 +1,2 @@
+Agréguese al artículo 39, del decreto supremo Nº 281, de 1980, del Ministerio de Salud que aprobó el Reglamento Orgánico de los Servicios de Salud, el siguiente inciso:
+"Con todo, en aquellos Servicios de Salud, cuya sede no corresponda a la capital de la respectiva región, podrá existir una Oficina de Registro y Control de Profesiones Médicas y Paramédicas, también adscrita a la Subdirección Médica, que ejercerá, dentro de su ámbito territorial, las funciones que competan a dicho Servicio en la materia.".
