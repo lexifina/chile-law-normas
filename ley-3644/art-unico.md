@@ -1,0 +1,2 @@
+Artículo único.- Autorízase al Presidente de la República para adquirir hasta por la suma de veintinueve mil doscientos veintitres pesos, noventa centavos ($ 29,223.90) la propiedad que posee en la Plaza de Armas de la ciudad de Parral la señora Adela Urrutia v. de Urrutia, a fin de instalar las oficinas de la Gobernación de ese departamento i otras reparticiones fiscales que carecen de local.
+Dicha suma deberá deducirse de la mayor entrada que está produciendo la lei sobre papel sellado, timbres i estampillas.
