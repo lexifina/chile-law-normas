@@ -1,0 +1,2 @@
+Artículo único.- Compleméntase el título II del DS N° 92, (V. y U.), de 1984, en el sentido de agregar a su artículo 48 el siguiente inciso:
+"Los créditos a que alude el inciso primero, destinados al financiamiento de viviendas emplazadas en la Comuna de Isla de Pascua, de la provincia del mismo nombre, de la V Región, podrán garantiza con hipoteca o con otras cauciones cuya suficiencia corresponda calificar al SERVIU respectivo.".
