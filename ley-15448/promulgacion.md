@@ -1,0 +1,3 @@
+Y, por cuanto el Congreso Nacional ha aprobado las observaciones formuladas por el Presidente de la República al proyecto que precede, con excepción de la formulada al N.o 8) del artículo 1.o, la cual ha rechazado e insistido en el texto primitivo, en conformidad con el artículo 54 de la Constitución Política del Estado, publíquese y llévese a efecto como ley de la República.
+Santiago, a veinte de Diciembre de mil novecientos sesenta y tres.- JORGE ALESSANDRI RODRIGUEZ.- Carlos Vial Infante, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Carlos Gardeweg C., General de Brigada, Subsecretario de Guerra.
