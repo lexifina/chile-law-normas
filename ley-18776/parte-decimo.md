@@ -1,12 +1,11 @@
 Artículo décimo.- Fíjanse los siguientes territorios jurisdiccionales a los juzgados de letras de menores, regidos por la ley N° 16.618.
 A.- JUZGADOS DE LA PRIMERA REGION DE TARAPACA
 1.- El Juzgado de Letras de Menores de Arica, las provincias de Arica y Parinacota.
-2.- El Juzgado de Letras de Menores de Iquique, la comuna de Iquique.
+2.- El Juzgado de Letras de Menores de Iquique, las comunas de Iquique y Alto Hospicio
 B.- JUZGADOS DE LA SEGUNDA REGION DE ANTOFAGASTA
 1.- El Primer y Segundo Juzgado de Letras de Menores de Antofagasta, las comunas de Antofagasta, Mejillones y Sierra Gorda.
 2.- El Juzgado de Letras de Menores de Calama- El Loa, la provincia de El Loa.
-C.- JUZGADO DE LA TERCERA REGION DE ATACAMA
-El Juzgado de Letras de Menores de Copiapó, la provincia de Copiapó.
+C.- JUZGADO DE LA TERCERA REGION DE ATACAMA El Juzgado de Letras de Menores de Copiapó, la provincia de Copiapó.
 D.- JUZGADO DE LA CUARTA REGION DE COQUIMBO
 El Juzgado de Letras de Menores de La Serena, las comunas de La Serena, La Higuera y Coquimbo.
 E.- JUZGADOS DE LA QUINTA REGION DE VALPARAISO
@@ -23,14 +22,14 @@ El Primer y Segundo Juzgado de Letras de Menores d Pudahuel, mantendrán su juri
 4.- El Juzgado de Letras de Menores de Puente Alto, las comunas de la provincia Cordillera.
 G.- JUZGADOS DE LA SEXTA REGION DEL LIBERTADOR BERNARDO O'HIGGINS
 El Primer y Segundo Juzgados de Letras de Menores de Rancagua, las comunas de Rancagua, Graneros, Mostazal, Codegua, Machalí, Coltauco, Doñihue, Coínco y Olivar.
-H.- JUZGADOS DE LA SEPTIMA REGION DEL MAULE 1.- El Juzgado de Letras de Menores de Curicó, las comunas de Curicó, Teno, Romeral y Rauco.
+H.- JUZGADOS DE LA SEPTIMA REGION DEL MAULE
+1.- El Juzgado de Letras de Menores de Curicó, las comunas de Curicó, Teno, Romeral y Rauco.
 2.- El Primer y Segundo Juzgados de Letras de Menores de Talca, las comunas de Talca, Pelarco, Río Art. 32 Claro, San Clemente, Maule y Pencahue.
 3.- El Juzgado de Letras de Menores de Linares, las comunas de Linares, Yerbas Buenas, Colbún y Longaví.
-I.- JUZGADOS DE LA OCTAVA REGION DEL BIO-BIO
-1.- El Juzgado de Letras de Menores de Chillán, las comunas de Chillán, Pinto y Coihueco.
+I.- JUZGADOS DE LA OCTAVA REGION DEL BIO-BIO 1.- El Juzgado de Letras de Menores de Chillán, las comunas de Chillán, Pinto y Coihueco.
 2.- El Juzgado de Letras de Menores de Los Angeles, las comunas de Los Angeles, Quilleco y Antuco.
 3.- El Primer y Segundo Juzgado de Letras de Menores de Concepción, las comunas de Concepción, Penco y Hualqui.
-4.- El Juzgado de Letras de Menores de Talcahuano, que tendrá carácter de juzgado de asiento de Corte para todos los efectos legales, la comuna de Talcahuano.
+4.- El Juzgado de Letras de Menores de Talcahuano, que tendrá carácter de juzgado de asiento de Corte para todos los efectos legales, las comunas de Talcahuano y Hualpén
 J.- JUZGADOS DE LA NOVENA REGION DE LA ARAUCANIA.
 El Primer y Segundo Juzgados de Letras de Menores de Art. 32 Temuco, las comunas de Temuco, Vilcún, Melipeuco, Cunco y Freire.
 K.- JUZGADOS DE LA DECIMA REGION DE LOS LAGOS
