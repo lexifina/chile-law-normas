@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a don Carlos Raúl Paul Ortiz, Rut. 1.187.620-K, domiciliado en la comuna de Vitacura, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
