@@ -1,0 +1,2 @@
+1 Autorízase al Ministro de Salud para que, en representación de la República de Chile, suscriba con la Agencia Internacional para el Desarrollo (AID), un Convenio de Donación hasta por un monto de US$ 10.000.000 (diez millones de dólares de los Estados Unidos de América), cuyo objeto es otorgar apoyo a una serie de programas en relación a la Atención Primaria de Salud.
+2 Desígnase al Banco Central de Chile como Agente Fiscal para los efectos de abrir y mantener las cuentas en moneda extranjera, necesarias para llevar a cabo dichos programas.
