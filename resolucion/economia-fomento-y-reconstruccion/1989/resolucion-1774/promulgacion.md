@@ -1,0 +1,1 @@
+Valparaíso, 14 de Noviembre de 1989.- Roberto Cabezas Bello, subsecretario de Pesca.
