@@ -1,0 +1,1 @@
+Autorízase el funcionamiento del Terminal de Buses No Urbano, de propiedad de la Empresa de Transportes de Pasajeros Buses Ahumada Ltda., ubicado en calle Yerbas Buenas Nº 650 en la comuna de Los Andes.
