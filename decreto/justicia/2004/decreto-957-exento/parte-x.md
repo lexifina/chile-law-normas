@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Betania: Corporación de Sacerdotes Casados que han Renunciado al Estado Clerical", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de diciembre de 2001, 6 de septiembre de 2003 y 3 de febrero de 2004, otorgadas en la Notaría Pública de Santiago, de don Hernán Rodrigo Guzmán Iturra.
