@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº1.049, de 7 de noviembre de 2001, en el sentido de dejar establecido que don Oscar Andrés Torres Zagal (RUN Nº7.980.762-1), Síndico Privado de Quiebras, ejercerá sus funciones únicamente en las Regiones Cuarta, Quinta, Sexta, Séptima y Metropolitana.
