@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Campaña Compartiendo la Mesa", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas, de fechas 24 de Enero y 27 de Mayo de 1991, otorgadas ante los Notarios Públicos de Santiago, don Jorge Zañartu Squella, Suplente de don Patricio Zaldívar Mackenna, y ante este último, respectivamente.
