@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley Nº 2.584, de 18 de Abril de 1979, en el sentido de que el nombre del beneficiario es Jorge Arnulfo Perales Rodríguez y no José Arnulfo Perales Rodríguez como se señala en el citado decreto ley.
