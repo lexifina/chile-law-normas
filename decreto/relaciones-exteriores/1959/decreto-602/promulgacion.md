@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Relaciones Exteriores en Santiago de Chile a los siete días del mes de Diciembre del año de un mil novecientos cincuenta y nueve.- J. ALESSANDRI R.- Germán Vergara Donoso.
