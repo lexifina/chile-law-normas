@@ -1,5 +1,0 @@
-Por resolución No. 890, de 07 de Agosto de 1987 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don José Friolin Aguilar Ascencio, Cédula de Identidad No. 4.684.713-K, domiciliado en el sector rural de Yaldad, Comuna de Quellón, Chiloé, para instalar y operar un establecimiento de algas del género Gracilaria, en un sector de Estero de Yaldad, Comuna de Quellón, Provincia de Chiloé, Xa. Región, en un área de 10.000 m2. de playa, cuyas coordenadas geográficas son las siguientes de acuerdo con el plano que acompaña a la solicitud signado por el SERNAP con el No. Ordinal 567:
-Vértice A. Lat. 43° 06' 25,00" S. Long. 73° 42' 46,00" W.;
-Vértice B. Lat. 43° 06' 23,00" S. Long. 73° 42' 50,00" W.;
-Vértice C. Lat. 43° 06' 20,00" S. Long. 73° 42' 46,00" W.;
-Vértice D. Lat. 43° 06' 23,00"S. Long. 73° 42' 43,00"W. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
