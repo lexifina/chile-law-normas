@@ -1,0 +1,1 @@
+Artículo 11º: El gasto que demande el desarrollo del Programa de Informática Educativa, se imputará de conformidad a los fondos que se consulten en la Ley de Presupuestos para el Sector Público del año respectivo para dicho Programa.
