@@ -1,0 +1,3 @@
+Artículo único.- Reemplázase el inciso 1º del artículo 4º del decreto supremo Nº 40, del Ministerio de Hacienda, de 2 de Enero de 1967, por el siguiente:
+Artículo 4º- La Superintendencia de Bancos e Instituciones Financieras fijará el valor de la unidad de fomento reajustándolo mensualmente en la variación que haya experimentado el Indice de Precios al Consumidor durante el mes calendario anterior al de su fijación.
+Para estos efectos, la Superintendencia publicará en el Diario Oficial la escala con el valor diario que tendrá la referida unidad entre el día diez del mes en que se fije y el día nueve del mes siguiente.
