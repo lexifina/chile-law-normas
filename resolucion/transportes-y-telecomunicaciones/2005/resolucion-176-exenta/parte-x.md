@@ -12,7 +12,7 @@ conectores y otros : 6,53 dB.
 Estudio, Planta
 Transmisora
 y Sistema
-Radiante : Calle La Primavera Nº 01387, La
+Radiante : Calle La Primavera Nº 03187, La
 Pintana, Región Metropolitana.
 - Coordenadas
 geográficas : 33°35'42" Latitud Sur
