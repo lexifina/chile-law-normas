@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al capitan don Ernesto Medina i a los tenientes don Luis A. Bravo i don Julio Franzani, permiso para que puedan prestar sus servicios a las órdenes del Gobierno de la República del Ecuador, conservando sus puestos en el Ejército de Chile.
