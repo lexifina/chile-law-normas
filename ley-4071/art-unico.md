@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijos del ex-Gobernador de Los Andes, don Manuel Mardones, por el término de diez años, una pensión anual de cinco mil pesos ($ 5,000), que gozarán de acuerdo con las leyes de montepío militar.
