@@ -1,0 +1,1 @@
+Artículo 10º.- Los servicios de agua potable, que actualmente se encuentran sometidos a cloración, así como los nuevos que se instalen, solicitarán al Servicio Nacional de Salud se les autorice para reemplazar la cloración por la yodación o iniciar la desinfección por medio de la yodación, según corresponda.
