@@ -1,0 +1,1 @@
+Anótese, comuníquese a todas las Unidades Municipales, Unión Comunal de Juntas de Vecinos y demás organizaciones comunitarias, publíquese por una sola vez en el Diario Oficial y archívese.- Manuel Cereceda Vidal, Alcalde de Quinta Normal.- Manuel Domingo Correa Opazo, Secretario Municipal.
