@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a la viuda e hijas solteras de don José María Barceló, el goce de una pension vitalicia de cinco mil pesos anuales ($ 5,000), de que disfrutarán con arreglo a la lei de montepío militar.
