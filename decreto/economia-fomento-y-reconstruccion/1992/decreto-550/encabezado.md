@@ -1,0 +1,5 @@
+REGLAMENTO SOBRE LIMITACIONES A LAS AREAS DE CONCESIONES O AUTORIZACIONES DE ACUICULTURA
+Num 550.- Santiago, 21 de Octubre de 1992.- Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política del Estado; La Ley General de Pesca y Acuicultura N° 18.892 y sus modificaciones contenidas en las leyes N° 19.079 y N° 19.080, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. N° 5, de 1983; el D.S. N° 175, de 1980, del Ministerio de Economía, Fomento y Reconstrucción y la Ley N° 10.336;
+Considerando:
+Que ante la necesidad de procurar un adecuado aprovechamiento de las porciones de agua y fondo, que se otorgan a través de las concesiones y autorizaciones de acuicultura, resulta indispensable limitar las áreas que se conceden por dichas concesiones y autorizaciones, considerando las dimensiones y naturaleza de los elementos que se utilicen en la actividad acuícola, como los cultivos específicos de los recursos hidrobiológicos y las aguas utilizadas, según lo dispone el artículo 88 de la Ley General de Pesca y Acuicultura.
+Decreto:
