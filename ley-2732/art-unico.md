@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por don Víctor N. Castro, durante la guerra contra el Perú i Bolivia, concédesele, por gracia, una pension mensual de ciento cincuenta pesos ($ 150).
