@@ -1,0 +1,2 @@
+Rectifícase la parte resolutiva del decreto (exento) Nº1.279, de 26 de noviembre de 2001, numerando IX, del Ministerio de Bienes Nacionales, en el sentido que las sumas provenientes de la concesión, se ingresarán transitoriamente al presupuesto de la Secretaría Regional Ministerial de Bienes Nacionales de la XI Región en la Cuenta Corriente del Banco del Estado de Chile, Oficina Coyhaique.
+La presente resolución debe entenderse parte integrante del decreto que parcialmente se rectifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
