@@ -1,0 +1,3 @@
+TRANSFIERE A LA MUNICIPALIDAD DE CASTRO, EL DOMINIO DEL INMUEBLE FISCAL QUE INDICA Y CUYOS DESLINDES SEÑALA, UBICADO EN ESA CIUDAD
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
