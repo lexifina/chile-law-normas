@@ -1,0 +1,2 @@
+Artículo primero.- Apruébase la modificación del Plan Regulador Comunal de Quilpué, contenido en el DS.
+Nº 270 (V. y U.), de 30 de Abril de 1971, y de su correspondiente Ordenanza Local, en el sentido de cambiar el destino de uso del suelo del sector comprendido entre las calles Vergara, Camino Troncal (1-2), Julio Velasco y Balmaceda, de la Zona Habitacional B-2 a Zona Mixta, de conformidad al Plano Seccional "Zona Mixta 7", confeccionado en escala 1:5.000, y su correspondiente Ordenanza Local.
