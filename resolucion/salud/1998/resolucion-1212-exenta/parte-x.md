@@ -34,4 +34,9 @@ k) Fitoesteroles, fitoestanoles y enfermedades cardiovasculares
 Marco del mensaje
 Entre los muchos factores que afectan la enfermedad cardiovascular, las dietas bajas en grasas saturadas, bajas en colesteroles y en ácidos grasos trans, y que contengan fitoesteroles y fitoestanoles, pueden contribuir a reducir el riesgo de estas enfermedades.
 Condición requerida
-Que el alimento cumpla con las condiciones de los descriptores bajo en grasa total y bajo en colesterol, no contenga más de 4% de ácidos grasos trans respecto del total de las grasas y contenga al menos 1,6 gramos de estanoles esterificados (2,7 gramos de ésteres de estanol vegetal 2º.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
+Que el o los alimentos, a los que se agreguen ésteres de fitoesterol y de fitoestanol o mezclas de ellos en concentraciones tales que al ingerir dos porciones de estos alimentos por día, aseguren la ingesta de: 1,3 gramos o más por día de ésteres de fitoesteroles o de: 3,4 gramos o más por día de ésteres de fitoestanoles.
+Los ésteres deberán ser incorporados como tales disueltos en el vehículo adecuado o micro encapsulados de modo tal que permitan la protección de ellos, su distribución homogénea en el alimento y biodisponibilidad óptima en el organismo.
+Si al alimento se le reduce el contenido natural de grasas, que éste cumpla con las condiciones de bajo en grasa total y bajo en colesterol.
+Si el alimento es el resultado de un proceso en el cual se adicione o restituya las grasas para cumplir con una cantidad mínima, que el alimento cumpla con las condiciones de los descriptores bajo en grasa total, bajo en grasa saturada y bajo en colesterol y que no contenga más de 4% de ácidos grasos trans respecto de las grasas totales.
+Se eximen de lo anterior, aquellos alimentos con alto contenido graso de origen vegetal que se usen como aderezos de ensaladas o margarinas que no contengan más de un 4% de ácidos grasos trans.
+2º.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
