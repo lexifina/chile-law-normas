@@ -1,0 +1,1 @@
+Artículo 3.o La Caja durará mientras exista la Sociedad. En caso de que la Sociedad se fusione con otra o transfiera su Activo y Pasivo, la Caja subsistirá para que los imponentes continúen gozando de sus beneficios, introduciéndose en los estatutos las modificaciones necesarias a este fin.
