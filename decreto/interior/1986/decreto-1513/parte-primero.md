@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Club Deportivo "Sol Dorado", Unidad Vecinal No. 12, Comuna de Cerro Navia (ex - Unidad Vecinal No. 32, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1.258, de 20 de Noviembre de 1984, Diario Oficial 32.146 de 1985, Expediente 5549, Región Metropolitana.
