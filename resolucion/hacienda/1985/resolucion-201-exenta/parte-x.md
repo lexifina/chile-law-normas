@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a la Sociedad "Bartolomé Marre Grande y Cía. Ltda.", domiciliada en Prat No. 431, Antofagasta, II Región.
