@@ -1,0 +1,3 @@
+Artículo Décimo Segundo: Las asambleas generales extraordinarias se celebrarán cada vez que el presidente lo decida, que lo acuerde el Directorio o lo soliciten a éste por escrito a lo menos un tercio de los socios activos, indicando el objeto de la reunión.
+Si el Directorio no convocare a asamblea general extraordinaria dentro del plazo de 15 días desde que le fuera presentada dicha solicitud, los socios activos firmantes podrán reunirse y constituirse en un comité de socios, el que podrá citar a dicha asamblea cumpliendo con los requisitos prescritos por estos estatutos para ellos.
+En las asambleas generales extraordinarias únicamente podrán tratarse las materias indicadas; cualquier acuerdo que se adopte sobre otras materias será nulo y de ningún valor.
