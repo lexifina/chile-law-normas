@@ -1,0 +1,1 @@
+Rectifícase el decreto exento de Hacienda Nº 336, de 1997, en el sentido de precisar que la muestra cultural a que se refiere dicho decreto, se llevará a efecto entre los días 14 y 19 de abril de 1998, ambas fechas inclusive, y no en las fechas indicadas en el citado decreto.
