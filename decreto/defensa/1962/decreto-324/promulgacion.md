@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese en el "Diario Oficial" y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea. - J. ALESSANDRI R. - Julio Pereira Larraín. - Luis Escobar Cerda.
