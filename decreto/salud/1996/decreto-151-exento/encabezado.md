@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA QUE INDICA
+Núm. 151 exento.- Santiago, 28 de febrero de 1996.- Vistos: Lo solicitado en el oficio N° 11.710-400, de 4 de enero de 1996 del Instituto Nacional de Normalización; lo informado por el Jefe de la División Programas de Salud del Ministerio de Salud a través de su memorandum N° 4B/204, de 9 de febrero de 1996; lo establecido en el artículo 1° N° 30 del decreto N° 654, de 1994, del Ministerio del Interior; en la resolución N° 55, de 1992, de la Contraloría General de la República; las facultades que me confieren los artículos 4° y 6° del Decreto Ley N° 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política de la República,
+D e c r e t o:
