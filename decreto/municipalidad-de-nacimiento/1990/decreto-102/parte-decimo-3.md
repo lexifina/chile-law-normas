@@ -1,0 +1,3 @@
+Artículo décimo 3°: La Municipalidad ya sea directamente o por terceros que ella designe, retirará la basura domiciliaria doméstica, entendiéndose por tal la que resulte de la permanencia de las personas en lugares habitados, como los residuos de la vida casera y el producto del aseo diario de los locales.
+En igual forma se retirarán los residuos provenientes de los establecimientos comerciales o industriales que no excedan de 200 litros, salvo que se trate de los materiales señalados en el Art. 15° letra e) y en Art. 16° de esta ordenanza.
+La extracción de basura se efectuará conforme al programa y horario que indicare el Sr. Director del Departamento de Administración.
