@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese, publíquese y archívese.- Rabindranath Quinteros Lara, Intendente Regional, Presidente de la Comisión.- Miguel Urrutia Tobar, Contralor Regional, Xª. Región.- Rodrigo Biel Melgarejo, Ministro I. Corte de Apelaciones de Puerto Montt.
