@@ -1,0 +1,1 @@
+Artículo primero.- Apruébase Balance General realizado por la Empresa de Obras Sanitarias de la V Región, al 15 de Junio de 1989, practicado en conformidad con el artículo 5° inciso 2° de la Ley No. 18.777.
