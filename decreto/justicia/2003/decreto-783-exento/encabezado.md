@@ -1,0 +1,4 @@
+APRUEBA EL TEXTO DEL ACTA DE ASAMBLEA GENERAL EXTRAORDINARIA QUE APRUEBA REFORMA Y NUEVOS ESTATUTOS, ADECUANDOLOS A LA LEY Nº 19.712, A QUE PODRAN CEÑIRSE LAS ASOCIACIONES DEPORTIVAS QUE CUENTEN CON PERSONALIDAD JURIDICA
+Santiago, 2 de septiembre de 2003.- Hoy se decretó lo que sigue:
+Núm. 783 exento.- Vistos: estos antecedentes y lo dispuesto en el decreto ley Nº 3.346, de 1980, Ley Orgánica del Ministerio de Justicia, en la ley Nº 19.712, Ley del Deporte y en su Reglamento, contenido en el decreto supremo Nº 59, de 2001, del Ministerio Secretaría General de Gobierno, en el decreto supremo de Justicia Nº 110, de 1979, Reglamento sobre Concesión de Personalidad Jurídica; y en la resolución Nº 520, de 1996, modificada por resolución Nº 661, publicada en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República, lo informado por el Consejo de Defensa del Estado y por el Instituto Nacional de Deportes de Chile,
+D e c r e t o:
