@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Raquel Reyes Moya y María Angélica e Isabel Margarita Coloma Reyes, una pensión equivalente a dos ingresos mínimos mensuales de la Región Metropolitana de Santiago, a cada una.
+El gasto que demande el presente Decreto Supremo, se imputar al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarlas del Presupuesto vigente del Tesoro Público.
