@@ -1,0 +1,4 @@
+DESIGNA SEGUNDO SUBROGANTE EN EL CARGO QUE SEÑALA
+Núm. 62.- Santiago, 31 de Enero de 1989.- Vistos: las necesidades del Servicio; lo dispuesto en el artículo 7°, letra k), de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Artículo primero del DFL No. 7, de 1980, del Ministerio de Hacienda: lo establecido en la resolución No. 600, de 1977, de la Contraloría General de la República, según texto refundido y actualizado por la resolución No. 1.050, de 1980, y Considerando:
+Que con motivo de la destinación del señor Paulino Vargas Serey a la VII Dirección Regional Talca, es necesario modificar la resolución No. 2, de 09 de Enero de 1981, en la parte que se refiere a la designación del segundo subrogante del Director Regional de la VI Dirección Regional Rancagua.
+R e s u e l v o :
