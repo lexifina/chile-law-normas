@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la cantidad de cincuenta mil pesos ($ 50,000) para atender a los trabajos preparatorios del arrendamiento en pública subasta de terrenos magallánicos.
