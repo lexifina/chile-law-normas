@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para invertir hasta la suma de seis mil quinientos pesos ($ 6,500) en atender durante el presente año al pago de los sueldos que devengue el personal que tiene a su cargo la formación de la Estadística del Trabajo.
