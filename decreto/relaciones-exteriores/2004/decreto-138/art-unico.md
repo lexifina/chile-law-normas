@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo de Cooperación Minera entre los Gobiernos de la República de Chile y de la República del Ecuador, suscrito el 26 de agosto de 1999, protocolizado ante Aladi como Acuerdo de Alcance Parcial Nº 16; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
