@@ -1,0 +1,1 @@
+Artículo único: Autorízase al Instituto Profesional Santo Tomás a impartir carreras profesionales en las áreas de Ciencias Sociales, Administración y Comercio, Arte y Arquitectura, sin perjuicio de las anteriormente autorizadas.
