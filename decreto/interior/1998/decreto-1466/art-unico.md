@@ -1,0 +1,3 @@
+Artículo único: Concédese, por gracia, a cada una de las siguientes personas: José Isrrael Pereira Lagos, R.U.T.
+5.682.636-K, Hernán Vivanco Bustos, R.U.T. 4.958.361-3, una pensión equivalente a 1,25 ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º, del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al Item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
