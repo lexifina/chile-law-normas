@@ -1,0 +1,1 @@
+Prorrógase hasta el 12 de Junio de 1987, el plazo para la iniciación del servicio señalado en el Artículo 10° del Decreto Supremo No. 63 de fecha 16 de Mayo de 1985 del Ministerio de Transportes y Telecomunicaciones, que otorgó a la Sociedad de Comunicaciones Aconcagua Limitada concesión de radiodifusión sonora en Onda Media para la ciudad de San Felipe.
