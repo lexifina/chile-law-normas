@@ -1,0 +1,1 @@
+Artículo primero: Convócase a la ciudadanía a plebiscito para el día 30 de Julio de 1989, a fin de que manifieste su voluntad de aprobar o rechazar las reformas introducidas a la Constitución Política por la Junta de Gobierno en el ejercicio del Poder Constituyente, de acuerdo con el texto de reforma que se indica en el artículo segundo.
