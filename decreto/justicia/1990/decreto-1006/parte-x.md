@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Esperanza", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de agosto de 1989 y 02 de julio de 1990, otorgadas ante el Notario Público de Valparaíso, don Eduardo Bravo Ubilla.
