@@ -1,0 +1,2 @@
+Artículo transitorio.- Para el proceso calificatorio correspondiente al desempeño funcionario del año 1981, los plazos a que se refiere el presente decreto se contarán desde el 1º de Mayo de 1982.
+Asimismo, respecto de este período calificatorio, deberán considerarse las actuaciones de mérito o demérito de los funcionarios, aunque no hayan sido registradas en sus informes de calificación, en el plazo establecido en el artículo 48º, inciso tercero, del reglamento, modificado por este decreto.
