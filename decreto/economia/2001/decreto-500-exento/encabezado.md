@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 202 DE 2001, QUE ESTABLECIO LIMITES MAXIMOS DE CAPTURA POR ARMADOR EN UNIDAD DE PESQUERIA JUREL LETRA A) DEL ARTICULO 2º DE LA LEY 19.713
+Núm. 500 exento.- Santiago, 8 de agosto de 2001.- Visto: Lo informado por la División de Desarrollo Pesquero de la Subsecretaría mediante memorándum Nº 709 de fecha 01 de agosto de 2001; lo dispuesto en el D.F.L.
+Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S.Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº19.713; los decretos supremos Nº 202 y Nº 286, ambos de 2001; los decretos exentos Nº 428 de 2000, Nº 106, Nº 281 y Nº 490, todos de 2001, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520 de 1996 de la Contraloría General de la República,
+Considerando:
+1. Que mediante decreto supremo Nº 202 de 2001, se fijaron los límites máximos de captura para la unidad de pesquería de Jurel (Trachurus murphyi) correspondiente al área marítima de la III y IV Regiones, individualizada en el artículo 2º letra a) de la ley Nº19.713.
+2. Que mediante decreto exento Nº 490 de 2001, se modificó la cuota global anual de captura de la unidad de pesquería antes señalada, por lo que corresponde modificar el decreto que estableció los límites máximos de captura, de conformidad con lo dispuesto en el artículo 3 inciso 3º de la ley Nº 19.713,
+D e c r e t o:
