@@ -1,0 +1,8 @@
+MODIFICA RESOLUCION Nº 5.752 EXENTA, DE 2004, DISPONIENDO ASIGNACION DE RECURSOS POR TRAMOS DENTRO DE LA REGION QUE SE DESTINARAN AL FINANCIMIENTO DEL SUBSIDIO DIRECTO; APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL TITULO I, SUBSIDIO GENERAL, EN LA ALTERNATIVA DE POSTULACION COLECTIVA CON PROYECTOS CORRESPONDIENTES AL LLAMADO A POSTULACION NACIONAL EXTRAORDINARIA 2005 DEL SISTEMA DE SUBSIDIO HABITACIONAL, Y DEJA SIN EFECTO SOLICITUDES DE POSTULACION AL LLAMADO REFERIDO
+Santiago, 15 de marzo de 2005.- Hoy se resolvió lo que sigue:
+Núm. 793 exenta.- Visto: El D.S. Nº 40 (V. y U.), de 2004, que regula el Sistema de Subsidio Habitacional, en especial lo previsto en sus artículos 16, 17, 18 y 19 y en el Título I del Capítulo II de dicho reglamento; la resolución exenta Nº 5.752, de este Ministerio, de fecha 28 de diciembre de 2004, publicada en el Diario Oficial del 30 de diciembre de 2004, y
+Considerando:
+a) Que por el número 1º de la resolución exenta Nº 5.752, de este Ministerio, de 2004, se llamó a postulación nacional extraordinaria 2005 del Sistema de Subsidio Habitacional, en su Título I modalidad de postulación colectiva con proyectos;
+b) Que se hace necesario modificar la forma de determinar la distribución de recursos por tramo de precio de vivienda dispuesta para dicho llamado, con el objeto de lograr una mejor utilización de los recursos dispuestos para ese llamado;
+c) Que el DS Nº 40 (V. y U.), de 2004, establece algunas inhabilidades para postular al Sistema de Subsidio Habitacional, así como las causales por las cuales este Ministerio podrá dejar sin efecto las solicitudes para postular a dicho beneficio, dicto la siguiente,
+Resolución:
