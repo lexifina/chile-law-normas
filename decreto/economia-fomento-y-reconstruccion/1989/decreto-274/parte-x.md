@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde el 23 de Agosto de 1989, la renuncia voluntaria presentada por D. Luis Alejandro Flores Cornejo (RUT No. 5.678.538-8), Ingeniero Comercial, al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XIa. Región, Aysén, grado 5° eus., del Escalafón Directivos de Secretarios Regionales Ministeriales de Economía, dispuesto por Decreto No. 241 de 1987.
+Déjase constancia que el Sr. Flores C., no se encuentra sometido a sumario administrativo ni a investigación sumaria en trámite.
