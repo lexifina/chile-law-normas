@@ -1,0 +1,1 @@
+Artículo 23º.- Será obligación de los vecinos mantener debidamente aseados los contenedores a que se refiere el artículo anterior, así como sus alrededores, debiendo, además, velar por mantenerlos siempre operativos, libres de malos olores y con buena presentación.
