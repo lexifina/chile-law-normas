@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA PARA DETERMINAR TARIFAS DE RETIRO DE BASURA DOMICILIARIA, COBRO Y EXENCIONES
+Núm. 984.- La Reina, 28 de Noviembre de 1995.- Vistos: Que la Municipalidad de La Reina debe contar con una Ordenanza Municipal para determinar tarifas de aseo, cobro y exenciones parciales o totales, el Acuerdo N° 281, de fecha 27 de Noviembre de 1995, del Concejo Municipal de La Reina; la Resolución N° 55 de 1992, de la Contraloría General de la República; y en uso de las atribuciones que me confieren los artículos 17 y 56, de la Ley N° 18.695, Ley Orgánica Constitucional de Municipalidades.
+D e c r e t o:
