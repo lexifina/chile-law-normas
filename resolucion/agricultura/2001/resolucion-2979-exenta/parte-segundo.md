@@ -1,0 +1,1 @@
+Artículo segundo.- Los inspectores del Servicio Agrícola y Ganadero, habilitados en el puerto de ingreso, realizarán las labores de inspección necesarias, destinadas a verificar el cumplimiento de las normas establecidas en la presente resolución.
