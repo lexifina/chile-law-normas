@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Educoop Limitada a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada el día 11 de Mayo de 1992, ante don Mario Patricio Aburto Contardo, Notario Público de Concepción, e incorporado en el respectivo Repertorio bajo el No. 1587.
