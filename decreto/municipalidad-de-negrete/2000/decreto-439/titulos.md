@@ -1,0 +1,1 @@
+1. Díctase y apruébase la siguiente ''Ordenanza para el Funcionamiento de los Establecimientos de Entretenciones Electrónicas, Taca-Tacas, Salas de Billar, Salas de Pool, y Otros Similares'', los que pasarán a regirse en su funcionamiento y otorgamiento de permiso por el siguiente articulado.
