@@ -1,0 +1,1 @@
+Artículo 9º.- Prohíbase la extracción de árboles en la vía pública, sólo extraordinariamente a requerimiento por escrito y fundado de algún vecino y con informe favorable de Aseo y Ornato se autorizará su corte. La extracción será de cargo del solicitante, salvo que la I. Municipalidad determine otro procedimiento.
