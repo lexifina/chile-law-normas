@@ -1,0 +1,2 @@
+Artículo II
+El nitrato de sodio y el yodo producidos en Chile no estarán sujetos, al ser importados en el Canadá, a ninguna especie de control cuantitativo de las importaciones menos favorables que el que se aplique a los productos similares, naturales o sintéticos, originarios de cualquier otro País extranjero, ni tampoco tales productos estarán sujetos, al ser importados en el Canadá, a derechos, tasas o cargas distintos o más elevados que los que se apliquen a los productos similares, naturales o sintéticos, originarios de cualquier otro País extranjero.
