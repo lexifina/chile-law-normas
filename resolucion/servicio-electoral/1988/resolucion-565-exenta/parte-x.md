@@ -1,0 +1,1 @@
+Créase en la Circunscripción de Maullín, una Junta Inscriptora de carácter transitorio y Mixta, denominada Maullín Quenuir, a partir del 23 de Mayo de 1988 y hasta el día 31 de Diciembre de 1988, que tendrá idéntico territorio jurisdiccional a la Junta ya existente y con Sede en la localidad de Quenuir.
