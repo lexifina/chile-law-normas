@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase a la Dirección de control, a todas las reparticiones municipales, Intendencia Región Metropolitana, Ministerio del Interior, Secretaría Municipal para que se ordenen las publicaciones legales, y pase a la Dirección de Administración y Finanzas para conocimiento y fines consiguientes.- Ernesto Moreno Beauchemin, Alcalde.- Marcela González Aguilar, Secretaria Municipal Suplente.
+Lo que transcribo a Ud. conforme a su original.- Marcela González Aguilar, Secretaria Municipal Suplente.
