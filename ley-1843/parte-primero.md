@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se declaran de utilidad pública los terrenos de propiedad particular o municipal que sean necesarios para la construccion del ferrocarril de Arica a la frontero boliviana, sus estaciones, oficinas i demas dependencias de una línea férrea durante el tiempo de la construccion de dicho ferrocarril.
