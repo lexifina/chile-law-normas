@@ -1,0 +1,2 @@
+1°.- Nómbrase, a contar del 19 de Julio de 1990, en el cargo de Subsecretario de Planificación y Cooperación, a don Alvaro García Hurtado, (RUT. 6.371.310-4), quien por razones impostergables de servicio, deberá asumir de inmediato sus funciones.
+2°.- Impútese el gasto que demande el presente decreto supremo a la Partida 010401 Subtítulo 2101001 "Personal de Planta", del Presupuesto vigente del Ministerio de Planificación y Cooperación.
