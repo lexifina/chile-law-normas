@@ -1,0 +1,2 @@
+1.- Fíjase en US$ 0,38 por nave/metro de eslora/hora, la tarifa T-300 Muellaje, correspondiente al Servicio de Estadía en Sitio, para el Sitio N° 2 del Puerto de San Antonio.
+2.- La tarifa que se fija por la presente resolución comenzará a regir a contar del día siguiente de su publicación en el Diario Oficial y tendrá vigencia por todo el tiempo que se mantengan las condiciones señaladas en los vistos anteriores.
