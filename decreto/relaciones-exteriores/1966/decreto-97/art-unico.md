@@ -1,0 +1,2 @@
+Artículo único. Apruébanse el Convenio Internacional de Telecomunicaciones y el Reglamento de Radiocomunicaciones, suscritos en Ginebra el 21 de diciembre de 1959; y el Reglamento Telegráfico y el Reglamento Telefónico, suscritos en la misma ciudad el 29 de noviembre de 1958".
+Por tanto, y en uso de la facultad que me confiere la Parte 16ª del artículo 72° de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto con todas sus partes como Ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
