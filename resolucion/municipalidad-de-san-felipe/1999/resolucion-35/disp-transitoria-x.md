@@ -1,0 +1,1 @@
+Artículo transitorio: Los plazos de días establecidos en esta Ordenanza serán de días hábiles, salvo aquel establecido en el artículo 41 respecto de las respuestas a las presentaciones o reclamos que se formulen a través de la Oficina de Partes, Reclamos e Información, que será de días corridos.
