@@ -1,0 +1,1 @@
+MODIFICA DECRETO (C) No. 469, DE 1978 Santiago, 13 de marzo de 1990.- Hoy se ha decretado lo siguiente:Núm. 171.- Visto: Las necesidades del servicio y las atribuciones que me confiere la Constitución Política del Estado, en sus artículos 24° y 32°, N°s. 8 y 9, Decreto:
