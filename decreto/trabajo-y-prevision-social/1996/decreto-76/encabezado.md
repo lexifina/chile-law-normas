@@ -1,0 +1,5 @@
+ASIGNA VEHICULO QUE INDICA Y LO EXCEPTUA DE LA PROHIBICION DE CIRCULAR EN DIAS QUE SEÑALA Y DE LA OBLIGACION DE USAR DISCO DISTINTIVO
+Núm. 76 exento.- Santiago, 14 de mayo de 1996.- Vistos: Lo dispuesto en los artículos 1° y 3° del Decreto Ley N° 799, de 1974, modificado por el Decreto con Fuerza de Ley N° 12-2.345 de 1979, del Ministerio del Interior; lo dispuesto en el Decreto Supremo N° 654, de 17 de Mayo de 1994, modificado por el Decreto Supremo N° 976, de 20 de Abril de 1995, ambos del Ministerio del Interior; y lo dispuesto en la Resolución N° 55, de 1992, de la Contraloría General de la República, y Considerando:
+1.- Que, se hace necesario asignar un vehículo al señor Secretario Regional Ministerial del Trabajo y Previsión Social de la I Región.
+2.- Que, para el adecuado desarrollo de las labores propias de coordinación y supervisión de los diversos Servicios Públicos relacionados con el Ministerio dentro de la respectiva región, resulta conveniente eximir al vehículo asignado al Secretario Regional Ministerial, del uso del disco distintivo, permitiendo asimismo su circulación en días Sábado en la tarde, Domingo y festivos.
+D e c r e t o
