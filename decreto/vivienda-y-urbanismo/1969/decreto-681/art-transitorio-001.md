@@ -1,0 +1,1 @@
+Artículo Transitorio 1º.- Se deja establecido que, durante el año en curso, se suspende la aplicación de los plazos que no podrán observarse, en razón de la oportunidad en que entre en vigencia el presente Reglamento.
