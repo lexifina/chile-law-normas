@@ -1,0 +1,6 @@
+Aclárase el decreto reglamentario N.o 1.897, de 1965, de este Ministerio, sobre sistema de jornada continua de trabajo, reemplazándose para dicho efecto las disposiciones contenidas en los Nos. 3º, letra f), inciso final, y 4.o, inciso primero, respectivamente, por las que se establecen a continuación:
+3º, letra f), inciso final: "Por razones de interés nacional, los bares, cantinas y tabernas que funcionen en las ciudades donde se aplique el presente decreto, deberán cerrar entre las 16.00 y 19.00 horas, durante 1966. Asimismo, los demás establecimientos autorizados para expender bebidas alcohólicas en sus respectivos locales, no podrán expender vinos y licores a las horas mencionadas."
+4º, inciso primero: "La jornada de trabajo se interrumpirá en las actividades mencionadas en el número anterior por un intervalo de 30 minutos.
+Dicho intervalo será de cargo de los empleadores y se imputará a la jornada de trabajo.
+Lo dispuesto en el inciso anterior no será aplicable en las actividades regidas, en materia de jornadas de trabajo, por el Código del Trabajo, las que se regirán, precisamente, por esas disposiciones.
+En todo caso, se podrá otorgar al personal un intervalo hasta de 45 minutos, siempre que éste, en cuanto exceda de 30 minutos, se sume necesariamente, a la jornada diaria de trabajo."
