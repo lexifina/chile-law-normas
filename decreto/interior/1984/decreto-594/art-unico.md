@@ -9,7 +9,7 @@ Antofagasta, Latorre N° 2192
 - IV Región Coquimbo:
 La Serena, Colo Colo N° 2001
 - V Región Valparaíso:
-Viña del Mar, Agua Santa N° 980.
+Viña del Mar, Calle Alvarez N° 132.
 - VII Región del Maule:
 Talca, Av. Dos Sur N° 1403
 - VIII Región del Bío-Bío:
