@@ -1,0 +1,1 @@
+Otórgase el patrocinio del Gobierno al Segundo Encuentro Nacional de Estudiantes de Ingeniería, organizado por el Centro de Alumnos de la Escuela de Ingeniería Civil de la Pontificia Universidad Católica de Chile, el cual se realizará en la ciudad de Santiago de Chile, en el Centro de Convenciones Diego Portales, desde el 13 al 15 de noviembre de 1991, ambas fechas inclusive.
