@@ -1,0 +1,1 @@
+Artículo Nº5: Adosamiento: En esta materia se observarán las normas contenidas en el Artículo 2.6.2 de la Ordenanza General de Construcciones y Urbanización, y las disposiciones que se establecen en la presente ordenanza. Los adosamientos permitidos podrán ser a partir de la línea de edificación.
