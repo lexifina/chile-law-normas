@@ -1,1 +1,1 @@
-Artículo 11.- El día treinta de Abril de 1981, las Cortes de Apelaciones de Santiago, Valparaíso y Concepción, deberán efectuar un nuevo sorteo, en la forma prevista en el artículo 61 del Código Orgánico de Tribunales, a fin de dar cumplimiento a lo dispuesto en las letras "d)" y "e)" del artículo 48 y en el artículo sexto transitorio.
+ARTICULO 11° El día 15 de mayo de 1981, las Cortes de Apelaciones de Santiago, Valparaíso y Concepción, deberán efectuar un nuevo sorteo, en la forma prevista en el artículo 61° del Código Orgánico de Tribunales.

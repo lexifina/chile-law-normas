@@ -1,1 +1,1 @@
-Artículo 5°- Para proveer el cargo de secretario de la Corte de Apelaciones de Santiago creado por esta ley, dicha Corte formará una terna en la cual figurará por derecho propio el secretario de la Corte del Trabajo de Santiago y no se aplicará, en este caso, lo establecido en el artículo 286 del Código Orgánico de Tribunales, en lo referente al secretario más antiguo de la categoría inferior.
+ARTICULO 5°.- DEROGADO.-
