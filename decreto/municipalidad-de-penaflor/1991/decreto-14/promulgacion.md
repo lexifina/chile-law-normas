@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a todos los departamentos municipales, remítase copia a Intendencia Región Metropolitana, publíquese el presente decreto en el Diario Oficial del mes de enero en curso y archívese.- Carlos Sánchez Noguera, Alcalde.- Arnaldo González de la Jara Secretario Municipal.
