@@ -1,0 +1,3 @@
+Cursa con alcance decreto No. 1.272, de 1991, del Ministerio de Justicia
+N° 28.980.- Santiago, 03 de Diciembre de 1991.- Esta Contraloría General ha dado curso al documento del rubro, que aprueba la reforma acordada introducir a los estatutos de la entidad denominada "Sociedad Protección de la Mujer" don domicilio en la Provincia de Santiago, Región Metropolitana de Santiago, pero cumple con señalar que la personalidad jurídica correspondiente le fue concedida mediante el decreto No. 747, de 20 de abril del año 1892 y no 1982 como erróneamente se consigna en su texto. Saluda atentamente a US.- Alvaro Giesen Larrahona, Abogado Jefe, Subdivisión Jurídica, División Toma de Razón y Registro.
+Al Señor Ministro de Justicia Presente
