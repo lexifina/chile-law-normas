@@ -1,0 +1,1 @@
+Artículo segundo: La Comisión estará integrada por el Presbítero Alfredo Ruiz-Tagle Jiménez; el Almirante señor Jorge Swett Madge; el Abogado señor Ricardo Martín Díaz; el Médico señor Arturo Atria Ramírez; y los Ingenieros señores Sergio Silva Bascuñán y Enrique Valenzuela Blanquier.
