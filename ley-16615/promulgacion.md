@@ -1,0 +1,3 @@
+Y por cuanto la observación del Presidente de la República no fue acogida y la Contraloría General de la República en dictamen Nº 3633 fechado el 11 del presente, coincidiendo con la opinión del Ejecutivo concluye que corresponde promulgar el texto que antecede; por tanto, promúlguese y llévese a efecto como ley de la República y téngase por incorporadas sus disposiciones a la Constitución Política del Estado, como lo manda el artículo 110 de este cuerpo legal.
+SANTIAGO, dieciocho de Enero de mil novecientos sesenta y siete.- EDUARDO FREI MONTALVA.- Pedro J. Rodríguez G.
+Lo digo a U. para su conocimiento.- Dios guarde a U.- Alejandro González Poblete, Subsecretario de Justicia.
