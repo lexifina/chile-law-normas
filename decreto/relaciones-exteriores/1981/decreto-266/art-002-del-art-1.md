@@ -1,0 +1,1 @@
+ARTICULO 2º.- Los países miembros continuarán las negociaciones iniciadas en virtud de la Resolución 1 del Consejo de Ministros, respecto de los productos identificados en el Anexo del presente Acuerdo, de manera de concluirlas antes del 30 de Abril de 1981.
