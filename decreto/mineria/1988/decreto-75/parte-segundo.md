@@ -1,0 +1,1 @@
+Artículo Segundo.- Esta Autorización se refiere exclusivamente al área situada al Este del muro de concreto de aproximadamente tres metros de alto, que separa a la covadera de otras de guano blanco ubicadas al Oeste de dicho muro y donde hay aposentamientos de aves guaníferas.
