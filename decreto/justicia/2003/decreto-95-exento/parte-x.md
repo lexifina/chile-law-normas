@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Retiro de los Trabajadores de la Empresa Diario "El Sur S.A". o "Fondo de Retiro", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de julio de 1998, 27 de julio de 1999 y 25 de septiembre de 2002, otorgadas ante el Notario Público de Concepción, don Francisco Molina Valdés.
