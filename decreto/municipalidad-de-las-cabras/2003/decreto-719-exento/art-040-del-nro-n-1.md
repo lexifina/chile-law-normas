@@ -1,0 +1,1 @@
+Artículo 40.- El permisionario y concesionario se atendrán rigurosamente a las indicaciones del Departamento de Obras Fluviales. El incumplimiento de esta condición, constituirá causal suficiente para que la Municipalidad declare la caducidad del Permiso o Concesión correspondiente, sin ulterior reclamo ni derecho a indemnización por parte de la Municipalidad.
