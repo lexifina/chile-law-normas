@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º Nº 2) del decreto exento Nº 105 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que el período de extracción de la cuota de captura de Merluza del sur (Merluccius australis) establecida para el área de pesca denominada aguas interiores sur, se extenderá hasta el 30 de abril del presente año.
