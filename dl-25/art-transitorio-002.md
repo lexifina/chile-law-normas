@@ -1,0 +1,1 @@
+Artículo 2°.- Los Presupuestos Municipales para el año 1974 deberán ser presentados por los Alcaldes al Intendente respectivo dentro del mes de Octubre del año en curso, para su aprobación en el plazo señalado en el artículo 80 de la ley N° 11.860.
