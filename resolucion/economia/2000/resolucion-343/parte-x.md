@@ -1,0 +1,1 @@
+Por resolución N°343, de 28 de febrero de 2000, de esta Subsecretaría, se rechaza la solicitud de concesión de acuicultura N°97104047, presentada por SINDICATO DE TRABAJADORES INDEPENDIENTES PESCADORES ARTESANALES Y ACTIVIDADES CONEXAS ''CANAL QUIHUA - DAITAO'', para operar un centro de cultivo ubicado en Canal Quihua, comuna de Calbuco, provincia de Llanquihue, X Región.
