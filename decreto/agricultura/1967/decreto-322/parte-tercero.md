@@ -1,1 +1,0 @@
-Tercero.- El Parque Nacional creado mediante el presente decreto quedará bajo la exclusiva tuición y administración de la Dirección de Agricultura y Pesca, la que ejercerá tales facultades a través del Departamento Forestal y no podrá ser destinado a otro objeto sin que así lo autorice expresamente una ley especial.
