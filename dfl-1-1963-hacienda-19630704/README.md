@@ -1,6 +1,6 @@
 # DFL 1: ESTATUTO ORGANICO DEL CONSEJO DE DEFENSA DEL ESTADO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3365&idVersion=1963-07-04>
-- Date: 1963-07-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de julio de 1963 (1963-07-04); publicada en el Diario Oficial el 4 de julio de 1963, promulgada el 14 de febrero de 1963)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3365&idVersion=1979-05-26>
+- Date: 1979-05-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de mayo de 1979 (1979-05-26))
 - Text layer: html
 - Units: 65
