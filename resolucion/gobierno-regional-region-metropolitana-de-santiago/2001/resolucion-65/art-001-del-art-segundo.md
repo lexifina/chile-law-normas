@@ -1,0 +1,2 @@
+ARTICULO 1 DISPOSICIONES DE LA PRESENTE ORDENANZA
+Las disposiciones de la presente Ordenanza, contienen las normas referentes a límite urbano, zonificación, usos del suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad, las que regirán dentro del área territorial del Plan, graficada en los Planos PRLR 01/01, y PRLR 05/01, y que complementan la información gráfica contenida en ellos.
