@@ -1,0 +1,3 @@
+Artículo 1° Transitorio: Se incluyen transitoriamente en el presente Plan, los terrenos graficados en el plano RM-PRM-92-1.A., destinados a Equipamiento Comunitario de nivel comunal con vivienda.
+Sin perjuicio de destinarios preferentemente a equipamiento, se permitirá en ellos el desarrollo de proyectos habitacionales que concentren la densidad total del predio en un área de hasta un 30% de la superficie total.
+Lo dispuesto anteriormente regirá hasta su incorporación en los Planes Reguladores Comunales correspondientes, en los cuales se podrá precisar su ubicación, tipología y normas específicas, atendidas las características locales y manteniendo un área equivalente a la graficada en el presente Plan.

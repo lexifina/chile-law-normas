@@ -1,0 +1,1 @@
+Artículo 5° transitorio: Las disposiciones contenidas en el presente Plan relativas a los Terminales y Plantas de Combustibles de Maipú insertas en el Artículo 8.2.2.2. inciso c., de esta Ordenanza, entrarán en aplicación a partir de 2 años contados desde la vigencia del presente instrumento.

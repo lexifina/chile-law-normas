@@ -1,0 +1,18 @@
+Artículo 3° Transitorio: En el Area Urbanizable se mantendrán vigentes, las disposiciones técnicas referidas a los subsectores geográficos graficados en el Plano RM-PRM-93-T y detalladas en los respectivos Cuadros de Normas Técnicas, en tanto no se opongan a lo señalado en el Título 4° y en el Artículo 3.3.2.2 de esta Ordenanza, referidas a la Intensidad de Utilización del Suelo y Terrenos con Pendientes, respectivamente, y hasta que los Planes Reguladores Comunales establezcan las normas definitivas para ésta área.
+Para estos efectos, cuando los indicadores establecidos en los Cuadros de Normas Técnicas por Subsectores Geográficos no permitan alcanzar las densidades definidas en el citado Título 4°, sin perjuicio de cumplir con las normas sobre rasantes y distanciamientos establecidas en la Ordenanza General de Urbanismo y Construcciones, se aplicarán los indicadores que se señalan en la siguiente tabla:
+.
+ASPECTOS GENERALES A CONSIDERAR:
+Tramo D3:
+Sin perjuicio de las normas técnicas contenidas en la Ordenanza General de Construcciones y Urbanización, los equipamientos educacionales cumplirán además las siguientes normas:
+a) Los recintos en que el nivel sonoro interior sea igual o superior a 30 decibeles no podrán emplazarse a menos de 5 m. de los deslindes.
+b) Por razones de seguridad, los cierros deberán ser muros soportantes y en consecuencia cumplir con las normas de estabilidad y de seguridad contra incendios y previstas en la Ordenanza General de Construcciones y Urbanización. Serán ópacos en un 100% y su altura será 8 m.
+c) Por razones de asoleamiento, los conos de sombra de la edificación trazada en proyección a 45° sexagesimales, no podrán exceder en sus distancias máximas 7 m. medidos en el plano de planta.
+d) El cálculo de la superficie necesaria para cumplir con los estándares de estacionamiento, considerará siempre la cabida del proyecto definitivo total de la edificación, aún cuando la construcción se desarrolle por etapas.
+e) Por razones de funcionamiento e la red vial intercomunal, el ancho mínimo de las vías que enfrenten a estos establecimientos no será inferior a 55 m.
+Los establecimientos educacionales que se encuentren en funcionamiento a la fecha de vigencia del presente Plan, en el territorio del Tramo D3 del Subsector Geográfico N° 6, podrán ampliar o alterar sus instalaciones dentro de los predios que ocupan actualmente, siempre que cumplan con las disposiciones contenidas en las letras a), b), c) y d) de la columna "Aspectos Generales a Considerar" y no sobrepasen el coeficiente de constructibilidad y el porcentaje de ocupación de suelo indicados en el Cuadro de Normas Técnicas.
+La superficie de Areas Verdes señaladas en el plano corresponden a un 5,01% (6,9 Hás) de la superficie total del terreno.
+Cada proyecto de loteo que se realice, deberá por lo tanto, considerar un 1,99% adicional de áreas verdes, para así cumplir con el 7% exigido.
+OTRAS NORMAS:
+En los predios existentes de los Subsectores Nos 4, 5 y 6, debidamente inscritos en el respectivo Conservador de Bienes Raíces que, a la fecha de puesta en vigencia de este Plan presenten superficies prediales menores a las indicadas en los cuadros de normas técnicas precedente, y que provengan de loteos y subdivisiones ya aprobadas en virtud de normas modificadas posteriormente, se podrá levantar edificaciones de conformidad con las normas siguientes del "Cuadro Normativo para Predios Remanentes", siempre que los predios se encuentren en el caso que a continuación se indica:
+- Aprobados entre el 30.11.79., fecha de entrada en vigencia del D.S. N° 420 (V. y U.) de 1979 y el 07.09.85., fecha de entrada en vigencia del D.S. N° 121 (V. y U.) de 1985, acogiéndose a la llamada Alteración Automática de Tramos Genéricos:
+.
