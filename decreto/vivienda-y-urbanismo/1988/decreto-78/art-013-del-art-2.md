@@ -1,0 +1,2 @@
+ARTICULO 13.- Estacionamientos: No se establecen exigencias de estacionamiento para los usos regulados por la presente Ordenanza, a excepción de los edificios destinados a almacenamiento o industria, los que deberán consultar el espacio necesario dentro del predio para las maniobras de carga y descarga.
+Sin perjuicio de lo anterior, cuando se contemplen estacionamientos, sus dimensiones se ajustarán a las dimensiones mínimas establecidas en el artículo 225 de la Ordenanza General de Construcciones y Urbanización.
