@@ -1,0 +1,1 @@
+Artículo 5°- Los aportes que deberán hacer los empleados a la Caja Nacional de Empleados Públicos y Periodistas, a consecuencia de los aumentos de sueldos concedidos por esta ley, se harán en diez cuotas mensuales iguales.
