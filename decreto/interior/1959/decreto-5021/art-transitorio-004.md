@@ -1,0 +1,1 @@
+Artículo 4.o Las disposiciones contenidas en los tres artículos anteriores se aplicarán a los extranjeros que a la fecha de publicación de este reglamento se encuentren en Chile con alguno de los permisos que en esos mismos artículos se señalan.
