@@ -1,0 +1,1 @@
+Artículo 7°.- El nuevo encasillamiento del personal de los Juzgados que se elevan de categoría, no constituirá ascenso para los efectos de lo dispuesto en el artículo 6° del decreto ley N° 249, de 1974.
