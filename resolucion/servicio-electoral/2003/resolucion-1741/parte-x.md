@@ -1,0 +1,2 @@
+1.- Creáse a contar del día 5 de abril de 2004, en la comuna de Arica, una Junta Inscriptora permanente con sede en San Miguel de Azapa, cuyo territorio jurisdiccional será el comunal.
+2.- La Junta que se crea funcionará, en período ordinario, los siete primeros días hábiles de los meses de junio, julio y agosto de cada año, y en los períodos extraordinarios que contempla la letra b) del inciso 1º del artículo 35 de la ley Nº18.556.
