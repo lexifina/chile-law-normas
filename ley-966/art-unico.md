@@ -1,0 +1,1 @@
+Artículo único.- Considérase, por gracia, para los efectos de la lei de 7 de febrero de 1895, que el coronel retirado, don José Antonio Varas, cuenta con cuarenta años de servicios efectivos en el Ejército.
