@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en la letra B), del artículo 1° precedente, el Comandante en Jefe Titular del Ejército a la fecha de publicación de esta ley, podrá mantener la denominación de "General de Ejército" en lugar de la que se establece en dicha modificación legal.
