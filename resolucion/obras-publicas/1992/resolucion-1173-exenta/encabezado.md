@@ -1,0 +1,4 @@
+FIJA PLAZOS MAXIMOS A LAS EMPRESAS Y PRESTADORES DE SERVICIOS SANITARIOS PARA EMITIR CERTIFICADOS DE FACTIBILIDAD
+Núm. 1.173 Exenta.- Santiago, 04 de Diciembre de 1992.- Vistos: La letra A del Artículo 11 de la Ley N° 18.902; el D.F.L. MOP N° 382, de 1988; el Art. N° 5 del D.S. MINVU N° 267, de 1980; el punto 2.1. de la primera parte del D.S. MOP. N° 70/81; la Resolución SENDOS 169/81; la Resolución SISS N° 772/92 y el D.S. MOP. N° 86/90;
+Considerando: Que de acuerdo a la legislación vigente corresponde a la Superintendencia de Servicios Sanitarios la fiscalización y control del cumplimiento de las normas relativas a servicios sanitarios así como la proposición de normas técnicas relativas al diseño, construcción y reglamentación de servicios sanitarios y el D.F.L. MOP. N° 382, de 1988, y las funciones normativas y de control que la legislación vigente encomienda a la Superintenden-cia de Servicios Sanitarios,
+Resuelvo:
