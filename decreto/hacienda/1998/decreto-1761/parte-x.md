@@ -132,10 +132,12 @@ regirá por las normas 2.2 y 2.3 señaladas en el presente
 título.
 III. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES.
 4. Por Resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
-4.1 Creaciones o supresiones, e incrementos o reducciones
-de asignaciones identificatorias de estudios del ítem
-53 y de proyectos de inversión de los ítem 61 al 73,
+4.1 Creaciones o supresiones, e incrementos o
+reducciones de asignaciones identificatorias
+de estudios del ítem 53 y de proyectos de
+inversión de los ítem 61 al 73,
 79, 81 y 94, de los Programas respectivos.
+4.2 Traspasos entre ítem del Subtítulo 31.
 5. Por Resolución del Intendente, con comunicación a la Dirección de Presupuestos, dentro del plazo de 10 días de la dictación de la Resolución y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 5.1 Traspasos entre asignaciones de un mismo ítem de
 inversión del respectivo Programa. Por aplicación de
@@ -150,7 +152,8 @@ IV. TRIBUNALES REGIDOS POR LAS LEYES Nº18.460 Y 18.593
 6. Por Resolución de la Dirección de Presupuestos se efectuarán:
 6.1 Creaciones, incrementos, reducciones y ajustes, de ingresos y gastos.
 V. MUNICIPALIDADES
-7. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Subsecretaría de Desarrollo Regional y Administrativo y a la Dirección de Presupuesto, se efectuarán:
+7. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Subsecretaría de Desarrollo Regional y Administrativo y a la Dirección de Presupuesto, se
+efectuarán:
 a) TRASPASOS, en Gastos:
 7.1 De subtítulos a subtítulos, o sus ítem cuando
 corresponda.
@@ -186,8 +189,7 @@ relativas al ítem de inversión regional correspondiente.
 identificatorias de estudios del ítem 53, e incrementos
 o reducciones, en los casos en que éstas tengan
 asignadas cantidades.
-VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL
-8. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
+VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL 8. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
 8.1 Incrementos, reducciones y ajustes, de ingresos y gastos.
 VII. DETERMINASE que:
 a) Las normas del presente decreto que se refieren a los ítem comprenden, también, a las asignaciones en que están subdivididos o puedan subdividirse.
