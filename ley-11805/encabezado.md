@@ -1,0 +1,3 @@
+PONE A DISPOSICION DEL HOSPITAL DE NUESTRA SEÑORA DEL TRANSITO, DE LA LOCALIDAD DE LORETO, COMUNA DE COLTAUCO, LA CANTIDAD QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
