@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo, hasta el 15 de Junio de 1986, para que la "Empresa Comunicaciones Intercom", inicie el Servicio Limitado de Televisión en la Región Metropolitana, ciudad de Santiago, que le fuera concedido por decreto supremo N° 49, de fecha 02 de Mayo de 1984 del Ministerio de Transportes y Telecomunicaciones.
