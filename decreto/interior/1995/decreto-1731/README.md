@@ -1,0 +1,6 @@
+# Decreto 1731 de 1995, Ministerio del Interior: CONCEDE PENSION, POR GRACIA, A DON LUIS ERNESTO PINO COLINA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=18493&idVersion=1995-08-03>
+- Date: 1995-08-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de agosto de 1995 (1995-08-03); publicada en el Diario Oficial el 3 de agosto de 1995, promulgada el 19 de junio de 1995)
+- Text layer: html
+- Units: 1
