@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia, para los efectos de su jubilación, a doña Luisa León Núñez, los dos años y un mes que sirvió, desde el 1.o de Marzo de 1900 hasta el 1.o de Abril de 1902, como profesora de la Escuela "Italia" de la Sociedad de Instrucción Primaria de Santiago.
