@@ -1,0 +1,1 @@
+Artículo 7. Para la definición de los siguientes términos utilizados en esta ordenanza: Coeficiente de ocupación de suelo, coeficiente de constructibilidad, densidad, edificación aislada, edificación pareada, edificación continua, y antejardín, se estará a lo establecido en la Ordenanza General de Urbanismo y Construcciones.
