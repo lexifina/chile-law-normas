@@ -1,0 +1,2 @@
+Anótese, comuníquese, regístrese, tómese razón y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Carlos Silva Echiburu, Ministro de Transportes y Telecomunicaciones.- Manuel Concha Martínez, Brigadier General, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Gustavo Arenas Corral, Coronel, Subsecretario de Telecomunicaciones.
