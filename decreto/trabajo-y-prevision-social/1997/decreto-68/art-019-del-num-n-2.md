@@ -1,0 +1,2 @@
+Art. 19º.- El derecho a impetrar los beneficios que concede el Bienestar caducará luego de transcurrir 6 meses desde la fecha en que ocurrió el hecho constitutivo de la causal que se invoque para solicitarlo.
+En el caso de los funcionarios que se acogen a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal para los beneficios causados en el período correspondido entre esta fecha y la del cese de sus funciones.
