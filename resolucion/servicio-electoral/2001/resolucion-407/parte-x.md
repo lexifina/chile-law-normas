@@ -1,0 +1,1 @@
+Declárase que los símbolos que identificarán en las cédulas oficiales de votación las candidaturas independientes a Diputado y Senador, cuyos reclamos fueron acogidos por el Tribunal Calificador de Elecciones, en la elección parlamentaria que se efectuará el 16 de diciembre de 2001, son los que se señalan en el anexo que se entiende parte integrante de la presente resolución.
