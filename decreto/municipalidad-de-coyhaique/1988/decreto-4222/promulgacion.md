@@ -1,0 +1,1 @@
+8º.- Comuníquese y transcríbase a la Dirección de Administración y Finanzas y Dirección de Obras Municipales de Coyhaique.- Camilo I. Henriquez Vio, Alcalde.- Eduardo Vega Wandersleben, Secretario Municipal.
