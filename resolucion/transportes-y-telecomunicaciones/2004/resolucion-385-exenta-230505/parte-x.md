@@ -1,0 +1,2 @@
+1º.- Apruébanse los planes y programas de la Escuela de Conductores Profesionales denominada "Escuela de Conductores Automóvil Club de Chile", representada por don Fernando Araya Granifo, correspondiente a los cursos conducentes a la obtención de licencias profesional clases A2, A3 y A4.
+2º.- Incorpórense los planes y programas aprobados, al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
