@@ -1,6 +1,6 @@
 # Resolución 1606 de 1989, Ministerio de Economía, Fomento y Reconstrucción: MODIFICA RESOLUCION QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=91094&idVersion=1989-12-05>
-- Date: 1989-12-05 (LeyChile (BCN), versión «Texto Original» vigente desde el 5 de diciembre de 1989 (1989-12-05); publicada en el Diario Oficial el 5 de diciembre de 1989, promulgada el 6 de noviembre de 1989)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=91094&idVersion=1999-06-25>
+- Date: 1999-06-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de junio de 1999 (1999-06-25))
 - Text layer: html
 - Units: full text (no article headings found)
