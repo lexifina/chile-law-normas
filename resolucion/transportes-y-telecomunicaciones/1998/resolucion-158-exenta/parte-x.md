@@ -1,0 +1,2 @@
+1º Fíjase en diez años la antigüedad máxima de los vehículos adscritos a servicios de locomoción colectiva urbana y rural de la X Región, con los que se podrán efectuar viajes especiales en las Rutas T-350 y T-352, de la comuna de Valdivia.
+2º La antigüedad se entenderá como la diferencia entre el año en que se realiza el servicio y el año de fabricación o modelo del vehículo anotado en el Registro Nacional de Vehículos Motorizados.
