@@ -1,0 +1,2 @@
+1.- Desígnase en primer orden de subrogación del cargo de Director del Servicio de Salud Araucanía Norte, al Dr. Claudio Moraga Vergara, RUN. 6.460.105-9, Médico Director del Hospital de Traiguén, grado 6º EUS. titular, en caso de ausencia o impedimento del titular, a contar del 10 y hasta el 31 de enero de 1997.
+2.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
