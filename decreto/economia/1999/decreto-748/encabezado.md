@@ -1,6 +1,0 @@
-RECTIFICA DECRETO Nº 42, DE 1999, QUE PRORROGA FORMULAS TARIFARIAS PARA EMPRESA DE SERVICIOS DE AGUA VALLE ESCONDIDO S.A.
-Núm. 748.- Santiago, 22 de diciembre de 1999.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº 70 de 1988 del Ministerio de Obras Públicas y sus modificaciones contenidas en la ley Nº 19.549; el decreto supremo Nº 453 del 12 de diciembre de 1989, modificado por decreto Nº 109 del 10 de marzo de 1998, ambos del Ministerio de Economía, Fomento y Reconstrucción, el artículo 10º de la ley Nº 10.336; la ley Nº 18.902, los decretos supremos del Ministerio de Economía, Fomento y Reconstrucción Nº 470/94 y Nº 10/97 y el decreto del Ministerio de Economía, Fomento y Reconstrucción Nº 42/99.
-Considerando:
-Que, en el decreto Nº 42/99, que prorrogó las fórmulas tarifarias de la Empresa de Servicios de Agua Valle Escondido S.A., se incurrió en un error de hecho por una parte, al omitir el cargo fijo correspondiente a grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo, y por otra, al considerarse como coeficiente a7 del polinomio de indexación IN7 el valor 0,31, en vez de considerar 0,32.
-Que, en estas circunstancias, se hace necesario rectificar en el decreto lo señalado anteriormente,
-D e c r e t o:
