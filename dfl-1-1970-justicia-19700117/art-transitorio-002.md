@@ -1,0 +1,1 @@
+Artículo 2°- Los kinesiólogos que resultaren elegidos miembros del primer Consejo General del Colegio, y que hubieren obtenido las ocho primeras mayorías, durarán en su cargo hasta Abril de 1972 y los siete Consejeros restantes durarán hasta Abril de 1971.
