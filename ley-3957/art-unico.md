@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a cada una de las hijas del ex Ministro de la Corte Suprema de Justicia, don Cárlos Varas Herrera: doña María, doña Josefina y doña Raquel Varas Olea, y doña Elena Varas viuda de Ureta, el goce de una pension anual de dos mil cuatrocientos pesos ($ 2,400)."
