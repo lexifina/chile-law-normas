@@ -1,1 +1,0 @@
-Artículo 6°.- Para todos los efectos que se deriven de la aplicación de las presentes normas, la cuantía de las adquisiciones deberá determinarse considerando el gasto total que involucre el acto o contrato respectivo, teniendo presente su plazo total de duración en aquellos contratos de tracto sucesivo.

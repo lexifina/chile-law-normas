@@ -1,1 +1,0 @@
-Artículo 2°.- Todas las adquisiciones deben ser efectuadas por la Gerencia de Administración, Departamento de Adquisiciones de Bienes y Servicios, y por las Administraciones Regionales, excepto aquellas realizadas con fondos de caja chica.
