@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese la frase "Comuna de Andacollo, días 7, 8 y 9 de Octubre y 26 de Diciembre", del artículo único del decreto supremo Nº 326, de 1977, del Ministerio del Interior, por la siguiente: "Comuna de Andacollo, primer día Domingo del mes de Octubre y 26 de Diciembre".
