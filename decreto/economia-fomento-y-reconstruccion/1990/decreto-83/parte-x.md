@@ -1,0 +1,1 @@
+Déjase sin efecto los Decretos de Economía No. s. 26 de 1987 y 378 de 1988, que autorizaban la circulación de vehículos en días Sábados en la tarde, Domingos y Festivos, de propiedad de la Sociedad Administradora de Créditos del Transporte Ltda., Sacret Ltda., en atención a lo expuesto en la parte considerativa del presente Decreto.
