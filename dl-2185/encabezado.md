@@ -1,0 +1,6 @@
+MODIFICA EL CODIGO DE PROCEDIMIENTO PENAL EN LO RELATIVO A LA LIBERTAD PROVISIONAL DE LOS PROCESADOS Núm. 2.185.- Santiago, 12 de Abril de 1978.- Visto: lo dispuesto en los decretos leyes N°s. 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
+Considerando:
+1°.- Que la letra d) del N° 6 del artículo 1° del Acta Constitucional N° 3, dispone que la libertad provisional es un derecho del detenido o sujeto a prisión preventiva y que, en consecuencia, procederá siempre a menos que la detención o prisión preventiva sea considerada por el juez como estrictamente necesaria para la investigación del sumario o para la seguridad del ofendido o de la sociedad, debiendo establecer la ley los requisitos y modalidades para obtenerla;
+2°.- Que el referido precepto constitucional incorpora a la ley procesal un concepto nuevo: el de "seguridad de la sociedad" cuyo contenido resulta especialmente necesario determinar, a fin de proporcionar al instructor de la causa las directrices de juicio adecuadas a una aplicación homogénea e igualitaria del espíritu de dicha norma fundamental, y 3°.- Que resulta de imprescindible necesidad desarrollar en normas legales la institución de la libertad provisional en la forma concebida por la aludida norma del Acta Constitucional N° 3,
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
