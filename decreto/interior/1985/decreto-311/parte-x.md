@@ -1,0 +1,1 @@
+Desígnase, Ministro del Interior Subrogante, a contar desde el 13 de Marzo de 1985 y mientras dure la ausencia del titular, al señor Ministro de Defensa Nacional Vicealmirante, Patricio Carvajal Prado.
