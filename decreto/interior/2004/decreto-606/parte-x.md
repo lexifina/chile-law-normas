@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, la renuncia no voluntaria presentada a su cargo de Ministro de Estado en la Cartera de la Secretaría General de la Presidencia, por don Francisco Huenchumilla Jaramillo (5.345.111-K).
