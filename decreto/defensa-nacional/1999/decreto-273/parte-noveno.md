@@ -1,0 +1,1 @@
+Noveno.- Determinada por la Autoridad o por sentencia judicial la línea de la playa, no podrá ésta variarse si, a juicio de la Dirección, no ha sufrido modificaciones sustanciales y por causas naturales.
