@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autoízase al Presidente de la República, por el término de un año, para que pueda enajenar en subasta pública, ante la respectiva Junta de Almoneda, el local que ocupa el Liceo de Talca i las propiedades contiguas que a dicho Liceo corresponden.
