@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto Transandino S.A. (TransGas), Rut 96.694.300-9, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural, en cuatro tramos laterales localizados en la Quinta Región, individualizados en el artículo siguiente.
