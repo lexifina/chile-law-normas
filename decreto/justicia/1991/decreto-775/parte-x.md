@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Orquesta Filarmónica de la Quinta Región", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de Enero y 08 de Julio de 1991, otorgadas ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar.
