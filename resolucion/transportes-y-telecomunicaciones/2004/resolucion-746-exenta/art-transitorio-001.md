@@ -1,0 +1,1 @@
+Artículo 1º Sólo se podrán otorgar licencias de banda local en las regiones I, II, III, IV, V, VI, XI, XII y Metropolitana, una vez que entre en vigencia la norma técnica específica del servicio de banda local.
