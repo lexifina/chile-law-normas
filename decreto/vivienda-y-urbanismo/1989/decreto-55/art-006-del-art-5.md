@@ -11,8 +11,86 @@ une los puntos 1 y 2.
 2 Intersección del eje de
 Av. José Arrieta con el
 costado oriente de calle
-Alvaro Casanova 2-3 Línea irregular que une
-los puntos 2 y 3.
+Alvaro Casanova 2-3 ELIMINADO
+2-2 A Línea recta que
+corresponde al
+costado oriente de
+calle Alvaro
+Casanova y que une
+los puntos 2 y 2A.
+2A Intersección del
+costado oriente de
+calle Alvaro Casanova
+con el costado norte
+de la prolongación al
+oriente de Av.
+Grecia. 2A-2B Línea recta que
+corresponde al
+costado norte de la
+prolongación al
+oriente de Av.
+Grecia y que une los
+puntos 2A y 2B.
+2B Intersección del
+costado norte de Av.
+Grecia, en su
+prolongación al
+oriente, con un
+punto a 170,76
+metros desde el
+costado oriente
+de la calle Alvaro
+Casanova. 2B-2C Línea recta que
+corresponde al
+costado oriente del
+polígono 2A-
+2B-2C-2D-2E-3-2A
+y que une los puntos
+2B y 2C.
+2C Intersección del
+deslinde oriente
+con el deslinde
+sur del polígono
+2A-2B-2C-2D-
+2E-3-2A, a 318,46
+metros al sur del
+punto 2B. 2C-2D Línea recta que
+corresponde al
+costado sur del
+polígono 2A-2B-
+2C-2D-2E-3-2A y que
+une los puntos 2C
+y 2D.
+2D Intersección de
+los deslindes
+poniente y sur del
+polígono 2A-
+2B-2C-2D-2E-3-2A, a
+156,46 metros desde
+el punto 2C. 2D-2E Línea recta que
+corresponde a
+parte del costado
+poniente del
+polígono 2A-2B-
+2C-2D- 2E-3-2A y
+que une los puntos
+2D y 2E.
+2E Punto situado en
+el deslinde
+poniente del
+polígono 2A-2B-2C
+-2D- 2E-3-2A a
+79,59 metros hacia
+el norte del
+punto 2D. 2E-3 Línea recta de
+190,46 metros que
+corresponde a parte
+del costado
+poniente del
+polígono 2A- 2B-2C
+-2D-2E-3-2A y que
+une los puntos 2E
+y 3.
 3 Intersección del costado
 oriente de calle Alvaro
 Casanova con el costado
@@ -43,7 +121,8 @@ puntos 5 y 6.
 6 Intersección del costado sur
 de calle Antupirén con el
 costado oriente de Av.
-Consistorial proyectada 6-7 Línea irregular que
+Consistorial proyectada
+6-7 Línea irregular que
 corresponde al costado
 oriente de Av.
 Consistorial proyectada
