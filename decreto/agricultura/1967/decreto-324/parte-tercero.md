@@ -1,0 +1,2 @@
+Tercero - Los Parques Nacionales de Turismo que se crean en el presente decreto, quedarán bajo la tuición, vigilancia y administración de la Dirección de Agricultura y Pesca, dependiente de este Ministerio, facultades que se ejercerán a través del Departamento Forestal.
+Los terrenos que constituirán los Parques Nacionales de Turismo "Los Huemules" y "Quitralco" están inscritos a nombre del Fisco a fojas 50, Nº 68, del Registro de Propiedades del año 1941, del Conservador de Bienes Raíces de Aysen.
