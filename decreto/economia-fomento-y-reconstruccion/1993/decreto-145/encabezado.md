@@ -1,0 +1,2 @@
+OTORGA A LA SOCIEDAD DE GENERACION Y DISTRIBUCION ELECTRICA S.A., CONCESION DEFINITIVA PARA HACER SERVICIO PUBLICO DE DISTRIBUCION EN LA REGION DE LOS LAGOS Núm. 145.- Santiago, 17 de Marzo de 1993.- Visto: Estos antecedentes y lo dispuesto en los artículos 11°, 28° y 29°, inciso 1°, del D.F.L. N° 1, de 1982, del Ministerio de Minería; en la Ley N° 18.410 y en el Oficio N° 030178, de fecha 4.12.92, de la Contraloría General de la República.
+Decreto:
