@@ -1,0 +1,1 @@
+Artículo 3º- Todo permiso se otorgará girando el Departamento de Subsistencias y Patentes Comerciales el derecho correspondiente de acuerdo a la Ley de Rentas Municipales, D. L. 3063 de 1979, y a las Ordenanzas Municipales que dicho texto prescribe.
