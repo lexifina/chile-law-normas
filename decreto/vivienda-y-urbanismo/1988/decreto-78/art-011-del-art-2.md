@@ -1,0 +1,2 @@
+ARTICULO 11.- Cierros exteriores: Los sitios eriazos deberán disponer de un cierro que evite se utilicen como botaderos de basura y escombros. Las características de estos cierros y de los que se consulten en sitios ya edificados o por edificar deberán ser aprobados por la Dirección de Obras Municipales.
+Los cierros en esquina deberán formar los ochavos previstos en los artículos 452, 453, 454 y 456 de la Ordenanza General de Construcciones y Urbanización.
