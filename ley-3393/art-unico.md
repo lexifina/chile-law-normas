@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir la cantidad de doscientos noventa i ocho pesos, sesenta centavos ($ 298.60) en pagar a don F. Pedro Braukmann el valor de los trabajos que, fuera de su contrato, ejecutó en la construccion del edificio para empleados en el Faro de Punta Corona.
