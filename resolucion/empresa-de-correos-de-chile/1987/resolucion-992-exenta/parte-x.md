@@ -1,0 +1,1 @@
+Artículo 1°: El Servicio de Respuestas Postales por Pagar consiste en permitir el depósito en la Empresa de Correos de Chile para su despacho, de envíos de correspondencia dirigidos a un clasificador, sin franqueo previo ni pago de los valores tarifarios correspondientes, el que deberá efectuarse posteriormente por el destinatario, titular de dicho clasificador.
