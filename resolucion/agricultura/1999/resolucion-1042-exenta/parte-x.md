@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 2.404, de 2 de agosto de 1996, y la resolución Nº1.447, de 2 de junio de 1995, agregando el siguiente acápite al final del punto 1 de cada una de las resoluciones anteriores:
+''En el caso de países libres de Fiebre Aftosa con vacunación, los animales que se importen, deberán provenir de regiones sin vacunación, no deben haber sido vacunados y deben estar negativos a pruebas serológicas para anticuerpos estructurales del virus de la Fiebre Aftosa''.
