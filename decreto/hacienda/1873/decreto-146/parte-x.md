@@ -1,0 +1,1 @@
+Se declara que los imponentes a la Caja de Ahorros establecida especialmente para empleados públicos, podrán imponer en dicha Caja hasta el 5 por ciento de la gratificación del 25 por ciento sobre el sueldo que gozan, gratificación que se halla consultada en el item 16 partida 30 del Presupuesto de Hacienda vijente.
