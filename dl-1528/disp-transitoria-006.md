@@ -1,0 +1,1 @@
+Artículo sexto transitorio.- Los bienes que se hayan adquirido a nombre de la Fundación para la Investigación Científica y Tecnológica, ya sea en Chile o en el extranjero, se entenderá que han sido adquiridos para la Fundación Chile y ellos gozarán de las franquicias contenidas en este decreto ley.
