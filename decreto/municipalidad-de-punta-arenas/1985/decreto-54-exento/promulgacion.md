@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, una vez hecho, archívese.- Punta Arenas, 28 de Enero de 1984.- Eduardo Menéndez Glasinovic, Alcalde.- Gustava Aguilar Moraga, Secretaria Municipal subrogante.
