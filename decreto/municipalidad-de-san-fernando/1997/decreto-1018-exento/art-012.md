@@ -1,0 +1,1 @@
+Artículo 12º: Los vehículos que se encuentren efectuando maniobras de carga y descarga se estacionarán de manera que no entorpezcan el normal tránsito vehicular. De igual forma dichos vehículos no deben obstaculizar los accesos vehiculares a recintos particulares, señalizados o no.
