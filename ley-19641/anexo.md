@@ -1,0 +1,4 @@
+Tribunal Constitucional
+Proyecto de ley que modifica el decreto ley Nº 3.500, de 1980, a fin de crear un segundo Fondo de Pensiones en las A.F.P. y perfeccionar el mecanismo de medición de la rentabilidad mínima que deben obtener los Fondos de Pensiones
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad respecto del numeral 23 -letras d) y k)- y el numeral 26, letra a); el inciso tercero agregado en el literal c); el símbolo iii. contenido en la letra f) y la letra k), ambos numerales del artículo 1º; y de los incisos segundo y tercero del artículo 3º transitorio; y que por sentencia de 28 de septiembre de 1999, declaró que los preceptos del proyecto sometido a control, son constitucionales.
+Santiago, septiembre 29 de 1999.- Rafael Larraín Cruz, Secretario.
