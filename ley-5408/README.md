@@ -1,0 +1,6 @@
+# Ley 5.408: AUTORIZA INVERTIR HASTA $ 55.000,000 EN EL PAGO DE CUENTAS PENDIENTES DEL ESTADO, ORIGINADAS ANTES DEL 1° DE ENERO DE 1933, Y PARA INVERTIR HASTA $ 96.000,000 EN LA CANCELACION DE LA CUOTAS PATRONALES ADEUDADAS A LAS CAJAS DE PREVISION DISPONE QUE CON CARGO A ESTA LEY SE DARA CUMPLIMIENTO A LA 5,294, DE 7 DE NOVIEMBRE DE 1933, QUE DECLARA DE UTILIDAD PUBLICA Y AUTORIZA EXPROPIAR TERRENOS PARA PROLONGACION DE AVENIDA ITALIA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25101&idVersion=1934-02-11>
+- Date: 1934-02-11 (LeyChile (BCN), versión «Única» vigente desde el 11 de febrero de 1934 (1934-02-11); publicada en el Diario Oficial el 10 de febrero de 1934)
+- Text layer: html
+- Units: full text (no article headings found)
