@@ -1,0 +1,1 @@
+1. Agrégase al punto 1º del decreto supremo Nº 412 del 12/12/85, el siguiente Nº 9 nuevo: "9.- La red vial que conecta la ciudad de Chillán por la Ruta N-49 con la Ruta N-51, que pasa por la comuna de Coihueco a través de la calle Arturo Prat".
