@@ -1,0 +1,1 @@
+Artículo segundo: La entrega de la donación antes referida, en nombre del Gobierno de Chile y de su pueblo, se efectuará por el Sr. Subsecretario de Carabineros, Ministerio de Defensa Nacional, don Luciano Foullioux Fernández, R.U.N. 6.375.455-2, a quien se le comisiona para que se traslade a ese país con dicho fin, entre los días 28 de Enero de 1995 y el 31 de Enero de 1995.
