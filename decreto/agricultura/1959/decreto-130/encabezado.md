@@ -1,0 +1,7 @@
+Ministerio de Agricultura DS 130, de Febrero, 1959 REGLAMENTO DE PERMISOS DE PESCA A BARCOS EXTRANJEROS EN AGUAS TERRITORIALES CHILENAS
+(Publicado en el "Diario Oficial" N° 24.299, de 20 de marzo de 1959)
+Núm. 130.- Santiago, 11 de febrero de 1959.- Vistos estos antecedentes: lo dispuesto en los artículos 1° y 5° del decreto con fuerza de ley 185, de 5 de agosto de 1953, orgánico del Ministerio de Agricultura; lo establecido en los artículos 6°, 10° y 11° del decreto 102, de 9 de marzo de 1956, del Ministerio de Relaciones Exteriores; lo informado por la Dirección General de Producción Agraria y Pesquera en su oficio 2.780, de fecha 29 de septiembre del año próximo pasado, Considerando:
+Que el Reglamento de Permisos para la Explotación de las Riquezas del Pacífico Sur, aprobado por decreto 102, de 9 de marzo de 1956, del Ministerio de Relaciones Exteriores, artículo 10°, establece que los permisos de pesca solicitados por barcos de bandera extranjera que no trabajen para empresas nacionales serán resueltos por las autoridades competentes del país respectivo;
+Que han llegado a aguas territoriales chilenas flotillas de barcos pesqueros de bandera extranjera a realizar faenas de pesca;
+Que es necesario establecer las normas legales, con la adecuada reglamentación a la que se deben someter los barcos pesqueros de bandera extranjera que desean pescar en aguas territoriales chilenas,
+Decreto:
