@@ -1,0 +1,1 @@
+Artículo único: Cancélase la Personalidad Jurídica a la Corporación Universidad Regional de San Antonio (en formación) y elimínase del Registro de Universidades, en el cual se encuentra inscrita bajo el Folio C- N° 60 de fecha 06 de Abril de 1992.
