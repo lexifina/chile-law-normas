@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir la suma de setenta i nueve mil setecientos catorce pesos, trece centavos ($ 79,714.13) en el pago de los contratos de la conduccion de correspondencia i de correos estraordinarios i valijeros.
