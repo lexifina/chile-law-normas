@@ -1,0 +1,1 @@
+Artículo 13°.- El Director de Vialidad o a quien delegue funciones, podrá requerir de los Gobernadores Provinciales el auxilio de la fuerza pública, la que podrá ser facilitada con facultades de allanamiento y descerrajamiento, a fin de retirar con cargo a los avisadores, los letreros que no cumplan con lo dispuesto en este Reglamento.

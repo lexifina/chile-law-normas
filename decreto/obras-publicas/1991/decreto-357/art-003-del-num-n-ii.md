@@ -1,0 +1,1 @@
+Artículo 3°.- Los interesados en instalar avisos en las fajas adyacentes a los caminos o en lugares a que alude el inciso final del artículo 6°, deberán solicitar la autorización a la Dirección de Vialidad.
