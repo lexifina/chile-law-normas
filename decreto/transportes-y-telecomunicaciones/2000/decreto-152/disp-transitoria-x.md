@@ -1,0 +1,1 @@
+Artículo transitorio.- Concédese prórroga hasta el 31 de diciembre de 2001, para elaborar el primer listado consolidado de morosos dispuesto en la letra c), del artículo 3º, y la comunicación a que alude el artículo 6º, de este decreto.
