@@ -1476,6 +1476,11 @@ y aparatos
 contabilidad de registro y
 facturación de tráfico
 telefónico
+8470.9000 Las demás Solamente terminales
+inteligentes para
+operar como sistemas
+al servicio de
+loterías.
 8471.1000 Máquinas automáticas
 para tratamiento o
 procesamiento de
