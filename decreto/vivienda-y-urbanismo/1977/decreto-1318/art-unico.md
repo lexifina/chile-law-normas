@@ -1,0 +1,2 @@
+Artículo Unico.- Suspéndese transitoriamente, a contar de la fecha de publicación del presente decreto, la inscripción de nuevos postulantes en el Sistema Unico de Postulación para la Asignación de Vivienda Por los Servicios de Viviendas y Urbanización, por el plazo estrictamente necesario para la preparación de los nuevos reglamentos que rijan la postulación de viviendas.
+Por razones de urgencia la Contraloría General de la República tramitará el presente decreto en el plazo de 5 días.
