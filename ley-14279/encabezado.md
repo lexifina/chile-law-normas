@@ -1,0 +1,4 @@
+Ley núm. 14,279
+RECONOCE, POR GRACIA, PARA TODOS LOS EFECTOS LEGALES, EN LA HOJA DE SERVICIOS DE DOÑA MARTA MARTINEZ SALAZAR, EL TIEMPO SERVIDO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
