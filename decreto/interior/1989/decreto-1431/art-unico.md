@@ -1,0 +1,4 @@
+Artículo único: Apruébanse los Estatutos de las Organizaciones Funcionales que indica:
+- Club Deportivo "Carmen Bajo", Unidad Vecinal No. 16-R-I, Comuna de Melipilla, Exp. 9854, Región Metropolitana. - Club Deportivo "Santa Loreto", Unidad Vecinal No. 18-R-I Comuna de Melipilla, Exp. 9855, Región Metropolitana. - Club Deportivo "Juventud Unida", Unidad Vecinal No. 20-A Comuna de San Bernardo, Exp. 9856, Región Metropolitana. - Club Deportivo de Huasos "Los Conquistadores", Unidad Vecinal No. 1, Comuna de Panquehue, Exp. 9857, V Región. - Club de Rodeo "Esmeralda", Unidad Vecinal No. 11 Rural, Comuna de Rengo, Exp. 9858, VI Región.
+- Club Deportivo "San Isidro de Montelorenzo", Unidad Vecinal No. 23, Comuna de San Vicente de Tagua Tagua, Exp. 9859, VI Región.
+- Club Deportivo "Juventud Algarrobo", Unidad Vecinal No. 27 Urb., Comuna de Rancagua, Exp. 9860, VI Región. Inscríbase en los registros correspondientes.
