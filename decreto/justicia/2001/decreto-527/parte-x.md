@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia Redención Pentecostal Naciente La Voz de Emanuel", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto de 1999, 25 de octubre de 2000 y 10 de abril de 2001, otorgadas ante el Notario Público de Temuco, don Marcelo Emilio Gay Pasche.
