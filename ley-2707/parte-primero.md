@@ -1,0 +1,2 @@
+Artículo primero.- Destínase la cantidad de veintiocho mil pesos ($ 28,000) a la renovacion de las instalaciones del alumbrado eléctrico de la Cámara de Senadores, i la de treinta i cinco mil pesos ($ 35,000) al pago de cuentas provenientes de trabajos ejecutados en las dependencias de esta Cámara i a los gastos que demanden la reparacion, habilitacion i dotacion de mobiliario de las Salas de Comisiones i de Secretaría.
+La inversion de estas sumas se hará con arreglo a los acuerdos que adopte la Comision de Policia Interior.
