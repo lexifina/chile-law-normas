@@ -1,0 +1,1 @@
+ARTICULO 141°: Toda solicitud de instalación de industria, deberá ser informada previamente en cuanto a su localización por la Dirección de Obras Municipales, la que deberá velar por el estricto cumplimiento de las normas del Plan Regulador Comunal e Intercomunal según proceda.

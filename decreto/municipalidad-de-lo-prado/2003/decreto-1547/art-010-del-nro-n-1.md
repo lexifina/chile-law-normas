@@ -1,0 +1,2 @@
+ARTICULO 10°: Recibida una solicitud, la Dirección de Subsistencias y Patentes pedirá los informes técnicos necesarios para el ejercicio de la correspondiente actividad a los diferentes Departamentos Municipales o Servicios Públicos.
+Reunidos los antecedentes, deberá clasificar la actividad de acuerdo al artículo 14 del Reglamento de la ley e informar a la Alcaldía si procede, para el otorgamiento de la autorización de funcionamiento mediante decreto.
