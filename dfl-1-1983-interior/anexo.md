@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcances DFL. N° 1-18.201, de 1983, del Ministerio del Interior.
+N° 7.946.- Santiago, 31 de Marzo de 1983.
+Esta Contraloría General ha dado curso al decreto con fuerza de ley del epígrafe, que modifica las plantas del personal de la Presidencia de la República y del Ministerio del Interior, por cuanto ha sido dictado en conformidad con la norma delegatoria contenida en el artículo 1° transitorio de la Ley N° 18.201.
+No obstante, debe hacer presente que al cargo del escalafón de Jefes Superiores de Servicios, a que se refiere el artículo 1° del documento en estudio, le corresponde la denominación de Secretario General de la Presidencia, y no la que se indica, de acuerdo con lo dispuesto en el artículo 3° de la ley citada.
+Asimismo, y teniendo en cuenta que el artículo 12 del DL. N° 249, de 1973, modificado por los artículos 2° del DL. N° 1.608, de 1976 y 32 del DL. N° 3.551, de 1980, determina las posiciones relativas de las diferentes profesiones, señalando los grados dentro de los cuales queda comprendida cada una de ellas, cumple a esta Entidad Fiscalizadora manifestar que la provisión de los empleos de profesionales de los escalafones genéricos de Profesionales y Técnicos Universitarios, que contemplan los artículos 1° y 3° del instrumento en examen, deberá efectuarse de acuerdo con las posiciones relativas correspondientes a los títulos profesionales que posean las personas designadas.
+Con los alcances que anteceden, este Organismo de Control ha tomado razón del decreto con fuerza de ley de la suma.
+Dios guarde a US., Osvaldo Iturriaga Ruiz, Contralor General.
+Al señor Ministro del Interior Presente.
