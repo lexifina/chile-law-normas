@@ -1,0 +1,6 @@
+CERTIFICA CALIDAD DE AGENTE RETENEDOR EN ADQUISICIONES DE LEGUMBRES A FRUTOS DEL PAIS SAN FRANCISCO LTDA.
+Talca, 3 de Julio de 1995.- Hoy se ha resuelto lo que sigue:
+Núm. 2.534 exenta.- Vistos: La solicitud de fecha 23 de marzo de 1995, presentada por don Víctor Leandro Muñoz Bustamante, RUT N° 8.286.762-7, en representación de Frutos del País San Francisco Ltda., RUT N° 78.463.460-4, con domicilio en calle Matucana N° 190, Parral, por la que pide que se le certifique la calidad de Agente Retenedor respecto de las adquisiciones de Legumbres; el Informe N° 034 de 12.05.95, del Departamento de Fiscalización;
+Las disposiciones legales y reglamentarias e instrucciones vigentes sobre la materia y las facultades establecidas en el artículo 6°, letra B), N° 5, del Código Tributario y las delegadas en el dispositivo N° 12, de la Res. N° Ex. 5.045, de 21.11.994, de la Dirección Nacional, publicada en el Diario Oficial de 25 de noviembre de 1994, y
+Considerando: 1°) Que, en el presente caso, los argumentos, fundamentaciones y antecedentes proporcionados por el interesado en su solicitud, han sido estimados atendibles por esta Dirección Regional y además cumple con los requisitos y exigencias señalados en el N° 12, de la Res. N° Ex. 5.045, de Dirección Nacional, publicada en el Diario Oficial de 25 de noviembre de 1994.
+Se resuelve:
