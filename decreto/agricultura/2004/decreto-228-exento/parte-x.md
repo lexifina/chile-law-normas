@@ -1,0 +1,1 @@
+Declárase de denuncia obligatoria e incorpórase al decreto de Agricultura Nº 249, de 1996, las enfermedades de la familia de las abejas denominadas Pequeño Escarabajo de la Colmena (Aethina tumida) y Acariásis Asiática.
