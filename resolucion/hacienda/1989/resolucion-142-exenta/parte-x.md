@@ -1,0 +1,1 @@
+Desígnase al abogado señor Alvaro Enrique Martínez Vargas, Rut. 7.432.283-2, grado 8° EU. Nivel III del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la IV Región.
