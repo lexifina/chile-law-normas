@@ -1,0 +1,2 @@
+APRUEBA REGLAMENTO DEL DECRETO CON FUERZA DE LEY 211, DE 1960, RELATIVO A LA CORPORACION DE FOMENTO DE LA PRODUCCION
+Núm. 473.- Santiago, 14 de Julio de 1960.- Visto: lo dispuesto en el decreto con fuerza de ley N.o 211, de 1960, y lo propuesto por la Corporación de Fomento de la Producción en oficio N.o 6,715, del 30 de Junio último, Apruébanse las siguientes normas para facilitar la aplicación de los artículos 1.o, 2.o, 4.o, 5.o y 7.o del decreto con fuerza de la ley N.o 211, de 1960:
