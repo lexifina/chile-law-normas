@@ -1,0 +1,1 @@
+Artículo único: Derógase, a partir de la fecha de publicación de este Decreto en el Diario Oficial, el Decreto Supremo del Ministerio de Obras Públicas N° 1.428, de fecha 31 de diciembre de 1974, suscrito además por el Ministro de Defensa Nacional, que aprobó el "Reglamento de Control de Explosivos para el Ministerio de Obras Públicas".
