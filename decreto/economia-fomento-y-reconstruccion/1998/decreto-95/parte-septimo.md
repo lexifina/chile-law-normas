@@ -16,7 +16,7 @@ Latitud - Longitud
 Camino a Aeródromo 22°55' - 68°04'30"
 Canales de Río Vilama 22°54'50" - 68°11'
 Camino San Pedro Toconao 22°55' - 68°12'
-Camino de San Pedro al Sur 22°55'50' - 68°12'
+Camino de San Pedro al Sur 22°55'50'' - 68°12'
 Ruta 23 22°55'50" - 68°13'30"
 Ruta 23 22°56' - 68°14'30"
 Línea Telefónica 22°56' - 68°18'
@@ -32,7 +32,7 @@ Línea de Teléfono 22°29' - 68°51'30"
 Ruta CH-23 a San Pedro de Atacama 22°29'30" - 68°51'30"
 Ruta Sierra Gorda Calama 22°30' - 68°51'30"
 Ruta 21 a Chiu 22°26' - 68°52'
-Ferrocarril Antofagasta - Bolivia 22°25'30" - 68°54"
+Ferrocarril Antofagasta - Bolivia 22°25'30" - 68°54' "
 Línea Telefónica 22°25'30" - 68°55'30"
 Ruta 24 22°25'30" - 68°55'30"
 Camino Acceso a Chuquicamata 22°25'30" - 68°55'30"
