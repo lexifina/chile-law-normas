@@ -1,0 +1,1 @@
+Décimo quinto: Los titulares de permisos que posean la calidad de artesanales deberán cumplir todas v cada una de las normas de esta Ordenanza aun cuando se encuentren exentos del pago de derechos municipales por extracción de áridos.

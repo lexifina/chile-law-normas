@@ -1,0 +1,1 @@
+Sexto: El dueño del camión que transporte áridos y el conductor del mismo serán solidariamente responsables de toda multa impuesta en caso de ser sorprendido un camión circulando por la Comuna cargado de áridos s n contar con su respectiva guía.
