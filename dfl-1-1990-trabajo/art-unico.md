@@ -47,7 +47,7 @@ Oficiales Administrativos II 19 18
 Oficiales Administrativos III 20 22
 Oficiales Administrativos III 21 20
 Oficiales Administrativos III 22 47
-Oficiales Administrativo III 23 1
+Oficiales Administrativos III 23 1
 Oficiales Administrativos IV 25 3
 AUXILIARES
 Auxiliares I 21 3
@@ -72,35 +72,48 @@ Jefe Departamento Crédito 6 1
 Jefe Departamento Administrativo 6 1
 Jefe Departamento Contabilidad 6 1
 Jefe Departamento Tasaciones 6 1
-Jefe Sub-Departamento Crédito 10 1
-Jefe Sub-Departamento Contabilidad 10 1
-Jefe Sub-Departamento Personal 10 1
+Jefe de Subdepto. Recursos Humanos 8 1
+Jefe de Subdepto. Presupuestos 8 1
+Jefe de Subdepto. Unidades de
+Crédito 8 1
+Jefe de Subdepartamento Informática 8 1
+Administradores 10 4
 Administradores 11 4
 Administradores 12 7
-Administradores 13 7
+Administradores 13 4
 Visitador Jefe 13 1
 PROFESIONALES
 Profesional 6 1
 TECNICOS
+Técnicos 9 2
+Técnicos 10 6
 Técnicos 12 2
+Técnicos 13 4
 Técnicos 14 6
 Técnicos 15 8
 Técnicos 16 10
 Técnicos 17 10
 Técnicos 18 19
 ADMINISTRATIVOS
+Admnistrativos 12 10
+Administrativos 13 8
 Administrativos 14 9
+Administrativos 14 6
 Administrativos 15 11
-Administrativos 16 14
+Administrativos 15 3
+Administrativos 16 13
 Administrativos 17 14
 Administrativos 18 17
 Administrativos 19 18
 Administrativos 20 22
 Administrativos 21 20
-Administrativos 22 47
+Administrativos 21 5
+Administrativos 22 32
 Administrativo 23 1
 Administrativos 25 3
 AUXILIARES
+Auxiliares 19 3
+Auxiliares 20 3
 Auxiliares 21 3
 Auxiliares 22 5
 Auxiliares 23 7
@@ -121,12 +134,16 @@ e) Desempeño de a lo menos 10 años en la Administración del Estado en cargos 
 2) Planta de Profesionales:
 Título Profesional de Abogado, con una experiencia de 2 años en la Administración Pública o 5 años en el sector privado.
 3) Planta de Técnicos: Alternativamente
-a) Título de Técnico otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste.
-b) Título de Técnico otorgado por un establecimiento de Educación Media Técnico-Profesional.
-c) Haber aprobado a lo menos 4 semestres de una carrera profesional impartida por un Establecimiento de Educación Superior o reconocido por éste.
-d) Dos cargos de grado 14, cuatro cargos de grado 15, seis cargos de grado 16, siete cargos de grado 17 y diez y seis cargos de grado 18 requerirán:
-Haber aprobado el curso de Perito Tasador de acuerdo a lo dispuesto en el Artículo 23 del DFL. N° 16 de 1986 del Ministerio del Trabajo y Previsión Social.
+a) Un cargo grado 9 y tres cargos grado 10 requerirán título profesional o técnico en las áreas de auditoría o contabilidad, con desempeño en el área de 5 años, a lo menos.
+b) Un cargo grado 9 y tres cargos grado 10 requerirán título de Perito Tasador otorgado por la Escuela de Tasadores de la Dirección General de Crédito Prendario, en conformidad a lo establecido en el artículo 23 del decreto con fuerza de ley N° 16, de 1986, del Ministerio del Trabajo y Previsión Social, con desempeño en el área de 5 años a lo menos.
+c) Dos cargos grado 13 requerirán título técnico o profesional en el área de informática o computación, con desempeño en el área de 2 años a lo menos.
+d) Un cargo grado 12, dos cargos grado 14, cuatro cargos grado 15, seis cargos grado 16, siete cargos grado 17 y dieciséis cargos grado 18 requerirán título de Perito Tasador otorgado por la Escuela de Tasadores de la Dirección General de Crédito Prendario, en conformidad a lo establecido en el artículo 23 del decreto con fuerza de ley N° 16, de 1986, del Ministerio del Trabajo y Previsión Social.
+e) Un cargo grado 12, dos cargos grado 13, cuatro cargos grado 14, cuatro cargos grado 15, cuatro cargos grado 16, trse cargos grado 17 y 3 cargos grado 18 requerirán alternativamente:
+- Título de Técnico o Contador, otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste.
+- Título de Técnico o Contador, otorgado por un establecimiento de Educación Media Técnico-
+Profesional del Estado o reconocido por éste.
+Haber aprobado, a lo menos, 4 semestres de una carrera profesional impartida por un establecimiento de Educación Superior del Estado o reconocido por éste.
 4) Planta de Administrativos:
-a) Licencia de Educación Media o equivalente
+a) Licencia de Educación Media o equivalente b) Seis cargos grado 12, cuatro cargos grado 13, cuatro cargos grado 14, tres cargos grado 15 y un cargo grado 16, requerirán licencia de educación media o equivalente y, a lo menos, 5 años de experiencia en el Servicio en funciones de depositarios de garantías prendarias las que serán certificadas por el Director General del Crédito Prendario.
 5) Planta de Auxiliares:
-a) Haber aprobado la Educación Básica
+a) Haber aprobado la Educación Básica.
