@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Rubén Schindler Contardo, Coronel de Carabineros, Ministro de Minería subrogante.- Alfredo Prieto Bafalluy, Ministro de Educación Pública subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Bonifacio Arturo Neira Moraga, Teniente Coronel (I) de Carabineros, Subsecretario de Minería suplente.
