@@ -1,0 +1,1 @@
+Artículo único.- Establécese una cuota de captura de Merluza del sur Merluccius australis para aguas interiores en el área marítima comprendida entre el paralelo 41°28,6' L.S. y el límite sur de la X, ascendente a 495 toneladas, para el mes de enero de 2002, la cual se imputará a la cuota global anual de captura a ser autorizada para la mencionada área de pesca.
