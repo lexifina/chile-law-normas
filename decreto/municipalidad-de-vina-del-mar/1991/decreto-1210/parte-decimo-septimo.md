@@ -1,0 +1,1 @@
+Artículo décimo séptimo.- Sin perjuicio de las prohibiciones establecidas en el presente párrafo en las zonas de parquímetros deberán respetarse estrictamente todos y cada una de las prohibiciones de detención y/o estacionamiento contemplados en la Ley de Tránsito.
