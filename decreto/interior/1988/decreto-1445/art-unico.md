@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el decreto supremo No. 804, de 1982, de este Ministerio, en la siguiente forma:
+Agrégase como inciso final del artículo 28°, del citado decreto supremo, el siguiente:
+"No obstante lo dispuesto en el inciso primero de este artículo, las municipalidades podrán alzar la prohibición de gravar el inmueble, por el solo hecho de haberse extinguido la deuda hipotecaria proveniente de la obligación de pago del precio de venta de la vivienda o infraestructura sanitaria. El alzamiento tendrá por objeto permitir la postulación al subsidio que reglamenta el sistema General Unificado de Subsidio Habitacional o la Obtención de crédito hipotecario que otorguen entidades del sistema financiero.
