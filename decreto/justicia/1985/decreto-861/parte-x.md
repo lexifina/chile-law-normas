@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutualista Circulo de Submarinistas y Buzos en Retiro FF.AA. de Talcahuano", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio al instrumento protocolizado bajo el No. 142, con fecha 08 de agosto de 1984 y la escritura pública otorgada el 24 de Julio de 1985, ambos ante el Notario Público de Talcahuano, don Renato Laemmermann Monsalves.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
