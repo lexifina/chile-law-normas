@@ -23,7 +23,8 @@ San Diego Alameda Carlos Silva
 Vildósola
 Gran Avenida Carlos Silva
 Vildósola El Parrón
-En el caso de la Avenida Independencia, la exclusividad de esta última vía sólo operará para las pistas de circulación con sentido norte sur. EJE VICUÑA MACKENNA
+En el caso de la Avenida Independencia, la exclusividad de esta última vía sólo operará para las pistas de circulación con sentido norte sur.
+EJE VICUÑA MACKENNA
 Vía Desde Hasta
 Vicuña Departamental Libertador Bernardo
 Mackenna O'Higgins (Alameda)
