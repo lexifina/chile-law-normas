@@ -1,0 +1,1 @@
+Artículo quinto: Mientras se dicten los instrumentos necesarios para la aplicación de este decreto con fuerza de ley, el personal sometido a sus disposiciones mantendrá, transitoriamente, sus respectivos sistemas de remuneraciones, sin perjuicio de efectuarse las reliquidaciones correspondientes una vez que ello ocurra.
