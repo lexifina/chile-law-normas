@@ -1,0 +1,4 @@
+ESTABLECE RETIRO DE CERTIFICADOS DE INSCRIPCION EN EL REGISTRO NACIONAL DE SERVICIOS DE TRANSPORTE PUBLICO DE PASAJEROS A BUSES QUE INCUMPLAN NORMAS DE EMISIONES Y SEGURIDAD
+Núm. 75.- Santiago, 25 de junio de 1996.- Visto: La Ley N° 19.011, el artículo 98 de la Ley N° 18.290, D.S.
+N° 212/92, D.S. N° 4/94, ambos del Ministerio de Transportes y Telecomunicaciones;
+R e s u e l v o:
