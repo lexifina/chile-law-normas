@@ -1,0 +1,1 @@
+Anótese e infórmese al Sr. Intendente Regional de la Octava Región del Bío Bío publíquese en el Diario Oficial de la República, transcríbase a los Departamento Municipales pertinentes y archívese.- Rosauro Martínez Labbé, Alcalde de Chillán.- Carlos Bustamante Muñoz, Secretario Municipal (S).
