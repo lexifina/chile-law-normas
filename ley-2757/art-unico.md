@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Mary Selmer, viuda del teniente-coronel asimilado, don Víctor Lindholm, derecho a gozar de la pension de montepío militar que la lei otorga a la familia de un teniente-coronel de Ejército.
