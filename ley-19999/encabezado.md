@@ -1,0 +1,4 @@
+LEY NUM. 19.999
+ESTABLECE NORMAS RELATIVAS AL MEJORAMIENTO DE LA GESTION INSTITUCIONAL DEL MINISTERIO DE RELACIONES EXTERIORES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
