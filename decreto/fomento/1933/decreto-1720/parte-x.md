@@ -1,0 +1,1 @@
+Apruébase el adjunto cuaderno que contiene las "Normas Chilenas para el Cálculo y la Construcción de Obras de Hormigón Armado", a las cuales deberán ceñirse los trabajos de esta naturaleza que realice la Dirección General de Obras Públicas.
