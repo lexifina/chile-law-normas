@@ -1,0 +1,1 @@
+Artículo 3.- En lo referente a las exigencias de estacionamientos para las diversas actividades permitidas en el macro sector consultado en el territorio de la presente modificación, se estará a lo establecido en la Ordenanza Local del Plan Regulador Comunal vigente.
