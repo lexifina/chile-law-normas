@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Modesto Collados Nuñez, Ministro de Economía, Fomento y Reconstrucción.- Sergio O. Jarpa R., Ministro del Interior.- Miguel A. Poduje Sapiaín, Ministro de la Vivienda y Urbanismo.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud.- Jorge Valenzuela Durán, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción.
