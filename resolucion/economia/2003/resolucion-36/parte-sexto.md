@@ -1,0 +1,1 @@
+Artículo sexto: Una vez que la concesión o autorización sea otorgada, el Servicio dictará, en mérito de la resolución que aprobó el Plan de Manejo de Residuos, una resolución que autorizará el uso de mangas plásticas para la fijación de recursos al sustrato.

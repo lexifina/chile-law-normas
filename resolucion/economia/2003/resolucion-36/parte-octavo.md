@@ -1,0 +1,1 @@
+Artículo octavo: Delégase en los Directores Regionales de Pesca, la facultad de aprobar el Plan de Manejo de Residuos, y, en su virtud, autorizar la utilización de mangas plásticas para la fijación de recursos al sustrato, a que se refieren los artículos quinto y sexto de la presente resolución.
