@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de la Esperanza Joven", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de junio y 18 de octubre de 1996, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot y don Raúl Cifuentes Arce, suplente del anterior, respectivamente.
