@@ -1,0 +1,2 @@
+1.- Autorízase el funcionamiento del Terminal de Buses No Urbano, ubicado en calle Sargento Aldea No. 687 de la comuna de Vallenar, III Región, perteneciente al señor Rolando Herrera Rivera, RUT 2.754.758-3.
+2.- El propietario del terminal anteriormente indicado deberá dar cumplimiento a lo establecido en la Ordenanza Local, publicada con fecha 15 de marzo de 1986, que conforme a lo señalado en el Art. 3° transitorio del DS 94/84, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, dictó la Municipalidad de Vallenar.
