@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese por gracia a doña Clorinda Calvo viuda de Peña, i a sus menores hijos don Salustio, don Edmundo, don Cárlos, don Luis, don Julio, don Alfredo, don Alberto i doña Margarita Peña una pension mensual de treinta pesos, de que disfrutarán con arreglo a la lei de montepío militar.
