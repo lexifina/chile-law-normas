@@ -1,0 +1,1 @@
+Desígnase por un período de cinco años, a contar de esta fecha, a don Jorge Muller Arriagada, para desempeñar el cargo de Consejero de la Honorable Junta General de Aduanas, en representación de la Sociedad Nacional de Agricultura.
