@@ -1,0 +1,4 @@
+Ley núm. 10,208
+CONCEDE A LAS PERSONAS QUE INDICA, PARIENTES DE DON ANGEL GUSTAVO ROJAS, UNA PENSION MENSUAL CUYO MONTO Y CARACTERISTICAS SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
