@@ -1,0 +1,1 @@
+Modifícase la Resolución N° 911 de este Servicio de fecha 11 de Mayo de 1995, en orden a dejar sin efecto el nombramiento de don Rex Augustus Bryngelson, en calidad de Inspector Ad-Honorem, Categoría Guía de Pesca, por haberse incurrido en un error en su nombramiento.
