@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Toda fábrica, taller o establecimiento industrial que ocupe cincuenta o mas mujeres mayores de diociocho años, deberá disponer de una sala, especialmente acondicionada para recibir en las horas de trabajo a los hijos de las obreras durante el primer año de edad.
