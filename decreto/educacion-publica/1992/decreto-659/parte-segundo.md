@@ -1,0 +1,1 @@
+Artículo segundo: Para el cumplimiento de lo señalado anteriormente, la información que deban remitir los establecimientos en dicho mes, de acuerdo a lo dispuesto en el artículo 14° del mismo cuerpo legal, deberá entregarse a los respectivos Departamentos Provinciales de Educación antes del día 2 de diciembre de 1992.

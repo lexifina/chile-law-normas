@@ -1,0 +1,1 @@
+Artículo primero: No obstante lo dispuesto en el inciso segundo del artículo 18° del Decreto Supremo de Educación N° 8.144, de 1980, las subvenciones a los establecimientos de enseñanza correspondientes al mes de diciembre de 1992, se pagarán a contar del día 22 de ese mes.
