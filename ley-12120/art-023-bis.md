@@ -1,0 +1,1 @@
+Artículo 23 bis.- En los casos en que la base imponible de los impuestos del Título I, esté constituida por el precio de venta al público, se entenderá por éste el fijado por la autoridad competente, o el que en su defecto determine el Servicio de Impuestos Internos.
