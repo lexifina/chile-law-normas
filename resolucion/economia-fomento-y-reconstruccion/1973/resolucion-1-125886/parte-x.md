@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia de la Cooperativa de Servicios de Veraneo, Recreación y Descanso "Las Cruces" Limitada, de Santiago.
+2º.- Apruébanse los estatutos de la citada cooperativa, en los términos en que da testimonio el documento privado protocolizado en el Registro del notario de Santiago don Juan Watkins O'Neill, con fecha 30 de Agosto de 1973, y 3º.- La cooperativa de la referencia deberá iniciar sus operaciones sociales dentro del plazo de 90 días contados desde la fecha de publicación de la presente resolución en el Diario Oficial.
