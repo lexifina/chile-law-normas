@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Corporación de Educación Biperce", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de abril de 1997, 22 de julio de 1999, 29 de agosto de 2000 y 14 de noviembre de 2000, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
