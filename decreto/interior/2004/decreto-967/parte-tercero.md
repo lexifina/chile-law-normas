@@ -1,0 +1,2 @@
+Artículo tercero: Para efectos de la entrega de la donación referida, se comisiona al Director de la Oficina Nacional de Emergencia del Ministerio del Interior, Dr. Alberto Maturana Palacios, RUT Nº 4.184.149-4.
+Durante su permanencia en el extranjero el funcionario antes individualizado conservará la propiedad de su cargo, percibiendo sus rentas en moneda nacional. El pago del viático que proceda será de cargo de la Oficina Nacional de Emergencia del Ministerio del Interior, y se imputará al item 21-05-002 del presupuesto de dicho servicio.
