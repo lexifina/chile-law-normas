@@ -1,0 +1,1 @@
+ARTICULO 2°.- Las obligaciones y derechos que a la fecha de vigencia de este decreto con fuerza de ley tenga pendiente Hospital de Carabineros "General Humberto Arriagada Valdivieso", que que hayan sido contraídas o adquiridos con carrgo a la cuenta indicada en el artículo anterior serán de cumplimiento del Fondo, con la aprobación previa de su administrador.
