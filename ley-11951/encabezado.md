@@ -1,0 +1,3 @@
+DESIGNA AL DR. EXEQUIEL GONZALEZ CORTES COMO CONSEJERO VITALICIO DEL SERVICIO DE SEGURO SOCIAL Y DEL SERVICIO NACIONAL DE SALUD
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
