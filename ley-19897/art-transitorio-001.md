@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El artículo 1º de estaley entrará en vigencia a contar del 1 de diciembre del año 2003 para el azúcar y a contar del 16 de diciembre del año 2003 para el trigo y la harina de trigo.
