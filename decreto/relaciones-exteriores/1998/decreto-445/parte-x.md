@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Reino de España sobre Cooperación en Materia de Prevención del Uso Indebido y el Control del Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito el 12 de noviembre de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
