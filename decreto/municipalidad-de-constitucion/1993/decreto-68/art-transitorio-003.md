@@ -1,0 +1,1 @@
+Artículo 3º transitorio: Deróguese la Ordenanza Municipal de Ferias Libres y de Chacareros aprobada mediante Decreto Alcaldicio 288/A del 10 de Septiembre de 1991 dictada por la Ilustre Municipalidad de Constitución.
