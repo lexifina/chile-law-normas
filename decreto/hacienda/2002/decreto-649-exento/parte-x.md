@@ -1,0 +1,1 @@
+Modifícase el decreto exento de Hacienda Nº 589 de 17 de octubre de 2002 en el sentido de establecer que la fecha de inicio de la 39ª Feria Internacional de la Región del Maule "Fital'2003" será el 27 de marzo de 2003 y no el día 28 de marzo de 2003, como se indica en el aludido decreto.
