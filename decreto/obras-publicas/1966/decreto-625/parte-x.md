@@ -1,0 +1,2 @@
+Modifícase el artículo 8º, inciso primero del Reglamento para Contratos de Obras Públicas, aprobado por decreto N° 1.340, de 8 de Octubre de 1965, el que quedará como sigue:
+"Para obras cuyo monto no exceda de 20 sueldos vitales anuales del departamento de Santiago, habrá Registro de Obras Menores y de Especialidades. Estos Registros serán llevados en las Direcciones o en cada una de las Zonales y tendrán las subdivisiones que la Dirección General de Obras Públicas estime conveniente establecer."
