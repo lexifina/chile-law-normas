@@ -1,0 +1,9 @@
+DETERMINA ORGANISMOS PUBLICOS Y PRINCIPALES ACTIVIDADES PRIVADAS QUE ESTARAN REPRESENTADAS EN EL CONSEJO REGIONAL DE DESARROLLO (COREDE)
+(Resolución)
+Núm. 2.- Concepción, 09 de Junio de 1987.- Considerando:
+1. Que a esta Comisión corresponde designar a los cinco organismos de los sectores económico, social y cultural de la Administración del Estado o empresas en que éste tenga participación mayoritaria, que estarán representados en el Consejo Regional de Desarrollo durante los próximos cuatros años.
+2. Que, asimismo, corresponde a esta Comisión determinar las principales actividades privadas que se ejercen en la Región, dentro de los estamentos empresarial, laboral, profesional, cultural y de fomento al desarrollo social y económico, estableciendo el número de representantes que cada estamento tendrá derecho a elegir.
+3. Que se ha tenido en cuenta, para efectuar las determinaciones anteriores, las características de esta Región, los factores que establece la Ley en su art. 5°, los informes remitidos por la Secretaría Regional de Planificación y Coordinación y Secretaría Regional Ministerial del Trabajo de la Región del Biobío y los antecedentes presentados por los organismos interesados de los estamentos profesional, cultural y de fomento al desarrollo social y económico, atendiendo al llamado efectuado por esta Comisión mediante Resolución Exenta No.
+1, de 21 de abril de 1987, publicada en los diarios "El Sur" de Concepción y "La Tercera de la Hora" de Santiago con fecha 26 del mismo mes y año.
+4. Que de acuerdo con lo dispuesto por la Ley Orgánica Constitucional sobre la materia, el Consejo Regional de Desarrollo de la Región del Biobío estará integrado por representantes del sector público y representantes del sector privado, en número de 13 y 22 respectivamente. Vistos: Lo dispuesto por los arts. 2°, 3° 4°, 5°, 8°, 7°, 8° y 15° de la Ley No. 18.005, Orgánica Constitucional de los Consejos Regionales de Desarrollo.
+Se resuelve:

@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Eduardo Ibáñez Tillería, Brigadier General, Intendente Región del Biobío.- Ana Espinoza Daroch, Ministro I. Corte de Apelaciones Concepción.- Oscar Aedo Cid, Contralor Regional del Biobío.
