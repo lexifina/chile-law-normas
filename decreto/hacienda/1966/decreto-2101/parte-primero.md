@@ -1,0 +1,1 @@
+Artículo primero.- Las sociedades anónimas responsables del pago del impuesto del 7,5% establecido en el artículo 99 de la ley N.o 16.250 y sus modificaciones, deberán declarar y pagar dicho tributo, en una sola cuota, dentro del plazo en que deban presentar su declaración anual de renta por el mismo ejercicio a que corresponda la utilidad gravada con el impuesto mencionado.
