@@ -1,0 +1,3 @@
+Articulo XI
+Los Gobiernos de Chile y del Brasil se comprometen a considerar conjuntamente los problemas que puedan surgir durante la vigencia del presente Convenio en cuanto al alcance de sus disposiciones en presencia de las normas que se establezcan para una Organización Internacional de Comercio Mundial o Continental, a fin de dar a dichos problemas las soluciones que mejor convengan a sus comunes intereses en armonía con las citadas normas.
+to al alcance de sus disposiciones en presencia de las normas que se establezcan para una Organización Internacional de Comercio Mundial o Continental, a fin de dar a dichos problemas las soluciones que mejor convengan a sus comunes intereses en armonía con las citadas normas.
