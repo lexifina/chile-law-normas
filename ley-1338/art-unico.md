@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para invertir, conforme a lo dispuesto en la lei núm. 1,011, de 23 de Enero de 1898, hasta la cantidad de un millon quinientos sesenta i cuatro mil setecientos noventa i dos pesos en la conclusion de los trabajos de agua potable de Peñuelas.
