@@ -1,0 +1,1 @@
+Artículo tercero: El Ministerio de Minería, por intermedio de su Oficina de Presupuestos, pondrá a disposición de la Compañía Minera Nacional Limitada, fondos globales a rendir cuentas, para la ejecución del proyecto contratado.
