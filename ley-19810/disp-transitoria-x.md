@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que irrogue esta ley durante el año 2002 se financiará con cargo al presupuesto del Ministerio de Justicia aprobado para dicho año, y en los años posteriores se considerará en los respectivos presupuestos anuales.

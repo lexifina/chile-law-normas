@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que establece el sistema de jueces de turno y de dedicación exclusiva en materia penal e introduce modificaciones a la tramitación de la segunda instancia en materia penal
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del artículo 1º, números 3), 6) y 8) y del artículo 2º, y por sentencia de 7 de mayo de 2002, declaró:
+1. Que las disposiciones contenidas en el artículo 1º, números 3), 6) - artículos 66 bis, 66 bis A y 66 bis C- y 8), y en el artículo 2º, del proyecto remitido, son constitucionales.
+2. Que este Tribunal no se pronuncia sobre las disposiciones contempladas en el artículo 1º, número 6) - artículo 66 bis B-, del proyecto remitido, por versar sobre materias que no son propias de ley orgánica constitucional.
+Se deja constancia que las disposiciones sometidas a control, contempladas en el artículo 1º, Nº 6), del proyecto, corresponden a los artículos 66 ter, 66 ter A, 66 ter B y 66 ter C), de la Ley Nº 19.810, según se desprende de los antecedentes que se han proporcionado con posterioridad a este Tribunal, y son los que fueron objeto de su control de constitucionalidad.
+Santiago, mayo 20 de 2002.- Rafael Larraín Cruz, Secretario.
