@@ -1,0 +1,1 @@
+Artículo Ñ.- Auméntase, a contar del 1.o de Octubre de 1972, en el mismo porcentaje indicado en el artículo A de esta ley, el monto mínimo de las pensiones de gracia a que se refiere el artículo 26 de la ley N.o 17.654.

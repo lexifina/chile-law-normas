@@ -1,0 +1,1 @@
+Artículo T.- Las pensiones y montepíos tendrán, provisionalmente, por el mes de Octubre de 1972, como reajuste un porcentaje equivalente a la variación que registra el índice de precios al consumidor entre el 1° de Enero y el 30 de Septiembre de 1972.
