@@ -1,0 +1,1 @@
+Artículo tercero: Los valores recaudados por concepto del otorgamiento de los documentos indicados en el artículo anterior constituirán ingresos propios de la Policía de Investigaciones de Chile, los cuales ingresarán al presupuesto de esta Institución.
