@@ -1,1 +1,0 @@
-Por Resolución Exenta N° 46 de 13 de Enero de 1995, autorízase a la sociedad chilena Pullman Cargo S.A. para efectuar transporte internacional terrestre de pasajeros entre Viña del Mar-Valparaíso-Santiago (Chile) y Mendoza (Argentina), por el paso fronterizo Cristo Redentor (Sistema Cristo Redentor), efectuando Una Frecuencia Diaria de ida y vuelta.-
