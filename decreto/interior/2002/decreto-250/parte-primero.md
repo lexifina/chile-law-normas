@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe, derivada de la presencia del fenómeno de la Marea Roja, las localidades de Raúl Marín Balmaceda, Melimoyu y Santo Domingo de la comuna de Puerto Cisnes y las localidades de Melinka y Repollal de la comuna de Las Guaitecas, de la provincia de Aysén, XI Región.
