@@ -1,0 +1,2 @@
+PROGRAMA DEL FONDO UNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTIA, PARA EL EJERCICIO DEL AÑO 1996 Núm. 194.- Santiago, diciembre 6 de 1995.- Vistos: lo dispuesto en los artículos 21 y 23 del D.F.L. N° 150, de 1981, del Ministerio del Trabajo y Previsión Social; el artículo 1° de la Ley N° 18.418; el artículo 3° de la Ley N° 19.392; el artículo 7° de la Ley N° 19.355; la Ley N° 19.430 sobre Presupuestos del Sector Público para el año 1996; el D.S. N° 654, de 1994, del Ministerio del Interior, y lo informado por la Superintendencia de Seguridad Social.
+D e c r e t o:
