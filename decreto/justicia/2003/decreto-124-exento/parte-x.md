@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Señoras de Oficiales de la Armada de Chile", la que también podrá usar el nombre de fantasía "Fundación Blanca Estela", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de mayo de 2002 y 12 de noviembre de 2002, otorgadas en la Notaría Pública de Viña del Mar, de don Gilberto Harris Dazarola.
