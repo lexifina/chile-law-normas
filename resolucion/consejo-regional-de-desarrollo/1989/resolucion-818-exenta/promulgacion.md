@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese en el Diario Oficial, comuníquese a la Municipalidad de San Pablo y archívese.- Julio Maiers Pardo, Intendente Regional y Presidente Consejo Regional Desarrollo, X Región "Los Lagos".- Alberto Berndt Bahamondes, Secretario Ejecutivo, Consejo Regional Desarrollo.
