@@ -1,0 +1,1 @@
+1.- Acéptase a contar desde el 11 de marzo de 1990, la renuncia presentada por la señora María Teresa Cañas Pinochet al cargo de Directora Nacional del Servicio Nacional de Geología y Minería, en el que fue designada por Decreto Supremo No. 34 de 02 de Mayo de 1977.
