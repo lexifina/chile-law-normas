@@ -1,0 +1,1 @@
+Artículo 14°.- Toda infracción a estas disposiciones podrá, además, ser sancionada por la Dirección de Vialidad, en conformidad al Párrafo VI del Título III del Decreto N° 294, de 1984, del Ministerio de Obras Públicas.
