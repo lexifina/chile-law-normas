@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Sexagésima Novena Exposición Agrícola, Ganadera e Industrial de Osorno, organizada por la Asociación Gremial de Empresarios Agrícolas "Sociedad' Agrícola y Ganadera de Osorno", que se realizará en esa ciudad del 16 al 22 de Noviembre de 1992, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecida en la Ley No. 11.534.
