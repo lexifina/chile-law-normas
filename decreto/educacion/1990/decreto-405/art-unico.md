@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 11 de Marzo de 1990, la renuncia voluntaria presentada a su cargo de Rector de la Universidad del Norte, por don Yerko Rogelio Torrejón Koscina, RUT No. 4.419.482-1.
