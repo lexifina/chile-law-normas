@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los diez y siete días del mes de Mayo de mil novecientos sesenta y uno.- J. ALESSANDRI R. - Enrique Ortúzar Escobar.
