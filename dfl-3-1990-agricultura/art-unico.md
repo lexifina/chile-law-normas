@@ -4,8 +4,7 @@ SITUACION ACTUAL
 _____________________________________________________
 ESCALAFON / CARGOS NIVEL GRADO N° CARGOS
 _____________________________________________________
-I.- CARGOS DE EXCLUSIVA CONFIANZA
-JEFE SUPERIOR DEL SERVICIO
+I.- CARGOS DE EXCLUSIVA CONFIANZA JEFE SUPERIOR DEL SERVICIO
 Director Nacional IV 3 1
 II.- CARGOS DE CARRERA
 DIRECTIVOS SUPERIORES
@@ -242,9 +241,10 @@ Subdirector de Desarrollo Rural 4 1
 Jefe Departamento Fiscalía 4 1
 Jefes Departamento 5 5
 Directores Regionales 5 12
+Director Regional 5 1
 Jefes Departamento 6 7
 ____
-27
+28
 II.- CARGOS DE CARRERA
 Jefes de Oficina 9 29
 Jefes de Oficina 10 6
@@ -254,6 +254,8 @@ ____
 42
 PROFESIONALES
 Profesional 4 1
+Profesionales 5 9
+Profesionales 6 8
 Profesionales 6 17
 Profesionales 7 19
 Profesionales 8 21
@@ -270,11 +272,16 @@ Profesionales 18 4
 Profesionales 19 3
 Profesional 20 1
 _____
-275
+292
 TECNICOS
+Técnicos 9 5
+Técnicos 10 6
 Técnicos 10 4
+Técnicos 11 10
 Técnicos 11 1
+Técnicos 12 5
 Técnicos 12 4
+Técnicos 13 4
 Técnicos 13 2
 Técnicos 14 8
 Técnicos 15 18
@@ -286,7 +293,7 @@ Técnicos 20 47
 Técnicos 21 9
 Técnico 22 1
 _____
-199
+229
 ADMINISTRATIVOS
 Administrativos 14 11
 Administrativos 15 15
@@ -318,27 +325,20 @@ ______________________________________________________
 TOTAL CARGOS PLANTA 896
 ______________________________________________________
 Para el ingreso y promoción a los cargos contemplados en las plantas indicadas, se exigirán los requisitos que en cada caso se señalan:
-CARGOS DE EXCLUSIVA CONFIANZA
-El cargo de Jefe Departamento Fiscalía requiere el título de Abogado.
-CARGOS DE CARRERA
-PLANTA DE DIRECTIVOS
-Directivos grados 9° al 12°.
+CARGOS DE EXCLUSIVA CONFIANZA El cargo de Jefe Departamento Fiscalía requiere el título de Abogado.
+CARGOS DE CARRERA PLANTA DE DIRECTIVOS Directivos grados 9° al 12°.
 a) Título profesional otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste, y ejercicio profesional de tres años con, a lo menos, uno en funciones de Jefatura, o
 b) Desempeño de, a lo menos, ocho y diez años en cargos de la planta de Técnicos o Administrativos, respectivamente, o en cargos que hubieren pertenecido a escalafones que han pasado a integrar estas plantas y, para ambos casos, curso de gestión directiva de 90 horas a lo menos.
-PLANTA DE PROFESIONALES
-Título Profesional otorgado por un Establecimiento de Educación del Estado o reconocido por éste.
+PLANTA DE PROFESIONALES Título Profesional otorgado por un Establecimiento de Educación del Estado o reconocido por éste.
 Para ingresar o ser ascendido a grado 12° se exigirá a lo menos, alternativamente:
-a) Título profesional de una carrera de diez semestres o más, otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste.
+a) Título profesional de una carrera de ocho semestres o más, otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Título profesional otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste, y seis años de antigüedad en la Institución, dos de los cuales deberán ser en el grado inmediatamente inferior.
 Para ingresar o ser ascendido al grado 15° se exigerá a lo menos, alternativamente:
 a) Título profesional de una carrera de diez semestres o más, otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Título profesional otorgado por un Establecimiento de Educación Superior del Estado o reconcido por éste, y tres años de antiguedad en la Institución, uno de los cuales deberá ser en el grado inmediatamente inferior.
-PLANTA DE TECNICOS
-Alternativamente:
+PLANTA DE TECNICOS Alternativamente:
 a) Título de Técnico otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Título de Técnico otorgado por un Establecimiento de Educación Media Técnico-Profesional.
 c) Haber aprobado a lo menos cuatro semestres de una carrera profesional universitaria impartida por un Establecimiento de Educación Superior del Estado o reconocido por éste.
-PLANTA DE ADMINISTRATIVOS
-Licencia de Educación Media o equivalente.
-PLANTA DE AUXILIARES
-Haber aprobado la Educación Básica y estar en posesión de Licencia de Conducir Clase A, cuando corresponda.
+PLANTA DE ADMINISTRATIVOS Licencia de Educación Media o equivalente.
+PLANTA DE AUXILIARES Haber aprobado la Educación Básica y estar en posesión de Licencia de Conducir Clase A, cuando corresponda.
