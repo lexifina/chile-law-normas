@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para ordenar la devolucion a la Junta de Beneficencia de la Serena, de las cantidades pagadas por ésta durante el año 1911, por derechos de internacion sobre medicamentos para el Hospital i sobre una carroza para el Cementerio.
