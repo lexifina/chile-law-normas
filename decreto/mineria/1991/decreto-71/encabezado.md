@@ -1,0 +1,4 @@
+DECLARASE LUGAR DE INTERES CIENTIFICO PARA LOS EFECTOS MINEROS, EL TERRENO ADYACENTE QUE SE INDICA AL OCUPADO POR EL OBSERVATORIO SITUADO EN EL CERRO PARANAL, COMUNAS DE ANTOFAGASTA Y TALTAL, II REGION
+Santiago, 2 de Mayo de 1991.- Hoy se decretó lo que sigue:
+Núm. 71.- Visto: Los antecedentes que se acompañan; el Acuerdo Complementario del Convenio entre Chile y la Organización Europea para la Investigación Astronómica del Hemisferio Austral, contenido en el Decreto N° 584, de 1967, del Ministerio de Relaciones Exteriores; los Decretos Supremos N°s. 52, del Ministerio de Minería y de Relaciones Exteriores, y 1, ambos del Ministerio de Minería, de fechas 16 de Mayo de 1986 y 4 de Enero de 1988, respectivamente; lo preceptuado por el artículo N° 17 del Código de Minería y las facultades que me concede el N° 8 del artículo N° 32 de la Constitución Política de la República.
+Decreto:
