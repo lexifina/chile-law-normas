@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Cooperación e Intercambio en Materia de Pesca entre la República de Chile y la República del Ecuador, suscrito el 29 de julio de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
