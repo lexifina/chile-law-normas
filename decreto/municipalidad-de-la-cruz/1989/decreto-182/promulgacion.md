@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional de Valparaíso, Departamento de Tránsito, Departamento de Rentas, Departamento Asesoría Legal, Carpeta Especial, Diario Oficial de la República, Tesorería Municipal, a quienes corresponda, regístrese y archívese.- Sergio Rojas Bustamante, Alcalde.- Manuel Araya Castillo, Secretario Municipal (S).
