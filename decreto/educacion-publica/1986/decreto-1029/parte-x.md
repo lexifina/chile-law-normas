@@ -1,0 +1,3 @@
+1.- Acéptase, a contar desde el 01 de Octubre del presente año, la renuncia voluntaria presentada por don Oscar Enrique Garrido Rojas, Rut Nº 4.189.036-3, al cargo de Rector de la Universidad de Talca, nombrado según Decreto Nº 93/84.
+2.- Desígnase, a contar desde el 01 de Octubre del presente año, en calidad de interino, a don Jorge Ossandón Gaete, Rut Nº 3.637.271-0, Licenciado en Ciencias con mención en Física, como Rector de la Universidad de Talca, cargo vacante según lo señalado en el punto Nº 1 del presente Decreto.
+Déjase establecido que el señor Jorge Ossandón Gaete conservará su actual cargo de Decano de la Facultad de Ciencias de la citada Universidad mientras sirva el presente interinato.
