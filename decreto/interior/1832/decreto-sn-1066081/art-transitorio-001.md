@@ -1,0 +1,1 @@
+1.° Todas las comunidades; corporaciones ó personas que hubiesen adquirido derecho a sepultura en el Panteon, ocurrirán cuando se les avise al director para refrendar sus títulos, quien les designará el lugar que nuevamente, deben ocupar.

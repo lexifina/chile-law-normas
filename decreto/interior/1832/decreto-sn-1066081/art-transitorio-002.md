@@ -1,0 +1,1 @@
+2.° Los derechos que establece este reglamento se reducirán a los precios e indispensables gastos que tuviese el Panteon, cuando se hubiesen concluido las obras que deben perfeccionar este establecimiento.
