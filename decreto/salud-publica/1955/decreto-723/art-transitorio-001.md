@@ -1,0 +1,3 @@
+ARTICULOS TRANSITORIOS
+Artículo 1º Todas las personas que en la actualidad cuentan con autorización de Mecánico para Dentistas o de Laboratoristas Dentales deberán solicitar en el plazo de 90 días, a contar de la fecha de la publicación en el "Diario Oficial" del presente Reglamento, su reinscripción atendiendo lo dispuesto en el artículo 4º, y su incumplimiento será sancionado conforme a lo establecido en el artículo 11.
+Se les otorgará un certificado firmado por el Director General de Salud o su delegado en que constará que el interesado es Laboratorista Dental autorizado y que se encuentra inscrito en conformidad a lo dispuesto por la ley 11,233 y el presente Reglamento.
