@@ -1,0 +1,3 @@
+ORDENA INCLUIR EN EL ARTICULO 2º DEL DECRETO SUPREMO N° 500, DE 1962, EL CRUCE PUBLICO A NIVEL "CENTINELA" DEL RAMAL A PICHILEMU
+Núm. 116.- Santiago, 18 de Noviembre de 1983.- Vistos: Los antecedentes remitidos por las autoridades locales; lo informado por la Empresa de los Ferrocarriles del Estado por oficio D.G.F. N° 2.668 de 7 de Noviembre de 1983; lo dispuesto por la Ley General de Ferrocarriles; el D.F.L. N° 94, de 1960 y sus modificaciones posteriores; lo prescrito en la Ley N° 16.436, y teniendo presente las atribuciones que me confiere el Art. 32 N° 8 de la Constitución Política de la República de Chile,
+Decreto:
