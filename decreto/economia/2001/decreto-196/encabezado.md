@@ -1,0 +1,6 @@
+OFICIALIZA NOMINACION DE MIEMBROS DEL CONSEJO NACIONAL DE PESCA. DEJA SIN EFECTO DECRETO Nº 913, DE 1996
+Núm. 196.- Santiago, 16 de abril de 2001.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº 334 de 1992, Nº 280 del 2000, Nº 71 y Nº 161, ambos del 2001, todos del Ministerio de Economía, Fomento y Reconstrucción; el oficio GAB. PRES. Nº 331, de fecha 29 de marzo del 2001, del Presidente de la República al Presidente del H. Senado; el oficio Nº 17.861 de fecha 11 de abril del 2001 de la Presidencia del Senado a S.E. el Presidente de la República; la ley Nº 10.336.
+Considerando:
+Que el artículo 146 de la Ley General de Pesca y Acuicultura, dispone que el Presidente de la República deberá oficializar la nominación definitiva de los miembros titulares y suplentes del Consejo Nacional de Pesca.
+Que mediante DS Nº 71 y Nº 161, ambos del 2001, del Ministerio de Economía, Fomento y Reconstrucción, se oficializó dicha nominación, con excepción de los consejeros señalados en el inciso 2º Nº 4 del artículo 146 de la Ley General de Pesca y Acuicultura.
+D e c r e t o :
