@@ -1,0 +1,1 @@
+Artículo 16: Los convenios a que se refiere el artículo precedente, serán redactados por la Secretaría Municipal y una copia de ello será distribuida a la Secretaría Comunal de Planificación, Dirección de Administración y Finanzas, Dirección de Control, Dirección de Asesoría Jurídica y Dirección de Desarrollo Comunitario.
