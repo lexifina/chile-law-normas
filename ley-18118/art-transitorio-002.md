@@ -1,0 +1,1 @@
+Artículo 2°.- Los martilleros, las ferias de animales y las de productos agrícolas que se encuentren en funcionamiento, deberán ajustarse a las disposiciones de esta ley dentro del plazo de ciento veinte días a contar desde la fecha de su publicación.
