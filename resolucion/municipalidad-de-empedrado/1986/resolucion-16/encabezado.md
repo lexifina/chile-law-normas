@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL VIGENTE
+Núm. 16.- Empedrado, 17 de Abril de 1986.-. Vistos: Las normas contenidas en la Resolución No. 1.050 del año 1980 de Contraloría General de la República; el Art. 6° Transitorio y demás pertinentes del DL No. 3.068 -- Ley de Rentas -- el D.A. No. 01 del 02.01.85, las facultades que me confieren los Art. 12 y 13 del DL 1.289 de 1976, Orgánica de Municipalidades y Administración Comunal y Considerando: La necesidad de modificar, agregar y eliminar algunos de los derechos municipales por concesiones, permisos y servicios incluidos en el Decreto Alcaldicio señalado en los vistos.
+Decreto:
