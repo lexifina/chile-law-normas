@@ -1,0 +1,1 @@
+Artículo octavo: Los organismos públicos estarán obligados a remitir de manera continua la información que el presente decreto les requiere, sólo respecto de las contrataciones que superen las U.F. 10 (Diez Unidades de Fomento).
