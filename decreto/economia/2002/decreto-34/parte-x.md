@@ -1,0 +1,1 @@
+Desígnase a don Sebastián Sáez Contreras, RUT 8.121.036-5, Jefe del Departamento de Comercio Exterior de la Subsecretaría de Economía, en calidad de Subsecretario de Economía, Fomento y Reconstrucción Subrogante a partir del día 4 de febrero de 2002 y hasta el 15 del mismo mes, ambas fechas inclusive.
