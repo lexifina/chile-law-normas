@@ -1,0 +1,1 @@
+Artículo 2°.- Lo dispuesto en el último inciso del artículo 3°, entrará a regir a contar de la vigencia del presente decreto para la fiscalización en la vía pública y a contar del 1 de enero de 1995, como control obligatorio en planta revisora.
