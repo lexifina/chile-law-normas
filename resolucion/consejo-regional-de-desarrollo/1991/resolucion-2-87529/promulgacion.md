@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Hernán Valencia Gutiérrez, Intendente XIa. Región Aysén.- Mario J. Kompatzki Contreras, Ministro Corte Apelaciones de Coyhaique.- Juan Araya Vergara, Contralor Regional Aysén.
