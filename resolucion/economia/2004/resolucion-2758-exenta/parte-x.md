@@ -34,6 +34,7 @@ Catfish
 Halibut del
 atlántico Hippoglossus hippoglossus
 Para el caso del Abalón rojo, éste podrá ser importado para su cultivo en circuitos abierto y semicerrados, en la zona de aguas marítimas interiores comprendida entre las latitudes 41°21'55" S y 46°00'00" S.
+Asimismo las especies abalón rojo y abalón japonés podrán ser importadas para su cultivo en circuitos abiertos y semicerrados, sujetas a las limitaciones que establezca el respectivo reglamento, en la zona de aguas marítimas comprendida entre las latitudes 26°03'30" y 30°20'00", correspondientes respectivamente al límite norte de la III Región y límite sur de la bahía de Tongoy, en la IV Región.
 b) Cepas de organismos planctónicos destinados a alimentación de especies hidrobiológicas.
 c) Especies ornamentales. Se autorizan todas las especies que en ambiente natural habitan cuerpos de agua con temperaturas superiores a 18ºC, a excepción de aquellas pertenecientes a los géneros Serrasalmus, Rooseveltiella y Pygocentrus.
 Tratándose de especies que en ambiente natural habitan cuerpos de agua con temperaturas inferiores a 18ºC, se autoriza sólo la importación de ejemplares correspondientes a la especie Carassius auratus.
