@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, al ex-comisario de policía señor don Alfredo Sangüesa Ibáñez, para los efectos de su jubilación, un abono de cuatro años tres meses y cinco días, correspondientes al tiempo que estuvo al servicio de la Armada Nacional.
