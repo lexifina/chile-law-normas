@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Cooperación Antártica, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Italia el 31 de octubre de 1997; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
