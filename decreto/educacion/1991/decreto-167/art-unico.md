@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 24 de mayo de 1991, la renuncia presentada por don Luis Eduardo González Fiegehen, a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
