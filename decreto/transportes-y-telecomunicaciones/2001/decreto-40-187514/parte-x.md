@@ -1,0 +1,1 @@
+Desígnase, a contar del 4 de abril de 2001, a don David Enrique Guzmán Silva, RUT 5.745.033-9, como Director de la Empresa de los Ferrocarriles del Estado, quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
