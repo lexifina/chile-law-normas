@@ -1,0 +1,1 @@
+Exclúyase a don Jaime David Makuc Allel (RUN Nº 6.812.611-8) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto Nº494, de 6 de junio de 1997, tomado razón por la Contraloría General de la República el 9 de julio del mismo año.
