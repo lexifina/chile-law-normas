@@ -1,0 +1,1 @@
+Artículo 1º: Se aplicarán las normas de esta ordenanza a todos los establecimientos que expendan bebidas alcohólicas en la comuna y que se rijan por el Art. 140 letras a), f) y h), de la ley 17.105, es decir, los depósitos de bebidas alcohólicas cuyo consumo es fuera de su lugar de expendio o sus dependencias, a fin de uniformar su horario de funcionamiento.

@@ -1,0 +1,1 @@
+Artículo 3º: Los establecimientos de expendio de alcoholes que no estén contemplados en las letras a), f) y h) del Art. 140 de la ley Nº 17.105, se regirán por lo dispuesto en el artículo 164 de dicho cuerpo legal.
