@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia RegionaL Departamentos Municipales, ordénese las publicaciones legales correspondientes, y hecho, archívese.- Félix A. Dillems Hill, Alcalde.- Patricio Andrade Yáñez, Secretario Municipal.
