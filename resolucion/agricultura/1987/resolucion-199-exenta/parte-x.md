@@ -1,0 +1,2 @@
+1.- Modifiquese el artículo 1. de la Resolución N° 1.910 de 29.12.82 en la forma siguiente:
+Todo propietario, arrendatario u ocupante de un predio donde exista un criadero o vivero de plantas frutales, forestales, ornamentales o esparragueras, sean comerciales o de autoconsumo, deberá declarar su existencia en la Oficina del Servicio Agrícola y Ganadero que corresponda a su ubicación geográfica, en las fechas que se señalan más adelante. A igual obligación quedan sometido los propietarios, arrendatarios u ocupantes de depósitos o almacenes de venta de plantas.
