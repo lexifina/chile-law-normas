@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA VOLUNTARIA Y NOMBRA NUEVO SECRETARIO EJECUTIVO DEL COMITE DE INVERSIONES EXTRANJERAS Núm. 132.- Santiago, 12 de Marzo de 1993.- Vistos: El Artículo N° 32, número 12 de la Constitución Política del Estado de Chile; Decreto N° 103 del 12 de marzo de 1990; Acta de la sesión N° 332 del Comité de Inversiones Extranjeras celebrada el 11 de marzo de 1993; y antecedentes que se acompaña.
+Decreto:
