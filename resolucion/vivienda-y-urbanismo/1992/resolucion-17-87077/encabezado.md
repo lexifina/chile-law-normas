@@ -1,0 +1,5 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE QUILPUE, SECTOR "ZONA EXPANSION HABITACIONAL 1". COMUNA DE QUILPUE
+Valparaíso, 28 de Abril de 1992.- Con esta fecha se ha dictado la siguiente:
+Núm. 17.- Vistos:
+Lo dispuesto en los artículos 2° de la Ley No. 16.391 y 12° del DL No. 1.305 de 1976; el DS No. 397 (V. y U.) publicado en el Diario Oficial del 08 de Febrero de 1977 que establece el Reglamento Orgánico de las Secretarías Regionales Ministeriales de Vivienda y Urbanismo; los Artículos 4°, 43°, 44° y 45° del DFL No. 458 de 1975 (V. y U.), Ley General de Urbanismo y Construcciones; la Resolución No. 221 (V. y U.) del 10 de Julio de 1990 firmada por el Sr. Ministro de Vivienda y Urbanismo que nombra Secretario Regional Ministerial de Vivienda y Urbanismo en la Vª Región; el Decreto Alcaldicio No. 4.859 del 18 de Diciembre de 1991; el Ord. No. P-005 de fecha 31 de Enero de 1992 de la Unidad de Desarrollo Urbano e Infraestructura; y los demás antecedentes que se acompañan, dicto la siguiente
+Resolución:
