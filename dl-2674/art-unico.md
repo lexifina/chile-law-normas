@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Patricia Cubillos Salazar, para todos los efectos legales, el tiempo servido entre el 8 de Septiembre de 1958 y el 17 de Diciembre de 1958; 19 de Agosto de 1960 y el 13 de Noviembre de 1960; 2 de Junio de 1961 y el 14 de Septiembre de 1961; 19 de Octubre de 1961 y el 30 de Enero de 1962; 22 de Marzo de 1965 y el 11 de Julio de 1965.
+Las imposiciones correspondientes a dicho período serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
