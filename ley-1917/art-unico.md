@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República, por el término de tres meses, para invertir hasta la cantidad de setenta mil pesos ($ 70,000) en atender al mayor gasto ocasionado durante el año de 1906 en los diferentes servicios de los establecimientos penales.
