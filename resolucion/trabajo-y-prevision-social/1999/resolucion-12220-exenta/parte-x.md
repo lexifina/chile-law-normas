@@ -1,0 +1,3 @@
+1.- Fíjase en $3.700 (Tres mil setecientos pesos) el valor máximo por hora participante en los cursos de capacitación imputable a la franquicia tributaria contemplada en la ley Nº 19.518.
+2.- Déjase constancia que este valor será aplicable a las actividades de capacitación que ejecuten las empresas por sí mismas, como a aquellas que contraten con los organismos técnicos de capacitación o con los organismos técnicos intermedios para capacitación.
+3.- Esta resolución regirá a contar del día 1º de enero del año 2000, y será aplicable a todas aquellas actividades de capacitación que se inicien a partir de esa fecha.
