@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- Durante el año 1971 los beneficiarios del quinquenio penitenciario recibirán en tal carácter el mismo monto que actualmente perciben como asignación de riesgo, cualquiera que sea su antigüedad en el servicio.
