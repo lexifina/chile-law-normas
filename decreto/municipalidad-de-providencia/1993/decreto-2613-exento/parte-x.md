@@ -1,0 +1,3 @@
+1.- Postérgase por un plazo de tres meses, los permisos de subdivisión, loteo o urbanización predial y de construcción que se soliciten en los predios ubicados en la zona de uso UpCO, y que sean colindantes con zonas UpR, correspondientes al plano S.B.B.1. 1. del plano oficial "Seccional Barrio Bellavista", aprobado por Resolución S.M.M. V. y U. N° 56 de 27 de Julio de 1990.
+2.- El plazo señalado precedentemente correrá a contar de la fecha de publicación del presente Decreto en el Diario Oficial.
+3.- Publíquese por una sola vez en el Diario Oficial y en el Diario El Mercurio el día 4 de Enero de 1994.
