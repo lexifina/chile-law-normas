@@ -1,0 +1,4 @@
+Ley núm. 11.617
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., A LOS ELEMENTOS QUE INDICA, DESTINADOS AL SERVICIO MEDICO NACIONAL DE EMPLEADOS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
