@@ -1,0 +1,1 @@
+Artículo primero: El señor Gobernador Provincial de Copiapó, III Región de Atacama, será Subrogado cada vez que deba ausentarse de su territorio jurisdiccional, por don Marcos Rodrigo López Rivera (RUN. 7.096.673-5), actual Jefe de Departamento del mismo Servicio y de la citada Gobernación Provincial.
