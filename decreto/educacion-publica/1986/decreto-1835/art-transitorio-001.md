@@ -1,1 +1,0 @@
-Artículo transitorio: Las normas que se aprueban en el presente decreto, deberán cumplirse en un plazo máximo de 10 años, habida consideración de las circunstancias. El Secretario Regional Ministerial de Educación determinará el plazo para cada caso.
