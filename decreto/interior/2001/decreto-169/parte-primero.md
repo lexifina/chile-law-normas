@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe derivada de los fuertes temporales de lluvias acaecidos en la zona norte del país originados por el fenómeno conocido como invierno altiplánico a las comunas de Arica, Camarones, Putre, General Lagos y Huara, ubicadas en la I Región de Tarapacá.
