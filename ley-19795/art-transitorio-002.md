@@ -1,0 +1,1 @@
+Artículo 2º.- A partir de la vigencia de esta ley, establecida en el inciso primero del artículo 1º Transitorio, el Fondo de Pensiones Tipo 1 pasará a denominarse Fondo de Pensiones Tipo C y el Fondo de Pensiones Tipo 2 pasará a denominarse Fondo de Pensiones Tipo E, siendo sus continuadores para todos los efectos legales.
