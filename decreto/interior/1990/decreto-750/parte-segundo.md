@@ -1,0 +1,1 @@
+Artículo Segundo: El Presidente de la República podrá disponer la aplicación de las disposiciones del Título I de la Ley N° 16.282, cuyo texto refundido coordinado y sistematizado fue fijado por el Decreto Supremo N° 104, de 28 de Enero de 1977, del Ministerio del Interior, mediante la dictación de los Decretos Supremos que fueran procedentes.

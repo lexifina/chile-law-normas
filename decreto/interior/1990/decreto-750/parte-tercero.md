@@ -1,0 +1,1 @@
+Artículo Tercero: Ratifícase todas las medidas que con motivo de la referida catástrofe hubieran podido adoptar, al margen de las normas legales y reglamentarias vigentes, las autoridades administrativas de las Regiones, Provincias y Comunas afectadas y que hayan requerido norma de excepción.
