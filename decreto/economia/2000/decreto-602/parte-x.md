@@ -1,0 +1,3 @@
+1. Acéptase, a contar desde el 1º de octubre de 2000, la renuncia no voluntaria presentada al cargo de Gerente de la Empresa de Abastecimiento de Zonas Aisladas, Grado 4º del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa, a don Luis Alberto Muñoz Osses (RUT Nº 5.125.015-K), dispuesto por decreto Nº 378, de 2000, de Economía.
+2. Nómbrase Gerente de la Empresa de Abastecimiento de Zonas Aisladas, Grado 4º del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa, a contar del 1º de octubre de 2000, a doña Martina Sepúlveda Fierro (RUT Nº 5.035.892-5).
+La Sra. Sepúlveda Fierro asumirá sus funciones en la fecha indicada, sin que sea necesario esperar la total tramitación de este decreto.
