@@ -1,0 +1,1 @@
+Y por cuanto dicha Convención ha sido ratificada por mí, previa la aprobación del Congreso Nacional, y las respectivas ratificaciones depositadas en la Unión Panamericana en Washington, el 12 de Marzo de 1934.
