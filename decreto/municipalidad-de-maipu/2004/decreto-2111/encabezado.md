@@ -1,0 +1,5 @@
+APRUEBA ORDENANZA SOBRE OTORGAMIENTO DE BECAS DE ESTUDIO DE EDUCACION BASICA, MEDIA Y SUPERIOR
+Maipú, 15 de abril del año 2004.- Con esta fecha se decreta lo que sigue :
+Núm. 2.111.- Vistos: El decreto alcaldicio Nº 4293 de 14 de septiembre del año 2001, que aprobó la Ordenanza Municipal sobre otorgamiento de Becas de Estudio de Educación Básica, Media y Superior; el decreto alcaldicio Nº 864 de 06 de marzo de 2003, que modifica dicha Ordenanza; las Actas de la Comisión de Selección de Beneficiarios de Becas Municipales datadas 30 de abril 2003 y 03 de marzo del año en curso; el memorándum Nº 617 de 16 de febrero 2004, del Sr. Director de Desarrollo Comunitario; el acuerdo Nº 874, adoptado en Sesión Ordinaria de Concejo Municipal, celebrada el 17 de marzo de 2004; las facultades que confiere el artículo 63º de la ley Nº 18.695, Orgánica Constitucional de Municipalidades y;
+Considerando: La solicitud de la Dirección de Desarrollo Comunitario en orden a actualizar la Ordenanza sobre otorgamiento de Becas de Estudio de Educación Básica, Media y Superior, atendido los nuevos requerimientos de la comunidad,
+Decreto:

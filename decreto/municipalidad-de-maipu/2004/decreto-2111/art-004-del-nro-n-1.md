@@ -1,0 +1,1 @@
+Artículo 4º: Esta beca deberá ser postulada por los interesados o sus apoderados anualmente, pudiendo renovarse siempre que se mantengan los requisitos académicos y socioeconómicos, entre los meses de enero y marzo de cada año. Los trámites de postulación y/o renovación serán gestionados exclusivamente por Asistentes Sociales del Departamento de Asistencia Social Municipal.
