@@ -1,0 +1,1 @@
+Artículo 1°.- El personal en actual servicio que esté en posesión de un título reconocido por el Estado de carreras impartidas por Universidades o Institutos Profesionales reconocidos por el Estado de, a lo menos, seis semestres de duración, podrá ascender en los grados de las plantas profesionales.
