@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Trabajo Educación para la Capacitación Integral Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros del notario público de la comuna de San Bernardo, doña Lylian Jacques Parraguez, bajo el número 5, con fecha 09 de Enero de 1992.
