@@ -1,0 +1,1 @@
+Anótese: Remítase al Sr. Intendente Regional, al Sr. Gobernador Provincial de San Antonio, a la Contraloría General de la República V Región para su conocimiento, publíquese en el Diario Oficial, Transcríbase a los Departamentos Municipales y Archívese.- Hernán Cartagena Aguilera, Alcalde.- Carlos Robles Orellana, Secretario Municipal.
