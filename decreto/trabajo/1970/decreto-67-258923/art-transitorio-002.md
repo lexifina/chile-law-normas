@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- En el caso a que se refiere el artículo 1º transitorio las imputaciones a servicios de la deuda que deban efectuarse con arreglo a lo establecido en el artículo 13 de este reglamento no estarán afectas a limitación de ninguna especie.
