@@ -1,0 +1,1 @@
+Art. 24. Para la formación de los Presupuestos, cada Ministro presentará al de Hacienda, antes del 1.o de Julio de cada año, las modificaciones que estime necesario introducir al presupuesto del año anterior, acompañados de la justificación de las mismas.
