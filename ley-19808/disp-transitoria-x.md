@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que represente en el año 2002 la aplicación de esta ley, se financiará con cargo al presupuesto del Ministerio de Educación y al ítem 50-01-03-25-33.104, de la Partida Presupuestaria Tesoro Público.".
