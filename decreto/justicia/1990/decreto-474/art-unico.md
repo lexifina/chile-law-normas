@@ -1,0 +1,1 @@
+Artículo único.- Desígnase, a contar de esta fecha, a doña Martita Elvira Wörner Tapia, en el cargo de Subsecretaria de Justicia, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
