@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese y transcríbase a los departamentos correspondientes, para su conocimiento y fines que procedan.- Aquiles Cornejo Cornejo, Alcalde.- Jorge Morales Ibarra, Secretario Municipal.
