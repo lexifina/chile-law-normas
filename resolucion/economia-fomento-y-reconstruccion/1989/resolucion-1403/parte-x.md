@@ -1,6 +1,0 @@
-Por Resolución No. 1.403, de 06 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Fundación Chile, RUT No.
-70.300.000-2, domiciliada en la ciudad de Santiago, para ampliar actividades pesqueras, que tiene autorizadas por la Resolución No. 317, de 1980, de esta Subsecretaría, en orden a instalar y operar una piscicultura de los recursos Salmón del Atlántico, Salmón plateado, Salmón rey, y Trucha arco iris, la que ocupará aguas del Río Quichitué, Comuna de Ancud, Provincia de Chiloé, en la X Región. El punto central de las instalaciones tiene las siguientes coordenadas geográficas:
-Latitud 42° 00' 30,00" S Longitud 72° 47' 25,00" W
-La Bocatoma y Descarga de Efluentes se ubican respectivamente a 800 m. y 200 m. bajo el puente referencia, localizado en el límite superior de la piscicultura, de acuerdo a planos adjuntos. Carta Instituto Geográfico Militar No. 4.100 y Plano Ordinal, signado por el Servicio Nacional de Pesca con el No. 1369.
-Los recursos Salmonídeos serán adquiridos de centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
