@@ -1,0 +1,2 @@
+1º.- Agrégase como párrafo segundo del punto b.2.2) de la letra b.2 del artículo 3º del decreto supremo Nº 4, de 1994, del Ministerio de Transportes y Telecomunicaciones, la frase siguiente: ''Buses que prestan servicios de locomoción colectiva urbana y que no cumplen con los decretos recién referidos: coeficiente de extinción (k) de 1.9 por metro.''.
+2º.- En el mismo decreto sustitúyese la cifra ''1.2'' por ''2.5'' en el punto b.2.4) de la letra b.2 del artículo 3º.
