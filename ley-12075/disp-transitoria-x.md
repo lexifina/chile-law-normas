@@ -1,0 +1,1 @@
+Artículo transitorio. Las sumas que el Servicio de Equipos Agrícolas Mecanizados haya percibido de los particulares por la difusión que haya hecho del impuesto a que se refiere el artículo único anterior a la fecha de la promulgación de esta ley, ingresará a arcas fiscales".
