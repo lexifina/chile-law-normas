@@ -1,0 +1,2 @@
+1° Autorízase la existencia legal de la Cooperativa de Ahorro y Crédito COPERCO Limitada, de Santiago, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta de la junta general constitutiva, la que fue protocolizada con fecha 04 de agosto de 1987, bajo el número 2.270, ante el Notario Público de Santiago don Martín Fuentes Hurtado.
