@@ -1,0 +1,1 @@
+Artículo 4.12.10. Las disposiciones anteriores no rigen para las construcciones destinadas a contener uno o dos animales para el uso del ocupante de la respectiva vivienda; pero, en todo caso, deberán cumplir con las disposiciones que consulte el Código Sanitario y demás que rijan sobre el particular.

@@ -1,0 +1,2 @@
+Artículo 7.1.3. A la infraestructura sanitaria definida en el artículo anterior, por constituir obras que forman parte de un proyecto de vivienda económica de tipo social, le serán aplicables las normas del D.F.L.
+N° 2, de 1959, las del presente Título referidas a las viviendas sociales, y en especial, lo dispuesto en el artículo 71° de dicho D.F.L. N° 2, y su Reglamento contenido en el D.S. N° 1.276, (V. y U.), de 1977, cuyo texto refundido fue fijado por D.S. N° 135, (V. y U.), de 1986.

@@ -1,0 +1,1 @@
+Artículo 4.3.22. Todos los edificios que tengan 5 o más pisos, deberán cumplir con las condiciones mínimas señaladas en el Título 6 para losas de entrepisos, techumbres, pasillos, escaleras y salidas, salvo que la presente Ordenanza contemple normas, sobre estas materias de acuerdo al destino específico de los edificios, en cuyo caso se aplicarán estas últimas.

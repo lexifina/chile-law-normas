@@ -1,0 +1,1 @@
+Artículo 5.5.6. El hecho comprobado de emplearse materiales o elementos industriales de construcción que no cumplan con las estipulaciones de esta Ordenanza, autoriza a los Directores de Obras Municipales para paralizar las obras en ejecución y para ordenar las demoliciones que sean procedentes, sin perjuicio de las demás sanciones que corresponda aplicar a los responsables.
