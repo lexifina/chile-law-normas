@@ -1,2 +1,1 @@
 MODIFICA RESOLUCION Nº 5, DE 1986
-(Extracto)
