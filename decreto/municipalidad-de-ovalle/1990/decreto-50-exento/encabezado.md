@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES POR PERMISOS O CONCESIONES VARIAS
+Núm. 50 exento.- Ovalle, 19 de enero de 1990.- Vistos: El decreto Exento No. 80 de fecha 30 de enero de 1987, que fija la "Ordenanza sobre derechos municipales por permisos o concesiones varias" y sus modificaciones posteriores; lo dispuesto en el Art. 43 del DL 3063 de 1979, sobre Rentas Municipales; el acuerdo tomado por el Consejo de Desarrollo Comunal en sesión extraordinaria de fecha 18 de enero de 1990, de conformidad a lo dispuesto en el artículo 55 de la Ley No. 18.695, de 1988, Orgánica Constitucional de Municipalidades;
+Decreto:
