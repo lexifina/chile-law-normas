@@ -114,7 +114,7 @@ Madera Superf.: 30,13 m²
 OFERTA 15 Programa de Vivienda Básica Serviu
 Conjunto Habitacional Nahuelbuta de la
 Comuna de Sta. Juana
-141 Viviendas Tipo B
+147 Viviendas Tipo B
 Pareadas, Aisladas, Continuas, 2 pisos
 Albañilería Reforzada (1º piso)
 Losa Hormigón, Madera (2º piso) Superf:
@@ -134,7 +134,7 @@ Losa Hormigón, Madera (2º piso) Superf.:
 OFERTA 17 Programa de Vivienda Básica Serviu
 Conjunto Habitacional Nahuelbuta de la
 Comuna de Sta. Juana
-47 Viviendas Tipo B
+49 Viviendas Tipo B
 Pareadas, 2 pisos
 Albañilería Reforzada (1º piso)
 Losa Hormigón, Madera (2º piso) Superf.:
