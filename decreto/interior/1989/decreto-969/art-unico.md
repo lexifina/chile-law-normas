@@ -1,0 +1,1 @@
+Artículo único: Los Alcaldes de las Municipalidades de La Cisterna, Estación Central, San Joaquín, La Granja, Peñalolén, La Pintana, San Miguel, Isla de Maipo y El Monte, serán designados de conformidad con lo previsto en el artículo 48 de la Ley No. 18.695, Orgánica Constitucional de Municipalidades.
