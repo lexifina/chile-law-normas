@@ -24,7 +24,7 @@ Párrafo II Contenido del Proyecto
 T I T U L O III Diseño y cálculo de las Instalaciones Domiciliarias de Agua Potable
 T I T U L O IV Red de Incendio
 T I T U L O V Estanques de Agua Potable
-TITULO VI Sistemas de Elevación de Aguas
+TITULO VI Elevación de Agua Potable
 T I T U L O VII Diseño y Cálculo de Instalaciones Domiciliarias de Alcantarillado
 Párrafo I Diseño de las Instalaciones Domiciliadas de Alcantarillado
 Párrafo II Cálculos y Condiciones Básicas de las Instalaciones Domiciliarias de Alcantarillado
