@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a don Carlos García Martínez, para todos los efectos legales, el período comprendido entre el 2 de Enero de 1924 y el 16 de Diciembre de 1925.
+La Caja de Previsión de los Empleados Particulares procederá a recibir las imposiciones, que serán de cargo del interesado, y una vez integradas éstas, la Dirección de Previsión de Carabineros procederá a reliquidar su pensión, computándole dicho período.
