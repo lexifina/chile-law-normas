@@ -1,0 +1,2 @@
+Introdúcese la siguiente modificación al Reglamento de Bienestar de la Dirección de Presupuestos del Ministerio de Hacienda, aprobado por decreto Nº 184, de 1967, de la Subsecretaría de Previsión Social, y modificado por los decretos Nºs. 258, de 1968, y 290, de 1970, de la misma Subsecretaría:
+Reemplázase en la letra a) del artículo 10º la expresión "sueldos imponibles" por "remuneraciones imponibles".
