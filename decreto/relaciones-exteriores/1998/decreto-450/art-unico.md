@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio Cultural entre el Gobierno de la República de Chile y el Gobierno de la República de Filipinas, suscrito el 19 de marzo de 1987; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
