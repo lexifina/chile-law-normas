@@ -1,0 +1,1 @@
+Artículo único: Autorízase el cambio de nombre del Instituto Profesional de la Salud, PROPAM, cuyo funcionamiento fue autorizado por el Decreto Exento de Educación No. 114 de 1987, por el de Instituto Profesional Santo Tomás.
