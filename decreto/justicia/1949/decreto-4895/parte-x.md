@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club Penquista de Caza y Pesca", con domicilio en la ciudad de Concepción,
+2.o Apruébanse los estatutos por los cuales ha de regirse la citada corporación, en los términos de que dan testimonio las escrituras públicas otorgadas ante el notario del departamento de Concepción, don José Mateo Silva G., con fechas veintiocho de Abril y treinta y uno de Agosto, ambas de mil novecientos cuarenta y nueve.
