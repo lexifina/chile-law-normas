@@ -1,0 +1,4 @@
+Ley núm. 11,596
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., A UN ORGANO MARCA 'HAMMOND' DESTINADO A LA IGLESIA CATEDRAL DEL OBISPADO DE TALCA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
