@@ -1,0 +1,2 @@
+GOBERNADOR DE MAGALLANES.
+Santiago, Julio 11 de 1853.
