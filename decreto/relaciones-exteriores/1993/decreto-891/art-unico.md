@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse el Convenio de Cooperación Económica entre el Gobierno de la República de Chile y el Gobierno de Rumania suscrito el 6 de marzo de 1991, y las Notas Interpretativas del artículo VI de dicho Convenio intercambiadas entre ambos Gobiernos con fechas 17 de octubre y 28 de noviembre del mismo año.
