@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese el artículo transitorio del Decreto Supremo de Educación N° 795, de 17 de octubre de 1995, por los siguientes:
+"Artículo Primero Transitorio: Los plazos de postulación y de comunicación de resultados para aquellos establecimientos que sean seleccionados para el año 1996, serán el 15 y el 31 de marzo respectivamente." "Artículo Segundo Transitorio: Durante el año 1996, la aplicación del programa de extensión horaria se iniciará el 1° de abril.
