@@ -55,7 +55,7 @@ MATERIA:
 10.- Rectificación de los decretos de firmas del Presidente de la República y de sola firma del Ministro, para corregir errores de estructuración o numéricos manifiestos.
 11.- Reconocimiento y pago de asignación por cambio de residencia del personal dependiente de la Superintendencia de Educación Pública.
 12.- Designación de funcionarios alumnos de su dependencia para hacer cursos de perfeccionamiento y asistir a Seminarios.
-13.- eclaración de Material Didáctico auxiliar, complementario y/o de consulta para la educación chilena.
+13.- Declaración de Material Didáctico auxiliar, complementario y/o de consulta para la educación chilena.
 DIRECTORES DE EDUCACION
 MATERIA
 1.- Nombramientos en cualquier calidad, reincorporaciones, contrataciones de funcionarios en empleos de la Planta Directiva, Profesional y Técnica y Administrativa, de la respectiva Dirección, con excepción de las categorías de la Planta Directiva.
@@ -88,6 +88,16 @@ MATERIA
 DIRECTOR DE EDUCACION PROFESIONAL
 MATERIA
 1.- Permisos sin goce de remuneraciones por motivos particulares, dentro del país, superiores a 30 días (artículo 91º, inciso 3º, letra a) del DFL. 338, de 1960).
+DIRECTOR DE BIBLIOTECAS, ARCHIVOS Y MUSEOS
+MATERIA
+a) Nombramientos en cualquiera calidad, ascensos, reincorporaciones o contrataciones del personal de la Dirección de Bibliotecas, Archivos y Museos, en empleos que tengan asignados o se encuentren asimilados a los grados 9º EUS. y siguientes.
+b) Petición y aceptación de renuncia, destitución, término anticipado del contrato, caducidad de nombramiento, declaración de vacancia de cargos, y, en general, expiración de funciones del personal a que se refiere la letra anterior.
+c) Permutas que comprendan al personal señalado en la letra a), siempre que los permutantes sean del mismo Servicio.
+d) Determinación de las fianzas que debe rendir en conformidad a las leyes y reglamentos vigentes el personal señalado en la letra a), sin perjuicio de la intervención de la Contraloría General de la República, en su caso.
+e) Comisiones de servicio que deban cumplirse dentro del país y dentro del Servicio.
+f) Permisos sin goce de remuneraciones para trasladarse al extranjero y permisos sin goce de remuneraciones dentro del país, del personal señalado en la letra a).
+g) Contrataciones sobre la base de honorarios, cuyo monto mensual no exceda de 12 Unidades Tributarias Mensuales.
+h) Todas las demás materias que se relacionan con el personal de la Dirección de Bibliotecas, Archivos y Museos, no contempladas expresamente en la delegación del presente decreto.
 DIRECTOR DEL CENTRO DE PERFECCIONAMIENTO, EXPERIMENTACIÓN E INVESTIGACIONES PEDAGÓGICAS.
 MATERIA:
 1.- Nombramientos en cualquiera calidad, reincorporaciones, contrataciones de funcionarios en empleos del respectivo Centro, con excepción del personal de la exclusiva confianza del Presidente de la República;
