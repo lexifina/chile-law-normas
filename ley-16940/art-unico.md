@@ -1,0 +1,1 @@
+"Artículo único.- La asignación familiar será pagada directamente por la Caja de Previsión de Empleados Particulares al conductor no propietario de automóviles de alquiler. Corresponderá a la Caja dictar, en un plazo no superior a 60 días, las normas necesarias para el oportuno y expedito cumplimiento de la presente ley."
