@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Círculo de Ex - Miembros de la Federación Chilena de Hockey y Patinaje'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de septiembre de 1995, 17 de marzo de 1998 y 9 de agosto de 1999, otorgadas en la Notaría Pública de San Miguel, de don Esteban Ejsmentewicz Figueroa.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Corporación.
