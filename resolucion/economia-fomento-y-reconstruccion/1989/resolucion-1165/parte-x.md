@@ -1,4 +1,0 @@
-Por resolución No. 1.165, de 29 de Agosto de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción se autoriza a don Ulises Romero Borne, R.U.T.
-No. 5.482.009-7, domiciliado en Constitución, Egaña No. 368 para iniciar actividades pesqueras, en orden a operar la embarcación Punta del Este.
-Se fija como zonas de operación de la nave individualizada precedentemente: Litoral de las Regiones V a la IX, con espinel: Congrio colorado, congrio dorado, congrio negro, bacalao de profundidad o mero.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias o que se establezcan. Se deniega la autorización solicitada por el peticionario para operar la nave "Punta del Este", en el litoral de la I a IV y X Región.
