@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Los actuales propietarios de diarios, revistas o escritos periódicos, y los concesionarios de radiodifusoras o estaciones de televisión que no cumplan con la condición de nacionalidad chilena exigida por el artículo 4.o de la ley N.o 15.476, de 23 de Enero de 1964, dispondrán del plazo de dos años contado desde esa fecha, para ajustarse a ella.
