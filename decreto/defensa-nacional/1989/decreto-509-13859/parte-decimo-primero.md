@@ -1,0 +1,1 @@
+Artículo décimo primero.- El porcentaje de cargo de la Institución, en los pagos derivados de las prestaciones de los beneficios a que se refiere el presente párrafo, se calculará sobre el mínimo establecido para estas mismas atenciones en los aranceles del Fondo Nacional de Salud.
