@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de la República de Chile decide dar el más estricto y fiel cumplimiento a la Resolución N° 917 del Consejo de Seguridad de la Organización de las Naciones Unidas, de fecha 6 de mayo de 1994, por la que se impone diversas sanciones a la República de Haití.
