@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese en el Diario Oficial e insértese en la Recopilación que corresponda de la Contraloría General de la República. AUGUSTO PINOCHET UGARTE, General de Ejercito, Presidente de la República.- Miguel Kast Rist, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Alfonso Serrano Spoerer, Subsecretario de Previsión Social.
