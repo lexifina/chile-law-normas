@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO PARA CONTRATOS DE EJECUCION DE OBRAS DE LA EMPRESA DE CORREOS DE CHILE
+Núm. 459.- Santiago, Diciembre 31 de 1985. Vistos y Considerando: el DFL No. 10 de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el acuerdo No. 108/85 adoptado en la sesión décimo sexta celebrada el 03 de Octubre de 1985, del Directorio de la Empresa, que aprobó el Reglamento para Contratos de Ejecución de Obras de la Empresa de Correos de Chile; que es necesario materializar este acuerdo por medio de un acto administrativo formal y la facultad que me otorga la resolución No. 2 de 1982, modificada por la resolución No. 5, de 1984, ambas del Directorio de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+Resolución:
