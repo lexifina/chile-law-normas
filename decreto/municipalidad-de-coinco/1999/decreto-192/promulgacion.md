@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional, Sexta Región, publíquese en el Diario Oficial, archívese.- Gregorio Valenzuela Abarca, Alcalde.- Marina Tonelli Valenzuela, Secretario Municipal (S).
