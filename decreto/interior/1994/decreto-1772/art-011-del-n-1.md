@@ -1,0 +1,1 @@
+Artículo 11°: Mientras mantengan en ejecución medidas de seguridad aprobadas en conformidad a la Ley N° 19.303, los contribuyentes tendrán derecho a imputar como gastos necesarios para producir la renta, aquellos en que deben incurrir por aplicación de las normas de esta ley, de acuerdo a lo establecido en el artículo 31 de la Ley de Impuesto a la Renta.
