@@ -1,0 +1,3 @@
+FIJA VALOR DE SANCION DE ESPECIES HIDROBIOLOGICAS PARA PERIODO QUE INDICA
+Núm. 46.- Santiago, 19 de Enero de 1993.- Visto: Lo informado por el Consejo Nacional de Pesca, mediante su Informe Técnico N° 1, de 27 de noviembre de 1992 y por la Subsecretaría de Pesca mediante Informe Técnico adjunto al Memorándum N° 296, de 16 de diciembre de 1992; lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República y en la Ley General de Pesca y Acuicultura N° 18.892 y sus modificaciones contenidas en las leyes N° 19.079 y N° 19.080, cuyo texto refundido, coordinado y sistematizado es el D.S. N° 430, de 1991; en el D.F.L. N° 5 de 1983 y en la Ley N° 10.336.
+Decreto:
