@@ -1,1 +1,0 @@
-Artículo 3.o. El actual personal de empleados y obreros de la Empresa Nacional de Transportes Colectivos S.A., que pase a prestar servicios en la Empresa de Transportes Colectivos del Estado, conservará los beneficios pecuniarios y regalías de que se encuentra gozando actualmente.
