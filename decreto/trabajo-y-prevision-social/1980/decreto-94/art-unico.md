@@ -1,0 +1,2 @@
+Artículo único.- Agrégase, como artículo 22° bis, el siguiente artículo al D.S. N° 123, de 1978, del Ministerio del Trabajo y Previsión Social, modificado por el D.S. N° 63, de 1979, de la misma Secretaria de Estado:
+"Artículo 22° bis.- El Servicio de Bienestar podrá efectuar actividades que tengan por objeto el esparcimiento y/o el desarrollo físico, social y cultural de sus afiliados y cargas familiares, pudiendo adquirir para ello bienes tales como regalos de Navidad, elementos deportivos y demás que fueren necesarios para la realización de dichas actividades".
