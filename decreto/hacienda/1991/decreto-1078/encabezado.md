@@ -1,0 +1,2 @@
+INTRODUCE MODIFICACION QUE INDICA, AL D.S. N° 441 DE HACIENDA, DE 1991
+Núm. 1.078.- Santiago, 14 de Noviembre de 1991.- Vistos: el artículo 32 número 8 de la Constitución Política de la República de Chile, el D.L. N° 1.263 de 1975; el artículo 11 de la Ley N° 18.196; el artículo 15 de la Ley N° 18.382; el D.S. N° 922, de Hacienda de 1990; el artículo 20, de la Ley N° 18.482; la Ley N° 18.550; y el D.S. N° 441, de Hacienda, de 1991, Decreto:
