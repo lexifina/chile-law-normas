@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los departamentos pertinentes y archívese.- Hernán Páez Cerda, Alcalde.- Raúl Espejo Paredes, Secretario Municipal.
