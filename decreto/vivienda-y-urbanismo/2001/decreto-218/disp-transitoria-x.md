@@ -1,0 +1,3 @@
+Artículo transitorio.- Las modificaciones al D.S.
+Nº 120 (V. y U.), de 1995, contenidas en el presente decreto, regirán para los contratos de arrendamiento con promesa de compraventa con aplicación del subsidio habitacional que se celebren a partir de la fecha de su publicación en el Diario Oficial y podrán aplicarse a las actuaciones aún no realizadas y/o a los efectos aún no producidos de contratos celebrados antes de esa fecha, por ser más favorables para el beneficiario.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
