@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegios Manquecura Quilicura", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº12, con fecha 6 de noviembre de 2003 y la escritura pública de fecha 24 de junio de 2004, ambos otorgados ante el Notario Público de Santiago, de don Clovis Toro Campos.
