@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese, publíquese y archívese.- Jorge Iturriaga Moreira, General de Brigada Aérea (A), Intendente X Región, Presidente Comisión.- Rodrigo Biel Melgarejo, Ministro I. Corte Apelaciones de Puerto Montt.- Miguel Urrutia Tobar, Contralor Regional X Región.
