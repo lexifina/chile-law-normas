@@ -1,0 +1,2 @@
+Y por cuanto, oido el Consejo de Estado, he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como leí de la República.
+Santiago, a veintidos de abril de mil novecientos dieciocho.- Juan Luis Sanfuentes.- Ramon Briones Luco.
