@@ -1,0 +1,3 @@
+OTORGA GARANTIA DEL ESTADO A OPERACION DE EMISION DE BONOS A REALIZAR POR LA EMPRESA DE TRANSPORTE DE PASAJEROS METRO S.A.
+Núm. 356.- Santiago, 7 de mayo de 2003.- Vistos: el artículo 32 número 8 de la Constitución Política de la República de Chile; el D.L. Nº1.263 de 1975; el artículo 11 de la ley Nº18.196; los artículos 1º y 2º de la ley Nº19.847; el decreto exento conjunto Nº222 de 2003 de los Ministerios de Hacienda y de Economía, Fomento y Reconstrucción y el Convenio de Programación Nº2 de 2002, suscrito entre el Comité Sistema de Empresas de la Corporación de Fomento de la Producción y la Empresa de Transporte de Pasajeros Metro S.A.
+D e c r e t o:
