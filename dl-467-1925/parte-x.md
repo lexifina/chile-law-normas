@@ -1,0 +1,1 @@
+Ratifícase el Convenio Internacional relacionado con el trabajo nocturno de los niños en las industrias, Convenio que fué aprobado por la I Conferencia Internacional del Trabajo, celebrada en Washington el 28 de noviembre de 1919.
