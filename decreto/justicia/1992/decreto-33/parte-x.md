@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Jefes y Oficiales de Carabineros en Retiro, Provincia de Elqui", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fecha 11 de Octubre de 1990 y 30 de Agosto de 1991, otorgadas ante el Notario Público de La Serena, doña Luz Alvarez Madariaga.
