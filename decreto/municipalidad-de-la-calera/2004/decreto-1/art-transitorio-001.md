@@ -1,0 +1,2 @@
+Artículo 1º transitorio: Otórguese un plazo de (6) seis meses a contar de la fecha de publicación de esta Ordenanza, para que los propietarios de los predios de la Comuna construyan el cierro reglamentario correspondiente, cuando no lo tuvieren, o lo adapten a las normas de esta Ordenanza.
+Esta regla no se aplicará cuando los cierros hubieren sido aprobados por la Municipalidad con anterioridad a la fecha de publicación de estas normas, los que podrán conservar las características con que se aprobaron en su oportunidad, aunque no sean los establecidos en esta Ordenanza.
