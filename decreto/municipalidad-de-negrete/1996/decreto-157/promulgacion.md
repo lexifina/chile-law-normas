@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Director del Servicio de Impuestos Internos y publíquese en el Diario Oficial de la República y archívese.- Oscar E. Burgos Vidal, Alcalde.- Hugo S. Raber Figueroa, Secretario Municipal.
