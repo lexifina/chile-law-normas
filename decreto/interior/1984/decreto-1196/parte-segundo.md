@@ -1,0 +1,1 @@
+Artículo segundo.- El gasto que demande el convenio que se aprueba asciende a la suma de $ 4.600.000 (cuatro millones seiscientos mil pesos), valor que se imputará al ítem 50-01-02-25-31-021 "Programa de Absorción de Cesantía pago de adscritos" de la Partida Tesoro Público-Subsidios, por corresponder a contratación de personal cesante.
