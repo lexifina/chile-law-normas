@@ -1,0 +1,1 @@
+Artículo segundo: La autorización que se otorga por el presente Decreto a la persona antes individualizada, para adquirir el dominio del inmueble antes singularizado, sólo la habilitará para destinarlo a las finalidades señaladas en la solicitud planteada.
