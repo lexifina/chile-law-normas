@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrrollo Estratégico y Sustentable de Viña del Mar Dos Mil Diez", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de julio de 2001, y 3 de mayo de 2002, ambas otorgadas en las Notarías Públicas de Viña del Mar, de don Raúl Tavolari Vásquez, la primera y de don Luis Enrique Tavolari Oliveros, la segunda, respectivamente.
