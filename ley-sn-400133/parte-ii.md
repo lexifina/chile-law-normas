@@ -1,0 +1,2 @@
+ART. II
+En el caso en que el Gobierno de Chile acordare tarifas especiales de Aduana a los productos de cualquier otro Estado de la América Central o Meridional, queda entendido que esas tarifas especiales no podrán ser reclamadas por Dinamarca, con motivo del derecho de la Nacion mas favorecida, miéntras no sean estendidos a otros terceros Estados que no forman parte del Continente Centro i Sud-Americano.
