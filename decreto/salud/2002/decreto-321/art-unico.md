@@ -1,3 +1,0 @@
-Artículo único.- Modifícase el decreto N° 291 de 2002 del Ministerio de Salud, que dispone vacunación obligatoria contra la Fiebre amarilla a personas que indica, en la forma que a continuación se señala:
-a) Sustitúyese, en el Considerando N° 2 la oración "así como la vacunación de las personas que por cualquier razón se dirijan a la Isla de Pascua o provengan de dicho lugar." por la siguiente " y que por cualquier razón se dirijan a la Isla de Pascua."
-b) Sustitúyese, en el cuerpo del decreto la oración "así como la vacunación de las personas que por cualquier razón se dirijan a la Isla de Pascua o provengan de dicho lugar." por la siguiente "y que por cualquier razón se dirijan a la Isla de Pascua."
