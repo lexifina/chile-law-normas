@@ -1,2 +1,3 @@
 Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
-Santiago, a diecisiete de Septiembre de mil novecientos cuarenta y seis.- ALFREDO DUHALDE V.- Arturo Maschke.
+Santiago, a diecisiete de Septiembre de mil novecientos cuarenta y seis.-
+ALFREDO DUHALDE V.- Arturo Maschke.
