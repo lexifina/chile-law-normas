@@ -1,0 +1,2 @@
+Artículo IX. Gozarán de una rebaja de 50 por ciento sobre los derechos aduaneros de importación que paguen en el Perú, los siguientes productos chilenos:
+Cebada con cáscara; avena para forraje; avena pilada; avena machacada; arvejas; lentejas; alpiste, orégano; salsa de tomate; salsas y encurtidos comprendidos en las partidas números 1,498 y 1,499 del Arancel Peruano; chuño; tarsana o quillay; conservas de legumbres, de pescado y mariscos; cola fuerte; discos fonográficos; cerrajería; cerecita (hidrófugo) y aisladores de loza y porcelana.
