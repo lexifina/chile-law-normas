@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL PARA EL OTORGAMIENTO DE PERMISOS PARA LA INSTALACION DE PROPAGANDA O PUBLICIDAD EN PROPIEDAD PRIVADA
+Núm. 1.605.- Las Condes, 13 de junio de 2001.- Vistos y teniendo presente: El decreto alcaldicio Sección 1ª Nº 86 de 15 de enero de 2001 que aprobó la Ordenanza Local para el Otorgamiento de Permisos para la Instalación de Propaganda o Publicidad en Propiedad Privada en la comuna de Las Condes; el acuerdo Nº 38/2001 adoptado en la 398º Sesión Ordinaria del Concejo Municipal de fecha 6 de junio de 2001; lo dispuesto en los artículos 12, 56 y 65 letra j) del DFL Nº 2/19.602 del año 1999 del Ministerio del Interior, que fijó el texto refundido de la ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+D e c r e t o:
