@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL No. 2, DE 1986, SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Núm. 25.- Machalí, 19.01.88.- Vistos: La necesidad de modificar y agregar algunos artículos a la Ordenanza Local No. 2, de fecha 16 de Enero de 1986, sobre derechos municipales por Permisos, Concesiones y Servicios Municipales, publicada en el Diario Oficial No. 32.383, de fecha 28 de Enero de 1986; y Teniendo presente: Lo dispuesto en el artículo No. 43 del DL No. 3.063, de 1979, sobre Rentas Municipales; la Circular No. L-37, de fecha 22 de Septiembre de 1986, del Ministerio del Interior, y las facultades que me confieren los artículos N°s. 12 y 13 del DL No. 1.289, de 1976, Orgánica de Municipalidades,
+Decreto:
