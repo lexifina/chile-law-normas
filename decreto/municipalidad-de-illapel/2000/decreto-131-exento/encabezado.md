@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 131 exento.- Illapel, 17 de marzo del 2000.- Vistos y teniendo presente: A) Lo dispuesto en el artículo 41 y siguientes del decreto ley Nº3.063 del año 1979, sobre Rentas Municipales; B) Ordenanza Local sobre derechos municipales por concepto de concesiones, permisos y servicios, de fecha 20 de julio de 1998; C) Acuerdo del Honorable Concejo Municipal, adoptado en sesión extraordinaria Nº69 del día 10 de enero del año 2000, y D) Las facultades que me confiere la Ley 18.695 Orgánica Constitucional de Municipalidades.
+D e c r e t o:
+Modifíquese la Ordenanza Local sobre derechos Municipales por concepto de concesiones, permisos y servicios, en cuanto al cobro de los siguientes derechos, según se expresa a continuación:
