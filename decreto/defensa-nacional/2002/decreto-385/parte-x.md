@@ -1,0 +1,1 @@
+Nómbrase, Subsecretario de Marina, a contar del 25 de septiembre del año 2002, al abogado Sr. Francisco Huenchumilla Jaramillo, RUN 5.345.111-K, quien por razones impostergables del servicio deberá asumir su funciones en la fecha indicada.
