@@ -1,0 +1,1 @@
+Apruébase el Formulario Declaración Jurada, cuyo formato se adjunta a la presente resolución, que debe ser llenado por toda persona que ingrese al país a partir del 1º de febrero de 2005, para informar a la Aduana y al Servicio Agrícola y Ganadero, respectivamente, sobre el porte de mercancías, dinero, documentos negociables y productos que allí se expresan.
