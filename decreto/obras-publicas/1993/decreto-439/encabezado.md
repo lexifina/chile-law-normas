@@ -1,0 +1,2 @@
+APRUEBA CONSTITUCION Y ESTATUTOS DE LA JUNTA DE VIGILANCIA DE LA PRIMERA SECCION DEL RIO MAPOCHO Núm. 439.- Santiago, 28 de Diciembre de 1993.- Vistos: Lo dispuesto en los artículos 263°, 266° y 269° del Código de Aguas, el Art. 1°, párrafo XI N° 4 y 2 de la ley N° 16.436 de 1966, el informe favorable de la Dirección General de Aguas emitido por Oficio Ord. N° 867 de 15 de Diciembre de 1993, y los antecedentes adjuntos.
+Decreto:
