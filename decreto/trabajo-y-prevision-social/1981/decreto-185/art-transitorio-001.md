@@ -1,0 +1,2 @@
+Artículo 1°.- Mientras se mantenga la vigencia del D.L. N° 49, de 1973, no tendrá aplicación lo dispuesto en los artículos 11°, 12°, 13°, 14°, 15°, 16° y 17° del presente reglamento.
+Durante dicho lapso, las atribuciones y obligaciones conferidas al Consejo de Bienestar en los artículos 8°, 18°, 19°, 23°, 26°, 27°, 28° y 30° del presente reglamento serán ejercidas por el Director del Servicio de Aduanas, o por quien éste delegue según Circular N° 381, de 29 de Octubre de 1973, de la Superintendencia de Seguridad Social.
