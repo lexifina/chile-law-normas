@@ -1,0 +1,1 @@
+Artículo 6°.- Los sueldos anuales que se determinan para los funcionarios del Consejo Nacional de Menores en el artículo 9° de la presente ley, deberán reajustarse en el año 1966, en la misma proporción que se establezca para las remuneraciones de los empleados de la administración civil del Estado.
