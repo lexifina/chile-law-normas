@@ -1,0 +1,1 @@
+Artículo transitorio. Los funcionarios pertenecientes al Escalafón Judicial de los Tribunales del Trabajo gozarán de la asignación mensual que establece el artículo 1.o, a partir del 1.o de Septiembre de 1947 y mientras se promulga la ley que mejora sus emolumentos.
