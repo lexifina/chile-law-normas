@@ -1,0 +1,2 @@
+Artículo 5º.- Para el caso en que una organización presente nominaciones a ambas categorías señaladas en el artículo 1, se considerará para el cálculo del apoyo a cada una de ellas, el número total de individuos afiliados a las organizaciones de base que la componen.
+En el caso de las nominaciones competitivas, se preferirá la de aquella organización que, cumpliendo con los requisitos de los artículos 2, 3 y 4, según corresponda, cuente con el mayor número de afiliados, contados estos por individuos.
