@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a la Municipalidad de Santiago para contratar con los señores D. i A. Parrish, de Lóndres la traccion i alumbrado eléctricos para la capital en las condiciones espresadas en el contrato suscrito el 6 de Julio de 1897 entre esa Corporacion i don Samuel Claro Lastarria, representante de dichos señores.
