@@ -1,0 +1,1 @@
+Por tanto, en uso de la facultad que me confiere el número 19 del artículo 73 de la Constitucion Política del Estado, dispongo y mando que la Convencion preinserta se cumpla y lleve a efecto en todas sus partes como lei de la República.
