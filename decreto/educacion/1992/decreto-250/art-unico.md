@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico la casa ubicada en calle Covadonga No. 237 de la ciudad de San Bernardo, provincia de Maipo, Región Metropolitana, compuesta por su frente a dicha calle y las dos construcciones laterales, con sus dos pasillos cubiertos que forman una U conteniendo un patio central con gran vegetación.
