@@ -1,0 +1,2 @@
+Artículo décimo.- Se extenderá separadamente de los "Giros Comprobantes de Pago", correspondientes a los gravámenes que se perciban por intermedio de las Aduanas un Giro Comprobante de Pago para la cancelación del Impuesto al Valor Agregado.
+El plazo de vencimiento de la primera cuota será seis meses después de notificada la legalización de la declaración de importación o documento que haga sus veces. Las restantes cuotas se cancelarán semestralmente al término de cada período incluido capital e intereses.
