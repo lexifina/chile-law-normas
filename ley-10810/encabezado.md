@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR LA SUMA DE OCHO MILLONES DE PESOS EN LA COMUNA DE CURICO EN LAS OBRAS QUE INDICA.
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
