@@ -1,0 +1,2 @@
+Cadúcase, de conformidad con lo dispuesto en el
+artículo 23, letra d) de la Ley 18.168, de 1982, la concesión de radiodifusión sonoro en frecuencia modulada, otorgada para la ciudad de Los Vilos, por Decreto Supremo del Ministerio de Transportes y Telecomunicaciones Nº 26, de 09 de marzo de 1984, a Sociedad Publicitario Contreras y Salinas Limitada, por incumplimiento del plazo fijado para la iniciación del servicio.
