@@ -1,0 +1,1 @@
+Prohíbese como medida sanitaria preventiva de Encefalopatías Espongiformes Transmisibles, la formulación, elaboración, distribución, venta y uso de alimentos y suplementos que contengan proteínas de origen rumiante, en la alimentación de rumiantes.
