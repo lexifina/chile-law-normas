@@ -1,0 +1,3 @@
+1° Apruébase el aumento de capital de la agencia en Chile del Banco Sudameris de $ 1.831.195.079 a $ 4.279.135.079. El referido aumento se efectuará mediante la conversión a moneda nacional de 10.000.000 de dólares norteamericanos, mediante la capitalización de la parcialidad en capital del crédito externo ingresado al país al amparo del artículo 14-de la Ley de Cambios Internacionales. Cualquier cantidad adicional que resulte de la conversión referida deberá llevarse al Fondo de Reserva Legal.
+2° El aumento de capital deberá efectuarse, conforme lo dispone el Acuerdo No. 1.86809-880518 del Comité Ejecutivo del Banco Central de Chile, dentro del plazo que vence el 16 de agosto del año en curso.
+Cúmplase con lo dispuesto en el artículo 29 de la Ley General de Bancos.
