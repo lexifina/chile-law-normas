@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club del Rodeo Chileno de Yumbel", con domicilio en la provincia de Bío-Bío, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 88, con fecha 12 de agosto de 1988 y la escritura pública otorgada el 30 de septiembre de 1988, ante los Notarios Públicos de Concepción, doña María Elena Pugliesi Claramunt, suplente de don Jorge Condeza Vaccaro y don Francisco Molina Valdés, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
