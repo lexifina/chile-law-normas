@@ -1,0 +1,3 @@
+1° Autorízase al Depto. de Investigaciones Científicas y Tecnológicas (DICTUC) de la Universidad Católica de Chile, para otorgar los Certificados de Aprobación que proceda, de acuerdo a lo establecido en los artículos 53° y 58° del Reglamento para la Certificación de Productos Eléctricos, aprobado por DS No. 399 de 1986, y el DS No. 152 de 1988 que lo modifica, ambos del Ministerio de Economía, Fomento y Reconstrucción, a los siguientes productos eléctricos:
+1.1 Artefactos de cocción por Microondas para uso doméstico y similares.
+2° La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
