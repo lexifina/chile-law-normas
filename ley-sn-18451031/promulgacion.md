@@ -1,0 +1,1 @@
+I por cuanto, oído el Consejo de Estado, he tenido a bien aprobarlo i sancionarlo; por tanto, dispongo se promulgue i lleve a efecto en todas sus partes como leí de la República.-Manuel Búlnes.-Antonio Varas.-(Boletín, libro XIII, pájinas 165 a 175; año 1845).
