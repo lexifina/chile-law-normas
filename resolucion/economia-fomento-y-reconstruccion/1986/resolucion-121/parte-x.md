@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia legal de la Cooperativa Abierta de Vivienda Camino a Mi Casa, de sigla CAMICOOP Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º.- Apruébase el estatuto de la mencionada entidad, en los términos de que dan testimonio los documentos protocolizados al final de los respectivos registros de don Héctor Bown Ortega, Notario Público del Departamento Presidente Aguirre Cerda, bajo los números 204 y 229, ambos de 1986.
