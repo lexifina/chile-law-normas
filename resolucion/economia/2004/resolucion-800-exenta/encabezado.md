@@ -1,0 +1,7 @@
+MODIFICA RESOLUCION Nº 315, DE 2004
+Núm. 800 exenta.- Valparaíso, 10 de marzo de 2004.- Visto: Lo informado por la División de Desarrollo Pesquero de la Subsecretaría de Pesca en Memorándum Nº 53, de 9 de marzo de 2004; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política del Estado; el DFL N° 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822 y Nº 19.849; los D.S. Nº 354 de 1993 y los decretos exentos Nº 822 de 2003 y Nº 126 de 2004, todos del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 1439 de 2003 y Nº 315 de 2004, ambas de la Subsecretaría de Pesca; la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Considerando:
+Que mediante decreto exento Nº 126 de 2004 se sometió al Régimen Artesanal de Extracción por organización de pescadores artesanales a las pesquerías artesanales de Sardina común, Anchoveta y Jurel, en el área marítima de la V Región.
+Que mediante resolución Nº 315 de 2004, de esta Subsecretaría, se estableció la distribución de la fracción artesanal de la cuota global anual de captura en las pesquerías antes señaladas, para el período enero-diciembre 2004.
+Que es necesario ajustar la distribución temporal de la fracción artesanal de la cuota global anual de captura de la pesquería Jurel, de acuerdo a lo establecido en el decreto exento Nº 822 de 2003, citado en Visto,
+Resuelvo:
