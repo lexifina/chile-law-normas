@@ -1,0 +1,1 @@
+Declárase vacante a contar del 20 de febrero del 2004, el cargo de Director del Servicio de Salud Viña del Mar Quillota, grado 2º EUS., titular, servido por el Dr. Fernando Voigt Claus, RUN 4.161.100-6.
