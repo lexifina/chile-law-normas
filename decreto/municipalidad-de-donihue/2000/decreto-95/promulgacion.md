@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase el presente reglamento a las direcciones, departamentos y oficinas municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público, hecho, archívese.- Arturo Muñoz Muñoz, Alcalde (S).- Juan José Henríquez Tamayo, Secretario Municipal (S).
