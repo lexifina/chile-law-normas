@@ -1,0 +1,2 @@
+Por resolución N° 771 de 27 de Junio de 1991 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, prorrógase por 1 año a contar de esta fecha, el plazo otorgado a PESQUERA ATITLAN S.A.
+R.U.T. N° 96.502.570-7, domiciliada en Camino Los Refugios N° 17760, Santiago, en el numeral 5° de la resolución N° 1023, de 1988, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de fuerza mayor.
