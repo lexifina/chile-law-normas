@@ -1,0 +1,1 @@
+Artículo primero transitorio.- A contar de la fecha de publicación de la presente resolución y hasta el 30 de junio de 2005, la norma contenida en la letra c) del artículo 1º se amplía al último día hábil del vigésimo tercer mes siguiente al mes de emisión del giro, para aquellos giros emitidos a contar del 10 de noviembre de 2001.
