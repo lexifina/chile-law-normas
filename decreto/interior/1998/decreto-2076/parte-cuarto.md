@@ -1,0 +1,2 @@
+Artículo cuarto: Concédese, por gracia, a cada uno de los menores: Angela Georgette Díaz Oliva, Rut. 15.047.882-0; Silvia del Rosario Díaz Oliva, Rut. 15.977.940-8; Teresa Beatriz Díaz Oliva, Rut. 16.613.619-9; Exequiel Ermindo Díaz Oliva, Rut. 16.974.312-6; Francisco Manuel Díaz Oliva, Rut.
+17.620.505-9; Luis Alejandro Díaz Oliva, Rut. 18.260.324-4; Javier Isaías Díaz Oliva, Rut. 18.561.368-2; Sergio Antonio Díaz Oliva, Rut. 19.351.698-K, una pensión equivalente al 25% de un ingreso mínimo mensual.
