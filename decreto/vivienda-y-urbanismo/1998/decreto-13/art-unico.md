@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 140 (V. y U.), de 1990, en el sentido de reemplazar en los incisos sexto y noveno de su artículo 18 bis agregado por la letra b) del artículo único del D.S. Nº 71 (V. y U.), de 1995, y modificado por D.S. Nº 144 (V. y U.), de 1995, la expresión "1º de enero de 1995", por la locución "1º de enero de 1997".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
