@@ -1,0 +1,2 @@
+Por resolución Nº 96 de 23 de Marzo de 1983, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a
+"Pesquera e Industrial Arica Norte Ltda.", domiciliada en Arica, para operar la embarcación denominada "Beagle" en el litoral comprendido entre la I y la III Región, en labores extractivas de los siguientes recursos: anchoa, sardina, machete, jurel, roncador, lisa, cojinova, corvina, bonito, caballa y marrajo.
