@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Compromiso para Someter a Arbitraje el Recorrido de la Traza del Límite entre la República de Chile y la República Argentina en el Sector Comprendido entre el Hito 62 y el Monte Fitz Roy, suscrito entre los Gobiernos de ambos Estados, en Santiago, el 31 de octubre de 1991.
