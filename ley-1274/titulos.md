@@ -1,0 +1,1 @@
+Artículo 1.º Condónase a la sucesion del capitan de navío don Emilio Valverde la cantidad de setecientos ochenta i siete pesos cuarenta i ocho centavos que, a la fecha de su fallecimiento, debia al Fisco por anticipo de sueldos.
