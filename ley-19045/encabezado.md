@@ -1,0 +1,3 @@
+AUTORIZA AL BANCO CENTRAL DE CHILE PARA ORDENAR ACUÑACION DE MONEDAS CONMEMORATIVAS DEL QUINTO CENTENARIO DEL DESCUBRIMIENTO DE AMERICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
