@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de San Pedro de Melipilla'', con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.240, con fecha 28 de diciembre de 1998 y escritura pública de fecha 8 de enero de 1999, ambos en la Notaría Pública de Santiago de don Gastón Iván Santibáñez.
