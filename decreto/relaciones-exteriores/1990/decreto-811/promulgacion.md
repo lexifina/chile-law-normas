@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón, publíquese y notifíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Siva Cimma, Ministro de Relaciones Exteriores. Lo que transcribo a Ud., para su conocimiento.- Aliro Verdugo Lay, Director General Administrativo.
