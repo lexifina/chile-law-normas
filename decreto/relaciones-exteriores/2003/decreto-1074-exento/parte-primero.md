@@ -1,0 +1,1 @@
+Artículo primero: Fíjase en $US 1 de los Estados Unidos de América, el valor de los certificados de nacimiento, matrimonio, defunción y antecedentes del Servicio de Registro Civil e Identificación emitidos con tecnología de timbre digital, vía Internet, en los Consulados de Chile en el exterior de profesión o aquellos honorarios que el Subsecretario autorice expresamente.
