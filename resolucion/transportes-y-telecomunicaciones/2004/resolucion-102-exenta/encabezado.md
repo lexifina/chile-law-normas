@@ -1,0 +1,7 @@
+PROHIBE LA CIRCULACION DE VEHICULOS DE CUATRO O MAS RUEDAS DENTRO DEL PERIMETRO Y EN LAS CONDICIONES QUE INDICA
+Núm. 102 exenta.- Santiago, 25 de febrero de 2004.- Visto: Lo dispuesto por los artículos 1º y 19 Nº 8 de la Constitución Política de la República de Chile; la ley 18.059, los artículos 113º y 118º de la ley Nº 18.290; el D.S. Nº 58, de 4 de abril de 2003, del Ministerio Secretaría General de la Presidencia, que Reformula y Actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana (PPDA); y la resolución Nº 59, de 1985, del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+1º Lo informado por la Directora del Servicio de Salud Metropolitano del Ambiente, mediante el Ord. Nº 1.099, de fecha 18 de febrero de 2004.
+2º Que del informe referido se concluye la necesidad, por razones de protección del bien común, y en particular, de la salud de la población, de adoptar medidas tendientes a prevenir situaciones de deterioro del medio ambiente derivadas del excesivo número de vehículos que circulan por las calles del Gran Santiago.
+3º Que, sin perjuicio de que los más altos índices de contaminación se vienen produciendo en el período de otoño-invierno, resulta necesario mantener la medida de restricción de la circulación durante gran parte del año, debido a que el impacto de obras de infraestructura en actual ejecución en la ciudad de Santiago incidirá en mayores problemas de congestión, los que a su vez provocan conocidamente un aumento real de los índices de contaminación.
+R e s u e l v o:
