@@ -1,0 +1,1 @@
+Artículo décimo tercero.- Los miembros del Cuerpo de Carabineros de Chile y los Inspectores Municipales que sorprendan infracciones a esta Ordenanza, deberán denunciarlas al Juzgado de Policía Local que corresponda, de conformidad a la Ley 18.287, 18.290 y normas previstas de la Ley 15.231.
