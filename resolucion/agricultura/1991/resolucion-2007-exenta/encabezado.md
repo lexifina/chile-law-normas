@@ -1,5 +1,5 @@
 RESTRINGE AREA DONDE SE DECLARA CONTROL OBLIGATORIO DE LA PLAGA DEL BROTE DEL PINO (RHYACIONIA BUOLIANA SCHIFF)
-Santiago, 04 de Diciembre de 1991.- Hoy se resolvió lo que sigue:
+Santiago, 4 de Diciembre de 1991.- Hoy se resolvió lo que sigue:
 Núm. 2.007 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557 de 1980 sobre Protección Agrícola, la Ley N° 18.775 de 1989 y la Resolución N° 1.169 de 1990 del Servicio Agrícola y Ganadero.
 Considerando:
 1.- Que la plaga forestal "polilla del brote del pino" (Rhyacionia buoliana, Schiff) se distribuye actualmente en las Regiones IX y X y algunas comunas del sur de la VIII Región.
