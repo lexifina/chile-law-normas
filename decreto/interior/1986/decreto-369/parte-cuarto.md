@@ -1,0 +1,1 @@
+Artículo cuarto.- Determínase que el presente decreto tendrá trámite extraordinario de urgencia atendida la inmediata puesta en marcha que requiere la ejecución del Programa de Acción Social de que se trata.

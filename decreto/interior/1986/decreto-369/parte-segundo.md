@@ -1,0 +1,1 @@
+Artículo segundo.- El gasto que ocasiona el convenio que se aprueba, asciende a la suma de $ 20.000.000 (veinte millones de pesos) que se imputará al Item 05-01-01-25-33-001, Organización Regional de Acción Social del Ministerio del Interior, (ORASMI).

@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese a la División Económica del Ministerio del Interior, a la Vicepresidencia Ejecutiva de la Fundación Nacional de Ayuda a la Comunidad y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Ricardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
