@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Guillermina Avila Román, viuda del ex abogado jefe de la Dirección General de Impuestos Internos, don Alfonso de la Barra Rosales, una pensión de cuatro mil pesos ($ 4.000) mensuales, de la que disfrutará sin perjuicio de la que en la actualidad percibe.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
