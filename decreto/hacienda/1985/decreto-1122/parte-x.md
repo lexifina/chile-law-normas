@@ -1,0 +1,1 @@
+Sustitúyese en el artículo 2° del decreto supremo No. 592, del Ministerio de Hacienda, de 28 de Junio de 1985, publicado en el Diario Oficial del 08 de Julio del mismo año, la frase "durante el presente año" por la expresión "hasta el 31 de marzo de 1986".
