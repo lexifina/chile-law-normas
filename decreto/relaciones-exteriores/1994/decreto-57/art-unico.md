@@ -1,0 +1,1 @@
+Artículo único: Sustitúyense en el Decreto Supremo N° 1.414, de 1993, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 7 de diciembre de ese mismo año, las palabras "OFICINA DE INFORMACION" por "REPRESENTACION".
