@@ -1,0 +1,1 @@
+Nómbrase a contar del 01.01.90, integrante de la Segunda Sala de la Ilustrísima Corte Marcial, en representación de la Fuerza Aérea de Chile al Coronel de Aviación (J) Celedón Sandoval, Armando Adolfo, RUN. No. 5.280.155-9, en conformidad a lo dispuesto en el artículo 49 del Código de Justicia Militar.
