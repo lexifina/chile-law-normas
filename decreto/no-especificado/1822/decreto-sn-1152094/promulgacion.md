@@ -1,0 +1,1 @@
+Imprímase, publíquese í circúlese. - Dado en el Palacio Directorial de Santiago de Chile i refrendado por los Ministros Secretarios de Estado, a 7 de Mayo de 1822. - Bernardo O'Higgins. - Joaquin de Echeverría, Ministro de Gobierno i Relaciones Exteriores. - José Antonio Rodríguez, Ministro de Hacienda i Guerra.
