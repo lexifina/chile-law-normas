@@ -1,0 +1,1 @@
+Artículo noveno: Deróganse el decreto exento de Educación Nº 213 de 16 de abril de 1996; el decreto exento de Educación Nº 268 de 10 de mayo de 1996 y el artículo 2º del decreto exento de Educación Nº 474 de 25 de abril de 1997.

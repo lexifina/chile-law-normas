@@ -1,0 +1,1 @@
+Artículo quinto: Autorízase a los Secretarios Regionales Ministeriales para guardar en su domicilio particular, en forma excepcional, los vehículos que han sido asignados a la Secretaría Ministerial respectiva.

@@ -1,0 +1,1 @@
+Artículo sexto: El Departamento de Administración General del Ministerio de Educación, a través de la Sección de Administración Interna e Infraestructura, deberá mantener una nómina actualizada del chofer designado para la conducción de cada vehículo indicado precedentemente.

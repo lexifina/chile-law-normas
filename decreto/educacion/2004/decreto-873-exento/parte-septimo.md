@@ -1,0 +1,1 @@
+Artículo séptimo: Los Secretarios Regionales Ministeriales señalados deberán rendir caución, en la forma establecida en la ley, cuando conduzcan habitualmente el vehículo que ha sido asignado a la Secretaría Ministerial respectiva.
