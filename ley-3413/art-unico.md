@@ -1,0 +1,3 @@
+Artículo único.- En los terrenos del Estado o de las Municipalidades en que se encuentren depósitos de nitratos o de sales amoniacales análogas sobre los que por leyes anteriores no se hubiere constituido propiedad minera, no podrá, durante el término de dos años, hacerse manifestacion de otras sustancias minerales ni constituirse propiedad minera por particulares miéntras aquellos depósitos no hayan sido totalmente aprovechados.
+Autorízase al Presidente de la República para fijar zonas de libre denuncio, de acuerdo con los informes de injenieros nombrados al efecto, que dictaminarán sobre la existencia de salitre esplotable.
+Esta lei rejirá desde su publicacion en el Diario Oficial.
