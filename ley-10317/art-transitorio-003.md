@@ -1,0 +1,1 @@
+Artículo 3.o El personal que a la fecha de la promulgación de la presente ley estuviere afecto al régimen de previsión de la Caja Nacional de Empleados Públicos y Periodistas continuará afecto a dicho régimen y no regirá para él lo prescrito por el artículo 9 de esta ley.
