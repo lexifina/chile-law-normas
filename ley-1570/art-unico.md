@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al ministro de la Corte Suprema de Justicia, don Agustin Rodríguez, para los efectos de su jubilacion, el tiempo que sirvió como promotor fiscal, en su carácter de procurador municipal de Constitucion.
