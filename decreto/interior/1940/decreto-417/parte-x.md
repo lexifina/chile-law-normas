@@ -1,0 +1,3 @@
+Reemplázase el artículo 205 del Reglamento de Explotación de Servicios Eléctricos de Alumbrado y Fuerza Motriz, aprobado por Decreto del Ministerio del Interior N.o 3,386, de 16 de Agosto de 1935, por el siguiente:
+"Artículo 205.- El precio del servicio de alumbrado público se fijará en el pliego general de tarifas con relación a la de suministro de energía eléctrica para el alumbrado residencial con medidor, en proporción no inferior al 50% de ésta, y se aplicará por cada lámpara, incluyendo la reposición de las ampolletas.
+"Los contratos de alumbrado público se celebrarán de acuerdo con las normas generales que se fije la Dirección".
