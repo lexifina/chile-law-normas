@@ -19,8 +19,9 @@ Por la índole de las necesidades que satisfacen o por el grave perjuicio públi
 16. Las panaderías y el reparto de pan a domicilio;
 17. Las dulcerías, pastelerías, confiterías y cafeterías, únicamente en cuanto al espendio de los artículos del ramo;
 18. Los negocios para la venta de flores naturales;
-19. Los hoteles;
-20. Los restaurants o fondas y las cocinerías para el solo efecto de servir comida;
+19. Los hoteles, salvo el tercer Domingo de Marzo de cada año.
+20. Los restaurants o fondas y las cocinerías para el solo efecto de servir comida, salvo el tercer Domingo de Marzo de cada año".
+El tercer Domingo de Marzo de cada año los trabajadores del Gremio Hotelero y Ramos Similares no tendrán la obligación de concurrir a su trabajo.
 21. Las empresas de diarios y revistas que se publiquen en dias de descanso público. La distribucion y venta de estas publicaciones;
 22. Los teatros, circos, biógrafos, hipódromos y demas empresas de espectáculos públicos y de recreacion popular;
 23. Las empresas de baños públicos, establecimientos termales y de balnearios;
