@@ -1,0 +1,2 @@
+Modifícase, a contar del 26 de mayo de 2003, la tasa de interés corriente para operaciones reajustables a menos de un año determinada en el certificado Nº 2003/5, de esta Superintendencia, publicado en el Diario Oficial de 8 de mayo de 2003, en cuanto dicha tasa queda reemplazada por la de 6,92% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones reajustables en moneda nacional a menos de un año, es de 10,38% anual.
