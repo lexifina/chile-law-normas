@@ -1,1 +1,0 @@
-ARTICULO TRANSITORIO Las entidades empleadoras que deseen acogerse a las disposiciones sobre rebaja de la cotización adicional podrán enviar, dentro de los 90 días siguientes a la publicación en el Diario Oficial del presente reglamento, la información a que se refiere el artículo 30° correspondiente a los cuatro últimos semestres.
