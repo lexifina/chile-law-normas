@@ -1,0 +1,1 @@
+Artículo 13º.- En los edificios colectivos que consulten viviendas, se requerirá un área libre común equivalente a 1m2 por cada 3,5m2 de área útil construida, considerando para estos efectos las siguientes áreas: la superficie no ocupada por construcciones, las terrazas comunes a cualquier nivel y el 50% de la superficie destinada a estacionamientos cubiertos abiertos.
