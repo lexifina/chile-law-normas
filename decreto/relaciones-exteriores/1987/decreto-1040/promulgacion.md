@@ -1,0 +1,2 @@
+Dado en la Sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a los diez días del mes de noviembre de mil novecientos ochenta y siete.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Francisco Ramírez Migliassi, Brigadier General, Ministro de Relaciones Exteriores subrogante.
+Lo que transcribo a US. para su conocimiento.- Carlos Negri Chiorrini, Embajador, Director General Administrativo.
