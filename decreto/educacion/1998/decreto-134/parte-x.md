@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años a partir de esta fecha, como representante del Ejército de Chile ante el H. Consejo de Calificación Cinematográfica, al Teniente Coronel Sr. Jaime Muñoz Etchegaray.
