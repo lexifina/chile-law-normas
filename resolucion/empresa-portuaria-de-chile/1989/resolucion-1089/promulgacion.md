@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diaro Oficial, comuníquese y archívase el original de esta resolución con los antecedentes que corresponden para su control posterior.- Jorge Pizarro Sule, Administrador del Puerto Antofagasta.
