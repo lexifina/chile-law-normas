@@ -1,0 +1,1 @@
+Artículo 2º: Las subvenciones se podrán otorgar para financiar actividades que deba fomentar la municipalidad, tales como el arte y la cultura, la educación, la capacitación, la salud, la asistencia social, el deporte y recreación, turismo, labores específicas en situaciones de emergencia de carácter social o de beneficencia.

@@ -1,0 +1,1 @@
+Artículo 16º: Los convenios a que se refieren los artículos precedentes serán redactados por la Dirección Jurídica, con distribución obligatoria a secretaría Municipal, Administración y Finanzas y Control Municipal.
