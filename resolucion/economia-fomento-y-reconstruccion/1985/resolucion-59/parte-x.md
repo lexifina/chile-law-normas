@@ -1,0 +1,6 @@
+1.- Declárase disuelta, a contar de la fecha de publicación de la presente resolución en el Diario Oficial, a la Sociedad Cooperativa de Pescadores Austral de Calbuco Ltda.
+2.- Desígnase una comisión liquidadora, la que se desempeñará en calidad de mandataria de la cooperativa, integrada por los señores Eugenio Larraín, Francisco Fernández y Mario Gómez G., la que deberá cumplir su cometido desde la fecha señalada en el número uno y hasta el 31 de Diciembre de 1985.
+4.- Los honorarios de la comisión liquidadora se someterán a lo dispuesto en el decreto supremo Nº 232, de este Ministerio, publicado en el Diario Oficial de 24 de Septiembre de 1982.
+5.- La liquidación se practicará de conformidad a las normas establecidas en la resolución exenta Nº 1-767, del Departamento de Cooperativas de la Subsecretaría de Economía, publicada en el Diario Oficial de 08 de Octubre de 1982.
+6.- Todas las autoridades de la cooperativa cesarán en sus funciones en la fecha señalada en el número uno, debiendo poner a disposición de la comisión liquidadora toda la documentación, bienes, útiles y enseres que se encuentren a su cargo, mediante Inventario ante Ministro de Fe.
+7.- Los integrantes de dicha comisión estarán afectos a las responsabilidades civiles y penales que correspondan en conformidad con las disposiciones legales vigentes.
