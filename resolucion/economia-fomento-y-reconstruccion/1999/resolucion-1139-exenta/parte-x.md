@@ -1,0 +1,6 @@
+1.- Sustitúyase el artículo 11.- de la resolución exenta Nº 1, de fecha 8 de enero de 1999, del Servicio Nacional de Pesca, por el siguiente:
+''11.- Para efectos de exportación, la Orden de Embarque deberá ser visada por el Servicio Nacional de Pesca. Esta Visación sólo autorizará las cantidades señaladas en el anverso de la Orden de Embarque, previa presentación de la(s) guía(s) de despacho o factura(s) de exportación debidamente visada por el Sernapesca y siempre que el exportador tenga stock declarado suficiente para cubrir la exportación.
+El Servicio Nacional de Aduanas exigirá en puertos y aeropuertos la Orden de Embarque visada por el Servicio Nacional de Pesca.''
+2.- Reemplázase el artículo 11.- de la resolución exenta Nº 282, de fecha 16 de febrero de 1999, del citado Servicio, por el siguiente:
+''11.- Para efectos de exportación, la Orden de Embarque deberá ser visada por el Servicio Nacional de Pesca. Esta Visación sólo autorizará las cantidades señaladas en el anverso de la Orden de Embarque, previa presentación de la(s) guía(s) de despacho o factura(s) de exportación debidamente visada por el Sernapesca y siempre que el exportador tenga stock declarado suficiente para cubrir la exportación.
+El Servicio Nacional de Aduanas exigirá en puertos y aeropuertos la Orden de Embarque visada por el Servicio Nacional de Pesca.''
