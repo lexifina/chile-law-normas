@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución exenta No. 110, de 29 de julio de 1987, de esta entidad, mediante la cual se designó Miembro de la Tercera Comisión Legislativa al Coronel de Carabineros señor Ramón Rivas Muñoz.
