@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la "FUNDACION BAVIERA", con domicilio en Temuco.
+2.- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación en los términos en que dan testimonio las escrituras públicas de fechas veinticuatro de Diciembre de mil novecientos sesenta y cinco y dieciocho de Agosto de mil novecientos sesenta y seis, otorgadas ante el notario de Santiago don Enrique Morgan Torres.
