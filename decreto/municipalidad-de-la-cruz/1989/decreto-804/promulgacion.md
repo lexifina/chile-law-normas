@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor Intendente V Región, transcríbase a todas las unidades municipales, publíquese en el Diario Oficial y archívese.- Miriam Urzúa Cortés, Alcaldesa.- Manuel Araya Castillo, Secretario Municipal.
