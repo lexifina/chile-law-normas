@@ -1,5 +1,5 @@
 Artículo 6.- El área de aplicación de la presente
-Ordenanza aparece graficada en el Plano PRS-01B
+Ordenanza aparece graficada en el Plano PRS-01C
 mediante los puntos y tramos siguientes:
 Pto. Descripción Tramo Descripción
 del Punto del Tramo
