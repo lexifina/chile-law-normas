@@ -1,0 +1,1 @@
+Pónese en vigencia, a contar del 01 de Marzo de 1986 y para todos los Puertos administrados por la Empresa, el DS (TT y TT) N° 145 de 1986 que modifica el DS (TT y TT) N° 198/81, el cual establece la Individualización, Reglamentación y Precios de los servicios portuarios.
