@@ -1,0 +1,1 @@
+Artículo 14º: Exímese del derecho de edificación a todos las viviendas sociales hasta 39 m2 como las del Subsidio Habitacional Rural, viviendas progresivas y viviendas acogidas al decreto Nº 140 de 1990 del Ministerio de Vivienda y Urbanismo.
