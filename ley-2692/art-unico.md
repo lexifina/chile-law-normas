@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al teniente-coronel de Ejército, don Sinforoso Ledesma, para los efectos de su retiro, el abono de seis meses i siete dias que estuvo fuera del servicio del Ejército el año 1881.
