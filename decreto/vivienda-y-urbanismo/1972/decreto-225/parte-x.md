@@ -1,0 +1,2 @@
+Modifícase el decreto supremo Nº 698, de 12 de Noviembre de 1971, del Ministerio de la Vivienda y Urbanismo, que aprobó el Reglamento Especial sobre asignación de préstamos de la Corporación de Servicios Habitacionales para la adquisición de sitios y viviendas correspondientes al plan habitacional del año 1971, en el sentido de reemplazar la letra a) del artículo 6º por la siguiente:
+"a) Cooperativas o grupos socialmente organizados y postulantes individuales, inscritos en el Plan de Ahorro Popular, que hayan enterado su ahorro necesario antes o al 31 de Diciembre de 1970;".
