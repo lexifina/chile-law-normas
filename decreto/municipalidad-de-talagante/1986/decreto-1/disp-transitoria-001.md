@@ -1,0 +1,1 @@
+Artículo Primero: Mientras no exista un periódico o publicación de carácter comunal, las publicaciones a que se refiere la presente Ordenanza se efectuarán en un diario o periódico de circulación intercomunal o regional.
