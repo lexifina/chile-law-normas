@@ -1,0 +1,1 @@
+Artículo transitorio.- El sistema de encaje a que se refiere el nuevo texto del artículo 80 de la Ley General de Bancos entrará a regir el día 1° del mes siguiente a la fecha de publicación de esta ley, manteniéndose entretanto en vigencia el texto anterior.
