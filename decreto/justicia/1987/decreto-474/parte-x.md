@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Presbiteriana de Corea en Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrirutas públicas de fechas 17 de mayo de 1984 y 26 de noviembre de 1986, otorgadas ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar y don Félix Jara Cadot, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
