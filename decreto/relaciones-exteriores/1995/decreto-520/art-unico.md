@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Cultural, suscrito entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia el 3 de junio de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
