@@ -1,0 +1,1 @@
+Acéptase, la renuncia voluntaria presentada por don Oscar Domingo Pizarro Romero (5.209.539-5), Director Administrativo grado 2º EUR de la planta de la Presidencia de la República, a contar del 11 de marzo de 2000.
