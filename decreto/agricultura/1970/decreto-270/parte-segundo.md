@@ -1,0 +1,1 @@
+Segundo.- La tuición y administración de los terrenos que forman al Parque Nacional de Turismo a que se refiere el número que antecede, continuarán a cargo del Servicio Agrícola y Ganadero, las que ejercerá a través de su División Forestal.

@@ -1,0 +1,7 @@
+Primero.- Desaféctanse, de su calidad de 'Reserva Forestal', y decláranse 'Parque Nacional de Turismo', los terrenos denominados 'Reserva Forestal Lauca', Reserva creada por decreto supremo Nº 284, de 20 de Abril de 1965, del Ministerio de Agricultura.
+Declárase que los deslindes definitivos del Parque en referencia, son los siguientes:
+NORTE: Nevada de Chuquicamata y línea imaginaria desde ese punto hasta la frontera chileno-boliviana, luego de pasar por cota 5.370 metros;
+ESTE: Frontera chileno-boliviana desde ese punto hasta Camasa, cota 4.551 metros;
+SUR: Línea imaginaria que une Camasa con Cerro Tembladera, siguiendo la línea divisoria de aguas, pasando por Apacheta de Tala, para terminar en Cerro Mangalluta, y
+OESTE: Cerro Mangalluta y por línea divisoria de aguas que pasa por los siguientes cerros: Pinchacollo, Anacopata, Villacollo, Tolapachata, Nora y Márquez en nacimiento de la Quebrada de Belén; curso natural de la Quebrada de Belén hasta su intersección con camino Belén Portezuelo de Chapiquiña; este camino hasta su intersección con camino Lluta-Portezuelo de Chapiquiña;
+línea imaginaria que une este punto con cerro Vilasamani, siguiendo de ahí hasta camino Putre-Colpitas; camino Putre-Colpitas hasta enfrentar cota 5.070 metros; línea imaginaria entre cota 5.070 y 4.970 metros, para terminar con otra línea imaginaria que une cota 4.970 metros con Nevada de Chuquicamata, tras pasar por cerro Cosapilla y cota 5.330 metros.
