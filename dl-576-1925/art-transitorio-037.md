@@ -1,0 +1,1 @@
+Art. 37. Los empleados de la Municipalidad de Santiago, podrán someter la organizacion y funcionamiento de su Caja de Ahorros y Retiro a las disposiciones del presente Decreto-Lei, siempre que lo acuerde la Corporacion a propuesta del personal interesado.

@@ -1,0 +1,1 @@
+Art. 39. El Consejo Directivo de la Caja de Ahorros de Empleados Públicos queda autorizado para redactar los reglamentos necesarios para el funcionamiento de la Caja de Retiro y de Prevision Social de los Empleados Municipales y que serán aprobados por el Presidente de la República.
