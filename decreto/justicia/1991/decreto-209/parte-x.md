@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Ayuda Social de Fieles de las Iglesias Cristianas", que podrá usar la sigla "FASIC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 7 de mayo de 1990, 15 de enero y 5 febrero de 1991, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
