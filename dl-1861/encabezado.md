@@ -1,0 +1,4 @@
+OTORGA PRIVILEGIO DE POBREZA A PERSONAS PATROCINADAS POR EL CONSULTORIO JURIDICO DE LA FUNDACION GRACIELA LETELIER DE IBAÑEZ (CEMA-CHILE); MODIFICA EL N° 5 DEL ARTICULO 49 DEL DL. NUMERO 964, DE 1975, Y REEMPLAZA EL N° 3 DEL ARTICULO 31 DEL DL. NUMERO 619, DE 1974
+Núm. 1.861.- Santiago, 20 de Julio de 1977.- Vistos: lo dispuesto en los decretos leyes N.os 1 y 128, de 1973; 527, de 1974, y 991, de 1976,
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
