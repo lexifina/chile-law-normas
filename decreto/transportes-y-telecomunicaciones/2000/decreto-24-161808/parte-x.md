@@ -1,0 +1,5 @@
+Introdúcense las siguientes modificaciones al decreto supremo Nº53 de 1984, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes:
+1.- Agrégase al artículo 2º el siguiente inciso quinto:
+''La combinación de dos letras y cuatro dígitos a que se refiere el inciso primero, destinadas a ser usadas en vehículos motorizados de cuatro o más ruedas, se sustituirá a contar del 1º de septiembre de 2000 por la composición de combinaciones de tres letras y tres dígitos, dispuestos de izquierda a derecha, en el mismo orden, separados por el Escudo Nacional impreso en tonos grises''.
+2.- Incorpórase el siguiente artículo 8º:
+''Artículo 8º; Las placas patentes serán confeccionadas por la Casa de Moneda de Chile, conforme a las disposiciones del presente decreto, pudiendo dicha institución incorporarles medidas adicionales de seguridad, previa aprobación del Ministerio de Transportes y Telecomunicaciones, las que no serán públicas a fin de garantizar la eficacia de las mismas''.
