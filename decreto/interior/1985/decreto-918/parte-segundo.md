@@ -1,0 +1,1 @@
+Artículo segundo.- Establécese, en consecuencia, que la dotación máxima de vehículos en los Servicios de Gobierno Interior y Secretaría y Administración General para el año 1985, será de ciento veinte y uno (121) y diez y seis (16) cupos, respectivamente.
