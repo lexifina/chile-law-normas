@@ -1,0 +1,1 @@
+Artículo Segundo: La Pensión de Gracia, que se concede a don Jorge Alejandro Andrades Salas, se pagará hasta que el beneficiario cumpla 18 o 23 años de edad, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.
