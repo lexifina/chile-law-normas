@@ -1,0 +1,1 @@
+Artículo 12º.- El personal en actual servicio y los actuales alumnos Aspirantes a Oficiales de la Escuela de Carabineros mantendrán el beneficio establecido en el artículo 16º del DFL. Nº 299, de 1953.
