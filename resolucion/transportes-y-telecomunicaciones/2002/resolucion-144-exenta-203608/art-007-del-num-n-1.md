@@ -1,0 +1,7 @@
+Artículo 7° Indemnizaciones
+1.- Envíos Correos Chile - TNT Nacional
+a) Cuando un envío nacional Correos Chile - TNT se extravíe, sufra averías o sea despojado de su contenido o parte de él, el remitente, o a falta de éste el destinatario, tendrá derecho a que la Empresa de Correos de Chile le haga devolución del franqueo y le pague una indemnización equivalente al valor declarado del contenido del envío, con un tope de US$50. Para estos efectos se considerará el valor del dólar observado de los Estados Unidos de Norteamérica fijado por el Banco Central del último día hábil del mes anterior al de la reclamación.
+b) La reclamación del envío podrá realizarse dentro de 10 días hábiles contados desde la admisión del envío.
+2.- Envíos Correos Chile - TNT Internacional
+a) Cuando un envío internacional Correos Chile - TNT se extravíe, sufra averías o sea despojado de su contenido o parte de él, el remitente, o a falta de éste el destinatario, tendrá derecho a que la Empresa de Correos de Chile le haga devolución del franqueo y le pague una indemnización equivalente al valor declarado del contenido del envío, con un tope de US$ 100. Para estos efectos se considerará el valor del dólar observado de los Estados Unidos de Norteamérica fijado por el Banco Central del último día hábil del mes anterior al de la reclamación.
+b) La reclamación del envío podrá realizarse dentro de 15 días hábiles contados desde la admisión del envío.
