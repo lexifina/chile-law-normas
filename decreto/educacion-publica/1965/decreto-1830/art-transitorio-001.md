@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS Artículo 1° transitorio El personal actualmente contratado por las Juntas de Auxilio Escolar, podrá ser designado en las plantas de las nuevas Juntas sin sujeción a lo dispuesto en el artículo 80° de este Reglamento.
