@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región del Maule, anótese, publíquese en el Diario Oficial de la República, remítase copia a los Departamentos Municipales y archívese.- Herman Fuenzalida Fuenzalida, Alcalde.- Oscar H. Mella Pérez, Secretario Municipal.
