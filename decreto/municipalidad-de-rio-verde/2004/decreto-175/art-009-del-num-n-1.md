@@ -1,0 +1,1 @@
+Artículo 9º: La solicitud de inscripción de una persona jurídica susceptible de recibir una transferencia de fondos municipales deberá ser dirigida al Alcalde de la Municipalidad de Río Verde, y deberá contener a lo menos la información indicada en el artículo 6º.
