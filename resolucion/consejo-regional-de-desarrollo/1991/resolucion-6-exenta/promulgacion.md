@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, Comuníquese a la I. Municipalidad de Curepto y Archívese.- Gabriel Jiménez Moraga, Presidente COREDE Región del Maule.- Juan Carlos Mosca González, Secretario Ejecutivo.
