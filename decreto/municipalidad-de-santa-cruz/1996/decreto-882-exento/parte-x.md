@@ -1,0 +1,1 @@
+Apruébase la Determinación de Tarifa Anual Servicio de Aseo para el año 1997, cuyo valor asciende a la suma de $13.975.- (Trece mil novecientos setenta y cinco pesos), la cual regirá a contar del 01 de enero de 1997.
