@@ -1,0 +1,1 @@
+Artículo único. Auméntase, por gracia y a contar desde el 1.o de Enero de 1930, a la cantidad de cien pesos mensuales ($ 100), la pensión de montepío de que actualmente disfruta la señora Laudina Merino viuda de Arriagada.
