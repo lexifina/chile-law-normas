@@ -1,0 +1,5 @@
+1º Autorízase a Bureau Veritas Chile S.A., RUT 96.663.470-7, representada legalmente por los Sres. Julio Zapata Vergara y Roberto Cordero Piazze, RUT 10.628.911-5 y 10.012.998-1, respectivamente, con domicilio en Isidora Goyenechea 3250, piso 7, Las Condes, Santiago, como Organismo de Certificación de la actividad descrita en la tabla del Considerando 1º de la presente resolución.
+2º La presente autorización sólo será válida para ejercer con el personal evaluado por esta Superintendencia, en la dirección individualizada anteriormente y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente resolución.
+3º El profesional habilitado para firmar los certificados de aprobación correspondientes a dicha entidad de certificación, y que cumple con los requisitos establecidos en la normativa legal vigente, será el siguiente:
+Sr. Daniel Alejandro Escobar Bastías, RUT 12.077.775-0.
+4º La presente resolución exenta entrará en vigencia a partir de la fecha de publicación en el Diario Oficial, trámite que será de cuenta de Bureau Veritas Chile S.A.
