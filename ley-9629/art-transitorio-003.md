@@ -1,0 +1,1 @@
+Artículo 3.o- La Contraloría General de la República traspasará a Rentas Generales de la Nación la suma de $ 158.011.583,40 depositada en la Cuenta F-9-80, que corresponde al saldo al 31 de Diciembre de 1947, de los ingresos que percibía hasta esa fecha la Corporación de Reconstrucción.
