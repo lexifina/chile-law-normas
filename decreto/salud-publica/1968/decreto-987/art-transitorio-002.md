@@ -1,0 +1,2 @@
+Artículo 2° Dentro del plazo de 10 días a contar de la publicación del presente reglamento, las entidades gremiales y los Colegios Profesionales a que se refiere el artículo 2° de la ley, deberán comunicar al Ministerio de Salud Pública, al Servicio y a la Superintendencia de Seguridad Social la persona que los representará en la Comisión Central.
+Asimismo, igual comunicación deberán hacer, dentro del plazo de 60 días a contar de igual fecha, ante cada Jefe Regional respecto de sus representantes en las Comisiones Regionales.

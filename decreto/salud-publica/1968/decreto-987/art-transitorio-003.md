@@ -1,0 +1,1 @@
+Artículo 3° Los Colegios Profesionales que participen en el sistema de libre elección que establece la ley deberán enviar al Servicio, dentro del plazo de 30 días desde la fecha del presente decreto, la nómina de los profesionales inscritos en el citado sistema.
