@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA SOBRE CONDICIONES GENERALES PARA DETERMINAR TARIFAS POR EL SERVICIO DE ASEO DOMICILIARIO Núm. 1.432.- Río Negro, 12 de diciembre de 1996.- Vistos: Los Artículos 6°, 7°, 8° y 9° del DL N° 3.063 de 1979, Ley de Rentas Municipales, modificada por la Ley N° 19.388 publicada en el Diario Oficial el 30.05.95; el Acuerdo N° 287 del Concejo Municipal en sesión celebrada el día 4 de diciembre de 1996, y teniendo presente las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades,
+Considerando: La necesidad de establecer las condiciones generales por las que se determinaron para su exención, total o parcial.
+D e c r e t o:
