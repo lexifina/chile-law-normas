@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese. - PATRICIO AYLWIN AZOCAR, Presidente de la República. - Patricio Rojas Saavedra, Ministro de Defensa Nacional. Lo que comunico a US. - Patricio Rojas Saavedra, Ministro de Defensa Nacional.
