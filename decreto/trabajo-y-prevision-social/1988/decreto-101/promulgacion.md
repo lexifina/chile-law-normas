@@ -1,0 +1,2 @@
+Tómese razón comuníquese. publíquese e insértese en la recopilación que corresponda de la Controlaría General de la República.- AUGUSTO PINOCHET UGARTE. General de Ejército. Presidente de la República.- Guillermo Arthur Errázuriz. Ministro del Trabajo y Previsión Social.- Hernán Buchi Buc. Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento. Saluda a .- Paulina Dittborn Cordua. Subsecretario de Previsión Social.
