@@ -1,0 +1,1 @@
+Artículo único.- Compleméntanse las disposiciones del decreto supremo exento de Educación N° 202, de 1984, en el sentido de que las rebajas o exenciones contempladas en los incisos 2° y 3° de su artículo 1°, constituyen facultades de los Directores de establecimientos educacionales municipales y particulares subvencionados.
