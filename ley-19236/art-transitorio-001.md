@@ -1,0 +1,1 @@
+Artículo transitorio.- La primera provisión de los cargos que se crean por la presente ley para el funcionamiento de los Juzgados a que ésta se refiere, salvo los de Juez de Policía Local, deberá realizarse por concurso público.".
