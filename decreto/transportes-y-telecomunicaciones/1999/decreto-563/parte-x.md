@@ -1,0 +1,142 @@
+1. Otórgase concesión de Servicio Público Telefónico a la Sociedad Comercial e Industrial Megacom Limitada, RUT Nº 78.977.260-6, con domicilio en Avda. Aeropuerto Nº 2620-A, comuna de Iquique, I Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para instalar, operar y explotar lo siguiente:
+2.1 A lo menos un teléfono público o Centro de Llamadas en cada una de las localidades señaladas en las bases específicas del Proyecto Corte Alto, Código 992773, según el siguiente cuadro:
+Localidad Comuna Región
+Quilanto Puerto Octay X
+Coñico Purranque X
+Colonia José Zagal Purranque X
+Tres Puertas Purranque X
+Sajonia Purranque X
+Poza Blanca Purranque X
+Las Juntas Purranque X
+Los Angeles Purranque X
+La Turbina Purranque X
+El Manzano Purranque X
+Salca Río Negro X
+El Bolsón Río Negro X
+Casa de Lota Río Negro X
+Los Ciruelos Río Negro X
+Los Castaños Río Negro X
+Collihuinco Purranque X
+Pampa Bonita Purranque X
+El Bosque Río Negro X
+2.2 Líneas de abonado en cada una de las localidades señaladas en el punto 2.1., dentro del ámbito de cobertura de los medios de transmisión instalados, sin exceder los límites geográficos de la zona primaria respectiva.
+Los teléfonos públicos y líneas de abonado se conectarán a la red pública telefónica a través de centros de conmutación, mediante planta externa, radioenlaces y/o a través de medios de transmisión arrendados a terceros.
+Las características técnicas de las estaciones serán las siguientes:
+Sistemas de transmision:
+Enlace Punto-Punto en Banda SHF
+- Frecuencia : F1 = 10.553,0 MHz F1' =
+10.644,0 MHz.
+- Potencia de Transmisión : 0.25 Watts.
+- Tipo de Emisión : 3M50G7EEN.
+- Capacidad de canales : 30
+- Tipo de Modulación : QPSK.
+- Sistemas Radiantes : Antena parabólica de ganacia
+máxima 40,0 dBi.
+- Polarización : Vertical.
+Estación Frecuencias Estación
+Origen Tx Rx Destino
+Puerto Montt F1 F1' Vn. Calbuco
+Vn. Calbuco F1' F1 Puerto Montt
+Ubicacion de las radioestaciones:
+Coordenadas Geográficas
+Estación Ubicación Latitud Longitud
+Puerto Montt Puerto Montt 41°28'05" 72°55'40"
+Vn. Calbuco Vn. Calbuco 41°20'30" 72°42'00"
+Sistema Multiacceso Banda UHF
+- Frecuencias : F1 = 350,000 MHz F1' = 360,000 MHz.
+F2 = 350,030 MHz F2' = 360,030 MHz.
+F3 = 350,060 MHz F3' = 360,060 MHz.
+F4 = 350,090 MHz F4' = 360,090 MHz.
+- Potencia de Transmisión : 10 Watts.
+- Tipo de Emisión : 25K0F3EJN.
+- Capacidad de Canales : 4 canales.
+- Polarización : Vertical.
+- Sistema Radiante
+Bases : Antena omnidireccional de 6
+dB de ganacia máxima.
+Terminales : Antena yagi direccional de 8
+dB de ganacia máxima.
+Ubicacion de las radioestaciones:
+Coord. Geográficas
+Estación Tipo de Ubicación Latitud Longitud
+Estación
+Volcán Calbuco Base Volcán Calbuco 41°20'30" 72°42'00"
+Colonia
+José Zagal Terminal Colonia
+José Zagal 40°56'00" 73°23'05"
+Quilanto Terminal Quilanto 41°01'20" 72°56'15"
+Coñico Terminal Coñico 40°53'25" 73°03'50"
+El Manzano Terminal El Manzano 40°54'55" 73°18'22"
+La Turbina Terminal La Turbina 40°56'03" 73°11'28"
+Las Juntas Terminal Las Juntas 40°58'11" 73°10'00"
+Los Angeles Terminal Los Angeles 40°53'12" 73°16'33"
+Poza Blanca Terminal Poza Blanca 40°57'23" 73°23'44"
+Tres Puertas Terminal Tres Puertas 40°53'00" 73°00'22"
+Casa de Lota Terminal Casa de Lota 40°43'00" 73°08'00"
+El Bolsón Terminal El Bolsón 40°47'30" 73°25'00"
+El Bosque Terminal El Bosque 40°42'00" 73°08'30"
+Los Castaños Terminal Los Castaños 40°50'12" 73°17'14"
+Los Ciruelos Terminal Los Ciruelos 40°51'00" 73°17'00"
+Salca Terminal Salca 40°47'00" 73°11'12"
+Sistema Satelital
+- Banda Ku de frecuencias : Espacio - Tierra Tierra - Espacio
+10,95 - 11,70 (GHz). 14,00 - 14,50 (GHz.)
+11,70 - 12,20 (GHz).
+- PIRE máxima : 37,0 dBW.
+- Tipo de emisión : 180KG7WET.
+- Tipo de modulación : QPSK.
+- Sistema radiante : Antena parabólica de 40 dBi de
+ganancia máxima, polarización
+vertical.
+Ubicacion de las radioestaciones:
+Coord. Geográficas
+Estación Ubicación Latitud Longitud
+Collihuinco Collihuinco 40°59'15" 73°41'00"
+Pampa Bonita Pampa Bonita 40°57'00" 73°35'45"
+Sajonia Sajonia 40°51'00" 73°32'25"
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, correspondiente a su propuesta relativa al Proyecto Corte Alto, Código 992773, en lo concerniente a los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+El monto del subsidio asignado a la concesionaria es de noventa millones seiscientos cuarenta y dos mil setecientos treinta y un pesos ($90.642.731). Impútese este gasto al ítem Nº 19-02-01-12133-85-039, Fondo de Desarrollo de las Telecomunicaciones del presupuesto vigente.
+Las Bases Generales y las Bases Específicas del Proyecto, correspondientes al primer llamado a concurso público para la asignación de proyectos y sus respectivos subsidios del Programa 1999 del Fondo de Desarrollo de las Telecomunicaciones, forman parte integrante del presente decreto, para todos los efectos administrativos y legales.
+4. La zona de servicio comprende las localidades señaladas en el punto 2.1 precedente y el ámbito de cobertura de los medios de transmisión que se instalen.
+5. La tarifa máxima a público que podrá aplicar la concesionaria, para las llamadas locales efectuadas a través de los teléfonos públicos (o centro de llamados), durante los primeros 10 años de suministro del servicio telefónico, expresada en moneda de curso legal al 1º de enero de 1996, con IVA incluido, se calculará según la siguiente fórmula:
+Tarifa máxima = 52,39 x (1 + IVA) x T x fcorr ($/minuto)
+donde:
+IVA = Impuesto al Valor Agregado.
+T = Período de cobro mínimo de la llamada local,
+establecido por la concesionaria, expresado en
+minutos enteros.
+fcorr = Factor de corrección de acuerdo al valor de T,
+según la siguiente tabla:
+T 1 2 3 4 5
+fcorr 1,000 0,792 0,647 0,510 0,425
+El período de cobro mínimo ''T'' no podrá ser superior a cinco minutos ni inferior a un minuto. La concesionaria deberá informar a los usuarios en un lugar visible la tarifa aplicada, explicitando que ésta da derecho a efectuar una llamada local a cualquier destino dentro de la respectiva zona primaria, cuya duración podrá ser igual o inferior a dicho período ''T''.
+La tarifa máxima al público, por llamada local, se reajustará por el índice IR; determinado según la siguiente fórmula:
+IPMt 0,30 IPCt 0,36 US$At 0,34 1-tt -0,22
+IRt+1 = X X x
+IPM0 IPC0 US$A0 1-t0
+donde:
+IPM = Indice de Precios al por Mayor publicado por
+el INE, siendo IPMt el valor del mes anterior al de
+aplicación de la tarifa e IPM0 el valor del mes de
+noviembre de 1995.
+IPC = Indice de Precios al Consumidor publicado por
+el INE, siendo IPCt el valor del mes anterior al de
+aplicación de la tarifa e IPC0 el valor del mes de
+noviembre de 1995.
+US$A = Indice dólar ajustado US$A=US$ x (1 + tasa
+arancelaria), siendo US$t el promedio del dólar
+observado del mes anterior al de aplicación de la
+tarifa; US$0 el promedio del dólar observado de
+noviembre de 1995; (1 + tasa arancelaria)t, la tasa
+arancelaria vigente al término del mes anterior al de
+aplicación de la tarifa; y (1 + tasa arancelaria)0 igual
+a 1,11.
+t = Tasa de impuesto a las utilidades, siendo t0
+igual al 15% y tt la tasa de impuesto a las utilidades
+vigentes al término del mes anterior al de aplicación de
+la tarifa.
+6. La concesionaria durante un período de 10 años, contados desde la fecha de publicación del presente decreto en el Diario Oficial, no podrá disminuir las prestaciones de servicio especificadas en las bases del concurso y singularizadas en el punto 2.1 del presente decreto.
+7. El plazo para iniciar la construcción de las obras será de 1 mes y para su término de 14 meses. Asimismo, el plazo para iniciar el servicio será de 15 meses. Todos estos plazos serán contados desde la fecha de publicación en el Diario Oficial del presente decreto.
+8. El período de vigencia de la presente concesión será de 30 años, contados desde la publicación del presente decreto en el Diario Oficial.
+9. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
