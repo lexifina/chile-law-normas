@@ -1,1 +1,0 @@
-Anótese, infórmese, publíquese un extracto en el Diario Oficial de la República de Chile, transcríbase a los Servicios Municipales y téngase presente en lugares destacados del Municipio, para el conocimiento público.- Manuel Castillo Ibaceta, Coronel (E) y Alcalde de Arica.- Luis Cabanne Vidal, Secretario Abogado Municipal.
