@@ -1,0 +1,5 @@
+IMPONE OBLIGACION DE PAGO DE COTIZACIONES PREVISIONALES
+ATRASADAS COMO REQUISITO PREVIO AL TERMINO DE LA
+RELACION LABORAL POR PARTE DEL EMPLEADOR
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
