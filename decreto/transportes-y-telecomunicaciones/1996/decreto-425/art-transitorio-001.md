@@ -1,0 +1,1 @@
+Artículo 1º. Lo dispuesto en el primer inciso del Artículo 30º, en lo relativo a las comunicaciones recibidas con cargo al suscriptor, entrará en vigencia una vez que SUBTEL haya fijado, mediante resolución, los mecanismos técnicamente factibles para su implementación.
