@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, notifíquese a la interesada y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Narciso Irureta Aburto, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud.- Subsecretario de Telecomunicaciones.
