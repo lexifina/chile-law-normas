@@ -1,0 +1,1 @@
+Por resolución Nº 2.123, de 14 de octubre de 1999, de esta Subsecretaría, modifícase el numeral 2º de la resolución Nº 25 de 1998, de esta Subsecretaría, que autorizó a PESQUERA QURBOSA S.A., para ampliar actividades pesqueras extractivas con la nave ''Talismán'', en orden a suprimir, donde corresponda, la frase ''y sólo como fauna acompañante del Jurel''.
