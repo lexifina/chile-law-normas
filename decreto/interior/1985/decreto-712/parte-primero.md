@@ -1,0 +1,1 @@
+Artículo primero, Apruébanse las modificaciones introducidas en los Artículos 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "José Santos Ossa", Unidad Vecinal No. 13, Comuna de Tocopilla, aprobado por Decreto Supremo de Interior 1.682 de 28 de Octubre de 1970, Expediente 1701, II Región.
