@@ -1,0 +1,1 @@
+Por resolución exenta Nº 190, de 28 de junio de 1984, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones IV Región, se autoriza a don Rubén Bernardino Tapia Caimanque, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
