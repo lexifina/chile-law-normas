@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 651, de 27 de junio de 1996, en el sentido de dejar establecido que don Daniel Isaías Vásquez Medina, Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
