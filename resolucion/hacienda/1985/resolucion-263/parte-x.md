@@ -1,0 +1,2 @@
+Sustitúyese el subnumeral 10.8.11 del Capítulo XXV, de la resolución N° 850/79, por el siguiente:
+"Practicada la liquidación, el documento será remitido al Director Regional o Administrador quien procederá a autorizar la correspondiente devolución. El acto por el cual la citada autoridad resuelve la devolución se materializará asignándole fecha y número especial y estampando su firma en el recuadro previsto para este efecto en el formulario de declaración".
