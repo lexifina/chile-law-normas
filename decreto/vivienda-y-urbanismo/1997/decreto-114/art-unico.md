@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar del 2 de septiembre de 1997, la renuncia voluntaria presentada por don José Manuel Cortínez Castillo, Run. 6.068.253-4, al cargo de Subsecretario de Vivienda y Urbanismo.
