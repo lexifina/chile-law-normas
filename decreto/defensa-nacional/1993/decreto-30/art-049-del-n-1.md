@@ -1,0 +1,1 @@
+Artículo 49.- Los ciudadanos llamados a Unidades de provincias y que en la fecha de la presentación se encuentren de tránsito en Santiago, deben presentarse a reconocer cuartel a la Dirección General, la cual los destinará a Unidades, según las necesidades de acuartelamiento de éstas.

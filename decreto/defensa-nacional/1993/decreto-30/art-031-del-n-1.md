@@ -1,0 +1,1 @@
+Artículo 31.- El examen médico lo realizarán exclusivamente Oficiales de Sanidad o Profesionales de las Plantas de las Instituciones Armadas, registrando su resultado en la Ficha de Examen Médico (Anexo N° 4). Se cumplirá en los cuarteles de las Unidades de las Instituciones Armadas, cuando ello sea posible. En caso contrario, en los locales que para el afecto se designen.

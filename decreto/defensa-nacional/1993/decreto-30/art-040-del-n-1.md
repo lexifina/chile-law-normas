@@ -1,0 +1,4 @@
+Artículo 40.- La Subcomisión de "Seguridad" estará a cargo del Oficial de Seguridad de la Unidad o en su defecto, del Oficial que para este efecto se designe, con el personal que se estime necesario. Tendrá las siguientes tareas:
+a. Informar al Jefe de la Comisión acerca de los antecedentes morales o de conducta de los ciudadanos que deban ser acuartelados. Para ello recurrirá a los Servicios de Inteligencia de las Instituciones de las Fuerzas Armadas y de Orden y Seguridad Pública, etc.
+Para asegurar al máximo la veracidad de la información precedente, se efectuará entrevistas, en forma selectiva, a los ciudadanos preseleccionados para acuartelar, a fin de aclarar cualquier dato de carácter dudoso registrado en la Ficha Control de Selección u otro antecedente en poder de la Subcomisión.
+b. Dar cumplimiento a las disposiciones que al respecto emitan las Instituciones de las Fuerzas Armadas.

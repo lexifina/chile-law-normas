@@ -1,0 +1,1 @@
+Artículo 48.- Los ciudadanos residentes en países limítrofes que se trasladen al país con el ánimo de cumplir su Servicio Militar, podrán ser acuartelados por cualquier Unidad de las Fuerzas Armadas donde se presenten, previa información del Oficial de Reclutamiento, en el sentido que su situación militar no se opone a ello, mediante un oficio conforme al modelo de Anexo N° 6.

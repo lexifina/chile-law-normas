@@ -1,0 +1,1 @@
+Artículo 55.- A los ciudadanos autorizados para postergar el Servicio Militar Obligatorio, se les notificará, después de haber acreditado el cumplimiento de dicho trámite, que deberán verificar su situación militar en el Cantón respectivo en el mes de marzo del año siguiente.
