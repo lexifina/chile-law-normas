@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Microempresarial y Artesanal", que podrá usar el nombre de "O.N.G. Cordemar", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 559, con fecha 15 de febrero de 2001, en la Notaría Pública de Talca de don Héctor Manuel Ferrada Escobar.
