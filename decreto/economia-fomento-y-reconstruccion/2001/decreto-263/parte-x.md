@@ -1,18 +1,20 @@
-1. Apruébanse las siguientes fórmulas
-tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la Empresa de Servicios Sanitarios de Antofagasta S.A.:
+1. Apruébanse las siguientes fórmulas tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la Empresa de Servicios Sanitarios de Antofagasta S.A.:
 a) Usuarios Finales
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable
+en período no punta ($/m3): CVAP
 CVAP= CV1 x IN2 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable
+en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua
+potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado
+de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
-b) La descripción de las variables incorporadas
-en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
+b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende los sistemas de:
 Antofagasta, Tocopilla, Mejillones y, Soquimich.
 Variable Definición Valor
@@ -87,8 +89,7 @@ correspondiente a diciembre de 1999 IPMIo =
 159,78
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 VER DIARIO OFICIAL DE 29.06.2001, PAGINA 18
-2. Las tarifas a cobrar a los usuarios
-corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
+2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
 2.1. Cargo fijo mensual por cliente:
 Se cobrará CFCL pesos mensualmente por cliente, independientemente del consumo, incluso si no hubiere.
 2.2. Cargo variable por servicio de agua potable en período no punta:
@@ -172,8 +173,7 @@ mayor a 200 m3/día) 248.605
 Los valores referidos a Riles se indexarán por el índice IN12, indicado en el punto 1 de este decreto.
 2.7. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1 de este decreto, considerando un consumo estimado de acuerdo al determinado por resolución de la entidad normativa, y un cargo fijo cliente por vivienda.
 2.8. La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua, se efectuará aplicando el cargo fijo cliente y demás fórmulas tarifarias aplicables a los servicios de recolección y disposición de aguas servidas que correspondan, establecida en los puntos 1 y 2.4 de este decreto, las que se aplicarán a los volúmenes de descargas que se determinen por cualquiera de las formas que considera el artículo 54º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
-2.9. La facturación a edificios y conjuntos
-residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1 y 2.4 de este decreto, en la forma que considera el artículo 55º del decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
+2.9. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1 y 2.4 de este decreto, en la forma que considera el artículo 55º del decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
 2.10. Los grifos contra incendio pagarán:
 $724 x IN10 pesos por grifo.
 El índice IN10 corresponde a lo definido en el punto 1 de este decreto.
@@ -210,8 +210,7 @@ Matriz sin rotura ni
 reposición de pavimento 14.719 14.719
 Matriz con rotura y
 reposición de pavimento 18.523 18.523
-3. Los montos máximos a cobrar por concepto
-de aportes de financiamiento reembolsables por capacidad serán los siguientes:
+3. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsables por capacidad serán los siguientes:
 3.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3): AFRP.
 AFRP = CCP x IN13
 3.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3): AFRD.
@@ -241,7 +240,7 @@ CCP Costo de capacidad del sistema
 de producción de agua potable
 sin fluoruración 9196
 CCD Costo de capacidad del sistema
-de distribución de agua potable. 1354
+de distribución de agua potable. 1226
 CCR Costo de capacidad del sistema
 de recolección de aguas servidas. 2830
 CCT Costo de capacidad del sistema
