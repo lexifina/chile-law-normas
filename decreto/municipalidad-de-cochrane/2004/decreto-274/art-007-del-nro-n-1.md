@@ -1,0 +1,3 @@
+Artículo 7º: En el evento de producirse una variación en la información incorporada al registro, la institución afectada tendrá un plazo de 10 días hábiles para informarlo a la municipalidad. Las instituciones estarán obligados a renovar los antecedentes que como tal deben poseer para su correcto y oportuno funcionamiento.
+De igual forma el municipio a través de la Dirección de Administración y Finanzas, quedará facultada para realizar la evaluación y control de la adquisición o inversión que la institución haya solicitado.
+La Dirección de Administración y Finanzas, por su parte, tendrá un plazo de 5 días hábiles para actualizar la información en el registro y otorgar a la institución respectiva el comprobante de haberse efectuado la actualización.
