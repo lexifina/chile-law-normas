@@ -1,0 +1,1 @@
+Por Decreto No. 140, de 1987, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-75, de Paihuano, aprobado por Decreto No. 10.107, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
