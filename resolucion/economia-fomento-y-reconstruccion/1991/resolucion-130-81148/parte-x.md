@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa Abierta de Vivienda Pampa y Mar, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, en los términos de que da testimonio el documento privado protocolizado con fecha 23 de Julio de 1991, ante el Notario Público de Iquique don Héctor Araya Blazina, bajo el número 22.
