@@ -1,0 +1,3 @@
+AUTORIZA IMPRESION DE ESTAMPILLAS ORDINARIAS PARA LA VENTA DE FRANQUEO POSTAL CON DESCUENTO, SEGUN D.S. N° 20 de 1979
+Núm. 778 exenta.- Santiago, 28 de Mayo de 1979.- Vistos: la necesidad de imprimir estampillas postales ordinarias, destinadas a dar cumplimiento a lo dispuesto en decreto supremo número 20, de 1979, que autoriza descuento en la venta de franqueo postal por cantidades; lo dispuesto por resolución N° 600, del año 1977, de la Contraloría General de la República, y de acuerdo a las atribuciones que me confiere el decreto fuerza ley N° 171, de 1960, ley orgánica de Correos y Telégrafos; decretos supremos N° 943 de 21 de Julio de 1975, y N° 26, del 8 de Enero de 1976, letra g), vengo en dictar la siguiente
+Resolución:
