@@ -1,0 +1,4 @@
+AUTORIZA EMISION ORDINARIA DE SELLO POSTAL QUE INDICA
+(Resolución)
+Núm. 541 exenta.- Santiago, marzo 14 de 1997.- Vistos y considerando: la necesidad de la Empresa de cubrir la demanda de sellos postales de primer porte nacional; teniendo presente lo dispuesto en el DFL. Nº 10 de 1981, de Telecomunicaciones, el Decreto de Interior Nº 1.082, de 1971, la Resolución Nº 520, de 1996, de la Contraloría General de la República y en uso de las atribuciones que me confieren las Resoluciones Nº 233, de 1994 y Nº 1.861, de 1995, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
