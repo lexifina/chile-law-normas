@@ -1,0 +1,1 @@
+Artículo cuarto.- El descuento de patente que se establece en el inciso segundo del nuevo artículo 43 bis, incorporado a la Ley General de Pesca mediante el número 4 del artículo 2º de esta ley, entrará en vigor el 1º de enero del 2004.
