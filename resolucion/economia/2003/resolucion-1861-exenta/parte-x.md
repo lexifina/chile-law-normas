@@ -1,0 +1,6 @@
+1º.- Modifícase el numeral 1º letra b) de la
+resolución Nº 1.043 de 2003, de esta Subsecretaría de
+Pesca, que estableció la distribución de la fracción
+artesanal de la pesquería artesanal Merluza común (Merluccius gayi) de la IV Región, conforme las áreas establecidas en el Régimen Artesanal de Extracción, en el sentido de disminuir en 500 toneladas, la cuota de captura asignada a la flota artesanal en el Area Centro de la IV Región, para el periodo enero-julio.
+2º.- Asimismo, modifícase el numeral 1º letra c) de la resolución Nº 360 de 2003, modificada mediante resoluciones Nº 735, Nº 817 y Nº 928, todas de 2003, de esta Subsecretaría de Pesca, que estableció la distribución de la fracción artesanal de la pesquería artesanal Merluza común (Merluccius gayi) de la V, VI, VII, VIII regiones, en el sentido de aumentar en 500 toneladas, la cuota de captura asignada al Area Sur de la VII Región, para el periodo agosto-diciembre, fraccionadas en 100 toneladas mensuales.
+3º.- Los excesos en que se hubiere incurrido en las capturas efectuadas a la fecha de la presente resolución, en el área individualizada en el numeral 2º, se regirán por lo dispuesto en el numeral 2º de la resolución Nº 360 de 2003, modificada mediante resolución Nº 928 de 2003, ambas de esta Subsecretaría de Pesca.
