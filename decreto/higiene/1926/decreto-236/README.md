@@ -1,6 +1,6 @@
 # Decreto 236 de 1926, Ministerio de Higiene: REGLAMENTO GENERAL DE ALCANTARILLADOS PARTICULARES FOSAS SEPTICAS, CAMARAS FILTRANTES, CAMARAS DE CONTACTO, CAMARAS ABSORBENTES Y LETRINAS DOMICILIARIAS.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=171085&idVersion=1988-04-08>
-- Date: 1988-04-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de abril de 1988 (1988-04-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=171085&idVersion=1995-05-04>
+- Date: 1995-05-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de mayo de 1995 (1995-05-04))
 - Text layer: html
 - Units: 78
