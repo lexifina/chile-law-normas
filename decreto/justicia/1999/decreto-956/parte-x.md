@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Campo Arica'', con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de agosto de 1998, y 10 de agosto de 1999, otorgadas ante los Notarios Públicos de Arica, don Armando Sánchez Risi, y de Valparaíso, doña María Ester Astorga Lagos, respectivamente.
