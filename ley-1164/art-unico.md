@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese por el término de diez años a contar desde la promulgacion de la presente lei, liberacion de derechos de Aduana para el algodon en rama o en bruto i para las maquinarias que se destinen a la fabricacion de telas de algodon.
