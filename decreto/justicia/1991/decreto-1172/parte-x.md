@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Corporación Municipal de Desarrollo Social de Antofagasta", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 1.236, con fecha 27 de agosto de 1990 y la escritura pública otorgada el 19 de agosto de 1991, ambos ante el Notario Público de Antofagasta, don Renato Astrosa Sotomayor.
