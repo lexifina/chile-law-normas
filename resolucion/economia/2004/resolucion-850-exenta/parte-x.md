@@ -1,0 +1,2 @@
+Por resolución exenta Nº850, de 23 de marzo de 2004 de esta Subsecretaría, autorízase a PESQUERA BIO BIO S.A., para ampliar actividades pesqueras extractivas con la nave "Galletue", pudiendo capturar los siguientes recursos hidrobiológicos: a) En el área marítima correspondiente a la III a X Regiones, con cerco: Jibia.
+b) En el área marítima correspondiente a la III Región, con arrastre de media agua: Jibia. c) En el área marítima de la IV a X Regiones, por fuera de las 60 millas náuticas, con arrastre de media agua: Jibia.
