@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de veintiun mil pesos en la cancelacion de las cuentas que se adeudan por la adquisicion de herramientas i útiles para el cuerpo de Injenieros Militares del Ejército, adquiridos en 1898.
