@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Centro de Formación Técnica DUOC", que podrá usar como nombre de fantasía "Centro de Formación Técnica DUOC", también la sigla "C.F.T. DUOC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 6 de marzo y 27 de noviembre de 1992, otorgadas ante el Notario Público de Santiago don Patricio Raby Benavente.
