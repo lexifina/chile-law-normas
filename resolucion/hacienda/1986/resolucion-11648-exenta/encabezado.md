@@ -1,5 +1,4 @@
 AUTORIZA EXCEPCIONARSE DE LA RETENCION DEL IMPUESTO AL VALOR AGREGADO A COMERCIAL OTERO S.A.
-(Resolución)
 Santiago, 05 de Junio de 1986.- Hoy se ha resuelto lo que sigue:
 Núm. 11.648 Ex.- Vistos: El escrito de 14 de Mayo de 1986, presentado por Don Víctor Otero Varela, en representación de Comercial Otero S.A., RUT. N° 95.616.000-6, con domicilio en esta ciudad, calle la Bolsa N° 81, Piso. 12, mediante el cual solicita excepcionarse de las normas contenidas en la resolución N° Ex. 328, de 1977, del Servicio de Impuestos Internos, sobre retención de Impuesto al Valor Agregado que afecta a los comisionistas cuando sus servicios son pagados desde el extranjero a través de instituciones bancarias.
 Con lo relacionado, y
