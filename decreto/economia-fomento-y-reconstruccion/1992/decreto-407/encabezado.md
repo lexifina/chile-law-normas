@@ -1,0 +1,3 @@
+OTORGA A SOCIEDAD COOPERATIVA DE CONSUMO DE ENERGIA ELECTRICA PARRAL LTDA. CONCESION DEFINITIVA DE SERVICIO PUBLICO DE DISTRIBUCION EN LAS COMUNAS QUE INDICA DE LAS REGIONES VII Y VIII
+Núm. 407.- Santiago, 14 de Agosto de 1992.- Visto: Estos antecedentes y lo dispuesto en los artículos 11° y 28° del DFL No. 1, de 1982, del Ministerio de Minería, y en la ley No. 18.410.
+Decreto:
