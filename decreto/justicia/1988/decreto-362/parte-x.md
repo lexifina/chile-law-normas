@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Circulo de Suboficiales en Retiro de las Fuerzas Armadas y Carabineros de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos, y personalidad jurídica concedida por Decreto Supremo No.
+4.106 de fecha 08 de octubre de 1954, en los términos de que dan testimonio las escrituras públicas de fechas 02 de junio de 1987, 01 de febrero y 10 de marzo de 1988, otorgadas ante el Notario Público de Valdivia; doña Carmen Podlech Michaud.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, en lo sucesivo la corporación se denominará "Círculo de Suboficiales en Retiro y Montepiadas de las Fuerzas Armadas Valdivia",
