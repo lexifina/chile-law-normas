@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Comisión Chilena Proderechos Juveniles" que también podrá usar el nombre de "Comisión Chilena Pro-Derechos Juveniles-Codeju", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de noviembre de 1999, y 7 de noviembre de 2000, otorgadas ante el Notario Público de Santiago, don Alberto Mozó Aguilar.
