@@ -1,0 +1,1 @@
+Tómese razon, rejístrese, comuníquese, publíquese e insértese en el Boletin de las Leyes y Decretos del Gobierno.- Luis Barros Borgoño.- P. L. Ferrer.
