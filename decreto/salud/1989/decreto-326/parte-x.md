@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. Paulina del Pilar Gómez Bradford, RUN. 7.183.419-0, en el cargo de Director del Servicio de Salud Metropolitano Central, grado 4° EUS., 80% de asignación profesional y 40% de asignación de responsabilidad superior, en calidad de interina, a contar del 01 de Agosto de 1989.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio la profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Déjase establecido que con la presente designación la Dra. Gómez Bradford, conserva el cargo de Jefe de Departamento Programa de las Personas, grado 7° EUS, que sirve en calidad de titular en el citado Servicio de Salud.
+4.- Cárguese el gasto correspondiente a los Items 21-01-001, 21-02-002, 21-02-007-03 del Presupuesto del Servicio de Salud Metropolitano Central.
