@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Corea sobre la Supresión de los Requisitos de Visa para Titulares de Pasaportes Diplomáticos, Oficiales y Especiales, suscrito el 28 de agosto de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
