@@ -1,0 +1,1 @@
+Artículo único.- Modifícase, a contar de la fecha de publicación del presente decreto, el artículo 01 del decreto No. 239, de 1986, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir el guarismo "0,2" reemplazado a "0,18" hasta el 31 de Diciembre de 1987 por decreto No. 58, de 1987 - por el factor "0,17".
