@@ -1,0 +1,3 @@
+1º.- Nómbrase a contar del 21 de enero de 2002, a don Patricio Andrés Gálvez Bertin, (RUT Nº10.041.311-6), profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planficación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Aysén del General Carlos Ibáñez del Campo (Coyhaique).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la partida 21-01-01, subtítulo 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación y Cooperación. (Serplac XI Región).
