@@ -1,1 +1,0 @@
-Artículo 63.o- Para ser aprobado en un examen oral o escrito el candidato deberá obtener nota 5 como mínimo en cada uno de éstos. En aquellas materias que consultan examen "Escrito y Oral", la media de ambos será la nota resultado del examen.

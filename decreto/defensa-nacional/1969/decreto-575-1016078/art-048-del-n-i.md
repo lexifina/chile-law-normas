@@ -1,1 +1,0 @@
-Artículo 48- Los Cuadernos de cálculos exigidos en los requisitos de ascenso de los oficiales de cubierta y las materias que en cada caso lo compondrán, serán confeccionados conforme al Título XIII del presente Reglamento.
