@@ -1,6 +1,6 @@
 # Decreto Ley 2.546: FIJA ESCALA DE SUELDOS BASES PARA EL PERSONAL DEL MINISTERIO DE DEFENSA NACIONAL; MODIFICA LOS D.F.L.(G) N°1 Y D.F.L. (I) N° 2, AMBOS DE 1968, Y OTRAS DISPOSICIONES LEGALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6939&idVersion=1979-03-01>
-- Date: 1979-03-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de marzo de 1979 (1979-03-01))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6939&idVersion=1989-12-03>
+- Date: 1989-12-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de diciembre de 1989 (1989-12-03))
 - Text layer: html
 - Units: 11
