@@ -1,0 +1,1 @@
+Artículo 1° transitorio: Los organismos que actualmente otorgan el título de técnico reconocido por el Ministerio de Educación Pública, mediante cursos para egresados de Enseñanza Media, tendrán plazo hasta el 31 de Diciembre de 1981, para adecuarse a las normas del presente decreto con fuerza de ley. Vencido este plazo, se entenderá derogado su reconocimiento.
