@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde el 25 de abril del presente año, la renuncia voluntaria presentada por don Víctor Vial del Río, a su nombramiento como Director de la Sociedad Constructora de Establecimientos Educacionales S.A., cargo otorgado por Decreto No. 231/84.
+2.- Desígnase, por un período de tres años, a contar desde esta fecha, a don Jorge Alliende Barbera, Constructor Civil, como Director de la Sociedad Constructora de Establecimientos Educacionales S.A.
