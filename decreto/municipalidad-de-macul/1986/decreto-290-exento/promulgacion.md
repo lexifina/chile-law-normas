@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en el diario La Nación. Transcríbase a la Intendencia Región Metropolitana, al 2do. Juzgado de Policía Local de Ñuñoa y a los Departamentos Municipales respectivos. Cúmplase y hecho, archívese. José Manuel Matte Rodríguez, Alcalde Suplente. Patricio Cordero Barrera, Secretario Municipal.
+Lo que comunico a Ud. para su conocimiento y demás fines pertinentes.- Patricio Cordero Barrera, Secretario Municipal.
