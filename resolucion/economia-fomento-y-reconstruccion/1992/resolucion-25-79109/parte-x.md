@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo para la Educación el Arte y la Cultura Limitada o "Trovarte Ltda.", a contar de la fecha de publicación en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros del Notario Público Titular de la Séptima Notaría de Santiago, Arturo Carvajal Escobar, bajo el No. 71 con fecha 22 de Enero de 1992.
