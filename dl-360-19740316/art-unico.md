@@ -1,0 +1,1 @@
+Artículo único.- Declárase que todo el territorio, de la República se encuentra en Estado de Sitio desde la dictación del D.L. Nº 3, de 11 de Septiembre de 1973, y que dicho estado continuará vigente por el término de seis meses a contar del 11 de Marzo de 1974.
