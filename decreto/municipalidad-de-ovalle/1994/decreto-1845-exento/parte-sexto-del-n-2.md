@@ -1,0 +1,1 @@
+Sexto: Los lugares afectos al Sistema deben encontrarse debidamente señalizados y demarcados, para lo cual el encargado de la administración del Sistema, deberá procurar la mantención y/o reposición oportuna de la señalización que resultare dañada o deteriorada por accidente o acción del tiempo, como así mismo, mantener la demarcación adecuadamente visible.

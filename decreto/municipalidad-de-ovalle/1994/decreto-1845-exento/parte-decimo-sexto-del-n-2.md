@@ -1,0 +1,1 @@
+Décimo Sexto: Las infracciones a la presente Ordenanza se considerarán como leves, para todos los efectos, correspondiendo a los infractores cancelar la multa respectiva, de acuerdo a lo que determine el Juez de Policía Local.

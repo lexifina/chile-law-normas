@@ -1,0 +1,1 @@
+Décimo Cuarto: Si el vehículo en infracción, al momento de la notificación, no es retirado en el acto por el propietario o conductor, podrá ser retirado y trasladado a un recinto Municipal o Privado habilitado al efecto, mediante el uso de una grúa, donde quedará en custodia.
