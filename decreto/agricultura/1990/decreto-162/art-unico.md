@@ -1,0 +1,2 @@
+Artículo único: Agrégase al inciso 3° del artículo 68 del decreto supremo No. 188, de 1978, del Ministerio de Agricultura, que aprueba el Reglamento General del decreto ley No. 1.764, de 1977, para Semillas de Cultivo, a continuación del punto aparte, que se transforma en punto seguido, lo siguiente:
+"Tampoco podrán inscribirse las variedades que contengan elementos tóxicos o dañinos para la salud y que estén destinadas fundamentalmente al consumo humano o animal, ya sea directamente o procesadas".
