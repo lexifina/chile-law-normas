@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional de la Xª Región, publíquese en el Diario Oficial de la República de Chile y transcríbase a todos los Departamentos del Municipio.- Berta Reyes Manzano, Alcaldesa Comuna Maullín.- Erich A. González González, Secretario Municipal.-
