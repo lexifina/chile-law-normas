@@ -1,0 +1,1 @@
+Pónese término a 1as designaciones de doña Ximena Gutiérrez Rosa y de don Jorge Lasserre Lafontaine como Consultores de la Tercera Comisión Legislativa, efectuadas mediante Resolución N° 6 Ex., de esta entidad con fecha 01 de Abril de 1981.
