@@ -1,0 +1,1 @@
+Artículo Primero: A contar del 02 de Enero de 1989, modifíquese y actualícese la Ordenanza Local sobre Derechos Municipales, por Concesiones, Permisos y Servicios, aprobada por Decreto Alcaldicio No. 69 del 31.12.87 y modificada por Decreto Alcaldicio No. 78 del 07.07.88, en los términos que a continuación se señala:
