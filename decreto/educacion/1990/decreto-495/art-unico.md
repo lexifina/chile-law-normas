@@ -1,0 +1,1 @@
+Artículo único: Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por los señores Mario Casarino Viterbo y Gustavo Lorca Rojas, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso.
