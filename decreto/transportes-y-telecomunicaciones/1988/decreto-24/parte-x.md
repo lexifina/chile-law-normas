@@ -1,0 +1,1 @@
+1.- Extíngase, conforme lo dispone el Artículo 23, letra e), de la Ley No. 18.168, de 1982, la Concesión de Servicio Público de Buscapersona para la Región Metropolitana, otorgada a la Sociedad Comunicaciones Radio Aviso Limitada, mediante Decreto Supremo No. 97, de fecha 07 de Mayo de 1986, cuyo plazo para iniciar los servicios correspondientes venció el 10 de Junio de 1987.
