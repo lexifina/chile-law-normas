@@ -1,0 +1,1 @@
+- Artículo 10º: El Registro de Personas Jurídicas Receptoras de Fondos Públicos deberá estar plenamente vigente al 1 de marzo del año 2004.

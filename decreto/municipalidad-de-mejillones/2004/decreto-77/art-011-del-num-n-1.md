@@ -1,0 +1,1 @@
+- Artículo 11º: La presente Ordenanza regirá desde el día siguiente al de su publicación en el Diario Oficial.
