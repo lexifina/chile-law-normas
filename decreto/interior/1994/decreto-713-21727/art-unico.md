@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el Decreto Exento N° 380 de Interior, de fecha 09 de Junio de 1992, en el sentido que la camioneta chevrolet ahí individualizada, debe circular cumpliendo con la obligación de usar disco distintivo, a que se refiere el artículo 3° del Decreto Ley N° 799, de 1974 y sus posteriores modificaciones.
