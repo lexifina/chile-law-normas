@@ -1,1 +1,0 @@
-Quinto.- La Entidad Auditora podrá incrementar los valores antes señalados en un 9% para la Macrozona Centro y en un 23% para la Macrozona Sur, cuando los servicios de certificación solicitados se realicen entre las 22:00 hrs. y las 08:00 hrs. del día siguiente. Para contabilizar este horario se tomará como referencia la hora de inicio del desembarque.
