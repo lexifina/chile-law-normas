@@ -1,6 +1,6 @@
 # Resolución 138 de 1994, Ministerio de Economía, Fomento y Reconstrucción, publicado el 26 de febrero de 1994
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=33402&idVersion=1994-02-26>
-- Date: 1994-02-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de febrero de 1994 (1994-02-26); publicada en el Diario Oficial el 26 de febrero de 1994, promulgada el 28 de enero de 1994)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=33402&idVersion=2001-06-05>
+- Date: 2001-06-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de junio de 2001 (2001-06-05))
 - Text layer: html
 - Units: 1
