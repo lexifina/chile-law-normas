@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA , CONFECCION Y PUESTA EN CIRCULACION DE SELLO POSTAL Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 1.366 exenta.- Santiago, octubre 14 de 1992. Vistos y considerando: El DFL. No. 10, de 1981, de Telecomunicaciones; el Decreto de Interior 1082, de 1971, la Resolución exenta No. 586, de 1990 de esta Entidad; el Acuerdo de Directorio No. 119/91, adoptado en Sesión No. 21, del 18 de diciembre de 1991, que aprobó la emisión postal "70° Aniversario de Radio Chilena", la Resolución No. 55, de 1992, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, dicto la siguiente:
+Resolución:
