@@ -1,0 +1,2 @@
+Artículo único: Agrégase el siguiente número 6° al Decreto Supremo N° 291, de Interior, de 1974 :
+"6°. Salvo excepciones establecidas por ley, los documentos clasificados como se indica en el N° 1 precedente, ingresarán al Archivo Nacional como se previene en el artículo 14 del D.F.L. N° 5.200, de 1929, del Ministerio de Educación, y los "Reservados" o "Secretos" conservarán su naturaleza, excluyéndose de su conocimiento público durante el plazo de 10 y 20 años, respectivamente, contados desde su emisión".
