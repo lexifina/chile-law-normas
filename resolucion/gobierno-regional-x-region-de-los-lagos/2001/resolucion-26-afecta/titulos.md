@@ -1,0 +1,1 @@
+1.- Apruébese la reformulación del límite urbano de la localidad de Quemchi, comuna de Quemchi, provincia de Chiloé, en conformidad a lo indicado en los planos códigos LU-QUEM-1/2 y LU-QUEM-2/2, denominados "Reformulación Límite Urbano Comunal de Quemchi", confeccionados a escala 1:2.000, por la Dirección de Obras de la I. Municipalidad de Quemchi.
