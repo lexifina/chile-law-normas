@@ -1,0 +1,4 @@
+Cursa con alcance resolución No. 63 de 1990 del Servicio Salud Osorno
+N° 583.- Puerto Montt, 16 de Febrero de 1990; Esta Contraloría Regional de Los Lagos ha tomado razón del documento del rubro, en cuya virtud se aprueba el Reglamento de Concursos para proveer cargos de la Ley No. 15.076, en atención a que se ajusta a derecho, pero cumple no obstante con hacer presente que por tratarse de normas de general aplicación, corresponde efectuar la publicación de dicho texto en el Diario Oficial, de manera que su entrada en vigencia es a par tir de la fecha de su total tramitación y no como se indica en el Artículo 17 del cuerpo normativo en estudio. (Aplica dictámenes N°s. 61.403 de 1961 y 8.067 de 1989).
+Con el alcance que antecede, se ha dado curso a la resolución del epígrafe.
+Saluda Atte. a Ud.- Miguel Urrutia Tobar, Contralor Regional de Los Lagos.
