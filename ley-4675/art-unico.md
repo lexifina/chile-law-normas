@@ -1,0 +1,1 @@
+Artículo único. Auméntase, por gracia, a dos mil cuatrocientos pesos anuales ($ 2,400), la pensión de que disfruta actualmente doña Clarisa Medel Hevia, ex-telegrafista de 4.a clase de la ciudad de Vicuña.
