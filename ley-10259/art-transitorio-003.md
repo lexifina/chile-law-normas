@@ -1,0 +1,1 @@
+Artículo 3.o El personal directivo, docente y administrativo que preste sus servicios en las Escuelas o Cursos que pasan a formar parte de la Universidad Técnica del Estado, continuará sirviendo sus cargos de acuerdo con la clasificación que hará el Consejo, lo que en ningún caso significará para este personal disminución de sus rentas.
