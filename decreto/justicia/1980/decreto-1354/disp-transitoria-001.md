@@ -1,1 +1,12 @@
-Artículo Primero: El Directorio Provisorio y el Primero Definitivo serán designados de entre los socios constituyentes por el Intendente de la Región ......................., mientras se encuentren vigentes las disposiciones del decreto ley N° 349, de 1974 y sus modificaciones.
+Artículo primero: Se procede a elegir el Directorio Provisorio de la Corporación, que estará integrado por las personas que a continuación se señalan, las que durarán en sus cargos hasta la primera Asamblea General Ordinaria de Socios:
+Nombre RUT
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
+_________________________________________________
