@@ -1,0 +1,2 @@
+1.- Créanse dos notarías en el departamento de Valdivia, una de las cuales deberá establecer su oficio en la comuna de San José de la Mariquina y la otra en la comuna de Los Lagos, pudiendo sus titulares ejercer funciones dentro de todo el territorio de dicho departamento.
+2.- Los cargos que se crean en el presente decreto tendrán asignada la Segunda Categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
