@@ -1,0 +1,2 @@
+Nómbrase, a contar desde el 01 de Septiembre de 1990, al señor Norberto San Martín Soto, R.U.T. No. 5.653.928-K, en el cargo de Director Regional grado 5 de la planta de Directivos de esta Repartición, con las funciones de Director Regional de la IV Dirección Regional La Serena. Por razones impostergables de buen servicio, el señor San Martín Soto asumirá sus funciones sin esperar la total tramitación de la presente resolución.
+Item: 08-03-01-21-01-001.
