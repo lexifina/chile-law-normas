@@ -1,0 +1,1 @@
+Artículo único.- Los servicios prestados gratuitamente por doña Nieves Barrientos como ayudante de la escuela núm. 1 de Melipilla durante la guerra con España y transcurridos desde el 5 de Octubre de 1865 hasta el 13 del mismo mes de 1869, le servirán de abono para los efectos de su jubilación.
