@@ -1,0 +1,1 @@
+Artículo 1º.- El presente reglamento entrará en vigencia en el plazo de 180 días contados desde su publicación en el Diario Oficial, fecha en la cual deberá haberse iniciado la vacunación antihepatitis B a que se refiere el artículo 14.
