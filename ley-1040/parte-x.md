@@ -1,0 +1,1 @@
+Concédese un suplemento de 1.025,395 pesos al ítem 31 de la partida 4.a del presupuesto de Marina; 440,895 pesos al ítem 32 de la misma partida i presupuesto; i 860,000 pesos al ítem 7 de la partida 21 del indicado presupuesto.
