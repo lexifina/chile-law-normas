@@ -1,0 +1,2 @@
+FIJA A PARTIR DEL PRIMER SEMESTRE DE 1997, ENTRADA EN VIGENCIA DEL REAVALUO DE BIENES RAICES NO AGRICOLAS Núm. 438 exento.- Curaco de Vélez, 19 de Agosto de 1996.- Vistos: La Ley N° 19.380 de reavalúos de Bienes Raíces no Agrícolas, publicada en el D.O. el día 31.03.95; la Sesión Ordinaria N° 29 de fecha 16.08.96, del Concejo Municipal, en que se acuerda por mayoría adelantar la fecha de vigencia del reavalúo; y, las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades:
+D e c r e t o:
