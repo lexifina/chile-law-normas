@@ -1,0 +1,3 @@
+AUTORIZA A LA SUPERINTENDENCIA DE SEGURIDAD SOCIAL PARA INSTRUIR LOS SUMARIOS QUE SEÑALA Y FIJA PLANTA DE SU PERSONAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
