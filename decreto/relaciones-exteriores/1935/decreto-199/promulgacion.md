@@ -1,0 +1,1 @@
+Dada en la sala de mi despacho, y refrendada por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago a los 21 días del mes de Febrero de mil novecientos treinta y cinco.- ALESSANDRI.- Miguel Cruchaga.
