@@ -1,0 +1,1 @@
+Incorporáse a la versión actualizada de las Notas Explicativas del Sistema Armonizado de Designación y Codificación de Mercancías en español, que incluye la Tercera Enmienda, las actualizaciones Nºs. 1 y 2, de febrero y agosto de 2002, redactadas por el Consejo de Cooperación Aduanera - Organización Mundial de Aduanas, traducidas por las Autoridades Aduaneras de España.
