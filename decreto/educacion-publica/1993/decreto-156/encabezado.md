@@ -1,0 +1,6 @@
+APRUEBA CONVENIO EN VIRTUD DEL CUAL EL MINISTERIO DE EDUCACION ENTREGA A LA CORPORACION DE DESARROLLO SOCIAL DEL SECTOR RURAL, LA ADMINISTRACION DEL LICEO AGRICOLA A N° 28 DE YERBAS BUENAS, DE ACUERDO AL DECRETO LEY N° 3.166 DE 1980
+Núm. 156.- Santiago, 19 de marzo de 1993.-
+Considerando:
+Que, el Supremo Gobierno ha estimado como una política prioritaria el mejoramiento cualitativo de la educación;
+Que, en este contexto para lograr este propósito respecto de la educación técnico-profesional, se ha estimado conveniente aprovechar la cooperación de entidades sin fines de lucro, que estén vinculadas al sector productivo que requieren para su formación los técnicos de nivel medio, vinculando de esta manera el respectivo establecimiento educacional e incorporando a la ellos la tecnología adecuada a las especialidades y a la demanda ocupacional;
+Que, la Corporación de Desarrollo Social del Sector Rural, administra otros 9 establecimientos educacionales técnico-profesionales de la rama agrícola; y, Visto: Lo dispuesto en el Decreto ley N° 3.166, de 1980; Decretos Supremos de Educación N° 5.077, de 1980 y 13, de 1991; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
