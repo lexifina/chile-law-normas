@@ -1,0 +1,2 @@
+1º Modifícase el artículo 2º, en el siguiente sentido: Intercálase a continuación de la expresión "será de" el nuevo guarismo cincuenta y cinco (55).
+2º Reemplázase el artículo 3º por el siguiente, pasando el tercero a ser cuarto. Si producto del aumento de la flota, el terminal produce efectos negativos en las vías adyacentes, tales como: congestión, bloqueo de vías, problemas severos de maniobrabilidad y peligro de accidentes, la empresa deberá presentar un Estudio de Impacto al Sistema de Transporte Urbano que mitigue los impactos.
