@@ -1,0 +1,4 @@
+1º.- Nómbrase, a contar del 1º de Febrero de 1997, a don José Luis Suárez Muñoz, RUT. Nº 7.275.739-4, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Los Lagos (Puerto Montt).
+2º.- Concédese al señor Suárez Muñoz, los beneficios que otorga el artículo 93º, letra d), de la Ley Nº 18.834.
+3º.- La persona individualizada, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, de conformidad con el artículo 14º de la Ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulos 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del Presupuesto del Ministerio de Planificación y Cooperación (Serplac X Región).
