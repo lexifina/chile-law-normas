@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 2000, la renuncia presentada por el señor César Díaz-Muñoz Cormatches, al cargo de Subsecretario de Minería, en el que fue designado por decreto supremo Nº183 de 19 de agosto de 1997.
