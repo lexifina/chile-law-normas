@@ -1,0 +1,1 @@
+Artículo 6º.- El régimen de transferencia de capitales establecido en el artículo 14º de esta ley regirá para los aportes que ingresen al país con posterioridad a la publicación en el Diario Oficial del decreto ley 326, de 1974.
