@@ -1,4 +1,0 @@
-Por Resolución Nº 37, de 16 de enero de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción; rectifícase el numeral 3º de la Resolución Nº 1767, de 1996, de esta Subsecretaría que autorizó a SOCIEDAD PESQUERA COLOSO S.A., para continuar desarrollando actividades pesqueras extractivas con la nave "Tornado", en el sentido de agregar el siguiente inciso 2º:
-"Asimismo la interesada podrá capturar los siguientes recursos hidrobiológicos: a) Litoral comprendido entre la I y la
-II Regiones, por fuera del área de reserva artesanal, con cerco:
-Agujilla, Bacaladillo, Bonito, Caballa, Cabinza, Cachurreta, Cojinoba del norte, Dorado, Machuelo, Palometa y Sierra; b) Litoral de la III y IV Regiones, por fuera del área de reserva artesanal, con cerco: Agujilla, Bacaladillo, Bonito, Caballa, Cabinza, Cachurreta, Cojinoba del norte, Dorado, Jurel, Machuelo, Palometa, Sardina común y Sierra".
