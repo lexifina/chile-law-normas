@@ -1,0 +1,1 @@
+Por decreto MOP Nº761, de 31 de marzo de 1999, se expropió el lote de terreno Nº21-1, superficie 623 m2., rol de avalúo 1509-298, comuna de Los Angeles, para la obra ''Concesión Internacional Ruta 5 Tramo: Chillán - Collipulli'' VIII Región y se acordó el valor de indemnización con su propietario Pedro Celestino Parra Parra, ascendente a la cantidad de $242.752.
