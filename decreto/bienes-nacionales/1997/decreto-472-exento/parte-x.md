@@ -1,0 +1,3 @@
+1º.- Derógase el Decreto (exento) Nº 21, de 3 de febrero de 1997, del Ministerio de Bienes Nacionales.
+2º.- Nómbrase como Secretario Regional Ministerial de Bienes Nacionales Subrogante de la X Región de Los Lagos, para el caso de ausencia o impedimento del señor Secretario Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos a don Claudio Torres Rojas, Jefe de la Oficina Provincial de Bienes Nacionales de Castro, Grado 8º E.U.R., de la Planta Directiva de este Ministerio de Bienes Nacionales, con residencia en Castro.
+3º.- Se deja constancia que, por razones de buen servicio, este nombramiento regirá a contar de la fecha del presente decreto.
