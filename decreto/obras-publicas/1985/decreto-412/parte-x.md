@@ -13,6 +13,9 @@
 - Avenida Acceso a Puente Nº3, antiguo Camino a Ramuntcho, desde el sector Cuatro Esquinas hasta la proyectada Avenida Costanera.
 - Proyectada Avenida Costanera, desde Acceso a Puente Nº3 hasta la Ruta 160 (Puente Nº1, viejo).
 - La calle Pedro del Río Zañartu, desde Avenida Arturo Prat hasta la Ruta 160, a través del nuevo Puente sobre el Bío-Bío: Puente Llacolén (Reposición del Puente Bío-Bío antiguo), en proyecto.
+7.- La vialidad que da conectividad al Puente Viejo con el acceso sur de Chiguayante, a través de: Vía Troncal proyectada entre Puente Viejo, por el norte y Ruta O-60 (Chiguayante - Hualqui) por el sur.
+La vialidad que da conectividad al sector Pedro de Valdivia Alto con el sector norte de Chiguayante, a través de: Vía Local proyectada al poniente de la Vía Troncal proyectada, entre el Enlace Pedro de Valdivia Alto y el Enlace Calle G, que formarán parte de la Vía Troncal proyectada.
+La vialidad que da conectividad al sector Pedro de Valdivia Alto con el sector norte de Chiguayante, a través de: Vía Local proyectada al oriente del Parque Ribereño proyectado, entre el Enlace Pedro de Valdivia Alto y el Enlace Calle G, que formarán parte de la Vía Troncal proyectada.
 2° Decláranse Caminos Públicos en las áreas urbanas de las comunas de Chillán y de Los Angeles, las vías que a continuación se señalan en los tramos que se indican:
 A) CHILLAN
 - El tramo urbano de la Ruta 5. Longitudinal Sur, comprendido entre el límite urbano norte y el límite urbano sur de dicha ciudad, a través de la Av. Libertador General Bernardo O'Higgins.
