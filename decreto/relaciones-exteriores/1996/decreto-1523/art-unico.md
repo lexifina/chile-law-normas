@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Cultural, suscrito entre el Gobierno de la República de Chile y el Gobierno de Malasia el 11 de Noviembre de 1992; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
