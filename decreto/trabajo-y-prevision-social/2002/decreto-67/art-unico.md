@@ -1,0 +1,5 @@
+Artículo único: Introdúcense las siguientes modificaciones al Reglamento para el Servicio de Bienestar del Personal de la Comisión Nacional del Medio Ambiente, aprobado por el D.S. Nº18, de 6 de marzo de 1997, del Ministerio de Trabajo y Previsión Social:
+1. Agrégase el siguiente inciso 2º al artículo 9º:
+"El Servicio de Bienestar podrá contratar y financiar con cargo a sus propios recursos, de acuerdo con sus disponibilidades presupuestarias, seguros de vida para sus afiliados, seguros de salud, para solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros".
+2. Reemplázase el artículo 17º por el siguiente:
+"Artículo 17º.- El funcionario que ingresa al Servicio de Bienestar no tendrá derecho a los beneficios a que se refieren los artículos 10º y 11º sino una vez transcurrido, a lo menos, seis meses contados desde la fecha de su afiliación".
