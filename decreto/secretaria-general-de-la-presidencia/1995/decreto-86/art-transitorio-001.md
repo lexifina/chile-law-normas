@@ -1,0 +1,1 @@
+Artículo transitorio.- Una vez publicado en el Diario Oficial el presente Reglamento, las entidades señaladas en las letras b) y c) del artículo primero y a) del artículo 15, podrán por única vez presentar la solicitud a que se refieren los artículos 3° y 16 del Reglamento hasta el día 15 de septiembre del año en curso.
