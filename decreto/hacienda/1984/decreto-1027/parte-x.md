@@ -1,0 +1,1 @@
+Autorízase a la Sociedad denominada "Compañía de Seguros Consorcio Copseguros de Chile S.A.", para emitir pólizas de seguros de fianza por permanencia en los institutos militares, conforme a lo establecido en el decreto supremo de Defensa N° 226 de 20 de Noviembre de 1979.
