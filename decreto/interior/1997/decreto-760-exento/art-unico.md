@@ -1,0 +1,1 @@
+Artículo único: Introdúcese la siguiente modificación en el Decreto Nº 555, modificado por el Decreto Nº 854, ambos de 1991 del Ministerio del Interior: Déjase sin efecto la autorización para la circulación en días y horas inhábiles, exenta del uso del disco fiscal de la camioneta Chevrolet, Luv 2.3, año 1991, placa única DL-7453-1.
