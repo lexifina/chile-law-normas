@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la Organización Internacional del Trabajo (OIT) relativo al Establecimiento de una Oficina de la OIT en Chile, suscrito el 10 de enero de 2002; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
