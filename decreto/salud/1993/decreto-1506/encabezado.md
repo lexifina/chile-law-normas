@@ -1,0 +1,4 @@
+MODIFICA DECRETOS N°s. 404 Y 405, DE 1983, REGLAMENTO DE ESTUPEFACIENTES Y PRODUCTOS PSICOTROPICOS, RESPECTIVAMENTE
+Santiago, 26 de Julio de 1993.- Hoy se decretó lo que sigue:
+Núm. 1.506.- Vistos: Lo dispuesto en los artículos 2°, 9° letra c) y 106 del Código Sanitario, decreto con fuerza de ley N° 725 de 1968, del Ministerio de Salud; en el decreto supremo N° 570, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial del día 3 de noviembre de 1976, que promulga el Convenio sobre substancias sicotrópicas, suscrito en Viena el 21 de febrero de 1971; en el decreto supremo N° 164 de la misma Secretaría de Estado, publicado en el Diario Oficial de fecha 3 de abril de 1981, que promulga el Acuerdo Sudamericano de Estupefacientes y Psicotrópicos; y teniendo presente las facultades que me confiere el artículo 32 N° 8 de a la Constitución Política del Estado,
+Decreto:
