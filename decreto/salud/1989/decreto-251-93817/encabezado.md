@@ -1,0 +1,5 @@
+FUNCIONAMIENTO DE ACTIVIDADES DE INDUSTRIAS QUE SEÑALA EN LA REGION METROPOLITANA
+Santiago, 24 de Julio de 1989.- Hoy se decretó lo que sigue:
+Núm. 251.- Visto: Lo establecido en los artículos 67 y 89 letra a) del Código Sanitario; en los artículos 4° y 6° del decreto ley No. 2.763, de 1979; en los artículos 1° y 8° del Decreto Supremo No. 144, de 1961, del Ministerio de Salud; en la Resolución No. 1.215, de 1978, sobre "Normas Sanitarias Mínimas Destinadas a Prevenir y Controlar la Contaminación Atmosférica" del Delegado de Gobierno en el ex Servicio Nacional de Salud y en la Resolución No. 369 de 1988, del Ministerio de Salud, que establece Indice de Calidad del Aire para determinar el nivel de contaminación atmosférica de la Región Metropolitana.
+Considerando: Que la contaminación atmosférica en la Región Metropolitana alcanza niveles peligrosos para la salud de los habitantes en algunas épocas del año y que es necesario adoptar oportunamente las medidas técnicas conducentes a controlar la situación señalada, y Teniendo presente: Las facultades que me confiere el artículo 32 No. 8 de la Constitución Política del Estado, dicto el siguiente:
+Decreto:
