@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el presente decreto en relación con los certificados de subsidio a que se refiere el artículo 19 del D.S. Nº 140 (V. y U.), de 1990, se aplicará a las actuaciones aún no realizadas y/o a los efectos aún no producidos, en la medida en que sus disposiciones pudieren resultar más favorables para el beneficiario.
