@@ -1,0 +1,2 @@
+Artículos transitorios {ARTS. 1-4} Artículo 1° Autorízase a la Caja Nacional de Empleados Públicos y Periodistas para destinar la suma de setecientos cincuenta mil pesos ($ 750.000) a la atención de los trabajos extraordinarios que demandará la aplicación de la ley N° 9,629. Para este objeto podrá contratar empleados o gratificar a su actual personal que trabaje en esas labores fuera del horario normal.
+La citada institución podrá hacer este gasto sin esperar la aprobación de la modificación de su presupuesto.
