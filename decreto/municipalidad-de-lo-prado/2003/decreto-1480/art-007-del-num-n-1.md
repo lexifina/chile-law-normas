@@ -1,0 +1,1 @@
+Artículo 7º: En todo caso, la declaración de secreto o reservado que contempla el presente Reglamento no afectará las facultades de fiscalización de los organismos públicos, ni la labor fiscalizadora de la Contraloría Interna.
