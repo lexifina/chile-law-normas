@@ -1,0 +1,2 @@
+Acéptase, la renuncia voluntaria, a contar desde el 21 de enero de 2002 presentada por D. Erwin Darío Mellado Quintana (RUT Nº 11.634.721-0), al cargo de Secretario Regional Ministerial de Economía en la IX Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Mellado Quintana, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
