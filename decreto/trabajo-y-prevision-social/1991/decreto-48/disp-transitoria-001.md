@@ -1,0 +1,1 @@
+Artículo primero.- Mientras no se contemple en la planta del Ministerio de Planificación y Cooperación el cargo de Jefe del Servicio de Bienestar, las referencias que el Reglamento hace a éste se deberán entender efectuadas a quien se asigne dicha función, en conformidad a las normas vigentes.
