@@ -1,0 +1,1 @@
+Se declara que las mujeres deben ser admitidas a rendir exámenes válidos para obtener títulos profesionales, con tal que ellas se sometan para ello a las mismas disposiciones a que están sujetos los hombres.
