@@ -1,0 +1,1 @@
+Por decreto exento Nº 152, de fecha 18 de marzo de 2003 del Ministerio de Educación, se reemplaza a contar del año 2003, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Jorge Alvarez Echeverría, que fueran aprobadas por resolución exenta Nº 1.346 del 17 de junio de 1987.
