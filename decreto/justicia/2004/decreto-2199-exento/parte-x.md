@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegio Padre Manuel D'Alzon", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 279, con fecha 7 de noviembre de 2002 y la escritura pública de 6 de abril de 2004, ambos otorgados ante el Notario Público de Lota, doña Mariana Cristina Abuter Game.
