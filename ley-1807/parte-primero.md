@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Los poderes que deben darse en conformidad a los artículos 81 (66) i 83 (68) de la Lei de Elecciones serán firmados por el presidente i los secretarios cuatro dias despues del escrutinio, a las doce del dias en la sala en que hubiere funcionado la Junta Escrutadora.
