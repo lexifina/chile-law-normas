@@ -1,0 +1,6 @@
+# Ley 14.680: DESAFECTA DE SU CALIDAD DE BIEN NACIONAL DE USO PUBLICO EL TERRENO QUE INDICA Y CUYOS DESLINDES SEÑALA, UBICADO EN PLAYA ANCHA; ATRIBUYE SU DOMINIO A LA UNIVERSIDAD DE CHILE, CON EL FIN DE QUE SEA DESTINADO POR ELLA A LA CONSTRUCCION DEL INSTITUTO PEDAGOGICO, LOS DEPARTAMENTO REPARTICIONES Y LICEOS EXPERIMENTALES DE VALPARAISO, DEPENDIENTE DE LA FACULTAD DE FILOSOFIA Y EDUCACION.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27867&idVersion=1961-10-25>
+- Date: 1961-10-25 (LeyChile (BCN), versión «Única» vigente desde el 25 de octubre de 1961 (1961-10-25); publicada en el Diario Oficial el 25 de octubre de 1961, promulgada el 11 de octubre de 1961)
+- Text layer: html
+- Units: 3
