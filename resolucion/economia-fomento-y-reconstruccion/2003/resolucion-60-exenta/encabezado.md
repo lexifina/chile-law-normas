@@ -1,0 +1,6 @@
+APRUEBA PROGRAMA SANITARIO GENERAL DE VACUNACIONES (PSGV)
+Núm. 60 exenta.- Valparaíso, 24 de enero de 2003.- Visto: Lo informado por el Comité Técnico; lo dispuesto en el DFL Nº 5, de 1983 y sus modificaciones; el DS Nº 430 de 1991, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el DS Nº 319 de 2001, todos del Ministerio de Economía, Fomento y Reconstrucción; el DS Nº 139 de 1995, del Ministerio de Agricultura, que aprueba el Reglamento de Productos Farmacéuticos de Uso Exclusivamente Veterinario; y en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Considerando:
+Que el Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, aprobado por DS Nº 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, encargó al Servicio Nacional de Pesca el establecimiento de programas sanitarios generales y específicos, aplicables a todas las actividades sometidas a ese Reglamento.
+Que a través de los programas sanitarios generales se determinarán las medidas sanitarias adecuadas de operación, según la especie hidrobiológica utilizada o cultivada, con el fin de promover un adecuado estado de salud de la misma, así como evitar la diseminación de las enfermedades,
+R e s u e l v o:
