@@ -1,0 +1,2 @@
+Artículo .... Créanse, en la Planta Directiva, Profesional y Técnica de la Oficina de Presupuestos del Ministerio de Educación Pública, un cargo de Técnico en 4° Categoría y, en la Planta Administrativa de la Dirección de Industria y Comercio, un cargo de Oficial con grado 1°.
+Trasládase, a los cargos creados por el inciso anterior, a los funcionarios de la Dirección de Presupuestos que actualmente se encuentran destinados a dichas reparticiones, según decretos de Hacienda 711, de 9 de mayo de 1967, y 768, de 20 de mayo de 1967, respectivamente.
