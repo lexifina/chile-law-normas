@@ -1,0 +1,2 @@
+1.- Modifíquese persona del delegado en resolución exenta Nº887 y resolución exenta Nº1.347, señor Juan Cabbane González, por el doctor Rodrigo Valdés Annunziata, Médico Legista, RUT Nº6.108.430-4, Jefe Regional del Servicio Médico Legal de Antofagasta.
+2.- Publíquese la presente resolución en la edición del Diario Oficial de la República de Chile más próxima a la conclusión de la tramitación de este acto administrativo.
