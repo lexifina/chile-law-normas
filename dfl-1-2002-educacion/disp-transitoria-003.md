@@ -1,0 +1,1 @@
+Artículo tercero.- El programa de apoyo a la docencia denominado Red Maestros de Maestros será implementado a contar del año 2003, tanto en lo relativo al procedimiento de integración a la Red, como los concursos de contratos de participación activa que darán derecho al pago de la suma adicional prevista en el artículo 17º de la ley Nº 19.715.
