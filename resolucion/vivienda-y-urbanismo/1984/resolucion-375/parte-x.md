@@ -1,0 +1,3 @@
+1°.- Apruébanse las Tablas de Desarrollo para Préstamos Hipotecarios Habitacionales, que se adjuntan, aplicables a los créditos que otorguen los Servicios de Vivienda y Urbanización, en conformidad a lo establecido en el artículo 21 letra c) del DS N° 62 (V. y U.), de 1984, y en conformidad a lo establecido en el artículo 48 del DS N° 92 (V. y U.), de 1984, cuando estos créditos sean pactados a 3, 5 u 8 años plazo, con un interés máximo efectivo del 8% anual, tablas que se entenderán formar parte integrante de la presente resolución.
+2°.- Déjase sin efecto la resolución N° 303, de 09 de Noviembre de 1984, no publicada.
+Por razones de urgencia, la Contraloría General de la República tomará razón de la presente resolución en el plazo de cinco días.
