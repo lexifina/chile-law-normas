@@ -1,0 +1,1 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación oficial de dicha Contraloría General.- AUGUSTO PINOCHET UGARTE.- José T. Merino Castro.- Gustavo Leigh Guzmán.- César Mendoza Durán.- Mario Mac-Kay.- Sergio Figueroa.
