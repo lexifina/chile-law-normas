@@ -1,0 +1,1 @@
+"Artículo 3°.- Los cargos contemplados en la planta del Servicio Técnico del Hospital Militar a que se refiere la letra c) del artículo 5°, serán llenados por el mismo personal que ocupaba estos puestos a la dictación del Decreto con Fuerza de Ley N° 392, de 1953.
