@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, dése copia al Departamento de Tránsito, Subsistencia, Tesorería y archívese.- María Eugenia Hormazábal Carvajal, Alcaldesa.- Jaime González Colville, Secretario Municipal.
