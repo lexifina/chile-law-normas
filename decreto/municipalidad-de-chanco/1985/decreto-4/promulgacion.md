@@ -1,1 +1,0 @@
-Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Servicios Municipales y téngase a mano en los lugares destacados del Municipio para el conocimiento público, comuníquese y archívese.- J. Enrique Ramírez Fuenzalida, Alcalde de Chanco.- Ruby Peñailillo Vega, Secretaria Municipal, subrogante.
