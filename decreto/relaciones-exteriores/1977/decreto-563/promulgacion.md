@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago de Chile, a los veintiún días del mes de septiembre de mil novecientos setenta y siete. - AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Carvajal, Vicealmirante, Ministro de Relaciones Exteriores.
