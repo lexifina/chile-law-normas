@@ -1,0 +1,8 @@
+CREA COMISION ASESORA NACIONAL DE PATRIMONIO CULTURAL ORAL E INTANGIBLE
+Núm. 124 exento.- Santiago, 3 de abril de 2001.- Considerando:
+Que, por mandato constitucional y legal, constituye un deber del Estado estimular el desarrollo cultural, la creación artística y la protección e incremento del patrimonio cultural de la Nación.
+Que, la Unesco ha convocado a los países miembros para presentar candidaturas de sus obras para ser proclamadas como "Obras maestras del patrimonio oral e inmaterial de la Humanidad".
+Que, la Dirección de Bibliotecas, Archivos y Museos ha acogido la invitación realizada por la Unesco para presentar las candidaturas de las obras nacionales, para lo cual es necesario contar con un grupo de expertos que puedan realizar la identificación de las obras y obtener el apoyo y compromiso local y nacional para las presentaciones.
+Que, para estos efectos se consideran como "Obras maestras del patrimonio oral e inmaterial de la Humanidad" el conjunto de creaciones emanadas de la comunidad cultural fundadas en la tradición, expresadas por uno o varios individuos y reconocidos por su comunidad como expresión de su identidad cultural y social. Estas formas comprenden, entre otras, la lengua, la literatura, la música, la danza, los juegos, la mitología, los ritos, las costumbres, el quehacer del artesano; y,
+Visto: Lo dispuesto en la ley Nº 18.956, DFL Nº 5.200 de 1929 y sus modificaciones; decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19 de 2001; resolución Nº 520 de 1996 de la Contraloría General de la República y en el artículo 32 Nº 8 de la Constitución Política de la República de Chile,
+D e c r e t o:
