@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Hogar para Niños de Alto Riesgo'', la cual podrá usar también el nombre de ''Corporación Hogar con Amor'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de diciembre de 1998 y 13 de agosto de 1999, otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín.
