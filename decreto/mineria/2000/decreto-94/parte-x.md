@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Jorge Awad Mehech, como Director de Libre Elección de S.E. el Presidente de la República, en la Corporación Nacional del Cobre de Chile, nombramiento que fue designado por decreto supremo N°73, de 1998, del Ministerio de Minería.
