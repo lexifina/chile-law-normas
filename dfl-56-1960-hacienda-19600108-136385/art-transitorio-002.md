@@ -1,0 +1,1 @@
+Artículo 2.o Deróganse a partir del 1.o de Enero de 1960, todas las disposiciones legales vigentes relacionadas con remuneraciones, gratificaciones o asignaciones que sean contrarias o diferentes al régimen que sobre la misma materia, se establece en el presente decreto con fuerza de ley.
