@@ -1,0 +1,2 @@
+Artículo noveno.- Las solicitudes o denuncias deberán presentarse en la oficina que sirve de sede a la Corporación Nacional de Reparación y Reconciliación, en las Gobernaciones Provinciales o en los Consulados Chilenos en el extranjero.
+El Presidente de la Corporación, los Gobernadores Provinciales y los Cónsules, en su caso, podrán designar personas encargadas de recibir las solicitudes o denuncias. El Secretario Ejecutivo de la Corporación, el Gobernador Provincial o el Cónsul, tendrán la calidad de ministros de fe para certificar la presentación y su fecha.
