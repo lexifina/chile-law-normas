@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Instituto de Estudios Latinoamericanos", que podrá usar el nombre de "O.N.G. I.E.L.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 152, con fecha 16 de noviembre de 2000, ante el Notario Público de Santiago, don Fernando Opazo Larraín.
