@@ -1,0 +1,1 @@
+"Artículo único. Denomínanse "Carlos Acharán Arce" la calle Pedro Moreno del pueblo de San José de la Mariquina; "Gustavo Exss Manns" la Avenida Cementerio, del mismo pueblo, y "Godofredo Meza García" la calle Enrique Schmidt del pueblo mencionado".
