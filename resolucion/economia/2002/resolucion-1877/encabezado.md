@@ -1,0 +1,8 @@
+INFORMA ANTECEDENTES ARTICULO 6° LEY N° 19.713 PARA UNIDAD DE PESQUERIA JUREL, I Y II REGIONES, LETRA R) DEL ARTICULO 2º DE ESE CUERPO LEGAL
+Núm. 1.877.- Valparaíso, 2 de Septiembre de 2002.- Visto: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría mediante Memorándum Nº 565, de fecha 30 de agosto de 2002; lo dispuesto en el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº 19.713; la Ley Nº 19.822.
+Considerando:
+1. Que la Ley Nº 19.822 modificó la Ley Nº 19.713, incorporando la unidad de pesquería de Jurel Trachurus murphyi, en el área marítima correspondiente a la I y II Regiones, a la medida de administración límite máximo de captura por armador, al agregar la letra r) al artículo 2º de dicho cuerpo legal.
+2. Que, en consecuencia, corresponde determinar el límite máximo de captura por armador en dicha unidad de pesquería, conforme al procedimiento establecido en los artículos 4º y siguientes de la Ley Nº 19.713.
+3. Que para estos efectos, corresponde a esta Subsecretaría dictar una Resolución que contenga, para cada nave con autorización vigente en la unidad de pesquería, la información de la captura total anual desembarcada en el período a que se refiere el artículo 4º de la Ley Nº 19.713, la capacidad de bodega, expresada en metros cúbicos, y el área o regiones autorizadas.
+4. Que de acuerdo a lo dispuesto en el artículo 1º transitorio de la Ley Nº 19.822, la publicación de dicha Resolución deberá efectuarse dentro de los diez días siguientes a la publicación de la mencionada ley.
+R e s u e l v o :
