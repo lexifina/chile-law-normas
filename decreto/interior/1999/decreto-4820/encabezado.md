@@ -1,0 +1,7 @@
+CONCEDE PENSION, POR GRACIA, A PERSONAS QUE INDICA
+Santiago, 30 de agosto de 1999.- Hoy se decretó lo que sigue:
+Núm. 4.820.- Visto: Lo dispuesto en el Art. 32 Nº13, de la Constitución Política de la República de Chile, en la Ley Nº 18.056, el informe favorable emitido en reunión de fecha 8 de julio de 1999, de la Comisión Especial, creada por decreto supremo Nº 1.928, de 1981, de Interior, y
+Considerando:
+Que las siguientes personas Eloísa Avila Muñoz, José Arcadio Bahamonde Ulloa, Tania Alejandra Castillo Abarca, Domitila del Carmen Césped Césped, Jovita del Carmen Fernández Araya, Jean Andrés Fuentes Reyes, Florinda Agustina Flores Domínguez, Roberto Ernesto Gajardo Gutiérrez, Ana Delia Jara Jara, Lina del Carmen Lillo Gallardo, Sergio Andrés Lizama Matus, Virginia de las Mercedes Rocco Cáceres, Beatriz del Carmen Rojas Méndez, Luis Salvador Rubio Osorio, Elisa Vera Montes, Jaime Rodrigo Valenzuela Rebolledo, se encuentran en la situación prevista en el Art. 2º, letra c), de la ley Nº 18.056.
+Que las siguientes personas: Olga Rosa Camus Abarzúa, Juan Miguel Castro Bobadilla, Uberlinda González Cárcamo, Mateo Guillermo Kukuljan Guerrero, María Angélica Lanyon Valenzuela, María Alva Oyarzún Ojeda, se encuentran en la situación prevista por el Art. 6º, de la Ley Nº 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere,
+D e c r e t o:
