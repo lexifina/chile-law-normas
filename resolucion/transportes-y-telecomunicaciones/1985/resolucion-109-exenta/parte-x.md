@@ -1,0 +1,1 @@
+Por resolución exenta No. 109, del 25 de Junio de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la IV Región de Coquimbo, se autoriza a don Humberto Galvarino Gallardo Gallardo, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
