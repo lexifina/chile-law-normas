@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Pucobre", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 59, de fecha 15 de enero de 2004, ante el Notario Público de Copiapó, don Luis Contreras Fuentes.
