@@ -1,0 +1,1 @@
+I.- Prorrógase a contar del 1º de Enero y hasta el 30 de Junio de 1985 la vigencia de los D.A. 119, de 1981; 78, de 1983; y 100 de 1984 relativos a la Ordenanza Local Sobre Derechos Municipales por Concesiones, Permisos y Servicios.
