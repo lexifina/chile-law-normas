@@ -1,0 +1,2 @@
+Quinto: El Servicio Agrícola y Ganadero, antes de aprobar el Plan de Trabajo señalado en el artículo tercero, podrá requerir de la Corporación Nacional Forestal los informes técnicos que estime necesarios.
+Del mismo modo, podrá solicitarlos durante la ejecución de dicho plan o a su término, a fin de verificar si él se realiza o realizó conforme a las disposiciones legales y técnicas correspondientes.

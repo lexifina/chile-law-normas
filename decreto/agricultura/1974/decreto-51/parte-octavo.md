@@ -1,0 +1,1 @@
+Octavo: Las contravenciones a las disposiciones de este decreto, serán sancionadas de acuerdo con la Ley de Bosques y de conformidad con el procedimiento establecido en el Título XI, Capítulo IX, párrafo III de la ley Nº 16.640, de Julio de 1967.
