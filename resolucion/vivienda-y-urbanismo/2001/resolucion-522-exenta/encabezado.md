@@ -1,0 +1,4 @@
+DISTRIBUYE RECURSOS ASIGNADOS POR RESOLUCION Nº 1.033 EXENTA, DE 2001
+Puerto Montt, 20 de junio de 2001.- Con esta fecha se ha dictado la siguiente:
+Núm. 522 exenta.- Vistos: El D.S. Nº 1.671 (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural; la resolución exenta Nº 1.033, de 10 de mayo de 2001, del Ministerio de Vivienda y Urbanismo, publicada en el Diario Oficial el 15 de mayo de 2001; lo dispuesto en el D.S. Nº 397 de 1976, Reglamento Orgánico de las Secretarías Regionales del Ministerio de Vivienda y Urbanismo; y la resolución Nº 192 de 21 de abril de 1994 de V. y U., que me designa Jefe de Departamento en la Secretaría Regional Ministerial de Vivienda y Urbanismo para la X Región, dicto la siguiente,
+R e s o l u c i ó n:
