@@ -1,0 +1,1 @@
+Mediante resolución ministerial N° 16, de fecha 3 de febrero del año 2000, se aprobó la reforma parcial al estatuto de la Sociedad Auxiliar de Cooperativas Instituto Chileno de Educación Cooperativa Limitada, en los términos que da testimonio la escritura pública suscrita con fecha 14 de diciembre de 1999, ante la Notario de Santiago, Elba Sanhueza Muñoz.
