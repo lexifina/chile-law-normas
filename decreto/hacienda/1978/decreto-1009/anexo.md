@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+Departamento Jurídico Cursa con alcance decreto 1.009, de 1978, del Ministerio de Hacienda
+N° 69.058.- Santiago, 21 de Diciembre de 1978.
+La Contraloría General ha tomado razón del decreto de la suma, por el que se autoriza a los organismos y entidades que se especifican para sujetar al derecho extranjero los contratos internacionales que suscriban en materias de carácter económico o financiero, para someter el conocimiento de los diferendos que con ocasión de ellos puedan producirse entre las partes a los tribunales de otro país, para señalar domicilio y designar mandatario en el exterior y finalmente, para renunciar a la inmunidad de jurisdicción y de ejecución en atención a que dicho acto administrativo se ajusta a los preceptos del decreto ley 2.349, del año en curso.
+Sin embargo, cumple con hacer presente que, de acuerdo con lo dispuesto por el artículo 7°, inciso segundo, del citado cuerpo legal, las referidas estipulaciones que se autorizan pactar por el presente instrumento no procederán en los actos o contratos que celebren los organismos, instituciones o empresas del Estado del Estado de Chile, cuando la legislación particular por la cual se rijan prohiba en forma expresa la sumisión a la ley o tribunales extranjeros, o disponga que los diferendos que de ellos deriven deban ser sometidos a la ley chilena o a los tribunales nacionales.
+Con el alcance que antecede, este Organismo Contralor ha dado curso al documento del epígrafe.
+Transcríbase al Departamento de Contabilidad.- Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Hacienda Presente.
