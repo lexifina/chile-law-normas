@@ -1,0 +1,7 @@
+DEJA SIN EFECTO DECRETO EXENTO Nº 425 DE 1999 Y MODIFICA DECRETO Nº 548 DE 1998
+Núm. 390 exento.- Santiago, 14 de diciembre de 2000.- Vistos: artículos Nºs. 1º, 2º, 3º y 6º del DL Nº 799 de 1974, modificado por el DFL Nº 12-2.345 de 1979; decreto Nº 564 de 1994 del Interior y sus modificaciones; circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la República; decretos exentos Nºs. 548 de 1998 y 425 de 1999, ambos de Economía; oficio Segpres (D. Ejec.) Nº 225 de 1994 y antecedentes que se acompañan.
+Considerando:
+Que, para la Subsecretaría de Economía, se hace necesario dejar sin efecto el decreto exento Nº 425 de 1999, de Economía, mediante el cual se modificó el lugar de estacionamiento del vehículo asignado al Secretario Regional Ministerial de Economía de la VIII Región, establecido en el decreto exento Nº 548 de 1998, de Economía.
+Que, además se hace necesario derogar del decreto exento Nº 548 de 1998, en la parte correspondiente al vehículo de la Secretaría Regional Ministerial de Economía de la II Región el cual por razones de buen servicio será asignado en comodato a la Secretaría Regional Ministerial de Minería de la Región antes mencionada.
+Que, por otra parte se hace necesario modificar el decreto exento Nº 548 de 1998 de Economía, en lo relacionado al lugar de estacionamiento de los vehículos asignados a los Secretarios Regionales Ministeriales de Economía, de acuerdo al siguiente detalle.
+D e c r e t o:
