@@ -1,0 +1,1 @@
+Artículo 1º. La planta suplementaria del personal que excede a las necesidades de la Secretaría y Administración General del Ministerio de Hacienda, como consecuencia de la fusión a ésta de la Dirección de Pensiones y del Departamento de Comercio Exterior del Ministerio de Economía, constará en decreto separado, aplicándosele las normas legales vigentes en lo que corresponda.
