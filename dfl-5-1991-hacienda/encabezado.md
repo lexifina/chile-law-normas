@@ -1,0 +1,3 @@
+FIJA REQUISITOS GENERALES Y ESPECIFICOS PARA EL INGRESO Y PROMOCION EN LAS PLANTAS Y CARGOS DEL SERVICIO NACIONAL DE ADUANAS Y ESTABLECE DOTACION MAXIMA DE DICHO SERVICIO
+D.F.L. Núm. 5.- Santiago, 10 de Abril de 1991.- Vistos: Lo establecido en los artículos 15° y 17° de la ley N° 19.041, de 1991, dicto el siguiente:
+Decreto con fuerza de ley:
