@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada ''Escuela Nacional de Conductores S.A.'', representada por Claudio Rivera Canihuante, para impartir los cursos conducentes a la obtención de licencia profesional clase A1, A2 y A3, en la sede ubicada en calle Monjitas Nº 454, oficina 409, comuna de Santiago.
