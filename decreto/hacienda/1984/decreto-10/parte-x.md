@@ -1,0 +1,1 @@
+Fíjase en un 15,15% el porcentaje en que deberán reajustarse, a contar del 1º de Enero de 1984, las pensiones de regímenes previsionales, por aplicación de lo dispuesto en los artículos 14 del decreto ley N° 2.448 y 2º del decreto ley N° 2.547, ambos de 1979.
