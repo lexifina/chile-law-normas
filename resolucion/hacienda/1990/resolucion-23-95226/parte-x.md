@@ -1,0 +1,3 @@
+1. Apruébase el aumento de capital de la agencia en Chile del Bank of America National Trust and Savings Association de $ 2.381.648.396 a $ 7.116.986.396, mediante la capitalización de créditos externos de la Casa Matriz del referido banco contra su agencia en Chile, ascendente a la liquidación de la suma de US$ 15.900.000 al tipo de cambio de $ 297,82, efectuada el 09 de enero de 1990. Cualquiera cantidad adicional que resulte de la conversión antes referida, deberá llevarse a Fondo de Reserva Legal.
+2. El aumento de capital deberá enterarse dentro del plazo de un año contado desde el día 13 de diciembre de 1989.
+Cúmplase con lo dispuesto en el artículo 29 de la Ley General de Bancos.-
