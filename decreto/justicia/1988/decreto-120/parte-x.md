@@ -1,0 +1,1 @@
+Rectifícanse los Decretos Supremos individualizados en las letras b) y c) precedentes, en el sentido que dichos nombramientos corresponden a la tercera notaría creada para el Departamento Presidente Aguirre Cerda, la cual tiene su sede en la comuna de La Cisterna.
