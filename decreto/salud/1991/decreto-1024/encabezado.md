@@ -1,0 +1,4 @@
+MODIFICA DECRETO N° 60, DE 1982 Santiago, 15 de Noviembre de 1991.- Hoy se decretó lo que sigue:
+Núm. 1.024.- Visto: Lo informado por la División Programas de Salud del Ministerio de Salud en su memorándum N° 4 B/1100, de 22 de agosto de 1991: lo establecido en los artículos 2°, 9° letra c) y en el Libro Cuarto del Código Sanitario, aprobado por decreto con fuerza de ley N° 725, de 1967, del Ministerio de Salud; en los artículos 4° letra b) y 6° del decreto ley N° 2.763, de 1979,
+Considerando: Que el actual Reglamento Sanitario de los Alimentos contempla un solo tipo de crema de leche en cuanto a su porcentaje de materia grasa de leche y que la industria de productos lácteos requiere elaborar crema de leche de distintos tipos en relación a dicho contenido graso, y
+Teniendo presente: Las facultades que me concede el artículo 32 N° 8 de la Constitución Política del Estado Decreto:
