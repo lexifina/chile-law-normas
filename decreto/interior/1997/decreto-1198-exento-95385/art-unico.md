@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto exento Nº 960, de fecha 23 de octubre de 1997, de Interior, en el sentido de dejar establecido que la fecha "15 de mayo de 1998", fijada a la Corporación Nacional del Cáncer - Conac, para efectuar una Colecta Pública en todo el territorio nacional -autorizada por dicho Decreto-, se sustituye por "el día 8 de mayo de 1998".
