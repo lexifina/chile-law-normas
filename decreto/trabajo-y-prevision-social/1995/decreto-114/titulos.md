@@ -7,3 +7,5 @@ Párrafo Primero Atención Médica y Odontológica
 Párrafo Segundo Otras Prestaciones
 Párrafo Tercero De los Préstamos
 TITULO V Disposiciones Generales
+TITULO IV De los Beneficios
+Párrafo Segundo Otras Prestaciones
