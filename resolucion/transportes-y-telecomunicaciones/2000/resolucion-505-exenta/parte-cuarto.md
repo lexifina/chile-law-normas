@@ -1,0 +1,1 @@
+Cuarto: En el caso que, para efectos de lo anterior, sea necesario disponer de un perímetro de seguridad, éste deberá contar con, a lo menos, un anuncio escrito ubicado en un lugar visible, que prohíba cruzar la infraestructura sólida dispuesta como cierre, así como también con señalización en el mismo sentido.
