@@ -1,0 +1,1 @@
+Artículo único. Para los efectos del pago del impuesto de patentes, fijados por la lei de 22 de Diciembre de 1866, el departamento de Mulchen figurará, en adelante, en el cuarto órden de los establecidos por la lei referida.
