@@ -3,5 +3,5 @@ Desígnase como Receptores Judiciales para que permanentemente practiquen las ac
 - Víctor Benavente Fuentealba
 - Carlos Novoa Muñoz
 - Carlos Turra Gutiérrez
-- Angel Valles Espinoza
+- ELIMINADO
 - Héctor Aedo González
