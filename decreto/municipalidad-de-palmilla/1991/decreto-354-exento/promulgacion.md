@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el Diario Oficial, comuníquese al Sr. Intendente Sexta Región, Sr. Gobernador Provincial de Colchagua, Sr. Jefe Regional de Contraloría Sexta Región y a los departamentos municipales.- Irma C. Greene Quezada, Alcaldesa.- Osvaldo Berríos Balestra, Secretario Municipal.
