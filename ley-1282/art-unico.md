@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, la pensión de montepío que corresponde a la viuda e hijas solteras del señor jeneral de division de la República, don José Antonio Villagran, a la suma de dos mil pesos anuales.
