@@ -1,0 +1,2 @@
+Artículo 2º bis E.- El plazo para acogerse a los beneficios que regulan los artículos precedentes, será de 90 días contados desde la fecha de publicación del presente decreto.
+Todos los gastos que irrogue la suscripción de los instrumentos necesarios para formalizar las operaciones que regula el presente decreto, serán de cargo del respectivo deudor. Asimismo, serán de su cargo los gastos de cobranza extrajudicial y las costas procesales y personales que correspondan a la cobranza judicial, salvo que el tribunal de la causa disponga lo contrario.
