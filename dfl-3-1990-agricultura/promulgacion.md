@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Juan Ignacio Domínguez C., Ministro de Agricultura.- Carlos Francisco Cáceres C., Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.-
+Lo que trancribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Maximiliano Cox Balmaceda, Subsecretario de Agricultura.
