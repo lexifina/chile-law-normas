@@ -1,0 +1,1 @@
+Artículo 13º Los elementos de publicidad y/o propaganda se clasifican en los siguientes tipos: adosados, sobretechos, pintados, sueltos, camineros, monumentales, con proyección, vallas, en antejardín, en propiedad privada, especiales, sobresalientes y marquesinas, en bienes nacionales de uso público, en bienes municipales.

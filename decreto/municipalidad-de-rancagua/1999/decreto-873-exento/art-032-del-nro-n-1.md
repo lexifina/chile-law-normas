@@ -1,0 +1,5 @@
+Artículo 32º Para la aprobación de los permisos y concesiones de los diversos elementos de propaganda y/o publicidad, la Municipalidad exigirá los siguientes antecedentes, según corresponda:
+a) Solicitud en formulario municipal, firmada por el dueño del elemento y por el profesional responsable de la obra.
+b) Plano conteniendo detalles estructurales y las especificaciones de diseño, firmados por el propietario del elemento y por el citado profesional. Este deberá incluir cálculos de resistencia y estabilidad, tratándose de elementos de publicidad y/o propaganda que, por sus características, ubicación o peso, así lo requieran.
+c) Carta de garantía técnica, en formulario municipal, de un profesional autorizado por la Superintendencia de Servicios Eléctricos y Combustible (SEC), responsable de la instalación eléctrica del elemento, en el caso de propaganda y/o publicidad luminosa, iluminada o proyectada.
+d) Autorización suscrita ante Notario por el propietario del bien privado en el cual se emplazará el elemento de publicidad y/o propaganda.
