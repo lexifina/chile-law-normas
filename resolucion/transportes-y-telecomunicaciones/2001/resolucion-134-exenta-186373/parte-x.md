@@ -1,0 +1,2 @@
+1.- Apruébase el procedimiento definitivo para efectuar modificaciones de recorrido a los servicios concesionados en la Licitación de Vías 1998 y 1998-II, contenido en el oficio circular Nº 77/2001 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+2.- Revócase la resolución exenta Nº 268, de fecha 26 de abril de 1999, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
