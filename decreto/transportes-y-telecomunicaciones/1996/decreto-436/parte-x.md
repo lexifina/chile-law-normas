@@ -1,0 +1,11 @@
+1. Modifícase la concesión de Servicio Público Telefónico otorgada a la Compañía de Telecomunicaciones de Chile S.A., Rut Nº 90.635.000-9, con domicilio en calle San Martín Nº 50, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, mediante el Decreto Supremo Nº 202 de 1982, del Ministerio de Transportes y Telecomunicaciones, en el sentido que se indica en los numerandos siguientes.
+2. Apruébase la petición base de la solicitud (SP 96/190) presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+3. Autorízase a la concesionaria para modificar los plazos de inicio y término de la construcción de las obras e inicio del servicio considerados en el Decreto Supremo Nº 321 de 1993, del Ministerio de Transportes y Telecomunicaciones.
+Los nuevos plazos se contarán desde la fecha de publicación en el Diario Oficial del presente decreto y quedarán como se indica a continuación.
+Inicio de obras : 15 meses.
+Término de obras : 22 meses.
+Inicio del Servicio : 24 meses.
+4. La publicación del presente decreto en el Diario Oficial, deberá efectuarse dentro del plazo de 30 días hábiles, contados desde la notificación del decreto a la concesionaria. La no publicación del presente decreto de modificación en el plazo indicado, producirá la extinción de la concesión, por el solo ministerio de la ley de conformidad a lo previsto en el número 4 del artículo 23º de la Ley Nº 18.168 de 1982, Ley General de Telecomunicaciones, en adelante la ley.
+5. La Subsecretaría se reserva el derecho de solicitar cualquier antecedente adicional, tanto previo como posterior a la recepción de obras e instalaciones, de conformidad a lo dispuesto en el inciso segundo del artículo 37º de la ley.
+6. Antes de iniciar el servicio, la concesionaria deberá solicitar a la Subsecretaría, por carta certificada, la verificación de que las obras e instalaciones se encuentran correctamente ejecutadas y corresponden al proyecto técnico aprobado.
+7. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
