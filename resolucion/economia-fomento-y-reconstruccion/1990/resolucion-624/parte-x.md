@@ -1,6 +1,0 @@
-Por resolución No. 624, de 16 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Luis Antonio Gallardo Barrientos, R.U.T. No. 8.033.278-5-, domiciliado en calle Aníbal Pinto, No. 425, Ancud, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Chorito, en Río Pudeto, Sector Pupelde, Comuna de Ancud, Provincia de Chiloé, X Región, en un área de 600 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2077 y la Carta del Instituto Hidrográfico de la Armada No. 703 y del Instituto Geográfico Militar No. 41457345:
-Sector: 1 Latitud: 41° 55' 53,10"S Longitud: 73° 46' 08,70"W (20 x 10 m)
-Sector: 2 Latitud: 41° 55' 57,40"S Longitud: 73° 46'19,60"W (20 x 10 m)
-Sector: 3 Latitud: 41° 56" 02,60"S Longitud: 73° 46' 31,80" W (20 x 10 m)
-Las semillas del recurso Chorito deberán provenir de la instalación de colectores en centros de cultivo autorizados (Putemún y Yaldad).
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezccan.
