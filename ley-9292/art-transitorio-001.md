@@ -1,0 +1,1 @@
+"Artículo 1.o Suprímese en el texto de la Ley de Organización y Atribuciones de las Municipalidades las disposiciones contenidas en el Título II, "Del Registro", y en el Título III, "De la Inscripción", que han sido refundidas en esta ley.
