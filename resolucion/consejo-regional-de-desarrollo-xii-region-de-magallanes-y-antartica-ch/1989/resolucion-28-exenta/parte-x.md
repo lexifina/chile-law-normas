@@ -1,0 +1,1 @@
+1.- Nómbrase a don Vicente Alcides Lagos Rosas, como Alcalde titular, grado No. 7, de la I. Municipalidad de San Gregorio a contar del 24, octubre de 1989.2.- La persona designada, deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
