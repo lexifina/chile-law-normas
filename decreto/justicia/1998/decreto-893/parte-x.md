@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres y Apoderados del Colegio Saint Thomas College'', con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de octubre de 1997 y 17 de julio de 1998, otorgadas ante los Notarios Públicos de Osorno, don Iván Petrovich Altamirano, suplente de don Luis Mario Villalobos Navarro, y don Cristián Sanhueza Pimentel, respectivamente.
