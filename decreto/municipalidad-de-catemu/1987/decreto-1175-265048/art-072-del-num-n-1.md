@@ -1,0 +1,2 @@
+Artículo 72º.- La exhibición de vehículos, deberá hacerse siempre en locales cerrados. Excepcionalmente la dirección de obras podrá autorizar la utilización de partes abiertas, en casos en que se asegure una presentación exterior aceptable a juicio de la Municipalidad.
+Donde haya antejardines, ellos deberán mantenerse como tales, según lo dispuesto en la ordenanza local de construcciones y urbanización. Sólo en casos calificados podrá mantenerse un vehículo en exhibición por cada 10 metros lineales de frente de la propiedad, sin considerar fracciones para el cálculo.

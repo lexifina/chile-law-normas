@@ -1,0 +1,1 @@
+Artículo 29º.- Las personas que desarrollan actividades permitidas en la vía pública y sus dependientes, quedarán obligados a someterse y cumplir las disposiciones de la presente ordenanza, como asimismo, las instrucciones especiales que dicte el departamento de finanzas.

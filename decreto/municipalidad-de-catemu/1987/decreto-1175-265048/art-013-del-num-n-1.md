@@ -1,0 +1,1 @@
+Artículo 13º.- Si un contribuyente desea cambiar la actividad para la cual fue autorizado o cambiar la ubicación de su establecimiento, oficina o consulta dentro de la comuna, deberá solicitar con una anticipación no inferior a los 15 días, permiso al departamento de finanzas, que deberá ser tramitado al igual que una nueva solicitud.
