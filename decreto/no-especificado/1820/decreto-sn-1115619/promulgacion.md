@@ -1,0 +1,1 @@
+Trascríbase al Gobernador Intendente, insértese en la Gazeta Ministerial i tómese razón en las oficinas correspondientes.-Dado en el Palacio Directorial de Santiago de Chile, a veinticuatro de Marzo de mil ochocientos veinte. -Bernardo O'Hiqgins.-Joaquin Echeverría.
