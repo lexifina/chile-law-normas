@@ -1,0 +1,2 @@
+Fíjase la siguiente distribución para 229 viviendas básicas, construidas en las comunas que se señalan:
+Comuna de Carahue Para atender a postulación individual 51 Para atender a postulación colectiva 4 Comuna de Temuco Para atender a postulación individual 78 Para atender a postulación colectiva 20 Comuna de Lumaco Para atender a postulación individual 39 Comuna de Curacautín Para atender a postulación individual 37 Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
