@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de doscientos mil pesos al ítem 3 de la partida 36 del presupuesto de Hacienda para la construccion del malecon en Iquique i trabajos de union de la isla con el continente .
