@@ -208,6 +208,32 @@ ciones aduaneras.
 9.Puerto Punta Permanente Paso de personas y
 Padrones todo tipo de opera-
 ciones aduaneras.
+10. Paso Proyecto Permanente Paso de personas y
+Pascua Lama todo tipo
+29°19'09" S de operaciones
+70°00'50" W aduaneras,
+relacionadas
+con el proyecto minero
+Pascua-Lama, a fin de
+permitir el ingreso,
+salida y circulación,
+en su área de
+operaciones, de
+personas, bienes y
+servicios y las
+demás actividades
+vinculadas con dicho
+proyecto, según las
+necesidades del mismo,
+con sujeción a la
+legislación chilena y
+al Tratado entre la
+República de Chile y
+la República Argentina
+sobre integración y
+Complementación Minera
+e instrumentos
+Complementarios.
 F. SUJETOS A LA JURISDICCION DE LA ADUANA DE COQUIMBO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Coquimbo Permanente Paso de personas y
