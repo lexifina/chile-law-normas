@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados de la Escuela Particular María Auxiliadora de Porvenir", con domicilio en la provincia de Tierra del Fuego, Décimo Segunda, Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 28, con fecha 09 de Noviembre de 1984, ante el Notario Público de Tierra del Fuego, don Daniel Alberto Garretón Rodríguez.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
