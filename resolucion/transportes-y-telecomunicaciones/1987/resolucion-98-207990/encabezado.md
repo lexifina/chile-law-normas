@@ -1,0 +1,4 @@
+APRUEBA GABINETE TECNICO Y AUTORIZA A LA MUNICIPALIDAD DE "SAN NICOLAS" PARA OTORGAR LICENCIAS DE CONDUCIR
+Núm. 98.- Santiago, 23 de Julio de 1987.- Visto: Estos antecedentes; lo dispuesto por el Art. 9º de la Ley de Tránsito, Ley No. 18.290; el No. 2 del Art. 1º de la Ley No. 18.597; el Decreto Supremo No. 97 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, publicado en el Diario Oficial de 12 de septiembre de 1984; y la resolución No. 1.050, de 1980, de la Contraloría General de la República; y
+Teniendo presente: Lo informado por el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región, en el sentido de que la Municipalidad de "San Nicolás" cuenta con Gabinete Técnico provisto de los elementos requeridos para el otorgamiento de licencias,
+Resuelvo:
