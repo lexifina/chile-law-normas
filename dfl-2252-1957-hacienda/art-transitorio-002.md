@@ -1,0 +1,1 @@
+Artículo 2° Para los efectos de este Estatuto se entiende por años de imposiciones los correspondientes a los años de servicios efectivamente prestados a cualquiera de las instituciones enpleadoras y que les hayan sido reconocidos a los imponentes de conformidad a los estatutos de las diversas instituciones fusionadas.
