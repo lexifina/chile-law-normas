@@ -1,0 +1,3 @@
+Articulo 15°- 2.- Las normas sobre adosamiento y rasantes serán las que establece la Ordenanza General de Construcciones y Urbanización.
+A partir de la altura de los 3,00 m las marquesinas y toldos podrán tener uno ancho igual al ancho de la acera disminuido en 1,00 m y su altura no será superior a 1,50 m.
+Sólo en los terrenos no afectados a antejardín obligatorio, a partir de la altura de los 3,00 metros, se permite que existan cuerpos salientes de la línea oficial, los que no podrán exceder de un doceavo del ancho entre las líneas oficiales de la vía que enfrentan, ni sobrepasar el ancho establecido para marquesinas.
