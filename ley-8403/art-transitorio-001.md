@@ -1,5 +1,2 @@
 Artículos transitorios
-Artículo 1.o Mientras se encuentre en vigencia el control de las operaciones de cambios, el Banco Central de Chile y el Consejo Nacional de Comercio Exterior formarán en el mes de Noviembre de cada año, un presupuesto de divisas que comprenderá un cálculo de los cambios de que pueda disponer el país en el año venidero y su distribución para atender la importación, el servicio de capitales y obligaciones y otras necesidades.
-Este presupuesto se someterá a la aprobación del Presidente de la República por intermedio del Ministro de Economía.
-El Consejo Nacional de Comercio Exterior procederá a otorgar las autorizaciones de cambios en conformidad a la distribución que se haya resuelto al confeccionar dicho presupuesto. No obstante, toda autorización de cambios que para realizarse obligue al Banco Central a usar los recursos del "Fondo Monetario Internacional", deberá contar con la expresada aprobación de dicho Banco.
-Las mofidicaciones que se deseen introducir a ese presupuesto, deberán ser acordadas por el Banco Central de Chile y por el Consejo Nacional de Comercio Exterior y aprobadas por el Gobierno en la misma forma indicada en el inciso primero.
+Artículo 1°
