@@ -1,0 +1,1 @@
+"Artículo único.- Establécese un plazo de doce meses,a contar del día primero del mes siguiente al de la publicación de la presente ley, para los efectos de lo dispuesto en los artículos 7º, 19 y 20 de la ley Nº 19.234, yy sus modificaciones.
