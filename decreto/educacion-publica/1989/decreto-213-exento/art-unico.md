@@ -1,0 +1,3 @@
+Artículo único.- Denomínase como se indica los establecimientos educacionales que se señalan: - Escuela Básica F No. 227 (ex - Escuela No. 34) como "María Villalobos Arteaga" ubicada en la comuna de El Olivar, provincia de Cachapoal, VI Región del Libertador General Bernardo O'Higgins.
+- Escuela Básica G No. 428 (ex - Escuela No. 158) como "Liceo Theodor Heuss" ubicado en la Población Pompeya Norte, comuna de Quilpué, provincia de Valparaíso, V Región de Valparaíso.
+- Liceo B No. 12 Científico - Humanista como Juan Bautista Contardi Gastaldi" ubicado en la comuna de Punta Arenas, provincia de Magallanes, XII Región de Magallanes y la Antártica Chilena.
