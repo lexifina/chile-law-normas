@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese al Departamento de Obras, Tesorería Municipal y Juzgado de Policía Local, cúmplase y archívese.- Dr. Luis Mella Gajardo, Alcalde.- Dionisio Manzo Barboza, Arquitecto, Secretario Municipal.
