@@ -1,0 +1,10 @@
+PONE TERMINO ANTICIPADO AL CONVENIO POR EL CUAL EL MINISTERIO DE EDUCACION ENTREGO EN ADMINISTRACION EL LICEO INDUSTRIAL A No. 20 DE VALPARAISO, SEGUN EL DECRETO LEY No.
+3.166, DE 1980
+Núm. 192.- Santiago, 13 de Abril de 1992.- Considerando: Que, por Decreto Supremo de Educación No. 1.583, de 1986, se aprobó Convenio por el cual el Ministerio de Educación entregó en administración a la Corporación "Círculo de Técnicos Navales de Chile" - en virtud de las facultades otorgadas por el Decreto Ley No. 3.166 de 1980 - el Liceo Industrial A No. 20 de Valparaíso.
+Que en diversas comunicaciones que se sucedieron durante el año recién pasado se nos han planteado las dificultades internas que sufría la Corporación y las diferencias que existían entre sus miembros;
+Que todo ello ha quedado de manifiesto puesto que, en carta de 07 de febrero de 1992, el Presidente en ejercicio nos comunica que se ha tomado la decisión de hacer entrega de la administración del citado establecimiento; decisión de la que desiste por carta de 10 de marzo de 1992; y, finalmente, en carta de 26 de marzo de 1992 se nos comunica que por acuerdo de Directorio se cambia el Presidente y representante legal de la Corporación;
+Que, es responsabilidad del Supremo Gobierno ofrecer certeza en las acciones que realiza directamente o por terceros expresamente facultados y la ambigüedad en materias educacionales perjudica al sistema educativo y a los alumnos que es su fin último.
+Que, el resultado de los informes de evaluación en lo que se refiere a equipamiento, presupuesto y aspectos técnico - pedagógicos son deficientes.
+Que en razones de interés general, se ha tomado la decisión de poner término a la administración que del Liceo Industrial A No. 20 de Valparaíso llevaba la Corporación Círculo de Técnicos Navales de Chile;
+Visto: Lo dispuesto en el Decreto Ley No. 3.166, de 1980; Decreto Supremo de Educación No. 5.077 de 1980, modificado por el decreto Supremo de Educación No. 13 de 1991; y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile;
+Decreto:
