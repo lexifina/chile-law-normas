@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Consejo Nacional de Protección a la Ancianidad", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+1.232 de fecha 02 de octubre de 1974, en los términos de que dan testimonio las escrituras públicas de fechas 29 de diciembre de 1989 y 21 de junio de 1990, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
