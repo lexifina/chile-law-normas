@@ -7,4 +7,5 @@ Párrafo III De la capacitación efectuada por las empresas y su financiamiento
 Párrafo IV De la capacitación financiada a través del Fondo Nacional de Capacitación
 TITULO IV De la Nivelación de Estudios Básicos y Medios
 De la Nivelación de Estudios Básicos y Medios Párrafo I
-T I T U L O V Disposiciones Varias
+TITULO V De las infracciones, su fiscalización y las sanciones
+T I T U L O VI Disposiciones Varias
