@@ -1,0 +1,1 @@
+Desaféctase de su calidad de Parque Nacional, los terrenos correspondientes a la colina en que descansan los restos de la poetisa chilena Gabriela Mistral, incluido el pueblo de "Monte Grande" y los sectores adyacentes determinados por la I. Municipalidad de Paihuano, ubicados en la comuna de Paihuano, provincia de Elqui, IV región de Coquimbo.
