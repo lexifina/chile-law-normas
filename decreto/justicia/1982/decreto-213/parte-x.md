@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Unión Nacional de Padres y Amigos de Deficientes Mentales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que da testimonio la escritura pública de fecha 18 de Diciembre de 1981, otorgada ante el notario público de Santiago don Rubén Galecio Gómez.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
