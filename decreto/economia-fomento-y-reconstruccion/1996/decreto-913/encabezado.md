@@ -1,0 +1,6 @@
+OFICIALIZA NOMINACION DE MIEMBROS DEL CONSEJO NACIONAL DE PESCA QUE INDICA
+Núm. 913.- Santiago, 18 de diciembre de 1996.- Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República; el D.F.L. N° 5, de 1983; la Ley N° 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. N° 334, de 1992 y N° 831, de 1996, ambos del Ministerio de Economía, Fomento y Reconstrucción; el Oficio Gab.Pres. (R) N° 1661, de fecha 9 de diciembre de 1996, del Presidente de la República a S.E. el señor Presidente del H. Senado; el Oficio N° 10.580 de fecha 17 de diciembre de 1996 de la Presidencia del Senado a S.E. el Presidente de la República; la Ley N° 10.336.
+Considerando:
+Que el artículo 146 de la Ley General de Pesca y Acuicultura dispone que el Presidente de la República deberá oficializar la nominación definitiva de los miembros titulares y suplentes del Consejo Nacional de Pesca.
+Que mediante D.S. N° 831, de 1996, del Ministerio de Economía, Fomento y Reconstrucción, se oficializó dicha nominación, con excepción de los consejeros señalados en el inciso 2° N° 4 del artículo 146 de la Ley N° 18.892, citada en Visto.
+D e c r e t o:
