@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para invertir hasta la cantidad de veintisiete mil trescientos ochenta i nueve pesos ocho centavos, en proseguir los trabajos de construccion del edificio del Instituto de Hijiene.
