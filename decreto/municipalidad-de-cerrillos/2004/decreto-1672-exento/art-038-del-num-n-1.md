@@ -1,0 +1,1 @@
+Artículo 38°: Los residuos industriales que como consecuencia de su producción, mantengan alta temperatura o vestigios de fuego, deberán ser enfriados o mojados para evitar toda posibilidad de incendio en el vehículo que los transporte.

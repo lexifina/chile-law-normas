@@ -1,0 +1,1 @@
+Artículo 6°: Queda prohibido el transporte de residuos sólidos, líquidos o gaseosos en vehículos no aptos para el transporte de este tipo de residuos, de acuerdo a la normativa legal vigente para el tipo de residuos a transportar.
