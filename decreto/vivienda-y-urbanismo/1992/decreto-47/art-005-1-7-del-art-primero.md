@@ -1,4 +1,4 @@
-Artículo 5.1.7. En los casos en que deban presentarse cálculos de estabilidad, el Director de Obras Municipales deberá exigir que se acompañen pliego de cálculos y planos de estructura, ambos firmados por el proyectista, y verificar que tanto el pliego como los planos contengan las indicaciones y dibujos que para cada caso se indican en el presente artículo.
+Artículo 5.1.7. En los casos en que deban presentarse cálculos de estabilidad, el Director de Obras Municipales deberá exigir que se acompañen memoria de cálculo y planos de estructura, ambos firmados por el profesional competente y verificar que contengan las indicaciones y dibujos que para cada caso se indican en el presente artículo.
 No corresponderá al Director de Obras Municipales ni al revisor independiente revisar los cálculos que contengan dichos pliegos.
 El pliego de cálculos deberá contener las indicaciones siguientes:
 1. Cargas y sobrecargas verticales por metro cuadrado (fija o móvil).

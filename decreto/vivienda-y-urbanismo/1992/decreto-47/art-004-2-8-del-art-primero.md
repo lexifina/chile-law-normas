@@ -1,0 +1,1 @@
+Artículo 4.2.8. Para los efectos de este Capítulo, los ascensores, escaleras mecánicas, rampas mecánicas y pasillos móviles no se considerarán vías de evacuación, con las excepciones que señala el artículo 4.2.21. de este mismo Capítulo.

@@ -1,0 +1,1 @@
+Artículo 4.3.25. Las tapas de registro de cámaras o ductos de instalaciones susceptibles de originar o transmitir un incendio, tendrán una resistencia al fuego al menos igual a la mitad de la exigida al elemento delimitador del mismo.

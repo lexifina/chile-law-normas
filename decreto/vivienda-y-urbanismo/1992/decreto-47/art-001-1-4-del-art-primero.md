@@ -1,0 +1,1 @@
+Artículo 1.1.4. Cuando las Secretarías Ministeriales de Vivienda y Urbanismo otorguen permisos de construcción a falta del Director de Obras Municipales, tendrán derecho a cobrar el 50% de los derechos correspondientes.

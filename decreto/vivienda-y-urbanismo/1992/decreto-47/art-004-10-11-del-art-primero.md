@@ -1,0 +1,1 @@
+Artículo 4.10.11. Los centros comerciales cerrados cuya carga de ocupación sea superior a 1.000 personas deben contemplar un sistema automático de extinción de incendio y un sistema de altavoces que permita ser operado por bomberos en caso de emergencia.
