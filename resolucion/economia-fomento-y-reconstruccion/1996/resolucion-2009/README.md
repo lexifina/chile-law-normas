@@ -1,0 +1,6 @@
+# Resolución 2009 de 1996, Ministerio de Economía, Fomento y Reconstrucción, publicado el 10 de diciembre de 1996
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=37635&idVersion=1996-12-10>
+- Date: 1996-12-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de diciembre de 1996 (1996-12-10); publicada en el Diario Oficial el 10 de diciembre de 1996, promulgada el 2 de diciembre de 1996)
+- Text layer: html
+- Units: 1
