@@ -1,0 +1,1 @@
+Artículo segundo.- Déjase sin efecto el Decreto Exento N° 572, de fecha 17 de Abril de 1989, modificado por el Decreto Supremo Exento N° 256, de fecha 24 de Abril de 1992 y por el Decreto Exento N° 699, de fecha 25 de Octubre de 1994, todos del Ministerio del Interior.
