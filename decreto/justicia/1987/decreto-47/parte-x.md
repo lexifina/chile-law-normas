@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Rodeo Chileno Puerto Ibáñez", con domicilio en la provincia de General Carrera, Décimo Primera Región Aysén, del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de junio de 1985 y 23 de septiembre de 1986, otorgadas ante los Notarios Públicos de Coyhaique, don Julio Angulo Matamala y don Héctor Zambrano Opazo, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
