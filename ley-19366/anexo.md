@@ -1,0 +1,6 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que sanciona el tráfico ilícito de estupefacientes y sustancias sicotrópicas y sustituye la Ley N° 18.403
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 4 de enero de 1995, declaró:
+1. Que el inciso tercero del artículo 16, y las frases "una vez resuelta o", "en su caso," y "resolución administrativa o", contenidas en el inciso séptimo del mismo artículo, del proyecto remitido, son inconstitucionales, y deben eliminarse de su texto.
+2. Que las disposiciones contempladas en los incisos cuarto, quinto y séptimo -salvo las frases "una vez resuelta o", "en su caso," y "resolución administrativa o" - del artículo 16 y el artículo 47, del proyecto remitido, son constitucionales.
+3. Que no corresponde al Tribunal pronunciarse sobre las normas de los incisos primero, segundo, sexto, octavo y noveno del artículo 16, del proyecto remitido, por versar sobre materias que no son propias de ley orgánica constitucional.
+Santiago, enero 4 de 1995.- Rafael Larraín Cruz,
