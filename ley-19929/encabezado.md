@@ -1,0 +1,4 @@
+LEY NUM. 19929
+MODIFICA EL DECRETO LEY Nº 2.222, LEY DE NAVEGACION, EN RELACION CON LOS TRIBUNALES COMPETENTES PARA CONOCER DE LAS CAUSAS POR CONTAMINACION
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
