@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Cadete Arturo Prat Chacón'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el repertorio Nº 1.399, con fecha 19 de agosto de 1997, ante el Notario Público de Santiago, don Osvaldo Pereira González.
