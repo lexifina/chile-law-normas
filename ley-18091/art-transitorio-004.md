@@ -1,0 +1,1 @@
+Artículo 4° transitorio.- El personal de Inspectores de las entidades regidas por el artículo 1° del decreto ley N° 249, de 1974 que ocupa en la actualidad un grado superior al 10, lo conservará no obstante la supresión de esos grados.
