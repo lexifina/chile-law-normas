@@ -4,35 +4,40 @@ VIVIENDAS BASICAS ASIMILADAS A
 PROGRAMA VIVIENDA SOCIAL DINAMICA
 SIN DEUDA
 Período de Información del Llamado:
-Desde el 1º de septiembre al 12 de septiembre de 2003,
-ambas fechas inclusive.
-Plazo para formalizar la Postulación, Complementación
-y/o Actualización de la Información:
-Desde el 15 de septiembre al 30 de septiembre de 2003,
-ambas fechas inclusive.
+Desde el 1º de septiembre al 12 de septiembre de 2003, ambas fechas inclusive.
+Plazo para formalizar la Postulación, Complementación y/o Actualización de la Información:
+Desde el 15 de septiembre al 30 de septiembre de 2003, ambas fechas inclusive.
 Inicio del Período de Postulación:
 15 de septiembre de 2003.
 Término del Período de Postulación:
 30 de septiembre de 2003.
-Período de suspensión para incorporarse al Registro de
-Inscritos:
-Desde el 15 de septiembre al 17 de septiembre de 2003,
-ambas fechas inclusive.
+Período de suspensión para incorporarse al Registro de Inscritos:
+Desde el 1 de octubre al 3 de octubre de 2003, ambas fechas inclusive.
 Puntaje Ficha Cas:
-Menor o igual a 543 puntos en ficha CAS, vigente al 30
-de septiembre de 2003.
-Fecha tope de Inscripción de los (as) Postulantes:
-29 de agosto de 2003
+Menor o igual a 543 puntos en ficha CAS, vigente al 30 de septiembre de 2003.
+Fecha tope de Inscripción de los (as) Postulantes: 31 de agosto de 2003
 Fecha de Acreditación del Ahorro:
-29 de agosto de 2003.
+31 de agosto de 2003.
 Interesados (as) deberán presentar los siguientes Antecedentes:
 a) Cédula de Identidad inscrito (a) y fotocopia.
-b) Libreta de Ahorro o Cuenta para la vivienda con ahorro mínimo de 10 U.F. y fotocopia.
-c) Certificado original de Mantención de Cuenta de Ahorro para la Vivienda, para todas las instituciones, excepto los que cuenten con Libreta para la Vivienda del Banco Estado o del Banco del Desarrollo.
-d) Libreta de matrimonio o certificado de matrimonio, y certificados de nacimiento de los hijos menores de 18 años.
-e) Tratándose de hijos mayores de 18 años o hijos no nacidos reconocidos como carga legal del postulante o su cónyuge, deberán acompañar certificado de nacimiento y resolución, certificado del empleador o carné de salud que acredite el renocimiento de tal condición.
-f) En caso de padres del postulante que vivan con él y a sus expensas, reconocidos como carga familiar de éste, se deberá presentar la documentación legal que acredite tal condición.
-g) Si existe dentro del grupo familiar un integrante que tenga alguna discapacidad, deberá acompañar el documento que acredite la inscripción en el Registro Civil.
+b) ELIMINADA
+c) Certificado original de Mantención de Cuenta de
+Ahorro para la Vivienda, para todas las
+instituciones, excepto los que cuenten con Libreta
+para la Vivienda del Banco Estado o del Banco del
+Desarrollo.
+d) ELIMINADA
+e) Tratándose de hijos mayores de 18 años o hijos no
+nacidos reconocidos como carga legal del postulante
+o su cónyuge, deberán acompañar certificado de
+nacimiento y resolución, certificado del empleador
+o carné de salud que acredite el renocimiento de
+tal condición.
+f) En caso de padres del postulante que vivan con él
+y a sus expensas, reconocidos como carga familiar
+de éste, se deberá presentar la documentación legal
+que acredite tal condición.
+g) ELIMINADA
 OFERTA PARA LA COMUNA DE PORVENIR
 OFERTA 1
 Programa : Vivienda Social Dinámica
