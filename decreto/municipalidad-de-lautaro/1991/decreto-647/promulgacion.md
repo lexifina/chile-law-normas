@@ -1,0 +1,1 @@
+Anótese, publíquese, transcríbase a todas las unidades municipales y pase a la Dirección de Mantención, Aseo y Ornato para los fines procedentes.- María Sáenz Terpelle, Alcalde de Lautaro.- María Eliana Dumay Castro, Secretario Municipal.
