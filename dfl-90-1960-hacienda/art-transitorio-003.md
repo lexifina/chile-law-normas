@@ -1,0 +1,1 @@
+Artículo 3.o El mayor gasto que significa el presente decreto con fuerza de ley se financiará con las economías producidas en el ítem 04-v Reemplazos, del Presupuesto de la Caja para el presente año, suma que se traspasará al ítem 04 - Gastos Variables - Dieta a Consejeros.
