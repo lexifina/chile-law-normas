@@ -1,0 +1,1 @@
+Artículo Vigésimo Sexto: De un modo general, los planos se presentarán de forma plegable al formato oficio. El plano de planta, elevación, ubicación, así como los detalles estructurales se presentarán según corresponda, a la escala 1:20 o 1:100.

@@ -1,0 +1,1 @@
+3º Comuníquese el presente decreto alcaldicio por la Secretaría municipal a la Dirección de Administración y Finanzas, Dirección de SECPLA, Dirección de Obras Municipales, Dirección de Asesoría Jurídica, Dirección de Desarrollo Comunitario, Departamento de Tránsito, Departamento de Inspección, Juzgado de Policía Local e Higiene Ambiental.

@@ -1,0 +1,3 @@
+Artículo Quinto: Los propietarios de avisos colocados sin autorización municipal deberán regularizar su situación solicitando el correspondiente permiso y pagando los derechos municipales que correspondan.
+Estas solicitudes podrán ser firmadas por un instalador distinto del que colocó el aviso, quien se responsabilizará de su correcta instalación.
+Si dichos letreros no fueren regularizados en la forma señalada en el inciso primero, o no pudiere darse el permiso solicitado, por contravenir el aviso las normas de esta Ordenanza, la Municipalidad ordenará su retiro, sin perjuicio de formular la correspondiente denuncia al Juzgado de Policía Local, por la infracción cometida.
