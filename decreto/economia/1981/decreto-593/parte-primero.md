@@ -1,0 +1,1 @@
+Artículo Primero: Modifícase la letra u) del artículo segundo del decreto supremo Nº 1584, de 1934, del ex Ministerio de Fomento, reglamentario de la ley de pesca, agregada, por decreto supremo Nº 58, de 1981, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir el guarismo "80" por "90".
