@@ -1,0 +1,2 @@
+Apruébase la reforma de estatutos de la sociedad anónima denominada ''Compañía de Seguros Generales Euroamérica S.A.'', acordada en junta extraordinaria de accionistas de 17 de abril de 2000, cuya acta consta de la escritura pública de igual fecha otorgada ante el Notario de Santiago don Juan Ricardo San Martín Urrejola.
+Por resolución exenta de esta Superintendencia Nº139, de 27 de agosto de 1986, se autorizó la existencia de la sociedad.
