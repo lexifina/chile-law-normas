@@ -1,0 +1,1 @@
+Artículo 1.o El descuento de la primera diferencia mensual de los sueldos que contempla la presente ley, que debe integrarse a la Caja Nacional de Empleados Públicos y Periodistas, se efectuará en seis mensualidades.
