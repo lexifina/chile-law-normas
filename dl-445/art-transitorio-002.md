@@ -1,0 +1,1 @@
+Artículo 2°- Las cooperativas actualmente existentes, deberán modificar sus estatutos para incorporar los sistemas señalados en el artículo 19° con anterioridad a la primera Junta General Ordinaria que les corresponda realizar en el año 1975.
