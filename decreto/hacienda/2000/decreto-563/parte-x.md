@@ -1,0 +1,6 @@
+Nómbrase, a contar del 1 de junio de 2000, a don René Alberto Mellado Díaz, RUT Nº 8.517.382-0, como Secretario Regional Ministerial de la Planta de Directivos de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la Región de la Araucanía.
+Por razones impostergables de buen servicio, la persona antes señalada asumirá sus funciones a contar de la fecha antes indicada.
+Déjase constancia que el señor Mellado Díaz tendrá derecho a percibir la asignación de cambio de residencia dispuesta en el inciso segundo, letra d) del artículo 93º de la ley Nº 18.834.
+Dotación máxima fijada para la Secretaría y Administración General del Ministerio de Hacienda, según Ley de Presupuestos año 2000 138.-
+Dotación efectiva a la fecha 136.-
+Imputación : 08 01 01 21 01 001
