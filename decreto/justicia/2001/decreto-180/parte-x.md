@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Parroquial de Educación Nuestra Señora de la Merced'', con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de marzo y 31 de octubre de 2000 y 5 de enero de 2001, otorgadas ante los Notarios Públicos de Talagante, doña María Eugenia Le-Bert Acheritogaray, la primera y tercera y de Santiago, don Samuel Klecky Rapaport, la segunda.
