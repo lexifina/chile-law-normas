@@ -1,0 +1,3 @@
+Autoriza a la Municipalidad de Corral para contratar uno más empréstitos que produzcan hasta la cantidad de $ 12.000.000, con el fin de destinarlos al pago de la expropiación que indica o a la adquisición o construcción de la Casa Consistorial y a la construcción del matadero municipal; para su servicio prorroga la contribución adicional de un tres por mil anual sobre el avalúo de los bienes raíces de la comuna, establecida en el artículo 4° de la ley 11.524, de 2 de junio de 1954; autoriza la expropiación del inmueble que indica y cuyos deslindes señala, ubicado en la misma comuna.
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
