@@ -1,0 +1,1 @@
+Artículo transitorio No obstante lo dispuesto en el artículo 3.o de esta ley, las Cortes de Apelaciones de Concepción y Valdivia seguirán conociendo de las causas en que hubieren prevenido a la fecha de la promulgación de la presente ley.
