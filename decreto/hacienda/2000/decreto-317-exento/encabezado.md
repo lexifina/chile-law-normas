@@ -1,0 +1,3 @@
+DECLARA INTERNACIONAL LA 37ª EDICION DE LA FERIA INTERNACIONAL DE LA REGION DEL MAULE ''FITAL '2001'', LA 10ª FERIA INTERNACIONAL AGROINDUSTRIAL DEL MAULE ''AGROINDUSTRIA '2001'', Y LA 9ª FERIA INTERNACIONAL DE TECNOLOGIA PARA LA MADERA DE LA REGION DEL MAULE ''FITECMA '2001''
+Núm. 317 exento.- Santiago, 24 de octubre de 2000.- Vistos: la solicitud de la Cámara de Comercio de Talca, Asociación Gremial, de 28 de septiembre de 2000 y sus antecedentes, y lo dispuesto en la ley Nº11.534, en el decreto de Hacienda Nº159, de 1979, en el decreto de Interior Nº654, de 1994, y en la resolución Nº520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
