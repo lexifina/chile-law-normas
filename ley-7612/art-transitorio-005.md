@@ -1,0 +1,1 @@
+Artículo 5.o El ex religioso que a la fecha en que entre en vigencia la presente ley esté gozando de alimentos en conformidad al número diez del artículo 321 del Código Civil, continuará gozando de ellos con arreglo a la ley.
