@@ -1,0 +1,1 @@
+Artículo VIII. Las conservas de frutas de clima templado, originarias de Chile, y las de clima tropical originarias del Perú serán admitidas en el Perú y Chile, respectivamente, libres del derecho aduanero de importación.

@@ -1,0 +1,1 @@
+Artículo VI. Los aceites de semilla de algodón, las aguas minerales, el café y el té, producidos en el Perú, cuando sean internados en Chile, gozarán del tratamiento correspondiente al de la nación más favorecida.
