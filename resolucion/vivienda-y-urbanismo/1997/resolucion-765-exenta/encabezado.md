@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA DEL SELLO POSTAL QUE INDICA
+Núm. 765 exenta.- Santiago, abril 11 de 1997.- Vistos y considerando: El DFL. Nº 10 de 1981, de Telecomunicaciones, el Decreto de Interior Nº 1.082, de 1971, la Resolución exenta Nº 586, de 1990, de esta entidad, el acuerdo de Directorio 093/96, de fecha 16 octubre de 1996, que aprobó el programa de emisiones postales año 1997, entre otras, la emisión conmemorativa "100 Años del Fallecimiento de Heinrich Von Stephan"; la Resolución Nº 520 de 1996, de la Contraloría General de la República de Chile, y en uso de las atribuciones que me confieren las Resoluciones Nº 233, de 1994 y Nº 1.861, de 1995, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
