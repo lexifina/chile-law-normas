@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se concede por gracia, a cada uno de los soldados inválidos del Ejército Aniceto Garcia i Francisco Velásquez una pension mensual de 10 pesos en vez de la de 7 pesos de la que actualmente disfrutan.
