@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Histórico el Palacio Falabella, actual Edificio Consistorial de la I. Municipalidad de Providencia, demarcado en el polígono con los números 1-2-3-4-1 y zona típica el área demarcada en el polígono con las letras
+A-B-C-D-E-F-G-H-I-J-K-L-M-N-Ñ-O-P-Q-R-S-T-U-V-W-X-Y-A, según plano que se adjunta y que forma parte del presente decreto, ambos ubicados en Avenida Pedro de Valdivia, entre Avenida Eliodoro Yáñez y Pasaje Carlos Larraín Claro, de la comuna de Providencia, provincia de Santiago, Región Metropolitana.
