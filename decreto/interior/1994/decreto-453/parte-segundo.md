@@ -1,0 +1,1 @@
+Artículo segundo: Esta renovación automática no regirá para aquellos estudios de seguridad que por cualquier causa necesiten ser modificados en sus textos, los cuales deberán ajustarse a las disposiciones de la nueva legalidad.
