@@ -1,0 +1,1 @@
+1.- Modifícase la Ordenanza sobre Servicio Domiciliario de Aseo de la Comuna de Melipilla, aprobada según Acuerdo N° 1189, de 26 de febrero de 1996, del Concejo Municipal de Melipilla, y publicada en el Diario Oficial del viernes 8 de Marzo de 1996, en los términos siguientes:
