@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el decreto supremo N° 805, de 19 de Agosto de 1983, del Ministerio de Justicia.
+2.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Federación de Football de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago y personalidad jurídica concedida por decreto supremo de Justicia N° 2.208, de 7 de Septiembre de 1932, en los términos de que dan testimonio las escrituras públicas de fechas 14 de Marzo y 3 de Noviembre de 1983, otorgadas ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
+3.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, en lo sucesivo la entidad se denominará "Federación de Fútbol de Chile".
