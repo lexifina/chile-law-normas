@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Eliana Lucinda Gómez Andrade viuda de Vera, una pensión de cien escudos mensuales y concédese, asimismo, a sus hijos menores don Jaime Gustavo y don Lautaro Rubén Vera Gómez, una pensión de cincuenta escudos mensuales a cada uno, de la que disfrutarán con derecho a acrecer entre todos ellos.
+El gasto que demande esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
