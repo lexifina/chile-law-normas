@@ -1,6 +1,5 @@
 Artículo primero: Incorpórense gradualmente las municipalidades del país al Sistema de Información y demás medios para la compra y contratación electrónica, a que se refieren los artículos 18, 19 y 20 de la ley Nº 19.886, administrados por la Dirección de Compras y Contratación Pública, de acuerdo a las fechas que se establecen a continuación:
-1. Incorpórense a partir del 1 de junio de 2004,
-las siguientes municipalidades:
+1. Incorpórense a partir del 1 de junio de 2004, las siguientes municipalidades:
 Cod. Comuna Región Comuna
 01101 1 Iquique
 01201 1 Arica
@@ -53,8 +52,7 @@ Cerda
 13128 13 Renca
 13201 13 Puente Alto
 13401 13 San Bernardo
-2.- Incorpórense a partir del 1 de septiembre de
-2004, las siguientes municipalidades:
+2.- Incorpórense a partir del 1 de septiembre de 2004, las siguientes municipalidades:
 Cod. Comuna Región Comuna
 04301 4 Ovalle
 05108 5 Villa Alemana
@@ -96,8 +94,7 @@ Cod. Comuna Región Comuna
 13501 13 Melipilla
 13601 13 Talagante
 13605 13 Peñaflor
-3.- Incorpórense a partir del 31 de diciembre de
-2004, las siguientes municipalidades:
+3.- Incorpórense a partir del 31 de diciembre de 2004, las siguientes municipalidades:
 Cod. Comuna Región Comuna
 01102 1 Camiña
 01103 1 Colchane
