@@ -1,0 +1,1 @@
+Art. 9.° Miéntras se dicta la lei que organiza las rentas municipales, la contribucion sobre valores mobiliarios establecida en el artículo 41, se aplicará a la atencion de los servicios municipales de las comunas en que dicha contribucion se devengue.
