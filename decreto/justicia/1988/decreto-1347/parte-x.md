@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Social de Adultos Mayores de Las Condes Los Años Dorados", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 03 de septiembre de 1987 y 04 de agosto y 13 de septiembre de 1988, otorgadas ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
