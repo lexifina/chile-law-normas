@@ -1,0 +1,2 @@
+Nómbrase a contar del 30 de Noviembre de 1989, Alcalde titular de la llustre Municipalidad de Guaitecas, Provincia de Aysén, Undécima Región Aysén grado 7 de la Escala Municipal; al Sr. Eduardo Antonio Manosalva Retamal cédula nacional de identidad número, 7.799.130-1.
+Se declara que la persona designada, se desempeña en la actualidad en el cargo en el que se le designa, por virtud de lo establecido en el Decreto Supremo de Interior número 791 de 24 de Mayo de 1988.
