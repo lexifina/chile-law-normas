@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organizacion No Gubernamental de Desarrollo Pequeño Arbol", que podrá usar el nombre de "O.N.G. Pequeño Arbol", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1856-2001, con fecha 16 de julio de 2001, ante el Notario Público de Curicó don Eduardo de Rodt Espinosa.
