@@ -1,1 +1,1 @@
-ARTICULO 4° Los Pasaportes Ordinarios podrán ser individuales o familiares.
+Artículo 4º. Los Pasaportes Ordinarios que expida el Servicio de Registro Civil e Identificación serán individuales.
