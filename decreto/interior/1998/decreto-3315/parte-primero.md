@@ -1,0 +1,1 @@
+Artículo primero: Concédese por Gracia, a cada una de las siguientes personas: Clotilde Marcela Miranda Martínez, Rut. 5.081.576-5; Daniel Eduardo Otegui Otegui, Rut. 17.380.100-9; César Floridor Silva Alvarado, Rut. 13.521.902-9; Gloria Eliana Tejo Jara, Rut. 6.693.916-2; una pensión equivalente a un ingreso mínimo mensual.
