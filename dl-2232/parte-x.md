@@ -1,0 +1,1 @@
+Artículo único.- Declárase que el reconocimiento de tiempo practicado por D.L. Nº 2.018, de 10 de Noviembre de 1977, a don René Julio Fernández Drey, ha sido útil para los efectos de su jubilación actualmente en trámite en la Caja de Empleados Públicos y Periodistas.
