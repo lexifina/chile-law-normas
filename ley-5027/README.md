@@ -1,0 +1,6 @@
+# Ley 5.027, de 2 de enero de 1932
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25006&idVersion=1932-01-02>
+- Date: 1932-01-02 (LeyChile (BCN), versión «Única» vigente desde el 2 de enero de 1932 (1932-01-02); publicada en el Diario Oficial el 2 de enero de 1932, promulgada el 31 de enero de 1931)
+- Text layer: html
+- Units: 3
