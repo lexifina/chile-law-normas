@@ -1,0 +1,1 @@
+Artículo 2.o Del capital de reserva de la Universidad de Concepción, satisfechas las obligaciones a que se refiere el artículo precedente, se invertirá anualmente un 20 % en la adquisición de bienes raíces o edificación, destinados al personal docente, administrativo y de servicio de la Universidad, hasta enterar las cantidades necesarias para ello".
