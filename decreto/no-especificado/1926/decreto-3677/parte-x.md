@@ -1,0 +1,1 @@
+Nómbrase una Junta de Vecinos compuesta de los señores Pablo Luer, Tobías Gómez, Tomas Mackay, Carlos Keller i Jovino Zárate, para que tenga a su cargo la administracion de los servicios municipales de la comuna de Vilcun, del departamento de Temuco.
