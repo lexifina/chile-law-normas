@@ -1,0 +1,1 @@
+Modifícase, el Decreto N° 66, de fecha 29 de Julio de 1991, en el sentido de dejar establecido que el vehículo Peugeot 505, año 1991, patente DN 1687-0, de propiedad de la Dirección del Trabajo es de uso exclusivo del Subdirector del Trabajo.
