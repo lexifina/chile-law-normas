@@ -1,0 +1,1 @@
+Artículo tercero: El Presidente de la República, podrá disponer la aplicación de las disposiciones del citado Título I de la Ley N° 16.282, mediante la dictación de los decretos supremos que fueren procedentes.
