@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación entre el Gobierno de la República de Chile y el Gobierno de la Comunidad Francesa de Bélgica, suscrito el 11 de enero de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
