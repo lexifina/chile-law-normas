@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejercito, Presidente de la República.- Rigoberto Cruz Johnson, Contraalmirante, Ministro de Educación Publica.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted.- Alvaro Arriagada Norambuena, Subsecretario de Educación Publica Subrogante.
