@@ -1,0 +1,1 @@
+Artículo 14°.- Para gozar de los beneficios que se conceden por este Reglamento, será necesario haber efectuado aportes ininterrumpidos al Bienestar a lo menos durante seis meses, sin embargo, tratándose de beneficios médicos, éstos regirán una vez aprobada la solicitud de incorporación al Servicio de Bienestar del Personal.

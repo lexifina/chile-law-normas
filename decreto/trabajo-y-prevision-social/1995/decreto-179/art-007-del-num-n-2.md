@@ -1,0 +1,1 @@
+Artículo 7°.- Corresponderá al Consejo Administrativo, además de las funciones señaladas en el artículo N° 29 del Reglamento General, fijar antes del inicio de cada ejercicio financiero, el mecanismo de reajustabilidad y los intereses que devengará los préstamos, y elaborar un Reglamento para el otorgamiento de los mismos.
