@@ -1,0 +1,2 @@
+1.- Créase una Segunda Notaría en Santa Cruz, para el servicio de las Comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras de esa ciudad.
+2.- El Notario que asumirá el Oficio de la Segunda Notaría que se crea, llevará los registros de Comercio y Minas, mientras que el resto de los registros conservatorios serán llevados por quien sirve la Notaría actualmente existente en Santa Cruz.
