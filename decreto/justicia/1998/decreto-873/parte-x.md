@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo Chileno Checo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero, 25 de junio y 23 de julio de 1998, otorgadas ante los Notarios Públicos de Santiago, don Hugo Bertolotto Norero, suplente de don Eduardo Pinto Peralta, la primera y ante este último, las restantes.
