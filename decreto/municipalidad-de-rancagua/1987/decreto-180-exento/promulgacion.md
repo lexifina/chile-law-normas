@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional de la VI Región, publíquese por una vez en el Diario Oficial y archívese.- Francisco Balart Páez, Alcalde de Rancagua.- Ricardo Sandoval Hernández, Secretario Municipal (S).
