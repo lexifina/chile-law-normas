@@ -1,0 +1,1 @@
+Primero.- Desígnase como Presidente, titular, en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Corte de Apelaciones de Copiapó, en reemplazo del Ministro don Jorge Pizarro Almarza, a la Ministro de la Corte de Apelaciones de Copiapó doña Flora Collantes Espinoza.
