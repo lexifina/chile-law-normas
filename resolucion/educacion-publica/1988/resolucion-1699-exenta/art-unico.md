@@ -1,0 +1,1 @@
+Artículo único: Declárase que el Consejo de la Orden al Mérito Docente y Cultural "Gabriela Mistral" la concedió en el grado de comendador a los señores Simón Romero Lozano y Eduardo Cabezón Contreras.
