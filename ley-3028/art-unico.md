@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la cantidad de cien mil pesos ($ 100,000), oro de dieciocho peniques, i cien mil pesos ($ 100,000), moneda corriente, en atender a los gastos de la internacion en la isla de la Quiriquina de la tripulacion del crucero aleman "Dresden".
