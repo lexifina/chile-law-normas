@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial y en el Boletín Oficial del Ejército.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional.- Enrique Montero Marx, General de Brigada Aérea (J), Ministro del Interior.
+Lo que se transcribe para su conocimiento.- Renato Fuenzalida Maechel, Coronel, Subsecretario de Guerra.
