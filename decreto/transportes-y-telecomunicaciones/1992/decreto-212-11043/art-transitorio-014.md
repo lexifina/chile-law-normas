@@ -1,1 +1,1 @@
-Artículo 14º.- Para cambiar de modalidad, los taxis inscritos en el Registro Nacional deberán ser nuevos y cumplir con los requisitos técnicos dispuestos para la modalidad respectiva por el Ministerio de Transportes y Telecomunicaciones.
+Artículo 14º.- La extensión de antigüedad establecida en la letra h) del artículo 73º no procederá respecto de aquellos vehículos inscritos en la nómina especial creada mediante decreto supremo Nº99 de 1998 del Ministerio de Transportes y Telecomunicaciones.
