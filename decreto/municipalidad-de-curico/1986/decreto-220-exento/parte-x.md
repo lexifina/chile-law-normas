@@ -1,0 +1,5 @@
+1º.- Modifícase la Ordenanza Local sobre derechos municipales por concesiones, servicios y permisos de la I. Municipalidad de Curicó, promulgada por Decreto Exento No. 010 de fecha 19.01.81, publicada en el Diario Oficial de fecha 28.01.81 y sus modificaciones posteriores, en la forma que a continuación se señala:
+DERECHOS RELATIVOS A LA URBANIZACION Y CONSTRUCCION
+"Agréguese a continuación del No. 1 del Artículo 18º, lo siguiente:
+Para obras de infraestructura financiadas por el Estado y que tengan incidencias significativas en el desarrollo de la ciudad, el derecho de ocultación de espacio público, calculado en la forma precedente, se podrá rebajar hasta un 99,9%. Para optar a este beneficio las empresas deberán presentar sus antecendentes que permitan al alcalde determinar la procedencia y monto de la rebaja, siempre y cuando el total de la superficie efectivamente ocupada sea marcar de 100 M2."
+2º.- La modificación indicada precedentemente, regirá a contar de la fecha del presente Decreto Alcaldicio
