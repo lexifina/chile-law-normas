@@ -35,4 +35,4 @@ NºChassis : KMHEM41BPYA217719
 Color : Azul Napoli
 I.R.N.V.M. : TU-4318-2
 Placa Unica : TU-4318-2
-Considérese que el penúltimo móvil señalado corresponde al Ministerio Público IV Región y el último al Ministerio Público IX Región.
+Considérese que el último móvil señalado corresponde al Ministerio Público IV Región y el penúltimo al Ministerio Público IX Región.
