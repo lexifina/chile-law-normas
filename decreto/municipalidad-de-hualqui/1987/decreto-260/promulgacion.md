@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Región del Bío-Bío, publíquese en el Diario Oficial, transcríbase a los Departamentos Municipales y archívese.- Sergio A. Valenzuela Benavente, Alcalde.- Oscar M. San Martín Alvarez, Secretario Municipal.
