@@ -1,0 +1,1 @@
+Modifícase para las viviendas básicas emplazadas en la localidad de Pisagua, comuna de Huara, de la I Región de Tarapacá (Modalidad Serviu), el monto máximo del subsidio habitacional a que se refiere el artículo 30 del D.S. Nº62 (V. y U.), de 1984, en el sentido de aumentarlo al equivalente a 223 Unidades de Fomento.
