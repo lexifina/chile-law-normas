@@ -1,0 +1,1 @@
+Entre el 1 y 2 de febrero de 2000 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don Raúl Troncoso Castillo.
