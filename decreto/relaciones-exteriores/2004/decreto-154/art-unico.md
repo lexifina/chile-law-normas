@@ -1,0 +1,1 @@
+Artículo único:- Promúlgase el Acuerdo para la Supresión de Visado en Pasaportes Diplomáticos, Oficiales, Especiales y de Servicio entre el Gobierno de la República de Chile y el Gobierno de la República de Albania, suscrito el 18 de diciembre de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
