@@ -1,2 +1,0 @@
-Anótese, comuníquese, publíquese, en el Diario Oficial de la República e infórmese a la Intendencia Regional X Región, de Los Lagos Puerto Montt, y a la Gobernación Provincial de Osorno.
-Transcríbase a los Departamentos Municipales, Tesorería Municipal y a quienes corresponda, archívese en su oportunidad.- Germán Santa Cruz Hernández, Alcalde I. Municipalidad de San Pablo.- José J. Solís González, Secretario Municipal.
