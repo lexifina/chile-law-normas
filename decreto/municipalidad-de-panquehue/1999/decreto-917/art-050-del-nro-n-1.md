@@ -1,0 +1,1 @@
+Artículo 50: Según lo dispuesto en el artículo 58 letra N de la ley Nº 19.602, el municipio debe consultar a las organizaciones comunitarias territoriales (junta de vecinos) acerca del otorgamiento, renovación y traslado de las patentes de alcoholes.

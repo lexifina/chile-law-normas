@@ -1,0 +1,1 @@
+3º Anótese, publíquese y transcríbase la presente ordenanza a la Contraloría Regional de Valparaíso y a las Direcciones, Departamentos y oficinas municipales correspondientes, quedando una copia de ésta en Secretaría Municipal a disposición del público. Hecho, archívese.- René Ahumada Ortega, Alcalde.- Juana Vásquez Chahuán, Secretaria Municipal.
