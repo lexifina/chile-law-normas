@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente Decreto a la Intendencia Región Metropolitana, al Juzgado de Policía Local de Macul y a los Departamentos Municipales respectivos y publíquese en el Diario Oficial.- Cúmplase y hecho, archívese.- Sergio Puyol Carreño, Alcalde.- Luis Gómez Muñoz, Secretario Municipal Subrogante.
+Lo que comunico a Ud., para su conocimiento y demás fines pertinentes.- Luis Gómez Muñoz, Secretario Municipal Subrogante.
