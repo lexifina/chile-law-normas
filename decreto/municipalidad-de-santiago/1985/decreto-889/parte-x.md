@@ -1,0 +1,1 @@
+Denomínase con el nombre de "Maimonides" en honor del gran pensador y filósofo Moshé Beu Maimon- la calle de una cuadra de extensión ubicada entre, las calles Argomedo y Santa Isabel, paralela a Benjamín Vicuña Mackenna.

@@ -1,0 +1,3 @@
+DENOMINA CALLE QUE INDICA CON EL NOMBRE DE "MAIMONIDES" EN HONOR DEL GRAN PENSADOR Y FILOSOFO MOSHE BEU MAIMON
+Núm. 889.- Santiago, 30 de Agosto de 1985. Vistos: Antecedentes No. 4.943; teniendo presente lo dispuesto en el Decreto Ley No. 1571 de 1976; Oficio No. 5850, de 20 de agosto en curso, del Departamento de Obras Municipales; nota fechada el 30 de julio de 1985, de la Comunidad Israelita Sefaradi de Chile; y teniendo presente lo dispuesto en el Decreto Ley No. 1571, de 1976 y en uso de las facultades que me confiere el Decreto Ley No. 1289, de 1976 que contiene la Ley Orgánica de Municipalidades,
+Decreto:
