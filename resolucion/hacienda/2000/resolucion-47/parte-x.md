@@ -1,0 +1,3 @@
+1º Declárase que el Agente de la sucursal en Chile de BankBoston, National Association ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con el Fleet National Bank, con lo cual el banco resultante de la fusión pasa a denominarse Fleet National Bank.
+2º Apruébase el cambio de nombre de la sucursal en Chile de BankBoston, National Association, la que pasará a denominarse BankBoston, N. A.
+Inscríbase esta resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de sesenta días contados desde la fecha de esta resolución.
