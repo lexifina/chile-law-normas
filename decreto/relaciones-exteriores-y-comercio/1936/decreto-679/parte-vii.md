@@ -1,0 +1,3 @@
+Artículo VII
+Inmediatamente después de practicada la operación a que se refiere el artículo V de este convenio, serán conducidos los bultos al almacén y sitio especial designado al efecto en el recinto del Ferrocarril de Arica a Tacna, donde permanecerán hasta su entrega al mismo ferrocarril, previa la correspondiente tramitación establecida en el artículo siguiente.
+El almacenaje de estos bultos será gratuito y no podrá exceder de un año. Transcurrido este plazo si la Aduana de Tacna no ha acordado el transpone de la carga rezagada, la Aduana de Arica procederá con arreglo a las disposiciones que rijan el depósito en Aduana, previo aviso al Agente Aduanero del Perú

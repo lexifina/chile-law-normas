@@ -1,0 +1,2 @@
+Artículo X.
+Para el transporte de mercaderías en tránsito a Tacna, que sólo se hará por la Empresa del Ferrocarril de Arica a Tacna, no se emplearán sino vagones bodegas en buenas condiciones, pudiendo utilizarse plataformas para el transporte de carga que por sus dimensiones o calidad, no pueda o deba ser colocada, en bodega, tales como aeroplanos, autos, camiones, maquinarias, calderas, rieles, madera, cemento, carbón y otras análogas.

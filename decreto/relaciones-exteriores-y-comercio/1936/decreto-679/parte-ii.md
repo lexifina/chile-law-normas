@@ -1,0 +1,2 @@
+Artículo II
+Se tendrá como la zona de libre tránsito a que se refiere el artículo quinto mencionado, la comprendida entre el costado norte del Ferrocarril de Arica a La Paz, donde tiene tendida su línea el Ferrocarril de Arica a Tacna y siguiendo su continuación hasta la bodega cerca de la estación de este ferrocarril, quedando también incluidos en esa zona, de tránsito la indicada bodega y los patios ubicados dentro del mismo recinto, que se determina en el plano adjunto.

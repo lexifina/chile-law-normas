@@ -1,0 +1,4 @@
+Artículo XIII
+La Aduana de Tacna verificará la descarga, formulando la correspondiente nota para su oportuna confrontación con las razones de embarque y pólizas respectivas,
+En el caso de que, al descargar los vagones, carros y plataformas, etc., resulte roto el envase o cubierta de uno o más bultos, o que su aparente mala condición infunda sospecha de violación o robo, se procederá a la separación y reconocimiento de esos bultos, realizándose el inventario del contenido en presencia del correspondiente empleado del ferrocarril, para los efectos de la responsabilidad que afecte a esa Empresa.
+En caso de falta de uno o más bultos en la descarga, la Aduana de Tacna dará aviso a la de Arica y a la Agencia Aduanera del Perú en ese puerto para las investigaciones necesarias, a fin de aplicar y hacer efectiva la responsabilidad consiguiente.
