@@ -1,0 +1,1 @@
+Artículo 1º: Con el objeto de regular la actividad informal de arriendo de casas en temporada de verano, la Ilustre Municipalidad de La Serena, en el ejercicio de sus facultades, habilitará una serie de módulos ubicados en bienes nacionales de uso público, que los particulares podrán utilizar al efecto, cumpliendo los requisitos que se establezcan.

@@ -1,0 +1,1 @@
+Artículo 16º: Los permisos otorgados serán de carácter precario y podrán ser dejados sin efecto en cualquier momento por la Ilustre Municipalidad de La Serena, sin expresión de causa y sin derecho a indemnización alguna.
