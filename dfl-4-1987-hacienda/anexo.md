@@ -1,0 +1,8 @@
+de Hacienda subrogante. CONTRALORIA GENERAL DE LA REPUBLICA
+División Jurídica División de Toma de Razón y Registro Cursa con alcance DFL. N° 4, de 1987, del Ministerio de Hacienda
+N° 10.056.- Santiago, 1° de Abril de 1987.
+Esta Contraloría General ha tomado razón del documento del rubro, dictado en uso de la facultad conferida al Presidente de la República por el artículo 85° de la ley N° 18.591, para adoptar las medidas relativas a personal y de orden presupuestario que ese precepto indica, con el objeto de instalar las Secretarías Regionales Ministeriales o complementar las existentes, por ajustarse a derecho.
+Sin perjuicio de lo anterior, este Organismo cumple con hacer presente que las designaciones a que se refieren los artículos 2° y 3°, de los señores Sergio Valenzuela Rivas, Hernando Rodríguez Muñoz, Gonzalo Domínguez Ortúzar y Patricio Eva Tapia en los cargos de Secretario Regional Ministerial nivel III, grado 4°, deben entenderse efectuadas interinamente, atendido que dichos funcionarios desempeñan en esa calidad los cargos de Secretario Regional Ministerial grado 5°, en el caso de don Sergio Valenzuela, y de Delegados Zonales, grado 4°, tratándose de las otras personas mencionadas y toda vez que la norma delegatoria alude al traspaso de cargos, y en el evento de que éstos estén provistos, al del personal que los sirva, lo que significa que los afectados continúan prestando servicios en la misma calidad jurídica que poseían.
+Con el alcance que antecede se ha dado curso al decreto con fuerza de ley del epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Hacienda Presente
