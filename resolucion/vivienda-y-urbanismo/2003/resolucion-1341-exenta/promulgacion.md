@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase y publíquese en periódico de circulación regional y Diario Oficial.- Aliro Ramaciotti Fracchia, Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío.
