@@ -1,0 +1,1 @@
+Modifícase el número 10 del artículo primero de la resolución exenta No 1.469, de este Ministerio, de 1984, en el sentido de reemplazar la expresión "que se efectúen durante el año 1984", por la siguiente: "que se efectúen durante los años 1984 y 1985".
