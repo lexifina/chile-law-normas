@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº 1.691, de 17 de diciembre de 1980, publicado en el Diario Oficial de 13 de enero de 1981, que concedió personalidad jurídica a la entidad denominada ''Federación de Deportistas Lisiados de Chile'', en el sentido que el nombre de la entidad es ''Asociación Nacional de Deportistas Lisiados de Chile''.
