@@ -1,0 +1,1 @@
+Modifícase el Decreto de Hacienda No. 444, de 12 de Mayo de 1988, en el sentido de dejar establecido que la Feria Internacional Marítima de Valparaíso, FIMAR 88, organizada por la Corporación para el Desarrollo de la V Región, se realizará entre los días 1 y 11 de Diciembre de 1988, y no entre las fechas allí señaladas.
