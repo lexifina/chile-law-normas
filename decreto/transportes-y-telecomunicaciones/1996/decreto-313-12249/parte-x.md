@@ -1,0 +1,8 @@
+1. Modifícase la concesión de Servicio Público Telefónico otorgada a la Compañía Nacional de Teléfonos, Telefónica del Sur S.A., R.U.T. N° 90.299.000-3, con domicilio en calle San Carlos N° 107, comuna de Valdivia, X Región, en adelante la concesionaria, mediante el Decreto Supremo N° 216 de 1990, del Ministerio de Transportes y Telecomunicaciones, en el sentido que se indica en los numerandos siguientes.
+2. Apruébase la solicitud (SP-96/51) presentada por la concesionaria, en lo concerniente a los sistemas y equipos de telecomunicaciones que se eliminan. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+3. Autorízase a la concesionaria para eliminar:
+3.1 El enlace por cable de fibras ópticas entre el Centro Local Valdivia y la Radioestación Filún.
+3.2 El Radioenlace Filún - Los Tayos (Banda 2,1 GHz.).
+Los medios de transmisión señalados precedentemente, fueron autorizados por el Decreto Supremo N° 6 de 1994, del Ministerio de Transportes y Telecomunicaciones.
+4. La publicación del presente decreto en el Diario Oficial, deberá efectuarse dentro del plazo de 30 días hábiles, contados desde la notificación del decreto a la concesionaria. La no publicación del presente decreto de modificación en el plazo indicado, producirá la extinción de la concesión, por el solo ministerio de la ley de conformidad a lo previsto en el número 4 del artículo 23° de la Ley N° 18.168, en adelante la ley.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
