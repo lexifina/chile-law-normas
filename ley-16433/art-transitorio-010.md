@@ -1,0 +1,1 @@
+Artículo 10.o- Déjanse sin efecto los reparos efectuados por la Contraloría General de la República a los Tesoreros Comunales y Provinciales por las rendiciones de cuentas municipales al 31 de Diciembre de 1965, siempre que no hubieren recaído en hechos constitutivos de delitos.
