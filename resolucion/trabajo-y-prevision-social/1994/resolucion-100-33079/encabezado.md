@@ -1,0 +1,4 @@
+APRUEBA FUSION DE A.F.P. PREVIPAN S.A. Y A.F.P. GENERA S.A. Y NUEVOS ESTATUTOS DE ENTIDAD FUSIONADA, A.F.P. GENERA S.A.
+Núm. E-100-94.- Santiago, Octubre 21 de 1994.- Vistos: La solicitud conjunta de A.F.P. Previpan S.A. y A.F.P. Genera S.A., contenida en la presentación de fecha 21 de Septiembre de 1994, en orden a que se apruebe por este Organismo la fusión de ambas Administradoras; los Oficios Ordinarios de esta Superintendencia, N°s, F-04138 de fecha 21 de Abril de 1994, dirigido a A.F.P. Previpan S.A.
+y F-04375 de fecha 3 de Mayo de 1994, dirigido a A.F.P. Genera S.A., mediante los cuales se aprueban los estados financieros auditados de ambas Administradoras; las facultades que me confiere el D.L. N° 3.500, de 1980 y el D.F.L. N° 101, de 1980, del Ministerio del Trabajo y Previsión Social y, lo dispuesto en la Ley N° 18.046.
+Resuelvo:
