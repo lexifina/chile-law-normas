@@ -1,0 +1,1 @@
+Artículo tercero: El contrato que se celebre para la materialización de la donación que se autoriza por el presente Decreto, será suscrito en representación de la I. Municipalidad de San Francisco de Mostazal, por su Autoridad Edilicia, debiendo comparecer para aceptar dicha donación, el Sr. Director del Servicio de Vivienda y Urbanización VI Región aludido.
