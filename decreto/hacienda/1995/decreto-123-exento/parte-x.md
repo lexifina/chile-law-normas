@@ -1,2 +1,0 @@
-1.- Déjanse sin efecto los decretos supremos de Hacienda N°s. 679, de 1990, y 207, de 1992.
-2.- Desígnase a don Oscar Kenny Zaldívar Arata, Rut N° 4.058.953-8, y a don George Fred Dolci Fuller Rut N° 3.715.215-3, integrante titular y suplente, respectivamente, en la Comisión del artículo 4° del decreto ley N° 3.059, de 1979, de fomento de la Marina Mercante Nacional, en representación del Ministerio de Hacienda.
