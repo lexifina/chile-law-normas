@@ -1,0 +1,15 @@
+1.- Autorízase a doña María Teresa González González, para transferir en favor de la sociedad cerrada "Comunicaciones Santa Bárbara S.A.", Rol Unico Tributario No. 96.568.610-K, la concesión de Radiodifusión Sonora en Frecuencia Modulada, para la ciudad de Santiago, que disfruta en virtud del Decreto Supremo No. 81, de 09.05.89, del Ministerio de Transportes y Telecomunicaciones.
+2.- La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que la concesionaria primitiva.
+3.- Será obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que les sea aplicables, atendida la calidad de concesionaria que adquirirá.
+4.- Asimismo, autorízase la modificación de la concesión referida, en el sentido de cambiar la ubicación de la planta transmisora y de sus estudios a los nuevos lugares, que se indican en el No. 6 de este Decreto.
+5.- Apruébase el proyecto técnico base de la solicitud, presentado por el concesionario. La documentación respectiva quedará archivada en la Subsecretaria de Telecomunicaciones, en adelante la Subsecretaría.
+6.- Las características técnicas y ubicación de la radioemisora, considerada la modificación, quedarán en definitiva como sigue:
+De las Instalaciones
+- Dirección Planta Transmisora: Cerro San Cristóbal, comuna de Santiago, Región Metropolitana.
+- Coordenadas: 33° 25' 00" Sur; 70° 48' 22" Oeste. - Dirección Estudios: Avenida Los Leones No. 1285, comuna de Providencia, Santiago.
+El Presidente de la República, previo informe de la Subsecretaría de Telecomunicaciones, podrá disponer que la concesionaria modifique estas características por razones de orden técnico, de interés público o en cumplimiento de Acuerdos o Convenios Internacionales obligatorios del Estado.
+7.- La modificación de concesión se otorga sin perjuicio del derecho de terceros, legalmente adquirido y en conformidad con lo dispuesto en la Ley General de Telecomunicaciones y con sujeción a las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+8.- La construcción de las obras deberá ejecutarse con sujeción estricta al proyecto aprobado y en conformidad a las leyes, reglamentos y ordenanzas pertinentes.
+9.- El plazo para iniciar la construcción de las obras de modificación, será de treinta días y para su terminación de sesenta días: asimismo, el plazo para iniciar el servicio, desde la nueva ubicación, será de noventa días. Todos estos plazos se contarán desde la fecha de la total tramitación del presente Decreto.
+10.- La concesionaria no podrá iniciar servicios, sin que sus obras e instalaciones hayan sido previamente autorizadas por la Subsecretaría; para estos efectos deberá solicitar, por carta certificada, que se verifique que dichas obras e instalaciones se encuentran correctamente ejecutadas y corresponden al proyecto aprobado.
+11.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que sean aplicables.
