@@ -1,0 +1,1 @@
+Modifique el Art. 14 No. 1 de la Ordenanza Local, dictado según decreto exento No. 1.765 de fecha 25.10.65, en lo que se refiere a los Derechos Municipales por permisos de subdivisión y loteo cuya tasa es de un 2% del avalúo fiscal, que deberá ser rebajado a un 1%, y un 1,5%, respectivamente.
