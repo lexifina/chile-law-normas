@@ -1,0 +1,1 @@
+Artículo 2°.- Esta corporación tendrá su domicilio en la comuna de _ _ _ _ _ _ _ _ _ _ _ _ _ _ _provincia de _ _ _ _ _ _ _ _ _ _ _ _ , Región _ _ _ _ _ _ _ _ _ Su duración será indefinida y el número de sus socios ilimitado.

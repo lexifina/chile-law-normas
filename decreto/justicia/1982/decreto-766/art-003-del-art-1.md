@@ -1,0 +1,1 @@
+Artículo 3°.- Las finalidades de _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ __ serán propender al bienestar de sus socios y sus familiares mediante el desarrollo de actividades sociales y culturales y el otorgamiento de beneficios mutuales o de asistencia social de acuerdo con sus posibilidades económicas.
