@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-2} Art. 1.o La exigencia ordenada en el artículo 23 no regirá respecto de las personas que a la fecha de vigencia de este Reglamento desempeñaren empleos públicos fiscales, semifiscales, municipales, o empresas o entidades autónomas del Estado, en cuanto a los cargos, funciones o comisiones que actualmente sirven.
