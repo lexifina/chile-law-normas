@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado
+Conforme a la facultad delegada en el dispositivo Nº 16 de la resolución 3.839 de 1998, otórgase la calidad de retenedor al Impuesto al Valor Agregado a don Guillermo Fernando Carmona Saldivia, Rut Nº 7.832.098-2, en conformidad con las normas, establecidas en la resolución Nº 3.839 del 26.06.98.
+La presente resolución regirá a contar del día 1º del mes siguiente al de la publicación en su extracto en el Diario Oficial por cuenta y costo del peticionario y se mantendrá vigente hasta el 30 de junio de 1999, siempre que se dé cabal cumplimiento a las obligaciones señaladas en la resolución Nº 3.839 de 1998. El incumplimiento de dichas obligaciones producirá la caducidad de esta resolución y la aplicación de las sanciones que fueren procedentes.
