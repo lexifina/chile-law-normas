@@ -1,0 +1,3 @@
+DISPONE QUE EL DIRECTOR GENERAL DE SALUD DICTARA UN NUEVO REGLAMENTO DE CALIFICACIONES DEL PERSONAL DEL SERVICIO A SU CARGO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
