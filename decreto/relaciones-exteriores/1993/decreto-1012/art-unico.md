@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio de Cooperación Económica y Tecnológica suscrito entre el Gobierno de la República de Chile y el Reino de los Países Bajos el 31 de Octubre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
