@@ -1,0 +1,1 @@
+Artículo 2°.- Los productores, elaboradores e importadores a que se refiere el inciso segundo del artículo 59° de este reglamento tendrán un plazo de 60 días a contar desde la fecha de publicación del presente reglamento para inscribir el producto que se encuentren comercializando.
