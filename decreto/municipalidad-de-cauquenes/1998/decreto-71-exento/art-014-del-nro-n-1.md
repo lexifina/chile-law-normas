@@ -1,0 +1,2 @@
+Art. 14.- Sin perjuicio de lo establecido en el artículo anterior, la Municipalidad podrá retirar la basura que exceda de la cantidad señalada, previa solicitud y pago adicional de este servicio.
+Los residuos industriales, comerciales y hospitalarios putrefactos, cuya recolección por el servicio municipal correspondiente no sea sanitariamente objetable, deberán ser retirados desde el interior de los locales en que producen.
