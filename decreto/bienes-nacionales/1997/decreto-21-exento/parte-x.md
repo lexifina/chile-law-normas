@@ -1,0 +1,3 @@
+1º.- Derógase el Decreto Nº 544, de 20 de agosto de 1996, del Ministerio de Bienes Nacionales.
+2º.- Nómbrase como Secretario Regional Ministerial de Bienes Nacionales Subrogante de la X Región de Los Lagos, para el caso de ausencia o impedimento del señor Secretario Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos, a don Alfonso Toloza Oyarzún, Jefe de la Oficina Provincial de Bienes Nacionales de Valdivia, Grado 8º E.U.R., de la Planta Directiva de este Ministerio de Bienes Nacionales, con residencia en Valdivia.
+3º.- Se deja constancia que, por razones de buen servicio, este nombramiento regirá a contar de la fecha del presente decreto.
