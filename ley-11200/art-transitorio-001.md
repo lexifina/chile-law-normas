@@ -1,0 +1,1 @@
+Artículo transitorio.- La presente ley regirá desde el 5 de Febrero de 1953, pero tendrán también derecho a acogerse a sus beneficios los empleados a que se refiere el artículo 1.o cuyos contratos hayan sido cancelados en el período de 90 días anteriores a dicha fecha".
