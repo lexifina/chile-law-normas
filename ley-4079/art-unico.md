@@ -1,0 +1,1 @@
+"Artículo único.- Desde la fecha en que la presente ley sea promulgada en el Diario Oficial, el departamento de Taltal pasará a formar parte del discrito jurisdiccional de la Corte de Apelaciones de la Serena".
