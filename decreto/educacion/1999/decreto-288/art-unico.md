@@ -1,0 +1,1 @@
+Artículo único: Introdúcese el siguiente inciso segundo nuevo, al artículo 144 del decreto supremo Nº 755, de Educación, de 1997, pasando el actual segundo a ser tercero: ''No obstante lo anterior, el Ministerio de Educación podrá también aceptar como garantía por el anticipo, boleta de garantía bancaria tomada a su favor por el contratista que ejecutará la respectiva obra''.
