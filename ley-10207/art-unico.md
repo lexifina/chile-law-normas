@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia, y para todos los efectos legales, en la hoja de servicios del ex teniente coronel de Intendencia en retiro, don Luis Silva Román, los 8 años y 11 meses que prestó servicios como Contador en el Departamento de Obras Militares del Ministerio de Defensa Nacional.
