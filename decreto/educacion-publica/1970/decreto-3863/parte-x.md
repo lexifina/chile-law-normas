@@ -1,0 +1,1 @@
+1.- A partir del presento año, extiéndese a los alumnos de 3° y 4° años básicos de Enseñanza Fiscal y Particular, la promoción automática establecida para los alumnos de 2° año en el número 2° del decreto N°27.954, de 7 de Diciembre de 1965.
