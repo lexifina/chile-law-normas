@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Los procesos que se encontraren pendientes por delitos contemplados en las disposiciones derogadas por esta ley, continuarán siendo conocidos por el tribunal que fuere competente, con arreglo al procedimiento que corresponda, si los hechos investigados pudieren constituir delitos contemplados en otras leyes.

@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Si en virtud de lo dispuesto en el artículo anterior fuere aplicable un procedimiento que exigiere requerimiento, éste se entenderá efectuado por el solo ministerio de la ley.
