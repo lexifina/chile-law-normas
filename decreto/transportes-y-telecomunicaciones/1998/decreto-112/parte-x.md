@@ -1,0 +1,1 @@
+Cadúcase la concesión de radiodifusión sonora en amplitud modulada otorgada a don Marcelo Omar Díaz Flores, otorgada por decreto supremo Nº6 de 9 de enero de 1990, del Ministerio de Transportes y Telecomunicaciones.
