@@ -1,0 +1,1 @@
+Artículo Primero: Apruébase el nuevo Plan Regulador Comunal de La Reina, conforme a lo establecido en la Memoria Explicativa, Estudio de Factibilidad de Agua Potable y Alcantarillado, Ordenanza Local y Planos denominados LR01-01 y LR05-01 de Vialidad, confeccionados por la Municipalidad de La Reina, antecedentes que por la presente Resolución se aprueban.
