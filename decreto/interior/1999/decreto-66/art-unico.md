@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, a doña Ida Almonacid Reyes, Rut. 3.934.981-7, con domicilio en la comuna de Puerto Varas, una pensión equivalente a dos ingresos mínimos mensuales, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo se imputará al Item ''Jubilaciones, Pensiones y Montepíos'' del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
