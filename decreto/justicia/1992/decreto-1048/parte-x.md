@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica de la corporación denominada "Obra San Pío Décimo", concedida por Decreto Nº1.600, de 12 de Julio de 1933, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad cuya personalidad jurídica se cancela. pasarán al "Arzobispado de Santiago".
+3.- La entrega material de los bienes a la beneficiaria señalada en el párrafo anterior se hará por el Sr. Intendente de la Región Metropolitana, bajo inventario valorado, que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario y del acta de entrega al Ministerio de Justicia.
