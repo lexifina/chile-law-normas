@@ -1,0 +1,2 @@
+DECLARA FERIA INTERNACIONAL Y HABILITA RECINTO FERIAL A LA II BIENAL INTERNACIONAL DE ANTICUARIOS Núm. 150 exento.- Santiago, 23 de Agosto de 1995.- Vistos: la solicitud de la Fundación "Hogares de Menores La Promesa", de fecha 30 de Mayo de 1995, y sus antecedentes, y lo dispuesto en el Decreto de Hacienda N° 159, de 1979; en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República,
+Decreto:
