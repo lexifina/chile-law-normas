@@ -1,0 +1,1 @@
+Sustitúyese en el decreto exento de Hacienda Nº29 de 3 de febrero de 1999, publicado en el Diario Oficial con fecha 8 de febrero de 1999, el número ''23'', las dos veces en que aparece, correspondiente al punto habilitado Paso Monte Dinero, por el número ''24''.
