@@ -1,1 +1,0 @@
-Artículo transitorio La Superintendencia de Bancos cumplirá por primera vez la obligación que le impone el inciso segundo del artículo 1.o dentro de los treinta días siguientes a la publicación de esta ley en el Diario Oficial.
