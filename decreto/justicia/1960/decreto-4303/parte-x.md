@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la "Federación Nacional de Instituciones de Enseñanza Técnica o Especial dependientes de la Autoridad Eclesiástica, Fide Técnica", con domicilio en Santiago.
+2º Apruébanse los estatutos por los cuales se ha de regir dicha federación, en los términos de que da constancia la escritura pública otorgada ante el notario de Santiago don Francisco Pérez Errázuriz, suplente del titular don Javier Echeverría Vial, con fecha dieciséis de Febrero de mil novecientos sesenta, y modificada ante este último, con fecha seis de Julio en curso.
