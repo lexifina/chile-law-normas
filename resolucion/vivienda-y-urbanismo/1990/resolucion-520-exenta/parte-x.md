@@ -1,0 +1,24 @@
+1°.- Acógense los reclamos interpuestos por las personas que se individualizan en nómina adjunta, e inclúyaselas en las nóminas respectivas de postulantes seleccionados para el goce del Subsidio Habitacional correspondiente al segundo llamado 1989 del Sistema General Unificado de Subsidio Habitacional, aprobadas por resolución exenta No. 3.882, de este Ministerio, de 1989.
+2°.- Modifícanse las nóminas de postulantes seleccionados para el goce del Subsidio Habitacional correspondiente al segundo llamado 1989 del Sistema General Unificado de Subsidio Habitacional, aprobadas por resolución exenta No.
+3.882, de este Ministerio, de 1989, publicadas en el Diario La Nación del día 11 de noviembre de 1989, en el sentido de excluir de la lista de la región que se indica, a la persona que a continuación se individualiza, e incluirla en la lista correspondiente a la región que se menciona:
+Nombre del Postulante Tramo Región Región
+Beneficiado de exclusión de inclusión
+Goic Jiménez, Margarita Zulema 3 Metropolitana XII
+3°.- Como consecuencia de lo dispuesto en el número 1° de esta resolución, auméntase en dos (2), el número de postulantes seleccionados para el goce del Subsidio Habitacional correspondiente al segundo llamado 1989 del Sistema General Unificado de Subsidio Habitacional, quedando en definitiva en 9.313 la cifra indicada en el número 1° de la resolución exenta No. 3.882, de este Ministerio, de 1989, modificada por resoluciones exentas No. 4.462, de 1989; No. 33 y No. 343, de 1990, todas de este Ministerio, cantidad que se distribuye de la siguiente forma, según tramo de valor de vivienda:
+Tramo de Valor de Vivienda Número de Postulantes
+Seleccionados
+Hasta 400 UF 6.589
+Más de 400 y hasta 900 UF 1.931
+Más de 900 y hasta 2.000 UF 793
+4°.- Déjase constancia que al incluir en las nóminas de selección a los postulantes a que se refiere el número anterior, aumenta en 280 UF.- el monto de recursos comprometidos para el financiamiento del subsidio directo para la atención de los postulantes seleccionados para el segundo llamado 1989 del Sistema General Unificado de Subsidio Habitacional, quedando en definitiva fijado dicho monto total en el equivalente a 1.284.120 UF, monto que se distribuye de la siguiente forma, según tramo de valor de vivienda:
+Tramo de Valor de Vivienda Monto de Recursos Comprometidos
+Hasta 400 UF 958.630
+Más de 400 y hasta 900 UF 240.640
+Más de 900 y hasta 2.000 UF 84.850
+Dichas cifras exceden en 280 UF el monto total de recursos fijado en el número 2° de la resolución exenta No. 2.669, de este Ministerio, de 1989, en la forma en que este fue modificado por resoluciones exentas No. 33 y No. 343, también de este Ministerio, de 1990.
+5°.- Como consecuencia de lo señalado en el párrafo anterior, modifícase la resolución exenta No. 2.669, de este Ministerio, de 1989, en el sentido de aumentar a 1.284.120 UF el monto de recursos presupuestarios fijado en el número 2° de dicha resolución, siendo esta la cantidad que efectivamente se podrá destinar a la atención de los postulantes del segundo llamado 1989 del Sistema General Unificado de Subsidio Habitacional, redistribuyéndose según tramo de valor de vivienda en la forma indicada en el número precedente.
+6°.- Los recursos presupuestarios adicionales que compromete la presente resolución, ascendentes a 280 UF, se imputarán al tercer llamado 1989 del Sistema General Unificado de Subsidio Habitacional, formulado por resolución exenta No. 3.935, de este Ministerio, de fecha 10 de noviembre de 1989, publicada en el Diario Oficial del 13 de noviembre de 1989, descontándose dicho monto de los recursos presupuestarios destinados al tramo de valor de vivienda de más de 900 y hasta 2.000 UF
+7°.- Déjase constancia que la incorporación de las dos personas individualizadas en la nómina a que se refiere el número 1° de esta resolución, a la respectiva nómina de postulantes seleccionados; y, la modificación dispuesta en el número 2° de esta resolución, no afecta los puntajes de corte correspondientes al último postulante seleccionado conforme a las nóminas aprobadas por resolución exenta No. 3.882, de este Ministerio, de 1989.
+8°.- Como consecuencia de lo dispuesto en la presente resolución, modifícase la distribución regional por tramos de valor de vivienda, fijada en el número 5° de la resolución exenta No. 3.882, de este Ministerio, de 1989, modificada por resolución exenta No. 4.462, de 1989 y por resoluciones exentas No. 33 y No. 343, de 1990, todas ellas de este Ministerio, la que en definitiva quedará fijada cómo sigue:
+(VER DIARIO OFICIAL DEL 02.03.1990)
+9°.- Transcríbase la presente resolución a los SERVIU de la VIII Región del Biobío, XII Región de Magallanes y Antártica Chilena, Región Metropolitana, y comuníquese lo dispuesto en ella a las personas que se individualizan en los números 1° y 2° de esta resolución.
