@@ -1,0 +1,1 @@
+1.- Promúlgase la aprobación de la modificación Nº2 al Plan Regulador Comunal de Lo Barnechea que comprende la modificación de los artículos 10º, 11º, 13º, 15º, 18º, 19º, 20º, 24º, 28º, 29º, 30º, 31º, 33º, 36º, 48º y 55º de la Ordenanza del Plan Regulador Comunal de Lo Barnechea.
