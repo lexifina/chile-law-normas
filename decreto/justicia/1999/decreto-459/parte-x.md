@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Ayuda a la Comunidad Casa de Acogida del Amor Misericordioso'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 1 de junio, y 28 de diciembre de 1998, y 24 de marzo de 1999, otorgadas en la Notaría Pública de Santiago, de don René Benavente Cash.
