@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica de la corporación denominada "Asociación Nacional de Obreros del Seam - Corfo", con personalidad jurídica concedida por Decreto Supremo No. 2.602, del Ministerio de Justicia, de fecha 02 de noviembre de 1966, y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Estado, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Secretario Regional Ministerial de Bienes Nacionales de la Región Metropolitana, se hará cargo de los bienes existentes a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
