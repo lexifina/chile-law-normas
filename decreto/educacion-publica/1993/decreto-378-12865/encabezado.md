@@ -1,0 +1,2 @@
+DESIGNA REPRESENTANTES DEL PRESIDENTE DE LA REPUBLICA ANTE LAS JUNTAS DIRECTIVAS DE LAS UNIVERSIDADES E INSTITUTO PROFESIONAL QUE SEÑALA Núm 378.- Santiago, 19 Julio 1993.- Visto: Lo dispuesto en los D.F.L. N°s. 148, 156 y 161, todos de 1981; Decretos Supremos de Educación N°s. 655, de 1990;
+16, de 1991 y 142, de 1992; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
