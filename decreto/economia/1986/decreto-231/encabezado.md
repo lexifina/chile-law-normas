@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 231.- Santiago, 16 de Julio de 1986.- Visto: El oficio No. 7618-400, de 11 de Junio de 1986, del Instituto Nacional de Normalización; el oficio No. 3201, de 09 de Julio de 1986, de la Superintendencia de Electricidad y Combustibles; la Ley No. 18.410; lo dispuesto en el DFL No. 1, de 1978, del Ministerio de Minería; en el artículo 20° del decreto ley No. 3.001, de 1979; en el decreto reglamentario No. 132, de 1979, de Minería, modificado por el decreto No. 541, de 1980, de Economía, Fomento y Reconstrucción; y la facultad que me concede el artículo 32°, No. 8 de la Constitución Política,
+Decreto:
