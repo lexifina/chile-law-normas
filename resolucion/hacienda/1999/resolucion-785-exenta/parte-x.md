@@ -1,0 +1,4 @@
+1.- Autorizar a los contribuyentes para presentar, a través de Internet, las declaraciones de impuestos que deben efectuarse en el Formulario Nº29.
+2.- Para estos efectos los interesados que presenten declaraciones que involucran pago, deberán, previamente, suscribir un mandato de Pago Automático de Cuentas (PAC) con alguna de las instituciones autorizadas para recibir el pago de los impuestos.
+3.- Para todos los efectos legales, se considerará que el contribuyente ha cumplido con la obligación de presentar la declaración, en la fecha en que la institución indicada por él en la Instrucción de Cargo, efectúe el cargo correspondiente.
+4.- La presente resolución regirá a contar del 1º de febrero de 1999, respecto de todas las declaraciones presentadas en el Formulario Nº29, a través de Internet.-
