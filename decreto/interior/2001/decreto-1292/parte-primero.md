@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el Artículo Primero del decreto supremo Nº 3.875, de Interior, de 27 de diciembre de 2000, eliminándose de su texto las expresiones "... que se financiará con cargo a los recursos consultados en la asignación 25-33-030 de la referida norma legal, ...".
