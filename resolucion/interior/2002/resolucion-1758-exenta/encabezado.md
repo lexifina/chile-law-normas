@@ -1,0 +1,6 @@
+AUTORIZA A FUNDACION DE SEÑORAS DE OFICIALES DE LA FUERZA AEREA DE CHILE PARA EFECTUAR RIFA
+Núm. 1.758 exenta.- Santiago, 6 de septiembre de 2002.- Vistos: Lo solicitado por la Fundación de Señoras de Oficiales de la Fuerza Aérea de Chile, mediante presentación de 30.07.02, y Carta Nº 396/02 de 23.08.02., y lo dispuesto en los decretos supremos Nºs. 955/74 y 969/75, del Ministerio del Interior; el texto actualizado de la resolución Nº 55/92 de la Contraloría General de la República, y en ejercicio de las facultades que me otorga el artículo 2º de la ley Nº 19.175;
+Considerando:
+1º Lo establecido en los estatutos de la entidad solicitante, principalmente en lo que respecta a su finalidad, que dice relación con financiar, entre otras, actividades de apoyo, colaboración, de salud, a favor del personal en servicio activo como en retiro y de sus respectivos grupos familiares y que se encuentren afectados por enfermedades graves o una difícil situación económica.
+2º Que en atención a lo señalado en el considerando anterior, y que se trata de una entidad dedicada a la beneficencia, la Fundación mencionada en los Vistos cumple con los requisitos establecidos en el artículo 1º del decreto Nº 955/74 del Ministerio del Interior, para realizar rifas o sorteos.
+R e s u e l v o:
