@@ -1,0 +1,1 @@
+Agrégase en el número 7, de la letra A, de la Resolución No. 379, de 04 de Diciembre de 1991, a continuación de la palabra "Internacional", eliminando el punto (.), la expresión "y de Técnica Tributaria.".
