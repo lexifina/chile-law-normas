@@ -1,0 +1,4 @@
+1.- Apruébase la Enmienda al Artículo 13 Antejardines de la Ordenanza Local del Plan Regulador Comunal de Copiapó.
+2.- Apruébase la Modificación del Plan Regulador Comunal de Copiapó, Zona B1 - Sector Pueblo San Fernando; el Cambio de Clasificación de la Zona C - Sector Candelaria y Los Carrera a Zona B; y el Traslado de la Apertura calle Conrado Araya entre Los Carrera y avenida Circunvalación a 100 metros al Nor-poniente de avenida Luis Flores.
+3.- Publíquese en el Diario Oficial los actos administrativos que promulgan la aprobación, la Enmienda a la Ordenanza Local y las Modificaciones al Plan Regulador Comunal de Copiapó. Estas entrarán en vigencia al momento de su publicación en el Diario Oficial.
+4.- Archívese en el Conservador de Bienes Raíces de Copiapó los Planos y la Modificación de la Ordenanza Local del Plan Regulador Comunal de Copiapó.
