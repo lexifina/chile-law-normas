@@ -1,0 +1,1 @@
+Los infrascritos Jean H. Thierry, Cónsul Jeneral de Su Majestad el Rei de Dinamarca en Valparaiso i Federico Fuga Borne, Ministro de Relaciones Esteriores de Chile, debidamente autorizados para el efecto, han convenido en el siguiente Artículo Adicional al Tratado de Comercio i Navegacion firmado el 4 de Febrero de 1899 en Berlin entre Dinamarca, i Chile.
