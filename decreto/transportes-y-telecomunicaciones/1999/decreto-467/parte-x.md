@@ -1,0 +1,5 @@
+1. Modifícase la concesión de Servicio Público Telefónico otorgada a la empresa Comunicación y Telefonía Rural S.A., Nº 96.756.060-5, con domicilio en calle Nueva Tajamar Nº 481, oficina 2102, Torre Norte, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para instalar, operar y explotar un teléfono público y líneas de abonado en la localidad de Santa Luisa, en reemplazo de la localidad de Miraflores, ubicada en la VIII Región.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. El plazo para iniciar la construcción de las obras, para su término y el plazo para iniciar el servicio será el considerado en el decreto supremo Nº 147 de 1998, contados desde la publicación del presente decreto.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
