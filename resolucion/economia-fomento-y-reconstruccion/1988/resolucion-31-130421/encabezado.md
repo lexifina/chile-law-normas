@@ -1,0 +1,4 @@
+AUTORIZA EXISTENCIA Y APRUEBA ESTATUTOS A COOPERATIVA DE SERVICIOS DE VERANEO RANCHO EUGENIA LTDA.
+(Resolución)
+Núm. 31.- Santiago 19 de Abril de 1988.- Vistos: Los antecedentes adjuntos, lo informado por el Departamento de Cooperativas y lo dispuesto en los artículos 13 y 132 de la Ley General de Cooperativas, en la ley No. 16.436, en el decreto supremo de Economía No. 505, de 1966, y en la resolución No. 600, de 1977 de la Contraloría General de la República,
+Resuelvo:
