@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial, transcríbase a las unidades municipales, a quienes corresponda y archivese. - Gonzalo Lizasoaín Mitrano, Coronel, Alcalde.- María Paulina Díaz Oddo, Secretaria Municipal y Alcaldía.
