@@ -1,6 +1,6 @@
 1.- Fíjanse los siguientes valores por cada carilla tamaño oficio o menor de los documentos que deban proporcionarse a particulares por la Secretaría y Administración General del Ministerio de Justicia:
-a) Certificado de vigencia de personalidad jurídica u otras certificaciones relativas a corporaciones y fundaciones, $ 520.
-b) Copias fotostáticas, mimeografiadas, en papel hectográfico o mecanografiadas de reglamentos, decretos, resoluciones, estatutos de personas jurídicas y documentos en general, $ 100.
+a) Certificado de vigencia de personalidad jurídica u otras certificaciones relativas a corporaciones y fundaciones, $ 540.
+b) Copias fotostáticas, mimeografiadas, en papel hectográfico o mecanografiadas de reglamentos, decretos, resoluciones, estatutos de personas jurídicas y documentos en general, $ 110.
 2.- Autorízase a la Secretaría y Administración General del Ministerio de Justicia para reajustar estos valores en las mismas fechas y porcentajes de la variación que experimente el Indice de Precios al Consumidor (IPC), fijada por el Instituto Nacional de Estadísticas, los cuales serán comunicados por resolución afecta al trámite de Toma de Razón, debidamente refrendada por el Ministerio de Economía, Fomento y Reconstrucción.
 3.- Los valores que se perciban por este concepto se recaudarán por la Oficina de Presupuestos de la Secretaría y Administración General del Ministerio de Justicia, se depositarán en una cuenta corriente del Banco del Estado de Chile, pasarán a formar parte de los recursos propios del Servicio y serán utilizados para financiar parte de sus gastos de operación.
 4.- El presente decreto empezará a regir a contar de la fecha de su publicación en el Diario Oficial.
