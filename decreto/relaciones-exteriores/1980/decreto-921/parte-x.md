@@ -1,0 +1,1 @@
+Apruébase el Acuerdo concertado por Cambio de Notas entre los Gobiernos de la República de Chile y la República de Brasil, en Montevideo, el 12 de Agosto de 1980, sobre Revisión de los Compromisos derivados del Programa de Liberación del Tratado que instituyó la Asociación Latinoamericana de Libre Comercio.
