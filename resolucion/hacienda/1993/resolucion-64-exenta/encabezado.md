@@ -1,4 +1,9 @@
-DISPONE OBLIGACION DE PRESENTAR DECLARACION JURADA SOBRE DIVIDENDOS DISTRIBUIDOS, POR LAS SOCIEDADES ANONIMAS Y EN COMANDITA POR ACCIONES A SUS ACCIONISTAS Y POR QUIENES POSEAN ACCIONES EN CUSTODIA, ASIMISMO INFORMAR SOBRE LOS TENEDORES DE ACCIONES DE PRIMERA EMISION
+DISPONE OBLIGACION DE PRESENTAR DECLARACION JURADA
+SOBRE DIVIDENDOS DISTRIBUIDOS, POR LAS SOCIEDADES
+ANONIMAS Y EN COMANDITA POR ACCIONES A SUS ACCIONISTAS Y
+POR QUIENES POSEAN ACCIONES EN CUSTODIA, ASIMISMO
+INFORMAR SOBRE LOS TENEDORES DE ACCIONES DE PRIMERA
+EMISION
 Santiago, 11 de Enero de 1993.- Hoy se ha resuelto lo que sigue:
 Núm. 64 Ex.- Vistos: Lo dispuesto en los artículos 1° y 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Art. 1° del D.F.L. N° 7, del Ministerio de Hacienda, publicado en el Diario Oficial el 15 de Octubre de 1980; el artículo 6°, letra A N° 1, del Código Tributario, contenido en el D.L. N° 830, de 1974, y en las letras a) y b) del artículo 101 de la Ley sobre Impuesto a la Renta, y
 Considerando:
