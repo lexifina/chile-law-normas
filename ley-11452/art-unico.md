@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios del señor Carlos Henríquez Cornich, 2 años y 9 meses que sirvió como inspector ad honorem en el Instituto Nacional, de Santiago.
