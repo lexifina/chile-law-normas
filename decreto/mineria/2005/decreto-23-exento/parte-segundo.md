@@ -1,0 +1,1 @@
+Artículo segundo: Exímese a los vehículos singularizados en el artículo precedente, a excepción del asignado a la Secretaría Regional Ministerial de la XI Región, de la obligación de uso del disco distintivo estatal.
