@@ -1,0 +1,1 @@
+1.- Aplíquese a la selección de los llamados a Postulación que se efectúen durante el año 2005, correspondientes a los Programas de Vivienda Social Dinámica sin Deuda y al Fondo Concursable para Proyectos Habitacionales Solidarios, en todas las comunas de la XII Región, el puntaje máximo promedio CAS Nacional; esto es 543 puntos.
