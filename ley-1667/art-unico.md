@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para invertir hasta la suma de cincuenta mil pesos en atender a las necesidades orijinadas por la epidemia de viruelas i otras enfermedades infecciosas.
