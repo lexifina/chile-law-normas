@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Gestión Ambiental y Ordenamiento Territorial Regional en la IX Región" adoptado por Cambio de Notas de fechas de 14 de octubre y 14 de noviembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
