@@ -1,0 +1,1 @@
+Artículo 24°._ Para solicitar los beneficios de carácter médico, los afiliados no requieren de un período de afiliación mínimo; éstos podrán otorgarse desde el momento de aceptada la solicitud de afiliación.

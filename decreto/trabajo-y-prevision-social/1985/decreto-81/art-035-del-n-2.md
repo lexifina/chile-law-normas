@@ -1,0 +1,1 @@
+Artículo 35°._ El derecho a solicitar cualquier beneficio que conceda el Servicio, caducará transcurrido un lapso de 3 meses, contado desde la fecha en que se produzca el hecho constitutivo de la causal que se invoque para solicitarlo.
