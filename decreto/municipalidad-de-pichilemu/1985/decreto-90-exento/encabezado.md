@@ -1,0 +1,4 @@
+MODIFICA PLANO REGULADOR COMUNAL DE PICHILEMU
+Num. 90 exento.- Pichilemu, 07 de marzo de 1985.- Considerando: La necesidad de reactualizar el Plan Regulador Comunal, en el sentido de establecer algunas exigencias o exenciones en materia de estacionamientos a los edificios que se construyan acogidas o no a la Ley de Propiedad Horizontal y;
+Vistos: El DS Nº 145 del 13.09.84, que dispone el reemplazo del Art, 480 de la Ordenanza General de Construcciones y Urbanización relativo a Estacionamientos; el Ord. Nº 203 del 01.03.85 de la SEREMI de Vivienda y Urbanismo VI Región, que instruye sobre la modificación del Plan Regulador Comunal; la Circular D.D.U. Nº 2 de fecha 18.02.85, que ordena la actualización de los Planos Reguladores; el DFL Nº 458, Ley General de Urbanismo y Construcciones y en uso de las atribuciones que me confiere el Art. 12 del decreto ley Nº 1.289, Org nico de Municipalidades.
+Decreto:
