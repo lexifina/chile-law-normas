@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el encabezado y el artículo primero del decreto supremo Nº 734, de 1999, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido que el nombre de la concesionaria es: Gasoducto Atacama Compañía Limitada.
