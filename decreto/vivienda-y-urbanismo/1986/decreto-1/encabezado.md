@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE NEGRETE, SECTOR COIGUE
+Santiago, 07 de Enero de 1986.- Hoy se decretó lo que sigue:
+Núm. 1.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391 y 12° letra i) del DL N° 1.305, de 1976; los artículos 44°, 45° y 48° del DFL N° 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio N° 110, de 03 de Octubre de 1985, de la I. Municipalidad de Negrete; el Ordinario N° 1.173, de 04 de Noviembre de 1985, de la Secretaría Ministerial de Vivienda y Urbanismo VIII Región del Bío; los Ordinarios N° 422 y N° 473, de 21 de Noviembre de 1985, y 20 de Diciembre de 1985, respectivamente, ambos de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
