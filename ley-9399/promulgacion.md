@@ -1,0 +1,2 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo, promúlguese y llévese a efecto como ley de la República.
+Santiago, veintitrés de Septiembre de mil novecientos cuarenta y nueve.- GABRIEL GONZALEZ VIDELA.- Juan B. Rossetti.
