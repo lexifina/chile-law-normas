@@ -1,0 +1,3 @@
+DEJA SIN EFECTO DECRETOS EXENTOS NUMEROS 36 Y 103, DE 1992 Y 154, DE 1993, Y DESIGNA A DON ALVARO CLARKE DE LA CERDA COMO TITULAR, Y A DON PABLO SERRA BANFI EN CALIDAD DE SUPLENTE, ANTE LA COMISION PREVENTIVA CENTRAL. DESIGNA A DON DANIEL YARUR ELSACA COMO INTEGRANTE DE LA COMISION RESOLUTIVA
+Núm. 40 exento.- Santiago, 13 de Abril de 1994.- Vistos: Lo dispuesto en los artículos 6°, 10 y 16, del Decreto Ley N° 211, de 1973, modificados por los N°s. 13 y 20, respectivamente, del artículo 1°, del Decreto Ley N° 2.760, de 1979; y los Decretos Exentos de Hacienda N°s. 36 y 103, de 1992, y 154 de 1993,
+dicto el siguiente, Decreto:
