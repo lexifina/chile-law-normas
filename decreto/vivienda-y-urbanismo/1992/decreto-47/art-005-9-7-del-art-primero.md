@@ -1,0 +1,1 @@
+Artículo 5.9.7. Los edificios que consulten instalaciones interiores tales como teléfonos o televisión por cable, deberán contemplar ductos independientes para contener los cables, cuya sección admita la prestación de dichos servicios por más de un proveedor.
