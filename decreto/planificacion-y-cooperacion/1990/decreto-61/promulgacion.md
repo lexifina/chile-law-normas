@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Sergio Molina Silva, Ministro de Planificación y Cooperación. El presente documento es copia fiel del original.- Alfonso Laso Barros, Subsecretario de Planificación y Cooperación (S).
