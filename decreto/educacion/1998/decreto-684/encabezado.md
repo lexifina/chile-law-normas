@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DE LEY N°19.532, QUE CREA EL REGIMEN DE JORNADA ESCOLAR COMPLETA DIURNA Y DICTA NORMAS PARA SU APLICACION
+Núm. 684.- Santiago, 14 de diciembre de 1998.- Considerando: Que es necesario permitir que los establecimientos educacionales que opten por ingresar gradualmente a la jornada escolar completa diurna puedan hacerlo tanto desde el nivel, ciclo, subciclo o grado superior que posean en forma descendente o desde el nivel, ciclo, subciclo o grado inferior en forma ascendente, y
+Visto: Lo dispuesto en la ley N°18.956; ley N°18.962, Orgánica Constitucional de Enseñanza; ley N°18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; ley N°19.532, que Crea el Régimen de Jornada Escolar Completa Diurna y Dicta Normas para su Aplicación; decreto supremo N°755, de Educación, de 1997; y, los artículos 32 N°8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
