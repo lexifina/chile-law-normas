@@ -1,0 +1,2 @@
+Por Resolución Nº 712, de 25 de mayo de 1998, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, declárase la caducidad de las Resoluciones Nº 925 de 1995 y Nº 910 de 1997, de esta Subsecretaría, que autorizaron a SOCIEDAD ARMADORES PESQUEROS PORVENIR LTDA., para operar la nave ''Isla López'', matrícula 1869, por no haber iniciado actividades dentro del plazo que tenía para ello, en virtud de lo señalado en el Art. 143 letra b), del D.S.
+Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
