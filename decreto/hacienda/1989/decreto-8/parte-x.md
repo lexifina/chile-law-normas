@@ -1,0 +1,2 @@
+Las pensiones de los regímenes previsionales a que se refieren los artículos 14 del decreto ley No. 2.448 y 2° del decreto ley No. 2.547, ambos de 1979, deberán reajustarse, a contar del 1º de enero de 1989, en el siguiente porcentaje: 9,4%.
+El porcentaje de reajuste fijado en el inciso anterior, en lo que respecta a las pensiones afectas al sistema del artículo 2° del decreto ley No. 2.547, de 1979, deberá otorgarse con sujeción a lo establecido en la ley No. 18.694.
