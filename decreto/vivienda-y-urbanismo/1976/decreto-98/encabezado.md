@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE ZAPALLAR Y CACHAGUA Y SU CORRESPONDIENTE ORDENANZA LOCAL Y FIJASE NUEVO LIMITE URBANO
+Santiago, 26 de Marzo de 1976.- Hoy se decretó lo que sigue:
+Núm. 98.- Vistos: Lo dispuesto en los artículos 2° y 9° de la ley N°16.391, y 12° letra i), del DL. N°1.305, de 1976; artículos 91°, 92°, 93°, 95°, 97° y 102° del D.S. N° 880, de 1963, de Obras Públicas, Ley General de Construcciones y Urbanización; artículo 550° de la Ordenanza General de Construcciones y Urbanización, modificado por el D.S. N°562 (V. y U.), de 28 de Octubre de 1974; el decreto alcaldicio N°8, de 20 de Marzo de 1975, de la I. Municipalidad de Zapallar, dictado en uso de las facultades otorgadas por el D.L. N°25, de 1973; el oficio ordinario N°195, de 25 de Febrero de 1976, de la División de Desarrollo Urbano, y los demás antecedentes que se acompañan,
+Decreto:
