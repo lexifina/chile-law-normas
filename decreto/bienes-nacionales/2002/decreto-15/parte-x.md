@@ -1,0 +1,2 @@
+La subrogación del cargo de la División Administrativa, será ejercida en primer lugar por doña Pamela Sepúlveda Rodríguez (RUT 10.437.698-3), actual Jefa de Departamento, Grado 5º EUR; y en segundo lugar por doña Graciela Avalos Castro (RUT 7.579.058-9), actual Jefa de la División de Planificación y Presupuesto, Grado 3º EUR; ambas de la Planta de Directivos del Ministerio de Bienes Nacionales.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar del 1 de febrero de 2002, sin esperar la total tramitación del mismo.
