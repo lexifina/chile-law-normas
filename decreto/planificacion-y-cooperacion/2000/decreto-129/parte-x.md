@@ -1,0 +1,3 @@
+1° Acéptase, a contar del 1° de abril de 2000, la renuncia voluntaria presentada por don Luis Hugo Pérez Villalobos (RUT N°6.520.929-2), Secretario Regional Ministerial, grado 4°de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación XI Región de Aysén del General Carlos Ibáñez del Campo (Coyhaique).
+2° El señor Pérez Villalobos reasumirá su cargo grado 9° de la Planta Profesional del Servicio Nacional de Turismo, a contar de la fecha antes indicada.
+3° Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
