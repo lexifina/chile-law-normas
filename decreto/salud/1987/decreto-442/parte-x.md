@@ -1,1 +1,0 @@
-Suspéndese la aplicación de lo dispuesto en el No. 2 del decreto supremo No. 164 de 1986, del Ministerio de Salud, en lo que se refiere a la obligación de difundir la banda sonora de la advertencia relativa al efecto del tabaco.
