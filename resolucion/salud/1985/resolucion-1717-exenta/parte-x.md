@@ -6,8 +6,8 @@ Grupo D 80% contribución
 La atención del parto tendrá una contribución del 90% para el Grupo C y un 80% para el Grupo D.
 Por su parte, las prestaciones codificadas en el grupo 19, subgrupo 01, prestación 023 Hemodiálisis con insumos incluidos; prestación 024 Hemodiálisis sin insumos; prestación 025 Peritoneodiálisis (incluye insumos); y prestación 026 Peritoneodiálisis continua en paciente crónico (adultos o niños), (tratamiento mensual), tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D).
 Esta contribución especial para los afiliados pertenecientes a los Grupos C y D se efectuará solamente para aquellos que no se encuentren acogidos a los beneficios del decreto ley Nº1.772 de 1977, o el artículo 7º transitorio del decreto supremo Nº369 de 1985, del Ministerio de Salud.
-Las prestaciones que a continuación se indican, y que resuelven enfermedades graves, tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D) y en las siguientes condiciones:
-PRESTACIONES CARDIOQUIRURGICAS
+Las prestaciones que se otorguen a las personas de 65 o más años de edad tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D). Lo anterior se aplicará igualmente en el caso de las prótesis que no estén incluidas en el valor de la prestación de acuerdo al arancel.
+Las prestaciones que a continuación se indican, y que resuelven enfermedades graves, tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D) y en las siguientes condiciones: PRESTACIONES CARDIOQUIRURGICAS
 Con Circulación Extracorpórea
 1703061 De Complejidad Mayor: incluye reemplazo
 valvular múltiple, tres o más puentes
@@ -67,20 +67,7 @@ ATENCION DE URGENCIA AL GRAN QUEMADO
 Considera las siguientes categorías de pacientes: Quemado con Compromiso Respiratorio, Quemado Grave, Quemado Crítico y Quemado con Sobrevida Excepcional. Esta categorización se realiza mediante la asignación de un índice de gravedad al ingreso del paciente, determinado a través de parámetros tales como: porcentaje de superficie quemada, nivel de compromiso sistémico, grado de complicaciones, etc.
 ATENCION DE URGENCIA AL PACIENTE CON TRAUMA COMPLEJO
 Se considera como Paciente con Trauma Complejo aquel individuo que como consecuencia de un traumatismo agudo (exposición intencional o accidental a energía mecánica, térmica, eléctrica o química) sufre múltiples lesiones que comprometen uno más segmentos corporales, con repercusión en la condición fisiológica y con riesgo de muerte.
-PRESTACIONES PARA EL ADULTO MAYOR (65 años o más)
-1202057 Retinopatía proliferativa (diabética,
-hipertensiva, Eales y otras),
-panfotocoagulación (trat. completo)
-1202164 Facoéresis extracapsular con implante de
-lente intraocular (incluye el valor de la
-prótesis)
-1703153 Implantación de marcapaso c/electrod.
-intraven. o epicárdico (incluye el valor
-de la prótesis)
-2104228 Endoprótesis parcial c/s cementación
-(cualquier técnica) (incluye prótesis)
-2104229 Endoprótesis total de cadera (incluye
-prótesis)
+PARRAFO SUPRIMIDO
 La contribución estatal de 100% afecta a la totalidad de las prestaciones otorgadas, lo que incluye hospitalización, exámenes, procedimientos diagnósticos y terapéuticos, medicamentos e insumos asociados a las intervenciones quirúrgicas antes señaladas.
 Asimismo, tendrán una contribución estatal de 100% para todos los grupos (A, B, C y D) los siguientes tratamientos:
 PRESTACIONES DEL GRUPO QUIMIOTERAPIA
@@ -166,7 +153,7 @@ ATENCION ODONTOLOGICA
 2.2. En la atención que se preste en los Consultorios de Especialidades, la contribución estatal será de un 100% para los grupos A y B, 90% para el grupo C y 80% para el grupo D, respecto de los productos incluidos en el Formulario Nacional de Medicamentos, aprobado por decreto supremo Nº 2.309, de 1994, del Ministerio de Salud, salvo que en éste no se contemple el medicamento específico que se requiere para el tratamiento de la enfermedad, en cuyo caso se aplicarán los porcentajes respecto del costo de reposición.
 2.3. En la atención que se entregue a enfermos hospitalizados, la contribución estatal será de un 100% para los grupos A y B, de un 60% para el grupo C y de un 35% para el grupo D, respecto de los medicamentos contemplados en el Formulario Nacional de Medicamentos, a que se refiere el párrafo precedente, con la misma salvedad que en él se contempla
 2.4 Respecto de los insumos que se utilizan en la atención de los pacientes en los niveles primario, de especialidades y atención hospitalizada, se aplicarán los mismos porcentajes de contribución señalados para los medicamentos.
-3º.- En lo que dice relación con las prótesis que se otorguen en la Modalidad de Atención Institucional, cuando no estén incluidas en el valor de la prestación de acuerdo al Arancel, tendrán una contribución estatal del 100% respecto de los grupos A y B, de un 90% para el grupo C y de un 80% para el grupo D, respecto del costo que señale el Arancel. Con todo, para aquellos beneficiarios de 65 o más años de edad, la contribución estatal será de un 100%, cualquiera sea el grupo al que pertenezcan.
+3º.- En lo que dice relación con las prótesis que se otorguen en la Modalidad de Atención Institucional, cuando no estén incluidas en el valor de la prestación de acuerdo al Arancel, tendrán una contribución estatal del 100% respecto de los grupos A y B, de un 90% para el grupo C y de un 80% para el grupo D, respecto del costo que señale el Arancel.
 Para los efectos antes indicados, las prótesis que se compongan de varios elementos se considerarán individualmente para determinar su valor.
 4º.- La atención odontológica tendrá la contribución que se señala respecto de cada grupo de beneficiarios, en los casos que, a continuación, se indican:
 4.1. La atención odontológica tendrá una contribución estatal de un 100% para el grupo A, 70% para el grupo B, 50% para el grupo C y 20% para el grupo D.
