@@ -1,0 +1,2 @@
+ART. III
+Las Partes Contratantes podrán, de comun acuerdo, unir telegráficamente las líneas de sus respectivos paises como lo dispone el artículo I; pero no podrán, en ningun caso, empalmarse con ninguna otra línea particular establecida o a establecerse entre los dos paises. Se esceptúa de esta prohibicion el empalme actual de las líneas nacionales Arjentinas con la particular de Punta Arenas a Puerto Gallegos, miéntras no se efectúe el empalme de las líneas nacionales en ese punto.

@@ -1,0 +1,3 @@
+ART. XII
+Los despachos oficiales de ambos Gobiernos se trasmitirán exentos de pago i con preferencia a todos los demas.
+Para los efectos de este artículo, se considerarán oficiales los despachos de Sus Excelencias los señores Presidentes de ambas Repúblicas i de sus Ministros, los de los Representantes Diplomáticos de ambos paises, las contestaciones a éstos i los que, por asuntos relacionados con su cometido, espida la Direccion Jeneral de Telégrafos del Estado de Chile, la Direccion Jeneral de Correos i Telégrafos de la República Arjentina, i los jefes de policía de Santiago, Buenos Aires i de las rejiones limítrofes de ambos paises.
