@@ -1,0 +1,1 @@
+Prohíbase el tránsito por camino El Colorado de vehículos de tonelaje superior a 15 toneladas, con excepción de los camiones que reuniendo la característica anterior tengan como destino un punto de la comuna o provengan cargados desde un lugar de ésta.
