@@ -1,0 +1,1 @@
+Artículo 22.- El presente título se aplicará a todas las naves y artefactos navales que enarbolen el pabellón nacional, sea que se encuentren en aguas sometidas a la jurisdicción nacional o en alta mar.

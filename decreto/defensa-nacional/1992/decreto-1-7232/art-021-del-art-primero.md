@@ -1,0 +1,3 @@
+Artículo 21.- El propietario, armador u operador de una nave o artefacto naval, será responsable, solidariamente, de los daños que se produzcan, a menos que pruebe que ellos fueron causados exclusivamente por:
+a) Acto de guerra, hostilidades, guerra civil o insurrección; o un fenómeno natural de carácter excepcional, inevitable e irresistible.
+b) Acción u omisión dolosa o culpable de un tercero extraño al dueño, armador u operador a cualquier título de la nave o artefacto naval. Las faltas, imprudencias o negligencias de los dependientes del dueño, armador u operador o las de la dotación, no podrán ser alegadas como causal de excepción de responsabilidad.

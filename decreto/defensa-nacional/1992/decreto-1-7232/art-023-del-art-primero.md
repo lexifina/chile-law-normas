@@ -1,0 +1,1 @@
+Artículo 23.- Las normas de este título se aplicarán también a las naves y artefactos navales con pabellón chileno que se encuentren en aguas sometidas a la jurisdicción extranjera, cuando la autoridad competente del lugar no les aplique sanción, pero informe del hecho a la Dirección General, suministrando los elementos de juicio necesarios.

@@ -1,0 +1,1 @@
+Artículo 83.- Los medios y elementos que se vayan a ocupar en las operaciones para combatir la contaminación, no deberán ocasionar daño o perjuicio en las aguas, a la flora y fauna o al litoral de la República.

@@ -1,0 +1,4 @@
+Artículo 47.- La capacidad mínima de los tanques de lastre separado deberá permitir, en cualquier caso, que en todas las condiciones de lastre, inclusive la condición de buque vacío con lastre separado únicamente, puedan ser satisfechas las prescripciones relativas a los calados y asientos del buque que se describen:
+a) El calado de trazado en el centro del buque (DM), expresado en metros, sin considerar deformaciones del buque, no será inferior a: DS=2,0 + 0,02 L donde L es la eslora del buque
+b) Los calados en las perpendiculares de proa y popa corresponderán a los determinados por calado en el centro del buque (DM), tal como se especifica en la letra a) del presente artículo, con un asiento apopante no superor a 0,015 L.
+c) En cualquier caso, el calado en la perpendicular de popa debe ser suficiente para garantizar la inmersión total de la hélice.

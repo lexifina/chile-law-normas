@@ -1,0 +1,1 @@
+Artículo 16.- No obstante lo anterior, la Dirección General adquirirá equipos, elementos, compuestos químicos y demás medios que se requieran para contener, eliminar o aminorar los daños causados por derrames, descargas o vertimientos, y controlará la adopción, difusión y promoción de las medidas destinadas a prevenir la contaminación de las aguas.

@@ -1,0 +1,1 @@
+Artículo 25.- No obstante lo prescrito en el artículo 22, el presente título no se aplicará a las naves de guerra nacionales y a otras operadas directamente por el Estado en actividades no comerciales.
