@@ -1,0 +1,3 @@
+TRASPASA LAS CANTIDADES QUE INDICA ENTRE LOS ITEM QUE MENCIONA DEL PRESUPUESTO VIGENTE DEL MINISTERIO DE RELACIONES EXTERIORES
+(Rectificada) Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley
