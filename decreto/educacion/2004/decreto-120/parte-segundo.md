@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado, se mantienen vigentes las disposiciones del Reglamento del Programa de Informática Educativa en los Liceos, aprobado por decreto supremo de Educación Nº 216 de 1996, y sus modificaciones posteriores.
