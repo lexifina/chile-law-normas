@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, notifíquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General de Ejército, Presidente de la República.- Enrique Escobar Rodríguez, General de Aviación, Ministro de Transportes y Telecomunicaciones.- Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Gustavo Arenas Corral, Teniente Coronel, Subsecretario de Telecomunicaciones.
