@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio sobre Seguridad Social entre el Gobierno de la República de Chile y el Gobierno de la República del Paraguay, suscrito en Asunción, Paraguay, el 16 de Diciembre de 1976.
