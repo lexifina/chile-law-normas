@@ -1,52 +1,66 @@
-1.- De conformidad con lo dispuesto en el artículo 3º transitorio de la Ley 19.713, los límites máximos de captura provisionales por armador, expresados en toneladas, para la unidad de pesquería de merluza común, individualizada en la letra m) del artículo 2 de la misma ley, por fracción y período, son los siguientes:
+1.- De conformidad con lo dispuesto en el artículo 3º transitorio de la ley 19.713, los límites máximos de captura provisionales por armador, expresados en toneladas, para la unidad de pesquería de Merluza común, individualizada en la letra m) del artículo 2 de la misma ley, por fracción y período, son los siguientes:
 Armador Febrero Marzo Abril-Junio
-Alvarez Armijo, Jaime Román 11,964 12,193 41,803
+Alvarez Armijo,
+Jaime Román 11,959 12,187 41,785
 Aránguiz González,
-José Miguel 11,964 12,193 41,803
-Bío Bío S.A., Soc. Pesq. 1739,462 1772,648 6077,651
-Concepción Ltda., Pesq. 45.930 46,807 160,480
-Da Venecia Retamales,
-Antonio G. 52,545 53,547 183,591
-Donoso Tobar, Guillermo 44,021 44,861 153,809
-El Golfo S.A., Pesq. 1842,898 1878,057 6439,054
-Friosur S.A., Pesq. 530,968 541,098 1855,194
-Genmar Ltda., Soc. Pesq. 119,139 121,412 416,271
-González Rivera, Marcelino
-Simón 442,319 450,757 1545,454
-González Silva, Marcelino
-Segundo 203,951 207,842 712,600
-Grañas Silva, Marcelo
-Rodrigo 11,964 12,193 41,803
-Inostrosa Concha,
-Pelantaro Basilio 11,964 12,193 41,803
-Inversiones Delfines S.A. 58,501 59,617 204,401
-Inversiones Los
-Alamos S.A. 149,670 152,525 522,944
-Irina Ltda. 31.370 31,969 109,607
-Isabella Ltda., Pesq. 13,189 13,441 46,082
-Isla Damas S.A., Pesq. 1,923 1,960 6,720
-Leucotón Ltda., Soc. Pesq. 117,035 119,267 408,917
-Maestranza Talcahuano Ltda. 11,964 12,193 41,803
-Manríquez Bustamante,
-Irnaldo 11,964 12,193 41,803
-Mendoza Gómez, Gastón
-Edmundo 60,355 61,506 210,879
-Nordio Zamorano, Alfredo
-Flavio 40,337 41,107 140,938
-Nordio Zamorano, Enzo Galo 54,313 55,349 189,769
-Novoa Sánchez, Luis
-Humberto 14,831 15,114 51,821
-Pacífico Sur S.A., Pesq. 574,632 585,595 2007,754
-Pesca Chile S.A. 39,603 40,359 138,373
-Pesca Marina Ltda. Soc. 0,247 0,251 0,862
-Pessur Ltda., Soc. Pesq. 96,166 98,001 336,003
-Quezada Bernal, Tomás Hugo 15,843 16,145 55,355
-Rubio Aguilar, Francisco 11,964 12,193 41,803
-Universidad Católica de
-Valparaíso 0,037 0,037 0,128
+José Miguel 11,959 12,187 41,785
+Bío Bío S.A.,
+Soc. Pesq. 1733,959 1767,040 6058,425
+Concepción
+Ltda., Pesq. 45,785 46,659 159,972
+Da Venecia
+Retamales, Antonio G. 52,379 53,378 183,010
+Donoso Tobar,
+Guillermo 43,882 44,719 153,322
+El Golfo S.A., Pesq. 1837,068 1872,116 6418,684
+Friosur S.A., Pesq. 529,288 539,386 1849,325
+Genmar Ltda.,
+Soc. Pesq. 118,762 121,028 414,954
+González Rivera,
+Marcelino Simón 442,125 450,560 1544,777
+González Silva,
+Marcelino Segundo 203,305 207,184 710,346
+Grañas Silva,
+Marcelo Rodrigo 11,959 12,187 41,785
+Inostroza Concha,
+Pelantaro Basilio 11,959 12,187 41,785
+Inversiones
+Delfines S.A. 58,316 59,428 203,754
+Inversiones
+Los Alamos S.A. 149,196 152,043 521,290
+Irina Ltda. 31,271 31,868 109,261
+Isabella Ltda., Pesq. 13,147 13,398 45,936
+Isla Damas S.A., Pesq. 1,917 1,954 6,699
+Leucoton Ltda.,
+Soc. Pesq. 116,664 118,890 407,623
+Maestranza
+Talcahuano Ltda. 11,959 12,187 41,785
+Manríquez
+Bustamante, Irnaldo 11,959 12,187 41,785
+Mendoza Gómez,
+Gastón Edmundo 60,164 61,312 10,212
+Nordio Zamorano,
+Alfredo Flavio 40,210 40,977 140,492
+Nordio Zamorano,
+Enzo Galo 74,437 75,858 260,083
+Novoa Sánchez,
+Luis Humberto 14,784 15,067 51,657
+Pacífico Sur
+S.A., Pesq. 572,814 583,742 2001,402
+Pesca Chile S.A. 39,478 40,231 137,935
+Pesca Marina
+Ltda., Soc. 0,246 0,251 0,860
+Pessur Ltda.,
+Soc. Pesq. 95,862 97,691 334,940
+Quezada Bernal,
+Tomás Hugo 15,793 16,094 55,180
+Rubio Aguilar,
+Francisco 11,959 12,187 41,785
+Universidad Católica
+de Valparaíso 0,036 0,037 0,127
 Viento Sur Ltda.,
-Soc. Pesq. 495,915 505,377 1732,720
-En el evento que las fracciones de los límites máximos de captura provisionales sean extraídos antes del término de los períodos antes señalados, el armador o grupo de armadores según corresponda, deberá suspender las actividades extractivas. Los excesos en la extracción del respectivo período se descontarán de la fracción autorizada para el período siguiente.
+Soc. Pesq. 494,347 503,778 1727,239
+En el evento que las fracciones antes indicadas o las demás fracciones señaladas en el decreto exento Nº 427, citado en Visto, sean extraídas antes del término de los respectivos períodos autorizados, el armador o grupo de armadores según corresponda, deberá suspender las actividades extractivas. Los excesos en la extracción del respectivo período se descontarán de la fracción autorizada para el período siguiente.
 En el caso que las fracciones de los límites máximos de captura provisionales por armador no sean extraídos totalmente dentro de los períodos autorizados, acrecerá a la fracción autorizada en el período siguiente al armador o grupo de armadores, según corresponda.
 2.- Entre la fecha de la presente resolución y su publicación en el Diario Oficial, se deberán suspender las actividades pesqueras extractivas en la unidad de pesquería antes individualizada, de conformidad con lo dispuesto en el artículo 3º transitorio de la Ley Nº 19.713.
 3.- Una vez publicada la presente resolución en el Diario Oficial, los armadores industriales individualizados en el numeral 1º podrán acogerse a lo dispuesto en los artículos 7º, 8º y 9º de la Ley 19.713.
