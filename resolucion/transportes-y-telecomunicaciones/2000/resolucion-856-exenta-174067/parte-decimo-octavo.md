@@ -1,0 +1,1 @@
+Artículo décimo octavo: Las Actas de Exámenes deberán ser firmadas por los examinadores y por el representante de la Subsecretaría y Secretaría Regional, según corresponda. En poder de este último quedaran los exámenes y el acta correspondiente.

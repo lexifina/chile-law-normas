@@ -1,0 +1,1 @@
+Artículo décimo séptimo: Concluido el examen, los examinadores efectuarán la corrección de las pruebas y su precalificación, registrando la nota obtenida por cada postulante en el Acta del Examen, conforme a las disposiciones de esta norma.

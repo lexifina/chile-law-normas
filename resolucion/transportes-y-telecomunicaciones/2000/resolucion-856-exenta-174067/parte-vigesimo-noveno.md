@@ -1,0 +1,1 @@
+Artículo vigésimo noveno: Déjase sin efecto la norma de exámenes para optar a licencias de aficionados a las radiocomunicaciones aprobada por resolución exenta Nº330 de 25 de julio de 1988, de la Subsecretaría.

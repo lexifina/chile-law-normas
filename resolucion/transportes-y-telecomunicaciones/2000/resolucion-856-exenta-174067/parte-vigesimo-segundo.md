@@ -1,0 +1,1 @@
+Artículo vigésimo segundo: La Subsecretaría podrá disponer el reemplazo de cualquier examinador oficial cuando, de oficio o a petición de terceros, considere que la persona en cuestión ha perdido la idoneidad para desempeñar el cargo.
