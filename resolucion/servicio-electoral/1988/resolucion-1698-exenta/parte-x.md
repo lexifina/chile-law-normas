@@ -1,0 +1,1 @@
+1. Acógese la solicitud de inscripción del Partido "Avanzada Nacional" en las Regiones II Antofagasta; VIII del Bío Bío- y X de Los Lagos. 2. Inscríbase al Partido en el Registro correspondiente, una vez vencido el plazo contemplado en el artículo 14 de la Ley 18.603. Comuníquese y publíquese.
