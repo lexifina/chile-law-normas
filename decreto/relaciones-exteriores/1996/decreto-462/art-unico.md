@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario en el Ambito de la Cooperación y de la Coproducción Cinematográfica, suscrito entre los Gobiernos de la República de Chile y de la República Federativa del Brasil el 25 de marzo de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
