@@ -1,0 +1,1 @@
+Artículo 8º: Rasantes y Distanciamiento. En lo que respecta a rasantes y distanciamientos se deberá dar cumplimiento a lo dispuesto en el Artículo 2.6.3 de la Ordenanza General de Urbanismo y Construcciones D.S. Nº 47 (V. y U.) de 1992.

@@ -1,0 +1,1 @@
+Artículo 3º: En todo lo no previsto expresamente en la presente Ordenanza Local regirán las disposiciones de la Ley General de Urbanismo y Construcciones, de la Ordenanza General de Urbanismo y Construcciones D.S. Nº 47 (V. y U.) 1992 D.O. 19 de mayo de 1992 y demás disposiciones legales y reglamentarias vigentes sobre la materia.

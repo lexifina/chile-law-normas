@@ -1,0 +1,3 @@
+Artículo 12º: Antejardines. Corresponden a la faja libre de edificación comprendida entre la línea oficial y la línea de edificación. En los planos de loteo superiores a 1 há. habrá libertad para establecer o no antejardines cuando éstos no hayan sido establecidos en el presente Plan Regulador Comunal.
+En los predios esquina, y cuando el destino sea vivienda unifamiliar en sistema de edificación pareada se exigirá antejardín cuando corresponda, exclusivamente en el frente en que se ubique el acceso a la vivienda, quedando el otro costado liberado de tal exigencia.
+No obstante lo anterior, cuando el predio enfrente dos vías de carácter estructurante (definidas en el artículo 32 de la Presente Ordenanza Local), lo consignado precedentemente no será aplicable.
