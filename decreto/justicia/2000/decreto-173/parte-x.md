@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de la comuna de San Nicolás'', con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 75, con fecha 28 de septiembre de 1999, ante el Notario Público de Talcahuano, doña Marisa Navarrete Novoa, suplente de don Ernesto Valenzuela Norambuena.
