@@ -1,0 +1,1 @@
+Artículo cuarto.- La inversión estimada por Gas Sur S.A. para desarrollar el proyecto completo de Distribución de Gas Natural en la comuna de Chiguayante involucrará una inversión total durante 20 años de MUS$1.031, que contempla redes, conexiones y conversiones.
