@@ -1,0 +1,3 @@
+Art. 9º.- El Consejo Administrativo celebrará sesiones ordinarias y extraordinarias. En las sesiones extraordinarias sólo podrán tratarse las materias determinadas en la convocatoria o en el acuerdo que las originen.
+Las sesiones ordinarias se celebrarán una vez al mes. Las extraordinarias, cada vez que proceda de acuerdo al artículo 23 del Reglamento General.
+Las citaciones a las sesiones ordinarias o extraordinarias, las efectuará el jefe del Servicio de Bienestar por escrito, a lo menos con tres días de anticipación en el caso de las sesiones ordinarias y con veinticuatro horas de antelación, como plazo mínimo, en lo referente a las sesiones extraordinarias.
