@@ -1,0 +1,2 @@
+1. Nómbrase a contar del 16 y hasta el 19 de enero de 2005 como Superintendente de Administradoras de Fondos de Pensiones, en el carácter de Subrogante, a don Pablo González Jure, RUT Nº 8.124.557-6, Grado 2º E.F., Jefe de la División Administración Interna, de la Superintendencia de Administradoras de Fondos de Pensiones.
+2. Por razones impostergables de buen servicio, el señor González Jure debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
