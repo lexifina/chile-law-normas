@@ -1,0 +1,4 @@
+LEY NUM. 17.565
+RECONOCE, POR GRACIA, TIEMPO SERVIDO POR DON ARMANDO SILVA HENRIQUEZ COMO ABOGADO INTEGRANTE DE LA CORTE SUPREMA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
