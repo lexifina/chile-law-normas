@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA A DON EUGENIO CELEDON SILVA
+Núm. 865.- Santiago, 22 de octubre de 1996.- Vistos: Lo dispuesto en los artículos 32 N° 12 y 35 de la Constitución Política; lo prescrito en los artículos 42, inciso 3°, y 51, inciso final, de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo señalado en los artículos 3° de la Ley N° 18.902 y 142 de la Ley N° 18.834; la comunicación de 30 de agosto de 1996, formulada por intermedio del señor Subsecretario de Obras Públicas al señor Superintendente de Servicios Sanitarios; la renuncia a su cargo presentada por dicho personero y la Resolución N° 55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
