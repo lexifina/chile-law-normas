@@ -1,3 +1,3 @@
 Artículo Séptimo: La Comisión dispondrá de un plazo de seis meses para desarrollar su cometido, el que podrá ser prorrogado fundadamente, y por una sola vez, hasta por tres meses, si resultare necesario para el correcto cumplimiento de sus tareas.
 Dentro de dicho plazo, y sobre la base de los antecedentes que reúna, la Comisión deberá elaborar un informe que será presentado al Presidente de la República, en el que se indicarán las conclusiones a que arribe, según el recto criterio y conciencia de sus miembros, respecto de las materias establecidas en los artículos 1º y 2º.
-Entregado el informe al Presidente de la República, la Comisión terminará su cometido y quedará automáticamente disuelta.
+La Comisión quedará automáticamente disuelta una vez finalizadas las actividades administrativas necesarias para dar cumplimiento a su cometido y poner a resguardo los archivos e información que hubiera recabado en el ejercicio de sus funciones.
