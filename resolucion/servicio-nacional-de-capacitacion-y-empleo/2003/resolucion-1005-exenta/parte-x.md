@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada al organismo técnico de capacitación "Roger Santiago y Compañía Limitada" (ABC Capacitación), R.U.T. Nº 78.660.290-4, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el registro nacional pertinente.
+2.- Notifíquese la presente resolución al organismo técnico de capacitación sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
