@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Punta Arenas, Espacio Limpio y Seguro", que podrá usar también el nombre "O.N.G. Espacio Limpio", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 696, con fecha 10 de junio de 2004, ante el Notario Público de Magallanes, don José Vergara.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
