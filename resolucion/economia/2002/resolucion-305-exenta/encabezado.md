@@ -1,0 +1,5 @@
+AMPLIA AUTORIZACION A CESMEC LTDA. COMO ORGANISMO DE CERTIFICACION DEL PRODUCTO ELECTRICO QUE INDICA
+Núm. 305 exenta.- Santiago, 19 de febrero de 2002.- Visto:
+a) La solicitud de ampliación presentada por Cesmec Ltda., mediante carta GG/0001/2001 del 05.01.01.
+b) Las facultades que me confiere lo dispuesto en la ley Nº 18.410, de 1985, modificada por la ley 19.613, de 1999, el D.F.L. Nº 1, de 1982, el D.S. Nº 399 de 1986, del Ministerio de Economía, Fomento y Reconstrucción, y en la resolución Nº 520 de 1996, de la Contraloría General de la República.
+R e s u e l v o:
