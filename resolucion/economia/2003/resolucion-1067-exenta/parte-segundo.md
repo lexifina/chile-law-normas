@@ -1,0 +1,1 @@
+Segundo. Fíjase como puntos autorizados para el desembarque de los recursos establecidos por esta pesca de investigación, los que se señalan a continuación y los que tendrán el carácter de obligatorios: Talcahuano (Muelle Asipes), San Vicente, Coronel y Lota.
