@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cien mil pesos ($ 100,000) al ítem 1,932, partida 7.a, del Presupuesto de Justicia, que consigna fondos para atender al mayor gasto que se ocasionen los diferentes servicios de los establecimientos penales.
