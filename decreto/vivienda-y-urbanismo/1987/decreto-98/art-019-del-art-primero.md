@@ -1,1 +1,1 @@
-Artículo 19.- Derógase el D.S. N° 216, de 1984, del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial del 26 de Enero de 1984, modificado por el D.S. N° 10, de 1985, del mismo Ministerio, publicado en el Diario Oficial del 14 de Marzo de 1985.
+ARTICULO 19° Derógase el decreto supremo 216, de 1984, del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial del 26 de enero de 1984, modificado por el decreto supremo 10, de 1985, del mismo Ministerio, publicado en el Diario Oficial del 14 de marzo de 1985.
