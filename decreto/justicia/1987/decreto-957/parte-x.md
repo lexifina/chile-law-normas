@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Fe Apostólica Trinitaria", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de febrero de 1984, 26 de noviembre de 1986 y 26 de marzo y 04 de junio de 1987, otorgadas ante el Notario Público de Valparaíso, don Alfonso Díaz Sangüeza.
