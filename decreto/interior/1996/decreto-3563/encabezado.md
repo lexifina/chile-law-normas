@@ -1,0 +1,7 @@
+DISPONE ENVIO DE AYUDA A LA REPUBLICA DE COSTA RICA PARA APOYO DE LA ATENCION DE CATASTROFE QUE SEÑALA Santiago, 31 de agosto de 1996.- Hoy se decretó lo que sigue:
+Núm. 3.563.- Teniendo presente:
+Que en el mes de Julio del presente año, la República de Costa Rica sufrió una grave situación de emergencia como consecuencia del paso por su territorio del Huracán César que azotó con mayor violencia la zona sur de ese país, causando muertes y graves daños a personas y bienes, evento que ha pasado a tener caracteres de catástrofe.
+Que el Gobierno de Chile, en su propio nombre y en el de su pueblo, ha resuelto acudir en su auxilio, como un acto humanitario de solidaridad internacional, enviando elementos considerados indispensables para atenuar las necesidades más apremiantes de la población.
+Que las especies con las que se asistirá al país dañado, de un monto aproximado de $21.000.000, serán transportadas en un avión Hércules C-130 de la Fuerza Aérea de Chile.
+Visto: Lo dispuesto en el Artículo 32° N° 8 de la Constitución Política de la República de Chile; en los Artículos 1°, 3° letras b), g) e i), y 7° del Título I de la Ley N° 16.282, cuyo texto refundido, coordinado y sistematizado fue fijado por Decreto Supremo N° 104 de 1977, del Ministerio del Interior; en el Artículo 71° de la Ley N° 18.834 y en el Artículo 10° de la Ley N° 10.336, Orgánica de la Contraloría General de la República.
+D e c r e t o:
