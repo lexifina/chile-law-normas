@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo anterior, los Oficiales Generales que a la fecha de publicación de esta ley tengan la denominación de Teniente General de Ejército, la mantendrán.
