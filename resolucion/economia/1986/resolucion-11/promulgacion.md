@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese y publíquese.- Ximena del Pozo Parada, Subsecretario de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Rosa Feijoo Guzmán, Jefe Administrativo.
