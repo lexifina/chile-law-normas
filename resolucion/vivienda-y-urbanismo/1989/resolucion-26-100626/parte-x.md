@@ -1,0 +1,3 @@
+1.- Apruébase el nuevo Plan Regulador Comunal de Quillón, de conformidad a lo indicado en la Memoria Explicativa, en el Estudio de Factibilidad de Agua Potable y Alcantarillados la Ordenanza Local y el Plano PR-1 denominado "Plan Regulador Comunal de Quillón" confeccionado a escala 1:5.000, por la Consultora "Sociedad CEC LTDA.", documentos que se acompañan y que se aprueban por la presente Resolución.
+2.- Archívese el Plano PR-1 denominado "Plan Regulador Comunal de Quillón" en el Conservador de Bienes Raíces respectivo.
+3.- La presente Resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la Comuna, como también la Ordenanza Local correspondiente.
