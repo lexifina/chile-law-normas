@@ -1,0 +1,1 @@
+1°.- Díctase la siguiente ordenanza municipal para la realización de propaganda en la vía pública y otros lugares de acceso al público en la comuna de Talagante, cuyo texto forma parte integrante del presente decreto.
