@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Lautaro", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 06 de Noviembre de 1985 y 08 de septiembre de 1986, otorgadas ante el Notario Público de Lautaro, don Eduardo Javier Diez Morello.
+3.- La corporación cuya personalidad jurídica se concede por este Decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349. de 1974, y sus modificaciones.
