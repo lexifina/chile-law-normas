@@ -1,0 +1,1 @@
+Artículo 3°.- Las disposiciones de la presente ley que modifican el Código Tributario regirán desde el 1° de Mayo de 1969, salvo las contenidas en los N.os 7, 8 y 9 del artículo 7 de la presente ley, que regirán a contar de la fecha de publicación de esta ley.
