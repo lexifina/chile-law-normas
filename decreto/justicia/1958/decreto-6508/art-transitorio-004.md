@@ -1,0 +1,1 @@
+Artículo 4°. El Comité, una vez cumplido el trámite de la designación de las Comisiones Receptoras de Sufragios, convocará a elecciones de Consejeros Nacionales y Regionales para una fecha no posterior a 40 días a contar desde la designación de dichas Comisiones.
