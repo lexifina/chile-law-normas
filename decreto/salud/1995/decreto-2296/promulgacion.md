@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de Reglamentos de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Fernando Muñoz Porras, Ministro de Salud Subrogante.- Carlos Figueroa Serrano, Ministro del Interior.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Dr. Fernando Muñoz Porras, Subsecretario de Salud.
