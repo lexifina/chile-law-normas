@@ -1,0 +1,1 @@
+Artículo único: Amplíase el Decreto Exento No. 57 de 1989, en el sentido de que el Instituto Profesional de Los Angeles podrá impartir docencia en las áreas de Administración y Comercio, Ciencias Sociales; y Arte y Arquitectura, además de la de Educación, autorizada en el mencionado Decreto.
