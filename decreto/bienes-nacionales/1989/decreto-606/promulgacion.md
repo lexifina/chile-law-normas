@@ -1,0 +1,2 @@
+Regístrese en el Ministerio de Bienes Nacionales, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Armando Alvarez Marín, Ministro de Bienes Nacionales.- Juan Ignacio Domínguez C., Ministro de Agricultura.
+Lo que me permito transcribir a Ud. para su conocimiento y fines pertinentes.- Saluda a Ud.- Jorge Calderón Figueroa, Subsecretario de Bienes Nacionales.
