@@ -1,0 +1,1 @@
+Artículo único.- Delégase en los Ministros del Interior y de Economía, Fomento y Reconstrucción la facultad de firmar, bajo la fórmula "Por Orden del Presidente de la República", los decretos que se dicten por aplicación de lo dispuesto en el artículo 3° de la Ley N° 19.303.
