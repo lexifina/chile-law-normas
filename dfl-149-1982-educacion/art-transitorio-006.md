@@ -1,0 +1,1 @@
+Artículo 6°.- En tanto no entren a regir los reglamentos a que se refiere el artículo anterior, continuarán vigentes las estructuras establecidas por el Decreto Universitario N° 724, de 19 de Junio de 1981, en todo lo que no se opongan al presente Estatuto.
