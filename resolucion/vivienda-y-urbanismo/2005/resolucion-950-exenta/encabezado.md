@@ -1,0 +1,4 @@
+LLAMA A POSTULACION NACIONAL AL PRIMER LLAMADO 2005 DEL SISTEMA DE SUBSIDIO HABITACIONAL EN SUS CLASES REGULADAS POR EL TITULO I, SUBSIDIO GENERAL; TITULO II, SUBSIDIO DE INTERES TERRITORIAL; TITULO III, SUBSIDIO DE REHABILITACION PATRIMONIAL. FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA TITULO Y SU FORMA DE DISTRIBUCION
+Santiago, 24 de marzo de 2005.- Hoy se resolvió lo que sigue:
+Núm. 950 exenta.- Visto: El D.S. Nº 40 (V. y U.), de 2004, que regula el Sistema de Subsidio Habitacional; la resolución exenta Nº 5.481, de fecha 14 de diciembre de 2004; la resolución exenta Nº 843, de fecha 6 de abril de 1995, publicada en el Diario Oficial del 19 de abril de 1995, y sus modificaciones; la resolución exenta Nº 1.366, de fecha 12 de junio de 2001, publicada en el Diario Oficial del 28 junio de 2001, y sus modificaciones, dicto la siguiente,
+Resolución:
