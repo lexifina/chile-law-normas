@@ -1,0 +1,1 @@
+Artículo único.- La autorizacion conferida por el artículo 3.o de la lei de 23 de enero de 1908, para arrendar las líneas férreas fiscales intermedias entre Ligua i Chañaral a los contratistas del ferrocarril lonjitudinal, no rejirá con la red del ferrocarril de Copiapó.
