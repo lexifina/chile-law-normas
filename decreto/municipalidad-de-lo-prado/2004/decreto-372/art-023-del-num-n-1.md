@@ -1,0 +1,1 @@
+Artículo 23º: Las boletas que por falta de espacio no identifiquen el detalle del gasto, deberán complementarse con la indicación de los artículos adquiridos en la hoja de rendición correspondiente o en la hoja en la cual se pague la boleta.

@@ -1,0 +1,1 @@
+Artículo 22º: Las facturas deben emitirse a nombre de la institución beneficiaria de la subvención y en ellas deberá especificarse el detalle del gasto, con indicación de su valor unitario neto y total. Las facturas deberán presentarse canceladas por el proveedor, es decir, con su firma y fecha de cancelación.
