@@ -1,0 +1,1 @@
+POR TANTO, en uso de la facultad que me confieren los artículos 32 No. 17 y 50 número 1) de la Constitución Política de la República, dispongo y mando que se cumpla y lleve a efecto como ley y que se publique copia autorizada de las Notas respectivas en el Diario Oficial.
