@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Cultural y Científica Wulaia'' con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de abril de 1997 y 20 de marzo de 1998, ambas otorgadas ante el Notario Público de Santiago, don Rubén Galecio Gómez.
