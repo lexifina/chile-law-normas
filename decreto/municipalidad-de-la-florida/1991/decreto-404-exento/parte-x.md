@@ -1,0 +1,1 @@
+Rectifícase el decreto alcaldicio exento No.198, de 28 de enero de 1991, publicado en el Diario Oficial de 30 del mismo mes y año, en el sentido que los porcentajes a que aluden los números 1.-, 2.- y 3.- del nuevo artículo 12 de la ordenanza local de derechos municipales No.1, de 1988, son los siguientes: 2%, 3% y 5% de una unidad tributaria mensual, respectivamente.
