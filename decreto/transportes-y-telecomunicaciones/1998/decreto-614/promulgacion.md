@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese en el Diario Oficial.- RAUL TRONCOSO CASTILLO, Vicepresidente de la República.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.- Oscar Landerretche Gacitúa, Ministro de Economía, Fomento y Reconstrucción (S).
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Juanita Gana Quiroz, Subsecretaria de Telecomunicaciones.
