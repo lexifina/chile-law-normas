@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir hasta la suma de cuarenta mil pesos ($ 40,000.), oro de 18 peniques, en el pago del servicio telegráfico del Ministerio de Relaciones Esteriores, adeudado durante el año 1915.
