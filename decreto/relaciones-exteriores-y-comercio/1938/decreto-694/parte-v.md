@@ -1,0 +1,4 @@
+Artículo V.
+Los navíos y barcos de uno de los dos países y sus cargamentos gozarán incondicionalmente en el otro, en todo lo referente a derechos de navegación y de aduana, carga y descarga, y, en general, para todas las formalidades, disposiciones y cargas, de cualquier naturaleza que sean, a que los navíos y barcos y sus cargamentos estén sometidos o pudieran someterse al mismo tratamiento que los navíos y barcos de la nación más favorecida aplique a sus cargamentos.
+"La nacionalidad de los navíos y barcos será recíprocamente reconocida por medio de documentos y certificados de origen, expedidos a este efecto por las autoridades competentes del país respectivo.
+"Los certificados de arqueo y otros documentos relativos al arqueo, expedido por las autoridades de uno de los dos países, serán reconocidos por la otra, conforme a los arreglos que pudieren acordarse entre los dos Gobiernos.
