@@ -1,0 +1,3 @@
+ESTABLECE MEDIDAS DE SALVAGUARDIA A LAS IMPORTACIONES DE MERCANCIAS QUE INDICA
+Núm. 9 exento.- Santiago, 20 de enero de 2000.- Vistos: El oficio reservado Nº CD 34, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas, de 12 enero del año 2000, y sus antecedentes; y Teniendo presente: lo dispuesto en el artículo 9 de la ley Nº 18.525; el decreto supremo Nº 909, del Ministerio de Hacienda, de 1999; el Nº 31 del artículo primero del decreto supremo Nº 654, del Ministerio del Interior, de 1994; y la resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente:
+D e c r e t o :
