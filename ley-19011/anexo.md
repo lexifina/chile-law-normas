@@ -1,0 +1,4 @@
+TRIBUNAL CONSTITUCIONAL
+Proyecto de ley que modifica la Ley N° 18.696, que establece normas relativas al transporte de pasajeros
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Cámara de Diputados envió el proyecto de ley enunciado en el rubro a fin de que este Tribunal ejerciera el control de su constitucionalidad y que por sentencia de 21 de Noviembre de 1990, declaró que la primera parte del inciso noveno del nuevo artículo 3° de la Ley N° 18.696, que introduce el artículo único del proyecto remitido, que establece: "En caso de suspensión o cancelación de un servicio de transporte, el o los afectados podrán recurrir dentro de un plazo de cinco días hábiles, contados desde la fecha de notificación de la medida por carta certificada, ante el Juzgado de Letras correspondiente al domicilio del afectado" es constitucional.
+Rafael Larraín Cruz, Secretario.
