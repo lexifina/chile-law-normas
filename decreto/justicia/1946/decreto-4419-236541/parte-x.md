@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Circulo de Jefes y Oficiales de Carabineros de Chile en Retiro", con domicilio en Santiago;
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario público de Santiago don Carlos Figueroa Unzueta, con fecha 18 de Julio de 1945.
