@@ -1,0 +1,1 @@
+Artículo único transitorio: Extiéndase el período calificatorio 2003-2004 al 31 de octubre de 2004. El segundo informe de desempeño abarcará desde el 1º de febrero y el 31 de agosto de 2004. Este proceso de calificaciones se iniciará el 1º de noviembre y le serán aplicables los plazos señalados en el artículo 4º de este decreto.
