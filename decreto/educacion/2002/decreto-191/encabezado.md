@@ -1,0 +1,3 @@
+NOMBRA A DON HILARIO JOSE HERNANDEZ GURRUCHAGA COMO RECTOR DE LA UNIVERSIDAD DEL BIO-BIO
+Núm. 191.- Santiago, 6 de agosto de 2002.- Visto: Lo dispuesto en el D.F.L. Nº 1, de 1989, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 374 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; Carta de julio de 2002 de la Presidenta de la H. Junta Directiva de la Universidad del Bío-Bío; Certificado J/D Nº 12/2002 de 24 de julio de 2002 del Secretario de la H. Junta Directiva de la misma Universidad; decretos exentos Rector (S) Universidad del Bío-Bío Nºs. 1474 y 1656, ambos de 2002; Acta Nº 05/2002 de 18 de julio de 2002 del Comité Electoral de dicha Universidad,
+D e c r e t o:
