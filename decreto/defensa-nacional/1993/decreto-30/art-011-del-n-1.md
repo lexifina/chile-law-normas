@@ -1,0 +1,2 @@
+Artículo 11.- El jefe de la Comisión de Selección será el 2° Comandante de la Unidad, independientemente de la responsabilidad que establece el Artículo 15.
+Sin perjuicio de lo dispuesto en el inciso anterior, en la Armada, los Jefes de los Centros de Instrucción de Reclutas Navales e Infantería de Marina (CENIR Y CIRCIM), podrán desempeñarse como Jefes de la Comisiones Seleccionadoras de Contingente.

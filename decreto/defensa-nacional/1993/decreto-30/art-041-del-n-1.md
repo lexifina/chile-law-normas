@@ -1,0 +1,1 @@
+Artículo 41.- La selección de los ciudadanos que quedarán acuartelados será efectuada personalmente por el Jefe de la Comisión, a base de los antecedentes registrados en la Ficha Control de Selección y a las prescripciones más adelante señaladas, con la asesoría de los integrantes de su Comisión.
