@@ -1,0 +1,1 @@
+Artículo 26: La presente ordenanza entrará en vigencia a contar de su publicación en el Diario Oficial; a contar de esa fecha quedan derogadas todas las disposiciones de cualquier tipo contrarias al presente texto.
