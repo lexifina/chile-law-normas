@@ -1,0 +1,1 @@
+Tercero: El Cuerpo de Carabineros de Chile, el Servicio Agrícola y Ganadero y la Corporación Nacional Forestal arbitrarán las medidas necesarias para hacer respetar las normas contenidas en el presente decreto, debiendo fiscalizar su cumplimiento.
