@@ -1,0 +1,1 @@
+Artículo 1º: Establécese que de acuerdo a lo indicado en la ley 19.862, publicada en el Diario Oficial el 08.02.2003, la Dirección de Administración y Finanzas llevará un "Registro Público de Entidades que reciben Transferencias, Subvenciones o Donaciones de la Municipalidad de Quillota y Registro de Colaboradores que le efectúen aportes según Ley Nº 18.985".

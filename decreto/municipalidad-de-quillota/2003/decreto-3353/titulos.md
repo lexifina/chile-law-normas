@@ -1,0 +1,1 @@
+Segundo: Apruébase el siguiente documento: "Ordenanza Regulatoria del Registro Público de Entidades que Reciben Transferencias, Subvenciones o Donaciones de la Ilustre Municipalidad de Quillota y Registro de Colaboradores que le Efectúen Aportes según Ley Nº 18.985"
