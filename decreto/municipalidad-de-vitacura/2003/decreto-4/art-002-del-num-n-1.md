@@ -1,0 +1,2 @@
+Artículo 2º: Elemento publicitario es toda estructura creada e instalada para la exhibición de publicidad.
+Se entenderá que es Propaganda o Publicidad, todo sistema propagandístico, leyenda, inscripción, signo, señal, símbolo, dibujo, figura o adorno, orla, imagen o efecto luminoso, que sea vista desde el espacio público. Para los efectos de la presente ordenanza los términos Propaganda y Publicidad se usarán indistintamente.
