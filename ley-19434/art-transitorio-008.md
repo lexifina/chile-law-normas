@@ -1,0 +1,1 @@
+Artículo 8°.- En tanto no se efectúe la modificación correspondiente en el título final de la ley N° 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, sobre distritos electorales y circunscripciones senatoriales, continuará vigente, para todos los efectos legales, su actual conformación territorial.".
