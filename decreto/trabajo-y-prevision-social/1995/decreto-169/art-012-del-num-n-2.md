@@ -1,0 +1,1 @@
+Artículo 12°.- El Servicio, en la medida que los recursos lo permitan, propenderá al desarrollo social, cultural, deportivo, recreativo y artístico de los afiliados, financiando al efecto programas y actividades tendientes a lograr estos fines y que tiendan a su directo beneficio como asimismo al de sus familias.
