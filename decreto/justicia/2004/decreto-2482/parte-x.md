@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Confraternidad Judeo-Cristiana de Chile", que podrá usar la sigla "C.J.C.", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de octubre de 2003 y 10 de junio de 2004, otorgadas ante el Notario Público de Santiago, don Humberto Santelices Narducci.
