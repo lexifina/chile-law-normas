@@ -1,0 +1,1 @@
+Artículo 7º.- El requisito de: "Haber servido 1 año en los grados de Teniente Coronel o Coronel en la Dirección de Sanidad o como Director del Hospital Militar" para los Coroneles de Sanidad, se exigirá a partir del 1º de Enero de 1970.
