@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION Nº 1.877 DE 2001 EN RELACION A REQUISITOS FITOSANITARIOS PARA EL INGRESO AL PAIS DE PLANTAS Y ESTACAS DE ROSAS PARA PROPAGACION (Rosa spp.)
+Núm. 3.409 exenta.- Santiago, 6 de noviembre de 2002.- Visto: Lo dispuesto en el decreto ley 3.557 de 1980 sobre Protección Agrícola y la ley 18.755 Orgánica del Servicio Agrícola y Ganadero de 1989, modificada por la ley Nº 19.283 de 1994 Orgánica del Servicio Agrícola y Ganadero y la resolución 350 de 1981 y el decreto Nº 156 de 1998 del Ministerio de Agricultura, la resolución Nº 1.877 de 2001 del Servicio Agrícola y Ganadero, y
+Considerando: 1. Que debido a la actualización de la información fitosanitaria internacional referente a las vías de ingreso potenciales de Erwinia amylovora, el Servicio ha reevaluado los requisitos fitosanitarios de ingreso de la especie Rosa spp.
+R e s u e l v o:
