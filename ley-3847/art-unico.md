@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase a la Junta de Beneficencia de Iquique para invertir la suma de setenta i ocho mil seiscientos cuarenta i tres pesos noventa centavos ($ 78,643.90) que se encuentra depositada en la Caja Nacional de Ahorros de esa ciudad, en continuar la construccion del pabellon de maternidad, anexo al Hospital de Iquique.
