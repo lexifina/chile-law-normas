@@ -1,0 +1,1 @@
+1) Nómbrase Alcalde titular de la I. Municipalidad de Yerbas Buenas a Dona María Teresa Villebeitía Alfaro, Grado 7°, R.U.T. No. 6.541.622-0. La persona designada deberá d de inmediato sus funciones, por razones impostergables de buen servicio.
