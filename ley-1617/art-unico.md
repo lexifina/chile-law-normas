@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el ex-Intendente Jeneral del Ejército i Armada, jubilado, don Juan de Dios Merino Benavente, se le declaran de abono los cuatro años siete meses que necesita para jubilar con el sueldo íntegro de su empleo.
