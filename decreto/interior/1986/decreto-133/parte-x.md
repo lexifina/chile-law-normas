@@ -1,0 +1,1 @@
+Artículo único: Concédese, por gracia, a don Luis Ernesto Riveros Valdivia, una pensión equivalente a dos ingresos mínimos mensuales de la Región Metropolitana de Santiago. El gasto que demande el presente Decreto Supremo, se imputara al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
