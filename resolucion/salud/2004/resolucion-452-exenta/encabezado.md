@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 1.336, DE 1997, QUE APRUEBA ARANCEL DE PRESTACIONES DE SALUD AMBIENTAL
+Núm. 452 exenta.- Santiago, 16 de marzo de 2004.- Visto: lo dispuesto en el artículo 9º letra f) del Código Sanitario, decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud y en el artículo 14, letra j) del decreto supremo Nº 42 de 1986, de esta Secretaría de Estado, que aprueba el Reglamento Orgánico de los Servicios de Salud ,y en la resolución 520 de 1996, de la Contraloría General de la República; y Teniendo presente: las facultades que me confieren los artículos 4º y 6º del decreto ley Nº 2.763 de 1979, dicto la siguiente
+Resolución:
