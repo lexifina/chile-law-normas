@@ -1,0 +1,3 @@
+1.- Autorízase a Inspecciones Gama Ltda., ubicada en calle Isabel La Católica No. 01010, comuna de La Cisterna, Santiago, para ejercer como Organismo Técnico de inspección y mantención de válvulas para cilindros de GLP.
+2.- La presente autorización solamente será válida para ejercer con los equipos y las instalaciones adecuadas, en la dirección individualizada anteriormente y sujeta al estricto cumplimiento de las disposiciones legales, reglamentaria y normativas vigentes, especialmente lo prescrito en la norma chilena NCh 1.800, "Válvulas para cilindros portátiles soldados para gases licuados de petróleo - Inspección y mantención".
+3.- La presente resolución exenta entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
