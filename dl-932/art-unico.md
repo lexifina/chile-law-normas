@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para transferir gratuitamente las acciones y derechos de que es dueño el Fisco en el inmueble de calle Rengo Nº 761, de la comuna de Ñuñoa de la ciudad de Santiago, al Consejo Nacional de Menores, que destinará la propiedad al Hogar de Menores en Situación Irregular "Cien Aguilas 1944".
