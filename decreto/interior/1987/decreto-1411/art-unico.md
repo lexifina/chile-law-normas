@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los Estatutos del Club Deportivo "La Franja de la Victoria", Unidad Vecinal No. 13, Comuna de Cerro Navia (ex - Unidad Vecinal 33, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 696 de 11 de Julio de 1984, Diario Oficial 31.996 de 1984, Expediente 5:258, Región Metropolitana.
+Inscríbase en los registros correspondientes.
