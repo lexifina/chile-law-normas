@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la recopilación de Leyes y Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Silvia Peña Morales, Ministro de Educación Pública Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Alvaro Arriagada Norambuena, Subsecretario de Educación Pública Subrogante.
