@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 1.065 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir los límites máximos de captura por armador para la unidad de pesquería Anchoveta Engraulis ringens, en el área marítima de la V a la X regiones, individualizada en la letra e) del artículo 2º de la ley Nº 19.713, correspondientes al año 2005, por los siguientes:
+VER DIARIO OFICIAL DE 29.03.2005, PÁGINA 2.
