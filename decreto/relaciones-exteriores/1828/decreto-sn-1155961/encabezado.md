@@ -1,0 +1,2 @@
+SECRETARIA DE LEGACION AL PERU.
+Santiago, Enero 17 de 1828.
