@@ -1,0 +1,1 @@
+1. Derógase el Reglamento de la Oficina de Bienestar de la Dirección General del Crédito Prendario aprobado por Decreto Supremo N° 3, de 26 de enero de 1983, del Ministerio del Trabajo y Previsión Social.
