@@ -1,1 +1,0 @@
-Artículo 1.o La renovación parcial de todas las Comisiones Mixtas de Sueldos se ajustará al término del período determinado por el inciso primero del artículo 7.o de la presente ley, estableciéndose por sorteo los miembros que durarán cuatro años en el ejercicio de sus funciones y los que durarán sólo dos años.
