@@ -1,3 +1,0 @@
-''Artículo único.- Prorrógase hasta el 30 de junio de 1999, con sujeción a las normas de la ley Nº 17.235, la vigencia de los avalúos de los bienes raíces agrícolas que rijan al 30 de junio de 1998 y fíjase a contar del 1 de julio de 1999 la vigencia de los nuevos avalúos que se determinen.
-Para la fijación de los nuevos avalúos, el Servicio de Impuestos Internos podrá eximir de la obligación de presentar la declaración a que se refiere el artículo 3º de la ley Nº 17.235, a todos los contribuyentes o a una parte de ellos.''.
-Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
