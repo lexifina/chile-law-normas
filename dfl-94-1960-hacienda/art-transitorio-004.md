@@ -1,1 +1,1 @@
-Artículo cuarto. Se faculta a la Empresa para recargar por una vez sus tarifas en un porcentaje igual a la cuota que, a título de impuesto de cifra de negocios, perciba sobre pasajes, fletes u otros servicios, de acuerdo con lo dispuesto en el artículo 43.o del D.F.L. N.o 386, de fecha 5 de Agosto de 1953, franquicia que se suprime por esta ley.
+Artículo 4°
