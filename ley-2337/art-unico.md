@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de sesenta mil pesos ($ 60.000) en la ereccion de un monumento a O'Higgins en la Plaza de Rancagua i en la transformacion de la misma.
