@@ -1,1 +1,1 @@
-Artículo 2.o Facúltase a las instituciones de previsión y a la Corporación de la Vivienda para aplicar lo dispuesto en el artículo anterior, a los casos de operaciones que se encuentren escrituradas a la fecha de vigencia de la presente ley.
+Artículo 2° Facúltase a las instituciones de previsión y a la Corporación de la Vivienda para aplicar lo dispuesto en el artículo anterior, a los casos de operaciones que se encuentren escrituradas a la fecha de vigencia de la presente ley.
