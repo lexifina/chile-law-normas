@@ -1,0 +1,4 @@
+Ley núm. 9,687
+APRUEBA PLANTA PARA EL PERSONAL DE LA CONTRALORIA GENERAL DE LA REPUBLICA Y ADOPTA LAS MEDIDAS QUE INDICA EN RELACIÓN CON DICHO SERVICIO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
