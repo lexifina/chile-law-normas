@@ -1,0 +1,1 @@
+Por resolución número 2.230 de 29 de octubre de 1999 de esta Subsecretaría, amplíase a PESQUERA DESA LIMITADA en un año, contado desde julio de 1999, el plazo para reiniciar operaciones con la nave ''Puma I'', respecto del recurso Merluza común en el litoral de la IV a VII regiones, en razón de haberse acreditado una circunstancia de fuerza mayor.
