@@ -30,7 +30,8 @@ Según se trate de atención ambulatoria (en consulta o domiciliaria) u hospital
 En caso de hospitalizaciones, la ficha contendrá, a lo menos según las disposiciones de los establecimientos asistenciales, carátulas, hojas de enfermería, hojas de evolución clínica, copias o resultados de exámenes, protocolos quirúrgicos, epicrisis y hojas de estadística.
 En casos de registros computacionales, éstos deberán cumplir con los mismos requisitos señalados en los párrafos precedentes.
 Para efectos de fiscalización los profesionales y entidades, deberán conservar las fichas clínicas, que contengan las atenciones, por un plazo mínimo de cinco años. El plazo señalado regirá a contar de la última atención efectuada al paciente. En caso de no disponerse de este documento o de los registros de respaldo, en las fechas consignadas en las órdenes de atención cobradas por el prestador, el Fondo presumirá que la prestación no ha sido otorgada.
-o) "Registro de respaldo": Se entenderá como tal, los datos específicos, incluidos en la ficha clínica, que respalda la ejecución de una determinada prestación de salud. El registro permite verificar fecha de la atención, evolución médica, nombre de quién dio la prestación, resultado de las terapias, técnicas empleadas, resultados de exámenes o procedimientos, intervención realizada, etc. En caso de no disponerse de los registros de respaldo, en las fechas consignadas en las órdenes de atención cobradas por el prestador, el Fondo presumirá que las prestaciones no han sido efectuadas.
+o) "Registro de respaldo": Se entenderá como tal, los datos específicos, incluidos en la ficha clínica, que respalda la ejecución de una determinada prestación de salud. El registro permite verificar fecha de la atención, evolución médica, nombre de quién dio la prestación, resultado de las terapias, técnicas empleadas, resultados de exámenes o procedimientos, intervención realizada, etc.
+En caso de no disponerse de los registros de respaldo, en las fechas consignadas en las órdenes de atención cobradas por el prestador, el Fondo presumirá que las prestaciones no han sido efectuadas.
 p) "Secreto Profesional": Es el deber que tienen los profesionales de mantener en absoluta reserva las informaciones, hechos y datos revelados por la persona que ha sido atendida, o que obtengan con ocasión de la atención prestada a un paciente.
 El secreto profesional es un derecho objetivo del paciente, que el profesional está obligado a respetar en forma absoluta, por ser un derecho natural, no prometido ni pactado.
 El profesional sólo podrá informar, cuando así lo establezcan las leyes, o sea imprescindible para salvar la vida del paciente, de sus familiares y contactos, o cuando los datos sean necesarios para la determinación u otorgamiento de beneficios de salud que correspondan a sus titulares conforme preceptúa el art. 10 de la Ley 19.628.
@@ -54,16 +55,16 @@ cobrarse en el Programa de Atención de
 Salud de la respectiva hospitalización
 o intervención quirúrgica del
 beneficiario, los códigos:
-* Atención médica del Recién Nacido en
+. Atención médica del Recién Nacido en
 sala de partos o pabellón quirúrgico
 (0101007).
-* Asistencia de cardiólogo a cirugía no
+. Asistencia de cardiólogo a cirugía no
 cardíaca (0101006).
-* Visita por médico tratante a enfermo
+. Visita por médico tratante a enfermo
 hospitalizado (0101008).
-* Visita por médico interconsultor o en
+. Visita por médico interconsultor o en
 junta médica (0101009).
-* Atención médica diaria a enfermo
+. Atención médica diaria a enfermo
 hospitalizado (0101010).
 a.2 En todos los casos de Atención Cerrada u
 Hospitalización: El Programa de Atención
@@ -231,7 +232,8 @@ Asimismo, las personas naturales, inscritas en la Modalidad de Libre Elección, 
 f) Para cobrar el valor de la Sala de Procedimiento, Derecho de Pabellón o Sala de Partos, la entidad deberá estar inscrita en el Rol.
 g) Los profesionales médicos deberán estar inscritos en el Rol y sólo podrán cobrar las Ordenes de Atención correspondientes a los códigos adicionales 1 al 4 (Sala de Procedimientos) de prestaciones que realicen y estén autorizadas; no podrán cobrar diferencias de acuerdo al art. 53 del D.S.369/85.
 h) Para cobrar honorarios profesionales de prestaciones que requieran Sala de Procedimiento, Derecho de Pabellón o Sala de Parto y que hayan sido efectuadas en entidades no inscritas en el Rol, se deberá individualizar claramente la entidad en el correspondiente Programa, debiendo el profesional cautelar que el establecimiento cumpla con los requisitos técnicos y sanitarios que establece el Fondo sobre convenios y sus modificaciones.
-i) Para efectos de Registro de respaldo, se entenderá como tal los datos específicos, incluidos en la ficha clínica, que respalda la ejecución de una determinada prestación de salud, para cuyo efecto el prestador se atendrá a lo señalado en el punto 1 letra o) 6.2 Presentación a cobro.
+i) Para efectos de Registro de respaldo, se entenderá como tal los datos específicos, incluidos en la ficha clínica, que respalda la ejecución de una determinada prestación de salud, para cuyo efecto el prestador se atendrá a lo señalado en el punto 1 letra o)
+6.2 Presentación a cobro.
 a) El profesional o entidad que cobra la prestación, es responsable de los documentos que llevan su firma, por lo que estos deberán presentarse de acuerdo a la reglamentación vigente.
 b) El cobro al Fondo por prestaciones de salud, procede únicamente una vez que éstas hayan sido efectuadas.
 c) Todas las Ordenes de Atención y los Programas de Atención de Salud que se presenten en cobranza, ya sea por profesionales o entidades, deberán llevar el nombre, cédula de identidad, edad, sexo, dirección y firma del beneficiario.
@@ -269,7 +271,8 @@ Arancel.
 c) Esta forma de cobro, se establece para exámenes tales como:
 - Determinación de hormonas, Grupo 03, Sub
 Grupo 03
-- Exámenes de Genética Grupo 03, Sub Grupo 04 - Exámenes de Inmunología Grupo 03, Sub Grupo
+- Exámenes de Genética Grupo 03, Sub Grupo 04
+- Exámenes de Inmunología Grupo 03, Sub Grupo
 05
 - Exámenes de anatomía patológica Grupo 08
 SubGrupo 01, con excepción de las
@@ -281,9 +284,9 @@ Dpto de Control y Calidad de Prestaciones
 del Fondo.
 d) Cuando se trate de laboratorios especializados, que requieran convenir con un tercero, prestaciones de laboratorio básico, la evaluación técnica será efectuada por el Dpto de Control y Calidad de Prestaciones del Fondo.
 7. GRUPO 01 CONSULTAS Y VISITAS MEDICAS.
-7.1 Prestaciones del Grupo 01 Atención Abierta El Fondo no autorizará la emisión de Ordenes de Atención del Grupo 01, SubGrupo 01, para un mismo beneficiario, en número superior a 2 por día. Asimismo, podrá definir otros límites máximos, de acuerdo a lo establecido en la letra f) del punto 30.
-Para efectos del cobro de las prestaciones 01-01-
-001, 01-01-002 y 01-01-003, los registros de respaldo mínimos corresponden a los siguientes:
+7.1 Prestaciones del Grupo 01 Atención Abierta
+El Fondo no autorizará la emisión de Ordenes de Atención del Grupo 01, SubGrupo 01, para un mismo beneficiario, en número superior a 2 por día. Asimismo, podrá definir otros límites máximos, de acuerdo a lo establecido en la letra f) del punto 30.
+Para efectos del cobro de las prestaciones 01-01- 001, 01-01-002 y 01-01-003, los registros de respaldo mínimos corresponden a los siguientes:
 identificación del paciente, fecha de atención, identificación del médico que otorga la atención y el detalle que corresponda, según lo definido en el punto 1.- letra o) de estas normas.
 7.1.1 "Definición de Consulta Médica".
 Es la atención profesional otorgada por el médico a un paciente en su Consultorio Privado o en un local destinado para estos efectos en un Hospital, Clínica o Centro de Salud, debiendo cumplir con los requisitos establecidos en la Resolución Exenta que regula el procedimiento de suscripción de convenios para la Modalidad de Libre Elección.
@@ -294,13 +297,11 @@ i) Los médicos, que opten por inscribir prestaciones establecidas en el Arancel
 Excepcionalmente en determinadas situaciones, que calificará el Fondo, y sólo para efectos de inscripción en la Modalidad de Libre Elección, se podrán acreditar como especialistas, con certificados emitidos por otras autoridades de las ya mencionadas.
 7.1.3 "Consulta médica electiva" (cód. 01-01-001):
 Es la atención profesional otorgada por un médico a un paciente, en las condiciones establecidas en el punto 7.1.1 anterior.
-7.1.4 "Consulta Médica de Neurólogo, Neurocirujano, Otorrinolaringólogo, Geriatra u Oncólogo" (cód.
-01-01-002):
+7.1.4 "Consulta Médica de Neurólogo, Neurocirujano, Otorrinolaringólogo, Geriatra u Oncólogo" (cód. 01-01-002):
 Es la atención profesional otorgada a un paciente, por un médico que dispone de la acreditación de alguna de las especialidades explicitadas en esta prestación. El código 01-01-002, sólo podrá ser cobrado por médicos inscritos como especialistas en el Fondo Nacional de Salud, que hayan acreditado dicha condición de acuerdo a lo dispuesto en el punto 7.1.2 de estas Normas, o por una entidad que cuente con médicos especialistas acreditados ante el Fondo.
 La realización de una consulta médica por parte de estos especialistas, no permite el cobro de la prestación 01-01-002 en forma conjunta con los códigos 01-01-001 y/o 01-01-003.
 El valor de la prestación considera incluido, todo lo señalado en los incisos segundo y tercero del punto 7.1.1 de estas normas.
-7.1.5 "Consulta Médica de Especialidades" (cód. 01-01-
-003):
+7.1.5 "Consulta Médica de Especialidades" (cód. 01-01- 003):
 Es la atención profesional otorgada a un paciente, por un médico que disponiendo de una especialidad acreditada según lo establecido en el punto 7.1.2 anterior, se encuentre inscrito como especialista en el Fondo Nacional de Salud y disponga de una antigüedad a lo menos de once años de ejercicio de su profesión, o por una entidad que cuente con especialistas acreditados ante el Fondo, cumpliendo con los años de ejercicio profesional exigidos.
 La prestación 01-01-003, tendrá un valor único, siendo independiente del nivel en que esté inscrito el profesional y considera incluido en su valor, todo lo señalado en los incisos segundo y tercero del punto 7.1.1 anterior.
 7.1.6 "Visita Médica Domiciliaria en Horario Hábil" (cód. 01-01-004), "Visita Médica Domiciliaria en Horario Inhábil": (cód. 01-01-005):
@@ -309,9 +310,14 @@ Deberán cumplirse los mismos requisitos establecidos para la consulta médica e
 7.1.7 "Atención Médica Integral" (cód. 01-01-020):
 Es un conjunto de prestaciones de salud, que permiten resolver en forma integral una patología aguda de tratamiento médico y detectar factores de riesgo de enfermedades de alta prevalencia o condiciones mórbidas en una etapa temprana de su historia natural.
 a) El valor, incluye lo siguiente:
-* Consulta de morbilidad * Control de salud del niño, preventivo del adulto o del adulto mayor
-* Consulta de especialidad, si se requiere.
-* Los exámenes de laboratorio e imagenología que sean solicitados para el diagnóstico y tratamiento del episodio mórbido y que a continuación se indican:
+. Consulta de morbilidad
+. Control de salud del niño, preventivo del
+adulto o del adulto mayor
+. Consulta de especialidad, si se requiere.
+. Los exámenes de laboratorio e imagenología
+que sean solicitados para el diagnóstico y
+tratamiento del episodio mórbido y que a
+continuación se indican:
 - Hemograma 03-01-045
 - Creatinina 03-02-023
 - Glicemia 03-02-047
@@ -330,7 +336,7 @@ a) El valor, incluye lo siguiente:
 - Hemocultivos (2) 03-06-009
 - Radiografía de tórax frontal y
 lateral 04-01-070
-* Los exámenes de laboratorio que se efectúen
+. Los exámenes de laboratorio que se efectúen
 para la detección de factores de riesgo o
 diagnóstico precoz de patologías, según
 corresponda:
@@ -341,7 +347,7 @@ de 40 años y pacientes con antecedentes
 familiares de Diabetes Mellitus
 - Papanicolau (PAP): mujeres entre 25 y 64
 años (1 cada 3 años).
-* Las actividades preventivas que se efectúen
+. Las actividades preventivas que se efectúen
 para la detección de factores de riesgo o
 diagnóstico precoz de patologías, según
 corresponda:
@@ -405,14 +411,14 @@ con libro de reclamos y sugerencias.
 hospitalizado" (cód. 01-01-008):
 Es la atención profesional realizada por un médico tratante, a su paciente internado en un Hospital o Clínica. La atención médica, se registrará en la ficha clínica de la institución, debiendo además cumplirse lo establecido en el punto 7.1.1 anterior.
 En el caso en que no se cumpla la condición de médico tratante, entendiéndose como tal, al médico, persona natural, responsable de la atención del paciente y que aparece identificado en el respectivo Programa de Atención de Salud la prestación efectuada se pagará a través del código 01-01-010. Tampoco, corresponde el cobro del código 01-01-008, cuando se trate de atenciones efectuadas por médicos residentes o funcionarios del establecimiento en el que se encuentra internado el paciente.
-Constituye excepción para el cobro del código 01-
-01-008 la atención efectuada por un médico psiquiatra tratante, cuando su paciente se encuentra internado en uno de dichos centros asistenciales. En esos casos, el cobro de las atenciones se regirán exclusivamente por lo establecido en el punto 13 de estas Normas.
+Constituye excepción para el cobro del código 01- 01-008 la atención efectuada por un médico psiquiatra tratante, cuando su paciente se encuentra internado en uno de dichos centros asistenciales. En esos casos, el cobro de las atenciones se regirán exclusivamente por lo establecido en el punto 13 de estas Normas.
 7.2.2 "Visita por médico interconsultor a enfermo hospitalizado"(cód. 01-01-009):
 Es la atención profesional realizada por un médico interconsultor en junta médica o no, a un paciente internado en un Hospital o Clínica. El registro de la atención, se efectuará en la ficha clínica de la institución, debiendo además cumplirse lo establecido en el punto 7.1.1 de estas normas.
 El código 01-01-009 sólo podrá cobrarse en el Programa de Atención de Salud del beneficiario hospitalizado. No corresponderá el cobro de esta prestación, en las atenciones efectuadas por médicos residentes, o funcionarios del establecimiento en el que se encuentra internado el paciente.
 El médico tratante o el interconsultor, tendrá la obligación de registrar la atención efectuada en la ficha clínica de la entidad, sin perjuicio de que pueda consignarla además en su propia ficha.
 En caso de no cumplirse este requisito, el Fondo asumirá que la prestación no ha sido otorgada.
-7.2.3 "Atención Médica Diaria a Enfermo Hospitalizado"(cód. 01-01-010):
+7.2.3 "Atención Médica Diaria a Enfermo
+Hospitalizado"(cód. 01-01-010):
 Es la atención médica otorgada a un paciente internado en un establecimiento, por un médico funcionario o residente, actuando en calidad de médico tratante. Comprende la evaluación médica diaria, indicaciones de tratamientos y controles necesarios. Deberá cumplir con los requisitos establecidos en el punto 7.1.1 de estas normas.
 El cobro del código 01-01-010, sólo podrá efectuarse a través del Programa de Atención de Salud, del beneficiario hospitalizado. En el caso de las atenciones efectuadas por médicos psiquiatras, no corresponderá el cobro de la prestación 01-01-010.
 7.2.4 Máximos de prestaciones 01-01-008 y 01-01-010:
@@ -428,17 +434,15 @@ El establecimiento asistencial, deberá consignar la fecha efectiva de ingreso y
 b) "Días Camas"(códigos 02-02-007 y 02-02-008 ):
 Corresponde utilizar esta codificación, cuando se trate de la permanencia de un paciente en un establecimiento asistencial, sin pernoctar, ocupando cama entre las 08:00 hrs. A.M. y 20:00 hrs. P.M.
 En lo que sea pertinente, estas prestaciones incluyen en su valor lo establecido en la letra d) de este punto.
-c) "Días Camas de Hospitalización"(códigos 02-02-
-004 al 02-02-006) (códigos 02-02-009 al 02-02-
-010) (códigos 02-02-101 al 02-02-116) (códigos 02-02-201 al 02-02-203) (códigos 02-02-301 al 02-02-303):
+c) "Días Camas de Hospitalización"(códigos 02-02- 004 al 02-02-006) (códigos 02-02-009 al 02-02- 010) (códigos 02-02-101 al 02-02-116) (códigos 02-02-201 al 02-02-203) (códigos 02-02-301 al 02-02-303):
 Corresponde la aplicación de los códigos Días Camas de Hospitalización, cuando se trate de la permanencia de un paciente en un establecimiento asistencial, ocupando una cama y cumpliéndose además la condición de pernoctar.
 En hospitalizaciones en una Unidad de Cuidados Intensivos (códigos 02-02-201 al 02-02-203) o de Intermedio (código 02-02-301 al 02-02-303), cuando no se cumpla la condición de "pernoctar" y para la permanencia del primer día en dichos recintos, procederá el cobro de diferencias por Día Cama (establecidas por D.S. Nº 369/85 art. 53) en forma proporcional al número de horas que el paciente permaneció en la respectiva Unidad.
 Lo anterior, sin perjuicio de la forma en que el Fondo, valorice o emita las Ordenes de Atención correspondientes.
 Para todos los Días Cama de Hospitalización, se entiende incluido en su valor lo señalado en la letra d) de este punto y las exigencias específicas por tipo de Día Cama, establecidas más adelante.
 d) Los valores, que se consignan en el Arancel para los respectivos Días Camas, incluyen:
-* El uso de un catre clínico con la respectiva
+. El uso de un catre clínico con la respectiva
 ropa de cama.
-* Los materiales y elementos de enfermería no
+. Los materiales y elementos de enfermería no
 desechables y a lo menos los siguientes
 insumos de uso general:
 º Gasa, algodón, tórulas, apósitos de
@@ -448,11 +452,11 @@ cualquier tipo.
 º Antisépticos y desinfectantes de todo
 tipo (líquido, en polvo o aerosol).
 º Oxígeno y aire comprimido.
-* La alimentación oral diaria, prescrita
+. La alimentación oral diaria, prescrita
 por el médico tratante, con excepción de
 las fórmulas especiales tipo OSMOLITE o
 similares.
-* Atención completa de procedimientos de
+. Atención completa de procedimientos de
 enfermería, incluyendo las curaciones,
 colocaciones de sondas, inyecciones,
 enemas, tomas de muestra, administración
@@ -462,10 +466,10 @@ como saturación de O2 con oxímetro,
 aerosolterapia (nebulizaciones) con aire
 comprimido y oxígeno, aerosolterapia con
 presión positiva intermitente.
-* La atención propia del médico residente,
+. La atención propia del médico residente,
 toda vez que sea necesaria en ausencia del
 médico tratante.
-* La administración de transfusiones de sangre
+. La administración de transfusiones de sangre
 y/o hemocomponentes, cuando sea efectuada
 por personal diferente del médico o
 tecnólogo médico del Banco de Sangre o
@@ -541,25 +545,45 @@ b) Cuando se trate de prestaciones del Grupo 04 SubGrupo 04, la presentación de
 c) En los exámenes de imagenología en que se requiera anestesia general o regional, el uso de esta se deberá fundamentar en el Programa respectivo. En base a éste se emitirán las correspondientes Ordenes de Atención para el radiólogo y para los demás profesionales que participen, incluido el anestesista.
 e) Para efecto de prescripción y cobro de exámenes de imagenología, el prestador debe ajustarse a lo establecido en los puntos 4 y 6 de estas Normas.
 f) Las prestaciones del Grupo 04 Subgrupo 05, Resonancia Magnética, además de lo establecido en las letras precedentes, se ajustarán a lo siguiente:
-- Requerirán de la prescripción efectuada por un médico especialista.
-- Para la emisión de Ordenes de Atención de Salud, se exigirá la presentación de un formulario para confección de Programa de Atención de Salud, al que se anexará la prescripción del médico tratante, punto 3 de estas Normas.
-- Las prestaciones de este Subgrupo, tendrán un valor único y no estarán afectas al nivel de inscripción del prestador que las otorgue.
-- El valor de las prestaciones incluye el medio de contraste que se requiera para la ejecución de los exámenes.
-- El límite financiero de este Grupo, será de una prestación por año, por beneficiario.
-- El Fondo podrá autorizar la valorización de prestaciones adicionales, para los casos especiales que se justifiquen técnicamente.
-Para este efecto, se confeccionará un Programa Complementario, el que se ajustará a la normativa específica de este tipo de programas punto 3 letra c).
+- Requerirán de la prescripción efectuada por un
+médico especialista.
+- Para la emisión de Ordenes de Atención de
+Salud, se exigirá la presentación de un
+formulario para confección de Programa de
+Atención de Salud, al que se anexará la
+prescripción del médico tratante, punto 3 de
+estas Normas.
+- Las prestaciones de este Subgrupo, tendrán un
+valor único y no estarán afectas al nivel de
+inscripción del prestador que las otorgue.
+- El valor de las prestaciones incluye el medio
+de contraste que se requiera para la ejecución
+de los exámenes.
+- El límite financiero de este Grupo, será de una
+prestación por año, por beneficiario.
+- El Fondo podrá autorizar la valorización de
+prestaciones adicionales, para los casos
+especiales que se justifiquen técnicamente.
+Para este efecto, se confeccionará un Programa
+Complementario, el que se ajustará a la
+normativa específica de este tipo de programas
+punto 3 letra c).
 11. KINESIOLOGIA Y FISIOTERAPIA (GRUPO 06).
 11.1 Generalidades
 a) El Fondo financiará exclusivamente prestaciones de este Grupo destinadas al tratamiento de patologías recuperables, con carácter curativo.
 b) Los profesionales que dispongan de título de Kinesiólogo(a) y que deseen acceder a la Modalidad de Libre Elección, deberán inscribirse en el Rol que lleva el Fondo, suscribiendo el respectivo convenio y adjuntando los antecedentes exigidos por el Fondo para este grupo arancelario. Los médicos cirujanos con especialidad en fisiatría, podrán también acceder a la inscripción de prestaciones del grupo 06, debiendo cumplir con los requisitos establecidos para este tipo de convenios.
 c) Los médicos tratantes que indiquen atenciones para este grupo arancelario, lo harán derivando a los pacientes mediante prescripción médica en la que se identificará al beneficiario, además de consignar el diagnóstico y la indicación de tratamiento, no siendo imprescindible el detalle de cada terapia a realizar.
 d) Para la emisión de Ordenes de Atención de Salud, el profesional que otorgará las prestaciones del Grupo 06, deberá confeccionar un Programa de Atención de Salud (PAS), en el que se debe incluir:
-* Datos de identificación del beneficiario.
-* Datos de identificación del Profesional que efectuará el tratamiento.
-* Información del Establecimiento o lugar de atención ambulatoria
-* Diagnóstico y duración del tratamiento (desde, hasta)
-* Detalle de las prestaciones a otorgar
-(evaluaciones y procedimientos) y número de sesiones a realizar.
+. Datos de identificación del beneficiario.
+. Datos de identificación del Profesional que
+efectuará el tratamiento.
+. Información del Establecimiento o lugar de
+atención ambulatoria
+. Diagnóstico y duración del tratamiento (desde,
+hasta)
+. Detalle de las prestaciones a otorgar
+(evaluaciones y procedimientos) y número de
+sesiones a realizar.
 e) En la eventualidad que un paciente necesite la prolongación de un tratamiento fisiokinésico, tanto en forma ambulatoria como hospitalizada, se deberá confeccionar un Programa Complementario, de acuerdo a lo establecido en el punto 3 letra d) acompañado de los antecedentes clínicos correspondientes, el que requerirá aprobación previa del Fondo.
 f) No corresponde el cobro de la prestación código 06-01-022 (Masoterapia) en pacientes con patología respiratoria.
 g) Sólo cuando se trate de prestaciones diferentes incluidas en un mismo código, se acepta el cobro de códigos repetidos en un mismo Programa o para la misma fecha de atención.
@@ -567,12 +591,31 @@ h) No se aceptará la bilateralidad o aplicación simultánea de la misma presta
 i) Para el cobro de las prestaciones del grupo 06, los profesionales deberán disponer de los registros que avalen la ejecución de las prestaciones otorgadas, ya que en su defecto el Fondo presumirá que éstas no han sido efectuadas.
 Para ello se tendrá presente lo que sigue:
 Registros en atención ambulatoria
-- Disponer de ficha general que como mínimo consigne nombre del enfermo, diagnóstico, nombre del médico que derivó e indicó el tratamiento, fecha inicio y término tratamiento, evaluación general y terapias a realizar.
-- Asimismo, para respaldo del cobro de sesiones y terapias, incluidas en los Programas de Atención, el Fondo aceptará como válidas las fechas consignadas en los registros calendarizados de asistencia, además de las siglas de terapia realizada.
+- Disponer de ficha general que como mínimo
+consigne nombre del enfermo, diagnóstico, nombre
+del médico que derivó e indicó el tratamiento,
+fecha inicio y término tratamiento, evaluación
+general y terapias a realizar.
+- Asimismo, para respaldo del cobro de sesiones
+y terapias, incluidas en los Programas de
+Atención, el Fondo aceptará como válidas las
+fechas consignadas en los registros
+calendarizados de asistencia, además de las
+siglas de terapia realizada.
 Registros en atención en domicilio
-- Sin perjuicio de que el grupo 06 de prestaciones no diferencie en general las atenciones efectuadas en domicilio, el profesional que realiza este tipo de atención, debe al menos disponer de un registro que individualice al paciente atendido, las fechas y lugar de la atención.
+- Sin perjuicio de que el grupo 06 de prestaciones
+no diferencie en general las atenciones
+efectuadas en domicilio, el profesional que
+realiza este tipo de atención, debe al menos
+disponer de un registro que individualice al
+paciente atendido, las fechas y lugar de la
+atención.
 Registros en atención hospitalizada
-- Tratándose de atenciones otorgadas en forma hospitalizada, los registros se efectuarán por el kinesiólogo en la ficha general del paciente, o en el sistema de registros que el centro asistencial disponga para estos efectos.
+- Tratándose de atenciones otorgadas en forma
+hospitalizada, los registros se efectuarán por
+el kinesiólogo en la ficha general del paciente,
+o en el sistema de registros que el centro
+asistencial disponga para estos efectos.
 11.2 Atención Ambulatoria
 a) En los pacientes ambulatorios el programa podrá contemplar hasta 10 sesiones, permitiéndose una diaria, con un máximo de 3 prestaciones por sesión. Además, podrán incluir hasta 2 evaluaciones por tratamiento, sin requerir la indicación médica expresa, aún cuando esta atención deberá constar en los registros correspondientes. Los Programas de atención complementaria, no podrán incluir nuevas evaluaciones.
 b) Se establece un límite máximo de 3 Programas de Atención de Salud anuales, por paciente ambulatorio.
@@ -610,21 +653,36 @@ f) Preparación de Hemocomponentes:
 Las prestación 07-02-001, ha sido incorporada, para transparentar los costos asociados a esta actividad, la que además de la entrevista y selección del donante, incluye la extracción, fraccionamiento y preparación del hemocomponente.
 Corresponde el cobro de un código 07-02-001 por cada hemocomponente transfundido.
 g) Estudios previos a Transfusión:
-La prestación 07-02-003 Set de exámenes por unidad de glóbulos rojos transfundido y el código 07-02-
-004 set de exámenes por unidad transfundida de plasma o plaquetas, reemplazan al anterior 03-01-
-073, siéndoles aplicables la normativa siguiente:
+La prestación 07-02-003 Set de exámenes por unidad de glóbulos rojos transfundido y el código 07-02- 004 set de exámenes por unidad transfundida de plasma o plaquetas, reemplazan al anterior 03-01- 073, siéndoles aplicables la normativa siguiente:
 - El código 07-02-003 incluye en su valor:
-clasificación ABO y Rho del donante, VDRL, anticuerpos anti VIH, antígeno de superficie hepatitis B, anticuerpos anti virus hepatitis C, anticuerpos anti HTLV - I y II, anticuerpos anti trepanozoma cruzi (Chagas), prueba de compatibilidad eritrocitaria.
+clasificación ABO y Rho del donante, VDRL,
+anticuerpos anti VIH, antígeno de superficie
+hepatitis B, anticuerpos anti virus hepatitis
+C, anticuerpos anti HTLV - I y II, anticuerpos
+anti trepanozoma cruzi (Chagas), prueba de
+compatibilidad eritrocitaria.
 - El código 07-02-004 incluye en su valor:
-clasificación ABO y Rho, VDRL, anticuerpos anti VIH, antígeno de superficie hepatitis B, anticuerpos anti virus hepatitis C, anticuerpos anti HTLV - I y II, anticuerpos anti trepanozoma cruzi (Chagas).
+clasificación ABO y Rho, VDRL, anticuerpos
+anti VIH, antígeno de superficie hepatitis B,
+anticuerpos anti virus hepatitis C, anticuerpos
+anti HTLV - I y II, anticuerpos anti trepanozoma
+cruzi (Chagas).
 - Para el cobro de las prestaciones 07-02-003 y 07-
-02-004, y dado que en su valor se ha incorporado índice nacional de fraccionamiento, se aplicará regla de un código por cada unidad transfundida, diferenciándose la codificación según el tipo de hemocomponente del que se trate.
+02-004, y dado que en su valor se ha incorporado
+índice nacional de fraccionamiento, se aplicará
+regla de un código por cada unidad transfundida,
+diferenciándose la codificación según el tipo de
+hemocomponente del que se trate.
 h) Pago de Procedimientos Transfusionales:
 Corresponderá el pago de un procedimiento transfusional, por "Acto Transfusional", en la forma siguiente:
 - Corresponde el pago de un procedimiento 07-02-
-006, 07-02-007 o 07-02-008, por cada 4 unidades (o su fracción) de glóbulos rojos o plasma transfundido.
+006, 07-02-007 o 07-02-008, por cada 4 unidades
+(o su fracción) de glóbulos rojos o plasma
+transfundido.
 - Corresponde el pago de un procedimiento 07-02-
-006, 07-02-007 o 07-02-008, por cada 6 unidades (o su fracción) de crioprecipitados o plaquetas transfundidas.
+006, 07-02-007 o 07-02-008, por cada 6 unidades
+(o su fracción) de crioprecipitados o plaquetas
+transfundidas.
 i) Las prestaciones de este Grupo, no tendrán recargo horario y no estarán afectas al nivel de inscripción del prestador que las otorgue.
 13. PSIQUIATRIA (GRUPO 09 SUBGR. 01).
 a) Las atenciones psiquiátricas otorgadas por un profesional médico, deben ser cobradas a través de los códigos identificados en el Grupo 09 y requieren la confección de un Programa de Atención de Salud con respaldo de un especialista.
@@ -633,11 +691,19 @@ Exceptúa la exigencia de confección de Programa de Atención de Salud, la pres
 b) En cada Programa de Atención de Salud sólo se podrá incluir hasta un máximo de dos tipos de prestaciones diferentes y la suma total de estas no deberá ser superior al número de días de tratamiento.
 c) En la eventualidad de requerirse un mayor número de atenciones, éstas deberán ser presentadas y fundamentadas en un Programa Complementario, de acuerdo a lo establecido en el punto 3 letra d) de estas normas, adjuntando los antecedentes clínicos pertinentes. El Fondo autorizará o denegará el pago de estas prestaciones.
 d) Atención ambulatoria :
-- En pacientes agudos ambulatorios, el límite máximo de prestaciones 09-01-005 será de 2 por semana, hasta por 3 meses.
-- El tratamiento ambulatorio de pacientes agudos estabilizados, tendrá un límite máximo de 1 prestación 09-01-005 por semana.
+- En pacientes agudos ambulatorios, el límite
+máximo de prestaciones 09-01-005 será de 2
+por semana, hasta por 3 meses.
+- El tratamiento ambulatorio de pacientes agudos
+estabilizados, tendrá un límite máximo de 1
+prestación 09-01-005 por semana.
 e) Atención hospitalizada :
-- En pacientes agudos hospitalizados, el límite máximo de prestaciones 09-01-005 será de 3 por semana, hasta por 2 meses.
-- El tratamiento de pacientes agudos estabilizados que permanecen hospitalizados, tendrá un límite máximo de 4 prestaciones 09-01-005 al mes.
+- En pacientes agudos hospitalizados, el límite
+máximo de prestaciones 09-01-005 será de 3 por
+semana, hasta por 2 meses.
+- El tratamiento de pacientes agudos estabilizados
+que permanecen hospitalizados, tendrá un límite
+máximo de 4 prestaciones 09-01-005 al mes.
 f) En pacientes crónicos, el cobro se efectuará a través del código 09-01-001, con máximo de 2 prestaciones por mes.
 g) Cuando se trate de pacientes hospitalizados, por causa médica no psiquiátrica y se requiera una interconsulta de este especialista, el médico psiquiatra podrá cobrar esta atención a través del código 01-01-009 "Visita por médico interconsultor (o en junta médica c/u) a enfermo hospitalizado". En estos casos, el límite máximo es de 1prestación por día.
 h) Prueba Aversiva (Código 09-01-004):
@@ -667,8 +733,15 @@ Se exceptúan de este requisito, la prestación Consulta psicólogo clínico có
 b) La emisión de Ordenes de Atención por los códigos 09-02-010 al 09-02-020, no requieren la prescripción previa del médico tratante.
 14.4 Límites Financieros.
 Las prestaciones de este Subgrupo, tendrán los siguientes máximos financieros:
-* La prestación consulta psicólogo código 09-02-001, tendrá un límite de dos al año por beneficiario * Las prestaciones de psicoterapia códigos 09-02-002 y 09-02-003, tendrán un máximo de veinticuatro al año por beneficiario.
-* Podrán emitirse los códigos 09-02-010 al 09-02-020, con un máximo de hasta tres prestaciones al año por beneficiario.
+. La prestación consulta psicólogo código
+09-02-001, tendrá un límite de dos al año
+por beneficiario
+. Las prestaciones de psicoterapia códigos
+09-02-002 y 09-02-003, tendrán un máximo
+de veinticuatro al año por beneficiario.
+. Podrán emitirse los códigos 09-02-010 al
+09-02-020, con un máximo de hasta tres
+prestaciones al año por beneficiario.
 15. FONOAUDIOLOGIA (GRUPO 13 SUB-GRUPO 03).
 15.1 Generalidades.
 a) Los profesionales que deseen otorgar prestaciones por la Modalidad de Libre Elección, deberán inscribirse en el Rol de la Modalidad, ajustándose a los procedimientos establecidos a los cuales se entienden incorporados.
@@ -678,15 +751,23 @@ c) Deberá llevarse un registro clínico por cada paciente, en el que constarán
 15.2 Emisión de Ordenes de Atención.
 a) Para la emisión de los BAS del Grupo 13 SubGrupo 03, se requerirá la confección previa de un Programa de Atención de Salud, extendido por el médico tratante o por el Fonoaudiólogo, en cuyo caso se deberá atener estrictamente a la respectiva prescripción médica.
 Dicha prescripción deberá establecer en forma explícita el diagnóstico, el tipo de prestaciones indicadas y el número de sesiones a otorgar. Se exceptúan las prestaciones códigos 13-03-001 y 13-03-002.
-b) Las prestaciones denominadas como Evaluación de la Voz (cód. 13-03-001), Evaluación del Habla (cód. 13-03-002) y Evaluación del Lenguaje (cód.
-13-03-003), deberán incluir un informe escrito del profesional y el detalle de las funciones examinadas.
+b) Las prestaciones denominadas como Evaluación de la Voz (cód. 13-03-001), Evaluación del Habla (cód. 13-03-002) y Evaluación del Lenguaje (cód. 13-03-003), deberán incluir un informe escrito del profesional y el detalle de las funciones examinadas.
 c) Las prestaciones de Fonoaudiología, tendrán los máximos por beneficiario que a continuación se indican:
-* Evaluación de la Voz (cód. 13-03-001), máximo 1 sesión anual y un mínimo de 30 minutos de duración.
-* Evaluación del Habla (cód. 13-03-002), máximo 2 sesiones anuales y un mínimo de 30 minutos de duración.
-* Evaluación del Lenguaje (cód. 13-03-003), máximo 3 sesiones anuales y un mínimo de 30 minutos de duración.
-* Rehabilitación de la Voz (cód. 13-03-004), máximo 15 sesiones anuales y un mínimo de 30 minutos de duración.
-* Rehabilitación del Habla y/o del Lenguaje (cód.
-13-03-005), máximo 30 sesiones anuales y un mínimo de 30 minutos de duración.
+. Evaluación de la Voz (cód. 13-03-001), máximo
+1 sesión anual y un mínimo de 30 minutos de
+duración.
+. Evaluación del Habla (cód. 13-03-002), máximo
+2 sesiones anuales y un mínimo de 30 minutos de
+duración.
+. Evaluación del Lenguaje (cód. 13-03-003), máximo
+3 sesiones anuales y un mínimo de 30 minutos de
+duración.
+. Rehabilitación de la Voz (cód. 13-03-004), máximo
+15 sesiones anuales y un mínimo de 30 minutos de
+duración.
+. Rehabilitación del Habla y/o del Lenguaje (cód.
+13-03-005), máximo 30 sesiones anuales y un
+mínimo de 30 minutos de duración.
 16. PROCEDIMIENTOS DIAGNÓSTICO TERAPÉUTICOS
 16.1 Procedimiento Autónomo
 a) Es aquella prestación (intervención, procedimiento, examen, etc.) que habitualmente forma parte o es etapa de una más compleja y que puede ser ejecutada en forma independiente. Para facilitar su identificación, ha sido señalada generalmente, como (proc. aut.) en el Arancel.
@@ -703,7 +784,8 @@ Ejemplo:
 Prestación requerida: 18-02-012
 Gastroenteroanastomosis
 (proc. aut.)
-- Asociada a otra prestación de la que no forma parte.
+- Asociada a otra prestación de la que no forma
+parte.
 Ejemplo:
 Prestación requerida: 18-02-031 Colecistostomía
 (proc.aut.)
@@ -716,15 +798,15 @@ b) En los procedimientos diagnósticos y terapéuticos, que no tengan contemplad
 c) El médico tratante deberá llevar registros, ya sea en una ficha clínica y/o en un protocolo operatorio de los procedimientos diagnósticos o terapéuticos que realice.
 16.3 Hemodiálisis y Peritoneodiálisis.
 a) De acuerdo a lo establecido en la letra b) del punto 3, deberán cobrarse a través de Programa de Atención de Salud, los siguientes códigos:
-* Hemodiálisis con insumos incluidos 19-01-023
-* Hemodiálisis sin insumos 19-01-024
-* Peritoneodiálisis (incluye insumos) 19-01-025
-* Peritoneodiálisis continua en paciente
+. Hemodiálisis con insumos incluidos 19-01-023
+. Hemodiálisis sin insumos 19-01-024
+. Peritoneodiálisis (incluye insumos) 19-01-025
+. Peritoneodiálisis continua en paciente
 crónico 19-01-026
-* Hemodiálisis tratamiento mensual 19-01-027
-* Hemodiálisis con Bicarbonato con
+. Hemodiálisis tratamiento mensual 19-01-027
+. Hemodiálisis con Bicarbonato con
 insumos (por sesión) 19-01-028
-* Hemodiálisis con Bicarbonato con
+. Hemodiálisis con Bicarbonato con
 insumos (tratamiento mensual) 19-01-029
 Como todo Programa de Atención de Salud, sólo podrá ser presentado a cobro una vez efectuadas todas las prestaciones programadas. En caso de no completarse el número de diálisis programadas, el Programa deberá ser revalorizado, antes de su presentación a cobro.
 Tal como lo expresan los artículos 7° y 10º del Arancel, estos códigos no tendrán derecho a recargo horario y no serán afectados por el grupo de inscripción del profesional o entidad que otorga la prestación.
@@ -760,7 +842,8 @@ Respecto a marcadores para hepatitis B y C, deben controlarse además frente a c
 Exámenes Anuales
 - Ferritina 03-01-026
 - Aluminio en líquido 03-02-035
-de Diálisis (en la medida que la tecnología de cuantificación sea accesible)
+de Diálisis (en la medida que la tecnología
+de cuantificación sea accesible)
 Marcadores de Infección Viral
 - Antígeno hepatitis B 03-06-079
 - Anticuerpo antihepatitis C 03-06-081
@@ -804,13 +887,11 @@ En el caso de la peritoneodiálisis intermitente el Fondo establecerá en forma 
 16.4 Otros procedimientos.
 a) Las sesiones de inmunoterapia se pagarán con el código 17-07-036, atención que incluye el valor de la vacuna, su colocación y el tratamiento de las reacciones adversas.
 b) Para la aplicación del código 19-01-019, se aceptará un máximo de 10 instilaciones vesicales por Programa. Este código incluye la colocación de la sonda vesical más el procedimiento de instilación.
-c) Las prestaciones "Monitoreo Basal" (código 20-01-
-009) y "Monitoreo fetal estresante, con control permanente del especialista y tratamiento de las posibles complicaciones" (código 20-01-010), no podrán ser cobrados una vez iniciado el trabajo de parto.
+c) Las prestaciones "Monitoreo Basal" (código 20-01- 009) y "Monitoreo fetal estresante, con control permanente del especialista y tratamiento de las posibles complicaciones" (código 20-01-010), no podrán ser cobrados una vez iniciado el trabajo de parto.
 d) En infiltraciones de nervios y/o raíces nerviosas se pagará el valor unitario por sesión, sin considerar el número de infiltraciones.
 e) La Polisomnografía (cód. 11-01-045) comprende a lo menos los siguientes exámenes:
 electroencefalograma, electrocardiograma, electronistagmografía y monitoreo de apnea.
-f) Las prestaciones del Grupo 05 Medicina Nuclear
-y Radioterapia, no estarán afectas a recargo horario. De acuerdo a lo señalado en el punto 3 letra b), para la emisión de las respectivas órdenes, se requiere la confección de un Programa de Atención de Salud, con excepción del Subgrupo 01.
+f) Las prestaciones del Grupo 05 Medicina Nuclear y Radioterapia, no estarán afectas a recargo horario. De acuerdo a lo señalado en el punto 3 letra b), para la emisión de las respectivas órdenes, se requiere la confección de un Programa de Atención de Salud, con excepción del Subgrupo 01.
 g) En aquellos procedimientos diagnósticos y terapéuticos, que de acuerdo a criterios técnicos requieran sedación y ésta sea efectuada por el mismo médico, corresponderá la valorización del 10% de los honorarios del primer cirujano. Este valor incluye la administración, el control posterior al procedimiento y el tratamiento de las eventuales reacciones adversas.
 17. OFTALMOLOGIA (GRUPO 12)
 a) El Fondo Nacional de Salud pagará la consulta oftalmológica, con una Orden de Atención código 01-01-001 sumada a una Orden de Atención código 12-01-019, ambas valorizadas según grupo de inscripción del profesional. La consulta oftalmológica incluye procedimientos habituales, tales como tonometría, refracción, gonioscopía, fondo de ojo, etc.
@@ -834,8 +915,7 @@ c) La fecha y la hora de comienzo y término de las intervenciones que se hagan 
 d) En las intervenciones quirúrgicas, la principal responsabilidad legal, ética y reglamentaria es del primer cirujano (cirujano tratante). En caso de incurrirse en alguna irregularidad administrativa de cobro, esta situación afecta a todo el equipo quirúrgico.
 e) En intervenciones quirúrgicas, obstétricas y traumatológicas, el médico cirujano, deberá registrar en la ficha clínica y/o protocolo operatorio la atención otorgada, los profesionales que participaron en la intervención, como asimismo, a solicitud del paciente o familiar responsable, deberá entregar un informe escrito, claramente legible, del tratamiento realizado, agregando toda la información clínica útil sobre variantes o complicaciones de la intervención.
 En él deberá consignar el nombre del enfermo, fecha e identificación del establecimiento donde se realizó; nombre completo, RUT, y dirección profesional del primer cirujano, lo que se deberá ratificar con su firma.
-El honorario del primer cirujano incluye la intervención quirúrgica y la atención post-
-operatoria directamente derivada de ella, hasta por 15 días.
+El honorario del primer cirujano incluye la intervención quirúrgica y la atención post- operatoria directamente derivada de ella, hasta por 15 días.
 La atención del post-operatorio (15 días), es responsabilidad del cirujano tratante y será obligación de este profesional, velar porque ante su ausencia justificada, dicha atención sea efectuada por alguno de los integrantes del equipo quirúrgico o por otro profesional médico de su confianza. No corresponde ningún pago por este concepto.
 Se considera incluidos en el honorario del primer cirujano, tanto la preparación previa, como aquellas maniobras efectuadas durante o inmediatamente después de la intervención quirúrgica o procedimiento, por lo que no corresponde su cobro separadamente.
 f) Los valores que señala el Arancel para las intervenciones, cualquiera sea la técnica utilizada, salvo que el arancel señale expresamente otro valor, comprenden el honorario total y de cada uno de los miembros que componen el equipo médico, (primer cirujano, médicos ayudantes y anestesiólogo), si la prestación lo requiere.
@@ -846,8 +926,7 @@ En el caso que el primer cirujano fundamente la decisión de no cobrar ningún h
 No obstante, todas las demás prestaciones que requiera el paciente podrán ser pagadas mediante Ordenes de Atención.
 i) Cuando un mismo equipo y en un mismo acto quirúrgico practique dos o más intervenciones de distinto código, ya sea por la misma u otra incisión o por diferentes vías de acceso, deberán cobrar el 100% de aquella de mayor valor y el 50% de la de segundo mayor valor.
 Para efecto del cálculo de la prestación de mayor valor, se considerará la suma del total de los honorarios del equipo quirúrgico. (No incluye honorarios de anestesista, para cuyo cálculo debe aplicarse lo establecido en el punto 20 letra d) de estas Normas.
-j) En los casos de cirugía bilateral de la misma
-prestación, por el mismo equipo, se pagará el 100% del valor arancelario de una intervención y el 50% de la otra, salvo que el Arancel expresamente especifique un procedimiento diferente.
+j) En los casos de cirugía bilateral de la misma prestación, por el mismo equipo, se pagará el 100% del valor arancelario de una intervención y el 50% de la otra, salvo que el Arancel expresamente especifique un procedimiento diferente.
 k) Cuando a un mismo paciente se le practiquen en un mismo acto quirúrgico en forma simultánea o sucesiva, dos o más operaciones por distintos equipos de cirujanos, a través de la misma o diferentes incisiones, cada equipo cobrará sus honorarios en forma independiente. El Fondo pagará el 100% del valor de las respectivas prestaciones efectuadas.
 Para acceder a lo anterior, la totalidad de los cirujanos y ayudantes que participen en cada una de las intervenciones quirúrgicas deberán ser personas diferentes, lo que deberá constar en los documentos clínicos y administrativos, así como en los respectivos Programas de Atención de Salud
 De cumplirse con estos requisitos, se deberá confeccionar dos o más Programas separados, el de mayor valor con equipo quirúrgico y anestesista y los otros, sin anestesista para las intervenciones simultáneas y con anestesista para aquellas intervenciones que sean sucesivas.
@@ -864,16 +943,35 @@ Para la aprobación o rechazo de la nueva cirugía, el Fondo podrá solicitar lo
 Normas Específicas.
 a) TRASPLANTE RENAL
 En la cirugía urológica para los trasplantes renales se procederá de la siguiente manera:
-* Se confeccionará un Programa de Atención de Salud para el receptor, incluyendo el código 19-02-003 y los exámenes correspondientes.
-* Se extenderá otro Programa a nombre del donante, en que se codificará la ectomía renal por la prestación correspondiente al código 19-02-011 y los exámenes necesarios para determinar la compatibilidad. A este Programa, en el espacio destinado a fundamentación médica se anotará la frase "Programa Complementario al del Receptor...".
-* Ambos Programas serán presentados en conjunto para su valorización y serán de cargo del receptor debiendo éste ser beneficiario de la Modalidad de Libre Elección.
-* Los estudios de histocompatibilidad necesarios para efectuar el trasplante, deberán solicitarse mediante un Programa de Atención de Salud y se aceptarán por cada posible donante exámenes indispensables tales como:
-- Anticuerpos linfocitotóxicos (PRA) por microlinfocitotoxidad. (0305052) - Alocrossmatch con linfocitos totales.
+. Se confeccionará un Programa de Atención de
+Salud para el receptor, incluyendo el código
+19-02-003 y los exámenes correspondientes.
+. Se extenderá otro Programa a nombre del donante,
+en que se codificará la ectomía renal por la
+prestación correspondiente al código 19-02-011
+y los exámenes necesarios para determinar la
+compatibilidad. A este Programa, en el espacio
+destinado a fundamentación médica se anotará la
+frase "Programa Complementario al del
+Receptor...".
+. Ambos Programas serán presentados en conjunto
+para su valorización y serán de cargo del
+receptor debiendo éste ser beneficiario de la
+Modalidad de Libre Elección.
+. Los estudios de histocompatibilidad necesarios
+para efectuar el trasplante, deberán solicitarse
+mediante un Programa de Atención de Salud y se
+aceptarán por cada posible donante exámenes
+indispensables tales como:
+- Anticuerpos linfocitotóxicos (PRA) por
+microlinfocitotoxidad. (0305052)
+- Alocrossmatch con linfocitos totales.
 (0305056)
 - Alocrossmatch con linfocitos T y B. (0305057)
 - Tipificación HLA - A, B serológica (0305063)
 - Cultivo mixto de Linfocitos. (0305058)
-- Grupo sanguíneo ABO y Rho (incluye estudio de factor Du en Rh negativos).
+- Grupo sanguíneo ABO y Rho (incluye estudio
+de factor Du en Rh negativos).
 b) TRASPLANTE HEPATICO.
 Cuando se trate de una intervención quirúrgica por Trasplante Hepático, para efecto de la confección de los Programas de Atención de Salud, tanto del donante como del receptor y los exámenes de histocompatibilidad que se efectúen, se aplicarán similares procedimientos administrativos a los detallados en la letra a) de este punto.
 En cuanto a la codificación de esta cirugía, se aplicará el código 18-02-100 para el receptor y el código 18-02-041 para el donante.
@@ -906,9 +1004,17 @@ h) La anestesia local tópica, se entiende como preparación a procedimientos e 
 21. PRESTACIONES EFECTUADAS POR DENTISTAS.
 a) Los profesionales cirujanos dentistas,
 especializados en cirugía máxilo facial y que dispongan de acreditación otorgada por Universidades, CONACEO, u otros organismos similares, podrán inscribirse en el Rol, suscribiendo un convenio con el Fondo para realizar y cobrar las siguientes prestaciones:
-Grupo 13 * 13-02-022 * 13-02-023 * 13-02-030
-* Grupo 14 * 14-02-021 * 14-02-022 * 14-02-051 al 14-02-056 * 14-02-059 al 14-02-060
-Grupo 15 * 15-02-038 al 15-02-039
+Grupo 13
+. 13-02-022
+. 13-02-023
+. 13-02-030
+. Grupo 14
+. 14-02-021
+. 14-02-022
+. 14-02-051 al 14-02-056
+. 14-02-059 al 14-02-060
+Grupo 15
+. 15-02-038 al 15-02-039
 b) Para aquellas prestaciones que requieran la confección de Programas de Atención de Salud, los cirujanos dentistas se ajustarán a lo señalado en el punto número 3 de estas Normas.
 c) Para la prescripción de exámenes, el especialista se ajustará a lo señalado en la letra c) del punto número 4 de estas Normas y corresponden a los siguientes:
 - Coagulación, tiempo de 03-01-011
@@ -936,8 +1042,7 @@ d) Tendrán derecho a realizar y cobrar la prestación código 20-01-015 Colocac
 23. PRESTACIONES EFECTUADAS POR PROTESISTAS.
 23.1 Emisión de ordenes de atención.
 a) Para la emisión de BAS del Grupo 23 (Prótesis), se requerirá que los prestadores, se encuentren inscritos en el Rol que para estos efectos lleva el Fondo Nacional de Salud.
-b) Previo a la emisión, se confeccionará un Programa
-de Atención de Salud, ajustado a las definiciones establecidas en la letra b.13 del punto 3 de esta normativa. La codificación de la respectiva prótesis, debe ceñirse estrictamente a la prescripción efectuada por el médico especialista tratante.
+b) Previo a la emisión, se confeccionará un Programa de Atención de Salud, ajustado a las definiciones establecidas en la letra b.13 del punto 3 de esta normativa. La codificación de la respectiva prótesis, debe ceñirse estrictamente a la prescripción efectuada por el médico especialista tratante.
 c) Se entenderá que la prestación 2301071 está referida a lentes ópticos de cualquier tipo o de contacto.
 d) Las prestaciones 23-01-071 Lentes y 23-01-081 Audífonos, están destinadas a beneficiarios mayores de 55 años.
 23.2 Límites financieros.
@@ -972,11 +1077,9 @@ Corresponderá su cobro siempre que en el rescate participen profesionales unive
 b) Rescate Medicalizado y/o Traslado Paciente Crítico (código 24-01-063)
 Corresponderá su cobro siempre que en el rescate participen médicos cirujanos con entrenamiento en tales rescates o para traslado de pacientes críticos interhospitalarios que requieran equipamiento especial.
 25. SALAS DE PROCEDIMIENTOS.
-a) Definición: Se entiende por Salas de
-Procedimientos, a aquellos recintos que permiten a un médico efectuar procedimientos diagnósticos y terapéuticos especiales. Deberá cumplir, con los requisitos que establece el Fondo sobre convenios y sus modificaciones. En el Arancel, los códigos adicionales del 1 al 4 corresponden a salas de procedimientos.
+a) Definición: Se entiende por Salas de Procedimientos, a aquellos recintos que permiten a un médico efectuar procedimientos diagnósticos y terapéuticos especiales. Deberá cumplir, con los requisitos que establece el Fondo sobre convenios y sus modificaciones. En el Arancel, los códigos adicionales del 1 al 4 corresponden a salas de procedimientos.
 b) Los profesionales que dispongan de Salas de Procedimientos, autorizadas para funcionar como tal, por el Servicio de Salud correspondiente, podrán suscribir convenio con el Fondo, para el cobro de las Ordenes de Atención que establece el Arancel, para los respectivos códigos adicionales.
-c) Las entidades que cuenten con Salas de
-Procedimientos autorizadas por el respectivo Servicio de Salud, además de suscribir convenio con el Fondo para el cobro de las Ordenes de Atención, podrán cobrar directamente al beneficiario, las diferencias que se produzcan entre dicho valor arancelario y el que fije libremente la entidad.
+c) Las entidades que cuenten con Salas de Procedimientos autorizadas por el respectivo Servicio de Salud, además de suscribir convenio con el Fondo para el cobro de las Ordenes de Atención, podrán cobrar directamente al beneficiario, las diferencias que se produzcan entre dicho valor arancelario y el que fije libremente la entidad.
 Lo anterior, según lo señalado en el artículo N° 53 del D.S. N° 369/85 y sus modificaciones.
 Estos valores deberán ser informados al Fondo, antes de su aplicación, pudiendo variarse como máximo tres veces en el año calendario, debiendo además mantenerse a disposición del público.
 d) En lo que sea aplicable, las salas de procedimiento consideran incluido en su valor, los conceptos, definiciones y elementos, señalados en el punto número 26 de estas Normas.
@@ -990,7 +1093,8 @@ c) Por concepto de Derecho de Pabellón, las entidades con convenio vigente, ade
 De acuerdo a lo señalado en el artículo N° 53 del D.S. N° 369/85 y sus modificaciones, estos valores deberán ser informados al Fondo, antes de su aplicación pudiendo variarse como máximo tres veces en el año calendario, debiendo además mantenerse a disposición del público.
 d) El precio total por Derecho de pabellón, constituido por las Ordenes de Atención emitidas por Fonasa, más las diferencias por este concepto, permitidas por la legislación vigente, incluyen en su valor, el personal de pabellón (enfermera, auxiliar de enfermería, ayudante de anestesia, personal de servicio, etc.), el uso de las instalaciones, unidad o sala de recuperación post anestésica, equipos, instrumental, elementos e insumos que a continuación se indican:
 d.1 MUEBLES E INSTALACIONES
-- Mesas quirúrgicas - Vitrinas y muebles para almacenamiento del
+- Mesas quirúrgicas
+- Vitrinas y muebles para almacenamiento del
 instrumental
 - Equipos de iluminación de emergencia
 - Lámpara central y lámparas móviles.
@@ -1023,7 +1127,8 @@ cualquier tipo.
 - Agujas de todo tipo.
 - Bránulas, conexiones, alargadores, tapas
 o tapones, etc.
-- Jeringas de vidrio o desechables - Catéteres corrientes y/o similares, de
+- Jeringas de vidrio o desechables
+- Catéteres corrientes y/o similares, de
 cualquier tipo.
 - Cánulas y sondas desechables o recuperables.
 - Drenajes de todo tipo.
@@ -1053,14 +1158,15 @@ d.3 ANESTESIA Y OTROS
 - Anestésicos, neurolepto analgésicos y
 relajantes musculares de cualquier tipo.
 e) El Derecho de Pabellón, no incluye en su valor lo siguiente:
-* Set de monitoreo invasivo.
-* Set desechables de punción pleural.
-* Balones y catéter de Angiosplatia o Valvuloplastia.
-* Catéter de doble o triple lúmen.
-* Catéter para Peritoneodiálisis.
-* Catéter para Quimioterapia.
-* Catéter de Swan Ganz.
-* Sondas Naso yeyunales
+. Set de monitoreo invasivo.
+. Set desechables de punción pleural.
+. Balones y catéter de Angiosplatia o
+Valvuloplastia.
+. Catéter de doble o triple lúmen.
+. Catéter para Peritoneodiálisis.
+. Catéter para Quimioterapia.
+. Catéter de Swan Ganz.
+. Sondas Naso yeyunales
 f) Todos los conceptos, definiciones y elementos mencionados anteriormente, se aplicarán también a la Sala de Partos, Salas de Procedimientos y Unidad de Tratamiento Intensivo e Intermedio (de adultos, pediatría o neonatal), en lo que corresponda.
 g) Se podrán cobrar directamente al paciente, los elementos explicitados en la letra e) anterior y aquellos insumos o elementos que habiendo sido usados en pabellón, no estén considerados en la letra d) de este punto. En este caso, se confeccionará una lista de materiales e insumos utilizados con sus correspondientes precios, la que será ratificada con firma de personal autorizado por la entidad prestadora.
 Asimismo, corresponde el cobro de las prótesis que se implanten en el quirófano, salvo que la prestación quirúrgica señale expresamente que dicha prótesis está incluida en su valor. En los casos en que la cirugía no las incluya, el beneficiario tiene derecho a la bonificación que corresponda, dentro del Grupo 23, de acuerdo al valor establecido por la respectiva Resolución del Arancel.
@@ -1086,11 +1192,25 @@ En estos casos y con el objeto de permitir la valorización del derecho de pabel
 a) El PAD tiene un valor único y de acuerdo a lo señalado en los art. 7º y 10º del Arancel, no tendrá derecho a recargo horario ni será afectado por el grupo de inscripción del prestador.
 b) El valor del PAD, considera tanto la resolución de la patología de este paquete, como además las complicaciones derivadas de ella y el tratamiento de las lesiones iatrogénicas que se produzcan.
 De esta manera, el precio del PAD incluye lo siguiente:
-* Los honorarios de todo el equipo profesional.
-* Los valores de los días camas y el derecho de pabellón, incluidas las diferencias señaladas en el art. 53 del D.S. 369/85, del Ministerio de Salud.
-* Los medicamentos e insumos utilizados durante la Hospitalización.
-* Todas las prestaciones necesarias, para resolver integralmente la patología correspondiente al PAD.
-* Atención integral, hasta 15 días después del egreso del paciente, incluyendo los controles post operatorios, la reparación de lesiones iatrogénicas y el tratamiento de las complicaciones más frecuentes, derivadas de la resolución de la patología del PAD. En caso de complicaciones, se entienden incluidos el diagnóstico, el tratamiento y la hospitalización que se requiera.
+. Los honorarios de todo el equipo profesional.
+. Los valores de los días camas y el derecho de
+pabellón, incluidas las diferencias señaladas
+en el art. 53 del D.S. 369/85, del Ministerio
+de Salud.
+. Los medicamentos e insumos utilizados durante
+la Hospitalización.
+. Todas las prestaciones necesarias, para
+resolver integralmente la patología
+correspondiente al PAD.
+. Atención integral, hasta 15 días después del
+egreso del paciente, incluyendo los controles
+post operatorios, la reparación de lesiones
+iatrogénicas y el tratamiento de las
+complicaciones más frecuentes, derivadas de la
+resolución de la patología del PAD. En caso de
+complicaciones, se entienden incluidos el
+diagnóstico, el tratamiento y la hospitalización
+que se requiera.
 c) No cabe cobro de diferencias por ningún concepto al beneficiario, ni por días camas, derecho de pabellón, arsenalera, medicamentos o insumos.
 d) Para las intervenciones quirúrgicas, en las cuales por razones técnicas es necesario efectuar estudios histopatológicos, se entenderá que dichas prestaciones están incluidas en el valor del PAD.
 27.4 Valorización de otras cirugías:
@@ -1148,16 +1268,34 @@ Complejo
 B. Prestaciones Grupo 25 Subgrupo 02
 a) Para efecto del cobro de este tipo de prestaciones PAD, en lo conceptual normativo y en lo que corresponda, le son aplicables las disposiciones generales desde los puntos 27.1 al 27.5
 b) Para el otorgamiento de la prestación, se podrán inscribir entidades cuyos centros de atención de salud, cuenten al menos con los siguientes requisitos:
-- Planta física que considere, área de recepción, sala de espera, boxes implementados para atención de pacientes, baños separados para pacientes y personal.
-- Disponer de servicio de laboratorio clínico e Imagenología, acorde con las exigencias técnicas y sanitarias del caso o contar con convenio para dicho efecto.
-- Profesionales de salud, tales como médico general y/o especialistas en especialidades básicas (pediatría, medicina interna, gíneco-
-obstetricia), medicina familiar adultos, medicina familiar niños, enfermera universitaria
-- En materias administrativas, contar con fichas individuales para el registro de actividades y acciones realizadas y libro de reclamos y sugerencias.
+- Planta física que considere, área de recepción,
+sala de espera, boxes implementados para
+atención de pacientes, baños separados para
+pacientes y personal.
+- Disponer de servicio de laboratorio clínico e
+Imagenología, acorde con las exigencias técnicas
+y sanitarias del caso o contar con convenio para
+dicho efecto.
+- Profesionales de salud, tales como médico general
+y/o especialistas en especialidades básicas
+(pediatría, medicina interna, gíneco-
+obstetricia), medicina familiar adultos, medicina
+familiar niños, enfermera universitaria
+- En materias administrativas, contar con fichas
+individuales para el registro de actividades y
+acciones realizadas y libro de reclamos y
+sugerencias.
 c) El código que integra éste Subgrupo corresponde a:
 25-02-001 Diagnóstico Infección Tracto
 Urinario (I.T.U.)
 d) La prestación del Grupo 25, subgrupo 02, incluye en su valor, los exámenes y atenciones médicas, que se detallan a continuación:
-* Prestación Diagnóstico de Infección Tracto Urinario (I.T.U.) (cód. 25-02-001): consulta médica electiva, consulta médica de especialidad, hemograma, creatinina en sangre, creatinina depuración de (clearence), electrolitos, perfil lipídico, glucosa en sangre, nitrógeno ureico, orina completa, ecotomografía renal, consulta oftalmológica, hemoglobina glicosilada, E.C.G. de reposo, monitoreo continuo de presión arterial, ergometría (incluye ECG antes durante y después del ejercicio con monitoreo continuo y medición de la intensidad del esfuerzo.
+. Prestación Diagnóstico de Infección Tracto
+Urinario (I.T.U.) (cód. 25-02-001): consulta
+médica de especialidad (medicina interna, urología
+o nefrología), examen de urocultivo, orina
+completa, uretro y/o cistouretrografía miccional
+retrógrada, ecotomografía renal. Eventualmente,
+pielografía de eliminación.
 e) La composición de la prestación de este subgrupo, detallada en el punto precedente, considera las prestaciones más frecuentes requeridas para el diagnóstico de la Infección de tracto urinario, por lo que cuando se trate de pacientes nuevos, incorporados a este tipo de atención integral asociada a diagnóstico, la entidad inscrita para ello le otorgará, al menos, las prestaciones necesarias para su diagnóstico, no permitiéndose cobro adicional, por las prestaciones individuales que conforman el PAD.
 f) El límite financiero establecido para las prestaciones de este subgrupo, corresponde a una prestación por beneficiario, por año.
 27.6 Normas Específicas
@@ -1169,11 +1307,30 @@ Para el estudio de histocompatibilidad deberá confeccionarse un Programa Comple
 c) Los PAD correspondientes a Hernias, códigos 25-01-004 y 25-01-005, no consideran incluidos en su valor el uso de prótesis, por tanto de requerirse la colocación de ellas, el beneficiario podrá acceder a la bonificación de prótesis siempre que se confeccione un Programa Complementario con el código 23-01-013
 d) El PAD 25-01-015, incluye valores ponderados de Adenoidectomía más tratamiento quirúrgico de mucositis timpánica, por tanto corresponde el cobro de ésta prestación cuando se efectúe sólo la primera o cuando la cirugía incluya ambas intervenciones. En caso de realizarse, sólo tratamiento quirúrgico de Mucositis timpánica, corresponde cobrar la prestación individual 13-02-008.
 e) Para el pago de prestaciones PAD Cataratas, se tendrá presente:
-* Las Sociedades de Profesionales, que soliciten inscripción de la prestación PAD Catarata, deberán informar al Fondo, los pabellones quirúrgicos de establecimientos asistenciales en los que realizarán las cirugías, debiendo además, acreditar documentalmente la autorización sanitaria vigente, de esos pabellones quirúrgicos.
+. Las Sociedades de Profesionales, que soliciten
+inscripción de la prestación PAD Catarata,
+deberán informar al Fondo, los pabellones
+quirúrgicos de establecimientos asistenciales
+en los que realizarán las cirugías, debiendo
+además, acreditar documentalmente la
+autorización sanitaria vigente, de esos
+pabellones quirúrgicos.
 Para mejor para mejor comprensión de los prestadores se aclara lo siguiente:
-* El PAD Catarata, incluye el valor del lente intraocular (L.I.O.), por lo que en toda intervención en que se instale dicho elemento, en ningún caso podrá cobrarse al beneficiario, valores adicionales o cobro por separado por la prótesis.
+. El PAD Catarata, incluye el valor del lente
+intraocular (L.I.O.), por lo que en toda
+intervención en que se instale dicho elemento,
+en ningún caso podrá cobrarse al beneficiario,
+valores adicionales o cobro por separado por
+la prótesis.
 En aquellos casos excepcionales, derivados de complicaciones intraoperatorias, en que no sea posible la instalación del LIO el prestador deberá reintegrar al Fondo el valor correspondiente a la prestación código 2301080 Lente intraocular, situación que deberá poner en conocimiento del beneficiario.
-* En tanto el código 12-02-064, prestación identificada como trazadora de este PAD, disponga la conformación de equipo con cirujano primero, cirujano segundo y anestesista, las intervenciones de Catarata que se cobren a través del PAD 25-01-021, se realizarán con igual número y calidad de integrantes de equipo de profesionales.
+. En tanto el código 12-02-064, prestación
+identificada como trazadora de este PAD,
+disponga la conformación de equipo con
+cirujano primero, cirujano segundo y
+anestesista, las intervenciones de Catarata
+que se cobren a través del PAD 25-01-021, se
+realizarán con igual número y calidad de
+integrantes de equipo de profesionales.
 f) Las prestaciones 25-01-031 y 25-01-032, accesos vasculares simples y complejos, están destinadas exclusivamente a pacientes portadores de insuficiencia renal crónica que para su tratamiento con hemodiálisis en sus diferentes variedades, requieren de una fístula arteriovenosa.
 Las prestaciones 17-03-003 y 17-03-006, definidas como trazadoras de la prestación 25-01-032, deberán otorgarse en forma conjunta, ya que para su realización, además de la fístula arteriovenosa, se requiere efectuar una reparación de vasos arteriales o venosos, con o sin injerto. En caso de requerirse la instalación de prótesis vasculares, la prestación 25-01-032 no incluye el valor de la prótesis.
 28. PAGO ASOCIADO ATENCION EMERGENCIA.
@@ -1192,6 +1349,7 @@ f) Unidad de Urgencia:
 Para efectos de la aplicación del Arancel, se entiende por unidad de urgencia, al servicio de atención médico quirúrgico, ubicado en las instalaciones de un establecimiento de salud, cuya dotación de médicos, enfermeras y/o matronas, otros profesionales de salud y personal auxiliar de enfermería, aseguran la atención permanente y preferente las 24 horas del día y los 365 días del año, de pacientes cuya gravedad y estado crítico puedan implicar riesgo vital y eventuales secuelas.
 Estos servicios, deben contar con la infraestructura y el equipamiento que permitan atenciones de emergencia o urgencia de alta, mediana y baja complejidad, con médicos especialistas, servicios de apoyo diagnóstico y terapéutico las 24 horas (laboratorio, imagenología y banco de sangre), unidades de tratamiento intensivo e intermedio propias o red de derivación expedita.
 El Ministerio de Salud, efectuará la acreditación de las Unidades de Emergencia de los establecimientos de salud privados de nivel nacional.
+g) Tratándose de atenciones otorgadas por médico, en un Servicio de Urgencia de Establecimiento Privado, en la que el profesional establece que la condición de salud o cuadro clínico del beneficiario no constituye riesgo vital y/o de secuela funcional grave para la persona, se entenderá que el pago de la respectiva atención no corresponde al marco establecido por la ley Nº 19.650, por lo que su cobro se realizará a través del código 01-01-001 consulta médica.
 28.2 Prestaciones de emergencia o urgencia.
 De acuerdo a la complejidad del cuadro clínico de emergencia o urgencia, las prestaciones se diferenciarán en los códigos que siguen:
 a) PAGO ASOCIADO A ATENCION DE EMERGENCIA DE MENOR COMPLEJIDAD
@@ -1199,21 +1357,35 @@ a) PAGO ASOCIADO A ATENCION DE EMERGENCIA DE MENOR COMPLEJIDAD
 Es la atención que se otorga en un servicio de urgencia a un paciente cuyo diagnóstico debidamente certificado por un médico cirujano, requiere estabilización del cuadro clínico para evitar complicaciones que impliquen para el enfermo, riesgo vital y/o secuelas funcionales graves, previo al traslado a otro establecimiento asistencial para su resolución definitiva o a su domicilio, sin poner en riesgo su vida o la evolución de la enfermedad. Los casos que requieran traslado, deberán coordinarse a través del Centro Regulador existente.
 El P.A.E. de Menor Complejidad, comprende dos tipos de prestaciones: 28-01-001 Pago Asociado a Atención Emergencia Menor Complejidad y 28-01-101 Pago Asociado a Atención Emergencia Menor Complejidad B. La codificación de una u otra, dependerá de las diferentes patologías presentadas por los enfermos y cuyos diagnósticos impliquen distintos niveles de resolución para lograr la estabilización de los pacientes.
 De esa forma, las prestaciones de este subgrupo, consideran incluido en su valor, al menos lo siguiente:
-* Para el código 28-01-001, incluye la consulta médica en el servicio de urgencia, exámenes básicos de laboratorio e imagenología, fleboclisis, hidratación, administración de medicamentos e insumos de uso corriente, instalación de sondas y algunos procedimientos tales como inmovilizaciones provisorias, curaciones, suturas, etc.
-* Para el código 28-01-101, además de las prestaciones básicas del código 28-01-001, incluye medicamentos, insumos, exámenes y procedimientos de mayor costo y en mayor frecuencia. Entre otras prestaciones, tomografía axial computarizada, exámenes de imagenología simples y complejos, procedimientos de cardiología, neumología, neurología, etc., transfusiones, endoscopías, uso eventual de cama de hospitalización, intervenciones de cirugía menor.
+. Para el código 28-01-001, incluye la consulta
+médica en el servicio de urgencia, exámenes
+básicos de laboratorio e imagenología,
+fleboclisis, hidratación, administración de
+medicamentos e insumos de uso corriente,
+instalación de sondas y algunos procedimientos
+tales como inmovilizaciones provisorias,
+curaciones, suturas, etc.
+. Para el código 28-01-101, además de las
+prestaciones básicas del código 28-01-001,
+incluye medicamentos, insumos, exámenes y
+procedimientos de mayor costo y en mayor
+frecuencia. Entre otras prestaciones, tomografía
+axial computarizada, exámenes de imagenología
+simples y complejos, procedimientos de
+cardiología, neumología, neurología, etc.,
+transfusiones, endoscopías, uso eventual de
+cama de hospitalización, intervenciones de
+cirugía menor.
 b) PAGO ASOCIADO A ATENCION DE EMERGENCIA DE MEDIANA COMPLEJIDAD (cód. 28-01-002 y 28-01-102).
 Es el conjunto de prestaciones otorgadas en un servicio de urgencia a un paciente cuya condición de emergencia, debidamente certificada por un médico cirujano, está referida a pacientes graves con riesgo vital y/o riesgo de grave secuela funcional.
 El P.A.E. de Mediana Complejidad, comprende dos tipos de prestaciones: 28-01-002 Pago Asociado a Atención Emergencia Mediana Complejidad y 28-01-102 Pago Asociado a Atención Emergencia Mediana Complejidad B. La codificación de una u otra, dependerá del diferente grado de compromiso y de la severidad del cuadro clínico, lo que implica menores o mayores estadías, o diferentes tasas de uso de las prestaciones hasta lograr la estabilización de los pacientes.
-Las prestaciones de este subgrupo, consideran incluido además de la hospitalización y atención profesional especializada, considera incluido en su valor la realización de examenes de laboratorio, de imagenología (radiológicos simples y complejos, ultrasonografia, tomografía axial computarizada,etc.); procedimientos diagnóstico terapéuticos tales como endoscopias, hemodiálisis, ultrafiltraciones, etc;
-eventualmente intervenciones quirúrgicas de mediana complejidad; insumos, medicamentos.
+Las prestaciones de este subgrupo, consideran incluido además de la hospitalización y atención profesional especializada, considera incluido en su valor la realización de examenes de laboratorio, de imagenología (radiológicos simples y complejos, ultrasonografia, tomografía axial computarizada,etc.); procedimientos diagnóstico terapéuticos tales como endoscopias, hemodiálisis, ultrafiltraciones, etc; eventualmente intervenciones quirúrgicas de mediana complejidad; insumos, medicamentos.
 Estas prestaciones están orientadas a la atención de pacientes graves que presentan cuadros clínicos tales como descompensaciones renales, coma diabético, peritonitis, pancreatitis aguda, heridas penetrantes de tórax y abdomen con compromiso de órganos, insuficiencia cardíaca descompensada, T.E.C. complicado que requiere tratamiento médico, hemorragias masivas, etc. y que de acuerdo a criterios técnicos, requieren habitualmente hospitalización en una Unidad de Intermedio o Servicio Clínico de Especialidad.
 Los diagnósticos precedentemente citados, tienen solamente carácter referencial, debiendo entenderse que patologías similares en complejidad a las detalladas, deberán ser clasificadas de la misma forma.
 c) PAGO ASOCIADO A ATENCION DE EMERGENCIA DE MAYOR COMPLEJIDAD (cód. 28-01-003).
 Es el conjunto de prestaciones otorgadas en un servicio de urgencia a un paciente que dada la condición de emergencia, debidamente certificado por un médico cirujano y que de acuerdo a criterios técnicos, requiere habitualmente hospitalización en una Unidad de Tratamiento Intensivo o Servicio Clínico de Especialidad.
 Esta prestación está orientada a la atención de pacientes críticos que presentan cuadros clínicos tales como: shock séptico, politraumatismo, paciente gran quemado, aneurismas cerebrales, T.E.C. con hemorragia subdural, herida penetrante cardíaca, taponamiento cardíaco, traumatismos abdominales que requieren cirugías, Infarto Agudo de Miocardio con revascularización, tromboembolismo pulmonar, etc. Esta definición técnica, tiene solamente el carácter de referencia, debiendo entenderse que patologías similares en complejidad a las aquí detalladas, deberán ser clasificadas de la misma forma.
-La prestación 28-01-003, además de la hospitalización y atención profesional especializada, considera incluido en su valor la realización de: exámenes de laboratorio;
-exámenes de imagenología (radiológicos simples y complejos, ultrasonografía, Tomografía axial computarizada); procedimientos diagnósticos y terapéuticos tales como angioplastias, estudios hemodinámicos, hemodiálisis, ultrafiltraciones, etc.; intervenciones quirúrgicas de mayor complejidad, derechos de pabellón, utilización de insumos y soporte farmacológico avanzado;
-etc., que hayan sido necesarios de otorgar al paciente para alcanzar su estabilización.
+La prestación 28-01-003, además de la hospitalización y atención profesional especializada, considera incluido en su valor la realización de: exámenes de laboratorio; exámenes de imagenología (radiológicos simples y complejos, ultrasonografía, Tomografía axial computarizada); procedimientos diagnósticos y terapéuticos tales como angioplastias, estudios hemodinámicos, hemodiálisis, ultrafiltraciones, etc.; intervenciones quirúrgicas de mayor complejidad, derechos de pabellón, utilización de insumos y soporte farmacológico avanzado; etc., que hayan sido necesarios de otorgar al paciente para alcanzar su estabilización.
 28.3 Coordinación con Centro Regulador y Traslado.
 Para aquellos pacientes que de acuerdo a la certificación médica, se encuentran estabilizados, deberá coordinarse el traslado dentro del establecimiento o a otro centro asistencial o a su domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
 Para efectos del traslado, se considerarán las siguientes alternativas:
@@ -1226,72 +1398,80 @@ En el caso de aquellos pacientes, en que a pesar del tratamiento no se logra la 
 28.4 Proceso de Fiscalización, Emisión y Pago a Prestadores:
 Para las prestaciones de emergencia, los prestadores deberán confeccionar un Programa de Atención de Salud, de acuerdo a lo señalado en el punto 3 de estas Normas.
 La revisión y aprobación técnica y financiera de los PAS, será efectuada en forma previa a su valorización, por el Subdepartamento de Control Regional, para lo cual se requiere que el prestador adjunte un documento en el que se detalle lo que sigue:
-* Nombre del paciente.
-* Fecha y hora de atención.
-* Nombre y RCM o RUT, del Médico que certificó la emergencia.
-* Fecha y hora de la estabilización * Nómina codificada de prestaciones efectuadas dentro de las primeras 48 hrs.
-* Listado valorizado de medicamentos e insumos.
-* Tipo de Seguro (Accidente del trabajo o enfermedad profesional, Accidente del Tránsito, Enfermedad o accidente No del trabajo).
+. Nombre del paciente.
+. Fecha y hora de atención.
+. Nombre y RCM o RUT, del Médico que certificó
+la emergencia.
+. Fecha y hora de la estabilización
+. Nómina codificada de prestaciones efectuadas
+dentro de las primeras 48 hrs.
+. Listado valorizado de medicamentos e insumos.
+. Tipo de Seguro (Accidente del trabajo o
+enfermedad profesional, Accidente del Tránsito,
+Enfermedad o accidente No del trabajo).
 Una vez efectuada la visación técnico administrativa, se procederá a la emisión de las respectivas órdenes de atención. El cobro por parte del prestador, se realizará en la misma forma que para el resto de las prestaciones de salud.
 29. PRESTACIONES DE ENFERMERIA (GRUPO 26).
 Corresponden a este grupo de prestaciones, los códigos 26-01-001, 26-01-002 y 26-01-003.
 a) Atenciones integrales en Centros de Enfermería del Adulto Mayor: Código 26-01-001
 a.1 La prestación 26-01-001, debe efectuarse en Centros de Enfermería del Adulto Mayor, entendiéndose como tal, a la infraestructura y organización atendida y dirigida técnicamente por Enfermeras Universitarias, que otorgan atenciones integrales de enfermería a adultos mayores de 55 años portadores de patologías crónicas, con la finalidad de promover la autonomía y disminuir el riesgo de invalidez de este grupo de pacientes.
 a.2 Las principales patologías crónicas, que serán controladas en los Centros de Enfermería del Adulto Mayor, corresponden a las siguientes :
-* Diabetes Mellitus * Hipertensión arterial * Enfermedades pulmonares, obstructivas
+. Diabetes Mellitus
+. Hipertensión arterial
+. Enfermedades pulmonares, obstructivas
 crónicas
-* Enfermedades reumatológicas (Artritis,
+. Enfermedades reumatológicas (Artritis,
 Artrosis, etc.).
-* Epilepsias
-* Neoplasias
-* Enfermedades neurológicas
+. Epilepsias
+. Neoplasias
+. Enfermedades neurológicas
 a.3 Inscripción:
 Para el cobro de la prestación 26-01-001, estos Centros completarán los formularios administrativos y legales establecidos para la inscripción de entidades, debiendo además cumplir con los requisitos técnico administrativos establecidos en esta normativa.
 a.4 Requisitos técnico administrativos de los Centros de Enfermería del Adulto Mayor:
 Infraestructura:
-* Edificio adecuado que permita instalaciones
+. Edificio adecuado que permita instalaciones
 de recepción de pacientes y sala de espera
 con sus acomodaciones.
-* Boxes de atención individual con lavamanos
+. Boxes de atención individual con lavamanos
 y muebles, en número acorde a las atenciones
 y pacientes esperados
-* Sala destinada a atención grupal (educación,
+. Sala destinada a atención grupal (educación,
 charlas, ejercicios)
-* Oficinas administrativas, de secretaria,
+. Oficinas administrativas, de secretaria,
 archivos y kardex.
-* Baños públicos (hombres y mujeres) y baños
+. Baños públicos (hombres y mujeres) y baños
 para el personal
-* Iluminación y vías de circulación expeditas * Extintores de incendio
+. Iluminación y vías de circulación expeditas
+. Extintores de incendio
 Personal:
-* El Centro es operado por Enfermeras
+. El Centro es operado por Enfermeras
 Universitarias. Puede contar con auxiliares
 de enfermería.
-* Personal administrativo como secretaria,
+. Personal administrativo como secretaria,
 auxiliares de aseo, etc.
 Equipos e instrumentos:
-* Los necesarios para exámenes clínicos
+. Los necesarios para exámenes clínicos
 tales como balanzas, esfigmomanómetros,
 fonendoscopios, termómetros, camillas de
 atención.
-* Vitrina con material de curaciones,
+. Vitrina con material de curaciones,
 antisépticos, jeringas, agujas, equipos
 de esterilización.
 Organización
-* Dirección a cargo de Enfermeras
+. Dirección a cargo de Enfermeras
 Universitarias
-* Libros de inscripciones y citaciones.
+. Libros de inscripciones y citaciones.
 Libro de reclamos
-* Historias clínicas con registro de las
+. Historias clínicas con registro de las
 atenciones.
-* Manuales de procedimientos técnicos y
+. Manuales de procedimientos técnicos y
 administrativos.
-* Registros de las cobranzas efectuadas
+. Registros de las cobranzas efectuadas
 Documentos Anexos
-* En la eventualidad que se realicen tomas
+. En la eventualidad que se realicen tomas
 de muestras de exámenes de laboratorio, la
 autorización sanitaria correspondiente.
 a.5 El valor establecido para las atenciones integrales en Centros de Enfermería del Adulto Mayor, incluye lo siguiente:
-* El conjunto de atenciones otorgadas por
+. El conjunto de atenciones otorgadas por
 enfermeras universitarias, tanto de las
 actividades individuales como grupales,
 que el paciente requiera en forma anual.
@@ -1299,7 +1479,7 @@ La duración de la primera atención,
 fluctuará entre 40 y 45 minutos y la de
 las atenciones posteriores, serán de 30
 minutos como mínimo.
-* La evaluación de enfermería, que permitirá
+. La evaluación de enfermería, que permitirá
 la planificación de un programa de atención
 integral que incluye adherencia al
 tratamiento, prevención de caídas, manejo
@@ -1309,31 +1489,31 @@ trastornos de la memoria, manejo de factores
 socioeconómicos, actividades diarias y
 educación para el autocuidado personal y
 familiar.
-* El programa también incluye atenciones
+. El programa también incluye atenciones
 grupales de educación, en grupos de 6 a
 8 personas y su familia.
-* Procedimientos mínimos y habituales de
+. Procedimientos mínimos y habituales de
 enfermería, tales como esfigmomanometría,
 registro pondoestatural, curaciones
 simples, administración de medicamentos
 prescritos por médico tratante (El código
 26-01-001 no incluye el valor de los
 medicamentos que se administren), etc.
-* En cuanto a los insumos mínimos como
+. En cuanto a los insumos mínimos como
 algodón, tela adhesiva, gasa, antisépticos,
 jabones, éstos no podrán ser cobrados
 separadamente al paciente.
 a.6 Límite Financiero
-* Para la prestación 26-01-001, se establece
+. Para la prestación 26-01-001, se establece
 un máximo de dos prestaciones por año por
 beneficiario.
 a.7 Emisión y Valorización
-* Para la emisión del BAS, el beneficiario
+. Para la emisión del BAS, el beneficiario
 deberá proporcionar el nombre y el RUT del
 Centro de Enfermería del Adulto Mayor en
 que se efectuará la atención.
 a.8 Cobranza de BAS
-* Los BAS correspondientes a la prestación
+. Los BAS correspondientes a la prestación
 26-01-001, podrán ser presentados en
 cobranza a contar de la fecha de emisión,
 dentro del período de vigencia
@@ -1341,7 +1521,7 @@ administrativa de los mismos.
 b) Atenciones Integrales de Enfermería.
 (Códigos 26-01-002 al 26-01-003)
 b.1 Inscripción:
-* Para el cobro de estas prestaciones, las
+. Para el cobro de estas prestaciones, las
 Enfermeras Universitarias completarán los
 formularios administrativos y legales
 establecidos para la inscripción de
@@ -1349,23 +1529,23 @@ profesionales, debiendo además cumplir
 con los requisitos técnico administrativos
 establecidos en esta normativa.
 b.2 Las prestaciones a realizar son:
-* Atención integral de enfermería en domicilio
+. Atención integral de enfermería en domicilio
 (atención mínima de 45') (sólo para mayores
 de 55 años), código 26-01-002
-* Atención integral de enfermería en domicilio
+. Atención integral de enfermería en domicilio
 a pacientes postrados, terminales o post
 operados, código 26-01-003.
 b.3 Las atenciones integrales de enfermería, tendrán una duración mínima de 45 minutos y están orientadas a las patologías o condiciones que se indican:
-* Pacientes postrados.
-* Enfermos en condición terminal.
-* Pacientes oncológicos.
-* Portadores de secuelas severas.
-* Pacientes post operados.
+. Pacientes postrados.
+. Enfermos en condición terminal.
+. Pacientes oncológicos.
+. Portadores de secuelas severas.
+. Pacientes post operados.
 b.4 Por integralidad de atención de enfermería, se entiende que las prestaciones incluyen en su valor:
-* Evaluación de enfermería, incluyendo examen
+. Evaluación de enfermería, incluyendo examen
 físico, estado nutricional, de hidratación,
 tratamientos indicados por el médico.
-* Los procedimientos mínimos y habituales de
+. Los procedimientos mínimos y habituales de
 enfermería, tales como, esfigmomanometría,
 curaciones simples, tomas de muestras para
 exámenes, administración de fleboclisis y
@@ -1373,14 +1553,14 @@ enemas, administración de medicamentos
 prescritos por médico tratante (Los códigos
 26-01-002 al 26-01-003, no incluyen el valor
 de los medicamentos que se administren).
-* Educación sanitaria y para el auto cuidado
+. Educación sanitaria y para el auto cuidado
 (personal y familiar)
 b.5 Límite Financiero:
-* Para las prestaciones 26-01-002 y 26-01-003,
+. Para las prestaciones 26-01-002 y 26-01-003,
 se aceptará un máximo de 28 prestaciones, al
 año, por beneficiario.
 b.6 Emisión, Valorización y Cobranza:
-* Para la emisión del BAS, el beneficiario
+. Para la emisión del BAS, el beneficiario
 deberá proporcionar, el nombre de la
 profesional inscrita que lo atenderá, pues
 la emisión será nominativa. El cobro de las
@@ -1393,15 +1573,35 @@ Para ese efecto, deberán mantenerse registros actualizados de los pacientes en 
 a) Los prestadores, profesionales o entidades inscritas en la Modalidad de Libre Elección, deberán otorgar un trato digno y respetuoso a los beneficiarios de la Ley 18.469, que los elijan para las atenciones que ellos necesiten.
 En el caso de que esto no ocurriera, se estaría contraviniendo lo dispuesto en esta normativa.
 b) En la eventualidad que un beneficiario, por su propia voluntad decida renunciar a su derecho de hacer uso de la Modalidad de Libre Elección, con un determinado prestador, deberá manifestarla por escrito y el prestador deberá disponer de este documento, cuando le sea requerido por el Fondo.
-c) Cuando las instituciones o entidades elegidas para realizar determinadas prestaciones (por Ej.
-en urgencias) deban recurrir a profesionales no inscritos para otorgarlas, deberán informar previamente al beneficiario sobre profesionales inscritos, tarifas y alternativas para la atención.
+c) Cuando las instituciones o entidades elegidas para realizar determinadas prestaciones (por Ej. en urgencias) deban recurrir a profesionales no inscritos para otorgarlas, deberán informar previamente al beneficiario sobre profesionales inscritos, tarifas y alternativas para la atención.
 Asimismo, de corresponder, deberán contar con la renuncia escrita del beneficiario a la parte no otorgada por la Modalidad Libre Elección; en dicha renuncia deberá existir constancia de la entrega de la información antes anotada.
 d) Para los efectos del ejercicio de la Modalidad de Libre Elección, de la aplicación del Arancel y de las Normas Técnico Administrativas, constituyen infracciones a ellos:
-* Presentación para el cobro o cobro indebido de Ordenes de Atención y Programas de Atención de Salud, como por ejemplo: cobro de prestaciones efectuadas por otro prestador, homologación de códigos por prestaciones no existentes en el Arancel, cobro de prestaciones no realizadas, exámenes de laboratorio efectuados con una técnica diferente a la referida en el respectivo informe etc., exámenes de imagenología realizados con un número menor de exposiciones a las establecidas en el Arancel.
-* Cobro de honorarios adicionales por sobre el valor establecido para el Grupo del Rol correspondiente..
-* Prescripción para la emisión de Ordenes de Atención o emisión de Programas de Atención de Salud, con fines distintos a los señalados en las Leyes.
-* El cobro de recargos improcedentes.
-* El incumplimiento de las normas legales, reglamentarias, arancelarias y de las Normas Técnico Administrativas, que rigen la Modalidad de Libre Elección y regulan la aplicación de su Arancel. Además de las instrucciones que emita el Fondo Nacional de Salud.
+. Presentación para el cobro o cobro indebido
+de Ordenes de Atención y Programas de
+Atención de Salud, como por ejemplo: cobro
+de prestaciones efectuadas por otro prestador,
+homologación de códigos por prestaciones no
+existentes en el Arancel, cobro de prestaciones
+no realizadas, exámenes de laboratorio
+efectuados con una técnica diferente a la
+referida en el respectivo informe etc.,
+exámenes de imagenología realizados con un
+número menor de exposiciones a las establecidas
+en el Arancel.
+. Cobro de honorarios adicionales por sobre
+el valor establecido para el Grupo del Rol
+correspondiente..
+. Prescripción para la emisión de Ordenes de
+Atención o emisión de Programas de Atención
+de Salud, con fines distintos a los señalados
+en las Leyes.
+. El cobro de recargos improcedentes.
+. El incumplimiento de las normas legales,
+reglamentarias, arancelarias y de las Normas
+Técnico Administrativas, que rigen la Modalidad
+de Libre Elección y regulan la aplicación de
+su Arancel. Además de las instrucciones que
+emita el Fondo Nacional de Salud.
 e) El profesional o entidad que firma un documento es responsable de su contenido, ya sea para solicitar una prestación, valorizar un Programa o presentar a cobro las Ordenes de Atención.
 f) Sin perjuicio de los máximos financieros establecidos en la presente normativa, el Fondo podrá determinar límites diferentes para las prestaciones de salud que lo requieran.
 g) El Director del Fondo podrá autorizar, a través de Resolución fundada excepciones a las disposiciones de la presente normativa, previo estudio de los antecedentes.
