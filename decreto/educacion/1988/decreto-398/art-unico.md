@@ -1,0 +1,5 @@
+Artículo único: Rectifícase el artículo 2° del decreto supremo de Educación No. 1.296 de 1983, que declaró Zona Típica el Parque Municipal de Los Dominicos, de Las Condes, en el sentido que los límites son los que se indican a continuación, según plano que se adjunta:
+- Límite Oriente: Es el límite poniente del Monumento Histórico, constituido por la Iglesia de San Vicente Ferrer (Los Dominicos), su casa parroquial, convento, lagar, bodegas y otras construcciones.
+Este límite se prolonga hacia el norte desde un punto del límite norte del Monumento ubicado a 68 metros del ángulo norponiente de la Tenencia de Carabineros hasta el Camino del Alba en una longitud de 96 metros y hacia el sur, en una recta de 30 metros medida entre el ángulo surponiente del Monumento y a la calle General Blanche.
+- Límite Norponiente: Desde el extremo norte de la línea poniente al Monumento, en una línea curva que sigue el trazado del Camino del Alba hasta la Avenida Apoquindo.
+- Límite Surponiente: Desde el extremo sur de la línea poniente del Monumento, en una línea curva que sigue el trazado de la Avenida Patagonia hasta la Avenida Apoquindo.
