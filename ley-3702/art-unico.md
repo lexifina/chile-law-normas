@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que invierta hasta la suma de trescientos treinta i cinco mil pesos ($335,000) en atender al mayor gasto que se ocasione durante el año 1920 en el servicio de alimentacion de reos.
