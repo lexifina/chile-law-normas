@@ -1,0 +1,1 @@
+Artículo Primero: Derógase el Decreto Supremo N° 1.973, de 21 de Diciembre de 1993, del Ministerio del Interior, mediante el cual se modificó el Decreto Supremo N° 1.500 de 1980, de la misma Cartera de Estado.
