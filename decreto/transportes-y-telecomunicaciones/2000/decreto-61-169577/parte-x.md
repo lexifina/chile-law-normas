@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Eduardo Salas Cerda, RUT 9.512.817-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la I Región, grado 4° de la E.U.S., a contar del 1 de abril de 2000.
