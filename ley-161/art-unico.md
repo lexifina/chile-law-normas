@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta hasta la suma de trescientas ochenta libras esterlinas (L 380) en el pago de las cuotas con que el Gobierno de Chile ha debido contribuir hasta la fecha para la publicacion del "Boletin Internacional de Tarifas Aduaneras."
