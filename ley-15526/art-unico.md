@@ -1,0 +1,2 @@
+"Artículo único. Concédese a doña Teresa Infante Rivas, Jefe de la Sección Alfabetización de la Dirección del Registro Electoral, el derecho a jubilar con el total de las remuneraciones correspondientes al cargo que desempeña actualmente, o las que le correspondieren a dicho cargo en el futuro.
+El gasto que demande la aplicación de la presente ley se imputará al ítem respectivo de pensiones del Presupuesto del Ministerio de Hacienda".
