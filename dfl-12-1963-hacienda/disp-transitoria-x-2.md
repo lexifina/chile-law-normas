@@ -1,1 +1,0 @@
-Artículo 2°- Durante el término de sesenta días, contados desde la publicación del presente decreto, el quórum del Consejo para sesionar será de seis de sus miembros, y los acuerdos deberán contar con el voto favorable de quien presida.
