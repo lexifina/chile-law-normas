@@ -1,0 +1,1 @@
+Artículo 4°.- El Consejo Superior propondrá al Presidente de la República, dentro del plazo de seis meses, contados desde la vigencia de la presente ley, la Ordenanza de Urbanización y Construcciones económicas, como asimismo, las modificaciones que posteriormente sea necesario introducir a dicha Ordenanza.

@@ -1,0 +1,1 @@
+Artículo 3°.- A contar desde la fecha en que comience a regir la presente ley, quedarán derogados los artículos 284, 285, y 286 de la Ley y Ordenanza General de Construcciones y Urbanización, publicada en el Diario Oficial, N° 17,386, de 6 de Febrero de 1936.
