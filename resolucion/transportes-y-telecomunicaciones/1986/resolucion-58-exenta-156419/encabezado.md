@@ -1,0 +1,3 @@
+AUTORIZA EMISION POSTAL ALUSIVA "CAMPEONATO MUNDIAL FUTBOL, MEXICO 1986"
+Núm. 58 exenta.- Santiago, enero 9 de 1986.- Vistos y Considerando: Que el Directorio de la Empresa de Correos de Chile, en acuerdo N° 125/85, aprobó la emisión postal alusiva "Campeonato Mundial Fútbol México 1986"; teniendo presente lo dispuesto en el DFL N° 10, de 1981, artículos 2°, 3° y 26°, del Decreto de Interior N° 1.082, de 1971, la Resolución N° 1.050, de 1980 y dictamen N° 9.189, ambos de la Contralora General de la República, en uso de las atribuciones delegadas por el Directorio de la Empresa mediante Resolución N° 2, de 1982, dicto la siguiente
+Resolución:
