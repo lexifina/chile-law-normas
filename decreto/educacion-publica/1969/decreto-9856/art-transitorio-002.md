@@ -1,0 +1,1 @@
+Artículo 2º.- El personal que al 30 de Diciembre de 1968 reúna antecedentes válidos para obtener el primer tramo de asignación de perfeccionamiento podrá presentarlos durante el mes de Noviembre de 1969.
