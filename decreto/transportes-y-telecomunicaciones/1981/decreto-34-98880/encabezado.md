@@ -1,0 +1,7 @@
+APRUEBA CONVENIO ENTRE LA FIRMA A Y C INGENIEROS LTDA. Y LA E.T.C. DEL ESTADO
+Santiago, 19 de Febrero de 1981.- Hoy se decretó lo que sigue:
+Núm. 34.- Vistos: Lo dispuesto en el artículo 7º letra m) del decreto supremo 507 de 5 de Abril de 1977, que fija texto refundido del D.F.L. Nº 169 de 1960; acuerdo del H. Consejo de Delegados de Gobierno de esta Empresa adoptado en sesión Nº 33 de fecha 11 de Diciembre de 1980; decretos supremos Nº 691 y 1.123 del Ministerio de Hacienda, ambos de 1977; resolución Nº 600 y 1.050 de 14 de Julio de 1977 y 31 de Julio de 1980, de la Contraloría General de la República.
+Considerando:
+1.- Que es imprescindible para la E.T.C. del E. la corrección de sus balances patrimoniales y sus respectivos Análisis de Cuentas de los años 1974, 1975, 1976 y 1977, conforme a las normas establecidas por el servicio de Impuestos Internos y las normas y observaciones de la Contraloría General de la República, como asimismo la confección de la Contabilidad de los años 1978 y 1979, con sus respectivos balances patrimoniales, notas explicativas y Análisis de Cuentas.
+2.- Que la prestación que se contrata es indispensable para la ejecución eficiente de las funciones propias de la E.T.C. del Estado; que no puede lograrse por medio de sus recursos humanos propios y que cuenta con las disponibilidades presupuestaris suficientes para financiar el pago de los honorarios.
+Decreto:
