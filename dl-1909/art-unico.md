@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña María Morelia Briones Briones, para todos los efectos legales, los períodos de tiempo servidos entre el 21 de Diciembre de 1949 al 16 de Marzo de 1950; 25 de Septiembre de 1950 al 16 de Diciembre de 1950; 1º de Enero de 1951 al 1º de Septiembre de 1951, y del 13 de Noviembre de 1951 al 17 de Diciembre de 1951.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por el tiempo señalado, las que serán de cargo de la interesada.
