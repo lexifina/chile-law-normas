@@ -1,0 +1,1 @@
+Artículo único.- Rehabilítase a doña Juana Silva, madre del soldado Manuel Jesus Lazo, fallecido a consecuencias de heridas que recibió en la batalla de Miraflores, para que pueda tramitar su espediente de pension i acojerse a los beneficios de la lei de 22 de diciembre de 1881.
