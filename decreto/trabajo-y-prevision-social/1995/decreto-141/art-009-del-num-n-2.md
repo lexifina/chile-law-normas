@@ -1,0 +1,1 @@
+Artículo 9°: Para solicitar los beneficios señalados en las letras a), b) y c) del artículo 8°, el beneficiario deberá presentar una solicitud de ayuda acompañada del certificado respectivo emitido por la Oficina de Registro Civil e Identificación.
