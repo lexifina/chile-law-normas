@@ -1,0 +1,1 @@
+Artículo 1°.- El derecho a cobrar los premios que a la fecha de vigencia de esta ley no hubieren sido cobrados, caducará en el plazo establecido por la ley que regía al momento de celebrarse el sorteo respectivo.
