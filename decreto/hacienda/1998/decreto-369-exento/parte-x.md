@@ -45,7 +45,7 @@ Modelo : Gran Saloon 2.4
 Color : Verde Grafito
 Año : 1998
 Nº Motor : G4CSV-403174
-Chassis : JMJFD37GPWU-374813
+Chassis : KMJFD37GPWU-374813
 Nº Insc. R.N.V.M : RZ 2699-5
 Rol DAE : RZ 2699-5
 Ubic. vehículo : Aduana Arica
@@ -56,8 +56,8 @@ Color : Blanco
 Año : 1998
 Nº Motor : D4BAV440265
 Chassis : KMJFD27APWU362657
-Nº Insc. R.N.V.M : RX 8873-6
-Rol DAE : RX 8873-6
+Nº Insc. R.N.V.M : RX 8373-6
+Rol DAE : RX 8373-6
 Ubic. vehículo : Aduana Osorno
 Tipo : Camioneta
 Marca : Hyundai
@@ -115,7 +115,7 @@ Modelo : Vitara
 Color : Azul
 Año : 1998
 Nº Motor : G16B-588240
-Chassis : 3TD01VZW4100129
+Chassis : 3TD01V2W4100129
 Nº Insc. R.N.V.M : PU 3792-7
 Rol DAE : PU 3792-7
 Ubic. Vehículo : Aduana Chañaral
