@@ -1,0 +1,1 @@
+Artículo 2° Para los efectos de la organización del Registro Nacional de Entidades Mutualistas, las instituciones de socorros mutuos deberán cumplir con las obligaciones señaladas en el Título I de este Reglamento, dentro de los seis meses siguientes a la fecha de su publicación en el "Diario Oficial", enviando directamente a la Confederación los antecedentes respectivos.
