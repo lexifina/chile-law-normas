@@ -1,0 +1,1 @@
+1.- Acéptase la renuncia no voluntaria presentada por D. Rodrigo Egaña Baraona, RUT Nº 4.895.827-3, al cargo de Director Ejecutivo de la Comisión Nacional del Medio Ambiente, grado I.C. de la E.U.S., a contar desde el 10 de marzo de 2000.
