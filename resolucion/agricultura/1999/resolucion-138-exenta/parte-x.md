@@ -64,15 +64,11 @@ Guignardia citricarpa.
 Maíz Zea mays Sin declaración
 (Mazorcas, con y adicional.
 sin hojas)
-Melón Cucumis melo Tratamiento de
-(frutos) fumigación contra
-Diaphania hyalinata
-(Lep. Pyralidae).
-De mayo y agosto
-(inclusive) alternativa
-de partida libre de
-Diaphania hyalinata.
-(Lep. Pyralidae).
+Melón Cucumis melo La partida debe
+venir libre de
+Diaphania
+Hyalinata (Lep.
+Pyralidae).
 Murtilla (Frutos) Myrtus ugni Sin declaración
 adicional.
 Perejil Petroselinum Sin declaración
@@ -82,26 +78,27 @@ Rábano Raphanus sativus Sin declaración
 Repollo Brassica oleracea La partida debe venir
 (hojas) var. capitata libre de Bemisia tabaci
 (Homop. Aleyrodidae).
-Sandía Citrullus vulgaris Tratamiento de
-(frutos) fumigación contra
-Diaphania hyalinata
-(Lep. Pyralidae).
-De mayo a agosto
-(inclusive) alternativa
-de partida libre de
-Diaphania hyalinata
-(Lep. Pyralidae).
+Sandía Citrullus vulgaris La partida debe
+venir libre de
+Diaphania
+Hyalinata (Lep.
+Pyralidae).
 Zanahoria Daucus carota Sin declaración
 (raíz sin hojas) adicional.
-Zapallo Cucurbita maxima Tratamiento de
-(frutos) fumigación contra
-Diaphania hyalinata
-(Lep. Pyralidae).
-De mayo a agosto
-(inclusive) alternativa
-de partida libre de
-Diaphania hyalinata
-(Lep. Pyralidae).
+Zapallo Cucurbita maxima La partida debe
+venir libre de
+Diaphania
+Hyalinata (Lep.
+Pyralidae).
+Achicoria (con Cichorium intybus Sin declaración
+raíces recortadas) adicional
+Endivia (con Cichorium endivia Sin declaración
+raíces recortadas) adicional
+Zapallo Cucurbita pepo La partida debe
+Italiano venir libre de
+Diaphania
+Hyalinata (Lep.
+Pyralidae).
 2.- El tratamiento indicado para la fumigación de frutos de melón, sandía y zapallo es el siguiente:
 Producto Dosis Tiempo de Temperatura
 Exposición
