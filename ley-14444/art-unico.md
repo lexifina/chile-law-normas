@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, y abónanse en la hoja de servicios de don Pedro Parra Avello, los veinticinco años servidos en el Instituto Comercial Salesiano, hoy Instituto Salesiano de Valdivia, entre los años 1927 y 1952.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
