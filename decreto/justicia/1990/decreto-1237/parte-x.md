@@ -1,0 +1,1 @@
+Créase una cuarta Notaría en Rancagua, para el servicio de las comunas que constituyen el territorio jurísdiccional de los Juzgados de Letras de esa ciudad, la que deberá establecer su oficio en la comuna de Graneros.
