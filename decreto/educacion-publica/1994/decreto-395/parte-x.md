@@ -1,0 +1,3 @@
+Por Decreto Exento N° 395, de fecha 2 de Septiembre de 1994 del Ministerio de Educación, se declaró aprobada al Instituto Profesional Itesa, inscrito en el Registro de Institutos Profesionales bajo el Folio N° 64 de 1990, la siguiente carrera y título profesional para ser impartida en la sede de La Serena, en conformidad al acuerdo adoptado por el Consejo Superior de Educación:
+Carrera: Contador Auditor, conducente al título profesional de Contador Auditor.
+La aprobación de la carrera y el título profesional señalada, rige a contar del año académico 1994, correspondiendo al Consejo Superior de Educación la verificación progresiva de su desarrollo.
