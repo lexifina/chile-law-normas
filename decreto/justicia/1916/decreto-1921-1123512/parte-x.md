@@ -1,0 +1,2 @@
+1.° Concédese personalidad jurídica a la corporacion denominada "Centro Español", del departamento de Temuco; i
+2.° Apruébanse los estatutos porque ha de rejirse dicho corporacion que constan de las escrituras públicas adjuntas, otorgadas ante el notario de Temuco, don Euduardo D. Muñoz, el 23 de Diciembre de 1915 i el 19 de Julio de 1916, con declaracion que debe eliminarse de dichos estatutos todo lo referente a emision de acciones.
