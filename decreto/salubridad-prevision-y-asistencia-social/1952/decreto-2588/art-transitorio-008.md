@@ -1,0 +1,1 @@
+Artículo 8.° Los imponentes y los beneficiarios de pensiones de viudez y orfandad que opten por no hacer el reintegro exigido por los artículos 58.° y 63.° no tendrán derecho a disfrutar del régimen de excepción establecido por el artículo 6.° transitorio.
