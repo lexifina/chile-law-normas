@@ -1,0 +1,1 @@
+Art. 28°.- Las personas que con o sin mercaderías se introduzcan en el territorio de la República o salgan o traten de salir de él por cualquier vía situada fuera de las zonas primarias de jurisdicción de las Aduanas se presumirá de derecho que ejercen el contrabando y cometen acto de importación o exportación ilegal.
