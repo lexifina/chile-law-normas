@@ -1,6 +1,6 @@
 # Resolución 953 EXENTA de 1999, Ministerio de Economía, Fomento y Reconstrucción: MODIFICA RESOLUCION QUE ORDENA REDUCCION DE CONSUMOS PRESCINDIBLES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=138147&idVersion=1999-06-30>
-- Date: 1999-06-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de junio de 1999 (1999-06-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=138147&idVersion=1999-07-17>
+- Date: 1999-07-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de julio de 1999 (1999-07-17))
 - Text layer: html
 - Units: full text (no article headings found)
