@@ -1,0 +1,1 @@
+Artículo 47°.- En los casos que ambos cónyuges sean afiliados al Bienestar de la Empresa, solamente uno de ellos podrá solicitar, respecto de los hijos comunes, los beneficios a que se refiere el presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 48°.- Después de un año de funcionamiento del Bienestar, las Oficinas Regionales dispondrán de una suma anual, fijada por la Junta Directiva de acuerdo a las disponibilidades presupuestarias, para satisfacer directamenta las necesidades de sus afiliados, en casos calificados y de suma urgencia.
