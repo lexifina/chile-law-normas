@@ -1,0 +1,4 @@
+Modifícase el decreto de este Ministerio Nº 343, de 27 de Septiembre de 1966, que fija las asignaciones de estímulo para los profesionales funcionarios que se desempeñan en Consultorios Periféricos y Rurales del Servicio Nacional de Salud en la siguiente forma:
+1º.- Fíjase en 15% la asignación de estímulo que les corresponde percibir a los profesionales regidos por la ley Nº 15.076, que se desempeñan en el Consultorio San Ignacio El Bosque, dependiente de la V-Zona de Salud.
+2º.- Déjase establecido que los profesionales afectos a la ley Nº 15.076 que prestan sus funciones en el Consultorio República Oriental del Uruguay, dependiente de la V Zona de Salud, deben percibir un 20% de asignación de estímulo, modificando la parte pertinente del decreto 343 citado.
+El gasto que demanda el presente decreto, será imputado al ítem 003) "Sobresueldos" del presupuesto del Servicio Nacional de Salud.
