@@ -1,0 +1,2 @@
+Artículo segundo: La ayuda referida provendrá de los stock de elementos de emergencia que para el efecto mantiene la Oficina Nacional de Emergencia, entidad a la que se le faculta para efectuar la donación antes indicada.
+El costo de reposición de las especies señaladas será asumido por los Ministerios del Interior y Relaciones Exteriores, por partes iguales, asumiendo ambas Carteras y en la forma indicada el financiamiento de ello.
