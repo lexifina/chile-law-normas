@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión comprometida por Metrogas S.A. para desarrollar el proyecto de distribución de gas natural en el área solicitada, y que se materializará en el período señalado en el artículo sexto, será de US$17.724.278.
