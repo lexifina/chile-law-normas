@@ -1,0 +1,1 @@
+1º.- Derógase la Resolución Nº 444 del 26 de septiembre de 1995 de este Ministerio publicada en el Diario Oficial del 22 de noviembre de 1995 que declaraba Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción, al Laboratorio Ingecontrol Ltda., con domicilio en Julio Buschman Nº 2283 de la ciudad de Osorno.
