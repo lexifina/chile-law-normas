@@ -1,0 +1,1 @@
+"Artículo único.- Denomínanse "Doctor Guillermo Mücke Hoffmann" y "Edmundo Pérez Zujovic" a la Avenida Eucaliptus Rojos, desde su nacimiento con calle San Eugenio hasta la esquina con calle El Arrayán, y a la calle El Aromo, respectivamente, de la Población El Litre, de la comuna de Algarrobo, provincia de Valparaíso.".
