@@ -530,8 +530,7 @@ Corresponde al gravamen sobre el ingreso, las utilidades y las ganancias de capi
 Impuesto sobre los bienes y servicios recaudado en etapas por las empresas, pero cobrado en última instancia y en su totalidad a los compradores finales, de acuerdo a lo establecido en el decreto ley N° 825, de 1974.
 03 IMPUESTOS A PRODUCTOS ESPECIFICOS
 Impuestos selectivos que gravan a una gama limitada de productos.
-04 IMPUESTOS A LOS ACTOS JURIDICOS
-Comprende los impuestos sobre la emisión, compra y venta de valores, los impuestos sobre los cheques y otras formas de pago y los impuestos sobre transacciones legales específicas, como la validación de contratos.
+04 IMPUESTOS A LOS ACTOS JURIDICOS Comprende los impuestos sobre la emisión, compra y venta de valores, los impuestos sobre los cheques y otras formas de pago y los impuestos sobre transacciones legales específicas, como la validación de contratos.
 05 IMPUESTOS AL COMERCIO EXTERIOR
 Corresponde a los ingresos provenientes de los impuestos que gravan el comercio exterior.
 06 IMPUESTOS VARIOS
@@ -601,8 +600,7 @@ Considera el producto del arriendo de activos producidos por el hombre, como edi
 02 DIVIDENDOS
 Corresponde a todas las distribuciones de utilidades por parte de sociedades o empresas a los accionistas o propietarios.
 03 INTERESES
-Ingresos obtenidos por los organismos del
-sector público como acreedor, por permitir que un deudor utilice sus fondos, mediante activos financieros, a saber: depósitos, valores distintos de acciones, préstamos o cuentas por cobrar.
+Ingresos obtenidos por los organismos del sector público como acreedor, por permitir que un deudor utilice sus fondos, mediante activos financieros, a saber: depósitos, valores distintos de acciones, préstamos o cuentas por cobrar.
 04 PARTICIPACION DE UTILIDADES
 Se refiere a las utilidades de empresas que no pueden distribuir ingresos en forma de dividendos.
 Sub. Item Asig.
@@ -626,12 +624,9 @@ Corresponden a ingresos provenientes de pagos obligatorios por parte de terceros
 03 PARTICIPACION DEL FONDO COMUN MUNICIPAL - ART. 38 DL. N° 3.063, de 1979
 Comprende el ingreso por concepto de la participación que se determine del "Fondo Común Municipal", en conformidad a lo dispuesto en el artículo 38 del DL. N° 3.063, de 1979.
 Comprende las siguientes asignaciones:
-001 Participación Anual en el Trienio
-Correspondiente
-002 Por Menores Ingresos para Gastos de
-Operación Ajustados
-003 Compensación Art. 3° transitorio Ley
-N° 19.704
+001 Participación Anual en el Trienio Correspondiente
+002 Por Menores Ingresos para Gastos de Operación Ajustados
+003 Compensación Art. 3° transitorio Ley N° 19.704
 004 Compensación Ley N° 19.850
 005 De Municipalidades no Instaladas
 04 FONDOS DE TERCEROS
@@ -639,15 +634,16 @@ Comprende los recursos que recaudan los organismos del sector público y que en 
 99 OTROS
 Otros Ingresos Corrientes no especificados en las categorías anteriores.
 Comprende las siguientes asignaciones:
-001 Devoluciones y Reintegros no Provenientes
-de Impuestos
+001 Devoluciones y Reintegros no Provenientes de Impuestos
 002 Ingresos - Cementerios Ley N° 18.096
 003 Fondos en Administración en Banco Central
 004 Integros Ley N° 19.030
 999 Otros
 09 APORTE FISCAL
-01 LIBRE Aporte complementario que otorga el Estado a través de la Ley de Presupuestos y sus modificaciones, destinado al financiamiento de gastos de los organismos públicos.
-02 SERVICIO DE LA DEUDA INTERNA Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda interna de los organismos públicos.
+01 LIBRE
+Aporte complementario que otorga el Estado a través de la Ley de Presupuestos y sus modificaciones, destinado al financiamiento de gastos de los organismos públicos.
+02 SERVICIO DE LA DEUDA INTERNA
+Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda interna de los organismos públicos.
 Sub. Item Asig.
 03 SERVICIO DE LA DEUDA EXTERNA
 Aporte complementario que entrega el Estado, cuando corresponda, destinado a financiar intereses y amortizaciones de la deuda externa de los organismos públicos.
@@ -663,7 +659,7 @@ Comprende los siguientes ítem:
 07 PROGRAMAS INFORMATICOS
 99 OTROS ACTIVOS NO FINANCIEROS
 11 VENTA DE ACTIVOS FINANCIEROS
-Corresponde a los recursos originados por la venta de instrumentos financieros negociables como valores mobiliarios e instrumentos del mercado de capitales.
+Corresponde a los recursos originados por la venta de instrumentos financieros negociables como valores mobiliarios e instrumentos del mercado de capitales, que no se hubieren liquidado al 31 de diciembre del año anterior.
 Comprende los siguientes ítem:
 01 VENTA O RESCATE DE TITULOS Y VALORES
 001 Depósitos a Plazo
@@ -720,7 +716,8 @@ Corresponde a la colocación de bonos o títulos públicos en el país, obtenci�
 Comprende las siguientes asignaciones:
 001 Colocación de Valores
 002 Empréstitos
-003 Créditos de Proveedores En esta asignación además se imputará el financiamiento de bienes adquiridos mediante operaciones de leasing.
+003 Créditos de Proveedores
+En esta asignación además se imputará el financiamiento de bienes adquiridos mediante operaciones de leasing.
 02 ENDEUDAMIENTO EXTERNO
 Corresponde a los recursos originados en la colocación de bonos y otros títulos públicos en el exterior y de la obtención de préstamos de gobiernos extranjeros y de organismos e instituciones internacionales, a corto y largo plazo.
 Comprende las siguientes asignaciones:
@@ -747,7 +744,8 @@ Para el cumplimiento de la normativa legal, cuando sea procedente.
 02 PERSONAL A CONTRATA
 001 Sueldos y Sobresueldos
 Sueldos base y asignaciones adicionales, no asociados a desempeño individual o colectivo, asignados a los grados del personal a contrata que se consulten en calidad de transitorio, por mandato expreso de la ley o de la autoridad expresamente facultada para ello.
-002 Aportes del Empleador Constituyen los aportes que deben efectuar los organismos del sector público, en su calidad de empleadores, a las instituciones correspondientes, en conformidad a la legislación vigente.
+002 Aportes del Empleador
+Constituyen los aportes que deben efectuar los organismos del sector público, en su calidad de empleadores, a las instituciones correspondientes, en conformidad a la legislación vigente.
 003 Asignaciones por Desempeño
 Considera las asignaciones adicionales al sueldo base, asociadas a desempeño institucional, individual o colectivo, asignados al personal a contrata fijadas por disposiciones legales generales o especiales vigentes.
 004 Remuneraciones Variables
@@ -773,10 +771,12 @@ Gastos por concepto de personal que preste servicios en forma transitoria, como 
 999 Otras
 Otras Remuneraciones no especificadas en las categorías anteriores.
 04 OTROS GASTOS EN PERSONAL
-001 Asignación de Traslado Asignación por cambio de residencia y otros similares pagados a las dotaciones permanentes y al personal a contrata, de acuerdo con la legislación vigente.
+001 Asignación de Traslado
+Asignación por cambio de residencia y otros similares pagados a las dotaciones permanentes y al personal a contrata, de acuerdo con la legislación vigente.
 002 Dieta Parlamentaria
 Comprende la aplicación del artículo 59 de la Constitución Política de la República de Chile.
-003 Dietas a Juntas, Consejos y Comisiones Son las retribuciones por concepto de asistencia a Juntas, Consejos, Comisiones y comprende, además, los pagos por concurrencia a fallos, audiencias, reuniones y sesiones, de acuerdo con las disposiciones legales vigentes.
+003 Dietas a Juntas, Consejos y Comisiones
+Son las retribuciones por concepto de asistencia a Juntas, Consejos, Comisiones y comprende, además, los pagos por concurrencia a fallos, audiencias, reuniones y sesiones, de acuerdo con las disposiciones legales vigentes.
 22 BIENES Y SERVICIOS DE CONSUMO
 Comprende los gastos por adquisiciones de bienes de consumo y servicios no personales, necesarios para el cumplimiento de las funciones y actividades de los organismos del sector público.
 01 ALIMENTOS Y BEBIDAS
@@ -894,13 +894,14 @@ Servicios de encuadernación, empaste y otros.
 Incluye las siguientes asignaciones:
 001 Servicios de Aseo
 Son los gastos por concepto de contratación de servicios de limpieza, lavandería, desinfección, extracción de basura, encerado y otros análogos. Incluye, además, los gastos por convenios de extracción de basura domiciliaria, de ferias libres y barrido de calles y derechos por uso de vertederos de basura, de cargo de las Municipalidades.
-002 Servicios de Vigilancia
-Son los gastos por concepto de contratación de servicios de guardias, cámaras de video, alarmas y otros implementos necesarios para resguardar el orden y la seguridad, de las personas y valores que se encuentren en un lugar físico determinado.
-003 Servicios de Mantención de Jardines
-Son los gastos por concepto de servicio de mantención de jardines y áreas verdes, de dependencias de los organismos del sector público y los de cargo de las Municipalidades.
+002 Servicios de Vigilancia Son los gastos por concepto de contratación de servicios de guardias, cámaras de video, alarmas y otros implementos necesarios para resguardar el orden y la seguridad, de las personas y valores que se encuentren en un lugar físico determinado.
+003 Servicios de Mantención de Jardines Son los gastos por concepto de servicio de mantención de jardines y áreas verdes, de dependencias de los organismos del sector público y los de cargo de las Municipalidades.
 004 Convenios por Mantención de Alumbrado Público
-005 Convenios por Mantención de Semáforos Las asignaciones 004 y 005 comprenden los gastos por convenios de mantención que se encuentren contratados o se contraten.
-006 Convenios por Mantención de Señalizaciones de Tránsito Son los gastos por mantención de señalizaciones de tránsito en la vía pública, cuando este servicio se encuentre licitado.
+005 Convenios por Mantención de Semáforos Las asignaciones 004 y 005 comprenden los
+gastos por convenios de mantención que se
+encuentren contratados o se contraten.
+006 Convenios por Mantención de Señalizaciones de Tránsito
+Son los gastos por mantención de señalizaciones de tránsito en la vía pública, cuando este servicio se encuentre licitado.
 007 Pasajes, Fletes y Bodegajes
 Son los gastos por concepto de movilización, locomoción, mudanzas, transportes, pago de permisos de circulación de vehículos y placas patentes para vehículos motorizados, peajes, embalajes, remesas de formularios, materiales, muebles, útiles, enseres, transporte de correspondencia, reembolso al personal por estos mismos conceptos por pagos efectuados de su propio peculio, gastos de carga y descarga, de arrumaje y otros análogos. Incluye, además, gastos de despacho, bodegaje, pagos de tarifas e intereses penales, en su caso, y pago de horas extraordinarias y viáticos al personal de Aduana, cuando se requiera atención fuera de los horarios usuales de trabajo.
 Sub. Item Asig.
@@ -927,8 +928,8 @@ Son los gastos por concepto de arriendo de equipos computacionales, periféricos
 999 Otros
 Son los gastos por concepto de arriendo de otros bienes no contemplados en las asignaciones anteriores.
 10 SERVICIOS FINANCIEROS Y DE SEGUROS
-001 Gastos Financieros por Compra y Venta de Títulos y Valores
-Son los gastos por concepto de prestaciones de servicios realizados por compra y venta de valores.
+001 Gastos Financieros por Compra y Venta de
+Títulos y Valores Son los gastos por concepto de prestaciones de servicios realizados por compra y venta de valores.
 002 Primas y Gastos de Seguros
 Son los gastos por concepto de primas de seguro contra daños y otros accidentes a la propiedad como incendios, colisión de vehículos, etc. Se excluye el valor del seguro de transporte internacional cuando se involucra en el costo de artículos, materiales y equipos importados sean o no facturados conjuntamente.
 999 Otros
@@ -958,7 +959,8 @@ Son los gastos por concepto de inauguraciones, aniversarios, presentes, atenció
 Con respecto a manifestaciones, inauguraciones, ágapes y fiestas de aniversario, incluidos los presentes recordatorios que se otorguen en la oportunidad, los gastos pertinentes sólo podrán realizarse con motivo de celebraciones que guarden relación con las funciones del organismo respectivo y a los cuales asistan autoridades superiores del Gobierno o del Ministerio correspondiente.
 Comprende, además, otros gastos por causas netamente institucionales y excepcionales, que deban responder a una necesidad de exteriorización de la presencia del respectivo organismo.
 Incluye, asimismo, gastos que demande la realización de reuniones con representantes o integrantes de entidades u organizaciones públicas, privadas, de otros poderes del Estado, y/o con expertos y autoridades nacionales o extranjeras, que se efectúen en las Secretarías de Estado, con concurrencia de funcionarios y asesores cuando así lo determine la autoridad superior.
-004 Intereses, Multas y Recargos Son los gastos derivados de retrasos o incumplimiento de obligaciones, no incluidos en otros conceptos de gasto.
+004 Intereses, Multas y Recargos
+Son los gastos derivados de retrasos o incumplimiento de obligaciones, no incluidos en otros conceptos de gasto.
 005 Derechos y Tasas
 Son los gastos por concepto de pagos realizados en contrapartida a prestaciones obtenidas de un servicio, tales como gastos por derechos notariales, de registro, legalización de documentos y similares. Incluye las tasas municipales y otras que los organismos deban abonar en cumplimiento de sus funciones.
 999 Otros
@@ -1056,8 +1058,7 @@ Considera las siguientes asignaciones:
 001 Máquinas y Equipos de Oficina
 002 Maquinarias y Equipos para la Producción
 999 Otras
-06 EQUIPOS INFORMATICOS
-Considera las siguientes asignaciones:
+06 EQUIPOS INFORMATICOS Considera las siguientes asignaciones:
 001 Equipos Computacionales y Periféricos
 Son los gastos por concepto de adquisición de equipos computacionales y unidades complementarias, tales como UPS, lectores de cinta, impresoras, lectoras-grabadoras de CD-ROM, etc.
 002 Equipos de Comunicaciones para Redes Informáticas
@@ -1072,7 +1073,7 @@ Son los gastos por concepto de software diseñados específicamente o adecuados 
 Son los gastos por concepto de adquisición de otros activos no financieros no especificados en las categorías anteriores.
 Las adquisiciones que se efectúen con cargo a los ítem anteriores comprenden, cuando sea procedente, los gastos asociados directamente a éstas, tales como derechos de aduana, impuestos y otros.
 30 ADQUISICION DE ACTIVOS FINANCIEROS
-Comprende los gastos asociados a la compra de valores mobiliarios e instrumentos financieros.
+Comprende los gastos asociados a la compra de valores mobiliarios e instrumentos financieros que no se liquiden, vendan o rescaten al 31 de diciembre del año en curso.
 01 COMPRA DE TITULOS Y VALORES
 Comprende la estimación referencial por la compra de bonos y otros valores, previa autorización, según lo dispone el inciso segundo del artículo 3° del D.L. Nº 1.056, de 1975.
 Considera las siguientes asignaciones:
