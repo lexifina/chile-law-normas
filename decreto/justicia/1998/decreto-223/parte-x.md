@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo de la Provincia de Maipo, Solmaipo", la cual podrá usar también el nombre de "O.N.G. SolMaipo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº555, con fecha 26 de noviembre de 1997, ante el Notario Público de Santiago, doña Gloria Patricia Cortés Escaida.
