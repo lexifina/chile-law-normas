@@ -1,0 +1,3 @@
+OTORGA A LA CONGREGACION RELIGIOSA QUE SEÑALA EL USO GRATUITO DE UN TERRENO UBICADO EN ANTOFAGASTA, CUYOS DESLINDES INDICA
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
