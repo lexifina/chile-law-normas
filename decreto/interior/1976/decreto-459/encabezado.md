@@ -1,0 +1,5 @@
+Ministerio del Interior
+FIJA TARIFAS DE CONDUCCION DE CORRESPONDENCIA A DOMICILIO
+Santiago, 4 de Mayo de 1976.- El Presidente de la República decretó hoy lo que sigue:
+Núm. 459.- Vistos: el oficio N° 1.562, de fecha 13 de Abril de 1976, del Ministerio de Economía, Fomento y Reconstrucción, y teniendo presente que las actuales tarifas de conducción de correspondencia a domicilio que perciben los carteros por concepto de entrega, en virtud del decreto N° 664, de 10 de Mayo de 1975, no se compadece con los gastos que ellos deben incurrir para cumplir con las funciones que le son inherentes, y que las disposiciones actuales suprimen a este personal la liberación de pago de movilización en los vehículos de la Empresa de Transportes Colectivos del Estado, y además deben cubrir los gastos de movilización de la locomoción colectiva particular, o en su defecto, usar sus propios medios de transportes: motos, motonetas o bicicletas, cuya mantención corre por su cuenta; vista la facultad que me confiere el Art. 60 del decreto de Interior N° 5.037, de 6 de Octubre de 1960, que fijó el texto refundido de la Ley Orgánica de Correos y Telégrafos,
+Decreto:
