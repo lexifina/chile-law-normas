@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de Yungay", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 87, con fecha 25 de julio de 1990, ante el Notario Público de Yungay, don Marcelo Riesco Vega, y la escritura pública de fecha 22 de abril de 1991, otorgada ante el Notario Público de Valdivia, doña Carmen Podlech Michaud.
