@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República de Bulgaria sobre Exención del Requisito de Visa para los Titulares de Pasaportes Diplomáticos, Oficiales y Especiales, suscrito el 3 de abril de 2003; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
