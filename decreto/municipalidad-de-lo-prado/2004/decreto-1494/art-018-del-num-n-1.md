@@ -1,0 +1,1 @@
+Artículo 18º: Los decretos de demolición que expida la Alcaldía en conformidad al artículo 150 de la Ley General de Urbanismo y Construcciones, serán notificados en la forma que dispone el artículo 151 de dicho texto legal cuando el propietario del inmueble afecto a demolición no fuere habido ni tuviere representante legal o mandatario conocido.

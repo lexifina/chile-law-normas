@@ -1,0 +1,1 @@
+Artículo 10º: Los decretos alcaldicios que se refieran a materias de interés general para la comunidad, tales como actividades municipales, programas concursables y otros, serán puestos en conocimiento de los concejales, mediante la entrega de copia del respectivo decreto a través de Secretaría Municipal.
