@@ -1,0 +1,2 @@
+Artículo único: Prohíbese la circulación de vehículos motorizados el día 29 de junio del año en curso entre las 17:00 y 22:00 horas; por la Ruta 68 desde la ciudad de Santiago en dirección a las ciudades de Valparaíso y Viña del Mar y localidades intermedias.
+Los vehículos que en el día y horario mencionado deban viajar a las ciudades antes señaladas, desde la Región Metropolitana, serán desviados en la Rotonda Pudahuel por la Ruta 70 en dirección a la Ruta 5 Norte, vía La Calera.
