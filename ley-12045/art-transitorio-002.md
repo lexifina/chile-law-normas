@@ -1,0 +1,1 @@
+Artículo 2.° El Consejero en representación de los periodistas en la Caja Nacional de Empleados Públicos y Periodistas que esté desempeñando sus funciones a la fecha de la presente ley seguirá como tal hasta la terminación de su período.
