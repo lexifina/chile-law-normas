@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contralor '`a General de la República.- EDUARDO FERI REUIZ-TAGLE, Presidente de la República.- Jorge Arrate Mac Niven, Ministro del Trabajo y Previsión Social.- Alex Figueroa Muñoz, Ministro de Salud.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud., Patricio Tombolini Véliz, Subsecretario de Previsión Social.
