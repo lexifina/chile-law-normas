@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE IQUIQUE CON "PLAN SECCIONAL EX - ESTADIO IQUIQUE
+(Resolución)
+Núm. 12 afecta.- Iquique, 22 de Noviembre de 1989.- Vistos: Lo dispuesto en los artículos 2° de la Ley No. 16.391 y 12° del DL No. 1.305 de 1976, el artículo 44° del DFL No. 458/76 (V. y U.), Ley General de Urbanismo y Construcciones; el DS No. 397 (V. y U.) del 24.11.77; lo dispuesto en el artículo único de la Ley No. 18.738 MINVU del 14.09.88; el artículo único DS No. 224 del 14.01.89; la Resolución No. 014 del 15.01.88 (V. y U.); el Decreto Alcaldicio No. 915 del 17.11.89 de la Ilustre Municipalidad de Iquique; el Informe D.U.I. No. 08 del 21.11.89 del Departamento de Desarrollo Urbano e Infraestructura, el Oficio No. 1.264 del 03.07.89 de la Contraloría Regional de Tarapacá y demás antecedentes que se acompañan, dicto la siguiente:
+Resolución:
