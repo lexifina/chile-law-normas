@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud, al Dr. Sergio Micco Garay, RUN. 3.821.113-7, en el cargo de Secretario Regional Ministerial de Salud de la VIII Región, grado 4° EUS., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de Titular, a contar del 30 de Mayo de 1990.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de la presente resolución.
+3.- Con la presente designación el Dr. Micco Garay, conserva el cargo de Jefe Unidad de Apoyo 33 horas semanales, que sirve en calidad de Titular en el Servicio de Salud Concepción Arauco.
+4.- Impútese el gasto que irrogue el presente nombramiento a los Item respectivos del Sub Título 21, gastos en personal del Presupuesto del Ministerio de Salud.
