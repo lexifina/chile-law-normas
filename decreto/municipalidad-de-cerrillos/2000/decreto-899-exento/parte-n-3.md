@@ -1,0 +1,1 @@
+3. En virtud de lo anterior, el Departamento de Abastecimiento, deberá publicar el presente decreto en el Diario Oficial y el Secretario Municipal deberá dar la publicidad que corresponda a la Ordenanza que se aprueba por este acto.
