@@ -1,0 +1,1 @@
+I° La promulgación de los Acuerdos Internacionales en los casos que éstos necesiten la aprobacion del Congreso, se efectuará después de la ratificacion hecha por el Presidente de la República i del canje de los respectivos instrumentos.
