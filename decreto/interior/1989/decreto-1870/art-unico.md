@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el artículo único del Decreto Supremo No. 1.170 de 25 de Julio de 1989, de Interior, en el sentido de dejar establecido que el nombre de la beneficiaria es Julia Angulo Jilabert.
