@@ -1,0 +1,1 @@
+Establécese hasta el 23 de Junio de 1990 una sobretasa arancelaria de 5% sobre el valor aduanero en la importación de las mercancías que se clasifican en las subposiciones arancelarias 55.09.01.00 y 59.02.01.00 y a los sacos de osnaburgo que se clasifican en la subposición arancelaria 62.03.02.00.
