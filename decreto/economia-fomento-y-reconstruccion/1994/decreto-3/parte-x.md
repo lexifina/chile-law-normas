@@ -1,0 +1,1 @@
+Modifícase el artículo 1° del decreto N° 239, de 1986, del Ministerio de Economía, Fomento y Reconstrucción en el sentido de sustituir los guarismos "0,094" y "10,623" por "0,086" y "10,259" respectivamente.
