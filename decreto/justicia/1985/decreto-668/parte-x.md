@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Deportes y Recreación del Servicio de Salud Aysén", con domicilio en la provincia de Coyhaique, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 572, con fecha 04 de Diciembre de 1984, y la escritura pública de 30 de Abril de 1985, otorgados ante el Notario Público de Coyhaique, don Julio Angulo Matamala.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
