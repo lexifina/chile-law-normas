@@ -1,0 +1,1 @@
+Artículo tercero.- Los actos del representante de los patrimonios a que se refiere este Reglamento, en cuanto no excedan de los límites del Ministerio que se le ha confiado, son actos de los patrimonios; en cuanto excedan estos límites, sólo obligan personalmente al representante o a sus delegados.
