@@ -1,0 +1,1 @@
+Artículo transitorio. Toda industria no inscrita o que no tenga su inscripción al día en el Rol Industrial del Departamento de Industrias al 30 de Abril de 1955, será sancionada con multa de $ 500, debiendo proceder a regularizar su inscripción en un plazo máximo de 90 días, vencido el cual se le aplicará las sanciones que correspondan y que establece el presente Reglamento.
