@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el Envío de un Monitor Alemán de Atletismo, adoptado por Cambio de Notas de fechas 5 de febrero y 8 de marzo de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
