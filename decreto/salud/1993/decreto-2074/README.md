@@ -1,0 +1,6 @@
+# Decreto 2074 de 1993, Ministerio de Salud: ACLARA DECRETO N° 1.413, DE 1993
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=18823&idVersion=1993-11-27>
+- Date: 1993-11-27 (LeyChile (BCN), versión «Única» vigente desde el 27 de noviembre de 1993 (1993-11-27); publicada en el Diario Oficial el 27 de noviembre de 1993, promulgada el 19 de octubre de 1993)
+- Text layer: html
+- Units: 1
