@@ -1,0 +1,2 @@
+1.- Desígnase al señor Julio María Sanguinetti, de nacionalidad uruguaya, como miembro no nacional de la Comisión Internacional establecida en el Tratado para la Solución de las Dificultades que surgieren entre Chile y los Estados Unidos de América de 24 de julio de 1914.
+2.- Desígnase al señor Francisco Orrego Vicuña, de nacionalidad chilena, como miembro nacional de la Comisión Internacional establecida en el Tratado para la Solución de las Dificultades que surgieren entre Chile y los Estados Unidos de América de 24 de julio de 1914.
