@@ -1,0 +1,1 @@
+1.- Ordénese la publicación en el Diario Oficial y uno de los diarios de mayor circulación de la comuna, de extracto de Ordenanzas Municipales Nº238 de fecha 27 de Enero de 1994 y 353 de fecha 19 de Marzo del 2003, relativo a derechos municipales de propaganda y publicidad.
