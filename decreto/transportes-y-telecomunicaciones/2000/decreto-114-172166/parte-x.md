@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 15 de mayo de 2000, la renuncia de don Jaime Herrera Ferrada, RUT 5.848.359-1, al cargo de Director de la Empresa de los Ferrocarriles del Estado.
+2. Desígnase a contar de la misma fecha, a don Carlos Aguilera Gutiérrez, RUT 4.102.015-6, como Director de la Empresa de los Ferrocarriles del Estado, quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
