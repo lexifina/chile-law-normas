@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Director del Servicio de Impuestos Internos, regístrese en la Contraloría Regional de Magallanes y Antártica Chilena, publíquese en el Diario Oficial de la República, y una vez hecho, archívese.- Gonzalo M. Castro Vergara, Alcalde.- Jorge Eric Vera Vera, Secretario Municipal.
