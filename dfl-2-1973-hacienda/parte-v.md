@@ -1,0 +1,1 @@
+Artículo V.- La imputación del gasto del presente decreto con fuerza de ley será de cargo a los ítem Remuneraciones Fijas, de la Dirección de Aprovisionamiento del Estado, contemplados en la Ley de Presupuestos vigente.
