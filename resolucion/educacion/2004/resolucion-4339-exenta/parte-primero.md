@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica don Carlos Alberto Vega Pizarro, RUT Nº 5.662.691-3, en representación de la Asociación Gremial Colegio de Profesores de Chile, en reemplazo de don Ricardo Bernabé Candia Cares, a contar del 1 de marzo de 2004 y hasta el 8 de enero de 2007.
