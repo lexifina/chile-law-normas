@@ -1,0 +1,1 @@
+Desígnase representante del Fisco, con suficiente y amplios poderes para participar en la Junta General de Accionistas de la Empresa Periodística La Nación S.A., a don Mahmud Aleuy Peña y Lillo, RUT Nº8.773.305-K, representando sesenta y cuatro mil acciones ordinarias y cuatro mil ciento cincuenta y dos acciones preferidas de propiedad del Fisco de Chile en dicha sociedad.
