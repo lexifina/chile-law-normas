@@ -1,4 +1,6 @@
-Artículo único.- Las solicitudes para optar al carnet de matrícula que se requiere para ser operario de panadería o establecimiento similar, serán presentadas directamente por los interesados a la Inspección del Trabajo de la localidad cabecera del departamento en que resida el solicitante.
+Artículo único.- Las solicitudes para optar al Carnet de Matrícula que se requiere para ser operario de panaderías o establecimientos similares, serán presentadas por los Sindicatos de Obreros Panificadores que tengan personalidad jurídica vigente, a la Comisión Especial, establecida en el artículo 3º del Reglamento Nº 790, dentro del plazo de 30 días, a contar de la notificación que deberá hacer al sindicato, el Inspector del Trabajo correspondiente.
+A falta del sindicato a que se refiere el inciso anterior, esta facultad la ejercerá el Sindicato de Obreros Panificadores de mayor antigüedad de la provincia respectiva.
+Si dentro del plazo determinado los sindicatos no presentan las solicitudes, los interesados podrán dirigirse directamente a la Comisión Especial.
 Una Comisión Especial, integrada en la forma que más adelante se indica y que funcionará en cada departamento, conocerá de las solicitudes para obtener el carnet de matrícula, calificará los requisitos de idoneidad y capacidad profesionales y resolverá sobre el otorgamiento de la matrícula.
 La Comisión Especial estará integrada en la siguiente forma:
 a) por el Intendente o Gobernador del departamento respectivo, que la presidirá;
