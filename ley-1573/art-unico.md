@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede un suplemento de cinco mil seiscientos dieciseis pesos ($ 5,616) al ítem 6,802 del presupuesto vijente, Seccion de Instruccion Pública, liceo de niñas de Valparaiso, que consulta fondos "para manutencion de empleados i alumbrado".
