@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Conservadora de los Caminos Comunales de la Provincia de Malleco", que podrá usar también el nombre de "Covima", con domicilio en la provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 19 de julio de 1996, otorgada ante el Notario Público de Angol, doña María Antonieta Carrillo Flores.
