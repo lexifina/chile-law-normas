@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Dr. Antonio Fuster Aste", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de julio de 1998, 9 de marzo de 2000 y 19 de febrero de 2001, otorgadas ante los Notarios Públicos de Linares, don Edison Guillermo Trincado Córdova, las dos primeras, y de Viña del Mar, don Raúl Tavolari Vásquez, la tercera.
