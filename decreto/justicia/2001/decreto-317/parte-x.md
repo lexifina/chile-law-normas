@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social Manos Unidas", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 2000 y 15 de febrero de 2001, otorgadas en la Notaría Pública de Puerto Montt, de don Hernán Tike Carrasco.
