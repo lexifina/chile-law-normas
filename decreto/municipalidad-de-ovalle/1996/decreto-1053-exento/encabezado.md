@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DE ESTACIONAMIENTOS EN LA VIA PUBLICA
+Núm. 1.053 exento.- Ovalle, 3 de junio de 1996.- Vistos: Los artículos N° 54 y 58 del D.S. N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones; el Decreto Exento Municipal N° 569, de noviembre de 1987; Ordenanza Local sobre Estacionamientos en la Vía Pública; los artículos 3°, 163° y 168° de la Ley N° 18.290, de Tránsito; la Resolución Exenta N° 127, de fecha 12 de junio de 1996 del Secretario Regional Ministerial de Transportes y Telecomunicaciones y las facultades que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades;
+D e c r e t o:
