@@ -1,0 +1,3 @@
+Artículo 4.o Durante el presente año autorízase la contratación de profesionales, auxiliares y oficiales administrativos necesarios para el funcionamiento de los Servicios de Bienestar del Ministerio.
+En el caso de contratación de los profesionales que el 23 de Marzo de 1960 se desempeñaban en los Servicios de Bienestar, se les mantendrán las mismas condiciones de remuneración y horario de trabajo.
+El gasto que represente esta contratación no podrá exceder de E° 65.000 y tendrá la misma imputación indicada en el Art. 47 del presente decreto con fuerza de ley. De esta suma se deducirán E° 10.000 para el Servicio de Bienestar de la Dirección de Pavimentación Urbana, para el mismo objeto.
