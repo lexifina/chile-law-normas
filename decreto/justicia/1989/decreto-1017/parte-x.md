@@ -1,0 +1,1 @@
+Suprímese el Centro de Educación y Trabajo que funciona actualmente en la Isla Santa María, comuna de Coronel, Provincia de Concepción, VIII Región del Bío - Bío. La supresión señalada entrará en vigencia a contar de la fecha de publicación del presente decreto en el Diario Oficial.
