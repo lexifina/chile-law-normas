@@ -1,0 +1,2 @@
+Por resolución Nº 244, de 31 de enero de 2002, de esta Subsecretaría, autorízase a PESQUERA QUINTERO S.A., para ampliar las actividades pesqueras extractivas con la nave "Don Estefan", matrícula 2945.
+La interesada podrá realizar actividades pesqueras con la nave señalada precedentemente, con el arte de pesca y en el área marítima que se indica, por fuera del área de reserva artesanal, sobre los siguientes recursos hidrobiológicos: Litoral comprendido entre la I y III Regiones con espinel sobre: Reineta Brama australis.
