@@ -1,0 +1,1 @@
+Artículo Décimo Cuarto: La instalación de un elemento publicitario en un edificio, casa particular o local comercial, no podrá bloquear las salidas de escape o de rescate o entorpecer los dispositivos de combate contra el fuego.
