@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Tratado de Extradición, suscrito entre la República de Chile y la República de Corea el 21 de noviembre de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
