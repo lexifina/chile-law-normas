@@ -30,3 +30,9 @@ Comuna : Santiago
 Teléfono : 6391905-6390543
 Marca del Taxímetro : Coppola
 Modelo : LK-93P
+Fabricante o proveedor : Taxicom Chile
+Dirección : Pedro de Valdivia 5261
+Comuna : Ñuñoa
+Teléfono : 2372777
+Marca del taxímetro : Taxicom
+Modelo : TC-2000
