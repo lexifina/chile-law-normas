@@ -1,0 +1,1 @@
+1.- Desígnase en calidad de subrogante a contar del 17 y hasta el 20 de abril de 1999, a don Jorge Arrate Mac Niven, Ministro Secretario General de Gobierno, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas.
