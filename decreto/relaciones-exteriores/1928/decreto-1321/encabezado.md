@@ -1,0 +1,5 @@
+Núm. 1,321.-Santiago, 14 de Noviembre de 1928.-S. E. decretó hoy lo que sigue:
+"Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente Tratado:
+Tratado de Amistad entre Chile y Turquía. La República de Chile por una parte y la República Turca por la otra, igual y sinceramente deseosas de establecer y de consolidar los lazos de sincera amistad entre Chile y Turquía y compenetrados igualmente de la convicción que estas relaciones entre los dos Estados, una vez establecidas, servirán a la prosperidad y al bienestar de sus respectivas naciones han resuelto celebrar un Tratado de Amistad y para este efecto, han designado sus plenipotenciarios, a saber:
+El Presidente de la República de Chile: Su Excelencia señor Villegas, Embajador Extraordinario y Plenipotenciario de la República de Chile ante Su Majestad el Rey de Italia. El Presidente de la República Turca: Su Excelencia Suad Rey, Embajador Extraordinario y Plenipotenciario de la República Turca ante Su Majestad el Rey de Italia.
+Los cuales, después de haberse comunicado sus Plenos Poderes, encontrándolas en buena y debida forma, han convenido las disposiciones siguientes:

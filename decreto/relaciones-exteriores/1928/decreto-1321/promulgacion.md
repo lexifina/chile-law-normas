@@ -1,0 +1,2 @@
+Y por cuanto, dicho Tratado fué ratificado por mí, canjeándose las ratificaciones respectivas en la ciudad de Roma, el 6 de Enero de 1927. Por tanto, y en uso de la facultad que me confiere el número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que el Tratado preinserto se cumpla y lleve a efecto en todas sus partes.
+Tómese razón, comuníquese y publíquese e insértese en el Boletín de Leyes y Decretos del Gobierno.-C. Ibáñez C.-Conrado Ríos Gallardo".
