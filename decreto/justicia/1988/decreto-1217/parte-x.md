@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Socorros Mutuos Tripulantes Pesqueros Jubilados Pensionados y Montepiados de Arica", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 1828, con fecha 29 de diciembre de 1986, ante el Notario Público de Arica, don Víctor Warner Sarria y la escritura pública otorgada el 29 de agosto de 1988, ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349 de 1974, y sus modificaciones.
