@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS LEONIDAS PINTO FAVERIO COMO RECTOR DE LA UNIVERSIDAD TECNOLOGICA METROPOLITANA
+Núm. 40.- Santiago, 23 de Enero de 1995.- Visto: Lo dispuesto en la Ley N° 19.239; D.F.L. N° 2 de 1994, de Educación; Decreto Supremo de Educación N° 19 de 1991; lo dispuesto en los artículos 32 N° 12 y 35 de la Constitución Política de la República de Chile; Oficio N° 01 sin fecha del Secretario General de la Universidad Tecnológica Metropolitana; Certificado de fecha 30 de diciembre de 1994 del Secretario del Consejo Superior de la Universidad Tecnológica Metropolitana; y Memorándum N° 27/94 de 27 de diciembre de 1994 del Tribunal Calificador de Elecciones de Rector de la misma Universidad,
+D e c r e t o:
