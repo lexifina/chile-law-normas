@@ -1,0 +1,3 @@
+SEXTO LLAMADO A POSTULACION PARA LA OBTENCION DE SUBSIDIOS CONFORME AL TITULO VIII DEL DECRETO Nº 62, DE 1984
+Núm. 386 exenta.- Antofagasta, 8 de julio de 2003.- Vistos: El decreto supremo Nº 62 (V y U) de 1984 y sus modificaciones posteriores, especialmente las de los decretos Nº 5, Nº 99 y Nº 101 y resolución Ex. 900 (V y U) de 2002; lo previsto en las resoluciones Exs. Nº 941 y Nº942 (V y U) de 2002 y en el decreto Nº 397 (V y U) de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo y mi calidad de Secretario Regional Ministerial de Vivienda y Urbanismo II Región Subrogante,
+R e s u e l v o:
