@@ -1,0 +1,2 @@
+1°- Concédese personalidad jurídica a la corporación denominada "RADIO CLUB ANTOFAGASTA" con domicilio en Antofagasta.
+2°- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de ventidós de septiembre de mil novecientos sesenta y seis, otorgada ante el notario de Antofagasta, don Juan de Dios Reyes Franzani suplente del titular don Alfonso Díaz Sanhueza, y de seis de febrero de mil novecientos sesenta y siete, otorgada ante el Notario titular ya mencionado.
