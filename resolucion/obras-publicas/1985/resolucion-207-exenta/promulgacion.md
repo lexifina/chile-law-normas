@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y archívese el original de esta resolución Con los antecedentes que correspondan para su posterior revisión.- Jorge Hadermann Valenzuela, Director subrogante.
