@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de tres mil pesos en pagar las deudas pendientes de la Escuela de Bellas Artes i en atender a su servicio durante el año 1899.
