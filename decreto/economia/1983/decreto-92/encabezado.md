@@ -1,0 +1,2 @@
+APRUEBA REGLAMENTO DE INSTALADORES ELECTRICOS Y DE ELECTRICISTAS DE RECINTOS DE ESPECTACULOS PUBLICOS Núm. 92.- Santiago, 13 de Mayo de 1983.-
+Visto: Lo dispuesto en los artículos 131° N° 4, y 148° inciso final, del D.F.L. N° 1, de 1982, del Ministerio de Minería, y lo establecido en el artículo 32° N° 8, de la Constitución Política del Estado, y la resolución N° 600, de 1977, de la Contraloría General de la República, Decreto:
