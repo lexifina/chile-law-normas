@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE ARICA EN SECTOR CHINCHORRO NORTE
+Santiago, 03 de Abril de 1986.- Hoy se decretó lo siguiente:
+Núm. 59.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No. 1.305 de 1976; el artículo 50° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el Ordinario No. 2350, de 19 de Noviembre de 1985, del Servicio de Vivienda y Urbanización I Región de Tarapacá; el ordinario No. 2,023, de 26 de Diciembre de 1985, de la I. Municipalidad de Arica; el ordinario No. 182, de 06 de Marzo de 1986, de la Secretaría Ministerial de Vivienda y Urbanismo I Región de Tarapacá; el ordinario No. 121, de 20 de Marzo de 1986, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
