@@ -1,1 +1,0 @@
-Artículo 3°.- El Servicio podrá otorgar los beneficios de carácter médico y odontológico a que se refiere el artículo 15° del Reglamento General, de acuerdo a sus posibilidades presupuestarias, a sus afiliados y causantes de asignación familiar.

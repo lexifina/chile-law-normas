@@ -1,1 +1,0 @@
-Artículo 11°.- El Servicio podrá, cuando sus recursos económicos lo permitan, financiar y organizar la celebración de las Fiestas Patrias, de Navidad y Año Nuevo, para los afiliados y sus causantes de asignación familiar.

@@ -1,2 +1,0 @@
-Artículo 19°.- El Consejo Administrativo tendrá además de las facultades que le asigna el artículo 29° del Reglamento General, la de estudiar y aprobar los proyectos relativos a las salas cunas, jardines infantiles, colonia de vacaciones del personal y otros proyectos sociales, los que una vez creados serán administrados por Bienestar.
-La resolución definitiva acerca de las acciones concernientes a dichos proyectos le corresponderá a la Dirección de Previsión de Carabineros de Chile.
