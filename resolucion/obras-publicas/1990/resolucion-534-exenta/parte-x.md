@@ -1,0 +1,2 @@
+1.- Los consumos estimados (m3/mes) para los servicios directos, sin medidor y el consumo estimado por vivienda de campamentos de emergencia sin radicación definitiva abastecidos por pilones de cargo municipal, definidos en Resolución No. 358 (exenta) de 1990, en los puntos 1. y 2. respectivamente, serán considerados valores máximos, para fines de facturación del consumo de agua potable.
+2.- Póngase la presente resolución en conocimiento de los prestadores de servicios públicos de agua potable.
