@@ -1,1 +1,0 @@
-Tómese razón, regístrese, comuníquese, publíquese e insértese en la publicación que corresponda a la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Santiago Wilson.- Felipe Herrera.- Osvaldo Koch.- Eugenio Suárez.
