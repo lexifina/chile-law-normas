@@ -1,0 +1,2 @@
+Artículo 43.- Se prohíbe la conducción de vehículos o la operación de equipos pesados automotores por personas que se encuentren bajo la influencia del alcohol y/o drogas, o que se determine que son consumidores habituales de estas sustancias.
+Toda persona que por prescripción médica, esté sometida a tratamiento con sustancias psicotrópicas o cualquier medicamento que a juicio de un facultativo, altere significativamente sus condiciones psicomotoras, deberá ser relevado de sus funciones de conductor u operador, en tanto perdure el tratamiento.

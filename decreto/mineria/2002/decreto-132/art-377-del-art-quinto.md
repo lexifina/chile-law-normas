@@ -1,0 +1,1 @@
+Artículo 377.- La instalación y operación de un equipo o máquina-herramienta que por la naturaleza de su funcionamiento genere algún tipo de contaminación acústica, luminosa o de otro tipo, se hará en recintos separados y acondicionados para ello.

@@ -1,0 +1,1 @@
+Artículo 452.- Las salas de transformadores deben mantenerse bien ventiladas para evitar el sobrecalentamiento de los transformadores. La ventilación debe efectuarse con aire limpio y factible de ser suspendida en caso de incendio en la sala.

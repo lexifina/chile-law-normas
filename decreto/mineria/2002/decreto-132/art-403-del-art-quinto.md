@@ -1,0 +1,1 @@
+Artículo 403.- Toda instalación, equipos y recinto destinado a contener equipos, materiales, repuestos, etc., debe estar identificado de acuerdo a código de señales y/o colores especificados por la normativa nacional o internacionales aceptadas.

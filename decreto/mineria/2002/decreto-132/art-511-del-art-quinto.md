@@ -1,0 +1,1 @@
+Artículo 511.- Solamente podrá utilizarse el ochenta por ciento (80%) de la capacidad de carga de un camión u otro vehículo para el transporte de explosivos. En aquellos casos debidamente justificados se podrá utilizar el cien por ciento, (100%) previa autorización del Servicio.

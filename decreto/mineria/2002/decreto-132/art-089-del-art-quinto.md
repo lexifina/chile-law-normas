@@ -1,0 +1,1 @@
+Artículo 89.- Para la construcción de chimeneas se permitirá el uso de equipos especialmente diseñado para ello, previa autorización del Servicio. El Servicio tendrá un plazo de quince (15) días, desde la fecha de presentación ante su Oficina de Parte, de la solicitud, para responder.

@@ -1,0 +1,1 @@
+Artículo 486.- Se prohíbe mantener y almacenar materiales de todo tipo en subestaciones y salas eléctricas. Solo se podrá mantener en estos recintos, los equipos, herramientas y dispositivos que sean necesarios para las operaciones regulares.

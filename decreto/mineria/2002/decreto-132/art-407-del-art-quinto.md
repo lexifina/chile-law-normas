@@ -1,0 +1,1 @@
+Artículo 407.- Se establece como norma permanente y obligatoria el uso de sistemas de bloqueos y advertencia para la intervención de equipos y sistemas; lo que deberá estar regularizado por procedimientos internos.

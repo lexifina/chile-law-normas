@@ -1,0 +1,1 @@
+Artículo 328.- Para los efectos de este Reglamento se entenderá por fundición, al conjunto de instalaciones, infraestructura y procesos que hacen posible la fusión y conversión de las sustancias minerales por la vía pirometalúrgica, tendientes a lograr su máxima pureza como elemento metálico.

@@ -1,0 +1,1 @@
+Artículo 123.- Se prohíbe realizar trabajos, trasladar personas y transportar explosivos y/o sus accesorios sobre el balde de equipos de carguío, o sobre cualquier equipo que no esté acondicionado para tal efecto.

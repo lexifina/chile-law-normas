@@ -1,0 +1,1 @@
+Artículo 529.- El cartucho del cebo para iniciar un tiro quedado debe ser de igual o de mayor potencia que el usado en el cebo original. Este cartucho debe ser primado con cordón detonante o un detonador de las mismas características del cebo original.

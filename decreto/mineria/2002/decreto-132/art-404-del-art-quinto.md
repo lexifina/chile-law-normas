@@ -1,0 +1,1 @@
+Artículo 404.- Los avisos de advertencia e instrucciones destinados a restringir y advertir al personal respecto de los riesgos presentes, las limitaciones de acceso a recintos energizados y las restricciones para la intervención de sistemas deberán ser instalados en lugares destacados.

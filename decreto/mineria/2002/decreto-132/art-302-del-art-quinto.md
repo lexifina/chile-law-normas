@@ -1,0 +1,1 @@
+Artículo 302.- Los carros usados para la extracción y movimiento del carbón dentro de la mina deberán ser tan herméticos como sea posible y se cargarán en forma de evitar que el carbón o polvo se caiga de ellos mientras están en tránsito.

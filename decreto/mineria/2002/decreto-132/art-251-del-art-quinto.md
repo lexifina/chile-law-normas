@@ -1,0 +1,1 @@
+Artículo 251.- El equipo mecanizado no podrá trabajar dando la espalda al borde del banco y a una distancia menor de veinte metros (20m) de los equipos de carguío como camión fábrica o zona donde se realiza el carguío de explosivos de pozos.

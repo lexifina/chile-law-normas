@@ -1,0 +1,4 @@
+Artículo 74.- Dentro de un radio de cinco kilómetros (5 Km) de la faena, se debe contar con uno o más vehículos motorizados que puedan ser rápidamente equipados y adaptados para llevar, como mínimo, dos personas en camillas y dos personas con conocimientos de primeros auxilios al mismo tiempo.
+Si existe un centro de comunicación y vehículos equipados con radiotransmisor, esta distancia podrá ser hasta de quince kilómetros (15 Km).
+Las faenas mineras que se desarrollen a más de cincuenta kilómetros (50 Km) de un centro médico hospitalario o estación de primeros auxilios, deberán disponer de personal paramédico y de una o más ambulancias equipadas con medios de atención inmediata y de resucitación, las que deberán estar disponibles en la faena, las veinticuatro (24) horas del día.
+Esta exigencia podrá cumplirse con medios propios o a través del Organismo Administrador de la Ley de Accidentes y Enfermedades Profesionales al que estuviese afiliada

@@ -1,0 +1,1 @@
+Artículo 201.- En aquellas labores mineras, donde existan equipos, materiales, construcciones o cualquier sustancia combustible, deberán existir puertas contra incendios con mecanismos de cierre expedito frente a una eventual emergencia.

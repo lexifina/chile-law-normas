@@ -1,0 +1,1 @@
+Artículo 293.- Se prohíbe estrictamente, introducir a las minas de carbón, fósforos, encendedores, lámparas de llama descubierta y cualquier otro objeto u artefacto que pueda provocar un incendio o explosión.
