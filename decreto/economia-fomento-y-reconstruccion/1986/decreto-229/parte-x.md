@@ -1,0 +1,1 @@
+Artículo 2°.- Nómbrase, a contar de la misma fecha, al señor Marcos Puebla Aguirre (R.U.T. N° 8.122.939-2), como Delegado de Gobierno en la Empresa de Comercio Agrícola, en representación de la Corporación de Fomento de la Producción.
