@@ -1,0 +1,3 @@
+1º.- Reemplázase el punto 3º de la resolución exenta Nº1.205, de fecha 06.08.93, de SEC, por el siguiente:
+Para obtener la Licencia de Instalador Eléctrico y de Electricista de Recintos de Espectáculos Públicos en la clase señalada, el establecimiento educacional indicado deberá acreditar y dejar establecido, en los certificados de títulos que emita, que el certificado de aprobación que se presente en esta Superintendencia se obtuvo en conformidad al plan de estudios aprobado por resolución exenta Nº2.369, de fecha 23.12.93, del Ministerio de Educación Pública.
+2º.- La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
