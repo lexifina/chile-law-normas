@@ -1,0 +1,1 @@
+Artículo Unico: Desígnase, a contar de esta fecha, a don Enrique Salinas Vuskovic, R.U.T. No. 1.814.566-9, como representante del Presidente de la República ante la Junta Directiva de la Universidad del Bío-Bío, en reemplazo de don Diego Missene Burgos (Q.E.P.D.).
