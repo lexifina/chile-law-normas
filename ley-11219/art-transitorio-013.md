@@ -1,1 +1,1 @@
-Artículo 13.o.- Extiéndese a la aplicación de la presente ley las disposiciones contenidas en el artículo 9.o transitorio de la ley N.o 10 583, de 3 de Octubre de 1952, para cuyo efecto el plazo consultado en el inciso primero de la citada disposición se ampliará en seis meses.
+Artículo 13°. Extiéndese a la aplicación de la presente ley las disposiciones contenidas en el artículo 9° transitorio de la ley 10.583, de 3 de octubre de 1952, para cuyo efecto el plazo consultado en el inciso 1° de la citada disposición se ampliará en seis meses.
