@@ -1,0 +1,1 @@
+Artículo 3º El presente decreto con fuerza de ley regirá a contar desde su publicación en el "Diario Oficial", con excepción de lo dispuesto en los incisos 2º y 3º del artículo 3º, que empezarán a regir desde el 1º de Enero de 1961.
