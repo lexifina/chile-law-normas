@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- "Por orden del Director".- Ricardo Ascorra OIaeta, Director Regional. Lo que transcribo a Ud. para su conocimiento y demás fines.- Mirella Pérez Rodríguez, Secretaria Regional.
