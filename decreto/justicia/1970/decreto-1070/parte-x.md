@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la "FUNDACION LEOPOLDO DONNEBAUM", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas veintiocho de Diciembre de mil novecientos setenta y ocho y nueve de Abril de mil novecientos sesenta y otorgadas ante el Notario de Santiago don Horacio Soissa B.
