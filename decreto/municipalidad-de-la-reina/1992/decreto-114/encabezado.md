@@ -1,0 +1,3 @@
+MODIFICA DECRETO ALCALDICIO No. 18, DE 1992
+Núm 114.- La Reina, 18 de Febrero de 1991.- Vistos: El Decreto Alcaldicio No. 18, de fecha 15 de Enero de 1992, que aprueba la Ordenanza sobre Derechos Municipales por Concesiones, Permisos y Servicios; el Memorándum No. 138, de fecha 17 de Febrero de 1992, del Director de Obras Municipales, con el Conforme del señor Alcalde subrogante, que solicita modificaciones a dicha ordenanza; el Decreto Alcaldicio No. 797, de fecha 28 de Diciembre de 1988, sobre subrogancias; y en uso de las atribuciones que me confieren los artículos 16 y 53, de la Ley No. 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
