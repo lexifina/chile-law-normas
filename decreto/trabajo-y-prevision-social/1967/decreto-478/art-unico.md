@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al artículo 6º del decreto supremo de Hacienda Nº 6.260, de 7 de Julio de 1950, reglamentario de la ley Nº 7.094, de 1941, sobre ferias, el siguiente inciso:
+Tratándose de animales vacunos, ovinos, porcinos y equinos destinados a matadero, éstos deberán ser rematados por las ferias por kilogramo de peso, quedándoles prohibido realizar dichas subastas en otra forma que la indicada.
