@@ -1,0 +1,5 @@
+1.- Déjese sin efecto el Decreto Supremo No.177 de 30 de Diciembre de 1987, sin tramitar.
+2.- Modifícase la concesión de Radiodifusión Sonora en Frecuencia Modulada, para la ciudad de Copiapó, otorgada a don Erif Balut Corona, mediante Decreto Supremo No.104, de 06 de Octubre de 1983, del Ministerio de Transportes y Telecomunicaciones y modificado por el Decreto Supremo No.34, de 02 de Abril de 1984, del mismo Ministerio, en el sentido de cambiar la frecuencia de la radioemisora de 91,7 MHz a 97,3 MHz.
+3.- La modificación de concesión se otorga sin perjuicio del derecho de terceros, legalmente adquirido y en conformidad con lo dispuesto en la Ley General de Telecomunicaciones y con sujeción a las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+4.- El plazo para realizar el cambio de frecuencia será de seis meses, contado desde la fecha de publicación del presente Decreto.
+5.- El concesionario, una vez realizadas las obras correspondientes al cambio de frecuencia, deberá solicitar, por carta certificada, a la Subsecretaría de Telecomunicaciones, que verifique la modificación realizada.
