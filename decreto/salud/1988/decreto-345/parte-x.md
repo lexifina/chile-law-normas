@@ -1,0 +1,1 @@
+1°.- Modifícase el decreto supremo No. 194, de 11 de Julio de 1988, del Ministerio de Salud, en el sentido que las Segundas Jornadas Latinoamericanas de Enfermería Pediátrica, organizadas por la Sociedad Chilena de Enfermería Pediátrica, se efectuarán entre los días 01 y 03 de diciembre de 1988, y no como se indicó en el No. 1 del citado decreto.
