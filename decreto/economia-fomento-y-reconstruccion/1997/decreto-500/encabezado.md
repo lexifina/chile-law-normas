@@ -1,0 +1,7 @@
+SUSPENDE TRANSITORIAMENTE RECEPCION DE SOLICITUDES Y OTORGAMIENTO DE AUTORIZACIONES DE PESCA PARA ESPECIE QUE INDICA
+Núm. 500.- Santiago, 5 de septiembre de 1997.- Visto: Lo informado por el Departamento de Pesquería de la Subsecretaría de Pesca en Memorándum Técnico (R.Pesq.) Nº 41, de 02 de septiembre de 1997; lo dispuesto en el Artículo 32 Nº 8 de la Constitución Política del Estado; el D.F.L. Nº 5, de 1983; la Ley Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº 10.336.
+Considerando:
+Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos.
+Que el informe técnico de la Subsecretaría de Pesca ha recomendado estudiar los antecedentes biológico-pesqueros para determinar la conveniencia de declarar el recurso Orange roughy (Hoplostethus atlanticus), como unidad de pesquería en régimen de desarrollo incipiente.
+Que el artículo 20 del D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, establece la facultad y el procedimiento para decretar la suspensión transitoria de recepción de solicitudes y el otorgamiento de autorizaciones de pesca.
+D e c r e t o:
