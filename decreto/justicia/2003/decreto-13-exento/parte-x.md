@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Chile Derechos Centro de Estudios y Desarrollo Social", y que podrá usar y actuar con el nombre "Chilederechos" y la sigla "Chidere", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de junio de 2002 y 13 de diciembre de 2002, otorgadas ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
