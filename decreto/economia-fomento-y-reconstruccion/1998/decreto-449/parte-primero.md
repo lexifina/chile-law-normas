@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto Taltal Limitada, Rol Unico Tributario 77.032.280-4, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Mejillones - La Negra - Paposo, en la Segunda Región de Antofagasta.
