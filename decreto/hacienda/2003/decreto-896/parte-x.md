@@ -1,0 +1,6 @@
+1. Agrégase el siguiente nuevo artículo 6º en el
+decreto supremo Nº 1.009, de 1978, del Ministerio de
+Hacienda, pasando los actuales números 6º y 7º, a ser 7º
+y 8º, respectivamente.
+"6.- Las autorizaciones a que se refiere el
+artículo 1º de este decreto, regirán y les serán aplicables al Fisco y a los servicios y demás instituciones que forman parte del Sector Público que, de acuerdo con el artículo 5º de la ley Nº 19.908, han sido autorizadas para celebrar contratos destinados a cubrir sus riesgos financieros, tales como, contratos de "swap", futuros o "forwards" de tipo de cambio o de tasa de interés, en relación con tales contratos sujetos al cuerpo legal precedentemente señalado y al decreto supremo Nº 880, de 2003, del Ministerio de Hacienda, en la medida que dichos contratos sean celebrados con contrapartes extranjeras o multilaterales o que tengan la sede principal de sus negocios fuera de Chile. Lo señalado en este artículo será también aplicable a los contratos o convenciones accesorias a los contratos de cobertura de riesgos ya indicados, contratos de garantía asociados a dichos contratos de cobertura y a todo acuerdo maestro o global destinado a reglamentar las relaciones entre partes contratantes de instrumentos de cobertura de riesgo.".
