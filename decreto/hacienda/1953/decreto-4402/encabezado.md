@@ -1,0 +1,2 @@
+FIJA TEXTO DEFINITIVO AL ARTICULO 197 DE LA LEY N.o 10,343, RELACIONADO CON LA PENSION DE RETIRO DE LOS PILOTOS DE LA LINEA AEREA NACIONAL
+Núm. 4,402.- Santiago, 19 de Mayo de 1953.- Visto el oficio N.o 2,962, de fecha 23 de Abril del presente año, en que la H. Cámara de Diputados expresa que, al comunicar al Poder Ejecutivo el proyecto que fuera promulgado como ley N.o 10,343, se incurrió en un error de transcripción al omitir en el artículo 197 del texto legal referido la conjunción "o" entre las palabras "esta institución" y "en la Fuerza Aérea de Chile", Decreto:
