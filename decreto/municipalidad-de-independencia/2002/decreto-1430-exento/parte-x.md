@@ -1,1 +1,0 @@
-Apruébase el Plan Seccional zona "F" del cuadrante Avenida Independencia, Olivos, Avenida La Paz y Santos Dumont, contenidas en el Plano Seccional Nº 2, a escala 1:500, elaborado por el Asesor Urbanista.
