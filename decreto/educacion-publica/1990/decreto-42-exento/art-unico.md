@@ -1,0 +1,1 @@
+Artículo único.- Amplíase el Decreto Exento No. 204 de, 1989, en el sentido de que el Instituto Profesional Escuela Nacional de Relaciones Públicas podrá funcionar a contar de 1990 con una nueva sede en la ciudad de Viña del Mar, calle Uno Norte No. 2129, sin perjuicio de la sede autorizada previamente.
