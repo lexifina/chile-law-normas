@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase la aplicación del decreto supremo exento de Educación N° 77 de 1982, que aprobó planes y programas de estudio de Educación General Básica y programas de estudio para Educación Media, modalidad Humanístico - Científica para Adultos.
