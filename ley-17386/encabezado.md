@@ -1,0 +1,3 @@
+ESTABLECE BENEFICIOS TRIBUTARIOS A LAS PERSONAS QUE POSEAN UNA EMPRESA INDUSTRIAL O TALLER ARTESANAL CON CAPITAL QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
