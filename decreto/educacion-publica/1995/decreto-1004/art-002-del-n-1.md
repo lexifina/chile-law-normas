@@ -1,0 +1,2 @@
+Artículo 2°: Las instituciones participantes deberán presentar, en cada concurso al que se convoque, un mínimo de dos y un máximo de 10 proyectos para los concursos de carácter general. El número de proyectos a presentar en la línea especial que se menciona en el artículo 10°, se determinará en las respectivas bases de los concursos.
+Los Proyectos podrán ser presentados individualmente por cada entidad o por un conjunto de ellas.

@@ -1,0 +1,1 @@
+Artículo 19°: La fecha límite de término de la ejecución de los proyectos será el 31 de diciembre de 1996 o el 31 de marzo de 1997, de acuerdo a la particularidad de cada proyecto, según lo establecido en el respectivo informe de selección.

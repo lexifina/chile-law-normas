@@ -1,0 +1,1 @@
+Artículo 13°: El Comité señalado en el artículo anterior, deberá efectuar la pre-selección de los proyectos. Para este efecto será asesorado por la División de Educación Superior, con la colaboración de otros especialistas del Ministerio de Educación o externos, mediante la elaboración de informes de evaluación de cada proyecto.
