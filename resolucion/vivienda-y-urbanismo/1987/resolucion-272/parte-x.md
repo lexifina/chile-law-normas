@@ -1,0 +1,2 @@
+Tratándose de programas especiales de construcción de viviendas sociales emplazadas en las Regiones XI y XII, el Subsidio Habitacional directo a que se refiere el artículo 9° del DS No. 235 (V. y U.), de 1985 será de un monto máximo equivalente a 120 Unidades de Fomento.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
