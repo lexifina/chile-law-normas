@@ -1,0 +1,1 @@
+Artículo 9°- Deróganse el D.F.L. N° 355, de 1960; los artículos 1°, 2°, 3°, 4°, 5°, 6°, 7°, 13°, 16°, 17°, 18°, 19°, 20° y 22° de la ley 17.169, y toda otra norma legal contraria a las disposiciones de este decreto ley.
