@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Rafael Correa Fuenzalida'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de junio y 27 de agosto de 1997 y 28 de enero de 1998, otorgadas ante los Notarios Públicos de Santiago, doña Laura Galecio Pesse y don Manuel C.P. Cammas Montes, la primera y la tercera, y la segunda, respectivamente.
