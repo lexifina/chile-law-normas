@@ -1,0 +1,1 @@
+Por tanto mando que se publique por lei insertándose en el Boletin.- Dado en el Palacio Directorial de Santiago, a 30 de diciembre de 1823.- Lastra.- Mariano de Egaña.- (Boletin libro I, año 1824, pájinas 207 i 208).
