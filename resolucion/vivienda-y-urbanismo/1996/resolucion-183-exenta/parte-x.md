@@ -1,0 +1,1 @@
+1.- Destínase el monto de 1660 UF. establecido en la Resolución Exenta N° 1.506 señalada en la letra b) de los vistos, asignado al Título I del D.S. 167 (V. y U.) de 1986, para el año 1996 en la XII Región, a la comuna de Puerto Natales.
