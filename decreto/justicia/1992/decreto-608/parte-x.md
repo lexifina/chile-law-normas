@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Mutual Abogado Eduardo Frei Montalva", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 18 de junio de 1991 y 02 de abril de 1992, otorgadas ante los Notarios Públicos de Santiago, don Kamel Saquel Zaror y don Raúl Iván Perry Pefaur, respectivamente.
