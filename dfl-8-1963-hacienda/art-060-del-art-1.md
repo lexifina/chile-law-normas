@@ -1,0 +1,1 @@
+Art. 60°.- Las exigencias de concurso público de límite de edad máxima, cuando procedan, no se aplicarán a las personas que entran al Servicio por permuta o reincorporación aprobadas por la Superintendencia de Aduanas.

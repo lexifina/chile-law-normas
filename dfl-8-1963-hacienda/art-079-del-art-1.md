@@ -1,0 +1,1 @@
+Art. 79°.- Los actos efectuados en cumplimiento del presente párrafo, no darán derecho a reclamar de los daños y perjuicios que originen, si se comprobaren las razones más o menos fundadas que, atendidas las circunstancias se tuvieron en vista al realizarlos.
