@@ -1,0 +1,5 @@
+1°.- Autorízase a Inspección Técnica Industrial Limitada, INTECIL Limitada. Rut 79.678.570-5 representada legalmente por dos de cualquiera de las siguientes personas: Oscar Guarda Elgart, RUT 2.107.112-9, Guillermo Cabrera Oyarce, RUT 1.729.260-9 y Sergio Salces Pelayo RUT 2.690.827-2, para que mediante los procedimientos general o especial de certificación y en las direcciones acreditadas ante esta Superintendencia certifique los siguientes productos para la utilización de combustibles líquidos:
+- Estanques para almacenamiento de combustibles líquidos. - Estanques para transporte de combustibles líquidos.
+2°.- Establécese como número de Inscripción de la Entidad de Certificación el Código 06.
+3°.- La autorización contenida en el punto 1° precedente, es válida para ejercer con la infraestructura humana y física evaluada por la Superintendencia y sujeta al estricto cumplimiento de las disposiciones legales y reglamentarias y normativas vigentes.
+4°.- La presente Resolución Exenta entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
