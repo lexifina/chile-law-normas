@@ -1,0 +1,1 @@
+ARTICULO 7.o- Autorízase al Presidente de la República para poner a disposición del Colegio de Abogados, por una sola vez, la suma de E° 200.000 con el fin de adquirir un inmueble, en la ciudad de Santiago, para el funcionamiento del Servicio de Asistencia Judicial.
