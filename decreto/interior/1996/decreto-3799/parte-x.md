@@ -1,0 +1,1 @@
+Facúltase a don Alfredo Rodrigo Gutiérrez Morales, para que perciba en su representación, el beneficio concedido a doña Lucy Flor Jara Parada, según Decreto Supremo de Interior N° 2.229 de 27 de mayo de 1996.
