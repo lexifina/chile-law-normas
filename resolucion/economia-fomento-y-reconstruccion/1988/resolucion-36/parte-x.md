@@ -1,5 +1,0 @@
-Por resolución No. 36, de 26 de Enero de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Aguas Claras S.A., domiciliada en Santiago, para ampliar las actividades pesqueras autorizadas por resolución No. 212, de 1987, de esta Subsecretaría, en orden a instalar y operar una piscicultura de agua dulce, de los recursos salmón plateado, salmón del Atlántico y trucha arco iris, en el sector Rollizo, Comuna de Cochamó, Provincia de Llanquihue, X Región, cuyas coordenadas geográficas son las siguientes de acuerdo con el plano que acompaña a su solicitud signado por el Servicio Nacional de Pesca con el No. Ordinal 813:
-Lat. 41° 26' 26,00" S.
-Long. 72° 19' 42,00" W.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
-La materia prima deberá provenir de centros de cultivo autorizados nacionales o se importará de acuerdo a la legislación vigente.
