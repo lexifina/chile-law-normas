@@ -1,0 +1,1 @@
+- Insértese este decreto en la Gaceta Ministerial para que se circule i cumpla su resolucion.- O'Higgins.- Echeverría.
