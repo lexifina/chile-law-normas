@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la Asociación de Socorros Mutuos "Propietarios de la Población O'Higgins de San Bernardo", con domicilio en esa ciudad;
+2.o Apruébanse los estatutos por los cuales se ha de regir dicha Asociación, en los términos de que da constancia la escritura pública adjunta, otorgada ante el notario de Santiago don Fernando Escobar Vivian, con fecha once de Septiembre de mil novecientos cincuenta y nueve, y modificada por escritura otorgada ante el mismo funcionario, con fecha catorce de Enero de mil novecientos sesenta, y
+3.o Se declara prohibido el expendio de bebidas alcohólicas en el recinto social.
