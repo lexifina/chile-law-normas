@@ -1,0 +1,5 @@
+ESTABLECE REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA COMISION CHILENA DEL COBRE
+Núm. 144.- Santiago, 13 de agosto de 2001.- Visto: Lo dispuesto en los artículos 47 y 49 de la ley Nº 18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado; en el párrafo 3º del título II de la ley Nº 18.834, sobre Estatuto Administrativo, sustituido por el artículo 1º de la ley Nº 19.165; en el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior; en la resolución Nº 3, de 1998, del Ministerio de Minería; en el D.L. Nº 1.349, Ley Orgánica de la Comisión Chilena del Cobre, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.F.L. Nº 1, de 1987, del Ministerio de Minería y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República.
+Considerando: Las particulares características que revisten las funciones que le corresponden a la Comisión Chilena del Cobre y, por consiguiente, a sus funcionarios.
+D e c r e t o:
+Apruébase el siguiente Reglamento Especial de Calificaciones, del Personal de la Comisión Chilena del Cobre.
