@@ -1,0 +1,2 @@
+Artículo único.- Deróganse los artículos 14° y 15° del decreto ley N° 1.509, de 1976, sin perjuicio de que sigan vigentes, produciendo todos los efectos previstos en esas normas, los decretos supremos que han dispuesto la continuidad de giro de determinadas unidades económicas y que han designado administrador de ellas.
+Las continuidades de giro ya decretadas podrán prorrogarse, por una sola vez, por un plazo que no exceda de 12 meses.
