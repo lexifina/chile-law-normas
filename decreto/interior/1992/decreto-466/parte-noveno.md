@@ -1,0 +1,1 @@
+Artículo noveno: El plazo para acogerse a los beneficios del presente Reglamento se iniciará el día hábil siguiente a la fecha de su publicación en el Diario Oficial y expirará el 31 de Diciembre de 1992.
