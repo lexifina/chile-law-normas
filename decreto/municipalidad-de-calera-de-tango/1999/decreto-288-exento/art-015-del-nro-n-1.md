@@ -1,0 +1,1 @@
+Artículo 15º.- La Municipalidad publicará en un diario de a lo menos circulación comunal, un aviso que dé cuenta a la comunidad de la realización de esta audiencia, señalando, día, hora y lugar en que se efectuará y el tema a tratar.

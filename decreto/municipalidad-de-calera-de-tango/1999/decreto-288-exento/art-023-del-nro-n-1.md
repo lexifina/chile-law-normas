@@ -1,0 +1,1 @@
+Artículo 23º.- Las presentaciones o reclamos deberán ser planteados por escrito para su ingreso. El solicitante debe estar debidamente identificado con sus datos personales. Si, por el contrario, la presentación o reclamo es formulado verbalmente, el interesado deberá hacerlo mediante un formulario que llenará explicando la materia reclamada.
