@@ -1,0 +1,3 @@
+1.- Autorízase a la Fundación Chilena por la Infancia Desvalida y su Futuro "Tierra de Esperanza", para realizar una colecta pública el día 8 de octubre de 2002, en las comunas de Concepción, Lota y Chiguayante, con el objeto de obtener recursos para la atención de los niños y niñas que se encuentran en riesgo social.
+2.- Las erogaciones deberán ser solicitadas y recibidas en alcancías numeradas por personas debidamente acreditadas.
+3.- La apertura de las alcancías se hará en una sola oportunidad en un acto presidido por la Srta. Gobernadora Provincial de Concepción, o por la persona que ella designe en su representación.
