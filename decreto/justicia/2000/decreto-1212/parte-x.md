@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Corporación de Desarrollo Social Mondragón'', que podrá usar también el nombre de ''O.N.G. Mondragón'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 8.116, con fecha 5 de agosto de 1999, ante el Notario Público de Santiago, don Félix Jara Cadot.
