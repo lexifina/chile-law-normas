@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a los Departamentos Municipales, Tesorería Municipal, Juzgado Policía Local, y publíquese en el Diario Oficial.-María Antonieta Saa Díaz, Alcaldesa de Conchalí.- Graciela Varas Arriaza, Secretaria Municipal.
