@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION EXENTA 3A/Nº 1.455, DE 29 DE MAYO DE 2002,QUE FIJO LA NUEVA ESTRUCTURA Y ORGANIZACION INTERNA DEL FONDO NACIONAL DE SALUD
+Núm. 1.814 exenta.- Santiago, 2 de julio de 2003.- Visto: Lo dispuesto en los artículos 25, 26, 27, 28, 29, 30, 31, 32, 33, 34 y 35 de la ley Nº 18.575; las facultades que me confieren los artículos 29, 30 letra a) y 31 del decreto ley Nº 2.763, de 1979; la resolución exenta 3A/Nº 1.455, de 2002, modificada por resolución exenta 1G/Nº 3.709, de 2002, ambas del Fondo Nacional de Salud; el nombramiento contenido en el decreto supremo Nº 156, de 2000, del Ministerio de Salud, y lo previsto en la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+La necesidad de diseñar y generar una serie de procedimientos complementarios de control y evaluación del presupuesto institucional con énfasis en una eficiente planificación financiera y en el control de la gestión de la ejecución presupuestaria que den cuenta de la responsabilidad de la administración, asegurando la correcta utilización de los recursos administrados.
+Que, para tal efecto, se aplicarán los criterios de integralidad e integración de la administración financiera del Fonasa en el Departamento de Finanzas, dicto la siguiente.
+R e s o l u c i ó n:
