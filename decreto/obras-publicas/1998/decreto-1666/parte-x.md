@@ -1,0 +1,3 @@
+1.- Denomínase, a contar de esta fecha, al actual "Puente Imperial" que cruza el río Imperial, a la salida poniente de la ciudad de Carahue, en la provincia de Cautín, IX Región de la Araucanía, viaducto situado en el Km. 55,7 de la ruta vial rol S-30 que une a Temuco-Nueva Imperial, Carahue y Puerto Saavedra de la siguiente manera:
+"Puente Presidente Eduardo Frei Montalva"
+2.- Todos los antecedentes existentes en decretos, resoluciones, contratos y demás documentos oficiales que digan relación con la individualización del citado puente se entenderán referidos a la nueva denominación señalada en el punto anterior.
