@@ -1,0 +1,3 @@
+NOMBRA A DON JAIME DEL CARMEN POZO CISTERNAS COMO RECTOR DE LA UNIVERSIDAD DE LA SERENA
+Núm. 505.- Santiago, 5 de octubre de 1998.- Visto: Lo dispuesto en el D.F.L. Nº 158, de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 603, de 1994; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; Carta de 25 de septiembre de 1998 del Presidente de la Junta Directiva de la Universidad de La Serena; Acta de Escrutinio Oficial de 4 de septiembre de 1998 de la Junta Electoral de dicha Universidad; decretos Nºs. 300/94 de 1994, 175/98 y 1.445/98, ambos de 1998, del Rector de la Universidad de La Serena,
+D e c r e t o:
