@@ -1,0 +1,4 @@
+ESTABLECE NORMAS DE FUNCIONAMIENTO DE LA COMISION NACIONAL ASESORA EN MATERIAS FITOSANITARIAS DEL SERVICIO AGRICOLA Y GANADERO, CREADA POR RESOLUCION Nº 4.108 EXENTA, DE 1998, DE LA DIRECCION NACIONAL
+(Resolución)
+Núm. 151 exenta.- Santiago, 18 de enero de 1999.- Vistos: El ordinario Nº 3.791 de 1998, del Jefe del Departamento de Protección Agrícola; la resolución exenta Nº4.108 de 21 de diciembre de 1998, de la Dirección Nacional; lo dispuesto en los artículos 1, 2, 3, 6 y letras c), f), h) y r) de la Ley Nº 18.755, modificada por la Ley Nº19.283; lo indicado en el decreto supremo Nº 470, de 9 de diciembre de 1996, del Ministerio de Agricultura; lo señalado en la resolución Nº 55, de 24 de enero de 1992, cuyo texto refundido, coordinado y sistematizado se fijó por resolución Nº 520, de 15 de noviembre de 1996, ambas de la Contraloría General de la República; las facultades que invisto como Director Nacional de la Institución.
+R e s u e l v o:
