@@ -1,0 +1,1 @@
+Apruébase la Reglamentación del cobro del Servicio de Aseo domiciliario de la Municipalidad de Yerbas Buenas, documento que fue leído, estudiado y aprobado por unanimidad en la Reunión Ordinaria del Concejo Municipal de fecha 12 de agosto de 1998, y que pasa a formar parte del presente decreto.
