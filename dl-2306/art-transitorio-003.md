@@ -1,1 +1,1 @@
-Artículo 3°- El Presidente de la República dispondrá la forma progresiva en que deba aplicarse el presente decreto ley a la mujer. Con todo, dentro del plazo de diez años deberá regir en su totalidad respecto de ella.
+Artículo 3°.- DEROGADO.-
