@@ -1,10 +1,6 @@
 1. Apruébase las siguientes fórmulas tarifarias para obtener los precios unitarios y cargos fijos aplicables al suministro de agua potable y al servicio de alcantarillado de aguas servidas entregados por la Empresa de Servicios Sanitarios de Coquimbo S.A.
-1.1. Cargo fijo mensual por agua potable ($/mes):
-CFAP
-CFAP = CF1 x AE x IN1
-1.2. Cargo fijo mensual por alcantarillado ($/mes):
-CFAL
-CFAL = CF2 x AE x IN2
+1.1 SUPRIMIDO
+1.2. SUPRIMIDO
 1.3. Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF3 x IN3
 1.4. Cargo variable por consumo de agua potable en
@@ -66,11 +62,9 @@ _______________________________________________________
 | 14 DE SEPTIEMBRE DE 1996, PAGINA 7 |
 |_____________________________________________________|
 2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
-2.1. Cargo fijo mensual por agua potable:
-Se cobrará CFAP pesos mensualmente por el servicio de agua potable, independientemente del consumo, incluso si no hubiere.
-2.2. Cargo fijo mensual por alcantarillado:
+2.1 SUPRIMIDO 2.2. Cargo fijo mensual por alcantarillado:
 Se cobrará CFAL pesos mensualmente por el servicio de alcantarillado de aguas servidas, independientemente del consumo, incluso si no hubiere.
-Residuos Industriales Líquidos (Riles): Por cada control directo del efluente evacuado por las actividades económicas que se definen a continuación, el cargo CFAL se incrementará en los siguientes valores:
+Residuos Industriales Líquidos (RILES): Por cada control directo del efluente evacuado por las actividades económicas que se definen a continuación, el cargo CFCL se incrementará en los siguientes valores:
 - Para actividades económicas tipo 1, 2 y 3: 72.844 pesos x IN2
 - Para actividades económicas tipo 4 120.120 pesos x IN2
 - Para actividades económicas tipo 4 que se deba analizar adicionalmente sulfuros (textiles) o hidrocarburos (petróleo) 125.885 pesos x IN2
@@ -78,7 +72,7 @@ El número máximo de controles anuales a cada actividad económica será determ
 La clasificación de las actividades económicas es la siguiente:
 Tipo 1: Del rubro alimenticio
 Tipo 2: Fertilizantes nitrogenados y fosforados
-Tipo 3:#Vidrio, Asbesto, Curtiembres, Plásticos y Sint#ticos, Vapor y Electricidad.
+Tipo 3:#Vidrio, Asbesto, Curtiembres, Plásticos y Sintéticos, Vapor y Electricidad.
 Tipo 4: Metalmecánico, Fabricación de sustancias químicas, Refinerías e industrias derivadas del petróleo, Papel, Acero y Textiles.
 2.3. Cargo fijo mensual por cliente:
 Se cobrará CFCL pesos mensualmente por cliente, independientemente del consumo, incluso si no hubiere.
@@ -118,7 +112,14 @@ _______________________________________________________
 2.7. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 53° del decreto supremo N° 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.8. La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua potable, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 54° del decreto supremo N° 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
 2.9. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 55° del decreto supremo N° 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
-2.10. Los grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo, pagarán un cargo fijo correspondiente a CFAP pesos, considerando un arranque de agua potable igual a 100 mm. de diámetro.
+2.10. Los grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo, cuya fórmula tarifaria, valores y polinomios de indexación, en adelante serán los siguientes:
+a) Cargo fijo correspondiente a grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo ($/mes): CFGPR
+CFGPR= CF4 x IN1
+b) Valor de la variable incorporada en la fórmula tarifaria anterior, asociada al cargo fijo de grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo:
+Grupo Tarifario Valor
+CF4 Grupo Tarifario Nº 1 29.040
+CF4 Grupo Tarifario Nº 2 35.640
+CF4 Grupo Tarifario Nº 3 35.220
 Los grifos contra incendio, ubicados en la vía pública, de cargo de las municipalidades pagarán 811 x IN12 pesos por grifo.
 El índice IN12 corresponde al definido en el punto 1 de este decreto.
 2.11. En caso que la facturación se realice en períodos distintos de un mes, los cargos fijos descritos en el punto 1 de este decreto se ponderarán de acuerdo al número de meses y/o fracción contenidos en el período de facturación. De la misma forma, se ponderará el límite de consumo establecido en este decreto para efectos de la aplicación de los cargos por sobreconsumo de agua potable.
@@ -156,7 +157,9 @@ En las zonas abastecidas por sistemas de producción que incorporen la fluorurac
 4.3. Cargo por servicio de disposición de aguas servidas.
 Se cobrará CALI1 pesos por metro cúbico descargado a las redes de la Empresa de Servicios Sanitarios de Coquimbo S.A. para su disposición en caso que no se realice el tratamiento de las aguas servidas.
 Se cobrará CALI2 pesos por metro cúbico descargado a las redes de la Empresa de Servicios Sanitarios de Coquimbo S.A. para su disposición en caso que se realice el tratamiento de las aguas servidas.
-5. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsable por capacidad serán los siguientes:
+5. Los montos máximos a cobrar por concepto de
+aportes de financiamiento reembolsable por capacidad
+serán los siguientes:
 5.1. Aporte de financiamiento reembolsable por
 capacidad de producción de agua potable ($/m3): AFRP
 AFRP = CCP x IN14
@@ -191,14 +194,13 @@ Grupo 2: 469,46
 Grupo 3: 710,65
 6.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Coquimbo S.A., en la forma que establece el decreto supremo N° 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
-7. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, exceptuándose los aportes de financiamiento reembolsables, se incrementarán en función de la tasa impuesto relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de impuesto que se indican a continuación (tasas intermedias se interpolarán linealmente):
-Tasa de Impuesto Factores
-relevante Grupo 1 Grupo 2 Grupo 3
-0 1,000 1,000 1,000
-5 1,023 1,022 1,020
-10 1,048 1,047 1,042
-15 1,077 1,075 1,066
-20 y más 1,109 1,106 1,094
+7. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, exceptuándose los aportes de financiamiento reembolsables, se incrementarán en función de la tasa impuesto relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de impuesto que se indican a continuación (tasas intermedias se interpolarán linealmente): Factor de Ajuste Unico por Impuesto para el cargo fijo por cliente (CF3) Tasa de Impuesto Factor de Impuesto
+Relevante Unico (Grupo 1-Grupo 2-Grupo 3)
+0 1,000
+5 1,023
+10 1,047
+15 1,076
+20 y más 1,107
 8. Los valores que resulten de la aplicación del presente decreto se modificarán de acuerdo a lo dispuesto en el artículo 11 del D.F.L. N° 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 5 de este decreto.
