@@ -1,0 +1,1 @@
+Núm. 591.- Santiago, 29 marzo de 1889.- Vista la anterior solicitud i los antecedentes que le acompañan, de los cuales consta que la sociedad denominada Compañía Rosario de Santa Rosa ha hecho efectiva la suma que el decreto aprobatorio de sus estatutos, de 22 de diciembre del año próximo pasado, lo fijó para que la sociedad pudiera dar comienzo a sus operaciones, decreto:
