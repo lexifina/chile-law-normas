@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden del Presidente de la República, Jaime Campos Quiroga, Ministro de Agricultura.- Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores (S).- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- José de Gregorio Rebeco, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Arturo Barrera Miranda, Subsecretario de Agricultura.
