@@ -1,0 +1,2 @@
+Artículo 2º.- Los Directorios de los Consejos Provinciales de Deportes, elegidos con anterioridad a la fecha de entrada en vigencia de este Reglamento continuarán en el ejercicio de sus funciones hasta Mayo de 1972.
+Los Directorios de los Consejos Provinciales de Deportes que se constituyan con posterioridad a la fecha de entrada en vigencia de este Reglamento, permanecerán en sus funciones hasta Mayo de 1972.
