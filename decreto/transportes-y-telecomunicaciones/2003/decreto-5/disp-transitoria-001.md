@@ -1,0 +1,1 @@
+Artículo primero transitorio. La Secretaría Ejecutiva convocará a una primera reunión a las instituciones señaladas en el numeral 2 del presente decreto en un plazo no superior a 30 días contados desde su publicación, con el fin de que éstas manifiesten su interés en formar parte del Consejo y designen a sus representantes en éste.
