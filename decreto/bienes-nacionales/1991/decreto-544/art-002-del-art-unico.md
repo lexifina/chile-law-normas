@@ -1,0 +1,1 @@
+Artículo 2°: La Comisión será presidida por el Ministro de Bienes Nacionales y estará compuesta por un Comité de Ministros, por un Comité Operativo y por una Secretaría Técnica y Administrativa. Esta última, estará radicada en el Ministerio de Bienes Nacionales.
