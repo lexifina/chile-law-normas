@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Psicoterapia Analítica de Grupo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de julio de 2000 y 12 de marzo de 2001, otorgadas en la Notaría Pública de Santiago, de don Raúl Undurraga Laso.
