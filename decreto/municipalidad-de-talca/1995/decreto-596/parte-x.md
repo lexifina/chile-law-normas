@@ -1,0 +1,1 @@
+Modifíquense los Artículos respectivos de las Ordenanzas señaladas en los Vistos, en el sentido que todas las multas, contempladas en dichas disposiciones que son superiores a UTM 5 se reducen a dicha cantidad.
