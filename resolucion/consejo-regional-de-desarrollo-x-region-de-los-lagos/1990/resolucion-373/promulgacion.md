@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese en el Diario Oficial, comuníquese a la Municipalidad de Palena y Archívese.- Rabindranath Quinteros Lara, Intendente Regional, Presidente, Corede Xa. Región.- Alberto Berndt Bahamondes, Secretario Ejecutivo, Corede Xa. Región.
