@@ -1,0 +1,1 @@
+Artículo transitorio.- De la participación de utilidades o gratificaciones a que se refiere el artículo 11, que corresponda a cada trabajador por el ejercicio financiero del año 1979, se descontará un cinco por ciento que se entregará al sindicato respectivo del centro de trabajo en que presta sus servicios.
