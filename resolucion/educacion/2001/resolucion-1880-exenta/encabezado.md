@@ -1,0 +1,9 @@
+APRUEBA PROGRAMA DE PERFECCIONAMIENTO
+Núm. 1.880 exenta.- Santiago, 14 de marzo de 2001.- Visto: Lo dispuesto en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Establecimiento Constitucional de Enseñanza Nº18.956, y la resolución 520, de la Contraloría General de la República,
+Considerando:
+Que, el Supremo Gobierno ha establecido como una de sus principales políticas educacionales, lograr una educación de la más alta calidad y que ésta se distribuya con equidad y creciente participación social;
+Que, el Ministerio de Educación (en adelante el Mineduc) ha estimado necesario y conveniente contar con un Programa que provea de nuevas estrategias y oportunidades de perfeccionamiento a los docentes del país, en función del conocimiento, análisis e intercambio de aquellas experiencias educativas exitosas y significativas desarrolladas por escuelas y liceos subvencionados, con el fin que este intercambio de experiencias sea una fuente de inspiración y transformación positiva de la organización escolar y de las prácticas pedagógicas;
+Que, el Mineduc, a través de su Departamento Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas (en adelante Cpeip), cuenta con un importante y reconocido prestigio, conocimiento y valiosa experiencia en materia de perfeccionamiento docente;
+Que, a la Ministra de Educación le corresponde, en general, la dirección superior de las acciones educacionales y de extensión cultural que conciernen al establecimiento educacional;
+Que, el Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas está encargado de diseñar políticas y planes destinados al mejoramiento cualitativo de la Educación Formal, sin perjuicio de las demás materias que se le encomienden por este ministerio,
+R e s u e l v o:
