@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Municipalidad de San Felipe, por una sola vez, la suma de diez mil pesos, para que atienda al sostenimiento de su policía de seguridad hasta el 1.° de Setiembre del corriente año.
