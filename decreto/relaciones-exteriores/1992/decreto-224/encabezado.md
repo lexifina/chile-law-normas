@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO CON LA COMISION ECONOMICA PARA AMERICA LATINA Y EL CARIBE PARA LA CELEBRACION DEL VIGESIMO CUARTO PERIODO DE SESIONES DE DICHO ORGANISMO INTERNACIONAL ENTRE LOS DIAS 8 AL 15 DE ABRIL DEL AÑO 1992
+Núm. 224.- Santiago, 21 de Febrero de 1992.- Vistos: Los artículos 32 N° 17, y 50 N° 1) de la Constitución Política de la República, y los Decretos con Fuerza de Ley N°s 168, de 1978, y 33, de 1979.
+Considerando:
+Que con fecha 16 de enero de 1992 el Gobierno de Chile suscribió con la Comisión Económica para América Latina y el Caribe (CEPAL) el Acuerdo para la Celebración del Vigesimo Cuarto Período de Sesiones de dicho Organismo Internacional entre los días 8 al 15 de abril del mismo año.
+Que este Acuerdo fue concertado en base a las normas de la Convención sobre Prerrogativas e Inmunidades de los Organismos Especializados, publicada en el Diario Oficial de 12 de noviembre de 1951 ; de la Convención sobre Prerrogativas e Inmunidades de las Naciones Unidas, publicada en el Diario Oficial de 14 de diciembre de 1948 , y del Convenio entre el Gobierno de Chile y la Comisión Económica para América Latina de las Naciones Unidas para Regular las Condiciones de Funcionamiento en Chile de la Sede de esta Organización, publicado en el Diario Oficial de 29 de octubre de 1954 .
+Decreto:
