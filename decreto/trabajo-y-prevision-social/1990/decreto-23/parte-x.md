@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 1990, la renuncia voluntaria que don Alexander James Gaggero Brillouet, RUT No. 5.897.592-3, formula a su cargo de Director del Instituto de Normalización Previsional.
