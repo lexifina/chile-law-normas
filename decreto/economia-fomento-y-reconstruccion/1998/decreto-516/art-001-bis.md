@@ -1,0 +1,1 @@
+Artículo 1º bis.- Deberán capacitarse a los precalificadores al menos una vez durante el período calificatorio señalado en el artículo 9 y con 15 días de anticipación a la constitución de la Junta Calificadora.
