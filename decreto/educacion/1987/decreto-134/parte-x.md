@@ -1,0 +1,1 @@
+Por Decreto No. 134, de 1987, se aprobó una modificación al convenio de traspaso del Liceo A No. 9 de Talca, aprobado por Decreto No. 1.911, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
