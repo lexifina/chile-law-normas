@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Pentecostal Fundamentalista", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de septiembre de 1987 y 16 de junio de 1988, otorgadas ante los Notarios Públicos de Santiago, don Víctor Bianchi Pacheco, suplente de don Andrés Rubio Flores, y doña Antonieta Mendoza Escalas, respectivamente.
