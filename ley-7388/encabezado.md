@@ -1,3 +1,0 @@
-FIJA REMUNERACION ESPECIAL A GARZONES Y CAMAREROS ENCARGADOS DE ATENDER DIRECTAMENTE AL PUBLICO EN HOTELES, RESTORANES, ETC.
-Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
-Proyecto de ley:
