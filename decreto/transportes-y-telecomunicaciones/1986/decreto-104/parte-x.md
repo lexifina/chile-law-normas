@@ -1,0 +1,1 @@
+Derógase el artículo 6° del Decreto Supremo No. 773, de 1972, del Ministerio del Interior, que aprobó el Reglamento para el Servicio de Franqueo Convenido, publicado en el Diario Oficial de 15 de Junio de 1972.
