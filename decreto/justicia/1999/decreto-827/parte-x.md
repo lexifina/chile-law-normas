@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Mujeres de Palabra'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de abril y 14 de septiembre de 1999, otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín.
