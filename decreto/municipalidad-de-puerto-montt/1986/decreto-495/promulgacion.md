@@ -1,0 +1,1 @@
+- Anótese, publíquese en extracto, notifíquese, comuníquese, inscríbase y archíbase.- Federico Oelckers Sepúlveda, Alcalde.- José Segura Díaz, Secretario Municipal.
