@@ -1,0 +1,3 @@
+DESIGNA SUPERINTENDENTE DE INSTITUCIONES DE SALUD PREVISIONAL A D. CESAR OYARZO MANSILLA
+Santiago, 21 de Abril de 1993.- Hoy se decretó lo que sigue:
+Núm. 854.- Visto: El Decreto con Fuerza de Ley N° 35 de 1990 del Ministerio de Salud; el decreto Supremo N° 790, de 1993 del citado Ministerio, mediante el cual se acepta la renuncia voluntaria al señor Superintendente D. Héctor Sánchez Rodríguez; lo dispuesto en los artículos 4° inciso segundo y 7° letra b) y 14 de la Ley N° 18.834; 8° de la Ley N° 18.933, y teniendo presente las facultades que me confiere el artículo 32, N° 12 de la Constitución Política de la República de Chile Decreto
