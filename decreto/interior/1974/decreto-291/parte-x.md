@@ -71,7 +71,8 @@ Los timbres se clasificarán en:
 1.- Rectangulares.- Para membretes, registros y otros afines.
 2.- Ovalados.- Con dimensión de 5 (cinco) centímetros en su eje mayor. Se usarán únicamente en aquellos documentos que lleven la firma de los señores Ministros. "Por O. del Sr. Ministro", o la de los Jefes de Servicios y autoridad de esta categoría.
 3.- Circulares.- Su diámetro será de 4 (cuatro) centímetros. Este timbre se pondrá junto a la firma de las autoridades que no estén consideradas en el punto anterior. También se utilizará en los sobres de correspondencia.
-4.- Circular, de 3 cms. de diámetro.- Será usado por los Organismos internos menores, como ser: Oficina de Partes, Jefes de Comisiones, Departamentos y otros similares.
+4.- Circular, de 3 cms. de diámetro.- Será usado por los Organismos internos menores, como ser:
+Oficina de Partes, Jefes de Comisiones, Departamentos y otros similares.
 En general, los timbres irán al lado izquierdo del pie de firma.
 Las normas sobre timbres se aplicarán gradualmente y a medida en que sea necesario cambiar los actualmente en uso, con el fin de evitar gastos innecesarios.
 4º- Apruébanse como modelos explicativos de los documentos y timbres de la Administración Pública, los siguientes:
@@ -147,3 +148,4 @@ _____________
 4.- Modelo de timbre circular de 3 cms.
 .
 5º- Este decreto se aplicará desde su publicación en el Diario oficial.
+6°. Salvo excepciones establecidas por ley, los documentos clasificados como se indica en el N° 1 precedente, ingresarán al Archivo Nacional como se previene en el artículo 14 del D.F.L. N° 5.200, de 1929, del Ministerio de Educación, y los "Reservados" o "Secretos" conservarán su naturaleza, excluyéndose de su conocimiento público durante el plazo de 10 y 20 años, respectivamente, contados desde su emisión.
