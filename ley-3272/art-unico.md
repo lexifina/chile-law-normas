@@ -1,0 +1,2 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta la suma de cincuenta i un mil seiscientos treinta pesos ($ 51,630) en el pago de los trabajos ejecutados por el ex-contratista don Luis Felipe Lazo, en el Cuartel del Rejimiento Lanceros de Viña del Mar.
+El gasto correspondiente se deducirá de la mayor entrada que se obtenga del impuesto sobre derechos de esportacion del salitre, en el año 1917.
