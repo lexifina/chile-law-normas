@@ -1,0 +1,1 @@
+Fíjese las 00:00 del día 24 de abril de 1998 la fecha de puesta en marcha de los servicios de transporte público urbano remunerado de pasajeros en vías de la ciudad de Santiago en virtud de contrataciones directas aprobadas en el contexto de los procesos de licitación señalados en los vistos del presente acto administrativo.
