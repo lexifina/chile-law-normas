@@ -1,0 +1,2 @@
+1) Pónese término, a contar del 16 de enero de 1989, a la designación del Capitán de Navío señor Rodolfo Camacho Olivares como Miembro de la Primera Comisión Legislativa, hecha mediante resolución exenta N° 6, de 26 de febrero de 1988, a fin de que cumpla la destinación dispuesta por la Dirección General del Personal de la Armada.
+2) Nómbrase, a contar del 20 de febrero de 1989, Miembro de la Primera Comisión Legislativa al Capitán de Navío don Adolfo Paúl Latorre.
