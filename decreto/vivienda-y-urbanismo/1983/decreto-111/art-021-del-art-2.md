@@ -1,0 +1,1 @@
+ARTICULO 21º.- Las calles que constituyen la trama vial de la ciudad de Lota, a excepción de aquellas que conforman su estructura vial y que se indican en el artículo 22º siguiente, conservarán su actual ancho entre líneas oficiales.

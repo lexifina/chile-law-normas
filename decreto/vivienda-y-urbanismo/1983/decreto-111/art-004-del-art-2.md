@@ -1,0 +1,1 @@
+ARTICULO 4º.- Corresponderá a la Dirección de Obras Municipales de Lota la responsabilidad de la aplicación de las normas de esta Ordenanza, y a la Secretaría Ministerial de Vivienda y Urbanismo de la Región de Bío-Bío, la supervigilancia de su cumplimiento y la interpretación técnica de las mismas.
