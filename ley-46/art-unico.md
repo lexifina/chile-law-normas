@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta hasta el 31 de Diciembre del presente año, la cantidad de cuatro mil quinientos pesos ($ 4,500) en remunerar los servicios de tres comisionados especiales que visiten los liceos de la República.
