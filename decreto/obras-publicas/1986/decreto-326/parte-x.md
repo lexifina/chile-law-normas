@@ -1,0 +1,1 @@
+Las normas sobre delegación de firma establecidas en el Decreto M.O.P. N° 37, de 19 de Enero de 1984, se aplicarán también a las materias indicadas en ese Decreto que se relacionan con el servicio Nacional de Obras Sanitarias, sin perjuicio de las facultades establecidas en el D.L. N° 2.050, de 1977.
