@@ -1,0 +1,1 @@
+Artículo 6.- Desaféctase de su calidad de zona de restricción ZR-3 el terreno comprendido en el polígano cerrado R-S-T-R, asimilando sus Usos de Suelos Permitidos y Prohibidos y Normas Específicas a la zona inmediatamente adyacente individualizada como H-2, definida en la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.

@@ -1,0 +1,1 @@
+Artículo 2.- Desaféctase de su calidad de Declaratoria de Uso Público los terrenos que se señalan comprendidos en el polígono cerrado E-F-G-H-E; asimilando sus Usos de Suelos Permitidos y Prohibidos y Normas Específicas a la zona inmediatamente adyacente individualizada como H-1, definida en la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.
