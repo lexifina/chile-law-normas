@@ -1,0 +1,4 @@
+Artículo único: Compleméntase el decreto supremo Nº 1.534, de 1967, del Ministerio del Interior, en los siguientes términos:
+1.- Introdúcese como nuevo artículo 9º el siguiente, quedando el actual como 10º:
+"Artículo 9º: El izamiento del pabellón extranjero en las embajadas y sedes de los Consulados, se ajustará a lo establecido por las Convenciones de Viena, sobre Relaciones Diplomáticas y Consulares respectivamente.
+Sin embargo, las personas naturales o jurídicas extranjeras domiciliadas en el país, de naciones con las que Chile mantiene relaciones diplomáticas o consulares, podrán izar el pabellón de su país en las oportunidades establecidas en el artículo 2º del presente decreto, o cuando celebren su aniversario patrio, en cuyo caso deberá igualmente izarse la bandera chilena, dándose en todo cumplimiento a las formalidades dispuestas en el artículo 4º".
