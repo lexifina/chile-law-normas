@@ -1,0 +1,1 @@
+Acéptase, a contar desde esta fecha, la renuncia voluntaria presentada por el señor Luis Hernán Urra Molina, como Secretario Regional Ministerial de Minería en la Novena Región, La Araucanía, cargo para el que fue designado por decreto Nº 14 de 16 de Febrero de 1984, del Ministerio de Minería.
