@@ -1,0 +1,1 @@
+Artículo 17 La presente Modificación al Plan Regulador Comunal - Zona Centro de Melipilla, modifica algunos perfiles viales existentes con sus anchos entre líneas oficiales y además determina para todas las calles expresamente los perfiles, estableciéndose anchos de calzadas y de aceras, en el artículo 19 y artículo 20 de la presente Ordenanza.
