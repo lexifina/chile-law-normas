@@ -9,14 +9,13 @@ b) Consejo Económico y Social Comunal
 Capitulo III
 c) Audiencias públicas
 Capitulo IV
-c) La Oficina de Partes, Reclamos e Informaciones
+d) La Oficina de Partes, Reclamos e Informaciones
 A) De las formalidades
 B) Del tratamiento del reclamo
 C) De los plazos
-D) De las respuestas
+e) De las respuestas
 TITULO V
 Capitulo V
-e) De las respuestas
 e) Participación y las organizaciones comunitarias
 Capitulo VI
 f) De las encuestas y sondeos de opinión
