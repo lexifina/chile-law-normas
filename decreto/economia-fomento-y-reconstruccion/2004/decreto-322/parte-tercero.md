@@ -1,0 +1,1 @@
+Artículo tercero.- La operación del Gasoducto y, por lo tanto, de los Sistemas de Control y de Comunicación que se implementen para mantener en condiciones normales la seguridad del tubo, será de responsabilidad de la empresa "Gasoducto GasAndes S.A.".
