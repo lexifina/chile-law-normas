@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Asociación de Canalistas del Canal El Arrayán, domiciliada en la ciudad de Santiago, provincia de Santiago, Región Metropolitana, en la forma que da cuenta la escritura pública otorgada ante la Notario Público de Santiago, doña Edith Cabello Arroyo, suplente del Titular don Iván Torrealba Acevedo, de fecha 2 de julio de 2002.
