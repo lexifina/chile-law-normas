@@ -1,0 +1,6 @@
+REEMPLAZA INTEGRANTES DE COMISION LIQUIDADORA DE LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES VILLA SANTA TERESITA LIMITADA
+Núm. 207 exenta.- Santiago, 29 de Septiembre de 1989.- Visto: Lo dispuesto en los artículos 53 y 132, del decreto supremo No. 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción; en la ley No. 16.436; en los decretos supremos N°s. 505, de 1966, y No. 232, ambos de este Ministerio, en la resolución No. 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía, Fomento y Reconstrucción; en la resolución No. 600, de la Contraloría General de la República.
+Considerando:
+Que el Departamento de Cooperativas mediante la dictación de la Resolución Ministerial No. 1-39, de 10 de febrero de 1984, publicada en el Diario Oficial de fecha 26 de Febrero del mismo año, tomó a su cargo la liquidación de la Cooperativa de Vivienda y Servicios Habitacionales Santa Teresita Limitada, designándose una Comisión Liquidadora encargada de practicar la liquidación del activo y pasivo de la entidad.
+Que por impedimentos personales los integrantes de la actual comisión liquidadora no pueden continuar en su cargo, lo que hace necesario proceder a su reemplazo,
+Resuelvo:
