@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Radio Club de Chuquicamata", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 118, del Repertorio, con fecha 25 de abril de 1986, ante el Notario Público de El Loa (Chuquicamata), don Rubén González Gallardo.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
