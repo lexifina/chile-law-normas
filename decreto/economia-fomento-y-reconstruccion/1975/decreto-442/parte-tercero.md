@@ -1,0 +1,1 @@
+Artículo tercero: El ejercicio de las atribuciones que se otorgan a los Secretarios Ministeriales de Economía, Fomento y Reconstrucción, se hará efectivo en la medida que estas Secretarías Ministeriales sean implementadas con los recursos materiales y humanos suficientes, lo que será determinado, por resolución ministerial.
