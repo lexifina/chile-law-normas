@@ -1,0 +1,1 @@
+Anótese, registrese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Gustavo C. Montero Saavedra, Ministro de Vivienda y Urbanismo.- Jaime Arancibia Carrasco, Subsecretario de Vivienda y Urbanismo Subrogante. Lo que transcribo para su conocimiento.- Luis Salas Romo, Subsecretario de Vivienda y Urbanismo.
