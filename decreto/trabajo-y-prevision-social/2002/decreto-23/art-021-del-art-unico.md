@@ -1,0 +1,2 @@
+Artículo 21º.- El derecho a solicitar los beneficios que concede el Servicio caducará luego de transcurridos seis meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que invoque para solicitarlos.
+En el caso de los funcionarios que se acogen a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal para los beneficios causados en el período comprendido entre esta fecha y la de cese de sus funciones.
