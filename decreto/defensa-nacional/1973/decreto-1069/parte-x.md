@@ -1,0 +1,1 @@
+Reemplázase en el artículo 14 del decreto número 198, de 10 de Mayo de 1972, de la Subsecretaría de Guerra, del Ministerio de Defensa Nacional, la expresión "a partir del año 1973" por la siguiente "a partir del año 1975".
