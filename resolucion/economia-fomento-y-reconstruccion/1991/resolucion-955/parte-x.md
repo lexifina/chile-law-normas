@@ -1,6 +1,0 @@
-Por resolución No. 955, de 19 de Agosto de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don ABEL ANTONIO GUICHACOY PAREDES, R.U.T. No. 10.087.349-4, domiciliado en Sector rural de Quiquel, Comuna de Dalcahue, Chiloé, dirección postal en Correo de Dalcahue, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Punta Chocomó, Sector Quetalco, Comuna Dalcahue, Provincia de Chiloé, X Región, en un área de 12.794 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2469 y la Carta del Instituto Hidrográfico de la Armada No. 709:
-Vértice A Latitud 42° 21' 08,03" S Longitud 73° 34' 11,95" W
-Vértice B Latitud 42° 21' 05,48" S Longitud 73° 34' 06,91" W
-Vértice C Latitud 42° 21' 06,58" S Longitud 73° 34' 04,24" W
-Vértice D Latitud 42° 21' 10,69" S Longitud 73° 34' 09,50" W
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
