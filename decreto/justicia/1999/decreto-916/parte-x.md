@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Estudio y Materialización de Proyectos Sociales, Comparte'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio de 1998 y 19 de julio de 1999, otorgadas ante los Notarios de Concepción, don José Gerardo Bambach Echazarreta y don Mario Patricio Aburto Contardo, respectivamente.
