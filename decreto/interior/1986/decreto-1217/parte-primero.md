@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos: 4°, 45°, 46° y 50° del Estatuto del Centro de Madres "Los Almos", Unidad Vecinal No. A-S, Comuna de Puente Alto, aprobados por Decreto Supremo de Interior No. 437 año 1972, y publicados en el Diario Oficial No. 28.239 de 1979., Expediente 5639/71, Región Metropolitana.
