@@ -1,0 +1,2 @@
+Artículo único: Declárase, interpretando el verdadero sentido y alcance de la disposición final contenida en diversos decretos supremos exentos que aprueban planes y programas de estudios para establecimientos de educación técnico - profesional, que la expresión "que ingresen al establecimiento", significa que ella alcanza hasta los alumnos que ingresan al 1er. año medio.
+El establecimiento de que se trate puede estar aplicando, en 1° y 2° año medio planes y programas de estudio de enseñanza media técnico profesional o humanístico - científica.
