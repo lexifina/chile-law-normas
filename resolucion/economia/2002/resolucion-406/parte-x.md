@@ -1,0 +1,1 @@
+Por resolución Nº 406, de 18 de febrero de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97106054, presentada por MIGUEL FRANCISCO JARAMILLO SANZ, para un centro de cultivo ubicado en Quellón Viejo, X Región.
