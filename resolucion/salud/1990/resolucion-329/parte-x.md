@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud, al Dr. Arturo Pinto Zavaleta RUN. 5.803.990-K, en el cargo de Secretario Regional Ministerial de Salud de la IX Región, grado 4° EUS., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de Titular, a contar del 28 de Junio de 1990.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de la presente resolución.
+3.- Con la presente designación el Dr. Pinto Zavaleta, conserva el cargo de Médico de Medicina Interna 33 y 28 horas, que sirve en calidad de Titular en el Servicio de Salud de La Araucanía.
+4.- Impútese el gasto que irrogue el presente nombramiento a los Item respectivos del Sub Título 21, gastos en personal del Presupuesto del Ministerio de Salud.
