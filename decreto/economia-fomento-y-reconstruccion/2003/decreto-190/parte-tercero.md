@@ -1,0 +1,3 @@
+Artículo tercero.- La zona de concesión definitiva para la distribución de gas natural en las comunas de Graneros, Rancagua, Doñihue, Machalí, Olivar, Requínoa y Rengo, en la Sexta Región, queda definida e inscrita en el polígono formado por la unión secuencial por línea continua negra, de los puntos A, B, C, D, E, F, G, de coordenadas UTM, que se indican a continuación, y se muestra en las cartas IGM 5-04-06-005-00 Doñihue, IGM 5-04-06-0006-00 Rancagua e IGM 5-04-06-0015-00 Rengo.
+Los puntos del polígono de la zona de concesión se encuentran definidos en datos geodésicos referidos a coordenadas UTM del Elipsoide Internacional de 1924 (Líneas de la carta numeradas en negro).
+NOTA: VER D.O. DEL 01.12.2003
