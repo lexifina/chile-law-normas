@@ -1,0 +1,1 @@
+Artículo 23º.- El funcionario encargado de atender la presentación o reclamo está obligado a responderla oportuna y adecuadamente, para ello podrá realizar las gestiones que estime convenientes para una pronta y expedita respuesta o solución, tales como, coordinarse o consultar a otros funcionarios de la misma u otras unidades, citar al peticionario, realizar reuniones, etcétera.

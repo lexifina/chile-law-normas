@@ -1,0 +1,1 @@
+Artículo 13º.- Igual cosa se hará en forma previa a la decisión de cambiarle el sentido del tránsito a las calles o pasajes de sectores residenciales que formen parte de la vialidad menor dentro del área urbana.

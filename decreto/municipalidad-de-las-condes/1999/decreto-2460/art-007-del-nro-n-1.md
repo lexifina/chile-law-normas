@@ -1,0 +1,1 @@
+Artículo 7º.- El o los expositores tendrán un plazo de 10 minutos, prorrogables por el Concejo para hacer la exposición, pudiendo acompañar minuta por escrito. De la exposición deberá dejarse constancia en el acta.

@@ -1,0 +1,1 @@
+Artículo 22º.- En casos calificados el plazo de 15 días podrá prorrogarse hasta 30 días. El funcionario comisionado para atender y responder la presentación deberá comunicar al interesado la prórroga del plazo antes de su vencimiento. Esta comunicación deberá hacerse vía fax o por carta certificada.
