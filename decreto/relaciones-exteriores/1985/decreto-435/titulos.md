@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase el decreto N° 272, de 1956, del Ministerio de Relaciones Exteriores, modificado por los decretos N°s. 303, de 1967 y 464, de 1968, de la misma Secretaría de Estado, aprobatorios del Reglamento de concesión de la "Orden de Bernardo O'Higgins", por el siguiente:
