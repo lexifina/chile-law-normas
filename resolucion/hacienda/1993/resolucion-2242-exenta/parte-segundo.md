@@ -1,0 +1,1 @@
+Segundo.- La presente resolución no deroga las autorizaciones, vigentes, concedidas a los Directores Regionales mencionados en el punto Primero para delegar funciones en el Jefe del Departamento de Resoluciones Regional o en otros funcionarios.
