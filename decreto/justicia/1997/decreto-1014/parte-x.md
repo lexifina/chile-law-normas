@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Monseñor Ramón Munita Eyzaguirre", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 19 de marzo y 25 de septiembre de 1997, ante el Notario Público de San Bernardo, don Lionel Rojas Meneses.
