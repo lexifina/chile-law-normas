@@ -1,0 +1,1 @@
+Artículo único.- Decláranse de abono, para los efectos de su jubilacion, al jefe de la Maestranza de Concepcion, don Santiago Downie, los veintiseis años que ha servido como empleado a contrata de los Ferrocarriles del Estado.
