@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex- Cadetes de la Escuela Militar Cien Aguilas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 23 de Julio de 1980 y 15 de Abril de 1981, otorgadas ante los notarios públicos de Las Condes, don Gonzalo Hurtado Morales y de Santiago, don Enríque Morgan Torres, respectivamente.
+3. La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
