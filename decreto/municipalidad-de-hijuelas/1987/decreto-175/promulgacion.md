@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la Quinta Región, publíquese en el Diario Oficial, transcríbase a los diferentes Departamentos Municipales y Archívese.- Carlos López Tapia, Alcalde.- Héctor Castillo Muñoz, Secretario Municipal.
