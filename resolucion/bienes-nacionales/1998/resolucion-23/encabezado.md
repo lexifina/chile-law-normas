@@ -1,0 +1,7 @@
+DELEGA EN SECRETARIOS REGIONALES MINISTERIALES ATRIBUCION DE CELEBRAR CONVENIOS QUE INDICA
+Núm. 23.- Santiago, 13 de mayo de 1998.- Vistos estos antecedentes; lo manifestado por la Secretaría Regional Ministerial de Bienes Nacionales de la VII Región del Maule, mediante Oficio Nº 1.743, de fecha 15 de abril; y lo ordenado por el señor Subsecretario de Bienes Nacionales, mediante Of. Int. Nº 34, de fecha 7 de mayo, ambos de 1998;
+Considerando:
+Que, para hacer más expedito el funcionamiento del Ministerio de Bienes Nacionales, es conveniente establecer expresamente la facultad de celebrar convenios con el Gobierno Regional, para la ejecución de proyectos financiados con recursos del Fondo Nacional de Desarrollo Regional (F.N.D.R.);
+Que, es necesario unificar criterios en materias de delegaciones y evitar posibles conflictos de competencias derivados de la amplitud y vaguedad de las atribuciones que se encuentran actualmente delegadas;
+Teniendo presente: lo dispuesto en la ley 18.575, Ley Orgánica Constitucional de Bases Generales de la Administración del Estado; el D.L. Nº 3.274, de 1980, Ley Orgánica; el D.S. Nº 386, de 1981 y sus modificaciones, ambos del Ministerio de Bienes Nacionales; el D.S. Nº 53, de 1978, del Ministerio de Tierras y Colonización, letra k) del numerando 2); y la ley Nº 19.175, Ley Orgánica Constitucional sobre Gobierno y Administración Regional,
+R e s u e l v o:
