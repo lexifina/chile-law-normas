@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Mutualista de Jubilados y Montepiadas de Correos y Telégrafos", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 42, con fecha 26 de diciembre de 1985, ante el Notario Público de Antofagasta, don Gregorio E. Zepeda Perry y la escritura pública otorgada el 28 de mayo de 1987, ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
