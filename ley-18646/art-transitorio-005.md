@@ -1,0 +1,1 @@
+Artículo 5°.- Los Bonos de Reconocimiento emitidos y que no se hayan hecho exigibles a la fecha de publicación de esta ley, deberán recalcularse atendiendo las modificaciones introducidas por esta ley al decreto ley N° 3.500 de 1980, en las letras a), c), d) y e) del número 37 y número 39 de su artículo 1°.
