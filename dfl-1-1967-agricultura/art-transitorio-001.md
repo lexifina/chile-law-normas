@@ -1,0 +1,1 @@
+Artículo 1°- El Servicio Agrícola y Ganadero estará facultado para sacar copia del Catastro de Viñas que lleva el Servicio de Impuestos Internos, el que deberá proporcionar las facilidades necesarias para tal objeto.
