@@ -1,0 +1,1 @@
+Establécese una sobretasa arancelaria de 5% sobre el valor aduanero en la importación de Fósforos, que se clasifican en la Posición arancelaria 36.06.00.00, por el plazo de un año a contar de la publicación en el Diario Oficial del presente Decreto.
