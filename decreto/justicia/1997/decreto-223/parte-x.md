@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Parque por la Paz Villa Grimaldi", que podrá usar también el nombre de "Parque por la Paz", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio y las escrituras públicas de fecha 30 de septiembre de 1996 y 18 de marzo de 1997, ambas otorgadas ante el Notario Público de Santiago, doña Patricia Param Sarras, suplente de doña Nancy de la Fuente Hernández.
