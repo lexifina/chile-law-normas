@@ -1,0 +1,1 @@
+1.- Déjese sin efecto a partir del 07 de Junio de 1986, por renuncia voluntaria de su titular la concesión de radiodifusión sonora en Onda Media, otorgada para la ciudad de La Serena a la ex - Universidad Técnica del Estado, por Decreto Supremo N° 1.202 de fecha 27 de Junio de 1963 del Ministerio del Interior.
