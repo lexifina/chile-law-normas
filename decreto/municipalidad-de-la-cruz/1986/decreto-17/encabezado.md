@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES
+Núm. 17.- La Cruz, 27 de Enero de 1986.- Vistos: Las necesidades del Servicio que requieren adecuar el cobro de algunos Derechos Municipales. Como asimismo las necesidades de la Comunidad que requieren un ajuste de las tarifas consignadas en la Ordenanza vigente. El Decreto Alcaldicio N° 10 del 28 de Enero de 1985, que, dicta la Ordenanza Local de Derechos Municipales por concesiones, permisos o servicios. El Decreto Ley N° 3.063 de 1979 sobre Rentas Municipales. La Resolución N° 1.050 de 1980 de Contraloría General de la República. El Decreto Ley N° 1.289 de 1976, Orgánica de Municipalidades y Administración Comunal.
+Decreto
