@@ -1,0 +1,2 @@
+ARTICULO 31°.- Los postulantes a Agentes Oficiales, que Polla designe, celebrarán con ella contratos en los que se expresarán sus derechos y deberes, los que se aprobarán mediante la correspondiente resolución.
+La inobservancia de las obligaciones que impone el contrato será sancionada por Polla Chilena de Beneficencia con amonestación, suspensión de actividades por uno o más concursos o con la declaración de caducidad del contrato, según sea la naturaleza y entidad de la infracción cometida.

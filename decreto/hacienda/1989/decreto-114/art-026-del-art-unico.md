@@ -1,0 +1,3 @@
+ARTICULO 26°.- La reclamación se consignará en los formularios que para tales efectos proporcionará Polla Chilena de Beneficencia. Contendrá una relación suscinta de sus fundamentos y la individualización completa del apostador reclamante. Se acreditará esta calidad con el recibo correspondiente.
+Las reclamaciones deben ser entregadas en la Oficina de Partes de Polla Chilena o en los lugares que ésta determine y venir acompañadas de un vale vista, dinero efectivo o cheque del Agente que recibió el reclamo, a favor de Polla Chilena de Beneficiaría, por un monto equivalente a diez veces el valor de la apuesta realizada.
+Si la reclamación fuere acogida la garantía será devuelta al reclamante y si fuere desechada su valor incrementará el monto asignado a premios especiales.

@@ -1,0 +1,6 @@
+ARTICULO 30°.- Dentro de tres días de producido alguno de los hechos que dan origen a alguna de las sanciones contempladas en el Reglamento, la Dirección General de Deportes y Recreación notificará al representante autorizado del organismo deportivo presuntivamente responsable, a fin de que formule, dentro de los cinco días siguientes los descargos que procedan.
+Con estos antecedentes, o en rebeldía del afectado, la Dirección General de Deportes y Recreación, dentro del plazo de quince días contados desde la fecha en que fueren presentados los descargos o desde el vencimiento del plazo para presentarlos, aplicará al organismo afectado una sanción proporcional a la infracción o lo absolverá.
+El organismo sancionado podrá reclamar de la medida impuesta dentro de cinco días, contados desde la fecha de su notificación, ante el Ministerio de Defensa Nacional (Subsecretaría de Guerra).
+El Ministerio de Defensa resolverá en última instancia, con los antecedentes que estime necesario reunir, dentro de quince días, contados desde la presentación del reclamo. Sus fallos serán inapelables y se cumplirán de inmediato.
+Si vencido el plazo precedente el Ministerio no se pronuncia, la reclamación del organismo afectado se entenderá acogida y se procederá al archivo de los antecedentes.
+Los plazos de días a que se refiere este artículo, son de días hábiles.

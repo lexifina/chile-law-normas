@@ -1,0 +1,1 @@
+ARTICULO 17°.- Se aplicará la sanción de suspensión de los aportes al o a los clubes deportivos que, sin causa justificada, suspendieren o postergaren sus encuentros o no dieren cumplimiento a las obligaciones que específicamente les impone la ley o el presente Reglamento.

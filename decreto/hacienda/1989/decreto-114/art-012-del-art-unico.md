@@ -1,0 +1,3 @@
+ARTICULO 12°.- Se emitirá un Listado de las apuestas excluidas el que las identificará, a lo menos, mediante la indicación del número del Concurso, número de la Agencia y número de la apuesta.
+La información a que alude el inciso anterior así como también la cuantificación de la cantidad de apuestas válidas admitidas al Concurso y el monto asignado a premios de acuerdo a lo establecido en el artículo 5° del D.L. 1.298, de 1975, se consignará en un Acta Notarial.
+Polla Chilena de Beneficencia dará a conocer al público, en la forma que ella determine, la cantidad e individualización de las apuestas excluidas.
