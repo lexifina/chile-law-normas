@@ -1,0 +1,1 @@
+Artículo único: Compleméntase el decreto supremo de Educación N° 780 de 1992, que declaró Zonas Típicas los sectores que indica del seccional Avda. República - Avda. España, de la ciudad de Santiago, en el sentido que el polígono A.B.C.D. se prolonga hasta la calle Sazié.
