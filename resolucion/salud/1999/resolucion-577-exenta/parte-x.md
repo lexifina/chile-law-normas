@@ -1,0 +1,11 @@
+Autorízase el enriquecimiento de los productos alimenticios ''Cereal para el desayuno Barbie'', ''Cereales línea Digest - Fibra de Cereal y Cereal con Fibra Avena'' y ''Cereales Comesolito en sus sabores de chocolate, miel, mora-crema y denominación figumétrico y happy face'', enriquecidos con vitaminas y minerales, en la forma y dosis que a continuación se indica para cada porción de consumo habitual de 30 gramos de los productos:
+- Hierro, hierro reducido 2,1 mg
+- Vitamina A, acetato 120 mcg RE
+- Vitamina C, ácido ascórbico 15 mg
+- Vitamina B1, monohidrato de tiamina 0,35 mg
+- Vitamina B2, riboflavina 0,4 mg
+- Niacina, nicotinamida 4,5 mg
+- Vitamina B6, clorhidrato de piridoxina 0,5 mg
+- Vitamina B12, cianocobalamina 0,25 mcg
+- Folato, ácido fólico 50 mcg
+- Zinc, sulfato de zinc 2,2 mg
