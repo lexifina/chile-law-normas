@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 980, de 30 de septiembre de 1996, en el sentido de dejar establecido que don Patricio Ricardo Jamarne Banduc, Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
