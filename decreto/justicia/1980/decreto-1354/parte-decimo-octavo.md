@@ -1,0 +1,1 @@
+Artículo Décimo Octavo: Las Asambleas Generales serán presididas por el Presidente de la Corporación y actuará como Secretario el que lo sea del Directorio o la persona que haga sus veces. Si faltara el Presidente, presidirá la Asamblea el Vicepresidente y en caso de faltar ambos, el Secretario u otra persona que la propia Asamblea designe para ese efecto.

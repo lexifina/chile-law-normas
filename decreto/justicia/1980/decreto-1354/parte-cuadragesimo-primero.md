@@ -1,0 +1,1 @@
+Artículo Cuadragésimo Primero: La Corporación podrá modificar sus estatutos sólo por acuerdo de una Asamblea General Extraordinaria, adoptado por los dos tercios de los socios activos presentes. La Asamblea deberá celebrarse con asistencia de un notario que certificará el hecho de haberse cumplido con todas las formalidades que establecen estos estatutos para su reforma.

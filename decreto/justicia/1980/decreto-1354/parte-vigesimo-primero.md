@@ -1,0 +1,1 @@
+Artículo Vigésimo Primero: En caso de fallecimiento, ausencia, renuncia, destitución o imposibilidad de un Director para el desempeño de su cargo, el Directorio le nombrará un reemplazante que durará en sus funciones sólo el tiempo que faltare para completar su periodo al Director reemplazado, debiendo ser éste un socio activo de la corporación.

@@ -1,0 +1,2 @@
+Artículo Primero: Constituyese una Corporación de Derecho Privado regida por los presentes Estatutos, y en silencio de ellos por el título 33 del Libro I del Código Civil y por el Reglamento de Concesión de Personalidad Jurídica del Ministerio de Justicia, que se denominará "Club de Aeromodelos................".
+El domicilio de la corporación será la Comuna de................de la Provincia de................, sin perjuicio que pueda desarrollar sus actividades en otros puntos del país; su duración será indefinida, y el número de sus socios ilimitado.
