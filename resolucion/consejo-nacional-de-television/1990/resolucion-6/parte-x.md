@@ -1,0 +1,3 @@
+1.- Déjase sin efecto la resolución Nº26 del 20 de Diciembre de 1989 de este Consejo por la cual se autorizó a Televisión Nacional de Chile para transferir la concesión del Canal 4 de televisión de Santiago, por no haberse materializado la mencionada transferencia.
+2.- Autorízase a Televisión Nacional de Chile para transferir a la sociedad Jaime Castro y Compañía, RUT Nº79.971.940-1, la concesión para operar y explotar el Canal 4 de televisión de libre recepción en la ciudad de Santiago.
+3.- La sociedad adquirente, dentro del plazo de tres meses contados desde la total tramitación de la presente resolución deberá presentar el proyecto definitivo correspondiente a la estación adjudicada, y el plazo de inicio de servicio no podrá exceder del día 31 de Marzo de 1991.
