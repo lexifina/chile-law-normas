@@ -1,0 +1,10 @@
+INSTRUCCIONES SOBRE APLICACION DE LAS RESOLUCIONES NUMEROS 2.107 y 2.252, DE 1983, SOBRE TIMBRAJE DE FACTURAS, BOLETAS Y OTROS DOCUMENTOS
+Núm. 8.- Santiago, 7 de Febrero de 1984.
+En los Diarios Oficiales de 5 y 30 de Diciembre de 1983, se han publicado las resoluciones números 2.107 y 2.252, de 1 y 28 de Diciembre del mismo año, respectivamente, en las cuales esta Dirección Nacional ha establecido algunas exigencias sobre las siguientes materias:
+a) Emisión por contribuyentes que desarrollan sus actividades con una o más sucursales u otros establecimientos análogos en el país, de facturas, y boletas de ventas y servicios, conforme al artículo 52º; notas de débito y notas de crédito, según artículo 57º; guías de despacho, de conformidad con las normas del artículo 55º, del decreto ley Nº 825, de 1974, sobre Impuesto a las Ventas y Servicios;
+liquidaciones, a las cuales se refiere el artículo 73º del decreto supremo Nº 55, sobre Reglamento, que den cuenta de operaciones por cuenta de terceros; liquidaciones-facturas, permitida por la Circular Nº 126, de 23 de Septiembre de 1977; facturas de compra ordenadas por resolución Ex. Nº 1.496, publicada en el Diario Oficial de 14 de Enero de 1977; facturas de compra y boletas de servicios de terceros, conforme a la resolución Nº 551, de 1975, publicada el 30 de Mayo de 1975; boleta-
+liquidación, que deben emitir las empresas periodísticas e impresoras, de conformidad con las exigencias de la resolución Nº 1.423, de 1976, publicada el 23 de Diciembre de 1976, letras de cambio, pagarés y demás documentos que deben timbrarse y autorizarse en virtud de lo establecido en el decreto ley Nº 3.475, de 1980, sobre Impuesto de Timbres y Estampillas;
+b) Centralización de la contabilidad en la casa matriz de las operaciones que se efectúen en sucursales, locales, negocios, bodegas o establecimientos del contribuyente, además de operaciones propias de dicha casa matriz, y
+c) Emisión de vales por medio de máquinas
+registradoras que reemplacen a las boletas de ventas y servicios.
+Al respecto, se imparten las siguientes instrucciones:
