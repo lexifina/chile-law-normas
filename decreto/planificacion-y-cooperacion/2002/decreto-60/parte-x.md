@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 16 de enero de 2002, la renuncia voluntaria presentada por don Carlos Capurro Dupré (RUT Nº 8.895.888-8), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región del Bío-Bío (Concepción).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
