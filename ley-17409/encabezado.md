@@ -1,0 +1,2 @@
+AUTORIZA A LA MUNICIPALIDAD DE EL QUISCO PARA CONTRATAR PRESTAMOS
+Por cuanto el H. Congreso Nacional ha dado su
