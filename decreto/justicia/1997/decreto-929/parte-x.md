@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Amigos del Hospital San Juan de Dios de Combarbalá", que podrá usar también el nombre de "O.N.G. Amigos del Hospital de Combarbalá", con domicilio en la provincia de Limarí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 155, con fecha 27 de junio de 1997, ante el Notario Público de La Serena, don Jaime Morandé Miranda.
