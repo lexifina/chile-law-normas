@@ -1,0 +1,1 @@
+Apruébanse las Bases Técnicas y Administrativas y sus Anexos, que forman parte integrante de esta resolución, para la ejecución del estudio "Análisis de la Fórmula de Reajustabilidad de Tarifas de los Servicios Licitados de Buses de Santiago".
