@@ -1,0 +1,2 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Mutual de Empleados Copec", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 1736, de fecha 25 de abril de 1961, con domicilio en la provincia de Santiago, Región Metropolitana, de Santiago.
+2.- Remítase copia al Sr. Intendente de la Región Metropolitana del presente decreto en conformidad con lo dispuesto en el artículo 28º del decreto supremo de Justicia Nº 110, de 1979.
