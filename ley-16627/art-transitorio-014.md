@@ -1,0 +1,1 @@
+Artículo transitorio.- El financiamiento de la Escuela Universitaria a que se refiere el número 4 del artículo 4° de la presente ley, podrá hacerse con cargo a la contribución territorial que corresponda pagar en el primer semestre del año 1967, cualquiera que sea la fecha en que esta ley entre en vigencia.
