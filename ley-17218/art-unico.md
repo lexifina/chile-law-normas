@@ -1,0 +1,1 @@
+Artículo único.- Concédese amnistía, para todos los efectos legales, a don Leonidas de la Cruz Lara Durán por el delito de deserción simple en tiempo de paz a que fue condenado por sentencia dictada por el Tribunal Naval de Talcahuano, en la causa ROL Nº 1.683, de fecha 27 de Agosto de 1948, la que le impuso la pena de cuarenta días de arresto militar.
