@@ -1,0 +1,1 @@
+Autorízase a don José Daniel Balmaceda Téllez para transferir a la Sociedad "Spectrovisión S.A." La concesión para operar y explotar el servicio limitado de Televisión que le fuera concedido por la Resolución Nº37 de 3 de Octubre de 1990.
