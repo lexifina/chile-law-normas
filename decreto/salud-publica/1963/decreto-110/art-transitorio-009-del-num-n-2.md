@@ -1,0 +1,1 @@
+Artículo 9° Los Médicos Generales de Zona que estén haciendo uso de una Beca Secundaria recibirán a título de asignación de estímulo una suma igual a la que se devengue actualmente en la localidad donde cumplieron su Art. 10 generalato de zona, siempre que ella no exceda de 120%.

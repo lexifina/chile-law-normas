@@ -1,1 +1,4 @@
-Artículo 56.°- Para poder calificar de una manera objetiva la disciplina y la puntualidad, el profesional anotará diariamente bajo su firma en el Libro de Asistencia del Servicio, las horas de llegada y salida. Las Instituciones podrán adoptar en reemplazo, otro sistema de control. Para calificar este factor serán considerados asimismo, el cumplimiento de los Reglamentos del Servicio y de las órdenes de buen servicio.
+Artículo 56° En el factor cooperación e inciativa se DS 207, considerará:
+a) el interés y eficacia demostrada por el profesional funcionario en el desempeño de su cargo;
+b) su aptitud organizadora en beneficio de los objetivos de la institución, y
+c) la mejor utilización de su jornada de trabajo.

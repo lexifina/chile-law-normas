@@ -1,3 +1,1 @@
-Artículo 74.°- La Comisión de Apelaciones deberá conocer y resolver la totalidad de los recursos interpuestos antes del 30 de Marzo, pudiendo oir al apelante si lo estima conveniente. En dicho plazo se incluirá la notificación del fallo al recurrente.
-Las resoluciones de la Comisión de Apelaciones serán inapelables, y se adoptarán por simple mayoría de votos.
-Todos los acuerdos de la Comisión de Apelaciones deberán insertarse en un Libro de Actas.
+Artículo 74° El empleado calificado por resolución ejecutoriada en Lista N° 4, o por dos años consecutivos en Lista N° 3, deberá retirarse del Servicio dentro de los 30 días siguientes al término de la calificación, y si así no lo hiciere, se le declarará vacante el empleo a contar desde el día siguiente a esa fecha.

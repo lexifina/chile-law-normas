@@ -1,1 +1,8 @@
-Artículo 52.°- Las instituciones deberán comunicar a los Colegios Profesionales las normas sobre rendimiento exigido a los profesionales. Los Colegios podrán representar a las instituciones las normas que, a su juicio, no sean compatibles con la eficacia de las labores profesionales.
+Artículo 52° Los factores indicados en el artículo precedente, tendrán asignados notas de uno a siete, con el siguiente significado:
+1.- Malo
+2.- Deficiente
+3.- Regular
+4.- Satisfactorio
+5.- Bueno
+6.- Muy Bueno
+7.- Distinguido

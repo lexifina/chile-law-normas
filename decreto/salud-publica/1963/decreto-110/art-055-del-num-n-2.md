@@ -1,1 +1,1 @@
-Artículo 55.°- Para apreciar la cooperación funcionaria se considerará la aptitud organizadora del profesional, así como el interés por la buena marcha del Servicio y la lealtad a los principios de la Institución en que sirve.
+Artículo 55° En el factor eficiencia se tomará en consideración la cantidad y calidad del trabajo ejecutado, así como la habilidad y oportunidad demostrada por el profesional funcionario en el desempeño de sus tareas específicas.

@@ -1,0 +1,1 @@
+Artículo 91° El monto mensual de la beca será una cantidad equivalente a la establecida en el inciso 1° del artículo 7° de la ley, según corresponda más la asignación de estímulo por impedimento del ejercicio liberal de la profesión, contemplada en la letra D) del artículo 27° del decreto supremo 110 de 1963, de este Ministerio de Salud.
