@@ -1,0 +1,1 @@
+ARTICULO 15. Los terminales de transporte rodoviario urbanos o interurbanos, y los depósitos de buses y/o camiones, deberán emplazarse con acceso a vías de 20 m de ancho mínimo y cumplir, además, con lo establecido para cada caso por la Dirección de Obras Municipales.
