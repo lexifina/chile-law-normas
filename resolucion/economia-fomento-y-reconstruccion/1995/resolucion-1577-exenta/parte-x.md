@@ -1,0 +1,3 @@
+1°.- Reemplázase el Resuelvo 1° de la Resolución Exenta N° 1204, de fecha 06.08.93, por el siguiente:
+"1°.- Apruébase el Plan y Programa de Estudios de la carrera "Instalaciones Eléctricas y de Comunicaciones", impartida por el Liceo Industrial de Electrotecnia Ramón Barros Luco, La Cisterna, Santiago, para los efectos de obtener la licencia de Instalador Eléctrico y de Electricista de Recintos de Espectáculos Públicos, Clase C, sin rendir el examen de competencia ante esta Superintendencia."
+2°.- La presente Resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesdo.
