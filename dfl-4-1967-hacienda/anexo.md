@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA CHILE Departamento Jurídico Cursa con alcance el decreto con fuerza de ley N° 4, de 1967, del Ministerio de Hacienda.
+N° 50109.- Santiago, 4 de Agosto de 1967.
+Esta Contraloría General ha dado curso al decreto con fuerza de ley de la suma, que aprueba las normas que regirán el almacenamiento particular para exportaciones, ya que él ha sido dictado conforme con las facultades otorgadas al Presidente de la República por el artículo 28 de la ley N° 16.528, pero cumple con manifestar a US. que la letra g) del artículo 7° alude a "meterias", en vez de hacerlo a "materias"; que el inciso 3° del artículo 10° se refiere a "último caso", "efecten como tales materias primas" y "en los precesos respectivos", debiendo decir "ultimo caso", "afecten como tales materias primas" y "en los procesos respectivos"; y que el artículo 13 emplea la forma verbal "aplicarán", en vez de "aplicará", que es la que corresponde de acuerdo con el sentido de la disposición.
+Dios guarde a US.- Héctor Humeres M., Contralor subrogante.
+Al señor Ministro de Hacienda Presente.
