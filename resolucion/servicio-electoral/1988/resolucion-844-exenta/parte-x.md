@@ -1,0 +1,1 @@
+Créase a partir del 13 de Junio de 1988, una Junta Inscriptora transitoria, hasta el día 31 de Diciembre de 1988, denominada Puyuhuapi-La Junta con sede en la localidad de La Junta y con idéntico territorio jurisdiccional a la Junta Inscriptora de Puyuhuapi.
