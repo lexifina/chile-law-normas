@@ -1,0 +1,1 @@
+Autorízase al Presidente de la República para elevar de seis mil a nueve mil hombres el número de fuerzas del Ejército permanente, debiendo estenderse esta autorizacion, para los efectos de la vijencia, incorporada a la lei de 26 de Noviembre de 1894, número 214.
