@@ -1,0 +1,3 @@
+Artículo primero.- Apruébanse las Modificaciones introducidas en los Artículos 1º y 4º de los Estatutos de las Organizaciones funcionales que indica:
+- Club Deportivo "República de Venezuela", Unidad Vecinal No. 10, Comuna de Lo Prado (ex Unidad Vecinal No. 10-a, Comuna de Quinta Normal), aprobado por Decreto Supremo 1964 de 1981 Diario Oficial No. 31.180 de 1982, Exp. No. 3533, Región Metropolitana.
+- Centro de Madres "Amancay", Unidad Vecinal No. 3 (ex "La Aurora", Unidad Vecinal No. 2), Comuna de Ñuñoa, aprobado por Decreto Supremo No. 1.101 de 1982, Diario Oficial No. 31381, de 1982, Expediente No. 3949, Región Metropolitana.
