@@ -1,0 +1,1 @@
+Derógase la resolución Nº 32 (V. y U.), de 1998, publicada en el Diario Oficial del 9 de febrero de 1998, que declaró Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción al Laboratorio Contcal Ltda., con domicilio en Ureta Cox Nº 947, comuna de San Miguel de la Región Metropolitana.
