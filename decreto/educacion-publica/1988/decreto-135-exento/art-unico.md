@@ -1,0 +1,1 @@
+Artículo único: Amplíase el decreto exento de Educación No. 292 de 1981 ampliado por decreto exento de Educación No. 194 de 1984, en el sentido de que el Instituto Profesional Libertador de Los Andes, funcionará a contar del año académico 1988, en la sede Valparaíso ubicada en calle Monte Alegre No. 398 de la citada ciudad, V Región.
