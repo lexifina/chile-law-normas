@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Ecológica Municipal del Lago Llanquihue", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 10 de Octubre de 1991 y 11 de Marzo de 1992, otorgadas ante el Notario Público de Puerto Varas, don Orlando Vásquez Schwencke.
