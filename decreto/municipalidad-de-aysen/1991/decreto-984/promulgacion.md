@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese a Intendencia Regional, Gobernación Provincial, Departamentos Municipales y Juzgado de Policía Local de Aysén.- René O. Guerrero Aguirre, Alcalde.- Rubén Rivera Silva, Secretario Municipal (S).
