@@ -1,0 +1,7 @@
+CONCEDE PENSION, POR GRACIA, A PERSONAS QUE INDICA
+Santiago, 6 de enero de 1999.- Hoy se decretó lo que sigue:
+Núm. 24.- Visto: Lo dispuesto en el Art. 32, Nº 13, de la Constitución Política de la República de Chile, en la ley Nº 18.056, el Informe favorable emitido en reunión de fecha 26 de noviembre de 1998, de la Comisión Especial, creada por decreto supremo Nº 1.928, de 1981, de Interior, y
+Considerando:
+Que las siguientes personas: María Elizabeth Alvarez Reyes, Francisco Burgos Contreras, Oscar Rodrigo Concha Vera, María Pascuala Durand Ovalle, Florencia Inés Cataldo Luksic, Víctor Celedonio Medina Saavedra, Bernabé Alfonso Navarro Ortiz, Silvia de las Mercedes Sanhueza Sanhueza, Hernán Andrés Zúñiga Sánchez, se encuentran en la situación prevista en el art. 2º, letra c), de la ley Nº 18.056.
+Que las siguientes personas: Octavio Enrique Bustos Abarca, Maximiliano Xavier Cataldo Luksic, Valentina Belén Cataldo Luksic, Felipe Bastián Cataldo Luksic, Benjamín Andrés Cataldo Luksic, Manuel Eduardo Candia González, Julio Alexander Candia González, Neil Brayan Candia González, Erika María Loreto Candia González, Luis Patricio Contreras González, Merilinda del Carmen Hernández Orellana, Mercedes del Carmen Molina Sepúlveda, Manuel Domingo Tamblay Pérez, se encuentran en la situación prevista por el art. 6º, de la ley Nº 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere,
+D e c r e t o:
