@@ -1,0 +1,1 @@
+Artículo 6.- El Usuario por Departamento será designado al interior de cada departamento, en cada Dirección. Tendrá un acceso directo y actualizado a la Geodatabase Corporativa, de acuerdo al perfil asignado (editor, visualizador o analista de la información), y a la capacitación permanente que reciba de parte de los profesionales del laboratorio SIG del SITMA.
