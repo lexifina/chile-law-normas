@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- Andrés Passicot Callier, Ministro de Economía, Fomento y Reconstrucción.- Horacio Aránguiz Donoso, Ministro de Educación Pública.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Administrativo.
