@@ -1,0 +1,1 @@
+Artículo primero.- Acéptase a contar del 31 de diciembre de 2004 la renuncia del señor Patricio Gaete Yantén, RUT Nº 6.415.872-4, como miembro integrante del Consejo Directivo, en representación del Comandante en Jefe de la Fuerza Aérea de Chile, nombramiento que fue designado por decreto supremo Nº 70 de fecha 18 de julio de 2003.

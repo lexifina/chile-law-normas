@@ -1,0 +1,1 @@
+Artículo segundo.- Nómbrase a contar del 01 de enero de 2005, por el período que resta, al consejero que reemplaza al señor General de Aviación, don Javier Anabalón Quiroz, RUT Nº 6.232.329-9, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Fuerza Aérea.
