@@ -1,0 +1,1 @@
+Artículo Segundo.- Los precios fijados en el artículo precendente regirán a contar del 1º del mes siguiente a la publicación en el Diario Oficial de este decreto; serán de cargo de los usuarios y se cobrarán en dinero como valor adicional, separadamente del impuesto que grave el documento.
