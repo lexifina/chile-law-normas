@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Tratado para la Proscripción de la Armas Nucleares en la América Latina (Tratado de Tlatelolco), suscrito por Chile el 14 de Febrero de 1967 en Ciudad de México, Estados Unidos Mexicanos, y sus Protocolos Anexos.
