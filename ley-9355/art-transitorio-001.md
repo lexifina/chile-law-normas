@@ -1,0 +1,1 @@
+Artículo transitorio.- Se declaran válidas desde la fecha de los respectivos contratos las ventas efectuadas por la Caja dentro de los términos del artículo 1°, con anterioridad a la promulgación de la presente ley".
