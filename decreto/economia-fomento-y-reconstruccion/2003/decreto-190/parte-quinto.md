@@ -1,0 +1,1 @@
+Artículo quinto.- Las inversiones comprometidas por Metrogas S.A. para desarrollar el proyecto total de distribución de gas en el área señalada y que se materializará en un período de 20 años, ascienden a un total de US$7.215.159.-, que incluye las Estaciones Reguladoras de Presión, las redes primarias y terciarias, las conexiones industriales y domésticas.

@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Metrogas S.A., RUT Nº 96.722.460-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red, en las comunas de Graneros, Rancagua, Doñihue, Machalí, Olivar, Requínoa y Rengo, en la Sexta Región, en la zona definida en el artículo tercero de este decreto.
