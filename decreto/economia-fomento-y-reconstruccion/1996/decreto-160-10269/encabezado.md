@@ -1,0 +1,6 @@
+ESTABLECE VEDA BIOLOGICA DE LOS RECURSOS ANCHOVETA Y SARDINA ESPAÑOLA EN EL AREA Y PERIODO QUE INDICA Núm. 160.- Santiago, 29 de julio de 1996.- Visto: Lo informado por el Departamento de Pesquerías de esta Subsecretaría de Pesca; lo comunicado al Consejo Zonal de Pesca de la I y II Regiones; y al Consejo Zonal de la III y IV Regiones; lo establecido en el artículo 32 N° 8 de la Constitución Política de la República; lo dispuesto en el D.S. N° 654, de 1994, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; lo dispuesto en el D.F.L. N° 5, de 1983; lo dispuesto en la Ley N° 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que corresponde al Estado velar por la conservación de los recursos hidrobiológicos.
+Que atendida la evolución del proceso reproductivo de las especies Anchoveta y Sardina española, se hace necesario establecer una veda biológica con el objetivo de reducir la mortalidad por pesca sobre ambas especies, durante el período de máxima intensidad del desove.
+Que esta medida de conservación se ha comunicado al Consejo Zonal de Pesca de la I y II Regiones y al Consejo Zonal de Pesca de la III y IV Regiones.
+D e c r e t o:
