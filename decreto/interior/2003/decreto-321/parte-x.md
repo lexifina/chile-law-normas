@@ -1,0 +1,4 @@
+1. Acéptase la renuncia voluntaria, a contar del 19 de marzo de 2003, presentada por don Mario Patricio González Astorga (5.840.117-K) al cargo de Director Administrativo grado 2º EUR. en la Planta de la Presidencia de la República.
+2. La persona antes citada no se encuentra sometida a sumario administrativo.
+3. Nómbrase, a contar del 19 de marzo de 2003, como Director Administrativo grado 2º EUR. en la Planta de la Presidencia de la República, al Administrador Público don Roberto Bernardo Espinoza Olivares (7.195.110-3-5), actual Subdirector Administrativo, quien, por razones impostergables de buen servicio, deber asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+4. Los antecedentes personales del señor Espinoza Olivares se encuentran registrados en la Contraloría General de la República.
