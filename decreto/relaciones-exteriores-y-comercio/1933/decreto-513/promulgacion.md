@@ -1,0 +1,1 @@
+En fe de lo cual los Plenipotenciarios arriba nombrados han firmado y sellado el presente modus-vivendi, en doble ejemplar a los doce días del mes de Noviembre del año mil novecientos treinta y dos.- (Fdo.) Jorge Silva Yoacham (L. S.).- (Fdo.).- Carlos Saavedra Lamas (L. S.)
