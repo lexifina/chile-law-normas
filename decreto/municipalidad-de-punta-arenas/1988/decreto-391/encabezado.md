@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL DE DERECHOS POR CONCESIONES DE
+PERMISOS O SERVICIOS MUNICIPALES
+Núm. 391 (Sección B).- Punta Arenas, 10.05.88.- Vistos: El Decreto Alcaldicio Sección B No. 1177 del 30 de diciembre de 1986, que establece Ordenanza Local de Derechos por Concesiones de Permisos o Servicios Municipales, Oficio Ordinario No. 54 de fecha 14 de abril de 1988 del Señor Administrador del Cementerio Municipal de Punta Arenas Oficio Ordinario No. 27 de fecha 29 de abril de 1988 de la Señora Directora del Departamento Jurídico y la Providencia No. 1682 de fecha 05 de mayo de 1988 sobre Modificación de la Ordenanza Local de Derechos Municipales; lo dispuesto en la Ley No. 18.096 de 1982 sobre Traspaso de los Cementerios a las Municipalidades; las atribuciones que confiere la Ley No. 18.695 de 1988 sobre Ley Orgánica de Municipalidades y el Decreto Supremo No. 1.401 de fecha 29 de octubre de 1982 del Ministerio del Interior,
+Decreto:
