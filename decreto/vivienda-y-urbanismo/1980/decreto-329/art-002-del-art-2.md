@@ -1,0 +1,2 @@
+ARTICULO 2º.- En todo lo no previsto expresamente en la presente Ordenanza regirán las disposiciones de la Ley General de Urbanismo y Construcciones, la Ordenanza General de Construcciones y Urbanización y demás disposiciones atinentes a la materia.
+Asimismo, serán aplicables las disposiciones contenidas en el Plan Intercomunal de Valparaíso D.S. Nº 30, (M.O.P.), de 1965, de conformidad con lo dispuesto en el D.F.L. Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones.
