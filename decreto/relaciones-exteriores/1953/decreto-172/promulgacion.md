@@ -1,5 +1,0 @@
-Hecho en Santiago de Chile, a los treinta y un días del mes de Marzo de mil novecientos cincuenta y dos, en doble ejemplar, siendo ambos igualmente auténticos.
-Fdo. Eduardo Yrarrázaval C. - (L.S.). Fdo. Ramiro Hernández Portela. - (L. S.)".
-Y por cuanto el mencionado Convenio ha sido ratificado por mí, previa aprobación del Congreso Nacional, comunicada por oficio de la Honorable Cámara de Diputados N.o 2,057, de fecha 26 de Septiembre de 1952, y la ratificación ha sido canjeada en Santiago de Chile, el veinte de Octubre de mil novecientos cincuenta y dos.
-POR TANTO, y en uso de la facultad que me confiere la Parte 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial".
-Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los veinticinco días del mes de Marzo del año mil novecientos cincuenta y tres. - CARLOS IBAÑEZ DEL CAMPO. - Arturo Olavarría B.
