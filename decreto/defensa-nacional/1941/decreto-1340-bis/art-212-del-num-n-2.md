@@ -1,1 +1,1 @@
-Art. 212. En las Capitanías en que haya oficiales ayudantes que no sean de la Armada o no tengan títulos de capitanes o pilotos mercantes o sus requisitos, deberán pedir la conformidad al zarpe al capitán de la nave.
+Artículo 212° (DEL NUM. Nº2).- Derogado.

@@ -1,1 +1,1 @@
-Art. 198. La lista de los pasajeros que lleva una nave a su bordo la entregará al capitán por duplicado junto con los demás documentos al solicitar el zarpe y la Capitanía de Puerto le devolverá uno de los ejemplares con su Vº Bº.
+Artículo 198° (DEL NUM. Nº2).- Derogado.

@@ -1,1 +1,1 @@
-Art. 55. Si la nave hubiere de permanecer más de 24 horas en puerto o si se acuerda permitir a sus tripulantes desembarcar, el capitán de puerto podrá exigir, y cuando las circunstancias lo recomienden, al capitán, la entrega provisoria de los permisos para navegar o libretas de todos ellos y los documentos que se estimare conveniente relativos a los pasajeros. Todo esto será devuelto momentos antes de la salida de la nave y junto con expedirle el decreto de zarpe prescrito por el artículo 48 de la Ley de Navegación.
+Artículo 55° (DEL NUM. Nº2).- Derogado.
