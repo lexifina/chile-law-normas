@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Operación Movilización Chile'', que podrá usar también el nombre de ''O.M. Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de noviembre de 1998 y 1 de octubre de 1999, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
