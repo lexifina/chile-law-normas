@@ -1,0 +1,2 @@
+CONFIERE PATROCINIO DEL GOBIERNO, DECLARA INTERNACIONAL, Y HABILITA RECINTO FERIAL A CUARTA VERSION DE LA FERIA INTERNACIONAL DE ARICA, FIA'96 Núm. 68 exento.- Santiago, 25 de abril de 1996.- Vistos: el Oficio Ord. N° 204/372, de 12 de abril de 1996, del Intendente Regional de Tarapacá y sus antecedentes, y teniendo presente lo dispuesto en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994, y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Decreto:
