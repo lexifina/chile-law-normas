@@ -1,0 +1,1 @@
+Artículo Segundo: Para impetrar las asignación, el conductor afectado deberá acompañar a la Inspección del Trabajo correspondiente, el finiquito del contrato en que conste: el período trabajado; que el cese del contrato es consecuencia de la aplicación de la Ley N° 19.040, y la individualización del vehículo de locomoción colectiva en que desempeñaba sus servicios.

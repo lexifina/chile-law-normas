@@ -1,0 +1,1 @@
+Artículo Octavo: El Servicio de Tesorerías deberá verificar en forma previa al pago, si el vehículo fue vendido en la forma señalada en el artículo segundo de la ley, y que esta asignación no exceda de un máximo de dos conductores por vehículo afecto a la Ley N° 19.040.
