@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- Por orden del Presidente de la República, Ricardo Solari Saavedra, Ministro del Trabajo y Previsión Social.- Alfonso Dulanto Rencoret, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Héctor Aguilera Navarro, Subsecretario de Previsión Social Subrogante.

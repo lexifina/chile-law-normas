@@ -1,0 +1,1 @@
+Artículo 6º: Los fondos del Servicio serán depositados en cuentas corrientes bancarias y contra ellas podrán girar conjuntamente el Subsecretario o el funcionario que él designe y por el Jefe del Servicio. En caso de ausencia o impedimento de los titulares, firmarán sus respectivos subrogantes.
