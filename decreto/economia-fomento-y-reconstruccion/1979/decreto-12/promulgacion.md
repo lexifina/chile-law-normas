@@ -1,0 +1,2 @@
+Refréndase, regístrese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Roberto Kelly Vásquez, Ministro de Economía, Fomento y Reconstrucción.- Sergio de Castro Spikula, Ministro de Hacienda.- José Luis Toro Hevia, Ministro de Agricultura subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- José Radic Prado, Subsecretario de Pesca, subrogante de Economía, Fomento y Reconstrucción.
