@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación Chilena de Hockey sobre Césped", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 23 de Noviembre de 1977, 14 de Noviembre de 1980 y 4 de Febrero de 1981, otorgadas ante los notarios públicos de Santiago, don Alvaro Bianchi Rosas, don Alejandro Jara Lazcano, interino en la vacante de don Alfredo Astaburruaga Gálvez, y don Manuel C. P. Cammas Montes, interino en la vacante de don Luis Contreras Delgado, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada Federación.
