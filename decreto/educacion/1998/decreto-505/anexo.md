@@ -1,0 +1,4 @@
+Cursa con alcance decreto Nº 505, de 1998, del Ministerio de Educación
+Núm. 40.277.- Santiago, 3 de noviembre de 1998.- El infrascrito ha dado curso al decreto del rubro, que nombra a don Jaime del Carmen Pozo Cisternas, Rector de la Universidad de La Serena, por el período legal de cuatro años, a contar del 22 de octubre del presente año. No obstante cabe hacer presente a US., que el señor Pozo Cisternas, mientras desempeñe dicho cargo, mantendrá la propiedad del cargo de Académico, jornada completa que sirve en la citada Casa de Estudios Superiores, ello de acuerdo con lo dispuesto en el art. 81 letra f) de la ley Nº 18.834, modificado por la ley 18.899 en su artículo 63 letra b) y no como se indica en el Nº 3 del documento en examen.
+Saluda Atte. a US., Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Ministro de Educación Presente
