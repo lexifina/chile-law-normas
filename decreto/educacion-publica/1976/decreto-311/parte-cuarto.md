@@ -1,0 +1,2 @@
+Cuarto: Los cursos de Nivelación y Capacitación a que se refiere el artículo anterior, deberán tener una matricula igual o superior a 25 alumnos. Los horarios de dichos cursos serán flexibles y surgirán del acuerdo de los educandos y del profesor respectivo.
+Los cursos de Nivelación, Capacitación y Extensión funcionarán, de preferencia, en los locales cedidos para estos fines. También, en casos calificados, en los locales escolares del MINEDUC.
