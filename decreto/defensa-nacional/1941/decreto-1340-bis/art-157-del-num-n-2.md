@@ -3,3 +3,4 @@ Al producirse un siniestro, la Autoridad Marítima lo informará al propietario,
 Habiéndose dispuesto las medidas de seguridad previstas en los incisos que anteceden, la Autoridad Marítima competente ordenará la instrucción de una Investigación Sumaria Administrativa, si ello fuere necesario, con el objeto de establecer las causas que hayan originado el siniestro, la identificación de los responsables y de las personas fallecidas,
 desaparecidas o afectadas y los daños sufridos por éstas, por la nave o por otros elementos.
 El Fiscal que designe la Autoridad Marítima para instruir una Investigación Sumaria deberá ser un Oficial de la Armada en servicio activo.
+Asimismo, cuando el accidente o siniestro a investigar requiera de conocimientos o preparación especial, se podrá designar en calidad de Fiscal o Secretario a un empleado civil, profesional o técnico, afecto al Estatuto del Personal de las Fuerzas Armadas.
