@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña María Beatriz Bravo, hija del servidor de la Independencia, don José Tadeo Bravo, el goce de la pensión de montepío correspondiente al empleo de capitan en vez de la de teniente que actualmente percibe.
