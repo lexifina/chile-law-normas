@@ -1,0 +1,2 @@
+Y por cuanto he tenido a bien apobarlo y sancionarlo, por tanto, promúlguese y llévese a efecto como ley de la República.
+Santiago, siete de Septiembre de mil novecientos cuarenta y tres.- JUAN ANTONIO RIOS M.- Oscar Gajardo V.
