@@ -1,0 +1,2 @@
+Por Resolución N° 472, de 8 de Julio de 1993, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase la Resolución N° 1.133, de 1992, de esta Subsecretaría, que autorizó a PESQUERA EL GOLFO S.A., para desarrollar actividades extractivas con la nave "Saint John", en el sentido de señalar sus actuales características náuticas.
+Déjase sin efecto la Resolución N° 1.437, de 1992, de esta Subsecretaría, atendido el tenor de la Resolución N° 1.133, citada en Visto.
