@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia Evangélica Apostólica de Cristo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 14 de junio y 26 de diciembre de 1985, otorgadas ante los Notarios Públicos de Santiago, don Alejandro Jara Lazcano, suplente de don Eduardo Avello Arellano y ante este último, respectivamente.
