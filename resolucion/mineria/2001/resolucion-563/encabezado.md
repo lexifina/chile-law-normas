@@ -1,0 +1,3 @@
+MODIFICANSE LAS LETRAS G), I), K), DEL ARTICULO 2º DEL REGLAMENTO QUE FIJA NORMAS SOBRE FORMACION, DESIGNACION Y CALIFICACION DE EXPERTOS EN PREVENCION DE RIESGOS DE LA INDUSTRIA EXTRACTIVA MINERA Y MONITORES DE SEGURIDAD MINERA, APROBADO POR RESOLUCION Nº 922 DE 1999
+Núm. 563.- Santiago, 23 de marzo de 2001.- Visto: El decreto ley Nº 3.525, de 1980; el decreto supremo Nº 85, de 13 de marzo de 2000, del Ministerio de Economía, Minería y Energía; el decreto supremo Nº 72, de 1985, del Ministerio de Minería; el dictamen Nº 04881 de la Contraloría General de la República, y el inciso 2º del artículo 16 de la ley Nº 10.336,
+R e s u e l v o:
