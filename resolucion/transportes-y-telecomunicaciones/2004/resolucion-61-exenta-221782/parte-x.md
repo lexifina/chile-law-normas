@@ -1,0 +1,3 @@
+1.- Fíjanse en uno (1) el número máximo de variantes para cada recorrido troncal para los taxis colectivos que prestan servicios en las vías de la ciudad de Concepción.
+2.- El trazado de la variante de dichos servicios deberá coincidir en a lo menos un 85% con el correspondiente troncal.
+3.- Los servicios urbanos de taxis colectivos señalados precedentemente que a la fecha de la presente resolución cuenten con un número superior de variantes por troncal, deberán ajustarse a lo dispuesto en el numeral 1 anterior, dentro de un plazo de 30 días a contar de la publicación de la presente resolución.
