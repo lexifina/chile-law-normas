@@ -1,0 +1,2 @@
+Artículo Séptimo: En caso de dudas, la Municipalidad podrá solicitar el estudio y calificación de ruido al Departamento correspondiente del Servicio de Salud del Ambiente u otro organismo técnicamente capacitado y autorizado por dicho Servicio o por la Comisión Nacional del Medio Ambiente.
+La evaluación de los ruidos generados por frentes estacionarios se hará mediante instrumentos especializados como sonómetros u otro medio autorizado por el Servicio de Salud del Ambiente.
