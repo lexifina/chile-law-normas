@@ -1,0 +1,1 @@
+Suspéndese hasta el 30 de junio de 1989 la aplicación del inciso 2° del artículo 35 del Decreto Supremo No. 163/84 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, a los vehículos habilitados al 31 de diciembre de 1988 para efectuar servicios internacionales de transporte terrestre de pasajeros de 80 o más kilómetros.
