@@ -1,0 +1,1 @@
+Anótese, registrese, tómese razón, comuníquese y publíquese. AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Jorge López Bain, Ministro de Minería. Lo que transcribo a Ud. para su conocimiento a Ud.- Saluda atentamente a Ud.- Nelson Ferrada Aroca, Capitán de Navio, Subsecretario de Minería.
