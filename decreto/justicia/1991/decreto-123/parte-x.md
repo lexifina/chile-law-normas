@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Santuario Santa María Reina de Los Angeles", con domicilio en la Provincia de Bío-Bío, Octava Región de Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas, de fechas 10 de Agosto y 17 de Diciembre de 1990, otorgadas ante los Notarios Públicos de Los Angeles, don Axel Rolando Montero Bugueño y de Santiago, don Aliro Veloso Muñoz, respectivamente.
