@@ -1,0 +1,1 @@
+Tercero: No obstante lo dispuesto en el artículo anterior el Servicio Agrícola y Ganadero podrá autorizar la corta de árboles y arbustos dentro de los límites de esta Area cuando dichas faenas tengan por finalidad despejar terrenos para la realización de obras de beneficio público o para la atención de las necesidades normales de la población insular.
