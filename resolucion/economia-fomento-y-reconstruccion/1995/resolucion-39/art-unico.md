@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese transitoriamente, a contar de la fecha de publicación de la presente Resolución y hasta el 31 de Diciembre de 1997, la inscripción en el Registro Artesanal de las Regiones I a IV, en todas sus categorías, en la sección pesquería del recurso Locate (Thais chocolata), por haber alcanzado esta pesquería el estado de plena explotación en dichas Regiones.
