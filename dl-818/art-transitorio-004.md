@@ -1,1 +1,1 @@
-Artículo 4° Transitorio - El plazo a que se refiere el artículo 6°, letra l), se contará desde la fecha de vigencia de este decreto ley para los bancos que actualmente tienen oficina en Santiago o Valparaiso y su casa matriz fuera de dichas provincias.
+ARTICULO 4° El plazo a que se refiere el artículo 6°, letra l), se contará desde la fecha de vigencia de este decreto ley para los bancos que actualmente tienen oficina en Santiago o Valparaíso y su casa matriz fuera de dichas provincias.
