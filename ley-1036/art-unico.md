@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de ciento treinta mil pesos en completar los estudios de la gran línea lonjitudinal que debe unir a Pisagua con Puerto Montt. Esta autorizacion durará un año.
