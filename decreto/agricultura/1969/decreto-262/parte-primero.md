@@ -1,0 +1,2 @@
+Primero.- Decláranse Parque Nacional de Turismo los terrenos fiscales que comprenden las islas "Desolación", "Santa Inés", "Clarence" y "Capitán Aracena", con sus islas o islotes que las circundan, situadas al sureste del Estrecho de Magallanes, en la comuna Porvenir, departamento de Tierra del Fuego, de la provincia de Magallanes, cuya extensión es de más o menos 800.000 hectáreas.
+Estos terrenos se encuentran individualizados en el Plano N° 7, del Ministerio de Tierras y Colonización, que se acompaña.
