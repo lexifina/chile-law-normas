@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION PRO RECUPERACION DEL RIO BIO BIO", DE CONCEPCION
+Santiago, 23 de Septiembre de 1992.- Hoy se decretó lo que sigue:
+Núm 1.266.- Vistos: Estos antecedentes, lo dispuesto en el decreto supremo No. 110, Reglamento sobre Concesión de Personalidad jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por el Sr. Gobernador Provincial de Concepción, por el Sr. Subsecretario de Agricultura y por el Ministerio de Planificación y Cooperación y Considerando:
+Que la entidad denominada "Corporación Pro Recuperación del Río Bío Bío", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus objetivos destinados a propender a la recuperación de suelos de la ribera del río Bío Bío, para darle el mejor aprovechamiento posible, y a la paulatina navegabilidad de este importante cauce de agua, en la mayor extensión posible, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
