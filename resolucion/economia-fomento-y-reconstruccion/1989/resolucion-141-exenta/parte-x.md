@@ -1,0 +1,1 @@
+Concédese un nuevo plazo, a contar del 01 y hasta el 22 de Junio de 1989, a la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Canal Beagle Limitada, integrada por los Srs. Marcos Schmitt Magasich y las Sras. María Teresa Ojeda Ojeda y Ursula del Carmen González Rubio, para el cumplimiento de sus funciones.
