@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Quinto Centenario", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 05 de septiembre de 1991, otorgada ante don Antonio Zuloaga Vargas, suplente del Notario Titular de Santiago, don José Musalem Saffie.
