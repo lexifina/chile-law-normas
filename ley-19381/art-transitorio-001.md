@@ -1,0 +1,1 @@
+Artículo transitorio.- El gasto que represente la aplicación de esta ley, se financiará con los recursos contemplados en el presupuesto vigente para la Superintendencia de Instituciones de Salud Previsional.".
