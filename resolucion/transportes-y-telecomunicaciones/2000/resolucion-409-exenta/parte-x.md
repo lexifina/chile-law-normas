@@ -49,8 +49,7 @@ Bonilla - Irarrázabal - Los Carrera
 - Av. Alonso de Ribera - Autopista -
 J. Alessandri - Recinto Habilitado.
 2. DESDE Y HACIA RUTA 148 Y O 50
-a) Terminal Ardea y Recintos Habilitados de los
-sectores de Collao y Nonguén
+a) Terminal Ardea y Recintos Habilitados de los sectores de Collao y Nonguén
 Salida => Terminal/Recinto Habilitado-Collao-
 Irarrázaval-Rotonda Bonilla-Bonilla-
 Ruta 148 y O 50.
@@ -89,8 +88,7 @@ J.M. García-Av. Alonso de Ribera
 Autopista-J. Alessandri-21 Mayo-Recinto
 Habilitado.
 3. DESDE Y HACIA RUTA 150
-a) Terminal Ardea y Recintos Habilitados de los
-sectores de Collao y Nonguén
+a) Terminal Ardea y Recintos Habilitados de los sectores de Collao y Nonguén
 Salida => Terminal/Recinto Habilitado-Collao-
 Irarrázaval-Rotonda Bonilla-Ruta 150.
 Acceso => Ruta 150-Rotonda Bonilla-Av. Gral.
@@ -126,9 +124,18 @@ García-Rotonda Bonilla-Ruta 150.
 Acceso => Ruta 150-Rotonda Bonilla-J.M. García-Av.
 Alonso de Ribera-Autopista-J. Alessandri-
 21 Mayo-Recinto Habilitado.
+f) Recinto habilitado en la Estación de
+Ferrocarriles de Concepción:
+Salida => Recinto Habilitado - A. Prat - Los
+Carrera - Serrano - Chacabuco -
+Roosevelt - Irarrázaval - Rotonda
+Bonilla - Ruta 150.
+Acceso => Ruta 150 - Rotonda Bonilla -
+Irarrázaval - Los Carrera - Serrano
+- Freire - A. Prat - Recinto
+habilitado.
 4. DESDE Y HACIA RUTA O 70 Q
-a) Terminal Ardea y Recintos Habilitados de
-los sectores de Collao y Nonguén
+a) Terminal Ardea y Recintos Habilitados de los sectores de Collao y Nonguén
 Salida => Terminal/Recinto Habilitado-Collao-
 Irarrázaval-Rotonda Bonilla-J.M.
 García-Av. Alonso de Ribera-Autopista
