@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el decreto exento Nº910 de 2002, que modificó el decreto exento Nº930 de 2001, ambos del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de reemplazar en su artículo 1º el guarismo "469,44" por "459,44".
