@@ -1,0 +1,1 @@
+Artículo transitorio. Las disposiciones de la presente ley se aplicarán a la Feria de Productos Españoles, a la Exposición organizada por la Asociación de Industrias Metalúrgicas y a la Exposición Vitivinícola de Chile, realizadas últimamente en Santiago, condonándoseles los impuestos adeudados a que se refiere el artículo 1.o de la presente ley".
