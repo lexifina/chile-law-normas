@@ -1,1 +1,0 @@
-Anótese, comuníquese y publíquese en el Diario Oficial y archívese el original de esta resolución, con los antecedentes que correspondan, para su control posterior.- Daniel Rojo Vásquez, Administrador.
