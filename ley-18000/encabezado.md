@@ -1,0 +1,3 @@
+AUTORIZA AL REGISTRO NACIONAL DE COMERCIANTES, PEQUEÑOS INDUSTRIALES Y ARTESANOS DE CHILE PARA LOS EFECTOS QUE INDICA Y DEROGA EL TITULO I DE LA LEY N° 17.066
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
