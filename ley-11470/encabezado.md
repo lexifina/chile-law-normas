@@ -1,0 +1,4 @@
+Ley núm. 11,470
+ORDENA A LOS JUZGADOS QUE INDICA TRANSPASAR LOS ASUNTOS JUDICIALES QUE SEÑALA A LOS JUZGADOS CREADOS POR LA LEY 11.183, DE 10 DE JUNIO DE 1953.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
