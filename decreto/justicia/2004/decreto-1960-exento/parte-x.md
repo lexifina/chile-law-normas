@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Misión de Cristo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+1.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 23 de diciembre de 2003, otorgada ante el Notario Público de Santiago, don Fernando Opazo Larraín.
