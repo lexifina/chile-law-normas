@@ -1,0 +1,1 @@
+Artículo único.- Agrégase a la lista de entidades públicas señaladas en el número 1º, del decreto supremo Nº 238, publicado en el Diario Oficial de 16 de Abril del presente año, a la Empresa Portuaria de Chile (EMPORCHI).
