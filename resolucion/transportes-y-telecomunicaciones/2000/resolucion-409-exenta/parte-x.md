@@ -1,0 +1,159 @@
+1º Fíjanse al interior de las zonas urbanas de las comunas de Concepción, Chiguayante y San Pedro, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar y salir de los terminales de buses y recintos especialmente habilitados que se señalan:
+1. DESDE Y HACIA RUTA 160
+a) Terminal Ardea y Recintos Habilitados de los
+sectores de Collao y Nonguén
+Salida => Terminal/Recinto Habilitado-Collao-Los
+Carrera-Tucapel-M. Rodríguez-Serrano-Cruz-
+A. Prat-21 Mayo-J. Alessandri-Ruta 160.
+Acceso => Ruta 160-J. Alessandri-21 Mayo-A. Prat-
+Rotonda M. Rodríguez-M. Rodríguez-Serrano-
+Las Heras-Orompello-Bulnes-Lautaro-Los
+Carrera-Collao-Gral. Novoa-
+Terminal/Recinto Habilitado.
+b) Terminal C. Henríquez
+Salida => Terminal-C. Henríquez-Paicaví-M.
+Rodríguez-Serrano-Cruz-A. Prat-21 Mayo-J.
+Alessandri-Ruta 160.
+Acceso => Ruta 160-J. Alessandri-21 Mayo-A. Prat-
+Rotonda M. Rodríguez-M. Rodríguez-Serrano-
+Las Heras-Orompello-Bulnes-C. Henríquez-
+Terminal.
+c) Terminal Tur Bus de Chiguayante
+Salida => Terminal-O'Higgins-P. Valdivia-A. Prat-
+Bulnes-C. Henríquez-Av. Alonso de Ribera-
+Autopista-J. Alessandri-Ruta 160.
+Acceso => Ruta 160-J. Alessandri-Autopista-Av.
+Alonso de Ribera-C. Henríquez-Paicaví-M.
+Rodríguez-Serrano-Cruz-A. Prat-P.
+Valdivia-O'Higgins-Terminal.
+d) Terminal Jota Ewert
+Salida => Terminal-M. Rodríguez-Serrano-Bulnes-
+Paicaví-Los Carrera-Tucapel-M. Rodríguez-
+Serrano-Cruz-A. Prat-21 Mayo-J.
+Alessandri-Ruta 160.
+Acceso => Ruta 160-J. Alessandri-21 Mayo-A. Prat-
+Rotonda M. Rodríguez-M. Rodríguez-
+Lincoyán-Terminal.
+e) Recinto Habilitado de Vega Monumental.
+Salida => Recinto Habilitado-21 Mayo-J. Alessandri-
+Ruta 160.
+Acceso => Ruta 160-J. Alessandri-21 Mayo-Recinto
+Habilitado.
+2. DESDE Y HACIA RUTA 148 Y O 50
+a) Terminal Ardea y Recintos Habilitados de los
+sectores de Collao y Nonguén
+Salida => Terminal/Recinto Habilitado-Collao-
+Irarrázaval-Rotonda Bonilla-Bonilla-Ruta
+148 y O 50.
+Acceso => Ruta 148 y O 50-Bonilla-Rotonda Bonilla-
+Bonilla-Tegualda-Terminal/Recinto
+Habilitado.
+b) Terminal C. Henríquez
+Salida => Terminal-C. Henríquez-J.M. García-Rotonda
+Bonilla-Bonilla-Ruta 148 y O 50.
+Acceso => Ruta 148 y O 50-Bonilla-Rotonda Bonilla-
+J.M. García-C. Henríquez-Terminal.
+c) Terminal Tur Bus de Chiguayante
+Salida => Terminal-O'Higgins-P. Valdivia-A. Prat-
+Bulnes-C. Henríquez-J.M. García-Rotonda
+Bonilla-Bonilla-Ruta 148 y O 50.
+Acceso => Ruta 148 y O 50-Bonilla-Rotonda Bonilla-
+J.M. García-C. Henríquez-Paicaví-M.
+Rodríguez-Serrano-Cruz-A. Prat-P.
+Valdivia-O'Higgins-Terminal.
+d) Terminal Jota Ewert
+Salida => Terminal-M. Rodríguez-Serrano-Las Heras-
+Orompello, Bulnes-Lautaro-Los Carrera-
+Irarrázaval-Rotonda Bonilla-Bonilla-Ruta
+148 y O 50.
+Acceso => Ruta 148 y O 50-Bonilla-Rotonda Bonilla-
+Irarrázaval-Los Carrera-Tucapel-M.
+Rodríguez-Terminal.
+e) Recinto Habilitado de Vega Monumental.
+Salida => Recinto Habilitado-21 Mayo-J. Alessandri-
+Autopista-Av. Alonso de Ribera-J.M.
+García-Rotonda Bonilla-Bonilla-Ruta 148
+y O 50.
+Acceso => Ruta 148 y O 50-Bonilla-Rotonda Bonilla-
+J.M. García-Av. Alonso de Ribera
+Autopista-J. Alessandri-21 Mayo-Recinto
+Habilitado.
+3. DESDE Y HACIA RUTA 150
+a) Terminal Ardea y Recintos Habilitados de los
+sectores de Collao y Nonguén
+Salida => Terminal/Recinto Habilitado-Collao-
+Irarrázaval-Rotonda Bonilla-Ruta 150.
+Acceso => Ruta 150-Rotonda Bonilla-Av. Gral.
+Bonilla-Tegualda-Terminal/Recinto
+Habilitado
+b) Terminal C. Henríquez
+Salida => Terminal-C. Henríquez-J.M. García-Rotonda
+Bonilla-Ruta 150.
+Acceso => Ruta 150-Rotonda Bonilla-J.M. García-C.
+Henríquez-Terminal.
+c) Terminal Tur Bus de Chiguayante
+Salida => Terminal-O'Higgins-P. Valdivia-A. Prat-
+Bulnes-C. Henríquez-J.M. García-Rotonda
+Bonilla-Ruta 150.
+Acceso => Ruta 150-Rotonda Bonilla-J.M. García-C.
+Henríquez-Paicaví-M. Rodríguez-Serrano-
+Cruz-A. Prat-P. Valdivia-O'Higgins-
+Terminal.
+d) Terminal Jota Ewert
+Salida => Terminal-M. Rodríguez-Serrano-Las Heras-
+Orompello-Bulnes-Lautaro-Los Carrera-
+Irarrázaval-Rotonda Bonilla-Ruta 150.
+Acceso => Ruta 150-Rotonda Bonilla-Irarrázaval-Los
+Carrera-Tucapel-M. Rodríguez-Terminal.
+e) Recinto Habilitado de Vega Monumental
+Salida => Recinto Habilitado-21 Mayo-J. Alessandri-
+Autopista-Av. Alonso de Ribera-J.M.
+García-Rotonda Bonilla-Ruta 150.
+Acceso => Ruta 150-Rotonda Bonilla-J.M. García-Av.
+Alonso de Ribera-Autopista-J. Alessandri-
+21 Mayo-Recinto Habilitado.
+4. DESDE Y HACIA RUTA O 70 Q
+a) Terminal Ardea y Recintos Habilitados de
+los sectores de Collao y Nonguén
+Salida => Terminal/Recinto Habilitado-Collao-
+Irarrázaval-Rotonda Bonilla-J.M. García-
+Av. Alonso de Ribera-Autopista-J.
+Alessandri-P.A. Cerda-Ruta O 70 Q.
+Acceso => Ruta O 70 Q-P. Aguirre Cerda-J.
+Alessandri-Autopista-Av. Alonso de Ribera-
+J.M. García-Rotonda Bonilla-Irarrázaval-
+Los Carrera-Fresia-Las Heras-Vilumilla
+-Maipú-Gral. Novoa-Terminal/Recinto
+Habilitado
+b) Terminal C. Henríquez
+Salida => Terminal-C. Henríquez-Av. Alonso de
+Ribera-Autopista-J. Alessandri-P.A. Cerda
+-Ruta O 70 Q.
+Acceso => Ruta O 70 Q-P. Aguirre Cerda-J.
+Alessandri-Autopista-Av. Alonso de Ribera
+-C. Henríquez-Terminal.
+c) Terminal Tur Bus de Chiguayante
+Salida => Terminal-O'Higgins-P. Valdivia-A. Prat-
+Bulnes-C. Henríquez-Av. Alonso de Ribera-
+Autopista-J. Alessandri-P.A. Cerda-Ruta
+O 70 Q.
+Acceso => Ruta O 70 Q-P. Aguirre Cerda-J.
+Alessandri-Autopista-Av. Alonso de Ribera-
+C. Henríquez-Paicaví-M. Rodríguez-Serrano-
+Cruz-A. Prat-P. Valdivia-O'Higgins-
+Terminal.
+d) Terminal Jota Ewert
+Salida => Terminal-M. Rodríguez-Serrano-Cruz-A.
+Prat-21 Mayo-J. Alessandri-P. Aguirre
+Cerda-Ruta O 70 Q.
+Acceso => Ruta O 70 Q-P. Aguirre Cerda-J.
+Alessandri-Autopista-Av. Alonso de Ribera-
+C. Henríquez-Paicaví-Los Carrera-Tucapel-
+M. Rodríguez-Lincoyán-Terminal.
+e) Recinto Habilitado de Vega Monumental
+Salida => Recinto Habilitado-21 Mayo-J. Alessandri-
+P. Aguirre Cerda-Ruta O 70 Q.
+Acceso => Ruta O 70 Q-P. Aguirre Cerda-J.
+Alessandri-21 Mayo-Recinto Habilitado.
+2º Déjase sin efecto la resolución exenta Nº 179/93, modificada por la resolución exenta Nº 249/94, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región.
+3º La presente resolución entrará en vigencia a partir del día subsiguiente a la fecha de su publicación en el Diario Oficial.
