@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA Y EXIME USO DE DISCO DISTINTIVO
+Núm. 1 exento.- Santiago, 15 de abril de 1996.- Vistos: Lo establecido en los artículos 1° y 3° del decreto Ley N° 799, de 1974, y sus modificaciones; el D.S. (I) N° 654, de 1994, la resolución N° 55, de 1992, de la Contraloría General de la República, y las facultades que me confiere la Ley N° 18.993, Orgánica del Ministerio Secretaría General de la Presidencia y, Teniendo presente que la naturaleza de las funciones que la ley encomienda a este Ministerio, en especial las de asesoría respecto de las relaciones con el Congreso Nacional, y con las organizaciones sociales y políticas, hace aconsejable que los vehículos de su dotación puedan circular sin limitaciones,
+D e c r e t o:
