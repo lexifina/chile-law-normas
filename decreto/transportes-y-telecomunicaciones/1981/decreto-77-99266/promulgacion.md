@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, notifíquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Rolando Ramos Muñoz, General de Brigada, Ministro de Economía, Fomento y Reconstrucción.- Enrique Yávar Martin, Coronel de Ejército (R), Ministro de Transportes y Telecomunicaciones subrogante.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Administrativo.
