@@ -1,6 +1,7 @@
 1. Apruébanse como fórmulas tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la Empresa de Servicios Sanitarios de Atacama S.A., dejándose sin efecto las establecidas por DS Minecon N°666/96, las siguientes:
 a) Usuarios finales
-a.1 Cargo fijo mensual por cliente ($/mes): CFCL CFCL = CF x IN1
+a.1 Cargo fijo mensual por cliente ($/mes): CFCL
+CFCL = CF x IN1
 a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
 a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
@@ -241,6 +242,15 @@ Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capac
 Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 658.- pesos por metro cúbico para las localidades del grupo 1 y en 687.- pesos por metro cúbico para las localidades del grupo 2.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Atacama S.A. en la forma que establece el decreto supremo N°453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+4 bis. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto se incrementarán en función de la tasa de tributación vigente que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación y que, en el caso de tasas intermedias, éstas se interpolarán linealmente:
+Tasa de Impuesto Vigente Factores
+15 1,0000
+16 1,0036
+16,5 1,0054
+17 1,0073
+18 1,0111
+19 1,0150
+20 1,0189
 5. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL N°70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3. de este decreto.
