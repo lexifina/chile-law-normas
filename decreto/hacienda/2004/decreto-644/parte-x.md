@@ -1,0 +1,1 @@
+Nómbrase, a contar desde la fecha de total tramitación del presente decreto y por el plazo de cinco años, a don Roberto Mauricio Jacob Chocair, Cédula Nacional de Identidad Nº3.776.739-5, en el cargo de Abogado integrante del Tribunal de Contratación Pública, creado por el artículo 22 de la ley Nº19.886, en calidad de titular.
