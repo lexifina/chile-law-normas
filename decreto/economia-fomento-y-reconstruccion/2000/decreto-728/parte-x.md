@@ -1,13 +1,18 @@
 1. Apruébanse las siguientes fórmulas tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la Empresa de Servicios Sanitarios de la Araucanía S.A.:
 a) Usuarios Finales
-a.1 Cargo fijo mensual por cliente ($/mes): CFCL CFCL = CF x IN1
-a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
+a.1 Cargo fijo mensual por cliente ($/mes): CFCL
+CFCL = CF x IN1
+a.2 Cargo variable por consumo de agua potable en
+período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable en
+período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable
+en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado
+de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 b) La descripción de las variables incorporadas en la fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende los sistemas de Temuco, Angol, Victoria, Lautaro, Traiguén, Nueva Imperial, Pitrufquén, Carahue, Cunco, Freire, Vilcún, Chol-Chol, Puerto Saavedra, Lumaco, Cherquenco y Cajón.
@@ -22,8 +27,8 @@ producción de agua potable en
 período punta. 131,87
 CV4 Cargo variable por distribución de
 agua potable en período no punta. 107,31
-CV5 Cargo variable por distribución de agua
-potable en período punta. 105,51
+CV5 Cargo variable por distribución de
+agua potable en período punta. 105,51
 CV6 Cargo variable de sobreconsumo por
 distribución de agua potable en
 período punta. 291,34
@@ -77,9 +82,20 @@ c. Polinomios de indexación
 IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
-IIPC: Indice de Precios al Consumidor, calculado como IPC/IPCo, en que el IPC es el Indice de Precios al Consumidor publicado por el INE e IPCo el correspondiente a diciembre de 1999 IPCo = 102,31
-IIPMI: Indice del Indice de Precios al por Mayor de Productos Importados calculado como IPMI/IPMIo, en que IPMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE e IPMIo el correspondiente a diciembre de 1999 IPMIo = 159,78
-IIPMN: Indice del Indice de Precios al por Mayor de Productos Nacionales, calculado como IPMN/IPMNo, en que IPMN es el Indice de Precios al por Mayor publicado por el INE e IPMNo el correspondiente a diciembre de 1999 IPMNo = 159,23
+IIPC: Indice de Precios al Consumidor, calculado como
+IPC/IPCo, en que el IPC es el Indice de Precios al
+Consumidor publicado por el INE e IPCo el
+correspondiente a diciembre de 1999 IPCo = 102,31
+IIPMI: Indice del Indice de Precios al por Mayor de
+Productos Importados calculado como IPMI/IPMIo, en que
+IPMI es el Indice de Precios al por Mayor de Productos
+Importados publicado por el INE e IPMIo el
+correspondiente a diciembre de 1999 IPMIo = 159,78
+IIPMN: Indice del Indice de Precios al por Mayor de
+Productos Nacionales, calculado como IPMN/IPMNo, en
+que IPMN es el Indice de Precios al por Mayor de
+Productos Nacionales publicado por el INE e IPMNo el
+correspondiente a diciembre de 1999 IPMNo = 159,23
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 i ai bi ci
 1 0,2264 0,0000 0,7736
@@ -99,7 +115,8 @@ i ai bi ci
 15 0,0671 0,5997 0,3332
 2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
 2.1. Cargo fijo mensual por cliente:
-Se cobrará CFCL pesos mensualmente por cliente, independientemente del consumo, incluso si no hubiere.
+Se cobrará CFCL pesos mensualmente por cliente, independientemente del
+consumo, incluso si no hubiere.
 2.2. Cargo variable por servicio de agua potable en período no punta:
 Se cobrará CVAP pesos por metro cúbico facturado que se determine de las lecturas realizadas durante el período comprendido entre el 1 de abril y 30 de noviembre de cada año.
 En las zonas abastecidas por sistemas de producción que incorporen la fluoruración del agua potable, el cargo CV1 se incrementará en 3,13 pesos por metro cúbico para el grupo 1 y en 4,78 pesos por metro cúbico para las localidades del grupo 2 y en 3,35 pesos por metro cúbico para las localidades del grupo 3.
@@ -141,9 +158,9 @@ Los valores y número máximo de muestras a cobrar al año se han determinado de
 Industrias con contaminación alta: Aquellas que presentan en su efluente evacuado alguno de los siguientes parámetros: Cadmio, cianuro, arsénico, cromo total, cromo hexavalente, mercurio, níquel, plomo y zinc.
 Industrias con contaminación media: Aquellas que presentan en su efluente evacuado alguno de los siguientes parámetros: Cobre, boro, aluminio, manganeso, aceites y grasas, DBO5, hidrocarburos, sulfatos, sulfuro y sólidos sedimentables.
 Industrias con contaminación baja: Aquellas que presentan en su efluente evacuado alguno de los siguientes parámetros: Nitrógeno amoniacal, fósforo, sólidos suspendidos, pH, temperatura y poder espumógeno.
-Industrias Número máximo de Cobro por cada control
-muestras a cobrar al directo UF
-año
+Industrias Número máximo de Cobro por
+muestras a cobrar cada control
+al año directo UF
 Contaminación alta 4 10,84
 Contaminación media 2 9,78
 Contaminación baja 1 6,47
@@ -159,12 +176,13 @@ El valor de estos cobros se calculará utilizando el valor de la Unidad de Fomen
 2.9. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1 y 2.4 de este decreto, en la forma que considera el artículo 55º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
 2.10. Los grifos contra incendio pagarán:
 $1.330 x IN10 pesos por grifo. El índice IN10 corresponde a lo definido en el punto 1 de este decreto.
-2.11. En caso que la facturación se realice en períodos distintos de un mes, el cargo fijo cliente descrito en el punto 1 de este decreto se ponderará de acuerdo al número de meses contenidos en el período de facturación. De la misma forma, se ponderará el límite de facturación establecido en este decreto para efectos de la aplicación de los cargos por sobreconsumo de agua potable.
+2.11. En caso que la facturación se realice en períodos distintos de un mes, el cargo fijo cliente descrito en el punto 1 de este decreto se ponderará de acuerdo al número de meses contenidos en el período de facturación.
+De la misma forma, se ponderará el límite de facturación establecido en este decreto para efectos de la aplicación de los cargos por sobreconsumo de agua potable.
 2.12. La empresa podrá cobrar por concepto de corte y reposición del suministro a usuarios morosos los siguientes cargos en las instancias que se indican:
-* Primera instancia: Corte normal en llave de paso.
-* Segunda instancia: Corte con retiro de pieza en llave de paso o alternativamente instalando un dispositivo especial de bloqueo de la llave de paso.
-* Tercera instancia: Corte en cañería, vereda o calzada, con o sin reposición de pavimento.
-* Cuarta instancia: Corte en matriz (llave collar), con las alternativas en vereda o calzada, con o sin reposición de pavimento.
+. Primera instancia: Corte normal en llave de paso.
+. Segunda instancia: Corte con retiro de pieza en llave de paso o alternativamente instalando un dispositivo especial de bloqueo de la llave de paso.
+. Tercera instancia: Corte en cañería, vereda o calzada, con o sin reposición de pavimento.
+. Cuarta instancia: Corte en matriz (llave collar), con las alternativas en vereda o calzada, con o sin reposición de pavimento.
 Las acciones de corte señaladas deben realizarse en forma secuencial, es decir en el mismo orden que se indican, no debiendo realizarse acción alguna si no se ha efectuado la instancia previa.
 Los valores a cobrar serán: Cargo x IN11, de acuerdo a la siguiente tabla:
 El índice IN11 corresponde al definido en el punto 1 de este decreto.
@@ -182,33 +200,37 @@ sin pavimento 12.627 12.627
 Matriz vereda o calzada
 con pavimento 81.166 81.166
 3. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsables por capacidad serán los siguientes:
-3.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3): AFRP.
+3.1. Aporte de financiamiento reembolsable por capacidad
+de producción de agua potable ($/m3): AFRP.
 AFRP = CCP x IN12
-3.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3): AFRD.
+3.2. Aporte de financiamiento reembolsable por capacidad
+de distribución de agua potable ($/m3): AFRD.
 AFRD = CCD x IN13
-3.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3): AFRR.
+3.3. Aporte de financiamiento reembolsable por capacidad
+de recolección de aguas servidas ($/m3): AFRR.
 AFRR = CCR x IN14
-3.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3): AFRT.
+3.4. Aporte de financiamiento reembolsable por capacidad
+de disposición de aguas servidas ($/m3): AFRT.
 AFRT = CCT x IN15
 La descripción de las variables incorporadas en las fórmulas anteriores y sus respectivos valores son los indicados a continuación para los sistemas correspondientes a los grupos señalados en los puntos b.1 y b.2 del punto 1. de este decreto.
 a) Grupo 1.
 Variable Definición Valor
 ($/m3)
 CCP Costo de capacidad del sistema
-de producción de agua potable 311,41
+de producción de agua potable 313,71
 sin fluoruración.
 CCD Costo de capacidad del sistema de
 distribución de agua potable. 1.180,70
 CCR Costo de capacidad del sistema de
 recolección de aguas servidas. 1.516,46
 CCT Costo de capacidad del sistema de
-disposición de aguas servidas 46,40
+disposición de aguas servidas 46,53
 sin tratamiento.
 b) Grupo 2.
 Variable Definición Valor
 ($/m3)
 CCP Costo de capacidad del sistema de
-producción de agua potable 703,87
+producción de agua potable 718,34
 sin fluoruración.
 CCD Costo de capacidad del sistema de
 distribución de agua potable. 1.159,54
@@ -218,10 +240,11 @@ CCT Costo de capacidad del sistema de
 disposición de aguas servidas 65,15
 sin tratamiento.
 c) Grupo 3.
-Variable Definición Valor ($/m3)
+Variable Definición Valor
+($/m3)
 CCP Costo de capacidad del sistema de
 producción de agua potable sin
-fluoruración. 662,00
+fluoruración. 685,15
 CCD Costo de capacidad del sistema de
 distribución de agua potable. 1.059,17
 CCR Costo de capacidad del sistema de
@@ -229,19 +252,18 @@ recolección de aguas servidas. 1.865,99
 CCT Costo de capacidad del sistema de
 disposición de aguas servidas 134,52
 sin tratamiento.
-%FIN_TABLA
 Los índices IN12, IN13, IN14 e IN15, corresponden a los definidos en el punto 1 de este decreto.
 4. El aporte de financiamiento reembolsable a cobrar al interesado corresponderá al valor resultante de aplicar las fórmulas respectivas, definidas en el punto anterior. Dichos aportes son los siguientes:
 4.1 Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRP pesos por metro cúbico de capacidad de producción de agua potable.
-En caso que los sistemas de producción incorporen la fluoruración de agua potable, el costo de capacidad del sistema de producción se incrementará en 20,50 pesos por metro cúbico en el grupo 1, en 51,49 pesos por metro cúbico en el grupo 2 y en 43,50 pesos por metro cúbico en el grupo 3.
+En caso que los sistemas de producción incorporen la fluoruración del agua potable el costo de capacidad del sistema de producción se incrementará en 18,21 pesos por metro cúbico en el grupo 1, en 37,02 pesos por metro cúbico en el grupo 2 y en 20,36 pesos por metro cúbico en el grupo 3.
 4.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 4.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
 4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
-Si la disposición se efectúa con tratamiento, el costo de capacidad del sistema de disposición se incrementará en 511,58 pesos por metro cúbico para el grupo 1, en 220,87 pesos por metro cúbico en el grupo 2 y en 831,54 pesos por metro cúbico para las localidades del grupo 3.
+Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 512,74 pesos por metro cúbico para el grupo 1, en 220,87 pesos por metro cúbico en el grupo 2 y en 831,54 pesos por metro cúbico para las localidades del grupo 3.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de la Araucanía S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
 5. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL Nº 70, de 1988, del Ministerio de Obras Públicas.
