@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA PARA LA COBRANZA DE CONTRIBUCIONES, PATENTES, PERMISOS Y DERECHOS MUNICIPALES MOROSOS
+Núm. 642 exento.- Illapel, 2 de diciembre de 1999.- Vistos: a) Ordenanza Municipal para la Cobranza de Contribuciones, Patentes, Permisos y Derechos Municipales morosos; b) La letra b) del artículo 13 de la ley Nº15.231 sobre Organización de los Juzgados de Policía Local; c) Los artículos 48, 49, 57, 62; d) artículos pertinentes del D.L. Nº 3.063, de 1979, sobre Rentas Municipales; e) Facultades que me confieren los artículos 12, 13, del D.L. Nº 1.289, de 1975; f) acuerdo del Honorable Concejo Municipal, en sesión Nº 104, de fecha 23 de noviembre de 1999; y g) ley 18.695, Orgánica Constitucional de Municipalidades;
+D e c r e t o:
