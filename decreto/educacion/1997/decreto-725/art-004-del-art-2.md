@@ -1,2 +1,2 @@
-Artículo 4º: La Red de Informática Educativa se divide en las siguientes Zonas: Norte, Centro, Sur y Sur-Austral.
+Artículo 4º: La Red Nacional de Informática Educativa, que forma parte del Programa de Informática Educativa, se divide en las siguientes Zonas: Norte, Centro, Sur y Sur-Austral.
 Cada Zona tendrá un Centro Zonal, conformado por un Núcleo de Gestión y Unidades Ejecutoras, a excepción de la Zona Norte, la cual estará constituida solamente por Unidades Ejecutoras. En consecuencia, las disposiciones del presente reglamento referidas a los Centros Zonales, son aplicables, para el caso de la Zona Norte, a las Unidades Ejecutoras que la constituyen.
