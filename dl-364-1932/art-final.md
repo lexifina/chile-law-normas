@@ -1,0 +1,1 @@
+Art. final. Esta ley regirá desde la fecha de su publicación en el Diario Oficial, y desde la misma fecha quedarán derogadas todas las disposiciones existentes sobre las materias que aquí se tratan, aún en lo que no fueren contrarias a ella.
