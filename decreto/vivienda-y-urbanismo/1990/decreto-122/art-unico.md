@@ -1,0 +1,2 @@
+Artículo único.- Suspéndese hasta el 31 de Diciembre de 1990, la aplicación de lo dispuesto en el inciso tercero del artículo 92 de la Ordenanza General de Construcciones y Urbanización y en la tabla contenida en dicho inciso, en lo relativo a muros divisorios entre unidades; a elementos soportantes verticales y horizontales; a techumbres; y a muros no soportantes y tabiques.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
