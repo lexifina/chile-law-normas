@@ -1,0 +1,3 @@
+Artículo séptimo.- Estos préstamos se garantizarán con fianza de dos imponentes activos, pasivos, o dos montepiadas, o con póliza del Instituto de Seguros del Estado. En el caso de que éstas fianzas sean constituidas por imponentes activos, ellos deberán tener por lo menos dos años de imposiciones.
+Si la viuda contrajere nuevas nupcias, el saldo pendiente de su deuda a la fecha del matrimonio, deberá ser deducido de la suma que le corresponde percibir en conformidad a la letra a) del Art. 4.o de la ley 12.522.
+En caso de fallecimiento de la montepiada, podrá hacerse efectiva la fianza sólo cuando se hubieren agotado todos los medios para cobrar la deuda pendiente al momento del fallecimiento.
