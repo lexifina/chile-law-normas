@@ -1,0 +1,3 @@
+NOMBRA A DON UBALDO AMABLE ZUÑIGA QUINTANILLA COMO RECTOR DE LA UNIVERSIDAD DE SANTIAGO DE CHILE
+Núm. 189.- Santiago, 2 de agosto de 2002.- Visto: Lo dispuesto en el DFL Nº 149, de 1981, de Educación; ley Nº 19.305; decretos supremos de Educación Nºs. 373 y 482, ambos de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; carta de 26 de julio de 2002 del Presidente (S) de la H. Junta Directiva de la Universidad de Santiago de Chile; certificado de fecha 15 de julio de 2002 del Secretario General de dicha universidad, y Acta Electoral de 8 de julio de 2002,
+D e c r e t o:
