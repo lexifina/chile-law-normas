@@ -2,10 +2,11 @@
 1.- ALCANCE
 El presente procedimiento se aplicará a toda instalación de gas que de acuerdo a lo dispuesto en el capítulo VIII y en el inciso 2º del artículo 193º del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, modificado y complementado por el decreto Nº 78, de 1998,del mismo Ministerio, deba ser sometida a inspecciones periódicas, incluyendo los conductos colectivos de evacuación de los gases producto de la combustión cuando corresponda.
 2.- PERIODICIDAD Y VIGENCIA
-Las instalaciones de gas a que se refiere el presente procedimiento deberán ser sometidas a una inspección periódica cada 2 años a contar de la fecha de la última inspección según el siguiente calendario, el cual comenzará a regir cuando lo disponga la Superintendencia:
+Las instalaciones de gas a que se refiere el presente procedimiento deberán ser sometidas a una inspección periódica cada 2 años a contar de la fecha de la última inspección según el siguiente calendario, el cual comenzará a regir el 01.04.99
 a) Instalaciones nuevas:
 Al momento de ser declaradas ante SEC deberán presentar el certificado de inspección periódica.
 b) Para instalaciones en uso:
+Nota:El calendario para instalaciones en uso se aplicará gradualmente, desde el 01.04.99 en forma obligatoria para edificios colectivos de habitación de 5 o más pisos, y en forma voluntaria para el resto de las viviendas; a contar del 01.01.2000, el calendario será obligatorio para todo tipo de viviendas.
 Años pares Años impares
 Nº municipal Mes Nº municipal Mes
 terminado en: terminado en:
@@ -26,8 +27,10 @@ Para los plazos señalados anteriormente, se considerará lo dispuesto en el inc
 No obstante lo anterior, la Superintendencia de Electricidad y Combustibles podrá establecer períodos diferentes habida consideración de la calidad constructiva de las instalaciones.
 3.- REQUISITOS DE LOS INSTALADORES
 Los instaladores a que se refiere el capítulo VIII y el inciso 2º del artículo 193º del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, modificado y complementado por el decreto Nº 78, de 1998, del mismo Ministerio, deberán cumplir con los requisitos siguientes:
-3.1 Tener una experiencia de a lo menos 1 año en proyectos, ejecución, mantención y evaluación de instalaciones interiores de gas en edificios colectivos de habitación.
-3.2 Contar con a lo menos 5 operadores, los cuales deberán ser egresados de la enseñanza técnico-profesional que acrediten en su malla curricular haber tenido cursos en materias relativas a instalaciones de gas y que cuenten con una capacitación en verificación de instalaciones de gas.
+3.1 Poseer experiencia acreditable en instalaciones de gas, o en su defecto en materias afines tales como piping, equipos productores de calor, equipos de medición, inspección técnica, certificación de productos de combustibles, etc.
+De no demostrarse la experiencia anterior, el instalador deberá ser capacitado de acuerdo a las instrucciones que emitirá SEC.
+En todo caso los postulantes a inspector serán evaluados de acuerdo con los procedimientos que establezca SEC.
+3.2 Contar con a lo menos cinco operadores, los cuales deberán ser egresados de la enseñanza técnico-profesional y capacitados en verificación de instalaciones de gas, de acuerdo a los procedimientos que establezca SEC.
 3.3 Contar con el equipamiento necesario para las verificaciones a realizar.
 Los instrumentos de medición deberán ser especificados señalando sus características técnicas relevantes (% de error, rango de medición, resolución, certificación, etc.). Los instrumentos deberán ser calibrados de acuerdo a la periodicidad que establezca el fabricante, como asimismo deberán ser evaluados a lo menos cada seis meses por el servicio técnico correspondiente, el cual emitirá un informe que demuestre que el instrumento se encuentra trabajando en óptimas condiciones.
 El equipamiento mínimo para efectuar la inspección periódica establecida en este procedimiento será el siguiente:
@@ -56,12 +59,13 @@ La forma del sello será circular con un radio de 5 cm para las instalaciones in
 Cada sello deberá llevar un número de folio asignado por el instalador.
 3.5 Acreditarse ante la Superintendencia, acompañando todos los antecedentes que permitan comprobar el cumplimiento de los requisitos indicados en los puntos 3.1 a 3.4 anteriores, y procedimientos adicionales que establezca SEC, para comprobar las competencias prácticas.
 3.6 La Superintendencia pondrá a disposición del público en general un registro de los instaladores autorizados para efectuar estas evaluaciones, con indicación de sus domicilios, teléfonos y tarifas declaradas al 31 de diciembre de cada año en esta Superintendencia.
+3.7 Los instaladores acreditados para efectuar la inspección periódica a que se refiere la presente resolución exenta, no podrán ejecutar ni declarar instalaciones de gas, ni efectuar la inspección periódica de instalaciones en las cuales ellos hayan tenido participación.
 4.- PROCEDIMIENTO DE INSPECCION
 La inspección de las instalaciones consistirá en evaluar el cumplimiento de los siguientes aspectos:
 4.1 Conductos de Evacuación
 En lo que se refiere a conductos colectivos de evacuación de gases producto de la combustión se debe verificar que éstos cumplan con condiciones mínimas de funcionamiento y duración, que se indican a continuación:
-a) Verificación del correcto dimensionamiento y construcción, de acuerdo a lo dispuesto en la reglamentación vigente.
-- Materiales
+a) Verificación del correcto dimensionamiento y construcción, de acuerdo a lo dispuesto en la reglamentación
+vigente. - Materiales
 - Area
 - Relación de lados
 - Verticalidad
@@ -71,7 +75,7 @@ a) Verificación del correcto dimensionamiento y construcción, de acuerdo a lo 
 - Sombreretes
 b) Verificación del buen funcionamiento
 - Tiro (Valor de referencia ³ 2 Pa)
-- Temperatura de los humos (Valor de referencia ³ T de rocío)
+- ELIMINADO
 4.2 Artefactos Tipo B
 En este caso se deberá verificar, de acuerdo a lo dispuesto en la normativa vigente y a las recomendaciones del fabricante:
 - Condiciones de instalación.
@@ -82,7 +86,7 @@ Se deberá verificar que el conducto secundario se encuentre bien instalado, tan
 - Ubicación de llaves de paso.
 - Funcionamiento.
 · Rendimiento
-· CO corregido (Valores de referencia: 0 - 200 ppm artefacto en buenas condiciones; sobre 200 y hasta 1000 ppm artefacto a mantener; sobre 1000 ppm artefacto a reemplazar).
+· CO corregido (Valores de referencia: 0 - 400 ppm artefacto en buenas condiciones; sobre 400 y hasta 1000 ppm artefacto a mantener; sobre 1000 ppm artefacto a reparar o reemplazar).
 Durante estas verificaciones se deberán realizar, en cada uno de los departamentos evaluados, mediciones puntuales de concentración ambiente de CO, de acuerdo con las disposiciones que dicte el Ministerio de Salud, y a falta de éstas, conforme a criterios internacionalmente reconocidos.
 4.3 Tuberías
 La prueba de hermeticidad se realizará con gas o aire, a la presión de servicio de la instalación. Se utilizará el procedimiento siguiente:
@@ -95,6 +99,7 @@ Si se observa un aumento de presión en el manómetro, la temperatura del sistem
 e) Abrir alguna llave de control para producir una disminución de presión de 50 Pa (5 mm H2O) en el manómetro; cerrar inmediatamente la llave de control.
 f) Registrar cualquier variación de presión en el manómetro en los siguientes dos minutos.
 g) Si la presión aumenta, existe una fuga en la válvula de suministro del gas de prueba. En dicho caso, la válvula debe ser reemplazada o reparada y se debe repetir el procedimiento. Si la presión disminuye, existe una fuga en el sistema.
+Nota:Para baja presión se aceptará también como método alternativo el definido en la norma australiana AG 601, punto 2.6, última versión, u otro método normalizado que permita un nivel de fuga que no constituya un defecto crítico o mayor.
 Criterio de aceptación o rechazo
 La instalación se considerará estanca cuando la pérdida de presión en el manómetro durante los dos minutos del período de ensayo no excede de 70 Pa (7 mm H2O). Si el sistema no cumple con el requisito indicado, se considera que la instalación no es apta para el uso.
 4.3.2 Prueba de hermeticidad en media presión
