@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Salud y Políticas Sociales", que podrá usar la sigla "CORSAPS", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas, de fechas 07 de Septiembre y 31 de Octubre de 1990, otorgadas ante el Notario Público de Santiago, don Sergio Carmona Barrales.
