@@ -1,0 +1,1 @@
+Prohíbese el tránsito por el camino G-76 Bollenar-María Pinto-Santa Inés, sector Santa Inés-María Pinto, Kms. 0,0 al 14,0, de los vehículos de más de 20 toneladas y/o más de 10 metros de largo, exceptuados aquellos camiones que, reuniendo las características señaladas, tengan como destino algún punto de la comuna de María Pinto o provengan cargados desde un lugar de esta última.
