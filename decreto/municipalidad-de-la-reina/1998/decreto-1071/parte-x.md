@@ -1,0 +1,1 @@
+Modifícase la Ordenanza de la comuna de La Reina sobre Derechos, Concesiones, Permisos y Servicios, en los términos y condiciones señalados en su texto que adjunto al presente decreto, se entiende formar parte integrante del mismo.
