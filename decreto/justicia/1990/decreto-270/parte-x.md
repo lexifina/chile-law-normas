@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Entorno al Niño", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 11 de mayo y 29 de diciembre de 1989 y 24 de enero de 1990, otorgada ante los Notarios Públicos de Santiago, don Iván Torrealba Acevedo y don Sergio Fernández Leñero González, suplente del anterior respectivamente.
