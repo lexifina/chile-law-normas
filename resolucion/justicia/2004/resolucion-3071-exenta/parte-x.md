@@ -1,0 +1,1 @@
+1.- Rectifíquese el error contenido en el decreto exento Nº 2.373, de fecha 2 de julio de 2004, en el sentido que donde se indicaba como domicilio del Centro de Cumplimiento Penitenciario de la comuna de Punta Arenas, la dirección ubicada en Waldo Seguel Nº 625, debe decir "Avenida Circunvalación Nº 2080, Punta Arenas".
