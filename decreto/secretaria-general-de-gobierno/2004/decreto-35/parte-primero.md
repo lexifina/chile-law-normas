@@ -1,0 +1,1 @@
+Primero: Nómbrase como Consejero del Instituto Nacional de Deportes de Chile a contar de la fecha del presente decreto y hasta el 7 de abril de 2007, al señor Aldo Bernucci Díaz, cédula de identidad Nº5.106.131-4, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
