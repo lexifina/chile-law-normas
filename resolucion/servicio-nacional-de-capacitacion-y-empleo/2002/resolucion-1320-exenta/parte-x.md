@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada por resolución exenta Nº10912 de 24 de noviembre de 2000, a la sociedad "Capacitación y Servicios Computacionales Virtual 2000 Limitada", RUT Nº77.486.940-9, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Notifíquese la presente resolución al organismo sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
