@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, y abónanse en la hoja de servicios de doña Silvia Valenzuela Vergara, 4 años servidos en el Liceo Integral Nocturno N.o 3, de la Universidad Popular 'Valentín Letelier', durante el tiempo comprendido entre 1.o de Marzo de 1947 y el 1.o de Marzo de 1951.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
