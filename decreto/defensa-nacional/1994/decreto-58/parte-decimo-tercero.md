@@ -1,0 +1,1 @@
+Artículo décimo tercero: El Delegado Titular o Suplente del Consejo del Comité Olímpico de Chile que, por cualquier causa, cese en sus funciones antes de completar el período de cuatro años, será reemplazado por otro representante de la misma Federación que completará el período correspondiente.

@@ -1,0 +1,1 @@
+Artículo vigésimo quinto: El Reglamento de estos Estatutos consultará las atribuciones y deberes de los Vicepresidentes, Tesorero, Secretario General, y los Directores de la Comisión. Corresponderá a los Vicepresidentes, en el orden que se establezca, reemplazar al Presidente del Comité con las mismas atribuciones y obligaciones, en caso de ausencia, por cualquier causa.
