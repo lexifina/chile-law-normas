@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Integral de Ñuble", que podrá usar la sigla "CODEI Ñuble", con domicilio en la Provincia de Ñuble, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 17 de Enero y 20 de Noviembre de 1991, otorgadas ante el Notario Público de Chillán don Manuel Bravo Bravo.
