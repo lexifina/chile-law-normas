@@ -1,0 +1,1 @@
+Artículo 8.o Los Escalafones contemplados en el artículo 1.o del presente D.F.L. modifican, a contar desde la fecha de su vigencia y en cuanto innovan en la clasificación de Oficiales, a la señalada en el Art. 2.o del D.F.L. N.o 148, de 1953.
