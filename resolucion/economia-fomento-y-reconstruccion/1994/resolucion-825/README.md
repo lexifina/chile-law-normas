@@ -1,6 +1,0 @@
-# Resolución 825 de 1994, Ministerio de Economía, Fomento y Reconstrucción, publicado el 13 de septiembre de 1994
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=35652&idVersion=1997-02-18>
-- Date: 1997-02-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de febrero de 1997 (1997-02-18))
-- Text layer: html
-- Units: 1
