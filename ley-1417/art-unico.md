@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia, a la viuda e hijos menores del capitan de navío de la Armada Nacional, don Vicente Merino Jarpa, una pension de tres mil pesos anuales, la cual gozarán con arreglo a la lei de montepio militar.
