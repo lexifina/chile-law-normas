@@ -1,0 +1,1 @@
+Artículo 2º: El interesado en obtener una patente de alcohol deberá cumplir, además, con las normas sanitarias que para cada caso indique el Servicio de Salud Coquimbo y las normas de la ordenanza local sobre Plan Regulador.
