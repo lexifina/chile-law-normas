@@ -1,0 +1,7 @@
+DESAFECTA PARTE DE ''PARQUE NACIONAL RAPA NUI'' EN LA V REGION DE VALPARAISO
+Núm. 667 exento.- Santiago, 13 de octubre de 1999.- Vistos estos antecedentes; lo informado por la Corporación Nacional Forestal, en oficio Nº198, de fecha 11 de marzo; por la Secretaría Regional Ministerial de Bienes Nacionales de la V Región de Valparaíso, por oficio Nº2.947, de fecha 26 de mayo; por la División de Bienes Nacionales, en oficio Nº502, de fecha 27 de septiembre, y por la Jefa de Gabinete del señor Ministro de Bienes Nacionales, por Of. Int. Nº157, de fecha 29 de septiembre, todos de 1999;
+Considerando:
+Que, por D.S. Nº148, de 1966, del Ministerio de Agricultura, fue creado el ''Parque Nacional Rapa Nui'', modificado por D.S. Nºs. 285, de 1966; 520, de 1968, y 213, de 1976, todos del Ministerio de Agricultura; posteriormente, éstos fueron modificados por D.S. Nºs. 781, de 1983, y 72, de 1995, ambos del Ministerio de Bienes Nacionales;
+Que, la presente desafectación se efectúa a fin de dar solución a uno de los problemas recurrentemente planteados por la comunidad rapa nui, en el sentido de asignarles tierras para su cuidado y explotación, en su legítimo anhelo de dominio sobre las mismas y considerando siempre la preservación del patrimonio arqueológico existente en la Isla;
+Teniendo presente: lo dispuesto en el D.L. Nº1.939, de 1977; en el decreto de Interior Nº654, de 1994 y sus modificaciones, y en la resolución Nº520, de 1996 y sus modificaciones (C.G.R.),
+D e c r e t o:
