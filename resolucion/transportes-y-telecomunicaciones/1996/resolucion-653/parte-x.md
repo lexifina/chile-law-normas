@@ -1,0 +1,1 @@
+Déjase sin efecto, el día domingo 27 de octubre del presente año, la prohibición de circulación de vehículos que prestan servicios de transporte público de pasajeros, contenida en el numeral N° 4 de la Resolución Exenta N° 630/96, de esta Secretaría Regional Ministerial.
