@@ -1,0 +1,1 @@
+Artículo Primero: Créase una Comisión Triministerial denominada "Directorio de Ministros", la que estará integrada por los Secretarios de Estado de las carteras de Economía, Fomento y Reconstrucción, Educación y Trabajo y Previsión Social. Además la integrará un Director Ejecutivo, que cumplirá la función de Secretario del Directorio.
