@@ -1,0 +1,2 @@
+Agrégase el siguiente inciso al artículo 8.o del decreto N.o 353, de 8 de Febrero de 1962, del Ministerio de Obras Públicas, que modificó al decreto N.o 63, de 8 de Enero 1960, del mismo Ministerio:
+'Los imponentes de la Caja de Retiro y Previsión Social de los FF. CC. del Estado podrán acompañar un certificado de salud otorgado por el Servicio Sanitario de la Empresa o el Servicio Médico de la Caja en su caso'.
