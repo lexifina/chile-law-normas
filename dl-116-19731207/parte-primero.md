@@ -1,0 +1,1 @@
+Primero: Declárase en reorganización la Comisión Nacional de Investigación Científica y Tecnológica. La Junta de Gobierno, a través del Ministerio de Educación, designará al Secretario Ejecutivo a contar de la fecha en que hubiere asumido efectivamente sus funciones.
