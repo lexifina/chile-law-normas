@@ -1,0 +1,5 @@
+Por resolución Nº422 de 1 de marzo de 2000, de esta Subsecretaría, autorízase a PESQUERA IQUIQUE GUANAYE S.A., para ampliar las actividades pesqueras extractivas con la nave ''Malleco'', en el área marítima que a continuación se indica, donde podrá capturar con red de cerco, por fuera del área de reserva artesanal, los siguientes recursos hidrobiológicos:
+a) En el área marítima de la V a IX Regiones: Bacaladillo o Mote, Cabinza, Cochinilla, Cojinoba del sur, Dorado, Machuelo o Tritre, Merluza de tres aletas, Palometa, Roncacho, Sardina española, Sierra.
+b) En el área marítima de la X Región: Bacaladillo o Mote, Bonito, Cabinza, Cochinilla, Cojinoba del sur, Dorado, Machuelo o Tritre, Palometa, Roncacho, Sardina común, Sardina española, Sierra.
+c) En el área marítima comprendida entre el límite norte de la X Región y el paralelo 41°28,6' L.S.: Merluza de tres aletas.
+Deniégase la autorización solicitada para ampliar actividades pesqueras extractivas respecto de las áreas y especies no mencionadas en la presente resolución, por configurarse la causal denegatoria prevista en el artículo 19 letra e) de la Ley General de Pesca y Acuicultura.
