@@ -1,0 +1,1 @@
+Determínase la aplicación del puntaje máximo CAS Regional de corte, ascendente a 563 puntos, para las selecciones que se efectúen en el próximo llamado a postulación a concurso público para el otorgamiento de subsidios habitacionales en la modalidad Fondo Concursable para Proyectos Habitacionales Solidarios.
