@@ -1,0 +1,2 @@
+Artículo 6º. Las disposiciones del PRSBE se aplicarán exclusivamente dentro del Area Urbana de la localidad de Bahía El Encanto graficada en el Plano PRS 01/98.
+En el resto del territorio comunal regirán las disposiciones del Plan Regulador Comunal de Puyehue para las áreas urbanas; del D.L. 3.516 de 1980 de Agricultura sobre División de Predios Rústicos en las áreas rurales y las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza.

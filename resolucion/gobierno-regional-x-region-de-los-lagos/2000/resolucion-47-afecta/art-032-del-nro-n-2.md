@@ -1,0 +1,1 @@
+Artículo 32. Los cierros interiores y exteriores entre propiedades deberán ser siempre verdes y sólo podrán estructurarse en base a rollizos, elementos de madera similares y/o alambre galvanizado o plastificado liso.
