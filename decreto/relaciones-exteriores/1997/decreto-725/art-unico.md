@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Básico sobre Cooperación Técnica y Económica, suscrito entre los Gobiernos de la República de Chile y de la República Federal de Alemania el 15 de marzo de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
