@@ -1,0 +1,1 @@
+Artículo 14º.- La beca sólo podrá otorgarse durante un período de años no superior al de la duración normal de la carrera, con un máximo de cinco años, contados desde la primera adjudicación de la misma.

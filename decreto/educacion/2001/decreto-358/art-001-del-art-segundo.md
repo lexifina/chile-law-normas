@@ -1,0 +1,3 @@
+Artículo 1º.- Las normas del presente decreto regularán la asignación de becas para estudiantes destacados que ingresen a carreras de Pedagogía, en adelante "las becas".
+Se entenderá por carreras de Pedagogía, para los efectos del presente decreto, los programas de estudios de Pedagogía conducentes a un título profesional de la Educación, según lo dispuesto en la ley Nº 19.070 y en la ley Nº 18.962, Orgánica Constitucional de Enseñanza.
+Las becas sólo podrán hacerse efectivas en carreras regulares de Pedagogía, impartidas por instituciones de educación superior reconocidas oficialmente por el Estado y que tengan, a lo menos, tres años de funcionamiento a la fecha, excluyéndose los programas especiales de titulación.

@@ -1,0 +1,2 @@
+Artículo 17º.- La supervigilancia de la asignación y uso de los recursos destinados a becas corresponderá a la División de Educación Superior del Ministerio de Educación, la que impartirá las instrucciones pertinentes.
+Para los efectos señalados en el inciso anterior, el Ministerio de Educación impartirá instrucciones a las instituciones de educación superior que reciban estudiantes beneficiados, acerca del sistema de seguimiento de los becarios e información de sus resultados a dicho Ministerio.
