@@ -1,0 +1,1 @@
+Tercero: La presente modificación comenzará a regir a contar de la publicación en el Diario Oficial, entendiéndose que el resto de los derechos estipulados en la ordenanza local aprobada por D.A. Nº 57 del 20.01.89 y sus posteriores modificaciones, se mantienen vigentes.
