@@ -1,0 +1,1 @@
+Artículo 4.o- Las personas que soliciten subsidio o ampliación del mismo antes de la vigencia del régimen de trabajo mínimo asegurado, de acuerdo con lo prevenido en el artículo 37.o del decreto ley, podrán acogerse a dicho régimen dentro del plazo de treinta días contado desde la fecha de vigencia del reglamento respectivo.
