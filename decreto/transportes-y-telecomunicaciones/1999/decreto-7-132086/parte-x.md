@@ -1,0 +1,1 @@
+Sustitúyese, en el artículo 5º del decreto supremo Nº 1 de 1994, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la expresión ''servicios urbanos y rurales de transporte público'' por ''servicios urbanos, rurales e interurbanos de transporte público''.
