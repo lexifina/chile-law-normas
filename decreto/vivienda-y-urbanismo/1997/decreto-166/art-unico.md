@@ -1,0 +1,10 @@
+Artículo único: Modifícase el D.S. Nº 63 (V. y U.), de 1997, en la siguiente forma:
+1.- Agrégase el siguiente inciso segundo a su artículo 2º:
+"Los contratistas con inscripción vigente en el Registro Nacional de Contratistas regulado por el D.S.
+Nº 127 (V. y U.), de 1977, en cualquiera de sus categorías y especialidades relacionadas con la materia del presente decreto, podrán inscribirse en el Registro a que se refiere el artículo anterior, para lo cual se entenderá que cumplen con los requisitos exigidos por este reglamento, siendo suficiente para ello la presentación de la solicitud de inscripción correspondiente.".
+2.- Reemplázase en el artículo 6º la locución "cuando acrediten experiencia en la construcción de viviendas sociales en las que se hayan aplicado y cobrado subsidios regulados por los decretos indicados en el artículo 2º", por la expresión "cuando acrediten experiencia en la construcción de viviendas contratadas por el Serviu o de viviendas en las que se hayan aplicado y cobrado subsidios habitacionales correspondientes a cualquiera de los sistemas que operan a través de los Serviu".
+3.- Agrégase el siguiente inciso segundo al artículo 6º
+"Los contratistas inscritos en cualquier categoría del Registro Nacional de Contratistas regulado por el D.S. Nº 127 (V. y U.), de 1977, que soliciten su inscripción en el registro a que se refiere el presente decreto, serán inscritos en éste en primera categoría.".
+4.- Sustitúyese en el artículo 7º la locución "Certificados de experiencia.", por la expresión "Certificados de experiencia emitidos por el Serviu.".
+5.- Agrégase el siguiente inciso tercero al artículo 12:
+"Del mismo modo, las sanciones que se apliquen al constructor en el registro regulado por el presente reglamento, se harán extensivas a las inscripciones que mantenga en el Registro Nacional de Contratistas regulado por el D.S. Nº 127 (V. y U.), de 1977, y las aplicará el Secretario Ministerial de Vivienda y Urbanismo de la región en que éste está inscrito.".
