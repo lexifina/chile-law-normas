@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los servicios prestados por el teniente-coronel graduado de la época de la Independencia, don Ignacio Díaz Valdes, auméntase a sesenta pesos mensuales el montepío de que disfrutan sus hijas doña Mariana i doña Quiteria Díaz Valdes".
