@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a dos mil cuatrocientos pesos ($ 2,400) la pension anual concedida por lei número 1,131, de 16 de Diciembre de 1898, a las nietas solteras de don Antonio García Reyes, señoritas María Amelia, Ines, Carolina i Filomena García Cordovez.
