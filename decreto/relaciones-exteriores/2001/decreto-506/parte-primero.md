@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de Chile decide dar estricto y fiel cumplimiento a la resolución 1372, de 28 de septiembre de 2001, del Consejo de Seguridad de la Organización de las Naciones Unidas, por la cual pone fin, con efecto inmediato, a las medidas relativas a la República del Sudán establecidas en las resoluciones 1054 y 1070, ambas de 1996, del citado Consejo.
