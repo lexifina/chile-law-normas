@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a la Sra. Delegada Provincial de Santiago, de la Intendencia de la Región Metropolitana, para el uso privativo del vehículo individualizado en el artículo anterior en el desempeño de sus funciones, el cual podrá guardar en su domicilio particular adoptando los resguardos procedentes.
