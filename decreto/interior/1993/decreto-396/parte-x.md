@@ -1,0 +1,1 @@
+Rectifícase el nombre del menor beneficiado mediante Decreto Supremo N° 1757, de fecha 29 de Diciembre de 1992, de Interior, en el sentido de dejar establecido que su verdadero nombre es Pablo Andrés Zúñiga Zúñiga y no como erróneamente se consignó en el citado documento.
