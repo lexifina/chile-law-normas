@@ -1,0 +1,1 @@
+1°.- Prohíbese el tránsito de Camiones, en la Ruta M 30 L, Cruce Loma Las Tortillas hasta la ciudad de Constitución, los días Domingos entre las 18,00 y 22,00 Hrs. desde el 01 de Enero hasta el 03 de Marzo de 1991.
