@@ -1,1 +1,0 @@
-Artículo 50º.- Para los fines señalados en el artículo anterior, el Servicio Nacional de Salud, deberá autorizar previamente a cada Laboratorio de Producción Químico Farmacéutico el uso de la o las claves que le correspondan y sus modificaciones, y llevará un rol oficial de inscripción de ellas.
