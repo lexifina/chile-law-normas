@@ -1,6 +1,6 @@
 # Decreto 320 de 1994, Ministerio del Interior: ENCOMIENDA FUNCION DE COORDINACION A MINISTRO QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=12319&idVersion=1994-03-23>
-- Date: 1994-03-23 (LeyChile (BCN), versión «Texto Original» vigente desde el 23 de marzo de 1994 (1994-03-23); publicada en el Diario Oficial el 23 de marzo de 1994, promulgada el 15 de marzo de 1994)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=12319&idVersion=2003-11-04>
+- Date: 2003-11-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de noviembre de 2003 (2003-11-04))
 - Text layer: html
 - Units: 1
