@@ -1,0 +1,4 @@
+LEY NUM. 19124
+CREA CARGOS QUE INDICA EN CORTE DE APELACIONES DE SAN MIGUEL E INTRODUCE MODIFICACIONES AL CODIGO ORGANICO DE TRIBUNALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
