@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, a la viuda e hijos menores del ex-oficial de la Redacción de Sesiones de la Cámara de Senadores, don Tomás A. Mesías, una pensión anual de dos mil cuatrocientos pesos ($ 2,400), de la que disfrutarán conforme a la Ley de Montepío Militar.
