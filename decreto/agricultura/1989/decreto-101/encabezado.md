@@ -1,0 +1,4 @@
+ASIGNA USO DE VEHICULOS QUE INDICA, AUTORIZA CIRCULACION EN DIAS QUE SEÑALA Y EXIME DE USO DE DISCO DISTINTIVO
+Santiago, 11 de Julio de 1989.- Hoy se decretó lo que sigue:
+Núm. 101.- Visto: El oficio No. 4273, de 1989 del Servicio Agrícola y Ganadero; el decreto ley No. 799, de 1974; el decreto con fuerza de ley No. 12-2345, de 1979, del Ministerio del Interior; el artículo 32°, No. 8, de la Constitución Política del Estado, y Considerando: Que, para el mejor cumplimiento de las funciones de control fito y zoosanitario que corresponden al Servicio Agrícola y Ganadero, es conveniente asignar determinados vehículos a la Gerencia General y a la Fiscalía de ese Servicio, autorizar su circulación en los días Sábados en la tarde, Domingos y festivos y excluirlos de la exigencia de usar disco distintivo.
+Decreto:
