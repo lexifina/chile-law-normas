@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA Y EXIME USO DE DISCO DISTINTIVO
+Santiago, 2 de abril de 1996.- Hoy se decretó lo que sigue:
+Núm. 105 exento.- Visto: lo dispuesto en los artículos, 1°, 2° y 3° del Decreto Ley N° 799, de 1974, modificado por el Decreto con Fuerza de Ley N° 12-2.345, de 1979, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República; el Decreto N° 654, de 1994, del Ministerio del Interior y sus modificaciones y el Oficio Ord. N° 143, de 13 de febrero del año en curso, de la Fiscalía Nacional de Quiebras,
+Considerando: Que por la naturaleza de las funciones que deben desempeñarse en la Fiscalía Nacional de Quiebras, es de imprescindible necesidad que el vehículo asignado a ese Servicio el que se detalla más adelante, pueda mantenerse en circulación los días sábados, domingos y festivos, como asimismo, se le exima de la obligación de usar el disco distintivo fiscal, Decreto:
