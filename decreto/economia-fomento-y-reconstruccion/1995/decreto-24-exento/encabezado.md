@@ -1,0 +1,8 @@
+ESTABLECE VEDA BIOLOGICA DE ANCHOVETA EN AREA Y PERIODO QUE INDICA
+Núm. 24 exento.- Santiago, 13 de Enero de 1995.
+Visto: Lo informado por el Departamento de Pesquerías de esta Subsecretaría de Pesca, en su Memorándum Técnico N° 09, de 13 de enero de 1995; lo comunicado al Consejo Zonal de Pesca de la I y II Regiones, mediante Oficio (D.D.P.) N° 50 de 13 de enero de 1995, de la Subsecretaría de Pesca; lo establecido en el artículo 32 N° 8 de la Constitución Política de la República; lo dispuesto en el D.S. N° 654, de 1994, del Ministerio del Interior; las Resoluciones N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; lo dispuesto en el D.F.L. N° 5, de 1983; lo dispuesto en la Ley N° 18.892 y su modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el Decreto Exento N° 216, de 1994, del Ministerio de Economía, Fomento y Reconstrucción.
+C o n s i d e r a n d o:
+Que es necesario establecer una veda biológica para el recurso anchoveta (Engraulis ringens) con el objeto de proteger esta especie durante el período máximo de reclutamiento en la zona de 5 millas marinas costeras comprendidas entre el límite norte de la República y el paralelo 20°00'L.S.
+Que el período y área marítima antes mencionada podrá extenderse hasta el Mar Territorial y la Zona Económica Exclusiva de acuerdo a la evolución del índice de reclutamiento del recurso Anchoveta.
+Que esta medida de conservación se ha comunicado al Consejo Zonal de Pesca de la I y II Regiones.
+D e c r e t o:
