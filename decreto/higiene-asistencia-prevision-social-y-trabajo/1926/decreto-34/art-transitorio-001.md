@@ -1,0 +1,1 @@
+1.o El Presidente de la República, podrá, dentro del plazo de cinco años introducir en el Reglamento definitivo las modificaciones que aconseje la práctica, y aprobar las tablas de desarrollo de las pensiones de retiro, conforme a los cálculos matemáticos que se hagan.
