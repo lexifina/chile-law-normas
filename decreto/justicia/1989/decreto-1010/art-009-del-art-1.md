@@ -1,0 +1,1 @@
+ARTICULO 9° Toda persona que solicite un pasaporte al Servicio de Registro Civil e Identificación, deberá exhibir su cédula nacional de identidad al día, lo mismo que la de cada uno de sus acompañantes para el caso de un pasaporte familiar.

@@ -1,0 +1,2 @@
+"ARTICULO 1° Pasaporte es un documento público que el Gobierno otorga a sus nacionales, por intermedio de sus organismos competentes, cuando éstos deban viajar al exterior o se encuentren en territorio de un país extranjero.
+Para entrar o salir del país se requiere estar provisto de un pasaporte válido, o de los documentos que en su reemplazo establezcan las leyes, los reglamentos o los convenios internacionales.
