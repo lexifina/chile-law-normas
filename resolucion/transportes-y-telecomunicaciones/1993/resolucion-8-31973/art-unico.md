@@ -1,0 +1,1 @@
+Artículo único: Prorrógase el plazo establecido en la letra b) del N°3 de la Resolución Exenta N° 976, de esta Secretaría Regional, publicada en el Diario Oficial de 17 de Diciembre de 1992, hasta el 31 de Agosto de 1993.
