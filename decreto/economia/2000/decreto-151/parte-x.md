@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 27 de marzo de 2000, presentada por D. Walter Gómez Bernal (RUT Nº 7.000.538-7) al cargo de Secretario Regional Ministerial de Economía en la XI Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Gómez Bernal no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
