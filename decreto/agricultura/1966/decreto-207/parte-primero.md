@@ -1,0 +1,1 @@
+Primero.- Créase el Parque Nacional de Turismo "Laguna de los Cisnes", en los terrenos correspondientes a los siete islotes ubicados dentro de la Laguna de los Cisnes, plano N.o 14, Colonia Laguna de los Cisnes, comuna de Porvenir, departamento de Ultima Esperanza, provincia de Magallanes. Los terrenos que forman el Parque Nacional indicado tienen una cabida de 25.30 hectáreas.
