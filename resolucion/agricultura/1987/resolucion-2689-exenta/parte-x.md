@@ -1,0 +1,2 @@
+1.- A contar del 01 de Octubre de cada año hasta el 15 de Mayo del año siguiente, todo traslado de ganado biungulado, en las regiones V, Región Metropolitana, VI, VII, VIII y IX, deberá efectuarse mediante transporte en vehículos que puedan ser lavados y desinfectados y que el piso no permita el escurrimiento de líquidos y fecas.
+2.- Sin perjuicio de lo dispuesto en el numerando anterior, en las regiones citadas se permitirá el arreo de animales biungulados sólo en aquellas zonas que por sus condiciones topográficas no sea posible el transporte en vehículo.
