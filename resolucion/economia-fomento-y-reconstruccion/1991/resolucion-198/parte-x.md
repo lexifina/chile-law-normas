@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Trabajadores Regional Minera Península de Camau Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros del Notario Público Titular de la Cuarta Notaría de Santiago, don Eduardo Pinto Peralta, bajo el número cuatro, con fecha 04 de Noviembre de 1991.
