@@ -1,8 +1,0 @@
-ESTABLECE RUTEOS DE LLEGADAS Y SALIDAS PARA EMPRESAS DE BUSES QUE OPERAN EN RODOVIARIOS UBICADOS EN COMUNA DE ESTACION CENTRAL Y TERMINAL LOS HEROES DE COMUNA DE SANTIAGO
-Núm. 34 exenta.- Santiago, 24 de enero de 2001.- Visto: lo dispuesto en el artículo primero de la Constitución Política de la República; ley 18.290 de Tránsito y ley Nº 18.059; y los DS Nº 255/82 y 212/92 ambos del Ministerio de Transportes y Telecomunicaciones.
-Considerando:
-1) Los informes Nºs 135/186 de 18/01/2001; 2005/00023/2001 de 09/01/2001 y 43 ingresado a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones el 22/01/2001, de la I. Municipalidad de Santiago, la I. Municipalidad de Estación Central y Carabineros de Chile, respectivamente.
-2) Que debido a la alta demanda de viajes que se produce especialmente en la temporada estival, y a pesar de existir en la actualidad un ruteo establecido para la llegada y salida de buses, se ha detectado congestión y saturación de algunas vías lo que hace necesario introducir las correcciones adecuadas a fin de superar los problemas planteados.
-3) Que por lo tanto resulta necesario, a fin de garantizar un adecuado ordenamiento de los flujos de buses que operan en los terminales San Borja, Alameda Tur Bus, Alameda Pullman Bus, Estación Central y Los Héroes, asignar nuevos ruteos de salida y llegada en los recintos antes mencionados.
-4) Que la asignación de ruteos a que se hace alusión en el considerando anterior, permitirá optimizar la operatividad vial y las condiciones de tránsito en torno a los mencionados terminales de buses.
-R e s u e l v o:
