@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Armando Orfali Bejer, RUN 2.181.450-4, en el cargo de Secretario Ministerial de Salud de la I Región Tarapacá, grado 4° E.U., 40% de asignación de responsabilidad superior y 80% de asignación profesional, correlativo 90, en calidad de titular en el Ministerio de Salud, a contar del 18 de Julio de 1986.
+2.- Declárase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente a los Items 2101-001, 21-02-006 y 21-02-002 del Presupuesto del Ministerio de Salud.
