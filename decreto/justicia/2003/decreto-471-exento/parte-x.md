@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Carlos Lazo Frías", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de abril de 2002 y 7 de marzo de 2003, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
