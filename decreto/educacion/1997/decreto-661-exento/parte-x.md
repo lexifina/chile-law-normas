@@ -1,0 +1,1 @@
+Por Decreto exento Nº 661 de fecha 13 de junio de 1997 del Ministerio de Educación, se reemplazaron a contar del año 1997 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Chileno Británico de Cultura, que fueran aprobadas por Decreto exento de Educación Nº 286 de 1993.
