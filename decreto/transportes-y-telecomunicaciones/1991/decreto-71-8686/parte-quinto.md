@@ -1,0 +1,1 @@
+Artículo Quinto: La asignación compensatoria excepcional prevista en el artículo 5° de la Ley N° 19.040 deberá ser pagada por el Servicio de Tesorerías con cargo al item 50-01-03-24-30-003 de la partida Tesoro Público del Presupuesto del año 1991.
