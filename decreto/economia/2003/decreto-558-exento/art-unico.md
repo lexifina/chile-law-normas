@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 326 del 2003 del Ministerio de Economía, Fomento y Reconstrucción, que estableció un área de manejo y explotación de recursos bentónicos en el sector denominado Abtao de la II Región, en el sentido de sustituir en su vértice C la expresión "70°32'59,35" por la expresión "70°31'59,35".
