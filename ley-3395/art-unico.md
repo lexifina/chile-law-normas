@@ -1,0 +1,1 @@
+"Artículo único.- Elévase, por gracia, a ciento veinticinco pesos ($ 125) la pension mensual de montepío de que actualmente disfrutan la viuda e hijos del capitan de Ejército, don Francisco Javier Lira Errázuriz".
