@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese conjuntamente con el texto de la Ordenanza Local aprobada, que se considerará como parte integrante del presente decreto.- GABRIEL GONZALEZ V.- Ernesto Merino Segura.
