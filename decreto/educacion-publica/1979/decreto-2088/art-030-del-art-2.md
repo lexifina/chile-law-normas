@@ -1,0 +1,1 @@
+Artículo 30º- Las situaciones no previstas en el presente Reglamento, serán resueltas por la Dirección de Educación, con informe de la Secretaría Regional Ministerial de Educación respectiva, que deberá proponer la posible solución.

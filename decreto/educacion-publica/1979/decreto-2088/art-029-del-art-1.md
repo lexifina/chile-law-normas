@@ -1,0 +1,1 @@
+Artículo 29º- La coordinación técnica y supervisión general del presente Reglamento, corresponderá a la Dirección de Educación. La coordinación técnica y la supervisión a nivel regional, serán de responsabilidad de las Secretarías Regionales Ministeriales de Educación.

@@ -1,0 +1,2 @@
+Artículo 10º- Las calificaciones deberán ser registradas en el Libro de Clases y dadas a conocer al alumno en el momento de ser colocadas.
+Los profesores que asignen calificaciones semestrales inferiores a 4,0, deberán informar por escrito al profesor jefe sobre las causas del bajo rendimiento de los alumnos en su asignatura, a fin de que se adopten medidas que permitan una adecuada atención de los afectados.

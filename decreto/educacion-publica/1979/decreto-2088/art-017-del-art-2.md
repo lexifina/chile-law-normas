@@ -1,0 +1,1 @@
+Artículo 17º- Los alumnos y apoderados serán informados anticipadamente sobre el coeficiente que se asignará a las calificaciones de las respectivas pruebas. La comunicación será dada por el profesor de la asignatura que corresponda.

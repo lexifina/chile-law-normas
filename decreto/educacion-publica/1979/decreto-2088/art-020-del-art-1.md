@@ -1,0 +1,3 @@
+Artículo 20º- Para ser promovidos, los alumnos deberán asistir, a lo menos, al 80% de las clases y actividades establecidas en el Calendario Escolar Anual.
+No obstante, para aquellos establecimientos educacionales ubicados en zonas geográficas de condiciones climáticas adversas, la Secretaría Regional Ministerial de Educación respectiva podrá fijar un porcentaje de asistencia inferior al señalado.
+Sin embargo, el Jefe del establecimiento, previo informe del Consejo General de Profesores o del Consejo de Profesores de Curso, según corresponda, y del Departamento de Orientación, si lo hubiere, podrá eximir del requisito de asistencia a los alumnos que hayan faltado por enfermedad o fuerza mayor debida y oportunamente justificados.

@@ -1,0 +1,2 @@
+Artículo 4º- El profesor jefe deberá entregar a los apoderados, a lo menos, dos veces en cada semestre, una información de la asistencia y de todas las calificaciones parciales obtenidas por los alumnos de su curso hasta la fecha de la información.
+Además, informará al Consejo de Profesores de Curso, a mediados y fines de cada semestre, sobre el comportamiento y rendimiento de los alumnos de su curso, con el objeto de que se analicen los casos especiales y se determine el tratamiento pedagógico que corresponda.

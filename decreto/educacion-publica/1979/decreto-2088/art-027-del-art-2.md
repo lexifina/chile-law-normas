@@ -1,0 +1,1 @@
+Artículo 27º- En el período de duración de los estudios de la Educación Media Técnico-Profesional, los alumnos podrán repetir curso hasta dos veces. Esta repitencia no podrá corresponder a un mismo curso, salvo que sea por motivo de salud, debidamente y oportunamente justificados ante el Jefe del establecimiento educacional, que resolverá sobre el particular.

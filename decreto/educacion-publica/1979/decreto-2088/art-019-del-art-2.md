@@ -1,0 +1,1 @@
+Artículo 19º- Tanto en los establecimientos fiscales como particulares, la Prueba Global será administrada por el profesor del respectivo curso y asignatura o especialidad. Para este efecto, el profesor deberá poseer el título que lo habilite en la asignatura o especialidad correspondiente, o, haberla desempeñado a lo menos, 10 años.
