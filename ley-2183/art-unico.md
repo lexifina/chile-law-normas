@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los servicios prestados durante la guerra contra el Perú i Bolivia, por la cantinera doña Mercedes Devia, viuda de González, concédesele, por gracia, una pension anual de trescientos sesenta pesos ($ 360) en vez de la que actualmente disfruta".
