@@ -1,0 +1,1 @@
+Por resolución Nº 1.538, de 25 de julio de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200111268 presentada por INVERSIONES CONCOTO LIMITADA, para un centro de cultivo ubicado en Estero Sin Nombre, Isla Jechica, XI Región.
