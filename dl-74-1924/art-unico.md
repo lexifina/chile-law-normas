@@ -1,0 +1,1 @@
+Artículo único. -Los sumas que se consuitan en los diversos ítem de las partidas 12 y 13 del Presupuesto del Interior, corresponderán al del Departamento de Vias y Obras Públicas, y serán decretadas por ese Departamento.
