@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jorge Prado Aránguiz, Ministro de Agricultura.- Alvaro Larenas Letelier, Capitán de Navío, Ministro de Minería subrogante.- Winston Chinchón Bunting, Ministro de Salud.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Patricio Carvajal Avila, Subsecretario de Agricultura subrogante.
