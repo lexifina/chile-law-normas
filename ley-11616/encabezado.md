@@ -1,0 +1,4 @@
+Ley núm. 11.616
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., AL MATERIAL QUE INDICA, DESTINADO AL CUERPO DE VOLUNTARIOS 'BOTE SALVAVIDAS' DE VALAPARAISO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
