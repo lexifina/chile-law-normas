@@ -1,0 +1,6 @@
+# Resolución 273 de 1996, Ministerio de Hacienda: APRUEBA REFORMA DE ESTATUTOS DE ISE COMPAÑIA DE SEGUROS DE VIDA S.A.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38695&idVersion=1996-11-21>
+- Date: 1996-11-21 (LeyChile (BCN), versión «Única» vigente desde el 21 de noviembre de 1996 (1996-11-21); publicada en el Diario Oficial el 21 de noviembre de 1996, promulgada el 29 de octubre de 1996)
+- Text layer: html
+- Units: 1
