@@ -1,15 +1,15 @@
 1.- Las materias que a continuación se señala serán suscritas por las autoridades que en cada caso se indican, con la fórmula "Por Orden del Presidente":
 MINISTRO DE EDUCACION
 MATERIA
-1.- Nombramiento en cualquier calidad, reincorporaciones o contrataciones del personal del Ministerio y servicios dependientes, en empleos que tengan asignados o se encuentren asimilados a las categorías de las Plantas Directivas, Profesionales y Técnicas, del Ministerio de Educación, con exclusión de las tres primeras y autorización para proveer las vacantes (artículo 74º, ley 15.575) respecto de este personal.
-2.- Contrataciones sobre la base de honorarios cuyo monto total sea igual o superior a 48 sueldos vitales mensuales, escala A) del departamento de Santiago o que correspondan a una suma mensual igual o superior a 4 sueldos vitales mensuales.
-3.- Petición y aceptación de renuncia, destitución, término anticipado del contrato, caducidad de nombramiento, declaración de vacancia de cargos y, en general, expiración de funciones del personal a que se refieren los Nos. 1 y 2.
-4.- Permutas que comprendan al personal señalado en el Nº 1, siempre que los permutantes sean funcionarios del mismo Ministerio. En caso contrario, se aplicarán las normas contenidas en el artículo 34º del DFL. 338, de 1960.
-5.- Determinación de las fianzas que debe rendir, en conformidad a las leyes y reglamentos vigentes, el personal señalado en el Nº 1, sin perjuicio de la intervención de la Contraloría General, en su caso.
-6.- Destinaciones contempladas en el artículo 35º inciso 2º del DFL. 338, de 1960, respecto de todo el personal del Ministerio y servicios dependientes, sin perjuicio, en este caso, de la firma del Ministro del Interior.
-7.- Comisiones de servicio y de estudio en el extranjero o como beneficiarios de becas (artículos 148º y 149º del DFL. 338 de 1960) del personal del Ministerio y de sus servicios dependientes, salvo las tres primeras categorías de las Plantas Directivas, Profesionales y Técnicas, sin perjuicio de las firmas de los Ministros de Hacienda y de Relaciones Exteriores, cuando proceda.
-8.- Comisiones de servicios, fuera del Ministerio y dentro del país, del personal de las categorías de las Plantas Directivas, Profesionales y Técnicas del Ministerio y servicios dependientes, con excepción de las tres primeras categorías.
-9.- Permisos sin goce de remuneraciones para trasladarse al extranjero del personal de las categorías de las Plantas Directivas, Profesionales y Técnicas del Ministerio y servicios dependientes (artículo 91º, inciso 3º, letra b), del DFL. 338, de 1960).
+1.- DEROGADO.
+2.- DEROGADO.
+3.- DEROGADO.
+4.- DEROGADO.
+5.- DEROGADO.
+6.- DEROGADO.
+7.- DEROGADO.
+8.- DEROGADO.
+9.- DEROGADO.
 10.- Nombramiento de Comisiones Asesoras; fijación y ampliación de los plazos para el cumplimiento de sus cometidos.
 11.- Otorgamiento de carácter educativo a los espectáculos y publicaciones.
 12.- Concesión de préstamos en conformidad a la ley 11.766.
@@ -20,17 +20,17 @@ MATERIA
 17.- Aprobación de reglamentos de evaluación, promoción y titulación de alumnos, de las diferentes modalidades de la enseñanza.
 SUBSECRETARIO DE EDUCACION
 MATERIA
-1.- Nombramientos en cualquier calidad, reincorporaciones o contrataciones de funcionarios en empleos que tengan asignados o se encuentren asimilados a los grados de la Planta Directiva, Profesional y Técnica y de todo el personal de la Planta Administrativa, de la Secretaría y Administración General.
-2.- Autorización para proveer vacantes (artículo 74º ley 15.575), respecto del personal señalado en el Nº 1 de la Planta de Servicios de la Secretaría y Administración General.
-3.- Contrataciones sobre la base de honorarios cuyo monto total sea inferior a 48 sueldos vitales mensuales, escala A) del departamento de Santiago o que correspondan a una suma mensual inferior a 4 sueldos vitales mensuales.
-4.- Petición y aceptación de renuncia, destitución, término anticipado del contrato, caducidad del nombramiento, declaración de vacancia de cargos y, en general, expiración de funciones del personal a que se refieren los Nos. 1 y 3, cuando proceda.
-5.- Permutas que comprendan al personal antes señalado, siempre que los permutantes sean funcionarios del Ministerio. En caso contrario se aplicarán las normas contenidas en el artículo 34º del DFL. 338, de 1960.
-6.- Comisiones de servicio, fuera del Ministerio y dentro del país, del personal de los grados de las Plantas Directivas, Profesionales y Técnicas y de todo el personal de las Plantas Administrativas y de Servicios del Ministerio y Servicios dependientes.
-7.- Determinación de las fianzas que el personal dependiente de la Secretaría y Administración General, con excepción del de las categorías de la Planta Directiva, Profesional y Técnica, deberá rendir con arreglo a las leyes y reglamentos vigentes, sin perjuicio de la intervención de la Contraloría General, en su caso.
-8.- Permisos sin goce de remuneraciones para trasladarse al extranjero del personal de los grados de la Planta Directiva, Profesional y Técnica y de todo el personal de las Plantas Administrativas y de Servicios de la Secretaría y Administración General, (artículo 91º, inciso 3º, letra b) del DFL. 338, de 1960).
-9.- Permisos sin goce de remuneraciones, por motivos particulares, dentro del país, del personal de la Secretaría y Administración General (artículo 91, inciso 3º, letra a) del DFL. 338, de 1960).
-10.- Reconocimiento de servicios prestados en el Ejército, ley 11.133, del personal del Ministerio de Educación y Servicios dependientes.
-11.- Ratificación de los servicios prestados en la Educación Particular.
+1.- DEROGADO.
+2.- DEROGADO.
+3.- DEROGADO.
+4.- DEROGADO.
+5.- DEROGADO.
+6.- DEROGADO.
+7.- DEROGADO.
+8.- DEROGADO.
+9.- DEROGADO.
+10.- DEROGADO.
+11.- DEROGADO.
 12.- Autorización para efectuar trabajos extraordinarios y disponer su pago sin perjuicio de la firma del Subsecretario de Hacienda.
 13.- Todas las demás materias que se relacionan con el personal de la Secretaría y Administración General no contempladas expresamente en las delegaciones del presente decreto. El Subsecretario podrá delegar en los funcionarios del Ministerio que designe, la firma de las providencias, de mero trámite.
 14.- Reconocimiento de la calidad de cooperador de la función educacional del Estado.
