@@ -1,1 +1,1 @@
-Art. 339. Las medidas indicadas en los artículos anteriores se aplicarán sin perjuicio de la responsabilidad personal que cabe a los armadores, propietarios o agentes de las naves por las multas que a ésta se impusieren.
+Art. 339. Las medidas indicadas en los artículos anteriores se aplicarán sin perjuicio de la responsabilidad personal que cabe a los armadores, propietarios o agentes de las naves por las multas que a ésta o a su Capitán y tripulación se impusieren.
