@@ -1,0 +1,3 @@
+CONCEDE NUEVO PLAZO HASTA EL 29 DE DICIEMBRE DE 1970 AL SEÑOR PRESIDENTE DE LA REPUBLICA FIN HACER USO FACULTAD ESTABLECIDA EN ART. 2° DE LA LEY N.o 17.378
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
