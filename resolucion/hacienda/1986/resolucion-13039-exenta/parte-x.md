@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado. Autorízase a la empresa Consorcio Nieto S.A.C.I., RUT. No. 91.959.000-9, para excepcionarse del sistema de retención del Impuesto al Valor Agregado, por parte de los fabricantes, distribuidores y mayoristas o importadores de cigarros, cigarrillos y tabacos manufacturados. Por lo tanto, el ocurrente deber emitir boletas o facturas, según sea el caso, por las ventas de dichos productos, ya que sus operaciones quedan incorporadas al régimen general del DL No. 825, de 1974, sobre Impuesto a las Ventas y Servicios.
+La presente autorización tendrá vigencia a contar del día primero del mes siguiente al de su publicación en el Diario Oficial, según lo dispone la resolución No.
+1.086, de 1978, y tendrá validez mientras a juicio del Servicio, se cumplan las obligaciones estipuladas.
+Publíquese en el Diario Oficial el texto integro de esta resolución, de cuenta y costo de la firma interesada.
