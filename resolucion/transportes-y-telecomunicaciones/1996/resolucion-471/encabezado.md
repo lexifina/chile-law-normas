@@ -1,0 +1,4 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 471 exenta.- Santiago, marzo 21 de 1996.-Vistos: El D.F.L. N° 10, de 1981, y el Decreto N° 2 de 1996, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, las Resoluciones Exentas N° 463 y N° 464 ambas de 1996 de la Empresa; la necesidad de fijar tarifas especiales y rebajadas a los productos de carácter intrarregional de octava y décima región, dentro de la política de descuentos por grandes volúmenes de la Empresa; la Resolución Exenta N° 124 de 1996 de esta Empresa de Correos de Chile; los Acuerdos N° 013/96 del 01 de febrero de 1996 y 023/96 del 29 de febrero de 1996, del Directorio de la Empresa; la Resolución N° 55 de 1992, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las Resoluciones N° 233 de 1994 y N° 1861 de 1995 ambas de la Empresa de Correos de Chile, vengo en
+dictar la siguiente:
+R e s o l u c i ó n:
