@@ -1,0 +1,1 @@
+Artículo único.- Modifícase, a contar del 01 de Octubre de 1987, el artículo 1° del decreto supremo de Economía, Fomento y Reconstrucción No. 239, de 1986, en el sentido de sustituir el guarismo "14.0" por "15,6".
