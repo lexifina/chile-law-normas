@@ -1,0 +1,2 @@
+ARTICULO PRIMERO.- Autorízase al Presidente de la República, para poner a disposicion del Instituto de Hijiene, con imputacion al ítem 3,765 del Presupuesto del Ministerio del Interior, la suma de cinco mil pesos ($ 5,000), que se invertirá en instalar un servicio de preparacion del serum antitífico.
+Se le autoriza igualmente para invertir con imputacion al mismo ítem, la cantiadad de dos mil pesos ($ 2,000), para instalar el servicio de preparacion del serum Danys.
