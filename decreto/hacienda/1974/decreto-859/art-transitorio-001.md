@@ -1,2 +1,1 @@
-Artículo 1º transitorio.- Durante el año 1974, las Universidades que no dispongan de ingresos propios suficientes para financiar el costo de la asignación especial, podrán solicitar, de acuerdo con el artículo transitorio del decreto ley Nº 392, los recursos complementarios que les permitan solventar el gasto.
-Las Universidades que se encuentren en este caso, no podrán acordar el pago de asignaciones por un monto total superior al 5% de la cantidad presupuestada para remuneraciones.
+Artículo 1º transitorio.- DEROGADO
