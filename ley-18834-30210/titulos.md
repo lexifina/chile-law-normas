@@ -1,7 +1,8 @@
 TITULO I Normas Generales
 TITULO II De la Carrera Funcionaria
 Párrafo 1° del Ingreso
-Párrafo 2° de la Capacitación
+Párrafo 2° Del Empleo a Prueba
+Párrafo 3º De la Capacitación
 Párrafo 4 De las Calificaciones
 Párrafo 5º De las Promociones
 TITULO III De las Obligaciones Funcionarias
