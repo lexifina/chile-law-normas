@@ -1,0 +1,5 @@
+MODIFICA DECRETO Nº 53, DE 1999
+Santiago, 7 junio 1999.- Hoy se decretó lo que sigue:
+Núm. 94.- Visto: El D.S. Nº 167 (V. y U.), de 1986, y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional para la Atención del Sector Rural; la ley Nº 16.282, cuyo texto refundido fue fijado por D.S. Nº 104, de Interior, de 1977, y sus modificaciones; el artículo 17 del D.L. Nº 539, de 1974; el D.S. Nº 2.456, de Interior, de 1997, publicado en el Diario Oficial del 18 de octubre de 1997, que señala como afectadas por la catástrofe derivada del terremoto acaecido en la IV Región de Coquimbo, las comunas pertenecientes a las provincias que indica, prorrogado por D.S. Nº 2.089, también de Interior, de 1998, publicado en el Diario Oficial del 3 de noviembre de 1998; la resolución exenta Nº 507, de los Ministerios de Hacienda y de Vivienda y Urbanismo, de fecha 18 de febrero de 1999; el artículo 40 de la ley Nº 18.591; el artículo 21 inciso cuarto de la ley Nº 16.391; el D.S.
+Nº 53 (V. y U.), de 1999 y las facultades que me confiere el artículo 32 número 8º de la Constitución Política de la República de Chile,
+D e c r e t o:
