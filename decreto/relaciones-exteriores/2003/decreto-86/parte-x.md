@@ -1,0 +1,2 @@
+1. Reemplázase el artículo 9º del Reglamento de Pasaportes, decreto Nº428 de 1978, de este Ministerio, sustituido por el decreto Nº 509 de 1990, asimismo de este Ministerio, por el siguiente:
+"Artículo 9º.- Están autorizados para otorgar y revalidar los pasaportes a que se refiere el presente decreto, el Subsecretario de Relaciones Exteriores, y el Director y Subdirector de la Dirección Consular y de Inmigración; y, en el exterior los podrán renovar los Jefes de Misiones Diplomáticas de la República, previa consulta al Ministerio de Relaciones Exteriores".
