@@ -1,0 +1,1 @@
+Artículo 260. La solicitud deberá ser acompañada de un estudio preliminar de las obras, que contendrá un croquis de situación, una memoria explicativa, un presupuesto del costo aproximado de las obras y los demás datos necesarios según sea la naturaleza de la merced que se solicita.

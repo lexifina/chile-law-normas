@@ -1,0 +1,1 @@
+Artículo 170. El domicilio de la Junta de Vigilancia será la capital del departamento o de la provincia donde se constituyó judicialmente en conformidad al artículo 164, salvo que los interesados por mayoría de derechos de agua, acuerden otro distinto.

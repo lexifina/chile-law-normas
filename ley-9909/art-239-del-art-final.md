@@ -1,0 +1,7 @@
+Artículo 239. Deberán inscribirse en el Registro de Aguas del Conservador de Bienes Raíces:
+1.o Los títulos constitutivos de una Asociación de Canalistas;
+2.o Los acuerdos y resoluciones ejecutorias que determinen los derechos de cada comunero en las gestiones realizadas ante la justicia ordinaria para la constitución de las Comunidades de Aguas, en conformidad al Párrafo II del Título VI del Libro I de este Código;
+3.o Los documentos que acrediten la alteración de la distribución de los derechos de aprovechamiento sometidos al régimen de Asociación de Canalistas o de Comunidades de Aguas;
+4.o Las escrituras públicas que contengan el decreto de concesión definitiva de una merced a que se refiere el artículo 278, otorgada con posterioridad a la vigencia de este Código;
+5.o Los actos y contratos traslaticios de dominio de los derechos de aprovechamiento a que se refieren los números anteriores, de los derechos inscritos en conformidad al artículo 240 y de los derechos inscritos de acuerdo con la ley N.o 2,139, sobre Asociaciones de Canalistas;
+6.o La trasmisión por causa de muerte de los derechos a que se refiere el número anterior, y 7.o La constitución y la tradición de los derechos reales indicados en los números anteriores. No obstante, la constitución y tradición de las servidumbres sobre aguas se regirán por las disposiciones del decreto común en cuanto no aparezcan modificadas expresamente.

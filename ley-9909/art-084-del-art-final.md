@@ -1,0 +1,4 @@
+Artículo 84. Las cuestiones sobre privilegios o preferencias que aleguen los dueños de derechos de aprovechamiento, no impedirán la formación de la Asociación. El Juez resolverá la forma en que dichos interesados se incorporarán a la Asociación, tomando en cuenta exclusivamente los títulos y antecedentes que hagan valer.
+El Juez ordenará reducir a escritura pública la formación de la Asociación y sus estatutos, y que se sometan a la aprobación del Presidente de la República, quien resolverá, previo informe de la Dirección General de Aguas.
+La escritura deberá ser firmada por el Juez o por la persona que él designe.
+Las resoluciones que se dicten con motivo de la formación de una Asociación de Canalistas se notificarán en la forma prescrita por el artículo 155; sólo serán apelables en lo devolutivo, y no procederá en su contra el recurso de casación.

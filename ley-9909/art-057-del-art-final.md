@@ -1,0 +1,1 @@
+Artículo 57. El derecho de aprovechamiento de aguas medicinales y minero-medicinales se adquirirá en conformidad a las disposiciones de este Código, pero su ejercicio se someterá a las leyes especiales que rijan sobre la materia.

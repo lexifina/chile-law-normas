@@ -1,0 +1,1 @@
+Artículo 75. La producción de derrames estará sujeta a las contingencias del caudal matriz y a las necesidades y distribución o empleo que de las aguas se haga en el predio que las origina, por lo cual no es obligatoria ni permanente, salvo estipulaciones en contrario.
