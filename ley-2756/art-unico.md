@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para espropiar, con arreglo a la lei de 18 de junio de 1857, las propiedades particulares o municipales afectadas por las obras en proyecto para el mejoramiento de los cauces i quebradas de Valparaiso, en un ancho máximum de sesenta metros.
