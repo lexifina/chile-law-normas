@@ -1,0 +1,1 @@
+Desígnase a contar desde la fecha de la presente resolución, a don José Pablo Gómez Meza, RUT Nº 9.044.132-9, como integrante de la Comisión de Lucha contra la Evasión y el Fraude Tributario y Aduanero, creada por la resolución de Hacienda, exenta Nº 455, de 2002, en representación del Ministro de Hacienda, en reemplazo de doña Catalina Bau Aedo.
