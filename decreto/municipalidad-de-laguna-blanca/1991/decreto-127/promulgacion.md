@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia XIIa. Región, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Eleazar Ritter Rodríguez, Alcalde comuna Laguna Blanca.- René Villegas Barría, Secretario Municipal y de la Alcaldía.
