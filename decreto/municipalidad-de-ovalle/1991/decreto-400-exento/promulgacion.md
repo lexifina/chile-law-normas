@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, comuníquese a Sec. Municipal, Dirección de Finanzas y Administración, Sección Feria y Mercado Municipal, Unidad de Control, Asesoría Jurídica, Inspectores Municipales.- Archívese.- Ester Gutiérrez Zepeda, Alcalde Subrogante.- María Godoy Milla. Secretario Municipal Subrogante.
