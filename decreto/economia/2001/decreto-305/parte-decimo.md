@@ -1,0 +1,1 @@
+Artículo décimo.- La concesión queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro que le sean aplicables. El concesionario deberá asimismo dar cumplimiento a las normas técnicas establecidas o que se establezcan en el futuro en conformidad al decreto con fuerza de ley Nº 323, de 1931, del Ministerio del Interior.
