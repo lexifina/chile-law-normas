@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el edificio del Ex Sanatorio Laennec, ubicado en la manzana de Avenida Comercio, calle 2 Sur, calle del Cerro y calle 1 Sur, de la comuna de San José de Maipo, provincia Cordillera, Región Metropolitana, delimitado por el polígono A, B, C, D, A, según se indica en plano adjunto, que forma parte del presente decreto.
