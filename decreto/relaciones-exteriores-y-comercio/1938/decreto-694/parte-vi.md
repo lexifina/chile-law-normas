@@ -1,0 +1,3 @@
+Artículo VI.
+"El Gobierno de cada uno de los dos países podrá nombrar Cónsules Generales, Vice cónsules y otros funcionarios o Agentes Consulares en todos los puertos, ciudades y lugares del otro país, en donde se haya concedido derecho a nombrar representantes consulares a un tercer Estado.
+Dichos funcionarios y agentes consulares disfrutarán después de haber recibido el exequatur o cualquiera otra autorización necesaria, de todos los derechos, privilegios e inmunidades que pertenezcan o puedan ulteriormente ser reconocidas a los representantes consulares de la nación más favorecida al respecto.
