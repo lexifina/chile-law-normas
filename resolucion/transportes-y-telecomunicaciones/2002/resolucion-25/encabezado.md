@@ -1,0 +1,3 @@
+APRUEBA SEGUNDAS MODIFICACIONES DE BASES ADMINISTRATIVAS, EN PROCESO DE LICITACION PUBLICA DE USO DE VIAS DE LA CIUDAD DE SANTIAGO PARA LA PRESTACION DE SERVICIOS URBANOS DE TRANSPORTE PUBLICO REMUNERADO DE PASAJEROS MEDIANTE BUSES, EN COMBINACION CON METRO (LICITACION METROBUS 2002)
+Núm. 25.- Santiago, 28 de junio de 2002.- Visto: Lo dispuesto en el artículo 3º de la ley Nº 18.696, las Bases adjuntas y sus Anexos, aprobadas por resolución Nº 6, de 2002; resolución Nº 17/02 que aprobó modificación a las Bases, Aclaraciones y Respuestas a las Consultas, ambas del Ministerio de Transportes, y lo dispuesto en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+R e s u e l v o:
