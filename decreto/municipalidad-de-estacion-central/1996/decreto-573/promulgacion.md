@@ -1,0 +1,2 @@
+4° Anótese, comuníquese y transcríbase a Alcaldía, Secretaría Municipal, Secplac, Control, Asesoría Jurídica, Tesorería, Relaciones Públicas, Concejo Municipal y pasen estos antecedentes a las Direcciones de Aseo y Ornato y Administración y Finanzas para su conocimiento y fines correspondientes.- Cristián Pareto Vergara, Alcalde.- Agustín Carricajo Castro, Secretario Municipal.
+Lo que informo a usted para su conocimiento y fines procedentes.- Les saluda, Agustín Carricajo Castro, Secretario Municipal.
