@@ -1,0 +1,15 @@
+Incorpórase en la ciudad de Chillán las siguientes vías por las cuales podrán circular los vehículos que prestan servicios de locomoción colectiva urbana:
+- Nueva Oriente, desde la altura del Nº 531 hasta Cerro Santa Lucía.
+- Torres del Paine, desde Cerro Santa Lucía hasta Central (Población Panificadores).
+- Central (Población Panificadores), desde Torres del Paine hasta Nueva Oriente.
+- Vicuña Mackenna, desde la altura del Nº 520 hasta Ercilla.
+- Huiliches, desde Lautaro hasta Diagonal Las Termas.
+- Vegas de Saldías, desde Av. Brasil hasta Independencia.
+- Av. Libertad Oriente, desde Las Rosas hasta la altura Parcela Nº 23.
+- San Pablo, desde Av. Libertad Oriente hasta Las Lilas.
+- Las Lilas, desde San Pablo hasta Las Termas.
+- Las Termas, desde Las Lilas hasta Nevado.
+- Las Lilas, desde Las Rosas hasta Ulriksen.
+- Av. Concepción, desde Ulriksen hasta Av. Coihueco.
+- Manuel Montt, desde Av. La Concepción hasta Av. Argentina.
+- Los Espinos, desde Los Alerces hasta Río Ñuble.
