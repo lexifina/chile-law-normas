@@ -1,5 +1,0 @@
-1.- Modificase en la Resolución No. 1.173, del 09.09.85, los requisitos para importación de las semillas de Coriandrum sativum (cilantro) y Daucus carota (zanahoria), quedando éstos como sigue:
-- Coriandrum sativum (cilantro) Venir amparadas por un Certificado Fitosanitario Oficial del país de origen en que se consigne que las semillas han sido fumigadas con Fosfuro de Aluminio, para evitar el ingreso del insecto Sytole spp. (Hym. Eurytomidae)
-- Daucus carota (zanahoria)
-Deben venir libres o proceder de cultivos libres de Xanthomas campestris pv. carotae o haber sido sometidas a tratamiento de inmersión en agua caliente a 50°C. durante 20 minutos; desinfectadas con Thiram o Tiabendazol en solución acuosa al 0,2% durante 24 horas a 30°C. y fumigadas con Fosfuro de Aluminio, cualquiera sea su origen, pára evitar el ingreso del insecto Sytole spp. (Hym. Eurytomidae).
-2.- Para importaciones que se encuentran en la etapa de tramitación anterior a esta norma, se dispondrá de un período transitorio de 60 días para regularizar su aplicación.
