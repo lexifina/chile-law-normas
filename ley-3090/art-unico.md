@@ -1,0 +1,1 @@
+Artículo único.- Deróganse los incisos 2.º, 3.º, 4.º, 5.º, 6.º, 7.º i 8.º, del artículo 38 de la lei número 2,846, de 26 de enero de 1914, sobre administracion i servicios de los Ferrocarriles del Estado.
