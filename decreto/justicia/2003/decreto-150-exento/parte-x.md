@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Laica Puerto Montt", con domicilio en la provincia de Llanquihue, X Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de mayo de 2001, 5 de abril y 13 de septiembre de 2002, otorgadas en la Notaría Pública de Puerto Montt, de don Hernán Tike Carrasco.
