@@ -1,0 +1,1 @@
+Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Asociación de Apoyo a la Familia", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº1.008, de fecha 3 de septiembre de 1993, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
