@@ -1,0 +1,7 @@
+APRUEBA ESTANDARES DE DESEMPEÑO PROFESIONAL PARA PERCEPCION DE LA ASIGNACION DE EXCELENCIA PEDAGOGICA LEY N° 19.715
+Núm. 3.225 exenta.- Santiago, 20 de marzo de 2002.- Vistos: Lo dispuesto en las leyes Nºs. 18.962 Orgánica Constitucional de Enseñanza, Nº 18.956 de Reestructuración del Ministerio de Educación, Nº 19.715 que Otorga un Mejoramiento Especial de Remuneraciones para los Profesionales de la Educación, Nº 19.774 que aprueba el Presupuesto del Sector Público para el año 2002 y el decreto con fuerza de ley Nº 1 de Educación, de 2002.
+Considerando:
+Que, el Ministerio de Educación es la Secretaría de Estado encargada de fomentar el desarrollo de la educación en todos sus niveles; asegurar a toda la población el acceso a la educación básica; estimular la investigación científica y tecnológica y la creación artística, y la protección e incremento del patrimonio cultural de la Nación.
+Que, la ley Nº 19.715 otorgó un mejoramiento especial de remuneraciones para los profesionales de la educación, siendo parte de él la creación de una Asignación de Excelencia Pedagógica para fortalecer la calidad de la educación.
+Que, conforme a lo dispuesto por el decreto con fuerza de ley Nº 1 de Educación, de 2002, corresponde al Ministerio de Educación aprobar los estándares de desempeño profesional cuyo cumplimiento se evaluará en un proceso de acreditación para la percepción de la Asignación de Excelencia Pedagógica.
+R e s u e l v o:
