@@ -1,0 +1,1 @@
+Establécese una sobretasa arancelaria de 5% sobre el valor aduanero en la importación de terciopelo acanalado (cotelé y similares), que se clasifican en la posición arancelaria 58.04.01.01, por el plazo de un año a contar de la publicación del presente decreto en el Diario Oficial.
