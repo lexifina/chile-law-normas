@@ -8,11 +8,12 @@ PARRAFO III Formación
 PARRAFO IV Perfeccionamiento
 PARRAFO V Acreditación
 PARRAFO VI Registro Público
-PARRAFO VII Becas para Perfeccionamiento
-PARRAFO VIII
-PARRAFO IX Autonomía Profesional
-PARRAFO X Responsabilidad Profesional
-PARRAFO XI Evaluación de la Labor Docente.
+PARRAFO VII Del procedimiento para aplicar las sanciones del
+PARRAFO VIII Becas para Perfeccionamiento
+PARRAFO IX Participación
+PARRAFO X Autonomía Profesional
+PARRAFO XI Responsabilidad Profesional
+PARRAFO XII Evaluación de la Labor Docente.
 TITULO III DE LA CARRERA DE LOS PROFESIONALES DE LA EDUCACION DEL SECTOR MUNICIPAL
 PARRAFO I Ambito de Aplicación y Normativa Supletoria
 PARRAFO II Ingreso a la Carrera Docente
