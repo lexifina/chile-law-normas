@@ -1,0 +1,2 @@
+ESTABLECE IMPUESTO EXTRAORDINARIO QUE INDICA Y POSTERGA APLICACION DEL SEGURO AUTOMOTRIZ QUE SEÑALA La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+PROYECTO DE LEY:
