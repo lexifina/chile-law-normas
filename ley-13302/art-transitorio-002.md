@@ -1,0 +1,1 @@
+Artículo 2.o transitorio. Para el solo efecto de los ascensos futuros, los secretarios de juzgado de letras de menor cuantía de Santiago, se considerarán en la séptima categoría desde las fechas de sus respectivos nombramientos."
