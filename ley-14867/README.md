@@ -1,6 +1,6 @@
 # Ley 14.867: FIJA LAS CATEGORIAS, GRADOS Y SUELDOS DEL PERSONAL DEPENDIENTE DEL SERVICIO DE PRISIONES; MODIFICA EL D.F.L. Nº 353, DE 1960; DEROGA LA LEY Nº 5.045, DE 1932; ESTABLECE EL IMPUESTO QUE SEÑALA Y LIBERA DE LOS IMPUESTOS QUE INDICA LA INTERNACION DE LOS IMPLEMENTOS QUE ADQUIRIRA LA SOCIEDAD HIPODROMO CHILE S.A.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27943&idVersion=1980-09-04>
-- Date: 1980-09-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de septiembre de 1980 (1980-09-04))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27943&idVersion=1980-09-15>
+- Date: 1980-09-15 (LeyChile (BCN), versión «Intermedio» vigente desde el 15 de septiembre de 1980 (1980-09-15))
 - Text layer: html
 - Units: 58
