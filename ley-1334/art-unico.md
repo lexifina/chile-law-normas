@@ -1,0 +1,2 @@
+Artículo único. Se declara de utilidad pública las vertientes de agua que existen en el fundo "Los Guindos", de propiedad de los padres franciscanos de Chillan, con los terrenos indispensables para hacer la captacion y el terreno que se necesita para construir los estanques en el fundo "La Victoria", perteneciente a la sucesion de doña Isidora Mieres.
+La espropiacion se verificará con arreglo a los planos que apruebe el Presidente de la República i en conformidad a la lei de 18 de Junio de 1857.
