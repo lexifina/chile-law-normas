@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada 'CLUB DE LEONES DE LAS CONDES', con domicilio en Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras púb1icas de fechas veinticinco de octubre de mil novecientos sesenta y cinco y trece de julio de mil novecientos sesenta y seis, otorgadas ante el Notario de Santiago, don Enrique Morgan Torres.
