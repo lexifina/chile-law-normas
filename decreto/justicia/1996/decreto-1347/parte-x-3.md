@@ -1,0 +1,1 @@
+SEGUNDO: Aprobar los estatutos que han de regir la Corporación, cuyo texto se ha leído íntegramente en la reunión y que se transcriben a continuación, antes de la firma e individualización de los asistentes.
