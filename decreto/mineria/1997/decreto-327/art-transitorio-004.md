@@ -1,0 +1,1 @@
+Artículo 4º.- Los propietarios de instalaciones de transmisión de energía eléctrica deberán proporcionar a la Superintendencia, la información y diagrama a que se refiere el artículo 104, dentro del plazo de tres meses a contar de la fecha de entrada en vigencia de este reglamento.
