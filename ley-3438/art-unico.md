@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de un millon de pesos ($ 1.000,000), moneda corriente, en adquirir carbon para la Armada i dar mayor incremento a la estraccion de carbon en las bahías de Coronel i Lota.
