@@ -1,0 +1,2 @@
+1) Autorízase a la Escuela de Conductores Profesionales Conquistador a impartir cursos de conducción profesional Clases A1, A2 y A4, en el Cuerpo de Bomberos de Curacaví, comuna de Curacaví, entre el 15 de julio y el 30 de diciembre de 2000.
+2) Autorízase a la Escuela de Conductores Profesionales Conquistador a impartir cursos de conducción profesional Clases A1, A2 y A4, en Irarrázabal Nº 371, comuna de Peñaflor, entre el 30 de julio y el 30 de octubre de 2000.
