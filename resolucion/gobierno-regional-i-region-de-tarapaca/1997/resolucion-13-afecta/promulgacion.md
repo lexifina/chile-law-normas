@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese, y en su oportunidad, archívese.- Silvio Zerega Zegarra, Intendente Regional de Tarapacá, Subrogante.- Claudio Ortiz Cerda, Abogado Gobierno Regional de Tarapacá.
