@@ -1,0 +1,2 @@
+Agrégase al artículo 80 del decreto N.o 1,584, de 30 de abril de 1934, del Ministerio de Fomento, que reglamenta el decreto con fuerza de ley N.o 34, de 12 Marzo de 1931, sobre Pesca, el siguiente inciso:
+"El decomiso de las especies obtenidas en los periodos de vedas o por medio de implementos vedados o en zonas de veda, será efectuado por los funcionarios de la Dirección de Pesca y Caza inmediatamente que se sorprenda la infracción."
