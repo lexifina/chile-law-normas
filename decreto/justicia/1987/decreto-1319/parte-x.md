@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Internacional de la Publicidad-Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 20 de agosto de 1986 y 25 de agosto y 11 de noviembre de 1987, otorgadas ante los Notarios Públicos de Santiago, don Mario Baros González, la primera, y don Humberto Quezada Moreno, las restantes, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
