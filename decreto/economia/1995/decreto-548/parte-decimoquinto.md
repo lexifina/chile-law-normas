@@ -1,0 +1,1 @@
+Artículo decimoquinto: No se podrá iniciar, sin previa autorización del Consejo de Monumentos Nacionales, trabajos de construcción o excavación, ni desarrollar ninguna actividad que pueda alterar su estado natural, en el predio denominado "Cascada de las Animas", por haber sido declarado Santuario de la Naturaleza.

@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a la empresa Gasoducto GasAndes S.A., rol único tributario N° 96.721.360-8, una concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural de red, entre los puntos de origen y destino que se señala en el artículo siguiente, por medio de una interconexión gasífera con la República Argentina.

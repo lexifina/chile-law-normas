@@ -1,0 +1,1 @@
+Artículo séptimo: La concesión que se otorga mediante el presente decreto crea en favor del concesionario el permiso para ocupar con su red y dispositivos afectos a ella los bienes nacionales de Uso Público y el de cruzar los ríos, canales, vías férreas, puentes, acueductos y redes de distribución de otros servicios públicos, que están señalados en el artículo precedente.
