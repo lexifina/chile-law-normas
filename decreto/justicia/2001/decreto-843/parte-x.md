@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Pentecostal, Puente Alto, Paz a Vosotros", con domiciliio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 9 de diciembre de 1998 y 24 de julio de 2001, otorgadas ante el Notario Público de Santiago, doña Nelly Dunlop Rudolffi.
