@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 13, de 16 de enero de 1990, se ha aprobado a contar del año lectivo 1990 y por un período de seis años, planes especiales de estudio de orientación laboral para alumnos discapacitados para ser aplicados por la Escuela Especial F No. 13 de Punta Arenas.
