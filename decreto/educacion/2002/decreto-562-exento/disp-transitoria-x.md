@@ -1,0 +1,1 @@
+Artículo transitorio: Los establecimientos educacionales que, a esta fecha, tienen organizadas y en funcionamiento Unidades Escolares de Cruz Roja, estén o no adscritos al régimen de Jornada Escolar Completa Diurna, podrán seguir desarrollando las actividades propias de estas Unidades.
