@@ -1,0 +1,1 @@
+Artículo único: Durante el año 2000, el plazo en que los establecimientos educacionales pueden presentar planes y programas propios, de acuerdo al decreto supremo de Educación Nº 220 de 1998, que se aplicarán a partir del año escolar 2001, será el ''31 de octubre''.
