@@ -1,0 +1,1 @@
+Artículo único: Prorrógase, a contar del presente año escolar, la vigencia del Decreto Supremo Exento de Educación N° 142, de 1982, que aprobó planes y programas especiales de estudio para la Educación Media Humanístico - Científica al Colegio "Patmos", de Viña del Mar.
