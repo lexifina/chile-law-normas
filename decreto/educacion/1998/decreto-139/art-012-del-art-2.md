@@ -1,4 +1,4 @@
 Artículo 12º.- Durante el año 1998 se otorgarán:
-9.103 Becas de Educación Básica.
-6.103 Becas de Educación Media.
-2.794 Becas de Educación Superior.
+12.984 Becas de Educación Básica.
+7.868 Becas de Educación Media.
+3.148 Becas de Educación Superior.
