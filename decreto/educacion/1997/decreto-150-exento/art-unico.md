@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el inmueble llamado "Casona Eyheramendy" o "Casa Francesa de Los Alamos", ubicado en Los Alamos, Comuna de Los Alamos, Provincia de Arauco, VIII Región del Bío-Bío.
