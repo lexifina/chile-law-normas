@@ -1,0 +1,1 @@
+Artículo 4°.- El Colegio de Químico-Farmacéuticos de Chile será regido por un Consejo General con domicilio en Santiago y por Consejos Regionales que funcionarán en las ciudades de Iquique, Antofagasta, La Serena, Valparaíso, Santiago, Talca, Chillán, Concepción, Temuco, Valdivia y Punta Arenas, con los límites de jurisdicción, que indique el Reglamento.

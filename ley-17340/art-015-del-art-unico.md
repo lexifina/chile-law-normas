@@ -1,0 +1,1 @@
+Artículo 15°.- Los Consejos General y Regionales celebrarán sesión con un tercio de sus miembros en ejercicio y adoptarán sus acuerdos por la simple mayoría de los Consejeros presentes, salvo disposición expresa en contrario.

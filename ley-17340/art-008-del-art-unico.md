@@ -1,0 +1,1 @@
+Artículo 8°.- Las elecciones se efectuarán en la primera quincena de abril del año que corresponda y se harán por el sistema de voto proporcional con cifra repartidora, establecido en la ley General de Elecciones.

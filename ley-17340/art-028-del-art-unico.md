@@ -1,0 +1,1 @@
+Artículo 28°.- En toda reunión general, ordinaria o extraordinaria, el quórum para sesionar será del veinte por ciento, a lo menos, de los colegiados inscritos. Si no hubiere dicho quórum, la reunión se verificará al día siguiente, a la misma hora, con los colegiados que asistan.
