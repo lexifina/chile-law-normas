@@ -1,0 +1,7 @@
+ESTABLECE AREAS DE MANEJO Y EXPLOTACION DE RECURSOS BENTONICOS PARA LA XI REGION
+Núm. 706.- Santiago, 14 de diciembre de 1998.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 355, de 1995 del Ministerio de Economía, Fomento y Reconstrucción; lo informado por el Departamento de Coordinación Pesquera de la Subsecretaría de Pesca en Memorándum Nº 688 de 17 de noviembre de 1998; por el Consejo Zonal de Pesca de la X y XI Regiones mediante oficios Nº 14 de 10 de marzo de 1998 y Nº 34 de 5 de mayo de 1998; por la Subsecretaría de Marina mediante oficio S.S.M. Nº12210/2217SSP, de 15 de julio de 1998; la Ley Nº10.336.
+Considerando:
+Que el artículo 48 letra d) de la Ley General de Pesca y Acuicultura Nº 18.892 establece la facultad y el procedimiento para establecer áreas de manejo y explotación de recursos bentónicos.
+Que los informes técnicos de la Subsecretaría de Pesca y el Consejo Zonal de Pesca de la X y XI Regiones, aprueban el establecimiento de 3 áreas de manejo en Marín Balmaceda Sectores A, C y D.
+Que se ha consultado esta medida de administración a la Subsecretaría de Marina de conformidad con lo dispuesto en el artículo 6º del D.S. Nº 355, de 1995, citado en Visto.
+D e c r e t o:
