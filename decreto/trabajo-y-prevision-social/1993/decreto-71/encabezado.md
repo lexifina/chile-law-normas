@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA EN DIAS QUE SEÑALA Y EXIMEN DE LA OBLIGACION DE USAR DISCO DISTINTIVO
+Núm 71 exento.- Santiago, 2 Diciembre 1993.- Vistos: Lo establecido en los artículos 1° y 3° del Decreto Ley N° 799, de 1974, modificado por D.F.L. N° 12 (2345), de 1979, del Ministerio del Interior; lo dispuesto en el Decreto Supremo N° 1.407, de 1991, de Interior, lo previsto en la Resolución N° 55, de 24 de enero de 1992, de la Contraloría General de la República, y Teniendo presente:
+Que, la necesidad de realizar la visitas y reuniones para la ejecución de las acciones conducentes al eficiente y oportuno cumplimiento de los objetivos del Programa Capacitación y Desarrollo de la Educación Técnica.
+Que, por lo anterior, se hace aconsejable que los vehículos cuya individualización se indicará sea eximido de las obligaciones contempladas en los artículos 1° y 3° del Decreto Ley N° 799, de 1974, relativo al uso de disco distintivo y la prohibición de circular en días sábados en la tarde, domingos y festivos.
+Decreto:
