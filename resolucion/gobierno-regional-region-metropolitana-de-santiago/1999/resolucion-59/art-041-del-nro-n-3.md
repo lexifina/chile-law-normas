@@ -85,8 +85,7 @@ VER D.O. DE 30.12.1999
 Los subterráneos podrán ocupar hasta 20% del terreno, para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
 En esta área se permitirán proyectos de densificación que cumplan con las siguientes normas y condiciones especiales, sin perjuicio del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que le sean aplicables.
 1) Realizar un estudio de factibilidad, que señale el impacto sobre los proyectos deficitarios del área señalada en el Art. 42 de la presente Ordenanza, elaborado conforme a las disposiciones del artículo 2.2.4 de la Ordenanza General de Urbanismo y Construcciones. Este estudio deberá considerar lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, actuando como contraparte la Municipalidad a través del Director de Obras Municipales, quien se pronunciará respecto de la metodología y el estudio.
-2) Estar ejecutadas parcial o totalmente las obras
-que dan factibilidad de Urbanización y Vial al área, y que se definen en el artículo 42 de la presente Ordenanza. Se consideran ejecutadas parcialmente las obras sólo en el momento en que se encuentren materializadas las que se indican a continuación:
+2) Estar ejecutadas parcial o totalmente las obras que dan factibilidad de Urbanización y Vial al área, y que se definen en el artículo 42 de la presente Ordenanza. Se consideran ejecutadas parcialmente las obras sólo en el momento en que se encuentren materializadas las que se indican a continuación:
 Vialidad:
 - Vía Morada
 - La Vendimia
@@ -96,7 +95,8 @@ VER D.O. DE 30.12.1999
 Las áreas libres deberán ubicarse a nivel natural del terreno.
 En el primer piso no se autoriza la construcción de departamentos de uso residencial, sólo se permitirá usos complementarios a las viviendas, pertenecientes al uso común los cuales no se podrán enajenar en forma independiente. Se exceptúan de esta disposición los proyectos que se construyen en terrenos con pendientes mayores a 25%.
 Los proyectos de loteo y los de crecimiento urbano por densificación que se desarrollen en terrenos de 5 Há. o más, podrán distribuir las densidades máximas y los coeficientes de constructibilidad mediante concentraciones en determinados sectores del terreno compensando con disminución de densidades y coeficientes de constructibilidad en otros sectores de él.
-En todo caso la aplicación de esta disposición no podrá significar un aumento de la densidad y la constructibilidad fijada para el total del terreno. En los lotes y/o sectores, en los cuales se proyecta concentrar densidades y constructibilidades, éstas no podrán ser aumentadas en más del 20% de las cifras fijadas en el cuadro anterior, para cada uno de los terrenos.
+En todo caso la aplicación de esta disposición no podrá significar un aumento de la densidad y la constructibilidad fijada para el total del terreno.
+En los lotes y/o sectores, en los cuales se proyecta concentrar densidades y constructibilidades, éstas no podrán ser aumentadas en más del 20% de las cifras fijadas en el cuadro anterior, para cada uno de los terrenos.
 k.- Area E-Aa1: Edificación Aislada alta Nº 1
 VER D.O. DE 30.12.1999
 Los subterráneos podrán ocupar hasta un 40% del terreno para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
@@ -109,7 +109,8 @@ En el primer piso no se autoriza la construcción de departamentos de uso reside
 l.- Area E-Aa2: Edificación Aislada alta Nº 2
 VER D.O. DE 30.12.1999
 Los subterráneos podrán ocupar hasta un 60% del terreno para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
-El área libre debe ubicarse a nivel del terreno natural. En esta área se permitirán proyectos de densificación que cumplan con las siguientes normas, sin perjuicio del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que les sean aplicables.
+El área libre debe ubicarse a nivel del terreno natural.
+En esta área se permitirán proyectos de densificación que cumplan con las siguientes normas, sin perjuicio del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que les sean aplicables.
 VER D.O. DE 30.12.1999
 El área libre deberá ubicarse a nivel de terreno natural.
 Los subterráneos podrán ocupar hasta un 80% del terreno para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
@@ -119,11 +120,10 @@ Son áreas verdes de uso público de carácter metropolitano según se establece
 En el territorio comunal se consideran los siguientes:
 - Parque Metropolitano San Cristóbal
 - Parque del Río Mapocho
-Los proyectos que se emplacen en estos parques deberán respetar en sus usos y ocupación, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.2. Sin perjuicio de lo señalado se establecen las siguientes normas complementarias, para el Parque Río Mapocho.
-Ant. Sep. a Adosa- Ras. Alt. Máx
-Jar. Media miento
-20 mts. 20 mts. No se 60 9.0 mts.
-permite
+Las instalaciones y edificaciones que se emplacen en el Parque Metropolitano San Cristóbal, o en el Parque del Río Mapocho dentro del sector que se extiende desde el puente Centenario hacia el Sur- poniente, deberán atenerse en su uso, ocupación y condiciones técnico-urbanísticas solamente a lo dispuesto en el Art. 2.1.30 de la Ordenanza General de Urbanismo y Construcciones y en los Artículos 5.2.1 y 5.2.2 de la Ordenanza del Plan Regulador Metropolitano de Santiago. Los restantes sectores del Parque del Río Mapocho, hacia el oriente del Puente Centenario, además de estar sujetos a las disposiciones señaladas anteriormente, estarán afectos a las siguientes normas complementarias:
+Antejardín Separación a Adosamiento Rasante Altura
+medianero máxima
+20 mts 20 mts No se permite 60º 9 mts
 n.- Area E-e3: Edificación Especial Nº 3 Parques Intercomunales
 Son áreas verdes de uso público o privado, según se establece en el art. 5.2.3. de la Ordenanza del Plan Regulador Metropolitano de Santiago y corresponden a:
 1) Parques
@@ -176,7 +176,8 @@ Los proyectos que se emplacen en estos Equipamientos Recreacionales Deportivos d
 VER D.O. DE 30.12.1999
 De acuerdo a lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, el 20% de la superficie del predio podrá destinarse a otros usos, por lo que podrá contar con otras normas de edificación, las cuales se definirán para cada uno de estos equipamientos a través de un proyecto seccional específico en el cual se fijarán las condiciones de edificación de acuerdo a su localización, las que se ajustarán a las Areas de Edificación definidas en esta Ordenanza.
 p.- E-e5 Edificación Especial Nº 5 Inmuebles de Conservación Histórica y Monumentos Históricos
-Monumentos Históricos Son edificaciones existentes definidas como área de interés patrimonial, los cuales se grafican en el plano PRCV-93.
+Monumentos Históricos
+Son edificaciones existentes definidas como área de interés patrimonial, los cuales se grafican en el plano PRCV-93.
 Los Monumentos Históricos: Graficados en los planos PRCV-93 en todas sus láminas, son los declarados como tales de acuerdo a la ley 17.288 Ministerio de Educación Pública, debiendo por lo tanto aplicarse en ellos las normas de protección establecidas en dicha ley. En relación a estos inmuebles los permisos para su rehabilitación, reconstrucción y/o modificación de cualquier índole sólo podrán ser otorgados por la Dirección de Obras Municipales con la autorización previa del Consejo de Monumentos Nacionales.
 Los Monumentos Históricos dentro del territorio comunal son:
 - Casa ''Lo Matta'' D.S. Nº 261 (04/05/84)
