@@ -1,0 +1,2 @@
+1.- Autorízase a la Ilustre Municipalidad de Mejillones para instalar en las calles de la comuna de Mejillones el modelo de señales verticales que se especifica en el Anexo que se adjunta a esta resolución.
+2.- Los colores utilizados en las señales antes mencionadas deberán cumplir con los niveles Mínimos de Retrorreflexión especificados en el punto 2.3.4., Sección 2 del Capítulo 2 del Manual de Señalización de Tránsito.
