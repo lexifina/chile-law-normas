@@ -1,0 +1,2 @@
+Rol Nº656-01. No contencioso.
+Pronunciada por los señores Domingo Kokisch Mourgues, Ministro de la Excma. Corte Suprema, Presidente de la Comisión; Oscar Landerretche Gacitúa, Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción; Hernán López Böhner, subrogando al Superintendente de Valores y Seguros; Miguel Schweitzer Walters, Decano de la Facultad de Derecho de la Universidad Finis Terrae; y Francisco Javier Labbé Opazo, Decano de la Facultad de Ciencias Económicas y Administrativas de la Universidad Andrés Bello.
