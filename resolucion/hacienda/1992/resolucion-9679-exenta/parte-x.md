@@ -1,0 +1,1 @@
+Modifíquese, la resolución Ex No. 13.585 de fecha 03 de Diciembre de 1991, remplazando la letra a) del punto No. 1 de la parte resolutiva, por la siguiente: "a) Que, se trate de las infracciones contempladas en el artículo 97 números 6, 7, 10, 17 y 19 del Código Tributario".
