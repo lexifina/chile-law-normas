@@ -1,0 +1,1 @@
+Artículo 2º.- "El porcentaje de reajuste general de remuneraciones, actualmente en trámite en el Congreso Nacional, no se aplicará sobre el monto de la asignación de responsabilidad fijado en este reglamento, como sería procedente en virtud de su Art. 2º".
