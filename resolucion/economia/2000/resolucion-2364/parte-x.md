@@ -1,0 +1,2 @@
+1.- Suspéndese transitoriamente, por el período de un año, a contar del 31 de octubre de 2000, la inscripción en el Registro Artesanal de la II a la VIII regiones, en todas sus categorías, en la sección pesquería Camarón nailon Heterocarpus reedi.
+2.- Asimismo suspéndese por igual período, las inscripciones en el Registro Artesanal de la II a la VIII regiones, de todas las especies que constituyan fauna acompañante del recurso Camarón nailon, con red de arrastre.
