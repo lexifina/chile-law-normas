@@ -1,0 +1,1 @@
+1.- Prohíbese el tránsito de camiones en el Camino Cauquenes -Chanco- Constitución Rol M - 50 y Camino Pueblo Hundido Curanipe Rol M - 80 N, los días domingos entre las 18.00 y 22.00 Hrs., desde el 01 de Enero hasta el 03 de Marzo de 1991.
