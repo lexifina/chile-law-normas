@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- El mayor gasto fiscal que representa esta ley se financiará con cargo a redistribución de los recursos asignados en la Partida Presupuestaria Ministerio Público de la Ley de Presupuestos del sector público para el año 2003.".
