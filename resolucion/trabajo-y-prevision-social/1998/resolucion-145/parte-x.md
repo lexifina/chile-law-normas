@@ -1,0 +1,1 @@
+Apruébase la reforma a los estatutos de la Administradora de Fondos de Pensiones Provida S.A., acordada en la Junta General Extraordinaria de Accionistas, celebrada el día 24 de abril de 1998, que consta del acta reducida a escritura pública con fecha 28 de abril de 1998, ante el Notario de Santiago, don Eduardo Avello Concha.
