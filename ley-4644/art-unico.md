@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para los efectos de su jubilación, al Juez Letrado del departamento de Ancud, don José M. Saavedra Muñoz, catorce años ocho meses y seis días, durante los cuales desempeñó los cargos de secretario judicial, notario y conservador del mismo departamento.
