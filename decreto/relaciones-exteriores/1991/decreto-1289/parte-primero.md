@@ -1,0 +1,1 @@
+Artículo Primero: Declárase que el Gobierno de Chile dará su total cumplimiento a la Resolución N° 713, del 25 de Septiembre de 1991, adoptada por el Consejo de Seguridad de la Organización de las Naciones Unidas, en virtud de la cual se impone un embargo general y completo a todas las entregas de armamentos y petrechos militares a Yugoslavia.
