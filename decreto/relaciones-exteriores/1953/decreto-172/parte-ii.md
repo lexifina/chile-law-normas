@@ -1,2 +1,0 @@
-ARTICULO II
-Cada una de las Altas Partes Contratantes concederá a los productos importados de la otra, el tratamiento nacional en materia de impuestos y de reglamentación internos, en los mismos términos del artículo III del Acuerdo General sobre Aranceles Aduaneros y Comercio mencionado en el artículo anterior, con sujeción a las estipulaciones del Protocolo de Aplicación Provisional de dicho acuerdo.
