@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA EXPROPIAR TERRENOS QUE OCUPA ACTUALMENTE LA ESCUELA DE ARTESANOS DE LA CALERA
+El Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
