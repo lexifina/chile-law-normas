@@ -1,0 +1,1 @@
+Entre el 30 de mayo y el 7 de junio de 2001 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don José Miguel Insulza Salinas.
