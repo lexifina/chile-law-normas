@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de siete mil quinientos pesos, oro de dieciocho peniques, al ítem I04 de la partida 17 del presupuesto de Relaciones Esteriores, para atender a los gastos del servicio telegráfico.
