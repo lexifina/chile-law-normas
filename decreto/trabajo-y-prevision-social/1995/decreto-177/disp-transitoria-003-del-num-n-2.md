@@ -1,0 +1,1 @@
+Tercera. La Asociación de Funcionarios deberá designar los representantes titular y suplente dentro del mismo plazo indicado en la primera disposición transitoria, cuando proceda, de acuerdo al inciso tercero del artículo 18 del Reglamento General.

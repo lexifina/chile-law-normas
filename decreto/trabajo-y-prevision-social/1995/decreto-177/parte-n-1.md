@@ -1,0 +1,1 @@
+1) Derógase el Reglamento del Servicio de Bienestar de la Agencia de Cooperación Internacional, aprobado por el Decreto Supremo N° 109, de 1993, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

@@ -1,0 +1,1 @@
+Artículo 2°. El Bienestar se regirá por el Artículo 134 de la Ley N° 11.764; la Ley N° 17.538; el artículo 24 de la Ley N° 16.395; el Decreto Supremo N° 28 de 1994, del Ministerio del Trabajo y Previsión Social, en adelante "El Reglamento General", y por las disposiciones contenidas en el presente Reglamento.

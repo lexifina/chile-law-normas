@@ -1,0 +1,1 @@
+DISPOSICIONES TRANSITORIAS {ARTS. 1-3} Primera. Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, conforme a lo dispuesto por el artículo 4°, serán elegidos dentro del plazo de treinta días contado desde la fecha de publicación del presente Reglamento y asumirán a contar del 1° del mes siguiente a aquel en que se realice la votación.
