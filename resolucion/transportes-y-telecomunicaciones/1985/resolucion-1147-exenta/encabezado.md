@@ -1,0 +1,4 @@
+CREA SERVICIO "CORREO ELECTRONICO" EN FORMA EXPERIMENTAL, EN EL AMBITO NACIONAL Y FIJA SUS TARIFAS
+(Resolución)
+Num. 1.147 exenta.- Santiago, 28 de Mayo de 1985.- Vistos y considerando: El DFL Nº 10, de 1981, del Ministerio de Transportes y Telecomunicaciones; la resolución 1.050/80, de la Contraloría General de la República; la resolución Nº 2, del 19 de Febrero de 1982, del Directorio de la Empresa de Correos de Chile; el acuerdo del Directorio Nº 30/85, adoptado en la sesión cuarta ordinaria de 21 de Marzo de 1985, que aprobó la puesta en marcha experimental del servicio en referencia; el artículo 5º, del decreto Nº 11, de 24 de Enero de 1985, del Ministerio de Transportes y Telecomunicaciones, y la necesidad de crear un nuevo servicio de Correo Electrónico, dicto la siguiente,
+Resolución:
