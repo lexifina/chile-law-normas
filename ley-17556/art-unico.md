@@ -1,0 +1,1 @@
+"Artículo único.- Rehabilítase, para todos los efectos legales y especialmente para que pueda ser reincorporado a la Administración Pública, a don Luis Iván Quiroz Quiroz, quien fue sancionado por infracción al artículo 156 del DFL. Nº 338, de 1960, según Resolución del Director General del Servicio Nacional de Salud, de 3 de abril de 1967.".
