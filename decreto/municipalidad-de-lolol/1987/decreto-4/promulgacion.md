@@ -1,0 +1,1 @@
+Infórmase a la Intendencia Regional, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones Municipales, Archívese.- Luis Fernando Rojas Cerda, Alcalde.- Oscar Cabrera Góngora, Secretario Municipal (S)
