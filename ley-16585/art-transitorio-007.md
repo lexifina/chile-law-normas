@@ -1,0 +1,1 @@
+Artículo 7°.- La suma E° 1.649.125 necesaria para cumplir con lo establecido en el artículo 11° de esta ley se imputará al mayor rendimiento de la Cuenta a-l-h) del Cálculo de Entradas de la Ley de Presupuestos vigente.
