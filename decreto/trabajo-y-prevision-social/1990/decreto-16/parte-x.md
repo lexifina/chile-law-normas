@@ -1,0 +1,1 @@
+Apruébanse los Estatutos de la Caja de Compensación de Asignación Familiar Gabriela Mistral, reducidos a escritura el 10 de noviembre de 1989, ante el Notario Público de Santiago doña Ana María Sepúlveda Fuentes.
