@@ -1,1 +1,0 @@
-Por decreto supremo exento de Educación No. 37, de 9 de Febrero de 1987, se ha modificado, a contar de 1987, el decreto supremo exento de Educación No. 259, de 1981, que aprobó normas especiales sobre evaluación y promoción escolar al "Santiago College".
