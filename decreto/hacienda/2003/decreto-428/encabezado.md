@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 846, DE 1989, EN SU TEXTO REEMPLAZADO POR EL DECRETO Nº 696, DE 2001
+Núm. 428.- Santiago, 6 de junio de 2003.- Vistos: Lo dispuesto en el artículo 90 de la ley Nº 18.768; el decreto ley Nº 1.298, de 1975; el decreto con fuerza de ley Nº 120, de 1960, en su texto refundido, coordinado y sistematizado fijado por el decreto con fuerza de ley Nº 152, de Hacienda, de 1980; la ley Nº 18.851; el decreto supremo Nº 846, de Hacienda, de 1989, en su texto reemplazado por el decreto supremo Nº 696, de Hacienda, de 2001; lo propuesto por Polla Chilena de Beneficencia S.A. y las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile, dicto el siguiente:
+D e c r e t o:
