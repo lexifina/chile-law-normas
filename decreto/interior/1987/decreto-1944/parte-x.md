@@ -1,0 +1,2 @@
+1.- Los extranjeros titulares de pasaportes ordinarios de las Repúblicas de Corea, Francia y Venezuela, para el ingreso al país en calidad de turista, deberán obtener el registro previo de tales documentos ante autoridad consular chilena o por quien la represente en el exterior, según corresponda.
+2.- Los derechos que correspondiere devengar por tales registros o "vistos de turismo", y los plazos de vigencia que autoricen" serán aquellos que contemple el Arancel Consular, los Acuerdos Bilaterales y/o la reciprocidad internacional, respectivamente.
