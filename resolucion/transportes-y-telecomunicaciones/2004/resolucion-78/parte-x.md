@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución Nº 93, de 1998, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, que delegó las facultades que indica en los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones.
