@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Esther Ortiz, viuda de don Ismael Parraguez, y a sus hijas menores, una pensión de tres mil seiscientos pesos ($ 3,600) anuales, de que gozarán en conformidad a la Ley de Montepío Militar."
