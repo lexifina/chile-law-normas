@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto No. 75, de agosto de 1980, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, que aprueba el Reglamento de los Servicios de Bienestar de los organismos que integran el Sistema Nacional de Servicios de Salud, sustituyendo el texto de la letra a) de su artículo 4° por el siguiente:
+"a) Los funcionarios en servicio activo, de planta y a contrata y los contratados de acuerdo a las normas del Código del Trabajo, del respectivo Servicio de Salud".
