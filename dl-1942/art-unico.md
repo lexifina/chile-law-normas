@@ -1,0 +1,2 @@
+Artículo único.- Otórgase, por gracia, a doña Enriqueta Olimpya Alcántara Sanhueza, en calidad de madre viuda del ex Alférez de Aviación don Federico Feuchtmann Alcántara, fallecido en acto determinado del servicio, el derecho a percibir la pensión de montepío que señala el artículo 5º transitorio de la ley número 17.700, de 1972.
+La Subsecretaría de Aviación - Oficina de Pensiones, procederá a otorgarla, a contar de la fecha de vigencia del presente decreto ley.
