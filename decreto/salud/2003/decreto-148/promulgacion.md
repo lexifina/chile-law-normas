@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese. - RICARDO LAGOS ESCOBAR, Presidente de la República. - Pedro García Aspillaga, Ministro de Salud. - Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción. - José Dulanto Rencoret, Ministro de Minería. - Francisco Huenchumilla Jaramillo, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento. - Saluda a usted, Antonio Infante Barros, Subsecretario de Salud.
