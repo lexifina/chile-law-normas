@@ -1,0 +1,3 @@
+La compra o adquisición de monedas extranjeras, sea en forma de billetes, metálico, cheque, órdenes de pago o crédito, o de cualquier otro documento semejante, que se realice al tipo de cambio de corredores, estará afecta a un impuesto a beneficio fiscal de un 10% sobre el valor de la respectiva compra o adquisición.
+La tasa señalada en el inciso anterior incluye el 2% que, según el artículo 15 de la ley N.o 16.520, debe destinarse al Consejo Nacional de Menores.
+El impuesto que se establece mediante el presente decreto se regirá en todo por las normas contenidas en el artículo 9 de la ley N.o 12.120.
