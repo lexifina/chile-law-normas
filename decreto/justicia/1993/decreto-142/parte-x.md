@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Actores de Chile", que puede usar la sigla "Chile-Actores", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 28 de julio de 1992 y 14 de enero de 1993, otorgadas en la Notaría Pública de Santiago, de don Víctor Manuel Correa Valenzuela.
