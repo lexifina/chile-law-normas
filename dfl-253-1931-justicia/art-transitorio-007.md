@@ -1,0 +1,1 @@
+Art. 7.o Las disposiciones del inciso 2.o del artículo 6.o y las del artículo 7.o, se aplicarán también a los funcionarios no rentados que formen parte del Escalafón, excepto los comprendidos en el artículo siguiente.
