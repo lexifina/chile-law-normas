@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- José de Gregorio Rebeco, Ministro de Economía, Minería y Energía.- Michelle Bachelet Jeria, Ministra de Salud Pública.- Jaime Campos Quiroga, Ministro de Agricultura.
+Lo que transcribo a US. para su conocimiento.- Alberto Yoacham Soffia, Embajador, Director General Administrativo.
