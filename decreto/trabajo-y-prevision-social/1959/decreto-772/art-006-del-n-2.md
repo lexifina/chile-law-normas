@@ -1,0 +1,1 @@
+Artículo 6.o Se tendrán como preseleccionados a los asegurados que encabecen la lista a que se refiere el artículo anterior, y hasta completar un número de personas igual en cifras a una y media veces la cantidad de casas por distribuir.
