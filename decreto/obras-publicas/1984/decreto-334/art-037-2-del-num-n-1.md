@@ -1,0 +1,1 @@
+Artículo 37.2.- Las propuestas aceptadas en la 1a etapa serán estudiadas y evaluadas por la Comisión mencionada, analizando todos y cada uno de los antecedentes solicitados y que fueron incluidos en el sobre Propuestas Técnicas.
