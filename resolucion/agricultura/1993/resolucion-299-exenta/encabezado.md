@@ -1,4 +1,5 @@
-ESTABLECE REQUISITOS FITOSANITARIOS PARA LA INTERNACION DE SEMILLAS FORESTALES DE CONIFERAS Santiago, 22 de Febrero de 1993.- Hoy se resolvió lo que sigue:
+ESTABLECE REQUISITOS FITOSANITARIOS PARA LA INTERNACION DE SEMILLAS FORESTALES DE CONIFERAS
+Santiago, 22 de Febrero de 1993.- Hoy se resolvió lo que sigue:
 Núm. 299 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557 de 1980 sobre Protección Agrícola, las resoluciones N° 39, N° 350, N° 1.144 de 1981, y N° 2.012 de 1987, todas del Servicio Agrícola y Ganadero, y la Hoja de Envío N° 09/1993 del Departamento de Diagnóstico y Vigilancia Agrícola y Forestal.
 Considerando:
 1.- Que constituye responsabilidad del Servicio Agrícola y Ganadero impedir el ingreso de plagas de los vegetales al territorio nacional.
