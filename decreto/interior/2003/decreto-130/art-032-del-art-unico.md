@@ -1,0 +1,1 @@
+Artículo 32.- El Ministerio de Planificación y Cooperación deberá proporcionar la información a que se refiere este párrafo, dentro de los 30 días siguientes de haber sido requerida por la Subsecretaría de Desarrollo Regional y Administrativo.

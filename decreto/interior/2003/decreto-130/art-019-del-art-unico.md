@@ -1,0 +1,1 @@
+Artículo 19.- El indicador distancia de una región en relación a la Región Metropolitana, medida en kilómetros, será tomada de la información oficial de la Dirección de Vialidad del Ministerio de Obras Públicas.

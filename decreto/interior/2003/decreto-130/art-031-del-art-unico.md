@@ -1,0 +1,1 @@
+Artículo 31.- Cada indicador se normaliza llevándolo a escala unitaria, esto es, dividiendo cada dato por la suma total del indicador. A los indicadores normalizados se les aplica la ponderación porcentual establecida en el artículo 25. La distribución final, por región, queda definida por la suma de cada indicador ponderado y luego llevado a escala porcentual.
