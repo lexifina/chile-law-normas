@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo Nº 675, de 29 de Junio de 1977, publicado en el Diario Oficial del 2 de Agosto de 1977, Reglamento de Becas para funcionarios públicos, del Ministerio del Interior.
