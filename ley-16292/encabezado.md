@@ -1,0 +1,3 @@
+DECLARA LEGALMENTE INSTALADA A LA SOCIEDAD ANONIMA CLUB HIPICO DE ANTOFAGASTA DESDE LA FECHA DEL DECRETO N° 3.659, DE 1928
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
