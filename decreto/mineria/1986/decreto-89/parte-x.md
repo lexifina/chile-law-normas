@@ -1,0 +1,4 @@
+1º Acéptase a contar del 30 de Septiembre de 1986 la renuncia voluntaria del Sr. Hugo Venturelli Leonelli a sus funciones como Secretario Regional Ministerial de Minería, en la II Región.
+2º Desígnase, a contar desde el 01 de octubre de 1986, a don Dragomir Goic Cortés, RUT Nº 4.975.299-7, para desempeñar el cargo de Secretario Regional Ministerial de Minería, grado 5º de la Escala Unica de Sueldos en la Secretaría y Administración General del Ministerio de Minería, en la II Región, con sede en la ciudad de Antofagasta.
+3º Impútese el gasto que demande la presente designación al subtítulo 21, ítem 01, asig. 001 del Presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
+4° El funcionario antes individualizado deberá rendir fianza en el cumplimiento de sus funciones.
