@@ -1,0 +1,1 @@
+Artículo tercero.- El servicio de las deudas lo hará el Fisco por intermedio de la Caja Autónoma da Amortización con las entradas que dará la explotación del mencionado Ferrocarril Metropolitano, de acuerdo con las condiciones que el Gobierno acepte en las propuestas públicas que se harán para tal efecto.
