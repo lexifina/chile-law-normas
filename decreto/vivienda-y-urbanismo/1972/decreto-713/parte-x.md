@@ -1,0 +1,2 @@
+1º.- Modifícase el Plan Regulador de Arica, aprobado por decreto (V. y U.) Nº 455, de 23 de Julio de 1971, en el sentido de cambiar el destino de una parte del Sector 10-3, de Area Deportiva a Habitacional, de acuerdo al plano Nº 134 de la Oficina de Urbanismo, cuya copia se acompaña.
+2º.- Apruébase la Reglamentación de Edificación para el nuevo sector habitacional, que se transcribe en el Acuerdo Municipal Nº 403 , y que será la misma que la Ordenanza Local vigente establece para el Sector 10/1, "Olivarera".
