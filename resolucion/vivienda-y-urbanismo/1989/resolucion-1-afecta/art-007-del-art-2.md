@@ -1,0 +1,1 @@
+Artículo 7°.- Rasantes y distanciamientos Se estará a lo establecido en el artículo 479° de la Ordenanza General de Construcciones y Urbanización, con las limitaciones que se señalan para cada sector.
