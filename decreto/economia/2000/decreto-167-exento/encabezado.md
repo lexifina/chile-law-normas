@@ -1,0 +1,8 @@
+ESTABLECE CUOTA DE CAPTURA PARA EL RECURSO MERLUZA DEL SUR EN AGUAS INTERIORES PERIODO MAYO-JULIO DE 2000
+Núm. 167 exento.- Santiago, 25 de abril de 2000.-
+Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 445 de 1989, Nº 354 de 1993 y Nº 334 de 1999; los decretos exentos Nº 140 de 1996, Nº 515 de 1999, Nº 01, Nº 64, Nº 105, Nº 110 y Nº 165, todos de 2000, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 654 y Nº 2.012, ambos de 1994, del Ministerio del Interior; la resolución Nº 520 de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la X y XI Regiones y XII Región y Antártica Chilena.
+Considerando:
+Que el decreto exento Nº 105, modificado por el decreto exento Nº 110, ambos de 2000, citados en Visto, fijó para el mes de abril del presente año, una cuota de 825 toneladas para el área de pesca denominada aguas interiores.
+Que conforme lo señalado en los decretos exentos Nº 105 y Nº 110, antes mencionados, corresponde deducir en el evento de excesos y aumentar en el caso de remanentes, de la cuota que se establezca para el período siguiente. Que corresponde determinar la cuota a extraer durante el período mayo-julio de 2000, aplicando las reglas de descuento y acrecimiento antes señaladas.
+Que se ha comunicado esta medida de administración a los Consejos Zonales correspondientes.
+D e c r e t o:
