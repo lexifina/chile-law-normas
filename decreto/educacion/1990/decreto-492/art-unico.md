@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse a contar del 16 de marzo de 1990, las renuncias voluntarias presentadas por doña María Luisa Barrios Merino, don Teodoro Schmidt Henríquez y de don José López Tarres, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Tarapacá.
