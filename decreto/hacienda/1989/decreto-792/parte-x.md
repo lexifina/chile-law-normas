@@ -1,0 +1,1 @@
+Modifícase el Decreto de Hacienda No. 503 de 02 de junio de 1989, en el sentido de dejar establecido que la Décima Feria del Hogar, organizada por la Sociedad Nacional de Agricultura, se realizará entre los días 29 de marzo y 15 de abril de 1990 y no en las fechas que en el citado decreto se indican.
