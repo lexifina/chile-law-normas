@@ -1,0 +1,1 @@
+Asígnase, las funciones de Jefe de la División de Fiscalización de la XII Dirección Regional Punta Arenas al Directivo IX grado 10º don Alfredo Arnoldo Beltrán Díaz, RUT Nº 5.770.247-8, a contar desde el 18 de Enero de 1989.
