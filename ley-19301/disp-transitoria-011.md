@@ -1,0 +1,1 @@
+Artículo undécimo.- Las disposiciones del Artículo Quinto de la presente ley, que modifican el decreto con fuerza de ley N° 251, de 1931, entrarán en vigencia noventa días después de su publicación en el Diario Oficial.
