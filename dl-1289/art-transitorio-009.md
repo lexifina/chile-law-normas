@@ -1,1 +1,0 @@
-Artículo 9º.- Constituido el Instituto Municipal en la forma prevista en los artículos 75 y siguientes de esta ley, cesará de existir la actual Confederación Nacional de Municipalidades. Para todos los efectos legales y patrimoniales, aquel Instituto será el continuador legal de esta última, y sus bienes pasarán a él.
