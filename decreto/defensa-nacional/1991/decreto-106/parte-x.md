@@ -1,0 +1,1 @@
+Nómbrase a contar del 01.FEB.91, integrante de la Segunda Sala de la Ilustrísima Corte Marcial, en representación de la Fuerza Aérea de Chile al Coronel de Aviación (J) Canals Baldwin, Pablo Antonio, RUN. No.5.815.464-4, en conformidad a lo dispuesto en el artículo 49 del Código de Justicia Militar.
