@@ -1,2 +1,0 @@
-I.- Compleméntase el párrafo II del decreto supremo Nº335 de fecha 24 de noviembre de 2000, en el sentido que la Subrogación del cargo de Subsecretaria de Bienes Nacionales, será ejercida en tercer lugar por doña Graciela Avalos Castro, Jefe División de Planificación y Presupuesto, Grado 3º EUR., de la Planta de Directivos, de este Ministerio de Bienes Nacionales, con residencia en Santiago.
-II.- Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar de la fecha del mismo, sin esperar su total tramitación.
