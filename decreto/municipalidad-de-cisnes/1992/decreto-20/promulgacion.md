@@ -1,0 +1,1 @@
+Anótese, comuníquese a quien corresponda, publíquese en el Diario Oficial de la República; Hecho, Archívese. Benjamín Ortúzar Aguirre, Alcalde, I. Municipalidad de Cisnes. Hugo Garabito Valenzuela, Secretario Municipal.
