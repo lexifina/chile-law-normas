@@ -1,0 +1,2 @@
+Artículo único.- Reconócese por gracia, a doña María Teresa Vásquez Ortega, para todos los efectos legales y en especial para su jubilación los períodos comprendidos entre el 12 y el 15 de Diciembre de 1949; desde el 20 de Diciembre de 1949 al 6 de Enero de 1950; y desde el 26 de Enero al 11 de Febrero de 1950.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
