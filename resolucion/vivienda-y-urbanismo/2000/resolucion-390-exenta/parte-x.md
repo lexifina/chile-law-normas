@@ -1,0 +1,3 @@
+Aclárese y compleméntase la resolución exenta Nº 326 de 07.08.2000, en el sentido de agregar lo siguiente:
+1) A la Oferta 1 programa privado viviendas progresivas primera etapa, las alternativas de postulación son: Individual, Colectiva y del Programa Chile Barrio.
+2) Un Nº 10 en el rubro ''Requisitos y Condiciones Generales del Llamado'': 10. Para los postulantes del Programa Chile Barrio, se considerarán como tales sólo a aquellos que estén incluidos en nómina específica confeccionada por la Oficina del Programa Chile Barrio y el período de vigencia de esta condicionante es desde el día 11 de septiembre de 2000 hasta 11 de noviembre de 2000.
