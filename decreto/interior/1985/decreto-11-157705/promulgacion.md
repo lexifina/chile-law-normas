@@ -1,0 +1,2 @@
+Anótese tómese razón, regístrese y publíquese en el diario Oficial y en los Boletines Oficiales del Ejército, Armada Fuerza Aérea Carabineros y Policía de Investigaciones de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Sergio Onofre Jarpa Reyes, Ministro del Interior.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Juan Ignacio García Rodríguez, Subsecretario del Interior suplente.
