@@ -1,0 +1,4 @@
+Modifícase el decreto supremo Nº437, de 1997, del Ministerio de Justicia, que determina los Centros de Tránsito y Distribución y establecimientos destinados a la atención de personas menores de edad en la Undécima Región, en los términos que se indican a continuación:
+1.- En la letra a), que determina los Centros de Tránsito y Distribución, elimínase el ''Hogar Coyhaique, ubicado en Almirante Simpson Nº2561, Coyhaique para niños o jóvenes de sexo masculino.''
+2.- En la letra c), que determina los establecimientos en que podrán ser internados los menores que pudieren ser sometidos a examen de discernimiento, por no existir Centros de Observación y Diagnóstico en el lugar, agrégase al final del párrafo relativo al ''Centro de Cumplimiento Penitenciario, ubicado en Independencia Nº12, Coyhaique, para jóvenes de sexo masculino.'' y antes del punto aparte, el que se elimina, la expresión:
+''o femenino''.
