@@ -1,0 +1,2 @@
+Agrégase al No. 2 del decreto supremo No. 214, de Hacienda, de 1985, el siguiente inciso final:
+"Los recintos remotos cuya instalación se autoriza por el presente decreto podrán comprender, previa concesión, el sector de playa, de fondos de mar y la porción de agua correspondiente, que asegure la correcta maniobrabilidad de las naves, embarcaciones y artefactos navales y el amparo de las instalaciones de varaderos que formen parte integrante del astillero naval:"
