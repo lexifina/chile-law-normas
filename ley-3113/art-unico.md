@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para que pague a doña Ester de la Maza viuda de Bunster el valor de los terrenos espropiados en Traiguen, destinados a la captacion, planta elevadora i estanque del agua potable de la mencionada ciudad.
