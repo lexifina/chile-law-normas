@@ -1,7 +1,7 @@
 1º.- Declárase Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción, a la "Sociedad Laboratorio de Suelos y Hormigones Limitada" o "Controlab Limitada", RUT Nº 77.889.230-8, con domicilio en 10 Norte Nº 1160, entre 4 y 5 Oriente de la ciudad de Talca, en las siguientes áreas y especialidades:
 Areas Especialidades
 Mecánica de Suelos Pavimentos
-Aridos
+Aridos Estructuras
 Hormigón Obras de Edificación y
 Pavimentación.
 Prefabricados: Soleras.
