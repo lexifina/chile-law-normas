@@ -1,0 +1,1 @@
+1º Tratándose de viviendas básicas emplazadas en las comunas de Santa Bárbara y Quilaco de la VIII Región (Modalidad Serviu), el monto máximo del subsidio habitacional a que se refiere la letra b) del artículo 21 del D.S. Nº 62 (V. y U.), de 1984, ascenderá al equivalente de 180 Unidades de Fomento, siendo la diferencia, en que se incluye el ahorro, de cargo del beneficiario.
