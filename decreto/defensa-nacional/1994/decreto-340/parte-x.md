@@ -1319,6 +1319,11 @@ Fondeadero
 Radio de
 Borneo 1
 Cable A 53º10.19,48" 73º29.44,16"
+Area: Ribera Weste del canal Valdés (Plano Nº 9) Carta Shoa Nº 1101 esc. 1:150.000. 1a. Ed. 1929.
+Punto Latitud S. Longitud W.
+1 51°55'15,00" 72°54'11,00"
+2 51°56'34,00" 72°54'30,00"
+3 52°00'10,00" 72°57'44,00"
 2.- Se entenderan, asimismo, que estan operando en Areas Apropiadas para el Ejercicio de la Acuicultura, de conformidad en lo establecido en el artículo 5° transitorio de la Ley N° 18.892, General de Pesca y Acuicultura, los titulares de Concesiones Marítimas que a la fecha de su entrada en vigencia, se encontraban debidamente autorizados para desarrollar actividades de Acuicultura y, que hicieron uso de la opción que la referida norma legal establece.
 3.- Del mismo modo, se entenderan operando en Areas Apropiadas para el Ejercicio de la Acuicultura, aquellas solicitudes de concesiones que se encontraban en tramitación a la fecha de publicación de la Ley N° 19.079, contaban con Resolución vigente de la Subsecretaría de Pesca para desarrollar actividades de Acuicultura y con permiso de ocupación anticipada otorgado por la Autoridad Marítima.
 4.- Déjase sin efecto D.S. 215 de 15 de Julio de 1994, sin tramitar.
