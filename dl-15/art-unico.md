@@ -1,0 +1,1 @@
+Artículo único.- El Capitán de Navío don Ernesto Jobet Ojeda (Rol Contraloría Nº 043410-RUN en trámite), dejará de pertenecer con esta fecha al Escalafón de Complemento, reintegrándose al Escalafón de Ejecutivos e Ingenieros Navales, con la ubicación en éste que por su antigüedad le corresponde.
