@@ -1,0 +1,1 @@
+Artículo transitorio: Para los efectos de lo establecido en el punto 2.4 del artículo 1º, también serán válidos los servicios de un Técnico Universitario que, dentro del plazo de un año, acredite ante SEC al menos 15 años desempeñando funciones iguales o similares a las que regula este decreto.
