@@ -1,0 +1,6 @@
+Declárase que los inspectores de gas que iniciaren
+los trámites de postulación para acreditarse como
+entidades de certificación de instalaciones interiores
+de gas, con posterioridad a las fechas límites
+establecidas en las letras a), b), c) y d), del
+artículo 1º transitorio de la resolución exenta Nº 1.852, de 2002, y con anterioridad al 27 de julio de 2003, quedarán temporalmente autorizados para desempeñar la actividad, hasta esta última data, sólo desde el momento en que se les reconozca que han comprobado documentalmente haber cumplido todos los requisitos contemplados en el punto 3.3.2, de la resolución exenta Nº 489, de 1999, según la modificación que le introdujera la resolución exenta Nº 1.073, de 2002, con la sola excepción de la letra c), de dicho precepto, respecto del cual deberá acreditarse el inicio del trámite ante el Sistema Nacional de Acreditación. A partir del 27 de julio de 2003, las entidades de certificación únicamente podrán desarrollar sus funciones en forma permanente, previa autorización extendida por esta Superintendencia, una vez que se haya acreditado el cumplimiento de la totalidad de las condiciones previstas en el punto 3.3.2, de la mencionada resolución exenta Nº 489.
