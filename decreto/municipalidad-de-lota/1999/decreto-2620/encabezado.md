@@ -1,0 +1,3 @@
+APRUEBA EXPROPIACION EXTRAORDINARIA SOBRE TERRENO DE FERROCARRILES DEL ESTADO
+Núm. 2.620.- Lota, 20 de diciembre de 1999.- Vistos: Lo dispuesto en el artículo 29 de la ley 18.695, disposiciones pertinentes del D.L. 2.186, artículos 83 y siguientes del DFL 458, plano expropiatorio elaborado por Secplan, en marzo de 1999, certificado de DOM que aprueba plano expropiatorio, acuerdo del Concejo Municipal de Lota, según consta en certificado Nº 59, de fecha 11.03.99, de Secretario Municipal (S), decreto alcaldicio Nº 1.226, de fecha 04.06.99, que aprobó acto expropiatorio, en mérito de lo dispuesto en los artículos 10 y 56 de la ley 18.695 y sus modificaciones posteriores:
+D e c r e t o:
