@@ -1,0 +1,1 @@
+Anótese, registrese en la Contraloría Regional, publíquese, comuníquese a la I. Municipalidades Yerbas Buenas y archívese.- Manuel Gamboa Valenzuela, Presidente.- Juan Carlos Mosca González, Secretario Ejecutivo.
