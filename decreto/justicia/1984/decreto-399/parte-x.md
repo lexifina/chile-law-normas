@@ -1,0 +1,16 @@
+- "Santa María de Manquehue", U.V. A-13, comuna de Las Condes. Exp. 5.019, R.M.
+- "Las Varas", U.V. B-6, comuna de Las Condes. Exp. 5.020, R.M.
+- "El Romero". U.V. 7, comuna de Peñaflor, Exp. 5.021 R.M.
+- "Población Victoria", U.V. 7, comuna de Coquimbo, Exp. 5.024, IV Región.
+- "Pan de Azúcar", U.V. 20, comuna de Coquimbo, Exp. 5.025, IV Región.
+- "Los Rulos", U.V. 12, comuna de Mincha, Exp. 5.026, IV Región.
+- "Mincha Sur", U.V. 19, comuna de Mincha, Exp. 5.027, IV Región.
+- "Félix Sanfuentes", U.V. 1, comuna de Quintero, Exp. 5.028, IV Región.
+- "El Asilo", U.V. 29, comuna de San Antonio, Exp. 4.361/83, V Región.
+- "Tunca Arriba", U.V. 22, comuna de San Vicente de Tagua-Tagua, Exp. 5.022, VI Región.
+- "Rinconada de Molineros", U.V. 7, comuna de Peralillo, Exp. 5.023, VI Región.
+- "Chorrillos", U.V. 10, comuna de Laja, Exp. 5.029, VIII Región.
+- "La Colmena", U.V. 10, comuna de Traiguén, Exp. 5.030, IX Región.
+- "Hospital", U.V. 3-U, comuna de Los Lagos, Exp. 5.031, X Región.
+- "Laitec", U.V. 14, comuna de Quellón, Exp. 5.032, X Región.
+- "Tocoihue", U.V. 16, comuna de Quemchi, Exp. 5.033, X Región.
