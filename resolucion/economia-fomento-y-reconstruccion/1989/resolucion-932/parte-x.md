@@ -1,4 +1,0 @@
-Por resolución No. 932 de 02 de Agosto de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Sociedad Pesquera San Pablo Limitada, R.U.T. No. 79.832.000-9, domiciliada en Constitución, para iniciar actividades pesqueras, en orden a operar la embarcación "San Pablo", en el litoral comprendido entre la V y IX Región, donde podrá extraer los siguientes recursos hidrobiológicos: Bacalao de profundidad, congrio colorado, congrio dorado y congrio negro.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
-Se deniega la autorización solicitada por la peticionaria para extraer peces demersales en la X Región, atendiendo el estado de plena explotación en que se encuentra esta pesquería.
-Se deniega autorización para operar en el litoral comprendido entre la I y IV y la X Región.
