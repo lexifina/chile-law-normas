@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, transcríbase a la Intendencia VIII Región, Gobernación Provincial de Bío Bío, Carabineros de Chile, mienbros del CODECO, Directores Municipales y archívese. Ivonne Eltit Harcha, Alcalde.- Eugenia Pino Hidalgo, Secretario Municipal.
