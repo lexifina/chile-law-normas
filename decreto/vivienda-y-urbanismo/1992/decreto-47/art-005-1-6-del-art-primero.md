@@ -42,7 +42,9 @@ vía pública.
 c) Planta de todos los pisos, debidamente
 acotadas, señalando los accesos especiales
 para personas con discapacidad y el o los
-destinos contemplados.
+destinos contemplados. Las cotas deberán
+ser suficientes para permitir calcular
+la superficie edificada de cada planta.
 d) Cortes y elevaciones que ilustren los
 puntos más salientes de la edificación,
 sus pisos y niveles interiores, la línea
@@ -67,7 +69,7 @@ vigas.
 e) Planta de cubiertas.
 f) Plano de cierro, cuando el proyecto lo
 consulte.
-7. Cuadro de superficies, indicando las superficies parciales necesarias según el tipo de proyecto.
+7. Cuadro de superficies, indicando las superficies parciales necesarias según el tipo de proyecto y cálculo de carga de ocupación de acuerdo a estas superficies y a los destinos contemplados en el proyecto.
 8. Plano comparativo de sombras, en caso de acogerse al artículo 2.6.11. de la presente Ordenanza.
 9. Planos de estructura, acompañados de los cálculos de estabilidad de la construcción cuando corresponda, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
 10.Especificaciones técnicas de las partidas contempladas en el proyecto, especialmente las que se refieran al cumplimiento de normas contra incendio o estándares previstos en esta Ordenanza.
