@@ -1,0 +1,1 @@
+Desígnase, a partir del 30 de Noviembre de 1988 Miembro Titular de la Honorable Junta de Gobierno, al Teniente General de Ejército SANTIAGO SINCLAIR OYANEDER (RUN. No. 2.332.359-1), en reemplazo del Teniente General de Ejército HUMBERTO ALFREDO GUILLERMO GORDON RUBIO (RUN. No. 2.128.839-K).
