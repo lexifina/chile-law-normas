@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Fidel Espinoza Sandoval, RUT: 11.690.256-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la X Región, grado 4º de la E.U.S., a contar del 1 de abril de 2000.
