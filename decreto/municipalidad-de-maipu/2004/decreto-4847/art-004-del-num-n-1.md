@@ -1,0 +1,1 @@
+Artículo 4: Las Ferias de las Pulgas sólo podrán ser ubicadas en lugares donde no afecten la libre circulación, y en la que existan vías alternativas para el tránsito, materia que será de estudio de la Dirección de Tránsito, cuyo informe será considerado para la respectiva autorización.

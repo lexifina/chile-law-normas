@@ -1,0 +1,1 @@
+Artículo 21: El municipio se reserva el derecho de poner término al permiso concedido al probar falsedad o adulteración de antecedentes que originaren su otorgamiento. De igual forma se procederá si se comprobare participación del permisionario en el fraude o negocio ilícito, todo ello sin desmedro de las acciones legales que pudieren corresponder ante los tribunales de justicia.
