@@ -1,0 +1,2 @@
+Artículo 7° bis: Mediante decreto supremo que tendrá el carácter de secreto y que será firmado por los Ministros del Interior y de Defensa Nacional, se determinará aquellas entidades, que para los efectos del texto legal que se reglamenta, se considerarán estratégicas.
+Dicho decreto supremo será notificado, por conducto de la Intendencia respectiva, personalmente al representante legal de la entidad en referencia.
