@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 11 de Marzo de 1990, la renuncia voluntaria que don Ricardo Hepp Dubiau formula a su cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, Nivel IV, Grado 3°, E.U.S., del Escalafón Jefe Superior de Servicio.
+2.- Déjase constancia, que la persona mencionada no está sujeta a Sumario Administrativo ni a medida disciplinaria alguna, ni tiene cargos pendientes.
