@@ -1,9 +1,18 @@
 1. Apruébanse las siguientes fórmulas tarifarias para obtener los precios máximos aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas para la empresa Servicios de Agua Potable Barnechea S.A., SAPBSA, para los sectores Valle La Dehesa, Jardines del Sol, Rinconada del Huinganal, Mirador de La Dehesa y El Chin, todos de la comuna de Lo Barnechea, Región Metropolitana:
-1.1 Cargo fijo mensual por cliente ($/mes): CFCL CFCL = CF x IN1
-1.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP CVAP = CV1 x IN2 + CV4 x IN5
-1.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP CVAPP = CV2 x IN3 + CV5 x IN6
-1.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2 CVAPP2 = CV3 x IN4 + CV6 x IN7
-1.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL CVAL = CV7 x IN8 + CV8 x IN9
+1.1 Cargo fijo mensual por cliente ($/mes): CFCL
+CFCL = CF x IN1
+1.2 Cargo variable por consumo de agua potable en
+período no punta ($/m3): CVAP
+CVAP = CV1 x IN2 + CV4 x IN5
+1.3 Cargo variable por consumo de agua potable en
+período punta ($/m3): CVAPP
+CVAPP = CV2 x IN3 + CV5 x IN6
+1.4 Cargo variable por sobreconsumo de agua potable en
+período punta ($/m3): CVAPP2
+CVAPP2 = CV3 x IN4 + CV6 x IN7
+1.5 Cargo variable por servicio de alcantarillado de
+aguas servidas ($/m3): CVAL
+CVAL = CV7 x IN8 + CV8 x IN9
 2. La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los indicados a continuación:
 Variable Definición Valor
 CF Cargo fijo por cliente 541
@@ -33,9 +42,23 @@ Los cargos CV1, CV2 y CV3 (cargo variable de producción de agua potable no punt
 Los términos IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14 e IN15 representan los factores (polinomios) de indexación de tarifas y se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
-IIPC: Indice del Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1998 IPCo = 100.
-IIPMI: Indice del Indice de Precios al por Mayor de Productos Importados calculado como IPMI/IPMIo, en que IPMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE e IPMIo el correspondiente a diciembre de 1998 IPMIo = 132,75.
-IIPMN: Indice del Indice de Precios al por Mayor de Productos Nacionales, calculado como IPMN/IPMNo, en que IPMN es el Indice de Precios al por Mayor de Productos Nacionales publicado por el INE e IPMNo el correspondiente a diciembre de 1998 IPMNo = 142,94.
+IIPC: Indice del Indice de Precios al Consumidor,
+calculado como IPC/IPCo, en que IPC es el Indice
+de Precios al Consumidor, publicado por el INE e
+IPCo el correspondiente a diciembre de 1998
+IPCo = 100.
+IIPMI: Indice del Indice de Precios al por Mayor de
+Productos Importados calculado como IPMI/IPMIo,
+en que IPMI es el Indice de Precios al por Mayor
+de Productos Importados publicado por el INE e
+IPMIo el correspondiente a diciembre de 1998 IPMIo
+= 132,75.
+IIPMN: Indice del Indice de Precios al por Mayor de
+Productos Nacionales, calculado como IPMN/IPMNo,
+en que IPMN es el Indice de Precios al por Mayor
+de Productos Nacionales publicado por el INE e
+IPMNo el correspondiente a diciembre de 1998
+IPMNo = 142,94.
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 I ai bi ci
 1 0,693 0,000 0,307
@@ -120,13 +143,17 @@ Arranque calzada con rotura y 81.428 81.428
 reposición de pavimento
 El índice IN11 corresponde al definido en el punto 3 de este decreto.
 5. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsables por capacidad serán los siguientes:
-5.1 Aporte de financiamiento reembolsable por capacidad de producción de agua potable ($/m3): AFRP.
+5.1 Aporte de financiamiento reembolsable por capacidad
+de producción de agua potable ($/m3): AFRP.
 AFRP = CCP x IN12
-5.2 Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3): AFRD.
+5.2 Aporte de financiamiento reembolsable por capacidad
+de distribución de agua potable ($/m3): AFRD.
 AFRD = CCD x IN13
-5.3 Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3): AFRR.
+5.3 Aporte de financiamiento reembolsable por capacidad
+de recolección de aguas servidas ($/m3): AFRR.
 AFRR = CCR x IN14
-5.4 Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3): AFRT.
+5.4 Aporte de financiamiento reembolsable por capacidad
+de disposición de aguas servidas ($/m3): AFRT.
 AFRT = CCT x IN15
 6. La descripción de las variables incorporadas en las fórmulas anteriores y sus respectivos valores son los indicados a continuación:
 Variable Definición Valor ($/m3)
@@ -150,8 +177,15 @@ Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capac
 7.4 Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
 7.5 El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 5.
-Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por el prestador en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios.
-En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por el prestador en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+7 bis.- Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Tasa de Impuesto vigente Factores
+15% 1,0000
+16% 1,0053
+17% 1,0108
+18% 1,0163
+19% 1,0220
+20% 1,0279
 8. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL Nº 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables.
