@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Ejecutivos Bancarios de Puerto Montt", con domicilio en la provincia de Llanquihue, Décima Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de abril 4 de noviembre y 12 de diciembre de 1988, otorgadas ante el Notario Público de Puerto Montt, don Heriberto Barrientos Bahamandes.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
