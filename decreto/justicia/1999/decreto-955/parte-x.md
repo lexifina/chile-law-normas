@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Chileno Arabe'' con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 14, con fecha 30 de diciembre de 1997, y la escritura pública otorgada de fecha 2 de julio de 1999, ante los Notarios Públicos de Chiguayante, doña Guacolda Elizabeth Aedo Ormeño, y de Concepción, don Juan Espinosa Bancalari, respectivamente.
