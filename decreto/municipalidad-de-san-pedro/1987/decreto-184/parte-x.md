@@ -1,0 +1,1 @@
+1.- Revalídase, íntegramente la Ordenanza Decreto Nº 186, de 31 de Diciembre de 1985 y su modificación Decreto Nº 207, de 17 de Diciembre de 1986 Ordenanza Local sobre Derechos Municipales que se deberán pagar durante el año 1988.
