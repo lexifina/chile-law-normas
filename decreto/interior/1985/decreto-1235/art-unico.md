@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos l°, 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "Francisco Bilbao", Unidad Vecinal C-4 (ex-4-A), Comuna de Las Condes, aprobados por Decreto Supremo de Interior No. 390, de fecha 11 de Marzo de 1971; y publicado en el Diario Oficial No. 27.936 de 03 de Mayo de 1971, Expediente 3104/71, Región Metropolitana.
+Inscríbase en los registros correspondientes:
