@@ -1,0 +1,1 @@
+I por cuanto, oido el Consejo de Estado, he tenido a bien aprobarlo i sancionarlo; por tanto, promúlguese i llévese a efecto como lei de la República.- José Joaquín Pérez.- Belisario Prats.- (Boletin, libro XXXIX, pájinas 283 i 284, año 1871).
