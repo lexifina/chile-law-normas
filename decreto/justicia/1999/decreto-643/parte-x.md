@@ -1,0 +1,1 @@
+Rectifíquese el decreto supremo Nº 462, de 11 de mayo de 1999, aún sin publicar en el Diario Oficial, que concedió personalidad jurídica a la entidad denominada ''Asociación Deportiva Metropolitana de Ciclismo Laboral - Ancla'', en el sentido de que el nombre correcto de ella es ''Asociación Deportiva Nacional de Ciclismo Laboral - Ancla''.
