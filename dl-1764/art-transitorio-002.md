@@ -1,0 +1,1 @@
+ARTICULO 2° El Ministerio de Agricultura reinscribirá en el nuevo Registro de Certificación las especies y variedades ya inscritas en conformidad al decreto 927, de 1961. Estas inscripciones tendrán pleno valor para el presente decreto ley.
