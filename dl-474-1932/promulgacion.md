@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese e insértese en el Boletín de las Leyes y Decretos del Gobierno.- CARLOS DAVILA.- Joaquín Fernández.- Luis Barriga Errázuriz.- Ernesto Barros J.- G. M. Bañados.- Luis D. Cruz Ocampo.- Arturo Riveros.- Pedro Lagos.- M. Montalva.- Víctor M. Navarrete.- Dr. A. Quijano.- Juan B. Rossetti.
