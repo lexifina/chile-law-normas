@@ -1,0 +1,6 @@
+COMPLEMENTA DECRETO N° 1.393, DEL AÑO 1970, EXPEDIDO POR EL MINISTERIO DE HACIENDA
+Núm. 2.796.- Santiago, 3 de Diciembre de 1970.- Teniendo presente:
+Que por decreto número 1.393, expedido por el Ministerio de Hacienda con fecha 22 de Junio del año en curso, se hizo extensivo al personal que presta servicios en el Departamento de Defensa Fiscal del Consejo de Defensa del Estado, sin excepción alguna, el derecho a percibir el incentivo creado por el Art. 64° de la ley N° 16.617 con el objeto de estimular la labor de los funcionarios encargados de la administración, fiscalización y recaudación de los impuestos internos;
+Que en dicho decreto se omitió incluir al personal que desempeña funciones administrativas y de servicios menores en el Departamento de Defensa de la Ley de Alcoholes del mencionado Consejo, no existiendo fundamento alguno para no considerarlo en dicho beneficio si se tiene presente que también le fue reconocido a los funcionarios del Departamento de Defensa Fiscal que desempeñan labores similares, y
+De acuerdo con las disposiciones constitucionales y legales citadas en el preámbulo del decreto número 1.393, de 22 de Junio del presente año, las cuales se dan por reproducidas,
+Decreto:
