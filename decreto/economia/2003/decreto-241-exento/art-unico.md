@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el decreto exento Nº 1.105 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que las fracciones de cuota de captura de Merluza común (Merluccius gayi) a ser extraída por la flota artesanal se redistribuirán de la siguiente manera:
+a) En el artículo 1º Nº 2 letra b), disminuir en 612 toneladas, la cuota de captura asignada a la flota artesanal en el área marítima de la V Región, para el mes de marzo.
+b) En el artículo 1º Nº 2 letra d), aumentar en 200 toneladas, la cuota de captura asignada a la flota artesanal en el área marítima de la VII Región, para el mes de marzo.
+c) En el artículo 1º Nº 2 letra e), aumentar en 412 toneladas, la cuota de captura asignada a la flota artesanal en el área marítima de la VIII Región, para el mes de marzo.
