@@ -1,0 +1,1 @@
+Autorízase al Tesorero General de la República para emitir o sustituir los pagarés reajustables de Tesorerías, ya emitidos y no vencidos expresados en unidades tributarias mensuales, por pagarés reajustables de Tesorerías expresados en unidades de fomento, previa solicitud del interesado.
