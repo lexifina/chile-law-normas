@@ -1,0 +1,1 @@
+Artículo transitorio.- Declárase que los estudiantes secundarios que efectuarán labores censales el día en que se realizará el próximo levantamiento censal del año 2002, estarán cubiertos por el seguro escolar que los protege, no obstante tratarse de un día feriado.".
