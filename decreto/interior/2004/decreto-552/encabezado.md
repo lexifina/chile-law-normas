@@ -1,0 +1,9 @@
+DISPONE ENVIO DE AYUDA ESPECIFICA A LA REPUBLICA DE HAITI Y REPUBLICA DOMINICANA PARA APOYO EN LA ATENCION DE EMERGENCIA DERIVADA DE HECHOS QUE INDICA. AUTORIZA COMISION DE SERVICIO DE PERSONA QUE SEÑALA
+Santiago, 28 de mayo de 2004.- Hoy se decretó lo que sigue:
+Núm. 552.- Considerando:
+Que, fuertes lluvias ocurridas durante los últimos días provocaron el desbordamiento del río Soleil o río Blanco, ubicado en la provincia de Jimaní, en la República de Haití, así como el deslizamiento de enormes cantidades de lodo;
+Que, la catástrofe descrita ha causado la muerte de miles de personas, la pérdida de ganado y sembradíos y de los enseres y viviendas de una parte importante de la población de Haití y de República Dominicana, situación que se torna aún más delicada considerando la situación de pobreza en que se encuentran inmersas esas repúblicas;
+Que, el Gobierno de Chile, en su propio nombre y en el de su pueblo, ha resuelto acudir en su auxilio como un acto humanitario de solidaridad internacional, enviando artículos considerados indispensables para atenuar las necesidades más apremiantes de la población afectada;
+Que en consecuencia, es imprescindible despachar a la brevedad posible, para dicha asistencia, un avión Hércules C130 - B de la Fuerza Aérea de Chile, que transporte dichos artículos, el que despegará del país el día 29 de mayo y regresará en la madrugada del 1 de junio de 2004, y
+Visto: Lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República de Chile; en los artículos 1º, 3º, letras g) e i) y 7º del Título I de la ley Nº16.282, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº104, de 1977, del Ministerio del Interior; en el artículo 71 de la ley Nº18.834, y en el artículo 10 de la ley Nº10.336, Orgánica de la Contraloría General de la República,
+Decreto:
