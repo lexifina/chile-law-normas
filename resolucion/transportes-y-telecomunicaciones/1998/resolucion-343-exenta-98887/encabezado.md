@@ -1,3 +1,0 @@
-IMPLEMENTA PRODUCTO INTRA-REGIONAL EN LA PRIMERA REGION Y COMPLEMENTA SISTEMA TARIFARIO
-Núm. 343 exenta.- Santiago, marzo 10 de 1998.- Vistos: El D.F.L. Nº10, de 1981, y el artículo Nº5 del decreto Nº21 de 1997, ambos del Ministerio de Transportes y Telecomunicaciones; la necesidad de crear tarifas a un producto de carácter intra-regional en la Primera Región; el acuerdo de directorio Nº020 de 1998 de la Empresa de Correos de Chile; la resolución exenta Nº310 de 1998; la resolución Nº520 de 1996 de la Contraloría General de la República y las facultades que me confieren las resoluciones Nº233 de 1994 y Nº1.861 de 1995, ambas de la Empresa de Correos de Chile, dicto la siguiente:
-R e s o l u c i ó n:
