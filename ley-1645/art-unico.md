@@ -1,0 +1,1 @@
+Artículo único.- Se declaran de utilidad pública los terrenos que, segun los planos formados al efecto i aprobados por el Presidente de la República, sean necesarios para la construccion de los ferrocarriles de Melipilla a Puangue i de Alcones al túnel del Arbol, inclusive.
