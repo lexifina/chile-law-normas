@@ -1,0 +1,1 @@
+Artículo transitorio. Los alumnos que se encuentren actualmente realizando estudios en la Academia Diplomática se regirán por las disposiciones del decreto supremo Nº 2.201 de 15 de diciembre de 1999, en lo relativo a lo establecido en los artículos 34 y 35 del mencionado texto normativo.
