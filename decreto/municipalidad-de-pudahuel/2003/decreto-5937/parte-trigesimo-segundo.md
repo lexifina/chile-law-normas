@@ -1,0 +1,1 @@
+Artículo trigésimo segundo: Como complemento a la presente ordenanza, regirán las Circulares, Reglamentos o instrucciones de la Subsecretaria de Desarrollo Regional y el Ministerio de Hacienda dictados para la aplicación de la ley 19.862.
