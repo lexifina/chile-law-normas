@@ -1,0 +1,1 @@
+Anótese, comuníquese, a la Intendencia Regional Iª Región Tarapacá, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y hecho archívese.- María G. Luza Pozo, Alcalde.- Clara V. Palape Olcay, Secretaria Municipal.
