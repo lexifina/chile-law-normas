@@ -1,0 +1,4 @@
+AUTORIZA ESTABLECIMIENTO DE SERVICIO PARTICULAR DE AGUA POTABLE EN LA COMUNA DE LAS CONDES, LOTEO EL COLORADO, FARELLONES.
+Santiago, 15 de Abril de 1974.- Hoy se decretó lo que sigue:
+Núm. 206.- Vistos: la solicitud del interesado; el oficio de la Corporación de Obras Urbanas Nº 3.404, de 7 de Marzo de 1974; el oficio de la Dirección General de Planificación y Presupuesto del Ministerio de la Vivienda y Urbanismo número 78, de 18 Marzo de 1974; el certificado oficial de la División de Servicios Sanitarios de la corporación de Obras Urbanas, de 5 de Febrero de 1974, y demás antecedentes que se acompañan; las facultades que me confiere el DFL. Nº 235, de 15 de Mayo de 1931, Orgánico de los Servicios Particulares de Agua Potable y Alcantarillado, y lo dispuesto en el decreto supremo del Ministerio del Interior, número 5.798, de 1948, y sus modificaciones posteriores,
+Decreto:
