@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre Cooperación en el proyecto "Fomento de la Microempresa", adoptado por Cambio de Notas de fechas 25 de agosto y 1 de diciembre de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
