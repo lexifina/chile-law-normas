@@ -1,0 +1,1 @@
+Por decreto M.O.P. Nºl52, de 18 de febrero de 1998, se expropió el lote de terreno Nº 4- C, superficie 378 M2, rol de avalúo 160-11 1, comuna de Pemuco, para la obra Proyecto Laja Diguillín, Area de Riego Pemuco, Canal San Miguel Pal Pal Bajo Ramal Nº 2 y se acordó precio de indemnización con su propietario Héctor Manuel Castro Contreras, ascendente a la cantidad de $171.716.-
