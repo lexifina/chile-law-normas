@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Canal Beagle", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso,
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo los N°s. 76 y 77 del Repertorio, con fecha 18 de enero de 1985 y en escritura pública otorgada el 11 de noviembre de 1986, ante los Notarios Públicos de Valparaíso, don Roberto Fuentes Hurtado y doña Noria Hormaechea Solé, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
