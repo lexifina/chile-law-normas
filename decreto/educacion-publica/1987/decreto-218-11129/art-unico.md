@@ -1,0 +1,1 @@
+Artículo único.- Libérase de la obligación de someter a la aprobación de una entidad examinadora los programas de estudio conducentes a la obtención del título profesional de Paisajista que impartan las Universidades constituidas conforme con lo dispuesto en el D.F.L. N° 1 de Educación de 1980.
