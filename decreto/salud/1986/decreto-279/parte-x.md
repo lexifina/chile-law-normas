@@ -1,0 +1,1 @@
+Pónese término, a contar del 01 de Octubre de 1986, a la subrogancia de Director del Servicio de Salud Magallanes del Dr. Víctor Hugo Muñoz Aguila, RUN. 5.750.835-3, dispuesta en el párrafo dos del Decreto Supremo Nº 183 de 1984.
