@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase, a contar del año escolar 1987 y hasta el año 1992 inclusive, la vigencia del decreto supremo exento de Educación N° 237 de 1983, que aprobó planes y programas especiales de estudio de educación media en la modalidad técnico - profesional para el Centro de Educación Media Técnico - Profesional "CAVER" de Concepción.
