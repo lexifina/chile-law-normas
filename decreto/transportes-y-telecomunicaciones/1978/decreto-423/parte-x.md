@@ -1,0 +1,2 @@
+1º.- Apruébase la Política Nacional de Telecomunicaciones, bajo los términos y referencias del documento adjunto denominado "Política Nacional de Telecomunicaciones", el que forma parte del presente decreto.
+2º.- El Ministerio de Transportes y Telecomunicaciones y los Servicios, Instituciones y Empresas dependientes o relacionadas con el Estado a través de él, conformarán su acción a las directrices que se imparten en el documento aprobado, y darán cumplimiento a las disposiciones que de dicho documento se emanan.
