@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto denominado "Apoyo a la Gestión del Fondo de Solidaridad e Inversión Social", suscrito con fechas 7, 9 y 14 de julio de 1997; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la Ley Nº 18.158.
