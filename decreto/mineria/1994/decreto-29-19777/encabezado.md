@@ -1,0 +1,2 @@
+DECLARA OFICIAL E INTERNACIONAL LA EXPOSICION MUNDIAL "EXPOMIN '96"
+Núm. 29 exento.- Santiago, 15 de Noviembre de 1994.- Visto: La solicitud adjunta; lo dispuesto por la Ley N° 11.534; el Decreto N° 159, de 1979, de Hacienda; el Decreto N° 654, de 1994, del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República, y en uso de las facultades que nos confiere la ley, Decreto:
