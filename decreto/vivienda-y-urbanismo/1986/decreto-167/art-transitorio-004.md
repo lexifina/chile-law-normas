@@ -1,1 +1,0 @@
-Artículo 4º Transitorio.- Los Certificados de Subsidio correspondientes al llamado efectuado el año 1987, no obstante lo dispuesto en el inciso primero del artículo 23 del presente reglamento, podrán ser presentados a cobro, acompañados con sus antecedentes completos y conformes, desde la fecha de su emisión hasta el 31 de Octubre de 1989.
