@@ -1,0 +1,3 @@
+1.- Autorízase a la "Corporación de Ayuda al Limitado Visual", para realizar una Colecta Pública el día 5 de Noviembre de 1996, en las comunas de Concepción, Talcahuano, Penco, Lirquén, Tomé, Hualqui, Santa Juana, Coronel, Lota, Arauco, Curanilahue, Lebu, Cañete, Bulnes, Chillán, San Carlos, Los Angeles, Yumbel y Mulchén.
+2.- Las erogaciones deberán ser solicitadas y recibidas en alcancías numeradas por personas debidamente acreditadas.
+3.- La apertura de las alcancías se hará en una sola oportunidad, en un acto presidido por la Srta. Gobernadora Provincial de Concepción, o por la persona que ella designe en su representación, el día 8 de noviembre de 1996, en el lugar que dicha autoridad señale.
