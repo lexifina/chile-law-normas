@@ -1,0 +1,8 @@
+APRUEBA CARTA-CONVENIO ENTRE EL GOBIERNO DE CHILE, LA UNIVERSIDAD CATOLICA DE CHILE Y LA ORGANIZACION PANAMERICANA DE LA SALUD / ORGANIZACION MUNDIAL DE LA SALUD, SOBRE UN PROGRAMA NACIONAL DE PROVISION DE EQUIPO BASICO DE DIAGNOSTICO PARA ESTUDIANTES DE MEDICINA
+Núm. 66.- Santiago, 30 de Enero de I976.
+Vistos: Lo dispuesto en los decretas leyes N°s. 1 y 9, de 1973; 247 y 527, de 1974, y lo previsto en el Acuerdo Básica sobre Asistencia Técnica celebrado entre el Gobierno de Chile y las Agencias Especializadas de Naciones Unidas, de 1957, promulgado por decreto supremo N° 545, del Ministerio de Relaciones Exteriores, y publicado en el Diaria Oficial de 24 de Octubre de 1960, y
+Considerando:
+Que en aplicación del Acuerdo Básico sobre Asistencia Técnica, entre el Gobierno de Chile y la Organización de Naciones Unidas y sus Agencias Especializadas, el Gobierno de Chile, la Universidad Católica de Chile y la Organización Panamericana de la Salud / Organización Mundial de la Salud, concertaron un Acuerdo respecto de un Programa Nacional de Provisión de Equipo Básico de Diagnóstico para Estudiantes de Medicina;
+Que el referido Acuerdo Básico sobre Asistencia Técnica dispone en su Artículo X, N°s 5, que los Convenios Suplementarios para la ejecución de Programas de Asistencia Técnica serán concertados, cuando sea necesario, por correspondencia entre el Ministerio de Relaciones Exteriores, en representación del Gobierno de Chile, y el funcionario competente del Organismo Internacional interesado;
+Que para poder gozar de los beneficios previstos en el Acuerdo Básico sobre Asistencia Técnica, antes mencionado, el Gobierno de Chile suscribió la correspondiente Cara-Convenio con el Director de la Oficina Sanitaria Panamericana;
+Decreto:
