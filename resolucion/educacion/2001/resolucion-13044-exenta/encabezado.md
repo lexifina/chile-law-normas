@@ -1,0 +1,7 @@
+CONCEDE PREMIO A LA EXCELENCIA DOCENTE AÑO 2001, A PROFESIONALES DE LA EDUCACION QUE INDICA
+Núm. 13.044 exenta.- Santiago, 30 de octubre de 2001.- Considerando:
+Que, de acuerdo a lo previsto en el Reglamento del Premio a la Excelencia Docente, aprobado por decreto supremo Nº 445, de 1997, modificado por decreto supremo Nº 245, de 2001, ambos de Educación, se ha dado cumplimiento al proceso de selección de postulantes a dicho Premio en todas las regiones del país;
+Que, las trece Comisiones Regionales de Evaluación han elevado a nuestra consideración los correspondientes informes fundados remomendando la asignación del Premio a la Excelencia Docente año 2001 a determinados postulantes sobre la base de los antecedentes presentados, los criterios de selección establecidos y la cantidad de premios asignados a cada región;
+Que, conforme lo establecido en el señalado reglamento corresponde al Ministro de Educación conceder los premios a 50 profesionales de la educación del país, sobre la base de las recomendaciones formuladas por las distintas comisiones de evaluación; y
+Visto: Lo dispuesto en las leyes Nº 18.956 y 19.702, ítem 09.01.02.25.31.201; decreto supremo de Educación Nº 445 de 1997; modificado por decreto supremo de Educación Nº 245 de 2001; decreto supremo de Educación Nº 228 de 1999; resolución exenta Nº 6.315 de 1997 de Subsecretario de Educación y en la resolución Nº 520 de 1996 de la Contraloría General de la República.
+R e s u e l v o:
