@@ -1,0 +1,1 @@
+Artículo 2°- Las modificaciones del artículo 216 del Código Orgánico de Tribunales, en la parte que se refiere a la Corte Presidente Aguirre Cerda, regirán desde la fecha en que se extienda la respectiva acta de instalación.
