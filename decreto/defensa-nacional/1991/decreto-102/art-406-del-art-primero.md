@@ -1,1 +1,0 @@
-ART. 406.- Los cabos y/o cables de amarre que llevará como mínimo una nave, como asimismo, su longitud y carga de ruptura serán las que según su tipo y porte les fije la Sociedad Clasificadora donde se encuentre registrada y que esté reconocida por la Autoridad Marítima.
