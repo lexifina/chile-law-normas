@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar del 11 de marzo de 2000, la renuncia no voluntaria presentada a su cargo de Ministro de Estado en la Cartera de Interior, por don Raúl Troncoso Castillo (RUT 3.519.385-5).
