@@ -1,0 +1,1 @@
+Anótese, notifíquese por carta certificada al titular del proyecto y archívese.- Raúl Arteaga Montesinos, Director Regional Conama, Secretario Comisión Regional del Medio Ambiente de la X Región de Los Lagos.
