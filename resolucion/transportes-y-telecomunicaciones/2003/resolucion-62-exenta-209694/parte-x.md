@@ -1,0 +1,2 @@
+1º. Ratifícase la obligatoriedad del cumplimiento de la resolución exenta Nº 9 de 1995, de esta Secretaría Regional, que obliga al porte y timbre de la hoja de ruta, por parte de los servicios de locomoción colectiva urbana de la X Región, en la forma establecida por dicha norma.
+2º. La tramitación de la entrega de la hoja de ruta a los operadores por parte de los responsables de los servicios de locomoción colectiva urbana, así como la administración diaria de la misma, es gratuita.
