@@ -1,0 +1,1 @@
+Artículo 8º: Los recursos contemplados en las Leyes de Presupuestos respectivas para la ejecución del Programa, se destinarán en forma global al desarrollo de las acciones señaladas en el artículo segundo precedente.
