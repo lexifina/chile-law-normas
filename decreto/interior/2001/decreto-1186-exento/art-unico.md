@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto el Nº 2 del artículo único del decreto exento Nº 697, de 27 de julio de 1993, del Ministerio del Interior, que autorizó la circulación del vehículo del Servicio Electoral individualizado, en días sábado en la tarde, domingo y festivos.
