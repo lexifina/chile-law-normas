@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de Futrono, Comuna de Futrono, Provincia de Valdivia, en conformidad a lo indicado en la Memoria Explicativa, Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y los Planos Código FTR-01 y FTR-02, confeccionados a escala 1:2000, por la I. Municipalidad de Futrono.

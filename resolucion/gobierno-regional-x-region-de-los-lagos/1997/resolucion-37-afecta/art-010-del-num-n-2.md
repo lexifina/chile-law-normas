@@ -1,0 +1,4 @@
+Artículo 10. Cierros Exteriores.
+Los sitios eriazos deberán disponer de un cierro que sea constructiva y estéticamente aceptable, a fin de evitar que se transforme en botaderos de basura y escombros y cuyas características aprobará la Dirección de Obras Municipales.
+Los cierros en las esquinas deberán formar ochavos, rigiendo el procedimiento señalado en los Artículos 2.5.3., 2.5.4., 2.5.5. y 2.5.6. de la Ordenanza General de Urbanismo y Construcciones D.S. 47 de V. y U. de 1992.
+Cuando se consulten cierros exteriores en los sitios ya edificados o por edificarse, éstos tendrán una altura máxima de 1,8 m. medidas desde el nivel natural del terreno y su diseño deberá formar parte del proyecto respectivo y ser aprobado por la Dirección de Obras Municipales, la transparencia mínima aceptable será del 70% del frente del predio.
