@@ -1,0 +1,1 @@
+Artículo quinto: Déjese sin efecto, a partir de la publicación de la presente resolución exenta, la circular Nº 782/79 y sus modificaciones que aprobó la denominada ''Operación Deyse'' y el decreto exento Nº 431, de Educación de 1993, que creó los ''Comités de Protección de los Escolares''.
