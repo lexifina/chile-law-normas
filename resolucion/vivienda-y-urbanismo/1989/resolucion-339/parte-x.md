@@ -1,0 +1,1 @@
+Tratándose de programas especiales de construcción de viviendas sociales emplazadas en la comuna de Chaitén, X Región de Los Lagos, el subsidio habitacional directo a que se refiere el artículo 9° del DS No. 235 (V. y U.), de 1985, será de un monto máximo equivalente a 120 Unidades de Fomento.
