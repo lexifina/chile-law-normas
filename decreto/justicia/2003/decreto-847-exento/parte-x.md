@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada " Corporación para la Rehabilitación y Educación del Discapacitado" , pudiendo actuar también con el nombre " Corporación Forteza" o " Forteza" , con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de octubre de 2002 y 18 de junio de 2003, otorgadas en la Notaría Pública de La Serena, de don Jaime Morandé Miranda.
