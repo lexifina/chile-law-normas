@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Convención sobre la Prohibición de Utilizar Técnicas de Modificación Ambiental con Fines Militares u Otros Fines Hostiles, adoptada por la Asamblea General de las Naciones Unidas el 10 de diciembre de 1976.
