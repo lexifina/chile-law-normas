@@ -1,0 +1,6 @@
+Por resolución Nº 27, de 8 de enero de 2003, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA VIENTO SUR S.A. para ampliar actividades pesqueras extractivas con la nave "Sunnan IV", en las áreas marítimas que en cada caso se indican, donde podrá capturar, por fuera del área de reserva artesanal, los siguientes recursos hidrobiológicos: a) En la VI y VIII a IX Regiones, con espinel: Besugo, Alfonsino, Merluza del sur, Reineta, Palometa; b) En la VI y VIII a IX Regiones, con arrastre: Alfonsino, Merluza del sur, Palometa; c) En la IX Región, con arrastre: Langostino colorado, Langostino amarillo, Camarón nailon; d) Entre la IX a XI Regiones, con trampas: Langostino colorado, Langostino amarillo, Camarón nailon; e) En el área marítima comprendida entre la IV a X Regiones, con trampas: Centolla Paralomis granulosa, Centollón del norte Paralomis spinosissima, Centollón Paralomis otsuae, Centollón Paralomis papillata, Centollón Paralomis longipes.
+Modifícase el numeral 1º de la resolución Nº 242, de 1996, de esta Subsecretaría, en el sentido de incorporar las siguientes características náuticas de la nave "Sunnan IV":
+Capacidad de bodega 265,05 m3
+Potencia motor principal 800,00 Hp.
+Potencia motor auxiliar 225,00 Hp.
+Manga 8,21 m.
