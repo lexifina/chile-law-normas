@@ -1,0 +1,1 @@
+Artículo 1°: Los Servicios de Salud otorgarán reconocimiento a laboratorios de salud pública en materia de medición y análisis de emisiones provenientes de fuentes estacionarias, en conformidad con las disposiciones del presente reglamento.
