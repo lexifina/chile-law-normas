@@ -1,0 +1,1 @@
+Artículo único.- Apruebase el Convenio de Cooperación Cultural entre el Gobierno de la República de Chile y el Gobierno de la República Argentina, suscrito en Santiago de Chile el 10 de Abril de 1975.
