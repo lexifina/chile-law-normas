@@ -1,0 +1,1 @@
+Art. 6.o Las inversiones mencionadas en el artículo 4.o transitorio, se harán de acuerdo con el plan que fije el Presidente de la República y con cargo al Presupuesto de Gastos Extraordinarios aprobado por ley número 4,303.

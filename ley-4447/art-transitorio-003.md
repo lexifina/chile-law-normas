@@ -1,0 +1,1 @@
+Art. 3.o Mientras la Universidad de Chile no confiera el título profesional de psicólogo, para desempeñar este cargo en los establecimientos creados por esta ley, será necesario comprobar conocimientos de psicología en la forma que determine el Reglamento.

@@ -1,0 +1,1 @@
+Artículo final. Esta ley comenzará a regir desde el 1.o de Enero de 1929, sin perjuicio de que el Presidente de la República pueda dar cumplimiento a los artículos 4.o y 5.o transitorios desde la fecha de la publicación de ella en el Diario Oficial".
