@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Fútbol de San Bernardo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 15, con fecha 15 de marzo de 1991, y la escritura pública otorgada con fecha 6 de marzo de 1992, ante los Notarios Públicos de Santiago, doña Laura A. Galecio Pesse, Suplente de don Rubén Galecio Gómez y Raúl Iván Perry Pefaur, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
