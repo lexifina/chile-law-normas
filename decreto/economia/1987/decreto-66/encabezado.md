@@ -1,0 +1,6 @@
+DEROGA DECRETOS QUE INDICA Y AUTORIZA CIRCULACION DE VEHICULOS DE CENTRO DE INFORMACION DE RECURSOS NATURALES
+Núm. 66.- Santiago, 9 de Marzo de 1987.- Visto: Artículos 1° y 3° del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y resoluciones No. 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; Decretos de Economía N°s. 105 de 1980, 340 de 1982 y 107 de 1986; Ord. 01146 de 12 de Febrero de 1987 de la Corporación de Fomento de la Producción, y antecedentes que se acompañan:
+Considerando:
+Que, la Corporación de Fomento de la Producción, transfirió diez vehículos de su propiedad al Centro de Información de Recursos Naturales, CIREN, de los cuales tres se encuentran autorizados para circular de acuerdo a las disposiciones legales vigentes,
+Que, es necesario dejar sin efecto las autorizaciones antes citadas y asignar estos vehículos a CIREN y conceder el permiso para que puedan circular en el cumplimiento de sus funciones, los días sábados en la tarde, domingos y festivos, con el correspondiente disco fiscal, exceptuándose de esta obligación los vehículos destinados a la Gerencia y al Director Ejecutivo,
+Decreto:
