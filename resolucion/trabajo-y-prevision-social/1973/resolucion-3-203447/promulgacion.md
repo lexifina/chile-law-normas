@@ -1,0 +1,2 @@
+Acordado en Santiago, a 25 de Abril de 1973, por la unanimidad de los miembros de la Comisión, señores: Sergio May Colvin, David Frías Donoso, Joaquín Díaz y Luis de Mussy Cousiño, por los empleadores; José Concha y René Mora Mora, por los trabajadores, y Luis Díaz Buzeta, Pedro Moroni Bocca y Duhamel Aravena Astudillo, por el Gobierno.
+Comuníquese, publíquese y archívese.- Lucy Montriou Munita, secretaria.
