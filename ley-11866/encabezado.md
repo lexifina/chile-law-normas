@@ -1,0 +1,4 @@
+Ley núm. 11,866
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., A LOS ELEMENTOS DE ASEO QUE SEÑALA, DESTINADOS A LA MUNICIPALIDAD DE QUINTA NORMAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley.
