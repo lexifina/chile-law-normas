@@ -1,0 +1,1 @@
+Artículo 2. Modifícase el límite de la Zona ZU-1, conforme lo graficado en el plano singularizado en el artículo 1, letra A, constituyendo el nuevo límite de la zona, el trazado de la línea poligonal cerrada, A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O, P, Q, R, S, T, A.

@@ -1,0 +1,3 @@
+Artículo 14. Modifícase la Ordenanza Local, artículo 29, Zona de Restricción Zona ZR-7 ''Zona de protección del embalse de agua potable de Ancud'', en el sentido complementar la denominación de la zona con la siguiente frase, la que se agrega a continuación de Ancud.
+''Y trazado de redes conductoras de agua potable'' e incorpórase el siguiente nuevo inciso. Entendiéndose modificado en su parte pertinente el artículo 26 de la Ordenanza Local.
+''Establécese una faja de restricción de 4 m. medidos, a 2 m a cada lado del eje del ducto que conduce el agua potable a los estanques de acumulación de los recintos propiedad de Essal, ubicados en los Sectores de Caracoles y Caicumeo, en dicha franja estará prohibido efectuar cualquier obra que pudiera afectar sus fines''.
